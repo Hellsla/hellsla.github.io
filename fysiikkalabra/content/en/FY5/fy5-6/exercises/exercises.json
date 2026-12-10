@@ -138,6 +138,37 @@
       "hints": [
         "The value is found in the MAFY table under *Aurinkokunta* (the Solar System)."
       ]
+    },
+    {
+      "id": "fy5-6-L1-12",
+      "level": 1,
+      "text": "The Moon orbits the Earth in an almost circular orbit with a radius of $384\\,400\\,\\text{km}$ from the Earth's centre. The mass of the Earth is $5.97 \\cdot 10^{24}\\,\\text{kg}$, the mass of the Moon is $7.346 \\cdot 10^{22}\\,\\text{kg}$ and $\\gamma = 6.674 \\cdot 10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2}$. Estimate in your head the order of magnitude of the gravitational force the Earth exerts on the Moon.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{20}\\,\\text{N}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{18}\\,\\text{N}$",
+          "feedback": "This comes from converting the radius $384\\,400\\,\\text{km}$ to metres wrongly, $3.844 \\cdot 10^{9}\\,\\text{m}$ instead of $3.844 \\cdot 10^{8}\\,\\text{m}$. The distance would be ten times larger, and since $F \\propto \\tfrac{1}{r^2}$ the force would be a hundredth: $1.98 \\cdot 10^{18}\\,\\text{N}$."
+        },
+        {
+          "text": "$10^{20}\\,\\text{N}$",
+          "feedback": "Correct: with rounded values $F = \\gamma\\dfrac{Mm}{r^2}$ is about $2 \\cdot 10^{20}\\,\\text{N}$, that is a hundred quintillion newtons.",
+          "correct": true
+        },
+        {
+          "text": "$10^{22}\\,\\text{N}$",
+          "feedback": "This comes from converting kilometres to metres with the factor $100$ instead of $1000$, which gives $r = 3.844 \\cdot 10^{7}\\,\\text{m}$. The distance would be a tenth, and since $F \\propto \\tfrac{1}{r^2}$ the force would be a hundred times larger: $1.98 \\cdot 10^{22}\\,\\text{N}$."
+        },
+        {
+          "text": "$10^{24}\\,\\text{N}$",
+          "feedback": "This is the Moon's \"weight\" with the gravitational acceleration of the Earth's surface: the mass $7.346 \\cdot 10^{22}\\,\\text{kg}$ times $9.81\\,\\text{m/s}^2$ is $7.2 \\cdot 10^{23}\\,\\text{N}$. At the Moon's distance the Earth's gravitational acceleration is only about $2.7 \\cdot 10^{-3}\\,\\text{m/s}^2$, not $9.81\\,\\text{m/s}^2$."
+        }
+      ]
     }
   ],
   "level2": [

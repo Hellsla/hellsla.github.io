@@ -4,6 +4,10 @@ I0 = 1,0 · 10⁻¹² W/m², I = I0 · 10^(L / 10 dB); independent sources add t
 Prints {exercise id: number} as JSON on the last line; the lint and the gate compare it with exercises.json."""
 import json, math
 
+
+def mant(x): return x / 10 ** math.floor(math.log10(x))
+def decade(x): n = math.floor(math.log10(x)); return n if mant(x) < 3 else n + 1
+
 I0 = 1.0e-12                                             # hearing threshold, W/m²
 lg = math.log10
 L = lambda I: 10 * lg(I / I0)
@@ -40,4 +44,7 @@ a["fy5-15-L3-05"] = 8.0 * math.sqrt(I_sum / I_of(70))    # I ∝ 1/r²: r = 8,0 
 a["fy5-15-L1-09"] = I_of(74.0)
 # L2-09 figure fy5-15/kuvaaja-tehtava: L(2 m) = 80,0 dB read from the figure; I = I_of(80) = 1,0e-4 W/m²; P = 4 pi r² I = 5,03e-3 W = 5,03 mW
 a["fy5-15-L2-09"] = 4 * math.pi * 2.0 ** 2 * I_of(80.0) * 1000
+# fy5-15-L2-10 (order-of-magnitude task, no printed key): P = 1,0 mW at r = 10 m (8...12 m) -> 7,96e-7 W/m² -> 1e-6 (R1, R2)
+ref = 1.0e-3 / (4 * math.pi * 10.0 ** 2); lo = 1.0e-3 / (4 * math.pi * 12.0 ** 2); hi = 1.0e-3 / (4 * math.pi * 8.0 ** 2)
+assert decade(lo) == decade(ref) == decade(hi) == -6 and not 2.5 <= mant(ref) < 3.5
 print(json.dumps({k: round(v, 8) for k, v in a.items()}))

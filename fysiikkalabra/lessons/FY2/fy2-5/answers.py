@@ -1,7 +1,12 @@
 """Every answer in exercises.json for fy2-5, computed from the task data (python -I answers.py).
 E = H m with H in MJ/kg (rounded table values of the lesson); hyötysuhde eta = E_hyöty : E_sisään.
 Prints {exercise id: number} as JSON on the last line; the lint and the gate compare it with exercises.json."""
-import json
+import json, math
+
+
+def mant(x): return x / 10 ** math.floor(math.log10(x))
+def decade(x): n = math.floor(math.log10(x)); return n if mant(x) < 3 else n + 1
+
 
 H = {"bensiini": 43, "diesel": 43, "maakaasu": 48, "kivihiili": 26, "turve": 10, "polttopuu": 15, "pelletti": 17}   # MJ/kg, lesson table
 a = {}
@@ -38,4 +43,7 @@ a["fy2-5-L3-04"] = E_year / 0.85 / H["pelletti"]          # pellets: 47 880 : 0,
 a["fy2-5-L3-05"] = 36000 / 0.70 / H["polttopuu"] - 36000 / 0.85 / H["pelletti"]   # wood 3429 kg - pellets 2491 kg = 937 kg -> 940 kg (oil 36 000 : 0,90 : 40,6 = 985 kg; pellets at eta 0,75: 2824 kg)
 a["fy2-5-L1-09"] = 26.7 * 0.50                          # ethanol: MAFY (Polttoaineiden LHV-lämpöarvoja) H = 26,7 MJ/kg · 0,50 kg = 13,35 MJ -> 13 MJ
 a["fy2-5-L2-09"] = H["bensiini"] * 12 / H["polttopuu"]   # H read off fy2-5/lampoarvot: 43 · 12 = 516 MJ; 516 : 15 = 34,4 kg -> 34 kg
+# fy2-5-L1-10 (order-of-magnitude task, no printed key): reference and defensible extremes (R1, R2)
+ref = 43.4 * 0.75 * 50;  lo = 43.4 * 0.72 * 40;  hi = 43.4 * 0.78 * 60   # 1627,5 MJ; 1250...2031 MJ
+assert decade(lo) == decade(ref) == decade(hi) == 3 and not 2.5 <= mant(ref) < 3.5
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

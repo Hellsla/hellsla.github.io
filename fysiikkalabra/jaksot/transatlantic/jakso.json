@@ -30,7 +30,8 @@
             "text": "International Space Station photographed from Space Shuttle Endeavour (STS-134), 29 May 2011. Photo credit: NASA. Source: NASA, \"International Space Station\" (image article, 14 May 2015). Resized and cropped. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States; NASA is acknowledged as the source.",
             "url": "https://www.nasa.gov/image-article/international-space-station-18/"
           },
-          "wide": false
+          "wide": false,
+          "size": "small"
         },
         {
           "type": "pikavalikko",
@@ -110,7 +111,8 @@
           "credit": {
             "text": "NASA's Perseverance Mars rover self-portrait at \"Lac de Charmes\", 11 March 2026. Image credit: NASA/JPL-Caltech/MSSS. Source: NASA, \"Perseverance Stuns in New Selfie\" (12 May 2026). Resized. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States; NASA is acknowledged as the source.",
             "url": "https://www.nasa.gov/image-article/perseverance-stuns-in-new-selfie/"
-          }
+          },
+          "size": "small"
         },
         {
           "type": "lista",
@@ -139,7 +141,8 @@
           "id": "route",
           "file": "mission-control.svg",
           "alt": "Drawing of a dotted flight path leaving Earth, passing the Moon and arriving at Mars. A small satellite circles Earth. The labels read Earth, Moon, Mars and Mission Control; a few stars fill the sky.",
-          "caption": "Mission Control: from Earth past the Moon towards Mars. This is the route your team plans, tests and reports on."
+          "caption": "Mission Control: from Earth past the Moon towards Mars. This is the route your team plans, tests and reports on.",
+          "size": "medium"
         },
         {
           "type": "kortit",
@@ -180,7 +183,8 @@
           "credit": {
             "text": "Orientale Basin, mosaic of images from NASA's Lunar Reconnaissance Orbiter, 20 October 2017. Credit: NASA/GSFC/Arizona State University. Source: NASA Science. Resized, shown in greyscale. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States; NASA is acknowledged as the source.",
             "url": "https://science.nasa.gov/resource/orientale-basin/"
-          }
+          },
+          "size": "small"
         },
         {
           "type": "lista",
@@ -229,7 +233,8 @@
           "id": "flight-path",
           "file": "flight-plan.svg",
           "alt": "A winding dotted path with four stops. Stop I is Discover, lessons 1 to 5. Stop II is Design, lessons 6 to 9. Stop III is Innovate, lessons 10 to 12. Stop IV is Publish, lessons 13 to 16, and ends the path with a highlighted circle.",
-          "caption": "The flight plan in four phases, 16 lessons. Each phase ends with something you can show."
+          "caption": "The flight plan in four phases, 16 lessons. Each phase ends with something you can show.",
+          "size": "medium"
         },
         {
           "type": "kortit",
@@ -381,7 +386,8 @@
           "id": "missions-picture",
           "file": "mission-pictograms.svg",
           "alt": "Four pictograms in a grid. A: a dome habitat on the ground with the Moon beside it, labelled Startups. B: a satellite with two solar panels, labelled Satellites. C: a small rover with three wheels, labelled Ground robots. D: a screen showing a rising line graph, labelled AI control.",
-          "caption": "The four missions at a glance: A Moon and Mars startups, B satellites, C ground robots for disaster response, D AI-assisted mission control."
+          "caption": "The four missions at a glance: A Moon and Mars startups, B satellites, C ground robots for disaster response, D AI-assisted mission control.",
+          "size": "small"
         },
         {
           "type": "kortit",
@@ -408,7 +414,8 @@
           "id": "fig-habitat",
           "file": "habitat.svg",
           "alt": "Cross-section of a dome-shaped habitat on the Moon or Mars. The dome is a strong pressure shell, and arrows inside show the air pushing outward on it. A thick layer of regolith covers the shell as a radiation shield. Inside are the crew area and tanks and crates for water, oxygen and food. An airlock module on the left is the way in and out, and solar panels stand on the ground to the right.",
-          "caption": "A model of a surface habitat (schematic). The arrows show the air pushing outward on the pressure shell, which is why the shell must be strong. Engineers have proposed a layer of regolith on top as shielding from radiation; it would also slow the loss of heat. Project A1, Keep the habitat warm, is about that heat."
+          "caption": "A model of a surface habitat (schematic). The arrows show the air pushing outward on the pressure shell, which is why the shell must be strong. Engineers have proposed a layer of regolith on top as shielding from radiation; it would also slow the loss of heat. Project A1, Keep the habitat warm, is about that heat.",
+          "size": "medium"
         },
         {
           "type": "kortit",
@@ -587,7 +594,8 @@
           "id": "books-picture",
           "file": "book-club.svg",
           "alt": "Four books of different heights standing in a row, with stars above them. The caption in the picture reads Read, Discuss, Imagine.",
-          "caption": "Space Literature Book Club: read one book together, then discuss it and imagine what comes next."
+          "caption": "Space Literature Book Club: read one book together, then discuss it and imagine what comes next.",
+          "size": "small"
         },
         {
           "type": "kortit",
@@ -719,16 +727,22 @@
           "id": "worlds",
           "file": "three-worlds.svg",
           "alt": "Three circles drawn to scale: Earth is the largest, Mars about half as wide as Earth and the Moon about a quarter. Under each, its surface gravity: 9.81 metres per second squared on Earth, 1.62 on the Moon and 3.71 on Mars.",
-          "caption": "Figure 1. The three places you compare today, drawn to the same scale. The radii are $6371\\,\\text{km}$ (Earth), $1737\\,\\text{km}$ (Moon) and $3390\\,\\text{km}$ (Mars). Source: NASA planetary fact sheets."
+          "caption": "Figure 1. The three places you compare today, drawn to the same scale. The radii are $6371\\,\\text{km}$ (Earth), $1737\\,\\text{km}$ (Moon) and $3390\\,\\text{km}$ (Mars). Source: NASA planetary fact sheets.",
+          "size": "medium"
         },
         {
           "type": "teksti",
           "id": "question",
           "title": "Essential question",
           "text": [
-            "What would humans need to survive on the Moon or Mars?",
-            "Today you compare three places, find out what a human body needs, and learn how heat moves, so that you can design a habitat that keeps people alive. The lesson takes $75\\,\\text{min}$: $20\\,\\text{min}$ of input (this part of the page), then $40\\,\\text{min}$ of work and $15\\,\\text{min}$ of wrap-up. The experiment and the habitat challenge are in the second part of this lesson page, under “Today’s activities, part 2”."
-          ]
+            "What would humans need to survive on the Moon or Mars?"
+          ],
+          "class": "jk-why"
+        },
+        {
+          "type": "kappale",
+          "id": "question-2",
+          "text": "Today you compare three places, find out what a human body needs, and learn how heat moves, so that you can design a habitat that keeps people alive. The lesson takes $75\\,\\text{min}$: $20\\,\\text{min}$ of input (this part of the page), then $40\\,\\text{min}$ of work and $15\\,\\text{min}$ of wrap-up. The experiment and the habitat challenge are in the second part of this lesson page, under “Today’s activities, part 2”."
         },
         {
           "type": "lista",
@@ -741,7 +755,9 @@
             "Read what a human needs and why a habitat must be strong ($5\\,\\text{min}$).",
             "Read how heat moves and why insulation matters ($4\\,\\text{min}$).",
             "Choose one question from “Choose a question” at the end of this part. Answer it in your notebook in three sentences with the sentence frames: one that compares, one that describes and one that justifies ($3\\,\\text{min}$)."
-          ]
+          ],
+          "class": "jk-phases",
+          "list_class": "jk-strip"
         },
         {
           "type": "lista",
@@ -766,7 +782,8 @@
             "Radiation can harm cells; air, water and soil shield you.",
             "Life support supplies air, water, food and a safe temperature.",
             "Heat moves from hot to cold by conduction, convection or radiation."
-          ]
+          ],
+          "open": false
         },
         {
           "type": "taulukko",
@@ -824,7 +841,8 @@
               "heat carried by a moving gas or liquid",
               "Warm air rises by convection."
             ]
-          ]
+          ],
+          "open": false
         },
         {
           "type": "vertailu",
@@ -931,7 +949,8 @@
           "id": "fig-weight",
           "file": "weight-70kg.svg",
           "alt": "Bar chart of the weight of a person with a mass of 70 kilograms: 687 newtons on Earth, 260 newtons on Mars and 113 newtons on the Moon.",
-          "caption": "Figure 2. The weight of a person with a mass of $70\\,\\text{kg}$ on the three worlds. Bar length is proportional to the weight."
+          "caption": "Figure 2. The weight of a person with a mass of $70\\,\\text{kg}$ on the three worlds. Bar length is proportional to the weight.",
+          "size": "medium"
         },
         {
           "type": "kortit",
@@ -980,7 +999,8 @@
           "id": "fig-pressure",
           "file": "habitat-pressure.svg",
           "alt": "A dome-shaped habitat on the surface of the Moon. Arrows point outward from the air inside the dome, which has a pressure of about 101 kilopascals. Outside, the pressure is about zero. The net force on one square metre of the wall is about 100 000 newtons.",
-          "caption": "Figure 3. A model of a habitat dome on the Moon (schematic). The arrows show the push of the air on the wall. On each square metre of wall the force is about $1.0\\cdot10^{5}\\,\\text{N}$."
+          "caption": "Figure 3. A model of a habitat dome on the Moon (schematic). The arrows show the push of the air on the wall. On each square metre of wall the force is about $1.0\\cdot10^{5}\\,\\text{N}$.",
+          "size": "medium"
         },
         {
           "type": "teksti",
@@ -1000,7 +1020,8 @@
             "$$\\begin{aligned}m_\\text{Earth} &= \\frac{pA}{g}\\\\ &= \\frac{101\\,000\\,\\text{Pa}\\cdot 1\\,\\text{m}^2}{9.81\\,\\text{m/s}^2}\\\\ &\\approx 1.0\\cdot10^{4}\\,\\text{kg}\\end{aligned}$$",
             "$$\\begin{aligned}m_\\text{Mars} &= \\frac{pA}{g}\\\\ &= \\frac{636\\,\\text{Pa}\\cdot 1\\,\\text{m}^2}{3.71\\,\\text{m/s}^2}\\\\ &\\approx 1.7\\cdot10^{2}\\,\\text{kg}\\end{aligned}$$",
             "So there are about $10\\,\\text{t}$ of air above each square metre on Earth, and only about $170\\,\\text{kg}$ on Mars. This is a simple model that treats gravity as the same at every height, but it shows why Mars's sky shields so little."
-          ]
+          ],
+          "open": false
         },
         {
           "type": "taulukko",
@@ -1033,7 +1054,8 @@
               "A stranded astronaut grows food on Mars and survives alone.",
               "Science fiction: a story built on real science."
             ]
-          ]
+          ],
+          "open": false
         },
         {
           "type": "teksti",
@@ -1051,7 +1073,8 @@
           "id": "fig-heat",
           "file": "heat-transfer.svg",
           "alt": "Three small pictures. Conduction: a hot block, a wall and a cold block in a row, with an arrow of heat through them. Convection: a box with air that rises above a hot floor and sinks again in a loop. Thermal radiation: a hot body sends wavy rays across empty space to a cold body.",
-          "caption": "Figure 4. The three ways heat moves (schematic). Conduction needs touching matter, convection needs a moving gas or liquid, and radiation works through a vacuum, so outside on the Moon only conduction and radiation are possible."
+          "caption": "Figure 4. The three ways heat moves (schematic). Conduction needs touching matter, convection needs a moving gas or liquid, and radiation works through a vacuum, so outside on the Moon only conduction and radiation are possible.",
+          "size": "medium"
         },
         {
           "type": "simulaatio",
@@ -1110,7 +1133,8 @@
               "We chose [choice] because [reason]. This means [result].",
               "We chose a round roof because a curved wall carries the pressure evenly, without bending. This means the wall can be thinner."
             ]
-          ]
+          ],
+          "open": false
         },
         {
           "type": "lista",
@@ -1134,7 +1158,9 @@
             "Read the safety rules, set up four cups and take the first reading. Time: $7\\,\\text{min}$.",
             "Take a reading every $2\\,\\text{min}$ for $20\\,\\text{min}$. Between readings, start your habitat sketch. Time: $20\\,\\text{min}$.",
             "Draw the graph, answer the two reading questions and write your claim. Time: $10\\,\\text{min}$."
-          ]
+          ],
+          "class": "jk-phases",
+          "list_class": "jk-strip"
         },
         {
           "type": "teksti",
@@ -1287,7 +1313,8 @@
               "",
               ""
             ]
-          ]
+          ],
+          "open": false
         },
         {
           "type": "teksti",
@@ -1303,7 +1330,8 @@
           "id": "fig-cooling",
           "file": "cooling-curves.svg",
           "alt": "Graph of temperature in degrees Celsius against time in minutes from 0 to 20. The bare cup, a solid line with round markers, falls from 45 to 31.5. The wrapped cup, a dashed line with square markers, falls from 45 to 37.2 and stays above the bare cup. Both curves bend and become flatter.",
-          "caption": "Figure 5. Example cooling curves of a bare cup and a wrapped cup of warm water (practice values for every $5\\,\\text{min}$, not your results)."
+          "caption": "Figure 5. Example cooling curves of a bare cup and a wrapped cup of warm water (practice values for every $5\\,\\text{min}$, not your results).",
+          "size": "medium"
         },
         {
           "type": "lista",
@@ -1349,7 +1377,8 @@
             "The starting temperatures were not exactly the same.",
             "The wrapping was thicker or looser on one cup.",
             "The thermometer shows only whole degrees, or it was read at a slightly different time."
-          ]
+          ],
+          "open": false
         },
         {
           "type": "teksti",
@@ -1391,7 +1420,8 @@
               "The reason is evidence, not opinion.",
               "“We used felt because after $20\\,\\text{min}$ it was $\\ldots\\,\\text{K}$ warmer than the bare cup.”"
             ]
-          ]
+          ],
+          "open": false
         },
         {
           "type": "lista",
@@ -1745,6 +1775,133 @@
               "title": "Flight Plan: all 16 lessons",
               "href": "transatlantic-flight-plan.html"
             }
+          ],
+          "open": false
+        }
+      ],
+      "stages": [
+        {
+          "id": "start",
+          "title": "Start",
+          "blocks": [
+            "question",
+            {
+              "beside": [
+                "worlds",
+                "objectives"
+              ]
+            },
+            "question-2",
+            "activities",
+            "concepts"
+          ]
+        },
+        {
+          "id": "learn",
+          "title": "Learn",
+          "blocks": [
+            "vocabulary",
+            "compare",
+            "weight",
+            "fig-weight",
+            "needs",
+            "pressure",
+            "fig-pressure",
+            "radiation",
+            "further",
+            "certainty",
+            "heat",
+            "fig-heat",
+            "sim-insulation",
+            "language"
+          ]
+        },
+        {
+          "id": "investigate",
+          "title": "Investigate",
+          "blocks": [
+            "discuss",
+            "work-activities",
+            "predict",
+            "fair",
+            [
+              "equipment",
+              "safety"
+            ],
+            "procedure",
+            "readings",
+            "graph",
+            "fig-cooling",
+            "read",
+            "claim",
+            "sol-claim",
+            "errors"
+          ]
+        },
+        {
+          "id": "challenge",
+          "title": "Challenge",
+          "blocks": [
+            "challenge",
+            "challenge-criteria",
+            "challenge-steps"
+          ]
+        },
+        {
+          "id": "exercises",
+          "title": "Exercises",
+          "blocks": [
+            {
+              "task": [
+                "ex1",
+                "sol-ex1"
+              ]
+            },
+            {
+              "task": [
+                "ex2",
+                "sol-ex2"
+              ]
+            },
+            {
+              "task": [
+                "ex3",
+                "sol-ex3"
+              ],
+              "extra": [
+                "ex-data"
+              ]
+            },
+            {
+              "task": [
+                "ex4",
+                "sol-ex4"
+              ]
+            },
+            {
+              "task": [
+                "ex5",
+                "sol-ex5"
+              ]
+            },
+            {
+              "task": [
+                "ex6",
+                "sol-ex6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "wrap-up",
+          "title": "Wrap-up",
+          "blocks": [
+            "wrapup",
+            "exit",
+            "sol-check",
+            "project",
+            "next",
+            "sources"
           ]
         }
       ]
