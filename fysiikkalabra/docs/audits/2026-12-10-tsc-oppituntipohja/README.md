@@ -146,12 +146,11 @@ vasta kun kaikki paikalliset kurssit on siirretty. `check_layout.py` ajetaan 8 l
 **PR-jako:** 71.8b-1 skeema + `jaksot.py` + testi (ei muuta yhtään sivua); 71.8b-2 CSS + sivupohja; 71.8b-3 TSC Lesson 2
 vaiheisiin (`jakso.json`, opettajan katselmointi mockupia vastaan); 71.8b-4 TSC:n muut sivut; kurssit erikseen myöhemmin.
 
-## 7. Päätettävää opettajalle
-1. **A vai B**: kaikki vaiheet yhdellä sivulla (mockup, −34 % / −21 %) vai yksi vaihe kerrallaan (~3 000 px, poikkeaa FY:stä)?
-2. Vaiheiden nimet ja määrä Lesson 2:lle: ehdotus Start · Learn · Investigate · Challenge · Exercises · Wrap-up (6;
-   FY:ssä 7). Kirjoittaja saa nimetä vaiheet per oppitunti.
-3. Saako "Key concepts" ja "Key vocabulary" olla oletuksena suljettuina (sisältö säilyy, mutta ne eivät enää näy
-   heti)? Ehdotus: kyllä; vastaus vaikuttaa pituuteen ~800 px.
-4. Pohjaa ei vielä sidota FY:n tallennettuun etenemiseen (Jatka, itsearviointi, Ääneenluku): ok?
-5. Siirtyykö Kilparobotiikka ja LUMA-tutor pohjaan 71.8b:n jälkeen vai jäävätkö ne nykymuotoon, kunnes niiden sivuista
-   valitetaan?
+## 7. Opettajan päätökset (2026-12-10, vastaus ehdotukseen; koordinaattorin välittämänä, kirjattu B 355:ksi #1229:ssä)
+Opettajan sanat: "1A 2A 3 OK 4 ei tarvetta".
+1. **A**: kaikki vaiheet yhdellä sivulla kuten FY (mockup sellaisenaan; yhden vaiheen näkymää ei toteuteta).
+2. **A**: vaiheiden nimet Start · Learn · Investigate · Challenge · Exercises · Wrap-up; kirjoittaja saa nimetä vaiheet oppitunnin mukaan.
+3. **OK**: *Key concepts* ja *Key vocabulary* suljettuina oletuksena, sisältö säilyy.
+4. **Ei tarvetta**: pohjaa ei sidota FY:n tallennettuun etenemiseen (Jatka, itsearviointi, Ääneenluku).
+5. Ei vastattu: Kilparobotiikka ja LUMA-tutor pysyvät nykymuodossa (kohdan 5 taulukko: ei siirtymää).
+Toteutus 71.8b: uusi työntekijä, kohdan 6 PR-jaolla.
