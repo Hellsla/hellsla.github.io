@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 2afb465b926d36e3
+CONTENT-HASH: 818fb365dc3f2fc2
 
 ## Blocking
 (none)
 
 ## Polish
-- inquiry.json `fy6-11/opt-*` figures (capture fy6-11-stage-ennusta-390-1.png) — the x-axis label in the prediction option graphs reads "korkeus" on the English page — use "height" in the English figure label (LaTeX text).
 - lesson.md "Why does the force not grow when the ball is moved closer to a plate?" paragraph — about 170 words, over the 120-word limit and holds two ideas (near-plate cancellation, then the two plates adding) — split after "do not depend on the distance from the plate".
 - inquiry.json koe-2 — the student is told to include a negative charge, but `measure` records only F (µN), so the direction (the point of the conclusion's third criterion) is not in the table — add a direction column or ask the student to note it in the intro.
 - inquiry.json koe-3 question — "multiply E by d" hands the student E = U : d before they have looked for the pattern; ask first "what stays the same in your rows?" (hint 3 could carry the product) so the relation is found, not followed.
@@ -13,6 +12,7 @@ CONTENT-HASH: 2afb465b926d36e3
 
 ## Checked
 - Path: Coulomb retrieval (optional) → field → plates; opening question answered in the air-purifier section and the reflect item; slot goals met (potential only as voltage, acceptable for this slot).
+- Figure axis label "korkeus" seen in the earlier capture is now translated ("height") in figures.json; the hash moved from 2afb465b926d36e3 during the review only for that.
 - Predictions are arguable before evidence; each wrong option names a real misconception (Coulomb near a plate, inverse square for plate distance) and its feedback cites model readings.
 - Experiments can refute their predictions: koe-1 and koe-3 vary one quantity with the rest locked, min 3 rows; koe-3 is run at d = 2 to 6 cm, h = 1 cm, which is legal.
 - Prediction 1 option graphs are needed to answer, legible at 390 px, and do not leak the theory figure.
