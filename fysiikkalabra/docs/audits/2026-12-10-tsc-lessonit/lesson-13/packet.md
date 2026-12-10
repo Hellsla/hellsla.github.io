@@ -43,9 +43,9 @@ Today your team turns its results into one science article for the course magazi
 
 _Input · $15\,\text{min}$. Your task for this part: decide what the one claim of your team's article is._
 
-- Read how a claim, evidence and a limit fit together, and look at the example article ($6\,\text{min}$).
-- Read how to show data honestly and how to give a source ($4\,\text{min}$).
-- Book Club IV: discuss how your book connects to future innovation ($5\,\text{min}$).
+- Read how a claim, evidence and a limit fit together, and look at the example article. Time: $6\,\text{min}$.
+- Read how to show data honestly and how to give a source. Time: $4\,\text{min}$.
+- Book Club IV: discuss how your book connects to future innovation. Time: $5\,\text{min}$.
 
 
 ## [lista] concepts: Key concepts
@@ -53,7 +53,7 @@ _Input · $15\,\text{min}$. Your task for this part: decide what the one claim o
 _Six ideas carry the lesson._
 
 - A claim is a statement that your evidence supports. Evidence is what you measured or observed. An opinion is what you like or think is good.
-- A claim is never stronger than its evidence. Use careful verbs such as shows, suggests and is consistent with; avoid proves and always.
+- A claim is never stronger than its evidence. Use careful verbs such as shows and suggests; avoid proves and always.
 - A research report is written for experts and gives every detail. A popular science article is written for a general reader and gives the same facts in plainer words.
 - A source of error is something that could change your number. A limit says what your test cannot show.
 - A graph needs labelled axes with units, a caption and, for bars, an axis that starts at $0$.
@@ -69,8 +69,8 @@ _Six ideas carry the lesson._
 | opinion | what a person thinks or likes; it is not tested | In my opinion the wrapped cup looks nicer. |
 | method | how you did the test, so that others can repeat it | The method: two cups, $200\,\text{mL}$ of water each. |
 | result | what you found, with numbers and units | The result was a drop of $7.8\,\text{K}$. |
-| discussion | what the result means, and what it cannot show | The discussion says that we tested only one cup. |
-| limit | something the test cannot show | A limit: we repeated nothing. |
+| discussion | what the result means, and what it cannot show | The discussion says that we tried each cup only once. |
+| limit | something the test cannot show | A limit: we tried each cup only once. |
 | source of error | something that could change a reading | A source of error is reading the thermometer by eye. |
 | reference | the details that let a reader find your source | The reference gives the title, the year and the link. |
 | quote | words copied exactly, inside quotation marks, with the source | A quote needs quotation marks. |
@@ -94,7 +94,7 @@ The claim must not be stronger than the evidence. One try of two cups can show t
 
 ## [teksti] kinds: Report or article?
 
-The magazine publishes popular science articles. A research report and an article have the same skeleton and the same honesty. The report is for experts: it gives every detail of the method and the data. The article is for a general reader: it uses plain words, explains a term once, puts the main result first and keeps the method short. Your article keeps the numbers, the units and the limit.
+The magazine publishes popular science articles. A research report and an article have the same structure and the same honesty. The report is for experts: it gives every detail of the method and the data. The article is for a general reader: it uses plain words, explains a term once, puts the main result first and keeps the method short. Your article keeps the numbers, the units and the limit.
 
 
 
@@ -108,7 +108,7 @@ _Every section of your article answers one of these questions. Copy the table in
 | Introduction | Why does it matter? | “A … needs …, so we asked …” |
 | Research question | What exactly did you ask? | “Does … change … when … ?” |
 | Methods | What did you do, so that others can repeat it? | “We changed … and kept … the same. We measured … with … .” |
-| Results | What did you find? | “The mean was … and the range was … (Figure …).” |
+| Results | What did you find? | “The result was … (Figure …). After repeats: the mean was … and the range was … .” |
 | Discussion | What does it mean, and what are the limits? | “This suggests … . A limit is … .” |
 | Conclusion | What is the answer to the question? | “In our test, … . Next we would … .” |
 | References | Where did the facts that are not yours come from? | “Organisation, title, year, link, date read.” |
@@ -122,12 +122,12 @@ The table below is a short example article. It is written for this course. The n
 
 ## [taulukko] example: Example article: Wrapped or bare?
 
-_Read it through once. It is about $150$ words, the length of one or two of your sections together._
+_Read it through once. It is about $200$ words, the length of about two of your sections together._
 
 | Section | Text |
 |---|---|
 | Title | Wrapped or bare: which cup keeps water warm longer? |
-| Introduction | A base on the Moon must keep its heat through a night that lasts about two weeks. We tested the idea of insulation on a small scale. |
+| Introduction | A base on the Moon must keep its heat through the long lunar night. We tested the idea of insulation on a small scale. |
 | Research question | Does a wrapping around a cup reduce how much the water cools in $20\,\text{min}$? |
 | Methods | We filled two identical cups with $200\,\text{mL}$ of water at $45.0\,{}^\circ\text{C}$ and put a lid on each. One cup was bare. One had a layer of wrapping. The cups stood side by side in one room. We read the temperature every $5\,\text{min}$ for $20\,\text{min}$. |
 | Results | After $20\,\text{min}$ the bare cup was at $31.5\,{}^\circ\text{C}$ and the wrapped cup at $37.2\,{}^\circ\text{C}$. The bare cup cooled by $13.5\,\text{K}$ and the wrapped cup by $7.8\,\text{K}$ (Figure 2). |
@@ -138,9 +138,9 @@ _Read it through once. It is about $150$ words, the length of one or two of your
 
 ## [teksti] graphs: Show the data honestly
 
-Figure 2 shows the two drops of the example article. Check it against four rules. Both axes have a name and a unit. The caption says what the graph shows and whether the numbers are real or example values. The bars start at $0\,\text{K}$, so the height of a bar is proportional to the number. The numbers are written on the bars, so nobody must guess.
+Figure 2 shows the two drops of the example article. Check it against four rules. The vertical axis has a name and a unit, and each bar has a name. The caption says what the graph shows and whether the numbers are real or example values. The bars start at $0\,\text{K}$, so the height of a bar is proportional to the number. The numbers are written on the bars, so nobody must guess.
 
-A bar chart whose axis starts at a higher value makes a small difference look large. Use a table when you have only a few numbers, and a graph when the shape matters.
+A bar chart whose axis starts at a higher value makes a small difference look large. A table also works when you have only a few numbers. A graph helps most when the reader must see a comparison or a shape.
 
 
 
@@ -199,7 +199,7 @@ _This is the last milestone of the Book Club._
 
 ## [lista] bookclub-questions: Book Club IV questions
 
-_You have $5\,\text{min}$, so choose one question. Take the role that follows your last role in the group._
+_You have $5\,\text{min}$, so choose one question. Take a different role from the one you had last time._
 
 - Pick three statements about technology from your section. Label each one: evidence, claim or opinion.
 - Which idea in your section could become a real invention? Use the frame “This could work because … , but we do not know … .”
@@ -210,10 +210,10 @@ _You have $5\,\text{min}$, so choose one question. Take the role that follows yo
 
 _Work · $50\,\text{min}$. Your task for this part: write your section of the team article and help another student to improve theirs._
 
-- Choose the claim of the article and share the sections ($5\,\text{min}$).
-- Write your own section with the scaffold ($30\,\text{min}$).
-- Peer review in the team: read one section, give one good point and one point to improve ($10\,\text{min}$).
-- Fix your section, then check that the numbers in the whole article match ($5\,\text{min}$).
+- Choose the claim of the article and share the sections. Time: $5\,\text{min}$.
+- Write your own section with the scaffold. Time: $30\,\text{min}$.
+- Peer review in the team: read one section, give one good point and one point to improve. Time: $10\,\text{min}$.
+- Fix your section, then check that the numbers in the whole article match. Time: $5\,\text{min}$.
 
 
 ## [teksti] predict: Predict first
@@ -267,18 +267,16 @@ Use the checklist in Step 3 to look at your own section before anybody else does
 
 
 
-## [taulukko] checklist: Peer review checklist
+## [lista] checklist: Peer review checklist
 
-_Copy the table into your notebook. Mark Yes or Not yet for the section you review. Not yet is useful: it shows the next step._
+_Answer each question with yes or not yet. Not yet is useful: it shows the next step. Practise once on the Results row of the example article ($1\,\text{min}$), then review a teammate's section._
 
-| Question | Yes | Not yet |
-|---|---|---|
-| Does the section answer its question in the scaffold? |  |  |
-| Is every number written with its unit? |  |  |
-| Is every claim backed by a number or an observation? |  |  |
-| Is the wording careful: no “proves”, no “always”? |  |  |
-| Is a source given for each fact or picture that is not ours? |  |  |
-| Is the English clear: short sentences, each term explained once? |  |  |
+- Does the section answer its question in the scaffold?
+- Is every number written with its unit?
+- Is every claim backed by a number or an observation?
+- Is the wording careful: no “proves”, no “always”?
+- Is a source given for each fact or picture that is not ours?
+- Is the English clear: short sentences, each term explained once?
 
 
 ## [teksti] review: Step 3 · Peer review inside the team
@@ -323,7 +321,7 @@ A magazine puts one sentence under the title. Write a summary of your article in
 
 ## [lista] challenge-steps: Challenge steps
 
-_Do this only if the article is finished early; otherwise do it at the start of the next lesson._
+_About $5\,\text{min}$. Do this only if the article is finished early; otherwise do it at the start of the next lesson._
 
 - Write the two sentences.
 - Ask a reader from another team to say in their own words what you claim and how sure you are.
@@ -332,7 +330,7 @@ _Do this only if the article is finished early; otherwise do it at the start of 
 
 ## [teksti] ex1: Exercise 1 · Level 1
 
-_Write your work in your notebook. Open a solution only after you have tried._
+_About $5$ to $10\,\text{min}$ for each exercise, as practice after the lesson. Write your work in your notebook. Open a solution only after you have tried._
 
 Label each statement as evidence, a claim that the evidence supports, an opinion, or a claim that is too strong. (a) “After $20\,\text{min}$ the wrapped cup was at $37.2\,{}^\circ\text{C}$.” (b) “Wrapping is a clever idea.” (c) “In our test, wrapping slowed the cooling.” (d) “The bare cup cooled by $13.5\,\text{K}$.” (e) “Our result proves that wrapping always keeps things warm.” (f) “The wrapped cup looks nicer.”
 
@@ -455,7 +453,7 @@ $$\begin{aligned}\text{range}_\text{w}&=8.4\,\text{K}-7.5\,\text{K}\\&=0.9\,\tex
 
 The readings of the wrapped cup lie between $7.5\,\text{K}$ and $8.4\,\text{K}$, those of the bare cup between $13.0\,\text{K}$ and $13.9\,\text{K}$. The ranges do not overlap: there is a gap of $13.0\,\text{K}-8.4\,\text{K}=4.6\,\text{K}$, much larger than either range.
 
-Answer: the means are $7.9\,\text{K}$ and $13.5\,\text{K}$ and both ranges are $0.9\,\text{K}$. (The mean $13.46\,\text{K}$ is rounded to three figures, as the readings have.) Example Results sentence: “The mean drop of the wrapped cup was $7.9\,\text{K}$ and the range was $0.9\,\text{K}$; for the bare cup the mean was $13.5\,\text{K}$ and the range was $0.9\,\text{K}$ (example values).” Check: the means lie between the smallest and largest readings of their cup, and the gap between the cups is about five times the range, so the claim is stronger than in the test with one try.
+Answer: the means are $7.9\,\text{K}$ and $13.5\,\text{K}$ and both ranges are $0.9\,\text{K}$. (The mean $13.46\,\text{K}$ is rounded to $13.5\,\text{K}$, one decimal place, as the readings have.) Example Results sentence: “The mean drop of the wrapped cup was $7.9\,\text{K}$ and the range was $0.9\,\text{K}$; for the bare cup the mean was $13.5\,\text{K}$ and the range was $0.9\,\text{K}$ (example values).” Check: the means lie between the smallest and largest readings of their cup, and the gap between the cups is about five times the range, so the claim is stronger than in the test with one try.
 
 
 
@@ -542,7 +540,7 @@ _Answer in your notebook in one sentence each, then open the answers ($3\,\text{
 
 ## [teksti] : 
 
-1. It is an opinion, or a claim without evidence: “better” says nothing about a number. Write, for example, “In our test, the wrapped cup cooled by $7.8\,\text{K}$ and the bare cup by $13.5\,\text{K}$.”
+1. It is an opinion: “better” says nothing about a number (if nobody gives evidence, it is at most a claim without support). Write, for example, “In our test, the wrapped cup cooled by $7.8\,\text{K}$ and the bare cup by $13.5\,\text{K}$.”
 
 2. The difference is the larger value minus the smaller one:
 
