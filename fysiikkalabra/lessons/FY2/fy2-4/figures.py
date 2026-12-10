@@ -154,10 +154,80 @@ def sankey_grid():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "lamp": sankey_lamp, "pair": sankey_pair, "grid": sankey_grid}
+# Kuvavaihtoehdot (work queue 61.6): the four percentages of Ennuste 1 and 2 as energy-flow arrows drawn to scale. The same box, the same
+# input arrow and the same layout in every option; only the thickness of the green useful arrow and the orange loss arrow differs.
+def _engine(f, cx, cy):
+    """A petrol engine block with three cylinders and an exhaust pipe."""
+    f.rect(cx - 36, cy - 8, 72, 36, IRON, INK, 2.5, rx=4)
+    for k in (-24, 0, 24): f.rect(cx + k - 9, cy - 28, 18, 22, ALUMINIUM, INK, 2.5, rx=2)
+    f.line(cx + 36, cy + 14, cx + 46, cy + 14, INK, 5)
+
+
+def _eta_option(fid, label, eta, device, power):
+    f = Fig(fid, 330, label)
+    ytop, H, xs, xend = 54, 100, 292, 500
+    y_ok, y_loss = flow(f, fid, 30, ytop, H, eta, xs, xend, ytop + H + 20, xhead_in=190)
+    f.rect(190, ytop - 20, 102, H + 40, WHITE, INK, 2.5, rx=12)
+    device(f, 241, ytop + H / 2)
+    f.tex(30, ytop - 30, power, "start", w=130)
+    f.tex(412, ytop - 28, r"\text{hyöty}", "middle", GOOD, w=110)
+    f.tex(412, y_loss + 26, r"\text{häviö}", "middle", w=110)
+    return f.svg()
+
+
+def _lamp(f, cx, cy):
+    bulb(f, cx, cy - 6)
+
+
+_ETA = "Energiavirtakuvio mittakaavassa: laite ottaa tehon %s (harmaa nuoli vasemmalla). Oikealle jatkuvat vihreä hyötytehon nuoli ja oranssi häviötehon nuoli; nuolten paksuudet ovat suhteessa tehoihin. "
+
+
+def opt_eta_90():
+    return _eta_option("fy24-e90", _ETA % "60 kW" + "Hyötytehon nuoli on noin yhdeksän kymmenesosaa otetun tehon nuolen paksuudesta ja häviötehon nuoli noin kymmenesosa.", 0.9, _engine, r"60\,\text{kW}")
+
+
+def opt_eta_60():
+    return _eta_option("fy24-e60", _ETA % "60 kW" + "Hyötytehon nuoli on noin kolme viidesosaa otetun tehon nuolen paksuudesta ja häviötehon nuoli noin kaksi viidesosaa.", 0.6, _engine, r"60\,\text{kW}")
+
+
+def opt_eta_25():
+    return _eta_option("fy24-e25", _ETA % "60 kW" + "Hyötytehon nuoli on noin neljäsosa otetun tehon nuolen paksuudesta ja häviötehon nuoli noin kolme neljäsosaa.", 0.25, _engine, r"60\,\text{kW}")
+
+
+def opt_eta_5():
+    return _eta_option("fy24-e5", _ETA % "60 kW" + "Hyötytehon nuoli on hyvin ohut, noin kahdeskymmenesosa otetun tehon nuolen paksuudesta, ja häviötehon nuoli lähes yhtä paksu kuin otetun tehon nuoli.", 0.05, _engine, r"60\,\text{kW}")
+
+
+def opt_lamp_90():
+    return _eta_option("fy24-l90", _ETA % "40 W" + "Hyötytehon nuoli on noin yhdeksän kymmenesosaa otetun tehon nuolen paksuudesta ja häviötehon nuoli noin kymmenesosa.", 0.9, _lamp, r"40\,\text{W}")
+
+
+def opt_lamp_60():
+    return _eta_option("fy24-l60", _ETA % "40 W" + "Hyötytehon nuoli on noin kolme viidesosaa otetun tehon nuolen paksuudesta ja häviötehon nuoli noin kaksi viidesosaa.", 0.6, _lamp, r"40\,\text{W}")
+
+
+def opt_lamp_30():
+    return _eta_option("fy24-l30", _ETA % "40 W" + "Hyötytehon nuoli on noin kolmasosa otetun tehon nuolen paksuudesta ja häviötehon nuoli noin kaksi kolmasosaa.", 0.3, _lamp, r"40\,\text{W}")
+
+
+def opt_lamp_5():
+    return _eta_option("fy24-l5", _ETA % "40 W" + "Hyötytehon nuoli on hyvin ohut, noin kahdeskymmenesosa otetun tehon nuolen paksuudesta, ja häviötehon nuoli lähes yhtä paksu kuin otetun tehon nuoli.", 0.05, _lamp, r"40\,\text{W}")
+
+
+FIGURES = {"hero": hero, "lamp": sankey_lamp, "pair": sankey_pair, "grid": sankey_grid,
+           "opt-eta-90": opt_eta_90, "opt-eta-60": opt_eta_60, "opt-eta-25": opt_eta_25, "opt-eta-5": opt_eta_5,
+           "opt-lamp-90": opt_lamp_90, "opt-lamp-60": opt_lamp_60, "opt-lamp-30": opt_lamp_30, "opt-lamp-5": opt_lamp_5}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "lamp": "reveals: the useful and wasted energy and the efficiency 5 %, printed",
     "pair": "reveals: every power and both efficiencies, printed",
     "grid": "safe: input 240 J labelled, output arrows 2 and 6 squares thick on squared paper, no output values or efficiency",
+    "opt-eta-90": "safe: one option of Ennuste 1 (energy-flow arrows, useful share 90 %), no verdict",
+    "opt-eta-60": "safe: one option of Ennuste 1 (energy-flow arrows, useful share 60 %), no verdict",
+    "opt-eta-25": "safe: one option of Ennuste 1 (energy-flow arrows, useful share 25 %), no verdict",
+    "opt-eta-5": "safe: one option of Ennuste 1 (energy-flow arrows, useful share 5 %), no verdict",
+    "opt-lamp-90": "safe: one option of Ennuste 2 (energy-flow arrows, useful share 90 %), no verdict",
+    "opt-lamp-60": "safe: one option of Ennuste 2 (energy-flow arrows, useful share 60 %), no verdict",
+    "opt-lamp-30": "safe: one option of Ennuste 2 (energy-flow arrows, useful share 30 %), no verdict",
+    "opt-lamp-5": "safe: one option of Ennuste 2 (energy-flow arrows, useful share 5 %), no verdict",
 }
