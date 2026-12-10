@@ -974,4 +974,4 @@ m &= \dfrac{E}{c^2} \\
 
 **Answer:** $10^{-8}\,\text{kg}$. Reasoning: $m = Pt/c^2$.
 
-**Reasonableness:** With $55\ldots65\,\text{W}$ the mass is $1.9\ldots2.3\cdot10^{-8}\,\text{kg}$, always the same order of magnitude, $10^{-8}\,\text{kg}$. Comparison: $2\cdot10^{-8}\,\text{kg}$ is $20\,\mu\text{g}$, about the mass of a dust particle. A year of energy use thus corresponds to a negligible mass, which is why the change of mass is not noticed in everyday energy changes.
+**Reasonableness:** With $55\ldots65\,\text{W}$ the mass is $1.9\ldots2.3\cdot10^{-8}\,\text{kg}$, always the same order of magnitude, $10^{-8}\,\text{kg}$. Comparison: $2\cdot10^{-8}\,\text{kg}$ is $20\,\mu\text{g}$, about the mass of a small grain of sand. A year of energy use thus corresponds to a negligible mass, which is why the change of mass is not noticed in everyday energy changes.

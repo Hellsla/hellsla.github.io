@@ -940,4 +940,4 @@ m &= \dfrac{E}{c^2} \\
 
 **Vastaus:** $10^{-8}\,\text{kg}$. Perustelu: $m = Pt/c^2$.
 
-**Järkevyys:** Teholla $55\ldots65\,\text{W}$ massa on $1{,}9\ldots2{,}3\cdot10^{-8}\,\text{kg}$, aina sama suuruusluokka $10^{-8}\,\text{kg}$. Vertailu: $2\cdot10^{-8}\,\text{kg}$ on $20\,\mu\text{g}$, noin pölyhiukkasen massa. Vuoden energiankulutus vastaa siis mitättömän pientä massaa, ja siksi arkipäivän energiamuutoksissa massan muutosta ei huomaa.
+**Järkevyys:** Teholla $55\ldots65\,\text{W}$ massa on $1{,}9\ldots2{,}3\cdot10^{-8}\,\text{kg}$, aina sama suuruusluokka $10^{-8}\,\text{kg}$. Vertailu: $2\cdot10^{-8}\,\text{kg}$ on $20\,\mu\text{g}$, noin pienen hiekanjyvän massa. Vuoden energiankulutus vastaa siis mitättömän pientä massaa, ja siksi arkipäivän energiamuutoksissa massan muutosta ei huomaa.

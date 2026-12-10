@@ -1,17 +1,18 @@
-VERDICT: PASS
-CONTENT-HASH: a6713c0322ee81f2
-SCOPE: delta md-paragraphs,numbers,reflow,typography,wording from ffb46e541b24ba0a base 64d4935
+VERDICT: FAIL
+CONTENT-HASH: cc7465fe5c5bec2c
 
 ## Blocking
+- exercises/solutions.md:943 — A (quantitative): "$20\,\mu\text{g}$, noin pölyhiukkasen massa" is wrong by orders of magnitude. A dust particle of $10\ldots100\,\mu\text{m}$ has a mass of about $10^{-12}\ldots10^{-9}\,\text{kg}$ ($1\,\text{ng}\ldots1\,\mu\text{g}$). $2\cdot10^{-8}\,\text{kg}$ is the mass of a fine sand grain about $0{,}3\,\text{mm}$ across ($\approx 4\cdot10^{-8}\,\text{kg}$). — Fix: compare with "pienen hiekanjyvän massa" or another object of about $10^{-8}\,\text{kg}$.
 
 ## Polish
-- The round-1 polish items (the answers.py:49 comment 216,6 → 214,7, and the L3-06 tolerance wording) are still open. They were not part of this change.
+- exercises/exercises.json:339 (feedback of the $10^{-11}$ choice) — the feedback gives a year as $3{,}16\cdot10^{7}\,\text{s}$, but the solution uses $3{,}15\cdot10^{7}\,\text{s}$. Use one value in both.
+- Carried over from round 1: the answers.py:49 comment (216,6 → 214,7) and the L3-06 tolerance wording.
 
 ## Checked
-- `git diff a7ec649ae6`: only solutions.md changed. exercises.json and answers.py are unchanged.
-- I compared every field with whitespace normalised. Only the Kaava fields of L3-04 and L3-05 changed. The rest are paragraph splits.
-- L3-04 a): it starts from $Q = (m_\text{alku} - m_\text{loppu})c^2$ with $m_\text{alku} = m_\text{U} + m_\text{n}$ and $m_\text{loppu} = m_\text{Ba} + m_\text{Kr} + 3m_\text{n}$. The simplification to $(m_\text{U} - m_\text{Ba} - m_\text{Kr} - 2m_\text{n})c^2$ is correct.
-- L3-04: the Sijoitus now substitutes into that simplified form ($-2 \cdot 1{,}008665\,\text{u}$). I recomputed $235{,}043930 - 140{,}914411 - 91{,}926156 - 2{,}017330 = 0{,}186033\,\text{u}$, which gives $173{,}29\,\text{MeV}$, as stated.
-- The atomic masses are consistent: the electron counts balance (56 + 36 = 92).
-- L3-05: $E = Lt = \Delta m_\text{a}c^2$ is correct. The mass fraction $f = (4m_\text{H} - m_\text{He})/(4m_\text{H})$ is correct. $\Delta m_\text{a} = f\,m_\text{vety}$ correctly states the meaning of $f$. The reserve $0{,}70\,M$ is unchanged.
-- The hash was a6713c0322ee81f2 at the start and at the end.
+- Delta: only `fy8-10-L2-10` was added. $E = Pt$ and $m = E/c^2$ fit the slot (mass–energy equivalence) and the lesson's notation. Level 2 fits: two steps and a time conversion.
+- Recomputed: $E = 60 \cdot 3{,}15\cdot10^{7} = 1{,}89\cdot10^{9}\,\text{J}$ and $m = 2{,}10\cdot10^{-8}\,\text{kg}$ (2,11·10⁻⁸ with 365 d or 365,25 d). Mantissa below 3, so the decade is $10^{-8}$. The range 55…65 W gives 1,9…2,3·10⁻⁸, the same decade.
+- Distractors recomputed. Wh taken as J: $5{,}26\cdot10^{5}$, $m = 5{,}85\cdot10^{-12}$, decade 10⁻¹¹. $E/c$: $6{,}3$, decade 10¹. $Ec^2$: $1{,}7\cdot10^{26}$, decade 10²⁶. Each feedback names the error correctly. Exactly one choice is correct.
+- The task says "palaa yhtäjaksoisesti vuoden", so the time is the full year, as the solution assumes.
+- The solution solves $m = Pt/c^2$ symbolically first, then the head estimate and then the precise substitution with units.
+- `answers.py` guard `_oom_fy8_10_L2_10` checks the same decades. The script runs and prints the unchanged keys.
+- `reviews.py hash fy8-10 --exercises` gave cc7465fe5c5bec2c at the start and at the end.
