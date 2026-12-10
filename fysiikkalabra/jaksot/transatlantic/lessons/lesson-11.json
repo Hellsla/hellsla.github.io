@@ -1,0 +1,898 @@
+{
+ "file": "transatlantic-lesson-11.html",
+ "nav": "Lesson 11",
+ "title": "Lesson 11 · Space Entrepreneurship",
+ "lead": "Who needs our solution, and why? Look at your Mission Project from the user's side, fill in an Innovation Canvas, count the cost of your materials and give a 60-second pitch.",
+ "blocks": [
+  {
+   "type": "teksti",
+   "id": "question",
+   "title": "Essential question",
+   "text": [
+    "Who needs our solution, and why?"
+   ],
+   "class": "jk-why"
+  },
+  {
+   "type": "kuva",
+   "id": "fig-canvas",
+   "file": "l11-canvas.svg",
+   "size": "small",
+   "alt": "The Innovation Canvas as seven boxes numbered 1 to 7: Problem, User, Solution, Scientific evidence, Costs and resources, Benefits, and Impact on people and environment.",
+   "caption": "Figure 1. The Innovation Canvas has seven boxes. You fill them in today, in this order, for your Mission Project. The drawing is made for this course."
+  },
+  {
+   "type": "lista",
+   "id": "objectives",
+   "title": "Learning objectives",
+   "items": [
+    "say who the user of your Mission Project is, who the customer is, and what problem it solves for them;",
+    "fill in an Innovation Canvas in which every claim has evidence or is marked as a guess;",
+    "work out the cost of your prototype materials with a cost calculator table;",
+    "give a 60-second pitch in English and use feedback to improve it."
+   ],
+   "lead": "By the end of this lesson you can:"
+  },
+  {
+   "type": "kappale",
+   "id": "question-2",
+   "text": "Today you look at your Mission Project from the outside, through the eyes of a person who might use it. The lesson takes $75\\,\\text{min}$: $20\\,\\text{min}$ of input (this part of the page), then $40\\,\\text{min}$ of work and $15\\,\\text{min}$ of wrap-up. An idea is useful only if someone needs it. Engineers and entrepreneurs ask that question early, so they can change the design while changing it is still cheap."
+  },
+  {
+   "type": "lista",
+   "id": "activities",
+   "title": "Today's activities",
+   "items": [
+    "Read how technology made for space is used on Earth, and who uses it ($8\\,\\text{min}$).",
+    "Read about users, customers, value, costs and impact ($8\\,\\text{min}$).",
+    "Look at the cost calculator and the pitch frames ($4\\,\\text{min}$)."
+   ],
+   "lead": "Input · $20\\,\\text{min}$. Your task for this part: decide who your user is and what they need.",
+   "ordered": true,
+   "class": "jk-phases",
+   "list_class": "jk-strip"
+  },
+  {
+   "type": "lista",
+   "id": "concepts",
+   "title": "Key concepts",
+   "items": [
+    "A spin-off is a technology made for one job, often in space, that is later used for another job on Earth.",
+    "The user is the person who uses the solution. The customer is the person or group who pays for it. They can be different.",
+    "A value proposition says what the user gains, in one sentence.",
+    "Cost is the money you spend. Resources are also time, tools and help.",
+    "Scientific evidence is a measurement or a result from a test. A guess is not evidence, and the canvas should say which is which.",
+    "A solution can be commercial (someone pays for it) or non-commercial (it helps without being sold). Both can have a large impact.",
+    "Impact is what changes for people and for the environment, good and bad."
+   ],
+   "lead": "Seven ideas carry the lesson.",
+   "open": false
+  },
+  {
+   "type": "taulukko",
+   "id": "vocabulary",
+   "title": "Key vocabulary",
+   "caption": "Key words of the lesson with a meaning and an example sentence",
+   "head": [
+    "Word",
+    "What it means",
+    "Example"
+   ],
+   "rows": [
+    [
+     "spin-off",
+     "a technology used for a new purpose after it was made for another",
+     "A tool for Mars became a tool for a brewery."
+    ],
+    [
+     "user",
+     "the person who uses the solution",
+     "The user of a logger is the gardener."
+    ],
+    [
+     "customer",
+     "the person or group who pays",
+     "The school is the customer."
+    ],
+    [
+     "need",
+     "something a person must have or wants solved",
+     "The need is to know when plants are too cold."
+    ],
+    [
+     "value proposition",
+     "what the user gains, said in one sentence",
+     "Our logger tells you when to cover the plants."
+    ],
+    [
+     "cost",
+     "money spent to make or run something",
+     "The cost of the parts is $21.00\\,\\text{EUR}$."
+    ],
+    [
+     "resource",
+     "something you use: money, time, tools, materials, help",
+     "Our biggest resource is two lessons of time."
+    ],
+    [
+     "benefit",
+     "a good result for the user or others",
+     "A benefit is fewer lost plants."
+    ],
+    [
+     "impact",
+     "the change a solution makes to people and the environment",
+     "The impact on the environment is less waste."
+    ],
+    [
+     "sustainable",
+     "able to continue without using up resources or harming nature",
+     "A sustainable design lasts a long time."
+    ],
+    [
+     "pitch",
+     "a short talk that explains an idea and asks for support",
+     "I give a 60-second pitch."
+    ]
+   ],
+   "open": false
+  },
+  {
+   "type": "teksti",
+   "id": "spinoff",
+   "title": "Space technology that works on Earth",
+   "text": [
+    "NASA keeps a record of technology that began in space work and is now used on Earth. It calls these spin-offs. NASA reports that it has profiled more than $2{,}400$ spin-offs since $1976$. A spin-off starts with a need in space. Then someone sees that people on Earth have a similar need.",
+    "Example 1: Mars technology in a brewery. In the 1990s NASA's Johnson Space Center paid a company to build systems that make resources on Mars, for example by capturing carbon dioxide from the Martian air and combining it with hydrogen to make water and methane. The systems were small, efficient and automatic. A company saw that a brewery also makes carbon dioxide and could capture it, clean it and use it again for the bubbles in the drink. NASA reports that breweries and several other industries now use the technology.",
+    "Example 2: a satellite method for ancient art. A method for making the differences between colours in a picture stronger was first used on satellite images. Today it helps archaeologists see paintings that are too faded for the eye. NASA reports that it helped to find about $200$ paintings in one ancient temple complex."
+   ]
+  },
+  {
+   "type": "taulukko",
+   "id": "spin-table",
+   "title": "Two spin-offs compared",
+   "caption": "From a space need to a use on Earth; the facts are from the NASA pages in Sources",
+   "head": [
+    "",
+    "Mars technology",
+    "Picture method"
+   ],
+   "rows": [
+    [
+     "Need in space",
+     "Make water and fuel from the Martian air",
+     "Read more detail from satellite images"
+    ],
+    [
+     "Use on Earth",
+     "Capture and reuse carbon dioxide in a brewery",
+     "See faded paintings in ancient sites"
+    ],
+    [
+     "User",
+     "People who run breweries and other plants",
+     "Archaeologists"
+    ],
+    [
+     "Kind",
+     "Commercial: the equipment is sold",
+     "Research in archaeology"
+    ]
+   ],
+   "lead": "The two stories solve different problems, but they start in the same way: someone sees a need."
+  },
+  {
+   "type": "teksti",
+   "id": "user",
+   "title": "User, customer and value",
+   "text": [
+    "Ask first: who has the problem? That person is the user. The customer is the one who pays, and sometimes it is another person. A school may pay for a sensor that students use. A solution fails if it solves a problem nobody has, or if the user does not want it. So talk to the user before you build more.",
+    "Then write the value proposition in one sentence: what does the user gain? A frame: “For [user] who [problem], our [solution] gives [benefit], because [evidence].” Use a number from your own test when you have one.",
+    "Some solutions are sold and some are not. Commercial means that customers pay and the income pays for the work. Non-commercial means the aim is the benefit itself, for example a school project, a public service or a free program. Decide which kind your project is."
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "costs",
+   "title": "Costs and resources",
+   "text": [
+    "Every solution costs something. The cost of the prototype materials is the sum of the cost of each part. If part $i$ costs $p_i$ each and you need $n_i$ of them, then the cost $C$ of the whole is:"
+   ]
+  },
+  {
+   "type": "kappale",
+   "id": "cost-f",
+   "text": "$$C=\\sum_i n_i\\,p_i$$"
+  },
+  {
+   "type": "kappale",
+   "id": "cost-2",
+   "text": "Here $\\sum_i$ means that you add the terms for every part $i$ in your list. Time, tools and help from others are resources too. Count them, even if they cost no money. A cost calculator is only a table, and its numbers are only as good as the prices you check."
+  },
+  {
+   "type": "teksti",
+   "id": "impact",
+   "title": "Impact on people and the environment",
+   "text": [
+    "Every solution changes something. Ask four questions: What does it do for the user? Who else is affected? What material and energy does it use to make and to run? What happens to it when it is no longer needed? A better answer to the last two questions makes the solution more sustainable. Write both good and bad effects. A canvas that lists only good effects is not honest."
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "cultures",
+   "title": "Different places, different habits?",
+   "text": [
+    "The Finnish and the American school may start a project in different ways. This page makes no claim about either. Instead, collect facts from your own team and from your partner team and compare them. Three questions to ask: Who helps a student who has an idea? How do students pay for parts? How do they show the result to other people? Write the answers down as answers, not as general rules."
+   ]
+  },
+  {
+   "type": "taulukko",
+   "id": "language",
+   "title": "English for entrepreneurship",
+   "caption": "Sentence frames for the canvas and the pitch",
+   "head": [
+    "Purpose",
+    "Frame"
+   ],
+   "rows": [
+    [
+     "Name the problem",
+     "“[User] has a problem: …”"
+    ],
+    [
+     "Say the value",
+     "“For [user] who …, our [solution] gives …”"
+    ],
+    [
+     "Give evidence",
+     "“In our test, the mean was … and the range was … .”"
+    ],
+    [
+     "Say a guess is a guess",
+     "“We have not tested this yet, so it is a guess.”"
+    ],
+    [
+     "Give the cost",
+     "“The materials cost … for one prototype.”"
+    ],
+    [
+     "Ask for feedback",
+     "“What was clear? What would you change?”"
+    ]
+   ],
+   "open": false,
+   "lead": "Use these frames in your canvas and in your pitch."
+  },
+  {
+   "type": "lista",
+   "id": "work-activities",
+   "title": "Today's activities, part 2: work",
+   "items": [
+    "Look at your Mission Project from the user's side and write down what you know and what you guess ($8\\,\\text{min}$).",
+    "Fill in the Innovation Canvas ($12\\,\\text{min}$).",
+    "Fill in the cost calculator ($8\\,\\text{min}$).",
+    "Write your $60$-second pitch and give it once in pairs ($12\\,\\text{min}$)."
+   ],
+   "lead": "Work · $40\\,\\text{min}$. Your task for this part: find out who needs your Mission Project, and say it in $60\\,\\text{s}$.",
+   "ordered": true,
+   "class": "jk-phases",
+   "list_class": "jk-strip"
+  },
+  {
+   "type": "teksti",
+   "id": "predict",
+   "title": "Predict first",
+   "text": [
+    "Before you start, write one sentence: “I think the user of our project is [who], and the biggest thing they need is [what].” At the end of the lesson, check whether your answer changed. A changed answer is a good sign: you learned something about your user."
+   ]
+  },
+  {
+   "type": "lista",
+   "id": "safety",
+   "title": "Before you start",
+   "items": [
+    "This lesson needs no tools or materials. If you want to look at a part or a prototype, use only what you built earlier, with the supply and the rules your teacher gave you.",
+    "Ask only classmates and your teacher about their needs. Do not write names down, and do not ask for personal details.",
+    "Check prices in your school's list or with your teacher. Do not buy anything because of this page.",
+    "Follow the safety rules of your school. If you are not sure, ask before you start."
+   ],
+   "lead": "Read this first. Today is a desk lesson."
+  },
+  {
+   "type": "teksti",
+   "id": "step1",
+   "title": "Step 1 · The user's side",
+   "text": [
+    "Write down four lines about your Mission Project: who might use it, what problem it solves for them, what you know about this from your own tests, and what you only guess. Ask two classmates the question: “Would you use this, and what would stop you?” Write their answers without names. Their answers are opinions, not data, but they show you what to check next."
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "step2",
+   "title": "Step 2 · Fill in the Innovation Canvas",
+   "text": [
+    "Copy the table below into your notebook and fill in the seven rows in order. Keep each answer to one or two sentences. In the evidence row, write a measured result from your Lesson 2, 7 or 8 tests, with its unit. If you have no evidence yet, write “guess” and what test would give it. The example row is only an example for a made-up project."
+   ]
+  },
+  {
+   "type": "taulukko",
+   "id": "canvas",
+   "title": "Innovation Canvas",
+   "caption": "The seven rows with a question and an example for an example project: a low-cost temperature logger for a school greenhouse",
+   "head": [
+    "Box",
+    "Question",
+    "Example (made up)"
+   ],
+   "rows": [
+    [
+     "1 Problem",
+     "What goes wrong, and for whom?",
+     "Plants in a school greenhouse freeze on cold nights and nobody notices."
+    ],
+    [
+     "2 User",
+     "Who has this problem? Who pays?",
+     "User: the student gardeners. Customer: the school."
+    ],
+    [
+     "3 Solution",
+     "What does it do, in one sentence?",
+     "A logger that records the temperature every $10\\,\\text{min}$ and shows the lowest value of the night."
+    ],
+    [
+     "4 Scientific evidence",
+     "What has been measured? What is a guess?",
+     "Test: the logger followed a thermometer within $0.5\\,\\text{K}$ in five tries (example). Guess: it works outside in the cold."
+    ],
+    [
+     "5 Costs and resources",
+     "What do the materials cost? What else is needed?",
+     "Parts $21.00\\,\\text{EUR}$ (see the cost calculator), plus two lessons of time."
+    ],
+    [
+     "6 Benefits",
+     "What does the user gain?",
+     "Fewer lost plants; the gardeners know when to cover them."
+    ],
+    [
+     "7 Impact on people and environment",
+     "Who else is affected? What about material and energy?",
+     "Less waste of plants. Uses a small battery; electronics must be recycled at the end."
+    ]
+   ],
+   "lead": "Copy the first two columns into your notebook and write your own third column."
+  },
+  {
+   "type": "teksti",
+   "id": "step3",
+   "title": "Step 3 · The cost calculator",
+   "text": [
+    "List every part of your prototype in the first column of the table below. Take the prices from your school's list or from your teacher. Multiply each quantity by its price and add the costs. Mark a price that you do not know as “guess”. The example uses made-up prices for the greenhouse logger."
+   ]
+  },
+  {
+   "type": "taulukko",
+   "id": "calc",
+   "title": "Cost calculator",
+   "caption": "Example with made-up prices; the cost of a row is the quantity times the price each",
+   "head": [
+    "Part",
+    "Quantity",
+    "Price each",
+    "Cost"
+   ],
+   "rows": [
+    [
+     "Microcontroller board",
+     "$1$",
+     "$12.00\\,\\text{EUR}$",
+     "$12.00\\,\\text{EUR}$"
+    ],
+    [
+     "Temperature sensor",
+     "$1$",
+     "$3.50\\,\\text{EUR}$",
+     "$3.50\\,\\text{EUR}$"
+    ],
+    [
+     "Wires and connectors",
+     "$1$",
+     "$2.00\\,\\text{EUR}$",
+     "$2.00\\,\\text{EUR}$"
+    ],
+    [
+     "USB cable",
+     "$1$",
+     "$2.50\\,\\text{EUR}$",
+     "$2.50\\,\\text{EUR}$"
+    ],
+    [
+     "Box",
+     "$1$",
+     "$1.00\\,\\text{EUR}$",
+     "$1.00\\,\\text{EUR}$"
+    ],
+    [
+     "Total",
+     "$5$",
+     "–",
+     "$21.00\\,\\text{EUR}$"
+    ]
+   ],
+   "lead": "Make the same table for your own project. Add a row for each part."
+  },
+  {
+   "type": "teksti",
+   "id": "step4",
+   "title": "Step 4 · Write and give your 60-second pitch",
+   "text": [
+    "A pitch is a short talk that makes someone want to hear more. In $60\\,\\text{s}$ you can say about $120$ words, so keep it short. Use five parts: the user and the problem, your solution, the evidence, the cost, and the benefit. Take one sentence from each of your canvas boxes. Write for $5\\,\\text{min}$ and read it aloud once.",
+    "Then pitch in pairs for $60\\,\\text{s}$ each. The listener gives feedback: one thing that was clear and one thing to improve. You improve the pitch once, in the wrap-up. This is a first version. Lesson 15 uses the pitch again."
+   ]
+  },
+  {
+   "type": "lista",
+   "id": "further",
+   "title": "Go further (optional)",
+   "items": [
+    "Find one more spin-off in the NASA pages and say who its user is.",
+    "Write a second value proposition for a different user of your project. Does the canvas change?",
+    "Make a second cost calculator for ten copies. Which costs get smaller per copy, and which stay the same?"
+   ],
+   "lead": "If you finish early, choose one.",
+   "open": false
+  },
+  {
+   "type": "teksti",
+   "id": "challenge",
+   "title": "Engineering challenge: pitch to a critical listener",
+   "text": [
+    "Pair up with a team that has a different Mission Project. One of you plays a critical listener who asks three questions: “Who needs this?”, “How do you know it works?” and “What does it cost?” The pitcher answers using the canvas only. Then swap roles. The pitcher is allowed to say “we do not know yet, and this is how we find out”. That answer is better than an invented one."
+   ]
+  },
+  {
+   "type": "taulukko",
+   "id": "challenge-criteria",
+   "title": "What a good pitch shows",
+   "caption": "Criteria for the pitch and the canvas",
+   "head": [
+    "Part",
+    "What to show"
+   ],
+   "rows": [
+    [
+     "User",
+     "A named kind of user (not “everybody”) and a real problem"
+    ],
+    [
+     "Evidence",
+     "At least one measured result with a unit, and a clear line between evidence and guess"
+    ],
+    [
+     "Cost",
+     "A total for the prototype materials, and what else is needed"
+    ],
+    [
+     "Impact",
+     "One good and one bad effect on people or the environment"
+    ],
+    [
+     "Delivery",
+     "About $60\\,\\text{s}$, clear voice, no reading word for word"
+    ]
+   ],
+   "open": false
+  },
+  {
+   "type": "lista",
+   "id": "challenge-steps",
+   "title": "Challenge steps",
+   "items": [
+    "Pitch to the listener for $60\\,\\text{s}$ and answer the three questions.",
+    "Write down the question you could not answer well.",
+    "Change one row of the canvas so that the answer is better."
+   ],
+   "lead": "Do this only if your pitch is finished early; otherwise do it at the start of the next lesson.",
+   "ordered": true
+  },
+  {
+   "type": "teksti",
+   "id": "ex1",
+   "title": "Exercise 1 · Level 1",
+   "text": [
+    "A team builds a prototype from three sensors at $2.40\\,\\text{EUR}$ each, one board at $9.80\\,\\text{EUR}$ and two cables at $1.25\\,\\text{EUR}$ each. What is the total cost of the materials?"
+   ],
+   "lead": "Write your work in your notebook, symbols first and then numbers with units. Open a solution only after you have tried."
+  },
+  {
+   "type": "avattava",
+   "id": "sol-ex1",
+   "summary": "Show solution to exercise 1",
+   "blocks": [
+    {
+     "type": "teksti",
+     "text": [
+      "Given: $3$ sensors at $2.40\\,\\text{EUR}$, $1$ board at $9.80\\,\\text{EUR}$, $2$ cables at $1.25\\,\\text{EUR}$. Asked: the total cost $C$.",
+      "Principle: the cost is the sum of quantity times price for every part. No unit conversion is needed."
+     ]
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}C&=\\sum_i n_i p_i\\\\&=3\\cdot2.40\\,\\text{EUR}\\\\&\\quad+1\\cdot9.80\\,\\text{EUR}\\\\&\\quad+2\\cdot1.25\\,\\text{EUR}\\\\&=19.50\\,\\text{EUR}\\end{aligned}$$"
+    },
+    {
+     "type": "teksti",
+     "text": [
+      "Answer: the materials cost $19.50\\,\\text{EUR}$, with the same number of decimals as the prices. Check: the board is about half of the total and the rest is small parts, so about $20\\,\\text{EUR}$ is reasonable."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "ex2",
+   "title": "Exercise 2 · Level 2",
+   "text": [
+    "A team makes a small batch of one device. The set-up costs a fixed $60\\,\\text{EUR}$ however many they make. The materials for each device cost $8\\,\\text{EUR}$. What is the cost per device for a batch of $10$, and for a batch of $40$? Why is the cost per device lower for the larger batch?"
+   ]
+  },
+  {
+   "type": "avattava",
+   "id": "sol-ex2",
+   "summary": "Show solution to exercise 2",
+   "blocks": [
+    {
+     "type": "teksti",
+     "text": [
+      "Given: fixed cost $F=60\\,\\text{EUR}$, variable cost $V=8\\,\\text{EUR}$ per device, batches $n=10$ and $n=40$. Asked: the cost per device $c$.",
+      "Principle: the total cost is $F+nV$. The cost per device is the total divided by the number of devices."
+     ]
+    },
+    {
+     "type": "kappale",
+     "text": "$$c=\\frac{F+nV}{n}=\\frac{F}{n}+V$$"
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}c_{10}&=\\frac{60\\,\\text{EUR}}{10}+8\\,\\text{EUR}=14\\,\\text{EUR}\\\\c_{40}&=\\frac{60\\,\\text{EUR}}{40}+8\\,\\text{EUR}=9.5\\,\\text{EUR}\\end{aligned}$$"
+    },
+    {
+     "type": "teksti",
+     "text": [
+      "Answer: $14\\,\\text{EUR}$ for a batch of $10$ and $9.5\\,\\text{EUR}$ for a batch of $40$. The fixed cost is shared by more devices, so its part of each device gets smaller, but the cost of the materials stays $8\\,\\text{EUR}$. Check: the cost per device is always above $8\\,\\text{EUR}$ and gets closer to it for large $n$."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "ex3",
+   "title": "Exercise 3 · Level 2",
+   "text": [
+    "A small heater in a greenhouse model uses $15\\,\\text{W}$. It runs for $8\\,\\text{h}$ every day for $30$ days. One kilowatt-hour of electricity costs $0.15\\,\\text{EUR}$ (example price). What is the cost of the electricity?"
+   ]
+  },
+  {
+   "type": "avattava",
+   "id": "sol-ex3",
+   "summary": "Show solution to exercise 3",
+   "blocks": [
+    {
+     "type": "teksti",
+     "text": [
+      "Given: $P=15\\,\\text{W}$, running time $t=30\\cdot8\\,\\text{h}=240\\,\\text{h}$, price $0.15\\,\\text{EUR}$ per $\\text{kWh}$. Asked: the cost $C$.",
+      "Principle: the energy used is $E=Pt$. The cost is the energy in kWh times the price per kWh. Units: $1\\,\\text{kWh}=1000\\,\\text{W}\\cdot\\text{h}$, so $15\\,\\text{W}=0.015\\,\\text{kW}$."
+     ]
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}E&=Pt\\\\&=0.015\\,\\text{kW}\\cdot240\\,\\text{h}\\\\&=3.6\\,\\text{kWh}\\end{aligned}$$"
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}C&=E\\cdot\\text{price}\\\\&=3.6\\,\\text{kWh}\\cdot0.15\\,\\text{EUR/kWh}\\\\&=0.54\\,\\text{EUR}\\end{aligned}$$"
+    },
+    {
+     "type": "teksti",
+     "text": [
+      "Answer: the electricity costs $0.54\\,\\text{EUR}$, two significant figures as the price has. The running time is set by the task, so it does not limit the answer. Check: $15\\,\\text{W}$ is a small power, so a month of use costs less than one euro."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "ex4",
+   "title": "Exercise 4 · Level 2",
+   "text": [
+    "A team changes its design so that the casing uses $150\\,\\text{g}$ of plastic instead of $200\\,\\text{g}$. The plastic costs $0.030\\,\\text{EUR}$ per gram (example price). By what percentage does the mass fall, and how much money is saved on each casing?"
+   ]
+  },
+  {
+   "type": "avattava",
+   "id": "sol-ex4",
+   "summary": "Show solution to exercise 4",
+   "blocks": [
+    {
+     "type": "teksti",
+     "text": [
+      "Given: old mass $m_1=200\\,\\text{g}$, new mass $m_2=150\\,\\text{g}$, price $0.030\\,\\text{EUR/g}$. Asked: the percentage fall in mass and the saving $S$ per casing.",
+      "Principle: the fall as a percentage is the change divided by the old value. The saving is the mass saved times the price per gram."
+     ]
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}\\frac{m_1-m_2}{m_1}&=\\frac{200\\,\\text{g}-150\\,\\text{g}}{200\\,\\text{g}}\\\\&=0.25=25\\,\\%\\end{aligned}$$"
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}S&=(m_1-m_2)\\cdot\\text{price}\\\\&=50\\,\\text{g}\\cdot0.030\\,\\text{EUR/g}\\\\&=1.5\\,\\text{EUR}\\end{aligned}$$"
+    },
+    {
+     "type": "teksti",
+     "text": [
+      "Answer: the mass falls by $25\\,\\%$ and each casing is $1.5\\,\\text{EUR}$ cheaper. Check: a quarter of $200\\,\\text{g}$ is $50\\,\\text{g}$, and $50\\,\\text{g}$ at about $3$ cents per gram is about $1.5\\,\\text{EUR}$. Less plastic is also less material to make and to throw away."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "ex5",
+   "title": "Exercise 5 · Level 1",
+   "text": [
+    "A team designs a cheap soil-moisture sensor for school gardens. The school buys the sensors from the team. Students read them every day, and the food from the garden is eaten in the school kitchen. Who is the user? Who is the customer? Name one other group that gains. Is the project commercial or non-commercial?"
+   ]
+  },
+  {
+   "type": "avattava",
+   "id": "sol-ex5",
+   "summary": "Show solution to exercise 5",
+   "blocks": [
+    {
+     "type": "teksti",
+     "text": [
+      "Principle: the user uses the solution, the customer pays for it, and others may gain without doing either.",
+      "The user is the students who read the sensors. The customer is the school, which buys them. The kitchen staff and everyone who eats the food gain from healthier plants. A good answer names one such group.",
+      "The team sells the sensors, so its project is commercial. If the team gave the design away free, it would be non-commercial. Check: each answer names a different role, and the user and the customer are not the same."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "ex6",
+   "title": "Exercise 6 · Level 3",
+   "text": [
+    "Design A costs $40\\,\\text{EUR}$, lasts $4$ years and has a mass of $300\\,\\text{g}$; its lifetime was measured in a long test. Design B costs $26\\,\\text{EUR}$, lasts $2$ years and has a mass of $160\\,\\text{g}$; its lifetime is only a guess. Find the cost per year and the mass per year of each. Which design do you recommend? Say which number you trust less, and what else you would want to know."
+   ]
+  },
+  {
+   "type": "avattava",
+   "id": "sol-ex6",
+   "summary": "Show solution to exercise 6",
+   "blocks": [
+    {
+     "type": "teksti",
+     "text": [
+      "Given: A: $40\\,\\text{EUR}$, $4\\,\\text{a}$, $300\\,\\text{g}$. B: $26\\,\\text{EUR}$, $2\\,\\text{a}$, $160\\,\\text{g}$. Asked: cost per year and mass per year of each.",
+      "Principle: divide the cost, and the mass, by the lifetime. No unit conversion is needed."
+     ]
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}\\text{A:}\\quad\\frac{40\\,\\text{EUR}}{4\\,\\text{a}}&=10\\,\\text{EUR/a}\\\\\\frac{300\\,\\text{g}}{4\\,\\text{a}}&=75\\,\\text{g/a}\\end{aligned}$$"
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}\\text{B:}\\quad\\frac{26\\,\\text{EUR}}{2\\,\\text{a}}&=13\\,\\text{EUR/a}\\\\\\frac{160\\,\\text{g}}{2\\,\\text{a}}&=80\\,\\text{g/a}\\end{aligned}$$"
+    },
+    {
+     "type": "teksti",
+     "text": [
+      "Answer: A costs $10\\,\\text{EUR}$ per year and uses $75\\,\\text{g}$ per year. B costs $13\\,\\text{EUR}$ per year and uses $80\\,\\text{g}$ per year. A is better on both, even though B is cheaper to buy.",
+      "I recommend A if the customer can pay $40\\,\\text{EUR}$ at once. B's lifetime is a guess, so its numbers are less certain than A's. I would also want to know what happens to each design when it is thrown away, and whether a user would prefer to pay less now. Check: the yearly numbers are the totals divided by $4$ and by $2$, which gives $10$ and $13$."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "lista",
+   "id": "wrapup",
+   "title": "Wrap-up: Mission Log entry",
+   "items": [
+    "Who is the user of our project, and what problem do we solve for them? Two sentences. Did this change your prediction?",
+    "What is our evidence, and what is still a guess? One sentence each, with a number and a unit for the evidence.",
+    "What do the prototype materials cost, and what is the one thing we change after the feedback on our pitch? One sentence."
+   ],
+   "lead": "$8\\,\\text{min}$, then the check yourself ($4\\,\\text{min}$) and one improvement of your pitch, shown to your partner ($3\\,\\text{min}$). Write your entry in your notebook. Keep your canvas, cost table and pitch with it. Nothing on this page saves or sends what you write.",
+   "ordered": true
+  },
+  {
+   "type": "lista",
+   "id": "exit",
+   "title": "Check yourself",
+   "items": [
+    "A school buys a sensor and students use it. Who is the user and who is the customer?",
+    "A prototype needs $4$ parts at $2.50\\,\\text{EUR}$ and $1$ part at $6.00\\,\\text{EUR}$. What is the cost?",
+    "Why should the evidence box of the canvas hold a measurement, not an opinion?"
+   ],
+   "lead": "Answer in your notebook in one sentence each, then open the answers ($4\\,\\text{min}$).",
+   "ordered": true
+  },
+  {
+   "type": "avattava",
+   "id": "sol-check",
+   "summary": "Show answers to the check questions",
+   "blocks": [
+    {
+     "type": "teksti",
+     "text": [
+      "1. The students are the users. The school is the customer, because it pays.",
+      "2. Quantity times price for each part, added together:"
+     ]
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}C&=4\\cdot2.50\\,\\text{EUR}+1\\cdot6.00\\,\\text{EUR}\\\\&=10.00\\,\\text{EUR}+6.00\\,\\text{EUR}\\\\&=16.00\\,\\text{EUR}\\end{aligned}$$"
+    },
+    {
+     "type": "teksti",
+     "text": [
+      "3. An opinion can be wrong and cannot be checked by someone else. A measurement with a unit can be repeated, so a listener can trust it, and a missing measurement shows what to test next."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "project",
+   "title": "How this lesson feeds your project",
+   "text": [
+    "The canvas, the cost table and the pitch are documents of your Mission Project. The pitch is the first version of the talk that you give at the end of the course, and the canvas is the base for the magazine feature about your project. A weakness that you found today, such as a guess in the evidence box, is a good thing to test in Lesson 12."
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "next",
+   "title": "Next steps",
+   "text": [
+    "In Lesson 12 you read feedback from your partner team, list the weaknesses of your first prototype, change the design and test again. Bring your canvas and your list of guesses. Then choose the guess that matters most for your user."
+   ]
+  },
+  {
+   "type": "linkit",
+   "id": "sources",
+   "title": "Sources",
+   "lead": "The NASA statements in the text are read from these pages: the number of spin-offs from the first, the Mars technology and the breweries from the second, the picture method from the third. The prices, the lifetimes, the masses and the canvas example are made-up examples for practice. No constant from the MAFY tables is used.",
+   "links": [
+    {
+     "title": "NASA: Technology Transfer and Spinoffs",
+     "url": "https://www.nasa.gov/space-technology-mission-directorate/technology-transfer-spinoffs/"
+    },
+    {
+     "title": "NASA: NASA's Machines for Mars Make Beer Bubbly",
+     "url": "https://www.nasa.gov/technology/tech-transfer-spinoffs/nasas-machines-for-mars-make-beer-bubbly/"
+    },
+    {
+     "title": "NASA: NASA Technique for Manipulating Satellite Photos Now Reveals Ancient Images",
+     "url": "https://www.nasa.gov/technology/tech-transfer-spinoffs/nasa-technique-for-manipulating-satellite-photos-now-reveals-ancient-images/"
+    }
+   ]
+  }
+ ],
+ "stages": [
+  {
+   "id": "start",
+   "title": "Start",
+   "blocks": [
+    "question",
+    {
+     "beside": [
+      "fig-canvas",
+      "objectives"
+     ]
+    },
+    "question-2",
+    "activities",
+    "concepts"
+   ]
+  },
+  {
+   "id": "learn",
+   "title": "Learn",
+   "blocks": [
+    "vocabulary",
+    "spinoff",
+    "spin-table",
+    "user",
+    "costs",
+    "cost-f",
+    "cost-2",
+    "impact",
+    "cultures",
+    "language"
+   ]
+  },
+  {
+   "id": "investigate",
+   "title": "Investigate",
+   "blocks": [
+    "work-activities",
+    "predict",
+    "safety",
+    "step1",
+    "step2",
+    "canvas",
+    "step3",
+    "calc",
+    "step4",
+    "further"
+   ]
+  },
+  {
+   "id": "challenge",
+   "title": "Challenge",
+   "blocks": [
+    "challenge",
+    "challenge-criteria",
+    "challenge-steps"
+   ]
+  },
+  {
+   "id": "exercises",
+   "title": "Exercises",
+   "blocks": [
+    {
+     "task": [
+      "ex1",
+      "sol-ex1"
+     ]
+    },
+    {
+     "task": [
+      "ex2",
+      "sol-ex2"
+     ]
+    },
+    {
+     "task": [
+      "ex3",
+      "sol-ex3"
+     ]
+    },
+    {
+     "task": [
+      "ex4",
+      "sol-ex4"
+     ]
+    },
+    {
+     "task": [
+      "ex5",
+      "sol-ex5"
+     ]
+    },
+    {
+     "task": [
+      "ex6",
+      "sol-ex6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wrap-up",
+   "title": "Wrap-up",
+   "blocks": [
+    "wrapup",
+    "exit",
+    "sol-check",
+    "project",
+    "next",
+    "sources"
+   ]
+  }
+ ]
+}
