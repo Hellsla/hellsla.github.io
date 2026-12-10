@@ -394,6 +394,57 @@
       "answer": 0.14,
       "unit": "1/h",
       "tolerance": 0.03
+    },
+    {
+      "id": "fy8-9-L2-11",
+      "level": 2,
+      "text": "An adult body contains about $140\\,\\text{g}$ of potassium. Of natural potassium, $0.0117\\,\\%$ is the radioactive isotope K-40, whose half-life is $1.25\\cdot10^{9}\\,\\text{a}$. The molar mass of potassium is $39.1\\,\\text{g/mol}$. Estimate in your head the order of magnitude of the activity of K-40 in the body in becquerels.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{4}\\,\\text{Bq}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{4}\\,\\text{Bq}$",
+          "feedback": "Correct: the number of K-40 nuclei is $N = 2.5\\cdot10^{20}$, the decay constant is $\\lambda = 1.76\\cdot10^{-17}\\,\\text{s}^{-1}$ and $A = \\lambda N = 4.4\\cdot10^{3}\\,\\text{Bq}$. The factor 4.4 is above $3$, so the order of magnitude is $10^{4}\\,\\text{Bq}$.",
+          "correct": true
+        },
+        {
+          "text": "$10^{6}\\,\\text{Bq}$",
+          "feedback": "This comes from inserting the percentage $0.0117\\,\\%$ as the factor $0.0117$. The right factor is $0.0117/100 = 1.17\\cdot10^{-4}$, so there are a hundred times fewer nuclei and the activity is $4.4\\cdot10^{3}\\,\\text{Bq}$."
+        },
+        {
+          "text": "$10^{8}\\,\\text{Bq}$",
+          "feedback": "This comes from counting all potassium atoms as radioactive: $N = 2.2\\cdot10^{24}$ and $A = 3.8\\cdot10^{7}\\,\\text{Bq}$. K-40 is only $0.0117\\,\\%$ of potassium, about one atom in $8500$."
+        },
+        {
+          "text": "$10^{11}\\,\\text{Bq}$",
+          "feedback": "This comes from inserting the half-life $1.25\\cdot10^{9}\\,\\text{a}$ in years: $A = 1.4\\cdot10^{11}$ decays per year is read as becquerels. A becquerel is one decay per second, and a year has $3.156\\cdot10^{7}\\,\\text{s}$."
+        }
+      ],
+      "reason_prompt": "Which reasoning produces your answer?",
+      "reasons": [
+        {
+          "text": "The number of nuclei $N$ comes from the mass and the molar mass. The activity is $A = \\lambda N$ with $\\lambda = \\ln 2/T_{1/2}$, when the half-life is in seconds.",
+          "feedback": "Correct: $N = 2.5\\cdot10^{20}$, $\\lambda = 1.76\\cdot10^{-17}\\,\\text{s}^{-1}$ and $A = 4.4\\cdot10^{3}\\,\\text{Bq}$, so the order of magnitude is $10^{4}\\,\\text{Bq}$.",
+          "correct": true
+        },
+        {
+          "text": "All potassium atoms are radioactive, so $N$ is the number of all potassium atoms.",
+          "feedback": "Only $0.0117\\,\\%$ of potassium is radioactive K-40. Counting all atoms would give $3.8\\cdot10^{7}\\,\\text{Bq}$, about $8500$ times too much."
+        },
+        {
+          "text": "The half-life $1.25\\cdot10^{9}$ can be inserted in years because a becquerel is decays per unit of time.",
+          "feedback": "A becquerel is one decay per second: $1\\,\\text{Bq} = 1\\,\\text{s}^{-1}$. The $1.4\\cdot10^{11}$ decays per year found with years is $4.4\\cdot10^{3}$ decays per second, because a year has $3.156\\cdot10^{7}\\,\\text{s}$."
+        },
+        {
+          "text": "The percentage $0.0117\\,\\%$ is inserted as the factor $0.0117$.",
+          "feedback": "A percent means a hundredth: $0.0117\\,\\% = 1.17\\cdot10^{-4}$. With the factor $0.0117$ there would be a hundred times too many nuclei and the activity would be $4.4\\cdot10^{5}\\,\\text{Bq}$."
+        }
+      ]
     }
   ],
   "level3": [

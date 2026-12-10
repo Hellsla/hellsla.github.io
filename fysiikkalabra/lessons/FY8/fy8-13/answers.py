@@ -42,4 +42,18 @@ a["fy8-13-L2-09"] = 0.10 * 8760 / 1000             # aineisto STUK-A263 (2020): 
 # Figure tasks on fy8-13/vaimennus (80 µSv/h at d = 0, d½ = 5,0 cm read from the graph)
 a["fy8-13-L2-10"] = 80.0 * 0.5 ** (12 / 5.0)           # behind 12 cm: 80 · 0,5^2,4 = 15,16 µSv/h -> 15 µSv/h
 a["fy8-13-L3-06"] = 20 / (80.0 * 0.5 ** (20 / 5.0))    # 20 cm: 80/16 = 5,0 µSv/h; 20 µSv : 5,0 µSv/h = 4,0 h (8 h needs 2,5 µSv/h = 5 d½ = 25 cm)
+def _oom_fy8_13_L1_09():
+    import math
+    h, c, e, me = 6.626e-34, 2.998e8, 1.602e-19, 9.109e-31
+    mant = lambda x: x / 10 ** math.floor(math.log10(x))
+    decade = lambda x: math.floor(math.log10(x)) + (1 if mant(x) >= 3 else 0)
+    # fy8-13-L1-09 (order of magnitude): whole-body dose 6,0 Gy, m = 70 kg: E = D m = 420 J (R1: mantissa 4,2 is not in 2,5...3,5)
+    ref = 6.0 * 70
+    lo, hi = 6.0 * 60, 6.0 * 80                                # defensible body mass 60...80 kg: 360 ... 480 J (R2)
+    assert decade(lo) == decade(ref) == decade(hi) == 3 and not 2.5 <= mant(ref) < 3.5
+    # the wrong choices: D / m -> 0,086; D read as an energy -> 6; m in grams -> 4,2e5
+    assert [decade(x) for x in (6.0 / 70, 6.0, 6.0 * 70000)] == [-1, 1, 6]
+
+
+_oom_fy8_13_L1_09()   # order-of-magnitude guards R1/R2: no printed key
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))
