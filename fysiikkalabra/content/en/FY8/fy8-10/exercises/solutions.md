@@ -948,7 +948,7 @@ For two nuclei with $A = 28$ it is only about $8.4\,\text{MeV}$, so $Q \approx 5
 **Principle:** Power is energy per second, so the energy is $E = Pt$. By mass–energy equivalence the energy $E$ corresponds to the mass $m = E/c^2$.
 **Model answer:** The estimate is made first in the head and then checked with a closer calculation.
 
-**Assumptions.** Power $P = 60\,\text{W}$ (given; rated power, a reasonable range is $55\ldots65\,\text{W}$). Time $t = 1\,\text{a} = 365 \cdot 24 \cdot 3600\,\text{s} = 3.15\cdot10^{7}\,\text{s}$ (burning the whole time). Speed of light $c = 2.998\cdot10^{8}\,\text{m/s}$ (MAFY).
+**Assumptions.** Power $P = 60\,\text{W}$ (given; rated power, a reasonable range is $55\ldots65\,\text{W}$). Time $t = 1\,\text{a} = 3.15\cdot10^{7}\,\text{s}$ (burning the whole time). Speed of light $c = 2.998\cdot10^{8}\,\text{m/s}$ (MAFY).
 
 **Formula in symbols.** $E = Pt$ and $E = mc^2$, so $m = \dfrac{Pt}{c^2}$.
 
@@ -974,4 +974,4 @@ m &= \dfrac{E}{c^2} \\
 
 **Answer:** $10^{-8}\,\text{kg}$. Reasoning: $m = Pt/c^2$.
 
-**Reasonableness:** With $55\ldots65\,\text{W}$ the mass is $1.9\cdot10^{-8}\ldots2.3\cdot10^{-8}\,\text{kg}$, always the same order of magnitude, $10^{-8}\,\text{kg}$. Comparison: $2\cdot10^{-8}\,\text{kg}$ is $20\,\mu\text{g}$, about the mass of a dust particle. A year of energy use thus corresponds to a negligible mass, which is why the change of mass is not noticed in everyday energy changes.
+**Reasonableness:** With $55\ldots65\,\text{W}$ the mass is $1.9\ldots2.3\cdot10^{-8}\,\text{kg}$, always the same order of magnitude, $10^{-8}\,\text{kg}$. Comparison: $2\cdot10^{-8}\,\text{kg}$ is $20\,\mu\text{g}$, about the mass of a dust particle. A year of energy use thus corresponds to a negligible mass, which is why the change of mass is not noticed in everyday energy changes.

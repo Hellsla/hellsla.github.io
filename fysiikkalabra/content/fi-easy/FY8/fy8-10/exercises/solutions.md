@@ -914,7 +914,7 @@ Kahdella ytimellä, joiden $A = 28$, se on vain noin $8{,}4\,\text{MeV}$, joten 
 **Periaate:** Teho on energiaa sekunnissa, joten energia on $E = Pt$. Massa-energia-ekvivalenssin mukaan energiaa $E$ vastaa massa $m = E/c^2$.
 **Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
 
-**Oletukset.** Teho $P = 60\,\text{W}$ (annettu; nimellisteho, järkevä väli $55\ldots65\,\text{W}$). Aika $t = 1\,\text{a} = 365 \cdot 24 \cdot 3600\,\text{s} = 3{,}15\cdot10^{7}\,\text{s}$ (palaa koko ajan). Valonnopeus $c = 2{,}998\cdot10^{8}\,\text{m/s}$ (MAFY).
+**Oletukset.** Teho $P = 60\,\text{W}$ (annettu; nimellisteho, järkevä väli $55\ldots65\,\text{W}$). Aika $t = 1\,\text{a} = 3{,}15\cdot10^{7}\,\text{s}$ (palaa koko ajan). Valonnopeus $c = 2{,}998\cdot10^{8}\,\text{m/s}$ (MAFY).
 
 **Kaava symbolein.** $E = Pt$ ja $E = mc^2$, joten $m = \dfrac{Pt}{c^2}$.
 
@@ -940,4 +940,4 @@ m &= \dfrac{E}{c^2} \\
 
 **Vastaus:** $10^{-8}\,\text{kg}$. Perustelu: $m = Pt/c^2$.
 
-**Järkevyys:** Teholla $55\ldots65\,\text{W}$ massa on $1{,}9\cdot10^{-8}\ldots2{,}3\cdot10^{-8}\,\text{kg}$, aina sama suuruusluokka $10^{-8}\,\text{kg}$. Vertailu: $2\cdot10^{-8}\,\text{kg}$ on $20\,\mu\text{g}$, noin pölyhiukkasen massa. Vuoden energiankulutus vastaa siis mitättömän pientä massaa, ja siksi arkipäivän energiamuutoksissa massan muutosta ei huomaa.
+**Järkevyys:** Teholla $55\ldots65\,\text{W}$ massa on $1{,}9\ldots2{,}3\cdot10^{-8}\,\text{kg}$, aina sama suuruusluokka $10^{-8}\,\text{kg}$. Vertailu: $2\cdot10^{-8}\,\text{kg}$ on $20\,\mu\text{g}$, noin pölyhiukkasen massa. Vuoden energiankulutus vastaa siis mitättömän pientä massaa, ja siksi arkipäivän energiamuutoksissa massan muutosta ei huomaa.

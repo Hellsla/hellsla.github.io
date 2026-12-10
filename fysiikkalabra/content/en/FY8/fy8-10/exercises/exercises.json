@@ -340,7 +340,7 @@
         },
         {
           "text": "$10^{-8}\\,\\text{kg}$",
-          "feedback": "Correct: $E = Pt = 60\\,\\text{W} \\cdot 3.16\\cdot10^{7}\\,\\text{s} = 1.9\\cdot10^{9}\\,\\text{J}$ and $m = E/c^2 = 2.1\\cdot10^{-8}\\,\\text{kg}$. The factor 2,1 is below $3$, so the order of magnitude is $10^{-8}\\,\\text{kg}$.",
+          "feedback": "Correct: $E = Pt = 1.9\\cdot10^{9}\\,\\text{J}$ and $m = E/c^2 = 2.1\\cdot10^{-8}\\,\\text{kg}$. The factor 2,1 is below $3$, so the order of magnitude is $10^{-8}\\,\\text{kg}$.",
           "correct": true
         },
         {

@@ -340,7 +340,7 @@
         },
         {
           "text": "$10^{-8}\\,\\text{kg}$",
-          "feedback": "Oikein: $E = Pt = 60\\,\\text{W} \\cdot 3{,}16\\cdot10^{7}\\,\\text{s} = 1{,}9\\cdot10^{9}\\,\\text{J}$ ja $m = E/c^2 = 2{,}1\\cdot10^{-8}\\,\\text{kg}$. Kerroin 2,1 on alle $3$, joten suuruusluokka on $10^{-8}\\,\\text{kg}$.",
+          "feedback": "Oikein: $E = Pt = 1{,}9\\cdot10^{9}\\,\\text{J}$ ja $m = E/c^2 = 2{,}1\\cdot10^{-8}\\,\\text{kg}$. Kerroin 2,1 on alle $3$, joten suuruusluokka on $10^{-8}\\,\\text{kg}$.",
           "correct": true
         },
         {

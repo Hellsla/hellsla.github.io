@@ -483,4 +483,4 @@ p &= \dfrac{h}{\lambda} \\
 
 **Vastaus:** $10^{-27}\,\text{kg m/s}$. Perustelu: $p = h/\lambda$.
 
-**Järkevyys:** Aallonpituuksilla $500\ldots600\,\text{nm}$ liikemäärä on $1{,}1\cdot10^{-27}\ldots1{,}3\cdot10^{-27}\,\text{kg m/s}$, aina sama suuruusluokka $10^{-27}\,\text{kg m/s}$. Vertailu: $1\,\text{g}$ painavan hyttysen liikemäärä on noin $10^{-6}\,\text{kg m/s}$, joten fotonin liikemäärä on triljoonasosa siitä. Siksi valon liikemäärä huomataan vasta yksittäisissä ilmiöissä, kuten Comptonin ilmiössä.
+**Järkevyys:** Aallonpituuksilla $500\ldots600\,\text{nm}$ liikemäärä on $1{,}1\ldots1{,}3\cdot10^{-27}\,\text{kg m/s}$, aina sama suuruusluokka $10^{-27}\,\text{kg m/s}$. Vertailu: $1\,\text{g}$ painavan hyttysen liikemäärä on noin $10^{-6}\,\text{kg m/s}$, joten fotonin liikemäärä on triljoonasosa siitä. Siksi valon liikemäärä huomataan vasta yksittäisissä ilmiöissä, kuten Comptonin ilmiössä.
