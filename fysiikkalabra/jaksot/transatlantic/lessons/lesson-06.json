@@ -197,7 +197,7 @@
       "file": "l06-variables.svg",
       "alt": "Two boxes joined by an arrow: on the left, you change the material (the independent variable); on the right, you measure the temperature drop (the dependent variable). Below them a wide box says that you keep the same the start temperature, the water volume, the lid and the layer thickness (the controlled variables).",
       "caption": "Figure 2. The three kinds of variable in the cooling test. The schematic is drawn for this course.",
-      "size": "small"
+      "size": "medium"
     },
     {
       "type": "teksti",
@@ -274,12 +274,16 @@
     {
       "type": "kappale",
       "id": "scope-f",
-      "text": "$$\\text{runs}=\\text{settings}\\cdot\\text{repeats}\\qquad\\text{rounds}=\\frac{\\text{runs}}{\\text{runs at once}}\\qquad\\text{time}=\\text{rounds}\\cdot t_\\text{round}$$"
+      "text": "$$\\begin{aligned}\\text{runs}&=\\text{settings}\\cdot\\text{repeats}\\\\\\text{rounds}&=\\frac{\\text{runs}}{\\text{runs at once}}\\\\\\text{time}&=\\text{rounds}\\cdot t_\\text{round}\\end{aligned}$$"
     },
     {
-      "type": "kappale",
+      "type": "teksti",
       "id": "scope-2",
-      "text": "The test of lesson 8 has about $55\\,\\text{min}$. Example: three materials and three repeats are $9$ runs. With three cups at once that is $3$ rounds. A round is $10\\,\\text{min}$ of cooling and $3\\,\\text{min}$ to refill, so $t_\\text{round}=$13\\,\\text{min}$$ and the time is $3\\cdot $13\\,\\text{min}$=$39\\,\\text{min}$$. That fits. Six materials, four thicknesses and five repeats are $120$ runs, which is $40$ rounds and $40\\cdot $13\\,\\text{min}$=$520\\,\\text{min}$$. That does not fit. Your teacher tells you how many cups and thermometers or sensors your group has."
+      "title": "Counting the example",
+      "text": [
+        "The test of lesson 8 has about $55\\,\\text{min}$. Example: three materials and three repeats are $9$ runs. With three cups at once that is $3$ rounds. A round is $10\\,\\text{min}$ of cooling and $3\\,\\text{min}$ to refill, so $t_\\text{round}=13\\,\\text{min}$ and the time is $3\\cdot 13\\,\\text{min}=39\\,\\text{min}$. That fits.",
+        "Six materials, four thicknesses and five repeats are $120$ runs. That is $40$ rounds and $40\\cdot 13\\,\\text{min}=520\\,\\text{min}$. That does not fit. Your teacher tells you how many cups and thermometers or sensors your group has."
+      ]
     },
     {
       "type": "taulukko",
@@ -741,7 +745,7 @@
         },
         {
           "type": "kappale",
-          "text": "$$\\begin{aligned}s_1&=0.30\\,\\text{m/s}\\cdot 0.10\\,\\text{s}=0.030\\,\\text{m}=3.0\\,\\text{cm}\\\\s_2&=0.60\\,\\text{m/s}\\cdot 0.10\\,\\text{s}=0.060\\,\\text{m}=6.0\\,\\text{cm}\\end{aligned}$$"
+          "text": "$$\\begin{aligned}s_1&=0.30\\,\\text{m/s}\\cdot 0.10\\,\\text{s}\\\\&=0.030\\,\\text{m}=3.0\\,\\text{cm}\\\\s_2&=0.60\\,\\text{m/s}\\cdot 0.10\\,\\text{s}\\\\&=0.060\\,\\text{m}=6.0\\,\\text{cm}\\end{aligned}$$"
         },
         {
           "type": "teksti",
@@ -830,7 +834,7 @@
         },
         {
           "type": "kappale",
-          "text": "$$\\begin{aligned}\\bar{x}&=\\frac{6.5+7.1+6.8}{3}\\,\\text{K}=\\frac{20.4}{3}\\,\\text{K}=6.8\\,\\text{K}\\\\\\text{range}&=7.1\\,\\text{K}-6.5\\,\\text{K}=0.6\\,\\text{K}\\\\\\Delta&=6.8\\,\\text{K}-4.2\\,\\text{K}=2.6\\,\\text{K}\\end{aligned}$$"
+          "text": "$$\\begin{aligned}\\bar{x}&=\\frac{6.5+7.1+6.8}{3}\\,\\text{K}\\\\&=6.8\\,\\text{K}\\\\\\text{range}&=7.1\\,\\text{K}-6.5\\,\\text{K}\\\\&=0.6\\,\\text{K}\\\\\\Delta&=6.8\\,\\text{K}-4.2\\,\\text{K}\\\\&=2.6\\,\\text{K}\\end{aligned}$$"
         },
         {
           "type": "teksti",
