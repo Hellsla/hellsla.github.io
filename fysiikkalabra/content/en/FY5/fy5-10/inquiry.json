@@ -50,6 +50,7 @@
       "id": "ennuste-1",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Prediction 1: how does a point of the rope move?",
       "prompt": "One point $P$ of the rope has been marked with a coloured tape. The end of the rope is shaken steadily up and down, and the wave travels horizontally along the rope towards the post. How does the point $P$ move when the wave has reached it?",
       "justify": true,
@@ -60,19 +61,23 @@
       "choices": [
         {
           "text": "It travels with the wave towards the post at the same speed as the wave.",
+          "figure": "fy5-10/opt-along",
           "feedback": "The values of the model refute this. When the wave has travelled $6.0\\,\\text{m}$ in $3.0$ seconds, the greatest displacement of the point $P$ is only $5.0\\,\\text{cm}$ vertically and $0\\,\\text{cm}$ along the rope. What travels with the wave is the disturbance, not the matter of the rope."
         },
         {
           "text": "It moves up and down but stays at the same place along the rope.",
+          "figure": "fy5-10/opt-updown",
           "correct": true,
           "feedback": "The values of the model support this: in a transverse wave the greatest displacement of the point $P$ is $5.0\\,\\text{cm}$ vertically, that is, the amplitude of the wave, and along the rope it does not move at all, although the wave travels $2.0\\,\\text{m}$ every second."
         },
         {
           "text": "It moves up and down and at the same time gradually shifts towards the post.",
+          "figure": "fy5-10/opt-drift",
           "feedback": "The values of the model refute this: the greatest displacement of the point $P$ along the rope stays at zero even if the experiment lasted a long time. $P$ vibrates around its equilibrium position, and only the phase of the vibration and the energy move forward."
         },
         {
           "text": "It moves back and forth along the rope, because the wave travels along the rope.",
+          "figure": "fy5-10/opt-back",
           "feedback": "This does not happen in a rope: according to the model $P$ moves $5.0\\,\\text{cm}$ vertically but not at all along the rope. The motion you described belongs to a longitudinal wave, which you saw in the experiment with the spring: there $P$ moves $5.0\\,\\text{cm}$ along the spring."
         }
       ]

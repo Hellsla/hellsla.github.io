@@ -23,24 +23,29 @@
       "stage": "herata",
       "optional": true,
       "type": "choice",
+      "layout": "figures",
       "title": "Review: net force in circular motion",
       "prompt": "The ISS orbits the Earth on a nearly circular path at a nearly constant speed. In which direction does the net force on the station point?",
       "choices": [
         {
           "text": "Towards the centre of the path, that is the centre of the Earth.",
+          "figure": "fy5-6/opt-iss-in",
           "correct": true,
           "feedback": "Correct. In uniform circular motion the direction of the velocity changes all the time, so the station has a centripetal acceleration $a_\\text{n} = \\tfrac{v^2}{r}$ towards the centre of the path, and the net force $\\Sigma F = \\tfrac{mv^2}{r}$ points in the same direction (chapter *Centripetal acceleration and the equation of motion in a circle*)."
         },
         {
           "text": "In the direction of motion, that is along the tangent of the path.",
+          "figure": "fy5-6/opt-iss-tan",
           "feedback": "A force along the tangent would change the speed. In uniform circular motion the speed stays the same and only the direction of the velocity changes, so the net force is perpendicular to the velocity and points towards the centre of the path (chapter *Centripetal acceleration and the equation of motion in a circle*)."
         },
         {
           "text": "Away from the Earth, because the station tends to move outwards.",
+          "figure": "fy5-6/opt-iss-out",
           "feedback": "The station does not tend to move outwards but straight ahead, along the tangent of the path. To make it turn, a force towards the centre of the path must act on it (chapter *Centripetal acceleration and the equation of motion in a circle*)."
         },
         {
           "text": "The net force is zero, because the speed does not change.",
+          "figure": "fy5-6/opt-iss-zero",
           "feedback": "The speed does not change, but the direction of the velocity does, so the station accelerates. Without a net force the station would move in a straight line (chapter *Centripetal acceleration and the equation of motion in a circle*)."
         }
       ]
@@ -49,6 +54,7 @@
       "id": "ennuste-1",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Prediction 1: speed too low",
       "prompt": "A satellite is launched horizontally from an altitude of $400\\,\\text{km}$. Its speed is, however, slightly lower than the speed at which it would orbit in a circle. What happens to the satellite when air resistance is ignored?",
       "justify": true,
@@ -59,19 +65,23 @@
       "choices": [
         {
           "text": "It falls straight down towards the centre of the Earth, because the horizontal speed is not enough.",
+          "figure": "fy5-6/opt-path-down",
           "feedback": "The values of the model refute this: at the speed $7.60\\,\\text{km/s}$ the satellite does not fall straight down; its path curves and the lowest altitude is about $155\\,\\text{km}$, after which the satellite returns to the altitude of $400\\,\\text{km}$. The horizontal speed does not vanish just because gravity pulls the satellite downwards."
         },
         {
           "text": "It goes round a smaller circle a little lower, because the speed is enough only for a shorter path.",
+          "figure": "fy5-6/opt-path-small",
           "feedback": "The values of the model refute this: at the speed $7.60\\,\\text{km/s}$ the lowest altitude is about $155\\,\\text{km}$ and the highest $400\\,\\text{km}$. The path is not a circle, because the distance from the centre of the Earth changes during the revolution: the satellite descends and returns to the starting altitude."
         },
         {
           "text": "The path curves more sharply than a circle: the satellite descends lower and returns to the starting altitude or hits the Earth.",
+          "figure": "fy5-6/opt-path-ellipse",
           "correct": true,
           "feedback": "Correct. In the model, at the speed $7.60\\,\\text{km/s}$ the lowest altitude is about $155\\,\\text{km}$ and the satellite returns to the altitude of $400\\,\\text{km}$, and at the speed $7.00\\,\\text{km/s}$ it hits the Earth. A circular orbit is obtained at only one speed."
         },
         {
           "text": "It stays hovering in place, because gravity is very small so high up.",
+          "figure": "fy5-6/opt-path-still",
           "feedback": "The values of the model refute this: at an altitude of $400\\,\\text{km}$ the acceleration due to the gravitational force is about $8.7\\,\\text{m/s}^2$, almost as large as at the surface of the Earth. The satellite does not stay in place; its path curves downwards, and at the speed $7.00\\,\\text{km/s}$ it hits the Earth."
         }
       ]
