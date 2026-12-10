@@ -1,22 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 2dfaa2fb9b6cdadc
+CONTENT-HASH: 0422b70d39f89c95
+
+This is a delta review of the new tasks fy9-kaasut-s10 and fy9-kaasut-s11 only, re-reviewed after the fixes; the rest of the unit was out of scope.
 
 ## Blocking
+None. Both earlier Blocking items are fixed:
+- The s10 c model answer now says that the buoyant force stays about 18 N until the skin no longer stretches, and that air resistance only limits the rising speed (constant speed once the forces balance). The assumptions are now equal pressure and equal temperature of the helium and the air, and a skin that does not resist the expansion.
+- The significant-figure criteria in s10 a/b and s11 b now accept two or three significant figures, and the s10 a answer gives the right reason ($V = 1{,}5\,\text{m}^3$ has two).
 
 ## Polish
-1. s8 b rubric `calculation` detail now reads "$T_0 = 200\,\text{K} - 200\,\text{K}$". A grader cannot see that the second 200 K is $p_1/k$. You could write "$T_0 = 200\,\text{K} - \tfrac{50\,\text{kPa}}{0{,}25\,\text{kPa/K}} = 200\,\text{K} - 200\,\text{K} = 0\,\text{K}$" on two lines, or name it "$\tfrac{p_1}{k} = 200\,\text{K}$".
-2. The s8 b Vastaus has the same gap for gas B: "$k = 0{,}15\,\text{kPa/K}$, jolloin $T_0 = 200\,\text{K} - 200\,\text{K}$". Adding "($30\,\text{kPa}/0{,}15\,\text{kPa/K} = 200\,\text{K}$)" would show where the number comes from.
-3. Earlier polish items 1–5 (s6 b wording and friction arrow, s2 b criterion, sign of $\Delta V$ in the Kaava section, teacher.md count) are unchanged. They are still optional.
+- s10 c: the `assumptions` criterion in tasks.json still reads "temperature constant" (en: "constant temperature"), while the model answer now names equal pressure and temperature. Aligning the criterion would be clearer; a student who names either should get the point.
+- s11 c: the `units_precision` criterion asks for three significant figures without a reason. It is justified because the difference from the river draught is only 2 cm; say so.
 
 ## Checked
-- Delta since PASS 5b29f09c540b9f5b: commit 339950e174 changes only solutions.md (s8 b, s9 a) and tasks.json (the s8 b rubric `calculation` detail). No other unit file changed.
-- s8 b Sijoitus: the new row $\tfrac{p_1}{k} = \tfrac{50\,\text{kPa}}{0{,}25\,\text{kPa/K}} = 200\,\text{K}$ follows from the stated formula $T_0 = T_1 - \tfrac{p_1}{k}$. The next row gives $T_0 = 0\,\text{K}$ and then $\theta_0 = -273{,}15\,{}^\circ\text{C}$. The steps are symbolic first and none is missing.
-- s8 b gas B: $k_\text{B} = 0{,}15\,\text{kPa/K}$, $30/0{,}15 = 200\,\text{K}$, $T_0 = 0\,\text{K}$. These are correct.
-- s8 b rubric: the shortened detail still matches the solution. Criterion `equation` still asks for $T_0 = T_1 - p_1/k$. The points are unchanged (4).
-- s9 a: the split row $W_\text{k} = 250\,000\,\text{Pa}\cdot 3{,}0\cdot10^{-3}\,\text{m}^3 = 750\,\text{J}$ gives $\Delta U = 2600 - 750 = 1850\,\text{J}$. The `aligned` alignment marks are valid.
-- Recomputed independently: $k_\text{A} = 0{,}25$, $T_{0}$ = 0 K for both gases, −273,15 °C; $W_\text{k} = 750\,\text{J}$, $\Delta U = 1850\,\text{J}$, $n = 0{,}1026\,\text{mol}$. All agree with answers.py (s8-b-kA/kB/T0A/T0B, s9-a, s9-a-W).
-- The answers, tolerances and every other task are unchanged from the passed version. The round-2 checks still hold.
-- Hash 2dfaa2fb9b6cdadc at the start and the end.
-
-## Scores
-Physics 5/5 · Numbers 5/5 · Consistency 5/5 · Assessment 5/5
+- I recomputed every number with my own script (not answers.py): n = 63.27 mol, m_He = 0.253 kg, rho_air = 1.223 kg/m^3, F = 18.00 N, G = 10.82 N, a = 6.51 m/s^2; with 1.29 kg/m^3, a = 7.40 m/s^2. n·M_air·g = 18.00 N. For the barge: h = 18.75 cm, h_max = 1.10 m, m_tot = 52.8 t, load 43.8 t, sea draught 1.078 m, 2.2 cm less, freeboard 0.42 m. All agree with the solutions.
+- Physics: the ideal gas law, Archimedes' law in air, the accelerated system (skin + instrument + helium), the force diagram (G and F only), the floating condition. The c claim ($\rho V = nM_\text{air}$) is correct and derived symbolically.
+- The 1.29 note is now only in `calculation` (no double penalty). Points add up (5+6+4, 4+5+6), the model answers earn every criterion, and the alternative methods are listed.
+- The data are realistic, and the tasks are original (not YTL text).

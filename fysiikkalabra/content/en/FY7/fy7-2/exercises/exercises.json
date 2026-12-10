@@ -339,6 +339,57 @@
           ]
         ]
       }
+    },
+    {
+      "id": "fy7-2-L2-11",
+      "level": 2,
+      "text": "An electron is accelerated from rest through a potential difference of $300\\,\\text{V}$. It then enters a uniform magnetic field perpendicular to its velocity; the magnetic flux density is $1.0\\,\\text{mT}$. The mass of the electron is $9.109 \\cdot 10^{-31}\\,\\text{kg}$ and the magnitude of its charge is $1.602 \\cdot 10^{-19}\\,\\text{C}$. Estimate in your head the order of magnitude of the radius of the circular path of the electron. Give it in metres.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{-1}\\,\\text{m}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{-4}\\,\\text{m}$",
+          "feedback": "This comes from putting the flux density in as the number $1.0$, that is in teslas: $r = \\dfrac{\\sqrt{2mU : e}}{B} = 5.8\\cdot10^{-5}\\,\\text{m}$. The field is $1.0\\,\\text{mT} = 1.0\\cdot10^{-3}\\,\\text{T}$, which makes the radius a thousand times larger."
+        },
+        {
+          "text": "$10^{-2}\\,\\text{m}$",
+          "feedback": "Here the exact result $5.8\\cdot10^{-2}\\,\\text{m}$ is rounded the wrong way. The factor $5.8$ is above $3$, so it is closer to the next power of ten: $5.8\\cdot10^{-2}\\,\\text{m} = 0.58\\cdot10^{-1}\\,\\text{m}$, so the order of magnitude is $10^{-1}\\,\\text{m}$."
+        },
+        {
+          "text": "$10^{-1}\\,\\text{m}$",
+          "correct": true,
+          "feedback": "Correct: $v = \\sqrt{\\dfrac{2eU}{m}} = 1.0\\cdot10^{7}\\,\\text{m/s}$ and $r = \\dfrac{mv}{eB} = 5.8\\cdot10^{-2}\\,\\text{m}$. The factor $5.8$ is above $3$, so the order of magnitude is $10^{-1}\\,\\text{m}$."
+        },
+        {
+          "text": "$10^{0}\\,\\text{m}$",
+          "feedback": "This comes from taking the mass of the proton, $1.673\\cdot10^{-27}\\,\\text{kg}$, as the mass: $r = \\dfrac{\\sqrt{2mU : e}}{B} = 2.5\\,\\text{m}$. The mass matters ($r \\propto \\sqrt{m}$), and the electron's mass is about $1840$ times smaller."
+        }
+      ],
+      "reason_prompt": "Which reasoning produces your answer?",
+      "reasons": [
+        {
+          "text": "The voltage gives the electron kinetic energy $eU = \\tfrac{1}{2}mv^2$, which gives the speed, and then $r = mv : (eB)$.",
+          "feedback": "Correct: $r = 5.8\\cdot10^{-2}\\,\\text{m}$, so the order of magnitude is $10^{-1}\\,\\text{m}$.",
+          "correct": true
+        },
+        {
+          "text": "The speed of the electron is $v = eU : m$, and then $r = mv : (eB)$.",
+          "feedback": "The formula is wrong: the energy $eU$ becomes $\\tfrac{1}{2}mv^2$, not $mv$. The result would be $v = 5.3\\cdot10^{13}\\,\\text{m/s}$, many times the speed of light, and $r = U : B = 3.0\\cdot10^{5}\\,\\text{m}$. The correct speed is $1.0\\cdot10^{7}\\,\\text{m/s}$."
+        },
+        {
+          "text": "The mass does not matter, so the familiar mass of the proton, $1.673\\cdot10^{-27}\\,\\text{kg}$, is used.",
+          "feedback": "The mass affects both the speed and the radius: $r \\propto \\sqrt{m}$. With the proton's mass the radius would be $2.5\\,\\text{m}$, but with the electron's mass it is $5.8\\cdot10^{-2}\\,\\text{m}$."
+        },
+        {
+          "text": "The flux density $1.0\\,\\text{mT}$ is put into the formula as the number $1.0$.",
+          "feedback": "The units must match: $1.0\\,\\text{mT} = 1.0\\cdot10^{-3}\\,\\text{T}$. With $1.0\\,\\text{T}$ the radius would be $5.8\\cdot10^{-5}\\,\\text{m}$, a thousand times too small."
+        }
+      ]
     }
   ],
   "level3": [

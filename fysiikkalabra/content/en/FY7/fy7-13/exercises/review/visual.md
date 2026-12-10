@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: fbca9cb4cd8dd561
+CONTENT-HASH: c9fbe0149ec09fe8
 
 ## Blocking
 
 ## Polish
-- [Minor] stage-exercises-390-2, task 13-14 (untouched) — the data table is narrower than its card and the caption "Positions of the maxima on the screen" wraps into a very narrow column; widen the caption cell or let it span.
+- [Minor] solutions.md Formula in symbols — "Neighbouring fringes differ by one order" can be misread as order of magnitude; write "differ by one in the order number $k$".
 
 ## Checked
-- Delta: the `exact` flag (no visible text change), the teacher-approved picture fy7-13/setup-q.
-- Opened fy7-13-open-exercises-L2-1280-9 and -10 (task 13-18 with the setup-q figure: laser, grating, screen scale in cm, L = 1.20 m dimension line, labels legible, not clipped; solution Given/Principle/Formula/Conversions blocks aligned), contact-7, stage-exercises-390-2 (13-11, 13-14 layout intact).
+- Delta: fy7-13-L1-10 solution (full-size captures open-exercises-1280-9 and -10) and the reworded feedback from the task text. The closer calculation is now three separate display rows (\lambda L, d, \Delta y), each in its own box, units upright with thin space, no clipping; the threshold is now 3, as in the other estimation tasks. Formula-in-symbols paragraph and boxed formula read well; the answer is set apart and the reasonableness block is clear.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

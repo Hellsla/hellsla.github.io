@@ -1,21 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: d738a2b640ce4999
+CONTENT-HASH: 30524f2e33e29239
 
-Delta-in-full review, round 3 (en). The hash was d738a2b640ce4999 at the start and at the end. The diff since my round-2 PASS (b41b4699c462d600, commit 286318f078 to HEAD) touches only `sovella/solutions.md` (s8 b, s9 a) and `sovella/tasks.json` (the s8 b rubric `calculation` detail). answers.py, figures.py, unit.md and inquiry.json are unchanged.
+This is a delta review of the new tasks fy9-kaasut-s10 and fy9-kaasut-s11 only, re-reviewed after the fixes; the rest of the unit was out of scope.
 
 ## Blocking
+None. Both earlier Blocking items are fixed:
+- The s10 c model answer now says that the buoyant force stays about 18 N until the skin no longer stretches, and that air resistance only limits the rising speed (constant speed once the forces balance). The assumptions are now equal pressure and equal temperature of the helium and the air, and a skin that does not resist the expansion.
+- The significant-figure criteria in s10 a/b and s11 b now accept two or three significant figures, and the s10 a answer gives the right reason ($V = 1{,}5\,\text{m}^3$ has two).
 
 ## Polish
-1. s8 b answer, gas B: "$k = 0.15\,\text{kPa/K}$, so that $T_0 = 200\,\text{K} - 200\,\text{K}$" leaves out the step $p_1/k = 30\,\text{kPa} / (0.15\,\text{kPa/K}) = 200\,\text{K}$. That step is shown for gas A just above. Consider adding "$p_1/k = 200\,\text{K}$" for B.
-2. Round-2 polish items 1–3 (the `kartta` work row, the direction of the s6 $\overline{F}_\text{p}$ arrow, the s5 b accepted range) are not part of this diff and still stand as suggestions.
+- s10 c: the `assumptions` criterion in tasks.json still reads "temperature constant" (en: "constant temperature"), while the model answer now names equal pressure and temperature. Aligning the criterion would be clearer; a student who names either should get the point.
+- s11 c: the `units_precision` criterion asks for three significant figures without a reason. It is justified because the difference from the river draught is only 2 cm; say so.
+- en s11 c now uses $\rho_\text{sea}$ throughout.
 
 ## Checked
-- **s8 b substitution.** The new rows are $k = 50\,\text{kPa}/200\,\text{K} = 0.25\,\text{kPa/K}$; $p_1/k = 50\,\text{kPa}/(0.25\,\text{kPa/K}) = 200\,\text{K}$; $T_0 = 200\,\text{K} - 200\,\text{K} = 0\,\text{K}$; $\theta_0 = -273.15\,{}^\circ\text{C}$. I recomputed each one. They follow the stated formula $T_0 = T_1 - p_1/k$ step by step, so the solution is symbolic first and complete. Units are consistent (kPa ÷ kPa/K = K). Two rows share one source line separated by `\\`, which is still a valid `aligned` row break.
-- **s8 b, gas B.** $30/0.15 = 200\,\text{K}$, so $T_0 = 0\,\text{K}$. The result is correct, and the claim that the slope depends on $n$ while the intercept does not is unchanged and correct.
-- **s8 b rubric.** The `calculation` detail "$T_0 = 200\,\text{K} - 200\,\text{K} = 0\,\text{K}$, that is, $\theta_0 = -273\,{}^\circ\text{C}$" matches the solution. The equation $T_0 = T_1 - p_1/k$ stays in the `equation` criterion, and the slope stays in `graph_read`, so the shortened detail drops no assessed step. Points are unchanged (4 criteria, 1 each). The numeric answer $-273.15\,{}^\circ\text{C}$ ± 0.03 is unchanged.
-- **s9 a.** The split row is $W_\text{k} = 250\,000\,\text{Pa} \cdot 3.0 \cdot 10^{-3}\,\text{m}^3 = 750\,\text{J}$, and then $\Delta U = 2600\,\text{J} - 750\,\text{J} = 1850\,\text{J}$. I recomputed both. The sign convention $\Delta U = Q - W_\text{k}$ is unchanged.
-- **Consistency.** The values agree with answers.py (s8-b-kA 0.25, s8-b-kB 0.15, T0A/T0B 0.0, s8-b −273.15; s9-a-W 750, s9-a 1850).
-
-## Scores
-
-Definitions 5 · Models and conditions 5 · Causality 5 · Quantitative 5 · Simplifications 5 · Consistency 5 · Assessment 5
+- I recomputed every number with my own script (not answers.py): n = 63.27 mol, m_He = 0.253 kg, rho_air = 1.223 kg/m^3, F = 18.00 N, G = 10.82 N, a = 6.51 m/s^2; with 1.29 kg/m^3, a = 7.40 m/s^2. n·M_air·g = 18.00 N. For the barge: h = 18.75 cm, h_max = 1.10 m, m_tot = 52.8 t, load 43.8 t, sea draught 1.078 m, 2.2 cm less, freeboard 0.42 m. All agree with the solutions.
+- Physics: the ideal gas law, Archimedes' law in air, the accelerated system (skin + instrument + helium), the force diagram (G and F only), the floating condition. The c claim ($\rho V = nM_\text{air}$) is correct and derived symbolically.
+- The 1.29 note is now only in `calculation` (no double penalty). Points add up (5+6+4, 4+5+6), the model answers earn every criterion, and the alternative methods are listed.
+- The data are realistic, and the tasks are original (not YTL text).
