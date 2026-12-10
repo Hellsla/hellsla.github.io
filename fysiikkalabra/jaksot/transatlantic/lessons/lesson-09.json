@@ -1,0 +1,975 @@
+{
+ "file": "transatlantic-lesson-9.html",
+ "nav": "Lesson 9",
+ "title": "Lesson 9 · Data Lab",
+ "lead": "What does our evidence actually tell us? Organise your data, draw a graph, say how sure you are and write a results paragraph that claims only what the evidence supports.",
+ "blocks": [
+  {
+   "type": "teksti",
+   "id": "question",
+   "title": "Essential question",
+   "text": [
+    "What does our evidence actually tell us?"
+   ],
+   "class": "jk-why"
+  },
+  {
+   "type": "kuva",
+   "id": "fig-graph",
+   "file": "l09-graph-parts.svg",
+   "size": "small",
+   "alt": "A line graph. The horizontal axis is time in minutes from 0 to 10. The vertical axis is temperature in degrees Celsius from 40 to 65. Six pink dots fall from 60.0 degrees at 0 minutes to 44.5 degrees at 10 minutes. A smooth blue curve runs close to the dots and bends, falling faster at the start than at the end. Two notes say that each dot is one reading and that the curve follows the trend.",
+   "caption": "Figure 1. A graph that can be read alone: each axis has a quantity and a unit, the dots are the readings and the curve follows the trend. The readings are example values for a cooling cup, made up for this course."
+  },
+  {
+   "type": "lista",
+   "id": "objectives",
+   "title": "Learning objectives",
+   "items": [
+    "organise readings in a table and draw a graph with labelled axes and units;",
+    "give the mean, the range and a simple uncertainty of repeated readings;",
+    "say whether two results really differ or whether the difference is lost in the spread;",
+    "name two sources of error and say how each one could change the result;",
+    "write a results paragraph in English that claims only what the evidence supports."
+   ],
+   "lead": "By the end of this lesson you can:"
+  },
+  {
+   "type": "kappale",
+   "id": "question-2",
+   "text": "Today your team looks at the data from Lesson 8. The lesson takes $75\\,\\text{min}$: $20\\,\\text{min}$ of input (this part of the page), then $45\\,\\text{min}$ of work and $10\\,\\text{min}$ of wrap-up. Data is not the answer by itself. Your job is to say what the data shows, how sure you are and what it does not show. If your team has no data yet, use the example data in Table 1 and do every step with it."
+  },
+  {
+   "type": "lista",
+   "id": "activities",
+   "title": "Today's activities",
+   "items": [
+    "Read how to organise readings and draw a graph ($6\\,\\text{min}$).",
+    "Read about the mean, the range and uncertainty, and how to tell whether two results differ ($8\\,\\text{min}$).",
+    "Read about sources of error, look at the English frames and at an example results paragraph ($6\\,\\text{min}$)."
+   ],
+   "lead": "Input · $20\\,\\text{min}$. Your task for this part: decide which quantity goes on which axis of your graph.",
+   "ordered": true,
+   "class": "jk-phases",
+   "list_class": "jk-strip"
+  },
+  {
+   "type": "lista",
+   "id": "concepts",
+   "title": "Key concepts",
+   "items": [
+    "A table comes first: one row per try, a quantity and a unit in each column heading.",
+    "A graph has the changed quantity on the horizontal axis, the measured quantity on the vertical axis, a unit on each axis and the dots for the readings.",
+    "The mean is the middle of the readings. The range is the largest minus the smallest. Half the range is a simple uncertainty.",
+    "Two results differ only if the difference is larger than the spread of the readings. If the intervals overlap, you cannot tell.",
+    "Random errors change from try to try and spread the readings. A systematic error moves all readings the same way, and repeating does not remove it.",
+    "Evidence “suggests” or “supports”. It does not “prove”, and it always has limits."
+   ],
+   "lead": "Six ideas carry the lesson.",
+   "open": false
+  },
+  {
+   "type": "taulukko",
+   "id": "vocabulary",
+   "title": "Key vocabulary",
+   "head": [
+    "Word",
+    "What it means",
+    "Example"
+   ],
+   "rows": [
+    [
+     "data",
+     "the readings and other facts you collect",
+     "Our data is in a table."
+    ],
+    [
+     "table",
+     "readings in rows and columns",
+     "Each row of the table is one try."
+    ],
+    [
+     "axis",
+     "the line on a graph that shows one quantity",
+     "The horizontal axis shows time in minutes."
+    ],
+    [
+     "scale",
+     "the equal steps of numbers along an axis",
+     "The scale goes up in steps of $5\\,{}^\\circ\\text{C}$."
+    ],
+    [
+     "trend",
+     "the general way the readings change",
+     "The trend is down: the cup cools."
+    ],
+    [
+     "mean",
+     "the sum of the readings divided by their number",
+     "The mean drop is $9.7\\,\\text{K}$."
+    ],
+    [
+     "range",
+     "the largest reading minus the smallest",
+     "The range is $1.5\\,\\text{K}$."
+    ],
+    [
+     "uncertainty",
+     "how far the true value could be from the result",
+     "The result is $9.7\\pm0.8\\,\\text{K}$."
+    ],
+    [
+     "random error",
+     "an error that changes from try to try",
+     "The reading was taken a second late."
+    ],
+    [
+     "systematic error",
+     "an error that moves all readings the same way",
+     "The thermometer reads $1.5\\,\\text{K}$ too high."
+    ],
+    [
+     "outlier",
+     "a reading far from all the others",
+     "One reading of $14\\,\\text{K}$ is an outlier."
+    ],
+    [
+     "evidence",
+     "data that supports or does not support a claim",
+     "The evidence supports our claim."
+    ],
+    [
+     "claim",
+     "a statement that you say is true",
+     "Our claim is that wool keeps the water warmer."
+    ]
+   ],
+   "open": false
+  },
+  {
+   "type": "teksti",
+   "id": "organise",
+   "title": "Organise the readings",
+   "text": [
+    "Start with a table. Write one row for each try and one column for each quantity. Put the quantity and the unit in the column heading, for example “drop in temperature $\\Delta\\vartheta\\ (\\text{K})$”, and write only numbers in the cells. Keep every reading, even a strange one. If a reading looks wrong, mark it and write why. You decide later what to do with it, and you say so in your report.",
+    "Table 1 shows example data for a cup test: the drop in temperature of warm water in two cups after $10\\,\\text{min}$, five tries each. The rows at the bottom are worked out in the next steps."
+   ]
+  },
+  {
+   "type": "taulukko",
+   "id": "data-table",
+   "title": "Table 1 · Example data and its calculation",
+   "head": [
+    "Try",
+    "Foil cup, $\\Delta\\vartheta\\ (\\text{K})$",
+    "Wool cup, $\\Delta\\vartheta\\ (\\text{K})$"
+   ],
+   "rows": [
+    [
+     "$1$",
+     "$9.5$",
+     "$7.0$"
+    ],
+    [
+     "$2$",
+     "$10.0$",
+     "$7.5$"
+    ],
+    [
+     "$3$",
+     "$9.0$",
+     "$6.5$"
+    ],
+    [
+     "$4$",
+     "$10.5$",
+     "$8.0$"
+    ],
+    [
+     "$5$",
+     "$9.5$",
+     "$7.0$"
+    ],
+    [
+     "Sum",
+     "$48.5$",
+     "$36.0$"
+    ],
+    [
+     "Mean, sum $/\\,5$",
+     "$9.7$",
+     "$7.2$"
+    ],
+    [
+     "Range, largest $-$ smallest",
+     "$1.5$",
+     "$1.5$"
+    ],
+    [
+     "Half the range",
+     "$0.75$",
+     "$0.75$"
+    ],
+    [
+     "Result, mean $\\pm$ uncertainty",
+     "$9.7\\pm0.8$",
+     "$7.2\\pm0.8$"
+    ]
+   ],
+   "caption": "Example data, made up for this course. Both cups held the same amount of warm water and stood side by side"
+  },
+  {
+   "type": "teksti",
+   "id": "graph",
+   "title": "Draw the graph",
+   "text": [
+    "A graph lets the eye see what a table hides. Put the quantity you change on the horizontal axis and the quantity you measure on the vertical axis. Write the quantity and the unit on each axis. Choose a scale with equal steps that fills most of the graph, and say so if an axis does not start at zero. Mark every reading with a dot. Figure 1 shows a trend, so the curve follows the dots without joining them one by one.",
+    "If you compare two conditions, as in Table 1, draw a dot plot like Figure 2 instead: the readings of each condition in a column, with the mean marked and the range shown by a bracket. Never draw a line between conditions: there is nothing between “foil” and “wool”."
+   ]
+  },
+  {
+   "type": "kuva",
+   "id": "fig-groups",
+   "file": "l09-two-groups.svg",
+   "size": "medium",
+   "alt": "A dot plot of temperature drop in kelvin from 6 to 11. For the foil cup five dots lie between 9.0 and 10.5 with a dashed mean line at 9.7. For the wool cup five dots lie between 6.5 and 8.0 with a dashed mean line at 7.2. A bracket beside each column shows its range. A scale bar between 8.0 and 9.0 marks a gap of 1.0 kelvin between the two ranges.",
+   "caption": "Figure 2. The data of Table 1. The brackets show the ranges. The two ranges do not overlap: there is a gap of $1.0\\,\\text{K}$ between the smallest drop of the foil cup and the largest drop of the wool cup. The readings are example values."
+  },
+  {
+   "type": "teksti",
+   "id": "mean-range",
+   "title": "Mean, range and uncertainty",
+   "text": [
+    "The mean tells you the middle of your readings. The range tells you how far they spread. For a simple uncertainty, take half the range. Then give the result as the mean, plus and minus the uncertainty, with the unit."
+   ]
+  },
+  {
+   "type": "kappale",
+   "id": "mean-f",
+   "text": "$$x_\\text{mean}=\\frac{x_1+x_2+\\dots+x_n}{n}$$"
+  },
+  {
+   "type": "kappale",
+   "id": "range-f",
+   "text": "$$\\text{range}=x_\\text{max}-x_\\text{min}$$"
+  },
+  {
+   "type": "kappale",
+   "id": "unc-f",
+   "text": "$$\\Delta x\\approx\\frac{x_\\text{max}-x_\\text{min}}{2}$$"
+  },
+  {
+   "type": "kappale",
+   "id": "res-f",
+   "text": "$$x=x_\\text{mean}\\pm\\Delta x$$"
+  },
+  {
+   "type": "kappale",
+   "id": "unc-2",
+   "text": "Here $x_1,\\dots,x_n$ are the $n$ readings and $\\Delta x$ is the uncertainty. For the foil cup in Table 1, $\\Delta x\\approx1.5\\,\\text{K}/2=0.75\\,\\text{K}$. Round the uncertainty to one significant figure, $0.8\\,\\text{K}$, and give the mean with the same number of decimals: $9.7\\pm0.8\\,\\text{K}$. This is a simple rule for this course. It works when you have about five readings. Never give an uncertainty smaller than half the resolution of your tool. The thermometer of Table 1 shows $0.5\\,\\text{K}$ steps, so half its resolution is $0.25\\,\\text{K}$, which is smaller than $0.75\\,\\text{K}$."
+  },
+  {
+   "type": "teksti",
+   "id": "compare",
+   "title": "Do two results differ?",
+   "text": [
+    "Write each result as an interval: the mean minus the uncertainty up to the mean plus the uncertainty. The foil cup gives $8.9$ to $10.5\\,\\text{K}$ and the wool cup gives $6.4$ to $8.0\\,\\text{K}$. The intervals do not overlap, and the means differ by $2.5\\,\\text{K}$, more than the range of either cup. So the data suggests that the two wrappings really differ.",
+    "If the intervals overlap, you cannot tell. A difference smaller than the spread may be chance. Then you repeat the test, make the change bigger or use a better tool. Even a clear difference is not a proof: five tries of one set-up show only what happened in that set-up."
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "errors",
+   "title": "Sources of error",
+   "text": [
+    "No measurement is perfect. A source of error is something that makes a reading differ from the true value. Name it, say which way it pushes the result and say what you would change. Table 2 sorts the common kinds."
+   ]
+  },
+  {
+   "type": "taulukko",
+   "id": "error-table",
+   "title": "Table 2 · Kinds of error",
+   "head": [
+    "Kind",
+    "What it does",
+    "Example",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Random error",
+     "changes from try to try and spreads the readings",
+     "reading the thermometer a little early or late",
+     "repeat the test and use the mean and the range"
+    ],
+    [
+     "Systematic error",
+     "moves every reading the same way",
+     "a thermometer that reads $1.5\\,\\text{K}$ too high",
+     "repeating does not help; check the tool against a second one"
+    ],
+    [
+     "Mistake",
+     "a slip such as a wrong digit or a wrong unit",
+     "writing $9.0$ for $9.5$",
+     "check each reading when you write it"
+    ],
+    [
+     "Outlier",
+     "one reading far from the rest",
+     "one try with a draught from a window",
+     "do not delete it; find the cause and report the result with and without it"
+    ]
+   ],
+   "caption": "Four things that make data differ from the truth",
+   "open": false
+  },
+  {
+   "type": "kappale",
+   "id": "systematic",
+   "text": "A systematic error does not always spoil a comparison. If the same thermometer reads $1.5\\,\\text{K}$ too high at the start and at the end, the drop in temperature is correct. If the cups stand in different places, the error does not cancel, because the surroundings differ. Ask: does this error act on both results in the same way?"
+  },
+  {
+   "type": "teksti",
+   "id": "partner",
+   "title": "Comparing with another team",
+   "text": [
+    "Before you compare your result with a partner team's, check three things: the same quantity, the same unit and the same way of measuring. A team in the United States may give temperatures in degrees Fahrenheit. For a temperature difference, $1\\,{}^\\circ\\text{F}$ is $5/9\\,\\text{K}$, so multiply by $5/9$. If the methods differ, say so: the difference between teams may come from the method and not from the physics.",
+    "Comparing is optional. If no data has arrived, use Exercise 4, which has example data from an imagined partner team."
+   ]
+  },
+  {
+   "type": "taulukko",
+   "id": "language",
+   "title": "English for results",
+   "head": [
+    "Purpose",
+    "Frame"
+   ],
+   "rows": [
+    [
+     "Say what the data shows",
+     "“Our results suggest that … .”"
+    ],
+    [
+     "Give a measured value",
+     "“The measured values indicate that the mean was … with a range of … .”"
+    ],
+    [
+     "Name an error",
+     "“One possible source of error is … .”"
+    ],
+    [
+     "Support a claim",
+     "“The evidence supports … because … .”"
+    ],
+    [
+     "Say what is missing",
+     "“Further testing is needed because … .”"
+    ],
+    [
+     "Describe a graph",
+     "“The graph shows that … rises (falls) as … increases.”"
+    ]
+   ],
+   "caption": "Sentence frames for the results paragraph",
+   "lead": "Use these frames in your results paragraph.",
+   "open": false
+  },
+  {
+   "type": "teksti",
+   "id": "example-par",
+   "title": "Example results paragraph",
+   "text": [
+    "“We tested whether the wrapping of a cup changes how fast warm water cools. We measured the drop in temperature after $10\\,\\text{min}$, five times for each cup. The mean drop was $9.7\\pm0.8\\,\\text{K}$ for the foil cup and $7.2\\pm0.8\\,\\text{K}$ for the wool cup (Figure 2). The ranges do not overlap, so our results suggest that the wool cup cools less. One possible source of error is that we read the thermometer by eye, which can change a reading by half a step. Further testing is needed because we tested only one amount of water in one room.”",
+    "This paragraph uses the made-up data of Table 1. Notice what it does: it states the question, gives numbers with units, makes a careful claim, names one error and says what is missing."
+   ]
+  },
+  {
+   "type": "lista",
+   "id": "work-activities",
+   "title": "Today's activities, part 2: work",
+   "items": [
+    "Read the safety rules, collect your data and tools, and put the readings in a table ($8\\,\\text{min}$).",
+    "Work out the mean, the range and the uncertainty by hand, then check with a calculator or spreadsheet ($10\\,\\text{min}$).",
+    "Draw the graph ($12\\,\\text{min}$).",
+    "Name two sources of error and say how each could change the result ($5\\,\\text{min}$).",
+    "Write the results paragraph ($10\\,\\text{min}$)."
+   ],
+   "lead": "Work · $45\\,\\text{min}$. Your task for this part: find out what your own data shows and write it down with the evidence.",
+   "ordered": true,
+   "class": "jk-phases",
+   "list_class": "jk-strip"
+  },
+  {
+   "type": "teksti",
+   "id": "predict",
+   "title": "Predict first",
+   "text": [
+    "Before you calculate, look at your table and write one sentence: “I expect that the ranges of our results will [overlap / not overlap], so we [can / cannot] tell whether …”. Check your sentence when the graph is done. A wrong prediction that you can explain is still useful."
+   ]
+  },
+  {
+   "type": "lista",
+   "id": "equipment",
+   "title": "What you need",
+   "items": [
+    "Your test record and test plan from Lesson 8. If you have no data, use Table 1.",
+    "A calculator, and graph paper and a ruler or a spreadsheet or graphing tool that your teacher gives you.",
+    "A notebook for the table, the calculation, the graph and the results paragraph."
+   ]
+  },
+  {
+   "type": "lista",
+   "id": "safety",
+   "title": "Safety first",
+   "items": [
+    "Today you work with data, not with a new test. If you repeat a reading, use the same set-up and the safety rules of Lesson 8: parts on USB or batteries only, at most $5\\,\\text{V}$, never the mains, and warm water only.",
+    "Spreadsheets and graphing tools are the school's. Do not put names or faces in a file or a graph you share with the partner team; use the team label your teacher gives.",
+    "If you are not sure, ask your teacher before you start."
+   ],
+   "lead": "Read this before you start."
+  },
+  {
+   "type": "teksti",
+   "id": "do-table",
+   "title": "Step 1 · Table",
+   "text": [
+    "Copy the quantity names and units from your test plan into the column headings. Write the readings in the same order as the tries. Add three rows under them: mean, range and uncertainty. If you have two conditions, give each its own column, as in Table 1."
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "do-calc",
+   "title": "Step 2 · Calculate",
+   "text": [
+    "Work out the sum, the mean, the range and half the range by hand for one column. Write the symbols first, then the numbers with units. Then check with the tool: in a spreadsheet the functions AVERAGE, MAX and MIN give the mean, the largest and the smallest reading. If the tool and your hand calculation disagree, find the reason before you go on. Then give the result as the mean plus and minus the uncertainty, rounded as in “Mean, range and uncertainty” above."
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "do-graph",
+   "title": "Step 3 · Graph",
+   "text": [
+    "Choose the type: a dot plot for two or more conditions (Figure 2), or a graph of one quantity against another or against time (Figure 1). Put the quantity you changed on the horizontal axis. Add the quantity and the unit to each axis, choose an even scale, mark every reading with a dot and show the mean or the trend. Write a caption that says what the graph shows and whether the data is example data."
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "do-errors",
+   "title": "Step 4 · Sources of error",
+   "text": [
+    "Name two sources of error from Table 2, if you can one random and one systematic. For each, write which way it pushes the result (higher, lower or more spread) and one change that would reduce it. If one reading is an outlier, say what you did with it and what the result would be without it."
+   ]
+  },
+  {
+   "type": "lista",
+   "id": "do-par",
+   "title": "Step 5 · Results paragraph",
+   "items": [
+    "The question: what did you test and why? One sentence.",
+    "The data: the mean, the range or uncertainty and the unit of each result, and the figure that shows them.",
+    "The claim: what the evidence suggests, with “suggest”, “indicate” or “support”. Compare the results as intervals.",
+    "One possible source of error and which way it pushes the result.",
+    "What is missing: why further testing is needed."
+   ],
+   "lead": "Write five sentences, one for each part. Use the frames in “English for results”. Each part must be about your own numbers.",
+   "ordered": true
+  },
+  {
+   "type": "kappale",
+   "id": "do-par-2",
+   "text": "If your teacher has partner data, add one sentence: say whether the results agree and what might explain a difference. Your paragraph is a draft. It stays in your notebook, and nothing on this page saves or sends it. In Lesson 13 your team writes its article, and this draft is the starting point for its results section."
+  },
+  {
+   "type": "lista",
+   "id": "further",
+   "title": "Go further (optional)",
+   "items": [
+    "Draw the graph in a spreadsheet and compare it with your hand-drawn one. What is different?",
+    "Leave out your biggest outlier and work out the mean and the range again. How much does the result change?",
+    "Ask whether your partner team can send the same test's readings, and compare your intervals."
+   ],
+   "lead": "If you finish early, choose one.",
+   "open": false
+  },
+  {
+   "type": "teksti",
+   "id": "challenge",
+   "title": "Engineering challenge: a graph that says it alone",
+   "text": [
+    "Give your graph to another team without the caption and the paragraph. They write one sentence that starts “Our results suggest that …”, using only the graph. If their sentence says something different from yours, the graph is not clear. Find out why, for example a missing unit, a scale that starts in a strange place or dots that cannot be seen, and fix it."
+   ]
+  },
+  {
+   "type": "taulukko",
+   "id": "challenge-criteria",
+   "title": "What a good graph and paragraph show",
+   "head": [
+    "Part",
+    "Good evidence"
+   ],
+   "rows": [
+    [
+     "Graph",
+     "a quantity and a unit on each axis, an even scale, every reading marked, mean or trend shown, a caption"
+    ],
+    [
+     "Numbers",
+     "the result as the mean $\\pm$ the uncertainty, with units and a sensible number of figures"
+    ],
+    [
+     "Claim",
+     "matches the data, uses “suggest” or “support”, never “prove”, and compares intervals"
+    ],
+    [
+     "Errors",
+     "two sources named, each with the way it pushes the result and one change"
+    ],
+    [
+     "Limits",
+     "one sentence on what the data does not show and what to test next"
+    ]
+   ],
+   "open": false
+  },
+  {
+   "type": "lista",
+   "id": "challenge-steps",
+   "title": "Challenge steps",
+   "items": [
+    "Swap graphs with another team. Cover the caption.",
+    "Write one “Our results suggest that …” sentence from the graph alone.",
+    "Compare your sentence with the other team's own claim and mend the graph."
+   ],
+   "lead": "Do this only if your paragraph is finished early; otherwise do it at the start of the next lesson.",
+   "ordered": true
+  },
+  {
+   "type": "teksti",
+   "id": "ex1",
+   "title": "Exercise 1 · Level 1",
+   "text": [
+    "A team times a rover over a fixed distance five times: $4.8\\,\\text{s}$, $5.1\\,\\text{s}$, $4.9\\,\\text{s}$, $5.2\\,\\text{s}$ and $5.0\\,\\text{s}$. Give the result as the mean plus and minus the uncertainty, with the simple rule of this lesson."
+   ],
+   "lead": "Write your work in your notebook, symbols first and then numbers with units. Open a solution only after you have tried."
+  },
+  {
+   "type": "avattava",
+   "id": "sol-ex1",
+   "summary": "Show solution to exercise 1",
+   "blocks": [
+    {
+     "type": "teksti",
+     "text": [
+      "Given: five times, in seconds. Asked: $t=t_\\text{mean}\\pm\\Delta t$.",
+      "Principle: the mean is the sum divided by the number of readings, the range is the largest minus the smallest and the uncertainty is half the range. No unit conversion is needed. The five times add up to $25.0\\,\\text{s}$."
+     ]
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}t_\\text{mean}&=\\frac{t_1+\\dots+t_5}{5}=\\frac{25.0}{5}\\,\\text{s}=5.0\\,\\text{s}\\end{aligned}$$"
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}\\Delta t&\\approx\\frac{t_\\text{max}-t_\\text{min}}{2}\\\\&=\\frac{5.2\\,\\text{s}-4.8\\,\\text{s}}{2}\\\\&=0.2\\,\\text{s}\\end{aligned}$$"
+    },
+    {
+     "type": "teksti",
+     "text": [
+      "Answer: $t=5.0\\pm0.2\\,\\text{s}$. The uncertainty has one significant figure, and the mean has the same decimal as the uncertainty. Check: all five readings lie between $4.8$ and $5.2\\,\\text{s}$, which is the interval $5.0\\pm0.2\\,\\text{s}$."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "ex2",
+   "title": "Exercise 2 · Level 2",
+   "text": [
+    "A team tests two rover designs on a ramp, five tries each. Design P: $8.4$, $8.9$, $8.1$, $8.6$ and $8.5\\,\\text{s}$. Design Q: $8.0$, $8.3$, $7.6$, $8.2$ and $7.9\\,\\text{s}$. Give each result as the mean plus and minus the uncertainty. Can the team say that Q is faster than P? Say what it could do next."
+   ]
+  },
+  {
+   "type": "avattava",
+   "id": "sol-ex2",
+   "summary": "Show solution to exercise 2",
+   "blocks": [
+    {
+     "type": "teksti",
+     "text": [
+      "Given: five times for each design. Asked: the two results and whether they differ.",
+      "Principle: work out the mean and half the range of each, write each as an interval and see whether the intervals overlap. All times are in seconds."
+     ]
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}t_{\\text{P,mean}}&=\\frac{8.4+8.9+8.1+8.6+8.5}{5}\\,\\text{s}\\\\&=\\frac{42.5}{5}\\,\\text{s}\\\\&=8.5\\,\\text{s}\\end{aligned}$$"
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}\\Delta t_\\text{P}&=\\frac{8.9-8.1}{2}\\,\\text{s}\\\\&=0.4\\,\\text{s}\\end{aligned}$$"
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}t_{\\text{Q,mean}}&=\\frac{8.0+8.3+7.6+8.2+7.9}{5}\\,\\text{s}\\\\&=\\frac{40.0}{5}\\,\\text{s}\\\\&=8.0\\,\\text{s}\\end{aligned}$$"
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}\\Delta t_\\text{Q}&=\\frac{8.3-7.6}{2}\\,\\text{s}\\\\&=0.35\\,\\text{s}\\approx0.4\\,\\text{s}\\end{aligned}$$"
+    },
+    {
+     "type": "teksti",
+     "text": [
+      "Results: P is $8.5\\pm0.4\\,\\text{s}$, an interval from $8.1$ to $8.9\\,\\text{s}$. Q is $8.0\\pm0.4\\,\\text{s}$, an interval from $7.6$ to $8.4\\,\\text{s}$. The intervals overlap between $8.1$ and $8.4\\,\\text{s}$, and the means differ by $0.5\\,\\text{s}$, which is less than the range of either design.",
+      "Answer: no. The difference of the means is about as big as the spread, so it may be chance. The team could repeat each design more times, make the difference between the designs bigger or time with a finer tool. Check: the means differ by $0.5\\,\\text{s}$ and each uncertainty is $0.4\\,\\text{s}$, so the intervals must overlap."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "ex3",
+   "title": "Exercise 3 · Level 2",
+   "text": [
+    "A team measures the temperature of warm water in the foil cup at the start and after $10\\,\\text{min}$. Their thermometer reads $1.5\\,\\text{K}$ too high at every temperature. The true temperatures are $60.0\\,{}^\\circ\\text{C}$ and $50.3\\,{}^\\circ\\text{C}$. (a) What does the thermometer show at the start and at the end? (b) What is the drop in temperature from the readings, and from the true values? (c) Is this a random or a systematic error? Does repeating the test remove it?"
+   ]
+  },
+  {
+   "type": "avattava",
+   "id": "sol-ex3",
+   "summary": "Show solution to exercise 3",
+   "blocks": [
+    {
+     "type": "teksti",
+     "text": [
+      "Given: the true temperatures $\\vartheta_1=60.0\\,{}^\\circ\\text{C}$ and $\\vartheta_2=50.3\\,{}^\\circ\\text{C}$, and a reading that is $1.5\\,\\text{K}$ too high. Asked: the readings, the two drops and the kind of error.",
+      "Principle: a constant offset is added to every reading, so it cancels when you take a difference. The temperature steps are in kelvin, and a difference in degrees Celsius is the same size in kelvin."
+     ]
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}\\vartheta_{1,\\text{read}}&=60.0\\,{}^\\circ\\text{C}+1.5\\,\\text{K}=61.5\\,{}^\\circ\\text{C}\\\\\\vartheta_{2,\\text{read}}&=50.3\\,{}^\\circ\\text{C}+1.5\\,\\text{K}=51.8\\,{}^\\circ\\text{C}\\end{aligned}$$"
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}\\Delta\\vartheta_\\text{read}&=61.5\\,{}^\\circ\\text{C}-51.8\\,{}^\\circ\\text{C}=9.7\\,\\text{K}\\\\\\Delta\\vartheta_\\text{true}&=60.0\\,{}^\\circ\\text{C}-50.3\\,{}^\\circ\\text{C}=9.7\\,\\text{K}\\end{aligned}$$"
+    },
+    {
+     "type": "teksti",
+     "text": [
+      "Answer: (a) $61.5\\,{}^\\circ\\text{C}$ and $51.8\\,{}^\\circ\\text{C}$. (b) Both drops are $9.7\\,\\text{K}$: the offset cancels in the difference. (c) It is a systematic error, because it moves every reading the same way. Repeating the test gives the same wrong readings again, so it does not remove it. A second thermometer in the same water would show it. Check: $1.5\\,\\text{K}$ was added to both readings, so it must cancel in the difference."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "ex4",
+   "title": "Exercise 4 · Level 2",
+   "text": [
+    "An imagined partner team in the United States tested the same cups and reports a mean drop in temperature of $17.5\\,{}^\\circ\\text{F}$ for the foil cup and $13.0\\,{}^\\circ\\text{F}$ for the wool cup (example data). A temperature difference of $1\\,{}^\\circ\\text{F}$ is $5/9\\,\\text{K}$. Convert the two drops to kelvin and compare them with Table 1. Do the results agree?"
+   ]
+  },
+  {
+   "type": "avattava",
+   "id": "sol-ex4",
+   "summary": "Show solution to exercise 4",
+   "blocks": [
+    {
+     "type": "teksti",
+     "text": [
+      "Given: $17.5\\,{}^\\circ\\text{F}$ and $13.0\\,{}^\\circ\\text{F}$ as drops, and the factor $5/9\\,\\text{K}$ per ${}^\\circ\\text{F}$. Asked: the drops in kelvin and whether they agree with $9.7\\pm0.8\\,\\text{K}$ and $7.2\\pm0.8\\,\\text{K}$.",
+      "Principle: a drop is a difference, so only the factor $5/9$ is needed and not the $32$ that is used for a temperature itself."
+     ]
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}\\Delta\\vartheta_\\text{foil}&=17.5\\cdot\\frac{5}{9}\\,\\text{K}=9.72\\,\\text{K}\\approx9.7\\,\\text{K}\\\\\\Delta\\vartheta_\\text{wool}&=13.0\\cdot\\frac{5}{9}\\,\\text{K}=7.22\\,\\text{K}\\approx7.2\\,\\text{K}\\end{aligned}$$"
+    },
+    {
+     "type": "teksti",
+     "text": [
+      "Answer: $9.7\\,\\text{K}$ and $7.2\\,\\text{K}$, rounded to one decimal, like the uncertainties of Table 1. Both values lie inside the intervals of Table 1, so the two teams' results agree. Check: $10\\,{}^\\circ\\text{F}$ is about $5.6\\,\\text{K}$, so $17.5\\,{}^\\circ\\text{F}$ is a little under $10\\,\\text{K}$."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "ex5",
+   "title": "Exercise 5 · Level 3",
+   "text": [
+    "A team wrote this results paragraph: “We tested the wool cup and the foil cup. The foil cup cooled by 10 and the wool cup by 7. This proves that wool is the best material. There were no sources of error.” Find four problems. Then write a better paragraph of four to five sentences from the data of Table 1."
+   ]
+  },
+  {
+   "type": "avattava",
+   "id": "sol-ex5",
+   "summary": "Show solution to exercise 5",
+   "blocks": [
+    {
+     "type": "teksti",
+     "text": [
+      "Principle: a results paragraph gives the question, the data with units and uncertainty, a careful claim, a source of error and the limits. Check the paragraph against each of these.",
+      "Problems: (1) the numbers have no unit. (2) There is no mean, range or uncertainty, so we cannot tell how many tries were made or how far they spread. (3) “Proves” and “the best material” claim too much: only two materials were tested, in one set-up. (4) “No sources of error” cannot be true, because every measurement has some."
+     ]
+    },
+    {
+     "type": "teksti",
+     "text": [
+      "Better paragraph: “We tested whether the wrapping of a cup changes how fast warm water cools. We measured the drop in temperature after $10\\,\\text{min}$, five times for each cup. The mean drop was $9.7\\pm0.8\\,\\text{K}$ for the foil cup and $7.2\\pm0.8\\,\\text{K}$ for the wool cup. The ranges do not overlap, so our results suggest that the wool cup cools less. One possible source of error is that the thermometer was read by eye. Further testing is needed because only two materials were tested.”",
+      "Answer: the better paragraph has units, a mean and an uncertainty, an interval comparison, “suggest”, an error and a limit. Check: each number is in Table 1, and no sentence claims more than two materials can show."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "ex6",
+   "title": "Exercise 6 · Level 3",
+   "text": [
+    "Example readings of a cooling cup: at $0$, $2$, $4$, $6$, $8$ and $10\\,\\text{min}$ the temperature is $60.0$, $56.0$, $53.0$, $50.0$, $47.0$ and $44.5\\,{}^\\circ\\text{C}$ (Figure 1). (a) Say how you draw the graph. (b) Find the rate of cooling between $0$ and $2\\,\\text{min}$ and between $8$ and $10\\,\\text{min}$. Is a straight line a good model? (c) Estimate the temperature at $5\\,\\text{min}$. Why is it not sensible to read the graph at $20\\,\\text{min}$?"
+   ]
+  },
+  {
+   "type": "avattava",
+   "id": "sol-ex6",
+   "summary": "Show solution to exercise 6",
+   "blocks": [
+    {
+     "type": "teksti",
+     "text": [
+      "(a) Time is the quantity that is changed, so it goes on the horizontal axis, with a scale $0$ to $10\\,\\text{min}$ in steps of $2\\,\\text{min}$. Temperature goes on the vertical axis, from $40$ to $65\\,{}^\\circ\\text{C}$ in steps of $5\\,{}^\\circ\\text{C}$. Each axis has its quantity and unit. Mark the six readings with dots, then draw one smooth curve close to them.",
+      "(b) Principle: the rate of cooling is the change in temperature divided by the time."
+     ]
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}\\left(\\frac{\\Delta\\vartheta}{\\Delta t}\\right)_{0-2}&=\\frac{60.0-56.0}{2}\\,\\text{K/min}\\\\&=2.0\\,\\text{K/min}\\end{aligned}$$"
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}\\left(\\frac{\\Delta\\vartheta}{\\Delta t}\\right)_{8-10}&=\\frac{47.0-44.5}{2}\\,\\text{K/min}\\\\&=1.25\\,\\text{K/min}\\end{aligned}$$"
+    },
+    {
+     "type": "teksti",
+     "text": [
+      "The cup cools slower later, so the graph bends and a straight line is not a good model. The hotter the cup is above its surroundings, the faster it loses heat.",
+      "(c) The curve at $5\\,\\text{min}$ lies between $53.0$ and $50.0\\,{}^\\circ\\text{C}$, close to $51.5\\,{}^\\circ\\text{C}$. Because the curve bends, a reading of about $51\\,{}^\\circ\\text{C}$ to $52\\,{}^\\circ\\text{C}$ is fine.",
+      "Answer: $2.0$ and $1.25\\,\\text{K/min}$; the straight line is not a good model; about $51.5\\,{}^\\circ\\text{C}$ at $5\\,\\text{min}$. At $20\\,\\text{min}$ the graph has no data, and the curve outside the data is a guess. Check: the estimate at $5\\,\\text{min}$ lies between the readings on each side."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "lista",
+   "id": "wrapup",
+   "title": "Wrap-up: Mission Log entry",
+   "items": [
+    "What does our data show? Two sentences, with each result as the mean plus and minus the uncertainty, and the unit.",
+    "What is our biggest source of error, and which way does it push the result? One sentence.",
+    "What will we test or change next, and what do we ask our partner team? One sentence."
+   ],
+   "lead": "$7\\,\\text{min}$, then the check yourself ($3\\,\\text{min}$). Write your entry in your notebook. Keep the table, the graph and the results paragraph with it. Nothing on this page saves or sends what you write. If there is time, show your graph to a partner and ask what they read from it.",
+   "ordered": true
+  },
+  {
+   "type": "lista",
+   "id": "exit",
+   "title": "Check yourself",
+   "items": [
+    "Four readings are $3.1$, $3.3$, $3.2$ and $3.2\\,\\text{s}$. Give the result as the mean plus and minus the uncertainty.",
+    "Two results are $12.1\\pm0.5\\,\\text{s}$ and $12.4\\pm0.5\\,\\text{s}$. Can you say they differ?",
+    "Which is better in a report, “our data proves” or “our data suggests”? Why?"
+   ],
+   "lead": "Answer in your notebook in one sentence each, then open the answers ($3\\,\\text{min}$).",
+   "ordered": true
+  },
+  {
+   "type": "avattava",
+   "id": "sol-check",
+   "summary": "Show answers to the check questions",
+   "blocks": [
+    {
+     "type": "teksti",
+     "text": [
+      "1. The sum is $12.8\\,\\text{s}$ and there are four readings:"
+     ]
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}t_\\text{mean}&=\\frac{3.1+3.3+3.2+3.2}{4}\\,\\text{s}\\\\&=\\frac{12.8}{4}\\,\\text{s}\\\\&=3.2\\,\\text{s}\\end{aligned}$$"
+    },
+    {
+     "type": "kappale",
+     "text": "$$\\begin{aligned}\\Delta t&=\\frac{3.3-3.1}{2}\\,\\text{s}\\\\&=0.1\\,\\text{s}\\end{aligned}$$"
+    },
+    {
+     "type": "teksti",
+     "text": [
+      "The result is $3.2\\pm0.1\\,\\text{s}$.",
+      "2. No. The intervals are $11.6$ to $12.6\\,\\text{s}$ and $11.9$ to $12.9\\,\\text{s}$. They overlap, and the means differ by only $0.3\\,\\text{s}$, less than one uncertainty. The difference may be chance.",
+      "3. “Suggests” is better. Data from a few tries of one set-up can support a claim but cannot prove it, and the word shows that you know the limits."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "project",
+   "title": "How this lesson feeds your project",
+   "text": [
+    "The table, the graph and the results paragraph are evidence for your Mission Project. The graph and the paragraph can go into your project documents. In Lesson 13 they become the figure and the results section of your team's article. The sources of error and the limits tell you what to improve in Lesson 12."
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "next",
+   "title": "Next steps",
+   "text": [
+    "In Lesson 10 you study what happens when technology fails, using the Apollo 13 mission. Read your Book Club III section at home first (at most about $60\\,\\text{min}$). Bring one question about how an engineer decides when the evidence is not enough."
+   ]
+  },
+  {
+   "type": "linkit",
+   "id": "sources",
+   "title": "Sources",
+   "lead": "All numbers in the figures, Table 1 and the exercises are made-up example data. The mean, the range and half the range as a simple uncertainty are standard school mathematics, and the factor $5/9$ comes from the definition of the Fahrenheit scale. No outside source is cited. The cup test is the one of Lessons 2 and 8.",
+   "links": [
+    {
+     "title": "Lesson 2 · Living Beyond Earth: the cup test",
+     "href": "transatlantic-lesson-2.html"
+    },
+    {
+     "title": "Lesson 8 · Engineering Lab II: Test",
+     "href": "transatlantic-lesson-8.html"
+    }
+   ]
+  }
+ ],
+ "stages": [
+  {
+   "id": "start",
+   "title": "Start",
+   "blocks": [
+    "question",
+    {
+     "beside": [
+      "fig-graph",
+      "objectives"
+     ]
+    },
+    "question-2",
+    "activities",
+    "concepts"
+   ]
+  },
+  {
+   "id": "learn",
+   "title": "Learn",
+   "blocks": [
+    "vocabulary",
+    "organise",
+    "data-table",
+    "graph",
+    "fig-groups",
+    "mean-range",
+    "mean-f",
+    "range-f",
+    "unc-f",
+    "res-f",
+    "unc-2",
+    "compare",
+    "errors",
+    "error-table",
+    "systematic",
+    "partner",
+    "language",
+    "example-par"
+   ]
+  },
+  {
+   "id": "investigate",
+   "title": "Investigate",
+   "blocks": [
+    "work-activities",
+    "predict",
+    [
+     "equipment",
+     "safety"
+    ],
+    "do-table",
+    "do-calc",
+    "do-graph",
+    "do-errors",
+    "do-par",
+    "do-par-2",
+    "further"
+   ]
+  },
+  {
+   "id": "challenge",
+   "title": "Challenge",
+   "blocks": [
+    "challenge",
+    "challenge-criteria",
+    "challenge-steps"
+   ]
+  },
+  {
+   "id": "exercises",
+   "title": "Exercises",
+   "blocks": [
+    {
+     "task": [
+      "ex1",
+      "sol-ex1"
+     ]
+    },
+    {
+     "task": [
+      "ex2",
+      "sol-ex2"
+     ]
+    },
+    {
+     "task": [
+      "ex3",
+      "sol-ex3"
+     ]
+    },
+    {
+     "task": [
+      "ex4",
+      "sol-ex4"
+     ]
+    },
+    {
+     "task": [
+      "ex5",
+      "sol-ex5"
+     ]
+    },
+    {
+     "task": [
+      "ex6",
+      "sol-ex6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wrap-up",
+   "title": "Wrap-up",
+   "blocks": [
+    "wrapup",
+    "exit",
+    "sol-check",
+    "project",
+    "next",
+    "sources"
+   ]
+  }
+ ]
+}
