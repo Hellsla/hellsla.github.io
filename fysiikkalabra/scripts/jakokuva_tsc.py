@@ -18,8 +18,14 @@ SVG = f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" view
 <circle cx="760" cy="720" r="430" fill="{PINK}"/><circle cx="760" cy="720" r="395" fill="{NAVY}" opacity=".18"/>
 <ellipse cx="640" cy="330" rx="470" ry="150" transform="rotate(-18 640 330)" fill="none" stroke="{PINK}" stroke-width="6" stroke-dasharray="2 18" stroke-linecap="round"/>
 <ellipse cx="640" cy="330" rx="330" ry="100" transform="rotate(-18 640 330)" fill="none" stroke="{WHITE}" stroke-width="3" opacity=".5"/>
-<g transform="translate(300 250) rotate(-30)"><rect x="-70" y="-14" width="140" height="28" rx="14" fill="{WHITE}"/><path d="M70 -14 L110 0 L70 14Z" fill="{PINK}"/>
-<rect x="-30" y="-48" width="22" height="34" fill="{PINK}"/><rect x="-30" y="14" width="22" height="34" fill="{PINK}"/><circle cx="25" cy="0" r="8" fill="{NAVY}"/></g>
+<g transform="translate(300 250) rotate(-30) scale(1.5)">
+<path d="M-74 -4 Q-100 -4 -118 0 Q-100 4 -74 4 Z" fill="{WHITE}" opacity=".9"/><path d="M-74 -9 Q-96 -14 -112 -2 Q-96 8 -74 9 Z" fill="{PINK}"/>
+<path d="M-72 -15 L-30 -15 L-56 -56 L-82 -56 Z" fill="{PINK}"/><path d="M-72 15 L-30 15 L-56 56 L-82 56 Z" fill="{PINK}"/>
+<path d="M-76 -16 L40 -16 Q92 -16 114 0 Q92 16 40 16 L-76 16 Z" fill="{WHITE}"/>
+<path d="M52 -16 L40 -16 Q92 -16 114 0 Q92 16 40 16 L52 16 Q74 8 74 0 Q74 -8 52 -16 Z" fill="none"/>
+<path d="M62 -15.5 Q96 -14 114 0 Q96 14 62 15.5 Q74 0 62 -15.5 Z" fill="{PINK}"/>
+<rect x="-76" y="-16" width="14" height="32" rx="3" fill="{PINK}"/>
+<circle cx="14" cy="0" r="9" fill="{NAVY}"/><circle cx="14" cy="0" r="5.5" fill="{PINK}" opacity=".55"/></g>
 </svg>"""
 
 
