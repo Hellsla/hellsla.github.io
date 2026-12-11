@@ -20,13 +20,19 @@ What is read, and what is inferred (plan 4.1: nothing new is added to inquiry.js
   - part of the exam: a long task of 15 points is Osa II type, of 20 points Osa III type; short tasks are Osa I type
   - review: the chapters (lesson ids) to revisit, from the task's skills, links, `practice` text and the lesson links in its feedback
 
+Work queue 69.1 (plan docs/audits/2026-12-08-fy9-tehtavapankki-suunnitelma.md): every task has a `tier` (1 routine, 2 basic, 3 YO style;
+default choice 1, number/interpret/explain 2, long 3, `items.<id>.tier` overrides) and a `src` (`hand`; `tmpl` joins with the routine templates).
+The hand-written easy tasks of the bank (scripts/pankki.py, content/<lang>/FY9/pankki/<unit>.json, three reviews of its own) join the index
+as `new` rows, with `fig` when they have a figure; `check` gates the picture share (at least 25 % of the new tasks, in all and per unit)
+and `report` lists tiers and the share by tier and by unit x competency cell.
+
 kertaus/FY9.json (outside the content folders, so it stales no review) holds only what cannot be inferred: `items`
 (unit, competencies, minutes, followups), `misconceptions`, `minikokeet`, `plans` and `koetila` (the practice exam's exam mode, PR 6). `check` fails on a task that does
 not exist, a diagnostic task without its unit, and a minikoe whose points or minutes do not add up.
 """
 import json, re, sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-import courses, i18n, lahtotaso, practice, units
+import courses, i18n, lahtotaso, pankki, practice, units
 from courses import ROOT
 
 COURSE = "FY9"
@@ -36,12 +42,14 @@ VERSION = 1
 SHORT = ("choice", "numeric", "explain", "interpret")
 TYPE_COMP = {"choice": ["concept"], "numeric": ["math"], "interpret": ["graph"], "explain": ["communication"]}
 TYPE_MIN = {"choice": 2, "numeric": 4, "interpret": 4, "explain": 5}
+TYPE_TIER = {"choice": 1, "numeric": 2, "interpret": 2, "explain": 2, "long": 3}   # plan 69 part b: 1 routine, 2 basic, 3 YO style; kertaus/FY9.json items.<id>.tier overrides it (work queue 69.1)
+SRC_HAND = "hand"           # written by hand ("tmpl": a routine template's variant, work queue 46; they join the index in 69.6)
 MIN_PER_POINT = 3          # plan 4.1 / P9: the exercise's sizing (6 h for 120 points is 3 min a point), not a claim about the real exam
 SHORT_POINTS = 2           # what a short task counts for in a minikoe (plan 6.4: 6 short tasks, 5 answered, 10 points = 30 min)
 STAGE_ORDER = ("herata", "ennusta", "tutki", "selita", "sovella", "tarkista")
 LESSON_LINK = re.compile(r"\((fy\d+-\d+)\.html\)")
 MINI_KINDS = ("osa1", "aihe", "osa2", "aineisto")     # plan 6.4: Osa I, one chapter's short tasks, Osa II type + short, Osa III type
-ITEM_KEYS = {"unit", "competencies", "minutes", "followups"}
+ITEM_KEYS = {"unit", "competencies", "minutes", "followups", "tier"}
 SIDE_KEYS = {"version", "items", "misconceptions", "minikokeet", "plans", "koetila"}
 MINI_KEYS = {"id", "kind", "minutes", "points", "short", "answer", "long", "choose", "chapter"}
 ID_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
@@ -92,6 +100,7 @@ def _short_tasks(uid, lang, items):
         n_opt = len(a["choices"]) if kind == "choice" else len(a.get("mistakes", [])) if kind == "numeric" else len(q.get("choices", [])) or len(q.get("mistakes", []))
         t = {"id": key, "unit": it.get("unit", uid), "kind": kind, "stage": a["stage"], "check": check,
              "comp": it.get("competencies", TYPE_COMP[kind]), "min": it.get("minutes", TYPE_MIN[kind]),
+             "tier": it.get("tier", TYPE_TIER[kind]), "src": SRC_HAND,
              "href": f"{uid}.html#{a['id']}", "part": "I", "title": lahtotaso.label(diag[a["id"]]) if a["id"] in diag else a.get("title") or a["id"],
              "review": sorted(_activity_links(a), key=_lesson_key)}
         if n_opt: t["options"] = n_opt
@@ -116,6 +125,7 @@ def _long_tasks(uid, lang, items):
         review = set(t.get("skills", [])) | set((t.get("links") or {}).values())
         r = {"id": t["id"], "unit": it.get("unit", uid), "kind": "long", "stage": "sovella", "check": "self",
              "comp": {k: v for k, v in comp.items() if v}, "min": it.get("minutes", pts * MIN_PER_POINT),
+             "tier": it.get("tier", TYPE_TIER["long"]), "src": SRC_HAND,
              "href": f"{uid}.html#{t['id']}", "part": "II" if pts == 15 else "III" if pts == 20 else None, "points": pts,
              "title": t["title"], "parts": [{"id": p["id"], "kind": p["kind"], "points": p["points"]} for p in t["parts"]],
              "review": sorted(review, key=_lesson_key)}
@@ -124,11 +134,32 @@ def _long_tasks(uid, lang, items):
     return out
 
 
-def tasks_of(uid, lang, items):
-    """Every task of one unit in page order: its short tasks, the long ones after the Sovella stage, then the checks."""
+def _bank_tasks(uid, lang, items, drafts):
+    """The unit's bank tasks (scripts/pankki.py; work queue 69.1): the hand-written easy tasks, new ("new": 1) and with a picture ("fig": 1)
+    when they have a `figure`. Only a reviewed bank is in the index; `drafts` (check, report) takes every bank file there is, in the language
+    when it has one and in Finnish otherwise (the language-neutral fields are the same)."""
+    if uid not in pankki.units_with_bank(): return []
+    if not drafts and pankki.status(uid)["state"] != "reviewed": return []
+    d = pankki.load(uid, lang) or pankki.load(uid, pankki.SOURCE)
+    out = []
+    for t in d["tehtavat"]:
+        key = f"{uid}#{t['id']}"; it = items.get(key, {})
+        r = {"id": key, "unit": it.get("unit", uid), "kind": t["kind"], "stage": "pankki", "check": "auto", "comp": it.get("competencies", t["comp"]),
+             "min": it.get("minutes", t["min"]), "tier": it.get("tier", t["tier"]), "src": SRC_HAND, "new": 1, "href": f"{uid}-pankki.html#{t['id']}",
+             "part": "I", "title": t["nimi"], "review": sorted(t["review"], key=_lesson_key)}
+        n_opt = len(t["choices"]) if t["kind"] == "choice" else len(t.get("mistakes", []))
+        if n_opt: r["options"] = n_opt
+        if t.get("figure"): r["fig"] = 1
+        if it.get("followups"): r["followups"] = it["followups"]
+        out.append(r)
+    return out
+
+
+def tasks_of(uid, lang, items, drafts=False):
+    """Every task of one unit in page order: its short tasks, the long ones after the Sovella stage, then the checks, then the bank's."""
     short, long_ = _short_tasks(uid, lang, items), _long_tasks(uid, lang, items)
     before = [t for t in short if STAGE_ORDER.index(t["stage"]) <= STAGE_ORDER.index("sovella")]
-    return before + long_ + [t for t in short if t not in before]
+    return before + long_ + [t for t in short if t not in before] + _bank_tasks(uid, lang, items, drafts)
 
 
 HOME_SHARE = 0.4    # a unit belongs to a course when that course holds at least this share of its tasks' review chapters (PR 4b)
@@ -310,14 +341,14 @@ def row_html(T, index):
 def _all_tasks():
     """{id: task} of every FY9 task in the source language, published or not (a sidecar may name a draft's task)."""
     items = side().get("items", {})
-    return {t["id"]: t for u in fy9_units() for t in tasks_of(u, i18n.SOURCE, items)}
+    return {t["id"]: t for u in fy9_units() for t in tasks_of(u, i18n.SOURCE, items, True)}
 
 
 def check():
     errs = []
     if not SIDE.is_file(): return [f"{SIDE.relative_to(ROOT)} is missing"]
     s = side(); tasks = _all_tasks(); fw = practice.framework(); comps = set(fw["competencies"])
-    ids = [t["id"] for u in fy9_units() for t in tasks_of(u, i18n.SOURCE, {})]
+    ids = [t["id"] for u in fy9_units() for t in tasks_of(u, i18n.SOURCE, {}, True)]
     errs += [f"duplicate task id {i}" for i in sorted({i for i in ids if ids.count(i) > 1})]
     if s.get("version") != VERSION: errs.append(f"version must be {VERSION}")
     errs += [f"unknown key '{k}'" for k in sorted(set(s) - SIDE_KEYS)]
@@ -330,6 +361,7 @@ def check():
             c = it["competencies"]
             if not (isinstance(c, list) and c and set(c) <= comps and len(set(c)) == len(c)): errs.append(f"items.{k}: competencies must be a list of {sorted(comps)}")
             if tasks[k]["kind"] == "long": errs.append(f"items.{k}: a long task's competencies come from its criteria")
+        if "tier" in it and it["tier"] not in (1, 2, 3): errs.append(f"items.{k}: tier must be 1, 2 or 3")
         if "minutes" in it and not (isinstance(it["minutes"], int) and 1 <= it["minutes"] <= 120): errs.append(f"items.{k}: minutes must be an integer 1-120")
         for f in it.get("followups", []):
             if f not in tasks: errs.append(f"items.{k}: followup '{f}' is not a task of {COURSE}")
@@ -349,10 +381,14 @@ def check():
         errs += _check_mini(m, tasks, seen)
     for k, p in s.get("plans", {}).items():
         if not (k.isdigit() and isinstance(p.get("days"), int) and p["days"] == int(k) * 7): errs.append(f"plans.{k}: needs \"days\" = {k} weeks in days")
+    comps_ = set(fw["competencies"])      # the bank (work queue 69.1): its files, the picture share of the new tasks, a file with no Finnish one
+    for u in pankki.units_with_bank(): errs += pankki.problems(u, comps_, fy9)
+    errs += [f"pankki: {l}/{p.name} has no Finnish file" for l in pankki.LANGS[1:] for p in sorted(pankki.base(l).glob("*.json")) if p.stem not in pankki.units_with_bank()]
+    errs += pankki.share_problems([t for t in tasks.values() if t.get("new")])
     for lang in units.languages():     # a translation has the same tasks as its source (ids are language-neutral keys)
         if lang == i18n.SOURCE: continue
         for u in fy9_units(lang):
-            a = {t["id"] for t in tasks_of(u, lang, {})}; b = {t["id"] for t in tasks_of(u, i18n.SOURCE, {})}
+            a = {t["id"] for t in tasks_of(u, lang, {}, True)}; b = {t["id"] for t in tasks_of(u, i18n.SOURCE, {}, True)}
             if a != b: errs.append(f"{lang}/{u}: task ids differ from the source: {sorted(a ^ b)[:4]}")
     return errs
 
@@ -397,15 +433,21 @@ def _check_mini(m, tasks, seen):
 
 # ---- report ---------------------------------------------------------------------------------------------------------
 
+def _pct(f, n):
+    return f"{f}/{n}" + (f" ({f / n:.0%})" if n else "")
+
+
 def report():
     """Text: tasks per unit by kind, and the unit x competency cells (a short task counts to the unit it revises) with
-    the number of automatically checked tasks; the cells with none are where PR 4's recommender has no quick feedback."""
+    the number of automatically checked tasks; the cells with none are where PR 4's recommender has no quick feedback.
+    Then (work queue 69.1) the same by tier (1 routine, 2 basic, 3 YO style) and the picture share of the new tasks (the bank's;
+    teacher 2026-12-08, at least 25 %): all, by tier and by unit x competency cell. Only the whole set and each unit's bank are gated (`check`)."""
     fw = practice.framework(); comps = list(fw["competencies"]); tasks = list(_all_tasks().values())
     out = []
     kinds = ("choice", "numeric", "interpret", "explain", "long")
     out.append("tasks per unit: " + " ".join(f"{k}" for k in kinds))
     for u in fy9_units():
-        mine = [t for t in tasks if t["href"].startswith(u + ".html")]
+        mine = [t for t in tasks if t["href"].startswith(u + ".html") or t.get("new") and t["unit"] == u]
         out.append(f"  {u:20} " + " ".join(f"{sum(t['kind'] == k for t in mine):3}" for k in kinds) + f"   {len(mine)} tasks, {sum(t['min'] for t in mine)} min")
     out.append(f"\nunit x competency: automatic tasks (self-assessed tasks) ; {len(tasks)} tasks in all")
     out.append(f"  {'':20} " + " ".join(f"{c[:6]:>9}" for c in comps))
@@ -420,6 +462,20 @@ def report():
         out.append(f"  {u:20} " + " ".join(f"{r:>9}" for r in row))
     out.append(f"\ncells without an automatically checked task: {len(empty)} of {len(fy9_units()) * len(comps)}")
     out += [f"  {u} x {c}: {'no task at all' if not n else f'{n} self-assessed'}" for u, c, n in empty]
+    tiers = (1, 2, 3)
+    out.append("\ntier 1 / 2 / 3 per unit (automatic + self-assessed in all; tier = routine, basic, YO style)")
+    for u in fy9_units():
+        mine = [t for t in tasks if t["unit"] == u]
+        out.append(f"  {u:20} " + " ".join(f"{sum(t['tier'] == r for t in mine):4}" for r in tiers) + "   automatic: " + " ".join(f"{sum(t['tier'] == r and t['check'] == 'auto' for t in mine):3}" for r in tiers))
+    out.append("cells (unit x competency) with no automatically checked task of tier 1: " + str(sum(not any(t["unit"] == u and c in t["comp"] and t["tier"] == 1 and t["check"] == "auto" for t in tasks) for u in fy9_units() for c in comps)) + f" of {len(fy9_units()) * len(comps)}")
+    new = [t for t in tasks if t.get("new")]
+    f, n = pankki.share(tasks)
+    out.append(f"\nnew tasks with a picture (gate: at least {pankki.MIN_SHARE:.0%} of all and of each unit's bank): {_pct(f, n)}")
+    for r in (1, 2):
+        out.append(f"  tier {r}: {_pct(*pankki.share([t for t in new if t['tier'] == r]))}")
+    for u in sorted({t["unit"] for t in new}):
+        cells = " ".join(f"{c[:6]} {_pct(*pankki.share([t for t in new if t['unit'] == u and c in t['comp']]))}" for c in comps if any(t["unit"] == u and c in t["comp"] for t in new))
+        out.append(f"  {u:20} {_pct(*pankki.share([t for t in new if t['unit'] == u]))}   {cells}")
     return "\n".join(out)
 
 
