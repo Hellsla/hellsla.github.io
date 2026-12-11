@@ -1,11 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 6c976242b3ea944b
+CONTENT-HASH: 9fb7a2ac07ba5a15
 
-Yksikkö fy9-kaasut (28 tehtävää fi, en, fi-easy). JSON jäsentyy kaikissa kolmessa kielessä, tehtävä-id:t ja kuvaviitteet ovat samat kielten välillä. Kaikki 13 `figure`-viitettä löytyvät luettelosta (figcat, catalog.json). Kuvien kuvaukset ja lukuarvot (p-4, p-8, p-9, p-13, p-14, p-20, p-22, p-23, p-25) täsmäävät tehtävien lukuihin ja vastauksiin. Paljastavat kuvat (heat-engine 40 %, mole-masses) on mainittu tehtävätekstissä tai tarvitaan sen lukemiseen. Kuvaosuus 13/28 (46 %), yli 25 %. Luvut ja yksiköt ovat LaTeXia ohuella välillä, desimaalipilkku fi ja fi-easy, piste en; skriptitarkistus ei löytänyt tavallista tekstiyksikköä, desimaalipistettä fi:ssä, ×-merkkiä eikä desimaalipilkkua en:ssä. Kuvia ei renderöity silmämääräisesti (vain luettelon kuvaukset ja lähdedata tarkistettu); kuvat ovat jo hyväksyttyjä FY3-kuvia.
+Delta (p-4 uudelleenkirjoitus, p-10:n nimi; fi, en, fi-easy). Tarkistettu lähteestä ja kuvakatalogista; kuvakaappauksia ei avattu, koska kuva fy3-4/pressure-depth on ennallaan.
+- Tyypografia: luvut ja yksiköt LaTeXina ohuella välillä (`$25\,\text{m}$`, `$101\,\text{kPa}$`), desimaalipilkku fi ja fi-easy (`9{,}81`), desimaalipiste en. `\overline` ei ole näissä tehtävissä käytössä. Ratkaisun järjestys on periaate, sijoitus, tulos ja järkevyys.
+- JSON on kelvollinen kolmella kielellä. Kenttärakenne ja vastaukset (346,25 kPa, virhearvo 245,25) vastaavat toisiaan, ja fi-easy on yksinkertaisempi.
+- Kuva: kuvaaja on 0–10 m, ja siinä on merkintä "ilmanpaine p0 = 101 kPa" sekä pinnalla että katkoviivana. Arvo on luettavissa. Tehtävä sanoo erikseen, että 25 m on kuvaajan ulkopuolella (ekstrapolointi), joten kuva sopii tehtävään.
+- Kuvaosuus (valmentaja.py report): fy9-kaasut 13/28 (46 %), koko 38 %, eli yli 25 %.
+- p-10: nimi "Jäykän astian lämmitys" / "Heating a rigid vessel" on johdonmukainen kaikilla kielillä.
 
 ## Blocking
-Ei ole.
+(ei ole)
 
 ## Polish
-- [Minor] Vektoreita (`\overline`) ei esiinny tehtävissä; ei toimenpiteitä.
-- [Minor] Kuvien tarkka visuaalinen luettavuus 390 px:llä jäi tarkistamatta tässä pankkikatselmoinnissa (uudelleenkäytetyt FY3-kuvat).
+- [Minor] fi p-4 nimi "Paine kahdenkymmenenviiden metrin syvyydessä": nimi on raskas, ja fi-easyn "Paine 25 metrin syvyydessä" lukee paremmin. Voi yhtenäistää.

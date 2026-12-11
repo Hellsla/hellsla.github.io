@@ -1,11 +1,13 @@
-VERDICT: FAIL
-CONTENT-HASH: 6c976242b3ea944b
+VERDICT: PASS
+CONTENT-HASH: 9fb7a2ac07ba5a15
 
-Yksikkö on pääosin hyvä: 28 tehtävää (18 tasoa 1, 10 tasoa 2), tilanteet ovat selkeitä, virhearvojen palautteet nimeävät virheen (yksikkö, väärä käänteisluku, celsius kelvinten sijaan, merkki) ja ratkaisut etenevät annettu, periaate, muunnos, sijoitus, järkevyys; yhden kaavan tehtävissä lyhennys on perusteltu. Kestot sopivat tasoihin. Kolme kieltä vastaa toisiaan, ja fi-easy on lyhytlauseista. Kaksi tehtävää paljastaa vastauksen.
+Kierros 2 (delta). Molemmat aiemmat Blocking-löydöt on korjattu fi-, en- ja fi-easy-versioissa, eikä uutta syntynyt.
 
 ## Blocking
-- **p-4 (fi, en, fi-easy):** kuvaaja näyttää paineen syvyydellä 10 m, ja ratkaisun järkevyysvaihe toteaa arvon 199 kPa olevan kuvaajassa. Oppilas voi lukea vastauksen suoraan eikä laskea hydrostaattista osaa. Näytä kuvaajassa vain suora pinnan arvolle (esim. syvyydet 0–5 m) tai kysy syvyyttä, jota kuvaaja ei kata, ja muuta järkevyysvaihe.
-- **p-10 (fi-easy):** tehtävän nimi "Tilavuus ei muutu" on vastaus kysymykseen "Mikä suure pysyy samana?". Nimeksi esim. "Lämpenevä jäykkä astia". fi:ssä ja en:ssä nimi "Isokoorinen tilanmuutos" nimeää termin, joka on vastauksen perustelu; vaihda neutraaliksi samalla.
+Ei ole.
+- p-4: kuvaaja kattaa vain 0-10 m, kysytty syvyys on 25 m, joten vastausta ei voi lukea kuvaajasta. Oppilas lukee vain pintapaineen (101 kPa) ja laskee p0 + rho g h. Virhearvo 245,25 kPa (pelkkä hydrostaattinen paine) saa nimeävän palautteen. Ratkaisu sanoo suoraan, ettei arvoa voi lukea, ja järkevyysvaihe (n. 350 kPa) arvioi laskennan eikä viittaa kuvaajan arvoon. Nimi ei paljasta menetelmää. Kolme kieltä vastaavat toisiaan.
+- p-10: nimi on neutraali kaikilla kolmella kielellä ("Jäykän astian lämmitys" / "Heating a rigid vessel"); isokoorisen termi on enää vain oikean vaihtoehdon palautteessa, joka näkyy vasta vastaamisen jälkeen. Muu tehtävä (vaihtoehdot, palautteet, ratkaisu) ennallaan.
+- Muu pankki: tehtävien lukumäärä ja rakenne ennallaan (28 tehtävää); tiedoston suuri diff johtuu rivinvaihtojen/muotoilun muutoksesta, ei sisällöstä (otoksella p-4 ja p-10 tarkistettu, muita ei tarkistettu rivi riviltä).
 
 ## Polish
 - p-19: virhearvon 123,46 palaute "käytit halkaisijaa pinta-alana" on epätarkka; virhe on $A = d^2$ ("neliöit halkaisijan").
