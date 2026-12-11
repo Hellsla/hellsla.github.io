@@ -124,5 +124,64 @@ expect("the template file is language-neutral JSON with no HTML or text for stud
 expect("rutiini.py never imports random or reads the network", "import random" not in (HERE / "rutiini.py").read_text() and "urllib" not in (HERE / "rutiini.py").read_text())
 expect("check on the repository's templates passes", R.check() == 0)
 
+# ---- part 6: the review gate and the translation check (work queue 46.3, plan part 9) ---------------------------------------
+import shutil, tempfile
+import rutiini_sivu as S, check_i18n as CI
+tmp = pathlib.Path(tempfile.mkdtemp(prefix="rutiini-portti-"))
+try:
+    (tmp / "rutiinit" / "TESTI").mkdir(parents=True)
+    shutil.copy(R.RUTIINIT / "_testi" / "testi-r-yksikot.json", tmp / "rutiinit" / "TESTI" / "testi-r-yksikot.json")
+    TID = "testi-r-yksikot"
+    fi = {"v": 1, "nimi": "Yksikot", "variantit": {"kmh-ms": {"tilanne": {"a": "Nopeus $ {{v}}\\,\\text{km/h}$.", "*": "Muu $ {{v}}\\,\\text{km/h}$."}, "kysymys": "Kuinka suuri?",
+                "ratkaisu": ["1", "2", "3", "4", "5", "{{a}} {{sn}}", "7"]}}, "virheet": {"kerrottu": "Meni väärin."}}
+    def put(lang, data):
+        f = tmp / "content" / lang / "TESTI" / "rutiinit" / f"{TID}.json"; f.parent.mkdir(parents=True, exist_ok=True)
+        f.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+    for l in S.LANGS: put(l, fi)
+    def rep(name, verdict="PASS", h=None):
+        d = S.review_dir("TESTI", TID, tmp / "content") / "review"; d.mkdir(parents=True, exist_ok=True)
+        (d / f"{name}.md").write_text(f"VERDICT: {verdict}\nCONTENT-HASH: {h or S.content_hash('TESTI', TID, tmp / 'rutiinit', tmp / 'content')}\n")
+    st = lambda: S.status("TESTI", TID, tmp / "rutiinit", tmp / "content")
+    pub = lambda: S.published("TESTI", tmp / "rutiinit", tmp / "content")
+    expect("a template with no reports is a draft and is left out of the page", st()["state"] == "draft" and pub()[0] == [] and pub()[1][0][0] == TID)
+    h0 = S.content_hash("TESTI", TID, tmp / "rutiinit", tmp / "content")
+    expect("the fingerprint is stable", h0 == S.content_hash("TESTI", TID, tmp / "rutiinit", tmp / "content") and len(h0) == 16)
+    rep("science"); rep("pedagogy")
+    expect("two PASS are not enough (no visual baseline for a routine template)", st()["state"] == "draft")
+    rep("visual", "FAIL")
+    expect("a visual FAIL keeps it a draft", st()["state"] == "draft")
+    rep("visual")
+    expect("three PASS for the current fingerprint: reviewed and published", st()["state"] == "reviewed" and pub()[0] == [TID])
+    d = S.data("TESTI", "fi", lambda k, **kw: k, root=tmp / "rutiinit", text_root=tmp / "content", gate=True)
+    expect("the page carries the reviewed template", d is not None and [c["id"] for c in d["cards"]] == [TID])
+    changed = json.loads(json.dumps(fi)); changed["virheet"]["kerrottu"] = "Toinen teksti."; put("en", changed)
+    expect("a text change in one language stales all three reviews", st()["state"] == "draft" and all(v == "stale" for v in st()["reports"].values()), st())
+    expect("... and the page is not built while no template is reviewed", S.data("TESTI", "fi", lambda k, **kw: k, root=tmp / "rutiinit", text_root=tmp / "content", gate=True) is None)
+    put("en", fi); expect("the same text again is the same fingerprint (reports current again)", st()["state"] == "reviewed")
+    ver = R.VERSION
+    try:
+        R.VERSION = ver + 1
+        expect("the generator version is part of the fingerprint", S.content_hash("TESTI", TID, tmp / "rutiinit", tmp / "content") != h0)
+    finally: R.VERSION = ver
+    (tmp / "content" / "fi-easy" / "TESTI" / "rutiinit" / f"{TID}.json").unlink()
+    rep("science"); expect("a missing language file is never reviewed", st()["state"] == "draft")
+    put("fi-easy", fi)
+    bad = S.review_dir("TESTI", TID, tmp / "content") / "review" / "science.md"; bad.write_text("not a report\n")
+    expect("a malformed report is found by verify", len(S.report_problems(tmp / "rutiinit", tmp / "content")) == 1)
+
+    # translation check
+    errs, notes = [], []
+    CI.rutiini_text_diff(fi, fi, "x", errs); expect("identical texts pass the translation check", not errs, errs)
+    tr = json.loads(json.dumps(fi)); tr["variantit"]["kmh-ms"]["tilanne"].pop("a"); tr["variantit"]["kmh-ms"]["kysymys"] = "How big? {{v}}"
+    tr["variantit"]["kmh-ms"]["ratkaisu"].pop(); tr["virheet"]["uusi"] = "x"
+    e2 = []; CI.rutiini_text_diff(fi, tr, "x", e2)
+    expect("a lost context, a new placeholder, a lost step and a new error are found", any("tilanne" in e for e in e2) and any("placeholders" in e for e in e2) and any("items" in e for e in e2) and any("virheet" in e for e in e2), e2)
+    tr2 = json.loads(json.dumps(fi)); tr2["variantit"]["kmh-ms"]["kysymys"] = "How big?"; tr2["variantit"]["kmh-ms"]["tilanne"]["a"] = "Speed $ 5\\,\\text{km/h}$."
+    e3 = []; CI.rutiini_text_diff(fi, tr2, "x", e3)
+    expect("a lost {{v}} in a situation and a changed formula are found", sum("placeholders" in e or "formulas" in e for e in e3) >= 1, e3)
+    (tmp / "content" / "en" / "TESTI" / "rutiinit" / f"{TID}.json").unlink()
+    CI.check_rutiinit("en", errs, notes, tmp / "content"); expect("a missing translation is listed, not an error", not errs and notes == [f"TESTI/rutiinit/{TID}"], (errs, notes))
+finally: shutil.rmtree(tmp, ignore_errors=True)
+
 print(f"\n{len(failures)} failure(s)" if failures else "\nall tests passed")
 sys.exit(1 if failures else 0)
