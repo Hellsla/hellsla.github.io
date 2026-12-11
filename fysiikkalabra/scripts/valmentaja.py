@@ -217,7 +217,7 @@ def languages():
 
 # ---- the pages (work queue 11b PR 4; plan 6.1-6.2): the coach page and the row and tile on the course page ---------------
 PAGE = "FY9-valmentaja.html"
-UI_KEYS = ("diag", "min", "why_stale", "why_wrong", "why_new", "why_more", "basis", "own", "note", "row_one", "row_n", "go", "resume", "clear", "clear_confirm", "nostore", "goal_h", "goal_lead", "goal_none", "goal_LE", "goal_MC", "goal_BA", "courses_h", "courses_lead", "courses_none", "set_note", "steps_h", "mistakes_h", "mistakes_n", "mini_item", "mini_exam") + ("path_h", "path_len", "path_14", "path_28", "path_exam", "path_per", "path_min", "path_mins", "path_save", "path_del", "path_today", "path_over", "path_note", "path_chapters", "path_done", "path_all", "path_one")
+UI_KEYS = ("heat_h", "heat_one", "heat_n", "open_pack", "tier_1", "tier_2", "tier_3", "diag", "min", "why_stale", "why_wrong", "why_new", "why_more", "basis", "own", "note", "row_one", "row_n", "go", "resume", "clear", "clear_confirm", "nostore", "goal_h", "goal_lead", "goal_none", "goal_LE", "goal_MC", "goal_BA", "courses_h", "courses_lead", "courses_none", "set_note", "steps_h", "mistakes_h", "mistakes_n", "mini_item", "mini_exam") + ("path_h", "path_len", "path_14", "path_28", "path_exam", "path_per", "path_min", "path_mins", "path_save", "path_del", "path_today", "path_over", "path_note", "path_chapters", "path_done", "path_all", "path_one")
 STATES = ("none", "few", "practise", "growing", "strong", "strongdue")
 
 
@@ -248,6 +248,7 @@ def ui_json(T):
     t["steps"] = step_labels(T)
     t.update({"state_" + s: T("coach.state_" + s) for s in STATES})
     t["comp"] = {c: T("competency." + c) for c in practice.framework()["competencies"]}
+    t["heat_comp"] = T("coach.heat_comp"); t["heat_unit"] = T("coach.heat_unit")   # the short names of the heat map's columns and rows (69.2)
     t["chapter"] = T("site.chapter_n", n="{n}")
     return _esc(json.dumps(t, ensure_ascii=False))
 
@@ -265,6 +266,7 @@ def page_body(T, index, course_page, lang=None, mini=None):
             f'<noscript><p class="notice" role="note">{T("coach.nojs")}</p></noscript>'
             f'<section aria-labelledby="coach-next-h"><h2 id="coach-next-h">{T("coach.next")}</h2><div id="coach-recs"></div>'
             f'<p class="coach-free"><a href="yo-sekoitin.html">{T("coach.free")}</a> · <a href="{course_page}">{T("site.back_to_course", course="FY9")}</a></p></section>'
+            f'<section class="coach-heat" id="coach-heat" aria-labelledby="coach-heat-h" hidden><h2 id="coach-heat-h">{T("coach.heat_h")}</h2><div class="coach-heat-body"></div></section>'
             f'<details class="coach-set" id="coach-set" hidden><summary>{T("coach.goal_h")}</summary><div class="coach-set-body"></div></details>'
             f'<details class="coach-areas" id="coach-areas" hidden><summary>{T("coach.areas")}</summary><div class="coach-areas-body"></div></details>'
             f'<details class="coach-areas" id="coach-steps" hidden><summary>{T("coach.steps_h")}</summary><div class="coach-steps-body"></div></details>'
