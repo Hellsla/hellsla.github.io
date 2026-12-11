@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: e90ca7656060cd4f
+CONTENT-HASH: 761c9233e27ca721
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review (fi): expansion from larger mean particle spacing (C simplification); hole grows; water densest at ≈ 4 °C, sinks to the bottom; stage split only; recomputed in one script; hash same at start and end.
+batch delta review: option figures on "Reikä lämpiää" and teacher-approved hero/scene/expansion pictures; new distractor "reiästä tulee soikea" is wrong under the stated uniform heating of an isotropic plate, feedback right (all distances scale by the same factor, shape kept, diameter grows); exactly one correct option.
