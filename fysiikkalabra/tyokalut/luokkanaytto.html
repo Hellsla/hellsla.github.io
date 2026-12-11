@@ -319,6 +319,9 @@ button:disabled{opacity:.5;cursor:default;filter:none}
 .wheel-nums button[aria-pressed="false"]{background:#fff;color:var(--navy);text-decoration:line-through}
 .wheel-hist{margin:0;font-size:17px;font-weight:700;line-height:1.4;overflow-wrap:anywhere}
 .wheel-hist b{font-weight:900}
+.wheel-hint{margin:8px 0 0;font-size:15px;line-height:1.35;color:#3f4b6b}
+.wheel-ok{font-weight:800;color:var(--navy)}
+.wheel-hint:empty{display:none}
 .wheel-hidden{display:none!important}
 @media(prefers-reduced-motion:reduce){.wheel-widget *{transition:none!important}}
 @media(forced-colors:active){.wheel-seg{stroke:CanvasText}}
@@ -498,6 +501,8 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
           <div id="wheelNamesPane">
             <textarea class="wheel-names" id="wheelNames" aria-label="Nimilista, yksi nimi per rivi" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-noi18n></textarea>
             <p style="margin:8px 0 0"><button type="button" class="wheel-small" id="wheelClearNames">Tyhjennä lista</button></p>
+            <p class="wheel-hint">Voit liittää luokkalistan: nimet näytetään muodossa Etunimi S.</p>
+            <p class="wheel-hint wheel-ok" id="wheelPasteNote" role="status" aria-live="polite"></p>
           </div>
           <div id="wheelNumsPane">
             <label class="wheel-row" for="wheelMax">Suurin numero <input id="wheelMax" type="number" inputmode="numeric" min="2" max="100" value="30"></label>
@@ -683,10 +688,15 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     "Poista arvottu listalta": "Remove the drawn one from the list",
     "Pyöräytä": "Spin",
     "Arvotut": "Drawn",
+    "Voit liittää luokkalistan: nimet näytetään muodossa Etunimi S.": "You can paste a class list: names are shown as First name S.",
     "Lista on tyhjä": "The list is empty",
     "Kaikki on arvottu": "Everything has been drawn",
     "vaihtoehtoa": "options",
     "Opiskelija": "Student",
+    "nimi lisätty": "name added",
+    "nimeä lisätty": "names added",
+    "muodossa": "as",
+    "Etunimi": "First name",
     "⠿ Laskin · Abicus": "⠿ Calculator · Abicus",
     "Sulje laskin": "Close calculator",
     "Peruuta": "Cancel",
@@ -1818,6 +1828,33 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       return out;
     }
 
+    // Pasted class list from the school's student system: lines like
+    //   1<TAB>[Surname Given](https://…)<TAB>[26-1B](https://…)<TAB>
+    // become "Given S" (given name + first letter of the surname). Only this list form is converted;
+    // a plain pasted name is left as it is. Nothing is stored or sent.
+    const MDLINK = /\[([^\]]*)\]\([^)]*\)/g;
+    const cap = w => w.length > 1 && w === w.toUpperCase() && w !== w.toLowerCase()
+      ? w.toLowerCase().replace(/(^|[-'])(\p{L})/gu, (m, a, b) => a + b.toUpperCase()) : w;
+    function shortName(full){
+      const w = full.replace(/\s+/g, ' ').trim().split(' ').filter(Boolean);
+      if (w.length < 2) return w.join(' ');
+      const initial = [...w[0]][0].toLocaleUpperCase();
+      return cap(w[1]) + ' ' + initial; // first word = surname (a hyphen stays in the word), second = first given name
+    }
+    const isRoster = text => String(text).split(/\r?\n/).some(l => /\[[^\]]+\]\([^)]*\)/.test(l) || /^\s*\d+\t\s*\S/.test(l));
+    function parseRoster(text){
+      const out = [];
+      String(text).split(/\r?\n/).forEach(line => {
+        const hasLink = /\[[^\]]+\]\([^)]*\)/.test(line), tabbed = /\t/.test(line);
+        if (!line.trim()) return;
+        if (!hasLink && !tabbed){ out.push(line.trim()); return; }  // a plain name stays as it is
+        const cols = line.split('\t').map(c => c.replace(MDLINK, '$1').trim()).filter(c => c !== '');
+        const name = cols.find(c => !/^\d+$/.test(c));            // not the row number; the class column comes after the name
+        if (name) out.push(shortName(name));
+      });
+      return out;
+    }
+
     const KEY = 'kiviruukki.wheel';
     const W = {mode: 'numbers', max: 30, off: new Set(), remove: false, history: [], removed: [], usedNums: new Set(), rot: 0, busy: false, result: null, winIdx: -1, pending: null};
     try{
@@ -1835,7 +1872,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       main: $('#wheelSvg'), svg: $('#wheelSvg'), rot: $('#wheelRot'), result: $('#wheelResult'), note: $('#wheelNote'),
       spin: $('#wheelSpin'), reset: $('#wheelReset'), tabN: $('#wheelTabNames'), tabM: $('#wheelTabNums'),
       namesPane: $('#wheelNamesPane'), numsPane: $('#wheelNumsPane'), names: $('#wheelNames'), clearNames: $('#wheelClearNames'),
-      max: $('#wheelMax'), nums: $('#wheelNums'), allNums: $('#wheelAllNums'), remove: $('#wheelRemove'), hist: $('#wheelHist')
+      pasteNote: $('#wheelPasteNote'), max: $('#wheelMax'), nums: $('#wheelNums'), allNums: $('#wheelAllNums'), remove: $('#wheelRemove'), hist: $('#wheelHist')
     };
     const COLORS = [['#012169', '#ffffff'], ['#fca5c7', '#012169'], ['#cfd9f3', '#012169']];
     const NS = 'http://www.w3.org/2000/svg';
@@ -1971,8 +2008,24 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       flush(); W.mode = b.dataset.wmode; W.history = []; W.result = null; W.winIdx = -1; W.rot = 0; save(); refresh();
       (W.mode === 'names' ? el.names : el.max).focus();
     }));
-    el.names.addEventListener('input', () => { flush(); W.result = null; W.winIdx = -1; W.rot = 0; refresh(); });
-    el.clearNames.addEventListener('click', () => { flush(); el.names.value = ''; W.removed = []; W.history = []; W.result = null; W.winIdx = -1; W.rot = 0; refresh(); el.names.focus(); });
+    let pasted = 0; // how many names the last paste added (the count only, never a name)
+    function showPasteNote(){ el.pasteNote.textContent = pasted ? `${pasted} ${t(pasted === 1 ? 'nimi lisätty' : 'nimeä lisätty')}, ${t('muodossa')} ${t('Etunimi')} S` : ''; }
+    el.names.addEventListener('paste', e => {
+      if (W.busy) return;
+      const text = (e.clipboardData || window.clipboardData).getData('text');
+      if (!isRoster(text)) return;                                   // anything else pastes as usual
+      e.preventDefault(); flush();
+      const names = parseRoster(text); if (!names.length) return;
+      const a = el.names.selectionStart, b = el.names.selectionEnd, v = el.names.value;
+      const before = v.slice(0, a), after = v.slice(b);
+      const ins = (before && !before.endsWith('\n') ? '\n' : '') + names.join('\n') + (after && !after.startsWith('\n') ? '\n' : '');
+      el.names.value = before + ins + after;
+      const pos = (before + ins).length; el.names.setSelectionRange(pos, pos);
+      el.names.dispatchEvent(new Event('input'));
+      pasted = names.length; showPasteNote();
+    });
+    el.names.addEventListener('input', e => { if (e.inputType !== undefined || e.isTrusted) { pasted = 0; showPasteNote(); } flush(); W.result = null; W.winIdx = -1; W.rot = 0; refresh(); });
+    el.clearNames.addEventListener('click', () => { flush(); pasted = 0; showPasteNote(); el.names.value = ''; W.removed = []; W.history = []; W.result = null; W.winIdx = -1; W.rot = 0; refresh(); el.names.focus(); });
     el.max.addEventListener('change', () => {
       flush();
       let v = Math.round(Number(el.max.value));
@@ -1988,12 +2041,12 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     });
     el.allNums.addEventListener('click', () => { flush(); W.off.clear(); W.result = null; W.winIdx = -1; save(); refresh(); });
     el.remove.addEventListener('change', () => { flush(); W.remove = el.remove.checked; save(); render(); });
-    document.addEventListener('langchange', render);
+    document.addEventListener('langchange', () => { render(); showPasteNote(); });
     document.addEventListener('langchange', redraw);
     refresh();
-    return {randInt, parseLines, pool, state: W};
+    return {randInt, parseLines, parseRoster, pool, state: W};
   })();
-  window.kiviruukkiWheel = {randInt: wheelApi.randInt, parseLines: wheelApi.parseLines};
+  window.kiviruukkiWheel = {randInt: wheelApi.randInt, parseLines: wheelApi.parseLines, parseRoster: wheelApi.parseRoster};
 
   // --- Background, presentation and fullscreen ---------------------------
   const bgButtons=$$('.bg-btn');
