@@ -49,6 +49,7 @@
       "id": "ennuste-1",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Prediction 1: efficiency of a petrol engine",
       "prompt": "The petrol engine of a car takes a power of $60\\,\\text{kW}$ from the chemical energy of the fuel. What fraction of this power becomes the useful power needed to move the car?",
       "justify": true,
@@ -59,19 +60,23 @@
       "choices": [
         {
           "text": "About $90\\,\\%$, because a modern engine wastes only a little energy.",
+          "figure": "fy2-4/opt-eta-90",
           "feedback": "Not quite. The typical efficiency of a petrol engine is about $25\\,\\%$ (the value of the simulation model). About $90\\,\\%$ is typical for an electric motor and a kettle, but in a petrol engine most of the energy of the fuel is released as hot exhaust gases and as heat of the engine."
         },
         {
           "text": "About $60\\,\\%$.",
+          "figure": "fy2-4/opt-eta-60",
           "feedback": "Not quite. If the efficiency were $60\\,\\%$, the losses would be only $24\\,\\text{kW}$. However, the exhaust gases and the cooling carry away most of the energy of the fuel as heat: the typical efficiency is about $25\\,\\%$ (the value of the simulation model)."
         },
         {
           "text": "About $25\\,\\%$, because most of the energy of the fuel becomes heat.",
+          "figure": "fy2-4/opt-eta-25",
           "correct": true,
           "feedback": "Right. The typical efficiency is about $25\\,\\%$ (the value of the simulation model), so the useful power is $15\\,\\text{kW}$ and the loss power $45\\,\\text{kW}$. The real efficiency depends on the driving situation: at a small load, such as in city driving, it is clearly lower."
         },
         {
           "text": "About $5\\,\\%$, because the engine gets very hot.",
+          "figure": "fy2-4/opt-eta-5",
           "feedback": "Not quite. The efficiency of a petrol engine is greater than that of an incandescent lamp: the typical value is about $25\\,\\%$ (the value of the simulation model). Still, getting hot is a sign of losses, and an engine has them too."
         }
       ],
@@ -81,6 +86,7 @@
       "id": "ennuste-2",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Prediction 2: efficiency of an incandescent lamp",
       "prompt": "An incandescent lamp takes an electrical power of $40\\,\\text{W}$. What share of the electrical energy taken becomes light?",
       "justify": true,
@@ -91,18 +97,22 @@
       "choices": [
         {
           "text": "About $90\\,\\%$, because the job of a lamp is to produce light.",
+          "figure": "fy2-4/opt-lamp-90",
           "feedback": "Not quite. The filament of an incandescent lamp is glowing hot, and most of the electrical energy leaves as heat and infrared radiation, not as visible light. The value of the simulation model is about $5\\,\\%$. About $90\\,\\%$ is typical for a kettle and an electric motor."
         },
         {
           "text": "About $60\\,\\%$, because light is the main product of a lamp, but some is lost as heat.",
+          "figure": "fy2-4/opt-lamp-60",
           "feedback": "Not quite. Then $24\\,\\text{W}$ would become light and only $16\\,\\text{W}$ would be heat. A hot filament, however, radiates most of its energy as heat and infrared radiation: the value of the simulation model is about $5\\,\\%$."
         },
         {
           "text": "About $30\\,\\%$, because the lamp is almost as good as an LED lamp.",
+          "figure": "fy2-4/opt-lamp-30",
           "feedback": "Not quite. About $30\\,\\%$ is the value of the simulation model for an LED lamp. The filament of an incandescent lamp is much hotter and the losses are greater: the value of the model is about $5\\,\\%$."
         },
         {
           "text": "About $5\\,\\%$, because the filament gets hot and most of the energy becomes thermal energy.",
+          "figure": "fy2-4/opt-lamp-5",
           "feedback": "Right. The efficiency of an incandescent lamp is about $5\\,\\%$ (the value of the simulation model), so the light is $2\\,\\text{W}$ and the thermal power $38\\,\\text{W}$. The real efficiency depends on the device: the values of different lamps differ from this.",
           "correct": true
         }
