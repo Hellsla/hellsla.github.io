@@ -3371,6 +3371,10 @@
     "kind_word": "explanation or plan",
     "random": "Pick three tasks",
     "count": "Showing {shown}/{total} tasks",
+    "tier": "Level",
+    "prompt": "Type a search word or choose a filter to see the tasks here.",
+    "more": "Show 10 more",
+    "fail": "The tasks could not be loaded. Open the page from its web address and try again.",
     "none": "No task matches your choices. Choose Show all.",
     "course_heading": "Exam task mixer",
     "course_lead": "All exam-style tasks of the review lessons and the modules on one page, to filter or pick at random."

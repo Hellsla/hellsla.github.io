@@ -445,16 +445,17 @@ with sync_playwright() as pw:
                     pg.click(".bank-reset"); pg.wait_for_timeout(30)
                     back = pg.evaluate("document.querySelectorAll('.bank-item:not([hidden])').length")
                     expect(f"{lang}/{name} at {w} px: the bank filters without reloading and 'show all' brings all {total} back", hidden and back == total, (hidden, back))
-                if name == "yo-sekoitin.html" and w == 390:     # the task mixer: filters in place, a random pick of three, reset
+                if name == "yo-sekoitin.html" and w == 390:     # the task mixer: filters in place, a random pick of three, reset (the library, 69.4: the list waits for a search; test_kirjasto.py checks the rest)
+                    lazy = pg.query_selector("#bank-prompt") is not None
                     total = pg.evaluate("document.querySelectorAll('.bank-item').length")
-                    pg.click("[data-random]"); pg.wait_for_timeout(30)
+                    pg.click("[data-random]"); pg.wait_for_timeout(300)
                     pick = pg.evaluate("document.querySelectorAll('.bank-item:not([hidden])').length")
-                    pg.click("button[type=reset]"); pg.wait_for_timeout(30)
+                    pg.click("button[type=reset]"); pg.wait_for_timeout(100)
                     back = pg.evaluate("document.querySelectorAll('.bank-item:not([hidden])').length")
                     links = pg.evaluate("[...document.querySelectorAll('.bank-item a')].map(a => a.getAttribute('href'))")
                     missing = [h for h in links if not (base / h.split("#")[0]).is_file()]
-                    expect(f"{lang}/yo-sekoitin at {w} px: {total} tasks, a random pick shows {min(3, total)}, 'show all' brings all back, every link reaches a page",
-                           total > 0 and pick == min(3, total) and back == total and not missing, (total, pick, back, missing[:3]))
+                    expect(f"{lang}/yo-sekoitin at {w} px: {total} tasks, a random pick shows {min(3, total)}, 'show all' brings " + ("the first 10 of the whole library back" if lazy else "all back") + ", every link reaches a page",
+                           total > 0 and pick == min(3, total) and back == (min(10, total) if lazy else total) and not missing, (total, pick, back, missing[:3]))
                 if name == "index.html" and (w, hgt) == (1440, 900):   # B 287 K1: the page may scroll; the first screen shows the large tile and every module
                     fs = pg.evaluate("[document.querySelector('.tile-start').getBoundingClientRect().top, Math.max(...[...document.querySelectorAll('.tiles:not(.local-tiles) .tile')].map(e => e.getBoundingClientRect().bottom))]")
                     expect(f"{lang}: at {w} x {hgt} the large tile and every module's tile are in the first screen ({round(fs[1])} px)", fs[0] > 0 and fs[1] <= hgt, fs)

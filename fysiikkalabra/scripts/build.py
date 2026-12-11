@@ -1701,7 +1701,14 @@ def build_language(lang):
     mcode = next((code for code, c in local_courses.load().items() if c.get("mixer")), None)
     if mcode:
         crumb = f' › <a href="{mcode}.html">{mcode}</a>' if mcode in local else ""   # the course page only where this language has it
-        (out / mixer.PAGE).write_text(page(T("mixer.title"), mixer.page_body(T, mixer.items(lang, T, list(practice_built), unit_pub)) + '<script src="invfilter.js"></script>',
+        mparts, mtiers = [], None                # the library (work queue 69.4): the FY9 short tasks in one light part per unit, fetched on the first search
+        if lang in valmentaja.languages():
+            midx = valmentaja.build(lang, unit_pub)
+            if midx["units"]:
+                mtiers = {t["id"]: t["tier"] for t in midx["tasks"] if t["kind"] == "long"}
+                mparts = mixer.write_shards(midx, T, out)
+                expected.extend((out.relative_to(SITE) / x["url"]).as_posix() for x in mparts)
+        (out / mixer.PAGE).write_text(page(T("mixer.title"), mixer.page_body(T, mixer.items(lang, T, list(practice_built), unit_pub, mtiers), mparts) + '<script src="invfilter.js"></script>',
                                            f'<a href="index.html">{T("site.name")}</a>{crumb} › {T("mixer.title")}', mixer.PAGE, T("mixer.description")))
         mixer_built.append(mixer.PAGE)
     if mcode and local_courses.load()[mcode].get("coach") and lang in valmentaja.languages():   # the coach page (scripts/valmentaja.py, work queue 11b PR 4)
