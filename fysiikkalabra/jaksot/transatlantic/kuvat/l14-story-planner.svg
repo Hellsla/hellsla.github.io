@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" role="presentation" focusable="false"><title>The Story Planner: five boxes to fill in before you write</title>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#012169"/></marker></defs>
+<rect x="12" y="20" width="196" height="88" rx="10" fill="#d0e6fb" stroke="#1971c2" stroke-width="3"/>
+<foreignObject x="20" y="28" width="196" height="36"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:24px;text-align:center;white-space:nowrap;font-weight:700">$\text{1. World}$</div></foreignObject>
+<foreignObject x="20" y="66" width="196" height="32"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:21px;text-align:center;white-space:nowrap">$\text{2040, a place}$</div></foreignObject>
+<rect x="222" y="20" width="196" height="88" rx="10" fill="#eee8d9" stroke="#4b5563" stroke-width="3"/>
+<foreignObject x="230" y="28" width="196" height="36"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:24px;text-align:center;white-space:nowrap;font-weight:700">$\text{2. Technology}$</div></foreignObject>
+<foreignObject x="230" y="66" width="196" height="32"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:21px;text-align:center;white-space:nowrap">$\text{one idea, checked}$</div></foreignObject>
+<rect x="432" y="20" width="196" height="88" rx="10" fill="#ffd8cc" stroke="#c92a2a" stroke-width="3"/>
+<foreignObject x="440" y="28" width="196" height="36"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:24px;text-align:center;white-space:nowrap;font-weight:700">$\text{3. Problem}$</div></foreignObject>
+<foreignObject x="440" y="66" width="196" height="32"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:21px;text-align:center;white-space:nowrap">$\text{a person, a conflict}$</div></foreignObject>
+<rect x="108" y="180" width="196" height="88" rx="10" fill="#d3f0d8" stroke="#2f9e44" stroke-width="3"/>
+<foreignObject x="125" y="188" width="196" height="36"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:24px;text-align:center;white-space:nowrap;font-weight:700">$\text{4. Plot}$</div></foreignObject>
+<foreignObject x="125" y="226" width="196" height="32"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:21px;text-align:center;white-space:nowrap">$\text{start, turn, end}$</div></foreignObject>
+<rect x="328" y="180" width="196" height="88" rx="10" fill="#fff3bf" stroke="#e67700" stroke-width="3"/>
+<foreignObject x="335" y="188" width="196" height="36"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:24px;text-align:center;white-space:nowrap;font-weight:700">$\text{5. Consequences}$</div></foreignObject>
+<foreignObject x="335" y="226" width="196" height="32"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:21px;text-align:center;white-space:nowrap">$\text{gains and losses}$</div></foreignObject>
+<path d="M208 64H220" stroke="#012169" stroke-width="3" fill="none" marker-end="url(#ar)"/>
+<path d="M418 64H430" stroke="#012169" stroke-width="3" fill="none" marker-end="url(#ar)"/>
+<path d="M530 108V144H206V176" stroke="#012169" stroke-width="3" fill="none" marker-end="url(#ar)"/>
+<path d="M304 224H326" stroke="#012169" stroke-width="3" fill="none" marker-end="url(#ar)"/>
+<foreignObject x="20" y="290" width="600" height="32"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:21px;text-align:center;white-space:nowrap">$\text{numbers show the order in which you fill in the boxes}$</div></foreignObject>
+</svg>

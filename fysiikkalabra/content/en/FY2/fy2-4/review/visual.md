@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: d29a5829c1127eab
+CONTENT-HASH: 37dbb1f02c777754
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] fy2-4-theory-1280-3 — a tall empty gap sits between the "Comparing two lamps" paragraphs and the figure's row (figure placed beside a 6-line block, then paragraph runs on) — shared component, leave.
+- [Minor] fy2-4-stage-ennusta-390-1 / open-ennusta-1280, en — the "40 W", "useful" and "loss" labels inside the four small energy-flow pictures are very small at 390 px and 1280 px (~8 px) — acceptable as option thumbnails; if the figure source is ever redrawn, enlarge the labels slightly.
 
 ## Checked
-- Delta (inquiry.json prediction 2 and experiment 2 intro, misconception paragraph in lesson.md).
-- fy2-4-stage-ennusta-390 and fy2-4-open-ennusta-1280: new prediction 2 with four options; every value is LaTeX with a thin space and unit ($40\,\text{W}$, $5\,\%$ ...), no clipping, rows whole.
-- fy2-4-exp-koe-2-390-1: the longer intro reads as a clean paragraph, the sim readout shows $P_\text{a}=2\,\text{W}$ matching the prediction feedback.
-- fy2-4-theory-1280-3: the figure and the closed Common misconception box intact.
+- fy2-4-stage-ennusta-390-1.png (phone, Ennusta stage, ennuste-2 with four option pictures) and fy2-4-open-ennusta-1280.png (laptop, 2x2 option grid, ennuste-1 closed under the optional box) in English.
+- Pictures match their options (5 %: thin useful arrow, 90 %: thin loss arrow, 60 %, 30 % between), same scale and palette, nothing clipped or overlapping, text beside each picture reads, option cards stay equal-height with no large empty gap; no horizontal overflow.
+- ennuste-1 pictures are inside the closed optional box and were not opened in a capture; the same figure component renders them. Delta covered only the ennuste-1/2 picture options.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

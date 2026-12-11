@@ -1,24 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 41a5dc8b772277dd
+CONTENT-HASH: fdb2d813fd1a1399
 
 ## Blocking
 (none)
 
 ## Polish
-- lesson.md:183 — "Kysytään sitä mekaanista energiaa $E_\text{lämpö}$, jonka kitka muuttaa" is clumsy for an S2 reader — "Kysytään, kuinka paljon kitka muuttaa mekaanista energiaa lämpöenergiaksi ($E_\text{lämpö}$)."
-- inquiry.json check-2 solution, Periaate — "Osa siitä lähtee lampusta lämpösäteilynä" brings in a new idea (thermal radiation) in a calculation solution; the lesson never introduces it. Drop the sentence or say "lämpöenergia siirtyy ympäristöön".
-- inquiry.json exp-1 — pred-1 asks about the bottom, but the table's rows (1,0 / 2,0 / 3,0 s) show the bottom only approximately (t = 1,0 s). The intro says it, but add "t = 1,0 s on lähimpänä pohjaa, joten E_p on lähes nolla" to the model answer so the refutation of the "both zero" option is explicit.
-- inquiry.json siirto solution, Järkevyys — "Ihmisen lihakset ovat tunnetusti tehottomia: pyöräilijä hikoilee." is a loose remark; efficiency is a later chapter. Shorten to the check (85 + 335 = 420).
-- lesson.md:224 — the Yleinen virhekäsitys paragraph names two errors in one block; split it into two short paragraphs for S2 readers.
+(none)
 
 ## Checked
-- Learning path: Pohdinta question (where does the ball's energy go?) is answered by the model answer of check-3 and the reflect item. Slot goals are met: mechanical, radiation, chemical and nuclear energy; conservation as a general principle. No E_k or E_p formulas, which is correct for FY2.
-- Predictions: pred-1 (frictionless) and pred-2 (friction) each have misconception-based distractors ("liike kuluttaa", "pysähtyneellä ei energiaa", "energia half-pipeen") whose feedback repairs the idea. Each is refutable by its own table (E column constant).
-- Experiments: each experiment locks friction and h0, varies t, and reveals the prediction after 3 rows. The sim's sum is computed from three independent quantities, so it is not circular. Values are called model values everywhere.
-- Opening data task (bouncing ball, simulated) and the transfer task (cyclist) use the same conservation idea in new settings, with 3 hints and real common-mistake values.
-- Worked example: seven stages, one step each, kJ→J conversion shown, significant-figure remark, check-back.
-- Figures and captures (contact sheet 1, 390 px): hero, energy forms, flashlight and skateboarder figures are legible, uncluttered, with colour plus pattern; each sits by its paragraph. Sim shows only picture, controls and key values, with text behind closed boxes.
-- Checks: concept (nuclear plant, with distractors that repair the confusion between chemical, thermal and nuclear), concept (friction), calculation (kJ→J), explain (observable criteria that match the question). Exit ticket tests the core idea.
-- Fi-easy language: terms (systeemi, eristetty, lämpö vs lämpöenergia) are explained at first use; reading level suits S2.
-- Workload: kertaus, Etsi virhe and the transfer item are optional; one lesson's worth.
-- Not opened: exercise captures (the exercise set is reviewed apart).
+- Delta judged in a full packet: pred-1 now shows four bar-chart pictures as options (layout figures); the 390 px capture shows them legible, each picture agreeing with its option text.
+- The figures are needed to read the options as pictures but do not disclose the answer: all four share the same axis (0-1200 J) and the 981 J reference line, and only the bar heights differ; the alt texts describe the data without marking the correct one.
+- The pictures give a misconception-based contrast: zero bars, a bar above 981 J, a bar below it. They are the same four options as before.
+- Option texts, feedback and commitment gating are unchanged; the feedback names the evidence or repairs the misconception.
+- The prediction can be refuted by exp-1 (table of Ep, Ek, E at three moments, no friction).
+- Learning path, slot goals (energy forms, conservation), the staged example, workload of one lesson and the exit ticket are unchanged from the earlier PASS.
+- Language and phone usability unchanged; deterministic checks (inquiry, layout 360-1280 px) are green.
