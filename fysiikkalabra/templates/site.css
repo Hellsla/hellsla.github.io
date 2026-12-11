@@ -2028,6 +2028,24 @@ main.kr-team{max-width:68rem}
 .kr-btn:hover{background:var(--kr-pink-soft)}
 .kr-btn[hidden]{display:none}
 .kr-copied{font-size:var(--fs-small);color:var(--ink-2)}
+/* 75.C1 TSC Mission Control: the hero (scripts/jaksot.py "hero"): navy, the course's sentence, three counted figures and the first photo, which loads at once. Stacked on a phone, two columns from 56 rem. */
+.kr-hero{display:grid;gap:1.25rem;margin:1.5rem 0 2rem;padding:1.25rem;border-radius:16px;background:var(--kr-navy,#012169);color:#fff}
+.kr-hero-text{display:flex;flex-direction:column;gap:1.1rem;justify-content:center;min-width:0}
+.kr-hero .kr-hero-lead{margin:0;hyphens:manual;max-width:34rem;font:900 clamp(1.25rem,1.05rem + .9vw,1.75rem)/1.35 var(--ahjo-head,var(--sans));color:#fff}
+.kr-hero .kr-hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem;margin:0;padding:0;list-style:none;max-width:none}
+.kr-hero-stats li{display:flex;flex-direction:column;gap:.2rem;padding:.6rem 0 0;border-top:3px solid var(--kr-pink,#fca5c7);font:700 var(--fs-ui) var(--sans);line-height:1.25;color:#fff}
+.kr-hero-stats strong{font:900 clamp(1.9rem,1.5rem + 1.6vw,2.6rem)/1 var(--ahjo-head,var(--sans));color:var(--kr-pink,#fca5c7)}
+.kr-hero-fig{margin:0;min-width:0}
+.kr-hero-fig .kr-fig-pic img{border-radius:10px;aspect-ratio:16/9;object-fit:cover}
+.kr-hero-fig figcaption,.kr-hero-fig .kr-credit,.kr-hero-fig .kr-credit-more,.kr-hero-fig .kr-credit-more summary{font:var(--fs-small) var(--sans);color:#e3e9fb}
+.kr-hero-fig figcaption{margin-top:.5rem}
+.kr-hero-fig .kr-credit{margin:.25rem 0 0}
+.kr-hero-fig .kr-credit-more{margin:.1rem 0 0}.kr-hero-fig .kr-credit-more summary{padding-left:0}
+.kr-hero+.notice{margin-top:1.25rem}
+.kr-hero-fig .kr-credit-more a{color:#fff}
+.kr-hero-fig :focus-visible,.kr-hero a:focus-visible{outline:3px solid var(--kr-pink,#fca5c7);outline-offset:2px}
+@media (min-width:56rem){.kr-hero{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:2rem;padding:1.75rem}}
+@media print{.kr-hero{background:none;color:#000;border:1px solid #000}.kr-hero *{color:#000!important}}
 .kr-principle{margin:1.5rem 0 2rem}
 .kr-principle blockquote{margin:0;padding:1rem 1.25rem;border-left:5px solid var(--kr-pink);border-radius:0 14px 14px 0;background:var(--kr-pink-soft);font:900 clamp(1.125rem,1rem + .5vw,1.375rem)/1.4 var(--ahjo-head);color:var(--kr-navy)}
 .kr-principle blockquote p{margin:0}
