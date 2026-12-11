@@ -7,7 +7,19 @@
   },
   "ui": {
     "nav_label": "Transatlantic Space Camp pages",
-    "external": "opens in a new tab"
+    "external": "opens in a new tab",
+    "phase": "Phase",
+    "lesson": "Lesson",
+    "lessons": "Lessons",
+    "of": "of",
+    "flight_plan": "Flight Plan",
+    "prev": "Previous lesson",
+    "next": "Next lesson",
+    "pager_label": "Lesson navigation",
+    "state": {
+      "live": "Open",
+      "planned": "Planned"
+    }
   },
   "pages": [
     {
@@ -211,12 +223,12 @@
             {
               "title": "Lesson 1 · Welcome to the Space Camp",
               "text": "How can space science change life on Earth? Start here.",
-              "href": "transatlantic-lesson-1.html"
+              "lesson": 1
             },
             {
               "title": "Lesson 2 · Living Beyond Earth",
               "text": "Compare Earth, the Moon and Mars, then test how insulation keeps a habitat warm.",
-              "href": "transatlantic-lesson-2.html"
+              "lesson": 2
             },
             {
               "title": "Mission Projects",
@@ -234,113 +246,53 @@
       "lead": "Sixteen lessons, each built around one question you can answer by the end of it. Lessons open here as they are finished. Reading your Book Club book is homework, separate from the $75\\,\\text{min}$ lessons.",
       "blocks": [
         {
-          "type": "kuva",
-          "id": "flight-path",
-          "file": "flight-plan.svg",
-          "alt": "A winding dotted path with four stops. Stop I is Discover, lessons 1 to 5. Stop II is Design, lessons 6 to 9. Stop III is Innovate, lessons 10 to 12. Stop IV is Publish, lessons 13 to 16, and ends the path with a highlighted circle.",
-          "caption": "The flight plan in four phases, 16 lessons. Each phase ends with something you can show.",
-          "size": "medium"
-        },
-        {
-          "type": "kortit",
-          "id": "phase-1",
-          "title": "Phase I – Discover & Explore · Lessons 1–5",
-          "lead": "Space science, life beyond Earth, satellites, your partner team and the engineering toolkit.",
-          "cards": [
+          "type": "rata",
+          "id": "track",
+          "title": "The four phases of the flight plan",
+          "phases": [
             {
-              "title": "Lesson 1 · Welcome to the Space Camp",
-              "text": "Essential question: How can space science change life on Earth?",
-              "href": "transatlantic-lesson-1.html"
+              "id": "phase-1",
+              "roman": "I",
+              "name": "Discover",
+              "title": "Phase I – Discover & Explore",
+              "lead": "Space science, life beyond Earth, satellites, your partner team and the engineering toolkit.",
+              "lessons": [
+                1,
+                5
+              ]
             },
             {
-              "title": "Lesson 2 · Living Beyond Earth",
-              "text": "Essential question: What would humans need to survive on the Moon or Mars?",
-              "href": "transatlantic-lesson-2.html"
+              "id": "phase-2",
+              "roman": "II",
+              "name": "Design",
+              "title": "Phase II – Design & Build",
+              "lead": "Choose a Mission Project, build a prototype or simulation, test it and make sense of your data.",
+              "lessons": [
+                6,
+                9
+              ]
             },
             {
-              "title": "Lesson 3 · Satellites: Eyes in the Sky",
-              "text": "Essential question: How can satellites help us understand our planet?",
-              "href": "transatlantic-lesson-3.html"
+              "id": "phase-3",
+              "roman": "III",
+              "name": "Innovate",
+              "title": "Phase III – Innovate & Improve",
+              "lead": "Learn from Apollo 13, ask who needs your solution and improve it with evidence and feedback.",
+              "lessons": [
+                10,
+                12
+              ]
             },
             {
-              "title": "Lesson 4 · Meet Your Transatlantic Team",
-              "text": "Essential question: What can we achieve together that we could not achieve alone?",
-              "href": "transatlantic-lesson-4.html"
-            },
-            {
-              "title": "Lesson 5 · Engineering Toolkit",
-              "text": "Essential question: How do engineers turn ideas into working systems?",
-              "href": "transatlantic-lesson-5.html"
-            }
-          ]
-        },
-        {
-          "type": "kortit",
-          "id": "phase-2",
-          "title": "Phase II – Design & Build · Lessons 6–9",
-          "lead": "Choose a Mission Project, build a prototype or simulation, test it and make sense of your data.",
-          "cards": [
-            {
-              "title": "Lesson 6 · Mission Design: From Problem to Solution",
-              "text": "Essential question: How do we turn a real-world problem into a research project?",
-              "href": "transatlantic-lesson-6.html"
-            },
-            {
-              "title": "Lesson 7 · Engineering Lab I: Build",
-              "text": "Essential question: How can we turn our design into reality?",
-              "href": "transatlantic-lesson-7.html"
-            },
-            {
-              "title": "Lesson 8 · Engineering Lab II: Test",
-              "text": "Essential question: Does our solution actually work?"
-            },
-            {
-              "title": "Lesson 9 · Data Lab",
-              "text": "Essential question: What does our evidence actually tell us?"
-            }
-          ]
-        },
-        {
-          "type": "kortit",
-          "id": "phase-3",
-          "title": "Phase III – Innovate & Improve · Lessons 10–12",
-          "lead": "Learn from Apollo 13, ask who needs your solution and improve it with evidence and feedback.",
-          "cards": [
-            {
-              "title": "Lesson 10 · Apollo 13: Failure, Innovation and Problem-Solving",
-              "text": "Essential question: What happens when technology fails?"
-            },
-            {
-              "title": "Lesson 11 · Space Entrepreneurship",
-              "text": "Essential question: Who needs our solution, and why?"
-            },
-            {
-              "title": "Lesson 12 · Engineering Lab III: Improve",
-              "text": "Essential question: How can we improve our solution using evidence and feedback?"
-            }
-          ]
-        },
-        {
-          "type": "kortit",
-          "id": "phase-4",
-          "title": "Phase IV – Communicate & Publish · Lessons 13–16",
-          "lead": "Write a science article and a story set in 2040, edit the magazine and present at the Transatlantic Space Summit.",
-          "cards": [
-            {
-              "title": "Lesson 13 · Writing Science",
-              "text": "Essential question: How do we communicate scientific results clearly and honestly?"
-            },
-            {
-              "title": "Lesson 14 · Science Fiction 2040",
-              "text": "Essential question: What could the world look like in 2040?"
-            },
-            {
-              "title": "Lesson 15 · The Editorial Room",
-              "text": "Essential question: How do we create a publication worth reading?"
-            },
-            {
-              "title": "Lesson 16 · Transatlantic Space Summit",
-              "text": "Essential question: How can our ideas shape the future?"
+              "id": "phase-4",
+              "roman": "IV",
+              "name": "Publish",
+              "title": "Phase IV – Communicate & Publish",
+              "lead": "Write a science article and a story set in 2040, edit the magazine and present at the Transatlantic Space Summit.",
+              "lessons": [
+                13,
+                16
+              ]
             }
           ]
         }

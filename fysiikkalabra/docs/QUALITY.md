@@ -29,6 +29,7 @@ teacher's approval of a figure, of a plan, or of a material content change: the 
 | Teacher figures | `/figure-fixes` | none after the teacher's approval; layout checked | `figcat.py`, layout |
 | Routine exercise templates (`rutiinit/`, work queue 46) | `python scripts/rutiini.py check` (PR 1: generator and checks; content from PR 4; the three-review gate: `python scripts/reviews.py rutiini-status <COURSE>`, `rutiini_sivu.status`, 46.3) | `test_rutiini_selain.py` (PR 2: the page, the number format, the counters, 360 and 1280 px) | `rutiini.py check`, `rutiini_sivu.py check`, `test_rutiini.py` (46.3: fingerprint, gate, `check_i18n.py` translation check), `test_rutiini_selain.py` |
 | Ahjo, Kilparobotiikka, LUMA-tutor (`jaksot/`) | — | none | their own page tests |
+| TSC Flight Plan, menu, previous/next (`jaksot/transatlantic/`, 75.S2) | — | none | `test_tsc_flightplan.py` (one source, derivation, no dead links), `check_tsc_links.py` (browser, 360–1440 px) |
 | Scripts, templates, CI | developer | none (no content hash) | unit tests; the SMOKE sample of pages; `test_stagebar.py` (sticky stage bar: opaque, marked stage, panel, done timing); `test_tunnistuskaavio.py` (FY9 recognition chart: two layouts from the same rows, which one shows at each width and in print) |
 
 ## Known gaps (2026-11-13; 1 and 2 narrowed 2026-11-16, work queue 5)

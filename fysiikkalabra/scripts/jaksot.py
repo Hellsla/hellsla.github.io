@@ -106,6 +106,47 @@ def lesson_problems(f, pages=None):
     return out
 
 
+LESSON_PAGE = re.compile(r"(?P<unit>[a-z0-9-]+?)-lesson-(?P<n>\d+)\.html")
+LESSON_STATUSES = ("live", "planned")
+
+
+def lesson_number(file):
+    """The lesson number of a page file name (<unit>-lesson-<N>.html), or None."""
+    m = LESSON_PAGE.fullmatch(file or "")
+    return int(m.group("n")) if m else None
+
+
+def track_block(d):
+    """The unit's Flight Plan block (type "rata"): its phases are the one place that says which lessons belong to which phase."""
+    return next((b for p in d.get("pages", []) for b in p.get("blocks", []) if b.get("type") == "rata"), None)
+
+
+def track_file(d):
+    return next((p["file"] for p in d.get("pages", []) for b in p.get("blocks", []) if b.get("type") == "rata"), None)
+
+
+def lessons(d):
+    """{number: {n, file, title, question, status, phase}} derived from the page files of lessons/ (work queue 75.S2): the one
+    source of which lessons exist and whether they are open. status is the page's "status" ("live" unless it says "planned");
+    phase is the phase block's entry whose range holds the number. Cards, the track, the menu and previous/next all read this."""
+    ph = (track_block(d) or {}).get("phases", [])
+    out = {}
+    for p in d.get("pages", []):
+        n = lesson_number(p.get("file"))
+        if n is None: continue
+        q = next((b["text"][0] for b in p.get("blocks", []) if b.get("id") == "question" and b.get("text")), "")
+        t = p.get("title", "")
+        out[n] = {"n": n, "file": p["file"], "title": t.split(" \u00b7 ", 1)[1] if " \u00b7 " in t else t, "question": q,
+                  "status": p.get("status", "live"), "phase": next((x for x in ph if x["lessons"][0] <= n <= x["lessons"][1]), None)}
+    return out
+
+
+def live_neighbours(d, n):
+    """(previous, next) live lesson dicts around lesson n, skipping planned ones; None at either end."""
+    L = lessons(d); live = sorted(k for k, v in L.items() if v["status"] == "live")
+    return (next((L[k] for k in reversed(live) if k < n), None), next((L[k] for k in live if k > n), None))
+
+
 def read(f):
     """A unit file as data: jakso.json and, after its own pages, the page files of lessons/ next to it by lesson number
     (work queue 71.10a: one file per lesson page, so parallel lesson pull requests never touch the same file)."""
@@ -275,8 +316,8 @@ def validate(icons=()):
 # print opens it), "class" (e.g. "jk-why": the question set apart) and, for an ordered lista, "list_class": "jk-strip" (the steps
 # as numbered cards). A page without "stages" is drawn as before.
 BLOCKS = ("teksti", "lista", "kortit", "linkit", "pikavalikko", "nyt", "kokemukset", "sarakkeet", "johdanto", "polku", "ohjelinkit",
-          "kausi", "paivakirja", "periaate", "rinnakkain", "kappale", "taidot", "varoitukset", "roolit", "turva-aiheet", "loppulinkit", "kuva", "taulukko", "vertailu", "simulaatio", "avattava")
-SECTIONS = ("teksti", "lista", "kortit", "linkit", "nyt", "kokemukset", "sarakkeet", "ohjelinkit", "kausi", "paivakirja", "taidot", "roolit", "taulukko", "vertailu", "simulaatio")
+          "kausi", "paivakirja", "periaate", "rinnakkain", "kappale", "taidot", "varoitukset", "roolit", "turva-aiheet", "loppulinkit", "kuva", "taulukko", "vertailu", "simulaatio", "avattava", "rata")
+SECTIONS = ("rata", "teksti", "lista", "kortit", "linkit", "nyt", "kokemukset", "sarakkeet", "ohjelinkit", "kausi", "paivakirja", "taidot", "roolit", "taulukko", "vertailu", "simulaatio")
 OPEN_BLOCKS = ("teksti", "lista", "taulukko", "kappale")   # what an avattava may hold
 SIM_LEAD_WORDS = 30   # a simulation card's visible lead (inquiry.LEAD_WORDS)
 SIM_NAME = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
@@ -437,6 +478,10 @@ def _block(jid, d, b, lang, ctx=None):
     if t == "kortit":
         cards = cards_of(jid, lang) if b.get("from") == ITEMS else b["cards"]
         def card(c):
+            if c.get("lesson"):   # a card of a lesson: its link and state come from lessons/ (75.S2), never by hand
+                ls = lessons(d).get(c["lesson"])
+                c = dict(c, href=ls["file"]) if ls and ls["status"] == "live" else dict(c, status="planned")
+                c.pop("lesson")
             pic = icon(c["icon"], "ahjo-icon kr-card-icon") if c.get("icon") else ""
             tag = (f' <span class="ahjo-tag">{esc(u.get("status", {}).get(c["status"], c["status"]))}</span>' if c.get("status", "valmis") != "valmis" else "")
             if c.get("href"):
@@ -446,6 +491,7 @@ def _block(jid, d, b, lang, ctx=None):
         inner = f'<ul class="kr-cards{" " + b["variant"] if b.get("variant") else ""}">' + "".join(card(c) for c in cards) + "</ul>"
         if b.get("list"): inner += _ul(b["list"], b.get("list_class", ""))
         return _sec(b["id"], b["title"], inner, b.get("lead", ""))
+    if t == "rata": return _track(d, b)
     if t == "linkit":
         def link(l):
             if l.get("url"):
@@ -592,13 +638,68 @@ def _block(jid, d, b, lang, ctx=None):
 def template_text(b): return "\n".join(b["template"]) + "\n"
 
 
+def _lesson_range(u, ph):
+    a, z = ph["lessons"]
+    return f'{u.get("lessons", "Lessons")} {a}\u2013{z}'
+
+
+def _track(d, b):
+    """The Flight Plan: a track of the phases (a row on a wide screen, a column on a phone) and under it each phase's lesson
+    cards (number, phase, title, state, link), all from lessons/ (75.S2)."""
+    u = d.get("ui", {}); L = lessons(d); st = u.get("state", {})
+    stops = "".join(f'<li><a href="#{x["id"]}"><b class="fp-roman" aria-hidden="true">{esc(x["roman"])}</b><span class="fp-name">{esc(x["name"])}</span>'
+                    f'<span class="fp-range">{esc(_lesson_range(u, x))}</span></a></li>' for x in b["phases"])
+    out = f'<nav class="fp-track" id="{b["id"]}" aria-label="{esc(b["title"])}"><ol>{stops}</ol></nav>'
+    for x in b["phases"]:
+        cards = ""
+        for n in range(x["lessons"][0], x["lessons"][1] + 1):
+            ls = L.get(n)
+            if not ls: continue
+            live = ls["status"] == "live"
+            body = (f'<span class="fp-card-n">{esc(u.get("phase", "Phase"))} {esc(x["roman"])} \u00b7 {esc(u.get("lesson", "Lesson"))} {n}</span>'
+                    f'<span class="fp-card-state">{esc(st.get(ls["status"], ls["status"]))}</span>'
+                    f'<span class="fp-card-t">{esc(ls["title"])}</span><span class="fp-card-q">{esc(ls["question"])}</span>')
+            cards += (f'<li class="fp-card"><a href="{ls["file"]}">{body}</a></li>' if live
+                      else f'<li class="fp-card fp-planned"><div>{body}</div></li>')
+        out += (f'<section class="ahjo-sec kr-sec fp-phase" id="{x["id"]}" aria-labelledby="h-{x["id"]}"><h2 id="h-{x["id"]}">{esc(x["title"])} '
+                f'<span class="fp-h-range">{esc(_lesson_range(u, x))}</span></h2><p class="ahjo-sec-lead">{esc(x["lead"])}</p>'
+                f'<ol class="fp-cards">{cards}</ol></section>')
+    return out
+
+
+def _lesson_where(d, file):
+    """The line under a lesson page's menu: its phase and its number."""
+    n = lesson_number(file); ls = lessons(d).get(n) if n else None
+    if not ls or not ls["phase"]: return ""
+    u = d.get("ui", {}); total = len(lessons(d))
+    return (f'<p class="fp-where">{esc(u.get("phase", "Phase"))} {esc(ls["phase"]["roman"])} \u00b7 {esc(ls["phase"]["name"])} \u00b7 '
+            f'{esc(u.get("lesson", "Lesson"))} {n} {esc(u.get("of", "of"))} {total}</p>')
+
+
+def _lesson_pager(d, file):
+    """Previous and next live lesson and a link back to the Flight Plan, under a lesson page."""
+    n = lesson_number(file)
+    if n is None: return ""
+    u = d.get("ui", {}); prev, nxt = live_neighbours(d, n)
+    def side(ls, rel, label):
+        if not ls: return '<span class="fp-pager-gap"></span>'
+        return (f'<a rel="{rel}" class="fp-pager-{rel}" href="{ls["file"]}"><span class="fp-pager-l">{esc(label)}</span>'
+                f'<span class="fp-pager-t">{esc(u.get("lesson", "Lesson"))} {ls["n"]} \u00b7 {esc(ls["title"])}</span></a>')
+    up = track_file(d)
+    mid = f'<a class="fp-pager-up" href="{up}">{esc(u.get("flight_plan", "Flight Plan"))}</a>' if up else ""
+    return (f'<nav class="fp-pager" aria-label="{esc(u.get("pager_label", "Lesson navigation"))}">{side(prev, "prev", u.get("prev", "Previous lesson"))}{mid}'
+            f'{side(nxt, "next", u.get("next", "Next lesson"))}</nav>')
+
+
 def menu(d, current):
     """The unit's own menu: its pages by their "nav" names, this page marked; nothing for a unit of one page."""
-    items = [(p["file"], p.get("nav") or p["title"]) for p in d["pages"]]
+    items = [(p["file"], p.get("nav") or p["title"]) for p in d["pages"] if lesson_number(p["file"]) is None]   # the lessons are on the Flight Plan, not in the menu
     if len(items) < 2: return ""
+    here = "page"
+    if lesson_number(current) is not None: current, here = track_file(d), "true"   # on a lesson page the Flight Plan is the page it belongs to
     label = d.get("ui", {}).get("nav_label") or d.get("_course_title") or d.get("title", "")
     return (f'<nav class="ahjo-nav kr-nav" aria-label="{esc(label)}"><ul>'
-            + "".join(f'<li><a href="{h}"{" aria-current=" + chr(34) + "page" + chr(34) if h == current else ""}>{esc(t)}</a></li>' for h, t in items)
+            + "".join(f'<li><a href="{h}"{" aria-current=" + chr(34) + here + chr(34) if h == current else ""}>{esc(t)}</a></li>' for h, t in items)
             + '</ul></nav>')
 
 
@@ -675,7 +776,7 @@ def page_body(jid, d, file, lang=i18n.SOURCE, ctx=None):
         at = next((i for i, b in enumerate(p["blocks"]) if b["type"] in ("johdanto", "teksti", "kappale")), None)
         if at is None: at = next((i for i, b in enumerate(p["blocks"]) if b["type"] == "kuva"), -1)
         blocks.insert(at + 1, notes)
-    inner = menu(d, file) + ("".join(blocks) if blocks else _stages_html(jid, d, p, lang, ctx))
+    inner = menu(d, file) + _lesson_where(d, file) + ("".join(blocks) if blocks else _stages_html(jid, d, p, lang, ctx)) + _lesson_pager(d, file)
     if english_only(jid, lang):   # the unit is written in English and served as it is in every site language: its words are English (71.5, B1)
         inner = f'<div class="kr-en" lang="en">{inner}</div>'
     return head + inner
@@ -769,6 +870,24 @@ def _open_problems(b, bw):
     return errs
 
 
+def _track_problems(d, b, bw):
+    """A Flight Plan block: phases with id, roman, name, title, lead and a range [first, last]; the ranges follow each other from
+    lesson 1 and cover every lesson file exactly once (so no lesson is in two phases or in none)."""
+    errs = []; ph = b.get("phases")
+    if not (isinstance(ph, list) and ph): return [f"{bw}: phases is a list with something in it"]
+    nxt = 1; seen = set()
+    for x in ph:
+        if not (isinstance(x, dict) and all(isinstance(x.get(k), str) and x[k] for k in ("id", "roman", "name", "title", "lead")) and isinstance(x.get("lessons"), list) and len(x["lessons"]) == 2 and all(isinstance(v, int) for v in x["lessons"])):
+            errs.append(f"{bw}: a phase has id, roman, name, title, lead and lessons [first, last]"); return errs
+        if x["id"] in seen: errs.append(f"{bw}: phase id {x['id']} twice")
+        seen.add(x["id"])
+        if x["lessons"][0] != nxt or x["lessons"][1] < x["lessons"][0]: errs.append(f"{bw}: phase {x['id']} lessons {x['lessons']} do not follow lesson {nxt - 1}")
+        nxt = x["lessons"][1] + 1
+    have = set(lessons(d))
+    if have != set(range(1, nxt)): errs.append(f"{bw}: the phases cover lessons 1..{nxt - 1}, the files of {LESSONS}/ are {sorted(have)}")
+    return errs
+
+
 def _stage_problems(pw, p):
     """Errors in a lesson page's stages: 2..7 of them with their own ids and titles, every block of the page in exactly one."""
     errs = []; st = p["stages"]
@@ -831,6 +950,10 @@ def validate_pages(jid, taken=()):
                 if not b.get("title"): errs.append(f"{bw}: no title")
             for need in NEEDS.get(b["type"], ()):
                 if not (isinstance(b.get(need), list) and b[need]): errs.append(f"{bw}: {need} is a list with something in it")
+            if b["type"] == "rata": errs += _track_problems(d, b, bw)
+            for c in b.get("cards", []) if b["type"] == "kortit" else []:
+                if isinstance(c, dict) and c.get("lesson") is not None and c["lesson"] not in lessons(d): errs.append(f"{bw}: a card names lesson {c['lesson']}, which has no file in {LESSONS}/")
+                if isinstance(c, dict) and c.get("lesson") is not None and c.get("href"): errs.append(f"{bw}: a card of a lesson has no href (it comes from {LESSONS}/)")
             if b["type"] == "kortit":
                 if b.get("from") == ITEMS:
                     if not list(item_dir(jid).glob("*.json")): errs.append(f"{bw}: from {ITEMS}, but jaksot/{jid}/{ITEMS}/ has no .json file")
@@ -875,6 +998,10 @@ def validate_pages(jid, taken=()):
                     errs.append(f"{bw}: a link has a title and either href (a page of the site) or an https url")
             for x in [c for c in b.get("cards", []) if isinstance(c, dict)] + b.get("topics", []) + ([b["notice"]] if isinstance(b.get("notice"), dict) else []):
                 if x.get("icon") and x["icon"] not in ICONS: errs.append(f"{bw}: unknown icon {x['icon']!r} (jaksot.ICONS)")
+    for k, p in enumerate(d["pages"]):
+        if lesson_number(p.get("file")) is not None and p.get("status", "live") not in LESSON_STATUSES: errs.append(f'{where} pages[{k}]: status is one of {LESSON_STATUSES}')
+        if lesson_number(p.get("file")) is None and "status" in p: errs.append(f"{where} pages[{k}]: only a lesson page has a status")
+    if sum(1 for p in d["pages"] for b in p.get("blocks", []) if b.get("type") == "rata") > 1: errs.append(f"{where}: one Flight Plan (rata) block at most")
     for k, p in enumerate(d["pages"]):
         if "stages" in p: errs += _stage_problems(f"{where} pages[{k}]", p)
     for u in urls(d):
