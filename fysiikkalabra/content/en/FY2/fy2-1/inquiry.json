@@ -48,6 +48,7 @@
       "id": "pred-1",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Prediction 1: half-pipe without friction",
       "justify": true,
       "reveal": {
@@ -58,19 +59,23 @@
       "choices": [
         {
           "text": "The potential energy is zero and the kinetic energy is $981\\,\\text{J}$.",
+          "figure": "fy2-1/opt-ek-all",
           "feedback": "The values of the model support this: in a frictionless half-pipe the potential energy changes completely into kinetic energy at the bottom, and the sum $E_\\text{p} + E_\\text{k}$ stays $981\\,\\text{J}$.",
           "correct": true
         },
         {
           "text": "Both the potential energy and the kinetic energy are zero, because the skateboarder is at the lowest point.",
+          "figure": "fy2-1/opt-ek-zero",
           "feedback": "At the bottom the speed is greatest, so there is a lot of kinetic energy. In the table the kinetic energy grows as the potential energy decreases."
         },
         {
           "text": "The kinetic energy is greater than $981\\,\\text{J}$, because the speed has increased.",
+          "figure": "fy2-1/opt-ek-more",
           "feedback": "The kinetic energy cannot exceed the initial energy, because energy is not created. In the table the total energy stays the same even though the speed increases."
         },
         {
           "text": "The kinetic energy is less than $981\\,\\text{J}$, because moving uses up energy.",
+          "figure": "fy2-1/opt-ek-less",
           "feedback": "Without friction nothing changes energy into thermal energy, so nothing is used up. In the table the kinetic energy and the potential energy together are always $981\\,\\text{J}$."
         }
       ]
