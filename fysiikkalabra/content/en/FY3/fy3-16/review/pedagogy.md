@@ -1,24 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: cd81e3a1006e1a34
+CONTENT-HASH: 15e34c92f568c1ff
 
 ## Blocking
 (none)
 
 ## Polish
-1. lesson.md, Worked example, last stage "Reasonableness" — after the check, the same stage carries a second calculation (heat capacity C, then dT/dt = P/C ≈ 19 K/h; capture #9). It is a new step, not a check, and breaks "one step per stage". Fix: give it its own short stage or a "What happens next" block after the example, or drop it (the hook only needs the qualitative answer).
-2. inquiry.json, `johtopaatos` criteria — the fourth criterion ("I distinguished the values of the model from measurements") is not asked by the prompt. Fix: add "and what the numbers are based on" to the prompt, or drop the criterion.
-3. inquiry.json, `pred-1` — Cem's option is the longest and the only one that states both stages with the reason, so it can be picked by form. Fix: give Aino and Bea clauses of equal specificity, for example Bea's reason about the ice.
-4. inquiry.json, `taulukko` — the correct option states the result ("Pt is about 334 kJ in every row") before the student computes any product. Fix: ask for one computed value first (numeric Pt for the 12 K row), then the choice about the pattern.
-5. inquiry.json — the slot names coolant, but the student acts on it nowhere in the inquiry; it is theory plus a pysahdy question only. Fix: a short optional interpret task (mass flow from P, c, ΔT) or make sure the exercises cover it.
+- inquiry.json kayra (figure aria-label and graph) — the plot's y-axis starts at 0 °C, so Dan's "drops below 0 °C first" cannot be seen refuted by the graph; only feedback argues against it. Extend the axis to about -5 °C (keep the plateau on 0). Also the aria-label states "about 3.7 hours", which is the value the task asks the student to read; describe the data without the number.
+- lesson.md Worked example, stage 7 — after "Reasonableness" the heat-capacity and 19 K/h calculation adds a second question inside the last stage (breaks one step per stage, and the bag's 2.4 h graph differs from the 3.7 h one in Investigate). Move it to its own labelled follow-up or drop it; say once that the Theory graph is another bag.
+- inquiry.json pred-1 — the correct option (Cem) is the longest and carries the lesson's own wording; trim it or lengthen the others equally. The correct feedback should name the evidence ("the plateau at 0 °C for 3.7 h in the graph") rather than only send the student to look.
+- Coolant (a slot goal) appears only in theory and one self-check; no inquiry task makes the student act on it. Confirm exercises cover it; otherwise add one small item. The sauna case recurs five times (theory, loyly, siirto, check 4, exit ticket Q2): replace one with the coolant.
+- Exit ticket Q1 repeats check 3's warm-then-melt structure; make it a different decision, for example whether the energy is enough to melt all the ice.
 
 ## Checked
-- Hash cd81e3a1006e1a34 at start and end (--lang en).
-- Learning path: the hook question is answered only after the student commits to pred-1; the three prerequisites (Q = cmΔT, latent heat, P = UAΔT) are used and not retaught; the slot's goals are met without extras.
-- Predictions: both can be refuted by evidence (the graph, the table); each wrong option's feedback repairs its misconception (cold flows, no heat enters, same percentage) and does not give the answer.
-- Evidence fits a lesson without a simulation: a graph (read the plateau, E = Pt, about 334 kJ), a table (Pt constant) and a model-values label; the investigation and the theory graph name their different bags (UA).
-- Workload is about one hour: 3 core investigation tasks, an optional sauna task, 2 core checks plus calculation, exit ticket with 2 questions.
-- Figures (#2–#6): the hero is recognisable and uncluttered; the cool-bag bars use the same scale, with a label as well as colour; the cooling-circuit schematic is legible at 390 px; the theory figures do not answer the predictions.
-- Worked example: 7 stages, symbolic first, units converted in its own stage, reasonableness included (see Polish 1).
-- Exit ticket and checks: misconception-based distractors, calculation distractors are real slips (only one stage), explain criteria observable.
-- Phone captures (#13 Investigate, #9 example): nothing clipped; formulas wrap; the graph is legible.
-- Not judged: language of the Finnish version, exercises (reviewed apart).
+- Path from the prerequisites: hook, retrieval (optional), two predictions, graph, table, conclusion, theory, example, checks: clear and one lesson of work; optional items keep the core short.
+- Pred-2's tempting "same percentage" model is refuted by the table (Pt constant); a real misconception, repaired in feedback.
+- Investigation is a model graph and table, honestly labelled "example values"; it can refute Aino and Bea; it confirms the formula rather than emerging, acceptable without a simulation.
+- Worked example has seven stages, symbolic first, units, reasonableness.
+- Figures (hero, cool-bag, cooling circuit, theory graph, option graphs) are legible at 390 px; colour is paired with labels; option figures are needed for check 1 and do not mark the answer.
+- Checks: concept distractors are misconception-based with repairing feedback; check 3 criteria are observable and match the question.
+- Exit ticket tests the core idea (two destinations of energy).
+- Finnish not judged (English packet).

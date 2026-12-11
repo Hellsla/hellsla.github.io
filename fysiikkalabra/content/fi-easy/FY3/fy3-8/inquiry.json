@@ -412,7 +412,7 @@
         {
           "text": "Reiästä tulee soikea, koska levy laajenee vaakasuunnassa enemmän kuin pystysuunnassa.",
           "figure": "fy3-8/opt-hole-oval",
-          "feedback": "Tasainen lämmitys laajentaa levyä joka suuntaan samassa suhteessa. Kaikki etäisyydet kasvavat yhtä paljon, eikä muoto muutu. Pyöreä reikä pysyy pyöreänä. Sen halkaisija kuitenkin kasvaa."
+          "feedback": "Tasainen lämmitys laajentaa levyä joka suuntaan samassa suhteessa. Kaikki etäisyydet kasvavat samassa suhteessa, eikä muoto muutu. Pyöreä reikä pysyy pyöreänä. Sen halkaisija kuitenkin kasvaa."
         }
       ]
     },
