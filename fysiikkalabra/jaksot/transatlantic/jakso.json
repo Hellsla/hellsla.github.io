@@ -31,7 +31,7 @@
         {
           "type": "hero",
           "label": "The course at a glance",
-          "text": "Build and test a space-technology prototype in our makerspace Ahjo, together with students from Orlando, Florida, then pitch it and publish a magazine about it in English.",
+          "text": "Build and test a space-technology prototype in our makerspace Ahjo, in a planned collaboration with students in Orlando, Florida (to be confirmed), then pitch it and publish a magazine about it in English.",
           "image": {
             "file": "iss-sts134-wide.webp",
             "width": 1041,
@@ -103,19 +103,10 @@
           ]
         },
         {
-          "type": "teksti",
-          "id": "about",
-          "title": "What you do in this course",
-          "text": [
-            "You pick a real problem from space technology and take it from a question to a working prototype or simulation. In Ahjo you apply physics and mathematics, take measurements, build, test, find what fails and make it better.",
-            "Students from the United States work on the same kind of problem. You swap data and feedback, then pitch your idea in English, as if it were a company, and write about it for a magazine with stories set in 2040."
-          ]
-        },
-        {
           "type": "kortit",
           "id": "create",
-          "title": "What you will make",
-          "lead": "Four things, one process: the project gives you something to write and pitch about, and the book gives you ideas for the project.",
+          "title": "What you do and what you will make",
+          "lead": "You pick a real problem from space technology and take it from a question to a working prototype or simulation, applying physics and mathematics, measuring, testing and improving it in Ahjo. Four things come out of it, in one process: the project gives you something to write and pitch about, and the book gives you ideas for the project.",
           "cards": [
             {
               "title": "A Mission Project",

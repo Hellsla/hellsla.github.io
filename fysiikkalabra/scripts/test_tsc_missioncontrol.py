@@ -40,7 +40,7 @@ expect("the figures are counted: a third workshop card makes it 3", "<strong>3</
 cards = re.search(r'id="explore".*?</section>', html, re.S).group(0)
 expect("the four cards are Flight Plan, Mission Projects, Book Club, Mission Log, in that order",
        re.findall(r'<span class="kr-card-t">([^<]+)</span>', cards) == ["Flight Plan", "Mission Projects", "Book Club", "Mission Log"])
-expect("two workshops follow", len(re.findall(r"<li", re.search(r'id="workshops".*?</section>', html, re.S).group(0))) == 2 and html.index('id="explore"') < html.index('id="workshops"') < html.index('id="about"'))
+expect("two workshops follow", len(re.findall(r"<li", re.search(r'id="workshops".*?</section>', html, re.S).group(0))) == 2 and html.index('id="explore"') < html.index('id="workshops"') < html.index('id="create"'))
 links = [h for h in re.findall(r'<a href="([^"#]+)', html) if not h.startswith("http")]
 expect("every internal link points to a page of the unit", all(h in files or h == PAGE for h in links), [h for h in links if h not in files])
 expect("nothing stored, sent or promised: no form, script, storage or money", not re.search(r"<form|<input|<script|localstorage|€|\bEUR\b|\$\d", html.lower()))

@@ -38,6 +38,13 @@ lähdemerkinnällä. "Suunnitteilla"-huomautus tulee heron alle (ei ensimmäisen
 
 Visuaalinen: PASS (ei kriittisiä/major; `review-visual.md`). Pedagoginen: PASS (ei esteitä, 3 major; `review-pedagogy.md`).
 Tehty: tavutus pois hero-lauseesta, lähderivin sisennys, väli heron ja huomautuksen välillä, "Begin with lesson 1." (kuvat päivitetty).
-Ei tehty (koordinaattorin/opettajan päätettäväksi): työpajalohkon siirto "what you will make" -lohkon jälkeen (toimeksiannon järjestys on hero, luvut, nelikortti, työpajat);
-"Facts"-rivi (alkamisaika, opintopisteet, arviointi, englannin taso, ilmoittautuminen: tietoja ei ole lähteessä, eikä lupauksia kirjata); heron lauseen "together with students from Orlando"
-ja kumppanilistan sanamuodon pehmennys (opettajan hyväksymä teksti); toiston vähentäminen (`about` + `create` yhteen); heron painike; "12 projects" -luvun sanamuoto.
+Koordinaattorin päätökset katselmoinnin huomioihin:
+- Heron lause pehmennettiin: "in a planned collaboration with students in Orlando, Florida (to be confirmed)" (ei lupauksia yhteistyöstä, matkoista tai rahoituksesta).
+- `about` ja `create` yhdistettiin yhdeksi lohkoksi "What you do and what you will make" (toisto väheni; ankkuri `#about` poistui, ei viittauksia).
+- Työpajalohko pysyy paikallaan (briefin sisältöä). **Pedagoginen katselmoija ehdotti sen siirtoa myöhemmäksi (after "what you will make")**; koordinaattori päättää opettajan kanssa.
+- Ei tehty: "Facts"-rivi (tietoja ei ole lähteessä).
+
+## Avoin kysymys opettajalle
+
+Etusivulla ei ole alkamisaikaa, opintopisteitä, arviointia, englannin tasoa eikä ilmoittautumistietoa. Mitä niistä saa kertoa ja miten (ei lupauksia ennen vahvistusta)?
+Muut ei-tehdyt ehdotukset: heron painike, "12 projects" -luvun sanamuoto (opiskelija tekee yhden projektin).
