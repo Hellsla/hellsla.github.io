@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300">
+<g stroke="var(--kr-navy,#012169)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<path d="M20 262C90 240 150 262 230 250S380 236 460 256V290H20Z" fill="var(--kr-pink,#FCA5C7)" fill-opacity=".45" stroke="none"/><path d="M20 262C90 240 150 262 230 250S380 236 460 256"/>
+<g transform="translate(250 190) rotate(-28)"><rect x="-100" y="-12" width="200" height="24" rx="4" fill="var(--kr-pink,#FCA5C7)"/><path d="M-50 -12V12M0 -12V12M50 -12V12" stroke-width="3"/></g>
+<path d="M250 190V252M225 252H275"/>
+<circle cx="90" cy="70" r="16" fill="var(--kr-pink,#FCA5C7)"/><path d="M114 70L124 70M107 87L114 94M90 94L90 104M73 87L66 94M66 70L56 70M73 53L66 46M90 46L90 36M107 53L114 46"/>
+<path d="M120 92L205 160" stroke-dasharray="6 9"/>
+</g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300">
+<g stroke="var(--kr-navy,#012169)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<path d="M20 250H460"/>
+<path d="M70 250A140 140 0 0 1 350 250Z" fill="var(--kr-pink,#FCA5C7)"/><path d="M100 250A110 110 0 0 1 320 250Z" fill="var(--surface,#fff)"/><path d="M130 250A80 80 0 0 1 290 250Z" fill="var(--kr-pink,#FCA5C7)" fill-opacity=".35"/>
+<path d="M185 250V215H235V250"/>
+<path d="M210 180V160M200 170l10-10 10 10" stroke-width="3"/>
+<path d="M92 92l-22-18M70 74l14 2M70 74l2 14M210 74V40M200 50l10-10 10 10" transform="translate(0 0)" stroke-width="3" stroke-opacity="0"/>
+<path d="M300 110l30-26M330 84l-12 2M330 84l-2 12" stroke-width="3"/><path d="M120 110L90 84M90 84l12 2M90 84l2 12" stroke-width="3"/><path d="M210 112V78M210 78l-8 10M210 78l8 10" stroke-width="3"/>
+<rect x="392" y="90" width="18" height="120" rx="9" fill="var(--surface,#fff)"/><circle cx="401" cy="224" r="20" fill="var(--kr-pink,#FCA5C7)"/><path d="M401 224V140" stroke-width="6" stroke="var(--kr-pink,#FCA5C7)"/><path d="M416 110h14M416 140h14M416 170h14" stroke-width="3"/>
+</g>
+</svg>
