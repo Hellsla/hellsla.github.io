@@ -1,0 +1,1035 @@
+{
+ "v": 1,
+ "tehtavat": [
+  {
+   "id": "p-1",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy6-1"
+   ],
+   "figure": "fy6-1/virta-kuvaaja",
+   "nimi": "Charge through a wire",
+   "kysymys": "The figure shows the current in a wire as a function of time. Calculate the charge that passes through a cross-section of the wire during the first $20\\,\\text{s}$.",
+   "answer": 8.0,
+   "unit": "C",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 0.02,
+     "feedback": "You divided the current by the time. Current is charge per unit time, so the charge is the product of current and time: $\\Delta Q = I\\Delta t$."
+    },
+    {
+     "value": 11.0,
+     "feedback": "You calculated the charge of the whole graph, up to $50\\,\\text{s}$. The time asked for is only the first $20\\,\\text{s}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the figure:** During the first $20\\,\\text{s}$ the current is constant, $0.40\\,\\text{A}$. The charge $\\Delta Q$ is asked.",
+    "**Principle:** Electric current is $I = \\dfrac{\\Delta Q}{\\Delta t}$, so $\\Delta Q = I\\Delta t$. When the current is constant, the charge is the area of the rectangle between the graph and the time axis.",
+    "**Substitution:** $\\Delta Q = 0.40\\,\\text{A} \\cdot 20\\,\\text{s} = 8.0\\,\\text{C}$.",
+    "**Reasonableness:** The unit $\\text{A}\\cdot\\text{s} = \\text{C}$ matches. The charge of the whole graph would be $11\\,\\text{C}$, so the first $20\\,\\text{s}$ with $8.0\\,\\text{C}$ is most of it."
+   ]
+  },
+  {
+   "id": "p-2",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "communication",
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-1"
+   ],
+   "figure": "fy6-1/virhe-kaavio",
+   "nimi": "Why does the lamp not light?",
+   "kysymys": "A student drew the circuit diagram in the figure. The switch is closed, but in a real circuit the lamp would not light. What is the cause?",
+   "choices": [
+    {
+     "text": "The negative terminal of the cell is not connected to anything, so the current cannot go round through the cell.",
+     "correct": true,
+     "feedback": "Correct. Both leads of the lamp end at the positive terminal, and the loop does not pass through the negative terminal. A closed circuit needs a connection to both terminals."
+    },
+    {
+     "text": "The switch is in the wrong place, because it should be right next to the cell.",
+     "feedback": "A switch can be anywhere in a series circuit. Its position does not stop the current when it is closed."
+    },
+    {
+     "text": "The cell is the wrong way round, because the positive terminal is at the top.",
+     "feedback": "The lamp lights with the current in either direction. The direction of the cell only decides which way the current goes round."
+    },
+    {
+     "text": "There is only one lamp, and at least two components are needed for a current to flow.",
+     "feedback": "A circuit works with a single component. What matters is that the wires form a closed loop through the cell."
+    }
+   ],
+   "ratkaisu": [
+    "**Given:** In the figure the lamp and the closed switch are in the wire from the positive terminal, and the wire returns to the positive terminal. The negative terminal ends in nothing.",
+    "**Principle:** A current flows only in a closed loop that goes from the positive terminal of the cell through the components to the negative terminal.",
+    "**Conclusion:** The loop does not pass through the negative terminal, so there is no circuit across the cell. The error is the unconnected negative terminal."
+   ]
+  },
+  {
+   "id": "p-3",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-3"
+   ],
+   "nimi": "Voltage across a resistor",
+   "kysymys": "A resistor has a resistance of $47\\,\\Omega$ and a current of $0.12\\,\\text{A}$ flows through it. Calculate the voltage across the resistor.",
+   "answer": 5.64,
+   "unit": "V",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 391.67,
+     "feedback": "You divided the resistance by the current. In Ohm's law the voltage is the product $U = RI$, not the ratio $R/I$."
+    },
+    {
+     "value": 0.002553,
+     "feedback": "You divided the current by the resistance, which gives $I/R$. The voltage is found by multiplying: $U = RI$."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $R = 47\\,\\Omega$ and $I = 0.12\\,\\text{A}$; $U$ is asked.",
+    "**Principle:** By Ohm's law the voltage across a resistor is $U = RI$.",
+    "**Substitution:** $U = 47\\,\\Omega \\cdot 0.12\\,\\text{A} = 5.64\\,\\text{V} \\approx 5.6\\,\\text{V}$.",
+    "**Reasonableness:** A small current through a resistor of tens of ohms gives a few volts, the size of a cell's voltage."
+   ]
+  },
+  {
+   "id": "p-4",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-1"
+   ],
+   "nimi": "Current after the lamp",
+   "kysymys": "A series circuit has a cell, two lamps and two ammeters: one before the first lamp and one after the second lamp. The first ammeter reads $0.30\\,\\text{A}$. What does the second one read?",
+   "choices": [
+    {
+     "text": "$0.15\\,\\text{A}$, because the lamps use up half of the current.",
+     "feedback": "Current is not used up in the lamps. They change electrical energy into light and heat, but as much charge passes through them as enters them."
+    },
+    {
+     "text": "$0\\,\\text{A}$, because the lamps use up all of the current.",
+     "feedback": "If the current were zero, nothing would flow through the second lamp and it would not light. Current is not used up in components."
+    },
+    {
+     "text": "$0.30\\,\\text{A}$, because in a series circuit the current is the same everywhere.",
+     "correct": true,
+     "feedback": "Correct. Charge is neither lost nor created, so the same current passes through both lamps. In a component energy is transformed, not current."
+    },
+    {
+     "text": "$0.60\\,\\text{A}$, because two lamps add to the current.",
+     "feedback": "Lamps do not produce current. The size of the current is set by the source and the resistance of the whole circuit."
+    }
+   ],
+   "ratkaisu": [
+    "**Given:** A series circuit; the first ammeter reads $0.30\\,\\text{A}$. The reading of the second one is asked.",
+    "**Principle:** In components connected in series the same current flows, because charge is conserved and does not build up anywhere. Current is not used up in a component.",
+    "**Conclusion:** The second ammeter reads the same as the first, $0.30\\,\\text{A}$."
+   ]
+  },
+  {
+   "id": "p-5",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy6-3"
+   ],
+   "figure": "fy6-3/resistor-points",
+   "nimi": "Resistance from measured points",
+   "kysymys": "The figure shows measured points $(I, U)$ of a resistor. Draw a best-fit line through the origin and determine the resistance of the resistor from its slope.",
+   "answer": 22.0,
+   "unit": "Ω",
+   "tolerance": 0.05,
+   "mistakes": [
+    {
+     "value": 0.0455,
+     "feedback": "You divided the current by the voltage. The slope is $\\dfrac{\\Delta U}{\\Delta I}$, and it is the resistance $R$. The reciprocal $\\dfrac{I}{U}$ is the conductance."
+    },
+    {
+     "value": 2.2,
+     "feedback": "You read the voltage $2.2\\,\\text{V}$ of a point as the resistance. Resistance is the ratio of voltage to current, not the voltage alone."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the figure:** The best-fit line passes through the origin and the points, for example through $I = 0.100\\,\\text{A}$, $U = 2.20\\,\\text{V}$. The resistance $R$ is asked.",
+    "**Principle:** In Ohm's law $U = RI$ the voltage is directly proportional to the current, so the slope of the line is $R = \\dfrac{U}{I}$.",
+    "**Substitution:** $R = \\dfrac{2.20\\,\\text{V}}{0.100\\,\\text{A}} = 22\\,\\Omega$.",
+    "**Reasonableness:** Every measured point gives about the same ratio, for example $\\dfrac{0.86\\,\\text{V}}{0.040\\,\\text{A}} = 22\\,\\Omega$. The resistor obeys Ohm's law."
+   ]
+  },
+  {
+   "id": "p-6",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "graph"
+   ],
+   "min": 2,
+   "review": [
+    "fy6-3"
+   ],
+   "figure": "fy6-3/lamp-curve",
+   "nimi": "Resistance of a filament lamp",
+   "kysymys": "The curve in the figure shows the voltage of a filament lamp as a function of current. Which statement about the resistance $R = \\dfrac{U}{I}$ of the lamp is correct?",
+   "choices": [
+    {
+     "text": "The resistance is constant, because the voltage increases with the current.",
+     "feedback": "If the resistance were constant, the curve would be a straight line through the origin. The curve bends, so the ratio $U/I$ changes."
+    },
+    {
+     "text": "The resistance increases as the current increases: about $6.7\\,\\Omega$ at $1.0\\,\\text{V}$ and $12\\,\\Omega$ at $3.0\\,\\text{V}$.",
+     "correct": true,
+     "feedback": "Correct. From the curve $I = 0.15\\,\\text{A}$ at $U = 1.0\\,\\text{V}$ and $I = 0.25\\,\\text{A}$ at $3.0\\,\\text{V}$. At the larger current the filament is hotter and its resistance is larger."
+    },
+    {
+     "text": "The resistance decreases as the current increases, because the current grows faster than the voltage.",
+     "feedback": "The curve rises more and more steeply, so the voltage grows faster than the current. Then the ratio $U/I$ increases."
+    },
+    {
+     "text": "The resistance is zero at the start, because the curve starts from the origin.",
+     "feedback": "The curve starts from the origin because without a voltage there is no current. The resistance is not zero: at a small current the ratio $U/I$ is small but not zero."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the figure:** From the curve, $U = 1.0\\,\\text{V}$ when $I = 0.15\\,\\text{A}$, and $U = 3.0\\,\\text{V}$ when $I = 0.25\\,\\text{A}$.",
+    "**Principle:** Since the curve is not a straight line, the resistance is calculated at each point from $R = \\dfrac{U}{I}$: $\\dfrac{1.0\\,\\text{V}}{0.15\\,\\text{A}} = 6.7\\,\\Omega$ and $\\dfrac{3.0\\,\\text{V}}{0.25\\,\\text{A}} = 12\\,\\Omega$.",
+    "**Conclusion:** The resistance increases as the current increases, because the hot filament resists the current more. The lamp does not obey Ohm's law."
+   ]
+  },
+  {
+   "id": "p-7",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy6-4"
+   ],
+   "figure": "fy6-4/task-parallel",
+   "nimi": "Resistance of parallel resistors",
+   "kysymys": "In the figure two resistors are connected in parallel across a cell. Calculate their total resistance.",
+   "answer": 18.0,
+   "unit": "Ω",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 75.0,
+     "feedback": "You added the resistances as in a series connection. The total resistance of a parallel connection is always smaller than the smallest single resistance."
+    },
+    {
+     "value": 0.0556,
+     "feedback": "You calculated the sum of the reciprocals $\\tfrac{1}{R_1} + \\tfrac{1}{R_2}$ but forgot to invert the result. It is $\\tfrac{1}{R_\\text{tot}}$, not $R_\\text{tot}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the figure:** The resistors are $R_1 = 30\\,\\Omega$ and $R_2 = 45\\,\\Omega$, connected in parallel. $R_\\text{tot}$ is asked.",
+    "**Principle:** In a parallel connection $\\dfrac{1}{R_\\text{tot}} = \\dfrac{1}{R_1} + \\dfrac{1}{R_2}$, so $R_\\text{tot} = \\dfrac{R_1 R_2}{R_1 + R_2}$.",
+    "**Substitution:** $R_\\text{tot} = \\dfrac{30\\,\\Omega \\cdot 45\\,\\Omega}{30\\,\\Omega + 45\\,\\Omega} = \\dfrac{1350}{75}\\,\\Omega = 18\\,\\Omega$.",
+    "**Reasonableness:** The result $18\\,\\Omega$ is smaller than the smaller resistor $30\\,\\Omega$, as it must be in a parallel connection: the second branch gives the current another path."
+   ]
+  },
+  {
+   "id": "p-8",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "experiment",
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-2"
+   ],
+   "figure": "fy6-2/multimeter-task",
+   "nimi": "Choosing the measuring range",
+   "kysymys": "The selector of a multimeter is on the $20\\,\\text{V}$ range and the display shows a voltage of $1.37\\,\\text{V}$. What should you do to get a more accurate result?",
+   "choices": [
+    {
+     "text": "Turn the selector to the $2\\,\\text{V}$ range: the reading fits the range and the display gives one more digit.",
+     "correct": true,
+     "feedback": "Correct. When the reading fits a smaller range, the resolution improves and the error limit decreases. The smallest range the reading fits is the best."
+    },
+    {
+     "text": "Turn the selector to the $200\\,\\text{mA}$ range, because it is the smallest range.",
+     "feedback": "The $200\\,\\text{mA}$ range measures current. Voltage is measured on the voltage ranges, and on a current range the measurement can damage the meter or its fuse."
+    },
+    {
+     "text": "Stay on the $20\\,\\text{V}$ range, because a larger range is always more accurate.",
+     "feedback": "On a larger range the step of the last digit is larger, so the measurement is less accurate. The most accurate result comes from the smallest range the reading fits."
+    },
+    {
+     "text": "Move the red lead to the $10\\,\\text{A}$ socket, so that the display shows more digits.",
+     "feedback": "The socket does not make a voltage measurement more accurate. It is for measuring current, and the wrong socket can damage the meter."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the figure:** The selector is on the $20\\,\\text{V}$ range and the reading is $1.37\\,\\text{V}$. The question is how to make the result more accurate.",
+    "**Principle:** On a smaller range the resolution of the display is finer, and the error limit decreases when the reading fits the range. Voltage is measured on the voltage ranges.",
+    "**Conclusion:** The reading $1.37\\,\\text{V}$ is less than $2\\,\\text{V}$, so the selector is moved to the $2\\,\\text{V}$ range."
+   ]
+  },
+  {
+   "id": "p-9",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-5"
+   ],
+   "figure": "fy6-5/ex-branch",
+   "nimi": "Current in a parallel branch",
+   "kysymys": "In the figure resistors $R_2 = 20\\,\\Omega$ and $R_3 = 30\\,\\Omega$ are connected in parallel to a $6.0\\,\\text{V}$ voltage source. Calculate the current through the resistor $R_2$.",
+   "answer": 0.3,
+   "unit": "A",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 0.5,
+     "feedback": "You calculated the current in the main wire, which is the sum of the currents of both branches. Only the branch of $R_2$ is asked."
+    },
+    {
+     "value": 0.2,
+     "feedback": "You used the resistor $R_3 = 30\\,\\Omega$. The current asked for flows through $R_2 = 20\\,\\Omega$."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the figure:** The resistors are in parallel across the source, so the voltage across each is the source voltage $6.0\\,\\text{V}$. The current in $R_2 = 20\\,\\Omega$ is asked.",
+    "**Principle:** In a parallel connection the voltage across every branch is the same. By Ohm's law the current of a branch is $I_2 = \\dfrac{U}{R_2}$.",
+    "**Substitution:** $I_2 = \\dfrac{6.0\\,\\text{V}}{20\\,\\Omega} = 0.30\\,\\text{A}$.",
+    "**Reasonableness:** The current of the other branch would be $\\dfrac{6.0\\,\\text{V}}{30\\,\\Omega} = 0.20\\,\\text{A}$. The smaller resistance lets more current through, so $0.30\\,\\text{A}$ is reasonable."
+   ]
+  },
+  {
+   "id": "p-10",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "graph"
+   ],
+   "min": 2,
+   "review": [
+    "fy6-5"
+   ],
+   "figure": "fy6-5/junction-q",
+   "nimi": "Splitting of current at a junction",
+   "kysymys": "In the figure a current of $0.30\\,\\text{A}$ arrives at a junction. The upper branch has a $30\\,\\Omega$ resistor and the lower branch a $60\\,\\Omega$ resistor. Which statement about the currents in the branches is correct?",
+   "choices": [
+    {
+     "text": "Each branch gets $0.15\\,\\text{A}$, because the current divides equally.",
+     "feedback": "The current divides equally only if the resistances of the branches are equal. The voltage across the branches is the same, so the smaller resistance lets more current through."
+    },
+    {
+     "text": "The upper branch carries $0.10\\,\\text{A}$ and the lower $0.20\\,\\text{A}$, because the larger resistor takes more current.",
+     "feedback": "A larger resistance lets less current through, not more. The voltage across the branches is the same, so $I = U/R$ is smaller for a larger resistance."
+    },
+    {
+     "text": "The upper branch carries $0.20\\,\\text{A}$ and the lower $0.10\\,\\text{A}$.",
+     "correct": true,
+     "feedback": "Correct. The voltage across the branches is $U = 20\\,\\Omega \\cdot 0.30\\,\\text{A} = 6.0\\,\\text{V}$, so $I = \\dfrac{6.0\\,\\text{V}}{30\\,\\Omega} = 0.20\\,\\text{A}$ and $\\dfrac{6.0\\,\\text{V}}{60\\,\\Omega} = 0.10\\,\\text{A}$. The sum is $0.30\\,\\text{A}$."
+    },
+    {
+     "text": "Both branches carry $0.30\\,\\text{A}$, because current is not used up.",
+     "feedback": "Current is not used up, but it divides between the branches. The currents of the branches add up to the current of the main wire, $0.30\\,\\text{A}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the figure:** The branches are $30\\,\\Omega$ and $60\\,\\Omega$, and the current arriving at the junction is $0.30\\,\\text{A}$. The currents of the branches are asked.",
+    "**Principle:** The branches are in parallel, so the voltage across them is the same, and by Kirchhoff's first law the branch currents add up to $0.30\\,\\text{A}$. The resistance of the parallel pair is $20\\,\\Omega$, so the voltage is $0.30\\,\\text{A} \\cdot 20\\,\\Omega = 6.0\\,\\text{V}$.",
+    "**Conclusion:** The currents are $\\dfrac{6.0\\,\\text{V}}{30\\,\\Omega} = 0.20\\,\\text{A}$ and $\\dfrac{6.0\\,\\text{V}}{60\\,\\Omega} = 0.10\\,\\text{A}$. The smaller resistor gets the larger current."
+   ]
+  },
+  {
+   "id": "p-11",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy6-5"
+   ],
+   "figure": "fy6-5/ex-graph",
+   "nimi": "Resistance from a potential graph",
+   "kysymys": "The figure shows a potential graph of a series circuit with a source and three resistors. The current in the circuit is $0.20\\,\\text{A}$. Calculate the resistance of the resistor $R_3$.",
+   "answer": 15.0,
+   "unit": "Ω",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 45.0,
+     "feedback": "You divided the voltage of the source, $9\\,\\text{V}$, by the current. That gives the resistance of the whole circuit, not of $R_3$."
+    },
+    {
+     "value": 35.0,
+     "feedback": "You used the potential $7\\,\\text{V}$ of point B. The voltage across a resistor is the difference of the potentials at its ends, not the potential of one end."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the figure:** The resistor $R_3$ is between points C and D. The potential falls from $3\\,\\text{V}$ to $0\\,\\text{V}$, so $U_3 = 3.0\\,\\text{V}$. The current is $0.20\\,\\text{A}$.",
+    "**Principle:** The voltage across a resistor is the drop in potential across it, and by Ohm's law $R = \\dfrac{U}{I}$.",
+    "**Substitution:** $R_3 = \\dfrac{3.0\\,\\text{V}}{0.20\\,\\text{A}} = 15\\,\\Omega$.",
+    "**Reasonableness:** The voltages $2\\,\\text{V} + 4\\,\\text{V} + 3\\,\\text{V}$ add up to the $9\\,\\text{V}$ of the source. The resistor $R_3$ takes a third of the voltage, and its $15\\,\\Omega$ is a third of the $45\\,\\Omega$ of the whole circuit."
+   ]
+  },
+  {
+   "id": "p-12",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "transfer",
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-4"
+   ],
+   "nimi": "Household appliances in parallel",
+   "kysymys": "A kettle and a coffee maker are plugged in a household socket at the same time. Why are the appliances connected in parallel and not in series?",
+   "choices": [
+    {
+     "text": "In a parallel connection the current is the same in every appliance, so the appliances work at the same power.",
+     "feedback": "In a parallel connection the voltage is the same, not the current. The currents of the appliances are usually different, because their powers and resistances are different."
+    },
+    {
+     "text": "In a parallel connection the resistances of the appliances add up, so the current stays small.",
+     "feedback": "Resistances add up in series. The total resistance of a parallel connection is smaller than the smallest branch, and another appliance increases the total current."
+    },
+    {
+     "text": "In series the appliances would not work at all, because the current cannot pass through two appliances.",
+     "feedback": "Current passes through two appliances in series too. The problem is that the voltage would be shared between the appliances, and neither would get the voltage it needs."
+    },
+    {
+     "text": "In a parallel connection every appliance has the full voltage across it and the appliances work independently of each other.",
+     "correct": true,
+     "feedback": "Correct. The mains voltage of $230\\,\\text{V}$ is across each appliance, and switching one appliance off does not change the current of the other."
+    }
+   ],
+   "ratkaisu": [
+    "**Given:** Two household appliances in the same socket. The question is why they are connected in parallel.",
+    "**Principle:** In a parallel connection the voltage across each branch is the same as that of the source, and the branches work independently of each other. In series the voltage would be shared between the appliances.",
+    "**Conclusion:** In parallel both appliances get the mains voltage and work at their own power, even if the other is switched off."
+   ]
+  },
+  {
+   "id": "p-13",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-6"
+   ],
+   "nimi": "Power of a headlight",
+   "kysymys": "The voltage across a car headlight is $12\\,\\text{V}$ and a current of $4.5\\,\\text{A}$ flows through it. Calculate the electrical power of the light.",
+   "answer": 54.0,
+   "unit": "W",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 2.667,
+     "feedback": "You divided the voltage by the current, which gives the resistance $R = U/I$. The power is found by multiplying: $P = UI$."
+    },
+    {
+     "value": 16.5,
+     "feedback": "You added the voltage and the current. The power is the product of the voltage and the current, not their sum."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $U = 12\\,\\text{V}$ and $I = 4.5\\,\\text{A}$; the power $P$ is asked.",
+    "**Principle:** The electrical power of a component is $P = UI$.",
+    "**Substitution:** $P = 12\\,\\text{V} \\cdot 4.5\\,\\text{A} = 54\\,\\text{W}$.",
+    "**Reasonableness:** The unit $\\text{V}\\cdot\\text{A} = \\text{W}$ matches. The power of a car headlight is tens of watts, so $54\\,\\text{W}$ is suitable."
+   ]
+  },
+  {
+   "id": "p-14",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "transfer"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-6"
+   ],
+   "nimi": "Lamps in series",
+   "kysymys": "Two filament lamps are connected in series to a cell. The resistance of lamp A is $10\\,\\Omega$ and that of lamp B $40\\,\\Omega$. Which lamp gets the greater power?",
+   "choices": [
+    {
+     "text": "Lamp A, because current flows more easily through a smaller resistance and the current is larger in it.",
+     "feedback": "In series the same current flows through both, so the current is not larger in lamp A. The power then depends on the resistance."
+    },
+    {
+     "text": "Lamp B, because the same current gives a larger resistance a larger power: $P = RI^2$.",
+     "correct": true,
+     "feedback": "Correct. In series the current is the same, so the power is directly proportional to the resistance. The power of lamp B is four times that of lamp A."
+    },
+    {
+     "text": "Both get the same power, because the same current flows through them.",
+     "feedback": "The same current does not mean the same power. The power $P = RI^2$ also depends on the resistance, and lamp B has the larger one."
+    },
+    {
+     "text": "Lamp A, because a smaller resistance means a larger power.",
+     "feedback": "A smaller resistance gives a larger power only in a parallel connection, where the voltage is the same ($P = U^2/R$). In series the current is the same."
+    }
+   ],
+   "ratkaisu": [
+    "**Given:** In series $R_\\text{A} = 10\\,\\Omega$ and $R_\\text{B} = 40\\,\\Omega$. Which gets the greater power is asked.",
+    "**Principle:** In series the current $I$ is the same, so the power $P = RI^2$ increases with the resistance.",
+    "**Conclusion:** The resistance of lamp B is four times as large, so its power is four times as large. Lamp B gets the greater power."
+   ]
+  },
+  {
+   "id": "p-15",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy6-7"
+   ],
+   "figure": "fy6-7/washer",
+   "nimi": "Energy of a washing machine at the start of a programme",
+   "kysymys": "The figure shows the power of a washing machine during one wash programme. Calculate the energy the machine uses in the first stage of the programme, from $0$ to $0.25\\,\\text{h}$. Give the answer in kilowatt-hours.",
+   "answer": 0.5,
+   "unit": "kWh",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 8.0,
+     "feedback": "You divided the power by the time. Energy is the product of power and time, $W = P\\Delta t$, and it is the area of the rectangle under the graph."
+    },
+    {
+     "value": 2.0,
+     "feedback": "You gave only the power $2.0\\,\\text{kW}$. Power tells how fast energy is transformed. The energy is found by multiplying the power by the time."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the figure:** In the first stage the power is constant, $2.0\\,\\text{kW}$, for $0.25\\,\\text{h}$. The energy $W$ is asked.",
+    "**Principle:** The energy is $W = P\\Delta t$. When the power is constant, the energy is the area of the rectangle under the graph. With the power in kilowatts and the time in hours the energy comes out directly in kilowatt-hours.",
+    "**Substitution:** $W = 2.0\\,\\text{kW} \\cdot 0.25\\,\\text{h} = 0.50\\,\\text{kWh}$.",
+    "**Reasonableness:** $0.25\\,\\text{h}$ is $15$ minutes. A quarter of an hour at $2.0\\,\\text{kW}$ is a quarter of $2.0\\,\\text{kWh}$, that is $0.50\\,\\text{kWh}$."
+   ]
+  },
+  {
+   "id": "p-16",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "communication",
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-9"
+   ],
+   "nimi": "Unit of battery capacity",
+   "kysymys": "The capacity of a phone battery is given as $4000\\,\\text{mAh}$. Which physical quantity is capacity?",
+   "choices": [
+    {
+     "text": "Charge, because $\\text{mAh}$ is the product of current and time.",
+     "correct": true,
+     "feedback": "Correct. $\\text{A}\\cdot\\text{h}$ is the product of current and time, so capacity is the charge $Q = I\\Delta t$. Energy is found by multiplying the charge by the voltage of the battery."
+    },
+    {
+     "text": "Energy, because a battery stores energy.",
+     "feedback": "A battery stores energy, but $\\text{mAh}$ is not a unit of energy. The energy is obtained only when the charge is multiplied by the voltage: $W = UQ$."
+    },
+    {
+     "text": "Power, because $\\text{mAh}$ tells how fast the battery runs down.",
+     "feedback": "Power is given in watts. In $\\text{mAh}$ the time is a factor, not a divisor, so it is not a quantity describing speed."
+    },
+    {
+     "text": "Current, because the unit contains the ampere.",
+     "feedback": "The unit of current is $\\text{A}$. The hour in the unit makes the quantity the product of current and time, that is, charge."
+    }
+   ],
+   "ratkaisu": [
+    "**Given:** The capacity is $4000\\,\\text{mAh}$. The quantity is asked.",
+    "**Principle:** Charge is $\\Delta Q = I\\Delta t$, so its unit can be $\\text{A}\\cdot\\text{h}$ or $\\text{mA}\\cdot\\text{h}$. Energy is $W = UQ$.",
+    "**Conclusion:** $\\text{mAh}$ is the product of current and time, so capacity is charge. The energies of batteries are compared only when the voltage is included."
+   ]
+  },
+  {
+   "id": "p-17",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy6-8"
+   ],
+   "nimi": "Terminal voltage of a cell",
+   "kysymys": "A cell has an emf of $1.5\\,\\text{V}$ and an internal resistance of $0.50\\,\\Omega$. A current of $0.20\\,\\text{A}$ is drawn from the cell. Calculate the terminal voltage of the cell.",
+   "answer": 1.4,
+   "unit": "V",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 1.0,
+     "feedback": "You subtracted the value $0.50$ of the internal resistance from the emf without multiplying by the current. The voltage drop is $R_\\text{s}I$, not $R_\\text{s}$."
+    },
+    {
+     "value": 1.6,
+     "feedback": "You added the voltage drop to the emf. When current is drawn from a cell, the terminal voltage is smaller than the emf: $U = E - R_\\text{s}I$."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $E = 1.5\\,\\text{V}$, $R_\\text{s} = 0.50\\,\\Omega$ and $I = 0.20\\,\\text{A}$; the terminal voltage $U$ is asked.",
+    "**Principle:** Part of the emf is used up in the internal resistance of the cell, so $U = E - R_\\text{s}I$.",
+    "**Substitution:** $U = 1.5\\,\\text{V} - 0.50\\,\\Omega \\cdot 0.20\\,\\text{A} = 1.5\\,\\text{V} - 0.10\\,\\text{V} = 1.40\\,\\text{V}$.",
+    "**Reasonableness:** The terminal voltage is a little smaller than the emf, as it must be when current flows. The drop $0.10\\,\\text{V}$ is a small part of $1.5\\,\\text{V}$."
+   ]
+  },
+  {
+   "id": "p-18",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-6"
+   ],
+   "nimi": "Doubling the current in a resistor",
+   "kysymys": "The resistance of a resistor stays the same, but the current through it doubles. How does the heating power of the resistor change?",
+   "choices": [
+    {
+     "text": "The power doubles, because power is directly proportional to current.",
+     "feedback": "The power $P = RI^2$ depends on the square of the current. Proportionality to the current would hold only if the voltage stayed the same, but in a resistor the voltage grows with the current."
+    },
+    {
+     "text": "The power stays the same, because the resistance does not change.",
+     "feedback": "The resistance staying the same does not keep the power the same. The power also depends on the current: $P = RI^2$."
+    },
+    {
+     "text": "The power halves, because the resistance seems to decrease as the current grows.",
+     "feedback": "The resistance is the same, and as the current grows the power grows. The power does not decrease when the current increases."
+    },
+    {
+     "text": "The power becomes four times as large, because $P = RI^2$.",
+     "correct": true,
+     "feedback": "Correct. When $I$ doubles, $I^2$ becomes four times as large, and the power $P = R(2I)^2 = 4RI^2$ is four times the original."
+    }
+   ],
+   "ratkaisu": [
+    "**Given:** $R$ is constant and the current changes from $I$ to $2I$. The change of power is asked.",
+    "**Principle:** The power of a resistor is $P = RI^2$, so it is proportional to the square of the current.",
+    "**Conclusion:** $P' = R(2I)^2 = 4RI^2 = 4P$. The power becomes four times as large."
+   ]
+  },
+  {
+   "id": "p-19",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 5,
+   "review": [
+    "fy6-3",
+    "fy6-4"
+   ],
+   "figure": "fy6-4/task-mixed",
+   "nimi": "Series and parallel together",
+   "kysymys": "In the figure a $12\\,\\text{V}$ cell is connected to a resistor $R_1 = 40\\,\\Omega$ in series with a parallel pair $R_2 = 60\\,\\Omega$ and $R_3 = 120\\,\\Omega$. Calculate the current from the cell.",
+   "answer": 0.15,
+   "unit": "A",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 0.0545,
+     "feedback": "You added all three resistances as if they were in series: $40\\,\\Omega + 60\\,\\Omega + 120\\,\\Omega$. The resistors $R_2$ and $R_3$ are in parallel, and their combined resistance is smaller than $60\\,\\Omega$."
+    },
+    {
+     "value": 0.2998,
+     "feedback": "For the parallel pair you calculated the sum of reciprocals $\\tfrac{1}{60\\,\\Omega} + \\tfrac{1}{120\\,\\Omega}$ but forgot to invert it, and added it as it was to $R_1$."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the figure:** $U = 12\\,\\text{V}$; $R_1 = 40\\,\\Omega$ is in series with the pair where $R_2 = 60\\,\\Omega$ and $R_3 = 120\\,\\Omega$ are in parallel. The current $I$ of the cell is asked.",
+    "**Principle and solving symbolically:** The parallel pair is replaced by one resistor $R_{23} = \\dfrac{R_2 R_3}{R_2 + R_3}$. It is in series with $R_1$, so $R_\\text{tot} = R_1 + R_{23}$. By Ohm's law $I = \\dfrac{U}{R_\\text{tot}}$.",
+    "**Substitution:** $R_{23} = \\dfrac{60\\,\\Omega \\cdot 120\\,\\Omega}{60\\,\\Omega + 120\\,\\Omega} = 40\\,\\Omega$ and $R_\\text{tot} = 40\\,\\Omega + 40\\,\\Omega = 80\\,\\Omega$. So $I = \\dfrac{12\\,\\text{V}}{80\\,\\Omega} = 0.15\\,\\text{A}$.",
+    "**Reasonableness:** The voltage across $R_1$ is $0.15\\,\\text{A} \\cdot 40\\,\\Omega = 6.0\\,\\text{V}$ and across the parallel pair the remaining $6.0\\,\\text{V}$. The voltages add up to the $12\\,\\text{V}$ of the source."
+   ]
+  },
+  {
+   "id": "p-20",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 4,
+   "review": [
+    "fy6-4",
+    "fy6-6"
+   ],
+   "nimi": "Power of a resistor in series",
+   "kysymys": "Two heating resistors, $10\\,\\Omega$ and $30\\,\\Omega$, are connected in series to a $12\\,\\text{V}$ direct-voltage source. Calculate the power of the $30\\,\\Omega$ resistor.",
+   "answer": 2.7,
+   "unit": "W",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 4.8,
+     "feedback": "You used the whole source voltage $12\\,\\text{V}$ as the voltage across the resistor and calculated $\\dfrac{U^2}{R}$. In series only a part of the source voltage is across a resistor."
+    },
+    {
+     "value": 3.6,
+     "feedback": "You calculated the power of the whole circuit, $12\\,\\text{V} \\cdot 0.30\\,\\text{A}$. The power is shared between the resistors, and the power asked for is only that of the $30\\,\\Omega$ resistor."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $U = 12\\,\\text{V}$, with $R_1 = 10\\,\\Omega$ and $R_2 = 30\\,\\Omega$ in series; the power $P_2$ of the resistor $R_2$ is asked.",
+    "**Principle and solving symbolically:** In series $R_\\text{tot} = R_1 + R_2$ and the current is the same everywhere, $I = \\dfrac{U}{R_1 + R_2}$. The power of a resistor is $P_2 = R_2 I^2$.",
+    "**Substitution:** $I = \\dfrac{12\\,\\text{V}}{10\\,\\Omega + 30\\,\\Omega} = 0.30\\,\\text{A}$ and $P_2 = 30\\,\\Omega \\cdot (0.30\\,\\text{A})^2 = 2.7\\,\\text{W}$.",
+    "**Reasonableness:** The power of $R_1$ is $10\\,\\Omega \\cdot (0.30\\,\\text{A})^2 = 0.90\\,\\text{W}$, and together $3.6\\,\\text{W}$ matches $UI = 12\\,\\text{V} \\cdot 0.30\\,\\text{A}$. In series the larger resistor gets the larger share of the power."
+   ]
+  },
+  {
+   "id": "p-21",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 5,
+   "review": [
+    "fy6-4",
+    "fy6-5"
+   ],
+   "figure": "fy6-5/ex-branch2",
+   "nimi": "Unknown parallel resistor",
+   "kysymys": "In the figure the ammeter in the main wire of a $12\\,\\text{V}$ source reads $0.20\\,\\text{A}$. The resistor $R_1 = 40\\,\\Omega$ is in series with the parallel pair $R_2 = 60\\,\\Omega$ and $R_3$. Calculate the resistance of $R_3$.",
+   "answer": 30.0,
+   "unit": "Ω",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 20.0,
+     "feedback": "You found the resistance of the parallel pair, $20\\,\\Omega$, but did not solve $R_3$ from it. The resistance of the pair is smaller than either branch."
+    },
+    {
+     "value": 15.0,
+     "feedback": "You inverted the reciprocal equation wrongly and calculated $\\dfrac{1}{R_3} = \\dfrac{1}{20\\,\\Omega} + \\dfrac{1}{60\\,\\Omega}$. The reciprocal of the pair already contains both branches, so $\\dfrac{1}{R_3}$ is found by subtracting."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the figure:** $U = 12\\,\\text{V}$, the main current $I = 0.20\\,\\text{A}$, $R_1 = 40\\,\\Omega$ and $R_2 = 60\\,\\Omega$. $R_3$ is asked.",
+    "**Principle and solving symbolically:** The resistance of the whole circuit is $R_\\text{tot} = \\dfrac{U}{I}$. It is $R_1 + R_{23}$, so $R_{23} = R_\\text{tot} - R_1$. For the parallel pair $\\dfrac{1}{R_{23}} = \\dfrac{1}{R_2} + \\dfrac{1}{R_3}$, so $R_3 = \\dfrac{1}{\\dfrac{1}{R_{23}} - \\dfrac{1}{R_2}}$.",
+    "**Substitution:** $R_\\text{tot} = \\dfrac{12\\,\\text{V}}{0.20\\,\\text{A}} = 60\\,\\Omega$ and $R_{23} = 60\\,\\Omega - 40\\,\\Omega = 20\\,\\Omega$. So $\\dfrac{1}{R_3} = \\dfrac{1}{20\\,\\Omega} - \\dfrac{1}{60\\,\\Omega} = \\dfrac{2}{60\\,\\Omega}$, and $R_3 = 30\\,\\Omega$.",
+    "**Reasonableness:** Check: $\\dfrac{60\\,\\Omega \\cdot 30\\,\\Omega}{60\\,\\Omega + 30\\,\\Omega} = 20\\,\\Omega$ and $40\\,\\Omega + 20\\,\\Omega = 60\\,\\Omega$, so the current is $\\dfrac{12\\,\\text{V}}{60\\,\\Omega} = 0.20\\,\\text{A}$."
+   ]
+  },
+  {
+   "id": "p-22",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 4,
+   "review": [
+    "fy6-6",
+    "fy6-7"
+   ],
+   "figure": "fy6-6/ex-pt",
+   "nimi": "Energy of a hob plate",
+   "kysymys": "The figure shows the electrical power of a hob plate as a function of time in minutes. Calculate the electrical energy the plate uses in $12$ minutes, in kilowatt-hours.",
+   "answer": 0.2167,
+   "unit": "kWh",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 13.0,
+     "feedback": "You multiplied the watts by the minutes and divided by a thousand but forgot to change minutes to hours. The result $13$ is in $\\text{kW}\\cdot\\text{min}$, not $\\text{kWh}$."
+    },
+    {
+     "value": 0.4,
+     "feedback": "You used the initial power $2000\\,\\text{W}$ for the whole $12$ minutes. In the figure the power decreases twice, and the energy is calculated stage by stage."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the figure:** The power is $2000\\,\\text{W}$ for $3.0\\,\\text{min}$, $1000\\,\\text{W}$ for $5.0\\,\\text{min}$ and $500\\,\\text{W}$ for $4.0\\,\\text{min}$. The energy $W$ in $\\text{kWh}$ is asked.",
+    "**Principle and solving symbolically:** Energy is the product of power and time, and for a changing power it is the area under the graph: $W = \\Sigma P_k \\Delta t_k$. Minutes are changed to hours by dividing by $60$ and watts to kilowatts by dividing by $1000$.",
+    "**Substitution:** $W = 2000\\,\\text{W} \\cdot 3.0\\,\\text{min} + 1000\\,\\text{W} \\cdot 5.0\\,\\text{min} + 500\\,\\text{W} \\cdot 4.0\\,\\text{min} = 13\\,000\\,\\text{W}\\cdot\\text{min}$. So $W = \\dfrac{13\\,000}{60 \\cdot 1000}\\,\\text{kWh} = 0.2167\\,\\text{kWh} \\approx 0.22\\,\\text{kWh}$.",
+    "**Reasonableness:** If the power were $2000\\,\\text{W}$ all the time, the energy would be $0.40\\,\\text{kWh}$. The result is smaller because the power decreases, and larger than the $0.10\\,\\text{kWh}$ that the power $500\\,\\text{W}$ would give all the time."
+   ]
+  },
+  {
+   "id": "p-23",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "transfer"
+   ],
+   "min": 5,
+   "review": [
+    "fy6-7"
+   ],
+   "figure": "fy6-7/dryer",
+   "nimi": "Cost of a drying programme",
+   "kysymys": "The figure shows the power of a tumble dryer during one drying programme. The price of electricity is $0.20\\,\\text{€/kWh}$. Calculate the cost of the electricity for the programme.",
+   "answer": 0.5,
+   "unit": "€",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 0.96,
+     "feedback": "You used the peak power $2.4\\,\\text{kW}$ for the whole $2.0\\,\\text{h}$ and got an energy of $4.8\\,\\text{kWh}$. The power decreases twice during the programme, so the energy is calculated stage by stage."
+    },
+    {
+     "value": 2.5,
+     "feedback": "You gave the energy of the programme, $2.5\\,\\text{kWh}$, and did not multiply it by the price. The cost in euros is asked."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the figure:** The power is $2.4\\,\\text{kW}$ for $0.5\\,\\text{h}$, $1.2\\,\\text{kW}$ for $1.0\\,\\text{h}$ and $0.2\\,\\text{kW}$ for $0.5\\,\\text{h}$. The price is $0.20\\,\\text{€/kWh}$. The cost $C$ is asked.",
+    "**Principle and solving symbolically:** The energy is the area under the graph, $W = \\Sigma P_k \\Delta t_k$, and the cost is the energy multiplied by the price: $C = W \\cdot h$.",
+    "**Substitution:** $W = 2.4\\,\\text{kW} \\cdot 0.5\\,\\text{h} + 1.2\\,\\text{kW} \\cdot 1.0\\,\\text{h} + 0.2\\,\\text{kW} \\cdot 0.5\\,\\text{h} = 1.2 + 1.2 + 0.1 = 2.5\\,\\text{kWh}$. So $C = 2.5\\,\\text{kWh} \\cdot 0.20\\,\\text{€/kWh} = 0.50\\,\\text{€}$.",
+    "**Reasonableness:** The average power is $\\dfrac{2.5\\,\\text{kWh}}{2.0\\,\\text{h}} = 1.25\\,\\text{kW}$, between the peak power and the power of the last stage. A drying programme costs tens of cents."
+   ]
+  },
+  {
+   "id": "p-24",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 4,
+   "review": [
+    "fy6-8"
+   ],
+   "figure": "fy6-8/ex-graph",
+   "nimi": "Internal resistance from a graph",
+   "kysymys": "The figure shows the terminal voltage of a cell as a function of current. Determine the internal resistance of the cell from the line of the graph.",
+   "answer": 1.5,
+   "unit": "Ω",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 9.75,
+     "feedback": "You divided the voltage of one point by its current: $\\dfrac{3.9\\,\\text{V}}{0.40\\,\\text{A}}$. That is the resistance of the external circuit at that point, not the internal resistance. The internal resistance is the absolute value of the slope of the line."
+    },
+    {
+     "value": 0.667,
+     "feedback": "You divided the change in current by the change in voltage. The slope is $\\dfrac{\\Delta U}{\\Delta I}$, and its absolute value is $R_\\text{s}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the figure:** The line passes through the points $(0.40\\,\\text{A};\\ 3.9\\,\\text{V})$ and $(1.60\\,\\text{A};\\ 2.1\\,\\text{V})$. $R_\\text{s}$ is asked.",
+    "**Principle and solving symbolically:** The terminal voltage is $U = E - R_\\text{s}I$, so the slope of the line in the $(I, U)$ graph is $-R_\\text{s}$ and $R_\\text{s} = -\\dfrac{\\Delta U}{\\Delta I}$.",
+    "**Substitution:** $R_\\text{s} = -\\dfrac{2.1\\,\\text{V} - 3.9\\,\\text{V}}{1.60\\,\\text{A} - 0.40\\,\\text{A}} = \\dfrac{1.8\\,\\text{V}}{1.20\\,\\text{A}} = 1.5\\,\\Omega$.",
+    "**Reasonableness:** The line meets the voltage axis at $E = 3.9\\,\\text{V} + 1.5\\,\\Omega \\cdot 0.40\\,\\text{A} = 4.5\\,\\text{V}$ and the current axis at $\\dfrac{4.5\\,\\text{V}}{1.5\\,\\Omega} = 3.0\\,\\text{A}$, as in the figure."
+   ]
+  },
+  {
+   "id": "p-25",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "transfer"
+   ],
+   "min": 5,
+   "review": [
+    "fy6-9",
+    "fy6-7"
+   ],
+   "figure": "fy6-9/ex-current2",
+   "nimi": "Charging a laptop battery",
+   "kysymys": "The figure shows the charging current of a laptop battery as a function of time. The voltage of the battery is $11.4\\,\\text{V}$ throughout the charging. Calculate the energy stored in the battery during charging in watt-hours, ignoring losses.",
+   "answer": 62.7,
+   "unit": "Wh",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 91.2,
+     "feedback": "You used the greatest current $2.0\\,\\text{A}$ for the whole $4.0\\,\\text{h}$ and got a charge of $8.0\\,\\text{Ah}$. The current decreases during charging, so the charge is calculated stage by stage."
+    },
+    {
+     "value": 5.5,
+     "feedback": "You gave the charge $5.5\\,\\text{Ah}$ and did not multiply it by the voltage. Energy is charge multiplied by voltage, $W = UQ$."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the figure:** The current is $2.0\\,\\text{A}$ for $1.0\\,\\text{h}$, $1.5\\,\\text{A}$ for $2.0\\,\\text{h}$ and $0.5\\,\\text{A}$ for $1.0\\,\\text{h}$. The voltage of the battery is $11.4\\,\\text{V}$. The energy $W$ is asked.",
+    "**Principle and solving symbolically:** Charge is the product of current and time, and for a changing current it is the area under the graph: $Q = \\Sigma I_k \\Delta t_k$. The energy is $W = UQ$.",
+    "**Substitution:** $Q = 2.0\\,\\text{A} \\cdot 1.0\\,\\text{h} + 1.5\\,\\text{A} \\cdot 2.0\\,\\text{h} + 0.5\\,\\text{A} \\cdot 1.0\\,\\text{h} = 5.5\\,\\text{Ah}$. So $W = 11.4\\,\\text{V} \\cdot 5.5\\,\\text{Ah} = 62.7\\,\\text{Wh} \\approx 63\\,\\text{Wh}$.",
+    "**Reasonableness:** The energy of a laptop battery is typically $40$–$100\\,\\text{Wh}$, so $63\\,\\text{Wh}$ is reasonable. It is also $0.063\\,\\text{kWh}$, or $226\\,\\text{kJ}$."
+   ]
+  },
+  {
+   "id": "p-26",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "experiment",
+    "concept"
+   ],
+   "min": 4,
+   "review": [
+    "fy6-8"
+   ],
+   "figure": "fy6-8/check-graph",
+   "nimi": "Measured points of a cell",
+   "kysymys": "The figure shows measured points of the terminal voltage of a cell as a function of current and a line fitted to them, drawn from $0\\,\\text{A}$ to $1.5\\,\\text{A}$. Which pair of values is the best estimate of the emf $E$ and the internal resistance $R_\\text{s}$?",
+   "choices": [
+    {
+     "text": "$E \\approx 6.5\\,\\text{V}$ and $R_\\text{s} \\approx 2.0\\,\\Omega$",
+     "feedback": "You used the voltage of the last measured point as the emf. The emf is where the line meets the voltage axis, at zero current."
+    },
+    {
+     "text": "$E \\approx 9.0\\,\\text{V}$ and $R_\\text{s} \\approx 0.50\\,\\Omega$",
+     "feedback": "The emf is right, but the slope is inverted: $\\dfrac{\\Delta I}{\\Delta U}$ is about $0.50\\,\\text{A/V}$. The internal resistance is the absolute value of $\\dfrac{\\Delta U}{\\Delta I}$."
+    },
+    {
+     "text": "$E \\approx 9.0\\,\\text{V}$ and $R_\\text{s} \\approx 2.0\\,\\Omega$",
+     "correct": true,
+     "feedback": "Correct. The line meets the voltage axis at $9.0\\,\\text{V}$, and its slope is $\\dfrac{6.51\\,\\text{V} - 8.52\\,\\text{V}}{1.25\\,\\text{A} - 0.25\\,\\text{A}} \\approx -2.0\\,\\Omega$."
+    },
+    {
+     "text": "$E \\approx 8.5\\,\\text{V}$ and $R_\\text{s} \\approx 34\\,\\Omega$",
+     "feedback": "You calculated the ratio $\\dfrac{8.52\\,\\text{V}}{0.25\\,\\text{A}}$ of the first point. It is the resistance of the external circuit at that point, not the internal resistance."
+    }
+   ],
+   "ratkaisu": [
+    "**Given:** The points $(0.25\\,\\text{A};\\ 8.52\\,\\text{V})$ … $(1.25\\,\\text{A};\\ 6.51\\,\\text{V})$ and a fitted line. $E$ and $R_\\text{s}$ are asked.",
+    "**Principle:** The terminal voltage is $U = E - R_\\text{s}I$. Where the line meets the voltage axis ($I = 0$) it gives $E$, and its slope is $-R_\\text{s}$.",
+    "**Conclusion:** The line meets the voltage axis at $9.0\\,\\text{V}$, so $E \\approx 9.0\\,\\text{V}$. The slope is $\\dfrac{6.51\\,\\text{V} - 8.52\\,\\text{V}}{1.25\\,\\text{A} - 0.25\\,\\text{A}} \\approx -2.0\\,\\Omega$, so $R_\\text{s} \\approx 2.0\\,\\Omega$."
+   ]
+  },
+  {
+   "id": "p-27",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "transfer",
+    "graph"
+   ],
+   "min": 3,
+   "review": [
+    "fy6-8"
+   ],
+   "figure": "fy6-8/ex-graph-car",
+   "nimi": "Headlights dim at starting",
+   "kysymys": "The figure shows the terminal voltage of a car battery as a function of current. The headlights are connected across the terminals of the battery. When the starter motor draws a current of $200\\,\\text{A}$ from the battery, the lights dim. Which explanation is correct?",
+   "choices": [
+    {
+     "text": "The emf $E$ of the battery drops to $8\\,\\text{V}$, because the battery runs down at once when the car is started.",
+     "feedback": "The emf $E$ stays constant, about $12\\,\\text{V}$. Only the terminal voltage decreases when the current increases."
+    },
+    {
+     "text": "The terminal voltage drops to about $8\\,\\text{V}$, because $R_\\text{s}I = 4.0\\,\\text{V}$ is used up in the internal resistance, and the lights get a smaller voltage.",
+     "correct": true,
+     "feedback": "Correct. The line of the graph passes through $(200\\,\\text{A};\\ 8\\,\\text{V})$ and its slope is $-0.020\\,\\Omega$, so $R_\\text{s}I = 0.020\\,\\Omega \\cdot 200\\,\\text{A} = 4.0\\,\\text{V}$ is used up inside the battery."
+    },
+    {
+     "text": "The terminal voltage stays at $12\\,\\text{V}$, but the current of the lights decreases because the starter motor takes the current.",
+     "feedback": "The lights are across the terminals of the battery, so their current depends on the terminal voltage. At a large current the terminal voltage decreases, and that dims the lights."
+    },
+    {
+     "text": "The internal resistance decreases at a large current, so the terminal voltage increases and the lights dim.",
+     "feedback": "In this model the internal resistance stays constant. And if the terminal voltage increased, the lights would get brighter, not dimmer."
+    }
+   ],
+   "ratkaisu": [
+    "**Given:** According to the graph the terminal voltage is $8\\,\\text{V}$ at $200\\,\\text{A}$ and $11\\,\\text{V}$ at $50\\,\\text{A}$; the lights are across the terminals.",
+    "**Principle:** The terminal voltage is $U = E - R_\\text{s}I$. The slope of the line is $-R_\\text{s} = \\dfrac{8\\,\\text{V} - 11\\,\\text{V}}{200\\,\\text{A} - 50\\,\\text{A}} = -0.020\\,\\Omega$, and the intercept on the voltage axis is $E = 12\\,\\text{V}$.",
+    "**Conclusion:** At $200\\,\\text{A}$, $4.0\\,\\text{V}$ is used up in the internal resistance and the terminal voltage is $12\\,\\text{V} - 4.0\\,\\text{V} = 8\\,\\text{V}$. The lights get a smaller voltage and dim."
+   ]
+  },
+  {
+   "id": "p-28",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "communication",
+    "concept"
+   ],
+   "min": 3,
+   "review": [
+    "fy6-9"
+   ],
+   "figure": "fy6-9/latauspiiri",
+   "nimi": "Expression for the charging current",
+   "kysymys": "In the figure a battery is being charged with a charger. The voltage of the charger is $U_\\text{lat}$, the resistance of the charger and wires is $R$, and the battery has an emf $E$ and an internal resistance $R_\\text{s}$. Which expression gives the charging current $I$?",
+   "choices": [
+    {
+     "text": "$I = \\dfrac{U_\\text{lat} + E}{R + R_\\text{s}}$",
+     "feedback": "In charging the emf $E$ of the battery opposes the voltage of the charger, because the positive terminal of the battery is connected to the positive terminal of the charger. The voltages do not add: $E$ is subtracted."
+    },
+    {
+     "text": "$I = \\dfrac{U_\\text{lat} - E}{R + R_\\text{s}}$",
+     "correct": true,
+     "feedback": "Correct. Kirchhoff's second law for the loop: $U_\\text{lat} - RI - R_\\text{s}I - E = 0$. In charging the battery opposes the charger, and the current flows through the resistances $R$ and $R_\\text{s}$."
+    },
+    {
+     "text": "$I = \\dfrac{U_\\text{lat}}{R + R_\\text{s}}$",
+     "feedback": "This forgets the emf of the battery. A battery being charged is a voltage source in the circuit that opposes the charging, so its emf $E$ must be taken into account."
+    },
+    {
+     "text": "$I = \\dfrac{U_\\text{lat} - E}{R}$",
+     "feedback": "This forgets the internal resistance $R_\\text{s}$ of the battery. The current flows through it too, so the denominator is $R + R_\\text{s}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Given:** A charger $U_\\text{lat}$, a resistance $R$ and a battery with emf $E$ and internal resistance $R_\\text{s}$. The current flows from the positive terminal of the charger to the positive terminal of the battery.",
+    "**Principle:** Kirchhoff's second law for the loop: the potential rises by $U_\\text{lat}$ in the charger and falls in the resistance $R$, in the internal resistance $R_\\text{s}$ and in the emf $E$, because the current goes through the battery towards its positive terminal.",
+    "**Conclusion:** $U_\\text{lat} - RI - R_\\text{s}I - E = 0$, so $I = \\dfrac{U_\\text{lat} - E}{R + R_\\text{s}}$. A charging current exists only if $U_\\text{lat} > E$."
+   ]
+  }
+ ]
+}

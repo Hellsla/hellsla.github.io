@@ -1,0 +1,1035 @@
+{
+ "v": 1,
+ "tehtavat": [
+  {
+   "id": "p-1",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy6-1"
+   ],
+   "figure": "fy6-1/virta-kuvaaja",
+   "nimi": "Johtimen läpi kulkenut varaus",
+   "kysymys": "Kuvassa on johtimen virta ajan funktiona. Laske varaus, joka kulkee johtimen poikkileikkauksen läpi ensimmäisten $20\\,\\text{s}$ aikana.",
+   "answer": 8.0,
+   "unit": "C",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 0.02,
+     "feedback": "Jaoit virran ajalla. Varaus saadaan kertomalla: $\\Delta Q = I\\Delta t$."
+    },
+    {
+     "value": 11.0,
+     "feedback": "Laskit varauksen koko kuvaajasta, aikaan $50\\,\\text{s}$ asti. Kysytään vain ensimmäiset $20\\,\\text{s}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Ensimmäisten $20\\,\\text{s}$ aikana virta on koko ajan $0{,}40\\,\\text{A}$. Kysytään varaus $\\Delta Q$.",
+    "**Periaate:** Virta on $I = \\dfrac{\\Delta Q}{\\Delta t}$, joten $\\Delta Q = I\\Delta t$. Kun virta ei muutu, varaus on kuvaajan alle jäävän suorakulmion pinta-ala.",
+    "**Sijoitus:** $\\Delta Q = 0{,}40\\,\\text{A} \\cdot 20\\,\\text{s} = 8{,}0\\,\\text{C}$.",
+    "**Järkevyys:** Yksikkö $\\text{A}\\cdot\\text{s} = \\text{C}$ sopii. Koko kuvaajan varaus olisi $11\\,\\text{C}$. Ensimmäiset $20\\,\\text{s}$ ovat suurin osa siitä."
+   ]
+  },
+  {
+   "id": "p-2",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "communication",
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-1"
+   ],
+   "figure": "fy6-1/virhe-kaavio",
+   "nimi": "Miksi lamppu ei pala?",
+   "kysymys": "Opiskelija piirsi kuvan kytkentäkaavion. Kytkin on kiinni, mutta lamppu ei syttyisi. Mikä on syynä?",
+   "choices": [
+    {
+     "text": "Pariston miinusnapa ei ole kytketty mihinkään. Virta ei pääse kiertämään pariston kautta.",
+     "correct": true,
+     "feedback": "Oikein. Lampun molemmat johdot menevät plusnapaan. Silmukka ei kulje miinusnavan kautta. Virtapiirin pitää olla kiinni molempiin napoihin."
+    },
+    {
+     "text": "Kytkin on väärässä paikassa. Sen pitäisi olla heti pariston vieressä.",
+     "feedback": "Kytkin voi olla missä tahansa kohdassa sarjapiiriä. Kun kytkin on kiinni, se ei estä virtaa."
+    },
+    {
+     "text": "Paristo on väärin päin, koska plusnapa on ylhäällä.",
+     "feedback": "Lamppu syttyy kumpaankin suuntaan. Pariston suunta muuttaa vain virran kiertosuuntaa."
+    },
+    {
+     "text": "Piirissä on vain yksi lamppu. Virran kulkemiseen tarvitaan vähintään kaksi komponenttia.",
+     "feedback": "Piiri toimii yhdelläkin komponentilla. Tärkeää on, että johdot muodostavat suljetun silmukan pariston kautta."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu:** Kuvassa lamppu ja kiinni oleva kytkin ovat plusnavasta lähtevässä johdossa. Johto palaa takaisin plusnapaan. Miinusnapa päättyy tyhjään.",
+    "**Periaate:** Virta kulkee vain suljetussa silmukassa. Silmukka kulkee pariston plusnavasta komponenttien kautta miinusnapaan.",
+    "**Päätelmä:** Silmukka ei kulje miinusnavan kautta. Pariston yli ei ole virtapiiriä. Virhe on irti oleva miinusnapa."
+   ]
+  },
+  {
+   "id": "p-3",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-3"
+   ],
+   "nimi": "Vastuksen jännite",
+   "kysymys": "Vastuksen resistanssi on $47\\,\\Omega$. Sen läpi kulkee virta $0{,}12\\,\\text{A}$. Laske vastuksen jännite.",
+   "answer": 5.64,
+   "unit": "V",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 391.67,
+     "feedback": "Jaoit resistanssin virralla. Jännite saadaan kertomalla: $U = RI$."
+    },
+    {
+     "value": 0.002553,
+     "feedback": "Jaoit virran resistanssilla. Se antaa virtaa, ei jännitettä. Jännite on $U = RI$."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $R = 47\\,\\Omega$ ja $I = 0{,}12\\,\\text{A}$. Kysytään $U$.",
+    "**Periaate:** Ohmin laki: vastuksen jännite on $U = RI$.",
+    "**Sijoitus:** $U = 47\\,\\Omega \\cdot 0{,}12\\,\\text{A} = 5{,}64\\,\\text{V} \\approx 5{,}6\\,\\text{V}$.",
+    "**Järkevyys:** Virta on pieni ja vastus on kymmeniä ohmeja. Jännite on muutama voltti. Se on tavallinen luku."
+   ]
+  },
+  {
+   "id": "p-4",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-1"
+   ],
+   "nimi": "Virta lampun jälkeen",
+   "kysymys": "Sarjapiirissä on paristo, kaksi lamppua ja kaksi virtamittaria. Toinen mittari on ennen ensimmäistä lamppua ja toinen toisen lampun jälkeen. Ensimmäinen mittari näyttää $0{,}30\\,\\text{A}$. Mitä toinen mittari näyttää?",
+   "choices": [
+    {
+     "text": "$0{,}15\\,\\text{A}$. Lamput kuluttavat puolet virrasta.",
+     "feedback": "Virta ei kulu lampuissa. Lamput muuttavat energiaa valoksi ja lämmöksi. Niiden läpi kulkee yhtä paljon varausta kuin niihin tulee."
+    },
+    {
+     "text": "$0\\,\\text{A}$. Lamput kuluttavat koko virran.",
+     "feedback": "Jos virta olisi nolla, toinen lamppu ei palaisi. Virta ei lopu komponenteissa."
+    },
+    {
+     "text": "$0{,}30\\,\\text{A}$. Sarjapiirissä virta on joka kohdassa yhtä suuri.",
+     "correct": true,
+     "feedback": "Oikein. Varaus ei katoa eikä synny. Sama virta kulkee molempien lamppujen läpi. Komponentissa muuttuu energia, ei virta."
+    },
+    {
+     "text": "$0{,}60\\,\\text{A}$. Kaksi lamppua lisää virtaa.",
+     "feedback": "Lamput eivät tee virtaa. Virran suuruuden määrää lähde ja piirin resistanssi."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu:** Sarjapiiri. Ensimmäinen mittari näyttää $0{,}30\\,\\text{A}$. Kysytään toisen mittarin lukema.",
+    "**Periaate:** Sarjassa jokaisen komponentin läpi kulkee sama virta. Varaus säilyy. Virta ei kulu komponentissa.",
+    "**Päätelmä:** Toinen mittari näyttää saman kuin ensimmäinen: $0{,}30\\,\\text{A}$."
+   ]
+  },
+  {
+   "id": "p-5",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy6-3"
+   ],
+   "figure": "fy6-3/resistor-points",
+   "nimi": "Vastuksen resistanssi mittauspisteistä",
+   "kysymys": "Kuvassa ovat vastuksen mittauspisteet $(I, U)$. Piirrä pisteisiin suora, joka kulkee origon kautta. Laske vastuksen resistanssi suoran kulmakertoimesta.",
+   "answer": 22.0,
+   "unit": "Ω",
+   "tolerance": 0.05,
+   "mistakes": [
+    {
+     "value": 0.0455,
+     "feedback": "Jaoit virran jännitteellä. Kulmakerroin on $\\dfrac{\\Delta U}{\\Delta I}$. Se on resistanssi $R$."
+    },
+    {
+     "value": 2.2,
+     "feedback": "Luit jännitteen $2{,}2\\,\\text{V}$ ja kutsuit sitä resistanssiksi. Resistanssi on jännite jaettuna virralla."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Suora kulkee origon ja pisteiden läpi. Esimerkiksi pisteessä $I = 0{,}100\\,\\text{A}$ on $U = 2{,}20\\,\\text{V}$. Kysytään resistanssi $R$.",
+    "**Periaate:** Ohmin laki on $U = RI$. Jännite on suoraan verrannollinen virtaan. Suoran kulmakerroin on $R = \\dfrac{U}{I}$.",
+    "**Sijoitus:** $R = \\dfrac{2{,}20\\,\\text{V}}{0{,}100\\,\\text{A}} = 22\\,\\Omega$.",
+    "**Järkevyys:** Muutkin pisteet antavat suunnilleen saman luvun, esimerkiksi $\\dfrac{0{,}86\\,\\text{V}}{0{,}040\\,\\text{A}} = 22\\,\\Omega$. Vastus noudattaa Ohmin lakia."
+   ]
+  },
+  {
+   "id": "p-6",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "graph"
+   ],
+   "min": 2,
+   "review": [
+    "fy6-3"
+   ],
+   "figure": "fy6-3/lamp-curve",
+   "nimi": "Hehkulampun resistanssi",
+   "kysymys": "Kuvan käyrä esittää hehkulampun jännitettä virran funktiona. Mikä väite lampun resistanssista $R = \\dfrac{U}{I}$ on oikein?",
+   "choices": [
+    {
+     "text": "Resistanssi ei muutu, koska jännite kasvaa virran mukana.",
+     "feedback": "Jos resistanssi ei muuttuisi, käyrä olisi suora origosta. Käyrä kaartuu. Silloin suhde $U/I$ muuttuu."
+    },
+    {
+     "text": "Resistanssi kasvaa, kun virta kasvaa: noin $6{,}7\\,\\Omega$ kohdassa $1{,}0\\,\\text{V}$ ja $12\\,\\Omega$ kohdassa $3{,}0\\,\\text{V}$.",
+     "correct": true,
+     "feedback": "Oikein. Käyrältä $I = 0{,}15\\,\\text{A}$ kohdassa $1{,}0\\,\\text{V}$ ja $I = 0{,}25\\,\\text{A}$ kohdassa $3{,}0\\,\\text{V}$. Suurella virralla lanka kuumenee ja sen resistanssi kasvaa."
+    },
+    {
+     "text": "Resistanssi pienenee, kun virta kasvaa. Virta kasvaa nopeammin kuin jännite.",
+     "feedback": "Käyrä nousee yhä jyrkemmin. Jännite kasvaa nopeammin kuin virta. Silloin suhde $U/I$ kasvaa."
+    },
+    {
+     "text": "Resistanssi on nolla alussa, koska käyrä alkaa origosta.",
+     "feedback": "Käyrä alkaa origosta, koska ilman jännitettä ei ole virtaa. Resistanssi ei ole nolla. Pienellä virralla suhde $U/I$ on pieni mutta ei nolla."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Käyrältä luetaan: $U = 1{,}0\\,\\text{V}$, kun $I = 0{,}15\\,\\text{A}$. Ja $U = 3{,}0\\,\\text{V}$, kun $I = 0{,}25\\,\\text{A}$.",
+    "**Periaate:** Käyrä ei ole suora. Siksi resistanssi lasketaan joka pisteessä erikseen: $R = \\dfrac{U}{I}$. Tulokset: $\\dfrac{1{,}0\\,\\text{V}}{0{,}15\\,\\text{A}} = 6{,}7\\,\\Omega$ ja $\\dfrac{3{,}0\\,\\text{V}}{0{,}25\\,\\text{A}} = 12\\,\\Omega$.",
+    "**Päätelmä:** Resistanssi kasvaa, kun virta kasvaa. Kuuma lanka vastustaa virtaa enemmän. Lamppu ei noudata Ohmin lakia."
+   ]
+  },
+  {
+   "id": "p-7",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy6-4"
+   ],
+   "figure": "fy6-4/task-parallel",
+   "nimi": "Rinnankytkettyjen vastusten resistanssi",
+   "kysymys": "Kuvassa kaksi vastusta on kytketty rinnan pariston yli. Laske niiden kokonaisresistanssi.",
+   "answer": 18.0,
+   "unit": "Ω",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 75.0,
+     "feedback": "Laskit vastukset yhteen kuin sarjassa. Rinnan kytkettyjen kokonaisresistanssi on aina pienempi kuin pienin vastus."
+    },
+    {
+     "value": 0.0556,
+     "feedback": "Laskit käänteislukujen summan $\\tfrac{1}{R_1} + \\tfrac{1}{R_2}$, mutta et kääntänyt tulosta. Se on $\\tfrac{1}{R_\\text{kok}}$, ei $R_\\text{kok}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Vastukset ovat $R_1 = 30\\,\\Omega$ ja $R_2 = 45\\,\\Omega$. Ne ovat rinnan. Kysytään $R_\\text{kok}$.",
+    "**Periaate:** Rinnan: $\\dfrac{1}{R_\\text{kok}} = \\dfrac{1}{R_1} + \\dfrac{1}{R_2}$. Siis $R_\\text{kok} = \\dfrac{R_1 R_2}{R_1 + R_2}$.",
+    "**Sijoitus:** $R_\\text{kok} = \\dfrac{30\\,\\Omega \\cdot 45\\,\\Omega}{30\\,\\Omega + 45\\,\\Omega} = \\dfrac{1350}{75}\\,\\Omega = 18\\,\\Omega$.",
+    "**Järkevyys:** $18\\,\\Omega$ on pienempi kuin $30\\,\\Omega$. Niin rinnan pitää olla: toinen haara antaa virralle lisää reittejä."
+   ]
+  },
+  {
+   "id": "p-8",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "experiment",
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-2"
+   ],
+   "figure": "fy6-2/multimeter-task",
+   "nimi": "Mittausalueen valinta",
+   "kysymys": "Yleismittarin valitsin on $20\\,\\text{V}$ alueella. Näyttö näyttää jännitteen $1{,}37\\,\\text{V}$. Mitä kannattaa tehdä, jos haluat tarkemman tuloksen?",
+   "choices": [
+    {
+     "text": "Siirtää valitsin alueelle $2\\,\\text{V}$. Lukema mahtuu alueelle, ja näyttö antaa yhden numeron lisää.",
+     "correct": true,
+     "feedback": "Oikein. Pienemmällä alueella mittari antaa tarkemman lukeman. Valitse pienin alue, jolle lukema mahtuu."
+    },
+    {
+     "text": "Siirtää valitsin alueelle $200\\,\\text{mA}$. Se on pienin alue.",
+     "feedback": "Alue $200\\,\\text{mA}$ mittaa virtaa. Jännite mitataan jännitealueilla. Väärällä alueella mittari tai sulake voi rikkoutua."
+    },
+    {
+     "text": "Pysyä alueella $20\\,\\text{V}$. Suurempi alue on aina tarkempi.",
+     "feedback": "Suurella alueella viimeinen numero on karkeampi. Tulos on epätarkempi. Tarkin tulos tulee pienimmällä alueella, jolle lukema mahtuu."
+    },
+    {
+     "text": "Siirtää punainen johto liittimeen $10\\,\\text{A}$. Näyttöön tulee enemmän numeroita.",
+     "feedback": "Liitin ei tee jännitteen mittauksesta tarkempaa. Se on virran mittausta varten. Väärä liitin voi rikkoa mittarin."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Valitsin on alueella $20\\,\\text{V}$ ja lukema on $1{,}37\\,\\text{V}$. Kysytään, miten tuloksen saa tarkemmaksi.",
+    "**Periaate:** Pienemmällä alueella näytön askel on pienempi. Silloin virheraja on pienempi, kun lukema mahtuu alueelle. Jännite mitataan jännitealueilla.",
+    "**Päätelmä:** Lukema $1{,}37\\,\\text{V}$ on pienempi kuin $2\\,\\text{V}$. Siirrä valitsin alueelle $2\\,\\text{V}$."
+   ]
+  },
+  {
+   "id": "p-9",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-5"
+   ],
+   "figure": "fy6-5/ex-branch",
+   "nimi": "Virta rinnakkaishaarassa",
+   "kysymys": "Kuvassa on $6{,}0\\,\\text{V}$:n jännitelähde. Siihen on kytketty rinnan vastukset $R_2 = 20\\,\\Omega$ ja $R_3 = 30\\,\\Omega$. Laske vastuksen $R_2$ läpi kulkeva virta.",
+   "answer": 0.3,
+   "unit": "A",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 0.5,
+     "feedback": "Laskit pääjohtimen virran. Siinä on molempien haarojen virta yhteensä. Kysytään vain vastuksen $R_2$ virtaa."
+    },
+    {
+     "value": 0.2,
+     "feedback": "Käytit vastusta $R_3 = 30\\,\\Omega$. Virta kysytään vastuksesta $R_2 = 20\\,\\Omega$."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Vastukset ovat rinnan lähteen kanssa. Kummankin yli on lähteen jännite $6{,}0\\,\\text{V}$. Kysytään virta vastuksessa $R_2 = 20\\,\\Omega$.",
+    "**Periaate:** Rinnan jokaisen haaran jännite on sama. Ohmin laki antaa haaran virran: $I_2 = \\dfrac{U}{R_2}$.",
+    "**Sijoitus:** $I_2 = \\dfrac{6{,}0\\,\\text{V}}{20\\,\\Omega} = 0{,}30\\,\\text{A}$.",
+    "**Järkevyys:** Toisen haaran virta on $\\dfrac{6{,}0\\,\\text{V}}{30\\,\\Omega} = 0{,}20\\,\\text{A}$. Pienempi resistanssi päästää enemmän virtaa. Tulos sopii."
+   ]
+  },
+  {
+   "id": "p-10",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "graph"
+   ],
+   "min": 2,
+   "review": [
+    "fy6-5"
+   ],
+   "figure": "fy6-5/junction-q",
+   "nimi": "Virran jakautuminen haarapisteessä",
+   "kysymys": "Kuvassa haarapisteeseen tulee virta $0{,}30\\,\\text{A}$. Ylähaarassa on $30\\,\\Omega$:n vastus. Alahaarassa on $60\\,\\Omega$:n vastus. Mikä väite haarojen virroista on oikein?",
+   "choices": [
+    {
+     "text": "Kumpaankin haaraan menee $0{,}15\\,\\text{A}$. Virta jakautuu tasan.",
+     "feedback": "Virta jakautuu tasan vain, jos vastukset ovat yhtä suuret. Haarojen jännite on sama. Pienempi vastus päästää enemmän virtaa."
+    },
+    {
+     "text": "Ylähaarassa on $0{,}10\\,\\text{A}$ ja alahaarassa $0{,}20\\,\\text{A}$. Suurempi vastus ottaa enemmän virtaa.",
+     "feedback": "Suurempi vastus päästää vähemmän virtaa. Haarojen jännite on sama, joten $I = U/R$ on pienempi, kun $R$ on suurempi."
+    },
+    {
+     "text": "Ylähaarassa on $0{,}20\\,\\text{A}$ ja alahaarassa $0{,}10\\,\\text{A}$.",
+     "correct": true,
+     "feedback": "Oikein. Haarojen jännite on $U = 20\\,\\Omega \\cdot 0{,}30\\,\\text{A} = 6{,}0\\,\\text{V}$. Siis $I = \\dfrac{6{,}0\\,\\text{V}}{30\\,\\Omega} = 0{,}20\\,\\text{A}$ ja $\\dfrac{6{,}0\\,\\text{V}}{60\\,\\Omega} = 0{,}10\\,\\text{A}$. Summa on $0{,}30\\,\\text{A}$."
+    },
+    {
+     "text": "Kummassakin haarassa kulkee $0{,}30\\,\\text{A}$. Virta ei kulu.",
+     "feedback": "Virta ei kulu, mutta se jakautuu haaroihin. Haarojen virtojen summa on $0{,}30\\,\\text{A}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Haarat ovat $30\\,\\Omega$ ja $60\\,\\Omega$. Haarapisteeseen tuleva virta on $0{,}30\\,\\text{A}$. Kysytään haarojen virrat.",
+    "**Periaate:** Haarat ovat rinnan, joten niiden yli on sama jännite. Kirchhoffin 1. laki: haarojen virtojen summa on $0{,}30\\,\\text{A}$. Rinnan resistanssi on $20\\,\\Omega$, joten jännite on $0{,}30\\,\\text{A} \\cdot 20\\,\\Omega = 6{,}0\\,\\text{V}$.",
+    "**Päätelmä:** Virrat ovat $\\dfrac{6{,}0\\,\\text{V}}{30\\,\\Omega} = 0{,}20\\,\\text{A}$ ja $\\dfrac{6{,}0\\,\\text{V}}{60\\,\\Omega} = 0{,}10\\,\\text{A}$. Pienempi vastus saa suuremman virran."
+   ]
+  },
+  {
+   "id": "p-11",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy6-5"
+   ],
+   "figure": "fy6-5/ex-graph",
+   "nimi": "Vastus potentiaalikuvaajasta",
+   "kysymys": "Kuvassa on potentiaalikuvaaja sarjapiiristä. Piirissä on lähde ja kolme vastusta. Virta on $0{,}20\\,\\text{A}$. Laske vastuksen $R_3$ resistanssi.",
+   "answer": 15.0,
+   "unit": "Ω",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 45.0,
+     "feedback": "Jaoit lähteen jännitteen $9\\,\\text{V}$ virralla. Se antaa koko piirin resistanssin. Kysytään vain vastus $R_3$."
+    },
+    {
+     "value": 35.0,
+     "feedback": "Käytit pisteen B potentiaalia $7\\,\\text{V}$. Vastuksen jännite on potentiaalien erotus vastuksen päiden välillä."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Vastus $R_3$ on pisteiden C ja D välillä. Potentiaali laskee arvosta $3\\,\\text{V}$ arvoon $0\\,\\text{V}$. Siis $U_3 = 3{,}0\\,\\text{V}$. Virta on $0{,}20\\,\\text{A}$.",
+    "**Periaate:** Vastuksen jännite on potentiaalin lasku vastuksessa. Ohmin laki antaa $R = \\dfrac{U}{I}$.",
+    "**Sijoitus:** $R_3 = \\dfrac{3{,}0\\,\\text{V}}{0{,}20\\,\\text{A}} = 15\\,\\Omega$.",
+    "**Järkevyys:** Jännitteet $2\\,\\text{V} + 4\\,\\text{V} + 3\\,\\text{V}$ ovat yhteensä lähteen $9\\,\\text{V}$. Koko piirin resistanssi on $45\\,\\Omega$, ja $R_3 = 15\\,\\Omega$ on siitä kolmasosa."
+   ]
+  },
+  {
+   "id": "p-12",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "transfer",
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-4"
+   ],
+   "nimi": "Kodin laitteet rinnan",
+   "kysymys": "Kodin pistorasiaan kytketään yhtä aikaa vedenkeitin ja kahvinkeitin. Miksi laitteet ovat rinnan eikä sarjassa?",
+   "choices": [
+    {
+     "text": "Rinnan jokaisessa laitteessa on yhtä suuri virta. Siksi laitteiden teho on sama.",
+     "feedback": "Rinnan on sama jännite, ei sama virta. Laitteiden virrat ovat yleensä eri suuret, koska niiden tehot ovat erilaiset."
+    },
+    {
+     "text": "Rinnan laitteiden resistanssit lasketaan yhteen. Siksi virta pysyy pienenä.",
+     "feedback": "Resistanssit lasketaan yhteen sarjassa. Rinnan kokonaisresistanssi on pienempi kuin pienin haara. Uusi laite lisää kokonaisvirtaa."
+    },
+    {
+     "text": "Sarjassa laitteet eivät toimisi lainkaan. Virta ei pääse kahden laitteen läpi.",
+     "feedback": "Virta kulkee sarjassakin kahden laitteen läpi. Ongelma on se, että jännite jakautuisi laitteiden kesken. Kumpikaan ei saisi koko jännitettä."
+    },
+    {
+     "text": "Rinnan jokaisen laitteen yli on koko jännite. Laitteet toimivat toisistaan riippumatta.",
+     "correct": true,
+     "feedback": "Oikein. Pistorasian jännite $230\\,\\text{V}$ on kummankin laitteen yli. Jos toinen laite sammutetaan, toisen virta ei muutu."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu:** Kaksi kodin laitetta samassa pistorasiassa. Kysytään, miksi ne ovat rinnan.",
+    "**Periaate:** Rinnan jokaisen haaran yli on sama jännite kuin lähteellä. Haarat toimivat toisistaan riippumatta. Sarjassa jännite jakautuisi laitteiden kesken.",
+    "**Päätelmä:** Rinnan kumpikin laite saa verkkojännitteen ja toimii omalla teholla, vaikka toinen sammutetaan."
+   ]
+  },
+  {
+   "id": "p-13",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-6"
+   ],
+   "nimi": "Ajovalon teho",
+   "kysymys": "Auton ajovalon jännite on $12\\,\\text{V}$. Sen läpi kulkee virta $4{,}5\\,\\text{A}$. Laske valon sähköteho.",
+   "answer": 54.0,
+   "unit": "W",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 2.667,
+     "feedback": "Jaoit jännitteen virralla. Se antaa resistanssin $U/I$. Teho saadaan kertomalla: $P = UI$."
+    },
+    {
+     "value": 16.5,
+     "feedback": "Laskit jännitteen ja virran summan. Teho on niiden tulo."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $U = 12\\,\\text{V}$ ja $I = 4{,}5\\,\\text{A}$. Kysytään teho $P$.",
+    "**Periaate:** Sähköteho on $P = UI$.",
+    "**Sijoitus:** $P = 12\\,\\text{V} \\cdot 4{,}5\\,\\text{A} = 54\\,\\text{W}$.",
+    "**Järkevyys:** Yksikkö $\\text{V}\\cdot\\text{A} = \\text{W}$ sopii. Ajovalon teho on kymmeniä watteja. Siksi $54\\,\\text{W}$ on järkevä."
+   ]
+  },
+  {
+   "id": "p-14",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "transfer"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-6"
+   ],
+   "nimi": "Sarjaan kytketyt lamput",
+   "kysymys": "Kaksi hehkulamppua on kytketty sarjaan paristoon. Lampun A resistanssi on $10\\,\\Omega$. Lampun B resistanssi on $40\\,\\Omega$. Kumpi lamppu saa suuremman tehon?",
+   "choices": [
+    {
+     "text": "Lamppu A. Virta kulkee helpommin pienemmän resistanssin läpi. Virta on siinä suurempi.",
+     "feedback": "Sarjassa molempien läpi kulkee sama virta. Virta ei ole suurempi lampussa A. Teho riippuu silloin resistanssista."
+    },
+    {
+     "text": "Lamppu B. Sama virta antaa suuremmalle resistanssille suuremman tehon: $P = RI^2$.",
+     "correct": true,
+     "feedback": "Oikein. Sarjassa virta on sama. Teho on verrannollinen resistanssiin. Lampun B teho on nelinkertainen lampun A tehoon verrattuna."
+    },
+    {
+     "text": "Molemmat saavat saman tehon. Niiden läpi kulkee sama virta.",
+     "feedback": "Sama virta ei tarkoita samaa tehoa. Teho $P = RI^2$ riippuu myös resistanssista. Lampun B resistanssi on suurempi."
+    },
+    {
+     "text": "Lamppu A. Pienempi resistanssi tarkoittaa suurempaa tehoa.",
+     "feedback": "Pienempi resistanssi antaa suuremman tehon vain rinnan, kun jännite on sama ($P = U^2/R$). Sarjassa virta on sama."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu:** Sarjassa $R_\\text{A} = 10\\,\\Omega$ ja $R_\\text{B} = 40\\,\\Omega$. Kysytään, kumpi saa suuremman tehon.",
+    "**Periaate:** Sarjassa virta $I$ on sama. Teho $P = RI^2$ kasvaa, kun resistanssi kasvaa.",
+    "**Päätelmä:** Lampun B resistanssi on nelinkertainen, joten sen teho on nelinkertainen. Lamppu B saa suuremman tehon."
+   ]
+  },
+  {
+   "id": "p-15",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy6-7"
+   ],
+   "figure": "fy6-7/washer",
+   "nimi": "Pesukoneen energia ohjelman alussa",
+   "kysymys": "Kuvassa on pesukoneen teho yhden pesuohjelman aikana. Laske energia, jonka kone käyttää ensimmäisessä vaiheessa. Se kestää ajan $0$–$0{,}25\\,\\text{h}$. Anna vastaus kilowattitunteina.",
+   "answer": 0.5,
+   "unit": "kWh",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 8.0,
+     "feedback": "Jaoit tehon ajalla. Energia saadaan kertomalla: $W = P\\Delta t$. Se on kuvaajan alle jäävän suorakulmion pinta-ala."
+    },
+    {
+     "value": 2.0,
+     "feedback": "Vastasit vain tehon $2{,}0\\,\\text{kW}$. Teho kertoo, kuinka nopeasti energiaa kuluu. Energia saadaan, kun teho kerrotaan ajalla."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Ensimmäisessä vaiheessa teho on koko ajan $2{,}0\\,\\text{kW}$. Vaihe kestää $0{,}25\\,\\text{h}$. Kysytään energia $W$.",
+    "**Periaate:** Energia on $W = P\\Delta t$. Kun teho ei muutu, energia on kuvaajan alle jäävän suorakulmion pinta-ala. Kun teho on kilowatteina ja aika tunteina, tulos tulee kilowattitunteina.",
+    "**Sijoitus:** $W = 2{,}0\\,\\text{kW} \\cdot 0{,}25\\,\\text{h} = 0{,}50\\,\\text{kWh}$.",
+    "**Järkevyys:** $0{,}25\\,\\text{h}$ on $15$ minuuttia. Se on neljäsosa tunnista. Neljäsosa luvusta $2{,}0\\,\\text{kWh}$ on $0{,}50\\,\\text{kWh}$."
+   ]
+  },
+  {
+   "id": "p-16",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "communication",
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-9"
+   ],
+   "nimi": "Akun kapasiteetin yksikkö",
+   "kysymys": "Puhelimen akun kapasiteetti on $4000\\,\\text{mAh}$. Mikä suure kapasiteetti on?",
+   "choices": [
+    {
+     "text": "Varaus. Yksikkö $\\text{mAh}$ on virran ja ajan tulo.",
+     "correct": true,
+     "feedback": "Oikein. $\\text{A}\\cdot\\text{h}$ on virta kertaa aika. Se on varaus $Q = I\\Delta t$. Energian saa, kun varaus kerrotaan jännitteellä."
+    },
+    {
+     "text": "Energia. Akku varastoi energiaa.",
+     "feedback": "Akku varastoi energiaa, mutta $\\text{mAh}$ ei ole energian yksikkö. Energia on $W = UQ$. Siihen tarvitaan jännite."
+    },
+    {
+     "text": "Teho. Yksikkö $\\text{mAh}$ kertoo, kuinka nopeasti akku tyhjenee.",
+     "feedback": "Teho ilmoitetaan watteina. Yksikössä $\\text{mAh}$ aika on kertojana, ei jakajana. Se ei kerro nopeutta."
+    },
+    {
+     "text": "Virta. Yksikössä on ampeeri.",
+     "feedback": "Virran yksikkö on $\\text{A}$. Yksikössä on myös tunti. Siksi suure on virta kertaa aika eli varaus."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu:** Kapasiteetti $4000\\,\\text{mAh}$. Kysytään suure.",
+    "**Periaate:** Varaus on $\\Delta Q = I\\Delta t$. Sen yksikkö voi olla $\\text{A}\\cdot\\text{h}$ tai $\\text{mA}\\cdot\\text{h}$. Energia on $W = UQ$.",
+    "**Päätelmä:** $\\text{mAh}$ on virta kertaa aika. Kapasiteetti on siis varaus. Energian vertailuun tarvitaan jännite."
+   ]
+  },
+  {
+   "id": "p-17",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy6-8"
+   ],
+   "nimi": "Pariston napajännite",
+   "kysymys": "Pariston lähdejännite on $1{,}5\\,\\text{V}$. Sisäinen resistanssi on $0{,}50\\,\\Omega$. Paristosta kulkee virta $0{,}20\\,\\text{A}$. Laske pariston napajännite.",
+   "answer": 1.4,
+   "unit": "V",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 1.0,
+     "feedback": "Vähensit lähdejännitteestä luvun $0{,}50$ kertomatta sitä virralla. Jännitehäviö on $R_\\text{s}I$."
+    },
+    {
+     "value": 1.6,
+     "feedback": "Lisäsit jännitehäviön lähdejännitteeseen. Kun paristosta kulkee virta, napajännite on lähdejännitettä pienempi: $U = E - R_\\text{s}I$."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $E = 1{,}5\\,\\text{V}$, $R_\\text{s} = 0{,}50\\,\\Omega$ ja $I = 0{,}20\\,\\text{A}$. Kysytään napajännite $U$.",
+    "**Periaate:** Osa lähdejännitteestä kuluu pariston sisällä. Siksi $U = E - R_\\text{s}I$.",
+    "**Sijoitus:** $U = 1{,}5\\,\\text{V} - 0{,}50\\,\\Omega \\cdot 0{,}20\\,\\text{A} = 1{,}5\\,\\text{V} - 0{,}10\\,\\text{V} = 1{,}40\\,\\text{V}$.",
+    "**Järkevyys:** Napajännite on vähän pienempi kuin lähdejännite. Niin pitää olla, kun virta kulkee. Häviö $0{,}10\\,\\text{V}$ on pieni."
+   ]
+  },
+  {
+   "id": "p-18",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-6"
+   ],
+   "nimi": "Virran kaksinkertaistuminen vastuksessa",
+   "kysymys": "Vastuksen resistanssi pysyy samana. Sen läpi kulkeva virta kaksinkertaistuu. Miten vastuksen lämpöteho muuttuu?",
+   "choices": [
+    {
+     "text": "Teho kaksinkertaistuu. Teho on suoraan verrannollinen virtaan.",
+     "feedback": "Teho on $P = RI^2$. Se riippuu virran neliöstä. Vastuksessa myös jännite kasvaa virran mukana."
+    },
+    {
+     "text": "Teho pysyy samana. Resistanssi ei muutu.",
+     "feedback": "Resistanssi ei muutu, mutta teho muuttuu. Teho riippuu myös virrasta: $P = RI^2$."
+    },
+    {
+     "text": "Teho puolittuu. Virran kasvaessa resistanssi tuntuu pienenevän.",
+     "feedback": "Resistanssi on sama. Kun virta kasvaa, teho kasvaa. Teho ei pienene."
+    },
+    {
+     "text": "Teho nelinkertaistuu, koska $P = RI^2$.",
+     "correct": true,
+     "feedback": "Oikein. Kun $I$ kaksinkertaistuu, $I^2$ nelinkertaistuu. Siis $P = R(2I)^2 = 4RI^2$."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu:** $R$ ei muutu. Virta muuttuu arvosta $I$ arvoon $2I$. Kysytään tehon muutos.",
+    "**Periaate:** Vastuksen teho on $P = RI^2$. Teho on verrannollinen virran neliöön.",
+    "**Päätelmä:** $P' = R(2I)^2 = 4RI^2 = 4P$. Teho nelinkertaistuu."
+   ]
+  },
+  {
+   "id": "p-19",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 5,
+   "review": [
+    "fy6-3",
+    "fy6-4"
+   ],
+   "figure": "fy6-4/task-mixed",
+   "nimi": "Sarja- ja rinnankytkentä yhdessä",
+   "kysymys": "Kuvassa on $12\\,\\text{V}$:n paristo. Siihen on kytketty vastus $R_1 = 40\\,\\Omega$. Sen kanssa sarjassa on kaksi rinnan olevaa vastusta, $R_2 = 60\\,\\Omega$ ja $R_3 = 120\\,\\Omega$. Laske paristosta kulkeva virta.",
+   "answer": 0.15,
+   "unit": "A",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 0.0545,
+     "feedback": "Laskit kaikki kolme vastusta yhteen kuin sarjassa: $40\\,\\Omega + 60\\,\\Omega + 120\\,\\Omega$. Vastukset $R_2$ ja $R_3$ ovat rinnan. Niiden yhteinen resistanssi on pienempi kuin $60\\,\\Omega$."
+    },
+    {
+     "value": 0.2998,
+     "feedback": "Laskit rinnankytkennälle summan $\\tfrac{1}{60\\,\\Omega} + \\tfrac{1}{120\\,\\Omega}$, mutta et kääntänyt tulosta. Lisäsit sen sellaisenaan resistanssiin $R_1$."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** $U = 12\\,\\text{V}$ ja $R_1 = 40\\,\\Omega$. Sen kanssa sarjassa ovat rinnan $R_2 = 60\\,\\Omega$ ja $R_3 = 120\\,\\Omega$. Kysytään virta $I$.",
+    "**Periaate ja ratkaisu symbolisesti:** Rinnan olevat vastukset korvataan yhdellä: $R_{23} = \\dfrac{R_2 R_3}{R_2 + R_3}$. Se on sarjassa vastuksen $R_1$ kanssa. Siis $R_\\text{kok} = R_1 + R_{23}$. Ohmin laki: $I = \\dfrac{U}{R_\\text{kok}}$.",
+    "**Sijoitus:** $R_{23} = \\dfrac{60\\,\\Omega \\cdot 120\\,\\Omega}{60\\,\\Omega + 120\\,\\Omega} = 40\\,\\Omega$. Sitten $R_\\text{kok} = 40\\,\\Omega + 40\\,\\Omega = 80\\,\\Omega$. Siis $I = \\dfrac{12\\,\\text{V}}{80\\,\\Omega} = 0{,}15\\,\\text{A}$.",
+    "**Järkevyys:** Vastuksen $R_1$ jännite on $0{,}15\\,\\text{A} \\cdot 40\\,\\Omega = 6{,}0\\,\\text{V}$. Rinnan olevien jännite on loput $6{,}0\\,\\text{V}$. Yhteensä tulee lähteen $12\\,\\text{V}$."
+   ]
+  },
+  {
+   "id": "p-20",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 4,
+   "review": [
+    "fy6-4",
+    "fy6-6"
+   ],
+   "nimi": "Sarjaan kytketyn vastuksen teho",
+   "kysymys": "Kaksi lämmitysvastusta, $10\\,\\Omega$ ja $30\\,\\Omega$, kytketään sarjaan. Lähde on $12\\,\\text{V}$:n tasajännitelähde. Laske $30\\,\\Omega$:n vastuksen teho.",
+   "answer": 2.7,
+   "unit": "W",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 4.8,
+     "feedback": "Käytit koko jännitettä $12\\,\\text{V}$ ja laskit $\\dfrac{U^2}{R}$. Sarjassa vastuksen yli on vain osa lähteen jännitteestä."
+    },
+    {
+     "value": 3.6,
+     "feedback": "Laskit koko piirin tehon $12\\,\\text{V} \\cdot 0{,}30\\,\\text{A}$. Teho jakautuu kahden vastuksen kesken. Kysytään vain $30\\,\\Omega$:n vastuksen teho."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $U = 12\\,\\text{V}$, $R_1 = 10\\,\\Omega$ ja $R_2 = 30\\,\\Omega$ sarjassa. Kysytään vastuksen $R_2$ teho $P_2$.",
+    "**Periaate ja ratkaisu symbolisesti:** Sarjassa $R_\\text{kok} = R_1 + R_2$. Virta on kaikkialla sama: $I = \\dfrac{U}{R_1 + R_2}$. Vastuksen teho on $P_2 = R_2 I^2$.",
+    "**Sijoitus:** $I = \\dfrac{12\\,\\text{V}}{10\\,\\Omega + 30\\,\\Omega} = 0{,}30\\,\\text{A}$. Sitten $P_2 = 30\\,\\Omega \\cdot (0{,}30\\,\\text{A})^2 = 2{,}7\\,\\text{W}$.",
+    "**Järkevyys:** Vastuksen $R_1$ teho on $10\\,\\Omega \\cdot (0{,}30\\,\\text{A})^2 = 0{,}90\\,\\text{W}$. Yhteensä $3{,}6\\,\\text{W}$, ja se on $UI = 12\\,\\text{V} \\cdot 0{,}30\\,\\text{A}$. Sarjassa suurempi vastus saa suuremman tehon."
+   ]
+  },
+  {
+   "id": "p-21",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 5,
+   "review": [
+    "fy6-4",
+    "fy6-5"
+   ],
+   "figure": "fy6-5/ex-branch2",
+   "nimi": "Tuntematon rinnakkainen vastus",
+   "kysymys": "Kuvassa on $12\\,\\text{V}$:n lähde. Pääjohtimessa oleva virtamittari näyttää $0{,}20\\,\\text{A}$. Vastus $R_1 = 40\\,\\Omega$ on sarjassa kahden rinnan olevan vastuksen kanssa. Ne ovat $R_2 = 60\\,\\Omega$ ja $R_3$. Laske vastuksen $R_3$ resistanssi.",
+   "answer": 30.0,
+   "unit": "Ω",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 20.0,
+     "feedback": "Laskit rinnan olevien resistanssin $20\\,\\Omega$, mutta et ratkaissut siitä vastusta $R_3$. Ryhmän resistanssi on pienempi kuin kumpikaan haara."
+    },
+    {
+     "value": 15.0,
+     "feedback": "Laskit $\\dfrac{1}{R_3} = \\dfrac{1}{20\\,\\Omega} + \\dfrac{1}{60\\,\\Omega}$. Ryhmän luvussa $\\dfrac{1}{R_{23}}$ ovat jo molemmat haarat. Siksi $\\dfrac{1}{R_3}$ saadaan vähentämällä."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** $U = 12\\,\\text{V}$, päävirta $I = 0{,}20\\,\\text{A}$, $R_1 = 40\\,\\Omega$ ja $R_2 = 60\\,\\Omega$. Kysytään $R_3$.",
+    "**Periaate ja ratkaisu symbolisesti:** Koko piirin resistanssi on $R_\\text{kok} = \\dfrac{U}{I}$. Se on $R_1 + R_{23}$. Siis $R_{23} = R_\\text{kok} - R_1$. Rinnan: $\\dfrac{1}{R_{23}} = \\dfrac{1}{R_2} + \\dfrac{1}{R_3}$. Siis $R_3 = \\dfrac{1}{\\dfrac{1}{R_{23}} - \\dfrac{1}{R_2}}$.",
+    "**Sijoitus:** $R_\\text{kok} = \\dfrac{12\\,\\text{V}}{0{,}20\\,\\text{A}} = 60\\,\\Omega$. Sitten $R_{23} = 60\\,\\Omega - 40\\,\\Omega = 20\\,\\Omega$. Siis $\\dfrac{1}{R_3} = \\dfrac{1}{20\\,\\Omega} - \\dfrac{1}{60\\,\\Omega} = \\dfrac{2}{60\\,\\Omega}$ ja $R_3 = 30\\,\\Omega$.",
+    "**Järkevyys:** Tarkistus: $\\dfrac{60\\,\\Omega \\cdot 30\\,\\Omega}{60\\,\\Omega + 30\\,\\Omega} = 20\\,\\Omega$ ja $40\\,\\Omega + 20\\,\\Omega = 60\\,\\Omega$. Virta on $\\dfrac{12\\,\\text{V}}{60\\,\\Omega} = 0{,}20\\,\\text{A}$."
+   ]
+  },
+  {
+   "id": "p-22",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 4,
+   "review": [
+    "fy6-6",
+    "fy6-7"
+   ],
+   "figure": "fy6-6/ex-pt",
+   "nimi": "Keittolevyn energia",
+   "kysymys": "Kuvassa on keittolevyn sähköteho ajan funktiona. Aika on minuutteina. Laske energia, jonka levy käyttää $12$ minuutissa. Anna vastaus kilowattitunteina.",
+   "answer": 0.2167,
+   "unit": "kWh",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 13.0,
+     "feedback": "Kerroit watit minuuteilla ja jaoit tuhannella, mutta et muuttanut minuutteja tunneiksi. Tulos $13$ on yksikössä $\\text{kW}\\cdot\\text{min}$, ei $\\text{kWh}$."
+    },
+    {
+     "value": 0.4,
+     "feedback": "Käytit koko $12$ minuutin ajan alun tehoa $2000\\,\\text{W}$. Kuvassa teho pienenee kahdesti. Energia lasketaan vaiheittain."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Teho on $2000\\,\\text{W}$ ajan $3{,}0\\,\\text{min}$. Sitten $1000\\,\\text{W}$ ajan $5{,}0\\,\\text{min}$. Lopuksi $500\\,\\text{W}$ ajan $4{,}0\\,\\text{min}$. Kysytään energia $W$ yksikössä $\\text{kWh}$.",
+    "**Periaate ja ratkaisu symbolisesti:** Energia on teho kertaa aika. Kun teho muuttuu, energia on kuvaajan alle jäävä pinta-ala: $W = \\Sigma P_k \\Delta t_k$. Minuutit muutetaan tunneiksi jakamalla luvulla $60$. Watit muutetaan kilowateiksi jakamalla luvulla $1000$.",
+    "**Sijoitus:** $W = 2000\\,\\text{W} \\cdot 3{,}0\\,\\text{min} + 1000\\,\\text{W} \\cdot 5{,}0\\,\\text{min} + 500\\,\\text{W} \\cdot 4{,}0\\,\\text{min} = 13\\,000\\,\\text{W}\\cdot\\text{min}$. Siis $W = \\dfrac{13\\,000}{60 \\cdot 1000}\\,\\text{kWh} = 0{,}2167\\,\\text{kWh} \\approx 0{,}22\\,\\text{kWh}$.",
+    "**Järkevyys:** Jos teho olisi koko ajan $2000\\,\\text{W}$, energia olisi $0{,}40\\,\\text{kWh}$. Tulos on pienempi, koska teho pienenee. Se on suurempi kuin $0{,}10\\,\\text{kWh}$, joka tulisi koko ajan tehosta $500\\,\\text{W}$."
+   ]
+  },
+  {
+   "id": "p-23",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "transfer"
+   ],
+   "min": 5,
+   "review": [
+    "fy6-7"
+   ],
+   "figure": "fy6-7/dryer",
+   "nimi": "Kuivausohjelman hinta",
+   "kysymys": "Kuvassa on kuivausrummun teho yhden kuivausohjelman aikana. Sähkön hinta on $0{,}20\\,\\text{€/kWh}$. Laske, paljonko ohjelman sähkö maksaa.",
+   "answer": 0.5,
+   "unit": "€",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 0.96,
+     "feedback": "Käytit koko $2{,}0\\,\\text{h}$:n ajan suurinta tehoa $2{,}4\\,\\text{kW}$. Energiaksi tuli $4{,}8\\,\\text{kWh}$. Teho pienenee kahdesti, joten energia lasketaan vaiheittain."
+    },
+    {
+     "value": 2.5,
+     "feedback": "Vastasit energian $2{,}5\\,\\text{kWh}$ etkä kertonut sitä hinnalla. Kysytään hinta euroina."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Teho on $2{,}4\\,\\text{kW}$ ajan $0{,}5\\,\\text{h}$, sitten $1{,}2\\,\\text{kW}$ ajan $1{,}0\\,\\text{h}$ ja lopuksi $0{,}2\\,\\text{kW}$ ajan $0{,}5\\,\\text{h}$. Hinta on $0{,}20\\,\\text{€/kWh}$. Kysytään kustannus $C$.",
+    "**Periaate ja ratkaisu symbolisesti:** Energia on kuvaajan alle jäävä pinta-ala: $W = \\Sigma P_k \\Delta t_k$. Kustannus on energia kertaa hinta: $C = W \\cdot h$.",
+    "**Sijoitus:** $W = 2{,}4\\,\\text{kW} \\cdot 0{,}5\\,\\text{h} + 1{,}2\\,\\text{kW} \\cdot 1{,}0\\,\\text{h} + 0{,}2\\,\\text{kW} \\cdot 0{,}5\\,\\text{h} = 1{,}2 + 1{,}2 + 0{,}1 = 2{,}5\\,\\text{kWh}$. Siis $C = 2{,}5\\,\\text{kWh} \\cdot 0{,}20\\,\\text{€/kWh} = 0{,}50\\,\\text{€}$.",
+    "**Järkevyys:** Keskimääräinen teho on $\\dfrac{2{,}5\\,\\text{kWh}}{2{,}0\\,\\text{h}} = 1{,}25\\,\\text{kW}$. Se on suurimman ja pienimmän tehon välissä. Kuivausohjelman hinta on kymmeniä senttejä."
+   ]
+  },
+  {
+   "id": "p-24",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 4,
+   "review": [
+    "fy6-8"
+   ],
+   "figure": "fy6-8/ex-graph",
+   "nimi": "Sisäinen resistanssi kuvaajasta",
+   "kysymys": "Kuvassa on pariston napajännite virran funktiona. Määritä pariston sisäinen resistanssi kuvaajan suorasta.",
+   "answer": 1.5,
+   "unit": "Ω",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 9.75,
+     "feedback": "Jaoit yhden pisteen jännitteen virralla: $\\dfrac{3{,}9\\,\\text{V}}{0{,}40\\,\\text{A}}$. Se on ulkoisen piirin resistanssi siinä pisteessä. Sisäinen resistanssi on suoran kulmakertoimen itseisarvo."
+    },
+    {
+     "value": 0.667,
+     "feedback": "Jaoit virran muutoksen jännitteen muutoksella. Kulmakerroin on $\\dfrac{\\Delta U}{\\Delta I}$. Sen itseisarvo on $R_\\text{s}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Suora kulkee pisteiden $(0{,}40\\,\\text{A};\\ 3{,}9\\,\\text{V})$ ja $(1{,}60\\,\\text{A};\\ 2{,}1\\,\\text{V})$ kautta. Kysytään $R_\\text{s}$.",
+    "**Periaate ja ratkaisu symbolisesti:** Napajännite on $U = E - R_\\text{s}I$. Kuvaajan suoran kulmakerroin on siis $-R_\\text{s}$. Siis $R_\\text{s} = -\\dfrac{\\Delta U}{\\Delta I}$.",
+    "**Sijoitus:** $R_\\text{s} = -\\dfrac{2{,}1\\,\\text{V} - 3{,}9\\,\\text{V}}{1{,}60\\,\\text{A} - 0{,}40\\,\\text{A}} = \\dfrac{1{,}8\\,\\text{V}}{1{,}20\\,\\text{A}} = 1{,}5\\,\\Omega$.",
+    "**Järkevyys:** Suora leikkaa jänniteakselin kohdassa $E = 3{,}9\\,\\text{V} + 1{,}5\\,\\Omega \\cdot 0{,}40\\,\\text{A} = 4{,}5\\,\\text{V}$. Se leikkaa virta-akselin kohdassa $\\dfrac{4{,}5\\,\\text{V}}{1{,}5\\,\\Omega} = 3{,}0\\,\\text{A}$. Näin on myös kuvassa."
+   ]
+  },
+  {
+   "id": "p-25",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "transfer"
+   ],
+   "min": 5,
+   "review": [
+    "fy6-9",
+    "fy6-7"
+   ],
+   "figure": "fy6-9/ex-current2",
+   "nimi": "Kannettavan akun lataus",
+   "kysymys": "Kuvassa on kannettavan tietokoneen akun latausvirta ajan funktiona. Akun jännite on koko latauksen ajan $11{,}4\\,\\text{V}$. Laske akkuun latauksessa tullut energia wattitunteina. Älä ota huomioon häviöitä.",
+   "answer": 62.7,
+   "unit": "Wh",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 91.2,
+     "feedback": "Käytit koko $4{,}0\\,\\text{h}$:n ajan suurinta virtaa $2{,}0\\,\\text{A}$. Varaukseksi tuli $8{,}0\\,\\text{Ah}$. Virta pienenee latauksen aikana. Varaus lasketaan vaiheittain."
+    },
+    {
+     "value": 5.5,
+     "feedback": "Vastasit varauksen $5{,}5\\,\\text{Ah}$ etkä kertonut sitä jännitteellä. Energia on varaus kertaa jännite: $W = UQ$."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Virta on $2{,}0\\,\\text{A}$ ajan $1{,}0\\,\\text{h}$, sitten $1{,}5\\,\\text{A}$ ajan $2{,}0\\,\\text{h}$ ja lopuksi $0{,}5\\,\\text{A}$ ajan $1{,}0\\,\\text{h}$. Akun jännite on $11{,}4\\,\\text{V}$. Kysytään energia $W$.",
+    "**Periaate ja ratkaisu symbolisesti:** Varaus on virta kertaa aika. Kun virta muuttuu, varaus on kuvaajan alle jäävä pinta-ala: $Q = \\Sigma I_k \\Delta t_k$. Energia on $W = UQ$.",
+    "**Sijoitus:** $Q = 2{,}0\\,\\text{A} \\cdot 1{,}0\\,\\text{h} + 1{,}5\\,\\text{A} \\cdot 2{,}0\\,\\text{h} + 0{,}5\\,\\text{A} \\cdot 1{,}0\\,\\text{h} = 5{,}5\\,\\text{Ah}$. Siis $W = 11{,}4\\,\\text{V} \\cdot 5{,}5\\,\\text{Ah} = 62{,}7\\,\\text{Wh} \\approx 63\\,\\text{Wh}$.",
+    "**Järkevyys:** Kannettavan akun energia on yleensä $40$–$100\\,\\text{Wh}$. Siksi $63\\,\\text{Wh}$ on järkevä. Se on myös $0{,}063\\,\\text{kWh}$ eli $226\\,\\text{kJ}$."
+   ]
+  },
+  {
+   "id": "p-26",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "experiment",
+    "concept"
+   ],
+   "min": 4,
+   "review": [
+    "fy6-8"
+   ],
+   "figure": "fy6-8/check-graph",
+   "nimi": "Pariston mittauspisteet",
+   "kysymys": "Kuvassa ovat pariston napajännitteen mittauspisteet virran funktiona. Niihin on sovitettu suora. Suora on piirretty virrasta $0\\,\\text{A}$ virtaan $1{,}5\\,\\text{A}$. Mikä arvopari on paras arvio lähdejännitteelle $E$ ja sisäiselle resistanssille $R_\\text{s}$?",
+   "choices": [
+    {
+     "text": "$E \\approx 6{,}5\\,\\text{V}$ ja $R_\\text{s} \\approx 2{,}0\\,\\Omega$",
+     "feedback": "Käytit lähdejännitteenä viimeisen pisteen jännitettä. Lähdejännite on kohta, jossa suora leikkaa jänniteakselin. Siinä virta on nolla."
+    },
+    {
+     "text": "$E \\approx 9{,}0\\,\\text{V}$ ja $R_\\text{s} \\approx 0{,}50\\,\\Omega$",
+     "feedback": "Lähdejännite on oikein. Kulmakerroin on kääntynyt väärin päin: $\\dfrac{\\Delta I}{\\Delta U}$ on noin $0{,}50\\,\\text{A/V}$. Sisäinen resistanssi on $\\dfrac{\\Delta U}{\\Delta I}$ ilman etumerkkiä."
+    },
+    {
+     "text": "$E \\approx 9{,}0\\,\\text{V}$ ja $R_\\text{s} \\approx 2{,}0\\,\\Omega$",
+     "correct": true,
+     "feedback": "Oikein. Suora leikkaa jänniteakselin kohdassa $9{,}0\\,\\text{V}$. Kulmakerroin on $\\dfrac{6{,}51\\,\\text{V} - 8{,}52\\,\\text{V}}{1{,}25\\,\\text{A} - 0{,}25\\,\\text{A}} \\approx -2{,}0\\,\\Omega$."
+    },
+    {
+     "text": "$E \\approx 8{,}5\\,\\text{V}$ ja $R_\\text{s} \\approx 34\\,\\Omega$",
+     "feedback": "Laskit ensimmäisen pisteen suhteen $\\dfrac{8{,}52\\,\\text{V}}{0{,}25\\,\\text{A}}$. Se on ulkoisen piirin resistanssi siinä pisteessä. Se ei ole sisäinen resistanssi."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu:** Pisteet $(0{,}25\\,\\text{A};\\ 8{,}52\\,\\text{V})$ … $(1{,}25\\,\\text{A};\\ 6{,}51\\,\\text{V})$ ja suora. Kysytään $E$ ja $R_\\text{s}$.",
+    "**Periaate:** Napajännite on $U = E - R_\\text{s}I$. Suora leikkaa jänniteakselin kohdassa $E$, kun $I = 0$. Kulmakerroin on $-R_\\text{s}$.",
+    "**Päätelmä:** Suora leikkaa jänniteakselin kohdassa $9{,}0\\,\\text{V}$. Siis $E \\approx 9{,}0\\,\\text{V}$. Kulmakerroin on $\\dfrac{6{,}51\\,\\text{V} - 8{,}52\\,\\text{V}}{1{,}25\\,\\text{A} - 0{,}25\\,\\text{A}} \\approx -2{,}0\\,\\Omega$. Siis $R_\\text{s} \\approx 2{,}0\\,\\Omega$."
+   ]
+  },
+  {
+   "id": "p-27",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "transfer",
+    "graph"
+   ],
+   "min": 3,
+   "review": [
+    "fy6-8"
+   ],
+   "figure": "fy6-8/ex-graph-car",
+   "nimi": "Ajovalot himmenevät käynnistettäessä",
+   "kysymys": "Kuvassa on auton akun napajännite virran funktiona. Ajovalot on kytketty akun napoihin. Käynnistysmoottori ottaa akusta virran $200\\,\\text{A}$. Silloin valot himmenevät. Mikä selitys on oikea?",
+   "choices": [
+    {
+     "text": "Akun lähdejännite $E$ putoaa arvoon $8\\,\\text{V}$. Akku tyhjenee heti käynnistyksessä.",
+     "feedback": "Lähdejännite $E$ pysyy samana, noin $12\\,\\text{V}$. Vain napajännite pienenee, kun virta kasvaa."
+    },
+    {
+     "text": "Napajännite putoaa noin arvoon $8\\,\\text{V}$. Sisäisessä resistanssissa kuluu $R_\\text{s}I = 4{,}0\\,\\text{V}$. Valot saavat pienemmän jännitteen.",
+     "correct": true,
+     "feedback": "Oikein. Kuvaajan suora kulkee pisteen $(200\\,\\text{A};\\ 8\\,\\text{V})$ kautta. Kulmakerroin on $-0{,}020\\,\\Omega$. Siis $R_\\text{s}I = 0{,}020\\,\\Omega \\cdot 200\\,\\text{A} = 4{,}0\\,\\text{V}$ kuluu akun sisällä."
+    },
+    {
+     "text": "Napajännite pysyy arvossa $12\\,\\text{V}$. Valojen virta pienenee, koska käynnistysmoottori vie virran.",
+     "feedback": "Valot ovat akun napojen yli. Niiden virta riippuu napajännitteestä. Suurella virralla napajännite pienenee. Siksi valot himmenevät."
+    },
+    {
+     "text": "Sisäinen resistanssi pienenee suurella virralla. Napajännite kasvaa ja valot himmenevät.",
+     "feedback": "Sisäinen resistanssi on tässä mallissa vakio. Jos napajännite kasvaisi, valot kirkastuisivat. Ne eivät himmenisi."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu:** Kuvaajan mukaan napajännite on $8\\,\\text{V}$ virralla $200\\,\\text{A}$ ja $11\\,\\text{V}$ virralla $50\\,\\text{A}$. Valot ovat napojen yli.",
+    "**Periaate:** Napajännite on $U = E - R_\\text{s}I$. Suoran kulmakerroin on $-R_\\text{s} = \\dfrac{8\\,\\text{V} - 11\\,\\text{V}}{200\\,\\text{A} - 50\\,\\text{A}} = -0{,}020\\,\\Omega$. Leikkaus jänniteakselilla on $E = 12\\,\\text{V}$.",
+    "**Päätelmä:** Virralla $200\\,\\text{A}$ sisäiseen resistanssiin kuluu $4{,}0\\,\\text{V}$. Napajännite on $12\\,\\text{V} - 4{,}0\\,\\text{V} = 8\\,\\text{V}$. Valot saavat pienemmän jännitteen ja himmenevät."
+   ]
+  },
+  {
+   "id": "p-28",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "communication",
+    "concept"
+   ],
+   "min": 3,
+   "review": [
+    "fy6-9"
+   ],
+   "figure": "fy6-9/latauspiiri",
+   "nimi": "Latausvirran lauseke",
+   "kysymys": "Kuvassa akkua ladataan laturilla. Laturin jännite on $U_\\text{lat}$. Laturin ja johtojen resistanssi on $R$. Akun lähdejännite on $E$ ja sisäinen resistanssi on $R_\\text{s}$. Mikä lauseke antaa latausvirran $I$?",
+   "choices": [
+    {
+     "text": "$I = \\dfrac{U_\\text{lat} + E}{R + R_\\text{s}}$",
+     "feedback": "Latauksessa akun lähdejännite $E$ vastustaa laturin jännitettä. Akun plusnapa on liitetty laturin plusnapaan. Jännitteet eivät summaudu. $E$ vähennetään."
+    },
+    {
+     "text": "$I = \\dfrac{U_\\text{lat} - E}{R + R_\\text{s}}$",
+     "correct": true,
+     "feedback": "Oikein. Kirchhoffin 2. laki: $U_\\text{lat} - RI - R_\\text{s}I - E = 0$. Latauksessa akku vastustaa laturia. Virta kulkee vastusten $R$ ja $R_\\text{s}$ läpi."
+    },
+    {
+     "text": "$I = \\dfrac{U_\\text{lat}}{R + R_\\text{s}}$",
+     "feedback": "Tässä akun lähdejännite puuttuu. Ladattava akku vastustaa latausta. Sen jännite $E$ pitää ottaa mukaan."
+    },
+    {
+     "text": "$I = \\dfrac{U_\\text{lat} - E}{R}$",
+     "feedback": "Tässä akun sisäinen resistanssi $R_\\text{s}$ puuttuu. Virta kulkee myös sen läpi. Nimittäjässä on $R + R_\\text{s}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu:** Laturi $U_\\text{lat}$, resistanssi $R$ ja akku, jonka lähdejännite on $E$ ja sisäinen resistanssi $R_\\text{s}$. Virta kulkee laturin plusnavasta akun plusnapaan.",
+    "**Periaate:** Kirchhoffin 2. laki silmukalle: potentiaali nousee laturissa $U_\\text{lat}$ verran. Se laskee resistanssissa $R$, sisäisessä resistanssissa $R_\\text{s}$ ja akun lähdejännitteessä $E$. Virta kulkee akun läpi plusnapaan päin.",
+    "**Päätelmä:** $U_\\text{lat} - RI - R_\\text{s}I - E = 0$. Siis $I = \\dfrac{U_\\text{lat} - E}{R + R_\\text{s}}$. Latausvirtaa tulee vain, jos $U_\\text{lat} > E$."
+   ]
+  }
+ ]
+}
