@@ -1,0 +1,1001 @@
+{
+ "v": 1,
+ "tehtavat": [
+  {
+   "id": "p-1",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy5-1"
+   ],
+   "figure": "fy5-1/ruutu",
+   "nimi": "Voiman momentti ruudukossa",
+   "kysymys": "Kuvassa sauva kulkee kiertoakselista $O$ pisteeseen $P$, ja ruudun sivu on $0{,}10\\,\\text{m}$. Pisteessä $P$ sauvaan vaikuttaa vaakasuora voima, jonka suuruus on $40\\,\\text{N}$. Laske voiman momentti akselin $O$ suhteen.",
+   "answer": 12.0,
+   "unit": "N·m",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 20.0,
+     "feedback": "Käytit varreksi sauvan pituutta $0{,}50\\,\\text{m}$. Varsi on voiman vaikutussuoran kohtisuora etäisyys akselista, ei sauvan pituus."
+    },
+    {
+     "value": 16.0,
+     "feedback": "Käytit vaakasuuntaista etäisyyttä $0{,}40\\,\\text{m}$. Voima on vaakasuora, joten varsi mitataan pystysuunnassa."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Voima on vaakasuora ja pisteen $P$ kautta kulkeva vaikutussuora on kolme ruutua akselin $O$ yläpuolella. Varsi on $r = 3 \\cdot 0{,}10\\,\\text{m} = 0{,}30\\,\\text{m}$.",
+    "**Periaate:** Voiman momentti on $M = Fr$, missä $r$ on akselin ja vaikutussuoran kohtisuora etäisyys.",
+    "**Sijoitus:** $M = 40\\,\\text{N} \\cdot 0{,}30\\,\\text{m} = 12\\,\\text{Nm}$.",
+    "**Järkevyys:** Sauvan pituus $0{,}50\\,\\text{m}$ antaisi ylärajan $20\\,\\text{Nm}$. Vastaus on sitä pienempi, koska voima on vinossa sauvaan nähden."
+   ]
+  },
+  {
+   "id": "p-2",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "graph"
+   ],
+   "min": 1,
+   "review": [
+    "fy5-1"
+   ],
+   "figure": "fy5-1/ovi",
+   "nimi": "Mihin ovea kannattaa työntää?",
+   "kysymys": "Kuvassa ovea ylhäältä katsottuna painetaan kolmella yhtä suurella voimalla $\\overline{F}_1$, $\\overline{F}_2$ ja $\\overline{F}_3$. Mikä voima kiertää ovea saranan ympäri eniten?",
+   "choices": [
+    {
+     "text": "$\\overline{F}_2$, koska se vaikuttaa lähellä saranaa, jossa ovi on tukevin.",
+     "feedback": "Saranan lähellä varsi on lyhyt, joten momentti $M = Fr$ on pieni. Tukevuus ei kasvata momenttia."
+    },
+    {
+     "text": "$\\overline{F}_1$, koska se vaikuttaa kahvan kohdalla kauimpana saranasta ja kohtisuoraan oveen.",
+     "correct": true,
+     "feedback": "Oikein. Voimat ovat yhtä suuret, mutta $\\overline{F}_1$:n varsi on pisin, joten sen momentti saranan suhteen on suurin."
+    },
+    {
+     "text": "$\\overline{F}_3$, koska se vaikuttaa oven päässä.",
+     "feedback": "Voima $\\overline{F}_3$ on oven suuntainen ja sen vaikutussuora kulkee saranan kautta. Varsi on nolla, joten momentti on nolla."
+    },
+    {
+     "text": "Kaikki kiertävät yhtä paljon, koska voimat ovat yhtä suuret.",
+     "feedback": "Momentti riippuu voiman lisäksi varresta. Yhtä suurilla voimilla momentit ovat eri suuret."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Voiman momentti saranan suhteen on $M = Fr$, missä $r$ on saranan ja voiman vaikutussuoran kohtisuora etäisyys.",
+    "**Päätelmä:** Voimat ovat yhtä suuret, joten suurin varsi antaa suurimman momentin. $\\overline{F}_1$:llä varsi on pisin, $\\overline{F}_2$:lla lyhyt ja $\\overline{F}_3$:lla nolla."
+   ]
+  },
+  {
+   "id": "p-3",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy5-1",
+    "fy5-2"
+   ],
+   "nimi": "Keinulauta tasapainossa",
+   "kysymys": "Kevyt keinulauta on vaakasuorassa tasapainossa tukipisteensä varassa. Toisella puolella tukipisteestä on $25\\,\\text{kg}$:n lapsi etäisyydellä $1{,}6\\,\\text{m}$. Toisella puolella lapsi istuu etäisyydellä $1{,}0\\,\\text{m}$. Laske tämän lapsen massa. Laudan massa jätetään huomiotta.",
+   "answer": 40.0,
+   "unit": "kg",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 15.625,
+     "feedback": "Käänsit suhteen väärin päin ja kerroit massan varsien suhteella $r_2/r_1$. Lyhyemmällä varrella tarvitaan suurempi massa, ei pienempi."
+    },
+    {
+     "value": 25.0,
+     "feedback": "Oletit, että tasapaino vaatii yhtä suuret massat. Tasapainossa momentit ovat yhtä suuret, ja eri vartta kompensoi eri massa."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $m_1 = 25\\,\\text{kg}$, $r_1 = 1{,}6\\,\\text{m}$ ja $r_2 = 1{,}0\\,\\text{m}$; kysytään $m_2$.",
+    "**Periaate:** Tasapainossa momenttien summa tukipisteen suhteen on nolla, joten $G_1 r_1 = G_2 r_2$. Putoamiskiihtyvyys $g$ supistuu pois: $m_1 r_1 = m_2 r_2$, joten $m_2 = \\dfrac{m_1 r_1}{r_2}$.",
+    "**Sijoitus:** $m_2 = \\dfrac{25\\,\\text{kg} \\cdot 1{,}6\\,\\text{m}}{1{,}0\\,\\text{m}} = 40\\,\\text{kg}$.",
+    "**Järkevyys:** Toisen lapsen varsi on lyhyempi, joten hänen täytyy olla raskaampi kuin $25\\,\\text{kg}$. Vastaus täsmää."
+   ]
+  },
+  {
+   "id": "p-4",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy5-2"
+   ],
+   "nimi": "Milloin kappale on tasapainossa?",
+   "kysymys": "Levossa oleva jäykkä kappale pysyy levossa, kun se ei etene eikä kierry. Mikä ehto tähän vaaditaan?",
+   "choices": [
+    {
+     "text": "Voimien summa on nolla.",
+     "feedback": "Se ei yksin riitä. Kaksi vastakkaista voimaa eri vaikutussuorilla muodostaa parin, joka kiertää kappaletta, vaikka voimien summa on nolla."
+    },
+    {
+     "text": "Momenttien summa on nolla.",
+     "feedback": "Se ei yksin riitä. Kappale voi silti kiihtyä eteenpäin, jos voimien summa ei ole nolla."
+    },
+    {
+     "text": "Sekä voimien summa että momenttien summa valitun akselin suhteen ovat nolla.",
+     "correct": true,
+     "feedback": "Oikein. Voimien summa nolla estää etenemisen ja momenttien summa nolla estää kiertymisen."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Jäykkä kappale voi liikkua eteenpäin ja kiertyä. Etenemistä säätelee voimien summa $\\Sigma \\overline{F}$ ja kiertymistä momenttien summa $\\Sigma M$.",
+    "**Päätelmä:** Tasapainoon vaaditaan $\\Sigma \\overline{F} = 0$ ja $\\Sigma M = 0$. Kumpikaan ehto ei yksin riitä."
+   ]
+  },
+  {
+   "id": "p-5",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "experiment",
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy5-3"
+   ],
+   "nimi": "Karusellin jaksonaika",
+   "kysymys": "Opiskelija mittaa pysäytyskellolla, että leikkikentän karuselli tekee tasaisesti pyöriessään $12$ kierrosta ajassa $60\\,\\text{s}$. Laske karusellin jaksonaika eli yhden kierroksen kestoaika.",
+   "answer": 5.0,
+   "unit": "s",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 0.2,
+     "feedback": "Jaoit kierrokset ajalla ja sait pyörimistaajuuden $f = 0{,}2\\,\\text{1/s}$. Jaksonaika on sen käänteisluku, aika yhtä kierrosta kohti."
+    },
+    {
+     "value": 720.0,
+     "feedback": "Kerroit kierrokset ja ajan keskenään. Jaksonaika saadaan jakamalla kokonaisaika kierrosten lukumäärällä."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $12$ kierrosta ajassa $60\\,\\text{s}$; kysytään jaksonaika $T$.",
+    "**Periaate:** Jaksonaika on yhden kierroksen aika: $T = \\dfrac{t}{n}$.",
+    "**Sijoitus:** $T = \\dfrac{60\\,\\text{s}}{12} = 5{,}0\\,\\text{s}$.",
+    "**Järkevyys:** Kierros kestää useita sekunteja, ja $12$ sellaista on $60\\,\\text{s}$, mikä täsmää."
+   ]
+  },
+  {
+   "id": "p-6",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy5-3"
+   ],
+   "figure": "fy5-3/karuselli",
+   "nimi": "Karusellin reunan ratanopeus",
+   "kysymys": "Kuvassa karuselli pyörii tasaisesti ja sen jaksonaika on $4{,}0\\,\\text{s}$. Piste $\\text{B}$ on kuvaan merkityllä etäisyydellä keskipisteestä. Laske pisteen $\\text{B}$ ratanopeus.",
+   "answer": 2.8274,
+   "unit": "m/s",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 0.9425,
+     "feedback": "Käytit pisteen $\\text{A}$ etäisyyttä $0{,}60\\,\\text{m}$. Piste $\\text{B}$ on kauempana keskipisteestä, $1{,}80\\,\\text{m}$, joten se liikkuu nopeammin."
+    },
+    {
+     "value": 45.24,
+     "feedback": "Kerroit ympärysmitan jaksonajalla. Ratanopeus on ympärysmitta jaettuna jaksonaialla."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Pisteen $\\text{B}$ etäisyys keskipisteestä on $r = 1{,}80\\,\\text{m}$.",
+    "**Periaate:** Piste kulkee ympyrän kehän $2\\pi r$ yhdessä jaksonajassa, joten $v = \\dfrac{2\\pi r}{T}$.",
+    "**Sijoitus:** $v = \\dfrac{2\\pi \\cdot 1{,}80\\,\\text{m}}{4{,}0\\,\\text{s}} = 2{,}8\\,\\text{m/s}$.",
+    "**Järkevyys:** Kehän pituus on noin $11\\,\\text{m}$ ja kierros kestää $4{,}0\\,\\text{s}$, joten nopeus on noin $2{,}8\\,\\text{m/s}$."
+   ]
+  },
+  {
+   "id": "p-7",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy5-3"
+   ],
+   "nimi": "Naru katkeaa",
+   "kysymys": "Kiekko kiertää tasaisesti ympyrärataa narun varassa sileällä jäällä. Naru katkeaa. Mihin suuntaan kiekko lähtee liikkumaan?",
+   "choices": [
+    {
+     "text": "Suoraan sen radan tangentin suuntaan, jossa se oli narun katketessa.",
+     "correct": true,
+     "feedback": "Oikein. Katkenneen narun jälkeen kiekkoon ei vaikuta vaakasuuntaista voimaa. Se jatkaa suoraan siihen suuntaan, johon se juuri liikkui."
+    },
+    {
+     "text": "Suoraan ulospäin, radan keskipisteestä poispäin.",
+     "feedback": "Kiekolla ei ole nopeutta ulospäin, vaan rataa pitkin. Ilman voimaa kappale jatkaa suoraan nopeutensa suuntaan, joka on tangentin suunta."
+    },
+    {
+     "text": "Se jatkaa kaarevaa rataa vielä hetken.",
+     "feedback": "Kaareva rata vaatisi koko ajan voiman kohti keskipistettä. Kun naru on poissa, sitä ei ole, joten rata muuttuu suoraksi."
+    },
+    {
+     "text": "Kohti radan keskipistettä.",
+     "feedback": "Naru veti kiekkoa kohti keskipistettä, mutta nyt sitä ei ole. Kiekolla ei ole syytä kääntyä keskipistettä kohti."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Newtonin ensimmäisen lain mukaan kappale jatkaa suoraviivaista tasaista liikettä, kun kokonaisvoima on nolla. Ympyräradalla nopeus on radan tangentin suuntainen.",
+    "**Päätelmä:** Narun katketessa kokonaisvoima on nolla, joten kiekko jatkaa suoraan tangentin suuntaan."
+   ]
+  },
+  {
+   "id": "p-8",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy5-4"
+   ],
+   "nimi": "Kaarteen normaalikiihtyvyys",
+   "kysymys": "Pyöräilijä ajaa ympyrän muotoista kaarretta tasaisella ratanopeudella $12\\,\\text{m/s}$. Kaarteen säde on $36\\,\\text{m}$. Laske normaalikiihtyvyys.",
+   "answer": 4.0,
+   "unit": "m/s²",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 0.3333,
+     "feedback": "Jaoit nopeuden säteellä, mutta nopeus pitää korottaa toiseen potenssiin: $a_\\text{n} = \\dfrac{v^2}{r}$."
+    },
+    {
+     "value": 144.0,
+     "feedback": "Laskit vain $v^2 = 144\\,\\text{m}^2/\\text{s}^2$ etkä jakanut sitä säteellä."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $v = 12\\,\\text{m/s}$ ja $r = 36\\,\\text{m}$; kysytään $a_\\text{n}$.",
+    "**Periaate:** Tasaisessa ympyräliikkeessä normaalikiihtyvyys on $a_\\text{n} = \\dfrac{v^2}{r}$ ja se osoittaa kohti radan keskipistettä.",
+    "**Sijoitus:** $a_\\text{n} = \\dfrac{(12\\,\\text{m/s})^2}{36\\,\\text{m}} = 4{,}0\\,\\text{m/s}^2$.",
+    "**Järkevyys:** Kiihtyvyys on noin kolmasosa putoamiskiihtyvyydestä, mikä on tavallista jyrkähkössä kaarteessa."
+   ]
+  },
+  {
+   "id": "p-9",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "communication",
+    "concept"
+   ],
+   "min": 2,
+   "review": [
+    "fy5-4"
+   ],
+   "figure": "fy5-4/virhe",
+   "nimi": "Virhe nyppylän voimakuviossa",
+   "kysymys": "Opiskelija piirsi kuvaan auton voimakuvion, kun auto ajaa nyppylän huipun yli tasaisella vauhdilla. Kuviossa on painon $\\overline{G}$ ja tukivoiman $\\overline{N}$ lisäksi ylöspäin osoittava nuoli $\\overline{F}_\\text{kp}$. Mikä kuviossa on virhe?",
+   "choices": [
+    {
+     "text": "Tukivoima $\\overline{N}$ pitäisi piirtää yhtä pitkäksi kuin paino $\\overline{G}$.",
+     "feedback": "Ei. Huipulla kokonaisvoiman pitää osoittaa alas kohti radan keskipistettä, joten $N < G$. Yhtä pitkät nuolet antaisivat kokonaisvoimaksi nollan."
+    },
+    {
+     "text": "Paino $\\overline{G}$ pitäisi piirtää ylöspäin, koska auto kaartuu ylöspäin.",
+     "feedback": "Painovoima osoittaa aina alas. Radan keskipiste on nyppylän huipulla alapuolella, joten kokonaisvoima osoittaa alas."
+    },
+    {
+     "text": "Nuolta $\\overline{F}_\\text{kp}$ ei saa olla: autoon vaikuttavat vain paino ja tukivoima, ja niiden summa osoittaa alas kohti radan keskipistettä.",
+     "correct": true,
+     "feedback": "Oikein. Keskipakovoimaa ei ole autoon kohdistuvana voimana, koska mikään kappale ei vedä sitä ylös. Kun $N < G$, kokonaisvoima $G - N$ antaa normaalikiihtyvyyden alas."
+    },
+    {
+     "text": "Kuvioon pitäisi lisätä nopeusnuoli voimien joukkoon.",
+     "feedback": "Nopeus ei ole voima, eikä sitä piirretä voimakuvioon. Voimakuvioon kuuluvat vain kappaleeseen kohdistuvat voimat."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Voimakuvioon piirretään vain voimat, jotka jokin toinen kappale kohdistaa autoon: painovoima Maasta ja tukivoima tieltä. Kokonaisvoima antaa normaalikiihtyvyyden: $\\Sigma F = G - N = ma_\\text{n}$ alas.",
+    "**Päätelmä:** Nuoli $\\overline{F}_\\text{kp}$ on virhe, koska mikään kappale ei kohdista autoon sellaista voimaa. Ilman sitä $G > N$ ja kokonaisvoima osoittaa alas kohti keskipistettä."
+   ]
+  },
+  {
+   "id": "p-10",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy5-5"
+   ],
+   "nimi": "Kahden auton välinen vetovoima",
+   "kysymys": "Kahden henkilöauton massa on $1000\\,\\text{kg}$ kummallakin, ja niiden keskipisteiden etäisyys on $2{,}0\\,\\text{m}$. Gravitaatiovakio on $\\gamma = 6{,}674 \\cdot 10^{-11}\\,\\text{N}\\cdot\\text{m}^2/\\text{kg}^2$. Laske autojen välinen gravitaatiovoima mikronewtoneina.",
+   "answer": 16.685,
+   "unit": "µN",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 33.37,
+     "feedback": "Unohdit korottaa etäisyyden toiseen potenssiin. Gravitaatiolaissa nimittäjässä on $r^2$."
+    },
+    {
+     "value": 0.03337,
+     "feedback": "Laskit massat yhteen. Kaavassa on massojen tulo $m_1 m_2$."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $m_1 = m_2 = 1000\\,\\text{kg}$ ja $r = 2{,}0\\,\\text{m}$; kysytään $F$.",
+    "**Periaate:** Gravitaatiolaki on $F = \\gamma \\dfrac{m_1 m_2}{r^2}$.",
+    "**Sijoitus:** $F = 6{,}674 \\cdot 10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2} \\cdot \\dfrac{1000\\,\\text{kg} \\cdot 1000\\,\\text{kg}}{(2{,}0\\,\\text{m})^2} = 1{,}67 \\cdot 10^{-5}\\,\\text{N} = 16{,}7\\,\\mu\\text{N}$.",
+    "**Järkevyys:** Voima on mitätön, noin miljoonasosa pienen esineen painosta. Kaikki arkiset kappaleet vetävät toisiaan vain hyvin heikosti."
+   ]
+  },
+  {
+   "id": "p-11",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "graph",
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy5-5"
+   ],
+   "figure": "fy5-5/kuvaaja",
+   "nimi": "Etäisyys kaksinkertaistuu",
+   "kysymys": "Kuvaajassa on kahden $10\\,\\text{t}$:n kappaleen välinen gravitaatiovoima etäisyyden funktiona. Kun etäisyys on $4\\,\\text{m}$, voima on $417\\,\\mu\\text{N}$. Kuinka suuri voima on, kun etäisyys on $8\\,\\text{m}$?",
+   "choices": [
+    {
+     "text": "Noin $834\\,\\mu\\text{N}$",
+     "feedback": "Voima ei kasva etäisyyden kasvaessa. Kuvaaja laskee oikealle."
+    },
+    {
+     "text": "Noin $208\\,\\mu\\text{N}$",
+     "feedback": "Se olisi puolet. Gravitaatiovoima on kääntäen verrannollinen etäisyyden neliöön, joten etäisyyden kaksinkertaistuessa voima ei puolitu."
+    },
+    {
+     "text": "Noin $1670\\,\\mu\\text{N}$",
+     "feedback": "Se on voima etäisyydellä $2\\,\\text{m}$. Voima ei kasva etäisyyden kasvaessa."
+    },
+    {
+     "text": "Noin $104\\,\\mu\\text{N}$",
+     "correct": true,
+     "feedback": "Oikein. Etäisyys kaksinkertaistuu, joten voima on $\\tfrac{1}{2^2} = \\tfrac{1}{4}$ aiemmasta: $\\tfrac{417}{4} \\approx 104\\,\\mu\\text{N}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Gravitaatiovoima on $F = \\gamma\\dfrac{m_1 m_2}{r^2}$, joten $F \\propto \\dfrac{1}{r^2}$. Kun $r$ kaksinkertaistuu, $r^2$ nelinkertaistuu ja $F$ pienenee neljäsosaan.",
+    "**Päätelmä:** $F = \\dfrac{417\\,\\mu\\text{N}}{4} \\approx 104\\,\\mu\\text{N}$, mikä näkyy myös kuvaajan pisteessä $r = 8\\,\\text{m}$."
+   ]
+  },
+  {
+   "id": "p-12",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy5-5"
+   ],
+   "figure": "fy5-5/planeetat",
+   "nimi": "Työkalun paino Marsissa",
+   "kysymys": "Kuvassa on putoamiskiihtyvyys Kuun, Marsin, Maan ja Jupiterin pinnalla. Marsin pinnalla on $4{,}0\\,\\text{kg}$:n työkalu. Laske työkalun paino Marsissa.",
+   "answer": 14.84,
+   "unit": "N",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 39.24,
+     "feedback": "Käytit Maan arvoa $9{,}81\\,\\text{m/s}^2$. Marsin pinnalla putoamiskiihtyvyys on kuvan mukaan $3{,}71\\,\\text{m/s}^2$."
+    },
+    {
+     "value": 1.0782,
+     "feedback": "Jaoit massan putoamiskiihtyvyydellä. Paino saadaan kertomalla: $G = mg$."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Marsin pinnalla putoamiskiihtyvyys on $g = 3{,}71\\,\\text{m/s}^2$.",
+    "**Periaate:** Paino on gravitaatiovoima pinnalla: $G = mg$.",
+    "**Sijoitus:** $G = 4{,}0\\,\\text{kg} \\cdot 3{,}71\\,\\text{m/s}^2 = 14{,}8\\,\\text{N}$.",
+    "**Järkevyys:** Maan pinnalla paino olisi noin $39\\,\\text{N}$. Marsissa se on alle puolet siitä, koska $g$ on pienempi."
+   ]
+  },
+  {
+   "id": "p-13",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy5-6"
+   ],
+   "nimi": "Satelliitin ratanopeus",
+   "kysymys": "Satelliitti kiertää Maata ympyrärataa, jonka säde Maan keskipisteestä mitattuna on $7{,}00 \\cdot 10^{6}\\,\\text{m}$. Maan massa on $5{,}97 \\cdot 10^{24}\\,\\text{kg}$ ja gravitaatiovakio $\\gamma = 6{,}674 \\cdot 10^{-11}\\,\\text{N}\\cdot\\text{m}^2/\\text{kg}^2$. Laske satelliitin ratanopeus yksikössä $\\text{km/s}$.",
+   "answer": 7.5445,
+   "unit": "km/s",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 238.58,
+     "feedback": "Sijoitit säteen kilometreinä ($7000$) kaavaan, jossa muut suureet ovat SI-yksiköissä. Säde on sijoitettava metreinä."
+    },
+    {
+     "value": 8.1314,
+     "feedback": "Laskit lausekkeen $\\gamma M/r^2$, joka on putoamiskiihtyvyys radalla $\\text{m/s}^2$. Ratanopeuteen tarvitaan $\\sqrt{\\gamma M/r}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $r = 7{,}00 \\cdot 10^{6}\\,\\text{m}$ ja $M = 5{,}97 \\cdot 10^{24}\\,\\text{kg}$; kysytään $v$.",
+    "**Periaate:** Gravitaatio on ainoa voima ja antaa normaalikiihtyvyyden: $\\gamma\\dfrac{Mm}{r^2} = \\dfrac{mv^2}{r}$, joten $v = \\sqrt{\\dfrac{\\gamma M}{r}}$.",
+    "**Sijoitus:** $v = \\sqrt{\\dfrac{6{,}674 \\cdot 10^{-11} \\cdot 5{,}97 \\cdot 10^{24}}{7{,}00 \\cdot 10^{6}}}\\,\\text{m/s} = 7{,}54 \\cdot 10^{3}\\,\\text{m/s} = 7{,}54\\,\\text{km/s}$.",
+    "**Järkevyys:** Tulos on lähellä avaruusaseman nopeutta, noin $7{,}7\\,\\text{km/s}$, ja sopii hieman korkeammalle radalle."
+   ]
+  },
+  {
+   "id": "p-14",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "graph"
+   ],
+   "min": 2,
+   "review": [
+    "fy5-6"
+   ],
+   "figure": "fy5-6/radat",
+   "nimi": "Onko rata ympyrä?",
+   "kysymys": "Kuvassa on Maan ja Halleyn komeetan rata Auringon ympäri. Maan etäisyys Auringosta vaihtelee välillä $147{,}1$–$152{,}1$ miljoonaa kilometriä ja komeetan välillä $88$–$5250$ miljoonaa kilometriä. Mikä väite pitää paikkansa?",
+   "choices": [
+    {
+     "text": "Molempien ratojen etäisyys Auringosta muuttuu yhtä paljon, joten kumpaakin voi kuvata ympyrärataa.",
+     "feedback": "Maan etäisyys muuttuu noin $3\\,\\%$, komeetan lähes kuusikymmenkertaiseksi. Ympyrämalli sopii vain Maalle."
+    },
+    {
+     "text": "Halleyn komeetan rata on lähes ympyrä, koska komeetta kiertää Aurinkoa.",
+     "feedback": "Ympyrässä etäisyys keskipisteestä olisi vakio. Komeetan etäisyys vaihtelee valtavasti, joten rata on hyvin pitkänomainen ellipsi."
+    },
+    {
+     "text": "Ympyrämalli ei sovi Maan radalle, koska etäisyys Auringosta ei ole täsmälleen vakio.",
+     "feedback": "Malli on likiarvo. Etäisyyden vaihtelu on vain noin $3\\,\\%$, joten ympyrä on hyvä malli Maan radalle."
+    },
+    {
+     "text": "Maan rata on lähes ympyrä, koska etäisyys Auringosta pysyy lähes vakiona, mutta komeetan rata ei ole.",
+     "correct": true,
+     "feedback": "Oikein. Maan etäisyys muuttuu vain noin $3\\,\\%$, joten ympyrärata ja kaava $v = \\sqrt{\\gamma M/r}$ toimivat likimain. Komeetan rata ei ole ympyrä."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Maan etäisyys Auringosta on $147{,}1$–$152{,}1$ miljoonaa kilometriä, eli vaihtelu on $\\dfrac{152{,}1 - 147{,}1}{149{,}6} \\approx 3\\,\\%$. Komeetan etäisyys vaihtelee kertoimella $\\dfrac{5250}{88} \\approx 60$.",
+    "**Päätelmä:** Ympyrärata edellyttää lähes vakiota etäisyyttä. Se pätee Maan radalle mutta ei komeetalle."
+   ]
+  },
+  {
+   "id": "p-15",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy5-4"
+   ],
+   "figure": "fy5-4/kuvaaja-a",
+   "nimi": "Auton kokonaisvoima kaarteessa",
+   "kysymys": "Kuvaajassa on auton normaalikiihtyvyys kaarteessa ratanopeuden funktiona. Auton massa on $1200\\,\\text{kg}$. Laske auton kokonaisvoima, kun ratanopeus on $15\\,\\text{m/s}$.",
+   "answer": 3600.0,
+   "unit": "N",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 400.0,
+     "feedback": "Jaoit massan kiihtyvyydellä. Newtonin toisen lain mukaan kokonaisvoima on massa kertaa kiihtyvyys: $\\Sigma F = ma_\\text{n}$."
+    },
+    {
+     "value": 18000.0,
+     "feedback": "Kerroit massan nopeudella. Kokonaisvoima lasketaan kiihtyvyydestä, ei nopeudesta."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvaajan lukeminen:** Kun $v = 15\\,\\text{m/s}$, kuvaaja antaa normaalikiihtyvyyden $a_\\text{n} = 3{,}0\\,\\text{m/s}^2$.",
+    "**Periaate:** Newtonin toinen laki: $\\Sigma F = ma_\\text{n}$. Voima osoittaa kohti kaarteen keskipistettä.",
+    "**Sijoitus:** $\\Sigma F = 1200\\,\\text{kg} \\cdot 3{,}0\\,\\text{m/s}^2 = 3600\\,\\text{N}$.",
+    "**Järkevyys:** Kiihtyvyys on noin kolmasosa $g$:stä, joten voima on noin kolmasosa auton painosta $\\approx 11\\,800\\,\\text{N}$, eli noin $3{,}9\\,\\text{kN}$."
+   ]
+  },
+  {
+   "id": "p-16",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy5-4"
+   ],
+   "nimi": "Mikä kaartaa autoa?",
+   "kysymys": "Auto ajaa tasaisella, vaakasuoralla tiellä kaarteen läpi vakionopeudella. Mikä voima kaartaa autoa kohti kaarteen keskipistettä?",
+   "choices": [
+    {
+     "text": "Renkaiden ja tien välinen lepokitka, joka osoittaa kohti kaarteen keskipistettä.",
+     "correct": true,
+     "feedback": "Oikein. Tasaisella tiellä vain kitka voi tuottaa sivuttaisen voiman. Se on kokonaisvoima, joka antaa normaalikiihtyvyyden."
+    },
+    {
+     "text": "Keskipakovoima, joka vetää autoa ulospäin.",
+     "feedback": "Autoon ei kohdistu sellaista voimaa, jonka mikään kappale aiheuttaisi. Ulospäin tuntuva työntö johtuu siitä, että kappale pyrkii jatkamaan suoraan, eikä se ole voima."
+    },
+    {
+     "text": "Moottorin työntövoima, joka osoittaa eteenpäin.",
+     "feedback": "Tasainen vauhti ei vaadi eteenpäin suuntautuvaa kokonaisvoimaa. Kaartava voima osoittaa sivulle, kohti keskipistettä."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Ympyräradalla kokonaisvoima osoittaa kohti keskipistettä ja antaa normaalikiihtyvyyden: $\\Sigma F = ma_\\text{n}$.",
+    "**Päätelmä:** Vaakasuoralla tiellä ainoa sivuttaisvoima on renkaiden lepokitka, joten se kaartaa autoa."
+   ]
+  },
+  {
+   "id": "p-17",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "transfer",
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy5-6"
+   ],
+   "nimi": "Miksi astronautti leijuu?",
+   "kysymys": "Astronautti leijuu avaruusasemassa, joka kiertää Maata noin $420\\,\\text{km}$:n korkeudella. Miksi hän leijuu?",
+   "choices": [
+    {
+     "text": "Avaruudessa ei ole gravitaatiota.",
+     "feedback": "Gravitaatio vaikuttaa myös avaruusaseman korkeudella. Siellä gravitaatiokiihtyvyys on noin $90\\,\\%$ pinnan arvosta."
+    },
+    {
+     "text": "Asema on niin kaukana Maasta, että gravitaatio on lähes nolla.",
+     "feedback": "Korkeus $420\\,\\text{km}$ on pieni verrattuna Maan säteeseen $6371\\,\\text{km}$, joten gravitaatio on lähes yhtä voimakas kuin pinnalla."
+    },
+    {
+     "text": "Gravitaatio on edelleen voimassa ja ainoa voima. Astronautti ja asema putoavat yhdessä ympyrärataa, joten tukivoima on nolla.",
+     "correct": true,
+     "feedback": "Oikein. Gravitaatio antaa kummallekin saman normaalikiihtyvyyden, joten astronautti ei paina lattiaa vasten. Painottomuuden tunne johtuu nollasta tukivoimasta."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Satelliittiin ja sen sisällä oleviin vaikuttaa vain gravitaatio, joka antaa normaalikiihtyvyyden. Paino tuntuu tukivoimana.",
+    "**Päätelmä:** Astronautti ja asema liikkuvat samalla kiihtyvyydellä, joten tukivoima on nolla. Gravitaatio ei ole kadonnut."
+   ]
+  },
+  {
+   "id": "p-18",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "graph"
+   ],
+   "min": 1,
+   "review": [
+    "fy5-5"
+   ],
+   "figure": "fy5-5/kentta",
+   "nimi": "Gravitaatiokenttä ympyrällä",
+   "kysymys": "Kuvassa on Maa ja sen ympärillä kahden Maan säteen etäisyydellä ympyrä, jonka pisteistä lähtee nuoli $\\overline{g}$. Mitä kuvasta voi päätellä gravitaatiokentän voimakkuudesta ympyrällä?",
+   "choices": [
+    {
+     "text": "Se on suurempi ylä- ja alapisteessä kuin sivuilla.",
+     "feedback": "Kentän voimakkuus riippuu vain etäisyydestä Maan keskipisteestä. Kaikki ympyrän pisteet ovat samalla etäisyydellä."
+    },
+    {
+     "text": "Se on kaikissa pisteissä yhtä suuri ja suuntautuu kohti Maan keskipistettä, koska etäisyys keskipisteestä on sama.",
+     "correct": true,
+     "feedback": "Oikein. Kentän voimakkuus on $g = \\gamma M/r^2$, joka riippuu vain etäisyydestä, ja suunta on kohti Maan keskipistettä."
+    },
+    {
+     "text": "Se osoittaa kaikkialla samaan ilmansuuntaan, esimerkiksi alas.",
+     "feedback": "Suunta on joka pisteessä kohti Maan keskipistettä, joten eri pisteissä suunta on eri."
+    },
+    {
+     "text": "Se on nolla, koska ympyrä on kaukana Maasta.",
+     "feedback": "Kentän voimakkuus pienenee etäisyyden kasvaessa mutta ei ole nolla. Nuolet kuvassa ovat nollaa suurempia."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Nuolet ovat yhtä pitkät ja osoittavat kohti Maan keskipistettä, kun etäisyys keskipisteestä on $r = 2R$.",
+    "**Päätelmä:** Kenttä on $g = \\gamma M / r^2$, joka riippuu vain etäisyydestä $r$. Samalla etäisyydellä voimakkuus on sama joka suuntaan."
+   ]
+  },
+  {
+   "id": "p-19",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 5,
+   "review": [
+    "fy5-2"
+   ],
+   "figure": "fy5-2/lauta",
+   "nimi": "Hyppylaudan tukivoima",
+   "kysymys": "Kuvan hyppylauta on tasa-aineinen, vaakasuora ja massaltaan $30\\,\\text{kg}$. Laudan etupäässä seisoo $60\\,\\text{kg}$:n hyppääjä. Laske tuen laudalle kohdistama voima.",
+   "answer": 1962.0,
+   "unit": "N",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 1569.6,
+     "feedback": "Jätit laudan oman painon huomiotta. Se vaikuttaa laudan keskipisteessä, $2{,}00\\,\\text{m}$ päässä pultista, ja kiertää lautaa samaan suuntaan kuin hyppääjä."
+    },
+    {
+     "value": 882.9,
+     "feedback": "Laskit tuen voimaksi koko painon $G_\\text{lauta} + G_\\text{hyppääjä}$. Tuki on lähempänä pulttia kuin painot, joten se joutuu kantamaan enemmän kuin kokonaispainon."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Laudan pituus on $4{,}00\\,\\text{m}$ ja tuki on $1{,}50\\,\\text{m}$:n päässä pultista. Laudan paino vaikuttaa keskipisteessä $2{,}00\\,\\text{m}$:n päässä ja hyppääjän paino $4{,}00\\,\\text{m}$:n päässä pultista.",
+    "**Periaate ja ratkaisu symbolisesti:** Valitaan kiertoakseliksi pultti, jolloin sen voima ei anna momenttia. Tasapainossa $\\Sigma M = 0$: $N \\cdot 1{,}50\\,\\text{m} = G_\\text{l} \\cdot 2{,}00\\,\\text{m} + G_\\text{h} \\cdot 4{,}00\\,\\text{m}$, joten $N = \\dfrac{G_\\text{l} \\cdot 2{,}00 + G_\\text{h} \\cdot 4{,}00}{1{,}50}\\,\\text{m}$.",
+    "**Sijoitus:** $G_\\text{l} = 30 \\cdot 9{,}81\\,\\text{N} = 294{,}3\\,\\text{N}$ ja $G_\\text{h} = 60 \\cdot 9{,}81\\,\\text{N} = 588{,}6\\,\\text{N}$. Siis $N = \\dfrac{294{,}3 \\cdot 2{,}00 + 588{,}6 \\cdot 4{,}00}{1{,}50}\\,\\text{N} = 1962\\,\\text{N}$.",
+    "**Järkevyys:** Kokonaispaino on $883\\,\\text{N}$. Tuki on vain $1{,}50\\,\\text{m}$ päässä pultista, joten sen voima on yli kaksinkertainen kokonaispainoon verrattuna."
+   ]
+  },
+  {
+   "id": "p-20",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math",
+    "transfer"
+   ],
+   "min": 4,
+   "review": [
+    "fy5-2"
+   ],
+   "figure": "fy5-2/kyltti",
+   "nimi": "Kyltin vaijerin voima",
+   "kysymys": "Kuvassa $12\\,\\text{kg}$:n kyltti riippuu vaakasuoran tangon päästä, ja tanko on kiinnitetty saranalla seinään. Tangon päästä lähtee vaijeri vinosti ylös seinään kuvan kulmassa. Tangon massa jätetään huomiotta. Laske vaijerin voima.",
+   "answer": 235.44,
+   "unit": "N",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 117.72,
+     "feedback": "Laskit vaijerin voimaksi kyltin painon. Vaijeri on vinossa, ja vain sen tankoa vastaan kohtisuora komponentti $T\\sin 30{,}0^\\circ$ antaa momentin."
+    },
+    {
+     "value": 135.93,
+     "feedback": "Käytit kosinia sinin sijasta. Tangon ja vaijerin välinen kulma on $30{,}0^\\circ$, joten tankoa vastaan kohtisuora komponentti on $T\\sin 30{,}0^\\circ$."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Tangon pituus on $1{,}20\\,\\text{m}$ ja vaijerin ja tangon välinen kulma $30{,}0^\\circ$. Kyltin paino $G = 12 \\cdot 9{,}81\\,\\text{N} = 117{,}7\\,\\text{N}$ vaikuttaa tangon päässä.",
+    "**Periaate ja ratkaisu symbolisesti:** Valitaan kiertoakseliksi sarana. Vaijerin voiman tankoa vastaan kohtisuora komponentti on $T\\sin 30{,}0^\\circ$, ja kummankin voiman varsi on $L$. Siis $T\\sin 30{,}0^\\circ \\cdot L = G \\cdot L$, joten $T = \\dfrac{G}{\\sin 30{,}0^\\circ}$. Tangon pituus $L$ supistuu pois.",
+    "**Sijoitus:** $T = \\dfrac{117{,}7\\,\\text{N}}{\\sin 30{,}0^\\circ} = \\dfrac{117{,}7\\,\\text{N}}{0{,}500} = 235\\,\\text{N}$.",
+    "**Järkevyys:** Vaijeri on loivasti vinossa, joten sen on vedettävä paljon kyltin painoa enemmän. Tulos on kaksinkertainen kyltin painoon verrattuna."
+   ]
+  },
+  {
+   "id": "p-21",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math",
+    "graph"
+   ],
+   "min": 4,
+   "review": [
+    "fy5-2"
+   ],
+   "figure": "fy5-2/hylly",
+   "nimi": "Hyllyn kaatumiskulma",
+   "kysymys": "Kuvassa kirjahylly on kallistettu eteenpäin niin, että se nojaa vain etureunaansa $P$ ja on kaatumisen rajalla: painopisteen kautta kulkeva pystysuora menee reunan $P$ kautta. Hyllyn syvyys on $d = 0{,}400\\,\\text{m}$ ja korkeus $h = 1{,}80\\,\\text{m}$. Laske kulma $\\alpha$.",
+   "answer": 12.5288,
+   "unit": "°",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 77.47,
+     "feedback": "Laskit $\\arctan(h/d)$, joka on kolmion toinen kulma. Kulma $\\alpha$ on sivun $d/2$ vastainen, joten sen tangentti on $d/h$."
+    },
+    {
+     "value": 6.34,
+     "feedback": "Käytit pohjan puolikkaan $d/2$ mutta koko korkeuden $h$. Painopiste on myös korkeuden puolivälissä, joten molemmat sivut ovat puolikkaita."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Painopiste on suorakulmion keskellä. Suorakulmaisen kolmion sivut ovat $\\dfrac{d}{2} = 0{,}200\\,\\text{m}$ ja $\\dfrac{h}{2} = 0{,}900\\,\\text{m}$, ja kulma $\\alpha$ on sivun $\\dfrac{d}{2}$ vastainen.",
+    "**Periaate ja ratkaisu symbolisesti:** Kaatumisen rajalla painon vaikutussuora kulkee reunan $P$ kautta. Silloin $\\tan\\alpha = \\dfrac{d/2}{h/2} = \\dfrac{d}{h}$, joten $\\alpha = \\arctan\\dfrac{d}{h}$.",
+    "**Sijoitus:** $\\alpha = \\arctan\\dfrac{0{,}400\\,\\text{m}}{1{,}80\\,\\text{m}} = 12{,}5^\\circ$.",
+    "**Järkevyys:** Hylly on kapea ja korkea, joten se voi kallistua vain vähän. Kulma on pieni, $\\alpha \\approx 13^\\circ$."
+   ]
+  },
+  {
+   "id": "p-22",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 5,
+   "review": [
+    "fy5-4"
+   ],
+   "figure": "fy5-4/kuvaaja-b",
+   "nimi": "Kaarteen säde kuvaajasta",
+   "kysymys": "Kuvaajassa on $1200\\,\\text{kg}$:n auton tarvitsema kitkavoima tasaisessa ympyrän muotoisessa kaarteessa ratanopeuden funktiona. Laske kaarteen säde.",
+   "answer": 60.0,
+   "unit": "m",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 3.0,
+     "feedback": "Käytit kaavassa nopeutta ilman toista potenssia: $r = \\dfrac{mv}{F}$. Normaalikiihtyvyys on $v^2/r$, joten tarvitaan $v^2$."
+    },
+    {
+     "value": 60000.0,
+     "feedback": "Sijoitit voiman kilonewtoneina ($8{,}0$) newtonien sijaan. Sijoita $F = 8000\\,\\text{N}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvaajan lukeminen:** Kun $v = 20\\,\\text{m/s}$, kitkavoima on $F = 8{,}0\\,\\text{kN} = 8000\\,\\text{N}$.",
+    "**Periaate ja ratkaisu symbolisesti:** Kitka on kokonaisvoima, joten $F = ma_\\text{n} = \\dfrac{mv^2}{r}$ ja $r = \\dfrac{mv^2}{F}$.",
+    "**Sijoitus:** $r = \\dfrac{1200\\,\\text{kg} \\cdot (20\\,\\text{m/s})^2}{8000\\,\\text{N}} = 60\\,\\text{m}$.",
+    "**Järkevyys:** Normaalikiihtyvyys on $\\dfrac{8000\\,\\text{N}}{1200\\,\\text{kg}} \\approx 6{,}7\\,\\text{m/s}^2$, ja $\\dfrac{(20\\,\\text{m/s})^2}{60\\,\\text{m}} \\approx 6{,}7\\,\\text{m/s}^2$ täsmää."
+   ]
+  },
+  {
+   "id": "p-23",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "transfer"
+   ],
+   "min": 5,
+   "review": [
+    "fy5-6",
+    "fy5-3"
+   ],
+   "figure": "fy5-6/vr",
+   "nimi": "Avaruusaseman kiertoaika",
+   "kysymys": "Kuvaajassa on ympyräradan ratanopeus etäisyyden funktiona, kun etäisyys on mitattu Maan keskipisteestä. Kansainvälisen avaruusaseman etäisyys Maan keskipisteestä on $6790\\,\\text{km}$. Lue kuvaajasta aseman ratanopeus ja laske sen kiertoaika minuutteina.",
+   "answer": 92.947,
+   "unit": "min",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 14.79,
+     "feedback": "Unohdit kertoa kehän pituuden luvulla $2\\pi$ ja laskit $T = \\dfrac{r}{v}$. Yhden kierroksen matka on $2\\pi r$."
+    },
+    {
+     "value": 87.21,
+     "feedback": "Käytit Maan sädettä $6371\\,\\text{km}$ radan säteen sijasta. Aseman rata on korkeammalla, joten säde on $6790\\,\\text{km}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvaajan lukeminen:** Kohdassa $r = 6790\\,\\text{km}$ ISS:n ratanopeus on $v = 7{,}65\\,\\text{km/s}$.",
+    "**Periaate ja ratkaisu symbolisesti:** Yhdellä kierroksella asema kulkee matkan $2\\pi r$ ratanopeudella $v$, joten $T = \\dfrac{2\\pi r}{v}$.",
+    "**Sijoitus:** $T = \\dfrac{2\\pi \\cdot 6790\\,\\text{km}}{7{,}65\\,\\text{km/s}} = 5577\\,\\text{s} = 93{,}0\\,\\text{min}$.",
+    "**Järkevyys:** ISS kiertää Maan noin $15{,}5$ kertaa vuorokaudessa, eli yksi kierros kestää noin $93$ minuuttia."
+   ]
+  },
+  {
+   "id": "p-24",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 4,
+   "review": [
+    "fy5-3",
+    "fy5-4"
+   ],
+   "nimi": "Karusellin reunan kiihtyvyys",
+   "kysymys": "Karusellin reunalla oleva lapsi on $2{,}5\\,\\text{m}$:n päässä pyörimisakselista. Karuselli tekee yhden kierroksen ajassa $3{,}0\\,\\text{s}$. Laske lapsen normaalikiihtyvyys.",
+   "answer": 10.966,
+   "unit": "m/s²",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 32.9,
+     "feedback": "Et korottanut jaksonaikaa toiseen potenssiin: $a_\\text{n} = \\dfrac{4\\pi^2 r}{T}$. Nopeus $v = 2\\pi r/T$ on neliössä, joten myös $T$ on neliössä."
+    },
+    {
+     "value": 0.2778,
+     "feedback": "Unohdit luvun $2\\pi$ ratanopeudesta ja käytit $v = r/T$. Yhden kierroksen matka on kehän pituus $2\\pi r$."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $r = 2{,}5\\,\\text{m}$ ja $T = 3{,}0\\,\\text{s}$; kysytään $a_\\text{n}$.",
+    "**Periaate ja ratkaisu symbolisesti:** Ratanopeus on $v = \\dfrac{2\\pi r}{T}$ ja normaalikiihtyvyys $a_\\text{n} = \\dfrac{v^2}{r}$. Yhdistämällä $a_\\text{n} = \\dfrac{4\\pi^2 r}{T^2}$.",
+    "**Sijoitus:** $v = \\dfrac{2\\pi \\cdot 2{,}5\\,\\text{m}}{3{,}0\\,\\text{s}} = 5{,}24\\,\\text{m/s}$ ja $a_\\text{n} = \\dfrac{(5{,}24\\,\\text{m/s})^2}{2{,}5\\,\\text{m}} = 11\\,\\text{m/s}^2$.",
+    "**Järkevyys:** Kiihtyvyys on hieman suurempi kuin $g$. Kolmen sekunnin kierros kolmen metrin säteellä on melko nopea, joten se täsmää."
+   ]
+  },
+  {
+   "id": "p-25",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math",
+    "transfer"
+   ],
+   "min": 5,
+   "review": [
+    "fy5-6"
+   ],
+   "nimi": "Satelliitin kiertoaika",
+   "kysymys": "Satelliitti kiertää Maata ympyrärataa $1500\\,\\text{km}$:n korkeudella Maan pinnasta. Maan säde on $6371\\,\\text{km}$ ja massa $5{,}97 \\cdot 10^{24}\\,\\text{kg}$. Gravitaatiovakio on $\\gamma = 6{,}674 \\cdot 10^{-11}\\,\\text{N}\\cdot\\text{m}^2/\\text{kg}^2$. Laske satelliitin kiertoaika minuutteina.",
+   "answer": 115.849,
+   "unit": "min",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 9.638,
+     "feedback": "Käytit radan säteenä pelkkää korkeutta $1500\\,\\text{km}$. Säde mitataan Maan keskipisteestä: $r = R + h$."
+    },
+    {
+     "value": 6951.0,
+     "feedback": "Jätit vastauksen sekunteihin. Kiertoaika on $6951\\,\\text{s}$, ja kysymys pyytää minuutteja: jaa luvulla $60$."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $h = 1500\\,\\text{km}$, $R = 6371\\,\\text{km}$ ja $M = 5{,}97 \\cdot 10^{24}\\,\\text{kg}$; kysytään $T$. Radan säde on $r = R + h = 7871\\,\\text{km} = 7{,}871 \\cdot 10^{6}\\,\\text{m}$.",
+    "**Periaate ja ratkaisu symbolisesti:** Gravitaatio antaa normaalikiihtyvyyden: $v = \\sqrt{\\dfrac{\\gamma M}{r}}$. Yhdellä kierroksella kuljetaan matka $2\\pi r$, joten $T = \\dfrac{2\\pi r}{v}$.",
+    "**Sijoitus:** $v = \\sqrt{\\dfrac{6{,}674 \\cdot 10^{-11} \\cdot 5{,}97 \\cdot 10^{24}}{7{,}871 \\cdot 10^{6}}}\\,\\text{m/s} = 7115\\,\\text{m/s}$ ja $T = \\dfrac{2\\pi \\cdot 7{,}871 \\cdot 10^{6}\\,\\text{m}}{7115\\,\\text{m/s}} = 6951\\,\\text{s} = 116\\,\\text{min}$.",
+    "**Järkevyys:** ISS kiertää alempana ja sen kiertoaika on noin $93\\,\\text{min}$. Korkeammalla kiertoaika on pidempi, joten $116\\,\\text{min}$ on järkevä."
+   ]
+  },
+  {
+   "id": "p-26",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 3,
+   "review": [
+    "fy5-2"
+   ],
+   "nimi": "Miksi korkea laatikko kaatuu?",
+   "kysymys": "Kaksi laatikkoa, joilla on sama pohjan leveys, sama tasa-aineinen rakenne ja kitka estää liukumisen, asetetaan samalle kalteelle. Korkea laatikko kaatuu, matala ei. Mikä selittää eron?",
+   "choices": [
+    {
+     "text": "Korkeaan laatikkoon kohdistuu suurempi paino.",
+     "feedback": "Paino ei ratkaise. Kaatumisen ratkaisee painon vaikutussuoran asema pohjaan nähden, ei painon suuruus."
+    },
+    {
+     "text": "Kitka on korkeaan laatikkoon pienempi.",
+     "feedback": "Kitka estää liukumisen kummallakin. Kaatuminen on kiertymistä, ja sen ratkaisee momentti, ei kitka."
+    },
+    {
+     "text": "Korkea laatikko liukuu pitkin kaltevaa tasoa nopeammin.",
+     "feedback": "Liukuminen on estetty kitkalla, joten laatikko ei liu'u. Ero syntyy kiertymisestä."
+    },
+    {
+     "text": "Korkean laatikon painopiste on ylempänä, joten painon vaikutussuora ohittaa pohjan alareunan ja paino kiertää laatikkoa kaatumissuuntaan.",
+     "correct": true,
+     "feedback": "Oikein. Kun painon vaikutussuora kulkee pohjan ulkopuolelta, tukivoimat eivät voi tuottaa vastakkaista momenttia."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Laatikko kaatuu, kun painon vaikutussuora kulkee kaatumisreunan ulkopuolelta. Silloin paino kiertää laatikkoa, eikä tukivoimilla ole sitä kumoavaa momenttia.",
+    "**Päätelmä:** Painopiste on korkeassa laatikossa ylempänä, joten vaikutussuora siirtyy helpommin pohjan ulkopuolelle. Siksi korkea laatikko kaatuu samalla kalteella."
+   ]
+  },
+  {
+   "id": "p-27",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "transfer"
+   ],
+   "min": 3,
+   "review": [
+    "fy5-3",
+    "fy5-4"
+   ],
+   "nimi": "Linkouksen vesipisarat",
+   "kysymys": "Pesukoneen linkouksessa vaatteet painuvat pyörivän rummun seinää vasten ja vesi poistuu rummun seinän rei'istä. Miksi vesi lentää ulos rei'istä?",
+   "choices": [
+    {
+     "text": "Rumpu voi antaa vedelle kaartavan voiman vain seinän kohdalla. Reiän kohdalla voimaa ei ole, joten pisara jatkaa suoraan tangentin suuntaan ja lentää ulos.",
+     "correct": true,
+     "feedback": "Oikein. Ympyräradalla pysyminen vaatii voimaa kohti keskipistettä. Reiässä sitä ei ole, joten pisara jatkaa suoraan ilman ympyrärataa."
+    },
+    {
+     "text": "Keskipakovoima painaa veden voimalla reikien läpi.",
+     "feedback": "Vettä ei paina ulos erityinen voima. Pisara jatkaa liikettään suoraan, kun seinä ei enää kaarra sitä."
+    },
+    {
+     "text": "Vesi putoaa alas painovoiman vaikutuksesta rummun pohjalle.",
+     "feedback": "Painovoima vetää vettä alas, mutta nopeassa linkouksessa seinän suuntaiset ja kohtisuorat voimat ovat paljon suurempia. Vesi poistuu sivulle, ei pohjalle."
+    },
+    {
+     "text": "Rummun seinä työntää veden ulos reiästä.",
+     "feedback": "Seinä työntää vettä kohti rummun keskustaa, ei ulospäin. Ulos pääsee se vesi, jota seinä ei pysty kaartamaan."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Ympyräradalla pysyvään kappaleeseen on koko ajan kohdistuttava voima kohti keskipistettä. Jos voima puuttuu, kappale jatkaa suoraan tangentin suuntaan.",
+    "**Päätelmä:** Vaatteet ja vesi tarvitsevat rummun seinän työntämän voiman. Reiässä seinä ei työnnä pisaraa, joten se jatkaa suoraan ja lentää ulos."
+   ]
+  },
+  {
+   "id": "p-28",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "communication",
+    "concept"
+   ],
+   "min": 3,
+   "review": [
+    "fy5-6"
+   ],
+   "nimi": "Satelliitti siirtyy korkeammalle radalle",
+   "kysymys": "Satelliitti kiertää Maata ympyräradalla. Se siirretään korkeammalle ympyräradalle. Miten sen ratanopeus ja kiertoaika muuttuvat?",
+   "choices": [
+    {
+     "text": "Ratanopeus kasvaa ja kiertoaika lyhenee, koska satelliitti on vapaampi.",
+     "feedback": "Kaava $v = \\sqrt{\\gamma M/r}$ antaa suuremmalla säteellä pienemmän nopeuden. Etäisyys ei vapauta satelliittia gravitaatiosta."
+    },
+    {
+     "text": "Ratanopeus ei muutu, koska satelliitin massa ei vaikuta siihen.",
+     "feedback": "Massa ei vaikuta, mutta säde vaikuttaa: $v = \\sqrt{\\gamma M/r}$ riippuu radan säteestä $r$."
+    },
+    {
+     "text": "Ratanopeus pienenee ja kiertoaika pitenee.",
+     "correct": true,
+     "feedback": "Oikein. Suuremmalla säteellä $v = \\sqrt{\\gamma M/r}$ on pienempi ja matka $2\\pi r$ on pidempi, joten $T = 2\\pi r/v$ kasvaa."
+    },
+    {
+     "text": "Ratanopeus pienenee mutta kiertoaika ei muutu.",
+     "feedback": "Kiertoaika $T = 2\\pi r/v$ kasvaa, koska matka pitenee ja nopeus pienenee. Kumpikin muutos pidentää aikaa."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Gravitaatio kaartaa rataa: $v = \\sqrt{\\dfrac{\\gamma M}{r}}$ ja $T = \\dfrac{2\\pi r}{v}$. Satelliitin massa supistuu pois.",
+    "**Päätelmä:** Kun $r$ kasvaa, $v$ pienenee ja matka $2\\pi r$ kasvaa. Siksi $T$ kasvaa."
+   ]
+  }
+ ]
+}
