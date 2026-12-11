@@ -1,6 +1,7 @@
 """Review state of a lesson and of its exercise set: one content hash each, three reviews each, no status fields.
 
   python scripts/reviews.py hash <id> [--exercises] [--lang en]   the content hash (reviewers put it in their report)
+  python scripts/reviews.py rutiini-hash|rutiini-status <COURSE> [<template>]   the fingerprint and the gate of the routine templates (46.3)
   python scripts/reviews.py status [<id>]              reviewed | legacy | draft of the lesson and its exercises
   python scripts/reviews.py legacy <id>                write review/legacy.md: prototype content the teacher keeps visible
   python scripts/reviews.py scope <id> [--exercises]   per reviewer: none, delta or full, from what changed since its PASS
@@ -2538,6 +2539,10 @@ if __name__ == "__main__":
         if src_ is None and sys.stdin.isatty(): src_ = input("Source of the teacher's approval (who approved what, when): ")
         approve_text(a[1], opt("--base") or "origin/main", src_ or "", part)
     elif a[0] == "approve-presentation": approve_presentation(a[1], *(a[2:3] or ["origin/main"]), note=" ".join(a[3:]))
+    elif a[0] in ("rutiini-hash", "rutiini-status"):    # the fingerprint and the gate of the routine templates (work queue 46.3, plan part 9)
+        import rutiini_sivu as _rs
+        for i in a[2:] or [t["id"] for t, _ in _rs.templates(a[1])]:
+            print(_rs.content_hash(a[1], i) if a[0] == "rutiini-hash" else f"{i}: {_rs.status(a[1], i)['state']} ({', '.join(f'{n}={v}' for n, v in _rs.status(a[1], i)['reports'].items())})")
     elif a[0] == "impact": impact(a[1] if len(a) > 1 else "origin/main")
     elif a[0] == "baseline": baseline_init() if a[1:2] == ["init"] else baseline_report()
     elif a[0] == "verify":
@@ -2551,6 +2556,8 @@ if __name__ == "__main__":
         for lang in sorted(set(i18n.languages()) | set(_units.languages())):
             for kind, iid in items(lang):
                 for e in verify_item_carries(kind, iid, lang): print("ERROR", e); bad += 1
+        import rutiini_sivu as _rs
+        for e in _rs.report_problems(): print("ERROR", e); bad += 1   # the routine templates' reports (46.3)
         for e in verify_baseline() + verify_teacher_text(): print("ERROR", e); bad += 1
         sys.exit(1 if bad else 0)
     else: sys.exit(__doc__)

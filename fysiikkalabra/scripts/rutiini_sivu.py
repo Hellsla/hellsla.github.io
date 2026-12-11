@@ -24,6 +24,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 TEXT_KEYS = ("title", "new", "counter", "sn_note", "clear")      # lang/<lang>.json "rutiini" (T1-T3, T6, T7; the others are existing texts)
 JS_KEYS = ("correct", "check_number", "check_near", "check_magnitude", "check_mistake_sign", "check_mistake_magnitude", "check_mistake_time",
            "check_mistake_kelvin", "check_retry", "check_give_up")   # the existing texts of the answer check (lang/<lang>.json "js"), used as they are
+LANGS = ("fi", "en", "fi-easy")
 KEEP = 20                         # the counter looks at the last twenty tasks (decision 6)
 
 
@@ -37,6 +38,52 @@ def storage_key(code):
 
 def esc(s):
     return str(s).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&quot;")
+
+
+# ---------------------------------------------------------------------------------------- the review gate (work queue 46.3, plan part 9)
+def review_dir(code, tid, root=None):
+    """The folder of a template's reviews: content/fi/<COURSE>/rutiinit/<template id>/, the reports in its review/ (science.md, pedagogy.md,
+    visual.md; reviews.report). A template is one item for all three languages, so its reports sit with the Finnish texts."""
+    return pathlib.Path(root or ROOT / "content") / "fi" / code / "rutiinit" / tid
+
+
+def fingerprint_files(code, tid, root=None, text_root=None):
+    """[(name, path)] of everything the reviews judge: the template, its three language files, the unit table (plan part 9)."""
+    base = pathlib.Path(root) if root else rutiini.RUTIINIT
+    return ([(f"{code}/{tid}.json", base / code / f"{tid}.json")]
+            + [(f"{l}/{tid}.json", texts_file(code, l, tid, text_root)) for l in LANGS]
+            + [("yksikot.json", rutiini.UNITS_FILE)])
+
+
+def content_hash(code, tid, root=None, text_root=None):
+    """The fingerprint: template + the three language files + yksikot.json + the generator version. Any change to one of them stales all three
+    reviews; a missing language file is part of the fingerprint as absent (the reviews cannot pass on it: see status)."""
+    import hashlib
+    from reviews import normalized
+    h = hashlib.sha256(f"generator {rutiini.VERSION}".encode() + b"\0")
+    for name, path in fingerprint_files(code, tid, root, text_root):
+        data = path.read_text(encoding="utf-8") if path.is_file() else None
+        h.update(name.encode() + b"\0" + (b"-" if data is None else normalized(data, path.name).encode()) + b"\0")
+    return h.hexdigest()[:16]
+
+
+def status(code, tid, root=None, text_root=None):
+    """{'state': reviewed|draft, 'hash', 'reports': {science|pedagogy|visual: PASS|FAIL|stale|missing}, 'baseline'}: reviews.item_status
+    (all three reviewers must have passed this very fingerprint). A template that lacks a language file is never reviewed."""
+    from reviews import item_status
+    s = item_status("rutiini", tid, "fi", review_dir(code, tid, text_root), content_hash(code, tid, root, text_root))
+    if any(not p.is_file() for n, p in fingerprint_files(code, tid, root, text_root)[1:-1]): s = dict(s, state="draft")
+    return s
+
+
+def published(code, root=None, text_root=None):
+    """(template ids that may be published, [(id, why not)]): only the templates whose three reviews are PASS for the current fingerprint."""
+    ok, left = [], []
+    for tpl, _ in templates(code, root):
+        s = status(code, tpl["id"], root, text_root)
+        if s["state"] == "reviewed": ok.append(tpl["id"])
+        else: left.append((tpl["id"], ", ".join(f"{n}={v}" for n, v in s["reports"].items() if v != "PASS") or "a language file is missing"))
+    return ok, left
 
 
 def templates(code, root=None):
@@ -93,10 +140,13 @@ def table_json(tpl):
              "rivit": [[i["k"], i["p"], i["a"], i["sn"], [[m["id"], m["a"]] for m in i["m"]]] for i in v["ilmentymat"]]} for v in table["variantit"]]
 
 
-def data(code, lang, T, tpls=None, root=None, text_root=None):
-    """The JSON the page carries, or None when this language has no text for any template of the course."""
+def data(code, lang, T, tpls=None, root=None, text_root=None, gate=False):
+    """The JSON the page carries, or None when this language has no text for any template of the course. With gate (build.py) only the templates
+    whose three reviews pass for the current fingerprint are on the page (46.3); a page with none is not built."""
     cards = []
+    ok = set(published(code, root, text_root)[0]) if gate else None
     for tpl, _ in (tpls if tpls is not None else templates(code, root)):
+        if ok is not None and tpl["id"] not in ok: continue
         txt = load_texts(code, lang, tpl["id"], text_root)
         if txt is None: continue
         cards.append({"id": tpl["id"], "nimi": txt["nimi"], "varianttia": table_json(tpl), "tekstit": txt["variantit"], "virheet": txt.get("virheet", {})})
@@ -134,8 +184,26 @@ def check(root=None, text_root=None):
     return out
 
 
+def report_problems(root=None, text_root=None):
+    """verify: every report of every template is well formed (reviews.report raises on a malformed one)."""
+    from reviews import report
+    out = []
+    base = pathlib.Path(root) if root else rutiini.RUTIINIT
+    for sub in sorted(p for p in base.iterdir() if p.is_dir() and not p.name.startswith("_")) if base.is_dir() else []:
+        for tpl, _ in templates(sub.name, root):
+            for name in ("science", "pedagogy", "visual"):
+                try: report(review_dir(sub.name, tpl["id"], text_root), name)
+                except ValueError as e: out.append(str(e))
+    return out
+
+
 if __name__ == "__main__":
+    if sys.argv[1:2] in (["hash"], ["status"]) and len(sys.argv) > 2:
+        code = sys.argv[2]
+        ids = sys.argv[3:] or [t["id"] for t, _ in templates(code)]
+        for i in ids: print(content_hash(code, i) if sys.argv[1] == "hash" else f"{i}: {status(code, i)['state']} ({', '.join(f'{n}={v}' for n, v in status(code, i)['reports'].items())})")
+        sys.exit(0)
     if sys.argv[1:] != ["check"]: sys.exit(__doc__)
-    errs = check()
+    errs = check() + report_problems()
     print("\n".join(errs) if errs else "rutiini_sivu: ok")
     sys.exit(1 if errs else 0)

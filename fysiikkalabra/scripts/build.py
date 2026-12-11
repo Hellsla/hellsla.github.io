@@ -1493,7 +1493,8 @@ def build_language(lang):
     rutiini_built = set()
     for code in curriculum:
         if code.startswith("_"): continue
-        rd = rutiini_sivu.data(code, lang, T)
+        for tid, why in rutiini_sivu.published(code)[1]: print(f"WARNING {code} routine template {tid} left out ({why})")   # the three-review gate (46.3, plan part 9)
+        rd = rutiini_sivu.data(code, lang, T, gate=True)
         if not rd: continue
         rname = rutiini_sivu.page_name(code)
         (out / rname).write_text(rutiini_sivu.add_scripts(page(T("rutiini.title"), rutiini_sivu.page_body(code, rd),
