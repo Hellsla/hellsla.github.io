@@ -1,0 +1,996 @@
+{
+  "v": 1,
+  "tehtavat": [
+    {
+      "id": "p-1",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "graph"
+      ],
+      "min": 1,
+      "review": [
+        "fy5-7"
+      ],
+      "figure": "fy5-7/l1-kuvaaja",
+      "nimi": "Jaksonaika kuvaajasta",
+      "kysymys": "Kuvaajassa näkyy, missä punnus on eri aikoina. Lue kuvaajasta, kuinka kauan yksi täysi värähdys kestää (jaksonaika).",
+      "answer": 1.2,
+      "unit": "s",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 0.3,
+          "feedback": "Tuo on aika ensimmäiseen huippuun. Se on vain neljäsosa jaksosta. Yksi värähdys on pidempi."
+        },
+        {
+          "value": 0.6,
+          "feedback": "Tuo on vain puolet värähdyksestä. Punnus ohittaa keskikohdan kaksi kertaa yhden värähdyksen aikana, mutta täysi värähdys vaatii paluun samaan suuntaan."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** käyrä lähtee nollasta ylöspäin ajassa $0$. Se nousee taas ylöspäin nollan kautta ajassa $1{,}2\\,\\text{s}$. Kysytään jaksonaika $T$, eli yhden värähdyksen kesto.",
+        "**Periaate:** yksi värähdys on valmis, kun käyrä on taas samassa kohdassa ja menee samaan suuntaan kuin alussa.",
+        "**Sijoitus:** $T = 1{,}2\\,\\text{s} - 0 = 1{,}2\\,\\text{s}$.",
+        "**Järkevyys:** ensimmäinen huippu on ajassa $0{,}3\\,\\text{s}$. Se on neljäsosa jaksosta, ja $4 \\cdot 0{,}3\\,\\text{s} = 1{,}2\\,\\text{s}$."
+      ]
+    },
+    {
+      "id": "p-2",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "math"
+      ],
+      "min": 2,
+      "review": [
+        "fy5-7"
+      ],
+      "figure": "fy5-7/l2-kuvaaja",
+      "nimi": "Vaunun taajuus",
+      "kysymys": "Kuvaajassa näkyy, kuinka kauas ilmatyynyradalla jousen varassa oleva vaunu on keskikohdasta eri aikoina. Laske, montako värähdystä vaunu tekee sekunnissa (taajuus).",
+      "answer": 2.0,
+      "unit": "Hz",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 0.5,
+          "feedback": "Tuo on jaksonaika. Taajuus on se luku, jolla yksi jaksonaika jaetaan: $f = \\dfrac{1}{T}$."
+        },
+        {
+          "value": 4.0,
+          "feedback": "Käytit aikaa $0{,}25\\,\\text{s}$. Se on vain puolet värähdyksestä. Yksi värähdys kestää $0{,}50\\,\\text{s}$."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** käyrä nousee keskikohdan kautta ylöspäin ajoissa $0$, $0{,}50\\,\\text{s}$ ja $1{,}00\\,\\text{s}$. Yhden värähdyksen kesto on siis $0{,}50\\,\\text{s}$. Kysytään taajuus $f$.",
+        "**Periaate:** yhden värähdyksen kesto on jaksonaika $T$. Taajuus saadaan jakamalla yksi jaksonajalla: $f = \\dfrac{1}{T}$.",
+        "**Sijoitus:** $f = \\dfrac{1}{0{,}50\\,\\text{s}} = 2{,}0\\,\\text{Hz}$.",
+        "**Järkevyys:** $2{,}0\\,\\text{Hz}$ on kaksi värähdystä sekunnissa. Kuvassa kolmessa sekunnissa on kuusi värähdystä."
+      ]
+    },
+    {
+      "id": "p-3",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept"
+      ],
+      "min": 1,
+      "review": [
+        "fy5-7"
+      ],
+      "nimi": "Heilurin amplitudi",
+      "kysymys": "Heilurin punnus vedetään $5{,}0\\,\\text{cm}$ sivuun keskikohdasta ja päästetään irti. Se heilahtaa toiselle puolelle yhtä kauas. Mikä on värähtelyn amplitudi?",
+      "choices": [
+        {
+          "text": "$10\\,\\text{cm}$, koska punnus kulkee laidasta laitaan.",
+          "feedback": "Laidasta laitaan on $10\\,\\text{cm}$. Amplitudi mitataan kuitenkin keskikohdasta laitaan."
+        },
+        {
+          "text": "$5{,}0\\,\\text{cm}$, koska amplitudi on matka keskikohdasta laitaan.",
+          "correct": true,
+          "feedback": "Oikein. Amplitudi on suurin matka keskikohdasta eli tasapainoasemasta. Tässä se on $5{,}0\\,\\text{cm}$."
+        },
+        {
+          "text": "$2{,}5\\,\\text{cm}$, koska se on puolet koko liikkeestä.",
+          "feedback": "Puolikas tulisi vain, jos $5{,}0\\,\\text{cm}$ olisi koko matka laidasta laitaan. Se on jo matka keskikohdasta laitaan."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** punnus vedetään $5{,}0\\,\\text{cm}$ keskikohdasta ja se heilahtaa toiselle puolelle yhtä kauas. Kysytään amplitudi.",
+        "**Periaate:** amplitudi $A$ on suurin matka tasapainoasemasta eli keskikohdasta. Laidasta laitaan matka on $2A$.",
+        "**Päätelmä:** suurin matka keskikohdasta on $5{,}0\\,\\text{cm}$, joten $A = 5{,}0\\,\\text{cm}$. Laidasta laitaan on $10\\,\\text{cm}$."
+      ]
+    },
+    {
+      "id": "p-4",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 1,
+      "review": [
+        "fy5-7"
+      ],
+      "nimi": "Keinun jaksonaika",
+      "kysymys": "Keinu tekee $30$ täyttä edestakaista heilahdusta ajassa $24\\,\\text{s}$. Laske, kuinka kauan yksi heilahdus kestää (jaksonaika).",
+      "answer": 0.8,
+      "unit": "s",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 1.25,
+          "feedback": "Jaoit heilahdusten määrän ajalla. Silloin saat, montako heilahdusta tulee sekunnissa. Jaksonaika on päinvastoin: aika jaetaan määrällä."
+        },
+        {
+          "value": 720.0,
+          "feedback": "Kerroit luvut keskenään. Yhden heilahduksen kesto on pienempi kuin koko aika, joten koko aika pitää jakaa heilahdusten määrällä."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $N = 30$ heilahdusta ajassa $24\\,\\text{s}$. Kysytään jaksonaika $T$.",
+        "**Periaate:** yhden heilahduksen kesto saadaan, kun kokonaisaika jaetaan heilahdusten määrällä: $T = \\dfrac{\\Delta t}{N}$.",
+        "**Sijoitus:** $T = \\dfrac{24\\,\\text{s}}{30} = 0{,}80\\,\\text{s}$.",
+        "**Järkevyys:** $0{,}80\\,\\text{s}$ on alle sekunti, ja $30 \\cdot 0{,}80\\,\\text{s} = 24\\,\\text{s}$."
+      ]
+    },
+    {
+      "id": "p-5",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "math"
+      ],
+      "min": 2,
+      "review": [
+        "fy5-8"
+      ],
+      "figure": "fy5-8/ex-suora",
+      "nimi": "Jousivakio kuvaajasta",
+      "kysymys": "Kuvaajassa näkyy, kuinka suuri voima tarvitaan yhden jousen venyttämiseen eri pituuksille. Lue kuvaajasta jousen jousivakio.",
+      "answer": 60.0,
+      "unit": "N/m",
+      "tolerance": 0.01,
+      "mistakes": [
+        {
+          "value": 0.0167,
+          "feedback": "Jaoit väärin päin. Jousivakio saadaan, kun voima jaetaan venymällä: $k = F/x$."
+        },
+        {
+          "value": 0.6,
+          "feedback": "Käytit venymänä lukua $10$, joka on senttimetreinä. Kuvaajassa venymä on metreinä: $0{,}10\\,\\text{m}$."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvaajan lukeminen:** suora alkaa nollasta ja kulkee pisteen $(0{,}10\\,\\text{m};\\,6\\,\\text{N})$ kautta. Venymä $0{,}10\\,\\text{m}$ vaatii siis voiman $6\\,\\text{N}$.",
+        "**Periaate:** jousivakio kertoo, kuinka suuri voima tarvitaan yhtä metriä kohti: $k = \\dfrac{F}{x}$. Se on suoran jyrkkyys.",
+        "**Sijoitus:** $k = \\dfrac{6\\,\\text{N}}{0{,}10\\,\\text{m}} = 60\\,\\text{N/m}$.",
+        "**Järkevyys:** kaksinkertainen venymä $0{,}20\\,\\text{m}$ vaatii kaksinkertaisen voiman $12\\,\\text{N}$, ja $\\dfrac{12\\,\\text{N}}{0{,}20\\,\\text{m}} = 60\\,\\text{N/m}$."
+      ]
+    },
+    {
+      "id": "p-6",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 1,
+      "review": [
+        "fy5-8"
+      ],
+      "nimi": "Jousen voima",
+      "kysymys": "Jousen jousivakio on $40\\,\\text{N/m}$. Jousta venytetään $8{,}0\\,\\text{cm}$. Laske, kuinka suuri voima jousessa on.",
+      "answer": 3.2,
+      "unit": "N",
+      "tolerance": 0.01,
+      "mistakes": [
+        {
+          "value": 320.0,
+          "feedback": "Venymää ei ole muutettu metreiksi. Jousivakiossa on metri, joten käytä venymänä $0{,}080\\,\\text{m}$, ei $8{,}0$."
+        },
+        {
+          "value": 500.0,
+          "feedback": "Jaoit luvut. Voima lasketaan kertomalla jousivakio venymällä: $F = kx$."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $k = 40\\,\\text{N/m}$ ja $x = 8{,}0\\,\\text{cm}$. Muutetaan venymä metreiksi: $x = 0{,}080\\,\\text{m}$. Kysytään voima $F$.",
+        "**Periaate:** jousen voima on jousivakio kertaa venymä: $F = kx$.",
+        "**Sijoitus:** $F = 40\\,\\text{N/m} \\cdot 0{,}080\\,\\text{m} = 3{,}2\\,\\text{N}$.",
+        "**Järkevyys:** $3{,}2\\,\\text{N}$ on noin kolmen sadan gramman punnuksen paino. Se sopii pehmeälle jousen venytykselle."
+      ]
+    },
+    {
+      "id": "p-7",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "math"
+      ],
+      "min": 1,
+      "review": [
+        "fy5-8"
+      ],
+      "nimi": "Kaksinkertainen venymä",
+      "kysymys": "Jousta venytetään ensin $2{,}0\\,\\text{cm}$ ja sitten $4{,}0\\,\\text{cm}$. Kuinka moninkertainen on jousen energia toisessa tilanteessa ensimmäiseen verrattuna?",
+      "choices": [
+        {
+          "text": "Nelinkertainen, koska jousen energia on verrannollinen venymän neliöön.",
+          "correct": true,
+          "feedback": "Oikein. Kaava on $E_\\text{p} = \\tfrac12 kx^2$. Kun venymä on kaksinkertainen, $x^2$ on nelinkertainen."
+        },
+        {
+          "text": "Kaksinkertainen, koska venymä on kaksinkertainen.",
+          "feedback": "Voima on kaksinkertainen, mutta energia ei. Energian kaavassa venymä on neliössä."
+        },
+        {
+          "text": "Kahdeksankertainen, koska luvut kerrotaan kolme kertaa.",
+          "feedback": "Jousivakio ei muutu eikä kerro mitään lisää. Venymä on kaavassa vain toisessa potenssissa, joten kerroin on $2 \\cdot 2 = 4$."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** venymä kasvaa arvosta $2{,}0\\,\\text{cm}$ arvoon $4{,}0\\,\\text{cm}$. Se on kaksinkertainen. Kysytään energioiden suhde.",
+        "**Periaate:** jousen energia on $E_\\text{p} = \\tfrac12 kx^2$. Energia kasvaa venymän neliön mukana.",
+        "**Päätelmä:** $\\dfrac{E_2}{E_1} = \\left(\\dfrac{4{,}0}{2{,}0}\\right)^2 = 4$. Energia on nelinkertainen."
+      ]
+    },
+    {
+      "id": "p-8",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 2,
+      "review": [
+        "fy5-9"
+      ],
+      "nimi": "Heilurin jaksonaika",
+      "kysymys": "Heilurin pituus on $1{,}00\\,\\text{m}$. Se heilahtelee vähän. Laske sen jaksonaika, kun $g = 9{,}81\\,\\text{m/s}^2$.",
+      "answer": 2.0060666807106475,
+      "unit": "s",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 0.3192754284070505,
+          "feedback": "Kaavasta puuttuu luku $2\\pi$. Oikea kaava on $T = 2\\pi\\sqrt{l/g}$. Pelkkä neliöjuuri on liian pieni."
+        },
+        {
+          "value": 0.6404877988970016,
+          "feedback": "Neliöjuuri puuttuu. Laske ensin $l/g$, ota siitä neliöjuuri ja kerro lopuksi luvulla $2\\pi$."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $l = 1{,}00\\,\\text{m}$ ja $g = 9{,}81\\,\\text{m/s}^2$. Kysytään jaksonaika $T$.",
+        "**Periaate:** kun heilahdukset ovat pieniä, $T = 2\\pi\\sqrt{\\dfrac{l}{g}}$. Punnuksen massa ei vaikuta jaksonaikaan.",
+        "**Sijoitus:** $T = 2\\pi\\sqrt{\\dfrac{1{,}00\\,\\text{m}}{9{,}81\\,\\text{m/s}^2}} = 2{,}0\\,\\text{s}$.",
+        "**Järkevyys:** metrin pituisen heilurin yksi värähdys kestää noin kaksi sekuntia."
+      ]
+    },
+    {
+      "id": "p-9",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "graph"
+      ],
+      "min": 1,
+      "review": [
+        "fy5-10"
+      ],
+      "figure": "fy5-10/valokuva",
+      "nimi": "Aallonpituus kuvasta",
+      "kysymys": "Kuvassa on narun valokuva yhdellä hetkellä. Naru on aallon muotoinen. Lue kuvaajasta aallonpituus.",
+      "answer": 1.5,
+      "unit": "m",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 3.0,
+          "feedback": "Se on ensimmäisen ja kolmannen harjan väli, eli kaksi aallonpituutta. Aallonpituus on vain kahden peräkkäisen harjan väli."
+        },
+        {
+          "value": 0.75,
+          "feedback": "Se on vain puolet aallonpituudesta. Se on matka harjasta seuraavaan pohjaan. Aallonpituus on harjasta seuraavaan harjaan."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvaajan lukeminen:** narun harjat eli ylimmät kohdat ovat kohdissa $x = 0{,}5\\,\\text{m}$, $2{,}0\\,\\text{m}$ ja $3{,}5\\,\\text{m}$.",
+        "**Periaate:** aallonpituus $\\lambda$ on kahden peräkkäisen harjan väli. Kuvaajasta, jossa vaaka-akselilla on paikka, luetaan aallonpituus.",
+        "**Sijoitus:** $\\lambda = 2{,}0\\,\\text{m} - 0{,}5\\,\\text{m} = 1{,}5\\,\\text{m}$.",
+        "**Järkevyys:** kuvassa on $4{,}0\\,\\text{m}$ narua. Siinä on noin $2{,}7$ aaltoa, ja se sopii kuvaan."
+      ]
+    },
+    {
+      "id": "p-10",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "graph",
+        "concept"
+      ],
+      "min": 1,
+      "review": [
+        "fy5-10"
+      ],
+      "figure": "fy5-10/yt-kuvaaja",
+      "nimi": "Yhden kohdan kuvaaja",
+      "kysymys": "Kuvaajassa näkyy narun yhden kohdan poikkeama $y$ ajan $t$ mukaan, kun narussa kulkee aalto. Mitä tästä kuvaajasta voi suoraan lukea?",
+      "choices": [
+        {
+          "text": "Aallonpituuden, noin $0{,}4\\,\\text{m}$, koska huippujen väli on $0{,}4$.",
+          "feedback": "Vaaka-akselilla on aika sekunteina, ei paikka metreinä. Aallonpituus luetaan kuvaajasta, jonka vaaka-akselilla on paikka."
+        },
+        {
+          "text": "Jaksonajan, $0{,}4\\,\\text{s}$, koska huippujen aikaväli on $0{,}4\\,\\text{s}$.",
+          "correct": true,
+          "feedback": "Oikein. Kun vaaka-akselilla on aika, huippujen väli on jaksonaika. Se on sen yhden kohdan yhden värähdyksen kesto."
+        },
+        {
+          "text": "Aallon nopeuden, $0{,}4\\,\\text{m/s}$, koska huippujen väli on $0{,}4$.",
+          "feedback": "Nopeuteen tarvitaan aallonpituus ja jaksonaika: $v = \\lambda / T$. Tästä yhdestä kuvaajasta nopeutta ei voi lukea."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** vaaka-akselilla on aika $t$. Huiput ovat ajoissa $0{,}1\\,\\text{s}$, $0{,}5\\,\\text{s}$ ja $0{,}9\\,\\text{s}$. Kysytään, mikä suure voidaan lukea.",
+        "**Periaate:** tässä kuvaajassa seurataan yhtä kohtaa ajan kuluessa. Huippujen väli on silloin jaksonaika $T$. Aallonpituus luetaan vain kuvaajasta, jossa vaaka-akselilla on paikka.",
+        "**Päätelmä:** huippujen väli on $0{,}4\\,\\text{s}$, joten $T = 0{,}4\\,\\text{s}$. Aallonpituutta ja nopeutta ei voi lukea tästä kuvaajasta."
+      ]
+    },
+    {
+      "id": "p-11",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "experiment"
+      ],
+      "min": 2,
+      "review": [
+        "fy5-11"
+      ],
+      "figure": "fy5-11/rako-ruudukko",
+      "nimi": "Aallonpituus aaltoaltaassa",
+      "kysymys": "Kuvassa on vesialtaan pohja ylhäältä ruudukkona. Yhden ruudun sivu on $2{,}0\\,\\text{cm}$. Tasoaallon kaksi peräkkäistä aaltorintamaa ovat ruudukon pystyviivoilla 1 ja 5. Laske aallonpituus.",
+      "answer": 8.0,
+      "unit": "cm",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 4.0,
+          "feedback": "Laskit ruudut, mutta et muuttanut niitä senttimetreiksi. Yksi ruutu on $2{,}0\\,\\text{cm}$."
+        },
+        {
+          "value": 16.0,
+          "feedback": "Mittasit matkan rintamasta seinään. Aallonpituus on kahden rintaman väli, ei matka seinään."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** rintamat ovat $5 - 1 = 4$ ruudun päässä toisistaan. Yksi ruutu on $2{,}0\\,\\text{cm}$. Kysytään aallonpituus $\\lambda$.",
+        "**Periaate:** aallonpituus on kahden peräkkäisen aaltorintaman välinen matka.",
+        "**Sijoitus:** $\\lambda = 4 \\cdot 2{,}0\\,\\text{cm} = 8{,}0\\,\\text{cm}$.",
+        "**Järkevyys:** rako on $12\\,\\text{cm}$ leveä, eli suunnilleen aallonpituuden kokoinen. Siksi rintamat kaareutuvat raon takana."
+      ]
+    },
+    {
+      "id": "p-12",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "transfer"
+      ],
+      "min": 1,
+      "review": [
+        "fy5-11"
+      ],
+      "nimi": "Ääni oviaukon takana",
+      "kysymys": "Huoneessa soi musiikki. Kuuntelija seisoo oven sivulla seinän takana. Ovi on $0{,}90\\,\\text{m}$ leveä, ja äänen nopeus on $343\\,\\text{m/s}$. Kumpi ääni leviää voimakkaammin oven läpi huoneen sivuille?",
+      "choices": [
+        {
+          "text": "Korkea ääni $4000\\,\\text{Hz}$, koska korkea ääni on voimakkaampi.",
+          "feedback": "Korkean äänen aallonpituus on vain noin $8{,}6\\,\\text{cm}$. Se on paljon pienempi kuin ovi, joten ääni etenee lähes suoraan."
+        },
+        {
+          "text": "Molemmat yhtä paljon, koska äänen nopeus on sama.",
+          "feedback": "Aallonpituus ratkaisee, ei pelkkä nopeus. Eri taajuuksilla aallonpituus on eri."
+        },
+        {
+          "text": "Matala ääni $100\\,\\text{Hz}$, koska sen aallonpituus on noin $3{,}4\\,\\text{m}$ ja se on paljon oven leveyttä suurempi.",
+          "correct": true,
+          "feedback": "Oikein. Aalto taipuu eli diffraktoituu voimakkaasti, kun aukko on aallonpituuden kokoinen tai pienempi. Siksi matala ääni kuuluu oven sivulle."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** oven leveys on $0{,}90\\,\\text{m}$ ja $v = 343\\,\\text{m/s}$. Verrataan taajuuksia $100\\,\\text{Hz}$ ja $4000\\,\\text{Hz}$.",
+        "**Periaate:** aallonpituus on $\\lambda = \\dfrac{v}{f}$. Aalto taipuu voimakkaasti, kun aukko on aallonpituuden kokoinen tai pienempi.",
+        "**Päätelmä:** $\\lambda = \\dfrac{343\\,\\text{m/s}}{100\\,\\text{Hz}} \\approx 3{,}4\\,\\text{m}$ on paljon suurempi kuin ovi. Taajuudella $4000\\,\\text{Hz}$ aallonpituus on noin $8{,}6\\,\\text{cm}$ ja paljon pienempi. Matala ääni taipuu enemmän."
+      ]
+    },
+    {
+      "id": "p-13",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept"
+      ],
+      "min": 1,
+      "review": [
+        "fy5-11"
+      ],
+      "nimi": "Heijastuskulma",
+      "kysymys": "Ääni osuu tasaiseen seinään. Tulokulma on $35^\\circ$, kun se mitataan seinän normaalista. Normaali on viiva, joka on kohtisuorassa seinää vastaan. Mikä on heijastuskulma?",
+      "choices": [
+        {
+          "text": "$35^\\circ$ normaalista, koska heijastuskulma on yhtä suuri kuin tulokulma.",
+          "correct": true,
+          "feedback": "Oikein. Heijastuslain mukaan tulokulma ja heijastuskulma ovat yhtä suuret, kun ne mitataan normaalista."
+        },
+        {
+          "text": "$55^\\circ$ normaalista, koska kulmat laskettaisiin yhteen $90^\\circ$:ksi.",
+          "feedback": "Kulma $55^\\circ$ on kulma seinän pintaan. Heijastuslaissa kulmat mitataan normaalista, ja ne ovat yhtä suuret."
+        },
+        {
+          "text": "$70^\\circ$ normaalista, koska kulma tuplaantuu heijastuksessa.",
+          "feedback": "Kulma ei tuplaannu. Säde kääntyy yhteensä $70^\\circ$, mutta kulma normaaliin on silti $35^\\circ$."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** tulokulma on $\\alpha = 35^\\circ$ normaalista. Kysytään heijastuskulma $\\beta$.",
+        "**Periaate:** heijastuslain mukaan $\\alpha = \\beta$, kun molemmat kulmat mitataan normaalista.",
+        "**Päätelmä:** $\\beta = 35^\\circ$ normaalista. Kulma seinän pintaan on $55^\\circ$."
+      ]
+    },
+    {
+      "id": "p-14",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept"
+      ],
+      "min": 2,
+      "review": [
+        "fy5-12"
+      ],
+      "nimi": "Kaksi kaiutinta",
+      "kysymys": "Kaksi kaiutinta soittaa samaa ääntä samaan tahtiin (samassa vaiheessa). Pisteessä P toinen ääni on kulkenut matkan, joka on $1{,}5\\lambda$ pidempi kuin toisen. Mitä pisteessä P tapahtuu?",
+      "choices": [
+        {
+          "text": "Ääni vahvistuu, koska matkaero on yli yhden aallonpituuden.",
+          "feedback": "Ääni vahvistuu vain, kun matkaero on kokonainen määrä aallonpituuksia. Luku $1{,}5\\lambda$ ei ole sellainen."
+        },
+        {
+          "text": "Ääni heikkenee, koska $1{,}5\\lambda = \\left(1 + \\tfrac12\\right)\\lambda$.",
+          "correct": true,
+          "feedback": "Oikein. Kun matkaero on yksi ja puoli aallonpituutta, aallot ovat vastakkaisvaiheessa ja heikentävät toisiaan."
+        },
+        {
+          "text": "Ääni on yhtä voimakas kuin yhdellä kaiuttimella.",
+          "feedback": "Kun matkaero on $1{,}5\\lambda$, aallot vähentävät toisiaan. Ääni on hiljaisempi kuin yhdellä kaiuttimella."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** kaiuttimet soivat samassa vaiheessa ja matkaero on $\\Delta s = 1{,}5\\lambda$. Kysytään, vahvistuuko vai heikkeneekö ääni.",
+        "**Periaate:** ääni vahvistuu, kun $\\Delta s = n\\lambda$, ja heikkenee, kun $\\Delta s = \\left(n + \\tfrac12\\right)\\lambda$. Tässä $n = 0, 1, 2, \\ldots$",
+        "**Päätelmä:** $1{,}5\\lambda = \\left(1 + \\tfrac12\\right)\\lambda$, joten ääni heikkenee ($n = 1$). Aallot ovat pisteessä P vastakkaisvaiheessa."
+      ]
+    },
+    {
+      "id": "p-15",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "graph",
+        "math"
+      ],
+      "min": 2,
+      "review": [
+        "fy5-13"
+      ],
+      "figure": "fy5-13/kuvio-tehtava",
+      "nimi": "Seisova aalto narussa",
+      "kysymys": "Kuvassa $1{,}20\\,\\text{m}$ pitkässä narussa on seisova aalto. Siinä on neljä yhtä pitkää silmukkaa. Solmuja on viisi, päät mukaan lukien. Mikä on aallonpituus?",
+      "choices": [
+        {
+          "text": "$1{,}20\\,\\text{m}$, koska se on narun pituus.",
+          "feedback": "Naru on kaksi aallonpituutta pitkä. Neljä silmukkaa on kaksi täyttä aaltoa."
+        },
+        {
+          "text": "$0{,}30\\,\\text{m}$, koska se on yhden silmukan pituus.",
+          "feedback": "Yksi silmukka on vain puolet aallonpituudesta: $\\tfrac{\\lambda}{2} = 0{,}30\\,\\text{m}$."
+        },
+        {
+          "text": "$0{,}24\\,\\text{m}$, koska pituus jaetaan viidellä solmulla.",
+          "feedback": "Solmuja on viisi, mutta silmukoita on neljä. Yksi silmukka on $\\tfrac{\\lambda}{2}$."
+        },
+        {
+          "text": "$0{,}60\\,\\text{m}$, koska neljä silmukkaa on kaksi täyttä aaltoa.",
+          "correct": true,
+          "feedback": "Oikein. $L = 4 \\cdot \\tfrac{\\lambda}{2} = 2\\lambda$, joten $\\lambda = \\dfrac{1{,}20\\,\\text{m}}{2} = 0{,}60\\,\\text{m}$."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** narun pituus on $L = 1{,}20\\,\\text{m}$ ja silmukoita on neljä. Kysytään aallonpituus $\\lambda$.",
+        "**Periaate:** yksi silmukka eli väli solmusta solmuun on puolet aallonpituudesta, $\\tfrac{\\lambda}{2}$. Siis $L = n \\cdot \\tfrac{\\lambda}{2}$.",
+        "**Päätelmä:** $1{,}20\\,\\text{m} = 4 \\cdot \\tfrac{\\lambda}{2}$, joten $\\lambda = 0{,}60\\,\\text{m}$."
+      ]
+    },
+    {
+      "id": "p-16",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "graph",
+        "concept"
+      ],
+      "min": 2,
+      "review": [
+        "fy5-15",
+        "fy5-16"
+      ],
+      "figure": "fy5-16/scale-tehtava",
+      "nimi": "Ruohonleikkuri ja keskustelu",
+      "kysymys": "Kuvassa on tuttujen äänien voimakkuuksia desibeleinä: keskustelu on $60\\,\\text{dB}$ ja ruohonleikkuri $90\\,\\text{dB}$. Kuinka monta kertaa suurempi on ruohonleikkurin äänen intensiteetti kuin keskustelun?",
+      "choices": [
+        {
+          "text": "Kolme kertaa suurempi, koska $90 / 30 = 3$.",
+          "feedback": "Desibelit eivät lisäänny tavallisella tavalla. Tasojen jakolasku ei kerro intensiteettien suhdetta."
+        },
+        {
+          "text": "$30$ kertaa suurempi, koska tasoero on $30\\,\\text{dB}$.",
+          "feedback": "Joka $10\\,\\text{dB}$ tarkoittaa, että intensiteetti kasvaa kymmenkertaiseksi. Tasoero ei ole suoraan intensiteettien suhde."
+        },
+        {
+          "text": "$1000$ kertaa suurempi, koska $30\\,\\text{dB}$ on kolme kymmenkertaistusta.",
+          "correct": true,
+          "feedback": "Oikein. $30\\,\\text{dB}$ on kolme $10\\,\\text{dB}$:n askelta, ja $10 \\cdot 10 \\cdot 10 = 1000$."
+        },
+        {
+          "text": "$1{,}5$ kertaa suurempi, koska $90 / 60 = 1{,}5$.",
+          "feedback": "Desibelit eivät ole suoraan verrannollisia intensiteettiin. Tasojen suhde ei ole intensiteettien suhde."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** keskustelu on $60\\,\\text{dB}$ ja ruohonleikkuri $90\\,\\text{dB}$. Kysytään intensiteettien suhde.",
+        "**Periaate:** joka $10\\,\\text{dB}$ tarkoittaa kymmenkertaista intensiteettiä. Desibeliasteikko on logaritminen.",
+        "**Päätelmä:** tasoero on $30\\,\\text{dB}$, siis kolme kymmenkertaistusta: $10 \\cdot 10 \\cdot 10 = 1000$."
+      ]
+    },
+    {
+      "id": "p-17",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math",
+        "transfer"
+      ],
+      "min": 2,
+      "review": [
+        "fy5-17"
+      ],
+      "nimi": "Kaiku kalliosta",
+      "kysymys": "Huudat kalliota kohti ja kuulet kaiun $0{,}20\\,\\text{s}$ kuluttua. Äänen nopeus on $343\\,\\text{m/s}$. Kuinka kaukana kallio on?",
+      "answer": 34.3,
+      "unit": "m",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 68.6,
+          "feedback": "Matka on vain puolet tästä. Ääni kulkee kalliolle ja takaisin, joten kuljettu matka pitää jakaa kahdella."
+        },
+        {
+          "value": 1715.0,
+          "feedback": "Jaoit nopeuden ajalla. Kuljettu matka lasketaan kertomalla nopeus ja aika. Kallion etäisyys on puolet siitä."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** aika on $t = 0{,}20\\,\\text{s}$ ja nopeus $v = 343\\,\\text{m/s}$. Kysytään etäisyys $d$.",
+        "**Periaate:** ääni kulkee kalliolle ja takaisin. Kuljettu matka on kaksi kertaa etäisyys, joten $d = \\dfrac{vt}{2}$.",
+        "**Sijoitus:** $d = \\dfrac{343\\,\\text{m/s} \\cdot 0{,}20\\,\\text{s}}{2} = 34{,}3\\,\\text{m}$.",
+        "**Järkevyys:** ääni kulkee yhteensä $68{,}6\\,\\text{m}$. Se vie ajan $0{,}20\\,\\text{s}$ nopeudella $343\\,\\text{m/s}$."
+      ]
+    },
+    {
+      "id": "p-18",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "graph",
+        "concept"
+      ],
+      "min": 2,
+      "review": [
+        "fy5-14"
+      ],
+      "figure": "fy5-14/spektri-tehtava",
+      "nimi": "Äänen perustaajuus",
+      "kysymys": "Kuvassa on äänen taajuusspektri. Piikit ovat taajuuksilla $200\\,\\text{Hz}$, $400\\,\\text{Hz}$, $600\\,\\text{Hz}$, $800\\,\\text{Hz}$ ja $1000\\,\\text{Hz}$. Korkein piikki on kohdassa $400\\,\\text{Hz}$. Mikä on äänen perustaajuus eli alin taajuus, josta muut ovat monikertoja?",
+      "choices": [
+        {
+          "text": "$200\\,\\text{Hz}$, koska se on alin piikki.",
+          "correct": true,
+          "feedback": "Oikein. Perustaajuus on alin piikki. Muut piikit ovat sen monikertoja eli yläsäveliä."
+        },
+        {
+          "text": "$400\\,\\text{Hz}$, koska siinä on korkein piikki.",
+          "feedback": "Korkein piikki ei ole perustaajuus. Perustaajuus on alin piikki. Taajuus $400\\,\\text{Hz}$ on kaksi kertaa perustaajuus."
+        },
+        {
+          "text": "$1000\\,\\text{Hz}$, koska se on suurin taajuus.",
+          "feedback": "Suurin taajuus on ylin yläsävel. Perustaajuus on pienin."
+        },
+        {
+          "text": "$600\\,\\text{Hz}$, koska se on piikkien keskellä.",
+          "feedback": "Perustaajuus ei ole piikkien keskikohta. Se on alin taajuus, jonka monikertoja muut piikit ovat."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** piikit ovat taajuuksilla $200$, $400$, $600$, $800$ ja $1000\\,\\text{Hz}$. Kysytään perustaajuus.",
+        "**Periaate:** sävel koostuu perustaajuudesta ja sen monikerroista eli yläsävelistä. Perustaajuus on alin piikki.",
+        "**Päätelmä:** kaikki muut piikit ovat taajuuden $200\\,\\text{Hz}$ monikertoja, joten perustaajuus on $200\\,\\text{Hz}$."
+      ]
+    },
+    {
+      "id": "p-19",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "math"
+      ],
+      "min": 4,
+      "review": [
+        "fy5-8"
+      ],
+      "figure": "fy5-8/mittaus",
+      "nimi": "Jousen energia mittauksesta",
+      "kysymys": "Kuvaajassa on jousta venyttävä voima $F_\\text{v}$ venymän $x$ funktiona. Jouseen ripustettiin punnuksia. Viimeinen mittauspiste on kohdassa $x = 9{,}8\\,\\text{cm}$ ja $F_\\text{v} = 2{,}94\\,\\text{N}$. Laske, kuinka paljon energiaa jouseen on varastoitunut (potentiaalienergia) tällä venymällä.",
+      "answer": 0.14406,
+      "unit": "J",
+      "tolerance": 0.03,
+      "mistakes": [
+        {
+          "value": 0.28812,
+          "feedback": "Kerroin $\\tfrac12$ puuttuu. Jousen energia on kuvaajan kolmion pinta-ala, ja kolmion ala on puolet tulosta: $\\tfrac12 Fx$."
+        },
+        {
+          "value": 1.47,
+          "feedback": "Venymä ei ole toisessa potenssissa. Energian kaava on $E_\\text{p} = \\tfrac12 kx^2$, eli venymä kerrotaan itsellään."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** venymä on $x = 9{,}8\\,\\text{cm} = 0{,}098\\,\\text{m}$ ja voima $F = 2{,}94\\,\\text{N}$. Kysytään potentiaalienergia $E_\\text{p}$.",
+        "**Periaate ja ratkaisu symbolisesti:** ensin lasketaan jousivakio kaavalla $k = \\dfrac{F}{x}$. Sitten lasketaan energia kaavalla $E_\\text{p} = \\tfrac12 kx^2$.",
+        "**Sijoitus:** $k = \\dfrac{2{,}94\\,\\text{N}}{0{,}098\\,\\text{m}} = 30\\,\\text{N/m}$ ja $E_\\text{p} = \\tfrac12 \\cdot 30\\,\\text{N/m} \\cdot (0{,}098\\,\\text{m})^2 = 0{,}144\\,\\text{J}$.",
+        "**Järkevyys:** energia on kuvaajan kolmion ala $\\tfrac12 Fx \\approx 0{,}14\\,\\text{J}$. Se on pieni luku, ja jousi on kevyt."
+      ]
+    },
+    {
+      "id": "p-20",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "math",
+        "transfer"
+      ],
+      "min": 4,
+      "review": [
+        "fy5-17"
+      ],
+      "figure": "fy5-17/a-scan",
+      "nimi": "Rajapinnan syvyys ultraäänikuvassa",
+      "kysymys": "Kuvaajassa on reiden ultraäänikuvaus. Ultraäänipulssi lähtee hetkellä $0$, ja kaiut A, B ja C palaavat kuvaajan näyttämillä hetkillä. Äänen nopeus kudoksessa on $1540\\,\\text{m/s}$. Kuinka syvällä anturista on se rajapinta, joka tekee kaiun C?",
+      "answer": 6.93,
+      "unit": "cm",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 13.86,
+          "feedback": "Matka on liian pitkä. Pulssi kulkee rajapinnalle ja takaisin, joten syvyys on puolet kuljetusta matkasta."
+        },
+        {
+          "value": 3.85,
+          "feedback": "Luit väärän kaiun. Kaiku B palaa ajassa $50\\,\\mu\\text{s}$, ja se tulee lähempää. Kysytty kaiku C palaa ajassa $90\\,\\mu\\text{s}$."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvaajan lukeminen:** kaiku C palaa ajassa $t = 90\\,\\mu\\text{s} = 9{,}0 \\cdot 10^{-5}\\,\\text{s}$.",
+        "**Periaate ja ratkaisu symbolisesti:** pulssi kulkee rajapinnalle ja takaisin, joten matka on kaksinkertainen: $d = \\dfrac{vt}{2}$.",
+        "**Sijoitus:** $d = \\dfrac{1540\\,\\text{m/s} \\cdot 9{,}0 \\cdot 10^{-5}\\,\\text{s}}{2} = 0{,}0693\\,\\text{m} \\approx 6{,}9\\,\\text{cm}$.",
+        "**Järkevyys:** reisi on noin kymmenen senttimetriä paksu. Kaiun C jälkeen kuvaaja pysyy nollassa, joten C voi olla reiden toinen reuna."
+      ]
+    },
+    {
+      "id": "p-21",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "math"
+      ],
+      "min": 4,
+      "review": [
+        "fy5-9"
+      ],
+      "figure": "fy5-9/kuvaaja-k",
+      "nimi": "Jousivakio jaksonajasta",
+      "kysymys": "Kuvaajassa näkyy jousen varassa värähtelevän kappaleen paikka $x$ ajan funktiona. Kappaleen massa on $0{,}20\\,\\text{kg}$. Laske jousen jousivakio.",
+      "answer": 49.348022005446786,
+      "unit": "N/m",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 1.25,
+          "feedback": "Luku $4\\pi^2$ puuttuu. Kun $T = 2\\pi\\sqrt{m/k}$ ratkaistaan jousivakion suhteen, saadaan $k = 4\\pi^2 m / T^2$."
+        },
+        {
+          "value": 19.739208802178716,
+          "feedback": "Jaoit jaksonajalla, mutta jaksonaika pitää korottaa toiseen potenssiin. Oikea kaava on $k = 4\\pi^2 m / T^2$."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvaajan lukeminen:** huiput ovat ajoissa $0$, $0{,}40\\,\\text{s}$ ja $0{,}80\\,\\text{s}$. Jaksonaika on siis $T = 0{,}40\\,\\text{s}$.",
+        "**Periaate ja ratkaisu symbolisesti:** kaava on $T = 2\\pi\\sqrt{\\dfrac{m}{k}}$. Ratkaistaan siitä $k$: $k = \\dfrac{4\\pi^2 m}{T^2}$.",
+        "**Sijoitus:** $k = \\dfrac{4\\pi^2 \\cdot 0{,}20\\,\\text{kg}}{(0{,}40\\,\\text{s})^2} = 49\\,\\text{N/m}$.",
+        "**Järkevyys:** tarkistus: $T = 2\\pi\\sqrt{\\dfrac{0{,}20\\,\\text{kg}}{49\\,\\text{N/m}}} = 0{,}40\\,\\text{s}$. Sama kuin kuvaajassa."
+      ]
+    },
+    {
+      "id": "p-22",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "transfer"
+      ],
+      "min": 3,
+      "review": [
+        "fy5-15"
+      ],
+      "figure": "fy5-15/kuvaaja-tehtava",
+      "nimi": "Taso kauempana kaiuttimesta",
+      "kysymys": "Kuvaajassa näkyy pistemäisen kaiuttimen äänen taso (intensiteettitaso) etäisyyden funktiona. Heijastuksia ei ole. Merkityt pisteet ovat $2\\,\\text{m}$, $4\\,\\text{m}$ ja $8\\,\\text{m}$ etäisyydellä. Päättele taso $16\\,\\text{m}$ etäisyydellä.",
+      "answer": 62.0,
+      "unit": "dB",
+      "tolerance": 0.01,
+      "mistakes": [
+        {
+          "value": 56.0,
+          "feedback": "Vähensit $6\\,\\text{dB}$ kaksi kertaa. Matka $8\\,\\text{m}$ → $16\\,\\text{m}$ on vain yksi kaksinkertaistus, joten taso laskee vain kerran."
+        },
+        {
+          "value": 65.0,
+          "feedback": "Laskit $3\\,\\text{dB}$ kaksinkertaistusta kohti. Pistemäisellä lähteellä ääni leviää neliöön $r^2$ verrannollisesti, joten lasku on $6\\,\\text{dB}$."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvaajan lukeminen:** tasot ovat $80{,}0\\,\\text{dB}$, $74{,}0\\,\\text{dB}$ ja $68{,}0\\,\\text{dB}$. Aina kun etäisyys kaksinkertaistuu, taso laskee $6{,}0\\,\\text{dB}$.",
+        "**Periaate:** kun etäisyys kaksinkertaistuu, ääni leviää nelinkertaiselle alalle. Intensiteetti on silloin neljäsosa, ja taso laskee noin $6{,}0\\,\\text{dB}$.",
+        "**Sijoitus:** $16\\,\\text{m}$ on kaksinkertainen etäisyys verrattuna arvoon $8\\,\\text{m}$. Siis $L = 68{,}0\\,\\text{dB} - 6{,}0\\,\\text{dB} = 62{,}0\\,\\text{dB}$.",
+        "**Järkevyys:** taso laskee, kun mennään kauemmas. Lasku on aina yhtä suuri jokaisella kaksinkertaistuksella."
+      ]
+    },
+    {
+      "id": "p-23",
+      "tier": 2,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "transfer"
+      ],
+      "min": 3,
+      "review": [
+        "fy5-14"
+      ],
+      "nimi": "Ohiajava ambulanssi",
+      "kysymys": "Ambulanssin sireeni soi koko ajan samalla taajuudella. Ambulanssi ajaa tasaisella vauhdilla kuuntelijan ohi. Miten kuuntelijan kuulema sävel muuttuu, kun ambulanssi ohittaa hänet?",
+      "choices": [
+        {
+          "text": "Sävel pysyy samana, koska sireenin taajuus ei muutu.",
+          "feedback": "Sireeni lähettää koko ajan saman taajuuden. Lähteen liike kuitenkin muuttaa sen, kuinka tiheästi aallot saapuvat kuuntelijalle."
+        },
+        {
+          "text": "Sävel on korkeampi, kun ambulanssi tulee kohti, ja matalampi, kun se menee pois.",
+          "correct": true,
+          "feedback": "Oikein. Lähestyvän lähteen aallot ovat tiheämmässä, joten $f > f_0$. Loittonevan lähteen aallot ovat harvemmassa, joten $f < f_0$."
+        },
+        {
+          "text": "Sävel on matalampi, kun ambulanssi tulee kohti, ja korkeampi, kun se menee pois.",
+          "feedback": "Se on päinvastoin. Kun lähde tulee kohti, aallot ovat tiheämmässä ja kuultu taajuus on suurempi."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** sireenin taajuus $f_0$ on vakio. Ambulanssi ohittaa kuuntelijan. Kysytään, miten kuultu taajuus $f$ muuttuu.",
+        "**Periaate:** Dopplerin ilmiö. Lähestyvä lähde: $f = f_0\\,\\dfrac{v}{v - v_\\text{L}}$. Loittonevan lähteen: $f = f_0\\,\\dfrac{v}{v + v_\\text{L}}$.",
+        "**Päätelmä:** kun ambulanssi lähestyy, nimittäjä on pienempi kuin $v$, joten $f > f_0$. Kun se loittonee, nimittäjä on suurempi, joten $f < f_0$. Sävel laskee ohituksessa."
+      ]
+    },
+    {
+      "id": "p-24",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "math",
+        "transfer"
+      ],
+      "min": 5,
+      "review": [
+        "fy5-15"
+      ],
+      "nimi": "Kaiuttimen intensiteettitaso",
+      "kysymys": "Pieni kaiutin lähettää ääntä tasaisesti joka suuntaan. Äänen teho on $0{,}50\\,\\text{W}$, eikä heijastuksia ole. Laske intensiteettitaso kolmen metrin päässä, kun $I_0 = 1{,}0 \\cdot 10^{-12}\\,\\text{W/m}^2$.",
+      "answer": 96.45517630874596,
+      "unit": "dB",
+      "tolerance": 0.01,
+      "mistakes": [
+        {
+          "value": 101.22638885594259,
+          "feedback": "Pallon pinta-ala on $4\\pi r^2$, ei $4\\pi r$. Etäisyys pitää kertoa itsellään."
+        },
+        {
+          "value": 192.91035261749192,
+          "feedback": "Kerroin on $10$, ei $20$. Intensiteettitasolle on $L = 10\\lg(I/I_0)$."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $P = 0{,}50\\,\\text{W}$, $r = 3{,}0\\,\\text{m}$ ja $I_0 = 1{,}0 \\cdot 10^{-12}\\,\\text{W/m}^2$. Kysytään taso $L$.",
+        "**Periaate ja ratkaisu symbolisesti:** ensin lasketaan intensiteetti $I = \\dfrac{P}{4\\pi r^2}$. Sitten lasketaan taso $L = 10\\lg\\left(\\dfrac{I}{I_0}\\right)\\,\\text{dB}$.",
+        "**Sijoitus:** $I = \\dfrac{0{,}50\\,\\text{W}}{4\\pi \\cdot (3{,}0\\,\\text{m})^2} = 4{,}4 \\cdot 10^{-3}\\,\\text{W/m}^2$ ja $L = 10\\lg\\left(\\dfrac{4{,}4 \\cdot 10^{-3}}{1{,}0 \\cdot 10^{-12}}\\right)\\,\\text{dB} = 96\\,\\text{dB}$.",
+        "**Järkevyys:** $96\\,\\text{dB}$ on kova ääni. Se on lähellä rock-konserttia ($105\\,\\text{dB}$)."
+      ]
+    },
+    {
+      "id": "p-25",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "experiment"
+      ],
+      "min": 5,
+      "review": [
+        "fy5-12"
+      ],
+      "figure": "fy5-12/ruudukko-tehtava",
+      "nimi": "Hiljainen piste kahden kaiuttimen edessä",
+      "kysymys": "Kuvassa on kaksi kaiutinta S1 ja S2 sekä piste P. Ruudun sivu on $0{,}50\\,\\text{m}$. Kaiuttimet soivat samaa ääntä samaan tahtiin (samassa vaiheessa). Äänen nopeus on $343\\,\\text{m/s}$. Mikä on pienin taajuus, jolla pisteessä P ääni heikkenee?",
+      "answer": 343.0,
+      "unit": "Hz",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 686.0,
+          "feedback": "Käytit ehtoa $\\Delta s = \\lambda$. Se antaa vahvistuksen, ei heikennystä. Heikennykseen tarvitaan $\\Delta s = \\tfrac12\\lambda$."
+        },
+        {
+          "value": 1029.0,
+          "feedback": "Käytit ehtoa $\\Delta s = 1{,}5\\lambda$. Se on vasta toinen heikennys. Pienin taajuus tulee ehdosta $\\Delta s = \\tfrac12\\lambda$."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvaajan lukeminen:** matka $s_1 = 12$ ruutua $= 6{,}0\\,\\text{m}$. S2 on $5$ ruutua ylempänä, joten $s_2 = \\sqrt{12^2 + 5^2}$ ruutua $= 13$ ruutua $= 6{,}5\\,\\text{m}$.",
+        "**Periaate ja ratkaisu symbolisesti:** ääni heikkenee, kun $\\Delta s = \\left(n + \\tfrac12\\right)\\lambda$. Pienin taajuus on suurin aallonpituus. Silloin $n = 0$, $\\lambda = 2\\Delta s$ ja $f = \\dfrac{v}{\\lambda}$.",
+        "**Sijoitus:** $\\Delta s = 6{,}5\\,\\text{m} - 6{,}0\\,\\text{m} = 0{,}50\\,\\text{m}$, $\\lambda = 1{,}0\\,\\text{m}$ ja $f = \\dfrac{343\\,\\text{m/s}}{1{,}0\\,\\text{m}} = 343\\,\\text{Hz}$.",
+        "**Järkevyys:** tarkistus: $\\Delta s = \\tfrac12\\lambda = 0{,}50\\,\\text{m}$. Seuraava heikennys on taajuudella $1029\\,\\text{Hz}$."
+      ]
+    },
+    {
+      "id": "p-26",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "transfer"
+      ],
+      "min": 5,
+      "review": [
+        "fy5-17"
+      ],
+      "figure": "fy5-17/seismogrammi-ex",
+      "nimi": "Maanjäristyksen etäisyys",
+      "kysymys": "Kuvassa on seismogrammi. Sen aika-akseli alkaa tallennuksen alusta, ei järistyksen hetkestä. Pieni P-aalto alkaa ajassa $12\\,\\text{s}$ ja suurempi S-aalto ajassa $30\\,\\text{s}$. P-aallon nopeus on $6{,}0\\,\\text{km/s}$ ja S-aallon $3{,}5\\,\\text{km/s}$. Kuinka kaukana järistys oli asemasta?",
+      "answer": 151.2,
+      "unit": "km",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 108.0,
+          "feedback": "Kerroit aikaeron P-aallon nopeudella. Aikaero ei ole P-aallon kulkuaika. Se on P- ja S-aallon kulkuaikojen erotus."
+        },
+        {
+          "value": 63.0,
+          "feedback": "Kerroit aikaeron S-aallon nopeudella. Aikaero ei ole S-aallon kulkuaika. Se on kulkuaikojen erotus $\\dfrac{d}{v_\\text{S}} - \\dfrac{d}{v_\\text{P}}$."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvaajan lukeminen:** P alkaa ajassa $12\\,\\text{s}$ ja S ajassa $30\\,\\text{s}$. Aikaero on $\\Delta t = 18\\,\\text{s}$. Järistyksen hetkeä ei tiedetä, joten käytetään vain aikaeroa.",
+        "**Periaate ja ratkaisu symbolisesti:** S-aalto kulkee saman matkan $d$ hitaammin. Aikaero on $\\Delta t = \\dfrac{d}{v_\\text{S}} - \\dfrac{d}{v_\\text{P}}$. Ratkaistaan siitä $d$.",
+        "**Sijoitus:** $d = \\dfrac{18\\,\\text{s}}{\\dfrac{1}{3{,}5\\,\\text{km/s}} - \\dfrac{1}{6{,}0\\,\\text{km/s}}} = 151\\,\\text{km}$.",
+        "**Järkevyys:** P-aalto kulkee matkan ajassa $25\\,\\text{s}$ ja S-aalto ajassa $43\\,\\text{s}$. Aikaero on $18\\,\\text{s}$."
+      ]
+    },
+    {
+      "id": "p-27",
+      "tier": 2,
+      "kind": "choice",
+      "comp": [
+        "math",
+        "concept"
+      ],
+      "min": 5,
+      "review": [
+        "fy5-13"
+      ],
+      "nimi": "Toisesta päästä suljettu putki",
+      "kysymys": "Putken pituus on $0{,}30\\,\\text{m}$. Putken toinen pää on kiinni ja toinen auki. Äänen nopeus on $343\\,\\text{m/s}$. Mitkä ovat putken kaksi pienintä ominaistaajuutta?",
+      "choices": [
+        {
+          "text": "$286\\,\\text{Hz}$ ja $857\\,\\text{Hz}$",
+          "correct": true,
+          "feedback": "Oikein. Kun putki on toisesta päästä kiinni, $f_n = n \\cdot \\dfrac{v}{4L}$, ja $n$ on pariton: $n = 1, 3, 5, \\ldots$ Siis $f_1 = 286\\,\\text{Hz}$ ja $f_3 = 857\\,\\text{Hz}$."
+        },
+        {
+          "text": "$286\\,\\text{Hz}$ ja $572\\,\\text{Hz}$",
+          "feedback": "Taajuus $572\\,\\text{Hz}$ olisi $n = 2$. Kiinni olevalla putkella $n$ on aina pariton."
+        },
+        {
+          "text": "$572\\,\\text{Hz}$ ja $1143\\,\\text{Hz}$",
+          "feedback": "Nämä ovat putken taajuudet, kun molemmat päät ovat auki. Tässä toinen pää on kiinni, ja perustaajuus on $\\dfrac{v}{4L}$."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $L = 0{,}30\\,\\text{m}$. Toinen pää on kiinni. $v = 343\\,\\text{m/s}$. Kysytään kaksi pienintä ominaistaajuutta.",
+        "**Periaate:** toisesta päästä kiinni olevalle putkelle $f_n = n \\cdot \\dfrac{v}{4L}$, missä $n = 1, 3, 5, \\ldots$ Kiinni olevassa päässä on solmu ja auki olevassa päässä kupu.",
+        "**Päätelmä:** $f_1 = \\dfrac{343\\,\\text{m/s}}{4 \\cdot 0{,}30\\,\\text{m}} = 286\\,\\text{Hz}$ ja $f_3 = 3 f_1 = 857\\,\\text{Hz}$."
+      ]
+    },
+    {
+      "id": "p-28",
+      "tier": 2,
+      "kind": "choice",
+      "comp": [
+        "graph",
+        "experiment"
+      ],
+      "min": 4,
+      "review": [
+        "fy5-14"
+      ],
+      "figure": "fy5-14/huojunta-tehtava",
+      "nimi": "Huojunta kahdella ääniraudalla",
+      "kysymys": "Kaksi ääniraudaa soi yhtä aikaa. Mikrofonin kuvaajassa ääni on kovimmillaan ajoissa $0$, $0{,}25\\,\\text{s}$, $0{,}50\\,\\text{s}$ ja niin edelleen. Toisen ääniraudan taajuus on $440\\,\\text{Hz}$, ja toinen on korkeampi. Mikä on toisen ääniraudan taajuus?",
+      "choices": [
+        {
+          "text": "$442\\,\\text{Hz}$",
+          "feedback": "Ero $2\\,\\text{Hz}$ antaisi kaksi kovaa hetkeä sekunnissa. Kovat hetket olisivat $0{,}50\\,\\text{s}$:n päässä toisistaan."
+        },
+        {
+          "text": "$480\\,\\text{Hz}$",
+          "feedback": "Ero $40\\,\\text{Hz}$ antaisi $40$ kovaa hetkeä sekunnissa. Kuvaajassa niitä on vain neljä."
+        },
+        {
+          "text": "$444\\,\\text{Hz}$",
+          "correct": true,
+          "feedback": "Oikein. Kovat hetket ovat $0{,}25\\,\\text{s}$:n välein, joten huojuntataajuus on $4{,}0\\,\\text{Hz}$. Toinen taajuus on $440\\,\\text{Hz} + 4{,}0\\,\\text{Hz} = 444\\,\\text{Hz}$."
+        },
+        {
+          "text": "$220\\,\\text{Hz}$",
+          "feedback": "Tuo on matalampi kuin $440\\,\\text{Hz}$, vaikka toisen piti olla korkeampi. Ero olisi myös suuri, $220\\,\\text{Hz}$."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** kovat hetket ovat $0{,}25\\,\\text{s}$:n välein. $f_1 = 440\\,\\text{Hz}$ ja $f_2 > f_1$. Kysytään $f_2$.",
+        "**Periaate ja ratkaisu symbolisesti:** huojuntataajuus kertoo, montako kovaa hetkeä tulee sekunnissa: $f_\\text{H} = \\dfrac{1}{T_\\text{H}}$. Se on myös taajuuksien erotus $|f_1 - f_2|$.",
+        "**Sijoitus:** $f_\\text{H} = \\dfrac{1}{0{,}25\\,\\text{s}} = 4{,}0\\,\\text{Hz}$ ja $f_2 = 440\\,\\text{Hz} + 4{,}0\\,\\text{Hz} = 444\\,\\text{Hz}$.",
+        "**Järkevyys:** ero $4\\,\\text{Hz}$ on pieni. Ääni kuuluu yhtenä sävelenä, jonka voimakkuus vaihtelee hitaasti."
+      ]
+    }
+  ]
+}
