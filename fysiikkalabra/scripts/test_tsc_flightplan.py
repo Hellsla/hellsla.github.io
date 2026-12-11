@@ -28,7 +28,7 @@ live = {n for n, v in L.items() if v["status"] == "live"}
 
 expect("the lessons are exactly the page files of lessons/", set(L) == set(files) and len(files) == 16, (sorted(L), sorted(files)))
 expect("a lesson's state comes from its own file: live unless it says planned", all(L[n]["status"] == json.loads(p.read_text()).get("status", "live") for n, p in files.items()))
-expect("the live lessons are 1 and 3-16, lesson 2 is planned", live == {1} | set(range(3, 17)) and planned == {2}, (sorted(live), sorted(planned)))
+expect("all 16 lessons are live (lesson 2 included; a planned one would say so in its own file)", live == set(range(1, 17)) and not planned, (sorted(live), sorted(planned)))
 expect("every lesson belongs to a phase, from the Flight Plan block only", all(v["phase"] for v in L.values()) and jaksot.validate_pages(J) == [], jaksot.validate_pages(J))
 hand = [(b.get("id"), c.get("href")) for p in d["pages"] if jaksot.lesson_number(p["file"]) is None for b in p["blocks"] for c in (b.get("cards") or []) if re.search(r"-lesson-\d+\.html", c.get("href") or "")]
 expect("no card of jakso.json has a hand-written link to a lesson (cards name the lesson number, the link comes from lessons/)", not hand, hand)
@@ -41,11 +41,10 @@ def flipped(n, status):
     return c
 base_track = jaksot._track(d, jaksot.track_block(d))
 c5 = flipped(5, "planned"); t5 = jaksot._track(c5, jaksot.track_block(c5))
-expect("lesson 5 planned: its card has no link and says Planned, the others are as before", "transatlantic-lesson-5.html" not in t5 and t5.count('fp-planned') == 2 and t5.count('href="transatlantic-lesson-') == base_track.count('href="transatlantic-lesson-') - 1)
+expect("lesson 5 planned: its card has no link and says Planned, the others are as before", "transatlantic-lesson-5.html" not in t5 and t5.count('fp-planned') == 1 and t5.count('href="transatlantic-lesson-') == base_track.count('href="transatlantic-lesson-') - 1)
 expect("lesson 5 planned: the pager of lesson 4 and 6 skip it", jaksot.live_neighbours(c5, 4)[1]["n"] == 6 and jaksot.live_neighbours(c5, 6)[0]["n"] == 4)
-c2 = flipped(2, "live"); t2 = jaksot._track(c2, jaksot.track_block(c2))
-expect("lesson 2 live: it gets its link and lesson 1's next is lesson 2 (one word in lessons/lesson-02.json)", 'href="transatlantic-lesson-2.html"' in t2 and jaksot.live_neighbours(c2, 1)[1]["n"] == 2)
-expect("previous/next chain: 1 has no previous, 16 no next, 3 follows 1", jaksot.live_neighbours(d, 1)[0] is None and jaksot.live_neighbours(d, 16)[1] is None and jaksot.live_neighbours(d, 1)[1]["n"] == 3 and jaksot.live_neighbours(d, 3)[0]["n"] == 1)
+expect("lesson 2 is linked from the Flight Plan and lesson 1's next is lesson 2", 'href="transatlantic-lesson-2.html"' in base_track and jaksot.live_neighbours(d, 1)[1]["n"] == 2)
+expect("previous/next chain: 1 has no previous, 16 no next, 2 follows 1 and 3 follows 2", jaksot.live_neighbours(d, 1)[0] is None and jaksot.live_neighbours(d, 16)[1] is None and jaksot.live_neighbours(d, 1)[1]["n"] == 2 and jaksot.live_neighbours(d, 3)[0]["n"] == 2)
 bad = copy.deepcopy(d); bad["pages"][1]["blocks"][0]["phases"][1]["lessons"] = [7, 9]
 expect("a gap between phases is an error", any("do not follow" in e for e in jaksot._track_problems(bad, jaksot.track_block(bad), "t")))
 bad2 = copy.deepcopy(d); bad2["pages"] = [p for p in bad2["pages"] if jaksot.lesson_number(p["file"]) != 16]
@@ -65,10 +64,12 @@ expect("no dead link on a TSC page: every internal href is a built page and ever
 fp = jaksot.track_file(d)
 track_links = re.findall(r'<li class="fp-card"><a href="([^"]+)"', pages[fp][1])
 expect("the Flight Plan links every live lesson once and no planned one", sorted(track_links) == sorted(L[n]["file"] for n in live), track_links)
-expect("the Flight Plan shows lesson 2 as planned, without a link", pages[fp][1].count('fp-card fp-planned') == 1 and 'transatlantic-lesson-2.html' not in pages[fp][1])
+expect("the Flight Plan has no planned card while every lesson is live", pages[fp][1].count('fp-card fp-planned') == 0 and "fp-card-state" not in pages[fp][1])
 card = re.search(r'<li class="fp-card"><a href="[^"]+">(.*?)</a></li>', pages[fp][1]).group(1)
-expect("an open lesson card has the number, title and question and no state chip; a planned one has the chip", all(c in card for c in ("fp-card-n", "fp-card-t", "fp-card-q")) and "fp-card-state" not in card and "Lesson 1" in card and pages[fp][1].count("fp-card-state") == 1)
-expect("the Mission Control cards link only live lessons: the planned one has no link", 'transatlantic-lesson-2.html' not in pages["TSC.html"][1] and 'transatlantic-lesson-1.html' in pages["TSC.html"][1])
+expect("an open lesson card has the number, title and question and no state chip; a planned one has the chip", all(c in card for c in ("fp-card-n", "fp-card-t", "fp-card-q")) and "fp-card-state" not in card and "Lesson 1" in card and t5.count("fp-card-state") == 1)
+expect("the Mission Control cards link lessons 1 and 2, from lessons/", all(f'transatlantic-lesson-{n}.html' in pages["TSC.html"][1] for n in (1, 2)))
+c9 = flipped(2, "planned"); tc = jaksot._block(J, c9, next(b for b in c9["pages"][0]["blocks"] if b.get("id") == "next"), "fi")
+expect("a Mission Control card of a planned lesson has no link", 'transatlantic-lesson-2.html' not in tc and 'transatlantic-lesson-1.html' in tc)
 menu_names = {f: re.findall(r'<nav class="ahjo-nav kr-nav"[^>]*><ul>(.*?)</ul>', b, re.S) for f, (t, b) in pages.items()}
 want = ["Mission Control", "Flight Plan", "Mission Projects", "Book Club"]
 expect("the menu of every TSC page is Mission Control, Flight Plan, Mission Projects, Book Club (Mission Log joins when its page exists)",
@@ -80,7 +81,7 @@ expect("every lesson page has a pager with the way back to the Flight Plan", all
 def pager_targets(n): return re.findall(r'<a rel="(prev|next)"[^>]*href="([^"]+)"', pg[n].group(0))
 sane = all(dict(pager_targets(n)).get("prev") == (L[p["n"]]["file"] if (p := jaksot.live_neighbours(d, n)[0]) else None) and dict(pager_targets(n)).get("next") == (L[q["n"]]["file"] if (q := jaksot.live_neighbours(d, n)[1]) else None) for n in L)
 expect("the pager of every lesson page goes to the live neighbours only (never to a planned lesson)", sane)
-expect("lesson 2's page has a pager and lesson 1 and 3 point to each other past it", dict(pager_targets(1)).get("next") == "transatlantic-lesson-3.html" and dict(pager_targets(3)).get("prev") == "transatlantic-lesson-1.html")
+expect("the pager runs through lesson 2: 1 -> 2 -> 3", dict(pager_targets(1)).get("next") == "transatlantic-lesson-2.html" and dict(pager_targets(2)).get("prev") == "transatlantic-lesson-1.html" and dict(pager_targets(2)).get("next") == "transatlantic-lesson-3.html")
 track_html = "".join(pages[fp][1] + "".join(pg[n].group(0) for n in L))
 expect("the track and pager have no script, form, storage or tracking", not re.search(r"<script|<form|<input|localStorage|analytics|gtag", track_html))
 

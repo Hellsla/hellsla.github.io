@@ -23,7 +23,13 @@ Jaettu muutos (`scripts/jaksot.py`, `templates/site.css`, `.github/workflows/`),
    ruudun sisällä, ≥ 40 px, osoittavat rakennettuun sivuun ja ankkuriin, suunniteltua lessonia ei linkitetä) `checks-2`-työssä.
    Paikallisesti: 20 sivua × 5 leveyttä, ei löydöksiä.
 
-## Huomio koordinaattorille / opettajalle
+## Lesson 2 (koordinaattorin vahvistus)
+
+Lesson 2 on julkaistu ja kuuluu jaksoon: kaikki 16 lessonia ovat avoimia, Flight Plan -kortit, rata ja edellinen/seuraava linkittävät ne
+kaikki. (Toimeksiannon "1 ja 3–16" koski vain Stage 3 -uusintatyötä.) Tila `"status": "planned"` jää mekanismiksi tulevalle lessonille.
+Alla oleva alkuperäinen huomio on historiaa.
+
+## Alkuperäinen huomio (vanhentunut)
 
 - **Lesson 2 on merkitty suunnitelluksi toimeksiannon mukaan** (`lessons/lesson-02.json` `"status": "planned"`): ei korttilinkkiä
   (Flight Plan, Mission Control), ei valikossa, edellinen/seuraava ohittaa sen. Sivu `transatlantic-lesson-2.html` rakennetaan silti
