@@ -304,7 +304,7 @@ button:hover{filter:brightness(.975)}
 .wheel-actions .primary{background:var(--navy);color:#fff}
 button:disabled{opacity:.5;cursor:default;filter:none}
 .wheel-set{display:flex;flex-direction:column;gap:12px;min-width:0}
-.wheel-tabs{display:flex;gap:6px}
+.wheel-tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px}
 .wheel-tabs button{flex:1;padding:10px 14px;font-size:17px;min-height:44px;border:2px solid var(--navy);background:#fff}
 .wheel-tabs button[aria-pressed="true"]{background:var(--navy);color:#fff}
 .wheel-names{width:100%;min-height:150px;height:min(280px,32cqh);resize:vertical;border:2px solid var(--navy);border-radius:14px;padding:10px 12px;font:600 18px/1.35 "Work Sans",Arial,sans-serif;color:var(--navy);background:#fff;cursor:text;touch-action:auto}
@@ -323,6 +323,10 @@ button:disabled{opacity:.5;cursor:default;filter:none}
 .wheel-ok{font-weight:800;color:var(--navy)}
 .wheel-hint:empty{display:none}
 .wheel-tabs button{font-size:16px;padding:10px 6px}
+.wheel-both .wheel-names{min-height:90px;height:min(130px,16cqh)}
+.wr-name{display:block;font-weight:900}
+.wr-q{display:block;font-size:.5em;font-weight:800;line-height:1.2;margin-top:.3em}
+.wheel-big .wr-q{font-size:.6em}
 .wheel-sec{background:#fff;border:2px solid var(--navy)}
 .wheel-snd{display:inline-flex;align-items:center;gap:10px}
 .wheel-sec.wheel-snd[data-on="true"]{background:var(--navy);color:#fff}
@@ -539,6 +543,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
             <button type="button" id="wheelTabNames" data-wmode="names" aria-pressed="false">Nimet</button>
             <button type="button" id="wheelTabNums" data-wmode="numbers" aria-pressed="true">Numerot</button>
             <button type="button" id="wheelTabQ" data-wmode="questions" aria-pressed="false">Kysymykset</button>
+            <button type="button" id="wheelTabB" data-wmode="both" aria-pressed="false">Nimi + kysymys</button>
           </div>
           <div id="wheelNamesPane">
             <textarea class="wheel-names" id="wheelNames" aria-label="Nimilista, yksi nimi per rivi" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-noi18n></textarea>
@@ -727,6 +732,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     "Arvonnan tyyppi": "Type of draw",
     "Nimet": "Names",
     "Kysymykset": "Questions",
+    "Nimi + kysymys": "Name + question",
     "Näytä isona": "Show large",
     "✕ Sulje": "✕ Close",
     "Kysymyslista, yksi kysymys per rivi": "Question list, one question per line",
@@ -1923,7 +1929,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
 
     const el = {
       main: $('#wheelSvg'), svg: $('#wheelSvg'), rot: $('#wheelRot'), result: $('#wheelResult'), note: $('#wheelNote'),
-      spin: $('#wheelSpin'), reset: $('#wheelReset'), tabN: $('#wheelTabNames'), tabM: $('#wheelTabNums'), tabQ: $('#wheelTabQ'),
+      spin: $('#wheelSpin'), reset: $('#wheelReset'), tabN: $('#wheelTabNames'), tabM: $('#wheelTabNums'), tabQ: $('#wheelTabQ'), tabB: $('#wheelTabB'),
       qPane: $('#wheelQPane'), questions: $('#wheelQuestions'), clearQ: $('#wheelClearQ'), big: $('#wheelBig'), snd: $('#wheelSound'), sndTxt: $('#wheelSoundTxt'), waves: $('#wheelWaves'), mute: $('#wheelMute'), bigClose: $('#wheelBigClose'), card: $('#wheel'),
       namesPane: $('#wheelNamesPane'), numsPane: $('#wheelNumsPane'), names: $('#wheelNames'), clearNames: $('#wheelClearNames'),
       pasteNote: $('#wheelPasteNote'), max: $('#wheelMax'), nums: $('#wheelNums'), allNums: $('#wheelAllNums'), remove: $('#wheelRemove'), hist: $('#wheelHist')
@@ -1932,10 +1938,11 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     const NS = 'http://www.w3.org/2000/svg';
     // questions: the wheel shows the question numbers (1, 2, 3 …, as in the list), the text appears as the result; a drawn
     // question is left out by its number, so the numbers on the wheel stay the ones in the list
+    const questionPool = () => parseLines(el.questions.value).map((x, i) => ({label: String(i + 1), n: i + 1, text: x.label.replace(/^\d+\s*[.)]\s+/, '') || x.label})).filter(q => !W.usedQ.has(q.n));
     const pool = () => W.mode === 'numbers'
       ? Array.from({length: W.max}, (_, i) => i + 1).filter(n => !W.off.has(n) && !W.usedNums.has(n)).map(n => ({label: String(n), n}))
       : W.mode === 'questions'
-        ? parseLines(el.questions.value).map((x, i) => ({label: String(i + 1), n: i + 1, text: x.label.replace(/^\d+\s*[.)]\s+/, '') || x.label})) /* a list that is already numbered ("1. …", "2) …") is not numbered twice */.filter(q => !W.usedQ.has(q.n))
+        ? questionPool()   // a list that is already numbered ("1. …", "2) …") is not numbered twice
         : parseLines(el.names.value);
 
     const pt = (r, deg) => [r * Math.sin(deg * Math.PI / 180), -r * Math.cos(deg * Math.PI / 180)];
@@ -2022,18 +2029,22 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     }
     function render(){
       const items = pool();
-      const nm = W.mode === 'names', qm = W.mode === 'questions';
-      el.tabN.setAttribute('aria-pressed', String(nm)); el.tabM.setAttribute('aria-pressed', String(W.mode === 'numbers')); el.tabQ.setAttribute('aria-pressed', String(qm));
+      const bm = W.mode === 'both', nm = W.mode === 'names' || bm, qm = W.mode === 'questions' || bm;   // Nimi + kysymys: both lists at once
+      el.tabN.setAttribute('aria-pressed', String(W.mode === 'names')); el.tabM.setAttribute('aria-pressed', String(W.mode === 'numbers')); el.tabQ.setAttribute('aria-pressed', String(W.mode === 'questions')); el.tabB.setAttribute('aria-pressed', String(bm));
       el.namesPane.classList.toggle('wheel-hidden', !nm); el.numsPane.classList.toggle('wheel-hidden', W.mode !== 'numbers'); el.qPane.classList.toggle('wheel-hidden', !qm);
+      el.card.classList.toggle('wheel-both', bm);
       el.remove.checked = W.remove;
       el.spin.disabled = W.busy || items.length === 0;
       el.reset.disabled = W.busy;
       el.names.readOnly = W.busy; el.clearNames.disabled = W.busy; el.questions.readOnly = W.busy; el.clearQ.disabled = W.busy;
-      el.max.disabled = W.busy; el.allNums.disabled = W.busy; el.remove.disabled = W.busy; el.tabN.disabled = el.tabM.disabled = el.tabQ.disabled = W.busy;
-      const shown = (!W.busy && W.result) ? (W.result.text !== undefined ? `${W.result.n}. ${W.result.text}` : W.result.label) : '?';
-      el.result.textContent = shown;
-      el.result.classList.toggle('long', W.mode !== 'questions' && !!(W.result && W.result.label.length > 16));
-      el.result.classList.toggle('fit', W.mode === 'questions');
+      el.max.disabled = W.busy; el.allNums.disabled = W.busy; el.remove.disabled = W.busy; el.tabN.disabled = el.tabM.disabled = el.tabQ.disabled = el.tabB.disabled = W.busy;
+      el.result.textContent = '';
+      if (!W.busy && W.result && W.result.q){   // name + question: the name large, the question under it
+        const a = document.createElement('span'), b = document.createElement('span'); a.className = 'wr-name'; b.className = 'wr-q';
+        a.textContent = W.result.label; b.textContent = W.result.q.text; el.result.append(a, b);
+      } else el.result.textContent = (!W.busy && W.result) ? (W.result.text !== undefined ? `${W.result.n}. ${W.result.text}` : W.result.label) : '?';
+      el.result.classList.toggle('long', W.mode !== 'questions' && !(W.result && W.result.q) && !!(W.result && W.result.label.length > 16));
+      el.result.classList.toggle('fit', W.mode === 'questions' || !!(W.result && W.result.q));
       fitResult();
       el.note.textContent = W.busy ? '' : (items.length === 0 ? t(W.history.length ? 'Kaikki on arvottu' : 'Lista on tyhjä') : '');
       el.names.placeholder = `${t('Opiskelija')} 1\n${t('Opiskelija')} 2\n${t('Opiskelija')} 3\n…`;
@@ -2058,13 +2069,14 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     function refresh(){ redraw(); render(); }
 
     function finishSpin(winner, poolIdx){
-      W.busy = false; W.result = winner; W.winIdx = poolIdx; W.history.push(winner.label);
+      W.busy = false; W.result = winner; W.winIdx = poolIdx; W.history.push(winner.q ? `${winner.label} (${winner.q.n})` : winner.label);
       redraw(); render();
       if (W.remove){
         W.pending = {fn: () => {
           if (W.mode === 'numbers') W.usedNums.add(winner.n);
           else if (W.mode === 'questions') W.usedQ.add(winner.n);
           else {
+            if (winner.q) W.usedQ.add(winner.q.n);
             const lines = el.names.value.split(/\r?\n/); lines.splice(winner.line, 1); el.names.value = lines.join('\n');
             W.removed.push(winner.label);
           }
@@ -2077,6 +2089,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       flush();
       const items = pool(); if (!items.length){ render(); return; }
       const i = randInt(items.length), winner = items[i];
+      if (W.mode === 'both'){ const qp = questionPool(); winner.q = qp.length ? qp[randInt(qp.length)] : null; } // one more independent draw for the question
       const seg = 360 / items.length;
       const phi = (i + .5) * seg + (randUnit() - .5) * .8 * seg; // somewhere inside the middle of the slice
       const cur = W.rot % 360;
@@ -2110,10 +2123,10 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
 
     el.spin.addEventListener('click', spin);
     el.reset.addEventListener('click', reset);
-    [el.tabN, el.tabM, el.tabQ].forEach(b => b.addEventListener('click', () => {
+    [el.tabN, el.tabM, el.tabQ, el.tabB].forEach(b => b.addEventListener('click', () => {
       if (W.busy || W.mode === b.dataset.wmode) return;
       flush(); W.mode = b.dataset.wmode; W.history = []; W.result = null; W.winIdx = -1; W.rot = 0; save(); refresh();
-      (W.mode === 'names' ? el.names : W.mode === 'questions' ? el.questions : el.max).focus();
+      (W.mode === 'names' || W.mode === 'both' ? el.names : W.mode === 'questions' ? el.questions : el.max).focus();
     }));
     let pasted = 0; // how many names the last paste added (the count only, never a name)
     function showPasteNote(){ el.pasteNote.textContent = pasted ? `${pasted} ${t(pasted === 1 ? 'nimi lisätty' : 'nimeä lisätty')}, ${t('muodossa')} ${t('Etunimi')} S` : ''; }

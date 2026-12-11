@@ -21,6 +21,8 @@ In a browser:
   - Näytä isona: covers the screen, Pyöräytä / Sulje visible, settings hidden, Esc and Sulje close it, Tab stays inside, focus returns
   - sound (Web Audio, stubbed): button toggles and says its state, default on, remembered, no AudioContext before the Spin click,
     none when off or with reduced motion, no files, no network, no errors
+  - Nimi + kysymys: one spin draws a name (wheel) and a question (independent crypto draw); both lists pasted, names converted to
+    Etunimi S; removal applies to both; Nollaa restores both; no question left: the name alone; the large view shows both; nothing stored
   - 390 px wide: the card fits the screen, the buttons are at least 40 px high, nothing sticks out
 Exit status 1 on any failure."""
 import os, pathlib, sys
@@ -448,6 +450,67 @@ with sync_playwright() as pw:
     check(seen.get("1") == "1. Kysymys A?" and seen.get("2") == "2. Kysymys B?", f"numbered lines are not numbered twice ({seen.get('1')!r}, {seen.get('2')!r})")
     check(seen.get("3") == "3. 3.Kysymys C?" and seen.get("4") == "4. 42 on vastaus: Kysymys D?" and seen.get("5") == "5. 5.", f"only 'number + dot/paren + space' is removed ({seen.get('3')!r}, {seen.get('4')!r}, {seen.get('5')!r})")
     ctx.close()
+
+
+    # ---- Nimi + kysymys: one spin draws a name and a question (made-up names and questions only) -----------
+    for (w, h, tag) in ((1280, 720, "leveä"), (390, 800, "puhelin")):
+        ctx, page, reqs, errs = open_page(br, width=w, height=h, reduced=True, touch=(w < 500))
+        open_wheel(page); reqs.clear()
+        page.click("#wheelTabB")
+        check(page.get_attribute("#wheelTabB", "aria-pressed") == "true" and page.is_visible("#wheelNames") and page.is_visible("#wheelQuestions"), f"{tag}: Nimi + kysymys shows both lists")
+        tabs = page.evaluate("[...document.querySelectorAll('#wheel .wheel-tabs button')].map(b => { const r = b.getBoundingClientRect(); const c = document.getElementById('wheel').getBoundingClientRect(); return [r.height >= 40, r.left >= c.left - 1 && r.right <= c.right + 1]; })")
+        check(len(tabs) == 4 and all(a and b for a, b in tabs), f"{tag}: the four tabs fit inside the card, each at least 40 px high")
+        check(page.is_disabled("#wheelSpin"), f"{tag}: no names: spin is disabled")
+        page.evaluate("""t => { const ta = document.getElementById('wheelNames'); const dt = new DataTransfer(); dt.setData('text', t);
+          ta.dispatchEvent(new ClipboardEvent('paste', {clipboardData: dt, bubbles: true, cancelable: true})); }""",
+          "1\t[Esimerkki Opiskelija](https://example.invalid/s/1)\t[26-1X](https://example.invalid/c/1)\t\n2\t[Testi Henkilö](https://example.invalid/s/2)\t[26-1X](https://example.invalid/c/1)\t\n3\t[Malli Kolmas](https://example.invalid/s/3)\t[26-1X](https://example.invalid/c/1)\t")
+        check(page.input_value("#wheelNames").split("\n") == ["Opiskelija E", "Henkilö T", "Kolmas M"], f"{tag}: the class list is converted to Etunimi S in this mode too")
+        page.fill("#wheelQuestions", "Kysymys 1?\nKysymys 2?\nKysymys 3?")
+        check(page.locator("#wheelSvg .wheel-seg[data-i]").count() == 3 and page.evaluate("[...document.querySelectorAll('#wheelSvg .wheel-label')].map(e => e.textContent.slice(0, 5))") != ["1", "2", "3"], f"{tag}: the wheel carries the names")
+        names, qs = set(), set()
+        for _ in range(80):
+            page.click("#wheelSpin")
+            nm = page.inner_text("#wheelResult .wr-name"); q = page.inner_text("#wheelResult .wr-q")
+            names.add(nm); qs.add(q)
+        check(names == {"Opiskelija E", "Henkilö T", "Kolmas M"} and qs == {"Kysymys 1?", "Kysymys 2?", "Kysymys 3?"}, f"{tag}: every name and every question comes up ({sorted(names)}, {sorted(qs)})")
+        fits = page.evaluate("(() => { const r = document.getElementById('wheelResult'); return r.scrollHeight <= r.clientHeight + 1 && r.scrollWidth <= r.clientWidth + 1; })()")
+        check(fits, f"{tag}: the name and the question fit in the result")
+        # remove: every name and every question once; the 4th spin (no names left) is impossible, so use 3 + 3
+        page.check("#wheelRemove"); page.click("#wheelReset")
+        pairs = []
+        for k in range(3):
+            page.click("#wheelSpin"); pairs.append((page.inner_text("#wheelResult .wr-name"), page.inner_text("#wheelResult .wr-q")))
+            page.wait_for_function("document.getElementById('wheelNames').value.split('\\n').filter(Boolean).length === %d" % (2 - k), timeout=4000)
+        check(sorted(p[0] for p in pairs) == ["Henkilö T", "Kolmas M", "Opiskelija E"] and sorted(p[1] for p in pairs) == ["Kysymys 1?", "Kysymys 2?", "Kysymys 3?"], f"{tag}: with removal each name and each question comes exactly once ({pairs})")
+        check(page.is_disabled("#wheelSpin") and "arvottu" in page.inner_text("#wheelNote"), f"{tag}: all drawn: spin disabled, the note says so")
+        page.click("#wheelReset")
+        check(sorted(page.input_value("#wheelNames").split("\n")) == ["Henkilö T", "Kolmas M", "Opiskelija E"] and not page.is_disabled("#wheelSpin"), f"{tag}: Nollaa brings both lists back")
+        # more names than questions: the spin that has no question left shows the name alone
+        page.fill("#wheelNames", "Opiskelija A\nOpiskelija B"); page.fill("#wheelQuestions", "Kysymys 1?")
+        page.click("#wheelSpin")
+        page.click("#wheelSpin")
+        check(page.locator("#wheelResult .wr-q").count() == 0 and page.inner_text("#wheelResult").startswith("Opiskelija "), f"{tag}: no question left: the name alone")
+        page.fill("#wheelNames", "\n".join(f"Opiskelija {i}" for i in range(1, 7))); page.fill("#wheelQuestions", "Kysymys 1: Selitä omin sanoin, miksi kappale jatkaa liikettään ilman ulkoista voimaa?\nKysymys 2: Mikä on kiihtyvyyden yksikkö?")
+        page.uncheck("#wheelRemove"); page.click("#wheelSpin")
+        if SHOTS:
+            os.makedirs(SHOTS, exist_ok=True); page.evaluate("document.querySelector('.wheel-body').scrollTop = 0")
+            page.screenshot(path=os.path.join(SHOTS, f"onnenpyora-{w}-nimi-kysymys.png"))
+        # the large view
+        page.click("#wheelBig")
+        inside = page.evaluate("""() => ['wheelResult', 'wheelSpin', 'wheelBigClose'].map(id => { const r = document.getElementById(id).getBoundingClientRect();
+            return [id, r.left >= -1 && r.top >= -1 && r.right <= innerWidth + 1 && r.bottom <= innerHeight + 1]; }).filter(x => !x[1]).map(x => x[0])""")
+        check(inside == [] and page.locator("#wheelResult .wr-name").count() == 1 and page.locator("#wheelResult .wr-q").count() == 1, f"{tag}: the large view shows the name and the question inside the screen ({inside})")
+        page.click("#wheelSpin"); page.wait_for_timeout(100)
+        check(page.locator("#wheelResult .wr-name").count() == 1 and page.locator("#wheelResult .wr-q").count() == 1, f"{tag}: spinning in the large view draws both")
+        if SHOTS: page.screenshot(path=os.path.join(SHOTS, f"onnenpyora-{w}-nimi-kysymys-isona.png"))
+        page.keyboard.press("Escape")
+        page.click("#langBtn")
+        check(page.inner_text("#wheelTabB") == "Name + question", f"{tag}: English tab text")
+        held = page.evaluate("() => JSON.stringify([{...localStorage}, {...sessionStorage}, document.cookie])")
+        check(not any(x in held for x in ("Opiskelija", "Henkilö", "Kolmas", "Kysymys", "example.invalid")), f"{tag}: no name or question in localStorage, sessionStorage or cookies")
+        check(reqs == [], f"{tag}: no network request")
+        check(not errs, f"{tag}: no page errors: " + "; ".join(errs))
+        ctx.close()
 
     # ---- real animation, keyboard -------------------------------------------
     ctx, page, reqs, errs = open_page(br)
