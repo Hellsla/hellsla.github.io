@@ -33,3 +33,11 @@ lähdemerkinnällä. "Suunnitteilla"-huomautus tulee heron alle (ei ensimmäisen
 ## Kuvat
 
 `mission-control-{360,390,768,1280,1440}-top.png`, `mission-control-{390,1280}-full.png`.
+
+## Katselmoinnit (2026-12-11)
+
+Visuaalinen: PASS (ei kriittisiä/major; `review-visual.md`). Pedagoginen: PASS (ei esteitä, 3 major; `review-pedagogy.md`).
+Tehty: tavutus pois hero-lauseesta, lähderivin sisennys, väli heron ja huomautuksen välillä, "Begin with lesson 1." (kuvat päivitetty).
+Ei tehty (koordinaattorin/opettajan päätettäväksi): työpajalohkon siirto "what you will make" -lohkon jälkeen (toimeksiannon järjestys on hero, luvut, nelikortti, työpajat);
+"Facts"-rivi (alkamisaika, opintopisteet, arviointi, englannin taso, ilmoittautuminen: tietoja ei ole lähteessä, eikä lupauksia kirjata); heron lauseen "together with students from Orlando"
+ja kumppanilistan sanamuodon pehmennys (opettajan hyväksymä teksti); toiston vähentäminen (`about` + `create` yhteen); heron painike; "12 projects" -luvun sanamuoto.
