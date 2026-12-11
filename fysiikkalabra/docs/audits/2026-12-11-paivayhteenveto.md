@@ -17,7 +17,7 @@ Jatkoa tiedostolle `2026-12-11-yoyhteenveto.md`. Kellonajat UTC (Suomen aika +2 
 | 14:23 | #1291 | Onnenpyörä: Näytä isona, Kysymykset-tila, ääni |
 | 14:32 | #1293 | 69.1 FY9: tietomalli (tier, src, kuvamittari) |
 | 15:41 | #1294 | 69.2 FY9: lämpökartta 16 × 6 |
-| 16:25, 17:25, 18:18, 20:23, 21:23 | #1295, #1298, #1300, #1302, #1305 | 69.5a–e: FY9 käsin tehdyt tehtävät, 10 yksikköä, 280 tehtävää (tasot 1–2, kuvallisia 30–53 % erittäin) |
+| 16:25, 17:25, 18:18, 20:23, 21:23 | #1295, #1298, #1300, #1302, #1305 | 69.5a–e: FY9 käsin tehdyt tehtävät, 10 yksikköä, 280 tehtävää (tasot 1–2, kuvallisia 30–53 %) |
 | 16:43 | #1296 | Onnenpyörä: Nimi + kysymys |
 | 17:55 | #1297 | 69.4 FY9: haettava kirjasto |
 | 17:59 | #1299 | Pages-paketti alle 1 Gt: auditointien PNG-kuvakaappaukset 256 värin paletiksi (−286 Mt) |
