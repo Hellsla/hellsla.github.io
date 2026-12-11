@@ -2953,3 +2953,4 @@ body:has(#kf-b:checked) .kr-mission:not([data-mission="b"]),body:has(#kf-b:check
 body:has(#kf-c:checked) .kr-mission:not([data-mission="c"]),body:has(#kf-c:checked) .kr-compare tbody tr:not([data-mission="c"]),
 body:has(#kf-d:checked) .kr-mission:not([data-mission="d"]),body:has(#kf-d:checked) .kr-compare tbody tr:not([data-mission="d"]){display:none}
 .kr-mission:target,.kr-mission:has(:target){display:block!important}   /* a link to a project or a mission always shows it, whatever is chosen */
+.kr-filter-status:empty{display:none}

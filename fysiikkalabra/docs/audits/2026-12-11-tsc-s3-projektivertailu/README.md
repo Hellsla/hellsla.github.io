@@ -16,3 +16,7 @@ Jaettu muutos (`scripts/jaksot.py`, `templates/site.css`, `templates/projektit.j
 ## Huomiot
 - Kuvien sisältö ja korttitekstit ovat 75.C2:n (#1277) hyväksymiä; uutta tekstiä on vain suodattimen nimikkeet (Show projects of, All twelve, A · Moon and Mars …, The twelve projects in one table, Showing n of 12 projects): uusi käyttöliittymäteksti, opettajan hyväksyttäväksi (yleislinja 2026-11-14).
 - Habitaattikuva (A1:n taustakuva) kuuluu kategoriaan A ja piiloutuu sen mukana.
+
+## Katselmoinnit (2026-12-11)
+Visuaalinen: PASS (ei esteitä; `review-visual.md`). Pedagoginen: PASS (ei esteitä; `review-pedagogy.md`). Tiedekatselmointia ei ajettu uudelleen: korttien tekstit ja kuvat ovat 75.C2:n (#1277) tiedetarkistamat; uutta on vain suodattimen otsikkoteksti.
+Korjattu: tyhjä tilarivi piiloon ilman JS:ää (`:empty`). Ei tehty (opettajan päätettäväksi): "Show projects of" → "Show projects from" (käyttöliittymäteksti); kesto/vaikeus-sarake (ei dataa); B2:n ensimmäinen virke on kehotus, ei kysymys (tekstin muutos kuuluu sisältö-PR:ään); neljä navigointiapua korttien yläpuolella (pikavalikon A–D ja chipit osin päällekkäin).
