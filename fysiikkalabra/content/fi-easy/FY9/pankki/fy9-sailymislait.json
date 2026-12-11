@@ -1,0 +1,970 @@
+{
+  "v": 1,
+  "tehtavat": [
+    {
+      "id": "p-1",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept"
+      ],
+      "min": 1,
+      "review": [
+        "fy3-2"
+      ],
+      "nimi": "Reppu käytävällä",
+      "kysymys": "Opiskelija kantaa reppua tasaisella vauhdilla vaakasuoraa käytävää pitkin. Mikä on työ, jonka reppua kannatteleva voima tekee?",
+      "choices": [
+        {
+          "text": "Nolla, koska voima on kohtisuorassa liikkeeseen nähden.",
+          "correct": true,
+          "feedback": "Oikein. Voima osoittaa ylös ja liike on sivulle. Kulma on $90^\\circ$, joten työ on nolla."
+        },
+        {
+          "text": "Positiivinen, koska opiskelija käyttää voimaa.",
+          "feedback": "Työ ei riipu siitä, väsyttääkö kantaminen. Jos voima on kohtisuorassa liikkeeseen nähden, voima ei tee työtä."
+        },
+        {
+          "text": "Negatiivinen, koska reppu on raskas.",
+          "feedback": "Työn merkki riippuu voiman ja liikkeen suunnasta, ei painosta. Negatiivinen työ tarvitsisi voiman liikkeen vastaiseen suuntaan."
+        }
+      ],
+      "ratkaisu": [
+        "**Periaate:** Voiman työ on $W = Fs\\cos\\alpha$. Kulma $\\alpha$ on voiman ja liikkeen suuntien välinen kulma.",
+        "**Päätelmä:** Voima osoittaa ylös ja liike on vaakasuora. Kulma on $90^\\circ$, joten $W = 0\\,\\text{J}$."
+      ]
+    },
+    {
+      "id": "p-2",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 1,
+      "review": [
+        "fy3-2"
+      ],
+      "nimi": "Vetotyö",
+      "kysymys": "Pulkkaa vedetään suoraan eteenpäin voimalla $45\\,\\text{N}$. Voima on vaakasuora. Pulkka liikkuu $8{,}0\\,\\text{m}$. Laske voiman tekemä työ.",
+      "answer": 360.0,
+      "unit": "J",
+      "tolerance": 0.01,
+      "mistakes": [
+        {
+          "value": 5.625,
+          "feedback": "Jaoit voiman matkalla. Työ lasketaan kertomalla: $W = Fs$."
+        },
+        {
+          "value": 53,
+          "feedback": "Laskit luvut yhteen. Ne pitää kertoa keskenään."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $F = 45\\,\\text{N}$ ja $s = 8{,}0\\,\\text{m}$. Kysytään työ $W$.",
+        "**Periaate:** Voima on liikkeen suuntainen. Siksi $W = Fs$.",
+        "**Sijoitus:** $W = 45\\,\\text{N} \\cdot 8{,}0\\,\\text{m} = 360\\,\\text{J}$.",
+        "**Järkevyys:** Noin $50\\,\\text{N}$ kahdeksan metrin matkalla on noin $400\\,\\text{J}$. Vastaus täsmää."
+      ]
+    },
+    {
+      "id": "p-3",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "math"
+      ],
+      "min": 2,
+      "review": [
+        "fy3-2"
+      ],
+      "figure": "fy3-2/pull-steps",
+      "nimi": "Työ kuvaajasta",
+      "kysymys": "Kuvaajassa näkyy liikkeen suuntainen vetovoima matkan funktiona. Laske voiman tekemä kokonaistyö matkalla $0$–$10\\,\\text{m}$.",
+      "answer": 190.0,
+      "unit": "J",
+      "tolerance": 0.01,
+      "mistakes": [
+        {
+          "value": 250,
+          "feedback": "Käytit voimaa $25\\,\\text{N}$ koko matkalla. Voima pienenee kuitenkin kuuden metrin jälkeen."
+        },
+        {
+          "value": 150,
+          "feedback": "Laskit vain ensimmäisen osan. Myös matkalla $6$–$10\\,\\text{m}$ voima tekee työtä."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvaajan lukeminen:** voima on $25\\,\\text{N}$ matkalla $0$–$6\\,\\text{m}$. Sen jälkeen voima on $10\\,\\text{N}$ matkalla $6$–$10\\,\\text{m}$.",
+        "**Periaate:** Työ on kuvaajan alle jäävä pinta-ala. Voima on kummassakin osassa vakio, joten $W = F_1 s_1 + F_2 s_2$.",
+        "**Sijoitus:** $W = 25\\,\\text{N} \\cdot 6\\,\\text{m} + 10\\,\\text{N} \\cdot 4\\,\\text{m} = 150\\,\\text{J} + 40\\,\\text{J} = 190\\,\\text{J}$.",
+        "**Järkevyys:** Vastaus on pienempi kuin $25\\,\\text{N} \\cdot 10\\,\\text{m} = 250\\,\\text{J}$, koska voima pienenee."
+      ]
+    },
+    {
+      "id": "p-4",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 1,
+      "review": [
+        "fy4-7"
+      ],
+      "nimi": "Tennispallon liike-energia",
+      "kysymys": "Tennispallon massa on $0{,}060\\,\\text{kg}$. Pallon nopeus on $30\\,\\text{m/s}$. Laske pallon liike-energia.",
+      "answer": 27.0,
+      "unit": "J",
+      "tolerance": 0.01,
+      "mistakes": [
+        {
+          "value": 1.8,
+          "feedback": "Kerroit massan ja nopeuden. Liike-energiassa nopeus korotetaan toiseen potenssiin. Mukana on myös tekijä $\\tfrac{1}{2}$."
+        },
+        {
+          "value": 54,
+          "feedback": "Unohdit tekijän $\\tfrac{1}{2}$. Liike-energia on $E_\\text{k} = \\tfrac{1}{2}mv^2$."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $m = 0{,}060\\,\\text{kg}$ ja $v = 30\\,\\text{m/s}$. Kysytään liike-energia $E_\\text{k}$.",
+        "**Periaate:** $E_\\text{k} = \\tfrac{1}{2}mv^2$.",
+        "**Sijoitus:** $E_\\text{k} = \\tfrac{1}{2} \\cdot 0{,}060\\,\\text{kg} \\cdot (30\\,\\text{m/s})^2 = 27\\,\\text{J}$.",
+        "**Järkevyys:** Pallo on kevyt, mutta nopeus on suuri. Muutama kymmenen joulea sopii tennispallolle."
+      ]
+    },
+    {
+      "id": "p-5",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "math"
+      ],
+      "min": 2,
+      "review": [
+        "fy4-7"
+      ],
+      "figure": "fy4-7/pallo-ek",
+      "nimi": "Pallon massa kuvaajasta",
+      "kysymys": "Kuvaajassa on pallon liike-energia nopeuden funktiona. Kuvaaja kulkee pisteen $(4{,}0\\,\\text{m/s};\\ 4{,}0\\,\\text{J})$ kautta. Laske pallon massa.",
+      "answer": 0.5,
+      "unit": "kg",
+      "tolerance": 0.03,
+      "mistakes": [
+        {
+          "value": 2.0,
+          "feedback": "Laskit $2E_\\text{k}/v$. Kaavassa nopeus on toiseen potenssiin: $m = 2E_\\text{k}/v^2$."
+        },
+        {
+          "value": 0.25,
+          "feedback": "Jätit luvun $2$ pois. Kaavasta $E_\\text{k} = \\tfrac{1}{2}mv^2$ saadaan $m = 2E_\\text{k}/v^2$."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvaajan lukeminen:** pisteessä $v = 4{,}0\\,\\text{m/s}$ liike-energia on $E_\\text{k} = 4{,}0\\,\\text{J}$.",
+        "**Periaate ja ratkaisu symbolisesti:** $E_\\text{k} = \\tfrac{1}{2}mv^2$. Ratkaistaan massa: $m = \\dfrac{2E_\\text{k}}{v^2}$.",
+        "**Sijoitus:** $m = \\dfrac{2 \\cdot 4{,}0\\,\\text{J}}{(4{,}0\\,\\text{m/s})^2} = 0{,}50\\,\\text{kg}$.",
+        "**Järkevyys:** Toinen piste $(2{,}0\\,\\text{m/s};\\ 1{,}0\\,\\text{J})$ antaa saman: $2 \\cdot 1{,}0 / 2{,}0^2 = 0{,}50\\,\\text{kg}$."
+      ]
+    },
+    {
+      "id": "p-6",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "math"
+      ],
+      "min": 2,
+      "review": [
+        "fy4-7"
+      ],
+      "figure": "fy4-7/ep-kuvaaja",
+      "nimi": "Laatikon massa kuvaajasta",
+      "kysymys": "Kuvaajassa on laatikon painovoiman potentiaalienergia korkeuden funktiona. Nollataso on lattia. Kuvaaja kulkee pisteen $(1{,}0\\,\\text{m};\\ 20\\,\\text{J})$ kautta. Laske laatikon massa.",
+      "answer": 2.04,
+      "unit": "kg",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 20,
+          "feedback": "Tämä on potentiaalienergia jouleina, ei massa. Massa saadaan jakamalla energia luvulla $gh$."
+        },
+        {
+          "value": 196,
+          "feedback": "Kerroit energian luvulla $g$. Massa on $m = E_\\text{p}/(gh)$. Siis jaetaan."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvaajan lukeminen:** korkeudella $h = 1{,}0\\,\\text{m}$ potentiaalienergia on $E_\\text{p} = 20\\,\\text{J}$.",
+        "**Periaate ja ratkaisu symbolisesti:** $E_\\text{p} = mgh$. Ratkaistaan massa: $m = \\dfrac{E_\\text{p}}{gh}$.",
+        "**Sijoitus:** $m = \\dfrac{20\\,\\text{J}}{9{,}81\\,\\text{m/s}^2 \\cdot 1{,}0\\,\\text{m}} = 2{,}04\\,\\text{kg} \\approx 2{,}0\\,\\text{kg}$.",
+        "**Järkevyys:** Toinen piste $(2{,}0\\,\\text{m};\\ 39\\,\\text{J})$ antaa saman: $39/(9{,}81 \\cdot 2{,}0) \\approx 2{,}0\\,\\text{kg}$."
+      ]
+    },
+    {
+      "id": "p-7",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 1,
+      "review": [
+        "fy4-7"
+      ],
+      "nimi": "Hyllylle nostetun laatikon energia",
+      "kysymys": "Laatikon massa on $2{,}5\\,\\text{kg}$. Laatikko nostetaan lattialta hyllylle. Hylly on $1{,}2\\,\\text{m}$ korkeudella. Nollataso on lattia. Laske laatikon potentiaalienergia hyllyllä.",
+      "answer": 29.43,
+      "unit": "J",
+      "tolerance": 0.01,
+      "mistakes": [
+        {
+          "value": 3.0,
+          "feedback": "Kerroit vain massan ja korkeuden. Mukaan tarvitaan myös $g = 9{,}81\\,\\text{m/s}^2$."
+        },
+        {
+          "value": 14.7,
+          "feedback": "Jaoit tuloksen kahdella. Potentiaalienergiassa ei ole tekijää $\\tfrac{1}{2}$: $E_\\text{p} = mgh$."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $m = 2{,}5\\,\\text{kg}$, $h = 1{,}2\\,\\text{m}$ ja $g = 9{,}81\\,\\text{m/s}^2$. Kysytään $E_\\text{p}$.",
+        "**Periaate:** $E_\\text{p} = mgh$, kun nollataso on lattia.",
+        "**Sijoitus:** $E_\\text{p} = 2{,}5\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2 \\cdot 1{,}2\\,\\text{m} = 29{,}43\\,\\text{J} \\approx 29\\,\\text{J}$.",
+        "**Järkevyys:** Paino on noin $25\\,\\text{N}$ ja korkeus on vähän yli metrin. Energia on siis vähän yli $25\\,\\text{J}$."
+      ]
+    },
+    {
+      "id": "p-8",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "concept"
+      ],
+      "min": 2,
+      "review": [
+        "fy4-8"
+      ],
+      "figure": "fy4-8/palkit-asteikko",
+      "nimi": "Kelkan energiapalkit",
+      "kysymys": "Kuvassa kelkka laskee rinnettä alas levosta. Kuvasta näkee potentiaalienergian alussa ja liike-energian lopussa. Laske kitkan ja muiden voimien yhteenlaskettu työ $W$. Mekaaninen energia on liike-energian ja potentiaalienergian summa.",
+      "answer": -15.0,
+      "unit": "J",
+      "tolerance": 0.01,
+      "mistakes": [
+        {
+          "value": 15,
+          "feedback": "Luku on oikein, mutta merkki ei. Kitka vie mekaanista energiaa pois, joten työ on negatiivinen."
+        },
+        {
+          "value": 65,
+          "feedback": "Laskit energiat yhteen. Työ on loppu- ja alkuenergian erotus: $W = E_\\text{k} - E_\\text{p0}$."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvan lukeminen:** alussa $E_\\text{p0} = 40\\,\\text{J}$ ja $E_\\text{k0} = 0\\,\\text{J}$. Lopussa $E_\\text{k} = 25\\,\\text{J}$ ja $E_\\text{p} = 0\\,\\text{J}$.",
+        "**Periaate ja ratkaisu symbolisesti:** $E_\\text{p0} + E_\\text{k0} + W = E_\\text{p} + E_\\text{k}$. Siitä $W = (E_\\text{p} + E_\\text{k}) - (E_\\text{p0} + E_\\text{k0})$.",
+        "**Sijoitus:** $W = 25\\,\\text{J} - 40\\,\\text{J} = -15\\,\\text{J}$.",
+        "**Järkevyys:** Mekaaninen energia pieneni $15\\,\\text{J}$. Se muuttuu sisäenergiaksi, joka siirtyy lämpönä ympäristöön. Siksi työ on negatiivinen."
+      ]
+    },
+    {
+      "id": "p-9",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept"
+      ],
+      "min": 2,
+      "review": [
+        "fy4-8"
+      ],
+      "nimi": "Kolme rinnettä",
+      "kysymys": "Kitkaton kelkka lähtee levosta kolmen eri rinteen yläpäästä. Kaikkien rinteiden yläpää on samalla korkeudella $h$. Alapää on samassa tasossa. Rinteet ovat jyrkkä, loiva ja kaareva. Mitä voi sanoa kelkan nopeudesta rinteen alapäässä? Kitkaton tarkoittaa, että kitkaa ei ole.",
+      "choices": [
+        {
+          "text": "Nopeus on suurin jyrkimmällä rinteellä, koska kiihtyvyys on siellä suurin.",
+          "feedback": "Jyrkällä rinteellä kiihtyvyys on suurempi, mutta matka on lyhyempi. Mekaanisen energian säilymisen mukaan nopeus ei riipu reitistä."
+        },
+        {
+          "text": "Nopeus on suurin loivimmalla rinteellä, koska painovoima vaikuttaa pidempään.",
+          "feedback": "Loivalla rinteellä aika on pidempi, mutta kiihtyvyys on pienempi. Nopeuden määrää korkeusero, ei reitin pituus."
+        },
+        {
+          "text": "Nopeus on sama kaikilla, koska $mgh = \\tfrac{1}{2}mv^2$ riippuu vain korkeuserosta.",
+          "correct": true,
+          "feedback": "Oikein. Ilman kitkaa potentiaalienergian väheneminen $mgh$ muuttuu liike-energiaksi. Siksi $v = \\sqrt{2gh}$ jokaisella reitillä."
+        }
+      ],
+      "ratkaisu": [
+        "**Periaate:** Ilman kitkaa mekaaninen energia säilyy: $mgh = \\tfrac{1}{2}mv^2$.",
+        "**Päätelmä:** Massa supistuu pois ja $v = \\sqrt{2gh}$. Nopeus riippuu vain korkeuserosta $h$, ei rinteen muodosta."
+      ]
+    },
+    {
+      "id": "p-10",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 2,
+      "review": [
+        "fy4-8"
+      ],
+      "nimi": "Putoamisnopeus korkeudesta",
+      "kysymys": "Kivi putoaa levosta $5{,}0\\,\\text{m}$ korkeudelta maahan. Ilmanvastusta ei oteta huomioon. Laske kiven nopeus juuri ennen maahan osumista.",
+      "answer": 9.905,
+      "unit": "m/s",
+      "tolerance": 0.01,
+      "mistakes": [
+        {
+          "value": 98.1,
+          "feedback": "Unohdit neliöjuuren. Tulos $2gh$ on nopeuden neliö."
+        },
+        {
+          "value": 7.0,
+          "feedback": "Käytit lauseketta $\\sqrt{gh}$. Mukana on tekijä $\\tfrac{1}{2}$, joten $v = \\sqrt{2gh}$."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $h = 5{,}0\\,\\text{m}$ ja $g = 9{,}81\\,\\text{m/s}^2$. Kysytään nopeus $v$.",
+        "**Periaate ja ratkaisu symbolisesti:** mekaaninen energia säilyy: $mgh = \\tfrac{1}{2}mv^2$. Siitä $v = \\sqrt{2gh}$.",
+        "**Sijoitus:** $v = \\sqrt{2 \\cdot 9{,}81\\,\\text{m/s}^2 \\cdot 5{,}0\\,\\text{m}} = 9{,}9\\,\\text{m/s}$.",
+        "**Järkevyys:** Noin $10\\,\\text{m/s}$ on noin $36\\,\\text{km/h}$. Se on uskottava viiden metrin pudotuksen jälkeen."
+      ]
+    },
+    {
+      "id": "p-11",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "communication"
+      ],
+      "min": 1,
+      "review": [
+        "fy4-8"
+      ],
+      "nimi": "Jarruttavan auton energia",
+      "kysymys": "Auto jarruttaa pysähtymään vaakasuoralla tiellä. Mihin auton liike-energia muuttuu? Sisäenergia on aineen pienten hiukkasten energiaa. Kun sisäenergia kasvaa, aine lämpenee.",
+      "choices": [
+        {
+          "text": "Potentiaalienergiaksi, koska auto pysähtyy.",
+          "feedback": "Tie on vaakasuora. Auton korkeus ei muutu, joten potentiaalienergia ei kasva."
+        },
+        {
+          "text": "Sisäenergiaksi, joka siirtyy lämpönä ympäristöön.",
+          "correct": true,
+          "feedback": "Oikein. Jarrut, renkaat ja tie lämpenevät kitkan takia. Energia ei katoa, vaan siirtyy lopulta lämpönä ympäristöön."
+        },
+        {
+          "text": "Se katoaa, koska auto ei enää liiku.",
+          "feedback": "Energia ei katoa. Kokonaisenergia pysyy samana. Liike-energia muuttuu toiseksi energiaksi."
+        }
+      ],
+      "ratkaisu": [
+        "**Periaate:** Energia säilyy. Kitka tekee työtä ja muuttaa mekaanista energiaa sisäenergiaksi.",
+        "**Päätelmä:** Jarrujen ja renkaiden kitka kasvattaa niiden sisäenergiaa. Se siirtyy lämpönä ympäristöön."
+      ]
+    },
+    {
+      "id": "p-12",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "math"
+      ],
+      "min": 2,
+      "review": [
+        "fy4-7",
+        "fy4-9"
+      ],
+      "nimi": "Nopeus kaksinkertaiseksi",
+      "kysymys": "Kappaleen massa pysyy samana. Sen nopeus kaksinkertaistuu. Miten liikemäärä ja liike-energia muuttuvat? Liikemäärä on massan ja nopeuden tulo.",
+      "choices": [
+        {
+          "text": "Liikemäärä nelinkertaistuu ja liike-energia kaksinkertaistuu.",
+          "feedback": "Tämä on väärin päin. Liikemäärä $p = mv$ kasvaa samassa suhteessa kuin nopeus. Liike-energia $\\tfrac{1}{2}mv^2$ kasvaa nopeuden neliön mukaan."
+        },
+        {
+          "text": "Liikemäärä kaksinkertaistuu ja liike-energia nelinkertaistuu.",
+          "correct": true,
+          "feedback": "Oikein. $p = mv$ kasvaa kaksinkertaiseksi. $E_\\text{k} = \\tfrac{1}{2}mv^2$ kasvaa tekijällä $2^2 = 4$."
+        },
+        {
+          "text": "Molemmat kaksinkertaistuvat.",
+          "feedback": "Liikemäärä kaksinkertaistuu. Liike-energiassa nopeus on neliössä, joten se nelinkertaistuu."
+        }
+      ],
+      "ratkaisu": [
+        "**Periaate:** $p = mv$ ja $E_\\text{k} = \\tfrac{1}{2}mv^2$.",
+        "**Päätelmä:** Kun $v$ kaksinkertaistuu, $p$ kaksinkertaistuu ja $E_\\text{k} = \\tfrac{1}{2}m(2v)^2 = 4 \\cdot \\tfrac{1}{2}mv^2$."
+      ]
+    },
+    {
+      "id": "p-13",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 1,
+      "review": [
+        "fy4-9"
+      ],
+      "nimi": "Luistelijan liikemäärä",
+      "kysymys": "Luistelijan massa on $75\\,\\text{kg}$. Hänen nopeutensa on $4{,}0\\,\\text{m/s}$ oikealle. Laske hänen liikemääränsä suuruus. Liikemäärä kertoo, kuinka vaikea liikkuva kappale on pysäyttää.",
+      "answer": 300.0,
+      "unit": "kg·m/s",
+      "tolerance": 0.01,
+      "mistakes": [
+        {
+          "value": 150,
+          "feedback": "Laskit $\\tfrac{1}{2}mv$. Liikemäärä on $p = mv$. Siinä ei ole tekijää $\\tfrac{1}{2}$."
+        },
+        {
+          "value": 1200,
+          "feedback": "Korotit nopeuden toiseen potenssiin. Liikemäärässä nopeutta ei koroteta potenssiin: $p = mv$."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $m = 75\\,\\text{kg}$ ja $v = 4{,}0\\,\\text{m/s}$. Kysytään liikemäärä $p$.",
+        "**Periaate:** $p = mv$.",
+        "**Sijoitus:** $p = 75\\,\\text{kg} \\cdot 4{,}0\\,\\text{m/s} = 300\\,\\text{kg·m/s}$.",
+        "**Järkevyys:** Noin $80\\,\\text{kg}$ ja $4\\,\\text{m/s}$ antavat noin $320\\,\\text{kg·m/s}$."
+      ]
+    },
+    {
+      "id": "p-14",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "math"
+      ],
+      "min": 2,
+      "review": [
+        "fy4-9"
+      ],
+      "figure": "fy4-9/tarkistus-kolmio",
+      "nimi": "Potkun impulssi",
+      "kysymys": "Kuvaajassa on voima, jolla jalka potkaisee palloa, ajan funktiona. Laske impulssi, jonka jalka antaa pallolle. Impulssi on voiman ja ajan tulo.",
+      "answer": 5.4,
+      "unit": "N·s",
+      "tolerance": 0.01,
+      "mistakes": [
+        {
+          "value": 10.8,
+          "feedback": "Jätit tekijän $\\tfrac{1}{2}$ pois. Voima ei ole koko ajan sama. Se kasvaa nollasta ja pienenee takaisin nollaan."
+        },
+        {
+          "value": 900,
+          "feedback": "Luku on voiman suurin arvo. Impulssi on kuvaajan alle jäävä pinta-ala, ei kuvaajan korkeus."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvaajan lukeminen:** voima kasvaa nollasta $900\\,\\text{N}$:iin ja pienenee taas nollaan. Koko kesto on $12\\,\\text{ms} = 0{,}012\\,\\text{s}$.",
+        "**Periaate:** Impulssi on kuvaajan alle jäävä pinta-ala. Kuvaaja on kolmio: $I = \\tfrac{1}{2} F_\\text{max}\\,\\Delta t$.",
+        "**Sijoitus:** $I = \\tfrac{1}{2} \\cdot 900\\,\\text{N} \\cdot 0{,}012\\,\\text{s} = 5{,}4\\,\\text{N·s}$.",
+        "**Järkevyys:** Keskivoima on noin $450\\,\\text{N}$ ja kesto $0{,}012\\,\\text{s}$. Tulo on $450 \\cdot 0{,}012 = 5{,}4\\,\\text{N·s}$."
+      ]
+    },
+    {
+      "id": "p-15",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "transfer"
+      ],
+      "min": 1,
+      "review": [
+        "fy4-9"
+      ],
+      "nimi": "Pallon kiinniotto",
+      "kysymys": "Koripalloa otetaan kiinni viemällä kädet pallon mukana taaksepäin. Miksi se tuntuu lempeämmältä kuin kiinniotto, jossa kädet pysyvät paikallaan? Keskivoima on voima, joka vaikuttaa koko ajan keskimäärin.",
+      "choices": [
+        {
+          "text": "Pallon liikemäärän muutos on pienempi.",
+          "feedback": "Pallo pysähtyy kummassakin tapauksessa samasta nopeudesta. Liikemäärän muutos $\\Delta\\overline{p}$ on sama."
+        },
+        {
+          "text": "Pallon liike-energia katoaa, kun kädet liikkuvat taaksepäin.",
+          "feedback": "Energia ei katoa. Tärkeää on voima, ja voima riippuu pysäytysajasta."
+        },
+        {
+          "text": "Pysäytysaika on pidempi, joten sama liikemäärän muutos antaa pienemmän keskivoiman.",
+          "correct": true,
+          "feedback": "Oikein. $\\overline{F}_\\text{keski} = \\Delta\\overline{p}/\\Delta t$. Kun $\\Delta t$ kasvaa ja $\\Delta\\overline{p}$ pysyy samana, voima pienenee."
+        }
+      ],
+      "ratkaisu": [
+        "**Periaate:** Impulssi on liikemäärän muutos: $\\overline{F}_\\text{keski}\\,\\Delta t = \\Delta\\overline{p}$.",
+        "**Päätelmä:** Pallon $\\Delta\\overline{p}$ on sama kummassakin tavassa. Kun kädet antavat myöten, $\\Delta t$ kasvaa ja keskivoima pienenee."
+      ]
+    },
+    {
+      "id": "p-16",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "math"
+      ],
+      "min": 2,
+      "review": [
+        "fy4-9",
+        "fy4-11"
+      ],
+      "figure": "fy4-11/ex-tv-tyyny",
+      "nimi": "Nuken keskivoima kokeessa A",
+      "kysymys": "Kuvaajassa on nuken nopeus ajan funktiona kahdessa törmäyskokeessa. Nuken massa on $75\\,\\text{kg}$. Laske nuken keskimääräinen pysäytysvoima kokeessa A. Siinä suora on jyrkempi. Keskimääräinen voima on koko pysähtymisen aikana keskimäärin vaikuttava voima.",
+      "answer": 18750.0,
+      "unit": "N",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 1125,
+          "feedback": "Se on liikemäärän muutos yksikössä $\\text{kg·m/s}$. Voima saadaan, kun se jaetaan pysähtymisajalla."
+        },
+        {
+          "value": 7500,
+          "feedback": "Käytit kokeen B aikaa $0{,}150\\,\\text{s}$. Koe A on jyrkempi suora. Siinä nopeus on nolla jo hetkellä $0{,}060\\,\\text{s}$."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvaajan lukeminen:** kokeessa A nopeus pienenee $15\\,\\text{m/s}$:stä nollaan ajassa $\\Delta t = 0{,}060\\,\\text{s}$.",
+        "**Periaate ja ratkaisu symbolisesti:** $\\overline{F}_\\text{keski}\\,\\Delta t = \\Delta\\overline{p}$. Siitä $F_\\text{keski} = \\dfrac{m\\,|\\Delta v|}{\\Delta t}$.",
+        "**Sijoitus:** $F_\\text{keski} = \\dfrac{75\\,\\text{kg} \\cdot 15\\,\\text{m/s}}{0{,}060\\,\\text{s}} = 18\\,750\\,\\text{N} \\approx 19\\,\\text{kN}$.",
+        "**Järkevyys:** Kiihtyvyys on $15/0{,}060 = 250\\,\\text{m/s}^2$, eli noin $25\\,g$. Voima on $75\\,\\text{kg} \\cdot 250\\,\\text{m/s}^2 \\approx 19\\,\\text{kN}$."
+      ]
+    },
+    {
+      "id": "p-17",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "graph",
+        "concept"
+      ],
+      "min": 2,
+      "review": [
+        "fy4-9",
+        "fy4-11"
+      ],
+      "figure": "fy4-11/ex-tv-tyyny",
+      "nimi": "Kaksi törmäyskoetta",
+      "kysymys": "Kuvaajassa on saman nuken nopeus kahdessa törmäyskokeessa. Kummassakin nopeus on aluksi $15\\,\\text{m/s}$ ja pienenee tasaisesti nollaan. Kokeessa A nopeus pienenee nopeammin kuin kokeessa B. Mitä voi päätellä? Liikemäärä on massan ja nopeuden tulo.",
+      "choices": [
+        {
+          "text": "Liikemäärän muutos on kokeessa A suurempi, joten myös voima on suurempi.",
+          "feedback": "Liikemäärän muutos on $m(0 - 15\\,\\text{m/s})$ kummassakin kokeessa. Massa ja alkunopeus ovat samat."
+        },
+        {
+          "text": "Liikemäärän muutos on sama, mutta keskivoima on suurempi kokeessa A.",
+          "correct": true,
+          "feedback": "Oikein. $\\Delta p$ on sama. Lyhyempi pysähtymisaika $\\Delta t$ antaa suuremman keskivoiman $F = \\Delta p/\\Delta t$."
+        },
+        {
+          "text": "Liikemäärän muutos on kokeessa B pienempi, koska pysähtyminen kestää kauemmin.",
+          "feedback": "Pysähtymisen kesto ei muuta liikemäärän muutosta. Se muuttaa voimaa. Pidempi aika tarkoittaa pienempää voimaa."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvaajan lukeminen:** kummassakin kokeessa nopeus muuttuu arvosta $15\\,\\text{m/s}$ arvoon $0\\,\\text{m/s}$. Kokeessa A aika on lyhyempi.",
+        "**Periaate:** $\\Delta\\overline{p} = m\\Delta\\overline{v}$ on sama. Keskivoima on $F_\\text{keski} = \\Delta p/\\Delta t$.",
+        "**Päätelmä:** Kokeessa A aika $\\Delta t$ on pienempi, joten keskivoima on suurempi."
+      ]
+    },
+    {
+      "id": "p-18",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 2,
+      "review": [
+        "fy4-10"
+      ],
+      "nimi": "Vaunut tarttuvat yhteen",
+      "kysymys": "Ilmatyynyradalla vaunun massa on $1{,}2\\,\\text{kg}$ ja nopeus $2{,}0\\,\\text{m/s}$. Se törmää levossa olevaan vaunuun, jonka massa on $0{,}80\\,\\text{kg}$. Vaunut tarttuvat yhteen. Laske yhteinen nopeus törmäyksen jälkeen. Tarttuvat yhteen tarkoittaa, että vaunut liikkuvat törmäyksen jälkeen yhtenä kappaleena.",
+      "answer": 1.2,
+      "unit": "m/s",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 1.0,
+          "feedback": "Otit nopeuksien keskiarvon. Liikemäärä säilyy, ja massat vaikuttavat tulokseen."
+        },
+        {
+          "value": 3.0,
+          "feedback": "Jaoit vain levossa olevan vaunun massalla. Yhdessä liikkuvien vaunujen massa on $1{,}2 + 0{,}80 = 2{,}0\\,\\text{kg}$."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $m_1 = 1{,}2\\,\\text{kg}$, $v_1 = 2{,}0\\,\\text{m/s}$, $m_2 = 0{,}80\\,\\text{kg}$ ja $v_2 = 0$. Kysytään yhteinen nopeus $v$.",
+        "**Periaate ja ratkaisu symbolisesti:** Liikemäärä säilyy: $m_1 v_1 + m_2 v_2 = (m_1 + m_2)v$. Siitä $v = \\dfrac{m_1 v_1}{m_1 + m_2}$.",
+        "**Sijoitus:** $v = \\dfrac{1{,}2\\,\\text{kg} \\cdot 2{,}0\\,\\text{m/s}}{2{,}0\\,\\text{kg}} = 1{,}2\\,\\text{m/s}$.",
+        "**Järkevyys:** Nopeus on pienempi kuin $2{,}0\\,\\text{m/s}$, koska liikkuva massa kasvaa."
+      ]
+    },
+    {
+      "id": "p-19",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "math"
+      ],
+      "min": 4,
+      "review": [
+        "fy4-9"
+      ],
+      "figure": "fy4-9/ex-potku",
+      "nimi": "Pulkan nopeus työnnön jälkeen",
+      "kysymys": "Kuvaajassa on voima, jolla levosta lähtevää pulkkaa työnnetään vaakasuoraan. Pulkan ja lapsen yhteinen massa on $16\\,\\text{kg}$. Kitkaa ei oteta huomioon. Laske pulkan nopeus hetkellä $1{,}0\\,\\text{s}$. Impulssi on voiman ja ajan tulo, ja se on yhtä suuri kuin liikemäärän muutos.",
+      "answer": 3.0,
+      "unit": "m/s",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 3.75,
+          "feedback": "Laskit pinta-alaksi suorakulmion $60\\,\\text{N} \\cdot 1{,}0\\,\\text{s}$. Voima kasvaa alussa vähitellen ja pienenee lopussa. Pinta-ala on siis trapetsi."
+        },
+        {
+          "value": 4.5,
+          "feedback": "Käytit suorakulmiota $60\\,\\text{N} \\cdot 1{,}2\\,\\text{s}$. Voima on nolla jo hetkestä $1{,}0\\,\\text{s}$. Aika-akselin pituus ei ole työntöaika."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvaajan lukeminen:** voima kasvaa nollasta $60\\,\\text{N}$:iin hetkeen $0{,}20\\,\\text{s}$ mennessä. Se pysyy $60\\,\\text{N}$:ssa hetkeen $0{,}80\\,\\text{s}$ ja pienenee nollaan hetkeen $1{,}00\\,\\text{s}$ mennessä.",
+        "**Periaate ja ratkaisu symbolisesti:** Impulssi on kuvaajan pinta-ala ja yhtä suuri kuin liikemäärän muutos: $I = mv - 0$. Siitä $v = \\dfrac{I}{m}$.",
+        "**Sijoitus:** $I = \\tfrac{1}{2} \\cdot 60 \\cdot 0{,}20 + 60 \\cdot 0{,}60 + \\tfrac{1}{2} \\cdot 60 \\cdot 0{,}20 = 6 + 36 + 6 = 48\\,\\text{N·s}$. Sitten $v = \\dfrac{48\\,\\text{N·s}}{16\\,\\text{kg}} = 3{,}0\\,\\text{m/s}$.",
+        "**Järkevyys:** Keskivoima on noin $48\\,\\text{N}$ ajan $1{,}0\\,\\text{s}$. Kiihtyvyys noin $3\\,\\text{m/s}^2$ antaa nopeuden noin $3\\,\\text{m/s}$."
+      ]
+    },
+    {
+      "id": "p-20",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "math"
+      ],
+      "min": 5,
+      "review": [
+        "fy4-10"
+      ],
+      "figure": "fy4-10/ex-vt-kaarryt",
+      "nimi": "Vaunun B massa törmäyksestä",
+      "kysymys": "Kuvaajassa on kahden ilmatyynyradan vaunun nopeus ajan funktiona. Positiivinen suunta on oikealle. Vaunun A massa on $0{,}50\\,\\text{kg}$. Laske vaunun B massa. Liikemäärän säilyminen tarkoittaa, että vaunujen liikemäärien summa ei muutu törmäyksessä.",
+      "answer": 0.3,
+      "unit": "kg",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 1.5,
+          "feedback": "Käsittelit vaunun B alkunopeuden positiivisena. Vaunu kulkee vasemmalle. Sen nopeus on $-0{,}4\\,\\text{m/s}$ ja liikemäärä on negatiivinen."
+        },
+        {
+          "value": 0.5,
+          "feedback": "Oletit massat yhtä suuriksi. Nopeuksien muutokset ovat eri suuret. Siksi massat eivät ole samat."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvaajan lukeminen:** ennen törmäystä $v_\\text{A} = 0{,}8\\,\\text{m/s}$ ja $v_\\text{B} = -0{,}4\\,\\text{m/s}$. Jälkeen $v_\\text{A}' = 0{,}2\\,\\text{m/s}$ ja $v_\\text{B}' = 0{,}6\\,\\text{m/s}$.",
+        "**Periaate ja ratkaisu symbolisesti:** Liikemäärä säilyy: $m_\\text{A}v_\\text{A} + m_\\text{B}v_\\text{B} = m_\\text{A}v_\\text{A}' + m_\\text{B}v_\\text{B}'$. Siitä $m_\\text{B} = \\dfrac{m_\\text{A}(v_\\text{A} - v_\\text{A}')}{v_\\text{B}' - v_\\text{B}}$.",
+        "**Sijoitus:** $m_\\text{B} = \\dfrac{0{,}50\\,\\text{kg}\\,(0{,}8 - 0{,}2)\\,\\text{m/s}}{(0{,}6 + 0{,}4)\\,\\text{m/s}} = 0{,}30\\,\\text{kg}$.",
+        "**Järkevyys:** Liikemäärä ennen: $0{,}50 \\cdot 0{,}8 + 0{,}30 \\cdot (-0{,}4) = 0{,}28\\,\\text{kg·m/s}$. Jälkeen: $0{,}50 \\cdot 0{,}2 + 0{,}30 \\cdot 0{,}6 = 0{,}28\\,\\text{kg·m/s}$."
+      ]
+    },
+    {
+      "id": "p-21",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "math"
+      ],
+      "min": 5,
+      "review": [
+        "fy4-10"
+      ],
+      "figure": "fy4-10/ex-xt-tarra",
+      "nimi": "Kiinni tarttuvan vaunun massa",
+      "kysymys": "Kuvaajassa on kahden ilmatyynyradan vaunun paikka ajan funktiona. Vaunu A osuu levossa olevaan vaunuun B. Vaunut tarttuvat yhteen. Vaunun A massa on $0{,}40\\,\\text{kg}$. Laske vaunun B massa. Liikemäärän säilyminen tarkoittaa, että liikemäärien summa ei muutu törmäyksessä.",
+      "answer": 0.8,
+      "unit": "kg",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 0.4,
+          "feedback": "Se on vaunun A massa. Vaunu B painaa enemmän, sillä nopeus ei puolitu vaan on törmäyksen jälkeen kolmasosa."
+        },
+        {
+          "value": 1.2,
+          "feedback": "Se on vaunujen yhteinen massa. Vaunun B massa saadaan, kun siitä vähennetään vaunun A massa."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvaajan lukeminen:** ennen törmäystä A kulkee $0{,}60\\,\\text{m}$ ajassa $1{,}0\\,\\text{s}$. Nopeus on $v = 0{,}60\\,\\text{m/s}$. Törmäyksen jälkeen vaunut kulkevat $1{,}00 - 0{,}60 = 0{,}40\\,\\text{m}$ ajassa $3{,}0 - 1{,}0 = 2{,}0\\,\\text{s}$. Nopeus on $v' = 0{,}20\\,\\text{m/s}$.",
+        "**Periaate ja ratkaisu symbolisesti:** Liikemäärä säilyy: $m_\\text{A}v = (m_\\text{A} + m_\\text{B})v'$. Siitä $m_\\text{B} = m_\\text{A}\\left(\\dfrac{v}{v'} - 1\\right)$.",
+        "**Sijoitus:** $m_\\text{B} = 0{,}40\\,\\text{kg}\\left(\\dfrac{0{,}60}{0{,}20} - 1\\right) = 0{,}80\\,\\text{kg}$.",
+        "**Järkevyys:** Yhteismassa on $1{,}2\\,\\text{kg}$. Se on kolme kertaa vaunun A massa, ja nopeus on kolmasosa alkuperäisestä."
+      ]
+    },
+    {
+      "id": "p-22",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "math"
+      ],
+      "min": 5,
+      "review": [
+        "fy4-11",
+        "fy4-8"
+      ],
+      "figure": "fy4-11/ex-tv-jarrutus",
+      "nimi": "Jarrutuksen työ",
+      "kysymys": "Kuvaajassa on auton nopeus ajan funktiona siitä hetkestä, kun kuljettaja huomaa vaaran. Auton massa on $1200\\,\\text{kg}$. Laske jarruvoiman tekemän työn itseisarvo jarrutuksen aikana. Jarrutus alkaa hetkellä $1{,}0\\,\\text{s}$. Jarruvoima on vakio. Itseisarvo tarkoittaa lukua ilman miinusmerkkiä.",
+      "answer": 240.0,
+      "unit": "kJ",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 480,
+          "feedback": "Laskit jarrutusmatkaksi $v t = 20\\,\\text{m/s} \\cdot 2{,}5\\,\\text{s} = 50\\,\\text{m}$. Nopeus pienenee jarrutuksen aikana. Keskinopeus on siis puolet alkunopeudesta."
+        },
+        {
+          "value": 432,
+          "feedback": "Otit mukaan reaktiomatkan $20\\,\\text{m}$. Reaktioaikana jarru ei vielä toimi. Silloin jarruvoima ei tee työtä."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvaajan lukeminen:** jarrutus kestää $3{,}5\\,\\text{s} - 1{,}0\\,\\text{s} = 2{,}5\\,\\text{s}$. Nopeus pienenee $20\\,\\text{m/s}$:stä nollaan.",
+        "**Periaate ja ratkaisu symbolisesti:** Kiihtyvyys on $a = \\Delta v/\\Delta t$. Jarrutusmatka on kuvaajan kolmion ala $s = \\tfrac{1}{2}v_0 t$. Jarruvoima on $F = m|a|$ ja työ on $|W| = Fs$.",
+        "**Sijoitus:** $|a| = \\dfrac{20\\,\\text{m/s}}{2{,}5\\,\\text{s}} = 8{,}0\\,\\text{m/s}^2$ ja $s = \\tfrac{1}{2} \\cdot 20\\,\\text{m/s} \\cdot 2{,}5\\,\\text{s} = 25\\,\\text{m}$. Sitten $F = 1200\\,\\text{kg} \\cdot 8{,}0\\,\\text{m/s}^2 = 9600\\,\\text{N}$ ja $|W| = 9600\\,\\text{N} \\cdot 25\\,\\text{m} = 240\\,\\text{kJ}$.",
+        "**Järkevyys:** Sama tulos saadaan liike-energiasta: $\\tfrac{1}{2} \\cdot 1200\\,\\text{kg} \\cdot (20\\,\\text{m/s})^2 = 240\\,\\text{kJ}$. Tämä energia muuttuu sisäenergiaksi, joka siirtyy lämpönä ympäristöön."
+      ]
+    },
+    {
+      "id": "p-23",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "math",
+        "transfer"
+      ],
+      "min": 4,
+      "review": [
+        "fy4-15"
+      ],
+      "nimi": "Vesivoimalan sähköteho",
+      "kysymys": "Vesivoimalan turbiinien läpi virtaa $800\\,\\text{kg}$ vettä sekunnissa. Putouskorkeus on $25\\,\\text{m}$. Voimala muuttaa $90\\,\\%$ veden potentiaalienergian vähenemisestä sähköksi. Laske sähköteho. Hyötysuhde kertoo, kuinka suuri osa energiasta saadaan hyötykäyttöön.",
+      "answer": 176.58,
+      "unit": "kW",
+      "tolerance": 0.01,
+      "mistakes": [
+        {
+          "value": 196.2,
+          "feedback": "Jätit hyötysuhteen huomiotta. Sähköksi muuttuu vain $90\\,\\%$ potentiaalienergian vähenemisestä."
+        },
+        {
+          "value": 218,
+          "feedback": "Jaoit luvulla $0{,}90$. Sähköteho on pienempi kuin vesivirran teho. Siksi kerrotaan."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $\\Delta m/\\Delta t = 800\\,\\text{kg/s}$, $h = 25\\,\\text{m}$ ja $\\eta = 0{,}90$. Kysytään sähköteho $P$.",
+        "**Periaate ja ratkaisu symbolisesti:** Sekunnissa putoavan veden potentiaalienergia vähenee $\\Delta E_\\text{p} = \\Delta m\\,g h$. Siksi $P = \\eta\\,\\dfrac{\\Delta m}{\\Delta t}\\,g h$.",
+        "**Sijoitus:** $P = 0{,}90 \\cdot 800\\,\\text{kg/s} \\cdot 9{,}81\\,\\text{m/s}^2 \\cdot 25\\,\\text{m} = 176\\,580\\,\\text{W} \\approx 177\\,\\text{kW}$.",
+        "**Järkevyys:** Ilman häviöitä teho olisi $196\\,\\text{kW}$. Sähköteho on siitä $90\\,\\%$."
+      ]
+    },
+    {
+      "id": "p-24",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "math",
+        "transfer"
+      ],
+      "min": 6,
+      "review": [
+        "fy4-15"
+      ],
+      "figure": "fy4-15/tehokayra-pisteet",
+      "nimi": "Tuulivoimalan kokonaishyötysuhde",
+      "kysymys": "Kuvaajassa on tuulivoimalan sähköteho tuulen nopeuden funktiona. Roottorin halkaisija on $82\\,\\text{m}$. Laske voimalan kokonaishyötysuhde tuulen nopeudella $10\\,\\text{m/s}$. Ilman tiheys on $1{,}2\\,\\text{kg/m}^3$. Hyötysuhde kertoo, kuinka suuri osa tuulen tehosta muuttuu sähköksi.",
+      "answer": 40.55,
+      "unit": "%",
+      "tolerance": 0.03,
+      "mistakes": [
+        {
+          "value": 20.3,
+          "feedback": "Jätit tuulen tehon lausekkeesta tekijän $\\tfrac{1}{2}$ pois. Tuulen teho tuli silloin kaksinkertaiseksi."
+        },
+        {
+          "value": 10.1,
+          "feedback": "Käytit luvun $82\\,\\text{m}$ säteenä kaavassa $\\pi r^2$. Säde on halkaisijan puolikas."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvaajan lukeminen:** nopeudella $10\\,\\text{m/s}$ sähköteho on $P_\\text{sähkö} = 1285\\,\\text{kW}$.",
+        "**Periaate ja ratkaisu symbolisesti:** Pinta-alan läpi kulkevan tuulen teho on $P_\\text{tuuli} = \\tfrac{1}{2}\\rho A v^3$. Pinta-ala on $A = \\pi r^2$. Hyötysuhde on $\\eta = P_\\text{sähkö}/P_\\text{tuuli}$.",
+        "**Sijoitus:** $A = \\pi(41\\,\\text{m})^2 = 5281\\,\\text{m}^2$. Tuulen teho on $P_\\text{tuuli} = \\tfrac{1}{2} \\cdot 1{,}2\\,\\text{kg/m}^3 \\cdot 5281\\,\\text{m}^2 \\cdot (10\\,\\text{m/s})^3 = 3{,}169\\,\\text{MW}$. Siis $\\eta = \\dfrac{1{,}285\\,\\text{MW}}{3{,}169\\,\\text{MW}} = 0{,}4055 \\approx 41\\,\\%$.",
+        "**Järkevyys:** Tulos on alle $100\\,\\%$, koska roottori ei voi pysäyttää kaikkea tuulta. Se on tyypillinen tuulivoimalalle."
+      ]
+    },
+    {
+      "id": "p-25",
+      "tier": 2,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "communication"
+      ],
+      "min": 3,
+      "review": [
+        "fy4-8",
+        "fy3-2"
+      ],
+      "nimi": "Laatikko karkealla tasolla",
+      "kysymys": "Laatikko liukuu levosta alas karkeaa kaltevaa tasoa. Mikä väite laatikon energiasta on oikein? Karkea taso tarkoittaa, että pinnalla on kitkaa. Kitka on liikettä vastustava voima.",
+      "choices": [
+        {
+          "text": "Mekaaninen energia säilyy, koska vain painovoima tekee työtä.",
+          "feedback": "Myös kitka tekee työtä, ja se on negatiivista. Siksi mekaaninen energia pienenee."
+        },
+        {
+          "text": "Mekaaninen energia pienenee. Kitka tekee negatiivisen työn, ja energiaa muuttuu sisäenergiaksi, joka siirtyy lämpönä ympäristöön.",
+          "correct": true,
+          "feedback": "Oikein. $E_\\text{p0} + E_\\text{k0} + W_\\text{kitka} = E_\\text{p} + E_\\text{k}$, ja $W_\\text{kitka} < 0$. Kokonaisenergia pysyy samana."
+        },
+        {
+          "text": "Mekaaninen energia pienenee, koska osa energiasta häviää kokonaan.",
+          "feedback": "Energia ei häviä. Kun mekaaninen energia pienenee, sisäenergia kasvaa saman verran."
+        }
+      ],
+      "ratkaisu": [
+        "**Periaate:** Energiaperiaate: $E_\\text{p0} + E_\\text{k0} + W = E_\\text{p} + E_\\text{k}$. Tässä $W$ on muiden kuin painovoiman tekemä työ.",
+        "**Päätelmä:** Kitkan työ on negatiivinen, joten loppuhetken mekaaninen energia on pienempi. Erotus muuttuu sisäenergiaksi, joka siirtyy lämpönä ympäristöön."
+      ]
+    },
+    {
+      "id": "p-26",
+      "tier": 2,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "transfer"
+      ],
+      "min": 4,
+      "review": [
+        "fy4-10",
+        "fy4-8"
+      ],
+      "nimi": "Tarttuva törmäys",
+      "kysymys": "Ilmatyynyradalla vaunu ($0{,}50\\,\\text{kg}$, $2{,}0\\,\\text{m/s}$) törmää levossa olevaan vaunuun ($0{,}50\\,\\text{kg}$). Vaunut tarttuvat yhteen. Ne liikkuvat sen jälkeen nopeudella $1{,}0\\,\\text{m/s}$. Mikä väite on oikein? Törmäys, jossa vaunut tarttuvat yhteen, on epäkimmoinen. Siinä liike-energia ei säily.",
+      "choices": [
+        {
+          "text": "Liikemäärä säilyy ($1{,}0\\,\\text{kg·m/s}$), mutta liike-energia pienenee $1{,}0\\,\\text{J}$:sta $0{,}50\\,\\text{J}$:iin.",
+          "correct": true,
+          "feedback": "Oikein. Radalla ei ole ulkoista vaakavoimaa, joten $\\Sigma p$ säilyy. Puuttuva $0{,}50\\,\\text{J}$ muuttuu sisäenergiaksi, joka siirtyy lämpönä ympäristöön."
+        },
+        {
+          "text": "Sekä liikemäärä että liike-energia säilyvät, koska ne säilyvät aina.",
+          "feedback": "Liikemäärä säilyy, kun ulkoisia voimia ei ole. Liike-energia säilyy vain kimmoisessa törmäyksessä. Tässä liike-energia on törmäyksen jälkeen $0{,}50\\,\\text{J}$."
+        },
+        {
+          "text": "Liikemäärä pienenee, koska yhteinen nopeus on pienempi kuin alkunopeus.",
+          "feedback": "Nopeus puolittuu, mutta massa kaksinkertaistuu. Liikemäärä on $1{,}0\\,\\text{kg}\\cdot 1{,}0\\,\\text{m/s} = 1{,}0\\,\\text{kg·m/s}$ kuten ennen törmäystä."
+        }
+      ],
+      "ratkaisu": [
+        "**Laskenta:** ennen törmäystä $p = 0{,}50 \\cdot 2{,}0 = 1{,}0\\,\\text{kg·m/s}$ ja $E_\\text{k} = \\tfrac{1}{2} \\cdot 0{,}50 \\cdot 2{,}0^2 = 1{,}0\\,\\text{J}$. Jälkeen $p = 1{,}0 \\cdot 1{,}0 = 1{,}0\\,\\text{kg·m/s}$ ja $E_\\text{k} = \\tfrac{1}{2} \\cdot 1{,}0 \\cdot 1{,}0^2 = 0{,}50\\,\\text{J}$.",
+        "**Päätelmä:** Liikemäärä säilyy, mutta mekaaninen energia ei. Törmäys on epäkimmoinen. Puuttuva $0{,}50\\,\\text{J}$ muuttuu sisäenergiaksi, joka siirtyy lämpönä ympäristöön."
+      ]
+    },
+    {
+      "id": "p-27",
+      "tier": 2,
+      "kind": "choice",
+      "comp": [
+        "experiment"
+      ],
+      "min": 3,
+      "review": [
+        "fy4-10"
+      ],
+      "nimi": "Liikemäärän säilymisen koe",
+      "kysymys": "Haluat tutkia ilmatyynyradalla kokeella, säilyykö kahden vaunun yhteinen liikemäärä törmäyksessä. Mitä sinun täytyy mitata? Ilmatyynyradalla vaunut liikkuvat lähes ilman kitkaa.",
+      "choices": [
+        {
+          "text": "Vaunujen nopeudet ennen törmäystä, koska ne kertovat liikemäärän.",
+          "feedback": "Pelkät nopeudet eivät riitä. Liikemäärä on $mv$, joten tarvitaan myös massat. Tarvitaan myös liikemäärä törmäyksen jälkeen, jotta säilymistä voi verrata."
+        },
+        {
+          "text": "Törmäyksen kesto ja vaunuihin kohdistuva voima, koska voima määrää liikemäärän.",
+          "feedback": "Vaunujen väliset voimat ovat yhtä suuret ja vastakkaiset. Ne eivät näy summassa. Säilymistä testataan vertaamalla liikemäärien summaa ennen ja jälkeen."
+        },
+        {
+          "text": "Kummankin vaunun massa sekä nopeudet juuri ennen törmäystä ja juuri sen jälkeen.",
+          "correct": true,
+          "feedback": "Oikein. Niistä lasketaan $\\Sigma p = \\Sigma mv$ ennen ja jälkeen. Sitten lukuja verrataan. Vaakasuoralla ilmatyynyradalla ulkoiset vaakavoimat ovat lähes nolla."
+        }
+      ],
+      "ratkaisu": [
+        "**Periaate:** Liikemäärä säilyy, jos $m_1 v_1 + m_2 v_2$ on sama ennen ja jälkeen törmäyksen. Ulkoisten voimien summan pitää olla nolla.",
+        "**Päätelmä:** Tarvitaan massat ja nopeudet molemmilla hetkillä. Voimaa tai kestoa ei tarvita tähän vertailuun."
+      ]
+    },
+    {
+      "id": "p-28",
+      "tier": 2,
+      "kind": "choice",
+      "comp": [
+        "transfer",
+        "math"
+      ],
+      "min": 4,
+      "review": [
+        "fy4-11",
+        "fy4-7",
+        "fy3-2"
+      ],
+      "nimi": "Jarrutusmatka kaksinkertaisella nopeudella",
+      "kysymys": "Auto jarruttaa vakiojarruvoimalla pysähtymään nopeudesta $50\\,\\text{km/h}$ matkalla $10\\,\\text{m}$. Kuinka pitkä on jarrutusmatka samalla jarruvoimalla nopeudesta $100\\,\\text{km/h}$? Vakiojarruvoima tarkoittaa, että voima ei muutu jarrutuksen aikana.",
+      "choices": [
+        {
+          "text": "Noin $20\\,\\text{m}$, koska nopeus on kaksinkertainen.",
+          "feedback": "Matka ei ole suoraan verrannollinen nopeuteen. Työ $Fs$ on yhtä suuri kuin liike-energia $\\tfrac{1}{2}mv^2$. Liike-energia kasvaa nopeuden neliössä."
+        },
+        {
+          "text": "Noin $40\\,\\text{m}$, koska liike-energia nelinkertaistuu ja $Fs = \\tfrac{1}{2}mv^2$.",
+          "correct": true,
+          "feedback": "Oikein. Kun $F$ on vakio, $s = \\dfrac{mv^2}{2F}$ on verrannollinen nopeuden neliöön. Siksi $2^2 \\cdot 10\\,\\text{m} = 40\\,\\text{m}$."
+        },
+        {
+          "text": "Noin $80\\,\\text{m}$, koska matka kasvaa nopeuden kuutiossa.",
+          "feedback": "Liike-energiassa nopeus on toisessa potenssissa, ei kolmannessa. Kolmas potenssi on esimerkiksi tuulen tehossa. Matka on nelinkertainen."
+        }
+      ],
+      "ratkaisu": [
+        "**Periaate:** Jarruvoiman työ pysäyttää auton: $F s = \\tfrac{1}{2}mv^2$. Siitä $s = \\dfrac{mv^2}{2F}$.",
+        "**Päätelmä:** Kun $F$ ja $m$ pysyvät samoina, $s \\propto v^2$. Kaksinkertainen nopeus tekee matkasta nelinkertaisen: $4 \\cdot 10\\,\\text{m} = 40\\,\\text{m}$."
+      ]
+    }
+  ]
+}
