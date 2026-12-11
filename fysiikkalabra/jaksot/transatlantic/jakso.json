@@ -780,7 +780,8 @@
           "id": "about",
           "title": "How to use it",
           "text": [
-            "Print this page, or copy the boxes into your notebook. After each lesson, write the entry for that lesson while it is fresh.",
+            "The boxes on this page are for paper: print the page, or copy the headings into your notebook. After each lesson, write the entry for that lesson while it is fresh.",
+            "Write your answers once, here on paper. Each entry shows the questions its lesson asks at the end; answer them in the boxes, and use the sentences you wrote in the lesson only as notes.",
             "Nothing on this page saves or sends what you write: there are no forms and no accounts. Keep the paper with the rest of your project documents."
           ]
         },
@@ -789,7 +790,7 @@
           "id": "log",
           "title": "Your entries",
           "lead": "One entry for each lesson. Date, what you did, what you learned and your evidence.",
-          "note": "To print: use your browser's print command and choose A4. Each entry stays on one page.",
+          "note": "To print only the lessons you have done, choose those pages in your browser's print dialog (A4). Each entry stays on one page.",
           "prompts": "Questions the lesson asks in its wrap-up",
           "fields": [
             "Date",

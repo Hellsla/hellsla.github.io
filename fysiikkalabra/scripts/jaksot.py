@@ -755,8 +755,8 @@ def _log(d, b):
         links = "".join(f'<a href="{L[n]["file"]}">{esc(u.get("lesson", "Lesson"))} {n}</a>' for n in ns)
         qs = "".join(f'<li><span class="ml-q-n">{esc(u.get("lesson", "Lesson"))} {n}.</span> {esc(q)}</li>' for n in ns for q in log_prompts(d, n))
         fields = "".join(f'<div class="ml-field"><p class="ml-label">{esc(f)}</p><div class="ml-box ml-box-{k}" aria-hidden="true"></div></div>' for k, f in enumerate(b["fields"]))
-        out += (f'<li class="ml-entry" id="{esc(e["id"])}"><h3>{esc(e["title"])}</h3>'
-                + (f'<p class="ml-from">{esc(u.get("lessons", "Lessons"))}: {links}</p>' if ns else "")
+        out += (f'<li class="ml-entry" id="{esc(e["id"])}"><h3>{f'<a href="{L[ns[0]]["file"]}">{esc(e["title"])}</a>' if len(ns) == 1 else esc(e["title"])}</h3>'
+                + (f'<p class="ml-from">{esc(u.get("lessons", "Lessons"))}: {links}</p>' if len(ns) > 1 else "")
                 + (f'<div class="ml-prompts"><p class="ml-k">{esc(b.get("prompts", ""))}</p><ul>{qs}</ul></div>' if qs else "")
                 + f'<div class="ml-fields">{fields}</div></li>')
     note = f'<p class="ml-note">{esc(b["note"])}</p>' if b.get("note") else ""

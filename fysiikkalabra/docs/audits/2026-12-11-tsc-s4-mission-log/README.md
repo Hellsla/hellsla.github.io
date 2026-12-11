@@ -39,3 +39,10 @@ ei nimiä, logoja, rahaa eikä lupauksia; arviointikehys ei kuulu tähän.
 ## Katselmoinnit
 
 Alla.
+
+Pedagoginen: PASS (ei P0; `pedagogy.md`). Visuaalinen: PASS (ei kriittisiä; `visual.md`).
+Tehdyt korjaukset: sivun teksti sanoo, että ruudut ovat paperia (tulosta tai kopioi vihkoon) ja että vastaukset kirjoitetaan kerran tähän;
+ohje tulostaa vain tehdyt lessonit; kirjoitusruudut 30 mm ja 18 mm, tulosteen teksti 11 pt; yhden lessonin merkinnässä otsikko on lessonlinkki
+(ei "Lessons: Lesson N" -riviä).
+Ei tehty: wrap-up-kysymysten irrottaminen asiayhteydestä (lessonin 10 "Figure 1", lessonin 1 "the work part"; lessonien sisältöä, 75.C3), kysymysten
+kohdistus neljään ruutuun (ruutujen nimet ovat opettajan määrittämät), koko sivun kuvakaappaukset 360/390 px (ruudut tarkistettu selaimella: ei sivuttaisvieritystä).
