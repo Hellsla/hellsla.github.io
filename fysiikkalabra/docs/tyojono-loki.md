@@ -914,3 +914,6 @@ Ajastettu ajo 47726569135 (01:04 UTC) epäonnistui layout-jobeissa: 11 sivun ras
 
 ## 65.1 Vihkojen kansikuvitus, vaihe 1 (2026-12-07)
 `print_book.py`: osan etukanteen `assets/shared/vihkokuvitus/<kurssi>-osa<k>.svg` vain jos tiedosto on (ei koskaan toisen osan kuvaa); sisältölohko 55 px (rule-marginaali 30 → 15,45 mm). Kansilla 8 hyväksyttyä osan 1 kuvaa. 21 uutta kuvaa vain `docs/audits/2026-12-07-kansikuvitus-uudet/` (odottavat B-kirjausta).
+
+## 76.1 Luokkanäytön onnenpyörä (2026-12-11)
+`tyokalut/luokkanaytto.html`: kortti Onnenpyörä (nimet tai numerot, SVG-pyörä, `crypto.getRandomValues` hylkäysotannalla, poista arvottu, nollaus; nimiä ei tallenneta, vain numeroasetukset). Testi `scripts/test_onnenpyora.py` (ei vielä CI:ssä: `.github/workflows` on jaettu). Kuvat `docs/audits/2026-12-11-onnenpyora-kuvat/`.

@@ -251,8 +251,9 @@ button:hover{filter:brightness(.975)}
 .card.picked{outline:3px solid var(--pink-strong);outline-offset:2px}
 .card.dragging{cursor:grabbing;box-shadow:0 26px 60px rgba(1,33,105,.3)}
 .card.dragging,.card.dragging *{user-select:none}
-.card button,.card input{cursor:pointer;touch-action:manipulation}
+.card button,.card input,.card textarea{cursor:pointer;touch-action:manipulation}
 .card input{cursor:text}
+.card input[type=checkbox]{cursor:pointer}
 .card-bar{position:absolute;top:0;left:0;right:0;z-index:5;height:32px;display:flex;align-items:center;justify-content:space-between;gap:6px;padding:0 6px 0 16px;border-radius:var(--radius) var(--radius) 0 0;background:linear-gradient(rgba(255,255,255,.97),rgba(255,255,255,.75));opacity:0;transition:opacity .15s;user-select:none}
 .card:hover .card-bar,.card.dragging .card-bar,.card:focus-within .card-bar{opacity:1}
 @media(hover:none){.card-bar{opacity:1}}
@@ -281,6 +282,46 @@ button:hover{filter:brightness(.975)}
 .timer-set{display:flex;align-items:center;gap:5px;margin-left:auto}
 .timer-set input{width:64px;border:1px solid var(--line);border-radius:999px;padding:3px 8px;color:var(--navy);background:#fff;text-align:center;font-weight:800;font-size:13px;font-variant-numeric:tabular-nums}
 .timer-set button{padding:4px 10px;font-size:12px}
+
+/* --- Lucky wheel (Onnenpyörä): draws a name or a number ------------------ */
+.wheel-widget{container-type:size;background:#fff}
+.card.wheel-widget{cursor:default}
+.wheel-body{position:absolute;inset:34px 0 0 0;overflow:auto;padding:6px 16px 16px;display:grid;grid-template-columns:minmax(0,1fr);gap:16px;align-content:start;touch-action:pan-y}
+@container (min-width:640px){
+  .wheel-body{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:start}
+}
+.wheel-main{display:flex;flex-direction:column;align-items:center;gap:10px;min-width:0}
+.wheel-svg{display:block;width:100%;height:auto;aspect-ratio:1;max-width:560px;max-height:max(180px,calc(100cqh - 270px))}
+.wheel-seg{stroke:#fff;stroke-width:.8}
+.wheel-seg.win{stroke:#fff;stroke-width:7}
+.wheel-seg.win2{stroke:#012169;stroke-width:3}
+.wheel-label{font-family:Lato,Arial,sans-serif;font-weight:800;dominant-baseline:central}
+.wheel-result{width:100%;text-align:center;font-family:Lato,Arial,sans-serif;font-weight:900;font-size:clamp(34px,7cqw,64px);line-height:1.1;overflow-wrap:anywhere;min-height:1.1em;color:var(--navy)}
+.wheel-result.long{font-size:clamp(24px,4.2cqw,42px);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.wheel-note{min-height:1.3em;margin:0;text-align:center;font-size:16px;font-weight:700;color:var(--navy)}
+.wheel-actions{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.wheel-actions button{padding:12px 26px;font-size:20px;min-height:48px}
+.wheel-actions .primary{background:var(--navy);color:#fff}
+button:disabled{opacity:.5;cursor:default;filter:none}
+.wheel-set{display:flex;flex-direction:column;gap:12px;min-width:0}
+.wheel-tabs{display:flex;gap:6px}
+.wheel-tabs button{flex:1;padding:10px 14px;font-size:17px;min-height:44px;border:2px solid var(--navy);background:#fff}
+.wheel-tabs button[aria-pressed="true"]{background:var(--navy);color:#fff}
+.wheel-names{width:100%;min-height:150px;height:min(280px,32cqh);resize:vertical;border:2px solid var(--navy);border-radius:14px;padding:10px 12px;font:600 18px/1.35 "Work Sans",Arial,sans-serif;color:var(--navy);background:#fff;cursor:text;touch-action:auto}
+.wheel-names::placeholder{color:#4a5675;opacity:1}
+.wheel-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:18px;font-weight:700}
+.wheel-row input[type=number]{width:84px;border:2px solid var(--navy);border-radius:12px;padding:8px 10px;font:800 20px "Work Sans",Arial,sans-serif;color:var(--navy);text-align:center}
+.wheel-check{display:flex;align-items:center;gap:10px;min-height:44px;font-size:18px;font-weight:700;cursor:pointer}
+.wheel-widget .wheel-check input{width:26px;height:26px;accent-color:var(--navy);cursor:pointer}
+.wheel-small{padding:8px 14px;font-size:15px;min-height:40px;border:2px solid var(--navy);background:#fff}
+.wheel-nums{display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:6px}
+.wheel-nums button{min-height:42px;padding:6px 0;font-size:18px;font-weight:800;border:2px solid var(--navy);border-radius:12px;background:var(--navy);color:#fff;font-variant-numeric:tabular-nums}
+.wheel-nums button[aria-pressed="false"]{background:#fff;color:var(--navy);text-decoration:line-through}
+.wheel-hist{margin:0;font-size:17px;font-weight:700;line-height:1.4;overflow-wrap:anywhere}
+.wheel-hist b{font-weight:900}
+.wheel-hidden{display:none!important}
+@media(prefers-reduced-motion:reduce){.wheel-widget *{transition:none!important}}
+@media(forced-colors:active){.wheel-seg{stroke:CanvasText}}
 
 body.bg-navy{--surface:#012169;--panel:#fff;--shadow:0 14px 42px rgba(0,0,0,.18)}
 body.bg-navy{background:var(--navy)}
@@ -315,6 +356,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       <div class="toolbar-group" aria-label="Näytä widgetit">
         <button class="widget-toggle on" data-widget="timer">Ajastin</button>
         <button class="widget-toggle on" data-widget="clock">Kello</button>
+        <button class="widget-toggle" data-widget="wheel" title="Onnenpyörä (O)">Onnenpyörä</button>
       </div>
       <div class="toolbar-group bg-group" aria-label="Taustaväri">
         <button class="bg-btn on" data-bg="light" title="Vaalea tausta">○</button>
@@ -430,6 +472,42 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
         <span class="timer-set"><input id="timeInput" type="text" inputmode="decimal" value="5:00" aria-label="Aseta aika (min tai mm:ss)" title="Kirjoita minuutit (esim. 5 tai 2:30) ja paina Enter"><button id="setTime">Aseta</button></span>
         <button class="card-close" title="Piilota ajastin" aria-label="Piilota ajastin">×</button></div>
       <iframe class="timer-frame" id="timerFrame" title="Ahjo-kehäajastin"></iframe>
+      <div class="card-resize" title="Muuta kokoa vetämällä"></div>
+    </section>
+    <section class="widget card wheel-widget" id="wheel" data-card="wheel" aria-label="Onnenpyörä">
+      <div class="card-bar"><span class="card-grip">⠿ Onnenpyörä</span><button class="card-close" title="Piilota onnenpyörä" aria-label="Piilota onnenpyörä">×</button></div>
+      <div class="wheel-body">
+        <div class="wheel-main">
+          <svg class="wheel-svg" id="wheelSvg" viewBox="-110 -110 220 220" role="img" aria-label="Onnenpyörä" data-noi18n>
+            <g id="wheelRot"></g>
+            <circle r="7" fill="#fff" stroke="#012169" stroke-width="2"></circle>
+            <polygon points="-9,-109 9,-109 0,-88" fill="#d11d5a" stroke="#fff" stroke-width="2" stroke-linejoin="round"></polygon>
+          </svg>
+          <div class="wheel-result" id="wheelResult" role="status" aria-live="polite" data-noi18n></div>
+          <p class="wheel-note" id="wheelNote" data-noi18n></p>
+          <div class="wheel-actions">
+            <button class="primary" id="wheelSpin">Pyöräytä</button>
+            <button id="wheelReset">Nollaa</button>
+          </div>
+        </div>
+        <div class="wheel-set">
+          <div class="wheel-tabs" role="group" aria-label="Arvonnan tyyppi">
+            <button type="button" id="wheelTabNames" data-wmode="names" aria-pressed="false">Nimet</button>
+            <button type="button" id="wheelTabNums" data-wmode="numbers" aria-pressed="true">Numerot</button>
+          </div>
+          <div id="wheelNamesPane">
+            <textarea class="wheel-names" id="wheelNames" aria-label="Nimilista, yksi nimi per rivi" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-noi18n></textarea>
+            <p style="margin:8px 0 0"><button type="button" class="wheel-small" id="wheelClearNames">Tyhjennä lista</button></p>
+          </div>
+          <div id="wheelNumsPane">
+            <label class="wheel-row" for="wheelMax">Suurin numero <input id="wheelMax" type="number" inputmode="numeric" min="2" max="100" value="30"></label>
+            <div class="wheel-nums" id="wheelNums" role="group" aria-label="Käytössä olevat numerot"></div>
+            <p style="margin:8px 0 0"><button type="button" class="wheel-small" id="wheelAllNums">Kaikki numerot</button></p>
+          </div>
+          <label class="wheel-check"><input type="checkbox" id="wheelRemove"> Poista arvottu listalta</label>
+          <p class="wheel-hist wheel-hidden" id="wheelHist" data-noi18n></p>
+        </div>
+      </div>
       <div class="card-resize" title="Muuta kokoa vetämällä"></div>
     </section>
     <section class="card calc" id="calc" data-card="calc" aria-label="Laskin">
@@ -590,6 +668,25 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     "Aseta aika (min tai mm:ss)": "Set time (min or mm:ss)",
     "Aseta": "Set",
     "Piilota ajastin": "Hide timer",
+    "Onnenpyörä (O)": "Lucky wheel (O)",
+    "Onnenpyörä": "Lucky wheel",
+    "⠿ Onnenpyörä": "⠿ Lucky wheel",
+    "Piilota onnenpyörä": "Hide lucky wheel",
+    "Arvonnan tyyppi": "Type of draw",
+    "Nimet": "Names",
+    "Numerot": "Numbers",
+    "Nimilista, yksi nimi per rivi": "Name list, one name per line",
+    "Tyhjennä lista": "Clear list",
+    "Suurin numero": "Largest number",
+    "Käytössä olevat numerot": "Numbers in use",
+    "Kaikki numerot": "All numbers",
+    "Poista arvottu listalta": "Remove the drawn one from the list",
+    "Pyöräytä": "Spin",
+    "Arvotut": "Drawn",
+    "Lista on tyhjä": "The list is empty",
+    "Kaikki on arvottu": "Everything has been drawn",
+    "vaihtoehtoa": "options",
+    "Opiskelija": "Student",
     "⠿ Laskin · Abicus": "⠿ Calculator · Abicus",
     "Sulje laskin": "Close calculator",
     "Peruuta": "Cancel",
@@ -1603,13 +1700,14 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     calcFrame.style.transform = `translateX(-50%) scale(${k})`;
   }
   new ResizeObserver(fitCalc).observe(calcBody);
-  const cardEls = {clock:$('#widget-clock'), timer:$('#widget-timer'), calc:$('#calc')};
+  const cardEls = {clock:$('#widget-clock'), timer:$('#widget-timer'), wheel:$('#wheel'), calc:$('#calc')};
   const CARD_DEFAULTS = {
     clock:{x:73, y:11, w:25, h:26, open:true},
     timer:{x:70, y:40, w:28, h:48, open:true},
-    calc:{x:52, y:11, w:21, h:66, open:false}
+    calc:{x:52, y:11, w:21, h:66, open:false},
+    wheel:{x:38, y:4, w:60, h:92, open:false}
   };
-  const CARD_MIN = {clock:[170,100], timer:[330,360], calc:[180,260]};
+  const CARD_MIN = {clock:[170,100], timer:[330,360], calc:[180,260], wheel:[300,380]};
   let cardState = {};
   try{ cardState = JSON.parse(localStorage.getItem('kiviruukki.cards') || '{}'); }catch(_){ cardState = {}; }
   // the page opens clean: every card starts hidden (position and size are remembered)
@@ -1627,9 +1725,10 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     el.classList.toggle('hidden', !st.open);
     $(`.widget-toggle[data-widget="${k}"]`)?.classList.toggle('on', st.open);
     if (!st.open) return;
-    const w = Math.min(W, Math.max(CARD_MIN[k][0], st.w / 100 * W));
+    const narrow = k === 'wheel' && W < 700; // a phone: the wheel takes the whole width
+    const w = narrow ? W : Math.min(W, Math.max(CARD_MIN[k][0], st.w / 100 * W));
     const h = Math.min(H, Math.max(CARD_MIN[k][1], st.h / 100 * H));
-    const x = Math.min(Math.max(0, st.x / 100 * W), W - w);
+    const x = narrow ? 0 : Math.min(Math.max(0, st.x / 100 * W), W - w);
     const y = Math.min(Math.max(0, st.y / 100 * H), H - h);
     Object.assign(el.style, {left: x + 'px', top: y + 'px', width: w + 'px', height: h + 'px'});
     if (k === 'calc' && !calcFrame.src) calcFrame.src = calcFrame.dataset.src; // load Abicus on first open
@@ -1693,6 +1792,209 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
   layoutCards();
   new ResizeObserver(layoutCards).observe(workspace);
 
+
+  // --- Lucky wheel (Onnenpyörä) ------------------------------------------
+  // Draws one name or number. Names live only in this page's memory while it
+  // is open: they are never written to localStorage or anywhere else, and
+  // nothing is sent. Only the number settings (range, excluded numbers, the
+  // remove option, the mode) are remembered, like the other widgets' settings.
+  // The winner is picked first, uniformly, from crypto.getRandomValues with
+  // rejection sampling (no modulo bias); the animation then stops on it.
+  const wheelApi = (() => {
+    const TWO32 = 4294967296;
+    function randU32(){ const a = new Uint32Array(1); crypto.getRandomValues(a); return a[0]; }
+    // uniform integer 0 .. n-1
+    function randInt(n){
+      if (!Number.isInteger(n) || n < 1 || n > TWO32) throw new RangeError('randInt: n must be an integer from 1 to 2^32');
+      const limit = TWO32 - (TWO32 % n);
+      let x;
+      do { x = randU32(); } while (x >= limit);
+      return x % n;
+    }
+    const randUnit = () => randU32() / TWO32; // [0, 1)
+    function parseLines(text){
+      const out = [];
+      String(text).split(/\r?\n/).forEach((l, i) => { const s = l.replace(/\s+/g, ' ').trim(); if (s) out.push({label: s, line: i}); });
+      return out;
+    }
+
+    const KEY = 'kiviruukki.wheel';
+    const W = {mode: 'numbers', max: 30, off: new Set(), remove: false, history: [], removed: [], usedNums: new Set(), rot: 0, busy: false, result: null, winIdx: -1, pending: null};
+    try{
+      const s = JSON.parse(localStorage.getItem(KEY) || '{}');
+      if (s.mode === 'names' || s.mode === 'numbers') W.mode = s.mode;
+      if (Number.isInteger(s.max) && s.max >= 2 && s.max <= 100) W.max = s.max;
+      if (Array.isArray(s.off)) s.off.forEach(n => { if (Number.isInteger(n) && n >= 1 && n <= 100) W.off.add(n); });
+      W.remove = s.remove === true;
+    }catch(_){}
+    function save(){
+      try{ localStorage.setItem(KEY, JSON.stringify({mode: W.mode, max: W.max, off: [...W.off].sort((a, b) => a - b), remove: W.remove})); }catch(_){}
+    }
+
+    const el = {
+      main: $('#wheelSvg'), svg: $('#wheelSvg'), rot: $('#wheelRot'), result: $('#wheelResult'), note: $('#wheelNote'),
+      spin: $('#wheelSpin'), reset: $('#wheelReset'), tabN: $('#wheelTabNames'), tabM: $('#wheelTabNums'),
+      namesPane: $('#wheelNamesPane'), numsPane: $('#wheelNumsPane'), names: $('#wheelNames'), clearNames: $('#wheelClearNames'),
+      max: $('#wheelMax'), nums: $('#wheelNums'), allNums: $('#wheelAllNums'), remove: $('#wheelRemove'), hist: $('#wheelHist')
+    };
+    const COLORS = [['#012169', '#ffffff'], ['#fca5c7', '#012169'], ['#cfd9f3', '#012169']];
+    const NS = 'http://www.w3.org/2000/svg';
+    const pool = () => W.mode === 'numbers'
+      ? Array.from({length: W.max}, (_, i) => i + 1).filter(n => !W.off.has(n) && !W.usedNums.has(n)).map(n => ({label: String(n), n}))
+      : parseLines(el.names.value);
+
+    const pt = (r, deg) => [r * Math.sin(deg * Math.PI / 180), -r * Math.cos(deg * Math.PI / 180)];
+    const f = x => Math.round(x * 100) / 100;
+    function redraw(){
+      const items = pool(), n = items.length;
+      el.rot.textContent = '';
+      el.svg.setAttribute('aria-label', t('Onnenpyörä') + ', ' + n + ' ' + t('vaihtoehtoa'));
+      const R = 100, seg = 360 / Math.max(n, 1);
+      const labels = n >= 1 && n <= (W.mode === 'numbers' ? 40 : 30);
+      const fs = Math.min(12, 0.55 * 2 * Math.PI * 85 / Math.max(n, 1));
+      const FSMIN = 7; // below this the text is cut with an ellipsis
+      // the biggest font at which the label fits between the rim (r = 92) and the hub without touching its neighbours
+      const fits = (len, sz) => { const inner = 84 - len * sz * 0.62; return inner >= 15 && sz <= 0.85 * 2 * Math.PI * inner / Math.max(n, 1); };
+      const mk = (name, attrs) => { const e = document.createElementNS(NS, name); for (const k in attrs) e.setAttribute(k, attrs[k]); return e; };
+      if (n === 0){
+        el.rot.appendChild(mk('circle', {r: R, fill: '#eef1f7', stroke: '#012169', 'stroke-width': 2}));
+      }
+      items.forEach((it, i) => {
+        const ci = (n % 2 === 1 && n > 1 && i === n - 1) ? 2 : i % 2;
+        const [fill, ink] = COLORS[ci];
+        let g;
+        if (n === 1) g = mk('circle', {r: R, fill, class: 'wheel-seg'});
+        else {
+          const [x0, y0] = pt(R, i * seg), [x1, y1] = pt(R, (i + 1) * seg);
+          g = mk('path', {d: `M0 0L${f(x0)} ${f(y0)}A${R} ${R} 0 0 1 ${f(x1)} ${f(y1)}Z`, fill, class: 'wheel-seg'});
+        }
+        g.dataset.i = i;
+        el.rot.appendChild(g);
+        if (labels){
+          let txt = it.label, lfs = fs;
+          while (lfs > FSMIN && !fits(txt.length, lfs)) lfs -= 0.5;
+          while (txt.length > 3 && !fits(txt.length, lfs)) txt = txt.slice(0, -2) + '…';
+          const mid = (i + .5) * seg;
+          const tx = mk('text', {class: 'wheel-label', fill: ink, 'font-size': f(lfs),
+            transform: n === 1 ? '' : `rotate(${f(mid - 90)})`, x: n === 1 ? 0 : 84, 'text-anchor': n === 1 ? 'middle' : 'end'});
+          tx.textContent = txt;
+          el.rot.appendChild(tx);
+        }
+      });
+      el.rot.appendChild(mk('circle', {r: R, fill: 'none', stroke: '#012169', 'stroke-width': 2.5}));
+      el.rot.setAttribute('transform', `rotate(${f(W.rot)})`);
+      if (W.winIdx >= 0){ const g = el.rot.querySelector(`.wheel-seg[data-i="${W.winIdx}"]:not(.win)`); if (g){ const o = g.cloneNode(); o.removeAttribute('data-i'); o.setAttribute('fill', 'none'); o.classList.add('win'); o.setAttribute('pointer-events', 'none'); el.rot.appendChild(o); const o2 = o.cloneNode(); o2.setAttribute('class', 'wheel-seg win2'); el.rot.appendChild(o2); } } // outline on top, the label stays readable
+    }
+
+    function render(){
+      const items = pool();
+      const nm = W.mode === 'names';
+      el.tabN.setAttribute('aria-pressed', String(nm)); el.tabM.setAttribute('aria-pressed', String(!nm));
+      el.namesPane.classList.toggle('wheel-hidden', !nm); el.numsPane.classList.toggle('wheel-hidden', nm);
+      el.remove.checked = W.remove;
+      el.spin.disabled = W.busy || items.length === 0;
+      el.reset.disabled = W.busy;
+      el.names.readOnly = W.busy; el.clearNames.disabled = W.busy;
+      el.max.disabled = W.busy; el.allNums.disabled = W.busy; el.remove.disabled = W.busy; el.tabN.disabled = el.tabM.disabled = W.busy;
+      el.result.textContent = (!W.busy && W.result) ? W.result.label : '?';
+      el.result.classList.toggle('long', !!(W.result && W.result.label.length > 16));
+      el.note.textContent = W.busy ? '' : (items.length === 0 ? t(W.history.length ? 'Kaikki on arvottu' : 'Lista on tyhjä') : '');
+      el.names.placeholder = `${t('Opiskelija')} 1\n${t('Opiskelija')} 2\n${t('Opiskelija')} 3\n…`;
+      el.hist.classList.toggle('wheel-hidden', W.history.length === 0);
+      el.hist.textContent = '';
+      if (W.history.length){ const b = document.createElement('b'); b.textContent = t('Arvotut') + ': '; el.hist.append(b, W.history.join(', ')); }
+      // number toggles
+      if (nm === false){
+        if (el.nums.children.length !== W.max){
+          el.nums.textContent = '';
+          for (let n = 1; n <= W.max; n++){ const b = document.createElement('button'); b.type = 'button'; b.textContent = n; b.dataset.n = n; el.nums.appendChild(b); }
+        }
+        [...el.nums.children].forEach(b => {
+          const n = +b.dataset.n; b.setAttribute('aria-pressed', String(!W.off.has(n) && !W.usedNums.has(n)));
+          b.disabled = W.busy || W.usedNums.has(n);
+        });
+        el.max.value = W.max;
+      }
+    }
+    function flush(){ if (W.pending){ clearTimeout(W.pending.timer); const fn = W.pending.fn; W.pending = null; fn(); } }
+    function refresh(){ redraw(); render(); }
+
+    function finishSpin(winner, poolIdx){
+      W.busy = false; W.result = winner; W.winIdx = poolIdx; W.history.push(winner.label);
+      redraw(); render();
+      if (W.remove){
+        W.pending = {fn: () => {
+          if (W.mode === 'numbers') W.usedNums.add(winner.n);
+          else {
+            const lines = el.names.value.split(/\r?\n/); lines.splice(winner.line, 1); el.names.value = lines.join('\n');
+            W.removed.push(winner.label);
+          }
+          W.rot = 0; W.winIdx = -1; refresh();
+        }, timer: setTimeout(flush, 1400)};
+      }
+    }
+    function spin(){
+      if (W.busy) return;
+      flush();
+      const items = pool(); if (!items.length){ render(); return; }
+      const i = randInt(items.length), winner = items[i];
+      const seg = 360 / items.length;
+      const phi = (i + .5) * seg + (randUnit() - .5) * .8 * seg; // somewhere inside the middle of the slice
+      const cur = W.rot % 360;
+      const delta = ((-phi - cur) % 360 + 360) % 360 + 360 * (4 + randInt(3));
+      W.busy = true; W.result = null; W.winIdx = -1; render(); redraw();
+      el.main.closest('.wheel-body').scrollTo({top: 0}); // a phone: the wheel and its pointer in view
+      const reduced = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const dur = reduced ? 0 : 4800;
+      const end = () => { W.rot = ((cur + delta) % 360 + 360) % 360; el.rot.setAttribute('transform', `rotate(${f(W.rot)})`); finishSpin(winner, i); };
+      if (!dur){ end(); return; }
+      const t0 = performance.now();
+      const step = now => {
+        const p = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - p, 4); // slows down smoothly
+        el.rot.setAttribute('transform', `rotate(${f(cur + delta * e)})`);
+        if (p < 1) requestAnimationFrame(step); else end();
+      };
+      requestAnimationFrame(step);
+    }
+    function reset(){
+      if (W.busy) return;
+      flush();
+      if (W.removed.length){ el.names.value = [el.names.value.replace(/\s+$/, ''), ...W.removed].filter(x => x !== '').join('\n'); }
+      W.removed = []; W.history = []; W.usedNums.clear(); W.result = null; W.winIdx = -1; W.rot = 0;
+      refresh();
+    }
+
+    el.spin.addEventListener('click', spin);
+    el.reset.addEventListener('click', reset);
+    [el.tabN, el.tabM].forEach(b => b.addEventListener('click', () => {
+      if (W.busy || W.mode === b.dataset.wmode) return;
+      flush(); W.mode = b.dataset.wmode; W.history = []; W.result = null; W.winIdx = -1; W.rot = 0; save(); refresh();
+      (W.mode === 'names' ? el.names : el.max).focus();
+    }));
+    el.names.addEventListener('input', () => { flush(); W.result = null; W.winIdx = -1; W.rot = 0; refresh(); });
+    el.clearNames.addEventListener('click', () => { flush(); el.names.value = ''; W.removed = []; W.history = []; W.result = null; W.winIdx = -1; W.rot = 0; refresh(); el.names.focus(); });
+    el.max.addEventListener('change', () => {
+      flush();
+      let v = Math.round(Number(el.max.value));
+      if (!Number.isFinite(v)) v = W.max;
+      W.max = Math.max(2, Math.min(100, v));
+      W.off = new Set([...W.off].filter(n => n <= W.max)); W.usedNums.clear(); W.history = []; W.result = null; W.winIdx = -1; W.rot = 0;
+      el.nums.textContent = ''; save(); refresh();
+    });
+    el.nums.addEventListener('click', e => {
+      const b = e.target.closest('button'); if (!b || W.busy) return;
+      flush(); const n = +b.dataset.n; if (W.off.has(n)) W.off.delete(n); else W.off.add(n);
+      W.result = null; W.winIdx = -1; save(); refresh();
+    });
+    el.allNums.addEventListener('click', () => { flush(); W.off.clear(); W.result = null; W.winIdx = -1; save(); refresh(); });
+    el.remove.addEventListener('change', () => { flush(); W.remove = el.remove.checked; save(); render(); });
+    document.addEventListener('langchange', render);
+    document.addEventListener('langchange', redraw);
+    refresh();
+    return {randInt, parseLines, pool, state: W};
+  })();
+  window.kiviruukkiWheel = {randInt: wheelApi.randInt, parseLines: wheelApi.parseLines};
+
   // --- Background, presentation and fullscreen ---------------------------
   const bgButtons=$$('.bg-btn');
   function setBg(bg){
@@ -1726,10 +2028,12 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     }
     const typing=e.target.isContentEditable || e.target.closest('input,textarea,select,[contenteditable="true"],.math-editor');
     if(typing || e.ctrlKey || e.metaKey || e.altKey) return;
+    if(e.target.closest('#wheel')) return; // Space and Enter belong to the wheel's own buttons
     if(e.code==='Space'){e.preventDefault();toggleTimer();}
     else if(e.key.toLowerCase()==='r') resetTimer();
     else if(e.key.toLowerCase()==='f') toggleFullscreen();
     else if(e.key.toLowerCase()==='l') toggleCard('calc');
+    else if(e.key.toLowerCase()==='o') toggleCard('wheel');
     else if(e.key==='+') adjustTime(60000);
     else if(e.key==='-') adjustTime(-60000);
     else if(e.key.toLowerCase()==='p') setPen(!noteWidget.classList.contains('drawing'));
