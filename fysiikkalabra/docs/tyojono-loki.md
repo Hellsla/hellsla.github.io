@@ -920,3 +920,6 @@ Ajastettu ajo 47726569135 (01:04 UTC) epäonnistui layout-jobeissa: 11 sivun ras
 
 ## 76.3 Onnenpyörä: luokkalistan liittäminen (2026-12-11)
 Nimikenttään liitetty oppilashallintojärjestelmän lista (`numero<TAB>[Sukunimi Etunimi](linkki)<TAB>[luokka](linkki)`; myös ilman linkkejä numero+nimi+luokka tabeilla) muunnetaan muotoon `Etunimi S`; pelkkä nimi pysyy ennallaan. Vahvistus ja ohje fi/en. Ei tallennusta eikä lähetystä; testeissä vain keksityt nimet (`scripts/test_onnenpyora.py`). Juurikopio: jonon 76.4.
+
+## 76.5 Onnenpyörä: Näytä isona ja Kysymykset (2026-12-11)
+`Näytä isona`: pyörä ja tulos koko näytölle (Fullscreen API, CSS-varmistus; Esc ja Sulje; Tab pysyy näkymässä; asetukset piilossa). Kolmas tila Kysymykset: opettajan kysymyslista, pyörällä kysymysten numerot, kysymys isona tekstinä (pitkä rivittyy ja pienenee, ei leikkaudu), poista arvottu numeron mukaan; tekstiä ei muunneta, ei tallennusta (vain tila), ei verkkopyyntöjä. Testit `scripts/test_onnenpyora.py`, kuvat `docs/audits/2026-12-11-onnenpyora-isona-kuvat/`. Juurikopio: jonon 76.4.
