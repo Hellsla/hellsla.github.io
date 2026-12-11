@@ -139,7 +139,7 @@ def _bank_tasks(uid, lang, items, drafts):
     when they have a `figure`. Only a reviewed bank is in the index; `drafts` (check, report) takes every bank file there is, in the language
     when it has one and in Finnish otherwise (the language-neutral fields are the same)."""
     if uid not in pankki.units_with_bank(): return []
-    if not drafts and pankki.status(uid)["state"] != "reviewed": return []
+    if not drafts and (not pankki.PAGES or pankki.status(uid)["state"] != "reviewed"): return []   # nor before its page is built (pankki.PAGES)
     d = pankki.load(uid, lang) or pankki.load(uid, pankki.SOURCE)
     out = []
     for t in d["tehtavat"]:

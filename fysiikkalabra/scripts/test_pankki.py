@@ -152,6 +152,9 @@ h = P.content_hash(UNIT)
 for n in ("science", "pedagogy", "visual"): (rv / f"{n}.md").write_text(f"VERDICT: PASS\nCONTENT-HASH: {h}\n", encoding="utf-8")
 pub = {u: set(["fi", "en", "fi-easy"]) for u in FY9}
 fi = V.build("fi", pub)
+expect("a reviewed bank is not in the index while its page is not built (PAGES False): no link to a missing page", not any(t.get("new") for t in fi["tasks"]))
+P.PAGES = True
+fi = V.build("fi", pub)
 b = [t for t in fi["tasks"] if t.get("new")]
 expect("a reviewed bank is in the index", len(b) == 4 and {t["unit"] for t in b} == {UNIT}, b)
 expect("the index of a translation has the same bank ids", [t["id"] for t in V.build("en", pub)["tasks"] if t.get("new")] == [t["id"] for t in b])
