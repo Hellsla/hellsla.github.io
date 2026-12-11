@@ -245,8 +245,43 @@ def hero():
     return f.svg()
 
 
+# --- chapter task tarkistus-2: four I(t) graphs on identical axes (options of one multiple-choice task) --------------
+def _opt_current(fid, desc, fn, zero=False, pts=None):
+    f = new(fid, 220, "Kuvaaja: virta I ajan t funktiona, aika-akseli 0–10 ja virta-akseli 0–1,25 samassa mittakaavassa. " + desc)
+    ax = Axes(f, (92, 190), (470, 150), x=(0, 10), y=(0, 1.25), xticks=[], yticks=[], xlabel=r"t", ylabel=r"I",
+              origin_label=False)
+    if fn is not None:
+        ax.curve(fn, 0, 10, HOT, 3, steps=200)
+    if pts:
+        ax.line(pts, HOT, 3)
+    if zero:
+        ax.line([(0, 0), (10, 0)], HOT, 3)
+        f.tex(ax.X(8.6), ax.Y(0) - 22, r"I = 0", "middle", w=70)
+    return f.svg()
+
+
+def opt_current_decay():
+    return _opt_current("fy613-opt-decay", "Virta on suurimmillaan ajan 0 kohdalla ja pienenee jyrkästi ja sitten yhä loivemmin lähelle nollaa.",
+                        lambda t: 1.1 * math.exp(-t / 1.6))
+
+
+def opt_current_rise():
+    return _opt_current("fy613-opt-rise", "Virta on nolla ajan 0 kohdalla ja kasvaa suoraa viivaa pitkin aikavälin loppuun.",
+                        lambda t: 1.1 * t / 10)
+
+
+def opt_current_plateau():
+    return _opt_current("fy613-opt-plateau", "Virta on vakio keskikorkeudella lähes koko aikavälin ja putoaa lopussa pystysuoraan nollaan.", None,
+                        pts=[(0, 0.6), (9.5, 0.6), (9.5, 0)])
+
+
+def opt_current_zero():
+    return _opt_current("fy613-opt-zero", "Virta on nolla koko aikavälin: kuvaaja kulkee aika-akselia pitkin.", None, zero=True)
+
+
 FIGURES = {"hero": hero, "rakenne": structure, "lataus": charging, "eriste": dielectric, "energia": energy,
-           "ex-qu": ex_qu, "ex-qu2": ex_qu2}
+           "ex-qu": ex_qu, "ex-qu2": ex_qu2,
+           "opt-decay": opt_current_decay, "opt-rise": opt_current_rise, "opt-plateau": opt_current_plateau, "opt-zero": opt_current_zero}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "hero": "decorative",
@@ -256,4 +291,8 @@ REUSE = {
     "energia": "reveals: W = 1/2 Q U as the area under the (Q, U) line, the mean voltage U/2",
     "ex-qu": "safe: a capacitor's (Q, U) line from the origin to (70 µC; 14 V), no energy or capacitance written",
     "ex-qu2": "safe: a second capacitor's (Q, U) line from the origin to (120 µC; 8 V), no capacitance or energy written (REUSE: slope and energy are for the student to compute)",
+    "opt-rise": "safe: one option of task tarkistus-2 (the charging current of a capacitor), no verdict",
+    "opt-plateau": "safe: one option of task tarkistus-2 (the charging current of a capacitor), no verdict",
+    "opt-zero": "safe: one option of task tarkistus-2 (the charging current of a capacitor), no verdict",
+    "opt-decay": "reveals: the right option of tarkistus-2 (the charging current is largest at first and falls towards zero)",
 }

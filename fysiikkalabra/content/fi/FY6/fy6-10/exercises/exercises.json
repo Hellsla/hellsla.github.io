@@ -56,20 +56,24 @@
       "choices": [
         {
           "text": "Villa jää neutraaliksi, koska hankaus synnyttää sauvaan uusia elektroneja tyhjästä.",
-          "feedback": "Varaus ei synny tyhjästä. Elektroneja ei luoda, vaan ne siirtyvät kappaleesta toiseen, joten sauvan saama negatiivinen varaus puuttuu jostain muualta: villasta."
+          "feedback": "Varaus ei synny tyhjästä. Elektroneja ei luoda, vaan ne siirtyvät kappaleesta toiseen, joten sauvan saama negatiivinen varaus puuttuu jostain muualta: villasta.",
+          "figure": "fy6-10/pick-wool-neutral"
         },
         {
           "text": "Villa on negatiivinen kuten sauva, koska hankaus antaa kummallekin ylimääräisiä elektroneja.",
-          "feedback": "Kummallekaan ei voi tulla elektroneja ilman, että ne tulevat jostain. Kun sauva saa elektroneja, villan täytyy menettää niitä, joten villa jää positiiviseksi."
+          "feedback": "Kummallekaan ei voi tulla elektroneja ilman, että ne tulevat jostain. Kun sauva saa elektroneja, villan täytyy menettää niitä, joten villa jää positiiviseksi.",
+          "figure": "fy6-10/pick-wool-negative"
         },
         {
           "text": "Villa on positiivinen ja itseisarvoltaan yhtä suuri, koska elektroneja siirtyi sauvaan.",
           "correct": true,
-          "feedback": "Oikein: hierottaessa elektroneja siirtyy kappaleesta toiseen. Sauva sai elektroneja ja villa menetti saman verran, joten kappaleiden varaukset ovat itseisarvoltaan yhtä suuret mutta vastakkaismerkkiset, ja kokonaisvaraus säilyy."
+          "feedback": "Oikein: hierottaessa elektroneja siirtyy kappaleesta toiseen. Sauva sai elektroneja ja villa menetti saman verran, joten kappaleiden varaukset ovat itseisarvoltaan yhtä suuret mutta vastakkaismerkkiset, ja kokonaisvaraus säilyy.",
+          "figure": "fy6-10/pick-wool-equal-positive"
         },
         {
           "text": "Villa on positiivinen mutta vähemmän varautunut, koska osa varauksesta muuttui lämmöksi.",
-          "feedback": "Varaus ei muutu miksikään muuksi eikä häviä. Varauksen säilymisen mukaan eristetyn systeemin kokonaisvaraus pysyy samana, joten villan varaus on itseisarvoltaan sama kuin sauvan."
+          "feedback": "Varaus ei muutu miksikään muuksi eikä häviä. Varauksen säilymisen mukaan eristetyn systeemin kokonaisvaraus pysyy samana, joten villan varaus on itseisarvoltaan sama kuin sauvan.",
+          "figure": "fy6-10/pick-wool-less-positive"
         }
       ]
     },

@@ -50,6 +50,7 @@
       "id": "ennuste-1",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Prediction 1: terminal voltage and current",
       "justify": true,
       "reveal": {
@@ -60,20 +61,24 @@
       "choices": [
         {
           "text": "The terminal voltage stays the same, because the voltage of a battery is always the voltage marked on it.",
-          "feedback": "The readings of the model refute this: the terminal voltage is $1.561\\,\\text{V}$ at a current of $0.195\\,\\text{A}$ but only $1.333\\,\\text{V}$ at $1.333\\,\\text{A}$. The marking on a battery gives the source voltage only approximately, and the larger the current, the more of it is left across the internal resistance of the battery itself."
+          "feedback": "The readings of the model refute this: the terminal voltage is $1.561\\,\\text{V}$ at a current of $0.195\\,\\text{A}$ but only $1.333\\,\\text{V}$ at $1.333\\,\\text{A}$. The marking on a battery gives the source voltage only approximately, and the larger the current, the more of it is left across the internal resistance of the battery itself.",
+          "figure": "fy6-8/opt-flat"
         },
         {
           "text": "The terminal voltage decreases, and the $(I, U)$ points lie on a descending straight line.",
           "correct": true,
-          "feedback": "The readings of the model support this: when the current grows from $0.195\\,\\text{A}$ to $1.333\\,\\text{A}$, the terminal voltage decreases from $1.561\\,\\text{V}$ to $1.333\\,\\text{V}$, and the points lie on the same straight line. Every ampere reduces the terminal voltage by the same amount, because the voltage $R_\\text{s} I$ across the internal resistance of the battery is proportional to the current."
+          "feedback": "The readings of the model support this: when the current grows from $0.195\\,\\text{A}$ to $1.333\\,\\text{A}$, the terminal voltage decreases from $1.561\\,\\text{V}$ to $1.333\\,\\text{V}$, and the points lie on the same straight line. Every ampere reduces the terminal voltage by the same amount, because the voltage $R_\\text{s} I$ across the internal resistance of the battery is proportional to the current.",
+          "figure": "fy6-8/opt-line-down"
         },
         {
           "text": "The terminal voltage increases, because a larger voltage is needed to produce a larger current.",
-          "feedback": "In the model the opposite happens: at the largest current $1.333\\,\\text{A}$ the terminal voltage is at its smallest, $1.333\\,\\text{V}$. A battery does not adjust its voltage to the current. Its source voltage stays the same, and the larger the current, the more of it is left inside the battery."
+          "feedback": "In the model the opposite happens: at the largest current $1.333\\,\\text{A}$ the terminal voltage is at its smallest, $1.333\\,\\text{V}$. A battery does not adjust its voltage to the current. Its source voltage stays the same, and the larger the current, the more of it is left inside the battery.",
+          "figure": "fy6-8/opt-rise"
         },
         {
           "text": "The terminal voltage decreases slowly at first and then ever more steeply, until the battery suddenly stops working.",
-          "feedback": "The points of the model lie on a straight line, not on a curve: for every ampere of current the terminal voltage decreases by the same amount, $0.20\\,\\text{V}$. The battery does not stop working. At the largest possible current, in a short circuit, the terminal voltage would be zero."
+          "feedback": "The points of the model lie on a straight line, not on a curve: for every ampere of current the terminal voltage decreases by the same amount, $0.20\\,\\text{V}$. The battery does not stop working. At the largest possible current, in a short circuit, the terminal voltage would be zero.",
+          "figure": "fy6-8/opt-cliff"
         }
       ]
     },

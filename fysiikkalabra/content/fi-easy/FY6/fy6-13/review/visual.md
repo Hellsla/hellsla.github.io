@@ -1,18 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: e8c14b940702e360
+CONTENT-HASH: a3f204a092b56bfd
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] Käsitetehtävä 3, option graphs (fig-8…11 at 390 px) — the figures render about 274 px wide, so the axis symbols $I$, $t$ and "$I = 0$" come out at roughly 8 px, and the decay curve lies close to the axis; the shapes still tell the four cases apart, but a larger plot area or label size would help a phone reader.
+- [Minor] Käsitetehtävä 3 at 1280 px (open-tarkista-1280-2) — in the two-column option grid the row heights follow the opened feedback, so the second option card has a tall empty area under its small graph; a shared-layout detail (align items to the start), not a per-lesson fix.
+- [Minor] Käsitetehtävä 3 options — all four graphs share one aria-label text ("Aika-akseli 0–10 …"); check that each one says its own curve (constant then cut-off, linear rise, zero, decay) so a non-seeing reader can tell them apart.
 
 ## Checked
-- Delta: inquiry.json feedback symbol E to W (energy, matching the chapter's W = Pt notation); lesson.md "Lataus ja purkautuminen" wording; Järkevyys wording.
-- Opened fy6-13-theory-1280-1.png: the revised paragraph ("Lataus on käytännössä valmis ... lähes yhtä suuri ... ei enää juuri kulje") reads fluently. It agrees with the U_C and I graph beside it, where the curves approach U_0 and 0 asymptotically. Layout intact, units and symbols in LaTeX.
-- Opened fy6-13-example-390-2.png: the Järkevyys stage ("kondensaattoriin siirtyy noin 2 W", 6,75 J : 2 W ≈ 3,4 s) renders cleanly. Colon division, upright units, decimal commas, no clipping at 390 px.
-- Opened fy6-13-open-ennusta-1280-1.png: the Ennusta cards are intact. The changed feedback text is the Pohdinta retrieval feedback and shows only after an answer. Its source is a plain aligned block with W &= Pt and a consistent symbol across the three feedbacks, so I read it from the diff, not from a capture.
-- Figures are untouched by the diff.
+- Delta: inquiry.json task 3 `layout: figures` plus four option figures (opt-decay, opt-rise, opt-plateau, opt-zero; teacher-approved drawings).
+- Opened stage-tarkista-390-1 and -2: options stack as whole clickable rows with the graph under each text, the selected state is clear, and there is no clipping or overflow.
+- Opened open-tarkista-1280-1 and -2: the two-column grid, the wrong-answer feedback opening inside the card, the Vastaa row and the self-assessment rows below are intact.
+- Opened fig-8 and fig-10 at 390 px: axes, filled arrowheads and red curve are consistent with the chapter's graphs; each graph shows its case clearly.
+- Opened fig-row-1280 to confirm the figure beside text is unchanged. The feedback texts are unchanged apart from the figures.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

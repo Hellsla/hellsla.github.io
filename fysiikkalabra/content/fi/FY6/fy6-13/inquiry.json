@@ -542,24 +542,29 @@
       "id": "tarkistus-2",
       "stage": "tarkista",
       "type": "choice",
+      "layout": "figures",
       "title": "2. Latauksen kuvaaja",
       "prompt": "Tyhjä kondensaattori ladataan paristolla vastuksen kautta. Mikä kuvaa oikein piirin virtaa latauksen aikana?",
       "choices": [
         {
           "text": "Virta on suurin heti alussa ja pienenee vähitellen nollaan.",
+          "figure": "fy6-13/opt-decay",
           "correct": true,
           "feedback": "Oikein. Alussa kondensaattorin jännite on nolla, joten koko pariston jännite on vastuksen yli ja virta on suurin. Kun kondensaattorin jännite kasvaa, vastuksen jännite ja virta pienenevät, kunnes virta lakkaa."
         },
         {
           "text": "Virta on aluksi nolla ja kasvaa tasaisesti, kunnes kondensaattori on täynnä.",
+          "figure": "fy6-13/opt-rise",
           "feedback": "Alussa tyhjän kondensaattorin jännite on nolla, joten virtaa rajoittaa vain vastus ja virta on suurimmillaan. Virta pienenee sitä mukaa kuin kondensaattorin jännite kasvaa."
         },
         {
           "text": "Virta pysyy vakiona, kunnes kondensaattori on täynnä, ja katkeaa sitten.",
+          "figure": "fy6-13/opt-plateau",
           "feedback": "Virta ei pysy vakiona, koska kondensaattorin jännite kasvaa koko latauksen ajan ja vastuksen jännite pienenee sen mukana. Virta pienenee vähitellen nollaan."
         },
         {
           "text": "Virtaa ei kulje lainkaan, koska levyjen välissä on eriste.",
+          "figure": "fy6-13/opt-zero",
           "feedback": "Varaus ei kulje eristeen läpi, mutta johtimissa kulkee virta, kun paristo siirtää elektroneja levystä toiseen. Virta on suurin alussa ja pienenee nollaan."
         }
       ]
