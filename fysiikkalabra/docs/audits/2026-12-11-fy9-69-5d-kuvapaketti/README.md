@@ -4,7 +4,7 @@ Tämä erä käyttää **vain olemassa olevia, jo hyväksyttyjä kuvia** (`figca
 
 Kuvalliset tehtävät: **27 / 56 (48 %)** (raja 25 %): liike 15 / 28 (54 %), säilymislait 12 / 28 (43 %); mittari `python scripts/valmentaja.py report`. Tehtävät: 36 tasoa 1 ja 20 tasoa 2, fi, fi-easy, en.
 
-Katselmoinnit (`python scripts/reviews.py pankki-status`): kolme PASS kummallekin yksikölle, raportit `content/fi/FY9/pankki/<yksikkö>/review/`. Liikkeen tiedekierros 1 löysi yhden Blocking-löydöksen (p-13:n toleranssi 0,01 hylkäsi ratkaisun pyöristetyn arvon 25 m/s); korjattu arvoon 0,02 ja kierros 2 kirjattu kaikkiin kolmeen raporttiin.
+Katselmoinnit (`python scripts/reviews.py pankki-status`): kolme PASS kummallekin yksikölle, raportit `content/fi/FY9/pankki/<yksikkö>/review/`. Liikkeen tiedekierros 1 löysi yhden Blocking-löydöksen (p-13:n toleranssi 0,01 hylkäsi ratkaisun pyöristetyn arvon 25 m/s); korjattu arvoon 0,02 ja kierros 2 kirjattu kaikkiin kolmeen raporttiin. Säilymislaitojen `\text{kg·m/s}` ja `\text{N·s}` muutettiin muotoon `\text{kg}\cdot\text{m/s}` (CI:n KaTeX-tarkistus hylkäsi ·-merkin `\text`:ssä); kierros 2 kirjattu kolmeen raporttiin.
 
 ## fy9-liike
 | tehtävä | nimi | kuva |

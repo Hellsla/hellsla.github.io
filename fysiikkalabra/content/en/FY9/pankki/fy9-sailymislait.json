@@ -437,8 +437,8 @@
       "ratkaisu": [
         "**Given and asked:** $m = 75\\,\\text{kg}$, $v = 4.0\\,\\text{m/s}$; find $p$.",
         "**Principle:** $p = mv$.",
-        "**Substitution:** $p = 75\\,\\text{kg} \\cdot 4.0\\,\\text{m/s} = 300\\,\\text{kg·m/s}$.",
-        "**Reasonableness:** About $80\\,\\text{kg}$ and $4\\,\\text{m/s}$ give about $320\\,\\text{kg·m/s}$."
+        "**Substitution:** $p = 75\\,\\text{kg} \\cdot 4.0\\,\\text{m/s} = 300\\,\\text{kg}\\cdot\\text{m/s}$.",
+        "**Reasonableness:** About $80\\,\\text{kg}$ and $4\\,\\text{m/s}$ give about $320\\,\\text{kg}\\cdot\\text{m/s}$."
       ]
     },
     {
@@ -472,8 +472,8 @@
       "ratkaisu": [
         "**Reading the graph:** the force grows from zero to $900\\,\\text{N}$ and falls back to zero; the total duration is $12\\,\\text{ms} = 0.012\\,\\text{s}$.",
         "**Principle:** The impulse is the area under the force–time graph. The graph is a triangle: $I = \\tfrac{1}{2} F_\\text{max}\\,\\Delta t$.",
-        "**Substitution:** $I = \\tfrac{1}{2} \\cdot 900\\,\\text{N} \\cdot 0.012\\,\\text{s} = 5.4\\,\\text{N·s}$.",
-        "**Reasonableness:** The mean force is about $450\\,\\text{N}$ and the duration $0.012\\,\\text{s}$, so $450 \\cdot 0.012 = 5.4\\,\\text{N·s}$."
+        "**Substitution:** $I = \\tfrac{1}{2} \\cdot 900\\,\\text{N} \\cdot 0.012\\,\\text{s} = 5.4\\,\\text{N}\\cdot\\text{s}$.",
+        "**Reasonableness:** The mean force is about $450\\,\\text{N}$ and the duration $0.012\\,\\text{s}$, so $450 \\cdot 0.012 = 5.4\\,\\text{N}\\cdot\\text{s}$."
       ]
     },
     {
@@ -532,7 +532,7 @@
       "mistakes": [
         {
           "value": 1125,
-          "feedback": "That is the change in momentum in $\\text{kg·m/s}$. The force is found by dividing it by the stopping time."
+          "feedback": "That is the change in momentum in $\\text{kg}\\cdot\\text{m/s}$. The force is found by dividing it by the stopping time."
         },
         {
           "value": 7500,
@@ -647,7 +647,7 @@
       "ratkaisu": [
         "**Reading the graph:** the force grows from zero to $60\\,\\text{N}$ by $0.20\\,\\text{s}$, stays at $60\\,\\text{N}$ until $0.80\\,\\text{s}$ and falls to zero by $1.00\\,\\text{s}$.",
         "**Principle and solving symbolically:** The impulse is the area under the graph and equals the change in momentum: $I = mv - 0$, so $v = \\dfrac{I}{m}$.",
-        "**Substitution:** $I = \\tfrac{1}{2} \\cdot 60 \\cdot 0.20 + 60 \\cdot 0.60 + \\tfrac{1}{2} \\cdot 60 \\cdot 0.20 = 6 + 36 + 6 = 48\\,\\text{N·s}$, and $v = \\dfrac{48\\,\\text{N·s}}{16\\,\\text{kg}} = 3.0\\,\\text{m/s}$.",
+        "**Substitution:** $I = \\tfrac{1}{2} \\cdot 60 \\cdot 0.20 + 60 \\cdot 0.60 + \\tfrac{1}{2} \\cdot 60 \\cdot 0.20 = 6 + 36 + 6 = 48\\,\\text{N}\\cdot\\text{s}$, and $v = \\dfrac{48\\,\\text{N}\\cdot\\text{s}}{16\\,\\text{kg}} = 3.0\\,\\text{m/s}$.",
         "**Reasonableness:** The mean force is about $48\\,\\text{N}$ for $1.0\\,\\text{s}$, and an acceleration of about $3\\,\\text{m/s}^2$ gives about $3\\,\\text{m/s}$."
       ]
     },
@@ -683,7 +683,7 @@
         "**Reading the graph:** before the collision $v_\\text{A} = 0.8\\,\\text{m/s}$ and $v_\\text{B} = -0.4\\,\\text{m/s}$; after it $v_\\text{A}' = 0.2\\,\\text{m/s}$ and $v_\\text{B}' = 0.6\\,\\text{m/s}$.",
         "**Principle and solving symbolically:** Momentum is conserved: $m_\\text{A}v_\\text{A} + m_\\text{B}v_\\text{B} = m_\\text{A}v_\\text{A}' + m_\\text{B}v_\\text{B}'$, so $m_\\text{B} = \\dfrac{m_\\text{A}(v_\\text{A} - v_\\text{A}')}{v_\\text{B}' - v_\\text{B}}$.",
         "**Substitution:** $m_\\text{B} = \\dfrac{0.50\\,\\text{kg}\\,(0.8 - 0.2)\\,\\text{m/s}}{(0.6 + 0.4)\\,\\text{m/s}} = 0.30\\,\\text{kg}$.",
-        "**Reasonableness:** Momentum before: $0.50 \\cdot 0.8 + 0.30 \\cdot (-0.4) = 0.28\\,\\text{kg·m/s}$; after: $0.50 \\cdot 0.2 + 0.30 \\cdot 0.6 = 0.28\\,\\text{kg·m/s}$."
+        "**Reasonableness:** Momentum before: $0.50 \\cdot 0.8 + 0.30 \\cdot (-0.4) = 0.28\\,\\text{kg}\\cdot\\text{m/s}$; after: $0.50 \\cdot 0.2 + 0.30 \\cdot 0.6 = 0.28\\,\\text{kg}\\cdot\\text{m/s}$."
       ]
     },
     {
@@ -879,7 +879,7 @@
       "kysymys": "On an air track a glider ($0.50\\,\\text{kg}$, $2.0\\,\\text{m/s}$) collides with a glider at rest ($0.50\\,\\text{kg}$). The gliders stick together and move at $1.0\\,\\text{m/s}$. Which statement is correct?",
       "choices": [
         {
-          "text": "Momentum is conserved ($1.0\\,\\text{kg·m/s}$), but the kinetic energy falls from $1.0\\,\\text{J}$ to $0.50\\,\\text{J}$.",
+          "text": "Momentum is conserved ($1.0\\,\\text{kg}\\cdot\\text{m/s}$), but the kinetic energy falls from $1.0\\,\\text{J}$ to $0.50\\,\\text{J}$.",
           "correct": true,
           "feedback": "Correct. There is no external horizontal force on the track, so $\\Sigma p$ is conserved. The missing $0.50\\,\\text{J}$ becomes internal energy, which is transferred to the surroundings as heat."
         },
@@ -889,11 +889,11 @@
         },
         {
           "text": "Momentum decreases, because the common speed is smaller than the initial speed.",
-          "feedback": "The speed halves but the mass doubles: $p = 1.0\\,\\text{kg}\\cdot 1.0\\,\\text{m/s} = 1.0\\,\\text{kg·m/s}$, as before the collision."
+          "feedback": "The speed halves but the mass doubles: $p = 1.0\\,\\text{kg}\\cdot 1.0\\,\\text{m/s} = 1.0\\,\\text{kg}\\cdot\\text{m/s}$, as before the collision."
         }
       ],
       "ratkaisu": [
-        "**Calculation:** before the collision $p = 0.50 \\cdot 2.0 = 1.0\\,\\text{kg·m/s}$ and $E_\\text{k} = \\tfrac{1}{2} \\cdot 0.50 \\cdot 2.0^2 = 1.0\\,\\text{J}$; after it $p = 1.0 \\cdot 1.0 = 1.0\\,\\text{kg·m/s}$ and $E_\\text{k} = \\tfrac{1}{2} \\cdot 1.0 \\cdot 1.0^2 = 0.50\\,\\text{J}$.",
+        "**Calculation:** before the collision $p = 0.50 \\cdot 2.0 = 1.0\\,\\text{kg}\\cdot\\text{m/s}$ and $E_\\text{k} = \\tfrac{1}{2} \\cdot 0.50 \\cdot 2.0^2 = 1.0\\,\\text{J}$; after it $p = 1.0 \\cdot 1.0 = 1.0\\,\\text{kg}\\cdot\\text{m/s}$ and $E_\\text{k} = \\tfrac{1}{2} \\cdot 1.0 \\cdot 1.0^2 = 0.50\\,\\text{J}$.",
         "**Conclusion:** Momentum is conserved but mechanical energy is not. The collision is inelastic, and the missing $0.50\\,\\text{J}$ becomes internal energy, which is transferred to the surroundings as heat."
       ]
     },

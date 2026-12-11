@@ -437,8 +437,8 @@
       "ratkaisu": [
         "**Annettu ja kysytty:** $m = 75\\,\\text{kg}$ ja $v = 4{,}0\\,\\text{m/s}$. Kysytään liikemäärä $p$.",
         "**Periaate:** $p = mv$.",
-        "**Sijoitus:** $p = 75\\,\\text{kg} \\cdot 4{,}0\\,\\text{m/s} = 300\\,\\text{kg·m/s}$.",
-        "**Järkevyys:** Noin $80\\,\\text{kg}$ ja $4\\,\\text{m/s}$ antavat noin $320\\,\\text{kg·m/s}$."
+        "**Sijoitus:** $p = 75\\,\\text{kg} \\cdot 4{,}0\\,\\text{m/s} = 300\\,\\text{kg}\\cdot\\text{m/s}$.",
+        "**Järkevyys:** Noin $80\\,\\text{kg}$ ja $4\\,\\text{m/s}$ antavat noin $320\\,\\text{kg}\\cdot\\text{m/s}$."
       ]
     },
     {
@@ -472,8 +472,8 @@
       "ratkaisu": [
         "**Kuvaajan lukeminen:** voima kasvaa nollasta $900\\,\\text{N}$:iin ja pienenee taas nollaan. Koko kesto on $12\\,\\text{ms} = 0{,}012\\,\\text{s}$.",
         "**Periaate:** Impulssi on kuvaajan alle jäävä pinta-ala. Kuvaaja on kolmio: $I = \\tfrac{1}{2} F_\\text{max}\\,\\Delta t$.",
-        "**Sijoitus:** $I = \\tfrac{1}{2} \\cdot 900\\,\\text{N} \\cdot 0{,}012\\,\\text{s} = 5{,}4\\,\\text{N·s}$.",
-        "**Järkevyys:** Keskivoima on noin $450\\,\\text{N}$ ja kesto $0{,}012\\,\\text{s}$. Tulo on $450 \\cdot 0{,}012 = 5{,}4\\,\\text{N·s}$."
+        "**Sijoitus:** $I = \\tfrac{1}{2} \\cdot 900\\,\\text{N} \\cdot 0{,}012\\,\\text{s} = 5{,}4\\,\\text{N}\\cdot\\text{s}$.",
+        "**Järkevyys:** Keskivoima on noin $450\\,\\text{N}$ ja kesto $0{,}012\\,\\text{s}$. Tulo on $450 \\cdot 0{,}012 = 5{,}4\\,\\text{N}\\cdot\\text{s}$."
       ]
     },
     {
@@ -532,7 +532,7 @@
       "mistakes": [
         {
           "value": 1125,
-          "feedback": "Se on liikemäärän muutos yksikössä $\\text{kg·m/s}$. Voima saadaan, kun se jaetaan pysähtymisajalla."
+          "feedback": "Se on liikemäärän muutos yksikössä $\\text{kg}\\cdot\\text{m/s}$. Voima saadaan, kun se jaetaan pysähtymisajalla."
         },
         {
           "value": 7500,
@@ -647,7 +647,7 @@
       "ratkaisu": [
         "**Kuvaajan lukeminen:** voima kasvaa nollasta $60\\,\\text{N}$:iin hetkeen $0{,}20\\,\\text{s}$ mennessä. Se pysyy $60\\,\\text{N}$:ssa hetkeen $0{,}80\\,\\text{s}$ ja pienenee nollaan hetkeen $1{,}00\\,\\text{s}$ mennessä.",
         "**Periaate ja ratkaisu symbolisesti:** Impulssi on kuvaajan pinta-ala ja yhtä suuri kuin liikemäärän muutos: $I = mv - 0$. Siitä $v = \\dfrac{I}{m}$.",
-        "**Sijoitus:** $I = \\tfrac{1}{2} \\cdot 60 \\cdot 0{,}20 + 60 \\cdot 0{,}60 + \\tfrac{1}{2} \\cdot 60 \\cdot 0{,}20 = 6 + 36 + 6 = 48\\,\\text{N·s}$. Sitten $v = \\dfrac{48\\,\\text{N·s}}{16\\,\\text{kg}} = 3{,}0\\,\\text{m/s}$.",
+        "**Sijoitus:** $I = \\tfrac{1}{2} \\cdot 60 \\cdot 0{,}20 + 60 \\cdot 0{,}60 + \\tfrac{1}{2} \\cdot 60 \\cdot 0{,}20 = 6 + 36 + 6 = 48\\,\\text{N}\\cdot\\text{s}$. Sitten $v = \\dfrac{48\\,\\text{N}\\cdot\\text{s}}{16\\,\\text{kg}} = 3{,}0\\,\\text{m/s}$.",
         "**Järkevyys:** Keskivoima on noin $48\\,\\text{N}$ ajan $1{,}0\\,\\text{s}$. Kiihtyvyys noin $3\\,\\text{m/s}^2$ antaa nopeuden noin $3\\,\\text{m/s}$."
       ]
     },
@@ -683,7 +683,7 @@
         "**Kuvaajan lukeminen:** ennen törmäystä $v_\\text{A} = 0{,}8\\,\\text{m/s}$ ja $v_\\text{B} = -0{,}4\\,\\text{m/s}$. Jälkeen $v_\\text{A}' = 0{,}2\\,\\text{m/s}$ ja $v_\\text{B}' = 0{,}6\\,\\text{m/s}$.",
         "**Periaate ja ratkaisu symbolisesti:** Liikemäärä säilyy: $m_\\text{A}v_\\text{A} + m_\\text{B}v_\\text{B} = m_\\text{A}v_\\text{A}' + m_\\text{B}v_\\text{B}'$. Siitä $m_\\text{B} = \\dfrac{m_\\text{A}(v_\\text{A} - v_\\text{A}')}{v_\\text{B}' - v_\\text{B}}$.",
         "**Sijoitus:** $m_\\text{B} = \\dfrac{0{,}50\\,\\text{kg}\\,(0{,}8 - 0{,}2)\\,\\text{m/s}}{(0{,}6 + 0{,}4)\\,\\text{m/s}} = 0{,}30\\,\\text{kg}$.",
-        "**Järkevyys:** Liikemäärä ennen: $0{,}50 \\cdot 0{,}8 + 0{,}30 \\cdot (-0{,}4) = 0{,}28\\,\\text{kg·m/s}$. Jälkeen: $0{,}50 \\cdot 0{,}2 + 0{,}30 \\cdot 0{,}6 = 0{,}28\\,\\text{kg·m/s}$."
+        "**Järkevyys:** Liikemäärä ennen: $0{,}50 \\cdot 0{,}8 + 0{,}30 \\cdot (-0{,}4) = 0{,}28\\,\\text{kg}\\cdot\\text{m/s}$. Jälkeen: $0{,}50 \\cdot 0{,}2 + 0{,}30 \\cdot 0{,}6 = 0{,}28\\,\\text{kg}\\cdot\\text{m/s}$."
       ]
     },
     {
@@ -879,7 +879,7 @@
       "kysymys": "Ilmatyynyradalla vaunu ($0{,}50\\,\\text{kg}$, $2{,}0\\,\\text{m/s}$) törmää levossa olevaan vaunuun ($0{,}50\\,\\text{kg}$). Vaunut tarttuvat yhteen. Ne liikkuvat sen jälkeen nopeudella $1{,}0\\,\\text{m/s}$. Mikä väite on oikein? Törmäys, jossa vaunut tarttuvat yhteen, on epäkimmoinen. Siinä liike-energia ei säily.",
       "choices": [
         {
-          "text": "Liikemäärä säilyy ($1{,}0\\,\\text{kg·m/s}$), mutta liike-energia pienenee $1{,}0\\,\\text{J}$:sta $0{,}50\\,\\text{J}$:iin.",
+          "text": "Liikemäärä säilyy ($1{,}0\\,\\text{kg}\\cdot\\text{m/s}$), mutta liike-energia pienenee $1{,}0\\,\\text{J}$:sta $0{,}50\\,\\text{J}$:iin.",
           "correct": true,
           "feedback": "Oikein. Radalla ei ole ulkoista vaakavoimaa, joten $\\Sigma p$ säilyy. Puuttuva $0{,}50\\,\\text{J}$ muuttuu sisäenergiaksi, joka siirtyy lämpönä ympäristöön."
         },
@@ -889,11 +889,11 @@
         },
         {
           "text": "Liikemäärä pienenee, koska yhteinen nopeus on pienempi kuin alkunopeus.",
-          "feedback": "Nopeus puolittuu, mutta massa kaksinkertaistuu. Liikemäärä on $1{,}0\\,\\text{kg}\\cdot 1{,}0\\,\\text{m/s} = 1{,}0\\,\\text{kg·m/s}$ kuten ennen törmäystä."
+          "feedback": "Nopeus puolittuu, mutta massa kaksinkertaistuu. Liikemäärä on $1{,}0\\,\\text{kg}\\cdot 1{,}0\\,\\text{m/s} = 1{,}0\\,\\text{kg}\\cdot\\text{m/s}$ kuten ennen törmäystä."
         }
       ],
       "ratkaisu": [
-        "**Laskenta:** ennen törmäystä $p = 0{,}50 \\cdot 2{,}0 = 1{,}0\\,\\text{kg·m/s}$ ja $E_\\text{k} = \\tfrac{1}{2} \\cdot 0{,}50 \\cdot 2{,}0^2 = 1{,}0\\,\\text{J}$. Jälkeen $p = 1{,}0 \\cdot 1{,}0 = 1{,}0\\,\\text{kg·m/s}$ ja $E_\\text{k} = \\tfrac{1}{2} \\cdot 1{,}0 \\cdot 1{,}0^2 = 0{,}50\\,\\text{J}$.",
+        "**Laskenta:** ennen törmäystä $p = 0{,}50 \\cdot 2{,}0 = 1{,}0\\,\\text{kg}\\cdot\\text{m/s}$ ja $E_\\text{k} = \\tfrac{1}{2} \\cdot 0{,}50 \\cdot 2{,}0^2 = 1{,}0\\,\\text{J}$. Jälkeen $p = 1{,}0 \\cdot 1{,}0 = 1{,}0\\,\\text{kg}\\cdot\\text{m/s}$ ja $E_\\text{k} = \\tfrac{1}{2} \\cdot 1{,}0 \\cdot 1{,}0^2 = 0{,}50\\,\\text{J}$.",
         "**Päätelmä:** Liikemäärä säilyy, mutta mekaaninen energia ei. Törmäys on epäkimmoinen. Puuttuva $0{,}50\\,\\text{J}$ muuttuu sisäenergiaksi, joka siirtyy lämpönä ympäristöön."
       ]
     },
