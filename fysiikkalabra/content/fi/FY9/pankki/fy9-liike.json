@@ -1,0 +1,983 @@
+{
+  "v": 1,
+  "tehtavat": [
+    {
+      "id": "p-1",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "math"
+      ],
+      "min": 2,
+      "review": [
+        "fy1-5"
+      ],
+      "figure": "fy1-5/line-read",
+      "nimi": "Kävelijän kuvaaja",
+      "kysymys": "Kuvaajassa on kävelijän paikka $s$ ajan $t$ funktiona. Kävelijä liikkuu tasaisesti. Lue kuvaajasta hänen nopeutensa.",
+      "answer": 2.5,
+      "unit": "m/s",
+      "tolerance": 0.01,
+      "mistakes": [
+        {
+          "value": 0.4,
+          "feedback": "Jaoit ajan matkalla. Nopeus on matka jaettuna ajalla: $v = \\Delta s/\\Delta t$."
+        },
+        {
+          "value": 25,
+          "feedback": "Se on matka $25\\,\\text{m}$ hetkellä $10\\,\\text{s}$. Nopeus saadaan jakamalla matka kuluneella ajalla."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvaajan lukeminen:** suora kulkee pisteen $(4\\,\\text{s};\\,10\\,\\text{m})$ kautta ja lähtee origosta, joten $\\Delta s = 10\\,\\text{m}$ ja $\\Delta t = 4\\,\\text{s}$.",
+        "**Periaate:** tasaisessa liikkeessä nopeus on (t,s)-kuvaajan suoran kulmakerroin: $v = \\dfrac{\\Delta s}{\\Delta t}$.",
+        "**Sijoitus:** $v = \\dfrac{10\\,\\text{m}}{4\\,\\text{s}} = 2{,}5\\,\\text{m/s}$.",
+        "**Järkevyys:** $2{,}5\\,\\text{m/s}$ on $9\\,\\text{km/h}$, mikä on reipas kävelyvauhti."
+      ]
+    },
+    {
+      "id": "p-2",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "graph"
+      ],
+      "min": 1,
+      "review": [
+        "fy1-5"
+      ],
+      "figure": "fy1-5/line-read",
+      "nimi": "Suoran viivan merkitys",
+      "kysymys": "Kuvaajassa kävelijän paikka on ajan funktiona suora viiva origosta. Mitä viiva kertoo kävelijän nopeudesta?",
+      "choices": [
+        {
+          "text": "Nopeus kasvaa koko ajan, koska paikka kasvaa.",
+          "feedback": "Paikan kasvu ei tarkoita, että nopeus kasvaa. Jos nopeus kasvaisi, (t,s)-kuvaaja kaartuisi ylöspäin eikä olisi suora."
+        },
+        {
+          "text": "Nopeus on vakio, koska paikka kasvaa yhtä paljon yhtä pitkissä ajoissa.",
+          "correct": true,
+          "feedback": "Oikein. Suoran kulmakerroin on vakio, joten nopeus on vakio."
+        },
+        {
+          "text": "Kävelijä pysähtyy välillä, koska viiva on suora.",
+          "feedback": "Pysähtyminen näkyisi vaakasuorana osana, koska paikka ei silloin muutu. Viiva nousee koko ajan."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvaajan lukeminen:** viiva nousee tasaisesti: kahdessa sekunnissa paikka kasvaa aina $5\\,\\text{m}$.",
+        "**Periaate:** (t,s)-kuvaajan kulmakerroin on nopeus. Vakiokulmakertoimen suora tarkoittaa vakionopeutta.",
+        "**Päätelmä:** nopeus on vakio $2{,}5\\,\\text{m/s}$; kasvava nopeus antaisi ylöspäin kaartuvan käyrän ja pysähtyminen vaakasuoran osan."
+      ]
+    },
+    {
+      "id": "p-3",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 1,
+      "review": [
+        "fy1-5"
+      ],
+      "nimi": "Juoksijan nopeus",
+      "kysymys": "Juoksija kulkee $100\\,\\text{m}$ ajassa $12{,}5\\,\\text{s}$ tasaisella vauhdilla. Laske hänen nopeutensa.",
+      "answer": 8.0,
+      "unit": "m/s",
+      "tolerance": 0.01,
+      "mistakes": [
+        {
+          "value": 0.125,
+          "feedback": "Jaoit ajan matkalla. Nopeus on matka jaettuna ajalla."
+        },
+        {
+          "value": 1250,
+          "feedback": "Kerroit matkan ja ajan. Nopeus saadaan jakamalla matka ajalla."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $s = 100\\,\\text{m}$, $t = 12{,}5\\,\\text{s}$; kysytään $v$.",
+        "**Periaate:** tasaisessa liikkeessä $v = \\dfrac{s}{t}$.",
+        "**Sijoitus:** $v = \\dfrac{100\\,\\text{m}}{12{,}5\\,\\text{s}} = 8{,}0\\,\\text{m/s}$.",
+        "**Järkevyys:** $8{,}0\\,\\text{m/s}$ on noin $29\\,\\text{km/h}$, mikä sopii nopealle juoksijalle."
+      ]
+    },
+    {
+      "id": "p-4",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 2,
+      "review": [
+        "fy1-5"
+      ],
+      "nimi": "Moottoritien nopeus",
+      "kysymys": "Auton nopeusmittari näyttää $72\\,\\text{km/h}$. Muunna nopeus yksikköön $\\text{m/s}$.",
+      "answer": 20.0,
+      "unit": "m/s",
+      "tolerance": 0.01,
+      "mistakes": [
+        {
+          "value": 259.2,
+          "feedback": "Kerroit luvulla $3{,}6$. Kun $\\text{km/h}$ muunnetaan yksikköön $\\text{m/s}$, jaetaan luvulla $3{,}6$."
+        },
+        {
+          "value": 72,
+          "feedback": "Et muuntanut mitään. Luku $72$ on yksikössä $\\text{km/h}$; $\\text{m/s}$-arvo on pienempi."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $v = 72\\,\\text{km/h}$; kysytään $v$ yksikössä $\\text{m/s}$.",
+        "**Periaate:** $1\\,\\text{km} = 1000\\,\\text{m}$ ja $1\\,\\text{h} = 3600\\,\\text{s}$, joten $1\\,\\text{km/h} = \\dfrac{1}{3{,}6}\\,\\text{m/s}$.",
+        "**Sijoitus:** $v = \\dfrac{72}{3{,}6}\\,\\text{m/s} = 20\\,\\text{m/s}$.",
+        "**Järkevyys:** $20\\,\\text{m/s}$ on $20$ metriä joka sekunti, mikä on tuhat metriä $50$ sekunnissa; luku on pienempi kuin $72$."
+      ]
+    },
+    {
+      "id": "p-5",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 1,
+      "review": [
+        "fy1-5"
+      ],
+      "nimi": "Bussin kulkema matka",
+      "kysymys": "Bussi ajaa tasaisella nopeudella $15\\,\\text{m/s}$ ajan $40\\,\\text{s}$. Laske bussin kulkema matka.",
+      "answer": 600.0,
+      "unit": "m",
+      "tolerance": 0.01,
+      "mistakes": [
+        {
+          "value": 55,
+          "feedback": "Laskit nopeuden ja ajan yhteen. Matka saadaan kertomalla: $s = vt$."
+        },
+        {
+          "value": 2.67,
+          "feedback": "Jaoit ajan nopeudella. Matka on nopeuden ja ajan tulo."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $v = 15\\,\\text{m/s}$, $t = 40\\,\\text{s}$; kysytään $s$.",
+        "**Periaate:** tasaisessa liikkeessä $s = vt$.",
+        "**Sijoitus:** $s = 15\\,\\text{m/s} \\cdot 40\\,\\text{s} = 600\\,\\text{m}$.",
+        "**Järkevyys:** joka sekunti bussi kulkee $15\\,\\text{m}$, joten $40$ sekunnissa matka on noin puoli kilometriä."
+      ]
+    },
+    {
+      "id": "p-6",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept"
+      ],
+      "min": 1,
+      "review": [
+        "fy4-1"
+      ],
+      "nimi": "Kierros ratapyörällä",
+      "kysymys": "Pyöräilijä ajaa yhden kierroksen $400\\,\\text{m}$ pitkällä ovaalilla ja pysähtyy lähtöpaikkaansa. Mitä hänen matkastaan ja siirtymästään voi sanoa?",
+      "choices": [
+        {
+          "text": "Matka on nolla ja siirtymä $400\\,\\text{m}$, koska hän on lähtöpaikassa.",
+          "feedback": "Matka on kuljettu reitti, ja se on $400\\,\\text{m}$. Siirtymä on paikan muutos, ja se on nolla."
+        },
+        {
+          "text": "Sekä matka että siirtymä ovat $400\\,\\text{m}$.",
+          "feedback": "Siirtymä ei ole reitin pituus vaan loppupaikka miinus alkupaikka. Ne ovat sama paikka, joten siirtymä on nolla."
+        },
+        {
+          "text": "Matka on $400\\,\\text{m}$ ja siirtymä on nolla.",
+          "correct": true,
+          "feedback": "Oikein. Matka on koko kuljettu reitti. Siirtymä on loppupaikka miinus alkupaikka, ja ne ovat sama paikka."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** reitin pituus $400\\,\\text{m}$, alku- ja loppupaikka sama; kysytään matka ja siirtymä.",
+        "**Periaate:** matka on kuljettu reitti ja siirtymä on $\\Delta x = x_2 - x_1$, paikan muutos.",
+        "**Päätelmä:** matka on $400\\,\\text{m}$. Koska $x_2 = x_1$, siirtymä on $0\\,\\text{m}$."
+      ]
+    },
+    {
+      "id": "p-7",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "math"
+      ],
+      "min": 2,
+      "review": [
+        "fy4-2"
+      ],
+      "figure": "fy4-2/ex-tv",
+      "nimi": "Potkulaudan kiihtyvyys",
+      "kysymys": "Kuvaajassa on potkulaudan nopeus ajan funktiona. Laske kiihtyvyys kuvaajan perusteella.",
+      "answer": 1.0,
+      "unit": "m/s²",
+      "tolerance": 0.01,
+      "mistakes": [
+        {
+          "value": 1.4,
+          "feedback": "Jaoit loppunopeuden ajalla ja unohdit alkunopeuden. Kiihtyvyys käyttää nopeuden muutosta $\\Delta v$."
+        },
+        {
+          "value": 5.0,
+          "feedback": "Se on nopeuden muutos $\\Delta v$. Kiihtyvyyteen se pitää vielä jakaa ajalla."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvaajan lukeminen:** nopeus on $2{,}0\\,\\text{m/s}$ hetkellä $0$ ja $7{,}0\\,\\text{m/s}$ hetkellä $5{,}0\\,\\text{s}$.",
+        "**Periaate:** (t,v)-kuvaajan kulmakerroin on kiihtyvyys: $a = \\dfrac{\\Delta v}{\\Delta t}$.",
+        "**Sijoitus:** $a = \\dfrac{7{,}0\\,\\text{m/s} - 2{,}0\\,\\text{m/s}}{5{,}0\\,\\text{s}} = 1{,}0\\,\\text{m/s}^2$.",
+        "**Järkevyys:** nopeus kasvaa $1\\,\\text{m/s}$ joka sekunti, mikä sopii potkulaudan rauhalliseen kiihdytykseen."
+      ]
+    },
+    {
+      "id": "p-8",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "math"
+      ],
+      "min": 2,
+      "review": [
+        "fy4-1"
+      ],
+      "figure": "fy4-1/ex-kolme-osaa",
+      "nimi": "Kärryn viimeinen osa",
+      "kysymys": "Kuvaajassa on kärryn paikka $x$ ajan funktiona. Laske kärryn nopeus aikavälillä $6\\,\\text{s}$–$10\\,\\text{s}$. Anna nopeus etumerkkeineen.",
+      "answer": -2.0,
+      "unit": "m/s",
+      "tolerance": 0.01,
+      "mistakes": [
+        {
+          "value": 2.0,
+          "feedback": "Nopeus on negatiivinen: paikka pienenee, joten kärry liikkuu valitun suunnan vastaan."
+        },
+        {
+          "value": -8.0,
+          "feedback": "Se on paikan muutos $\\Delta x$ metreinä. Nopeus saadaan jakamalla se ajalla $4\\,\\text{s}$."
+        },
+        {
+          "value": 0.5,
+          "feedback": "Jaoit ajan paikan muutoksella. Nopeus on $\\Delta x/\\Delta t$."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvaajan lukeminen:** hetkellä $6\\,\\text{s}$ paikka on $16\\,\\text{m}$ ja hetkellä $10\\,\\text{s}$ paikka on $8\\,\\text{m}$.",
+        "**Periaate:** nopeus on (t,x)-kuvaajan kulmakerroin: $v = \\dfrac{\\Delta x}{\\Delta t}$.",
+        "**Sijoitus:** $v = \\dfrac{8\\,\\text{m} - 16\\,\\text{m}}{10\\,\\text{s} - 6\\,\\text{s}} = -2{,}0\\,\\text{m/s}$.",
+        "**Järkevyys:** kuvaaja laskee, joten nopeuden pitää olla negatiivinen: kärry liikkuu takaisin kohti origoa."
+      ]
+    },
+    {
+      "id": "p-9",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "graph"
+      ],
+      "min": 2,
+      "review": [
+        "fy4-1"
+      ],
+      "figure": "fy4-1/ex-kaksi-kappaletta",
+      "nimi": "Kaksi viivaa",
+      "kysymys": "Kuvaajassa on kahden kappaleen A ja B paikka ajan funktiona, kumpikin suora. Mitä kuvaajasta voi päätellä?",
+      "choices": [
+        {
+          "text": "Ne liikkuvat vastakkaisiin suuntiin, ja kummankin nopeuden suuruus on sama.",
+          "correct": true,
+          "feedback": "Oikein. A:n paikka kasvaa ja B:n pienenee yhtä jyrkästi, joten nopeudet ovat vastakkaiset ja yhtä suuret."
+        },
+        {
+          "text": "Ne liikkuvat samaan suuntaan, koska molemmat viivat jatkuvat oikealle.",
+          "feedback": "Aika kuluu oikealle kummallakin. Liikkeen suunta näkyy siitä, nouseeko vai laskeeko paikka. A nousee ja B laskee."
+        },
+        {
+          "text": "B on levossa, koska sen viiva ei lähde origosta.",
+          "feedback": "Levossa viiva olisi vaakasuora. B:n viiva laskee, joten B liikkuu."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvaajan lukeminen:** A:n paikka kasvaa $4\\,\\text{m}$:stä $20\\,\\text{m}$:iin ja B:n pienenee $20\\,\\text{m}$:stä $4\\,\\text{m}$:iin samassa ajassa $8\\,\\text{s}$.",
+        "**Periaate:** nopeus on kulmakerroin: $v_\\text{A} = \\dfrac{16\\,\\text{m}}{8\\,\\text{s}} = 2{,}0\\,\\text{m/s}$ ja $v_\\text{B} = \\dfrac{-16\\,\\text{m}}{8\\,\\text{s}} = -2{,}0\\,\\text{m/s}$.",
+        "**Päätelmä:** nopeudet ovat vastakkaiset ja yhtä suuret, joten kappaleet liikkuvat toisiaan kohti samalla vauhdilla."
+      ]
+    },
+    {
+      "id": "p-10",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math",
+        "transfer"
+      ],
+      "min": 2,
+      "review": [
+        "fy4-2"
+      ],
+      "nimi": "Auton lähtö liikennevaloista",
+      "kysymys": "Auto kiihtyy levosta nopeuteen $90\\,\\text{km/h}$ ajassa $10\\,\\text{s}$. Laske keskimääräinen kiihtyvyys yksikössä $\\text{m/s}^2$.",
+      "answer": 2.5,
+      "unit": "m/s²",
+      "tolerance": 0.01,
+      "mistakes": [
+        {
+          "value": 9.0,
+          "feedback": "Et muuntanut nopeutta yksikköön $\\text{m/s}$. Jaa luku $90$ ensin luvulla $3{,}6$."
+        },
+        {
+          "value": 0.4,
+          "feedback": "Jaoit ajan nopeuden muutoksella. Kiihtyvyys on $\\Delta v/\\Delta t$."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $v_0 = 0$, $v = 90\\,\\text{km/h}$, $\\Delta t = 10\\,\\text{s}$; kysytään $a$.",
+        "**Periaate:** $a = \\dfrac{\\Delta v}{\\Delta t}$. Muunnos: $90\\,\\text{km/h} = \\dfrac{90}{3{,}6}\\,\\text{m/s} = 25\\,\\text{m/s}$.",
+        "**Sijoitus:** $a = \\dfrac{25\\,\\text{m/s} - 0}{10\\,\\text{s}} = 2{,}5\\,\\text{m/s}^2$.",
+        "**Järkevyys:** henkilöauto kiihtyy tyypillisesti muutaman $\\text{m/s}^2$, joten arvo on järkevä."
+      ]
+    },
+    {
+      "id": "p-11",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 2,
+      "review": [
+        "fy4-2"
+      ],
+      "nimi": "Jarruttava pyöräilijä",
+      "kysymys": "Pyöräilijän nopeus on $20\\,\\text{m/s}$ ja hän jarruttaa kiihtyvyydellä $-4{,}0\\,\\text{m/s}^2$ ajan $3{,}0\\,\\text{s}$. Laske nopeus jarrutuksen jälkeen.",
+      "answer": 8.0,
+      "unit": "m/s",
+      "tolerance": 0.01,
+      "mistakes": [
+        {
+          "value": 32,
+          "feedback": "Vähensit negatiivisen kiihtyvyyden, eli laskit sen nopeuteen positiivisena. Hidastuvassa liikkeessä $a<0$ ja nopeus pienenee."
+        },
+        {
+          "value": 17,
+          "feedback": "Vähensit ajan alkunopeudesta. Nopeuden muutos on $at$, ei $t$."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $v_0 = 20\\,\\text{m/s}$, $a = -4{,}0\\,\\text{m/s}^2$, $t = 3{,}0\\,\\text{s}$; kysytään $v$.",
+        "**Periaate:** vakiokiihtyvyydellä $v = v_0 + at$.",
+        "**Sijoitus:** $v = 20\\,\\text{m/s} + (-4{,}0\\,\\text{m/s}^2)\\cdot 3{,}0\\,\\text{s} = 8{,}0\\,\\text{m/s}$.",
+        "**Järkevyys:** nopeus pienenee, koska kiihtyvyys on liikettä vastaan, ja on yhä positiivinen eli pyöräilijä liikkuu vielä."
+      ]
+    },
+    {
+      "id": "p-12",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept"
+      ],
+      "min": 1,
+      "review": [
+        "fy4-2"
+      ],
+      "nimi": "Hidastuva auto",
+      "kysymys": "Auto ajaa itään ja hidastaa. Mihin suuntaan sen kiihtyvyys osoittaa?",
+      "choices": [
+        {
+          "text": "Länteen, koska kiihtyvyys osoittaa nopeuden muutoksen suuntaan.",
+          "correct": true,
+          "feedback": "Oikein. Nopeus pienenee itään, joten nopeuden muutos osoittaa länteen."
+        },
+        {
+          "text": "Itään, koska auto liikkuu itään.",
+          "feedback": "Kiihtyvyys ei osoita liikkeen suuntaan vaan nopeuden muutoksen suuntaan. Hidastaessa se on liikettä vastaan."
+        },
+        {
+          "text": "Kiihtyvyys on nolla, koska nopeus on yhä itään.",
+          "feedback": "Nopeus muuttuu, joten kiihtyvyys ei ole nolla. Nolla se olisi vain tasaisessa liikkeessä."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** auto liikkuu itään ja hidastuu; kysytään kiihtyvyyden suunta.",
+        "**Periaate:** $\\overline{a} = \\dfrac{\\Delta\\overline{v}}{\\Delta t}$, joten $\\overline{a}$ osoittaa nopeuden muutoksen suuntaan.",
+        "**Päätelmä:** nopeus itään pienenee, joten $\\Delta\\overline{v}$ ja $\\overline{a}$ osoittavat länteen."
+      ]
+    },
+    {
+      "id": "p-13",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 1,
+      "review": [
+        "fy1-6"
+      ],
+      "nimi": "Pudotettu kivi",
+      "kysymys": "Kivi pudotetaan levosta ja se putoaa $2{,}5\\,\\text{s}$. Ilmanvastus voidaan jättää huomiotta. Laske kiven nopeus pudotuksen lopussa.",
+      "answer": 24.525,
+      "unit": "m/s",
+      "tolerance": 0.01,
+      "mistakes": [
+        {
+          "value": 3.92,
+          "feedback": "Jaoit putoamiskiihtyvyyden ajalla. Nopeus on $v = gt$."
+        },
+        {
+          "value": 61.3,
+          "feedback": "Kerroit $g$:n ajan neliöllä. Nopeus on $g$ kerrottuna ajalla, ei ajan neliöllä."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $v_0 = 0$, $t = 2{,}5\\,\\text{s}$, $g = 9{,}81\\,\\text{m/s}^2$; kysytään $v$.",
+        "**Periaate:** vapaassa pudotuksessa kiihtyvyys on $g$, joten $v = gt$.",
+        "**Sijoitus:** $v = 9{,}81\\,\\text{m/s}^2 \\cdot 2{,}5\\,\\text{s} = 24{,}525\\,\\text{m/s} \\approx 25\\,\\text{m/s}$.",
+        "**Järkevyys:** nopeus kasvaa noin $10\\,\\text{m/s}$ joka sekunti, joten $2{,}5\\,\\text{s}$:ssa saadaan noin $25\\,\\text{m/s}$."
+      ]
+    },
+    {
+      "id": "p-14",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "math"
+      ],
+      "min": 2,
+      "review": [
+        "fy1-6"
+      ],
+      "figure": "fy1-6/two-planets",
+      "nimi": "Putoamiskiihtyvyys planeetalla B",
+      "kysymys": "Kuvaajassa on kahdella planeetalla levosta pudotetun kappaleen nopeus ajan funktiona. Laske putoamiskiihtyvyys planeetalla B.",
+      "answer": 8.0,
+      "unit": "m/s²",
+      "tolerance": 0.01,
+      "mistakes": [
+        {
+          "value": 40,
+          "feedback": "Se on nopeus hetkellä $5\\,\\text{s}$. Kiihtyvyyteen se pitää vielä jakaa ajalla."
+        },
+        {
+          "value": 4.0,
+          "feedback": "Se on planeetan A putoamiskiihtyvyys, ei B:n. Lue B:n suora."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvaajan lukeminen:** planeetan B suora kulkee origosta pisteen $(5\\,\\text{s};\\,40\\,\\text{m/s})$ kautta.",
+        "**Periaate:** (t,v)-kuvaajan kulmakerroin on kiihtyvyys: $g_\\text{B} = \\dfrac{\\Delta v}{\\Delta t}$.",
+        "**Sijoitus:** $g_\\text{B} = \\dfrac{40\\,\\text{m/s}}{5\\,\\text{s}} = 8{,}0\\,\\text{m/s}^2$.",
+        "**Järkevyys:** B:n suora on jyrkempi kuin A:n, joten sen kiihtyvyyden pitää olla suurempi kuin A:n $4{,}0\\,\\text{m/s}^2$."
+      ]
+    },
+    {
+      "id": "p-15",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "graph",
+        "experiment"
+      ],
+      "min": 2,
+      "review": [
+        "fy4-2"
+      ],
+      "figure": "fy4-2/fall-points",
+      "nimi": "Pudotuskokeen pisteet",
+      "kysymys": "Kuvassa on videosta mitattu putoamismatka $s$ ajan funktiona yhtä pitkin aikavälein. Mitä pisteet kertovat kuulan nopeudesta?",
+      "choices": [
+        {
+          "text": "Nopeus on vakio, koska matka kasvaa koko ajan.",
+          "feedback": "Jos nopeus olisi vakio, matka kasvaisi saman verran joka välillä ja pisteet olisivat suoralla. Ne nousevat yhä jyrkemmin."
+        },
+        {
+          "text": "Nopeus pienenee, koska pisteet ovat tiheässä.",
+          "feedback": "Pisteet ovat yhtä pitkin ajoin. Matka kasvaa joka välillä enemmän, joten nopeus ei pienene."
+        },
+        {
+          "text": "Nopeus kasvaa, koska matka kasvaa joka aikavälillä enemmän.",
+          "correct": true,
+          "feedback": "Oikein. Kun saman ajan kuluessa kuljettu matka kasvaa, nopeus kasvaa."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvaajan lukeminen:** peräkkäisten pisteiden väli kasvaa: ensimmäisellä välillä paikka muuttuu $0{,}016\\,\\text{m}$, viimeisellä $0{,}186\\,\\text{m}$.",
+        "**Periaate:** aikavälit ovat yhtä pitkät, joten matka aikavälillä kuvaa keskinopeutta: suurempi matka tarkoittaa suurempaa nopeutta.",
+        "**Päätelmä:** nopeus kasvaa. Pisteet muodostavat ylöspäin kaartuvan käyrän, ei suoraa."
+      ]
+    },
+    {
+      "id": "p-16",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "math"
+      ],
+      "min": 2,
+      "review": [
+        "fy4-1"
+      ],
+      "figure": "fy4-1/jogger-graph",
+      "nimi": "Juoksijan paikka",
+      "kysymys": "Kuvaajan mukaan juoksija etenee tasaisesti. Missä paikassa hän on hetkellä $30\\,\\text{s}$?",
+      "answer": 95.0,
+      "unit": "m",
+      "tolerance": 0.01,
+      "mistakes": [
+        {
+          "value": 75,
+          "feedback": "Unohdit alkupaikan $20\\,\\text{m}$. Paikka on alkupaikka plus nopeuden ja ajan tulo."
+        },
+        {
+          "value": 120,
+          "feedback": "Se on paikka hetkellä $40\\,\\text{s}$, ei hetkellä $30\\,\\text{s}$."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvaajan lukeminen:** alkupaikka on $x_0 = 20\\,\\text{m}$, ja hetkellä $40\\,\\text{s}$ paikka on $120\\,\\text{m}$, joten $v = \\dfrac{120\\,\\text{m} - 20\\,\\text{m}}{40\\,\\text{s}} = 2{,}5\\,\\text{m/s}$.",
+        "**Periaate:** tasaisessa liikkeessä $x = x_0 + vt$.",
+        "**Sijoitus:** $x = 20\\,\\text{m} + 2{,}5\\,\\text{m/s}\\cdot 30\\,\\text{s} = 95\\,\\text{m}$.",
+        "**Järkevyys:** $95\\,\\text{m}$ on $20\\,\\text{m}$:n ja $120\\,\\text{m}$:n välissä, kuten pitää."
+      ]
+    },
+    {
+      "id": "p-17",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "graph"
+      ],
+      "min": 1,
+      "review": [
+        "fy4-2"
+      ],
+      "figure": "fy4-2/check-tv",
+      "nimi": "Pinta-ala kuvaajan alla",
+      "kysymys": "Kuvassa on sähköpotkulaudan nopeus ajan funktiona. Mitä suoran ja aika-akselin väliin jäävä pinta-ala kertoo?",
+      "choices": [
+        {
+          "text": "Potkulaudan kiihtyvyyden.",
+          "feedback": "Kiihtyvyys on suoran kulmakerroin, ei pinta-ala."
+        },
+        {
+          "text": "Potkulaudan kulkeman matkan eli siirtymän.",
+          "correct": true,
+          "feedback": "Oikein. Nopeus kerrottuna ajalla on matka, ja (t,v)-kuvaajassa sitä esittää pinta-ala."
+        },
+        {
+          "text": "Potkulaudan massan.",
+          "feedback": "Massaa ei voi lukea (t,v)-kuvaajasta. Pinta-alan yksikkö on $\\text{m/s}\\cdot\\text{s} = \\text{m}$, eli pituus."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvaajan lukeminen:** akselit ovat aika $\\text{s}$ ja nopeus $\\text{m/s}$, joten pinta-alan yksikkö on $\\text{m/s}\\cdot\\text{s} = \\text{m}$.",
+        "**Periaate:** tasaisessa liikkeessä $s = vt$ on suorakulmion ala; muuttuvassa nopeudessa pinta-ala summaa pienet matkat.",
+        "**Päätelmä:** pinta-ala kertoo kuljetun matkan eli siirtymän."
+      ]
+    },
+    {
+      "id": "p-18",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "experiment"
+      ],
+      "min": 1,
+      "review": [
+        "fy1-6"
+      ],
+      "nimi": "Kaksi palloa",
+      "kysymys": "Kuparipallo ja pienempi muovipallo pudotetaan samalta korkeudelta samaan aikaan tyhjiössä. Kumpi osuu ensin lattiaan?",
+      "choices": [
+        {
+          "text": "Kuparipallo, koska se on painavampi.",
+          "feedback": "Painavampaan vaikuttaa suurempi vetovoima, mutta sillä on myös suurempi massa. Kiihtyvyys on molemmilla $g$."
+        },
+        {
+          "text": "Muovipallo, koska se on kevyempi.",
+          "feedback": "Massa ei vaikuta putoamiskiihtyvyyteen. Tyhjiössä molemmat kiihtyvät arvolla $g$."
+        },
+        {
+          "text": "Ne osuvat yhtä aikaa, koska kiihtyvyys on molemmilla $g$.",
+          "correct": true,
+          "feedback": "Oikein. Ilman ilmanvastusta kaikilla putoavilla kappaleilla on sama kiihtyvyys $g$."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** kaksi eri massaista palloa putoaa tyhjiössä; kysytään, kumpi osuu ensin.",
+        "**Periaate:** $\\Sigma F = mg$ ja $\\Sigma F = ma$, joten $a = g$ riippumatta massasta.",
+        "**Päätelmä:** kummankin kiihtyvyys on $9{,}81\\,\\text{m/s}^2$ ja korkeus sama, joten ne osuvat yhtä aikaa."
+      ]
+    },
+    {
+      "id": "p-19",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "math"
+      ],
+      "min": 4,
+      "review": [
+        "fy4-1"
+      ],
+      "figure": "fy4-1/ex-kolme-osaa",
+      "nimi": "Kärryn kulkema matka",
+      "kysymys": "Kuvaajassa on kärryn paikka $x$ ajan funktiona. Laske kärryn kulkema matka koko $10\\,\\text{s}$:n ajalta.",
+      "answer": 20.0,
+      "unit": "m",
+      "tolerance": 0.01,
+      "mistakes": [
+        {
+          "value": 4,
+          "feedback": "Se on siirtymä $x_{10} - x_0 = 8\\,\\text{m} - 4\\,\\text{m}$. Matkaan lasketaan koko kuljettu reitti, myös paluu."
+        },
+        {
+          "value": 28,
+          "feedback": "Laskit paluumatkaksi $16\\,\\text{m}$. Paluumatka on paikanmuutos $16\\,\\text{m} \\to 8\\,\\text{m}$, eli $8\\,\\text{m}$."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvaajan lukeminen:** paikka $4\\,\\text{m}\\to 16\\,\\text{m}$ ajassa $0$–$4\\,\\text{s}$, pysyy $16\\,\\text{m}$ ajassa $4$–$6\\,\\text{s}$ ja laskee $16\\,\\text{m}\\to 8\\,\\text{m}$ ajassa $6$–$10\\,\\text{s}$.",
+        "**Periaate:** matka on kaikkien osien paikanmuutosten itseisarvojen summa: $s = |\\Delta x_1| + |\\Delta x_2| + |\\Delta x_3|$.",
+        "**Sijoitus:** $s = |16 - 4|\\,\\text{m} + |16 - 16|\\,\\text{m} + |8 - 16|\\,\\text{m} = 12\\,\\text{m} + 0 + 8\\,\\text{m} = 20\\,\\text{m}$.",
+        "**Järkevyys:** matka on suurempi kuin siirtymä $4\\,\\text{m}$, koska kärry kääntyi takaisin."
+      ]
+    },
+    {
+      "id": "p-20",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "math"
+      ],
+      "min": 4,
+      "review": [
+        "fy4-2"
+      ],
+      "figure": "fy4-2/ex-tv",
+      "nimi": "Potkulaudan matka kuvaajasta",
+      "kysymys": "Kuvaajassa on potkulaudan nopeus ajan funktiona. Laske potkulaudan kulkema matka ajalla $0$–$5{,}0\\,\\text{s}$.",
+      "answer": 22.5,
+      "unit": "m",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 35,
+          "feedback": "Kerroit loppunopeuden koko ajalla. Nopeus kasvaa alusta loppuun, joten käytä keskinopeutta."
+        },
+        {
+          "value": 10,
+          "feedback": "Kerroit alkunopeuden koko ajalla. Nopeus kasvaa, joten matka on suurempi."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvaajan lukeminen:** nopeus kasvaa suoraan $2{,}0\\,\\text{m/s}$:sta $7{,}0\\,\\text{m/s}$:iin ajassa $5{,}0\\,\\text{s}$.",
+        "**Periaate:** matka on (t,v)-kuvaajan alle jäävä pinta-ala. Kun nopeus kasvaa tasaisesti, $s = \\dfrac{v_0 + v}{2}\\,t$.",
+        "**Sijoitus:** $s = \\dfrac{2{,}0\\,\\text{m/s} + 7{,}0\\,\\text{m/s}}{2}\\cdot 5{,}0\\,\\text{s} = 22{,}5\\,\\text{m}$.",
+        "**Järkevyys:** matka on alku- ja loppunopeudella laskettujen $10\\,\\text{m}$:n ja $35\\,\\text{m}$:n välissä."
+      ]
+    },
+    {
+      "id": "p-21",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "math"
+      ],
+      "min": 5,
+      "review": [
+        "fy4-2"
+      ],
+      "figure": "fy4-2/ex-tangent",
+      "nimi": "Hetkellinen nopeus tangentista",
+      "kysymys": "Kuvaajassa on levosta kiihtyvän kärryn paikka ajan funktiona ja katkoviivalla piirretty tangentti hetkellä $4{,}0\\,\\text{s}$. Laske kärryn hetkellinen nopeus tällä hetkellä.",
+      "answer": 4.0,
+      "unit": "m/s",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 2.0,
+          "feedback": "Se on keskinopeus origosta pisteeseen ($8\\,\\text{m}/4\\,\\text{s}$). Hetkellinen nopeus on tangentin kulmakerroin."
+        },
+        {
+          "value": 8.0,
+          "feedback": "Se on paikka hetkellä $4{,}0\\,\\text{s}$. Nopeus on kulmakerroin, eli paikanmuutos jaettuna ajalla."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvaajan lukeminen:** tangentti kulkee pisteiden $(2{,}0\\,\\text{s};\\,0)$ ja $(6{,}0\\,\\text{s};\\,16\\,\\text{m})$ kautta.",
+        "**Periaate:** hetkellinen nopeus on käyrän tangentin kulmakerroin: $v = \\dfrac{\\Delta x}{\\Delta t}$.",
+        "**Sijoitus:** $v = \\dfrac{16\\,\\text{m} - 0}{6{,}0\\,\\text{s} - 2{,}0\\,\\text{s}} = 4{,}0\\,\\text{m/s}$.",
+        "**Järkevyys:** käyrä jyrkkenee, joten hetkellinen nopeus on suurempi kuin keskinopeus $2{,}0\\,\\text{m/s}$ välillä $0$–$4{,}0\\,\\text{s}$."
+      ]
+    },
+    {
+      "id": "p-22",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "math",
+        "transfer"
+      ],
+      "min": 5,
+      "review": [
+        "fy4-12"
+      ],
+      "figure": "fy4-12/kaksi-karrya",
+      "nimi": "Kärryjen kohtaaminen",
+      "kysymys": "Kuvaajassa on kahden kärryn paikka ajan funktiona. Kumpikin liikkuu tasaisesti. Laske, milloin kärryt ovat samassa paikassa.",
+      "answer": 5.0,
+      "unit": "s",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 6.67,
+          "feedback": "Jaoit etäisyyden $40\\,\\text{m}$ vain kärry A:n nopeudella. Kärry B tulee vastaan, joten etäisyys pienenee nopeuksien summalla."
+        },
+        {
+          "value": 10.0,
+          "feedback": "Se on kuvaajan loppuhetki. Kärryt kohtaavat aiemmin, kun viivat leikkaavat."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvaajan lukeminen:** A: $0\\to 60\\,\\text{m}$ ajassa $10\\,\\text{s}$, joten $v_\\text{A} = 6{,}0\\,\\text{m/s}$. B: $40\\,\\text{m}\\to 20\\,\\text{m}$ ajassa $10\\,\\text{s}$, joten $v_\\text{B} = -2{,}0\\,\\text{m/s}$.",
+        "**Periaate:** kohtaamishetkellä $x_\\text{A} = x_\\text{B}$, eli $x_{0\\text{A}} + v_\\text{A}t = x_{0\\text{B}} + v_\\text{B}t$. Ratkaistaan: $t = \\dfrac{x_{0\\text{B}} - x_{0\\text{A}}}{v_\\text{A} - v_\\text{B}}$.",
+        "**Sijoitus:** $t = \\dfrac{40\\,\\text{m} - 0}{6{,}0\\,\\text{m/s} - (-2{,}0\\,\\text{m/s})} = \\dfrac{40\\,\\text{m}}{8{,}0\\,\\text{m/s}} = 5{,}0\\,\\text{s}$.",
+        "**Järkevyys:** hetkellä $5{,}0\\,\\text{s}$ A on paikassa $30\\,\\text{m}$ ja B paikassa $40\\,\\text{m} - 10\\,\\text{m} = 30\\,\\text{m}$, ja hetki on kuvaajan sisällä."
+      ]
+    },
+    {
+      "id": "p-23",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "experiment",
+        "math"
+      ],
+      "min": 5,
+      "review": [
+        "fy4-2"
+      ],
+      "figure": "fy4-2/fall-points",
+      "nimi": "Putoavan kuulan keskinopeus",
+      "kysymys": "Kuvassa on videosta mitattu teräskuulan putoamismatka $s$ aikavälein $0{,}05\\,\\text{s}$. Laske kuulan keskinopeus aikavälillä $0{,}15\\,\\text{s}$–$0{,}35\\,\\text{s}$.",
+      "answer": 2.59,
+      "unit": "m/s",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 0.518,
+          "feedback": "Se on putoamismatka metreinä aikavälillä $0{,}15$–$0{,}35\\,\\text{s}$. Jaa se vielä ajalla $0{,}20\\,\\text{s}$."
+        },
+        {
+          "value": 1.85,
+          "feedback": "Jaoit koko matkan $0{,}646\\,\\text{m}$ ajalla $0{,}35\\,\\text{s}$. Käytä aikavälin alku- ja loppupisteen erotusta."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvaajan lukeminen:** hetkellä $0{,}15\\,\\text{s}$ matka on $0{,}128\\,\\text{m}$ ja hetkellä $0{,}35\\,\\text{s}$ matka on $0{,}646\\,\\text{m}$.",
+        "**Periaate:** keskinopeus on matkan muutos jaettuna ajalla: $\\bar{v} = \\dfrac{\\Delta s}{\\Delta t}$.",
+        "**Sijoitus:** $\\bar{v} = \\dfrac{0{,}646\\,\\text{m} - 0{,}128\\,\\text{m}}{0{,}35\\,\\text{s} - 0{,}15\\,\\text{s}} = \\dfrac{0{,}518\\,\\text{m}}{0{,}20\\,\\text{s}} = 2{,}59\\,\\text{m/s}$.",
+        "**Järkevyys:** vapaassa pudotuksessa $v = gt$, ja keskiajan $0{,}25\\,\\text{s}$ nopeus on $9{,}81\\,\\text{m/s}^2\\cdot 0{,}25\\,\\text{s} \\approx 2{,}5\\,\\text{m/s}$, mikä täsmää."
+      ]
+    },
+    {
+      "id": "p-24",
+      "tier": 2,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "graph"
+      ],
+      "min": 4,
+      "review": [
+        "fy4-12"
+      ],
+      "figure": "fy4-12/ei-kohtaa",
+      "nimi": "Auto ja pyöräilijä",
+      "kysymys": "Kuvaajassa on auton A ja pyöräilijän B paikka ajan funktiona. Kohtaavatko ne jossakin hetkessä $t \\ge 0$?",
+      "choices": [
+        {
+          "text": "Eivät, koska B on edellä ja liikkuu nopeammin, joten etumatka vain kasvaa.",
+          "correct": true,
+          "feedback": "Oikein. B:n viiva on A:n yläpuolella ja jyrkempi, joten viivat erkanevat eivätkä leikkaa."
+        },
+        {
+          "text": "Kyllä, koska viivat jatkuvat loputtomiin ja ne leikkaavat jossakin.",
+          "feedback": "Suorat leikkaavat vain, jos niillä on eri kulmakerroin ja ne lähestyvät toisiaan. Nämä erkanevat."
+        },
+        {
+          "text": "Kyllä, koska A lähtee origosta ja B vain $20\\,\\text{m}$:n päästä.",
+          "feedback": "Lähtöpaikkojen pieni ero ei riitä. Kun B on edellä ja nopeampi, A ei saavuta sitä."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvaajan lukeminen:** A: $x_0 = 0$, $v_\\text{A} = 3{,}0\\,\\text{m/s}$. B: $x_0 = 20\\,\\text{m}$, $v_\\text{B} = 5{,}0\\,\\text{m/s}$.",
+        "**Periaate:** kohtaamisessa $x_\\text{A} = x_\\text{B}$, eli $3{,}0t = 20 + 5{,}0t$, josta $t = -10\\,\\text{s}$.",
+        "**Päätelmä:** ratkaisu on negatiivinen, joten kohtaaminen olisi ollut ennen lähtöä. Hetkestä $t \\ge 0$ alkaen B pysyy edellä ja etumatka kasvaa."
+      ]
+    },
+    {
+      "id": "p-25",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "math",
+        "transfer"
+      ],
+      "min": 5,
+      "review": [
+        "fy4-2"
+      ],
+      "nimi": "Jarrutusmatka",
+      "kysymys": "Auto ajaa nopeudella $20\\,\\text{m/s}$ ja jarruttaa tasaisesti kiihtyvyydellä $-4{,}0\\,\\text{m/s}^2$ pysähtymiseen asti. Laske jarrutusmatka.",
+      "answer": 50.0,
+      "unit": "m",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 100,
+          "feedback": "Kerroit alkunopeuden jarrutusajalla ($20\\cdot 5$). Nopeus pienenee koko ajan, joten matka on pienempi."
+        },
+        {
+          "value": 5.0,
+          "feedback": "Se on jarrutusaika sekunteina, ei matka."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $v_0 = 20\\,\\text{m/s}$, $a = -4{,}0\\,\\text{m/s}^2$, loppunopeus $v = 0$; kysytään $s$.",
+        "**Periaate:** vakiokiihtyvyydellä $v^2 = v_0^2 + 2as$, josta $s = \\dfrac{v^2 - v_0^2}{2a}$.",
+        "**Sijoitus:** $s = \\dfrac{0 - (20\\,\\text{m/s})^2}{2\\cdot(-4{,}0\\,\\text{m/s}^2)} = \\dfrac{-400\\,\\text{m}^2/\\text{s}^2}{-8{,}0\\,\\text{m/s}^2} = 50\\,\\text{m}$.",
+        "**Järkevyys:** jarrutus kestää $\\dfrac{20}{4{,}0}\\,\\text{s} = 5{,}0\\,\\text{s}$ ja keskinopeus on $10\\,\\text{m/s}$, joten matka on $50\\,\\text{m}$."
+      ]
+    },
+    {
+      "id": "p-26",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "math",
+        "transfer"
+      ],
+      "min": 4,
+      "review": [
+        "fy1-6"
+      ],
+      "nimi": "Kaivon syvyys",
+      "kysymys": "Kivi pudotetaan levosta kaivoon ja se osuu veteen $1{,}8\\,\\text{s}$ kuluttua. Ääneen kuluvaa aikaa ja ilmanvastusta ei oteta huomioon. Laske vedenpinnan etäisyys kaivon suulta.",
+      "answer": 15.8922,
+      "unit": "m",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 17.7,
+          "feedback": "Laskit nopeuden $gt$ pudotuksen lopussa. Matkaan tarvitaan $\\tfrac{1}{2}gt^2$."
+        },
+        {
+          "value": 31.8,
+          "feedback": "Unohdit kertoimen $\\tfrac{1}{2}$. Matka levosta on $s = \\tfrac{1}{2}gt^2$."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $v_0 = 0$, $t = 1{,}8\\,\\text{s}$, $g = 9{,}81\\,\\text{m/s}^2$; kysytään $s$.",
+        "**Periaate:** vapaa pudotus levosta: $s = \\tfrac{1}{2}gt^2$.",
+        "**Sijoitus:** $s = \\tfrac{1}{2}\\cdot 9{,}81\\,\\text{m/s}^2\\cdot(1{,}8\\,\\text{s})^2 = 15{,}89\\,\\text{m} \\approx 16\\,\\text{m}$.",
+        "**Järkevyys:** loppunopeus on $gt \\approx 17{,}7\\,\\text{m/s}$ ja keskinopeus noin $8{,}8\\,\\text{m/s}$, joten $1{,}8\\,\\text{s}$:ssa matka on noin $16\\,\\text{m}$."
+      ]
+    },
+    {
+      "id": "p-27",
+      "tier": 2,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "graph"
+      ],
+      "min": 3,
+      "review": [
+        "fy4-2"
+      ],
+      "nimi": "Kuvaajan muoto",
+      "kysymys": "Kärry lähtee levosta origosta ja kiihtyy tasaisesti. Minkälainen on kärryn (t,x)-kuvaaja?",
+      "choices": [
+        {
+          "text": "Nouseva suora, koska nopeus on vakio.",
+          "feedback": "Suora (t,x)-kuvaaja tarkoittaa vakionopeutta. Nyt nopeus kasvaa, joten kuvaaja ei ole suora."
+        },
+        {
+          "text": "Vaakasuora suora, koska kiihtyvyys on vakio.",
+          "feedback": "Vaakasuora (t,x)-kuvaaja tarkoittaisi, ettei kärry liiku. Vakiokiihtyvyys näkyy (t,v)-kuvaajan suorana, ei tässä."
+        },
+        {
+          "text": "Ylöspäin kaartuva käyrä, joka jyrkkenee, koska nopeus eli kulmakerroin kasvaa.",
+          "correct": true,
+          "feedback": "Oikein. Kulmakerroin on nopeus, ja se kasvaa tasaisesti. Käyrä on paraabeli $x = \\tfrac{1}{2}at^2$."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $x_0 = 0$, $v_0 = 0$, vakio $a$; kysytään (t,x)-kuvaajan muoto.",
+        "**Periaate:** $x = \\tfrac{1}{2}at^2$ ja (t,x)-kuvaajan kulmakerroin on nopeus $v = at$.",
+        "**Päätelmä:** nopeus kasvaa tasaisesti, joten kulmakerroin kasvaa ja kuvaaja on ylöspäin kaartuva paraabeli."
+      ]
+    },
+    {
+      "id": "p-28",
+      "tier": 2,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "transfer"
+      ],
+      "min": 3,
+      "review": [
+        "fy1-6",
+        "fy4-2"
+      ],
+      "nimi": "Ylös heitetty pallo",
+      "kysymys": "Pallo heitetään pystysuoraan ylös. Mikä on pallon kiihtyvyys aivan lentoradan korkeimmassa pisteessä, jossa pallo on hetken paikallaan? Ilmanvastus jätetään huomiotta.",
+      "choices": [
+        {
+          "text": "Nolla, koska nopeus on silloin nolla.",
+          "feedback": "Nopeus on nolla vain sillä hetkellä, mutta se muuttuu koko ajan. Kiihtyvyys on nopeuden muutos, ja se on $g$."
+        },
+        {
+          "text": "$9{,}81\\,\\text{m/s}^2$ alaspäin, koska vain painovoima vaikuttaa.",
+          "correct": true,
+          "feedback": "Oikein. Koko lennon ajan vaikuttaa vain painovoima, joten kiihtyvyys on $g$ alaspäin myös huipulla."
+        },
+        {
+          "text": "$9{,}81\\,\\text{m/s}^2$ ylöspäin, koska pallo oli matkalla ylös.",
+          "feedback": "Kiihtyvyys ei riipu liikkeen suunnasta. Painovoima vetää alas, joten kiihtyvyys on alaspäin."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** pallo huipulla, $v = 0$; kysytään kiihtyvyys.",
+        "**Periaate:** vain painovoima vaikuttaa, joten $\\Sigma\\overline{F} = m\\overline{g}$ ja $\\overline{a} = \\overline{g}$ koko lennon ajan.",
+        "**Päätelmä:** $a = 9{,}81\\,\\text{m/s}^2$ alaspäin. Nopeus kääntyy ylöspäin-suunnasta alaspäin, koska kiihtyvyys ei ole nolla."
+      ]
+    }
+  ]
+}
