@@ -1,19 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: a49e621fe4bda732
+CONTENT-HASH: 34db233dce46e218
 
 ## Blocking
 
 ## Polish
-- lesson.md:290 — the summary says the average power is the annual energy divided by "vuoden tuntimäärällä 8760 h" with no condition, while theory line 153 states the ordinary-year condition and the leap-year case; adding "ordinary year" to the summary would match the theory and the 2024 task (C, not a finding).
-- inquiry.json data-fi — answer 2.3 with tolerance 0.02 also accepts 2.31 GW (8760 h); a fair leniency, since the 0.3 % difference is below the data's precision.
+- lessons/FY2/fy2-6/figures.py:195 (opt-nuclear) — the icon has a cooling tower, but Finland's plants (Olkiluoto, Loviisa) are cooled by seawater and have none; as a generic symbol of a nuclear plant it is a fair simplification (C), and the plume is correctly called water vapour, not smoke. A dome-and-shore icon would match the lesson's Olkiluoto photo better; optional.
+- lessons/FY2/fy2-6/figures.py:207 (opt-fossil) — labelled "polttovoimala" for the option "Fossiiliset polttoaineet"; the fuel heap could equally be peat or wood chips. The option text names the fuel, so no wrong picture is left (C).
 
 ## Checked
 - Hash identical at start and end.
-- Recomputed in one script: 2024 is a leap year, 366 · 24 h = 8784 h; 20.2·10⁹ kWh : 8784 h = 2 299 636 kW = 2.2996 GW → 2.30 GW (old 8760 h value 2.306 GW); within tolerance of the stored 2.3.
-- lesson-answers.py tuuli-keskiteho_GW = 2.299636, agrees with my value and the solution's 2 299 636 kW.
-- Significant figures: three, from 20.2 TWh; 8784 h exact for the calendar year (the statistic is for calendar 2024). Reason stated in the solution.
-- Solution complete: given, asked, principle E = Pt, symbolic P = E/t, conversions TWh→kWh and kW→GW, substitution, answer, estimate check (20·10⁹ : 8800 ≈ 2.3 GW) and the rated-vs-average power remark, all physically right.
-- Mistake 2300 (MW): 2299.6 MW = 2.30 GW, feedback right. Mistake 0.0023 (10⁶ slip): 20.2·10⁶ : 8784 = 0.0023 GW, feedback right.
-- Hint 3 divides by 8784 h, consistent with the prompt and solution.
-- No 2.31 / 2306 left; the other 8760 h uses (worked example 14 GWh, its check, summary) are generic years, not 2024 data, so nothing contradicts the task. "Muut lähteet" 0.8 TWh unchanged and right.
-- Scope: P = E : t and kWh in FY2's central contents; no later-course physics added.
+- Diff: only `layout: figures` and one `figure` per option in Ennuste (eniten sähköä) and Käsite 1 (säätövoima); option texts, correct flags and feedback unchanged, so exactly one correct option each as before (nuclear about 31 TWh; hydro as the regulating plant).
+- opt-hydro: reservoir behind the dam at a higher level, flow through the dam to the powerhouse, tailwater lower: shows the head of falling water, the mechanism the glossary and feedback name.
+- opt-wind: two three-bladed turbines on towers; nothing implies power or share.
+- opt-nuclear: reactor building with dome plus cooling tower with white vapour, distinct from the fossil plant's dark smoke: no emissions misconception.
+- opt-fossil: building, fuel heap, chimneys with dark smoke: consistent with combustion and CO2 from carbon-containing fuel.
+- opt-solar: tilted panels and the Sun; the picture only names the option, the feedback still says there is no sunlight on a frosty evening, so the Sun in the icon does not support the wrong claim beyond the option text itself.
+- No picture carries a size, number, share or verdict that could reveal or contradict an answer (figures.py notes "safe" for each).
+- Alt texts and labels in this language describe the same drawings and say nothing physically wrong.
+- No new numbers, formulas or units; lesson-answers.py unchanged.

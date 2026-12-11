@@ -162,8 +162,78 @@ def unit_power():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "plants": plants, "fi-bars": fi_bars, "unit-power": unit_power}
+# Kuvavaihtoehdot (work queue 61.6): one small picture per way of making electricity, for Ennuste (eniten sähköä) and Käsite 1 (säätövoima).
+# The same frame (ground line and name below) in every option; the picture shows the plant only, no size, share or verdict.
+def _plant_frame(fid, label, name):
+    f = Fig(fid, 300, label)
+    f.line(30, 232, 570, 232, INK, 3)
+    f.tex(300, 272, r"\text{" + name + "}", "middle", w=420)
+    return f
+
+
+def opt_wind():
+    f = _plant_frame("fy26-o-wind", "Vaihtoehto: tuulivoimala. Kaksi tuulivoimalaa, joiden roottorit pyörivät, vihreällä maalla.", "tuulivoimala")
+    H.wind_turbine(f, 220, 232, 150, 0.5, 1.35)
+    H.wind_turbine(f, 410, 232, 120, 1.7, 1.1)
+    return f.svg()
+
+
+def opt_hydro():
+    f = _plant_frame("fy26-o-hydro", "Vaihtoehto: vesivoimala. Pato pidättää vasemmalla vesialtaan, ja padon juurella oikealla on voimalaitosrakennus; vesi virtaa padon läpi voimalaitokseen.", "vesivoimala")
+    f.rect(60, 120, 220, 112, WATER_LIGHT)
+    f.path("M60,120 q18,-8 36,0 t36,0 t36,0 t36,0 t36,0 t36,0", stroke=WATER, w=3)
+    f.path("M280,92 H338 L376,232 H280 Z", ALUMINIUM, INK, 3)
+    f.rect(376, 172, 110, 60, SAND_LIGHT, INK, 3)
+    f.path("M366,172 L431,138 L496,172 Z", IRON, INK, 3)
+    f.rect(408, 194, 46, 38, GLASS, INK, 2)
+    f.path("M338,186 H376", stroke=WATER, w=8)
+    f.path("M486,222 q16,-6 32,0 t32,0", stroke=WATER, w=3)
+    return f.svg()
+
+
+def opt_nuclear():
+    f = _plant_frame("fy26-o-nuclear", "Vaihtoehto: ydinvoimala. Vasemmalla jäähdytystorni, josta nousee vesihöyryä, ja oikealla reaktorirakennus kupolikattoineen.", "ydinvoimala")
+    f.path("M110,232 Q146,160 132,92 H232 Q218,160 254,232 Z", WHITE, INK, 3)
+    for cx, cy, r in ((182, 74, 24), (214, 50, 28), (252, 34, 24)):
+        f.circle(cx, cy, r, WHITE, MUTED, 2)
+    f.rect(300, 150, 150, 82, ALUMINIUM, INK, 3)
+    f.path("M312,150 V132 Q375,76 438,132 V150 Z", WHITE, INK, 3)
+    f.rect(450, 176, 80, 56, SAND_LIGHT, INK, 3)
+    f.line(468, 176, 468, 156, INK, 3); f.line(512, 176, 512, 156, INK, 3)
+    return f.svg()
+
+
+def opt_fossil():
+    f = _plant_frame("fy26-o-fossil", "Vaihtoehto: polttovoimala. Voimalaitosrakennus ja kaksi korkeaa savupiippua, joista nousee tummaa savua; rakennuksen vieressä on polttoainekasa.", "polttovoimala")
+    f.path("M44,232 L84,184 H150 L190,232 Z", INK)
+    f.rect(190, 136, 190, 96, IRON, INK, 3)
+    for k in range(4): f.rect(206 + k * 44, 160, 28, 34, GLASS, INK, 2)
+    for x in (400, 450):
+        f.rect(x, 108, 24, 124, HOT_LIGHT, INK, 3)
+        f.rect(x, 128, 24, 12, WHITE, INK, 1.5); f.rect(x, 166, 24, 12, WHITE, INK, 1.5)
+    H.smoke(f, 432, 108, 0.62, INK, 0.55)
+    return f.svg()
+
+
+def opt_solar():
+    f = _plant_frame("fy26-o-solar", "Vaihtoehto: aurinkopaneelit. Kolme vinoa aurinkopaneelia maassa ja kirkas aurinko vasemmassa yläkulmassa.", "aurinkopaneelit")
+    H.sun(f, "fy26-o-solar", 82, 64, 30)
+    for x in (170, 290, 410):
+        f.path(f"M{x},218 L{x + 28},150 H{x + 110} L{x + 82},218 Z", WATER, INK, 3)
+        for d in (27, 54): f.line(x + d, 218, x + d + 28, 150, WHITE, 2)
+        f.line(x + 14, 184, x + 96, 184, WHITE, 2)
+        f.line(x + 41, 218, x + 41, 232, INK, 4)
+    return f.svg()
+
+
+FIGURES = {"hero": hero, "plants": plants, "fi-bars": fi_bars, "unit-power": unit_power,
+           "opt-wind": opt_wind, "opt-hydro": opt_hydro, "opt-nuclear": opt_nuclear, "opt-fossil": opt_fossil, "opt-solar": opt_solar}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "fi-bars": "safe: the 2024 production of each source printed at its bar (TWh); the total 79,9 TWh is only in the description, shares are not shown",
+    "opt-wind": "safe: one option of Ennuste (eniten sähköä) and Käsite 1 (säätövoima), a wind plant picture only, no size, share or verdict",
+    "opt-hydro": "safe: one option of Ennuste (eniten sähköä) and Käsite 1 (säätövoima), a hydro plant picture only, no size, share or verdict",
+    "opt-nuclear": "safe: one option of Ennuste (eniten sähköä) and Käsite 1 (säätövoima), a nuclear plant picture only, no size, share or verdict",
+    "opt-fossil": "safe: one option of Ennuste (eniten sähköä) and Käsite 1 (säätövoima), a fossil-fuel plant picture only, no size, share or verdict",
+    "opt-solar": "safe: one option of Ennuste (eniten sähköä) and Käsite 1 (säätövoima), a solar panel picture only, no size, share or verdict",
 }

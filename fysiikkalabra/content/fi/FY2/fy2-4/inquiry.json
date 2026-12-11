@@ -49,6 +49,7 @@
       "id": "ennuste-1",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Ennuste 1: bensiinimoottorin hyötysuhde",
       "prompt": "Auton bensiinimoottori ottaa polttoaineen kemiallisesta energiasta tehon $60\\,\\text{kW}$. Kuinka suuri osa tästä tehosta muuttuu auton liikkumiseen tarvittavaksi hyötytehoksi?",
       "justify": true,
@@ -59,19 +60,23 @@
       "choices": [
         {
           "text": "Noin $90\\,\\%$, koska nykyaikainen moottori hukkaa energiaa vain vähän.",
+          "figure": "fy2-4/opt-eta-90",
           "feedback": "Ei osu. Bensiinimoottorin tyypillinen hyötysuhde on noin $25\\,\\%$ (simulaation mallin arvo). Noin $90\\,\\%$ on tyypillinen sähkömoottorille ja vedenkeittimelle, mutta bensiinimoottorissa suurin osa polttoaineen energiasta vapautuu kuumina pakokaasuina ja moottorin lämpönä."
         },
         {
           "text": "Noin $60\\,\\%$.",
+          "figure": "fy2-4/opt-eta-60",
           "feedback": "Ei osu. Jos hyötysuhde olisi $60\\,\\%$, häviöitä olisi vain $24\\,\\text{kW}$. Pakokaasut ja jäähdytys vievät kuitenkin lämpönä suurimman osan polttoaineen energiasta: tyypillinen hyötysuhde on noin $25\\,\\%$ (simulaation mallin arvo)."
         },
         {
           "text": "Noin $25\\,\\%$, koska suurin osa polttoaineen energiasta muuttuu lämpöenergiaksi.",
+          "figure": "fy2-4/opt-eta-25",
           "correct": true,
           "feedback": "Osuu. Tyypillinen hyötysuhde on noin $25\\,\\%$ (simulaation mallin arvo), joten hyötytehoa on $15\\,\\text{kW}$ ja häviötehoa $45\\,\\text{kW}$. Todellinen hyötysuhde riippuu ajotilanteesta: pienellä kuormalla, kuten kaupunkiajossa, se on selvästi pienempi."
         },
         {
           "text": "Noin $5\\,\\%$, koska moottori kuumenee hyvin kuumaksi.",
+          "figure": "fy2-4/opt-eta-5",
           "feedback": "Ei osu. Bensiinimoottorin hyötysuhde on suurempi kuin hehkulampun: tyypillinen arvo on noin $25\\,\\%$ (simulaation mallin arvo). Kuumeneminen on silti merkki häviöistä, joita on myös moottorissa."
         }
       ],
@@ -81,6 +86,7 @@
       "id": "ennuste-2",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Ennuste 2: hehkulampun hyötysuhde",
       "prompt": "Hehkulamppu ottaa sähkötehon $40\\,\\text{W}$. Kuinka suuri osa otetusta sähköenergiasta muuttuu valoksi?",
       "justify": true,
@@ -91,18 +97,22 @@
       "choices": [
         {
           "text": "Noin $90\\,\\%$, koska lampun tehtävä on tuottaa valoa.",
+          "figure": "fy2-4/opt-lamp-90",
           "feedback": "Ei osu. Hehkulampun hehkulanka on hehkuvan kuuma, ja suurin osa sähköenergiasta lähtee lämpönä ja infrapunasäteilynä eikä näkyvänä valona. Simulaation mallin arvo on noin $5\\,\\%$. Noin $90\\,\\%$ on tyypillinen vedenkeittimelle ja sähkömoottorille."
         },
         {
           "text": "Noin $60\\,\\%$, koska valo on lampun päätuote, mutta osa menee lämpönä.",
+          "figure": "fy2-4/opt-lamp-60",
           "feedback": "Ei osu. Silloin valoksi muuttuisi $24\\,\\text{W}$ ja lämpöä olisi vain $16\\,\\text{W}$. Kuuma hehkulanka kuitenkin säteilee suurimman osan energiasta lämpönä ja infrapunasäteilynä: simulaation mallin arvo on noin $5\\,\\%$."
         },
         {
           "text": "Noin $30\\,\\%$, koska lamppu on lähes yhtä hyvä kuin ledilamppu.",
+          "figure": "fy2-4/opt-lamp-30",
           "feedback": "Ei osu. Noin $30\\,\\%$ on simulaation mallin arvo ledilampulle. Hehkulampun hehkulanka on paljon kuumempi ja häviöt suuremmat: mallin arvo on noin $5\\,\\%$."
         },
         {
           "text": "Noin $5\\,\\%$, koska hehkulanka kuumenee ja suurin osa energiasta muuttuu lämpöenergiaksi.",
+          "figure": "fy2-4/opt-lamp-5",
           "feedback": "Osuu. Hehkulampun hyötysuhde on noin $5\\,\\%$ (simulaation mallin arvo), joten valoa on $2\\,\\text{W}$ ja lämpötehoa $38\\,\\text{W}$. Todellinen hyötysuhde riippuu laitteesta: eri lamppujen arvot poikkeavat tästä.",
           "correct": true
         }

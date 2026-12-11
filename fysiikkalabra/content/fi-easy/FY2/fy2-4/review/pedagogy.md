@@ -1,22 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 7330457b0d2ab2fe
+CONTENT-HASH: 3850539dd27b5ea0
 
 ## Blocking
 - none
 
 ## Polish
-- inquiry.json koe-1 and koe-2 — the sim readout already shows "η (typical value)" and P_a, so the table computation E_a : E_o only re-derives a number on screen; the prediction is still refutable (a student guessing 90 % sees 25 %), and the model nature is stated honestly. Consider asking koe-1 for the loss power at another time, or hiding η in the readout during the experiment, so the student finds the ratio instead of reading it.
-- lesson.md "Hyötysuhde kertoo hyödyn osuuden" — the paragraph before the table is about 130 words with several ideas; split it into two paragraphs.
-- inquiry.json ennuste-1 and koe-1 are both optional while the explain "johtopäätös" is tied to koe-2 only; fine for the core path, but the bensiinimoottori result (load dependence) is then met only in prose; acceptable.
+- inquiry.json ennuste-1 and ennuste-2: the option pictures show the useful and loss arrows only labelled "hyöty"/"häviö" before the theory introduces energy-flow pictures; the labels carry it, but a first-time reader may not read arrow thickness as a share. The reading rule is given in the theory and in the feedback, so acceptable.
+- inquiry.json koe-1 and koe-2: the readout shows the typical efficiency, so the table ratio mostly re-derives a number on screen; the prediction is still refutable. Consider asking for the loss power at another time.
+- lesson.md "Hyötysuhde kertoo hyödyn osuuden": the paragraph before the table is about 130 words and holds several ideas; split it.
 
 ## Checked
-- Path: prerequisite retrieval (E = Pt) belongs to the lamp phenomenon; hook question is answered only after the experiment and Ydinajatus; goals η = E_a/E_o = P_a/P_o met, no FY3 content (no heat engines, no chain of efficiencies).
-- Predictions 1 and 2: four options each, misconception-based (90 % like a kettle, 60 %, 5 % for the engine, 30 % like LED); feedback names the evidence and the model value, repaired not restated.
-- Experiments lock device and P_o, vary only t, min 3; koe-2 shows the ratio stays constant while energies grow, the lesson's key idea (time cancels).
-- Worked example staged in seven stages, symbolic first, units converted, plausibility check from the other direction.
-- Etsi virhe (inverted ratio, 330 %) and distractors (energy produced, heat counted in) are real misconceptions; transfer task has three progressive hints and two mistake values with feedback.
-- Checks: concept, heater (heat as benefit), calculation, optional explain with four observable criteria that match the question; exit ticket tests core idea (η, loss, power is not efficiency).
-- Figures: the paired Sankey is legible at 390 px, scale stated, colour paired with labels (valo, lämpö); the lamp figure's text does not disclose the answer before the sim.
-- Wide layout: sim beside the experiment, text behind Käyttöohje / Mallin oletukset / Laskennan selitys.
-- Finnish/translation: terms match the glossary; short sentences and glossed terms, matches NOTES.md §12; inquiry structure, answers and correct options identical to the Finnish.
-- Hash checked at start and end: unchanged.
+- Option pictures (390 and 1280 px captures of Ennuste 2): four Sankey-style arrows at one scale; 5 %, 30 %, 60 % and 90 % are told apart by arrow thickness, not by colour alone (labels "hyöty"/"häviö", text in each option).
+- The pictures do not disclose the answer: each only restates its own option, no verdict, no correct marker, the same layout for every option; the correct picture is not distinguished.
+- A student must still commit; option texts, feedback and commitment gating unchanged; the arguable reasoning in each option text remains.
+- Pictures help judge the claim (a thin useful arrow beside a thick loss arrow shows "most turns into heat"), which prepares the later Sankey theory; wrong options' feedback repairs the misconception.
+- Layout: two columns at 1280 px inside the card, one column at 390 px, no overflow in the captures; one reading column kept.
+- Prerequisites, goals (hyötysuhde by energy and power, Sankey picture), staged example, exit ticket and exercises unchanged and consistent with the FY2 scope.
+- Hash checked at start and end: 3850539dd27b5ea0.

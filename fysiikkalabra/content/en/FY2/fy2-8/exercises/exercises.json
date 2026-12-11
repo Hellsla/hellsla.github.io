@@ -56,18 +56,22 @@
       "choices": [
         {
           "text": "The gases of the atmosphere reflect most of the Sun's radiation back into space before it reaches the ground.",
+          "figure": "fy2-8/pick-reflect",
           "feedback": "That is not so. Most of the Sun's radiation passes through the atmosphere to the ground and warms it. Greenhouse gases mainly affect the thermal radiation emitted by the ground."
         },
         {
           "text": "The atmosphere absorbs all of the Sun's radiation into itself and uses it to warm the ground from above.",
+          "figure": "fy2-8/pick-absorb",
           "feedback": "The atmosphere does not absorb all the radiation: most of the Sun's radiation reaches the ground directly and warms it."
         },
         {
           "text": "The atmosphere produces thermal energy itself and uses it to warm the ground both by day and by night.",
+          "figure": "fy2-8/pick-source",
           "feedback": "The atmosphere is not a source of energy. The energy that warms the ground comes from the Sun, and the atmosphere only slows down the escape of energy."
         },
         {
           "text": "Greenhouse gases let the Sun's radiation through but slow down the escape of the ground's thermal radiation.",
+          "figure": "fy2-8/pick-pass",
           "feedback": "Correct: the ground is warmed by the Sun's radiation and emits thermal radiation, whose escape greenhouse gases slow down. That is why the mean surface temperature is about $+15\\,{}^\\circ\\text{C}$, while a simple radiative balance model gives an effective radiating temperature of about $-18\\,{}^\\circ\\text{C}$.",
           "correct": true
         }
