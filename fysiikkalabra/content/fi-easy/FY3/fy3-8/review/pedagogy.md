@@ -1,21 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 10c4c512e2a5ece4
+CONTENT-HASH: 8955082d5eb82d60
 
 ## Blocking
 (none)
 
 ## Polish
-- inquiry.json exp-1/exp-2, sim — the model draws Δl straight from Δl = αl₀ΔT and prints that formula under the canvas, so both experiments confirm the program's arithmetic (the model box says so honestly). Material, the third thing Δl depends on, is never varied in an experiment: learn goal 2 ("tutkimaan kokeilla, mistä pituuden muutos riippuu") is met only for ΔT and l₀. Add an optional run that varies only the material at fixed l₀ and ΔT, and let the student read α from the graph lines.
-- inquiry.json pred-1 and pred-2 — both correct options are the bare word "Kaksinkertainen.", so a student can guess the pattern without reasoning; vary the form (e.g. ask for the ratio in mm for given α) and keep the justification box.
-- inquiry.json olomuodot — the correct option says weaker interactions make gases expand most, but the table's gas value is a constant-pressure result the student cannot tie to interactions; the option is the longest. Ask the science reviewer whether the wording is safe; the pedagogy fix is a question on what the table shows (order of magnitude by state) plus the micro-model for solids only.
-- lesson.md Kaava — the γ paragraph holds about 150 words (γ ≈ 3α derivation, validity range, water's variable γ); split into two paragraphs.
-- inquiry.json siirto — the prompt carries three assumptions in one long sentence and mixes cm³ and mm²; fine as an optional transfer, but state the assumptions as a short list.
+- inquiry.json johtopaatos criteria — the fourth criterion "Erotin mallin laskemat arvot mittauksesta" is not asked by the prompt (the prompt asks about the table, the cold test and the micro model) — add the question "Ovatko lukemat mittauksia?" or drop the criterion.
+- inquiry.json olomuodot, correct option feedback — "/bin/bash{,}36$, {,}1$ ja 1$, 4$" mixes list punctuation — write "teräs /bin/bash{,}36\,\text{cm}^3$, vesi {,}1\,\text{cm}^3$, etanoli 1\,\text{cm}^3$, ilma 4\,\text{cm}^3$".
+- Selkeä suomi — "tasapainoasemiensa", "epäsymmetria" (pred-3 feedback) and "ominainen" are not explained at first use — a short gloss ("paikka, jossa hiukkanen lepäisi", "ei ole yhtä suuri molempiin suuntiin").
+- pred-3 asks about a particle-level asymmetry a student has not met before the theory; the options carry the reasoning, so it works, but Cem's feedback could name the evidence the theory gives sooner.
+- olomuodot: the table claims about gas expansion rest on "almost free particles" at constant pressure; fine for the slot, but say once that gas volume also depends on pressure (the lesson text already does).
 
 ## Checked
-- Path: prior (ΔT in K) → hook (bridge joint) → three predictions → sim with a controlled experiment (T only) and an optional one (l₀ only) → interpret table by state of matter → theory → 7-stage example → checks. The opening question is answered.
-- Micro-model: particles stay the same size; the asymmetry of the interaction explains why the mean distance grows (pred-3 feedback repairs Aino, Cem and Daniel separately).
-- pred-3 revealed only after theory (min 1) is honest, since the sim cannot show the asymmetry.
-- Example: seven stages, symbolic first, safe-side rounding to 87 mm, order-of-magnitude check. Mistake values (0,044; 110; 46; 15,3) are real slips; check-2 reads α from a table and verifies it with a second column.
-- Exit ticket and check-1 (water below 4 °C) test the core ideas; check-2 on the hole repairs the "metal fills the hole" idea.
-- Sim at 390 px: controls and readout fit; text sits behind Käyttöohje/Mallin oletukset.
-- Finnish: glossary terms, case after number+unit correct. Workload one lesson.
+- Learning path: hook (steel is rigid, yet the joint moves) → retrieval of ΔT in kelvins → predictions → experiment → theory → staged example → exercises; answers the opening question and covers the slot's goals (micro model, solid/liquid/gas).
+- Predictions are refutable: "less than double" and "same" can be contradicted by exp-1/exp-2; each wrong option's feedback repairs its misconception and cites the model values; reveals are gated.
+- Variable control: exp-1 locks material and l0 and varies T; exp-2 locks T; model values are called model values and the simulation's simplifications are stated.
+- Simulation at 390 px (capture): picture, controls and readout readable; usage and assumptions are behind closed boxes.
+- Figures (particles, hole options, rod, volume) legible; the hole options give no answer in their descriptions.
+- Worked example has seven stages, symbolic first, units, significant figures and a sanity check.
+- Etsi virhe and the transfer task have misconception-based feedback and hints; the Tarkista checks (water, hole, table → alpha, explain) test concepts with plausible distractors.
+- Exit ticket tests the core formula; workload about one lesson (extras optional).
+- Hash unchanged at start and end.
