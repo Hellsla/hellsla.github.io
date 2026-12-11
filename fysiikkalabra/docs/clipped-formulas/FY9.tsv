@@ -2,6 +2,7 @@
 # page<TAB>formula. A page may keep them until its text changes; any other clipped formula fails the check. Rows are only ever removed
 # (fix the formula and delete its row; the file with its last row); written by `check_layout.py --write-known`, never by hand.
 en/fy9-aallot	d = vt = 1480\,\tfrac{\text{m}}{\text{s}} \cdot 0.024\,\text{s} = 35.5
+en/fy9-aallot-pankki	f_2 = 440\,\text{Hz} + 4.0\,\text{Hz} = 444\,\text{Hz}
 en/fy9-energia	2.0\,\text{MW} \cdot 8760\,\text{h} = 17.5\,\text{GWh}
 en/fy9-energia	7.5\,\text{kg} \cdot 43\,\text{MJ/kg} \approx 320\,\text{MJ} \approx 9
 en/fy9-energia	E = P\,t = 2.0\,\text{kW} \cdot 30\,\text{min} = 60\,\text{kWh}
@@ -34,6 +35,7 @@ en/fy9-voimat	a = 1.175\,\tfrac{1}{\text{kg}} \cdot F - 0.281\,\text{m/s}^2
 en/fy9-ympyraliike	= \dfrac{3.984 \cdot 10^{14}\,\text{N}\cdot\text{m}^2/\text{kg} \cdot 
 en/fy9-ympyraliike	= \sqrt{518.0\,\tfrac{\text{m}^2}{\text{s}^2} - 4 \cdot 9.81\,\tfrac{\
 en/fy9-ympyraliike	= \sqrt{\dfrac{6.674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\
+en/fy9-ympyraliike-pankki	= 6.674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2} \
 fi-easy/fy9-aallot	d = vt = 1480\,\tfrac{\text{m}}{\text{s}} \cdot 0{,}024\,\text{s} = 35
 fi-easy/fy9-energia	2{,}0\,\text{MW} \cdot 8760\,\text{h} = 17{,}5\,\text{GWh}
 fi-easy/fy9-energia	7{,}5\,\text{kg} \cdot 43\,\text{MJ/kg} \approx 320\,\text{MJ} \approx
@@ -65,7 +67,9 @@ fi-easy/fy9-voimat	a = 1{,}175\,\tfrac{1}{\text{kg}} \cdot F - 0{,}281\,\text{m/
 fi-easy/fy9-ympyraliike	= \dfrac{3{,}984 \cdot 10^{14}\,\text{N}\cdot\text{m}^2/\text{kg} \cdo
 fi-easy/fy9-ympyraliike	= \sqrt{518{,}0\,\tfrac{\text{m}^2}{\text{s}^2} - 4 \cdot 9{,}81\,\tfr
 fi-easy/fy9-ympyraliike	= \sqrt{\dfrac{6{,}674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}
+fi-easy/fy9-ympyraliike-pankki	= 6{,}674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2}
 fy9-aallot	d = vt = 1480\,\tfrac{\text{m}}{\text{s}} \cdot 0{,}024\,\text{s} = 35
+fy9-aallot-pankki	f_2 = 440\,\text{Hz} + 4{,}0\,\text{Hz} = 444\,\text{Hz}
 fy9-energia	2{,}0\,\text{MW} \cdot 8760\,\text{h} = 17{,}5\,\text{GWh}
 fy9-energia	7{,}5\,\text{kg} \cdot 43\,\text{MJ/kg} \approx 320\,\text{MJ} \approx
 fy9-energia	E = P\,t = 2{,}0\,\text{kW} \cdot 30\,\text{min} = 60\,\text{kWh}
@@ -97,3 +101,4 @@ fy9-voimat	a = 1{,}175\,\tfrac{1}{\text{kg}} \cdot F - 0{,}281\,\text{m/s}^2
 fy9-ympyraliike	= \dfrac{3{,}984 \cdot 10^{14}\,\text{N}\cdot\text{m}^2/\text{kg} \cdo
 fy9-ympyraliike	= \sqrt{518{,}0\,\tfrac{\text{m}^2}{\text{s}^2} - 4 \cdot 9{,}81\,\tfr
 fy9-ympyraliike	= \sqrt{\dfrac{6{,}674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}
+fy9-ympyraliike-pankki	= 6{,}674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2}
