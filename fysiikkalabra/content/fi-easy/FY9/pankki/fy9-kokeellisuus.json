@@ -51,7 +51,7 @@
    ],
    "figure": "fy1-8/setup",
    "nimi": "Mitattava muuttuja kuvasta",
-   "kysymys": "Kuvassa leluauto ajaa lähtöviivalta maaliviivalle. Matkaa muutetaan, ja aika mitataan sekuntikellolla. Mikä on kokeen mitattava muuttuja? Mitattava muuttuja on suure, jonka arvon mittaat.",
+   "kysymys": "Kuvassa leluauto ajaa lähtöviivalta maaliviivalle. Mikä on kokeen mitattava muuttuja? Mitattava muuttuja on suure, jonka arvon mittaat.",
    "choices": [
     {
      "text": "Matka lähtöviivalta maaliviivalle",
@@ -254,38 +254,38 @@
    "tier": 1,
    "kind": "choice",
    "comp": [
-    "experiment",
-    "communication"
+    "experiment"
    ],
    "min": 1,
    "review": [
-    "fy1-8"
+    "fy1-3"
    ],
-   "nimi": "Johtopäätös epävarmuuden rajoissa",
-   "kysymys": "Opiskelija mittaa putoamiskiihtyvyydeksi $9{,}6 \\pm 0{,}4\\,\\text{m/s}^2$. Vertailuarvo on $9{,}81\\,\\text{m/s}^2$. Mitä mittauksesta voi päätellä?",
+   "figure": "fy1-3/pendulum-dots",
+   "nimi": "Hajonta toistoissa",
+   "kysymys": "Kuvassa on heilurin kymmenen heilahduksen aika viidessä toistossa. Millainen virhe aiheuttaa tulosten hajonnan? Miten sen vaikutusta voi pienentää?",
    "choices": [
     {
-     "text": "Mittaus todistaa, että $g = 9{,}81\\,\\text{m/s}^2$.",
-     "feedback": "Mittaus ei todista mitään täsmälleen. Se voi vain tukea arvoa epävarmuutensa rajoissa."
-    },
-    {
-     "text": "Vertailuarvo jää välin sisään, joten mittaus tukee sitä, mutta ei todista sitä.",
+     "text": "Satunnaisvirhe: sen vaikutusta pienennetään toistamalla mittaus ja laskemalla keskiarvo.",
      "correct": true,
-     "feedback": "Oikein. Väli on $9{,}2\\,\\text{m/s}^2 \\ldots 10{,}0\\,\\text{m/s}^2$, ja $9{,}81\\,\\text{m/s}^2$ on sen sisällä."
+     "feedback": "Oikein. Tulokset hajaantuvat vuoroin toiseen ja vuoroin toiseen suuntaan. Keskiarvossa poikkeamat osittain kumoavat toisensa."
     },
     {
-     "text": "Mittaus on epäluotettava, koska tulos ei ole täsmälleen $9{,}81\\,\\text{m/s}^2$.",
-     "feedback": "Tuloksen ei tarvitse olla täsmälleen vertailuarvo. Ero on pienempi kuin epävarmuus."
+     "text": "Systemaattinen virhe: sen vaikutus poistuu, kun lasketaan keskiarvo.",
+     "feedback": "Systemaattinen virhe siirtäisi kaikkia tuloksia samaan suuntaan. Se ei aiheuttaisi hajontaa, eikä keskiarvo poista sitä."
     },
     {
-     "text": "Mittaus kumoaa vertailuarvon.",
-     "feedback": "Vertailuarvo on mitatun välin sisällä. Siksi mittaus ei kumoa sitä eli osoita sitä vääräksi."
+     "text": "Karkea virhe: suurin tulos poistetaan aina.",
+     "feedback": "Kuvassa mikään tulos ei poikkea selvästi muista. Tuloksia ei poisteta, jos syytä ei löydy."
+    },
+    {
+     "text": "Hajonta ei ole virhe, eikä siihen voi vaikuttaa.",
+     "feedback": "Hajonta kertoo satunnaisvirheestä. Sen vaikutusta voi pienentää toistoilla."
     }
    ],
    "ratkaisu": [
-    "**Annettu:** tulos $9{,}6 \\pm 0{,}4\\,\\text{m/s}^2$, väli $9{,}2\\,\\text{m/s}^2 \\ldots 10{,}0\\,\\text{m/s}^2$.",
-    "**Periaate:** Jos vertailuarvo jää välin $\\bar{x} \\pm \\Delta x$ sisään, hajonta selittää eron. Silloin mittaus tukee arvoa.",
-    "**Päätelmä:** $9{,}81\\,\\text{m/s}^2$ on tällä välillä, joten mittaus tukee sitä. Mittaus ei silti todista sitä."
+    "**Lukeminen:** viisi tulosta on välillä $12{,}2\\,\\text{s} \\ldots 12{,}9\\,\\text{s}$. Tulokset ovat keskiarvon molemmin puolin.",
+    "**Periaate:** Satunnaisvirhe näkyy toistettujen tulosten hajontana. Keskiarvossa sen vaikutus vaimenee. Toisto ei kuitenkaan poista systemaattista virhettä.",
+    "**Päätelmä:** Hajonta johtuu satunnaisvirheestä. Sitä pienennetään toistamalla mittaus ja laskemalla keskiarvo."
    ]
   },
   {
@@ -434,7 +434,7 @@
    ],
    "figure": "fy4-5/virhe",
    "nimi": "Voimakuvion virhe",
-   "kysymys": "Laatikko liukuu lattialla oikealle tasaisella nopeudella. Kuvassa on opiskelijan piirtämä voimakuvio. Mikä kuviossa on vialla?",
+   "kysymys": "Laatikko liukuu lattialla oikealle tasaisella nopeudella. Kuvassa on opiskelijan piirtämä voimakuvio. Siinä $\\overline{F}$ on köyden vetävä voima. Mikä kuviossa on vialla?",
    "choices": [
     {
      "text": "Nuoli $\\overline{F}$ on pidempi kuin kitkavoiman nuoli, vaikka tasaisessa liikkeessä voimat kumoavat toisensa.",
@@ -586,7 +586,7 @@
    ],
    "figure": "fy1-2/ruler-read",
    "nimi": "Pienin asteikkoväli ja lukeman epävarmuus",
-   "kysymys": "Kuvan viivaimen pienin asteikkoväli on $1\\,\\text{mm}$. Yksinkertaisessa tilanteessa yksittäisen lukeman epävarmuus arvioidaan puoleksi pienimmästä asteikkovälistä. Mikä on epävarmuus millimetreinä?",
+   "kysymys": "Kuvassa on viivain. Yksinkertaisessa tilanteessa yksittäisen lukeman epävarmuus arvioidaan puoleksi pienimmästä asteikkovälistä. Mikä on tämän viivaimen lukeman epävarmuus millimetreinä?",
    "answer": 0.5,
    "unit": "mm",
    "tolerance": 0.02,
@@ -597,7 +597,7 @@
     }
    ],
    "ratkaisu": [
-    "**Annettu ja kysytty:** pienin asteikkoväli on $1\\,\\text{mm}$ (kuvan viivaimen pienet viivat). Kysytään lukeman epävarmuus.",
+    "**Lukeminen:** kuvan viivaimessa on pienet viivat joka millimetrin kohdalla. Pienin asteikkoväli on siis $1\\,\\text{mm}$. Kysytään lukeman epävarmuus.",
     "**Periaate:** Yksinkertaisessa tilanteessa $\\Delta x = \\dfrac{\\text{pienin asteikkoväli}}{2}$.",
     "**Sijoitus:** $\\Delta x = \\dfrac{1\\,\\text{mm}}{2} = 0{,}5\\,\\text{mm}$.",
     "**Huomio:** Kokonaisepävarmuuteen vaikuttavat myös menetelmä ja muut virhelähteet."
@@ -655,7 +655,7 @@
    ],
    "nimi": "Veden ominaislämpökapasiteetti",
    "kysymys": "Opiskelija lämmittää $0{,}200\\,\\text{kg}$ vettä sähkövastuksella. Vastuksen jännite on $10{,}0\\,\\text{V}$ ja virta $4{,}00\\,\\text{A}$. Lämmitys kestää $180\\,\\text{s}$, ja veden lämpötila nousee $8{,}6\\,\\text{K}$. Oleta, että kaikki sähköenergia siirtyy veteen. Laske veden ominaislämpökapasiteetti. Se kertoo, kuinka paljon energiaa tarvitaan, kun yhden kilogramman lämpötila nousee yhden kelvinin.",
-   "answer": 4190,
+   "answer": 4200,
    "unit": "J/(kg·K)",
    "tolerance": 0.02,
    "mistakes": [
@@ -665,13 +665,17 @@
     },
     {
      "value": 36000,
-     "feedback": "Unohdit jakaa massalla. Ominaislämpökapasiteetti on energia yhtä kilogrammaa ja yhtä kelviniä kohti."
+     "feedback": "Unohdit jakaa lämpötilan muutoksella $\\Delta T$. Ominaislämpökapasiteetti on energia jaettuna sekä massalla että lämpötilan muutoksella."
+    },
+    {
+     "value": 837,
+     "feedback": "Unohdit jakaa massalla $0{,}200\\,\\text{kg}$. Ominaislämpökapasiteetti on energia jaettuna sekä massalla että lämpötilan muutoksella."
     }
    ],
    "ratkaisu": [
     "**Annettu ja kysytty:** $m = 0{,}200\\,\\text{kg}$, $U = 10{,}0\\,\\text{V}$, $I = 4{,}00\\,\\text{A}$, $t = 180\\,\\text{s}$, $\\Delta T = 8{,}6\\,\\text{K}$. Kysytään $c$.",
     "**Periaate:** Veteen siirtyvä energia on sähköenergia $E = UIt$. Veden lämpeneminen on $Q = cm\\Delta T$. Kun $Q = E$, saadaan $c = \\dfrac{UIt}{m\\Delta T}$.",
-    "**Sijoitus:** $c = \\dfrac{10{,}0\\,\\text{V} \\cdot 4{,}00\\,\\text{A} \\cdot 180\\,\\text{s}}{0{,}200\\,\\text{kg} \\cdot 8{,}6\\,\\text{K}} = \\dfrac{7200\\,\\text{J}}{1{,}72\\,\\text{kg} \\cdot \\text{K}} \\approx 4190\\,\\text{J/(kg} \\cdot \\text{K)}$.",
+    "**Sijoitus:** $c = \\dfrac{10{,}0\\,\\text{V} \\cdot 4{,}00\\,\\text{A} \\cdot 180\\,\\text{s}}{0{,}200\\,\\text{kg} \\cdot 8{,}6\\,\\text{K}} = \\dfrac{7200\\,\\text{J}}{1{,}72\\,\\text{kg} \\cdot \\text{K}} \\approx 4{,}2 \\cdot 10^{3}\\,\\text{J/(kg} \\cdot \\text{K)}$. Lämpötilan muutoksessa on kaksi merkitsevää numeroa. Siksi tulos pyöristetään kahteen merkitsevään numeroon.",
     "**Järkevyys:** Tulos on lähellä veden taulukkoarvoa $4190\\,\\text{J/(kg} \\cdot \\text{K)}$."
    ]
   },
@@ -729,7 +733,7 @@
    "kysymys": "Lämpötila luetaan lämpömittarista kaksi kertaa. Kummankin lukeman epävarmuus on $0{,}5\\,\\text{K}$. Lämpötilan muutos on $8{,}0\\,\\text{K}$. Erotuksen epävarmuus on kummankin lukeman epävarmuuden summa. Laske muutoksen suhteellinen epävarmuus prosentteina. Suhteellinen epävarmuus kertoo epävarmuuden osuuden koko arvosta.",
    "answer": 12.5,
    "unit": "%",
-   "tolerance": 0.04,
+   "tolerance": 0.05,
    "mistakes": [
     {
      "value": 6.25,
@@ -773,7 +777,7 @@
     }
    ],
    "ratkaisu": [
-    "**Lukeminen:** suoralla ovat pisteet $(0\\,{}^\\circ\\text{C};\\ 75\\,\\text{kPa})$ ja $(100\\,{}^\\circ\\text{C};\\ 102{,}5\\,\\text{kPa})$.",
+    "**Lukeminen:** sovitetun suoran kaksi kaukana toisistaan olevaa pistettä ovat $(0\\,{}^\\circ\\text{C};\\ 75\\,\\text{kPa})$ ja $(100\\,{}^\\circ\\text{C};\\ 102{,}5\\,\\text{kPa})$.",
     "**Periaate:** Suoran yhtälö on $p = k\\theta + b$. Siinä $k = \\dfrac{\\Delta p}{\\Delta \\theta} = \\dfrac{102{,}5\\,\\text{kPa} - 75\\,\\text{kPa}}{100\\,{}^\\circ\\text{C}} = 0{,}275\\,\\text{kPa}/{}^\\circ\\text{C}$ ja $b = 75\\,\\text{kPa}$.",
     "**Sijoitus:** $p(-100\\,{}^\\circ\\text{C}) = 0{,}275\\,\\text{kPa}/{}^\\circ\\text{C} \\cdot (-100\\,{}^\\circ\\text{C}) + 75\\,\\text{kPa} = 47{,}5\\,\\text{kPa}$.",
     "**Huomio:** Tulos on mallin ennuste mitatun alueen ulkopuolelle. Se pätee vain, jos suora jatkuu ja kaasu pysyy kaasuna."
@@ -957,7 +961,7 @@
     {
      "text": "Lisätään astialle kansi ja eriste, jolloin ympäristöön siirtyvä lämpömäärä pienenee.",
      "correct": true,
-     "feedback": "Oikein. Muutos kohdistuu nimettyyn virhelähteeseen. Häviö pienenee, ja laskettu $c$ lähestyy oikeaa arvoa alhaalta."
+     "feedback": "Oikein. Muutos kohdistuu nimettyyn virhelähteeseen. Häviö pienenee, ja laskettu $c$ pienenee kohti oikeaa arvoa."
     },
     {
      "text": "Kirjoitetaan raporttiin, että virhe on inhimillinen.",

@@ -339,12 +339,12 @@
    ],
    "figure": "fy1-4/pick-polyline",
    "nimi": "Polyline",
-   "kysymys": "In the figure six data points are joined with a polyline. According to the model the quantities should depend on each other linearly. Why is a polyline not the right way to present the measurement?",
+   "kysymys": "According to the model, the quantities in the figure should depend on each other linearly. What is wrong with how the figure presents them?",
    "choices": [
     {
-     "text": "A single straight line is fitted among the points, because the deviations of the points from the line are due to measurement errors.",
+     "text": "The points have been joined with a polyline. For a linear model a single straight line is fitted among the points, because the deviations of the points from the line are due to measurement errors.",
      "correct": true,
-     "feedback": "Correct. When the model is linear, a single straight line is fitted among the points. A polyline would follow the measurement errors too."
+     "feedback": "Correct. A polyline would follow the measurement errors too. When the model is linear, a single straight line is fitted among the points."
     },
     {
      "text": "The points should be joined with a curve.",
@@ -377,29 +377,29 @@
    ],
    "figure": "fy1-4/pick-centre",
    "nimi": "A line among the points",
-   "kysymys": "In the figure a straight line passes through the middle of a group of six data points, with points on both sides of the line. Is the line a valid fit even though it does not pass through any data point?",
+   "kysymys": "The figure shows six scattered data points and a straight line drawn among them. Is the line a valid fit?",
    "choices": [
     {
-     "text": "No, the line must pass through at least two data points.",
-     "feedback": "A fitted line is not a connecting line between data points. It runs among the points and does not need to hit any of them."
+     "text": "No: the line must pass through every data point.",
+     "feedback": "Scattered points do not fit on one line. A fitted line runs among the points and does not pass through every point."
     },
     {
-     "text": "Yes: the line is fitted among the points and does not need to pass through any data point.",
+     "text": "Yes: the line runs through the middle of the set of points, and there are points on both sides of it.",
      "correct": true,
      "feedback": "Correct. A good fit runs among the points so that there are points on both sides of it."
     },
     {
-     "text": "No, the line must always pass through the origin.",
-     "feedback": "The line must pass through the origin only if the model requires it. The fit is made according to the data."
+     "text": "No: the line must pass through the origin, even though the model does not require it.",
+     "feedback": "A line has to pass through the origin only if the model requires it. The fit is made according to the data."
     },
     {
-     "text": "No, the line must pass through the first and the last point.",
-     "feedback": "The end points are data points like the others, and their error would distort the line. The line is fitted to the whole data set."
+     "text": "No: the line must pass through the first and the last point.",
+     "feedback": "The end points are data points among the others, and their error would distort the line. The line is fitted to the whole data set."
     }
    ],
    "ratkaisu": [
-    "**Principle:** A fitted line describes the whole data set. There are roughly equal numbers of points on both sides of it.",
-    "**Conclusion:** The line in the figure runs through the middle of the group of points, so it is a valid fit."
+    "**Principle:** A fitted line describes the whole data set. There are points on both sides of it, and it need not hit every point.",
+    "**Conclusion:** The line in the figure runs through the middle of the set of points and there are points on both sides of it, so it is a valid fit."
    ]
   },
   {
@@ -557,9 +557,9 @@
    "review": [
     "fy1-3"
    ],
-   "nimi": "Zero reading of a balance",
-   "kysymys": "An empty kitchen scale shows $1.2\\,\\text{g}$. When an iron object is placed on the pan, the scale shows $48.7\\,\\text{g}$. Calculate the mass of the object.",
-   "answer": 47.5,
+   "nimi": "Zero point of a scale",
+   "kysymys": "An empty kitchen scale shows $3.2\\,\\text{g}$. When an iron piece is put on the pan, the scale shows $48.7\\,\\text{g}$. Calculate the mass of the piece.",
+   "answer": 45.5,
    "unit": "g",
    "tolerance": 0.005,
    "mistakes": [
@@ -568,15 +568,15 @@
      "feedback": "That is the reading of the scale. It includes the error of the empty scale, so subtract the zero reading."
     },
     {
-     "value": 49.9,
+     "value": 51.9,
      "feedback": "You added the zero reading. The scale showed too much when empty, so the zero reading must be subtracted."
     }
    ],
    "ratkaisu": [
-    "**Given and asked:** zero reading $1.2\\,\\text{g}$ and reading with the object $48.7\\,\\text{g}$; the mass of the object is asked.",
+    "**Given and asked:** zero reading $3.2\\,\\text{g}$ and reading with the piece $48.7\\,\\text{g}$; the mass of the piece is asked.",
     "**Principle:** The zero point of the scale is wrong, which is a systematic error. It is corrected by subtracting the zero reading from the reading: $m = m_\\text{reading} - m_0$.",
-    "**Substitution:** $m = 48.7\\,\\text{g} - 1.2\\,\\text{g} = 47.5\\,\\text{g}$.",
-    "**Sanity check:** The corrected mass is smaller than the reading, because the scale showed too much even when empty."
+    "**Substitution:** $m = 48.7\\,\\text{g} - 3.2\\,\\text{g} = 45.5\\,\\text{g}$.",
+    "**Reasonableness:** The corrected mass is smaller than the reading, because the scale showed too much even when empty."
    ]
   },
   {
@@ -699,8 +699,8 @@
     "fy1-7"
    ],
    "figure": "fy1-7/cylinders-read",
-   "nimi": "Density from the measuring cylinder result",
-   "kysymys": "The mass of the metal object in the figure is $79\\,\\text{g}$. Calculate the density of the object in $\\text{kg/m}^3$.",
+   "nimi": "Density from a measuring cylinder result",
+   "kysymys": "The mass of the metal piece in the figure is $79\\,\\text{g}$. Calculate the density of the piece in $\\text{kg/m}^3$.",
    "answer": 7900,
    "unit": "kg/m³",
    "tolerance": 0.02,
@@ -710,16 +710,16 @@
      "feedback": "This is the density in $\\text{g/cm}^3$. Convert it: $1\\,\\text{g/cm}^3 = 1000\\,\\text{kg/m}^3$."
     },
     {
-     "value": 79,
-     "feedback": "You divided the mass in grams by the volume reading in $\\text{ml}$ without finding the rise of the surface: the volume is the final volume minus the initial volume."
+     "value": 1580,
+     "feedback": "You used the whole final volume $50\\,\\text{ml}$ as the volume. The volume of the piece is the rise of the water level: final volume minus initial volume."
     }
    ],
    "ratkaisu": [
-    "**Given and asked:** mass $m = 79\\,\\text{g}$ and the volume from the readings of the measuring cylinder; the density $\\rho$ in $\\text{kg/m}^3$ is asked.",
+    "**Given and asked:** mass $m = 79\\,\\text{g}$ and the volume from the readings of the measuring cylinder; the density $\\rho$ is asked in $\\text{kg/m}^3$.",
     "**Principle:** $\\rho = \\dfrac{m}{V}$. The volume is the rise of the water: $V = 50\\,\\text{ml} - 40\\,\\text{ml} = 10\\,\\text{cm}^3$.",
     "**Conversions:** $m = 79\\,\\text{g} = 0.079\\,\\text{kg}$ and $V = 10\\,\\text{cm}^3 = 1.0 \\cdot 10^{-5}\\,\\text{m}^3$.",
     "**Substitution:** $\\rho = \\dfrac{0.079\\,\\text{kg}}{1.0 \\cdot 10^{-5}\\,\\text{m}^3} = 7.9 \\cdot 10^{3}\\,\\text{kg/m}^3$.",
-    "**Sanity check:** The density is close to the density of iron, so the value is reasonable for a metal."
+    "**Reasonableness:** The density is close to that of iron, so the value is reasonable for a metal."
    ]
   },
   {
@@ -735,7 +735,7 @@
    ],
    "figure": "fy1-7/gold-bar",
    "nimi": "Mass of a gold bar",
-   "kysymys": "The dimensions of the gold bar in the figure are $10.0\\,\\text{cm}$, $5.0\\,\\text{cm}$ and $2.0\\,\\text{cm}$. The density of gold is $19.3\\,\\text{g/cm}^3$. Calculate the mass of the bar in kilograms.",
+   "kysymys": "The density of gold is $19.3\\,\\text{g/cm}^3$. Calculate the mass of the gold bar in the figure in kilograms.",
    "answer": 1.93,
    "unit": "kg",
    "tolerance": 0.02,
@@ -745,15 +745,15 @@
      "feedback": "This is the mass in grams. Kilograms were asked: divide by one thousand."
     },
     {
-     "value": 193,
-     "feedback": "You used $10\\,\\text{cm}^3$ as the volume. The volume is the product of the three edges."
+     "value": 0.193,
+     "feedback": "You used $10\\,\\text{cm}^3$ as the volume. The volume is the product of all three edges."
     }
    ],
    "ratkaisu": [
-    "**Given and asked:** the edges of the bar and the density $\\rho = 19.3\\,\\text{g/cm}^3$; the mass $m$ in $\\text{kg}$ is asked.",
-    "**Principle:** $m = \\rho V$ and the volume of a rectangular block is $V = abc$.",
+    "**Given and asked:** the edges of the bar are read from the figure ($10.0\\,\\text{cm}$, $5.0\\,\\text{cm}$ and $2.0\\,\\text{cm}$), density $\\rho = 19.3\\,\\text{g/cm}^3$; the mass $m$ is asked in $\\text{kg}$.",
+    "**Principle:** $m = \\rho V$, and the volume of a rectangular block is $V = abc$.",
     "**Substitution:** $V = 10.0\\,\\text{cm} \\cdot 5.0\\,\\text{cm} \\cdot 2.0\\,\\text{cm} = 100\\,\\text{cm}^3$ and $m = 19.3\\,\\text{g/cm}^3 \\cdot 100\\,\\text{cm}^3 = 1930\\,\\text{g} = 1.93\\,\\text{kg}$.",
-    "**Sanity check:** Gold is very dense, so a bar the size of a palm weighs about two kilograms."
+    "**Reasonableness:** Gold is very dense, so a bar the size of a palm weighs about two kilograms."
    ]
   },
   {
@@ -769,11 +769,11 @@
    ],
    "figure": "fy1-4/scatter-points",
    "nimi": "Extrapolating the distance of a cart",
-   "kysymys": "The figure shows the distance travelled by a cart as a function of time at the moments $1\\,\\text{s}\\ldots6\\,\\text{s}$. The points lie roughly on a line that passes through the origin. What is a reasonable estimate of the distance at the moment $9\\,\\text{s}$, if the motion continues in the same way?",
+   "kysymys": "The figure shows the distance travelled by a cart as a function of time at the moments $1\\,\\text{s}\\ldots6\\,\\text{s}$. The points lie approximately on a straight line through the origin. What is a reasonable estimate for the distance at the moment $9\\,\\text{s}$, if the motion continues in the same way?",
    "choices": [
     {
      "text": "About $2.9\\,\\text{m}$",
-     "feedback": "This is the value of the last data point at $6\\,\\text{s}$. The line is extended to $9\\,\\text{s}$."
+     "feedback": "This is the value of the last data point at $6\\,\\text{s}$. The line is extended to the moment $9\\,\\text{s}$."
     },
     {
      "text": "About $4.4\\,\\text{m}$",
@@ -790,8 +790,8 @@
     }
    ],
    "ratkaisu": [
-    "**Reading:** the slope of the line is found from points far apart: $k \\approx \\dfrac{2.9\\,\\text{m} - 0.6\\,\\text{m}}{6\\,\\text{s} - 1\\,\\text{s}} \\approx 0.46\\,\\text{m/s}$. The slope of the line fitted to the points is about $0.48\\,\\text{m/s}$.",
-    "**Substitution:** $s(9\\,\\text{s}) \\approx 0.48\\,\\text{m/s} \\cdot 9\\,\\text{s} \\approx 4.4\\,\\text{m}$.",
+    "**Reading:** time is counted from the start of the motion, so the fitted line passes through the origin: $s = kt$. The line runs among the points close to the point $(6\\,\\text{s};\\ 2.9\\,\\text{m})$, so $k \\approx \\dfrac{2.9\\,\\text{m}}{6\\,\\text{s}} \\approx 0.48\\,\\text{m/s}$.",
+    "**Substitution:** $s(9\\,\\text{s}) = kt \\approx 0.48\\,\\text{m/s} \\cdot 9\\,\\text{s} \\approx 4.4\\,\\text{m}$ (an estimate, accuracy about $\\pm 0.2\\,\\text{m}$).",
     "**Note:** The result is a prediction of the model outside the measured range. It holds only if the motion really continues in the same way."
    ]
   },
@@ -914,7 +914,6 @@
    "review": [
     "fy1-3"
    ],
-   "figure": "fy1-3/paper-stack",
    "nimi": "Thickness of paper from a stack",
    "kysymys": "The figure shows a stack of copy paper and a ruler. The thickness of one sheet is about $0.1\\,\\text{mm}$, but the scale division of the ruler is $1\\,\\text{mm}$. How should the thickness of a sheet be measured?",
    "choices": [

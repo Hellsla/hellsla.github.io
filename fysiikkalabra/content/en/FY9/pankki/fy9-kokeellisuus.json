@@ -51,7 +51,7 @@
    ],
    "figure": "fy1-8/setup",
    "nimi": "Dependent variable from a figure",
-   "kysymys": "The figure shows a toy car driving from a start line to a finish line. The distance is varied, and the time is measured with a stopwatch. What is the dependent variable of the experiment?",
+   "kysymys": "The figure shows a toy car driving from a start line to a finish line. What is the dependent variable of the experiment?",
    "choices": [
     {
      "text": "The distance from the start line to the finish line",
@@ -254,38 +254,38 @@
    "tier": 1,
    "kind": "choice",
    "comp": [
-    "experiment",
-    "communication"
+    "experiment"
    ],
    "min": 1,
    "review": [
-    "fy1-8"
+    "fy1-3"
    ],
-   "nimi": "Conclusion within the uncertainty",
-   "kysymys": "A student measures the acceleration of free fall as $9.6 \\pm 0.4\\,\\text{m/s}^2$. The reference value is $9.81\\,\\text{m/s}^2$. What can be concluded from the measurement?",
+   "figure": "fy1-3/pendulum-dots",
+   "nimi": "Spread in repeated measurements",
+   "kysymys": "The figure shows the time of ten swings of a pendulum in five repetitions. What kind of error causes the spread of the results, and how can its effect be reduced?",
    "choices": [
     {
-     "text": "The measurement proves that $g = 9.81\\,\\text{m/s}^2$.",
-     "feedback": "A measurement does not prove anything exactly. It can only support a value within its uncertainty."
-    },
-    {
-     "text": "The reference value lies inside the interval, so the measurement supports it but does not prove it.",
+     "text": "Random error: its effect is reduced by repeating the measurement and calculating the mean.",
      "correct": true,
-     "feedback": "Correct. The interval is $9.2\\,\\text{m/s}^2 \\ldots 10.0\\,\\text{m/s}^2$ and $9.81\\,\\text{m/s}^2$ is inside it."
+     "feedback": "Correct. The results scatter now to one side and now to the other, and in the mean the deviations partly cancel each other."
     },
     {
-     "text": "The measurement is unreliable because the result is not exactly $9.81\\,\\text{m/s}^2$.",
-     "feedback": "Results do not have to be exactly the reference value. The difference is smaller than the uncertainty."
+     "text": "Systematic error: its effect disappears when the mean is calculated.",
+     "feedback": "A systematic error would shift all results in the same direction and would not cause spread. The mean does not remove it."
     },
     {
-     "text": "The measurement refutes the reference value.",
-     "feedback": "The reference value is inside the measured interval, so the measurement does not refute it."
+     "text": "Gross error: the largest result is always removed.",
+     "feedback": "In the figure no result differs clearly from the others. Results are not removed if no cause is found."
+    },
+    {
+     "text": "The spread is not an error, and it cannot be affected.",
+     "feedback": "The spread tells of random error, and its effect can be reduced by repetitions."
     }
    ],
    "ratkaisu": [
-    "**Given:** result $9.6 \\pm 0.4\\,\\text{m/s}^2$, interval $9.2\\,\\text{m/s}^2 \\ldots 10.0\\,\\text{m/s}^2$.",
-    "**Principle:** If the reference value lies inside the interval $\\bar{x} \\pm \\Delta x$, the spread explains the difference and the measurement supports the value.",
-    "**Conclusion:** $9.81\\,\\text{m/s}^2$ is in the interval, so the measurement supports it. The measurement still does not prove it."
+    "**Reading:** the five results lie in the range $12.2\\,\\text{s} \\ldots 12.9\\,\\text{s}$, distributed on both sides of the mean.",
+    "**Principle:** Random error shows as spread in repeated results. In the mean its effect is damped, but repetition does not remove a systematic error.",
+    "**Conclusion:** The spread is caused by random error, and it is reduced by repeating the measurement and calculating the mean."
    ]
   },
   {
@@ -586,7 +586,7 @@
    ],
    "figure": "fy1-2/ruler-read",
    "nimi": "Smallest scale division and uncertainty of a reading",
-   "kysymys": "The smallest scale division of the ruler in the figure is $1\\,\\text{mm}$. In a simple situation, the uncertainty of a single reading is estimated as half of the smallest scale division. What is the uncertainty in millimetres?",
+   "kysymys": "The figure shows a ruler. In a simple situation, the uncertainty of a single reading is estimated as half of the smallest scale division. What is the uncertainty of this ruler's reading in millimetres?",
    "answer": 0.5,
    "unit": "mm",
    "tolerance": 0.02,
@@ -597,7 +597,7 @@
     }
    ],
    "ratkaisu": [
-    "**Given and asked:** smallest scale division $1\\,\\text{mm}$ (the small marks of the ruler in the figure); asked: the uncertainty of the reading.",
+    "**Reading:** the ruler in the figure has small marks at every millimetre, so the smallest scale division is $1\\,\\text{mm}$; asked: the uncertainty of the reading.",
     "**Principle:** In a simple situation $\\Delta x = \\dfrac{\\text{smallest scale division}}{2}$.",
     "**Substitution:** $\\Delta x = \\dfrac{1\\,\\text{mm}}{2} = 0.5\\,\\text{mm}$.",
     "**Note:** The total uncertainty is also affected by the method and other sources of error."
@@ -655,7 +655,7 @@
    ],
    "nimi": "Specific heat capacity of water",
    "kysymys": "A student heats $0.200\\,\\text{kg}$ of water with an electric resistor whose voltage is $10.0\\,\\text{V}$ and current $4.00\\,\\text{A}$. The heating lasts $180\\,\\text{s}$, and the temperature of the water rises by $8.6\\,\\text{K}$. Assume that all the electrical energy is transferred to the water. Calculate the specific heat capacity of water.",
-   "answer": 4190,
+   "answer": 4200,
    "unit": "J/(kg·K)",
    "tolerance": 0.02,
    "mistakes": [
@@ -665,13 +665,17 @@
     },
     {
      "value": 36000,
-     "feedback": "You forgot to divide by the mass. Specific heat capacity is energy per mass and per change in temperature."
+     "feedback": "You forgot to divide by the change in temperature $\\Delta T$. Specific heat capacity is energy divided by both the mass and the change in temperature."
+    },
+    {
+     "value": 837,
+     "feedback": "You forgot to divide by the mass $0.200\\,\\text{kg}$. Specific heat capacity is energy divided by both the mass and the change in temperature."
     }
    ],
    "ratkaisu": [
     "**Given and asked:** $m = 0.200\\,\\text{kg}$, $U = 10.0\\,\\text{V}$, $I = 4.00\\,\\text{A}$, $t = 180\\,\\text{s}$, $\\Delta T = 8.6\\,\\text{K}$; asked: $c$.",
     "**Principle:** The energy transferred to the water is the electrical energy $E = UIt$, and the heating of the water is $Q = cm\\Delta T$. When $Q = E$, we get $c = \\dfrac{UIt}{m\\Delta T}$.",
-    "**Substitution:** $c = \\dfrac{10.0\\,\\text{V} \\cdot 4.00\\,\\text{A} \\cdot 180\\,\\text{s}}{0.200\\,\\text{kg} \\cdot 8.6\\,\\text{K}} = \\dfrac{7200\\,\\text{J}}{1.72\\,\\text{kg} \\cdot \\text{K}} \\approx 4190\\,\\text{J/(kg} \\cdot \\text{K)}$.",
+    "**Substitution:** $c = \\dfrac{10.0\\,\\text{V} \\cdot 4.00\\,\\text{A} \\cdot 180\\,\\text{s}}{0.200\\,\\text{kg} \\cdot 8.6\\,\\text{K}} = \\dfrac{7200\\,\\text{J}}{1.72\\,\\text{kg} \\cdot \\text{K}} \\approx 4.2 \\cdot 10^{3}\\,\\text{J/(kg} \\cdot \\text{K)}$. The change in temperature has two significant figures, so the result is rounded to two.",
     "**Sanity check:** The result is close to the table value of water, $4190\\,\\text{J/(kg} \\cdot \\text{K)}$."
    ]
   },
@@ -729,7 +733,7 @@
    "kysymys": "A temperature is read from a thermometer twice, and the uncertainty of each reading is $0.5\\,\\text{K}$. The change in temperature is $8.0\\,\\text{K}$. The uncertainty of the difference is the sum of the uncertainties of the two readings. Calculate the relative uncertainty of the change as a percentage.",
    "answer": 12.5,
    "unit": "%",
-   "tolerance": 0.04,
+   "tolerance": 0.05,
    "mistakes": [
     {
      "value": 6.25,
@@ -773,7 +777,7 @@
     }
    ],
    "ratkaisu": [
-    "**Reading the graph:** the points $(0\\,{}^\\circ\\text{C};\\ 75\\,\\text{kPa})$ and $(100\\,{}^\\circ\\text{C};\\ 102.5\\,\\text{kPa})$ lie on the line.",
+    "**Reading the graph:** two points far apart on the fitted line are $(0\\,{}^\\circ\\text{C};\\ 75\\,\\text{kPa})$ and $(100\\,{}^\\circ\\text{C};\\ 102.5\\,\\text{kPa})$.",
     "**Principle:** The equation of the line is $p = k\\theta + b$, where $k = \\dfrac{\\Delta p}{\\Delta \\theta} = \\dfrac{102.5\\,\\text{kPa} - 75\\,\\text{kPa}}{100\\,{}^\\circ\\text{C}} = 0.275\\,\\text{kPa}/{}^\\circ\\text{C}$ and $b = 75\\,\\text{kPa}$.",
     "**Substitution:** $p(-100\\,{}^\\circ\\text{C}) = 0.275\\,\\text{kPa}/{}^\\circ\\text{C} \\cdot (-100\\,{}^\\circ\\text{C}) + 75\\,\\text{kPa} = 47.5\\,\\text{kPa}$.",
     "**Note:** The result is a prediction of the model outside the measured range. It holds only if the line continues and the gas stays a gas."
