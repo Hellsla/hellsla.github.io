@@ -1,0 +1,981 @@
+{
+  "v": 1,
+  "tehtavat": [
+    {
+      "id": "p-1",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "graph"
+      ],
+      "min": 1,
+      "review": [
+        "fy4-3"
+      ],
+      "figure": "fy4-3/auto",
+      "nimi": "Car at constant speed",
+      "kysymys": "In the figure a car drives along a straight road at constant speed. What can you conclude from the figure about the sum of the forces $\\Sigma\\overline{F}$ on the car?",
+      "choices": [
+        {
+          "text": "It is zero, because the velocity does not change.",
+          "correct": true,
+          "feedback": "Correct. At constant velocity the acceleration is zero, so by Newton's first law the sum of the forces is zero."
+        },
+        {
+          "text": "It points forward, because the car moves forward.",
+          "feedback": "The sum of the forces points in the direction of the acceleration, not the velocity. The acceleration is zero, so the sum points nowhere."
+        },
+        {
+          "text": "It equals the weight of the car.",
+          "feedback": "The weight is only one force, and the normal force cancels it. The sum of all forces is zero."
+        }
+      ],
+      "ratkaisu": [
+        "**Reading the figure:** the horizontal arrows (the road's force forward and the air resistance backward) are equally long, and so are the vertical arrows (weight and normal force).",
+        "**Principle:** Newton's first law: $\\Sigma\\overline{F} = \\overline{0} \\Leftrightarrow \\overline{v} = \\text{constant}$.",
+        "**Conclusion:** The velocity is constant, so $\\overline{a} = \\overline{0}$ and $\\Sigma\\overline{F} = m\\overline{a} = \\overline{0}$. The forces cancel in both directions."
+      ]
+    },
+    {
+      "id": "p-2",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 1,
+      "review": [
+        "fy3-1"
+      ],
+      "nimi": "Weight of a person",
+      "kysymys": "A person has a mass of $65\\,\\text{kg}$. Calculate the weight $G$ in newtons.",
+      "answer": 637.65,
+      "unit": "N",
+      "tolerance": 0.01,
+      "mistakes": [
+        {
+          "value": 65,
+          "feedback": "That is the mass in kilograms. Multiply the mass by the acceleration of free fall $g = 9.81\\,\\text{m/s}^2$ to get the weight."
+        },
+        {
+          "value": 6.63,
+          "feedback": "You divided the mass by $g$. The weight is the product of the mass and $g$."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** $m = 65\\,\\text{kg}$, $g = 9.81\\,\\text{m/s}^2$; find $G$.",
+        "**Principle:** The weight is the gravitational force of the Earth on the body: $G = mg$.",
+        "**Substitution:** $G = 65\\,\\text{kg} \\cdot 9.81\\,\\text{m/s}^2 = 637.65\\,\\text{N} \\approx 638\\,\\text{N}$.",
+        "**Reasonableness:** Ten kilograms weigh about $100\\,\\text{N}$, so $65\\,\\text{kg}$ weigh about $650\\,\\text{N}$."
+      ]
+    },
+    {
+      "id": "p-3",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 1,
+      "review": [
+        "fy4-4"
+      ],
+      "nimi": "Net force on a car",
+      "kysymys": "The mass of a car is $1200\\,\\text{kg}$ and its acceleration is $2.5\\,\\text{m/s}^2$. Calculate the net force $\\Sigma F$ on the car.",
+      "answer": 3000.0,
+      "unit": "N",
+      "tolerance": 0.01,
+      "mistakes": [
+        {
+          "value": 480,
+          "feedback": "You divided the mass by the acceleration. By Newton's second law $\\Sigma F = ma$, so you multiply."
+        },
+        {
+          "value": 1202.5,
+          "feedback": "You added the mass and the acceleration. They are multiplied."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** $m = 1200\\,\\text{kg}$, $a = 2.5\\,\\text{m/s}^2$; find $\\Sigma F$.",
+        "**Principle:** Newton's second law: $\\Sigma F = ma$.",
+        "**Substitution:** $\\Sigma F = 1200\\,\\text{kg} \\cdot 2.5\\,\\text{m/s}^2 = 3000\\,\\text{N} = 3.0\\,\\text{kN}$.",
+        "**Reasonableness:** A large mass and a small acceleration give a few kilonewtons, which fits a car."
+      ]
+    },
+    {
+      "id": "p-4",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 1,
+      "review": [
+        "fy4-4"
+      ],
+      "nimi": "Acceleration from the net force",
+      "kysymys": "A horizontal net force of $45\\,\\text{N}$ acts on a sled of mass $15\\,\\text{kg}$. Calculate the acceleration of the sled.",
+      "answer": 3.0,
+      "unit": "m/s²",
+      "tolerance": 0.01,
+      "mistakes": [
+        {
+          "value": 0.333,
+          "feedback": "You divided the mass by the force. The acceleration is the force divided by the mass."
+        },
+        {
+          "value": 675,
+          "feedback": "You multiplied the force by the mass. The acceleration is found by dividing the force by the mass."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** $\\Sigma F = 45\\,\\text{N}$, $m = 15\\,\\text{kg}$; find $a$.",
+        "**Principle and solving symbolically:** $\\Sigma F = ma$, so $a = \\dfrac{\\Sigma F}{m}$.",
+        "**Substitution:** $a = \\dfrac{45\\,\\text{N}}{15\\,\\text{kg}} = 3.0\\,\\text{m/s}^2$.",
+        "**Reasonableness:** Each kilogram gets $3\\,\\text{N}$, and $1\\,\\text{N}/\\text{kg} = 1\\,\\text{m/s}^2$."
+      ]
+    },
+    {
+      "id": "p-5",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "math"
+      ],
+      "min": 2,
+      "review": [
+        "fy4-4"
+      ],
+      "figure": "fy4-4/kuvaaja",
+      "nimi": "Mass from the slope of the graph",
+      "kysymys": "The graph shows the acceleration of two carts as a function of the net force. For the cart of the steeper line the figure shows that a net force of $2\\,\\text{N}$ gives an acceleration of $4\\,\\text{m/s}^2$. Calculate the mass of the cart.",
+      "answer": 0.5,
+      "unit": "kg",
+      "tolerance": 0.03,
+      "mistakes": [
+        {
+          "value": 2,
+          "feedback": "That is the net force in newtons. The mass is the force divided by the acceleration."
+        },
+        {
+          "value": 8,
+          "feedback": "You multiplied the force and the acceleration. The mass is found by dividing: $m = \\Sigma F / a$."
+        }
+      ],
+      "ratkaisu": [
+        "**Reading the graph:** a point of the steeper line is $(2\\,\\text{N};\\ 4\\,\\text{m/s}^2)$.",
+        "**Principle and solving symbolically:** $\\Sigma F = ma$, so $m = \\dfrac{\\Sigma F}{a}$.",
+        "**Substitution:** $m = \\dfrac{2\\,\\text{N}}{4\\,\\text{m/s}^2} = 0.50\\,\\text{kg}$.",
+        "**Reasonableness:** The steeper line belongs to the lighter cart, because the same force gives it a larger acceleration."
+      ]
+    },
+    {
+      "id": "p-6",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "graph"
+      ],
+      "min": 1,
+      "review": [
+        "fy4-4"
+      ],
+      "figure": "fy4-4/kuvaaja",
+      "nimi": "Which cart accelerates more",
+      "kysymys": "The graph shows the acceleration of two carts as a function of the net force: a mass of $0.50\\,\\text{kg}$ and a mass of $1.0\\,\\text{kg}$. Which cart accelerates more when the net force is $2\\,\\text{N}$?",
+      "choices": [
+        {
+          "text": "The lighter cart, because the same force gives a smaller mass a larger acceleration.",
+          "correct": true,
+          "feedback": "Correct. The graph shows $4\\,\\text{m/s}^2$ for the lighter and $2\\,\\text{m/s}^2$ for the heavier cart: $a = \\Sigma F/m$."
+        },
+        {
+          "text": "The heavier cart, because a larger weight acts on it.",
+          "feedback": "The net force is the same $2\\,\\text{N}$ for both. It is the mass that matters, not the weight: $a = \\Sigma F/m$."
+        },
+        {
+          "text": "They accelerate equally, because the net force is the same.",
+          "feedback": "The same force does not give the same acceleration. The acceleration depends on the mass too, and the lines in the graph have different slopes."
+        }
+      ],
+      "ratkaisu": [
+        "**Reading the graph:** at a net force of $2\\,\\text{N}$ the lighter cart has $a = 4\\,\\text{m/s}^2$ and the heavier $2\\,\\text{m/s}^2$.",
+        "**Principle:** Newton's second law: $a = \\dfrac{\\Sigma F}{m}$, so the same force gives a smaller mass a larger acceleration.",
+        "**Conclusion:** The lighter cart accelerates more, twice as much as the heavier one, because its mass is half."
+      ]
+    },
+    {
+      "id": "p-7",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "graph"
+      ],
+      "min": 1,
+      "review": [
+        "fy4-3"
+      ],
+      "figure": "fy4-3/luistelijat",
+      "nimi": "Skaters pushing each other",
+      "kysymys": "In the figure a large adult A and a small child B push each other on ice with their palms. How do the forces $\\overline{F}_{\\text{BA}}$ (B pushes A) and $\\overline{F}_{\\text{AB}}$ (A pushes B) compare?",
+      "choices": [
+        {
+          "text": "They are equal in magnitude and opposite in direction.",
+          "correct": true,
+          "feedback": "Correct. By Newton's third law $\\overline{F}_{\\text{AB}} = -\\overline{F}_{\\text{BA}}$, although the skaters differ in size."
+        },
+        {
+          "text": "A pushes B harder, because A is larger.",
+          "feedback": "Size does not affect the magnitudes of the forces. The forces of an interaction are always equal. The larger mass only accelerates less."
+        },
+        {
+          "text": "The forces cancel, so neither skater moves.",
+          "feedback": "The forces act on different bodies, so they do not cancel. Each skater accelerates because of the force on that skater."
+        }
+      ],
+      "ratkaisu": [
+        "**Reading the figure:** the arrows $\\overline{F}_{\\text{BA}}$ and $\\overline{F}_{\\text{AB}}$ are equally long and point in opposite directions.",
+        "**Principle:** Newton's third law: $\\overline{F}_{\\text{AB}} = -\\overline{F}_{\\text{BA}}$.",
+        "**Conclusion:** The forces are equal. They act on different bodies, so they do not cancel. The smaller child accelerates more, because $a = F/m$."
+      ]
+    },
+    {
+      "id": "p-8",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept"
+      ],
+      "min": 1,
+      "review": [
+        "fy4-3"
+      ],
+      "nimi": "Reaction to the weight",
+      "kysymys": "A book rests on a table. The Earth pulls the book with the force $\\overline{G}$ (the weight of the book). What is the reaction force of this force by Newton's third law?",
+      "choices": [
+        {
+          "text": "The book pulls the Earth with an equal force.",
+          "correct": true,
+          "feedback": "Correct. The reaction force acts on the other body (the Earth) and is equal in magnitude and opposite in direction."
+        },
+        {
+          "text": "The normal force of the table on the book.",
+          "feedback": "The normal force and the weight both act on the book, so they are not a third-law pair. They cancel because the book is at rest."
+        },
+        {
+          "text": "The friction of the book on the table.",
+          "feedback": "A book at rest needs no horizontal force, and friction has nothing to do with the reaction to the weight."
+        }
+      ],
+      "ratkaisu": [
+        "**Asked:** the reaction force of the weight $\\overline{G}$ (the Earth acts on the book).",
+        "**Principle:** Newton's third law: if A acts on B with the force $\\overline{F}_{\\text{AB}}$, B acts on A with $\\overline{F}_{\\text{BA}} = -\\overline{F}_{\\text{AB}}$. The forces of a pair act on different bodies.",
+        "**Conclusion:** The reaction to the weight is the book's pull on the Earth. The normal force and the weight act on the same book, so they are not a third-law pair."
+      ]
+    },
+    {
+      "id": "p-9",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "graph"
+      ],
+      "min": 2,
+      "review": [
+        "fy4-6"
+      ],
+      "figure": "fy4-6/kitka",
+      "nimi": "Friction before the box starts moving",
+      "kysymys": "In the figure a box is pulled by a horizontal force $F$ and the normal force is $100\\,\\text{N}$. The box is pulled with $30\\,\\text{N}$ and stays at rest. How large is the friction force of the floor?",
+      "choices": [
+        {
+          "text": "$30\\,\\text{N}$, because static friction equals the pull.",
+          "correct": true,
+          "feedback": "Correct. The rising part of the graph is the line $F_\\mu = F$: the box is at rest, so the forces balance."
+        },
+        {
+          "text": "$50\\,\\text{N}$, because static friction is always $\\mu_0 N$.",
+          "feedback": "$\\mu_0 N = 50\\,\\text{N}$ is the upper limit of static friction, not its value. Static friction is only as large as the situation requires."
+        },
+        {
+          "text": "$35\\,\\text{N}$, because the friction is $\\mu N$.",
+          "feedback": "$\\mu N = 35\\,\\text{N}$ is sliding friction, and it acts only when the box slides. Now the box is at rest."
+        }
+      ],
+      "ratkaisu": [
+        "**Reading the graph:** before the box starts to move the friction force follows the line $F_\\mu = F$. The limiting friction is $50\\,\\text{N}$ and the sliding friction $35\\,\\text{N}$.",
+        "**Principle:** The box is at rest, so $\\Sigma F_x = 0$, that is $F_\\mu = F$. Static friction is at most $\\mu_0 N = 50\\,\\text{N}$.",
+        "**Conclusion:** $F = 30\\,\\text{N} < 50\\,\\text{N}$, so the box stays at rest and the friction force is $30\\,\\text{N}$."
+      ]
+    },
+    {
+      "id": "p-10",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "math"
+      ],
+      "min": 2,
+      "review": [
+        "fy4-6"
+      ],
+      "figure": "fy4-6/kitka",
+      "nimi": "Coefficient of static friction from the graph",
+      "kysymys": "In the graph a box is pulled by a horizontal force and the normal force is $100\\,\\text{N}$. The box starts to move when the friction force is at its maximum. Calculate the coefficient of static friction $\\mu_0$.",
+      "answer": 0.5,
+      "unit": "1",
+      "tolerance": 0.03,
+      "mistakes": [
+        {
+          "value": 50,
+          "feedback": "That is the limiting friction in newtons. The coefficient is found by dividing it by the normal force."
+        },
+        {
+          "value": 0.35,
+          "feedback": "That is the coefficient of sliding friction $\\mu$. $\\mu_0$ is calculated from the limiting friction, the peak of the graph."
+        }
+      ],
+      "ratkaisu": [
+        "**Reading the graph:** the peak of the friction force, the limiting friction, is $F_{\\mu_0} = 50\\,\\text{N}$, and the normal force is $N = 100\\,\\text{N}$.",
+        "**Principle and solving symbolically:** limiting friction $F_{\\mu_0} = \\mu_0 N$, so $\\mu_0 = \\dfrac{F_{\\mu_0}}{N}$.",
+        "**Substitution:** $\\mu_0 = \\dfrac{50\\,\\text{N}}{100\\,\\text{N}} = 0.50$.",
+        "**Reasonableness:** The coefficient is a number without a unit, and it is larger than the coefficient of sliding friction $\\mu = 35/100 = 0.35$, as it should be."
+      ]
+    },
+    {
+      "id": "p-11",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 2,
+      "review": [
+        "fy4-6"
+      ],
+      "nimi": "Sliding friction on a floor",
+      "kysymys": "A crate of mass $25\\,\\text{kg}$ slides on a horizontal floor. The coefficient of sliding friction is $0.20$. Calculate the sliding friction force.",
+      "answer": 49.05,
+      "unit": "N",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 245.25,
+          "feedback": "You calculated the weight $mg$. Multiply the normal force by the coefficient $\\mu = 0.20$ as well."
+        },
+        {
+          "value": 5,
+          "feedback": "You multiplied the mass by the coefficient but forgot $g$. The normal force is $N = mg$."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** $m = 25\\,\\text{kg}$, $\\mu = 0.20$, $g = 9.81\\,\\text{m/s}^2$; find $F_\\mu$.",
+        "**Principle:** On a horizontal floor $N = mg$ in the vertical direction, and sliding friction is $F_\\mu = \\mu N$.",
+        "**Substitution:** $F_\\mu = \\mu mg = 0.20 \\cdot 25\\,\\text{kg} \\cdot 9.81\\,\\text{m/s}^2 = 49.05\\,\\text{N} \\approx 49\\,\\text{N}$.",
+        "**Reasonableness:** The friction is a fifth of the weight $245\\,\\text{N}$, because $\\mu = 0.20$."
+      ]
+    },
+    {
+      "id": "p-12",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "graph"
+      ],
+      "min": 1,
+      "review": [
+        "fy4-6"
+      ],
+      "figure": "fy4-6/kalteva",
+      "nimi": "Direction of friction on a slope",
+      "kysymys": "In the figure a box is at rest on an inclined plank. In which direction does static friction act on the box?",
+      "choices": [
+        {
+          "text": "Parallel to the surface, up the slope.",
+          "correct": true,
+          "feedback": "Correct. The weight tends to pull the box down the slope, and static friction opposes the sliding of the surfaces, so it points up the slope."
+        },
+        {
+          "text": "Parallel to the surface, down the slope.",
+          "feedback": "Then friction would help the component $G_x$ and the box would not stay at rest. Friction opposes sliding."
+        },
+        {
+          "text": "Perpendicular to the surface, away from it.",
+          "feedback": "That is the direction of the normal force. Friction is a force along the surface."
+        }
+      ],
+      "ratkaisu": [
+        "**Reading the figure:** the figure shows the component $G_x$ of the weight down the slope, and static friction is an arrow of equal length up the slope.",
+        "**Principle:** The box is at rest, so $\\Sigma F_x = 0$ and static friction cancels the component of the weight: $F_\\mu = mg\\sin\\alpha$.",
+        "**Conclusion:** Friction points parallel to the surface, up the slope, because it opposes the box sliding down."
+      ]
+    },
+    {
+      "id": "p-13",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "math"
+      ],
+      "min": 2,
+      "review": [
+        "fy4-6"
+      ],
+      "figure": "fy4-6/mittaus",
+      "nimi": "Coefficient of sliding friction from a data point",
+      "kysymys": "The data points of the figure show the sliding friction force as a function of the normal force. Read the friction force at the point where the normal force is $20\\,\\text{N}$ and calculate the coefficient of sliding friction $\\mu$.",
+      "answer": 0.21,
+      "unit": "1",
+      "tolerance": 0.06,
+      "mistakes": [
+        {
+          "value": 4.2,
+          "feedback": "That is the friction force in newtons. The coefficient is found by dividing the friction force by the normal force."
+        },
+        {
+          "value": 4.76,
+          "feedback": "You divided the normal force by the friction force. The coefficient is $\\mu = F_\\mu / N$."
+        }
+      ],
+      "ratkaisu": [
+        "**Reading the graph:** when the normal force is $N = 20\\,\\text{N}$, the friction force is $F_\\mu = 4.2\\,\\text{N}$.",
+        "**Principle and solving symbolically:** $F_\\mu = \\mu N$, so $\\mu = \\dfrac{F_\\mu}{N}$.",
+        "**Substitution:** $\\mu = \\dfrac{4.2\\,\\text{N}}{20\\,\\text{N}} = 0.21$.",
+        "**Reasonableness:** The other points give about $0.21$–$0.22$ as well (for example $1.1/5 = 0.22$), so the friction is directly proportional to the normal force."
+      ]
+    },
+    {
+      "id": "p-14",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 2,
+      "review": [
+        "fy4-6"
+      ],
+      "nimi": "Normal force on a slope",
+      "kysymys": "A box has a mass of $5.0\\,\\text{kg}$ and is on an inclined plane whose angle is $20^\\circ$. Perpendicular to the surface only the weight and the normal force act. Calculate the normal force $N$.",
+      "answer": 46.09,
+      "unit": "N",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 49.05,
+          "feedback": "You calculated the weight $mg$. On a slope the normal force cancels only the component of the weight perpendicular to the surface, $mg\\cos\\alpha$."
+        },
+        {
+          "value": 16.8,
+          "feedback": "You calculated the component of the weight along the slope $mg\\sin\\alpha$. The normal force cancels the perpendicular component $mg\\cos\\alpha$."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** $m = 5.0\\,\\text{kg}$, $\\alpha = 20^\\circ$, $g = 9.81\\,\\text{m/s}^2$; find $N$.",
+        "**Principle:** Perpendicular to the surface the box does not accelerate: $N - G_y = 0$, and $G_y = mg\\cos\\alpha$.",
+        "**Solving symbolically and substitution:** $N = mg\\cos\\alpha = 5.0\\,\\text{kg} \\cdot 9.81\\,\\text{m/s}^2 \\cdot \\cos 20^\\circ = 46.09\\,\\text{N} \\approx 46\\,\\text{N}$.",
+        "**Reasonableness:** The normal force is a little smaller than the weight $49\\,\\text{N}$, which fits a gentle slope."
+      ]
+    },
+    {
+      "id": "p-15",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "graph"
+      ],
+      "min": 1,
+      "review": [
+        "fy4-14"
+      ],
+      "figure": "fy4-14/pudotus",
+      "nimi": "Skydiver's terminal speed",
+      "kysymys": "In the figure a skydiver falls belly down. In the right-hand stage the speed of the skydiver no longer increases. What can you conclude about the forces?",
+      "choices": [
+        {
+          "text": "Air resistance equals the weight, so the sum of the forces is zero.",
+          "correct": true,
+          "feedback": "Correct. At terminal speed the acceleration is zero, so $F_\\text{v} = G$. The skydiver still falls downward at a constant speed."
+        },
+        {
+          "text": "Air resistance is larger than the weight, because the skydiver no longer accelerates.",
+          "feedback": "If the air resistance were larger than the weight, the sum would point up and the speed would decrease. The speed stays constant when the forces are equal."
+        },
+        {
+          "text": "Air resistance is zero, because the skydiver has reached terminal speed.",
+          "feedback": "At terminal speed the air resistance is at its largest, and it equals the weight."
+        }
+      ],
+      "ratkaisu": [
+        "**Reading the figure:** in the right-hand stage the air resistance $\\overline{F}_\\text{v}$ and the weight $\\overline{G}$ are equally long, and the acceleration is zero.",
+        "**Principle:** The speed is constant, so $\\Sigma\\overline{F} = \\overline{0}$, that is $F_\\text{v} - G = 0$.",
+        "**Conclusion:** The air resistance equals the weight: $F_\\text{v} = G$. Air resistance grows with the speed until it reaches the weight."
+      ]
+    },
+    {
+      "id": "p-16",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "graph"
+      ],
+      "min": 2,
+      "review": [
+        "fy4-13"
+      ],
+      "figure": "fy4-13/tilanne",
+      "nimi": "Tension in the string",
+      "kysymys": "In the figure a cart on a table and a hanging weight are tied together with a string over a pulley. The weight accelerates downward. How does the tension $T_2$ on the weight compare with the weight's own weight $G_2$ and with the tension $T_1$ on the cart?",
+      "choices": [
+        {
+          "text": "$T_2 = T_1$ and $T_2 < G_2$.",
+          "correct": true,
+          "feedback": "Correct. A light string and a frictionless pulley give the same tension at both ends. The weight accelerates downward, so its weight is larger than the tension."
+        },
+        {
+          "text": "$T_2 = T_1$ and $T_2 = G_2$.",
+          "feedback": "$T_2 = G_2$ only if the weight did not accelerate. It accelerates downward, so $G_2 - T_2 = m_2 a > 0$."
+        },
+        {
+          "text": "$T_2 > T_1$, because the weight pulls the cart.",
+          "feedback": "In a light string the tension is the same everywhere. The forces $T_1$ and $T_2$ are equal."
+        }
+      ],
+      "ratkaisu": [
+        "**Reading the figure:** the arrows $\\overline{T}_1$ and $\\overline{T}_2$ are equally long, and $\\overline{T}_2$ is shorter than the weight $\\overline{G}_2$.",
+        "**Principle:** The tension of a light string over a frictionless pulley is the same everywhere. The equation of motion of the weight downward: $G_2 - T_2 = m_2 a$.",
+        "**Conclusion:** Since $a > 0$, $G_2 - T_2 > 0$, that is $T_2 < G_2$, and $T_2 = T_1$."
+      ]
+    },
+    {
+      "id": "p-17",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 1,
+      "review": [
+        "fy4-14"
+      ],
+      "nimi": "Air resistance at terminal speed",
+      "kysymys": "The mass of a skydiver with equipment is $75\\,\\text{kg}$. The skydiver falls at terminal speed. Calculate the magnitude of the air resistance $F_\\text{v}$.",
+      "answer": 735.75,
+      "unit": "N",
+      "tolerance": 0.01,
+      "mistakes": [
+        {
+          "value": 75,
+          "feedback": "That is the mass in kilograms. The air resistance equals the weight $G = mg$."
+        },
+        {
+          "value": 0,
+          "feedback": "At terminal speed the acceleration is zero, but the air resistance is not zero. It cancels the weight."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** $m = 75\\,\\text{kg}$, $g = 9.81\\,\\text{m/s}^2$; find $F_\\text{v}$.",
+        "**Principle:** At terminal speed $a = 0$, so $\\Sigma F = G - F_\\text{v} = 0$, that is $F_\\text{v} = G = mg$.",
+        "**Substitution:** $F_\\text{v} = 75\\,\\text{kg} \\cdot 9.81\\,\\text{m/s}^2 = 735.75\\,\\text{N} \\approx 736\\,\\text{N}$.",
+        "**Reasonableness:** The air resistance is of the same order as the weight of a person, about $740\\,\\text{N}$."
+      ]
+    },
+    {
+      "id": "p-18",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept"
+      ],
+      "min": 1,
+      "review": [
+        "fy4-4",
+        "fy4-5"
+      ],
+      "nimi": "Net force on a braking car",
+      "kysymys": "A car drives to the right and brakes. In which direction does the sum of the forces on the car point?",
+      "choices": [
+        {
+          "text": "To the left, because the acceleration points to the left.",
+          "correct": true,
+          "feedback": "Correct. The velocity is to the right and decreasing, so the acceleration and the net force point to the left, against the motion."
+        },
+        {
+          "text": "To the right, because the car moves to the right.",
+          "feedback": "The net force points in the direction of the acceleration, not the velocity. When braking, the acceleration is against the velocity."
+        },
+        {
+          "text": "Nowhere, because the car is moving.",
+          "feedback": "Motion does not require a force, but a change in velocity does. A braking car accelerates (negatively), so the sum is not zero."
+        }
+      ],
+      "ratkaisu": [
+        "**Asked:** the direction of the net force $\\Sigma\\overline{F}$ when the car drives to the right and slows down.",
+        "**Principle:** Newton's second law $\\Sigma\\overline{F} = m\\overline{a}$: the net force points in the direction of the acceleration. The change in velocity $\\Delta\\overline{v}$ points to the left when a velocity to the right decreases.",
+        "**Conclusion:** The acceleration and the net force point to the left, against the motion."
+      ]
+    },
+    {
+      "id": "p-19",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 4,
+      "review": [
+        "fy4-6",
+        "fy4-4"
+      ],
+      "nimi": "Pulling a crate on a rough floor",
+      "kysymys": "A crate has a mass of $20\\,\\text{kg}$. It is pulled with a horizontal force of $60\\,\\text{N}$ on a floor whose coefficient of sliding friction is $0.15$. Calculate the acceleration of the crate.",
+      "answer": 1.528,
+      "unit": "m/s²",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 3.0,
+          "feedback": "You left friction out. The net force is the pull minus the sliding friction."
+        },
+        {
+          "value": 4.47,
+          "feedback": "You added friction to the pull. Friction opposes the motion, so it is subtracted."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** $m = 20\\,\\text{kg}$, $F = 60\\,\\text{N}$, $\\mu = 0.15$, $g = 9.81\\,\\text{m/s}^2$; find $a$.",
+        "**Force diagram and principle:** The forces on the crate are the weight $\\overline{G}$ down, the normal force $\\overline{N}$ up, the pull $\\overline{F}$ to the right and sliding friction $\\overline{F}_\\mu$ to the left. Vertically $N = mg$. Horizontally $\\Sigma F_x = ma$, that is $F - \\mu N = ma$.",
+        "**Solving symbolically:** $a = \\dfrac{F - \\mu mg}{m}$.",
+        "**Substitution:** $F_\\mu = 0.15 \\cdot 20 \\cdot 9.81\\,\\text{N} = 29.43\\,\\text{N}$ and $a = \\dfrac{60\\,\\text{N} - 29.43\\,\\text{N}}{20\\,\\text{kg}} = 1.5285\\,\\text{m/s}^2 \\approx 1.53\\,\\text{m/s}^2$.",
+        "**Reasonableness:** Without friction the acceleration would be $3.0\\,\\text{m/s}^2$. Friction is almost half of the pull, so the result is about half of that."
+      ]
+    },
+    {
+      "id": "p-20",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 4,
+      "review": [
+        "fy4-6",
+        "fy4-2"
+      ],
+      "nimi": "Braking distance on a dry road",
+      "kysymys": "A car drives at $20\\,\\text{m/s}$ and brakes with locked wheels on a dry horizontal road. The coefficient of sliding friction is $0.70$. Calculate the braking distance to a stop.",
+      "answer": 29.12,
+      "unit": "m",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 20.4,
+          "feedback": "You left out the coefficient of friction. The braking force is the friction $\\mu mg$, not the weight."
+        },
+        {
+          "value": 58.2,
+          "feedback": "You left out the factor $2$ of the formula of uniformly accelerated motion: $v^2 = 2as$."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** $v_0 = 20\\,\\text{m/s}$, $v = 0$, $\\mu = 0.70$, $g = 9.81\\,\\text{m/s}^2$; find $s$.",
+        "**Force diagram and principle:** Horizontally only sliding friction acts, against the motion. Vertically $N = mg$. So $F_\\mu = \\mu mg = ma$ and $a = \\mu g$ (the deceleration).",
+        "**Motion:** For uniformly decelerating motion $v_0^2 = 2as$, so $s = \\dfrac{v_0^2}{2\\mu g}$.",
+        "**Substitution:** $s = \\dfrac{(20\\,\\text{m/s})^2}{2 \\cdot 0.70 \\cdot 9.81\\,\\text{m/s}^2} = 29.12\\,\\text{m} \\approx 29\\,\\text{m}$.",
+        "**Reasonableness:** $20\\,\\text{m/s}$ is $72\\,\\text{km/h}$, and about $29\\,\\text{m}$ is a typical braking distance on a dry road. The mass does not affect the result."
+      ]
+    },
+    {
+      "id": "p-21",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 5,
+      "review": [
+        "fy4-6"
+      ],
+      "nimi": "Sled sliding down a slope",
+      "kysymys": "A sled slides down a slope. The angle of the slope is $25^\\circ$ and the coefficient of sliding friction is $0.20$. Calculate the acceleration of the sled. Neglect air resistance.",
+      "answer": 2.368,
+      "unit": "m/s²",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 4.15,
+          "feedback": "You left friction out. The net force along the slope is $mg\\sin\\alpha - \\mu mg\\cos\\alpha$."
+        },
+        {
+          "value": 5.92,
+          "feedback": "You added friction to the component of the weight. The sled slides down, so friction points up the slope and is subtracted."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** $\\alpha = 25^\\circ$, $\\mu = 0.20$, $g = 9.81\\,\\text{m/s}^2$; find $a$.",
+        "**Force diagram and axes:** The forces on the sled are the weight $\\overline{G}$, the normal force $\\overline{N}$ perpendicular to the slope and sliding friction $\\overline{F}_\\mu$ up the slope. Choose the $x$-axis down the slope and the $y$-axis perpendicular to the surface, outward. The weight is split into the components $G_x = mg\\sin\\alpha$ and $G_y = mg\\cos\\alpha$.",
+        "**Principle:** In the $y$ direction $N = mg\\cos\\alpha$ and in the $x$ direction $mg\\sin\\alpha - \\mu N = ma$.",
+        "**Solving symbolically:** $a = g(\\sin\\alpha - \\mu\\cos\\alpha)$. The mass cancels.",
+        "**Substitution:** $a = 9.81\\,\\text{m/s}^2 \\cdot (\\sin 25^\\circ - 0.20\\cos 25^\\circ) = 2.368\\,\\text{m/s}^2 \\approx 2.37\\,\\text{m/s}^2$.",
+        "**Reasonableness:** The result is smaller than the acceleration on a frictionless slope $g\\sin 25^\\circ = 4.15\\,\\text{m/s}^2$ and positive, so the sled accelerates down."
+      ]
+    },
+    {
+      "id": "p-22",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 5,
+      "review": [
+        "fy4-13"
+      ],
+      "nimi": "Cart and hanging weight",
+      "kysymys": "On a frictionless table there is a cart of mass $0.80\\,\\text{kg}$. A string tied to it runs over a pulley at the edge of the table to a weight of mass $0.20\\,\\text{kg}$ hanging from the string. Calculate the acceleration of the bodies. The string and the pulley are light.",
+      "answer": 1.962,
+      "unit": "m/s²",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 9.81,
+          "feedback": "This is the acceleration of free fall. The weight does not fall freely but also pulls the cart, so the whole mass $1.0\\,\\text{kg}$ accelerates."
+        },
+        {
+          "value": 2.45,
+          "feedback": "You divided the weight of the hanging mass by the mass of the cart only. The accelerating mass is the sum of the masses of the cart and the weight."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** $m_1 = 0.80\\,\\text{kg}$ (cart), $m_2 = 0.20\\,\\text{kg}$ (weight), $g = 9.81\\,\\text{m/s}^2$; find $a$.",
+        "**Force diagrams:** Horizontally only the tension $\\overline{T}$ acts on the cart (frictionless table). The weight has its weight $\\overline{G}_2$ down and the tension $\\overline{T}$ up. The string is light, so $T$ is the same in both, and the bodies have the same magnitude of acceleration $a$.",
+        "**Equations of motion:** Cart: $T = m_1 a$. Weight, downward: $m_2 g - T = m_2 a$.",
+        "**Solving symbolically:** Substituting $T$: $m_2 g - m_1 a = m_2 a$, so $a = \\dfrac{m_2 g}{m_1 + m_2}$.",
+        "**Substitution:** $a = \\dfrac{0.20\\,\\text{kg} \\cdot 9.81\\,\\text{m/s}^2}{0.80\\,\\text{kg} + 0.20\\,\\text{kg}} = 1.962\\,\\text{m/s}^2 \\approx 1.96\\,\\text{m/s}^2$.",
+        "**Reasonableness:** The result is smaller than $g$ and a fifth of it, because the weight is $0.20/1.0$ of the total mass."
+      ]
+    },
+    {
+      "id": "p-23",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 6,
+      "review": [
+        "fy4-13"
+      ],
+      "nimi": "Tension over a pulley",
+      "kysymys": "Bodies of masses $0.40\\,\\text{kg}$ and $0.80\\,\\text{kg}$ hang at the ends of a light string that runs over a light pulley hanging from the ceiling. The bodies are released from rest. Calculate the tension in the string.",
+      "answer": 5.232,
+      "unit": "N",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 3.92,
+          "feedback": "That is the weight of the lighter body. The lighter body accelerates upward, so the tension is larger than its weight."
+        },
+        {
+          "value": 7.85,
+          "feedback": "That is the weight of the heavier body. The heavier body accelerates downward, so the tension is smaller than its weight."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** $m_1 = 0.40\\,\\text{kg}$, $m_2 = 0.80\\,\\text{kg}$, $g = 9.81\\,\\text{m/s}^2$; find $T$.",
+        "**Force diagrams:** Each body gets its own diagram: the weight down and the tension $\\overline{T}$ up. The string is light and the pulley frictionless, so $T$ is the same and the accelerations have the same magnitude $a$. The lighter body accelerates up, the heavier one down.",
+        "**Equations of motion (positive in the direction of motion):** Lighter, up: $T - m_1 g = m_1 a$. Heavier, down: $m_2 g - T = m_2 a$.",
+        "**Solving symbolically:** Adding the equations gives $a = \\dfrac{(m_2 - m_1)g}{m_1 + m_2}$ and $T = m_1(g + a) = \\dfrac{2m_1 m_2 g}{m_1 + m_2}$.",
+        "**Substitution:** $a = \\dfrac{0.40 \\cdot 9.81}{1.20}\\,\\text{m/s}^2 = 3.27\\,\\text{m/s}^2$ and $T = 0.40\\,\\text{kg} \\cdot (9.81 + 3.27)\\,\\text{m/s}^2 = 5.232\\,\\text{N} \\approx 5.23\\,\\text{N}$.",
+        "**Reasonableness:** $T$ lies between the weight of the lighter body $3.92\\,\\text{N}$ and that of the heavier body $7.85\\,\\text{N}$, as it should."
+      ]
+    },
+    {
+      "id": "p-24",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 4,
+      "review": [
+        "fy4-16",
+        "fy4-5"
+      ],
+      "nimi": "Force of the lift floor",
+      "kysymys": "A lift starts upward and accelerates at $1.2\\,\\text{m/s}^2$. A person of mass $60\\,\\text{kg}$ stands in the lift. Calculate the normal force of the floor on the person.",
+      "answer": 660.6,
+      "unit": "N",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 588.6,
+          "feedback": "That is the magnitude of the weight $mg$. When the lift accelerates upward, the normal force is larger than the weight."
+        },
+        {
+          "value": 516.6,
+          "feedback": "You subtracted the acceleration. When accelerating upward the normal force is larger than the weight, so the acceleration is added."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** $m = 60\\,\\text{kg}$, $a = 1.2\\,\\text{m/s}^2$ upward, $g = 9.81\\,\\text{m/s}^2$; find $N$.",
+        "**Force diagram and axis:** The forces on the person are the weight $\\overline{G}$ down and the normal force $\\overline{N}$ up. Choose the $y$-axis upward (in the direction of the acceleration).",
+        "**Principle:** $\\Sigma F_y = ma_y$, that is $N - mg = ma$.",
+        "**Solving symbolically:** $N = m(g + a)$.",
+        "**Substitution:** $N = 60\\,\\text{kg} \\cdot (9.81 + 1.2)\\,\\text{m/s}^2 = 660.6\\,\\text{N} \\approx 661\\,\\text{N}$.",
+        "**Reasonableness:** The result is larger than the weight $588.6\\,\\text{N}$ because the lift accelerates upward. The person feels heavier for a moment."
+      ]
+    },
+    {
+      "id": "p-25",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 4,
+      "review": [
+        "fy4-14"
+      ],
+      "nimi": "Air resistance early in the jump",
+      "kysymys": "The mass of a skydiver with equipment is $80\\,\\text{kg}$. At a moment when the air resistance has already grown, the skydiver's acceleration downward is $4.0\\,\\text{m/s}^2$. Calculate the magnitude of the air resistance.",
+      "answer": 464.8,
+      "unit": "N",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 784.8,
+          "feedback": "That is the weight. The air resistance is smaller than the weight, because the skydiver still accelerates downward."
+        },
+        {
+          "value": 320,
+          "feedback": "That is $ma$, the net force. The net force is the difference between the weight and the air resistance, not the air resistance alone."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** $m = 80\\,\\text{kg}$, $a = 4.0\\,\\text{m/s}^2$ down, $g = 9.81\\,\\text{m/s}^2$; find $F_\\text{v}$.",
+        "**Force diagram and axis:** The forces on the skydiver are the weight $\\overline{G}$ down and the air resistance $\\overline{F}_\\text{v}$ up. Choose the axis downward (in the direction of the acceleration).",
+        "**Principle:** $\\Sigma F = ma$, that is $mg - F_\\text{v} = ma$.",
+        "**Solving symbolically:** $F_\\text{v} = m(g - a)$.",
+        "**Substitution:** $F_\\text{v} = 80\\,\\text{kg} \\cdot (9.81 - 4.0)\\,\\text{m/s}^2 = 464.8\\,\\text{N} \\approx 465\\,\\text{N}$.",
+        "**Reasonableness:** The air resistance is smaller than the weight $784.8\\,\\text{N}$ because the skydiver still accelerates downward, and larger than zero."
+      ]
+    },
+    {
+      "id": "p-26",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "math"
+      ],
+      "min": 5,
+      "review": [
+        "fy4-13",
+        "fy4-2"
+      ],
+      "figure": "fy4-13/karry-vt-points",
+      "nimi": "Net force on a cart from data points",
+      "kysymys": "The points of the figure are the velocity of a cart as a function of time when the cart is released from rest. The mass of the cart is $0.50\\,\\text{kg}$. Determine the net force on the cart from the points.",
+      "answer": 0.975,
+      "unit": "N",
+      "tolerance": 0.06,
+      "mistakes": [
+        {
+          "value": 1.95,
+          "feedback": "That is the acceleration ($\\text{m/s}^2$), or the product of the mass and the velocity $3.9\\,\\text{m/s}$. The net force is the product of the mass and the acceleration $ma$, and the acceleration is the slope of the graph."
+        },
+        {
+          "value": 0.256,
+          "feedback": "You divided the mass by the acceleration. The net force is $ma$."
+        }
+      ],
+      "ratkaisu": [
+        "**Reading the graph:** the points lie roughly on a line from $(0\\,\\text{s};\\ 0\\,\\text{m/s})$ to $(2.0\\,\\text{s};\\ 3.9\\,\\text{m/s})$.",
+        "**Acceleration from the slope:** $a = \\dfrac{\\Delta v}{\\Delta t} = \\dfrac{3.9\\,\\text{m/s} - 0}{2.0\\,\\text{s} - 0} = 1.95\\,\\text{m/s}^2$.",
+        "**Principle:** Newton's second law: $\\Sigma F = ma$.",
+        "**Substitution:** $\\Sigma F = 0.50\\,\\text{kg} \\cdot 1.95\\,\\text{m/s}^2 = 0.975\\,\\text{N} \\approx 0.98\\,\\text{N}$.",
+        "**Reasonableness:** The cart is light and the acceleration is about two metres per second squared, so the force is about one newton."
+      ]
+    },
+    {
+      "id": "p-27",
+      "tier": 2,
+      "kind": "choice",
+      "comp": [
+        "concept"
+      ],
+      "min": 3,
+      "review": [
+        "fy4-6"
+      ],
+      "nimi": "Increasing the angle of a slope",
+      "kysymys": "A box is at rest on an inclined plank. The angle of the plank is slowly increased, but the box still stays at rest. How does the static friction on the box change?",
+      "choices": [
+        {
+          "text": "It increases, because at rest $F_\\mu = mg\\sin\\alpha$.",
+          "correct": true,
+          "feedback": "Correct. The box is at rest, so static friction cancels the component of the weight along the slope, $mg\\sin\\alpha$, and this grows as the angle increases."
+        },
+        {
+          "text": "It stays the same, because static friction is always $\\mu_0 N$.",
+          "feedback": "$\\mu_0 N$ is only the upper limit of static friction, and it even decreases as $N = mg\\cos\\alpha$ decreases. Static friction is only as large as the situation requires."
+        },
+        {
+          "text": "It decreases, because the normal force decreases.",
+          "feedback": "The normal force decreases, but static friction does not follow it. Static friction cancels the component of the weight $mg\\sin\\alpha$, which increases."
+        }
+      ],
+      "ratkaisu": [
+        "**Asked:** how static friction $F_\\mu$ changes when the angle $\\alpha$ increases and the box stays at rest.",
+        "**Principle:** At rest along the slope $\\Sigma F_x = 0$, so $F_\\mu = G_x = mg\\sin\\alpha$. Static friction is at most $\\mu_0 N = \\mu_0 mg\\cos\\alpha$.",
+        "**Conclusion:** As $\\alpha$ increases (below $90^\\circ$), $\\sin\\alpha$ increases and so does static friction. The box starts to slide when $mg\\sin\\alpha$ exceeds the limit $\\mu_0 mg\\cos\\alpha$."
+      ]
+    },
+    {
+      "id": "p-28",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "math",
+        "transfer"
+      ],
+      "min": 5,
+      "review": [
+        "fy4-6"
+      ],
+      "nimi": "The angle at which the box starts to slide",
+      "kysymys": "A box is on a plank whose angle is slowly increased. The coefficient of static friction between the box and the plank is $0.45$. Calculate the angle at which the box just starts to slide.",
+      "answer": 24.23,
+      "unit": "°",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 26.7,
+          "feedback": "You used $\\sin\\alpha = \\mu_0$. At the limit of sliding $mg\\sin\\alpha = \\mu_0 mg\\cos\\alpha$, so $\\tan\\alpha = \\mu_0$."
+        },
+        {
+          "value": 65.8,
+          "feedback": "You used the coefficient the wrong way round: $\\tan\\alpha = 1/\\mu_0$. The correct one is $\\tan\\alpha = \\mu_0$."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** $\\mu_0 = 0.45$; find the angle $\\alpha$ at which sliding starts.",
+        "**Force diagram and principle:** The forces on the box are the weight (components $G_x = mg\\sin\\alpha$ down the slope and $G_y = mg\\cos\\alpha$ into the surface), the normal force $\\overline{N}$ and static friction up the slope. Perpendicularly $N = mg\\cos\\alpha$. At the limit of sliding static friction is the limiting friction $F_{\\mu_0} = \\mu_0 N$ and $F_{\\mu_0} = G_x$.",
+        "**Solving symbolically:** $mg\\sin\\alpha = \\mu_0 mg\\cos\\alpha$, so $\\tan\\alpha = \\mu_0$. The mass cancels.",
+        "**Substitution:** $\\alpha = \\arctan 0.45 = 24.23^\\circ \\approx 24^\\circ$.",
+        "**Reasonableness:** The angle is below $45^\\circ$ because $\\mu_0 < 1$, and a larger coefficient would give a larger angle."
+      ]
+    }
+  ]
+}
