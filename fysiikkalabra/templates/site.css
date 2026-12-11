@@ -2625,6 +2625,33 @@ main.local-course>details.fy9-about{max-width:none;margin:1.2rem 0;padding:.2rem
 .hm-n{display:none}
 .coach-heat-table{border-spacing:2px}
 }
+/* difficulty ladders and one task at a time on the coach page (work queue 69.3, mockups portaat-*.html and yksi-kerrallaan-*.html): nothing locks, every control 44 px */
+.coach-one{margin:1.6rem 0 0}
+.coach-one[hidden]{display:none}
+.coach-one-body{max-width:38rem}
+.coach-one-head{display:flex;justify-content:space-between;gap:.8rem;margin:.6rem 0 0;font-size:var(--fs-small);color:var(--ink-2)}
+.coach-one-bar{height:8px;border-radius:99px;background:var(--line);overflow:hidden;margin:.4rem 0 .8rem}
+.coach-one-bar i{display:block;height:100%;background:var(--accent-deep)}
+.coach-one-card{padding:1rem 1.2rem;background:var(--surface);border:1px solid var(--line);border-radius:16px}
+.coach-one-label{margin:0;font:700 var(--fs-small) var(--sans);letter-spacing:.04em;text-transform:uppercase;color:var(--ink-2)}
+.coach-one-card h3{margin:.3rem 0 .5rem;font:600 1.15rem/1.35 var(--sans)}
+.coach-one-card .coach-why{margin:0;padding:.5rem .8rem;background:var(--accent-soft);border-radius:10px;font-size:var(--fs-ui)}
+.coach-one-acts{display:flex;justify-content:space-between;align-items:center;gap:.6rem;flex-wrap:wrap;margin:1rem 0 0}
+.coach-skip{min-height:44px;padding:0 1.2rem;border:1px solid var(--ink-2);border-radius:999px;background:transparent;color:var(--ink);font:600 var(--fs-ui) var(--sans);cursor:pointer}
+.coach-skip:hover{border-color:var(--ink)}
+.coach-skip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.coach-ladder{margin:1.6rem 0 0}
+.coach-ladder-unit{width:100%;max-width:24rem;min-height:44px;padding:0 .8rem;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);font:600 var(--fs-ui) var(--sans)}
+.coach-ladder-list{list-style:none;margin:.8rem 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem}
+.coach-rung{display:flex;flex-direction:column;align-items:flex-start;gap:.35rem;padding:1rem 1.1rem;background:var(--surface);border:1px solid var(--line);border-radius:16px}
+.coach-rung.cur{border:2px solid var(--accent);background:var(--accent-soft)}
+.coach-rung h4{margin:0;font:700 var(--fs-h3) var(--sans)}
+.coach-dots{display:flex;gap:6px}
+.coach-dots b{width:18px;height:18px;border-radius:50%;border:2px solid var(--accent-deep);display:inline-block;box-sizing:border-box}
+.coach-dots b.f{background:var(--accent-deep)}
+.coach-rung-n,.coach-rung-t{font-size:var(--fs-ui);color:var(--ink-2)}
+.coach-rung .coach-go{margin-top:auto;align-self:stretch;justify-content:center}
+@media (max-width:40rem){.coach-ladder-list{grid-template-columns:minmax(0,1fr)}.coach-ladder-unit{max-width:none}}
 @media print{.coach-row,.coach-clear{display:none!important}}
 
 /* The theory's two heading levels apart, and one text face in the lesson (design audit 2026-11-10, problem 6;
