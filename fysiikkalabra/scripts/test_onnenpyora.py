@@ -4,7 +4,7 @@ With ONNENPYORA_SHOTS=<folder> the test saves screenshots (1280x720 and 390 px w
 
 In a browser:
   - randInt is uniform and unbiased: n = 1 and bounds, values from the top of the 32-bit range are rejected (a stubbed
-    crypto.getRandomValues feeds known words), a chi-square test over 70 000 real draws for n = 7 and n = 30
+    crypto.getRandomValues feeds known words), a chi-square test over 70 000 seeded draws (deterministic) and over 70 000 real draws with a strict bound (false alarm about 1e-12) for n = 7 and n = 30
   - parseLines: one entry per line, blank lines and spaces dropped, CRLF
   - numbers mode: default 1-30, a range, single numbers switched off, "remove the drawn one" never repeats until Nollaa
   - names mode: a list pasted in; the drawn name is removed from the list and Nollaa puts it back; an empty list cannot spin
@@ -36,6 +36,12 @@ SHOTS = os.environ.get("ONNENPYORA_SHOTS")
 SECRET = ["Testinimi Alfa", "Testinimi Beeta", "Testinimi Gamma", "Testinimi Delta"]
 fails = []
 
+# the root copy of the classroom screen must be identical to the tool (cmp): a stale copy would publish an old wheel
+_a, _b = ROOT.parent / "kiviruukki-classroom-screen.html", ROOT / "tyokalut" / "luokkanaytto.html"
+if _a.read_bytes() != _b.read_bytes():
+    print("FAIL kiviruukki-classroom-screen.html differs from tyokalut/luokkanaytto.html (copy the tool to the root)"); sys.exit(1)
+print("ok   kiviruukki-classroom-screen.html is identical to tyokalut/luokkanaytto.html")
+
 
 def check(ok, msg):
     print(("ok   " if ok else "FAIL ") + msg)
@@ -43,11 +49,13 @@ def check(ok, msg):
         fails.append(msg)
 
 
-def chi2_ok(counts, draws):
+def chi2_ok(counts, draws, z=3.719):
+    """Chi-square uniformity test. z = 3.719 is p = 1e-4 (used with a fixed-seed generator, where the result is deterministic);
+    with the real generator z = 7.0 (p about 1e-12 per test, Wilson-Hilferty approximation), so a false alarm is far below 1e-9."""
     k = len(counts); e = draws / k
     chi = sum((c - e) ** 2 / e for c in counts)
-    # critical value of chi-square at p = 0.0001 with k-1 degrees of freedom, Wilson-Hilferty approximation (z = 3.719)
-    d = k - 1; z = 3.719
+    # critical value of chi-square with k-1 degrees of freedom, Wilson-Hilferty approximation
+    d = k - 1
     crit = d * (1 - 2 / (9 * d) + z * (2 / (9 * d)) ** .5) ** 3
     return chi < crit, chi, crit
 
@@ -92,7 +100,13 @@ with sync_playwright() as pw:
       let threw = 0; for (const bad of [0, -1, 1.5, NaN, 4294967297]) { try { R(bad); } catch(e) { threw++; } }
       out.threw = threw;
       crypto.getRandomValues = real;
+      // a fixed-seed generator (mulberry32) behind getRandomValues: the same 70 000 words every run, so the chi-square result is deterministic
+      let seed = 20261211;
+      const mb = () => { seed = (seed + 0x6D2B79F5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0); };
       const draw = (n, N) => { const c = new Array(n).fill(0); for (let i = 0; i < N; i++) c[R(n)]++; return c; };
+      crypto.getRandomValues = a => { a[0] = mb(); return a; };
+      out.s7 = draw(7, 70000); out.s30 = draw(30, 70000);
+      crypto.getRandomValues = real;
       out.c7 = draw(7, 70000); out.c30 = draw(30, 70000);
       return out;
     }""")
@@ -101,9 +115,12 @@ with sync_playwright() as pw:
     check(r["zero"] == 0 and r["six"] == 6, "randInt(7): the bounds 0 and 6 are reachable")
     check(r["pow2"] == 3, "randInt(4) takes the low bits of 2^32-1: 3")
     check(r["threw"] == 5, "randInt rejects 0, negative, fractional, NaN and over 2^32")
-    for key, n in (("c7", 7), ("c30", 30)):
+    for key, n in (("s7", 7), ("s30", 30)):   # fixed seed: deterministic, p = 1e-4 bound
         ok, chi, crit = chi2_ok(r[key], 70000)
-        check(ok and min(r[key]) > 0, f"70 000 draws for n = {n} are uniform (chi-square {chi:.1f} < {crit:.1f})")
+        check(ok and min(r[key]) > 0, f"70 000 seeded draws for n = {n} are uniform (chi-square {chi:.1f} < {crit:.1f})")
+    for key, n in (("c7", 7), ("c30", 30)):   # the real generator: strict bound, false alarm about 1e-12
+        ok, chi, crit = chi2_ok(r[key], 70000, z=7.0)
+        check(ok and min(r[key]) > 0, f"70 000 real draws for n = {n} are uniform (chi-square {chi:.1f} < {crit:.1f})")
 
     pl = page.evaluate("""() => window.kiviruukkiWheel.parseLines('  Opiskelija 1 \\r\\n\\r\\n\\t\\nOpiskelija   2\\n   \\nOpiskelija 3').map(x => [x.label, x.line])""")
     check(pl == [["Opiskelija 1", 0], ["Opiskelija 2", 3], ["Opiskelija 3", 5]], f"parseLines: blank lines and spaces dropped, line numbers kept ({pl})")
