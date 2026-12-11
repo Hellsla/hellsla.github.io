@@ -1,0 +1,1001 @@
+{
+ "v": 1,
+ "tehtavat": [
+  {
+   "id": "p-1",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy5-1"
+   ],
+   "figure": "fy5-1/ruutu",
+   "nimi": "Moment of a force on a grid",
+   "kysymys": "In the figure a bar runs from the axis of rotation $O$ to the point $P$, and one square is $0.10\\,\\text{m}$. At $P$ a horizontal force of $40\\,\\text{N}$ acts on the bar. Calculate the moment of the force about the axis $O$.",
+   "answer": 12.0,
+   "unit": "N·m",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 20.0,
+     "feedback": "You used the length of the bar, $0.50\\,\\text{m}$. The arm is the perpendicular distance from the axis to the line of action, not the length of the bar."
+    },
+    {
+     "value": 16.0,
+     "feedback": "You used the horizontal distance $0.40\\,\\text{m}$. The force is horizontal, so the arm is measured in the vertical direction."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the figure:** The force is horizontal and its line of action through $P$ is three squares above the axis $O$. The arm is $r = 3 \\cdot 0.10\\,\\text{m} = 0.30\\,\\text{m}$.",
+    "**Principle:** The moment of a force is $M = Fr$, where $r$ is the perpendicular distance from the axis to the line of action.",
+    "**Substitution:** $M = 40\\,\\text{N} \\cdot 0.30\\,\\text{m} = 12\\,\\text{Nm}$.",
+    "**Reasonableness:** The length of the bar, $0.50\\,\\text{m}$, would give an upper limit of $20\\,\\text{Nm}$. The answer is smaller because the force is slanted relative to the bar."
+   ]
+  },
+  {
+   "id": "p-2",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "graph"
+   ],
+   "min": 1,
+   "review": [
+    "fy5-1"
+   ],
+   "figure": "fy5-1/ovi",
+   "nimi": "Where to push the door",
+   "kysymys": "In the figure a door seen from above is pushed by three equal forces $\\overline{F}_1$, $\\overline{F}_2$ and $\\overline{F}_3$. Which force turns the door about the hinge the most?",
+   "choices": [
+    {
+     "text": "$\\overline{F}_2$, because it acts near the hinge where the door is sturdiest.",
+     "feedback": "Near the hinge the arm is short, so the moment $M = Fr$ is small. Sturdiness does not increase the moment."
+    },
+    {
+     "text": "$\\overline{F}_1$, because its moment arm is the longest: it acts at the handle, perpendicular to the door.",
+     "correct": true,
+     "feedback": "Correct. The forces are equal, but the arm of $\\overline{F}_1$ is the longest, so its moment about the hinge is the greatest."
+    },
+    {
+     "text": "$\\overline{F}_3$, because it acts at the end of the door.",
+     "feedback": "The force $\\overline{F}_3$ is parallel to the door and its line of action passes through the hinge. The arm is zero, so the moment is zero."
+    },
+    {
+     "text": "All turn it equally, because the forces are equal.",
+     "feedback": "The moment depends on the arm as well as the force. With equal forces the moments differ."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** The moment of a force about the hinge is $M = Fr$, where $r$ is the perpendicular distance from the hinge to the line of action.",
+    "**Conclusion:** The forces are equal, so the longest arm gives the greatest moment. $\\overline{F}_1$ has the longest arm, $\\overline{F}_2$ a short one and $\\overline{F}_3$ none."
+   ]
+  },
+  {
+   "id": "p-3",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy5-1",
+    "fy5-2"
+   ],
+   "nimi": "Seesaw in equilibrium",
+   "kysymys": "A light seesaw is in horizontal equilibrium on its pivot. On one side a $25\\,\\text{kg}$ child sits at a distance of $1.6\\,\\text{m}$ from the pivot. On the other side a second child sits at $1.0\\,\\text{m}$. Calculate the mass of the second child. The mass of the board is neglected.",
+   "answer": 40.0,
+   "unit": "kg",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 15.625,
+     "feedback": "You turned the ratio upside down and multiplied the mass by $r_2/r_1$. A shorter arm needs a greater mass, not a smaller one."
+    },
+    {
+     "value": 25.0,
+     "feedback": "You assumed that equilibrium needs equal masses. In equilibrium the moments are equal, and a different arm is compensated by a different mass."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $m_1 = 25\\,\\text{kg}$, $r_1 = 1.6\\,\\text{m}$ and $r_2 = 1.0\\,\\text{m}$; the mass $m_2$ is asked.",
+    "**Principle:** In equilibrium the sum of moments about the pivot is zero, so $G_1 r_1 = G_2 r_2$. The acceleration $g$ cancels: $m_1 r_1 = m_2 r_2$, so $m_2 = \\dfrac{m_1 r_1}{r_2}$.",
+    "**Substitution:** $m_2 = \\dfrac{25\\,\\text{kg} \\cdot 1.6\\,\\text{m}}{1.0\\,\\text{m}} = 40\\,\\text{kg}$.",
+    "**Reasonableness:** The second child has the shorter arm, so must be heavier than $25\\,\\text{kg}$. The answer fits."
+   ]
+  },
+  {
+   "id": "p-4",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy5-2"
+   ],
+   "nimi": "When is a body in equilibrium?",
+   "kysymys": "A rigid body at rest stays at rest when it neither moves forward nor rotates. What condition is needed for that?",
+   "choices": [
+    {
+     "text": "The sum of the forces is zero.",
+     "feedback": "That alone is not enough. Two opposite forces with different lines of action form a couple that turns the body even though the sum of the forces is zero."
+    },
+    {
+     "text": "The sum of the moments is zero.",
+     "feedback": "That alone is not enough. The body can still accelerate forward if the sum of the forces is not zero."
+    },
+    {
+     "text": "Both the sum of the forces and the sum of the moments about the chosen axis are zero.",
+     "correct": true,
+     "feedback": "Correct. A zero sum of forces prevents translation and a zero sum of moments prevents rotation."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** A rigid body can move forward and rotate. The sum of the forces $\\Sigma \\overline{F}$ controls the translation and the sum of the moments $\\Sigma M$ the rotation.",
+    "**Conclusion:** Equilibrium needs $\\Sigma \\overline{F} = 0$ and $\\Sigma M = 0$. Neither condition is enough alone."
+   ]
+  },
+  {
+   "id": "p-5",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "experiment",
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy5-3"
+   ],
+   "nimi": "Period of a carousel",
+   "kysymys": "A student measures with a stopwatch that a playground carousel makes $12$ revolutions in $60\\,\\text{s}$ when it rotates steadily. Calculate the period of the carousel, that is, the time of one revolution.",
+   "answer": 5.0,
+   "unit": "s",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 0.2,
+     "feedback": "You divided the revolutions by the time and got the frequency $f = 0.2\\,\\text{1/s}$. The period is its reciprocal, the time per revolution."
+    },
+    {
+     "value": 720.0,
+     "feedback": "You multiplied the revolutions by the time. The period is found by dividing the total time by the number of revolutions."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $12$ revolutions in $60\\,\\text{s}$; the period $T$ is asked.",
+    "**Principle:** The period is the time of one revolution: $T = \\dfrac{t}{n}$.",
+    "**Substitution:** $T = \\dfrac{60\\,\\text{s}}{12} = 5.0\\,\\text{s}$.",
+    "**Reasonableness:** One revolution lasts several seconds and $12$ of them make $60\\,\\text{s}$, which fits."
+   ]
+  },
+  {
+   "id": "p-6",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy5-3"
+   ],
+   "figure": "fy5-3/karuselli",
+   "nimi": "Orbital speed at the edge of a carousel",
+   "kysymys": "In the figure a carousel rotates steadily with a period of $4.0\\,\\text{s}$. The point $\\text{B}$ is at the distance from the centre marked in the figure. Calculate the orbital speed of the point $\\text{B}$.",
+   "answer": 2.8274,
+   "unit": "m/s",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 0.9425,
+     "feedback": "You used the distance of the point $\\text{A}$, $0.60\\,\\text{m}$. The point $\\text{B}$ is farther from the centre, $1.80\\,\\text{m}$, so it moves faster."
+    },
+    {
+     "value": 45.24,
+     "feedback": "You multiplied the circumference by the period. The orbital speed is the circumference divided by the period."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the figure:** The distance of the point $\\text{B}$ from the centre is $r = 1.80\\,\\text{m}$.",
+    "**Principle:** In one period the point travels the circumference $2\\pi r$, so $v = \\dfrac{2\\pi r}{T}$.",
+    "**Substitution:** $v = \\dfrac{2\\pi \\cdot 1.80\\,\\text{m}}{4.0\\,\\text{s}} = 2.8\\,\\text{m/s}$.",
+    "**Reasonableness:** The circumference is about $11\\,\\text{m}$ and one revolution takes $4.0\\,\\text{s}$, so the speed is about $2.8\\,\\text{m/s}$."
+   ]
+  },
+  {
+   "id": "p-7",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy5-3"
+   ],
+   "nimi": "The string breaks",
+   "kysymys": "A puck moves steadily along a circular path on a string on smooth ice. The string breaks. In which direction does the puck start to move?",
+   "choices": [
+    {
+     "text": "Straight along the tangent of the path at the point where it was when the string broke.",
+     "correct": true,
+     "feedback": "Correct. After the string breaks no horizontal force acts on the puck. It continues straight in the direction in which it was just moving."
+    },
+    {
+     "text": "Straight outwards, away from the centre of the path.",
+     "feedback": "The puck has no velocity outwards, only along the path. With no force a body continues in the direction of its velocity, which is the tangent."
+    },
+    {
+     "text": "It keeps following the curved path for a moment.",
+     "feedback": "A curved path needs a force towards the centre all the time. Without the string there is none, so the path becomes straight."
+    },
+    {
+     "text": "Towards the centre of the path.",
+     "feedback": "The string pulled the puck towards the centre, but now it is gone. Nothing makes the puck turn towards the centre."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** By Newton's first law a body continues in uniform straight-line motion when the net force is zero. On a circular path the velocity is along the tangent.",
+    "**Conclusion:** When the string breaks the net force is zero, so the puck continues straight along the tangent."
+   ]
+  },
+  {
+   "id": "p-8",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy5-4"
+   ],
+   "nimi": "Normal acceleration in a curve",
+   "kysymys": "A cyclist rides a circular curve at a steady orbital speed of $12\\,\\text{m/s}$. The radius of the curve is $36\\,\\text{m}$. Calculate the normal acceleration.",
+   "answer": 4.0,
+   "unit": "m/s²",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 0.3333,
+     "feedback": "You divided the speed by the radius, but the speed must be squared: $a_\\text{n} = \\dfrac{v^2}{r}$."
+    },
+    {
+     "value": 144.0,
+     "feedback": "You only calculated $v^2 = 144\\,\\text{m}^2/\\text{s}^2$ and did not divide it by the radius."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $v = 12\\,\\text{m/s}$ and $r = 36\\,\\text{m}$; $a_\\text{n}$ is asked.",
+    "**Principle:** In uniform circular motion the normal acceleration is $a_\\text{n} = \\dfrac{v^2}{r}$ and it points towards the centre of the path.",
+    "**Substitution:** $a_\\text{n} = \\dfrac{(12\\,\\text{m/s})^2}{36\\,\\text{m}} = 4.0\\,\\text{m/s}^2$.",
+    "**Reasonableness:** The acceleration is about a third of the acceleration of free fall, which is typical for a fairly sharp curve."
+   ]
+  },
+  {
+   "id": "p-9",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "communication",
+    "concept"
+   ],
+   "min": 2,
+   "review": [
+    "fy5-4"
+   ],
+   "figure": "fy5-4/virhe",
+   "nimi": "An error in a bump force diagram",
+   "kysymys": "A student drew the force diagram of a car driving over the top of a bump at a steady speed. In addition to the weight $\\overline{G}$ and the normal force $\\overline{N}$ the diagram has an upward arrow $\\overline{F}_\\text{cp}$. What is the error in the diagram?",
+   "choices": [
+    {
+     "text": "The normal force $\\overline{N}$ should be drawn as long as the weight $\\overline{G}$.",
+     "feedback": "No. At the top the net force must point down towards the centre of the path, so $N < G$. Arrows of equal length would give a net force of zero."
+    },
+    {
+     "text": "The weight $\\overline{G}$ should point up, because the car curves upwards.",
+     "feedback": "Gravity always points down. The centre of the path is below the top of the bump, so the net force points down."
+    },
+    {
+     "text": "The arrow $\\overline{F}_\\text{cp}$ must not be there: only the weight and the normal force act on the car, and their sum points down towards the centre of the path.",
+     "correct": true,
+     "feedback": "Correct. There is no centrifugal force acting on the car, because no body pulls it up. When $N < G$, the net force $G - N$ gives the normal acceleration downwards."
+    },
+    {
+     "text": "A velocity arrow should be added among the forces.",
+     "feedback": "Velocity is not a force and is not drawn in a force diagram. Only forces acting on the body belong there."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** A force diagram shows only the forces that other bodies exert on the car: gravity from the Earth and the normal force from the road. The net force gives the normal acceleration: $\\Sigma F = G - N = ma_\\text{n}$ downwards.",
+    "**Conclusion:** The arrow $\\overline{F}_\\text{cp}$ is the error, because no body exerts such a force on the car. Without it $G > N$ and the net force points down towards the centre."
+   ]
+  },
+  {
+   "id": "p-10",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy5-5"
+   ],
+   "nimi": "Attraction between two cars",
+   "kysymys": "Two cars each have a mass of $1000\\,\\text{kg}$, and the distance between their centres is $2.0\\,\\text{m}$. The gravitational constant is $\\gamma = 6.674 \\cdot 10^{-11}\\,\\text{N}\\cdot\\text{m}^2/\\text{kg}^2$. Calculate the gravitational force between the cars in micronewtons.",
+   "answer": 16.685,
+   "unit": "µN",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 33.37,
+     "feedback": "You forgot to square the distance. In the law of gravitation the denominator has $r^2$."
+    },
+    {
+     "value": 0.03337,
+     "feedback": "You added the masses. The formula has the product of the masses $m_1 m_2$."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $m_1 = m_2 = 1000\\,\\text{kg}$ and $r = 2.0\\,\\text{m}$; $F$ is asked.",
+    "**Principle:** The law of gravitation is $F = \\gamma \\dfrac{m_1 m_2}{r^2}$.",
+    "**Substitution:** $F = 6.674 \\cdot 10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2} \\cdot \\dfrac{1000\\,\\text{kg} \\cdot 1000\\,\\text{kg}}{(2.0\\,\\text{m})^2} = 1.67 \\cdot 10^{-5}\\,\\text{N} = 16.7\\,\\mu\\text{N}$.",
+    "**Reasonableness:** The force is tiny, about a millionth of the weight of a small object. Everyday bodies attract each other only very weakly."
+   ]
+  },
+  {
+   "id": "p-11",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "graph",
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy5-5"
+   ],
+   "figure": "fy5-5/kuvaaja",
+   "nimi": "The distance doubles",
+   "kysymys": "The graph shows the gravitational force between two $10\\,\\text{t}$ bodies as a function of the distance. At the distance $4\\,\\text{m}$ the force is $417\\,\\mu\\text{N}$. How large is the force when the distance is $8\\,\\text{m}$?",
+   "choices": [
+    {
+     "text": "About $834\\,\\mu\\text{N}$",
+     "feedback": "The force does not grow as the distance grows. The graph falls towards the right."
+    },
+    {
+     "text": "About $208\\,\\mu\\text{N}$",
+     "feedback": "That would be half. The gravitational force is inversely proportional to the square of the distance, so doubling the distance does not halve the force."
+    },
+    {
+     "text": "About $1670\\,\\mu\\text{N}$",
+     "feedback": "That is the force at the distance $2\\,\\text{m}$. The force does not grow as the distance grows."
+    },
+    {
+     "text": "About $104\\,\\mu\\text{N}$",
+     "correct": true,
+     "feedback": "Correct. The distance doubles, so the force is $\\tfrac{1}{2^2} = \\tfrac{1}{4}$ of the earlier value: $\\tfrac{417}{4} \\approx 104\\,\\mu\\text{N}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** The gravitational force is $F = \\gamma\\dfrac{m_1 m_2}{r^2}$, so $F \\propto \\dfrac{1}{r^2}$. When $r$ doubles, $r^2$ becomes four times larger and $F$ drops to a quarter.",
+    "**Conclusion:** $F = \\dfrac{417\\,\\mu\\text{N}}{4} \\approx 104\\,\\mu\\text{N}$, which can also be seen at the point $r = 8\\,\\text{m}$ of the graph."
+   ]
+  },
+  {
+   "id": "p-12",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy5-5"
+   ],
+   "figure": "fy5-5/planeetat",
+   "nimi": "Weight of a tool on Mars",
+   "kysymys": "The figure shows the acceleration of free fall on the surfaces of the Moon, Mars, the Earth and Jupiter. A $4.0\\,\\text{kg}$ tool is on the surface of Mars. Calculate the weight of the tool on Mars.",
+   "answer": 14.84,
+   "unit": "N",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 39.24,
+     "feedback": "You used the value of the Earth, $9.81\\,\\text{m/s}^2$. On the surface of Mars the figure gives $3.71\\,\\text{m/s}^2$."
+    },
+    {
+     "value": 1.0782,
+     "feedback": "You divided the mass by the acceleration of free fall. The weight is found by multiplying: $G = mg$."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the figure:** On the surface of Mars the acceleration of free fall is $g = 3.71\\,\\text{m/s}^2$.",
+    "**Principle:** The weight is the gravitational force on the surface: $G = mg$.",
+    "**Substitution:** $G = 4.0\\,\\text{kg} \\cdot 3.71\\,\\text{m/s}^2 = 14.8\\,\\text{N}$.",
+    "**Reasonableness:** On the Earth the weight would be about $39\\,\\text{N}$. On Mars it is less than half of that, because $g$ is smaller."
+   ]
+  },
+  {
+   "id": "p-13",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy5-6"
+   ],
+   "nimi": "Orbital speed of a satellite",
+   "kysymys": "A satellite orbits the Earth in a circular path whose radius measured from the centre of the Earth is $7.00 \\cdot 10^{6}\\,\\text{m}$. The mass of the Earth is $5.97 \\cdot 10^{24}\\,\\text{kg}$ and the gravitational constant is $\\gamma = 6.674 \\cdot 10^{-11}\\,\\text{N}\\cdot\\text{m}^2/\\text{kg}^2$. Calculate the orbital speed of the satellite in $\\text{km/s}$.",
+   "answer": 7.5445,
+   "unit": "km/s",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 238.58,
+     "feedback": "You put the radius in kilometres ($7000$) into a formula where the other quantities are in SI units. The radius must be in metres."
+    },
+    {
+     "value": 8.1314,
+     "feedback": "You calculated $\\gamma M/r^2$, which is the acceleration of free fall at the orbit in $\\text{m/s}^2$. The orbital speed needs $\\sqrt{\\gamma M/r}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $r = 7.00 \\cdot 10^{6}\\,\\text{m}$ and $M = 5.97 \\cdot 10^{24}\\,\\text{kg}$; $v$ is asked.",
+    "**Principle:** Gravity is the only force and gives the normal acceleration: $\\gamma\\dfrac{Mm}{r^2} = \\dfrac{mv^2}{r}$, so $v = \\sqrt{\\dfrac{\\gamma M}{r}}$.",
+    "**Substitution:** $v = \\sqrt{\\dfrac{6.674 \\cdot 10^{-11} \\cdot 5.97 \\cdot 10^{24}}{7.00 \\cdot 10^{6}}}\\,\\text{m/s} = 7.54 \\cdot 10^{3}\\,\\text{m/s} = 7.54\\,\\text{km/s}$.",
+    "**Reasonableness:** The result is close to the speed of the space station, about $7.7\\,\\text{km/s}$, and fits a slightly higher orbit."
+   ]
+  },
+  {
+   "id": "p-14",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "graph"
+   ],
+   "min": 2,
+   "review": [
+    "fy5-6"
+   ],
+   "figure": "fy5-6/radat",
+   "nimi": "Is the orbit a circle?",
+   "kysymys": "The figure shows the orbits of the Earth and Halley's comet around the Sun. The distance of the Earth from the Sun varies between $147.1$ and $152.1$ million kilometres, and that of the comet between $88$ and $5250$ million kilometres. Which statement is true?",
+   "choices": [
+    {
+     "text": "The distance from the Sun changes equally much for both, so both can be described as a circular orbit.",
+     "feedback": "The distance of the Earth changes about $3\\,\\%$, that of the comet by a factor of almost sixty. The circle model fits only the Earth."
+    },
+    {
+     "text": "The orbit of Halley's comet is nearly a circle, because the comet orbits the Sun.",
+     "feedback": "In a circle the distance from the centre would be constant. The distance of the comet varies enormously, so the orbit is a very elongated ellipse."
+    },
+    {
+     "text": "The circle model does not fit the orbit of the Earth, because the distance from the Sun is not exactly constant.",
+     "feedback": "The model is an approximation. The distance varies only about $3\\,\\%$, so a circle is a good model for the orbit of the Earth."
+    },
+    {
+     "text": "The orbit of the Earth is nearly a circle, because the distance from the Sun stays nearly constant, but the orbit of the comet is not.",
+     "correct": true,
+     "feedback": "Correct. The distance of the Earth changes only about $3\\,\\%$, so a circular orbit and the formula $v = \\sqrt{\\gamma M/r}$ work approximately. The orbit of the comet is not a circle."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the figure:** The distance of the Earth from the Sun is $147.1$–$152.1$ million kilometres, so the variation is $\\dfrac{152.1 - 147.1}{149.6} \\approx 3\\,\\%$. The distance of the comet varies by a factor of $\\dfrac{5250}{88} \\approx 60$.",
+    "**Conclusion:** A circular orbit requires a nearly constant distance. That holds for the orbit of the Earth but not for the comet."
+   ]
+  },
+  {
+   "id": "p-15",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy5-4"
+   ],
+   "figure": "fy5-4/kuvaaja-a",
+   "nimi": "Net force of a car in a curve",
+   "kysymys": "The graph shows the normal acceleration of a car in a curve as a function of the orbital speed. The mass of the car is $1200\\,\\text{kg}$. Calculate the net force on the car when the orbital speed is $15\\,\\text{m/s}$.",
+   "answer": 3600.0,
+   "unit": "N",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 400.0,
+     "feedback": "You divided the mass by the acceleration. By Newton's second law the net force is mass times acceleration: $\\Sigma F = ma_\\text{n}$."
+    },
+    {
+     "value": 18000.0,
+     "feedback": "You multiplied the mass by the speed. The net force is calculated from the acceleration, not from the speed."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the graph:** At $v = 15\\,\\text{m/s}$ the graph gives the normal acceleration $a_\\text{n} = 3.0\\,\\text{m/s}^2$.",
+    "**Principle:** Newton's second law: $\\Sigma F = ma_\\text{n}$. The force points towards the centre of the curve.",
+    "**Substitution:** $\\Sigma F = 1200\\,\\text{kg} \\cdot 3.0\\,\\text{m/s}^2 = 3600\\,\\text{N}$.",
+    "**Reasonableness:** The acceleration is about $0.31\\,g$, so the force is about $0.31 \\cdot 11\\,800\\,\\text{N} \\approx 3.6\\,\\text{kN}$."
+   ]
+  },
+  {
+   "id": "p-16",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy5-4"
+   ],
+   "nimi": "What turns the car?",
+   "kysymys": "A car drives through a curve on a level, horizontal road at a constant speed. Which force turns the car towards the centre of the curve?",
+   "choices": [
+    {
+     "text": "The static friction between the tyres and the road, pointing towards the centre of the curve.",
+     "correct": true,
+     "feedback": "Correct. On a level road only friction can produce a sideways force. It is the net force that gives the normal acceleration."
+    },
+    {
+     "text": "The centrifugal force pulling the car outwards.",
+     "feedback": "No body exerts such a force on the car. The outward push felt is due to the body tending to continue straight, and it is not a force."
+    },
+    {
+     "text": "The thrust of the engine pointing forwards.",
+     "feedback": "A steady speed does not need a net force forwards. The force that turns the car points sideways, towards the centre."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** On a circular path the net force points towards the centre and gives the normal acceleration: $\\Sigma F = ma_\\text{n}$.",
+    "**Conclusion:** On a level road the only sideways force is the static friction of the tyres, so it turns the car."
+   ]
+  },
+  {
+   "id": "p-17",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "transfer",
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy5-6"
+   ],
+   "nimi": "Why does the astronaut float?",
+   "kysymys": "An astronaut floats in a space station orbiting the Earth at an altitude of about $420\\,\\text{km}$. Why does he float?",
+   "choices": [
+    {
+     "text": "There is no gravity in space.",
+     "feedback": "Gravity acts also at the altitude of the space station. There the acceleration due to gravity is about $90\\,\\%$ of the value at the surface."
+    },
+    {
+     "text": "The station is so far from the Earth that gravity is almost zero.",
+     "feedback": "The altitude $420\\,\\text{km}$ is small compared with the radius of the Earth, $6371\\,\\text{km}$, so gravity is almost as strong as at the surface."
+    },
+    {
+     "text": "Gravity still acts and is the only force. The astronaut and the station fall together along a circular path, so the normal force is zero.",
+     "correct": true,
+     "feedback": "Correct. Gravity gives both the same normal acceleration, so the astronaut does not press against the floor. The feeling of weightlessness comes from a zero normal force."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** Only gravity acts on the satellite and on everything inside it, and it gives the normal acceleration. Weight is felt as a normal force.",
+    "**Conclusion:** The astronaut and the station move with the same acceleration, so the normal force is zero. Gravity has not disappeared."
+   ]
+  },
+  {
+   "id": "p-18",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "graph"
+   ],
+   "min": 1,
+   "review": [
+    "fy5-5"
+   ],
+   "figure": "fy5-5/kentta",
+   "nimi": "Gravitational field on a circle",
+   "kysymys": "The figure shows the Earth and a circle around it at a distance of two Earth radii, with an arrow $\\overline{g}$ starting from points of the circle. What can be concluded from the figure about the strength of the gravitational field on the circle?",
+   "choices": [
+    {
+     "text": "It is greater at the top and bottom points than at the sides.",
+     "feedback": "The strength of the field depends only on the distance from the centre of the Earth. All the points of the circle are at the same distance."
+    },
+    {
+     "text": "It is equal at all points and directed towards the centre of the Earth, because the distance from the centre is the same.",
+     "correct": true,
+     "feedback": "Correct. The field strength is $g = \\gamma M/r^2$, which depends only on the distance, and the direction is towards the centre of the Earth."
+    },
+    {
+     "text": "It points in the same compass direction everywhere, for example down.",
+     "feedback": "At every point the direction is towards the centre of the Earth, so the direction differs from point to point."
+    },
+    {
+     "text": "It is zero, because the circle is far from the Earth.",
+     "feedback": "The field strength decreases with distance but is not zero. The arrows in the figure are greater than zero."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the figure:** The arrows are equally long and point towards the centre of the Earth, when the distance from the centre is $r = 2R$.",
+    "**Conclusion:** The field is $g = \\gamma M / r^2$, which depends only on the distance $r$. At the same distance the strength is the same in every direction."
+   ]
+  },
+  {
+   "id": "p-19",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 5,
+   "review": [
+    "fy5-2"
+   ],
+   "figure": "fy5-2/lauta",
+   "nimi": "Support force on a diving board",
+   "kysymys": "The diving board in the figure is uniform, horizontal and has a mass of $30\\,\\text{kg}$. A diver of mass $60\\,\\text{kg}$ stands at the front end of the board. Calculate the force that the support exerts on the board.",
+   "answer": 1962.0,
+   "unit": "N",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 1569.6,
+     "feedback": "You neglected the weight of the board itself. It acts at the middle of the board, $2.00\\,\\text{m}$ from the bolt, and turns the board in the same direction as the diver."
+    },
+    {
+     "value": 882.9,
+     "feedback": "You took the force of the support to be the whole weight $G_\\text{board} + G_\\text{diver}$. The support is nearer to the bolt than the weights, so it has to carry more than the total weight."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the figure:** The board is $4.00\\,\\text{m}$ long and the support is $1.50\\,\\text{m}$ from the bolt. The weight of the board acts at its middle $2.00\\,\\text{m}$ from the bolt and the weight of the diver $4.00\\,\\text{m}$ from the bolt.",
+    "**Principle and solving symbolically:** Choose the bolt as the axis, so its force gives no moment. In equilibrium $\\Sigma M = 0$: $N \\cdot 1.50\\,\\text{m} = G_\\text{b} \\cdot 2.00\\,\\text{m} + G_\\text{d} \\cdot 4.00\\,\\text{m}$, so $N = \\dfrac{G_\\text{b} \\cdot 2.00 + G_\\text{d} \\cdot 4.00}{1.50}\\,\\text{m}$.",
+    "**Substitution:** $G_\\text{b} = 30 \\cdot 9.81\\,\\text{N} = 294.3\\,\\text{N}$ and $G_\\text{d} = 60 \\cdot 9.81\\,\\text{N} = 588.6\\,\\text{N}$. So $N = \\dfrac{294.3 \\cdot 2.00 + 588.6 \\cdot 4.00}{1.50}\\,\\text{N} = 1962\\,\\text{N}$.",
+    "**Reasonableness:** The total weight is $883\\,\\text{N}$. The support is only $1.50\\,\\text{m}$ from the bolt, so its force is more than twice the total weight."
+   ]
+  },
+  {
+   "id": "p-20",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math",
+    "transfer"
+   ],
+   "min": 4,
+   "review": [
+    "fy5-2"
+   ],
+   "figure": "fy5-2/kyltti",
+   "nimi": "Wire force on a sign",
+   "kysymys": "In the figure a $12\\,\\text{kg}$ sign hangs from the end of a horizontal rod that is attached to a wall with a hinge. A wire runs from the end of the rod obliquely up to the wall at the angle shown. The mass of the rod is neglected. Calculate the force of the wire.",
+   "answer": 235.44,
+   "unit": "N",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 117.72,
+     "feedback": "You took the force of the wire to be the weight of the sign. The wire is slanted, and only its component perpendicular to the rod, $T\\sin 30.0^\\circ$, gives a moment."
+    },
+    {
+     "value": 135.93,
+     "feedback": "You used the cosine instead of the sine. The angle between the rod and the wire is $30.0^\\circ$, so the component perpendicular to the rod is $T\\sin 30.0^\\circ$."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the figure:** The length of the rod is $1.20\\,\\text{m}$ and the angle between the wire and the rod is $30.0^\\circ$. The weight of the sign, $G = 12 \\cdot 9.81\\,\\text{N} = 117.7\\,\\text{N}$, acts at the end of the rod.",
+    "**Principle and solving symbolically:** Choose the hinge as the axis. The component of the wire force perpendicular to the rod is $T\\sin 30.0^\\circ$, and both forces have the arm $L$. So $T\\sin 30.0^\\circ \\cdot L = G \\cdot L$, giving $T = \\dfrac{G}{\\sin 30.0^\\circ}$. The length $L$ cancels.",
+    "**Substitution:** $T = \\dfrac{117.7\\,\\text{N}}{\\sin 30.0^\\circ} = \\dfrac{117.7\\,\\text{N}}{0.500} = 235\\,\\text{N}$.",
+    "**Reasonableness:** The wire is slanted at a low angle, so it has to pull much harder than the weight of the sign. The result is twice the weight of the sign."
+   ]
+  },
+  {
+   "id": "p-21",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math",
+    "graph"
+   ],
+   "min": 4,
+   "review": [
+    "fy5-2"
+   ],
+   "figure": "fy5-2/hylly",
+   "nimi": "Tipping angle of a shelf",
+   "kysymys": "In the figure a bookshelf is tilted forwards so that it rests only on its front edge $P$ and is at the limit of tipping: the vertical through the centre of mass passes through the edge $P$. The depth of the shelf is $d = 0.400\\,\\text{m}$ and its height $h = 1.80\\,\\text{m}$. Calculate the angle $\\alpha$.",
+   "answer": 12.5288,
+   "unit": "°",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 77.47,
+     "feedback": "You calculated $\\arctan(h/d)$, which is the other angle of the triangle. The angle $\\alpha$ is opposite the side $d/2$, so its tangent is $d/h$."
+    },
+    {
+     "value": 6.34,
+     "feedback": "You used half of the base, $d/2$, but the whole height $h$. The centre of mass is also halfway up, so both sides are halves."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the figure:** The centre of mass is in the middle of the rectangle. The sides of the right triangle are $\\dfrac{d}{2} = 0.200\\,\\text{m}$ and $\\dfrac{h}{2} = 0.900\\,\\text{m}$, and the angle $\\alpha$ is opposite the side $\\dfrac{d}{2}$.",
+    "**Principle and solving symbolically:** At the limit of tipping the line of action of the weight passes through the edge $P$. Then $\\tan\\alpha = \\dfrac{d/2}{h/2} = \\dfrac{d}{h}$, so $\\alpha = \\arctan\\dfrac{d}{h}$.",
+    "**Substitution:** $\\alpha = \\arctan\\dfrac{0.400\\,\\text{m}}{1.80\\,\\text{m}} = 12.5^\\circ$.",
+    "**Reasonableness:** The shelf is narrow and tall, so it can only be tilted a little. The angle is small, $\\alpha \\approx 13^\\circ$."
+   ]
+  },
+  {
+   "id": "p-22",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 5,
+   "review": [
+    "fy5-4"
+   ],
+   "figure": "fy5-4/kuvaaja-b",
+   "nimi": "Radius of a curve from a graph",
+   "kysymys": "The graph shows the friction force needed by a $1200\\,\\text{kg}$ car in a level circular curve as a function of the orbital speed. Calculate the radius of the curve.",
+   "answer": 60.0,
+   "unit": "m",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 3.0,
+     "feedback": "You used the speed without squaring it: $r = \\dfrac{mv}{F}$. The normal acceleration is $v^2/r$, so $v^2$ is needed."
+    },
+    {
+     "value": 60000.0,
+     "feedback": "You put the force in kilonewtons ($8.0$) instead of newtons. Use $F = 8000\\,\\text{N}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the graph:** At $v = 20\\,\\text{m/s}$ the friction force is $F = 8.0\\,\\text{kN} = 8000\\,\\text{N}$.",
+    "**Principle and solving symbolically:** Friction is the net force, so $F = ma_\\text{n} = \\dfrac{mv^2}{r}$ and $r = \\dfrac{mv^2}{F}$.",
+    "**Substitution:** $r = \\dfrac{1200\\,\\text{kg} \\cdot (20\\,\\text{m/s})^2}{8000\\,\\text{N}} = 60\\,\\text{m}$.",
+    "**Reasonableness:** The normal acceleration is $\\dfrac{8000\\,\\text{N}}{1200\\,\\text{kg}} \\approx 6.7\\,\\text{m/s}^2$, and $\\dfrac{(20\\,\\text{m/s})^2}{60\\,\\text{m}} \\approx 6.7\\,\\text{m/s}^2$ agrees."
+   ]
+  },
+  {
+   "id": "p-23",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "transfer"
+   ],
+   "min": 5,
+   "review": [
+    "fy5-6",
+    "fy5-3"
+   ],
+   "figure": "fy5-6/vr",
+   "nimi": "Orbital period of the space station",
+   "kysymys": "The graph shows the orbital speed of a circular orbit as a function of the distance measured from the centre of the Earth. The distance of the International Space Station from the centre of the Earth is $6790\\,\\text{km}$. Read the speed of the station from the graph and calculate its orbital period in minutes.",
+   "answer": 92.947,
+   "unit": "min",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 14.79,
+     "feedback": "You forgot to multiply by $2\\pi$ and calculated $T = \\dfrac{r}{v}$. The distance of one revolution is $2\\pi r$."
+    },
+    {
+     "value": 87.21,
+     "feedback": "You used the radius of the Earth, $6371\\,\\text{km}$, instead of the radius of the orbit. The orbit of the station is higher, so the radius is $6790\\,\\text{km}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the graph:** At $r = 6790\\,\\text{km}$ the orbital speed of the ISS is $v = 7.65\\,\\text{km/s}$.",
+    "**Principle and solving symbolically:** In one revolution the station travels the distance $2\\pi r$ at the orbital speed $v$, so $T = \\dfrac{2\\pi r}{v}$.",
+    "**Substitution:** $T = \\dfrac{2\\pi \\cdot 6790\\,\\text{km}}{7.65\\,\\text{km/s}} = 5577\\,\\text{s} = 93.0\\,\\text{min}$.",
+    "**Reasonableness:** The ISS orbits the Earth about $15.5$ times a day, so one revolution lasts about $93$ minutes."
+   ]
+  },
+  {
+   "id": "p-24",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 4,
+   "review": [
+    "fy5-3",
+    "fy5-4"
+   ],
+   "nimi": "Acceleration at the rim of a carousel",
+   "kysymys": "A child at the rim of a carousel is $2.5\\,\\text{m}$ from the axis of rotation. The carousel makes one revolution in $3.0\\,\\text{s}$. Calculate the normal acceleration of the child.",
+   "answer": 10.966,
+   "unit": "m/s²",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 32.9,
+     "feedback": "You did not square the period: $a_\\text{n} = \\dfrac{4\\pi^2 r}{T}$. The speed $v = 2\\pi r/T$ is squared, so $T$ is squared too."
+    },
+    {
+     "value": 0.2778,
+     "feedback": "You left out the $2\\pi$ in the orbital speed and used $v = r/T$. The distance of one revolution is the circumference $2\\pi r$."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $r = 2.5\\,\\text{m}$ and $T = 3.0\\,\\text{s}$; $a_\\text{n}$ is asked.",
+    "**Principle and solving symbolically:** The orbital speed is $v = \\dfrac{2\\pi r}{T}$ and the normal acceleration $a_\\text{n} = \\dfrac{v^2}{r}$. Combining, $a_\\text{n} = \\dfrac{4\\pi^2 r}{T^2}$.",
+    "**Substitution:** $v = \\dfrac{2\\pi \\cdot 2.5\\,\\text{m}}{3.0\\,\\text{s}} = 5.24\\,\\text{m/s}$ and $a_\\text{n} = \\dfrac{(5.24\\,\\text{m/s})^2}{2.5\\,\\text{m}} = 11\\,\\text{m/s}^2$.",
+    "**Reasonableness:** The acceleration is a little larger than $g$. A three-second revolution at a radius of $2.5\\,\\text{m}$ is fairly fast, so this fits."
+   ]
+  },
+  {
+   "id": "p-25",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math",
+    "transfer"
+   ],
+   "min": 5,
+   "review": [
+    "fy5-6"
+   ],
+   "nimi": "Orbital period of a satellite",
+   "kysymys": "A satellite orbits the Earth in a circular orbit at an altitude of $1500\\,\\text{km}$ above the surface. The radius of the Earth is $6371\\,\\text{km}$ and its mass is $5.97 \\cdot 10^{24}\\,\\text{kg}$. The gravitational constant is $\\gamma = 6.674 \\cdot 10^{-11}\\,\\text{N}\\cdot\\text{m}^2/\\text{kg}^2$. Calculate the orbital period of the satellite in minutes.",
+   "answer": 115.849,
+   "unit": "min",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 9.638,
+     "feedback": "You used the altitude $1500\\,\\text{km}$ alone as the radius of the orbit. The radius is measured from the centre of the Earth: $r = R + h$."
+    },
+    {
+     "value": 6951.0,
+     "feedback": "You left the answer in seconds. The period is $6951\\,\\text{s}$, and the question asks for minutes: divide by $60$."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $h = 1500\\,\\text{km}$, $R = 6371\\,\\text{km}$ and $M = 5.97 \\cdot 10^{24}\\,\\text{kg}$; $T$ is asked. The radius of the orbit is $r = R + h = 7871\\,\\text{km} = 7.871 \\cdot 10^{6}\\,\\text{m}$.",
+    "**Principle and solving symbolically:** Gravity gives the normal acceleration: $v = \\sqrt{\\dfrac{\\gamma M}{r}}$. In one revolution the distance $2\\pi r$ is travelled, so $T = \\dfrac{2\\pi r}{v}$.",
+    "**Substitution:** $v = \\sqrt{\\dfrac{6.674 \\cdot 10^{-11} \\cdot 5.97 \\cdot 10^{24}}{7.871 \\cdot 10^{6}}}\\,\\text{m/s} = 7115\\,\\text{m/s}$ and $T = \\dfrac{2\\pi \\cdot 7.871 \\cdot 10^{6}\\,\\text{m}}{7115\\,\\text{m/s}} = 6951\\,\\text{s} = 116\\,\\text{min}$.",
+    "**Reasonableness:** The ISS orbits lower and its period is about $93\\,\\text{min}$. Higher up the period is longer, so $116\\,\\text{min}$ is reasonable."
+   ]
+  },
+  {
+   "id": "p-26",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 3,
+   "review": [
+    "fy5-2"
+   ],
+   "nimi": "Why does the tall box tip over?",
+   "kysymys": "Two boxes with the same base width and the same uniform structure are placed on the same slope, and friction prevents sliding. The tall box tips over and the short one does not. What explains the difference?",
+   "choices": [
+    {
+     "text": "A greater weight acts on the tall box.",
+     "feedback": "The weight does not decide. Tipping is decided by the position of the line of action of the weight relative to the base, not by the size of the weight."
+    },
+    {
+     "text": "The friction on the tall box is smaller.",
+     "feedback": "Friction prevents sliding for both. Tipping is rotation, and it is decided by moments, not by friction."
+    },
+    {
+     "text": "The tall box slides down the slope faster.",
+     "feedback": "Sliding is prevented by friction, so the box does not slide. The difference arises from rotation."
+    },
+    {
+     "text": "The centre of mass of the tall box is higher, so the line of action of the weight passes outside the lower edge of the base and the weight turns the box in the tipping direction.",
+     "correct": true,
+     "feedback": "Correct. When the line of action of the weight passes outside the base, the support forces cannot produce an opposing moment."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** A box tips when the line of action of the weight passes outside the tipping edge. Then the weight turns the box and the support forces have no moment to cancel it.",
+    "**Conclusion:** In the tall box the centre of mass is higher, so the line of action moves outside the base more easily. That is why the tall box tips on the same slope."
+   ]
+  },
+  {
+   "id": "p-27",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "transfer"
+   ],
+   "min": 3,
+   "review": [
+    "fy5-3",
+    "fy5-4"
+   ],
+   "nimi": "Water drops in a spin cycle",
+   "kysymys": "In the spin cycle of a washing machine the clothes press against the wall of the rotating drum and water leaves through holes in the wall. Why does the water fly out through the holes?",
+   "choices": [
+    {
+     "text": "The drum can give the water a curving force only where the wall is. At a hole there is no force, so the drop continues straight along the tangent and flies out.",
+     "correct": true,
+     "feedback": "Correct. Staying on a circular path needs a force towards the centre. In the hole there is none, so the drop continues straight without a circular path."
+    },
+    {
+     "text": "The centrifugal force pushes the water through the holes.",
+     "feedback": "No special force pushes the water out. The drop continues straight when the wall no longer turns it."
+    },
+    {
+     "text": "The water falls down to the bottom of the drum because of gravity.",
+     "feedback": "Gravity pulls the water down, but in a fast spin the forces perpendicular to the wall are much greater. The water leaves sideways, not through the bottom."
+    },
+    {
+     "text": "The wall of the drum pushes the water out through the hole.",
+     "feedback": "The wall pushes the water towards the centre of the drum, not outwards. The water that gets out is what the wall cannot turn."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** A body staying on a circular path needs a force towards the centre all the time. If the force is missing, the body continues straight along the tangent.",
+    "**Conclusion:** The clothes and the water need the force pushed by the wall of the drum. At a hole the wall does not push the drop, so it continues straight and flies out."
+   ]
+  },
+  {
+   "id": "p-28",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "communication",
+    "concept"
+   ],
+   "min": 3,
+   "review": [
+    "fy5-6"
+   ],
+   "nimi": "A satellite moves to a higher orbit",
+   "kysymys": "A satellite orbits the Earth in a circular orbit. It is moved to a higher circular orbit. How do its orbital speed and period change?",
+   "choices": [
+    {
+     "text": "The orbital speed increases and the period gets shorter, because the satellite is freer.",
+     "feedback": "The formula $v = \\sqrt{\\gamma M/r}$ gives a smaller speed at a greater radius. Distance does not free the satellite from gravity."
+    },
+    {
+     "text": "The orbital speed does not change, because the mass of the satellite does not affect it.",
+     "feedback": "The mass does not matter, but the radius does: $v = \\sqrt{\\gamma M/r}$ depends on the radius $r$ of the orbit."
+    },
+    {
+     "text": "The orbital speed decreases and the period gets longer.",
+     "correct": true,
+     "feedback": "Correct. At a greater radius $v = \\sqrt{\\gamma M/r}$ is smaller and the distance $2\\pi r$ is longer, so $T = 2\\pi r/v$ increases."
+    },
+    {
+     "text": "The orbital speed decreases but the period does not change.",
+     "feedback": "The period $T = 2\\pi r/v$ increases, because the distance gets longer and the speed smaller. Both changes lengthen the time."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** Gravity bends the path: $v = \\sqrt{\\dfrac{\\gamma M}{r}}$ and $T = \\dfrac{2\\pi r}{v}$. The mass of the satellite cancels.",
+    "**Conclusion:** When $r$ increases, $v$ decreases and the distance $2\\pi r$ increases. So $T$ increases."
+   ]
+  }
+ ]
+}
