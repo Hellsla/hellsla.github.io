@@ -1957,6 +1957,8 @@ main.kr-team{max-width:68rem}
 .kr-team :is(p,ul,ol){max-width:44rem}
 .kr-team .kr-stage-index,.kr-team .kr-cards,.kr-team .kr-ahjo,.kr-team .kr-roles,.kr-team .kr-stage-grid,.kr-team .kr-two,.kr-team .kr-quick ol,.kr-team .kr-phases{max-width:none}
 .kr-nav{margin-top:1rem}
+/* 75.C5a: a link on its own line in a list (related pages, sources) is a target of at least 24 px (WCAG 2.2 SC 2.5.8); only the English unit pages (TSC) carry .kr-en */
+.kr-en .kr-sec ul:not([class])>li>a:not([class]){display:inline-block;min-height:24px;padding-block:2px;box-sizing:border-box}
 .kr-head{padding-bottom:.75rem;border-bottom:4px solid var(--kr-pink)}
 .kr-head h1{margin:.1rem 0 .4rem;font-size:clamp(1.6rem,1.25rem + 1.4vw,2.35rem);line-height:1.15}
 .kr-head .lead{margin:0}
