@@ -13,6 +13,9 @@ In a browser:
   - the page text is Finnish and English (the language button), no name in the examples ("Opiskelija 1", "Student 1")
   - keyboard: the Space key on the Spin button spins (the timer shortcut must not take it), Tab reaches every control
   - real (slowing) animation ends on the winner shown; with prefers-reduced-motion it ends at once
+  - a class list pasted from the school's student system (made-up names only) becomes "Etunimi S": surname first, hyphen stays
+    in the word, one word as it is, caps normalised, row number / link / class dropped, plain names untouched, confirmation fi/en,
+    nothing stored or sent
   - 390 px wide: the card fits the screen, the buttons are at least 40 px high, nothing sticks out
 Exit status 1 on any failure."""
 import os, pathlib, sys
@@ -194,6 +197,65 @@ with sync_playwright() as pw:
         check(not any(n in v for n in SECRET) and "Testinimi" not in v, f"no name in {k}")
     check(reqs == [], "no network request was made: " + ", ".join(reqs[:3]))
     check(not errs, "no page errors in names mode: " + "; ".join(errs))
+    ctx.close()
+
+
+    # ---- a class list pasted from the school's student system (made-up names only) ----
+    ctx, page, reqs, errs = open_page(br, reduced=True)
+    open_wheel(page)
+    page.click("#wheelTabNames")
+    reqs.clear()
+    ROSTER = "\n".join([
+        "1\t[Esimerkki Opiskelija](https://example.invalid/students/1)\t[26-1X](https://example.invalid/classes/1)\t",
+        "2\t[Al-Esimerkki Testi Henkilö](https://example.invalid/students/2)\t[26-1X](https://example.invalid/classes/1)\t",
+        "",
+        "3\t[VERSAALI ANNA-MARIA](https://example.invalid/students/3)\t[26-1X](https://example.invalid/classes/1)\t",
+        "4\t[Yksinimi](https://example.invalid/students/4)\t[26-1X](https://example.invalid/classes/1)\t",
+        "5\tTesti Henkilö\t26-1X",
+        "[Ääkkönen Ötökkä](https://example.invalid/students/5)",
+        "Pelkkä Nimi"])
+    got = page.evaluate("t => window.kiviruukkiWheel.parseRoster(t)", ROSTER)
+    check(got == ["Opiskelija E", "Testi A", "Anna-Maria V", "Yksinimi", "Henkilö T", "Ötökkä Ä", "Pelkkä Nimi"], f"parseRoster: Etunimi + sukunimen alkukirjain, hyphen, caps, one word, tab form, plain line ({got})")
+    check(not any(("http" in g or "26-1X" in g or g[0].isdigit()) for g in got), "no URL, class or row number in the names")
+    page.evaluate("""t => { const dt = new DataTransfer(); dt.setData('text', t);
+      document.getElementById('wheelNames').dispatchEvent(new ClipboardEvent('paste', {clipboardData: dt, bubbles: true, cancelable: true})); }""", ROSTER)
+    lines = page.input_value("#wheelNames").split("\n")
+    check(lines == got, f"the paste fills the field with the short names ({lines})")
+    check(page.locator("#wheelSvg .wheel-seg[data-i]").count() == 7, "the wheel has one slice per pasted name")
+    note = page.inner_text("#wheelPasteNote")
+    check(note == "7 nimeä lisätty, muodossa Etunimi S", f"confirmation in Finnish ({note!r})")
+    page.click("#langBtn")
+    check(page.inner_text("#wheelPasteNote") == "7 names added, as First name S", "confirmation in English")
+    check("paste a class list" in page.inner_text("#wheelNamesPane"), "hint in English")
+    page.click("#langBtn")
+    check("luokkalistan" in page.inner_text("#wheelNamesPane"), "hint in Finnish")
+    # a plain name (or a plain list) pastes unchanged
+    page.click("#wheelClearNames")
+    check(page.inner_text("#wheelPasteNote") == "", "the confirmation is gone after Tyhjennä lista")
+    page.evaluate("""() => { const dt = new DataTransfer(); dt.setData('text', 'Esimerkki Opiskelija');
+      const ta = document.getElementById('wheelNames'); const ev = new ClipboardEvent('paste', {clipboardData: dt, bubbles: true, cancelable: true});
+      window.__plainPrevented = !ta.dispatchEvent(ev); }""")
+    check(page.evaluate("window.__plainPrevented") is False, "a plain pasted name is left to the browser (not converted)")
+    # pasting into the middle of a list keeps the lines apart
+    page.fill("#wheelNames", "Eka Rivi\nToka Rivi")
+    page.evaluate("""t => { const ta = document.getElementById('wheelNames'); ta.focus(); ta.setSelectionRange(8, 8);
+      const dt = new DataTransfer(); dt.setData('text', t);
+      ta.dispatchEvent(new ClipboardEvent('paste', {clipboardData: dt, bubbles: true, cancelable: true})); }""", "1\t[Testi Henkilö](https://example.invalid/s/9)\t[26-1X](https://example.invalid/c/1)\t")
+    check(page.input_value("#wheelNames").split("\n") == ["Eka Rivi", "Henkilö T", "Toka Rivi"], "pasted at the end of a line: its own line, the others stay")
+    # typing clears the confirmation
+    page.type("#wheelNames", "x")
+    check(page.inner_text("#wheelPasteNote") == "", "typing clears the confirmation")
+    # nothing kept, nothing sent
+    held = page.evaluate("() => JSON.stringify([{...localStorage}, {...sessionStorage}, document.cookie])")
+    check(not any(w in held for w in ("Esimerkki", "Opiskelija", "Henkilö", "Versaali", "VERSAALI", "example.invalid", "26-1X")), "no pasted name, link or class in localStorage, sessionStorage or cookies")
+    check(reqs == [], "no network request after the paste")
+    check(not errs, "no page errors in the paste test: " + "; ".join(errs))
+    if SHOTS:
+        page.click("#wheelClearNames")
+        page.evaluate("""t => { const dt = new DataTransfer(); dt.setData('text', t);
+          document.getElementById('wheelNames').dispatchEvent(new ClipboardEvent('paste', {clipboardData: dt, bubbles: true, cancelable: true})); }""", ROSTER)
+        os.makedirs(SHOTS, exist_ok=True)
+        page.screenshot(path=os.path.join(SHOTS, "onnenpyora-1280-luokkalista.png"))
     ctx.close()
 
     # ---- real animation, keyboard -------------------------------------------
