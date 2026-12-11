@@ -847,6 +847,10 @@
     const unlock = lockBoxes(boxesIn(box), 'locked_try');
     form.addEventListener('fl:attempt', unlock);
   });
+  document.querySelectorAll('.activity.bank-choice').forEach((task) => {   // a bank task of choices (work queue 69.7): its solution opens after Vastaa, like a number task's after Tarkista
+    const unlock = lockBoxes(boxesIn(task), 'locked_try');
+    task.addEventListener('fl:attempt', unlock);
+  });
   document.querySelectorAll('[data-written]').forEach((task) => {
     const unlock = lockBoxes(boxesIn(task), 'locked_done');
     task.addEventListener('fl:written', () => { unlock(); attempt(task, 'done', 'done'); }, { once: true });

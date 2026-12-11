@@ -21,7 +21,7 @@
    module's work file (padstore.js work(): "…:fy9-…"), so Tallenna työ tiedostoon and Avaa tallennettu työ carry it. */
 (() => {
   const KEY = 'ruukkilabra:fy9-valmentaja', MAX_LOG = 3000, MAX_CHARS = 1500000;
-  const unit = (location.pathname.match(/(?:^|\/)(fy9-[a-z0-9]+(?:-[a-z0-9]+)*?)(?:\.html)?$/) || [])[1];
+  const unit = (location.pathname.match(/(?:^|\/)(fy9-[a-z0-9]+(?:-[a-z0-9]+)*?)(?:\.html)?$/) || [])[1]?.replace(/-pankki$/, '');   // <unit>-pankki.html is the unit's task bank page (work queue 69.7): the same unit
   const TASK = '#exercises li[id], section.practice-task[id], .activity[id]';
   const LONG = /^fy9-[a-z0-9-]+-s\d+$/;
   const isRow = (r) => Array.isArray(r) && r.length === 8 && typeof r[0] === 'string' && typeof r[1] === 'string' && (r[2] === 'a' || r[2] === 's')

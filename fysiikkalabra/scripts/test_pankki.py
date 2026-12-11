@@ -151,6 +151,7 @@ expect("the options of a choice are counted", d[1]["options"] == 3 and "options"
 h = P.content_hash(UNIT)
 for n in ("science", "pedagogy", "visual"): (rv / f"{n}.md").write_text(f"VERDICT: PASS\nCONTENT-HASH: {h}\n", encoding="utf-8")
 pub = {u: set(["fi", "en", "fi-easy"]) for u in FY9}
+P.PAGES = False
 fi = V.build("fi", pub)
 expect("a reviewed bank is not in the index while its page is not built (PAGES False): no link to a missing page", not any(t.get("new") for t in fi["tasks"]))
 P.PAGES = True
@@ -169,6 +170,31 @@ P.ROOT = REAL_ROOT
 expect("the real project's check passes", V.check() == [], V.check())
 src = (HERE / "pankki.py").read_text()
 expect("the bank code never touches the network", "urllib" not in src and "requests" not in src and "socket" not in src)
+
+# ---- part 6: the pages <unit>-pankki.html (work queue 69.7) ----------------------------------------------------------------------------
+expect("the pages are on: the coach's index takes a reviewed bank", P.PAGES is True)
+import re
+SITE = REAL_ROOT / ("site" if (REAL_ROOT / "site" / "fy9-voimat.html").is_file() else "preview")
+if (SITE / "fy9-voimat.html").is_file():
+    for lang in V.languages():
+        base = SITE if lang == i18n.SOURCE else SITE / lang
+        pub = [t for t in V.build(lang)["tasks"] if t.get("new")]
+        want = {u for u in P.units_with_bank() if P.status(u)["state"] == "reviewed" and u in {x["id"] for x in V.build(lang)["units"]}}
+        have = {f.name[:-len("-pankki.html")] for f in base.glob("fy9-*-pankki.html")}
+        expect(f"{lang}: a page for every reviewed bank of a published unit and for no other", have == want, (sorted(have), sorted(want)))
+        dead = []
+        for t in pub:                      # no dead link: the href of every bank task lands on its card, and the card's key is the index's key
+            page, _, frag = t["href"].partition("#")
+            f = base / page
+            if not f.is_file() or f'id="{frag}"' not in f.read_text(encoding="utf-8"): dead.append(t["href"])
+        expect(f"{lang}: every bank task of the index has its page and anchor", not dead and len(pub) == sum(len(P.load(u, lang)["tehtavat"]) for u in want), dead[:5])
+        for u in sorted(want):
+            html = (base / f"{u}-pankki.html").read_text(encoding="utf-8")
+            n = len(P.load(u, lang)["tehtavat"])
+            expect(f"{lang}/{u}: the page holds the bank's {n} cards, each with its own anchor", len(re.findall(r'<div class="activity act-(?:choice|numeric) task-card', html)) == n)
+            expect(f"{lang}/{u}: no draft notice, the coach script and the unit's own link", 'class="notice"' not in html and "valmentaja.js" in html and f'href="{u}.html"' in html)
+else:
+    print("skip  the built pages are not there (python scripts/build.py first)")
 
 print("\n" + ("FAILED: " + ", ".join(failures) if failures else "all passed"))
 sys.exit(1 if failures else 0)
