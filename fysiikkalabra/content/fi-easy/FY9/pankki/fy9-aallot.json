@@ -391,7 +391,7 @@
         "fy5-11"
       ],
       "nimi": "Ääni oviaukon takana",
-      "kysymys": "Huoneessa soi musiikki. Kuuntelija seisoo oven sivulla seinän takana. Ovi on $0{,}90\\,\\text{m}$ leveä, ja äänen nopeus on $343\\,\\text{m/s}$. Kumpi leviää voimakkaammin oven läpi huoneen sivuille: matala ääni ($100\\,\text{Hz}$) vai korkea ääni ($4000\\,\text{Hz}$)?",
+      "kysymys": "Huoneessa soi musiikki. Kuuntelija seisoo oven sivulla seinän takana. Ovi on $0{,}90\\,\\text{m}$ leveä, ja äänen nopeus on $343\\,\\text{m/s}$. Kumpi leviää voimakkaammin oven läpi huoneen sivuille: matala ääni ($100\\,\\text{Hz}$) vai korkea ääni ($4000\\,\\text{Hz}$)?",
       "choices": [
         {
           "text": "Korkea ääni $4000\\,\\text{Hz}$, koska korkea ääni on voimakkaampi.",

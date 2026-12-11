@@ -391,7 +391,7 @@
         "fy5-11"
       ],
       "nimi": "Sound behind a doorway",
-      "kysymys": "Music is playing in a room, and a listener stands next to the door behind the wall. The doorway is $0.90\\,\\text{m}$ wide and the speed of sound is $343\\,\\text{m/s}$. Which spreads more strongly through the opening: the bass note ($100\\,\text{Hz}$) or the treble note ($4000\\,\text{Hz}$)?",
+      "kysymys": "Music is playing in a room, and a listener stands next to the door behind the wall. The doorway is $0.90\\,\\text{m}$ wide and the speed of sound is $343\\,\\text{m/s}$. Which spreads more strongly through the opening: the bass note ($100\\,\\text{Hz}$) or the treble note ($4000\\,\\text{Hz}$)?",
       "choices": [
         {
           "text": "The treble note of $4000\\,\\text{Hz}$, because a high sound is stronger.",
