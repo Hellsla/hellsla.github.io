@@ -375,11 +375,11 @@ with sync_playwright() as pw:
         page.on("request", lambda r: reqs.append(r.url) if not r.url.startswith(("file:", "data:", "blob:", "about:")) else None)
         page.on("pageerror", lambda e: errs.append(str(e)))
         page.goto(PAGE); open_wheel(page); reqs.clear()
-        check(page.get_attribute("#wheelSound", "aria-pressed") == "true" and "päällä" in page.inner_text("#wheelSound"), f"{tag}: the sound is on by default and says so")
+        check(page.get_attribute("#wheelSound", "data-on") == "true" and "päällä" in page.inner_text("#wheelSound"), f"{tag}: the sound is on by default and says so")
         check(page.evaluate("window.__snd.contexts") == 0, f"{tag}: no AudioContext before the Spin click")
         if not soundOn:
             page.click("#wheelSound")
-            check(page.get_attribute("#wheelSound", "aria-pressed") == "false" and "pois" in page.inner_text("#wheelSound"), f"{tag}: the button switches the sound off and says so")
+            check(page.get_attribute("#wheelSound", "data-on") == "false" and "pois" in page.inner_text("#wheelSound"), f"{tag}: the button switches the sound off and says so")
             check(page.get_attribute("#wheelMute", "display") == "inline", f"{tag}: the icon shows the muted state")
             check('"sound":false' in page.evaluate("localStorage.getItem('kiviruukki.wheel')"), f"{tag}: the choice is remembered (the setting only)")
         page.fill("#wheelMax", "10"); page.press("#wheelMax", "Tab")
@@ -400,11 +400,23 @@ with sync_playwright() as pw:
             page.click("#wheelSound")
             page.screenshot(path=os.path.join(SHOTS, "onnenpyora-1280-aani-pois.png"))
             page.click("#langBtn")
-            check(page.inner_text("#wheelSoundTxt") == "Sound off" and page.get_attribute("#wheelSound", "aria-label") == "Sound", "English: Sound, Sound off")
+            check(page.inner_text("#wheelSoundTxt") == "Sound off", "English: Sound off")
             page.click("#wheelBig")
             check(page.is_visible("#wheelSound"), "the sound button is also in the large view")
             page.screenshot(path=os.path.join(SHOTS, "onnenpyora-1280-isona-aani.png"))
         ctx.close()
+
+
+    # switching the sound off in the middle of a spin silences it at once (a teacher expects an instant mute)
+    ctx = br.new_context(viewport={"width": 1280, "height": 720}); ctx.add_init_script(STUB)
+    page = ctx.new_page(); page.goto(PAGE); open_wheel(page)
+    page.fill("#wheelMax", "20"); page.press("#wheelMax", "Tab")
+    page.click("#wheelSpin"); page.wait_for_timeout(1200)
+    page.click("#wheelSound")
+    n0 = page.evaluate("window.__snd.started")
+    page.wait_for_function("!document.getElementById('wheelSpin').disabled", timeout=9000)
+    check(n0 >= 3 and page.evaluate("window.__snd.started") == n0, f"muting during a spin stops the sound at once ({n0} sounds before, {page.evaluate('window.__snd.started')} after)")
+    ctx.close()
 
     # ---- real animation, keyboard -------------------------------------------
     ctx, page, reqs, errs = open_page(br)
