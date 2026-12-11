@@ -2015,7 +2015,8 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       const r = el.result; r.style.fontSize = '';
       if (!r.classList.contains('fit') || !r.offsetParent) return;
       let px = parseFloat(getComputedStyle(r).fontSize);
-      const floor = el.card.classList.contains('wheel-big') ? 16 : 24; // on the large view (projector, not scrollable by the class) a very long question may go smaller rather than be cut
+      const small = Math.min(el.card.clientWidth, el.card.clientHeight) < 480; // a phone: the screen itself is small, the question may go smaller still
+      const floor = el.card.classList.contains('wheel-big') ? (small ? 12 : 16) : 24; // on the large view (projector, not scrollable by the class) a very long question may go smaller rather than be cut
       while (px > floor && r.scrollHeight > r.clientHeight + 1){ px = Math.max(floor, px - 2); r.style.fontSize = px + 'px'; }
       moreCue();
     }
