@@ -596,7 +596,7 @@
   const showOne = () => {
     if (!one) return;
     const body = one.querySelector('.coach-one-body'), res = nextOne(index, d, t, { goal: st.goal, courses: st.courses, skip: skipped });
-    if (res.diag || !res.rec) { one.hidden = true; body.replaceChildren(); return; }
+    if (res.diag || !res.rec) { if (skipped.length && !res.diag) { body.replaceChildren(); return; } one.hidden = true; body.replaceChildren(); return; }
     const r = res.rec, tk = r.task, n = res.done + 1, M = RUNG;
     const head = el('p', 'coach-one-head'), bar = el('div', 'coach-one-bar'), fill = el('i');
     fill.style.width = Math.min(100, Math.round(res.done / M * 100)) + '%'; bar.setAttribute('aria-hidden', 'true'); bar.append(fill);
@@ -605,9 +605,9 @@
     card.append(lab, el('h3', '', named(tk)), el('p', 'coach-why', reason(r.reason)));
     const acts = el('div', 'coach-one-acts'), skip = el('button', 'coach-skip', T.skip); skip.type = 'button';
     const go = el('a', 'coach-go', T.one_go); go.href = tk.href;
-    skip.addEventListener('click', () => { skipped.push(tk.id); showOne(); const f = one.querySelector('.coach-skip') || one.querySelector('.coach-go'); if (f) f.focus(); });
+    skip.addEventListener('click', () => { skipped.push(tk.id); showOne(); const f = one.querySelector('.coach-skip') || one.querySelector('h2'); if (f) { if (f.tagName === 'H2') { f.tabIndex = -1; one.hidden = false; } f.focus(); } });
     acts.append(skip, go);
-    body.replaceChildren(head, bar, card, acts); body.setAttribute('aria-live', 'polite');
+    body.replaceChildren(head, bar, card, acts);
     one.hidden = false;
   };
   // (69.3) the difficulty ladder of one topic: three tiers, a rung is five right at the first attempt; every tier can be opened at any time
@@ -617,7 +617,7 @@
     if (!ladderUnit || !units.some((u) => u.id === ladderUnit)) ladderUnit = (nextOne(index, d, t, { goal: st.goal, courses: st.courses }).rec || { task: { unit: units[0].id } }).task.unit;
     if (!units.some((u) => u.id === ladderUnit)) ladderUnit = units[0].id;
     const box = el('div', 'coach-ladder'), sel2 = el('select', 'coach-ladder-unit'), list = el('ol', 'coach-ladder-list');
-    sel2.setAttribute('aria-labelledby', 'coach-heat-h');
+    sel2.id = 'coach-ladder-unit'; sel2.setAttribute('aria-labelledby', 'coach-heat-h coach-ladder-unit');
     for (const u of units) { const o = el('option', '', unitLabel(u.id)); o.value = u.id; if (u.id === ladderUnit) o.selected = true; sel2.append(o); }
     const draw = () => {
       const lad = ladder(d.log, index, ladderUnit), rows = [];
@@ -627,7 +627,7 @@
         for (let i = 0; i < RUNG; i++) dots.append(el('b', i < x.dots ? 'f' : ''));
         const txt = fmt(T.right_n, { n: x.dots, m: RUNG }), cnt = el('span', 'coach-rung-n', txt);
         const a = el('a', 'coach-go', x.tier === lad.cur ? T.cont : T.one_go); a.href = x.next.href;
-        a.setAttribute('aria-label', a.textContent + ' · ' + T['tier_' + x.tier]);
+        a.setAttribute('aria-label', a.textContent + ' · ' + unitLabel(ladderUnit) + ' · ' + T['tier_' + x.tier]);
         if (x.tier === lad.cur) li.setAttribute('aria-current', 'true');
         li.append(h, dots, cnt, el('span', 'coach-rung-t', count(x.total)), a); rows.push(li);
       }

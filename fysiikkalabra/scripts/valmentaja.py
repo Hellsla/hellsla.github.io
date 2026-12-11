@@ -266,7 +266,7 @@ def page_body(T, index, course_page, lang=None, mini=None):
             f'<noscript><p class="notice" role="note">{T("coach.nojs")}</p></noscript>'
             f'<section aria-labelledby="coach-next-h"><h2 id="coach-next-h">{T("coach.next")}</h2><div id="coach-recs"></div>'
             f'<p class="coach-free"><a href="yo-sekoitin.html">{T("coach.free")}</a> · <a href="{course_page}">{T("site.back_to_course", course="FY9")}</a></p></section>'
-            f'<section class="coach-one" id="coach-one" aria-labelledby="coach-one-h" hidden><h2 id="coach-one-h">{T("coach.one_h")}</h2><div class="coach-one-body"></div></section>'
+            f'<section class="coach-one" id="coach-one" aria-labelledby="coach-one-h" hidden><h2 id="coach-one-h">{T("coach.one_h")}</h2><div class="coach-one-body" aria-live="polite"></div></section>'
             f'<section class="coach-heat" id="coach-heat" aria-labelledby="coach-heat-h" hidden><h2 id="coach-heat-h">{T("coach.heat_h")}</h2><div class="coach-heat-body"></div></section>'
             f'<details class="coach-set" id="coach-set" hidden><summary>{T("coach.goal_h")}</summary><div class="coach-set-body"></div></details>'
             f'<details class="coach-areas" id="coach-areas" hidden><summary>{T("coach.areas")}</summary><div class="coach-areas-body"></div></details>'
