@@ -22,6 +22,11 @@ SIZE_EXCEPTIONS = {"fy3-1", "fy3-9"}
 # Overlaps at 1366×650 are reported and do not fail the run: 10 px text does not fit 384 px in fy3-6, fy3-8, fy4-5, fy6-11,
 # fy7-14, fy8-10 and fy8-16. PR 2-3 widen the picture to about 520 px; the check becomes blocking there (OVERLAP_BLOCKS).
 OVERLAP_BLOCKS = False
+# DOM-only simulations (coordinator on the teacher's authority, B 366, 2026-12-10): the interactive timeline of TSC lesson 1
+# (assets/sims/transatlantic/space-timeline/) is made of buttons, photographs and credit lines, with no canvas on purpose
+# (a canvas would not be reachable by keyboard or screen reader); it has no picture text to measure. Every other page with a
+# simulation still needs its canvas.
+NO_CANVAS = {"transatlantic-lesson-1"}
 
 JS = """() => {
   const c = document.querySelector('#sim-root canvas'); if (!c) return {err: 'no canvas'};
@@ -56,6 +61,7 @@ with sync_playwright() as pw:
         except Exception: pass
         page.wait_for_timeout(1500)
         r = page.evaluate(JS); page.close()
+        if r.get("err") == "no canvas" and f.stem in NO_CANVAS: r = {"width": 0, "labels": [], "bad": [], "dom_only": True}
         bad = list(errors) + ([r["err"]] if "err" in r else [])
         if "err" not in r:
             small = sorted({(l["t"], round(l["px"], 1)) for l in r["labels"] if l["px"] < MIN_PX}, key=lambda x: x[1])
@@ -65,6 +71,7 @@ with sync_playwright() as pw:
             bad += outside + ([] if f.stem in SIZE_EXCEPTIONS else sizes) + (overlaps if OVERLAP_BLOCKS else [])
             notes = (["named exception, not failed: " + x for x in sizes] if f.stem in SIZE_EXCEPTIONS else []) + (["not failed: " + x for x in overlaps] if not OVERLAP_BLOCKS else [])
             note = f"{len(r['labels'])} labels, picture {r['width']} px, smallest {min([l['px'] for l in r['labels']] or [0]):.1f} px"
+            if r.get("dom_only"): note = "DOM-only simulation (no canvas, named exception)"
         else: note, notes = "", []
         print(("PASS " if not bad else "FAIL ") + key + (" " + note if note else ""))
         for x in bad + notes: print("     " + x)
