@@ -1305,6 +1305,56 @@ def build_units(lang, out, unit_pub):
         print("built", uid, f"({st['state']})")
 
 
+def pankki_card(t, md):
+    """One bank task (scripts/pankki.py) as a task card of the page <unit>-pankki.html (work queue 69.7): the same renderers as a unit's own short
+    tasks (inquiry.choice_html, inquiry.numeric_html), so the checks, the feedback, the "Yritä ensin" lock and the evidence log work as there.
+    The card's id is the task's id in the bank (p-N); the coach's key is <unit>#<id> (templates/valmentaja.js)."""
+    chunks = mathlayout.STEP_RE.split("\n\n".join(t["ratkaisu"]).strip())   # mathlayout.solution_md, but every step's long chains are rows of a calculation, whatever its label (the bank's steps are named Periaate, Muunnos, Päätelmä …), and a shorter relation too, as in a hint box: a phone shows no scrolled formula
+    smd = "\n\n".join(f"<!--step:{chunks[k].strip()}-->\n\n{mathlayout.display_chains(chunks[k + 2].strip(), hint=True)}" for k in range(1, len(chunks), 3))
+    sol = mathlayout.steps_html(md(smd), T("lesson.solution_answer_step"))
+    box = f'<details class="solution"><summary>{T("inquiry.show_solution")}</summary><div class="steps">{sol}</div></details>'
+    a = {"prompt": t["kysymys"], "figure": t.get("figure")}
+    if t["kind"] == "choice":
+        content = inquiry.choice_html(dict(a, choices=t["choices"]), md, "pankki", t["id"]) + box
+    else:
+        content = re.sub(r'<details class="solution">.*</details>', lambda _: box, inquiry.numeric_html(dict(a, answer=t["answer"], unit=t["unit"], tolerance=t["tolerance"], mistakes=t.get("mistakes", []),
+                         solution="\n\n".join(t["ratkaisu"])), md, t["id"]), count=1, flags=re.S)   # the solution is read for the shown answer's precision (answers_shown), and shown in the bank's own layout
+    meta = f'{T("coach.tier_" + str(t["tier"]))} · {T("coach.min", n="{n}").replace("{n}", str(t["min"]))}'
+    return (f'<div class="activity act-{"choice" if t["kind"] == "choice" else "numeric"} task-card{" bank-choice" if t["kind"] == "choice" else ""}" id="{esc(t["id"])}" data-type="{t["kind"] if t["kind"] == "choice" else "numeric"}" data-tier="{t["tier"]}">'
+            f'<h3>{md(t["nimi"]).replace("<p>", "").replace("</p>", "").strip()} <span class="pts">{meta}</span></h3>{content}</div>')
+
+
+def build_pankki(lang, out, unit_pub):
+    """The pages of the reviewed task banks, <unit>-pankki.html (work queue 69.7; plan docs/audits/2026-12-08-fy9-tehtavapankki-suunnitelma.md): every
+    task of the unit's bank (content/<lang>/FY9/pankki/<unit>.json, scripts/pankki.py) as a card with an anchor #p-N, which the coach's index, the heat
+    map, the ladders and the library link to (pankki.PAGES). Only a bank whose three reviews pass is built, in the languages the unit is published in;
+    the index (valmentaja._bank_tasks) takes the same banks, so no link points at a missing page. Returns the page names."""
+    import pankki
+    made = []
+    if not pankki.PAGES or lang not in valmentaja.languages(): return made
+    md = lambda t: nbsp_units(render_md(t))
+    for uid in valmentaja.fy9_units(lang):
+        if (only and only != uid) or lang not in unit_pub.get(uid, ()) or uid not in pankki.units_with_bank() or pankki.status(uid)["state"] != "reviewed": continue
+        d = units.load(uid, lang); data = pankki.load(uid, lang)
+        cards = []
+        for t in data["tehtavat"]:
+            cards.append(pankki_card(t, md))
+            if t.get("figure"): copy_pics(uid, [json.dumps({"figure": t["figure"]})])
+        name = f"{uid}-pankki.html"; code = d["course"]
+        body = (f'<header class="practice-head"><span class="eyebrow ch-no">{esc(code)} · {T("site.chapter_n", n=units.number(uid))}</span><h1>{esc(d["title"])}</h1>'
+                f'<p class="kt-abitti"><a href="{uid}.html">{esc(d["title"])}</a></p></header>'
+                f'<section class="stage bank-stage" id="pankki">{"".join(cards)}</section>')
+        html = (texts(tpl).replace("{{title}}", esc(f'{d["title"]} · {T("coach.heat_h")}')).replace("{{course}}", code).replace("{{notice}}", "")
+                .replace("{{strings}}", strings_block(None)).replace("{{back_to_course}}", esc(T("site.back_to_course", course=code)))
+                .replace("{{toc}}", "").replace("{{main}}", f'<article id="teoria" class="inquiry practice bank-page" data-course="{code.lower()}">{body}</article>')
+                .replace("{{scripts}}", '<script src="inquiry.js"></script>' + f'<script src="valmentaja.js" data-t="{valmentaja.unit_json(T)}"></script>')
+                .replace("{{description}}", esc(d["description"])).replace("{{url}}", URL + name)
+                .replace("{{languages}}", languages_nav(name) if len(unit_pub[uid]) > 1 else ""))
+        (out / name).write_text(rebase(html))
+        made.append(name); print("built", name)
+    return made
+
+
 def build_language(lang):
     """Every lesson, course page and the front page of one language into OUTS[lang]."""
     global UP, URL, COURSES
@@ -1618,6 +1668,7 @@ def build_language(lang):
             if ul == lang: print(f"note: {ul}/{u}.html waits for {units.load(u, ul)['course']} in content/{ul}/local-courses.json"); continue
         unit_pub.setdefault(u, set()).add(ul)
     if lang in units.languages(): build_units(lang, out, unit_pub)
+    pankki_built = build_pankki(lang, out, unit_pub) if lang in units.languages() else []   # the task banks' pages (work queue 69.7); before the library reads which pages exist
     local = local_courses.load(lang)
     local_rows = ""; kr_built = []; lt_built = []
     ahjo_data = ahjo.load(lang)
@@ -1903,7 +1954,7 @@ def build_language(lang):
                 removed.append(lid if lang == i18n.SOURCE else f"{lang}/{lid}")
                 print(f"{'::warning::' if os.environ.get('GITHUB_ACTIONS') else 'WARNING:'} {old_page.relative_to(LIVE)} is on the live site but its reviews are not current ({why}); this build removes it")
     pre = out.relative_to(SITE).as_posix() + "/" if out != SITE else ""
-    expected.extend(pre + n for n in ["index.html", ABOUT] + ([PRIVACY] if priv_md else []) + ([luvut.PAGE] if luvut_built else []) + ([TEACHER_PAGE] if teacher_built else []) + ([concept_cards.APP] if concept_cards.modules(concept_cards.data_lang(lang)) else []) + ([reading_tips.PAGE] if reading_tips.SOURCE.is_file() else []) + ([media_tips.PAGE] if media_tips.source_exists() else []) + [booklets.PAGE, STUDY_PAGE] + ([korjaukset.PAGE] if korjaukset.enabled(T) else []) + ahjo_built + kr_built + lt_built + jk_built + [f"{c}.html" for c, _ in modules] + [f"{c}.html" for c in local] + [f"{i}.html" for i in built_ids] + [f"{i}.html" for i in inv_built] + [f"{g}.html" for g in guide_built] + [practice.page_name(c) for c in practice_built] + [practice.page_name(c + practice.EXAM) for c in exam_built] + [rutiini_sivu.page_name(c) for c in rutiini_built] + mixer_built
+    expected.extend(pre + n for n in ["index.html", ABOUT] + ([PRIVACY] if priv_md else []) + ([luvut.PAGE] if luvut_built else []) + ([TEACHER_PAGE] if teacher_built else []) + ([concept_cards.APP] if concept_cards.modules(concept_cards.data_lang(lang)) else []) + ([reading_tips.PAGE] if reading_tips.SOURCE.is_file() else []) + ([media_tips.PAGE] if media_tips.source_exists() else []) + [booklets.PAGE, STUDY_PAGE] + ([korjaukset.PAGE] if korjaukset.enabled(T) else []) + ahjo_built + kr_built + lt_built + jk_built + [f"{c}.html" for c, _ in modules] + [f"{c}.html" for c in local] + [f"{i}.html" for i in built_ids] + [f"{i}.html" for i in inv_built] + [f"{g}.html" for g in guide_built] + [practice.page_name(c) for c in practice_built] + [practice.page_name(c + practice.EXAM) for c in exam_built] + [rutiini_sivu.page_name(c) for c in rutiini_built] + mixer_built + pankki_built
                     + [f"{u}.html" for u, ls in unit_pub.items() if lang in ls and not only])
     if SITE.name == "site.tmp" and lang in units.languages():   # a unit that lost its reviews leaves the site only with a warning
         for u in units.ids(lang):

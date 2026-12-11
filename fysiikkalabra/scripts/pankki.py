@@ -41,9 +41,10 @@ ID_RE = re.compile(r"p-[1-9]\d*")
 FIG_RE = re.compile(r"[a-z0-9]+-[a-z0-9]+/[a-z0-9-]+")
 
 
-# No page of the bank exists yet (no build step writes <unit>-pankki.html): a reviewed bank stays out of the coach's index, so that no
-# recommendation, heat map pack or library row links to a missing page. Set True in the pull request that builds the pages (work queue 69.7).
-PAGES = False
+# The pages <unit>-pankki.html are built (build.py build_pankki, work queue 69.7) for every reviewed bank, and only for those: the coach's index takes
+# a reviewed bank only while this is True, so that no recommendation, heat map pack or library row links to a missing page. False takes the
+# banks out of the index and the pages out of the site together.
+PAGES = True
 
 
 def base(lang, root=None):
