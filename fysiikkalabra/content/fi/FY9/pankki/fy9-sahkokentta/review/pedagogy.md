@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 9e97680776d0bf7b
+CONTENT-HASH: 81a276e991c1aec8
 
 Kierros 1. Pankki (28 tehtävää, fi, fi-easy, en) on tasoiltaan sopiva: taso 1 (p-1…p-18) on yhden kaavan, kuvaajan luvun tai käsitteen rutiinia alle kahdessa minuutissa, taso 2 (p-19…p-28) vaatii usean vaiheen (kuvaajan luku + Coulombin laki, energiaperiaate, kapasitanssi + permittiivisyys, askeljännite, latausenergia -> kantama) tai perustellun päättelyn (p-26…p-28). Aiheet (varaus, kenttä, potentiaali, kondensaattori, LED, sähköturvallisuus) jakautuvat hyvin. Virhearvot ovat tyypillisiä ja täsmällisiä (yksikkö, 1/2 puuttuu, neliö puuttuu, A vs. sivu, erotus vs. summa); lukuarvot ja virhearvot tarkistettu (p-1, 9, 12, 19, 20, 21, 22, 23, 24). Palautteet nimeävät virheen ja opettavat. fi-easy on lyhytlauseista ja tasoltaan sama, en luonteva; vastaukset, oikeat vaihtoehdot ja virhearvot ovat kolmessa kielessä samat.
 
@@ -13,3 +13,5 @@ Kierros 1. Pankki (28 tehtävää, fi, fi-easy, en) on tasoiltaan sopiva: taso 1
 - p-15, p-18, p-19: teksti antaa jo kuvan lukuarvot tai tulkinnan, joten kuva ei ole välttämätön; jätä arvot kuvaan.
 - Taso 2: p-26, p-27, p-28 ovat kaikki käsitteellisiä valintoja; yksi niistä voisi sisältää luvun.
 - p-13 virhepalaute 2: "verrannollinen luvun 1/d ... kanssa" on kömpelö; "verrannollinen suureeseen 1/d".
+
+Kierros 2. Muutokset tarkistettu kolmessa kielessä (fi, fi-easy, en). p-21: sijoitus 2,125 nF ja 25,5 nC täsmäävät nyt ratkaisussa, ja järkevyysrivi on selkeämpi; opetus ehjä. p-27: "täyttää välin kokonaan" poistaa epäselvyyden eristeen paikasta ja johtaa silti vasta päättelyyn (jännite pienenee), ei paljasta vastausta; ratkaisun "3,0 · C" on selkeämpi kuin "3,0 C". p-26: "proton" korjattu muotoon "protoni" (fi, fi-easy). fi-easy ja en vastaavat fi-versiota sisällöltään, vastaukset ja virhearvot samat. Ei uusia Blocking-löydöksiä; kierroksen 1 Polish-kohdat jäävät valinnaisiksi.
