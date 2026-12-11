@@ -339,12 +339,12 @@
    ],
    "figure": "fy1-4/pick-polyline",
    "nimi": "Murtoviiva",
-   "kysymys": "Kuvassa kuusi mittauspistettä on yhdistetty murtoviivalla. Mallin mukaan suureiden pitäisi riippua toisistaan lineaarisesti. Miksi murtoviiva ei ole oikea tapa esittää mittausta?",
+   "kysymys": "Mallin mukaan kuvan suureiden pitäisi riippua toisistaan lineaarisesti. Mikä kuvan esitystavassa on vialla?",
    "choices": [
     {
-     "text": "Pisteiden lomaan sovitetaan yksi suora, koska pisteiden poikkeamat suorasta johtuvat mittausvirheistä.",
+     "text": "Pisteet on yhdistetty murtoviivalla. Lineaariselle mallille sovitetaan pisteiden lomaan yksi suora, koska pisteiden poikkeamat suorasta johtuvat mittausvirheistä.",
      "correct": true,
-     "feedback": "Oikein. Kun malli on lineaarinen, sovitetaan yksi suora pisteiden lomaan. Murtoviiva seuraisi myös mittausvirheitä."
+     "feedback": "Oikein. Murtoviiva seuraisi myös mittausvirheitä. Kun malli on lineaarinen, pisteiden lomaan sovitetaan yksi suora."
     },
     {
      "text": "Pisteet pitäisi yhdistää kaarella.",
@@ -377,29 +377,29 @@
    ],
    "figure": "fy1-4/pick-centre",
    "nimi": "Suora pisteiden lomaan",
-   "kysymys": "Kuvassa suora kulkee kuuden mittauspisteen joukon keskeltä, ja pisteitä on suoran molemmin puolin. Onko suora kelvollinen sovitus, vaikka se ei kulje yhdenkään mittauspisteen kautta?",
+   "kysymys": "Kuvassa on kuusi hajallaan olevaa mittauspistettä ja niiden joukkoon piirretty suora. Onko suora kelvollinen sovitus?",
    "choices": [
     {
-     "text": "Ei, suoran pitää kulkea ainakin kahden mittauspisteen kautta.",
-     "feedback": "Sovitettu suora ei ole mikään mittauspisteiden yhdysviiva. Se kulkee pisteiden lomassa, eikä sen tarvitse osua yhteenkään pisteeseen."
+     "text": "Ei: suoran pitää kulkea jokaisen mittauspisteen kautta.",
+     "feedback": "Hajallaan olevat pisteet eivät mahdu yhdelle suoralle. Sovitettu suora kulkee pisteiden lomassa, eikä se kulje jokaisen pisteen kautta."
     },
     {
-     "text": "On: suora sovitetaan pisteiden lomaan, eikä sen tarvitse kulkea yhdenkään mittauspisteen kautta.",
+     "text": "On: suora kulkee pisteiden joukon keskeltä, ja pisteitä on sen molemmin puolin.",
      "correct": true,
      "feedback": "Oikein. Hyvä sovitus kulkee pisteiden lomassa niin, että pisteitä on sen molemmin puolin."
     },
     {
-     "text": "Ei, suoran pitää aina kulkea origon kautta.",
+     "text": "Ei: suoran pitää kulkea origon kautta, vaikka malli ei sitä vaadi.",
      "feedback": "Origon kautta suoran pitää kulkea vain, jos malli sitä vaatii. Sovitus tehdään aineiston mukaan."
     },
     {
-     "text": "Ei, suoran pitää kulkea ensimmäisen ja viimeisen pisteen kautta.",
+     "text": "Ei: suoran pitää kulkea ensimmäisen ja viimeisen pisteen kautta.",
      "feedback": "Päätepisteet ovat mittauspisteitä muiden joukossa, ja niiden virhe vääristäisi suoraa. Suora sovitetaan koko aineistoon."
     }
    ],
    "ratkaisu": [
-    "**Periaate:** Sovitettu suora kuvaa koko aineistoa. Sen molemmin puolin on suunnilleen yhtä paljon pisteitä.",
-    "**Päätelmä:** Kuvan suora kulkee pisteiden joukon keskeltä, joten se on kelvollinen sovitus."
+    "**Periaate:** Sovitettu suora kuvaa koko aineistoa. Sen molemmin puolin on pisteitä, eikä sen tarvitse osua jokaiseen pisteeseen.",
+    "**Päätelmä:** Kuvan suora kulkee pisteiden joukon keskeltä ja pisteitä on sen molemmin puolin, joten se on kelvollinen sovitus."
    ]
   },
   {
@@ -558,8 +558,8 @@
     "fy1-3"
    ],
    "nimi": "Vaa'an nollakohta",
-   "kysymys": "Keittiövaaka näyttää tyhjänä $1{,}2\\,\\text{g}$. Kun pannulle laitetaan rautakappale, vaaka näyttää $48{,}7\\,\\text{g}$. Laske kappaleen massa.",
-   "answer": 47.5,
+   "kysymys": "Keittiövaaka näyttää tyhjänä $3{,}2\\,\\text{g}$. Kun pannulle laitetaan rautakappale, vaaka näyttää $48{,}7\\,\\text{g}$. Laske kappaleen massa.",
+   "answer": 45.5,
    "unit": "g",
    "tolerance": 0.005,
    "mistakes": [
@@ -568,14 +568,14 @@
      "feedback": "Se on vaa'an lukema. Se sisältää tyhjän vaa'an virheen, joten vähennä nollalukema."
     },
     {
-     "value": 49.9,
+     "value": 51.9,
      "feedback": "Lisäsit nollalukeman. Vaaka näytti tyhjänä liikaa, joten nollalukema pitää vähentää."
     }
    ],
    "ratkaisu": [
-    "**Annettu ja kysytty:** nollalukema $1{,}2\\,\\text{g}$ ja lukema kappaleen kanssa $48{,}7\\,\\text{g}$; kysytään kappaleen massa.",
+    "**Annettu ja kysytty:** nollalukema $3{,}2\\,\\text{g}$ ja lukema kappaleen kanssa $48{,}7\\,\\text{g}$; kysytään kappaleen massa.",
     "**Periaate:** Vaa'an nollakohta on väärin, mikä on systemaattinen virhe. Se korjataan vähentämällä nollalukema lukemasta: $m = m_\\text{lukema} - m_0$.",
-    "**Sijoitus:** $m = 48{,}7\\,\\text{g} - 1{,}2\\,\\text{g} = 47{,}5\\,\\text{g}$.",
+    "**Sijoitus:** $m = 48{,}7\\,\\text{g} - 3{,}2\\,\\text{g} = 45{,}5\\,\\text{g}$.",
     "**Järkevyys:** Korjattu massa on pienempi kuin lukema, koska vaaka näytti tyhjänäkin liikaa."
    ]
   },
@@ -710,8 +710,8 @@
      "feedback": "Tämä on tiheys yksikössä $\\text{g/cm}^3$. Muunna se: $1\\,\\text{g/cm}^3 = 1000\\,\\text{kg/m}^3$."
     },
     {
-     "value": 79,
-     "feedback": "Olet jakanut massan grammoina tilavuudella $\\text{ml}$ lukematta pinnan nousua: tilavuus on lopputilavuus miinus alkutilavuus."
+     "value": 1580,
+     "feedback": "Käytit tilavuutena koko lopputilavuutta $50\\,\\text{ml}$. Kappaleen tilavuus on veden pinnan nousu: lopputilavuus miinus alkutilavuus."
     }
    ],
    "ratkaisu": [
@@ -735,7 +735,7 @@
    ],
    "figure": "fy1-7/gold-bar",
    "nimi": "Kultaharkon massa",
-   "kysymys": "Kuvan kultaharkon mitat ovat $10{,}0\\,\\text{cm}$, $5{,}0\\,\\text{cm}$ ja $2{,}0\\,\\text{cm}$. Kullan tiheys on $19{,}3\\,\\text{g/cm}^3$. Laske harkon massa kilogrammoina.",
+   "kysymys": "Kullan tiheys on $19{,}3\\,\\text{g/cm}^3$. Laske kuvan kultaharkon massa kilogrammoina.",
    "answer": 1.93,
    "unit": "kg",
    "tolerance": 0.02,
@@ -745,12 +745,12 @@
      "feedback": "Tämä on massa grammoina. Kysyttiin kilogrammoja: jaa tuhannella."
     },
     {
-     "value": 193,
-     "feedback": "Käytit tilavuutena arvoa $10\\,\\text{cm}^3$. Tilavuus on kolmen särmän tulo."
+     "value": 0.193,
+     "feedback": "Käytit tilavuutena arvoa $10\\,\\text{cm}^3$. Tilavuus on kaikkien kolmen särmän tulo."
     }
    ],
    "ratkaisu": [
-    "**Annettu ja kysytty:** harkon särmät, tiheys $\\rho = 19{,}3\\,\\text{g/cm}^3$; kysytään massa $m$ yksikössä $\\text{kg}$.",
+    "**Annettu ja kysytty:** harkon särmät luetaan kuvasta ($10{,}0\\,\\text{cm}$, $5{,}0\\,\\text{cm}$ ja $2{,}0\\,\\text{cm}$), tiheys $\\rho = 19{,}3\\,\\text{g/cm}^3$; kysytään massa $m$ yksikössä $\\text{kg}$.",
     "**Periaate:** $m = \\rho V$ ja suorakulmaisen särmiön tilavuus on $V = abc$.",
     "**Sijoitus:** $V = 10{,}0\\,\\text{cm} \\cdot 5{,}0\\,\\text{cm} \\cdot 2{,}0\\,\\text{cm} = 100\\,\\text{cm}^3$ ja $m = 19{,}3\\,\\text{g/cm}^3 \\cdot 100\\,\\text{cm}^3 = 1930\\,\\text{g} = 1{,}93\\,\\text{kg}$.",
     "**Järkevyys:** Kulta on hyvin tiheää, joten kämmenen kokoinen harkko painaa noin kaksi kilogrammaa."
@@ -790,8 +790,8 @@
     }
    ],
    "ratkaisu": [
-    "**Lukeminen:** suoran kulmakerroin saadaan kaukana toisistaan olevista kohdista: $k \\approx \\dfrac{2{,}9\\,\\text{m} - 0{,}6\\,\\text{m}}{6\\,\\text{s} - 1\\,\\text{s}} \\approx 0{,}46\\,\\text{m/s}$. Pisteisiin sovitetun suoran kulmakerroin on noin $0{,}48\\,\\text{m/s}$.",
-    "**Sijoitus:** $s(9\\,\\text{s}) \\approx 0{,}48\\,\\text{m/s} \\cdot 9\\,\\text{s} \\approx 4{,}4\\,\\text{m}$.",
+    "**Lukeminen:** aika lasketaan liikkeen alusta, joten sovitettu suora kulkee origon kautta: $s = kt$. Suora kulkee pisteiden lomassa lähellä pistettä $(6\\,\\text{s};\\ 2{,}9\\,\\text{m})$, joten $k \\approx \\dfrac{2{,}9\\,\\text{m}}{6\\,\\text{s}} \\approx 0{,}48\\,\\text{m/s}$.",
+    "**Sijoitus:** $s(9\\,\\text{s}) = kt \\approx 0{,}48\\,\\text{m/s} \\cdot 9\\,\\text{s} \\approx 4{,}4\\,\\text{m}$ (arvio, tarkkuus noin $\\pm 0{,}2\\,\\text{m}$).",
     "**Huomio:** Tulos on mallin ennuste mitatun alueen ulkopuolelle. Se pätee vain, jos liike todella jatkuu samanlaisena."
    ]
   },
@@ -914,7 +914,6 @@
    "review": [
     "fy1-3"
    ],
-   "figure": "fy1-3/paper-stack",
    "nimi": "Paperin paksuus pinosta",
    "kysymys": "Kuvassa on pino kopiopaperia ja viivain. Yhden arkin paksuus on noin $0{,}1\\,\\text{mm}$, mutta viivaimen asteikkoväli on $1\\,\\text{mm}$. Miten arkin paksuus kannattaa mitata?",
    "choices": [
@@ -928,7 +927,7 @@
      "feedback": "Viivaimen epävarmuus on noin $0{,}5\\,\\text{mm}$, joka on moninkertainen arkin paksuuteen verrattuna. Yhden arkin mittaus ei onnistu."
     },
     {
-     "text": "Mitataan yksi arkki viidesti ja lasketaan keskiarvo.",
+     "text": "Mitataan yksi arkki viisi kertaa ja lasketaan keskiarvo.",
      "feedback": "Toisto ei auta, jos asteikkoväli on suurempi kuin mitattava suure. Epävarmuus ei pienene toistolla vaan suuremmalla mitattavalla suureella."
     },
     {
