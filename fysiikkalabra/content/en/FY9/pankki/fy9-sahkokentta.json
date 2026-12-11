@@ -1,0 +1,1014 @@
+{
+ "v": 1,
+ "tehtavat": [
+  {
+   "id": "p-1",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-10"
+   ],
+   "nimi": "Charge moved in rubbing",
+   "kysymys": "A plastic rod is rubbed with a wool cloth, and $2.5 \\cdot 10^{12}$ electrons move onto the rod. Calculate the magnitude of the rod's charge in nanocoulombs.",
+   "answer": 400.5,
+   "unit": "nC",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 0.4005,
+     "feedback": "You gave the answer in microcoulombs. Since $1\\,\\mu\\text{C} = 1000\\,\\text{nC}$, the charge is $400.5\\,\\text{nC}$."
+    },
+    {
+     "value": 4.005e-07,
+     "feedback": "Your answer is in coulombs. Convert it to nanocoulombs: $1\\,\\text{C} = 10^{9}\\,\\text{nC}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $n = 2.5 \\cdot 10^{12}$ and $e = 1.602 \\cdot 10^{-19}\\,\\text{C}$; the magnitude of the charge $Q$ is asked.",
+    "**Principle:** A charge is a multiple of the elementary charge: $Q = ne$.",
+    "**Substitution:** $Q = 2.5 \\cdot 10^{12} \\cdot 1.602 \\cdot 10^{-19}\\,\\text{C} = 4.0 \\cdot 10^{-7}\\,\\text{C} = 400\\,\\text{nC}$.",
+    "**Reasonableness:** Charges produced by rubbing are of the order of nanocoulombs. The rod is negative because it has too many electrons."
+   ]
+  },
+  {
+   "id": "p-2",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-10"
+   ],
+   "nimi": "Balloon and wool sweater",
+   "kysymys": "A balloon is rubbed against a wool sweater, and the balloon is left with a negative charge. What happened in the rubbing?",
+   "choices": [
+    {
+     "text": "Protons moved from the balloon to the sweater.",
+     "feedback": "Protons are bound in atomic nuclei and do not move in rubbing. The negative charge comes from electrons."
+    },
+    {
+     "text": "The rubbing created new electrons in the balloon.",
+     "feedback": "Charge is neither created nor destroyed. Electrons only move from one place to another, and the total charge is conserved."
+    },
+    {
+     "text": "Electrons moved from the sweater to the balloon.",
+     "correct": true,
+     "feedback": "Correct. Only electrons move from one body to another. The balloon gains extra electrons, and the sweater is left short of electrons, so it is positive."
+    },
+    {
+     "text": "Electrons moved from the balloon to the sweater.",
+     "feedback": "Then the balloon would lose electrons and be positive. A negative balloon has extra electrons."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** In a solid only electrons can move from one body to another. A body is negative when it has extra electrons.",
+    "**Conclusion:** The balloon is negative, so electrons moved onto it from the sweater. The sweater was left positive."
+   ]
+  },
+  {
+   "id": "p-3",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy6-10"
+   ],
+   "figure": "fy6-10/check-graph",
+   "nimi": "Force at twice the distance",
+   "kysymys": "The figure shows the electric force between two identical small spheres as a function of distance. Read the force at the distance $4.0\\,\\text{cm}$ and use it to calculate the force at the distance $8.0\\,\\text{cm}$.",
+   "answer": 1.265,
+   "unit": "mN",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 2.53,
+     "feedback": "You halved the force. The Coulomb force is inversely proportional to the square of the distance, not to the distance: twice the distance gives a quarter."
+    },
+    {
+     "value": 20.24,
+     "feedback": "You multiplied the force by four. When the distance grows the force decreases, so it is divided by four."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the figure:** At the distance $r_1 = 4.0\\,\\text{cm}$ the force is $F_1 = 5.06\\,\\text{mN}$.",
+    "**Principle:** In Coulomb's law $F = k\\dfrac{Q_1 Q_2}{r^2}$ the force is inversely proportional to the square of the distance. The distance doubles, so $F_2 = \\dfrac{F_1}{2^2}$.",
+    "**Substitution:** $F_2 = \\dfrac{5.06\\,\\text{mN}}{4} = 1.27\\,\\text{mN}$.",
+    "**Reasonableness:** According to the figure the force is $1.00\\,\\text{mN}$ at $9.0\\,\\text{cm}$. The distance $8.0\\,\\text{cm}$ is a little smaller, so the force is a little larger, $1.27\\,\\text{mN}$."
+   ]
+  },
+  {
+   "id": "p-4",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "graph"
+   ],
+   "min": 2,
+   "review": [
+    "fy6-10"
+   ],
+   "figure": "fy6-10/ex-pari",
+   "nimi": "Which pair has the larger charges?",
+   "kysymys": "The figure shows the force between two pairs of charges, A and B, as a function of distance. The sphere size and surroundings are the same. What can be concluded from the figure?",
+   "choices": [
+    {
+     "text": "The product of pair A is larger, because the curve of A starts at a smaller distance than that of B.",
+     "feedback": "Where a curve starts only tells how close the spheres were brought. Charges are compared by the force at the same distance."
+    },
+    {
+     "text": "The product $Q_1 Q_2$ of pair B is larger, because B has the larger force at every distance.",
+     "correct": true,
+     "feedback": "Correct. At the same distance the force is directly proportional to the product $Q_1 Q_2$, so a larger force means a larger product."
+    },
+    {
+     "text": "The pairs have equal charges, because the force of both decreases as the distance grows.",
+     "feedback": "The force always decreases as the distance grows, whatever the charges. The size of the charges shows in how large the force is at the same distance."
+    },
+    {
+     "text": "Nothing about the charges can be concluded, because no values are written.",
+     "feedback": "The force is directly proportional to the product $Q_1 Q_2$. At the same distance a larger force shows a larger product even if the values are unknown."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** By Coulomb's law $F = k\\dfrac{Q_1 Q_2}{r^2}$. At the same distance $r$ the force is directly proportional to the product of the charges.",
+    "**Conclusion:** Curve B is above curve A at every distance where both are drawn. So pair B has the larger product of charges."
+   ]
+  },
+  {
+   "id": "p-5",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-11"
+   ],
+   "nimi": "Force on an electron",
+   "kysymys": "An electric field points to the right. An electron is at rest in the field. In which direction does the field exert a force on it?",
+   "choices": [
+    {
+     "text": "To the right, along the field.",
+     "feedback": "This holds for a positive charge. The electron's charge is negative, so the force turns against the field."
+    },
+    {
+     "text": "There is no force, because the electron is at rest.",
+     "feedback": "The field exerts a force on a charged particle even at rest. This force sets it moving."
+    },
+    {
+     "text": "Perpendicular to the field, up or down.",
+     "feedback": "The electric force is always along the field or opposite to it, never perpendicular."
+    },
+    {
+     "text": "To the left, against the field.",
+     "correct": true,
+     "feedback": "Correct. The force is $\\overline{F} = Q\\overline{E}$. The electron's charge is negative, so the force points against the field."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** The force of the field on a charge is $\\overline{F} = Q\\overline{E}$. On a positive charge it points along the field and on a negative charge against it.",
+    "**Conclusion:** The electron's charge is negative, so the force points against the field, to the left."
+   ]
+  },
+  {
+   "id": "p-6",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy6-11"
+   ],
+   "figure": "fy6-11/fq-graph",
+   "nimi": "Field strength from a measurement",
+   "kysymys": "The figure shows the electric force on a small sphere as a function of its charge, when the sphere is always at the same place between two plates. Read the force at the charge $4.0\\,\\text{nC}$ and calculate the field strength at the sphere.",
+   "answer": 29.75,
+   "unit": "kN/C",
+   "tolerance": 0.05,
+   "mistakes": [
+    {
+     "value": 476.0,
+     "feedback": "You multiplied the force and the charge. The field strength is the force divided by the charge: $E = \\dfrac{F}{Q}$."
+    },
+    {
+     "value": 29750.0,
+     "feedback": "The powers of ten went wrong. Since $\\mu\\text{N}/\\text{nC} = 10^{3}\\,\\text{N/C}$, the result is $29.75\\,\\text{kN/C}$, not $29\\,750\\,\\text{kN/C}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the figure:** At $Q = 4.0\\,\\text{nC}$ the force is $F = 119\\,\\mu\\text{N}$.",
+    "**Principle:** The field strength is the force per charge: $E = \\dfrac{F}{Q}$.",
+    "**Substitution:** $E = \\dfrac{119 \\cdot 10^{-6}\\,\\text{N}}{4.0 \\cdot 10^{-9}\\,\\text{C}} = 2.98 \\cdot 10^{4}\\,\\text{N/C} = 29.8\\,\\text{kN/C}$.",
+    "**Reasonableness:** Another point gives the same: $91\\,\\mu\\text{N}/3.0\\,\\text{nC} \\approx 30\\,\\text{kN/C}$. The points lie on a line through the origin, because the field is the same at the sphere."
+   ]
+  },
+  {
+   "id": "p-7",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "graph"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-11"
+   ],
+   "figure": "fy6-11/abc",
+   "nimi": "The weakest part of the field",
+   "kysymys": "The figure shows the field lines around two plates. The points A and B are between the plates and the point C is outside the right-hand end of the plates. At which point is the electric field weakest?",
+   "choices": [
+    {
+     "text": "At the point A, in the middle between the plates.",
+     "feedback": "Between the plates the lines are parallel and evenly spaced, so the field is uniform. The point A is not the weakest."
+    },
+    {
+     "text": "At the point B, near the positive plate.",
+     "feedback": "In a uniform field the strength is the same everywhere between the plates. The field does not weaken near a plate."
+    },
+    {
+     "text": "At the point C, outside the end of the plates.",
+     "correct": true,
+     "feedback": "Correct. Outside the end of the plates the field lines spread out and bend, so the field is weaker there than between the plates."
+    },
+    {
+     "text": "The field is equally strong at all the points.",
+     "feedback": "Only between the plates is the field the same everywhere. Outside, the lines spread out and the field weakens."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** The density of the field lines shows the field strength: the sparser the lines, the weaker the field. Between the plates the field is uniform.",
+    "**Conclusion:** At A and B the lines are equally dense. At C they are sparser, so the field is weakest at C."
+   ]
+  },
+  {
+   "id": "p-8",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy6-11",
+    "fy6-12"
+   ],
+   "figure": "fy6-12/ex-vgraph",
+   "nimi": "Field from a potential graph",
+   "kysymys": "The figure shows the potential between two plates, with the distance $x$ measured from the negative plate. Calculate the field strength between the plates.",
+   "answer": 5.0,
+   "unit": "kV/m",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 50.0,
+     "feedback": "You did not convert centimetres to metres: $250\\,\\text{V}/5.0\\,\\text{cm} = 50\\,\\text{V/cm}$, which is $5.0\\,\\text{kV/m}$."
+    },
+    {
+     "value": 1250.0,
+     "feedback": "You multiplied the voltage and the distance. In a uniform field $E = \\dfrac{U}{d}$: the voltage is divided by the distance."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the figure:** At the negative plate $x = 0$ the potential is $0\\,\\text{V}$ and at the positive plate $x = 5.0\\,\\text{cm}$ it is $250\\,\\text{V}$. The voltage is $U = 250\\,\\text{V}$ and the distance $d = 0.050\\,\\text{m}$.",
+    "**Principle:** In a uniform electric field $U = Ed$, so $E = \\dfrac{U}{d}$.",
+    "**Substitution:** $E = \\dfrac{250\\,\\text{V}}{0.050\\,\\text{m}} = 5000\\,\\text{V/m} = 5.0\\,\\text{kV/m}$.",
+    "**Reasonableness:** The graph is a straight line, so the field is uniform. The potential rises $50\\,\\text{V}$ for every centimetre, which is $5000\\,\\text{V/m}$."
+   ]
+  },
+  {
+   "id": "p-9",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-12"
+   ],
+   "nimi": "Energy gained by an electron",
+   "kysymys": "An electron accelerates from rest through a voltage of $250\\,\\text{V}$. Calculate the work done by the electric field in joules.",
+   "answer": 4.005e-17,
+   "unit": "J",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 250.0,
+     "feedback": "You gave the energy in electronvolts. Convert to joules: $1\\,\\text{eV} = 1.602 \\cdot 10^{-19}\\,\\text{J}$, so $250\\,\\text{eV} = 4.0 \\cdot 10^{-17}\\,\\text{J}$."
+    },
+    {
+     "value": 6.408e-22,
+     "feedback": "You divided the elementary charge by the voltage. The work is the charge times the voltage: $W = QU$."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $\\lvert Q \\rvert = e = 1.602 \\cdot 10^{-19}\\,\\text{C}$ and $U = 250\\,\\text{V}$; the work $W$ is asked.",
+    "**Principle:** The work done by the electric field is $W = QU$.",
+    "**Substitution:** $W = 1.602 \\cdot 10^{-19}\\,\\text{C} \\cdot 250\\,\\text{V} = 4.0 \\cdot 10^{-17}\\,\\text{J}$.",
+    "**Reasonableness:** The work is $250\\,\\text{eV}$. The number is tiny in joules, but it is a typical energy for an electron."
+   ]
+  },
+  {
+   "id": "p-10",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-12"
+   ],
+   "nimi": "A charge moves along the field",
+   "kysymys": "A positive charge moves in a uniform electric field in the direction of the field. What happens to the electric potential energy of the charge?",
+   "choices": [
+    {
+     "text": "It increases, because the charge moves farther from its starting point.",
+     "feedback": "The distance does not decide, the sign of the field's work does. The field does work on the charge, so the energy decreases."
+    },
+    {
+     "text": "It decreases, because the field does positive work.",
+     "correct": true,
+     "feedback": "Correct. When the field does positive work the potential energy decreases, just like the height energy of a falling ball."
+    },
+    {
+     "text": "It stays the same, because the field is uniform.",
+     "feedback": "Even in a uniform field the energy changes, $\\Delta E_\\text{p} = -QEd$. Only motion perpendicular to the field leaves it unchanged."
+    },
+    {
+     "text": "It depends on the path the charge takes.",
+     "feedback": "The work of the electric field does not depend on the path, only on the start and end points. So the change in energy is the same for every path."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** When the electric field does the work $W$ on a charge, the potential energy changes by $\\Delta E_\\text{p} = -W$.",
+    "**Conclusion:** On a positive charge the force points along the field and the charge moves the same way. The work is positive, so the potential energy decreases."
+   ]
+  },
+  {
+   "id": "p-11",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy6-13"
+   ],
+   "figure": "fy6-13/ex-qu",
+   "nimi": "Capacitance from a graph",
+   "kysymys": "The figure shows the voltage of a capacitor as a function of its charge. Calculate the capacitance of the capacitor.",
+   "answer": 5.0,
+   "unit": "µF",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 0.2,
+     "feedback": "You divided the voltage by the charge. Capacitance is the charge divided by the voltage, $C = \\dfrac{Q}{U}$. The slope $\\dfrac{U}{Q}$ of the graph is its reciprocal."
+    },
+    {
+     "value": 980.0,
+     "feedback": "You multiplied the charge and the voltage. The product $QU$ is of the order of an energy. Capacitance is found by dividing: $C = \\dfrac{Q}{U}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the figure:** The line ends at the point $(70\\,\\mu\\text{C};\\ 14\\,\\text{V})$. So $Q = 70\\,\\mu\\text{C}$ when $U = 14\\,\\text{V}$.",
+    "**Principle:** The charge of a capacitor is $Q = CU$, so $C = \\dfrac{Q}{U}$.",
+    "**Substitution:** $C = \\dfrac{70\\,\\mu\\text{C}}{14\\,\\text{V}} = 5.0\\,\\mu\\text{F}$.",
+    "**Reasonableness:** The line passes through the origin, so $Q$ is proportional to the voltage and the capacitance stays the same. A microfarad is a typical size for an electronics capacitor."
+   ]
+  },
+  {
+   "id": "p-12",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-13"
+   ],
+   "nimi": "Energy of a camera flash",
+   "kysymys": "The capacitor of a camera flash has the capacitance $120\\,\\mu\\text{F}$ and is charged to the voltage $300\\,\\text{V}$. Calculate the energy stored in the capacitor.",
+   "answer": 5.4,
+   "unit": "J",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 10.8,
+     "feedback": "You left out the factor $\\tfrac12$. The energy stored in a capacitor is $\\tfrac12 CU^2$; the other half becomes internal energy of the conductors during charging."
+    },
+    {
+     "value": 0.018,
+     "feedback": "You used the voltage to the first power. The energy is $\\tfrac12 CU^2$, and the voltage is squared."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $C = 120\\,\\mu\\text{F} = 1.20 \\cdot 10^{-4}\\,\\text{F}$ and $U = 300\\,\\text{V}$; the energy $W$ is asked.",
+    "**Principle:** The energy of a capacitor is $W = \\tfrac12 CU^2$.",
+    "**Substitution:** $W = \\tfrac12 \\cdot 1.20 \\cdot 10^{-4}\\,\\text{F} \\cdot (300\\,\\text{V})^2 = 5.4\\,\\text{J}$.",
+    "**Reasonableness:** The energy is a few joules, which is typical for a camera flash. It is released in a very short time."
+   ]
+  },
+  {
+   "id": "p-13",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-13"
+   ],
+   "nimi": "The plate gap doubles",
+   "kysymys": "The gap between the plates of a plate capacitor is doubled. The plate area and the material between them stay the same. What happens to the capacitance?",
+   "choices": [
+    {
+     "text": "The capacitance doubles.",
+     "feedback": "The capacitance would grow if the area doubled. The distance $d$ is in the denominator of the formula."
+    },
+    {
+     "text": "The capacitance falls to a quarter.",
+     "feedback": "The square belongs to Coulomb's law, not to the capacitor formula. The capacitance is proportional to $\\dfrac{1}{d}$, not to $\\dfrac{1}{d^2}$."
+    },
+    {
+     "text": "The capacitance is halved.",
+     "correct": true,
+     "feedback": "Correct. In $C = \\varepsilon_0 \\varepsilon_\\text{r}\\dfrac{A}{d}$ the distance $d$ is in the denominator, so $C$ is inversely proportional to the distance."
+    },
+    {
+     "text": "The capacitance does not change, because the area stays the same.",
+     "feedback": "The capacitance depends on both the area and the distance: $C = \\varepsilon_0 \\varepsilon_\\text{r}\\dfrac{A}{d}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** The capacitance of a plate capacitor is $C = \\varepsilon_0 \\varepsilon_\\text{r}\\dfrac{A}{d}$.",
+    "**Conclusion:** The other quantities stay the same and $d$ doubles, so the new $C$ is $\\dfrac{1}{2}$ of the old one. The capacitance is halved."
+   ]
+  },
+  {
+   "id": "p-14",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy6-14"
+   ],
+   "figure": "fy6-14/ex-kenno",
+   "nimi": "Power of a solar panel",
+   "kysymys": "The figure shows the current of a small solar panel as a function of its voltage, with the light kept the same. Read the current at the voltage $3.0\\,\\text{V}$ and calculate the electric power of the panel.",
+   "answer": 0.6,
+   "unit": "W",
+   "tolerance": 0.05,
+   "mistakes": [
+    {
+     "value": 600.0,
+     "feedback": "You gave the power in milliwatts. Since $600\\,\\text{mW} = 0.60\\,\\text{W}$, the answer is $0.60\\,\\text{W}$."
+    },
+    {
+     "value": 15.0,
+     "feedback": "You divided the voltage by the current. That gives a resistance ($15\\,\\Omega$), not a power. The power is $P = UI$."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the figure:** At $3.0\\,\\text{V}$ the curve is nearly horizontal and the current is about $200\\,\\text{mA} = 0.200\\,\\text{A}$.",
+    "**Principle:** Electric power is the product of voltage and current: $P = UI$.",
+    "**Substitution:** $P = 3.0\\,\\text{V} \\cdot 0.200\\,\\text{A} = 0.60\\,\\text{W}$.",
+    "**Reasonableness:** The extreme values $6.0\\,\\text{V}$ and $0.200\\,\\text{A}$ of the figure would give $1.2\\,\\text{W}$, but they do not occur together. The result is smaller."
+   ]
+  },
+  {
+   "id": "p-15",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "experiment",
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-14"
+   ],
+   "nimi": "The LED does not light",
+   "kysymys": "A student connects an LED and a series resistor to a battery, but the LED does not light. When the student turns the LED around, it lights. What explains the observation?",
+   "choices": [
+    {
+     "text": "The LED was broken at first, and turning it somehow fixed it.",
+     "feedback": "Turning does not repair a broken component. The LED worked all along but was first in the reverse direction."
+    },
+    {
+     "text": "The resistor was connected on the wrong side of the LED, so no current flowed.",
+     "feedback": "In a series circuit the place of the resistor does not matter, since the same current flows through all parts. The cause is the direction of the LED."
+    },
+    {
+     "text": "The battery managed to recharge itself when the LED was turned around.",
+     "feedback": "A battery does not recharge this way. Current can flow only when the LED is in the forward direction."
+    },
+    {
+     "text": "An LED conducts in one direction only, and it was first the wrong way round.",
+     "correct": true,
+     "feedback": "Correct. A diode lets current through in one direction only. The first time the LED was in the reverse direction, so no current flowed."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** A diode and an LED conduct only in the forward direction, when the voltage exceeds the threshold voltage. In the reverse direction the current is zero.",
+    "**Conclusion:** The LED lit only after turning, so it was first in the reverse direction. In the forward direction the anode faces the positive terminal."
+   ]
+  },
+  {
+   "id": "p-16",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-15"
+   ],
+   "nimi": "Current through the body",
+   "kysymys": "A person touches the frame of a faulty appliance with a hand while standing on the ground. The touch voltage is $60\\,\\text{V}$ and the resistance of the current path is $2.0\\,\\text{k}\\Omega$. Calculate the current through the body in milliamperes.",
+   "answer": 30.0,
+   "unit": "mA",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 30000.0,
+     "feedback": "You used $2.0\\,\\Omega$ as the resistance instead of $2000\\,\\Omega$. Convert kilo-ohms to ohms: $2.0\\,\\text{k}\\Omega = 2000\\,\\Omega$."
+    },
+    {
+     "value": 0.0333333,
+     "feedback": "You divided the resistance by the voltage. By Ohm's law the current is $I = \\dfrac{U}{R}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $U = 60\\,\\text{V}$ and $R = 2.0\\,\\text{k}\\Omega = 2000\\,\\Omega$; the current $I$ is asked.",
+    "**Principle:** By Ohm's law $U = RI$, so $I = \\dfrac{U}{R}$.",
+    "**Substitution:** $I = \\dfrac{60\\,\\text{V}}{2000\\,\\Omega} = 0.030\\,\\text{A} = 30\\,\\text{mA}$.",
+    "**Reasonableness:** An alternating current of about $30\\,\\text{mA}$ can already cause muscle cramps. That is why the trip limit of a residual-current device is often $30\\,\\text{mA}$."
+   ]
+  },
+  {
+   "id": "p-17",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-15"
+   ],
+   "figure": "fy6-15/merkki-2",
+   "nimi": "Two nested squares",
+   "kysymys": "The symbol in the figure is on the rating plate of a vacuum cleaner. What does it tell about the appliance?",
+   "choices": [
+    {
+     "text": "The appliance is protection class II: it is double insulated and needs no earthing.",
+     "correct": true,
+     "feedback": "Correct. Two nested squares are the class II symbol. The insulation is doubled, so no earth conductor is needed."
+    },
+    {
+     "text": "The appliance is protection class I and must be connected to an earthed socket.",
+     "feedback": "The class I symbol is an earth symbol in a circle. Two nested squares mean double insulation."
+    },
+    {
+     "text": "The appliance runs on extra-low voltage (class III) and is not plugged into a socket.",
+     "feedback": "The class III symbol is a diamond with the roman numeral III inside. The vacuum cleaner is connected to the mains."
+    },
+    {
+     "text": "The appliance is waterproof, so it can be used in the rain and outdoors.",
+     "feedback": "The symbol does not tell about dust and water resistance. It tells how the appliance protects against electric shock."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** The protection class symbol tells how the appliance protects against electric shock. Class I has an earth symbol, class II two nested squares and class III a diamond with the number III.",
+    "**Conclusion:** The figure shows two nested squares, so the appliance is class II, double insulated. No earthing is needed."
+   ]
+  },
+  {
+   "id": "p-18",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "graph",
+    "concept"
+   ],
+   "min": 2,
+   "review": [
+    "fy6-15"
+   ],
+   "figure": "fy6-15/ex-kuorma",
+   "nimi": "The fuse limit",
+   "kysymys": "The figure shows the total power of the appliances of a kitchen socket group as a function of time. The fuse of the group is $16\\,\\text{A}$ and the voltage $230\\,\\text{V}$. When does the power exceed the power the fuse allows?",
+   "choices": [
+    {
+     "text": "Between $4$ and $16\\,\\text{min}$.",
+     "feedback": "Between $4$ and $10\\,\\text{min}$ the power is $3000\\,\\text{W}$, which is below the limit $3680\\,\\text{W}$."
+    },
+    {
+     "text": "Only between $10$ and $16\\,\\text{min}$.",
+     "correct": true,
+     "feedback": "Correct. The allowed power is $16\\,\\text{A} \\cdot 230\\,\\text{V} = 3680\\,\\text{W}$. Only between $10$ and $16\\,\\text{min}$ is the power $4000\\,\\text{W}$, above the limit."
+    },
+    {
+     "text": "Between $10$ and $16\\,\\text{min}$ and between $24$ and $30\\,\\text{min}$.",
+     "feedback": "Between $24$ and $30\\,\\text{min}$ the power is $3500\\,\\text{W}$, which is below the limit $3680\\,\\text{W}$."
+    },
+    {
+     "text": "Never, because the average power stays below the limit.",
+     "feedback": "The average power is about $2800\\,\\text{W}$, but a fuse reacts to the current at each moment, not to the average. The momentary power exceeds the limit."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** The fuse withstands the current $16\\,\\text{A}$. At the voltage $230\\,\\text{V}$ the allowed power is $P = UI = 230\\,\\text{V} \\cdot 16\\,\\text{A} = 3680\\,\\text{W}$.",
+    "**Conclusion:** From the figure the power is $1000\\,\\text{W}$, $3000\\,\\text{W}$, $4000\\,\\text{W}$, $2000\\,\\text{W}$ and $3500\\,\\text{W}$. Only $4000\\,\\text{W}$ exceeds the limit $3680\\,\\text{W}$, which is between $10$ and $16\\,\\text{min}$."
+   ]
+  },
+  {
+   "id": "p-19",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 4,
+   "review": [
+    "fy6-10"
+   ],
+   "figure": "fy6-10/check-graph",
+   "nimi": "Charge of the spheres from a graph",
+   "kysymys": "The figure shows the force between two identical, equally charged small spheres as a function of the distance between their centres. Read the force at the distance $9.0\\,\\text{cm}$ and calculate the magnitude of the charge of each sphere in nanocoulombs.",
+   "answer": 30.017,
+   "unit": "nC",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 3001.67,
+     "feedback": "You did not convert centimetres to metres. The distance is $0.090\\,\\text{m}$, not $9.0\\,\\text{m}$."
+    },
+    {
+     "value": 949.211,
+     "feedback": "You used $1.00\\,\\text{N}$ as the force. The force in the figure is $1.00\\,\\text{mN} = 1.00 \\cdot 10^{-3}\\,\\text{N}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the figure:** At the distance $r = 9.0\\,\\text{cm} = 0.090\\,\\text{m}$ the force is $F = 1.00\\,\\text{mN} = 1.00 \\cdot 10^{-3}\\,\\text{N}$.",
+    "**Principle and solution in symbols:** The charges are equal, so Coulomb's law is $F = k\\dfrac{Q^2}{r^2}$. Solving for the charge: $Q = r\\sqrt{\\dfrac{F}{k}}$.",
+    "**Substitution:** $Q = 0.090\\,\\text{m} \\cdot \\sqrt{\\dfrac{1.00 \\cdot 10^{-3}\\,\\text{N}}{8.99 \\cdot 10^{9}\\,\\text{N·m}^2/\\text{C}^2}} = 3.0 \\cdot 10^{-8}\\,\\text{C} = 30\\,\\text{nC}$.",
+    "**Reasonableness:** Check: $F = 8.99 \\cdot 10^{9} \\cdot (30 \\cdot 10^{-9})^2 / 0.090^2\\,\\text{N} = 1.0\\,\\text{mN}$. The charge is of the order of nanocoulombs, as in static electrification."
+   ]
+  },
+  {
+   "id": "p-20",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math",
+    "transfer"
+   ],
+   "min": 4,
+   "review": [
+    "fy6-12"
+   ],
+   "nimi": "Speed of an electron beam",
+   "kysymys": "An electron starts from rest and accelerates in an electric field through a voltage of $300\\,\\text{V}$. Calculate the speed of the electron after the voltage. The mass of the electron is $9.109 \\cdot 10^{-31}\\,\\text{kg}$ and gravity is neglected.",
+   "answer": 10272400.0,
+   "unit": "m/s",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 7263680.0,
+     "feedback": "You left out the factor 2. The energy principle is $\\tfrac12 mv^2 = eU$, so $v^2 = \\dfrac{2eU}{m}$."
+    },
+    {
+     "value": 105522000000000.0,
+     "feedback": "You left out the square root. The expression $\\dfrac{2eU}{m}$ is the square of the speed $v^2$, not the speed."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $U = 300\\,\\text{V}$, $e = 1.602 \\cdot 10^{-19}\\,\\text{C}$ and $m = 9.109 \\cdot 10^{-31}\\,\\text{kg}$; the speed $v$ is asked.",
+    "**Principle and solution in symbols:** Only the electric force does the work $W = eU$, and it becomes kinetic energy: $eU = \\tfrac12 mv^2$. So $v = \\sqrt{\\dfrac{2eU}{m}}$.",
+    "**Substitution:** $v = \\sqrt{\\dfrac{2 \\cdot 1.602 \\cdot 10^{-19}\\,\\text{C} \\cdot 300\\,\\text{V}}{9.109 \\cdot 10^{-31}\\,\\text{kg}}} = 1.03 \\cdot 10^{7}\\,\\text{m/s}$.",
+    "**Reasonableness:** The speed is about $3\\,\\%$ of the speed of light, so classical calculation is valid. The electron's energy is $300\\,\\text{eV}$."
+   ]
+  },
+  {
+   "id": "p-21",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math",
+    "transfer"
+   ],
+   "min": 5,
+   "review": [
+    "fy6-13"
+   ],
+   "nimi": "A plate capacitor with a dielectric",
+   "kysymys": "The plates of a plate capacitor are squares with the side $20\\,\\text{cm}$. The gap between the plates is $0.50\\,\\text{mm}$ and it is filled with a dielectric of relative permittivity $3.0$. The capacitor is connected to a $12\\,\\text{V}$ voltage source. Calculate the charge of the capacitor in nanocoulombs.",
+   "answer": 25.5,
+   "unit": "nC",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 8.49984,
+     "feedback": "You left out the relative permittivity. The dielectric triples the capacitance, so the formula has the factor $\\varepsilon_\\text{r} = 3.0$."
+    },
+    {
+     "value": 127.498,
+     "feedback": "You used the side length $0.20\\,\\text{m}$ as the area. The area is the square of the side: $A = (0.20\\,\\text{m})^2 = 0.040\\,\\text{m}^2$."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $A = (0.20\\,\\text{m})^2 = 0.040\\,\\text{m}^2$, $d = 0.50\\,\\text{mm} = 5.0 \\cdot 10^{-4}\\,\\text{m}$, $\\varepsilon_\\text{r} = 3.0$, $U = 12\\,\\text{V}$ and $\\varepsilon_0 = 8.854 \\cdot 10^{-12}\\,\\text{F/m}$; the charge $Q$ is asked.",
+    "**Principle and solution in symbols:** The capacitance of a plate capacitor is $C = \\varepsilon_0 \\varepsilon_\\text{r}\\dfrac{A}{d}$ and the charge $Q = CU$. So $Q = \\dfrac{\\varepsilon_0 \\varepsilon_\\text{r} A U}{d}$.",
+    "**Substitution:** $C = \\dfrac{8.854 \\cdot 10^{-12}\\,\\text{F/m} \\cdot 3.0 \\cdot 0.040\\,\\text{m}^2}{5.0 \\cdot 10^{-4}\\,\\text{m}} = 2.1 \\cdot 10^{-9}\\,\\text{F}$ and $Q = 2.125 \\cdot 10^{-9}\\,\\text{F} \\cdot 12\\,\\text{V} = 2.55 \\cdot 10^{-8}\\,\\text{C} = 25\\,\\text{nC}$.",
+    "**Reasonableness:** Without the dielectric the capacitance would be $0.71\\,\\text{nF}$, one third. The dielectric triples the capacitance and the charge at the same voltage."
+   ]
+  },
+  {
+   "id": "p-22",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 5,
+   "review": [
+    "fy6-13"
+   ],
+   "figure": "fy6-13/ex-qu2",
+   "nimi": "Discharge power of a capacitor",
+   "kysymys": "The figure shows the voltage of a capacitor as a function of its charge during charging. The capacitor is charged up to the end point of the figure and then discharged completely in the time $0.20\\,\\text{ms}$. Calculate the average discharge power.",
+   "answer": 2.4,
+   "unit": "W",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 4.8,
+     "feedback": "You used the product $QU$ as the energy. The energy of a capacitor is $W = \\tfrac12 QU$, half of that."
+    },
+    {
+     "value": 0.0024,
+     "feedback": "You used $0.20\\,\\text{s}$ as the time. The time is $0.20\\,\\text{ms} = 2.0 \\cdot 10^{-4}\\,\\text{s}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the figure:** The line ends at the point $(120\\,\\mu\\text{C};\\ 8\\,\\text{V})$. So $Q = 120\\,\\mu\\text{C} = 1.20 \\cdot 10^{-4}\\,\\text{C}$ and $U = 8\\,\\text{V}$. The discharge time is $t = 0.20\\,\\text{ms} = 2.0 \\cdot 10^{-4}\\,\\text{s}$.",
+    "**Principle and solution in symbols:** The energy of a capacitor is $W = \\tfrac12 QU$. The average power is the energy divided by the time: $P = \\dfrac{W}{t} = \\dfrac{QU}{2t}$.",
+    "**Substitution:** $W = \\tfrac12 \\cdot 1.20 \\cdot 10^{-4}\\,\\text{C} \\cdot 8\\,\\text{V} = 4.8 \\cdot 10^{-4}\\,\\text{J}$ and $P = \\dfrac{4.8 \\cdot 10^{-4}\\,\\text{J}}{2.0 \\cdot 10^{-4}\\,\\text{s}} = 2.4\\,\\text{W}$.",
+    "**Reasonableness:** The energy is less than a millijoule, but it is released in less than a millisecond, so the power is of the order of watts. This is like a camera flash."
+   ]
+  },
+  {
+   "id": "p-23",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 4,
+   "review": [
+    "fy6-14"
+   ],
+   "figure": "fy6-14/ex-led",
+   "nimi": "The series resistor of an LED",
+   "kysymys": "A green LED is connected in series with a resistor to a $5.0\\,\\text{V}$ voltage source. The LED is to operate at the current $10\\,\\text{mA}$. Read the voltage of the LED at this current from the figure and calculate the resistance of the series resistor.",
+   "answer": 280.0,
+   "unit": "Ω",
+   "tolerance": 0.04,
+   "mistakes": [
+    {
+     "value": 500.0,
+     "feedback": "You divided the whole source voltage by the current. Part of the voltage falls across the LED, so only $U - U_\\text{D}$ is across the resistor."
+    },
+    {
+     "value": 220.0,
+     "feedback": "You divided the LED's voltage by the current. Across the resistor is the part of the source voltage that is not across the LED: $U - U_\\text{D}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the figure:** At the current $I = 10\\,\\text{mA} = 0.010\\,\\text{A}$ the voltage of the LED is $U_\\text{D} = 2.2\\,\\text{V}$.",
+    "**Principle and solution in symbols:** Kirchhoff's 2nd law for the circuit: $U - RI - U_\\text{D} = 0$. So $R = \\dfrac{U - U_\\text{D}}{I}$.",
+    "**Substitution:** $R = \\dfrac{5.0\\,\\text{V} - 2.2\\,\\text{V}}{0.010\\,\\text{A}} = 280\\,\\Omega$.",
+    "**Reasonableness:** The resistor has $2.8\\,\\text{V}$ across it and the LED $2.2\\,\\text{V}$, together $5.0\\,\\text{V}$. A series resistor of a few hundred ohms is typical for LED circuits."
+   ]
+  },
+  {
+   "id": "p-24",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "transfer"
+   ],
+   "min": 5,
+   "review": [
+    "fy6-15"
+   ],
+   "figure": "fy6-15/ex-askel",
+   "nimi": "Step voltage",
+   "kysymys": "A live wire has fallen on the ground, and the figure shows the potential of the ground as a function of the distance from where the wire touches it. A person stands with one foot $2.0\\,\\text{m}$ and the other $3.0\\,\\text{m}$ from the contact point. The resistance of the body from foot to foot is $4.0\\,\\text{k}\\Omega$. Calculate the current through the body in milliamperes.",
+   "answer": 50.0,
+   "unit": "mA",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 150.0,
+     "feedback": "You used only the potential of one foot, $600\\,\\text{V}$, as the voltage. The voltage across the body is the difference of the feet's potentials, the step voltage."
+    },
+    {
+     "value": 250.0,
+     "feedback": "You added the potentials. The voltage is the difference $V_1 - V_2$, not the sum."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the figure:** At the distance $2.0\\,\\text{m}$ the potential is $V_1 = 600\\,\\text{V}$ and at $3.0\\,\\text{m}$ it is $V_2 = 400\\,\\text{V}$.",
+    "**Principle and solution in symbols:** The step voltage $U = V_1 - V_2$ acts across the body. By Ohm's law the current is $I = \\dfrac{U}{R} = \\dfrac{V_1 - V_2}{R}$.",
+    "**Substitution:** $U = 600\\,\\text{V} - 400\\,\\text{V} = 200\\,\\text{V}$ and $I = \\dfrac{200\\,\\text{V}}{4000\\,\\Omega} = 0.050\\,\\text{A} = 50\\,\\text{mA}$.",
+    "**Reasonableness:** $50\\,\\text{mA}$ is a dangerously large current. That is why one moves away from a fallen wire with small steps, feet together."
+   ]
+  },
+  {
+   "id": "p-25",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "transfer"
+   ],
+   "min": 5,
+   "review": [
+    "fy6-16"
+   ],
+   "figure": "fy6-16/lataus-ex",
+   "nimi": "Charging energy and driving range",
+   "kysymys": "The figure shows the power drawn by a charging station from the grid during one charge of an electric car. All the charging energy ends up in the battery, and the car uses on average $18\\,\\text{kWh}$ per hundred kilometres when driving. How many kilometres can be driven on the charge?",
+   "answer": 152.778,
+   "unit": "km",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 183.333,
+     "feedback": "You multiplied the whole time by the highest power: $11\\,\\text{kW} \\cdot 3.0\\,\\text{h} = 33\\,\\text{kWh}$. The power was $11\\,\\text{kW}$ for only two hours and then $5.5\\,\\text{kW}$."
+    },
+    {
+     "value": 1.52778,
+     "feedback": "You divided the energy by the consumption per hundred kilometres but did not multiply by one hundred. The result $1.53$ is the number of hundred-kilometre stretches."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the figure:** The power is $11\\,\\text{kW}$ for $2.0\\,\\text{h}$ and $5.5\\,\\text{kW}$ for $1.0\\,\\text{h}$ (the interval $2.0$ to $3.0\\,\\text{h}$).",
+    "**Principle and solution in symbols:** Energy is power times time, and for a varying power it is the area under the graph: $W = P_1 t_1 + P_2 t_2$. The distance is $s = \\dfrac{W}{18\\,\\text{kWh}} \\cdot 100\\,\\text{km}$.",
+    "**Substitution:** $W = 11\\,\\text{kW} \\cdot 2.0\\,\\text{h} + 5.5\\,\\text{kW} \\cdot 1.0\\,\\text{h} = 27.5\\,\\text{kWh}$ and $s = \\dfrac{27.5\\,\\text{kWh}}{18\\,\\text{kWh}} \\cdot 100\\,\\text{km} = 153\\,\\text{km}$.",
+    "**Reasonableness:** A three-hour charge gives about $28\\,\\text{kWh}$, enough for a hundred kilometres and a little more. The distance is everyday driving for an electric car."
+   ]
+  },
+  {
+   "id": "p-26",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "graph",
+    "concept"
+   ],
+   "min": 4,
+   "review": [
+    "fy6-12"
+   ],
+   "figure": "fy6-12/ex-vgraph",
+   "nimi": "A proton in a potential",
+   "kysymys": "The figure shows the potential between two plates, with the distance $x$ measured from the negative plate. A proton is moved slowly from $x = 1.0\\,\\text{cm}$ to $x = 3.0\\,\\text{cm}$. Which statement is correct?",
+   "choices": [
+    {
+     "text": "The proton's potential energy decreases by $100\\,\\text{eV}$, because it approaches the positive plate.",
+     "feedback": "The positive plate repels the proton. As the proton approaches it, the potential energy increases, not decreases."
+    },
+    {
+     "text": "The proton's potential energy increases by $150\\,\\text{eV}$, because the potential at $x = 3.0\\,\\text{cm}$ is $150\\,\\text{V}$.",
+     "feedback": "The change in energy depends on the difference of the potentials, $150\\,\\text{V} - 50\\,\\text{V} = 100\\,\\text{V}$, not on the potential of the end point alone."
+    },
+    {
+     "text": "The proton's potential energy increases by $100\\,\\text{eV}$, so the field does negative work.",
+     "correct": true,
+     "feedback": "Correct. The potential rises from $50\\,\\text{V}$ to $150\\,\\text{V}$, so $\\Delta E_\\text{p} = e \\cdot 100\\,\\text{V} = 100\\,\\text{eV}$. The field pushes the proton back, so its work is negative."
+    },
+    {
+     "text": "The potential energy does not change, because the field is uniform.",
+     "feedback": "A uniform field means a constant force, not a constant potential. The potential rises $50\\,\\text{V}$ per centimetre."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the figure:** The line rises evenly: the potential is $V(1.0\\,\\text{cm}) = 50\\,\\text{V}$ and $V(3.0\\,\\text{cm}) = 150\\,\\text{V}$. The difference is $\\Delta V = 100\\,\\text{V}$.",
+    "**Conclusion:** The change in the potential energy is $\\Delta E_\\text{p} = Q\\,\\Delta V = e \\cdot 100\\,\\text{V} = 100\\,\\text{eV}$. It is positive, so the potential energy increases and the work of the field is negative."
+   ]
+  },
+  {
+   "id": "p-27",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "experiment",
+    "concept"
+   ],
+   "min": 4,
+   "review": [
+    "fy6-13"
+   ],
+   "nimi": "A dielectric into a capacitor",
+   "kysymys": "A student charges a plate capacitor with a voltage source, disconnects the source and then pushes a sheet of dielectric with relative permittivity $3.0$ between the plates. What does a voltmeter show after the dielectric is pushed in?",
+   "choices": [
+    {
+     "text": "The voltage stays the same, because the voltage is always a property of the source and not of the capacitor.",
+     "feedback": "The source is disconnected, so it no longer sets the voltage. The voltage follows from $U = \\dfrac{Q}{C}$."
+    },
+    {
+     "text": "The voltage triples, because the dielectric strengthens the field between the plates.",
+     "feedback": "The dielectric becomes polarised and weakens the field between the plates. The field and the voltage decrease, not increase."
+    },
+    {
+     "text": "The charge triples, but the voltage still stays the same as before the dielectric was pushed in.",
+     "feedback": "The charge cannot grow when the source is disconnected: no more charge can arrive on the plates. The charge stays the same."
+    },
+    {
+     "text": "The voltage falls to one third, because the charge stays and the capacitance triples.",
+     "correct": true,
+     "feedback": "Correct. The source is disconnected, so the charge stays the same. The capacitance triples, so $U = \\dfrac{Q}{C}$ falls to one third."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** The charge $Q$ of a disconnected capacitor stays constant. The dielectric increases the capacitance by the factor $\\varepsilon_\\text{r}$, and the voltage is $U = \\dfrac{Q}{C}$.",
+    "**Conclusion:** The new capacitance is $3.0\\,C$ and the charge does not change, so the new voltage is $\\dfrac{Q}{3.0\\,C} = \\dfrac{U}{3.0}$. The voltage falls to one third, and the energy $\\dfrac{Q^2}{2C}$ also falls to one third."
+   ]
+  },
+  {
+   "id": "p-28",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "communication",
+    "concept"
+   ],
+   "min": 3,
+   "review": [
+    "fy6-10",
+    "fy6-13",
+    "fy6-15"
+   ],
+   "nimi": "Why is the spark harmless?",
+   "kysymys": "When you touch a door handle the voltage of the spark is about $6\\,\\text{kV}$, yet the shock does no harm. Which argument explains this best?",
+   "choices": [
+    {
+     "text": "The voltage of the spark is really below $50\\,\\text{V}$, because static electricity is weaker than mains electricity.",
+     "feedback": "A spark of about $3\\,\\text{mm}$ in air needs about $9\\,\\text{kV}$. Static electricity is not weaker: its charge is small."
+    },
+    {
+     "text": "The body is a small capacitor, so a spark moves only a little charge and energy, and the discharge is very short.",
+     "correct": true,
+     "feedback": "Correct. The danger depends on the size and duration of the current through the body, and a spark carries very little charge and energy."
+    },
+    {
+     "text": "A voltage is dangerous only above $10\\,\\text{kV}$, and the voltage of a door handle spark stays just below this limit.",
+     "feedback": "The danger is decided by the current and its duration, not by a voltage limit. A small voltage can be dangerous if it drives a current through the body."
+    },
+    {
+     "text": "Air is an insulator, so the current of the spark does not pass through the body at all but bypasses it.",
+     "feedback": "A spark is a breakdown of air, and the current flows through the air gap and the body. The shock is harmless because the charge is small and the duration short."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** The danger depends on the current through the body and its duration, that is, on the charge and energy transferred. The body is a small capacitor with a capacitance of about $100\\,\\text{pF}$.",
+    "**Conclusion:** At $6\\,\\text{kV}$ the charge is $Q = CU = 100\\,\\text{pF} \\cdot 6\\,\\text{kV} = 0.6\\,\\mu\\text{C}$ and the energy $\\tfrac12 CU^2 = 1.8\\,\\text{mJ}$. The charge is negligible compared with that of a dangerous current, so the spark does no harm."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1014 @@
+{
+ "v": 1,
+ "tehtavat": [
+  {
+   "id": "p-1",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-10"
+   ],
+   "nimi": "Hankauksessa siirtynyt varaus",
+   "kysymys": "Muovisauvaa hierotaan villakankaalla, ja sauvaan siirtyy $2{,}5 \\cdot 10^{12}$ elektronia. Laske sauvan varauksen suuruus nanocoulombeina.",
+   "answer": 400.5,
+   "unit": "nC",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 0.4005,
+     "feedback": "Ilmoitit vastauksen mikrocoulombeina. Koska $1\\,\\mu\\text{C} = 1000\\,\\text{nC}$, varaus on $400{,}5\\,\\text{nC}$."
+    },
+    {
+     "value": 4.005e-07,
+     "feedback": "Vastauksesi on coulombeina. Muuta se nanocoulombeiksi: $1\\,\\text{C} = 10^{9}\\,\\text{nC}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $n = 2{,}5 \\cdot 10^{12}$ ja $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$; kysytään varauksen suuruus $Q$.",
+    "**Periaate:** Varaus on alkeisvarausten monikerta: $Q = ne$.",
+    "**Sijoitus:** $Q = 2{,}5 \\cdot 10^{12} \\cdot 1{,}602 \\cdot 10^{-19}\\,\\text{C} = 4{,}0 \\cdot 10^{-7}\\,\\text{C} = 400\\,\\text{nC}$.",
+    "**Järkevyys:** Hankauksessa syntyvät varaukset ovat nanocoulombien luokkaa. Sauvan varaus on negatiivinen, koska siinä on liikaa elektroneja."
+   ]
+  },
+  {
+   "id": "p-2",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-10"
+   ],
+   "nimi": "Ilmapallo ja villapaita",
+   "kysymys": "Ilmapalloa hierotaan villapaitaan, ja palloon jää negatiivinen varaus. Mitä hankauksessa tapahtui?",
+   "choices": [
+    {
+     "text": "Protoneja siirtyi ilmapallosta villapaitaan.",
+     "feedback": "Protonit ovat sitoutuneet atomiytimiin eivätkä siirry hankauksessa. Negatiivisuus johtuu elektroneista."
+    },
+    {
+     "text": "Hankaus synnytti ilmapalloon uusia elektroneja.",
+     "feedback": "Varaus ei synny eikä katoa. Elektronit siirtyvät vain paikasta toiseen, ja kokonaisvaraus säilyy."
+    },
+    {
+     "text": "Elektroneja siirtyi villapaidasta ilmapalloon.",
+     "correct": true,
+     "feedback": "Oikein. Vain elektronit siirtyvät kappaleesta toiseen. Palloon tulee ylimääräisiä elektroneja, ja villapaitaan jää elektronien vajaus eli positiivinen varaus."
+    },
+    {
+     "text": "Elektroneja siirtyi ilmapallosta villapaitaan.",
+     "feedback": "Silloin pallo menettäisi elektroneja ja olisi positiivinen. Negatiivisessa pallossa on ylimääräisiä elektroneja."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Kiinteässä aineessa vain elektronit voivat siirtyä kappaleesta toiseen. Kappale on negatiivinen, kun siinä on ylimääräisiä elektroneja.",
+    "**Päätelmä:** Ilmapallo on negatiivinen, joten siihen siirtyi elektroneja villapaidasta. Paita jäi positiiviseksi."
+   ]
+  },
+  {
+   "id": "p-3",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy6-10"
+   ],
+   "figure": "fy6-10/check-graph",
+   "nimi": "Voima kaksinkertaisella etäisyydellä",
+   "kysymys": "Kuvassa on kahden samanlaisen pienen pallon välinen sähköinen voima etäisyyden funktiona. Lue kuvasta voima, kun etäisyys on $4{,}0\\,\\text{cm}$, ja laske sen avulla voima, kun etäisyys on $8{,}0\\,\\text{cm}$.",
+   "answer": 1.265,
+   "unit": "mN",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 2.53,
+     "feedback": "Puolitit voiman. Coulombin voima on kääntäen verrannollinen etäisyyden neliöön, ei etäisyyteen: kaksinkertainen etäisyys antaa neljäsosan."
+    },
+    {
+     "value": 20.24,
+     "feedback": "Kerroit voiman neljällä. Kun etäisyys kasvaa, voima pienenee, joten se jaetaan neljällä."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Etäisyydellä $r_1 = 4{,}0\\,\\text{cm}$ voima on $F_1 = 5{,}06\\,\\text{mN}$.",
+    "**Periaate:** Coulombin laissa $F = k\\dfrac{Q_1 Q_2}{r^2}$ voima on kääntäen verrannollinen etäisyyden neliöön. Etäisyys kaksinkertaistuu, joten $F_2 = \\dfrac{F_1}{2^2}$.",
+    "**Sijoitus:** $F_2 = \\dfrac{5{,}06\\,\\text{mN}}{4} = 1{,}27\\,\\text{mN}$.",
+    "**Järkevyys:** Etäisyydellä $9{,}0\\,\\text{cm}$ voima on kuvan mukaan $1{,}00\\,\\text{mN}$. Etäisyys $8{,}0\\,\\text{cm}$ on vähän pienempi, joten voima on hieman suurempi, $1{,}27\\,\\text{mN}$."
+   ]
+  },
+  {
+   "id": "p-4",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "graph"
+   ],
+   "min": 2,
+   "review": [
+    "fy6-10"
+   ],
+   "figure": "fy6-10/ex-pari",
+   "nimi": "Kumman parin varaukset ovat suuremmat?",
+   "kysymys": "Kuvassa on kahden varausparin A ja B välinen voima etäisyyden funktiona. Pallojen koko ja ympäristö ovat samat. Mitä kuvasta voi päätellä?",
+   "choices": [
+    {
+     "text": "Parin A varausten tulo on suurempi, koska A:n käyrä alkaa kuvassa pienemmältä etäisyydeltä kuin B:n.",
+     "feedback": "Käyrän alkukohta kertoo vain, kuinka lähelle palloja on tuotu. Varauksia verrataan katsomalla voimaa samalla etäisyydellä."
+    },
+    {
+     "text": "Parin B varausten tulo $Q_1 Q_2$ on suurempi, koska B:n voima on joka etäisyydellä suurempi.",
+     "correct": true,
+     "feedback": "Oikein. Samalla etäisyydellä voima on suoraan verrannollinen tuloon $Q_1 Q_2$, joten suurempi voima tarkoittaa suurempaa tuloa."
+    },
+    {
+     "text": "Parien varaukset ovat yhtä suuret, koska molempien voima pienenee etäisyyden kasvaessa.",
+     "feedback": "Voima pienenee etäisyyden kasvaessa aina, varauksista riippumatta. Varausten suuruus näkyy siinä, kuinka suuri voima on samalla etäisyydellä."
+    },
+    {
+     "text": "Kuvasta ei voi päätellä varauksista mitään, koska arvoja ei ole kirjoitettu.",
+     "feedback": "Voima on suoraan verrannollinen tuloon $Q_1 Q_2$. Kun etäisyys on sama, suurempi voima kertoo suuremmasta tulosta, vaikka arvoja ei tiedetä."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Coulombin lain mukaan $F = k\\dfrac{Q_1 Q_2}{r^2}$. Kun etäisyys $r$ on sama, voima on suoraan verrannollinen varausten tuloon.",
+    "**Päätelmä:** Käyrä B on käyrän A yläpuolella kaikilla etäisyyksillä, joilla molemmat on piirretty. Parilla B on siis suurempi varausten tulo."
+   ]
+  },
+  {
+   "id": "p-5",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-11"
+   ],
+   "nimi": "Voima elektroniin",
+   "kysymys": "Sähkökenttä osoittaa oikealle. Elektroni on kentässä levossa. Mihin suuntaan kenttä kohdistaa siihen voiman?",
+   "choices": [
+    {
+     "text": "Oikealle, kentän suuntaan.",
+     "feedback": "Näin käy positiiviselle varaukselle. Elektronin varaus on negatiivinen, joten voima kääntyy kenttää vastaan."
+    },
+    {
+     "text": "Voimaa ei ole, koska elektroni on levossa.",
+     "feedback": "Kenttä kohdistaa voiman varattuun hiukkaseen, vaikka se olisi levossa. Tämä voima panee sen liikkeelle."
+    },
+    {
+     "text": "Kohtisuoraan kenttään nähden, ylös tai alas.",
+     "feedback": "Sähköinen voima on aina kentän suuntainen tai sitä vastakkainen. Se ei ole koskaan kohtisuora kenttään."
+    },
+    {
+     "text": "Vasemmalle, kenttää vastaan.",
+     "correct": true,
+     "feedback": "Oikein. Voima on $\\overline{F} = Q\\overline{E}$. Elektronin varaus on negatiivinen, joten voima osoittaa kenttää vastaan."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Sähkökentän voima varaukseen on $\\overline{F} = Q\\overline{E}$. Positiiviseen varaukseen voima osoittaa kentän suuntaan ja negatiiviseen kenttää vastaan.",
+    "**Päätelmä:** Elektronin varaus on negatiivinen, joten voima osoittaa kenttää vastaan eli vasemmalle."
+   ]
+  },
+  {
+   "id": "p-6",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy6-11"
+   ],
+   "figure": "fy6-11/fq-graph",
+   "nimi": "Kentän voimakkuus mittauksesta",
+   "kysymys": "Kuvassa on pienen pallon sähköinen voima pallon varauksen funktiona, kun pallo on aina samassa kohdassa levyjen välissä. Lue kuvasta voima varauksella $4{,}0\\,\\text{nC}$ ja laske kentän voimakkuus pallon kohdalla.",
+   "answer": 29.75,
+   "unit": "kN/C",
+   "tolerance": 0.05,
+   "mistakes": [
+    {
+     "value": 476.0,
+     "feedback": "Kerroit voiman ja varauksen. Kentän voimakkuus on voima jaettuna varauksella: $E = \\dfrac{F}{Q}$."
+    },
+    {
+     "value": 29750.0,
+     "feedback": "Kymmenen potenssit menivät väärin. Koska $\\mu\\text{N}/\\text{nC} = 10^{3}\\,\\text{N/C}$, tulos on $29{,}75\\,\\text{kN/C}$ eikä $29\\,750\\,\\text{kN/C}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Kohdassa $Q = 4{,}0\\,\\text{nC}$ voima on $F = 119\\,\\mu\\text{N}$.",
+    "**Periaate:** Kentän voimakkuus on voima varausta kohti: $E = \\dfrac{F}{Q}$.",
+    "**Sijoitus:** $E = \\dfrac{119 \\cdot 10^{-6}\\,\\text{N}}{4{,}0 \\cdot 10^{-9}\\,\\text{C}} = 2{,}98 \\cdot 10^{4}\\,\\text{N/C} = 29{,}8\\,\\text{kN/C}$.",
+    "**Järkevyys:** Toinen piste antaa saman: $91\\,\\mu\\text{N}/3{,}0\\,\\text{nC} \\approx 30\\,\\text{kN/C}$. Pisteet ovat origon kautta kulkevalla suoralla, koska kenttä on joka kohdassa sama."
+   ]
+  },
+  {
+   "id": "p-7",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "graph"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-11"
+   ],
+   "figure": "fy6-11/abc",
+   "nimi": "Kentän heikoin kohta",
+   "kysymys": "Kuvassa on kenttäviivat kahden levyn ympärillä. Pisteet A ja B ovat levyjen välissä ja piste C levyjen oikean pään ulkopuolella. Missä pisteessä sähkökentän voimakkuus on pienin?",
+   "choices": [
+    {
+     "text": "Pisteessä A, levyjen välissä keskellä.",
+     "feedback": "Levyjen välissä viivat ovat yhdensuuntaisia ja tasavälein, joten kenttä on homogeeninen. Piste A ei ole heikoin."
+    },
+    {
+     "text": "Pisteessä B, lähellä positiivista levyä.",
+     "feedback": "Homogeenisessa kentässä voimakkuus on sama kaikkialla levyjen välissä. Lähellä levyä kenttä ei heikkene."
+    },
+    {
+     "text": "Pisteessä C, levyjen pään ulkopuolella.",
+     "correct": true,
+     "feedback": "Oikein. Levyjen pään ulkopuolella kenttäviivat harvenevat ja kaartuvat, joten kenttä on siellä heikompi kuin levyjen välissä."
+    },
+    {
+     "text": "Kenttä on yhtä voimakas kaikissa pisteissä.",
+     "feedback": "Vain levyjen välissä kenttä on sama kaikkialla. Levyjen ulkopuolella viivat harvenevat, ja kenttä heikkenee."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Kenttäviivojen tiheys kertoo kentän voimakkuuden: mitä harvemmassa viivat ovat, sitä heikompi kenttä on. Levyjen välissä kenttä on homogeeninen.",
+    "**Päätelmä:** Pisteissä A ja B viivat ovat yhtä tiheässä. Pisteessä C ne ovat harvemmassa, joten kenttä on heikoin pisteessä C."
+   ]
+  },
+  {
+   "id": "p-8",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy6-11",
+    "fy6-12"
+   ],
+   "figure": "fy6-12/ex-vgraph",
+   "nimi": "Kenttä potentiaalin kuvaajasta",
+   "kysymys": "Kuvassa on potentiaali levyjen välissä, kun matka $x$ mitataan negatiivisesta levystä. Laske kentän voimakkuus levyjen välissä.",
+   "answer": 5.0,
+   "unit": "kV/m",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 50.0,
+     "feedback": "Et muuttanut senttimetrejä metreiksi: $250\\,\\text{V}/5{,}0\\,\\text{cm} = 50\\,\\text{V/cm}$, ja se on $5{,}0\\,\\text{kV/m}$."
+    },
+    {
+     "value": 1250.0,
+     "feedback": "Kerroit jännitteen ja välimatkan. Homogeenisessa kentässä $E = \\dfrac{U}{d}$, eli jännite jaetaan välimatkalla."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Negatiivisella levyllä $x = 0$ potentiaali on $0\\,\\text{V}$ ja positiivisella levyllä $x = 5{,}0\\,\\text{cm}$ se on $250\\,\\text{V}$. Jännite on $U = 250\\,\\text{V}$ ja välimatka $d = 0{,}050\\,\\text{m}$.",
+    "**Periaate:** Homogeenisessa sähkökentässä $U = Ed$, joten $E = \\dfrac{U}{d}$.",
+    "**Sijoitus:** $E = \\dfrac{250\\,\\text{V}}{0{,}050\\,\\text{m}} = 5000\\,\\text{V/m} = 5{,}0\\,\\text{kV/m}$.",
+    "**Järkevyys:** Kuvaaja on suora, joten kenttä on tasainen. Potentiaali nousee $50\\,\\text{V}$ jokaista senttimetriä kohti, mikä on $5000\\,\\text{V/m}$."
+   ]
+  },
+  {
+   "id": "p-9",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-12"
+   ],
+   "nimi": "Elektronin saama energia",
+   "kysymys": "Elektroni kiihtyy levosta $250\\,\\text{V}$:n jännitteen läpi. Laske sähkökentän tekemä työ joulea.",
+   "answer": 4.005e-17,
+   "unit": "J",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 250.0,
+     "feedback": "Ilmoitit energian elektronivoltteina. Muuta joulea: $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$, joten $250\\,\\text{eV} = 4{,}0 \\cdot 10^{-17}\\,\\text{J}$."
+    },
+    {
+     "value": 6.408e-22,
+     "feedback": "Jaoit alkeisvarauksen jännitteellä. Työ on varaus kertaa jännite: $W = QU$."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $\\lvert Q \\rvert = e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$ ja $U = 250\\,\\text{V}$; kysytään työ $W$.",
+    "**Periaate:** Sähkökentän tekemä työ on $W = QU$.",
+    "**Sijoitus:** $W = 1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 250\\,\\text{V} = 4{,}0 \\cdot 10^{-17}\\,\\text{J}$.",
+    "**Järkevyys:** Työ on $250\\,\\text{eV}$. Luku on pieni jouleina, mutta elektronille se on tavallinen energia."
+   ]
+  },
+  {
+   "id": "p-10",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-12"
+   ],
+   "nimi": "Varaus liikkuu kentän suuntaan",
+   "kysymys": "Positiivinen varaus siirtyy homogeenisessa sähkökentässä kentän suuntaan. Mitä varauksen sähköiselle potentiaalienergialle tapahtuu?",
+   "choices": [
+    {
+     "text": "Se kasvaa, koska varaus siirtyy kauemmas lähtöpaikastaan.",
+     "feedback": "Etäisyys ei ratkaise vaan kentän työn merkki. Kenttä tekee työtä varaukseen, joten energia pienenee."
+    },
+    {
+     "text": "Se pienenee, koska kenttä tekee positiivista työtä.",
+     "correct": true,
+     "feedback": "Oikein. Kun kenttä tekee positiivista työtä, potentiaalienergia pienenee, aivan kuten pudonneen pallon korkeusenergia."
+    },
+    {
+     "text": "Se pysyy samana, koska kenttä on homogeeninen.",
+     "feedback": "Homogeenisessakin kentässä energia muuttuu, $\\Delta E_\\text{p} = -QEd$. Vain liikkuessa kohtisuoraan kenttään energia pysyy samana."
+    },
+    {
+     "text": "Se riippuu siitä, mitä reittiä varaus kulkee.",
+     "feedback": "Sähkökentän työ ei riipu reitistä, vain alku- ja loppupisteestä. Siksi myös energian muutos on sama kaikilla reiteillä."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Kun sähkökenttä tekee varaukseen työn $W$, potentiaalienergia muuttuu määrän $\\Delta E_\\text{p} = -W$.",
+    "**Päätelmä:** Positiiviseen varaukseen voima osoittaa kentän suuntaan, ja varaus liikkuu samaan suuntaan. Työ on positiivinen, joten potentiaalienergia pienenee."
+   ]
+  },
+  {
+   "id": "p-11",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy6-13"
+   ],
+   "figure": "fy6-13/ex-qu",
+   "nimi": "Kapasitanssi kuvaajasta",
+   "kysymys": "Kuvassa on kondensaattorin jännite sen varauksen funktiona. Laske kondensaattorin kapasitanssi.",
+   "answer": 5.0,
+   "unit": "µF",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 0.2,
+     "feedback": "Jaoit jännitteen varauksella. Kapasitanssi on varaus jaettuna jännitteellä, $C = \\dfrac{Q}{U}$. Kuvaajan kulmakerroin $\\dfrac{U}{Q}$ on sen käänteisluku."
+    },
+    {
+     "value": 980.0,
+     "feedback": "Kerroit varauksen ja jännitteen. Tulo $QU$ on energian suuruusluokkaa. Kapasitanssi saadaan jakamalla: $C = \\dfrac{Q}{U}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Suora päättyy pisteeseen $(70\\,\\mu\\text{C};\\ 14\\,\\text{V})$. Siis $Q = 70\\,\\mu\\text{C}$, kun $U = 14\\,\\text{V}$.",
+    "**Periaate:** Kondensaattorin varaus on $Q = CU$, joten $C = \\dfrac{Q}{U}$.",
+    "**Sijoitus:** $C = \\dfrac{70\\,\\mu\\text{C}}{14\\,\\text{V}} = 5{,}0\\,\\mu\\text{F}$.",
+    "**Järkevyys:** Suora kulkee origon kautta, joten $Q$ on verrannollinen jännitteeseen ja kapasitanssi on koko ajan sama. Mikrofaradi on elektroniikan kondensaattorille tavallinen suuruus."
+   ]
+  },
+  {
+   "id": "p-12",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-13"
+   ],
+   "nimi": "Salamavalon energia",
+   "kysymys": "Kameran salamavalon kondensaattorin kapasitanssi on $120\\,\\mu\\text{F}$, ja se on ladattu jännitteeseen $300\\,\\text{V}$. Laske kondensaattoriin varastoitunut energia.",
+   "answer": 5.4,
+   "unit": "J",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 10.8,
+     "feedback": "Unohdit kertoimen $\\tfrac12$. Kondensaattoriin varastoituu $\\tfrac12 CU^2$; toinen puoli muuttuu latauksessa johtimien sisäenergiaksi."
+    },
+    {
+     "value": 0.018,
+     "feedback": "Korotit jännitteen ensimmäiseen potenssiin. Energia on $\\tfrac12 CU^2$, ja jännite on neliössä."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $C = 120\\,\\mu\\text{F} = 1{,}20 \\cdot 10^{-4}\\,\\text{F}$ ja $U = 300\\,\\text{V}$; kysytään energia $W$.",
+    "**Periaate:** Kondensaattorin energia on $W = \\tfrac12 CU^2$.",
+    "**Sijoitus:** $W = \\tfrac12 \\cdot 1{,}20 \\cdot 10^{-4}\\,\\text{F} \\cdot (300\\,\\text{V})^2 = 5{,}4\\,\\text{J}$.",
+    "**Järkevyys:** Energia on muutama joule, mikä on kameran salamalle tavallista. Se vapautuu hyvin lyhyessä ajassa."
+   ]
+  },
+  {
+   "id": "p-13",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-13"
+   ],
+   "nimi": "Levyjen väli kaksinkertaistuu",
+   "kysymys": "Levykondensaattorin levyjen väli kaksinkertaistetaan. Levyjen pinta-ala ja väliaine pysyvät samoina. Mitä kapasitanssille tapahtuu?",
+   "choices": [
+    {
+     "text": "Kapasitanssi kaksinkertaistuu.",
+     "feedback": "Kapasitanssi kasvaisi, jos pinta-ala kaksinkertaistuisi. Etäisyys $d$ on kaavan nimittäjässä."
+    },
+    {
+     "text": "Kapasitanssi putoaa neljäsosaan.",
+     "feedback": "Neliö kuuluu Coulombin lakiin eikä kondensaattorin kaavaan. Kapasitanssi on verrannollinen luvun $\\dfrac{1}{d}$, ei luvun $\\dfrac{1}{d^2}$, kanssa."
+    },
+    {
+     "text": "Kapasitanssi puolittuu.",
+     "correct": true,
+     "feedback": "Oikein. Kaavassa $C = \\varepsilon_0 \\varepsilon_\\text{r}\\dfrac{A}{d}$ etäisyys $d$ on nimittäjässä, joten $C$ on kääntäen verrannollinen etäisyyteen."
+    },
+    {
+     "text": "Kapasitanssi ei muutu, koska pinta-ala pysyy samana.",
+     "feedback": "Kapasitanssi riippuu sekä pinta-alasta että etäisyydestä: $C = \\varepsilon_0 \\varepsilon_\\text{r}\\dfrac{A}{d}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Levykondensaattorin kapasitanssi on $C = \\varepsilon_0 \\varepsilon_\\text{r}\\dfrac{A}{d}$.",
+    "**Päätelmä:** Muut suureet pysyvät samoina ja $d$ kaksinkertaistuu, joten $C$ on uudessa tilanteessa $\\dfrac{1}{2}$ entisestä. Kapasitanssi puolittuu."
+   ]
+  },
+  {
+   "id": "p-14",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy6-14"
+   ],
+   "figure": "fy6-14/ex-kenno",
+   "nimi": "Aurinkopaneelin teho",
+   "kysymys": "Kuvassa on pienen aurinkopaneelin virta jännitteen funktiona, kun valo pysyy samana. Lue kuvasta virta jännitteellä $3{,}0\\,\\text{V}$ ja laske paneelin sähköteho.",
+   "answer": 0.6,
+   "unit": "W",
+   "tolerance": 0.05,
+   "mistakes": [
+    {
+     "value": 600.0,
+     "feedback": "Ilmoitit tehon milliwatteina. Koska $600\\,\\text{mW} = 0{,}60\\,\\text{W}$, vastaus on $0{,}60\\,\\text{W}$."
+    },
+    {
+     "value": 15.0,
+     "feedback": "Jaoit jännitteen virralla. Se antaa resistanssin ($15\\,\\Omega$), ei tehoa. Teho on $P = UI$."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Jännitteellä $3{,}0\\,\\text{V}$ käyrä on lähes vaakasuora, ja virta on noin $200\\,\\text{mA} = 0{,}200\\,\\text{A}$.",
+    "**Periaate:** Sähköteho on jännitteen ja virran tulo: $P = UI$.",
+    "**Sijoitus:** $P = 3{,}0\\,\\text{V} \\cdot 0{,}200\\,\\text{A} = 0{,}60\\,\\text{W}$.",
+    "**Järkevyys:** Kuvan ääriarvoista $6{,}0\\,\\text{V}$ ja $0{,}200\\,\\text{A}$ saisi $1{,}2\\,\\text{W}$, mutta ne eivät ole suurimmillaan yhtä aikaa. Tulos on sitä pienempi."
+   ]
+  },
+  {
+   "id": "p-15",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "experiment",
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-14"
+   ],
+   "nimi": "LED ei syty",
+   "kysymys": "Oppilas kytkee LEDin ja etuvastuksen sarjaan paristoon, mutta LED ei pala. Kun hän kääntää LEDin toisin päin, se syttyy. Mikä selittää havainnon?",
+   "choices": [
+    {
+     "text": "LED oli aluksi rikki, ja kääntäminen korjasi sen jotenkin.",
+     "feedback": "Kääntäminen ei korjaa rikkinäistä komponenttia. LED toimi koko ajan, mutta oli ensin estosuunnassa."
+    },
+    {
+     "text": "Etuvastus oli kytketty LEDin väärälle puolelle, joten virta ei kulkenut.",
+     "feedback": "Sarjassa vastuksen paikalla ei ole väliä, koska sama virta kulkee kaikkien läpi. Syy on LEDin suunta."
+    },
+    {
+     "text": "Paristo ehti latautua uudelleen, kun LED käännettiin toisin päin.",
+     "feedback": "Paristo ei lataudu tällä tavalla. Virta pääsee kulkemaan vasta, kun LED on päästösuunnassa."
+    },
+    {
+     "text": "LED johtaa vain päästösuuntaan, ja ensin se oli estosuunnassa.",
+     "correct": true,
+     "feedback": "Oikein. Diodi päästää virran vain yhteen suuntaan. Ensimmäisellä kerralla LED oli estosuunnassa, eikä virta kulkenut."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Diodi ja LED johtavat vain päästösuuntaan, kun jännite ylittää kynnysjännitteen. Estosuunnassa virta on nolla.",
+    "**Päätelmä:** LED syttyi vasta käännettäessä, joten se oli ensin estosuunnassa. Päästösuunnassa anodi on kohti plusnapaa."
+   ]
+  },
+  {
+   "id": "p-16",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-15"
+   ],
+   "nimi": "Kehon läpi kulkeva virta",
+   "kysymys": "Henkilö koskettaa kädellään vikaantuneen laitteen runkoa ja jalallaan maata. Kosketusjännite on $60\\,\\text{V}$ ja virtatien resistanssi $2{,}0\\,\\text{k}\\Omega$. Laske kehon läpi kulkeva virta milliampeereina.",
+   "answer": 30.0,
+   "unit": "mA",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 30000.0,
+     "feedback": "Käytit resistanssina $2{,}0\\,\\Omega$ etkä $2000\\,\\Omega$. Muunna kilo-ohmit ohmeiksi: $2{,}0\\,\\text{k}\\Omega = 2000\\,\\Omega$."
+    },
+    {
+     "value": 0.0333333,
+     "feedback": "Jaoit resistanssin jännitteellä. Ohmin lain mukaan virta on $I = \\dfrac{U}{R}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $U = 60\\,\\text{V}$ ja $R = 2{,}0\\,\\text{k}\\Omega = 2000\\,\\Omega$; kysytään virta $I$.",
+    "**Periaate:** Ohmin lain mukaan $U = RI$, joten $I = \\dfrac{U}{R}$.",
+    "**Sijoitus:** $I = \\dfrac{60\\,\\text{V}}{2000\\,\\Omega} = 0{,}030\\,\\text{A} = 30\\,\\text{mA}$.",
+    "**Järkevyys:** Noin $30\\,\\text{mA}$:n vaihtovirta voi jo aiheuttaa lihaskouristuksen. Siksi vikavirtasuojan laukaisuraja on usein $30\\,\\text{mA}$."
+   ]
+  },
+  {
+   "id": "p-17",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-15"
+   ],
+   "figure": "fy6-15/merkki-2",
+   "nimi": "Kaksi sisäkkäistä neliötä",
+   "kysymys": "Kuvan merkki on imurin tyyppikilvessä. Mitä se kertoo laitteesta?",
+   "choices": [
+    {
+     "text": "Laite on luokkaa II: se on kaksoiseristetty, eikä sitä tarvitse maadoittaa.",
+     "correct": true,
+     "feedback": "Oikein. Kaksi sisäkkäistä neliötä on luokan II merkki. Laitteen eristys on kaksinkertainen, joten maadoitusjohdinta ei tarvita."
+    },
+    {
+     "text": "Laite on suojausluokkaa I ja se pitää kytkeä maadoitettuun pistorasiaan.",
+     "feedback": "Luokan I merkki on maadoitusmerkki ympyrässä. Kaksi sisäkkäistä neliötä tarkoittaa kaksoiseristystä."
+    },
+    {
+     "text": "Laite toimii pienoisjännitteellä (luokka III), joten sitä ei kytketä pistorasiaan.",
+     "feedback": "Luokan III merkki on vinoneliö, jonka sisällä on roomalainen numero III. Imuri on kytketty verkkoon."
+    },
+    {
+     "text": "Laite on vesitiivis, joten sitä voi käyttää sateessa ja ulkona.",
+     "feedback": "Merkki ei kerro pölyn- ja vedenkestosta. Se kertoo, miten laite suojaa sähköiskulta."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Suojausluokan merkki kertoo, miten laite suojaa sähköiskulta. Luokan I merkki on maadoitusmerkki, luokan II kaksi sisäkkäistä neliötä ja luokan III vinoneliö, jossa on numero III.",
+    "**Päätelmä:** Kuvassa on kaksi sisäkkäistä neliötä, joten laite on luokkaa II eli kaksoiseristetty. Maadoitusta ei tarvita."
+   ]
+  },
+  {
+   "id": "p-18",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "graph",
+    "concept"
+   ],
+   "min": 2,
+   "review": [
+    "fy6-15"
+   ],
+   "figure": "fy6-15/ex-kuorma",
+   "nimi": "Sulakkeen raja",
+   "kysymys": "Kuvassa on keittiön pistorasiaryhmän laitteiden yhteisteho ajan funktiona. Ryhmän sulake on $16\\,\\text{A}$ ja jännite $230\\,\\text{V}$. Milloin teho ylittää sulakkeen sallimman tehon?",
+   "choices": [
+    {
+     "text": "Välillä $4\\ldots 16\\,\\text{min}$.",
+     "feedback": "Välillä $4\\ldots 10\\,\\text{min}$ teho on $3000\\,\\text{W}$, mikä on alle rajan $3680\\,\\text{W}$."
+    },
+    {
+     "text": "Vain välillä $10\\ldots 16\\,\\text{min}$.",
+     "correct": true,
+     "feedback": "Oikein. Sallittu teho on $16\\,\\text{A} \\cdot 230\\,\\text{V} = 3680\\,\\text{W}$. Vain välillä $10\\ldots 16\\,\\text{min}$ teho on $4000\\,\\text{W}$ ja ylittää rajan."
+    },
+    {
+     "text": "Välillä $10\\ldots 16\\,\\text{min}$ ja $24\\ldots 30\\,\\text{min}$.",
+     "feedback": "Välillä $24\\ldots 30\\,\\text{min}$ teho on $3500\\,\\text{W}$, mikä on alle rajan $3680\\,\\text{W}$."
+    },
+    {
+     "text": "Ei koskaan, koska keskiteho jää rajan alle.",
+     "feedback": "Keskiteho on noin $2800\\,\\text{W}$, mutta sulake reagoi kulloiseenkin virtaan, ei keskiarvoon. Hetkellinen teho ylittää rajan."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Sulake kestää virran $16\\,\\text{A}$. Jännitteellä $230\\,\\text{V}$ sallittu teho on $P = UI = 230\\,\\text{V} \\cdot 16\\,\\text{A} = 3680\\,\\text{W}$.",
+    "**Päätelmä:** Kuvasta teho on $1000\\,\\text{W}$, $3000\\,\\text{W}$, $4000\\,\\text{W}$, $2000\\,\\text{W}$ ja $3500\\,\\text{W}$. Vain $4000\\,\\text{W}$ ylittää rajan $3680\\,\\text{W}$, eli välillä $10\\ldots 16\\,\\text{min}$."
+   ]
+  },
+  {
+   "id": "p-19",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 4,
+   "review": [
+    "fy6-10"
+   ],
+   "figure": "fy6-10/check-graph",
+   "nimi": "Pallojen varaus kuvaajasta",
+   "kysymys": "Kuvassa on kahden samanlaisen, yhtä suuresti varatun pienen pallon välinen voima keskipisteiden etäisyyden funktiona. Lue kuvasta voima etäisyydellä $9{,}0\\,\\text{cm}$ ja laske kummankin pallon varauksen suuruus nanocoulombeina.",
+   "answer": 30.017,
+   "unit": "nC",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 3001.67,
+     "feedback": "Et muuttanut senttimetrejä metreiksi. Etäisyys on $0{,}090\\,\\text{m}$, ei $9{,}0\\,\\text{m}$."
+    },
+    {
+     "value": 949.211,
+     "feedback": "Käytit voimana $1{,}00\\,\\text{N}$. Kuvan voima on $1{,}00\\,\\text{mN} = 1{,}00 \\cdot 10^{-3}\\,\\text{N}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Etäisyydellä $r = 9{,}0\\,\\text{cm} = 0{,}090\\,\\text{m}$ voima on $F = 1{,}00\\,\\text{mN} = 1{,}00 \\cdot 10^{-3}\\,\\text{N}$.",
+    "**Periaate ja ratkaisu symbolisesti:** Varaukset ovat yhtä suuret, joten Coulombin laki on $F = k\\dfrac{Q^2}{r^2}$. Ratkaistaan varaus: $Q = r\\sqrt{\\dfrac{F}{k}}$.",
+    "**Sijoitus:** $Q = 0{,}090\\,\\text{m} \\cdot \\sqrt{\\dfrac{1{,}00 \\cdot 10^{-3}\\,\\text{N}}{8{,}99 \\cdot 10^{9}\\,\\text{N·m}^2/\\text{C}^2}} = 3{,}0 \\cdot 10^{-8}\\,\\text{C} = 30\\,\\text{nC}$.",
+    "**Järkevyys:** Tarkistus: $F = 8{,}99 \\cdot 10^{9} \\cdot (30 \\cdot 10^{-9})^2 / 0{,}090^2\\,\\text{N} = 1{,}0\\,\\text{mN}$. Varaus on nanocoulombien luokkaa kuten staattisessa sähköistymisessä."
+   ]
+  },
+  {
+   "id": "p-20",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math",
+    "transfer"
+   ],
+   "min": 4,
+   "review": [
+    "fy6-12"
+   ],
+   "nimi": "Elektronisuihkun vauhti",
+   "kysymys": "Elektroni lähtee levosta ja kiihtyy sähkökentässä $300\\,\\text{V}$:n jännitteen läpi. Laske elektronin vauhti jännitteen jälkeen. Elektronin massa on $9{,}109 \\cdot 10^{-31}\\,\\text{kg}$, ja painovoima jätetään huomiotta.",
+   "answer": 10272400.0,
+   "unit": "m/s",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 7263680.0,
+     "feedback": "Unohdit kertoimen 2. Energiaperiaate on $\\tfrac12 mv^2 = eU$, joten $v^2 = \\dfrac{2eU}{m}$."
+    },
+    {
+     "value": 105522000000000.0,
+     "feedback": "Unohdit neliöjuuren. Lauseke $\\dfrac{2eU}{m}$ on vauhdin neliö $v^2$, ei vauhti."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $U = 300\\,\\text{V}$, $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$ ja $m = 9{,}109 \\cdot 10^{-31}\\,\\text{kg}$; kysytään vauhti $v$.",
+    "**Periaate ja ratkaisu symbolisesti:** Vain sähköinen voima tekee työn $W = eU$, ja se muuttuu liike-energiaksi: $eU = \\tfrac12 mv^2$. Siis $v = \\sqrt{\\dfrac{2eU}{m}}$.",
+    "**Sijoitus:** $v = \\sqrt{\\dfrac{2 \\cdot 1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 300\\,\\text{V}}{9{,}109 \\cdot 10^{-31}\\,\\text{kg}}} = 1{,}03 \\cdot 10^{7}\\,\\text{m/s}$.",
+    "**Järkevyys:** Vauhti on noin $3\\,\\%$ valonnopeudesta, joten klassinen laskenta kelpaa. Elektronin energia on $300\\,\\text{eV}$."
+   ]
+  },
+  {
+   "id": "p-21",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math",
+    "transfer"
+   ],
+   "min": 5,
+   "review": [
+    "fy6-13"
+   ],
+   "nimi": "Eristeellinen levykondensaattori",
+   "kysymys": "Levykondensaattorin levyt ovat neliöitä, joiden sivu on $20\\,\\text{cm}$. Levyjen väli on $0{,}50\\,\\text{mm}$, ja väliä täyttää eriste, jonka suhteellinen permittiivisyys on $3{,}0$. Kondensaattori kytketään $12\\,\\text{V}$:n jännitelähteeseen. Laske kondensaattorin varaus nanocoulombeina.",
+   "answer": 25.5,
+   "unit": "nC",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 8.49984,
+     "feedback": "Jätit suhteellisen permittiivisyyden pois. Eriste kolminkertaistaa kapasitanssin, joten kaavaan kuuluu tekijä $\\varepsilon_\\text{r} = 3{,}0$."
+    },
+    {
+     "value": 127.498,
+     "feedback": "Käytit pinta-alana sivun pituutta $0{,}20\\,\\text{m}$. Pinta-ala on sivun neliö: $A = (0{,}20\\,\\text{m})^2 = 0{,}040\\,\\text{m}^2$."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $A = (0{,}20\\,\\text{m})^2 = 0{,}040\\,\\text{m}^2$, $d = 0{,}50\\,\\text{mm} = 5{,}0 \\cdot 10^{-4}\\,\\text{m}$, $\\varepsilon_\\text{r} = 3{,}0$, $U = 12\\,\\text{V}$ ja $\\varepsilon_0 = 8{,}854 \\cdot 10^{-12}\\,\\text{F/m}$; kysytään varaus $Q$.",
+    "**Periaate ja ratkaisu symbolisesti:** Levykondensaattorin kapasitanssi on $C = \\varepsilon_0 \\varepsilon_\\text{r}\\dfrac{A}{d}$ ja varaus $Q = CU$. Siis $Q = \\dfrac{\\varepsilon_0 \\varepsilon_\\text{r} A U}{d}$.",
+    "**Sijoitus:** $C = \\dfrac{8{,}854 \\cdot 10^{-12}\\,\\text{F/m} \\cdot 3{,}0 \\cdot 0{,}040\\,\\text{m}^2}{5{,}0 \\cdot 10^{-4}\\,\\text{m}} = 2{,}1 \\cdot 10^{-9}\\,\\text{F}$ ja $Q = 2{,}125 \\cdot 10^{-9}\\,\\text{F} \\cdot 12\\,\\text{V} = 2{,}55 \\cdot 10^{-8}\\,\\text{C} = 25\\,\\text{nC}$.",
+    "**Järkevyys:** Ilman eristettä kapasitanssi olisi $0{,}71\\,\\text{nF}$, eli kolmasosa. Eriste kolminkertaistaa kapasitanssin ja saman jännitteen varauksen."
+   ]
+  },
+  {
+   "id": "p-22",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 5,
+   "review": [
+    "fy6-13"
+   ],
+   "figure": "fy6-13/ex-qu2",
+   "nimi": "Kondensaattorin purkausteho",
+   "kysymys": "Kuvassa on kondensaattorin jännite sen varauksen funktiona latauksen aikana. Kondensaattori on varattu kuvan loppupisteeseen asti ja puretaan sitten täysin ajassa $0{,}20\\,\\text{ms}$. Laske keskimääräinen purkausteho.",
+   "answer": 2.4,
+   "unit": "W",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 4.8,
+     "feedback": "Käytit energiana tuloa $QU$. Kondensaattorin energia on $W = \\tfrac12 QU$, eli puolet siitä."
+    },
+    {
+     "value": 0.0024,
+     "feedback": "Käytit aikana $0{,}20\\,\\text{s}$. Aika on $0{,}20\\,\\text{ms} = 2{,}0 \\cdot 10^{-4}\\,\\text{s}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Suora päättyy pisteeseen $(120\\,\\mu\\text{C};\\ 8\\,\\text{V})$. Siis $Q = 120\\,\\mu\\text{C} = 1{,}20 \\cdot 10^{-4}\\,\\text{C}$ ja $U = 8\\,\\text{V}$. Purkausaika on $t = 0{,}20\\,\\text{ms} = 2{,}0 \\cdot 10^{-4}\\,\\text{s}$.",
+    "**Periaate ja ratkaisu symbolisesti:** Kondensaattorin energia on $W = \\tfrac12 QU$. Keskimääräinen teho on energia jaettuna ajalla: $P = \\dfrac{W}{t} = \\dfrac{QU}{2t}$.",
+    "**Sijoitus:** $W = \\tfrac12 \\cdot 1{,}20 \\cdot 10^{-4}\\,\\text{C} \\cdot 8\\,\\text{V} = 4{,}8 \\cdot 10^{-4}\\,\\text{J}$ ja $P = \\dfrac{4{,}8 \\cdot 10^{-4}\\,\\text{J}}{2{,}0 \\cdot 10^{-4}\\,\\text{s}} = 2{,}4\\,\\text{W}$.",
+    "**Järkevyys:** Energia on alle millijoulen, mutta se purkautuu alle millisekunnissa, joten teho on watin luokkaa. Tilanne on kuin salamavalossa."
+   ]
+  },
+  {
+   "id": "p-23",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 4,
+   "review": [
+    "fy6-14"
+   ],
+   "figure": "fy6-14/ex-led",
+   "nimi": "LEDin etuvastus",
+   "kysymys": "Vihreä LED kytketään sarjaan etuvastuksen kanssa $5{,}0\\,\\text{V}$:n jännitelähteeseen. LEDin halutaan toimivan virralla $10\\,\\text{mA}$. Lue kuvasta LEDin jännite tällä virralla ja laske etuvastuksen resistanssi.",
+   "answer": 280.0,
+   "unit": "Ω",
+   "tolerance": 0.04,
+   "mistakes": [
+    {
+     "value": 500.0,
+     "feedback": "Jaoit koko lähdejännitteen virralla. Osa jännitteestä jää LEDin yli, joten vastuksen yli on vain $U - U_\\text{D}$."
+    },
+    {
+     "value": 220.0,
+     "feedback": "Jaoit LEDin jännitteen virralla. Vastuksen yli on lähteen jännitteestä se osa, joka ei jää LEDin yli: $U - U_\\text{D}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Virralla $I = 10\\,\\text{mA} = 0{,}010\\,\\text{A}$ LEDin jännite on $U_\\text{D} = 2{,}2\\,\\text{V}$.",
+    "**Periaate ja ratkaisu symbolisesti:** Kirchhoffin 2. laki piirille: $U - RI - U_\\text{D} = 0$. Siis $R = \\dfrac{U - U_\\text{D}}{I}$.",
+    "**Sijoitus:** $R = \\dfrac{5{,}0\\,\\text{V} - 2{,}2\\,\\text{V}}{0{,}010\\,\\text{A}} = 280\\,\\Omega$.",
+    "**Järkevyys:** Vastuksen yli on $2{,}8\\,\\text{V}$ ja LEDin yli $2{,}2\\,\\text{V}$, yhteensä $5{,}0\\,\\text{V}$. Etuvastus on satojen ohmien luokkaa, kuten LED-kytkennöissä."
+   ]
+  },
+  {
+   "id": "p-24",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "transfer"
+   ],
+   "min": 5,
+   "review": [
+    "fy6-15"
+   ],
+   "figure": "fy6-15/ex-askel",
+   "nimi": "Askeljännite",
+   "kysymys": "Maahan on pudonnut sähköjohto, ja kuvassa on maan potentiaali etäisyyden funktiona johtimen kosketuskohdasta. Henkilö seisoo niin, että hänen toinen jalkansa on $2{,}0\\,\\text{m}$ ja toinen $3{,}0\\,\\text{m}$ päässä kosketuskohdasta. Kehon resistanssi jalalta jalalle on $4{,}0\\,\\text{k}\\Omega$. Laske kehon läpi kulkeva virta milliampeereina.",
+   "answer": 50.0,
+   "unit": "mA",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 150.0,
+     "feedback": "Käytit jännitteenä vain toisen jalan potentiaalia $600\\,\\text{V}$. Kehossa vaikuttaa jalkojen potentiaalien erotus eli askeljännite."
+    },
+    {
+     "value": 250.0,
+     "feedback": "Laskit potentiaalit yhteen. Jännite on potentiaalien erotus $V_1 - V_2$, ei summa."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Etäisyydellä $2{,}0\\,\\text{m}$ potentiaali on $V_1 = 600\\,\\text{V}$ ja etäisyydellä $3{,}0\\,\\text{m}$ se on $V_2 = 400\\,\\text{V}$.",
+    "**Periaate ja ratkaisu symbolisesti:** Kehon yli vaikuttaa askeljännite $U = V_1 - V_2$. Ohmin lain mukaan virta on $I = \\dfrac{U}{R} = \\dfrac{V_1 - V_2}{R}$.",
+    "**Sijoitus:** $U = 600\\,\\text{V} - 400\\,\\text{V} = 200\\,\\text{V}$ ja $I = \\dfrac{200\\,\\text{V}}{4000\\,\\Omega} = 0{,}050\\,\\text{A} = 50\\,\\text{mA}$.",
+    "**Järkevyys:** $50\\,\\text{mA}$ on vaarallisen suuri virta. Siksi pudonnutta johtoa lähestytään pienin askelin tai hypyin jalat yhdessä."
+   ]
+  },
+  {
+   "id": "p-25",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "transfer"
+   ],
+   "min": 5,
+   "review": [
+    "fy6-16"
+   ],
+   "figure": "fy6-16/lataus-ex",
+   "nimi": "Latauksen energia ja toimintamatka",
+   "kysymys": "Kuvassa on latausaseman verkosta ottama teho yhden sähköauton latauksen aikana. Koko latausenergia päätyy akkuun, ja auto kuluttaa ajossa keskimäärin $18\\,\\text{kWh}$ sataa kilometriä kohti. Kuinka monta kilometriä latauksella pääsee ajamaan?",
+   "answer": 152.778,
+   "unit": "km",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 183.333,
+     "feedback": "Kerroit koko ajan korkeimmalla teholla: $11\\,\\text{kW} \\cdot 3{,}0\\,\\text{h} = 33\\,\\text{kWh}$. Teho oli $11\\,\\text{kW}$ vain kaksi tuntia, sitten $5{,}5\\,\\text{kW}$."
+    },
+    {
+     "value": 1.52778,
+     "feedback": "Jaoit energian sadan kilometrin kulutuksella mutta et kertonut tulosta sadalla. Tulos $1{,}53$ kertoo sadan kilometrin jaksojen määrän."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Teho on $11\\,\\text{kW}$ ajan $2{,}0\\,\\text{h}$ ja $5{,}5\\,\\text{kW}$ ajan $1{,}0\\,\\text{h}$ (väli $2{,}0\\ldots 3{,}0\\,\\text{h}$).",
+    "**Periaate ja ratkaisu symbolisesti:** Energia on teho kertaa aika, ja vaihtelevalla teholla se on kuvaajan alle jäävä pinta-ala: $W = P_1 t_1 + P_2 t_2$. Matka on $s = \\dfrac{W}{18\\,\\text{kWh}} \\cdot 100\\,\\text{km}$.",
+    "**Sijoitus:** $W = 11\\,\\text{kW} \\cdot 2{,}0\\,\\text{h} + 5{,}5\\,\\text{kW} \\cdot 1{,}0\\,\\text{h} = 27{,}5\\,\\text{kWh}$ ja $s = \\dfrac{27{,}5\\,\\text{kWh}}{18\\,\\text{kWh}} \\cdot 100\\,\\text{km} = 153\\,\\text{km}$.",
+    "**Järkevyys:** Kolmen tunnin latauksella saadaan noin $28\\,\\text{kWh}$, joka riittää sadan kilometrin ajoon ja vähän yli. Matka on tavallisen sähköauton arkipäivän ajoa."
+   ]
+  },
+  {
+   "id": "p-26",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "graph",
+    "concept"
+   ],
+   "min": 4,
+   "review": [
+    "fy6-12"
+   ],
+   "figure": "fy6-12/ex-vgraph",
+   "nimi": "Protoni potentiaalissa",
+   "kysymys": "Kuvassa on potentiaali levyjen välissä, kun matka $x$ mitataan negatiivisesta levystä. Protoni siirretään hitaasti paikasta $x = 1{,}0\\,\\text{cm}$ paikkaan $x = 3{,}0\\,\\text{cm}$. Mikä väite on oikein?",
+   "choices": [
+    {
+     "text": "Protonin potentiaalienergia pienenee $100\\,\\text{eV}$, koska se lähestyy positiivista levyä.",
+     "feedback": "Positiivinen levy hylkii protonia. Kun proton lähestyy sitä, potentiaalienergia kasvaa, ei pienene."
+    },
+    {
+     "text": "Protonin potentiaalienergia kasvaa $150\\,\\text{eV}$, koska potentiaali on paikassa $x = 3{,}0\\,\\text{cm}$ $150\\,\\text{V}$.",
+     "feedback": "Energian muutos riippuu potentiaalien erotuksesta $150\\,\\text{V} - 50\\,\\text{V} = 100\\,\\text{V}$, ei loppupisteen potentiaalista."
+    },
+    {
+     "text": "Protonin potentiaalienergia kasvaa $100\\,\\text{eV}$, joten kenttä tekee negatiivista työtä.",
+     "correct": true,
+     "feedback": "Oikein. Potentiaali nousee $50\\,\\text{V}$:sta $150\\,\\text{V}$:iin, joten $\\Delta E_\\text{p} = e \\cdot 100\\,\\text{V} = 100\\,\\text{eV}$. Kenttä työntää protonia takaisin, joten sen työ on negatiivinen."
+    },
+    {
+     "text": "Potentiaalienergia ei muutu, koska kenttä on homogeeninen.",
+     "feedback": "Homogeeninen kenttä tarkoittaa tasaista voimaa, ei tasaista potentiaalia. Potentiaali nousee $50\\,\\text{V}$ jokaista senttimetriä kohti."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Suora nousee tasaisesti: potentiaali on $V(1{,}0\\,\\text{cm}) = 50\\,\\text{V}$ ja $V(3{,}0\\,\\text{cm}) = 150\\,\\text{V}$. Potentiaalien erotus on $\\Delta V = 100\\,\\text{V}$.",
+    "**Päätelmä:** Varauksen potentiaalienergian muutos on $\\Delta E_\\text{p} = Q\\,\\Delta V = e \\cdot 100\\,\\text{V} = 100\\,\\text{eV}$. Se on positiivinen, joten potentiaalienergia kasvaa ja kentän työ on negatiivinen."
+   ]
+  },
+  {
+   "id": "p-27",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "experiment",
+    "concept"
+   ],
+   "min": 4,
+   "review": [
+    "fy6-13"
+   ],
+   "nimi": "Eriste kondensaattorin väliin",
+   "kysymys": "Oppilas lataa levykondensaattorin jännitelähteellä, irrottaa lähteen ja työntää sitten levyjen väliin eristelevyn, jonka suhteellinen permittiivisyys on $3{,}0$. Mitä jännitemittari näyttää eristeen työntämisen jälkeen?",
+   "choices": [
+    {
+     "text": "Jännite pysyy samana, koska jännite on aina jännitelähteen eikä kondensaattorin ominaisuus.",
+     "feedback": "Lähde on irrotettu, joten se ei enää aseta jännitettä. Jännite määräytyy kaavasta $U = \\dfrac{Q}{C}$."
+    },
+    {
+     "text": "Jännite kolminkertaistuu, koska eriste vahvistaa sähkökenttää levyjen välissä.",
+     "feedback": "Eriste polarisoituu ja heikentää kenttää levyjen välissä. Kenttä ja jännite pienenevät, eivät kasva."
+    },
+    {
+     "text": "Varaus kolminkertaistuu, mutta jännite pysyy silti samana kuin ennen eristeen työntämistä.",
+     "feedback": "Varaus ei voi kasvaa, kun lähde on irrotettu: levyille ei tule lisää varausta mistään. Varaus pysyy samana."
+    },
+    {
+     "text": "Jännite pienenee kolmasosaan, koska varaus pysyy ja kapasitanssi kolminkertaistuu.",
+     "correct": true,
+     "feedback": "Oikein. Lähde on irrotettu, joten varaus pysyy samana. Kapasitanssi kasvaa kolminkertaiseksi, joten $U = \\dfrac{Q}{C}$ pienenee kolmasosaan."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Irrotetun kondensaattorin varaus $Q$ pysyy vakiona. Eriste kasvattaa kapasitanssia kertoimella $\\varepsilon_\\text{r}$, ja jännite on $U = \\dfrac{Q}{C}$.",
+    "**Päätelmä:** Uusi kapasitanssi on $3{,}0\\,C$ ja varaus ei muutu, joten uusi jännite on $\\dfrac{Q}{3{,}0\\,C} = \\dfrac{U}{3{,}0}$. Jännite pienenee kolmasosaan, ja myös energia $\\dfrac{Q^2}{2C}$ pienenee kolmasosaan."
+   ]
+  },
+  {
+   "id": "p-28",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "communication",
+    "concept"
+   ],
+   "min": 3,
+   "review": [
+    "fy6-10",
+    "fy6-13",
+    "fy6-15"
+   ],
+   "nimi": "Miksi kipinä ei vahingoita?",
+   "kysymys": "Ovenkahvaan koskettaessa kipinän jännite on noin $6\\,\\text{kV}$, mutta isku ei vahingoita. Mikä perustelu selittää tämän parhaiten?",
+   "choices": [
+    {
+     "text": "Kipinän jännite on todellisuudessa alle $50\\,\\text{V}$, koska staattinen sähkö on heikompaa kuin verkkosähkö.",
+     "feedback": "Noin $3\\,\\text{mm}$:n kipinä vaatii ilmassa noin $9\\,\\text{kV}$. Staattinen sähkö ei ole heikompaa: sen varaus on pieni."
+    },
+    {
+     "text": "Keho on pieni kondensaattori, joten kipinässä siirtyy vain vähän varausta ja energiaa, ja purkaus on hyvin lyhyt.",
+     "correct": true,
+     "feedback": "Oikein. Vaaraan vaikuttavat kehon läpi kulkevan virran suuruus ja kesto, ja kipinässä varausta ja energiaa on hyvin vähän."
+    },
+    {
+     "text": "Jännite on vaarallinen vasta yli $10\\,\\text{kV}$:n arvoilla, ja ovenkahvan kipinän jännite jää juuri tämän rajan alle.",
+     "feedback": "Vaaran ratkaisee virta ja sen kesto, ei jännitteen raja. Pieni jännite voi olla vaarallinen, jos se ajaa virran kehon läpi."
+    },
+    {
+     "text": "Ilma on eriste, joten kipinän virta ei kulje kehon kautta lainkaan vaan ohittaa sen.",
+     "feedback": "Kipinä on ilman läpilyönti, ja virta kulkee ilmavälin ja kehon kautta. Isku ei vahingoita, koska virran kuljettama varaus on pieni ja kesto lyhyt."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Vaara riippuu kehon läpi kulkevasta virrasta ja sen kestosta, eli siirtyvästä varauksesta ja energiasta. Keho on pieni kondensaattori, jonka kapasitanssi on noin $100\\,\\text{pF}$.",
+    "**Päätelmä:** Jännitteellä $6\\,\\text{kV}$ varaus on $Q = CU = 100\\,\\text{pF} \\cdot 6\\,\\text{kV} = 0{,}6\\,\\mu\\text{C}$ ja energia $\\tfrac12 CU^2 = 1{,}8\\,\\text{mJ}$. Virran kuljettama varaus on häviävän pieni verrattuna vaaralliseen virtaan, joten kipinä ei vahingoita."
+   ]
+  }
+ ]
+}
