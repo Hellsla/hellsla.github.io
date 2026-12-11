@@ -206,6 +206,8 @@ jobs:
         run: python scripts/lumatutor.py && python scripts/test_lumatutor.py
       - name: the units outside the physics modules share one folder layout (jaksot/, scripts/jaksot.py)
         run: python scripts/jaksot.py && python scripts/test_jaksot.py
+      - name: TSC Flight Plan, menu and previous/next come from jaksot/transatlantic/lessons/ alone; no dead links (75.S2)
+        run: python scripts/test_tsc_flightplan.py
       - name: the thermal-insulation simulation of Transatlantic Space Camp (model against the closed form, strings; 71.1 PR 2.5b)
         run: python scripts/test_thermal_insulation.py
   checks-2:   # the page components in a browser, the review rules, the inquiry engine
@@ -221,6 +223,8 @@ jobs:
         with: { node-version: "22" }
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
       - run: python scripts/build.py --all && python scripts/build.py   # preview/ (every lesson) and site/ (the published ones; it is not committed fresh any more, work queue 0g PR 2)
+      - name: TSC links at 360, 390, 768, 1280 and 1440 px (visible, inside the screen, 40 px targets, built pages, no planned lesson linked; 75.S2)
+        run: python scripts/check_tsc_links.py --dir site
       - name: the solution editor under every exercise (Abitti's Digabi editor, loaded on the first click; copy for L'Math; teacher 2026-11-01)
         run: python scripts/test_writepad.py
       - name: "Tehtavat.gs, Virhe.gs and the grading page are generated from the built site (none is committed; work queue 0h PR 2); the tests below and the site's tyokalut/ read them"
