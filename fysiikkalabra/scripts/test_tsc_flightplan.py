@@ -67,7 +67,7 @@ track_links = re.findall(r'<li class="fp-card"><a href="([^"]+)"', pages[fp][1])
 expect("the Flight Plan links every live lesson once and no planned one", sorted(track_links) == sorted(L[n]["file"] for n in live), track_links)
 expect("the Flight Plan shows lesson 2 as planned, without a link", pages[fp][1].count('fp-card fp-planned') == 1 and 'transatlantic-lesson-2.html' not in pages[fp][1])
 card = re.search(r'<li class="fp-card"><a href="[^"]+">(.*?)</a></li>', pages[fp][1]).group(1)
-expect("a lesson card has phase and number, state, title and question", all(c in card for c in ("fp-card-n", "fp-card-state", "fp-card-t", "fp-card-q")) and "Phase I" in card and "Lesson 1" in card)
+expect("an open lesson card has the number, title and question and no state chip; a planned one has the chip", all(c in card for c in ("fp-card-n", "fp-card-t", "fp-card-q")) and "fp-card-state" not in card and "Lesson 1" in card and pages[fp][1].count("fp-card-state") == 1)
 expect("the Mission Control cards link only live lessons: the planned one has no link", 'transatlantic-lesson-2.html' not in pages["TSC.html"][1] and 'transatlantic-lesson-1.html' in pages["TSC.html"][1])
 menu_names = {f: re.findall(r'<nav class="ahjo-nav kr-nav"[^>]*><ul>(.*?)</ul>', b, re.S) for f, (t, b) in pages.items()}
 want = ["Mission Control", "Flight Plan", "Mission Projects", "Book Club"]

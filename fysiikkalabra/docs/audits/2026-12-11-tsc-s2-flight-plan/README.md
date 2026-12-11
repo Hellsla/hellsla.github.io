@@ -41,3 +41,12 @@ Jaettu muutos (`scripts/jaksot.py`, `templates/site.css`, `.github/workflows/`),
 | Flight Plan 390 px (pysty rata) | `flight-plan-390.png` |
 | Lesson 6 alku 390 / 1280 px | `lesson-6-top-390.png`, `lesson-6-top-1280.png` |
 | Edellinen/seuraava 390 / 1280 px | `pager-390.png`, `pager-1280.png` |
+
+## Katselmoinnit (2026-12-11)
+
+Visuaalinen: PASS (ei kriittisiä). Pedagoginen: PASS (ei esteitä). Tehdyt korjaukset: tilalaatta vain suunnitellulla lessonilla (avoin kortti
+on linkki), suunniteltu kortti neutraali katkoviivakehys (ei vaaleanpunaista täyttöä), kortin tunniste vain "Lesson N", kaikki neljä
+pysäkkiä samanvärisiä (ei "olet tässä" -vaikutelmaa), tavutus pois korteista, otsikon alleviivaus ja näkyvä kohdistus kortilla ja pysäkillä,
+Flight Plan -painike näkyvästi valittu myös lessonsivulla, lessonien vaihemäärä piilossa puhelimella (rata kertoo sen).
+Ei tehty: "Opens later" -rivi suunnitellulle kortille (uusi käyttöliittymäteksti, vaatii opettajan luvan); lesson 9:n maininta lesson 2:sta
+(toisen PR:n sisältöä); johdantolauseen sanamuoto; korttiruudukon sarakemäärä.

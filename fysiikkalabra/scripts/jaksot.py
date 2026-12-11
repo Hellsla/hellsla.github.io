@@ -656,8 +656,8 @@ def _track(d, b):
             ls = L.get(n)
             if not ls: continue
             live = ls["status"] == "live"
-            body = (f'<span class="fp-card-n">{esc(u.get("phase", "Phase"))} {esc(x["roman"])} \u00b7 {esc(u.get("lesson", "Lesson"))} {n}</span>'
-                    f'<span class="fp-card-state">{esc(st.get(ls["status"], ls["status"]))}</span>'
+            body = (f'<span class="fp-card-n">{esc(u.get("lesson", "Lesson"))} {n}</span>'
+                    + ("" if live else f'<span class="fp-card-state">{esc(st.get(ls["status"], ls["status"]))}</span>') +   # only a lesson that is not open says its state; an open one is a link
                     f'<span class="fp-card-t">{esc(ls["title"])}</span><span class="fp-card-q">{esc(ls["question"])}</span>')
             cards += (f'<li class="fp-card"><a href="{ls["file"]}">{body}</a></li>' if live
                       else f'<li class="fp-card fp-planned"><div>{body}</div></li>')
