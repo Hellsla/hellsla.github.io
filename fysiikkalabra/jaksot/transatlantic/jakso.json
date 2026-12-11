@@ -19,7 +19,9 @@
     "state": {
       "live": "Open",
       "planned": "Planned"
-    }
+    },
+    "log_add": "Add this to your Mission Log",
+    "log_open": "Open the Mission Log"
   },
   "pages": [
     {
@@ -763,6 +765,37 @@
               "title": "Mission Control",
               "href": "TSC.html"
             }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "transatlantic-mission-log.html",
+      "nav": "Mission Log",
+      "title": "Mission Log",
+      "lead": "A printable list for your notebook: what you did, what you learned and the evidence, lesson by lesson.",
+      "blocks": [
+        {
+          "type": "teksti",
+          "id": "about",
+          "title": "How to use it",
+          "text": [
+            "Print this page, or copy the boxes into your notebook. After each lesson, write the entry for that lesson while it is fresh.",
+            "Nothing on this page saves or sends what you write: there are no forms and no accounts. Keep the paper with the rest of your project documents."
+          ]
+        },
+        {
+          "type": "logi",
+          "id": "log",
+          "title": "Your entries",
+          "lead": "One entry for each lesson. Date, what you did, what you learned and your evidence.",
+          "note": "To print: use your browser's print command and choose A4. Each entry stays on one page.",
+          "prompts": "Questions the lesson asks in its wrap-up",
+          "fields": [
+            "Date",
+            "What I did",
+            "What I learned",
+            "Evidence or link"
           ]
         }
       ]
