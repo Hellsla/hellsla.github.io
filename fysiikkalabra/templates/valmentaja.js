@@ -240,6 +240,7 @@
       const seen = touched.get(t.id);
       if (seen && t0 - num(seen) < 7) return;
       if (opts.budget != null && t.min > opts.budget) return;
+      if (opts.skip && opts.skip.includes(t.id)) return;   // 69.3: "Ohita" in the one-at-a-time view; kept in the page's memory only
       let best = null;
       for (const c of compsOf(t)) {
         const cell = cs[t.unit + '|' + c], need = cell.W === 0 ? 0.6 : goal && sufficient(goal, c) && cell.W >= 2 && cell.M >= 0.5 ? 0 : 1 - cell.M, pull = 3 * need + (cell.due ? 2 : 0);   // the cell that needs the task most: of a task of several competencies
@@ -269,6 +270,44 @@
       return { id: c.task.id, task: c.task, cell: c.key, reason: { key, days }, score: Math.round(c.score * 100) / 100 };
     });
     return { diag: false, recs, cells: cs };
+  };
+
+  // (69.3) difficulty ladders and one task at a time. Both are pure functions of the log, the index and a day; nothing here is stored and no key is new.
+  // The tier of a task is 1 Rutiini, 2 Perus, 3 YO-tyyli (index field tier; a task with none is 2). A rung is five tasks of the tier answered right at the
+  // first attempt (the log's first-attempt rows of an automatically checked task with the result ok); the ladder only says which tier is next, it locks nothing.
+  const RUNG = 5;
+  const tierOf = (t) => ([1, 2, 3].includes(t.tier) ? t.tier : 2);
+  const ladder = (log, index, unitId) => {
+    const mine = index.tasks.map((t, i) => [t, i]).filter(([t]) => t.unit === unitId), right = new Set(), tried = new Set();
+    const ids = new Set(mine.map(([t]) => t.id));
+    for (const r of log) {
+      if (!ids.has(r[1])) continue;
+      tried.add(r[1]);
+      if (r[4] === 1 && r[2] === 'a' && r[3] === 'ok') right.add(r[1]);
+    }
+    const tiers = [1, 2, 3].map((n) => {
+      const list = mine.filter(([t]) => tierOf(t) === n).sort((a, b) => a[0].min - b[0].min || a[1] - b[1]).map(([t]) => t);
+      if (!list.length) return null;
+      const r = list.filter((t) => right.has(t.id)).length;
+      return { tier: n, total: list.length, right: r, dots: Math.min(r, RUNG), tasks: list, next: list.find((t) => !tried.has(t.id)) || list.find((t) => !right.has(t.id)) || list[0] };
+    }).filter(Boolean);
+    const cur = (tiers.find((x) => x.right < RUNG) || tiers[tiers.length - 1] || {}).tier || null;
+    return { unit: unitId, tiers, cur };
+  };
+  // the next task of the one-at-a-time view: the first of the recommendations (the ones named in opts.skip left out), and how many tasks were
+  // started today (a task's first attempt of the student's own day), for the counter
+  const nextOne = (index, d, todayStr, opts) => {
+    const res = recommend(index, d, todayStr, opts), by = new Set(index.tasks.map((t) => t.id)), seen = new Set(), tried = new Set();
+    for (const r of d.log || []) { if (by.has(r[1])) tried.add(r[1]); if (r[4] === 1 && by.has(r[1]) && dayOf(r[0]) === todayStr) seen.add(r[1]); }
+    let rec = res.recs[0] || null;
+    if (rec) {   // the ladder decides the tier: a task above the topic's current rung is replaced by an untried task of the current tier (the student can still open any tier from the ladder)
+      const lad = ladder(d.log || [], index, rec.task.unit), cur = lad.tiers.find((x) => x.tier === lad.cur);
+      if (cur && tierOf(rec.task) > cur.tier) {
+        const skip = (opts && opts.skip) || [], alt = cur.tasks.find((t) => !tried.has(t.id) && !skip.includes(t.id));
+        if (alt) rec = { id: alt.id, task: alt, cell: alt.unit + '|' + (compsOf(alt)[0] || ''), reason: rec.reason, score: rec.score };
+      }
+    }
+    return { diag: res.diag, rec, done: seen.size };
   };
 
   // old log rows folded into the cells' summaries (the page that holds the index does it: a unit page has none): the oldest rows go, what the
@@ -457,7 +496,7 @@
     }
     return { days: out, ended: false, end: str(e), start: p.start };
   };
-  window.flCoach = { cells, recommend, compact, evidence, today, COMPS, readSet, writeSet, within, SET_KEY, GOALS, repeated, hardSteps, miniOrder, path, readPath, writePath, trainDays, pathEnd, PATH_KEY, validPath };
+  window.flCoach = { cells, recommend, ladder, nextOne, tierOf, RUNG, compact, evidence, today, COMPS, readSet, writeSet, within, SET_KEY, GOALS, repeated, hardSteps, miniOrder, path, readPath, writePath, trainDays, pathEnd, PATH_KEY, validPath };
 
   // ---- (d) the views ----
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
@@ -547,7 +586,55 @@
       holder.replaceChildren(box, el('p', 'coach-note', T.note));
       areas.hidden = false;
     }
+    showOne();
     showHeat(res);
+  };
+  // (69.3) one task at a time: the first recommendation as a card, Ohita takes the next one; the skipped ones live in this page's memory only
+  const one = document.getElementById('coach-one');
+  const skipped = [];
+  const unitLabel = (id) => { const u = index.units.find((x) => x.id === id); return u ? (u.n ? u.n + ' ' : '') + u.title : id; };
+  const showOne = () => {
+    if (!one) return;
+    const body = one.querySelector('.coach-one-body'), res = nextOne(index, d, t, { goal: st.goal, courses: st.courses, skip: skipped });
+    if (res.diag || !res.rec) { if (skipped.length && !res.diag) { body.replaceChildren(); return; } one.hidden = true; body.replaceChildren(); return; }
+    const r = res.rec, tk = r.task, n = res.done + 1, M = RUNG;
+    const head = el('p', 'coach-one-head'), bar = el('div', 'coach-one-bar'), fill = el('i');
+    fill.style.width = Math.min(100, Math.round(res.done / M * 100)) + '%'; bar.setAttribute('aria-hidden', 'true'); bar.append(fill);
+    head.append(el('span', '', fmt(n <= M ? T.one_n : T.one_more, { n, m: M })), el('span', '', fmt(T.min, { n: tk.min })));
+    const card = el('div', 'coach-one-card'), lab = el('p', 'coach-one-label', unitLabel(tk.unit) + ' · ' + T['tier_' + tierOf(tk)]);
+    card.append(lab, el('h3', '', named(tk)), el('p', 'coach-why', reason(r.reason)));
+    const acts = el('div', 'coach-one-acts'), skip = el('button', 'coach-skip', T.skip); skip.type = 'button';
+    const go = el('a', 'coach-go', T.one_go); go.href = tk.href;
+    skip.addEventListener('click', () => { skipped.push(tk.id); showOne(); const f = one.querySelector('.coach-skip') || one.querySelector('h2'); if (f) { if (f.tagName === 'H2') { f.tabIndex = -1; one.hidden = false; } f.focus(); } });
+    acts.append(skip, go);
+    body.replaceChildren(head, bar, card, acts);
+    one.hidden = false;
+  };
+  // (69.3) the difficulty ladder of one topic: three tiers, a rung is five right at the first attempt; every tier can be opened at any time
+  let ladderUnit = null;
+  const showLadder = (view, holder) => {
+    const units = view.units; if (!units.length) return;
+    if (!ladderUnit || !units.some((u) => u.id === ladderUnit)) ladderUnit = (nextOne(index, d, t, { goal: st.goal, courses: st.courses }).rec || { task: { unit: units[0].id } }).task.unit;
+    if (!units.some((u) => u.id === ladderUnit)) ladderUnit = units[0].id;
+    const box = el('div', 'coach-ladder'), sel2 = el('select', 'coach-ladder-unit'), list = el('ol', 'coach-ladder-list');
+    sel2.id = 'coach-ladder-unit'; sel2.setAttribute('aria-labelledby', 'coach-heat-h coach-ladder-unit');
+    for (const u of units) { const o = el('option', '', unitLabel(u.id)); o.value = u.id; if (u.id === ladderUnit) o.selected = true; sel2.append(o); }
+    const draw = () => {
+      const lad = ladder(d.log, index, ladderUnit), rows = [];
+      for (const x of lad.tiers) {
+        const li = el('li', 'coach-rung' + (x.tier === lad.cur ? ' cur' : '')), h = el('h4', '', T['tier_' + x.tier]);
+        const dots = el('span', 'coach-dots'); dots.setAttribute('aria-hidden', 'true');
+        for (let i = 0; i < RUNG; i++) dots.append(el('b', i < x.dots ? 'f' : ''));
+        const txt = fmt(T.right_n, { n: x.dots, m: RUNG }), cnt = el('span', 'coach-rung-n', txt);
+        const a = el('a', 'coach-go', x.tier === lad.cur ? T.cont : T.one_go); a.href = x.next.href;
+        a.setAttribute('aria-label', a.textContent + ' · ' + unitLabel(ladderUnit) + ' · ' + T['tier_' + x.tier]);
+        if (x.tier === lad.cur) li.setAttribute('aria-current', 'true');
+        li.append(h, dots, cnt, el('span', 'coach-rung-t', count(x.total)), a); rows.push(li);
+      }
+      list.replaceChildren(...rows);
+    };
+    sel2.addEventListener('change', () => { ladderUnit = sel2.value; draw(); });
+    draw(); box.append(sel2, list); holder.append(box);
   };
   // (69.2) the heat map: the units (rows) by the six competencies (columns), the cells' states of flCoach.cells as a mark, a word and a colour; a cell opens its pack
   // (the tasks with that unit and competency, by tier) beside no new state: nothing here is stored, the open cell is only on the page
@@ -651,8 +738,10 @@
       const r = pack.getBoundingClientRect();
       if (r.bottom > innerHeight || r.top < 0) pack.scrollIntoView({ block: 'nearest' });   // on a phone the pack is under the grid
     });
-    heat.querySelector('.coach-heat-body').replaceChildren(cur, el('div', 'coach-heat-scroll', null), legend, pack);
+    const lh = el('div', 'coach-ladder-holder');
+    heat.querySelector('.coach-heat-body').replaceChildren(cur, el('div', 'coach-heat-scroll', null), legend, pack, lh);
     heat.querySelector('.coach-heat-scroll').append(table);
+    showLadder(view, lh);
     open(sel && pool.has(sel) ? sel : '');
     heat.hidden = false;
   };
