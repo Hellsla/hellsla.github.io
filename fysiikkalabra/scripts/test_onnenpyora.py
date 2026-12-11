@@ -436,6 +436,19 @@ with sync_playwright() as pw:
         check(r["out"] == [] and not r["closeOnResult"] and not r["closeOnWheel"], f"800x390: everything inside the screen, Sulje covers nothing ({r})")
         ctx.close()
 
+
+    # an already numbered question list is not numbered twice ("1. …", "2) …"); a number that belongs to the question stays
+    ctx, page, reqs, errs = open_page(br, reduced=True)
+    open_wheel(page); page.click("#wheelTabQ")
+    page.fill("#wheelQuestions", "1. Kysymys A?\n2) Kysymys B?\n3.Kysymys C?\n42 on vastaus: Kysymys D?\n5.")
+    seen = {}
+    for _ in range(120):
+        page.click("#wheelSpin"); r = page.inner_text("#wheelResult"); seen[r.split(".")[0]] = r
+        if len(seen) == 5: break
+    check(seen.get("1") == "1. Kysymys A?" and seen.get("2") == "2. Kysymys B?", f"numbered lines are not numbered twice ({seen.get('1')!r}, {seen.get('2')!r})")
+    check(seen.get("3") == "3. 3.Kysymys C?" and seen.get("4") == "4. 42 on vastaus: Kysymys D?" and seen.get("5") == "5. 5.", f"only 'number + dot/paren + space' is removed ({seen.get('3')!r}, {seen.get('4')!r}, {seen.get('5')!r})")
+    ctx.close()
+
     # ---- real animation, keyboard -------------------------------------------
     ctx, page, reqs, errs = open_page(br)
     open_wheel(page)
