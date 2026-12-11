@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 81a276e991c1aec8
+CONTENT-HASH: ee1670c952bb84c5
 
 Kierros 1. Yksikkö fy9-sahkokentta, 28 tehtävää, fi, fi-easy ja en; sivua ei ole, joten arvioitiin lähdeteksti ja 15 viitattua kuvaa (13 eri kuvaa; renderöity `figcat.py render`, katsottu Chromella ilman sivuston CSS:ää ja KaTeXia, joten kaavioiden johdot ja LaTeX-nimiöt eivät näy oikein, ja ne arvioitiin kuvausten perusteella). Skriptillä kaikissa kolmessa kielessä: `$`-parit parilliset, ei ohjausmerkkejä, `\text` ehjä, ei paljaita yksiköitä, ei `×`, desimaalipilkku fi/fi-easy ja piste en. Luvut, vastaukset, oikeat vaihtoehdot ja virhearvot täsmäävät kolmen kielen välillä. Kuvien luvut täsmäävät kysymyksiin (p-3, p-6, p-8, p-11, p-14, p-18, p-22, p-23, p-24, p-25, p-26), eikä yksikään kuva paljasta vastausta.
 
@@ -15,5 +15,7 @@ Kierros 1. Yksikkö fy9-sahkokentta, 28 tehtävää, fi, fi-easy ja en; sivua ei
 - [Minor] p-6 Järkevyys fi — "koska kenttä on joka kohdassa sama" sekoittaa: "koska kenttä pallon kohdalla on sama ja voima on suoraan verrannollinen varaukseen". Sama tehtävässä p-13 palaute "verrannollinen luvun $1/d$ … kanssa": "kääntäen verrannollinen etäisyyteen $d$, ei sen neliöön".
 
 Kierros 2. Tarkistettu diff `HEAD~1` kaikissa kolmessa kielessä ja skriptillä uudelleen (JSON ehjä, `$`-parit parilliset, ei `×`). Blocking-kohdat korjattu: p-21 `C = 2{,}125 \cdot 10^{-9}\,\text{F}` ja `Q \approx 25{,}5\,\text{nC}` (fi, fi-easy, en) täsmäävät vastaukseen; p-27 `3{,}0 \cdot C` ja `\dfrac{Q}{3{,}0 \cdot C}` (kaikki kielet). Lisäksi p-21 fi Järkevyys ja p-27:n täyttää-välin-kokonaan -lisäys sekä protoni-feedback ovat sujuvia. Blocking: ei ole. Jäljellä Polish-kohdat kierrokselta 1 (mm. p-19 `\text{N·m}^2` on yhä, vain Minor); kuvia ei tarvinnut katsoa uudelleen, koska diff ei muuta kuvia.
+
+Kierros 3. Diff HEAD~1 on vain p-19:n ratkaisun `\text{N·m}^2` -> `\text{N} \cdot \text{m}^2` (fi, fi-easy, en); mikään muu ei muuttunut. Kaikki 854 `$...$`-lauseketta kolmessa kielessä renderöityvät sivuston omalla KaTeXilla (strict, throwOnError) ilman virheitä. Blocking: ei ole; p-19:n Minor on korjattu.
 
 Scores: illustrations 4 · typography 4 · Finnish 4 · accessibility 4
