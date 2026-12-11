@@ -1,8 +1,8 @@
 VERDICT: PASS
-CONTENT-HASH: 7836978fa9aa96eb
+CONTENT-HASH: 0c6b3dd791c666c6
 
-Round 2. Checked: figure captures at 390 px for fi p-3, p-11, p-12, p-21, p-23, p-27, fi-easy p-22 and en p-23, plus the source images of cylinders-read and paper-stack (the preview does not load the raster layer; the images match the catalog descriptions and p-21's 40 ml to 50 ml). Reread the reworded p-12 and p-17 in fi and fi-easy. Scripted scan of all 3 files: no number with a unit outside LaTeX; decimal comma in fi and fi-easy, decimal point in en. Round-1 Majors (p-23 numbers, p-27 "viidesti", p-21 mistake value) are resolved. Figure labels are in the right language per file.
+Round 3 delta. Checked from the JSON source in fi, en and fi-easy: p-11, p-12, p-17, p-24 and p-27. I did not open the captures. Units are LaTeX with a thin space, the decimal comma is used in fi and fi-easy and the decimal point in en, the bold lead-ins are intact, and the p-24 mistake values and feedback read correctly.
 
 Polish
-- fi p-17: "pannulle" (the question) differs from fi-easy "vaa'alle"; use "vaa'alle" in fi too.
-- en p-23, option 1 feedback: "9 s ." wraps with the period alone on a line at 390 px; keep "$9\,\text{s}$." together, e.g. by rewording the sentence end.
+- p-17 fi: kysymys has a curly apostrophe "vaa’alle", but everything else, including fi-easy, has "vaa'an". Use one apostrophe.
+- p-24 (all languages): kysymys writes `$^\circ\text{C/s}$` and the mistakes and solution write `${}^\circ\text{C/min}$`. Use `{}^\circ` in both.
