@@ -1,12 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: e90ca7656060cd4f
+CONTENT-HASH: 761c9233e27ca721
 
 ## Blocking
 
 ## Polish
+- [Minor] Option figures carry no visible caption; the correct option is told apart only by its text, which is right for a prediction and check task, so nothing to change.
 
 ## Checked
-batch delta review: three new Pysähdy ja mieti blocks (hiukkaset, reikä levyssä, veden tiheys) read from the source; box layout verified in shared captures (fy3-1 390/1280, fy3-12, fy3-15); they sit before the next ### heading without splitting a figure and its paragraph; figures unchanged.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+- batch delta review: the new option figures at 390 px (all four per question) and the opened figure-layout question card; figures legible, consistent with the chapter palette, distinct from each other, nothing clipped.
