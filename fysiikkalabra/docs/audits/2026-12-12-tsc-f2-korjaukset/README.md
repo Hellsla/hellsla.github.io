@@ -16,4 +16,7 @@ P2-1 stagebar-navin `aria-label`, P2-2 sim-laatikoiden kieli, P2-7 `en/TSC.html`
 Mitä Mission Controlin Facts-rivi saa sisältää (alku, opintopisteet, arviointi, englannin taso, ilmoittautuminen)? Nyt vain neutraali "to be confirmed" -rivi; mitään tietoa ei keksitty.
 
 ## Delta-katselmointi
-(täydennetään alla)
+Kaksi delta-katselmointia (pedagoginen, visuaalinen; vain diff ja lähteet, ei kuvakaappauksia).
+- Visuaalinen P1 (aikasarakkeen kaksoisyksikkö "Time (min)" + "5 min") **korjattu**: solut pelkkiä lukuja. P3 Facts-rivin sanamuoto **korjattu**.
+- Pedagoginen P1: lessonit 1, 4 ja 8 olettavat yhä kumppanin ("your partners in the United States", "partner team"), kun Mission Control sanoo kumppanin olevan vahvistamatta. **Ei korjattu tässä PR:ssä** (laajempi sisältömuutos kolmeen hyväksyttyyn lessoniin); ehdotus: lyhyt vakiolause "If there is no partner school, your teacher tells you how …" lessoneihin 1, 4, 8 (ja 12, 15) omana sisältö-PR:nään.
+- Pedagoginen P2: lessonin 4 sarake "The Garage (Orlando)" antaa ymmärtää todellista koulua; ehdotus "The Garage (US idea)". Ei korjattu tässä.
