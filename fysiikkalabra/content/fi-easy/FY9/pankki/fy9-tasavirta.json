@@ -987,7 +987,7 @@
    ],
    "ratkaisu": [
     "**Annettu:** Kuvaajan mukaan napajännite on $8\\,\\text{V}$ virralla $200\\,\\text{A}$ ja $11\\,\\text{V}$ virralla $50\\,\\text{A}$. Valot ovat napojen yli.",
-    "**Periaate:** Napajännite on $U = E - R_\\text{s}I$. Suoran kulmakerroin on $-R_\\text{s} = \\dfrac{8\\,\\text{V} - 11\\,\\text{V}}{200\\,\\text{A} - 50\\,\\text{A}} = -0{,}020\\,\\Omega$. Leikkaus jänniteakselilla on $E = 12\\,\\text{V}$.",
+    "**Periaate:** Napajännite on $U = E - R_\\text{s}I$. Suoran kulmakerroin on $-R_\\text{s} = \\dfrac{8\\,\\text{V} - 11\\,\\text{V}}{200\\,\\text{A} - 50\\,\\text{A}} = -0{,}020\\,\\Omega$. Suoraa jatkamalla leikkaus jänniteakselilla on $E = 12\\,\\text{V}$.",
     "**Päätelmä:** Virralla $200\\,\\text{A}$ sisäiseen resistanssiin kuluu $4{,}0\\,\\text{V}$. Napajännite on $12\\,\\text{V} - 4{,}0\\,\\text{V} = 8\\,\\text{V}$. Valot saavat pienemmän jännitteen ja himmenevät."
    ]
   },
@@ -1027,7 +1027,7 @@
    ],
    "ratkaisu": [
     "**Annettu:** Laturi $U_\\text{lat}$, resistanssi $R$ ja akku, jonka lähdejännite on $E$ ja sisäinen resistanssi $R_\\text{s}$. Virta kulkee laturin plusnavasta akun plusnapaan.",
-    "**Periaate:** Kirchhoffin 2. laki silmukalle: potentiaali nousee laturissa $U_\\text{lat}$ verran. Se laskee resistanssissa $R$, sisäisessä resistanssissa $R_\\text{s}$ ja akun lähdejännitteessä $E$. Virta kulkee akun läpi plusnapaan päin.",
+    "**Periaate:** Kirchhoffin 2. laki silmukalle: potentiaali nousee laturissa $U_\\text{lat}$ verran. Se laskee resistanssissa $R$, sisäisessä resistanssissa $R_\\text{s}$ ja akun lähdejännitteessä $E$. Virta kulkee akun läpi plusnavasta miinusnapaan.",
     "**Päätelmä:** $U_\\text{lat} - RI - R_\\text{s}I - E = 0$. Siis $I = \\dfrac{U_\\text{lat} - E}{R + R_\\text{s}}$. Latausvirtaa tulee vain, jos $U_\\text{lat} > E$."
    ]
   }

@@ -1,0 +1,12 @@
+VERDICT: FAIL
+CONTENT-HASH: 5c0f0fd96eba3c7d
+
+Kierros 1. Laskin Python-skriptillä omilla kaavoillani kaikki 16 numeerista vastausta: p-1 8,0; p-3 5,64; p-5 22; p-7 18; p-9 0,30; p-11 15; p-13 54; p-15 0,50; p-17 1,40; p-19 0,15; p-20 2,7; p-21 30; p-22 0,2167; p-23 0,50; p-24 1,5; p-25 62,7. Kaikki täsmäävät. Jokainen 32 mistakes-arvosta syntyy nimetystä virheestä (esim. p-1 11 = koko kuvaaja 8 + 3 C, p-19 0,2998 = 12/(40 + 0,025), p-21 15 = 1/(1/20 + 1/60), p-24 9,75 = 3,9/0,40) ja jää suhteellisen toleranssin (vähintään 2 %) ulkopuolelle. Valintatehtävissä on tasan yksi oikea vastaus; luvut tarkistettu (p-6 6,7 Ω ja 12 Ω, p-10 6,0 V, 0,20 A ja 0,10 A, p-26 pienimmän neliösumman suora U = 9,0 V − 2,0 Ω · I, harhat 6,5 V, 0,50 A/V ja 34 Ω oikein johdettu, p-27 R_s = 0,020 Ω, E = 12 V, 4,0 V). Kuvien luvut täsmäävät figcat-kuvauksiin: virta-kuvaaja (0,40 A 0–20 s, 0,10 A 20–50 s), virhe-kaavio (miinusnapa irti), resistor-points (0,100 A; 2,21 V ja 0,040 A; 0,86 V), lamp-curve, task-parallel, multimeter-task (1,37 V, alue 20 V), ex-branch, junction-q, ex-graph (9/7/3/0 V), washer, task-mixed, ex-branch2, ex-pt, dryer, ex-graph (fy6-8), ex-current2, check-graph, ex-graph-car, latauspiiri. Mikään kuva ei näytä kysyttyä lukua (ex-branch näyttää "I = ?"). en ja fi-easy vastaavat fi:tä kaikissa EXACT-kentissä, mistakes-arvoissa ja oikeissa vaihtoehdoissa; tekstien luvut ovat samat. Merkkijonoissa ei ole ohjausmerkkejä, `\text`-komennot ovat ehjiä ja `$`-parit täsmäävät; `pankki.py check` ok.
+
+## Blocking
+- **p-28 (fi, fi-easy, en), A (virran suunta).** Ratkaisun Periaate-askel perustelee potentiaalin laskun lähdejännitteessä E sanoin "koska virta kulkee akun läpi plusnapaan päin" (en: "towards its positive terminal"). Latauksessa virta tulee akkuun plusnavasta ja kulkee akun läpi miinusnapaa kohti, kuten Annettu-askel ja kuvan nuolet näyttävät; plusnapaa kohti kulkeva virta olisi purkausta, jossa potentiaali nousisi. Korjaus: "koska virta kulkee akun läpi plusnavasta miinusnapaan" (en: "from its positive to its negative terminal").
+
+## Polish
+- p-14: neljännen vaihtoehdon palaute "Pienempi resistanssi antaa suuremman tehon vain rinnankytkennässä" on parempi "silloin, kun jännite on sama, esimerkiksi rinnankytkennässä".
+- p-27: ratkaisu antaa E = 12 V, mutta kuvan suora on piirretty vain pisteiden väliltä (50–250 A); sano "suoraa jatkamalla". Vastaukseen tämä ei vaikuta.
+- p-12: "yhden laitteen sammuttaminen ei vaikuta toisen virtaan" pätee, kun verkon jännite ei notkahda; tasolle sopiva yksinkertaistus (C).

@@ -749,8 +749,8 @@
    "ratkaisu": [
     "**Annettu ja kysytty:** $A = (0{,}20\\,\\text{m})^2 = 0{,}040\\,\\text{m}^2$, $d = 0{,}50\\,\\text{mm} = 5{,}0 \\cdot 10^{-4}\\,\\text{m}$, $\\varepsilon_\\text{r} = 3{,}0$, $U = 12\\,\\text{V}$ ja $\\varepsilon_0 = 8{,}854 \\cdot 10^{-12}\\,\\text{F/m}$; kysytään varaus $Q$.",
     "**Periaate ja ratkaisu symbolisesti:** Levykondensaattorin kapasitanssi on $C = \\varepsilon_0 \\varepsilon_\\text{r}\\dfrac{A}{d}$ ja varaus $Q = CU$. Siis $Q = \\dfrac{\\varepsilon_0 \\varepsilon_\\text{r} A U}{d}$.",
-    "**Sijoitus:** $C = \\dfrac{8{,}854 \\cdot 10^{-12}\\,\\text{F/m} \\cdot 3{,}0 \\cdot 0{,}040\\,\\text{m}^2}{5{,}0 \\cdot 10^{-4}\\,\\text{m}} = 2{,}1 \\cdot 10^{-9}\\,\\text{F}$ ja $Q = 2{,}125 \\cdot 10^{-9}\\,\\text{F} \\cdot 12\\,\\text{V} = 2{,}55 \\cdot 10^{-8}\\,\\text{C} = 25\\,\\text{nC}$.",
-    "**Järkevyys:** Ilman eristettä kapasitanssi olisi $0{,}71\\,\\text{nF}$, eli kolmasosa. Eriste kolminkertaistaa kapasitanssin ja saman jännitteen varauksen."
+    "**Sijoitus:** $C = \\dfrac{8{,}854 \\cdot 10^{-12}\\,\\text{F/m} \\cdot 3{,}0 \\cdot 0{,}040\\,\\text{m}^2}{5{,}0 \\cdot 10^{-4}\\,\\text{m}} = 2{,}125 \\cdot 10^{-9}\\,\\text{F}$ ja $Q = 2{,}125 \\cdot 10^{-9}\\,\\text{F} \\cdot 12\\,\\text{V} = 2{,}55 \\cdot 10^{-8}\\,\\text{C} \\approx 25{,}5\\,\\text{nC}$.",
+    "**Järkevyys:** Ilman eristettä kapasitanssi olisi $0{,}71\\,\\text{nF}$, eli kolmasosa. Eriste kolminkertaistaa kapasitanssin ja samalla jännitteellä myös varauksen."
    ]
   },
   {
@@ -911,7 +911,7 @@
    "choices": [
     {
      "text": "Protonin potentiaalienergia pienenee $100\\,\\text{eV}$, koska se lähestyy positiivista levyä.",
-     "feedback": "Positiivinen levy hylkii protonia. Kun proton lähestyy sitä, potentiaalienergia kasvaa, ei pienene."
+     "feedback": "Positiivinen levy hylkii protonia. Kun protoni lähestyy sitä, potentiaalienergia kasvaa, ei pienene."
     },
     {
      "text": "Protonin potentiaalienergia kasvaa $150\\,\\text{eV}$, koska potentiaali on paikassa $x = 3{,}0\\,\\text{cm}$ $150\\,\\text{V}$.",
@@ -945,7 +945,7 @@
     "fy6-13"
    ],
    "nimi": "Eriste kondensaattorin väliin",
-   "kysymys": "Oppilas lataa levykondensaattorin jännitelähteellä, irrottaa lähteen ja työntää sitten levyjen väliin eristelevyn, jonka suhteellinen permittiivisyys on $3{,}0$. Mitä jännitemittari näyttää eristeen työntämisen jälkeen?",
+   "kysymys": "Oppilas lataa levykondensaattorin jännitelähteellä, irrottaa lähteen ja työntää sitten levyjen väliin eristelevyn, joka täyttää levyjen välin kokonaan ja jonka suhteellinen permittiivisyys on $3{,}0$. Mitä jännitemittari näyttää eristeen työntämisen jälkeen?",
    "choices": [
     {
      "text": "Jännite pysyy samana, koska jännite on aina jännitelähteen eikä kondensaattorin ominaisuus.",
@@ -967,7 +967,7 @@
    ],
    "ratkaisu": [
     "**Periaate:** Irrotetun kondensaattorin varaus $Q$ pysyy vakiona. Eriste kasvattaa kapasitanssia kertoimella $\\varepsilon_\\text{r}$, ja jännite on $U = \\dfrac{Q}{C}$.",
-    "**Päätelmä:** Uusi kapasitanssi on $3{,}0\\,C$ ja varaus ei muutu, joten uusi jännite on $\\dfrac{Q}{3{,}0\\,C} = \\dfrac{U}{3{,}0}$. Jännite pienenee kolmasosaan, ja myös energia $\\dfrac{Q^2}{2C}$ pienenee kolmasosaan."
+    "**Päätelmä:** Uusi kapasitanssi on $3{,}0 \\cdot C$ ja varaus ei muutu, joten uusi jännite on $\\dfrac{Q}{3{,}0 \\cdot C} = \\dfrac{U}{3{,}0}$. Jännite pienenee kolmasosaan, ja myös energia $\\dfrac{Q^2}{2C}$ pienenee kolmasosaan."
    ]
   },
   {

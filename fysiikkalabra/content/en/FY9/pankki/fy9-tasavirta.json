@@ -987,7 +987,7 @@
    ],
    "ratkaisu": [
     "**Given:** According to the graph the terminal voltage is $8\\,\\text{V}$ at $200\\,\\text{A}$ and $11\\,\\text{V}$ at $50\\,\\text{A}$; the lights are across the terminals.",
-    "**Principle:** The terminal voltage is $U = E - R_\\text{s}I$. The slope of the line is $-R_\\text{s} = \\dfrac{8\\,\\text{V} - 11\\,\\text{V}}{200\\,\\text{A} - 50\\,\\text{A}} = -0.020\\,\\Omega$, and the intercept on the voltage axis is $E = 12\\,\\text{V}$.",
+    "**Principle:** The terminal voltage is $U = E - R_\\text{s}I$. The slope of the line is $-R_\\text{s} = \\dfrac{8\\,\\text{V} - 11\\,\\text{V}}{200\\,\\text{A} - 50\\,\\text{A}} = -0.020\\,\\Omega$, and, extending the line, the intercept on the voltage axis is $E = 12\\,\\text{V}$.",
     "**Conclusion:** At $200\\,\\text{A}$, $4.0\\,\\text{V}$ is used up in the internal resistance and the terminal voltage is $12\\,\\text{V} - 4.0\\,\\text{V} = 8\\,\\text{V}$. The lights get a smaller voltage and dim."
    ]
   },
@@ -1027,7 +1027,7 @@
    ],
    "ratkaisu": [
     "**Given:** A charger $U_\\text{lat}$, a resistance $R$ and a battery with emf $E$ and internal resistance $R_\\text{s}$. The current flows from the positive terminal of the charger to the positive terminal of the battery.",
-    "**Principle:** Kirchhoff's second law for the loop: the potential rises by $U_\\text{lat}$ in the charger and falls in the resistance $R$, in the internal resistance $R_\\text{s}$ and in the emf $E$, because the current goes through the battery towards its positive terminal.",
+    "**Principle:** Kirchhoff's second law for the loop: the potential rises by $U_\\text{lat}$ in the charger and falls in the resistance $R$, in the internal resistance $R_\\text{s}$ and in the emf $E$, because the current goes through the battery from its positive to its negative terminal.",
     "**Conclusion:** $U_\\text{lat} - RI - R_\\text{s}I - E = 0$, so $I = \\dfrac{U_\\text{lat} - E}{R + R_\\text{s}}$. A charging current exists only if $U_\\text{lat} > E$."
    ]
   }
