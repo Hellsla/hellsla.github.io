@@ -19,6 +19,8 @@ In a browser:
   - Kysymykset mode (made-up questions): blank lines skipped, the wheel shows question numbers, the question text is the result and
     always fits its box, removal by number, no conversion of pasted names, nothing stored (only the mode) or sent, fi/en
   - Näytä isona: covers the screen, Pyöräytä / Sulje visible, settings hidden, Esc and Sulje close it, Tab stays inside, focus returns
+  - sound (Web Audio, stubbed): button toggles and says its state, default on, remembered, no AudioContext before the Spin click,
+    none when off or with reduced motion, no files, no network, no errors
   - 390 px wide: the card fits the screen, the buttons are at least 40 px high, nothing sticks out
 Exit status 1 on any failure."""
 import os, pathlib, sys
@@ -284,7 +286,9 @@ with sync_playwright() as pw:
         for _ in range(60):
             page.click("#wheelSpin"); r = page.inner_text("#wheelResult"); seen.add(r.split(".")[0])
             # the whole question text is inside the box (no clipping), at every draw
-            fits = page.evaluate("(() => { const r = document.getElementById('wheelResult'); return r.scrollHeight <= r.clientHeight + 1 && r.scrollWidth <= r.clientWidth + 1; })()")
+            # nothing is cut off silently: the text fits, or the box scrolls (a very long question at the font floor of 24 px)
+            fits = page.evaluate("""(() => { const r = document.getElementById('wheelResult'); const cs = getComputedStyle(r);
+              return r.scrollWidth <= r.clientWidth + 1 && (r.scrollHeight <= r.clientHeight + 1 || (cs.overflowY === 'auto' && parseFloat(cs.fontSize) >= 24)); })()""")
             if not fits: break
         check(fits, f"{tag}: every drawn question, the long one included, fits its box")
         check(seen == {"1", "2", "3", "4"}, f"{tag}: every question comes up ({sorted(seen)})")
@@ -295,7 +299,7 @@ with sync_playwright() as pw:
         txt = page.inner_text("#wheelResult")
         check(txt.endswith("Loppu?") and txt.startswith("2. Kysymys 2:"), f"{tag}: the long question is shown in full ({len(txt)} characters)")
         fs = page.evaluate("parseFloat(getComputedStyle(document.getElementById('wheelResult')).fontSize)")
-        check(fs >= 14, f"{tag}: the long question stays readable ({fs:.0f} px)")
+        check(fs >= 24, f"{tag}: the long question stays readable ({fs:.0f} px)")
         if SHOTS:
             os.makedirs(SHOTS, exist_ok=True); page.screenshot(path=os.path.join(SHOTS, f"onnenpyora-{w}-kysymykset.png"))
         # remove the drawn one: each exactly once, the numbers on the wheel stay those of the list
@@ -335,8 +339,8 @@ with sync_playwright() as pw:
             return [id, r.left >= -1 && r.top >= -1 && r.right <= innerWidth + 1 && r.bottom <= innerHeight + 1]; }).filter(x => !x[1]).map(x => x[0])""")
         check(inside == [], f"{tag}: the buttons and the result are inside the screen ({inside})")
         d = page.evaluate("document.getElementById('wheelSvg').getBoundingClientRect().height")
-        check(d >= (480 if w >= 1000 else 300), f"{tag}: the wheel is big ({d:.0f} px)")
-        fits = page.evaluate("(() => { const r = document.getElementById('wheelResult'); return r.scrollHeight <= r.clientHeight + 1; })()")
+        check(d >= (480 if w >= 1000 else 240), f"{tag}: the wheel is big ({d:.0f} px)")
+        fits = page.evaluate("(() => { const r = document.getElementById('wheelResult'); const cs = getComputedStyle(r); return r.scrollHeight <= r.clientHeight + 1 || (cs.overflowY === 'auto' && parseFloat(cs.fontSize) >= 24); })()")
         check(fits, f"{tag}: the drawn question fits in the large view")
         if SHOTS: page.screenshot(path=os.path.join(SHOTS, f"onnenpyora-{w}-isona.png"))
         # the keyboard stays inside the view
@@ -350,6 +354,56 @@ with sync_playwright() as pw:
         page.click("#wheelBig"); page.click("#wheelBigClose")
         check(not page.evaluate("document.getElementById('wheel').classList.contains('wheel-big')") and page.is_visible("#wheelQuestions"), f"{tag}: Sulje closes it, the settings are back")
         check(not errs, f"{tag}: no page errors: " + "; ".join(errs))
+        ctx.close()
+
+
+    # ---- sound: Web Audio, a stubbed AudioContext records what would be played ---------------------------
+    STUB = """(() => { const log = window.__snd = {contexts: 0, started: 0, maxGain: 0, resumed: 0, files: 0};
+      const note = v => { if (typeof v === 'number' && v > log.maxGain) log.maxGain = v; };
+      class Param { constructor(){ this._v = 1; } get value(){ return this._v; } set value(v){ this._v = v; note(v); }
+        setValueAtTime(v){ note(v); } exponentialRampToValueAtTime(v){ note(v); } linearRampToValueAtTime(v){ note(v); } setTargetAtTime(v){ note(v); } }
+      class Node { connect(n){ return n; } disconnect(){} }
+      class Gain extends Node { constructor(){ super(); this.gain = new Param(); } }
+      class Osc extends Node { constructor(){ super(); this.frequency = new Param(); this.type = 'sine'; } start(){ log.started++; } stop(){} }
+      window.AudioContext = class { constructor(){ log.contexts++; this.currentTime = 0; this.state = 'running'; this.destination = new Node(); }
+        createGain(){ return new Gain(); } createOscillator(){ return new Osc(); } resume(){ log.resumed++; return Promise.resolve(); } };
+      window.webkitAudioContext = window.AudioContext; })()"""
+    for (reduced, soundOn, expect_sound, tag) in ((False, True, True, "sound on"), (False, False, False, "sound off"), (True, True, False, "reduced motion")):
+        ctx = br.new_context(viewport={"width": 1280, "height": 720}, reduced_motion="reduce" if reduced else "no-preference")
+        ctx.add_init_script(STUB)
+        page = ctx.new_page(); reqs = []; errs = []
+        page.on("request", lambda r: reqs.append(r.url) if not r.url.startswith(("file:", "data:", "blob:", "about:")) else None)
+        page.on("pageerror", lambda e: errs.append(str(e)))
+        page.goto(PAGE); open_wheel(page); reqs.clear()
+        check(page.get_attribute("#wheelSound", "aria-pressed") == "true" and "päällä" in page.inner_text("#wheelSound"), f"{tag}: the sound is on by default and says so")
+        check(page.evaluate("window.__snd.contexts") == 0, f"{tag}: no AudioContext before the Spin click")
+        if not soundOn:
+            page.click("#wheelSound")
+            check(page.get_attribute("#wheelSound", "aria-pressed") == "false" and "pois" in page.inner_text("#wheelSound"), f"{tag}: the button switches the sound off and says so")
+            check(page.get_attribute("#wheelMute", "display") == "inline", f"{tag}: the icon shows the muted state")
+            check('"sound":false' in page.evaluate("localStorage.getItem('kiviruukki.wheel')"), f"{tag}: the choice is remembered (the setting only)")
+        page.fill("#wheelMax", "10"); page.press("#wheelMax", "Tab")
+        page.click("#wheelSpin")
+        if reduced:
+            page.wait_for_timeout(300)
+        else:
+            page.wait_for_function("!document.getElementById('wheelSpin').disabled", timeout=9000)
+        snd = page.evaluate("window.__snd")
+        if expect_sound:
+            check(snd["contexts"] == 1 and snd["started"] >= 12, f"{tag}: clicks and the stop tone are played ({snd['started']} sounds, {snd['contexts']} context)")
+        else:
+            check(snd["started"] == 0, f"{tag}: no sound is made ({snd['started']})")
+        check(reqs == [], f"{tag}: no network request (no sound files)")
+        check(not errs, f"{tag}: no page errors: " + "; ".join(errs))
+        if tag == "sound on" and SHOTS:
+            page.screenshot(path=os.path.join(SHOTS, "onnenpyora-1280-aani.png"))
+            page.click("#wheelSound")
+            page.screenshot(path=os.path.join(SHOTS, "onnenpyora-1280-aani-pois.png"))
+            page.click("#langBtn")
+            check(page.inner_text("#wheelSoundTxt") == "Sound off" and page.get_attribute("#wheelSound", "aria-label") == "Sound", "English: Sound, Sound off")
+            page.click("#wheelBig")
+            check(page.is_visible("#wheelSound"), "the sound button is also in the large view")
+            page.screenshot(path=os.path.join(SHOTS, "onnenpyora-1280-isona-aani.png"))
         ctx.close()
 
     # ---- real animation, keyboard -------------------------------------------

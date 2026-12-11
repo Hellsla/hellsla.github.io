@@ -324,20 +324,24 @@ button:disabled{opacity:.5;cursor:default;filter:none}
 .wheel-hint:empty{display:none}
 .wheel-tabs button{font-size:16px;padding:10px 6px}
 .wheel-sec{background:#fff;border:2px solid var(--navy)}
-.wheel-result.fit{max-height:36cqh;overflow:hidden;overflow-wrap:anywhere;hyphens:auto;line-height:1.15}
+.wheel-snd{display:inline-flex;align-items:center;gap:10px}
+.wheel-actions .wheel-snd{font-size:18px}
+.wheel-result.fit{max-height:36cqh;overflow:auto;overflow-wrap:anywhere;hyphens:auto;line-height:1.15}
 .wheel-close{display:none;position:absolute;top:12px;right:12px;z-index:8;min-height:52px;padding:10px 22px;font-size:20px;background:var(--navy);color:#fff}
 /* big: the wheel and the result as large as the screen allows (Fullscreen API, with a CSS fallback), no settings */
 .wheel-widget.wheel-big{position:fixed!important;left:0!important;top:0!important;width:100vw!important;height:100dvh!important;max-width:none!important;max-height:none!important;border-radius:0;z-index:2000!important;box-shadow:none;cursor:default}
 .wheel-big .card-bar,.wheel-big .card-resize,.wheel-big .wheel-set,.wheel-big #wheelBig{display:none!important}
 .wheel-big .wheel-close{display:block}
-.wheel-big .wheel-body{inset:0;padding:18px 24px 24px;grid-template-columns:minmax(0,1fr);align-content:center}
+.wheel-big .wheel-body{inset:0;padding:72px 24px 20px;grid-template-columns:minmax(0,1fr);align-content:safe center}
 .wheel-big .wheel-main{align-items:center;gap:12px}
-.wheel-big .wheel-svg{max-width:none;max-height:calc(100cqh - 320px)}
+.wheel-big .wheel-svg{max-width:none;max-height:max(150px,calc(100cqh - 520px))}
 .wheel-big .wheel-result{font-size:clamp(40px,min(9cqw,11cqh),150px)}
-.wheel-big .wheel-result.fit{max-height:30cqh}
-.wheel-big .wheel-actions button{font-size:clamp(22px,3cqh,34px);min-height:60px;padding:12px 40px}
+.wheel-big .wheel-result.fit{max-height:28cqh}
+.wheel-big .wheel-actions{gap:10px}
+.wheel-big .wheel-actions button{font-size:clamp(18px,3cqh,32px);min-height:56px;padding:10px clamp(16px,3cqw,40px)}
 @container (min-aspect-ratio:5/4){
   .wheel-big .wheel-main{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);grid-template-rows:1fr auto auto auto 1fr;column-gap:32px;row-gap:14px;align-items:center;justify-items:center;width:100%}
+  .wheel-big .wheel-body{padding-top:24px}
   .wheel-big .wheel-svg{grid-column:1;grid-row:1/-1;max-height:calc(100cqh - 60px);max-width:100%}
   .wheel-big .wheel-result,.wheel-big .wheel-note,.wheel-big .wheel-actions{grid-column:2}
   .wheel-big .wheel-result{grid-row:2}.wheel-big .wheel-note{grid-row:3}.wheel-big .wheel-actions{grid-row:4;justify-content:center}
@@ -512,6 +516,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
           <div class="wheel-actions">
             <button class="primary" id="wheelSpin">Pyöräytä</button>
             <button id="wheelReset">Nollaa</button>
+            <button id="wheelSound" class="wheel-sec wheel-snd" aria-pressed="true" aria-label="Ääni"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><path d="M3 9v6h4l5 4V5L7 9H3z" fill="currentColor"/><g id="wheelWaves" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></g><path id="wheelMute" d="M15 9l6 6M21 9l-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" display="none"/></svg><span id="wheelSoundTxt">Äänet päällä</span></button>
             <button id="wheelBig" class="wheel-sec" aria-pressed="false">Näytä isona</button>
           </div>
         </div>
@@ -756,6 +761,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     "Nollaa": "Reset",
     "Lisää minuutti": "Plus one minute",
     "Äänet päällä": "Sound on",
+    "Ääni": "Sound",
     "Äänet pois": "Sound off",
     "Aikaa kulunut": "Time elapsed",
     "Jäljellä oleva aika": "Time left",
@@ -1889,22 +1895,23 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     }
 
     const KEY = 'kiviruukki.wheel';
-    const W = {mode: 'numbers', max: 30, off: new Set(), remove: false, history: [], removed: [], usedNums: new Set(), usedQ: new Set(), rot: 0, busy: false, result: null, winIdx: -1, pending: null};
+    const W = {mode: 'numbers', max: 30, off: new Set(), remove: false, history: [], removed: [], usedNums: new Set(), usedQ: new Set(), sound: true, rot: 0, busy: false, result: null, winIdx: -1, pending: null};
     try{
       const s = JSON.parse(localStorage.getItem(KEY) || '{}');
       if (s.mode === 'names' || s.mode === 'numbers') W.mode = s.mode;
       if (Number.isInteger(s.max) && s.max >= 2 && s.max <= 100) W.max = s.max;
       if (Array.isArray(s.off)) s.off.forEach(n => { if (Number.isInteger(n) && n >= 1 && n <= 100) W.off.add(n); });
       W.remove = s.remove === true;
+      if (s.sound === false) W.sound = false;
     }catch(_){}
     function save(){
-      try{ localStorage.setItem(KEY, JSON.stringify({mode: W.mode, max: W.max, off: [...W.off].sort((a, b) => a - b), remove: W.remove})); }catch(_){}
+      try{ localStorage.setItem(KEY, JSON.stringify({mode: W.mode, max: W.max, off: [...W.off].sort((a, b) => a - b), remove: W.remove, sound: W.sound})); }catch(_){}
     }
 
     const el = {
       main: $('#wheelSvg'), svg: $('#wheelSvg'), rot: $('#wheelRot'), result: $('#wheelResult'), note: $('#wheelNote'),
       spin: $('#wheelSpin'), reset: $('#wheelReset'), tabN: $('#wheelTabNames'), tabM: $('#wheelTabNums'), tabQ: $('#wheelTabQ'),
-      qPane: $('#wheelQPane'), questions: $('#wheelQuestions'), clearQ: $('#wheelClearQ'), big: $('#wheelBig'), bigClose: $('#wheelBigClose'), card: $('#wheel'),
+      qPane: $('#wheelQPane'), questions: $('#wheelQuestions'), clearQ: $('#wheelClearQ'), big: $('#wheelBig'), snd: $('#wheelSound'), sndTxt: $('#wheelSoundTxt'), waves: $('#wheelWaves'), mute: $('#wheelMute'), bigClose: $('#wheelBigClose'), card: $('#wheel'),
       namesPane: $('#wheelNamesPane'), numsPane: $('#wheelNumsPane'), names: $('#wheelNames'), clearNames: $('#wheelClearNames'),
       pasteNote: $('#wheelPasteNote'), max: $('#wheelMax'), nums: $('#wheelNums'), allNums: $('#wheelAllNums'), remove: $('#wheelRemove'), hist: $('#wheelHist')
     };
@@ -1961,12 +1968,39 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       if (W.winIdx >= 0){ const g = el.rot.querySelector(`.wheel-seg[data-i="${W.winIdx}"]:not(.win)`); if (g){ const o = g.cloneNode(); o.removeAttribute('data-i'); o.setAttribute('fill', 'none'); o.classList.add('win'); o.setAttribute('pointer-events', 'none'); el.rot.appendChild(o); const o2 = o.cloneNode(); o2.setAttribute('class', 'wheel-seg win2'); el.rot.appendChild(o2); } } // outline on top, the label stays readable
     }
 
+    // --- Sound (Web Audio, no files): short clicks as each slice passes the pointer, slowing down with the wheel, and a soft tone at the stop.
+    // The AudioContext is made only at the Spin click (autoplay rule); no sound when it is off or when reduced motion is asked for.
+    let actx = null, master = null, lastClick = 0;
+    const GAIN = 0.22; // never above 0.25
+    function audioOn(){
+      if (!W.sound) return false;
+      try{
+        if (!actx){ const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return false; actx = new AC(); master = actx.createGain(); master.gain.value = GAIN; master.connect(actx.destination); }
+        if (actx.state === 'suspended' && actx.resume) actx.resume().catch(() => {});
+        return true;
+      }catch(_){ return false; }
+    }
+    function blip(freq, dur, type, vol){
+      try{
+        const t0 = actx.currentTime, o = actx.createOscillator(), g = actx.createGain();
+        o.type = type; o.frequency.value = freq;
+        g.gain.setValueAtTime(vol, t0); g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
+        o.connect(g); g.connect(master); o.start(t0); o.stop(t0 + dur + 0.02);
+      }catch(_){}
+    }
+    const tick = () => { const n = performance.now(); if (n - lastClick < 28) return; lastClick = n; blip(1500, 0.035, 'square', 0.5); };
+    const stopTone = () => { blip(523.25, 0.7, 'sine', 0.9); blip(659.25, 0.7, 'sine', 0.5); };
+    function renderSound(){
+      el.snd.setAttribute('aria-pressed', String(W.sound));
+      el.sndTxt.textContent = t(W.sound ? 'Äänet päällä' : 'Äänet pois');
+      el.waves.setAttribute('display', W.sound ? 'inline' : 'none'); el.mute.setAttribute('display', W.sound ? 'none' : 'inline');
+    }
     // a long question wraps and shrinks until all of it shows (the result box has a height limit)
     function fitResult(){
       const r = el.result; r.style.fontSize = '';
       if (!r.classList.contains('fit') || !r.offsetParent) return;
       let px = parseFloat(getComputedStyle(r).fontSize);
-      while (px > 14 && r.scrollHeight > r.clientHeight + 1){ px -= 2; r.style.fontSize = px + 'px'; }
+      while (px > 24 && r.scrollHeight > r.clientHeight + 1){ px = Math.max(24, px - 2); r.style.fontSize = px + 'px'; }
     }
     function render(){
       const items = pool();
@@ -2033,12 +2067,17 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       el.main.closest('.wheel-body').scrollTo({top: 0}); // a phone: the wheel and its pointer in view
       const reduced = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
       const dur = reduced ? 0 : 4800;
-      const end = () => { W.rot = ((cur + delta) % 360 + 360) % 360; el.rot.setAttribute('transform', `rotate(${f(W.rot)})`); finishSpin(winner, i); };
+      const sound = !reduced && audioOn();   // made here, in the click that starts the spin
+      const slice = a => Math.floor((((-a) % 360) + 360) % 360 / seg);
+      let lastSlice = slice(cur);
+      const end = () => { W.rot = ((cur + delta) % 360 + 360) % 360; el.rot.setAttribute('transform', `rotate(${f(W.rot)})`); if (sound) stopTone(); finishSpin(winner, i); };
       if (!dur){ end(); return; }
       const t0 = performance.now();
       const step = now => {
         const p = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - p, 4); // slows down smoothly
-        el.rot.setAttribute('transform', `rotate(${f(cur + delta * e)})`);
+        const ang = cur + delta * e;
+        el.rot.setAttribute('transform', `rotate(${f(ang)})`);
+        if (sound){ const k = slice(ang); if (k !== lastSlice){ lastSlice = k; tick(); } }
         if (p < 1) requestAnimationFrame(step); else end();
       };
       requestAnimationFrame(step);
@@ -2087,13 +2126,14 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       el.big.setAttribute('aria-pressed', String(on));
       if (on){
         try{ const p = el.card.requestFullscreen && el.card.requestFullscreen(); if (p && p.catch) p.catch(() => {}); }catch(_){}
-        el.spin.focus();
+        el.spin.focus({preventScroll: true}); el.main.closest('.wheel-body').scrollTo({top: 0});
       } else {
         try{ if (document.fullscreenElement === el.card){ const p = document.exitFullscreen(); if (p && p.catch) p.catch(() => {}); } }catch(_){}
         el.big.focus();
       }
       requestAnimationFrame(fitResult);
     }
+    el.snd.addEventListener('click', () => { W.sound = !W.sound; save(); renderSound(); });
     el.big.addEventListener('click', () => setBig(true));
     el.bigClose.addEventListener('click', () => setBig(false));
     document.addEventListener('fullscreenchange', () => { if (isBig() && !document.fullscreenElement) setBig(false); fitResult(); });
@@ -2123,9 +2163,9 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     });
     el.allNums.addEventListener('click', () => { flush(); W.off.clear(); W.result = null; W.winIdx = -1; save(); refresh(); });
     el.remove.addEventListener('change', () => { flush(); W.remove = el.remove.checked; save(); render(); });
-    document.addEventListener('langchange', () => { render(); showPasteNote(); });
+    document.addEventListener('langchange', () => { render(); showPasteNote(); renderSound(); });
     document.addEventListener('langchange', redraw);
-    refresh();
+    refresh(); renderSound();
     return {randInt, parseLines, parseRoster, pool, state: W, setBig};
   })();
   window.kiviruukkiWheel = {randInt: wheelApi.randInt, parseLines: wheelApi.parseLines, parseRoster: wheelApi.parseRoster};

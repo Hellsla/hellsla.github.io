@@ -923,3 +923,4 @@ Nimikenttään liitetty oppilashallintojärjestelmän lista (`numero<TAB>[Sukuni
 
 ## 76.5 Onnenpyörä: Näytä isona ja Kysymykset (2026-12-11)
 `Näytä isona`: pyörä ja tulos koko näytölle (Fullscreen API, CSS-varmistus; Esc ja Sulje; Tab pysyy näkymässä; asetukset piilossa). Kolmas tila Kysymykset: opettajan kysymyslista, pyörällä kysymysten numerot, kysymys isona tekstinä (pitkä rivittyy ja pienenee, ei leikkaudu), poista arvottu numeron mukaan; tekstiä ei muunneta, ei tallennusta (vain tila), ei verkkopyyntöjä. Testit `scripts/test_onnenpyora.py`, kuvat `docs/audits/2026-12-11-onnenpyora-isona-kuvat/`. Juurikopio: jonon 76.4.
+Äänipainike (76.5): pyörimisääni Web Audiolla ilman tiedostoja (naksahdukset sektorin ohittaessa osoittimen, lopetusääni; gain ≤ 0,25; AudioContext vasta Pyöräytä-klikkauksessa; ei ääntä reduced-motionilla tai kun pois; oletus päällä, valinta tallentuu).
