@@ -418,6 +418,24 @@ with sync_playwright() as pw:
     check(n0 >= 3 and page.evaluate("window.__snd.started") == n0, f"muting during a spin stops the sound at once ({n0} sounds before, {page.evaluate('window.__snd.started')} after)")
     ctx.close()
 
+
+    # a phone on its side (800x390): the large view shows the wheel, the result and every button, Sulje covers nothing
+    for q in ("Kysymys 2: Selitä omin sanoin, miksi kappale jatkaa liikettään ilman ulkoista voimaa?", "Kysymys 2: " + "Hyvin pitkä kysymys jonka pitää olla luettavissa. " * 10):
+        ctx, page, reqs, errs = open_page(br, width=800, height=390, reduced=True, touch=True)
+        open_wheel(page); page.click("#wheelTabQ"); page.fill("#wheelQuestions", "Kysymys 1: lyhyt?\n" + q)
+        for _ in range(80):
+            page.click("#wheelSpin")
+            if page.inner_text("#wheelResult").startswith("2."): break
+        page.click("#wheelBig")
+        r = page.evaluate("""() => { const g = id => document.getElementById(id).getBoundingClientRect();
+          const ids = ['wheelSpin', 'wheelReset', 'wheelSound', 'wheelBigClose', 'wheelResult', 'wheelSvg'];
+          const out = ids.filter(i => g(i).bottom > innerHeight + 1 || g(i).top < -1 || g(i).right > innerWidth + 1);
+          const c = g('wheelBigClose'), res = g('wheelResult'), sv = g('wheelSvg');
+          const hit = (a, b) => a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top;
+          return {out, closeOnResult: hit(c, res), closeOnWheel: hit(c, sv)}; }""")
+        check(r["out"] == [] and not r["closeOnResult"] and not r["closeOnWheel"], f"800x390: everything inside the screen, Sulje covers nothing ({r})")
+        ctx.close()
+
     # ---- real animation, keyboard -------------------------------------------
     ctx, page, reqs, errs = open_page(br)
     open_wheel(page)

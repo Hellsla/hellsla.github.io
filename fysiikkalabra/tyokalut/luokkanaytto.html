@@ -349,6 +349,18 @@ button:disabled{opacity:.5;cursor:default;filter:none}
   .wheel-big .wheel-result{grid-row:2}.wheel-big .wheel-note{grid-row:3}.wheel-big .wheel-actions{grid-row:4;justify-content:center}
   .wheel-big .wheel-result.fit{max-height:50cqh}
 }
+/* a low screen (a phone on its side): everything smaller so the wheel, the result and all the buttons fit */
+@container (max-height:480px){
+  .wheel-big .wheel-body{padding:58px 16px 8px}
+  .wheel-big .wheel-svg{max-height:calc(100cqh - 66px)}
+  .wheel-big .wheel-main{row-gap:6px}
+  .wheel-big .wheel-result{font-size:clamp(22px,min(5.5cqw,9cqh),56px)}
+  .wheel-big .wheel-result.fit{max-height:30cqh}
+  .wheel-big .wheel-note{min-height:0}
+  .wheel-big .wheel-actions{gap:6px}
+  .wheel-big .wheel-actions button{min-height:44px;padding:6px 14px;font-size:17px}
+  .wheel-big .wheel-close{top:8px;right:10px;min-height:44px;padding:6px 16px;font-size:17px}
+}
 .wheel-hidden{display:none!important}
 @media(prefers-reduced-motion:reduce){.wheel-widget *{transition:none!important}}
 @media(forced-colors:active){.wheel-seg{stroke:CanvasText}}
