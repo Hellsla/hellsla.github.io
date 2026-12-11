@@ -41,6 +41,11 @@ ID_RE = re.compile(r"p-[1-9]\d*")
 FIG_RE = re.compile(r"[a-z0-9]+-[a-z0-9]+/[a-z0-9-]+")
 
 
+# No page of the bank exists yet (no build step writes <unit>-pankki.html): a reviewed bank stays out of the coach's index, so that no
+# recommendation, heat map pack or library row links to a missing page. Set True in the pull request that builds the pages (work queue 69.7).
+PAGES = False
+
+
 def base(lang, root=None):
     return pathlib.Path(root or ROOT) / "content" / lang / COURSE / "pankki"
 
