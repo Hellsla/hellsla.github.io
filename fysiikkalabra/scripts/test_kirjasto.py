@@ -2,7 +2,7 @@
 templates/invfilter.js). Usage: python scripts/test_kirjasto.py [site|preview]   (default: site, else preview)
 
 The files: one light part per FY9 unit at valmentaja/kirjasto/<unit>.json in every language that has the coach, holding exactly the index's
-short tasks (every task but the long ones, which the page lists itself), sorted easiest tier first, every link reaching a page.
+short tasks whose page is built (every task but the long ones, which the page lists itself), sorted easiest tier first, every link reaching a page.
 The page (fi, en, fi-easy; 360 and 1280 px): no task is listed and no part is fetched until a word is typed or a filter chosen; then the parts
 are fetched, 10 tasks show, the count says how many match, "Näytä 10 lisää" shows 10 more and is gone when none are left; a tier filter shows
 only that tier; "Arvo kolme tehtävää" picks three; the form's reset brings the empty page and its prompt back; nothing is stored (localStorage,
@@ -39,12 +39,12 @@ for lang in i18n.languages():
     if not idx.is_file(): continue
     langs.append(lang)
     index = json.loads(idx.read_text(encoding="utf-8"))
-    want = [t["id"] for t in index["tasks"] if t["kind"] != "long"]
+    want = [t["id"] for t in index["tasks"] if t["kind"] != "long" and (b / t["href"].split("#")[0]).is_file()]   # a task whose page is not built is not listed
     rows = {}
     for f in sorted((b / "valmentaja" / "kirjasto").glob("*.json")):
         rows[f.stem] = json.loads(f.read_text(encoding="utf-8"))
     got = [r["id"] for rs in rows.values() for r in rs]
-    expect(f"{lang}: the parts hold exactly the {len(want)} short tasks of the index, each once", sorted(got) == sorted(want), (len(got), len(want)))
+    expect(f"{lang}: the parts hold exactly the {len(want)} short tasks of the index whose page exists, each once", sorted(got) == sorted(want), (len(got), len(want)))
     expect(f"{lang}: a part is sorted easiest tier first", all([r["r"] for r in rs] == sorted(r["r"] for r in rs) for rs in rows.values()))
     bad = [r["h"] for rs in rows.values() for r in rs if not (b / r["h"].split("#")[0]).is_file()]
     expect(f"{lang}: every link of a part reaches a page", not bad, bad[:3])

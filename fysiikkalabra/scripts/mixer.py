@@ -10,7 +10,7 @@ the list comes from the published task sets, so a task appears here once its own
 
 Library (work queue 69.4): the list is empty until the student searches or chooses a filter, shows 10 tasks at a time
 (a button shows 10 more) and the FY9 short tasks (the coach's task index: tiers 1-3, hand-written bank tasks) come in
-light parts, one JSON file per unit (`valmentaja/kirjasto/<unit>.json`, write_shards), which templates/invfilter.js
+light parts (only tasks whose page is built), one JSON file per unit (`valmentaja/kirjasto/<unit>.json`, write_shards), which templates/invfilter.js
 fetches only when the first search or filter is made, never with the page. Nothing is stored: the search word, the
 filters and the count of shown tasks live in the page only; no request carries any of them.
 """
@@ -64,7 +64,7 @@ def _plain(s):
     return re.sub(r"\s*:?\s*\$[^$]*\$", "", s).strip()
 
 
-def shards(index, T):
+def shards(index, T, exists=None):
     """{unit id: [row]} of the coach index's short tasks (every task but the long ones, which the page lists itself from their
     Sovella sets), easiest tier first, in the unit's page order. A row: id, t title, w where, h href, r tier, c competencies, m minutes,
     k kind, s review chapters' names, o their modules, f 1 when the task has a picture. Compact keys: 1 000 tasks stay light."""
@@ -77,6 +77,8 @@ def shards(index, T):
              "k": t["kind"], "s": [_plain(practice.chapter(l)) for l in t.get("review", [])], "o": mods}
         if t.get("fig"): r["f"] = 1
         out[t["unit"]].append(r)
+    if exists:                      # a task whose page is not built (yet) is not listed: a library link never ends in a missing page
+        out = {u: [r for r in rows if exists(r["h"].split("#")[0])] for u, rows in out.items()}
     for rows in out.values(): rows.sort(key=lambda r: r["r"])        # stable: the page order stays inside a tier
     return {u: rows for u, rows in out.items() if rows}
 
@@ -86,7 +88,7 @@ def write_shards(index, T, out):
     the modules their tasks revise (o), for the page's module filter."""
     parts = []
     d = pathlib.Path(out) / SHARD_DIR
-    for uid, rows in shards(index, T).items():
+    for uid, rows in shards(index, T, lambda page: (pathlib.Path(out) / page).is_file()).items():
         d.mkdir(parents=True, exist_ok=True)
         (d / f"{uid}.json").write_text(json.dumps(rows, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
         parts.append({"u": uid, "url": f"{SHARD_DIR}/{uid}.json", "o": sorted({m for r in rows for m in r["o"]}, key=_mod_key)})
