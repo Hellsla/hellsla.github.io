@@ -431,7 +431,7 @@
       "kysymys": "A stone is dropped from rest and falls for $2.5\\,\\text{s}$. Air resistance can be ignored. Calculate the speed of the stone at the end of the fall.",
       "answer": 24.525,
       "unit": "m/s",
-      "tolerance": 0.01,
+      "tolerance": 0.02,
       "mistakes": [
         {
           "value": 3.92,

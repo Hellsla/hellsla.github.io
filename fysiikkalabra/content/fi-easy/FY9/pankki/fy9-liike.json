@@ -431,7 +431,7 @@
       "kysymys": "Kivi pudotetaan levosta ja se putoaa $2{,}5\\,\\text{s}$. Ilmanvastusta ei oteta huomioon. Laske kiven nopeus pudotuksen lopussa.",
       "answer": 24.525,
       "unit": "m/s",
-      "tolerance": 0.01,
+      "tolerance": 0.02,
       "mistakes": [
         {
           "value": 3.92,
