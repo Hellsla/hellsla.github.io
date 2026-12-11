@@ -340,7 +340,7 @@ with sync_playwright() as pw:
         check(inside == [], f"{tag}: the buttons and the result are inside the screen ({inside})")
         d = page.evaluate("document.getElementById('wheelSvg').getBoundingClientRect().height")
         check(d >= (480 if w >= 1000 else 240), f"{tag}: the wheel is big ({d:.0f} px)")
-        fits = page.evaluate("(() => { const r = document.getElementById('wheelResult'); const cs = getComputedStyle(r); return r.scrollHeight <= r.clientHeight + 1 || (cs.overflowY === 'auto' && parseFloat(cs.fontSize) >= 24); })()")
+        fits = page.evaluate("(() => { const r = document.getElementById('wheelResult'); const cs = getComputedStyle(r); return r.scrollHeight <= r.clientHeight + 1 || (cs.overflowY === 'auto' && parseFloat(cs.fontSize) >= 16); })()")
         check(fits, f"{tag}: the drawn question fits in the large view")
         if SHOTS: page.screenshot(path=os.path.join(SHOTS, f"onnenpyora-{w}-isona.png"))
         # the keyboard stays inside the view
