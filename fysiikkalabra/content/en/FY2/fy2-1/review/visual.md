@@ -1,18 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: d6a68f79487d60f7
+CONTENT-HASH: 97e48c51e79bd727
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] inquiry.json, kertaus — the optional "Review: the prefix kilo" card is closed in every capture, so I could not see its feedback rendered. The source is clean: every quantity is KaTeX with an upright unit, and the divisions are written with a slash inside maths. Ask the screenshot tool to open this card next time.
-- [Minor] inquiry.json, kertaus — feedback writes "$80\,\text{g} / 1000$". NOTES §1 asks for a colon for a division in a sentence ("$80\,\text{g} : 1000$").
+- [Minor] fig opt-ek-* at 390 px — axis tick labels and the "981 J" label are very small (about 8 px) in the option pictures; the bar heights carry the meaning, so it is not blocking. Enlarge the figure's label text if the figure is ever redrawn.
+- [Minor] pred-1 at 1280 px — the pictures differ slightly in vertical position between cards in a row (the shorter option text sits higher). Optional: align the figures to the bottom of the card.
 
 ## Checked
-- Delta round 1: opened fy2-1-stage-herata-390, which shows the new optional review card after the Pohdinta question. It is a closed card with an OPTIONAL tag and sits cleanly below the question.
-- Opened fy2-1-stage-tarkista-390-1 to check that the surrounding layout survived. Cards, KaTeX units and tasks are intact.
-- The retitled data table "The bouncing ball" is a wording change only. The lesson.md diff has no text change beyond the "figures approved by the teacher" note.
-- The wording and units of the new choices are clean. Decimal points are correct for English.
+- Delta, pred-1 in Predict (changed to layout "figures"). Opened fy2-1-stage-ennusta-390-1 (phone) and fy2-1-open-ennusta-1280-1 (laptop).
+- Phone: four whole-row options, each with its bar chart under the text, no clipping or overflow, same scale (0 to 1200 J, red dashed 981 J line), E_p and E_k labels legible. The four bars (E_k = 981 J, both zero, above 981 J, below 981 J) match the option texts.
+- Laptop: a 2x2 grid of options; the cards are aligned, the justification box and the Answer button below are intact, and the "More predictions" box is unchanged.
+- Units in the option texts are LaTeX with upright units.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

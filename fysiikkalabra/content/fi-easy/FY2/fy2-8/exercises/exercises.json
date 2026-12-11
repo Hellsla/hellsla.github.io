@@ -56,18 +56,22 @@
       "choices": [
         {
           "text": "Ilmakehän kaasut heijastavat suurimman osan Auringon säteilystä takaisin avaruuteen ennen maanpintaa.",
+          "figure": "fy2-8/pick-reflect",
           "feedback": "Ei näin. Suuri osa Auringon säteilystä kulkee ilmakehän läpi maanpinnalle ja lämmittää sen. Kasvihuonekaasut vaikuttavat etenkin lämpösäteilyyn, jonka maanpinta lähettää."
         },
         {
           "text": "Ilmakehä imee kaiken Auringon säteilyn itseensä ja lämmittää sillä maanpintaa alhaalta päin.",
+          "figure": "fy2-8/pick-absorb",
           "feedback": "Ilmakehä ei imekään kaikkea säteilyä. Suuri osa Auringon säteilystä pääsee suoraan maanpinnalle ja lämmittää sen."
         },
         {
           "text": "Ilmakehä tuottaa itse lämpöenergiaa ja lämmittää sillä maanpintaa sekä päivällä että yöllä.",
+          "figure": "fy2-8/pick-source",
           "feedback": "Ilmakehä ei ole energianlähde. Maanpinnan lämmittävä energia tulee Auringosta. Ilmakehä vain hidastaa energian poistumista."
         },
         {
           "text": "Kasvihuonekaasut päästävät Auringon säteilyn läpi mutta hidastavat maanpinnan lämpösäteilyn poistumista.",
+          "figure": "fy2-8/pick-pass",
           "feedback": "Oikein: Auringon säteily lämmittää maanpinnan, ja maanpinta lähettää lämpösäteilyä. Kasvihuonekaasut hidastavat sen poistumista. Siksi maanpinnan keskilämpötila on noin $+15\\,{}^\\circ\\text{C}$. Yksinkertainen säteilytasapainomalli antaa Maan efektiiviseksi säteilylämpötilaksi noin $-18\\,{}^\\circ\\text{C}$.",
           "correct": true
         }

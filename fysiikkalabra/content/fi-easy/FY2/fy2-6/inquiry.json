@@ -46,25 +46,30 @@
       "id": "ennuste-1",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Ennuste: eniten sähköä",
       "prompt": "Mikä energialähde tuotti Suomessa eniten sähköä vuonna 2024?",
       "justify": true,
       "choices": [
         {
           "text": "Tuulivoima, koska uusia tuulivoimaloita on rakennettu paljon.",
+          "figure": "fy2-6/opt-wind",
           "feedback": "Tuulivoima oli toiseksi suurin, ja sen osuus kasvaa nopeasti. Se ei kuitenkaan ollut suurin. Vertaa pylväitä Tutki-vaiheen taulukossa."
         },
         {
           "text": "Ydinvoima, koska se käy tasaisesti lähes koko vuoden.",
+          "figure": "fy2-6/opt-nuclear",
           "correct": true,
           "feedback": "Ydinvoima oli suurin lähde, noin $31\\,\\text{TWh}$. Syy on tasainen käynti. Ydinvoimaloita on vähän, mutta ne tuottavat melkein jatkuvasti nimellisteholla. Tarkista luvut Tutki-vaiheessa."
         },
         {
           "text": "Vesivoima, koska Suomessa on paljon jokia ja järviä.",
+          "figure": "fy2-6/opt-hydro",
           "feedback": "Vesivoima tuottaa paljon sähköä. Suomen joet ovat kuitenkin melko tasaisia ja alavia, joten vesivoiman osuus jää pienemmäksi kuin ydinvoiman ja tuulivoiman. Vertaa pylväitä Tutki-vaiheessa."
         },
         {
           "text": "Fossiiliset polttoaineet, koska ne ovat halpoja ja helposti kuljetettavia.",
+          "figure": "fy2-6/opt-fossil",
           "feedback": "Fossiilisten polttoaineiden osuus Suomen sähköntuotannossa on nykyisin vain muutama prosentti. Tarkista luvut Tutki-vaiheen taulukosta."
         }
       ]
@@ -271,24 +276,29 @@
       "id": "tarkistus-1",
       "stage": "tarkista",
       "type": "choice",
+      "layout": "figures",
       "title": "1. Käsite",
       "prompt": "Pakkasilta: kulutus kasvaa nopeasti, ja tuuli tyyntyy. Mikä voimala pystyy nostamaan tehoaan nopeimmin ja tasapainottamaan siksi verkkoa?",
       "choices": [
         {
           "text": "Vesivoimalaitos, koska virtausta turbiinin läpi voi lisätä hetkessä.",
+          "figure": "fy2-6/opt-hydro",
           "correct": true,
           "feedback": "Oikein. Vesivoima on hyvin säädettävää. Turbiinille johdettavaa vettä voi lisätä sekunneissa tai minuuteissa. Lisäksi vesialtaaseen on varastoitu energiaa."
         },
         {
           "text": "Tuulivoimala, koska tuulivoima on uusiutuvaa ja siksi aina käytettävissä.",
+          "figure": "fy2-6/opt-wind",
           "feedback": "Uusiutuva ei tarkoita säädettävää. Tuulivoimalan teho riippuu tuulesta, eikä sitä voi nostaa, kun tuuli tyyntyy."
         },
         {
           "text": "Aurinkopaneelit, koska aurinko on aina taivaalla, vaikka sitä ei näkyisi.",
+          "figure": "fy2-6/opt-solar",
           "feedback": "Aurinkosähkön teho riippuu säteilystä. Pakkasillalla aurinkoa ei ole lainkaan. Aurinkosähkö ei ole säädettävää."
         },
         {
           "text": "Ydinvoimala, koska siinä on eniten tehoa ja sitä voi siksi lisätä eniten.",
+          "figure": "fy2-6/opt-nuclear",
           "feedback": "Ydinvoimalassa on paljon tehoa, mutta sitä ajetaan yleensä tasaisesti. Sen tehoa voi laskea jonkin verran. Sitä ei kuitenkaan käytetä seuraamaan kulutuksen nopeita muutoksia."
         }
       ]

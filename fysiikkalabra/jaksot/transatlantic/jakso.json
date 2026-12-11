@@ -88,7 +88,7 @@
             },
             {
               "title": "A book from the Book Club",
-              "text": "You read one English-language book about space, engineering or the future. It gives you ideas for investigations, discussions and writing."
+              "text": "You read one English-language book about space, engineering or the future. You read the whole book at home during the course; in the lessons you only discuss it briefly. It gives you ideas for investigations, discussions and writing."
             },
             {
               "title": "A magazine",
@@ -124,7 +124,7 @@
             "Ahjo is the Finnish counterpart: a makerspace where physics meets building, measuring and testing. Two workshops, one course.",
             "You introduce yourselves and form international teams in lesson 4, and the collaboration runs through the whole course.",
             "Both schools use comparable methods in their own experiments and exchange their data. You give each other feedback on prototypes and edit the magazine together.",
-            "Live sessions with Pluris belong to lessons 4, 8, 12, 15 and 16. Each has a backup, such as a recorded video or a shared document with a comment round, so a failed call or the time difference never stops your work."
+            "Live sessions with Pluris are planned for lessons 4, 8, 12, 15 and 16. Each has a backup, such as a recorded video or a shared document with a comment round, so a failed call or the time difference never stops your work."
           ]
         },
         {
@@ -190,7 +190,7 @@
           "type": "lista",
           "id": "future",
           "title": "Where this can take you",
-          "lead": "The course runs in the first period of 2027–28 and connects to the school's diploma paths. We also plan:",
+          "lead": "The course runs in the first period of 2027–28 and connects to the school's diploma paths. We would also like to offer the following. Nothing in this list has been arranged yet, and the dates are to be confirmed:",
           "items": [
             "presentations during the school day about study and career paths in science and technology",
             "interviews with students about their further-study plans, as features for the magazine",
@@ -231,7 +231,7 @@
       "file": "transatlantic-flight-plan.html",
       "nav": "Flight Plan",
       "title": "Flight Plan",
-      "lead": "Sixteen lessons, each built around one question you can answer by the end of it. Lessons open here as they are finished.",
+      "lead": "Sixteen lessons, each built around one question you can answer by the end of it. Lessons open here as they are finished. Reading your Book Club book is homework, separate from the $75\\,\\text{min}$ lessons.",
       "blocks": [
         {
           "type": "kuva",
@@ -500,7 +500,7 @@
             },
             {
               "title": "CanSat",
-              "text": "A CanSat is a model satellite the size of a drink can. Project B1 prepares the idea: a payload that records data. After the course your team can continue to the CanSat competition (planned)."
+              "text": "A CanSat is a model satellite the size of a drink can. Project B1 prepares the idea: a payload that records data. After the course your team may be able to continue to a CanSat competition. This is not confirmed: the organisers set who may take part and when."
             }
           ]
         },
@@ -572,7 +572,7 @@
       "file": "transatlantic-book-club.html",
       "nav": "Book Club",
       "title": "Space Literature Book Club",
-      "lead": "You read one English-language book about space and compare it with what other readers found in theirs.",
+      "lead": "You read one English-language book about space, at home, and compare it with what other readers found in theirs.",
       "blocks": [
         {
           "type": "pikavalikko",
@@ -641,7 +641,7 @@
           "type": "kortit",
           "id": "milestones",
           "title": "Four reading milestones",
-          "lead": "Each milestone ties the book to a lesson. Every milestone has vocabulary, comprehension questions, open discussion questions, one science or engineering connection, one critical-thinking activity and a short personal reflection.",
+          "lead": "Each milestone ties the book to a lesson. You read the section at home before that lesson; in the lesson you only discuss it. Every milestone has vocabulary, comprehension questions, open discussion questions, one science or engineering connection, one critical-thinking activity and a short personal reflection.",
           "cards": [
             {
               "title": "I · Visions of Space Exploration (lesson 4)",
@@ -703,7 +703,8 @@
           "id": "load",
           "title": "How much reading is expected",
           "text": [
-            "Each milestone has one core reading section. Plan about 60 minutes of reading at home and 15 minutes of discussion in the lesson. Reading the whole book is optional."
+            "The whole book is part of the course, and you read it at home as homework. Reading is separate from the $75\\,\\text{min}$ lessons: in the lessons you do not read the book, you discuss it briefly and connect it to your project.",
+            "Each milestone has one core reading section. Plan about 60 minutes of reading at home before that lesson, and read the rest of the book at home between the milestones, so that you follow the story as the course goes on. The discussion in the lesson is short: up to 15 minutes in lesson 4 and shorter in the later milestones, so that lesson time stays for building, testing and writing. Your teacher gives you the pages of each section once the editions are fixed."
           ]
         },
         {
