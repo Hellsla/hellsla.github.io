@@ -1,7 +1,7 @@
 # Ruukkilabra (Fysiikkalabra)
 
 The site is called **Ruukkilabra**, subtitle *Lukion fysiikka* / *Upper secondary physics* (teacher 2026-10-29); the
-folder, the URL and the scripts keep the old working name fysiikkalabra. Logos: `assets/shared/brand/`.
+folder, the URL and the scripts keep the old working name fysiikkalabra. Logos: `assets/shared/brand/`. Course share images (Open Graph, 1200×630; work queue 75.S1): a course's `share` in `local-courses.json` names the image, alt text, locale and pages; `scripts/jakokuva_tsc.py` draws TSC's `tsc-jakokuva.png` (navy and pink, no people, text, names or logos); `scripts/test_share.py` checks it. New images for the teacher: `assets/shared/brand/tsc-jakokuva.png`.
 
 A digital textbook for Finnish upper-secondary physics (LOPS 2019): theory, p5.js simulations and exercises,
 written and reviewed with Claude Code agents, published from the site that CI builds (the `site` artifact; `site/` is no longer committed, work queue 0g PR 3) at
