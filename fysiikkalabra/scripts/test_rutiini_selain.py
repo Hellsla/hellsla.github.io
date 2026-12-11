@@ -137,7 +137,8 @@ try:
         expect("number formats, last digit, significant digits, units", gold == ["1{,}39", "1.39", "1{,}39", "0{,}00250", "25\\,000", "1{,}5\\cdot10^{4}", "1.50\\cdot10^{4}", "120", 0.01, 0.00001, 1, 2, 3, 0, 3, 3,
                                                                               "\\text{m/s}", "\\text{kg}\\cdot\\text{m/s}^{2}", "\\text{cm}^{2}"], gold)
         i = info(page)
-        while "km/h" not in i["text"]:
+        for _ in range(200):  # draw until the task is a km/h one with a decimal comma (a whole-number draw has none)
+            if "km/h" in i["text"] and "," in page.inner_text(".rutiini-teksti"): break
             page.click(".rutiini-uusi"); i = info(page)
         expect("fi: the task shows its numbers with a decimal comma in KaTeX", "," in page.inner_text(".rutiini-teksti") and ("km/h" in i["text"] or "cm" in i["text"]) and "{{" not in i["text"] and "$" not in i["text"], i["text"])
         # a wrong answer that is the instance's own error value
@@ -215,7 +216,10 @@ try:
         answer(page, "0"); expect("en: the counter in English", page.locator(".rutiini-laskuri").inner_text() == "Correct first time: 0/1")
         ctx.close()
         ctx, page, errors = open_page("fi-easy")
-        while "km/h" not in page.inner_text(".rutiini-teksti"): page.click(".rutiini-uusi")
+        for _ in range(200):  # same: a km/h task that shows a decimal comma
+            t = page.inner_text(".rutiini-teksti")
+            if "km/h" in t and "," in t: break
+            page.click(".rutiini-uusi")
         expect("fi-easy: Uusi tehtävä and a decimal comma", page.locator(".rutiini-uusi").inner_text() == "Uusi tehtävä" and "," in page.inner_text(".rutiini-teksti"), page.inner_text(".rutiini-teksti"))
         ctx.close()
 
