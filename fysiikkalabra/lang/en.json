@@ -3231,6 +3231,15 @@
     "clear": "Clear routine practice data"
   },
   "coach": {
+    "heat_h": "Practise",
+    "heat_one": "1 task",
+    "heat_n": "{n} tasks",
+    "open_pack": "Open the pack",
+    "tier_1": "Routine",
+    "tier_2": "Basic",
+    "tier_3": "Exam style",
+    "heat_comp": {"concept": "Concepts", "math": "Calculation", "graph": "Graphs", "experiment": "Experiments", "communication": "Explaining", "transfer": "Applying"},
+    "heat_unit": {"fy9-koe": "Exam", "fy9-mittaaminen": "Measuring", "fy9-kokeellisuus": "Lab work", "fy9-energia": "Energy", "fy9-lampo": "Heat", "fy9-kaasut": "Gases", "fy9-liike": "Motion", "fy9-voimat": "Forces", "fy9-sailymislait": "Conserv.", "fy9-ympyraliike": "Circular", "fy9-aallot": "Waves", "fy9-tasavirta": "Circuits", "fy9-sahkokentta": "Fields", "fy9-magnetismi-valo": "Magnet.", "fy9-moderni": "Modern", "fy9-harjoituskoe": "Practice"},
     "title": "Coach",
     "description": "The coach suggests review tasks based on what you have already done on this device.",
     "next": "Next",

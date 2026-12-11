@@ -227,6 +227,9 @@ with sync_playwright() as pw:
                 expect(f"{lang}: no data: the diagnostic is offered, no recommendation, no competency list, no Tyhjennä",
                        p.locator("#coach-recs a.coach-go").count() == 1 and p.locator("#coach-recs a").first.get_attribute("href") == DIAG_HREF and p.locator("li.coach-rec").count() == 0
                        and not p.locator("#coach-areas").is_visible() and p.locator(".coach-clear").count() == 0)
+                expect(f"{lang}: no data: the heat map is there, every cell Ei vielä näyttöä, and nothing is stored by looking at it",
+                       p.locator("#coach-heat").is_visible() and p.locator("#coach-heat button.hm").count() > 0 and p.locator("#coach-heat button.hm:not(.s-none)").count() == 0
+                       and p.evaluate("(k) => localStorage.getItem(k)", KEY) is None)
                 expect(f"{lang}: free practice is always linked", p.locator('a[href="yo-sekoitin.html"]').count() >= 1 and p.locator(f'a[href="FY9.html"]').count() >= 1)
                 expect(f"{lang}: the page makes no request but to itself and its own files", all(u.startswith(BASE) for u in reqs), [u for u in reqs if not u.startswith(BASE)])
                 q = b.new_context(java_script_enabled=False).new_page(); q.goto(base + "FY9-valmentaja.html")
@@ -256,6 +259,33 @@ with sync_playwright() as pw:
             over = p.evaluate("() => document.scrollingElement.scrollWidth - document.scrollingElement.clientWidth")
             small = p.evaluate("() => [...document.querySelectorAll('main a, main button, main summary')].filter((e) => e.checkVisibility() && e.getBoundingClientRect().height < 40 && !e.closest('p') && !e.closest('td')).map((e) => e.textContent.trim().slice(0, 30))")
             expect(f"{lang} {w}px: no horizontal overflow and every control 40 px or more", over <= 1 and not small, (over, small))
+            # 69.2: the heat map: units by the six competencies, the cells of flCoach.cells; a mark and a word, never colour alone; one tab stop; a pack per cell
+            hb = p.locator("#coach-heat button.hm")
+            nrows = p.locator("#coach-heat tbody tr").count()
+            expect(f"{lang} {w}px: the heat map has a row for every unit of the index and six competency columns", nrows == len(idx["units"]) and p.locator("#coach-heat thead th").count() == 6 and nrows == 16, nrows)
+            st_now = p.evaluate("([i, l]) => window.flCoach.cells(l, i, window.flCoach.today(), null)", [idx, log])
+            wrong = [x for x in p.evaluate("() => [...document.querySelectorAll('#coach-heat button.hm')].map((e) => [e.dataset.k, [...e.classList], e.getAttribute('aria-label'), e.querySelector('.hm-mark').textContent])")
+                     if ("s-" + st_now[x[0]]["state"]) not in x[1] or not x[3].strip() or T["state_" + st_now[x[0]]["state"]] not in x[2] or not re.search(r"\d", x[2])]
+            expect(f"{lang} {w}px: every cell shows the state of the competency model as a class, a mark and a name that holds the state word and the number of tasks", hb.count() > 0 and not wrong, wrong[:2])
+            hm_small = p.evaluate("() => [...document.querySelectorAll('#coach-heat button.hm')].filter((e) => e.getBoundingClientRect().height < 44 || e.getBoundingClientRect().width < 34).length")
+            expect(f"{lang} {w}px: every heat map cell is 44 px high and at least 34 px wide", hm_small == 0, hm_small)
+            expect(f"{lang} {w}px: the grid is one tab stop and the arrow keys move inside it", p.locator("#coach-heat button.hm[tabindex='0']").count() == 1, p.locator("#coach-heat button.hm[tabindex='0']").count())
+            hb.first.focus(); p.keyboard.press("ArrowRight")
+            moved = p.evaluate("() => { const e = document.activeElement; return e.matches('button.hm') ? [e.dataset.r, e.dataset.c] : null; }")
+            expect(f"{lang} {w}px: ArrowRight moves to the next cell", moved is not None and moved[1] == str(int(hb.first.get_attribute("data-c")) + 1) and moved[0] == hb.first.get_attribute("data-r"), moved)
+            before = p.evaluate("(k) => localStorage.getItem(k)", KEY); nreq = len(reqs)
+            tgt = p.locator("#coach-heat button.hm").nth(hb.count() // 2); k = tgt.get_attribute("data-k"); tgt.click()
+            pk = p.locator("#coach-heat .coach-packbox")
+            u_id, comp = k.split("|")
+            mine = [t for t in idx["tasks"] if t["unit"] == u_id and comp in (t["comp"] if isinstance(t["comp"], list) else list(t["comp"]))]
+            nums = [int(m) for m in re.findall(r"· (\d+)", pk.locator("h4").all_inner_texts().__str__())]
+            expect(f"{lang} {w}px: a cell opens its pack: the unit's tasks of that competency by tier, with the counts, a link to each and Avaa paketti",
+                   pk.is_visible() and pk.locator("ol a.coach-task").count() == len(mine) and (not nums or sum(nums) == len(mine) or all(x < len(mine) for x in nums)) and pk.locator("a.coach-go").inner_text() == T["open_pack"]
+                   and pk.locator("a.coach-go").get_attribute("href") in {t["href"] for t in mine}, (k, len(mine)))
+            expect(f"{lang} {w}px: the pack lists the tiers in the order Rutiini, Perus, YO-tyyli and only the tiers it has",
+                   [x.split(" · ")[0] for x in pk.locator("h4").all_inner_texts()] == [T["tier_" + str(n)] for n in (1, 2, 3) if any((t.get("tier") or 2) == n for t in mine)], pk.locator("h4").all_inner_texts())
+            expect(f"{lang} {w}px: looking at a pack stores nothing and makes no request; the opened cell is marked", p.evaluate("(k) => localStorage.getItem(k)", KEY) == before and len(reqs) == nreq and tgt.get_attribute("aria-pressed") == "true", (len(reqs), nreq))
+            expect(f"{lang} {w}px: the heat map and its pack do not overflow the page", p.evaluate("() => document.scrollingElement.scrollWidth - document.scrollingElement.clientWidth") <= 1)
             if lang == "fi" and w == 360: p.screenshot(path="/tmp/coach-360.png", full_page=True)
             if lang == "fi" and w == 1280: p.screenshot(path="/tmp/coach-1280.png", full_page=True)
             # PR 4b: the settings on the page

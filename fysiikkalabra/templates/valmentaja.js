@@ -547,6 +547,114 @@
       holder.replaceChildren(box, el('p', 'coach-note', T.note));
       areas.hidden = false;
     }
+    showHeat(res);
+  };
+  // (69.2) the heat map: the units (rows) by the six competencies (columns), the cells' states of flCoach.cells as a mark, a word and a colour; a cell opens its pack
+  // (the tasks with that unit and competency, by tier) beside no new state: nothing here is stored, the open cell is only on the page
+  const heat = document.getElementById('coach-heat');
+  const MARK = { none: '·', few: '~', practise: '→', growing: '↗', strong: '✓', strongdue: '✓' };
+  const abbr = (x) => (x.length > 6 ? x.slice(0, 4) + '.' : x);
+  const count = (n) => fmt(n === 1 ? T.heat_one : T.heat_n, { n });
+  let sel = null;   // 'unit|comp' of the open cell
+  const showHeat = (res) => {
+    if (!heat) return;
+    const view = within(index, st.courses), sc = T.heat_comp || {}, su = T.heat_unit || {}, cn = T.comp || {};
+    const unitName = (u) => (u.n ? u.n + ' ' : '') + u.title, shortU = (u) => su[u.id] || u.title, shortC = (c) => sc[c] || cn[c] || c;
+    const pool = new Map();
+    for (const tk of view.tasks) for (const c of compsOf(tk)) { const k = tk.unit + '|' + c; if (!pool.has(k)) pool.set(k, []); pool.get(k).push(tk); }
+    const seen = new Set(evidence(d.log, index).map((e) => e.task));
+    const table = el('table', 'coach-heat-table'), head = el('thead'), hr = el('tr'), tb = el('tbody');
+    table.setAttribute('role', 'grid');
+    hr.append(el('td'));
+    for (const c of COMPS) {
+      const th = el('th'); th.scope = 'col';
+      const full = el('span', 'hm-full', shortC(c)), short = el('span', 'hm-short', abbr(shortC(c)));
+      short.setAttribute('aria-hidden', 'true'); th.append(full, short); hr.append(th);
+    }
+    head.append(hr); table.append(head);
+    view.units.forEach((u, r) => {
+      const tr = el('tr'), th = el('th'); th.scope = 'row';
+      const full = el('span', 'hm-full', unitName(u)), short = el('span', 'hm-short', shortU(u));
+      short.setAttribute('aria-hidden', 'true'); th.append(full, short); tr.append(th);
+      COMPS.forEach((c, j) => {
+        const k = u.id + '|' + c, td = el('td'), list = pool.get(k) || [], cell = res.cells[k];
+        td.setAttribute('role', 'gridcell');
+        if (!list.length || !cell) { td.append(el('span', 'hm-empty', '–')); td.firstChild.setAttribute('aria-hidden', 'true'); tr.append(td); return; }
+        const b = el('button', 'hm s-' + cell.state); b.type = 'button'; b.dataset.k = k; b.dataset.r = r; b.dataset.c = j;
+        b.append(el('span', 'hm-mark', MARK[cell.state]), el('span', 'hm-n', String(list.length)));
+        b.firstChild.setAttribute('aria-hidden', 'true'); b.lastChild.setAttribute('aria-hidden', 'true');
+        b.setAttribute('aria-label', shortU(u) + ', ' + shortC(c) + ': ' + T['state_' + cell.state] + ', ' + count(list.length));
+        b.setAttribute('aria-pressed', k === sel ? 'true' : 'false');
+        b.tabIndex = -1; td.append(b); tr.append(td);
+      });
+      tb.append(tr);
+    });
+    table.append(tb);
+    const flat = [...tb.querySelectorAll('button.hm')];
+    const stop = flat.find((b) => b.dataset.k === sel) || flat[0];
+    if (stop) stop.tabIndex = 0;
+    // one tab stop in the grid, the arrow keys move between the cells (96 buttons are not 96 tab stops)
+    table.addEventListener('keydown', (e) => {
+      const b = e.target.closest && e.target.closest('button.hm'); if (!b) return;
+      const dr = e.key === 'ArrowDown' ? 1 : e.key === 'ArrowUp' ? -1 : 0, dc = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (!dr && !dc && e.key !== 'Home' && e.key !== 'End') return;
+      e.preventDefault();
+      let r = Number(b.dataset.r), c = Number(b.dataset.c), to = null;
+      if (e.key === 'Home') c = 0; else if (e.key === 'End') c = COMPS.length - 1; else { r += dr; c += dc; }
+      while (r >= 0 && r < view.units.length && c >= 0 && c < COMPS.length) {
+        to = tb.querySelector('button.hm[data-r="' + r + '"][data-c="' + c + '"]');
+        if (to || !dr) break;   // a gap (a cell with no task) is passed over only upward and downward
+        r += dr;
+      }
+      if (to) { flat.forEach((x) => { x.tabIndex = -1; }); to.tabIndex = 0; to.focus(); }
+    });
+    const cur = el('p', 'coach-heat-cur', ' '); cur.setAttribute('aria-hidden', 'true');   // the full names of the cell in focus or open (the grid's headers are short on a phone)
+    const say = (b) => { const k = b && b.dataset.k; if (!k) return; const [uid, c] = k.split('|'), u = view.units.find((x) => x.id === uid); cur.textContent = u ? unitName(u) + ' × ' + shortC(c) : ' '; };
+    table.addEventListener('focusin', (e) => say(e.target.closest && e.target.closest('button.hm')));
+    table.addEventListener('mouseover', (e) => say(e.target.closest && e.target.closest('button.hm')));
+    const legend = el('ul', 'coach-heat-legend');
+    for (const s of ['none', 'few', 'practise', 'growing', 'strong']) {
+      const li = el('li'), sw = el('i', 'hm-sw s-' + s); sw.setAttribute('aria-hidden', 'true');
+      li.append(sw, el('span', '', MARK[s] + ' ' + T['state_' + s])); legend.append(li);
+    }
+    const pack = el('div', 'coach-pack'); pack.setAttribute('aria-live', 'polite');
+    const open = (k) => {
+      sel = k; say(flat.find((x) => x.dataset.k === k));
+      flat.forEach((x) => { x.setAttribute('aria-pressed', x.dataset.k === k ? 'true' : 'false'); if (k && flat.some((y) => y.dataset.k === k)) x.tabIndex = x.dataset.k === k ? 0 : -1; });
+      const [uid, c] = k.split('|'), u = view.units.find((x) => x.id === uid), list = pool.get(k) || [], cell = res.cells[k];
+      if (!u || !list.length || !cell) { pack.replaceChildren(); pack.hidden = true; return; }
+      const box = el('section', 'coach-packbox');
+      const h = el('h3', '', unitName(u) + ' × ' + shortC(c)); h.id = 'coach-pack-h'; box.setAttribute('aria-labelledby', 'coach-pack-h');
+      box.append(h, el('p', 'coach-pack-state', T['state_' + cell.state] + ' · ' + count(list.length)));
+      const tiers0 = [1, 2, 3].map((n) => list.filter((x) => (x.tier || 2) === n).sort((a, b) => a.min - b.min)).flat();
+      const first = tiers0.find((x) => !seen.has(x.id)) || tiers0[0];   // the easiest task not yet tried
+      const go = el('a', 'coach-go', T.open_pack); go.href = first.href;
+      box.append(el('p', 'coach-pack-go'), el('p', 'coach-pack-first', named(first) + ' · ' + fmt(T.min, { n: first.min })));
+      box.firstChild; box.querySelector('.coach-pack-go').append(go);
+      const tiers = [1, 2, 3].map((n) => [n, list.filter((x) => (x.tier || 2) === n).sort((a, b) => a.min - b.min)]).filter((x) => x[1].length);
+      for (const [n, items] of tiers) {
+        const g = el('section', 'coach-tier'), ol = el('ol', 'coach-tierlist');
+        g.append(el('h4', '', T['tier_' + n] + ' · ' + count(items.length)));
+        for (const x of items) {
+          const li = el('li'), a = el('a', 'coach-task', named(x)); a.href = x.href;
+          li.append(a, el('span', 'coach-min', fmt(T.min, { n: x.min })));
+          if (seen.has(x.id)) { li.classList.add('done'); const dn = el('span', 'coach-done'); dn.append(el('span', '', '✓ '), el('span', 'visually-hidden', T.path_done)); dn.firstChild.setAttribute('aria-hidden', 'true'); li.insertBefore(dn, li.lastChild); }
+          ol.append(li);
+        }
+        g.append(ol); box.append(g);
+      }
+      pack.replaceChildren(box); pack.hidden = false;
+    };
+    table.addEventListener('click', (e) => {
+      const b = e.target.closest && e.target.closest('button.hm'); if (!b) return;
+      open(b.dataset.k);
+      const r = pack.getBoundingClientRect();
+      if (r.bottom > innerHeight || r.top < 0) pack.scrollIntoView({ block: 'nearest' });   // on a phone the pack is under the grid
+    });
+    heat.querySelector('.coach-heat-body').replaceChildren(cur, el('div', 'coach-heat-scroll', null), legend, pack);
+    heat.querySelector('.coach-heat-scroll').append(table);
+    open(sel && pool.has(sel) ? sel : '');
+    heat.hidden = false;
   };
   const miniBox = document.getElementById('coach-mini');
   const showMini = () => {   // the minikokeet and the practice exam, in the order the goal suggests; closed until opened
