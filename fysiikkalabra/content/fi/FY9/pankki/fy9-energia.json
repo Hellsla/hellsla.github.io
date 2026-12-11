@@ -1,0 +1,968 @@
+{
+ "v": 1,
+ "tehtavat": [
+  {
+   "id": "p-1",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy3-2"
+   ],
+   "nimi": "Tekeekö kannatteleva voima työtä",
+   "kysymys": "Opiskelija kantaa reppua vaakasuoraan tasaisella nopeudella. Repun painon suuntainen kannatteleva voima on ylöspäin ja liike vaakasuoraan. Tekeekö kannatteleva voima työtä?",
+   "choices": [
+    {
+     "text": "Tekee, koska reppu on painava ja opiskelija väsyy.",
+     "feedback": "Väsyminen ei kerro fysikaalisesta työstä. Työ riippuu voiman ja liikkeen suuntien suhteesta."
+    },
+    {
+     "text": "Ei tee, koska voima on kohtisuorassa liikettä vastaan.",
+     "correct": true,
+     "feedback": "Oikein. Työ on voiman liikkeen suuntainen komponentti kertaa matka. Kohtisuoran voiman komponentti liikkeen suuntaan on nolla."
+    },
+    {
+     "text": "Tekee, koska reppu liikkuu eli matka $s$ ei ole nolla.",
+     "feedback": "Matka ei yksin riitä. Työhön tarvitaan voima, jolla on komponentti liikkeen suuntaan."
+    },
+    {
+     "text": "Ei tee, koska nopeus on vakio.",
+     "feedback": "Vakionopeus ei estä työtä: nostaessa tasaisella nopeudella tehdään työtä. Tässä syy on voiman ja liikkeen kohtisuoruus."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Voiman tekemä työ on $W = F_\\parallel s$, missä $F_\\parallel$ on voiman komponentti liikkeen suuntaan.",
+    "**Päätelmä:** Kannatteleva voima osoittaa ylös ja liike on vaakasuora, joten $F_\\parallel = 0$ ja $W = 0$."
+   ]
+  },
+  {
+   "id": "p-2",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy3-2"
+   ],
+   "nimi": "Vakiovoiman tekemä työ",
+   "kysymys": "Laatikkoa vedetään vaakasuoraan voimalla $40\\,\\text{N}$ matka $5{,}0\\,\\text{m}$. Voima on liikkeen suuntainen. Laske voiman tekemä työ.",
+   "answer": 200,
+   "unit": "J",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 8.0,
+     "feedback": "Tämä on voiman ja matkan osamäärä. Työ on voiman ja matkan tulo."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $F = 40\\,\\text{N}$, $s = 5{,}0\\,\\text{m}$; kysytään $W$.",
+    "**Periaate:** Liikkeen suuntaisen vakiovoiman työ on $W = Fs$.",
+    "**Sijoitus:** $W = 40\\,\\text{N} \\cdot 5{,}0\\,\\text{m} = 200\\,\\text{J}$.",
+    "**Järkevyys:** $1\\,\\text{N} \\cdot 1\\,\\text{m} = 1\\,\\text{J}$, ja tulos on $40$ newtonia kertaa $5$ metriä."
+   ]
+  },
+  {
+   "id": "p-3",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy3-2"
+   ],
+   "figure": "fy3-2/pull-steps",
+   "nimi": "Työ kuvaajan ensimmäisellä osalla",
+   "kysymys": "Kuvassa on liikkeen suuntainen vetovoima matkan funktiona. Laske voiman tekemä työ matkalla $0 \\ldots 6\\,\\text{m}$.",
+   "answer": 150,
+   "unit": "J",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 250,
+     "feedback": "Tässä voima $25\\,\\text{N}$ on kerrottu koko matkalla $10\\,\\text{m}$. Voima putoaa $6\\,\\text{m}$:n kohdalla."
+    },
+    {
+     "value": 60,
+     "feedback": "Tässä on käytetty matkan $0 \\ldots 6\\,\\text{m}$ aikana voimaa $10\\,\\text{N}$. Tällä matkalla voima on $25\\,\\text{N}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvaajan lukeminen:** matkalla $0 \\ldots 6\\,\\text{m}$ voima on vakio $25\\,\\text{N}$.",
+    "**Periaate:** Vakiovoiman työ on $W = Fs$, ja kuvaajassa se on suorakulmion pinta-ala.",
+    "**Sijoitus:** $W = 25\\,\\text{N} \\cdot 6\\,\\text{m} = 150\\,\\text{J}$.",
+    "**Järkevyys:** Suorakulmio on $6$ ruudun leveä ja $5$ ruudun korkea, ja jokainen ruutu on $5\\,\\text{J}$: $30 \\cdot 5\\,\\text{J} = 150\\,\\text{J}$."
+   ]
+  },
+  {
+   "id": "p-4",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "graph"
+   ],
+   "min": 2,
+   "review": [
+    "fy2-1"
+   ],
+   "figure": "fy2-1/kitka-pylvaat",
+   "nimi": "Mihin energiaa meni half-pipessä",
+   "kysymys": "Kuvassa skeittari lähtee levosta kohdasta A. Half-pipessä on kitkaa. Kohdassa A skeittarin mekaaninen energia on $700\\,\\text{J}$ ja kohdassa C $500\\,\\text{J}$. Mitä $200\\,\\text{J}$:lle tapahtui?",
+   "choices": [
+    {
+     "text": "Se katosi, koska energiaa kuluu käytössä.",
+     "feedback": "Energiaa ei katoa. Se muuttaa muotoa tai siirtyy."
+    },
+    {
+     "text": "Se muuttui potentiaalienergiaksi kohdassa C.",
+     "feedback": "Kohdassa C potentiaalienergia on nolla, joten tämä ei selitä puuttuvaa energiaa."
+    },
+    {
+     "text": "Se muuttui sisäenergiaksi, joka siirtyy lämpönä ympäristöön.",
+     "correct": true,
+     "feedback": "Oikein. Kitka kasvattaa skeittilaudan ja rampin sisäenergiaa, ja osa siitä siirtyy lämpönä ympäristöön. Kokonaisenergia säilyy."
+    },
+    {
+     "text": "Se muuttui liike-energiaksi kohdassa B.",
+     "feedback": "Kohdassa B liike-energia on vain $300\\,\\text{J}$, ja se on jo mukana mekaanisessa energiassa."
+    }
+   ],
+   "ratkaisu": [
+    "**Lukeminen:** kohdassa A $E_\\text{p} + E_\\text{k} = 700\\,\\text{J} + 0\\,\\text{J}$ ja kohdassa C $0\\,\\text{J} + 500\\,\\text{J}$; mekaaninen energia pienenee $200\\,\\text{J}$.",
+    "**Periaate:** Energia säilyy: kitkaa vastaan tehty työ kasvattaa sisäenergiaa, ja tämä siirtyy lämpönä ympäristöön.",
+    "**Päätelmä:** Puuttuvat $700\\,\\text{J} - 500\\,\\text{J} = 200\\,\\text{J}$ ovat sisäenergiaa."
+   ]
+  },
+  {
+   "id": "p-5",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy4-7"
+   ],
+   "nimi": "Juoksijan liike-energia",
+   "kysymys": "Juoksijan massa on $60\\,\\text{kg}$ ja nopeus $5{,}0\\,\\text{m/s}$. Laske hänen liike-energiansa.",
+   "answer": 750,
+   "unit": "J",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 1500,
+     "feedback": "Tässä puuttuu kerroin $\\tfrac{1}{2}$: lasketaan $mv^2$. Liike-energia on $\\tfrac{1}{2}mv^2$."
+    },
+    {
+     "value": 150,
+     "feedback": "Nopeutta ei ole korotettu toiseen potenssiin. Liike-energia on $\\tfrac{1}{2}mv^2$."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $m = 60\\,\\text{kg}$, $v = 5{,}0\\,\\text{m/s}$; kysytään $E_\\text{k}$.",
+    "**Periaate:** Liike-energia on $E_\\text{k} = \\tfrac{1}{2}mv^2$.",
+    "**Sijoitus:** $E_\\text{k} = \\tfrac{1}{2} \\cdot 60\\,\\text{kg} \\cdot (5{,}0\\,\\text{m/s})^2 = 750\\,\\text{J}$.",
+    "**Järkevyys:** $1\\,\\text{kg} \\cdot \\text{m}^2/\\text{s}^2 = 1\\,\\text{J}$, ja arkijuoksun liike-energia on satoja jouleja."
+   ]
+  },
+  {
+   "id": "p-6",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy4-7"
+   ],
+   "nimi": "Kirjan potentiaalienergia",
+   "kysymys": "Kirjan massa on $0{,}50\\,\\text{kg}$. Se nostetaan lattiasta $2{,}0\\,\\text{m}$:n korkeudelle. Laske kirjan potentiaalienergian muutos. Käytä $g = 9{,}81\\,\\text{m/s}^2$.",
+   "answer": 9.81,
+   "unit": "J",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 1.0,
+     "feedback": "Tässä on unohdettu putoamiskiihtyvyys $g$. Potentiaalienergia on $mgh$."
+    },
+    {
+     "value": 4.9,
+     "feedback": "Tässä on käytetty kerrointa $\\tfrac{1}{2}$, joka kuuluu liike-energiaan. Potentiaalienergia on $mgh$."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $m = 0{,}50\\,\\text{kg}$, $h = 2{,}0\\,\\text{m}$, $g = 9{,}81\\,\\text{m/s}^2$; kysytään $\\Delta E_\\text{p}$.",
+    "**Periaate:** Painovoiman potentiaalienergian muutos on $\\Delta E_\\text{p} = mgh$.",
+    "**Sijoitus:** $\\Delta E_\\text{p} = 0{,}50\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2 \\cdot 2{,}0\\,\\text{m} = 9{,}81\\,\\text{J} \\approx 9{,}8\\,\\text{J}$.",
+    "**Järkevyys:** Kirjan paino on noin $4{,}9\\,\\text{N}$ ja nostokorkeus $2{,}0\\,\\text{m}$, joten työ on noin $10\\,\\text{J}$."
+   ]
+  },
+  {
+   "id": "p-7",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy5-8"
+   ],
+   "nimi": "Jouseen varastoitunut energia",
+   "kysymys": "Jousen jousivakio on $200\\,\\text{N/m}$. Jousta puristetaan $0{,}10\\,\\text{m}$. Laske jouseen varastoituva energia.",
+   "answer": 1.0,
+   "unit": "J",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 2.0,
+     "feedback": "Tässä puuttuu kerroin $\\tfrac{1}{2}$. Jousen energia on $\\tfrac{1}{2}kx^2$."
+    },
+    {
+     "value": 10,
+     "feedback": "Tässä venymää $x$ ei ole korotettu toiseen potenssiin. Jousen energia on $\\tfrac{1}{2}kx^2$."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $k = 200\\,\\text{N/m}$, $x = 0{,}10\\,\\text{m}$; kysytään $E$.",
+    "**Periaate:** Jousen energia on $E = \\tfrac{1}{2}kx^2$.",
+    "**Sijoitus:** $E = \\tfrac{1}{2} \\cdot 200\\,\\text{N/m} \\cdot (0{,}10\\,\\text{m})^2 = 1{,}0\\,\\text{J}$.",
+    "**Järkevyys:** Voima kasvaa nollasta $20\\,\\text{N}$:iin, keskiarvo $10\\,\\text{N}$ matkalla $0{,}10\\,\\text{m}$ antaa $1{,}0\\,\\text{J}$."
+   ]
+  },
+  {
+   "id": "p-8",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy2-3"
+   ],
+   "nimi": "Laitteen teho",
+   "kysymys": "Laite muuntaa sähköenergiaa $600\\,\\text{J}$ ajassa $5{,}0\\,\\text{s}$. Laske laitteen teho.",
+   "answer": 120,
+   "unit": "W",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 3000,
+     "feedback": "Tässä energia on kerrottu ajalla. Teho on energia jaettuna ajalla."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $\\Delta E = 600\\,\\text{J}$, $\\Delta t = 5{,}0\\,\\text{s}$; kysytään $P$.",
+    "**Periaate:** Teho on energian muutos jaettuna ajalla: $P = \\dfrac{\\Delta E}{\\Delta t}$.",
+    "**Sijoitus:** $P = \\dfrac{600\\,\\text{J}}{5{,}0\\,\\text{s}} = 120\\,\\text{W}$.",
+    "**Järkevyys:** $1\\,\\text{J/s} = 1\\,\\text{W}$, ja $120\\,\\text{W}$ on tavallisen kodinkoneen luokkaa."
+   ]
+  },
+  {
+   "id": "p-9",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy2-3"
+   ],
+   "figure": "fy2-3/graph-ab",
+   "nimi": "Teho kuvaajan kulmakertoimesta",
+   "kysymys": "Kuvassa on kahden laitteen muuntama energia ajan funktiona. Laske laitteen A teho.",
+   "answer": 1.5,
+   "unit": "kW",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 0.5,
+     "feedback": "Tämä on laitteen B teho. Laitteen A suora on jyrkempi."
+    },
+    {
+     "value": 0.67,
+     "feedback": "Tässä aika on jaettu energialla. Teho on energia jaettuna ajalla."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvaajan lukeminen:** suora A kulkee origosta pisteen $(40\\,\\text{s};\\ 60\\,\\text{kJ})$ kautta.",
+    "**Periaate:** Tasaisella teholla $P = \\dfrac{\\Delta E}{\\Delta t}$, joka on suoran kulmakerroin.",
+    "**Sijoitus:** $P_\\text{A} = \\dfrac{60\\,\\text{kJ}}{40\\,\\text{s}} = 1{,}5\\,\\text{kW}$.",
+    "**Järkevyys:** Pisteessä $(80\\,\\text{s};\\ 120\\,\\text{kJ})$ saadaan sama: $\\dfrac{120\\,\\text{kJ}}{80\\,\\text{s}} = 1{,}5\\,\\text{kW}$."
+   ]
+  },
+  {
+   "id": "p-10",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "graph"
+   ],
+   "min": 2,
+   "review": [
+    "fy2-3"
+   ],
+   "figure": "fy2-3/graph-ab",
+   "nimi": "Mitä jyrkempi suora kertoo",
+   "kysymys": "Kuvassa laitteen A suora nousee jyrkemmin kuin laitteen B. Mitä tämä kertoo?",
+   "choices": [
+    {
+     "text": "Laite A muuntaa energiaa nopeammin eli sen teho on suurempi.",
+     "correct": true,
+     "feedback": "Oikein. Kulmakerroin $\\Delta E/\\Delta t$ on teho, ja jyrkempi suora tarkoittaa suurempaa tehoa."
+    },
+    {
+     "text": "Laitteen A hyötysuhde on suurempi.",
+     "feedback": "Kuvaaja ei kerro hyötysuhdetta, koska siitä ei näy hyötyenergiaa. Se kertoo vain, kuinka nopeasti energiaa muuntuu."
+    },
+    {
+     "text": "Laite B muuntaa enemmän energiaa, koska sen suora on lyhyempi.",
+     "feedback": "Suorat jatkuvat samaan aikaan $80\\,\\text{s}$, ja A:n energia on suurempi."
+    },
+    {
+     "text": "Laitteet muuntavat yhtä paljon energiaa, mutta A kuluttaa sen nopeammin.",
+     "feedback": "Samalla ajalla A muuntaa enemmän energiaa: $80\\,\\text{s}$:n kohdalla A:n suora on korkeammalla."
+    }
+   ],
+   "ratkaisu": [
+    "**Lukeminen:** A:n suora on jokaisella ajanhetkellä B:n suoran yläpuolella.",
+    "**Periaate:** Suoran kulmakerroin on $\\dfrac{\\Delta E}{\\Delta t} = P$.",
+    "**Päätelmä:** Jyrkempi suora tarkoittaa suurempaa kulmakerrointa eli suurempaa tehoa: laite A muuntaa energiaa nopeammin."
+   ]
+  },
+  {
+   "id": "p-11",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy2-4"
+   ],
+   "figure": "fy2-4/grid",
+   "nimi": "Hyötysuhde nuolten paksuuksista",
+   "kysymys": "Kuvassa sähkömoottoriin tulee energiaa $240\\,\\text{J}$. Nuolten paksuudet ovat suhteessa energioihin. Laske moottorin hyötysuhde.",
+   "answer": 25,
+   "unit": "%",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 75,
+     "feedback": "Tämä on häviöiden osuus. Hyötysuhde on hyödyksi tulevan energian osuus."
+    },
+    {
+     "value": 33,
+     "feedback": "Tässä hyötynuoli on jaettu häviönuolella. Hyötysuhteessa jaetaan otetulla energialla eli tulevalla nuolella."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvaajan lukeminen:** tuleva nuoli on $8$ ruutua paksu ja vihreä hyötyenergian nuoli $2$ ruutua; $8$ ruutua vastaa $240\\,\\text{J}$.",
+    "**Periaate:** Hyötysuhde on $\\eta = \\dfrac{E_\\text{hyöty}}{E_\\text{otettu}}$, ja nuolten paksuudet ovat suoraan verrannollisia energioihin.",
+    "**Sijoitus:** $E_\\text{hyöty} = \\dfrac{2}{8} \\cdot 240\\,\\text{J} = 60\\,\\text{J}$ ja $\\eta = \\dfrac{60\\,\\text{J}}{240\\,\\text{J}} = 0{,}25 = 25\\,\\%$.",
+    "**Järkevyys:** Hyöty- ja häviönuolen paksuudet ovat yhteensä $2 + 6 = 8$ ruutua eli yhtä paljon kuin tuleva nuoli."
+   ]
+  },
+  {
+   "id": "p-12",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "communication"
+   ],
+   "min": 1,
+   "review": [
+    "fy2-4"
+   ],
+   "nimi": "Voiko hyötysuhde olla yli sata prosenttia",
+   "kysymys": "Myyjä väittää, että uuden sähkölämmittimen hyötysuhde on $120\\,\\%$. Miksi väite on mahdoton?",
+   "choices": [
+    {
+     "text": "Hyötysuhde on aina tasan $100\\,\\%$.",
+     "feedback": "Todellisessa laitteessa osa energiasta muuttuu aina muuksi kuin hyödyksi, joten hyötysuhde on alle $100\\,\\%$."
+    },
+    {
+     "text": "Lämmittimen teho olisi liian suuri.",
+     "feedback": "Hyötysuhde ei kerro tehosta vaan hyödyn osuudesta."
+    },
+    {
+     "text": "Sähkölämmitin ei tuota lämpöä.",
+     "feedback": "Lämmitin tuottaa lämpöä, ja juuri se on sen hyötyenergia."
+    },
+    {
+     "text": "Hyötyenergia olisi suurempi kuin otettu energia, mikä rikkoisi energian säilymisen.",
+     "correct": true,
+     "feedback": "Oikein. $\\eta = E_\\text{hyöty}/E_\\text{otettu}$ on enintään $1$, koska laite ei voi antaa enemmän energiaa kuin ottaa."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Hyötysuhde on $\\eta = \\dfrac{E_\\text{hyöty}}{E_\\text{otettu}}$, ja energia säilyy.",
+    "**Päätelmä:** Jos $\\eta = 1{,}2$, hyötyenergia olisi $1{,}2 E_\\text{otettu}$, eli laite antaisi enemmän energiaa kuin ottaa. Se on mahdotonta."
+   ]
+  },
+  {
+   "id": "p-13",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy2-2"
+   ],
+   "nimi": "Kilowattitunnit megajouleiksi",
+   "kysymys": "Sähkömittari näyttää, että kodinkone on käyttänyt sähköä $2{,}5\\,\\text{kWh}$. Muuta energia megajouleiksi.",
+   "answer": 9.0,
+   "unit": "MJ",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 0.69,
+     "feedback": "Tässä on jaettu kertomisen sijaan. Yksi kilowattitunti on $3{,}6\\,\\text{MJ}$, joten $\\text{kWh}$-luku kerrotaan luvulla $3{,}6$."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $E = 2{,}5\\,\\text{kWh}$; kysytään $E$ yksikössä $\\text{MJ}$.",
+    "**Periaate:** $1\\,\\text{kWh} = 1000\\,\\text{W} \\cdot 3600\\,\\text{s} = 3{,}6\\,\\text{MJ}$.",
+    "**Sijoitus:** $E = 2{,}5 \\cdot 3{,}6\\,\\text{MJ} = 9{,}0\\,\\text{MJ}$.",
+    "**Järkevyys:** Megajoule on pienempi yksikkö kuin kilowattitunti, joten lukuarvon pitää kasvaa."
+   ]
+  },
+  {
+   "id": "p-14",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy2-5"
+   ],
+   "figure": "fy2-5/lampoarvot",
+   "nimi": "Bensiinin palamisenergia",
+   "kysymys": "Kuvassa on polttoaineiden lämpöarvoja. Laske energia, joka vapautuu, kun poltetaan $2{,}0\\,\\text{kg}$ bensiiniä.",
+   "answer": 86,
+   "unit": "MJ",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 21.5,
+     "feedback": "Tässä lämpöarvo on jaettu massalla. Energia on lämpöarvo kertaa massa."
+    },
+    {
+     "value": 43,
+     "feedback": "Tämä on bensiinin lämpöarvo eli energia yhtä kilogrammaa kohti. Massa $2{,}0\\,\\text{kg}$ pitää ottaa mukaan."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvaajan lukeminen:** bensiinin lämpöarvo on $H = 43\\,\\text{MJ/kg}$.",
+    "**Periaate:** Palamisessa vapautuva energia on $E = Hm$.",
+    "**Sijoitus:** $E = 43\\,\\text{MJ/kg} \\cdot 2{,}0\\,\\text{kg} = 86\\,\\text{MJ}$.",
+    "**Järkevyys:** Kaksi kilogrammaa vapauttaa kaksinkertaisen energian yhteen kilogrammaan verrattuna."
+   ]
+  },
+  {
+   "id": "p-15",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy2-6"
+   ],
+   "figure": "fy2-6/fi-bars",
+   "nimi": "Tuulivoiman osuus sähköntuotannosta",
+   "kysymys": "Kuvassa on Suomen sähköntuotanto vuonna 2024 energialähteittäin. Kokonaistuotanto oli $79{,}9\\,\\text{TWh}$. Laske tuulivoiman osuus kokonaistuotannosta prosentteina.",
+   "answer": 25.3,
+   "unit": "%",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 38.8,
+     "feedback": "Tämä on ydinvoiman osuus. Tuulivoiman pylväs on lyhyempi."
+    },
+    {
+     "value": 20.2,
+     "feedback": "Tämä on tuulivoiman tuotanto teravattitunteina. Osuuden saa jakamalla se kokonaistuotannolla."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvaajan lukeminen:** tuulivoiman pylväs näyttää $20{,}2\\,\\text{TWh}$.",
+    "**Periaate:** Osuus on osa jaettuna kokonaisuudella: $\\dfrac{E_\\text{tuuli}}{E_\\text{yht.}}$.",
+    "**Sijoitus:** $\\dfrac{20{,}2\\,\\text{TWh}}{79{,}9\\,\\text{TWh}} = 0{,}253 = 25{,}3\\,\\%$.",
+    "**Järkevyys:** Tuulivoiman pylväs on hieman alle ydinvoiman pylvään ja noin neljäsosa kokonaisuudesta."
+   ]
+  },
+  {
+   "id": "p-16",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy3-15"
+   ],
+   "figure": "fy3-15/chain-bars",
+   "nimi": "Kattilan hyötysuhde",
+   "kysymys": "Kuvassa on lauhdevoimalaitoksen teho energiaketjun vaiheissa. Polttoaineen teho on $P_\\text{o}$ ja kattilan jälkeen teho on $P_1$. Laske kattilan hyötysuhde.",
+   "answer": 87.5,
+   "unit": "%",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 35,
+     "feedback": "Tämä on koko laitoksen hyötysuhde, kun lopussa on sähköteho $P_3$. Kattilan hyötysuhteeseen tarvitaan vain $P_1$ ja $P_\\text{o}$."
+    },
+    {
+     "value": 12.5,
+     "feedback": "Tämä on kattilan häviöiden osuus. Hyötysuhde on hyödyksi tulevan tehon osuus."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvaajan lukeminen:** $P_\\text{o} = 400\\,\\text{MW}$ ja $P_1 = 350\\,\\text{MW}$.",
+    "**Periaate:** Vaiheen hyötysuhde on ulos tuleva teho jaettuna sisään tulevalla: $\\eta = \\dfrac{P_1}{P_\\text{o}}$.",
+    "**Sijoitus:** $\\eta = \\dfrac{350\\,\\text{MW}}{400\\,\\text{MW}} = 0{,}875 = 87{,}5\\,\\%$.",
+    "**Järkevyys:** Kattilassa menetetään $50\\,\\text{MW}$ eli kahdeksasosa, ja loppu $87{,}5\\,\\%$ on järkevä kattilalle."
+   ]
+  },
+  {
+   "id": "p-17",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "communication"
+   ],
+   "min": 1,
+   "review": [
+    "fy3-15"
+   ],
+   "nimi": "Sankey-kaavion häviönuoli",
+   "kysymys": "Sankey-kaaviossa nuolen leveys on suoraan verrannollinen energiavirtaan. Laitteeseen tulevan nuolen leveys on $8$ ruutua ja hyötynuolen $3$ ruutua. Kuinka leveä on häviönuoli?",
+   "choices": [
+    {
+     "text": "$3$ ruutua",
+     "feedback": "Se on hyötynuolen leveys. Häviönuoli on kaikki muu."
+    },
+    {
+     "text": "$5$ ruutua",
+     "correct": true,
+     "feedback": "Oikein. Energia säilyy, joten hyöty- ja häviönuolen leveydet ovat yhteensä yhtä leveät kuin tuleva nuoli: $8 - 3 = 5$."
+    },
+    {
+     "text": "$8$ ruutua",
+     "feedback": "Se on tulevan nuolen leveys. Jos häviönuoli olisi yhtä leveä, ulos tulisi enemmän energiaa kuin sisään."
+    },
+    {
+     "text": "$11$ ruutua",
+     "feedback": "Tässä hyöty- ja tuleva nuoli on laskettu yhteen. Ulos ei voi tulla enemmän kuin sisään."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Energia säilyy, joten tuleva energiavirta on yhtä suuri kuin hyöty- ja häviövirta yhteensä: $E_\\text{o} = E_\\text{hyöty} + E_\\text{häviö}$.",
+    "**Sijoitus:** Leveyksille pätee sama: $8 = 3 + x$, joten $x = 5$ ruutua.",
+    "**Järkevyys:** Hyötysuhde olisi $3/8 = 37{,}5\\,\\%$, mikä on mahdollinen arvo."
+   ]
+  },
+  {
+   "id": "p-18",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph"
+   ],
+   "min": 2,
+   "review": [
+    "fy2-2"
+   ],
+   "figure": "fy2-2/tikapuut-kohteet",
+   "nimi": "Energia kymmenpotenssiasteikolta",
+   "kysymys": "Kuvan asteikolla jokainen pieni väli on kymmenkertainen edelliseen verrattuna. Teeveden kiehautus on kaksi pientä väliä merkinnän $1\\,\\text{kJ}$ oikealla puolella. Kuinka paljon energiaa kiehautukseen tarvitaan?",
+   "answer": 100,
+   "unit": "kJ",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 2,
+     "feedback": "Tässä on laskettu yhteen, ei kerrottu kymmenellä jokaisella välillä. Yksi väli tarkoittaa kertomista kymmenellä."
+    },
+    {
+     "value": 20,
+     "feedback": "Tämä on vain yhden välin päässä oleva arvo. Teeveden kiehautus on kaksi väliä merkinnän oikealla puolella."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvaajan lukeminen:** lähtöarvo on $1\\,\\text{kJ}$ ja teeveden kiehautus on kaksi pientä väliä oikealla.",
+    "**Periaate:** Jokainen väli kertoo energian luvulla $10$, joten kahden välin kerroin on $10 \\cdot 10 = 100$.",
+    "**Sijoitus:** $E = 1\\,\\text{kJ} \\cdot 100 = 100\\,\\text{kJ}$.",
+    "**Järkevyys:** Neljännes litraa vettä lämpenee noin $80\\,\\text{K}$ käyttäen noin $84\\,\\text{kJ}$, joten tulos on oikeaa suuruusluokkaa."
+   ]
+  },
+  {
+   "id": "p-19",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 3,
+   "review": [
+    "fy3-2"
+   ],
+   "figure": "fy3-2/pull-steps",
+   "nimi": "Muuttuvan voiman kokonaistyö",
+   "kysymys": "Kuvassa on liikkeen suuntainen vetovoima matkan funktiona. Laske voiman tekemä kokonaistyö matkalla $0 \\ldots 10\\,\\text{m}$.",
+   "answer": 190,
+   "unit": "J",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 250,
+     "feedback": "Tässä on käytetty voimaa $25\\,\\text{N}$ koko matkalla. Voima putoaa kohdassa $6\\,\\text{m}$."
+    },
+    {
+     "value": 150,
+     "feedback": "Tämä on vain ensimmäisen osan työ. Matkalla $6 \\ldots 10\\,\\text{m}$ tehdään myös työtä."
+    },
+    {
+     "value": 100,
+     "feedback": "Tässä on käytetty voimaa $10\\,\\text{N}$ koko matkalla. Ensimmäisellä $6\\,\\text{m}$:llä voima on $25\\,\\text{N}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvaajan lukeminen:** matkalla $0 \\ldots 6\\,\\text{m}$ voima on $25\\,\\text{N}$ ja matkalla $6 \\ldots 10\\,\\text{m}$ se on $10\\,\\text{N}$.",
+    "**Periaate:** Työ on kuvaajan alle jäävä pinta-ala. Kun voima on vakio, osatyö on $W_i = F_i s_i$, ja kokonaistyö on osatöiden summa: $W = W_1 + W_2$.",
+    "**Sijoitus:** $W_1 = 25\\,\\text{N} \\cdot 6\\,\\text{m} = 150\\,\\text{J}$ ja $W_2 = 10\\,\\text{N} \\cdot (10\\,\\text{m} - 6\\,\\text{m}) = 40\\,\\text{J}$, joten $W = 150\\,\\text{J} + 40\\,\\text{J} = 190\\,\\text{J}$.",
+    "**Järkevyys:** Tulos on suurempi kuin $10\\,\\text{N} \\cdot 10\\,\\text{m} = 100\\,\\text{J}$ ja pienempi kuin $25\\,\\text{N} \\cdot 10\\,\\text{m} = 250\\,\\text{J}$."
+   ]
+  },
+  {
+   "id": "p-20",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 3,
+   "review": [
+    "fy4-8"
+   ],
+   "nimi": "Putoavan pallon nopeus energiasta",
+   "kysymys": "Pallo pudotetaan levosta korkeudelta $1{,}2\\,\\text{m}$. Ilmanvastus on mitätön. Laske pallon nopeus juuri ennen lattiaan osumista. Käytä $g = 9{,}81\\,\\text{m/s}^2$.",
+   "answer": 4.85,
+   "unit": "m/s",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 23.5,
+     "feedback": "Tässä on unohdettu neliöjuuri. Tulos $2gh$ on nopeuden neliö."
+    },
+    {
+     "value": 3.43,
+     "feedback": "Tässä on unohdettu kerroin $2$ neliöjuuren sisältä. Energian säilymisestä saadaan $v = \\sqrt{2gh}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $h = 1{,}2\\,\\text{m}$, $v_0 = 0$, $g = 9{,}81\\,\\text{m/s}^2$; kysytään $v$.",
+    "**Periaate:** Mekaaninen energia säilyy, kun ilmanvastus on mitätön: $mgh = \\tfrac{1}{2}mv^2$.",
+    "**Ratkaisu symbolein:** Massa supistuu, joten $v^2 = 2gh$ ja $v = \\sqrt{2gh}$.",
+    "**Sijoitus:** $v = \\sqrt{2 \\cdot 9{,}81\\,\\text{m/s}^2 \\cdot 1{,}2\\,\\text{m}} = \\sqrt{23{,}5\\,\\text{m}^2/\\text{s}^2} = 4{,}85\\,\\text{m/s}$.",
+    "**Järkevyys:** Nopeus on noin $17\\,\\text{km/h}$, mikä sopii pudotukselle runsaan metrin korkeudelta."
+   ]
+  },
+  {
+   "id": "p-21",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 3,
+   "review": [
+    "fy4-7"
+   ],
+   "nimi": "Auton liike-energia",
+   "kysymys": "Auton massa on $1000\\,\\text{kg}$ ja nopeus $72\\,\\text{km/h}$. Laske auton liike-energia kilojouleina.",
+   "answer": 200,
+   "unit": "kJ",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 2590,
+     "feedback": "Tässä nopeutta ei ole muutettu yksikköön $\\text{m/s}$. Käytä $72\\,\\text{km/h} = 20\\,\\text{m/s}$."
+    },
+    {
+     "value": 400,
+     "feedback": "Tässä puuttuu kerroin $\\tfrac{1}{2}$. Liike-energia on $\\tfrac{1}{2}mv^2$."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $m = 1000\\,\\text{kg}$, $v = 72\\,\\text{km/h}$; kysytään $E_\\text{k}$ yksikössä $\\text{kJ}$.",
+    "**Periaate:** Liike-energia on $E_\\text{k} = \\tfrac{1}{2}mv^2$, ja nopeus pitää ilmoittaa yksikössä $\\text{m/s}$.",
+    "**Muunnos:** $v = 72\\,\\text{km/h} = \\dfrac{72}{3{,}6}\\,\\text{m/s} = 20\\,\\text{m/s}$.",
+    "**Sijoitus:** $E_\\text{k} = \\tfrac{1}{2} \\cdot 1000\\,\\text{kg} \\cdot (20\\,\\text{m/s})^2 = 200\\,000\\,\\text{J} = 200\\,\\text{kJ}$.",
+    "**Järkevyys:** Henkilöauton liike-energia moottoritienopeudella on satoja kilojouleja."
+   ]
+  },
+  {
+   "id": "p-22",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 3,
+   "review": [
+    "fy2-3"
+   ],
+   "nimi": "Lämmittimen kuluttama energia",
+   "kysymys": "Sähkölämmittimen teho on $2{,}0\\,\\text{kW}$, ja se on päällä $15\\,\\text{min}$. Laske lämmittimen muuntama sähköenergia megajouleina.",
+   "answer": 1.8,
+   "unit": "MJ",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 0.03,
+     "feedback": "Tässä aikaa $15$ ei ole muutettu sekunneiksi ja tehoa watteiksi. Käytä $E = Pt$ yksiköissä $\\text{W}$ ja $\\text{s}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $P = 2{,}0\\,\\text{kW}$, $t = 15\\,\\text{min}$; kysytään $E$ yksikössä $\\text{MJ}$.",
+    "**Periaate:** Tasaisella teholla $P = \\dfrac{E}{t}$, joten $E = Pt$.",
+    "**Muunnokset:** $P = 2{,}0\\,\\text{kW} = 2000\\,\\text{W}$ ja $t = 15 \\cdot 60\\,\\text{s} = 900\\,\\text{s}$.",
+    "**Sijoitus:** $E = 2000\\,\\text{W} \\cdot 900\\,\\text{s} = 1\\,800\\,000\\,\\text{J} = 1{,}8\\,\\text{MJ}$.",
+    "**Järkevyys:** Sama on $2{,}0\\,\\text{kW} \\cdot 0{,}25\\,\\text{h} = 0{,}50\\,\\text{kWh}$ ja $0{,}50 \\cdot 3{,}6\\,\\text{MJ} = 1{,}8\\,\\text{MJ}$."
+   ]
+  },
+  {
+   "id": "p-23",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy2-2",
+    "fy6-7"
+   ],
+   "nimi": "Jääkaapin vuorokausienergia",
+   "kysymys": "Jääkaappi kuluttaa sähköä $0{,}75\\,\\text{kWh}$ vuorokaudessa. Kuinka monta megajoulea tämä on?",
+   "answer": 2.7,
+   "unit": "MJ",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 0.21,
+     "feedback": "Tässä on jaettu kertomisen sijaan. Yksi kilowattitunti on $3{,}6\\,\\text{MJ}$, joten luku kerrotaan luvulla $3{,}6$."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $E = 0{,}75\\,\\text{kWh}$; kysytään $E$ yksikössä $\\text{MJ}$.",
+    "**Periaate:** $1\\,\\text{kWh} = 1000\\,\\text{W} \\cdot 3600\\,\\text{s} = 3{,}6\\,\\text{MJ}$.",
+    "**Sijoitus:** $E = 0{,}75 \\cdot 3{,}6\\,\\text{MJ} = 2{,}7\\,\\text{MJ}$.",
+    "**Järkevyys:** Se on $2{,}7\\,\\text{MJ}$ päivässä eli keskiteho $\\dfrac{2{,}7 \\cdot 10^6\\,\\text{J}}{86\\,400\\,\\text{s}} \\approx 31\\,\\text{W}$, mikä sopii jääkaapille."
+   ]
+  },
+  {
+   "id": "p-24",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 3,
+   "review": [
+    "fy2-4"
+   ],
+   "nimi": "Moottorin hukkateho",
+   "kysymys": "Polttomoottori ottaa polttoaineesta tehon $5{,}0\\,\\text{kW}$, ja sen hyötysuhde on $35\\,\\%$. Laske teho, joka muuttuu hukkalämmöksi eli sisäenergiaksi, joka siirtyy ympäristöön.",
+   "answer": 3.25,
+   "unit": "kW",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 1.75,
+     "feedback": "Tämä on moottorin hyötyteho. Hukkateho on loppuosa otetusta tehosta."
+    },
+    {
+     "value": 14.3,
+     "feedback": "Tässä otettu teho on jaettu hyötysuhteella. Hyötyteho saadaan kertomalla otettu teho hyötysuhteella."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $P_\\text{o} = 5{,}0\\,\\text{kW}$, $\\eta = 0{,}35$; kysytään hukkateho $P_\\text{h}$.",
+    "**Periaate:** Energia säilyy, joten $P_\\text{o} = P_\\text{hyöty} + P_\\text{h}$, ja hyötysuhteen mukaan $P_\\text{hyöty} = \\eta P_\\text{o}$.",
+    "**Ratkaisu symbolein:** $P_\\text{h} = P_\\text{o} - \\eta P_\\text{o} = P_\\text{o}(1 - \\eta)$.",
+    "**Sijoitus:** $P_\\text{h} = 5{,}0\\,\\text{kW} \\cdot (1 - 0{,}35) = 3{,}25\\,\\text{kW}$.",
+    "**Järkevyys:** Hyötyteho on $1{,}75\\,\\text{kW}$, ja $1{,}75\\,\\text{kW} + 3{,}25\\,\\text{kW} = 5{,}0\\,\\text{kW}$."
+   ]
+  },
+  {
+   "id": "p-25",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 3,
+   "review": [
+    "fy3-15"
+   ],
+   "figure": "fy3-15/chain-bars",
+   "nimi": "Voimalaitoksen kokonaishyötysuhde",
+   "kysymys": "Kuvassa on lauhdevoimalaitoksen teho energiaketjun vaiheissa. Polttoaineen teho on $P_\\text{o}$, ja sähköteho ketjun lopussa on $P_3$. Laske laitoksen kokonaishyötysuhde.",
+   "answer": 35,
+   "unit": "%",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 87.5,
+     "feedback": "Tämä on vain kattilan hyötysuhde $P_1/P_\\text{o}$. Kokonaishyötysuhteessa verrataan ketjun loppua alkuun."
+    },
+    {
+     "value": 65,
+     "feedback": "Tämä on häviöiden osuus. Hyötysuhde on sähkötehon osuus polttoaineen tehosta."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvaajan lukeminen:** $P_\\text{o} = 400\\,\\text{MW}$ ja ketjun lopussa $P_3 = 140\\,\\text{MW}$.",
+    "**Periaate:** Kokonaishyötysuhde on lopussa saatu teho jaettuna alussa otetulla teholla: $\\eta = \\dfrac{P_3}{P_\\text{o}}$.",
+    "**Sijoitus:** $\\eta = \\dfrac{140\\,\\text{MW}}{400\\,\\text{MW}} = 0{,}35 = 35\\,\\%$.",
+    "**Järkevyys:** Tulos on pienempi kuin kattilan hyötysuhde $87{,}5\\,\\%$, koska jokainen vaihe vähentää tehoa."
+   ]
+  },
+  {
+   "id": "p-26",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "transfer",
+    "math"
+   ],
+   "min": 4,
+   "review": [
+    "fy2-5",
+    "fy2-4"
+   ],
+   "nimi": "Puukattilan hyötyenergia",
+   "kysymys": "Puukattilassa poltetaan $3{,}0\\,\\text{kg}$ ilmakuivaa polttopuuta, jonka lämpöarvo on $15\\,\\text{MJ/kg}$. Kattilan hyötysuhde on $70\\,\\%$. Laske talon lämmitykseen päätyvä energia.",
+   "answer": 31.5,
+   "unit": "MJ",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 45,
+     "feedback": "Tämä on koko vapautuva palamisenergia. Kaikki ei päädy lämmitykseen, vaan hyötysuhde $70\\,\\%$ pitää ottaa mukaan."
+    },
+    {
+     "value": 64.3,
+     "feedback": "Tässä palamisenergia on jaettu hyötysuhteella. Hyötyenergia on pienempi kuin palamisenergia, joten kerrotaan hyötysuhteella."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $m = 3{,}0\\,\\text{kg}$, $H = 15\\,\\text{MJ/kg}$, $\\eta = 0{,}70$; kysytään hyötyenergia $E_\\text{hyöty}$.",
+    "**Periaate:** Palamisessa vapautuu energia $E_\\text{o} = Hm$, ja hyötysuhteen mukaan $E_\\text{hyöty} = \\eta E_\\text{o}$.",
+    "**Ratkaisu symbolein:** $E_\\text{hyöty} = \\eta H m$.",
+    "**Sijoitus:** $E_\\text{hyöty} = 0{,}70 \\cdot 15\\,\\text{MJ/kg} \\cdot 3{,}0\\,\\text{kg} = 31{,}5\\,\\text{MJ}$.",
+    "**Järkevyys:** Palamisenergia on $45\\,\\text{MJ}$, ja $31{,}5\\,\\text{MJ}$ on siitä $70\\,\\%$. Loput $13{,}5\\,\\text{MJ}$ menee savukaasujen mukana ympäristöön."
+   ]
+  },
+  {
+   "id": "p-27",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 5,
+   "review": [
+    "fy5-8",
+    "fy4-8"
+   ],
+   "nimi": "Jousiaseen ampuman kuulan nopeus",
+   "kysymys": "Jousiaseen jousen jousivakio on $250\\,\\text{N/m}$, ja jousta puristetaan $0{,}12\\,\\text{m}$. Jousi ampuu vaakasuoraan kuulan, jonka massa on $0{,}050\\,\\text{kg}$. Kitka on mitätön. Laske kuulan nopeus jousen irrotessa kuulasta.",
+   "answer": 8.5,
+   "unit": "m/s",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 72,
+     "feedback": "Tämä on nopeuden neliö $v^2$. Nopeus saadaan ottamalla neliöjuuri."
+    },
+    {
+     "value": 12,
+     "feedback": "Tässä on laskettu jousen energia ilman kerrointa $\\tfrac{1}{2}$. Jousen energia on $\\tfrac{1}{2}kx^2$."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $k = 250\\,\\text{N/m}$, $x = 0{,}12\\,\\text{m}$, $m = 0{,}050\\,\\text{kg}$; kysytään $v$.",
+    "**Periaate:** Mekaaninen energia säilyy: jousen energia muuttuu kuulan liike-energiaksi, $\\tfrac{1}{2}kx^2 = \\tfrac{1}{2}mv^2$.",
+    "**Ratkaisu symbolein:** $v^2 = \\dfrac{kx^2}{m}$, joten $v = x\\sqrt{\\dfrac{k}{m}}$.",
+    "**Sijoitus:** $v = 0{,}12\\,\\text{m} \\cdot \\sqrt{\\dfrac{250\\,\\text{N/m}}{0{,}050\\,\\text{kg}}} = 0{,}12\\,\\text{m} \\cdot 70{,}7\\,\\text{s}^{-1} = 8{,}5\\,\\text{m/s}$.",
+    "**Järkevyys:** Jousen energia on $\\tfrac{1}{2} \\cdot 250 \\cdot 0{,}12^2\\,\\text{J} = 1{,}8\\,\\text{J}$ ja $\\tfrac{1}{2} \\cdot 0{,}050\\,\\text{kg} \\cdot (8{,}5\\,\\text{m/s})^2 = 1{,}8\\,\\text{J}$."
+   ]
+  },
+  {
+   "id": "p-28",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "transfer",
+    "math"
+   ],
+   "min": 4,
+   "review": [
+    "fy3-2",
+    "fy2-3"
+   ],
+   "nimi": "Nosturin nostoteho",
+   "kysymys": "Nosturi nostaa $200\\,\\text{kg}$:n kuorman tasaisella nopeudella $15\\,\\text{m}$ korkeudelle ajassa $20\\,\\text{s}$. Laske nosturin kuormalle antama keskimääräinen teho. Käytä $g = 9{,}81\\,\\text{m/s}^2$.",
+   "answer": 1.47,
+   "unit": "kW",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 29.4,
+     "feedback": "Tämä on nostotyö kilojouleina. Teho saadaan jakamalla työ ajalla."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $m = 200\\,\\text{kg}$, $h = 15\\,\\text{m}$, $t = 20\\,\\text{s}$, $g = 9{,}81\\,\\text{m/s}^2$; kysytään $P$.",
+    "**Periaate:** Tasaisella nopeudella nostovoima on kuorman paino, joten työ on $W = mgh$, ja teho on $P = \\dfrac{W}{t}$.",
+    "**Ratkaisu symbolein:** $P = \\dfrac{mgh}{t}$.",
+    "**Sijoitus:** $P = \\dfrac{200\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2 \\cdot 15\\,\\text{m}}{20\\,\\text{s}} = 1471{,}5\\,\\text{W} \\approx 1{,}47\\,\\text{kW}$.",
+    "**Järkevyys:** Työ on noin $29\\,\\text{kJ}$ ja se tehdään $20\\,\\text{s}$:ssa, mikä sopii pienelle nosturille."
+   ]
+  }
+ ]
+}

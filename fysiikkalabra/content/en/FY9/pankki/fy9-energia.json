@@ -1,0 +1,968 @@
+{
+ "v": 1,
+ "tehtavat": [
+  {
+   "id": "p-1",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy3-2"
+   ],
+   "nimi": "Does the supporting force do work",
+   "kysymys": "A student carries a backpack horizontally at constant speed. The supporting force on the backpack points up and the motion is horizontal. Does the supporting force do work?",
+   "choices": [
+    {
+     "text": "Yes, because the backpack is heavy and the student gets tired.",
+     "feedback": "Getting tired does not tell about work in physics. Work depends on the directions of the force and the motion."
+    },
+    {
+     "text": "No, because the force is perpendicular to the motion.",
+     "correct": true,
+     "feedback": "Correct. Work is the component of the force along the motion times the distance. A perpendicular force has no component along the motion."
+    },
+    {
+     "text": "Yes, because the backpack moves, so the distance $s$ is not zero.",
+     "feedback": "The distance alone is not enough. Work needs a force with a component along the motion."
+    },
+    {
+     "text": "No, because the speed is constant.",
+     "feedback": "Constant speed does not prevent work: lifting at constant speed does work. Here the reason is that the force and the motion are perpendicular."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** The work of a force is $W = F_\\parallel s$, where $F_\\parallel$ is the component of the force along the motion.",
+    "**Conclusion:** The supporting force points up and the motion is horizontal, so $F_\\parallel = 0$ and $W = 0$."
+   ]
+  },
+  {
+   "id": "p-2",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy3-2"
+   ],
+   "nimi": "Work of a constant force",
+   "kysymys": "A box is pulled horizontally with a force of $40\\,\\text{N}$ over a distance of $5.0\\,\\text{m}$. The force is along the motion. Calculate the work done by the force.",
+   "answer": 200,
+   "unit": "J",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 8.0,
+     "feedback": "This is the force divided by the distance. Work is the product of force and distance."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $F = 40\\,\\text{N}$, $s = 5.0\\,\\text{m}$; asked: $W$.",
+    "**Principle:** The work of a constant force along the motion is $W = Fs$.",
+    "**Substitution:** $W = 40\\,\\text{N} \\cdot 5.0\\,\\text{m} = 200\\,\\text{J}$.",
+    "**Sanity check:** $1\\,\\text{N} \\cdot 1\\,\\text{m} = 1\\,\\text{J}$, and the result is $40$ newtons times $5$ metres."
+   ]
+  },
+  {
+   "id": "p-3",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy3-2"
+   ],
+   "figure": "fy3-2/pull-steps",
+   "nimi": "Work on the first part of the graph",
+   "kysymys": "The figure shows the pulling force along the motion as a function of distance. Calculate the work done by the force over the distance $0 \\ldots 6\\,\\text{m}$.",
+   "answer": 150,
+   "unit": "J",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 250,
+     "feedback": "Here the force $25\\,\\text{N}$ was multiplied by the whole distance $10\\,\\text{m}$. The force drops at $6\\,\\text{m}$."
+    },
+    {
+     "value": 60,
+     "feedback": "Here the force $10\\,\\text{N}$ was used over $0 \\ldots 6\\,\\text{m}$. Over that distance the force is $25\\,\\text{N}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the graph:** over $0 \\ldots 6\\,\\text{m}$ the force is constant at $25\\,\\text{N}$.",
+    "**Principle:** The work of a constant force is $W = Fs$, which is the area of the rectangle in the graph.",
+    "**Substitution:** $W = 25\\,\\text{N} \\cdot 6\\,\\text{m} = 150\\,\\text{J}$.",
+    "**Sanity check:** The rectangle is $6$ squares wide and $5$ squares tall, and each square is $5\\,\\text{J}$: $30 \\cdot 5\\,\\text{J} = 150\\,\\text{J}$."
+   ]
+  },
+  {
+   "id": "p-4",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "graph"
+   ],
+   "min": 2,
+   "review": [
+    "fy2-1"
+   ],
+   "figure": "fy2-1/kitka-pylvaat",
+   "nimi": "Where did the energy go in the half-pipe",
+   "kysymys": "In the figure a skateboarder starts from rest at A. The half-pipe has friction. The mechanical energy is $700\\,\\text{J}$ at A and $500\\,\\text{J}$ at C. What happened to the $200\\,\\text{J}$?",
+   "choices": [
+    {
+     "text": "It vanished, because energy gets used up.",
+     "feedback": "Energy does not vanish. It changes form or is transferred."
+    },
+    {
+     "text": "It became potential energy at C.",
+     "feedback": "At C the potential energy is zero, so this does not explain the missing energy."
+    },
+    {
+     "text": "It became internal energy, which is transferred as heat to the surroundings.",
+     "correct": true,
+     "feedback": "Correct. Friction raises the internal energy of the board and the ramp, and part of it is transferred as heat to the surroundings. The total energy is conserved."
+    },
+    {
+     "text": "It became kinetic energy at B.",
+     "feedback": "At B the kinetic energy is only $300\\,\\text{J}$, and it is already included in the mechanical energy."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading:** at A $E_\\text{p} + E_\\text{k} = 700\\,\\text{J} + 0\\,\\text{J}$ and at C $0\\,\\text{J} + 500\\,\\text{J}$; the mechanical energy decreases by $200\\,\\text{J}$.",
+    "**Principle:** Energy is conserved: work done against friction raises the internal energy, which is transferred as heat to the surroundings.",
+    "**Conclusion:** The missing $700\\,\\text{J} - 500\\,\\text{J} = 200\\,\\text{J}$ is internal energy."
+   ]
+  },
+  {
+   "id": "p-5",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy4-7"
+   ],
+   "nimi": "Kinetic energy of a runner",
+   "kysymys": "A runner has a mass of $60\\,\\text{kg}$ and a speed of $5.0\\,\\text{m/s}$. Calculate the kinetic energy.",
+   "answer": 750,
+   "unit": "J",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 1500,
+     "feedback": "The factor $\\tfrac{1}{2}$ is missing: this is $mv^2$. Kinetic energy is $\\tfrac{1}{2}mv^2$."
+    },
+    {
+     "value": 150,
+     "feedback": "The speed was not squared. Kinetic energy is $\\tfrac{1}{2}mv^2$."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $m = 60\\,\\text{kg}$, $v = 5.0\\,\\text{m/s}$; asked: $E_\\text{k}$.",
+    "**Principle:** Kinetic energy is $E_\\text{k} = \\tfrac{1}{2}mv^2$.",
+    "**Substitution:** $E_\\text{k} = \\tfrac{1}{2} \\cdot 60\\,\\text{kg} \\cdot (5.0\\,\\text{m/s})^2 = 750\\,\\text{J}$.",
+    "**Sanity check:** $1\\,\\text{kg} \\cdot \\text{m}^2/\\text{s}^2 = 1\\,\\text{J}$, and the kinetic energy of an ordinary run is hundreds of joules."
+   ]
+  },
+  {
+   "id": "p-6",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy4-7"
+   ],
+   "nimi": "Potential energy of a book",
+   "kysymys": "A book has a mass of $0.50\\,\\text{kg}$. It is lifted from the floor to a height of $2.0\\,\\text{m}$. Calculate the change in the potential energy of the book. Use $g = 9.81\\,\\text{m/s}^2$.",
+   "answer": 9.81,
+   "unit": "J",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 1.0,
+     "feedback": "The acceleration of gravity $g$ was left out. Potential energy is $mgh$."
+    },
+    {
+     "value": 4.9,
+     "feedback": "The factor $\\tfrac{1}{2}$ of kinetic energy was used. Potential energy is $mgh$."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $m = 0.50\\,\\text{kg}$, $h = 2.0\\,\\text{m}$, $g = 9.81\\,\\text{m/s}^2$; asked: $\\Delta E_\\text{p}$.",
+    "**Principle:** The change in gravitational potential energy is $\\Delta E_\\text{p} = mgh$.",
+    "**Substitution:** $\\Delta E_\\text{p} = 0.50\\,\\text{kg} \\cdot 9.81\\,\\text{m/s}^2 \\cdot 2.0\\,\\text{m} = 9.81\\,\\text{J} \\approx 9.8\\,\\text{J}$.",
+    "**Sanity check:** The weight of the book is about $4.9\\,\\text{N}$ and the height $2.0\\,\\text{m}$, so the work is about $10\\,\\text{J}$."
+   ]
+  },
+  {
+   "id": "p-7",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy5-8"
+   ],
+   "nimi": "Energy stored in a spring",
+   "kysymys": "A spring has a spring constant of $200\\,\\text{N/m}$. The spring is compressed by $0.10\\,\\text{m}$. Calculate the energy stored in the spring.",
+   "answer": 1.0,
+   "unit": "J",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 2.0,
+     "feedback": "The factor $\\tfrac{1}{2}$ is missing. The energy of a spring is $\\tfrac{1}{2}kx^2$."
+    },
+    {
+     "value": 10,
+     "feedback": "The compression $x$ was not squared. The energy of a spring is $\\tfrac{1}{2}kx^2$."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $k = 200\\,\\text{N/m}$, $x = 0.10\\,\\text{m}$; asked: $E$.",
+    "**Principle:** The energy of a spring is $E = \\tfrac{1}{2}kx^2$.",
+    "**Substitution:** $E = \\tfrac{1}{2} \\cdot 200\\,\\text{N/m} \\cdot (0.10\\,\\text{m})^2 = 1.0\\,\\text{J}$.",
+    "**Sanity check:** The force grows from zero to $20\\,\\text{N}$, so the average $10\\,\\text{N}$ over $0.10\\,\\text{m}$ gives $1.0\\,\\text{J}$."
+   ]
+  },
+  {
+   "id": "p-8",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy2-3"
+   ],
+   "nimi": "Power of a device",
+   "kysymys": "A device converts $600\\,\\text{J}$ of electrical energy in $5.0\\,\\text{s}$. Calculate the power of the device.",
+   "answer": 120,
+   "unit": "W",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 3000,
+     "feedback": "Here the energy was multiplied by the time. Power is energy divided by time."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $\\Delta E = 600\\,\\text{J}$, $\\Delta t = 5.0\\,\\text{s}$; asked: $P$.",
+    "**Principle:** Power is the change in energy divided by time: $P = \\dfrac{\\Delta E}{\\Delta t}$.",
+    "**Substitution:** $P = \\dfrac{600\\,\\text{J}}{5.0\\,\\text{s}} = 120\\,\\text{W}$.",
+    "**Sanity check:** $1\\,\\text{J/s} = 1\\,\\text{W}$, and $120\\,\\text{W}$ is the size of an ordinary household appliance."
+   ]
+  },
+  {
+   "id": "p-9",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy2-3"
+   ],
+   "figure": "fy2-3/graph-ab",
+   "nimi": "Power from the slope of a graph",
+   "kysymys": "The figure shows the energy converted by two devices as a function of time. Calculate the power of device A.",
+   "answer": 1.5,
+   "unit": "kW",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 0.5,
+     "feedback": "This is the power of device B. The line of device A is steeper."
+    },
+    {
+     "value": 0.67,
+     "feedback": "Here the time was divided by the energy. Power is energy divided by time."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the graph:** line A goes through the origin and the point $(40\\,\\text{s};\\ 60\\,\\text{kJ})$.",
+    "**Principle:** At constant power $P = \\dfrac{\\Delta E}{\\Delta t}$, which is the slope of the line.",
+    "**Substitution:** $P_\\text{A} = \\dfrac{60\\,\\text{kJ}}{40\\,\\text{s}} = 1.5\\,\\text{kW}$.",
+    "**Sanity check:** The point $(80\\,\\text{s};\\ 120\\,\\text{kJ})$ gives the same: $\\dfrac{120\\,\\text{kJ}}{80\\,\\text{s}} = 1.5\\,\\text{kW}$."
+   ]
+  },
+  {
+   "id": "p-10",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "graph"
+   ],
+   "min": 2,
+   "review": [
+    "fy2-3"
+   ],
+   "figure": "fy2-3/graph-ab",
+   "nimi": "What a steeper line tells",
+   "kysymys": "In the figure the line of device A rises more steeply than that of device B. What does this tell?",
+   "choices": [
+    {
+     "text": "Device A converts energy faster, so its power is greater.",
+     "correct": true,
+     "feedback": "Correct. The slope $\\Delta E/\\Delta t$ is the power, and a steeper line means a greater power."
+    },
+    {
+     "text": "The efficiency of device A is greater.",
+     "feedback": "The graph does not tell the efficiency, because the useful energy is not shown. It only tells how fast energy is converted."
+    },
+    {
+     "text": "Device B converts more energy, because its line is shorter.",
+     "feedback": "Both lines continue to $80\\,\\text{s}$, and the energy of A is greater."
+    },
+    {
+     "text": "The devices convert the same amount of energy, but A uses it faster.",
+     "feedback": "In the same time A converts more energy: at $80\\,\\text{s}$ the line of A is higher."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading:** At every moment the line of A is above the line of B.",
+    "**Principle:** The slope of the line is $\\dfrac{\\Delta E}{\\Delta t} = P$.",
+    "**Conclusion:** A steeper line means a greater slope, that is a greater power: device A converts energy faster."
+   ]
+  },
+  {
+   "id": "p-11",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy2-4"
+   ],
+   "figure": "fy2-4/grid",
+   "nimi": "Efficiency from the thickness of the arrows",
+   "kysymys": "In the figure an electric motor takes in $240\\,\\text{J}$ of energy. The thicknesses of the arrows are proportional to the energies. Calculate the efficiency of the motor.",
+   "answer": 25,
+   "unit": "%",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 75,
+     "feedback": "This is the share of the losses. Efficiency is the share of the energy that becomes useful."
+    },
+    {
+     "value": 33,
+     "feedback": "Here the useful arrow was divided by the loss arrow. Efficiency divides by the energy taken in, that is by the incoming arrow."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the graph:** the incoming arrow is $8$ squares thick and the green useful-energy arrow $2$ squares; $8$ squares stand for $240\\,\\text{J}$.",
+    "**Principle:** Efficiency is $\\eta = \\dfrac{E_\\text{useful}}{E_\\text{input}}$, and the thicknesses of the arrows are directly proportional to the energies.",
+    "**Substitution:** $E_\\text{useful} = \\dfrac{2}{8} \\cdot 240\\,\\text{J} = 60\\,\\text{J}$ and $\\eta = \\dfrac{60\\,\\text{J}}{240\\,\\text{J}} = 0.25 = 25\\,\\%$.",
+    "**Sanity check:** The useful and loss arrows are $2 + 6 = 8$ squares thick together, the same as the incoming arrow."
+   ]
+  },
+  {
+   "id": "p-12",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "communication"
+   ],
+   "min": 1,
+   "review": [
+    "fy2-4"
+   ],
+   "nimi": "Can efficiency be over one hundred percent",
+   "kysymys": "A seller claims that a new electric heater has an efficiency of $120\\,\\%$. Why is the claim impossible?",
+   "choices": [
+    {
+     "text": "Efficiency is always exactly $100\\,\\%$.",
+     "feedback": "In a real device some of the energy always becomes something other than useful, so the efficiency is below $100\\,\\%$."
+    },
+    {
+     "text": "The power of the heater would be too large.",
+     "feedback": "Efficiency does not tell the power but the share that becomes useful."
+    },
+    {
+     "text": "An electric heater does not produce heat.",
+     "feedback": "A heater produces heat, and that is exactly its useful energy."
+    },
+    {
+     "text": "The useful energy would exceed the energy taken in, which would break the conservation of energy.",
+     "correct": true,
+     "feedback": "Correct. $\\eta = E_\\text{useful}/E_\\text{input}$ is at most $1$, because a device cannot give out more energy than it takes in."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** Efficiency is $\\eta = \\dfrac{E_\\text{useful}}{E_\\text{input}}$, and energy is conserved.",
+    "**Conclusion:** If $\\eta = 1.2$, the useful energy would be $1.2 E_\\text{input}$, so the device would give out more energy than it takes in. That is impossible."
+   ]
+  },
+  {
+   "id": "p-13",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy2-2"
+   ],
+   "nimi": "Kilowatt-hours to megajoules",
+   "kysymys": "An electricity meter shows that an appliance has used $2.5\\,\\text{kWh}$ of electricity. Convert the energy to megajoules.",
+   "answer": 9.0,
+   "unit": "MJ",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 0.69,
+     "feedback": "Here the number was divided instead of multiplied. One kilowatt-hour is $3.6\\,\\text{MJ}$, so the $\\text{kWh}$ value is multiplied by $3.6$."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $E = 2.5\\,\\text{kWh}$; asked: $E$ in $\\text{MJ}$.",
+    "**Principle:** $1\\,\\text{kWh} = 1000\\,\\text{W} \\cdot 3600\\,\\text{s} = 3.6\\,\\text{MJ}$.",
+    "**Substitution:** $E = 2.5 \\cdot 3.6\\,\\text{MJ} = 9.0\\,\\text{MJ}$.",
+    "**Sanity check:** A megajoule is a smaller unit than a kilowatt-hour, so the number must grow."
+   ]
+  },
+  {
+   "id": "p-14",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy2-5"
+   ],
+   "figure": "fy2-5/lampoarvot",
+   "nimi": "Energy from burning petrol",
+   "kysymys": "The figure shows the heating values of fuels. Calculate the energy released when $2.0\\,\\text{kg}$ of petrol is burned.",
+   "answer": 86,
+   "unit": "MJ",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 21.5,
+     "feedback": "Here the heating value was divided by the mass. The energy is the heating value times the mass."
+    },
+    {
+     "value": 43,
+     "feedback": "This is the heating value of petrol, the energy per kilogram. The mass $2.0\\,\\text{kg}$ must be included."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the graph:** the heating value of petrol is $H = 43\\,\\text{MJ/kg}$.",
+    "**Principle:** The energy released in burning is $E = Hm$.",
+    "**Substitution:** $E = 43\\,\\text{MJ/kg} \\cdot 2.0\\,\\text{kg} = 86\\,\\text{MJ}$.",
+    "**Sanity check:** Two kilograms release twice the energy of one kilogram."
+   ]
+  },
+  {
+   "id": "p-15",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy2-6"
+   ],
+   "figure": "fy2-6/fi-bars",
+   "nimi": "Wind power share of electricity production",
+   "kysymys": "The figure shows the electricity production of Finland in 2024 by source. The total production was $79.9\\,\\text{TWh}$. Calculate the share of wind power in the total production as a percentage.",
+   "answer": 25.3,
+   "unit": "%",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 38.8,
+     "feedback": "This is the share of nuclear power. The bar of wind power is shorter."
+    },
+    {
+     "value": 20.2,
+     "feedback": "This is the production of wind power in terawatt-hours. The share is found by dividing it by the total production."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the graph:** the bar of wind power shows $20.2\\,\\text{TWh}$.",
+    "**Principle:** A share is the part divided by the whole: $\\dfrac{E_\\text{wind}}{E_\\text{total}}$.",
+    "**Substitution:** $\\dfrac{20.2\\,\\text{TWh}}{79.9\\,\\text{TWh}} = 0.253 = 25.3\\,\\%$.",
+    "**Sanity check:** The bar of wind power is a little shorter than that of nuclear power and about a quarter of the whole."
+   ]
+  },
+  {
+   "id": "p-16",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy3-15"
+   ],
+   "figure": "fy3-15/chain-bars",
+   "nimi": "Efficiency of the boiler",
+   "kysymys": "The figure shows the power of a condensing power plant at the stages of its energy chain. The power of the fuel is $P_\\text{o}$ and the power after the boiler is $P_1$. Calculate the efficiency of the boiler.",
+   "answer": 87.5,
+   "unit": "%",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 35,
+     "feedback": "This is the efficiency of the whole plant, with the electrical power $P_3$ at the end. The efficiency of the boiler needs only $P_1$ and $P_\\text{o}$."
+    },
+    {
+     "value": 12.5,
+     "feedback": "This is the share of losses in the boiler. Efficiency is the share of the power that becomes useful."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the graph:** $P_\\text{o} = 400\\,\\text{MW}$ and $P_1 = 350\\,\\text{MW}$.",
+    "**Principle:** The efficiency of a stage is the output power divided by the input power: $\\eta = \\dfrac{P_1}{P_\\text{o}}$.",
+    "**Substitution:** $\\eta = \\dfrac{350\\,\\text{MW}}{400\\,\\text{MW}} = 0.875 = 87.5\\,\\%$.",
+    "**Sanity check:** The boiler loses $50\\,\\text{MW}$, one eighth, and $87.5\\,\\%$ is reasonable for a boiler."
+   ]
+  },
+  {
+   "id": "p-17",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "communication"
+   ],
+   "min": 1,
+   "review": [
+    "fy3-15"
+   ],
+   "nimi": "Loss arrow of a Sankey diagram",
+   "kysymys": "In a Sankey diagram the width of an arrow is directly proportional to the energy flow. The incoming arrow of a device is $8$ squares wide and the useful arrow $3$ squares. How wide is the loss arrow?",
+   "choices": [
+    {
+     "text": "$3$ squares",
+     "feedback": "That is the width of the useful arrow. The loss arrow is everything else."
+    },
+    {
+     "text": "$5$ squares",
+     "correct": true,
+     "feedback": "Correct. Energy is conserved, so the useful and loss arrows together are as wide as the incoming arrow: $8 - 3 = 5$."
+    },
+    {
+     "text": "$8$ squares",
+     "feedback": "That is the width of the incoming arrow. If the loss arrow were as wide, more energy would come out than went in."
+    },
+    {
+     "text": "$11$ squares",
+     "feedback": "Here the useful and incoming arrows were added. More cannot come out than goes in."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** Energy is conserved, so the incoming energy flow equals the useful and loss flows together: $E_\\text{in} = E_\\text{useful} + E_\\text{loss}$.",
+    "**Substitution:** The same holds for the widths: $8 = 3 + x$, so $x = 5$ squares.",
+    "**Sanity check:** The efficiency would be $3/8 = 37.5\\,\\%$, which is a possible value."
+   ]
+  },
+  {
+   "id": "p-18",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph"
+   ],
+   "min": 2,
+   "review": [
+    "fy2-2"
+   ],
+   "figure": "fy2-2/tikapuut-kohteet",
+   "nimi": "Energy from a power-of-ten scale",
+   "kysymys": "On the scale in the figure each small step is ten times the previous one. Boiling water for tea is two small steps to the right of the mark $1\\,\\text{kJ}$. How much energy does boiling it take?",
+   "answer": 100,
+   "unit": "kJ",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 2,
+     "feedback": "Here the steps were added instead of multiplying by ten at every step. One step means multiplying by ten."
+    },
+    {
+     "value": 20,
+     "feedback": "This is the value only one step away. Boiling water for tea is two steps to the right of the mark."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the graph:** the starting value is $1\\,\\text{kJ}$ and boiling water for tea is two small steps to the right.",
+    "**Principle:** Each step multiplies the energy by $10$, so two steps give the factor $10 \\cdot 10 = 100$.",
+    "**Substitution:** $E = 1\\,\\text{kJ} \\cdot 100 = 100\\,\\text{kJ}$.",
+    "**Sanity check:** A quarter of a litre of water warms by about $80\\,\\text{K}$ using about $84\\,\\text{kJ}$, so the result is of the right order of magnitude."
+   ]
+  },
+  {
+   "id": "p-19",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 3,
+   "review": [
+    "fy3-2"
+   ],
+   "figure": "fy3-2/pull-steps",
+   "nimi": "Total work of a varying force",
+   "kysymys": "The figure shows the pulling force along the motion as a function of distance. Calculate the total work done by the force over the distance $0 \\ldots 10\\,\\text{m}$.",
+   "answer": 190,
+   "unit": "J",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 250,
+     "feedback": "Here the force $25\\,\\text{N}$ was used over the whole distance. The force drops at $6\\,\\text{m}$."
+    },
+    {
+     "value": 150,
+     "feedback": "This is the work of the first part only. Work is also done over $6 \\ldots 10\\,\\text{m}$."
+    },
+    {
+     "value": 100,
+     "feedback": "Here the force $10\\,\\text{N}$ was used over the whole distance. Over the first $6\\,\\text{m}$ the force is $25\\,\\text{N}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the graph:** over $0 \\ldots 6\\,\\text{m}$ the force is $25\\,\\text{N}$ and over $6 \\ldots 10\\,\\text{m}$ it is $10\\,\\text{N}$.",
+    "**Principle:** Work is the area under the graph. When the force is constant, a partial work is $W_i = F_i s_i$, and the total work is the sum: $W = W_1 + W_2$.",
+    "**Substitution:** $W_1 = 25\\,\\text{N} \\cdot 6\\,\\text{m} = 150\\,\\text{J}$ and $W_2 = 10\\,\\text{N} \\cdot (10\\,\\text{m} - 6\\,\\text{m}) = 40\\,\\text{J}$, so $W = 150\\,\\text{J} + 40\\,\\text{J} = 190\\,\\text{J}$.",
+    "**Sanity check:** The result is greater than $10\\,\\text{N} \\cdot 10\\,\\text{m} = 100\\,\\text{J}$ and smaller than $25\\,\\text{N} \\cdot 10\\,\\text{m} = 250\\,\\text{J}$."
+   ]
+  },
+  {
+   "id": "p-20",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 3,
+   "review": [
+    "fy4-8"
+   ],
+   "nimi": "Speed of a falling ball from energy",
+   "kysymys": "A ball is dropped from rest from a height of $1.2\\,\\text{m}$. Air resistance is negligible. Calculate the speed of the ball just before it hits the floor. Use $g = 9.81\\,\\text{m/s}^2$.",
+   "answer": 4.85,
+   "unit": "m/s",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 23.5,
+     "feedback": "The square root was forgotten. The result $2gh$ is the square of the speed."
+    },
+    {
+     "value": 3.43,
+     "feedback": "The factor $2$ inside the square root was forgotten. Conservation of energy gives $v = \\sqrt{2gh}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $h = 1.2\\,\\text{m}$, $v_0 = 0$, $g = 9.81\\,\\text{m/s}^2$; asked: $v$.",
+    "**Principle:** Mechanical energy is conserved when air resistance is negligible: $mgh = \\tfrac{1}{2}mv^2$.",
+    "**Solving in symbols:** The mass cancels, so $v^2 = 2gh$ and $v = \\sqrt{2gh}$.",
+    "**Substitution:** $v = \\sqrt{2 \\cdot 9.81\\,\\text{m/s}^2 \\cdot 1.2\\,\\text{m}} = \\sqrt{23.5\\,\\text{m}^2/\\text{s}^2} = 4.85\\,\\text{m/s}$.",
+    "**Sanity check:** The speed is about $17\\,\\text{km/h}$, which fits a drop from a little over a metre."
+   ]
+  },
+  {
+   "id": "p-21",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 3,
+   "review": [
+    "fy4-7"
+   ],
+   "nimi": "Kinetic energy of a car",
+   "kysymys": "A car has a mass of $1000\\,\\text{kg}$ and a speed of $72\\,\\text{km/h}$. Calculate the kinetic energy of the car in kilojoules.",
+   "answer": 200,
+   "unit": "kJ",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 2590,
+     "feedback": "The speed was not converted to $\\text{m/s}$. Use $72\\,\\text{km/h} = 20\\,\\text{m/s}$."
+    },
+    {
+     "value": 400,
+     "feedback": "The factor $\\tfrac{1}{2}$ is missing. Kinetic energy is $\\tfrac{1}{2}mv^2$."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $m = 1000\\,\\text{kg}$, $v = 72\\,\\text{km/h}$; asked: $E_\\text{k}$ in $\\text{kJ}$.",
+    "**Principle:** Kinetic energy is $E_\\text{k} = \\tfrac{1}{2}mv^2$, and the speed must be in $\\text{m/s}$.",
+    "**Conversion:** $v = 72\\,\\text{km/h} = \\dfrac{72}{3.6}\\,\\text{m/s} = 20\\,\\text{m/s}$.",
+    "**Substitution:** $E_\\text{k} = \\tfrac{1}{2} \\cdot 1000\\,\\text{kg} \\cdot (20\\,\\text{m/s})^2 = 200\\,000\\,\\text{J} = 200\\,\\text{kJ}$.",
+    "**Sanity check:** The kinetic energy of a car at motorway speed is hundreds of kilojoules."
+   ]
+  },
+  {
+   "id": "p-22",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 3,
+   "review": [
+    "fy2-3"
+   ],
+   "nimi": "Energy used by a heater",
+   "kysymys": "An electric heater has a power of $2.0\\,\\text{kW}$ and is switched on for $15\\,\\text{min}$. Calculate the electrical energy the heater converts, in megajoules.",
+   "answer": 1.8,
+   "unit": "MJ",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 0.03,
+     "feedback": "Here the time $15$ was not converted to seconds and the power to watts. Use $E = Pt$ in units of $\\text{W}$ and $\\text{s}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $P = 2.0\\,\\text{kW}$, $t = 15\\,\\text{min}$; asked: $E$ in $\\text{MJ}$.",
+    "**Principle:** At constant power $P = \\dfrac{E}{t}$, so $E = Pt$.",
+    "**Conversions:** $P = 2.0\\,\\text{kW} = 2000\\,\\text{W}$ and $t = 15 \\cdot 60\\,\\text{s} = 900\\,\\text{s}$.",
+    "**Substitution:** $E = 2000\\,\\text{W} \\cdot 900\\,\\text{s} = 1\\,800\\,000\\,\\text{J} = 1.8\\,\\text{MJ}$.",
+    "**Sanity check:** The same is $2.0\\,\\text{kW} \\cdot 0.25\\,\\text{h} = 0.50\\,\\text{kWh}$ and $0.50 \\cdot 3.6\\,\\text{MJ} = 1.8\\,\\text{MJ}$."
+   ]
+  },
+  {
+   "id": "p-23",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy2-2",
+    "fy6-7"
+   ],
+   "nimi": "Daily energy use of a fridge",
+   "kysymys": "A fridge uses $0.75\\,\\text{kWh}$ of electricity per day. How many megajoules is this?",
+   "answer": 2.7,
+   "unit": "MJ",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 0.21,
+     "feedback": "Here the number was divided instead of multiplied. One kilowatt-hour is $3.6\\,\\text{MJ}$, so the number is multiplied by $3.6$."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $E = 0.75\\,\\text{kWh}$; asked: $E$ in $\\text{MJ}$.",
+    "**Principle:** $1\\,\\text{kWh} = 1000\\,\\text{W} \\cdot 3600\\,\\text{s} = 3.6\\,\\text{MJ}$.",
+    "**Substitution:** $E = 0.75 \\cdot 3.6\\,\\text{MJ} = 2.7\\,\\text{MJ}$.",
+    "**Sanity check:** That is $2.7\\,\\text{MJ}$ per day, an average power of $\\dfrac{2.7 \\cdot 10^6\\,\\text{J}}{86\\,400\\,\\text{s}} \\approx 31\\,\\text{W}$, which fits a fridge."
+   ]
+  },
+  {
+   "id": "p-24",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 3,
+   "review": [
+    "fy2-4"
+   ],
+   "nimi": "Waste power of an engine",
+   "kysymys": "A combustion engine takes in a power of $5.0\\,\\text{kW}$ from fuel and its efficiency is $35\\,\\%$. Calculate the power that becomes waste heat, that is internal energy transferred to the surroundings.",
+   "answer": 3.25,
+   "unit": "kW",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 1.75,
+     "feedback": "This is the useful power of the engine. The waste power is the rest of the input power."
+    },
+    {
+     "value": 14.3,
+     "feedback": "Here the input power was divided by the efficiency. The useful power is found by multiplying the input power by the efficiency."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $P_\\text{o} = 5.0\\,\\text{kW}$, $\\eta = 0.35$; asked: waste power $P_\\text{w}$.",
+    "**Principle:** Energy is conserved, so $P_\\text{o} = P_\\text{useful} + P_\\text{w}$, and by the definition of efficiency $P_\\text{useful} = \\eta P_\\text{o}$.",
+    "**Solving in symbols:** $P_\\text{w} = P_\\text{o} - \\eta P_\\text{o} = P_\\text{o}(1 - \\eta)$.",
+    "**Substitution:** $P_\\text{w} = 5.0\\,\\text{kW} \\cdot (1 - 0.35) = 3.25\\,\\text{kW}$.",
+    "**Sanity check:** The useful power is $1.75\\,\\text{kW}$, and $1.75\\,\\text{kW} + 3.25\\,\\text{kW} = 5.0\\,\\text{kW}$."
+   ]
+  },
+  {
+   "id": "p-25",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 3,
+   "review": [
+    "fy3-15"
+   ],
+   "figure": "fy3-15/chain-bars",
+   "nimi": "Overall efficiency of a power plant",
+   "kysymys": "The figure shows the power of a condensing power plant at the stages of its energy chain. The power of the fuel is $P_\\text{o}$ and the electrical power at the end of the chain is $P_3$. Calculate the overall efficiency of the plant.",
+   "answer": 35,
+   "unit": "%",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 87.5,
+     "feedback": "This is only the efficiency of the boiler $P_1/P_\\text{o}$. The overall efficiency compares the end of the chain with the beginning."
+    },
+    {
+     "value": 65,
+     "feedback": "This is the share of losses. Efficiency is the share of the fuel power that becomes electrical power."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the graph:** $P_\\text{o} = 400\\,\\text{MW}$ and at the end of the chain $P_3 = 140\\,\\text{MW}$.",
+    "**Principle:** The overall efficiency is the power obtained at the end divided by the power taken in at the start: $\\eta = \\dfrac{P_3}{P_\\text{o}}$.",
+    "**Substitution:** $\\eta = \\dfrac{140\\,\\text{MW}}{400\\,\\text{MW}} = 0.35 = 35\\,\\%$.",
+    "**Sanity check:** The result is smaller than the efficiency of the boiler, $87.5\\,\\%$, because every stage reduces the power."
+   ]
+  },
+  {
+   "id": "p-26",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "transfer",
+    "math"
+   ],
+   "min": 4,
+   "review": [
+    "fy2-5",
+    "fy2-4"
+   ],
+   "nimi": "Useful energy of a wood boiler",
+   "kysymys": "A wood boiler burns $3.0\\,\\text{kg}$ of air-dried firewood with a heating value of $15\\,\\text{MJ/kg}$. The efficiency of the boiler is $70\\,\\%$. Calculate the energy that ends up heating the house.",
+   "answer": 31.5,
+   "unit": "MJ",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 45,
+     "feedback": "This is the whole energy released in burning. Not all of it ends up heating, so the efficiency $70\\,\\%$ must be included."
+    },
+    {
+     "value": 64.3,
+     "feedback": "Here the energy of burning was divided by the efficiency. The useful energy is smaller than the energy of burning, so multiply by the efficiency."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $m = 3.0\\,\\text{kg}$, $H = 15\\,\\text{MJ/kg}$, $\\eta = 0.70$; asked: useful energy $E_\\text{useful}$.",
+    "**Principle:** Burning releases the energy $E_\\text{o} = Hm$, and by the definition of efficiency $E_\\text{useful} = \\eta E_\\text{o}$.",
+    "**Solving in symbols:** $E_\\text{useful} = \\eta H m$.",
+    "**Substitution:** $E_\\text{useful} = 0.70 \\cdot 15\\,\\text{MJ/kg} \\cdot 3.0\\,\\text{kg} = 31.5\\,\\text{MJ}$.",
+    "**Sanity check:** The energy of burning is $45\\,\\text{MJ}$, and $31.5\\,\\text{MJ}$ is $70\\,\\%$ of it. The remaining $13.5\\,\\text{MJ}$ goes to the surroundings with the flue gases."
+   ]
+  },
+  {
+   "id": "p-27",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 5,
+   "review": [
+    "fy5-8",
+    "fy4-8"
+   ],
+   "nimi": "Speed of a ball shot by a spring gun",
+   "kysymys": "The spring of a spring gun has a spring constant of $250\\,\\text{N/m}$ and is compressed by $0.12\\,\\text{m}$. The spring shoots a ball of mass $0.050\\,\\text{kg}$ horizontally. Friction is negligible. Calculate the speed of the ball as it leaves the spring.",
+   "answer": 8.5,
+   "unit": "m/s",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 72,
+     "feedback": "This is the square of the speed, $v^2$. The speed is found by taking the square root."
+    },
+    {
+     "value": 12,
+     "feedback": "Here the energy of the spring was calculated without the factor $\\tfrac{1}{2}$. The energy of a spring is $\\tfrac{1}{2}kx^2$."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $k = 250\\,\\text{N/m}$, $x = 0.12\\,\\text{m}$, $m = 0.050\\,\\text{kg}$; asked: $v$.",
+    "**Principle:** Mechanical energy is conserved: the energy of the spring becomes the kinetic energy of the ball, $\\tfrac{1}{2}kx^2 = \\tfrac{1}{2}mv^2$.",
+    "**Solving in symbols:** $v^2 = \\dfrac{kx^2}{m}$, so $v = x\\sqrt{\\dfrac{k}{m}}$.",
+    "**Substitution:** $v = 0.12\\,\\text{m} \\cdot \\sqrt{\\dfrac{250\\,\\text{N/m}}{0.050\\,\\text{kg}}} = 0.12\\,\\text{m} \\cdot 70.7\\,\\text{s}^{-1} = 8.5\\,\\text{m/s}$.",
+    "**Sanity check:** The energy of the spring is $\\tfrac{1}{2} \\cdot 250 \\cdot 0.12^2\\,\\text{J} = 1.8\\,\\text{J}$ and $\\tfrac{1}{2} \\cdot 0.050\\,\\text{kg} \\cdot (8.5\\,\\text{m/s})^2 = 1.8\\,\\text{J}$."
+   ]
+  },
+  {
+   "id": "p-28",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "transfer",
+    "math"
+   ],
+   "min": 4,
+   "review": [
+    "fy3-2",
+    "fy2-3"
+   ],
+   "nimi": "Lifting power of a crane",
+   "kysymys": "A crane lifts a load of $200\\,\\text{kg}$ at constant speed to a height of $15\\,\\text{m}$ in $20\\,\\text{s}$. Calculate the average power the crane gives to the load. Use $g = 9.81\\,\\text{m/s}^2$.",
+   "answer": 1.47,
+   "unit": "kW",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 29.4,
+     "feedback": "This is the lifting work in kilojoules. Power is found by dividing the work by the time."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $m = 200\\,\\text{kg}$, $h = 15\\,\\text{m}$, $t = 20\\,\\text{s}$, $g = 9.81\\,\\text{m/s}^2$; asked: $P$.",
+    "**Principle:** At constant speed the lifting force equals the weight of the load, so the work is $W = mgh$, and the power is $P = \\dfrac{W}{t}$.",
+    "**Solving in symbols:** $P = \\dfrac{mgh}{t}$.",
+    "**Substitution:** $P = \\dfrac{200\\,\\text{kg} \\cdot 9.81\\,\\text{m/s}^2 \\cdot 15\\,\\text{m}}{20\\,\\text{s}} = 1471.5\\,\\text{W} \\approx 1.47\\,\\text{kW}$.",
+    "**Sanity check:** The work is about $29\\,\\text{kJ}$ done in $20\\,\\text{s}$, which fits a small crane."
+   ]
+  }
+ ]
+}
