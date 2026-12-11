@@ -1,0 +1,1008 @@
+{
+ "v": 1,
+ "tehtavat": [
+  {
+   "id": "p-1",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "experiment"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-8"
+   ],
+   "nimi": "Independent variable",
+   "kysymys": "You are investigating how the rolling time of a steel ball depends on the height of the ramp. What is the independent variable?",
+   "choices": [
+    {
+     "text": "Rolling time",
+     "feedback": "The rolling time is the dependent variable: it is measured with a stopwatch and depends on the independent variable."
+    },
+    {
+     "text": "Mass of the ball",
+     "feedback": "The mass of the ball is kept constant so that only the effect of the ramp height shows."
+    },
+    {
+     "text": "Height of the ramp",
+     "correct": true,
+     "feedback": "Correct. The ramp height is changed in steps, and the rolling time is measured at each height."
+    },
+    {
+     "text": "Surface material of the ramp",
+     "feedback": "The surface material is kept constant. Only one independent variable is changed."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** The independent variable is the one whose effect is being investigated and which the investigator changes.",
+    "**Conclusion:** The research question asks about the effect of the ramp height, so the height is the independent variable and the rolling time is the dependent variable."
+   ]
+  },
+  {
+   "id": "p-2",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "experiment"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-8"
+   ],
+   "figure": "fy1-8/setup",
+   "nimi": "Dependent variable from a figure",
+   "kysymys": "The figure shows a toy car driving from a start line to a finish line. The distance is varied, and the time is measured with a stopwatch. What is the dependent variable of the experiment?",
+   "choices": [
+    {
+     "text": "The distance from the start line to the finish line",
+     "feedback": "The distance is changed in the experiment itself, so it is the independent variable."
+    },
+    {
+     "text": "The properties of the car and the surface",
+     "feedback": "The car, the surface and the batteries are kept constant so that they do not affect the result."
+    },
+    {
+     "text": "The time the car takes to travel the distance",
+     "correct": true,
+     "feedback": "Correct. The time is measured with a stopwatch at each distance, and it depends on the distance that was changed."
+    },
+    {
+     "text": "The scale of the measuring tape",
+     "feedback": "The measuring tape is a measuring instrument, not a variable."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** When an experiment is planned, the quantity that is changed, the quantity that is measured and the quantities that are kept constant are named.",
+    "**Conclusion:** In the figure, the distance is the independent variable and the time is the dependent variable. The car, the surface and the batteries are controlled variables."
+   ]
+  },
+  {
+   "id": "p-3",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "experiment"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-8"
+   ],
+   "nimi": "Why only one variable",
+   "kysymys": "Why is only one variable changed at a time in an experiment?",
+   "choices": [
+    {
+     "text": "So that fewer measurements are needed.",
+     "feedback": "The number of measurements is not the reason. The reason lies in interpreting the results."
+    },
+    {
+     "text": "So that the cause of the change in the result can be deduced.",
+     "correct": true,
+     "feedback": "Correct. If only one variable changes, the change in the result is due to it."
+    },
+    {
+     "text": "So that the result is always correct.",
+     "feedback": "Limiting the variables does not guarantee a correct result, but it makes interpretation possible."
+    },
+    {
+     "text": "So that no error occurs.",
+     "feedback": "Errors always occur. Limiting the variables only prevents the cause from getting mixed up."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** An experiment can settle a cause only if the other factors stay the same.",
+    "**Conclusion:** If two variables changed at the same time, the change could be due to either one, and the cause could not be deduced."
+   ]
+  },
+  {
+   "id": "p-4",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "experiment"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-8"
+   ],
+   "nimi": "What is kept constant",
+   "kysymys": "You are investigating how the extension of a spring depends on the mass hung from it. Which of the following is kept constant?",
+   "choices": [
+    {
+     "text": "The hung mass",
+     "feedback": "The mass is changed in the experiment, so it is the independent variable."
+    },
+    {
+     "text": "The extension of the spring",
+     "feedback": "The extension is measured, and it depends on the mass."
+    },
+    {
+     "text": "The spring used",
+     "correct": true,
+     "feedback": "Correct. The same spring is used throughout the experiment so that the change in extension is due to the mass alone."
+    },
+    {
+     "text": "The number of measurement results",
+     "feedback": "The number of measurements is not a quantity that would affect the result. Quantities and conditions are kept constant."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** Everything that could affect the result but is not the object of the investigation is kept constant.",
+    "**Conclusion:** The spring must be the same, because a different spring would stretch differently with the same mass."
+   ]
+  },
+  {
+   "id": "p-5",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-3"
+   ],
+   "nimi": "Hundredths and a hand-timed measurement",
+   "kysymys": "A stopwatch shows the time to the nearest hundredth of a second, but the timekeeper stops the watch by hand. What is the order of magnitude of the measurement uncertainty?",
+   "choices": [
+    {
+     "text": "Hundredths of a second",
+     "feedback": "A hundredth is the resolution of the watch, not the uncertainty of the measurement."
+    },
+    {
+     "text": "Tenths of a second",
+     "correct": true,
+     "feedback": "Correct. Human reaction time is of the order of tenths of a second, and it dominates the uncertainty."
+    },
+    {
+     "text": "Thousandths of a second",
+     "feedback": "This accuracy cannot be reached by hand. The reaction time is much longer."
+    },
+    {
+     "text": "No uncertainty, because the watch displays the time exactly.",
+     "feedback": "Every measurement has uncertainty. The display of the watch is only part of the whole."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** Resolution is the smallest step an instrument displays. It alone does not give the uncertainty.",
+    "**Conclusion:** When stopping by hand, the reaction time is about $0.1\\,\\text{s} \\ldots 0.3\\,\\text{s}$, so the uncertainty is of the order of tenths of a second."
+   ]
+  },
+  {
+   "id": "p-6",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-3"
+   ],
+   "nimi": "Uncertainty of a time from repetitions",
+   "kysymys": "The time for ten swings was measured five times: $14.2\\,\\text{s}$, $14.6\\,\\text{s}$, $14.4\\,\\text{s}$, $14.3\\,\\text{s}$ and $14.5\\,\\text{s}$. Calculate the uncertainty of the time as half of the range.",
+   "answer": 0.2,
+   "unit": "s",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 0.4,
+     "feedback": "That is the whole range. The uncertainty is half of it."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** five measurement results; asked: $\\Delta t$.",
+    "**Principle:** The uncertainty is half of the range: $\\Delta t = \\dfrac{t_\\text{max} - t_\\text{min}}{2}$.",
+    "**Substitution:** $\\Delta t = \\dfrac{14.6\\,\\text{s} - 14.2\\,\\text{s}}{2} = 0.2\\,\\text{s}$.",
+    "**Sanity check:** The uncertainty is about the size of the spread of the results."
+   ]
+  },
+  {
+   "id": "p-7",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-3"
+   ],
+   "nimi": "Uncertainty of one swing",
+   "kysymys": "The uncertainty of the time for ten swings is $0.2\\,\\text{s}$. What is the uncertainty of the period of one swing?",
+   "answer": 0.02,
+   "unit": "s",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 0.2,
+     "feedback": "That is the uncertainty of the time for ten swings. The uncertainty of the period is obtained by dividing it by ten."
+    },
+    {
+     "value": 2,
+     "feedback": "You multiplied by ten. The period is the time for ten swings divided by ten, so the uncertainty is divided as well."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** uncertainty of the time for $10$ swings $\\Delta t_{10} = 0.2\\,\\text{s}$; asked: the uncertainty $\\Delta T$ of the period $T$.",
+    "**Principle:** The period is the time for ten swings divided by ten, so the uncertainty is also divided by ten: $\\Delta T = \\dfrac{\\Delta t_{10}}{10}$.",
+    "**Substitution:** $\\Delta T = \\dfrac{0.2\\,\\text{s}}{10} = 0.02\\,\\text{s}$.",
+    "**Sanity check:** Measuring ten swings is more accurate than measuring one: the same uncertainty is spread over ten swings."
+   ]
+  },
+  {
+   "id": "p-8",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "experiment",
+    "communication"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-8"
+   ],
+   "nimi": "Conclusion within the uncertainty",
+   "kysymys": "A student measures the acceleration of free fall as $9.6 \\pm 0.4\\,\\text{m/s}^2$. The reference value is $9.81\\,\\text{m/s}^2$. What can be concluded from the measurement?",
+   "choices": [
+    {
+     "text": "The measurement proves that $g = 9.81\\,\\text{m/s}^2$.",
+     "feedback": "A measurement does not prove anything exactly. It can only support a value within its uncertainty."
+    },
+    {
+     "text": "The reference value lies inside the interval, so the measurement supports it but does not prove it.",
+     "correct": true,
+     "feedback": "Correct. The interval is $9.2\\,\\text{m/s}^2 \\ldots 10.0\\,\\text{m/s}^2$ and $9.81\\,\\text{m/s}^2$ is inside it."
+    },
+    {
+     "text": "The measurement is unreliable because the result is not exactly $9.81\\,\\text{m/s}^2$.",
+     "feedback": "Results do not have to be exactly the reference value. The difference is smaller than the uncertainty."
+    },
+    {
+     "text": "The measurement refutes the reference value.",
+     "feedback": "The reference value is inside the measured interval, so the measurement does not refute it."
+    }
+   ],
+   "ratkaisu": [
+    "**Given:** result $9.6 \\pm 0.4\\,\\text{m/s}^2$, interval $9.2\\,\\text{m/s}^2 \\ldots 10.0\\,\\text{m/s}^2$.",
+    "**Principle:** If the reference value lies inside the interval $\\bar{x} \\pm \\Delta x$, the spread explains the difference and the measurement supports the value.",
+    "**Conclusion:** $9.81\\,\\text{m/s}^2$ is in the interval, so the measurement supports it. The measurement still does not prove it."
+   ]
+  },
+  {
+   "id": "p-9",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "experiment",
+    "communication"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-3"
+   ],
+   "nimi": "Describing a source of error",
+   "kysymys": "Which of the following is a proper description of a source of error?",
+   "choices": [
+    {
+     "text": "Human error.",
+     "feedback": "This does not tell what the error is, in which direction it shifts the result or how large it is."
+    },
+    {
+     "text": "The balance reads $1.2\\,\\text{g}$ when empty, so every mass is $1.2\\,\\text{g}$ too large: a systematic error.",
+     "correct": true,
+     "feedback": "Correct. The source (the zero point of the balance), the kind (systematic), the direction (too large) and the size ($1.2\\,\\text{g}$) are named."
+    },
+    {
+     "text": "The measuring instruments were old.",
+     "feedback": "Age does not tell how the error affects the result. Name the source, kind, direction and size."
+    },
+    {
+     "text": "The results varied.",
+     "feedback": "Variation is an observation, not a description of a source of error. Say what the variation is caused by."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** A source of error is described by naming the source, the kind (random or systematic), the direction and the size.",
+    "**Conclusion:** Only the description of the balance contains all four."
+   ]
+  },
+  {
+   "id": "p-10",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-6"
+   ],
+   "nimi": "Electric power",
+   "kysymys": "The voltage across a resistor is $10.0\\,\\text{V}$ and the current is $4.0\\,\\text{A}$. Calculate the power of the resistor.",
+   "answer": 40,
+   "unit": "W",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 2.5,
+     "feedback": "You divided the voltage by the current. That would be the resistance in $\\Omega$. Power is the product of voltage and current."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $U = 10.0\\,\\text{V}$, $I = 4.0\\,\\text{A}$; asked: the power $P$.",
+    "**Principle:** Electric power is the product of voltage and current: $P = UI$.",
+    "**Substitution:** $P = 10.0\\,\\text{V} \\cdot 4.0\\,\\text{A} = 40\\,\\text{W}$.",
+    "**Sanity check:** The unit $\\text{V} \\cdot \\text{A}$ is the watt, and the power of a resistor is of the order of tens of watts."
+   ]
+  },
+  {
+   "id": "p-11",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy2-3"
+   ],
+   "nimi": "Heating energy",
+   "kysymys": "A resistor heats water with a power of $40\\,\\text{W}$ for a time of $180\\,\\text{s}$. Calculate the energy transferred to the water.",
+   "answer": 7200,
+   "unit": "J",
+   "tolerance": 0.01,
+   "mistakes": [
+    {
+     "value": 0.22,
+     "feedback": "You divided the power by the time. Energy is obtained by multiplying power by time."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $P = 40\\,\\text{W}$, $t = 180\\,\\text{s}$; asked: the energy $E$.",
+    "**Principle:** Power is energy divided by time, so $E = Pt$.",
+    "**Substitution:** $E = 40\\,\\text{W} \\cdot 180\\,\\text{s} = 7200\\,\\text{J}$.",
+    "**Sanity check:** The unit $\\text{W} \\cdot \\text{s} = \\text{J}$, and the order of magnitude is a few kilojoules."
+   ]
+  },
+  {
+   "id": "p-12",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "experiment"
+   ],
+   "min": 1,
+   "review": [
+    "fy3-6"
+   ],
+   "nimi": "A large temperature change",
+   "kysymys": "The temperature of water is read from a thermometer twice, before and after heating. Why should the temperature change be as large as possible?",
+   "choices": [
+    {
+     "text": "Because the uncertainty of the difference is of the order of the uncertainty of two readings, so a large change reduces the relative uncertainty.",
+     "correct": true,
+     "feedback": "Correct. The uncertainty is about the same, but divided by a larger change it becomes a smaller relative share."
+    },
+    {
+     "text": "Because the thermometer works only with large changes.",
+     "feedback": "The thermometer works with small changes too. The problem is the relative uncertainty of the results."
+    },
+    {
+     "text": "Because a large change removes the systematic error.",
+     "feedback": "A large change does not remove a systematic error. It only reduces the relative share of the uncertainty of the readings."
+    },
+    {
+     "text": "Because then the water does not cool.",
+     "feedback": "The cooling of the water to the surroundings is a separate source of error. It is not related to this choice."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** The uncertainty of the difference $T_2 - T_1$ is of the order of the uncertainty of two readings. The relative uncertainty is the uncertainty divided by the difference.",
+    "**Conclusion:** If the uncertainty stays the same, a larger difference makes the relative uncertainty smaller."
+   ]
+  },
+  {
+   "id": "p-13",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "communication"
+   ],
+   "min": 2,
+   "review": [
+    "fy4-5"
+   ],
+   "figure": "fy4-5/virhe",
+   "nimi": "Error in a force diagram",
+   "kysymys": "A box slides to the right on a floor at constant velocity. The figure shows a force diagram drawn by a student. What is wrong in the diagram?",
+   "choices": [
+    {
+     "text": "The arrow $\\overline{F}$ is longer than the arrow of the friction force, although in uniform motion the forces cancel.",
+     "correct": true,
+     "feedback": "Correct. At constant velocity the net force is zero, so the arrows of the pulling force and the friction force must be equally long."
+    },
+    {
+     "text": "The normal force $\\overline{N}$ is as long as the weight $\\overline{G}$.",
+     "feedback": "On a horizontal floor, when nothing pulls upward, the normal force equals the weight. This is correct in the diagram."
+    },
+    {
+     "text": "The friction force points to the left.",
+     "feedback": "Friction opposes the motion, so it points opposite to the motion, that is, to the left. This is correct."
+    },
+    {
+     "text": "The box is drawn as a rectangle.",
+     "feedback": "In a force diagram the body is drawn as a simple rectangle. This is correct."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** In uniform rectilinear motion the net force is zero: $\\Sigma \\overline{F} = \\overline{0}$.",
+    "**Check:** In the vertical direction $N = G$ holds. In the horizontal direction the pulling force $F$ and the friction $F_\\mu$ point in opposite directions, so they must be equal.",
+    "**Conclusion:** In the figure $F$ is longer than $F_\\mu$, so the net force would not be zero and the box would accelerate."
+   ]
+  },
+  {
+   "id": "p-14",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "communication"
+   ],
+   "min": 2,
+   "review": [
+    "fy6-1"
+   ],
+   "figure": "fy6-1/virhe-kaavio",
+   "nimi": "Error in a circuit diagram",
+   "kysymys": "A student drew a circuit diagram in which a battery, a switch and a lamp are in the circuit. The lamp does not light. What is wrong in the diagram?",
+   "choices": [
+    {
+     "text": "The lamp is connected only to the positive terminal of the battery, and the negative terminal is not part of the circuit, so the circuit is not closed.",
+     "correct": true,
+     "feedback": "Correct. Current flows only in a closed circuit from the positive terminal to the negative terminal. Here the wire of the negative terminal ends in nothing."
+    },
+    {
+     "text": "The switch is in the wrong place.",
+     "feedback": "The place of the switch is not the problem. In the diagram the switch is closed."
+    },
+    {
+     "text": "The lamp should be drawn next to the battery.",
+     "feedback": "The place of the lamp in the diagram does not affect operation. What matters is that the circuit is closed."
+    },
+    {
+     "text": "The battery is drawn the wrong way round.",
+     "feedback": "An incandescent lamp works with either direction of current, so the polarity does not explain why the lamp does not light."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** Electric current flows only in a closed circuit from the positive terminal of the battery to the negative terminal.",
+    "**Check:** In the diagram both ends of the lamp are connected to the positive terminal of the battery, and the wire of the negative terminal ends in nothing.",
+    "**Conclusion:** There is no voltage across the lamp and no current, so it does not light. Fix: connect the other end of the lamp to the negative terminal."
+   ]
+  },
+  {
+   "id": "p-15",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "experiment"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-8"
+   ],
+   "nimi": "What the plan lacks",
+   "kysymys": "A student's plan is: “Measure how long the car drives, and calculate its speed.” What does the plan lack at least?",
+   "choices": [
+    {
+     "text": "What is changed and what is kept constant, what is measured with, and how the result is obtained.",
+     "correct": true,
+     "feedback": "Correct. A good plan states the independent and controlled variables, the measuring instrument, the repetitions and how the result is calculated."
+    },
+    {
+     "text": "Beautiful colours for the results.",
+     "feedback": "Colours are not part of a plan. What is missing is content that would let someone else repeat the experiment."
+    },
+    {
+     "text": "A conclusion that the result proves.",
+     "feedback": "A conclusion is not written before the measurements, and a measurement does not prove anything completely."
+    },
+    {
+     "text": "The student's name.",
+     "feedback": "A name does not tell how the experiment is done."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** A plan answers the questions: what is changed, what is measured and with what, what is kept constant, how many measurements, and how the result is calculated.",
+    "**Conclusion:** The given sentence lacks most of these: it states no independent variable, no controlled variables, no instrument and no repetition."
+   ]
+  },
+  {
+   "id": "p-16",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "experiment"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-3"
+   ],
+   "nimi": "An outlier",
+   "kysymys": "Out of five measurement results, one clearly differs from the others. What is done?",
+   "choices": [
+    {
+     "text": "The result is removed because it spoils the mean.",
+     "feedback": "A result is not removed without a reason. By removing results one can change the outcome as one wishes."
+    },
+    {
+     "text": "The result is checked: if the cause is found, the removal is justified and recorded; otherwise the result is kept.",
+     "correct": true,
+     "feedback": "Correct. The cause of the outlier is looked for, and the decision is recorded."
+    },
+    {
+     "text": "All results are removed and the experiment is done again.",
+     "feedback": "Good results do not need to be thrown away. The outlier can be checked."
+    },
+    {
+     "text": "The result is ignored without mentioning it.",
+     "feedback": "Silent removal hides information that belongs in assessing the reliability of the results."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** A gross error is looked for, and an outlier is checked.",
+    "**Conclusion:** The removal is justified and recorded. If no cause is found, the result is kept and the spread increases the uncertainty."
+   ]
+  },
+  {
+   "id": "p-17",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-2"
+   ],
+   "figure": "fy1-2/ruler-read",
+   "nimi": "Smallest scale division and uncertainty of a reading",
+   "kysymys": "The smallest scale division of the ruler in the figure is $1\\,\\text{mm}$. In a simple situation, the uncertainty of a single reading is estimated as half of the smallest scale division. What is the uncertainty in millimetres?",
+   "answer": 0.5,
+   "unit": "mm",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 1,
+     "feedback": "That is the scale division. The uncertainty is estimated as half of it."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** smallest scale division $1\\,\\text{mm}$ (the small marks of the ruler in the figure); asked: the uncertainty of the reading.",
+    "**Principle:** In a simple situation $\\Delta x = \\dfrac{\\text{smallest scale division}}{2}$.",
+    "**Substitution:** $\\Delta x = \\dfrac{1\\,\\text{mm}}{2} = 0.5\\,\\text{mm}$.",
+    "**Note:** The total uncertainty is also affected by the method and other sources of error."
+   ]
+  },
+  {
+   "id": "p-18",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "experiment"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-4"
+   ],
+   "nimi": "Why the slope",
+   "kysymys": "Why is a result obtained from the slope of a line more reliable than one calculated from a single measurement point?",
+   "choices": [
+    {
+     "text": "All the points affect the slope, so the effect of the random error of one point is smaller.",
+     "correct": true,
+     "feedback": "Correct. The fitted line evens out the random deviations of the points."
+    },
+    {
+     "text": "The slope contains no errors.",
+     "feedback": "The slope has uncertainty too. It is just smaller than that of a single point."
+    },
+    {
+     "text": "One point is always wrong.",
+     "feedback": "One point is not always wrong. It is just more sensitive to random error."
+    },
+    {
+     "text": "The slope is always calculated through the origin.",
+     "feedback": "The line does not necessarily pass through the origin. The slope is read from two points of the line that are far apart."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** The fitted line is the best description of the whole data set, and the slope is read from the fitted line.",
+    "**Conclusion:** The random error of one point moves the line only a little, but it would shift a result calculated from a single point completely."
+   ]
+  },
+  {
+   "id": "p-19",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math",
+    "experiment"
+   ],
+   "min": 5,
+   "review": [
+    "fy3-6",
+    "fy6-6"
+   ],
+   "nimi": "Specific heat capacity of water",
+   "kysymys": "A student heats $0.200\\,\\text{kg}$ of water with an electric resistor whose voltage is $10.0\\,\\text{V}$ and current $4.00\\,\\text{A}$. The heating lasts $180\\,\\text{s}$, and the temperature of the water rises by $8.6\\,\\text{K}$. Assume that all the electrical energy is transferred to the water. Calculate the specific heat capacity of water.",
+   "answer": 4190,
+   "unit": "J/(kg·K)",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 0.00024,
+     "feedback": "You divided the wrong way round. Specific heat capacity is energy divided by the mass and the change in temperature."
+    },
+    {
+     "value": 36000,
+     "feedback": "You forgot to divide by the mass. Specific heat capacity is energy per mass and per change in temperature."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $m = 0.200\\,\\text{kg}$, $U = 10.0\\,\\text{V}$, $I = 4.00\\,\\text{A}$, $t = 180\\,\\text{s}$, $\\Delta T = 8.6\\,\\text{K}$; asked: $c$.",
+    "**Principle:** The energy transferred to the water is the electrical energy $E = UIt$, and the heating of the water is $Q = cm\\Delta T$. When $Q = E$, we get $c = \\dfrac{UIt}{m\\Delta T}$.",
+    "**Substitution:** $c = \\dfrac{10.0\\,\\text{V} \\cdot 4.00\\,\\text{A} \\cdot 180\\,\\text{s}}{0.200\\,\\text{kg} \\cdot 8.6\\,\\text{K}} = \\dfrac{7200\\,\\text{J}}{1.72\\,\\text{kg} \\cdot \\text{K}} \\approx 4190\\,\\text{J/(kg} \\cdot \\text{K)}$.",
+    "**Sanity check:** The result is close to the table value of water, $4190\\,\\text{J/(kg} \\cdot \\text{K)}$."
+   ]
+  },
+  {
+   "id": "p-20",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "experiment"
+   ],
+   "min": 3,
+   "review": [
+    "fy3-6"
+   ],
+   "nimi": "Direction of the heat loss",
+   "kysymys": "In an experiment heating water with an electric resistor, part of the resistor's energy is transferred through the wall of the vessel to the surroundings as heat. The result is calculated assuming that all the electrical energy heats the water. How does the loss affect the calculated value of $c$?",
+   "choices": [
+    {
+     "text": "The calculated $c$ is too small.",
+     "feedback": "Because of the loss, the temperature of the water rises less than it would without the loss. A smaller $\\Delta T$ in the denominator makes the result larger, not smaller."
+    },
+    {
+     "text": "The calculated $c$ is too large, and the error is systematic.",
+     "correct": true,
+     "feedback": "Correct. The temperature of the water rises less than without the loss, so $\\Delta T$ in the denominator is smaller and $c$ comes out too large in every measurement."
+    },
+    {
+     "text": "The loss does not affect the result.",
+     "feedback": "The loss reduces the temperature rise, so it affects the result."
+    },
+    {
+     "text": "The loss is a random error, and the mean removes it.",
+     "feedback": "The loss is in the same direction in every measurement, so it is systematic. The mean does not remove it."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** $c = \\dfrac{E}{m\\Delta T}$, and $E$ is calculated from the electrical energy.",
+    "**Reasoning:** If part of the energy is transferred to the surroundings, the temperature of the water rises less: the real $\\Delta T$ is smaller than it would be without the loss.",
+    "**Conclusion:** In the calculation $E$ is taken as the whole electrical energy, but $\\Delta T$ has decreased, so the calculated $c$ is too large. The error is in the same direction in every measurement."
+   ]
+  },
+  {
+   "id": "p-21",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math",
+    "experiment"
+   ],
+   "min": 3,
+   "review": [
+    "fy1-3"
+   ],
+   "nimi": "Relative uncertainty of a temperature change",
+   "kysymys": "A temperature is read from a thermometer twice, and the uncertainty of each reading is $0.5\\,\\text{K}$. The change in temperature is $8.0\\,\\text{K}$. The uncertainty of the difference is the sum of the uncertainties of the two readings. Calculate the relative uncertainty of the change as a percentage.",
+   "answer": 12.5,
+   "unit": "%",
+   "tolerance": 0.04,
+   "mistakes": [
+    {
+     "value": 6.25,
+     "feedback": "You used the uncertainty of only one reading. For a difference, the uncertainties of both readings are added."
+    },
+    {
+     "value": 1.0,
+     "feedback": "This is the uncertainty of the difference in kelvins. The question asked for the relative uncertainty as a percentage."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** uncertainty of each reading $0.5\\,\\text{K}$, change $\\Delta T = 8.0\\,\\text{K}$; asked: $\\varepsilon$.",
+    "**Principle:** The uncertainty of the difference is the sum of the uncertainties: $\\Delta(\\Delta T) = 0.5\\,\\text{K} + 0.5\\,\\text{K} = 1.0\\,\\text{K}$. The relative uncertainty is $\\varepsilon = \\dfrac{\\Delta(\\Delta T)}{\\Delta T} \\cdot 100\\,\\%$.",
+    "**Substitution:** $\\varepsilon = \\dfrac{1.0\\,\\text{K}}{8.0\\,\\text{K}} \\cdot 100\\,\\% = 12.5\\,\\% \\approx 13\\,\\%$.",
+    "**Sanity check:** If the change were $40\\,\\text{K}$, the relative uncertainty would be only $2.5\\,\\%$. That is why a large change is better."
+   ]
+  },
+  {
+   "id": "p-22",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 4,
+   "review": [
+    "fy3-3",
+    "fy3-13"
+   ],
+   "figure": "fy3-3/extrapolation-points",
+   "nimi": "Extrapolating the pressure of a gas",
+   "kysymys": "The figure shows the pressure of a gas as a function of temperature in a sealed rigid vessel. The points lie approximately on a line. According to the model, what is the pressure at the temperature $-100\\,{}^\\circ\\text{C}$, if the gas stays a gas and the line continues?",
+   "answer": 47.5,
+   "unit": "kPa",
+   "tolerance": 0.05,
+   "mistakes": [
+    {
+     "value": 102.5,
+     "feedback": "This is the pressure at $+100\\,{}^\\circ\\text{C}$. The sign of the temperature was forgotten: when the temperature falls, the pressure of the gas decreases."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the graph:** the points $(0\\,{}^\\circ\\text{C};\\ 75\\,\\text{kPa})$ and $(100\\,{}^\\circ\\text{C};\\ 102.5\\,\\text{kPa})$ lie on the line.",
+    "**Principle:** The equation of the line is $p = k\\theta + b$, where $k = \\dfrac{\\Delta p}{\\Delta \\theta} = \\dfrac{102.5\\,\\text{kPa} - 75\\,\\text{kPa}}{100\\,{}^\\circ\\text{C}} = 0.275\\,\\text{kPa}/{}^\\circ\\text{C}$ and $b = 75\\,\\text{kPa}$.",
+    "**Substitution:** $p(-100\\,{}^\\circ\\text{C}) = 0.275\\,\\text{kPa}/{}^\\circ\\text{C} \\cdot (-100\\,{}^\\circ\\text{C}) + 75\\,\\text{kPa} = 47.5\\,\\text{kPa}$.",
+    "**Note:** The result is a prediction of the model outside the measured range. It holds only if the line continues and the gas stays a gas."
+   ]
+  },
+  {
+   "id": "p-23",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "graph",
+    "experiment"
+   ],
+   "min": 3,
+   "review": [
+    "fy1-4",
+    "fy4-2"
+   ],
+   "figure": "fy4-2/fall-points",
+   "nimi": "Linearising free fall",
+   "kysymys": "The figure shows the falling distance $s$ of a steel ball as a function of time $t$. According to the model, $s = \\tfrac{1}{2}\\,g\\,t^2$. Which quantities are plotted on the axes so that the points lie on a line and the acceleration of free fall can be obtained from the slope?",
+   "choices": [
+    {
+     "text": "$s$ on the vertical axis and $t$ on the horizontal axis",
+     "feedback": "The graph is curved, because $s$ depends on time to the second power. Plot time squared on the other axis."
+    },
+    {
+     "text": "$s$ on the vertical axis and $t^2$ on the horizontal axis; the slope is $g/2$",
+     "correct": true,
+     "feedback": "Correct. When $x = t^2$, we get $s = \\tfrac{g}{2}\\,x$. That is a line, and $g = 2k$."
+    },
+    {
+     "text": "$s^2$ on the vertical axis and $t$ on the horizontal axis",
+     "feedback": "Then $s^2 = \\tfrac{g^2}{4}\\,t^4$, which is not a line."
+    },
+    {
+     "text": "$s$ on the vertical axis and $\\sqrt{t}$ on the horizontal axis",
+     "feedback": "Then $s = \\tfrac{g}{2}\\,x^4$, which is not a line."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** A line results when the quantity on the vertical axis is a multiple of the quantity on the horizontal axis: $y = kx$.",
+    "**Conclusion:** Choose $y = s$ and $x = t^2$. Then $s = \\tfrac{g}{2}\\,x$, the slope is $k = \\tfrac{g}{2}$ and $g = 2k$."
+   ]
+  },
+  {
+   "id": "p-24",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "communication"
+   ],
+   "min": 3,
+   "review": [
+    "fy5-2"
+   ],
+   "figure": "fy5-2/virhe",
+   "nimi": "Support forces of a plank",
+   "kysymys": "A uniform plank rests on two supports. Support 1 is $1.5\\,\\text{m}$ and support 2 is $1.0\\,\\text{m}$ from the centre of the plank, on opposite sides. The figure shows a force diagram drawn by a student. What is wrong in it?",
+   "choices": [
+    {
+     "text": "The support forces $\\overline{N}_1$ and $\\overline{N}_2$ are drawn equally long, although the support nearer the centre carries more.",
+     "correct": true,
+     "feedback": "Correct. From the balance of moments about the centre $N_1 \\cdot 1.5\\,\\text{m} = N_2 \\cdot 1.0\\,\\text{m}$, so $N_2 = 1.5\\,N_1$."
+    },
+    {
+     "text": "The weight $\\overline{G}$ is drawn from the middle of the plank.",
+     "feedback": "The centre of gravity of a uniform plank is at the middle, so the weight is drawn from there. This is correct."
+    },
+    {
+     "text": "The sum of the support forces equals the weight.",
+     "feedback": "This is correct: in the vertical direction $N_1 + N_2 = G$. The error is in how the support forces are shared."
+    },
+    {
+     "text": "A force diagram may not have more than one support force.",
+     "feedback": "Each support gives its own support force. There can be more than one."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** In equilibrium both the sum of the forces and the sum of the moments are zero.",
+    "**Reasoning:** Choose the axis of rotation at the centre. The moment of the weight is zero, so $N_1 \\cdot 1.5\\,\\text{m} = N_2 \\cdot 1.0\\,\\text{m}$ and $N_2 = 1.5\\,N_1$.",
+    "**Conclusion:** The support forces cannot be equal. The nearer support 2 carries more, and the sum is $N_1 + N_2 = G$."
+   ]
+  },
+  {
+   "id": "p-25",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "experiment"
+   ],
+   "min": 3,
+   "review": [
+    "fy1-8",
+    "fy1-3"
+   ],
+   "nimi": "Plan of a pendulum experiment",
+   "kysymys": "A student wants to find out whether the period of a pendulum depends on the length of the pendulum. Which plan is correct?",
+   "choices": [
+    {
+     "text": "Change the length and the mass at the same time and measure the period.",
+     "feedback": "When two variables change at the same time, it is impossible to deduce which one causes the change in the period."
+    },
+    {
+     "text": "Keep the length constant and change the swing angle.",
+     "feedback": "This investigates the effect of the swing angle, not the length. The independent variable is wrong."
+    },
+    {
+     "text": "Change the length, keep the mass and the swing angle constant, and measure the time of several swings at each length.",
+     "correct": true,
+     "feedback": "Correct. Only the length changes, and the time of several swings reduces the uncertainty."
+    },
+    {
+     "text": "Measure the time of one swing once at one length.",
+     "feedback": "One measurement at one length tells nothing about dependence, and it does not estimate the uncertainty."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** Change one variable, keep the others constant, and measure such a long time that the relative uncertainty stays small.",
+    "**Conclusion:** The independent variable is the length, the dependent variable is the period (from many swings), and the mass and the swing angle are controlled variables."
+   ]
+  },
+  {
+   "id": "p-26",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 4,
+   "review": [
+    "fy3-1",
+    "fy1-4"
+   ],
+   "nimi": "Spring constant from a graph",
+   "kysymys": "The extension $x$ of a spring as a function of the force $F$ is a line through the points $(2.0\\,\\text{N};\\ 1.0\\,\\text{cm})$ and $(10.0\\,\\text{N};\\ 5.0\\,\\text{cm})$. Calculate the spring constant $k = \\dfrac{\\Delta F}{\\Delta x}$ in $\\text{N/m}$.",
+   "answer": 200,
+   "unit": "N/m",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 2.0,
+     "feedback": "This is the spring constant in $\\text{N/cm}$. Convert centimetres to metres."
+    },
+    {
+     "value": 0.5,
+     "feedback": "This is the reciprocal $\\Delta x / \\Delta F$ in $\\text{cm/N}$. The spring constant is force per extension."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** two points of the line; asked: the spring constant $k = \\dfrac{\\Delta F}{\\Delta x}$ in $\\text{N/m}$.",
+    "**Conversion:** $\\Delta x = 5.0\\,\\text{cm} - 1.0\\,\\text{cm} = 4.0\\,\\text{cm} = 0.040\\,\\text{m}$ and $\\Delta F = 10.0\\,\\text{N} - 2.0\\,\\text{N} = 8.0\\,\\text{N}$.",
+    "**Substitution:** $k = \\dfrac{8.0\\,\\text{N}}{0.040\\,\\text{m}} = 200\\,\\text{N/m}$.",
+    "**Sanity check:** The spring stretches $1\\,\\text{cm}$ with a force of two newtons, which is typical of a laboratory spring."
+   ]
+  },
+  {
+   "id": "p-27",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "experiment",
+    "communication"
+   ],
+   "min": 3,
+   "review": [
+    "fy3-6"
+   ],
+   "nimi": "Improving the method",
+   "kysymys": "In an experiment heating water, part of the resistor's energy is transferred away through the vessel and the surroundings, and the result is therefore too large. Which change addresses this source of error?",
+   "choices": [
+    {
+     "text": "Repeat the experiment five times and calculate the mean.",
+     "feedback": "Repetition reduces the effect of random error, but the loss is systematic and the mean does not remove it."
+    },
+    {
+     "text": "Use a more accurate stopwatch.",
+     "feedback": "The watch does not affect how much energy is lost. It would only reduce the uncertainty of the time."
+    },
+    {
+     "text": "Add a lid and insulation to the vessel, so that the amount of heat transferred to the surroundings decreases.",
+     "correct": true,
+     "feedback": "Correct. The change addresses the named source of error: the loss decreases, and the calculated $c$ approaches the correct value from above."
+    },
+    {
+     "text": "Write in the report that the error is human.",
+     "feedback": "“Human error” neither names a source nor tells how to reduce it."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** An improvement to the method must address a named source of error, and it must show in the data.",
+    "**Conclusion:** Insulation and a lid reduce the heat loss. The temperature then rises more, the denominator $\\Delta T$ grows and the calculated $c$ decreases towards the correct value."
+   ]
+  },
+  {
+   "id": "p-28",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 4,
+   "review": [
+    "fy4-2"
+   ],
+   "figure": "fy4-2/ex-tv",
+   "nimi": "Distance from a velocity graph",
+   "kysymys": "The figure shows the velocity of a kick scooter as a function of time. Calculate the distance travelled by the scooter over the whole time interval in the figure.",
+   "answer": 22.5,
+   "unit": "m",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 35,
+     "feedback": "You used the final velocity $7.0\\,\\text{m/s}$ for the whole time. The velocity increases, so use the average velocity or the area."
+    },
+    {
+     "value": 5.0,
+     "feedback": "This is the change in velocity $\\Delta v$. The distance is the area between the graph and the time axis."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the graph:** the velocity increases steadily from $2.0\\,\\text{m/s}$ to $7.0\\,\\text{m/s}$ in a time of $5.0\\,\\text{s}$.",
+    "**Principle:** The area between the $(t, v)$ graph and the time axis is the distance travelled. The shape is a right trapezoid: $s = \\dfrac{v_1 + v_2}{2}\\,t$.",
+    "**Substitution:** $s = \\dfrac{2.0\\,\\text{m/s} + 7.0\\,\\text{m/s}}{2} \\cdot 5.0\\,\\text{s} = 22.5\\,\\text{m}$.",
+    "**Sanity check:** The average velocity $4.5\\,\\text{m/s}$ over a time of $5.0\\,\\text{s}$ gives the same distance."
+   ]
+  }
+ ]
+}

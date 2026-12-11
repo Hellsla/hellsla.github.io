@@ -1,0 +1,985 @@
+{
+ "v": 1,
+ "tehtavat": [
+  {
+   "id": "p-1",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-3"
+   ],
+   "nimi": "Kello käy liian nopeasti",
+   "kysymys": "Mittaat saman ajan viisi kertaa. Käyttämäsi kello käy aina vähän liian nopeasti. Millainen virhe se on?",
+   "choices": [
+    {
+     "text": "Systemaattinen virhe: se siirtää kaikkia tuloksia samaan suuntaan.",
+     "correct": true,
+     "feedback": "Oikein. Kello käy joka mittauksessa liian nopeasti. Siksi kaikki tulokset ovat väärin samaan suuntaan."
+    },
+    {
+     "text": "Satunnaisvirhe: keskiarvo poistaa sen.",
+     "feedback": "Satunnaisvirhe vie tuloksia vuoroin toiseen ja vuoroin toiseen suuntaan. Tässä virhe on joka kerta samaan suuntaan, eikä keskiarvo poista sitä."
+    },
+    {
+     "text": "Karkea virhe: yksi tulos poikkeaa muista.",
+     "feedback": "Karkeassa virheessä yksi tulos poikkeaa selvästi muista. Tässä kaikki tulokset ovat yhtä lailla liian suuria tai liian pieniä."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Systemaattinen virhe siirtää jokaista tulosta samaan suuntaan. Satunnaisvirhe hajottaa tuloksia molempiin suuntiin.",
+    "**Päätelmä:** Kellon virhe on joka mittauksessa samanlainen, joten se on systemaattinen. Mittauksen toistaminen ei poista sitä."
+   ]
+  },
+  {
+   "id": "p-2",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-3"
+   ],
+   "nimi": "Keskiarvo",
+   "kysymys": "Mittasit heilahdusajan viisi kertaa: $2{,}42\\,\\text{s}$, $2{,}38\\,\\text{s}$, $2{,}45\\,\\text{s}$, $2{,}39\\,\\text{s}$ ja $2{,}41\\,\\text{s}$. Laske keskiarvo.",
+   "answer": 2.41,
+   "unit": "s",
+   "tolerance": 0.005,
+   "mistakes": [
+    {
+     "value": 12.05,
+     "feedback": "Summasi on oikein. Keskiarvoon tarvitaan vielä jakolasku: jaa summa mittausten lukumäärällä $n = 5$."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** viisi mittaustulosta $x_i$. Kysytään keskiarvo $\\bar{x}$.",
+    "**Periaate:** Toistettujen mittausten paras arvio on keskiarvo $\\bar{x} = \\dfrac{\\sum x_i}{n}$. Merkintä $\\sum x_i$ tarkoittaa kaikkien tulosten summaa.",
+    "**Sijoitus:** $\\bar{x} = \\dfrac{2{,}42 + 2{,}38 + 2{,}45 + 2{,}39 + 2{,}41}{5}\\,\\text{s} = \\dfrac{12{,}05}{5}\\,\\text{s} = 2{,}41\\,\\text{s}$.",
+    "**Järkevyys:** Keskiarvo on pienimmän ja suurimman tuloksen välissä. Niin sen pitääkin olla."
+   ]
+  },
+  {
+   "id": "p-3",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-3"
+   ],
+   "figure": "fy1-3/pendulum-dots",
+   "nimi": "Vaihteluväli kuvasta",
+   "kysymys": "Kuvassa on heilurin kymmenen heilahduksen aika viidessä toistossa. Mikä on suurimman ja pienimmän tuloksen erotus eli vaihteluväli?",
+   "answer": 0.7,
+   "unit": "s",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 0.35,
+     "feedback": "Se on vaihteluvälin puolikas. Tässä kysyttiin koko väliä: suurin tulos miinus pienin tulos."
+    },
+    {
+     "value": 12.9,
+     "feedback": "Se on suurin tulos. Vaihteluväli on suurimman ja pienimmän tuloksen erotus."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** kuvasta luetaan viisi tulosta. Kysytään $t_\\text{max} - t_\\text{min}$.",
+    "**Lukeminen:** pienin tulos on $12{,}2\\,\\text{s}$ ja suurin $12{,}9\\,\\text{s}$.",
+    "**Sijoitus:** $t_\\text{max} - t_\\text{min} = 12{,}9\\,\\text{s} - 12{,}2\\,\\text{s} = 0{,}7\\,\\text{s}$.",
+    "**Järkevyys:** Vaihteluväli on pienempi kuin yksi sekunti, ja kaikki pisteet mahtuvat sen sisään."
+   ]
+  },
+  {
+   "id": "p-4",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-3"
+   ],
+   "nimi": "Suhteellinen epävarmuus",
+   "kysymys": "Pituus on mitattu tulokseen $25{,}0\\,\\text{cm} \\pm 0{,}5\\,\\text{cm}$. Laske suhteellinen epävarmuus prosentteina.",
+   "answer": 2.0,
+   "unit": "%",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 0.02,
+     "feedback": "Suhde $0{,}02$ on oikein, mutta vastaus pyydettiin prosentteina. Kerro luku sadalla."
+    },
+    {
+     "value": 50,
+     "feedback": "Jaoit tuloksen epävarmuudella. Suhteellisessa epävarmuudessa jaetaan toisin päin: epävarmuus jaetaan tuloksella."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** tulos $\\bar{x} = 25{,}0\\,\\text{cm}$ ja epävarmuus $\\Delta x = 0{,}5\\,\\text{cm}$. Kysytään $\\varepsilon$ prosentteina.",
+    "**Periaate:** Suhteellinen epävarmuus kertoo, kuinka suuri osa tuloksesta epävarmuus on: $\\varepsilon = \\dfrac{\\Delta x}{\\bar{x}} \\cdot 100\\,\\%$.",
+    "**Sijoitus:** $\\varepsilon = \\dfrac{0{,}5\\,\\text{cm}}{25{,}0\\,\\text{cm}} \\cdot 100\\,\\% = 2{,}0\\,\\%$.",
+    "**Järkevyys:** Epävarmuus on pieni osa tuloksesta, joten muutaman prosentin luku on järkevä."
+   ]
+  },
+  {
+   "id": "p-5",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-2"
+   ],
+   "nimi": "Merkitsevät numerot",
+   "kysymys": "Kuinka monta merkitsevää numeroa on luvussa $0{,}0450$?",
+   "choices": [
+    {
+     "text": "Kaksi",
+     "feedback": "Lopussa oleva nolla on merkitsevä, koska se kertoo mittauksen tarkkuuden. Merkitseviä ovat $4$, $5$ ja loppunolla."
+    },
+    {
+     "text": "Kolme",
+     "correct": true,
+     "feedback": "Oikein. Merkitseviä ovat $4$, $5$ ja loppunolla. Alussa olevat nollat vain näyttävät, missä desimaalipilkku on."
+    },
+    {
+     "text": "Neljä",
+     "feedback": "Alussa olevat nollat eivät ole merkitseviä. Ne kertovat vain, missä desimaalipilkku on."
+    },
+    {
+     "text": "Viisi",
+     "feedback": "Alussa olevat nollat eivät ole merkitseviä. Luvussa on kolme merkitsevää numeroa."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Merkitseviä ovat kaikki numerot ensimmäisestä nollasta poikkeavasta numerosta alkaen. Myös lopussa olevat nollat ovat merkitseviä.",
+    "**Päätelmä:** Luvussa $0{,}0450$ merkitseviä ovat $4$, $5$ ja $0$. Numeroita on siis kolme."
+   ]
+  },
+  {
+   "id": "p-6",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-2"
+   ],
+   "nimi": "Millimetreistä metreiksi",
+   "kysymys": "Muunna $2{,}5\\,\\text{mm}$ metreiksi.",
+   "answer": 0.0025,
+   "unit": "m",
+   "tolerance": 0.01,
+   "mistakes": [
+    {
+     "value": 0.25,
+     "feedback": "Tämä olisi $2{,}5\\,\\text{mm}$ senttimetreinä. Kun muunnat metreiksi, jaat luvun tuhannella."
+    },
+    {
+     "value": 2500,
+     "feedback": "Kerroit tuhannella. Millimetri on metriä pienempi yksikkö, joten lukuarvon pitää pienentyä."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $2{,}5\\,\\text{mm}$. Kysytään pituus yksikössä $\\text{m}$.",
+    "**Periaate:** Etuliite milli tarkoittaa tuhannesosaa: $1\\,\\text{mm} = 10^{-3}\\,\\text{m}$.",
+    "**Sijoitus:** $2{,}5\\,\\text{mm} = 2{,}5 \\cdot 10^{-3}\\,\\text{m} = 0{,}0025\\,\\text{m}$.",
+    "**Järkevyys:** Muutaman millimetrin pituus on pieni osa metristä. Luvun pitää siis olla paljon pienempi kuin yksi."
+   ]
+  },
+  {
+   "id": "p-7",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-2"
+   ],
+   "nimi": "Kilometrit tunnissa",
+   "kysymys": "Auton nopeus on $36\\,\\text{km/h}$. Anna nopeus yksikössä $\\text{m/s}$.",
+   "answer": 10,
+   "unit": "m/s",
+   "tolerance": 0.01,
+   "mistakes": [
+    {
+     "value": 129.6,
+     "feedback": "Kerroit luvulla $3{,}6$. Kun muunnat yksiköstä $\\text{km/h}$ yksikköön $\\text{m/s}$, jaat luvulla $3{,}6$."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $36\\,\\text{km/h}$. Kysytään nopeus yksikössä $\\text{m/s}$.",
+    "**Periaate:** $1\\,\\text{km} = 1000\\,\\text{m}$ ja $1\\,\\text{h} = 3600\\,\\text{s}$. Siksi $1\\,\\text{km/h} = \\dfrac{1}{3{,}6}\\,\\text{m/s}$.",
+    "**Sijoitus:** $v = \\dfrac{36}{3{,}6}\\,\\text{m/s} = 10\\,\\text{m/s}$.",
+    "**Järkevyys:** Kaupunkinopeus $36\\,\\text{km/h}$ on noin $10\\,\\text{m/s}$. Se on tuttu arvo, joten tulos on järkevä."
+   ]
+  },
+  {
+   "id": "p-8",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-2"
+   ],
+   "nimi": "Millisekunti",
+   "kysymys": "Mikä on yksikön $\\text{ms}$ eli millisekunnin arvo sekunteina?",
+   "choices": [
+    {
+     "text": "$10^{3}\\,\\text{s}$",
+     "feedback": "Tuhat sekuntia olisi kilosekunti. Etuliite milli tarkoittaa tuhannesosaa."
+    },
+    {
+     "text": "$10^{-6}\\,\\text{s}$",
+     "feedback": "Miljoonasosa sekuntia on mikrosekunti. Milli tarkoittaa tuhannesosaa."
+    },
+    {
+     "text": "$10^{-3}\\,\\text{s}$",
+     "correct": true,
+     "feedback": "Oikein. Etuliite milli tarkoittaa tuhannesosaa: $1\\,\\text{ms} = 10^{-3}\\,\\text{s}$."
+    },
+    {
+     "text": "$10^{-1}\\,\\text{s}$",
+     "feedback": "Kymmenesosa sekuntia olisi desisekunti. Milli tarkoittaa tuhannesosaa."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Etuliite milli (m) on kerroin $10^{-3}$.",
+    "**Päätelmä:** $1\\,\\text{ms} = 10^{-3}\\,\\text{s}$."
+   ]
+  },
+  {
+   "id": "p-9",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-2"
+   ],
+   "figure": "fy1-2/ruler-read",
+   "nimi": "Tangon pituus viivaimella",
+   "kysymys": "Kuvassa alumiinitanko on viivaimen vieressä. Mikä on tangon pituus senttimetreinä?",
+   "answer": 11.6,
+   "unit": "cm",
+   "tolerance": 0.005,
+   "mistakes": [
+    {
+     "value": 13.6,
+     "feedback": "Luit vain oikean pään lukeman. Tanko alkaa kohdasta $2{,}0\\,\\text{cm}$. Vähennä siis vasemman pään lukema."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** kuvasta luetaan tangon kummankin pään kohta viivaimella. Kysytään pituus.",
+    "**Periaate:** Tanko ei ala viivaimen nollakohdasta. Pituus on siksi päiden lukemien erotus: $l = x_2 - x_1$.",
+    "**Sijoitus:** $l = 13{,}6\\,\\text{cm} - 2{,}0\\,\\text{cm} = 11{,}6\\,\\text{cm}$.",
+    "**Järkevyys:** Tanko mahtuu viivaimen $15\\,\\text{cm}$:n asteikolle ja on lyhyempi kuin koko asteikko."
+   ]
+  },
+  {
+   "id": "p-10",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-7"
+   ],
+   "figure": "fy1-7/cylinders-read",
+   "nimi": "Tilavuus mittalasista",
+   "kysymys": "Kuvassa on mittalasi ennen metallikappaleen upottamista veteen ja sen jälkeen. Mikä on kappaleen tilavuus yksikössä $\\text{cm}^3$?",
+   "answer": 10,
+   "unit": "cm³",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 50,
+     "feedback": "Luit vain lopputilavuuden. Kappaleen tilavuus on veden pinnan nousu eli lopputilavuus miinus alkutilavuus."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** veden pinta ennen upottamista ja sen jälkeen. Kysytään kappaleen tilavuus.",
+    "**Periaate:** Upotettu kappale syrjäyttää eli työntää pois oman tilavuutensa verran vettä. Siksi $V = V_2 - V_1$. Lisäksi $1\\,\\text{ml} = 1\\,\\text{cm}^3$.",
+    "**Sijoitus:** $V = 50\\,\\text{ml} - 40\\,\\text{ml} = 10\\,\\text{ml} = 10\\,\\text{cm}^3$.",
+    "**Järkevyys:** Kappaleen tilavuus ei voi olla suurempi kuin veden nousu mittalasissa."
+   ]
+  },
+  {
+   "id": "p-11",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "graph"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-4"
+   ],
+   "figure": "fy1-4/pick-polyline",
+   "nimi": "Murtoviiva",
+   "kysymys": "Kuvassa kuusi mittauspistettä on yhdistetty murtoviivalla eli useasta suorasta osasta tehdyllä viivalla. Mallin mukaan suureiden pitäisi riippua toisistaan lineaarisesti. Miksi murtoviiva ei ole oikea tapa esittää mittausta?",
+   "choices": [
+    {
+     "text": "Pisteiden lomaan sovitetaan yksi suora, koska pisteiden poikkeamat suorasta johtuvat mittausvirheistä.",
+     "correct": true,
+     "feedback": "Oikein. Kun malli on lineaarinen, pisteiden lomaan sovitetaan yksi suora. Murtoviiva seuraisi myös mittausvirheitä."
+    },
+    {
+     "text": "Pisteet pitäisi yhdistää kaarella.",
+     "feedback": "Kaari seuraisi mittausvirheitä yhtä lailla kuin murtoviiva. Lineaariselle mallille sovitetaan suora."
+    },
+    {
+     "text": "Murtoviiva on oikea, koska se kulkee jokaisen pisteen kautta.",
+     "feedback": "Mittauspisteet ovat hajallaan virheiden takia. Viiva ei ole parempi siksi, että se kulkee jokaisen pisteen kautta."
+    },
+    {
+     "text": "Murtoviiva on oikea, kun akseleilla on suureet ja yksiköt.",
+     "feedback": "Akseleille tarvitaan suureet ja yksiköt, mutta ne eivät tee murtoviivasta sopivaa sovitusta."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Lineaarisessa mallissa mittauspisteiden lomaan sovitetaan yksi suora. Se kuvaa koko aineistoa.",
+    "**Päätelmä:** Murtoviiva kulkee jokaisen pisteen kautta, joten se seuraa myös mittausvirheiden vaihtelua. Suora tasoittaa vaihtelun."
+   ]
+  },
+  {
+   "id": "p-12",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "graph"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-4"
+   ],
+   "figure": "fy1-4/pick-centre",
+   "nimi": "Suora pisteiden lomaan",
+   "kysymys": "Kuvassa suora kulkee kuuden mittauspisteen joukon keskeltä. Pisteitä on suoran molemmilla puolilla. Onko suora kelvollinen sovitus, vaikka se ei kulje yhdenkään mittauspisteen kautta?",
+   "choices": [
+    {
+     "text": "Ei, suoran pitää kulkea ainakin kahden mittauspisteen kautta.",
+     "feedback": "Sovitettu suora ei ole pisteiden yhdysviiva. Se kulkee pisteiden lomassa, eikä sen tarvitse osua yhteenkään pisteeseen."
+    },
+    {
+     "text": "On: suora sovitetaan pisteiden lomaan, eikä sen tarvitse kulkea yhdenkään mittauspisteen kautta.",
+     "correct": true,
+     "feedback": "Oikein. Hyvä sovitus kulkee pisteiden lomassa niin, että pisteitä on sen molemmilla puolilla."
+    },
+    {
+     "text": "Ei, suoran pitää aina kulkea origon kautta.",
+     "feedback": "Suoran pitää kulkea origon kautta vain, jos malli sitä vaatii. Sovitus tehdään aineiston mukaan."
+    },
+    {
+     "text": "Ei, suoran pitää kulkea ensimmäisen ja viimeisen pisteen kautta.",
+     "feedback": "Ensimmäinen ja viimeinen piste ovat mittauspisteitä muiden joukossa. Niiden virhe vääristäisi suoraa. Suora sovitetaan koko aineistoon."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Sovitettu suora kuvaa koko aineistoa. Sen molemmilla puolilla on suunnilleen yhtä paljon pisteitä.",
+    "**Päätelmä:** Kuvan suora kulkee pisteiden joukon keskeltä, joten se on kelvollinen sovitus."
+   ]
+  },
+  {
+   "id": "p-13",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "graph"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-4"
+   ],
+   "nimi": "Kulmakertoimen yksikkö",
+   "kysymys": "Kuvaajan pystyakselilla on matka $s$ yksikössä $\\text{m}$ ja vaaka-akselilla aika $t$ yksikössä $\\text{s}$. Mikä on suoran kulmakertoimen yksikkö?",
+   "choices": [
+    {
+     "text": "$\\text{s/m}$",
+     "feedback": "Tämä olisi käänteinen suhde. Kulmakerroin on pystyakselin muutos jaettuna vaaka-akselin muutoksella."
+    },
+    {
+     "text": "$\\text{m/s}$",
+     "correct": true,
+     "feedback": "Oikein. $k = \\dfrac{\\Delta s}{\\Delta t}$, joten yksikkö on $\\text{m/s}$ ja kulmakerroin on nopeus."
+    },
+    {
+     "text": "$\\text{m} \\cdot \\text{s}$",
+     "feedback": "Tulon yksikkö saataisiin kertomalla. Kulmakerroin on kuitenkin jakolasku."
+    },
+    {
+     "text": "$\\text{m}$",
+     "feedback": "Kulmakertoimen yksikkö on pystyakselin yksikkö jaettuna vaaka-akselin yksiköllä. Se ei ole pelkkä pystyakselin yksikkö."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** $k = \\dfrac{\\Delta y}{\\Delta x}$. Yksikkö on siis pystyakselin yksikkö jaettuna vaaka-akselin yksiköllä.",
+    "**Päätelmä:** $[k] = \\dfrac{\\text{m}}{\\text{s}}$."
+   ]
+  },
+  {
+   "id": "p-14",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-4"
+   ],
+   "nimi": "Kulmakerroin kahdesta pisteestä",
+   "kysymys": "Sovitettu suora kulkee pisteiden $(2{,}0\\,\\text{s};\\ 1{,}5\\,\\text{m})$ ja $(8{,}0\\,\\text{s};\\ 4{,}5\\,\\text{m})$ kautta. Laske suoran kulmakerroin.",
+   "answer": 0.5,
+   "unit": "m/s",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 2.0,
+     "feedback": "Jaoit väärin päin. Kulmakerroin on $\\Delta s / \\Delta t$ eli matkan muutos jaettuna ajan muutoksella."
+    },
+    {
+     "value": 0.5625,
+     "feedback": "Jaoit pelkän pisteen $s$ ajalla $t$. Kulmakerroin lasketaan pisteiden erotuksista, koska suora ei kulje origon kautta."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** suoran kaksi pistettä, jotka ovat kaukana toisistaan. Kysytään $k$.",
+    "**Periaate:** $k = \\dfrac{\\Delta s}{\\Delta t}$. Muutokset lasketaan kahden pisteen erotuksina.",
+    "**Sijoitus:** $k = \\dfrac{4{,}5\\,\\text{m} - 1{,}5\\,\\text{m}}{8{,}0\\,\\text{s} - 2{,}0\\,\\text{s}} = \\dfrac{3{,}0\\,\\text{m}}{6{,}0\\,\\text{s}} = 0{,}50\\,\\text{m/s}$.",
+    "**Järkevyys:** Yksikkö $\\text{m/s}$ on nopeuden yksikkö. Arvo on kävelyvauhdin luokkaa."
+   ]
+  },
+  {
+   "id": "p-15",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-4"
+   ],
+   "nimi": "Vakiotermi",
+   "kysymys": "Suoran yhtälö on $y = kx + b$. Mitä vakiotermi $b$ kertoo?",
+   "choices": [
+    {
+     "text": "Suoran jyrkkyyden.",
+     "feedback": "Jyrkkyyttä kuvaa kulmakerroin $k$, ei vakiotermi."
+    },
+    {
+     "text": "Suoran ja vaaka-akselin leikkauskohdan.",
+     "feedback": "Vaaka-akselin leikkauskohta saadaan, kun $y = 0$. Vakiotermi liittyy pystyakseliin."
+    },
+    {
+     "text": "Arvon $y$, kun $x = 0$, eli suoran ja pystyakselin leikkauskohdan.",
+     "correct": true,
+     "feedback": "Oikein. Kun $x = 0$, saadaan $y = b$."
+    },
+    {
+     "text": "Mittausten epävarmuuden.",
+     "feedback": "Epävarmuutta kuvataan merkinnällä $\\Delta x$. Vakiotermi on suoran yhtälön osa."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Sijoita yhtälöön $x = 0$.",
+    "**Päätelmä:** $y = k \\cdot 0 + b = b$. Siksi $b$ on suoran ja pystyakselin leikkauskohta."
+   ]
+  },
+  {
+   "id": "p-16",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-3"
+   ],
+   "nimi": "Mitä toisto poistaa",
+   "kysymys": "Mittaat saman suureen monta kertaa ja lasket keskiarvon. Mitä keskiarvo saa aikaan?",
+   "choices": [
+    {
+     "text": "Se poistaa kaikki virheet.",
+     "feedback": "Toisto ei poista kaikkia virheitä. Systemaattinen virhe jää keskiarvoon."
+    },
+    {
+     "text": "Se pienentää satunnaisvirheen vaikutusta, mutta ei poista systemaattista virhettä.",
+     "correct": true,
+     "feedback": "Oikein. Satunnaiset poikkeamat vaimenevat eli pienenevät keskiarvossa, mutta samansuuntainen virhe jää."
+    },
+    {
+     "text": "Se poistaa systemaattisen virheen mutta ei satunnaisvirhettä.",
+     "feedback": "Asia on päinvastoin. Systemaattinen virhe on joka mittauksessa sama, joten keskiarvo ei poista sitä."
+    },
+    {
+     "text": "Se ei muuta tulosta mitenkään.",
+     "feedback": "Keskiarvo vaimentaa satunnaisvirheen vaikutusta, joten se parantaa tulosta."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Satunnaiset poikkeamat ovat vuoroin positiivisia ja vuoroin negatiivisia. Siksi ne kumoavat toisensa osittain keskiarvossa.",
+    "**Päätelmä:** Systemaattinen virhe on joka mittauksessa samaan suuntaan, joten keskiarvokin on sen verran pielessä."
+   ]
+  },
+  {
+   "id": "p-17",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-3"
+   ],
+   "nimi": "Vaa'an nollakohta",
+   "kysymys": "Keittiövaaka näyttää tyhjänä $1{,}2\\,\\text{g}$. Kun vaa'alle laitetaan rautakappale, vaaka näyttää $48{,}7\\,\\text{g}$. Laske kappaleen massa.",
+   "answer": 47.5,
+   "unit": "g",
+   "tolerance": 0.005,
+   "mistakes": [
+    {
+     "value": 48.7,
+     "feedback": "Se on vaa'an lukema. Siihen sisältyy tyhjän vaa'an virhe, joten vähennä nollalukema."
+    },
+    {
+     "value": 49.9,
+     "feedback": "Lisäsit nollalukeman. Vaaka näytti tyhjänä liikaa, joten nollalukema pitää vähentää."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** nollalukema $1{,}2\\,\\text{g}$ ja lukema kappaleen kanssa $48{,}7\\,\\text{g}$. Kysytään kappaleen massa.",
+    "**Periaate:** Vaa'an nollakohta on väärin, mikä on systemaattinen virhe. Virhe korjataan vähentämällä nollalukema lukemasta: $m = m_\\text{lukema} - m_0$.",
+    "**Sijoitus:** $m = 48{,}7\\,\\text{g} - 1{,}2\\,\\text{g} = 47{,}5\\,\\text{g}$.",
+    "**Järkevyys:** Korjattu massa on pienempi kuin lukema, koska vaaka näytti tyhjänäkin liikaa."
+   ]
+  },
+  {
+   "id": "p-18",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-2",
+    "fy1-3"
+   ],
+   "nimi": "Tuloksen ilmoittaminen",
+   "kysymys": "Keskiarvo on $4{,}3127\\,\\text{m/s}$ ja epävarmuus $0{,}0647\\,\\text{m/s}$. Miten tulos ilmoitetaan oikein?",
+   "choices": [
+    {
+     "text": "$4{,}3127 \\pm 0{,}0647\\,\\text{m/s}$",
+     "feedback": "Tässä on jätetty laskimen kaikki numerot. Epävarmuus pyöristetään yhteen merkitsevään numeroon, ja tulos pyöristetään samaan desimaaliin."
+    },
+    {
+     "text": "$4{,}3 \\pm 0{,}06\\,\\text{m/s}$",
+     "feedback": "Tulos on pyöristetty karkeammin kuin epävarmuus. Molemmat ilmoitetaan samalla desimaalilla."
+    },
+    {
+     "text": "$4{,}31 \\pm 0{,}0647\\,\\text{m/s}$",
+     "feedback": "Epävarmuus pitää pyöristää yhteen merkitsevään numeroon eli arvoon $0{,}06$."
+    },
+    {
+     "text": "$4{,}31 \\pm 0{,}06\\,\\text{m/s}$",
+     "correct": true,
+     "feedback": "Oikein. Epävarmuudessa on yksi merkitsevä numero ($0{,}06$), ja tulos on pyöristetty samaan desimaaliin ($4{,}31$)."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Epävarmuus pyöristetään yhteen merkitsevään numeroon (kahteen, jos ensimmäinen numero on yksi). Tulos pyöristetään samaan desimaaliin.",
+    "**Päätelmä:** $0{,}0647 \\to 0{,}06$, joten tulos pyöristetään sadasosiin: $4{,}3127 \\to 4{,}31$. Tulos on $4{,}31 \\pm 0{,}06\\,\\text{m/s}$."
+   ]
+  },
+  {
+   "id": "p-19",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 3,
+   "review": [
+    "fy1-3"
+   ],
+   "nimi": "Pituuden suhteellinen epävarmuus",
+   "kysymys": "Mittasit kappaleen pituuden neljä kertaa: $20{,}4\\,\\text{cm}$, $20{,}8\\,\\text{cm}$, $20{,}6\\,\\text{cm}$ ja $20{,}2\\,\\text{cm}$. Laske tuloksen suhteellinen epävarmuus prosentteina.",
+   "answer": 1.5,
+   "unit": "%",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 2.9,
+     "feedback": "Käytit koko vaihteluväliä. Epävarmuus on vaihteluvälin puolikas eli $0{,}3\\,\\text{cm}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** neljä pituutta. Kysytään suhteellinen epävarmuus $\\varepsilon$ prosentteina.",
+    "**Periaate:** Paras arvio on keskiarvo $\\bar{x}$. Epävarmuus on vaihteluvälin puolikas $\\Delta x = \\dfrac{x_\\text{max} - x_\\text{min}}{2}$. Suhteellinen epävarmuus on $\\varepsilon = \\dfrac{\\Delta x}{\\bar{x}} \\cdot 100\\,\\%$.",
+    "**Välitulokset:** $\\bar{x} = \\dfrac{20{,}4 + 20{,}8 + 20{,}6 + 20{,}2}{4}\\,\\text{cm} = 20{,}5\\,\\text{cm}$ ja $\\Delta x = \\dfrac{20{,}8\\,\\text{cm} - 20{,}2\\,\\text{cm}}{2} = 0{,}3\\,\\text{cm}$.",
+    "**Sijoitus:** $\\varepsilon = \\dfrac{0{,}3\\,\\text{cm}}{20{,}5\\,\\text{cm}} \\cdot 100\\,\\% = 1{,}5\\,\\%$.",
+    "**Järkevyys:** Epävarmuus on pieni osa tuloksesta. Kaksi merkitsevää numeroa vastaa lähtötietojen tarkkuutta."
+   ]
+  },
+  {
+   "id": "p-20",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "math"
+   ],
+   "min": 3,
+   "review": [
+    "fy1-3"
+   ],
+   "figure": "fy1-3/pendulum-dots",
+   "nimi": "Tulos viidestä toistosta",
+   "kysymys": "Kuvassa on heilurin kymmenen heilahduksen aika viidessä toistossa. Tulos ilmoitetaan muodossa keskiarvo $\\pm$ vaihteluvälin puolikas. Mikä tulos on kirjoitettu oikein?",
+   "choices": [
+    {
+     "text": "$12{,}56 \\pm 0{,}35\\,\\text{s}$",
+     "feedback": "Laskettu oikein, mutta epävarmuutta ei ole pyöristetty yhteen merkitsevään numeroon, eikä tulosta ole pyöristetty samaan desimaaliin."
+    },
+    {
+     "text": "$12{,}6 \\pm 0{,}7\\,\\text{s}$",
+     "feedback": "Käytit koko vaihteluväliä. Epävarmuus on vaihteluvälin puolikas."
+    },
+    {
+     "text": "$12{,}6 \\pm 0{,}4\\,\\text{s}$",
+     "correct": true,
+     "feedback": "Oikein. Keskiarvo on $12{,}56\\,\\text{s}$ ja vaihteluvälin puolikas $0{,}35\\,\\text{s}$. Epävarmuus pyöristetään arvoon $0{,}4\\,\\text{s}$, ja tulos pyöristetään samaan desimaaliin."
+    },
+    {
+     "text": "$13 \\pm 0{,}4\\,\\text{s}$",
+     "feedback": "Tulos on pyöristetty karkeammin kuin epävarmuus. Molemmat ilmoitetaan samalla desimaalilla."
+    }
+   ],
+   "ratkaisu": [
+    "**Lukeminen:** tulokset ovat $12{,}2\\,\\text{s}$, $12{,}4\\,\\text{s}$, $12{,}6\\,\\text{s}$, $12{,}7\\,\\text{s}$ ja $12{,}9\\,\\text{s}$.",
+    "**Periaate:** $\\bar{t} = \\dfrac{\\sum t_i}{n}$ ja $\\Delta t = \\dfrac{t_\\text{max} - t_\\text{min}}{2}$. Epävarmuus pyöristetään yhteen merkitsevään numeroon, ja tulos pyöristetään samaan desimaaliin.",
+    "**Sijoitus:** $\\bar{t} = \\dfrac{62{,}8\\,\\text{s}}{5} = 12{,}56\\,\\text{s}$ ja $\\Delta t = \\dfrac{12{,}9\\,\\text{s} - 12{,}2\\,\\text{s}}{2} = 0{,}35\\,\\text{s} \\approx 0{,}4\\,\\text{s}$.",
+    "**Vastaus:** $t = 12{,}6 \\pm 0{,}4\\,\\text{s}$."
+   ]
+  },
+  {
+   "id": "p-21",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 3,
+   "review": [
+    "fy1-7"
+   ],
+   "figure": "fy1-7/cylinders-read",
+   "nimi": "Tiheys mittalasin tuloksesta",
+   "kysymys": "Kuvan metallikappaleen massa on $79\\,\\text{g}$. Laske kappaleen tiheys yksikössä $\\text{kg/m}^3$.",
+   "answer": 7900,
+   "unit": "kg/m³",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 7.9,
+     "feedback": "Tämä on tiheys yksikössä $\\text{g/cm}^3$. Muunna se: $1\\,\\text{g/cm}^3 = 1000\\,\\text{kg/m}^3$."
+    },
+    {
+     "value": 79,
+     "feedback": "Jaoit massan grammoina tilavuudella $\\text{ml}$ ottamatta huomioon veden pinnan nousua. Tilavuus on lopputilavuus miinus alkutilavuus."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** massa $m = 79\\,\\text{g}$ ja tilavuus mittalasin lukemista. Kysytään tiheys $\\rho$ yksikössä $\\text{kg/m}^3$.",
+    "**Periaate:** $\\rho = \\dfrac{m}{V}$. Tilavuus on veden nousu: $V = 50\\,\\text{ml} - 40\\,\\text{ml} = 10\\,\\text{cm}^3$.",
+    "**Muunnokset:** $m = 79\\,\\text{g} = 0{,}079\\,\\text{kg}$ ja $V = 10\\,\\text{cm}^3 = 1{,}0 \\cdot 10^{-5}\\,\\text{m}^3$.",
+    "**Sijoitus:** $\\rho = \\dfrac{0{,}079\\,\\text{kg}}{1{,}0 \\cdot 10^{-5}\\,\\text{m}^3} = 7{,}9 \\cdot 10^{3}\\,\\text{kg/m}^3$.",
+    "**Järkevyys:** Tiheys on lähellä raudan tiheyttä, joten arvo on metallille järkevä."
+   ]
+  },
+  {
+   "id": "p-22",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 3,
+   "review": [
+    "fy1-7"
+   ],
+   "figure": "fy1-7/gold-bar",
+   "nimi": "Kultaharkon massa",
+   "kysymys": "Kuvan kultaharkon mitat ovat $10{,}0\\,\\text{cm}$, $5{,}0\\,\\text{cm}$ ja $2{,}0\\,\\text{cm}$. Kullan tiheys on $19{,}3\\,\\text{g/cm}^3$. Laske harkon massa kilogrammoina.",
+   "answer": 1.93,
+   "unit": "kg",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 1930,
+     "feedback": "Tämä on massa grammoina. Kysyttiin kilogrammoja, joten jaa luku tuhannella."
+    },
+    {
+     "value": 193,
+     "feedback": "Käytit tilavuutena arvoa $10\\,\\text{cm}^3$. Tilavuus on kolmen särmän eli reunan pituuden tulo."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** harkon särmät eli reunat ja tiheys $\\rho = 19{,}3\\,\\text{g/cm}^3$. Kysytään massa $m$ yksikössä $\\text{kg}$.",
+    "**Periaate:** $m = \\rho V$. Suorakulmaisen särmiön eli laatikon muotoisen kappaleen tilavuus on $V = abc$.",
+    "**Sijoitus:** $V = 10{,}0\\,\\text{cm} \\cdot 5{,}0\\,\\text{cm} \\cdot 2{,}0\\,\\text{cm} = 100\\,\\text{cm}^3$ ja $m = 19{,}3\\,\\text{g/cm}^3 \\cdot 100\\,\\text{cm}^3 = 1930\\,\\text{g} = 1{,}93\\,\\text{kg}$.",
+    "**Järkevyys:** Kulta on hyvin tiheää, joten kämmenen kokoinen harkko painaa noin kaksi kilogrammaa."
+   ]
+  },
+  {
+   "id": "p-23",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "graph"
+   ],
+   "min": 4,
+   "review": [
+    "fy1-4"
+   ],
+   "figure": "fy1-4/scatter-points",
+   "nimi": "Ekstrapolointi kärryn matkasta",
+   "kysymys": "Kuvassa on kärryn kulkema matka ajan funktiona hetkillä $1\\,\\text{s}\\ldots6\\,\\text{s}$. Pisteet ovat likimain suoralla, joka kulkee origon kautta. Mikä on järkevä arvio matkalle hetkellä $9\\,\\text{s}$, jos liike jatkuu samanlaisena?",
+   "choices": [
+    {
+     "text": "Noin $2{,}9\\,\\text{m}$",
+     "feedback": "Tämä on viimeisen mittauspisteen arvo hetkellä $6\\,\\text{s}$. Suoraa pitää jatkaa hetkeen $9\\,\\text{s}$."
+    },
+    {
+     "text": "Noin $4{,}4\\,\\text{m}$",
+     "correct": true,
+     "feedback": "Oikein. Suoran kulmakerroin on noin $0{,}48\\,\\text{m/s}$, joten matka hetkellä $9\\,\\text{s}$ on noin $4{,}4\\,\\text{m}$."
+    },
+    {
+     "text": "Noin $6{,}5\\,\\text{m}$",
+     "feedback": "Tämä vastaisi kulmakerrointa noin $0{,}7\\,\\text{m/s}$. Se on jyrkempi kuin pisteisiin sovitettu suora."
+    },
+    {
+     "text": "Noin $9\\,\\text{m}$",
+     "feedback": "Tämä vastaisi nopeutta $1\\,\\text{m/s}$. Pisteiden mukaan nopeus on noin puolet siitä."
+    }
+   ],
+   "ratkaisu": [
+    "**Lukeminen:** suoran kulmakerroin saadaan kohdista, jotka ovat kaukana toisistaan: $k \\approx \\dfrac{2{,}9\\,\\text{m} - 0{,}6\\,\\text{m}}{6\\,\\text{s} - 1\\,\\text{s}} \\approx 0{,}46\\,\\text{m/s}$. Pisteisiin sovitetun suoran kulmakerroin on noin $0{,}48\\,\\text{m/s}$.",
+    "**Sijoitus:** $s(9\\,\\text{s}) \\approx 0{,}48\\,\\text{m/s} \\cdot 9\\,\\text{s} \\approx 4{,}4\\,\\text{m}$.",
+    "**Huomio:** Tulos on mallin ennuste mitatun alueen ulkopuolelle. Se pätee vain, jos liike todella jatkuu samanlaisena."
+   ]
+  },
+  {
+   "id": "p-24",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 4,
+   "review": [
+    "fy1-4"
+   ],
+   "nimi": "Veden lämpenemisnopeus",
+   "kysymys": "Veden lämpötila nousee sovitetun suoran mukaan. Suora kulkee pisteiden $(1{,}0\\,\\text{min};\\ 25\\,{}^\\circ\\text{C})$ ja $(5{,}0\\,\\text{min};\\ 49\\,{}^\\circ\\text{C})$ kautta. Laske lämpenemisnopeus yksikössä $^\\circ\\text{C/s}$.",
+   "answer": 0.1,
+   "unit": "°C/s",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 6.0,
+     "feedback": "Tämä on lämpenemisnopeus yksikössä ${}^\\circ\\text{C/min}$. Muunna minuutti sekunneiksi: jaa luku luvulla $60$."
+    },
+    {
+     "value": 1440,
+     "feedback": "Kerroit sekunneilla. Minuutti on pitempi aikayksikkö kuin sekunti, joten nopeus sekunteina on pienempi."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** suoran kaksi pistettä. Kysytään kulmakerroin $k = \\dfrac{\\Delta \\theta}{\\Delta t}$ yksikössä ${}^\\circ\\text{C/s}$.",
+    "**Periaate:** Kulmakerroin on pystyakselin muutos jaettuna vaaka-akselin muutoksella. Aika muunnetaan sekunneiksi: $\\Delta t = 4{,}0\\,\\text{min} = 240\\,\\text{s}$.",
+    "**Sijoitus:** $k = \\dfrac{49\\,{}^\\circ\\text{C} - 25\\,{}^\\circ\\text{C}}{240\\,\\text{s}} = \\dfrac{24\\,{}^\\circ\\text{C}}{240\\,\\text{s}} = 0{,}10\\,{}^\\circ\\text{C/s}$.",
+    "**Järkevyys:** Minuutissa lämpötila nousee $6{,}0\\,{}^\\circ\\text{C}$. Sekunnissa se nousee kuudeskymmenesosan siitä eli $0{,}10\\,{}^\\circ\\text{C}$."
+   ]
+  },
+  {
+   "id": "p-25",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 5,
+   "review": [
+    "fy1-4",
+    "fy1-6"
+   ],
+   "nimi": "Putoamiskiihtyvyys linearisoinnista",
+   "kysymys": "Heilurin jaksonaika on $T = 2\\pi\\sqrt{L/g}$, joten $T^2 = \\dfrac{4\\pi^2}{g}\\,L$. Kun piirretään $T^2$ pituuden $L$ funktiona, mittauspisteet ovat suoralla, jonka kulmakerroin on $4{,}03\\,\\text{s}^2/\\text{m}$. Laske putoamiskiihtyvyys $g$.",
+   "answer": 9.8,
+   "unit": "m/s²",
+   "tolerance": 0.01,
+   "mistakes": [
+    {
+     "value": 0.102,
+     "feedback": "Jaoit kulmakertoimen luvulla $4\\pi^2$. Kulmakerroin on $4\\pi^2/g$, joten $g = 4\\pi^2/k$."
+    },
+    {
+     "value": 39.5,
+     "feedback": "Tämä on $4\\pi^2$. Jaa se vielä kulmakertoimella."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** kulmakerroin $k = 4{,}03\\,\\text{s}^2/\\text{m}$. Kysytään $g$.",
+    "**Periaate:** Suoran $T^2 = kL$ kulmakerroin on $k = \\dfrac{4\\pi^2}{g}$. Ratkaistaan $g$: $g = \\dfrac{4\\pi^2}{k}$.",
+    "**Sijoitus:** $g = \\dfrac{4\\pi^2}{4{,}03\\,\\text{s}^2/\\text{m}} = \\dfrac{39{,}48}{4{,}03}\\,\\text{m/s}^2 = 9{,}80\\,\\text{m/s}^2$.",
+    "**Järkevyys:** Tulos on lähellä tunnettua arvoa $9{,}81\\,\\text{m/s}^2$, joten linearisointi on tehty oikein."
+   ]
+  },
+  {
+   "id": "p-26",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "graph"
+   ],
+   "min": 3,
+   "review": [
+    "fy1-4",
+    "fy3-9"
+   ],
+   "nimi": "Käänteinen verrannollisuus suoraksi",
+   "kysymys": "Kaasun paine $p$ on kääntäen verrannollinen tilavuuteen $V$, eli $p = a/V$. Mitkä suureet kannattaa piirtää akseleille, jotta mittauspisteet ovat suoralla?",
+   "choices": [
+    {
+     "text": "$p$ pystyakselille ja $V$ vaaka-akselille",
+     "feedback": "Kuvaaja olisi käyrä, koska $p = a/V$ ei ole suora. Suoran saamiseksi toista akselia pitää muuttaa."
+    },
+    {
+     "text": "$p$ pystyakselille ja $1/V$ vaaka-akselille",
+     "correct": true,
+     "feedback": "Oikein. Kun $x = 1/V$, saadaan $p = a\\,x$. Se on suora, joka kulkee origon kautta. Kulmakerroin on $a$."
+    },
+    {
+     "text": "$p$ pystyakselille ja $V^2$ vaaka-akselille",
+     "feedback": "Silloin saataisiin $p = a/\\sqrt{x}$, joka ei ole suora."
+    },
+    {
+     "text": "$p$ pystyakselille ja $\\sqrt{V}$ vaaka-akselille",
+     "feedback": "Silloin saataisiin $p = a/x^2$, joka ei ole suora."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Suora syntyy, kun pystyakselin suure on vaaka-akselin suureen kerrannainen: $y = kx$.",
+    "**Päätelmä:** Valitaan $y = p$ ja $x = 1/V$. Silloin $p = a \\cdot \\dfrac{1}{V} = a\\,x$, ja kulmakerroin on $k = a$."
+   ]
+  },
+  {
+   "id": "p-27",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "experiment"
+   ],
+   "min": 3,
+   "review": [
+    "fy1-3"
+   ],
+   "figure": "fy1-3/paper-stack",
+   "nimi": "Paperin paksuus pinosta",
+   "kysymys": "Kuvassa on pino kopiopaperia ja viivain. Yhden arkin paksuus on noin $0{,}1\\,\\text{mm}$, mutta viivaimen asteikkoväli on $1\\,\\text{mm}$. Miten arkin paksuus kannattaa mitata?",
+   "choices": [
+    {
+     "text": "Mitataan koko pinon korkeus ja jaetaan se arkkien lukumäärällä.",
+     "correct": true,
+     "feedback": "Oikein. Mitattava suure on suuri, joten viivaimen epävarmuuden suhteellinen osuus on pieni. Kun korkeus jaetaan arkkien lukumäärällä, saadaan yhden arkin paksuus."
+    },
+    {
+     "text": "Mitataan yksi arkki viivaimella mahdollisimman huolellisesti.",
+     "feedback": "Viivaimen epävarmuus on noin $0{,}5\\,\\text{mm}$. Se on moninkertainen arkin paksuuteen verrattuna. Yhden arkin mittaus ei onnistu."
+    },
+    {
+     "text": "Mitataan yksi arkki viidesti ja lasketaan keskiarvo.",
+     "feedback": "Toisto ei auta, jos asteikkoväli on suurempi kuin mitattava suure. Epävarmuus ei pienene toistolla vaan sillä, että mitattava suure on suurempi."
+    },
+    {
+     "text": "Käytetään pehmeää viivainta, koska se painuu arkkien väliin.",
+     "feedback": "Viivaimen pehmeys ei tee mittauksesta tarkempaa."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Mittausalue valitaan niin suureksi, että suhteellinen epävarmuus $\\varepsilon = \\dfrac{\\Delta x}{\\bar{x}}$ jää pieneksi.",
+    "**Päätelmä:** Yhden arkin paksuus ($\\approx 0{,}1\\,\\text{mm}$) on pienempi kuin viivaimen epävarmuus ($\\approx 0{,}5\\,\\text{mm}$). Siksi mitataan esimerkiksi $500$ arkin pino ja jaetaan korkeus luvulla $500$.",
+    "**Huomio:** Menetelmä toimii, jos kaikki arkit ovat yhtä paksuja."
+   ]
+  },
+  {
+   "id": "p-28",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "math"
+   ],
+   "min": 3,
+   "review": [
+    "fy1-2"
+   ],
+   "nimi": "Tilavuus oikein pyöristettynä",
+   "kysymys": "Laatikon mitat ovat $12{,}0\\,\\text{cm}$, $5{,}0\\,\\text{cm}$ ja $3{,}2\\,\\text{cm}$. Mikä on laatikon tilavuus oikein pyöristettynä?",
+   "choices": [
+    {
+     "text": "$192\\,\\text{cm}^3$",
+     "feedback": "Laskin antaa $192$, mutta tulosta ei saa ilmoittaa tarkemmin kuin epätarkin lähtötieto. Mitoissa $5{,}0$ ja $3{,}2$ on kaksi merkitsevää numeroa."
+    },
+    {
+     "text": "$1{,}9 \\cdot 10^{2}\\,\\text{cm}^3$",
+     "correct": true,
+     "feedback": "Oikein. Epätarkimmissa mitoissa on kaksi merkitsevää numeroa, joten tulokseen jää kaksi: $192 \\to 1{,}9 \\cdot 10^{2}$."
+    },
+    {
+     "text": "$2 \\cdot 10^{2}\\,\\text{cm}^3$",
+     "feedback": "Tämä on pyöristetty yhteen merkitsevään numeroon. Lähtötiedoissa on vähintään kaksi."
+    },
+    {
+     "text": "$192{,}0\\,\\text{cm}^3$",
+     "feedback": "Tässä on neljä merkitsevää numeroa, vaikka lähtötiedoissa on vain kaksi."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** kolme mittaa, joissa on kaksi tai kolme merkitsevää numeroa. Kysytään tilavuus.",
+    "**Periaate:** Tulo ilmoitetaan yhtä monella merkitsevällä numerolla kuin epätarkin lähtötieto. Särmiön tilavuus on $V = abc$.",
+    "**Sijoitus:** $V = 12{,}0\\,\\text{cm} \\cdot 5{,}0\\,\\text{cm} \\cdot 3{,}2\\,\\text{cm} = 192\\,\\text{cm}^3$. Epätarkimmissa mitoissa on kaksi merkitsevää numeroa, joten $V \\approx 1{,}9 \\cdot 10^{2}\\,\\text{cm}^3$.",
+    "**Järkevyys:** Pyöristetty arvo on lähellä laskimen tulosta. Se näyttää vain sen tarkkuuden, jonka mitat takaavat."
+   ]
+  }
+ ]
+}
