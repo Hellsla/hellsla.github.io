@@ -263,6 +263,12 @@ def validate(icons=()):
 #   lista         "items": [lines]; "ordered": true numbers them; optional "list_class", "class"
 #   kortit        "cards": [{"title", "text", "icon"?, "href"?}] or "from": "kohteet"; optional "variant" (a class of the
 #                 grid), "list" (lines under the cards) and "list_class"
+#                 A card may have "image": {"file", "alt"} (a file of kuvat/ as for "kuva", with width and height for a raster file): the picture
+#                 stands on top of the card (75.S3). On a page with a projektit block, a kortit block has "mission": "a".."d" (also a kuva block that
+#                 belongs to a mission) and its cards get the anchor proj-<first word of the title>
+#   projektit     "id", "title", "lead"?, "legend", "all", "missions": [{"id": "a".."d", "label"}] (exactly the page's missions, in order), "summary",
+#                 "head": [project, mission, research question], "count_one", "count_many" ("Showing {n} of {total} projects"): a filter by mission
+#                 (radio buttons; works without script, `:has()` in site.css) and a table of every card, taken from the cards themselves
 #   linkit        "links": [{"title", "href" | "url"}]
 #   pikavalikko   "title" (read aloud only), "items": [{"q", "href"}]: numbered quick answers
 #   nyt           "text", "phase" (0 or a phase's number of the unit's kausi block), "updated" (d.m.yyyy)
@@ -316,8 +322,8 @@ def validate(icons=()):
 # print opens it), "class" (e.g. "jk-why": the question set apart) and, for an ordered lista, "list_class": "jk-strip" (the steps
 # as numbered cards). A page without "stages" is drawn as before.
 BLOCKS = ("teksti", "lista", "kortit", "linkit", "pikavalikko", "nyt", "kokemukset", "sarakkeet", "johdanto", "polku", "ohjelinkit",
-          "kausi", "paivakirja", "periaate", "rinnakkain", "kappale", "taidot", "varoitukset", "roolit", "turva-aiheet", "loppulinkit", "kuva", "taulukko", "vertailu", "simulaatio", "avattava", "rata")
-SECTIONS = ("rata", "teksti", "lista", "kortit", "linkit", "nyt", "kokemukset", "sarakkeet", "ohjelinkit", "kausi", "paivakirja", "taidot", "roolit", "taulukko", "vertailu", "simulaatio")
+          "kausi", "paivakirja", "periaate", "rinnakkain", "kappale", "taidot", "varoitukset", "roolit", "turva-aiheet", "loppulinkit", "kuva", "taulukko", "vertailu", "simulaatio", "avattava", "rata", "projektit")
+SECTIONS = ("rata", "teksti", "lista", "kortit", "linkit", "nyt", "kokemukset", "sarakkeet", "ohjelinkit", "kausi", "paivakirja", "taidot", "roolit", "taulukko", "vertailu", "simulaatio", "projektit")
 OPEN_BLOCKS = ("teksti", "lista", "taulukko", "kappale")   # what an avattava may hold
 SIM_LEAD_WORDS = 30   # a simulation card's visible lead (inquiry.LEAD_WORDS)
 SIM_NAME = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
@@ -384,8 +390,8 @@ def _ul(items, cls=""):
     return f'<ul{f" class={chr(34)}{cls}{chr(34)}" if cls else ""}>' + "".join(f"<li>{esc(x)}</li>" for x in items) + "</ul>"
 
 
-def _sec(id_, title, inner, lead="", cls=""):
-    return (f'<section class="ahjo-sec kr-sec{" " + cls if cls else ""}" id="{id_}" aria-labelledby="h-{id_}"><h2 id="h-{id_}">{esc(title)}</h2>'
+def _sec(id_, title, inner, lead="", cls="", attrs=""):
+    return (f'<section class="ahjo-sec kr-sec{" " + cls if cls else ""}" id="{id_}"{attrs} aria-labelledby="h-{id_}"><h2 id="h-{id_}">{esc(title)}</h2>'
             + (f'<p class="ahjo-sec-lead">{esc(lead)}</p>' if lead else "") + inner + '</section>')
 
 
@@ -460,6 +466,53 @@ def _sim_card(jid, b, lang):
             f'<div class="sim-info">{boxes}</div><div class="sim-lead"><p>{esc(b["lead"])}</p></div></section></div>')
 
 
+MISSIONS = ("a", "b", "c", "d")   # the missions (categories) a "kortit" or "kuva" block can belong to and the "projektit" filter shows (75.S3)
+
+
+def _card_id(c):
+    """The anchor of a project card: its title's first word, "A1 · Keep the habitat warm" -> "proj-a1"."""
+    return "proj-" + re.sub(r"[^a-z0-9]", "", c["title"].split()[0].lower())
+
+
+def _first_sentence(t):
+    m = re.match(r".*?[.?!](?=\s|$)", t)
+    return m.group(0) if m else t
+
+
+def _projects(d, b):
+    """The project filter and comparison table of a page (75.S3, "projektit"). Both work without script: the filter is a group of radio
+    buttons and `:has()` hides the missions that are not chosen (site.css; a mission whose card is the target of a link stays shown; a
+    browser without `:has()` shows everything and no filter); the table is one row per card of the page's "kortit" blocks that have a
+    "mission", taken from the cards themselves (project, mission, the first sentence of its text), so nothing is written twice. projektit.js only
+    says how many projects are shown and moves a link to a hidden mission."""
+    page = next(p for p in d["pages"] if b in p.get("blocks", []))
+    missions = [x for x in page["blocks"] if x.get("type") == "kortit" and x.get("mission")]
+    cards = [(m["mission"], c) for m in missions for c in m["cards"]]
+    label = {x["id"]: x["label"] for x in b["missions"]}
+    chips = f'<input type="radio" name="kr-mission" id="kf-all" value="all" checked class="visually-hidden"><label for="kf-all">{esc(b["all"])}</label>'
+    chips += "".join(f'<input type="radio" name="kr-mission" id="kf-{x["id"]}" value="{x["id"]}" class="visually-hidden"><label for="kf-{x["id"]}">{esc(x["label"])}</label>' for x in b["missions"])
+    head = "".join(f'<th scope="col">{esc(h)}</th>' for h in b["head"])
+    rows = "".join(f'<tr data-mission="{m}"><th scope="row"><a href="#{_card_id(c)}">{esc(c["title"])}</a></th>'
+                   f'<td data-label="{esc(b["head"][1])}">{esc(label[m])}</td><td data-label="{esc(b["head"][2])}">{esc(_first_sentence(c["text"]))}</td></tr>' for m, c in cards)
+    table = (f'<details class="kr-open kr-compare"><summary>{esc(b["summary"])}</summary><div class="kr-open-body">'
+             f'<table class="kr-table"><caption class="visually-hidden">{esc(b["summary"])}</caption><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div></details>')
+    inner = (f'<fieldset class="kr-filter"><legend>{esc(b["legend"])}</legend><div class="kr-chips">{chips}</div></fieldset>'
+             f'<p class="kr-filter-status" role="status" data-one="{esc(b["count_one"])}" data-many="{esc(b["count_many"])}" data-total="{len(cards)}"></p>' + table
+             + '<script src="projektit.js" defer></script>')
+    return _sec(b["id"], b["title"], inner, b.get("lead", ""), "kr-projects")
+
+
+def _pic(jid, b, lang):
+    """The picture of a "kuva" block or of a card's "image" ({"file", "alt"}, and width and height for a raster file): an SVG put into the
+    page, or a local raster file."""
+    name = b["file"]; f = pic_file(jid, name, lang)
+    if f.suffix.lower() == ".svg":
+        svg = re.sub(r"^\s*(<\?xml[^>]*\?>\s*)?(<!--.*?-->\s*)*", "", f.read_text(), flags=re.S).strip()
+        return f'<div class="kr-fig-pic" role="img" aria-label="{esc(b["alt"])}">{svg}</div>'
+    return (f'<div class="kr-fig-pic"><img src="{PIC_DIR}/{esc(jid)}/{esc(name)}" alt="{esc(b["alt"])}" width="{int(b["width"])}" '
+            f'height="{int(b["height"])}" loading="lazy" decoding="async"></div>')
+
+
 def _block(jid, d, b, lang, ctx=None):
     ctx = ctx or {}
     u, t = d.get("ui", {}), b["type"]
@@ -483,14 +536,19 @@ def _block(jid, d, b, lang, ctx=None):
                 c = dict(c, href=ls["file"]) if ls and ls["status"] == "live" else dict(c, status="planned")
                 c.pop("lesson")
             pic = icon(c["icon"], "ahjo-icon kr-card-icon") if c.get("icon") else ""
+            fig = f'<div class="kr-card-fig">{_pic(jid, c["image"], lang)}</div>' if c.get("image") else ""   # 75.S3: an optional picture on top of the card
+            cid = f' id="{_card_id(c)}"' if b.get("mission") else ""
+            cls = " kr-card-pic" if fig else ""
             tag = (f' <span class="ahjo-tag">{esc(u.get("status", {}).get(c["status"], c["status"]))}</span>' if c.get("status", "valmis") != "valmis" else "")
             if c.get("href"):
-                return (f'<li class="kr-card kr-link-card"><a href="{c["href"]}">{pic}<span class="kr-card-t">{esc(c["title"])}</span>'
+                return (f'<li class="kr-card kr-link-card{cls}"{cid}><a href="{c["href"]}">{fig}{pic}<span class="kr-card-t">{esc(c["title"])}</span>'
                         f'<span class="kr-card-x">{esc(c["text"])}</span></a></li>')
-            return f'<li class="kr-card">{pic}<h3>{esc(c["title"])}{tag}</h3><p>{esc(c["text"])}</p></li>'
+            return f'<li class="kr-card{cls}"{cid}>{fig}{pic}<h3>{esc(c["title"])}{tag}</h3><p>{esc(c["text"])}</p></li>'
         inner = f'<ul class="kr-cards{" " + b["variant"] if b.get("variant") else ""}">' + "".join(card(c) for c in cards) + "</ul>"
         if b.get("list"): inner += _ul(b["list"], b.get("list_class", ""))
-        return _sec(b["id"], b["title"], inner, b.get("lead", ""))
+        m = b.get("mission")
+        return _sec(b["id"], b["title"], inner, b.get("lead", ""), "kr-mission" if m else "", f' data-mission="{m}"' if m else "")
+    if t == "projektit": return _projects(d, b)
     if t == "rata": return _track(d, b)
     if t == "linkit":
         def link(l):
@@ -579,13 +637,7 @@ def _block(jid, d, b, lang, ctx=None):
             f'<p class="kr-evidence"><strong>{esc(u["evidence"])}:</strong> {esc(k["evidence"])}</p></li>' for k in b["skills"]) + '</ul>'
         return _sec(b["id"], b["title"], skills + f'<p>{esc(b["how"])}</p><p class="kr-note">{esc(b["note"])}</p><p>{esc(b["after"])}</p>', b.get("lead", ""))
     if t == "kuva":
-        name = b["file"]; f = pic_file(jid, name, lang)
-        if f.suffix.lower() == ".svg":
-            svg = re.sub(r"^\s*(<\?xml[^>]*\?>\s*)?(<!--.*?-->\s*)*", "", f.read_text(), flags=re.S).strip()
-            pic = f'<div class="kr-fig-pic" role="img" aria-label="{esc(b["alt"])}">{svg}</div>'
-        else:
-            pic = (f'<div class="kr-fig-pic"><img src="{PIC_DIR}/{esc(jid)}/{esc(name)}" alt="{esc(b["alt"])}" width="{int(b["width"])}" '
-                   f'height="{int(b["height"])}" loading="lazy" decoding="async"></div>')
+        pic = _pic(jid, b, lang)
         c = b.get("credit")
         credit = ""
         if c:
@@ -597,8 +649,8 @@ def _block(jid, d, b, lang, ctx=None):
                           f'<details class="kr-credit-more"><summary>{esc(u.get("credit_more", "Source and licence"))}</summary><p>{link}</p></details>')
             else:
                 credit = f'<p class="kr-credit">{link}</p>'
-        fid = f' id="{esc(b["id"])}"' if b.get("id") else ""
-        return f'<figure class="kr-fig{" kr-fig-wide" if b.get("wide") else ""}{" kr-fig-" + b["size"] if b.get("size") in ("small", "medium") else ""}"{fid}>{pic}<figcaption>{esc(b["caption"])}</figcaption>{credit}</figure>'
+        fid = (f' id="{esc(b["id"])}"' if b.get("id") else "") + (f' data-mission="{b["mission"]}"' if b.get("mission") else "")
+        return f'<figure class="kr-fig{" kr-mission" if b.get("mission") else ""}{" kr-fig-wide" if b.get("wide") else ""}{" kr-fig-" + b["size"] if b.get("size") in ("small", "medium") else ""}"{fid}>{pic}<figcaption>{esc(b["caption"])}</figcaption>{credit}</figure>'
     if t == "taulukko":
         return _sec(b["id"], b["title"], _table_html(b, b.get("caption") or b["title"]), b.get("lead", ""))
     if t == "simulaatio": return _sim_card(jid, b, lang)
@@ -829,7 +881,7 @@ NEEDS = {   # what each block type must have (a list unless said otherwise), bey
     "teksti": ("text",), "lista": ("items",), "linkit": ("links",), "pikavalikko": ("items",), "kokemukset": ("past", "upcoming_links"),
     "sarakkeet": ("cols",), "polku": ("stages",), "ohjelinkit": ("guides",), "kausi": ("phases",), "paivakirja": ("questions", "template"),
     "rinnakkain": ("blocks",), "taidot": ("skills",), "roolit": ("roles",), "turva-aiheet": ("topics",), "loppulinkit": ("links",), "taulukko": ("head", "rows"), "vertailu": ("head", "rows"),
-    "simulaatio": ("howto", "model", "calc"), "avattava": ("blocks",),
+    "simulaatio": ("howto", "model", "calc"), "avattava": ("blocks",), "projektit": ("missions", "head"),
 }
 
 
@@ -980,6 +1032,32 @@ def validate_pages(jid, taken=()):
                 if "wide" in b and not isinstance(b["wide"], bool): errs.append(f"{bw}: wide is true or false")
                 if "size" in b and b["size"] not in PIC_SIZES: errs.append(f'{bw}: size is one of {", ".join(PIC_SIZES)} (71.7a)')
                 if b.get("size") and b.get("wide"): errs.append(f"{bw}: a picture is either wide or has a size")
+            if b.get("mission") is not None and not (b["type"] in ("kortit", "kuva") and b["mission"] in MISSIONS): errs.append(f'{bw}: "mission" is one of {MISSIONS} and only on a kortit or kuva block')
+            for c in [c for c in b.get("cards", []) if isinstance(c, dict)] if b["type"] == "kortit" else []:   # a card's optional picture (75.S3)
+                im = c.get("image")
+                if im is None: continue
+                if not (isinstance(im, dict) and im.get("file") and im.get("alt")): errs.append(f'{bw}: a card\'s image is {{"file", "alt"}} (and width and height for a raster file)'); continue
+                ext = pathlib.Path(im["file"]).suffix.lower()
+                if ext == ".svg":
+                    for lg in [i18n.SOURCE] + i18n.languages():
+                        f = pic_file(jid, im["file"], lg)
+                        if not f: errs.append(f"{bw}: no file jaksot/{jid}/{PICS}/{im['file']}"); break
+                        if svg_problem(f.read_text()): errs.append(f"{bw}: {_rel(f)}: {svg_problem(f.read_text())}")
+                elif ext in RASTER:
+                    f = DIR / jid / PICS / im["file"]
+                    if not f.is_file() or f.stat().st_size > MAX_RASTER: errs.append(f"{bw}: {im['file']} is a file of jaksot/{jid}/{PICS}/ of at most {MAX_RASTER // 1000} kB")
+                    if not all(isinstance(im.get(k), int) and im[k] > 0 for k in ("width", "height")): errs.append(f"{bw}: a raster picture has width and height in pixels")
+                else: errs.append(f"{bw}: a card's image is an .svg, .jpg, .png or .webp")
+            if b["type"] == "projektit":
+                used = [x["mission"] for x in p.get("blocks", []) if x.get("type") == "kortit" and x.get("mission")]
+                ids_ = [x.get("id") for x in b.get("missions", []) if isinstance(x, dict)]
+                if ids_ != used or len(set(used)) != len(used): errs.append(f"{bw}: its missions are exactly the missions of the page's kortit blocks, in their order ({used})")
+                if not all(isinstance(x, dict) and x.get("label") for x in b.get("missions", [])): errs.append(f"{bw}: every mission has an id and a label")
+                if len(b.get("head", [])) != 3: errs.append(f"{bw}: head names three columns (project, mission, research question)")
+                for k in ("all", "legend", "summary", "count_one", "count_many"):
+                    if not (isinstance(b.get(k), str) and b[k]): errs.append(f"{bw}: {k} is the text of the filter")
+                if "{n}" not in str(b.get("count_many")) or "{total}" not in str(b.get("count_many")): errs.append(f"{bw}: count_many has {{n}} and {{total}}")
+                if sum(1 for x in p.get("blocks", []) if x.get("type") == "projektit") > 1: errs.append(f"{bw}: one projektit block on a page")
             if b["type"] == "taulukko" and not all(isinstance(r, list) and len(r) == len(b.get("head", [])) for r in b.get("rows", [])):
                 errs.append(f"{bw}: every row has as many cells as the head has columns")
             if b["type"] == "vertailu":
