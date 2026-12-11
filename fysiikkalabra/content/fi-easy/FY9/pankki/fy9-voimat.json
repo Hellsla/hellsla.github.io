@@ -1,0 +1,981 @@
+{
+  "v": 1,
+  "tehtavat": [
+    {
+      "id": "p-1",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "graph"
+      ],
+      "min": 1,
+      "review": [
+        "fy4-3"
+      ],
+      "figure": "fy4-3/auto",
+      "nimi": "Auto ajaa tasaisella nopeudella",
+      "kysymys": "Kuvassa auto ajaa suoraa tietä koko ajan samalla nopeudella. Mitä voimien summa $\\Sigma\\overline{F}$ on?",
+      "choices": [
+        {
+          "text": "Nolla, koska nopeus ei muutu.",
+          "correct": true,
+          "feedback": "Oikein. Nopeus ei muutu, joten kiihtyvyys on nolla. Silloin voimien summa on nolla."
+        },
+        {
+          "text": "Se osoittaa eteenpäin, koska auto menee eteenpäin.",
+          "feedback": "Voimien summa osoittaa kiihtyvyyden suuntaan, ei nopeuden. Kiihtyvyys on nolla."
+        },
+        {
+          "text": "Se on yhtä suuri kuin auton paino.",
+          "feedback": "Paino on vain yksi voima. Tukivoima kumoaa sen. Kaikkien voimien summa on nolla."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvasta:** vaakasuorat nuolet (tien voima eteenpäin ja ilmanvastus taaksepäin) ovat yhtä pitkät. Myös pystysuorat nuolet (paino ja tukivoima) ovat yhtä pitkät.",
+        "**Periaate:** Newtonin ensimmäinen laki: jos nopeus on vakio, voimien summa on nolla: $\\Sigma\\overline{F} = \\overline{0}$.",
+        "**Päätelmä:** Nopeus on vakio, joten $\\overline{a} = \\overline{0}$. Siksi $\\Sigma\\overline{F} = m\\overline{a} = \\overline{0}$."
+      ]
+    },
+    {
+      "id": "p-2",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 1,
+      "review": [
+        "fy3-1"
+      ],
+      "nimi": "Ihmisen paino",
+      "kysymys": "Henkilön massa on $65\\,\\text{kg}$. Laske hänen paino $G$ newtoneina.",
+      "answer": 637.65,
+      "unit": "N",
+      "tolerance": 0.01,
+      "mistakes": [
+        {
+          "value": 65,
+          "feedback": "Se on massa kilogrammoina. Painon saat, kun kerrot massan luvulla $g = 9{,}81\\,\\text{m/s}^2$."
+        },
+        {
+          "value": 6.63,
+          "feedback": "Jaoit massan luvulla $g$. Paino lasketaan kertomalla."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $m = 65\\,\\text{kg}$ ja $g = 9{,}81\\,\\text{m/s}^2$. Kysytään paino $G$.",
+        "**Periaate:** Paino on Maan vetovoima kappaleeseen: $G = mg$.",
+        "**Sijoitus:** $G = 65\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2 = 637{,}65\\,\\text{N} \\approx 638\\,\\text{N}$.",
+        "**Järkevyys:** Kymmenen kilogrammaa painaa noin $100\\,\\text{N}$. Siksi $65\\,\\text{kg}$ painaa noin $650\\,\\text{N}$."
+      ]
+    },
+    {
+      "id": "p-3",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 1,
+      "review": [
+        "fy4-4"
+      ],
+      "nimi": "Auton kokonaisvoima",
+      "kysymys": "Auton massa on $1200\\,\\text{kg}$. Sen kiihtyvyys on $2{,}5\\,\\text{m/s}^2$. Laske autoon vaikuttava kokonaisvoima $\\Sigma F$.",
+      "answer": 3000.0,
+      "unit": "N",
+      "tolerance": 0.01,
+      "mistakes": [
+        {
+          "value": 480,
+          "feedback": "Jaoit massan kiihtyvyydellä. Kokonaisvoima lasketaan kertomalla: $\\Sigma F = ma$."
+        },
+        {
+          "value": 1202.5,
+          "feedback": "Laskit luvut yhteen. Ne pitää kertoa keskenään."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $m = 1200\\,\\text{kg}$ ja $a = 2{,}5\\,\\text{m/s}^2$. Kysytään $\\Sigma F$.",
+        "**Periaate:** Newtonin toinen laki: $\\Sigma F = ma$.",
+        "**Sijoitus:** $\\Sigma F = 1200\\,\\text{kg} \\cdot 2{,}5\\,\\text{m/s}^2 = 3000\\,\\text{N} = 3{,}0\\,\\text{kN}$.",
+        "**Järkevyys:** Suuri massa ja pieni kiihtyvyys antavat muutaman kilonewtonin voiman. Se sopii henkilöautolle."
+      ]
+    },
+    {
+      "id": "p-4",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 1,
+      "review": [
+        "fy4-4"
+      ],
+      "nimi": "Kiihtyvyys kokonaisvoimasta",
+      "kysymys": "Kelkan massa on $15\\,\\text{kg}$. Siihen vaikuttaa vaakasuora kokonaisvoima $45\\,\\text{N}$. Laske kelkan kiihtyvyys.",
+      "answer": 3.0,
+      "unit": "m/s²",
+      "tolerance": 0.01,
+      "mistakes": [
+        {
+          "value": 0.333,
+          "feedback": "Jaoit massan voimalla. Kiihtyvyys on voima jaettuna massalla."
+        },
+        {
+          "value": 675,
+          "feedback": "Kerroit voiman massalla. Kiihtyvyys saadaan jakamalla."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $\\Sigma F = 45\\,\\text{N}$ ja $m = 15\\,\\text{kg}$. Kysytään $a$.",
+        "**Periaate:** Newtonin toinen laki on $\\Sigma F = ma$. Siitä saadaan $a = \\dfrac{\\Sigma F}{m}$.",
+        "**Sijoitus:** $a = \\dfrac{45\\,\\text{N}}{15\\,\\text{kg}} = 3{,}0\\,\\text{m/s}^2$.",
+        "**Järkevyys:** Jokaista kilogrammaa kohti on $3\\,\\text{N}$. Yksikkö $1\\,\\text{N/kg}$ on sama kuin $1\\,\\text{m/s}^2$."
+      ]
+    },
+    {
+      "id": "p-5",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "math"
+      ],
+      "min": 2,
+      "review": [
+        "fy4-4"
+      ],
+      "figure": "fy4-4/kuvaaja",
+      "nimi": "Massa kuvaajasta",
+      "kysymys": "Kuvaajassa on kahden kärryn kiihtyvyys. Vaaka-akselilla on kokonaisvoima. Jyrkemmän suoran kärrylle voima $2\\,\\text{N}$ antaa kiihtyvyyden $4\\,\\text{m/s}^2$. Laske kärryn massa.",
+      "answer": 0.5,
+      "unit": "kg",
+      "tolerance": 0.03,
+      "mistakes": [
+        {
+          "value": 2,
+          "feedback": "Se on voima newtoneina. Massa saadaan jakamalla voima kiihtyvyydellä."
+        },
+        {
+          "value": 8,
+          "feedback": "Kerroit luvut keskenään. Massa lasketaan jakamalla: $m = \\Sigma F / a$."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvasta:** jyrkemmän suoran piste on $(2\\,\\text{N};\\ 4\\,\\text{m/s}^2)$.",
+        "**Periaate:** Newtonin toinen laki on $\\Sigma F = ma$. Siitä saadaan $m = \\dfrac{\\Sigma F}{a}$.",
+        "**Sijoitus:** $m = \\dfrac{2\\,\\text{N}}{4\\,\\text{m/s}^2} = 0{,}50\\,\\text{kg}$.",
+        "**Järkevyys:** Jyrkempi suora kuuluu kevyemmälle kärrylle. Sama voima antaa kevyelle kärrylle suuremman kiihtyvyyden."
+      ]
+    },
+    {
+      "id": "p-6",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "graph"
+      ],
+      "min": 1,
+      "review": [
+        "fy4-4"
+      ],
+      "figure": "fy4-4/kuvaaja",
+      "nimi": "Kumpi kärry kiihtyy enemmän",
+      "kysymys": "Kuvaajassa on kahden kärryn kiihtyvyys. Toisen massa on $0{,}50\\,\\text{kg}$ ja toisen $1{,}0\\,\\text{kg}$. Kumpi kärry kiihtyy enemmän, kun kokonaisvoima on $2\\,\\text{N}$?",
+      "choices": [
+        {
+          "text": "Kevyempi, koska sama voima antaa pienemmälle massalle suuremman kiihtyvyyden.",
+          "correct": true,
+          "feedback": "Oikein. Kuvasta: kevyempi $4\\,\\text{m/s}^2$ ja raskaampi $2\\,\\text{m/s}^2$."
+        },
+        {
+          "text": "Raskaampi, koska siihen vaikuttaa suurempi paino.",
+          "feedback": "Kokonaisvoima on kummallakin sama, $2\\,\\text{N}$. Kiihtyvyyteen vaikuttaa massa: $a = \\Sigma F/m$."
+        },
+        {
+          "text": "Yhtä paljon, koska kokonaisvoima on sama.",
+          "feedback": "Kiihtyvyys riippuu myös massasta. Kuvan suorat ovat eri jyrkkiä."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvasta:** voimalla $2\\,\\text{N}$ kevyemmän kärryn kiihtyvyys on $4\\,\\text{m/s}^2$ ja raskaamman $2\\,\\text{m/s}^2$.",
+        "**Periaate:** Newtonin toinen laki on $a = \\dfrac{\\Sigma F}{m}$. Sama voima antaa pienemmälle massalle suuremman kiihtyvyyden.",
+        "**Päätelmä:** Kevyempi kärry kiihtyy enemmän. Sen massa on puolet pienempi, joten kiihtyvyys on kaksinkertainen."
+      ]
+    },
+    {
+      "id": "p-7",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "graph"
+      ],
+      "min": 1,
+      "review": [
+        "fy4-3"
+      ],
+      "figure": "fy4-3/luistelijat",
+      "nimi": "Luistelijoiden työntö",
+      "kysymys": "Kuvassa iso aikuinen A ja pieni lapsi B työntävät toisiaan jäällä käsillä. Miten voimat $\\overline{F}_{\\text{BA}}$ (B työntää A:ta) ja $\\overline{F}_{\\text{AB}}$ (A työntää B:tä) vertautuvat toisiinsa?",
+      "choices": [
+        {
+          "text": "Ne ovat yhtä suuret ja vastakkaiset.",
+          "correct": true,
+          "feedback": "Oikein. Newtonin kolmas laki: $\\overline{F}_{\\text{AB}} = -\\overline{F}_{\\text{BA}}$. Koko ei vaikuta asiaan."
+        },
+        {
+          "text": "A työntää B:tä kovemmin, koska A on isompi.",
+          "feedback": "Voimat ovat aina yhtä suuret. Isompi massa vain kiihtyy vähemmän."
+        },
+        {
+          "text": "Voimat kumoavat toisensa, joten kumpikaan ei liiku.",
+          "feedback": "Voimat vaikuttavat eri henkilöihin. Siksi ne eivät kumoa toisiaan. Kumpikin liikkuu."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvasta:** nuolet $\\overline{F}_{\\text{BA}}$ ja $\\overline{F}_{\\text{AB}}$ ovat yhtä pitkät. Ne osoittavat eri suuntiin.",
+        "**Periaate:** Newtonin kolmas laki on $\\overline{F}_{\\text{AB}} = -\\overline{F}_{\\text{BA}}$.",
+        "**Päätelmä:** Voimat ovat yhtä suuret. Ne vaikuttavat eri henkilöihin eivätkä kumoa toisiaan. Pieni lapsi kiihtyy enemmän, koska $a = F/m$."
+      ]
+    },
+    {
+      "id": "p-8",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept"
+      ],
+      "min": 1,
+      "review": [
+        "fy4-3"
+      ],
+      "nimi": "Painon vastavoima",
+      "kysymys": "Kirja on pöydällä levossa. Maa vetää kirjaa voimalla $\\overline{G}$ (kirjan paino). Mikä on tämän voiman vastavoima?",
+      "choices": [
+        {
+          "text": "Kirja vetää Maata yhtä suurella voimalla.",
+          "correct": true,
+          "feedback": "Oikein. Vastavoima vaikuttaa toiseen kappaleeseen, Maahan. Se on yhtä suuri ja vastakkaissuuntainen."
+        },
+        {
+          "text": "Pöydän tukivoima kirjaan.",
+          "feedback": "Tukivoima ja paino vaikuttavat samaan kirjaan. Siksi ne eivät ole vastavoimia."
+        },
+        {
+          "text": "Kirjan kitka pöytään.",
+          "feedback": "Levossa olevaan kirjaan ei tarvita sivuttaista voimaa. Kitka ei liity tähän."
+        }
+      ],
+      "ratkaisu": [
+        "**Kysytty:** painon $\\overline{G}$ vastavoima. Paino on Maan voima kirjaan.",
+        "**Periaate:** Newtonin kolmas laki: jos A vaikuttaa B:hen voimalla $\\overline{F}_{\\text{AB}}$, niin B vaikuttaa A:han voimalla $\\overline{F}_{\\text{BA}} = -\\overline{F}_{\\text{AB}}$. Voimaparin voimat vaikuttavat eri kappaleisiin.",
+        "**Päätelmä:** Painon vastavoima on kirjan vetovoima Maahan. Tukivoima ja paino vaikuttavat samaan kirjaan, joten ne eivät ole vastavoimia."
+      ]
+    },
+    {
+      "id": "p-9",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "graph"
+      ],
+      "min": 2,
+      "review": [
+        "fy4-6"
+      ],
+      "figure": "fy4-6/kitka",
+      "nimi": "Kitka ennen liikkeelle lähtöä",
+      "kysymys": "Kuvassa laatikkoa vedetään vaakasuoralla voimalla $F$. Tukivoima on $100\\,\\text{N}$. Laatikkoa vedetään voimalla $30\\,\\text{N}$ ja se pysyy paikallaan. Kuinka suuri on kitkavoima?",
+      "choices": [
+        {
+          "text": "$30\\,\\text{N}$, koska lepokitka on yhtä suuri kuin veto.",
+          "correct": true,
+          "feedback": "Oikein. Laatikko on levossa. Silloin voimat kumoavat toisensa: $F_\\mu = F$."
+        },
+        {
+          "text": "$50\\,\\text{N}$, koska lepokitka on aina $\\mu_0 N$.",
+          "feedback": "$\\mu_0 N = 50\\,\\text{N}$ on lepokitkan yläraja. Lepokitka on vain niin suuri kuin tarvitaan."
+        },
+        {
+          "text": "$35\\,\\text{N}$, koska kitka on $\\mu N$.",
+          "feedback": "$\\mu N = 35\\,\\text{N}$ on liukukitka. Se vaikuttaa vasta, kun laatikko liukuu."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvasta:** ennen liikkeelle lähtöä kitkavoima on yhtä suuri kuin veto, $F_\\mu = F$. Lähtökitka on $50\\,\\text{N}$ ja liukukitka $35\\,\\text{N}$.",
+        "**Periaate:** Laatikko on levossa, joten voimien summa on nolla: $F_\\mu = F$. Lepokitka on enintään $\\mu_0 N = 50\\,\\text{N}$.",
+        "**Päätelmä:** Veto $30\\,\\text{N}$ on pienempi kuin $50\\,\\text{N}$. Laatikko pysyy paikallaan ja kitkavoima on $30\\,\\text{N}$."
+      ]
+    },
+    {
+      "id": "p-10",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "math"
+      ],
+      "min": 2,
+      "review": [
+        "fy4-6"
+      ],
+      "figure": "fy4-6/kitka",
+      "nimi": "Lepokitkakerroin kuvaajasta",
+      "kysymys": "Kuvaajassa laatikkoa vedetään vaakasuoralla voimalla. Tukivoima on $100\\,\\text{N}$. Laatikko lähtee liikkeelle, kun kitkavoima on suurimmillaan. Laske lepokitkakerroin $\\mu_0$.",
+      "answer": 0.5,
+      "unit": "1",
+      "tolerance": 0.03,
+      "mistakes": [
+        {
+          "value": 50,
+          "feedback": "Se on lähtökitka newtoneina. Kerroin saadaan jakamalla se tukivoimalla."
+        },
+        {
+          "value": 0.35,
+          "feedback": "Se on liukukitkakerroin $\\mu$. Lepokitkakerroin lasketaan kuvaajan huipusta."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvasta:** kitkavoiman huippu eli lähtökitka on $F_{\\mu_0} = 50\\,\\text{N}$. Tukivoima on $N = 100\\,\\text{N}$.",
+        "**Periaate:** Lähtökitka on $F_{\\mu_0} = \\mu_0 N$. Siitä saadaan $\\mu_0 = \\dfrac{F_{\\mu_0}}{N}$.",
+        "**Sijoitus:** $\\mu_0 = \\dfrac{50\\,\\text{N}}{100\\,\\text{N}} = 0{,}50$.",
+        "**Järkevyys:** Kerroin on luku ilman yksikköä. Se on suurempi kuin liukukitkakerroin $\\mu = 35/100 = 0{,}35$. Niin pitääkin olla."
+      ]
+    },
+    {
+      "id": "p-11",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 2,
+      "review": [
+        "fy4-6"
+      ],
+      "nimi": "Liukukitka lattialla",
+      "kysymys": "Laatikon massa on $25\\,\\text{kg}$. Se liukuu vaakasuoralla lattialla. Liukukitkakerroin on $0{,}20$. Laske liukukitkavoima.",
+      "answer": 49.05,
+      "unit": "N",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 245.25,
+          "feedback": "Laskit painon $mg$. Kitkavoimaan tarvitaan vielä kerroin $\\mu = 0{,}20$."
+        },
+        {
+          "value": 5,
+          "feedback": "Unohdit $g$:n. Tukivoima on $N = mg$."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $m = 25\\,\\text{kg}$, $\\mu = 0{,}20$ ja $g = 9{,}81\\,\\text{m/s}^2$. Kysytään $F_\\mu$.",
+        "**Periaate:** Vaakasuoralla lattialla tukivoima on $N = mg$. Liukukitka on $F_\\mu = \\mu N$.",
+        "**Sijoitus:** $F_\\mu = \\mu mg = 0{,}20 \\cdot 25\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2 = 49{,}05\\,\\text{N} \\approx 49\\,\\text{N}$.",
+        "**Järkevyys:** Kitka on viidesosa painosta $245\\,\\text{N}$, koska $\\mu = 0{,}20$."
+      ]
+    },
+    {
+      "id": "p-12",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "graph"
+      ],
+      "min": 1,
+      "review": [
+        "fy4-6"
+      ],
+      "figure": "fy4-6/kalteva",
+      "nimi": "Kitkan suunta rinteessä",
+      "kysymys": "Kuvassa laatikko on paikallaan kaltevalla lankulla. Mihin suuntaan lepokitka vaikuttaa laatikkoon?",
+      "choices": [
+        {
+          "text": "Pinnan suuntaan ylös rinnettä.",
+          "correct": true,
+          "feedback": "Oikein. Paino vetää laatikkoa rinnettä alas. Kitka vastustaa liukumista, joten se osoittaa ylös rinnettä."
+        },
+        {
+          "text": "Pinnan suuntaan alas rinnettä.",
+          "feedback": "Silloin kitka auttaisi painon komponenttia $G_x$. Laatikko ei pysyisi paikallaan."
+        },
+        {
+          "text": "Suoraan pinnasta ulospäin.",
+          "feedback": "Se on tukivoiman suunta. Kitka on pinnan suuntainen voima."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvasta:** painon komponentti $G_x$ osoittaa rinnettä alas. Lepokitka on yhtä pitkä nuoli rinnettä ylös.",
+        "**Periaate:** Laatikko on levossa, joten voimien summa on nolla. Lepokitka kumoaa painon komponentin: $F_\\mu = mg\\sin\\alpha$.",
+        "**Päätelmä:** Kitka osoittaa pinnan suuntaan ylös rinnettä. Se estää laatikkoa liukumasta alas."
+      ]
+    },
+    {
+      "id": "p-13",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "math"
+      ],
+      "min": 2,
+      "review": [
+        "fy4-6"
+      ],
+      "figure": "fy4-6/mittaus",
+      "nimi": "Liukukitkakerroin mittauspisteestä",
+      "kysymys": "Kuvan pisteissä on liukukitkavoima tukivoiman funktiona. Lue piste, jossa tukivoima on $20\\,\\text{N}$. Laske liukukitkakerroin $\\mu$.",
+      "answer": 0.21,
+      "unit": "1",
+      "tolerance": 0.06,
+      "mistakes": [
+        {
+          "value": 4.2,
+          "feedback": "Se on kitkavoima newtoneina. Kerroin saadaan jakamalla kitkavoima tukivoimalla."
+        },
+        {
+          "value": 4.76,
+          "feedback": "Jaoit tukivoiman kitkavoimalla. Oikein on $\\mu = F_\\mu / N$."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvasta:** kun tukivoima on $N = 20\\,\\text{N}$, kitkavoima on $F_\\mu = 4{,}2\\,\\text{N}$.",
+        "**Periaate:** Liukukitka on $F_\\mu = \\mu N$. Siitä saadaan $\\mu = \\dfrac{F_\\mu}{N}$.",
+        "**Sijoitus:** $\\mu = \\dfrac{4{,}2\\,\\text{N}}{20\\,\\text{N}} = 0{,}21$.",
+        "**Järkevyys:** Muutkin pisteet antavat noin $0{,}21$–$0{,}22$. Esimerkiksi $1{,}1/5 = 0{,}22$. Kitka on siis suoraan verrannollinen tukivoimaan."
+      ]
+    },
+    {
+      "id": "p-14",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 2,
+      "review": [
+        "fy4-6"
+      ],
+      "nimi": "Tukivoima rinteessä",
+      "kysymys": "Laatikon massa on $5{,}0\\,\\text{kg}$. Se on kaltevalla tasolla, jonka kulma on $20^\\circ$. Pintaa vastaan kohtisuorassa vaikuttavat vain paino ja tukivoima. Laske tukivoima $N$.",
+      "answer": 46.09,
+      "unit": "N",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 49.05,
+          "feedback": "Laskit painon $mg$. Rinteessä tukivoima kumoaa vain painon komponentin $mg\\cos\\alpha$."
+        },
+        {
+          "value": 16.8,
+          "feedback": "Laskit komponentin $mg\\sin\\alpha$. Tukivoima kumoaa komponentin $mg\\cos\\alpha$."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $m = 5{,}0\\,\\text{kg}$, $\\alpha = 20^\\circ$ ja $g = 9{,}81\\,\\text{m/s}^2$. Kysytään $N$.",
+        "**Periaate:** Pintaa vastaan kohtisuorassa suunnassa laatikko ei kiihdy. Siksi $N = G_y$, ja $G_y = mg\\cos\\alpha$.",
+        "**Sijoitus:** $N = mg\\cos\\alpha = 5{,}0\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2 \\cdot \\cos 20^\\circ = 46{,}09\\,\\text{N} \\approx 46\\,\\text{N}$.",
+        "**Järkevyys:** Tukivoima on vähän pienempi kuin paino $49\\,\\text{N}$. Se sopii loivalle rinteelle."
+      ]
+    },
+    {
+      "id": "p-15",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "graph"
+      ],
+      "min": 1,
+      "review": [
+        "fy4-14"
+      ],
+      "figure": "fy4-14/pudotus",
+      "nimi": "Hyppääjän rajanopeus",
+      "kysymys": "Kuvassa laskuvarjohyppääjä putoaa. Oikeanpuoleisessa vaiheessa hänen nopeutensa ei enää kasva. Mitä voimista voi päätellä?",
+      "choices": [
+        {
+          "text": "Ilmanvastus on yhtä suuri kuin paino. Voimien summa on nolla.",
+          "correct": true,
+          "feedback": "Oikein. Kiihtyvyys on nolla, joten $F_\\text{v} = G$. Hyppääjä putoaa silti alas samalla nopeudella."
+        },
+        {
+          "text": "Ilmanvastus on painoa suurempi, koska hyppääjä ei kiihdy.",
+          "feedback": "Silloin summa osoittaisi ylös ja nopeus pienenisi. Nopeus pysyy samana, kun voimat ovat yhtä suuret."
+        },
+        {
+          "text": "Ilmanvastus on nolla.",
+          "feedback": "Rajanopeudella ilmanvastus on suurimmillaan. Se on yhtä suuri kuin paino."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvasta:** oikeanpuoleisessa vaiheessa ilmanvastus $\\overline{F}_\\text{v}$ ja paino $\\overline{G}$ ovat yhtä pitkät. Kiihtyvyys on nolla.",
+        "**Periaate:** Nopeus on vakio, joten voimien summa on nolla: $F_\\text{v} - G = 0$.",
+        "**Päätelmä:** Ilmanvastus on yhtä suuri kuin paino: $F_\\text{v} = G$. Ilmanvastus kasvaa nopeuden mukana, kunnes se on yhtä suuri kuin paino."
+      ]
+    },
+    {
+      "id": "p-16",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "graph"
+      ],
+      "min": 2,
+      "review": [
+        "fy4-13"
+      ],
+      "figure": "fy4-13/tilanne",
+      "nimi": "Langan jännitysvoima",
+      "kysymys": "Kuvassa pöydällä oleva kärry ja riippuva punnus on sidottu langalla väkipyörän yli. Punnus kiihtyy alas. Miten jännitysvoima $T_2$ vertautuu punnuksen painoon $G_2$ ja kärryn jännitysvoimaan $T_1$?",
+      "choices": [
+        {
+          "text": "$T_2 = T_1$ ja $T_2 < G_2$.",
+          "correct": true,
+          "feedback": "Oikein. Kevyessä langassa jännitysvoima on joka kohdassa sama. Punnus kiihtyy alas, joten paino on suurempi kuin jännitysvoima."
+        },
+        {
+          "text": "$T_2 = T_1$ ja $T_2 = G_2$.",
+          "feedback": "$T_2 = G_2$ vain, jos punnus ei kiihtyisi. Se kiihtyy alas."
+        },
+        {
+          "text": "$T_2 > T_1$, koska punnus vetää kärryä.",
+          "feedback": "Kevyessä langassa jännitysvoima on joka kohdassa sama. Voimat $T_1$ ja $T_2$ ovat yhtä suuret."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvasta:** nuolet $\\overline{T}_1$ ja $\\overline{T}_2$ ovat yhtä pitkät. Nuoli $\\overline{T}_2$ on lyhyempi kuin paino $\\overline{G}_2$.",
+        "**Periaate:** Kevyessä langassa jännitysvoima on joka kohdassa sama. Punnuksen liikeyhtälö alaspäin on $G_2 - T_2 = m_2 a$.",
+        "**Päätelmä:** Koska $a > 0$, on $G_2 - T_2 > 0$ eli $T_2 < G_2$. Lisäksi $T_2 = T_1$."
+      ]
+    },
+    {
+      "id": "p-17",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 1,
+      "review": [
+        "fy4-14"
+      ],
+      "nimi": "Ilmanvastus rajanopeudella",
+      "kysymys": "Laskuvarjohyppääjän massa varusteineen on $75\\,\\text{kg}$. Hän putoaa rajanopeudella. Laske ilmanvastuksen suuruus $F_\\text{v}$.",
+      "answer": 735.75,
+      "unit": "N",
+      "tolerance": 0.01,
+      "mistakes": [
+        {
+          "value": 75,
+          "feedback": "Se on massa kilogrammoina. Ilmanvastus on yhtä suuri kuin paino $G = mg$."
+        },
+        {
+          "value": 0,
+          "feedback": "Kiihtyvyys on nolla, mutta ilmanvastus ei ole nolla. Se kumoaa painon."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $m = 75\\,\\text{kg}$ ja $g = 9{,}81\\,\\text{m/s}^2$. Kysytään $F_\\text{v}$.",
+        "**Periaate:** Rajanopeudella $a = 0$. Silloin $G - F_\\text{v} = 0$ eli $F_\\text{v} = G = mg$.",
+        "**Sijoitus:** $F_\\text{v} = 75\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2 = 735{,}75\\,\\text{N} \\approx 736\\,\\text{N}$.",
+        "**Järkevyys:** Ilmanvastus on yhtä suuri kuin ihmisen paino, noin $740\\,\\text{N}$."
+      ]
+    },
+    {
+      "id": "p-18",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept"
+      ],
+      "min": 1,
+      "review": [
+        "fy4-4",
+        "fy4-5"
+      ],
+      "nimi": "Jarruttavan auton kokonaisvoima",
+      "kysymys": "Auto ajaa oikealle ja jarruttaa. Mihin suuntaan autoon vaikuttavien voimien summa osoittaa?",
+      "choices": [
+        {
+          "text": "Vasemmalle, koska kiihtyvyys osoittaa vasemmalle.",
+          "correct": true,
+          "feedback": "Oikein. Nopeus on oikealle ja pienenee. Siksi kiihtyvyys ja voimien summa osoittavat vasemmalle."
+        },
+        {
+          "text": "Oikealle, koska auto liikkuu oikealle.",
+          "feedback": "Voimien summa osoittaa kiihtyvyyden suuntaan, ei nopeuden. Jarruttaessa kiihtyvyys on liikettä vastaan."
+        },
+        {
+          "text": "Mihinkään, koska auto liikkuu.",
+          "feedback": "Liikkeeseen ei tarvita voimaa, mutta nopeuden muutokseen tarvitaan. Summa ei ole nolla."
+        }
+      ],
+      "ratkaisu": [
+        "**Kysytty:** voimien summan $\\Sigma\\overline{F}$ suunta, kun auto ajaa oikealle ja hidastaa.",
+        "**Periaate:** Newtonin toinen laki on $\\Sigma\\overline{F} = m\\overline{a}$. Voimien summa osoittaa kiihtyvyyden suuntaan. Kun nopeus oikealle pienenee, kiihtyvyys osoittaa vasemmalle.",
+        "**Päätelmä:** Kiihtyvyys ja voimien summa osoittavat vasemmalle, liikettä vastaan."
+      ]
+    },
+    {
+      "id": "p-19",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 4,
+      "review": [
+        "fy4-6",
+        "fy4-4"
+      ],
+      "nimi": "Laatikon veto kitkaiselle lattialle",
+      "kysymys": "Laatikon massa on $20\\,\\text{kg}$. Sitä vedetään vaakasuoralla voimalla $60\\,\\text{N}$ lattialla. Liukukitkakerroin on $0{,}15$. Laske laatikon kiihtyvyys.",
+      "answer": 1.528,
+      "unit": "m/s²",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 3.0,
+          "feedback": "Unohdit kitkan. Kokonaisvoima on veto miinus liukukitka."
+        },
+        {
+          "value": 4.47,
+          "feedback": "Lisäsit kitkan vetoon. Kitka vastustaa liikettä, joten se vähennetään."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $m = 20\\,\\text{kg}$, $F = 60\\,\\text{N}$, $\\mu = 0{,}15$ ja $g = 9{,}81\\,\\text{m/s}^2$. Kysytään $a$.",
+        "**Voimakuvio ja periaate:** Laatikkoon vaikuttavat paino $\\overline{G}$ alas, tukivoima $\\overline{N}$ ylös, veto $\\overline{F}$ oikealle ja kitka $\\overline{F}_\\mu$ vasemmalle. Pystysuunnassa $N = mg$. Vaakasuunnassa $F - \\mu N = ma$.",
+        "**Ratkaisu symbolisesti:** $a = \\dfrac{F - \\mu mg}{m}$.",
+        "**Sijoitus:** $F_\\mu = 0{,}15 \\cdot 20 \\cdot 9{,}81\\,\\text{N} = 29{,}43\\,\\text{N}$. Sitten $a = \\dfrac{60\\,\\text{N} - 29{,}43\\,\\text{N}}{20\\,\\text{kg}} = 1{,}5285\\,\\text{m/s}^2 \\approx 1{,}53\\,\\text{m/s}^2$.",
+        "**Järkevyys:** Ilman kitkaa kiihtyvyys olisi $3{,}0\\,\\text{m/s}^2$. Kitka on lähes puolet vedosta. Siksi tulos on noin puolet siitä."
+      ]
+    },
+    {
+      "id": "p-20",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 4,
+      "review": [
+        "fy4-6",
+        "fy4-2"
+      ],
+      "nimi": "Jarrutusmatka kuivalla tiellä",
+      "kysymys": "Auto ajaa nopeudella $20\\,\\text{m/s}$. Se jarruttaa pyörät lukossa kuivalla vaakasuoralla tiellä. Liukukitkakerroin on $0{,}70$. Laske jarrutusmatka pysähtymiseen.",
+      "answer": 29.12,
+      "unit": "m",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 20.4,
+          "feedback": "Unohdit kitkakertoimen. Jarruttava voima on kitka $\\mu mg$."
+        },
+        {
+          "value": 58.2,
+          "feedback": "Unohdit kertoimen $2$ kaavasta $v^2 = 2as$."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $v_0 = 20\\,\\text{m/s}$, $v = 0$, $\\mu = 0{,}70$ ja $g = 9{,}81\\,\\text{m/s}^2$. Kysytään $s$.",
+        "**Voimakuvio ja periaate:** Vaakasuunnassa vaikuttaa vain liukukitka liikettä vastaan. Pystysuunnassa $N = mg$. Siksi $\\mu mg = ma$ ja $a = \\mu g$ (hidastuvuus).",
+        "**Liike:** Tasaisesti hidastuvalle liikkeelle pätee $v_0^2 = 2as$. Siitä $s = \\dfrac{v_0^2}{2\\mu g}$.",
+        "**Sijoitus:** $s = \\dfrac{(20\\,\\text{m/s})^2}{2 \\cdot 0{,}70 \\cdot 9{,}81\\,\\text{m/s}^2} = 29{,}12\\,\\text{m} \\approx 29\\,\\text{m}$.",
+        "**Järkevyys:** Nopeus $20\\,\\text{m/s}$ on $72\\,\\text{km/h}$. Noin $29\\,\\text{m}$ on tavallinen jarrutusmatka kuivalla tiellä. Massa ei vaikuta tulokseen."
+      ]
+    },
+    {
+      "id": "p-21",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 5,
+      "review": [
+        "fy4-6"
+      ],
+      "nimi": "Pulkka liukuu rinnettä alas",
+      "kysymys": "Pulkka liukuu rinnettä alas. Rinteen kulma on $25^\\circ$. Liukukitkakerroin on $0{,}20$. Laske pulkan kiihtyvyys. Ilmanvastus jätetään huomiotta.",
+      "answer": 2.368,
+      "unit": "m/s²",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 4.15,
+          "feedback": "Unohdit kitkan. Kokonaisvoima rinteen suunnassa on $mg\\sin\\alpha - \\mu mg\\cos\\alpha$."
+        },
+        {
+          "value": 5.92,
+          "feedback": "Lisäsit kitkan. Pulkka liukuu alas, joten kitka osoittaa ylös rinnettä. Se vähennetään."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $\\alpha = 25^\\circ$, $\\mu = 0{,}20$ ja $g = 9{,}81\\,\\text{m/s}^2$. Kysytään $a$.",
+        "**Voimakuvio ja akselit:** Pulkkaan vaikuttavat paino $\\overline{G}$, tukivoima $\\overline{N}$ kohtisuoraan rinnettä vastaan ja liukukitka $\\overline{F}_\\mu$ ylös rinnettä. $x$-akseli on rinnettä alas ja $y$-akseli pinnasta ulos. Painon komponentit ovat $G_x = mg\\sin\\alpha$ ja $G_y = mg\\cos\\alpha$.",
+        "**Periaate:** $y$-suunnassa $N = mg\\cos\\alpha$. $x$-suunnassa $mg\\sin\\alpha - \\mu N = ma$.",
+        "**Ratkaisu symbolisesti:** $a = g(\\sin\\alpha - \\mu\\cos\\alpha)$. Massa supistuu pois.",
+        "**Sijoitus:** $a = 9{,}81\\,\\text{m/s}^2 \\cdot (\\sin 25^\\circ - 0{,}20\\cos 25^\\circ) = 2{,}368\\,\\text{m/s}^2 \\approx 2{,}37\\,\\text{m/s}^2$.",
+        "**Järkevyys:** Tulos on pienempi kuin kitkattoman rinteen arvo $g\\sin 25^\\circ = 4{,}15\\,\\text{m/s}^2$. Se on positiivinen, joten pulkka kiihtyy alas."
+      ]
+    },
+    {
+      "id": "p-22",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 5,
+      "review": [
+        "fy4-13"
+      ],
+      "nimi": "Kärry ja riippuva punnus",
+      "kysymys": "Kitkattomalla pöydällä on kärry, jonka massa on $0{,}80\\,\\text{kg}$. Kärryyn sidottu lanka kulkee pöydän reunan väkipyörän yli punnukseen. Punnuksen massa on $0{,}20\\,\\text{kg}$, ja se riippuu langan päässä. Laske kappaleiden kiihtyvyys. Lanka ja väkipyörä ovat kevyet.",
+      "answer": 1.962,
+      "unit": "m/s²",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 9.81,
+          "feedback": "Se on vapaan putoamisen kiihtyvyys. Punnus vetää myös kärryä, joten koko $1{,}0\\,\\text{kg}$ kiihtyy."
+        },
+        {
+          "value": 2.45,
+          "feedback": "Jaoit punnuksen painon vain kärryn massalla. Kiihtyvä massa on kärryn ja punnuksen yhteinen massa."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $m_1 = 0{,}80\\,\\text{kg}$ (kärry), $m_2 = 0{,}20\\,\\text{kg}$ (punnus) ja $g = 9{,}81\\,\\text{m/s}^2$. Kysytään $a$.",
+        "**Voimakuviot:** Kärryyn vaikuttaa vaakasuunnassa vain jännitysvoima $\\overline{T}$, koska pöytä on kitkaton. Punnukseen vaikuttavat paino $\\overline{G}_2$ alas ja jännitysvoima $\\overline{T}$ ylös. Lanka on kevyt, joten $T$ on kummassakin sama. Kappaleilla on sama kiihtyvyys $a$.",
+        "**Liikeyhtälöt:** Kärry: $T = m_1 a$. Punnus alaspäin: $m_2 g - T = m_2 a$.",
+        "**Ratkaisu symbolisesti:** Sijoitetaan $T$: $m_2 g - m_1 a = m_2 a$. Siitä $a = \\dfrac{m_2 g}{m_1 + m_2}$.",
+        "**Sijoitus:** $a = \\dfrac{0{,}20\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2}{0{,}80\\,\\text{kg} + 0{,}20\\,\\text{kg}} = 1{,}962\\,\\text{m/s}^2 \\approx 1{,}96\\,\\text{m/s}^2$.",
+        "**Järkevyys:** Tulos on pienempi kuin $g$. Se on viidesosa siitä, koska punnus on viidesosa kokonaismassasta."
+      ]
+    },
+    {
+      "id": "p-23",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 6,
+      "review": [
+        "fy4-13"
+      ],
+      "nimi": "Jännitysvoima väkipyörän yli",
+      "kysymys": "Katosta riippuvan kevyen väkipyörän yli kulkee kevyt lanka. Langan päissä on kappaleet, joiden massat ovat $0{,}40\\,\\text{kg}$ ja $0{,}80\\,\\text{kg}$. Kappaleet päästetään liikkeelle levosta. Laske langan jännitysvoima.",
+      "answer": 5.232,
+      "unit": "N",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 3.92,
+          "feedback": "Se on kevyemmän kappaleen paino. Kevyempi kappale kiihtyy ylös, joten jännitysvoima on painoa suurempi."
+        },
+        {
+          "value": 7.85,
+          "feedback": "Se on raskaamman kappaleen paino. Raskaampi kappale kiihtyy alas, joten jännitysvoima on painoa pienempi."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $m_1 = 0{,}40\\,\\text{kg}$, $m_2 = 0{,}80\\,\\text{kg}$ ja $g = 9{,}81\\,\\text{m/s}^2$. Kysytään $T$.",
+        "**Voimakuviot:** Kummallekin kappaleelle tulee oma kuvio: paino alas ja jännitysvoima $\\overline{T}$ ylös. Lanka on kevyt ja väkipyörä kitkaton. Siksi $T$ on sama ja kiihtyvyydet ovat yhtä suuret, $a$. Kevyempi kiihtyy ylös ja raskaampi alas.",
+        "**Liikeyhtälöt (positiivinen suunta liikkeen suuntaan):** Kevyempi ylös: $T - m_1 g = m_1 a$. Raskaampi alas: $m_2 g - T = m_2 a$.",
+        "**Ratkaisu symbolisesti:** Yhtälöt yhteen laskemalla $a = \\dfrac{(m_2 - m_1)g}{m_1 + m_2}$. Sitten $T = m_1(g + a) = \\dfrac{2m_1 m_2 g}{m_1 + m_2}$.",
+        "**Sijoitus:** $a = \\dfrac{0{,}40 \\cdot 9{,}81}{1{,}20}\\,\\text{m/s}^2 = 3{,}27\\,\\text{m/s}^2$. Sitten $T = 0{,}40\\,\\text{kg} \\cdot (9{,}81 + 3{,}27)\\,\\text{m/s}^2 = 5{,}232\\,\\text{N} \\approx 5{,}23\\,\\text{N}$.",
+        "**Järkevyys:** $T$ on kevyemmän kappaleen painon $3{,}92\\,\\text{N}$ ja raskaamman painon $7{,}85\\,\\text{N}$ välissä. Niin pitääkin olla."
+      ]
+    },
+    {
+      "id": "p-24",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 4,
+      "review": [
+        "fy4-16",
+        "fy4-5"
+      ],
+      "nimi": "Hissin lattian voima",
+      "kysymys": "Hissi lähtee liikkeelle ylöspäin. Sen kiihtyvyys on $1{,}2\\,\\text{m/s}^2$. Hississä seisoo henkilö, jonka massa on $60\\,\\text{kg}$. Laske lattian tukivoima henkilöön.",
+      "answer": 660.6,
+      "unit": "N",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 588.6,
+          "feedback": "Se on paino $mg$. Kun hissi kiihtyy ylös, tukivoima on painoa suurempi."
+        },
+        {
+          "value": 516.6,
+          "feedback": "Vähensit kiihtyvyyden. Ylöspäin kiihtyessä tukivoima on painoa suurempi, joten kiihtyvyys lisätään."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $m = 60\\,\\text{kg}$, $a = 1{,}2\\,\\text{m/s}^2$ ylös ja $g = 9{,}81\\,\\text{m/s}^2$. Kysytään $N$.",
+        "**Voimakuvio ja akseli:** Henkilöön vaikuttavat paino $\\overline{G}$ alas ja tukivoima $\\overline{N}$ ylös. $y$-akseli osoittaa ylös, kiihtyvyyden suuntaan.",
+        "**Periaate:** $\\Sigma F_y = ma_y$, eli $N - mg = ma$.",
+        "**Ratkaisu symbolisesti:** $N = m(g + a)$.",
+        "**Sijoitus:** $N = 60\\,\\text{kg} \\cdot (9{,}81 + 1{,}2)\\,\\text{m/s}^2 = 660{,}6\\,\\text{N} \\approx 661\\,\\text{N}$.",
+        "**Järkevyys:** Tulos on suurempi kuin paino $588{,}6\\,\\text{N}$, koska hissi kiihtyy ylös. Henkilö tuntuu hetken painavammalta."
+      ]
+    },
+    {
+      "id": "p-25",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 4,
+      "review": [
+        "fy4-14"
+      ],
+      "nimi": "Ilmanvastus hypyn alussa",
+      "kysymys": "Laskuvarjohyppääjän massa varusteineen on $80\\,\\text{kg}$. Ilmanvastus on jo kasvanut, ja hyppääjän kiihtyvyys alas on $4{,}0\\,\\text{m/s}^2$. Laske ilmanvastuksen suuruus.",
+      "answer": 464.8,
+      "unit": "N",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 784.8,
+          "feedback": "Se on paino. Ilmanvastus on painoa pienempi, koska hyppääjä kiihtyy vielä alas."
+        },
+        {
+          "value": 320,
+          "feedback": "Se on $ma$ eli kokonaisvoima. Kokonaisvoima on painon ja ilmanvastuksen erotus."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $m = 80\\,\\text{kg}$, $a = 4{,}0\\,\\text{m/s}^2$ alas ja $g = 9{,}81\\,\\text{m/s}^2$. Kysytään $F_\\text{v}$.",
+        "**Voimakuvio ja akseli:** Hyppääjään vaikuttavat paino $\\overline{G}$ alas ja ilmanvastus $\\overline{F}_\\text{v}$ ylös. Akseli osoittaa alas, kiihtyvyyden suuntaan.",
+        "**Periaate:** $\\Sigma F = ma$, eli $mg - F_\\text{v} = ma$.",
+        "**Ratkaisu symbolisesti:** $F_\\text{v} = m(g - a)$.",
+        "**Sijoitus:** $F_\\text{v} = 80\\,\\text{kg} \\cdot (9{,}81 - 4{,}0)\\,\\text{m/s}^2 = 464{,}8\\,\\text{N} \\approx 465\\,\\text{N}$.",
+        "**Järkevyys:** Ilmanvastus on pienempi kuin paino $784{,}8\\,\\text{N}$, koska hyppääjä kiihtyy vielä alas. Se on silti suurempi kuin nolla."
+      ]
+    },
+    {
+      "id": "p-26",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "math"
+      ],
+      "min": 5,
+      "review": [
+        "fy4-13",
+        "fy4-2"
+      ],
+      "figure": "fy4-13/karry-vt-points",
+      "nimi": "Kärryn kokonaisvoima pisteistä",
+      "kysymys": "Kuvan pisteet näyttävät kärryn nopeuden ajan funktiona. Kärry päästetään levosta. Kärryn massa on $0{,}50\\,\\text{kg}$. Määritä kärryyn vaikuttava kokonaisvoima pisteistä.",
+      "answer": 0.975,
+      "unit": "N",
+      "tolerance": 0.06,
+      "mistakes": [
+        {
+          "value": 1.95,
+          "feedback": "Se on kiihtyvyys ($\\text{m/s}^2$). Kokonaisvoima on massa kertaa kiihtyvyys. Kiihtyvyys on kuvaajan kulmakerroin."
+        },
+        {
+          "value": 0.256,
+          "feedback": "Jaoit massan kiihtyvyydellä. Kokonaisvoima on $ma$."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvasta:** pisteet ovat suunnilleen suoralla, joka menee pisteestä $(0\\,\\text{s};\\ 0\\,\\text{m/s})$ pisteeseen $(2{,}0\\,\\text{s};\\ 3{,}9\\,\\text{m/s})$.",
+        "**Kiihtyvyys kulmakertoimesta:** $a = \\dfrac{\\Delta v}{\\Delta t} = \\dfrac{3{,}9\\,\\text{m/s} - 0}{2{,}0\\,\\text{s} - 0} = 1{,}95\\,\\text{m/s}^2$.",
+        "**Periaate:** Newtonin toinen laki on $\\Sigma F = ma$.",
+        "**Sijoitus:** $\\Sigma F = 0{,}50\\,\\text{kg} \\cdot 1{,}95\\,\\text{m/s}^2 = 0{,}975\\,\\text{N} \\approx 0{,}98\\,\\text{N}$.",
+        "**Järkevyys:** Kärry on kevyt ja kiihtyvyys on noin kaksi, joten voima on noin yksi newton."
+      ]
+    },
+    {
+      "id": "p-27",
+      "tier": 2,
+      "kind": "choice",
+      "comp": [
+        "concept"
+      ],
+      "min": 3,
+      "review": [
+        "fy4-6"
+      ],
+      "nimi": "Rinteen kulman kasvattaminen",
+      "kysymys": "Laatikko on paikallaan kaltevalla lankulla. Lankun kulmaa kasvatetaan hitaasti. Laatikko pysyy vielä paikallaan. Miten lepokitka muuttuu?",
+      "choices": [
+        {
+          "text": "Se kasvaa, koska levossa $F_\\mu = mg\\sin\\alpha$.",
+          "correct": true,
+          "feedback": "Oikein. Lepokitka kumoaa painon komponentin $mg\\sin\\alpha$. Komponentti kasvaa, kun kulma kasvaa."
+        },
+        {
+          "text": "Se pysyy samana, koska lepokitka on aina $\\mu_0 N$.",
+          "feedback": "$\\mu_0 N$ on vain yläraja. Lepokitka on vain niin suuri kuin tarvitaan."
+        },
+        {
+          "text": "Se pienenee, koska tukivoima pienenee.",
+          "feedback": "Tukivoima pienenee, mutta lepokitka kumoaa painon komponentin $mg\\sin\\alpha$. Se kasvaa."
+        }
+      ],
+      "ratkaisu": [
+        "**Kysytty:** miten lepokitka $F_\\mu$ muuttuu, kun kulma $\\alpha$ kasvaa ja laatikko pysyy paikallaan.",
+        "**Periaate:** Levossa rinteen suunnassa voimien summa on nolla. Siis $F_\\mu = G_x = mg\\sin\\alpha$. Lepokitka on enintään $\\mu_0 N = \\mu_0 mg\\cos\\alpha$.",
+        "**Päätelmä:** Kun $\\alpha$ kasvaa, $\\sin\\alpha$ kasvaa ja lepokitka kasvaa. Laatikko alkaa liukua, kun $mg\\sin\\alpha$ ylittää ylärajan $\\mu_0 mg\\cos\\alpha$."
+      ]
+    },
+    {
+      "id": "p-28",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "math",
+        "transfer"
+      ],
+      "min": 5,
+      "review": [
+        "fy4-6"
+      ],
+      "nimi": "Kulma, jossa laatikko alkaa liukua",
+      "kysymys": "Laatikko on lankulla. Lankun kulmaa kasvatetaan hitaasti. Laatikon ja lankun lepokitkakerroin on $0{,}45$. Laske kulma, jossa laatikko alkaa juuri liukua.",
+      "answer": 24.23,
+      "unit": "°",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 26.7,
+          "feedback": "Käytit yhtälöä $\\sin\\alpha = \\mu_0$. Liukumisen rajalla $mg\\sin\\alpha = \\mu_0 mg\\cos\\alpha$. Siksi $\\tan\\alpha = \\mu_0$."
+        },
+        {
+          "value": 65.8,
+          "feedback": "Käytit kerrointa väärin päin: $\\tan\\alpha = 1/\\mu_0$. Oikein on $\\tan\\alpha = \\mu_0$."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $\\mu_0 = 0{,}45$. Kysytään kulma $\\alpha$, jossa liukuminen alkaa.",
+        "**Voimakuvio ja periaate:** Laatikkoon vaikuttavat paino (komponentit $G_x = mg\\sin\\alpha$ rinnettä alas ja $G_y = mg\\cos\\alpha$ pintaa kohti), tukivoima $\\overline{N}$ ja lepokitka ylös rinnettä. Pintaa vastaan kohtisuorassa $N = mg\\cos\\alpha$. Liukumisen rajalla kitka on lähtökitka $F_{\\mu_0} = \\mu_0 N$ ja $F_{\\mu_0} = G_x$.",
+        "**Ratkaisu symbolisesti:** $mg\\sin\\alpha = \\mu_0 mg\\cos\\alpha$. Siitä $\\tan\\alpha = \\mu_0$. Massa supistuu pois.",
+        "**Sijoitus:** $\\alpha = \\arctan 0{,}45 = 24{,}23^\\circ \\approx 24^\\circ$.",
+        "**Järkevyys:** Kulma on alle $45^\\circ$, koska $\\mu_0 < 1$. Isompi kitkakerroin antaisi isomman kulman."
+      ]
+    }
+  ]
+}

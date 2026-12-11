@@ -1,0 +1,965 @@
+{
+ "v": 1,
+ "tehtavat": [
+  {
+   "id": "p-1",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy3-4"
+   ],
+   "nimi": "Pressure on an area",
+   "kysymys": "A force of $2.0\\,\\text{kN}$ presses on a floor over an area of $0.040\\,\\text{m}^2$. Calculate the pressure in kilopascals.",
+   "answer": 50.0,
+   "unit": "kPa",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 50000,
+     "feedback": "This is the pressure in pascals. The answer was asked in kilopascals: divide by one thousand."
+    },
+    {
+     "value": 2e-05,
+     "feedback": "You divided the area by the force. Pressure is force divided by area."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $F = 2.0\\,\\text{kN} = 2000\\,\\text{N}$, $A = 0.040\\,\\text{m}^2$; find $p$.",
+    "**Principle:** Pressure is the force perpendicular to a surface per unit area, $p = F/A$.",
+    "**Substitution:** $p = \\dfrac{2000\\,\\text{N}}{0.040\\,\\text{m}^2} = 50\\,000\\,\\text{Pa} = 50\\,\\text{kPa}$.",
+    "**Check:** This is about half of atmospheric pressure, which is reasonable for a $2\\,\\text{kN}$ load on a small area."
+   ]
+  },
+  {
+   "id": "p-2",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "graph"
+   ],
+   "min": 1,
+   "review": [
+    "fy3-4"
+   ],
+   "figure": "fy3-4/pressure-area",
+   "nimi": "Same force, different area",
+   "kysymys": "In the figure the same brick presses on the surface with the same force in two ways. How many times as large is the pressure when the brick stands upright than when it lies on its side?",
+   "choices": [
+    {
+     "text": "Three times as large, because the contact area is one third when upright.",
+     "correct": true,
+     "feedback": "Correct. Pressure is $p = F/A$, and with $1/3$ of the area the pressure is three times as large."
+    },
+    {
+     "text": "Equal, because the force is the same.",
+     "feedback": "The force is the same, but pressure is force per area. The area differs, so the pressure differs."
+    },
+    {
+     "text": "One third, because the weight is spread over a smaller area.",
+     "feedback": "Spreading a force over a smaller area gives a greater pressure, not a smaller one."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the figure:** The force arrows are equally long. Upright the contact area is $A_1$, on its side $A_2 = 3A_1$.",
+    "**Principle:** $p = F/A$. For the same $F$ the pressure is inversely proportional to the area.",
+    "**Conclusion:** $p_1/p_2 = A_2/A_1 = 3$. Upright, the pressure is three times as large."
+   ]
+  },
+  {
+   "id": "p-3",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy3-4"
+   ],
+   "nimi": "Pressure in a pool",
+   "kysymys": "The water in a pool is $5.0\\,\\text{m}$ deep. The density of water is $1000\\,\\text{kg/m}^3$. Calculate the hydrostatic pressure at the bottom in kilopascals.",
+   "answer": 49.05,
+   "unit": "kPa",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 49050,
+     "feedback": "This is the pressure in pascals. The answer was asked in kilopascals."
+    },
+    {
+     "value": 150.1,
+     "feedback": "You added atmospheric pressure. Hydrostatic pressure is only the part caused by the liquid."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $h = 5.0\\,\\text{m}$, $\\rho = 1000\\,\\text{kg/m}^3$, $g = 9.81\\,\\text{m/s}^2$; find the hydrostatic pressure $p$.",
+    "**Principle:** The weight of the liquid causes at depth $h$ the pressure $p = \\rho g h$.",
+    "**Substitution:** $p = 1000\\,\\text{kg/m}^3 \\cdot 9.81\\,\\text{m/s}^2 \\cdot 5.0\\,\\text{m} = 49\\,050\\,\\text{Pa} \\approx 49\\,\\text{kPa}$.",
+    "**Check:** A ten-metre column of water gives about $100\\,\\text{kPa}$, so five metres gives about half of that."
+   ]
+  },
+  {
+   "id": "p-4",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math",
+    "graph"
+   ],
+   "min": 2,
+   "review": [
+    "fy3-4"
+   ],
+   "figure": "fy3-4/pressure-depth",
+   "nimi": "Total pressure at ten metres",
+   "kysymys": "The graph shows the pressure of water as a function of depth. Read the pressure at the surface from the graph. Use it and the hydrostatic pressure to calculate the total pressure at a depth of $10\\,\\text{m}$. The density of water is $1000\\,\\text{kg/m}^3$.",
+   "answer": 199.1,
+   "unit": "kPa",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 98.1,
+     "feedback": "This is the hydrostatic pressure alone. The total pressure also includes the pressure at the surface."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the graph:** At the surface ($h = 0$) the pressure is $p_0 = 101\\,\\text{kPa}$.",
+    "**Principle:** The total pressure is $p = p_0 + \\rho g h$.",
+    "**Substitution:** $\\rho g h = 1000 \\cdot 9.81 \\cdot 10\\,\\text{Pa} = 98.1\\,\\text{kPa}$, so $p = 101\\,\\text{kPa} + 98.1\\,\\text{kPa} = 199.1\\,\\text{kPa} \\approx 199\\,\\text{kPa}$.",
+    "**Check:** The result is close to the value $199\\,\\text{kPa}$ on the graph at $10\\,\\text{m}$."
+   ]
+  },
+  {
+   "id": "p-5",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy3-4",
+    "fy3-10"
+   ],
+   "nimi": "Tyre pressure gauge",
+   "kysymys": "A car tyre gauge shows $180\\,\\text{kPa}$. Atmospheric pressure is $101\\,\\text{kPa}$. What is the total pressure of the air in the tyre?",
+   "choices": [
+    {
+     "text": "$281\\,\\text{kPa}$",
+     "correct": true,
+     "feedback": "Correct. The gauge shows the overpressure, so the total pressure is $180\\,\\text{kPa} + 101\\,\\text{kPa} = 281\\,\\text{kPa}$."
+    },
+    {
+     "text": "$180\\,\\text{kPa}$",
+     "feedback": "The gauge reading is the overpressure, the difference from atmospheric pressure. The total also includes atmospheric pressure."
+    },
+    {
+     "text": "$79\\,\\text{kPa}$",
+     "feedback": "You subtracted atmospheric pressure. Inside the tyre the pressure is above atmospheric, so it is added."
+    }
+   ],
+   "ratkaisu": [
+    "**Given:** overpressure $180\\,\\text{kPa}$, atmospheric pressure $101\\,\\text{kPa}$.",
+    "**Principle:** The gauge shows the difference between the gas pressure and atmospheric pressure, so $p = p_\\text{over} + p_0$.",
+    "**Conclusion:** $p = 180\\,\\text{kPa} + 101\\,\\text{kPa} = 281\\,\\text{kPa}$. This total pressure goes into the gas laws."
+   ]
+  },
+  {
+   "id": "p-6",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "communication"
+   ],
+   "min": 1,
+   "review": [
+    "fy3-4"
+   ],
+   "nimi": "Drinking with a straw",
+   "kysymys": "Someone says a straw sucks the drink into the mouth. Which explanation is physically correct?",
+   "choices": [
+    {
+     "text": "The pressure in the mouth drops, and the atmospheric pressure on the surface of the liquid pushes the drink up the straw.",
+     "correct": true,
+     "feedback": "Correct. A pressure difference pushes the liquid towards the lower pressure. There is no suction."
+    },
+    {
+     "text": "The straw pulls the liquid up with a suction force.",
+     "feedback": "Suction pulls nothing. The liquid is acted on only by the pushing force that the pressure difference causes."
+    },
+    {
+     "text": "The air in the mouth presses the liquid upwards.",
+     "feedback": "The pressure in the mouth is lower than outside, so nothing pushes from there. The pushing pressure is at the surface of the liquid."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** Pressure always causes a pushing force against a surface. A liquid moves towards the lower pressure.",
+    "**Reasoning:** The pressure in the mouth drops, and at the surface of the drink the atmospheric pressure is greater. The greater pressure pushes the drink into the straw.",
+    "**Conclusion:** The correct explanation is the pressure difference. The straw pulls nothing."
+   ]
+  },
+  {
+   "id": "p-7",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math",
+    "graph"
+   ],
+   "min": 1,
+   "review": [
+    "fy3-3"
+   ],
+   "figure": "fy3-3/kelvin-scale",
+   "nimi": "Body temperature in kelvins",
+   "kysymys": "Human body temperature is $37\\,{}^\\circ\\text{C}$. Calculate the temperature in kelvins. The figure shows the Celsius and Kelvin scales side by side.",
+   "answer": 310.15,
+   "unit": "K",
+   "tolerance": 0.01,
+   "mistakes": [
+    {
+     "value": 37,
+     "feedback": "That is the Celsius value. Add $273.15$ to get kelvins."
+    },
+    {
+     "value": -236.15,
+     "feedback": "You subtracted $273.15$. Going from Celsius to kelvin you add."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the figure:** The scale intervals are equal, and $0\\,{}^\\circ\\text{C}$ is $273.15\\,\\text{K}$.",
+    "**Principle:** $T = \\theta + 273.15$.",
+    "**Substitution:** $T = 37 + 273.15 = 310.15\\,\\text{K} \\approx 310\\,\\text{K}$.",
+    "**Check:** Body temperature is somewhat above $0\\,{}^\\circ\\text{C}$, so the kelvin value is a little over $273$."
+   ]
+  },
+  {
+   "id": "p-8",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy3-9"
+   ],
+   "figure": "fy3-9/boyle-points",
+   "nimi": "Pressure in a larger volume",
+   "kysymys": "The figure shows the pressure of air as a function of volume at constant temperature. What is the pressure when the volume is $50\\,\\text{ml}$?",
+   "answer": 40.0,
+   "unit": "kPa",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 100,
+     "feedback": "This is the pressure in the figure at $20\\,\\text{ml}$. Here the volume is $50\\,\\text{ml}$, and the pressure decreases as the volume grows."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the graph:** At every point the product $pV$ is the same: for example $100\\,\\text{kPa} \\cdot 20\\,\\text{ml} = 2000\\,\\text{kPa}\\cdot\\text{ml}$.",
+    "**Principle:** At constant temperature $pV$ is constant (Boyle's law), so $p = \\dfrac{pV}{V}$.",
+    "**Substitution:** $p = \\dfrac{2000\\,\\text{kPa}\\cdot\\text{ml}}{50\\,\\text{ml}} = 40\\,\\text{kPa}$.",
+    "**Check:** The volume is larger than the largest in the figure ($40\\,\\text{ml}$, $50\\,\\text{kPa}$), so the pressure is below $50\\,\\text{kPa}$."
+   ]
+  },
+  {
+   "id": "p-9",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy3-9"
+   ],
+   "figure": "fy3-9/kelvin-points",
+   "nimi": "Pressure in a hotter vessel",
+   "kysymys": "The figure shows the pressure of air in a closed rigid vessel as a function of the kelvin temperature. What is the pressure at a temperature of $400\\,\\text{K}$?",
+   "answer": 160.0,
+   "unit": "kPa",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 140,
+     "feedback": "This is the last point in the figure, at $350\\,\\text{K}$. The temperature is now $400\\,\\text{K}$, so the pressure is even higher."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the graph:** The points lie on a line through the origin: $80\\,\\text{kPa}/200\\,\\text{K} = 120\\,\\text{kPa}/300\\,\\text{K} = 0.40\\,\\text{kPa/K}$.",
+    "**Principle:** At constant volume $p/T$ is constant, so $p = 0.40\\,\\text{kPa/K} \\cdot T$.",
+    "**Substitution:** $p = 0.40\\,\\text{kPa/K} \\cdot 400\\,\\text{K} = 160\\,\\text{kPa}$.",
+    "**Check:** The temperature is higher than at the last point in the figure ($140\\,\\text{kPa}$), so the pressure is higher than that."
+   ]
+  },
+  {
+   "id": "p-10",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "graph"
+   ],
+   "min": 1,
+   "review": [
+    "fy3-9"
+   ],
+   "figure": "fy3-9/iso-processes",
+   "nimi": "An isochoric change",
+   "kysymys": "In the right-hand change of the figure a rigid, closed vessel warms and the pressure gauge pointer turns to a higher reading. Which quantity stays constant?",
+   "choices": [
+    {
+     "text": "The volume, because the vessel is rigid.",
+     "correct": true,
+     "feedback": "Correct. The volume does not change, so this is an isochoric change. The pressure grows with the temperature."
+    },
+    {
+     "text": "The pressure, because the vessel is closed.",
+     "feedback": "The pressure does not stay constant: the pointer turns to a higher reading."
+    },
+    {
+     "text": "The temperature, because the amount of gas does not change.",
+     "feedback": "The vessel is warming, so the temperature changes."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the figure:** On the right the vessel is rigid and closed, and the pressure $p_2$ is higher than at the start.",
+    "**Principle:** The volume of a rigid vessel does not change, so the change is isochoric: $p/T$ is constant.",
+    "**Conclusion:** The volume (and the amount of gas) stays constant."
+   ]
+  },
+  {
+   "id": "p-11",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "experiment"
+   ],
+   "min": 1,
+   "review": [
+    "fy3-9"
+   ],
+   "nimi": "A Boyle's law experiment",
+   "kysymys": "In an experiment on Boyle's law the plunger of a syringe is pushed in and the pressure is read. Why is the plunger pushed slowly?",
+   "choices": [
+    {
+     "text": "When compressed slowly, the temperature has time to stay at the temperature of the surroundings, so it is constant.",
+     "correct": true,
+     "feedback": "Correct. Boyle's law holds at constant temperature. Fast compression would warm the gas."
+    },
+    {
+     "text": "So that the amount of gas would grow.",
+     "feedback": "The amount of substance does not change when the syringe is closed."
+    },
+    {
+     "text": "So that the pressure would stay constant.",
+     "feedback": "The pressure grows as the volume shrinks. It is not meant to stay constant."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** Boyle's law $p_1V_1 = p_2V_2$ holds when the temperature and the amount of gas are constant.",
+    "**Reasoning:** Fast compression does work on the gas faster than heat can leave, and the gas warms. Slow compression keeps the temperature at the level of the surroundings.",
+    "**Conclusion:** The plunger is pushed slowly to keep the temperature constant."
+   ]
+  },
+  {
+   "id": "p-12",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy3-10"
+   ],
+   "nimi": "Pressure of a gas in a vessel",
+   "kysymys": "A vessel holds $0.50\\,\\text{mol}$ of an ideal gas at a temperature of $300\\,\\text{K}$. The volume of the vessel is $10.0\\,\\text{l}$. Calculate the pressure of the gas in kilopascals.",
+   "answer": 124.65,
+   "unit": "kPa",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 124650,
+     "feedback": "This is the pressure in pascals. The answer was asked in kilopascals."
+    },
+    {
+     "value": 0.12465,
+     "feedback": "The volume was not converted to cubic metres: $10.0\\,\\text{l} = 0.0100\\,\\text{m}^3$."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $n = 0.50\\,\\text{mol}$, $T = 300\\,\\text{K}$, $V = 10.0\\,\\text{l}$; find $p$.",
+    "**Principle:** The ideal gas law $pV = nRT$, so $p = \\dfrac{nRT}{V}$.",
+    "**Conversion:** $V = 10.0\\,\\text{l} = 0.0100\\,\\text{m}^3$.",
+    "**Substitution:** $p = \\dfrac{0.50\\,\\text{mol} \\cdot 8.31\\,\\text{J/(mol}\\cdot\\text{K)} \\cdot 300\\,\\text{K}}{0.0100\\,\\text{m}^3} = 124\\,650\\,\\text{Pa} \\approx 125\\,\\text{kPa}$.",
+    "**Check:** The result is a little above atmospheric pressure, which fits a small amount of gas in a few litres."
+   ]
+  },
+  {
+   "id": "p-13",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math",
+    "graph"
+   ],
+   "min": 1,
+   "review": [
+    "fy3-10"
+   ],
+   "figure": "fy3-10/mole-masses",
+   "nimi": "Mass of carbon dioxide",
+   "kysymys": "The figure shows the molar masses of three gases. Calculate the mass in grams of a sample of $2.50\\,\\text{mol}$ of carbon dioxide.",
+   "answer": 110.0,
+   "unit": "g",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 44.0,
+     "feedback": "This is the mass of one mole. There are $2.50\\,\\text{mol}$, so multiply by the amount of substance."
+    },
+    {
+     "value": 17.6,
+     "feedback": "You divided the molar mass by the amount. Mass is obtained by multiplying: $m = nM$."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the figure:** The molar mass of carbon dioxide is $M = 44.0\\,\\text{g/mol}$.",
+    "**Principle:** The amount of substance $n = m/M$, so $m = nM$.",
+    "**Substitution:** $m = 2.50\\,\\text{mol} \\cdot 44.0\\,\\text{g/mol} = 110\\,\\text{g}$.",
+    "**Check:** Two and a half moles weigh two and a half times the mass of one mole."
+   ]
+  },
+  {
+   "id": "p-14",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math",
+    "graph"
+   ],
+   "min": 1,
+   "review": [
+    "fy3-11"
+   ],
+   "figure": "fy3-11/pv-isobaari",
+   "nimi": "Expansion work from a graph",
+   "kysymys": "The graph shows the pressure of a gas in a cylinder as a function of volume. The gas expands at constant pressure. Calculate the work done by the gas.",
+   "answer": 750.0,
+   "unit": "J",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 250,
+     "feedback": "This is the pressure in kilopascals, not the work. Work is pressure times the change in volume."
+    },
+    {
+     "value": 1000,
+     "feedback": "You used the final volume $4.0\\,\\text{l}$. The work needs the change in volume $\\Delta V = V_2 - V_1$."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the graph:** $p = 250\\,\\text{kPa}$ stays constant, $V_1 = 1.0\\,\\text{l}$ and $V_2 = 4.0\\,\\text{l}$, so $\\Delta V = 3.0\\,\\text{l}$.",
+    "**Principle:** A gas expanding at constant pressure does work $W_\\text{k} = p\\Delta V$, the area under the graph.",
+    "**Conversion:** $3.0\\,\\text{l} = 3.0\\cdot 10^{-3}\\,\\text{m}^3$ and $250\\,\\text{kPa} = 2.5\\cdot 10^{5}\\,\\text{Pa}$.",
+    "**Substitution:** $W_\\text{k} = 2.5\\cdot 10^{5}\\,\\text{Pa} \\cdot 3.0\\cdot 10^{-3}\\,\\text{m}^3 = 750\\,\\text{J}$.",
+    "**Check:** An expanding gas does positive work, and $750\\,\\text{J}$ matches the area of the rectangle under the graph."
+   ]
+  },
+  {
+   "id": "p-15",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy3-5",
+    "fy3-11"
+   ],
+   "nimi": "Change in the internal energy of a gas",
+   "kysymys": "A gas receives heat of $500\\,\\text{J}$ and expands, doing work $W_\\text{k} = 300\\,\\text{J}$. Calculate the change in the internal energy of the gas.",
+   "answer": 200.0,
+   "unit": "J",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 800,
+     "feedback": "You added the heat and the work done by the gas. Work done by the gas takes energy away, so it is subtracted."
+    },
+    {
+     "value": -200,
+     "feedback": "You subtracted the wrong way round. The change in internal energy is $Q - W_\\text{k}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $Q = 500\\,\\text{J}$ into the gas, $W_\\text{k} = 300\\,\\text{J}$ done by the gas; find $\\Delta U$.",
+    "**Principle:** The first law of thermodynamics: $\\Delta U = Q - W_\\text{k}$, because work done by the gas takes energy away.",
+    "**Substitution:** $\\Delta U = 500\\,\\text{J} - 300\\,\\text{J} = 200\\,\\text{J}$.",
+    "**Check:** The gas received more energy than it gave away as work, so the internal energy grows."
+   ]
+  },
+  {
+   "id": "p-16",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy3-11"
+   ],
+   "nimi": "Efficiency of an engine",
+   "kysymys": "In one cycle a heat engine takes in heat $Q_1 = 2000\\,\\text{J}$ and does work $W_\\text{k} = 500\\,\\text{J}$. Calculate the efficiency of the engine as a percentage.",
+   "answer": 25.0,
+   "unit": "%",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 0.25,
+     "feedback": "This is the efficiency as a plain number. Multiply by one hundred for a percentage."
+    },
+    {
+     "value": 400,
+     "feedback": "You divided the heat by the work. Efficiency is the work divided by the heat taken in."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $Q_1 = 2000\\,\\text{J}$, $W_\\text{k} = 500\\,\\text{J}$; find $\\eta$.",
+    "**Principle:** Efficiency is the share of the heat taken in that becomes work, $\\eta = W_\\text{k}/Q_1$.",
+    "**Substitution:** $\\eta = \\dfrac{500\\,\\text{J}}{2000\\,\\text{J}} = 0.25 = 25\\,\\%$.",
+    "**Check:** The result is below $100\\,\\%$, as it must be for a heat engine."
+   ]
+  },
+  {
+   "id": "p-17",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "graph"
+   ],
+   "min": 1,
+   "review": [
+    "fy3-10"
+   ],
+   "figure": "fy3-10/paine-ja-tekijat",
+   "nimi": "Two changes at once",
+   "kysymys": "In the figure the pressure doubles when the number of particles, the kelvin temperature or the inverse of the volume doubles. What happens to the pressure when both the number of particles and the kelvin temperature double and the volume stays the same?",
+   "choices": [
+    {
+     "text": "The pressure becomes four times as large.",
+     "correct": true,
+     "feedback": "Correct. By the ideal gas law $p = nRT/V$, so when $n$ and $T$ double, $p$ changes by the factor $2 \\cdot 2 = 4$."
+    },
+    {
+     "text": "The pressure doubles.",
+     "feedback": "Each change alone doubles the pressure, so together they do more than double it."
+    },
+    {
+     "text": "The pressure stays the same.",
+     "feedback": "Each change increases the pressure; they do not cancel."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the figure:** According to the figure $2N$ gives the pressure $2p$ and $2T$ gives the pressure $2p$.",
+    "**Principle:** $p = nRT/V$, so the pressure is directly proportional to both $n$ and $T$.",
+    "**Conclusion:** $p_2 = 2 \\cdot 2 \\cdot p = 4p$."
+   ]
+  },
+  {
+   "id": "p-18",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "communication"
+   ],
+   "min": 1,
+   "review": [
+    "fy3-11"
+   ],
+   "nimi": "Why efficiency is below a hundred percent",
+   "kysymys": "Why is the efficiency of a heat engine always below $100\\,\\%$?",
+   "choices": [
+    {
+     "text": "Some of the heat taken in must be released to the cooler surroundings as heat $Q_2$, so the work is smaller than $Q_1$.",
+     "correct": true,
+     "feedback": "Correct. In a cycle $W_\\text{k} = Q_1 - Q_2$, and $Q_2 > 0$."
+    },
+    {
+     "text": "Friction turns all the extra energy into loss.",
+     "feedback": "Removing friction does not help either. Heat $Q_2$ must always be released, even without friction."
+    },
+    {
+     "text": "The engine cannot get all of the heat $Q_1$ into its gas.",
+     "feedback": "The gas does receive the heat $Q_1$. The limit arises because some heat must be released."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** In a cycle the internal energy of the gas does not change, so $W_\\text{k} = Q_1 - Q_2$.",
+    "**Reasoning:** The engine works only when heat flows to the cooler surroundings, so $Q_2 > 0$.",
+    "**Conclusion:** $W_\\text{k} < Q_1$, so $\\eta = W_\\text{k}/Q_1 < 1$."
+   ]
+  },
+  {
+   "id": "p-19",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 4,
+   "review": [
+    "fy3-4"
+   ],
+   "nimi": "Pressure in a syringe",
+   "kysymys": "The plunger of a syringe has a diameter of $1.8\\,\\text{cm}$. It is pushed with a force of $40\\,\\text{N}$. Calculate the pressure of the liquid in kilopascals.",
+   "answer": 157.0,
+   "unit": "kPa",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 123.45679012,
+     "feedback": "You used the diameter as the area. The area is the area of a circle $A = \\pi r^2$, and $r$ is half the diameter."
+    },
+    {
+     "value": 39.3,
+     "feedback": "You used the diameter as the radius. The radius is half of the diameter."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $d = 1.8\\,\\text{cm}$, $F = 40\\,\\text{N}$; find $p$.",
+    "**Principle:** Pressure is $p = F/A$, and the area of the plunger is the area of a circle $A = \\pi r^2 = \\pi (d/2)^2$.",
+    "**Conversion:** $d = 1.8\\,\\text{cm} = 0.018\\,\\text{m}$, so $r = 0.0090\\,\\text{m}$.",
+    "**Substitution:** $A = \\pi (0.0090\\,\\text{m})^2 = 2.545\\cdot 10^{-4}\\,\\text{m}^2$, and $p = \\dfrac{40\\,\\text{N}}{2.545\\cdot 10^{-4}\\,\\text{m}^2} = 1.57\\cdot 10^{5}\\,\\text{Pa} \\approx 157\\,\\text{kPa}$.",
+    "**Check:** On a small area even a small force gives a pressure above atmospheric."
+   ]
+  },
+  {
+   "id": "p-20",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math",
+    "graph"
+   ],
+   "min": 5,
+   "review": [
+    "fy3-4"
+   ],
+   "figure": "fy3-4/two-liquids",
+   "nimi": "Density of liquid B",
+   "kysymys": "The graph shows the pressure of two liquids as a function of depth. Read the pressure of liquid B at depths $0$ and $10\\,\\text{m}$ and calculate the density of liquid B.",
+   "answer": 1529.05,
+   "unit": "kg/m³",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 1019.4,
+     "feedback": "You calculated the density of liquid A. Liquid B is the steeper line in the graph."
+    },
+    {
+     "value": 2548.41997961,
+     "feedback": "You used the total pressure $250\\,\\text{kPa}$. The density needs only the hydrostatic pressure, the increase from the surface."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the graph:** The pressure of liquid B is $100\\,\\text{kPa}$ at the surface and $250\\,\\text{kPa}$ at the depth $h = 10\\,\\text{m}$. The hydrostatic pressure is $\\rho g h = 250\\,\\text{kPa} - 100\\,\\text{kPa} = 150\\,\\text{kPa}$.",
+    "**Principle:** $p_\\text{hydr} = \\rho g h$, so $\\rho = \\dfrac{p_\\text{hydr}}{g h}$.",
+    "**Substitution:** $\\rho = \\dfrac{150\\,000\\,\\text{Pa}}{9.81\\,\\text{m/s}^2 \\cdot 10\\,\\text{m}} = 1529\\,\\text{kg/m}^3 \\approx 1530\\,\\text{kg/m}^3$.",
+    "**Check:** Liquid B is denser than water ($1000\\,\\text{kg/m}^3$) and has the steeper line, which fits."
+   ]
+  },
+  {
+   "id": "p-21",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 5,
+   "review": [
+    "fy3-9",
+    "fy3-10"
+   ],
+   "nimi": "Air is warmed and compressed",
+   "kysymys": "A closed cylinder holds air of $2.0\\,\\text{l}$ at a pressure of $101\\,\\text{kPa}$ and a temperature of $20\\,{}^\\circ\\text{C}$. The gas is compressed to a volume of $1.5\\,\\text{l}$ and its temperature rises to $60\\,{}^\\circ\\text{C}$. Calculate the new pressure of the gas.",
+   "answer": 153.0,
+   "unit": "kPa",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 404.0,
+     "feedback": "You used degrees Celsius. In gas laws the temperature is substituted in kelvins."
+    },
+    {
+     "value": 134.66666667,
+     "feedback": "You took only the volume into account. The rise in temperature increases the pressure further."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $V_1 = 2.0\\,\\text{l}$, $p_1 = 101\\,\\text{kPa}$, $\\theta_1 = 20\\,{}^\\circ\\text{C}$, $V_2 = 1.5\\,\\text{l}$, $\\theta_2 = 60\\,{}^\\circ\\text{C}$; find $p_2$.",
+    "**Principle:** The amount of gas stays the same, so $\\dfrac{p_1V_1}{T_1} = \\dfrac{p_2V_2}{T_2}$, giving $p_2 = p_1\\dfrac{V_1}{V_2}\\dfrac{T_2}{T_1}$.",
+    "**Conversion:** $T_1 = 293.15\\,\\text{K}$ and $T_2 = 333.15\\,\\text{K}$. The litres can stay, because the ratio of the volumes cancels the unit.",
+    "**Substitution:** $p_2 = 101\\,\\text{kPa} \\cdot \\dfrac{2.0}{1.5} \\cdot \\dfrac{333.15}{293.15} = 153\\,\\text{kPa}$.",
+    "**Check:** Both the compression and the warming increase the pressure, so the result is above $101\\,\\text{kPa} \\cdot 2.0/1.5 = 135\\,\\text{kPa}$."
+   ]
+  },
+  {
+   "id": "p-22",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math",
+    "graph"
+   ],
+   "min": 5,
+   "review": [
+    "fy3-10"
+   ],
+   "figure": "fy3-10/pt-suorat",
+   "nimi": "Amount of gas A",
+   "kysymys": "The figure shows the pressure of the gas in two identical rigid vessels as a function of the kelvin temperature. The volume of a vessel is $2.0\\,\\text{l}$. Calculate the amount of substance of gas A by reading its pressure from the graph at a temperature of $400\\,\\text{K}$.",
+   "answer": 0.0602,
+   "unit": "mol",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 60.17,
+     "feedback": "The volume was not converted to cubic metres. The ideal gas law uses $\\text{Pa}$ and $\\text{m}^3$."
+    },
+    {
+     "value": 0.0361,
+     "feedback": "You read the pressure of gas B. Gas A is the steeper line in the figure."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the graph:** The pressure of gas A is $100\\,\\text{kPa}$ at $400\\,\\text{K}$.",
+    "**Principle:** $pV = nRT$, so $n = \\dfrac{pV}{RT}$.",
+    "**Conversion:** $p = 100\\,\\text{kPa} = 1.00\\cdot 10^{5}\\,\\text{Pa}$ and $V = 2.0\\,\\text{l} = 2.0\\cdot 10^{-3}\\,\\text{m}^3$.",
+    "**Substitution:** $n = \\dfrac{1.00\\cdot 10^{5}\\,\\text{Pa} \\cdot 2.0\\cdot 10^{-3}\\,\\text{m}^3}{8.31\\,\\text{J/(mol}\\cdot\\text{K)} \\cdot 400\\,\\text{K}} = 0.0602\\,\\text{mol}$.",
+    "**Check:** Two litres of gas at atmospheric pressure at room temperature is about $0.08\\,\\text{mol}$, so the result is of the same order."
+   ]
+  },
+  {
+   "id": "p-23",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "experiment",
+    "graph"
+   ],
+   "min": 6,
+   "review": [
+    "fy3-13",
+    "fy3-3"
+   ],
+   "figure": "fy3-3/extrapolation-points",
+   "nimi": "Estimate of absolute zero",
+   "kysymys": "The figure shows the measuring points $(\\theta, p)$ of a gas in a closed vessel. Draw a line through the points and extend it until the pressure is zero. Calculate at what Celsius temperature the pressure would be zero. Use the end points of the figure, $0\\,{}^\\circ\\text{C}$ and $100\\,{}^\\circ\\text{C}$.",
+   "answer": -272.7,
+   "unit": "°C",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": -100,
+     "feedback": "An estimate by eye does not give a number yet. Calculate the slope of the line and solve for the zero point."
+    },
+    {
+     "value": 272.7,
+     "feedback": "The sign is wrong. Zero pressure is below zero on the Celsius scale."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the graph:** The end points are $(0\\,{}^\\circ\\text{C};\\ 75\\,\\text{kPa})$ and $(100\\,{}^\\circ\\text{C};\\ 102.5\\,\\text{kPa})$.",
+    "**Principle:** The points are on a line $p = a\\theta + b$. The slope is $a = \\dfrac{\\Delta p}{\\Delta\\theta} = \\dfrac{27.5\\,\\text{kPa}}{100\\,{}^\\circ\\text{C}} = 0.275\\,\\text{kPa/}^\\circ\\text{C}$ and $b = 75\\,\\text{kPa}$.",
+    "**Solution:** $p = 0$ when $\\theta = -\\dfrac{b}{a} = -\\dfrac{75\\,\\text{kPa}}{0.275\\,\\text{kPa/}^\\circ\\text{C}} = -272.7\\,{}^\\circ\\text{C} \\approx -273\\,{}^\\circ\\text{C}$.",
+    "**Check:** The result is close to absolute zero, $-273.15\\,{}^\\circ\\text{C}$. It is a prediction of the gas model, because a real gas condenses before that."
+   ]
+  },
+  {
+   "id": "p-24",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 6,
+   "review": [
+    "fy3-10"
+   ],
+   "nimi": "Mass of the air in a room",
+   "kysymys": "The dimensions of a room are $4.0\\,\\text{m} \\times 5.0\\,\\text{m} \\times 2.5\\,\\text{m}$. Atmospheric pressure is $101\\,\\text{kPa}$ and the temperature is $20\\,{}^\\circ\\text{C}$. The molar mass of air is $29.0\\,\\text{g/mol}$. Calculate the mass of the air.",
+   "answer": 60.1,
+   "unit": "kg",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 60117,
+     "feedback": "This is a mass in grams, because the molar mass is in $\\text{g/mol}$. Divide by one thousand to get kilograms."
+    },
+    {
+     "value": 881.2,
+     "feedback": "You used the temperature $20$ as kelvins. Degrees Celsius must be converted to kelvins: $293.15\\,\\text{K}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $V = 4.0 \\cdot 5.0 \\cdot 2.5\\,\\text{m}^3 = 50\\,\\text{m}^3$, $p = 101\\,\\text{kPa}$, $T = 293.15\\,\\text{K}$, $M = 29.0\\,\\text{g/mol} = 0.0290\\,\\text{kg/mol}$; find $m$.",
+    "**Principle:** $pV = nRT$ and $n = m/M$, so $pV = \\dfrac{m}{M}RT$ and $m = \\dfrac{pVM}{RT}$.",
+    "**Conversion:** $p = 101\\,\\text{kPa} = 1.01\\cdot 10^{5}\\,\\text{Pa}$.",
+    "**Substitution:** $m = \\dfrac{1.01\\cdot 10^{5}\\,\\text{Pa} \\cdot 50\\,\\text{m}^3 \\cdot 0.0290\\,\\text{kg/mol}}{8.31\\,\\text{J/(mol}\\cdot\\text{K)} \\cdot 293.15\\,\\text{K}} = 60.1\\,\\text{kg}$.",
+    "**Check:** The density of air is about $1.2\\,\\text{kg/m}^3$, so $50\\,\\text{m}^3$ weighs about $60\\,\\text{kg}$."
+   ]
+  },
+  {
+   "id": "p-25",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math",
+    "graph"
+   ],
+   "min": 4,
+   "review": [
+    "fy3-11"
+   ],
+   "figure": "fy3-11/heat-engine",
+   "nimi": "Heat released",
+   "kysymys": "In the engine in the figure the work is $40\\,\\%$ of the heat taken in, $Q_1$. A similar engine takes in heat $Q_1 = 2.5\\,\\text{kJ}$ in a cycle. Calculate the heat $Q_2$ released to the cold surroundings.",
+   "answer": 1.5,
+   "unit": "kJ",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 1.0,
+     "feedback": "This is the work done by the engine, $W_\\text{k}$. The question asks for the released heat $Q_2 = Q_1 - W_\\text{k}$."
+    },
+    {
+     "value": 0.4,
+     "feedback": "This is the efficiency as a plain number. First calculate the work and then the released heat."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading the figure:** The work is $40\\,\\%$ of the heat $Q_1$, so $\\eta = 0.40$. The arrows: $Q_1 = 60$, $W_\\text{k} = 24$, $Q_2 = 36$ units.",
+    "**Principle:** $W_\\text{k} = \\eta Q_1$ and in a cycle $Q_1 = W_\\text{k} + Q_2$, so $Q_2 = Q_1 - \\eta Q_1 = (1 - \\eta)Q_1$.",
+    "**Substitution:** $Q_2 = (1 - 0.40) \\cdot 2.5\\,\\text{kJ} = 1.5\\,\\text{kJ}$.",
+    "**Check:** In the figure $Q_2/Q_1 = 36/60 = 0.60$, and $0.60 \\cdot 2.5\\,\\text{kJ} = 1.5\\,\\text{kJ}$."
+   ]
+  },
+  {
+   "id": "p-26",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 4,
+   "review": [
+    "fy3-5",
+    "fy3-11"
+   ],
+   "nimi": "A compressed gas releases heat",
+   "kysymys": "A gas is compressed at a constant pressure of $200\\,\\text{kPa}$, and its volume decreases by $3.0\\,\\text{l}$. At the same time the gas releases heat of $400\\,\\text{J}$ to the surroundings. Calculate the change in the internal energy of the gas.",
+   "answer": 200.0,
+   "unit": "J",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": -1000,
+     "feedback": "You used both the work and the heat as negative. In compression the work done on the gas is positive."
+    },
+    {
+     "value": -200,
+     "feedback": "You subtracted the work from the heat. Compression work increases the internal energy: $\\Delta U = Q + W$."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $p = 200\\,\\text{kPa}$, $\\Delta V = 3.0\\,\\text{l}$ (compression), $Q = -400\\,\\text{J}$ (the gas releases heat); find $\\Delta U$.",
+    "**Principle:** The first law $\\Delta U = Q + W$, where $W$ is the work done on the gas. In compression at constant pressure $W = p\\Delta V$.",
+    "**Conversion:** $W = 2.0\\cdot 10^{5}\\,\\text{Pa} \\cdot 3.0\\cdot 10^{-3}\\,\\text{m}^3 = 600\\,\\text{J}$.",
+    "**Substitution:** $\\Delta U = -400\\,\\text{J} + 600\\,\\text{J} = 200\\,\\text{J}$.",
+    "**Check:** More work was done on the gas than it released as heat, so the internal energy grows."
+   ]
+  },
+  {
+   "id": "p-27",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 5,
+   "review": [
+    "fy3-15"
+   ],
+   "nimi": "Waste heat of a power plant",
+   "kysymys": "A power plant uses fuel at a power of $500\\,\\text{MW}$. The efficiency of the plant is $38\\,\\%$. Calculate the power at which energy is transferred to the surroundings as heat.",
+   "answer": 310.0,
+   "unit": "MW",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 190,
+     "feedback": "This is the electric power. The question asks for the power transferred to the surroundings, the rest of the fuel power."
+    },
+    {
+     "value": 0.62,
+     "feedback": "This is the share transferred as heat as a plain number. Multiply it by the fuel power."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $P_\\text{fuel} = 500\\,\\text{MW}$, $\\eta = 38\\,\\%$; find the power transferred to the surroundings as heat, $P_\\text{heat}$.",
+    "**Principle:** The electric power is $P_\\text{el} = \\eta P_\\text{fuel}$. Energy is conserved, so the rest is transferred as heat: $P_\\text{heat} = P_\\text{fuel} - P_\\text{el} = (1 - \\eta)P_\\text{fuel}$.",
+    "**Substitution:** $P_\\text{heat} = (1 - 0.38) \\cdot 500\\,\\text{MW} = 310\\,\\text{MW}$.",
+    "**Check:** The electric power is $190\\,\\text{MW}$, and $190\\,\\text{MW} + 310\\,\\text{MW} = 500\\,\\text{MW}$."
+   ]
+  },
+  {
+   "id": "p-28",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 3,
+   "review": [
+    "fy3-11"
+   ],
+   "nimi": "Heat needed",
+   "kysymys": "The efficiency of a heat engine is $25\\,\\%$. The engine is to do work $W_\\text{k} = 300\\,\\text{J}$ in a cycle. Calculate the heat $Q_1$ the engine must take in during a cycle.",
+   "answer": 1200.0,
+   "unit": "J",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 75,
+     "feedback": "You multiplied the work by the efficiency. The heat is obtained by dividing the work by the efficiency."
+    },
+    {
+     "value": 300,
+     "feedback": "This is the work done by the engine, not the heat taken in. The heat taken in must be greater than the work."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $\\eta = 25\\,\\% = 0.25$, $W_\\text{k} = 300\\,\\text{J}$; find $Q_1$.",
+    "**Principle:** $\\eta = W_\\text{k}/Q_1$, so $Q_1 = W_\\text{k}/\\eta$.",
+    "**Substitution:** $Q_1 = \\dfrac{300\\,\\text{J}}{0.25} = 1200\\,\\text{J}$.",
+    "**Check:** A quarter of the heat does the work, so four times as much heat as work is needed."
+   ]
+  }
+ ]
+}
