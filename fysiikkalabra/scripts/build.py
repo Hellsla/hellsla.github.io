@@ -28,7 +28,7 @@ stay in their lesson folders and keep their <id>-sim.js URLs.
 """
 import needs, hashlib, json, os, sys, re, shutil, pathlib, atexit, html as _h, markdown
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); from reviews import status as review_status, published_exercises, WorkTree
-import koetila, kaavahakemisto, simulaatiogalleria, media_tips, ahjo, answers_shown, figsize, jaksot, kaavat, kilparobo, lumatutor, assigned, booklets, korjaukset, cardgrid, concept_cards, courses, fbdspec, figcat, guides, i18n, inquiry, investigations, local_courses, mathlayout, mixer, module_icons, practice, luvut, reading_tips, stopthink, subpart, svgids, units, tablefit, valmentaja
+import rutiini_sivu, koetila, kaavahakemisto, simulaatiogalleria, media_tips, ahjo, answers_shown, figsize, jaksot, kaavat, kilparobo, lumatutor, assigned, booklets, korjaukset, cardgrid, concept_cards, courses, fbdspec, figcat, guides, i18n, inquiry, investigations, local_courses, mathlayout, mixer, module_icons, practice, luvut, reading_tips, stopthink, subpart, svgids, units, tablefit, valmentaja
 from i18n import t as T
 
 ROOT = pathlib.Path(os.environ.get("FYSIIKKALABRA_ROOT") or pathlib.Path(__file__).resolve().parents[1])   # tests build a copy
@@ -47,7 +47,7 @@ if SITE.name == "site.tmp":
 else:
     SITE.mkdir(exist_ok=True)                         # preview/ is shared by agents building at the same time, so it is never wiped
 TPL = ROOT / "templates"
-for f in ("site.css", "lesson.js", "sim-embed.js", "inquiry.js", "selfassess.js", "investigation.js", "invfilter.js", "padstore.js", "palautus.js", "readaloud.js", "kortit.js", "tehty.js", "omaarvio.js", "valmentaja.js", "koetila.js", "jatka.js", "mediafilter.js", "jakso-vaiheet.js", "ahjo.js", "lumatutor.js", "offline.js", "kaikki.js", "virhe.js"): shutil.copy(TPL / f, SITE / f)
+for f in ("site.css", "lesson.js", "sim-embed.js", "inquiry.js", "selfassess.js", "investigation.js", "invfilter.js", "padstore.js", "palautus.js", "readaloud.js", "kortit.js", "tehty.js", "omaarvio.js", "valmentaja.js", "koetila.js", "rutiini.js", "jatka.js", "mediafilter.js", "jakso-vaiheet.js", "ahjo.js", "lumatutor.js", "offline.js", "kaikki.js", "virhe.js"): shutil.copy(TPL / f, SITE / f)
 card_files = concept_cards.publish(SITE)   # site/kortit/<module>.json, read by Käsitetakomo (scripts/concept_cards.py)
 # p5 + KaTeX, no CDN needed. The read-aloud model and onnxruntime-web are not part of the site (teacher 2026-11-04,
 # UI fix 3): they are in the repository Hellsla/ruukkilabra-models, copied into the published site's models/ folder
@@ -1127,12 +1127,14 @@ def coach_parts(code, c, lang, unit_pub, T):
     return valmentaja.row_html(T, index), tile + plan
 
 
-def end_tiles(code, mod, T, lang, built_ids, exam_built, practice_built):
+def end_tiles(code, mod, T, lang, built_ids, exam_built, practice_built, rutiini_built=()):
     items = concept_cards.module_section(code, T, lang, chapter_titles(code, built_ids), end_img("deck"))
     if code in exam_built:
         items += cardgrid.card(exam_built[code], T("exam.title"), practice.page_name(code + practice.EXAM), svg=end_img("exam"), cls=" me-tile")
     if code in practice_built:
         items += cardgrid.card(practice_built[code], T("practice.title"), practice.page_name(code), svg=end_img("challenge"), cls=" me-tile")
+    if code in rutiini_built:   # Rutiiniharjoitukset (work queue 46.2, plan 7: a tile on the course page; no new picture)
+        items += cardgrid.card("", T("rutiini.title"), rutiini_sivu.page_name(code), cls=" me-tile")
     goals = mod.get("tavoitteet", [])
     if goals:
         img = end_img("goals")
@@ -1486,6 +1488,19 @@ def build_language(lang):
         exam_built[code] = T("exam.course_count", max=practice.max_points(practice.load(key, lang)))
         print("built", pname, f"({ps['state']})")
 
+    # Rutiiniharjoitukset (work queue 46.2): a course's page of randomised routine tasks, only where the course has templates (rutiinit/<COURSE>/)
+    # and this language has their texts; the instance table is generated here from the templates and never committed (decision 14).
+    rutiini_built = set()
+    for code in curriculum:
+        if code.startswith("_"): continue
+        rd = rutiini_sivu.data(code, lang, T)
+        if not rd: continue
+        rname = rutiini_sivu.page_name(code)
+        (out / rname).write_text(rutiini_sivu.add_scripts(page(T("rutiini.title"), rutiini_sivu.page_body(code, rd),
+                                 f'<a href="index.html">{T("site.name")}</a> › <a href="{code}.html">{code}</a> › {T("rutiini.title")}', rname, T("rutiini.title"),
+                                 main_class="reading rutiini-page")))
+        rutiini_built.add(code); print("built", rname)
+
     # Course pages and front page. Every module in curriculum.json gets a page; lessons built in this run are
     # links, the rest are listed as "tulossa" so students see the whole course and nav links always resolve.
     modules = [(k, course_text(k, v)) for k, v in curriculum.items() if not k.startswith("_")]
@@ -1529,7 +1544,7 @@ def build_language(lang):
                 f'<p class="mod-status">{main_label}{(" · " + extra_label) if extra_label else ""}</p>'
                 + progress_section(code, lang, mod)
                 + resume_box() + f'<h2>{T("site.course_lessons")}</h2>{items}'
-                + end_tiles(code, mod, T, lang, built_ids, exam_built, practice_built) + '<script src="jatka.js"></script>')
+                + end_tiles(code, mod, T, lang, built_ids, exam_built, practice_built, rutiini_built) + '<script src="jatka.js"></script>')
         desc = T("site.course_description", code=code, title=mod["title"], done=done, n=len(slots))
         (out / f"{code}.html").write_text(page(T("site.course_title", code=code, title=mod["title"]), body,
                                                 f'<a href="index.html">{T("site.name")}</a> › {code}', f"{code}.html", desc, main_class="reading module-page"))
@@ -1880,7 +1895,7 @@ def build_language(lang):
                 removed.append(lid if lang == i18n.SOURCE else f"{lang}/{lid}")
                 print(f"{'::warning::' if os.environ.get('GITHUB_ACTIONS') else 'WARNING:'} {old_page.relative_to(LIVE)} is on the live site but its reviews are not current ({why}); this build removes it")
     pre = out.relative_to(SITE).as_posix() + "/" if out != SITE else ""
-    expected.extend(pre + n for n in ["index.html", ABOUT] + ([PRIVACY] if priv_md else []) + ([luvut.PAGE] if luvut_built else []) + ([TEACHER_PAGE] if teacher_built else []) + ([concept_cards.APP] if concept_cards.modules(concept_cards.data_lang(lang)) else []) + ([reading_tips.PAGE] if reading_tips.SOURCE.is_file() else []) + ([media_tips.PAGE] if media_tips.source_exists() else []) + [booklets.PAGE, STUDY_PAGE] + ([korjaukset.PAGE] if korjaukset.enabled(T) else []) + ahjo_built + kr_built + lt_built + jk_built + [f"{c}.html" for c, _ in modules] + [f"{c}.html" for c in local] + [f"{i}.html" for i in built_ids] + [f"{i}.html" for i in inv_built] + [f"{g}.html" for g in guide_built] + [practice.page_name(c) for c in practice_built] + [practice.page_name(c + practice.EXAM) for c in exam_built] + mixer_built
+    expected.extend(pre + n for n in ["index.html", ABOUT] + ([PRIVACY] if priv_md else []) + ([luvut.PAGE] if luvut_built else []) + ([TEACHER_PAGE] if teacher_built else []) + ([concept_cards.APP] if concept_cards.modules(concept_cards.data_lang(lang)) else []) + ([reading_tips.PAGE] if reading_tips.SOURCE.is_file() else []) + ([media_tips.PAGE] if media_tips.source_exists() else []) + [booklets.PAGE, STUDY_PAGE] + ([korjaukset.PAGE] if korjaukset.enabled(T) else []) + ahjo_built + kr_built + lt_built + jk_built + [f"{c}.html" for c, _ in modules] + [f"{c}.html" for c in local] + [f"{i}.html" for i in built_ids] + [f"{i}.html" for i in inv_built] + [f"{g}.html" for g in guide_built] + [practice.page_name(c) for c in practice_built] + [practice.page_name(c + practice.EXAM) for c in exam_built] + [rutiini_sivu.page_name(c) for c in rutiini_built] + mixer_built
                     + [f"{u}.html" for u, ls in unit_pub.items() if lang in ls and not only])
     if SITE.name == "site.tmp" and lang in units.languages():   # a unit that lost its reviews leaves the site only with a warning
         for u in units.ids(lang):
@@ -1910,7 +1925,7 @@ link_languages()
 i18n.set_lang(i18n.SOURCE)
 # Cache busting (teacher 2026-11-03: a page fetched just after a deploy showed new HTML with yesterday's cached site.css):
 # every link to a shared stylesheet or script carries ?v=<first 8 hex of its SHA-256>, so a changed file is a new URL.
-SHARED = ("site.css", "lesson.js", "sim-embed.js", "inquiry.js", "selfassess.js", "investigation.js", "invfilter.js", "padstore.js", "palautus.js", "readaloud.js", "kortit.js", "tehty.js", "omaarvio.js", "valmentaja.js", "koetila.js", "jatka.js", "jakso-vaiheet.js", "ahjo.js", "lumatutor.js", "offline.js", "kaikki.js", "virhe.js")
+SHARED = ("site.css", "lesson.js", "sim-embed.js", "inquiry.js", "selfassess.js", "investigation.js", "invfilter.js", "padstore.js", "palautus.js", "readaloud.js", "kortit.js", "tehty.js", "omaarvio.js", "valmentaja.js", "koetila.js", "rutiini.js", "jatka.js", "jakso-vaiheet.js", "ahjo.js", "lumatutor.js", "offline.js", "kaikki.js", "virhe.js")
 _ver = {f: hashlib.sha256((SITE / f).read_bytes()).hexdigest()[:8] for f in SHARED if (SITE / f).is_file()}
 # Service worker (work queue 17a PR 1): site/sw.js at the root covers the language folders too. Its text carries the hash of the shared
 # files, so a new release is a new worker. FL_SW_KILL=1 publishes the self-removing worker instead (docs/audits/2026-11-15-kehitys-ilman-kirjautumista.md).
@@ -1951,7 +1966,7 @@ for _page in SITE.rglob("*.html"):
         sys.exit(f"{_page.relative_to(SITE)}: English-only unit content has soft hyphens (Finnish hyphenation of English words, scripts/tablefit.py finnish_page)")
     if _new != _old: _page.write_text(_new)
 if SITE.name == "site.tmp":                      # check the render, then swap it in; the old site comes back if the swap fails
-    expected += ["site.css", "lesson.js", "sim-embed.js", "inquiry.js", "selfassess.js", "investigation.js", "invfilter.js", "padstore.js", "palautus.js", "readaloud.js", "kortit.js", "tehty.js", "omaarvio.js", "valmentaja.js", "koetila.js", "jatka.js", "jakso-vaiheet.js", "ahjo.js", "lumatutor.js", "offline.js", "kaikki.js", "virhe.js", "sw.js"] + [("" if l == i18n.SOURCE else l + "/") + f for l in LANGS for f in ("manifest.webmanifest", "needs.json")] + card_files + assets
+    expected += ["site.css", "lesson.js", "sim-embed.js", "inquiry.js", "selfassess.js", "investigation.js", "invfilter.js", "padstore.js", "palautus.js", "readaloud.js", "kortit.js", "tehty.js", "omaarvio.js", "valmentaja.js", "koetila.js", "rutiini.js", "jatka.js", "jakso-vaiheet.js", "ahjo.js", "lumatutor.js", "offline.js", "kaikki.js", "virhe.js", "sw.js"] + [("" if l == i18n.SOURCE else l + "/") + f for l in LANGS for f in ("manifest.webmanifest", "needs.json")] + card_files + assets
     broken = [n for n in expected if not (SITE / n).is_file() or (SITE / n).stat().st_size == 0]
     if broken or not (SITE / "vendor").is_dir(): sys.exit(f"build check failed, site/ left unchanged: missing or empty {broken or ['vendor/']}")
     old = ROOT / "site.old"

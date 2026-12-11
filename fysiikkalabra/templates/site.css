@@ -2875,3 +2875,11 @@ main:has(.jk-stagebar){--jk-main:var(--kr-navy,var(--accent-deep));--jk-accent:v
 @media (min-width:1000px){.jk-open{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}.kr-team .kr-steps.jk-strip{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media print{.jk-stagebar{display:none}.jk-more>.jk-more-body{display:block!important;content-visibility:visible}.jk-more::details-content{content-visibility:visible;display:block;height:auto}}
 @media (max-width:699.98px){.jk-task{padding:.1rem 0 1rem;border-left:0;border-right:0;border-radius:0}.jk-task .kr-open-body{padding-left:.2rem}}   /* a phone: the card has no side frame, so a long formula in a solution keeps the whole column */
+/* Rutiiniharjoitukset (work queue 46.2): one card per template, one task at a time; the check, the unit and the solution are the shared components above */
+.rutiini-kortti{margin:0 0 1.4rem;padding:1rem 1.1rem;background:var(--surface);border:1px solid var(--line-2);border-radius:var(--inner-radius)}
+.rutiini-kortti h2{margin:0 0 .6rem;font-size:var(--fs-task,1.19rem)}
+.rutiini-teksti{outline:none}.rutiini-teksti p{margin:0 0 .5rem}.rutiini-kysymys{font-weight:600}
+.rutiini-uusi{font:600 var(--fs-ui) var(--sans);min-height:40px;padding:0 1rem;margin:.2rem 0;border:1px solid var(--accent-deep);border-radius:999px;background:var(--surface);color:var(--accent-deep);cursor:pointer}
+.rutiini-uusi:hover{background:var(--accent-soft)}
+.rutiini-laskuri{margin:.4rem 0 0;font-size:var(--fs-ui);color:var(--ink-2)}
+.rutiini-tyhjenna button{font:var(--fs-ui) var(--sans);min-height:40px;padding:0 1rem;border:1px solid var(--line-2);border-radius:999px;background:var(--surface);color:var(--ink-2);cursor:pointer}

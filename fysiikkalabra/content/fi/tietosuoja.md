@@ -8,6 +8,8 @@ Jotta työsi ei katoa, kun suljet sivun, Ruukkilabra tallentaa joitakin asioita 
 
 FY9-kertauskurssilla selain kirjaa lisäksi, mitä tehtäviä olet yrittänyt, meniko yritys oikein, melkein oikein vai väärin, montako vihjettä avasit ja mitä pisteitä itse annoit vastauksellesi. Kirjaus on vain tämän laitteen selaimessa. Siinä ei ole nimeäsi eikä kirjoittamaasi tekstiä, eikä sitä lähetetä minnekään.
 
+Rutiiniharjoitusten laskurit: selain tallentaa vain, montako rutiinitehtävää olet yrittänyt ja montako meni heti oikein (oikein ja yritetty, ei vastauksia). Laskurit ovat vain tämän laitteen selaimessa, eikä niitä lähetetä minnekään. Voit poistaa ne rutiiniharjoitusten sivun painikkeella Tyhjennä rutiiniharjoitusten tiedot.
+
 Ruukkilabra ei lähetä näitä tietoja automaattisesti opettajalle eikä muualle, eikä opettaja näe niitä selaimestasi.
 
 Varmuuskopioksi voit tallentaa kaiken tämän selaimen työn yhteen tiedostoon laitteellesi ja avata sen toisella laitteella. Tiedostossa ovat kaikkien opintojaksojen työt (ratkaisut ja vastaukset, itsearviot, tehdyiksi laskettujen tehtävien ajat, FY9-kurssin tehtäväkirjaus) sekä käsitekorttien eteneminen ja viimeksi avattu luku sekä tarkistussumma. Siinä ei ole nimeäsi, yhteystietojasi eikä ääneenluvun asetuksia. Tämä tiedosto ei ole palautus: opettajan arviointisivu ei ota sitä vastaan, vaan palautat työn opintojakson omalla työtiedostolla.

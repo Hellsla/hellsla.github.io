@@ -3223,6 +3223,13 @@
       "min": "minuutissa"
     }
   },
+  "rutiini": {
+    "title": "Harjoittele laskemista",
+    "new": "Uusi tehtävä",
+    "counter": "Heti oikein: {{ok}}/{{n}}",
+    "sn_note": "Luku on oikein. Vastauksessa pitää olla {{n}} merkitsevää numeroa.",
+    "clear": "Poista harjoitusten tiedot"
+  },
   "coach": {
     "title": "Valmentaja",
     "description": "Valmentaja ehdottaa tehtäviä sen mukaan, mitä olet jo tehnyt tällä laitteella.",

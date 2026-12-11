@@ -1,6 +1,6 @@
 # Rutiinipohjien kirjoittajan ohje
 
-Työjono 46, PR 1 (suunnitelma `docs/audits/2026-12-04-satunnaistetut-harjoitukset-suunnitelma.md`, osat 3–5; päätökset B 230). Tämä ohje kuvaa pohjan muodon ja generaattorin (`scripts/rutiini.py`). Kielitiedostot, selain ja katselmointiportti tulevat PR 2–3:ssa; sisältöpohjat PR 4:stä. Ei opiskelijatietojen keruuta: generaattori on käännösaikainen työkalu, eikä se lähetä mitään.
+Työjono 46, PR 1 (suunnitelma `docs/audits/2026-12-04-satunnaistetut-harjoitukset-suunnitelma.md`, osat 3–5; päätökset B 230). Tämä ohje kuvaa pohjan muodon ja generaattorin (`scripts/rutiini.py`). Selain ja sivu ovat PR 2:ssa (alla "Sivu ja tekstit"); katselmointiportti tulee PR 3:ssa, sisältöpohjat PR 4:stä. Ei opiskelijatietojen keruuta: generaattori on käännösaikainen työkalu, eikä se lähetä mitään.
 
 ## Kulku
 
@@ -54,3 +54,25 @@ Lausekkeissa: luvut (piste desimaalimerkkinä), nimet, `+ - * /`, `^` kokonaislu
 - **Determinismi**: sama pohja antaa saman taulukon tavu tavulta; otos kattaa jokaisen kontekstin sekä jokaisen muuttujan ja vastauksen ala- ja ylärajan sekä lähimmän pyöristysrajan.
 
 Pohjakansio `rutiinit/_testi/` on generaattorin oma testipohja (ei julkaista, ei kielitiedostoja).
+
+## Sivu ja tekstit (PR 2)
+
+Kurssin sivu `<KURSSI>-rutiinit.html` syntyy vain, kun kurssilla on pohjia (`rutiinit/<KURSSI>/*.json`) ja kielellä on niiden tekstit; kurssisivulle tulee laatta Rutiiniharjoitukset. `scripts/build.py` generoi ilmentymätaulukon (ei committoida), `scripts/rutiini_sivu.py` kokoaa sivun ja `templates/rutiini.js` arpoo rivin (sekoitettu pussi: sama rivi ei toistu, ennen kuin pussi on tyhjä), muotoilee luvut kielen mukaan ja täyttää tarkistuksen. Selain ei laske fysiikkaa. Vastauksen hyväksymisleveys on sama kuin muissa tehtävissä (`virhe.js`); ratkaisu aukeaa ensimmäisen tarkistuksen jälkeen.
+
+Pohjan tekstit kielelle: `content/<kieli>/<KURSSI>/rutiinit/<pohjan id>.json`
+
+```json
+{ "v": 1, "nimi": "Yksikönmuunnokset",
+  "variantit": { "<variantin id>": {
+      "tilanne": "…" | { "<kontekstin id>": "…", "*": "…" },
+      "kysymys": "…",
+      "ratkaisu": ["vaihe 1", "…", "vaihe 7"],
+      "sn_huomautus": true } },
+  "virheet": { "<virheen id>": "palaute" } }
+```
+
+- Paikkamerkki `{{v}}` on muuttujan (tai `{{a}}` vastauksen, `{{sn}}` sen merkitsevien numeroiden määrän) luku kielen muodossa (fi, fi-easy: desimaalipilkku `{,}`; en: piste; `25\,000`, `1{,}5\cdot10^{4}`); kirjoittaja panee ympärille dollarimerkit ja yksikön: `$ {{v}}\,\text{km/h}$`.
+- Jokaisella variantilla on `tilanne` (konteksti kerrallaan tai `*`), `kysymys` ja seitsemän ratkaisuvaihetta (sääntö 7); jokaisella pohjan `virheet`-kaavalla on palaute. `**…**` on lihavointi.
+- `sn_huomautus: true` näyttää tekstin T7, kun vastaus on oikein mutta merkitseviä numeroita on eri määrä kuin pohja vaatii (vain merkitsevät numerot -taidon pohjissa).
+- `python scripts/rutiini_sivu.py check` tarkistaa, että jokaisella variantilla, kontekstilla ja virheellä on teksti eikä paikkamerkki nimeä tyhjää. Puuttuva kieli ei riko rakennusta: kieli ei saa sivua.
+- Tallennus: yksi avain `ruukkilabra:<kurssi>-rutiinit` (`{v: 1, t: {<pohja>: {n, ok, viimeiset[≤20]}}}`; vain laskurit), kulkee kurssin muiden avainten mukana "Tallenna kaikki työni" -tiedostossa; sivun painike Tyhjennä rutiiniharjoitusten tiedot poistaa sen. Testi: `python scripts/test_rutiini_selain.py` (CI).
