@@ -19,7 +19,9 @@
     "state": {
       "live": "Open",
       "planned": "Planned"
-    }
+    },
+    "log_add": "Add this to your Mission Log",
+    "log_open": "Open the Mission Log"
   },
   "pages": [
     {
@@ -27,72 +29,84 @@
       "nav": "Mission Control",
       "blocks": [
         {
-          "type": "periaate",
-          "text": "Build and test a space-technology prototype in our makerspace Ahjo, together with students from Orlando, Florida, then pitch it and publish a magazine about it in English."
-        },
-        {
-          "type": "kuva",
-          "id": "hero",
-          "file": "iss-sts134-wide.webp",
-          "width": 1041,
-          "height": 400,
-          "alt": "The International Space Station seen from above: a long horizontal truss with large brown solar panel wings on both sides, over white clouds and dark land on Earth.",
-          "caption": "The International Space Station: crews from several countries work together in orbit. This course works the same way, across the Atlantic.",
-          "credit": {
-            "text": "International Space Station photographed from Space Shuttle Endeavour (STS-134), 29 May 2011. Photo credit: NASA. Source: NASA, \"International Space Station\" (image article, 14 May 2015). Resized and cropped. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States; NASA is acknowledged as the source.",
-            "url": "https://www.nasa.gov/image-article/international-space-station-18/"
+          "type": "hero",
+          "label": "The course at a glance",
+          "text": "Build and test a space-technology prototype in our makerspace Ahjo, in a planned collaboration with students in Orlando, Florida (to be confirmed), then pitch it and publish a magazine about it in English.",
+          "image": {
+            "file": "iss-sts134-wide.webp",
+            "width": 1041,
+            "height": 400,
+            "alt": "The International Space Station seen from above: a long horizontal truss with large brown solar panel wings on both sides, over white clouds and dark land on Earth.",
+            "caption": "The International Space Station: crews from several countries work together in orbit. This course works the same way, across the Atlantic.",
+            "credit": {
+              "text": "International Space Station photographed from Space Shuttle Endeavour (STS-134), 29 May 2011. Photo credit: NASA. Source: NASA, \"International Space Station\" (image article, 14 May 2015). Resized and cropped. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States; NASA is acknowledged as the source.",
+              "url": "https://www.nasa.gov/image-article/international-space-station-18/"
+            }
           },
-          "wide": false,
-          "size": "small"
-        },
-        {
-          "type": "pikavalikko",
-          "title": "Where do I find?",
-          "items": [
+          "stats": [
             {
-              "q": "What will I do in this course?",
-              "href": "#about"
+              "from": "lessons",
+              "label": "lessons"
             },
             {
-              "q": "What will I make?",
-              "href": "#create"
+              "from": "projects",
+              "label": "projects"
             },
             {
-              "q": "Who are my partners in Orlando?",
-              "href": "#partners"
-            },
-            {
-              "q": "Is there a trip to Orlando?",
-              "href": "#orlando"
-            },
-            {
-              "q": "How are the 16 lessons organised?",
-              "href": "#phases"
-            },
-            {
-              "q": "Where can this lead me?",
-              "href": "#future"
-            },
-            {
-              "q": "Where do I start?",
-              "href": "#next"
+              "from": "workshops",
+              "label": "workshops"
             }
           ]
         },
         {
-          "type": "teksti",
-          "id": "about",
-          "title": "What you do in this course",
-          "text": [
-            "You pick a real problem from space technology and take it from a question to a working prototype or simulation. In Ahjo you apply physics and mathematics, take measurements, build, test, find what fails and make it better.",
-            "Students from the United States work on the same kind of problem. You swap data and feedback, then pitch your idea in English, as if it were a company, and write about it for a magazine with stories set in 2040."
+          "type": "kortit",
+          "id": "explore",
+          "title": "Explore the course",
+          "lead": "Four places to start, each with one job.",
+          "cards": [
+            {
+              "title": "Flight Plan",
+              "text": "All 16 lessons in four phases, each with the question it helps you answer.",
+              "href": "transatlantic-flight-plan.html"
+            },
+            {
+              "title": "Mission Projects",
+              "text": "Twelve project questions in four missions. Compare them and think about which one you would pick.",
+              "href": "transatlantic-mission-projects.html"
+            },
+            {
+              "title": "Book Club",
+              "text": "The book you read at home during the course, with its milestones.",
+              "href": "transatlantic-book-club.html"
+            },
+            {
+              "title": "Mission Log",
+              "text": "What to write down after each lesson, ready to print.",
+              "href": "transatlantic-mission-log.html"
+            }
+          ]
+        },
+        {
+          "type": "kortit",
+          "id": "workshops",
+          "title": "Two workshops, one course",
+          "lead": "Finnish and American students work on the same kind of problem in their own workshop and swap data and feedback.",
+          "cards": [
+            {
+              "title": "Ahjo, Finland",
+              "text": "A makerspace where physics meets building, measuring and testing. You build and test your prototype here."
+            },
+            {
+              "title": "The Garage, Orlando",
+              "text": "A workshop class at a private school in Florida, where students invent, build, test and present, and the teacher guides by asking questions."
+            }
           ]
         },
         {
           "type": "kortit",
           "id": "create",
-          "title": "What you will make",
-          "lead": "Four things, one process: the project gives you something to write and pitch about, and the book gives you ideas for the project.",
+          "title": "What you do and what you will make",
+          "lead": "You pick a real problem from space technology and take it from a question to a working prototype or simulation, applying physics and mathematics, measuring, testing and improving it in Ahjo. Four things come out of it, in one process: the project gives you something to write and pitch about, and the book gives you ideas for the project.",
           "cards": [
             {
               "title": "A Mission Project",
@@ -127,36 +141,6 @@
           "size": "small"
         },
         {
-          "type": "lista",
-          "id": "partners",
-          "title": "Your partners in Orlando",
-          "lead": "Pluris Academy is a private school in Orlando, Florida. Kennedy Space Center is about an hour away.",
-          "items": [
-            "At Pluris the idea is called the Garage: the class is a workshop where students invent, build, test and present, and the teacher guides by asking questions.",
-            "Ahjo is the Finnish counterpart: a makerspace where physics meets building, measuring and testing. Two workshops, one course.",
-            "You introduce yourselves and form international teams in lesson 4, and the collaboration runs through the whole course.",
-            "Both schools use comparable methods in their own experiments and exchange their data. You give each other feedback on prototypes and edit the magazine together.",
-            "Live sessions with Pluris are planned for lessons 4, 8, 12, 15 and 16. Each has a backup, such as a recorded video or a shared document with a comment round, so a failed call or the time difference never stops your work."
-          ]
-        },
-        {
-          "type": "teksti",
-          "id": "orlando",
-          "title": "A trip to Orlando (planned)",
-          "text": [
-            "We plan a trip to Orlando in December 2027: six students and two teachers, about 10 days. The six students are chosen on open criteria that are announced in advance. A return visit in spring 2028 is also possible.",
-            "The trip and the return visit go ahead only if funding is granted. The 16 lessons are complete without them."
-          ]
-        },
-        {
-          "type": "kuva",
-          "id": "route",
-          "file": "mission-control.svg",
-          "alt": "Drawing of a dotted flight path leaving Earth, passing the Moon and arriving at Mars. A small satellite circles Earth. The labels read Earth, Moon, Mars and Mission Control; a few stars fill the sky.",
-          "caption": "Mission Control: from Earth past the Moon towards Mars. This is the route your team plans, tests and reports on.",
-          "size": "medium"
-        },
-        {
           "type": "kortit",
           "id": "phases",
           "title": "How the 16 lessons are organised",
@@ -182,6 +166,34 @@
               "text": "Lessons 13–16. Write, edit and present at the Transatlantic Space Summit.",
               "href": "transatlantic-flight-plan.html#phase-4"
             }
+          ]
+        },
+        {
+          "type": "kuva",
+          "id": "route",
+          "file": "mission-control.svg",
+          "alt": "Drawing of a dotted flight path leaving Earth, passing the Moon and arriving at Mars. A small satellite circles Earth. The labels read Earth, Moon, Mars and Mission Control; a few stars fill the sky.",
+          "caption": "Mission Control: from Earth past the Moon towards Mars. This is the route your team plans, tests and reports on.",
+          "size": "medium"
+        },
+        {
+          "type": "lista",
+          "id": "partners",
+          "title": "Your partners in Orlando",
+          "lead": "Pluris Academy is a private school in Orlando, Florida. Kennedy Space Center is about an hour away.",
+          "items": [
+            "You introduce yourselves and form international teams in lesson 4, and the collaboration runs through the whole course.",
+            "Both schools use comparable methods in their own experiments and exchange their data. You give each other feedback on prototypes and edit the magazine together.",
+            "Live sessions with Pluris are planned for lessons 4, 8, 12, 15 and 16. Each has a backup, such as a recorded video or a shared document with a comment round, so a failed call or the time difference never stops your work."
+          ]
+        },
+        {
+          "type": "teksti",
+          "id": "orlando",
+          "title": "A trip to Orlando (planned)",
+          "text": [
+            "We plan a trip to Orlando in December 2027: six students and two teachers, about 10 days. The six students are chosen on open criteria that are announced in advance. A return visit in spring 2028 is also possible.",
+            "The trip and the return visit go ahead only if funding is granted. The 16 lessons are complete without them."
           ]
         },
         {
@@ -213,13 +225,8 @@
           "type": "kortit",
           "id": "next",
           "title": "Where to start",
-          "lead": "Read the questions first, then try a real lesson.",
+          "lead": "Begin with lesson 1.",
           "cards": [
-            {
-              "title": "Flight Plan",
-              "text": "All 16 lessons in order, each with the question it helps you answer.",
-              "href": "transatlantic-flight-plan.html"
-            },
             {
               "title": "Lesson 1 · Welcome to the Space Camp",
               "text": "How can space science change life on Earth? Start here.",
@@ -229,11 +236,6 @@
               "title": "Lesson 2 · Living Beyond Earth",
               "text": "Compare Earth, the Moon and Mars, then test how insulation keeps a habitat warm.",
               "lesson": 2
-            },
-            {
-              "title": "Mission Projects",
-              "text": "Look at the twelve project questions and think about which one you would pick in lesson 6.",
-              "href": "transatlantic-mission-projects.html"
             }
           ]
         }
@@ -763,6 +765,38 @@
               "title": "Mission Control",
               "href": "TSC.html"
             }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "transatlantic-mission-log.html",
+      "nav": "Mission Log",
+      "title": "Mission Log",
+      "lead": "A printable list for your notebook: what you did, what you learned and the evidence, lesson by lesson.",
+      "blocks": [
+        {
+          "type": "teksti",
+          "id": "about",
+          "title": "How to use it",
+          "text": [
+            "The boxes on this page are for paper: print the page, or copy the headings into your notebook. After each lesson, write the entry for that lesson while it is fresh.",
+            "Write your answers once, here on paper. Each entry shows the questions its lesson asks at the end; answer them in the boxes, and use the sentences you wrote in the lesson only as notes.",
+            "Nothing on this page saves or sends what you write: there are no forms and no accounts. Keep the paper with the rest of your project documents."
+          ]
+        },
+        {
+          "type": "logi",
+          "id": "log",
+          "title": "Your entries",
+          "lead": "One entry for each lesson. Date, what you did, what you learned and your evidence.",
+          "note": "To print only the lessons you have done, choose those pages in your browser's print dialog (A4). Each entry stays on one page.",
+          "prompts": "Questions the lesson asks in its wrap-up",
+          "fields": [
+            "Date",
+            "What I did",
+            "What I learned",
+            "Evidence or link"
           ]
         }
       ]

@@ -322,8 +322,8 @@ def validate(icons=()):
 # print opens it), "class" (e.g. "jk-why": the question set apart) and, for an ordered lista, "list_class": "jk-strip" (the steps
 # as numbered cards). A page without "stages" is drawn as before.
 BLOCKS = ("teksti", "lista", "kortit", "linkit", "pikavalikko", "nyt", "kokemukset", "sarakkeet", "johdanto", "polku", "ohjelinkit",
-          "kausi", "paivakirja", "periaate", "rinnakkain", "kappale", "taidot", "varoitukset", "roolit", "turva-aiheet", "loppulinkit", "kuva", "taulukko", "vertailu", "simulaatio", "avattava", "rata", "projektit")
-SECTIONS = ("rata", "teksti", "lista", "kortit", "linkit", "nyt", "kokemukset", "sarakkeet", "ohjelinkit", "kausi", "paivakirja", "taidot", "roolit", "taulukko", "vertailu", "simulaatio", "projektit")
+          "kausi", "paivakirja", "periaate", "rinnakkain", "kappale", "taidot", "varoitukset", "roolit", "turva-aiheet", "loppulinkit", "kuva", "taulukko", "vertailu", "simulaatio", "avattava", "rata", "projektit", "logi", "lokirivi", "hero")
+SECTIONS = ("rata", "teksti", "lista", "kortit", "linkit", "nyt", "kokemukset", "sarakkeet", "ohjelinkit", "kausi", "paivakirja", "taidot", "roolit", "taulukko", "vertailu", "simulaatio", "projektit", "logi")
 OPEN_BLOCKS = ("teksti", "lista", "taulukko", "kappale")   # what an avattava may hold
 SIM_LEAD_WORDS = 30   # a simulation card's visible lead (inquiry.LEAD_WORDS)
 SIM_NAME = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
@@ -502,7 +502,7 @@ def _projects(d, b):
     return _sec(b["id"], b["title"], inner, b.get("lead", ""), "kr-projects")
 
 
-def _pic(jid, b, lang):
+def _pic(jid, b, lang, eager=False):
     """The picture of a "kuva" block or of a card's "image" ({"file", "alt"}, and width and height for a raster file): an SVG put into the
     page, or a local raster file."""
     name = b["file"]; f = pic_file(jid, name, lang)
@@ -510,7 +510,40 @@ def _pic(jid, b, lang):
         svg = re.sub(r"^\s*(<\?xml[^>]*\?>\s*)?(<!--.*?-->\s*)*", "", f.read_text(), flags=re.S).strip()
         return f'<div class="kr-fig-pic" role="img" aria-label="{esc(b["alt"])}">{svg}</div>'
     return (f'<div class="kr-fig-pic"><img src="{PIC_DIR}/{esc(jid)}/{esc(name)}" alt="{esc(b["alt"])}" width="{int(b["width"])}" '
-            f'height="{int(b["height"])}" loading="lazy" decoding="async"></div>')
+            f'height="{int(b["height"])}" ' + ('fetchpriority="high" decoding="async"' if eager else 'loading="lazy" decoding="async"') + '></div>')
+
+
+def _credit(u, c):
+    """The source line of a picture: one short line, the whole source, author, licence and link in a closed native details (71.5, B3)."""
+    if not c: return ""
+    link = (f'<a href="{esc(c["url"])}" rel="external noopener" target="_blank">{esc(c["text"])}'
+            f'<span class="visually-hidden"> ({esc(u.get("external", "avautuu uuteen välilehteen"))})</span></a>') if c.get("url") else esc(c["text"])
+    short = credit_short(c)
+    if short:
+        return (f'<p class="kr-credit">{esc(u.get("credit_label", "Image"))}: {esc(short)}</p>'
+                f'<details class="kr-credit-more"><summary>{esc(u.get("credit_more", "Source and licence"))}</summary><p>{link}</p></details>')
+    return f'<p class="kr-credit">{link}</p>'
+
+
+def _hero_count(d, page, src):
+    """A number of the hero's figures, counted from the site's own data: the lessons, the project cards, or the cards of a block of the page."""
+    if src == "lessons": return len(lessons(d))
+    if src == "projects":
+        pg = next(p for p in d["pages"] if any(b.get("type") == "projektit" for b in p.get("blocks", [])))
+        return sum(len(b["cards"]) for b in pg["blocks"] if b.get("type") == "kortit" and b.get("mission"))
+    return len(next(b for b in page["blocks"] if b.get("id") == src)["cards"])
+
+
+def _hero(jid, d, b, lang, ctx):
+    """The front page's hero (75.C1): the course's sentence, its picture (loaded at once: it is the first thing on the page), the source line
+    and three figures that are counted from the pages, never written by hand."""
+    u = d.get("ui", {})
+    page = next(p for p in d["pages"] if b in p.get("blocks", []))
+    im = b["image"]
+    stats = "".join(f'<li><strong>{_hero_count(d, page, x["from"])}</strong> <span>{esc(x["label"])}</span></li>' for x in b["stats"])
+    return (f'<section class="kr-hero" aria-label="{esc(b["label"])}"><div class="kr-hero-text"><p class="kr-hero-lead">{esc(b["text"])}</p>'
+            f'<ul class="kr-hero-stats">{stats}</ul></div>'
+            f'<figure class="kr-hero-fig">{_pic(jid, im, lang, eager=True)}<figcaption>{esc(im["caption"])}</figcaption>{_credit(u, im.get("credit"))}</figure></section>')
 
 
 def _block(jid, d, b, lang, ctx=None):
@@ -549,7 +582,10 @@ def _block(jid, d, b, lang, ctx=None):
         m = b.get("mission")
         return _sec(b["id"], b["title"], inner, b.get("lead", ""), "kr-mission" if m else "", f' data-mission="{m}"' if m else "")
     if t == "projektit": return _projects(d, b)
+    if t == "hero": return _hero(jid, d, b, lang, ctx)
     if t == "rata": return _track(d, b)
+    if t == "logi": return _log(d, b)
+    if t == "lokirivi": return _log_row(d, b, ctx.get("file"))
     if t == "linkit":
         def link(l):
             if l.get("url"):
@@ -638,17 +674,7 @@ def _block(jid, d, b, lang, ctx=None):
         return _sec(b["id"], b["title"], skills + f'<p>{esc(b["how"])}</p><p class="kr-note">{esc(b["note"])}</p><p>{esc(b["after"])}</p>', b.get("lead", ""))
     if t == "kuva":
         pic = _pic(jid, b, lang)
-        c = b.get("credit")
-        credit = ""
-        if c:
-            link = (f'<a href="{esc(c["url"])}" rel="external noopener" target="_blank">{esc(c["text"])}'
-                    f'<span class="visually-hidden"> ({esc(u.get("external", "avautuu uuteen välilehteen"))})</span></a>') if c.get("url") else esc(c["text"])
-            short = credit_short(c)
-            if short:   # 71.5 B3: one short line under the picture; the whole source, author, licence and link in a closed native details
-                credit = (f'<p class="kr-credit">{esc(u.get("credit_label", "Image"))}: {esc(short)}</p>'
-                          f'<details class="kr-credit-more"><summary>{esc(u.get("credit_more", "Source and licence"))}</summary><p>{link}</p></details>')
-            else:
-                credit = f'<p class="kr-credit">{link}</p>'
+        credit = _credit(u, b.get("credit"))
         fid = (f' id="{esc(b["id"])}"' if b.get("id") else "") + (f' data-mission="{b["mission"]}"' if b.get("mission") else "")
         return f'<figure class="kr-fig{" kr-mission" if b.get("mission") else ""}{" kr-fig-wide" if b.get("wide") else ""}{" kr-fig-" + b["size"] if b.get("size") in ("small", "medium") else ""}"{fid}>{pic}<figcaption>{esc(b["caption"])}</figcaption>{credit}</figure>'
     if t == "taulukko":
@@ -717,6 +743,59 @@ def _track(d, b):
                 f'<span class="fp-h-range">{esc(_lesson_range(u, x))}</span></h2><p class="ahjo-sec-lead">{esc(x["lead"])}</p>'
                 f'<ol class="fp-cards">{cards}</ol></section>')
     return out
+
+
+def log_block(d):
+    """The unit's Mission Log block (type "logi"), or None: the one place that says what the printable log is made of."""
+    return next((b for p in d.get("pages", []) for b in p.get("blocks", []) if b.get("type") == "logi"), None)
+
+
+def log_file(d):
+    return next((p["file"] for p in d.get("pages", []) for b in p.get("blocks", []) if b.get("type") == "logi"), None)
+
+
+def log_entries(d, b=None):
+    """[{id, title, lessons: [numbers]}]: the entries of the printable Mission Log (work queue 75.S4). A block with "milestones"
+    ({id, title, lessons: [first, last]}) names them; one without has one entry for each open lesson, taken from lessons/."""
+    b = b or log_block(d) or {}; L = lessons(d); u = d.get("ui", {})
+    if b.get("milestones"):
+        return [{"id": m["id"], "title": m["title"], "lessons": [n for n in range(m["lessons"][0], m["lessons"][1] + 1) if n in L and L[n]["status"] == "live"]} for m in b["milestones"]]
+    return [{"id": f"log-{n}", "title": f'{u.get("lesson", "Lesson")} {n} \u00b7 {v["title"]}', "lessons": [n]} for n, v in sorted(L.items()) if v["status"] == "live"]
+
+
+def log_prompts(d, n):
+    """The Mission Log questions a lesson itself asks: the items of its page's "wrapup" block (nothing is written twice)."""
+    p = next((x for x in d.get("pages", []) if lesson_number(x.get("file")) == n), {})
+    w = next((x for x in p.get("blocks", []) if x.get("id") == "wrapup" and isinstance(x.get("items"), list)), None)
+    return [str(i) for i in w["items"]] if w else []
+
+
+def _log(d, b):
+    """The Mission Log as a printable list: for each entry its lessons (linked), the questions those lessons ask, and ruled boxes to write in
+    (date, what I did, what I learned, evidence or link). Plain text and empty boxes: no input, no form, no script; it saves and sends nothing."""
+    u = d.get("ui", {}); L = lessons(d); out = ""
+    for e in log_entries(d, b):
+        ns = e["lessons"]
+        links = "".join(f'<a href="{L[n]["file"]}">{esc(u.get("lesson", "Lesson"))} {n}</a>' for n in ns)
+        qs = "".join(f'<li><span class="ml-q-n">{esc(u.get("lesson", "Lesson"))} {n}.</span> {esc(q)}</li>' for n in ns for q in log_prompts(d, n))
+        fields = "".join(f'<div class="ml-field"><p class="ml-label">{esc(f)}</p><div class="ml-box ml-box-{k}" aria-hidden="true"></div></div>' for k, f in enumerate(b["fields"]))
+        out += (f'<li class="ml-entry" id="{esc(e["id"])}"><h3>{f'<a href="{L[ns[0]]["file"]}">{esc(e["title"])}</a>' if len(ns) == 1 else esc(e["title"])}</h3>'
+                + (f'<p class="ml-from">{esc(u.get("lessons", "Lessons"))}: {links}</p>' if len(ns) > 1 else "")
+                + (f'<div class="ml-prompts"><p class="ml-k">{esc(b.get("prompts", ""))}</p><ul>{qs}</ul></div>' if qs else "")
+                + f'<div class="ml-fields">{fields}</div></li>')
+    note = f'<p class="ml-note">{esc(b["note"])}</p>' if b.get("note") else ""
+    return _sec(b["id"], b["title"], note + f'<ol class="ml-list">{out}</ol>', b.get("lead", ""), "ml")
+
+
+def _log_row(d, b, file):
+    """\"Add this to your Mission Log\": a row on a lesson page with what to write down and a link to the entry that holds this lesson."""
+    u = d.get("ui", {}); lf = log_file(d)
+    n = lesson_number(file)
+    e = next((x for x in log_entries(d) if n in x["lessons"]), None)
+    href = f"{lf}#{e['id']}" if lf and e else (lf or "")
+    return (f'<aside class="ml-add" id="{esc(b["id"])}" aria-label="{esc(u.get("log_add", "Add this to your Mission Log"))}">'
+            f'<p class="ml-add-k">{esc(u.get("log_add", "Add this to your Mission Log"))}</p><p class="ml-add-t">{esc(b["text"])}</p>'
+            + (f'<a class="ml-add-a" href="{href}">{esc(u.get("log_open", "Open the Mission Log"))}</a>' if href else "") + '</aside>')
 
 
 def _lesson_where(d, file):
@@ -815,7 +894,7 @@ def page_body(jid, d, file, lang=i18n.SOURCE, ctx=None):
     is also a course page of the registry: it stands in place of the unit's own heading), "ref" (chapter id -> (title,
     href) where the chapter is published), "has" (href -> whether that page is built), "photos", "quotes" (the
     course's, as HTML)."""
-    ctx = ctx or {}
+    ctx = {**(ctx or {}), "file": file}
     p = next(x for x in d["pages"] if x["file"] == file)
     notes = ctx.get("notes", "")       # a course page's status and language notice (71.5, B2): below the first text block, not above the picture
     if ctx.get("head") is not None:
@@ -825,7 +904,7 @@ def page_body(jid, d, file, lang=i18n.SOURCE, ctx=None):
                 f'<p class="lead">{esc(p["lead"])}</p></header>')
     blocks = [] if p.get("stages") else [_block(jid, d, b, lang, ctx) for b in p["blocks"]]
     if notes and blocks:
-        at = next((i for i, b in enumerate(p["blocks"]) if b["type"] in ("johdanto", "teksti", "kappale")), None)
+        at = next((i for i, b in enumerate(p["blocks"]) if b["type"] in ("johdanto", "teksti", "kappale", "hero")), None)
         if at is None: at = next((i for i, b in enumerate(p["blocks"]) if b["type"] == "kuva"), -1)
         blocks.insert(at + 1, notes)
     inner = menu(d, file) + _lesson_where(d, file) + ("".join(blocks) if blocks else _stages_html(jid, d, p, lang, ctx)) + _lesson_pager(d, file)
@@ -881,8 +960,28 @@ NEEDS = {   # what each block type must have (a list unless said otherwise), bey
     "teksti": ("text",), "lista": ("items",), "linkit": ("links",), "pikavalikko": ("items",), "kokemukset": ("past", "upcoming_links"),
     "sarakkeet": ("cols",), "polku": ("stages",), "ohjelinkit": ("guides",), "kausi": ("phases",), "paivakirja": ("questions", "template"),
     "rinnakkain": ("blocks",), "taidot": ("skills",), "roolit": ("roles",), "turva-aiheet": ("topics",), "loppulinkit": ("links",), "taulukko": ("head", "rows"), "vertailu": ("head", "rows"),
-    "simulaatio": ("howto", "model", "calc"), "avattava": ("blocks",), "projektit": ("missions", "head"),
+    "simulaatio": ("howto", "model", "calc"), "avattava": ("blocks",), "projektit": ("missions", "head"), "logi": ("fields",),
 }
+
+
+def _hero_problems(jid, d, p, b, bw):
+    """Errors in a hero block (75.C1): text, label, an image with alt, caption, size and source, and figures counted from the pages."""
+    errs = []
+    if not (b.get("text") and b.get("label")): errs.append(f"{bw}: a hero has text and label")
+    im = b.get("image")
+    if not (isinstance(im, dict) and im.get("alt") and im.get("caption") and im.get("file")): errs.append(f"{bw}: image is {{file, alt, caption, width, height, credit}}"); return errs
+    f = DIR / jid / PICS / im["file"]
+    if pathlib.Path(im["file"]).suffix.lower() not in RASTER or not f.is_file(): errs.append(f"{bw}: image file is a raster file of jaksot/{jid}/{PICS}/")
+    elif f.stat().st_size > MAX_RASTER: errs.append(f"{bw}: {im['file']} is over {MAX_RASTER // 1000} kB")
+    if not all(isinstance(im.get(k), int) and im[k] > 0 for k in ("width", "height")): errs.append(f"{bw}: the image has width and height in pixels")
+    if not (isinstance(im.get("credit"), dict) and im["credit"].get("text")): errs.append(f"{bw}: a hero photo has its source (credit)")
+    st = b.get("stats")
+    if not (isinstance(st, list) and st and all(isinstance(x, dict) and x.get("label") and x.get("from") for x in st)): errs.append(f"{bw}: stats is a list of {{from, label}}"); return errs
+    for x in st:
+        try: n = _hero_count(d, p, x["from"])
+        except Exception: errs.append(f"{bw}: stat {x['from']!r} is lessons, projects or the id of a block with cards on the page"); continue
+        if n < 1: errs.append(f"{bw}: stat {x['from']!r} counts nothing")
+    return errs
 
 
 def _sim_problems(jid, b, bw, on_page, inside):
@@ -937,6 +1036,28 @@ def _track_problems(d, b, bw):
         nxt = x["lessons"][1] + 1
     have = set(lessons(d))
     if have != set(range(1, nxt)): errs.append(f"{bw}: the phases cover lessons 1..{nxt - 1}, the files of {LESSONS}/ are {sorted(have)}")
+    return errs
+
+
+def _log_problems(d, b, bw):
+    """Why a Mission Log block (logi) cannot be drawn."""
+    errs = []; L = lessons(d)
+    if not (isinstance(b.get("fields"), list) and len(b["fields"]) >= 3 and all(isinstance(x, str) and x.strip() for x in b["fields"])): errs.append(f"{bw}: fields are the names of the boxes to write in (three or more)")
+    if not (isinstance(b.get("prompts"), str) and b["prompts"].strip()): errs.append(f"{bw}: prompts is the line over each entry's questions")
+    ms = b.get("milestones")
+    if ms is None: return errs
+    if not (isinstance(ms, list) and ms and all(isinstance(m, dict) for m in ms)): return errs + [f"{bw}: milestones is a list of entries (id, title, lessons: [first, last])"]
+    seen = []
+    for m in ms:
+        r = m.get("lessons")
+        if not (re.fullmatch(r"[a-z][a-z0-9-]*", str(m.get("id"))) and m.get("title") and isinstance(r, list) and len(r) == 2 and all(isinstance(x, int) for x in r) and r[0] <= r[1]):
+            errs.append(f"{bw}: an entry has an id, a title and lessons [first, last]"); continue
+        miss = [n for n in range(r[0], r[1] + 1) if n not in L]
+        if miss: errs.append(f"{bw}: entry {m['id']} names lessons {miss}, which have no file in {LESSONS}/")
+        seen += list(range(r[0], r[1] + 1))
+    ids_ = [m.get("id") for m in ms if isinstance(m, dict)]
+    if len(set(ids_)) != len(ids_): errs.append(f"{bw}: entry ids are their own")
+    if len(set(seen)) != len(seen): errs.append(f"{bw}: a lesson is in one entry only")
     return errs
 
 
@@ -1003,6 +1124,14 @@ def validate_pages(jid, taken=()):
             for need in NEEDS.get(b["type"], ()):
                 if not (isinstance(b.get(need), list) and b[need]): errs.append(f"{bw}: {need} is a list with something in it")
             if b["type"] == "rata": errs += _track_problems(d, b, bw)
+            if b["type"] == "hero": errs += _hero_problems(jid, d, p, b, bw)
+            if b["type"] == "logi": errs += _log_problems(d, b, bw)
+            if b["type"] == "lokirivi":
+                if not (isinstance(b.get("text"), str) and b["text"].strip()): errs.append(f"{bw}: text is what to write down, one sentence")
+                if not re.fullmatch(r"[a-z][a-z0-9-]*", b.get("id") or "") or page_ids.count(b.get("id")) > 1: errs.append(f"{bw}: id is lower case and its own on the page")
+                if lesson_number(p.get("file")) is None: errs.append(f"{bw}: a Mission Log row belongs on a lesson page")
+                if not log_block(d): errs.append(f"{bw}: the unit has no Mission Log (a logi block) to point to")
+                elif not any(lesson_number(p.get("file")) in e["lessons"] for e in log_entries(d)): errs.append(f"{bw}: no entry of the Mission Log holds this lesson")
             for c in b.get("cards", []) if b["type"] == "kortit" else []:
                 if isinstance(c, dict) and c.get("lesson") is not None and c["lesson"] not in lessons(d): errs.append(f"{bw}: a card names lesson {c['lesson']}, which has no file in {LESSONS}/")
                 if isinstance(c, dict) and c.get("lesson") is not None and c.get("href"): errs.append(f"{bw}: a card of a lesson has no href (it comes from {LESSONS}/)")
@@ -1079,6 +1208,7 @@ def validate_pages(jid, taken=()):
     for k, p in enumerate(d["pages"]):
         if lesson_number(p.get("file")) is not None and p.get("status", "live") not in LESSON_STATUSES: errs.append(f'{where} pages[{k}]: status is one of {LESSON_STATUSES}')
         if lesson_number(p.get("file")) is None and "status" in p: errs.append(f"{where} pages[{k}]: only a lesson page has a status")
+    if sum(1 for p in d["pages"] for b in p.get("blocks", []) if b.get("type") == "logi") > 1: errs.append(f"{where}: one Mission Log (logi) block at most")
     if sum(1 for p in d["pages"] for b in p.get("blocks", []) if b.get("type") == "rata") > 1: errs.append(f"{where}: one Flight Plan (rata) block at most")
     for k, p in enumerate(d["pages"]):
         if "stages" in p: errs += _stage_problems(f"{where} pages[{k}]", p)

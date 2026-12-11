@@ -49,6 +49,7 @@ broken("a diagnostic task in a unit that does not exist", lambda d: d["items"]["
 broken("an unknown competency", lambda d: d["items"].update({"fy9-voimat#nosturi": {"competencies": ["physics"]}}), "competencies must be a list")
 broken("competencies on a long task", lambda d: d["items"].update({"fy9-voimat-s1": {"competencies": ["math"]}}), "come from its criteria")
 broken("a followup that does not exist", lambda d: d["items"].update({"fy9-voimat#nosturi": {"followups": ["fy9-voimat#ei-ole"]}}), "followup 'fy9-voimat#ei-ole'")
+broken("a tier out of range", lambda d: d["items"].update({"fy9-voimat#nosturi": {"tier": 4}}), "tier must be 1, 2 or 3")
 broken("minutes out of range", lambda d: d["items"].update({"fy9-voimat#nosturi": {"minutes": 0}}), "minutes must be an integer")
 broken("a misconception pointing at a missing option", lambda d: d.update(misconceptions={"x": {"items": ["fy9-voimat#lt-1/9", "fy9-liike#lt-1/0"]}}), "is not <task>/<option index>")
 broken("a misconception with one item", lambda d: d.update(misconceptions={"x": {"items": ["fy9-voimat#lt-1/0"]}}), "needs at least two items")
@@ -75,7 +76,7 @@ all_pub = {u: set(units.holders(u)) for u in v.fy9_units()}
 idx = {l: v.build(l, all_pub) for l in v.languages()}
 fi = idx[i18n.SOURCE]
 expect("the index is built for fi, en and fi-easy", set(idx) >= {"fi", "en", "fi-easy"}, sorted(idx))
-NEED = ("id", "unit", "kind", "stage", "check", "comp", "min", "href", "part", "title", "review")
+NEED = ("id", "unit", "kind", "stage", "check", "comp", "min", "href", "part", "title", "review", "tier", "src")
 bad = [t["id"] for t in fi["tasks"] if any(k not in t for k in NEED) or t["check"] not in ("auto", "self") or not t["min"] or "#" not in t["href"] and not t["id"].startswith("fy9-")]
 expect("every task has an id, unit, kind, check, competency, minutes and href", not bad, bad[:5])
 expect("task ids are unique", len({t["id"] for t in fi["tasks"]}) == len(fi["tasks"]))

@@ -16,6 +16,11 @@ In a browser:
   - a class list pasted from the school's student system (made-up names only) becomes "Etunimi S": surname first, hyphen stays
     in the word, one word as it is, caps normalised, row number / link / class dropped, plain names untouched, confirmation fi/en,
     nothing stored or sent
+  - Kysymykset mode (made-up questions): blank lines skipped, the wheel shows question numbers, the question text is the result and
+    always fits its box, removal by number, no conversion of pasted names, nothing stored (only the mode) or sent, fi/en
+  - Näytä isona: covers the screen, Pyöräytä / Sulje visible, settings hidden, Esc and Sulje close it, Tab stays inside, focus returns
+  - sound (Web Audio, stubbed): button toggles and says its state, default on, remembered, no AudioContext before the Spin click,
+    none when off or with reduced motion, no files, no network, no errors
   - 390 px wide: the card fits the screen, the buttons are at least 40 px high, nothing sticks out
 Exit status 1 on any failure."""
 import os, pathlib, sys
@@ -256,6 +261,192 @@ with sync_playwright() as pw:
           document.getElementById('wheelNames').dispatchEvent(new ClipboardEvent('paste', {clipboardData: dt, bubbles: true, cancelable: true})); }""", ROSTER)
         os.makedirs(SHOTS, exist_ok=True)
         page.screenshot(path=os.path.join(SHOTS, "onnenpyora-1280-luokkalista.png"))
+    ctx.close()
+
+
+    # ---- questions mode and the large view (made-up questions only) ---------------------------------------
+    QS = ["Kysymys 1: lyhyt kysymys?", "", "Kysymys 2: " + "Pitkä kysymys joka kulkee usealle riville ja jonka pitää näkyä kokonaan ilman leikkautumista. " * 3 + "Loppu?", "Kysymys 3?", "   ", "Kysymys 4: 1\t[Testi Henkilö](https://example.invalid/s/1)\t[26-1X](https://example.invalid/c/1)"]
+    for (w, h, tag) in ((1280, 720, "leveä"), (390, 800, "puhelin")):
+        ctx, page, reqs, errs = open_page(br, width=w, height=h, reduced=True, touch=(w < 500))
+        open_wheel(page)
+        reqs.clear()
+        page.click("#wheelTabQ")
+        check(page.get_attribute("#wheelTabQ", "aria-pressed") == "true" and not page.is_visible("#wheelNames"), f"{tag}: the Kysymykset tab shows its own list")
+        check(page.is_disabled("#wheelSpin"), f"{tag}: no questions: spin is disabled")
+        ph = page.get_attribute("#wheelQuestions", "placeholder")
+        check(ph.startswith("Kysymys 1"), f"{tag}: the example is 'Kysymys 1…' ({ph[:20]!r})")
+        page.evaluate("""t => { const ta = document.getElementById('wheelQuestions'); const dt = new DataTransfer(); dt.setData('text', t);
+          window.__qPrevented = !ta.dispatchEvent(new ClipboardEvent('paste', {clipboardData: dt, bubbles: true, cancelable: true})); }""", QS[5])
+        check(page.evaluate("window.__qPrevented") is False, f"{tag}: a roster-like paste is NOT converted in the questions mode")
+        page.fill("#wheelQuestions", "\n".join(QS))
+        check(page.locator("#wheelSvg .wheel-seg[data-i]").count() == 4, f"{tag}: blank lines skipped: 4 slices for 4 questions")
+        labels = page.evaluate("[...document.querySelectorAll('#wheelSvg .wheel-label')].map(e => e.textContent)")
+        check(labels == ["1", "2", "3", "4"], f"{tag}: the wheel shows the question numbers ({labels})")
+        seen = set()
+        for _ in range(60):
+            page.click("#wheelSpin"); r = page.inner_text("#wheelResult"); seen.add(r.split(".")[0])
+            # the whole question text is inside the box (no clipping), at every draw
+            # nothing is cut off silently: the text fits, or the box scrolls (a very long question at the font floor of 24 px)
+            fits = page.evaluate("""(() => { const r = document.getElementById('wheelResult'); const cs = getComputedStyle(r);
+              return r.scrollWidth <= r.clientWidth + 1 && (r.scrollHeight <= r.clientHeight + 1 || (cs.overflowY === 'auto' && parseFloat(cs.fontSize) >= 24)); })()""")
+            if not fits: break
+        check(fits, f"{tag}: every drawn question, the long one included, fits its box")
+        check(seen == {"1", "2", "3", "4"}, f"{tag}: every question comes up ({sorted(seen)})")
+        # the long one in full
+        for _ in range(200):
+            page.click("#wheelSpin")
+            if page.inner_text("#wheelResult").startswith("2."): break
+        txt = page.inner_text("#wheelResult")
+        check(txt.endswith("Loppu?") and txt.startswith("2. Kysymys 2:"), f"{tag}: the long question is shown in full ({len(txt)} characters)")
+        fs = page.evaluate("parseFloat(getComputedStyle(document.getElementById('wheelResult')).fontSize)")
+        check(fs >= 24, f"{tag}: the long question stays readable ({fs:.0f} px)")
+        if SHOTS:
+            os.makedirs(SHOTS, exist_ok=True); page.screenshot(path=os.path.join(SHOTS, f"onnenpyora-{w}-kysymykset.png"))
+        # remove the drawn one: each exactly once, the numbers on the wheel stay those of the list
+        page.check("#wheelRemove"); page.click("#wheelReset")
+        order = []
+        for k in range(4):
+            page.click("#wheelSpin"); order.append(page.inner_text("#wheelResult").split(".")[0])
+            page.wait_for_function("document.querySelectorAll('#wheelSvg .wheel-seg[data-i]').length === %d" % (3 - k) if k < 3 else "document.getElementById('wheelNote').textContent !== ''", timeout=4000)
+            if k == 0:
+                left = page.evaluate("[...document.querySelectorAll('#wheelSvg .wheel-label')].map(e => e.textContent)")
+                check(order[0] not in left and len(left) == 3, f"{tag}: the drawn number leaves the wheel, the others keep their numbers ({left})")
+        check(sorted(order) == ["1", "2", "3", "4"], f"{tag}: with removal each question comes exactly once ({order})")
+        check(page.is_disabled("#wheelSpin"), f"{tag}: all drawn: spin disabled")
+        check("Arvotut" in page.inner_text("#wheelHist"), f"{tag}: the drawn question numbers are listed")
+        page.click("#wheelReset")
+        check(page.locator("#wheelSvg .wheel-seg[data-i]").count() == 4, f"{tag}: Nollaa brings the questions back")
+        # nothing kept, nothing sent
+        held = page.evaluate("() => JSON.stringify([{...localStorage}, {...sessionStorage}, document.cookie])")
+        check("Kysymys" not in held and "Pitkä" not in held and "example.invalid" not in held, f"{tag}: no question text in localStorage, sessionStorage or cookies")
+        check('"mode":"questions"' in page.evaluate("localStorage.getItem('kiviruukki.wheel')"), f"{tag}: only the mode is remembered")
+        check(reqs == [], f"{tag}: no network request in the questions mode")
+        # English
+        page.click("#langBtn")
+        check(page.inner_text("#wheelTabQ") == "Questions" and page.inner_text("#wheelBig") == "Show large", f"{tag}: English: Questions, Show large")
+        check(page.get_attribute("#wheelQuestions", "placeholder").startswith("Question 1"), f"{tag}: English example 'Question 1'")
+        page.click("#langBtn")
+
+        # ---- the large view ----
+        page.click("#wheelBig")
+        check(page.evaluate("document.getElementById('wheel').classList.contains('wheel-big')"), f"{tag}: Näytä isona opens the large view")
+        box = page.evaluate("(() => { const r = document.getElementById('wheel').getBoundingClientRect(); return [r.left, r.top, r.width, r.height]; })()")
+        check(abs(box[0]) < 1 and abs(box[1]) < 1 and abs(box[2] - w) < 2 and abs(box[3] - h) < 2, f"{tag}: the large view covers the whole screen {box}")
+        check(page.is_visible("#wheelBigClose") and page.is_visible("#wheelSpin") and not page.is_visible("#wheelNames"), f"{tag}: Sulje and Pyöräytä are visible, the settings are hidden")
+        check(page.evaluate("document.activeElement.id") == "wheelSpin", f"{tag}: focus goes to Pyöräytä")
+        page.click("#wheelSpin")
+        inside = page.evaluate("""() => ['wheelSpin', 'wheelReset', 'wheelBigClose', 'wheelResult'].map(id => { const r = document.getElementById(id).getBoundingClientRect();
+            return [id, r.left >= -1 && r.top >= -1 && r.right <= innerWidth + 1 && r.bottom <= innerHeight + 1]; }).filter(x => !x[1]).map(x => x[0])""")
+        check(inside == [], f"{tag}: the buttons and the result are inside the screen ({inside})")
+        d = page.evaluate("document.getElementById('wheelSvg').getBoundingClientRect().height")
+        check(d >= (480 if w >= 1000 else 240), f"{tag}: the wheel is big ({d:.0f} px)")
+        fits = page.evaluate("(() => { const r = document.getElementById('wheelResult'); const cs = getComputedStyle(r); return r.scrollHeight <= r.clientHeight + 1 || (cs.overflowY === 'auto' && parseFloat(cs.fontSize) >= 16); })()")
+        check(fits, f"{tag}: the drawn question fits in the large view")
+        if SHOTS: page.screenshot(path=os.path.join(SHOTS, f"onnenpyora-{w}-isona.png"))
+        # the keyboard stays inside the view
+        seq = []
+        for _ in range(4):
+            page.keyboard.press("Tab"); seq.append(page.evaluate("document.activeElement.id"))
+        check(set(seq) <= {"wheelSpin", "wheelReset", "wheelBigClose"} and len(set(seq)) == 3, f"{tag}: Tab cycles Spin, Nollaa, Sulje ({seq})")
+        page.keyboard.press("Escape")
+        check(not page.evaluate("document.getElementById('wheel').classList.contains('wheel-big')"), f"{tag}: Esc closes the large view")
+        check(page.evaluate("document.activeElement.id") == "wheelBig", f"{tag}: focus returns to Näytä isona")
+        page.click("#wheelBig"); page.click("#wheelBigClose")
+        check(not page.evaluate("document.getElementById('wheel').classList.contains('wheel-big')") and page.is_visible("#wheelQuestions"), f"{tag}: Sulje closes it, the settings are back")
+        check(not errs, f"{tag}: no page errors: " + "; ".join(errs))
+        ctx.close()
+
+
+    # ---- sound: Web Audio, a stubbed AudioContext records what would be played ---------------------------
+    STUB = """(() => { const log = window.__snd = {contexts: 0, started: 0, maxGain: 0, resumed: 0, files: 0};
+      const note = v => { if (typeof v === 'number' && v > log.maxGain) log.maxGain = v; };
+      class Param { constructor(){ this._v = 1; } get value(){ return this._v; } set value(v){ this._v = v; note(v); }
+        setValueAtTime(v){ note(v); } exponentialRampToValueAtTime(v){ note(v); } linearRampToValueAtTime(v){ note(v); } setTargetAtTime(v){ note(v); } }
+      class Node { connect(n){ return n; } disconnect(){} }
+      class Gain extends Node { constructor(){ super(); this.gain = new Param(); } }
+      class Osc extends Node { constructor(){ super(); this.frequency = new Param(); this.type = 'sine'; } start(){ log.started++; } stop(){} }
+      window.AudioContext = class { constructor(){ log.contexts++; this.currentTime = 0; this.state = 'running'; this.destination = new Node(); }
+        createGain(){ return new Gain(); } createOscillator(){ return new Osc(); } resume(){ log.resumed++; return Promise.resolve(); } };
+      window.webkitAudioContext = window.AudioContext; })()"""
+    for (reduced, soundOn, expect_sound, tag) in ((False, True, True, "sound on"), (False, False, False, "sound off"), (True, True, False, "reduced motion")):
+        ctx = br.new_context(viewport={"width": 1280, "height": 720}, reduced_motion="reduce" if reduced else "no-preference")
+        ctx.add_init_script(STUB)
+        page = ctx.new_page(); reqs = []; errs = []
+        page.on("request", lambda r: reqs.append(r.url) if not r.url.startswith(("file:", "data:", "blob:", "about:")) else None)
+        page.on("pageerror", lambda e: errs.append(str(e)))
+        page.goto(PAGE); open_wheel(page); reqs.clear()
+        check(page.get_attribute("#wheelSound", "data-on") == "true" and "päällä" in page.inner_text("#wheelSound"), f"{tag}: the sound is on by default and says so")
+        check(page.evaluate("window.__snd.contexts") == 0, f"{tag}: no AudioContext before the Spin click")
+        if not soundOn:
+            page.click("#wheelSound")
+            check(page.get_attribute("#wheelSound", "data-on") == "false" and "pois" in page.inner_text("#wheelSound"), f"{tag}: the button switches the sound off and says so")
+            check(page.get_attribute("#wheelMute", "display") == "inline", f"{tag}: the icon shows the muted state")
+            check('"sound":false' in page.evaluate("localStorage.getItem('kiviruukki.wheel')"), f"{tag}: the choice is remembered (the setting only)")
+        page.fill("#wheelMax", "10"); page.press("#wheelMax", "Tab")
+        page.click("#wheelSpin")
+        if reduced:
+            page.wait_for_timeout(300)
+        else:
+            page.wait_for_function("!document.getElementById('wheelSpin').disabled", timeout=9000)
+        snd = page.evaluate("window.__snd")
+        if expect_sound:
+            check(snd["contexts"] == 1 and snd["started"] >= 12, f"{tag}: clicks and the stop tone are played ({snd['started']} sounds, {snd['contexts']} context)")
+        else:
+            check(snd["started"] == 0, f"{tag}: no sound is made ({snd['started']})")
+        check(reqs == [], f"{tag}: no network request (no sound files)")
+        check(not errs, f"{tag}: no page errors: " + "; ".join(errs))
+        if tag == "sound on" and SHOTS:
+            page.screenshot(path=os.path.join(SHOTS, "onnenpyora-1280-aani.png"))
+            page.click("#wheelSound")
+            page.screenshot(path=os.path.join(SHOTS, "onnenpyora-1280-aani-pois.png"))
+            page.click("#langBtn")
+            check(page.inner_text("#wheelSoundTxt") == "Sound off", "English: Sound off")
+            page.click("#wheelBig")
+            check(page.is_visible("#wheelSound"), "the sound button is also in the large view")
+            page.screenshot(path=os.path.join(SHOTS, "onnenpyora-1280-isona-aani.png"))
+        ctx.close()
+
+
+    # switching the sound off in the middle of a spin silences it at once (a teacher expects an instant mute)
+    ctx = br.new_context(viewport={"width": 1280, "height": 720}); ctx.add_init_script(STUB)
+    page = ctx.new_page(); page.goto(PAGE); open_wheel(page)
+    page.fill("#wheelMax", "20"); page.press("#wheelMax", "Tab")
+    page.click("#wheelSpin"); page.wait_for_timeout(1200)
+    page.click("#wheelSound")
+    n0 = page.evaluate("window.__snd.started")
+    page.wait_for_function("!document.getElementById('wheelSpin').disabled", timeout=9000)
+    check(n0 >= 3 and page.evaluate("window.__snd.started") == n0, f"muting during a spin stops the sound at once ({n0} sounds before, {page.evaluate('window.__snd.started')} after)")
+    ctx.close()
+
+
+    # a phone on its side (800x390): the large view shows the wheel, the result and every button, Sulje covers nothing
+    for q in ("Kysymys 2: Selitä omin sanoin, miksi kappale jatkaa liikettään ilman ulkoista voimaa?", "Kysymys 2: " + "Hyvin pitkä kysymys jonka pitää olla luettavissa. " * 10):
+        ctx, page, reqs, errs = open_page(br, width=800, height=390, reduced=True, touch=True)
+        open_wheel(page); page.click("#wheelTabQ"); page.fill("#wheelQuestions", "Kysymys 1: lyhyt?\n" + q)
+        for _ in range(80):
+            page.click("#wheelSpin")
+            if page.inner_text("#wheelResult").startswith("2."): break
+        page.click("#wheelBig")
+        r = page.evaluate("""() => { const g = id => document.getElementById(id).getBoundingClientRect();
+          const ids = ['wheelSpin', 'wheelReset', 'wheelSound', 'wheelBigClose', 'wheelResult', 'wheelSvg'];
+          const out = ids.filter(i => g(i).bottom > innerHeight + 1 || g(i).top < -1 || g(i).right > innerWidth + 1);
+          const c = g('wheelBigClose'), res = g('wheelResult'), sv = g('wheelSvg');
+          const hit = (a, b) => a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top;
+          return {out, closeOnResult: hit(c, res), closeOnWheel: hit(c, sv)}; }""")
+        check(r["out"] == [] and not r["closeOnResult"] and not r["closeOnWheel"], f"800x390: everything inside the screen, Sulje covers nothing ({r})")
+        ctx.close()
+
+
+    # an already numbered question list is not numbered twice ("1. …", "2) …"); a number that belongs to the question stays
+    ctx, page, reqs, errs = open_page(br, reduced=True)
+    open_wheel(page); page.click("#wheelTabQ")
+    page.fill("#wheelQuestions", "1. Kysymys A?\n2) Kysymys B?\n3.Kysymys C?\n42 on vastaus: Kysymys D?\n5.")
+    seen = {}
+    for _ in range(120):
+        page.click("#wheelSpin"); r = page.inner_text("#wheelResult"); seen[r.split(".")[0]] = r
+        if len(seen) == 5: break
+    check(seen.get("1") == "1. Kysymys A?" and seen.get("2") == "2. Kysymys B?", f"numbered lines are not numbered twice ({seen.get('1')!r}, {seen.get('2')!r})")
+    check(seen.get("3") == "3. 3.Kysymys C?" and seen.get("4") == "4. 42 on vastaus: Kysymys D?" and seen.get("5") == "5. 5.", f"only 'number + dot/paren + space' is removed ({seen.get('3')!r}, {seen.get('4')!r}, {seen.get('5')!r})")
     ctx.close()
 
     # ---- real animation, keyboard -------------------------------------------
