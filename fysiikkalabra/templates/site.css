@@ -2582,6 +2582,46 @@ main.local-course>details.fy9-about{max-width:none;margin:1.2rem 0;padding:.2rem
 .coach-clear{min-height:44px;padding:0 1rem;border:1px solid var(--ink-2);border-radius:999px;background:transparent;color:var(--ink-2);font:600 var(--fs-ui) var(--sans);cursor:pointer}
 .coach-clear:hover,.coach-pathdel:hover{color:var(--ink)}
 .coach-pathdel{min-height:44px;padding:0 1rem;border:1px solid var(--ink-2);border-radius:999px;background:transparent;color:var(--ink-2);font:600 var(--fs-ui) var(--sans);cursor:pointer}
+/* the heat map of the coach page (work queue 69.2, mockup lampokartta-*.html): a mark and a word say the state, the colour only repeats it; cells 44 px high, on a phone the column and row names are short */
+.coach-heat{margin:1.6rem 0 0}
+.coach-heat[hidden]{display:none}
+.coach-heat-scroll{margin:.6rem 0 0}
+.coach-heat-table{display:table!important;overflow:visible!important;width:100%;table-layout:fixed;border-collapse:separate;border-spacing:3px;margin:0}
+.coach-heat-table th,.coach-heat-table td{padding:0;border:0;background:none;vertical-align:middle;font-weight:600;font-size:var(--fs-small);line-height:1.2}
+.coach-heat-table thead th{text-align:center;font-weight:600;font-size:.7rem;overflow-wrap:normal;hyphens:none;word-break:normal}
+.coach-heat-table tbody th{text-align:left;width:20%;padding-right:.3rem;overflow-wrap:anywhere;hyphens:auto}
+.coach-heat-table thead td{width:20%}
+.hm-short{display:none}
+.hm{display:flex;align-items:center;justify-content:center;gap:.3rem;width:100%;min-height:44px;padding:0;border:1px solid var(--line);border-radius:8px;font:700 var(--fs-ui) var(--sans);color:var(--ink);cursor:pointer}
+.hm:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.hm[aria-pressed="true"]{outline:3px solid var(--accent-deep);outline-offset:1px}
+.hm-n{font-weight:600;color:var(--ink-2)}
+.hm-empty{display:flex;align-items:center;justify-content:center;min-height:44px;color:var(--ink-2)}
+.s-none{background:#f3efe4}.s-few{background:#f6e3c8}.s-practise{background:#fff1c4}.s-growing{background:#cfe6c9}.s-strong,.s-strongdue{background:#8fc79a}
+.coach-heat-legend{list-style:none;display:flex;flex-wrap:wrap;gap:.3rem .9rem;margin:.7rem 0 0;padding:0;font-size:var(--fs-small)}
+.coach-heat-legend li{display:inline-flex;align-items:center;gap:.35rem}
+.hm-sw{display:inline-block;width:18px;height:18px;border:1px solid var(--line);border-radius:5px}
+.coach-pack[hidden]{display:none}
+.coach-packbox{margin:1rem 0 0;padding:1rem 1.1rem;background:var(--surface);border:1px solid var(--line);border-radius:16px}
+.coach-packbox h3{margin:0;font:700 var(--fs-h3) var(--sans)}
+.coach-packbox h4{margin:0;font:700 var(--fs-ui) var(--sans)}
+.coach-pack-state{margin:.2rem 0 0;color:var(--ink-2);font-size:var(--fs-ui)}
+.coach-tier{margin:.9rem 0 0;padding-top:.5rem;border-top:1px solid var(--line-2)}
+.coach-tierlist{list-style:none;margin:.2rem 0 0;padding:0}
+.coach-tierlist li{display:flex;justify-content:space-between;align-items:center;gap:.8rem}
+.coach-tierlist .coach-task{grid-column:auto;font-size:var(--fs-ui);font-weight:600}
+.coach-tierlist .done .coach-task{color:var(--ink-2)}
+.coach-pack-go{margin:.8rem 0 0}
+.coach-pack-first{margin:.3rem 0 0;color:var(--ink-2);font-size:var(--fs-ui)}
+.coach-heat-cur{margin:.6rem 0 0;min-height:1.4em;font:600 var(--fs-ui) var(--sans)}
+.coach-done{color:var(--accent-deep);font-weight:700;font-size:var(--fs-ui);white-space:nowrap}
+.coach-tierlist li{justify-content:flex-start;align-items:center}.coach-tierlist .coach-min{margin-left:auto}
+@media (max-width:40rem){
+.coach-heat-table .hm-full{display:none}.coach-heat-table .hm-short{display:inline}
+.coach-heat-table tbody th{width:22%}.coach-heat-table thead td{width:20%}
+.hm-n{display:none}
+.coach-heat-table{border-spacing:2px}
+}
 @media print{.coach-row,.coach-clear{display:none!important}}
 
 /* The theory's two heading levels apart, and one text face in the lesson (design audit 2026-11-10, problem 6;
