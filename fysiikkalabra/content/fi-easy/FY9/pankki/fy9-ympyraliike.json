@@ -531,7 +531,7 @@
     "**Kuvasta:** Kun $v = 15\\,\\text{m/s}$, kuvaaja antaa $a_\\text{n} = 3{,}0\\,\\text{m/s}^2$.",
     "**Periaate:** Newtonin toinen laki on $\\Sigma F = ma_\\text{n}$. Voima osoittaa kohti kaarteen keskipistettä.",
     "**Sijoitus:** $\\Sigma F = 1200\\,\\text{kg} \\cdot 3{,}0\\,\\text{m/s}^2 = 3600\\,\\text{N}$.",
-    "**Järkevyys:** Kiihtyvyys on noin kolmasosa $g$:stä. Voima on noin kolmasosa auton painosta, eli noin $3{,}9\\,\\text{kN}$."
+    "**Järkevyys:** Kiihtyvyys on noin $0{,}31\\,g$, joten voima on noin $0{,}31 \\cdot 11\\,800\\,\\text{N} \\approx 3{,}6\\,\\text{kN}$."
    ]
   },
   {
@@ -670,7 +670,7 @@
    ],
    "ratkaisu": [
     "**Kuvasta:** Lauta on $4{,}00\\,\\text{m}$ pitkä. Tuki on $1{,}50\\,\\text{m}$ päässä pultista. Laudan paino vaikuttaa $2{,}00\\,\\text{m}$ päässä pultista. Hyppääjän paino vaikuttaa $4{,}00\\,\\text{m}$ päässä pultista.",
-    "**Periaate ja ratkaisu symbolisesti:** Valitaan kiertoakseliksi pultti. Silloin pultin voimalla ei ole momenttia. Tasapainossa $\\Sigma M = 0$: $N \\cdot 1{,}50\\,\\text{m} = G_\\text{l} \\cdot 2{,}00\\,\\text{m} + G_\\text{h} \\cdot 4{,}00\\,\\text{m}$. Siitä $N = \\dfrac{G_\\text{l} \\cdot 2{,}00 + G_\\text{h} \\cdot 4{,}00}{1{,}50}\\,\\text{m}$.",
+    "**Periaate ja ratkaisu symbolisesti:** Valitaan kiertoakseliksi pultti. Silloin pultin voimalla ei ole momenttia. Tasapainossa $\\Sigma M = 0$: $N \\cdot 1{,}50\\,\\text{m} = G_\\text{l} \\cdot 2{,}00\\,\\text{m} + G_\\text{h} \\cdot 4{,}00\\,\\text{m}$. Siitä $N = \\dfrac{G_\\text{l} \\cdot 2{,}00\\,\\text{m} + G_\\text{h} \\cdot 4{,}00\\,\\text{m}}{1{,}50\\,\\text{m}}$.",
     "**Sijoitus:** $G_\\text{l} = 30 \\cdot 9{,}81\\,\\text{N} = 294{,}3\\,\\text{N}$ ja $G_\\text{h} = 60 \\cdot 9{,}81\\,\\text{N} = 588{,}6\\,\\text{N}$. Siis $N = \\dfrac{294{,}3 \\cdot 2{,}00 + 588{,}6 \\cdot 4{,}00}{1{,}50}\\,\\text{N} = 1962\\,\\text{N}$.",
     "**Järkevyys:** Kokonaispaino on $883\\,\\text{N}$. Tuki on lähellä pulttia. Siksi tuen voima on yli kaksi kertaa kokonaispaino."
    ]

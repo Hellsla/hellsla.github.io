@@ -1,0 +1,15 @@
+VERDICT: FAIL
+CONTENT-HASH: 197d36bd7dcb2d9b
+
+Kierros 1. Laskin Python-skriptillä omilla kaavoillani kaikki 16 numeerista vastausta (g = 9,81 m/s², tehtävän antamat γ ja M) ja jokaisen mistakes-arvon: kaikki vastaukset täsmäävät (p-1 12; p-3 40; p-5 5,0; p-6 2,83; p-8 4,0; p-10 16,7 µN; p-12 14,8; p-13 7,54; p-15 3600; p-19 1962; p-20 235; p-21 12,5°; p-22 60; p-23 92,9; p-24 11,0; p-25 115,8). Kaikki 32 mistakes-arvoa ovat laskettavissa nimetystä virheestä (esim. p-10 0,0334 = massojen summa, p-13 238,6 = säde kilometreinä, p-25 9,64 = r = h) ja jäävät toleranssi-ikkunan (suhteellinen, vähintään 2 %) ulkopuolelle; opiskelijan oikein pyöristämä vastaus (esim. 2,8; 1960; 93,0; 116) on ikkunan sisällä. Kuvien luvut täsmäävät figcat-kuvauksiin ja piirtokoodiin: ruutu (P 4 oikealle, 3 ylös, varsi 0,30 m), ovi, karuselli (0,60 ja 1,80 m), virhe (F_kp-nuoli), kuvaaja (417 µN, 4 m), planeetat (Mars 3,71), radat (147,1–152,1 ja 88–5250 milj. km), kuvaaja-a (15 m/s; 3,0 m/s²), kentta (r = 2R), lauta (4,00 ja 1,50 m), kyltti (1,20 m; 30,0°), hylly (α pystysuoran ja etureunan välissä), kuvaaja-b (20 m/s; 8,0 kN), vr (ISS 6790 km; 7,65 km/s). Mikään kuva ei näytä kysyttyä lukua. Valintatehtävissä on tasan yksi oikea, harhavaihtoehtojen palaute on oikein, keskipakovoimaa ei esitetä voimana, kiihtyvyys on normaalikiihtyvyys ja vektorit yläviivalla. en ja fi-easy vastaavat fi:tä kaikissa kieliriippumattomissa kentissä, mistakes-arvoissa, oikeissa vaihtoehdoissa sekä tehtävien ja ratkaisujen luvuissa.
+
+## Blocking
+- **p-2 (fi ja en), A.** Oikean vaihtoehdon perustelu "vaikuttaa kahvan kohdalla kauimpana saranasta" / "farthest from the hinge" on kuvan kanssa ristiriidassa: kuvassa fy5-1/ovi voima $\overline{F}_3$ vaikuttaa oven päässä, kauempana saranasta kuin kahva (x = 490 vs. 412). Juuri tämä ero (etäisyys vs. varsi) on tehtävän käsite. Korjaus fi: "$\overline{F}_1$, koska sen varsi on pisin: se vaikuttaa kahvan kohdalla kohtisuoraan oveen." en: "$\overline{F}_1$, because its moment arm is the longest: it acts at the handle, perpendicular to the door." (fi-easy "kaukana saranasta" on oikein.)
+
+## Polish
+- p-19: symbolisessa rivissä yksikkö on väärässä paikassa, $N = \dfrac{G_\text{l}\cdot 2{,}00 + G_\text{h}\cdot 4{,}00}{1{,}50}\,\text{m}$; parempi $N = \dfrac{G_\text{l}\cdot 2{,}00\,\text{m} + G_\text{h}\cdot 4{,}00\,\text{m}}{1{,}50\,\text{m}}$ (kaikki kolme kieltä).
+- p-15: järkevyystarkistus päätyy arvoon "noin 3,9 kN", vaikka vastaus on 3,6 kN; kirjoita "noin 0,3 kertaa paino, eli noin 3,5 kN" tai jätä luku pois.
+- p-24: järkevyydessä "kolmen metrin säteellä", säde on 2,5 m.
+- p-11: kuvassa fy5-5/kuvaaja on teksti "2r ⇒ ¼F" ja merkintä F/4, joten kuva kertoo testattavan säännön; harkitse muunnelmaa ilman niitä.
+- p-27: vaihtoehdon "Vesi putoaa alas" palautteessa "seinän suuntaiset ja kohtisuorat voimat ovat paljon suurempia" on epätarkka; riittää "seinän tukivoima on paljon painoa suurempi".
+- fy5-4/kuvaaja-b: figcat ilmoittaa en- ja fi-easy-version tekstistä "missing 1" (visuaalisen arvioijan asia).

@@ -57,7 +57,7 @@
      "feedback": "Near the hinge the arm is short, so the moment $M = Fr$ is small. Sturdiness does not increase the moment."
     },
     {
-     "text": "$\\overline{F}_1$, because it acts at the handle, farthest from the hinge and perpendicular to the door.",
+     "text": "$\\overline{F}_1$, because its moment arm is the longest: it acts at the handle, perpendicular to the door.",
      "correct": true,
      "feedback": "Correct. The forces are equal, but the arm of $\\overline{F}_1$ is the longest, so its moment about the hinge is the greatest."
     },
@@ -531,7 +531,7 @@
     "**Reading the graph:** At $v = 15\\,\\text{m/s}$ the graph gives the normal acceleration $a_\\text{n} = 3.0\\,\\text{m/s}^2$.",
     "**Principle:** Newton's second law: $\\Sigma F = ma_\\text{n}$. The force points towards the centre of the curve.",
     "**Substitution:** $\\Sigma F = 1200\\,\\text{kg} \\cdot 3.0\\,\\text{m/s}^2 = 3600\\,\\text{N}$.",
-    "**Reasonableness:** The acceleration is about a third of $g$, so the force is about a third of the weight of the car, $\\approx 11\\,800\\,\\text{N}$, that is about $3.9\\,\\text{kN}$."
+    "**Reasonableness:** The acceleration is about $0.31\\,g$, so the force is about $0.31 \\cdot 11\\,800\\,\\text{N} \\approx 3.6\\,\\text{kN}$."
    ]
   },
   {

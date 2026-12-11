@@ -115,8 +115,8 @@
       "review": [
         "fy5-7"
       ],
-      "nimi": "Period of a swing",
-      "kysymys": "A swing makes $30$ full oscillations in $24\\,\\text{s}$. Calculate the period of the swing.",
+      "nimi": "Period of a pendulum",
+      "kysymys": "A small pendulum makes $30$ full oscillations in $24\\,\\text{s}$. Calculate the period of the pendulum.",
       "answer": 0.8,
       "unit": "s",
       "tolerance": 0.02,
@@ -134,7 +134,7 @@
         "**Given and asked:** $N = 30$ oscillations in $\\Delta t = 24\\,\\text{s}$. Find the period $T$.",
         "**Principle:** the period is the duration of one oscillation: $T = \\dfrac{\\Delta t}{N}$.",
         "**Substitution:** $T = \\dfrac{24\\,\\text{s}}{30} = 0.80\\,\\text{s}$.",
-        "**Reasonableness:** the frequency is $\\dfrac{30}{24\\,\\text{s}} = 1.25\\,\\text{Hz}$, and its inverse is $0.80\\,\\text{s}$. That is a reasonable pace for a children's swing."
+        "**Reasonableness:** the frequency is $\\dfrac{30}{24\\,\\text{s}} = 1.25\\,\\text{Hz}$, and its inverse is $0.80\\,\\text{s}$. That is a reasonable period for a short pendulum."
       ]
     },
     {
@@ -324,7 +324,7 @@
       "kysymys": "The graph shows the displacement $y$ of one point of a rope as a function of time $t$ while a wave travels along the rope. What can be read directly from this graph?",
       "choices": [
         {
-          "text": "The wavelength, about $0.4\\,\\text{m}$, since the distance between the maxima is $0.4$.",
+          "text": "The wavelength, about $0.4\\,\\text{m}$, since the distance between the maxima is $0.4\\,\\text{s}$.",
           "feedback": "The horizontal axis shows time in seconds, not position in metres. The wavelength is read from a graph whose horizontal axis is the position $x$."
         },
         {
@@ -333,7 +333,7 @@
           "feedback": "Correct. When the horizontal axis is time, the distance between the maxima is the period, the duration of one oscillation of that point."
         },
         {
-          "text": "The wave speed, $0.4\\,\\text{m/s}$, since the distance between the maxima is $0.4$.",
+          "text": "The wave speed, $0.4\\,\\text{m/s}$, since the distance between the maxima is $0.4\\,\\text{s}$.",
           "feedback": "The speed needs both the wavelength and the period: $v = \\lambda / T$. A single $(t, y)$ graph does not give the speed."
         }
       ],
@@ -357,7 +357,7 @@
       ],
       "figure": "fy5-11/rako-ruudukko",
       "nimi": "Wavelength in a ripple tank",
-      "kysymys": "The picture shows the bottom of a ripple tank from above as a grid, and the side of one square is $2.0\\,\\text{cm}$. Two successive wavefronts of a plane wave are on grid lines 1 and 5. Calculate the wavelength.",
+      "kysymys": "The picture shows the bottom of a ripple tank from above as a grid, and the side of one square is $2.0\\,\\text{cm}$. Two successive wavefronts of a plane wave are on grid lines 1 and 5. The picture also shows a wall with a gap. Calculate the wavelength.",
       "answer": 8.0,
       "unit": "cm",
       "tolerance": 0.02,
@@ -391,7 +391,7 @@
         "fy5-11"
       ],
       "nimi": "Sound behind a doorway",
-      "kysymys": "Music is playing in a room, and a listener stands next to the door behind the wall. The doorway is $0.90\\,\\text{m}$ wide and the speed of sound is $343\\,\\text{m/s}$. Which sound spreads more strongly through the opening?",
+      "kysymys": "Music is playing in a room, and a listener stands next to the door behind the wall. The doorway is $0.90\\,\\text{m}$ wide and the speed of sound is $343\\,\\text{m/s}$. Which spreads more strongly through the opening: the bass note ($100\\,\text{Hz}$) or the treble note ($4000\\,\text{Hz}$)?",
       "choices": [
         {
           "text": "The treble note of $4000\\,\\text{Hz}$, because a high sound is stronger.",
@@ -438,7 +438,7 @@
         },
         {
           "text": "$70^\\circ$ from the normal, because a reflection turns the ray twice as much.",
-          "feedback": "The angle of reflection is not twice the angle of incidence. The ray turns through $70^\\circ$ in total, but the angle to the normal is $35^\\circ$."
+          "feedback": "The angle of reflection is not twice the angle of incidence. The angle between the incident and the reflected ray is $70^\\circ$, but the angle of reflection is measured from the normal and is $35^\\circ$."
         }
       ],
       "ratkaisu": [
@@ -875,7 +875,7 @@
         }
       ],
       "ratkaisu": [
-        "**Reading the graph:** $s_1 = 12$ squares $= 6.0\\,\\text{m}$. S2 is $5$ squares higher, so $s_2 = \\sqrt{12^2 + 5^2}$ squares $= 13$ squares $= 6.5\\,\\text{m}$.",
+        "**From the picture:** $s_1 = 12$ squares $= 6.0\\,\\text{m}$. S2 is $5$ squares higher, so $s_2 = \\sqrt{12^2 + 5^2}$ squares $= 13$ squares $= 6.5\\,\\text{m}$.",
         "**Principle and symbolic solution:** destructive interference when $\\Delta s = \\left(n + \\tfrac12\\right)\\lambda$. The lowest frequency is the longest wavelength, $n = 0$: $\\lambda = 2\\Delta s$ and $f = \\dfrac{v}{\\lambda}$.",
         "**Substitution:** $\\Delta s = 6.5\\,\\text{m} - 6.0\\,\\text{m} = 0.50\\,\\text{m}$, $\\lambda = 1.0\\,\\text{m}$ and $f = \\dfrac{343\\,\\text{m/s}}{1.0\\,\\text{m}} = 343\\,\\text{Hz}$.",
         "**Reasonableness:** check: $\\Delta s = \\tfrac12\\lambda = 0.50\\,\\text{m}$. The next weakening would be $n = 1$, when $\\Delta s = 1.5\\lambda$ and $f = 1029\\,\\text{Hz}$."
@@ -934,7 +934,7 @@
         {
           "text": "$286\\,\\text{Hz}$ and $857\\,\\text{Hz}$",
           "correct": true,
-          "feedback": "Correct. For a closed pipe $f_n = n \\cdot \\dfrac{v}{4L}$, $n = 1, 3, 5, \\ldots$, so $f_1 = 286\\,\\text{Hz}$ and $f_3 = 3 \\cdot 286\\,\\text{Hz} = 857\\,\\text{Hz}$."
+          "feedback": "Correct. For a closed pipe $f_n = n \\cdot \\dfrac{v}{4L}$, $n = 1, 3, 5, \\ldots$, so $f_1 = 286\\,\\text{Hz}$ and $f_3 = 3f_1 \\approx 857\\,\\text{Hz}$."
         },
         {
           "text": "$286\\,\\text{Hz}$ and $572\\,\\text{Hz}$",

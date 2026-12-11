@@ -56,7 +56,7 @@
       "mistakes": [
         {
           "value": 0.5,
-          "feedback": "Tuo on jaksonaika. Taajuus on se luku, jolla yksi jaksonaika jaetaan: $f = \\dfrac{1}{T}$."
+          "feedback": "Tuo on jaksonaika. Taajuus saadaan jakamalla $1$ jaksonajalla: $f = \\dfrac{1}{T}$."
         },
         {
           "value": 4.0,
@@ -115,8 +115,8 @@
       "review": [
         "fy5-7"
       ],
-      "nimi": "Keinun jaksonaika",
-      "kysymys": "Keinu tekee $30$ täyttä edestakaista heilahdusta ajassa $24\\,\\text{s}$. Laske, kuinka kauan yksi heilahdus kestää (jaksonaika).",
+      "nimi": "Heilurin jaksonaika",
+      "kysymys": "Pieni heiluri tekee $30$ täyttä edestakaista heilahdusta ajassa $24\\,\\text{s}$. Laske, kuinka kauan yksi heilahdus kestää (jaksonaika).",
       "answer": 0.8,
       "unit": "s",
       "tolerance": 0.02,
@@ -324,7 +324,7 @@
       "kysymys": "Kuvaajassa näkyy narun yhden kohdan poikkeama $y$ ajan $t$ mukaan, kun narussa kulkee aalto. Mitä tästä kuvaajasta voi suoraan lukea?",
       "choices": [
         {
-          "text": "Aallonpituuden, noin $0{,}4\\,\\text{m}$, koska huippujen väli on $0{,}4$.",
+          "text": "Aallonpituuden, noin $0{,}4\\,\\text{m}$, koska huippujen väli on $0{,}4\\,\\text{s}$.",
           "feedback": "Vaaka-akselilla on aika sekunteina, ei paikka metreinä. Aallonpituus luetaan kuvaajasta, jonka vaaka-akselilla on paikka."
         },
         {
@@ -333,7 +333,7 @@
           "feedback": "Oikein. Kun vaaka-akselilla on aika, huippujen väli on jaksonaika. Se on sen yhden kohdan yhden värähdyksen kesto."
         },
         {
-          "text": "Aallon nopeuden, $0{,}4\\,\\text{m/s}$, koska huippujen väli on $0{,}4$.",
+          "text": "Aallon nopeuden, $0{,}4\\,\\text{m/s}$, koska huippujen väli on $0{,}4\\,\\text{s}$.",
           "feedback": "Nopeuteen tarvitaan aallonpituus ja jaksonaika: $v = \\lambda / T$. Tästä yhdestä kuvaajasta nopeutta ei voi lukea."
         }
       ],
@@ -357,7 +357,7 @@
       ],
       "figure": "fy5-11/rako-ruudukko",
       "nimi": "Aallonpituus aaltoaltaassa",
-      "kysymys": "Kuvassa on vesialtaan pohja ylhäältä ruudukkona. Yhden ruudun sivu on $2{,}0\\,\\text{cm}$. Tasoaallon kaksi peräkkäistä aaltorintamaa ovat ruudukon pystyviivoilla 1 ja 5. Laske aallonpituus.",
+      "kysymys": "Kuvassa on vesialtaan pohja ylhäältä ruudukkona. Yhden ruudun sivu on $2{,}0\\,\\text{cm}$. Tasoaallon kaksi peräkkäistä aaltorintamaa ovat ruudukon pystyviivoilla 1 ja 5. Kuvassa on myös seinä, jossa on rako. Laske aallonpituus.",
       "answer": 8.0,
       "unit": "cm",
       "tolerance": 0.02,
@@ -391,7 +391,7 @@
         "fy5-11"
       ],
       "nimi": "Ääni oviaukon takana",
-      "kysymys": "Huoneessa soi musiikki. Kuuntelija seisoo oven sivulla seinän takana. Ovi on $0{,}90\\,\\text{m}$ leveä, ja äänen nopeus on $343\\,\\text{m/s}$. Kumpi ääni leviää voimakkaammin oven läpi huoneen sivuille?",
+      "kysymys": "Huoneessa soi musiikki. Kuuntelija seisoo oven sivulla seinän takana. Ovi on $0{,}90\\,\\text{m}$ leveä, ja äänen nopeus on $343\\,\\text{m/s}$. Kumpi leviää voimakkaammin oven läpi huoneen sivuille: matala ääni ($100\\,\text{Hz}$) vai korkea ääni ($4000\\,\text{Hz}$)?",
       "choices": [
         {
           "text": "Korkea ääni $4000\\,\\text{Hz}$, koska korkea ääni on voimakkaampi.",
@@ -438,7 +438,7 @@
         },
         {
           "text": "$70^\\circ$ normaalista, koska kulma tuplaantuu heijastuksessa.",
-          "feedback": "Kulma ei tuplaannu. Säde kääntyy yhteensä $70^\\circ$, mutta kulma normaaliin on silti $35^\\circ$."
+          "feedback": "Kulma ei tuplaannu. Säteiden välinen kulma on $70^\\circ$, mutta kulma normaaliin on silti $35^\\circ$."
         }
       ],
       "ratkaisu": [
@@ -875,7 +875,7 @@
         }
       ],
       "ratkaisu": [
-        "**Kuvaajan lukeminen:** matka $s_1 = 12$ ruutua $= 6{,}0\\,\\text{m}$. S2 on $5$ ruutua ylempänä, joten $s_2 = \\sqrt{12^2 + 5^2}$ ruutua $= 13$ ruutua $= 6{,}5\\,\\text{m}$.",
+        "**Kuvasta:** matka $s_1 = 12$ ruutua $= 6{,}0\\,\\text{m}$. S2 on $5$ ruutua ylempänä, joten $s_2 = \\sqrt{12^2 + 5^2}$ ruutua $= 13$ ruutua $= 6{,}5\\,\\text{m}$.",
         "**Periaate ja ratkaisu symbolisesti:** ääni heikkenee, kun $\\Delta s = \\left(n + \\tfrac12\\right)\\lambda$. Pienin taajuus on suurin aallonpituus. Silloin $n = 0$, $\\lambda = 2\\Delta s$ ja $f = \\dfrac{v}{\\lambda}$.",
         "**Sijoitus:** $\\Delta s = 6{,}5\\,\\text{m} - 6{,}0\\,\\text{m} = 0{,}50\\,\\text{m}$, $\\lambda = 1{,}0\\,\\text{m}$ ja $f = \\dfrac{343\\,\\text{m/s}}{1{,}0\\,\\text{m}} = 343\\,\\text{Hz}$.",
         "**Järkevyys:** tarkistus: $\\Delta s = \\tfrac12\\lambda = 0{,}50\\,\\text{m}$. Seuraava heikennys on taajuudella $1029\\,\\text{Hz}$."
@@ -965,7 +965,7 @@
       ],
       "figure": "fy5-14/huojunta-tehtava",
       "nimi": "Huojunta kahdella ääniraudalla",
-      "kysymys": "Kaksi ääniraudaa soi yhtä aikaa. Mikrofonin kuvaajassa ääni on kovimmillaan ajoissa $0$, $0{,}25\\,\\text{s}$, $0{,}50\\,\\text{s}$ ja niin edelleen. Toisen ääniraudan taajuus on $440\\,\\text{Hz}$, ja toinen on korkeampi. Mikä on toisen ääniraudan taajuus?",
+      "kysymys": "Kaksi ääniraudaa soi yhtä aikaa. Mikrofonin kuvaajassa ääni on kovimmillaan ajoissa $0$, $0{,}25\\,\\text{s}$, $0{,}50\\,\\text{s}$ ja niin edelleen. Ensimmäisen ääniraudan taajuus on $440\\,\\text{Hz}$, ja toisen on korkeampi. Mikä on toisen ääniraudan taajuus?",
       "choices": [
         {
           "text": "$442\\,\\text{Hz}$",
