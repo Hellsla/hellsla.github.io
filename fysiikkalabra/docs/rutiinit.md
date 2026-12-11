@@ -1,0 +1,56 @@
+# Rutiinipohjien kirjoittajan ohje
+
+Työjono 46, PR 1 (suunnitelma `docs/audits/2026-12-04-satunnaistetut-harjoitukset-suunnitelma.md`, osat 3–5; päätökset B 230). Tämä ohje kuvaa pohjan muodon ja generaattorin (`scripts/rutiini.py`). Kielitiedostot, selain ja katselmointiportti tulevat PR 2–3:ssa; sisältöpohjat PR 4:stä. Ei opiskelijatietojen keruuta: generaattori on käännösaikainen työkalu, eikä se lähetä mitään.
+
+## Kulku
+
+```
+rutiinit/<kurssi>/<pohja>.json ──┐                       ┌─> validate: muoto, yksiköt, dimensiot
+rutiinit/yksikot.json ───────────┴─> scripts/rutiini.py ─┼─> ruudukko (sn merkitsevää, alue per konteksti)
+                                                         ├─> kaksi laskutapaa: Fraction ja Decimal, pyöristys puoliksi ylöspäin
+                                                         ├─> pudotus: tasapeli, monitulkintainen sn, rajoite, virheet eivät erotu
+                                                         ├─> käsin lasketut testit (pysäyttää, jos yksikin eroaa)
+                                                         └─> ilmentymätaulukko (N = 300 per variantti, siemenestä; ei committoida)
+```
+
+Vain Python laskee vastauksen (päätös 1). Selain arpoo taulukosta rivin eikä laske fysiikkaa.
+
+## Komennot
+
+| Komento | Tekee |
+|---|---|
+| `python scripts/rutiini.py check [tiedosto …]` | tarkistaa kaikki pohjat (`rutiinit/**.json`, myös `_testi/`), rakentaa ne kahdesti ja vertaa tavu tavulta; virhe → koodi 1 |
+| `python scripts/rutiini.py build <pohja> [-o tiedosto]` | tulostaa ilmentymätaulukon JSON:ina |
+| `python scripts/rutiini.py review <pohja>` | katselmointipaketti: kaikki rivit, pienin/suurin/mediaani, kontekstien määrät, pudotetut syittäin |
+| `python scripts/test_rutiini.py` | generaattorin testit (CI) |
+
+## Pohjan kentät (`rutiinit/<kurssi>/<kurssi>-r-<taito>.json`)
+
+| Kenttä | Sisältö |
+|---|---|
+| `v` | 1 |
+| `id` | `<kurssi>-r-<taito>`, esim. `fy1-r-yksikot` |
+| `kurssi`, `luvut`, `taito` | kurssi, luvut joihin linkitetään (PR 6), taidon tunnus |
+| `siemen` | kokonaisluku; ohjaa otantaa omalla generaattorilla (ei `random`-moduulia) |
+| `n` | ilmentymiä per variantti, oletus 300 (päätös 13) |
+| `varianttia[]` | `id`, `tyyppi` (`numero`; `valinta` tulee pohjien 3–5 mukana), `paino` ≥ 1 |
+| `muuttujat` | `{nimi: {yksikko, sn, alue?}}`; luku on ruudukon arvo, jossa on `sn` merkitsevää numeroa |
+| `kontekstit[]` | `id` ja valinnainen `alue: {muuttuja: [min, max]}`; konteksti sitoo arvoalueen (juoksija ei kulje 250 km/h) |
+| `vastaus` | `kaava`, `yksikko`, `sn` (kokonaisluku, muuttujan nimi tai nimien luettelo = pienin), `tarkistus` (`tavallinen` = ±2 % tai puoli yksikköä, `tarkka` = vain yhtäsuuruus) |
+| `rajoitteet[]` | vertailuja, jotka ilmentymän pitää täyttää: `"vastaus >= 1.00"`; nimet ovat muuttujat ja `vastaus` |
+| `virheet[]` | `id`, `kaava`: oppilaan näkemillä luvuilla ilman muunnosta laskettu vääräksi tarkoitettu arvo |
+| `testit[]` | `variantti`, `syote`, `vastaus`: **käsin lasketut**, vähintään 4 per variantti (tyypillinen, alaraja, yläraja, pyöristysraja) |
+
+Lausekkeissa: luvut (piste desimaalimerkkinä), nimet, `+ - * /`, `^` kokonaislukupotenssilla, sulut. Yksiköt: `m g t s min h d A K mol L Hz N Pa J W C V` ja etuliitteet `p n µ m c d h k M G T` (`kg/m^3`, `cm^2`, `km/h`, `kg*m/s^2`; vasemmalta oikealle, ei sulkuja).
+
+## Mitä generaattori takaa
+
+- **Yksikkötietoinen laskenta.** Kaava lasketaan SI-suureilla ja tulos jaetaan vastausyksikön kertoimella (`rutiinit/yksikot.json`, tarkat merkkijonot). Väärä dimensio (esim. vastaus `m`, kaava `m^2`) kaataa rakennuksen ja nimeää molemmat dimensiot. Muunnoskertoimia ei kirjoiteta pohjaan; yksikkötaulukko katselmoidaan kerran, ja jokainen muutos siihen staletaa kaikkien käyttävien pohjien fysiikkakatselmoinnin.
+- **Kaksi itsenäistä laskutapaa** (`Fraction` ja `Decimal`) pyöristettyinä erikseen; ero keskeyttää rakennuksen.
+- **Pyöristys** puoliksi ylöspäin (päätös 5). **Tasapelit ja alle $10^{-6}$ päässä olevat pudotetaan** (päätös 4: myös suuruusluokan väli 2,5…3,5 jätetään pois pohjassa, kun sellainen tehdään).
+- **Monitulkintaiset merkitsevät numerot pudotetaan**: kokonaisluku, jonka viimeinen merkitsevä numero on kymmenien tai suuremman paikalla (`1200` kolmella), ei esiinny lähtöarvona eikä vastauksena.
+- **Pudotetaan myös**: ei-positiivinen vastaus, vastaus joka on sama kuin lähtöarvo, rajoitteen rikkova ilmentymä, virhearvo joka ei ole selvästi (yli 2,5 × hyväksymisleveys) oikeasta vastauksesta tai jonka erottaa toisesta virhearvosta alle hyväksymisleveys. Jos variantista jää alle 50 ilmentymää (tai kontekstista alle 5), pohja hylätään.
+- **Käsin lasketut testit** verrataan generaattorin tulokseen; yksikin ero pysäyttää rakennuksen. Fysiikan katselmoija laskee ne uudestaan.
+- **Determinismi**: sama pohja antaa saman taulukon tavu tavulta; otos kattaa jokaisen kontekstin sekä jokaisen muuttujan ja vastauksen ala- ja ylärajan sekä lähimmän pyöristysrajan.
+
+Pohjakansio `rutiinit/_testi/` on generaattorin oma testipohja (ei julkaista, ei kielitiedostoja).

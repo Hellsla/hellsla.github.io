@@ -1,0 +1,10 @@
+# 71.10n — TSC Lesson 14 · Science Fiction 2040 (B 357); PR #1268
+
+Only `jaksot/transatlantic/lessons/lesson-14.json`, two drawn figures (`kuvat/l14-story-planner.svg`, `kuvat/l14-labels.svg`), this folder. No shared file, no `tyojono.md` edit.
+
+- Reviews (current page): `science-review.md` PASS (round 3, delta), `pedagogy-review.md` PASS (round 2), `visual-editorial-review.md` PASS (round 2). Earlier rounds: `*-round1.md`, `science-review-round2.md`. Round 1: science FAIL (the sealed-farm example was already built; "no pause" label), pedagogy FAIL (technological possibility vs speculation not separable, no filled planner, ex5 muddled), visual FAIL (a named author; "about 4 hours"). Round 2 science FAIL (sol-ex6 used the speculation test for a technological possibility), fixed in round 3. After the round-3 science PASS one wording was changed ("use the questions of the lesson", sol-ex2); no number or label changed.
+- Checks: `jaksot.py`, `test_jaksot.py`, `test_notation.py` OK; `check_layout.py` OK at 360, 390, 768, 1280 (default, en, fi-easy). Screenshots `after-390-NN.png` (15) and `after-1280-NN.png` (11), whole page with every box open; every reviewer opened all 26.
+- Sources: c = 299 792 458 m/s, the Moon's mean distance 384 400 km and the Earth's mean distance from the Sun 150·10^6 km are MAFY's (both MAFY pages opened, values read from the page data; also VERIFIED in the repository's value tables). t = s/c is school physics. Every other distance is an invented example, labelled so. No other outside source is cited; no NASA/ESA image. The five labels are blueprint section 12's.
+- Figures: drawn in the site palette with a transparent background (teacher 2026-12-10: no full-image tile), no logo, no person.
+- Rules: English only, no promises, no names (characters are invented and labelled so), nothing collected: the planner, story and Mission Log stay in the notebook.
+- Left as Minor (shared components, not changed): the "What you need" card stretches beside the Safety card at 1280 px, the activity strip wraps 4+1, a line can break before inline maths in the strips, planner text in boxes 4 and 5 slightly off-centre.

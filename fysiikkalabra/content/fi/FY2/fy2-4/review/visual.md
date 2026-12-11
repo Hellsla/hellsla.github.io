@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: ad36d53a5db494a3
+CONTENT-HASH: f12d1222780dcd5b
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] lesson.md "Hyötysuhde kertoo hyödyn osuuden" — the paragraph runs about 130 words with several ideas (definition, upper limit, examples, heater) — split before "Kun laitteen hyöty on muuta kuin lämpöä" (not a new problem of this delta).
-- [Minor] inquiry.json koe 2 intro — "Ennuste 2 koskee hehkulampun hyötysuhdetta." repeats "Testaa ennuste 2" two sentences earlier — drop it.
+- [Minor] fig-2..5 (opt-lamp-*) in Ennuste 2 / ennuste-1 options — the figure is drawn about 190 px wide inside a card of about 300 px at 390 px and 1280 px alike, so its labels (40 W, hyöty/häviö or useful/loss) are about 8 px; the arrow widths carry the point, so the labels are secondary, but a slightly larger or full-width figure inside the option would read better — optional, a layout figure the teacher approved (B 360).
+- [Minor] ennuste-1 — its options sit in the closed box "Lisää ennusteita" and no capture shows them opened, so the four opt-eta figures were judged from the shared layout and the same component, not seen.
 
 ## Checked
-- fy2-4-stage-ennusta-390.png and fy2-4-open-ennusta-1280.png (rewritten Ennuste 2 with four options; rows whole, % in LaTeX, no clipping), fy2-4-exp-koe-2-390-1.png (new intro text, sim figure and readout consistent with 40 W, 5 %, 2 W, 38 W), fy2-4-theory-1280-1.png (Ydinajatus with the lämpöenergiaksi wording, figure beside, Hyötysuhde paragraph and table).
-- The remaining diff (lämmöksi → lämpöenergiaksi in prior, feedback, criteria; model answer "tehot summautuvat") is read in source: FY2 keeps MAOL's lämpöenergia; fluent, units in LaTeX.
+- review/shots/fy2-4-stage-ennusta-390-1.png and -2.png (Ennuste 2 (ennusta-390-1, open-ennusta-1280) at 390 px: four whole clickable rows, % in LaTeX, figure under each text, no clipping or overflow, order of the figure arrows matches the option's percentage).
+- review/shots/fy2-4-open-ennusta-1280.png (two-by-two grid of options at 1280 px, equal card heights, figures aligned, no empty column; closed box Lisää ennusteita below).
+- Diff text (layout/figure keys only; option texts unchanged) read in source; ennuste-1 figures (opt-eta-*) not opened in a capture.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4
