@@ -552,7 +552,7 @@
   // (69.2) the heat map: the units (rows) by the six competencies (columns), the cells' states of flCoach.cells as a mark, a word and a colour; a cell opens its pack
   // (the tasks with that unit and competency, by tier) beside no new state: nothing here is stored, the open cell is only on the page
   const heat = document.getElementById('coach-heat');
-  const MARK = { none: '·', few: '~', practise: '!', growing: '↗', strong: '✓', strongdue: '✓' };
+  const MARK = { none: '·', few: '~', practise: '→', growing: '↗', strong: '✓', strongdue: '✓' };
   const abbr = (x) => (x.length > 6 ? x.slice(0, 4) + '.' : x);
   const count = (n) => fmt(n === 1 ? T.heat_one : T.heat_n, { n });
   let sel = null;   // 'unit|comp' of the open cell

@@ -341,3 +341,6 @@ The coach page `FY9-valmentaja.html` has a section *Harjoittele*: 16 units × 6 
 
 ![360 px](docs/audits/2026-12-11-fy9-lampokartta/lampokartta-360.png)
 ![1280 px](docs/audits/2026-12-11-fy9-lampokartta/lampokartta-1280.png)
+
+Review log (69.2): visual PASS; pedagogy FAIL on the first version (the done state only by colour, abbreviations at 360 px unreadable), fixed (✓ and hidden "Tehty", the full name of the focused or open cell above the grid, *Avaa paketti* under the heading with the named first task, tasks by minutes), then pedagogy PASS on the second round.
+For the teacher: the Harjoittele state was a yellow cell with "!" in the approved mockup; the pedagogy reviewer found it pressuring. Chosen instead: the mark "→" and a paler yellow, same information (mark, word, colour). New texts to read: "N tehtävää" (`heat_n`), the short column and row names (`heat_comp`, `heat_unit`), "Tehty" reused from `path_done`. The pack stands under the grid also at 1280 px (one 38 rem reading column), not beside it as in the mockup. The older *Osaamisalueet* box is kept; whether it stays is the coordinator's decision.

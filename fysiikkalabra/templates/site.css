@@ -2597,7 +2597,7 @@ main.local-course>details.fy9-about{max-width:none;margin:1.2rem 0;padding:.2rem
 .hm[aria-pressed="true"]{outline:3px solid var(--accent-deep);outline-offset:1px}
 .hm-n{font-weight:600;color:var(--ink-2)}
 .hm-empty{display:flex;align-items:center;justify-content:center;min-height:44px;color:var(--ink-2)}
-.s-none{background:#f3efe4}.s-few{background:#f6e3c8}.s-practise{background:#ffe9a8}.s-growing{background:#cfe6c9}.s-strong,.s-strongdue{background:#8fc79a}
+.s-none{background:#f3efe4}.s-few{background:#f6e3c8}.s-practise{background:#fff1c4}.s-growing{background:#cfe6c9}.s-strong,.s-strongdue{background:#8fc79a}
 .coach-heat-legend{list-style:none;display:flex;flex-wrap:wrap;gap:.3rem .9rem;margin:.7rem 0 0;padding:0;font-size:var(--fs-small)}
 .coach-heat-legend li{display:inline-flex;align-items:center;gap:.35rem}
 .hm-sw{display:inline-block;width:18px;height:18px;border:1px solid var(--line);border-radius:5px}
