@@ -428,7 +428,7 @@
               "id": "fig-a1",
               "file": "proj-a1.svg",
               "alt": "A dome-shaped habitat made of three layers, with a door at the bottom, and a thermometer standing beside it. Arrows point up and outward from the dome, showing heat escaping through the layers.",
-              "caption": "A1 · Keep the habitat warm. An illustration of the project idea, not a finished design.",
+              "caption": "A1 · Keep the habitat warm. Heat escapes through the layers; better insulation slows it.",
               "size": "small"
             },
             {
@@ -436,7 +436,7 @@
               "id": "fig-a2",
               "file": "proj-a2.svg",
               "alt": "A small greenhouse with a pitched roof and a young plant inside, the Sun in the corner and a small controller box on the left joined to the greenhouse by a dotted wire.",
-              "caption": "A2 · A greenhouse that looks after itself. An illustration of the project idea, not a finished design.",
+              "caption": "A2 · A greenhouse that looks after itself. A controller can read the box and keep it in range.",
               "size": "small"
             }
           ]
@@ -446,7 +446,7 @@
           "id": "fig-a3",
           "file": "proj-a3.svg",
           "alt": "A solar panel tilted on a stand on bumpy ground, with the Sun at upper left and a dashed ray of light reaching the panel.",
-          "caption": "A3 · Power for a Mars settlement. An illustration of the project idea, not a finished design.",
+          "caption": "A3 · Power for a Mars settlement. The angle between panel and sunlight changes the power.",
           "size": "small"
         },
         {
@@ -485,7 +485,7 @@
               "id": "fig-b1",
               "file": "proj-b1.svg",
               "alt": "A hillside rising to the right with a small sensor box on a post near the bottom and another near the top, and a round pressure gauge in the upper left corner.",
-              "caption": "B1 · Send a sensor up the hill. An illustration of the project idea, not a finished design.",
+              "caption": "B1 · Send a sensor up the hill. Pressure is lower at the higher sensor.",
               "size": "small"
             },
             {
@@ -493,7 +493,7 @@
               "id": "fig-b2",
               "file": "proj-b2.svg",
               "alt": "A satellite with two solar panels above a curved planet. Two dashed lines run down to a snowflake on the left, standing for Finland, and a hurricane spiral on the right, standing for Florida.",
-              "caption": "B2 · Finland and Florida from space. An illustration of the project idea, not a finished design.",
+              "caption": "B2 · Finland and Florida from space. One quantity for each place, measured from orbit.",
               "size": "small"
             }
           ]
@@ -503,7 +503,7 @@
           "id": "fig-b3",
           "file": "proj-b3.svg",
           "alt": "A cube-shaped frame made of bars with crossbraces on its front face and a dot at each joint. A downward arrow presses on the top, and a thick line below stands for the base.",
-          "caption": "B3 · The strongest satellite frame. An illustration of the project idea, not a finished design.",
+          "caption": "B3 · The strongest satellite frame. Load on top, joints and braces carry it.",
           "size": "small"
         },
         {
@@ -534,7 +534,7 @@
               "id": "fig-c1",
               "file": "proj-c1.svg",
               "alt": "A small rover with three wheels sends dashed sensor beams toward a tall block and a low block. A dotted curved arrow goes over the blocks, showing a path around them.",
-              "caption": "C1 · A rover that dodges obstacles. An illustration of the project idea, not a finished design.",
+              "caption": "C1 · A rover that dodges obstacles. Sensor beams detect the blocks; the dotted path goes around.",
               "size": "small"
             },
             {
@@ -542,7 +542,7 @@
               "id": "fig-c2",
               "file": "proj-c2.svg",
               "alt": "A square map divided into grid cells. A thick route zigzags through the grid from a pink start dot, and one pink cell in the middle marks an obstacle.",
-              "caption": "C2 · Map a disaster area. An illustration of the project idea, not a finished design.",
+              "caption": "C2 · Map a disaster area. The route covers every cell once; the pink cell is an obstacle.",
               "size": "small"
             }
           ]
@@ -552,7 +552,7 @@
           "id": "fig-c3",
           "file": "proj-c3.svg",
           "alt": "A small cart carrying a box follows a wavy dotted line on the ground toward a larger box on the right, with a downward arrow showing where the load is set down.",
-          "caption": "C3 · Deliver the load. An illustration of the project idea, not a finished design.",
+          "caption": "C3 · Deliver the load. The cart follows the line to the drop-off box.",
           "size": "small"
         },
         {
@@ -583,15 +583,15 @@
               "id": "fig-d1",
               "file": "proj-d1.svg",
               "alt": "A graph of a wobbly signal with one tall spike marked by a pink dot. A dashed horizontal line shows the threshold, and only the spike crosses it.",
-              "caption": "D1 · Catch the faulty sensor. An illustration of the project idea, not a finished design.",
+              "caption": "D1 · Catch the faulty sensor. Only the spike crosses the threshold.",
               "size": "small"
             },
             {
               "type": "kuva",
               "id": "fig-d2",
               "file": "proj-d2.svg",
-              "alt": "A computer screen divided into a chart, a status light, a row and a strip of bars. A stopwatch beside the screen stands for the time limit.",
-              "caption": "D2 · The screen mission control needs. An illustration of the project idea, not a finished design.",
+              "alt": "A computer screen divided into a line chart, a status light, a button row and a strip of bars. A stopwatch beside the screen stands for the time limit.",
+              "caption": "D2 · The screen mission control needs. Everything the operator needs on one screen, against a clock.",
               "size": "small"
             }
           ]
@@ -601,7 +601,7 @@
           "id": "fig-d3",
           "file": "proj-d3.svg",
           "alt": "On the left a flowchart with a start box, a decision diamond and three outcome boxes. On the right a small network of connected dots. A dashed line separates the two methods.",
-          "caption": "D3 · Rules or AI?. An illustration of the project idea, not a finished design.",
+          "caption": "D3 · Rules or AI? Two ways to decide, compared on one measure.",
           "size": "small"
         },
         {
