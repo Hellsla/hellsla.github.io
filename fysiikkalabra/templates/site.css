@@ -2931,3 +2931,26 @@ main:has(.jk-stagebar){--jk-main:var(--kr-navy,var(--accent-deep));--jk-accent:v
 @media (max-width:719px){.fp-pager-up{order:3}.fp-pager-next{text-align:left}}
 @media print{.fp-pager{display:none}}
 @media (max-width:719px){.fp-h-range{display:none}}
+
+/* 75.S3 TSC Mission Projects: a card's optional picture, the mission filter and the project table (scripts/jaksot.py "projektit").
+   The filter is radio buttons and :has(): it works without script; a browser without :has() shows every mission and no filter. */
+.kr-card-pic{overflow:hidden}
+.kr-card-fig{margin:-1rem -1.1rem .7rem;padding:.6rem .9rem 0;background:var(--bg-tint);border-bottom:1px solid var(--line)}
+.kr-card-fig .kr-fig-pic svg,.kr-card-fig .kr-fig-pic img{display:block;width:100%;max-width:15rem;height:auto;margin:0 auto}
+.kr-link-card.kr-card-pic .kr-card-fig{margin:-1rem -1.1rem .3rem}
+.kr-filter{margin:0 0 .6rem;padding:0;border:0;min-width:0}
+.kr-filter legend{padding:0;margin:0 0 .4rem;font:600 var(--fs-ui) var(--sans)}
+.kr-chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.kr-chips label{display:inline-flex;align-items:center;min-height:2.75rem;padding:.35rem 1rem;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font:600 var(--fs-ui) var(--sans);cursor:pointer}
+.kr-chips label:hover{border-color:currentColor}
+.kr-chips input:checked+label{background:var(--accent-deep);border-color:var(--accent-deep);color:#fff}
+.kr-chips input:focus-visible+label{outline:3px solid var(--accent);outline-offset:3px}
+.kr-filter-status{margin:.2rem 0 .6rem;min-height:1.4em;font-size:var(--fs-small);color:var(--ink-2)}
+.kr-compare .kr-table th a{font-weight:700}
+@supports not selector(:has(*)){.kr-filter,.kr-filter-status{display:none}}
+body:has(#kf-a:checked) .kr-mission:not([data-mission="a"]),body:has(#kf-a:checked) .kr-compare tbody tr:not([data-mission="a"]),
+body:has(#kf-b:checked) .kr-mission:not([data-mission="b"]),body:has(#kf-b:checked) .kr-compare tbody tr:not([data-mission="b"]),
+body:has(#kf-c:checked) .kr-mission:not([data-mission="c"]),body:has(#kf-c:checked) .kr-compare tbody tr:not([data-mission="c"]),
+body:has(#kf-d:checked) .kr-mission:not([data-mission="d"]),body:has(#kf-d:checked) .kr-compare tbody tr:not([data-mission="d"]){display:none}
+.kr-mission:target,.kr-mission:has(:target){display:block!important}   /* a link to a project or a mission always shows it, whatever is chosen */
+.kr-filter-status:empty{display:none}
