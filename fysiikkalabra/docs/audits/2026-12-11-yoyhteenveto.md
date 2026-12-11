@@ -24,12 +24,15 @@ Opettaja 2026-12-10: "continue working and aprove automatically, I trust you dur
 | 02:53 | #1264 | 71.11 TSC lesson 1 interaktiivinen aikajana | B 361, B 358 |
 | 03:06 | #1237 | 61.4 FY6 kuvavaihtoehdot | kuvat B 360, B 362 |
 | 03:34 | #1275 | CI: vertailupohja on PR:n oma merge-pohja (jaettu) | B 358 |
+| 04:2x | #1277 | 75.C2 TSC: 12 projektikuvitusta (SVG, läpinäkyvä tausta), kategoriaesittelyt | B 194, B 366 (kuvat auto-hyväksytty, lista README:ssä) |
+| 04:3x | #1278 | 46.2 rutiiniharjoitusten selain ja sivu (jaettu; julkaistu sivusto ei muutu) | B 358 |
+| 04:5x | #1242 | 61.5 FY3 kuvavaihtoehdot (kuvat B 360 ja B 363) | kolme katselmointia PASS |
+| 04:5x | #1279 | tämä yhteenveto | md |
 
 Kaikissa yhdistämisissä CI oli vihreä ja kolme katselmointia (tiede, pedagogiikka, visuaalinen) läpäisty, kun PR muutti sisältöä. Jaettujen muutosten (#1263, #1276, #1275) B 358 -tarkistus: `git diff --name-only <merge-base>..origin/main` ei sisältänyt jaettuja tiedostoja ja `main` ei ollut punainen; #1275:n haaraan yhdistettiin `main` kerran uudelleen, koska #1276 oli lisännyt jaetun tiedoston.
 
 ## Auki aamulla
-- #1242 (FY3 kuvavaihtoehdot, kuvat B 360 ja B 363): katselmoinnit PASS, CI käynnissä uuden `main`-yhdistämisen jälkeen.
-- #1278 (46.2 rutiiniharjoitusten selain), #1277 (75.C2 projektikuvitukset): luonnoksia.
+- #1280 (46.3 rutiinisarjan katselmointiportti, jaettu): luonnos, CI kesken.
 - #1223 (72.1, opettajan oma).
 
 ## Opettajalle (kysymykset ja huomiot)
