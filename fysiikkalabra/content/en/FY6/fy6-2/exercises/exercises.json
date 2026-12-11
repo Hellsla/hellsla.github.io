@@ -55,19 +55,23 @@
       "choices": [
         {
           "text": "The meter is connected between the terminals of the lamp, so that the meter measures the current across the lamp.",
+          "figure": "fy6-2/pick-parallel-lamp",
           "feedback": "This is how a voltmeter is connected. Current is not measured across a component: an ammeter in parallel directs the current past the lamp and makes a short circuit, because its resistance is very small."
         },
         {
           "text": "The meter is connected between the terminals of the battery, so that the meter measures the current given by the battery.",
+          "figure": "fy6-2/pick-parallel-battery",
           "feedback": "An ammeter connected between the terminals of the battery is short-circuited: its small resistance lets through a large current, which can blow the fuse of the meter. The meter belongs in the wire of the circuit."
         },
         {
           "text": "The circuit is opened and the meter is placed in the gap, so that the current of the lamp passes through the meter.",
+          "figure": "fy6-2/pick-series-gap",
           "feedback": "Correct: current is measured at the point through which it passes. In a circuit without branches the current is the same everywhere, so a meter in series with the lamp shows the current of the lamp.",
           "correct": true
         },
         {
           "text": "The meter is placed next to the lamp without wires, so that the meter detects the current from the radiation of the lamp.",
+          "figure": "fy6-2/pick-unconnected",
           "feedback": "A multimeter measures current only when the current passes through its internal resistance. The meter does not detect current from a distance, but must be a part of the electric circuit."
         }
       ]

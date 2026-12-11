@@ -1,16 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 8f1ae415e2c492ed
+CONTENT-HASH: 2daeaec13777f0ad
 
 ## Blocking
 
 ## Polish
-- content/fi/FY6/fy6-13/lesson.md:239 — The power now goes "kondensaattoriin", so the energy into the capacitor sets the time, 6,75 J : 2 W ≈ 3,4 s, exactly. "vähintään" no longer has a reason, unless 2 W is meant as an upper limit. — Write "noin" or "enintään noin 2 W". The en text (line 237) has the same issue.
-- content/fi-easy/FY6/fy6-13/lesson.md:239 — The text still says "paristot antavat lataukseen noin 2 W", and fi and en now say the power goes to the capacitor. Both are correct physics: with a battery supply and losses, "vähintään" holds. But the versions now differ. — Make them say the same thing.
-- inquiry.json:574,576 — (carried, not changed) The tarkistus-3 model answer says the charge and voltage "säilyvät" with no limit. The theory says "pitkään". — Write "säilyvät pitkään".
+- content/fi/FY6/fy6-13/inquiry.json:579,581 — (carried, not changed) The tarkistus-3 model answer says the charge and voltage "säilyvät" with no limit. The theory says "pitkään". — Write "säilyvät pitkään".
 - lessons/FY6/fy6-13/lesson-answers.py:68,81-83 — (carried, not changed) `air-1cm-kV` and the old `kertaus` E = U/d entries match no number on the page. — Remove them.
+- content/fi/FY6/fy6-13/lesson.md:239 — (carried, not changed) Is "vähintään 2 W" or "noin 2 W" meant? Make fi, en and fi-easy say the same thing.
 
 ## Checked
-- Delta inquiry.json retrieval: the feedback now writes the energy as W = Pt. This matches the lesson's W for energy. Recomputed: 4000 W · 0,0010 s = 4,0 J. The correct option and both distractors' feedback are right. en and fi-easy are the same.
-- Delta lesson.md:29: "Lataus on käytännössä valmis … lähes yhtä suuri … virtaa ei enää juuri kulje" is physically more accurate than "päättyy". The voltage approaches U_0 asymptotically, and the text stays qualitative (scope: no exponential). It agrees with figure 3, which shows U_C tending towards U_0, and with en and fi-easy.
-- Recomputed: W = ½·150 µF·(300 V)² = 6,75 J; Q = 0,045 C; 6,75 J : 2 W = 3,375 s ≈ 3,4 s, about 3400 times 1,0 ms.
-- Hash the same at the start and the end.
+- Delta tarkistus-2: each of the four options now has an I(t) figure (`lessons/FY6/fy6-13/figures.py` `_opt_current`). Every option has the same axes, and no option has tick values.
+- opt-decay (the correct option): I = 1,1·e^(−t/1,6). The current is largest at t = 0 and falls monotonically towards zero. This matches the option text, its feedback and figure 3 (lataus). The curve shape is qualitative only: no formula is shown, so the lesson stays within scope (no exponential function).
+- opt-rise: the curve starts at zero and rises linearly. This matches "aluksi nolla ja kasvaa tasaisesti". The distractor is still wrong, and its feedback still explains why.
+- opt-plateau: the current is constant at 0,6 and drops vertically to zero at t = 9,5. This matches "pysyy vakiona … ja katkeaa sitten". The figure is wrong in the way the option means, and in no other way.
+- opt-zero: the graph runs along the t axis and is labelled I = 0. This matches "virtaa ei kulje lainkaan".
+- Exactly one option is correct, and its figure is correct. The SAFE/reveals notes are right: only opt-decay shows the answer.
+- en and fi-easy inquiry.json give each option the same figure as fi.
+- The teacher approved all four drawings (packet).
+- The hash was the same at the start and at the end.

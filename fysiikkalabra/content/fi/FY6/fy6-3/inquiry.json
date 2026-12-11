@@ -49,6 +49,7 @@
       "id": "ennuste-1",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Ennuste 1: hehkulampun virta",
       "prompt": "Hehkulampun jännite nostetaan $1{,}5\\,\\text{V}$:sta $3{,}0\\,\\text{V}$:iin eli kaksinkertaiseksi. Miten lampun läpi kulkeva virta muuttuu?",
       "justify": true,
@@ -59,20 +60,24 @@
       "choices": [
         {
           "text": "Virta kaksinkertaistuu, koska virta on suoraan verrannollinen jännitteeseen.",
-          "feedback": "Mallin arvot kumoavat tämän: virta kasvaa $0{,}182\\,\\text{A}$:sta vain $0{,}250\\,\\text{A}$:iin, noin 1,4-kertaiseksi. Suora verrannollisuus pätee vain, jos resistanssi pysyy samana. Lampun lanka kuumenee jännitteen kasvaessa, ja kuuman langan resistanssi on suurempi: $U : I$ kasvaa $8{,}3\\,\\Omega$:sta $12{,}0\\,\\Omega$:iin."
+          "feedback": "Mallin arvot kumoavat tämän: virta kasvaa $0{,}182\\,\\text{A}$:sta vain $0{,}250\\,\\text{A}$:iin, noin 1,4-kertaiseksi. Suora verrannollisuus pätee vain, jos resistanssi pysyy samana. Lampun lanka kuumenee jännitteen kasvaessa, ja kuuman langan resistanssi on suurempi: $U : I$ kasvaa $8{,}3\\,\\Omega$:sta $12{,}0\\,\\Omega$:iin.",
+          "figure": "fy6-3/opt-double"
         },
         {
           "text": "Virta kasvaa, mutta alle kaksinkertaiseksi.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: virta kasvaa $0{,}182\\,\\text{A}$:sta $0{,}250\\,\\text{A}$:iin eli noin 1,4-kertaiseksi. Suhde $U : I$ kasvaa $8{,}3\\,\\Omega$:sta $12{,}0\\,\\Omega$:iin, koska lanka kuumenee ja kuuman metallin resistanssi on suurempi."
+          "feedback": "Mallin arvot tukevat tätä: virta kasvaa $0{,}182\\,\\text{A}$:sta $0{,}250\\,\\text{A}$:iin eli noin 1,4-kertaiseksi. Suhde $U : I$ kasvaa $8{,}3\\,\\Omega$:sta $12{,}0\\,\\Omega$:iin, koska lanka kuumenee ja kuuman metallin resistanssi on suurempi.",
+          "figure": "fy6-3/opt-less"
         },
         {
           "text": "Virta kasvaa yli kaksinkertaiseksi, koska lamppu alkaa johtaa kunnolla vasta kuumana.",
-          "feedback": "Mallin arvot näyttävät päinvastaista: virta kasvaa vain noin 1,4-kertaiseksi, $0{,}182\\,\\text{A}$:sta $0{,}250\\,\\text{A}$:iin. Kuuma metalli johtaa sähköä huonommin kuin kylmä, koska ionit värähtelevät voimakkaammin ja elektronit törmäävät niihin useammin."
+          "feedback": "Mallin arvot näyttävät päinvastaista: virta kasvaa vain noin 1,4-kertaiseksi, $0{,}182\\,\\text{A}$:sta $0{,}250\\,\\text{A}$:iin. Kuuma metalli johtaa sähköä huonommin kuin kylmä, koska ionit värähtelevät voimakkaammin ja elektronit törmäävät niihin useammin.",
+          "figure": "fy6-3/opt-more"
         },
         {
           "text": "Virta pysyy samana, koska lamppu kuluttaa virran joka tapauksessa.",
-          "feedback": "Virta ei kulu lampussa: lampun jälkeen virta on yhtä suuri kuin ennen sitä. Suurempi jännite saa aikaan suuremman virran, mallissa $0{,}182\\,\\text{A}$:n sijaan $0{,}250\\,\\text{A}$. Lampussa muuttuu sähköenergiaa valoksi ja hehkulangan sisäenergiaksi, ei virtaa."
+          "feedback": "Virta ei kulu lampussa: lampun jälkeen virta on yhtä suuri kuin ennen sitä. Suurempi jännite saa aikaan suuremman virran, mallissa $0{,}182\\,\\text{A}$:n sijaan $0{,}250\\,\\text{A}$. Lampussa muuttuu sähköenergiaa valoksi ja hehkulangan sisäenergiaksi, ei virtaa.",
+          "figure": "fy6-3/opt-same"
         }
       ]
     },
