@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 3ffda26822e45c60
+CONTENT-HASH: 7d16fbee3bd35341
 
 Kierros 1. Pankki (28 tehtävää, fi, fi-easy, en) on tasoiltaan ja minuuteiltaan sopiva: taso 1 (p-1…p-18) on yhden kaavan tai kuvaajan luvun rutiinia (T, f, A, F = kx, λ, v = 2s/t, perustaajuus, dB-askeleet), taso 2 (p-19…p-28) vaatii kaksi vaihetta tai kuvaajan (jousen energia, ultraääni, jousivakio jaksosta, intensiteettitaso, interferenssi ruudukossa, P–S-aikaero, suljettu putki, huojunta). Aiheet (värähtely, aallot, diffraktio, interferenssi, seisova aalto, ääni ja dB, Doppler) ja osaamiset jakautuvat hyvin, ja tehtävät ovat selkeitä, yksikysymyksisiä ja ratkaistavissa annetuilla tiedoilla. Virhearvot ovat tyypillisiä (neljännesjakso, puolijakso, cm vs. m, 4πr vs. 4πr², 10 lg vs. 20 lg, P- ja S-nopeuden sekoitus) ja palautteet opettavat. Ratkaisut noudattavat talon vaiheita. fi-easy on selvästi yksinkertaisempi, en luonteva. Ei YTL-kopiota eikä tietojen keruuta. Yksi tosiasiavirhe palautteessa estää hyväksynnän.
 
@@ -17,3 +17,5 @@ Kierros 1. Pankki (28 tehtävää, fi, fi-easy, en) on tasoiltaan ja minuuteilta
 - fi-easy p-26: "Järistyksen hetkeä ei tiedetä" vs. fi "tallennuksen alkuhetkeä"; yhdenmukaista.
 
 Kierros 2. Blocking (p-13) on korjattu fi, en ja fi-easy: palaute erottaa nyt säteiden välisen kulman 70° normaaliin mitatusta heijastuskulmasta 35° eikä väitä suunnan muutoksen olevan 70°. Muut muutokset opettavat: p-4 heiluri (0,8 s, järkevyyslause sopii lyhyelle heilurille, keinu poistettu kaikista kentistä), p-2 fi-easy -palaute selkeä, p-11 mainitsee seinän ja raon, p-12 nimeää basson ja diskantin ja viitekohta on selvä, p-25 'Kuvasta', p-27 f3 = 3f1 ≈ 857 Hz, p-28 'ensimmäisen' ja 'toisen' erottavat ääniraudat; kuvaajatehtävän vaihtoehtojen yksikkö (0,4 s, en ja fi-easy) tekee harhavaihtoehdoista täsmällisiä. Uutta epäselvää ei ole. Blocking: ei ole. Jäljellä vain edellisen kierroksen Polish (p-15/18/19 kuva ei välttämätön, p-23 käsitekysymys).
+
+Kierros 3. Muutos vain p-12:n kysymykseen (fi, en, fi-easy): \text{Hz} on nyt oikein, joten "100 Hz" ja "4000 Hz" näkyvät luettavina. Basso/diskantti (fi), bass/treble (en) ja matala/korkea ääni (fi-easy) ovat selkeitä, taso ja vastaus ennallaan. Blocking: ei ole.

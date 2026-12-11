@@ -1,5 +1,5 @@
-VERDICT: FAIL
-CONTENT-HASH: 3ffda26822e45c60
+VERDICT: PASS
+CONTENT-HASH: 7d16fbee3bd35341
 
 Kierros 1. Yksikkö fy9-aallot, 28 tehtävää, fi, en ja fi-easy; sivua ei ole, joten arvioitiin lähdeteksti ja viitatut kuvat. `pankki.py check` on kunnossa. Skriptillä tarkistettu kaikissa kolmessa kielessä: `$`-merkit parilliset, ei paljaita yksiköitä, ei merkkiä ×, ei `·`-merkkiä `\text`:n sisällä, desimaalipilkku fi ja fi-easy, piste en, rakenne yhtenäinen. Kuvia 16/28 (57 %), kaikki 16 id:tä erilaisia ja katalogissa; kuvien luvut vastaavat tehtäviä (p-5: 0,10 m ja 6 N; p-9: harjat 0,5, 2,0 ja 3,5 m; p-11: ruutu 2,0 cm, rintamat viivoilla 1 ja 5; p-16: 60 ja 90 dB; p-19: piste 9,8 cm ja 2,94 N; p-20: kaiku C 90 µs; p-21: huiput 0, 0,40 ja 0,80 s; p-22: 80,0, 74,0, 68,0 dB; p-25: ruutu 0,50 m, S2 5 ruutua ylempänä, P 12 ruutua oikealla; p-26: P 12 s, S 30 s; p-28: voimistuminen 0,25 s välein). Renderöitynä katsoin vain fy5-4-kuvan toisessa yksikössä; tämän yksikön kuvat (renderöinti ilman sivuston CSS:ää ja KaTeXia ei kelvannut) arvioitiin kuvausten ja nimiöiden perusteella, ja ne ovat jo hyväksyttyjä oppitunneissa.
 
@@ -15,3 +15,5 @@ Kierros 1. Yksikkö fy9-aallot, 28 tehtävää, fi, en ja fi-easy; sivua ei ole,
 - [Minor] p-11 Järkevyys viittaa rakoon, jota kysymyksessä ei mainita; mainitse kuvan rako tai poista lause.
 
 Kierros 2. Round 1 -kohdat p-4 (keinu -> heiluri) ja p-28 ("Ensimmäisen ... toisen") korjattu kaikissa kolmessa kielessä. UUSI Blocking [Critical]: p-12 (tehtavat/11) kysymyksessä uusi teksti `($100\,\text{Hz}$)` ja `($4000\,\text{Hz}$)` on JSONissa yhdellä kenolla, joten `\t` muuttuu sarkaimeksi ja `\text` rikkoutuu (fi, en, fi-easy). Korjaus: kirjoita `\\,\\text{Hz}` kuten muualla. Muut muutokset ovat kunnossa; kuvatunnukset ennallaan.
+
+Kierros 3. Kaikki kolme tiedostoa: ei ohjausmerkkejä, `$`-pariteetti ok, `\text` ehjä, yksiköt LaTeXissa, pankki.py check ok.
