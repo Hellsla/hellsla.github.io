@@ -24,11 +24,16 @@ en/fy9-mittaaminen	210\,\text{mm} = 210 \cdot 0.001\,\text{m} = 0.210\,\text{m}
 en/fy9-moderni	1.342 \cdot 10^{20}\,\tfrac{1}{\text{s}} \cdot 3.156 \cdot 10^{7}\,\te
 en/fy9-sahkokentta	= \dfrac{8.854 \cdot 10^{-12}\,\text{F/m} \cdot 1.0 \cdot 0.0625\,\tex
 en/fy9-sahkokentta	= \sqrt{\dfrac{2 \cdot 1.602 \cdot 10^{-19}\,\text{C} \cdot (150\,\tex
+en/fy9-sahkokentta-pankki	= \dfrac{8.854 \cdot 10^{-12}\,\text{F/m} \cdot 3.0 \cdot 0.040\,\text
 en/fy9-sailymislait	= \dfrac{92\,\text{kg} \cdot 6.0\,\tfrac{\text{m}}{\text{s}} + 78\,\te
 en/fy9-sailymislait-pankki	= \tfrac{1}{2} \cdot 1.2\,\text{kg/m}^3 \cdot 5281\,\text{m}^2 \cdot (
 en/fy9-sailymislait-pankki	= \tfrac{1}{2} \cdot 60 \cdot 0.20 + 60 \cdot 0.60 + \tfrac{1}{2} \cdo
 en/fy9-sailymislait-pankki	E_\text{p0} + E_\text{k0} + W_\text{friction} = E_\text{p} + E_\text{k
 en/fy9-sailymislait-pankki	p = 1.0\,\text{kg}\cdot 1.0\,\text{m/s} = 1.0\,\text{kg}\cdot\text{m/s
+en/fy9-tasavirta-pankki	= 2.0\,\text{A} \cdot 1.0\,\text{h} + 1.5\,\text{A} \cdot 2.0\,\text{h
+en/fy9-tasavirta-pankki	= 2.4\,\text{kW} \cdot 0.5\,\text{h} + 1.2\,\text{kW} \cdot 1.0\,\text
+en/fy9-tasavirta-pankki	= 2000\,\text{W} \cdot 3.0\,\text{min} + 1000\,\text{W} \cdot 5.0\,\te
+en/fy9-tasavirta-pankki	R_\text{s}I = 0.020\,\Omega \cdot 200\,\text{A} = 4.0\,\text{V}
 en/fy9-voimat	= \dfrac{120\,\text{N} - 0.15 \cdot 50\,\text{kg} \cdot 9.81\,\text{m/
 en/fy9-voimat	F_\mu = \mu m g = 0.10 \cdot 25\,\text{kg} \cdot 9.81\,\text{m/s}^2 \a
 en/fy9-voimat	a = 1.175\,\tfrac{1}{\text{kg}} \cdot F - 0.281\,\text{m/s}^2
@@ -58,9 +63,15 @@ fi-easy/fy9-mittaaminen	210\,\text{mm} = 210 \cdot 0{,}001\,\text{m} = 0{,}210\,
 fi-easy/fy9-moderni	1{,}342 \cdot 10^{20}\,\tfrac{1}{\text{s}} \cdot 3{,}156 \cdot 10^{7}\
 fi-easy/fy9-sahkokentta	= \dfrac{8{,}854 \cdot 10^{-12}\,\text{F/m} \cdot 1{,}0 \cdot 0{,}0625
 fi-easy/fy9-sahkokentta	= \sqrt{\dfrac{2 \cdot 1{,}602 \cdot 10^{-19}\,\text{C} \cdot (150\,\t
+fi-easy/fy9-sahkokentta-pankki	= 8{,}99 \cdot 10^{9} \cdot (30 \cdot 10^{-9})^2 / 0{,}090^2\,\text{N}
+fi-easy/fy9-sahkokentta-pankki	= \dfrac{8{,}854 \cdot 10^{-12}\,\text{F/m} \cdot 3{,}0 \cdot 0{,}040\
 fi-easy/fy9-sailymislait	= \dfrac{92\,\text{kg} \cdot 6{,}0\,\tfrac{\text{m}}{\text{s}} + 78\,\
 fi-easy/fy9-sailymislait-pankki	= \tfrac{1}{2} \cdot 1{,}2\,\text{kg/m}^3 \cdot 5281\,\text{m}^2 \cdot
 fi-easy/fy9-sailymislait-pankki	= \tfrac{1}{2} \cdot 60 \cdot 0{,}20 + 60 \cdot 0{,}60 + \tfrac{1}{2} 
+fi-easy/fy9-tasavirta-pankki	= 2000\,\text{W} \cdot 3{,}0\,\text{min} + 1000\,\text{W} \cdot 5{,}0\
+fi-easy/fy9-tasavirta-pankki	= 2{,}0\,\text{A} \cdot 1{,}0\,\text{h} + 1{,}5\,\text{A} \cdot 2{,}0\
+fi-easy/fy9-tasavirta-pankki	= 2{,}4\,\text{kW} \cdot 0{,}5\,\text{h} + 1{,}2\,\text{kW} \cdot 1{,}
+fi-easy/fy9-tasavirta-pankki	R_\text{s}I = 0{,}020\,\Omega \cdot 200\,\text{A} = 4{,}0\,\text{V}
 fi-easy/fy9-voimat	= \dfrac{120\,\text{N} - 0{,}15 \cdot 50\,\text{kg} \cdot 9{,}81\,\tex
 fi-easy/fy9-voimat	F_\mu = \mu m g = 0{,}10 \cdot 25\,\text{kg} \cdot 9{,}81\,\text{m/s}^
 fi-easy/fy9-voimat	a = 1{,}175\,\tfrac{1}{\text{kg}} \cdot F - 0{,}281\,\text{m/s}^2
@@ -91,10 +102,16 @@ fy9-mittaaminen	210\,\text{mm} = 210 \cdot 0{,}001\,\text{m} = 0{,}210\,\text{m}
 fy9-moderni	1{,}342 \cdot 10^{20}\,\tfrac{1}{\text{s}} \cdot 3{,}156 \cdot 10^{7}\
 fy9-sahkokentta	= \dfrac{8{,}854 \cdot 10^{-12}\,\text{F/m} \cdot 1{,}0 \cdot 0{,}0625
 fy9-sahkokentta	= \sqrt{\dfrac{2 \cdot 1{,}602 \cdot 10^{-19}\,\text{C} \cdot (150\,\t
+fy9-sahkokentta-pankki	= 8{,}99 \cdot 10^{9} \cdot (30 \cdot 10^{-9})^2 / 0{,}090^2\,\text{N}
+fy9-sahkokentta-pankki	= \dfrac{8{,}854 \cdot 10^{-12}\,\text{F/m} \cdot 3{,}0 \cdot 0{,}040\
 fy9-sailymislait	= \dfrac{92\,\text{kg} \cdot 6{,}0\,\tfrac{\text{m}}{\text{s}} + 78\,\
 fy9-sailymislait-pankki	= \tfrac{1}{2} \cdot 1{,}2\,\text{kg/m}^3 \cdot 5281\,\text{m}^2 \cdot
 fy9-sailymislait-pankki	= \tfrac{1}{2} \cdot 60 \cdot 0{,}20 + 60 \cdot 0{,}60 + \tfrac{1}{2} 
 fy9-sailymislait-pankki	p = 1{,}0\,\text{kg}\cdot 1{,}0\,\text{m/s} = 1{,}0\,\text{kg}\cdot\te
+fy9-tasavirta-pankki	= 2000\,\text{W} \cdot 3{,}0\,\text{min} + 1000\,\text{W} \cdot 5{,}0\
+fy9-tasavirta-pankki	= 2{,}0\,\text{A} \cdot 1{,}0\,\text{h} + 1{,}5\,\text{A} \cdot 2{,}0\
+fy9-tasavirta-pankki	= 2{,}4\,\text{kW} \cdot 0{,}5\,\text{h} + 1{,}2\,\text{kW} \cdot 1{,}
+fy9-tasavirta-pankki	R_\text{s}I = 0{,}020\,\Omega \cdot 200\,\text{A} = 4{,}0\,\text{V}
 fy9-voimat	= \dfrac{120\,\text{N} - 0{,}15 \cdot 50\,\text{kg} \cdot 9{,}81\,\tex
 fy9-voimat	F_\mu = \mu m g = 0{,}10 \cdot 25\,\text{kg} \cdot 9{,}81\,\text{m/s}^
 fy9-voimat	a = 1{,}175\,\tfrac{1}{\text{kg}} \cdot F - 0{,}281\,\text{m/s}^2
