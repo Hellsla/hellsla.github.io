@@ -608,6 +608,10 @@
       }
       if (to) { flat.forEach((x) => { x.tabIndex = -1; }); to.tabIndex = 0; to.focus(); }
     });
+    const cur = el('p', 'coach-heat-cur', ' '); cur.setAttribute('aria-hidden', 'true');   // the full names of the cell in focus or open (the grid's headers are short on a phone)
+    const say = (b) => { const k = b && b.dataset.k; if (!k) return; const [uid, c] = k.split('|'), u = view.units.find((x) => x.id === uid); cur.textContent = u ? unitName(u) + ' × ' + shortC(c) : ' '; };
+    table.addEventListener('focusin', (e) => say(e.target.closest && e.target.closest('button.hm')));
+    table.addEventListener('mouseover', (e) => say(e.target.closest && e.target.closest('button.hm')));
     const legend = el('ul', 'coach-heat-legend');
     for (const s of ['none', 'few', 'practise', 'growing', 'strong']) {
       const li = el('li'), sw = el('i', 'hm-sw s-' + s); sw.setAttribute('aria-hidden', 'true');
@@ -615,28 +619,30 @@
     }
     const pack = el('div', 'coach-pack'); pack.setAttribute('aria-live', 'polite');
     const open = (k) => {
-      sel = k;
+      sel = k; say(flat.find((x) => x.dataset.k === k));
       flat.forEach((x) => { x.setAttribute('aria-pressed', x.dataset.k === k ? 'true' : 'false'); if (k && flat.some((y) => y.dataset.k === k)) x.tabIndex = x.dataset.k === k ? 0 : -1; });
       const [uid, c] = k.split('|'), u = view.units.find((x) => x.id === uid), list = pool.get(k) || [], cell = res.cells[k];
       if (!u || !list.length || !cell) { pack.replaceChildren(); pack.hidden = true; return; }
       const box = el('section', 'coach-packbox');
-      const h = el('h3', '', shortU(u) + ' × ' + shortC(c)); h.id = 'coach-pack-h'; box.setAttribute('aria-labelledby', 'coach-pack-h');
+      const h = el('h3', '', unitName(u) + ' × ' + shortC(c)); h.id = 'coach-pack-h'; box.setAttribute('aria-labelledby', 'coach-pack-h');
       box.append(h, el('p', 'coach-pack-state', T['state_' + cell.state] + ' · ' + count(list.length)));
-      const tiers = [1, 2, 3].map((n) => [n, list.filter((x) => (x.tier || 2) === n)]).filter((x) => x[1].length);
+      const tiers0 = [1, 2, 3].map((n) => list.filter((x) => (x.tier || 2) === n).sort((a, b) => a.min - b.min)).flat();
+      const first = tiers0.find((x) => !seen.has(x.id)) || tiers0[0];   // the easiest task not yet tried
+      const go = el('a', 'coach-go', T.open_pack); go.href = first.href;
+      box.append(el('p', 'coach-pack-go'), el('p', 'coach-pack-first', named(first) + ' · ' + fmt(T.min, { n: first.min })));
+      box.firstChild; box.querySelector('.coach-pack-go').append(go);
+      const tiers = [1, 2, 3].map((n) => [n, list.filter((x) => (x.tier || 2) === n).sort((a, b) => a.min - b.min)]).filter((x) => x[1].length);
       for (const [n, items] of tiers) {
         const g = el('section', 'coach-tier'), ol = el('ol', 'coach-tierlist');
         g.append(el('h4', '', T['tier_' + n] + ' · ' + count(items.length)));
         for (const x of items) {
           const li = el('li'), a = el('a', 'coach-task', named(x)); a.href = x.href;
           li.append(a, el('span', 'coach-min', fmt(T.min, { n: x.min })));
-          if (seen.has(x.id)) li.classList.add('done');
+          if (seen.has(x.id)) { li.classList.add('done'); const dn = el('span', 'coach-done'); dn.append(el('span', '', '✓ '), el('span', 'visually-hidden', T.path_done)); dn.firstChild.setAttribute('aria-hidden', 'true'); li.insertBefore(dn, li.lastChild); }
           ol.append(li);
         }
         g.append(ol); box.append(g);
       }
-      const first = tiers.flatMap((x) => x[1]).find((x) => !seen.has(x.id)) || tiers[0][1][0];   // the easiest task not yet tried
-      const go = el('a', 'coach-go', T.open_pack); go.href = first.href;
-      box.append(el('p', 'coach-pack-go')); box.lastChild.append(go);
       pack.replaceChildren(box); pack.hidden = false;
     };
     table.addEventListener('click', (e) => {
@@ -645,7 +651,7 @@
       const r = pack.getBoundingClientRect();
       if (r.bottom > innerHeight || r.top < 0) pack.scrollIntoView({ block: 'nearest' });   // on a phone the pack is under the grid
     });
-    heat.querySelector('.coach-heat-body').replaceChildren(el('div', 'coach-heat-scroll', null), legend, pack);
+    heat.querySelector('.coach-heat-body').replaceChildren(cur, el('div', 'coach-heat-scroll', null), legend, pack);
     heat.querySelector('.coach-heat-scroll').append(table);
     open(sel && pool.has(sel) ? sel : '');
     heat.hidden = false;

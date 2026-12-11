@@ -2588,9 +2588,9 @@ main.local-course>details.fy9-about{max-width:none;margin:1.2rem 0;padding:.2rem
 .coach-heat-scroll{margin:.6rem 0 0}
 .coach-heat-table{display:table!important;overflow:visible!important;width:100%;table-layout:fixed;border-collapse:separate;border-spacing:3px;margin:0}
 .coach-heat-table th,.coach-heat-table td{padding:0;border:0;background:none;vertical-align:middle;font-weight:600;font-size:var(--fs-small);line-height:1.2}
-.coach-heat-table thead th{text-align:center;font-weight:600;font-size:.75rem;overflow-wrap:normal;hyphens:none;word-break:normal}
-.coach-heat-table tbody th{text-align:left;width:22%;padding-right:.3rem;overflow-wrap:anywhere;hyphens:auto}
-.coach-heat-table thead td{width:22%}
+.coach-heat-table thead th{text-align:center;font-weight:600;font-size:.7rem;overflow-wrap:normal;hyphens:none;word-break:normal}
+.coach-heat-table tbody th{text-align:left;width:20%;padding-right:.3rem;overflow-wrap:anywhere;hyphens:auto}
+.coach-heat-table thead td{width:20%}
 .hm-short{display:none}
 .hm{display:flex;align-items:center;justify-content:center;gap:.3rem;width:100%;min-height:44px;padding:0;border:1px solid var(--line);border-radius:8px;font:700 var(--fs-ui) var(--sans);color:var(--ink);cursor:pointer}
 .hm:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
@@ -2611,10 +2611,14 @@ main.local-course>details.fy9-about{max-width:none;margin:1.2rem 0;padding:.2rem
 .coach-tierlist li{display:flex;justify-content:space-between;align-items:center;gap:.8rem}
 .coach-tierlist .coach-task{grid-column:auto;font-size:var(--fs-ui);font-weight:600}
 .coach-tierlist .done .coach-task{color:var(--ink-2)}
-.coach-pack-go{margin:1rem 0 0}
+.coach-pack-go{margin:.8rem 0 0}
+.coach-pack-first{margin:.3rem 0 0;color:var(--ink-2);font-size:var(--fs-ui)}
+.coach-heat-cur{margin:.6rem 0 0;min-height:1.4em;font:600 var(--fs-ui) var(--sans)}
+.coach-done{color:var(--accent-deep);font-weight:700;font-size:var(--fs-ui);white-space:nowrap}
+.coach-tierlist li{justify-content:flex-start;align-items:center}.coach-tierlist .coach-min{margin-left:auto}
 @media (max-width:40rem){
 .coach-heat-table .hm-full{display:none}.coach-heat-table .hm-short{display:inline}
-.coach-heat-table tbody th{width:22%}.coach-heat-table thead td{width:22%}
+.coach-heat-table tbody th{width:22%}.coach-heat-table thead td{width:20%}
 .hm-n{display:none}
 .coach-heat-table{border-spacing:2px}
 }
