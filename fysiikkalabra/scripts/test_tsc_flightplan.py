@@ -71,8 +71,8 @@ expect("the Mission Control cards link lessons 1 and 2, from lessons/", all(f'tr
 c9 = flipped(2, "planned"); tc = jaksot._block(J, c9, next(b for b in c9["pages"][0]["blocks"] if b.get("id") == "next"), "fi")
 expect("a Mission Control card of a planned lesson has no link", 'transatlantic-lesson-2.html' not in tc and 'transatlantic-lesson-1.html' in tc)
 menu_names = {f: re.findall(r'<nav class="ahjo-nav kr-nav"[^>]*><ul>(.*?)</ul>', b, re.S) for f, (t, b) in pages.items()}
-want = ["Mission Control", "Flight Plan", "Mission Projects", "Book Club"]
-expect("the menu of every TSC page is Mission Control, Flight Plan, Mission Projects, Book Club (Mission Log joins when its page exists)",
+want = ["Mission Control", "Flight Plan", "Mission Projects", "Book Club", "Mission Log"]
+expect("the menu of every TSC page is Mission Control, Flight Plan, Mission Projects, Book Club, Mission Log (75.S4)",
        all(len(m) == 1 and re.findall(r">([^<]+)</a>", m[0]) == want for m in menu_names.values()), {f: m for f, m in menu_names.items() if not (len(m) == 1 and re.findall(r">([^<]+)</a>", m[0]) == want)})
 expect("on a lesson page the menu marks the Flight Plan as the page it belongs to", all(re.search(r'<a href="transatlantic-flight-plan.html" aria-current="true">', pages[L[n]["file"]][1]) for n in L))
 expect("every lesson page says its phase and number", all(re.search(rf'<p class="fp-where">Phase (I|II|III|IV) · [^<]+ · Lesson {n} of 16</p>', pages[L[n]["file"]][1]) for n in L))
