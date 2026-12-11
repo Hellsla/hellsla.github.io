@@ -31,7 +31,7 @@
         {
           "type": "hero",
           "label": "The course at a glance",
-          "text": "Build and test a space-technology prototype in our makerspace Ahjo, in a planned collaboration with students in Orlando, Florida (to be confirmed), then pitch it and publish a magazine about it in English.",
+          "text": "Build and test a space-technology prototype in our makerspace Ahjo, then pitch it and publish a magazine about it in English. A collaboration with students in Orlando, Florida, is planned but not yet confirmed.",
           "image": {
             "file": "iss-sts134-wide.webp",
             "width": 1041,
@@ -56,6 +56,14 @@
               "from": "workshops",
               "label": "workshops"
             }
+          ]
+        },
+        {
+          "type": "teksti",
+          "id": "details",
+          "title": "Course details",
+          "text": [
+            "Details (start date, credits, assessment, English level, enrolment): to be confirmed."
           ]
         },
         {
@@ -179,12 +187,12 @@
         {
           "type": "lista",
           "id": "partners",
-          "title": "Your partners in Orlando",
-          "lead": "Pluris Academy is a private school in Orlando, Florida. Kennedy Space Center is about an hour away.",
+          "title": "Your possible partners in Orlando",
+          "lead": "We hope to work with a private school in Orlando, Florida (to be confirmed). Nothing has been agreed yet.",
           "items": [
-            "You introduce yourselves and form international teams in lesson 4, and the collaboration runs through the whole course.",
-            "Both schools use comparable methods in their own experiments and exchange their data. You give each other feedback on prototypes and edit the magazine together.",
-            "Live sessions with Pluris are planned for lessons 4, 8, 12, 15 and 16. Each has a backup, such as a recorded video or a shared document with a comment round, so a failed call or the time difference never stops your work."
+            "If the partnership goes ahead, you introduce yourselves and form international teams in lesson 4, and the collaboration runs through the whole course. Without a partner school, the lessons use a shared document or a recorded exchange instead.",
+            "The idea is that both schools use comparable methods in their own experiments and exchange their data, give each other feedback on prototypes and edit the magazine together.",
+            "Live sessions are possible in lessons 4, 8, 12, 15 and 16 (to be confirmed). Each has a backup, such as a recorded video or a shared document with a comment round, so a failed call or the time difference never stops your work."
           ]
         },
         {
@@ -192,8 +200,7 @@
           "id": "orlando",
           "title": "A trip to Orlando (planned)",
           "text": [
-            "We plan a trip to Orlando in December 2027: six students and two teachers, about 10 days. The six students are chosen on open criteria that are announced in advance. A return visit in spring 2028 is also possible.",
-            "The trip and the return visit go ahead only if funding is granted. The 16 lessons are complete without them."
+            "A trip to Orlando is possible only if funding is found. Nothing has been decided: not the date, not who could go. The 16 lessons are complete without it."
           ]
         },
         {
@@ -214,7 +221,7 @@
           "type": "lista",
           "id": "future",
           "title": "Where this can take you",
-          "lead": "The course runs in the first period of 2027–28 and connects to the school's diploma paths. We would also like to offer the following. Nothing in this list has been arranged yet, and the dates are to be confirmed:",
+          "lead": "How the course counts towards your studies is not decided yet. We would also like to offer the following. Nothing in this list has been arranged yet, and the dates are to be confirmed:",
           "items": [
             "presentations during the school day about study and career paths in science and technology",
             "interviews with students about their further-study plans, as features for the magazine",
@@ -447,7 +454,7 @@
             },
             {
               "title": "B2 · Finland and Florida from space",
-              "text": "Compare open satellite data of snow and forests in Finland with hurricanes and the coast in Florida. Pick one measurable quantity for each place, such as snow-cover days in Finland or sea-surface temperature in Florida, and ask how reliable your graph is. Our partner school in Orlando suggested this project.",
+              "text": "Compare open satellite data of snow and forests in Finland with hurricanes and the coast in Florida. Pick one measurable quantity for each place, such as snow-cover days in Finland or sea-surface temperature in Florida, and ask how reliable your graph is. A possible partner school may suggest this kind of project (to be confirmed).",
               "image": {
                 "file": "proj-b2.svg",
                 "alt": "A satellite with two solar panels above a curved planet. Two dashed lines run down to a snowflake on the left, standing for Finland, and a hurricane spiral on the right, standing for Florida."
