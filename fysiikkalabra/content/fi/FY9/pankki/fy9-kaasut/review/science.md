@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 6c976242b3ea944b
+CONTENT-HASH: 9fb7a2ac07ba5a15
 
-Katselmoin kaikki 28 tehtävää (fi) sekä en- ja fi-easy-versiot. Laskin jokaisen vastauksen ja jokaisen virhearvon (mistakes) omalla Python-skriptilläni. Kaikki täsmäävät: p-3 49,05 kPa, p-4 199,1 kPa, p-12 124,65 kPa, p-19 157,2 kPa, p-20 1529 kg/m³, p-21 153,0 kPa, p-22 0,0602 mol, p-23 −272,7 °C, p-24 60,12 kg, p-25 1,5 kJ, p-26 200 J, p-27 310 MW, p-28 1200 J. Virhearvot vastaavat palautteidensa kuvaamia virheitä, esimerkiksi 123,46 kPa = 40 N / (1,8 cm)² ja 404 kPa = celsiuslukujen suhde. Toleranssit 0,01–0,02 hyväksyvät ratkaisujen pyöristetyt arvot (esim. 125 kPa, 157 kPa, 1530 kg/m³). Jokaisessa monivalintatehtävässä on täsmälleen yksi oikea vaihtoehto, ja harhavaihtoehtojen palautteiden fysiikka on oikein. Kuvaviitteet: jokaisen kuvan luvut (figcat-kuvaukset) täsmäävät tehtävien lukuihin: boyle-points (pV = 2000), kelvin-points (0,40 kPa/K), pt-suorat (A 100 kPa ja B 60 kPa 400 K:ssa), two-liquids (B: 100 kPa ja 250 kPa), extrapolation-points, heat-engine (60/24/36), pv-isobaari ja pressure-depth. Konventiot: g = 9,81, R = 8,31, ΔU = Q − W_k (p-15) ja ΔU = Q + W (p-26) on sanottu eksplisiittisesti ja kumpikin antaa saman fysiikan. Kolme kieltä vastaavat toisiaan: tasot, tyypit, kuvat, vastaukset, yksiköt, toleranssit, virhearvot ja oikeat vaihtoehdot ovat identtiset, ja ratkaisujen luvut täsmäävät.
+Kierros 2 (delta). Vertasin kolmen kielen JSONia (HEAD) työpuun versioon tehtävä kerrallaan: muuttuneet tehtävät ovat vain p-4 ja p-10 kaikilla kielillä (fi, en, fi-easy); muut 26 tehtävää ovat sisällöltään identtiset (muotoilu eroaa). p-4: kuvaaja fy3-4/pressure-depth näyttää 0–10 m (figcat: p0 = 101 kPa, noin 199 kPa 10 m:ssä, noin 10 kPa/m), joten 25 m on alueen ulkopuolella ja tehtävä vaatii kaavan p = p0 + ρgh. Laskin Pythonilla: 101 + 1000·9,81·25/1000 = 346,25 kPa, vastaus 346,25 täsmää; ratkaisun pyöristetty 346 kPa on 2 % toleranssin sisällä. Virhearvo 245,25 kPa on pelkkä hydrostaattinen paine, ja palaute kuvaa juuri sen. Järkevyystarkistus (noin 250 + 101 ≈ 350 kPa) on oikein. Kolme kieltä vastaavat: sama kuva, vastaus, toleranssi, yksikkö, virhearvo ja ratkaisun luvut. p-10: vain nimi vaihtui (Jäykän astian lämmitys / Heating a rigid vessel); kysymys, vaihtoehdot (täsmälleen yksi oikea: tilavuus) ja palautteet ovat ennallaan ja oikein, eikä uusi nimi paljasta vastausta.
 
 ## Blocking
 Ei ole.
@@ -9,9 +9,10 @@ Ei ole.
 ## Polish
 - p-23: tehtävänanto "Piirrä pisteisiin suora ... Laske laskemalla" on kömpelö, ja virhearvon −100 palaute ("silmämääräinen arvio") ei kuvaa laskuvirhettä.
 - p-9 ja p-10: kysytään vakiota suuretta, mutta ainemäärä on myös vakio. Ratkaisu mainitsee sen vain p-10:ssä suluissa.
-- p-13: tehtävänannossa "kaasun massa" 2,50 mol:lle on ok, mutta "hiilidioksidia sisältävän kaasun" on epäselvä sanamuoto.
+- p-13: "hiilidioksidia sisältävän kaasun" on epäselvä sanamuoto.
 - p-12: ratkaisu pyöristää 124,65 kPa → 125 kPa, vastaus on 124,65 (toleranssi kattaa).
-- Figcat-katalogissa fy3-9/kelvin-points on merkitty kielissä en ja fi-easy "missing 1". Tämä on kuvan tekstiasia, ei tehtävän fysiikkaa.
-- p-22: astiaa ei sanota suljetuksi (kuvauksessa "suljetun" mainitaan), mutta ainemäärän vakioisuus pitäisi mainita.
+- Figcat-katalogissa fy3-9/kelvin-points on merkitty kielissä en ja fi-easy "missing 1". Kuvan tekstiasia, ei fysiikkaa.
+- p-22: ainemäärän vakioisuus pitäisi mainita (astia sanotaan suljetuksi vain kuvauksessa).
+- p-4 (uusi): ratkaisun "noin 10 kPa/m" on pyöristys (9,81 kPa/m); sopii järkevyystarkistukseen.
 
-Checked: kaikki laskut, virhearvot, toleranssit, vaihtoehdot, kuvakuvaukset, kolmen kielen vastaavuus. Hash alussa ja lopussa 6c976242b3ea944b.
+Checked: p-4 ja p-10 kaikilla kolmella kielellä, loput 26 tehtävää ennallaan, laskut Pythonilla, figcat-kuvaus, toleranssi. Hash alussa 9fb7a2ac07ba5a15 (pankki-hash).
