@@ -1,17 +1,19 @@
 VERDICT: FAIL
-CONTENT-HASH: 99ff6ef5d7badab9
+CONTENT-HASH: 7836978fa9aa96eb
 
-Checked: all 28 tasks in fi, en and fi-easy. I recomputed every numeric answer and every `mistakes[].value` from the task text in one Python script. I ran every mistake through the page's own `flJudge` rule (templates/virhe.js: accepted within max(2 %, tol), "Lähellä" up to 5 %). I fitted the scatter-points and pick-centre data, both least squares and through the origin, using the points in catalog.json and lessons/FY1/fy1-4/figures.py. I checked every figure claim against its catalog description. Across the three languages, every number, correct-option position, tolerance and mistake value matches. I read the meaning of the tasks with findings in en and fi-easy. The conventions follow unit.md l. 357 and physics-guardrails "Measurement and data". I saw no copy of a known task.
+Checked (round 2): I re-read the fixed tasks p-11, p-12, p-17, p-21, p-22, p-23 and p-27 in full in fi, en and fi-easy. I spot-checked the rest. I recomputed every numeric answer and every `mistakes[].value` from the task text in one Python script and ran each one through the page's `flJudge` rule (templates/virhe.js, step 0, not exact). Every answer comes out "ok" and every mistake "no", so none falls in "Lähellä". I compared tier, kind, answer, unit, tolerance, figure, the correct-option position and the mistake values across the three languages: they all match. For p-23 I fitted the `fy1-4/scatter-points` points through the origin: k = 0,492 m/s, s(9 s) = 4,43 m. I checked the figure claims against catalog.json.
 
-## Blocking
-- **p-12 (fi, en, fi-easy), A, figure.** The stem says the line in `fy1-4/pick-centre` "ei kulje yhdenkään mittauspisteen kautta". The catalog description does not say this, and the claim is false. The line is the least-squares line through FITPTS, and the point (2; 1,0) lies 0,023 m from it, about 2 px on a 0–4 m axis. The line visibly passes through that point. Remove the claim, or use a figure whose description supports it.
-- **p-21 (all), A, mistake.** For the mistake value `79`, the feedback says the student "divided by the volume reading without finding the rise". That error gives 79 g / 50 ml = 1,58 g/cm³ = 1580 kg/m³, not 79. Use 1580 (or 1975 for 40 ml), or rewrite the feedback to describe the error that really gives 79.
+Round-1 fixes verified:
+- p-12: the claim "ei kulje yhdenkään pisteen kautta" is gone. The options and solution now rely only on the description ("kulkee pisteiden joukon keskeltä; pisteitä molemmin puolin").
+- p-21: 1580 = 79 g / 50 cm³ ·1000, which matches its feedback.
+- p-22: 0,193 kg matches "used 10 cm³". The edge lengths now come from the figure, and the catalog description gives 10,0, 5,0 and 2,0 cm.
+- p-23: the solution now gives a physical reason for the line through the origin and the arithmetic 0,48 · 9 ≈ 4,4 is correct. The fitted value agrees within the stated ±0,2 m.
+- p-17: 3,2 g zero reading, answer 45,5 g. The mistakes 48,7 and 51,9 are each 7 % off, so the page shows their feedback.
+- p-11: correct.
 
 ## Major
-- **p-22 (all), mistake.** The mistake value `193` is 19,3 · 10 in grams, but the answer is asked in kg. The error the feedback names ("used 10 cm³") gives 0,193 kg. Use 0.193.
-- **p-23 (all), solution.** It shows $0{,}48 \cdot 9 \approx 4{,}4$, but $0{,}48 \cdot 9 = 4{,}32$. The first slope (0,46) is read from two raw data points. The guardrail says to read it from two points of the fitted line. My fits give 0,480 m/s with an intercept of 0,053 m (s(9) = 4,37 m) and 0,492 m/s through the origin (4,43 m). The option 4,4 m is right. The solution should read the fitted line and show arithmetic that gives 4,4.
-- **p-17 (all), tolerance.** The typical mistake 48,7 g is 2,5 % from 47,5. The page therefore marks it "Lähellä" and never shows the mistake feedback, which would tell the student to subtract the zero reading. Lower the tolerance and mark the task exact-like, or change the data so the zero error exceeds 5 %.
+- **p-24 (fi, en, fi-easy), mistake.** The value `1440` equals 24 °C · 60, so the student did not divide by Δt at all. The feedback "Kerroit sekunneilla" (multiplied by 60 instead of dividing) describes 6,0 · 60 = 360. Use 360, or rewrite the feedback for the error that gives 1440. I missed this in round 1; the task did not change.
+- **p-27 (fi, en, fi-easy), figure.** The `figure` (fy1-3/paper-stack) was removed, but the stem still opens with "Kuvassa on pino kopiopaperia ja viivain" / "The figure shows a stack…". The task now points to a figure that is not shown. Reword the stem ("Pino kopiopaperia mitataan viivaimella…") or restore the figure.
 
 ## Polish
-- The tier-2 numeric solutions p-21, p-22, p-24 and p-25 do not give a reason for the number of figures in the answer (rule 7 (6)). p-19 does.
-- p-23: the stem states without a reason that the line passes through the origin. A guardrail asks for a physical reason, for example timing started from rest at t = 0.
+- The tier-2 numeric solutions p-21, p-22 and p-24 still give no reason for the number of figures in the answer (rule 7 (6)).

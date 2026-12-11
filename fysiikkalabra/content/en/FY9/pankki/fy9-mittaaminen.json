@@ -338,7 +338,7 @@
     "fy1-4"
    ],
    "figure": "fy1-4/pick-polyline",
-   "nimi": "Polyline",
+   "nimi": "Presenting measurement points",
    "kysymys": "According to the model, the quantities in the figure should depend on each other linearly. What is wrong with how the figure presents them?",
    "choices": [
     {
@@ -376,8 +376,8 @@
     "fy1-4"
    ],
    "figure": "fy1-4/pick-centre",
-   "nimi": "A line among the points",
-   "kysymys": "The figure shows six scattered data points and a straight line drawn among them. Is the line a valid fit?",
+   "nimi": "Is the fit valid",
+   "kysymys": "The figure shows six data points and a straight line. Is the line a valid fit?",
    "choices": [
     {
      "text": "No: the line must pass through every data point.",
@@ -818,8 +818,8 @@
      "feedback": "This is the heating rate in ${}^\\circ\\text{C/min}$. Convert minutes to seconds: divide the number by $60$."
     },
     {
-     "value": 1440,
-     "feedback": "You multiplied by seconds. A minute is a longer unit of time than a second, so the rate per second is smaller."
+     "value": 360,
+     "feedback": "You multiplied $6.0$ by $60$. A minute has $60$ seconds, so the temperature rises less per second: divide by $60$."
     }
    ],
    "ratkaisu": [
@@ -915,7 +915,7 @@
     "fy1-3"
    ],
    "nimi": "Thickness of paper from a stack",
-   "kysymys": "The figure shows a stack of copy paper and a ruler. The thickness of one sheet is about $0.1\\,\\text{mm}$, but the scale division of the ruler is $1\\,\\text{mm}$. How should the thickness of a sheet be measured?",
+   "kysymys": "A stack of copy paper is measured with a ruler whose scale division is $1\\,\\text{mm}$. The thickness of one sheet is about $0.1\\,\\text{mm}$. How should the thickness of a sheet be measured?",
    "choices": [
     {
      "text": "Measure the height of the whole stack and divide it by the number of sheets.",

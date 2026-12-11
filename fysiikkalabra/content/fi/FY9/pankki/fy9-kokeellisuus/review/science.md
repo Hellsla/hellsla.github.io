@@ -1,17 +1,19 @@
-VERDICT: FAIL
-CONTENT-HASH: a0326e268a2f0f8e
+VERDICT: PASS
+CONTENT-HASH: 96246f49a5eabd40
 
-Checked: all 28 tasks in fi, en and fi-easy. I recomputed every numeric answer and every `mistakes[].value` from the task text in one Python script. I ran every mistake through the page's own `flJudge` rule (templates/virhe.js). I fitted the fy3-3 points by least squares (slope 0,276 kPa/°C, p(−100 °C) = 47,5 kPa, the same as the ideal-gas value 75 · 173/273). I checked torque balance about the plank centre and the trapezoid area. I checked every figure claim (fy1-8/setup, fy4-5/virhe, fy6-1/virhe-kaavio, fy1-2/ruler-read, fy3-3/extrapolation-points, fy4-2/fall-points, fy5-2/virhe, fy4-2/ex-tv) against its catalog description. Across the three languages, every number, correct-option position, tolerance and mistake value matches. I read the meaning of the tasks with findings in en and fi-easy. Heat wording follows the guardrail ("siirtyy ympäristöön lämpönä"; no "lämmöksi"). I saw no copy of a known task.
+Checked (round 2): I re-read the changed tasks p-2, p-8 (new), p-13, p-15, p-17, p-19, p-21, p-22 and p-27 in full in fi, en and fi-easy. I spot-checked the rest. I recomputed every numeric answer and every `mistakes[].value` from the task text in one Python script and ran each through the page's `flJudge` rule (templates/virhe.js, step 0, not exact). Every answer comes out "ok" and every mistake "no", so no mistake falls in "Lähellä". I compared tier, kind, answer, unit, tolerance, figure, the correct-option position and the mistake values across the three languages: they all match. I refitted the fy3-3 points by least squares (k = 0,276 kPa/°C, p(−100 °C) = 47,5 kPa) and checked the figure claims against catalog.json.
 
-## Blocking
-- **p-27 (fi, fi-easy), A, causality.** The correct option's feedback says "laskettu $c$ lähestyy oikeaa arvoa alhaalta". The heat loss makes c too large (p-20, and this task's own stem and solution), so c approaches the true value from above. The en text correctly says "from above". Fix fi and fi-easy.
-- **p-19 (all), A, mistake.** The value `36000` is 7200 J / 0,200 kg. That means the student forgot ΔT, not the mass. Forgetting the mass gives 7200 / 8,6 = 837. The feedback "Unohdit jakaa massalla" is therefore wrong for this value.
-
-## Major
-- **p-19 (all), significant figures.** ΔT = 8,6 K has two significant figures, so the result is c = 4,2 · 10³ J/(kg·K). CLAUDE.md allows "three … unless the data has fewer", and unit.md l. 357 says the same. The solution gives ≈ 4190 with no reason for its precision. Its reasonableness check matches the 3-figure table value, which the data cannot resolve. The answer field (tolerance 2 %) accepts 4200, so only the solution text needs to change.
+Round-1 fixes verified:
+- p-19: answer 4200, and the solution gives 4,2 · 10³ with the two-figure reason (exact value 4186). 36000 = 7200/0,200 now says "forgot ΔT", and the new 837 = 7200/8,6 says "forgot the mass". Both are correct.
+- p-27 (all three languages): c decreases towards the true value, which is consistent with the stem and the solution.
+- p-22: the slope is now read from the fitted line.
+- p-21: tolerance 5 %, so 13 % is accepted with margin and 6,25 is still rejected.
+- p-8 (new, `fy1-3/pendulum-dots`): exactly one option is correct (random error, reduced by repeating and taking the mean). The distractors and their feedback are right. The claims "12,2 s…12,9 s" and "no result deviates clearly" match the description, and the claim about systematic error follows the guardrail.
+- p-2 and p-17: these now read the figure, and the description supports them (s is the varied variable and t the measured one; millimetre marks on the ruler).
+- p-13 (fi, fi-easy): F is named as the rope's pull.
+- p-15: wording only.
 
 ## Polish
-- p-13: give the agent of $\overline{F}$ in the stem, e.g. "Laatikkoa vedetään narulla". Without it a student may judge that F should not be drawn at all.
-- p-22: the solution reads the slope from the first and last raw points and calls them "suoralla". The fitted line gives the same values (75,1 and 102,7 kPa). Say "sovitetulta suoralta luetaan" to keep the guardrail wording.
-- p-21: 13 % is exactly at the 4 % edge of the tolerance. It is accepted, but with no margin.
-- Like p-19, the tier-2 numeric solutions p-22, p-26 and p-28 give no reason for the number of figures in the answer.
+- p-13 (en): the stem still lacks the agent of $\overline{F}$ ("where $\overline{F}$ is the pull of the rope"), which fi and fi-easy now give. Add it so the three languages say the same.
+- p-8 (fi, fi-easy) feedback: "vuoroin toiseen ja vuoroin toiseen suuntaan" should be "vuoroin yhteen, vuoroin toiseen suuntaan".
+- The tier-2 numeric solutions p-22, p-26 and p-28 still give no reason for the number of figures in the answer.

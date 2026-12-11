@@ -49,9 +49,8 @@
    "review": [
     "fy1-8"
    ],
-   "figure": "fy1-8/setup",
-   "nimi": "Dependent variable from a figure",
-   "kysymys": "The figure shows a toy car driving from a start line to a finish line. What is the dependent variable of the experiment?",
+   "nimi": "Measured variable in a toy car experiment",
+   "kysymys": "You investigate how the time a toy car takes to drive a distance depends on the length of the distance. What is the dependent (measured) variable of the experiment?",
    "choices": [
     {
      "text": "The distance from the start line to the finish line",
@@ -73,7 +72,7 @@
    ],
    "ratkaisu": [
     "**Principle:** When an experiment is planned, the quantity that is changed, the quantity that is measured and the quantities that are kept constant are named.",
-    "**Conclusion:** In the figure, the distance is the independent variable and the time is the dependent variable. The car, the surface and the batteries are controlled variables."
+    "**Conclusion:** In the experiment the distance is the independent variable and the time is the dependent variable. The car, the surface and the batteries are controlled variables."
    ]
   },
   {

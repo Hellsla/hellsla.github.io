@@ -338,7 +338,7 @@
     "fy1-4"
    ],
    "figure": "fy1-4/pick-polyline",
-   "nimi": "Murtoviiva",
+   "nimi": "Mittauspisteiden esitys",
    "kysymys": "Mallin mukaan kuvan suureiden pitäisi riippua toisistaan lineaarisesti. Mikä kuvan esitystavassa on vialla?",
    "choices": [
     {
@@ -376,8 +376,8 @@
     "fy1-4"
    ],
    "figure": "fy1-4/pick-centre",
-   "nimi": "Suora pisteiden lomaan",
-   "kysymys": "Kuvassa on kuusi hajallaan olevaa mittauspistettä ja niiden joukkoon piirretty suora. Onko suora kelvollinen sovitus eli sopiva viiva pisteille?",
+   "nimi": "Sovituksen kelpoisuus",
+   "kysymys": "Kuvassa on kuusi mittauspistettä ja suora. Onko suora kelvollinen sovitus eli sopiva viiva pisteille?",
    "choices": [
     {
      "text": "Ei: suoran pitää kulkea jokaisen mittauspisteen kautta.",
@@ -818,8 +818,8 @@
      "feedback": "Tämä on lämpenemisnopeus yksikössä ${}^\\circ\\text{C/min}$. Muunna minuutti sekunneiksi: jaa luku luvulla $60$."
     },
     {
-     "value": 1440,
-     "feedback": "Kerroit sekunneilla. Minuutti on pitempi aikayksikkö kuin sekunti, joten nopeus sekunteina on pienempi."
+     "value": 360,
+     "feedback": "Kerroit luvun $6{,}0$ luvulla $60$. Minuutissa on $60$ sekuntia, joten sekunnissa lämpötila nousee vähemmän. Jaa luvulla $60$."
     }
    ],
    "ratkaisu": [
@@ -915,7 +915,7 @@
     "fy1-3"
    ],
    "nimi": "Paperin paksuus pinosta",
-   "kysymys": "Kuvassa on pino kopiopaperia ja viivain. Yhden arkin paksuus on noin $0{,}1\\,\\text{mm}$, mutta viivaimen asteikkoväli on $1\\,\\text{mm}$. Miten arkin paksuus kannattaa mitata?",
+   "kysymys": "Pinossa on kopiopaperia, ja viivaimen asteikkoväli on $1\\,\\text{mm}$. Yhden arkin paksuus on noin $0{,}1\\,\\text{mm}$. Miten arkin paksuus kannattaa mitata?",
    "choices": [
     {
      "text": "Mitataan koko pinon korkeus ja jaetaan se arkkien lukumäärällä.",

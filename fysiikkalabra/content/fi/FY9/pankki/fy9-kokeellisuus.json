@@ -49,9 +49,8 @@
    "review": [
     "fy1-8"
    ],
-   "figure": "fy1-8/setup",
-   "nimi": "Mitattava muuttuja kuvasta",
-   "kysymys": "Kuvassa leluauto ajaa lähtöviivalta maaliviivalle. Mikä on kokeen mitattava muuttuja?",
+   "nimi": "Mitattava muuttuja leluautokokeessa",
+   "kysymys": "Tutkit, miten leluauton ajamaan matkaan kuluva aika riippuu matkan pituudesta. Mikä on kokeen mitattava muuttuja?",
    "choices": [
     {
      "text": "Matka lähtöviivalta maaliviivalle",
@@ -73,7 +72,7 @@
    ],
    "ratkaisu": [
     "**Periaate:** Koetta suunniteltaessa nimetään muutettava, mitattava ja vakiona pidettävä suure.",
-    "**Päätelmä:** Kuvassa matka on muutettava ja aika mitattava muuttuja. Auto, alusta ja paristot ovat vakioita."
+    "**Päätelmä:** Kokeessa matka on muutettava ja aika mitattava muuttuja. Auto, alusta ja paristot ovat vakioita."
    ]
   },
   {
