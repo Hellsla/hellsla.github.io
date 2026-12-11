@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300">
 <g stroke="var(--kr-navy,#012169)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none">
-<path d="M30 250H150C200 250 190 160 250 160S300 250 350 250H450" stroke-width="14" stroke-opacity=".22"/><path d="M30 250H150C200 250 190 160 250 160S300 250 350 250H450" stroke-dasharray="2 12" stroke-width="3"/>
+<path d="M30 250H150C200 250 190 215 250 215S300 250 350 250H450" stroke-width="14" stroke-opacity=".22"/><path d="M30 250H150C200 250 190 215 250 215S300 250 350 250H450" stroke-dasharray="2 12" stroke-width="3"/>
 <rect x="60" y="196" width="100" height="34" rx="6" fill="var(--kr-pink,#FCA5C7)"/><rect x="80" y="170" width="40" height="26" fill="var(--surface,#fff)"/><circle cx="85" cy="242" r="12" fill="var(--kr-navy,#012169)"/><circle cx="135" cy="242" r="12" fill="var(--kr-navy,#012169)"/>
 <path d="M390 250V196h56v54"/><path d="M418 160V190M418 190l-8-10M418 190l8-10" />
 </g>

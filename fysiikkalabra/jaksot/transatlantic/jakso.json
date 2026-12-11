@@ -404,7 +404,7 @@
           "type": "kortit",
           "id": "mission-a",
           "title": "Mission A · Moon and Mars Startups",
-          "lead": "Mission A is about living and working far from Earth: keeping air, heat and power going. Engineers have proposed habitats with thick shielding and solar panels, and here you test small models of the same ideas. Heat flows from warm to cold, so better insulation slows cooling; a solar panel gives the most power when sunlight hits it straight on. Design a home or a vehicle for the Moon or Mars, build a model, test it and pitch it as a company.",
+          "lead": "Mission A is about living and working far from Earth: keeping air, heat and power going. Engineers have proposed habitats with thick shielding and solar panels, and here you test small models of the same ideas. Heat flows from warm to cold, and better insulation slows that flow, so the inside cools more slowly; a solar panel gives the most power when sunlight hits it straight on. Design a home or a vehicle for the Moon or Mars, build a model, test it and pitch it as a company.",
           "cards": [
             {
               "title": "A1 · Keep the habitat warm",
@@ -445,7 +445,7 @@
           "type": "kuva",
           "id": "fig-a3",
           "file": "proj-a3.svg",
-          "alt": "A solar panel tilted on a stand on bumpy ground, with the Sun at upper left and a dashed ray of light reaching the panel.",
+          "alt": "A solar panel tilted on a stand on bumpy ground, with the Sun at upper left and a dashed ray of light running toward the panel.",
           "caption": "A3 · Power for a Mars settlement. The angle between panel and sunlight changes the power.",
           "size": "small"
         },
@@ -493,7 +493,7 @@
               "id": "fig-b2",
               "file": "proj-b2.svg",
               "alt": "A satellite with two solar panels above a curved planet. Two dashed lines run down to a snowflake on the left, standing for Finland, and a hurricane spiral on the right, standing for Florida.",
-              "caption": "B2 · Finland and Florida from space. One quantity for each place, measured from orbit.",
+              "caption": "B2 · Finland and Florida from space. A pictogram: the real data come from different satellites and passes.",
               "size": "small"
             }
           ]
@@ -533,7 +533,7 @@
               "type": "kuva",
               "id": "fig-c1",
               "file": "proj-c1.svg",
-              "alt": "A small rover with three wheels sends dashed sensor beams toward a tall block and a low block. A dotted curved arrow goes over the blocks, showing a path around them.",
+              "alt": "A small rover with three wheels sends dashed sensor beams toward a tall block and a low block. A dotted curved arrow arches over the blocks, standing for a route that avoids them.",
               "caption": "C1 · A rover that dodges obstacles. Sensor beams detect the blocks; the dotted path goes around.",
               "size": "small"
             },
@@ -559,7 +559,7 @@
           "type": "kortit",
           "id": "mission-d",
           "title": "Mission D · AI-Assisted Mission Control",
-          "lead": "Mission D is about checking what automation and artificial intelligence decide and claim. Automation follows fixed rules a person wrote; an AI-assisted method learns or searches from data. A rule that catches every fault also raises false alarms, so you count both kinds of error and compare the methods on a measure you choose.",
+          "lead": "Mission D is about checking what automation and artificial intelligence decide and claim. Automation follows fixed rules a person wrote; an AI-assisted method learns or searches from data. When faults and normal noise overlap, a threshold low enough to catch every fault also raises false alarms, so you count both kinds of error and compare the methods on a measure you choose.",
           "cards": [
             {
               "title": "D1 · Catch the faulty sensor",
