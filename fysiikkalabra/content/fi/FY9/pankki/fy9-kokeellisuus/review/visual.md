@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: a0326e268a2f0f8e
+CONTENT-HASH: 96246f49a5eabd40
 
-Checked (fi, en, fi-easy): tiles fi-1 and the figure captures p-2, p-13 (fi 390 and 1280), p-17 (fi-easy), p-22 (en, fi-easy 1280). The supplied preview shows the figure rasters (webp) missing, so only the label overlays appear. I re-rendered all 8 figure tasks myself with site.css and the pics folder linked (fi opened in full; en and fi-easy captures re-made but only p-22/p-17 viewed). In the fi re-render the raster plus labels fit together (p-2 car/ruler, p-13 forces, p-14 circuit, p-17 ruler, p-22/p-28 graphs, p-23 points, p-24 plank); the unrendered `$...$` in my re-render was only because my crop had no KaTeX script, not a content defect. Read the JSON text of p-6, 7, 8, 10, 11, 18, 19, 21, 26, 28 and scanned all three files for plain-number units and decimal separators: no plain numbers with units; decimal comma in fi and fi-easy prose and solutions; en uses points.
+Round 2. Checked (fi, en, fi-easy): the supplied captures lack the figure rasters, so I re-rendered the preview HTML with site.css and the pics folder linked, at 390 px, for p-2, p-8, p-13, p-17 in all three languages. Opened fi p-2, p-8, p-13, p-17 (re-render), en p-8, fi-easy p-13 and p-17, and the supplied fi p-22 capture; read the JSON text of the rewritten p-15, 19, 21, 27 in fi and fi-easy. New fy1-3/pendulum-dots in p-8: five dots on a t (s) axis 12 ... 13, labelled, legible, matches the text range 12,2 s ... 12,9 s; en label equal. p-2 figure shows car, ruler, stopwatch, labels muutettava/mitattava/vakiona all legible. p-13 arrows and F, F_mu, N, G labels clear, F longer than F_mu as the task says. Numbers with units are LaTeX, decimal comma in fi and fi-easy, point in en.
 
 ## Blocking
 None.
 
 ## Polish
-- p-22 (all languages), figure fy3-3/extrapolation-points: the axis label "θ (°C)" is clipped at the right edge at 390 and 1280 px in the preview (also p-23, p-28 "t (s)"). Probably the preview lacking the site's SVG overflow handling; the real library must show the whole label.
-- All numeric tasks (fi, fi-easy): the preview prints "Oikea vastaus: 47.5 kPa" with a decimal point, while the solution has 47,5 kPa. The bank page must format the shown answer with the decimal comma in fi and fi-easy.
-- p-19 (fi, fi-easy, en): the unit is typeset as `\text{J/(kg} \cdot \text{K)}`, with the parenthesis split between `\text` groups. Write `\text{J/(kg}\cdot\text{K)}` as `\mathrm{J/(kg\cdot K)}` or `\text{J}/(\text{kg}\cdot\text{K})`. The same applies to the answer unit field "J/(kg·K)", which uses a middle dot instead of `\cdot`.
-- p-8 (fi): `\bar{x}` where the house notation uses `\overline`; check against NOTES.md §1.
-- p-2 (fi, en, fi-easy): the labels "muutettava: s / mitattava: t / vakiona: ..." in the figure sit in a text block, not in the glossary's phrasing "muutettava muuttuja"; consider the same terms as in the question for consistency.
+- p-19 (all languages): unit typeset as \text{J/(kg} \cdot \text{K)} (split parenthesis; also in the Järkevyys line); use \mathrm{J/(kg\cdot K)}. The unit field "J/(kg·K)" has a middle dot.
+- Numeric tasks (fi, fi-easy): preview shows "Oikea vastaus: 47.5 kPa" with a decimal point; the library must show the decimal comma.
+- p-22 (all): axis label "θ (°C)" is cut at the right edge in the preview (also p-23, p-28 "t (s)"); check in the real page.
+- p-15 (fi-easy) solution: "puuttuu useimmat näistä" should be "puuttuvat useimmat näistä".
+- p-8 (fi, en, fi-easy) solution: "12,2 s … 12,9 s" is set tight; use a spaced ellipsis or "12,2 s – 12,9 s".
