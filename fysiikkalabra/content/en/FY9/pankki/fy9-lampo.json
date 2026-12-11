@@ -1,0 +1,962 @@
+{
+  "v": 1,
+  "tehtavat": [
+    {
+      "id": "p-1",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 1,
+      "review": [
+        "fy3-3"
+      ],
+      "nimi": "Celsius to kelvin",
+      "kysymys": "The room temperature is $25\\,{}^\\circ\\text{C}$. Calculate the temperature in kelvins.",
+      "answer": 298.15,
+      "unit": "K",
+      "tolerance": 0.01,
+      "mistakes": [
+        {
+          "value": 25,
+          "feedback": "That is the Celsius value. Add $273.15$ to get kelvins."
+        },
+        {
+          "value": -248.15,
+          "feedback": "You subtracted $273.15$. Going from Celsius to kelvin you add."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** $\\theta = 25\\,{}^\\circ\\text{C}$; find $T$.",
+        "**Principle:** The zero of the kelvin scale is absolute zero, so $T = \\theta + 273.15$.",
+        "**Substitution:** $T = 25 + 273.15 = 298.15\\,\\text{K} \\approx 298\\,\\text{K}$.",
+        "**Reasonableness:** The kelvin value is about $273$ greater than the Celsius value."
+      ]
+    },
+    {
+      "id": "p-2",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 1,
+      "review": [
+        "fy3-3"
+      ],
+      "nimi": "Liquid nitrogen in Celsius",
+      "kysymys": "Liquid nitrogen has a temperature of $77\\,\\text{K}$. Calculate the temperature in degrees Celsius.",
+      "answer": -196.15,
+      "unit": "°C",
+      "tolerance": 0.01,
+      "mistakes": [
+        {
+          "value": 350.15,
+          "feedback": "You added $273.15$. Going from kelvin to Celsius you subtract."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** $T = 77\\,\\text{K}$; find $\\theta$.",
+        "**Principle:** $T = \\theta + 273.15$, so $\\theta = T - 273.15$.",
+        "**Substitution:** $\\theta = 77 - 273.15 = -196.15\\,{}^\\circ\\text{C} \\approx -196\\,{}^\\circ\\text{C}$.",
+        "**Reasonableness:** Nitrogen is a gas at room temperature, so its liquid must be very cold."
+      ]
+    },
+    {
+      "id": "p-3",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept"
+      ],
+      "min": 1,
+      "review": [
+        "fy3-3"
+      ],
+      "nimi": "Temperature change in kelvins",
+      "kysymys": "Water warms from $20\\,{}^\\circ\\text{C}$ to $60\\,{}^\\circ\\text{C}$. What is the temperature change $\\Delta T$ in kelvins?",
+      "choices": [
+        {
+          "text": "$313.15\\,\\text{K}$",
+          "feedback": "You added $273.15$ to the difference. The difference is the same on both scales."
+        },
+        {
+          "text": "$40\\,\\text{K}$",
+          "correct": true,
+          "feedback": "Correct. One degree Celsius equals one kelvin."
+        },
+        {
+          "text": "$80\\,\\text{K}$",
+          "feedback": "You added the temperatures. The change is final minus initial temperature."
+        },
+        {
+          "text": "$333.15\\,\\text{K}$",
+          "feedback": "That is the final temperature in kelvins, not the change."
+        }
+      ],
+      "ratkaisu": [
+        "**Principle:** One degree Celsius equals one kelvin, so a temperature difference is the same on both scales.",
+        "**Conclusion:** $\\Delta T = 60 - 20 = 40\\,\\text{K}$. No conversion is needed when only the change is calculated."
+      ]
+    },
+    {
+      "id": "p-4",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 2,
+      "review": [
+        "fy3-6"
+      ],
+      "nimi": "Heating water",
+      "kysymys": "There is $2.0\\,\\text{kg}$ of water. It warms from $20\\,{}^\\circ\\text{C}$ to $30\\,{}^\\circ\\text{C}$. The specific heat capacity of water is $4182\\,\\text{J/(kg}\\cdot\\text{K)}$. Calculate the heat transferred to the water in kilojoules.",
+      "answer": 83.64,
+      "unit": "kJ",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 250.9,
+          "feedback": "You used the final temperature $30\\,{}^\\circ\\text{C}$ instead of the change. $\\Delta T$ is final minus initial."
+        },
+        {
+          "value": 83640.0,
+          "feedback": "The result is in joules. The answer was asked in kilojoules."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** $m = 2.0\\,\\text{kg}$, $\\Delta T = 10\\,\\text{K}$, $c = 4182\\,\\text{J/(kg}\\cdot\\text{K)}$; find $Q$.",
+        "**Principle:** The phase does not change, so $Q = cm\\Delta T$.",
+        "**Substitution:** $Q = 4182 \\cdot 2.0 \\cdot 10\\,\\text{J} = 83640\\,\\text{J} \\approx 83.6\\,\\text{kJ}$.",
+        "**Reasonableness:** Warming $1\\,\\text{kg}$ of water by one degree takes about $4\\,\\text{kJ}$, so $2\\,\\text{kg}$ and ten degrees take about $80\\,\\text{kJ}$."
+      ]
+    },
+    {
+      "id": "p-5",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math",
+        "graph"
+      ],
+      "min": 2,
+      "review": [
+        "fy3-6"
+      ],
+      "figure": "fy3-6/c-bars",
+      "nimi": "Heat for aluminium from the chart",
+      "kysymys": "Read the specific heat capacity of aluminium from the chart. The aluminium piece has a mass of $0.50\\,\\text{kg}$ and its temperature rises by $10\\,\\text{K}$. Calculate the heat transferred to the piece in joules.",
+      "answer": 4500.0,
+      "unit": "J",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 20950.0,
+          "feedback": "You read the bar of water. The aluminium bar is the third from the top."
+        },
+        {
+          "value": 9000,
+          "feedback": "You forgot the mass. The heat is directly proportional to the mass."
+        }
+      ],
+      "ratkaisu": [
+        "**Reading the chart:** the bar of aluminium is at $c = 900\\,\\text{J/(kg}\\cdot\\text{K)}$.",
+        "**Given and asked:** $m = 0.50\\,\\text{kg}$, $\\Delta T = 10\\,\\text{K}$; find $Q$.",
+        "**Principle:** The phase does not change, so $Q = cm\\Delta T$.",
+        "**Substitution:** $Q = 900 \\cdot 0.50 \\cdot 10\\,\\text{J} = 4500\\,\\text{J}$.",
+        "**Reasonableness:** The $c$ of aluminium is a fifth of that of water, so the result is small compared with warming the same mass of water."
+      ]
+    },
+    {
+      "id": "p-6",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "graph"
+      ],
+      "min": 1,
+      "review": [
+        "fy3-6"
+      ],
+      "figure": "fy3-6/c-bars",
+      "nimi": "Which warms more",
+      "kysymys": "The same amount of heat is transferred to equal masses of water and copper. Which warms more? Read the specific heat capacities from the chart.",
+      "choices": [
+        {
+          "text": "Water, because its specific heat capacity is greater.",
+          "feedback": "A large $c$ means a lot of heat is needed to raise the temperature. Water warms less."
+        },
+        {
+          "text": "Copper, because its specific heat capacity is smaller.",
+          "correct": true,
+          "feedback": "Correct. A small $c$ means a small amount of heat raises the temperature a lot."
+        },
+        {
+          "text": "They warm equally, because the heat is the same.",
+          "feedback": "The temperature change also depends on the material: $\\Delta T = Q/(cm)$."
+        }
+      ],
+      "ratkaisu": [
+        "**Reading the chart:** water $c = 4190\\,\\text{J/(kg}\\cdot\\text{K)}$ and copper $c = 385\\,\\text{J/(kg}\\cdot\\text{K)}$.",
+        "**Principle:** $\\Delta T = \\dfrac{Q}{cm}$. When $Q$ and $m$ are equal, a smaller $c$ gives a larger temperature change.",
+        "**Conclusion:** The $c$ of copper is about $11$ times smaller, so copper warms about $11$ times as much."
+      ]
+    },
+    {
+      "id": "p-7",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "math"
+      ],
+      "min": 2,
+      "review": [
+        "fy3-6"
+      ],
+      "figure": "fy3-6/heating-line",
+      "nimi": "Heating time from the graph",
+      "kysymys": "In the graph a metal block is heated at constant power. How long does it take for the temperature to rise from the initial $20\\,{}^\\circ\\text{C}$ to $40\\,{}^\\circ\\text{C}$? Answer in seconds.",
+      "answer": 90.0,
+      "unit": "s",
+      "tolerance": 0.04,
+      "mistakes": [
+        {
+          "value": 180,
+          "feedback": "That is the time for the whole rise to $60\\,{}^\\circ\\text{C}$. Here the temperature rises only $20\\,\\text{K}$."
+        },
+        {
+          "value": 40,
+          "feedback": "You read the temperature, not the time. The time is read from the horizontal axis."
+        }
+      ],
+      "ratkaisu": [
+        "**Reading the graph:** the temperature rises along a line from $(0\\,\\text{s};\\ 20\\,{}^\\circ\\text{C})$ to $(180\\,\\text{s};\\ 60\\,{}^\\circ\\text{C})$.",
+        "**Principle:** The power is constant, so $Q = Pt = cm\\Delta T$ and $\\Delta T$ is directly proportional to time.",
+        "**Substitution:** $\\Delta T$ is $20\\,\\text{K}$, half of the whole rise of $40\\,\\text{K}$. The time is $\\dfrac{20}{40} \\cdot 180\\,\\text{s} = 90\\,\\text{s}$.",
+        "**Reasonableness:** Half of the temperature rise takes half of the time, and the point $(90\\,\\text{s};\\ 40\\,{}^\\circ\\text{C})$ is on the line."
+      ]
+    },
+    {
+      "id": "p-8",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "graph"
+      ],
+      "min": 2,
+      "review": [
+        "fy3-7"
+      ],
+      "figure": "fy3-7/melting-curve",
+      "nimi": "Energy used for melting",
+      "kysymys": "The graph shows the temperature of $0.60\\,\\text{kg}$ of ice as a function of the energy transferred during heating. How much energy is transferred while the temperature stays constant at $0\\,{}^\\circ\\text{C}$? Answer in kilojoules.",
+      "answer": 200,
+      "unit": "kJ",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 220,
+          "feedback": "That is the end point of the horizontal part. The energy during the part is end minus start."
+        },
+        {
+          "value": 20,
+          "feedback": "That is the energy for warming the ice to $0\\,{}^\\circ\\text{C}$, not for melting."
+        }
+      ],
+      "ratkaisu": [
+        "**Reading the graph:** the horizontal part starts at $20\\,\\text{kJ}$ and ends at $220\\,\\text{kJ}$.",
+        "**Principle:** The energy transferred during the horizontal part equals the length of that part on the axis.",
+        "**Substitution:** $Q = 220\\,\\text{kJ} - 20\\,\\text{kJ} = 200\\,\\text{kJ}$.",
+        "**Reasonableness:** Melting takes much more energy than warming the ice ($20\\,\\text{kJ}$), which fits the horizontal part being the longest part of the graph."
+      ]
+    },
+    {
+      "id": "p-9",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "graph"
+      ],
+      "min": 2,
+      "review": [
+        "fy3-7",
+        "fy3-5"
+      ],
+      "figure": "fy3-7/melting-curve",
+      "nimi": "The flat part of the graph",
+      "kysymys": "Energy is transferred to the ice in the graph all the time, but on the horizontal part the temperature does not rise. Where does the energy go?",
+      "choices": [
+        {
+          "text": "It disappears, because melting does not require energy.",
+          "feedback": "Energy does not vanish. It increases the internal energy even though the temperature does not rise."
+        },
+        {
+          "text": "It increases the kinetic energy of the ice particles, but the thermometer does not show it.",
+          "feedback": "If the kinetic energy increased, the temperature would rise. Temperature measures the kinetic energy."
+        },
+        {
+          "text": "It increases the interaction energy between the particles as the ice melts.",
+          "correct": true,
+          "feedback": "Correct. The structure breaks down, and internal energy grows without a rise in temperature."
+        }
+      ],
+      "ratkaisu": [
+        "**Principle:** Temperature describes the kinetic energy of the particles. Internal energy also includes the interaction energy between particles.",
+        "**Conclusion:** In melting, the energy transferred increases the interaction energy and breaks the structure of the ice, so the internal energy grows while the temperature stays constant."
+      ]
+    },
+    {
+      "id": "p-10",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 1,
+      "review": [
+        "fy3-7"
+      ],
+      "nimi": "Melting ice",
+      "kysymys": "There is $0.50\\,\\text{kg}$ of ice at its melting point $0\\,{}^\\circ\\text{C}$. The specific latent heat of fusion of ice is $333\\,\\text{kJ/kg}$. Calculate the heat needed to melt the ice, in kilojoules.",
+      "answer": 166.5,
+      "unit": "kJ",
+      "tolerance": 0.03,
+      "mistakes": [
+        {
+          "value": 166500,
+          "feedback": "The result is in joules. The answer was asked in kilojoules."
+        },
+        {
+          "value": 0.0015,
+          "feedback": "You divided the mass by the latent heat. The heat is $Q = sm$, a product."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** $m = 0.50\\,\\text{kg}$, $s = 333\\,\\text{kJ/kg}$; find $Q$.",
+        "**Principle:** The ice is already at its melting point and it melts, so $Q = sm$. The temperature does not change.",
+        "**Substitution:** $Q = 333\\,\\text{kJ/kg} \\cdot 0.50\\,\\text{kg} = 166.5\\,\\text{kJ} \\approx 170\\,\\text{kJ}$.",
+        "**Reasonableness:** Melting half a kilogram takes half of what a kilogram takes ($333\\,\\text{kJ}$)."
+      ]
+    },
+    {
+      "id": "p-11",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 1,
+      "review": [
+        "fy3-7"
+      ],
+      "nimi": "Vaporising water",
+      "kysymys": "There is $0.20\\,\\text{kg}$ of boiling water at $100\\,{}^\\circ\\text{C}$. The specific latent heat of vaporisation of water is $2260\\,\\text{kJ/kg}$. Calculate the heat needed to vaporise it, in kilojoules.",
+      "answer": 452.0,
+      "unit": "kJ",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 66.6,
+          "feedback": "You used the latent heat of fusion. For vaporising use the latent heat of vaporisation $r$."
+        },
+        {
+          "value": 452000,
+          "feedback": "The result is in joules. The answer was asked in kilojoules."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** $m = 0.20\\,\\text{kg}$, $r = 2260\\,\\text{kJ/kg}$; find $Q$.",
+        "**Principle:** The water is already at its boiling point and vaporises, so $Q = rm$.",
+        "**Substitution:** $Q = 2260\\,\\text{kJ/kg} \\cdot 0.20\\,\\text{kg} = 452\\,\\text{kJ}$.",
+        "**Reasonableness:** Vaporising takes about seven times as much energy as melting the same mass ($333\\,\\text{kJ/kg}$ vs. $2260\\,\\text{kJ/kg}$)."
+      ]
+    },
+    {
+      "id": "p-12",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept"
+      ],
+      "min": 1,
+      "review": [
+        "fy3-7"
+      ],
+      "nimi": "Temperature of boiling water",
+      "kysymys": "Water boils in a pot at atmospheric pressure, and heat keeps coming from the stove. What happens to the temperature of the water while it vaporises?",
+      "choices": [
+        {
+          "text": "It rises steadily, because heat keeps coming in.",
+          "feedback": "While boiling, the energy goes into the change of phase and the temperature does not rise."
+        },
+        {
+          "text": "It falls, because the vapour carries energy away.",
+          "feedback": "The temperature does not fall, because more heat keeps arriving. It stays constant."
+        },
+        {
+          "text": "It stays constant at about $100\\,{}^\\circ\\text{C}$.",
+          "correct": true,
+          "feedback": "Correct. The energy increases the interaction energy and the temperature stays constant."
+        }
+      ],
+      "ratkaisu": [
+        "**Principle:** In a change of phase the energy transferred increases the interaction energy of the particles, not their kinetic energy.",
+        "**Conclusion:** The temperature of pure water stays at about $100\\,{}^\\circ\\text{C}$ at constant pressure until all the water has vaporised."
+      ]
+    },
+    {
+      "id": "p-13",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "graph"
+      ],
+      "min": 2,
+      "review": [
+        "fy3-7"
+      ],
+      "figure": "fy3-7/micro-model",
+      "nimi": "Melting and vaporising",
+      "kysymys": "In the picture a substance melts into a liquid and vaporises into a gas. Why does vaporising the same mass need much more energy than melting it?",
+      "choices": [
+        {
+          "text": "The particles of the gas are heavier than those of the liquid.",
+          "feedback": "The mass of the particles does not change in a change of phase."
+        },
+        {
+          "text": "Vaporising always happens at a higher temperature, so the particles have to be heated more.",
+          "feedback": "The temperature stays constant during vaporising. The difference comes from the energy spent on breaking the bonding."
+        },
+        {
+          "text": "In vaporising the particles separate completely, and that needs more energy.",
+          "correct": true,
+          "feedback": "Correct. The interaction energy between the particles grows more in vaporising than in melting."
+        }
+      ],
+      "ratkaisu": [
+        "**Reading the picture:** in the liquid the particles are still in contact, in the gas they are far apart.",
+        "**Principle:** The transferred energy increases the interaction energy the more, the more of the bonding between the particles is broken.",
+        "**Conclusion:** In vaporising the particles separate completely, but in melting the bonding only loosens partly. Therefore $r > s$."
+      ]
+    },
+    {
+      "id": "p-14",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept"
+      ],
+      "min": 1,
+      "review": [
+        "fy3-12"
+      ],
+      "nimi": "The spoon handle heats up",
+      "kysymys": "A metal spoon is left in a hot soup, and the handle gradually warms up. By which mechanism does heat move along the spoon?",
+      "choices": [
+        {
+          "text": "By convection, because warm metal rises.",
+          "feedback": "Convection needs a flowing liquid or gas. Solid metal does not flow."
+        },
+        {
+          "text": "By radiation, because the spoon glows.",
+          "feedback": "The spoon does not glow, and the share of radiation here is negligible."
+        },
+        {
+          "text": "By conduction through the particles of the metal.",
+          "correct": true,
+          "feedback": "Correct. Heat travels through a solid by conduction."
+        }
+      ],
+      "ratkaisu": [
+        "**Principle:** In conduction heat moves within a material through collisions and interactions of particles, without the material itself moving.",
+        "**Conclusion:** In a solid spoon the material does not flow and radiation is not significant, so this is conduction."
+      ]
+    },
+    {
+      "id": "p-15",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "graph"
+      ],
+      "min": 1,
+      "review": [
+        "fy3-12"
+      ],
+      "nimi": "Heat transfer in a room",
+      "kysymys": "A heater on the floor warms the air next to it. The warm air rises towards the ceiling and cooler air sinks to take its place. Which mechanism of heat transfer plays the main part here?",
+      "choices": [
+        {
+          "text": "Conduction",
+          "feedback": "In conduction heat passes through matter without the matter itself moving. Here the air flows."
+        },
+        {
+          "text": "Convection",
+          "correct": true,
+          "feedback": "Correct. Warm air rises and carries heat with it."
+        },
+        {
+          "text": "Radiation",
+          "feedback": "In radiation heat travels as electromagnetic radiation, not as a flow of air."
+        }
+      ],
+      "ratkaisu": [
+        "**Situation:** the air warms next to the heater and rises, and cooler air sinks to take its place.",
+        "**Principle:** In convection a warm fluid flows and carries heat with it.",
+        "**Conclusion:** The air flow carries the heat, so the mechanism is convection."
+      ]
+    },
+    {
+      "id": "p-16",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "graph"
+      ],
+      "min": 1,
+      "review": [
+        "fy3-12"
+      ],
+      "figure": "fy3-12/opt-rad",
+      "nimi": "The warmth of a fire on the face",
+      "kysymys": "In the picture three straight arrows go from the fire to the face. How does the face receive heat, although there is only thin air between the fire and the face?",
+      "choices": [
+        {
+          "text": "By conduction along a chain of air particles.",
+          "feedback": "Air conducts heat poorly. The straight arrows show a different mechanism."
+        },
+        {
+          "text": "By convection, because air flows from the fire to the face.",
+          "feedback": "Convection would be shown by a curved air flow. Here the arrows are straight."
+        },
+        {
+          "text": "By radiation: the fire emits thermal radiation, which the face absorbs.",
+          "correct": true,
+          "feedback": "Correct. Radiation travels in straight lines and transfers energy to the face."
+        }
+      ],
+      "ratkaisu": [
+        "**Reading the picture:** the straight arrows go directly from the fire to the face, and the air is not marked as carrying the heat.",
+        "**Principle:** In radiation energy moves as electromagnetic radiation, which travels even without a material in between.",
+        "**Conclusion:** The straight arrows show thermal radiation, and the face warms as it absorbs it."
+      ]
+    },
+    {
+      "id": "p-17",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "graph"
+      ],
+      "min": 2,
+      "review": [
+        "fy3-8"
+      ],
+      "figure": "fy3-8/length-graph",
+      "nimi": "Change in length from the graph",
+      "kysymys": "The graph shows the change in length of a metal beam as a function of temperature. By how many millimetres has the beam lengthened when the temperature is $45\\,{}^\\circ\\text{C}$?",
+      "answer": 1.5,
+      "unit": "mm",
+      "tolerance": 0.05,
+      "mistakes": [
+        {
+          "value": 2.7,
+          "feedback": "You used the temperature $45\\,{}^\\circ\\text{C}$ instead of the temperature change. The change is measured from the initial $20\\,{}^\\circ\\text{C}$."
+        },
+        {
+          "value": 3.0,
+          "feedback": "That is the whole change at $70\\,{}^\\circ\\text{C}$, not at $45\\,{}^\\circ\\text{C}$."
+        }
+      ],
+      "ratkaisu": [
+        "**Reading the graph:** the points lie on a line from $(20\\,{}^\\circ\\text{C};\\ 0\\,\\text{mm})$ to $(70\\,{}^\\circ\\text{C};\\ 3.0\\,\\text{mm})$.",
+        "**Principle:** $\\Delta l = \\alpha l_0 \\Delta T$, so $\\Delta l$ is directly proportional to the temperature change $\\Delta T$, which is zero at $20\\,{}^\\circ\\text{C}$.",
+        "**Substitution:** $\\Delta T = 45 - 20 = 25\\,\\text{K}$, so $\\Delta l = \\dfrac{25}{50} \\cdot 3.0\\,\\text{mm} = 1.5\\,\\text{mm}$.",
+        "**Reasonableness:** $45\\,{}^\\circ\\text{C}$ is halfway between $20\\,{}^\\circ\\text{C}$ and $70\\,{}^\\circ\\text{C}$, so the change is half of the whole change."
+      ]
+    },
+    {
+      "id": "p-18",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 2,
+      "review": [
+        "fy3-8"
+      ],
+      "nimi": "Lengthening of a rail",
+      "kysymys": "A steel rail is $25\\,\\text{m}$ long and its temperature rises by $40\\,\\text{K}$. The coefficient of linear expansion of steel is $12 \\cdot 10^{-6}\\,\\text{1/K}$. Calculate the change in the length of the rail in millimetres.",
+      "answer": 12.0,
+      "unit": "mm",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 0.012,
+          "feedback": "The result is in metres. The answer was asked in millimetres."
+        },
+        {
+          "value": 25012.0,
+          "feedback": "You calculated the new length. The $\\Delta l$ asked for is the change only."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** $l_0 = 25\\,\\text{m}$, $\\Delta T = 40\\,\\text{K}$, $\\alpha = 12 \\cdot 10^{-6}\\,\\text{1/K}$; find $\\Delta l$.",
+        "**Principle:** The change in length of a solid is $\\Delta l = \\alpha l_0 \\Delta T$.",
+        "**Substitution:** $\\Delta l = 12 \\cdot 10^{-6}\\,\\text{1/K} \\cdot 25\\,\\text{m} \\cdot 40\\,\\text{K} = 0.012\\,\\text{m} = 12\\,\\text{mm}$.",
+        "**Reasonableness:** A rail of about $25\\,\\text{m}$ lengthens by about a centimetre between winter and summer, which explains the expansion gaps."
+      ]
+    },
+    {
+      "id": "p-19",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 4,
+      "review": [
+        "fy3-6"
+      ],
+      "nimi": "Electric kettle",
+      "kysymys": "An electric kettle has a power of $2000\\,\\text{W}$. It contains $1.2\\,\\text{kg}$ of water at $12\\,{}^\\circ\\text{C}$. How long does it take to heat the water to the boiling point $100\\,{}^\\circ\\text{C}$ when all the power goes into the water? $c = 4182\\,\\text{J/(kg}\\cdot\\text{K)}$. Answer in seconds.",
+      "answer": 220.8,
+      "unit": "s",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 250.9,
+          "feedback": "You used the final temperature $100\\,{}^\\circ\\text{C}$ instead of the change. The change is $100 - 12 = 88\\,\\text{K}$."
+        },
+        {
+          "value": 883238400.0,
+          "feedback": "You multiplied by the power. The time is the heat divided by the power."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** $P = 2000\\,\\text{W}$, $m = 1.2\\,\\text{kg}$, $\\Delta T = 100 - 12 = 88\\,\\text{K}$, $c = 4182\\,\\text{J/(kg}\\cdot\\text{K)}$; find $t$.",
+        "**Principle:** Energy is conserved: the energy $Pt$ given by the kettle equals the heat $cm\\Delta T$ received by the water. So $Pt = cm\\Delta T$ and $t = \\dfrac{cm\\Delta T}{P}$.",
+        "**Substitution:** $t = \\dfrac{4182 \\cdot 1.2 \\cdot 88}{2000}\\,\\text{s} = 221\\,\\text{s}$.",
+        "**Reasonableness:** The result is about $3.7\\,\\text{min}$, which fits experience: a litre of water boils in a kettle in a few minutes."
+      ]
+    },
+    {
+      "id": "p-20",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 4,
+      "review": [
+        "fy3-6"
+      ],
+      "nimi": "Specific heat capacity of a metal",
+      "kysymys": "A metal piece has a mass of $0.40\\,\\text{kg}$. When $7.2\\,\\text{kJ}$ of heat is transferred to it, its temperature rises by $20\\,\\text{K}$. Calculate the specific heat capacity of the metal in $\\text{J/(kg}\\cdot\\text{K)}$.",
+      "answer": 900.0,
+      "unit": "J/(kg·K)",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 18000.0,
+          "feedback": "You forgot the temperature change. Divide the heat by $\\Delta T$ as well."
+        },
+        {
+          "value": 0.9,
+          "feedback": "You used the heat in kilojoules. In $\\text{J/(kg}\\cdot\\text{K)}$ the heat is in joules."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** $m = 0.40\\,\\text{kg}$, $Q = 7.2\\,\\text{kJ} = 7200\\,\\text{J}$, $\\Delta T = 20\\,\\text{K}$; find $c$.",
+        "**Principle:** The phase does not change, so $Q = cm\\Delta T$. Solving gives $c = \\dfrac{Q}{m\\Delta T}$.",
+        "**Substitution:** $c = \\dfrac{7200\\,\\text{J}}{0.40\\,\\text{kg} \\cdot 20\\,\\text{K}} = 900\\,\\text{J/(kg}\\cdot\\text{K)}$.",
+        "**Reasonableness:** $900\\,\\text{J/(kg}\\cdot\\text{K)}$ is of the order of aluminium ($896\\,\\text{J/(kg}\\cdot\\text{K)}$) and smaller than that of water."
+      ]
+    },
+    {
+      "id": "p-21",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 5,
+      "review": [
+        "fy3-7",
+        "fy3-6"
+      ],
+      "nimi": "Ice to warm water",
+      "kysymys": "There is $0.25\\,\\text{kg}$ of ice at $0\\,{}^\\circ\\text{C}$. It is melted and the resulting water is heated to $20\\,{}^\\circ\\text{C}$. Calculate the total heat needed in kilojoules. $s = 333\\,\\text{kJ/kg}$, $c = 4182\\,\\text{J/(kg}\\cdot\\text{K)}$.",
+      "answer": 104.16,
+      "unit": "kJ",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 83.25,
+          "feedback": "You calculated only the melting. Warming the meltwater to $20\\,{}^\\circ\\text{C}$ needs additional heat."
+        },
+        {
+          "value": 20.91,
+          "feedback": "You calculated only the warming of the water. Melting the ice needs additional heat $sm$."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** $m = 0.25\\,\\text{kg}$, $\\Delta T = 20\\,\\text{K}$, $s = 333\\,\\text{kJ/kg}$, $c = 4182\\,\\text{J/(kg}\\cdot\\text{K)}$; find the total heat $Q$.",
+        "**Principle:** The process has two stages. First the phase changes without a temperature change ($Q_1 = sm$), then the water warms ($Q_2 = cm\\Delta T$). The total heat is $Q = Q_1 + Q_2$.",
+        "**Substitution:** $Q_1 = 333 \\cdot 0.25\\,\\text{kJ} = 83.25\\,\\text{kJ}$ and $Q_2 = 4182 \\cdot 0.25 \\cdot 20\\,\\text{J} = 20.91\\,\\text{kJ}$. In total $Q = 104.2\\,\\text{kJ} \\approx 104\\,\\text{kJ}$.",
+        "**Reasonableness:** Melting takes most of the energy, as it should: melting alone takes about four fifths of the result."
+      ]
+    },
+    {
+      "id": "p-22",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "math"
+      ],
+      "min": 5,
+      "review": [
+        "fy3-14"
+      ],
+      "figure": "fy3-14/energy-bars",
+      "nimi": "How much ice melts",
+      "kysymys": "The picture shows the heat the water gives out when cooling to $0\\,{}^\\circ\\text{C}$ and the heat needed to warm the ice to $0\\,{}^\\circ\\text{C}$. The rest of the heat given out by the water melts ice. How many grams of ice melt? $s = 333\\,\\text{kJ/kg}$.",
+      "answer": 60.06,
+      "unit": "g",
+      "tolerance": 0.03,
+      "mistakes": [
+        {
+          "value": 75.1,
+          "feedback": "You forgot to subtract the heat $5\\,\\text{kJ}$ used to warm the ice. It is used before melting."
+        },
+        {
+          "value": 0.0601,
+          "feedback": "The result is in kilograms. The answer was asked in grams."
+        }
+      ],
+      "ratkaisu": [
+        "**Reading the chart:** the water gives out $25\\,\\text{kJ}$ and warming the ice to $0\\,{}^\\circ\\text{C}$ takes $5\\,\\text{kJ}$.",
+        "**Principle:** In an insulated container $Q_\\text{given} = Q_\\text{received}$. The received heat is $Q_\\text{warm} + sm$, so $m = \\dfrac{Q_\\text{given} - Q_\\text{warm}}{s}$.",
+        "**Substitution:** $m = \\dfrac{25\\,\\text{kJ} - 5\\,\\text{kJ}}{333\\,\\text{kJ/kg}} = 0.0601\\,\\text{kg} \\approx 60\\,\\text{g}$.",
+        "**Reasonableness:** The mass of melted ice is only a small part of a kilogram, and the $20\\,\\text{kJ}$ used for melting is well below the $333\\,\\text{kJ}$ that would melt a whole kilogram."
+      ]
+    },
+    {
+      "id": "p-23",
+      "tier": 2,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "graph"
+      ],
+      "min": 3,
+      "review": [
+        "fy3-14"
+      ],
+      "figure": "fy3-14/energy-bars",
+      "nimi": "Does all the ice melt",
+      "kysymys": "In the picture the water can give out at most $25\\,\\text{kJ}$. Warming the ice to $0\\,{}^\\circ\\text{C}$ takes $5\\,\\text{kJ}$ and melting all the ice takes $60\\,\\text{kJ}$. What is the final temperature and what is in the container?",
+      "choices": [
+        {
+          "text": "All the ice melts, and the final temperature is above $0\\,{}^\\circ\\text{C}$.",
+          "feedback": "The water gives out only $25\\,\\text{kJ}$, but melting everything needs $60\\,\\text{kJ}$. Not all the ice melts."
+        },
+        {
+          "text": "Ice remains, and the final temperature is below $0\\,{}^\\circ\\text{C}$.",
+          "feedback": "There is enough heat to warm the ice to $0\\,{}^\\circ\\text{C}$. When ice and water are together, the temperature is exactly $0\\,{}^\\circ\\text{C}$."
+        },
+        {
+          "text": "Ice remains, and the final temperature is $0\\,{}^\\circ\\text{C}$.",
+          "correct": true,
+          "feedback": "Correct. The heat given out by the water does not suffice to melt all the ice."
+        }
+      ],
+      "ratkaisu": [
+        "**Reading the chart:** the water gives out $25\\,\\text{kJ}$, warming the ice takes $5\\,\\text{kJ}$ and melting all the ice takes $60\\,\\text{kJ}$.",
+        "**Principle:** Compare whether the heat given out by the water suffices to warm and melt the ice. If not, ice remains and the temperature of the ice-water mixture is exactly $0\\,{}^\\circ\\text{C}$.",
+        "**Conclusion:** After warming the ice, $25 - 5 = 20\\,\\text{kJ}$ remains, which is less than the heat needed for melting. Some ice remains and the temperature is $0\\,{}^\\circ\\text{C}$."
+      ]
+    },
+    {
+      "id": "p-24",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 4,
+      "review": [
+        "fy3-14",
+        "fy3-6"
+      ],
+      "nimi": "Mixing two amounts of water",
+      "kysymys": "In an insulated container $0.20\\,\\text{kg}$ of water at $60\\,{}^\\circ\\text{C}$ and $0.30\\,\\text{kg}$ of water at $20\\,{}^\\circ\\text{C}$ are mixed. Calculate the temperature of the mixture at thermal equilibrium.",
+      "answer": 36.0,
+      "unit": "°C",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 40,
+          "feedback": "That is the mean of the temperatures. The masses differ, so the final temperature is weighted by the larger mass."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** $m_1 = 0.20\\,\\text{kg}$, $T_1 = 60\\,{}^\\circ\\text{C}$, $m_2 = 0.30\\,\\text{kg}$, $T_2 = 20\\,{}^\\circ\\text{C}$; find the final temperature $T$.",
+        "**Principle:** In an insulated container $Q_\\text{given} = Q_\\text{received}$. The hot water gives out $cm_1(T_1 - T)$ and the cold water receives $cm_2(T - T_2)$.",
+        "**Solving symbolically:** $cm_1(T_1 - T) = cm_2(T - T_2)$. The $c$ of water cancels, and $T = \\dfrac{m_1T_1 + m_2T_2}{m_1 + m_2}$.",
+        "**Substitution:** $T = \\dfrac{0.20 \\cdot 60 + 0.30 \\cdot 20}{0.20 + 0.30}\\,{}^\\circ\\text{C} = 36\\,{}^\\circ\\text{C}$.",
+        "**Reasonableness:** The temperature lies between the initial temperatures and closer to that of the cold water, because there is more cold water."
+      ]
+    },
+    {
+      "id": "p-25",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "math",
+        "transfer"
+      ],
+      "min": 6,
+      "review": [
+        "fy3-14",
+        "fy3-6"
+      ],
+      "nimi": "Hot metal into water",
+      "kysymys": "An aluminium piece with a mass of $0.10\\,\\text{kg}$ and a temperature of $80\\,{}^\\circ\\text{C}$ is dropped into an insulated container with $0.50\\,\\text{kg}$ of water at $20\\,{}^\\circ\\text{C}$. Calculate the final temperature. $c_\\text{Al} = 896\\,\\text{J/(kg}\\cdot\\text{K)}$, $c_\\text{water} = 4182\\,\\text{J/(kg}\\cdot\\text{K)}$. Neglect the heat capacity of the container.",
+      "answer": 22.47,
+      "unit": "°C",
+      "tolerance": 0.03,
+      "mistakes": [
+        {
+          "value": 50,
+          "feedback": "That is the mean of the temperatures. At thermal equilibrium the masses and specific heat capacities matter."
+        },
+        {
+          "value": 30.0,
+          "feedback": "You ignored the specific heat capacities. The $c$ of aluminium and water differ."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** $m_\\text{Al} = 0.10\\,\\text{kg}$, $T_\\text{Al} = 80\\,{}^\\circ\\text{C}$, $m_\\text{w} = 0.50\\,\\text{kg}$, $T_\\text{w} = 20\\,{}^\\circ\\text{C}$; find $T$.",
+        "**Principle:** In an insulated container $Q_\\text{given} = Q_\\text{received}$: aluminium gives out $c_\\text{Al}m_\\text{Al}(T_\\text{Al} - T)$ and water receives $c_\\text{w}m_\\text{w}(T - T_\\text{w})$. Neither changes phase.",
+        "**Solving symbolically:** $T = \\dfrac{c_\\text{Al}m_\\text{Al}T_\\text{Al} + c_\\text{w}m_\\text{w}T_\\text{w}}{c_\\text{Al}m_\\text{Al} + c_\\text{w}m_\\text{w}}$.",
+        "**Substitution:** $T = \\dfrac{896 \\cdot 0.10 \\cdot 80 + 4182 \\cdot 0.50 \\cdot 20}{896 \\cdot 0.10 + 4182 \\cdot 0.50}\\,{}^\\circ\\text{C} = 22.5\\,{}^\\circ\\text{C} \\approx 22\\,{}^\\circ\\text{C}$.",
+        "**Reasonableness:** There is five times as much water and its $c$ is larger, so the final temperature is only slightly above the initial temperature of the water."
+      ]
+    },
+    {
+      "id": "p-26",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "math"
+      ],
+      "min": 5,
+      "review": [
+        "fy3-8"
+      ],
+      "figure": "fy3-8/length-graph",
+      "nimi": "Coefficient from the graph",
+      "kysymys": "The graph shows the change in length of a metal beam as a function of temperature. The original length of the beam is $2.5\\,\\text{m}$. Calculate the coefficient of linear expansion $\\alpha$ of the beam's material from the end points of the graph.",
+      "answer": 2.4e-05,
+      "unit": "1/K",
+      "tolerance": 0.03,
+      "mistakes": [
+        {
+          "value": 0.024,
+          "feedback": "You did not convert millimetres to metres. The lengths must be in the same unit."
+        },
+        {
+          "value": 1.7142857142857142e-05,
+          "feedback": "You used the temperature $70\\,{}^\\circ\\text{C}$ instead of the temperature change. The change is $70 - 20 = 50\\,\\text{K}$."
+        }
+      ],
+      "ratkaisu": [
+        "**Reading the graph:** the start point is $(20\\,{}^\\circ\\text{C};\\ 0\\,\\text{mm})$ and the end point $(70\\,{}^\\circ\\text{C};\\ 3.0\\,\\text{mm})$, so $\\Delta T = 50\\,\\text{K}$ and $\\Delta l = 3.0\\,\\text{mm}$.",
+        "**Principle:** The change in length is $\\Delta l = \\alpha l_0 \\Delta T$, so $\\alpha = \\dfrac{\\Delta l}{l_0 \\Delta T}$.",
+        "**Conversion:** $\\Delta l = 3.0\\,\\text{mm} = 3.0 \\cdot 10^{-3}\\,\\text{m}$.",
+        "**Substitution:** $\\alpha = \\dfrac{3.0 \\cdot 10^{-3}\\,\\text{m}}{2.5\\,\\text{m} \\cdot 50\\,\\text{K}} = 24 \\cdot 10^{-6}\\,\\text{1/K} = 2.4 \\cdot 10^{-5}\\,\\text{1/K}$.",
+        "**Reasonableness:** The result is of a typical size for metals, for example steel has $\\alpha = 12 \\cdot 10^{-6}\\,\\text{1/K}$ and aluminium about twice that."
+      ]
+    },
+    {
+      "id": "p-27",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 4,
+      "review": [
+        "fy3-12"
+      ],
+      "nimi": "Heat leaking through a wall",
+      "kysymys": "A house wall has a U-value of $0.20\\,\\text{W/(m}^2\\cdot\\text{K)}$ and an area of $15\\,\\text{m}^2$. It is $21\\,{}^\\circ\\text{C}$ inside and $-9\\,{}^\\circ\\text{C}$ outside. Calculate the thermal power conducted through the wall.",
+      "answer": 90.0,
+      "unit": "W",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 63.0,
+          "feedback": "You used only the indoor temperature as the difference. The outdoor temperature is $-9\\,{}^\\circ\\text{C}$, so the difference is $21 - (-9) = 30\\,\\text{K}$."
+        },
+        {
+          "value": 36.0,
+          "feedback": "You calculated $21 + (-9)$. The temperature difference is $21 - (-9) = 30\\,\\text{K}$."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** $U = 0.20\\,\\text{W/(m}^2\\cdot\\text{K)}$, $A = 15\\,\\text{m}^2$, $\\Delta T = 21 - (-9) = 30\\,\\text{K}$; find $P$.",
+        "**Principle:** The power conducted through a building element is $P = UA\\Delta T$, where $\\Delta T$ is the temperature difference across the wall.",
+        "**Substitution:** $P = 0.20 \\cdot 15 \\cdot 30\\,\\text{W} = 90\\,\\text{W}$.",
+        "**Reasonableness:** The power equals that of one bright old-style bulb, which suits a well insulated wall."
+      ]
+    },
+    {
+      "id": "p-28",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "math",
+        "transfer"
+      ],
+      "min": 6,
+      "review": [
+        "fy3-7",
+        "fy3-16"
+      ],
+      "nimi": "Sauna water to steam",
+      "kysymys": "$0.050\\,\\text{kg}$ of water at $20\\,{}^\\circ\\text{C}$ is thrown on hot sauna stones. The water warms to its boiling point and vaporises completely. Calculate the total heat transferred to the water in kilojoules. $c = 4182\\,\\text{J/(kg}\\cdot\\text{K)}$, $r = 2260\\,\\text{kJ/kg}$.",
+      "answer": 129.73,
+      "unit": "kJ",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 113.0,
+          "feedback": "You calculated only the vaporising. The water first has to be warmed from $20\\,{}^\\circ\\text{C}$ to $100\\,{}^\\circ\\text{C}$."
+        },
+        {
+          "value": 16.73,
+          "feedback": "You calculated only the warming. The water also vaporises, which needs the heat $rm$."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** $m = 0.050\\,\\text{kg}$, $\\Delta T = 100 - 20 = 80\\,\\text{K}$, $c = 4182\\,\\text{J/(kg}\\cdot\\text{K)}$, $r = 2260\\,\\text{kJ/kg}$; find $Q$.",
+        "**Principle:** The process has two stages: warming $Q_1 = cm\\Delta T$ and vaporising $Q_2 = rm$. The total heat is $Q = Q_1 + Q_2$.",
+        "**Substitution:** $Q_1 = 4182 \\cdot 0.050 \\cdot 80\\,\\text{J} = 16.73\\,\\text{kJ}$ and $Q_2 = 2260 \\cdot 0.050\\,\\text{kJ} = 113\\,\\text{kJ}$. In total $Q = 129.7\\,\\text{kJ} \\approx 130\\,\\text{kJ}$.",
+        "**Reasonableness:** Vaporising takes most of the energy. That is why the water takes a lot of energy from the stones and they cool quickly."
+      ]
+    }
+  ]
+}
