@@ -27,7 +27,7 @@ arg = opt("--dir", "site" if (ROOT / "site" / "TSC.html").exists() else "preview
 OUT = ROOT / arg
 WIDTHS = [int(x) for x in opt("--widths", "360,390,412,600,768,1024,1280,1440").split(",")]
 d = jaksot.load("transatlantic")
-files = [p["file"] for p in d["pages"]] + [v["file"] for v in jaksot.lessons(d).values() if v["status"] != "planned"]
+files = list(dict.fromkeys([p["file"] for p in d["pages"]] + [v["file"] for v in jaksot.lessons(d).values() if v["status"] != "planned"]))
 if opt("--pages"): files = opt("--pages").split(",")
 elif "--quick" in args: files = files[:5] + ["transatlantic-lesson-1.html", "transatlantic-lesson-16.html"]
 LCP_LIMIT_MS, CLS_LIMIT = 2500, 0.1
