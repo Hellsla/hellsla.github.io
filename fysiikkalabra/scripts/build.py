@@ -26,7 +26,7 @@ it), and the pictures the text refers to (pics/<course>/<file>, shared/pics/<fil
 output folder, so every reference is relative and works on GitHub Pages under any base path. FY3's simulations
 stay in their lesson folders and keep their <id>-sim.js URLs.
 """
-import needs, hashlib, json, os, sys, re, shutil, pathlib, atexit, html as _h, markdown
+import needs, fnmatch, hashlib, json, os, sys, re, shutil, pathlib, atexit, html as _h, markdown
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); from reviews import status as review_status, published_exercises, WorkTree
 import rutiini_sivu, koetila, kaavahakemisto, simulaatiogalleria, media_tips, ahjo, answers_shown, figsize, jaksot, kaavat, kilparobo, lumatutor, assigned, booklets, korjaukset, cardgrid, concept_cards, courses, fbdspec, figcat, guides, i18n, inquiry, investigations, local_courses, mathlayout, mixer, module_icons, practice, luvut, reading_tips, stopthink, subpart, svgids, units, tablefit, valmentaja
 from i18n import t as T
@@ -1941,8 +1941,14 @@ def share_meta(html, rel):
     lang = "en" if re.search(r'<html[^>]*\blang="en"', html[:400]) else "fi"
     site = json.loads((ROOT / "lang" / (("fi-easy" if rel.parts[0] == "fi-easy" else lang) + ".json")).read_text())["site"]
     img = f'{BASE_URL}brand/ruukkilabra-jakokuva-{lang}.png'
+    alt = site["name"] + ": " + site["home_title"]
+    for _c in local_courses.load().values():   # a course's own share image, alt text and og:locale (local-courses.json "share", work queue 75.S1)
+        _s = _c.get("share")
+        if _s and rel.parent == pathlib.Path(".") and any(fnmatch.fnmatch(rel.name, g) for g in _s["pages"]):
+            img, alt = f'{BASE_URL}brand/{_s["image"]}', _s["alt"]
+            html = re.sub(r'(<meta property="og:locale" content=")[^"]*"', rf'\g<1>{_s["locale"]}"', html, count=1)
     tags = (f'\n<meta property="og:image" content="{img}">\n<meta property="og:image:type" content="image/png">\n<meta property="og:image:width" content="1200">\n'
-            f'<meta property="og:image:height" content="630">\n<meta property="og:image:alt" content="{esc(site["name"] + ": " + site["home_title"])}">\n<meta name="twitter:card" content="summary_large_image">')
+            f'<meta property="og:image:height" content="630">\n<meta property="og:image:alt" content="{esc(alt)}">\n<meta name="twitter:card" content="summary_large_image">')
     html = html.replace(m.group(0), m.group(0) + tags, 1)
     if rel.name == "index.html":
         short = m.group(1)[:-len("index.html")]

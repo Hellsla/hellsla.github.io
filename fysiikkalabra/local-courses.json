@@ -522,6 +522,7 @@
     "language": "en",
     "theme": "kiviruukki",
     "kind_note": false,
+    "share": {"image": "tsc-jakokuva.png", "alt": "Illustration: a rocket flies along a dotted orbit above a large pink planet against a dark blue sky.", "locale": "en_US", "pages": ["TSC.html", "transatlantic-*.html"]},
     "description": "Transatlantic Space Camp is a space course taught in English. You try out physics in real experiments, build and test a prototype of your own, and write for a science and science-fiction magazine, all together with students in Florida, USA."
   },
   "AHJO1": {"title": "Ahjo 1", "subtitle": "3D-mallinnuksen, 3D-tulostuksen, elektroniikan ja robotiikan perusteet.", "school": "Kiviruukin lukio", "status": "planning", "description": "Ahjo 1 -opintojaksolla opiskellaan 3D-mallinnuksen, 3D-tulostuksen, elektroniikan ja robotiikan perusteita.", "theme": "kiviruukki", "kind_note": false},
