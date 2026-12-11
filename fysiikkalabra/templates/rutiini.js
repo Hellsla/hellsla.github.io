@@ -1,0 +1,135 @@
+/* Randomised routine exercises (work queue 46.2, PR 2; plan docs/audits/2026-12-04-satunnaistetut-harjoitukset-suunnitelma.md parts 5-7).
+   The page carries one card per template, the instance table the generator made (scripts/rutiini.py; the answer is computed there and only
+   there) and the texts of the language (<script id="rutiini-data">). This script draws a row from a shuffled bag (no repeat until the bag is
+   empty), writes the task from the language's text with the numbers formatted for the language, and checks the typed answer with the
+   one rule of every other task (virhe.js: window.flJudge, window.flParse, window.flMistake). Feedback order: right; the instance's own error value
+   (the template's feedback); the general rules of virhe.js; "Lähellä". The solution opens after the first check (Yritä ensin; ?ratkaisut=1 opens it).
+   Nothing is sent anywhere. Kept on this device in one key ruukkilabra:<course>-rutiinit: { v: 1, t: { <template>: { n, ok, viimeiset: [0|1 x 20] } } }
+   (counts only: no answer, no instance, no time); the page works without storage. window.flRutiini.format is the one number formatter
+   (golden strings in scripts/test_rutiini_selain.py). */
+(() => {
+  const node = document.getElementById('rutiini-data');
+  const SEP = { fi: '{,}', 'fi-easy': '{,}', en: '.' };
+  const fmt = (s, lang) => {   // "1.39" -> "1{,}39"; "0.00250" -> "0{,}00250"; "25000" -> "25\,000"; "1.5e4" -> "1{,}5\cdot10^{4}"
+    const m = /^(-?)(\d+)(?:\.(\d+))?(?:[eE]([+-]?\d+))?$/.exec(String(s).trim());
+    if (!m) return String(s);
+    const sep = SEP[lang] || SEP.fi;
+    const ip = m[2].length >= 5 ? m[2].replace(/\B(?=(\d{3})+(?!\d))/g, '\\,') : m[2];
+    return (m[1] ? '-' : '') + ip + (m[3] !== undefined ? sep + m[3] : '') + (m[4] !== undefined ? '\\cdot10^{' + Number(m[4]) + '}' : '');
+  };
+  const stepOf = (s) => {   // one unit of the last shown digit
+    const m = /^-?\d+(?:\.(\d+))?(?:[eE]([+-]?\d+))?$/.exec(String(s).trim());
+    return m ? Math.pow(10, (m[2] ? Number(m[2]) : 0) - (m[1] ? m[1].length : 0)) : 0;
+  };
+  const unitTex = (u) => ('\\text{' + String(u).replace(/\^(-?\d+)/g, '}^{$1}\\text{').replace(/\*/g, '}\\cdot\\text{') + '}').replace(/\\text\{\}/g, '');
+  const digits = (text) => {   // the significant digits the student wrote, or 0 when the reading is ambiguous (a whole number ending in zeros)
+    let t = String(text).trim().replace(/[   \s]/g, '').replace(/^[^\d+\-.,]*=/, '');
+    t = t.replace(/(?:[eE]|[·⋅×x*]10\^?|\\cdot10\^?).*$/, '').replace(/^[+-]/, '').replace(',', '.');
+    const m = /^(\d*)\.?(\d*)/.exec(t);
+    if (!m || !(m[1] + m[2])) return 0;
+    const all = (m[1] + m[2]).replace(/^0+/, '');
+    if (!all) return 0;
+    if (t.includes('.')) return all.length;
+    return /0$/.test(all) ? 0 : all.length;
+  };
+  window.flRutiini = { format: fmt, step: stepOf, unit: unitTex, digits };
+  if (!node) return;
+  let D;
+  try { D = JSON.parse(node.textContent); } catch (e) { return; }
+  const T = D.t, J = D.js || {};
+  const say = (s, v) => String(s).replace(/\{\{(\w+)\}\}/g, (m, n) => (v && n in v ? String(v[n]) : m));
+  const typeset = (el) => { if (window.renderMathInElement) window.renderMathInElement(el, { delimiters: [{ left: '$', right: '$', display: false }], throwOnError: false }); };
+  const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  const rich = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+  const OPEN = /(?:^|[?&])ratkaisut=1(?:&|$)/.test(location.search);
+
+  // ---- the counters (decision 6) ----
+  const read = () => { try { const v = JSON.parse(localStorage.getItem(D.key)); return v && v.v === 1 && v.t && typeof v.t === 'object' ? v : { v: 1, t: {} }; } catch (e) { return { v: 1, t: {} }; } };
+  const write = (v) => { try { if (Object.keys(v.t).length) localStorage.setItem(D.key, JSON.stringify(v)); else localStorage.removeItem(D.key); } catch (e) { /* no storage: the page works without */ } };
+  const record = (id, first) => {
+    const all = read(), c = all.t[id] || { n: 0, ok: 0, viimeiset: [] };
+    c.n += 1; c.ok += first ? 1 : 0; c.viimeiset = c.viimeiset.concat(first ? 1 : 0).slice(-D.keep);
+    all.t[id] = c; write(all);
+  };
+  const clearBtn = document.getElementById('rutiini-tyhjenna');
+  const showClear = () => { if (!clearBtn) return; let has = false; try { has = localStorage.getItem(D.key) !== null; } catch (e) { has = false; } clearBtn.parentElement.hidden = !has; };
+
+  // ---- a card ----
+  const cards = [...document.querySelectorAll('.rutiini-kortti')];
+  const draws = [];
+  const shuffle = (a) => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  cards.forEach((card) => {
+    const C = D.cards.find((x) => x.id === card.dataset.id);
+    if (!C) return;
+    const host = card.querySelector('.rutiini-tehtava'), bags = {};
+    const pick = () => {
+      const total = C.varianttia.reduce((s, v) => s + v.paino, 0);
+      let r = Math.random() * total, v = C.varianttia[0];
+      for (const x of C.varianttia) { if (r < x.paino) { v = x; break; } r -= x.paino; }
+      if (!bags[v.id] || !bags[v.id].length) bags[v.id] = shuffle(v.rivit.map((_, i) => i));
+      return { v, row: v.rivit[bags[v.id].pop()] };
+    };
+    const counter = card.querySelector('.rutiini-laskuri') || Object.assign(document.createElement('p'), { className: 'rutiini-laskuri' });
+    const drawCounter = () => {
+      const c = read().t[C.id], l = c ? c.viimeiset : [];
+      counter.hidden = !l.length;
+      if (l.length) counter.textContent = say(T.counter, { ok: l.reduce((a, b) => a + b, 0), n: l.length });
+    };
+    const task = () => {
+      const { v, row } = pick(), [ctx, vals, ans, sn, errs] = row, tx = (C.tekstit[v.id] || {});
+      const fill = (s) => say(s, Object.assign({}, Object.fromEntries(Object.entries(vals).map(([k, x]) => [k, fmt(x, D.lang)])), { a: fmt(ans, D.lang), sn }));
+      const sit = typeof tx.tilanne === 'string' ? tx.tilanne : (tx.tilanne[ctx] || tx.tilanne['*'] || '');
+      host.textContent = '';
+      const q = document.createElement('div'); q.className = 'rutiini-teksti'; q.tabIndex = -1;
+      q.innerHTML = '<p>' + rich(fill(sit)) + '</p><p class="rutiini-kysymys">' + rich(fill(tx.kysymys || '')) + '</p>';
+      const qid = card.dataset.id + '-q'; q.id = qid;
+      const exact = v.tarkistus === 'tarka' || v.tarkistus === 'tarkka';
+      const form = document.createElement('form');
+      form.className = 'check'; form.noValidate = true;
+      form.innerHTML = '<input type="text" inputmode="decimal" autocomplete="off" enterkeyhint="done" placeholder="?" aria-describedby="' + qid + '">'
+        + '<span class="unit">$' + unitTex(v.yksikko) + '$</span><button type="submit"></button><output aria-live="polite"></output>';
+      form.querySelector('button').textContent = T.check;
+      form.querySelector('input').setAttribute('aria-label', say(T.check));
+      const input = form.querySelector('input'), out = form.querySelector('output');
+      const sol = document.createElement('details'); sol.className = 'solution'; sol.hidden = !OPEN;
+      sol.innerHTML = '<summary>' + esc(T.solution) + '</summary><div class="steps">' + (tx.ratkaisu || []).map((p) => '<p>' + rich(fill(p)) + '</p>').join('') + '</div>';
+      const again = document.createElement('button'); again.type = 'button'; again.className = 'rutiini-uusi'; again.textContent = T.new;
+      host.append(q, form, sol, again, counter);
+      typeset(host);
+      drawCounter();
+      const A = Number(ans), step = stepOf(ans), tol = exact ? 0 : 0.02;
+      Object.assign(form.dataset, { answer: ans, tol: String(tol), unit: v.yksikko, step: String(step) });   // as every other number task's form (the test reads them)
+      if (exact) form.dataset.exact = '1';
+      const mist = errs.map(([id, a]) => ({ id, value: Number(a), step: stepOf(a) }));
+      let tries = 0;
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const j = window.flJudge(input.value, A, tol, v.yksikko, step, exact);
+        if (!j) { out.textContent = J.check_number; out.dataset.state = 'hint'; return; }
+        tries += 1;
+        let text = '';
+        if (j.state === 'ok') {
+          text = J.correct; form.classList.add('is-ok'); input.setAttribute('aria-invalid', 'false');
+          if (tx.sn_huomautus && digits(input.value) && digits(input.value) !== sn) text = say(T.sn_note, { n: sn });
+        } else if (j.state === 'close') { text = J.check_near; input.setAttribute('aria-invalid', 'false'); }
+        else {
+          input.setAttribute('aria-invalid', 'true');
+          const m = mist.find((x) => Math.abs(j.value - x.value) <= Math.max(0.02 * Math.abs(x.value), x.step / 2));
+          if (m && C.virheet[m.id]) text = C.virheet[m.id];
+          else if (j.mistake) text = J['check_mistake_' + j.mistake];
+          else if (Math.abs(j.value) > 0 && A !== 0 && (Math.abs(j.value / A) > 900 || Math.abs(A / j.value) > 900)) text = J.check_magnitude;
+          else text = tries >= 2 ? J.check_give_up : J.check_retry;
+        }
+        out.textContent = text; out.dataset.state = j.state;
+        if (text.includes('$')) typeset(out);
+        if (tries === 1) { record(C.id, j.state === 'ok'); drawCounter(); showClear(); }
+        sol.hidden = false;   // Yritä ensin: the model solution after one check
+      });
+      again.addEventListener('click', () => { task(); const t = host.querySelector('.rutiini-teksti'); if (t) t.focus(); });
+    };
+    draws.push(drawCounter);
+    task();
+  });
+  if (clearBtn) clearBtn.addEventListener('click', () => { try { localStorage.removeItem(D.key); } catch (e) { /* none */ } draws.forEach((f) => f()); showClear(); });
+  showClear();
+})();

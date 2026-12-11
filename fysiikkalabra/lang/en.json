@@ -3223,6 +3223,13 @@
       "min": "per minute"
     }
   },
+  "rutiini": {
+    "title": "Routine practice",
+    "new": "New task",
+    "counter": "Correct first time: {{ok}}/{{n}}",
+    "sn_note": "The value is right. The answer needs {{n}} significant figures.",
+    "clear": "Clear routine practice data"
+  },
   "coach": {
     "title": "Coach",
     "description": "The coach suggests review tasks based on what you have already done on this device.",

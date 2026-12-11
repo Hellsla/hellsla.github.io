@@ -51,10 +51,11 @@ docs/teacher-figures.tsv, docs/teacher-text.tsv) change no page: their unit test
   site/<lang>/kaavat.html                                      nothing (the formula index, scripts/kaavahakemisto.py, 17f PR 1; test_home.py and test_kaavat.py check it)
   site/<lang>/simulaatiot.html                                  nothing (the simulation gallery, scripts/simulaatiogalleria.py, 17f PR 2; test_home.py and test_kaavat.py check it)
   site/<lang>/yo-sekoitin.html                                 nothing (the task mixer, scripts/mixer.py; test_home.py checks it)
+  site/<lang>/FY*-rutiinit.html                               nothing (a course's routine exercise page, 46.2: test_rutiini_selain.py checks it in every run)
   site/<lang>/FY9-valmentaja.html                              nothing (the FY9 coach page, 11b PR 4; test_valmentaja_coach.py checks it in every run)
   site/<lang>/fy9-minikoe-*.html                               nothing of its own (the FY9 minikoe pages, 11b PR 6: cut out of the unit pages, which are in the plan; test_koetila.py and a layout step check them in every run)
   yo/**, scripts/yo_index.py, test_yo_index.py                 nothing (the YO task index, work queue 47.1: data and checker, no page; test_yo_index.py runs every run)
-  rutiinit/**, scripts/rutiini.py, test_rutiini.py             nothing (the routine exercise generator, work queue 46.1 PR 1: templates, unit table and checker, no page yet; test_rutiini.py runs every run)
+  rutiinit/**, scripts/rutiini.py, test_rutiini.py             nothing (the routine exercise generator, work queue 46.1 PR 1: templates, unit table and checker; test_rutiini.py runs every run)
   kertaus/**, site/<lang>/valmentaja/*.json, scripts/valmentaja.py, test_valmentaja.py   nothing (the FY9 task index, 11b PR 2: data, no page; test_valmentaja.py runs every run)
   kortit/**, site/kortit/**, site/<lang>/kasitteet.html        nothing of its own: the concept cards (concept_cards.py) are
                                                                rendered into the chapters, module and Sovella pages, and
@@ -75,10 +76,10 @@ import courses
 from courses import ROOT
 
 LANG = r"[a-z]{2,3}(?:-[a-z]+)?"
-REVIEW_SYSTEM = re.compile(r"scripts/(?:reviews|review_packet|test_reviews|ci_scope|ci_parallel|test_ci_parallel|valmentaja|test_valmentaja|painos_vartija|test_painos_vartija|test_korjaukset|yo_index|test_yo_index|test_needs|rutiini|test_rutiini)\.py")   # tested by their own unit tests and reviews.py verify in every run; they render no page
+REVIEW_SYSTEM = re.compile(r"scripts/(?:reviews|review_packet|test_reviews|ci_scope|ci_parallel|test_ci_parallel|valmentaja|test_valmentaja|painos_vartija|test_painos_vartija|test_korjaukset|yo_index|test_yo_index|test_needs|rutiini|test_rutiini|test_rutiini_selain)\.py")   # tested by their own unit tests and reviews.py verify in every run; they render no page
 SMOKE = ("fy1-1", "fy2-1", "fy3-5", "fy3-10", "fy4-14", "fy5-8", "fy5-14", "fy6-2", "fy7-3", "fy8-15", "FY3-sovella", "lumatutor-tyopaja-ilmastodata")   # one or two pages of every course and kind, the ones that have failed before first; at most 12, so one job per check
 NOTHING = re.compile(rf"(?:docs/(?!visual-baseline\.tsv$).+|(?!content/)[^/]+\.md|(?!content/).+/README\.md|tests/models/.+|(?:news|newsletter|tips)/.+"
-                     rf"|site/(?:sims|pics|kortit|vihkot)/.+|kortit/.+|kertaus/.+|yo/.+|rutiinit/.+|site/(?:{LANG}/)?valmentaja/.+|booklets/.+|assets/shared/vihkokuvitus/.+|content/{LANG}/(?:courses|lukuvinkit)\.json|content/{LANG}/(?:tietoa|tietosuoja)\.md|site/(?:{LANG}/)?(?:index|luvut|FY\d+(?:-valmentaja)?|lukuvinkit|vihkot|korjaukset|nain-opiskelet|tietoa|tietosuoja|kasitteet|kaavat|simulaatiot|yo-sekoitin)\.html|site/(?:{LANG}/)?fy9-minikoe-[a-z0-9-]+\.html)")
+                     rf"|site/(?:sims|pics|kortit|vihkot)/.+|kortit/.+|kertaus/.+|yo/.+|rutiinit/.+|site/(?:{LANG}/)?valmentaja/.+|booklets/.+|assets/shared/vihkokuvitus/.+|content/{LANG}/(?:courses|lukuvinkit)\.json|content/{LANG}/(?:tietoa|tietosuoja)\.md|site/(?:{LANG}/)?(?:index|luvut|FY\d+(?:-valmentaja|-rutiinit)?|lukuvinkit|vihkot|korjaukset|nain-opiskelet|tietoa|tietosuoja|kasitteet|kaavat|simulaatiot|yo-sekoitin)\.html|site/(?:{LANG}/)?fy9-minikoe-[a-z0-9-]+\.html)")
 
 
 def git(*a):
