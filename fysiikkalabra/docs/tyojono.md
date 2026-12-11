@@ -489,4 +489,3 @@ Viisi toteutusta, jotka kaikki halutaan: (1) lämpökartta aihe × osaaminen, (2
 
 ## 70. Tiekartan tilatietojen yhtenäistäminen ja strateginen kehitysnäkymä (opettaja 2026-12-08 koordinaattorin chatissa)
 70.0 **TEHTY** (PR #1181; opettaja hyväksyi suunnitelman, B 325) Selvitys ja suunnitelma, vain md ja mockup-kuvat (`docs/audits/2026-12-08-tiekartan-tilatiedot-suunnitelma.md`, `docs/audits/2026-12-08-tiekartan-strateginen-nakyma/`); ei koodia, skriptejä eikä workflow-muutoksia. Toteutus vasta opettajan päätösten jälkeen, jaettuna muutoksena yksin.
-76.1 **Varattu: claude/luokkanaytto-onnenpyora** Luokkanäytön (`tyokalut/luokkanaytto.html`) uusi widget "Onnenpyörä": nimen tai numeron arvonta (opettaja 2026-12-11; ei opiskelijatietojen tallennusta, crypto.getRandomValues; fi/en; testi `scripts/test_onnenpyora.py`).

@@ -214,12 +214,12 @@ with sync_playwright() as pw:
     # the slice under the pointer (top) is the winner
     under = page.evaluate("""() => {
       const g = document.getElementById('wheelRot'); const rot = parseFloat(g.getAttribute('transform').slice(7));
-      const n = g.querySelectorAll('.wheel-seg').length; const seg = 360 / n;
+      const n = g.querySelectorAll('.wheel-seg[data-i]').length; const seg = 360 / n;
       const phi = ((-rot) % 360 + 360) % 360;               // wheel angle now at the top
       const i = Math.floor(phi / seg);
       const labels = [...g.querySelectorAll('.wheel-label')].map(t => t.textContent);
-      return {i, label: labels[i], win: g.querySelector('.wheel-seg.win') ? +g.querySelector('.wheel-seg.win').dataset.i : -1}; }""")
-    check(under["label"] == win and under["win"] == under["i"], f"the wheel stopped on the winner ({win}, slice {under['i']})")
+      return {i, label: labels[i], win: g.querySelector('.wheel-seg.win') ? 1 : -1}; }""")
+    check(under["label"] == win and under["win"] == 1, f"the wheel stopped on the winner ({win}, slice {under['i']})")
     # Tab order reaches the controls
     page.focus("#wheelTabNums")
     ids = []

@@ -293,9 +293,10 @@ button:hover{filter:brightness(.975)}
 .wheel-main{display:flex;flex-direction:column;align-items:center;gap:10px;min-width:0}
 .wheel-svg{display:block;width:100%;height:auto;aspect-ratio:1;max-width:560px;max-height:max(180px,calc(100cqh - 270px))}
 .wheel-seg{stroke:#fff;stroke-width:.8}
-.wheel-seg.win{stroke:#d11d5a;stroke-width:3}
+.wheel-seg.win{stroke:#fff;stroke-width:7}
+.wheel-seg.win2{stroke:#012169;stroke-width:3}
 .wheel-label{font-family:Lato,Arial,sans-serif;font-weight:800;dominant-baseline:central}
-.wheel-result{width:100%;text-align:center;font-family:Lato,Arial,sans-serif;font-weight:900;font-size:clamp(30px,5.5cqw,56px);line-height:1.1;overflow-wrap:anywhere;min-height:1.1em;color:var(--navy)}
+.wheel-result{width:100%;text-align:center;font-family:Lato,Arial,sans-serif;font-weight:900;font-size:clamp(34px,7cqw,64px);line-height:1.1;overflow-wrap:anywhere;min-height:1.1em;color:var(--navy)}
 .wheel-note{min-height:1.3em;margin:0;text-align:center;font-size:16px;font-weight:700;color:var(--navy)}
 .wheel-actions{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
 .wheel-actions button{padding:12px 26px;font-size:20px;min-height:48px}
@@ -500,7 +501,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
           <div id="wheelNumsPane">
             <label class="wheel-row" for="wheelMax">Suurin numero <input id="wheelMax" type="number" inputmode="numeric" min="2" max="100" value="30"></label>
             <div class="wheel-nums" id="wheelNums" role="group" aria-label="Käytössä olevat numerot"></div>
-            <p style="margin:8px 0 0"><button type="button" class="wheel-small" id="wheelAllNums">Kaikki</button></p>
+            <p style="margin:8px 0 0"><button type="button" class="wheel-small" id="wheelAllNums">Kaikki numerot</button></p>
           </div>
           <label class="wheel-check"><input type="checkbox" id="wheelRemove"> Poista arvottu listalta</label>
           <p class="wheel-hist wheel-hidden" id="wheelHist" data-noi18n></p>
@@ -677,7 +678,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     "Tyhjennä lista": "Clear list",
     "Suurin numero": "Largest number",
     "Käytössä olevat numerot": "Numbers in use",
-    "Kaikki": "All",
+    "Kaikki numerot": "All numbers",
     "Poista arvottu listalta": "Remove the drawn one from the list",
     "Pyöräytä": "Spin",
     "Arvotut": "Drawn",
@@ -1848,7 +1849,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       el.rot.textContent = '';
       el.svg.setAttribute('aria-label', t('Onnenpyörä') + ', ' + n + ' ' + t('vaihtoehtoa'));
       const R = 100, seg = 360 / Math.max(n, 1);
-      const labels = n >= 1 && n <= 40;
+      const labels = n >= 1 && n <= 24;
       const fs = Math.min(12, 0.55 * 2 * Math.PI * 85 / Math.max(n, 1));
       const room = 76, FSMIN = 5; // radial room for a label; below FSMIN px the text is cut with an ellipsis
       const mk = (name, attrs) => { const e = document.createElementNS(NS, name); for (const k in attrs) e.setAttribute(k, attrs[k]); return e; };
@@ -1878,7 +1879,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       });
       el.rot.appendChild(mk('circle', {r: R, fill: 'none', stroke: '#012169', 'stroke-width': 2.5}));
       el.rot.setAttribute('transform', `rotate(${f(W.rot)})`);
-      if (W.winIdx >= 0){ const g = el.rot.querySelector(`.wheel-seg[data-i="${W.winIdx}"]`); if (g){ g.classList.add('win'); el.rot.appendChild(g); } }
+      if (W.winIdx >= 0){ const g = el.rot.querySelector(`.wheel-seg[data-i="${W.winIdx}"]:not(.win)`); if (g){ const o = g.cloneNode(); o.removeAttribute('data-i'); o.setAttribute('fill', 'none'); o.classList.add('win'); o.setAttribute('pointer-events', 'none'); el.rot.appendChild(o); const o2 = o.cloneNode(); o2.setAttribute('class', 'wheel-seg win2'); el.rot.appendChild(o2); } } // outline on top, the label stays readable
     }
 
     function render(){
