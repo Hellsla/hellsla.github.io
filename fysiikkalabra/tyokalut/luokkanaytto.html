@@ -1831,7 +1831,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     }
 
     const el = {
-      svg: $('#wheelSvg'), rot: $('#wheelRot'), result: $('#wheelResult'), note: $('#wheelNote'),
+      main: $('#wheelSvg'), svg: $('#wheelSvg'), rot: $('#wheelRot'), result: $('#wheelResult'), note: $('#wheelNote'),
       spin: $('#wheelSpin'), reset: $('#wheelReset'), tabN: $('#wheelTabNames'), tabM: $('#wheelTabNums'),
       namesPane: $('#wheelNamesPane'), numsPane: $('#wheelNumsPane'), names: $('#wheelNames'), clearNames: $('#wheelClearNames'),
       max: $('#wheelMax'), nums: $('#wheelNums'), allNums: $('#wheelAllNums'), remove: $('#wheelRemove'), hist: $('#wheelHist')
@@ -1849,9 +1849,11 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       el.rot.textContent = '';
       el.svg.setAttribute('aria-label', t('Onnenpyörä') + ', ' + n + ' ' + t('vaihtoehtoa'));
       const R = 100, seg = 360 / Math.max(n, 1);
-      const labels = n >= 1 && n <= 24;
+      const labels = n >= 1 && n <= (W.mode === 'numbers' ? 40 : 30);
       const fs = Math.min(12, 0.55 * 2 * Math.PI * 85 / Math.max(n, 1));
-      const room = 76, FSMIN = 5; // radial room for a label; below FSMIN px the text is cut with an ellipsis
+      const FSMIN = 6; // below this the text is cut with an ellipsis
+      // the biggest font at which the label fits between the rim (r = 92) and the hub without touching its neighbours
+      const fits = (len, sz) => { const inner = 92 - len * sz * 0.62; return inner >= 15 && sz <= 0.85 * 2 * Math.PI * inner / Math.max(n, 1); };
       const mk = (name, attrs) => { const e = document.createElementNS(NS, name); for (const k in attrs) e.setAttribute(k, attrs[k]); return e; };
       if (n === 0){
         el.rot.appendChild(mk('circle', {r: R, fill: '#eef1f7', stroke: '#012169', 'stroke-width': 2}));
@@ -1868,8 +1870,9 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
         g.dataset.i = i;
         el.rot.appendChild(g);
         if (labels){
-          let txt = it.label, lfs = Math.min(fs, room / (txt.length * 0.62));
-          if (lfs < FSMIN){ lfs = FSMIN; const mc = Math.max(3, Math.floor(room / (FSMIN * 0.62))); txt = txt.slice(0, mc - 1) + '…'; }
+          let txt = it.label, lfs = fs;
+          while (lfs > FSMIN && !fits(txt.length, lfs)) lfs -= 0.5;
+          while (txt.length > 3 && !fits(txt.length, lfs)) txt = txt.slice(0, -2) + '…';
           const mid = (i + .5) * seg;
           const tx = mk('text', {class: 'wheel-label', fill: ink, 'font-size': f(lfs),
             transform: n === 1 ? '' : `rotate(${f(mid - 90)})`, x: n === 1 ? 0 : 92, 'text-anchor': n === 1 ? 'middle' : 'end'});
@@ -1938,6 +1941,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       const cur = W.rot % 360;
       const delta = ((-phi - cur) % 360 + 360) % 360 + 360 * (4 + randInt(3));
       W.busy = true; W.result = null; W.winIdx = -1; render(); redraw();
+      el.main.closest('.wheel-body').scrollTo({top: 0}); // a phone: the wheel and its pointer in view
       const reduced = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
       const dur = reduced ? 0 : 4800;
       const end = () => { W.rot = ((cur + delta) % 360 + 360) % 360; el.rot.setAttribute('transform', `rotate(${f(W.rot)})`); finishSpin(winner, i); };
