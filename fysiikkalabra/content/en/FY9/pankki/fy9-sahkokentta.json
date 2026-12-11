@@ -681,7 +681,7 @@
    "ratkaisu": [
     "**Reading the figure:** At the distance $r = 9.0\\,\\text{cm} = 0.090\\,\\text{m}$ the force is $F = 1.00\\,\\text{mN} = 1.00 \\cdot 10^{-3}\\,\\text{N}$.",
     "**Principle and solution in symbols:** The charges are equal, so Coulomb's law is $F = k\\dfrac{Q^2}{r^2}$. Solving for the charge: $Q = r\\sqrt{\\dfrac{F}{k}}$.",
-    "**Substitution:** $Q = 0.090\\,\\text{m} \\cdot \\sqrt{\\dfrac{1.00 \\cdot 10^{-3}\\,\\text{N}}{8.99 \\cdot 10^{9}\\,\\text{N·m}^2/\\text{C}^2}} = 3.0 \\cdot 10^{-8}\\,\\text{C} = 30\\,\\text{nC}$.",
+    "**Substitution:** $Q = 0.090\\,\\text{m} \\cdot \\sqrt{\\dfrac{1.00 \\cdot 10^{-3}\\,\\text{N}}{8.99 \\cdot 10^{9}\\,\\text{N} \\cdot \\text{m}^2/\\text{C}^2}} = 3.0 \\cdot 10^{-8}\\,\\text{C} = 30\\,\\text{nC}$.",
     "**Reasonableness:** Check: $F = 8.99 \\cdot 10^{9} \\cdot (30 \\cdot 10^{-9})^2 / 0.090^2\\,\\text{N} = 1.0\\,\\text{mN}$. The charge is of the order of nanocoulombs, as in static electrification."
    ]
   },

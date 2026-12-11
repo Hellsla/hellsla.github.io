@@ -681,7 +681,7 @@
    "ratkaisu": [
     "**Kuvasta:** Etäisyydellä $r = 9{,}0\\,\\text{cm} = 0{,}090\\,\\text{m}$ voima on $F = 1{,}00\\,\\text{mN} = 1{,}00 \\cdot 10^{-3}\\,\\text{N}$.",
     "**Periaate ja ratkaisu symbolisesti:** Varaukset ovat yhtä suuret, joten Coulombin laki on $F = k\\dfrac{Q^2}{r^2}$. Ratkaistaan varaus: $Q = r\\sqrt{\\dfrac{F}{k}}$.",
-    "**Sijoitus:** $Q = 0{,}090\\,\\text{m} \\cdot \\sqrt{\\dfrac{1{,}00 \\cdot 10^{-3}\\,\\text{N}}{8{,}99 \\cdot 10^{9}\\,\\text{N·m}^2/\\text{C}^2}} = 3{,}0 \\cdot 10^{-8}\\,\\text{C} = 30\\,\\text{nC}$.",
+    "**Sijoitus:** $Q = 0{,}090\\,\\text{m} \\cdot \\sqrt{\\dfrac{1{,}00 \\cdot 10^{-3}\\,\\text{N}}{8{,}99 \\cdot 10^{9}\\,\\text{N} \\cdot \\text{m}^2/\\text{C}^2}} = 3{,}0 \\cdot 10^{-8}\\,\\text{C} = 30\\,\\text{nC}$.",
     "**Järkevyys:** Tarkistus: $F = 8{,}99 \\cdot 10^{9} \\cdot (30 \\cdot 10^{-9})^2 / 0{,}090^2\\,\\text{N} = 1{,}0\\,\\text{mN}$. Varaus on nanocoulombien luokkaa, kuten sähköistymisessä."
    ]
   },
