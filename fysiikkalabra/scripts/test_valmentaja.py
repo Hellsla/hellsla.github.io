@@ -117,7 +117,7 @@ if (site / "fy9-voimat.html").is_file():
         for t in i["tasks"]:
             page, _, frag = t["href"].partition("#")
             f = base / page
-            if f.is_file() and f'id="{frag}"' not in f.read_text(encoding="utf-8"): missing.append(f"{lang}/{t['href']}")
+            if not f.is_file() or f'id="{frag}"' not in f.read_text(encoding="utf-8"): missing.append(f"{lang}/{t['href']}")   # no dead link: the page must exist (work queue 69.7)
     expect("every task's href lands on an id of the built page", not missing, missing[:5])
     for lang in idx:
         f = (site if lang == i18n.SOURCE else site / lang) / "valmentaja/fy9.json"
