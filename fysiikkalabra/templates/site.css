@@ -2954,3 +2954,35 @@ body:has(#kf-c:checked) .kr-mission:not([data-mission="c"]),body:has(#kf-c:check
 body:has(#kf-d:checked) .kr-mission:not([data-mission="d"]),body:has(#kf-d:checked) .kr-compare tbody tr:not([data-mission="d"]){display:none}
 .kr-mission:target,.kr-mission:has(:target){display:block!important}   /* a link to a project or a mission always shows it, whatever is chosen */
 .kr-filter-status:empty{display:none}
+/* Mission Log (75.S4): a printable list. Entries with questions from the lessons and empty ruled boxes to write in; no input, no form, no script. */
+.ml-note{max-width:44rem;color:var(--ink-2)}
+.kr-team .ml-list,.ml-list{list-style:none;margin:1rem 0 0;padding:0;max-width:none;display:grid;gap:1rem}
+.ml-entry{margin:0;padding:1rem 1.1rem 1.1rem;border:1px solid var(--line);border-top:4px solid var(--kr-navy);border-radius:14px;background:#fff}
+.ml-entry h3{margin:0 0 .3rem}
+.ml-from{margin:.1rem 0 .6rem;color:var(--ink-2);display:flex;flex-wrap:wrap;align-items:center;gap:.2rem .9rem}
+.ml-entry h3 a{display:inline-flex;align-items:center;min-height:2.5rem;box-sizing:border-box}
+.ml-from a{display:inline-flex;align-items:center;min-height:2.5rem;box-sizing:border-box}
+.ml-k{margin:.2rem 0 .1rem;font:700 1.0625rem var(--ahjo-head,var(--sans));color:var(--kr-navy)}
+.ml-prompts ul{margin:.2rem 0 .8rem;padding-left:1.2rem}
+.ml-q-n{font-weight:700}
+.ml-fields{display:grid;gap:.7rem;margin-top:.6rem}
+.ml-label{margin:0 0 .25rem;font-weight:700;color:var(--kr-navy)}
+.ml-box{border:1.5px solid var(--ink-2);border-radius:6px;background:#fff;min-height:2.6rem}
+.ml-box-1,.ml-box-2{min-height:5.5rem}
+.ml-box-3{min-height:3.4rem}
+@media (min-width:720px){.ml-fields{grid-template-columns:12rem 1fr}.ml-field:nth-child(n+2){grid-column:1/-1}}
+.ml-entry a,.ml-add a{color:var(--kr-navy);text-underline-offset:.15em}
+.ml-entry a:focus-visible,.ml-add a:focus-visible{outline:3px solid var(--kr-navy);outline-offset:3px;border-radius:3px}
+.ml-add{margin:1.25rem 0;padding:.8rem 1rem;border:1px solid var(--line);border-left:6px solid var(--kr-navy);border-radius:10px;background:var(--bg-tint)}
+.ml-add p{margin:0}.ml-add-k{font:800 1.0625rem var(--ahjo-head,var(--sans));color:var(--kr-navy)}.ml-add-t{margin:.2rem 0 .4rem!important}
+.ml-add-a{display:inline-block;padding:.5rem 0;min-height:2.5rem;box-sizing:border-box}
+@page mission-log{size:A4;margin:14mm}
+@media print{
+  .ml{page:mission-log}
+  .ml-list{display:block}.ml-entry{border:1px solid #000;border-top:3px solid #000;border-radius:0;break-inside:avoid;margin:0 0 6mm;padding:3mm 4mm}
+  .ml-fields{display:block}.ml-field{margin-bottom:2mm}.ml-label{color:#000;font-size:11pt}
+  .ml-box{border:1px solid #000;border-radius:0}.ml-box-0{min-height:9mm}.ml-box-1,.ml-box-2{min-height:30mm}.ml-box-3{min-height:18mm}
+  .ml-prompts ul{font-size:11pt}.ml-k{color:#000}.ml-note{display:none}
+  .ml-add{break-inside:avoid;border:1px solid #000;background:none}.ml-add-a{display:none}
+  .ml-entry a{color:inherit;text-decoration:none}
+}

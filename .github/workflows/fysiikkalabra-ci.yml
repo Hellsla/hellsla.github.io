@@ -210,6 +210,8 @@ jobs:
         run: python scripts/test_tsc_flightplan.py
       - name: TSC Mission Projects, twelve cards in four missions with pictures, the table taken from the cards, a filter that needs no script (75.S3)
         run: python scripts/test_tsc_projects.py
+      - name: TSC Mission Log, a printable list of entries from lessons/, the lessons' own questions, empty boxes, the row of a lesson page, nothing stored (75.S4)
+        run: python scripts/test_tsc_missionlog.py
       - name: the thermal-insulation simulation of Transatlantic Space Camp (model against the closed form, strings; 71.1 PR 2.5b)
         run: python scripts/test_thermal_insulation.py
   checks-2:   # the page components in a browser, the review rules, the inquiry engine
