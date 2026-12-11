@@ -1,0 +1,254 @@
+"""The lucky wheel (Onnenpyörä) of the classroom screen, tyokalut/luokkanaytto.html (work queue 76.1).
+Usage: python scripts/test_onnenpyora.py   (needs no built site; reads tyokalut/luokkanaytto.html from the repository)
+With ONNENPYORA_SHOTS=<folder> the test saves screenshots (1280x720 and 390 px wide).
+
+In a browser:
+  - randInt is uniform and unbiased: n = 1 and bounds, values from the top of the 32-bit range are rejected (a stubbed
+    crypto.getRandomValues feeds known words), a chi-square test over 70 000 real draws for n = 7 and n = 30
+  - parseLines: one entry per line, blank lines and spaces dropped, CRLF
+  - numbers mode: default 1-30, a range, single numbers switched off, "remove the drawn one" never repeats until Nollaa
+  - names mode: a list pasted in; the drawn name is removed from the list and Nollaa puts it back; an empty list cannot spin
+  - NO student data kept: after names were typed, drawn and the language switched, no localStorage / sessionStorage value
+    and no IndexedDB/cookie holds a name, and no network request was made
+  - the page text is Finnish and English (the language button), no name in the examples ("Opiskelija 1", "Student 1")
+  - keyboard: the Space key on the Spin button spins (the timer shortcut must not take it), Tab reaches every control
+  - real (slowing) animation ends on the winner shown; with prefers-reduced-motion it ends at once
+  - 390 px wide: the card fits the screen, the buttons are at least 40 px high, nothing sticks out
+Exit status 1 on any failure."""
+import os, pathlib, sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from courses import ROOT
+from _browser import launch
+from playwright.sync_api import sync_playwright
+
+PAGE = (ROOT / "tyokalut" / "luokkanaytto.html").as_uri()
+SHOTS = os.environ.get("ONNENPYORA_SHOTS")
+SECRET = ["Testinimi Alfa", "Testinimi Beeta", "Testinimi Gamma", "Testinimi Delta"]
+fails = []
+
+
+def check(ok, msg):
+    print(("ok   " if ok else "FAIL ") + msg)
+    if not ok:
+        fails.append(msg)
+
+
+def chi2_ok(counts, draws):
+    k = len(counts); e = draws / k
+    chi = sum((c - e) ** 2 / e for c in counts)
+    # critical value of chi-square at p = 0.0001 with k-1 degrees of freedom, Wilson-Hilferty approximation (z = 3.719)
+    d = k - 1; z = 3.719
+    crit = d * (1 - 2 / (9 * d) + z * (2 / (9 * d)) ** .5) ** 3
+    return chi < crit, chi, crit
+
+
+def open_page(pw_browser, width=1280, height=720, reduced=False, touch=False):
+    ctx = pw_browser.new_context(viewport={"width": width, "height": height}, reduced_motion="reduce" if reduced else "no-preference",
+                                 has_touch=touch, is_mobile=touch)
+    page = ctx.new_page()
+    reqs = []
+    page.on("request", lambda r: reqs.append(r.url) if not r.url.startswith(("file:", "data:", "blob:", "about:")) else None)
+    errs = []
+    page.on("pageerror", lambda e: errs.append(str(e)))
+    page.goto(PAGE)
+    page.wait_for_selector("#wheel", state="attached")
+    return ctx, page, reqs, errs
+
+
+def open_wheel(page):
+    page.click('.widget-toggle[data-widget="wheel"]')
+    page.wait_for_selector("#wheel", state="visible")
+
+
+with sync_playwright() as pw:
+    br = launch(pw)
+
+    # ---- randomness --------------------------------------------------------
+    ctx, page, reqs, errs = open_page(br)
+    # a stubbed crypto.getRandomValues: values come from a queue, then from the real generator
+    r = page.evaluate("""() => {
+      const real = crypto.getRandomValues.bind(crypto);
+      const q = []; let calls = 0;
+      crypto.getRandomValues = a => { calls++; if (q.length){ a[0] = q.shift(); return a; } return real(a); };
+      const R = window.kiviruukkiWheel.randInt, out = {};
+      out.n1 = R(1);
+      // n = 7: limit = 2^32 - (2^32 % 7) = 4294967295 - 3 + ... ; the top values must be rejected
+      const lim = 4294967296 - (4294967296 % 7);
+      q.push(4294967295, lim, lim - 1);        // two rejected, then lim-1 accepted
+      calls = 0; out.top = R(7); out.topCalls = calls; out.expectTop = (lim - 1) % 7;
+      q.push(0); out.zero = R(7);
+      q.push(6); out.six = R(7);
+      q.push(4294967295); out.pow2 = R(4);     // a power of two never rejects
+      let threw = 0; for (const bad of [0, -1, 1.5, NaN, 4294967297]) { try { R(bad); } catch(e) { threw++; } }
+      out.threw = threw;
+      crypto.getRandomValues = real;
+      const draw = (n, N) => { const c = new Array(n).fill(0); for (let i = 0; i < N; i++) c[R(n)]++; return c; };
+      out.c7 = draw(7, 70000); out.c30 = draw(30, 70000);
+      return out;
+    }""")
+    check(r["n1"] == 0, "randInt(1) is 0")
+    check(r["topCalls"] == 3 and r["top"] == r["expectTop"], f"values at the top of the 32-bit range are rejected (calls {r['topCalls']}, got {r['top']})")
+    check(r["zero"] == 0 and r["six"] == 6, "randInt(7): the bounds 0 and 6 are reachable")
+    check(r["pow2"] == 3, "randInt(4) takes the low bits of 2^32-1: 3")
+    check(r["threw"] == 5, "randInt rejects 0, negative, fractional, NaN and over 2^32")
+    for key, n in (("c7", 7), ("c30", 30)):
+        ok, chi, crit = chi2_ok(r[key], 70000)
+        check(ok and min(r[key]) > 0, f"70 000 draws for n = {n} are uniform (chi-square {chi:.1f} < {crit:.1f})")
+
+    pl = page.evaluate("""() => window.kiviruukkiWheel.parseLines('  Opiskelija 1 \\r\\n\\r\\n\\t\\nOpiskelija   2\\n   \\nOpiskelija 3').map(x => [x.label, x.line])""")
+    check(pl == [["Opiskelija 1", 0], ["Opiskelija 2", 3], ["Opiskelija 3", 5]], f"parseLines: blank lines and spaces dropped, line numbers kept ({pl})")
+    check(not errs, "no page errors on load: " + "; ".join(errs))
+    ctx.close()
+
+    # ---- numbers mode, reduced motion so a draw ends at once ----------------
+    ctx, page, reqs, errs = open_page(br, reduced=True)
+    open_wheel(page)
+    check(page.get_attribute("#wheelTabNums", "aria-pressed") == "true", "numbers mode is the default")
+    check(page.input_value("#wheelMax") == "30" and page.locator("#wheelNums button").count() == 30, "default range 1-30 with 30 number buttons")
+    check(page.locator("#wheelSvg .wheel-seg").count() == 30, "30 slices on the wheel")
+    seen = []
+    for _ in range(30):
+        page.click("#wheelSpin")
+        seen.append(page.inner_text("#wheelResult"))
+    check(all(s.isdigit() and 1 <= int(s) <= 30 for s in seen), "every result is a number 1-30")
+    check(len(set(seen)) > 10, f"results vary ({len(set(seen))} different in 30 draws)")
+    # excluded numbers never come up
+    page.fill("#wheelMax", "6"); page.press("#wheelMax", "Tab")
+    for n in (2, 3):
+        page.click(f'#wheelNums button[data-n="{n}"]')
+    check(page.locator("#wheelSvg .wheel-seg").count() == 4, "range 1-6 minus 2 and 3 leaves 4 slices")
+    got = set()
+    for _ in range(80):
+        page.click("#wheelSpin"); got.add(page.inner_text("#wheelResult"))
+    check(got == {"1", "4", "5", "6"}, f"only the chosen numbers are drawn ({sorted(got)})")
+    # remove the drawn one: no repeat until reset
+    page.check("#wheelRemove")
+    page.click("#wheelReset")
+    order = []
+    for _ in range(4):
+        page.click("#wheelSpin"); order.append(page.inner_text("#wheelResult"))
+        page.wait_for_function("document.querySelectorAll('#wheelSvg .wheel-seg').length <= 4 - %d" % len(order), timeout=4000)
+    check(sorted(order) == ["1", "4", "5", "6"], f"with removal each number comes exactly once ({order})")
+    check(page.is_disabled("#wheelSpin"), "nothing left: the spin button is disabled")
+    check("arvottu" in page.inner_text("#wheelNote"), "the note says everything has been drawn")
+    check("Arvotut" in page.inner_text("#wheelHist"), "the drawn numbers are listed")
+    page.click("#wheelReset")
+    check(not page.is_disabled("#wheelSpin") and page.locator("#wheelSvg .wheel-seg").count() == 4, "Nollaa brings the numbers back")
+    st = page.evaluate("localStorage.getItem('kiviruukki.wheel')")
+    check(st is not None and '"max":6' in st and '"off":[2,3]' in st and '"remove":true' in st, f"number settings are remembered ({st})")
+    page.reload()
+    open_wheel(page)
+    check(page.input_value("#wheelMax") == "6" and page.locator("#wheelSvg .wheel-seg").count() == 4, "after a reload the number settings are back")
+    ctx.close()
+
+    # ---- names mode: nothing stored, nothing sent ---------------------------
+    ctx, page, reqs, errs = open_page(br, reduced=True)
+    open_wheel(page)
+    reqs.clear()   # the page's own web-font request is older than the wheel; what matters is what happens after names are typed
+    page.click("#wheelTabNames")
+    check(page.is_disabled("#wheelSpin"), "empty name list: spin is disabled")
+    check("tyhjä" in page.inner_text("#wheelNote"), "empty list says so")
+    ph = page.get_attribute("#wheelNames", "placeholder")
+    check("Opiskelija 1" in ph and not any(n.split()[0] in ph for n in SECRET), "the example shows 'Opiskelija 1…' and no real names")
+    page.fill("#wheelNames", "\n".join(SECRET))
+    check(page.locator("#wheelSvg .wheel-seg").count() == 4, "four names, four slices")
+    page.click("#wheelSpin")
+    first = page.inner_text("#wheelResult")
+    check(first in SECRET, f"the result is one of the names ({first})")
+    page.check("#wheelRemove")
+    drawn = []
+    for _ in range(4):
+        page.click("#wheelSpin"); drawn.append(page.inner_text("#wheelResult"))
+        page.wait_for_function("document.querySelectorAll('#wheelSvg .wheel-seg').length < %d" % (5 - len(drawn)) , timeout=4000) if len(drawn) < 4 else page.wait_for_function("document.querySelector('#wheelNote').textContent !== ''", timeout=4000)
+    check(sorted(drawn) == sorted(SECRET), f"names drawn once each with removal ({drawn})")
+    check(page.input_value("#wheelNames").strip() == "", "the drawn names left the list")
+    page.click("#wheelReset")
+    check(sorted(page.input_value("#wheelNames").split("\n")) == sorted(SECRET), "Nollaa puts the removed names back")
+    # a lone entry and duplicates
+    page.fill("#wheelNames", "Opiskelija 1")
+    page.click("#wheelSpin"); check(page.inner_text("#wheelResult") == "Opiskelija 1", "one entry: it wins")
+    page.click("#wheelClearNames")
+    check(page.input_value("#wheelNames") == "" and page.is_disabled("#wheelSpin"), "Tyhjennä lista empties the list")
+    page.fill("#wheelNames", "\n".join(SECRET))
+    page.click("#wheelSpin")
+    # switch language: the name in the result is data and stays as it is
+    res = page.inner_text("#wheelResult")
+    page.click("#langBtn")
+    check(page.inner_text("#wheelResult") == res, "the language switch leaves the drawn name alone")
+    check(page.inner_text("#wheelSpin") == "Spin" and page.inner_text("#wheelTabNames") == "Names", "English texts: Spin, Names")
+    check("Student 1" in page.get_attribute("#wheelNames", "placeholder"), "English example 'Student 1'")
+    check("Lucky wheel" in page.get_attribute("#wheelSvg", "aria-label"), "the wheel's label is translated")
+    page.click("#langBtn")
+    check(page.inner_text("#wheelSpin") == "Pyöräytä", "Finnish again")
+    # what the browser holds
+    held = page.evaluate("""async () => {
+      const out = {ls: JSON.stringify({...localStorage}), ss: JSON.stringify({...sessionStorage}), ck: document.cookie, idb: ''};
+      if (indexedDB.databases) { for (const d of await indexedDB.databases()) {
+        await new Promise(res => { const rq = indexedDB.open(d.name); rq.onsuccess = () => { const db = rq.result;
+          const names = [...db.objectStoreNames]; if (!names.length) { db.close(); return res(); }
+          const tx = db.transaction(names); let left = names.length;
+          names.forEach(n => { const g = tx.objectStore(n).getAll(); g.onsuccess = () => { out.idb += JSON.stringify(g.result); if (!--left) { db.close(); res(); } }; g.onerror = () => { if (!--left) { db.close(); res(); } }; });
+        }; rq.onerror = () => res(); }); } }
+      return out; }""")
+    for k, v in held.items():
+        check(not any(n in v for n in SECRET) and "Testinimi" not in v, f"no name in {k}")
+    check(reqs == [], "no network request was made: " + ", ".join(reqs[:3]))
+    check(not errs, "no page errors in names mode: " + "; ".join(errs))
+    ctx.close()
+
+    # ---- real animation, keyboard -------------------------------------------
+    ctx, page, reqs, errs = open_page(br)
+    open_wheel(page)
+    page.fill("#wheelMax", "12"); page.press("#wheelMax", "Tab")
+    page.focus("#wheelSpin")
+    page.keyboard.press("Space")
+    page.wait_for_function("document.getElementById('wheelSpin').disabled", timeout=1000)
+    check(page.inner_text("#wheelResult") == "?", "while spinning the result is hidden")
+    check(page.evaluate("[...document.querySelectorAll('#wheelTabNames,#wheelReset,#wheelMax')].every(e => e.disabled)"), "controls are locked while spinning")
+    r1 = page.evaluate("document.getElementById('wheelRot').getAttribute('transform')")
+    page.wait_for_timeout(1500)
+    r2 = page.evaluate("document.getElementById('wheelRot').getAttribute('transform')")
+    check(r1 != r2, "the wheel turns")
+    page.wait_for_function("!document.getElementById('wheelSpin').disabled", timeout=9000)
+    win = page.inner_text("#wheelResult")
+    # the slice under the pointer (top) is the winner
+    under = page.evaluate("""() => {
+      const g = document.getElementById('wheelRot'); const rot = parseFloat(g.getAttribute('transform').slice(7));
+      const n = g.querySelectorAll('.wheel-seg').length; const seg = 360 / n;
+      const phi = ((-rot) % 360 + 360) % 360;               // wheel angle now at the top
+      const i = Math.floor(phi / seg);
+      const labels = [...g.querySelectorAll('.wheel-label')].map(t => t.textContent);
+      return {i, label: labels[i], win: g.querySelector('.wheel-seg.win') ? +g.querySelector('.wheel-seg.win').dataset.i : -1}; }""")
+    check(under["label"] == win and under["win"] == under["i"], f"the wheel stopped on the winner ({win}, slice {under['i']})")
+    # Tab order reaches the controls
+    page.focus("#wheelTabNums")
+    ids = []
+    for _ in range(45):
+        page.keyboard.press("Tab"); ids.append(page.evaluate("document.activeElement.id || document.activeElement.dataset.n || document.activeElement.tagName"))
+    check("wheelMax" in ids and "wheelRemove" in ids, f"Tab reaches the controls ({ids})")
+    ctx.close()
+
+    # ---- screenshots and phone width ----------------------------------------
+    for (w, h, name) in ((1280, 720, "leveä"), (390, 800, "puhelin")):
+        ctx, page, reqs, errs = open_page(br, width=w, height=h, reduced=True, touch=(w < 500))
+        open_wheel(page)
+        page.click("#wheelTabNames")
+        page.fill("#wheelNames", "\n".join(f"Opiskelija {i}" for i in range(1, 9)))
+        page.click("#wheelSpin")
+        box = page.evaluate("(() => { const r = document.getElementById('wheel').getBoundingClientRect(); return [r.left, r.top, r.right, r.bottom]; })()")
+        check(w >= 700 or box[2] - box[0] >= w - 30, f"{name}: on a phone the card is the whole width")
+        check(box[0] >= -1 and box[2] <= w + 1 and box[3] <= h + 1, f"{name} {w} px: the card is inside the screen {box}")
+        check(page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), f"{name} {w} px: no sideways scrolling of the page")
+        small = page.evaluate("""() => [...document.querySelectorAll('#wheel button:not(.card-close), #wheel input:not([type=checkbox]), #wheel textarea, #wheel .wheel-check')].filter(e => e.offsetParent && e.getBoundingClientRect().height < 40).map(e => e.id || e.textContent)""")
+        check(small == [], f"{name} {w} px: controls at least 40 px high ({small})")
+        if SHOTS:
+            os.makedirs(SHOTS, exist_ok=True)
+            page.evaluate("document.querySelector('.wheel-body').scrollTop = 0")
+            page.screenshot(path=os.path.join(SHOTS, f"onnenpyora-{w}-nimet.png"))
+            page.click("#wheelTabNums")
+            page.screenshot(path=os.path.join(SHOTS, f"onnenpyora-{w}-numerot.png"))
+        ctx.close()
+    br.close()
+
+print("FAILED" if fails else "all ok")
+sys.exit(1 if fails else 0)
