@@ -422,4 +422,3 @@ Viisi toteutusta, jotka kaikki halutaan: (1) lämpökartta aihe × osaaminen, (2
 ## 70. Tiekartan tilatietojen yhtenäistäminen ja strateginen kehitysnäkymä (opettaja 2026-12-08 koordinaattorin chatissa)
 70.0 **TEHTY** (PR #1181; opettaja hyväksyi suunnitelman, B 325) Selvitys ja suunnitelma, vain md ja mockup-kuvat (`docs/audits/2026-12-08-tiekartan-tilatiedot-suunnitelma.md`, `docs/audits/2026-12-08-tiekartan-strateginen-nakyma/`); ei koodia, skriptejä eikä workflow-muutoksia. Toteutus vasta opettajan päätösten jälkeen, jaettuna muutoksena yksin.
 76.2 test_onnenpyora.py CI:hin (jaettu, yksin: `.github/workflows/fysiikkalabra-ci.yml`:n selaintestirivi; koordinaattori 2026-12-11; testi on 76.1:ssä, `scripts/test_onnenpyora.py`).
-76.4 Juurikopio `kiviruukki-classroom-screen.html` samaksi kuin `fysiikkalabra/tyokalut/luokkanaytto.html` (luokkalistan liittäminen 76.3:sta, Näytä isona ja Kysymykset 76.5:stä; kopio on tiedosto tiedostolta sama).
