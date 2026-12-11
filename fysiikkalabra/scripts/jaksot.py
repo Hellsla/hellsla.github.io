@@ -322,7 +322,7 @@ def validate(icons=()):
 # print opens it), "class" (e.g. "jk-why": the question set apart) and, for an ordered lista, "list_class": "jk-strip" (the steps
 # as numbered cards). A page without "stages" is drawn as before.
 BLOCKS = ("teksti", "lista", "kortit", "linkit", "pikavalikko", "nyt", "kokemukset", "sarakkeet", "johdanto", "polku", "ohjelinkit",
-          "kausi", "paivakirja", "periaate", "rinnakkain", "kappale", "taidot", "varoitukset", "roolit", "turva-aiheet", "loppulinkit", "kuva", "taulukko", "vertailu", "simulaatio", "avattava", "rata", "projektit", "logi", "lokirivi")
+          "kausi", "paivakirja", "periaate", "rinnakkain", "kappale", "taidot", "varoitukset", "roolit", "turva-aiheet", "loppulinkit", "kuva", "taulukko", "vertailu", "simulaatio", "avattava", "rata", "projektit", "logi", "lokirivi", "hero")
 SECTIONS = ("rata", "teksti", "lista", "kortit", "linkit", "nyt", "kokemukset", "sarakkeet", "ohjelinkit", "kausi", "paivakirja", "taidot", "roolit", "taulukko", "vertailu", "simulaatio", "projektit", "logi")
 OPEN_BLOCKS = ("teksti", "lista", "taulukko", "kappale")   # what an avattava may hold
 SIM_LEAD_WORDS = 30   # a simulation card's visible lead (inquiry.LEAD_WORDS)
@@ -502,7 +502,7 @@ def _projects(d, b):
     return _sec(b["id"], b["title"], inner, b.get("lead", ""), "kr-projects")
 
 
-def _pic(jid, b, lang):
+def _pic(jid, b, lang, eager=False):
     """The picture of a "kuva" block or of a card's "image" ({"file", "alt"}, and width and height for a raster file): an SVG put into the
     page, or a local raster file."""
     name = b["file"]; f = pic_file(jid, name, lang)
@@ -510,7 +510,40 @@ def _pic(jid, b, lang):
         svg = re.sub(r"^\s*(<\?xml[^>]*\?>\s*)?(<!--.*?-->\s*)*", "", f.read_text(), flags=re.S).strip()
         return f'<div class="kr-fig-pic" role="img" aria-label="{esc(b["alt"])}">{svg}</div>'
     return (f'<div class="kr-fig-pic"><img src="{PIC_DIR}/{esc(jid)}/{esc(name)}" alt="{esc(b["alt"])}" width="{int(b["width"])}" '
-            f'height="{int(b["height"])}" loading="lazy" decoding="async"></div>')
+            f'height="{int(b["height"])}" ' + ('fetchpriority="high" decoding="async"' if eager else 'loading="lazy" decoding="async"') + '></div>')
+
+
+def _credit(u, c):
+    """The source line of a picture: one short line, the whole source, author, licence and link in a closed native details (71.5, B3)."""
+    if not c: return ""
+    link = (f'<a href="{esc(c["url"])}" rel="external noopener" target="_blank">{esc(c["text"])}'
+            f'<span class="visually-hidden"> ({esc(u.get("external", "avautuu uuteen välilehteen"))})</span></a>') if c.get("url") else esc(c["text"])
+    short = credit_short(c)
+    if short:
+        return (f'<p class="kr-credit">{esc(u.get("credit_label", "Image"))}: {esc(short)}</p>'
+                f'<details class="kr-credit-more"><summary>{esc(u.get("credit_more", "Source and licence"))}</summary><p>{link}</p></details>')
+    return f'<p class="kr-credit">{link}</p>'
+
+
+def _hero_count(d, page, src):
+    """A number of the hero's figures, counted from the site's own data: the lessons, the project cards, or the cards of a block of the page."""
+    if src == "lessons": return len(lessons(d))
+    if src == "projects":
+        pg = next(p for p in d["pages"] if any(b.get("type") == "projektit" for b in p.get("blocks", [])))
+        return sum(len(b["cards"]) for b in pg["blocks"] if b.get("type") == "kortit" and b.get("mission"))
+    return len(next(b for b in page["blocks"] if b.get("id") == src)["cards"])
+
+
+def _hero(jid, d, b, lang, ctx):
+    """The front page's hero (75.C1): the course's sentence, its picture (loaded at once: it is the first thing on the page), the source line
+    and three figures that are counted from the pages, never written by hand."""
+    u = d.get("ui", {})
+    page = next(p for p in d["pages"] if b in p.get("blocks", []))
+    im = b["image"]
+    stats = "".join(f'<li><strong>{_hero_count(d, page, x["from"])}</strong> <span>{esc(x["label"])}</span></li>' for x in b["stats"])
+    return (f'<section class="kr-hero" aria-label="{esc(b["label"])}"><div class="kr-hero-text"><p class="kr-hero-lead">{esc(b["text"])}</p>'
+            f'<ul class="kr-hero-stats">{stats}</ul></div>'
+            f'<figure class="kr-hero-fig">{_pic(jid, im, lang, eager=True)}<figcaption>{esc(im["caption"])}</figcaption>{_credit(u, im.get("credit"))}</figure></section>')
 
 
 def _block(jid, d, b, lang, ctx=None):
@@ -549,6 +582,7 @@ def _block(jid, d, b, lang, ctx=None):
         m = b.get("mission")
         return _sec(b["id"], b["title"], inner, b.get("lead", ""), "kr-mission" if m else "", f' data-mission="{m}"' if m else "")
     if t == "projektit": return _projects(d, b)
+    if t == "hero": return _hero(jid, d, b, lang, ctx)
     if t == "rata": return _track(d, b)
     if t == "logi": return _log(d, b)
     if t == "lokirivi": return _log_row(d, b, ctx.get("file"))
@@ -640,17 +674,7 @@ def _block(jid, d, b, lang, ctx=None):
         return _sec(b["id"], b["title"], skills + f'<p>{esc(b["how"])}</p><p class="kr-note">{esc(b["note"])}</p><p>{esc(b["after"])}</p>', b.get("lead", ""))
     if t == "kuva":
         pic = _pic(jid, b, lang)
-        c = b.get("credit")
-        credit = ""
-        if c:
-            link = (f'<a href="{esc(c["url"])}" rel="external noopener" target="_blank">{esc(c["text"])}'
-                    f'<span class="visually-hidden"> ({esc(u.get("external", "avautuu uuteen välilehteen"))})</span></a>') if c.get("url") else esc(c["text"])
-            short = credit_short(c)
-            if short:   # 71.5 B3: one short line under the picture; the whole source, author, licence and link in a closed native details
-                credit = (f'<p class="kr-credit">{esc(u.get("credit_label", "Image"))}: {esc(short)}</p>'
-                          f'<details class="kr-credit-more"><summary>{esc(u.get("credit_more", "Source and licence"))}</summary><p>{link}</p></details>')
-            else:
-                credit = f'<p class="kr-credit">{link}</p>'
+        credit = _credit(u, b.get("credit"))
         fid = (f' id="{esc(b["id"])}"' if b.get("id") else "") + (f' data-mission="{b["mission"]}"' if b.get("mission") else "")
         return f'<figure class="kr-fig{" kr-mission" if b.get("mission") else ""}{" kr-fig-wide" if b.get("wide") else ""}{" kr-fig-" + b["size"] if b.get("size") in ("small", "medium") else ""}"{fid}>{pic}<figcaption>{esc(b["caption"])}</figcaption>{credit}</figure>'
     if t == "taulukko":
@@ -880,7 +904,7 @@ def page_body(jid, d, file, lang=i18n.SOURCE, ctx=None):
                 f'<p class="lead">{esc(p["lead"])}</p></header>')
     blocks = [] if p.get("stages") else [_block(jid, d, b, lang, ctx) for b in p["blocks"]]
     if notes and blocks:
-        at = next((i for i, b in enumerate(p["blocks"]) if b["type"] in ("johdanto", "teksti", "kappale")), None)
+        at = next((i for i, b in enumerate(p["blocks"]) if b["type"] in ("johdanto", "teksti", "kappale", "hero")), None)
         if at is None: at = next((i for i, b in enumerate(p["blocks"]) if b["type"] == "kuva"), -1)
         blocks.insert(at + 1, notes)
     inner = menu(d, file) + _lesson_where(d, file) + ("".join(blocks) if blocks else _stages_html(jid, d, p, lang, ctx)) + _lesson_pager(d, file)
@@ -938,6 +962,26 @@ NEEDS = {   # what each block type must have (a list unless said otherwise), bey
     "rinnakkain": ("blocks",), "taidot": ("skills",), "roolit": ("roles",), "turva-aiheet": ("topics",), "loppulinkit": ("links",), "taulukko": ("head", "rows"), "vertailu": ("head", "rows"),
     "simulaatio": ("howto", "model", "calc"), "avattava": ("blocks",), "projektit": ("missions", "head"), "logi": ("fields",),
 }
+
+
+def _hero_problems(jid, d, p, b, bw):
+    """Errors in a hero block (75.C1): text, label, an image with alt, caption, size and source, and figures counted from the pages."""
+    errs = []
+    if not (b.get("text") and b.get("label")): errs.append(f"{bw}: a hero has text and label")
+    im = b.get("image")
+    if not (isinstance(im, dict) and im.get("alt") and im.get("caption") and im.get("file")): errs.append(f"{bw}: image is {{file, alt, caption, width, height, credit}}"); return errs
+    f = DIR / jid / PICS / im["file"]
+    if pathlib.Path(im["file"]).suffix.lower() not in RASTER or not f.is_file(): errs.append(f"{bw}: image file is a raster file of jaksot/{jid}/{PICS}/")
+    elif f.stat().st_size > MAX_RASTER: errs.append(f"{bw}: {im['file']} is over {MAX_RASTER // 1000} kB")
+    if not all(isinstance(im.get(k), int) and im[k] > 0 for k in ("width", "height")): errs.append(f"{bw}: the image has width and height in pixels")
+    if not (isinstance(im.get("credit"), dict) and im["credit"].get("text")): errs.append(f"{bw}: a hero photo has its source (credit)")
+    st = b.get("stats")
+    if not (isinstance(st, list) and st and all(isinstance(x, dict) and x.get("label") and x.get("from") for x in st)): errs.append(f"{bw}: stats is a list of {{from, label}}"); return errs
+    for x in st:
+        try: n = _hero_count(d, p, x["from"])
+        except Exception: errs.append(f"{bw}: stat {x['from']!r} is lessons, projects or the id of a block with cards on the page"); continue
+        if n < 1: errs.append(f"{bw}: stat {x['from']!r} counts nothing")
+    return errs
 
 
 def _sim_problems(jid, b, bw, on_page, inside):
@@ -1080,6 +1124,7 @@ def validate_pages(jid, taken=()):
             for need in NEEDS.get(b["type"], ()):
                 if not (isinstance(b.get(need), list) and b[need]): errs.append(f"{bw}: {need} is a list with something in it")
             if b["type"] == "rata": errs += _track_problems(d, b, bw)
+            if b["type"] == "hero": errs += _hero_problems(jid, d, p, b, bw)
             if b["type"] == "logi": errs += _log_problems(d, b, bw)
             if b["type"] == "lokirivi":
                 if not (isinstance(b.get("text"), str) and b["text"].strip()): errs.append(f"{bw}: text is what to write down, one sentence")
