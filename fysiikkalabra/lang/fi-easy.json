@@ -3371,6 +3371,10 @@
     "kind_word": "selitys tai suunnitelma",
     "random": "Arvo kolme tehtävää",
     "count": "Näkyy {shown}/{total} tehtävää",
+    "tier": "Taso",
+    "prompt": "Kirjoita hakusana tai valitse suodatin. Silloin tehtävät näkyvät tässä.",
+    "more": "Näytä 10 lisää",
+    "fail": "Tehtäviä ei voitu ladata. Avaa sivu verkko-osoitteesta ja yritä uudelleen.",
     "none": "Mikään tehtävä ei sovi valintoihin. Valitse Näytä kaikki.",
     "course_heading": "YO-sekoitin",
     "course_lead": "Kaikki ylioppilaskokeen kaltaiset tehtävät samalla sivulla. Voit valita tehtäviä tai arpoa niitä."

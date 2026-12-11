@@ -50,7 +50,7 @@ docs/teacher-figures.tsv, docs/teacher-text.tsv) change no page: their unit test
   site/<lang>/nain-opiskelet.html                              nothing (the study guide; test_home.py checks it)
   site/<lang>/kaavat.html                                      nothing (the formula index, scripts/kaavahakemisto.py, 17f PR 1; test_home.py and test_kaavat.py check it)
   site/<lang>/simulaatiot.html                                  nothing (the simulation gallery, scripts/simulaatiogalleria.py, 17f PR 2; test_home.py and test_kaavat.py check it)
-  site/<lang>/yo-sekoitin.html                                 nothing (the task mixer, scripts/mixer.py; test_home.py checks it)
+  site/<lang>/yo-sekoitin.html                                 nothing (the task mixer and library, scripts/mixer.py; test_home.py and test_kirjasto.py check it)
   site/<lang>/FY*-rutiinit.html                               nothing (a course's routine exercise page, 46.2: test_rutiini_selain.py checks it in every run)
   site/<lang>/FY9-valmentaja.html                              nothing (the FY9 coach page, 11b PR 4; test_valmentaja_coach.py checks it in every run)
   site/<lang>/fy9-minikoe-*.html                               nothing of its own (the FY9 minikoe pages, 11b PR 6: cut out of the unit pages, which are in the plan; test_koetila.py and a layout step check them in every run)
