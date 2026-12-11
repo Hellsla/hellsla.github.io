@@ -336,3 +336,11 @@ figure (`figcat.source_slice`), so only a change to that figure stales the revie
 words come from the owner's `content/<lang>/…/figures.json`, its decimal sign from `lang/<lang>.json`.
 `python scripts/test_figcat.py` tests all of this.
 
+## FY9 heat map (work queue 69.2)
+The coach page `FY9-valmentaja.html` has a section *Harjoittele*: 16 units × 6 competencies (`templates/valmentaja.js` `showHeat`, styles `.coach-heat*` in `templates/site.css`, texts `coach.heat_*`, `coach.tier_*`, `coach.open_pack` in `lang/`). A cell is the state `flCoach.cells` already computes (mark, word and colour, never colour alone); opening it shows the pack: the unit's tasks of that competency by tier (Rutiini, Perus, YO-tyyli) and *Avaa paketti* (the easiest task not yet tried). Nothing is stored or sent; the grid is one tab stop with arrow-key movement. Tests: `scripts/test_valmentaja_coach.py` (heat map cases, 360 and 1280 px, three languages). Captures (example log, not real data): `docs/audits/2026-12-11-fy9-lampokartta/lampokartta-360.png` and `lampokartta-1280.png`.
+
+![360 px](docs/audits/2026-12-11-fy9-lampokartta/lampokartta-360.png)
+![1280 px](docs/audits/2026-12-11-fy9-lampokartta/lampokartta-1280.png)
+
+Review log (69.2): visual PASS; pedagogy FAIL on the first version (the done state only by colour, abbreviations at 360 px unreadable), fixed (✓ and hidden "Tehty", the full name of the focused or open cell above the grid, *Avaa paketti* under the heading with the named first task, tasks by minutes), then pedagogy PASS on the second round.
+For the teacher: the Harjoittele state was a yellow cell with "!" in the approved mockup; the pedagogy reviewer found it pressuring. Chosen instead: the mark "→" and a paler yellow, same information (mark, word, colour). New texts to read: "N tehtävää" (`heat_n`), the short column and row names (`heat_comp`, `heat_unit`), "Tehty" reused from `path_done`. The pack stands under the grid also at 1280 px (one 38 rem reading column), not beside it as in the mockup. The older *Osaamisalueet* box is kept; whether it stays is the coordinator's decision.

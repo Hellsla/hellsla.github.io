@@ -1,0 +1,984 @@
+{
+ "v": 1,
+ "tehtavat": [
+  {
+   "id": "p-1",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-3"
+   ],
+   "nimi": "The clock runs too fast",
+   "kysymys": "You measure the same time interval five times, and the clock you use always runs slightly too fast. What kind of error is this?",
+   "choices": [
+    {
+     "text": "Systematic error: it shifts all the results in the same direction.",
+     "correct": true,
+     "feedback": "Correct. The clock runs too fast in every measurement, so all the results are off in the same direction."
+    },
+    {
+     "text": "Random error: the mean removes it.",
+     "feedback": "Random error pushes results sometimes one way and sometimes the other. Here the error is in the same direction every time, and the mean does not remove it."
+    },
+    {
+     "text": "Gross error: one result differs from the others.",
+     "feedback": "In a gross error a single result differs clearly from the others. Here all the results are equally too large or too small."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** A systematic error shifts every result in the same direction, while a random error scatters results in both directions.",
+    "**Conclusion:** The clock's error is the same in every measurement, so it is systematic. Repeating the measurement does not remove it."
+   ]
+  },
+  {
+   "id": "p-2",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-3"
+   ],
+   "nimi": "Mean",
+   "kysymys": "You measured the period of a pendulum five times: $2.42\\,\\text{s}$, $2.38\\,\\text{s}$, $2.45\\,\\text{s}$, $2.39\\,\\text{s}$ and $2.41\\,\\text{s}$. Calculate the mean.",
+   "answer": 2.41,
+   "unit": "s",
+   "tolerance": 0.005,
+   "mistakes": [
+    {
+     "value": 12.05,
+     "feedback": "Your sum is correct, but the mean also requires dividing by the number of measurements $n = 5$."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** five measurement results $x_i$; the mean $\\bar{x}$ is asked.",
+    "**Principle:** The best estimate from repeated measurements is the mean $\\bar{x} = \\dfrac{\\sum x_i}{n}$.",
+    "**Substitution:** $\\bar{x} = \\dfrac{2.42 + 2.38 + 2.45 + 2.39 + 2.41}{5}\\,\\text{s} = \\dfrac{12.05}{5}\\,\\text{s} = 2.41\\,\\text{s}$.",
+    "**Sanity check:** The mean lies between the smallest and the largest result, as it should."
+   ]
+  },
+  {
+   "id": "p-3",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-3"
+   ],
+   "figure": "fy1-3/pendulum-dots",
+   "nimi": "Range from a figure",
+   "kysymys": "The figure shows the time of ten swings of a pendulum in five repetitions. What is the difference between the largest and the smallest result, that is, the range?",
+   "answer": 0.7,
+   "unit": "s",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 0.35,
+     "feedback": "That is half of the range. The question asked for the whole range: largest minus smallest."
+    },
+    {
+     "value": 12.9,
+     "feedback": "That is the largest result. The range is the difference between the largest and the smallest result."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** five results are read from the figure; $t_\\text{max} - t_\\text{min}$ is asked.",
+    "**Reading:** the smallest result is $12.2\\,\\text{s}$ and the largest $12.9\\,\\text{s}$.",
+    "**Substitution:** $t_\\text{max} - t_\\text{min} = 12.9\\,\\text{s} - 12.2\\,\\text{s} = 0.7\\,\\text{s}$.",
+    "**Sanity check:** The range is less than one second, and the points fit inside it."
+   ]
+  },
+  {
+   "id": "p-4",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-3"
+   ],
+   "nimi": "Relative uncertainty",
+   "kysymys": "A length has been measured with the result $25.0\\,\\text{cm} \\pm 0.5\\,\\text{cm}$. Calculate the relative uncertainty as a percentage.",
+   "answer": 2.0,
+   "unit": "%",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 0.02,
+     "feedback": "The ratio $0.02$ is correct, but the answer was asked as a percentage: multiply by one hundred."
+    },
+    {
+     "value": 50,
+     "feedback": "You divided the result by the uncertainty. Relative uncertainty is the uncertainty divided by the result."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** result $\\bar{x} = 25.0\\,\\text{cm}$ and uncertainty $\\Delta x = 0.5\\,\\text{cm}$; $\\varepsilon$ is asked as a percentage.",
+    "**Principle:** Relative uncertainty is the share of the uncertainty in the result: $\\varepsilon = \\dfrac{\\Delta x}{\\bar{x}} \\cdot 100\\,\\%$.",
+    "**Substitution:** $\\varepsilon = \\dfrac{0.5\\,\\text{cm}}{25.0\\,\\text{cm}} \\cdot 100\\,\\% = 2.0\\,\\%$.",
+    "**Sanity check:** The uncertainty is a small part of the result, so a figure of a few percent is reasonable."
+   ]
+  },
+  {
+   "id": "p-5",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-2"
+   ],
+   "nimi": "Significant figures",
+   "kysymys": "How many significant figures does the number $0.0450$ have?",
+   "choices": [
+    {
+     "text": "Two",
+     "feedback": "The trailing zero is significant because it shows the precision of the measurement. The significant figures are $4$, $5$ and the trailing zero."
+    },
+    {
+     "text": "Three",
+     "correct": true,
+     "feedback": "Correct. The significant figures are $4$, $5$ and the trailing zero. The leading zeros only locate the decimal point."
+    },
+    {
+     "text": "Four",
+     "feedback": "Leading zeros are not significant. They only show where the decimal point is."
+    },
+    {
+     "text": "Five",
+     "feedback": "Leading zeros are not significant. The number has three significant figures."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** The significant figures are all the digits starting from the first nonzero digit, trailing zeros included.",
+    "**Conclusion:** In $0.0450$ the significant figures are $4$, $5$ and $0$, so there are three digits."
+   ]
+  },
+  {
+   "id": "p-6",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-2"
+   ],
+   "nimi": "From millimetres to metres",
+   "kysymys": "Convert $2.5\\,\\text{mm}$ to metres.",
+   "answer": 0.0025,
+   "unit": "m",
+   "tolerance": 0.01,
+   "mistakes": [
+    {
+     "value": 0.25,
+     "feedback": "This would be $2.5\\,\\text{mm}$ in centimetres. To convert to metres, divide by one thousand."
+    },
+    {
+     "value": 2500,
+     "feedback": "You multiplied by one thousand. A millimetre is a smaller unit than a metre, so the numerical value must get smaller."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $2.5\\,\\text{mm}$; the length in $\\text{m}$ is asked.",
+    "**Principle:** The prefix milli means one thousandth: $1\\,\\text{mm} = 10^{-3}\\,\\text{m}$.",
+    "**Substitution:** $2.5\\,\\text{mm} = 2.5 \\cdot 10^{-3}\\,\\text{m} = 0.0025\\,\\text{m}$.",
+    "**Sanity check:** A length of a few millimetres is a fraction of a metre, so the number must be much smaller than one."
+   ]
+  },
+  {
+   "id": "p-7",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-2"
+   ],
+   "nimi": "Kilometres per hour",
+   "kysymys": "A car's speed is $36\\,\\text{km/h}$. Give the speed in $\\text{m/s}$.",
+   "answer": 10,
+   "unit": "m/s",
+   "tolerance": 0.01,
+   "mistakes": [
+    {
+     "value": 129.6,
+     "feedback": "You multiplied by $3.6$. When converting $\\text{km/h}$ to $\\text{m/s}$, divide by $3.6$."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $36\\,\\text{km/h}$; the speed in $\\text{m/s}$ is asked.",
+    "**Principle:** $1\\,\\text{km} = 1000\\,\\text{m}$ and $1\\,\\text{h} = 3600\\,\\text{s}$, so $1\\,\\text{km/h} = \\dfrac{1}{3.6}\\,\\text{m/s}$.",
+    "**Substitution:** $v = \\dfrac{36}{3.6}\\,\\text{m/s} = 10\\,\\text{m/s}$.",
+    "**Sanity check:** A city speed of $36\\,\\text{km/h}$ is about $10\\,\\text{m/s}$, a familiar and reasonable value."
+   ]
+  },
+  {
+   "id": "p-8",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-2"
+   ],
+   "nimi": "Millisecond",
+   "kysymys": "What is the value of the unit $\\text{ms}$, the millisecond, in seconds?",
+   "choices": [
+    {
+     "text": "$10^{3}\\,\\text{s}$",
+     "feedback": "A thousand seconds would be a kilosecond. The prefix milli means one thousandth."
+    },
+    {
+     "text": "$10^{-6}\\,\\text{s}$",
+     "feedback": "A millionth of a second is a microsecond. Milli means one thousandth."
+    },
+    {
+     "text": "$10^{-3}\\,\\text{s}$",
+     "correct": true,
+     "feedback": "Correct. The prefix milli means one thousandth: $1\\,\\text{ms} = 10^{-3}\\,\\text{s}$."
+    },
+    {
+     "text": "$10^{-1}\\,\\text{s}$",
+     "feedback": "A tenth of a second would be a decisecond. Milli means one thousandth."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** The prefix milli (m) is the factor $10^{-3}$.",
+    "**Conclusion:** $1\\,\\text{ms} = 10^{-3}\\,\\text{s}$."
+   ]
+  },
+  {
+   "id": "p-9",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-2"
+   ],
+   "figure": "fy1-2/ruler-read",
+   "nimi": "Length of a rod with a ruler",
+   "kysymys": "In the figure an aluminium rod is next to a ruler. What is the length of the rod in centimetres?",
+   "answer": 11.6,
+   "unit": "cm",
+   "tolerance": 0.005,
+   "mistakes": [
+    {
+     "value": 13.6,
+     "feedback": "You read only the right end. The rod starts at $2.0\\,\\text{cm}$, so subtract the reading of the left end."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** the positions of both ends of the rod are read from the ruler; the length is asked.",
+    "**Principle:** The rod does not start at the zero of the ruler, so the length is the difference of the end readings: $l = x_2 - x_1$.",
+    "**Substitution:** $l = 13.6\\,\\text{cm} - 2.0\\,\\text{cm} = 11.6\\,\\text{cm}$.",
+    "**Sanity check:** The rod fits on the $15\\,\\text{cm}$ scale of the ruler and is shorter than the whole scale."
+   ]
+  },
+  {
+   "id": "p-10",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-7"
+   ],
+   "figure": "fy1-7/cylinders-read",
+   "nimi": "Volume from a measuring cylinder",
+   "kysymys": "The figure shows a measuring cylinder before and after a metal object is submerged in the water. What is the volume of the object in $\\text{cm}^3$?",
+   "answer": 10,
+   "unit": "cm³",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 50,
+     "feedback": "You read only the final volume. The volume of the object is the rise of the surface, that is, final volume minus initial volume."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** the water level before and after submerging; the volume of the object is asked.",
+    "**Principle:** A submerged object displaces its own volume of water, so $V = V_2 - V_1$. Also $1\\,\\text{ml} = 1\\,\\text{cm}^3$.",
+    "**Substitution:** $V = 50\\,\\text{ml} - 40\\,\\text{ml} = 10\\,\\text{ml} = 10\\,\\text{cm}^3$.",
+    "**Sanity check:** The volume of the object cannot be greater than the rise of the water in the cylinder."
+   ]
+  },
+  {
+   "id": "p-11",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "graph"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-4"
+   ],
+   "figure": "fy1-4/pick-polyline",
+   "nimi": "Presenting measurement points",
+   "kysymys": "According to the model, the quantities in the figure should depend on each other linearly. What is wrong with how the figure presents them?",
+   "choices": [
+    {
+     "text": "The points have been joined with a polyline. For a linear model a single straight line is fitted among the points, because the deviations of the points from the line are due to measurement errors.",
+     "correct": true,
+     "feedback": "Correct. A polyline would follow the measurement errors too. When the model is linear, a single straight line is fitted among the points."
+    },
+    {
+     "text": "The points should be joined with a curve.",
+     "feedback": "A curve would follow the measurement errors just like a polyline. For a linear model a straight line is fitted."
+    },
+    {
+     "text": "The polyline is right because it passes through every point.",
+     "feedback": "The data points are scattered because of errors, and passing through every point does not make the line better."
+    },
+    {
+     "text": "The polyline is right when the axes have quantities and units.",
+     "feedback": "Quantities and units on the axes are necessary, but they do not make a polyline a suitable fit."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** In a linear model a single straight line is fitted among the data points, representing the whole data set.",
+    "**Conclusion:** A polyline passes through every point and so follows the variation of the measurement errors. A straight line smooths it out."
+   ]
+  },
+  {
+   "id": "p-12",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "graph"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-4"
+   ],
+   "figure": "fy1-4/pick-centre",
+   "nimi": "Is the fit valid",
+   "kysymys": "The figure shows six data points and a straight line. Is the line a valid fit?",
+   "choices": [
+    {
+     "text": "No: the line must pass through every data point.",
+     "feedback": "Scattered points do not fit on one line. A fitted line runs among the points and does not pass through every point."
+    },
+    {
+     "text": "Yes: the line runs through the middle of the set of points, and there are points on both sides of it.",
+     "correct": true,
+     "feedback": "Correct. A good fit runs among the points so that there are points on both sides of it."
+    },
+    {
+     "text": "No: the line must pass through the origin, even though the model does not require it.",
+     "feedback": "A line has to pass through the origin only if the model requires it. The fit is made according to the data."
+    },
+    {
+     "text": "No: the line must pass through the first and the last point.",
+     "feedback": "The end points are data points among the others, and their error would distort the line. The line is fitted to the whole data set."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** A fitted line describes the whole data set. There are points on both sides of it, and it need not hit every point.",
+    "**Conclusion:** The line in the figure runs through the middle of the set of points and there are points on both sides of it, so it is a valid fit."
+   ]
+  },
+  {
+   "id": "p-13",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "graph"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-4"
+   ],
+   "nimi": "Unit of the slope",
+   "kysymys": "On a graph the vertical axis has the distance $s$ in $\\text{m}$ and the horizontal axis the time $t$ in $\\text{s}$. What is the unit of the slope of the line?",
+   "choices": [
+    {
+     "text": "$\\text{s/m}$",
+     "feedback": "This would be the inverse ratio. The slope is the change on the vertical axis divided by the change on the horizontal axis."
+    },
+    {
+     "text": "$\\text{m/s}$",
+     "correct": true,
+     "feedback": "Correct. $k = \\dfrac{\\Delta s}{\\Delta t}$, so the unit is $\\text{m/s}$ and the slope is the speed."
+    },
+    {
+     "text": "$\\text{m} \\cdot \\text{s}$",
+     "feedback": "The unit of a product would come from multiplying. The slope is a quotient."
+    },
+    {
+     "text": "$\\text{m}$",
+     "feedback": "The slope has the unit of the vertical axis divided by the unit of the horizontal axis, not just the unit of the vertical axis."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** $k = \\dfrac{\\Delta y}{\\Delta x}$, so the unit is the unit of the vertical axis divided by the unit of the horizontal axis.",
+    "**Conclusion:** $[k] = \\dfrac{\\text{m}}{\\text{s}}$."
+   ]
+  },
+  {
+   "id": "p-14",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-4"
+   ],
+   "nimi": "Slope from two points",
+   "kysymys": "A fitted line passes through the points $(2.0\\,\\text{s};\\ 1.5\\,\\text{m})$ and $(8.0\\,\\text{s};\\ 4.5\\,\\text{m})$. Calculate the slope of the line.",
+   "answer": 0.5,
+   "unit": "m/s",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 2.0,
+     "feedback": "You divided the wrong way round. The slope is $\\Delta s / \\Delta t$, the change in distance divided by the change in time."
+    },
+    {
+     "value": 0.5625,
+     "feedback": "You divided just the $s$ of one point by its $t$. The slope is calculated from the differences of the points, because the line does not pass through the origin."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** two points of the line far from each other; $k$ is asked.",
+    "**Principle:** $k = \\dfrac{\\Delta s}{\\Delta t}$, where the changes are read as differences of two points.",
+    "**Substitution:** $k = \\dfrac{4.5\\,\\text{m} - 1.5\\,\\text{m}}{8.0\\,\\text{s} - 2.0\\,\\text{s}} = \\dfrac{3.0\\,\\text{m}}{6.0\\,\\text{s}} = 0.50\\,\\text{m/s}$.",
+    "**Sanity check:** The unit $\\text{m/s}$ is the unit of speed, and the value is of the order of walking speed."
+   ]
+  },
+  {
+   "id": "p-15",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-4"
+   ],
+   "nimi": "Constant term",
+   "kysymys": "The equation of a line is $y = kx + b$. What does the constant term $b$ tell you?",
+   "choices": [
+    {
+     "text": "The steepness of the line.",
+     "feedback": "The steepness is described by the slope $k$, not by the constant term."
+    },
+    {
+     "text": "The point where the line crosses the horizontal axis.",
+     "feedback": "The intersection with the horizontal axis is found when $y = 0$. The constant term relates to the vertical axis."
+    },
+    {
+     "text": "The value of $y$ when $x = 0$, that is, the point where the line crosses the vertical axis.",
+     "correct": true,
+     "feedback": "Correct. When $x = 0$, $y = b$."
+    },
+    {
+     "text": "The uncertainty of the measurements.",
+     "feedback": "Uncertainty is denoted by $\\Delta x$. The constant term is a part of the equation of a line."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** Substitute $x = 0$ into the equation.",
+    "**Conclusion:** $y = k \\cdot 0 + b = b$, so $b$ is the point where the line crosses the vertical axis."
+   ]
+  },
+  {
+   "id": "p-16",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-3"
+   ],
+   "nimi": "What repetition removes",
+   "kysymys": "You measure the same quantity many times and calculate the mean. What does this accomplish?",
+   "choices": [
+    {
+     "text": "It removes all errors.",
+     "feedback": "Repetition does not remove all errors. A systematic error remains in the mean."
+    },
+    {
+     "text": "It reduces the effect of random error but does not remove systematic error.",
+     "correct": true,
+     "feedback": "Correct. Random deviations average out in the mean, but an error in a constant direction remains."
+    },
+    {
+     "text": "It removes systematic error but not random error.",
+     "feedback": "The opposite is true. A systematic error is the same in every measurement, so the mean does not remove it."
+    },
+    {
+     "text": "It does not change the result in any way.",
+     "feedback": "The mean reduces the effect of random error, so it improves the result."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** Random deviations are sometimes positive and sometimes negative, so they partly cancel each other in the mean.",
+    "**Conclusion:** A systematic error is in the same direction in every measurement, so the mean is off by that amount as well."
+   ]
+  },
+  {
+   "id": "p-17",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-3"
+   ],
+   "nimi": "Zero point of a scale",
+   "kysymys": "An empty kitchen scale shows $3.2\\,\\text{g}$. When an iron piece is put on the pan, the scale shows $48.7\\,\\text{g}$. Calculate the mass of the piece.",
+   "answer": 45.5,
+   "unit": "g",
+   "tolerance": 0.005,
+   "mistakes": [
+    {
+     "value": 48.7,
+     "feedback": "That is the reading of the scale. It includes the error of the empty scale, so subtract the zero reading."
+    },
+    {
+     "value": 51.9,
+     "feedback": "You added the zero reading. The scale showed too much when empty, so the zero reading must be subtracted."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** zero reading $3.2\\,\\text{g}$ and reading with the piece $48.7\\,\\text{g}$; the mass of the piece is asked.",
+    "**Principle:** The zero point of the scale is wrong, which is a systematic error. It is corrected by subtracting the zero reading from the reading: $m = m_\\text{reading} - m_0$.",
+    "**Substitution:** $m = 48.7\\,\\text{g} - 3.2\\,\\text{g} = 45.5\\,\\text{g}$.",
+    "**Reasonableness:** The corrected mass is smaller than the reading, because the scale showed too much even when empty."
+   ]
+  },
+  {
+   "id": "p-18",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-2",
+    "fy1-3"
+   ],
+   "nimi": "Reporting the result",
+   "kysymys": "The mean is $4.3127\\,\\text{m/s}$ and the uncertainty $0.0647\\,\\text{m/s}$. How is the result reported correctly?",
+   "choices": [
+    {
+     "text": "$4.3127 \\pm 0.0647\\,\\text{m/s}$",
+     "feedback": "All the digits of the calculator were kept. The uncertainty is rounded to one significant figure and the result to the same decimal place."
+    },
+    {
+     "text": "$4.3 \\pm 0.06\\,\\text{m/s}$",
+     "feedback": "The result is rounded more coarsely than the uncertainty. Both are given to the same decimal place."
+    },
+    {
+     "text": "$4.31 \\pm 0.0647\\,\\text{m/s}$",
+     "feedback": "The uncertainty must be rounded to one significant figure, that is, to $0.06$."
+    },
+    {
+     "text": "$4.31 \\pm 0.06\\,\\text{m/s}$",
+     "correct": true,
+     "feedback": "Correct. The uncertainty has one significant figure ($0.06$) and the result is rounded to the same decimal place ($4.31$)."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** The uncertainty is rounded to one significant figure (two, if the first digit is one), and the result is rounded to the same decimal place.",
+    "**Conclusion:** $0.0647 \\to 0.06$, so the result is rounded to hundredths: $4.3127 \\to 4.31$. The result is $4.31 \\pm 0.06\\,\\text{m/s}$."
+   ]
+  },
+  {
+   "id": "p-19",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 3,
+   "review": [
+    "fy1-3"
+   ],
+   "nimi": "Relative uncertainty of a length",
+   "kysymys": "You measured the length of an object four times: $20.4\\,\\text{cm}$, $20.8\\,\\text{cm}$, $20.6\\,\\text{cm}$ and $20.2\\,\\text{cm}$. Calculate the relative uncertainty of the result as a percentage.",
+   "answer": 1.5,
+   "unit": "%",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 2.9,
+     "feedback": "You used the whole range. The uncertainty is half of the range, that is, $0.3\\,\\text{cm}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** four lengths; the relative uncertainty $\\varepsilon$ is asked as a percentage.",
+    "**Principle:** The best estimate is the mean $\\bar{x}$, the uncertainty is half of the range $\\Delta x = \\dfrac{x_\\text{max} - x_\\text{min}}{2}$ and $\\varepsilon = \\dfrac{\\Delta x}{\\bar{x}} \\cdot 100\\,\\%$.",
+    "**Intermediate results:** $\\bar{x} = \\dfrac{20.4 + 20.8 + 20.6 + 20.2}{4}\\,\\text{cm} = 20.5\\,\\text{cm}$ and $\\Delta x = \\dfrac{20.8\\,\\text{cm} - 20.2\\,\\text{cm}}{2} = 0.3\\,\\text{cm}$.",
+    "**Substitution:** $\\varepsilon = \\dfrac{0.3\\,\\text{cm}}{20.5\\,\\text{cm}} \\cdot 100\\,\\% = 1.5\\,\\%$.",
+    "**Sanity check:** The uncertainty is a small part of the result, and two significant figures match the precision of the data."
+   ]
+  },
+  {
+   "id": "p-20",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "math"
+   ],
+   "min": 3,
+   "review": [
+    "fy1-3"
+   ],
+   "figure": "fy1-3/pendulum-dots",
+   "nimi": "Result from five repetitions",
+   "kysymys": "The figure shows the time of ten swings of a pendulum in five repetitions. The result is reported in the form mean $\\pm$ half of the range. Which result is written correctly?",
+   "choices": [
+    {
+     "text": "$12.56 \\pm 0.35\\,\\text{s}$",
+     "feedback": "Calculated correctly, but the uncertainty has not been rounded to one significant figure, nor the result to the same decimal place."
+    },
+    {
+     "text": "$12.6 \\pm 0.7\\,\\text{s}$",
+     "feedback": "You used the whole range. The uncertainty is half of the range."
+    },
+    {
+     "text": "$12.6 \\pm 0.4\\,\\text{s}$",
+     "correct": true,
+     "feedback": "Correct. The mean is $12.56\\,\\text{s}$ and half of the range $0.35\\,\\text{s}$. The uncertainty is rounded to $0.4\\,\\text{s}$ and the result to the same decimal place."
+    },
+    {
+     "text": "$13 \\pm 0.4\\,\\text{s}$",
+     "feedback": "The result is rounded more coarsely than the uncertainty. Both are given to the same decimal place."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading:** the results are $12.2\\,\\text{s}$, $12.4\\,\\text{s}$, $12.6\\,\\text{s}$, $12.7\\,\\text{s}$ and $12.9\\,\\text{s}$.",
+    "**Principle:** $\\bar{t} = \\dfrac{\\sum t_i}{n}$ and $\\Delta t = \\dfrac{t_\\text{max} - t_\\text{min}}{2}$; the uncertainty is rounded to one significant figure and the result to the same decimal place.",
+    "**Substitution:** $\\bar{t} = \\dfrac{62.8\\,\\text{s}}{5} = 12.56\\,\\text{s}$ and $\\Delta t = \\dfrac{12.9\\,\\text{s} - 12.2\\,\\text{s}}{2} = 0.35\\,\\text{s} \\approx 0.4\\,\\text{s}$.",
+    "**Answer:** $t = 12.6 \\pm 0.4\\,\\text{s}$."
+   ]
+  },
+  {
+   "id": "p-21",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 3,
+   "review": [
+    "fy1-7"
+   ],
+   "figure": "fy1-7/cylinders-read",
+   "nimi": "Density from a measuring cylinder result",
+   "kysymys": "The mass of the metal piece in the figure is $79\\,\\text{g}$. Calculate the density of the piece in $\\text{kg/m}^3$.",
+   "answer": 7900,
+   "unit": "kg/m³",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 7.9,
+     "feedback": "This is the density in $\\text{g/cm}^3$. Convert it: $1\\,\\text{g/cm}^3 = 1000\\,\\text{kg/m}^3$."
+    },
+    {
+     "value": 1580,
+     "feedback": "You used the whole final volume $50\\,\\text{ml}$ as the volume. The volume of the piece is the rise of the water level: final volume minus initial volume."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** mass $m = 79\\,\\text{g}$ and the volume from the readings of the measuring cylinder; the density $\\rho$ is asked in $\\text{kg/m}^3$.",
+    "**Principle:** $\\rho = \\dfrac{m}{V}$. The volume is the rise of the water: $V = 50\\,\\text{ml} - 40\\,\\text{ml} = 10\\,\\text{cm}^3$.",
+    "**Conversions:** $m = 79\\,\\text{g} = 0.079\\,\\text{kg}$ and $V = 10\\,\\text{cm}^3 = 1.0 \\cdot 10^{-5}\\,\\text{m}^3$.",
+    "**Substitution:** $\\rho = \\dfrac{0.079\\,\\text{kg}}{1.0 \\cdot 10^{-5}\\,\\text{m}^3} = 7.9 \\cdot 10^{3}\\,\\text{kg/m}^3$.",
+    "**Reasonableness:** The density is close to that of iron, so the value is reasonable for a metal."
+   ]
+  },
+  {
+   "id": "p-22",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 3,
+   "review": [
+    "fy1-7"
+   ],
+   "figure": "fy1-7/gold-bar",
+   "nimi": "Mass of a gold bar",
+   "kysymys": "The density of gold is $19.3\\,\\text{g/cm}^3$. Calculate the mass of the gold bar in the figure in kilograms.",
+   "answer": 1.93,
+   "unit": "kg",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 1930,
+     "feedback": "This is the mass in grams. Kilograms were asked: divide by one thousand."
+    },
+    {
+     "value": 0.193,
+     "feedback": "You used $10\\,\\text{cm}^3$ as the volume. The volume is the product of all three edges."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** the edges of the bar are read from the figure ($10.0\\,\\text{cm}$, $5.0\\,\\text{cm}$ and $2.0\\,\\text{cm}$), density $\\rho = 19.3\\,\\text{g/cm}^3$; the mass $m$ is asked in $\\text{kg}$.",
+    "**Principle:** $m = \\rho V$, and the volume of a rectangular block is $V = abc$.",
+    "**Substitution:** $V = 10.0\\,\\text{cm} \\cdot 5.0\\,\\text{cm} \\cdot 2.0\\,\\text{cm} = 100\\,\\text{cm}^3$ and $m = 19.3\\,\\text{g/cm}^3 \\cdot 100\\,\\text{cm}^3 = 1930\\,\\text{g} = 1.93\\,\\text{kg}$.",
+    "**Reasonableness:** Gold is very dense, so a bar the size of a palm weighs about two kilograms."
+   ]
+  },
+  {
+   "id": "p-23",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "graph"
+   ],
+   "min": 4,
+   "review": [
+    "fy1-4"
+   ],
+   "figure": "fy1-4/scatter-points",
+   "nimi": "Extrapolating the distance of a cart",
+   "kysymys": "The figure shows the distance travelled by a cart as a function of time at the moments $1\\,\\text{s}\\ldots6\\,\\text{s}$. The points lie approximately on a straight line through the origin. What is a reasonable estimate for the distance at the moment $9\\,\\text{s}$, if the motion continues in the same way?",
+   "choices": [
+    {
+     "text": "About $2.9\\,\\text{m}$",
+     "feedback": "This is the value of the last data point at $6\\,\\text{s}$. The line is extended to the moment $9\\,\\text{s}$."
+    },
+    {
+     "text": "About $4.4\\,\\text{m}$",
+     "correct": true,
+     "feedback": "Correct. The slope of the line is about $0.48\\,\\text{m/s}$, so the distance at $9\\,\\text{s}$ is about $4.4\\,\\text{m}$."
+    },
+    {
+     "text": "About $6.5\\,\\text{m}$",
+     "feedback": "This would correspond to a slope of about $0.7\\,\\text{m/s}$, which is steeper than the line fitted to the points."
+    },
+    {
+     "text": "About $9\\,\\text{m}$",
+     "feedback": "This would correspond to a speed of $1\\,\\text{m/s}$. According to the points the speed is about half of that."
+    }
+   ],
+   "ratkaisu": [
+    "**Reading:** time is counted from the start of the motion, so the fitted line passes through the origin: $s = kt$. The line runs among the points close to the point $(6\\,\\text{s};\\ 2.9\\,\\text{m})$, so $k \\approx \\dfrac{2.9\\,\\text{m}}{6\\,\\text{s}} \\approx 0.48\\,\\text{m/s}$.",
+    "**Substitution:** $s(9\\,\\text{s}) = kt \\approx 0.48\\,\\text{m/s} \\cdot 9\\,\\text{s} \\approx 4.4\\,\\text{m}$ (an estimate, accuracy about $\\pm 0.2\\,\\text{m}$).",
+    "**Note:** The result is a prediction of the model outside the measured range. It holds only if the motion really continues in the same way."
+   ]
+  },
+  {
+   "id": "p-24",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 4,
+   "review": [
+    "fy1-4"
+   ],
+   "nimi": "Heating rate of water",
+   "kysymys": "According to a fitted line the temperature of water rises so that the line passes through the points $(1.0\\,\\text{min};\\ 25\\,{}^\\circ\\text{C})$ and $(5.0\\,\\text{min};\\ 49\\,{}^\\circ\\text{C})$. Calculate the heating rate in $^\\circ\\text{C/s}$.",
+   "answer": 0.1,
+   "unit": "°C/s",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 6.0,
+     "feedback": "This is the heating rate in ${}^\\circ\\text{C/min}$. Convert minutes to seconds: divide the number by $60$."
+    },
+    {
+     "value": 360,
+     "feedback": "You multiplied $6.0$ by $60$. A minute has $60$ seconds, so the temperature rises less per second: divide by $60$."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** two points of the line; the slope $k = \\dfrac{\\Delta \\theta}{\\Delta t}$ in ${}^\\circ\\text{C/s}$ is asked.",
+    "**Principle:** The slope is the change on the vertical axis divided by the change on the horizontal axis. The time is converted to seconds: $\\Delta t = 4.0\\,\\text{min} = 240\\,\\text{s}$.",
+    "**Substitution:** $k = \\dfrac{49\\,{}^\\circ\\text{C} - 25\\,{}^\\circ\\text{C}}{240\\,\\text{s}} = \\dfrac{24\\,{}^\\circ\\text{C}}{240\\,\\text{s}} = 0.10\\,{}^\\circ\\text{C/s}$.",
+    "**Sanity check:** In a minute the temperature rises $6.0\\,{}^\\circ\\text{C}$, and in a second one sixtieth of that, that is, $0.10\\,{}^\\circ\\text{C}$."
+   ]
+  },
+  {
+   "id": "p-25",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 5,
+   "review": [
+    "fy1-4",
+    "fy1-6"
+   ],
+   "nimi": "Acceleration of free fall from linearisation",
+   "kysymys": "The period of a pendulum is $T = 2\\pi\\sqrt{L/g}$, so $T^2 = \\dfrac{4\\pi^2}{g}\\,L$. When $T^2$ is plotted as a function of the length $L$, the data points lie on a line whose slope is $4.03\\,\\text{s}^2/\\text{m}$. Calculate the acceleration of free fall $g$.",
+   "answer": 9.8,
+   "unit": "m/s²",
+   "tolerance": 0.01,
+   "mistakes": [
+    {
+     "value": 0.102,
+     "feedback": "You divided the slope by $4\\pi^2$. The slope is $4\\pi^2/g$, so $g = 4\\pi^2/k$."
+    },
+    {
+     "value": 39.5,
+     "feedback": "This is $4\\pi^2$. Divide it still by the slope."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** slope $k = 4.03\\,\\text{s}^2/\\text{m}$; $g$ is asked.",
+    "**Principle:** The slope of the line $T^2 = kL$ is $k = \\dfrac{4\\pi^2}{g}$. Solving for $g$: $g = \\dfrac{4\\pi^2}{k}$.",
+    "**Substitution:** $g = \\dfrac{4\\pi^2}{4.03\\,\\text{s}^2/\\text{m}} = \\dfrac{39.48}{4.03}\\,\\text{m/s}^2 = 9.80\\,\\text{m/s}^2$.",
+    "**Sanity check:** The result is close to the known value $9.81\\,\\text{m/s}^2$, so the linearisation has been done correctly."
+   ]
+  },
+  {
+   "id": "p-26",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "graph"
+   ],
+   "min": 3,
+   "review": [
+    "fy1-4",
+    "fy3-9"
+   ],
+   "nimi": "Inverse proportionality to a straight line",
+   "kysymys": "The pressure $p$ of a gas is inversely proportional to the volume $V$, that is, $p = a/V$. Which quantities should be plotted on the axes so that the data points lie on a straight line?",
+   "choices": [
+    {
+     "text": "$p$ on the vertical axis and $V$ on the horizontal axis",
+     "feedback": "The graph would be a curve, because $p = a/V$ is not a line. Linearisation requires changing one axis."
+    },
+    {
+     "text": "$p$ on the vertical axis and $1/V$ on the horizontal axis",
+     "correct": true,
+     "feedback": "Correct. With $x = 1/V$ we get $p = a\\,x$, which is a line through the origin. The slope is $a$."
+    },
+    {
+     "text": "$p$ on the vertical axis and $V^2$ on the horizontal axis",
+     "feedback": "This would give $p = a/\\sqrt{x}$, which is not a line."
+    },
+    {
+     "text": "$p$ on the vertical axis and $\\sqrt{V}$ on the horizontal axis",
+     "feedback": "This would give $p = a/x^2$, which is not a line."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** A line is obtained when the quantity on the vertical axis is a multiple of the quantity on the horizontal axis: $y = kx$.",
+    "**Conclusion:** Choose $y = p$ and $x = 1/V$. Then $p = a \\cdot \\dfrac{1}{V} = a\\,x$, and the slope is $k = a$."
+   ]
+  },
+  {
+   "id": "p-27",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "experiment"
+   ],
+   "min": 3,
+   "review": [
+    "fy1-3"
+   ],
+   "nimi": "Thickness of paper from a stack",
+   "kysymys": "A stack of copy paper is measured with a ruler whose scale division is $1\\,\\text{mm}$. The thickness of one sheet is about $0.1\\,\\text{mm}$. How should the thickness of a sheet be measured?",
+   "choices": [
+    {
+     "text": "Measure the height of the whole stack and divide it by the number of sheets.",
+     "correct": true,
+     "feedback": "Correct. The measured quantity is large, so the relative share of the uncertainty of the ruler is small. Dividing by the number of sheets gives the thickness of one sheet."
+    },
+    {
+     "text": "Measure one sheet with the ruler as carefully as possible.",
+     "feedback": "The uncertainty of the ruler is about $0.5\\,\\text{mm}$, many times the thickness of a sheet. Measuring a single sheet does not work."
+    },
+    {
+     "text": "Measure one sheet five times and calculate the mean.",
+     "feedback": "Repetition does not help if the scale division is larger than the quantity measured. The uncertainty does not decrease by repetition but by a larger measured quantity."
+    },
+    {
+     "text": "Use a soft ruler, because it sinks between the sheets.",
+     "feedback": "The softness of the ruler does not make the measurement more accurate."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** The measuring range is chosen so large that the relative uncertainty $\\varepsilon = \\dfrac{\\Delta x}{\\bar{x}}$ stays small.",
+    "**Conclusion:** The thickness of one sheet ($\\approx 0.1\\,\\text{mm}$) is smaller than the uncertainty of the ruler ($\\approx 0.5\\,\\text{mm}$), so measure, for example, a stack of $500$ sheets and divide the height by $500$.",
+    "**Note:** The method works if the sheets are of equal thickness."
+   ]
+  },
+  {
+   "id": "p-28",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "math"
+   ],
+   "min": 3,
+   "review": [
+    "fy1-2"
+   ],
+   "nimi": "Volume rounded correctly",
+   "kysymys": "The dimensions of a box are $12.0\\,\\text{cm}$, $5.0\\,\\text{cm}$ and $3.2\\,\\text{cm}$. What is the volume of the box, rounded correctly?",
+   "choices": [
+    {
+     "text": "$192\\,\\text{cm}^3$",
+     "feedback": "The calculator gives $192$, but the result must not be given more precisely than the least precise datum. The dimensions $5.0$ and $3.2$ have two significant figures."
+    },
+    {
+     "text": "$1.9 \\cdot 10^{2}\\,\\text{cm}^3$",
+     "correct": true,
+     "feedback": "Correct. The least precise dimensions have two significant figures, so two remain in the result: $192 \\to 1.9 \\cdot 10^{2}$."
+    },
+    {
+     "text": "$2 \\cdot 10^{2}\\,\\text{cm}^3$",
+     "feedback": "This is rounded to one significant figure. The data has at least two."
+    },
+    {
+     "text": "$192.0\\,\\text{cm}^3$",
+     "feedback": "This shows four significant figures, although the data has only two."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** three dimensions with two or three significant figures; the volume is asked.",
+    "**Principle:** The result of a product is given with as many significant figures as the least precise datum. The volume of a block is $V = abc$.",
+    "**Substitution:** $V = 12.0\\,\\text{cm} \\cdot 5.0\\,\\text{cm} \\cdot 3.2\\,\\text{cm} = 192\\,\\text{cm}^3$. The least precise dimensions have two significant figures, so $V \\approx 1.9 \\cdot 10^{2}\\,\\text{cm}^3$.",
+    "**Sanity check:** The rounded value is close to the calculator result and shows only the precision that the dimensions guarantee."
+   ]
+  }
+ ]
+}

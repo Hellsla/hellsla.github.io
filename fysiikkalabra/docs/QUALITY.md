@@ -27,6 +27,7 @@ teacher's approval of a figure, of a plan, or of a material content change: the 
 | Example exam | `/exam` | 2–4 | — |
 | Investigation, TVT guide, course unit | `/quality-audit` | 2–4 (or the visual baseline until the first material change) | `investigations.py`, `guides.py`, `units.py` |
 | Teacher figures | `/figure-fixes` | none after the teacher's approval; layout checked | `figcat.py`, layout |
+| FY9 task bank (`content/<lang>/FY9/pankki/`, work queue 69) | `python scripts/pankki.py check` (files, translation parity, the 25 % picture share; the gate: `python scripts/reviews.py pankki-status`) | – | `valmentaja.py check`, `pankki.py check`, `test_pankki.py`, `reviews.py verify` |
 | Routine exercise templates (`rutiinit/`, work queue 46) | `python scripts/rutiini.py check` (PR 1: generator and checks; content from PR 4; the three-review gate: `python scripts/reviews.py rutiini-status <COURSE>`, `rutiini_sivu.status`, 46.3) | `test_rutiini_selain.py` (PR 2: the page, the number format, the counters, 360 and 1280 px) | `rutiini.py check`, `rutiini_sivu.py check`, `test_rutiini.py` (46.3: fingerprint, gate, `check_i18n.py` translation check), `test_rutiini_selain.py` |
 | Ahjo, Kilparobotiikka, LUMA-tutor (`jaksot/`) | — | none | their own page tests |
 | TSC Flight Plan, menu, previous/next (`jaksot/transatlantic/`, 75.S2) | — | none | `test_tsc_flightplan.py` (one source, derivation, no dead links), `check_tsc_links.py` (browser, 360–1440 px) |

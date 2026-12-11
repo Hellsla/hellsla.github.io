@@ -2028,6 +2028,24 @@ main.kr-team{max-width:68rem}
 .kr-btn:hover{background:var(--kr-pink-soft)}
 .kr-btn[hidden]{display:none}
 .kr-copied{font-size:var(--fs-small);color:var(--ink-2)}
+/* 75.C1 TSC Mission Control: the hero (scripts/jaksot.py "hero"): navy, the course's sentence, three counted figures and the first photo, which loads at once. Stacked on a phone, two columns from 56 rem. */
+.kr-hero{display:grid;gap:1.25rem;margin:1.5rem 0 2rem;padding:1.25rem;border-radius:16px;background:var(--kr-navy,#012169);color:#fff}
+.kr-hero-text{display:flex;flex-direction:column;gap:1.1rem;justify-content:center;min-width:0}
+.kr-hero .kr-hero-lead{margin:0;hyphens:manual;max-width:34rem;font:900 clamp(1.25rem,1.05rem + .9vw,1.75rem)/1.35 var(--ahjo-head,var(--sans));color:#fff}
+.kr-hero .kr-hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem;margin:0;padding:0;list-style:none;max-width:none}
+.kr-hero-stats li{display:flex;flex-direction:column;gap:.2rem;padding:.6rem 0 0;border-top:3px solid var(--kr-pink,#fca5c7);font:700 var(--fs-ui) var(--sans);line-height:1.25;color:#fff}
+.kr-hero-stats strong{font:900 clamp(1.9rem,1.5rem + 1.6vw,2.6rem)/1 var(--ahjo-head,var(--sans));color:var(--kr-pink,#fca5c7)}
+.kr-hero-fig{margin:0;min-width:0}
+.kr-hero-fig .kr-fig-pic img{border-radius:10px;aspect-ratio:16/9;object-fit:cover}
+.kr-hero-fig figcaption,.kr-hero-fig .kr-credit,.kr-hero-fig .kr-credit-more,.kr-hero-fig .kr-credit-more summary{font:var(--fs-small) var(--sans);color:#e3e9fb}
+.kr-hero-fig figcaption{margin-top:.5rem}
+.kr-hero-fig .kr-credit{margin:.25rem 0 0}
+.kr-hero-fig .kr-credit-more{margin:.1rem 0 0}.kr-hero-fig .kr-credit-more summary{padding-left:0}
+.kr-hero+.notice{margin-top:1.25rem}
+.kr-hero-fig .kr-credit-more a{color:#fff}
+.kr-hero-fig :focus-visible,.kr-hero a:focus-visible{outline:3px solid var(--kr-pink,#fca5c7);outline-offset:2px}
+@media (min-width:56rem){.kr-hero{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:2rem;padding:1.75rem}}
+@media print{.kr-hero{background:none;color:#000;border:1px solid #000}.kr-hero *{color:#000!important}}
 .kr-principle{margin:1.5rem 0 2rem}
 .kr-principle blockquote{margin:0;padding:1rem 1.25rem;border-left:5px solid var(--kr-pink);border-radius:0 14px 14px 0;background:var(--kr-pink-soft);font:900 clamp(1.125rem,1rem + .5vw,1.375rem)/1.4 var(--ahjo-head);color:var(--kr-navy)}
 .kr-principle blockquote p{margin:0}
@@ -2564,6 +2582,46 @@ main.local-course>details.fy9-about{max-width:none;margin:1.2rem 0;padding:.2rem
 .coach-clear{min-height:44px;padding:0 1rem;border:1px solid var(--ink-2);border-radius:999px;background:transparent;color:var(--ink-2);font:600 var(--fs-ui) var(--sans);cursor:pointer}
 .coach-clear:hover,.coach-pathdel:hover{color:var(--ink)}
 .coach-pathdel{min-height:44px;padding:0 1rem;border:1px solid var(--ink-2);border-radius:999px;background:transparent;color:var(--ink-2);font:600 var(--fs-ui) var(--sans);cursor:pointer}
+/* the heat map of the coach page (work queue 69.2, mockup lampokartta-*.html): a mark and a word say the state, the colour only repeats it; cells 44 px high, on a phone the column and row names are short */
+.coach-heat{margin:1.6rem 0 0}
+.coach-heat[hidden]{display:none}
+.coach-heat-scroll{margin:.6rem 0 0}
+.coach-heat-table{display:table!important;overflow:visible!important;width:100%;table-layout:fixed;border-collapse:separate;border-spacing:3px;margin:0}
+.coach-heat-table th,.coach-heat-table td{padding:0;border:0;background:none;vertical-align:middle;font-weight:600;font-size:var(--fs-small);line-height:1.2}
+.coach-heat-table thead th{text-align:center;font-weight:600;font-size:.7rem;overflow-wrap:normal;hyphens:none;word-break:normal}
+.coach-heat-table tbody th{text-align:left;width:20%;padding-right:.3rem;overflow-wrap:anywhere;hyphens:auto}
+.coach-heat-table thead td{width:20%}
+.hm-short{display:none}
+.hm{display:flex;align-items:center;justify-content:center;gap:.3rem;width:100%;min-height:44px;padding:0;border:1px solid var(--line);border-radius:8px;font:700 var(--fs-ui) var(--sans);color:var(--ink);cursor:pointer}
+.hm:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.hm[aria-pressed="true"]{outline:3px solid var(--accent-deep);outline-offset:1px}
+.hm-n{font-weight:600;color:var(--ink-2)}
+.hm-empty{display:flex;align-items:center;justify-content:center;min-height:44px;color:var(--ink-2)}
+.s-none{background:#f3efe4}.s-few{background:#f6e3c8}.s-practise{background:#fff1c4}.s-growing{background:#cfe6c9}.s-strong,.s-strongdue{background:#8fc79a}
+.coach-heat-legend{list-style:none;display:flex;flex-wrap:wrap;gap:.3rem .9rem;margin:.7rem 0 0;padding:0;font-size:var(--fs-small)}
+.coach-heat-legend li{display:inline-flex;align-items:center;gap:.35rem}
+.hm-sw{display:inline-block;width:18px;height:18px;border:1px solid var(--line);border-radius:5px}
+.coach-pack[hidden]{display:none}
+.coach-packbox{margin:1rem 0 0;padding:1rem 1.1rem;background:var(--surface);border:1px solid var(--line);border-radius:16px}
+.coach-packbox h3{margin:0;font:700 var(--fs-h3) var(--sans)}
+.coach-packbox h4{margin:0;font:700 var(--fs-ui) var(--sans)}
+.coach-pack-state{margin:.2rem 0 0;color:var(--ink-2);font-size:var(--fs-ui)}
+.coach-tier{margin:.9rem 0 0;padding-top:.5rem;border-top:1px solid var(--line-2)}
+.coach-tierlist{list-style:none;margin:.2rem 0 0;padding:0}
+.coach-tierlist li{display:flex;justify-content:space-between;align-items:center;gap:.8rem}
+.coach-tierlist .coach-task{grid-column:auto;font-size:var(--fs-ui);font-weight:600}
+.coach-tierlist .done .coach-task{color:var(--ink-2)}
+.coach-pack-go{margin:.8rem 0 0}
+.coach-pack-first{margin:.3rem 0 0;color:var(--ink-2);font-size:var(--fs-ui)}
+.coach-heat-cur{margin:.6rem 0 0;min-height:1.4em;font:600 var(--fs-ui) var(--sans)}
+.coach-done{color:var(--accent-deep);font-weight:700;font-size:var(--fs-ui);white-space:nowrap}
+.coach-tierlist li{justify-content:flex-start;align-items:center}.coach-tierlist .coach-min{margin-left:auto}
+@media (max-width:40rem){
+.coach-heat-table .hm-full{display:none}.coach-heat-table .hm-short{display:inline}
+.coach-heat-table tbody th{width:22%}.coach-heat-table thead td{width:20%}
+.hm-n{display:none}
+.coach-heat-table{border-spacing:2px}
+}
 @media print{.coach-row,.coach-clear{display:none!important}}
 
 /* The theory's two heading levels apart, and one text face in the lesson (design audit 2026-11-10, problem 6;
@@ -2954,3 +3012,35 @@ body:has(#kf-c:checked) .kr-mission:not([data-mission="c"]),body:has(#kf-c:check
 body:has(#kf-d:checked) .kr-mission:not([data-mission="d"]),body:has(#kf-d:checked) .kr-compare tbody tr:not([data-mission="d"]){display:none}
 .kr-mission:target,.kr-mission:has(:target){display:block!important}   /* a link to a project or a mission always shows it, whatever is chosen */
 .kr-filter-status:empty{display:none}
+/* Mission Log (75.S4): a printable list. Entries with questions from the lessons and empty ruled boxes to write in; no input, no form, no script. */
+.ml-note{max-width:44rem;color:var(--ink-2)}
+.kr-team .ml-list,.ml-list{list-style:none;margin:1rem 0 0;padding:0;max-width:none;display:grid;gap:1rem}
+.ml-entry{margin:0;padding:1rem 1.1rem 1.1rem;border:1px solid var(--line);border-top:4px solid var(--kr-navy);border-radius:14px;background:#fff}
+.ml-entry h3{margin:0 0 .3rem}
+.ml-from{margin:.1rem 0 .6rem;color:var(--ink-2);display:flex;flex-wrap:wrap;align-items:center;gap:.2rem .9rem}
+.ml-entry h3 a{display:inline-flex;align-items:center;min-height:2.5rem;box-sizing:border-box}
+.ml-from a{display:inline-flex;align-items:center;min-height:2.5rem;box-sizing:border-box}
+.ml-k{margin:.2rem 0 .1rem;font:700 1.0625rem var(--ahjo-head,var(--sans));color:var(--kr-navy)}
+.ml-prompts ul{margin:.2rem 0 .8rem;padding-left:1.2rem}
+.ml-q-n{font-weight:700}
+.ml-fields{display:grid;gap:.7rem;margin-top:.6rem}
+.ml-label{margin:0 0 .25rem;font-weight:700;color:var(--kr-navy)}
+.ml-box{border:1.5px solid var(--ink-2);border-radius:6px;background:#fff;min-height:2.6rem}
+.ml-box-1,.ml-box-2{min-height:5.5rem}
+.ml-box-3{min-height:3.4rem}
+@media (min-width:720px){.ml-fields{grid-template-columns:12rem 1fr}.ml-field:nth-child(n+2){grid-column:1/-1}}
+.ml-entry a,.ml-add a{color:var(--kr-navy);text-underline-offset:.15em}
+.ml-entry a:focus-visible,.ml-add a:focus-visible{outline:3px solid var(--kr-navy);outline-offset:3px;border-radius:3px}
+.ml-add{margin:1.25rem 0;padding:.8rem 1rem;border:1px solid var(--line);border-left:6px solid var(--kr-navy);border-radius:10px;background:var(--bg-tint)}
+.ml-add p{margin:0}.ml-add-k{font:800 1.0625rem var(--ahjo-head,var(--sans));color:var(--kr-navy)}.ml-add-t{margin:.2rem 0 .4rem!important}
+.ml-add-a{display:inline-block;padding:.5rem 0;min-height:2.5rem;box-sizing:border-box}
+@page mission-log{size:A4;margin:14mm}
+@media print{
+  .ml{page:mission-log}
+  .ml-list{display:block}.ml-entry{border:1px solid #000;border-top:3px solid #000;border-radius:0;break-inside:avoid;margin:0 0 6mm;padding:3mm 4mm}
+  .ml-fields{display:block}.ml-field{margin-bottom:2mm}.ml-label{color:#000;font-size:11pt}
+  .ml-box{border:1px solid #000;border-radius:0}.ml-box-0{min-height:9mm}.ml-box-1,.ml-box-2{min-height:30mm}.ml-box-3{min-height:18mm}
+  .ml-prompts ul{font-size:11pt}.ml-k{color:#000}.ml-note{display:none}
+  .ml-add{break-inside:avoid;border:1px solid #000;background:none}.ml-add-a{display:none}
+  .ml-entry a{color:inherit;text-decoration:none}
+}

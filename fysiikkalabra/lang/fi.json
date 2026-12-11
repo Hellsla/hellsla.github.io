@@ -3220,6 +3220,15 @@
     "clear": "Tyhjennä rutiiniharjoitusten tiedot"
   },
   "coach": {
+    "heat_h": "Harjoittele",
+    "heat_one": "1 tehtävä",
+    "heat_n": "{n} tehtävää",
+    "open_pack": "Avaa paketti",
+    "tier_1": "Rutiini",
+    "tier_2": "Perus",
+    "tier_3": "YO-tyyli",
+    "heat_comp": {"concept": "Käsitteet", "math": "Laskenta", "graph": "Kuvaajat", "experiment": "Kokeellisuus", "communication": "Selittäminen", "transfer": "Soveltaminen"},
+    "heat_unit": {"fy9-koe": "Koe", "fy9-mittaaminen": "Mittaus", "fy9-kokeellisuus": "Koetyö", "fy9-energia": "Energia", "fy9-lampo": "Lämpö", "fy9-kaasut": "Kaasut", "fy9-liike": "Liike", "fy9-voimat": "Voimat", "fy9-sailymislait": "Säilymis", "fy9-ympyraliike": "Ympyrä", "fy9-aallot": "Aallot", "fy9-tasavirta": "Virta", "fy9-sahkokentta": "Kenttä", "fy9-magnetismi-valo": "Magn.", "fy9-moderni": "Moderni", "fy9-harjoituskoe": "Harjoit."},
     "title": "Valmentaja",
     "description": "Valmentaja ehdottaa kertaustehtäviä sen mukaan, mitä olet tällä laitteella jo tehnyt.",
     "next": "Seuraavaksi",
