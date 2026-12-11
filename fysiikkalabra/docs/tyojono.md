@@ -416,7 +416,7 @@ Viisi toteutusta, jotka kaikki halutaan: (1) lämpökartta aihe × osaaminen, (2
 - 69.1 **TEHTY (tämä PR #1293; odottaa yhdistämistä).** Tietomalli (jaettu, yksin; `scripts/`): `tier` ja `src` indeksiin, `kertaus/FY9.json` `items`-yliajot, `valmentaja.py check` ja `report` tasoittain ja kuvamittari (25 %), oma pankkikansio ja `reviews.py`-sormenjälki. Vasta kohdan 46 jaettujen PR 1–3 jälkeen.
 - 69.2 **TEHTY (tämä PR #1294; odottaa yhdistämistä ja opettajan kuvien katselua).** Lämpökartta, 16 riviä × 6 osaamista (jaettu, yksin; `templates/`, `lang/`): `valmentaja.js`-näkymä, pakettilista, testit, 360 px; kuvat opettajalle. Vasta 69.1:n jälkeen.
 - 69.3 Vaikeusportaat ja yksi tehtävä kerrallaan (jaettu, yksin): nousu lokista (5 oikeaa ensimmäisellä yrityksellä, ei lukitusta). Vasta 69.2:n jälkeen.
-- 69.4 Varattu: claude/69-4-haettava-kirjasto. Haettava kirjasto (jaettu, yksin; `mixer.py`, `invfilter.js`): lista vasta haun jälkeen, 10 kerrallaan, kevyt indeksin lataus. Vasta 69.1:n jälkeen.
+- 69.4 **TEHTY (tämä PR #1297; odottaa yhdistämistä).** Haettava kirjasto (jaettu, yksin; `mixer.py`, `invfilter.js`): lista vasta haun jälkeen, 10 kerrallaan, kevyt indeksin lataus. Vasta 69.1:n jälkeen.
 - 69.5a–g FY9:n käsin tehdyt tason 1–2 tehtävät, kaksi yksikköä per PR (≈ 390 yhteensä, vähintään 25 % kuvallisia, uudet kuvat opettajalle yhtenä pakettina per erä); 69.5a heti 69.1:n jälkeen, peräkkäin (sama kurssi).
 - 69.6a–e FY9:n rutiinipohjat (14 aihetta, ≈ 60 pohjaa, staattinen kuva per variantti, vähintään 25 % kuvallisia); vasta kohdan 46 pilotin (46.4–46.7) mittauksen jälkeen.
 ## 70. Tiekartan tilatietojen yhtenäistäminen ja strateginen kehitysnäkymä (opettaja 2026-12-08 koordinaattorin chatissa)
