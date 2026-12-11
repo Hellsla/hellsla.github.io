@@ -385,21 +385,30 @@
       "id": "check-c2",
       "stage": "tarkista",
       "type": "choice",
+      "layout": "figures",
       "title": "2. Reikä lämpiää",
       "prompt": "Teräslevyssä on pyöreä reikä. Levyä lämmitetään tasaisesti. Mitä reiän halkaisijalle tapahtuu?",
       "choices": [
         {
           "text": "Reikä pienenee, koska metalli laajenee ja täyttää reikää reunoilta.",
+          "figure": "fy3-8/opt-hole-smaller",
           "feedback": "Tämä on yleinen ajatus, mutta reikä ei ole metallia, joka voisi laajeta. Jokainen etäisyys levyssä kasvaa samassa suhteessa, myös reiän vastakkaisten reunojen väli, joten reiän halkaisija kasvaa."
         },
         {
           "text": "Reikä pysyy samana, koska laajeneminen koskee vain levyn ulkomittoja.",
+          "figure": "fy3-8/opt-hole-same",
           "feedback": "Laajeneminen ei rajoitu ulkoreunoihin. Hiukkasten väli kasvaa joka kohdassa, joten myös reiän reunojen välinen etäisyys kasvaa. Muuten levyn kuvio ei pysyisi samanmuotoisena."
         },
         {
           "text": "Reikä suurenee, koska kaikki levyn mitat kasvavat samassa suhteessa, kuin kuvaa suurennettaisiin.",
+          "figure": "fy3-8/opt-hole-larger",
           "correct": true,
           "feedback": "Oikein. Kun levy lämpenee, kaikki sen pisteiden väliset etäisyydet kasvavat samassa suhteessa, myös reiän halkaisija. Siksi kuuma rengas mahtuu akselille ja kutistuu tiukasti kiinni jäähtyessään."
+        },
+        {
+          "text": "Reiästä tulee soikea, koska levy laajenee vaakasuunnassa enemmän kuin pystysuunnassa.",
+          "figure": "fy3-8/opt-hole-oval",
+          "feedback": "Tasainen lämmitys laajentaa levyä joka suuntaan samassa suhteessa, joten kaikki etäisyydet kasvavat samassa suhteessa eikä muoto muutu. Pyöreä reikä pysyy pyöreänä, mutta sen halkaisija kasvaa."
         }
       ]
     },

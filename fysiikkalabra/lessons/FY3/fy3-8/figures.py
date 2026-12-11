@@ -181,11 +181,39 @@ def scene():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "scene": scene, "particles": particles, "rod-expansion": rod_expansion, "volume-expansion": volume_expansion, "length-graph": length_graph}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "particles": "safe: particles farther apart when warm, no values",
     "rod-expansion": "safe: a longer warm rod, no values",
     "volume-expansion": "safe: the liquid rises in the tube, no values",
     "length-graph": "safe: elongation of a metal beam against temperature as a straight line, end points listed, no alpha or material",
+    "opt-hole-smaller": "safe: one option of Tarkista 2 (the hole smaller than the cold hole), no verdict",
+    "opt-hole-same": "safe: one option of Tarkista 2 (the hole as large as the cold hole), no verdict",
+    "opt-hole-larger": "safe: one option of Tarkista 2 (the hole larger than the cold hole), no verdict",
+    "opt-hole-oval": "safe: one option of Tarkista 2 (the hole stretched into an oval), no verdict",
 }
+
+
+# Kuvavaihtoehdot (work queue 61.5): options of Tarkista 2, a heated plate and its hole (the dashed lines are the cold plate and its hole).
+from figlib import ALUMINIUM
+
+
+def _hole_option(name, desc, rx, ry):
+    f = Fig(f"fy38-opt-{name}", 300, desc, width=300, size=30)
+    c, h0, h1 = 150, 85, 102
+    f.rect(c - h1, c - h1, 2 * h1, 2 * h1, ALUMINIUM, METAL_EDGE, 3, 4)
+    f.add(f'<ellipse cx="{c}" cy="{c}" rx="{rx}" ry="{ry}" fill="{WHITE}" stroke="{METAL_EDGE}" stroke-width="3"/>')
+    f.add(f'<rect x="{c - h0}" y="{c - h0}" width="{2 * h0}" height="{2 * h0}" fill="none" stroke="{MUTED}" stroke-width="2" stroke-dasharray="6 5"/>')
+    f.add(f'<circle cx="{c}" cy="{c}" r="38" fill="none" stroke="{MUTED}" stroke-width="2" stroke-dasharray="6 5"/>')
+    return f.svg()
+
+
+_HG = "Vaihtoehto: kaavakuva kuumennetusta teräslevystä, jossa on pyöreä reikä. Katkoviivat näyttävät kylmän levyn reunan ja reiän; levy on kuumennettuna suurempi. "
+def opt_hole_smaller(): return _hole_option("hole-smaller", _HG + "Reikä on katkoviivapiiriä pienempi.", 27, 27)
+def opt_hole_same(): return _hole_option("hole-same", _HG + "Reikä on yhtä suuri kuin katkoviivapiiri.", 38, 38)
+def opt_hole_larger(): return _hole_option("hole-larger", _HG + "Reikä on katkoviivapiiriä suurempi, levyn kokoon verrattuna samassa suhteessa.", 46, 46)
+def opt_hole_oval(): return _hole_option("hole-oval", _HG + "Reikä on venynyt soikeaksi: vaakasuunnassa leveämpi ja pystysuunnassa katkoviivapiiriä matalampi.", 52, 32)
+
+
+FIGURES = {"hero": hero, "scene": scene, "particles": particles, "rod-expansion": rod_expansion, "volume-expansion": volume_expansion, "length-graph": length_graph,
+           "opt-hole-smaller": opt_hole_smaller, "opt-hole-same": opt_hole_same, "opt-hole-larger": opt_hole_larger, "opt-hole-oval": opt_hole_oval}

@@ -103,4 +103,38 @@ def cooling_circuit():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "cool-bag": cool_bag, "cooling-circuit": cooling_circuit}
+
+
+# Kuvavaihtoehdot (work queue 61.5): options of Tarkista 1, four (t, T) graphs of the water after the ice has melted.
+from figlib import Axes, INK, MUTED
+import math
+
+
+def _after_option(name, desc, pts):
+    f = Fig(f"fy316-opt-{name}", 300, desc, width=330, size=26)
+    ax = Axes(f, (130, 250), (262, 40), x=(0, 1), y=(0, 1), xticks=[], yticks=[0.3, 0.85], xlabel=r"t", ylabel=r"T", grid=False, origin_label=False,
+              yfmt=lambda v: r"0\,{}^\circ\text{C}" if v < 0.5 else r"T_\text{ulko}")
+    ax.line([(0, 0.85), (1, 0.85)], MUTED, 1.5, dash="6 5")
+    ax.line([(0, 0.3), (1, 0.3)], MUTED, 1.5, dash="6 5")
+    ax.line(pts, INK)
+    return f.svg()
+
+
+_AG = "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on aika t jään loppuun sulamisesta alkaen ja pystyakselilla sisälämpötila T. Alempi katkoviiva on 0 °C ja ylempi ulkolämpötila $T_\\text{ulko}$. "
+_AG = _AG.replace("$T_\\text{ulko}$", "T_ulko")
+def opt_stay(): return _after_option("stay", _AG + "Viiva jatkuu vaakasuorana 0 asteessa.", [(0, 0.3), (1, 0.3)])
+def opt_rise(): return _after_option("rise", _AG + "Käyrä nousee 0 asteesta aluksi jyrkästi ja loivenee kohti ulkolämpötilaa, mutta ei saavuta sitä.", [(i / 60, 0.3 + 0.5 * (1 - math.exp(-3 * i / 60))) for i in range(61)])
+def opt_fall(): return _after_option("fall", _AG + "Käyrä laskee 0 asteen alapuolelle ja loivenee.", [(i / 60, 0.3 - 0.2 * (1 - math.exp(-3 * i / 60))) for i in range(61)])
+def opt_jump(): return _after_option("jump", _AG + "Viiva nousee heti pystysuoraan 0 asteesta ulkolämpötilaan ja jatkuu siinä vaakasuorana.", [(0, 0.3), (0.06, 0.3), (0.06, 0.85), (1, 0.85)])
+
+
+REUSE = {
+    "opt-stay": "safe: one option of Tarkista 1 (a constant (t, T) line at 0 degrees, no numbers), no verdict",
+    "opt-rise": "safe: one option of Tarkista 1 (a (t, T) curve rising towards the outside temperature), no verdict",
+    "opt-fall": "safe: one option of Tarkista 1 (a (t, T) curve falling below 0 degrees), no verdict",
+    "opt-jump": "safe: one option of Tarkista 1 (a (t, T) step to the outside temperature), no verdict",
+}
+
+
+FIGURES = {"hero": hero, "cool-bag": cool_bag, "cooling-circuit": cooling_circuit,
+           "opt-stay": opt_stay, "opt-rise": opt_rise, "opt-fall": opt_fall, "opt-jump": opt_jump}

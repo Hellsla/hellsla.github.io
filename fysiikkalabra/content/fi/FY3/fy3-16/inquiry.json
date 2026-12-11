@@ -295,24 +295,29 @@
       "id": "check-1",
       "stage": "tarkista",
       "type": "choice",
+      "layout": "figures",
       "title": "1. Käsite",
       "prompt": "Kylmälaukun jää on juuri sulanut loppuun, ja sisällä on vettä $0\\,{}^\\circ\\text{C}$:ssa. Seinän läpi tulee juuri nyt sama teho kuin äsken. Mitä sisälämpötilalle tapahtuu seuraavaksi ja miksi?",
       "choices": [
         {
           "text": "Se pysyy $0\\,{}^\\circ\\text{C}$:ssa, koska vesi on jo kylmää.",
+          "figure": "fy3-16/opt-stay",
           "feedback": "Lämpötila pysyy $0\\,{}^\\circ\\text{C}$:ssa vain niin kauan kuin olomuodon muutos on kesken. Kun jää on loppu, energia ei enää kulu sulamiseen, vaan se nostaa veden lämpötilaa."
         },
         {
           "text": "Se nousee, koska energia ei enää kulu jään sulattamiseen vaan veden lämmittämiseen, $Q = cm\\Delta T$.",
+          "figure": "fy3-16/opt-rise",
           "feedback": "Oikein. Teho on aluksi sama, mutta kohde on muuttunut: energia nostaa nyt veden lämpötilaa. Lämpötila nousee aluksi nopeasti ja hidastuu, kun ero ulkolämpötilaan pienenee.",
           "correct": true
         },
         {
           "text": "Se laskee, koska sulanut jää jäähdyttää vettä.",
+          "figure": "fy3-16/opt-fall",
           "feedback": "Sulanut jää on jo vettä, eikä vesi voi jäähdyttää itseään. Laukkuun tulee koko ajan energiaa, joten sisälämpötila ei laske."
         },
         {
           "text": "Se hyppää heti ulkolämpötilaan, koska eriste ei toimi ilman jäätä.",
+          "figure": "fy3-16/opt-jump",
           "feedback": "Eriste toimii yhtä hyvin ilman jäätä, ja teho on aluksi sama. Kun vettä on, sen lämpökapasiteetti ($C = cm$) hidastaa lämpenemistä, joten lämpötila nousee vähitellen."
         }
       ]

@@ -313,21 +313,30 @@
       "id": "check-c2",
       "stage": "tarkista",
       "type": "choice",
+      "layout": "figures",
       "title": "2. Lämmön siirtymistapa",
       "prompt": "Huoneen ilma on viileää. Takkatulen edessä istuvan kasvot tuntuvat kuitenkin heti lämpimiltä. Miten lämpö siirtyy tulesta kasvoihin?",
       "choices": [
         {
           "text": "Johtumalla ilman kautta. Lämpö etenee ilman hiukkasten törmäyksissä tulesta kasvoille.",
+          "figure": "fy3-12/opt-cond",
           "feedback": "Ilma johtaa lämpöä hyvin huonosti. Siksi ilmaa käytetään eristeenä, esimerkiksi ikkunalasien välissä ja villapaidan kuiduissa. Tulen lämpö ei kulje kasvoille ilman hiukkasten törmäyksissä. Se kulkee lämpösäteilynä."
         },
         {
           "text": "Konvektiolla. Tulen lämmittämä ilma virtaa kasvoille.",
+          "figure": "fy3-12/opt-conv",
           "feedback": "Tulen lämmittämä ilma nousee ylös, savuhormiin. Se ei virtaa sivulle kasvoille. Konvektio lämmittäisi huoneen ilmaa hitaasti. Kasvot kuitenkin lämpenevät heti. Jos kasvot suojataan levyllä, lämmön tunne loppuu heti. Silloin kyseessä on lämpösäteily."
         },
         {
           "text": "Lämpösäteilynä. Tuli lähettää säteilyä. Kasvojen iho imee säteilyn, ja säteily lämmittää ihoa suoraan.",
+          "figure": "fy3-12/opt-rad",
           "correct": true,
           "feedback": "Oikein. Lämpösäteily kulkee ilman läpi valon nopeudella. Se ei tarvitse väliainetta. Se ei myöskään lämmitä ilmaa juuri lainkaan. Kasvot lämpenevät, kun ne imevät säteilyä. Samoin maanpinta lämpenee, kun se imee Auringon säteilyä. Levy tulen ja kasvojen välissä pysäyttäisi säteilyn heti."
+        },
+        {
+          "text": "Lämpösäteilynä. Tuli lähettää säteilyä, joka lämmittää ensin huoneilman. Ilma lämmittää sitten kasvot.",
+          "figure": "fy3-12/opt-radair",
+          "feedback": "Lämpösäteily kulkee ilman läpi lähes kokonaan imeytymättä ilmaan. Siksi se ei lämmitä ilmaa juuri lainkaan. Kasvot lämpenevät, kun ne imevät säteilyn itse. Siksi levy tulen ja kasvojen välissä lopettaa lämmön tunteen heti."
         }
       ]
     },

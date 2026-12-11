@@ -56,18 +56,22 @@
       "choices": [
         {
           "text": "The temperature rises steadily, because the energy increases the kinetic energy of the particles.",
+          "figure": "fy3-7/pick-melt-rise",
           "feedback": "The energy transferred during melting does not increase the kinetic energy but the interaction energy between the particles. That is why the temperature does not rise even though a lot of energy is transferred."
         },
         {
           "text": "The temperature falls, because melting takes energy from the mixture itself.",
+          "figure": "fy3-7/pick-melt-fall",
           "feedback": "During heating, energy is transferred to the mixture from outside all the time, so the mixture does not cool. The energy is used for melting, and the temperature stays the same."
         },
         {
           "text": "The temperature first rises and then falls, because most energy is needed at the start.",
+          "figure": "fy3-7/pick-melt-hump",
           "feedback": "The temperature does not change during melting, either upwards or downwards. It starts to rise only after all the ice has melted."
         },
         {
           "text": "The temperature stays the same, because the energy changes the interactions between the particles.",
+          "figure": "fy3-7/pick-melt-flat",
           "correct": true,
           "feedback": "Correct: at constant pressure the temperature stays constant throughout a change of state. The energy is used to change the interactions between the particles, and only when all the ice has melted does the water start to warm up."
         }

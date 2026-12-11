@@ -1,12 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 69f600e41d3073a7
+CONTENT-HASH: 27f988bb151dc26c
 
 ## Blocking
 
 ## Polish
+- [Minor] option-figure cards at 1280 px — when a card's feedback opens, the neighbouring card in the two-column grid stretches and leaves empty space — shared component, optional.
 
 ## Checked
-batch delta review: three new Pysähdy blocks read in English from the source; layout verified in the Finnish captures of the batch, which share the cut; units in LaTeX, natural wording.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+- batch delta review: figs 8-11, open-tarkista-1280-2 opened; new option figures read clearly at 390 px, palette and labels consistent, nothing clipped, new wrong-option text fluent.

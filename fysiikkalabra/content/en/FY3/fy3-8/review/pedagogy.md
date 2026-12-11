@@ -1,21 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 69f600e41d3073a7
+CONTENT-HASH: 27f988bb151dc26c
 
 ## Blocking
 (none)
 
 ## Polish
-- inquiry.json exp-1/exp-2, sim — the model draws Δl straight from Δl = αl₀ΔT and prints that formula under the canvas, so both experiments confirm the program's arithmetic (the model box says so honestly). Material, the third thing Δl depends on, is never varied in an experiment: learn goal 2 ("tutkimaan kokeilla, mistä pituuden muutos riippuu") is met only for ΔT and l₀. Add an optional run that varies only the material at fixed l₀ and ΔT, and let the student read α from the graph lines.
-- inquiry.json pred-1 and pred-2 — both correct options are the bare word "Kaksinkertainen.", so a student can guess the pattern without reasoning; vary the form (e.g. ask for the ratio in mm for given α) and keep the justification box.
-- inquiry.json olomuodot — the correct option says weaker interactions make gases expand most, but the table's gas value is a constant-pressure result the student cannot tie to interactions; the option is the longest. Ask the science reviewer whether the wording is safe; the pedagogy fix is a question on what the table shows (order of magnitude by state) plus the micro-model for solids only.
-- lesson.md Kaava — the γ paragraph holds about 150 words (γ ≈ 3α derivation, validity range, water's variable γ); split into two paragraphs.
-- inquiry.json siirto — the prompt carries three assumptions in one long sentence and mixes cm³ and mm²; fine as an optional transfer, but state the assumptions as a short list.
+- inquiry.json pred-1/pred-2 (wrong-option feedback) — the feedback quotes the model's results ("6.00 mm → 12.0 mm", "the ratio is 2") before the student has run the experiment, so the experiment only confirms what was already told. It is gated on commitment, so not blocking; say only that the ratio of ΔT decides (50 K vs 100 K) and leave the numbers for the experiment.
+- inquiry.json exp-1/exp-2 — the sim computes Δl straight from the formula being predicted, and nothing lets the student vary the substance, although the hook asks what the amount depends on. Add one varied-substance row to exp-1 (or a "More to investigate" task: same l0 and ΔT, three substances, find the ordering) so the dependence on α is found, not only read from the graph.
+- inquiry.json check-3 model and lesson.md "Thermal expansion of different substances" — gas expansion is explained by "almost free particles"; at constant pressure that is hand-waving (the real cause is the balance with pressure, V ∝ T). Keep it as qualitative, but soften "so the volume grows much more" or point to the gas-law chapter in check-3's criteria.
+- inquiry.json pred-2 feedback and kertaus — "70 °C" and the -30/+30 values are plain or the same as the worked example; use another pair in kertaus so the retrieval does not preview the example.
+- inquiry.json check-c2 — the option figures are good, but the feedback of "the hole stays the same" says "otherwise the pattern of the plate would not stay the same shape", which is vague; say the dashed outline of the hole's original circle grows by the same factor as the plate.
 
 ## Checked
-- Path: prior (ΔT in K) → hook (bridge joint) → three predictions → sim with a controlled experiment (T only) and an optional one (l₀ only) → interpret table by state of matter → theory → 7-stage example → checks. The opening question is answered.
-- Micro-model: particles stay the same size; the asymmetry of the interaction explains why the mean distance grows (pred-3 feedback repairs Aino, Cem and Daniel separately).
-- pred-3 revealed only after theory (min 1) is honest, since the sim cannot show the asymmetry.
-- Example: seven stages, symbolic first, safe-side rounding to 87 mm, order-of-magnitude check. Mistake values (0,044; 110; 46; 15,3) are real slips; check-2 reads α from a table and verifies it with a second column.
-- Exit ticket and check-1 (water below 4 °C) test the core ideas; check-2 on the hole repairs the "metal fills the hole" idea.
-- Sim at 390 px: controls and readout fit; text sits behind Käyttöohje/Mallin oletukset.
-- Finnish: glossary terms, case after number+unit correct. Workload one lesson.
+- Learning path: prerequisite (temperature, ΔT in K = in °C) is retrieved, the hook is answered by theory plus worked example (bridge joint, 86 mm); only the slot's goals (micro model, solids/liquids/gases) are covered.
+- Predictions: pred-1 and pred-3 have real misconception options (1.7 times; growing particles; heat as substance) and each wrong feedback repairs it; pred-3 reveals after theory, which fits that the sim does not show the asymmetry (honestly stated in "model").
+- Experiment 1 locks substance and l0, varies T, records ΔT and Δl, min 2, includes a frost trial; can contradict a wrong prediction.
+- Simulation capture 390 and 1280 px: micro model, rod and graph legible, text behind named boxes, speed control present.
+- Worked example is staged in seven single-step stages; exit ticket tests the core formula; "Find the error" and thermometer transfer have hints and mistake feedback.
+- Water exception and hole-gets-larger are tested by concept checks with misconception distractors; check-3 criteria are observable.
+- Workload is one lesson: two core predictions, one core experiment, extras optional.
+- Hole figures (opt-hole-*) are legible at 274 px and differ only in the answer; no figure gives the answer away.
+- Exercises not judged (separate review). Hash unchanged at start and end.
