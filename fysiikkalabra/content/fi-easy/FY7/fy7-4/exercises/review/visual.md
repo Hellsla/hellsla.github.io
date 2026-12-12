@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 92e1e66d944cf1d4
+CONTENT-HASH: 69c274d57b7f2eb9
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] Kaava blocks — none beyond the work-queue form; the aligned display blocks render with equals signs in one column.
+- [Minor] fy7-4 L2-08 at 1280 px — the two-column option grid leaves an empty area beside an opened feedback (shared component).
 
 ## Checked
-- Delta (round 1, fi-easy, 8g Kaava blocks): opened open-exercises-L3-1280-4 (4-row force-balance Kaava with cos 74°, Muunnokset, Sijoitus).
-- Changed Kaava blocks render as aligned display blocks in a card, = column aligned, fractions and roots legible, units and the order principle -> equation -> substitution kept; Sijoitus, Vastaus and Järkevyys layout unchanged; nothing clipped at 1280 px.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+Opened the four pick- figures in the task card at 1280 px (L2-1280-8) and the exercise stage at 390 px: equal base drawing (poles, field, current), force arrow, dot-in-circle, cross-in-circle and F = 0 all in LaTeX, shape plus colour; easy-Finnish alt texts read well. No 360 or 768 px captures exist.

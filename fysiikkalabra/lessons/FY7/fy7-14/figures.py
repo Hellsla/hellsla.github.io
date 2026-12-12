@@ -324,9 +324,9 @@ def _opt_shift(fid, label, layers, marks, fill3):
     for (px, py), key in ((A, "top"), (B, "bottom")):
         if key in marks:
             cx = px - 50
-            f.line(cx + 26, py, px, py, INK, 1.5)
-            f.circle(cx, py, 26, WHITE, INK, 2.5)
-            f.tex(cx, py, r"\tfrac{\lambda}{2}", "middle", size=20, w=40)
+            f.line(cx + 34, py, px, py, INK, 1.5)
+            f.circle(cx, py, 34, WHITE, INK, 2.5)
+            f.tex(cx, py, r"\lambda/2", "middle", size=26, w=64)
     for y, t in zip((60, 135, 228), layers):
         f.tex(392, y, t, "end")
     return f.svg()

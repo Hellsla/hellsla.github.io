@@ -1,16 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 02462c047a6c717c
+CONTENT-HASH: d1fb6271389949a1
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] Hiukkaskiihdytin section at 1280 px — the photo beside the first paragraphs leaves a tall empty gap in the text column between the paragraph and "Rengaskiihdyttimessä" — acceptable, optional: place the photo after the first paragraph only.
+- [Minor] fy7-2-fig-2..5-390 — the rightmost field dots are cut by the figure edge, and the dashed reference path has no label in the figure; the base dot pattern also differs slightly between options where dots are left out around the arc.
+- [Minor] Add a short label to the dashed arc (for example the first path) so the figure reads without the text.
 
 ## Checked
-- Delta: only the cyclotron photo caption changed. Opened fy7-2-theory-1280-4 (photo, new caption, source line, surrounding text) and theory-1280-3 for context.
-- The caption reads fluently and agrees with the glossary terms. The photo, its alt text and the credit line are legible and unclipped. The layout around it survived, and nothing overflows.
-- I did not reopen the other captures. They are unchanged from the earlier PASS. The deterministic checks did not run, and I did not repeat them.
-
-## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+batch delta review: opened the four option figures of the changed prediction (captures fig-N-390, the choice card at 390 px and at 1280 px) and judged equal base drawing, LaTeX labels, colour-plus-shape and the easy-Finnish figure descriptions; no 360 or 768 px captures exist in the packet (390 and 1280 only). Field dots, rako/ilmaisin and the arcs are legible; options differ only in the arc radius.

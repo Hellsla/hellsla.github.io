@@ -323,7 +323,7 @@ def _opt_ray(fid, label, kind):
     sx, sy = cx - L * math.sin(RAD(a1)), cy - L * math.cos(RAD(a1))
     ray(f, sx, sy, cx, cy)
     a2 = {"toward": refr(a1, 1.00, N_WATER), "straight": a1, "away": 58, "reflect": a1}[kind]
-    s = 1 if kind != "reflect" else -1
+    s = 1
     ex, ey = cx + s * 110 * math.sin(RAD(a2)), cy - 110 * math.cos(RAD(a2)) * (1 if kind == "reflect" else -1)
     ray(f, cx, cy, ex, ey)
     f.tex(14, cy - 16, r"\text{ilma}", "start")

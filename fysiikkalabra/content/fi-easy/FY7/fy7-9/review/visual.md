@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 9993913aa3bc10eb
+CONTENT-HASH: 162f719cdaf5eba9
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] fy7-9-fig-3-390 — (carried) the "antenni" label and the "E" arrow sit close to the dashed wavefront — optional: nudge the label.
+- [Minor] fy7-9-fig-2..5-390 — the legend text 6000 K / 3000 K is small at 240 px; solid versus dashed carries the colour-free distinction well, keep it.
 
 ## Checked
-- Delta: opened stage-herata-390 (shortened hook, clear short sentences, layout intact), theory-1280-1 (the "kohtisuorassa eli suorassa kulmassa toisiinsa nähden" gloss and the "kiihtyvässä liikkeessä eli sen nopeus tai suunta muuttuu" gloss: both explain the term where it appears, S2-friendly, no layout damage) and theory-1280-2 (antenna, spectrum, table, lava photo start).
-- Did not open the lava caption's full crop, the Ennusta 1 prompt capture ("lämpötila (kelvineinä)": a short wording change, the maths is unchanged) or the untouched exercises.
-
-## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+batch delta review: opened the four option figures of the changed prediction (captures fig-N-390, the choice card at 390 px and at 1280 px) and judged equal base drawing, LaTeX labels, colour-plus-shape and the easy-Finnish figure descriptions; no 360 or 768 px captures exist in the packet (390 and 1280 only). Spectrum options: same axes, legend and 3000 K curve; only the 6000 K curve changes.

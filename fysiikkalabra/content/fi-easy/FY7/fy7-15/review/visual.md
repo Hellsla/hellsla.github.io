@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 800d0f7d6f1757aa
+CONTENT-HASH: 5c597f0d9e9f2206
 
 ## Blocking
 (none)
 
 ## Polish
-- Block 3 box is about 50 px narrower than the others (278 px at 360, 606 px at 1280), so its right edge does not line up with the neighbouring blocks; the content fits.
+- [Minor] fy7-15-fig-2..5-390 — the step option drops from 1 to 1/2 over a very narrow stretch, which reads as a vertical line; fine as the intended shape.
 
 ## Checked
-- batch delta review (round 2): fy7-15 (fi-easy) built page, every "Pysähdy ja mieti" block rendered with the answer open and photographed at 360 px (examined for the long chains) and measured at 360 and 1280 px: label, question, Vastaus summary, KaTeX (no red source, no clipped formula, no overflow), decimal comma, units, answer chains laid out as rows; check_layout.py clean at 360/390/1280. The round 1 clip in fy7-1 block 3 is fixed by the shared component. Listed older captures not reopened (unchanged old content). Vanhan sisällön löydökset: none.
+batch delta review: opened the four option figures of the changed prediction (captures fig-N-390, the choice card at 390 px and at 1280 px) and judged equal base drawing, LaTeX labels, colour-plus-shape and the easy-Finnish figure descriptions; no 360 or 768 px captures exist in the packet (390 and 1280 only). Graph options share axes, grid and label I : I_1; units 45 and 90 degrees in LaTeX.

@@ -1,16 +1,11 @@
-VERDICT: PASS
-CONTENT-HASH: 39c930b50e38683d
+VERDICT: FAIL
+CONTENT-HASH: e8c85fdf15041f14
 
 ## Blocking
-(none)
+- [Critical] fy7-10-fig-4-390 (option opt-ray-reflect, lessons/FY7/fy7-10/figures.py _opt_ray) — the reflected ray is drawn back along the incoming ray (it leaves to the upper left, on top of the incident line), so the picture shows a ray retracing its path with two arrowheads piled on each other, not the law of reflection; it also contradicts the figure description (reflects to the upper right at 40 degrees). A physically misleading figure in a task about reflection and refraction — in the reflect branch use s = 1 (ex = cx + 110 sin 40 deg), so the ray leaves to the upper right at an equal angle on the other side of the normal.
 
 ## Polish
-- [Minor] stage-tarkista-390-2 — the changed prompt sits in a closed optional box ("4. Selitystehtävä: Katkeava pilli"), so its new wording is not visible in any capture. I judged it from the diff. It is fluent, and it removes the ambiguous "sivulta vinosti ylhäältä". Optional: "veden pinnan läpi" could be "vedenpinnan läpi", to match "vedenpinnan kohdalla" earlier in the sentence.
+- [Minor] fy7-10-fig-2..5-390 — the angle is not marked in the figure; the description gives it, which is enough.
 
 ## Checked
-- Delta: one prompt in inquiry.json changed, with no numbers, symbols or figures.
-- Opened stage-tutki-390-3 and -4, stage-selita-390-6 and stage-tarkista-390-2. The layout around the changed task is intact: no clipping, the closed box sits normally, and the self-assessment rows are unaffected.
-- The model answer and the other text did not change. Other captures were not reopened.
-
-## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+batch delta review: opened the four option figures of the changed prediction (captures fig-N-390, the choice card at 390 px and at 1280 px) and judged equal base drawing, LaTeX labels, colour-plus-shape and the easy-Finnish figure descriptions; no 360 or 768 px captures exist in the packet (390 and 1280 only). The other three options (toward, straight, away) are correct and equal in base.

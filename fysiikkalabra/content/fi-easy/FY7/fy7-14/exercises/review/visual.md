@@ -1,15 +1,11 @@
-VERDICT: PASS
-CONTENT-HASH: 79f7a88fba3b45f4
+VERDICT: FAIL
+CONTENT-HASH: fee4910c47bae310
 
 ## Blocking
-(none)
+- [Major] fy7-14-fig-7..10-390 (pick-both, pick-low, pick-up, pick-none in task 6) — the phase-jump marker lambda/2 (stacked fraction in a circle) is about 7 px high at 281 px and smaller at 240 px, unreadable, and it is the only thing separating the options — enlarge the circle and set the label as one line \lambda/2 at the size of the n labels.
 
 ## Polish
-- [Minor] solutions.md L2-09 Periaate — "(ilma < pinnoite < lasi)" is still a bare comparison; write "(taitekerroin kasvaa: ilma < pinnoite < lasi)".
+- [Minor] labels ilma, n = 1,00 end at the frame edge; widen the frame.
 
 ## Checked
-- Delta (round 2): fy7-14-open-exercises-L2-1280-10 and -11 at full size. New option $10^{2}\,\text{m}$ with its feedback, the revised Järkevyys ($99{,}6 : 550 \approx 0{,}18$) and the "Tulos on sama suuruusluokka" wording read correctly. KaTeX renders, units upright, powers of ten correct, feedback and solution inside the card, nothing clipped.
-- Language: natural Selkeä suomi, glossary terms consistent. Only 1280 px captures exist for exercises.
-
-## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+Opened the four pick figures (fig-7..10 at 390 px, zoomed) and the task at 390 px: base layers and rays equal across options. No 360 or 768 px captures exist.
