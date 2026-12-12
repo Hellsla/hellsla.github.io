@@ -31,6 +31,10 @@ Tiedostot: `rutiinit/FY1/*.json`, `content/{fi,en,fi-easy}/FY1/rutiinit/*.json`,
 - Tarkistukset, jotka olisivat löytäneet katselmointilöydökset koneellisesti: virhearvon kaavan ja palautetekstin vastaavuus ei ole mekaanisesti tarkistettavissa; ehdotus: pohjan `virheet`-kenttään lyhyt kuvaus ("v·1000 = vain kilometrit metreiksi"), jonka tiedekatselmoija vertaa. Ei toteutettu.
 - Aika: 46.4 vaati kaksi korjauskierrosta; seuraavissa pohjissa tehtävä on rakentaa virheitä ensin ja tarkistaa kaikkien rivien erottuvuus ennen katselmointia (`rutiini.py review` ajettuna kehittäjän päässä).
 
+## Yksi jaettu testirivi (koordinaattorin lupa 2026-12-12)
+
+Kun FY1:llä on ensimmäinen katselmoitu rutiinipohja, kurssisivulle tulee laatta `FY1-rutiinit.html`, jota `scripts/test_home.py` ei tuntenut (46.2/46.3 eivät julkaisseet yhtään pohjaa). Muutos on yksi testirivi: `test_home.py:108` poikkeustuplen lisäys `"-rutiinit.html"`. Koordinaattori antoi luvan tämän yhden rivin muutokseen tässä PR:ssä; muuta jaettua ei muutettu.
+
 ## Jäljellä (kirjattu jonoon)
 
 46.5 pohjat 3–5 (`fy1-r-sn`, `fy1-r-ratkaise`, `fy1-r-sijoitus`; vaatii `valinta`-tyypin tai sen väliaikaisen korvaajan ja `/rutiinit`-komennon: `.claude/` jaettu, omana PR:nään ensin), 46.6 linkit luvuista (T4, kurssisivun laatta käyttöön), 46.7 opettajan kokeilu 360 px:llä ja tietokoneella sekä päätös FY2:een siirrosta.
