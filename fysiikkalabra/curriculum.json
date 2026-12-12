@@ -35,8 +35,7 @@
     "initialized": "2026-10-27",
     "themes": [
       {"title": "Fysiikka ja mittaaminen", "first": "fy1-1"},
-      {"title": "Liike ja aine", "first": "fy1-5"},
-      {"title": "Oma tutkimus", "first": "fy1-8"}
+      {"title": "Liike ja aine", "first": "fy1-5"}
     ],
     "lessons": [
       {
