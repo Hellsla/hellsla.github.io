@@ -85,7 +85,7 @@
     if (text.length <= 3) {                                  // a number or a short mark: upright, easy to read from afar
       const [x, y] = seg >= 360 ? [0, -55] : pt(68, mid);
       const size = Math.max(7, Math.min(24, n > 12 ? 2 * Math.PI * 68 / n * 0.55 : 24));
-      return `<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" text-anchor="middle" dominant-baseline="central" ${font} font-size="${size.toFixed(1)}" fill="${color}">${esc(short)}</text>`;
+      return `<text class="up" data-x="${x.toFixed(1)}" data-y="${y.toFixed(1)}" transform="rotate(${(-angle).toFixed(2)} ${x.toFixed(1)} ${y.toFixed(1)})" x="${x.toFixed(1)}" y="${y.toFixed(1)}" text-anchor="middle" dominant-baseline="central" ${font} font-size="${size.toFixed(1)}" fill="${color}">${esc(short)}</text>`;
     }
     const arc = seg >= 360 ? 60 : 2 * 62 * Math.sin(Math.min(seg, 170) * Math.PI / 360);
     const size = Math.max(5.5, Math.min(15, arc * 0.62, 150 / Math.max(short.length, 5) * 1.3));
@@ -140,7 +140,8 @@
       if (!spinning) return;
       const p = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - p, 3);
       const a = from + (stop.angle - from) * e;
-      const g = rot(); if (g) g.setAttribute('transform', `rotate(${a})`);
+      const g = rot();
+      if (g) { g.setAttribute('transform', `rotate(${a})`); g.querySelectorAll('.up').forEach((t) => t.setAttribute('transform', `rotate(${(-a).toFixed(2)} ${t.dataset.x} ${t.dataset.y})`)); }   // numbers stay upright
       if (p < 1) requestAnimationFrame(tick); else finish(stop, act);
     };
     requestAnimationFrame(tick);

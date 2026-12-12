@@ -38,5 +38,11 @@
     document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement && root.classList.contains('big')) set(false); });
   }
 
-  window.AhjoUI = { LANG, el, esc, say, big };
+  // eight colours (name fi/en, fill, the text colour that reads on it at 4.5:1): the team colours and the table colours.
+  // A colour is only a help: whatever carries one also carries a name or a symbol.
+  const COLOURS = [
+    ['punainen', 'red', '#c62d4a', '#ffffff'], ['oranssi', 'orange', '#f28c28', '#0b1638'], ['keltainen', 'yellow', '#f2c94c', '#0b1638'], ['vihreä', 'green', '#1f7a45', '#ffffff'],
+    ['turkoosi', 'teal', '#0e7c86', '#ffffff'], ['sininen', 'blue', '#1d4fd8', '#ffffff'], ['violetti', 'purple', '#6b3fa0', '#ffffff'], ['vaaleanpunainen', 'pink', '#fca5c7', '#0b1638'],
+  ];
+  window.AhjoUI = { LANG, el, esc, say, big, COLOURS };
 })();

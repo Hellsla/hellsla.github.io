@@ -108,3 +108,30 @@ body.has-big{overflow:hidden}
 
 @media (forced-colors:active){.btn,.seg button,.sw,.gcard,.team,.chips li{border:2px solid CanvasText}.seg button[aria-pressed="true"],.sw[aria-pressed="true"]{outline:3px solid Highlight}}
 @media print{.tool-head .btn,.panel,.pm{display:none}}
+
+/* group maker: the table map (ryhmajako-poydat.js) */
+#tool[data-view="tables"] .list-only,#tool[data-view="lists"] .table-only{display:none}
+.tpanel{display:flex;flex-direction:column;gap:1rem}
+.editor{display:flex;flex-direction:column;gap:.75rem;padding:.9rem;border:2px solid var(--line);border-radius:var(--radius);background:var(--bg-tint)}
+.editor .swatches{padding:0;display:flex}
+.dpad{display:flex;gap:.4rem}
+.mapsec{min-width:0}
+.mapwrap{overflow:auto;border:2px dashed var(--line-strong);border-radius:var(--radius);background:#fff;max-height:calc(100vh - 9rem)}
+.maparea{position:relative;width:max(100%,calc(var(--cols,3) * 13.5rem));height:calc(var(--rows,2) * 12.5rem);min-width:36rem}
+.tbl{position:absolute;transform:translate(-50%,-50%);width:12rem;background:#fff;border:3px solid var(--c);border-radius:16px;overflow:hidden;box-shadow:0 2px 8px rgba(1,33,105,.12)}
+.tbl.sel{box-shadow:0 0 0 3px #fff,0 0 0 6px var(--navy)}
+.thead{display:flex;align-items:stretch;gap:.25rem;background:var(--c);color:var(--tink);padding:.25rem}
+.tn{flex:1 1 auto;min-width:0;width:0;min-height:2.75rem;border:2px solid transparent;border-radius:10px;background:transparent;color:var(--tink);font:900 1.0625rem/1.2 var(--head);padding:.2rem .45rem}
+.tn:hover,.tn:focus{background:#fff;color:var(--ink);border-color:var(--navy)}
+.thandle{flex:0 0 auto;min-height:2.75rem;min-width:2.75rem;border:2px solid var(--tink);border-radius:10px;background:#fff;color:var(--navy);font:700 .9375rem/1 var(--text);cursor:grab;touch-action:none;padding:0 .5rem;display:inline-flex;align-items:center;gap:.25rem}
+.thandle:active{cursor:grabbing}
+.tseats{list-style:none;margin:0;padding:.6rem;display:grid;grid-template-columns:1fr 1fr;gap:.4rem}
+.tseats li{min-height:2.75rem;display:grid;place-items:center;border-radius:10px;background:var(--pink-soft);color:var(--navy);font:900 1.125rem/1 var(--head);padding:0 .4rem;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.tseats li.empty{background:#fff;border:2px dashed var(--line-strong);color:var(--ink-2)}
+.tlock{margin:0;padding:0 .6rem .5rem;text-align:center;font-size:.875rem;font-weight:700;color:var(--ink-2)}
+.big .mapwrap{max-height:none;height:calc(100vh - 6rem)}
+.big .maparea{min-width:0;height:max(100%,calc(var(--rows,2) * 13rem));width:100%}
+.big .tbl{width:15rem}
+.big .tn{font-size:1.375rem}
+.big .tseats li{font-size:1.5rem;min-height:3.25rem}
+.big .groups-grid{grid-template-columns:minmax(0,1fr)}

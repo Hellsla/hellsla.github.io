@@ -17,11 +17,8 @@
       tmp: 'Teams and scores are on this page only', sel: 'selected' },
   }[LANG];
   const f = (s, o) => s.replace(/\{(\w+)\}/g, (_, k) => o[k]);
-  // eight colours (name fi/en, fill, the text colour that reads on it) and eight symbols; the symbol belongs to the team's place
-  const COLOURS = [
-    ['punainen', 'red', '#c62d4a', '#ffffff'], ['oranssi', 'orange', '#f28c28', '#0b1638'], ['keltainen', 'yellow', '#f2c94c', '#0b1638'], ['vihreä', 'green', '#1f7a45', '#ffffff'],
-    ['turkoosi', 'teal', '#0e7c86', '#ffffff'], ['sininen', 'blue', '#1d4fd8', '#ffffff'], ['violetti', 'purple', '#6b3fa0', '#ffffff'], ['vaaleanpunainen', 'pink', '#fca5c7', '#0b1638'],
-  ];
+  // the eight colours are shared with the group maker's tables (ahjo-ryhmat.js); the symbol belongs to the team's place
+  const COLOURS = window.AhjoUI.COLOURS;
   const SYMBOLS = ['●', '▲', '■', '◆', '★', '✚', '⬢', '▼'];
   const cname = (i) => COLOURS[i][LANG === 'en' ? 1 : 0];
   const MIN = 2, MAX = 8;

@@ -10,11 +10,11 @@
     fi: { h1: 'Ryhmäjako', who: 'Jaettavat', nums: 'Numerot', list: 'Oma lista', students: 'Oppilaita', by: 'Jako', groups: 'Ryhmien määrä', size: 'Ryhmän koko',
       value: 'Määrä', listLabel: 'Yksi per rivi', ph: 'Esimerkiksi:\nA\nB\nC', split: 'Jaa', again: 'Jaa uudelleen', bigOpen: 'Suuri näyttö', bigClose: 'Sulje',
       group: 'Ryhmä {n}', people: '{n} henkilöä', one: '1 henkilö', sizes: '{g} ryhmää: {s}', bad: 'Ryhmiä ei voi olla enemmän kuin jaettavia', badSize: 'Ryhmän koko ei voi olla suurempi kuin jaettavien määrä',
-      done: 'Jaettu {g} ryhmään', tmp: 'Tilapäinen jako, ei tallenneta', listCount: 'Rivejä: {n}', empty: 'Kirjoita vähintään kaksi riviä' },
+      done: 'Jaettu {g} ryhmään', tmp: 'Tilapäinen jako, ei tallenneta', short: 'Etunimi S', listCount: 'Rivejä: {n}', empty: 'Kirjoita vähintään kaksi riviä' },
     en: { h1: 'Group maker', who: 'People', nums: 'Numbers', list: 'Own list', students: 'Students', by: 'Split by', groups: 'Number of groups', size: 'Group size',
       value: 'Value', listLabel: 'One per line', ph: 'For example:\nA\nB\nC', split: 'Split', again: 'Split again', bigOpen: 'Large view', bigClose: 'Close',
       group: 'Group {n}', people: '{n} people', one: '1 person', sizes: '{g} groups: {s}', bad: 'There cannot be more groups than people', badSize: 'A group cannot be larger than the number of people',
-      done: 'Split into {g} groups', tmp: 'Temporary split, not saved', listCount: 'Lines: {n}', empty: 'Write at least two lines' },
+      done: 'Split into {g} groups', tmp: 'Temporary split, not saved', short: 'First name + initial', listCount: 'Lines: {n}', empty: 'Write at least two lines' },
   }[LANG];
   const f = (s, o) => s.replace(/\{(\w+)\}/g, (_, k) => o[k]);
   const MAXN = 200;
@@ -25,12 +25,12 @@
     `<div class="tool-grid groups-grid"><section class="panel" aria-label="${esc(T.h1)}">` +
     `<div class="seg" role="group" aria-label="${esc(T.who)}"><button type="button" id="w-nums" aria-pressed="true">${esc(T.nums)}</button><button type="button" id="w-list" aria-pressed="false">${esc(T.list)}</button></div>` +
     `<div id="p-nums" class="field"><label for="n">${esc(T.students)}</label><input id="n" type="number" inputmode="numeric" min="2" max="${MAXN}" value="24"></div>` +
-    `<div id="p-list" class="field" hidden><label for="lines">${esc(T.listLabel)}</label><textarea id="lines" rows="7" placeholder="${esc(T.ph)}"></textarea><p class="muted" id="lc"></p></div>` +
-    `<div class="seg" role="group" aria-label="${esc(T.by)}"><button type="button" id="b-groups" aria-pressed="true">${esc(T.groups)}</button><button type="button" id="b-size" aria-pressed="false">${esc(T.size)}</button></div>` +
-    `<div class="field"><label for="v" id="vl">${esc(T.groups)}</label><input id="v" type="number" inputmode="numeric" min="1" max="${MAXN}" value="6"></div>` +
-    `<div class="row"><button type="button" class="btn primary" id="split">${esc(T.split)}</button></div>` +
+    `<div id="p-list" class="field" hidden><label for="lines">${esc(T.listLabel)}</label><textarea id="lines" rows="7" placeholder="${esc(T.ph)}"></textarea><label class="check"><input type="checkbox" id="short" checked><span>${esc(T.short)}</span></label><p class="muted" id="lc"></p></div>` +
+    `<div class="seg list-only" role="group" aria-label="${esc(T.by)}"><button type="button" id="b-groups" aria-pressed="true">${esc(T.groups)}</button><button type="button" id="b-size" aria-pressed="false">${esc(T.size)}</button></div>` +
+    `<div class="field list-only"><label for="v" id="vl">${esc(T.groups)}</label><input id="v" type="number" inputmode="numeric" min="1" max="${MAXN}" value="6"></div>` +
+    `<div class="row list-only"><button type="button" class="btn primary" id="split">${esc(T.split)}</button></div>` +
     `<p class="muted note" id="msg" role="alert"></p><p class="muted">${esc(T.tmp)}</p></section>` +
-    `<section class="result-area" aria-live="off"><p class="sizes" id="sizes"></p><ol class="groups" id="out"></ol></section></div>`;
+    `<section class="result-area list-only" aria-live="off"><p class="sizes" id="sizes"></p><ol class="groups" id="out"></ol></section></div>`;
 
   const $ = (id) => document.getElementById(id);
   let who = 'nums', by = 'groups', done = false;
@@ -40,7 +40,13 @@
       const n = Math.max(0, Math.min(MAXN, parseInt($('n').value, 10) || 0));
       return Array.from({ length: n }, (_, i) => String(i + 1));
     }
-    return $('lines').value.split('\n').map((s) => s.trim()).filter(Boolean).slice(0, MAXN);
+    return $('lines').value.split('\n').map((s) => s.trim()).filter(Boolean).slice(0, MAXN).map(shortName);
+  }
+  // "Aino Maria Virtanen" -> "Aino V" (first name and the initial of the last name), like Ruukkitaulu's names; one word stays
+  function shortName(line) {
+    if (!$('short').checked) return line;
+    const w = line.split(/\s+/);
+    return w.length < 2 ? line : w[0] + ' ' + Array.from(w[w.length - 1])[0].toUpperCase();
   }
   function doSplit() {
     const ppl = people(), msg = $('msg');
@@ -74,9 +80,10 @@
   $('b-groups').addEventListener('click', () => setBy('groups'));
   $('b-size').addEventListener('click', () => setBy('size'));
   $('split').addEventListener('click', doSplit);
+  $('short').addEventListener('change', () => { $('lc').textContent = f(T.listCount, { n: people().length }); });
   $('lines').addEventListener('input', () => { $('lc').textContent = f(T.listCount, { n: people().length }); });
   mount.addEventListener('keydown', (e) => { if (e.key === 'Enter' && e.target.tagName === 'INPUT') { e.preventDefault(); doSplit(); } });
   big(mount, $('bigOpen'), $('bigClose'));
   doSplit();
-  window.AhjoGroups = { groups: () => [...document.querySelectorAll('#out > li')].map((li) => [...li.querySelectorAll('.chips li')].map((x) => x.textContent)) };
+  window.AhjoGroups = { people, mount, groups: () => [...document.querySelectorAll('#out > li')].map((li) => [...li.querySelectorAll('.chips li')].map((x) => x.textContent)) };
 })();

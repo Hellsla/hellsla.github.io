@@ -15,6 +15,11 @@ Each tool, fi and en:
     instant; the wheel has no names unless the teacher types them
   - group maker: the default is numbers 1..N (no names), every number once, the groups even, the seeded split equals the port,
     by number of groups and by group size (10 people, size 4 -> 4, 3, 3), an own list, an impossible request says why
+  - table map (group maker, "Pöydät"): tables on a free area with 2, 3 or 4 seats each (for all and per table), names and colours, a seeded
+    seating equal to the port, as even as the seats allow, a table can be locked and keeps its people, dragging with the mouse, the arrow keys on a
+    table's Siirrä button and the four arrow buttons all move a table, an own list is shortened to "Etunimi S" and stays in memory, PNG and SVG of the
+    whole map are made locally (a real PNG of 1920 px, an SVG with the table names) without any request, nothing is stored
+  - lucky wheel numbers stay upright (screen rotation 0) while the wheel turns and when it stops
   - team scores: 2..8 teams, names and colours editable, + and − with step 1/5/10, undo of a score, a reset, an added and a removed
     team, the scoreboard (large view); teams are told apart by symbol and name, not by colour alone
   - the large view of each tool hides the settings, closes with the button and with Escape and returns focus
@@ -86,7 +91,7 @@ def contrast(a, b):
 
 # ---- contrast of the colours the tools draw text on ---------------------------------------------------------------
 wheel_src = (AHJO / "onnenpyora.js").read_text()
-team_src = (AHJO / "joukkueet.js").read_text()
+team_src = (AHJO / "ahjo-ryhmat.js").read_text()
 fills = re.findall(r"\['(#[0-9a-fA-F]{6})', '(#[0-9a-fA-F]{6})'\]", wheel_src.split("const FILLS")[1].split("\n")[0])
 cols = re.findall(r"\['[^']+', '[^']+', '(#[0-9a-fA-F]{6})', '(#[0-9a-fA-F]{6})'\]", team_src)
 check(len(fills) == 6 and len(cols) == 8, f"read {len(fills)} wheel fills and {len(cols)} team colours from the sources")
@@ -175,6 +180,13 @@ with sync_playwright() as pw:
     check(not bad, f"group sizes: every people/groups and people/size pair 1..60 is even (differ by at most one) {bad[:3]}")
     check(pg.evaluate("[AhjoRandom.sizes(10, {groups: 3}), AhjoRandom.sizes(10, {size: 4}), AhjoRandom.sizes(3, {groups: 5}), AhjoRandom.sizes(0, {groups: 1})]") == [[4, 3, 3], [4, 3, 3], None, None],
           "10 people: 3 groups and size 4 both give 4, 3, 3; more groups than people gives nothing")
+    bad = pg.evaluate("""(() => { AhjoRandom.use(17); let bad = 0;
+        for (let k = 0; k < 400; k++) { const caps = Array.from({length: 1 + AhjoRandom.int(9)}, () => 2 + AhjoRandom.int(3)), tot = caps.reduce((a, b) => a + b, 0), m = AhjoRandom.int(tot + 1);
+          const sz = AhjoRandom.spread(m, caps);
+          if (!sz || sz.reduce((a, b) => a + b, 0) !== m || sz.some((x, i) => x > caps[i])) { bad++; continue; }
+          for (let i = 0; i < sz.length; i++) for (let j = 0; j < sz.length; j++) if (sz[i] < caps[i] && sz[i] < sz[j] - 1) bad++; }
+        return [bad, AhjoRandom.spread(13, [4, 4, 4]), AhjoRandom.spread(12, [4, 4, 4])]; })()""")
+    check(bad[0] == 0 and bad[1] is None and bad[2] == [4, 4, 4], f"spread: 400 seeded cases fill seats as evenly as they allow, never over a table's seats; too many people gives nothing {bad}")
     pg.evaluate("AhjoRandom.use(null)")
     d = pg.evaluate("Array.from({length: 8}, () => AhjoRandom.int(1000000))")
     check(len(set(d)) > 4, "without a seed the numbers vary (crypto.getRandomValues)")
@@ -229,7 +241,12 @@ with sync_playwright() as pw:
     check(pg.evaluate("AhjoWheel.state().spinning") is True and pg.locator("#skip").is_visible() and pg.get_by_role("button", name="Pyöräytä").is_disabled(), "wheel: a normal turn animates, the skip button shows, Spin waits")
     pg.wait_for_timeout(500)
     check(txt(pg, "#result") == "–", "wheel: no result is shown while the wheel is still turning")
+    UP = """(() => { const t = [...document.querySelectorAll('#wheel text.up')]; return t.length ? Math.max(...t.map((e) => { const m = e.getScreenCTM(); let a = Math.atan2(m.b, m.a) * 180 / Math.PI; return Math.abs(((a + 540) % 360) - 180) > 0 ? Math.min(Math.abs(a), 360 - Math.abs(a)) : 0; })) : -1; })()"""
+    u = pg.evaluate(UP)
+    check(0 <= u < 1, f"wheel: the numbers stay upright while the wheel turns (screen rotation {u:.2f} degrees)")
     pg.locator("#skip").click()
+    u = pg.evaluate(UP)
+    check(0 <= u < 1, f"wheel: and upright when it has stopped ({u:.2f} degrees)")
     check(pg.evaluate("AhjoWheel.state().spinning") is False and txt(pg, "#result") == str(expect), f"wheel: skip ends the turn at once on the drawn number {expect}")
     pg.evaluate("AhjoRandom.use(4)")
     pg.get_by_role("button", name="Pyöräytä").click()
@@ -278,6 +295,86 @@ with sync_playwright() as pw:
         check(pg.locator("#tool.big").count() == 0, f"groups {lang}: the Close button leaves the large view")
         st = pg.evaluate(STORE); check(st == EMPTY, f"groups {lang}: nothing stored, not even the names {st}")
         check(all(u.startswith(("file:", "data:")) for u in pg.reqs) and not pg.errs, f"groups {lang}: no request leaves the page, no console error {pg.errs[:2]}")
+        ctx.close()
+
+
+    # =========================================================================== table map
+    for lang in ("fi", "en"):
+        P = {"fi": dict(tables="Pöydät", place="Jaa pöytiin", again="Jaa uudelleen", png="Lataa PNG", svg="Lataa SVG", lock="Lukitse pöytä", big="Suuri näyttö", close="Sulje", few="Paikkoja 12, jaettavia 14", right="Oikealle", seat2="2"),
+             "en": dict(tables="Tables", place="Seat at tables", again="Seat again", png="Download PNG", svg="Download SVG", lock="Lock the table", big="Large view", close="Close", few="Seats 12, people 14", right="Right", seat2="2")}[lang]
+        ctx, pg = new(br, "ryhmajako", lang)
+        T = lambda: pg.evaluate("AhjoTables.state()")
+        pg.locator("#v-tables").click()
+        s = T()
+        flat = sorted(int(x) for t in s["tables"] for x in t["people"])
+        check(s["view"] == "tables" and len(s["tables"]) == 6 and flat == list(range(1, 25)) and all(len(t["people"]) == 4 for t in s["tables"]), f"tables {lang}: 24 numbered students on 6 tables of 4 seats, each number once (no names)")
+        check(pg.locator(".tn").count() == 6 and len(set(pg.evaluate("[...document.querySelectorAll('.tn')].map(e => e.value)"))) == 6, f"tables {lang}: every table has a name of its own")
+        # seeded seating equals the port
+        pg.evaluate("AhjoRandom.use(5)"); pg.get_by_role("button", name=P["again"]).click()
+        rng = mulberry(5); order = shuffle(range(6), rng); mixed = shuffle([str(i) for i in range(1, 25)], rng)
+        got = [t["people"] for t in T()["tables"]]
+        check(got == [mixed[4 * i:4 * i + 4] for i in range(6)], f"tables {lang}: the seeded seating equals the port")
+        # even when the seats are not all needed; too many people says why
+        pg.fill("#n", "10"); pg.get_by_role("button", name=P["again"]).click()
+        sz = sorted(len(t["people"]) for t in T()["tables"])
+        check(sz == [1, 1, 2, 2, 2, 2], f"tables {lang}: 10 students on 6 tables are spread evenly {sz}")
+        pg.locator("#allseats button[data-n='2']").click(); pg.fill("#n", "14"); pg.get_by_role("button", name=P["again"]).click()
+        check(txt(pg, "#msg") == P["few"] and all(t["seats"] == 2 for t in T()["tables"]), f"tables {lang}: seats for all tables 2; more people than seats says why ({txt(pg, '#msg')!r})")
+        pg.locator("#allseats button[data-n='3']").click(); pg.get_by_role("button", name=P["again"]).click()
+        check(txt(pg, "#msg") == "" and sum(len(t["people"]) for t in T()["tables"]) == 14 and max(len(t["people"]) for t in T()["tables"]) <= 3, f"tables {lang}: 3 seats for all, 14 students fit")
+        # per table seats, name, colour
+        pg.locator(".tbl:nth-child(2) .thandle").click()
+        pg.locator("#myseats button[data-n='2']").click(); pg.locator("#mycol .sw[data-c='5']").click()
+        t2 = T()["tables"][1]
+        check(t2["seats"] == 2 and t2["colour"] == 5 and len(t2["people"]) <= 2 and pg.locator(".tbl:nth-child(2) .tseats li").count() == 2, f"tables {lang}: seats 2 and a colour for one table only")
+        pg.fill(".tbl:nth-child(1) .tn", "Elektroni")
+        check(T()["tables"][0]["name"] == "Elektroni" and "Elektroni" in pg.locator(".tbl:nth-child(1) .thandle").get_attribute("aria-label"), f"tables {lang}: a free-text name reaches the table and the Move button's name")
+        # moving: mouse drag
+        h = pg.locator(".tbl:nth-child(3) .thandle"); b = h.bounding_box(); a = pg.evaluate("(() => { const r = document.getElementById('maparea').getBoundingClientRect(); return [r.width, r.height]; })()")
+        before = T()["tables"][2]
+        pg.mouse.move(b["x"] + b["width"] / 2, b["y"] + b["height"] / 2); pg.mouse.down(); pg.mouse.move(b["x"] + b["width"] / 2 - 60, b["y"] + b["height"] / 2 + 40, steps=6); pg.mouse.up()
+        after = T()["tables"][2]
+        check(abs((after["x"] - before["x"]) - (-60 / a[0] * 100)) < 1.5 and abs((after["y"] - before["y"]) - (40 / a[1] * 100)) < 1.5, f"tables {lang}: dragging the Move button moves the table ({before['x']:.1f},{before['y']:.1f}) -> ({after['x']:.1f},{after['y']:.1f})")
+        # keyboard on the handle, and the four arrow buttons
+        pg.locator(".tbl:nth-child(4) .thandle").focus(); b4 = T()["tables"][3]
+        pg.keyboard.press("ArrowRight"); k1 = T()["tables"][3]; pg.keyboard.press("Shift+ArrowUp"); k2 = T()["tables"][3]
+        check(abs(k1["x"] - b4["x"] - 2) < 0.01 and abs(k2["y"] - b4["y"] + 10) < 0.01 and T()["sel"] == 3, f"tables {lang}: arrow keys on Move: 2 % right, Shift+Up 10 % up")
+        pg.get_by_role("button", name=P["right"]).click()
+        k3 = T()["tables"][3]; check(abs(k3["x"] - k2["x"] - 3) < 0.01, f"tables {lang}: the arrow button of the selected table moves it 3 % (no dragging needed)")
+        for _ in range(60):
+            pg.keyboard.press("Shift+ArrowLeft")
+        k4 = T()["tables"][3]; pg.keyboard.press("Shift+ArrowLeft"); k5 = T()["tables"][3]
+        check(0 < k4["x"] < 35 and k5["x"] == k4["x"], f"tables {lang}: a table stops at the edge of the area, whole card inside ({k4['x']:.1f} %)")
+        # lock keeps the people
+        pg.locator(".tbl:nth-child(1) .thandle").click()
+        pg.get_by_role("button", name=P["lock"]).click()
+        keep = T()["tables"][0]["people"]; pg.evaluate("AhjoRandom.use(77)"); pg.get_by_role("button", name=P["again"]).click()
+        al = T()["tables"]; flat = [x for t in al for x in t["people"]]
+        check(al[0]["locked"] and al[0]["people"] == keep and len(flat) == 14 and len(set(flat)) == 14 and pg.locator(".tbl:nth-child(1) .tlock").count() == 1, f"tables {lang}: a locked table keeps its people, nobody is seated twice")
+        # an own list: shortened to first name + initial, only in memory
+        pg.locator("#w-list").click(); pg.fill("#lines", "Tiia Aalto\nOtso Ketola\nMeri Laine\nNoora")
+        pg.get_by_role("button", name=P["again"]).click()
+        ppl = sorted(x for t in T()["tables"] for x in t["people"])
+        check(ppl == ["Meri L", "Noora", "Otso K", "Tiia A"], f"tables {lang}: an own list is shortened to first name + initial {ppl}")
+        # pictures
+        with pg.expect_download() as d1:
+            pg.get_by_role("button", name=P["png"]).click()
+        png = pathlib.Path(d1.value.path()).read_bytes()
+        from PIL import Image
+        import io
+        im = Image.open(io.BytesIO(png))
+        check(png[:8] == b"\x89PNG\r\n\x1a\n" and im.size[0] == 1920 and im.size[1] > 300 and len(set(im.convert("RGB").resize((96, 54)).tobytes())) > 6, f"tables {lang}: the PNG is a real picture, 1920 px wide ({im.size}), made on this page")
+        with pg.expect_download() as d2:
+            pg.get_by_role("button", name=P["svg"]).click()
+        svg = pathlib.Path(d2.value.path()).read_text()
+        check(svg.startswith("<svg") and "Elektroni" in svg and "Noora" in svg and "http" not in svg.replace("http://www.w3.org/2000/svg", ""), f"tables {lang}: the SVG holds the table and student names and no link or outside file")
+        check(d1.value.suggested_filename == "ahjo-poytakartta.png" and d2.value.suggested_filename == "ahjo-poytakartta.svg", f"tables {lang}: file names ahjo-poytakartta.png / .svg")
+        # large view
+        pg.get_by_role("button", name=P["big"]).click()
+        check(pg.locator("#tool.big").count() == 1 and pg.locator(".tbl").first.is_visible() and not pg.locator(".panel").first.is_visible(), f"tables {lang}: the large view shows the map and hides the settings")
+        pg.keyboard.press("Escape"); check(pg.locator("#tool.big").count() == 0, f"tables {lang}: Escape closes it")
+        st_ = pg.evaluate(STORE); check(st_ == EMPTY, f"tables {lang}: nothing stored, not even the names {st_}")
+        check(all(u.startswith(("file:", "data:", "blob:")) for u in pg.reqs) and not pg.errs, f"tables {lang}: no request leaves the page (the pictures are made here), no console error {pg.errs[:2]}")
         ctx.close()
 
     # =========================================================================== team scores
@@ -354,6 +451,8 @@ with sync_playwright() as pw:
                 ctx, pg = new(br, tool, lang, w, h)
                 if tool == "onnenpyora":
                     pg.evaluate("AhjoRandom.use(7)")
+                if tool == "ryhmajako":
+                    pg.locator("#v-tables").click()
                 m = pg.evaluate("""() => { const vis = (e) => { const r = e.getBoundingClientRect(); return r.width > 0 && r.height > 0; };
                     const small = [...document.querySelectorAll('main button, main input:not([type=checkbox]), main textarea, main a, .ahjo-bar a')].filter(vis)
                       .filter((e) => { const r = e.getBoundingClientRect(); return r.height < 43.5 || r.width < 43.5; }).map((e) => (e.textContent || e.id).trim().slice(0, 18));
@@ -384,6 +483,20 @@ with sync_playwright() as pw:
         ctx, pg = new(br, "ryhmajako", "fi", 1440, 900); pg.evaluate("AhjoRandom.use(5)"); pg.get_by_role("button", name="Jaa uudelleen").click(); shot(pg, "ryhmajako-fi-1440"); ctx.close()
         ctx, pg = new(br, "ryhmajako", "fi", 360, 740); shot(pg, "ryhmajako-fi-360", True); ctx.close()
         ctx, pg = new(br, "ryhmajako", "en", 3840, 2160); pg.evaluate("AhjoRandom.use(5)"); pg.get_by_role("button", name="Split again").click(); pg.get_by_role("button", name="Large view").click(); shot(pg, "ryhmajako-en-iso-4k"); ctx.close()
+        NAMES = "Aada Lehto\nBruno Salo\nCecilia Mäki\nDaniel Koski\nEmilia Nurmi\nFelix Rantala\nGunnar Heino\nHilda Savolainen\nIivo Tuomi\nJenna Ahola\nKalle Virta\nLiisa Peltola\nMikael Rinne\nNiina Kallio\nOskar Lampi\nPihla Salmi\nRasmus Jokela\nSofia Hirvonen"
+        def tables_page(w, h, lang="fi"):
+            ctx, pg = new(br, "ryhmajako", lang, w, h)
+            pg.locator("#w-list").click(); pg.fill("#lines", NAMES); pg.locator("#v-tables").click()
+            for i, nm in enumerate(["Elektroni", "Lumo", "Proton", "Kvarkki", "Fotoni", "Neutroni"][:len(pg.evaluate("AhjoTables.state().tables"))]):
+                pg.fill(f".tbl:nth-child({i + 1}) .tn", nm)
+            pg.locator(".tbl:nth-child(2) .thandle").click(); pg.locator("#mycol .sw[data-c='5']").click()
+            pg.locator(".tbl:nth-child(3) .thandle").click(); pg.locator("#mycol .sw[data-c='3']").click()
+            pg.locator(".tbl:nth-child(1) .thandle").click(); pg.locator("#mycol .sw[data-c='6']").click(); pg.get_by_role("button", name="Lukitse pöytä" if lang == "fi" else "Lock the table").click()
+            pg.evaluate("AhjoRandom.use(12)"); pg.get_by_role("button", name="Jaa uudelleen" if lang == "fi" else "Seat again").click()
+            return ctx, pg
+        ctx, pg = tables_page(1440, 900); shot(pg, "poydat-fi-1440"); ctx.close()
+        ctx, pg = tables_page(360, 740); shot(pg, "poydat-fi-360", True); ctx.close()
+        ctx, pg = tables_page(1920, 1080, "en"); pg.get_by_role("button", name="Large view").click(); shot(pg, "poydat-en-iso-1920"); ctx.close()
         ctx, pg = new(br, "joukkueet", "fi", 1440, 900)
         for i, k in enumerate([3, 5, 2, 1]):
             for _ in range(k):

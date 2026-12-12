@@ -60,6 +60,20 @@
     return out;
   }
 
+  // m people over tables with the given seat counts (caps), as evenly as the seats allow: a table is given one more only while
+  // it has the fewest. Which of equal tables gets the extra one is random. Returns sizes per table, or null if m > seats.
+  function spread(m, caps) {
+    const total = caps.reduce((a, b) => a + b, 0);
+    if (m > total || m < 0) return null;
+    const order = shuffle(caps.map((_, i) => i)), sz = caps.map(() => 0);
+    for (let k = 0; k < m; k++) {
+      let best = -1;
+      for (const i of order) if (sz[i] < caps[i] && (best < 0 || sz[i] < sz[best])) best = i;
+      sz[best]++;
+    }
+    return sz;
+  }
+
   // the wheel: which option (index into n) is drawn, and where the wheel stops. The drawn option is decided first (all
   // equally likely); the angle is then chosen inside its segment, never on an edge. angle = degrees clockwise from the top.
   function wheelStop(n, current, spins) {
@@ -75,5 +89,5 @@
     return Math.min(n - 1, Math.floor(a / (360 / n)));
   }
 
-  window.AhjoRandom = { mulberry32, use, float, int, shuffle, sizes, deal, wheelStop, wheelAt };
+  window.AhjoRandom = { mulberry32, use, float, int, shuffle, sizes, spread, deal, wheelStop, wheelAt };
 })();
