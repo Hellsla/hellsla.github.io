@@ -1172,6 +1172,8 @@ label.crit-rasti .pts{white-space:nowrap}
 @media print{.crit-points,.rubric-total,.rubric-more{display:none!important}}
 /* Edellinen luku / Seuraava luku (teacher 2026-10-29, build.py chapter_nav): two large targets at the end of a
    lesson, side by side when there is room, stacked on a phone; the chapter's name says where a link goes. */
+p.rutiini-linkki{max-width:calc(var(--measure) + 3rem);margin:2rem 0 0;font-size:var(--fs-small)}
+p.rutiini-linkki a{display:inline-block;min-height:44px;line-height:44px;font-weight:700;color:var(--accent-deep)}
 nav.chapter-nav{max-width:calc(var(--measure) + 3rem);display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin:3rem 0 1rem;padding-top:1.5rem;border-top:1px solid var(--line)}
 nav.chapter-nav a{display:flex;flex-direction:column;gap:.2rem;min-height:44px;padding:.75rem 1rem;border:1px solid var(--line);border-radius:var(--card-radius);background:var(--surface);color:var(--ink);text-decoration:none;font-size:var(--fs-small);line-height:1.35;overflow-wrap:anywhere}
 nav.chapter-nav a.next{text-align:right;grid-column:2}
