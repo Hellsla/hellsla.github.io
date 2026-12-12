@@ -1,0 +1,364 @@
+{
+  "v": 1,
+  "id": "fy1-r-sn",
+  "kurssi": "FY1",
+  "luvut": [
+    "fy1-2",
+    "fy1-3"
+  ],
+  "taito": "merkitsevat-numerot",
+  "siemen": 20261213,
+  "n": 300,
+  "varianttia": [
+    {
+      "id": "pyorista-3",
+      "tyyppi": "numero",
+      "paino": 1,
+      "muuttujat": {
+        "l": {
+          "yksikko": "m",
+          "sn": 5
+        }
+      },
+      "kontekstit": [
+        {
+          "id": "lanka",
+          "alue": {
+            "l": [
+              "1.0000",
+              "9.9999"
+            ]
+          }
+        },
+        {
+          "id": "rata",
+          "alue": {
+            "l": [
+              "10.000",
+              "99.999"
+            ]
+          }
+        }
+      ],
+      "vastaus": {
+        "kaava": "l",
+        "yksikko": "m",
+        "sn": 3,
+        "tarkistus": "tarkka"
+      }
+    },
+    {
+      "id": "pyorista-2",
+      "tyyppi": "numero",
+      "paino": 1,
+      "muuttujat": {
+        "m": {
+          "yksikko": "kg",
+          "sn": 4
+        }
+      },
+      "kontekstit": [
+        {
+          "id": "kappale",
+          "alue": {
+            "m": [
+              "1.000",
+              "9.999"
+            ]
+          }
+        },
+        {
+          "id": "paketti",
+          "alue": {
+            "m": [
+              "10.00",
+              "94.99"
+            ]
+          }
+        }
+      ],
+      "vastaus": {
+        "kaava": "m",
+        "yksikko": "kg",
+        "sn": 2,
+        "tarkistus": "tarkka"
+      }
+    },
+    {
+      "id": "tulo",
+      "tyyppi": "numero",
+      "paino": 1,
+      "muuttujat": {
+        "a": {
+          "yksikko": "m",
+          "sn": 3
+        },
+        "b": {
+          "yksikko": "m",
+          "sn": 2
+        }
+      },
+      "kontekstit": [
+        {
+          "id": "huone",
+          "alue": {
+            "a": [
+              "2.00",
+              "9.99"
+            ],
+            "b": [
+              "2.0",
+              "9.9"
+            ]
+          }
+        },
+        {
+          "id": "parveke",
+          "alue": {
+            "a": [
+              "1.00",
+              "4.99"
+            ],
+            "b": [
+              "1.0",
+              "2.9"
+            ]
+          }
+        }
+      ],
+      "vastaus": {
+        "kaava": "a * b",
+        "yksikko": "m^2",
+        "sn": [
+          "a",
+          "b"
+        ],
+        "tarkistus": "tarkka"
+      }
+    },
+    {
+      "id": "osamaara",
+      "tyyppi": "numero",
+      "paino": 1,
+      "muuttujat": {
+        "s": {
+          "yksikko": "m",
+          "sn": 3
+        },
+        "t": {
+          "yksikko": "s",
+          "sn": 2
+        }
+      },
+      "kontekstit": [
+        {
+          "id": "kavelija",
+          "alue": {
+            "s": [
+              "50.0",
+              "99.9"
+            ],
+            "t": [
+              "50",
+              "99"
+            ]
+          }
+        },
+        {
+          "id": "juoksija",
+          "alue": {
+            "s": [
+              "200",
+              "399"
+            ],
+            "t": [
+              "40",
+              "99"
+            ]
+          }
+        },
+        {
+          "id": "pyorailija",
+          "alue": {
+            "s": [
+              "300",
+              "600"
+            ],
+            "t": [
+              "50",
+              "99"
+            ]
+          }
+        }
+      ],
+      "vastaus": {
+        "kaava": "s / t",
+        "yksikko": "m/s",
+        "sn": [
+          "s",
+          "t"
+        ],
+        "tarkistus": "tarkka"
+      },
+      "rajoitteet": [
+        "vastaus >= 1.0",
+        "vastaus <= 12"
+      ],
+      "virheet": [
+        {
+          "id": "osamaara-kerrottu",
+          "kaava": "s * t"
+        },
+        {
+          "id": "osamaara-kaanteinen",
+          "kaava": "t / s"
+        }
+      ]
+    }
+  ],
+  "testit": [
+    {
+      "variantti": "pyorista-3",
+      "syote": {
+        "l": "1.2345"
+      },
+      "vastaus": "1.23"
+    },
+    {
+      "variantti": "pyorista-3",
+      "syote": {
+        "l": "1.0049"
+      },
+      "vastaus": "1.00"
+    },
+    {
+      "variantti": "pyorista-3",
+      "syote": {
+        "l": "9.9999"
+      },
+      "vastaus": "10.0"
+    },
+    {
+      "variantti": "pyorista-3",
+      "syote": {
+        "l": "2.3451"
+      },
+      "vastaus": "2.35"
+    },
+    {
+      "variantti": "pyorista-3",
+      "syote": {
+        "l": "47.846"
+      },
+      "vastaus": "47.8"
+    },
+    {
+      "variantti": "pyorista-2",
+      "syote": {
+        "m": "3.141"
+      },
+      "vastaus": "3.1"
+    },
+    {
+      "variantti": "pyorista-2",
+      "syote": {
+        "m": "2.951"
+      },
+      "vastaus": "3.0"
+    },
+    {
+      "variantti": "pyorista-2",
+      "syote": {
+        "m": "1.049"
+      },
+      "vastaus": "1.0"
+    },
+    {
+      "variantti": "pyorista-2",
+      "syote": {
+        "m": "24.68"
+      },
+      "vastaus": "25"
+    },
+    {
+      "variantti": "tulo",
+      "syote": {
+        "a": "2.00",
+        "b": "2.0"
+      },
+      "vastaus": "4.0"
+    },
+    {
+      "variantti": "tulo",
+      "syote": {
+        "a": "9.99",
+        "b": "9.9"
+      },
+      "vastaus": "99"
+    },
+    {
+      "variantti": "tulo",
+      "syote": {
+        "a": "3.46",
+        "b": "5.2"
+      },
+      "vastaus": "18"
+    },
+    {
+      "variantti": "tulo",
+      "syote": {
+        "a": "4.37",
+        "b": "2.5"
+      },
+      "vastaus": "11"
+    },
+    {
+      "variantti": "tulo",
+      "syote": {
+        "a": "4.30",
+        "b": "3.5"
+      },
+      "vastaus": "15"
+    },
+    {
+      "variantti": "osamaara",
+      "syote": {
+        "s": "99.9",
+        "t": "50"
+      },
+      "vastaus": "2.0"
+    },
+    {
+      "variantti": "osamaara",
+      "syote": {
+        "s": "87.5",
+        "t": "61"
+      },
+      "vastaus": "1.4"
+    },
+    {
+      "variantti": "osamaara",
+      "syote": {
+        "s": "399",
+        "t": "40"
+      },
+      "vastaus": "10"
+    },
+    {
+      "variantti": "osamaara",
+      "syote": {
+        "s": "600",
+        "t": "50"
+      },
+      "vastaus": "12"
+    },
+    {
+      "variantti": "osamaara",
+      "syote": {
+        "s": "345",
+        "t": "73"
+      },
+      "vastaus": "4.7"
+    }
+  ]
+}
