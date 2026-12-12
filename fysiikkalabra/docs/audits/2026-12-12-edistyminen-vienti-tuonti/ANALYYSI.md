@@ -214,3 +214,11 @@ jaetaan useaan koodiin tai ohjataan tiedostoon. QR paikallisesti: pieni MIT-lise
 `qrcodegen`, MIT) `templates/vendor/`; skannaus `BarcodeDetector` (Chromium) ja paikallinen `jsQR` (Apache-2.0) tai zxing-wasm
 (Apache-2.0) tukemattomissa; lisenssit tarkistetaan ja kopioidaan `templates/vendor/<kirjasto>/LICENSE`-tiedostoksi (kuten katex ja digabi). Kamera aukeaa vasta
 napista, `getUserMedia` ilman tallennusta, kuvaa ei lähetetä. Tämä ei ole sitoumus: kirjastovalinta tehdään PR B:ssä.
+
+## 13. Toteutus (PR A): poikkeamat suunnitelmasta
+- Tiedoston `data` on ryhmittäin (`stages`, `tasks`, `self`, `cards`, `routines`, `coach`), ei kurssipuuna kohdan 5 luonnoksen mukaan; kurssi päätellään tunnisteen alusta (`fy3-…`). Rajaus kurssiin on `scope`.
+- Tehtävätunnus on `<li id>`, jossa on isoja kirjaimia (`fy3-4-L1-01`): tunnistemalli `is.tid`; luku- ja tavoitetunnisteet ovat pienillä.
+- Rekisteröinti on yhdessä paikassa (`templates/edistyminen.js`), ei jokaisen kirjoittavan skriptin omassa tiedostossa; `test_edistyminen.py` vartioi avainten ja valmentajan rivimuodon (`valmentaja.js` `isRow`) yhteensopivuutta.
+- Palautuspiste (`ruukkilabra:palautuspiste`) on raakateksti jokaisesta avaimesta, jonka tuonti voi muuttaa; "Peruuta viimeisin tuonti" palauttaa ne täsmälleen. Virhe kirjoituksen aikana palauttaa saman pisteen itse.
+- Valmentajan `cells` (laskennallinen tiiviste vanhoista lokiriveistä) ei kulje mukana; vain loki, `steps`, `exams`, tavoite, kurssit ja polku. Yli 3 000 rivin lokin vanhimmat on jo tiivistetty `cells`iin, joten ne eivät siirry.
+- Tarkistamatta: iOS Safari ja Android Chrome oikeilla laitteilla (tässä vain Chromium).

@@ -79,7 +79,9 @@
     return !!d.querySelector('img') || d.body.textContent.replace(/[\s ​⁠]/g, '') !== '';
   };
   const msgs = new Map();   // task id -> its message line (a chapter page)
-  const drop = (id) => { if (save(id, false)) say(msgs.get(id), S('done_removed'), 'hint'); };
+  // tasks brought from another device (edistyminen.js, ruukkilabra:tuotu { v: 1, done: { id: ISO } }): done although the solution is not in this browser
+  const brought = () => { try { const v = JSON.parse(localStorage.getItem('ruukkilabra:tuotu')); return v && v.v === 1 && v.done && typeof v.done === 'object' ? v.done : {}; } catch (e) { return {}; } };
+  const drop = (id) => { if (typeof brought()[id] === 'string') return; if (save(id, false)) say(msgs.get(id), S('done_removed'), 'hint'); };
   // every tick of the module whose saved solution is gone (the page opens, "Poista kaikki", a backup brought back)
   const FIRST = 'ruukkilabra:ratkaistu';
   const reconcile = () => {
@@ -91,6 +93,7 @@
         let checked = {}; try { checked = JSON.parse(localStorage.getItem('ruukkilabra:tarkistettu') || '{}') || {}; } catch (e) { /* none */ }
         Object.keys(checked).forEach((id) => { const t = checked[id] && checked[id].done;   // every answer part checked (lesson.js)
           if (ALL.has(id) && typeof t === 'string' && (!out[id] || t < out[id])) out[id] = t; });
+        const imp = brought(); Object.keys(imp).forEach((id) => { if (ALL.has(id) && typeof imp[id] === 'string' && (!out[id] || imp[id] < out[id])) out[id] = imp[id]; });   // brought from another device
         solved = out; render();
       }, () => { /* the store cannot be read now */ });
       return;

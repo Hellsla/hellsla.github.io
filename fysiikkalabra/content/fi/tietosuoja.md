@@ -16,6 +16,10 @@ Varmuuskopioksi voit tallentaa kaiken tämän selaimen työn yhteen tiedostoon l
 
 <div class="work-tools" id="kaikki-tyo" hidden></div>
 
+Edistymisen siirto: Opintojakson edistymisalueella (Näytä edistyminen) ja tällä sivulla voit ladata pelkän edistymisesi varmuuskopioksi tai siirtää sen toiselle laitteelle ja tuoda sen takaisin. Tiedostoon tulevat vain tehdyt vaiheet ja tehtävät, itsearvioinnit, käsitekortit, rutiinilaskurit ja FY9-kurssilla Valmentajan kirjaukset, tavoite ja kertauspolku. Siinä ei ole kirjoittamiasi ratkaisuja eikä vastauksiasi, nimeäsi eikä laitetietoja. Tiedosto tehdään ja avataan vain selaimessasi eikä sitä lähetetä minnekään. Tiedosto ei ole salattu ja sisältää omia tietojasi, joten säilytä se huolella. Tuonti yhdistää tiedot tämän selaimen tietoihin eikä poista mitään; ennen tuontia selain tallentaa tästä selaimesta palautuspisteen (avain ruukkilabra:palautuspiste), jonka voit palauttaa painikkeella Peruuta viimeisin tuonti. Toisen laitteen tehdyiksi merkitsemät tehtävät muistetaan avaimessa ruukkilabra:tuotu.
+
+<div id="siirto-host"></div>
+
 ## Työtiedosto
 
 Painike *Tallenna työ tiedostoon* kokoaa opintojakson työn yhdeksi tiedostoksi laitteellesi. Tiedoston voi avata toisella laitteella painikkeella *Avaa tallennettu työ*. Tiedostossa on kaikki, mitä selain on tallentanut tämän opintojakson sivuilta:
