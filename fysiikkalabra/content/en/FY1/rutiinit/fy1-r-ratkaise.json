@@ -53,9 +53,9 @@
   },
   "matka": {
    "tilanne": {
-    "kavelija": "A walker moves at a steady speed: ${{v}}\\,\\text{m/s}$. They move for ${{t}}\\,\\text{s}$. The formula for speed is $v=\\dfrac{s}{t}$.",
-    "juoksija": "A runner moves at a steady speed: ${{v}}\\,\\text{m/s}$. They move for ${{t}}\\,\\text{s}$. The formula for speed is $v=\\dfrac{s}{t}$.",
-    "pyorailija": "A cyclist moves at a steady speed: ${{v}}\\,\\text{m/s}$. They move for ${{t}}\\,\\text{s}$. The formula for speed is $v=\\dfrac{s}{t}$."
+    "kavelija": "A walker moves at a steady speed: ${{v}}\\,\\text{m/s}$. The movement takes ${{t}}\\,\\text{s}$. The formula for speed is $v=\\dfrac{s}{t}$.",
+    "juoksija": "A runner moves at a steady speed: ${{v}}\\,\\text{m/s}$. The movement takes ${{t}}\\,\\text{s}$. The formula for speed is $v=\\dfrac{s}{t}$.",
+    "pyorailija": "A cyclist moves at a steady speed: ${{v}}\\,\\text{m/s}$. The movement takes ${{t}}\\,\\text{s}$. The formula for speed is $v=\\dfrac{s}{t}$."
    },
    "kysymys": "Calculate the distance covered in $\\text{m}$.",
    "ratkaisu": [

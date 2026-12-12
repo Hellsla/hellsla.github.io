@@ -14,7 +14,7 @@
     "**Rule.** If the first digit dropped is $5$ or more, the last digit kept goes up by one. Otherwise it stays the same.",
     "**Conversions.** No unit conversion is needed: the unit stays $\\text{m}$.",
     "**Substitution.** $l={{l}}\\,\\text{m}$. Keep the first three significant figures and look at the next digit.",
-    "**Answer.** $l\\approx{{a}}\\,\\text{m}$. The answer has {{sn}} significant figures; a trailing zero belongs to the answer.",
+    "**Answer.** $l\\approx{{a}}\\,\\text{m}$. The answer has {{sn}} significant figures; a trailing zero, if there is one, belongs to the answer.",
     "**Reasonableness.** Rounding changes the value only a little: ${{l}}\\,\\text{m}\\rightarrow{{a}}\\,\\text{m}$."
    ],
    "sn_huomautus": true
@@ -31,7 +31,7 @@
     "**Rule.** If the first digit dropped is $5$ or more, the last digit kept goes up by one. Otherwise it stays the same.",
     "**Conversions.** No unit conversion is needed: the unit stays $\\text{kg}$.",
     "**Substitution.** $m={{m}}\\,\\text{kg}$. Keep the first two significant figures and look at the next digit.",
-    "**Answer.** $m\\approx{{a}}\\,\\text{kg}$. The answer has {{sn}} significant figures; a trailing zero belongs to the answer.",
+    "**Answer.** $m\\approx{{a}}\\,\\text{kg}$. The answer has {{sn}} significant figures; a trailing zero, if there is one, belongs to the answer.",
     "**Reasonableness.** Rounding changes the value only a little: ${{m}}\\,\\text{kg}\\rightarrow{{a}}\\,\\text{kg}$."
    ],
    "sn_huomautus": true
@@ -62,7 +62,7 @@
    "kysymys": "Calculate the average speed with the correct number of significant figures.",
    "ratkaisu": [
     "**Given and asked.** Given: $s={{s}}\\,\\text{m}$, $t={{t}}\\,\\text{s}$. Asked: the average speed in $\\text{m/s}$.",
-    "**Principle.** Average speed is the distance divided by the time. A quotient has as many significant figures as its least precise factor.",
+    "**Principle.** Average speed is the distance divided by the time. A quotient has as many significant figures as its least precise number.",
     "**Formula.** $v=\\dfrac{s}{t}$",
     "**Conversions.** No unit conversion is needed: $\\text{m/s}$ is already the SI unit.",
     "**Substitution.** $v=\\dfrac{ {{s}}\\,\\text{m} }{ {{t}}\\,\\text{s} }$",

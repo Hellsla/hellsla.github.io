@@ -64,7 +64,7 @@
     "**Conversions.** The volume is in litres but the density uses $\\text{m}^{3}$: $1\\,\\text{L}=0.001\\,\\text{m}^{3}$, so $V={{V}}\\cdot0.001\\,\\text{m}^{3}$.",
     "**Substitution.** $\\begin{aligned}m&={{r}}\\,\\text{kg/m}^{3}\\\\&\\cdot{{V}}\\cdot0.001\\,\\text{m}^{3}\\end{aligned}$",
     "**Answer.** $m={{a}}\\,\\text{kg}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** One litre of a material with density ${{r}}\\,\\text{kg/m}^{3}$ has a mass of about $\\dfrac{ {{r}} }{1000}\\,\\text{kg}$, so ${{V}}\\,\\text{L}$ has roughly ${{a}}\\,\\text{kg}$."
+    "**Reasonableness.** One cubic metre of the material would have a mass of ${{r}}\\,\\text{kg}$. The volume is only litres, so the mass must be much smaller: ${{a}}\\,\\text{kg}$ is."
    ]
   }
  },

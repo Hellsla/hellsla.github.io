@@ -15,7 +15,7 @@
     "**Kaava.** $v=\\dfrac{s}{t}$",
     "**Muunnokset.** Ei tarvita: matka on metreinä ja aika sekunteina.",
     "**Laskeminen.** $v=\\dfrac{ {{s}}\\,\\text{m} }{ {{t}}\\,\\text{s} }$",
-    "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Tarkista: $v\\,t\\approx{{s}}\\,\\text{m}$."
    ]
   },
@@ -64,7 +64,7 @@
     "**Muunnokset.** Tilavuus on litroina, mutta tiheydessä on $\\text{m}^{3}$. Muunna litrat kuutiometreiksi: $1\\,\\text{L}=0{,}001\\,\\text{m}^{3}$, joten $V={{V}}\\cdot0{,}001\\,\\text{m}^{3}$.",
     "**Laskeminen.** $\\begin{aligned}m&={{r}}\\,\\text{kg/m}^{3}\\\\&\\cdot{{V}}\\cdot0{,}001\\,\\text{m}^{3}\\end{aligned}$",
     "**Vastaus.** $m={{a}}\\,\\text{kg}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?** Yksi litra ainetta, jonka tiheys on ${{r}}\\,\\text{kg/m}^{3}$, painaa noin $\\dfrac{ {{r}} }{1000}\\,\\text{kg}$. Siksi ${{V}}\\,\\text{L}$ painaa suunnilleen ${{a}}\\,\\text{kg}$."
+    "**Onko järkevä?** Yksi kuutiometri ainetta olisi massaltaan ${{r}}\\,\\text{kg}$. Tilavuus on vain litroja, joten massan pitää olla paljon pienempi: ${{a}}\\,\\text{kg}$ on."
    ]
   }
  },

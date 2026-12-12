@@ -13,8 +13,8 @@
     "**Periaate.** Merkitsevät numerot ovat ne numerot, jotka kertovat mittauksen tarkkuuden. Ne lasketaan ensimmäisestä numerosta, joka ei ole nolla. Pyöristyksessä ratkaisee se numero, joka tulee viimeisen säilytettävän numeron jälkeen.",
     "**Sääntö.** Jos pois jäävä ensimmäinen numero on $5$ tai suurempi, viimeinen säilytettävä numero kasvaa yhdellä. Muuten se pysyy samana.",
     "**Muunnokset.** Yksikköä ei tarvitse muuttaa: yksikkö pysyy $\\text{m}$.",
-    "**Laskeminen.** $l={{l}}\\,\\text{m}$. Pidetään kolmeen ensimmäistä merkitsevää numeroa ja katsotaan seuraavaa numeroa.",
-    "**Vastaus.** $l\\approx{{a}}\\,\\text{m}$. Vastauksessa on {{sn}} merkitsevää numeroa. Myös loppunolla kuuluu vastaukseen.",
+    "**Laskeminen.** $l={{l}}\\,\\text{m}$. Pidetään kolme ensimmäistä merkitsevää numeroa ja katsotaan seuraavaa numeroa.",
+    "**Vastaus.** $l\\approx{{a}}\\,\\text{m}$. Vastauksessa on {{sn}} merkitsevää numeroa. Loppunolla, jos sellainen tulee, kuuluu vastaukseen.",
     "**Onko järkevä?** Pyöristys muuttaa arvoa vain vähän: ${{l}}\\,\\text{m}\\rightarrow{{a}}\\,\\text{m}$."
    ],
    "sn_huomautus": true
@@ -30,8 +30,8 @@
     "**Periaate.** Merkitsevät numerot ovat ne numerot, jotka kertovat mittauksen tarkkuuden. Ne lasketaan ensimmäisestä numerosta, joka ei ole nolla. Pyöristyksessä ratkaisee se numero, joka tulee viimeisen säilytettävän numeron jälkeen.",
     "**Sääntö.** Jos pois jäävä ensimmäinen numero on $5$ tai suurempi, viimeinen säilytettävä numero kasvaa yhdellä. Muuten se pysyy samana.",
     "**Muunnokset.** Yksikköä ei tarvitse muuttaa: yksikkö pysyy $\\text{kg}$.",
-    "**Laskeminen.** $m={{m}}\\,\\text{kg}$. Pidetään kahteen ensimmäistä merkitsevää numeroa ja katsotaan seuraavaa numeroa.",
-    "**Vastaus.** $m\\approx{{a}}\\,\\text{kg}$. Vastauksessa on {{sn}} merkitsevää numeroa. Myös loppunolla kuuluu vastaukseen.",
+    "**Laskeminen.** $m={{m}}\\,\\text{kg}$. Pidetään kaksi ensimmäistä merkitsevää numeroa ja katsotaan seuraavaa numeroa.",
+    "**Vastaus.** $m\\approx{{a}}\\,\\text{kg}$. Vastauksessa on {{sn}} merkitsevää numeroa. Loppunolla, jos sellainen tulee, kuuluu vastaukseen.",
     "**Onko järkevä?** Pyöristys muuttaa arvoa vain vähän: ${{m}}\\,\\text{kg}\\rightarrow{{a}}\\,\\text{kg}$."
    ],
    "sn_huomautus": true

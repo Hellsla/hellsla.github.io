@@ -53,9 +53,9 @@
   },
   "matka": {
    "tilanne": {
-    "kavelija": "Kävelijä etenee tasaisella nopeudella: ${{v}}\\,\\text{m/s}$. Hän kulkee ajan ${{t}}\\,\\text{s}$. Nopeuden kaava on $v=\\dfrac{s}{t}$.",
-    "juoksija": "Juoksija etenee tasaisella nopeudella: ${{v}}\\,\\text{m/s}$. Hän kulkee ajan ${{t}}\\,\\text{s}$. Nopeuden kaava on $v=\\dfrac{s}{t}$.",
-    "pyorailija": "Pyöräilijä etenee tasaisella nopeudella: ${{v}}\\,\\text{m/s}$. Hän kulkee ajan ${{t}}\\,\\text{s}$. Nopeuden kaava on $v=\\dfrac{s}{t}$."
+    "kavelija": "Kävelijä etenee tasaisella nopeudella: ${{v}}\\,\\text{m/s}$. Liikkumiseen kuluu aikaa ${{t}}\\,\\text{s}$. Nopeuden kaava on $v=\\dfrac{s}{t}$.",
+    "juoksija": "Juoksija etenee tasaisella nopeudella: ${{v}}\\,\\text{m/s}$. Liikkumiseen kuluu aikaa ${{t}}\\,\\text{s}$. Nopeuden kaava on $v=\\dfrac{s}{t}$.",
+    "pyorailija": "Pyöräilijä etenee tasaisella nopeudella: ${{v}}\\,\\text{m/s}$. Liikkumiseen kuluu aikaa ${{t}}\\,\\text{s}$. Nopeuden kaava on $v=\\dfrac{s}{t}$."
    },
    "kysymys": "Laske kuljettu matka yksikössä $\\text{m}$.",
    "ratkaisu": [

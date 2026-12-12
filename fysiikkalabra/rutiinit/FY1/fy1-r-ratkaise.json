@@ -42,7 +42,7 @@
           "id": "kappale",
           "alue": {
             "r": [
-              "2.00",
+              "2.70",
               "9.99"
             ],
             "m": [
@@ -107,7 +107,7 @@
           "id": "kappale",
           "alue": {
             "r": [
-              "2.00",
+              "2.70",
               "9.99"
             ],
             "V": [
@@ -285,9 +285,9 @@
       "variantti": "tilavuus",
       "syote": {
         "m": "100",
-        "r": "2.50"
+        "r": "4.00"
       },
-      "vastaus": "40.0"
+      "vastaus": "25.0"
     },
     {
       "variantti": "tilavuus",
@@ -325,9 +325,9 @@
       "variantti": "massa",
       "syote": {
         "V": "50.0",
-        "r": "2.00"
+        "r": "4.00"
       },
-      "vastaus": "100"
+      "vastaus": "200"
     },
     {
       "variantti": "massa",
