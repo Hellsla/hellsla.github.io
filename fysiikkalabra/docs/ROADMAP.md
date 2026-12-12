@@ -75,6 +75,11 @@ work is in `CLAUDE.md` at the repository root. Update it when the teacher change
     pre-test on typical misconceptions recommends a route (review first / core tasks / challenges); no server, login or
     student data. Planned first in a Claude project and approved by the teacher; a teacher view is a separate project.
 
+81. **Ehdotus, odottaa opettajan hyväksyntää** (Kiviruukki CSI, opettaja 2026-12-12, työjono 81; suunnitelma `docs/audits/2026-12-12-csi-suunnittelu/`, erityisesti `D5`):
+    uusi paikallinen opintojakso (suunniteltu 2 op, 23 × 75 min, vahvistettava). Vaihe A (suunnittelu, 81.0a–d) on docs-PR:issä; vaihe B (pilotti: CSI-etusivu, polku, CSI.01, CSI.03, CSI.07, CSI.09, tutkintakansio) alkaa vasta hyväksynnän
+    jälkeen: ensin yksi jaettu PR (rekisteririvi, `units.py`, CI-portit, "ei avainta" -vartija), sitten teema ja sisältö; jaetut muutokset yksin eivätkä samaan aikaan 80.1, 52.1, 58.1, 79.1b tai TSC:n jaettujen PR:ien kanssa.
+    Sijoitus: kohdan 25 jälkeen alueeseen D; ei häiritse FY9:ää, TSC:tä, Ahjo 79:ää eikä edistymisen vientiä (80). Ratkaisuavain ei koskaan repoon.
+
 Area D waits for the teacher's decision on which plan (FY10, Dronelabra, others) is approved for building.
 
 ## In parallel

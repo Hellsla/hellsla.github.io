@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 560" role="img" aria-labelledby="t d"><title id="t">Luonnos: CSI-oppituntisivu</title><desc id="d">Ruukkilabran seitsemän vaihetta vaihepalkissa ja se, mihin toimeksiannon 12 osiota sijoittuvat. Vain asettelu.</desc>
+<rect width="640" height="560" fill="#f7f3ec"/><rect width="640" height="52" fill="#2b2f36"/>
+<text x="24" y="33" font-family="sans-serif" font-size="16" font-weight="700" fill="#fff">CSI.03 · Lämpöjäljet</text>
+<g font-family="sans-serif" font-size="12" fill="#2b2f36">
+<rect x="12" y="62" width="616" height="34" rx="17" fill="#fff" stroke="#c9c2b2"/>
+<rect x="16" y="66" width="82" height="26" rx="13" fill="#2f6f78"/><text x="30" y="83" fill="#fff">Pohdinta</text>
+<text x="112" y="83">Ennusta</text><text x="176" y="83">Tutki</text><text x="226" y="83">Teoria</text><text x="286" y="83">Esimerkit</text><text x="360" y="83">Tehtävät</text><text x="430" y="83">Testaa ja arvioi</text><text x="560" y="83" fill="#6b7480">Kuuntele</text></g>
+<g font-family="sans-serif" font-size="14" fill="#2b2f36">
+<rect x="24" y="112" width="592" height="92" rx="10" fill="#fff" stroke="#c9c2b2"/>
+<text x="40" y="138" font-weight="700">Pohdinta = osiot 1 ja 2</text><text x="40" y="160" fill="#6b7480">tutkimuskysymys, yhteys tapaukseen (todistekortti CSI-E03),</text><text x="40" y="180" fill="#6b7480">"Tällä tunnilla opit" (automaattinen)</text>
+<rect x="24" y="214" width="592" height="64" rx="10" fill="#fff" stroke="#c9c2b2"/>
+<text x="40" y="240" font-weight="700">Ennusta = osio 3</text><text x="40" y="262" fill="#6b7480">ennakkohypoteesi; lukitaan ennen kuin mittaus näkyy</text>
+<rect x="24" y="288" width="592" height="92" rx="10" fill="#e8f1f1" stroke="#2f6f78" stroke-width="2"/>
+<text x="40" y="314" font-weight="700">Tutki = osiot 6 ja 7</text><text x="40" y="336" fill="#6b7480">oikea koe (tai simulaatio vaihtoehtona); mittaustaulukko,</text><text x="40" y="356" fill="#6b7480">CSV-vienti, havainnot erikseen tulkinnoista</text>
+<rect x="24" y="390" width="592" height="48" rx="10" fill="#fff" stroke="#c9c2b2"/><text x="40" y="420" font-weight="700">Teoria = osio 4 · Esimerkit = osio 8 (malli)</text>
+<rect x="24" y="446" width="592" height="48" rx="10" fill="#fff" stroke="#c9c2b2"/><text x="40" y="476" font-weight="700">Tehtävät = osiot 5, 9, 12 (syventävät viimeisinä)</text>
+<rect x="24" y="502" width="592" height="48" rx="10" fill="#fff" stroke="#c9c2b2"/><text x="40" y="532" font-weight="700">Testaa ja arvioi = osiot 10 ja 11</text></g>
+</svg>
