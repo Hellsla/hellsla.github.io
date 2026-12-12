@@ -165,11 +165,13 @@ def page_body(code, d):
             f'<script id="rutiini-data" type="application/json">{blob}</script>')
 
 
-def add_scripts(html):
-    """KaTeX and templates/rutiini.js on the finished page (build.py page() adds KaTeX only for a page whose body already holds a formula)."""
-    html = html.replace('<link rel="stylesheet" href="site.css">', '<link rel="stylesheet" href="vendor/katex/katex.min.css">\n<link rel="stylesheet" href="site.css">', 1)
-    return html.replace("</body>", '<script src="vendor/katex/katex.min.js"></script><script src="vendor/katex/contrib/auto-render.min.js"></script>'
-                        '<script src="virhe.js"></script><script src="rutiini.js"></script>\n</body>', 1)
+def add_scripts(html, up=""):
+    """KaTeX and templates/rutiini.js on the finished page (build.py page() adds KaTeX only for a page whose body already holds a formula).
+    `up` is the prefix of the shared assets that build.py's rebase() gave the page's own links: "" for Finnish, "../" for site/<lang>/ (46.4: the
+    page is finished after rebase(), so the added links and the stylesheet to find carry the prefix themselves)."""
+    html = html.replace(f'<link rel="stylesheet" href="{up}site.css">', f'<link rel="stylesheet" href="{up}vendor/katex/katex.min.css">\n<link rel="stylesheet" href="{up}site.css">', 1)
+    return html.replace("</body>", f'<script src="{up}vendor/katex/katex.min.js"></script><script src="{up}vendor/katex/contrib/auto-render.min.js"></script>'
+                        f'<script src="{up}virhe.js"></script><script src="{up}rutiini.js"></script>\n</body>', 1)
 
 
 def check(root=None, text_root=None):

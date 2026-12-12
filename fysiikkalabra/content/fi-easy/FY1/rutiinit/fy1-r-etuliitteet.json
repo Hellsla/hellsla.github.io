@@ -1,0 +1,134 @@
+{
+  "v": 1,
+  "nimi": "Etuliitteet",
+  "variantit": {
+    "mm-m": {
+      "tilanne": {
+        "ruuvi": "Ruuvin pituus on ${{s}}\\,\\text{mm}$.",
+        "kyna": "Kynän pituus on ${{s}}\\,\\text{mm}$.",
+        "levy": "Levyn paksuus on ${{s}}\\,\\text{mm}$."
+      },
+      "kysymys": "Ilmoita pituus yksikössä $\\text{m}$.",
+      "ratkaisu": [
+        "**Annettu ja kysytty.** Annettu: $s={{s}}\\,\\text{mm}$. Kysytty: pituus yksikössä $\\text{m}$.",
+        "**Periaate.** Suure pysyy samana, vaikka yksikkö vaihtuu. Muunnoskerroin on luku, jolla annettu luku kerrotaan. Sen saa siitä, kuinka monta uutta yksikköä on yhdessä vanhassa.",
+        "**Kaava.** Uusi luku on muunnoskerroin kertaa annettu luku: $s_\\text{uusi}=k\\cdot s_\\text{annettu}$.",
+        "**Muunnos.** $1\\,\\text{mm}=10^{-3}\\,\\text{m}$, joten $k=10^{-3}$.",
+        "**Laskeminen.** $s={{s}}\\cdot10^{-3}\\,\\text{m}$",
+        "**Vastaus.** $s={{a}}\\,\\text{m}$. Annetussa luvussa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+        "**Onko järkevä?** Yksikkö $\\text{m}$ on suurempi kuin $\\text{mm}$, joten luvun pitää pienentyä. Näin on: ${{s}}\\,\\text{mm}\\rightarrow{{a}}\\,\\text{m}$."
+      ]
+    },
+    "m-km": {
+      "tilanne": {
+        "polku": "Metsäpolun pituus on ${{s}}\\,\\text{m}$.",
+        "katu": "Kadun pituus on ${{s}}\\,\\text{m}$.",
+        "silta": "Sillan pituus on ${{s}}\\,\\text{m}$."
+      },
+      "kysymys": "Ilmoita pituus yksikössä $\\text{km}$.",
+      "ratkaisu": [
+        "**Annettu ja kysytty.** Annettu: $s={{s}}\\,\\text{m}$. Kysytty: pituus yksikössä $\\text{km}$.",
+        "**Periaate.** Suure pysyy samana, vaikka yksikkö vaihtuu. Muunnoskerroin on luku, jolla annettu luku kerrotaan. Sen saa siitä, kuinka monta uutta yksikköä on yhdessä vanhassa.",
+        "**Kaava.** Uusi luku on muunnoskerroin kertaa annettu luku: $s_\\text{uusi}=k\\cdot s_\\text{annettu}$.",
+        "**Muunnos.** $1\\,\\text{km}=10^{3}\\,\\text{m}$, joten $1\\,\\text{m}=10^{-3}\\,\\text{km}$ ja $k=10^{-3}$.",
+        "**Laskeminen.** $s={{s}}\\cdot10^{-3}\\,\\text{km}$",
+        "**Vastaus.** $s={{a}}\\,\\text{km}$. Annetussa luvussa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+        "**Onko järkevä?** Yksikkö $\\text{km}$ on suurempi kuin $\\text{m}$, joten luvun pitää pienentyä. Näin on: ${{s}}\\,\\text{m}\\rightarrow{{a}}\\,\\text{km}$."
+      ]
+    },
+    "nm-um": {
+      "tilanne": {
+        "valo": "Näkyvän valon aallonpituus on ${{l}}\\,\\text{nm}$.",
+        "uv": "Ultraviolettisäteilyn aallonpituus on ${{l}}\\,\\text{nm}$.",
+        "virus": "Viruksen halkaisija on ${{l}}\\,\\text{nm}$."
+      },
+      "kysymys": "Ilmoita pituus yksikössä $\\mu\\text{m}$.",
+      "ratkaisu": [
+        "**Annettu ja kysytty.** Annettu: $l={{l}}\\,\\text{nm}$. Kysytty: pituus yksikössä $\\mu\\text{m}$.",
+        "**Periaate.** Suure pysyy samana, vaikka yksikkö vaihtuu. Muunnoskerroin on luku, jolla annettu luku kerrotaan. Sen saa siitä, kuinka monta uutta yksikköä on yhdessä vanhassa.",
+        "**Kaava.** Uusi luku on muunnoskerroin kertaa annettu luku: $l_\\text{uusi}=k\\cdot l_\\text{annettu}$.",
+        "**Muunnos.** $1\\,\\text{nm}=10^{-9}\\,\\text{m}$ ja $1\\,\\mu\\text{m}=10^{-6}\\,\\text{m}$, joten $1\\,\\text{nm}=10^{-3}\\,\\mu\\text{m}$ ja $k=10^{-3}$.",
+        "**Laskeminen.** $l={{l}}\\cdot10^{-3}\\,\\mu\\text{m}$",
+        "**Vastaus.** $l={{a}}\\,\\mu\\text{m}$. Annetussa luvussa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+        "**Onko järkevä?** Yksikkö $\\mu\\text{m}$ on suurempi kuin $\\text{nm}$, joten luvun pitää pienentyä. Näin on: ${{l}}\\,\\text{nm}\\rightarrow{{a}}\\,\\mu\\text{m}$."
+      ]
+    },
+    "um-mm": {
+      "tilanne": {
+        "hius": "Hiuksen halkaisija on ${{d}}\\,\\mu\\text{m}$.",
+        "solu": "Solun halkaisija on ${{d}}\\,\\mu\\text{m}$.",
+        "hiukkanen": "Pölyhiukkasen halkaisija on ${{d}}\\,\\mu\\text{m}$."
+      },
+      "kysymys": "Ilmoita pituus yksikössä $\\text{mm}$.",
+      "ratkaisu": [
+        "**Annettu ja kysytty.** Annettu: $d={{d}}\\,\\mu\\text{m}$. Kysytty: pituus yksikössä $\\text{mm}$.",
+        "**Periaate.** Suure pysyy samana, vaikka yksikkö vaihtuu. Muunnoskerroin on luku, jolla annettu luku kerrotaan. Sen saa siitä, kuinka monta uutta yksikköä on yhdessä vanhassa.",
+        "**Kaava.** Uusi luku on muunnoskerroin kertaa annettu luku: $d_\\text{uusi}=k\\cdot d_\\text{annettu}$.",
+        "**Muunnos.** $1\\,\\mu\\text{m}=10^{-6}\\,\\text{m}$ ja $1\\,\\text{mm}=10^{-3}\\,\\text{m}$, joten $1\\,\\mu\\text{m}=10^{-3}\\,\\text{mm}$ ja $k=10^{-3}$.",
+        "**Laskeminen.** $d={{d}}\\cdot10^{-3}\\,\\text{mm}$",
+        "**Vastaus.** $d={{a}}\\,\\text{mm}$. Annetussa luvussa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+        "**Onko järkevä?** Yksikkö $\\text{mm}$ on suurempi kuin $\\mu\\text{m}$, joten luvun pitää pienentyä. Näin on: ${{d}}\\,\\mu\\text{m}\\rightarrow{{a}}\\,\\text{mm}$."
+      ]
+    },
+    "ms-s": {
+      "tilanne": {
+        "valoportti": "Valoportti mittaa ajan ${{t}}\\,\\text{ms}$.",
+        "reaktio": "Reaktioaika on ${{t}}\\,\\text{ms}$.",
+        "salama": "Salaman ja ukkosen jyrähdyksen väli on ${{t}}\\,\\text{ms}$."
+      },
+      "kysymys": "Ilmoita aika yksikössä $\\text{s}$.",
+      "ratkaisu": [
+        "**Annettu ja kysytty.** Annettu: $t={{t}}\\,\\text{ms}$. Kysytty: aika yksikössä $\\text{s}$.",
+        "**Periaate.** Suure pysyy samana, vaikka yksikkö vaihtuu. Muunnoskerroin on luku, jolla annettu luku kerrotaan. Sen saa siitä, kuinka monta uutta yksikköä on yhdessä vanhassa.",
+        "**Kaava.** Uusi luku on muunnoskerroin kertaa annettu luku: $t_\\text{uusi}=k\\cdot t_\\text{annettu}$.",
+        "**Muunnos.** $1\\,\\text{ms}=10^{-3}\\,\\text{s}$, joten $k=10^{-3}$.",
+        "**Laskeminen.** $t={{t}}\\cdot10^{-3}\\,\\text{s}$",
+        "**Vastaus.** $t={{a}}\\,\\text{s}$. Annetussa luvussa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+        "**Onko järkevä?** Yksikkö $\\text{s}$ on suurempi kuin $\\text{ms}$, joten luvun pitää pienentyä. Näin on: ${{t}}\\,\\text{ms}\\rightarrow{{a}}\\,\\text{s}$."
+      ]
+    },
+    "mg-g": {
+      "tilanne": {
+        "laake": "Tabletin massa on ${{m}}\\,\\text{mg}$.",
+        "jauhe": "Jauheannoksen massa on ${{m}}\\,\\text{mg}$.",
+        "marja": "Pienen kuivatun marjan massa on ${{m}}\\,\\text{mg}$."
+      },
+      "kysymys": "Ilmoita massa yksikössä $\\text{g}$.",
+      "ratkaisu": [
+        "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{mg}$. Kysytty: massa yksikössä $\\text{g}$.",
+        "**Periaate.** Suure pysyy samana, vaikka yksikkö vaihtuu. Muunnoskerroin on luku, jolla annettu luku kerrotaan. Sen saa siitä, kuinka monta uutta yksikköä on yhdessä vanhassa.",
+        "**Kaava.** Uusi luku on muunnoskerroin kertaa annettu luku: $m_\\text{uusi}=k\\cdot m_\\text{annettu}$.",
+        "**Muunnos.** $1\\,\\text{mg}=10^{-3}\\,\\text{g}$, joten $k=10^{-3}$.",
+        "**Laskeminen.** $m={{m}}\\cdot10^{-3}\\,\\text{g}$",
+        "**Vastaus.** $m={{a}}\\,\\text{g}$. Annetussa luvussa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+        "**Onko järkevä?** Yksikkö $\\text{g}$ on suurempi kuin $\\text{mg}$, joten luvun pitää pienentyä. Näin on: ${{m}}\\,\\text{mg}\\rightarrow{{a}}\\,\\text{g}$."
+      ]
+    }
+  },
+  "virheet": {
+    "mm-m-ei-muunnosta": "Vastauksessa on sama luku kuin tehtävässä. Muunna yksiköstä $\\text{mm}$ yksikköön $\\text{m}$.",
+    "mm-m-vaarin-pain": "Muunnos meni väärään suuntaan. Yksikkö $\\text{m}$ on suurempi kuin $\\text{mm}$, joten luvun pitää pienentyä.",
+    "mm-m-sata": "Yksiköiden $\\text{mm}$ ja $\\text{m}$ suhde ei ole sata. Katso etuliitteiden kertoimet ja laske, kuinka monta yksikköä $\\text{mm}$ mahtuu yhteen yksikköön $\\text{m}$.",
+    "mm-m-miljoona": "Yksiköiden $\\text{mm}$ ja $\\text{m}$ suhde ei ole miljoona. Katso etuliitteiden kertoimet ja laske suhde uudelleen.",
+    "m-km-ei-muunnosta": "Vastauksessa on sama luku kuin tehtävässä. Muunna yksiköstä $\\text{m}$ yksikköön $\\text{km}$.",
+    "m-km-vaarin-pain": "Muunnos meni väärään suuntaan. Yksikkö $\\text{km}$ on suurempi kuin $\\text{m}$, joten luvun pitää pienentyä.",
+    "m-km-sata": "Yksiköiden $\\text{m}$ ja $\\text{km}$ suhde ei ole sata. Katso etuliitteiden kertoimet ja laske, kuinka monta yksikköä $\\text{m}$ mahtuu yhteen yksikköön $\\text{km}$.",
+    "m-km-kymmenen": "Yksiköiden $\\text{m}$ ja $\\text{km}$ suhde ei ole kymmenen. Katso etuliitteiden kertoimet ja laske suhde uudelleen.",
+    "nm-um-ei-muunnosta": "Vastauksessa on sama luku kuin tehtävässä. Muunna yksiköstä $\\text{nm}$ yksikköön $\\mu\\text{m}$.",
+    "nm-um-vaarin-pain": "Muunnos meni väärään suuntaan. Yksikkö $\\mu\\text{m}$ on suurempi kuin $\\text{nm}$, joten luvun pitää pienentyä.",
+    "nm-um-sata": "Yksiköiden $\\text{nm}$ ja $\\mu\\text{m}$ suhde ei ole sata. Katso etuliitteiden kertoimet ja laske, kuinka monta yksikköä $\\text{nm}$ mahtuu yhteen yksikköön $\\mu\\text{m}$.",
+    "nm-um-miljoona": "Yksiköiden $\\text{nm}$ ja $\\mu\\text{m}$ suhde ei ole miljoona. Katso etuliitteiden kertoimet ja laske suhde uudelleen.",
+    "um-mm-ei-muunnosta": "Vastauksessa on sama luku kuin tehtävässä. Muunna yksiköstä $\\mu\\text{m}$ yksikköön $\\text{mm}$.",
+    "um-mm-vaarin-pain": "Muunnos meni väärään suuntaan. Yksikkö $\\text{mm}$ on suurempi kuin $\\mu\\text{m}$, joten luvun pitää pienentyä.",
+    "um-mm-sata": "Yksiköiden $\\mu\\text{m}$ ja $\\text{mm}$ suhde ei ole sata. Katso etuliitteiden kertoimet ja laske, kuinka monta yksikköä $\\mu\\text{m}$ mahtuu yhteen yksikköön $\\text{mm}$.",
+    "um-mm-miljoona": "Yksiköiden $\\mu\\text{m}$ ja $\\text{mm}$ suhde ei ole miljoona. Katso etuliitteiden kertoimet ja laske suhde uudelleen.",
+    "ms-s-ei-muunnosta": "Vastauksessa on sama luku kuin tehtävässä. Muunna yksiköstä $\\text{ms}$ yksikköön $\\text{s}$.",
+    "ms-s-vaarin-pain": "Muunnos meni väärään suuntaan. Yksikkö $\\text{s}$ on suurempi kuin $\\text{ms}$, joten luvun pitää pienentyä.",
+    "ms-s-sata": "Yksiköiden $\\text{ms}$ ja $\\text{s}$ suhde ei ole sata. Katso etuliitteiden kertoimet ja laske, kuinka monta yksikköä $\\text{ms}$ mahtuu yhteen yksikköön $\\text{s}$.",
+    "ms-s-miljoona": "Yksiköiden $\\text{ms}$ ja $\\text{s}$ suhde ei ole miljoona. Katso etuliitteiden kertoimet ja laske suhde uudelleen.",
+    "mg-g-ei-muunnosta": "Vastauksessa on sama luku kuin tehtävässä. Muunna yksiköstä $\\text{mg}$ yksikköön $\\text{g}$.",
+    "mg-g-vaarin-pain": "Muunnos meni väärään suuntaan. Yksikkö $\\text{g}$ on suurempi kuin $\\text{mg}$, joten luvun pitää pienentyä.",
+    "mg-g-sata": "Yksiköiden $\\text{mg}$ ja $\\text{g}$ suhde ei ole sata. Katso etuliitteiden kertoimet ja laske, kuinka monta yksikköä $\\text{mg}$ mahtuu yhteen yksikköön $\\text{g}$.",
+    "mg-g-miljoona": "Yksiköiden $\\text{mg}$ ja $\\text{g}$ suhde ei ole miljoona. Katso etuliitteiden kertoimet ja laske suhde uudelleen."
+  }
+}

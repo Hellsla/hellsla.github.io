@@ -1549,7 +1549,7 @@ def build_language(lang):
         rname = rutiini_sivu.page_name(code)
         (out / rname).write_text(rutiini_sivu.add_scripts(page(T("rutiini.title"), rutiini_sivu.page_body(code, rd),
                                  f'<a href="index.html">{T("site.name")}</a> › <a href="{code}.html">{code}</a> › {T("rutiini.title")}', rname, T("rutiini.title"),
-                                 main_class="reading rutiini-page")))
+                                 main_class="reading rutiini-page"), UP))
         rutiini_built.add(code); print("built", rname)
 
     # Course pages and front page. Every module in curriculum.json gets a page; lessons built in this run are
