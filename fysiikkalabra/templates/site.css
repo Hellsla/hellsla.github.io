@@ -2491,16 +2491,11 @@ main.home>.resume{margin:0 0 1rem}
    the yo exam's ring and the seven topics as tiles of different sizes with no gaps (four columns from 70rem, two from 44rem, one on a phone where all
    but the first are closed: templates/invfilter.js), and one closed box at the end. */
 .fy9-start{display:flex;flex-direction:column;align-items:flex-start;gap:.7rem;margin:1.1rem 0 1.6rem;padding:1rem 1.1rem;background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--accent-deep);border-radius:12px}
-.fy9-buttons{display:flex;flex-wrap:wrap;gap:.6rem}
-.fy9-routes{display:contents}
-.fy9-main,.fy9-routes a{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;padding:0 1.1rem;border:1.5px solid var(--accent-deep);border-radius:999px;color:var(--accent-deep);font:600 1rem/1.2 var(--sans);text-decoration:none;background:var(--surface)}
-.fy9-main{min-height:48px;padding:0 1.3rem;background:var(--accent-deep);color:#fff;font-weight:700}
+.fy9-main{display:inline-flex;align-items:center;gap:.5rem;min-height:48px;padding:0 1.3rem;border-radius:999px;background:var(--accent-deep);color:#fff;font:700 1rem/1.2 var(--sans);text-decoration:none}
 .fy9-main:hover{background:var(--accent)}
-.fy9-routes a:hover{background:var(--accent-soft)}
 .fy9-ico{flex:none}
 .fy9-links{margin:0;display:flex;flex-wrap:wrap;gap:.2rem 1.4rem}
 .fy9-links a{display:inline-flex;align-items:center;gap:.45rem;min-height:44px;font:600 1rem/1.2 var(--sans);color:var(--accent-deep);text-decoration:underline;text-underline-offset:.2em}
-@media (min-width:56rem){.fy9-buttons{display:grid;grid-template-columns:repeat(3,max-content)}}
 .fy9-topics{display:grid;grid-template-columns:1fr;gap:.75rem;margin:.6rem 0 1.4rem}
 .fy9-donut,.fy9-topic{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;min-width:0}
 .fy9-donut h3{margin:0 0 .5rem;font:700 1.0625rem/1.3 var(--sans);color:var(--ink)}
@@ -2535,16 +2530,12 @@ main.local-course>details.fy9-about{max-width:none;margin:1.2rem 0;padding:.2rem
 .fy9-about ul.local-prepare{max-width:none;display:flex;flex-wrap:wrap;gap:.5rem;border-top:0;margin:.3rem 0 1rem}
 .fy9-about ul.local-prepare li{border:1px solid var(--line);border-radius:999px;padding:0 .9rem}
 @media print{.fy9-start{display:none}}
-.coach-recs{list-style:none;margin:.6rem 0 0;padding:0;display:grid;gap:.7rem}
-.coach-rec{display:grid;grid-template-columns:1fr auto;gap:.15rem .8rem;padding:.8rem 1rem;background:var(--surface);border:1px solid var(--line);border-radius:12px}
 .coach-task{grid-column:1;display:flex;align-items:center;min-height:44px;font:700 var(--fs-body)/1.35 var(--sans);color:var(--accent-deep);overflow-wrap:anywhere}
 .coach-min{grid-column:2;grid-row:1;align-self:start;color:var(--ink-2);font-size:var(--fs-ui);white-space:nowrap}
 .coach-where,.coach-why{grid-column:1/-1;color:var(--ink-2);font-size:var(--fs-ui);line-height:1.4}
 .coach-why{color:var(--ink)}
 .coach-go{display:inline-flex;align-items:center;min-height:44px;padding:0 1.1rem;border-radius:999px;background:var(--accent-deep);color:#fff;font:700 var(--fs-ui) var(--sans);text-decoration:none}
 .coach-go:hover{background:var(--accent)}
-.coach-free{margin:.8rem 0 0;font-size:var(--fs-ui)}
-.coach-free a{display:inline-flex;align-items:center;min-height:44px}
 .coach-areas{margin:1.4rem 0 0}
 .coach-areas[hidden]{display:none}
 .coach-areas>summary{font:700 var(--fs-h3) var(--sans);cursor:pointer;min-height:44px;display:flex;align-items:center}
@@ -2632,8 +2623,6 @@ main.local-course>details.fy9-about{max-width:none;margin:1.2rem 0;padding:.2rem
 .coach-one[hidden]{display:none}
 .coach-one-body{max-width:38rem}
 .coach-one-head{display:flex;justify-content:space-between;gap:.8rem;margin:.6rem 0 0;font-size:var(--fs-small);color:var(--ink-2)}
-.coach-one-bar{height:8px;border-radius:99px;background:var(--line);overflow:hidden;margin:.4rem 0 .8rem}
-.coach-one-bar i{display:block;height:100%;background:var(--accent-deep)}
 .coach-one-card{padding:1rem 1.2rem;background:var(--surface);border:1px solid var(--line);border-radius:16px}
 .coach-one-label{margin:0;font:700 var(--fs-small) var(--sans);letter-spacing:.04em;text-transform:uppercase;color:var(--ink-2)}
 .coach-one-card h3{margin:.3rem 0 .5rem;font:600 1.15rem/1.35 var(--sans)}
@@ -3076,3 +3065,55 @@ body:has(#kf-d:checked) .kr-mission:not([data-mission="d"]),body:has(#kf-d:check
   .ml-add{break-inside:avoid;border:1px solid #000;background:none}.ml-add-a{display:none}
   .ml-entry a{color:inherit;text-decoration:none}
 }
+/* FY9 Valmentaja, work queue 78.2 (teacher 2026-12-12): three views in tabs (Harjoittele, Osaaminen, Lukusuunnitelma), one panel at a time; one main button per view; the
+   settings a view of their own; the detailed views closed and never inside another closed box. Same type, colours, buttons and card radius as before. */
+.coach-head{display:flex;align-items:baseline;justify-content:space-between;gap:1rem}
+.coach-setlink{display:inline-flex;align-items:center;min-height:44px;font:600 var(--fs-ui) var(--sans);color:var(--accent-deep)}
+.coach-main,.coach-settings{max-width:38rem}
+.coach-main[hidden],.coach-settings[hidden],[role=tabpanel][hidden]{display:none}
+.coach-tabs{display:flex;border-bottom:1px solid var(--line);margin:.2rem 0 1.2rem}
+.coach-tabs [role=tab]{flex:1 1 0;min-width:0;min-height:48px;padding:0 .3rem;background:none;border:0;border-bottom:3px solid transparent;margin-bottom:-1px;font:600 var(--fs-ui) var(--sans);color:var(--ink-2);cursor:pointer}
+.coach-tabs [role=tab][aria-selected=true]{color:var(--ink);border-bottom-color:var(--accent-deep);font-weight:700}
+.coach-one{margin:0}
+.coach-one-head{display:flex;justify-content:space-between;align-items:baseline;gap:.8rem;margin:0}
+.coach-one-card .coach-min{white-space:nowrap}
+.coach-one-card .coach-why{margin:.2rem 0 .9rem;padding:0;background:none;color:var(--ink-2)}
+.coach-skip{min-height:44px;padding:0 .4rem;border:0;background:none;color:var(--accent-deep);font:600 var(--fs-ui) var(--sans);text-decoration:underline;text-underline-offset:.2em;cursor:pointer}
+.coach-one-acts{margin:0}
+.coach-todayrow{margin:.7rem 0 0;font-size:var(--fs-ui)}
+.coach-todayrow a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.coach-more{list-style:none;margin:1rem 0 0;padding:0;border-top:1px solid var(--line)}
+.coach-more>li{border-bottom:1px solid var(--line-2)}
+.coach-more>li>a,.coach-mini-box>summary{display:flex;align-items:center;justify-content:space-between;min-height:48px;font:600 var(--fs-ui) var(--sans);color:var(--ink);text-decoration:none;cursor:pointer;list-style:none}
+.coach-more>li>a::after{content:"›";color:var(--ink-2);font-size:1.2rem}
+.coach-mini-box>summary::-webkit-details-marker,.coach-view>summary::-webkit-details-marker{display:none}
+.coach-mini-box>summary::after,.coach-view>summary::after{content:"+";color:var(--ink-2);font-size:1.3rem}
+.coach-mini-box[open]>summary::after,.coach-view[open]>summary::after{content:"–"}
+.coach-mini-body{padding:0 0 1rem}
+.coach-sum-block h2{margin:1.2rem 0 .3rem;font:700 var(--fs-ui) var(--sans)}
+.coach-sum ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.coach-sum li{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:.6rem 0;border-bottom:1px solid var(--line-2);font-size:var(--fs-ui)}
+.coach-st{color:var(--ink-2);text-align:right}
+.coach-sum-none{margin:.4rem 0;font-size:var(--fs-ui)}
+.coach-views{margin:1.6rem 0 0;border-top:1px solid var(--line)}
+.coach-view{border-bottom:1px solid var(--line-2)}
+.coach-view[hidden]{display:none}
+.coach-view>summary{display:flex;align-items:center;justify-content:space-between;min-height:48px;font:600 var(--fs-ui) var(--sans);cursor:pointer;list-style:none}
+.coach-view>div{padding:0 0 1rem}
+.coach-comp{margin:.9rem 0 0;border:0;background:none}
+.coach-comp-head{display:flex;flex-wrap:wrap;gap:.1rem .8rem;align-items:baseline;margin:0;font:700 var(--fs-ui) var(--sans)}
+.coach-ladder{margin:.4rem 0 0}
+.coach-pathsum{margin:0 0 .8rem;font-weight:600}
+.coach-pathtoday{margin:1.1rem 0 .3rem;font:700 var(--fs-ui) var(--sans)}
+button.coach-go{border:0;cursor:pointer}
+.coach-pathedit{min-height:44px;padding:0 .4rem;border:0;background:none;color:var(--accent-deep);font:600 var(--fs-ui) var(--sans);text-decoration:underline;text-underline-offset:.2em;cursor:pointer}
+.coach-pathacts{align-items:center}
+.coach-pathdays{margin:1rem 0 0;gap:0;border-top:1px solid var(--line)}
+.coach-pathday{padding:0;background:none;border:0;border-radius:0;border-bottom:1px solid var(--line-2)}
+.coach-pathrow{display:flex;flex-wrap:wrap;gap:.1rem .8rem;align-items:baseline;margin:0;padding:.55rem 0;font-size:var(--fs-ui)}
+.coach-pathrow .coach-min{grid-column:auto;grid-row:auto;margin-left:auto}
+.coach-pathrow .coach-chapters{color:var(--ink-2)}
+.coach-daybar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.5rem 1rem;background:var(--surface);border-top:1px solid var(--line);font:600 var(--fs-ui) var(--sans)}
+.coach-daybar a{display:inline-flex;align-items:center;min-height:44px;padding:0 1.1rem;border-radius:999px;background:var(--accent-deep);color:#fff;text-decoration:none}
+body.has-daybar{padding-bottom:4.5rem}
+@media print{.coach-daybar{display:none}}

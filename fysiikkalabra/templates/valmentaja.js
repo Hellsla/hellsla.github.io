@@ -544,22 +544,16 @@
   const d = data(), t = today();
   if (compact(d, index)) V.write(d);   // (a damaged or newer log is not compacted: data() is then empty and is never written)
   let st = readSet();
-  const next = document.getElementById('coach-recs'), areas = document.getElementById('coach-areas');
+  const areas = document.getElementById('coach-areas');
+  let showToday = () => {};
+  // 78.2: "Aloita päivän harjoittelu" goes to the first task of the day; the rest of the day travels in the address (?pv=, the tasks still to do; ?pk=, ?pm= the place and the count),
+  // so a unit page can show one "Seuraava tehtävä" link without anything stored
+  const dayLink = (hrefs) => {
+    const [first, ...rest] = hrefs, [u, h] = first.split('#');
+    return u + '?pv=' + rest.map(encodeURIComponent).join(',') + '&pk=1&pm=' + hrefs.length + (h ? '#' + h : '');
+  };
   const render = () => {
     const res = recommend(index, d, t, { goal: st.goal, courses: st.courses });
-    if (next) {
-      if (res.diag) {
-        const a = el('a', 'coach-go', T.diag); a.href = page.dataset.diag || 'fy9-koe.html#testi-ohje'; next.replaceChildren(a);
-      } else {
-        const ol = el('ol', 'coach-recs');
-        for (const r of res.recs) {
-          const li = el('li', 'coach-rec'), a = el('a', 'coach-task', named(r.task)); a.href = r.task.href;
-          li.append(a, el('span', 'coach-where', where(r.task)), el('span', 'coach-min', fmt(T.min, { n: r.task.min })), el('span', 'coach-why', reason(r.reason)));
-          ol.append(li);
-        }
-        next.replaceChildren(ol);
-      }
-    }
     if (areas && !res.diag) {
       const names = T.comp || {}, unitName = (id) => { const u = index.units.find((x) => x.id === id); return u ? (u.n ? u.n + ' ' : '') + u.title : id; };
       const box = document.createDocumentFragment(), shown = within(index, st.courses).units;
@@ -567,7 +561,7 @@
         const mine = shown.map((u) => [u.id, res.cells[u.id + '|' + c]]).filter((x) => x[1]);
         if (!mine.length) continue;
         const count = {}; mine.forEach(([, s]) => { count[s.state] = (count[s.state] || 0) + 1; });
-        const det = el('details', 'coach-comp'), sum = el('summary'), tab = el('table', 'coach-table');
+        const det = el('div', 'coach-comp'), sum = el('p', 'coach-comp-head'), tab = el('table', 'coach-table');   // flat: no opening box inside the box (78.2)
         sum.append(el('span', 'coach-comp-name', names[c] || c));
         const strong = (count.strong || 0) + (count.strongdue || 0);
         sum.append(el('span', 'coach-comp-sum', [strong && T.state_strong + ' ' + strong, count.growing && T.state_growing + ' ' + count.growing, count.practise && T.state_practise + ' ' + count.practise].filter(Boolean).join(' · ') || T.state_none));
@@ -588,26 +582,33 @@
     }
     showOne();
     showHeat(res);
+    showSum(res);
+    showToday();
   };
   // (69.3) one task at a time: the first recommendation as a card, Ohita takes the next one; the skipped ones live in this page's memory only
   const one = document.getElementById('coach-one');
   const skipped = [];
   const unitLabel = (id) => { const u = index.units.find((x) => x.id === id); return u ? (u.n ? u.n + ' ' : '') + u.title : id; };
-  const showOne = () => {
+  const showOne = () => {   // 78.2: the one recommendation of the Harjoittele view (nextOne): the topic and level, the minutes, the reason, one main button, Ohita as a quiet one
     if (!one) return;
     const body = one.querySelector('.coach-one-body'), res = nextOne(index, d, t, { goal: st.goal, courses: st.courses, skip: skipped });
-    if (res.diag || !res.rec) { if (skipped.length && !res.diag) { body.replaceChildren(); return; } one.hidden = true; body.replaceChildren(); return; }
-    const r = res.rec, tk = r.task, n = res.done + 1, M = RUNG;
-    const head = el('p', 'coach-one-head'), bar = el('div', 'coach-one-bar'), fill = el('i');
-    fill.style.width = Math.min(100, Math.round(res.done / M * 100)) + '%'; bar.setAttribute('aria-hidden', 'true'); bar.append(fill);
-    head.append(el('span', '', fmt(n <= M ? T.one_n : T.one_more, { n, m: M })), el('span', '', fmt(T.min, { n: tk.min })));
-    const card = el('div', 'coach-one-card'), lab = el('p', 'coach-one-label', unitLabel(tk.unit) + ' · ' + T['tier_' + tierOf(tk)]);
-    card.append(lab, el('h3', '', named(tk)), el('p', 'coach-why', reason(r.reason)));
+    if (res.diag) {   // no evidence yet: the diagnostic is the one thing to do
+      const card = el('div', 'coach-one-card'), go = el('a', 'coach-go', T.diag); go.href = page.dataset.diag || 'fy9-koe.html#testi-ohje';
+      const acts = el('div', 'coach-one-acts'); acts.append(go); card.append(acts);
+      body.replaceChildren(card); one.hidden = false; return;
+    }
+    if (!res.rec) { one.hidden = true; body.replaceChildren(); return; }
+    const r = res.rec, tk = r.task;
+    const head = el('p', 'coach-one-head'), lab = el('span', 'coach-one-label', unitLabel(tk.unit) + ' · ' + T['tier_' + tierOf(tk)]);
+    head.append(lab, el('span', 'coach-min', fmt(T.min, { n: tk.min })));
+    const card = el('div', 'coach-one-card');
+    card.append(head, el('h3', '', named(tk)), el('p', 'coach-why', reason(r.reason)));
     const acts = el('div', 'coach-one-acts'), skip = el('button', 'coach-skip', T.skip); skip.type = 'button';
-    const go = el('a', 'coach-go', T.one_go); go.href = tk.href;
-    skip.addEventListener('click', () => { skipped.push(tk.id); showOne(); const f = one.querySelector('.coach-skip') || one.querySelector('h2'); if (f) { if (f.tagName === 'H2') { f.tabIndex = -1; one.hidden = false; } f.focus(); } });
+    const go = el('a', 'coach-go', T.one_start); go.href = tk.href;
+    skip.addEventListener('click', () => { skipped.push(tk.id); showOne(); const f = one.querySelector('.coach-skip') || one.querySelector('.coach-go'); if (f) f.focus(); });
     acts.append(skip, go);
-    body.replaceChildren(head, bar, card, acts);
+    card.append(acts);
+    body.replaceChildren(card);
     one.hidden = false;
   };
   // (69.3) the difficulty ladder of one topic: three tiers, a rung is five right at the first attempt; every tier can be opened at any time
@@ -617,7 +618,7 @@
     if (!ladderUnit || !units.some((u) => u.id === ladderUnit)) ladderUnit = (nextOne(index, d, t, { goal: st.goal, courses: st.courses }).rec || { task: { unit: units[0].id } }).task.unit;
     if (!units.some((u) => u.id === ladderUnit)) ladderUnit = units[0].id;
     const box = el('div', 'coach-ladder'), sel2 = el('select', 'coach-ladder-unit'), list = el('ol', 'coach-ladder-list');
-    sel2.id = 'coach-ladder-unit'; sel2.setAttribute('aria-labelledby', 'coach-heat-h coach-ladder-unit');
+    sel2.id = 'coach-ladder-unit'; sel2.setAttribute('aria-label', T.ladder_h);
     for (const u of units) { const o = el('option', '', unitLabel(u.id)); o.value = u.id; if (u.id === ladderUnit) o.selected = true; sel2.append(o); }
     const draw = () => {
       const lad = ladder(d.log, index, ladderUnit), rows = [];
@@ -738,12 +739,58 @@
       const r = pack.getBoundingClientRect();
       if (r.bottom > innerHeight || r.top < 0) pack.scrollIntoView({ block: 'nearest' });   // on a phone the pack is under the grid
     });
-    const lh = el('div', 'coach-ladder-holder');
-    heat.querySelector('.coach-heat-body').replaceChildren(cur, el('div', 'coach-heat-scroll', null), legend, pack, lh);
+    heat.querySelector('.coach-heat-body').replaceChildren(cur, el('div', 'coach-heat-scroll', null), legend, pack);
     heat.querySelector('.coach-heat-scroll').append(table);
-    showLadder(view, lh);
+    const ladderBox = document.getElementById('coach-ladder');   // the difficulty levels are a view of their own, closed (78.2)
+    if (ladderBox) { const lh = ladderBox.querySelector('.coach-ladder-holder'); lh.replaceChildren(); showLadder(view, lh); ladderBox.hidden = !lh.firstChild; }
     open(sel && pool.has(sel) ? sel : '');
     heat.hidden = false;
+  };
+  // 78.2: the Osaaminen view starts with a short summary by topic (chapter) of what the model already says: the number of cells in each state, nothing computed
+  // that the heat map does not show. Two questions: what do I know (Vahva, Kehittyy), what should I practise (Harjoittele, Ei vielä; a cell with little evidence is "Ei vielä")
+  const sum = document.getElementById('coach-sum');
+  function showSum(res) {
+    if (!sum) return;
+    const view = within(index, st.courses), have = [], todo = [];
+    const tasksOf = new Map();
+    for (const tk of view.tasks) for (const c of compsOf(tk)) tasksOf.set(tk.unit + '|' + c, true);
+    let any = false;
+    for (const u of view.units) {
+      const n = { strong: 0, growing: 0, practise: 0, none: 0 };
+      for (const c of COMPS) {
+        const k = u.id + '|' + c, cell = res.cells[k];
+        if (!tasksOf.has(k) || !cell) continue;
+        const s = cell.state === 'strongdue' ? 'strong' : cell.state === 'few' ? 'none' : cell.state;
+        n[s]++; if (s !== 'none') any = true;
+      }
+      const row = (states) => {
+        const li = el('li'), words = el('span', 'coach-st');
+        li.append(el('span', '', (u.n ? u.n + ' ' : '') + u.title));
+        states.forEach((s, i) => { if (i) words.append(document.createTextNode(' · ')); const m = el('span', '', MARK[s]); m.setAttribute('aria-hidden', 'true'); words.append(m, document.createTextNode(' ' + (s === 'none' ? T.sum_none : T['state_' + s]) + ' ' + n[s])); });
+        li.append(words); return li;
+      };
+      const good = ['strong', 'growing'].filter((s) => n[s]), weak = ['practise', 'none'].filter((s) => n[s]);
+      if (good.length) have.push(row(good));
+      if (weak.length) todo.push(row(weak));
+    }
+    const parts = [];
+    if (!any) {   // nothing measured yet: one line and the way to start, not sixteen rows of "no evidence"
+      const a = el('a', '', T.start); a.href = page.dataset.diag || 'fy9-koe.html#testi-ohje';
+      const p = el('p', 'coach-sum-none', T.state_none + '. '); p.append(a); parts.push(p);
+    } else {
+      const block = (h, rows) => { if (!rows.length) return; const w = el('div', 'coach-sum-block'), ul = el('ul'); ul.append(...rows); w.append(el('h2', '', h), ul); parts.push(w); };
+      block(T.know_have, have); block(T.know_todo, todo);
+      parts.push(el('p', 'coach-note', T.note));
+    }
+    sum.replaceChildren(...parts);
+  }
+  const todayRow = document.getElementById('coach-todayrow');
+  showToday = () => {   // with a plan, one line about today under the next task; it is a link to the Lukusuunnitelma view
+    if (!todayRow) return;
+    const p = readPath(), mine = p ? path(index, d, p, today(), { goal: st.goal, courses: st.courses }).days.find((x) => x.date === today()) : null;
+    if (!mine || !mine.items.length) { todayRow.hidden = true; return; }
+    const a = el('a', '', fmt(mine.items.length === 1 ? T.row_one : T.row_n, { n: mine.items.length, m: mine.minutes })); a.href = '#lukusuunnitelma';
+    todayRow.replaceChildren(a); todayRow.hidden = false;
   };
   const miniBox = document.getElementById('coach-mini');
   const showMini = () => {   // the minikokeet and the practice exam, in the order the goal suggests; closed until opened
@@ -768,7 +815,6 @@
     miniBox.querySelector('.coach-mini-body').replaceChildren(holder);
   };
   render(); showMini();
-  if (miniBox && location.hash === '#coach-mini') { miniBox.open = true; miniBox.scrollIntoView(); }
 
   // the two settings (PR 4b): saved the moment they change, on this device only
   const set = document.getElementById('coach-set');
@@ -791,17 +837,17 @@
     }
     cs.append(grid);
     const note = el('p', 'notice', T.nostore); note.hidden = true;
-    set.querySelector('.coach-set-body').replaceChildren(goals, cs, el('p', 'coach-note', T.set_note), note);
-    set.hidden = false;
+    set.replaceChildren(goals, cs, el('p', 'coach-note', T.set_note), note);
   }
 
   let showClear = () => {};
   // the revision path (PR 7): three choices, then the days of this week as a list; changeable and removable, kept on this device only
-  const pathBox = document.getElementById('coach-path');
+  const pathBox = document.getElementById('coach-path');   // the Lukusuunnitelma view (78.2): the summary, today, the next days; the choices sit behind Muuta and Muokkaa
   let showPath = () => {};
-  if (pathBox && location.hash === '#coach-path') { pathBox.open = true; pathBox.scrollIntoView(); }   // 44.4: the course page's row "Oma lukusuunnitelma" links here
   if (pathBox) {
     const body = pathBox.querySelector('.coach-path-body'), lang = document.documentElement.lang || 'fi';
+    const DEFAULT = { days: 14, exam: null, per: 5, min: 40 };
+    let formOpen = false;
     const radios = (name, legend, opts, cur) => {
       const f = el('fieldset', 'coach-opts'); f.append(el('legend', '', legend));
       const row = el('div', 'coach-optrow');
@@ -811,86 +857,123 @@
       }
       f.append(row); return f;
     };
-    showPath = () => {
-      const p = readPath(), cur = p || { days: 14, exam: null, per: 5, min: 40 };
-      const form = el('form', 'coach-pathform'), t0 = today();
+    const names = () => json2(document.getElementById('coach-mini') && document.getElementById('coach-mini').dataset.mini) || {};
+    const form = (p) => {
+      const cur = p || DEFAULT, f = el('form', 'coach-pathform'), t0 = today();
       const len = radios('path-len', T.path_len, [[14, T.path_14], [28, T.path_28], ['exam', T.path_exam]], cur.exam ? 'exam' : cur.days);
       const dl = el('label', 'coach-date'), date = el('input'); date.type = 'date'; date.value = cur.exam || '';
       date.min = str(num(t0) + EXAM_MIN); date.max = str(num(t0) + EXAM_MAX); date.setAttribute('aria-label', T.path_exam);
       dl.append(date); len.append(dl);
-      const showDate = () => { dl.hidden = (form.querySelector('input[name="path-len"]:checked') || {}).value !== 'exam'; };   // the date of the exam is asked only when the exam day is the choice
+      const showDate = () => { dl.hidden = (f.querySelector('input[name="path-len"]:checked') || {}).value !== 'exam'; };   // the date of the exam is asked only when the exam day is the choice
       len.addEventListener('change', showDate);
       const per = radios('path-per', T.path_per, PER.map((n) => [n, String(n)]), cur.per), min = radios('path-min', T.path_min, MINS.map((n) => [n, fmt(T.path_mins, { n })]), cur.min);
       const save = el('button', 'coach-save', T.path_save); save.type = 'submit';
       const warn = el('p', 'notice', T.nostore); warn.hidden = true;
       const acts = el('div', 'coach-pathacts', null); acts.append(save);
-      if (p) { const del = el('button', 'coach-pathdel', T.path_del); del.type = 'button'; del.addEventListener('click', () => { writePath(null); showPath(); }); acts.append(del); }
-      form.append(len, per, min, acts, warn);
+      if (p) {   // removing the plan is asked first
+        const del = el('button', 'coach-pathdel', T.path_del); del.type = 'button';
+        del.addEventListener('click', () => { if (!window.confirm(T.path_del_confirm)) return; writePath(null); formOpen = false; showPath(); });
+        acts.append(del);
+      }
+      f.append(len, per, min, acts, warn);
       showDate();
-      form.addEventListener('submit', (e) => {
+      f.addEventListener('submit', (e) => {
         e.preventDefault();
-        const v = (n) => (form.querySelector('input[name="' + n + '"]:checked') || {}).value, mode = v('path-len');
+        const v = (n) => (f.querySelector('input[name="' + n + '"]:checked') || {}).value, mode = v('path-len');
         const next = { v: 1, start: t0, days: mode === 'exam' ? null : Number(mode), exam: mode === 'exam' ? date.value || null : null, per: Number(v('path-per')), min: Number(v('path-min')) };
         if (p && p.days === next.days && p.exam === next.exam) next.start = p.start;   // a change of the days or the minutes keeps the start; a new length starts today
         if (!validPath(next)) { date.setCustomValidity(' '); date.reportValidity(); date.setCustomValidity(''); return; }
         if (!writePath(next)) { warn.hidden = false; return; }
-        showPath();
+        formOpen = false; showPath();
       });
-      const parts = [form];
-      if (p) {
-        const res = path(index, d, p, t0, { goal: st.goal, courses: st.courses }), names = json2(miniBox && miniBox.dataset.mini) || {};
-        const horizon = num(t0) + 7, week = res.days.filter((x) => x.n < horizon), wk = week.length ? week : res.days.slice(0, 1);
+      return f;
+    };
+    const toggle = (text, id) => {   // the button that opens and closes the choices
+      const b = el('button', 'coach-pathedit', text); b.type = 'button'; b.setAttribute('aria-expanded', String(formOpen)); b.setAttribute('aria-controls', id);
+      b.addEventListener('click', () => { formOpen = !formOpen; showPath(); const n = body.querySelector('.coach-pathedit'); if (n) n.focus(); });
+      return b;
+    };
+    // the tasks of one day, grouped by chapter
+    const groupsOf = (x, done) => {
+      const ul = el('ul', 'coach-pathitems'), groups = new Map(), nm = names();
+      for (const it of x.items) {
+        const key = it.task ? it.task.unit : '';
+        if (!groups.has(key)) groups.set(key, []);
+        groups.get(key).push(it);
+      }
+      for (const [unitId, its] of groups) {
+        const g = el('li', 'coach-pathgroup'), u = index.units.find((y) => y.id === unitId), gl = el('ul', 'coach-pathtasks');
+        if (its[0].task && u) g.append(el('p', 'coach-where', (u.n ? fmt(T.chapter, { n: u.n }) + ' ' : '') + u.title));
+        for (const it of its) {
+          const q = el('li');
+          if (it.mini) { const a = el('a', 'coach-task', it.mini.kind === 'exam' ? T.mini_exam : nm[it.mini.id] || it.mini.id); a.href = it.mini.href; q.append(a, el('span', 'coach-min', fmt(T.mini_item, { min: it.mini.minutes, pts: it.mini.points }))); }
+          else {
+            const a = el('a', 'coach-task', named(it.task)); a.href = it.task.href; q.append(a, el('span', 'coach-min', fmt(T.min, { n: it.task.min })));
+            if (done.has(it.task.id)) q.append(el('span', 'coach-done', T.path_done));
+          }
+          gl.append(q);
+        }
+        g.append(gl); ul.append(g);
+      }
+      return ul;
+    };
+    const dateOf = (x) => new Date(x.n * DAY).toLocaleDateString(lang, { weekday: 'short', day: 'numeric', month: 'numeric', timeZone: 'UTC' });
+    const chaptersOf = (x) => { const c = []; for (const it of x.items) { const u = it.task && index.units.find((y) => y.id === it.task.unit); if (u && u.n && !c.includes(u.n)) c.push(u.n); } return c; };
+    const headOf = (parent, x, t0) => {
+      parent.append(el('strong', '', dateOf(x)));
+      if (x.date === t0) parent.append(el('span', 'coach-today', T.path_today));
+      parent.append(el('span', 'coach-min', fmt(T.min, { n: x.minutes })));
+      const ch = chaptersOf(x);
+      if (ch.length) parent.append(el('span', 'coach-chapters', ch.length === 1 ? fmt(T.chapter, { n: ch[0] }) : fmt(T.path_chapters, { list: ch.join(', ') })));
+    };
+    let allOpen = false;
+    showPath = () => {
+      const p = readPath(), t0 = today(), parts = [];
+      if (!p) {   // no plan yet: the defaults on one line, one button to make it, the choices behind Muuta
+        parts.push(el('p', 'coach-pathsum', fmt(T.path_sum, { days: DEFAULT.days, per: DEFAULT.per, min: DEFAULT.min })));
+        const acts = el('div', 'coach-pathacts'), go = el('button', 'coach-go coach-create', T.path_create); go.type = 'button';
+        const warn = el('p', 'notice', T.nostore); warn.hidden = true;
+        go.addEventListener('click', () => { if (!writePath({ v: 1, start: t0, days: DEFAULT.days, exam: null, per: DEFAULT.per, min: DEFAULT.min })) { warn.hidden = false; return; } showPath(); render(); });
+        acts.append(go, toggle(T.path_change, 'coach-pathform'));
+        parts.push(acts, warn);
+        if (formOpen) { const f = form(null); f.id = 'coach-pathform'; parts.push(f); }
+      } else {
+        const res = path(index, d, p, t0, { goal: st.goal, courses: st.courses });
+        const total = (p.days || num(p.exam) - num(p.start));
+        parts.push(el('p', 'coach-pathsum', fmt(T.path_sum, { days: total, per: p.per, min: p.min })));
+        const doneOn = (date) => new Set((d.log || []).filter((r) => dayOf(r[0]) === date).map((r) => r[1]));   // what the log already holds for that day: nothing new is stored
+        const mine = res.days.find((x) => x.date === t0);
         if (!res.days.length) parts.push(el('p', 'coach-note', T.path_over));
-        else {
-          const doneOn = (date) => new Set((d.log || []).filter((r) => dayOf(r[0]) === date).map((r) => r[1]));   // what the log already holds for that day: nothing new is stored
-          const dayItem = (x) => {
-            const li = el('li', 'coach-pathday'), det = el('details'), sum = el('summary'), done = doneOn(x.date);
-            const chapters = []; for (const it of x.items) { const u = it.task && index.units.find((y) => y.id === it.task.unit); if (u && u.n && !chapters.includes(u.n)) chapters.push(u.n); }
-            sum.append(el('strong', '', new Date(x.n * DAY).toLocaleDateString(lang, { weekday: 'short', day: 'numeric', month: 'numeric', timeZone: 'UTC' })));
-            if (x.date === t0) sum.append(el('span', 'coach-today', T.path_today));
-            sum.append(el('span', 'coach-min', fmt(T.min, { n: x.minutes })));
-            if (chapters.length) sum.append(el('span', 'coach-chapters', chapters.length === 1 ? fmt(T.chapter, { n: chapters[0] }) : fmt(T.path_chapters, { list: chapters.join(', ') })));
-            det.append(sum); det.open = x.date === t0;
-            const ul = el('ul', 'coach-pathitems'), groups = new Map();
-            for (const it of x.items) {
-              const key = it.task ? it.task.unit : '';
-              if (!groups.has(key)) groups.set(key, []);
-              groups.get(key).push(it);
-            }
-            for (const [unitId, its] of groups) {
-              const g = el('li', 'coach-pathgroup'), u = index.units.find((y) => y.id === unitId), gl = el('ul', 'coach-pathtasks');
-              if (its[0].task && u) g.append(el('p', 'coach-where', (u.n ? fmt(T.chapter, { n: u.n }) + ' ' : '') + u.title));
-              for (const it of its) {
-                const q = el('li');
-                if (it.mini) { const a = el('a', 'coach-task', it.mini.kind === 'exam' ? T.mini_exam : names[it.mini.id] || it.mini.id); a.href = it.mini.href; q.append(a, el('span', 'coach-min', fmt(T.mini_item, { min: it.mini.minutes, pts: it.mini.points }))); }
-                else {
-                  const a = el('a', 'coach-task', named(it.task)); a.href = it.task.href; q.append(a, el('span', 'coach-min', fmt(T.min, { n: it.task.min })));
-                  if (done.has(it.task.id)) q.append(el('span', 'coach-done', T.path_done));
-                }
-                gl.append(q);
-              }
-              g.append(gl); ul.append(g);
-            }
-            det.append(ul); li.append(det); return li;
-          };
-          const ol = el('ol', 'coach-pathdays'), all = el('button', 'coach-pathall', T.path_all);
-          all.type = 'button'; all.setAttribute('aria-expanded', 'false');
-          const fill = (xs, open) => { ol.replaceChildren(...xs.map(dayItem)); if (open) for (const dt of ol.querySelectorAll('details')) dt.open = true; };
-          fill(wk, false);
-          if (res.days.length > wk.length || wk.length > 1) {
-            all.addEventListener('click', () => {
-              const on = all.getAttribute('aria-expanded') !== 'true';
-              all.setAttribute('aria-expanded', String(on)); all.textContent = on ? T.path_one : T.path_all;
-              fill(on ? res.days : wk, on);
-            });
-            parts.push(all);
+        if (mine) {
+          const done = doneOn(t0), h = el('h2', 'coach-pathtoday', T.path_today + ' · ' + fmt(T.min, { n: mine.minutes }));
+          parts.push(h, groupsOf(mine, done));
+          const left = mine.items.filter((it) => it.mini || !done.has(it.task.id)).map((it) => (it.mini || it.task).href);
+          if (left.length) { const go = el('a', 'coach-go coach-daygo', T.day_go); go.href = dayLink(left); parts.push(el('p', 'coach-pathacts', null)); parts[parts.length - 1].append(go); }
+        }
+        const later = res.days.filter((x) => x.n > num(t0)), shown = allOpen ? later : later.slice(0, 4);
+        if (later.length) {
+          const ol = el('ol', 'coach-pathdays');
+          for (const x of shown) {
+            const li = el('li', 'coach-pathday');
+            if (allOpen) {   // the whole plan: every day opens to its tasks
+              const det = el('details'), sum = el('summary'); headOf(sum, x, t0); det.append(sum, groupsOf(x, doneOn(x.date))); li.append(det);
+            } else { const row = el('p', 'coach-pathrow'); headOf(row, x, t0); li.append(row); }
+            ol.append(li);
           }
           parts.push(ol);
+          if (later.length > 4) {
+            const all = el('button', 'coach-pathall', allOpen ? T.path_one : T.path_all); all.type = 'button'; all.setAttribute('aria-expanded', String(allOpen));
+            all.addEventListener('click', () => { allOpen = !allOpen; showPath(); const n = body.querySelector('.coach-pathall'); if (n) n.focus(); });
+            parts.push(all);
+          }
         }
+        const acts = el('div', 'coach-pathacts'); acts.append(toggle(T.path_edit, 'coach-pathform')); parts.push(acts);
+        if (formOpen) { const f = form(p); f.id = 'coach-pathform'; parts.push(f); }
       }
       parts.push(el('p', 'coach-note', T.path_note));
       body.replaceChildren(...parts);
       showClear();
+      showToday();
     };
     showPath();
   }
@@ -947,6 +1030,37 @@
       }
     };
     showClear();
+  }
+  // 78.2: three views in tabs, one panel shows at a time (all were filled above, so a change of tab resets nothing), and the settings as a view of their own.
+  // The address says where we are: #harjoittele, #osaaminen, #lukusuunnitelma, #asetukset; the former anchors still lead to their view (#coach-path, #coach-mini and the boxes of Osaaminen)
+  const main = document.getElementById('coach-main'), setBox = document.getElementById('coach-settings');
+  if (main) {
+    const TAB = ['train', 'know', 'plan'], NAME = { train: 'harjoittele', know: 'osaaminen', plan: 'lukusuunnitelma' };
+    const tabs = TAB.map((k) => document.getElementById('coach-tab-' + k)), panels = TAB.map((k) => document.getElementById(k === 'plan' ? 'coach-path' : 'coach-p-' + k));
+    const ANCHOR = { harjoittele: 'train', osaaminen: 'know', lukusuunnitelma: 'plan', 'coach-path': 'plan', 'coach-mini': 'train', 'coach-heat': 'know', 'coach-ladder': 'know', 'coach-areas': 'know', 'coach-steps': 'know', 'coach-mistakes': 'know' };
+    let cur = 'train';
+    const show = (k) => {
+      cur = k; main.hidden = false; if (setBox) setBox.hidden = true;
+      TAB.forEach((x, i) => { const on = x === k; tabs[i].setAttribute('aria-selected', String(on)); tabs[i].tabIndex = on ? 0 : -1; panels[i].hidden = !on; });
+      const back = document.getElementById('coach-setback'); if (back) back.href = '#' + NAME[k];
+    };
+    const route = (fromUser) => {
+      const h = decodeURIComponent(location.hash.slice(1));
+      if (h === 'asetukset' && setBox) { main.hidden = true; setBox.hidden = false; const hh = setBox.querySelector('h2'); if (fromUser && hh) { hh.tabIndex = -1; hh.focus(); } return; }
+      const to = ANCHOR[h];
+      show(to || cur);
+      if (to && /^coach-(mini|heat|ladder|areas|steps|mistakes)$/.test(h)) { const e = document.getElementById(h); if (e && e.tagName === 'DETAILS' && !e.hidden) { e.open = true; if (fromUser) e.scrollIntoView(); } }
+      else if (fromUser && to) tabs[TAB.indexOf(to)].focus();
+    };
+    tabs.forEach((b, i) => b.addEventListener('click', () => { show(TAB[i]); try { history.replaceState(null, '', '#' + NAME[TAB[i]]); } catch (e) { /* none */ } }));
+    document.querySelector('.coach-tabs').addEventListener('keydown', (e) => {
+      const i = TAB.indexOf(cur), go = e.key === 'ArrowRight' ? i + 1 : e.key === 'ArrowLeft' ? i - 1 : e.key === 'Home' ? 0 : e.key === 'End' ? TAB.length - 1 : null;
+      if (go === null) return;
+      e.preventDefault(); const n = (go + TAB.length) % TAB.length; show(TAB[n]); tabs[n].focus();
+      try { history.replaceState(null, '', '#' + NAME[TAB[n]]); } catch (x) { /* none */ }
+    });
+    window.addEventListener('hashchange', () => route(true));
+    route(false);
   }
 })();
 
@@ -1033,4 +1147,28 @@
   const hashTarget = () => (location.hash.length > 1 ? document.getElementById(decodeURIComponent(location.hash.slice(1))) : null);
   arrive(hashTarget());
   window.addEventListener('hashchange', () => arrive(hashTarget()));
+})();
+
+/* (h) the day's practice on a unit or task bank page (work queue 78.2): "Aloita päivän harjoittelu" on the coach page opens the first task of the day with the rest of the day in the
+   address (?pv= the tasks still to do, ?pk= the place, ?pm= the count). Nothing is stored and nothing is sent; this page only shows one "Seuraava tehtävä" link, and at the end of the
+   day one link back to the coach. Without those parameters nothing happens. */
+(() => {
+  const q = new URLSearchParams(location.search);
+  if (!q.has('pv') && !q.has('pk')) return;
+  const sc = document.currentScript;
+  let T = {}; try { T = JSON.parse((sc && sc.dataset.t) || '{}'); } catch (e) { return; }
+  if (!T.day_h) return;
+  const rest = (q.get('pv') || '').split(',').filter((x) => x && /^[A-Za-z0-9_.\-]+(#[A-Za-z0-9_\-]+)?$/.test(x));   // only the names of this site's pages
+  const k = Math.max(1, Number(q.get('pk')) || 1), m = Math.max(k, Number(q.get('pm')) || k);
+  const mount = () => {
+    const nav = document.createElement('nav'), label = document.createElement('span'), a = document.createElement('a');
+    nav.className = 'coach-daybar'; nav.setAttribute('aria-label', T.day_h);
+    if (rest.length) {
+      const [first, ...more] = rest, [u, h] = first.split('#');
+      a.href = u + '?pv=' + more.map(encodeURIComponent).join(',') + '&pk=' + (k + 1) + '&pm=' + m + (h ? '#' + h : '');
+      a.textContent = T.day_next; label.textContent = T.day_h + ' ' + k + '/' + m;
+    } else { a.href = 'FY9-valmentaja.html#lukusuunnitelma'; a.textContent = T.day_back; label.textContent = T.day_end; }
+    nav.append(label, a); document.body.append(nav); document.body.classList.add('has-daybar');
+  };
+  if (document.body) mount(); else document.addEventListener('DOMContentLoaded', mount);
 })();
