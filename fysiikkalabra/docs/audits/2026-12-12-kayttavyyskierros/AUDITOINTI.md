@@ -99,7 +99,9 @@ sen Jatka-linkin `href` on `fy5-1.html` → sivu avautuu kohtaan `scrollY = 0`, 
 
 Rivit eivät ole päällekkäisiä: 82.2 ei kata #1336:ta, 82.4 ei kata 50.x:ää eikä rivin 25 lähtötasoa, 82.6 ei kata #1341:n vientiä.
 
-## Päätettävät opettajalle (suosituksineen)
+## Päätökset (opettaja 2026-12-12: "suositusten mukaan"; koordinaattorin ilmoituksen mukaan kirjattu B 380:ksi PR #1346:ssa; voimassa vasta kun B 380 on `hyvaksynnat.md`:ssä `mainilla`)
+
+Kohdat 1–7 alla on päätetty suosituksen mukaan: (1) ankkuri ensin, ei tekstimuutosta; (2) lukusuunnitelman oletus 4 pv/vk · 20 min; (3) linkkirivi; (4) PR 3 odottaa 66.3a/b; (5) yhdistetään riviin 25 + `tavoite-yhteydet.json`, ei ennen 50.2:ta; (6) etusivun ryhmittelyä ei nyt (82.5 ei käynnisty); (7) 320/1366 px, kontrasti ja kosketusalue CI:hin.
 
 1. **Jatka-tekstit** (PR 1): "Jatka opiskelua / FY5 · Luku 1 · Momentti / Vaihe 4/7 · Teoria / [Jatka teoriaan →]" uutena tekstinä? *Suositus: ankkuri ensin ilman tekstimuutosta; kaksirivinen teksti erikseen kuvilla.*
 2. **FY9:n lukusuunnitelman oletus:** toimeksiannon 14 pv · 4 pv/vk · 20 min vai #1336:n 14 pv · 5 pv/vk · 40 min? *Suositus: 4 pv/vk · 20 min (kevyempi; muokattavissa), jos #1344:n 5 pv/vk -laskuvirhe korjataan samalla.*
