@@ -99,7 +99,7 @@
   },
   "FY5": {
     "title": "Periodic motion and waves",
-    "themes": ["Rotation and equilibrium", "Circular motion and gravitation", "Oscillations", "Waves", "Sound"],
+    "themes": ["Circular motion and gravitation", "Oscillations", "Waves", "Sound"],
     "tavoitteet": [
       "can model planetary motion as circular motion",
       "becomes familiar with the basics of oscillation and wave motion by investigating mechanical oscillation and sound",
@@ -190,7 +190,6 @@
     "title": "Matter, radiation and quantisation",
     "themes": [
       "Quantisation and the atom",
-      "Quantum technology",
       "The nucleus and nuclear energy",
       "Radiation and people",
       "Particles and the universe"
