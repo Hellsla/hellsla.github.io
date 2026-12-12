@@ -9,6 +9,8 @@ language lists the units and links to them there.
   python scripts/units.py status             reviewed | draft of every unit
   python scripts/units.py figures <id> [--check]   lessons/units/<id>/figures.py into unit.md
 
+Kiviruukki CSI (work queue 81.1 B0) adds the kinds chemistry, biology and common and the subjects chemistry and biology.
+
 A unit reuses the lesson's inquiry stages (scripts/inquiry.py, docs/inquiry.md: Think about it → Predict →
 Investigate → Theory summary → Apply → Check your understanding) and the lesson template, so it looks and behaves
 like every other chapter. What a history, language or lab unit needs beyond those activity types are the course's
@@ -18,7 +20,7 @@ pronunciation, videos, the timeline, the map and the explorers), placed in the t
 
   content/<lang>/units/<id>/unit.json    id, course (a code of local-courses.json), chapter (its number in the
         course's chapters), title, description (one sentence), kind (one of KINDS), minutes (the planned class time),
-        subjects (physics, english, french), sim (optional: "<course slug>/<name>", a folder of assets/sims/ with
+        subjects (physics, english, french, chemistry, biology), sim (optional: "<course slug>/<name>", a folder of assets/sims/ with
         sim.js and strings.json), sources [{title, url, checked: "YYYY-MM-DD", note?}] (shown as "Sources and
         verification" at the end of a preview, never on the published page; every fact that may change carries a checked date), media
         [{file, title, creator, source, licence, licence_url?}] (credits of every photograph and video used)
@@ -55,8 +57,8 @@ import courses, i18n
 ROOT = courses.ROOT
 DIR = "units"
 TEXTS = ("unit.json", "unit.md", "inquiry.json", "teacher.md")
-KINDS = ("physics", "history", "clil", "french", "lab", "explorer", "review")   # review: a lesson of the exam review course FY9
-SUBJECTS = ("physics", "english", "french")
+KINDS = ("physics", "history", "clil", "french", "lab", "explorer", "review", "chemistry", "biology", "common")   # review: a lesson of the exam review course FY9; chemistry, biology, common: Kiviruukki CSI (work queue 81.1 B0)
+SUBJECTS = ("physics", "english", "french", "chemistry", "biology")
 ASSET_REF = re.compile(r"""(?:src=\\?["']|data-src=\\?["']|\]\()(units/[a-z0-9]+/[^"'\\)\s]+)""")   # also inside inquiry.json, where quotes are \"
 esc = lambda s: _h.escape(str(s), quote=True)
 
