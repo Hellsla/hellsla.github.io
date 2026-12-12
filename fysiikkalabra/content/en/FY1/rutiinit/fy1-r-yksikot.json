@@ -1,0 +1,130 @@
+{
+  "v": 1,
+  "nimi": "Unit conversions",
+  "variantit": {
+    "kmh-ms": {
+      "tilanne": {
+        "juoksija": "A runner moves at ${{v}}\\,\\text{km/h}$.",
+        "pyorailija": "A cyclist moves at ${{v}}\\,\\text{km/h}$.",
+        "auto": "A car drives at ${{v}}\\,\\text{km/h}$.",
+        "juna": "A train travels at ${{v}}\\,\\text{km/h}$."
+      },
+      "kysymys": "Give the speed in $\\text{m/s}$.",
+      "ratkaisu": [
+        "**Given and asked.** Given: $v={{v}}\\,\\text{km/h}$. Asked: the speed in $\\text{m/s}$.",
+        "**Principle.** The quantity stays the same when its unit changes. The conversion factor comes from the relation between the units.",
+        "**Formula.** The new value is the conversion factor times the given value: $v_\\text{new}=k\\cdot v_\\text{given}$.",
+        "**Conversion.** $1\\,\\dfrac{\\text{km}}{\\text{h}}=\\dfrac{1000\\,\\text{m}}{3600\\,\\text{s}}=\\dfrac{1}{3.6}\\,\\dfrac{\\text{m}}{\\text{s}}$, so $k=\\dfrac{1}{3.6}$.",
+        "**Substitution.** $v={{v}}\\,\\text{km/h}=\\dfrac{1}{3.6}\\cdot{{v}}\\,\\text{m/s}$",
+        "**Answer.** $v={{a}}\\,\\text{m/s}$. The given value has {{sn}} significant figures, so the answer has {{sn}}.",
+        "**Reasonableness.** The unit $\\text{m/s}$ is bigger than $\\text{km/h}$, so the number should get smaller. It does: ${{v}}\\,\\text{km/h}\\rightarrow{{a}}\\,\\text{m/s}$."
+      ]
+    },
+    "ms-kmh": {
+      "tilanne": {
+        "kavelija": "A walker moves at ${{v}}\\,\\text{m/s}$.",
+        "pyorailija": "A cyclist moves at ${{v}}\\,\\text{m/s}$.",
+        "auto": "A car drives at ${{v}}\\,\\text{m/s}$.",
+        "juna": "A train travels at ${{v}}\\,\\text{m/s}$."
+      },
+      "kysymys": "Give the speed in $\\text{km/h}$.",
+      "ratkaisu": [
+        "**Given and asked.** Given: $v={{v}}\\,\\text{m/s}$. Asked: the speed in $\\text{km/h}$.",
+        "**Principle.** The quantity stays the same when its unit changes. The conversion factor comes from the relation between the units.",
+        "**Formula.** The new value is the conversion factor times the given value: $v_\\text{new}=k\\cdot v_\\text{given}$.",
+        "**Conversion.** $1\\,\\dfrac{\\text{m}}{\\text{s}}=\\dfrac{10^{-3}\\,\\text{km}}{\\dfrac{1}{3600}\\,\\text{h}}=3.6\\,\\dfrac{\\text{km}}{\\text{h}}$, so $k=3.6$.",
+        "**Substitution.** $v={{v}}\\,\\text{m/s}=3.6\\cdot{{v}}\\,\\text{km/h}$",
+        "**Answer.** $v={{a}}\\,\\text{km/h}$. The given value has {{sn}} significant figures, so the answer has {{sn}}.",
+        "**Reasonableness.** The unit $\\text{km/h}$ is smaller than $\\text{m/s}$, so the number should get bigger. It does: ${{v}}\\,\\text{m/s}\\rightarrow{{a}}\\,\\text{km/h}$."
+      ]
+    },
+    "cm2-m2": {
+      "tilanne": {
+        "kortti": "The area of a plastic card is ${{A}}\\,\\text{cm}^{2}$.",
+        "paperi": "The area of a piece of paper is ${{A}}\\,\\text{cm}^{2}$.",
+        "laatta": "The area of a floor tile is ${{A}}\\,\\text{cm}^{2}$."
+      },
+      "kysymys": "Give the area in $\\text{m}^{2}$.",
+      "ratkaisu": [
+        "**Given and asked.** Given: $A={{A}}\\,\\text{cm}^{2}$. Asked: the area in $\\text{m}^{2}$.",
+        "**Principle.** The quantity stays the same when its unit changes. The conversion factor comes from the relation between the units.",
+        "**Formula.** The new value is the conversion factor times the given value: $A_\\text{new}=k\\cdot A_\\text{given}$.",
+        "**Conversion.** $1\\,\\text{cm}^{2}=(0.01\\,\\text{m})^{2}=0.0001\\,\\text{m}^{2}$, so $k=0.0001$.",
+        "**Substitution.** $A={{A}}\\,\\text{cm}^{2}=0.0001\\cdot{{A}}\\,\\text{m}^{2}$",
+        "**Answer.** $A={{a}}\\,\\text{m}^{2}$. The given value has {{sn}} significant figures, so the answer has {{sn}}.",
+        "**Reasonableness.** The unit $\\text{m}^{2}$ is bigger than $\\text{cm}^{2}$, so the number should get smaller. It does: ${{A}}\\,\\text{cm}^{2}\\rightarrow{{a}}\\,\\text{m}^{2}$."
+      ]
+    },
+    "gcm3-kgm3": {
+      "tilanne": {
+        "neste": "The density of a liquid sample is ${{r}}\\,\\text{g/cm}^{3}$.",
+        "kappale": "The density of a metal object is ${{r}}\\,\\text{g/cm}^{3}$."
+      },
+      "kysymys": "Give the density in $\\text{kg/m}^{3}$.",
+      "ratkaisu": [
+        "**Given and asked.** Given: $\\rho={{r}}\\,\\text{g/cm}^{3}$. Asked: the density in $\\text{kg/m}^{3}$.",
+        "**Principle.** The quantity stays the same when its unit changes. The conversion factor comes from the relation between the units.",
+        "**Formula.** The new value is the conversion factor times the given value: $\\rho_\\text{new}=k\\cdot \\rho_\\text{given}$.",
+        "**Conversion.** $1\\,\\dfrac{\\text{g}}{\\text{cm}^{3}}=\\dfrac{10^{-3}\\,\\text{kg}}{10^{-6}\\,\\text{m}^{3}}=1000\\,\\dfrac{\\text{kg}}{\\text{m}^{3}}$, so $k=1000$.",
+        "**Substitution.** $\\rho={{r}}\\,\\text{g/cm}^{3}=1000\\cdot{{r}}\\,\\text{kg/m}^{3}$",
+        "**Answer.** $\\rho={{a}}\\,\\text{kg/m}^{3}$. The given value has {{sn}} significant figures, so the answer has {{sn}}.",
+        "**Reasonableness.** The unit $\\text{kg/m}^{3}$ is smaller than $\\text{g/cm}^{3}$, so the number should get bigger. It does: ${{r}}\\,\\text{g/cm}^{3}\\rightarrow{{a}}\\,\\text{kg/m}^{3}$."
+      ]
+    },
+    "min-s": {
+      "tilanne": {
+        "kierros": "A lap is timed with a clock: ${{t}}\\,\\text{min}$.",
+        "koe": "In an experiment the timer shows ${{t}}\\,\\text{min}$."
+      },
+      "kysymys": "Give the time in $\\text{s}$.",
+      "ratkaisu": [
+        "**Given and asked.** Given: $t={{t}}\\,\\text{min}$. Asked: the time in $\\text{s}$.",
+        "**Principle.** The quantity stays the same when its unit changes. The conversion factor comes from the relation between the units.",
+        "**Formula.** The new value is the conversion factor times the given value: $t_\\text{new}=k\\cdot t_\\text{given}$.",
+        "**Conversion.** $1\\,\\text{min}=60\\,\\text{s}$, so $k=60$.",
+        "**Substitution.** $t={{t}}\\,\\text{min}=60\\cdot{{t}}\\,\\text{s}$",
+        "**Answer.** $t={{a}}\\,\\text{s}$. The given value has {{sn}} significant figures, so the answer has {{sn}}.",
+        "**Reasonableness.** The unit $\\text{s}$ is smaller than $\\text{min}$, so the number should get bigger. It does: ${{t}}\\,\\text{min}\\rightarrow{{a}}\\,\\text{s}$."
+      ]
+    },
+    "cm3-l": {
+      "tilanne": {
+        "ruisku": "A syringe holds ${{V}}\\,\\text{cm}^{3}$ of liquid.",
+        "mittalasi": "A measuring cup contains ${{V}}\\,\\text{cm}^{3}$ of liquid.",
+        "pullo": "A bottle holds ${{V}}\\,\\text{cm}^{3}$ of liquid."
+      },
+      "kysymys": "Give the volume in $\\text{L}$.",
+      "ratkaisu": [
+        "**Given and asked.** Given: $V={{V}}\\,\\text{cm}^{3}$. Asked: the volume in $\\text{L}$.",
+        "**Principle.** The quantity stays the same when its unit changes. The conversion factor comes from the relation between the units.",
+        "**Formula.** The new value is the conversion factor times the given value: $V_\\text{new}=k\\cdot V_\\text{given}$.",
+        "**Conversion.** $1\\,\\text{cm}^{3}=(0.1\\,\\text{dm})^{3}=0.001\\,\\text{dm}^{3}=0.001\\,\\text{L}$, so $k=0.001$.",
+        "**Substitution.** $V={{V}}\\,\\text{cm}^{3}=0.001\\cdot{{V}}\\,\\text{L}$",
+        "**Answer.** $V={{a}}\\,\\text{L}$. The given value has {{sn}} significant figures, so the answer has {{sn}}.",
+        "**Reasonableness.** The unit $\\text{L}$ is bigger than $\\text{cm}^{3}$, so the number should get smaller. It does: ${{V}}\\,\\text{cm}^{3}\\rightarrow{{a}}\\,\\text{L}$."
+      ]
+    }
+  },
+  "virheet": {
+    "kmh-ms-ei-muunnosta": "The answer has the same number as the task. Convert the speed from $\\text{km/h}$ to $\\text{m/s}$.",
+    "kmh-ms-kerrottu": "The conversion went the wrong way. The unit $\\text{m/s}$ is bigger than $\\text{km/h}$, so the number should get smaller.",
+    "kmh-ms-jaettu-1000": "The kilometres were changed to metres, but the hours are still there. Change the hours to seconds too: $1\\,\\text{h}=3600\\,\\text{s}$.",
+    "ms-kmh-ei-muunnosta": "The answer has the same number as the task. Convert the speed from $\\text{m/s}$ to $\\text{km/h}$.",
+    "ms-kmh-vaarin-pain": "The conversion went the wrong way. The unit $\\text{km/h}$ is smaller than $\\text{m/s}$, so the number should get bigger.",
+    "ms-kmh-vain-metrit": "The metres were changed to kilometres, but the seconds are still there. Change the seconds to hours too: $1\\,\\text{h}=3600\\,\\text{s}$.",
+    "cm2-m2-ei-muunnosta": "The answer has the same number as the task. Convert the area from $\\text{cm}^{2}$ to $\\text{m}^{2}$.",
+    "cm2-m2-ei-nelioity": "The factor $0.01$ is for a length. An area has two lengths, so the factor is squared: $1\\,\\text{cm}^{2}=(0.01\\,\\text{m})^{2}$.",
+    "cm2-m2-vaarin-pain": "The conversion went the wrong way. The unit $\\text{m}^{2}$ is much bigger than $\\text{cm}^{2}$, so the number should get smaller.",
+    "cm2-m2-vaarin-pain-ei-nelioity": "The conversion went the wrong way and the factor is not squared. The unit $\\text{m}^{2}$ is bigger, so the number should get smaller, and for an area the factor is squared: $1\\,\\text{cm}^{2}=(0.01\\,\\text{m})^{2}$.",
+    "gcm3-kgm3-ei-muunnosta": "The answer has the same number as the task. Convert the density from $\\text{g/cm}^{3}$ to $\\text{kg/m}^{3}$.",
+    "gcm3-kgm3-vain-tilavuus": "The volume was converted but the mass was not: a gram is a thousandth of a kilogram. Convert the mass too: $1\\,\\text{g}=10^{-3}\\,\\text{kg}$.",
+    "gcm3-kgm3-lineaarinen": "The volume factor is cubed: $1\\,\\text{cm}^{3}=(10^{-2}\\,\\text{m})^{3}=10^{-6}\\,\\text{m}^{3}$, not $10^{-2}\\,\\text{m}^{3}$.",
+    "min-s-ei-muunnosta": "The answer has the same number as the task. Convert the time from minutes to seconds.",
+    "min-s-jaettu-60": "The conversion went the wrong way. A second is a smaller unit than a minute, so there are more seconds than minutes.",
+    "min-s-kerrottu-100": "A minute does not have $100$ seconds but $60$: $1\\,\\text{min}=60\\,\\text{s}$.",
+    "cm3-l-ei-muunnosta": "The answer has the same number as the task. Convert the volume from $\\text{cm}^{3}$ to litres.",
+    "cm3-l-jaettu-100": "The volume factor is not $10^{-2}$. One litre is $1\\,\\text{dm}^{3}=1000\\,\\text{cm}^{3}$.",
+    "cm3-l-jaettu-miljoona": "The factor $10^{-6}$ changes cubic centimetres to cubic metres, not to litres. One litre is $1000\\,\\text{cm}^{3}$.",
+    "cm3-l-kerrottu-1000": "The conversion went the wrong way. A litre is bigger than a cubic centimetre, so the number should get smaller."
+  }
+}

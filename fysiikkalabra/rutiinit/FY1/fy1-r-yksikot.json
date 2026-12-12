@@ -1,0 +1,572 @@
+{
+  "v": 1,
+  "id": "fy1-r-yksikot",
+  "kurssi": "FY1",
+  "luvut": [
+    "fy1-2"
+  ],
+  "taito": "yksikonmuunnos",
+  "siemen": 20261212,
+  "n": 300,
+  "varianttia": [
+    {
+      "id": "kmh-ms",
+      "tyyppi": "numero",
+      "paino": 1,
+      "muuttujat": {
+        "v": {
+          "yksikko": "km/h",
+          "sn": 3
+        }
+      },
+      "kontekstit": [
+        {
+          "id": "juoksija",
+          "alue": {
+            "v": [
+              "5.00",
+              "30.0"
+            ]
+          }
+        },
+        {
+          "id": "pyorailija",
+          "alue": {
+            "v": [
+              "10.0",
+              "60.0"
+            ]
+          }
+        },
+        {
+          "id": "auto",
+          "alue": {
+            "v": [
+              "20.0",
+              "150"
+            ]
+          }
+        },
+        {
+          "id": "juna",
+          "alue": {
+            "v": [
+              "40.0",
+              "250"
+            ]
+          }
+        }
+      ],
+      "vastaus": {
+        "kaava": "v",
+        "yksikko": "m/s",
+        "sn": "v",
+        "tarkistus": "tavallinen"
+      },
+      "virheet": [
+        {
+          "id": "kmh-ms-ei-muunnosta",
+          "kaava": "v"
+        },
+        {
+          "id": "kmh-ms-kerrottu",
+          "kaava": "v * 3.6"
+        },
+        {
+          "id": "kmh-ms-jaettu-1000",
+          "kaava": "v / 1000"
+        }
+      ]
+    },
+    {
+      "id": "ms-kmh",
+      "tyyppi": "numero",
+      "paino": 1,
+      "muuttujat": {
+        "v": {
+          "yksikko": "m/s",
+          "sn": 3
+        }
+      },
+      "kontekstit": [
+        {
+          "id": "kavelija",
+          "alue": {
+            "v": [
+              "1.00",
+              "2.00"
+            ]
+          }
+        },
+        {
+          "id": "pyorailija",
+          "alue": {
+            "v": [
+              "4.00",
+              "15.0"
+            ]
+          }
+        },
+        {
+          "id": "auto",
+          "alue": {
+            "v": [
+              "10.0",
+              "40.0"
+            ]
+          }
+        },
+        {
+          "id": "juna",
+          "alue": {
+            "v": [
+              "20.0",
+              "80.0"
+            ]
+          }
+        }
+      ],
+      "vastaus": {
+        "kaava": "v",
+        "yksikko": "km/h",
+        "sn": "v",
+        "tarkistus": "tavallinen"
+      },
+      "virheet": [
+        {
+          "id": "ms-kmh-ei-muunnosta",
+          "kaava": "v"
+        },
+        {
+          "id": "ms-kmh-vaarin-pain",
+          "kaava": "v / 3.6"
+        },
+        {
+          "id": "ms-kmh-vain-metrit",
+          "kaava": "v / 1000"
+        }
+      ]
+    },
+    {
+      "id": "cm2-m2",
+      "tyyppi": "numero",
+      "paino": 1,
+      "muuttujat": {
+        "A": {
+          "yksikko": "cm^2",
+          "sn": 3
+        }
+      },
+      "kontekstit": [
+        {
+          "id": "kortti",
+          "alue": {
+            "A": [
+              "10.0",
+              "99.9"
+            ]
+          }
+        },
+        {
+          "id": "paperi",
+          "alue": {
+            "A": [
+              "100",
+              "999"
+            ]
+          }
+        },
+        {
+          "id": "laatta",
+          "alue": {
+            "A": [
+              "100",
+              "999"
+            ]
+          }
+        }
+      ],
+      "vastaus": {
+        "kaava": "A",
+        "yksikko": "m^2",
+        "sn": "A",
+        "tarkistus": "tarkka"
+      },
+      "virheet": [
+        {
+          "id": "cm2-m2-ei-muunnosta",
+          "kaava": "A"
+        },
+        {
+          "id": "cm2-m2-ei-nelioity",
+          "kaava": "A / 100"
+        },
+        {
+          "id": "cm2-m2-vaarin-pain",
+          "kaava": "A * 10000"
+        },
+        {
+          "id": "cm2-m2-vaarin-pain-ei-nelioity",
+          "kaava": "A * 100"
+        }
+      ]
+    },
+    {
+      "id": "gcm3-kgm3",
+      "tyyppi": "numero",
+      "paino": 1,
+      "muuttujat": {
+        "r": {
+          "yksikko": "g/cm^3",
+          "sn": 4
+        }
+      },
+      "kontekstit": [
+        {
+          "id": "neste",
+          "alue": {
+            "r": [
+              "1.000",
+              "1.999"
+            ]
+          }
+        },
+        {
+          "id": "kappale",
+          "alue": {
+            "r": [
+              "2.000",
+              "9.999"
+            ]
+          }
+        }
+      ],
+      "vastaus": {
+        "kaava": "r",
+        "yksikko": "kg/m^3",
+        "sn": "r",
+        "tarkistus": "tavallinen"
+      },
+      "virheet": [
+        {
+          "id": "gcm3-kgm3-ei-muunnosta",
+          "kaava": "r"
+        },
+        {
+          "id": "gcm3-kgm3-vain-tilavuus",
+          "kaava": "r * 1000000"
+        },
+        {
+          "id": "gcm3-kgm3-lineaarinen",
+          "kaava": "r * 100"
+        }
+      ]
+    },
+    {
+      "id": "min-s",
+      "tyyppi": "numero",
+      "paino": 1,
+      "muuttujat": {
+        "t": {
+          "yksikko": "min",
+          "sn": 3
+        }
+      },
+      "kontekstit": [
+        {
+          "id": "kierros",
+          "alue": {
+            "t": [
+              "1.00",
+              "16.0"
+            ]
+          }
+        },
+        {
+          "id": "koe",
+          "alue": {
+            "t": [
+              "1.00",
+              "16.0"
+            ]
+          }
+        }
+      ],
+      "vastaus": {
+        "kaava": "t",
+        "yksikko": "s",
+        "sn": "t",
+        "tarkistus": "tarkka"
+      },
+      "virheet": [
+        {
+          "id": "min-s-ei-muunnosta",
+          "kaava": "t"
+        },
+        {
+          "id": "min-s-jaettu-60",
+          "kaava": "t / 60"
+        },
+        {
+          "id": "min-s-kerrottu-100",
+          "kaava": "t * 100"
+        }
+      ]
+    },
+    {
+      "id": "cm3-l",
+      "tyyppi": "numero",
+      "paino": 1,
+      "muuttujat": {
+        "V": {
+          "yksikko": "cm^3",
+          "sn": 3
+        }
+      },
+      "kontekstit": [
+        {
+          "id": "ruisku",
+          "alue": {
+            "V": [
+              "10.0",
+              "60.0"
+            ]
+          }
+        },
+        {
+          "id": "mittalasi",
+          "alue": {
+            "V": [
+              "100",
+              "500"
+            ]
+          }
+        },
+        {
+          "id": "pullo",
+          "alue": {
+            "V": [
+              "500",
+              "999"
+            ]
+          }
+        }
+      ],
+      "vastaus": {
+        "kaava": "V",
+        "yksikko": "L",
+        "sn": "V",
+        "tarkistus": "tavallinen"
+      },
+      "virheet": [
+        {
+          "id": "cm3-l-ei-muunnosta",
+          "kaava": "V"
+        },
+        {
+          "id": "cm3-l-jaettu-100",
+          "kaava": "V / 100"
+        },
+        {
+          "id": "cm3-l-jaettu-miljoona",
+          "kaava": "V / 1000000"
+        },
+        {
+          "id": "cm3-l-kerrottu-1000",
+          "kaava": "V * 1000"
+        }
+      ]
+    }
+  ],
+  "testit": [
+    {
+      "variantti": "kmh-ms",
+      "syote": {
+        "v": "5.00"
+      },
+      "vastaus": "1.39"
+    },
+    {
+      "variantti": "kmh-ms",
+      "syote": {
+        "v": "72.0"
+      },
+      "vastaus": "20.0"
+    },
+    {
+      "variantti": "kmh-ms",
+      "syote": {
+        "v": "85.3"
+      },
+      "vastaus": "23.7"
+    },
+    {
+      "variantti": "kmh-ms",
+      "syote": {
+        "v": "137"
+      },
+      "vastaus": "38.1"
+    },
+    {
+      "variantti": "kmh-ms",
+      "syote": {
+        "v": "250"
+      },
+      "vastaus": "69.4"
+    },
+    {
+      "variantti": "ms-kmh",
+      "syote": {
+        "v": "1.00"
+      },
+      "vastaus": "3.60"
+    },
+    {
+      "variantti": "ms-kmh",
+      "syote": {
+        "v": "5.55"
+      },
+      "vastaus": "20.0"
+    },
+    {
+      "variantti": "ms-kmh",
+      "syote": {
+        "v": "12.3"
+      },
+      "vastaus": "44.3"
+    },
+    {
+      "variantti": "ms-kmh",
+      "syote": {
+        "v": "20.0"
+      },
+      "vastaus": "72.0"
+    },
+    {
+      "variantti": "ms-kmh",
+      "syote": {
+        "v": "80.0"
+      },
+      "vastaus": "288"
+    },
+    {
+      "variantti": "cm2-m2",
+      "syote": {
+        "A": "10.0"
+      },
+      "vastaus": "0.00100"
+    },
+    {
+      "variantti": "cm2-m2",
+      "syote": {
+        "A": "25.0"
+      },
+      "vastaus": "0.00250"
+    },
+    {
+      "variantti": "cm2-m2",
+      "syote": {
+        "A": "123"
+      },
+      "vastaus": "0.0123"
+    },
+    {
+      "variantti": "cm2-m2",
+      "syote": {
+        "A": "999"
+      },
+      "vastaus": "0.0999"
+    },
+    {
+      "variantti": "gcm3-kgm3",
+      "syote": {
+        "r": "1.000"
+      },
+      "vastaus": "1000"
+    },
+    {
+      "variantti": "gcm3-kgm3",
+      "syote": {
+        "r": "1.234"
+      },
+      "vastaus": "1234"
+    },
+    {
+      "variantti": "gcm3-kgm3",
+      "syote": {
+        "r": "2.700"
+      },
+      "vastaus": "2700"
+    },
+    {
+      "variantti": "gcm3-kgm3",
+      "syote": {
+        "r": "9.999"
+      },
+      "vastaus": "9999"
+    },
+    {
+      "variantti": "min-s",
+      "syote": {
+        "t": "1.00"
+      },
+      "vastaus": "60.0"
+    },
+    {
+      "variantti": "min-s",
+      "syote": {
+        "t": "1.50"
+      },
+      "vastaus": "90.0"
+    },
+    {
+      "variantti": "min-s",
+      "syote": {
+        "t": "3.17"
+      },
+      "vastaus": "190"
+    },
+    {
+      "variantti": "min-s",
+      "syote": {
+        "t": "12.5"
+      },
+      "vastaus": "750"
+    },
+    {
+      "variantti": "min-s",
+      "syote": {
+        "t": "16.0"
+      },
+      "vastaus": "960"
+    },
+    {
+      "variantti": "cm3-l",
+      "syote": {
+        "V": "10.0"
+      },
+      "vastaus": "0.0100"
+    },
+    {
+      "variantti": "cm3-l",
+      "syote": {
+        "V": "250"
+      },
+      "vastaus": "0.250"
+    },
+    {
+      "variantti": "cm3-l",
+      "syote": {
+        "V": "473"
+      },
+      "vastaus": "0.473"
+    },
+    {
+      "variantti": "cm3-l",
+      "syote": {
+        "V": "999"
+      },
+      "vastaus": "0.999"
+    }
+  ]
+}
