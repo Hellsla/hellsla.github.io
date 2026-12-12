@@ -1,18 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b47b4158590a4b00
+CONTENT-HASH: b9019660db0b94f1
 
 ## Blocking
-None.
+None. (Kierroksen 1 raportissa ei ollut Blocking-kohtia; kierros 2 ei löytänyt uusia.)
 
 ## Polish
-- Järkevyys-rivi (W/s ≈ F) on kehäpäätelmä: se vain peruu kertolaskun eikä opeta suuruusluokkaa (esim. 1 N·1 m = 1 J, tai kassin nosto pöydälle on joulen kymmenesosia). Suuruusluokkavertailu opettaisi enemmän.
-- tyo-cm / karry: "voimalla N matka cm" puuttuu verbi ("ja liikkuu matkan").
-- fi-easy: otsikko "Onko järkevä?." (kaksi välimerkkiä); muuten rivit kuten fi.
+- Järkevyys-rivi palauttaa usein annetun arvon (kehäpäätelmä); suuruusluokkavertailu opettaisi enemmän.
+- fi-easy: otsikko "Onko järkevä?" on korjattu (yksi välimerkki), \text{cm}^{3} ja "watteina" korjattu mekaanisesti.
 
 ## Checked
-- Yksi taito (W = Fs, voima ja liike samansuuntaiset): kaikki kuusi kontekstia sanovat "voima on liikkeen suuntainen", joten kulmaa ei tarvitse arvata; tilanteet vaihtelevat (työntö, veto, nosto), taito ei.
-- m- ja cm-variantit: cm lisää vain yhden muunnoksen; ratkaisu näyttää muunnoksen omalla rivillään ennen sijoitusta.
-- Palaute: tyo-jaettu ja tyo-summa nimeävät virheen ("ei ole työ") ja antavat kaavan, eivät vastausta; cm-virheet (ei muunnosta, kerrottu, kerroin 10) nimeävät tarkan lipsahduksen.
-- Ratkaisun 7 askelta (annettu, periaate, kaava, muunnokset, sijoitus, vastaus, järkevyys) ovat samat kaikissa; sn-lause selittää merkitsevät numerot.
-- Lukualueet uskottavat (kelkka 15-60 N / 10-40 m, köysi 50-300 N / 1,5-3 m, kassi 20-80 N / 40-95 cm); vastaus <1000 J.
-- Packet: 300 riviä/variantti, ei monitulkintaisia vastauksia (pudotettu 7635).
+- Yksi taito (W = Fs); m- ja cm-variantti, cm lisää vain yhden muunnoksen. Uusi otos: F 15-300 N, s 1,5-40 m, vastaus 0,8-999 J, uskottavat.
+- Uudelleenlasketut muuttujat ja pudotussyyt: ei monitulkintaisia vastauksia jäljellä, virheet erottuvat oikeasta.
+- Pohjia ei ole muutettu pedagogisesti; askelrakenne ja palaute ennallaan.
