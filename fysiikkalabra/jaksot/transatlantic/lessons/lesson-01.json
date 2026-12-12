@@ -30,7 +30,7 @@
     {
       "type": "kappale",
       "id": "question-2",
-      "text": "Today you start the Space Camp. You explore a timeline of space exploration, find out what you will do in the course, write a short introduction for your partners in the United States and choose a challenge that science and technology could help solve. The lesson takes $75\\,\\text{min}$: $25\\,\\text{min}$ of input (this part of the page), then $35\\,\\text{min}$ of work and $15\\,\\text{min}$ of wrap-up. The work is in the second part of this lesson page, under “Today’s activities, part 2”. The exercises at the end are for homework or extra time; they are not part of the $75\\,\\text{min}$."
+      "text": "Today you start the Space Camp. You explore a timeline of space exploration, find out what you will do in the course, write a short introduction for your partners in the United States (a partner school is not yet confirmed; your teacher tells you who reads it) and choose a challenge that science and technology could help solve. The lesson takes $75\\,\\text{min}$: $25\\,\\text{min}$ of input (this part of the page), then $35\\,\\text{min}$ of work and $15\\,\\text{min}$ of wrap-up. The work is in the second part of this lesson page, under “Today’s activities, part 2”. The exercises at the end are for homework or extra time; they are not part of the $75\\,\\text{min}$."
     },
     {
       "type": "lista",
@@ -257,7 +257,7 @@
       "id": "course",
       "title": "What you do in this course",
       "text": [
-        "You pick a real problem from space technology and take it from a question to a working prototype or simulation. You work in teams with students in the United States, swap data and feedback, and pitch your idea in English as if it were a company.",
+        "You pick a real problem from space technology and take it from a question to a working prototype or simulation. If a partner school is confirmed, you work in teams with students in the United States and swap data and feedback; if not, your teacher tells you how teams and feedback work instead. You pitch your idea in English as if it were a company.",
         "Three more things belong to the course: the Book Club (one book about space, engineering or the future), a shared English science and science fiction magazine, and the pitch at the end."
       ]
     },
@@ -373,7 +373,7 @@
       "id": "intro",
       "title": "Write your personal introduction",
       "text": [
-        "Write three to five sentences for your partners in the United States. Say what you are interested in, one thing you would like to learn or build, and one thing you want to know about them.",
+        "Write three to five sentences for your partners in the United States. If there is no partner school yet, your teacher tells you who reads them. Say what you are interested in, one thing you would like to learn or build, and one thing you want to know about them.",
         "Write in your notebook. Nothing on this page saves or sends what you write. Your teacher tells you how the introductions reach your partners: a text, or a short recorded video."
       ]
     },
@@ -675,7 +675,7 @@
       "id": "project",
       "title": "How this lesson feeds your project",
       "text": [
-        "Your challenge and your question are the first seed of your Mission Project. In Lesson 2 you test how insulation keeps a habitat warm, which seeds Mission A. Your introduction goes to your partners, and your Personal Mission Profile helps you choose a mission in Lesson 6. The Book Club and the magazine start with a short look today and get their own lessons later."
+        "Your challenge and your question are the first seed of your Mission Project. In Lesson 2 you test how insulation keeps a habitat warm, which seeds Mission A. Your introduction goes to your partners (or to the reader your teacher names), and your Personal Mission Profile helps you choose a mission in Lesson 6. The Book Club and the magazine start with a short look today and get their own lessons later."
       ]
     },
     {
