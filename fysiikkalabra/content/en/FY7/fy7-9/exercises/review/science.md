@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: c3c339d993a50fe0
+CONTENT-HASH: 8885f1c6db4750a6
 SCOPE: delta added-exercise from 92e799ac9ec2be47 base 267855b7335a
 
 ## Blocking
@@ -15,4 +15,4 @@ SCOPE: delta added-exercise from 92e799ac9ec2be47 base 267855b7335a
 - The solution is complete: given values, principle, symbols first, mental estimate, closer calculation, rounding rule, and a real check (303–313 K gives 9.26–9.56 µm, the same decade; consistent with thermal cameras).
 - answers.py: `ref`, `lo`, `hi` and the asserts implement the same physics and reproduce my values.
 - Consistent with L1-03 (307 K gives 9.44 µm).
-- Hash the same at start and end.
+- The hash changed during the review (c3c339d993a50fe0 → 8885f1c6db4750a6). The only change is in lessons/FY7/fy7-9/figures.py `_opt_peak` (a lesson option figure that no exercise shows), so no exercise, solution, answer or task figure changed. Hash stable at 8885f1c6db4750a6 at the end.

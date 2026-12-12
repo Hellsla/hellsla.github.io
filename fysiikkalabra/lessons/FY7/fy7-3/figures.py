@@ -330,7 +330,7 @@ def opt_wire_same():
 
 
 # Ennuste 2: B / B_keski along the axis from the centre (x = 0) to the end of the coil (x = 1, the end L/2): the same axes, a dashed
-# line at 1, and one smooth curve 1 + (e - 1) x² that ends at e (1; 0,5; 0,05; 1,4).
+# line at 1, and one smooth curve 1 + (e - 1) g(x), g the shape of the model coil's own field (flat in the middle, bending near the end), that ends at e (1; 0,5; 0,05; 1,4).
 def _opt_axis(fid, label, e):
     f = Fig(fid, 250, label, width=300, size=22)
     ax = Axes(f, (56, 206), (232, 40), (0, 1), (0, 1.5), [1], [1], "x", r"B/B_\text{keski}", grid=False,
@@ -338,7 +338,10 @@ def _opt_axis(fid, label, e):
     f.tex(46, 206, "0", "end")
     f.tex(56, 232, r"\text{keski}", "middle", w=70)
     ax.line([(0, 1), (1, 1)], MUTED, 2, "7 6")
-    ax.curve(lambda x: 1 + (e - 1) * x * x, 0, 1, COLD, 4)
+    def b(z):                                              # the model coil of the lesson: L = 20 cm, R = 2 cm, z in units of L/2 (0,1 m)
+        a_, R_ = 0.1, 0.02
+        return ((a_ + z * a_) / math.hypot(R_, a_ + z * a_) + (a_ - z * a_) / math.hypot(R_, a_ - z * a_)) / (2 * a_ / math.hypot(R_, a_))
+    ax.curve(lambda x: 1 + (e - 1) * (1 - b(x)) / (1 - b(1)), 0, 1, COLD, 4)
     return f.svg()
 
 
@@ -351,15 +354,15 @@ def opt_axis_flat():
 
 
 def opt_axis_half():
-    return _opt_axis("fy73-opt-half", _AXIS + "laskee tasaisesti arvoon 0,5 käämin päässä.", 0.5)
+    return _opt_axis("fy73-opt-half", _AXIS + "pysyy keskellä lähes tasaisena ja laskee käämin päässä arvoon 0,5.", 0.5)
 
 
 def opt_axis_zero():
-    return _opt_axis("fy73-opt-zero", _AXIS + "laskee tasaisesti lähes nollaan käämin päässä.", 0.05)
+    return _opt_axis("fy73-opt-zero", _AXIS + "pysyy keskellä lähes tasaisena ja laskee käämin päässä lähes nollaan.", 0.05)
 
 
 def opt_axis_up():
-    return _opt_axis("fy73-opt-up", _AXIS + "kasvaa tasaisesti arvoon noin 1,4 käämin päässä.", 1.4)
+    return _opt_axis("fy73-opt-up", _AXIS + "pysyy keskellä lähes tasaisena ja kasvaa käämin päässä arvoon noin 1,4.", 1.4)
 
 
 FIGURES = {"opt-wire-ccw": opt_wire_ccw, "opt-wire-cw": opt_wire_cw, "opt-wire-out": opt_wire_out, "opt-wire-same": opt_wire_same, "opt-axis-flat": opt_axis_flat, "opt-axis-half": opt_axis_half, "opt-axis-zero": opt_axis_zero, "opt-axis-up": opt_axis_up,

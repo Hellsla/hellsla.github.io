@@ -270,13 +270,13 @@ def _shape(lam, p, h=1.0):
 
 def _opt_peak(fid, label, peak, h=1.6):
     f = Fig(fid, 270, label, width=300)
-    ax = Axes(f, (50, 232), (240, 52), x=(0, 8), y=(0, 1.9), xticks=[L0], yticks=[], xlabel=r"\lambda",
+    ax = Axes(f, (50, 232), (240, 52), x=(0, 8), y=(0, 2.6), xticks=[L0], yticks=[], xlabel=r"\lambda",
               ylabel=r"I", xfmt=lambda v: r"\lambda_0", grid=True)
     ax.curve(lambda l: _shape(l, L0), 0.05, 8, MUTED, 3, steps=160, dash="9 6")
     f.line(ax.X(peak), ax.Y(0), ax.X(peak), ax.Y(h), INK, 3.5)
     f.circle(ax.X(peak), ax.Y(h), 7, INK)
     for i, (dash, col, t) in enumerate(((None, INK, r"6000\,\text{K}"), ("9 6", MUTED, r"3000\,\text{K}"))):
-        y = ax.Y(1.75 - 0.3 * i)
+        y = ax.Y(2.4 - 0.34 * i)
         f.line(ax.X(4.9), y, ax.X(5.9), y, col, 3.5 if i == 0 else 3, dash)
         f.tex(ax.X(6.1), y, t, "start", col)
     return f.svg()
