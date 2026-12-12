@@ -302,10 +302,62 @@ def soap_curve():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "reflections": reflections, "phase": phase, "bands": bands, "graph": graph, "scene": scene,
+
+# --- Kuvavaihtoehdot (työjono 61.7): where the reflected wave is turned (half-wavelength shift) ---
+# Normal incidence drawn slightly tilted so the two reflections separate; layers as horizontal bands with n on the right;
+# one marker (circle with λ/2) at the reflection point(s) the option claims. Used by check-1 (air / water film / glass)
+# and by the bank task fy7-14-L1-06 (air / soap film / air); same geometry, only the layers' labels and the markers change.
+def _opt_shift(fid, label, layers, marks, fill3):
+    f = Fig(fid, 300, label, width=400, size=26)
+    yt, yb, y0, y1 = 100, 170, 20, 285
+    f.rect(12, y0, 376, yt - y0, WHITE)
+    f.rect(12, yt, 376, yb - yt, WATER_LIGHT)
+    f.rect(12, yb, 376, y1 - yb, fill3)
+    f.rect(12, y0, 376, y1 - y0, "none", RULE, 2)
+    f.line(12, yt, 388, yt, INK, 2); f.line(12, yb, 388, yb, INK, 2)
+    th = math.radians(22); b = math.asin(math.sin(th) / 1.33)
+    A = (100, yt); B = (A[0] + (yb - yt) * math.tan(b), yb); C = (A[0] + 2 * (yb - yt) * math.tan(b), yt)
+    up = (yt - y0) * math.tan(th)
+    ray(f, [(A[0] - up, y0), A], arrow_at=0)
+    ray(f, [A, (A[0] + up, y0)], arrow_at=0)
+    ray(f, [A, B, C, (C[0] + up, y0)], arrow_at=[0, 2])
+    for (px, py), key in ((A, "top"), (B, "bottom")):
+        if key in marks:
+            cx = px - 50
+            f.line(cx + 26, py, px, py, INK, 1.5)
+            f.circle(cx, py, 26, WHITE, INK, 2.5)
+            f.tex(cx, py, r"\tfrac{\lambda}{2}", "middle", size=20, w=40)
+    for y, t in zip((60, 135, 228), layers):
+        f.tex(392, y, t, "end")
+    return f.svg()
+
+
+_SHIFT = "Kuva: kolme vaakasuoraa kerrosta ja valonsäde, joka tulee ylhäältä hieman vinosti ja heijastuu kerrosten rajapinnoista. Taitekertoimet on merkitty oikealle. Vaihtoehto: "
+_AWG = (r"\text{ilma},\ n = 1{,}00", r"\text{vesi},\ n = 1{,}33", r"\text{lasi},\ n = 1{,}52")
+_AFA = (r"\text{ilma},\ n = 1{,}00", r"\text{kalvo},\ n = 1{,}33", r"\text{ilma},\ n = 1{,}00")
+_MARK = {"both": "puolen aallonpituuden siirtymän merkki on molemmissa heijastuskohdissa, ylä- ja alapinnalla.",
+         "top": "puolen aallonpituuden siirtymän merkki on vain yläpinnan heijastuskohdassa.",
+         "bottom": "puolen aallonpituuden siirtymän merkki on vain alapinnan heijastuskohdassa.",
+         "none": "puolen aallonpituuden siirtymän merkkiä ei ole kummassakaan heijastuskohdassa."}
+_MARKS = {"both": ("top", "bottom"), "top": ("top",), "bottom": ("bottom",), "none": ()}
+
+
+def _shift(prefix, tag, key, layers, fill3):
+    return _opt_shift(f"fy714-{prefix}-{tag}", _SHIFT + _MARK[key], layers, _MARKS[key], fill3)
+
+
+FIGURES = {"opt-both": lambda: _shift("opt", "both", "both", _AWG, GLASS), "opt-top": lambda: _shift("opt", "top", "top", _AWG, GLASS), "opt-bottom": lambda: _shift("opt", "bottom", "bottom", _AWG, GLASS), "opt-none": lambda: _shift("opt", "none", "none", _AWG, GLASS), "pick-both": lambda: _shift("pick", "both", "both", _AFA, WHITE), "pick-low": lambda: _shift("pick", "low", "bottom", _AFA, WHITE), "pick-up": lambda: _shift("pick", "up", "top", _AFA, WHITE), "pick-none": lambda: _shift("pick", "none", "none", _AFA, WHITE), "hero": hero, "reflections": reflections, "phase": phase, "bands": bands, "graph": graph, "scene": scene,
            "coating-curve": coating_curve, "soap-curve": soap_curve}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "opt-both": "safe: one option of check-1 (a shift at both reflections), no verdict",
+    "opt-top": "safe: one option of check-1 (a shift only at the air-water surface), no verdict",
+    "opt-bottom": "safe: one option of check-1 (a shift only at the water-glass surface), no verdict",
+    "opt-none": "safe: one option of check-1 (a shift at neither), no verdict",
+    "pick-both": "safe: one option of task fy7-14-L1-06 (both surfaces), no verdict",
+    "pick-low": "safe: one option of task fy7-14-L1-06 (only the lower surface), no verdict",
+    "pick-up": "safe: one option of task fy7-14-L1-06 (only the upper surface), no verdict",
+    "pick-none": "safe: one option of task fy7-14-L1-06 (neither surface), no verdict",
     "reflections": "reveals: a soap film reflects at both surfaces, a half-wavelength shift only at the top one, extra path 2d",
     "phase": "reveals: a very thin soap film is dark (the waves cancel) and a film with 2nd = λ/2 reflects strongly",
     "bands": "reveals: the computed colours of a soap film (n = 1,33) for 0–1000 nm, black at 0, purple near 200 nm",

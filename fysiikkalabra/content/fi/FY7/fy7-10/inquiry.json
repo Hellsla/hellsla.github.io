@@ -45,6 +45,7 @@
       "id": "ennuste-1",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Ennuste 1: säde veteen",
       "prompt": "Laserin säde tulee ilmasta vedenpintaan niin, että tulokulma normaalista mitattuna on $40^\\circ$. Miten säde jatkaa vedessä?",
       "justify": true,
@@ -55,16 +56,24 @@
       "choices": [
         {
           "text": "Se taittuu kohti normaalia: taitekulma on pienempi kuin $40^\\circ$.",
+          "figure": "fy7-10/opt-ray-toward",
           "correct": true,
           "feedback": "Mallin arvot tukevat tätä: tulokulmalla $40^\\circ$ taitekulma on $28{,}9^\\circ$. Valo hidastuu vedessä, ja hidastuessaan se kääntyy lähemmäs normaalia. Vain kohtisuoraan tuleva säde, $\\alpha_1 = 0^\\circ$, ei muuta suuntaansa."
         },
         {
           "text": "Se jatkaa suoraan, koska vesi on läpinäkyvää ja valo menee sen läpi.",
+          "figure": "fy7-10/opt-ray-straight",
           "feedback": "Mallin arvot kumoavat tämän: tulokulmalla $40^\\circ$ taitekulma on $28{,}9^\\circ$. Läpinäkyvyys tarkoittaa, että valo pääsee aineen läpi, mutta rajapinnassa valon nopeus muuttuu, ja vinosti tuleva säde muuttaa suuntaansa."
         },
         {
           "text": "Se taittuu normaalista poispäin: taitekulma on suurempi kuin $40^\\circ$.",
+          "figure": "fy7-10/opt-ray-away",
           "feedback": "Mallin arvot kumoavat tämän: taitekulma on $28{,}9^\\circ$. Normaalista poispäin valo taittuu, kun se siirtyy optisesti harvempaan aineeseen, esimerkiksi vedestä ilmaan. Ilmasta veteen valo hidastuu ja taittuu kohti normaalia."
+        },
+        {
+          "text": "Se heijastuu pinnasta takaisin ilmaan eikä mene veteen.",
+          "figure": "fy7-10/opt-ray-reflect",
+          "feedback": "Osa valosta todella heijastuu, ja heijastuskulma on yhtä suuri kuin tulokulma, mutta suurin osa valosta menee veteen. Ilmasta veteen tuleva säde ei voi heijastua kokonaan, koska kokonaisheijastus on mahdollinen vain optisesti tiheämmästä aineesta harvempaan. Ennustetta testataan seuraavassa vaiheessa."
         }
       ]
     },

@@ -281,11 +281,101 @@ def hero():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "wire-field": wire_field, "coil-field": coil_field, "electromagnet": electromagnet,
+# --- Kuvavaihtoehdot (työjono 61.7): Tarkistus 1 (four compasses around a vertical wire) and Ennuste 2 (B along a coil's axis) ---
+def _compass(f, cx, cy, ang, r=22):
+    """A compass: a white dial and a needle; the N half is the pointed, light red half (shape and colour), the S half the blunt light blue one.
+    ang: the N end's direction on the drawing in radians, counterclockwise from the right."""
+    f.circle(cx, cy, r, WHITE, INK, 2)
+    ux, uy = math.cos(ang), -math.sin(ang)
+    nx, ny = -uy, ux
+    L, w = r - 3, 5
+    f.path(f"M{n(cx + ux * L)},{n(cy + uy * L)} L{n(cx + nx * w)},{n(cy + ny * w)} L{n(cx - nx * w)},{n(cy - ny * w)} Z", NPOLE, INK, 1.3)
+    f.path(f"M{n(cx + nx * w)},{n(cy + ny * w)} L{n(cx - ux * L + nx * w)},{n(cy - uy * L + ny * w)} "
+           f"L{n(cx - ux * L - nx * w)},{n(cy - uy * L - ny * w)} L{n(cx - nx * w)},{n(cy - ny * w)} Z", SPOLE, INK, 1.3)
+    f.circle(cx, cy, 2.4, INK)
+
+
+def _opt_wire(fid, label, kind):
+    f = Fig(fid, 250, label, width=300)
+    cx, cy, R = 160, 130, 84
+    f.circle(cx, cy, R, "none", RULE_LIGHT, 2.5)
+    dot_out(f, cx, cy, 13)
+    f.arrow(30, 70, 30, 22, MUTED, 3, 13)
+    f.tex(44, 34, r"\text{pohjoinen}", "start", MUTED, 22, w=120)
+    for phi in (0, 90, 180, 270):                         # E, N, W, S (counterclockwise from the east)
+        a = math.radians(phi)
+        ang = {"ccw": a + math.pi / 2, "cw": a - math.pi / 2, "out": a, "same": math.pi / 2}[kind]
+        _compass(f, cx + R * math.cos(a), cy - R * math.sin(a), ang, 21)
+    return f.svg()
+
+
+_WIRE = ("Vaihtoehto: pöytä ylhäältä nähtynä, pohjoinen ylhäällä. Keskellä on pystysuora johdin, jossa virta tulee paperista ulos (piste ympyrässä). "
+         "Johtimen ympärillä ohuella ympyrällä on neljä kompassia, itä-, pohjois-, länsi- ja eteläpuolella. Kompassien kärkiset pohjoispäät ")
+
+
+def opt_wire_ccw():
+    return _opt_wire("fy73-opt-ccw", _WIRE + "osoittavat ympyrän tangentin suuntaan vastapäivään kiertäen.", "ccw")
+
+
+def opt_wire_cw():
+    return _opt_wire("fy73-opt-cw", _WIRE + "osoittavat ympyrän tangentin suuntaan myötäpäivään kiertäen.", "cw")
+
+
+def opt_wire_out():
+    return _opt_wire("fy73-opt-out", _WIRE + "osoittavat suoraan johtimesta poispäin.", "out")
+
+
+def opt_wire_same():
+    return _opt_wire("fy73-opt-same", _WIRE + "osoittavat kaikki samaan suuntaan, pohjoiseen ylös.", "same")
+
+
+# Ennuste 2: B / B_keski along the axis from the centre (x = 0) to the end of the coil (x = 1, the end L/2): the same axes, a dashed
+# line at 1, and one smooth curve 1 + (e - 1) x² that ends at e (1; 0,5; 0,05; 1,4).
+def _opt_axis(fid, label, e):
+    f = Fig(fid, 250, label, width=300, size=22)
+    ax = Axes(f, (56, 206), (232, 40), (0, 1), (0, 1.5), [1], [1], "x", r"B/B_\text{keski}", grid=False,
+              xfmt=lambda v: r"\text{pää}", origin_label=False)
+    f.tex(46, 206, "0", "end")
+    f.tex(56, 232, r"\text{keski}", "middle", w=70)
+    ax.line([(0, 1), (1, 1)], MUTED, 2, "7 6")
+    ax.curve(lambda x: 1 + (e - 1) * x * x, 0, 1, COLD, 4)
+    return f.svg()
+
+
+_AXIS = ("Vaihtoehto: kuvaaja, jossa vaaka-akselilla on paikka x käämin akselilla keskeltä (keski) käämin päähän (pää) ja pystyakselilla "
+         "magneettivuon tiheys suhteessa keskikohdan arvoon. Katkoviiva on arvossa 1, keskikohdan arvossa. Käyrä ")
+
+
+def opt_axis_flat():
+    return _opt_axis("fy73-opt-flat", _AXIS + "pysyy koko matkan arvossa 1.", 1.0)
+
+
+def opt_axis_half():
+    return _opt_axis("fy73-opt-half", _AXIS + "laskee tasaisesti arvoon 0,5 käämin päässä.", 0.5)
+
+
+def opt_axis_zero():
+    return _opt_axis("fy73-opt-zero", _AXIS + "laskee tasaisesti lähes nollaan käämin päässä.", 0.05)
+
+
+def opt_axis_up():
+    return _opt_axis("fy73-opt-up", _AXIS + "kasvaa tasaisesti arvoon noin 1,4 käämin päässä.", 1.4)
+
+
+FIGURES = {"opt-wire-ccw": opt_wire_ccw, "opt-wire-cw": opt_wire_cw, "opt-wire-out": opt_wire_out, "opt-wire-same": opt_wire_same, "opt-axis-flat": opt_axis_flat, "opt-axis-half": opt_axis_half, "opt-axis-zero": opt_axis_zero, "opt-axis-up": opt_axis_up,
+           "hero": hero, "wire-field": wire_field, "coil-field": coil_field, "electromagnet": electromagnet,
            "wire-graph": wire_graph, "coil-dims": coil_dims, "coil-fit": coil_fit,
            "wire-graph-task": wire_graph_task}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "opt-wire-ccw": "safe: one option of Tarkistus 1 (needles tangent counterclockwise), no verdict",
+    "opt-wire-cw": "safe: one option of Tarkistus 1 (needles tangent clockwise), no verdict",
+    "opt-wire-out": "safe: one option of Tarkistus 1 (needles radially outward), no verdict",
+    "opt-wire-same": "safe: one option of Tarkistus 1 (needles all pointing north), no verdict",
+    "opt-axis-flat": "safe: one option of Ennuste 2 (B at the end of the coil: equal), no verdict",
+    "opt-axis-half": "safe: one option of Ennuste 2 (B at the end of the coil: about half), no verdict",
+    "opt-axis-zero": "safe: one option of Ennuste 2 (B at the end of the coil: nearly zero), no verdict",
+    "opt-axis-up": "safe: one option of Ennuste 2 (B at the end of the coil: larger), no verdict",
     "wire-field": "reveals: the field circles and their direction around a wire (right-hand rule)",
     "coil-field": "reveals: the coil's field inside and outside, which end is N",
     "electromagnet": "reveals: an electromagnet holds iron only while the current flows",

@@ -251,10 +251,65 @@ def hero():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "wave": wave, "antenna": antenna, "spectrum": spectrum, "curves": curves,
+# Ennuste 1 (peak when T doubles): the black-body shape in wavelength (Planck, peak value 1 at the peak wavelength p) with the
+# original curve (peak at lambda_0 = 3) dashed grey in every picture and the option's claim solid: the peak at p with the same shape
+# squeezed or stretched in x, or at lambda_0 with a taller curve. Heights are not to scale (the caption says so).
+L0, CPK = 3.0, 4.965114231744276
+
+
+def _shape(lam, p, h=1.0):
+    """Planck's law in wavelength scaled to the peak wavelength p and the peak height h."""
+    if lam <= 0:
+        return 0.0
+    x = CPK * p / lam
+    if x > 700:
+        return 0.0
+    g = lambda u: (1 / u) ** 5 / math.expm1(CPK / u)
+    return h * (p / lam) ** 5 / math.expm1(x) / g(1.0)
+
+
+def _opt_peak(fid, label, peak, h=1.0):
+    f = Fig(fid, 270, label, width=300)
+    ax = Axes(f, (50, 232), (240, 52), x=(0, 8), y=(0, 1.9), xticks=[L0], yticks=[], xlabel=r"\lambda",
+              ylabel=r"I", xfmt=lambda v: r"\lambda_0", grid=True)
+    ax.curve(lambda l: _shape(l, L0), 0.05, 8, MUTED, 3, steps=160, dash="9 6")
+    ax.curve(lambda l: _shape(l, peak, h), 0.05, 8, INK, 3.5, steps=160)
+    for i, (dash, col, t) in enumerate(((None, INK, r"6000\,\text{K}"), ("9 6", MUTED, r"3000\,\text{K}"))):
+        y = ax.Y(1.75 - 0.3 * i)
+        f.line(ax.X(4.9), y, ax.X(5.9), y, col, 3.5 if i == 0 else 3, dash)
+        f.tex(ax.X(6.1), y, t, "start", col)
+    return f.svg()
+
+
+PK9 = ("Mustan kappaleen säteilyn spektri: vaaka-akselilla aallonpituus lambda, pystyakselilla säteilyn voimakkuus, "
+       "eikä korkeuksia ole piirretty mittakaavassa. Harmaa katkoviivakäyrä on alkuperäinen 3000 K:n käyrä, jonka huippu on "
+       "merkityn aallonpituuden lambda nolla kohdalla. Yhtenäinen käyrä on vaihtoehdon väite 6000 K:n käyrästä: ")
+
+
+def opt_peak_half():
+    return _opt_peak("fy79-peak-half", PK9 + "sen huippu on puolet alkuperäisestä aallonpituudesta, ja käyrä on kapeampi.", L0 / 2)
+
+
+def opt_peak_double():
+    return _opt_peak("fy79-peak-double", PK9 + "sen huippu on kaksinkertaisella aallonpituudella, ja käyrä on leveämpi.", L0 * 2)
+
+
+def opt_peak_taller():
+    return _opt_peak("fy79-peak-taller", PK9 + "sen huippu on samalla aallonpituudella kuin alkuperäisellä, mutta käyrä on korkeampi.", L0, 1.6)
+
+
+def opt_peak_quarter():
+    return _opt_peak("fy79-peak-quarter", PK9 + "sen huippu on neljäsosalla alkuperäisestä aallonpituudesta, ja käyrä on kapea.", L0 / 4)
+
+
+FIGURES = {"opt-peak-half": opt_peak_half, "opt-peak-double": opt_peak_double, "opt-peak-taller": opt_peak_taller, "opt-peak-quarter": opt_peak_quarter, "hero": hero, "wave": wave, "antenna": antenna, "spectrum": spectrum, "curves": curves,
            "spectrum-task": spectrum_task}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "opt-peak-half": "safe: one option of Ennuste 1 (peak at half the wavelength), no verdict",
+    "opt-peak-double": "safe: one option of Ennuste 1 (peak at double the wavelength), no verdict",
+    "opt-peak-taller": "safe: one option of Ennuste 1 (peak in the same place, taller curve), no verdict",
+    "opt-peak-quarter": "safe: one option of Ennuste 1 (peak at a quarter of the wavelength), no verdict",
     "wave": "reveals: E and B are perpendicular to each other and to the direction of travel, in phase",
     "antenna": "reveals: an AC current in an antenna sends out a wave whose field turns every half wavelength",
     "spectrum": "reveals: the order of the EM spectrum's bands and their wavelength limits",

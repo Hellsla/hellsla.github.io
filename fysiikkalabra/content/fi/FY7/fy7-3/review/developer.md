@@ -1,6 +1,3 @@
 VERDICT: DONE
 
-Round 2.
-- lessons/FY7/fy7-3/figures.py: electromagnet() now has a real switch in the upper lead in both panels (closed blade left, lifted blade with a visible gap right); the current arrow moved to the lower lead; aria-label rewritten to match. coil_dims(): the B label sits just above the arrow's tail (aria-label updated). Figures regenerated into lesson.md.
-- inquiry.json: hook says the needle turns almost crosswise when the wire is right above it; mittaus mistake value 0.00123 became 1233 (forgotten mT to T conversion); tarkistus-2 Järkevyys says "tasavirralla".
-- check_lesson.py fy7-3: all ok.
+Picture options for inquiry tasks tarkistus-1 and ennuste-2 (fi, en, fi-easy). Figures opt-wire-ccw/cw/out/same and opt-axis-flat/half/zero/up in lessons/FY7/fy7-3/figures.py (FIGURES, REUSE); captions in en and fi-easy figures.json. ennuste-2 curves 1+(e-1)x^2, e = 1; 0,5; 0,05; 1,4.

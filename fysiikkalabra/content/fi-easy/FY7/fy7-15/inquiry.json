@@ -76,6 +76,7 @@
       "id": "ennuste-kierto",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Ennuste 2: toinen kalvo",
       "prompt": "Ensimmäisen kalvon jälkeen valon tielle asetetaan toinen kalvo, analysaattori. Sen läpäisysuunta on aluksi sama kuin ensimmäisen. Analysaattoria kierretään vähitellen $90^\\circ$. Miten analysaattorin läpi tulevan valon intensiteetti muuttuu?",
       "justify": true,
@@ -86,19 +87,23 @@
       "choices": [
         {
           "text": "Se pienenee tasaisesti kulman mukana, ja kulmalla $90^\\circ$ valoa ei tule lainkaan.",
+          "figure": "fy7-15/opt-kierto-linear",
           "feedback": "Mallin arvot kumoavat tämän. Jos intensiteetti pienenisi tasaisesti, kulmalla $30^\\circ$ jäljellä olisi kaksi kolmasosaa eli $33{,}3\\,\\%$ lampun valosta. Malli antaa kuitenkin $37{,}5\\,\\%$. Aluksi intensiteetti pienenee hitaasti ja vasta sitten nopeasti. Kulmalla $60^\\circ$ jäljellä on $12{,}5\\,\\%$."
         },
         {
           "text": "Se pienenee aluksi hitaasti ja sitten nopeammin, ja kulmalla $90^\\circ$ valoa ei tule lainkaan.",
+          "figure": "fy7-15/opt-kierto-cos2",
           "correct": true,
           "feedback": "Mallin arvot tukevat tätä. Lampun valosta tulee läpi $50{,}0\\,\\%$ kulmalla $0^\\circ$, $46{,}7\\,\\%$ kulmalla $15^\\circ$, $37{,}5\\,\\%$ kulmalla $30^\\circ$, $12{,}5\\,\\%$ kulmalla $60^\\circ$ ja $0\\,\\%$ kulmalla $90^\\circ$. Ristissä olevien kalvojen läpi ei pääse valoa."
         },
         {
           "text": "Se ei muutu, koska ensimmäisen kalvon läpi päässyt valo pääsee myös toisen läpi.",
+          "figure": "fy7-15/opt-kierto-const",
           "feedback": "Mallin arvot kumoavat tämän. Kulmalla $60^\\circ$ läpi tulee enää $12{,}5\\,\\%$, ja kulmalla $90^\\circ$ ei mitään. Ensimmäisen kalvon jälkeen valo on polarisoitunutta, joten toisen kalvon asennolla on väliä."
         },
         {
           "text": "Se pienenee heti puoleen, kun kalvoa kierretään, ja pysyy sitten samana.",
+          "figure": "fy7-15/opt-kierto-step",
           "feedback": "Mallin arvot kumoavat tämän. Intensiteetti muuttuu koko ajan kulman mukana: se on $37{,}5\\,\\%$ kulmalla $30^\\circ$ ja nolla kulmalla $90^\\circ$. Puolittuminen tapahtuu vain ensimmäisessä kalvossa, johon tulee polarisoimatonta valoa."
         }
       ]

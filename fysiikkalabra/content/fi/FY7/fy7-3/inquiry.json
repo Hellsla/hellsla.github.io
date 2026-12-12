@@ -76,6 +76,7 @@
       "id": "ennuste-2",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Ennuste 2: käämin pää",
       "justify": true,
       "reveal": {
@@ -86,19 +87,23 @@
       "choices": [
         {
           "text": "Yhtä suuri, koska käämin sisällä kenttä on homogeeninen aivan päihin asti.",
+          "figure": "fy7-3/opt-axis-flat",
           "feedback": "Mallin arvot kumoavat tämän: keskellä $B = 2{,}46\\,\\text{mT}$, päässä vain $1{,}25\\,\\text{mT}$. Kenttä on lähes homogeeninen keskiosassa, mutta päässä toisella puolella ei ole enää kierroksia, ja kenttäviivat levenevät."
         },
         {
           "text": "Noin puolet keskikohdan arvosta, koska kierroksia on enää vain toisella puolella.",
+          "figure": "fy7-3/opt-axis-half",
           "correct": true,
           "feedback": "Mallin arvot tukevat tätä: keskellä $B = 2{,}46\\,\\text{mT}$ ja päässä $1{,}25\\,\\text{mT}$, noin puolet. Keskellä kierroksia on kummallakin puolella, päässä vain toisella."
         },
         {
           "text": "Lähes nolla, koska käämin pää on jo käämin ulkopuolella.",
+          "figure": "fy7-3/opt-axis-zero",
           "feedback": "Mallin arvot kumoavat tämän: päässä $B = 1{,}25\\,\\text{mT}$, noin puolet keskikohdan arvosta $2{,}46\\,\\text{mT}$. Kenttä heikkenee nopeasti vasta käämin ulkopuolella: $2\\,\\text{cm}$ pään ulkopuolella se on enää noin $0{,}36\\,\\text{mT}$."
         },
         {
           "text": "Suurempi kuin keskellä, koska napojen kohdalla kenttäviivat ovat tiheimmillään.",
+          "figure": "fy7-3/opt-axis-up",
           "feedback": "Mallin arvot kumoavat tämän: päässä $B = 1{,}25\\,\\text{mT}$ on pienempi kuin keskellä $2{,}46\\,\\text{mT}$. Käämin päässä kenttäviivat eivät tihene vaan levenevät, kun ne kääntyvät ulkopuolelle."
         }
       ]
@@ -387,24 +392,29 @@
       "id": "tarkistus-1",
       "stage": "tarkista",
       "type": "choice",
+      "layout": "figures",
       "title": "1. Kentän suunta",
       "prompt": "Pystysuora johdin kulkee pöytälevyn läpi, ja siinä kulkee voimakas virta ylöspäin. Johtimen ympärille pöydälle asetetaan neljä kompassia, yksi kuhunkin ilmansuuntaan. Johtimen kenttä on paljon Maan kenttää voimakkaampi. Miten kompassien neulat asettuvat ylhäältä katsottuna?",
       "choices": [
         {
           "text": "Ne asettuvat johdinta kiertävän ympyrän tangentin suuntaan, ja pohjoispäät kiertävät vastapäivään.",
+          "figure": "fy7-3/opt-wire-ccw",
           "correct": true,
           "feedback": "Oikein. Kenttäviivat ovat johdinta kiertäviä ympyröitä. Oikean käden peukalo ylöspäin virran suuntaan, ja sormet kiertävät ylhäältä katsottuna vastapäivään."
         },
         {
           "text": "Ne asettuvat johdinta kiertävän ympyrän tangentin suuntaan, ja pohjoispäät kiertävät myötäpäivään.",
+          "figure": "fy7-3/opt-wire-cw",
           "feedback": "Kenttä kiertää johdinta, mutta suunta on väärä. Laita oikean käden peukalo ylöspäin virran suuntaan: ylhäältä katsottuna sormet kiertävät vastapäivään. Myötäpäivään kenttä kiertäisi, jos virta kulkisi alaspäin."
         },
         {
           "text": "Ne osoittavat suoraan johtimesta poispäin, kuten sähkökentän kenttäviivat varatusta johtimesta.",
+          "figure": "fy7-3/opt-wire-out",
           "feedback": "Virtajohtimen magneettikentän kenttäviivat eivät lähde johtimesta, vaan ne ovat suljettuja ympyröitä johtimen ympärillä. Siksi neulat asettuvat poikittain säteeseen nähden."
         },
         {
           "text": "Ne osoittavat kaikki samaan suuntaan, koska johtimen kenttä on homogeeninen kuten käämin sisällä.",
+          "figure": "fy7-3/opt-wire-same",
           "feedback": "Suoran johtimen kenttä ei ole homogeeninen: sen suunta kiertää johdinta ja suuruus pienenee etäisyyden kasvaessa. Homogeeninen kenttä on pitkän käämin sisällä."
         }
       ]

@@ -371,24 +371,29 @@
       "id": "check-1",
       "stage": "tarkista",
       "type": "choice",
+      "layout": "figures",
       "title": "1. Concept: inverting reflections",
       "prompt": "A thin film of water ($n = 1.33$) lies on a glass plate ($n = 1.52$), and light arrives from air at normal incidence on the film. At which reflections is the reflected wave inverted?",
       "choices": [
         {
           "text": "At both: from air to water and from water to glass.",
+          "figure": "fy7-14/opt-both",
           "correct": true,
           "feedback": "Correct. At both reflections the material beyond the interface has a higher refractive index ($1.00 \\to 1.33 \\to 1.52$). The inversions cancel each other, so the conditions are the same as in an anti-reflection coating."
         },
         {
           "text": "Only at the upper surface, where light is reflected from air to water.",
+          "figure": "fy7-14/opt-top",
           "feedback": "At the upper surface the wave is inverted because the refractive index of water is greater than that of air. At the lower surface too the light is reflected at a material of higher refractive index, since $1.52$ for glass is greater than $1.33$ for water, so the wave is inverted there as well."
         },
         {
           "text": "Only at the lower surface, where light is reflected from water to glass.",
+          "figure": "fy7-14/opt-bottom",
           "feedback": "At the lower surface the wave is inverted because the refractive index of glass is greater than that of water. At the upper surface too the material beyond the interface has a higher refractive index, water $1.33$ after air $1.00$, so the wave is inverted there as well."
         },
         {
           "text": "At neither, because the water film is transparent.",
+          "figure": "fy7-14/opt-none",
           "feedback": "Transparency does not prevent reflection. The wave is inverted when the material beyond the interface has a higher refractive index, and that is the case at both surfaces here ($1.00 \\to 1.33 \\to 1.52$)."
         }
       ]
