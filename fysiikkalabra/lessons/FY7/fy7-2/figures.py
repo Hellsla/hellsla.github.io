@@ -327,7 +327,7 @@ def _opt_radius(fid, label, k):
     for i in range(8):                                   # the field marks: the same in all four, clear of every candidate orbit
         for j in range(5):
             x, y = 60 + 38 * i, 22 + 38 * j
-            if y > y0 - 12: continue
+            if y > y0 - 12 or (y < 44 and x > 200): continue
             if any(abs(math.hypot(x - (x0 + a), y - y0) - a) < 12 for a in arcs): continue
             out_mark(f, x, y, 7)
     f.line(8, y0, x0 - 7, y0, METAL_EDGE, 6)

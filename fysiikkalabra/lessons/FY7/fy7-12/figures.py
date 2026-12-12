@@ -326,8 +326,8 @@ def _fibre_panel(f, y0, label, leaks, clad):
     yc = y0 + 70; wt, wb = yc - W / 2, yc + W / 2
     f.rect(8, y0, 384, H_, WHITE, RULE, 2)
     if clad:
-        f.rect(9, wb, 382, y0 + H_ - wb - 1, GLASS)
-        f.rect(9, y0 + 1, 382, wt - y0 - 1, GLASS)
+        f.rect(xe, wb, xr - xe - 1, y0 + H_ - wb - 1, RULE_LIGHT)
+        f.rect(xe, y0 + 1, xr - xe - 1, wt - y0 - 1, RULE_LIGHT)
     f.rect(xe, wt, xr - xe - 1, W, CORE)
     f.line(xe, wt, xr - 1, wt, INK, 2.5); f.line(xe, wb, xr - 1, wb, INK, 2.5); f.line(xe, wt, xe, wb, INK, 2.5)
     f.tex(xr - 4, y0 + 17, label, "end")
