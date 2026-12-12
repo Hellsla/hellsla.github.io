@@ -24,3 +24,13 @@ Ruukkilabra: Ahjo – opettajan työkalut. Visio: Toteuta Ruukkilabraan uusi kok
 10. Tietosuoja ja tekniset rajaukset: GitHub Pages -yhteensopivuus; ei uusia taustapalveluita, tilejä, ulkopuolista analytiikkaa, henkilötietojen keskitettyä tallennusta, äänen/kamerakuvan tallennusta tai siirtoa, ulkopuolisia CDN-riippuvuuksia uusille työkaluille; tarkista kirjastojen lisenssit; päivitä tietosuojakuvaus tarvittaessa.
 11. Kehitysjärjestys (ei yhtenä PR:nä): PR 1 rakenne, etusivu, navigaatio, visuaalinen järjestelmä; PR 2 ajastin, sekuntikello, oppitunnin rytmitys; PR 3 onnenpyörä, ryhmäjako, joukkueiden pisteytys; PR 4 työpistekierto ja työskentelytilat; PR 5 luokkanäyttö ja projektorinäkymä; PR 6 QR-generaattori ja oppitunnin ohjelma; PR 7 kysymyspankki ja paikalliset äänestykset; PR 8 äänitasomittari; PR 9 paikalliset tallennukset, vienti/tuonti ja valmiit luokkanäyttöpohjat; PR 10 vastauskorttien tekninen pilotti. Jokaisen jälkeen projektin tekniset, pedagogiset ja käyttöliittymän tarkistukset; päivitä tiekartta.
 12. Onnistumisen kriteeri: opettaja voi avata Ahjon kesken oppitunnin ja ottaa työkalun käyttöön muutamassa sekunnissa ilman kirjautumista, valmistelua tai teknistä osaamista. Älä tavoittele maksimaalista ominaisuusmäärää käytettävyyden kustannuksella.
+
+## Opettajan vastaukset PR 1:n kysymyksiin (2026-12-12)
+
+Koordinaattorin välittämät, hänen mukaansa sanatarkat vastaukset (valintana, koordinaattorin kysymyksiin). Hyväksyntä on vasta, kun B 373
+on `docs/hyvaksynnat.md`:ssä `main`issa (PR #1342).
+
+- "Ahjo-etusivulla on nyt Käytössä nyt ja Tulossa. Onko rakenne ja ilme oikea?" → "Hyvä, jatketaan"
+- "PR 1b (pieni jaettu, yksin): linkki Työkalut-sivulta Ahjoon (kolme uutta tekstiä fi/en/fi-easy), CI-testin lisäys. Hyväksytäänkö?" → "Hyväksyn"
+- "Nimi Ahjo on jo Makerspace-kokonaisuus (ahjo.html). Linkitetäänkö Ahjo-työkalut siihen?" → "Linkitä molempiin suuntiin"
+- "Kehäajastin lataa Google Fontsin eli tekee ulkoisen pyynnön. Korjataanko se paikallisiin fontteihin?" → "Korjataan"
