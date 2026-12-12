@@ -1,0 +1,96 @@
+/* Ahjo – time tools: timer, stopwatch, lesson pacing (work queue 79.2). Loaded after ahjo.css; uses its tokens.
+   Big readable digits (they scale with the box, so a projector reads them from the back), buttons of at least 44 px,
+   no animation (the ring changes only when the time changes), nothing but the page's own files. */
+.tool{--btn:3.25rem}
+.tool h1{font-size:clamp(1.5rem,1.1rem + 1.2vw,2.25rem)}
+.box{margin-top:1rem;border:2px solid var(--navy);border-radius:var(--radius);background:#fff;padding:clamp(1rem,2.2vw,1.75rem)}
+.box.is-full{position:fixed;inset:0;z-index:20;border:0;border-radius:0;overflow:auto;display:flex;flex-direction:column;justify-content:center;margin:0}
+.box.is-full .setup,.box.is-full .hint,.box.is-full .editor,.box.is-full .tpl{display:none}
+.stage{display:flex;flex-direction:column;align-items:center;gap:1rem}
+.dial{position:relative;container-type:size;width:min(26rem,100%,36vh);aspect-ratio:1}
+.box.is-full .dial{width:min(92vw,68vh)}
+.dial svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+.dial .trk{fill:none;stroke:var(--pink-soft);stroke-width:5}
+.dial .arc{fill:none;stroke:var(--navy);stroke-width:7;stroke-linecap:round}
+.dial.done .arc{stroke:var(--pink-deep)}
+.dial .read{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.time{font:900 19cqw/1 var(--head);font-variant-numeric:tabular-nums;color:var(--navy);letter-spacing:-.01em}
+.flag{min-height:1.4em;font:900 7cqw/1.2 var(--head);color:var(--navy)}
+.dial.done .flag{background:var(--pink-soft);border:3px solid var(--pink-deep);border-radius:999px;padding:.1em .6em}
+.controls{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:44px;min-width:44px;padding:.5rem 1.1rem;border:2px solid var(--navy);border-radius:999px;background:#fff;color:var(--navy);font:700 1rem/1.2 var(--text);cursor:pointer;transition:background-color .15s}
+.btn:hover:not(:disabled){background:var(--pink-soft)}
+.btn[aria-pressed="true"],.btn[aria-pressed="true"]:hover:not(:disabled){background:var(--navy);color:#fff}
+.btn.primary{background:var(--navy);color:#fff}
+.btn.primary:hover:not(:disabled){background:var(--navy-deep)}
+.btn.big{min-height:var(--btn);padding:.6rem 1.6rem;font-size:1.25rem}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn svg{width:1.4rem;height:1.4rem;flex:0 0 auto}
+.check{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;font-weight:600;cursor:pointer}
+.check input{width:1.4rem;height:1.4rem;accent-color:var(--navy)}
+.setup{margin-top:1.25rem;padding-top:1rem;border-top:1px solid var(--line);display:grid;gap:1rem}
+.setup h2,.tpl h2,.editor h2{font-size:1.125rem;margin-bottom:.5rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.free{display:flex;flex-wrap:wrap;gap:.5rem;align-items:end}
+.free label,.fld label{display:flex;flex-direction:column;gap:.2rem;font-size:.9375rem;font-weight:600;color:var(--ink-2)}
+input[type=text],input[type=number]{min-height:44px;padding:.4rem .6rem;border:2px solid var(--line-strong);border-radius:10px;font:400 1rem var(--text);color:var(--ink);background:#fff;width:100%}
+input[type=number]{width:6rem}
+.hint{margin:1rem 0 0;color:var(--ink-2);font-size:.9375rem}
+kbd{font:700 .875rem var(--text);border:1.5px solid var(--line-strong);border-bottom-width:3px;border-radius:6px;padding:0 .4rem;background:var(--bg-tint)}
+.msg{min-height:1.5em;margin:0;font-weight:600;color:var(--navy)}
+.err{color:#9b1c1c}
+
+/* stopwatch */
+.sw .time{font-size:min(15cqw,12rem)}
+.sw .stage{align-items:stretch}
+.sw .face{container-type:inline-size;text-align:center;padding:1rem 0}
+.sw .face .time{font-size:15cqw}
+.sw.exp .face .time{font-size:21cqw}
+.sw.exp .btn.big{min-height:5rem;font-size:1.75rem;padding:.6rem 2.4rem}
+.laps{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.laps caption{text-align:left;font:900 1.125rem var(--head);color:var(--navy);padding-bottom:.4rem}
+.laps th,.laps td{padding:.4rem .7rem;border-bottom:1px solid var(--line);text-align:right}
+.laps th:first-child,.laps td:first-child{text-align:left}
+.laps th{font-weight:700;color:var(--ink-2)}
+.lapwrap{max-height:22rem;overflow:auto;border:1px solid var(--line);border-radius:12px;padding:.5rem .75rem}
+.stats{display:none;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:.6rem;margin:0}
+.sw.exp .stats{display:grid}
+.stats div{border:1.5px solid var(--line-strong);border-radius:12px;padding:.5rem .8rem;background:var(--bg-tint)}
+.stats dt{font-size:.875rem;color:var(--ink-2);font-weight:600}
+.stats dd{margin:0;font:900 1.5rem var(--head);color:var(--navy);font-variant-numeric:tabular-nums}
+.tip{display:none;margin:0;padding:.7rem 1rem;border-left:5px solid var(--pink);background:var(--bg-tint)}
+.sw.exp .tip{display:block}
+
+/* lesson pacing */
+.pc .time{font-size:min(19cqw,14rem)}
+.pc .stage{width:100%}
+.now-name{font:900 clamp(2rem,6vw,5rem)/1.1 var(--head);color:var(--navy);text-align:center;margin:0}
+.next,.total{margin:0;text-align:center;font-size:1.25rem;color:var(--ink)}
+.pc .face{container-type:inline-size;text-align:center}
+.pc .face .time{font-size:22cqw}
+.bar{display:flex;gap:3px;width:100%;height:1.1rem}
+.bar i{display:block;height:100%;border:2px solid var(--navy);border-radius:6px;background:#fff;position:relative;overflow:hidden}
+.bar i b{position:absolute;inset:0 auto 0 0;background:var(--navy)}
+.bar i.is-done{background:var(--navy)}
+.bar i.is-now{border-width:3px;border-color:var(--pink-deep)}
+.plist{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;width:100%}
+.plist li{display:flex;gap:.75rem;align-items:center;min-height:44px;padding:.35rem .8rem;border:1.5px solid var(--line);border-radius:12px}
+.plist li.is-now{border:3px solid var(--navy);background:var(--pink-soft);font-weight:700}
+.plist li.is-done{color:var(--ink-2)}
+.plist .st{flex:0 0 6.2rem;font-size:.875rem;font-weight:700;color:var(--ink-2)}
+.plist .nm{flex:1 1 auto}
+.plist .mi{font-variant-numeric:tabular-nums;white-space:nowrap}
+.editor ol{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.editor li{display:grid;grid-template-columns:1fr 6rem;gap:.4rem .5rem;align-items:end;padding:.5rem;border:1.5px solid var(--line);border-radius:12px}
+.editor .acts{grid-column:1 / -1;display:flex;gap:.4rem;flex-wrap:wrap}
+.editor .sum{margin:.75rem 0 0;font-weight:700;color:var(--navy)}
+.tpl{margin-top:1.25rem;padding-top:1rem;border-top:1px solid var(--line);display:grid;gap:.75rem}
+.tpl ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.tpl li{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;padding:.3rem .6rem;border:1.5px solid var(--line);border-radius:12px}
+.tpl li span{flex:1 1 8rem;font-weight:700}
+.tpl .save{display:flex;flex-wrap:wrap;gap:.5rem;align-items:end}
+.tpl .save label{flex:1 1 12rem}
+@media (min-width:48rem){.editor li{grid-template-columns:1fr 7rem auto}.editor .acts{grid-column:auto}}
+@media (forced-colors:active){.btn,.btn.primary,.dial .arc{border:2px solid ButtonText}.dial .arc{stroke:Highlight}.plist li.is-now{outline:3px solid Highlight}}
+@media print{.box{border:0}}
+.msg:empty{position:absolute;min-height:0}
