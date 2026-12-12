@@ -313,6 +313,17 @@ button:disabled{opacity:.5;cursor:default;filter:none}
 .wheel-row input[type=number]{width:84px;border:2px solid var(--navy);border-radius:12px;padding:8px 10px;font:800 20px "Work Sans",Arial,sans-serif;color:var(--navy);text-align:center}
 .wheel-check{display:flex;align-items:center;gap:10px;min-height:44px;font-size:18px;font-weight:700;cursor:pointer}
 .wheel-widget .wheel-check input{width:26px;height:26px;accent-color:var(--navy);cursor:pointer}
+.ic{width:1.25em;height:1.25em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:middle}
+.wheel-actions button{display:inline-flex;align-items:center;justify-content:center;gap:6px}
+.wheel-actions>button{min-width:56px;padding:10px 16px}
+.wheel-mark{font-weight:900;font-variant-numeric:tabular-nums;border:2px solid var(--navy);background:#fff;color:var(--navy)}
+.wheel-mark.ok[aria-pressed="true"]{background:#0b6b3a;border-color:#0b6b3a;color:#fff}
+.wheel-mark.no[aria-pressed="true"]{background:#a3123f;border-color:#a3123f;color:#fff}
+.wheel-mark:disabled{opacity:.45}
+.wheel-tally{display:inline-block;margin-left:.45em;font-size:.38em;font-weight:800;vertical-align:middle;white-space:nowrap;color:var(--navy)}
+.wheel-round[aria-pressed="true"]{background:var(--navy);color:#fff}
+.wheel-sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wheel-check{gap:10px}
 .wheel-small{padding:8px 14px;font-size:15px;min-height:40px;border:2px solid var(--navy);background:#fff}
 .wheel-nums{display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:6px}
 .wheel-nums button{min-height:42px;padding:6px 0;font-size:18px;font-weight:800;border:2px solid var(--navy);border-radius:12px;background:var(--navy);color:#fff;font-variant-numeric:tabular-nums}
@@ -520,6 +531,15 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       <iframe class="timer-frame" id="timerFrame" title="Ahjo-kehäajastin"></iframe>
       <div class="card-resize" title="Muuta kokoa vetämällä"></div>
     </section>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+      <symbol id="ic-dice" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><g fill="currentColor" stroke="none"><circle cx="8" cy="8" r="1.5"/><circle cx="16" cy="8" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="8" cy="16" r="1.5"/><circle cx="16" cy="16" r="1.5"/></g></symbol>
+      <symbol id="ic-reset" viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.6-5.9"/><path d="M4 4v5h5"/></symbol>
+      <symbol id="ic-big" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></symbol>
+      <symbol id="ic-trash" viewBox="0 0 24 24"><path d="M5 7h14M10 7V4h4v3M7 7l1 13h8l1-13M10 11v6M14 11v6"/></symbol>
+      <symbol id="ic-all" viewBox="0 0 24 24"><path d="M2 12l4 4 8-9M10 16l1 1 10-11"/></symbol>
+      <symbol id="ic-round" viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-14 5M4 12a8 8 0 0 1 14-5M18 3v4h-4M6 21v-4h4"/></symbol>
+      <symbol id="ic-remove" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12h8"/></symbol>
+    </defs></svg>
     <section class="widget card wheel-widget" id="wheel" data-card="wheel" aria-label="Onnenpyörä">
       <div class="card-bar"><span class="card-grip">⠿ Onnenpyörä</span><button class="card-close" title="Piilota onnenpyörä" aria-label="Piilota onnenpyörä">×</button></div>
       <div class="wheel-body">
@@ -530,41 +550,45 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
             <polygon points="-9,-109 9,-109 0,-88" fill="#d11d5a" stroke="#fff" stroke-width="2" stroke-linejoin="round"></polygon>
           </svg>
           <div class="wheel-result" id="wheelResult" role="status" aria-live="polite" data-noi18n></div>
-          <p class="wheel-note" id="wheelNote" data-noi18n></p>
+          <p class="wheel-note" id="wheelNote" role="status" aria-live="polite" data-noi18n></p>
           <div class="wheel-actions">
-            <button class="primary" id="wheelSpin">Pyöräytä</button>
-            <button id="wheelReset">Nollaa</button>
-            <button id="wheelSound" class="wheel-sec wheel-snd" data-on="true"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><path d="M3 9v6h4l5 4V5L7 9H3z" fill="currentColor"/><g id="wheelWaves" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></g><path id="wheelMute" d="M15 9l6 6M21 9l-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" display="none"/></svg><span id="wheelSoundTxt">Äänet päällä</span></button>
-            <button id="wheelBig" class="wheel-sec" aria-pressed="false">Näytä isona</button>
+            <button class="primary" id="wheelSpin" title="Pyöräytä" aria-label="Pyöräytä"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-dice"/></svg></button>
+            <button type="button" class="wheel-mark ok" id="wheelOk" title="Meni oikein" aria-label="Meni oikein" aria-pressed="false" disabled><span aria-hidden="true">✓</span><span class="wheel-cnt" id="wheelOkN" aria-hidden="true">0</span></button>
+            <button type="button" class="wheel-mark no" id="wheelNo" title="Meni väärin" aria-label="Meni väärin" aria-pressed="false" disabled><span aria-hidden="true">✗</span><span class="wheel-cnt" id="wheelNoN" aria-hidden="true">0</span></button>
+            <button id="wheelReset" title="Nollaa" aria-label="Nollaa"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-reset"/></svg></button>
+            <button id="wheelSound" class="wheel-sec wheel-snd" data-on="true" title="Äänet päällä" aria-label="Äänet päällä"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><path d="M3 9v6h4l5 4V5L7 9H3z" fill="currentColor"/><g id="wheelWaves" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></g><path id="wheelMute" d="M15 9l6 6M21 9l-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" display="none"/></svg></button>
+            <button id="wheelBig" class="wheel-sec" aria-pressed="false" title="Näytä isona" aria-label="Näytä isona"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-big"/></svg></button>
           </div>
+          <p class="wheel-sr" id="wheelScoreSr" role="status" aria-live="polite" data-noi18n></p>
         </div>
         <div class="wheel-set">
           <div class="wheel-tabs" role="group" aria-label="Arvonnan tyyppi">
-            <button type="button" id="wheelTabNames" data-wmode="names" aria-pressed="false">Nimet</button>
-            <button type="button" id="wheelTabNums" data-wmode="numbers" aria-pressed="true">Numerot</button>
-            <button type="button" id="wheelTabQ" data-wmode="questions" aria-pressed="false">Kysymykset</button>
-            <button type="button" id="wheelTabB" data-wmode="both" aria-pressed="false">Nimi + kysymys</button>
+            <button type="button" id="wheelTabNames" data-wmode="names" aria-pressed="false" title="Nimet" aria-label="Nimet"><span aria-hidden="true">Aa</span></button>
+            <button type="button" id="wheelTabNums" data-wmode="numbers" aria-pressed="true" title="Numerot" aria-label="Numerot"><span aria-hidden="true">#</span></button>
+            <button type="button" id="wheelTabQ" data-wmode="questions" aria-pressed="false" title="Kysymykset" aria-label="Kysymykset"><span aria-hidden="true">?</span></button>
+            <button type="button" id="wheelTabB" data-wmode="both" aria-pressed="false" title="Nimi + kysymys" aria-label="Nimi + kysymys"><span aria-hidden="true">Aa?</span></button>
           </div>
           <div id="wheelNamesPane">
             <textarea class="wheel-names" id="wheelNames" aria-label="Nimilista, yksi nimi per rivi" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-noi18n></textarea>
-            <p style="margin:8px 0 0"><button type="button" class="wheel-small" id="wheelClearNames">Tyhjennä lista</button></p>
+            <p style="margin:8px 0 0"><button type="button" class="wheel-small" id="wheelClearNames" title="Tyhjennä lista" aria-label="Tyhjennä lista"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-trash"/></svg></button></p>
             <p class="wheel-hint">Voit liittää luokkalistan: nimet näytetään muodossa Etunimi S.</p>
             <p class="wheel-hint wheel-ok" id="wheelPasteNote" role="status" aria-live="polite"></p>
           </div>
           <div id="wheelQPane" class="wheel-hidden">
             <textarea class="wheel-names" id="wheelQuestions" aria-label="Kysymyslista, yksi kysymys per rivi" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-noi18n></textarea>
-            <p style="margin:8px 0 0"><button type="button" class="wheel-small" id="wheelClearQ">Tyhjennä lista</button></p>
+            <p style="margin:8px 0 0"><button type="button" class="wheel-small" id="wheelClearQ" title="Tyhjennä lista" aria-label="Tyhjennä lista"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-trash"/></svg></button></p>
           </div>
           <div id="wheelNumsPane">
-            <label class="wheel-row" for="wheelMax">Suurin numero <input id="wheelMax" type="number" inputmode="numeric" min="2" max="100" value="30"></label>
+            <label class="wheel-row" for="wheelMax" title="Suurin numero"><span aria-hidden="true">1 –</span> <input id="wheelMax" aria-label="Suurin numero" type="number" inputmode="numeric" min="2" max="100" value="30"></label>
             <div class="wheel-nums" id="wheelNums" role="group" aria-label="Käytössä olevat numerot"></div>
-            <p style="margin:8px 0 0"><button type="button" class="wheel-small" id="wheelAllNums">Kaikki numerot</button></p>
+            <p style="margin:8px 0 0"><button type="button" class="wheel-small" id="wheelAllNums" title="Kaikki numerot" aria-label="Kaikki numerot"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-all"/></svg></button></p>
           </div>
-          <label class="wheel-check"><input type="checkbox" id="wheelRemove"> Poista arvottu listalta</label>
+          <label class="wheel-check" title="Poista arvottu listalta"><input type="checkbox" id="wheelRemove" aria-label="Poista arvottu listalta"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-remove"/></svg></label>
+          <button type="button" class="wheel-small wheel-round" id="wheelRound" aria-pressed="false" title="Kierros: kaikki vastaavat" aria-label="Kierros: kaikki vastaavat"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-round"/></svg></button>
           <p class="wheel-hist wheel-hidden" id="wheelHist" data-noi18n></p>
         </div>
       </div>
-      <button type="button" class="wheel-close" id="wheelBigClose">✕ Sulje</button>
+      <button type="button" class="wheel-close" id="wheelBigClose" title="Sulje" aria-label="Sulje"><span aria-hidden="true">✕</span></button>
       <div class="card-resize" title="Muuta kokoa vetämällä"></div>
     </section>
     <section class="card calc" id="calc" data-card="calc" aria-label="Laskin">
@@ -735,6 +759,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     "Nimi + kysymys": "Name + question",
     "Näytä isona": "Show large",
     "✕ Sulje": "✕ Close",
+    "Sulje": "Close",
     "Kysymyslista, yksi kysymys per rivi": "Question list, one question per line",
     "Kysymys": "Question",
     "Numerot": "Numbers",
@@ -745,6 +770,12 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     "Kaikki numerot": "All numbers",
     "Poista arvottu listalta": "Remove the drawn one from the list",
     "Pyöräytä": "Spin",
+    "Kierros: kaikki vastaavat": "Round: everyone answers",
+    "Uusi kierros": "New round",
+    "Meni oikein": "Correct",
+    "Meni väärin": "Wrong",
+    "Oikein": "Correct",
+    "väärin": "wrong",
     "Arvotut": "Drawn",
     "Voit liittää luokkalistan: nimet näytetään muodossa Etunimi S.": "You can paste a class list: names are shown as First name S.",
     "Lista on tyhjä": "The list is empty",
@@ -1914,7 +1945,11 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     }
 
     const KEY = 'kiviruukki.wheel';
-    const W = {mode: 'numbers', max: 30, off: new Set(), remove: false, history: [], removed: [], usedNums: new Set(), usedQ: new Set(), sound: true, rot: 0, busy: false, result: null, winIdx: -1, pending: null};
+    const W = {mode: 'numbers', max: 30, off: new Set(), remove: false, history: [], removed: [], usedNums: new Set(), usedQ: new Set(), sound: true, rot: 0, busy: false, result: null, winIdx: -1, pending: null,
+      // scoring (teacher 2026-12-12): in memory only, never saved, gone on reload and on Nollaa; per-name tallies keyed by the name as shown
+      okN: 0, noN: 0, mark: null, tally: new Map(),
+      // round (Kierros: kaikki vastaavat): a drawn name / question stays out until everyone has had a turn; memory only
+      round: false, roundUsed: new Set(), roundQ: new Set(), roundMsg: false};
     try{
       const s = JSON.parse(localStorage.getItem(KEY) || '{}');
       if (s.mode === 'names' || s.mode === 'numbers') W.mode = s.mode;
@@ -1930,7 +1965,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     const el = {
       main: $('#wheelSvg'), svg: $('#wheelSvg'), rot: $('#wheelRot'), result: $('#wheelResult'), note: $('#wheelNote'),
       spin: $('#wheelSpin'), reset: $('#wheelReset'), tabN: $('#wheelTabNames'), tabM: $('#wheelTabNums'), tabQ: $('#wheelTabQ'), tabB: $('#wheelTabB'),
-      qPane: $('#wheelQPane'), questions: $('#wheelQuestions'), clearQ: $('#wheelClearQ'), big: $('#wheelBig'), snd: $('#wheelSound'), sndTxt: $('#wheelSoundTxt'), waves: $('#wheelWaves'), mute: $('#wheelMute'), bigClose: $('#wheelBigClose'), card: $('#wheel'),
+      qPane: $('#wheelQPane'), questions: $('#wheelQuestions'), clearQ: $('#wheelClearQ'), big: $('#wheelBig'), snd: $('#wheelSound'), ok: $('#wheelOk'), no: $('#wheelNo'), okN: $('#wheelOkN'), noN: $('#wheelNoN'), roundBtn: $('#wheelRound'), scoreSr: $('#wheelScoreSr'), waves: $('#wheelWaves'), mute: $('#wheelMute'), bigClose: $('#wheelBigClose'), card: $('#wheel'),
       namesPane: $('#wheelNamesPane'), numsPane: $('#wheelNumsPane'), names: $('#wheelNames'), clearNames: $('#wheelClearNames'),
       pasteNote: $('#wheelPasteNote'), max: $('#wheelMax'), nums: $('#wheelNums'), allNums: $('#wheelAllNums'), remove: $('#wheelRemove'), hist: $('#wheelHist')
     };
@@ -1938,12 +1973,12 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     const NS = 'http://www.w3.org/2000/svg';
     // questions: the wheel shows the question numbers (1, 2, 3 …, as in the list), the text appears as the result; a drawn
     // question is left out by its number, so the numbers on the wheel stay the ones in the list
-    const questionPool = () => parseLines(el.questions.value).map((x, i) => ({label: String(i + 1), n: i + 1, text: x.label.replace(/^\d+\s*[.)]\s+/, '') || x.label})).filter(q => !W.usedQ.has(q.n));
+    const questionPool = () => parseLines(el.questions.value).map((x, i) => ({label: String(i + 1), n: i + 1, text: x.label.replace(/^\d+\s*[.)]\s+/, '') || x.label})).filter(q => !W.usedQ.has(q.n) && !W.roundQ.has(q.n));
     const pool = () => W.mode === 'numbers'
       ? Array.from({length: W.max}, (_, i) => i + 1).filter(n => !W.off.has(n) && !W.usedNums.has(n)).map(n => ({label: String(n), n}))
       : W.mode === 'questions'
         ? questionPool()   // a list that is already numbered ("1. …", "2) …") is not numbered twice
-        : parseLines(el.names.value);
+        : parseLines(el.names.value).filter(x => !W.roundUsed.has(x.line));
 
     const pt = (r, deg) => [r * Math.sin(deg * Math.PI / 180), -r * Math.cos(deg * Math.PI / 180)];
     const f = x => Math.round(x * 100) / 100;
@@ -2011,8 +2046,8 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     const tick = () => { if (!W.sound) return; const n = performance.now(); if (n - lastClick < 28) return; lastClick = n; blip(1500, 0.035, 'square', 0.5); };
     const stopTone = () => { if (!W.sound) return; blip(523.25, 0.7, 'sine', 0.9); blip(659.25, 0.7, 'sine', 0.5); };
     function renderSound(){
-      el.snd.dataset.on = String(W.sound); // the visible text names the state: Äänet päällä / Äänet pois
-      el.sndTxt.textContent = t(W.sound ? 'Äänet päällä' : 'Äänet pois');
+      el.snd.dataset.on = String(W.sound); // the icon shows the state; aria-label and title name it: Äänet päällä / Äänet pois
+      const sl = t(W.sound ? 'Äänet päällä' : 'Äänet pois'); el.snd.setAttribute('aria-label', sl); el.snd.title = sl;
       el.waves.setAttribute('display', W.sound ? 'inline' : 'none'); el.mute.setAttribute('display', W.sound ? 'none' : 'inline');
     }
     // a long question wraps and shrinks until all of it shows (the result box has a height limit)
@@ -2027,26 +2062,57 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       while (px > floor && r.scrollHeight > r.clientHeight + 1){ px = Math.max(floor, px - 2); r.style.fontSize = px + 'px'; }
       moreCue();
     }
+    // --- Score: ✓ meni oikein / ✗ meni väärin for the draw on show; counts beside the wheel, per-name tally beside a drawn name ---
+    const nameKey = r => (r && (W.mode === 'names' || W.mode === 'both') && r.label) ? r.label : null;
+    function setMark(kind){
+      if (W.busy || !W.result) return;
+      const key = nameKey(W.result), tl = key ? (W.tally.get(key) || {ok: 0, no: 0}) : null;
+      const undo = m => { if (m === 'ok'){ W.okN--; if (tl) tl.ok--; } else if (m === 'no'){ W.noN--; if (tl) tl.no--; } };
+      const was = W.mark; undo(was);
+      W.mark = was === kind ? null : kind;                  // the same button again takes the mark back; the other one changes it
+      if (W.mark === 'ok'){ W.okN++; if (tl) tl.ok++; } else if (W.mark === 'no'){ W.noN++; if (tl) tl.no++; }
+      if (tl) W.tally.set(key, tl);
+      render();
+    }
+    function renderScore(){
+      if (!W.result) W.mark = null;   // the result went (list edited, mode changed): nothing left to mark
+      const can = !W.busy && !!W.result;
+      el.ok.disabled = el.no.disabled = !can;
+      el.ok.setAttribute('aria-pressed', String(can && W.mark === 'ok')); el.no.setAttribute('aria-pressed', String(can && W.mark === 'no'));
+      el.okN.textContent = W.okN; el.noN.textContent = W.noN;
+      el.scoreSr.textContent = (W.okN || W.noN) ? `${t('Oikein')} ${W.okN}, ${t('väärin')} ${W.noN}` : '';
+    }
     function render(){
       const items = pool();
       const bm = W.mode === 'both', nm = W.mode === 'names' || bm, qm = W.mode === 'questions' || bm;   // Nimi + kysymys: both lists at once
       el.tabN.setAttribute('aria-pressed', String(W.mode === 'names')); el.tabM.setAttribute('aria-pressed', String(W.mode === 'numbers')); el.tabQ.setAttribute('aria-pressed', String(W.mode === 'questions')); el.tabB.setAttribute('aria-pressed', String(bm));
       el.namesPane.classList.toggle('wheel-hidden', !nm); el.numsPane.classList.toggle('wheel-hidden', W.mode !== 'numbers'); el.qPane.classList.toggle('wheel-hidden', !qm);
       el.card.classList.toggle('wheel-both', bm);
-      el.remove.checked = W.remove;
+      el.remove.checked = W.remove; el.remove.disabled = W.busy || W.round;   // the round does the leaving-out itself
+      el.roundBtn.classList.toggle('wheel-hidden', W.mode === 'numbers'); el.roundBtn.setAttribute('aria-pressed', String(W.round)); el.roundBtn.disabled = W.busy;
       el.spin.disabled = W.busy || items.length === 0;
       el.reset.disabled = W.busy;
       el.names.readOnly = W.busy; el.clearNames.disabled = W.busy; el.questions.readOnly = W.busy; el.clearQ.disabled = W.busy;
-      el.max.disabled = W.busy; el.allNums.disabled = W.busy; el.remove.disabled = W.busy; el.tabN.disabled = el.tabM.disabled = el.tabQ.disabled = el.tabB.disabled = W.busy;
+      el.max.disabled = W.busy; el.allNums.disabled = W.busy; el.tabN.disabled = el.tabM.disabled = el.tabQ.disabled = el.tabB.disabled = W.busy;
       el.result.textContent = '';
       if (!W.busy && W.result && W.result.q){   // name + question: the name large, the question under it
         const a = document.createElement('span'), b = document.createElement('span'); a.className = 'wr-name'; b.className = 'wr-q';
         a.textContent = W.result.label; b.textContent = W.result.q.text; el.result.append(a, b);
       } else el.result.textContent = (!W.busy && W.result) ? (W.result.text !== undefined ? `${W.result.n}. ${W.result.text}` : W.result.label) : '?';
+      { const key = !W.busy ? nameKey(W.result) : null, tl = key && W.tally.get(key);   // a small ✓/✗ tally beside a name that has marks
+        if (tl && (tl.ok || tl.no)){
+          const sp = document.createElement('span'); sp.className = 'wheel-tally';
+          sp.setAttribute('aria-label', `${t('Oikein')} ${tl.ok}, ${t('väärin')} ${tl.no}`); sp.textContent = `✓${tl.ok} ✗${tl.no}`;
+          (el.result.querySelector('.wr-name') || el.result).append(sp);
+        } }
+      renderScore();
       el.result.classList.toggle('long', W.mode !== 'questions' && !(W.result && W.result.q) && !!(W.result && W.result.label.length > 16));
       el.result.classList.toggle('fit', W.mode === 'questions' || !!(W.result && W.result.q));
       fitResult();
-      el.note.textContent = W.busy ? '' : (items.length === 0 ? t(W.history.length ? 'Kaikki on arvottu' : 'Lista on tyhjä') : '');
+      { const rnd = W.round && W.mode !== 'numbers', total = rnd ? (W.mode === 'questions' ? parseLines(el.questions.value).length : parseLines(el.names.value).length) : 0;
+        const used = W.mode === 'questions' ? W.roundQ.size : W.roundUsed.size;
+        el.note.textContent = W.busy ? '' : (items.length === 0 ? t(W.history.length ? 'Kaikki on arvottu' : 'Lista on tyhjä')
+          : rnd ? `⟳ ${W.roundMsg ? t('Uusi kierros') + ' · ' : ''}${used}/${total}` : ''); }
       el.names.placeholder = `${t('Opiskelija')} 1\n${t('Opiskelija')} 2\n${t('Opiskelija')} 3\n…`;
       el.questions.placeholder = `${t('Kysymys')} 1\n${t('Kysymys')} 2\n${t('Kysymys')} 3\n…`;
       el.hist.classList.toggle('wheel-hidden', W.history.length === 0);
@@ -2071,9 +2137,18 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     function finishSpin(winner, poolIdx){
       W.busy = false; W.result = winner; W.winIdx = poolIdx; W.history.push(winner.q ? `${winner.label} (${winner.q.n})` : winner.label);
       redraw(); render();
-      if (W.remove){
+      const rnd = W.round && W.mode !== 'numbers';
+      if (W.remove || rnd){
         W.pending = {fn: () => {
-          if (W.mode === 'numbers') W.usedNums.add(winner.n);
+          if (rnd){
+            if (W.mode === 'questions'){ W.roundQ.add(winner.n); if (!questionPool().length){ W.roundQ.clear(); W.roundMsg = true; } }
+            else {
+              W.roundUsed.add(winner.line);
+              if (winner.q){ W.roundQ.add(winner.q.n); if (!questionPool().length) W.roundQ.clear(); }
+              if (!pool().length){ W.roundUsed.clear(); W.roundMsg = true; }   // everyone has had a turn: a new round starts
+            }
+          }
+          else if (W.mode === 'numbers') W.usedNums.add(winner.n);
           else if (W.mode === 'questions') W.usedQ.add(winner.n);
           else {
             if (winner.q) W.usedQ.add(winner.q.n);
@@ -2094,7 +2169,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       const phi = (i + .5) * seg + (randUnit() - .5) * .8 * seg; // somewhere inside the middle of the slice
       const cur = W.rot % 360;
       const delta = ((-phi - cur) % 360 + 360) % 360 + 360 * (4 + randInt(3));
-      W.busy = true; W.result = null; W.winIdx = -1; render(); redraw();
+      W.busy = true; W.result = null; W.winIdx = -1; W.mark = null; W.roundMsg = false; render(); redraw();
       el.main.closest('.wheel-body').scrollTo({top: 0}); // a phone: the wheel and its pointer in view
       const reduced = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
       const dur = reduced ? 0 : 4800;
@@ -2118,14 +2193,18 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       flush();
       if (W.removed.length){ el.names.value = [el.names.value.replace(/\s+$/, ''), ...W.removed].filter(x => x !== '').join('\n'); }
       W.removed = []; W.history = []; W.usedNums.clear(); W.usedQ.clear(); W.result = null; W.winIdx = -1; W.rot = 0;
+      W.okN = W.noN = 0; W.mark = null; W.tally.clear(); W.roundUsed.clear(); W.roundQ.clear(); W.roundMsg = false;   // Nollaa also zeroes the score
       refresh();
     }
 
     el.spin.addEventListener('click', spin);
     el.reset.addEventListener('click', reset);
+    el.roundBtn.addEventListener('click', () => { if (W.busy) return; flush(); W.round = !W.round; W.roundUsed.clear(); W.roundQ.clear(); W.roundMsg = false; W.result = null; W.winIdx = -1; W.rot = 0; refresh(); });
+    el.ok.addEventListener('click', () => setMark('ok'));
+    el.no.addEventListener('click', () => setMark('no'));
     [el.tabN, el.tabM, el.tabQ, el.tabB].forEach(b => b.addEventListener('click', () => {
       if (W.busy || W.mode === b.dataset.wmode) return;
-      flush(); W.mode = b.dataset.wmode; W.history = []; W.result = null; W.winIdx = -1; W.rot = 0; save(); refresh();
+      flush(); W.mode = b.dataset.wmode; W.roundUsed.clear(); W.roundQ.clear(); W.roundMsg = false; W.history = []; W.result = null; W.winIdx = -1; W.rot = 0; save(); refresh();
       (W.mode === 'names' || W.mode === 'both' ? el.names : W.mode === 'questions' ? el.questions : el.max).focus();
     }));
     let pasted = 0; // how many names the last paste added (the count only, never a name)
@@ -2144,10 +2223,10 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       el.names.dispatchEvent(new Event('input'));
       pasted = names.length; showPasteNote();
     });
-    el.names.addEventListener('input', e => { if (e.inputType !== undefined || e.isTrusted) { pasted = 0; showPasteNote(); } flush(); W.result = null; W.winIdx = -1; W.rot = 0; refresh(); });
-    el.clearNames.addEventListener('click', () => { flush(); pasted = 0; showPasteNote(); el.names.value = ''; W.removed = []; W.history = []; W.result = null; W.winIdx = -1; W.rot = 0; refresh(); el.names.focus(); });
-    el.questions.addEventListener('input', () => { flush(); W.usedQ.clear(); W.history = []; W.result = null; W.winIdx = -1; W.rot = 0; refresh(); }); // plain text: never converted
-    el.clearQ.addEventListener('click', () => { flush(); el.questions.value = ''; W.usedQ.clear(); W.history = []; W.result = null; W.winIdx = -1; W.rot = 0; refresh(); el.questions.focus(); });
+    el.names.addEventListener('input', e => { W.roundUsed.clear(); W.roundMsg = false; if (e.inputType !== undefined || e.isTrusted) { pasted = 0; showPasteNote(); } flush(); W.result = null; W.winIdx = -1; W.rot = 0; refresh(); });
+    el.clearNames.addEventListener('click', () => { flush(); pasted = 0; showPasteNote(); el.names.value = ''; W.removed = []; W.tally.clear(); W.roundUsed.clear(); W.history = []; W.result = null; W.winIdx = -1; W.rot = 0; refresh(); el.names.focus(); });
+    el.questions.addEventListener('input', () => { flush(); W.roundQ.clear(); W.roundMsg = false; W.usedQ.clear(); W.history = []; W.result = null; W.winIdx = -1; W.rot = 0; refresh(); }); // plain text: never converted
+    el.clearQ.addEventListener('click', () => { flush(); el.questions.value = ''; W.usedQ.clear(); W.roundQ.clear(); W.history = []; W.result = null; W.winIdx = -1; W.rot = 0; refresh(); el.questions.focus(); });
 
     // --- Show large: the wheel and the result fill the screen (Fullscreen API where it works, else the CSS alone) ---
     const isBig = () => el.card.classList.contains('wheel-big');
@@ -2172,7 +2251,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       if (!isBig()) return;
       if (e.key === 'Escape'){ e.preventDefault(); setBig(false); return; }  // when the browser itself leaves full screen, fullscreenchange closes it
       if (e.key === 'Tab'){   // keep the keyboard inside the large view: Spin, Reset, Close
-        const f = [el.spin, el.reset, el.bigClose].filter(b => !b.disabled);
+        const f = [el.spin, el.ok, el.no, el.reset, el.snd, el.bigClose].filter(b => !b.disabled);
         if (!f.length) return;
         const i = f.indexOf(document.activeElement);
         e.preventDefault(); f[(i + (e.shiftKey ? f.length - 1 : 1)) % f.length].focus();
