@@ -44,3 +44,10 @@ Haarat, joita vasten tarkistettiin: `main` ca18f1ca, `claude/78-2-fy9-valmentaja
 | A, B, G1–G2 | #1336 (78.2) muuttaa `valmentaja.js`:ää (325 riviä), `site.css`:ää ja `valmentaja.py`:tä | 76.5-A, -B ja -G tehdään vasta kun #1336 on `main`issa (sama tiedosto, jaettu, yksin). #1336 ei muuta `path`/`trainDays`-logiikkaa eikä `cells`-tilasääntöä, mutta se lisää oletussuunnitelman (14 vrk, 5 pv/vk, 40 min), jolle A:n arkipäiväsääntö on tärkeä, ja ryhmittelee "Näyttöä vähän" -tilan "Ei vielä näyttöä" -ryhmään (B). |
 | C, D, E | 63.2 (#1144, tehty), `tyojono.md` 69 | Ei päällekkäistä riviä. |
 | A–G yleensä | rivit 44, 46, 61, 63, 66–69, 76.1–76.4 | Mikään kohta A–G ei ole jonossa tai avoimessa PR:ssä sellaisenaan. |
+
+## Opettajan päätökset (B 375, 2026-12-12)
+Koordinaattorin viesti tähän PR:ään sanatarkasti (kirjaus B 375 docs-PR:ssä #1342; hyväksyntä on voimassa vasta, kun B 375 on `docs/hyvaksynnat.md`:ssä `main`issa):
+
+> Opettaja päätti 2026-12-12: A kyllä; B kyllä; C vaihdetaan (testin kohdat muihin tehtäviin); D kyllä (skaalaus 15/20); E koe-sivun aikasuunnitelma jää, harjoituskoe saa saman.
+
+Kohdasta F (piirakan huomautus) viestissä ei ollut päätöstä; 76.5-F odottaa opettajan sanaa.
