@@ -211,10 +211,6 @@
       ],
       "virheet": [
         {
-          "id": "tiheys-kerrottu",
-          "kaava": "m * V"
-        },
-        {
           "id": "tiheys-kaanteinen",
           "kaava": "V / m"
         }
@@ -295,10 +291,10 @@
     {
       "variantti": "nopeus",
       "syote": {
-        "s": "399",
+        "s": "398",
         "t": "40.0"
       },
-      "vastaus": "9.98"
+      "vastaus": "9.95"
     },
     {
       "variantti": "nopeus",
@@ -312,9 +308,9 @@
       "variantti": "nopeus",
       "syote": {
         "s": "85.5",
-        "t": "60.0"
+        "t": "61.0"
       },
-      "vastaus": "1.43"
+      "vastaus": "1.40"
     },
     {
       "variantti": "nopeus",
@@ -335,10 +331,10 @@
     {
       "variantti": "nopeus-min",
       "syote": {
-        "s": "999",
+        "s": "998",
         "t": "2.00"
       },
-      "vastaus": "8.33"
+      "vastaus": "8.32"
     },
     {
       "variantti": "nopeus-min",

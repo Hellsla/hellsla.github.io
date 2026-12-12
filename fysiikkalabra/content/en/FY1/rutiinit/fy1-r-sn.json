@@ -1,0 +1,79 @@
+{
+ "v": 1,
+ "nimi": "Significant figures",
+ "variantit": {
+  "pyorista-3": {
+   "tilanne": {
+    "lanka": "The length of a wire is measured carefully: ${{l}}\\,\\text{m}$.",
+    "rata": "The measured length of a running track is ${{l}}\\,\\text{m}$."
+   },
+   "kysymys": "Round the length to three significant figures.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $l={{l}}\\,\\text{m}$. Asked: the length rounded to three significant figures.",
+    "**Principle.** Significant figures are counted from the first digit that is not zero. In rounding, the digit right after the last one kept decides.",
+    "**Rule.** If the first digit dropped is $5$ or more, the last digit kept goes up by one. Otherwise it stays the same.",
+    "**Conversions.** No unit conversion is needed: the unit stays $\\text{m}$.",
+    "**Substitution.** $l={{l}}\\,\\text{m}$. Keep the first three significant figures and look at the next digit.",
+    "**Answer.** $l\\approx{{a}}\\,\\text{m}$. The answer has {{sn}} significant figures; a trailing zero belongs to the answer.",
+    "**Reasonableness.** Rounding changes the value only a little: ${{l}}\\,\\text{m}\\rightarrow{{a}}\\,\\text{m}$."
+   ],
+   "sn_huomautus": true
+  },
+  "pyorista-2": {
+   "tilanne": {
+    "kappale": "A body's mass is measured on a precise scale: ${{m}}\\,\\text{kg}$.",
+    "paketti": "The mass of a parcel is ${{m}}\\,\\text{kg}$."
+   },
+   "kysymys": "Round the mass to two significant figures.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{kg}$. Asked: the mass rounded to two significant figures.",
+    "**Principle.** Significant figures are counted from the first digit that is not zero. In rounding, the digit right after the last one kept decides.",
+    "**Rule.** If the first digit dropped is $5$ or more, the last digit kept goes up by one. Otherwise it stays the same.",
+    "**Conversions.** No unit conversion is needed: the unit stays $\\text{kg}$.",
+    "**Substitution.** $m={{m}}\\,\\text{kg}$. Keep the first two significant figures and look at the next digit.",
+    "**Answer.** $m\\approx{{a}}\\,\\text{kg}$. The answer has {{sn}} significant figures; a trailing zero belongs to the answer.",
+    "**Reasonableness.** Rounding changes the value only a little: ${{m}}\\,\\text{kg}\\rightarrow{{a}}\\,\\text{kg}$."
+   ],
+   "sn_huomautus": true
+  },
+  "tulo": {
+   "tilanne": {
+    "huone": "A room's floor is a rectangle with sides ${{x}}\\,\\text{m}$ and ${{y}}\\,\\text{m}$.",
+    "parveke": "A balcony floor is a rectangle with sides ${{x}}\\,\\text{m}$ and ${{y}}\\,\\text{m}$."
+   },
+   "kysymys": "Calculate the floor area and give it with the correct number of significant figures.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $x={{x}}\\,\\text{m}$, $y={{y}}\\,\\text{m}$. Asked: the area in $\\text{m}^{2}$.",
+    "**Principle.** The area of a rectangle is the product of its sides. The factor with the fewest significant figures sets the precision of the product.",
+    "**Formula.** $A=x\\,y$",
+    "**Conversions.** No unit conversion is needed: $\\text{m}\\cdot\\text{m}=\\text{m}^{2}$.",
+    "**Substitution.** $A={{x}}\\,\\text{m}\\cdot{{y}}\\,\\text{m}$",
+    "**Answer.** $A={{a}}\\,\\text{m}^{2}$. The least precise factor has {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Round the sides to whole numbers and estimate in your head: the result must be close to the answer."
+   ],
+   "sn_huomautus": true
+  },
+  "osamaara": {
+   "tilanne": {
+    "kavelija": "A walker covers ${{s}}\\,\\text{m}$ in ${{t}}\\,\\text{s}$.",
+    "juoksija": "A runner covers ${{s}}\\,\\text{m}$ in ${{t}}\\,\\text{s}$.",
+    "pyorailija": "A cyclist covers ${{s}}\\,\\text{m}$ in ${{t}}\\,\\text{s}$."
+   },
+   "kysymys": "Calculate the average speed with the correct number of significant figures.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $s={{s}}\\,\\text{m}$, $t={{t}}\\,\\text{s}$. Asked: the average speed in $\\text{m/s}$.",
+    "**Principle.** Average speed is the distance divided by the time. A quotient has as many significant figures as its least precise factor.",
+    "**Formula.** $v=\\dfrac{s}{t}$",
+    "**Conversions.** No unit conversion is needed: $\\text{m/s}$ is already the SI unit.",
+    "**Substitution.** $v=\\dfrac{ {{s}}\\,\\text{m} }{ {{t}}\\,\\text{s} }$",
+    "**Answer.** $v={{a}}\\,\\text{m/s}$. The least precise number has {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The speed is about what is usual for the situation: ${{a}}\\,\\text{m/s}$ fits ${{s}}\\,\\text{m}$ in ${{t}}\\,\\text{s}$."
+   ],
+   "sn_huomautus": true
+  }
+ },
+ "virheet": {
+  "osamaara-kerrottu": "The product of distance and time is not a speed. Speed is distance divided by time: $v=s/t$.",
+  "osamaara-kaanteinen": "The result is the reciprocal of the speed. Speed is distance divided by time, not time divided by distance."
+ }
+}

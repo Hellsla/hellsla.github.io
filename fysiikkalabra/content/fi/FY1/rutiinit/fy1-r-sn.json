@@ -1,0 +1,79 @@
+{
+ "v": 1,
+ "nimi": "Merkitsevät numerot",
+ "variantit": {
+  "pyorista-3": {
+   "tilanne": {
+    "lanka": "Langan pituus mitataan tarkasti: ${{l}}\\,\\text{m}$.",
+    "rata": "Juoksuradan mitattu pituus on ${{l}}\\,\\text{m}$."
+   },
+   "kysymys": "Pyöristä pituus kolmeen merkitsevään numeroon.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $l={{l}}\\,\\text{m}$. Kysytty: pituus pyöristettynä kolmeen merkitsevään numeroon.",
+    "**Periaate.** Merkitsevät numerot lasketaan ensimmäisestä nollasta eroavasta numerosta alkaen. Pyöristyksessä viimeiseksi jäävän numeron jälkeinen numero ratkaisee.",
+    "**Kaava.** Pyöristyssääntö: jos pois jäävä ensimmäinen numero on $5$ tai suurempi, viimeinen säilytettävä numero kasvaa yhdellä. Muuten se pysyy ennallaan.",
+    "**Muunnokset.** Yksikkömuunnoksia ei tarvita: yksikkö pysyy $\\text{m}$.",
+    "**Sijoitus.** $l={{l}}\\,\\text{m}$. Pidetään kolmeen ensimmäistä merkitsevää numeroa ja katsotaan seuraavaa numeroa.",
+    "**Vastaus.** $l\\approx{{a}}\\,\\text{m}$. Vastauksessa on {{sn}} merkitsevää numeroa; myös loppunolla kuuluu vastaukseen.",
+    "**Järkevyys.** Pyöristys muuttaa arvoa vain vähän: ${{l}}\\,\\text{m}\\rightarrow{{a}}\\,\\text{m}$."
+   ],
+   "sn_huomautus": true
+  },
+  "pyorista-2": {
+   "tilanne": {
+    "kappale": "Kappaleen massa mitataan tarkalla vaa'alla: ${{m}}\\,\\text{kg}$.",
+    "paketti": "Paketin massa on ${{m}}\\,\\text{kg}$."
+   },
+   "kysymys": "Pyöristä massa kahteen merkitsevään numeroon.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$. Kysytty: massa pyöristettynä kahteen merkitsevään numeroon.",
+    "**Periaate.** Merkitsevät numerot lasketaan ensimmäisestä nollasta eroavasta numerosta alkaen. Pyöristyksessä viimeiseksi jäävän numeron jälkeinen numero ratkaisee.",
+    "**Kaava.** Pyöristyssääntö: jos pois jäävä ensimmäinen numero on $5$ tai suurempi, viimeinen säilytettävä numero kasvaa yhdellä. Muuten se pysyy ennallaan.",
+    "**Muunnokset.** Yksikkömuunnoksia ei tarvita: yksikkö pysyy $\\text{kg}$.",
+    "**Sijoitus.** $m={{m}}\\,\\text{kg}$. Pidetään kahteen ensimmäistä merkitsevää numeroa ja katsotaan seuraavaa numeroa.",
+    "**Vastaus.** $m\\approx{{a}}\\,\\text{kg}$. Vastauksessa on {{sn}} merkitsevää numeroa; myös loppunolla kuuluu vastaukseen.",
+    "**Järkevyys.** Pyöristys muuttaa arvoa vain vähän: ${{m}}\\,\\text{kg}\\rightarrow{{a}}\\,\\text{kg}$."
+   ],
+   "sn_huomautus": true
+  },
+  "tulo": {
+   "tilanne": {
+    "huone": "Huoneen lattia on suorakulmio, jonka sivut ovat ${{x}}\\,\\text{m}$ ja ${{y}}\\,\\text{m}$.",
+    "parveke": "Parvekkeen lattia on suorakulmio, jonka sivut ovat ${{x}}\\,\\text{m}$ ja ${{y}}\\,\\text{m}$."
+   },
+   "kysymys": "Laske lattian pinta-ala ja ilmoita se oikealla määrällä merkitseviä numeroita.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $x={{x}}\\,\\text{m}$, $y={{y}}\\,\\text{m}$. Kysytty: pinta-ala yksikössä $\\text{m}^{2}$.",
+    "**Periaate.** Suorakulmion pinta-ala on sivujen tulo. Tulon tarkkuuden määrää se tekijä, jossa on vähiten merkitseviä numeroita.",
+    "**Kaava.** $A=x\\,y$",
+    "**Muunnokset.** Yksikkömuunnoksia ei tarvita: $\\text{m}\\cdot\\text{m}=\\text{m}^{2}$.",
+    "**Sijoitus.** $A={{x}}\\,\\text{m}\\cdot{{y}}\\,\\text{m}$",
+    "**Vastaus.** $A={{a}}\\,\\text{m}^{2}$. Epätarkimmassa tekijässä on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Pyöristä sivut kokonaisluvuiksi ja laske päässä: tuloksen pitää olla lähellä vastausta."
+   ],
+   "sn_huomautus": true
+  },
+  "osamaara": {
+   "tilanne": {
+    "kavelija": "Kävelijä kulkee matkan ${{s}}\\,\\text{m}$ ajassa ${{t}}\\,\\text{s}$.",
+    "juoksija": "Juoksija kulkee matkan ${{s}}\\,\\text{m}$ ajassa ${{t}}\\,\\text{s}$.",
+    "pyorailija": "Pyöräilijä kulkee matkan ${{s}}\\,\\text{m}$ ajassa ${{t}}\\,\\text{s}$."
+   },
+   "kysymys": "Laske keskinopeus oikealla määrällä merkitseviä numeroita.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $s={{s}}\\,\\text{m}$, $t={{t}}\\,\\text{s}$. Kysytty: keskinopeus yksikössä $\\text{m/s}$.",
+    "**Periaate.** Keskinopeus on kuljettu matka jaettuna ajalla. Osamäärässä on yhtä monta merkitsevää numeroa kuin epätarkimmassa tekijässä.",
+    "**Kaava.** $v=\\dfrac{s}{t}$",
+    "**Muunnokset.** Yksikkömuunnoksia ei tarvita: $\\text{m/s}$ on valmiiksi SI-yksikkö.",
+    "**Sijoitus.** $v=\\dfrac{ {{s}}\\,\\text{m} }{ {{t}}\\,\\text{s} }$",
+    "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Epätarkimmassa luvussa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Nopeus on suunnilleen sellainen kuin tilanteessa on tavallista: ${{a}}\\,\\text{m/s}$ sopii matkaan ${{s}}\\,\\text{m}$ ja aikaan ${{t}}\\,\\text{s}$."
+   ],
+   "sn_huomautus": true
+  }
+ },
+ "virheet": {
+  "osamaara-kerrottu": "Matkan ja ajan tulo ei ole nopeus. Nopeus on matka jaettuna ajalla: $v=s/t$.",
+  "osamaara-kaanteinen": "Tulos on nopeuden käänteisluku. Nopeus on matka jaettuna ajalla, ei aika jaettuna matkalla."
+ }
+}

@@ -89,11 +89,11 @@
       "tyyppi": "numero",
       "paino": 1,
       "muuttujat": {
-        "a": {
+        "x": {
           "yksikko": "m",
           "sn": 3
         },
-        "b": {
+        "y": {
           "yksikko": "m",
           "sn": 2
         }
@@ -102,11 +102,11 @@
         {
           "id": "huone",
           "alue": {
-            "a": [
+            "x": [
               "2.00",
               "9.99"
             ],
-            "b": [
+            "y": [
               "2.0",
               "9.9"
             ]
@@ -115,11 +115,11 @@
         {
           "id": "parveke",
           "alue": {
-            "a": [
+            "x": [
               "1.00",
               "4.99"
             ],
-            "b": [
+            "y": [
               "1.0",
               "2.9"
             ]
@@ -127,11 +127,11 @@
         }
       ],
       "vastaus": {
-        "kaava": "a * b",
+        "kaava": "x * y",
         "yksikko": "m^2",
         "sn": [
-          "a",
-          "b"
+          "x",
+          "y"
         ],
         "tarkistus": "tarkka"
       }
@@ -283,40 +283,40 @@
     {
       "variantti": "tulo",
       "syote": {
-        "a": "2.00",
-        "b": "2.0"
+        "x": "2.00",
+        "y": "2.0"
       },
       "vastaus": "4.0"
     },
     {
       "variantti": "tulo",
       "syote": {
-        "a": "9.99",
-        "b": "9.9"
+        "x": "9.99",
+        "y": "9.9"
       },
       "vastaus": "99"
     },
     {
       "variantti": "tulo",
       "syote": {
-        "a": "3.46",
-        "b": "5.2"
+        "x": "3.46",
+        "y": "5.2"
       },
       "vastaus": "18"
     },
     {
       "variantti": "tulo",
       "syote": {
-        "a": "4.37",
-        "b": "2.5"
+        "x": "4.37",
+        "y": "2.5"
       },
       "vastaus": "11"
     },
     {
       "variantti": "tulo",
       "syote": {
-        "a": "4.30",
-        "b": "3.5"
+        "x": "4.30",
+        "y": "3.5"
       },
       "vastaus": "15"
     },

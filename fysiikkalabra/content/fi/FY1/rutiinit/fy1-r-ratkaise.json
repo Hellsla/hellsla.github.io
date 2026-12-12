@@ -1,0 +1,80 @@
+{
+ "v": 1,
+ "nimi": "Kaavan ratkaiseminen",
+ "variantit": {
+  "tilavuus": {
+   "tilanne": {
+    "neste": "Nestenäytteen massa on ${{m}}\\,\\text{g}$ ja tiheys ${{r}}\\,\\text{g/cm}^{3}$. Tiheyden kaava on $\\rho=\\dfrac{m}{V}$.",
+    "kappale": "Metallikappaleen massa on ${{m}}\\,\\text{g}$ ja tiheys ${{r}}\\,\\text{g/cm}^{3}$. Tiheyden kaava on $\\rho=\\dfrac{m}{V}$."
+   },
+   "kysymys": "Laske tilavuus yksikössä $\\text{cm}^{3}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{g}$, $\\rho={{r}}\\,\\text{g/cm}^{3}$. Kysytty: tilavuus $V$ yksikössä $\\text{cm}^{3}$.",
+    "**Periaate.** Kaava sitoo suureet toisiinsa. Kun kaksi suuretta tunnetaan, kolmannen saa ratkaistua: ensin symbolein, vasta sitten luvut.",
+    "**Kaava.** $\\rho=\\dfrac{m}{V}\\ \\Rightarrow\\ V=\\dfrac{m}{\\rho}$ (kerrotaan puolittain $V$:llä ja jaetaan $\\rho$:lla).",
+    "**Muunnokset.** Ei tarvita: $\\text{g}$, $\\text{g/cm}^{3}$ ja $\\text{cm}^{3}$ sopivat yhteen.",
+    "**Sijoitus.** $V=\\dfrac{ {{m}}\\,\\text{g} }{ {{r}}\\,\\text{g/cm}^{3} }$",
+    "**Vastaus.** $V={{a}}\\,\\text{cm}^{3}$. Epätarkimmassa annetussa luvussa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus kertomalla takaisin: $\\rho V={{r}}\\,\\text{g/cm}^{3}\\cdot{{a}}\\,\\text{cm}^{3}\\approx{{m}}\\,\\text{g}$."
+   ]
+  },
+  "massa": {
+   "tilanne": {
+    "neste": "Nestenäytteen tilavuus on ${{V}}\\,\\text{cm}^{3}$ ja tiheys ${{r}}\\,\\text{g/cm}^{3}$. Tiheyden kaava on $\\rho=\\dfrac{m}{V}$.",
+    "kappale": "Metallikappaleen tilavuus on ${{V}}\\,\\text{cm}^{3}$ ja tiheys ${{r}}\\,\\text{g/cm}^{3}$. Tiheyden kaava on $\\rho=\\dfrac{m}{V}$."
+   },
+   "kysymys": "Laske massa yksikössä $\\text{g}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $V={{V}}\\,\\text{cm}^{3}$, $\\rho={{r}}\\,\\text{g/cm}^{3}$. Kysytty: massa $m$ yksikössä $\\text{g}$.",
+    "**Periaate.** Kaava sitoo suureet toisiinsa. Kun kaksi suuretta tunnetaan, kolmannen saa ratkaistua: ensin symbolein, vasta sitten luvut.",
+    "**Kaava.** $\\rho=\\dfrac{m}{V}\\ \\Rightarrow\\ m=\\rho V$ (kerrotaan puolittain $V$:llä).",
+    "**Muunnokset.** Ei tarvita: $\\text{g/cm}^{3}\\cdot\\text{cm}^{3}=\\text{g}$.",
+    "**Sijoitus.** $m={{r}}\\,\\text{g/cm}^{3}\\cdot{{V}}\\,\\text{cm}^{3}$",
+    "**Vastaus.** $m={{a}}\\,\\text{g}$. Epätarkimmassa annetussa luvussa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $\\dfrac{m}{V}=\\dfrac{ {{a}}\\,\\text{g} }{ {{V}}\\,\\text{cm}^{3} }\\approx{{r}}\\,\\text{g/cm}^{3}$."
+   ]
+  },
+  "aika": {
+   "tilanne": {
+    "kavelija": "Kävelijä etenee tasaisella nopeudella: ${{v}}\\,\\text{m/s}$. Hän kulkee matkan ${{s}}\\,\\text{m}$. Nopeuden kaava on $v=\\dfrac{s}{t}$.",
+    "juoksija": "Juoksija etenee tasaisella nopeudella: ${{v}}\\,\\text{m/s}$. Hän kulkee matkan ${{s}}\\,\\text{m}$. Nopeuden kaava on $v=\\dfrac{s}{t}$.",
+    "pyorailija": "Pyöräilijä etenee tasaisella nopeudella: ${{v}}\\,\\text{m/s}$. Hän kulkee matkan ${{s}}\\,\\text{m}$. Nopeuden kaava on $v=\\dfrac{s}{t}$."
+   },
+   "kysymys": "Laske kulkemiseen kuluva aika yksikössä $\\text{s}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $s={{s}}\\,\\text{m}$, $v={{v}}\\,\\text{m/s}$. Kysytty: aika $t$ yksikössä $\\text{s}$.",
+    "**Periaate.** Kaava sitoo suureet toisiinsa. Kun kaksi suuretta tunnetaan, kolmannen saa ratkaistua: ensin symbolein, vasta sitten luvut.",
+    "**Kaava.** $v=\\dfrac{s}{t}\\ \\Rightarrow\\ t=\\dfrac{s}{v}$ (kerrotaan puolittain $t$:llä ja jaetaan $v$:llä).",
+    "**Muunnokset.** Ei tarvita: $\\text{m}/(\\text{m/s})=\\text{s}$.",
+    "**Sijoitus.** $t=\\dfrac{ {{s}}\\,\\text{m} }{ {{v}}\\,\\text{m/s} }$",
+    "**Vastaus.** $t={{a}}\\,\\text{s}$. Epätarkimmassa annetussa luvussa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $v t={{v}}\\,\\text{m/s}\\cdot{{a}}\\,\\text{s}\\approx{{s}}\\,\\text{m}$."
+   ]
+  },
+  "matka": {
+   "tilanne": {
+    "kavelija": "Kävelijä etenee tasaisella nopeudella: ${{v}}\\,\\text{m/s}$. Hän kulkee ajan ${{t}}\\,\\text{s}$. Nopeuden kaava on $v=\\dfrac{s}{t}$.",
+    "juoksija": "Juoksija etenee tasaisella nopeudella: ${{v}}\\,\\text{m/s}$. Hän kulkee ajan ${{t}}\\,\\text{s}$. Nopeuden kaava on $v=\\dfrac{s}{t}$.",
+    "pyorailija": "Pyöräilijä etenee tasaisella nopeudella: ${{v}}\\,\\text{m/s}$. Hän kulkee ajan ${{t}}\\,\\text{s}$. Nopeuden kaava on $v=\\dfrac{s}{t}$."
+   },
+   "kysymys": "Laske kuljettu matka yksikössä $\\text{m}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $v={{v}}\\,\\text{m/s}$, $t={{t}}\\,\\text{s}$. Kysytty: matka $s$ yksikössä $\\text{m}$.",
+    "**Periaate.** Kaava sitoo suureet toisiinsa. Kun kaksi suuretta tunnetaan, kolmannen saa ratkaistua: ensin symbolein, vasta sitten luvut.",
+    "**Kaava.** $v=\\dfrac{s}{t}\\ \\Rightarrow\\ s=v\\,t$ (kerrotaan puolittain $t$:llä).",
+    "**Muunnokset.** Ei tarvita: $\\text{m/s}\\cdot\\text{s}=\\text{m}$.",
+    "**Sijoitus.** $s={{v}}\\,\\text{m/s}\\cdot{{t}}\\,\\text{s}$",
+    "**Vastaus.** $s={{a}}\\,\\text{m}$. Epätarkimmassa annetussa luvussa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $\\dfrac{s}{t}=\\dfrac{ {{a}}\\,\\text{m} }{ {{t}}\\,\\text{s} }\\approx{{v}}\\,\\text{m/s}$."
+   ]
+  }
+ },
+ "virheet": {
+  "tilavuus-kerrottu": "Massan ja tiheyden tulo ei ole tilavuus. Ratkaise $V$ kaavasta $\\rho=m/V$: tilavuus on massa jaettuna tiheydellä.",
+  "tilavuus-kaanteinen": "Tulos on tilavuuden käänteisluku. Tilavuus on massa jaettuna tiheydellä, ei tiheys jaettuna massalla.",
+  "massa-jaettu": "Tiheys jaettuna tilavuudella ei ole massa. Ratkaise $m$ kaavasta $\\rho=m/V$: kerro puolittain tilavuudella, jolloin $m=\\rho V$.",
+  "aika-kerrottu": "Matkan ja nopeuden tulo ei ole aika. Ratkaise $t$ kaavasta $v=s/t$: aika on matka jaettuna nopeudella.",
+  "aika-kaanteinen": "Tulos on ajan käänteisluku. Aika on matka jaettuna nopeudella, ei nopeus jaettuna matkalla.",
+  "matka-jaettu": "Nopeus jaettuna ajalla ei ole matka. Ratkaise $s$ kaavasta $v=s/t$: kerro puolittain ajalla, jolloin $s=v\\,t$."
+ }
+}
