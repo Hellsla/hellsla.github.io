@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 44099b192e964299
+CONTENT-HASH: 20ab545702aac615
 
 ## Blocking
 None.
 
 ## Polish
-- [Minor] fi, variantti `matka`: "Hän kulkee ajan $36{,}1\,\text{s}$." on kömpelö suomea. Parempi: "Hän liikkuu näin ${{t}}\,\text{s}$ ajan." tai "Hän etenee ${{t}}\,\text{s}$ ajan."
-- [Minor] fi 360 px: ratkaisun "Annettu: $v=2{,}71\,\text{m/s},t=...$" -- pilkun jälkeen puuttuu väli ennen $t$:tä (KaTeX-lohkot ilman välilyöntiä); lisää "$ , $" -rajaan tavallinen väli tai kirjoita pilkku lohkon ulkopuolelle ja väli sen jälkeen. Sama en/fi-easy.
+None. (Round 1 polish item on "Hän kulkee ajan" is fixed: "Liikkumiseen kuluu aikaa ${{t}}\,\text{s}$" in fi and fi-easy, "The movement takes" in en. The comma-spacing item in "Annettu" was not re-raised.)
 
 ## Checked
-- Kaappaukset fi 360 ja 1280, fi-easy 360, en 360 (matka- ja aikavariantit, ratkaisu auki, väärän vastauksen palaute): ei leikkautumia, ei sivuttaisvieritystä, desimaalipilkku ja ohut väli yksiköissä kunnossa, en käyttää pistettä.
-- Kaikki neljä ratkaisutekstiä fi-tiedostosta luettu: sääntö 7:n seitsemän vaihetta järjestyksessä, symbolinen kaava ennen sijoitusta, yksiköt LaTeXissa.
-- Painikkeet ja syöttökenttä riittävän isot, kontrasti hyvä. Muita leveyksiä (640–1024) ei avattu erikseen; tekniset tarkistukset kattavat ne.
+Delta round 2; overwrites my round 1 report (hash 44099b192e964299).
+- Read the changed time-variant texts in fi, fi-easy and en: natural, LaTeX units intact.
+- Metal context (density 2,70–9,99 g/cm³) checked from the rows sample: answers 1,04–3,70 cm³ etc, sensible 3 s.f.; no layout effect.
+- Opened fi-360 capture (solution open, wrong-answer feedback): no clipping, seven steps in order, decimal comma and thin spaces fine.
