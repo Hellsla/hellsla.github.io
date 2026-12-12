@@ -210,7 +210,7 @@
     "language": "en",
     "theme": "kiviruukki",
     "kind_note": false,
-    "description": "Transatlantic Space Camp is a space course taught in English. You try out physics in real experiments, build and test a prototype of your own, and write for a science and science-fiction magazine. A collaboration with students in Florida, USA is planned (to be confirmed)."
+    "description": "Transatlantic Space Camp is a space course taught in English. You try out physics in real experiments, build and test a prototype and write for a science magazine. A collaboration with students in Florida, USA is planned (to be confirmed)."
   },
   "AHJO1": {"title": "Ahjo 1", "subtitle": "Basics of 3D modelling, 3D printing, electronics and robotics.", "school": "Kiviruukki upper secondary school", "description": "In the Ahjo 1 course you learn the basics of 3D modelling, 3D printing, electronics and robotics."},
   "AHJO2": {"title": "Ahjo 2", "subtitle": "Design, build and test your own prototype.", "school": "Kiviruukki upper secondary school", "description": "In the Ahjo 2 course you design, build and test your own prototype."},
