@@ -651,7 +651,7 @@
     "**From the figure:** The peak of the curve is at the wavelength $\\lambda_\\text{max} = 1.2\\,\\mu\\text{m} = 1.2 \\cdot 10^{-6}\\,\\text{m}$.",
     "**Principle:** Wien's displacement law is $\\lambda_\\text{max} = \\dfrac{b}{T}$, so $T = \\dfrac{b}{\\lambda_\\text{max}}$.",
     "**Substitution:** $T = \\dfrac{2.898 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}}{1.2 \\cdot 10^{-6}\\,\\text{m}} = 2415\\,\\text{K}$.",
-    "**Reasonableness:** The peak is in the infrared, and the body glows reddish. The temperature is about $2\\,100\\,^\\circ\\text{C}$, like a filament or the hot surface of a furnace."
+    "**Reasonableness:** The peak is in the infrared, and the body glows reddish. The temperature is about $2100\\,{}^{\\circ}\\text{C}$, like a filament or the hot surface of a furnace."
    ]
   },
   {

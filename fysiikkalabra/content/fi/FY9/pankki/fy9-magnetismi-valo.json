@@ -651,7 +651,7 @@
     "**Kuvasta:** Käyrän huippu on aallonpituudella $\\lambda_\\text{max} = 1{,}2\\,\\mu\\text{m} = 1{,}2 \\cdot 10^{-6}\\,\\text{m}$.",
     "**Periaate:** Wienin siirtymälaki $\\lambda_\\text{max} = \\dfrac{b}{T}$, joten $T = \\dfrac{b}{\\lambda_\\text{max}}$.",
     "**Sijoitus:** $T = \\dfrac{2{,}898 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}}{1{,}2 \\cdot 10^{-6}\\,\\text{m}} = 2415\\,\\text{K}$.",
-    "**Järkevyys:** Huippu on infrapunassa, ja kappale hehkuu punertavana. Lämpötila on noin $2\\,100\\,^\\circ\\text{C}$, kuten hehkulangalla tai uunin kuumalla pinnalla."
+    "**Järkevyys:** Huippu on infrapunassa, ja kappale hehkuu punertavana. Lämpötila on noin $2100\\,{}^{\\circ}\\text{C}$, kuten hehkulangalla tai uunin kuumalla pinnalla."
    ]
   },
   {
