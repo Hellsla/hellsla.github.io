@@ -1,12 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 078af3bd35e90d33
+CONTENT-HASH: 714294d8ed502d9e
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-- Diff is one pending-text change in inquiry.json: "Teoriatiivistelmän kohdan" became "Teorian kohdan", the same section name the stage shows in the captures (stage Teoria). It makes the pointer match the page.
-- The wording is correct Finnish and still names the section "Maailmankaikkeus laajenee", so the student knows where to read.
-- The change reveals no answer and does not touch the reveal gate (after teoria-osa).
-- The rest of the lesson is as passed earlier; the previous Polish items stand.
+- Changed Ennusta prediction: each option shows a small qualitative sketch (labelled axes, no numbers) beside its text; the sketches give shapes only, so the student must still decide which shape the physics supports and nothing reveals the model values before the experiment.
+- Four options, each a different curve shape that matches its text; each distractor is a recognisable misconception.
+- Figures are legible and uncluttered in the 390 px capture; the option text carries the meaning, so the figure is not colour-dependent.
+- Commitment, justify and reveal-after-experiment settings are unchanged; each option's feedback still refutes or supports with model values.
+- Plain Selkeä suomi in the option texts; physics terms unchanged; workload unchanged.
+- Rest of the lesson (path, goals, staging, exit ticket) unchanged and not re-judged beyond the packet's checks.
