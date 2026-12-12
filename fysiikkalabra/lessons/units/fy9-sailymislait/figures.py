@@ -103,172 +103,90 @@ def hero():
 ACCENT = "#1a4d2e"                                        # the site's own dark green (site.css --accent, the buttons)
 
 
-# ---- the situation pictures of the recognition chart (work queue 44.7): the same kit and card in every FY9 unit ----------------
-# A picture is drawn in its own frame of PW x PH figure units, local coordinates; symbols only (no words), vectors with an
-# overline, force red and solid, velocity blue and acceleration orange with an open head (scripts/fbd.py conventions), and
-# a quantity is always named by its label, never by its colour alone.
-import math
-from fbd import FORCE, VELOCITY, ACCEL
-PW, PH, S, FLOOR = 322, 74, 1.6, "#fbfaf6"      # the frame, the local height of a picture and its scale (144 x 74 local units)
-PHF = round(PH * S) + 8
-
-
-def _pic(f, x, y, draw):
-    """The picture's frame, the whole width of the card; the picture is drawn 144 x 74 local units, scaled by S and centred."""
-    f.rect(x, y, PW, PHF, FLOOR, RULE, 1.5, 8)
-    f.add(f'<g transform="translate({n(x + (PW - 144 * S) / 2)},{n(y + 4)}) scale({S})">'); draw(f); f.add("</g>")
-
-
-def _t(f, x, y, tex, col=INK, anchor="middle", w=None):
-    return f.tex(x, y, tex, anchor, col, size=11, w=w)
-
-
-def _arr(f, x1, y1, x2, y2, col=FORCE, kind="force"):
-    """A force (solid head) or a velocity or acceleration (open head) from (x1, y1) to the tip (x2, y2)."""
-    if kind == "force": return f.arrow(x1, y1, x2, y2, col, 2.5, 8)
-    L = math.hypot(x2 - x1, y2 - y1); ux, uy = (x2 - x1) / L, (y2 - y1) / L
-    f.line(x1, y1, x2 - ux, y2 - uy, col, 2)
-    for s in (1, -1):
-        f.line(x2, y2, x2 - 8 * ux - s * 4.5 * uy, y2 - 8 * uy + s * 4.5 * ux, col, 2, cap="round")
-
-
-def _floor(f, y, rough=False, x0=8, x1=136):
-    f.line(x0, y, x1, y, INK, 2.5, cap="round")
-    if rough:
-        for x in range(x0 + 4, x1 - 4, 9): f.line(x, y + 1, x - 5, y + 7, MUTED, 1.5, cap="round")
-
-
-def _box(f, cx, yb, w=28, h=20, fill=SAND_LIGHT):
-    f.rect(cx - w / 2, yb - h, w, h, fill, "#a97a35", 2, 2)
-
-
-def _dim(f, x1, x2, y, tex, col=INK, label_dy=9):
-    """A dimension line with ticks between x1 and x2 at height y, its label under it."""
-    f.line(x1, y, x2, y, col, 1.5)
-    for x in (x1, x2): f.line(x, y - 4, x, y + 4, col, 1.5)
-    _t(f, (x1 + x2) / 2, y + label_dy, tex, col)
-
-
-def _axes(f, x0, y0, x1, y1, xl, yl):
-    """Two axes from the origin (x0, y0) to their ends (x1 right, y1 up), each named at its tip."""
-    _arr(f, x0, y0, x1, y0, INK, "motion"); _arr(f, x0, y0, x0, y1, INK, "motion")
-    _t(f, x1 - 1, y0 + 9, xl, INK, "end"); _t(f, x0 + 5, y1 - 2, yl, INK, "start")
-
-
-def _layout(rows, top=98, gap=14):
-    """The top and height of each card; a row is (sign, choice lines, law, pill width, picture, wide); `wide` puts the law's pill on a row of its own under the choice."""
-    hs = []
-    for r in rows:
-        body = max(1, len(r[1])) * 22 + (30 if r[5] else 0)
-        hs.append(46 + body + 6 + PHF + 8)
-    ys = [top + sum(hs[:k]) + gap * k for k in range(len(rows))]
-    return ys, hs, ys[-1] + hs[-1] + 8
-
-
-def _cards(f, rows, ys, hs, x0=30, x1=372):
-    """One card per sign: the sign on top, then the choice and the law's pill, and under them the situation picture the width of the card."""
-    for (sign, choice, law, pw, pic, wide), y, h in zip(rows, ys, hs):
-        f.line(14, y + h / 2, x0, y + h / 2, RULE, 3)
-        f.rect(x0, y, x1 - x0, h, WHITE, MUTED, 2, 10)
-        f.tex(x0 + 14, y + 22, sign, "start", INK, size=19, w=x1 - x0 - 28)
-        f.line(x0 + 10, y + 40, x1 - 10, y + 40, RULE_LIGHT, 1.5)
-        for k, c in enumerate(choice): f.tex(x0 + 14, y + 56 + 22 * k, c, "start", MUTED, size=17, w=168)
-        body = max(1, len(choice)) * 22 + (30 if wide else 0)
-        py = y + 56 + 22 * len(choice) + 6 if wide else y + 56
-        px = x0 + 14 if wide else x1 - 10 - pw
-        f.rect(px, py - 12, pw, 24, ACCENT, ACCENT, 2, 8)
-        f.tex(px + pw / 2, py + 1, law, "middle", WHITE, size=17, w=pw - 8)
-        _pic(f, x0 + 10, y + 46 + body + 6, pic)
-
-
-def _sl_ball(f, x, y, r=6, fill=SAND):
-    f.circle(x, y, r, fill, "#a97a35", 2)
+# ---- the icons of the recognition chart (work queue 67.2; teacher 2026-12-06, B 300 and B 301): scripts/tunnistuskaavio.py ----
+# An icon is drawn straight into 64 x 64 units with the kit of tunnistuskaavio.py: four colours (G outlines and letters,
+# O the acting quantity (a force, power), L the matter (a body, a ball), Q the secondary (velocity, the wall)), symbols
+# only, and every coloured mark has its symbol beside it.
+import tunnistuskaavio as K
+from tunnistuskaavio import G, O, L, Q, it, iarr, iline, idots, idim
 
 
 def _sl_mekaaninen(f):
-    f.path("M10,14 C26,50 44,58 70,58 L134,58", "none", INK, 2.5)
-    f.line(10, 12, 118, 12, MUTED, 1.5, "4 3")
-    _sl_ball(f, 12, 10, 5); _sl_ball(f, 60, 52, 5)
-    _arr(f, 70, 46, 96, 46, VELOCITY, "motion"); _t(f, 100, 46, r"\overline{v}", VELOCITY, "start")
-    f.line(122, 14, 122, 58, INK, 1.5); f.line(118, 14, 126, 14, INK, 1.5); f.line(118, 58, 126, 58, INK, 1.5)
-    _t(f, 129, 36, r"h", INK, "start")
+    iline(f, "M6,12 C16,44 30,54 56,54")                                          # the track
+    iline(f, "M6,8 H48", Q, 1.2, "3 2.5")
+    f.circle(8, 8, 3.8, L, G, 1.5); f.circle(32, 50, 3.8, L, G, 1.5)             # the ball at the start and at the end
+    iarr(f, 36, 42, 52, 42, Q); it(f, 44, 33, r"\overline{v}", "middle", 11, 14)
+    idim(f, 60, 8, 54); it(f, 52, 22, r"h", "middle", 11, 8)
 
 
 def _sl_tyo(f):
-    _floor(f, 48, True); _box(f, 50, 48, 28, 18)
-    _arr(f, 64, 38, 100, 38); _t(f, 112, 38, r"\overline{F}", FORCE, "start")
-    _arr(f, 36, 48, 14, 48); _t(f, 24, 34, r"\overline{F}_{\mu}", FORCE)
-    f.line(50, 62, 100, 62, INK, 1.5); f.line(50, 58, 50, 66, INK, 1.5); f.line(100, 58, 100, 66, INK, 1.5); _t(f, 75, 70, r"s", INK, "middle", 8)
+    iline(f, "M3,44 H61")
+    f.rect(14, 28, 16, 16, L, G, 1.5, 1.5)
+    iarr(f, 30, 34, 48, 34); it(f, 40, 23, r"\overline{F}", "middle", 11, 12)
+    iarr(f, 14, 39, 3, 39); it(f, 14, 52, r"\overline{F}_{\mu}", "middle", 11, 22)
+    iline(f, "M14,58 H56 M14,54 v8 M56,54 v8", G, 1.2); it(f, 37, 51, r"s", "middle", 11, 8)
 
 
 def _sl_liike(f):
-    _floor(f, 50); _box(f, 50, 50, 32, 20)
-    _t(f, 50, 40, r"m", INK, "middle", 12)
-    _arr(f, 70, 40, 112, 40, VELOCITY, "motion"); _t(f, 118, 40, r"\overline{v}", VELOCITY, "start")
+    iline(f, "M4,48 H60")
+    f.rect(8, 30, 24, 18, L, G, 1.5, 1.5); it(f, 20, 39, r"m", "middle", 12, 12)
+    iarr(f, 36, 38, 58, 38, Q); it(f, 47, 28, r"\overline{v}", "middle", 11, 14)
 
 
 def _sl_korkeus(f):
-    _floor(f, 62); _box(f, 60, 28, 28, 20)
-    _t(f, 60, 18, r"m", INK, "middle", 12)
-    _arr(f, 72, 28, 72, 58); _t(f, 80, 52, r"\overline{G}", FORCE, "start")
-    f.line(110, 28, 110, 62, INK, 1.5); f.line(106, 28, 114, 28, INK, 1.5); f.line(106, 62, 114, 62, INK, 1.5); _t(f, 118, 46, r"h", INK, "start", 8)
-    f.line(88, 28, 106, 28, MUTED, 1.2, "3 3")
+    iline(f, "M4,60 H60")
+    f.rect(12, 18, 22, 16, L, G, 1.5, 1.5); it(f, 23, 26, r"m", "middle", 12, 12)
+    iarr(f, 28, 34, 28, 56); it(f, 17, 48, r"\overline{G}", "middle", 11, 14)
+    iline(f, "M34,18 H52", Q, 1.2, "3 2.5"); idim(f, 55, 18, 60); it(f, 46, 38, r"h", "middle", 11, 8)
 
 
 def _sl_tormays(f):
-    _floor(f, 50)
-    _box(f, 36, 50, 28, 20, COLD_LIGHT); _box(f, 108, 50, 28, 20)
-    _t(f, 36, 40, r"m_1", INK, "middle", 14); _t(f, 108, 40, r"m_2", INK, "middle", 14)
-    _arr(f, 50, 24, 70, 24, VELOCITY, "motion"); _t(f, 46, 12, r"\overline{v}_1", VELOCITY)
-    _arr(f, 94, 24, 74, 24, VELOCITY, "motion"); _t(f, 100, 12, r"\overline{v}_2", VELOCITY)
+    iline(f, "M3,50 H61")
+    f.rect(5, 32, 20, 18, L, G, 1.5, 1.5); f.rect(38, 30, 20, 20, L, G, 1.5, 1.5)
+    it(f, 15, 41, r"m_1", "middle", 11, 14); it(f, 48, 40, r"m_2", "middle", 11, 14)
+    iarr(f, 6, 22, 26, 22, Q); it(f, 12, 10, r"\overline{v}_1", "middle", 11, 16)
+    iarr(f, 58, 22, 38, 22, Q); it(f, 52, 10, r"\overline{v}_2", "middle", 11, 16)
 
 
 def _sl_kimmoisa(f):
-    _sl_ball(f, 56, 37, 10, COLD_LIGHT); _sl_ball(f, 86, 37, 10)
-    _arr(f, 44, 37, 14, 37, VELOCITY, "motion"); _t(f, 24, 24, r"\overline{v}_1", VELOCITY)
-    _arr(f, 98, 37, 128, 37, VELOCITY, "motion"); _t(f, 118, 24, r"\overline{v}_2", VELOCITY)
+    f.circle(26, 34, 8, L, G, 1.5); f.circle(42, 34, 8, L, G, 1.5)
+    iarr(f, 16, 34, 3, 34, Q); it(f, 10, 20, r"\overline{v}_1", "middle", 11, 16)
+    iarr(f, 52, 34, 62, 34, Q); it(f, 54, 20, r"\overline{v}_2", "middle", 11, 16)
 
 
 def _sl_impulssi(f):
-    f.rect(114, 8, 10, 58, "#adb5bd", INK, 2, 1)
-    _sl_ball(f, 92, 37, 8)
-    _arr(f, 30, 28, 70, 28, VELOCITY, "motion"); _t(f, 50, 16, r"\overline{v}", VELOCITY)
-    _arr(f, 70, 48, 30, 48, VELOCITY, "motion"); _t(f, 50, 60, r"\overline{v}'", VELOCITY)
-    _arr(f, 100, 37, 78, 37); _t(f, 88, 14, r"\overline{F}", FORCE)
+    f.rect(54, 6, 6, 52, Q, G, 1.5, 1)
+    f.circle(45, 33, 6, L, G, 1.5)
+    iarr(f, 4, 18, 36, 18, Q); it(f, 20, 8, r"\overline{v}", "middle", 11, 14)
+    iarr(f, 36, 50, 4, 50, Q); it(f, 20, 59, r"\overline{v}'", "middle", 11, 14)
+    iarr(f, 39, 33, 24, 33); it(f, 31, 25, r"\overline{F}", "middle", 11, 12)
 
 
 def _sl_hyoty(f):
-    f.block_arrow(4, 34, 48, 34, HEAT_LIGHT, 22, 22, 0)
-    f.block_arrow(48, 26, 112, 26, HEAT, 14, 24, 14)
-    f.block_arrow(48, 42, 100, 62, "#d0d5da", 8, 16, 10)
-    _t(f, 24, 14, r"P_\text{o}", INK); _t(f, 128, 26, r"P_\text{a}", INK, "middle", 28)
+    f.rect(2, 24, 22, 16, L, G, 1.5, 1); it(f, 13, 32, r"P_\text{o}", "middle", 10.5, 18)
+    f.path("M24,25 H46 V19 L60,29 L46,39 V33 H24 Z", O, None, 0)
+    it(f, 42, 10, r"P_\text{a}", "middle", 11, 18)
+    iarr(f, 24, 42, 50, 56, Q, 4.5, 7)
 
 
-def kartta():
+def kartta(cols=1):
     """The recognition chart (teacher 2026-11-15, replaces the concept map): "Mistä tunnistan, mitä lakia käytän?". One
-    card per sign in the task's own words: the sign on top, the choice it leads to and, as the result in a pill in the
-    site's dark green, the law or method (no list of formulas), and under them a situation picture of the sign (work queue
-    44.7, teacher 2026-12-03). A row is (sign, choice lines, law, pill width, picture, law on a row of its own). Stacked
-    for a phone: a spine down the left from the start box."""
+    row per sign in the task's own words: its icon, the sign, the choice it leads to and, as the result in a pill, the
+    law or method (no list of formulas). A row is (sign, choice, law, pill width, icon). The compact layout (work queue
+    67.2, B 300 and B 301): rows without frames in three layouts from the same rows, one column for a phone and print
+    (`kartta`), two for a tablet (`kartta-2`) and three from 1024 px (`kartta-3`); site.css shows one of them. A formula
+    wider than the row's text is set in `\\small`."""
     rows = [
-        (r"\text{ei kitkaa, vain painovoima}", [r"\to\ \text{mekaaninen energia säilyy}"], r"E_{\text{p}0} + E_{\text{k}0} = E_\text{p} + E_\text{k}", 230, _sl_mekaaninen, True),
-        (r"\text{kitka tai moottori tekee työtä}", [r"\to\ \text{energiaperiaate}"], r"E_{\text{p}0} + E_{\text{k}0} + W = E_\text{p} + E_\text{k}", 290, _sl_tyo, True),
-        (r"\text{kappale liikkuu}", [r"\to\ \text{liike-energia}"], r"E_\text{k} = \tfrac12 mv^2", 124, _sl_liike, False),
-        (r"\text{korkeus muuttuu}", [r"\to\ \text{potentiaalienergia}"], r"E_\text{p} = mgh", 106, _sl_korkeus, False),
-        (r"\text{törmäys tai räjähdys}", [r"\to\ \text{liikemäärä säilyy}"], r"\overline{p}_\text{ennen} = \overline{p}_\text{jälkeen}", 210, _sl_tormays, True),
-        (r"\text{kimmoisa törmäys}", [r"\to\ \text{liike-energia säilyy}"], r"\Delta E_\text{k} = 0", 100, _sl_kimmoisa, False),
-        (r"\text{voima vaikuttaa tietyn ajan}", [r"\to\ \text{impulssi}"], r"\overline{I} = \Delta\overline{p}", 116, _sl_impulssi, False),
-        (r"\text{teho tai hyötysuhde kysytään}", [r"\to\ \text{hyötysuhde}"], r"\eta = P_\text{a}/P_\text{o}", 124, _sl_hyoty, False),
+        (r"\text{ei kitkaa, vain painovoima}", r"\to\ \text{mekaaninen energia säilyy}", r"\small E_{\text{p}0} + E_{\text{k}0} = E_\text{p} + E_\text{k}", 230, _sl_mekaaninen),
+        (r"\text{kitka tai moottori tekee työtä}", r"\to\ \text{energiaperiaate}", r"\small E_{\text{p}0} + E_{\text{k}0} + W = E_\text{p} + E_\text{k}", 256, _sl_tyo),
+        (r"\text{kappale liikkuu}", r"\to\ \text{liike-energia}", r"E_\text{k} = \tfrac12 mv^2", 124, _sl_liike),
+        (r"\text{korkeus muuttuu}", r"\to\ \text{potentiaalienergia}", r"E_\text{p} = mgh", 106, _sl_korkeus),
+        (r"\text{törmäys tai räjähdys}", r"\to\ \text{liikemäärä säilyy}", r"\overline{p}_\text{ennen} = \overline{p}_\text{jälkeen}", 210, _sl_tormays),
+        (r"\text{kimmoisa törmäys}", r"\to\ \text{liike-energia säilyy}", r"\Delta E_\text{k} = 0", 100, _sl_kimmoisa),
+        (r"\text{voima vaikuttaa tietyn ajan}", r"\to\ \text{impulssi}", r"\overline{I} = \Delta\overline{p}", 116, _sl_impulssi),
+        (r"\text{teho tai hyötysuhde kysytään}", r"\to\ \text{hyötysuhde}", r"\eta = P_\text{a}/P_\text{o}", 124, _sl_hyoty),
     ]
-    hub_h, x0, x1 = 72, 30, 372
-    ys, hs, height = _layout(rows)
-    f = Fig("fy9sl-kartta", height, ARIA_KARTTA, width=380, size=21)
-    f.line(14, hub_h + 8, 14, ys[-1] + hs[-1] / 2, RULE, 3)
-    f.rect(8, 8, 364, hub_h, SAND_LIGHT, SAND, 2.5, 12)
-    f.tex(190, 8 + 26, r"\textbf{mistä tunnistan lain?}", "middle", INK, w=330)
-    f.tex(190, 8 + 54, r"\text{ensin tunnusmerkki, sitten laki}", "middle", INK, size=17, w=340)
-    _cards(f, rows, ys, hs)
-    return f.svg()
+    return K.rivit("fy9sl-kartta", ARIA_KARTTA, r"\textbf{mistä tunnistan lain?}", r"\text{ensin tunnusmerkki, sitten laki}", rows, cols)
 
 
 ARIA_KARTTA = ('Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Katso ensin tehtävän tunnusmerkki. Jokaisen tunnusmerkin alla on tilannekuva. '
@@ -391,7 +309,8 @@ def tuuli():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "kartta": kartta, "tormays": tormays, "pysahtyminen": pysahtyminen, "tuuli": tuuli}
+FIGURES = {"hero": hero, "kartta": kartta, "kartta-2": lambda: kartta(2), "kartta-3": lambda: kartta(3), "tormays": tormays, "pysahtyminen": pysahtyminen, "tuuli": tuuli}
+LAYOUTS = {"kartta-2": "kartta", "kartta-3": "kartta"}        # the two- and three-column layouts of `kartta` (scripts/tunnistuskaavio.py): one figure in the catalog
 REUSE = {"kartta": "reveals: the key laws of FY4 mechanical energy and momentum",
          "tormays": "reveals: the coupled wagons keep the momentum and lose half of the kinetic energy",
          "pysahtyminen": "safe: the (t, v) graph of a stop, reaction then braking, no numbers",

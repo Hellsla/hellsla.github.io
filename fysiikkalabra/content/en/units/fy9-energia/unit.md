@@ -18,175 +18,410 @@ The problem asks how fast energy is transformed and how large a share of it beco
 How fast energy is transformed is told by power. How large a share becomes useful is told by efficiency.
 ```
 
-<svg data-fig="kartta" viewBox="0 0 380 1928" role="img" aria-label="Recognition chart: how do I know which law to use? Start by listing the forms of energy and see which sign of the task fits. Under each sign is a situation picture. Isolated system: energy is conserved, so the energy at the start equals the energy at the end. The picture shows a ball at the top of a track at height h and at the bottom, where its velocity is large. Energy over time: power is the change in energy divided by the time. The picture shows energy delta E going to a lamp and, beside it, a stopwatch showing the time delta t. Steady power, duration known: energy is power times time. The picture is a graph of power against time; the rectangle under the horizontal line is the energy E. Kilowatt-hours: convert to joules, one kilowatt-hour is 3.6 megajoules. The picture shows an electricity meter marked kilowatt-hour. Useful energy and energy taken in: efficiency is the useful energy divided by the energy taken in. The picture shows a wide arrow, the energy taken in W o, splitting into a narrower arrow of useful energy W a and a grey arrow of heat Q. Several devices in a row: multiply the efficiencies of the stages. The picture shows energy passing through three devices, eta one, eta two and eta three, one after another. Fuel, heat of combustion: the heat released is the heat of combustion times the mass. The picture shows a burning log of mass m giving off heat Q. A force moves a body a distance: work is force times distance. The picture shows a box pulled to the right by a force F and moved a distance s." style="max-width:100%;font-size:21px">
-  <line x1="14" y1="80" x2="14" y2="1816" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="8" y="8" width="364" height="72" rx="12" fill="#f1dfb5" stroke="#d9b26a" stroke-width="2.5"/>
-  <foreignObject x="25" y="21.5" width="330" height="25" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:21px">$\textbf{how do I tell the law?}$</div></foreignObject>
-  <foreignObject x="20" y="52" width="340" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px">$\text{forms of energy first, then the sign}$</div></foreignObject>
-  <line x1="14" y1="217" x2="30" y2="217" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="98" width="342" height="238" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="108.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{isolated system}$</div></foreignObject>
-  <line x1="40" y1="138" x2="362" y2="138" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="144" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{energy is conserved}$</div></foreignObject>
-  <rect x="44" y="170" width="220" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="48" y="173" width="212" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E_\text{initial} = E_\text{final}$</div></foreignObject>
-  <rect x="40" y="202" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
-  <g transform="translate(86,206) scale(1.6)">
-  <path d="M10,14 C26,50 44,58 70,58 L134,58" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
-  <line x1="10" y1="12" x2="118" y2="12" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="4 3"/>
-  <circle cx="12" cy="10" r="5" fill="#d9b26a" stroke="#1f2933" stroke-width="1.5"/>
-  <circle cx="60" cy="52" r="5" fill="#d9b26a" stroke="#1f2933" stroke-width="1.5"/>
-  <line x1="70" y1="46" x2="95" y2="46" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="96" y1="46" x2="88" y2="50.5" stroke="#1971c2" stroke-width="2" stroke-linecap="round"/>
-  <line x1="96" y1="46" x2="88" y2="41.5" stroke="#1971c2" stroke-width="2" stroke-linecap="round"/>
-  <foreignObject x="100" y="39.5" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px;color:#1971c2">$\overline{v}$</div></foreignObject>
-  <line x1="122" y1="14" x2="122" y2="58" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="118" y1="14" x2="126" y2="14" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="118" y1="58" x2="126" y2="58" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="129" y="29.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px">$h$</div></foreignObject>
+<svg data-fig="kartta" viewBox="0 0 344 678" role="img" aria-label="Recognition chart: how do I know which law to use? Start by listing the forms of energy and see which sign of the task fits. Under each sign is a situation picture. Isolated system: energy is conserved, so the energy at the start equals the energy at the end. The picture shows a ball at the top of a track at height h and at the bottom, where its velocity is large. Energy over time: power is the change in energy divided by the time. The picture shows energy delta E going to a lamp and, beside it, a stopwatch showing the time delta t. Steady power, duration known: energy is power times time. The picture is a graph of power against time; the rectangle under the horizontal line is the energy E. Kilowatt-hours: convert to joules, one kilowatt-hour is 3.6 megajoules. The picture shows an electricity meter marked kilowatt-hour. Useful energy and energy taken in: efficiency is the useful energy divided by the energy taken in. The picture shows a wide arrow, the energy taken in W o, splitting into a narrower arrow of useful energy W a and a grey arrow of heat Q. Several devices in a row: multiply the efficiencies of the stages. The picture shows energy passing through three devices, eta one, eta two and eta three, one after another. Fuel, heat of combustion: the heat released is the heat of combustion times the mass. The picture shows a burning log of mass m giving off heat Q. A force moves a body a distance: work is force times distance. The picture shows a box pulled to the right by a force F and moved a distance s." class="fig-rows1" style="max-width:100%;font-size:19px">
+  <foreignObject x="4" y="1.5" width="336" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\textbf{how do I tell the law?}$</div></foreignObject>
+  <foreignObject x="4" y="27" width="336" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\text{forms of energy first, then the sign}$</div></foreignObject>
+  <path d="M4,51.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,62)">
+  <path d="M6,12 C16,44 30,54 56,54" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M6,8 H48" fill="none" stroke="#7d9a86" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 2.5"/>
+  <circle cx="8" cy="8" r="3.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="32" cy="50" r="3.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <path d="M36,42 L52,42" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round"/>
+  <path d="M47.2,39.4 L52,42 L47.2,44.6" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="37" y="26.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{v}$</div></foreignObject>
+  <path d="M60,8 V54 M57,8 h6 M57,54 h6" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="48" y="15.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$h$</div></foreignObject>
   </g>
-  <line x1="14" y1="454" x2="30" y2="454" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="350" width="342" height="208" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="360.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{energy over time}$</div></foreignObject>
-  <line x1="40" y1="390" x2="362" y2="390" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="396" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{power}$</div></foreignObject>
-  <rect x="232" y="394" width="130" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="236" y="397" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$P = \Delta E/\Delta t$</div></foreignObject>
-  <rect x="40" y="424" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
-  <g transform="translate(86,428) scale(1.6)">
-  <circle cx="84" cy="28" r="13" fill="#fff3bf" stroke="#1f2933" stroke-width="2"/>
-  <rect x="78" y="41" width="12" height="7" rx="1" fill="#6c757d" stroke="#1f2933" stroke-width="1.5"/>
-  <line x1="69.5" y1="19.5" x2="66" y2="17.5" stroke="#e8590c" stroke-width="2" stroke-linecap="round"/>
-  <line x1="78" y1="12" x2="77" y2="8.5" stroke="#e8590c" stroke-width="2" stroke-linecap="round"/>
-  <line x1="90" y1="12" x2="91" y2="8.5" stroke="#e8590c" stroke-width="2" stroke-linecap="round"/>
-  <line x1="98.5" y1="19.5" x2="102" y2="17.5" stroke="#e8590c" stroke-width="2" stroke-linecap="round"/>
-  <path d="M78,32 L81,24 L84,32 L87,24 L90,32" fill="none" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
-  <path d="M4,36 L44,36 L44,41 L58,30 L44,19 L44,24 L4,24 Z" fill="#ffc078" stroke-linejoin="round"/>
-  <foreignObject x="20.5" y="7.5" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$\Delta E$</div></foreignObject>
-  <circle cx="122" cy="42" r="11" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
-  <rect x="119" y="27" width="6" height="4" fill="#1f2933"/>
-  <line x1="122" y1="42" x2="122" y2="35" stroke="#1f2933" stroke-width="2" stroke-linecap="round"/>
-  <line x1="122" y1="42" x2="127" y2="45" stroke="#1f2933" stroke-width="2" stroke-linecap="round"/>
-  <foreignObject x="112.5" y="55.5" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$\Delta t$</div></foreignObject>
+  <foreignObject x="78" y="56" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{isolated system}$</div></foreignObject>
+  <foreignObject x="78" y="81" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{energy is conserved}$</div></foreignObject>
+  <rect x="78" y="106" width="220" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="109" width="212" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E_\text{initial} = E_\text{final}$</div></foreignObject>
+  <path d="M4,135.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,140)">
+  <circle cx="44" cy="20" r="10" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <rect x="40" y="30" width="8" height="5" rx="1" fill="#7d9a86" stroke="#1a4b2e" stroke-width="1.2"/>
+  <path d="M44,17 l-2,-5 M44,17 l2,-5" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M30,14 l-3,-3 M58,14 l3,-3 M44,4 v-3" fill="none" stroke="#d76a10" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M3,24 L28,24" fill="none" stroke="#d76a10" stroke-width="3" stroke-linecap="round"/>
+  <path d="M22.7,21.1 L28,24 L22.7,26.9" fill="none" stroke="#d76a10" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="4" y="5.5" width="20" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta E$</div></foreignObject>
+  <circle cx="34" cy="50" r="9" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <path d="M34,50 V44 M34,50 l4,3" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="32" y="38" width="4" height="3" fill="#1a4b2e"/>
+  <foreignObject x="44" y="43.5" width="16" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta t$</div></foreignObject>
   </g>
-  <line x1="14" y1="676" x2="30" y2="676" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="572" width="342" height="208" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="582.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{steady power, duration known}$</div></foreignObject>
-  <line x1="40" y1="612" x2="362" y2="612" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="618" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{energy}$</div></foreignObject>
-  <rect x="238" y="616" width="124" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="242" y="619" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E = Pt$</div></foreignObject>
-  <rect x="40" y="646" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
-  <g transform="translate(86,650) scale(1.6)">
-  <line x1="20" y1="60" x2="133" y2="60" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="134" y1="60" x2="126" y2="64.5" stroke="#1f2933" stroke-width="2" stroke-linecap="round"/>
-  <line x1="134" y1="60" x2="126" y2="55.5" stroke="#1f2933" stroke-width="2" stroke-linecap="round"/>
-  <line x1="20" y1="60" x2="20" y2="7" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="20" y1="6" x2="24.5" y2="14" stroke="#1f2933" stroke-width="2" stroke-linecap="round"/>
-  <line x1="20" y1="6" x2="15.5" y2="14" stroke="#1f2933" stroke-width="2" stroke-linecap="round"/>
-  <foreignObject x="119" y="62.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:11px">$t$</div></foreignObject>
-  <foreignObject x="25" y="-2.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px">$P$</div></foreignObject>
-  <rect x="20" y="24" width="84" height="36" fill="#ffc078" fill-opacity="0.6"/>
-  <line x1="20" y1="24" x2="104" y2="24" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
-  <line x1="104" y1="24" x2="104" y2="60" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="4 3"/>
-  <foreignObject x="55" y="36.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$E$</div></foreignObject>
+  <foreignObject x="78" y="148" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{energy over time}$</div></foreignObject>
+  <foreignObject x="78" y="173" width="76" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{power}$</div></foreignObject>
+  <rect x="162" y="171" width="130" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="166" y="174" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$P = \Delta E/\Delta t$</div></foreignObject>
+  <path d="M4,207.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,212)">
+  <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M9,52 L9,5" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M6.8,8.9 L9,5 L11.2,8.9" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="46.5" y="53" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$t$</div></foreignObject>
+  <foreignObject x="10.5" y="0" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$P$</div></foreignObject>
+  <rect x="9" y="24" width="37" height="28" fill="#dfe6d5"/>
+  <path d="M9,24 H46" fill="none" stroke="#d76a10" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M46,24 V52" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 2.5"/>
+  <foreignObject x="22" y="33" width="12" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$E$</div></foreignObject>
   </g>
-  <line x1="14" y1="913" x2="30" y2="913" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="794" width="342" height="238" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="804.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{kilowatt-hours}$</div></foreignObject>
-  <line x1="40" y1="834" x2="362" y2="834" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="840" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{convert to joules}$</div></foreignObject>
-  <rect x="44" y="866" width="190" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="48" y="869" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$1\,\text{kWh} = 3.6\,\text{MJ}$</div></foreignObject>
-  <rect x="40" y="898" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
-  <g transform="translate(86,902) scale(1.6)">
-  <rect x="44" y="6" width="56" height="62" rx="6" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
-  <rect x="52" y="12" width="40" height="14" rx="2" fill="#eef5f9" stroke="#1f2933" stroke-width="1.5"/>
-  <foreignObject x="54" y="12.5" width="36" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$\text{kWh}$</div></foreignObject>
-  <circle cx="72" cy="46" r="12" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
-  <line x1="72" y1="46" x2="79" y2="41" stroke="#e8590c" stroke-width="2.5" stroke-linecap="round"/>
-  <circle cx="72" cy="46" r="2" fill="#1f2933"/>
+  <foreignObject x="78" y="220" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{steady power, duration known}$</div></foreignObject>
+  <foreignObject x="78" y="245" width="86" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{energy}$</div></foreignObject>
+  <rect x="172" y="243" width="80" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="176" y="246" width="72" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E = Pt$</div></foreignObject>
+  <path d="M4,279.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,290)">
+  <rect x="12" y="5" width="40" height="54" rx="4" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <rect x="17" y="10" width="30" height="14" rx="2" fill="none" stroke="#1a4b2e" stroke-width="1.2"/>
+  <foreignObject x="18" y="11.5" width="28" height="12" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:10px;color:#1a4b2e">$\text{kWh}$</div></foreignObject>
+  <circle cx="32" cy="42" r="11" fill="none" stroke="#1a4b2e" stroke-width="1.5"/>
+  <path d="M32,42 L39,35" fill="none" stroke="#d76a10" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="32" cy="42" r="2" fill="#1a4b2e"/>
   </g>
-  <line x1="14" y1="1150" x2="30" y2="1150" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="1046" width="342" height="208" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="1056.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{useful and input energy}$</div></foreignObject>
-  <line x1="40" y1="1086" x2="362" y2="1086" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="1092" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{efficiency}$</div></foreignObject>
-  <rect x="232" y="1090" width="130" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="236" y="1093" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\eta = W_\text{a}/W_\text{o}$</div></foreignObject>
-  <rect x="40" y="1120" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
-  <g transform="translate(86,1124) scale(1.6)">
-  <path d="M4,45 L48,45 L48,45 L48,34 L48,23 L48,23 L4,23 Z" fill="#ffc078" stroke-linejoin="round"/>
-  <path d="M48,33 L98,33 L98,38 L112,26 L98,14 L98,19 L48,19 Z" fill="#e8590c" stroke-linejoin="round"/>
-  <path d="M46.5,45.5 L89,62 L88,66 L100,62 L93.5,51 L92,54.5 L49.5,38.5 Z" fill="#d0d5da" stroke-linejoin="round"/>
-  <foreignObject x="14.5" y="7.5" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$W_\text{o}$</div></foreignObject>
-  <foreignObject x="114" y="19.5" width="28" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$W_\text{a}$</div></foreignObject>
-  <foreignObject x="111" y="55.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$Q$</div></foreignObject>
+  <foreignObject x="78" y="284" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kilowatt-hours}$</div></foreignObject>
+  <foreignObject x="78" y="309" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{convert to joules}$</div></foreignObject>
+  <rect x="78" y="334" width="190" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="337" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$1\,\text{kWh} = 3.6\,\text{MJ}$</div></foreignObject>
+  <path d="M4,363.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,368)">
+  <rect x="2" y="24" width="22" height="16" rx="1" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <foreignObject x="4" y="25.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:10.5px;color:#1a4b2e">$W_\text{o}$</div></foreignObject>
+  <path d="M24,25 H46 V19 L60,29 L46,39 V33 H24 Z" fill="#d76a10" stroke-linejoin="round"/>
+  <foreignObject x="31" y="3.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$W_\text{a}$</div></foreignObject>
+  <path d="M24,42 L50,56" fill="none" stroke="#7d9a86" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M46.2,50.1 L50,56 L43.0,56.0" fill="none" stroke="#7d9a86" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="50" y="39.5" width="10" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$Q$</div></foreignObject>
   </g>
-  <line x1="14" y1="1372" x2="30" y2="1372" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="1268" width="342" height="208" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="1278.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{several devices in a row}$</div></foreignObject>
-  <line x1="40" y1="1308" x2="362" y2="1308" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="1314" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{multiply efficiencies}$</div></foreignObject>
-  <rect x="222" y="1312" width="140" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="226" y="1315" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\eta = \eta_1\eta_2\eta_3$</div></foreignObject>
-  <rect x="40" y="1342" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
-  <g transform="translate(86,1346) scale(1.6)">
-  <rect x="23" y="24" width="26" height="26" rx="4" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
-  <foreignObject x="26.5" y="30.5" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$\eta_1$</div></foreignObject>
-  <rect x="59" y="24" width="26" height="26" rx="4" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
-  <foreignObject x="62.5" y="30.5" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$\eta_2$</div></foreignObject>
-  <rect x="95" y="24" width="26" height="26" rx="4" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
-  <foreignObject x="98.5" y="30.5" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$\eta_3$</div></foreignObject>
-  <line x1="4" y1="37" x2="14" y2="37" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
-  <path d="M21,37 L13,40.5 L13,33.5 Z" fill="#e8590c" stroke-linejoin="round"/>
-  <line x1="49" y1="37" x2="52" y2="37" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
-  <path d="M59,37 L51,40.5 L51,33.5 Z" fill="#e8590c" stroke-linejoin="round"/>
-  <line x1="85" y1="37" x2="88" y2="37" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
-  <path d="M95,37 L87,40.5 L87,33.5 Z" fill="#e8590c" stroke-linejoin="round"/>
-  <line x1="121" y1="37" x2="133" y2="37" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
-  <path d="M140,37 L132,40.5 L132,33.5 Z" fill="#e8590c" stroke-linejoin="round"/>
-  <foreignObject x="2.5" y="11.5" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$E_1$</div></foreignObject>
-  <foreignObject x="122.5" y="11.5" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$E_4$</div></foreignObject>
+  <foreignObject x="78" y="376" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{useful and input energy}$</div></foreignObject>
+  <foreignObject x="78" y="401" width="124" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{efficiency}$</div></foreignObject>
+  <rect x="210" y="399" width="130" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="214" y="402" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\eta = W_\text{a}/W_\text{o}$</div></foreignObject>
+  <path d="M4,435.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,446)">
+  <rect x="10" y="24" width="11" height="18" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <foreignObject x="9.5" y="27.5" width="12" height="11" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:9.5px;color:#1a4b2e">$\eta_1$</div></foreignObject>
+  <rect x="27" y="24" width="11" height="18" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <foreignObject x="26.5" y="27.5" width="12" height="11" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:9.5px;color:#1a4b2e">$\eta_2$</div></foreignObject>
+  <rect x="44" y="24" width="11" height="18" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <foreignObject x="43.5" y="27.5" width="12" height="11" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:9.5px;color:#1a4b2e">$\eta_3$</div></foreignObject>
+  <path d="M1,33 L9,33" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M5.9,31.3 L9,33 L5.9,34.7" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M21.5,33 L26,33" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M22.9,31.3 L26,33 L22.9,34.7" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M38.5,33 L43,33" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M39.9,31.3 L43,33 L39.9,34.7" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M55.5,33 L63,33" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M59.9,31.3 L63,33 L59.9,34.7" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="-1" y="7.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:10.5px;color:#1a4b2e">$E_1$</div></foreignObject>
+  <foreignObject x="53" y="7.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:10.5px;color:#1a4b2e">$E_4$</div></foreignObject>
   </g>
-  <line x1="14" y1="1594" x2="30" y2="1594" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="1490" width="342" height="208" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="1500.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{fuel, heating value}$</div></foreignObject>
-  <line x1="40" y1="1530" x2="362" y2="1530" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="1536" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{heat of combustion}$</div></foreignObject>
-  <rect x="262" y="1534" width="100" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="266" y="1537" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = Hm$</div></foreignObject>
-  <rect x="40" y="1564" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
-  <g transform="translate(86,1568) scale(1.6)">
-  <rect x="38" y="46" width="64" height="14" rx="6" fill="#b98750" stroke="#7a5524" stroke-width="2"/>
-  <circle cx="40" cy="53" r="6" fill="#d9b26a" stroke="#7a5524" stroke-width="2"/>
-  <path d="M70,46 C58,36 66,28 70,14 C74,26 86,30 80,46 Z" fill="#e8590c" stroke="#c2410c" stroke-width="2" stroke-linejoin="round"/>
-  <path d="M70,46 C65,40 68,36 70,30 C74,36 78,40 74,46 Z" fill="#ffd43b" stroke-linejoin="round"/>
-  <foreignObject x="63" y="59.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$m$</div></foreignObject>
-  <line x1="92" y1="30" x2="116" y2="17.5" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
-  <path d="M122,14 L116.5,21 L113,14.5 Z" fill="#e8590c" stroke-linejoin="round"/>
-  <foreignObject x="128" y="5.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px">$Q$</div></foreignObject>
+  <foreignObject x="78" y="440" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{several devices in a row}$</div></foreignObject>
+  <foreignObject x="78" y="465" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{multiply efficiencies}$</div></foreignObject>
+  <rect x="78" y="490" width="140" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="493" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\eta = \eta_1\eta_2\eta_3$</div></foreignObject>
+  <path d="M4,519.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,530)">
+  <rect x="6" y="44" width="36" height="12" rx="5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="9" cy="50" r="4.5" fill="#7d9a86" stroke="#1a4b2e" stroke-width="1.2"/>
+  <path d="M24,44 C15,36 21,29 24,14 C28,27 36,32 32,44 Z" fill="#d76a10" stroke="#1a4b2e" stroke-width="1.2" stroke-linejoin="round"/>
+  <foreignObject x="47" y="45.5" width="10" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$m$</div></foreignObject>
+  <path d="M38,28 L54,14" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M48.6,15.2 L54,14 L52.1,19.2" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="52" y="21.5" width="10" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$Q$</div></foreignObject>
   </g>
-  <line x1="14" y1="1816" x2="30" y2="1816" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="1712" width="342" height="208" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="1722.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{a force moves a distance}$</div></foreignObject>
-  <line x1="40" y1="1752" x2="362" y2="1752" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="1758" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{work}$</div></foreignObject>
-  <rect x="238" y="1756" width="124" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="242" y="1759" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$W = Fs$</div></foreignObject>
-  <rect x="40" y="1786" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
-  <g transform="translate(86,1790) scale(1.6)">
-  <line x1="8" y1="52" x2="136" y2="52" stroke="#1f2933" stroke-width="2.5" stroke-linecap="round"/>
-  <rect x="26" y="34" width="28" height="18" rx="2" fill="#f1dfb5" stroke="#a97a35" stroke-width="2"/>
-  <rect x="94" y="34" width="28" height="18" rx="2" fill="none" stroke="#6b7480" stroke-width="1.5" stroke-dasharray="3 3"/>
-  <line x1="54" y1="43" x2="77" y2="43" stroke="#c92a2a" stroke-width="2.5" stroke-linecap="butt"/>
-  <path d="M84,43 L76,46.5 L76,39.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="58.5" y="25.5" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#c92a2a">$\overline{F}$</div></foreignObject>
-  <line x1="40" y1="58" x2="108" y2="58" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="40" y1="54" x2="40" y2="62" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="108" y1="54" x2="108" y2="62" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="67" y="60.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$s$</div></foreignObject>
+  <foreignObject x="78" y="524" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{fuel, heating value}$</div></foreignObject>
+  <foreignObject x="78" y="549" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{heat of combustion}$</div></foreignObject>
+  <rect x="78" y="574" width="76" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="577" width="68" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = Hm$</div></foreignObject>
+  <path d="M4,603.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,608)">
+  <path d="M3,46 H61" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="4" y="30" width="18" height="16" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <path d="M40,30 H58 V46 H40 Z" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 2.5"/>
+  <path d="M22,38 L38,38" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M33.2,35.4 L38,38 L33.2,40.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="24" y="21.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{F}$</div></foreignObject>
+  <path d="M13,56 H49 M13,52 v8 M49,52 v8" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="27" y="43.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$s$</div></foreignObject>
   </g>
+  <foreignObject x="78" y="616" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{a force moves a distance}$</div></foreignObject>
+  <foreignObject x="78" y="641" width="67" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{work}$</div></foreignObject>
+  <rect x="153" y="639" width="76" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="157" y="642" width="68" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$W = Fs$</div></foreignObject>
+  <path d="M4,675.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+</svg>
+<svg data-fig="kartta-2" viewBox="0 0 702 368" role="img" aria-label="Recognition chart: how do I know which law to use? Start by listing the forms of energy and see which sign of the task fits. Under each sign is a situation picture. Isolated system: energy is conserved, so the energy at the start equals the energy at the end. The picture shows a ball at the top of a track at height h and at the bottom, where its velocity is large. Energy over time: power is the change in energy divided by the time. The picture shows energy delta E going to a lamp and, beside it, a stopwatch showing the time delta t. Steady power, duration known: energy is power times time. The picture is a graph of power against time; the rectangle under the horizontal line is the energy E. Kilowatt-hours: convert to joules, one kilowatt-hour is 3.6 megajoules. The picture shows an electricity meter marked kilowatt-hour. Useful energy and energy taken in: efficiency is the useful energy divided by the energy taken in. The picture shows a wide arrow, the energy taken in W o, splitting into a narrower arrow of useful energy W a and a grey arrow of heat Q. Several devices in a row: multiply the efficiencies of the stages. The picture shows energy passing through three devices, eta one, eta two and eta three, one after another. Fuel, heat of combustion: the heat released is the heat of combustion times the mass. The picture shows a burning log of mass m giving off heat Q. A force moves a body a distance: work is force times distance. The picture shows a box pulled to the right by a force F and moved a distance s." class="fig-rows2" style="max-width:100%;font-size:19px">
+  <foreignObject x="4" y="1.5" width="202" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\textbf{how do I tell the law?}$</div></foreignObject>
+  <foreignObject x="212" y="4" width="486" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\text{forms of energy first, then the sign}$</div></foreignObject>
+  <path d="M4,29.5 h694" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,40)">
+  <path d="M6,12 C16,44 30,54 56,54" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M6,8 H48" fill="none" stroke="#7d9a86" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 2.5"/>
+  <circle cx="8" cy="8" r="3.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="32" cy="50" r="3.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <path d="M36,42 L52,42" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round"/>
+  <path d="M47.2,39.4 L52,42 L47.2,44.6" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="37" y="26.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{v}$</div></foreignObject>
+  <path d="M60,8 V54 M57,8 h6 M57,54 h6" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="48" y="15.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$h$</div></foreignObject>
+  </g>
+  <foreignObject x="78" y="34" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{isolated system}$</div></foreignObject>
+  <foreignObject x="78" y="59" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{energy is conserved}$</div></foreignObject>
+  <rect x="78" y="84" width="220" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="87" width="212" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E_\text{initial} = E_\text{final}$</div></foreignObject>
+  <path d="M4,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(362,40)">
+  <circle cx="44" cy="20" r="10" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <rect x="40" y="30" width="8" height="5" rx="1" fill="#7d9a86" stroke="#1a4b2e" stroke-width="1.2"/>
+  <path d="M44,17 l-2,-5 M44,17 l2,-5" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M30,14 l-3,-3 M58,14 l3,-3 M44,4 v-3" fill="none" stroke="#d76a10" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M3,24 L28,24" fill="none" stroke="#d76a10" stroke-width="3" stroke-linecap="round"/>
+  <path d="M22.7,21.1 L28,24 L22.7,26.9" fill="none" stroke="#d76a10" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="4" y="5.5" width="20" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta E$</div></foreignObject>
+  <circle cx="34" cy="50" r="9" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <path d="M34,50 V44 M34,50 l4,3" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="32" y="38" width="4" height="3" fill="#1a4b2e"/>
+  <foreignObject x="44" y="43.5" width="16" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta t$</div></foreignObject>
+  </g>
+  <foreignObject x="436" y="48" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{energy over time}$</div></foreignObject>
+  <foreignObject x="436" y="73" width="76" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{power}$</div></foreignObject>
+  <rect x="520" y="71" width="130" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="524" y="74" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$P = \Delta E/\Delta t$</div></foreignObject>
+  <path d="M362,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,124)">
+  <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M9,52 L9,5" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M6.8,8.9 L9,5 L11.2,8.9" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="46.5" y="53" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$t$</div></foreignObject>
+  <foreignObject x="10.5" y="0" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$P$</div></foreignObject>
+  <rect x="9" y="24" width="37" height="28" fill="#dfe6d5"/>
+  <path d="M9,24 H46" fill="none" stroke="#d76a10" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M46,24 V52" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 2.5"/>
+  <foreignObject x="22" y="33" width="12" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$E$</div></foreignObject>
+  </g>
+  <foreignObject x="78" y="132" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{steady power, duration known}$</div></foreignObject>
+  <foreignObject x="78" y="157" width="86" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{energy}$</div></foreignObject>
+  <rect x="172" y="155" width="80" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="176" y="158" width="72" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E = Pt$</div></foreignObject>
+  <path d="M4,197.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(362,124)">
+  <rect x="12" y="5" width="40" height="54" rx="4" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <rect x="17" y="10" width="30" height="14" rx="2" fill="none" stroke="#1a4b2e" stroke-width="1.2"/>
+  <foreignObject x="18" y="11.5" width="28" height="12" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:10px;color:#1a4b2e">$\text{kWh}$</div></foreignObject>
+  <circle cx="32" cy="42" r="11" fill="none" stroke="#1a4b2e" stroke-width="1.5"/>
+  <path d="M32,42 L39,35" fill="none" stroke="#d76a10" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="32" cy="42" r="2" fill="#1a4b2e"/>
+  </g>
+  <foreignObject x="436" y="118" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kilowatt-hours}$</div></foreignObject>
+  <foreignObject x="436" y="143" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{convert to joules}$</div></foreignObject>
+  <rect x="436" y="168" width="190" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="440" y="171" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$1\,\text{kWh} = 3.6\,\text{MJ}$</div></foreignObject>
+  <path d="M362,197.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,208)">
+  <rect x="2" y="24" width="22" height="16" rx="1" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <foreignObject x="4" y="25.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:10.5px;color:#1a4b2e">$W_\text{o}$</div></foreignObject>
+  <path d="M24,25 H46 V19 L60,29 L46,39 V33 H24 Z" fill="#d76a10" stroke-linejoin="round"/>
+  <foreignObject x="31" y="3.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$W_\text{a}$</div></foreignObject>
+  <path d="M24,42 L50,56" fill="none" stroke="#7d9a86" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M46.2,50.1 L50,56 L43.0,56.0" fill="none" stroke="#7d9a86" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="50" y="39.5" width="10" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$Q$</div></foreignObject>
+  </g>
+  <foreignObject x="78" y="216" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{useful and input energy}$</div></foreignObject>
+  <foreignObject x="78" y="241" width="124" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{efficiency}$</div></foreignObject>
+  <rect x="210" y="239" width="130" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="214" y="242" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\eta = W_\text{a}/W_\text{o}$</div></foreignObject>
+  <path d="M4,281.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(362,208)">
+  <rect x="10" y="24" width="11" height="18" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <foreignObject x="9.5" y="27.5" width="12" height="11" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:9.5px;color:#1a4b2e">$\eta_1$</div></foreignObject>
+  <rect x="27" y="24" width="11" height="18" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <foreignObject x="26.5" y="27.5" width="12" height="11" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:9.5px;color:#1a4b2e">$\eta_2$</div></foreignObject>
+  <rect x="44" y="24" width="11" height="18" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <foreignObject x="43.5" y="27.5" width="12" height="11" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:9.5px;color:#1a4b2e">$\eta_3$</div></foreignObject>
+  <path d="M1,33 L9,33" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M5.9,31.3 L9,33 L5.9,34.7" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M21.5,33 L26,33" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M22.9,31.3 L26,33 L22.9,34.7" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M38.5,33 L43,33" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M39.9,31.3 L43,33 L39.9,34.7" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M55.5,33 L63,33" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M59.9,31.3 L63,33 L59.9,34.7" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="-1" y="7.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:10.5px;color:#1a4b2e">$E_1$</div></foreignObject>
+  <foreignObject x="53" y="7.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:10.5px;color:#1a4b2e">$E_4$</div></foreignObject>
+  </g>
+  <foreignObject x="436" y="202" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{several devices in a row}$</div></foreignObject>
+  <foreignObject x="436" y="227" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{multiply efficiencies}$</div></foreignObject>
+  <rect x="436" y="252" width="140" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="440" y="255" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\eta = \eta_1\eta_2\eta_3$</div></foreignObject>
+  <path d="M362,281.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,292)">
+  <rect x="6" y="44" width="36" height="12" rx="5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="9" cy="50" r="4.5" fill="#7d9a86" stroke="#1a4b2e" stroke-width="1.2"/>
+  <path d="M24,44 C15,36 21,29 24,14 C28,27 36,32 32,44 Z" fill="#d76a10" stroke="#1a4b2e" stroke-width="1.2" stroke-linejoin="round"/>
+  <foreignObject x="47" y="45.5" width="10" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$m$</div></foreignObject>
+  <path d="M38,28 L54,14" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M48.6,15.2 L54,14 L52.1,19.2" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="52" y="21.5" width="10" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$Q$</div></foreignObject>
+  </g>
+  <foreignObject x="78" y="286" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{fuel, heating value}$</div></foreignObject>
+  <foreignObject x="78" y="311" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{heat of combustion}$</div></foreignObject>
+  <rect x="78" y="336" width="76" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="339" width="68" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = Hm$</div></foreignObject>
+  <path d="M4,365.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(362,292)">
+  <path d="M3,46 H61" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="4" y="30" width="18" height="16" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <path d="M40,30 H58 V46 H40 Z" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 2.5"/>
+  <path d="M22,38 L38,38" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M33.2,35.4 L38,38 L33.2,40.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="24" y="21.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{F}$</div></foreignObject>
+  <path d="M13,56 H49 M13,52 v8 M49,52 v8" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="27" y="43.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$s$</div></foreignObject>
+  </g>
+  <foreignObject x="436" y="300" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{a force moves a distance}$</div></foreignObject>
+  <foreignObject x="436" y="325" width="67" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{work}$</div></foreignObject>
+  <rect x="511" y="323" width="76" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="515" y="326" width="68" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$W = Fs$</div></foreignObject>
+  <path d="M362,365.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+</svg>
+<svg data-fig="kartta-3" viewBox="0 0 1060 284" role="img" aria-label="Recognition chart: how do I know which law to use? Start by listing the forms of energy and see which sign of the task fits. Under each sign is a situation picture. Isolated system: energy is conserved, so the energy at the start equals the energy at the end. The picture shows a ball at the top of a track at height h and at the bottom, where its velocity is large. Energy over time: power is the change in energy divided by the time. The picture shows energy delta E going to a lamp and, beside it, a stopwatch showing the time delta t. Steady power, duration known: energy is power times time. The picture is a graph of power against time; the rectangle under the horizontal line is the energy E. Kilowatt-hours: convert to joules, one kilowatt-hour is 3.6 megajoules. The picture shows an electricity meter marked kilowatt-hour. Useful energy and energy taken in: efficiency is the useful energy divided by the energy taken in. The picture shows a wide arrow, the energy taken in W o, splitting into a narrower arrow of useful energy W a and a grey arrow of heat Q. Several devices in a row: multiply the efficiencies of the stages. The picture shows energy passing through three devices, eta one, eta two and eta three, one after another. Fuel, heat of combustion: the heat released is the heat of combustion times the mass. The picture shows a burning log of mass m giving off heat Q. A force moves a body a distance: work is force times distance. The picture shows a box pulled to the right by a force F and moved a distance s." class="fig-rows3" style="max-width:100%;font-size:19px">
+  <foreignObject x="4" y="1.5" width="202" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\textbf{how do I tell the law?}$</div></foreignObject>
+  <foreignObject x="212" y="4" width="844" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\text{forms of energy first, then the sign}$</div></foreignObject>
+  <path d="M4,29.5 h1052" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,40)">
+  <path d="M6,12 C16,44 30,54 56,54" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M6,8 H48" fill="none" stroke="#7d9a86" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 2.5"/>
+  <circle cx="8" cy="8" r="3.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="32" cy="50" r="3.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <path d="M36,42 L52,42" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round"/>
+  <path d="M47.2,39.4 L52,42 L47.2,44.6" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="37" y="26.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{v}$</div></foreignObject>
+  <path d="M60,8 V54 M57,8 h6 M57,54 h6" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="48" y="15.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$h$</div></foreignObject>
+  </g>
+  <foreignObject x="78" y="34" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{isolated system}$</div></foreignObject>
+  <foreignObject x="78" y="59" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{energy is conserved}$</div></foreignObject>
+  <rect x="78" y="84" width="220" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="87" width="212" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E_\text{initial} = E_\text{final}$</div></foreignObject>
+  <path d="M4,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(362,40)">
+  <circle cx="44" cy="20" r="10" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <rect x="40" y="30" width="8" height="5" rx="1" fill="#7d9a86" stroke="#1a4b2e" stroke-width="1.2"/>
+  <path d="M44,17 l-2,-5 M44,17 l2,-5" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M30,14 l-3,-3 M58,14 l3,-3 M44,4 v-3" fill="none" stroke="#d76a10" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M3,24 L28,24" fill="none" stroke="#d76a10" stroke-width="3" stroke-linecap="round"/>
+  <path d="M22.7,21.1 L28,24 L22.7,26.9" fill="none" stroke="#d76a10" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="4" y="5.5" width="20" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta E$</div></foreignObject>
+  <circle cx="34" cy="50" r="9" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <path d="M34,50 V44 M34,50 l4,3" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="32" y="38" width="4" height="3" fill="#1a4b2e"/>
+  <foreignObject x="44" y="43.5" width="16" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta t$</div></foreignObject>
+  </g>
+  <foreignObject x="436" y="48" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{energy over time}$</div></foreignObject>
+  <foreignObject x="436" y="73" width="76" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{power}$</div></foreignObject>
+  <rect x="520" y="71" width="130" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="524" y="74" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$P = \Delta E/\Delta t$</div></foreignObject>
+  <path d="M362,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(720,40)">
+  <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M9,52 L9,5" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M6.8,8.9 L9,5 L11.2,8.9" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="46.5" y="53" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$t$</div></foreignObject>
+  <foreignObject x="10.5" y="0" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$P$</div></foreignObject>
+  <rect x="9" y="24" width="37" height="28" fill="#dfe6d5"/>
+  <path d="M9,24 H46" fill="none" stroke="#d76a10" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M46,24 V52" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 2.5"/>
+  <foreignObject x="22" y="33" width="12" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$E$</div></foreignObject>
+  </g>
+  <foreignObject x="794" y="48" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{steady power, duration known}$</div></foreignObject>
+  <foreignObject x="794" y="73" width="86" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{energy}$</div></foreignObject>
+  <rect x="888" y="71" width="80" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="892" y="74" width="72" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E = Pt$</div></foreignObject>
+  <path d="M720,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,124)">
+  <rect x="12" y="5" width="40" height="54" rx="4" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <rect x="17" y="10" width="30" height="14" rx="2" fill="none" stroke="#1a4b2e" stroke-width="1.2"/>
+  <foreignObject x="18" y="11.5" width="28" height="12" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:10px;color:#1a4b2e">$\text{kWh}$</div></foreignObject>
+  <circle cx="32" cy="42" r="11" fill="none" stroke="#1a4b2e" stroke-width="1.5"/>
+  <path d="M32,42 L39,35" fill="none" stroke="#d76a10" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="32" cy="42" r="2" fill="#1a4b2e"/>
+  </g>
+  <foreignObject x="78" y="118" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kilowatt-hours}$</div></foreignObject>
+  <foreignObject x="78" y="143" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{convert to joules}$</div></foreignObject>
+  <rect x="78" y="168" width="190" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="171" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$1\,\text{kWh} = 3.6\,\text{MJ}$</div></foreignObject>
+  <path d="M4,197.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(362,124)">
+  <rect x="2" y="24" width="22" height="16" rx="1" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <foreignObject x="4" y="25.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:10.5px;color:#1a4b2e">$W_\text{o}$</div></foreignObject>
+  <path d="M24,25 H46 V19 L60,29 L46,39 V33 H24 Z" fill="#d76a10" stroke-linejoin="round"/>
+  <foreignObject x="31" y="3.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$W_\text{a}$</div></foreignObject>
+  <path d="M24,42 L50,56" fill="none" stroke="#7d9a86" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M46.2,50.1 L50,56 L43.0,56.0" fill="none" stroke="#7d9a86" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="50" y="39.5" width="10" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$Q$</div></foreignObject>
+  </g>
+  <foreignObject x="436" y="132" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{useful and input energy}$</div></foreignObject>
+  <foreignObject x="436" y="157" width="124" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{efficiency}$</div></foreignObject>
+  <rect x="568" y="155" width="130" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="572" y="158" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\eta = W_\text{a}/W_\text{o}$</div></foreignObject>
+  <path d="M362,197.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(720,124)">
+  <rect x="10" y="24" width="11" height="18" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <foreignObject x="9.5" y="27.5" width="12" height="11" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:9.5px;color:#1a4b2e">$\eta_1$</div></foreignObject>
+  <rect x="27" y="24" width="11" height="18" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <foreignObject x="26.5" y="27.5" width="12" height="11" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:9.5px;color:#1a4b2e">$\eta_2$</div></foreignObject>
+  <rect x="44" y="24" width="11" height="18" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <foreignObject x="43.5" y="27.5" width="12" height="11" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:9.5px;color:#1a4b2e">$\eta_3$</div></foreignObject>
+  <path d="M1,33 L9,33" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M5.9,31.3 L9,33 L5.9,34.7" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M21.5,33 L26,33" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M22.9,31.3 L26,33 L22.9,34.7" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M38.5,33 L43,33" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M39.9,31.3 L43,33 L39.9,34.7" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M55.5,33 L63,33" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M59.9,31.3 L63,33 L59.9,34.7" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="-1" y="7.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:10.5px;color:#1a4b2e">$E_1$</div></foreignObject>
+  <foreignObject x="53" y="7.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:10.5px;color:#1a4b2e">$E_4$</div></foreignObject>
+  </g>
+  <foreignObject x="794" y="118" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{several devices in a row}$</div></foreignObject>
+  <foreignObject x="794" y="143" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{multiply efficiencies}$</div></foreignObject>
+  <rect x="794" y="168" width="140" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="798" y="171" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\eta = \eta_1\eta_2\eta_3$</div></foreignObject>
+  <path d="M720,197.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,208)">
+  <rect x="6" y="44" width="36" height="12" rx="5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="9" cy="50" r="4.5" fill="#7d9a86" stroke="#1a4b2e" stroke-width="1.2"/>
+  <path d="M24,44 C15,36 21,29 24,14 C28,27 36,32 32,44 Z" fill="#d76a10" stroke="#1a4b2e" stroke-width="1.2" stroke-linejoin="round"/>
+  <foreignObject x="47" y="45.5" width="10" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$m$</div></foreignObject>
+  <path d="M38,28 L54,14" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M48.6,15.2 L54,14 L52.1,19.2" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="52" y="21.5" width="10" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$Q$</div></foreignObject>
+  </g>
+  <foreignObject x="78" y="202" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{fuel, heating value}$</div></foreignObject>
+  <foreignObject x="78" y="227" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{heat of combustion}$</div></foreignObject>
+  <rect x="78" y="252" width="76" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="255" width="68" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = Hm$</div></foreignObject>
+  <path d="M4,281.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(362,208)">
+  <path d="M3,46 H61" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="4" y="30" width="18" height="16" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <path d="M40,30 H58 V46 H40 Z" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 2.5"/>
+  <path d="M22,38 L38,38" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M33.2,35.4 L38,38 L33.2,40.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="24" y="21.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{F}$</div></foreignObject>
+  <path d="M13,56 H49 M13,52 v8 M49,52 v8" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="27" y="43.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$s$</div></foreignObject>
+  </g>
+  <foreignObject x="436" y="216" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{a force moves a distance}$</div></foreignObject>
+  <foreignObject x="436" y="241" width="67" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{work}$</div></foreignObject>
+  <rect x="511" y="239" width="76" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="515" y="242" width="68" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$W = Fs$</div></foreignObject>
+  <path d="M362,281.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
 </svg>
 
 In the exam a solution starts with recognising which sign the problem gives and writing its law before the numbers. Energy and power are different quantities: the kilowatt tells the rate, the kilowatt-hour the amount.
