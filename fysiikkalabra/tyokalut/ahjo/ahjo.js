@@ -42,14 +42,14 @@
       tools: 'Työkalut', lang: 'Kieli', skip: 'Siirry sisältöön', home: 'Ahjon etusivu',
       note: 'Ahjon omat sivut eivät tallenna eivätkä lähetä mitään.', privacy: 'Tietosuoja', priv_href: '../../tietosuoja.html',
       ruukkilabra: 'Ruukkilabra', r_href: '../../index.html', tools_page: 'Opettajan työkalut', t_href: '../../tyokalut.html',
-      nojs: 'Tämä sivu tarvitsee JavaScriptin. Ruukkitaulu:' },
+      nojs: 'Tämä sivu tarvitsee JavaScriptin. Ruukkitaulu:', maker: 'Ahjo Makerspace', m_href: '../../ahjo.html' },
     en: { title: 'Ahjo – teacher tools', sub: 'teacher tools', lead: 'Open a tool and start. No login.',
       now: 'Ready to use', soon: 'Coming', soonTag: 'Soon', open: 'Open',
       group: { time: 'Time', groups: 'Groups and work', teach: 'Teaching', screen: 'Display' },
       tools: 'Tools', lang: 'Language', skip: 'Skip to content', home: 'Ahjo home',
       note: 'Ahjo’s own pages store nothing and send nothing.', privacy: 'Privacy', priv_href: '../../../en/tietosuoja.html',
       ruukkilabra: 'Ruukkilabra', r_href: '../../../en/index.html', tools_page: 'Teacher tools', t_href: '../../../en/tyokalut.html',
-      nojs: 'This page needs JavaScript. Ruukkitaulu:' },
+      nojs: 'This page needs JavaScript. Ruukkitaulu:', maker: 'Ahjo Makerspace', m_href: '../../../en/ahjo.html' },
   }[LANG];
 
   // icons: 24 x 24, stroke = currentColor, one pink accent; the same drawing style as the site's module icons
@@ -110,7 +110,7 @@
   }
 
   function foot(host) {
-    host.innerHTML = `<p>${esc(UI.note)}</p><a href="${esc(UI.r_href)}">${esc(UI.ruukkilabra)}</a><a href="${esc(UI.t_href)}">${esc(UI.tools_page)}</a><a href="${esc(UI.priv_href)}">${esc(UI.privacy)}</a>`;
+    host.innerHTML = `<p>${esc(UI.note)}</p><a href="${esc(UI.m_href)}">${esc(UI.maker)}</a><a href="${esc(UI.r_href)}">${esc(UI.ruukkilabra)}</a><a href="${esc(UI.t_href)}">${esc(UI.tools_page)}</a><a href="${esc(UI.priv_href)}">${esc(UI.privacy)}</a>`;
   }
 
   const b = document.querySelector('[data-ahjo-bar]'), h = document.querySelector('[data-ahjo-home]'), f = document.querySelector('[data-ahjo-foot]');

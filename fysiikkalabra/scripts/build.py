@@ -281,6 +281,8 @@ def teacher_page_body(name):
             + teacher_pedagogy()
             + (f'<section class="teacher-tool"><h2>{esc(T("teacher.screen_h"))}</h2>'
                f'<p><a class="pad-btn" href="tyokalut/luokkanaytto.html">{esc(T("teacher.screen_open"))}</a></p></section>' if screen else '')
+            + f'<section class="teacher-tool"><h2>{esc(T("teacher.ahjo_h"))}</h2><p>{esc(T("teacher.ahjo_p"))}</p>'
+            f'<p><a class="pad-btn" href="tyokalut/ahjo/{"en/" if URL.endswith("/en/") else ""}index.html">{esc(T("teacher.ahjo_open"))}</a></p></section>'   # Ahjo – opettajan työkalut (work queue 79.1b, teacher B 373); the English page links the English start page
             + f'<section class="teacher-tool"><h2>{esc(T("teacher.grading_h"))}</h2>'
             f'<p>{esc(T("teacher.grading_p"))}</p>'
             f'<p><a class="pad-btn teacher-download" href="tyokalut/{esc(name)}" download="{esc(name)}">{esc(T("teacher.download", name=name))}</a></p>'

@@ -13,6 +13,8 @@
     "nav_bank": "Materiaalipankki",
     "nav_equipment": "Laitteisto",
     "nav_safety": "Turvallisuus",
+    "nav_tools": "Opettajan työkalut",
+    "nav_tools_href": "tyokalut/ahjo/index.html",
     "courses_h": "Ahjon opintojaksot",
     "courses_lead": "Ahjo 1 ja Ahjo 2 ovat Kiviruukin lukion omia opintojaksoja, jotka käyttävät Ahjon laitteita ja yhteisiä ohjeita.",
     "course_status_planned": "Suunnitteilla",

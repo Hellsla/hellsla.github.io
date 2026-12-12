@@ -14,6 +14,8 @@ In a browser, for tyokalut/ahjo/index.html (fi) and tyokalut/ahjo/en/index.html 
   - keyboard: Tab reaches every link in a sensible order, the focused element has a visible outline of at least 2 px
   - prefers-reduced-motion: no transition or animation on any element
   - contrast of the colour pairs the style uses is at least 4.5:1 (3:1 for the 3 px focus outline)
+  - the footer links Ahjo Makerspace (ahjo.html) in both languages
+  - the ring timer (tyokalut/ahjo-kehaajastin.html and its root copy) loads no font from the network (work queue 79.1b) and draws with the local Lato
   - with JavaScript off the page shows the noscript link
 Exit status 1 on any failure."""
 import os, pathlib, sys
@@ -89,6 +91,7 @@ with sync_playwright() as pw:
         want = "Pian" if lang == "fi" else "Soon"
         check(len(soon) == sum(1 for _, s in tools if s == "soon") and all(n == 0 and t == want for n, t in soon), f"{lang}: {len(soon)} soon tools are plain text tagged {want!r}")
         # footer links point into the built site (../../ from tyokalut/ahjo/): only their shape is checked here
+        check(pg.evaluate("[...document.querySelectorAll('footer a')].some(a => /ahjo\\.html$/.test(a.getAttribute('href')))"), f"{lang}: the footer links Ahjo Makerspace (ahjo.html)")
         flinks = pg.evaluate("[...document.querySelectorAll('footer a')].map(a => a.getAttribute('href'))")
         check(all(h.startswith("../../") for h in flinks), f"{lang}: footer and privacy links climb to the site root {flinks}")
         # keyboard: skip link first, then the bar, then the cards; a visible outline everywhere
@@ -148,6 +151,13 @@ with sync_playwright() as pw:
         ctx = br.new_context(java_script_enabled=False); pg = ctx.new_page(); pg.goto(page.as_uri())
         check(pg.locator("noscript a").count() == 1 and "luokkanaytto" in pg.content(), f"{lang}: without JavaScript the noscript link to Ruukkitaulu is in the page")
         ctx.close()
+    for f in (ROOT / "tyokalut" / "ahjo-kehaajastin.html", ROOT.parent / "ahjo-kehaajastin.html"):
+        check("googleapis" not in f.read_text(encoding="utf-8") and "gstatic" not in f.read_text(encoding="utf-8"), f"{f.relative_to(ROOT.parent)}: no Google Fonts link")
+    ctx = br.new_context(viewport={"width": 600, "height": 600}); pg = ctx.new_page(); rq = []
+    pg.on("request", lambda r: rq.append(r.url)); pg.goto((ROOT / "tyokalut" / "ahjo-kehaajastin.html").as_uri() + "?min=5"); pg.wait_for_load_state("networkidle")
+    check(all(u.startswith(("file:", "data:")) for u in rq) and any("lato-latin-900" in u or "work-sans" in u for u in rq), f"ring timer: only local requests, local fonts used ({len(rq)} requests)")
+    check(pg.evaluate("document.fonts.check('900 20px Lato')"), "ring timer: Lato 900 is loaded")
+    ctx.close()
     check([t[0] for t in seen["fi"]] == [t[0] for t in seen["en"]], "fi and en list the same tools in the same order")
     br.close()
 
