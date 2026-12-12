@@ -20,3 +20,7 @@ Onnistumisen mittari: Valmentajan pitää tuntua yksinkertaisemmalta, vaikka ped
 
 ## Työjärjestys tässä PR:ssä (koordinaattorin ohje)
 Vaiheet 1–4 (analyysi, vertailu, mockup, kuvat) tässä luonnos-PR:ssä, vain `docs/audits/`. Toteutus (vaihe 5) alkaa vasta, kun opettaja on hyväksynyt kuvakaappaukset koordinaattorin kautta. Ei yhdistetä mihinkään.
+
+## Opettajan vastaukset päätöksiin P1–P5 (2026-12-12, koordinaattorin välittämänä; kuvat nähtyään)
+Koordinaattorin viesti sanatarkasti: "opettaja näki kuvat ja vastasi päätöksiin 2026-12-12: P1 tumma tila jätetään pois (ei tehdä tässä; älä lisää tummaa tilaa, poista tummat kuvat toteutuksen vaatimuksista); P2 osaamistilat lyhyinä sanoina (Ei vielä · Harjoittele · Kehittyy · Vahva); P3 kertaustunnilta linkki aihekohtaiseen tehtäväpankkiin lisätään tähän uudistukseen; P4 päivän harjoittelu: valmentaja.js laskee seuraavan, ei uutta tallennettavaa avainta; P5: pidä Käsitetakomo kurssisivulla kuten ehdotit."
+Hyväksyntä odottaa B-riviä `docs/hyvaksynnat.md`:ssä `mainilla` (koordinaattori kirjaa); toteutus-PR ei yhdisty ennen sitä.
