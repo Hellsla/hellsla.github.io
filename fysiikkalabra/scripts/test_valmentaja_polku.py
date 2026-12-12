@@ -223,7 +223,7 @@ with sync_playwright() as pw:
             # the line on the Harjoittele view
             p.locator("#coach-tab-train").click()
             expect(f"{tag}: the Harjoittele view has one line about today that leads to the plan", p.locator("#coach-todayrow a").is_visible() and p.locator("#coach-todayrow a").get_attribute("href") == "#lukusuunnitelma", None)
-            p.locator("#coach-todayrow a").click()
+            p.locator("#coach-todayrow a").click(); p.wait_for_function("() => document.getElementById('coach-tab-plan').getAttribute('aria-selected') === 'true'")
             expect(f"{tag}: that link opens the plan view", p.locator("#coach-path").is_visible() and p.locator("#coach-tab-plan").get_attribute("aria-selected") == "true")
             # Muokkaa: change, keep the start, exam day
             panel.locator(".coach-pathedit").click()
@@ -239,7 +239,8 @@ with sync_playwright() as pw:
             # the day's practice: one task after another, nothing stored
             panel.locator(".coach-pathedit").click(); panel.locator("input[name=path-len][value='14']").check(); panel.locator(".coach-save").click()
             expect(f"{tag}: back to 14 days", json.loads(p.evaluate("(k) => localStorage.getItem(k)", PKEY))["days"] == 14)
-            before = p.evaluate("() => JSON.stringify(Object.entries(localStorage))")
+            mine = "() => JSON.stringify(Object.entries(localStorage).filter(([k]) => /fy9-(polku|tavoite|valmentaja)/.test(k)))"   # the coach's own keys; a lesson page keeps its own progress
+            before = p.evaluate(mine)
             seen = 0
             p.locator("#coach-path .coach-daygo").click(); p.wait_for_load_state()
             pm = int(re.search(r"pm=(\d+)", p.url).group(1))
@@ -254,7 +255,7 @@ with sync_playwright() as pw:
                 if seen > pm + 2: ok = False; break
             expect(f"{tag}: Aloita päivän harjoittelu goes through the day's {pm} tasks one after another by the 'Seuraava tehtävä' link, and at the end only one link back to the coach",
                    ok and seen == pm and p.locator(".coach-daybar a").get_attribute("href") == "FY9-valmentaja.html#lukusuunnitelma" and p.locator(".coach-daybar a").inner_text() == T["go"], (seen, pm, p.url))
-            expect(f"{tag}: nothing was stored by walking the day", p.evaluate("() => JSON.stringify(Object.entries(localStorage))") == before)
+            expect(f"{tag}: nothing was stored by walking the day", p.evaluate(mine) == before)
             # the row on the course page uses the day of the plan
             p.goto(base + "FY9.html")
             log = [row("2026-11-10", t["id"]) for t in p.evaluate("() => JSON.parse(document.getElementById('fy9-index').textContent).tasks")[:3]]

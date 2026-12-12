@@ -258,7 +258,7 @@ def index_script(index):
     return '<script type="application/json" id="fy9-index">' + dumps(index).strip().replace("</", "<\\/") + "</script>"
 
 
-def page_body(T, index, course_page, lang=None, mini=None):
+def page_body(T, index, course_page, lang=None, mini=None, topics=None):
     """The coach page (work queue 78.2): the heading, a link to the settings and three views in tabs, Harjoittele (the one next task and the other
     ways to practise), Osaaminen (a short summary, the detailed views closed) and Lukusuunnitelma; one panel shows at a time and all are filled
     once by templates/valmentaja.js, so a change of tab resets nothing. The ids of the former page stay (coach-one, coach-mini, coach-heat,
@@ -277,7 +277,7 @@ def page_body(T, index, course_page, lang=None, mini=None):
             f'<ul class="coach-more"><li><a href="#coach-ladder" id="coach-free">{T("coach.free")}</a></li><li><a href="yo-sekoitin.html">{T("mixer.title")}</a></li>'
             + (f'<li>{mini_box}</li>' if mini else '') + '</ul></div>'
             f'<div role="tabpanel" id="coach-p-know" aria-labelledby="coach-tab-know" tabindex="0" hidden>'
-            f'<div class="coach-sum" id="coach-sum"></div>'
+            f'<div class="coach-sum" id="coach-sum" data-topics="{_esc(json.dumps(topics or {}, ensure_ascii=False))}"></div>'
             f'<div class="coach-views">'
             f'<details class="coach-view" id="coach-heat" hidden><summary id="coach-heat-h">{T("coach.map_h")}</summary><div class="coach-heat-body"></div></details>'
             f'<details class="coach-view" id="coach-ladder" hidden><summary>{T("coach.ladder_h")}</summary><div class="coach-ladder-holder"></div></details>'

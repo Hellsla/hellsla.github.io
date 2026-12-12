@@ -534,7 +534,7 @@
     if (live) { main.href = live.href; nodes.push(el('span', 'fy9-next-task', live.kind === 'exam' ? T.mini_exam : fmt(T.mini_item, { min: live.minutes, pts: live.points }))); }
     else { main.href = first.href; nodes.push(el('span', 'fy9-next-task', named(first)), el('span', 'fy9-next-where', where(first) + ' · ' + fmt(T.min, { n: first.min }))); }
     main.textContent = T.resume;
-    if (n) { const a = el('a', 'fy9-next-day', fmt(n === 1 ? T.row_one : T.row_n, { n, m })); a.href = coach; nodes.push(a); }
+    if (n) { const a = el('a', 'fy9-next-day', fmt(n === 1 ? T.row_one : T.row_n, { n, m })); a.href = coach + '#lukusuunnitelma'; nodes.push(a); }
     row.replaceChildren(...nodes);
     row.hidden = false;
     return;
@@ -751,22 +751,27 @@
   const sum = document.getElementById('coach-sum');
   function showSum(res) {
     if (!sum) return;
-    const view = within(index, st.courses), have = [], todo = [];
+    const view = within(index, st.courses), topics = json2(sum.dataset.topics) || {}, have = [], todo = [], order = [];
     const tasksOf = new Map();
     for (const tk of view.tasks) for (const c of compsOf(tk)) tasksOf.set(tk.unit + '|' + c, true);
+    const by = new Map();   // topic (chapter) -> the states its measured areas are in
     let any = false;
     for (const u of view.units) {
-      const n = { strong: 0, growing: 0, practise: 0, none: 0 };
+      if (!by.has(u.chapter)) { by.set(u.chapter, { strong: 0, growing: 0, practise: 0, none: 0 }); order.push(u.chapter); }
+      const n = by.get(u.chapter);
       for (const c of COMPS) {
         const k = u.id + '|' + c, cell = res.cells[k];
         if (!tasksOf.has(k) || !cell) continue;
         const s = cell.state === 'strongdue' ? 'strong' : cell.state === 'few' ? 'none' : cell.state;
         n[s]++; if (s !== 'none') any = true;
       }
+    }
+    for (const ch of order) {
+      const n = by.get(ch), name = topics[ch] || fmt(T.chapter, { n: ch });
       const row = (states) => {
         const li = el('li'), words = el('span', 'coach-st');
-        li.append(el('span', '', (u.n ? u.n + ' ' : '') + u.title));
-        states.forEach((s, i) => { if (i) words.append(document.createTextNode(' · ')); const m = el('span', '', MARK[s]); m.setAttribute('aria-hidden', 'true'); words.append(m, document.createTextNode(' ' + (s === 'none' ? T.sum_none : T['state_' + s]) + ' ' + n[s])); });
+        li.append(el('span', '', name));
+        states.forEach((s, i) => { if (i) words.append(document.createTextNode(' · ')); const m = el('span', '', MARK[s]); m.setAttribute('aria-hidden', 'true'); words.append(m, document.createTextNode(' ' + (s === 'none' ? T.sum_none : T['state_' + s]))); });
         li.append(words); return li;
       };
       const good = ['strong', 'growing'].filter((s) => n[s]), weak = ['practise', 'none'].filter((s) => n[s]);
@@ -774,7 +779,7 @@
       if (weak.length) todo.push(row(weak));
     }
     const parts = [];
-    if (!any) {   // nothing measured yet: one line and the way to start, not sixteen rows of "no evidence"
+    if (!any) {   // nothing measured yet: one line and the way to start
       const a = el('a', '', T.start); a.href = page.dataset.diag || 'fy9-koe.html#testi-ohje';
       const p = el('p', 'coach-sum-none', T.state_none + '. '); p.append(a); parts.push(p);
     } else {
@@ -933,7 +938,7 @@
         parts.push(el('p', 'coach-pathsum', fmt(T.path_sum, { days: DEFAULT.days, per: DEFAULT.per, min: DEFAULT.min })));
         const acts = el('div', 'coach-pathacts'), go = el('button', 'coach-go coach-create', T.path_create); go.type = 'button';
         const warn = el('p', 'notice', T.nostore); warn.hidden = true;
-        go.addEventListener('click', () => { if (!writePath({ v: 1, start: t0, days: DEFAULT.days, exam: null, per: DEFAULT.per, min: DEFAULT.min })) { warn.hidden = false; return; } showPath(); render(); });
+        go.addEventListener('click', () => { if (!writePath({ v: 1, start: t0, days: DEFAULT.days, exam: null, per: DEFAULT.per, min: DEFAULT.min })) { warn.hidden = false; return; } formOpen = false; showPath(); render(); });
         acts.append(go, toggle(T.path_change, 'coach-pathform'));
         parts.push(acts, warn);
         if (formOpen) { const f = form(null); f.id = 'coach-pathform'; parts.push(f); }

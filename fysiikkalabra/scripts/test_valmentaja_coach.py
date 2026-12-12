@@ -31,6 +31,11 @@ if not (SITE / "FY9-valmentaja.html").is_file():
     print("FAIL FY9-valmentaja.html is not built in", SITE); sys.exit(1)
 
 
+def views(p, tab):
+    """Open a view of the tabbed page (78.2) and the boxes of it that hold something."""
+    p.evaluate("(t) => { document.getElementById('coach-tab-' + t).click(); for (const e of document.querySelectorAll('#coach-p-' + t + ' details.coach-view')) if (!e.hidden) e.open = true; }", tab)
+
+
 class Quiet(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *a): pass
 
@@ -269,7 +274,7 @@ with sync_playwright() as pw:
             idx = p.evaluate("() => JSON.parse(document.getElementById('fy9-index').textContent)")
             # PR 7b: the link scrolls the diagnostic into view under the sticky navigation (a closed box opens by the hash)
             q = c.new_page(); q.goto(base + "FY9-valmentaja.html")
-            q.locator("#coach-recs a.coach-go").click(); q.wait_for_url("**/fy9-koe.html#testi-ohje"); q.wait_for_timeout(700)
+            q.locator("#coach-one a.coach-go").click(); q.wait_for_url("**/fy9-koe.html#testi-ohje"); q.wait_for_timeout(700)
             r = q.evaluate("""() => { const e = document.getElementById('testi-ohje'), r = e.getBoundingClientRect();
                 const nav = Math.max(0, ...[...document.querySelectorAll('body *')].filter(x => ['sticky', 'fixed'].includes(getComputedStyle(x).position) && x.getBoundingClientRect().top <= 5).map(x => x.getBoundingClientRect().bottom));
                 return {top: r.top, h: r.height, nav, tasks: [...document.querySelectorAll('[id^="testi-"]')].filter(x => /^testi-\\d+$/.test(x.id)).length} }""")
@@ -277,8 +282,9 @@ with sync_playwright() as pw:
             q.close()
             if w == 360:
                 expect(f"{lang}: no data: the diagnostic is offered, no recommendation, no competency list, no Tyhjennä",
-                       p.locator("#coach-recs a.coach-go").count() == 1 and p.locator("#coach-recs a").first.get_attribute("href") == DIAG_HREF and p.locator("li.coach-rec").count() == 0
+                       p.locator("#coach-one a.coach-go").count() == 1 and p.locator("#coach-one a").first.get_attribute("href") == DIAG_HREF and p.locator("li.coach-rec").count() == 0
                        and not p.locator("#coach-areas").is_visible() and p.locator(".coach-clear").count() == 0)
+                views(p, "know")
                 expect(f"{lang}: no data: the heat map is there, every cell Ei vielä näyttöä, and nothing is stored by looking at it",
                        p.locator("#coach-heat").is_visible() and p.locator("#coach-heat button.hm").count() > 0 and p.locator("#coach-heat button.hm:not(.s-none)").count() == 0
                        and p.evaluate("(k) => localStorage.getItem(k)", KEY) is None)
@@ -292,19 +298,11 @@ with sync_playwright() as pw:
             log = [row(f"2026-11-{10 + k % 6:02d}", t["id"], result=("ok", "no", "ok", "close")[k % 4], mistake=0 if k % 4 == 1 else None) for k, t in enumerate(auto)]
             p.evaluate("([k, d]) => localStorage.setItem(k, JSON.stringify(d))", [KEY, {"v": 1, "log": log}])
             p.reload()
-            recs = p.locator("li.coach-rec")
-            n = recs.count()
-            expect(f"{lang} {w}px: with a log one to three recommendations, each with a task link, its chapter, minutes and one reason", 1 <= n <= 3 and all(
-                recs.nth(i).locator("a.coach-task").get_attribute("href") and recs.nth(i).locator(".coach-where").inner_text() and "min" in recs.nth(i).locator(".coach-min").inner_text() and recs.nth(i).locator(".coach-why").inner_text()
-                for i in range(n)), n)
-            reasons = {T["why_wrong"], T["why_new"], T["why_more"]}
-            expect(f"{lang} {w}px: every reason is one of the fixed texts", all(recs.nth(i).locator(".coach-why").inner_text() in reasons or re.fullmatch(T["why_stale"].replace("{n}", r"\d+"), recs.nth(i).locator(".coach-why").inner_text()) for i in range(n)), [recs.nth(i).locator(".coach-why").inner_text() for i in range(n)])
-            hrefs = [recs.nth(i).locator("a.coach-task").get_attribute("href") for i in range(n)]
-            expect(f"{lang} {w}px: every recommended task exists on its page", all(f'id="{h.split("#")[1]}"' in (SITE / ("" if lang == "fi" else lang) / h.split("#")[0]).read_text(errors="ignore") for h in hrefs), hrefs)
-            p.locator("#coach-areas > summary").click()
-            comps = p.locator("details.coach-comp")
-            expect(f"{lang} {w}px: the competency list has the six areas, each opening to its units with a word and a mark", comps.count() == 6, comps.count())
-            comps.first.locator("summary").click()
+            expect(f"{lang} {w}px: with a log there is ONE recommendation (78.2): no second list of competing ones", p.locator("li.coach-rec").count() == 0 and p.locator("#coach-one a.coach-go").count() == 1
+                   and p.locator("#coach-one .coach-why").inner_text() in {T["why_wrong"], T["why_new"], T["why_more"]} | {re.sub(r"\{n\}", str(i), T["why_stale"]) for i in range(0, 400)})
+            views(p, "know")
+            comps = p.locator("div.coach-comp")
+            expect(f"{lang} {w}px: the competency list has the six areas, flat (no box inside the box), each with its units, a word and a mark", comps.count() == 6 and p.locator("#coach-areas details").count() == 0, comps.count())
             body = p.locator("#coach-areas").inner_text()
             expect(f"{lang} {w}px: no percentage and no grade anywhere on the page", "%" not in p.locator("main").inner_text() and not re.search(r"\b\d+\s*/\s*\d+\b", p.locator(".coach-table").first.inner_text()), body[:200])
             expect(f"{lang} {w}px: the basis of a state says it is from this device", T["note"] in body)
@@ -312,6 +310,7 @@ with sync_playwright() as pw:
             small = p.evaluate("() => [...document.querySelectorAll('main a, main button, main summary')].filter((e) => e.checkVisibility() && e.getBoundingClientRect().height < 40 && !e.closest('p') && !e.closest('td')).map((e) => e.textContent.trim().slice(0, 30))")
             expect(f"{lang} {w}px: no horizontal overflow and every control 40 px or more", over <= 1 and not small, (over, small))
             # 69.2: the heat map: units by the six competencies, the cells of flCoach.cells; a mark and a word, never colour alone; one tab stop; a pack per cell
+            views(p, "know")
             hb = p.locator("#coach-heat button.hm")
             nrows = p.locator("#coach-heat tbody tr").count()
             expect(f"{lang} {w}px: the heat map has a row for every unit of the index and six competency columns", nrows == len(idx["units"]) and p.locator("#coach-heat thead th").count() == 6 and nrows == 16, nrows)
@@ -339,18 +338,20 @@ with sync_playwright() as pw:
             expect(f"{lang} {w}px: looking at a pack stores nothing and makes no request; the opened cell is marked", p.evaluate("(k) => localStorage.getItem(k)", KEY) == before and len(reqs) == nreq and tgt.get_attribute("aria-pressed") == "true", (len(reqs), nreq))
             expect(f"{lang} {w}px: the heat map and its pack do not overflow the page", p.evaluate("() => document.scrollingElement.scrollWidth - document.scrollingElement.clientWidth") <= 1)
             # 69.3: the ladder of a topic and the one-at-a-time card
+            views(p, "train")
             one = p.locator("#coach-one")
-            expect(f"{lang} {w}px: the one-at-a-time card shows the first recommendation: the counter, the time, the topic and tier, the title, one reason, Ohita and Aloita",
-                   one.is_visible() and one.locator("h2").inner_text() == T["one_h"] and one.locator(".coach-one-head span").first.inner_text() == T["one_n"].replace("{n}", "1").replace("{m}", "5")
+            expect(f"{lang} {w}px: the one card shows the recommendation: the topic and tier, the time, the title, one reason, a quiet Ohita and one main button '{T['one_start']}'",
+                   one.is_visible() and one.locator("h2").inner_text() == T["one_h"] and "min" in one.locator(".coach-one-head .coach-min").inner_text()
                    and one.locator(".coach-one-label").inner_text().count(" · ") >= 1 and one.locator("h3").inner_text() and one.locator(".coach-why").inner_text()
-                   and one.locator("button.coach-skip").inner_text() == T["skip"] and one.locator("a.coach-go").inner_text() == T["one_go"], one.inner_text()[:200])
+                   and one.locator("button.coach-skip").inner_text() == T["skip"] and one.locator("a.coach-go").inner_text() == T["one_start"], one.inner_text()[:200])
             first_task = one.locator("a.coach-go").get_attribute("href"); before = p.evaluate("(k) => localStorage.getItem(k)", KEY); nreq2 = len(reqs)
             expect(f"{lang} {w}px: the card's task is a task of the index and exists on its page", any(t["href"] == first_task for t in idx["tasks"]) and f'id="{first_task.split("#")[1]}"' in (SITE / ("" if lang == "fi" else lang) / first_task.split("#")[0]).read_text(errors="ignore"), first_task)
             one.locator("button.coach-skip").click()
             expect(f"{lang} {w}px: Ohita shows another task, stores nothing, makes no request, and the focus stays on the card's controls",
                    one.locator("a.coach-go").get_attribute("href") != first_task and p.evaluate("(k) => localStorage.getItem(k)", KEY) == before and len(reqs) == nreq2 and p.evaluate("() => document.activeElement.closest('#coach-one') !== null"), one.inner_text()[:120])
             p.reload(); expect(f"{lang} {w}px: a skip is not remembered (it is the page's memory only)", p.locator("#coach-one a.coach-go").get_attribute("href") == first_task)
-            lad_ = p.locator("#coach-heat .coach-ladder")
+            views(p, "know")
+            lad_ = p.locator("#coach-ladder .coach-ladder")
             expect(f"{lang} {w}px: the ladder has a topic choice and a card for every tier the topic has, in the order Rutiini, Perus, YO-tyyli, with the dots as text and one current",
                    lad_.is_visible() and lad_.locator("select").count() == 1 and lad_.locator("select option").count() == len(idx["units"])
                    and 1 <= lad_.locator("li.coach-rung").count() <= 3 and lad_.locator("li.coach-rung h4").all_inner_texts() == [T["tier_" + str(n)] for n in (1, 2, 3) if T["tier_" + str(n)] in lad_.locator("li.coach-rung h4").all_inner_texts()]
@@ -369,26 +370,25 @@ with sync_playwright() as pw:
             if lang == "fi" and w == 1280: p.screenshot(path="/tmp/coach-1280.png", full_page=True)
             # PR 4b: the settings on the page
             SK = "ruukkilabra:fy9-tavoite"
-            p.evaluate("(k) => localStorage.removeItem(k)", SK); p.goto(base + "FY9-valmentaja.html")
-            expect(f"{lang} {w}px: the settings are there (four goals, eight courses), closed, with no data too", p.locator("#coach-set").is_visible() and not p.locator("#coach-set").evaluate("e => e.open") and p.locator("#coach-set input[type=radio]").count() == 4 and p.locator("#coach-set input[type=checkbox]").count() == 8)
-            p.locator("#coach-set > summary").click()
+            p.evaluate("(k) => localStorage.removeItem(k)", SK); p.goto(base + "FY9-valmentaja.html#asetukset")
+            expect(f"{lang} {w}px: the settings are a view of their own (four goals, eight courses), with no data too", p.locator("#coach-set").is_visible() and p.locator("#coach-set input[type=radio]").count() == 4 and p.locator("#coach-set input[type=checkbox]").count() == 8)
             sm = p.evaluate("() => [...document.querySelectorAll('#coach-set label')].filter((e) => e.getBoundingClientRect().height < 40).length")
             expect(f"{lang} {w}px: every setting is 40 px or higher and nothing overflows", sm == 0 and p.evaluate("() => document.scrollingElement.scrollWidth - document.scrollingElement.clientWidth") <= 1, sm)
             p.locator("#coach-set label", has_text=T["goal_MC"]).click()
             p.locator("#coach-set label", has_text="FY4").click(); p.locator("#coach-set label", has_text="FY1").click()
             expect(f"{lang} {w}px: a goal and courses are saved at once, only to this device's one key", json.loads(p.evaluate("(k) => localStorage.getItem(k)", SK)) == {"v": 1, "goal": "MC", "courses": [1, 4]})
-            p.reload(); p.locator("#coach-set > summary").click()
+            p.reload()
             expect(f"{lang} {w}px: they come back after a reload", p.locator("#coach-set input[type=radio]:checked").get_attribute("value") == "MC" and p.locator("#coach-set input[type=checkbox]:checked").count() == 2)
             expect(f"{lang} {w}px: no grade, no percentage and no prediction in the settings", "%" not in p.locator("#coach-set").inner_text() and not re.search(r"arvosana|grade|prediction|ennuste", p.locator("#coach-set").inner_text(), re.I))
             hidden = [u["id"] for u in idx["units"] if u.get("course") and u["course"] not in (1, 4)]
-            p.locator("#coach-areas > summary").click(); p.locator("details.coach-comp").first.locator("summary").click()
+            p.goto(base + "FY9-valmentaja.html"); views(p, "know")
             shown = p.locator(".coach-table").first.inner_text()
             expect(f"{lang} {w}px: the table has the units of the courses ticked and the exam units, and no unit of another course", hidden and all(next(u for u in idx["units"] if u["id"] == h)["title"] not in shown for h in hidden) and any(u["title"] in shown for u in idx["units"] if u.get("course") in (1, 4)), shown[:200])
             p.evaluate("(k) => localStorage.removeItem(k)", SK)
             # the row on the course page
             p.goto(base + "FY9.html")
             row_el = p.locator("#fy9-coach-row")
-            expect(f"{lang} {w}px: the course page shows the row with the number of tasks and minutes, and a button to the coach", row_el.is_visible() and re.search(r"\d", row_el.inner_text()) and row_el.locator("a").get_attribute("href") == "FY9-valmentaja.html", row_el.inner_text())
+            expect(f"{lang} {w}px: the course page shows the row with the number of tasks and minutes, and a button to the coach", row_el.is_visible() and re.search(r"\d", row_el.inner_text()) and row_el.locator("a").get_attribute("href") == "FY9-valmentaja.html#lukusuunnitelma", row_el.inner_text())
             tile = p.locator(".fy9-links a[href='FY9-valmentaja.html']")
             expect(f"{lang} {w}px: the link to the coach is on the course page, once (68.1)", tile.count() == 1 and tile.inner_text().strip() == json.loads((ROOT / "lang" / f"{lang}.json").read_text())["coach"]["title"], tile.count())
             over = p.evaluate("() => document.scrollingElement.scrollWidth - document.scrollingElement.clientWidth")
@@ -397,30 +397,30 @@ with sync_playwright() as pw:
             if lang == "fi" and w == 1280: p.screenshot(path="/tmp/fy9-1280-after.png", full_page=False)
             # Tyhjennä
             if w == 360:
-                p.goto(base + "FY9-valmentaja.html"); p.on("dialog", lambda dlg: dlg.dismiss())
+                p.goto(base + "FY9-valmentaja.html#asetukset"); p.on("dialog", lambda dlg: dlg.dismiss())
                 p.locator(".coach-clear").click()
                 expect(f"{lang}: Tyhjennä asks first: cancelling keeps the data", p.evaluate("(k) => localStorage.getItem(k) !== null", KEY))
                 p.remove_listener("dialog", p.listeners("dialog")[0]) if hasattr(p, "listeners") else None
-                p2 = c.new_page(); p2.on("dialog", lambda dlg: dlg.accept()); p2.goto(base + "FY9-valmentaja.html")
+                p2 = c.new_page(); p2.on("dialog", lambda dlg: dlg.accept()); p2.goto(base + "FY9-valmentaja.html#asetukset")
                 other = "ruukkilabra:vastaukset:fy9-voimat"
                 p2.evaluate("(k) => localStorage.setItem(k, '{\"a\":1}')", other)
                 p2.evaluate("(k) => localStorage.setItem(k, '{\"v\":1,\"goal\":\"LE\",\"courses\":[2]}')", "ruukkilabra:fy9-tavoite")
                 with p2.expect_navigation(): p2.locator(".coach-clear").click()
                 expect(f"{lang}: confirming removes the coach's key and nothing else; the diagnostic is offered again",
-                       p2.evaluate("(k) => localStorage.getItem(k)", KEY) is None and p2.evaluate("(k) => localStorage.getItem(k)", "ruukkilabra:fy9-tavoite") is None and p2.evaluate("(k) => localStorage.getItem(k)", other) is not None and p2.locator("#coach-recs a.coach-go").count() == 1)
+                       p2.evaluate("(k) => localStorage.getItem(k)", KEY) is None and p2.evaluate("(k) => localStorage.getItem(k)", "ruukkilabra:fy9-tavoite") is None and p2.evaluate("(k) => localStorage.getItem(k)", other) is not None and p2.locator("#coach-one a.coach-go").count() == 1)
                 p2.close()
             c.close()
     # blocked storage
     c = b.new_context(); c.add_init_script("Object.defineProperty(window, 'localStorage', { get() { throw new Error('blocked'); } });")
     p = c.new_page(); errs = []; p.on("pageerror", lambda e: errs.append(str(e))); p.goto(BASE + "FY9-valmentaja.html")
-    expect("blocked storage: the page works, says the data cannot be saved and offers the diagnostic", p.locator("#coach-data .notice").count() == 1 and p.locator("#coach-recs a.coach-go").count() == 1 and not errs, errs)
+    expect("blocked storage: the page works, says the data cannot be saved and offers the diagnostic", p.locator("#coach-data .notice").count() == 1 and p.locator("#coach-one a.coach-go").count() == 1 and not errs, errs)
     p.goto(BASE + "FY9.html")
     expect("blocked storage: the course page has no row and no error", not p.locator("#fy9-coach-row").is_visible())
     c.close()
     # a damaged log: the page works and Tyhjennä repairs
     c = b.new_context(); p = c.new_page(); p.goto(BASE + "FY9-valmentaja.html")
     p.evaluate("(k) => localStorage.setItem(k, '{not json')", KEY); p.reload()
-    expect("a damaged log: the diagnostic is offered and Tyhjennä is there to repair it", p.locator("#coach-recs a.coach-go").count() == 1 and p.locator(".coach-clear").count() == 1)
+    expect("a damaged log: the diagnostic is offered and Tyhjennä is there to repair it", p.locator("#coach-one a.coach-go").count() == 1 and p.locator(".coach-clear").count() == 1)
     expect("a damaged log is never rewritten by the page", p.evaluate("(k) => localStorage.getItem(k)", KEY) == "{not json")
     c.close()
     b.close()
