@@ -186,14 +186,6 @@ def hero():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "buildup": buildup, "patterns": patterns, "compton": compton}
-# What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
-REUSE = {
-    "buildup": "reveals: random single hits build up the fringe pattern of the wave model",
-    "patterns": "reveals: one slit gives no fringes, two give fringes, measuring the path removes them",
-    "compton": "reveals: the scattered photon has a longer wavelength and the electron recoils; momentum triangle",
-}
-
 
 # Kuvavaihtoehdot (work queue 61.8): options of Ennusta 2 (ennuste-2), 4 drawings on the same base, one difference each.
 from figlib import Axes as _Axes, Fig as _Fig, INK as _INK, MUTED as _MUTED
@@ -226,11 +218,15 @@ def opt_leveahuippu(): return _screen_option("fy84-opt-leveahuippu", _SP + "Käy
 def opt_kaksiviivaa(): return _screen_option("fy84-opt-kaksiviivaa", _SP + "Käyrässä on kaksi kapeaa korkeaa huippua kummallakin puolella keskikohtaa, ja niiden ulkopuolella osumia on lähes nolla.", lambda x: 0.95 * (math.exp(-((x - 3) / 0.6) ** 2) + math.exp(-((x + 3) / 0.6) ** 2)))
 def opt_matalaraidat(): return _screen_option("fy84-opt-matalaraidat", _SP + "Käyrässä on useita matalia aaltoja tasaisin välein, mutta osumat eivät putoa nollaan huippujen välissäkään; aaltojen korkeus pienenee keskeltä reunoille.", lambda x: 0.95 * _sinc2(x) * (1 + 0.25 * math.cos(math.pi * x)) / 1.25)
 
-
-FIGURES.update({"opt-raidat": opt_raidat, "opt-leveahuippu": opt_leveahuippu, "opt-kaksiviivaa": opt_kaksiviivaa, "opt-matalaraidat": opt_matalaraidat})
-REUSE.update({
+FIGURES = {"hero": hero, "buildup": buildup, "patterns": patterns, "compton": compton,
+           "opt-raidat": opt_raidat, "opt-leveahuippu": opt_leveahuippu, "opt-kaksiviivaa": opt_kaksiviivaa, "opt-matalaraidat": opt_matalaraidat}
+# What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
+REUSE = {
+    "buildup": "reveals: random single hits build up the fringe pattern of the wave model",
+    "patterns": "reveals: one slit gives no fringes, two give fringes, measuring the path removes them",
+    "compton": "reveals: the scattered photon has a longer wavelength and the electron recoils; momentum triangle",
     "opt-raidat": "safe: one option of Ennusta 2 ((x, N) hit distribution on the screen: the fringe pattern, bright and dark fringes under a single-slit envelope), no verdict",
     "opt-leveahuippu": "safe: one option of Ennusta 2 ((x, N) hit distribution on the screen: one wide smooth peak, the sum of two one-slit patterns), no verdict",
     "opt-kaksiviivaa": "safe: one option of Ennusta 2 ((x, N) hit distribution on the screen: two narrow peaks at the positions of the slits), no verdict",
     "opt-matalaraidat": "safe: one option of Ennusta 2 ((x, N) hit distribution on the screen: shallow fringes that do not reach zero), no verdict",
-})
+}

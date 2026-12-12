@@ -301,22 +301,6 @@ def pick_kaista():
                          "yhtenäisinä ilman viivoja.", "abs", dark_to=PICK_UP[1])
 
 
-FIGURES = {"hero": hero, "spectra": spectra, "fluorescence": fluorescence, "levels": levels, "greenhouse": greenhouse,
-           "lamp-spectrum": lamp_spectrum, "pick-kaksi": pick_kaksi, "pick-emissio": pick_emissio, "pick-kolme": pick_kolme,
-           "pick-kaista": pick_kaista}
-# What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
-REUSE = {
-    "spectra": "reveals: emission and absorption lines of hydrogen at the same wavelengths",
-    "fluorescence": "reveals: the emitted photon has less energy than the absorbed one (3,40 eV in, 2,38 eV out)",
-    "levels": "reveals: the Balmer wavelengths 656, 486, 434, 410 nm and the 122 nm absorption",
-    "greenhouse": "safe: schematic of visible light passing and CO2 absorbing and re-emitting infrared",
-    "lamp-spectrum": "safe: emission lines of an unknown lamp at 405, 436, 546, 577 and 579 nm, the element not named",
-    "pick-kaksi": "reveals: the right option of task fy8-2-L2-08 (dark lines at 413 and 496 nm on a continuous band)",
-    "pick-emissio": "safe: a wrong option of task fy8-2-L2-08 (bright emission lines at 413 and 496 nm on black)",
-    "pick-kolme": "safe: a wrong option of task fy8-2-L2-08 (dark lines at 413, 496 and 653 nm, an absorption from an excited state added)",
-    "pick-kaista": "safe: a wrong option of task fy8-2-L2-08 (everything from 380 to 496 nm dark, every photon with enough energy absorbed)",
-}
-
 
 # Kuvavaihtoehdot (work queue 61.8): options of Ennusta 1 (ennuste-1), 4 drawings on the same base, one difference each.
 from figlib import Axes as _Axes, Fig as _Fig, INK as _INK, MUTED as _MUTED
@@ -346,11 +330,23 @@ def opt_nousee(): return _lam_option("fy82-opt-nousee", _LP + "Neljä pistettä 
 def opt_tasaisesti(): return _lam_option("fy82-opt-tasaisesti", _LP + "Neljä pistettä on samalla laskevalla suoralla, ja niiden pystyväli on yhtä suuri: aallonpituus lyhenee joka kerta saman verran.", (656, 574, 492, 410))
 def opt_vaakasuora(): return _lam_option("fy82-opt-vaakasuora", _LP + "Neljä pistettä on vaakasuorassa rivissä samalla korkeudella: aallonpituus pysyy samana.", (530, 530, 530, 530))
 
-
-FIGURES.update({"opt-loivenee": opt_loivenee, "opt-nousee": opt_nousee, "opt-tasaisesti": opt_tasaisesti, "opt-vaakasuora": opt_vaakasuora})
-REUSE.update({
+FIGURES = {"hero": hero, "spectra": spectra, "fluorescence": fluorescence, "levels": levels, "greenhouse": greenhouse,
+           "lamp-spectrum": lamp_spectrum, "pick-kaksi": pick_kaksi, "pick-emissio": pick_emissio, "pick-kolme": pick_kolme,
+           "pick-kaista": pick_kaista,
+           "opt-loivenee": opt_loivenee, "opt-nousee": opt_nousee, "opt-tasaisesti": opt_tasaisesti, "opt-vaakasuora": opt_vaakasuora}
+# What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
+REUSE = {
+    "spectra": "reveals: emission and absorption lines of hydrogen at the same wavelengths",
+    "fluorescence": "reveals: the emitted photon has less energy than the absorbed one (3,40 eV in, 2,38 eV out)",
+    "levels": "reveals: the Balmer wavelengths 656, 486, 434, 410 nm and the 122 nm absorption",
+    "greenhouse": "safe: schematic of visible light passing and CO2 absorbing and re-emitting infrared",
+    "lamp-spectrum": "safe: emission lines of an unknown lamp at 405, 436, 546, 577 and 579 nm, the element not named",
+    "pick-kaksi": "reveals: the right option of task fy8-2-L2-08 (dark lines at 413 and 496 nm on a continuous band)",
+    "pick-emissio": "safe: a wrong option of task fy8-2-L2-08 (bright emission lines at 413 and 496 nm on black)",
+    "pick-kolme": "safe: a wrong option of task fy8-2-L2-08 (dark lines at 413, 496 and 653 nm, an absorption from an excited state added)",
+    "pick-kaista": "safe: a wrong option of task fy8-2-L2-08 (everything from 380 to 496 nm dark, every photon with enough energy absorbed)",
     "opt-loivenee": "safe: one option of Ennusta 1 (four points (n, λ) of the transitions n → 2), no verdict",
     "opt-nousee": "safe: one option of Ennusta 1 (four points (n, λ) of the transitions n → 2), no verdict",
     "opt-tasaisesti": "safe: one option of Ennusta 1 (four points (n, λ) of the transitions n → 2), no verdict",
     "opt-vaakasuora": "safe: one option of Ennusta 1 (four points (n, λ) of the transitions n → 2), no verdict",
-})
+}

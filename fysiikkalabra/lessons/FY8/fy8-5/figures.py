@@ -265,16 +265,6 @@ def hero():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "string": string_modes, "nodes": orbital_nodes, "cloud": cloud_panels, "levels": levels, "levels-n4": levels_n4}
-# What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
-REUSE = {
-    "string": "safe: three standing waves of a string with 0, 1 and 2 nodes",
-    "nodes": "safe: cross-sections of 1s, 2s and 2p with their nodes",
-    "cloud": "reveals: 90 % of the hits lie inside the 1s boundary of radius 0,14 nm",
-    "levels-n4": "safe: levels n = 1-4 with energies and orbital boxes, an arrow 4s -> 2p, no wavelength",
-    "levels": "reveals: the 3d -> 2p photon is 656 nm; orbitals per shell 1, 4, 9",
-}
-
 
 # Kuvavaihtoehdot (work queue 61.8): options of Ennusta 2 (ennuste-2), 4 drawings on the same base, one difference each.
 from figlib import Axes as _Axes, Fig as _Fig, INK as _INK, MUTED as _MUTED
@@ -304,11 +294,17 @@ def opt_kumpu(): return _dist_option("fy85-opt-kumpu", _DP + "Pehmeä kumpu, jok
 def opt_laskeva(): return _dist_option("fy85-opt-laskeva", _DP + "Käyrä on korkeimmillaan kohdassa r = 0 ja laskee siitä koko ajan kohti nollaa.", fn=lambda r: 0.95 * math.exp(-r / 0.06))
 def opt_tasainen(): return _dist_option("fy85-opt-tasainen", _DP + "Käyrä on vaakasuora kohdasta r = 0 kohtaan 0,20 nm, ja sen jälkeen mittauksia ei ole.", pts=[(0, 0), (0, 0.5), (0.2, 0.5), (0.2, 0)])
 
-
-FIGURES.update({"opt-piikki": opt_piikki, "opt-kumpu": opt_kumpu, "opt-laskeva": opt_laskeva, "opt-tasainen": opt_tasainen})
-REUSE.update({
+FIGURES = {"hero": hero, "string": string_modes, "nodes": orbital_nodes, "cloud": cloud_panels, "levels": levels, "levels-n4": levels_n4,
+           "opt-piikki": opt_piikki, "opt-kumpu": opt_kumpu, "opt-laskeva": opt_laskeva, "opt-tasainen": opt_tasainen}
+# What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
+REUSE = {
+    "string": "safe: three standing waves of a string with 0, 1 and 2 nodes",
+    "nodes": "safe: cross-sections of 1s, 2s and 2p with their nodes",
+    "cloud": "reveals: 90 % of the hits lie inside the 1s boundary of radius 0,14 nm",
+    "levels-n4": "safe: levels n = 1-4 with energies and orbital boxes, an arrow 4s -> 2p, no wavelength",
+    "levels": "reveals: the 3d -> 2p photon is 656 nm; orbitals per shell 1, 4, 9",
     "opt-piikki": "safe: one option of Ennusta 2 ((r, N) distribution of 5000 distance measurements: one spike at the Bohr radius), no verdict",
     "opt-kumpu": "safe: one option of Ennusta 2 ((r, N) distribution of 5000 distance measurements: a smooth hump with its peak near the Bohr radius), no verdict",
     "opt-laskeva": "safe: one option of Ennusta 2 ((r, N) distribution of 5000 distance measurements: a curve falling from r = 0), no verdict",
     "opt-tasainen": "safe: one option of Ennusta 2 ((r, N) distribution of 5000 distance measurements: a flat distribution up to a largest distance), no verdict",
-})
+}

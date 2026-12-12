@@ -208,17 +208,6 @@ def hero():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "massat": massat, "energia": energia, "kayra": kayra, "reaktio": reaktio, "kayra-points": kayra_points}
-# What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
-REUSE = {
-    "hero": "decorative",
-    "massat": "reveals: 2 m_H + 2 m_n = 4,032980 u against m(He-4) = 4,002603 u, the mass defect 0,030377 u",
-    "energia": "reveals: separating a nucleus needs E_B, forming it releases E_B (energy levels)",
-    "kayra": "reveals: the E_B/A curve with He-4, Fe-56, U-238 named and the directions of fusion and fission",
-    "reaktio": "reveals: U-238 alpha decay, mass before and after, 0,004583 u and Q = 4,27 MeV",
-    "kayra-points": "safe: E_B/A of 32 nuclides against A, no names and no fusion or fission arrows",
-}
-
 
 # Kuvavaihtoehdot (work queue 61.8): options of Ennusta 1 (ennuste-1), 4 drawings on the same base, one difference each.
 from figlib import Axes as _Axes, Fig as _Fig, INK as _INK, MUTED as _MUTED
@@ -246,11 +235,18 @@ def opt_kasvaa(): return _eba_option("fy810-opt-kasvaa", _EP + "Käyrä nousee k
 def opt_vakio(): return _eba_option("fy810-opt-vakio", _EP + "Käyrä on vaakasuora suora noin arvossa 8 MeV.", lambda a: 8.0)
 def opt_laskee(): return _eba_option("fy810-opt-laskee", _EP + "Käyrä laskee koko ajan vasemmalta oikealle.", lambda a: 9.0 * math.exp(-a / 200) + 0.5)
 
-
-FIGURES.update({"opt-huippu": opt_huippu, "opt-kasvaa": opt_kasvaa, "opt-vakio": opt_vakio, "opt-laskee": opt_laskee})
-REUSE.update({
+FIGURES = {"hero": hero, "massat": massat, "energia": energia, "kayra": kayra, "reaktio": reaktio, "kayra-points": kayra_points,
+           "opt-huippu": opt_huippu, "opt-kasvaa": opt_kasvaa, "opt-vakio": opt_vakio, "opt-laskee": opt_laskee}
+# What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
+REUSE = {
+    "hero": "decorative",
+    "massat": "reveals: 2 m_H + 2 m_n = 4,032980 u against m(He-4) = 4,002603 u, the mass defect 0,030377 u",
+    "energia": "reveals: separating a nucleus needs E_B, forming it releases E_B (energy levels)",
+    "kayra": "reveals: the E_B/A curve with He-4, Fe-56, U-238 named and the directions of fusion and fission",
+    "reaktio": "reveals: U-238 alpha decay, mass before and after, 0,004583 u and Q = 4,27 MeV",
+    "kayra-points": "safe: E_B/A of 32 nuclides against A, no names and no fusion or fission arrows",
     "opt-huippu": "safe: one option of Ennusta 1 ((A, E_B/A) graph: a steep rise, a peak near A = 60 and a gentle fall), no verdict",
     "opt-kasvaa": "safe: one option of Ennusta 1 ((A, E_B/A) graph: a curve that rises all the time and levels off), no verdict",
     "opt-vakio": "safe: one option of Ennusta 1 ((A, E_B/A) graph: a horizontal line), no verdict",
     "opt-laskee": "safe: one option of Ennusta 1 ((A, E_B/A) graph: a curve that falls all the time), no verdict",
-})
+}

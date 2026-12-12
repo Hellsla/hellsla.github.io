@@ -241,16 +241,6 @@ def hero():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "levels": levels, "absorption": absorption, "bohr": bohr, "spectrum": spectrum, "levels-task": levels_task}
-# What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
-REUSE = {
-    "levels": "reveals: the hydrogen level energies and which transitions give visible light",
-    "absorption": "reveals: only a photon matching a level difference is absorbed; above 13,6 eV it ionises",
-    "bohr": "reveals: orbit radii 1 : 4 : 9 and that the photon carries E3 − E2",
-    "spectrum": "reveals: the Balmer wavelengths 410, 434, 486, 656 nm and their transitions",
-    "levels-task": "safe: four levels of an imagined atom on a 1 eV grid, no transition or wavelength",
-}
-
 
 # Kuvavaihtoehdot (work queue 61.8): options of Ennusta 1 (ennuste-1), 4 drawings on the same base, one difference each.
 from figlib import Axes as _Axes, Fig as _Fig, INK as _INK, MUTED as _MUTED
@@ -280,11 +270,17 @@ def opt_nousee(): return _lam_option("fy83-opt-nousee", _LP + "Neljä pistettä 
 def opt_tasaisesti(): return _lam_option("fy83-opt-tasaisesti", _LP + "Neljä pistettä on samalla laskevalla suoralla, ja niiden pystyväli on yhtä suuri: aallonpituus lyhenee joka kerta saman verran.", (656, 574, 492, 410))
 def opt_vaakasuora(): return _lam_option("fy83-opt-vaakasuora", _LP + "Neljä pistettä on vaakasuorassa rivissä samalla korkeudella: aallonpituus pysyy samana.", (530, 530, 530, 530))
 
-
-FIGURES.update({"opt-loivenee": opt_loivenee, "opt-nousee": opt_nousee, "opt-tasaisesti": opt_tasaisesti, "opt-vaakasuora": opt_vaakasuora})
-REUSE.update({
+FIGURES = {"hero": hero, "levels": levels, "absorption": absorption, "bohr": bohr, "spectrum": spectrum, "levels-task": levels_task,
+           "opt-loivenee": opt_loivenee, "opt-nousee": opt_nousee, "opt-tasaisesti": opt_tasaisesti, "opt-vaakasuora": opt_vaakasuora}
+# What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
+REUSE = {
+    "levels": "reveals: the hydrogen level energies and which transitions give visible light",
+    "absorption": "reveals: only a photon matching a level difference is absorbed; above 13,6 eV it ionises",
+    "bohr": "reveals: orbit radii 1 : 4 : 9 and that the photon carries E3 − E2",
+    "spectrum": "reveals: the Balmer wavelengths 410, 434, 486, 656 nm and their transitions",
+    "levels-task": "safe: four levels of an imagined atom on a 1 eV grid, no transition or wavelength",
     "opt-loivenee": "safe: one option of Ennusta 1 (four points (n, λ) of the transitions n → 2), no verdict",
     "opt-nousee": "safe: one option of Ennusta 1 (four points (n, λ) of the transitions n → 2), no verdict",
     "opt-tasaisesti": "safe: one option of Ennusta 1 (four points (n, λ) of the transitions n → 2), no verdict",
     "opt-vaakasuora": "safe: one option of Ennusta 1 (four points (n, λ) of the transitions n → 2), no verdict",
-})
+}

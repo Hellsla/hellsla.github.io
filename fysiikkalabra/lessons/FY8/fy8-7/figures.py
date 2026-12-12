@@ -279,20 +279,6 @@ def hero():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "processes": processes, "inversion": inversion, "cavity": cavity, "qdots": qdots,
-           "rate-graph": rate_graph, "tunnel": tunnel, "rate-task": rate_task, "rate-task2": rate_task2}
-# What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
-REUSE = {
-    "processes": "reveals: absorption, spontaneous and stimulated emission and that stimulated photons are identical",
-    "inversion": "reveals: the three-level scheme with pump, fast decay, laser 694 nm and N2 > N1",
-    "cavity": "reveals: the mirrors 100 % and 99 %, photons along the axis amplified, the beam out of the partial mirror",
-    "qdots": "reveals: quantum-dot diameters 2-6 nm with their wavelengths and photon energies",
-    "rate-graph": "reveals: N/t of 1,0 mW lasers at 405, 532 and 650 nm on a line through the origin",
-    "tunnel": "safe: schematic of the probability before, inside and behind a barrier",
-    "rate-task": "safe: one laser as a point at 520 nm on a grid of N/t against wavelength, no power or line given",
-    "rate-task2": "safe: two lasers X (450 nm) and Y (800 nm) as points on a grid of N/t against wavelength, no powers given",
-}
-
 
 # Kuvavaihtoehdot (work queue 61.8): options of Ennusta 1 (ennuste-1), 4 drawings on the same base, one difference each.
 from figlib import Axes as _Axes, Fig as _Fig, INK as _INK, MUTED as _MUTED
@@ -320,11 +306,21 @@ def opt_kynnys(): return _laser_option("fy87-opt-kynnys", _PP + "Käyrä on vaak
 def opt_tasaantuu(): return _laser_option("fy87-opt-tasaantuu", _PP + "Käyrä nousee origosta aluksi jyrkästi ja tasaantuu sitten lähes vaakasuoraksi.", lambda p: 0.9 * (1 - math.exp(-5 * p)))
 def opt_kiihtyva(): return _laser_option("fy87-opt-kiihtyva", _PP + "Käyrä pysyy alussa lähellä nollaa ja nousee yhä jyrkemmin vasta oikeassa reunassa.", lambda p: 0.9 * p ** 5)
 
-
-FIGURES.update({"opt-suora": opt_suora, "opt-kynnys": opt_kynnys, "opt-tasaantuu": opt_tasaantuu, "opt-kiihtyva": opt_kiihtyva})
-REUSE.update({
+FIGURES = {"hero": hero, "processes": processes, "inversion": inversion, "cavity": cavity, "qdots": qdots,
+           "rate-graph": rate_graph, "tunnel": tunnel, "rate-task": rate_task, "rate-task2": rate_task2,
+           "opt-suora": opt_suora, "opt-kynnys": opt_kynnys, "opt-tasaantuu": opt_tasaantuu, "opt-kiihtyva": opt_kiihtyva}
+# What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
+REUSE = {
+    "processes": "reveals: absorption, spontaneous and stimulated emission and that stimulated photons are identical",
+    "inversion": "reveals: the three-level scheme with pump, fast decay, laser 694 nm and N2 > N1",
+    "cavity": "reveals: the mirrors 100 % and 99 %, photons along the axis amplified, the beam out of the partial mirror",
+    "qdots": "reveals: quantum-dot diameters 2-6 nm with their wavelengths and photon energies",
+    "rate-graph": "reveals: N/t of 1,0 mW lasers at 405, 532 and 650 nm on a line through the origin",
+    "tunnel": "safe: schematic of the probability before, inside and behind a barrier",
+    "rate-task": "safe: one laser as a point at 520 nm on a grid of N/t against wavelength, no power or line given",
+    "rate-task2": "safe: two lasers X (450 nm) and Y (800 nm) as points on a grid of N/t against wavelength, no powers given",
     "opt-suora": "safe: one option of Ennusta 1 ((pumping power, laser power) graph: a straight line through the origin), no verdict",
     "opt-kynnys": "safe: one option of Ennusta 1 ((pumping power, laser power) graph: zero output up to a threshold, then a straight rise), no verdict",
     "opt-tasaantuu": "safe: one option of Ennusta 1 ((pumping power, laser power) graph: a steep rise that levels off), no verdict",
     "opt-kiihtyva": "safe: one option of Ennusta 1 ((pumping power, laser power) graph: a curve that stays near zero and rises steeply at the end), no verdict",
-})
+}

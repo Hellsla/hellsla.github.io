@@ -281,21 +281,6 @@ def hero():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "spektri": spektri, "laajeneminen": laajeneminen, "aikajana": aikajana, "alkuaineet": alkuaineet,
-           "kierto": kierto, "koostumus": koostumus, "hubble": hubble, "hubble-t": hubble_task}
-# What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
-REUSE = {
-    "hero": "decorative",
-    "spektri": "reveals: lab and galaxy hydrogen lines, every line shifted by z = 0,050, Hα 656,3 -> 689,1 nm",
-    "laajeneminen": "reveals: uniform expansion seen from A, displacement v, 2v, 3v at distances d, 2d, 3d",
-    "aikajana": "reveals: the timeline 0, 3-20 min, 380 000 a, 2e8 a, 9,2e9 a, 13,8e9 a and its events",
-    "alkuaineet": "reveals: fusion in stars up to Fe-56, heavier nuclei by neutron capture (E_B/A curve)",
-    "kierto": "reveals: the flat measured rotation curve against the falling one of visible matter",
-    "koostumus": "reveals: ordinary matter 5 %, dark matter 26 %, dark energy 69 %",
-    "hubble": "reveals: the simulation's eight galaxies, the line v = H0 d with H0 = 70 km/s/Mpc",
-    "hubble-t": "safe: nine invented galaxies with a fitted line through the origin and the grid point (250 Mpc, 18 000 km/s); H0 = 72 is read from it",
-}
-
 
 # Kuvavaihtoehdot (work queue 61.8): options of Ennusta 1 (ennuste-1), 4 drawings on the same base, one difference each.
 from figlib import Axes as _Axes, Fig as _Fig, INK as _INK, MUTED as _MUTED
@@ -326,11 +311,22 @@ def opt_vaakasuora(): return _hub_option("fy816-opt-vaakasuora", _HP + "Vaakasuo
 def opt_laskeva(): return _hub_option("fy816-opt-laskeva", _HP + "Käyrä alkaa korkealta vasemmalta ja laskee oikealle kohti nollaa.", fn=lambda d: 0.9 * math.exp(-3 * d))
 def opt_hajonta(): return _hub_option("fy816-opt-hajonta", _HP + "Pisteitä on hajallaan koko kuvassa, eikä niistä näy nousevaa tai laskevaa suuntaa.", dots=_HD)
 
-
-FIGURES.update({"opt-suora": opt_suora, "opt-vaakasuora": opt_vaakasuora, "opt-laskeva": opt_laskeva, "opt-hajonta": opt_hajonta})
-REUSE.update({
+FIGURES = {"hero": hero, "spektri": spektri, "laajeneminen": laajeneminen, "aikajana": aikajana, "alkuaineet": alkuaineet,
+           "kierto": kierto, "koostumus": koostumus, "hubble": hubble, "hubble-t": hubble_task,
+           "opt-suora": opt_suora, "opt-vaakasuora": opt_vaakasuora, "opt-laskeva": opt_laskeva, "opt-hajonta": opt_hajonta}
+# What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
+REUSE = {
+    "hero": "decorative",
+    "spektri": "reveals: lab and galaxy hydrogen lines, every line shifted by z = 0,050, Hα 656,3 -> 689,1 nm",
+    "laajeneminen": "reveals: uniform expansion seen from A, displacement v, 2v, 3v at distances d, 2d, 3d",
+    "aikajana": "reveals: the timeline 0, 3-20 min, 380 000 a, 2e8 a, 9,2e9 a, 13,8e9 a and its events",
+    "alkuaineet": "reveals: fusion in stars up to Fe-56, heavier nuclei by neutron capture (E_B/A curve)",
+    "kierto": "reveals: the flat measured rotation curve against the falling one of visible matter",
+    "koostumus": "reveals: ordinary matter 5 %, dark matter 26 %, dark energy 69 %",
+    "hubble": "reveals: the simulation's eight galaxies, the line v = H0 d with H0 = 70 km/s/Mpc",
+    "hubble-t": "safe: nine invented galaxies with a fitted line through the origin and the grid point (250 Mpc, 18 000 km/s); H0 = 72 is read from it",
     "opt-suora": "safe: one option of Ennusta 1 ((d, v) graph of galaxies: a straight line through the origin), no verdict",
     "opt-vaakasuora": "safe: one option of Ennusta 1 ((d, v) graph of galaxies: a horizontal line), no verdict",
     "opt-laskeva": "safe: one option of Ennusta 1 ((d, v) graph of galaxies: a curve falling from a high value), no verdict",
     "opt-hajonta": "safe: one option of Ennusta 1 ((d, v) graph of galaxies: scattered points with no trend), no verdict",
-})
+}
