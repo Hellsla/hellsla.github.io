@@ -1,21 +1,20 @@
-VERDICT: FAIL
-CONTENT-HASH: 730ce4b24a881528
+VERDICT: PASS
+CONTENT-HASH: 9d79209e497bd7e5
 
 ## Blocking
-1. **A, arvoalue (osamaara/juoksija).** Rivi `fy1-r-sn#osamaara#0198`: juoksija kulkee $399\,\text{m}$ ajassa $40\,\text{s}$, $v\approx 10\,\text{m/s}$. Se on nopeampi kuin 400 metrin maailmanennätys ($43{,}03\,\text{s}$, noin $9{,}3\,\text{m/s}$), eli ihmiselle mahdoton. Myös käsin laskettu testi `s=399, t=40 → 10` on tämä tapaus. Korjaus: juoksijan ajan alaraja ylös (esim. $t\ge 50\,\text{s}$, jolloin $v\le 8{,}0\,\text{m/s}$) tai lisärajoite juoksijalle; vaihda testi. Muut juoksijarivit ovat alle $9\,\text{m/s}$.
+None.
 
 ## Polish
-1. Pyöristysvarianttien Vastaus-vaihe sanoo aina "myös loppunolla kuuluu vastaukseen" (en "a trailing zero belongs to the answer", fi-easy sama), vaikka vastauksessa ei ole loppunollaa (kaappaus: $44{,}8\,\text{m}$). Lause on totta vain riveillä kuten $1{,}00$, $10{,}0$, $3{,}0$, $100$; muualla se hämmentää. Ehdollinen teksti tai muotoilu "jos vastaus päättyy nollaan, se nolla on merkitsevä".
-2. `osamaara` Periaate: "epätarkimmassa tekijässä" (en "least precise factor") osamäärästä; jaettava ja jakaja eivät ole tekijöitä. Vastaus-vaihe sanoo jo oikein "luvussa"; fi-easy "annettu luku" on hyvä malli.
-3. `rata`-konteksti $10{,}000\ldots 99{,}999\,\text{m}$ "juoksuradan pituus": $12\,\text{m}$ juoksurata on outo; "juoksusuoran osuus" tai alaraja ~$30\,\text{m}$ olisi luontevampi.
-4. Juoksijan ja pyöräilijän $s$-arvot kuten $300$, $400$, $600\,\text{m}$ ja $t=50, 60, 90\,\text{s}$: talon säännön (NOTES §2 b) mukaan loppunollat ovat merkitseviä, mutta opiskelija voi lukea $50\,\text{s}$ yhden numeron arvoksi. Ei virhe, koska sääntö on opetettu luvussa fy1-2; harkitse yksi lause ratkaisuun ("$50\,\text{s}$:ssa on kaksi merkitsevää numeroa").
+1. (Kierrokselta 1, ennallaan, ei estä.) Juoksijan ja pyöräilijän arvot kuten $t=50\,\text{s}$, $s=300\,\text{m}$: talon säännön (NOTES §2 b) mukaan loppunolla on merkitsevä, mutta opiskelija voi lukea $50\,\text{s}$ yhden numeron arvoksi. Yksi lause ratkaisuun auttaisi.
 
 ## Checked
-- Hash alussa ja lopussa `730ce4b24a881528`.
-- Kaikki 19 käsin laskettua testiä laskettu itse (Decimal, ROUND_HALF_UP): täsmäävät.
-- Oma skripti laski kaikki 1200 ilmentymäriviä uudelleen (pyöristys 3/2 sn, tulo ja osamäärä min-sn-säännöllä): 0 poikkeamaa; kymmenpotenssin rajat ($9{,}9999\to10{,}0$, $99{,}999\to100$, $9{,}999\to10$) oikein NOTES §2:n mukaan.
-- Virhearvot (kaikki 300 osamäärärivia): $s\cdot t$ ja $t/s$ tuottavat täsmälleen taulukon arvot; palautteet kuvaavat juuri sen laskun eivätkä väitä muuta.
-- Arvoalueet: kävelijä $1{,}1\ldots2{,}0\,\text{m/s}$, pyöräilijä $3\ldots12\,\text{m/s}$, huone/parveke $1{,}1\ldots99\,\text{m}^2$, massat järkeviä; juoksijasta yllä.
-- Yksikkötaulukon käytetyt rivit m, kg (g·10³), s; ei muunnoksia; etuliitteet MAOL.
-- `physics_phrases.py` kolmelle kielelle: 0 osumaa. en- ja fi-easy-ratkaisut vastaavat fi:tä.
-- Kaappaus fi-1280: seitsemän vaihetta, luku ja yksikkö LaTeXissa, desimaalipilkku, ei leikkautumista.
+Kierros 2, delta. Tämä raportti ylikirjoittaa kierroksen 1 raportin (FAIL, hash `730ce4b24a881528`).
+- Hash alussa ja lopussa `9d79209e497bd7e5`.
+- Diff `HEAD~1` pohjaan ja kolmeen kielitiedostoon: vain paketissa luetellut viisi muutosta.
+- (1) Juoksija: $t$ nyt $50\ldots99\,\text{s}$; oma skripti laski kaikki 100 juoksijariviä: suurin nopeus $7{,}98\,\text{m/s}$ (alle 400 m:n ennätysvauhdin $9{,}3\,\text{m/s}$). Testi $399\,\text{m}/50\,\text{s}=7{,}98\to 8{,}0$ (2 sn, loppunolla merkitsevä) oikein. Kierroksen 1 Blocking korjattu.
+- (2) Rata: $l$ pienin $30{,}015$, suurin vastaus $99{,}9\,\text{m}$; ei vastausta $100$ eikä alle $30\,\text{m}$ ratoja.
+- (3) "Pidetään kolme/kaksi ensimmäistä" fi ja fi-easy; en ennallaan oikein.
+- (4) Vastaus-vaihe: "loppunolla, jos sellainen tulee, kuuluu vastaukseen" (fi, fi-easy; en "if there is one"): totta jokaisella rivillä, kierroksen 1 Polish 1 korjattu.
+- (5) Periaate "epätarkimmassa luvussa" / "least precise number": oikein osamäärälle.
+- Kaikki 1200 riviä laskettu uudelleen (Decimal, ROUND_HALF_UP, min-sn-sääntö, kymmenpotenssin raja): 0 poikkeamaa; osamäärän virhearvot $s\cdot t$ ja $t/s$ täsmäävät kaikilla riveillä. Muuttuneet ja muut osamäärätestit ($99{,}9/50$, $87{,}5/61$, $600/50$, $345/73$) laskettu itse: täsmäävät.
+- Kävelijä enintään $1{,}96\,\text{m/s}$, pyöräilijä enintään $11{,}5\,\text{m/s}$: järkeviä. Ei uusia ongelmia.
