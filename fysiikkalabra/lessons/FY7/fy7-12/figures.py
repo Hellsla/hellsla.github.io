@@ -313,10 +313,121 @@ def scene():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "water": water_rays, "fibre": fibre, "diamond": diamond, "graph": critical_graph, "scene": scene,
+
+# --- Kuvavaihtoehdot (työjono 61.7) ---
+# Ennuste 2 (ennuste-kuori): the same glass-fibre core (n1 = 1,48) twice, with air (n2 = 1,00) and with cladding glass
+# (n2 = 1,46) around it. A ray hits the end face at 30° to the axis and goes on in the core at 19,75° to the axis
+# (sin r = sin 30° / 1,48), so it meets the wall at 70,25°. In a panel the ray either stays (a zigzag by total
+# reflection) or leaks at its first wall hit (no reflected ray): the option's claim, drawn. The cladding leak is
+# bent by Snell (n1 sin 70,25° = n2 sin r: r = 72,5° from the normal); the air leak has no Snell angle (sin r > 1),
+# so it is drawn schematically away from the normal, as the option claims.
+def _fibre_panel(f, y0, label, leaks, clad):
+    H_, W, xe, xr = 140, 56, 70, 392
+    yc = y0 + 70; wt, wb = yc - W / 2, yc + W / 2
+    f.rect(8, y0, 384, H_, WHITE, RULE, 2)
+    if clad:
+        f.rect(9, wb, 382, y0 + H_ - wb - 1, GLASS)
+        f.rect(9, y0 + 1, 382, wt - y0 - 1, GLASS)
+    f.rect(xe, wt, xr - xe - 1, W, CORE)
+    f.line(xe, wt, xr - 1, wt, INK, 2.5); f.line(xe, wb, xr - 1, wb, INK, 2.5); f.line(xe, wt, xe, wb, INK, 2.5)
+    f.tex(xr - 4, y0 + 17, label, "end")
+    r = math.asin(math.sin(math.radians(30)) / 1.48)              # 19,75° to the axis in the core
+    slope = math.tan(r)
+    ray(f, [(xe - 52, yc - 30), (xe, yc)], arrow_at=0)
+    x1 = xe + (W / 2) / slope                                      # first hit, on the lower wall
+    pts = [(xe, yc), (x1, wb)]
+    if leaks:
+        a = math.radians(72.5 if clad else 80.0)                  # from the wall's normal (vertical)
+        dy = y0 + H_ - wb - 2
+        pts.append((x1 + dy * math.tan(a), wb + dy))
+    else:
+        x2 = x1 + W / slope; pts.append((x2, wt))
+        pts.append((xr - 2, wt + (xr - 2 - x2) * slope))
+    ray(f, pts, arrow_at=[0, 1] if not leaks else [0, 1])
+
+
+def _opt_kuori(fid, label, air_leaks, clad_leaks):
+    f = Fig(fid, 340, label, width=400, size=26)
+    _fibre_panel(f, 8, r"n_2 = 1{,}00\ (\text{ilma})", air_leaks, False)
+    _fibre_panel(f, 188, r"n_2 = 1{,}46\ (\text{kuorilasi})", clad_leaks, True)
+    return f.svg()
+
+
+_KUORI = "Kuva: sama lasikuidun ydin kahdesti, ylhäällä ilmassa ja alhaalla kuorilasin ympäröimänä. Valonsäde tulee kuitua kohti 30 asteen kulmassa akseliin nähden ja menee ytimeen. Vaihtoehto: "
+
+
+def opt_kuori_air():
+    return _opt_kuori("fy712-opt-air", _KUORI + "ilmassa säde heijastuu seinästä ja pysyy ytimessä, kuorilasin ympäröimänä säde menee ensimmäisessä osumakohdassa seinän läpi ulos.", False, True)
+
+
+def opt_kuori_clad():
+    return _opt_kuori("fy712-opt-clad", _KUORI + "ilmassa säde menee ensimmäisessä osumakohdassa seinän läpi ulos, kuorilasin ympäröimänä säde heijastuu seinästä ja pysyy ytimessä.", True, False)
+
+
+def opt_kuori_both():
+    return _opt_kuori("fy712-opt-both", _KUORI + "molemmissa säde heijastuu seinistä ja pysyy ytimessä.", False, False)
+
+
+def opt_kuori_none():
+    return _opt_kuori("fy712-opt-none", _KUORI + "molemmissa säde menee ensimmäisessä osumakohdassa seinän läpi ulos.", True, True)
+
+
+# Bank task fy7-12-L2-08: a laser at the bottom of an aquarium hits the surface from below at 40,0° to the surface,
+# 50,0° to the normal (critical angle 48,8°). Same base in every option (water below, air above, dashed normal, the
+# blue incident ray); the options differ only in the outcome rays drawn: reflected 50,0° from the normal, refracted
+# into the air at about 75° (schematic, thinner), along the surface (90°).
+def _pick_vesi(fid, label, refl, refr, along=False):
+    f = Fig(fid, 300, label, width=400, size=26)
+    ys, hx, L = 150, 200, 120
+    f.rect(8, ys, 384, 142, WATER_LIGHT)
+    f.line(8, ys, 392, ys, INK, 2.5)
+    f.line(hx, 40, hx, 270, MUTED, 1.5, "6 5")
+    f.tex(20, 28, r"\text{ilma}", "start"); f.tex(20, 276, r"\text{vesi}", "start")
+    s, c = math.sin(math.radians(50)), math.cos(math.radians(50))
+    f.line(hx - L * s, ys + L * c, hx, ys, COLD, 4)
+    f.path(f"M{n(hx)},{n(ys)} L{n(hx - 14 * s - 6 * c)},{n(ys + 14 * c - 6 * s)} L{n(hx - 14 * s + 6 * c)},{n(ys + 14 * c + 6 * s)} Z", COLD)
+    ax_ = (hx - L * s * 0.5, ys + L * c * 0.5)
+    if refl:
+        ray(f, [(hx, ys), (hx + L * s, ys + L * c)], w=4, arrow_at=0)
+    if refr:
+        a = math.radians(75)
+        ray(f, [(hx, ys), (hx + L * math.sin(a), ys - L * math.cos(a))], w=2.5, arrow_at=0)
+    if along:
+        ray(f, [(hx, ys), (hx + L, ys)], w=4, arrow_at=0)
+    return f.svg()
+
+
+_VESI = "Kuva: akvaarion vedenpinta ja pinnan normaali katkoviivana; ilma on pinnan yläpuolella ja vesi alapuolella. Sininen säde tulee alhaalta vasemmalta pintaan 50 asteen kulmassa normaaliin nähden. Vaihtoehto: "
+
+
+def pick_vesi_part():
+    return _pick_vesi("fy712-pick-part", _VESI + "pinnasta lähtee sekä heijastunut säde veteen että taittunut säde ilmaan.", True, True)
+
+
+def pick_vesi_all():
+    return _pick_vesi("fy712-pick-all", _VESI + "pinnasta lähtee vain heijastunut säde takaisin veteen.", True, False)
+
+
+def pick_vesi_refr():
+    return _pick_vesi("fy712-pick-refr", _VESI + "pinnasta lähtee vain taittunut säde ilmaan, heijastunutta sädettä ei ole.", False, True)
+
+
+def pick_vesi_along():
+    return _pick_vesi("fy712-pick-along", _VESI + "pinnasta lähtee vain yksi säde pitkin vedenpintaa.", False, False, True)
+
+
+FIGURES = {"opt-kuori-air": opt_kuori_air, "opt-kuori-clad": opt_kuori_clad, "opt-kuori-both": opt_kuori_both, "opt-kuori-none": opt_kuori_none, "pick-vesi-part": pick_vesi_part, "pick-vesi-all": pick_vesi_all, "pick-vesi-refr": pick_vesi_refr, "pick-vesi-along": pick_vesi_along, "hero": hero, "water": water_rays, "fibre": fibre, "diamond": diamond, "graph": critical_graph, "scene": scene,
            "graph-curve": critical_curve}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "opt-kuori-air": "safe: one option of ennuste-kuori (air: stays, cladding: leaks), no verdict",
+    "opt-kuori-clad": "safe: one option of ennuste-kuori (air: leaks, cladding: stays), no verdict",
+    "opt-kuori-both": "safe: one option of ennuste-kuori (both stay), no verdict",
+    "opt-kuori-none": "safe: one option of ennuste-kuori (both leak), no verdict",
+    "pick-vesi-part": "safe: one option of task fy7-12-L2-08 (part refracts, part reflects), no verdict",
+    "pick-vesi-all": "safe: one option of task fy7-12-L2-08 (all reflects back into the water), no verdict",
+    "pick-vesi-refr": "safe: one option of task fy7-12-L2-08 (all refracts, none reflects), no verdict",
+    "pick-vesi-along": "safe: one option of task fy7-12-L2-08 (runs along the surface), no verdict",
     "water": "reveals: below α_r light refracts out, at α_r it grazes the surface, above α_r it reflects totally (water 48,8°)",
     "fibre": "reveals: the ray stays in the core by total reflection at the core–cladding boundary (n1 > n2)",
     "diamond": "reveals: at 38° a diamond (α_r 24,4°) reflects totally and a glass stone (α_r 41,8°) leaks",

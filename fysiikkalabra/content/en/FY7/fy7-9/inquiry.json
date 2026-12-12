@@ -46,6 +46,7 @@
       "id": "ennuste-huippu",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Prediction 1: a hotter body",
       "prompt": "The absolute temperature of a body is raised from $3000\\,\\text{K}$ to $6000\\,\\text{K}$. What happens to the peak of the spectrum of its radiation, that is, the wavelength of the strongest radiation?",
       "justify": true,
@@ -56,19 +57,23 @@
       "choices": [
         {
           "text": "The wavelength of the peak is halved.",
+          "figure": "fy7-9/opt-peak-half",
           "correct": true,
           "feedback": "The values of the model support this: at $3000\\,\\text{K}$ the peak is at $966\\,\\text{nm}$ and at $6000\\,\\text{K}$ at $483\\,\\text{nm}$. When the absolute temperature doubles, the wavelength of the peak is halved, so $\\lambda_\\text{max} T$ stays the same."
         },
         {
           "text": "The wavelength of the peak doubles.",
+          "figure": "fy7-9/opt-peak-double",
           "feedback": "The values of the model refute this: the peak shifts from $966\\,\\text{nm}$ to $483\\,\\text{nm}$, that is, to shorter wavelengths. That is why a hotter body glows yellow and white instead of red: its radiation contains more short-wavelength light."
         },
         {
           "text": "The peak stays in the same place, the curve just rises higher.",
+          "figure": "fy7-9/opt-peak-taller",
           "feedback": "The curve rises, but the values of the model also show the peak shifting from $966\\,\\text{nm}$ to $483\\,\\text{nm}$. If the peak did not shift, the colour of the glow would not change with temperature."
         },
         {
           "text": "The wavelength of the peak decreases to a quarter.",
+          "figure": "fy7-9/opt-peak-quarter",
           "feedback": "The values of the model refute this: the peak shifts from $966\\,\\text{nm}$ to $483\\,\\text{nm}$, that is, to a half, not a quarter. The wavelength of the peak is inversely proportional to the absolute temperature."
         }
       ]

@@ -310,10 +310,55 @@ def scene():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "interface": interface, "wavefronts": wavefronts, "depth": depth, "graph": graph,
+# Ennuste 1 (a laser from air into water at 40 degrees): the same surface, normal and incident ray in every picture; the options differ
+# only in the continuing ray: towards the normal (Snell, 28,9 degrees), straight on (40), away from the normal (about 58), or
+# reflected back up into the air (40 on the other side).
+def _opt_ray(fid, label, kind):
+    a1 = 40
+    f = Fig(fid, 300, label, width=300)
+    cx, cy, L = 150, 130, 120
+    f.rect(8, cy, 284, 150, water_grad(f, fid + "-w", cy, 280), rx=6)
+    f.line(8, cy, 292, cy, INK, 2.5)
+    normal(f, cx, 14, 286)
+    sx, sy = cx - L * math.sin(RAD(a1)), cy - L * math.cos(RAD(a1))
+    ray(f, sx, sy, cx, cy)
+    a2 = {"toward": refr(a1, 1.00, N_WATER), "straight": a1, "away": 58, "reflect": a1}[kind]
+    s = 1 if kind != "reflect" else -1
+    ex, ey = cx + s * 110 * math.sin(RAD(a2)), cy - 110 * math.cos(RAD(a2)) * (1 if kind == "reflect" else -1)
+    ray(f, cx, cy, ex, ey)
+    f.tex(14, cy - 16, r"\text{ilma}", "start")
+    f.tex(14, cy + 24, r"\text{vesi}", "start")
+    return f.svg()
+
+
+RY10 = ("Valonsäde tulee ilmasta vedenpintaan vasemmalta ylhäältä, ja tulokulma on 40 astetta. Pinnan osumiskohdassa on harmaa "
+        "katkoviiva, normaali. Vaihtoehto: ")
+
+
+def opt_ray_toward():
+    return _opt_ray("fy710-ray-toward", RY10 + "säde jatkaa veteen oikealle alas normaalia lähempänä kuin tuleva säde.", "toward")
+
+
+def opt_ray_straight():
+    return _opt_ray("fy710-ray-straight", RY10 + "säde jatkaa veteen suoraan samassa 40 asteen kulmassa normaaliin nähden.", "straight")
+
+
+def opt_ray_away():
+    return _opt_ray("fy710-ray-away", RY10 + "säde jatkaa veteen oikealle alas normaalista kauempana kuin tuleva säde.", "away")
+
+
+def opt_ray_reflect():
+    return _opt_ray("fy710-ray-reflect", RY10 + "säde heijastuu pinnasta oikealle ylös takaisin ilmaan 40 asteen kulmassa normaaliin nähden eikä mene veteen.", "reflect")
+
+
+FIGURES = {"opt-ray-toward": opt_ray_toward, "opt-ray-straight": opt_ray_straight, "opt-ray-away": opt_ray_away, "opt-ray-reflect": opt_ray_reflect, "hero": hero, "interface": interface, "wavefronts": wavefronts, "depth": depth, "graph": graph,
            "scene": scene, "fit": fit, "protractor": protractor}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "opt-ray-toward": "safe: one option of Ennuste 1 (a ray into water towards the normal), no verdict",
+    "opt-ray-straight": "safe: one option of Ennuste 1 (a ray straight on), no verdict",
+    "opt-ray-away": "safe: one option of Ennuste 1 (a ray away from the normal), no verdict",
+    "opt-ray-reflect": "safe: one option of Ennuste 1 (a ray reflected back into the air), no verdict",
     "interface": "reveals: reflection at beta = alpha_1 and refraction towards the normal from air into water (50° -> 35°)",
     "wavefronts": "reveals: the wavefronts turn and come closer together (shorter wavelength) when light enters water",
     "depth": "reveals: the rays from a coin bend away from the normal and the coin appears higher than it is",

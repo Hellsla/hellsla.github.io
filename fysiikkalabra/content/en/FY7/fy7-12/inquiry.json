@@ -72,6 +72,7 @@
       "id": "ennuste-kuori",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Prediction 2: air or cladding",
       "prompt": "Light enters a glass core ($n_1 = 1.48$) at an angle of $30^\\circ$ to the axis. Around the core there is either air ($n_2 = 1.00$) or cladding glass ($n_2 = 1.46$). In which case does the light stay in the core?",
       "justify": true,
@@ -82,19 +83,23 @@
       "choices": [
         {
           "text": "When there is air around it.",
+          "figure": "fy7-12/opt-kuori-air",
           "correct": true,
           "feedback": "The values of the model support this: the ray meets the wall at an angle of incidence of $70.25^\\circ$. Against air the critical angle is only $42.51^\\circ$, so the light is totally internally reflected. Against the cladding of $1.46$ the critical angle is $80.57^\\circ$, and light leaks out. The larger the difference between the refractive indices, the smaller the critical angle."
         },
         {
           "text": "When there is cladding glass around it.",
+          "figure": "fy7-12/opt-kuori-clad",
           "feedback": "The values of the model refute this: against the cladding of $1.46$ the critical angle is $80.57^\\circ$, larger than the ray's angle of incidence $70.25^\\circ$, so light leaks out. Against air the critical angle is $42.51^\\circ$, and the light stays in the core. So the cladding does not improve the reflection; it protects the boundary."
         },
         {
           "text": "In both, because light always goes from a larger refractive index to a smaller one.",
+          "figure": "fy7-12/opt-kuori-both",
           "feedback": "The direction is right, but it is not enough: the angle of incidence must also be larger than the critical angle. In the model the angle of incidence is $70.25^\\circ$. Against air the critical angle is $42.51^\\circ$, but against the cladding of $1.46$ it is $80.57^\\circ$, so with the cladding light leaks out."
         },
         {
           "text": "In neither, because $30^\\circ$ is too steep an angle for a fibre.",
+          "figure": "fy7-12/opt-kuori-none",
           "feedback": "The values of the model refute this: against air the critical angle is $42.51^\\circ$, and the ray's angle of incidence at the wall, $70.25^\\circ$, is larger than that, so the light stays in the core. The angle is too steep only with the cladding glass, where the critical angle is $80.57^\\circ$."
         }
       ]

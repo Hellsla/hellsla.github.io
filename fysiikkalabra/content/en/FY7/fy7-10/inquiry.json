@@ -45,6 +45,7 @@
       "id": "ennuste-1",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Prediction 1: a ray into water",
       "prompt": "A laser beam arrives from the air at the surface of water so that the angle of incidence measured from the normal is $40^\\circ$. How does the ray continue in the water?",
       "justify": true,
@@ -55,16 +56,24 @@
       "choices": [
         {
           "text": "It is refracted towards the normal: the angle of refraction is smaller than $40^\\circ$.",
+          "figure": "fy7-10/opt-ray-toward",
           "correct": true,
           "feedback": "The values of the model support this: at an angle of incidence of $40^\\circ$ the angle of refraction is $28.9^\\circ$. Light slows down in water, and when it slows down it turns closer to the normal. Only a ray arriving perpendicularly, $\\alpha_1 = 0^\\circ$, does not change its direction."
         },
         {
           "text": "It continues straight, because water is transparent and light passes through it.",
+          "figure": "fy7-10/opt-ray-straight",
           "feedback": "The values of the model disprove this: at an angle of incidence of $40^\\circ$ the angle of refraction is $28.9^\\circ$. Transparency means that light can pass through the material, but at the boundary the speed of light changes, and a ray arriving obliquely changes its direction."
         },
         {
           "text": "It is refracted away from the normal: the angle of refraction is greater than $40^\\circ$.",
+          "figure": "fy7-10/opt-ray-away",
           "feedback": "The values of the model disprove this: the angle of refraction is $28.9^\\circ$. Light is refracted away from the normal when it passes into an optically less dense material, for example from water into air. From air into water light slows down and is refracted towards the normal."
+        },
+        {
+          "text": "It is reflected from the surface back into the air and does not enter the water.",
+          "figure": "fy7-10/opt-ray-reflect",
+          "feedback": "Part of the light is indeed reflected, and the angle of reflection equals the angle of incidence, but most of the light enters the water. A ray going from air into water cannot be totally reflected, because total reflection is possible only from an optically denser material to a less dense one. The prediction is tested in the next stage."
         }
       ]
     },

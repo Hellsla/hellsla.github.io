@@ -76,6 +76,7 @@
       "id": "ennuste-kierto",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Prediction 2: the second film",
       "prompt": "After the first film a second film, an analyser, is placed in the path of the light, with its transmission axis at first the same as that of the first. The analyser is turned gradually through $90^\\circ$. How does the intensity of the light passing through the analyser change?",
       "justify": true,
@@ -86,19 +87,23 @@
       "choices": [
         {
           "text": "It decreases steadily with the angle, and at $90^\\circ$ no light passes through.",
+          "figure": "fy7-15/opt-kierto-linear",
           "feedback": "The values of the model refute this: if it decreased steadily, at $30^\\circ$ two thirds would remain, that is $33.3\\,\\%$ of the light of the lamp, but the model gives $37.5\\,\\%$. The intensity first decreases slowly and only then quickly: at $60^\\circ$ $12.5\\,\\%$ remains."
         },
         {
           "text": "It decreases slowly at first and then faster, and at $90^\\circ$ no light passes through.",
+          "figure": "fy7-15/opt-kierto-cos2",
           "correct": true,
           "feedback": "The values of the model support this: of the light of the lamp $50.0\\,\\%$ passes through at $0^\\circ$, $46.7\\,\\%$ at $15^\\circ$, $37.5\\,\\%$ at $30^\\circ$, $12.5\\,\\%$ at $60^\\circ$ and $0\\,\\%$ at $90^\\circ$. No light passes through crossed films."
         },
         {
           "text": "It does not change, because the light that passed through the first film also passes through the second.",
+          "figure": "fy7-15/opt-kierto-const",
           "feedback": "The values of the model refute this: at $60^\\circ$ only $12.5\\,\\%$ passes through, and at $90^\\circ$ nothing. After the first film the light is polarised, so the position of the second film matters."
         },
         {
           "text": "It drops to a half as soon as the film is turned, and then stays the same.",
+          "figure": "fy7-15/opt-kierto-step",
           "feedback": "The values of the model refute this: the intensity changes continuously with the angle, from $37.5\\,\\%$ at $30^\\circ$ to zero at $90^\\circ$. The halving happens only in the first film, where unpolarised light arrives."
         }
       ]

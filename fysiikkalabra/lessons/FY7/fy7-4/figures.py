@@ -322,10 +322,61 @@ def scene():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "swing": swing, "angle": angle, "wires": wires, "motor": motor, "speaker": speaker,
+# Task fy7-4-L2-08: a vertical wire with a downward current between a magnet's N pole (left) and S pole (right), seen from the
+# front, the field to the right. The four options differ only in what is drawn at the wire: the force to the right, towards the
+# viewer (dot in a circle), away from the viewer (cross in a circle), or none (F = 0).
+def _pick(fid, label, kind):
+    f = Fig(fid, 250, label, width=300)
+    pole(f, 10, 40, 62, 170, "N")
+    pole(f, 228, 40, 62, 170, "S")
+    for y in (62, 188):
+        f.arrow(80, y, 220, y, FIELD, 2.5, 13)
+    f.tex(112, 42, r"\overline{B}", "middle", FIELD)
+    f.line(150, 28, 150, 222, COPPER, 6, cap="round")
+    f.arrow(150, 40, 150, 100, CURRENT, 3.5, 14)
+    f.tex(166, 70, r"I", "start", CURRENT)
+    if kind == "right":
+        f.arrow(150, 150, 212, 150, FORCE, 4, 15)
+        f.tex(190, 130, r"\overline{F}", "middle", FORCE)
+    elif kind == "toward":
+        out(f, 150, 150, 15, FORCE)
+        f.tex(176, 150, r"\overline{F}", "start", FORCE)
+    elif kind == "away":
+        into(f, 150, 150, 15, FORCE)
+        f.tex(176, 150, r"\overline{F}", "start", FORCE)
+    else:
+        f.tex(150, 150, r"\overline{F} = \overline{0}", "middle", FORCE, w=130, bg=True)
+    return f.svg()
+
+
+PK_BASE = ("Edestä nähty johdin on pystysuora viiva magneetin N-navan (vasemmalla) ja S-navan (oikealla) välissä. Johtimessa on "
+           "virran nuoli alaspäin ja kentän nuolet osoittavat vasemmalta oikealle. Vaihtoehto: ")
+
+
+def pick_oikea():
+    return _pick("fy74-pick-oikea", PK_BASE + "johtimesta lähtee voiman nuoli oikealle kohti S-napaa.", "right")
+
+
+def pick_katsoja():
+    return _pick("fy74-pick-katsoja", PK_BASE + "johtimen kohdalla on voiman merkki, jossa ympyrän sisällä on piste: voima osoittaa kohti katsojaa.", "toward")
+
+
+def pick_pois():
+    return _pick("fy74-pick-pois", PK_BASE + "johtimen kohdalla on voiman merkki, jossa ympyrän sisällä on risti: voima osoittaa poispäin katsojasta.", "away")
+
+
+def pick_nolla():
+    return _pick("fy74-pick-nolla", PK_BASE + "johtimeen ei ole piirretty voiman nuolta, ja voima on merkitty nollaksi.", "none")
+
+
+FIGURES = {"pick-oikea": pick_oikea, "pick-katsoja": pick_katsoja, "pick-pois": pick_pois, "pick-nolla": pick_nolla, "hero": hero, "swing": swing, "angle": angle, "wires": wires, "motor": motor, "speaker": speaker,
            "scene": scene, "balance-points": balance_points, "force-angle": force_angle}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "pick-oikea": "safe: one option of task fy7-4-L2-08 (force to the right), no verdict",
+    "pick-katsoja": "safe: one option of task fy7-4-L2-08 (force towards the viewer), no verdict",
+    "pick-pois": "safe: one option of task fy7-4-L2-08 (force away from the viewer), no verdict",
+    "pick-nolla": "safe: one option of task fy7-4-L2-08 (no force), no verdict",
     "swing": "reveals: the force on a wire is perpendicular to both the current and the field (direction drawn)",
     "angle": "reveals: only the component B sin α perpendicular to the wire matters; force into the page",
     "wires": "reveals: parallel currents attract, opposite currents repel",

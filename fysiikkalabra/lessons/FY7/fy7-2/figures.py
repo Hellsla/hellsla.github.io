@@ -314,11 +314,66 @@ def r_points():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "force-dir": force_dir, "circle-path": circle_path, "r-graph": r_graph, "spectrometer": spectrometer,
+# --- Kuvavaihtoehdot (työjono 61.7): the picture options of Ennuste 2 (the radius when the speed doubles) ---
+# Slit at the lower left, the field out of the page (as in the experiment), the proton leaves the slit upwards; the original
+# orbit (radius r) is dashed grey, the new one solid with radius r/2, r, 2r or 4r, all to scale (r = 30 units).
+OPT_R, OPT_X0, OPT_Y0 = 30, 36, 176
+
+
+def _opt_radius(fid, label, k):
+    f = Fig(fid, 210, label, width=330, size=22)
+    x0, y0, r = OPT_X0, OPT_Y0, OPT_R
+    arcs = [r * m for m in (0.5, 1, 2, 4)]
+    for i in range(8):                                   # the field marks: the same in all four, clear of every candidate orbit
+        for j in range(5):
+            x, y = 60 + 38 * i, 22 + 38 * j
+            if y > y0 - 12: continue
+            if any(abs(math.hypot(x - (x0 + a), y - y0) - a) < 12 for a in arcs): continue
+            out_mark(f, x, y, 7)
+    f.line(8, y0, x0 - 7, y0, METAL_EDGE, 6)
+    f.line(x0 + 7, y0, 322, y0, METAL_EDGE, 6)
+    f.tex(x0, y0 + 26, r"\text{rako}", "middle", w=70)
+    f.tex(300, y0 + 26, r"\text{ilmaisin}", "end", w=100)
+    f.tex(326, 20, r"\overline{B}\ \text{ulos}", "end", FIELD, w=110)
+    f.add(f'<path d="M{x0},{y0} A{r} {r} 0 0 1 {x0 + 2 * r},{y0}" fill="none" stroke="{MUTED}" stroke-width="3" stroke-dasharray="7 6"/>')
+    R = r * k
+    f.add(f'<path d="M{x0},{y0} A{R:g} {R:g} 0 0 1 {x0 + 2 * R:g},{y0}" fill="none" stroke="{VEL}" stroke-width="3.5"/>')
+    f.arrow(x0, y0, x0, y0 - 22, VEL, 3.5, 13)
+    f.circle(x0, y0, 5, HOT_LIGHT, INK, 2)
+    return f.svg()
+
+
+_RADIUS = ("Vaihtoehto: tyhjiökammion pohjalla on ilmaisin ja vasemmalla rako; magneettikenttä osoittaa paperista ulos, mitä kuvaavat "
+           "vihreät pisteympyrät. Protoni lähtee raosta ylöspäin. Katkoviivainen harmaa puoliympyrä on alkuperäinen rata, "
+           "jonka säde on r, ja yhtenäinen sininen puoliympyrä on uusi rata, ")
+
+
+def opt_radius_half():
+    return _opt_radius("fy72-opt-half", _RADIUS + "jonka säde on puolet alkuperäisestä, r/2.", 0.5)
+
+
+def opt_radius_same():
+    return _opt_radius("fy72-opt-same", _RADIUS + "jonka säde on sama r ja joka peittää alkuperäisen radan.", 1)
+
+
+def opt_radius_double():
+    return _opt_radius("fy72-opt-double", _RADIUS + "jonka säde on kaksinkertainen, 2r.", 2)
+
+
+def opt_radius_quad():
+    return _opt_radius("fy72-opt-quad", _RADIUS + "jonka säde on nelinkertainen, 4r.", 4)
+
+
+FIGURES = {"opt-radius-half": opt_radius_half, "opt-radius-same": opt_radius_same, "opt-radius-double": opt_radius_double, "opt-radius-quad": opt_radius_quad,
+           "hero": hero, "force-dir": force_dir, "circle-path": circle_path, "r-graph": r_graph, "spectrometer": spectrometer,
            "track-sign": track_sign, "pick-vasen": pick_vasen, "pick-oikea": pick_oikea, "pick-ylos": pick_ylos,
            "pick-ulos": pick_ulos, "r-points": r_points}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "opt-radius-half": "safe: one option of Ennuste 2 (radius halves), no verdict",
+    "opt-radius-same": "safe: one option of Ennuste 2 (radius unchanged), no verdict",
+    "opt-radius-double": "safe: one option of Ennuste 2 (radius doubles), no verdict",
+    "opt-radius-quad": "safe: one option of Ennuste 2 (radius quadruples), no verdict",
     "r-points": "safe: r against v for an unknown particle at 0,20 T, four points on the line (task fy7-2-L2-09); the mass is not marked",
     "force-dir": "reveals: the direction of the magnetic force for a positive and a negative charge in a field into the page",
     "circle-path": "reveals: the force points to the centre and the speed stays constant on the circle",
