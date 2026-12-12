@@ -1,0 +1,80 @@
+{
+ "v": 1,
+ "nimi": "Solving a formula for a quantity",
+ "variantit": {
+  "tilavuus": {
+   "tilanne": {
+    "neste": "A liquid sample has mass ${{m}}\\,\\text{g}$ and density ${{r}}\\,\\text{g/cm}^{3}$. The formula for density is $\\rho=\\dfrac{m}{V}$.",
+    "kappale": "A metal object has mass ${{m}}\\,\\text{g}$ and density ${{r}}\\,\\text{g/cm}^{3}$. The formula for density is $\\rho=\\dfrac{m}{V}$."
+   },
+   "kysymys": "Calculate the volume in $\\text{cm}^{3}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{g}$, $\\rho={{r}}\\,\\text{g/cm}^{3}$. Asked: the volume $V$ in $\\text{cm}^{3}$.",
+    "**Principle.** The formula links the quantities. When two are known the third can be solved: first in symbols, then with numbers.",
+    "**Formula.** $\\rho=\\dfrac{m}{V}\\ \\Rightarrow\\ V=\\dfrac{m}{\\rho}$ (multiply both sides by $V$, then divide by $\\rho$).",
+    "**Conversions.** None needed: $\\text{g}$, $\\text{g/cm}^{3}$ and $\\text{cm}^{3}$ fit together.",
+    "**Substitution.** $V=\\dfrac{ {{m}}\\,\\text{g} }{ {{r}}\\,\\text{g/cm}^{3} }$",
+    "**Answer.** $V={{a}}\\,\\text{cm}^{3}$. The least precise given value has {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check by multiplying back: $\\rho V\\approx{{m}}\\,\\text{g}$."
+   ]
+  },
+  "massa": {
+   "tilanne": {
+    "neste": "A liquid sample has volume ${{V}}\\,\\text{cm}^{3}$ and density ${{r}}\\,\\text{g/cm}^{3}$. The formula for density is $\\rho=\\dfrac{m}{V}$.",
+    "kappale": "A metal object has volume ${{V}}\\,\\text{cm}^{3}$ and density ${{r}}\\,\\text{g/cm}^{3}$. The formula for density is $\\rho=\\dfrac{m}{V}$."
+   },
+   "kysymys": "Calculate the mass in $\\text{g}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $V={{V}}\\,\\text{cm}^{3}$, $\\rho={{r}}\\,\\text{g/cm}^{3}$. Asked: the mass $m$ in $\\text{g}$.",
+    "**Principle.** The formula links the quantities. When two are known the third can be solved: first in symbols, then with numbers.",
+    "**Formula.** $\\rho=\\dfrac{m}{V}\\ \\Rightarrow\\ m=\\rho V$ (multiply both sides by $V$).",
+    "**Conversions.** None needed: $\\text{g/cm}^{3}\\cdot\\text{cm}^{3}=\\text{g}$.",
+    "**Substitution.** $m={{r}}\\,\\text{g/cm}^{3}\\cdot{{V}}\\,\\text{cm}^{3}$",
+    "**Answer.** $m={{a}}\\,\\text{g}$. The least precise given value has {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $\\dfrac{m}{V}\\approx{{r}}\\,\\text{g/cm}^{3}$."
+   ]
+  },
+  "aika": {
+   "tilanne": {
+    "kavelija": "A walker moves at a steady speed: ${{v}}\\,\\text{m/s}$. They cover ${{s}}\\,\\text{m}$. The formula for speed is $v=\\dfrac{s}{t}$.",
+    "juoksija": "A runner moves at a steady speed: ${{v}}\\,\\text{m/s}$. They cover ${{s}}\\,\\text{m}$. The formula for speed is $v=\\dfrac{s}{t}$.",
+    "pyorailija": "A cyclist moves at a steady speed: ${{v}}\\,\\text{m/s}$. They cover ${{s}}\\,\\text{m}$. The formula for speed is $v=\\dfrac{s}{t}$."
+   },
+   "kysymys": "Calculate the time taken in $\\text{s}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $s={{s}}\\,\\text{m}$, $v={{v}}\\,\\text{m/s}$. Asked: the time $t$ in $\\text{s}$.",
+    "**Principle.** The formula links the quantities. When two are known the third can be solved: first in symbols, then with numbers.",
+    "**Formula.** $v=\\dfrac{s}{t}\\ \\Rightarrow\\ t=\\dfrac{s}{v}$ (multiply both sides by $t$, then divide by $v$).",
+    "**Conversions.** None needed: $\\text{m}/(\\text{m/s})=\\text{s}$.",
+    "**Substitution.** $t=\\dfrac{ {{s}}\\,\\text{m} }{ {{v}}\\,\\text{m/s} }$",
+    "**Answer.** $t={{a}}\\,\\text{s}$. The least precise given value has {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $v\\,t\\approx{{s}}\\,\\text{m}$."
+   ]
+  },
+  "matka": {
+   "tilanne": {
+    "kavelija": "A walker moves at a steady speed: ${{v}}\\,\\text{m/s}$. The movement takes ${{t}}\\,\\text{s}$. The formula for speed is $v=\\dfrac{s}{t}$.",
+    "juoksija": "A runner moves at a steady speed: ${{v}}\\,\\text{m/s}$. The movement takes ${{t}}\\,\\text{s}$. The formula for speed is $v=\\dfrac{s}{t}$.",
+    "pyorailija": "A cyclist moves at a steady speed: ${{v}}\\,\\text{m/s}$. The movement takes ${{t}}\\,\\text{s}$. The formula for speed is $v=\\dfrac{s}{t}$."
+   },
+   "kysymys": "Calculate the distance covered in $\\text{m}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $v={{v}}\\,\\text{m/s}$, $t={{t}}\\,\\text{s}$. Asked: the distance $s$ in $\\text{m}$.",
+    "**Principle.** The formula links the quantities. When two are known the third can be solved: first in symbols, then with numbers.",
+    "**Formula.** $v=\\dfrac{s}{t}\\ \\Rightarrow\\ s=v\\,t$ (multiply both sides by $t$).",
+    "**Conversions.** None needed: $\\text{m/s}\\cdot\\text{s}=\\text{m}$.",
+    "**Substitution.** $s={{v}}\\,\\text{m/s}\\cdot{{t}}\\,\\text{s}$",
+    "**Answer.** $s={{a}}\\,\\text{m}$. The least precise given value has {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $\\dfrac{s}{t}\\approx{{v}}\\,\\text{m/s}$."
+   ]
+  }
+ },
+ "virheet": {
+  "tilavuus-kerrottu": "The product of mass and density is not the volume. Solve $\\rho=m/V$ for $V$: the volume is the mass divided by the density.",
+  "tilavuus-kaanteinen": "The result is the reciprocal of the volume. The volume is mass divided by density, not density divided by mass.",
+  "massa-jaettu": "Density divided by volume is not the mass. Solve $\\rho=m/V$ for $m$: multiply both sides by the volume, so $m=\\rho V$.",
+  "aika-kerrottu": "The product of distance and speed is not the time. Solve $v=s/t$ for $t$: the time is the distance divided by the speed.",
+  "aika-kaanteinen": "The result is the reciprocal of the time. The time is distance divided by speed, not speed divided by distance.",
+  "matka-jaettu": "Speed divided by time is not a distance. Solve $v=s/t$ for $s$: multiply both sides by the time, so $s=v\\,t$."
+ }
+}

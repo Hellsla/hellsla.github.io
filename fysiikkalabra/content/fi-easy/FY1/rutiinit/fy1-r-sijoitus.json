@@ -1,0 +1,80 @@
+{
+ "v": 1,
+ "nimi": "Suora sijoitus",
+ "variantit": {
+  "nopeus": {
+   "tilanne": {
+    "kavelija": "Kävelijä kulkee matkan ${{s}}\\,\\text{m}$. Siihen kuluu aikaa ${{t}}\\,\\text{s}$. Nopeuden kaava on $v=\\dfrac{s}{t}$.",
+    "juoksija": "Juoksija kulkee matkan ${{s}}\\,\\text{m}$. Siihen kuluu aikaa ${{t}}\\,\\text{s}$. Nopeuden kaava on $v=\\dfrac{s}{t}$.",
+    "pyorailija": "Pyöräilijä kulkee matkan ${{s}}\\,\\text{m}$. Siihen kuluu aikaa ${{t}}\\,\\text{s}$. Nopeuden kaava on $v=\\dfrac{s}{t}$."
+   },
+   "kysymys": "Laske nopeus yksikössä $\\text{m/s}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $s={{s}}\\,\\text{m}$, $t={{t}}\\,\\text{s}$. Kysytty: nopeus $v$ yksikössä $\\text{m/s}$.",
+    "**Periaate.** Kun kaava on tiedossa ja arvot on annettu, suure lasketaan sijoittamalla. Yksiköiden pitää sopia yhteen ennen laskemista.",
+    "**Kaava.** $v=\\dfrac{s}{t}$",
+    "**Muunnokset.** Ei tarvita: matka on metreinä ja aika sekunteina.",
+    "**Laskeminen.** $v=\\dfrac{ {{s}}\\,\\text{m} }{ {{t}}\\,\\text{s} }$",
+    "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkista: $v\\,t\\approx{{s}}\\,\\text{m}$."
+   ]
+  },
+  "nopeus-min": {
+   "tilanne": {
+    "kavelija": "Kävelijä kulkee matkan ${{s}}\\,\\text{m}$. Siihen kuluu aikaa ${{t}}\\,\\text{min}$. Nopeuden kaava on $v=\\dfrac{s}{t}$.",
+    "juoksija": "Juoksija kulkee matkan ${{s}}\\,\\text{m}$. Siihen kuluu aikaa ${{t}}\\,\\text{min}$. Nopeuden kaava on $v=\\dfrac{s}{t}$."
+   },
+   "kysymys": "Laske nopeus yksikössä $\\text{m/s}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $s={{s}}\\,\\text{m}$, $t={{t}}\\,\\text{min}$. Kysytty: nopeus $v$ yksikössä $\\text{m/s}$.",
+    "**Periaate.** Kun kaava on tiedossa ja arvot on annettu, suure lasketaan sijoittamalla. Yksiköiden pitää sopia yhteen ennen laskemista.",
+    "**Kaava.** $v=\\dfrac{s}{t}$",
+    "**Muunnokset.** Aika on minuutteina, mutta nopeus halutaan yksikössä $\\text{m/s}$. Muunna minuutit sekunneiksi: $1\\,\\text{min}=60\\,\\text{s}$, joten $t={{t}}\\cdot60\\,\\text{s}$.",
+    "**Laskeminen.** $v=\\dfrac{ {{s}}\\,\\text{m} }{ {{t}}\\cdot60\\,\\text{s} }$",
+    "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkista: $v\\cdot60\\,t\\approx{{s}}\\,\\text{m}$."
+   ]
+  },
+  "tiheys": {
+   "tilanne": {
+    "neste": "Nestenäytteen massa on ${{m}}\\,\\text{kg}$ ja tilavuus ${{V}}\\,\\text{m}^{3}$. Tiheyden kaava on $\\rho=\\dfrac{m}{V}$.",
+    "kappale": "Kappaleen massa on ${{m}}\\,\\text{kg}$ ja tilavuus ${{V}}\\,\\text{m}^{3}$. Tiheyden kaava on $\\rho=\\dfrac{m}{V}$."
+   },
+   "kysymys": "Laske tiheys yksikössä $\\text{kg/m}^{3}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$, $V={{V}}\\,\\text{m}^{3}$. Kysytty: tiheys $\\rho$ yksikössä $\\text{kg/m}^{3}$.",
+    "**Periaate.** Kun kaava on tiedossa ja arvot on annettu, suure lasketaan sijoittamalla. Yksiköiden pitää sopia yhteen ennen laskemista.",
+    "**Kaava.** $\\rho=\\dfrac{m}{V}$",
+    "**Muunnokset.** Ei tarvita: massa on kilogrammoina ja tilavuus kuutiometreinä.",
+    "**Laskeminen.** $\\rho=\\dfrac{ {{m}}\\,\\text{kg} }{ {{V}}\\,\\text{m}^{3} }$",
+    "**Vastaus.** $\\rho={{a}}\\,\\text{kg/m}^{3}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkista: $\\rho V\\approx{{m}}\\,\\text{kg}$."
+   ]
+  },
+  "massa-litra": {
+   "tilanne": {
+    "neste": "Säiliössä on ${{V}}\\,\\text{L}$ nestettä. Nesteen tiheys on ${{r}}\\,\\text{kg/m}^{3}$. Tiheyden kaava on $\\rho=\\dfrac{m}{V}$.",
+    "kevyt": "Laatikossa on ${{V}}\\,\\text{L}$ kevyttä ainetta. Aineen tiheys on ${{r}}\\,\\text{kg/m}^{3}$. Tiheyden kaava on $\\rho=\\dfrac{m}{V}$."
+   },
+   "kysymys": "Laske aineen massa yksikössä $\\text{kg}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\rho={{r}}\\,\\text{kg/m}^{3}$, $V={{V}}\\,\\text{L}$. Kysytty: massa $m$ yksikössä $\\text{kg}$.",
+    "**Periaate.** Kun kaava on tiedossa ja arvot on annettu, suure lasketaan sijoittamalla. Yksiköiden pitää sopia yhteen ennen laskemista.",
+    "**Kaava.** $\\rho=\\dfrac{m}{V}\\ \\Rightarrow\\ m=\\rho V$",
+    "**Muunnokset.** Tilavuus on litroina, mutta tiheydessä on $\\text{m}^{3}$. Muunna litrat kuutiometreiksi: $1\\,\\text{L}=0{,}001\\,\\text{m}^{3}$, joten $V={{V}}\\cdot0{,}001\\,\\text{m}^{3}$.",
+    "**Laskeminen.** $\\begin{aligned}m&={{r}}\\,\\text{kg/m}^{3}\\\\&\\cdot{{V}}\\cdot0{,}001\\,\\text{m}^{3}\\end{aligned}$",
+    "**Vastaus.** $m={{a}}\\,\\text{kg}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Yksi kuutiometri ainetta olisi massaltaan ${{r}}\\,\\text{kg}$. Tilavuus on vain litroja, joten massan pitää olla paljon pienempi: ${{a}}\\,\\text{kg}$ on."
+   ]
+  }
+ },
+ "virheet": {
+  "nopeus-kerrottu": "Matkan ja ajan tulo ei ole nopeus. Nopeus on matka jaettuna ajalla: $v=s/t$.",
+  "nopeus-kaanteinen": "Tulos on nopeus väärin päin. Nopeus on matka jaettuna ajalla, ei aika jaettuna matkalla.",
+  "nopeus-min-ei-muunnosta": "Tulos on laskettu yksikössä $\\text{m/min}$. Muuta aika sekunneiksi: $1\\,\\text{min}=60\\,\\text{s}$, jolloin jakajassa on $60\\,t$.",
+  "nopeus-min-kerrottu-60": "Kerroin 60 meni väärin päin. Minuutit muutetaan sekunneiksi kertomalla ajan luku 60:llä, ja se tulee jakajaan: $v=s/(60\\,t)$.",
+  "tiheys-kaanteinen": "Tulos on tiheys väärin päin. Tiheys on massa jaettuna tilavuudella: $\\rho=m/V$.",
+  "massa-litra-ei-muunnosta": "Tilavuus on vielä litroina. Muuta se kuutiometreiksi: $1\\,\\text{L}=0{,}001\\,\\text{m}^{3}$.",
+  "massa-litra-jaettu-100": "Muunnoskerroin on väärä. Yksi litra on $0{,}001\\,\\text{m}^{3}$, ei $0{,}01\\,\\text{m}^{3}$."
+ }
+}
