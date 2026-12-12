@@ -14,5 +14,9 @@
  "solmupallo": "nodal sphere",
  "solmutaso": "nodal plane",
  "nm": "nm",
- "eV": "eV"
+ "eV": "eV",
+ "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on etäisyys ytimestä r nanometreinä ja pystyakselilla mittausten määrä N. Yksi kapea pystysuora piikki kohdassa 0,05 nm, jonka ulkopuolella ei ole mittauksia.": "Option: a graph with the distance r from the nucleus in nanometres on the horizontal axis and the number of measurements N on the vertical axis. One narrow vertical spike at 0.05 nm with no measurements outside it.",
+ "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on etäisyys ytimestä r nanometreinä ja pystyakselilla mittausten määrä N. Pehmeä kumpu, joka nousee nollasta huippuun kohdassa noin 0,05 nm ja laskee sen jälkeen loivasti lähelle nollaa kohtaan 0,25 nm mennessä.": "Option: a graph with the distance r from the nucleus in nanometres on the horizontal axis and the number of measurements N on the vertical axis. A smooth hump that rises from zero to a peak at about 0.05 nm and then descends gently to almost zero by 0.25 nm.",
+ "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on etäisyys ytimestä r nanometreinä ja pystyakselilla mittausten määrä N. Käyrä on korkeimmillaan kohdassa r = 0 ja laskee siitä koko ajan kohti nollaa.": "Option: a graph with the distance r from the nucleus in nanometres on the horizontal axis and the number of measurements N on the vertical axis. The curve is highest at r = 0 and descends all the way from there towards zero.",
+ "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on etäisyys ytimestä r nanometreinä ja pystyakselilla mittausten määrä N. Käyrä on vaakasuora kohdasta r = 0 kohtaan 0,20 nm, ja sen jälkeen mittauksia ei ole.": "Option: a graph with the distance r from the nucleus in nanometres on the horizontal axis and the number of measurements N on the vertical axis. The curve is horizontal from r = 0 to 0.20 nm, and after that there are no measurements."
 }

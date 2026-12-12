@@ -193,3 +193,44 @@ REUSE = {
     "patterns": "reveals: one slit gives no fringes, two give fringes, measuring the path removes them",
     "compton": "reveals: the scattered photon has a longer wavelength and the electron recoils; momentum triangle",
 }
+
+
+# Kuvavaihtoehdot (work queue 61.8): options of Ennusta 2 (ennuste-2), 4 drawings on the same base, one difference each.
+from figlib import Axes as _Axes, Fig as _Fig, INK as _INK, MUTED as _MUTED
+
+
+def _opt(fid, desc):
+    return _Fig(fid, 300, desc, width=330, size=26)
+
+
+def _opt_axes(f, x, y, xticks, yticks, xlabel, ylabel, **kw):
+    return _Axes(f, (46, 252), (262, 40), x=x, y=y, xticks=xticks, yticks=yticks, xlabel=xlabel, ylabel=ylabel,
+                 grid=False, origin_label=False, **kw)
+
+
+def _screen_option(fid, desc, fn):
+    f = _opt(fid, desc)
+    ax = _opt_axes(f, (-12, 12), (0, 1), [0], [], r"x", r"N")
+    ax.curve(fn, -12, 12, _INK, 3, steps=480)
+    return f.svg()
+
+
+def _sinc2(x, a=10.0):
+    u = math.pi * x / a
+    return 1.0 if abs(u) < 1e-9 else (math.sin(u) / u) ** 2
+
+
+_SP = "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on paikka x varjostimella (nolla keskellä) ja pystyakselilla osumien määrä N. "
+def opt_raidat(): return _screen_option("fy84-opt-raidat", _SP + "Käyrässä on useita kapeita huippuja tasaisin välein, ja huippujen välissä osumia on lähes nolla; huippujen korkeus pienenee keskeltä reunoille.", lambda x: 0.95 * _sinc2(x) * math.cos(math.pi * x / 2) ** 2)
+def opt_leveahuippu(): return _screen_option("fy84-opt-leveahuippu", _SP + "Käyrä on yksi leveä, tasainen huippu keskellä, ja sen reunat laskevat loivasti kohti nollaa.", lambda x: 0.95 * _sinc2(x))
+def opt_kaksiviivaa(): return _screen_option("fy84-opt-kaksiviivaa", _SP + "Käyrässä on kaksi kapeaa korkeaa huippua kummallakin puolella keskikohtaa, ja niiden ulkopuolella osumia on lähes nolla.", lambda x: 0.95 * (math.exp(-((x - 3) / 0.6) ** 2) + math.exp(-((x + 3) / 0.6) ** 2)))
+def opt_matalaraidat(): return _screen_option("fy84-opt-matalaraidat", _SP + "Käyrässä on useita matalia aaltoja tasaisin välein, mutta osumat eivät putoa nollaan huippujen välissäkään; aaltojen korkeus pienenee keskeltä reunoille.", lambda x: 0.95 * _sinc2(x) * (1 + 0.25 * math.cos(math.pi * x)) / 1.25)
+
+
+FIGURES.update({"opt-raidat": opt_raidat, "opt-leveahuippu": opt_leveahuippu, "opt-kaksiviivaa": opt_kaksiviivaa, "opt-matalaraidat": opt_matalaraidat})
+REUSE.update({
+    "opt-raidat": "safe: one option of Ennusta 2 ((x, N) hit distribution on the screen: the fringe pattern, bright and dark fringes under a single-slit envelope), no verdict",
+    "opt-leveahuippu": "safe: one option of Ennusta 2 ((x, N) hit distribution on the screen: one wide smooth peak, the sum of two one-slit patterns), no verdict",
+    "opt-kaksiviivaa": "safe: one option of Ennusta 2 ((x, N) hit distribution on the screen: two narrow peaks at the positions of the slits), no verdict",
+    "opt-matalaraidat": "safe: one option of Ennusta 2 ((x, N) hit distribution on the screen: shallow fringes that do not reach zero), no verdict",
+})

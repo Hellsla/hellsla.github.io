@@ -274,3 +274,41 @@ REUSE = {
     "levels-n4": "safe: levels n = 1-4 with energies and orbital boxes, an arrow 4s -> 2p, no wavelength",
     "levels": "reveals: the 3d -> 2p photon is 656 nm; orbitals per shell 1, 4, 9",
 }
+
+
+# Kuvavaihtoehdot (work queue 61.8): options of Ennusta 2 (ennuste-2), 4 drawings on the same base, one difference each.
+from figlib import Axes as _Axes, Fig as _Fig, INK as _INK, MUTED as _MUTED
+
+
+def _opt(fid, desc):
+    return _Fig(fid, 300, desc, width=330, size=26)
+
+
+def _opt_axes(f, x, y, xticks, yticks, xlabel, ylabel, **kw):
+    return _Axes(f, (46, 252), (220, 40), x=x, y=y, xticks=xticks, yticks=yticks, xlabel=xlabel, ylabel=ylabel,
+                 grid=False, origin_label=False, **kw)
+
+
+def _dist_option(fid, desc, pts=None, fn=None):
+    f = _opt(fid, desc)
+    ax = _opt_axes(f, (0, 0.3), (0, 1), [0.1, 0.2, 0.3], [], r"r\ (\text{nm})", r"N")
+    if pts: ax.line(pts, _INK, 3)
+    else: ax.curve(fn, 0, 0.3, _INK, 3, steps=150)
+    return f.svg()
+
+
+_A0 = 0.0529
+_DP = "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on etäisyys ytimestä r nanometreinä ja pystyakselilla mittausten määrä N. "
+def opt_piikki(): return _dist_option("fy85-opt-piikki", _DP + "Yksi kapea pystysuora piikki kohdassa 0,05 nm, jonka ulkopuolella ei ole mittauksia.", pts=[(_A0, 0), (_A0, 0.95)])
+def opt_kumpu(): return _dist_option("fy85-opt-kumpu", _DP + "Pehmeä kumpu, joka nousee nollasta huippuun kohdassa noin 0,05 nm ja laskee sen jälkeen loivasti lähelle nollaa kohtaan 0,25 nm mennessä.", fn=lambda r: 0.95 * (r / _A0) ** 2 * math.exp(2 - 2 * r / _A0))
+def opt_laskeva(): return _dist_option("fy85-opt-laskeva", _DP + "Käyrä on korkeimmillaan kohdassa r = 0 ja laskee siitä koko ajan kohti nollaa.", fn=lambda r: 0.95 * math.exp(-r / 0.06))
+def opt_tasainen(): return _dist_option("fy85-opt-tasainen", _DP + "Käyrä on vaakasuora kohdasta r = 0 kohtaan 0,20 nm, ja sen jälkeen mittauksia ei ole.", pts=[(0, 0), (0, 0.5), (0.2, 0.5), (0.2, 0)])
+
+
+FIGURES.update({"opt-piikki": opt_piikki, "opt-kumpu": opt_kumpu, "opt-laskeva": opt_laskeva, "opt-tasainen": opt_tasainen})
+REUSE.update({
+    "opt-piikki": "safe: one option of Ennusta 2 ((r, N) distribution of 5000 distance measurements: one spike at the Bohr radius), no verdict",
+    "opt-kumpu": "safe: one option of Ennusta 2 ((r, N) distribution of 5000 distance measurements: a smooth hump with its peak near the Bohr radius), no verdict",
+    "opt-laskeva": "safe: one option of Ennusta 2 ((r, N) distribution of 5000 distance measurements: a curve falling from r = 0), no verdict",
+    "opt-tasainen": "safe: one option of Ennusta 2 ((r, N) distribution of 5000 distance measurements: a flat distribution up to a largest distance), no verdict",
+})

@@ -295,3 +295,42 @@ REUSE = {
     "hubble": "reveals: the simulation's eight galaxies, the line v = H0 d with H0 = 70 km/s/Mpc",
     "hubble-t": "safe: nine invented galaxies with a fitted line through the origin and the grid point (250 Mpc, 18 000 km/s); H0 = 72 is read from it",
 }
+
+
+# Kuvavaihtoehdot (work queue 61.8): options of Ennusta 1 (ennuste-1), 4 drawings on the same base, one difference each.
+from figlib import Axes as _Axes, Fig as _Fig, INK as _INK, MUTED as _MUTED
+
+
+def _opt(fid, desc):
+    return _Fig(fid, 300, desc, width=330, size=26)
+
+
+def _opt_axes(f, x, y, xticks, yticks, xlabel, ylabel, **kw):
+    return _Axes(f, (46, 252), (262, 40), x=x, y=y, xticks=xticks, yticks=yticks, xlabel=xlabel, ylabel=ylabel,
+                 grid=False, origin_label=False, **kw)
+
+
+def _hub_option(fid, desc, fn=None, dots=None):
+    f = _opt(fid, desc)
+    ax = _opt_axes(f, (0, 1), (0, 1), [], [], r"d", r"v")
+    if fn: ax.curve(fn, 0, 1, _INK, 3, steps=120)
+    for a, b in (dots or []): ax.point(a, b, _INK, 6.5)
+    return f.svg()
+
+
+_HP = "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on galaksin etäisyys d ja pystyakselilla sen etääntymisnopeus v. "
+_HD = [(0.06, 0.62), (0.12, 0.18), (0.2, 0.8), (0.27, 0.35), (0.33, 0.9), (0.4, 0.12), (0.47, 0.55), (0.55, 0.78),
+       (0.62, 0.25), (0.7, 0.66), (0.78, 0.15), (0.85, 0.85), (0.92, 0.4)]
+def opt_suora(): return _hub_option("fy816-opt-suora", _HP + "Suora nousee origosta ylöspäin oikealle.", fn=lambda d: 0.9 * d)
+def opt_vaakasuora(): return _hub_option("fy816-opt-vaakasuora", _HP + "Vaakasuora viiva, jonka korkeus ei muutu etäisyyden kasvaessa.", fn=lambda d: 0.5)
+def opt_laskeva(): return _hub_option("fy816-opt-laskeva", _HP + "Käyrä alkaa korkealta vasemmalta ja laskee oikealle kohti nollaa.", fn=lambda d: 0.9 * math.exp(-3 * d))
+def opt_hajonta(): return _hub_option("fy816-opt-hajonta", _HP + "Pisteitä on hajallaan koko kuvassa, eikä niistä näy nousevaa tai laskevaa suuntaa.", dots=_HD)
+
+
+FIGURES.update({"opt-suora": opt_suora, "opt-vaakasuora": opt_vaakasuora, "opt-laskeva": opt_laskeva, "opt-hajonta": opt_hajonta})
+REUSE.update({
+    "opt-suora": "safe: one option of Ennusta 1 ((d, v) graph of galaxies: a straight line through the origin), no verdict",
+    "opt-vaakasuora": "safe: one option of Ennusta 1 ((d, v) graph of galaxies: a horizontal line), no verdict",
+    "opt-laskeva": "safe: one option of Ennusta 1 ((d, v) graph of galaxies: a curve falling from a high value), no verdict",
+    "opt-hajonta": "safe: one option of Ennusta 1 ((d, v) graph of galaxies: scattered points with no trend), no verdict",
+})

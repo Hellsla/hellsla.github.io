@@ -292,3 +292,39 @@ REUSE = {
     "rate-task": "safe: one laser as a point at 520 nm on a grid of N/t against wavelength, no power or line given",
     "rate-task2": "safe: two lasers X (450 nm) and Y (800 nm) as points on a grid of N/t against wavelength, no powers given",
 }
+
+
+# Kuvavaihtoehdot (work queue 61.8): options of Ennusta 1 (ennuste-1), 4 drawings on the same base, one difference each.
+from figlib import Axes as _Axes, Fig as _Fig, INK as _INK, MUTED as _MUTED
+
+
+def _opt(fid, desc):
+    return _Fig(fid, 300, desc, width=330, size=26)
+
+
+def _opt_axes(f, x, y, xticks, yticks, xlabel, ylabel, **kw):
+    return _Axes(f, (46, 252), (262, 40), x=x, y=y, xticks=xticks, yticks=yticks, xlabel=xlabel, ylabel=ylabel,
+                 grid=False, origin_label=False, **kw)
+
+
+def _laser_option(fid, desc, fn):
+    f = _opt(fid, desc)
+    ax = _opt_axes(f, (0, 1), (0, 1), [], [], r"P_\text{p}", r"P_\text{L}")
+    ax.curve(fn, 0, 1, _INK, 3, steps=120)
+    return f.svg()
+
+
+_PP = "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on pumppausteho nollasta kasvavana ja pystyakselilla lasersäteen teho. "
+def opt_suora(): return _laser_option("fy87-opt-suora", _PP + "Suora nousee origosta ylöspäin oikealle.", lambda p: 0.9 * p)
+def opt_kynnys(): return _laser_option("fy87-opt-kynnys", _PP + "Käyrä on vaakasuorana nollassa, kunnes pumppausteho ylittää rajan, ja nousee sen jälkeen suorana ylöspäin.", lambda p: 0.9 * max(0.0, p - 0.35) / 0.65)
+def opt_tasaantuu(): return _laser_option("fy87-opt-tasaantuu", _PP + "Käyrä nousee origosta aluksi jyrkästi ja tasaantuu sitten lähes vaakasuoraksi.", lambda p: 0.9 * (1 - math.exp(-5 * p)))
+def opt_kiihtyva(): return _laser_option("fy87-opt-kiihtyva", _PP + "Käyrä pysyy alussa lähellä nollaa ja nousee yhä jyrkemmin vasta oikeassa reunassa.", lambda p: 0.9 * p ** 5)
+
+
+FIGURES.update({"opt-suora": opt_suora, "opt-kynnys": opt_kynnys, "opt-tasaantuu": opt_tasaantuu, "opt-kiihtyva": opt_kiihtyva})
+REUSE.update({
+    "opt-suora": "safe: one option of Ennusta 1 ((pumping power, laser power) graph: a straight line through the origin), no verdict",
+    "opt-kynnys": "safe: one option of Ennusta 1 ((pumping power, laser power) graph: zero output up to a threshold, then a straight rise), no verdict",
+    "opt-tasaantuu": "safe: one option of Ennusta 1 ((pumping power, laser power) graph: a steep rise that levels off), no verdict",
+    "opt-kiihtyva": "safe: one option of Ennusta 1 ((pumping power, laser power) graph: a curve that stays near zero and rises steeply at the end), no verdict",
+})

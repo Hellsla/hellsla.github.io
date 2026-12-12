@@ -76,6 +76,7 @@
       "id": "ennuste-2",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Prediction 2: measuring the path",
       "prompt": "Electrons are sent one at a time, both slits are open, and a fringe pattern has built up on the screen. Detectors are added next to the slits to tell through which slit each electron passes. What happens to the pattern on the screen?",
       "justify": true,
@@ -86,16 +87,24 @@
       "choices": [
         {
           "text": "The fringes stay as they were, because the detector only observes the electron.",
+          "figure": "fy8-4/opt-raidat",
           "feedback": "The values of the model refute this: when the path was measured, $43$ electrons out of $1000$ hit the counting interval $x_0 = 1.0\\,\\text{mm}$, whereas without the measurement $3$ did. The dark fringe disappeared. When the path is known, the waves from the two slits no longer interfere."
         },
         {
           "text": "The fringes disappear, and the hits are distributed like the sum of two one-slit patterns.",
+          "figure": "fy8-4/opt-leveahuippu",
           "correct": true,
           "feedback": "The values of the model support this: when the path was measured, $43$ electrons out of $1000$ ($4.3\\,\\%$) hit the counting interval, as with one slit, and without the measurement $3$ ($0.3\\,\\%$). When it is known through which slit the electron passed, there is no interference."
         },
         {
           "text": "The hits pile up in two narrow lines at the positions of the slits on the screen.",
+          "figure": "fy8-4/opt-kaksiviivaa",
           "feedback": "The values of the model refute this: the distribution is a single wide peak, as in the one-slit pattern, and $43$ electrons out of $1000$ hit the counting interval $x_0 = 1.0\\,\\text{mm}$. A narrow slit spreads the wave over a wide area, so sharp shadows of the slits do not form."
+        },
+        {
+          "text": "The fringes become fainter but stay visible, because the detector disturbs the electrons only a little.",
+          "figure": "fy8-4/opt-matalaraidat",
+          "feedback": "The values of the model refute this: if the fringes only became fainter, clearly fewer electrons than at a bright fringe would still hit the dark fringe ($x_0 = 1.0\\,\\text{mm}$). When the path was measured, $43$ electrons out of $1000$ hit the counting interval, as in the one-slit pattern, and the dark fringe was gone. When the path is known, there is no interference at all."
         }
       ]
     },

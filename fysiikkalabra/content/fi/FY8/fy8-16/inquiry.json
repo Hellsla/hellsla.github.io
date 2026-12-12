@@ -49,6 +49,7 @@
       "id": "ennuste-1",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Ennuste 1: punasiirtymä ja etäisyys",
       "justify": true,
       "reveal": {
@@ -59,19 +60,23 @@
       "choices": [
         {
           "text": "Ne kasvavat suoraan verrannollisesti etäisyyteen: kaksi kertaa kauempana, kaksi kertaa nopeammin.",
+          "figure": "fy8-16/opt-suora",
           "correct": true,
           "feedback": "Mallin arvot tukevat tätä: galaksi 2 on $45\\,\\text{Mpc}$:n päässä ja loittonee $2840\\,\\text{km/s}$, galaksi 4 on $110\\,\\text{Mpc}$:n päässä ja loittonee $7560\\,\\text{km/s}$, ja galaksi 8 on $275\\,\\text{Mpc}$:n päässä ja loittonee $19\\,030\\,\\text{km/s}$. Pisteet ovat lähellä origon kautta kulkevaa suoraa."
         },
         {
           "text": "Kaikilla galakseilla on suunnilleen sama punasiirtymä, koska ne loittonevat yhtä nopeasti.",
+          "figure": "fy8-16/opt-vaakasuora",
           "feedback": "Mallin arvot kumoavat tämän: galaksin 1 punasiirtymä on $0{,}0060$ ja galaksin 8 punasiirtymä $0{,}0635$, yli kymmenkertainen. Kaukaisempi galaksi loittonee nopeammin, koska avaruuden laajeneminen kasvattaa suurta etäisyyttä enemmän kuin pientä."
         },
         {
           "text": "Lähimmillä galakseilla on suurin punasiirtymä, ja kaukaiset galaksit loittonevat hitaammin.",
+          "figure": "fy8-16/opt-laskeva",
           "feedback": "Mallin arvot kumoavat tämän: lähin galaksi 1 loittonee $1800\\,\\text{km/s}$ ja kaukaisin galaksi 8 $19\\,030\\,\\text{km/s}$. Nopeus kasvaa etäisyyden mukana, ei pienene."
         },
         {
           "text": "Punasiirtymällä ja etäisyydellä ei ole yhteyttä, koska galaksit liikkuvat satunnaisesti.",
+          "figure": "fy8-16/opt-hajonta",
           "feedback": "Mallin arvot kumoavat tämän: pisteet nousevat selvästi etäisyyden mukana. Galakseilla on myös omaa liikettä, muutamia satoja kilometrejä sekunnissa, ja se hajottaa pisteitä hieman suoran ympärille, mutta kaukaisilla galakseilla laajeneminen hallitsee."
         }
       ]

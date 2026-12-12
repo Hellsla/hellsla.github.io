@@ -49,6 +49,7 @@
       "id": "ennuste-1",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Ennuste 1: yhä ylemmiltä tasoilta tasolle 2",
       "justify": true,
       "reveal": {
@@ -59,19 +60,23 @@
       "choices": [
         {
           "text": "Aallonpituus pitenee, koska elektroni putoaa pidemmän matkan.",
+          "figure": "fy8-3/opt-nousee",
           "feedback": "Mallin arvot kumoavat tämän: $656\\,\\text{nm}$, $486\\,\\text{nm}$, $434\\,\\text{nm}$ ja $410\\,\\text{nm}$. Ylempi lähtötaso tarkoittaa suurempaa energiaeroa, ja suurempi fotonin energia tarkoittaa lyhyempää aallonpituutta, koska $\\lambda = \\tfrac{hc}{E_\\text{y} - E_\\text{a}}$."
         },
         {
           "text": "Aallonpituus lyhenee, ja peräkkäiset aallonpituudet ovat yhä lähempänä toisiaan.",
+          "figure": "fy8-3/opt-loivenee",
           "correct": true,
           "feedback": "Mallin arvot tukevat tätä: $656\\,\\text{nm}$, $486\\,\\text{nm}$, $434\\,\\text{nm}$ ja $410\\,\\text{nm}$. Erot pienenevät ($170\\,\\text{nm}$, $52\\,\\text{nm}$, $24\\,\\text{nm}$), koska ylemmät tasot ovat yhä lähempänä toisiaan ja nollaa. Siksi viivat tihenevät sarjan rajaa $365\\,\\text{nm}$ kohti."
         },
         {
           "text": "Aallonpituus lyhenee joka kerta yhtä paljon, koska tasot ovat tasavälein.",
+          "figure": "fy8-3/opt-tasaisesti",
           "feedback": "Mallin arvot kumoavat tämän: erot ovat $170\\,\\text{nm}$, $52\\,\\text{nm}$ ja $24\\,\\text{nm}$. Vetyatomin tasot eivät ole tasavälein: $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$, joten ne tihenevät ylöspäin."
         },
         {
           "text": "Aallonpituus pysyy samana, koska siirtymä päättyy aina samalle tasolle.",
+          "figure": "fy8-3/opt-vaakasuora",
           "feedback": "Mallin arvot kumoavat tämän: aallonpituus vaihtuu $656\\,\\text{nm}$:stä $410\\,\\text{nm}$:iin. Fotonin energia on lähtö- ja lopputason erotus, joten se riippuu myös lähtötasosta."
         }
       ]
