@@ -1,0 +1,1023 @@
+{
+ "v": 1,
+ "tehtavat": [
+  {
+   "id": "p-1",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy7-2"
+   ],
+   "nimi": "Magneettinen voima ja vauhti",
+   "kysymys": "Positiivinen hiukkanen liikkuu kohtisuoraan homogeenista magneettikenttää vastaan. Mitä magneettinen voima tekee hiukkasen liikkeelle?",
+   "choices": [
+    {
+     "text": "Se kasvattaa hiukkasen vauhtia, koska voima vaikuttaa koko ajan.",
+     "feedback": "Voima vaikuttaa koko ajan. Se on kuitenkin aina kohtisuorassa nopeutta vastaan. Silloin voima ei tee työtä. Liike-energia ei muutu."
+    },
+    {
+     "text": "Se kaartaa hiukkasen rataa, mutta ei muuta sen vauhtia.",
+     "correct": true,
+     "feedback": "Oikein. Voima on kohtisuorassa nopeutta vastaan. Se muuttaa vain liikkeen suuntaa. Hiukkanen kulkee tasaista ympyräliikettä."
+    },
+    {
+     "text": "Se hidastaa hiukkasta, kunnes se pysähtyy.",
+     "feedback": "Pysähtymiseen tarvittaisiin liike-energian pieneneminen. Kohtisuora voima ei tee työtä. Siksi vauhti pysyy samana."
+    },
+    {
+     "text": "Se ei vaikuta mihinkään, koska hiukkanen on sähköisesti varattu.",
+     "feedback": "Magneettikenttä vaikuttaa juuri liikkuvaan varattuun hiukkaseen. Voima on $F_\\text{M} = QvB$."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Magneettinen voima $F_\\text{M} = QvB_\\perp$ on kohtisuorassa sekä nopeutta että kenttää vastaan.",
+    "**Päätelmä:** Kohtisuora voima ei tee työtä. Siksi liike-energia ja vauhti eivät muutu. Voima muuttaa vain nopeuden suuntaa. Hiukkanen kiertää ympyrärataa."
+   ]
+  },
+  {
+   "id": "p-2",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "graph"
+   ],
+   "min": 2,
+   "review": [
+    "fy7-2"
+   ],
+   "figure": "fy7-2/track-sign",
+   "nimi": "Hiukkasen varauksen merkki",
+   "kysymys": "Tyhjiökammiossa magneettikenttä osoittaa paperiin sisään. Hiukkanen tulee vasemmalta vaakasuoraan oikealle. Sen rata kaartuu kuvan mukaan alaspäin. Millainen varaus hiukkasella on?",
+   "choices": [
+    {
+     "text": "Positiivinen, koska rata kaartuu alaspäin.",
+     "feedback": "Positiiviseen varaukseen kohdistuisi tässä tilanteessa voima ylöspäin. Rata kaartuu alas. Siksi varaus on päinvastainen."
+    },
+    {
+     "text": "Negatiivinen, koska positiivisen hiukkasen rata kaartuisi tässä kentässä ylöspäin.",
+     "correct": true,
+     "feedback": "Oikein. Oikean käden säännön mukaan positiiviseen varaukseen kohdistuu voima ylöspäin. Rata kaartuu alas. Voima on siis vastakkainen ja varaus on negatiivinen."
+    },
+    {
+     "text": "Hiukkanen on varaukseton, koska rata on ympyränkaari.",
+     "feedback": "Varaukseton hiukkanen kulkisi magneettikentässä suoraan. Siihen ei kohdistu magneettista voimaa."
+    },
+    {
+     "text": "Varauksen merkkiä ei voi päätellä, koska kentän suunta ei vaikuta.",
+     "feedback": "Kentän suunta vaikuttaa. Jos kenttä kääntyisi, rata kaartuisi toiselle puolelle. Siksi merkin voi päätellä radan kaarevuudesta."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Positiiviseen varaukseen kohdistuva voima on $\\overline{F} = Q\\overline{v} \\times \\overline{B}$. Oikean käden säännössä peukalo osoittaa nopeuden suunnan, etusormi kentän suunnan ja keskisormi voiman suunnan.",
+    "**Päätelmä:** Nopeus on oikealle ja kenttä paperiin sisään. Silloin positiiviseen varaukseen kohdistuu voima ylöspäin. Hiukkasen rata kaartuu alas. Voima on siis vastakkainen ja varaus on negatiivinen, esimerkiksi elektroni."
+   ]
+  },
+  {
+   "id": "p-3",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "graph"
+   ],
+   "min": 2,
+   "review": [
+    "fy7-1"
+   ],
+   "figure": "fy7-1/two-magnets",
+   "nimi": "Kaksi magneettia päät vastakkain",
+   "kysymys": "Kuvassa on kaksi merkitsemätöntä sauvamagneettia päät vastakkain. Magneettikentän viivat lähtevät kummankin magneetin raon puoleisesta päästä. Ne kaartuvat poispäin toisistaan. Ne eivät kulje magneetista toiseen. Mitkä navat ovat vastakkain?",
+   "choices": [
+    {
+     "text": "Erinimiset navat, ja magneetit vetävät toisiaan puoleensa.",
+     "feedback": "Erinimisten napojen välillä kenttäviivat kulkisivat navasta toiseen. Kuvassa viivat kaartuvat poispäin."
+    },
+    {
+     "text": "Samannimiset navat, ja magneetit hylkivät toisiaan.",
+     "correct": true,
+     "feedback": "Oikein. Samannimisten napojen kenttäviivat työntyvät poispäin toisistaan. Raon keskelle jää kohta, jossa kenttä on nolla."
+    },
+    {
+     "text": "Toisen magneetin pää ei ole napa, koska se on rakoa vasten.",
+     "feedback": "Sauvamagneetin kummassakin päässä on napa. Pää ei voi olla ilman napaa."
+    },
+    {
+     "text": "Napoja ei voi päätellä, koska kuvassa ei ole nuolia.",
+     "feedback": "Navat voi päätellä viivojen muodosta. Erinimiset navat yhdistäisivät viivat. Samannimiset eivät."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Kenttäviivat lähtevät pohjoisnavasta ja palaavat etelänapaan. Erinimisten napojen välillä viivat kulkevat navasta toiseen.",
+    "**Päätelmä:** Kuvassa viivat kaartuvat poispäin toisistaan. Ne eivät yhdistä magneetteja. Raon vastakkaiset navat ovat siis samannimiset. Samannimiset navat hylkivät."
+   ]
+  },
+  {
+   "id": "p-4",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "communication"
+   ],
+   "min": 1,
+   "review": [
+    "fy7-6"
+   ],
+   "nimi": "Magneetti ja kuparirengas",
+   "kysymys": "Sauvamagneettia työnnetään pohjoisnapa edellä kohti kuparirengasta. Rengas on kohtisuorassa magneetin akselia vastaan. Mitä renkaassa tapahtuu?",
+   "choices": [
+    {
+     "text": "Rengas pysyy ennallaan, koska kupari ei ole magneettista.",
+     "feedback": "Induktio ei tarvitse magneettista ainetta. Renkaan läpi kulkeva magneettivuo muuttuu. Siksi renkaaseen indusoituu jännite."
+    },
+    {
+     "text": "Renkaaseen indusoituu virta, jonka kenttä hylkii lähestyvää magneettia.",
+     "correct": true,
+     "feedback": "Oikein. Lenzin lain mukaan induktiovirta vastustaa vuon muutosta. Lähestyvää napaa vastaan syntyy samannimisen navan kenttä."
+    },
+    {
+     "text": "Renkaaseen indusoituu virta, joka vetää magneettia lisää puoleensa.",
+     "feedback": "Silloin vuon kasvu vahvistuisi itsestään. Energia ei säilyisi. Lenzin laki sanoo: virta vastustaa muutosta."
+    },
+    {
+     "text": "Rengas kuumenee mutta virtaa ei kulje, koska rengas ei ole kiinni piirissä.",
+     "feedback": "Rengas on itse suljettu virtapiiri. Siihen indusoituu virta. Virta lämmittää rengasta."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Muuttuva magneettivuo indusoi jännitteen. Lenzin lain mukaan induktiovirran kenttä vastustaa vuon muutosta.",
+    "**Päätelmä:** Kun magneetti lähestyy, vuo renkaan läpi kasvaa. Renkaan virta synnyttää kentän, joka pienentää vuon kasvua. Siksi rengas hylkii magneettia."
+   ]
+  },
+  {
+   "id": "p-5",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "graph"
+   ],
+   "min": 2,
+   "review": [
+    "fy7-5"
+   ],
+   "figure": "fy7-5/flux-task",
+   "nimi": "Vakio vuo ei indusoi jännitettä",
+   "kysymys": "Kuvassa on käämin läpi kulkeva magneettivuo ajan funktiona. Mitä käämin jännitteelle tapahtuu aikavälillä $0{,}20\\,\\text{s} \\ldots 0{,}50\\,\\text{s}$?",
+   "choices": [
+    {
+     "text": "Jännite on suurimmillaan, koska vuo on silloin suurin.",
+     "feedback": "Induktiojännite riippuu siitä, kuinka nopeasti vuo muuttuu. Se ei riipu vuon suuruudesta. Suuri mutta vakio vuo ei indusoi jännitettä."
+    },
+    {
+     "text": "Jännite on yhtä suuri kuin välillä $0 \\ldots 0{,}20\\,\\text{s}$.",
+     "feedback": "Välillä $0 \\ldots 0{,}20\\,\\text{s}$ vuo kasvaa. Silloin jännite ei ole nolla. Nyt vuo ei kasva."
+    },
+    {
+     "text": "Jännite on nolla, koska vuo ei muutu.",
+     "correct": true,
+     "feedback": "Oikein. Kun $\\dfrac{\\Delta\\Phi}{\\Delta t} = 0$, myös induktiojännite $e = -N\\dfrac{\\Delta\\Phi}{\\Delta t}$ on nolla."
+    },
+    {
+     "text": "Jännite on negatiivinen, koska vuo on pysynyt suurena.",
+     "feedback": "Jännitteen merkki kertoo, mihin suuntaan vuo muuttuu. Vuo on vakio, joten muutos on nolla. Jännite on nolla."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Vuo on koko välin $0{,}20\\,\\text{s} \\ldots 0{,}50\\,\\text{s}$ arvossa $4{,}0\\,\\text{mWb}$.",
+    "**Periaate:** Induktiojännite on $e = -N\\dfrac{\\Delta\\Phi}{\\Delta t}$. Se riippuu siitä, kuinka nopeasti vuo muuttuu.",
+    "**Päätelmä:** Vuo ei muutu, $\\Delta\\Phi = 0$. Siksi $e = 0$. Suuri vuo yksin ei riitä."
+   ]
+  },
+  {
+   "id": "p-6",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "graph"
+   ],
+   "min": 2,
+   "review": [
+    "fy7-13"
+   ],
+   "figure": "fy7-13/spectrum-q",
+   "nimi": "Hilaspektrin värit",
+   "kysymys": "Valkoinen valo kulkee hilan läpi. Kuvassa on varjostimelle muodostuva ensimmäisen kertaluvun spektri. Violetti on sisäreunalla ja punainen ulkoreunalla. Miksi punainen valo taipuu enemmän kuin violetti?",
+   "choices": [
+    {
+     "text": "Punaisen valon aallonpituus on suurempi. Hilayhtälön mukaan $\\sin\\alpha = \\dfrac{\\lambda}{d}$ kasvaa aallonpituuden mukana.",
+     "correct": true,
+     "feedback": "Oikein. Hilavakio $d$ ja kertaluku ovat samat. Silloin suurempi aallonpituus antaa suuremman kulman."
+    },
+    {
+     "text": "Punainen valo taittuu enemmän, koska lasin taitekerroin on punaiselle suurempi kuin violetille.",
+     "feedback": "Tämä selittää prisman, ja siinäkin violetti taittuu eniten. Hilassa ilmiö on diffraktio ja interferenssi. Taittuminen ei selitä sitä."
+    },
+    {
+     "text": "Violetti valo on energisempää, joten se kulkee hilan suoraan läpi.",
+     "feedback": "Fotonin energia ei määrää poikkeamaa. Poikkeama riippuu aallonpituudesta. Hilayhtälö on $d\\sin\\alpha = n\\lambda$."
+    },
+    {
+     "text": "Kaikki värit taipuvat yhtä paljon, ja ero johtuu varjostimen väristä.",
+     "feedback": "Eri aallonpituuksien maksimit ovat eri suunnissa. Siksi hila hajottaa valkoisen valon spektriksi."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Hilan maksimit ovat suunnissa $d\\sin\\alpha = n\\lambda$. Kun $d$ ja $n$ pysyvät samoina, kulma kasvaa aallonpituuden kasvaessa.",
+    "**Päätelmä:** Punaisen valon aallonpituus on suurempi kuin violetin. Siksi punaisen maksimi on kauempana keskimaksimista. Prismassa järjestys on päinvastainen."
+   ]
+  },
+  {
+   "id": "p-7",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy7-7"
+   ],
+   "nimi": "Pistorasian jännite",
+   "kysymys": "Pistorasian vaihtojännite on $230\\,\\text{V}$. Mikä väite on oikein?",
+   "choices": [
+    {
+     "text": "$230\\,\\text{V}$ on tehollinen arvo, ja huippuarvo on noin $325\\,\\text{V}$.",
+     "correct": true,
+     "feedback": "Oikein. Huippuarvo on $u_0 = \\sqrt{2}\\,U_\\text{eff} \\approx 325\\,\\text{V}$."
+    },
+    {
+     "text": "$230\\,\\text{V}$ on huippuarvo, ja tehollinen arvo on noin $163\\,\\text{V}$.",
+     "feedback": "Pistorasian ilmoitettu jännite on tehollinen arvo. Huippuarvo on suurempi kuin tehollinen arvo. Se ei ole pienempi."
+    },
+    {
+     "text": "$230\\,\\text{V}$ on tehollinen arvo, ja huippuarvo on myös $230\\,\\text{V}$.",
+     "feedback": "Sinimuotoisen jännitteen huippuarvo on aina $\\sqrt{2}$ kertaa tehollinen arvo. Arvot eivät ole yhtä suuret."
+    },
+    {
+     "text": "Pistorasian jännite on tasajännite, jonka arvo on $230\\,\\text{V}$.",
+     "feedback": "Pistorasian jännite vaihtelee sinimuotoisesti. Se on siis vaihtojännite."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Sinimuotoisen vaihtojännitteen tehollinen arvo on $U_\\text{eff} = \\dfrac{u_0}{\\sqrt{2}}$. Ilmoitettu verkkojännite on tehollinen arvo.",
+    "**Päätelmä:** $u_0 = \\sqrt{2} \\cdot 230\\,\\text{V} \\approx 325\\,\\text{V}$. Huippuarvo on suurempi kuin tehollinen arvo."
+   ]
+  },
+  {
+   "id": "p-8",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy7-12"
+   ],
+   "nimi": "Kokonaisheijastuminen",
+   "kysymys": "Milloin valo kokonaisheijastuu aineiden rajapinnalla?",
+   "choices": [
+    {
+     "text": "Kun valo tulee harvemmasta aineesta tiheämpään ja tulokulma on suuri.",
+     "feedback": "Kun valo menee harvemmasta tiheämpään, taitekulma on pienempi kuin tulokulma. Kokonaisheijastusta ei tapahdu."
+    },
+    {
+     "text": "Aina, kun tulokulma on yli $45^\\circ$.",
+     "feedback": "Raja ei ole kiinteä. Rajakulma riippuu aineiden taitekertoimista: $\\sin\\alpha_\\text{r} = \\dfrac{n_2}{n_1}$."
+    },
+    {
+     "text": "Kun valo tulee tiheämmästä aineesta harvempaan ja tulokulma on suurempi kuin rajakulma.",
+     "correct": true,
+     "feedback": "Oikein. Silloin taittumislaista tulisi $\\sin\\alpha_2 > 1$. Se on mahdotonta. Valo heijastuu kokonaan takaisin."
+    },
+    {
+     "text": "Kun valo osuu pintaan kohtisuoraan.",
+     "feedback": "Kohtisuoraan tuleva valo ($\\alpha_1 = 0^\\circ$) kulkee rajapinnan läpi taittumatta. Vain pieni osa heijastuu."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Rajakulmalla $\\sin\\alpha_\\text{r} = \\dfrac{n_2}{n_1}$. Rajakulma on olemassa vain, kun $n_1 > n_2$.",
+    "**Päätelmä:** Kokonaisheijastuminen vaatii kaksi ehtoa. Valo tulee aineesta, jonka taitekerroin on suurempi, aineeseen, jonka taitekerroin on pienempi. Lisäksi tulokulma on suurempi kuin rajakulma."
+   ]
+  },
+  {
+   "id": "p-9",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "graph"
+   ],
+   "min": 2,
+   "review": [
+    "fy7-15"
+   ],
+   "figure": "fy7-15/graph-task",
+   "nimi": "Polarisaattorin läpi pääsevä osuus",
+   "kysymys": "Kuvassa on polarisoituneen valon intensiteetin osuus $\\dfrac{I}{I_0}$ polarisaattorin läpi kulman $\\theta$ funktiona. Kulma $\\theta$ on valon polarisaatiosuunnan ja polarisaattorin akselin välinen kulma. Kuinka suuri osuus pääsee läpi, kun $\\theta = 90^\\circ$?",
+   "choices": [
+    {
+     "text": "$1$, koska kaikki valo pääsee läpi.",
+     "feedback": "Koko intensiteetti pääsee läpi vain, kun $\\theta = 0^\\circ$ tai $180^\\circ$."
+    },
+    {
+     "text": "$0{,}5$, koska kulma on puolet suorasta kulmasta.",
+     "feedback": "Osuus $0{,}5$ saadaan, kun $\\cos^2\\theta = 0{,}5$ eli $\\theta = 45^\\circ$. Kulmalla $90^\\circ$ osuus on pienempi."
+    },
+    {
+     "text": "$0$, koska valon polarisaatio on kohtisuorassa akselia vastaan.",
+     "correct": true,
+     "feedback": "Oikein. Kuvaajan käyrä laskee nollaan kulmalla $90^\\circ$, koska $\\cos^2 90^\\circ = 0$."
+    },
+    {
+     "text": "$0{,}25$, koska $\\cos 90^\\circ = 0{,}25$.",
+     "feedback": "$\\cos 90^\\circ = 0$. Neliö ei muuta sitä: $\\cos^2 90^\\circ = 0$."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Käyrä laskee arvosta $1$ arvoon $0$ kulman $90^\\circ$ kohdalla.",
+    "**Periaate:** Polarisoituneen valon läpäisevä osuus on $\\dfrac{I}{I_0} = \\cos^2\\theta$ (Malusin laki).",
+    "**Päätelmä:** $\\cos^2 90^\\circ = 0$. Polarisaattori estää kohtisuorassa olevan valon kokonaan."
+   ]
+  },
+  {
+   "id": "p-10",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy7-2"
+   ],
+   "nimi": "Protoniin kohdistuva voima",
+   "kysymys": "Protoni liikkuu vauhdilla $2{,}0 \\cdot 10^{6}\\,\\text{m/s}$ kohtisuoraan homogeenista magneettikenttää vastaan. Magneettivuon tiheys on $0{,}30\\,\\text{T}$. Laske protoniin kohdistuvan magneettisen voiman suuruus femtonewtoneina ($1\\,\\text{fN} = 10^{-15}\\,\\text{N}$).",
+   "answer": 96.12,
+   "unit": "fN",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 320.4,
+     "feedback": "Unohdit kertoa kentän voimakkuudella. Voima on $F_\\text{M} = QvB$. Tulossa on myös tekijä $B = 0{,}30\\,\\text{T}$."
+    },
+    {
+     "value": 1068.0,
+     "feedback": "Jaoit kentällä. Sinun pitää kertoa. Magneettinen voima kasvaa kentän mukana: $F_\\text{M} = QvB$."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $v = 2{,}0 \\cdot 10^{6}\\,\\text{m/s}$, $B = 0{,}30\\,\\text{T}$ ja $Q = e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$. Kysytään $F_\\text{M}$.",
+    "**Periaate:** Kohtisuoraan kenttää vastaan liikkuvaan varaukseen kohdistuu voima $F_\\text{M} = QvB$.",
+    "**Sijoitus:** $F_\\text{M} = 1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 2{,}0 \\cdot 10^{6}\\,\\text{m/s} \\cdot 0{,}30\\,\\text{T} = 9{,}6 \\cdot 10^{-14}\\,\\text{N} = 96{,}1\\,\\text{fN}$.",
+    "**Järkevyys:** Voima on pieni. Protonin massaan ($1{,}7 \\cdot 10^{-27}\\,\\text{kg}$) verrattuna se on kuitenkin valtava. Kiihtyvyys on noin $6 \\cdot 10^{13}\\,\\text{m/s}^2$."
+   ]
+  },
+  {
+   "id": "p-11",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy7-4"
+   ],
+   "nimi": "Voima virtajohtimeen",
+   "kysymys": "Suora johdin on kohtisuorassa homogeenista magneettikenttää vastaan. Johtimessa kulkee virta $8{,}0\\,\\text{A}$. Kentässä olevan johtimen pituus on $15\\,\\text{cm}$. Magneettivuon tiheys on $0{,}40\\,\\text{T}$. Laske johtimeen kohdistuvan voiman suuruus.",
+   "answer": 0.48,
+   "unit": "N",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 48.0,
+     "feedback": "Käytit pituutta senttimetreinä. Muunna ensin metreiksi: $15\\,\\text{cm} = 0{,}15\\,\\text{m}$."
+    },
+    {
+     "value": 0.06,
+     "feedback": "Unohdit virran. Johtimeen kohdistuva voima on $F_\\text{M} = I\\ell B$. Virta $I$ kuuluu tuloon."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $I = 8{,}0\\,\\text{A}$, $\\ell = 15\\,\\text{cm} = 0{,}15\\,\\text{m}$ ja $B = 0{,}40\\,\\text{T}$. Kysytään $F_\\text{M}$.",
+    "**Periaate:** Virtajohtimeen, joka on kohtisuorassa kenttää vastaan, kohdistuu voima $F_\\text{M} = I\\ell B$.",
+    "**Sijoitus:** $F_\\text{M} = 8{,}0\\,\\text{A} \\cdot 0{,}15\\,\\text{m} \\cdot 0{,}40\\,\\text{T} = 0{,}48\\,\\text{N}$.",
+    "**Järkevyys:** Voima on noin puoli newtonia. Se vastaa yhden suklaalevyn painoa. Se on tyypillinen voima sähkömoottorin pienessä osassa."
+   ]
+  },
+  {
+   "id": "p-12",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy7-3"
+   ],
+   "figure": "fy7-3/wire-graph-task",
+   "nimi": "Johtimen virta kuvaajasta",
+   "kysymys": "Kuvassa on pitkän suoran johtimen magneettivuon tiheys $B$ etäisyyden $r$ funktiona. Lue kuvasta $B$ etäisyydellä $2{,}0\\,\\text{cm}$. Laske sitten johtimessa kulkeva virta. Käytä arvoa $\\mu_0 = 4\\pi \\cdot 10^{-7}\\,\\text{Vs/(Am)}$.",
+   "answer": 6.0,
+   "unit": "A",
+   "tolerance": 0.05,
+   "mistakes": [
+    {
+     "value": 600.0,
+     "feedback": "Käytit etäisyyttä senttimetreinä. Kaavassa $r$ on metreinä: $2{,}0\\,\\text{cm} = 0{,}020\\,\\text{m}$."
+    },
+    {
+     "value": 0.95493,
+     "feedback": "Unohdit kertoimen $2\\pi$. Suoran johtimen kentälle $B = \\dfrac{\\mu_0 I}{2\\pi r}$. Siksi $I = \\dfrac{2\\pi r B}{\\mu_0}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Kohdassa $r = 2{,}0\\,\\text{cm}$ käyrä on arvossa $B = 60\\,\\mu\\text{T}$.",
+    "**Periaate:** Suoran johtimen magneettivuon tiheys on $B = \\dfrac{\\mu_0}{2\\pi r}\\,I$. Siksi $I = \\dfrac{2\\pi r B}{\\mu_0}$.",
+    "**Sijoitus:** $I = \\dfrac{2\\pi \\cdot 0{,}020\\,\\text{m} \\cdot 60 \\cdot 10^{-6}\\,\\text{T}}{4\\pi \\cdot 10^{-7}\\,\\text{Vs/(Am)}} = 6{,}0\\,\\text{A}$.",
+    "**Järkevyys:** Toinen piste antaa saman tuloksen. Pisteet $r = 4{,}0\\,\\text{cm}$ ja $B = 30\\,\\mu\\text{T}$ antavat myös $6{,}0\\,\\text{A}$. Kenttä on kääntäen verrannollinen etäisyyteen."
+   ]
+  },
+  {
+   "id": "p-13",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy7-5"
+   ],
+   "figure": "fy7-5/flux-task",
+   "nimi": "Induktiojännite vuokuvaajasta",
+   "kysymys": "Kuvassa on $50$-kierroksisen käämin läpi kulkeva magneettivuo ajan funktiona. Laske käämiin indusoituvan jännitteen suuruus aikavälillä $0 \\ldots 0{,}20\\,\\text{s}$.",
+   "answer": 1.0,
+   "unit": "V",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 1000.0,
+     "feedback": "Unohdit muuntaa vuon yksikön. Vuo on milliwebereinä: $4{,}0\\,\\text{mWb} = 4{,}0 \\cdot 10^{-3}\\,\\text{Wb}$."
+    },
+    {
+     "value": 0.02,
+     "feedback": "Unohdit kierrosluvun. Jokaisessa $50$ kierroksessa indusoituu sama jännite. Jännitteet summautuvat: $e = N\\dfrac{\\Delta\\Phi}{\\Delta t}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Välillä $0 \\ldots 0{,}20\\,\\text{s}$ vuo kasvaa arvosta $0$ arvoon $4{,}0\\,\\text{mWb}$. Siis $\\Delta\\Phi = 4{,}0 \\cdot 10^{-3}\\,\\text{Wb}$ ja $\\Delta t = 0{,}20\\,\\text{s}$.",
+    "**Periaate:** Induktiojännitteen suuruus on $|e| = N\\dfrac{\\Delta\\Phi}{\\Delta t}$.",
+    "**Sijoitus:** $|e| = 50 \\cdot \\dfrac{4{,}0 \\cdot 10^{-3}\\,\\text{Wb}}{0{,}20\\,\\text{s}} = 1{,}0\\,\\text{V}$.",
+    "**Järkevyys:** Jännite on vakio, koska vuo muuttuu tasaisesti. Jännite on pieni, koska vuo on millivebereiden luokkaa."
+   ]
+  },
+  {
+   "id": "p-14",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy7-8"
+   ],
+   "nimi": "Muuntajan toisiojännite",
+   "kysymys": "Muuntajan ensiökäämissä on $1150$ kierrosta ja toisiokäämissä $60$ kierrosta. Ensiöjännite on $230\\,\\text{V}$. Laske toisiojännite.",
+   "answer": 12.0,
+   "unit": "V",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 4408.33,
+     "feedback": "Käänsit kierroslukujen suhteen. Toisiojännite on pienempi, koska toisiokäämissä on vähemmän kierroksia: $\\dfrac{U_2}{U_1} = \\dfrac{N_2}{N_1}$."
+    },
+    {
+     "value": 120.0,
+     "feedback": "Tuloksesi on kymmenen kertaa liian suuri. Tarkista jakolasku: $\\dfrac{60}{1150} \\approx 0{,}052$."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $N_1 = 1150$, $N_2 = 60$ ja $U_1 = 230\\,\\text{V}$. Kysytään $U_2$.",
+    "**Periaate:** Muuntajassa $\\dfrac{N_1}{N_2} = \\dfrac{U_1}{U_2}$.",
+    "**Sijoitus:** $U_2 = U_1\\dfrac{N_2}{N_1} = 230\\,\\text{V} \\cdot \\dfrac{60}{1150} = 12{,}0\\,\\text{V}$.",
+    "**Järkevyys:** Toisiossa on paljon vähemmän kierroksia. Siksi jännite pienenee. Tulos $12\\,\\text{V}$ sopii esimerkiksi pienjännitelaitteen virtalähteeseen."
+   ]
+  },
+  {
+   "id": "p-15",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy7-7"
+   ],
+   "figure": "fy7-7/trace",
+   "nimi": "Generaattorin taajuus kuvaajasta",
+   "kysymys": "Kuvassa on generaattorin jännite ajan funktiona. Lue kuvasta jännitteen jaksonaika. Laske sitten sen taajuus.",
+   "answer": 25.0,
+   "unit": "Hz",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 50.0,
+     "feedback": "Luit nollakohdasta seuraavaan nollakohtaan. Se on vain puoli jaksoa. Jaksonaika on kahden peräkkäisen huipun väli. Se on myös kahden samansuuntaisen nollakohdan väli. Se on $40\\,\\text{ms}$."
+    },
+    {
+     "value": 0.025,
+     "feedback": "Käytit jaksonaikaa millisekunteina. Muunna ensin sekunneiksi: $T = 40\\,\\text{ms} = 0{,}040\\,\\text{s}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Jännite on nolla hetkillä $0$, $20\\,\\text{ms}$ ja $40\\,\\text{ms}$. Sama kuvio toistuu. Jaksonaika on $T = 40\\,\\text{ms} = 0{,}040\\,\\text{s}$.",
+    "**Periaate:** Taajuus on jaksonajan käänteisluku: $f = \\dfrac{1}{T}$.",
+    "**Sijoitus:** $f = \\dfrac{1}{0{,}040\\,\\text{s}} = 25\\,\\text{Hz}$.",
+    "**Järkevyys:** Taajuus on pieni, koska kuvaajan aika-asteikko on millisekunteja. Verkkosähkö on $50\\,\\text{Hz}$. Tämä generaattori pyörii hitaammin."
+   ]
+  },
+  {
+   "id": "p-16",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy7-10"
+   ],
+   "figure": "fy7-10/protractor",
+   "nimi": "Lasin taitekerroin astelevystä",
+   "kysymys": "Kuvassa laservalon säde tulee ilmasta lasiseen puolisylinteriin astelevyn keskipisteessä. Lue kuvasta tulokulma ja taitekulma. Laske sitten lasin taitekerroin. Ilman taitekerroin on $1{,}00$.",
+   "answer": 1.53209,
+   "unit": "1",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 0.652704,
+     "feedback": "Käänsit suhteen. Taitekerroin on $n = \\dfrac{\\sin\\alpha_1}{\\sin\\alpha_2}$. Tässä $\\alpha_1$ on tulokulma ilmassa ja $\\alpha_2$ on taitekulma lasissa."
+    },
+    {
+     "value": 1.66667,
+     "feedback": "Jaoit kulmat sinien sijaan. Taittumislaki koskee kulmien sineitä: $\\dfrac{\\sin\\alpha_1}{\\sin\\alpha_2} = \\dfrac{n_2}{n_1}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Tulokulma on $\\alpha_1 = 50^\\circ$ ja taitekulma lasissa $\\alpha_2 = 30^\\circ$. Molemmat on mitattu normaalista.",
+    "**Periaate:** Taittumislaki on $\\dfrac{\\sin\\alpha_1}{\\sin\\alpha_2} = \\dfrac{n_2}{n_1}$. Tässä $n_1 = 1{,}00$ on ilman taitekerroin.",
+    "**Sijoitus:** $n_2 = \\dfrac{\\sin 50^\\circ}{\\sin 30^\\circ} = \\dfrac{0{,}766}{0{,}500} = 1{,}53$.",
+    "**Järkevyys:** Tulos sopii tavalliselle lasille ($n \\approx 1{,}5$). Valo taittuu kohti normaalia, koska se siirtyy harvemmasta aineesta tiheämpään."
+   ]
+  },
+  {
+   "id": "p-17",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy7-9"
+   ],
+   "nimi": "Laserin taajuus",
+   "kysymys": "Laserosoittimen valon aallonpituus tyhjiössä on $650\\,\\text{nm}$. Laske valon taajuus teraherteinä ($1\\,\\text{THz} = 10^{12}\\,\\text{Hz}$). Valon nopeus on $3{,}00 \\cdot 10^{8}\\,\\text{m/s}$.",
+   "answer": 461.538,
+   "unit": "THz",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 0.461538,
+     "feedback": "Käytit aallonpituutta mikrometreinä. $650\\,\\text{nm} = 650 \\cdot 10^{-9}\\,\\text{m}$, ei $10^{-6}\\,\\text{m}$."
+    },
+    {
+     "value": 195.0,
+     "feedback": "Kerroit nopeuden ja aallonpituuden. Taajuus saadaan jakamalla: $f = \\dfrac{c}{\\lambda}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $\\lambda = 650\\,\\text{nm} = 650 \\cdot 10^{-9}\\,\\text{m}$ ja $c = 3{,}00 \\cdot 10^{8}\\,\\text{m/s}$. Kysytään $f$.",
+    "**Periaate:** Aaltoliikkeen perusyhtälö on $c = f\\lambda$. Siksi $f = \\dfrac{c}{\\lambda}$.",
+    "**Sijoitus:** $f = \\dfrac{3{,}00 \\cdot 10^{8}\\,\\text{m/s}}{650 \\cdot 10^{-9}\\,\\text{m}} = 4{,}62 \\cdot 10^{14}\\,\\text{Hz} = 462\\,\\text{THz}$.",
+    "**Järkevyys:** Näkyvän valon taajuus on satoja teraherttejä. Punainen valo on näkyvän alueen päässä, jossa taajuus on pieni."
+   ]
+  },
+  {
+   "id": "p-18",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy7-9"
+   ],
+   "figure": "fy7-9/spectrum-task",
+   "nimi": "Kappaleen lämpötila spektristä",
+   "kysymys": "Kuvassa on hehkuvan kappaleen säteilyn spektri. Lue kuvasta aallonpituus, jolla säteily on voimakkainta. Laske sitten kappaleen pintalämpötila Wienin siirtymälain avulla. Käytä vakiota $b = 2{,}898 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}$.",
+   "answer": 2415.0,
+   "unit": "K",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 2141.85,
+     "feedback": "Muunsit tuloksen celsiusasteiksi. Wienin laissa lämpötila on kelvineinä. Tulos $T = \\dfrac{b}{\\lambda_\\text{max}}$ on jo kelvineinä."
+    },
+    {
+     "value": 0.002415,
+     "feedback": "Et muuntanut aallonpituutta metreiksi. $1{,}2\\,\\mu\\text{m} = 1{,}2 \\cdot 10^{-6}\\,\\text{m}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Käyrän huippu on aallonpituudella $\\lambda_\\text{max} = 1{,}2\\,\\mu\\text{m} = 1{,}2 \\cdot 10^{-6}\\,\\text{m}$.",
+    "**Periaate:** Wienin siirtymälaki on $\\lambda_\\text{max} = \\dfrac{b}{T}$. Siksi $T = \\dfrac{b}{\\lambda_\\text{max}}$.",
+    "**Sijoitus:** $T = \\dfrac{2{,}898 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}}{1{,}2 \\cdot 10^{-6}\\,\\text{m}} = 2415\\,\\text{K}$.",
+    "**Järkevyys:** Huippu on infrapunassa. Kappale hehkuu punertavana. Lämpötila on noin $2\\,100\\,^\\circ\\text{C}$. Se on samaa luokkaa kuin hehkulangalla tai uunin kuumalla pinnalla."
+   ]
+  },
+  {
+   "id": "p-19",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 5,
+   "review": [
+    "fy7-2"
+   ],
+   "figure": "fy7-2/r-points",
+   "nimi": "Hiukkasen massa radan säteestä",
+   "kysymys": "Kuvassa on tuntemattoman hiukkasen ympyräradan säde vauhdin funktiona. Magneettivuon tiheys on $0{,}20\\,\\text{T}$. Hiukkasella on alkeisvaraus $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$. Lue kuvasta säde vauhdilla $1{,}0 \\cdot 10^{6}\\,\\text{m/s}$. Laske hiukkasen massa atomimassayksikköinä ($1\\,\\text{u} = 1{,}661 \\cdot 10^{-27}\\,\\text{kg}$).",
+   "answer": 2.01325,
+   "unit": "u",
+   "tolerance": 0.05,
+   "mistakes": [
+    {
+     "value": 201.325,
+     "feedback": "Käytit sädettä senttimetreinä. Muunna metreiksi: $10{,}4\\,\\text{cm} = 0{,}104\\,\\text{m}$."
+    },
+    {
+     "value": 2013250000000.0,
+     "feedback": "Kerroit vauhdilla. Sinun pitää jakaa vauhdilla. Radan säteelle $r = \\dfrac{mv}{QB}$. Siksi $m = \\dfrac{rQB}{v}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Kun $v = 1{,}0 \\cdot 10^{6}\\,\\text{m/s}$, säde on $r \\approx 10{,}4\\,\\text{cm} = 0{,}104\\,\\text{m}$.",
+    "**Periaate:** Ympyräradan säde on $r = \\dfrac{mv}{QB}$. Siksi $m = \\dfrac{rQB}{v}$.",
+    "**Sijoitus:** $m = \\dfrac{0{,}104\\,\\text{m} \\cdot 1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 0{,}20\\,\\text{T}}{1{,}0 \\cdot 10^{6}\\,\\text{m/s}} = 3{,}3 \\cdot 10^{-27}\\,\\text{kg} = 2{,}01\\,\\text{u}$.",
+    "**Järkevyys:** Massa on noin kaksi atomimassayksikköä eli noin kaksi protonin massaa. Hiukkanen voisi olla deuteroni. Toinen piste ($v = 2{,}0 \\cdot 10^{6}\\,\\text{m/s}$, $r \\approx 21\\,\\text{cm}$) antaa saman massan."
+   ]
+  },
+  {
+   "id": "p-20",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "experiment",
+    "math"
+   ],
+   "min": 5,
+   "review": [
+    "fy7-3"
+   ],
+   "figure": "fy7-3/coil-fit",
+   "nimi": "Käämin kierrosluku pituutta kohti",
+   "kysymys": "Kuvassa on pitkän käämin keskeltä mitattu magneettivuon tiheys $B$ virran $I$ funktiona. Pisteisiin on sovitettu suora. Määritä suoran kulmakertoimesta käämin kierrosluku pituusyksikköä kohti, $\\dfrac{N}{\\ell}$. Käytä arvoa $\\mu_0 = 4\\pi \\cdot 10^{-7}\\,\\text{Vs/(Am)}$.",
+   "answer": 1961.58,
+   "unit": "1/m",
+   "tolerance": 0.05,
+   "mistakes": [
+    {
+     "value": 1961580.0,
+     "feedback": "Et muuntanut milliteslaa teslaksi. Kulmakerroin on $2{,}47\\,\\text{mT/A} = 2{,}47 \\cdot 10^{-3}\\,\\text{T/A}$."
+    },
+    {
+     "value": 3.09761e-09,
+     "feedback": "Kerroit kulmakertoimen vakiolla $\\mu_0$. Käämille $B = \\mu_0\\dfrac{N}{\\ell}I$. Kulmakerroin on siis $\\mu_0\\dfrac{N}{\\ell}$. Luku $\\dfrac{N}{\\ell}$ saadaan jakamalla."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Suora kulkee lähes origon kautta ja pisteen $(2{,}5\\,\\text{A};\\ 6{,}2\\,\\text{mT})$ kautta. Kulmakerroin on $k \\approx \\dfrac{6{,}2\\,\\text{mT}}{2{,}5\\,\\text{A}} \\approx 2{,}47\\,\\text{mT/A} = 2{,}47 \\cdot 10^{-3}\\,\\text{T/A}$.",
+    "**Periaate:** Pitkän käämin keskellä $B = \\mu_0\\dfrac{N}{\\ell}\\,I$. Kuvaajassa $B$ on virran funktio. Siksi kulmakerroin on $k = \\mu_0\\dfrac{N}{\\ell}$ ja $\\dfrac{N}{\\ell} = \\dfrac{k}{\\mu_0}$.",
+    "**Sijoitus:** $\\dfrac{N}{\\ell} = \\dfrac{2{,}47 \\cdot 10^{-3}\\,\\text{T/A}}{4\\pi \\cdot 10^{-7}\\,\\text{Vs/(Am)}} \\approx 1{,}96 \\cdot 10^{3}\\,\\dfrac{1}{\\text{m}}$.",
+    "**Järkevyys:** Noin $20$ kierrosta senttimetrillä on realistinen tiheys. Se sopii käämille, jossa on ohutta käämilankaa useassa kerroksessa."
+   ]
+  },
+  {
+   "id": "p-21",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "experiment",
+    "math"
+   ],
+   "min": 5,
+   "review": [
+    "fy7-4"
+   ],
+   "figure": "fy7-4/balance-points",
+   "nimi": "Magneettivuon tiheys virtavaa'alla",
+   "kysymys": "Virtavaa'assa $5{,}0\\,\\text{cm}$ pitkä johdin on kohtisuorassa magneettikenttää vastaan. Kun johtimen läpi kulkee virta, vaa'an lukema muuttuu kuvan mukaisesti. Sovitettu suora kulkee pisteen $(5{,}0\\,\\text{A};\\ 1{,}50\\,\\text{g})$ kautta. Määritä suoran kulmakertoimesta magneettivuon tiheys millitesloina. Voima on $F = \\Delta m\\,g$ ja $g = 9{,}81\\,\\text{m/s}^2$.",
+   "answer": 58.86,
+   "unit": "mT",
+   "tolerance": 0.05,
+   "mistakes": [
+    {
+     "value": 58860.0,
+     "feedback": "Käytit massaa grammoina. Muunna kilogrammoiksi: $0{,}30\\,\\text{g} = 0{,}30 \\cdot 10^{-3}\\,\\text{kg}$."
+    },
+    {
+     "value": 6.0,
+     "feedback": "Unohdit kertoa putoamiskiihtyvyydellä. Vaa'an lukema $\\Delta m$ on massa. Voima on $F = \\Delta m\\,g$."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Suora kulkee origon ja pisteen $(5{,}0\\,\\text{A};\\ 1{,}50\\,\\text{g})$ kautta. Kulmakerroin on $\\dfrac{1{,}50\\,\\text{g}}{5{,}0\\,\\text{A}} = 0{,}30\\,\\text{g/A} = 0{,}30 \\cdot 10^{-3}\\,\\text{kg/A}$.",
+    "**Periaate:** Johtimeen kohdistuva voima on $F = I\\ell B$. Vaaka mittaa sen massana, $F = \\Delta m\\,g$. Siis $\\Delta m = \\dfrac{\\ell B}{g}\\,I$. Kulmakerroin on $\\dfrac{\\ell B}{g}$.",
+    "**Sijoitus:** $B = \\dfrac{g}{\\ell} \\cdot \\text{kulmakerroin} = \\dfrac{9{,}81\\,\\text{m/s}^2}{0{,}050\\,\\text{m}} \\cdot 0{,}30 \\cdot 10^{-3}\\,\\text{kg/A} = 59\\,\\text{mT}$.",
+    "**Järkevyys:** Noin $60\\,\\text{mT}$ on samaa luokkaa kuin pienen kestomagneetin kenttä. Pisteet ovat lähellä suoraa. Voima on siis verrannollinen virtaan."
+   ]
+  },
+  {
+   "id": "p-22",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 5,
+   "review": [
+    "fy7-4"
+   ],
+   "figure": "fy7-4/force-angle",
+   "nimi": "Magneettivuon tiheys kulmakuvaajasta",
+   "kysymys": "Kuvassa on voima, joka kohdistuu suoraan johtimeen homogeenisessa magneettikentässä. Voima on kuvattu johtimen ja kentän välisen kulman $\\alpha$ funktiona. Johtimessa kulkee virta $3{,}0\\,\\text{A}$. Kentässä olevan johtimen pituus on $0{,}25\\,\\text{m}$. Lue kuvasta voima kulmalla $30^\\circ$. Laske sitten magneettivuon tiheys.",
+   "answer": 0.586667,
+   "unit": "T",
+   "tolerance": 0.05,
+   "mistakes": [
+    {
+     "value": 0.293333,
+     "feedback": "Unohdit kulman. Johtimeen kohdistuvaan voimaan vaikuttaa vain se kentän osa, joka on kohtisuorassa johdinta vastaan: $F = I\\ell B\\sin\\alpha$."
+    },
+    {
+     "value": 0.338712,
+     "feedback": "Käytit kosinia. Kulma $\\alpha$ mitataan johtimen ja kentän välillä. Kohtisuora osa on $B\\sin\\alpha$. Kulmalla $0^\\circ$ voima on nolla."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Kulmalla $30^\\circ$ voima on $F = 0{,}22\\,\\text{N}$.",
+    "**Periaate:** $F = I\\ell B_\\perp = I\\ell B\\sin\\alpha$. Siksi $B = \\dfrac{F}{I\\ell\\sin\\alpha}$.",
+    "**Sijoitus:** $B = \\dfrac{0{,}22\\,\\text{N}}{3{,}0\\,\\text{A} \\cdot 0{,}25\\,\\text{m} \\cdot \\sin 30^\\circ} = 0{,}59\\,\\text{T}$.",
+    "**Järkevyys:** Kulmalla $90^\\circ$ voima on $0{,}45\\,\\text{N}$. Silloin $B = \\dfrac{0{,}45}{3{,}0 \\cdot 0{,}25} = 0{,}60\\,\\text{T}$. Tulokset täsmäävät lukutarkkuuden rajoissa."
+   ]
+  },
+  {
+   "id": "p-23",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 4,
+   "review": [
+    "fy7-5"
+   ],
+   "figure": "fy7-5/flux-task-2",
+   "nimi": "Vuon muutos kuvaajasta",
+   "kysymys": "Kuvassa on $100$-kierroksisen käämin läpi kulkeva magneettivuo ajan funktiona. Laske käämiin indusoituvan jännitteen suuruus aikavälillä $0 \\ldots 0{,}40\\,\\text{s}$.",
+   "answer": 2.0,
+   "unit": "V",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 0.75,
+     "feedback": "Käytit vain vuon loppuarvoa. Jännite riippuu vuon muutoksesta $\\Delta\\Phi = \\Phi_\\text{loppu} - \\Phi_\\text{alku}$."
+    },
+    {
+     "value": 0.5,
+     "feedback": "Vuo muuttuu arvosta $+5{,}0\\,\\text{mWb}$ arvoon $-3{,}0\\,\\text{mWb}$. Muutoksen suuruus on siis $5{,}0 + 3{,}0 = 8{,}0\\,\\text{mWb}$. Se ei ole $2{,}0\\,\\text{mWb}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Hetkellä $0$ vuo on $5{,}0\\,\\text{mWb}$. Hetkellä $0{,}40\\,\\text{s}$ se on $-3{,}0\\,\\text{mWb}$. Muutos on $\\Delta\\Phi = -3{,}0\\,\\text{mWb} - 5{,}0\\,\\text{mWb} = -8{,}0\\,\\text{mWb}$. Aika on $\\Delta t = 0{,}40\\,\\text{s}$.",
+    "**Periaate:** $e = -N\\dfrac{\\Delta\\Phi}{\\Delta t}$. Kysytään jännitteen suuruutta.",
+    "**Sijoitus:** $|e| = 100 \\cdot \\dfrac{8{,}0 \\cdot 10^{-3}\\,\\text{Wb}}{0{,}40\\,\\text{s}} = 2{,}0\\,\\text{V}$.",
+    "**Järkevyys:** Vuo pienenee tasaisesti. Jännite on siis vakio koko välillä. Vuon merkin vaihtuminen kasvattaa muutosta. Pelkkä ero $5{,}0 - 3{,}0$ olisi väärin."
+   ]
+  },
+  {
+   "id": "p-24",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math",
+    "transfer"
+   ],
+   "min": 5,
+   "review": [
+    "fy7-8"
+   ],
+   "nimi": "Siirtojohdon häviöteho",
+   "kysymys": "Voimalinjaa pitkin siirretään teho $5{,}0\\,\\text{MW}$ jännitteellä $110\\,\\text{kV}$. Johdon resistanssi on $8{,}0\\,\\Omega$. Laske häviöteho kilowatteina. Se on teho, joka muuttuu johdossa lämmöksi.",
+   "answer": 16.5289,
+   "unit": "kW",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 1512500.0,
+     "feedback": "Käytit siirtojännitettä johdon jännitteenä. Siirtojännite ei ole johdon yli. Kaava $\\dfrac{U^2}{R}$ antaa siksi aivan liian suuren häviön. Laske ensin virta $I = \\dfrac{P}{U}$."
+    },
+    {
+     "value": 0.363636,
+     "feedback": "Unohdit virran neliön. Teho, joka muuttuu johdossa sisäenergiaksi, on $P_\\text{h} = RI^2$. Se ei ole $RI$."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $P = 5{,}0 \\cdot 10^{6}\\,\\text{W}$, $U = 110 \\cdot 10^{3}\\,\\text{V}$ ja $R = 8{,}0\\,\\Omega$. Kysytään $P_\\text{h}$.",
+    "**Periaate:** Virta on $I = \\dfrac{P}{U}$. Johdon häviöteho on $P_\\text{h} = RI^2$.",
+    "**Sijoitus:** $I = \\dfrac{5{,}0 \\cdot 10^{6}\\,\\text{W}}{110 \\cdot 10^{3}\\,\\text{V}} = 45{,}5\\,\\text{A}$ ja $P_\\text{h} = 8{,}0\\,\\Omega \\cdot (45{,}5\\,\\text{A})^2 = 16{,}5\\,\\text{kW}$.",
+    "**Järkevyys:** Häviö on vain $\\dfrac{16{,}5\\,\\text{kW}}{5000\\,\\text{kW}} = 0{,}33\\,\\%$ siirretystä tehosta. Korkea jännite pitää virran pienenä."
+   ]
+  },
+  {
+   "id": "p-25",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 5,
+   "review": [
+    "fy7-13"
+   ],
+   "figure": "fy7-13/setup-q",
+   "nimi": "Valon aallonpituus hilakokeesta",
+   "kysymys": "Laservalo osuu kohtisuoraan hilaan, jossa on $600$ viivaa millimetriä kohti. Kuvassa on varjostimelle muodostuva kuvio. Varjostin on $1{,}20\\,\\text{m}$ päässä hilasta. Lue kuvasta toisen kertaluvun ($k = 2$) pisteen etäisyys keskimaksimista. Laske sitten laservalon aallonpituus nanometreinä.",
+   "answer": 419.893,
+   "unit": "nm",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 839.785,
+     "feedback": "Unohdit kertaluvun. Hilayhtälö on $d\\sin\\alpha = k\\lambda$. Toisen kertaluvun pisteelle $k = 2$. Siksi $\\lambda = \\dfrac{d\\sin\\alpha}{2}$."
+    },
+    {
+     "value": 486.111,
+     "feedback": "Käytit tangenttia sinin tilalla. Kulma on suuri ($30^\\circ$), joten $\\sin\\alpha \\neq \\tan\\alpha$. Laske kulma kaavalla $\\tan\\alpha = \\dfrac{x}{L}$. Ota sitten kulman sini."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Toisen kertaluvun piste on etäisyydellä $x = 70\\,\\text{cm} = 0{,}70\\,\\text{m}$ keskimaksimista. Etäisyys hilasta on $L = 1{,}20\\,\\text{m}$. Hilavakio on $d = \\dfrac{1{,}0\\,\\text{mm}}{600} = 1{,}67 \\cdot 10^{-6}\\,\\text{m}$.",
+    "**Kulma:** $\\tan\\alpha = \\dfrac{x}{L} = \\dfrac{0{,}70}{1{,}20}$. Siksi $\\alpha = 30{,}3^\\circ$ ja $\\sin\\alpha = 0{,}504$.",
+    "**Periaate:** Hilayhtälö on $d\\sin\\alpha = k\\lambda$. Siksi $\\lambda = \\dfrac{d\\sin\\alpha}{k}$.",
+    "**Sijoitus:** $\\lambda = \\dfrac{1{,}67 \\cdot 10^{-6}\\,\\text{m} \\cdot 0{,}504}{2} = 420\\,\\text{nm}$.",
+    "**Järkevyys:** $420\\,\\text{nm}$ on violettia valoa. Se on näkyvän valon alueella. Ensimmäisen kertaluvun piste olisi noin $31\\,\\text{cm}$ keskimaksimista."
+   ]
+  },
+  {
+   "id": "p-26",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "experiment",
+    "concept"
+   ],
+   "min": 4,
+   "review": [
+    "fy7-15"
+   ],
+   "figure": "fy7-15/fit",
+   "nimi": "Malusin lain mittaus",
+   "kysymys": "Puhelimen näytön valo kulkee polarisaattorikalvon läpi. Valoanturi mittaa valaistusvoimakkuuden $E$ kalvon eri kiertokulmilla $\\theta$. Kuvassa on $E$ suureen $\\cos^2\\theta$ funktiona. Pisteisiin on sovitettu suora. Mitä kuvasta voi päätellä?",
+   "choices": [
+    {
+     "text": "Pisteet ovat lähes suoralla. Siksi $E$ on likimain verrannollinen suureeseen $\\cos^2\\theta$. Suora ei kulje aivan origon kautta, koska anturi näkee myös huoneen taustavaloa.",
+     "correct": true,
+     "feedback": "Oikein. Suora nousee noin $15\\,\\text{lx}$:stä noin $375\\,\\text{lx}$:ään. Pieni vakiotermi on taustavalo. Kulmakerroin kertoo polarisoituneen valon osuuden."
+    },
+    {
+     "text": "Pisteet eivät ole suoralla, joten Malusin laki ei päde.",
+     "feedback": "Pisteet ovat selvästi suoralla. Poikkeamat ovat pieniä. Suora kuvaa mittausta hyvin. Malusin laki $I = I_0\\cos^2\\theta$ pätee."
+    },
+    {
+     "text": "$E$ on suoraan verrannollinen kulmaan $\\theta$, koska pisteet ovat suoralla.",
+     "feedback": "Vaaka-akselilla ei ole kulmaa. Siinä on suure $\\cos^2\\theta$. Suora kertoo verrannollisuudesta siihen. Se ei kerro verrannollisuudesta kulmaan."
+    },
+    {
+     "text": "Suoran pitäisi kulkea täsmälleen origon kautta, joten mittaus on epäonnistunut.",
+     "feedback": "Origosta poikkeava vakio on odotettavissa. Anturi mittaa myös huoneen valoa. Se ei kulje kalvon läpi samalla tavalla. Mittaus on onnistunut."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Mittauspisteet ovat lähellä nousevaa suoraa. Suora alkaa noin $15\\,\\text{lx}$:stä, kun $\\cos^2\\theta = 0$. Se päättyy noin $375\\,\\text{lx}$:ään, kun $\\cos^2\\theta = 1$.",
+    "**Periaate:** Malusin lain mukaan polarisoituneen valon intensiteetti on $I = I_0\\cos^2\\theta$. Jos $E$ on verrannollinen intensiteettiin, $E(\\cos^2\\theta)$ on suora.",
+    "**Päätelmä:** Pisteet ovat suoralla, joten verrannollisuus pätee. Pieni vakio tulee taustavalosta. Kalvo ei vaimenna sitä kulman mukaan."
+   ]
+  },
+  {
+   "id": "p-27",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "graph",
+    "concept"
+   ],
+   "min": 4,
+   "review": [
+    "fy7-6"
+   ],
+   "figure": "fy7-6/brake-task",
+   "nimi": "Pyörrevirtajarru ja pääteliike",
+   "kysymys": "Kuvassa on jarruttavan voiman suuruus vauhdin funktiona. Voima kohdistuu alumiiniputkessa liikkuvaan magneettiin. Magneettiin kohdistuu putoamisessa myös paino. Paino on $0{,}24\\,\\text{N}$. Mikä on magneetin lopullinen vauhti, kun se on pudonnut pitkään putkeen?",
+   "choices": [
+    {
+     "text": "Noin $0{,}15\\,\\text{m/s}$, koska silloin jarruvoima on yhtä suuri kuin paino.",
+     "correct": true,
+     "feedback": "Oikein. Kuvaajan suora kulkee pisteen $(0{,}15\\,\\text{m/s};\\ 0{,}24\\,\\text{N})$ kautta. Kun jarruvoima on $0{,}24\\,\\text{N}$, kokonaisvoima on nolla. Vauhti pysyy vakiona."
+    },
+    {
+     "text": "Vauhti kasvaa koko ajan, koska paino on vakio.",
+     "feedback": "Jarruvoima kasvaa vauhdin mukana, kunnes se on yhtä suuri kuin paino. Sen jälkeen vauhti ei enää kasva."
+    },
+    {
+     "text": "Noin $0{,}24\\,\\text{m/s}$, koska paino on $0{,}24\\,\\text{N}$.",
+     "feedback": "Vauhti ja voima ovat eri suureita. Kuvaajasta pitää lukea vauhti, jolla jarruvoima on $0{,}24\\,\\text{N}$."
+    },
+    {
+     "text": "Magneetti pysähtyy, koska jarruvoima kasvaa lopulta painoa suuremmaksi.",
+     "feedback": "Jarruvoima on suurempi kuin paino vain, jos vauhti on yli $0{,}15\\,\\text{m/s}$. Silloin magneetti hidastuu, kunnes vauhti on taas tämä arvo. Se ei pysähdy."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Suora kulkee pisteen $(0{,}15\\,\\text{m/s};\\ 0{,}24\\,\\text{N})$ kautta. Jarruvoima on siis $F = 1{,}6\\,\\text{N s/m} \\cdot v$.",
+    "**Periaate:** Vauhti kasvaa, kunnes kokonaisvoima on nolla. Silloin jarruvoima on yhtä suuri kuin paino, $F = mg = 0{,}24\\,\\text{N}$.",
+    "**Päätelmä:** $v = \\dfrac{0{,}24\\,\\text{N}}{1{,}6\\,\\text{N s/m}} = 0{,}15\\,\\text{m/s}$. Magneetti putoaa tällä tasaisella pääteliikkeen vauhdilla."
+   ]
+  },
+  {
+   "id": "p-28",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "graph",
+    "concept"
+   ],
+   "min": 3,
+   "review": [
+    "fy7-12"
+   ],
+   "figure": "fy7-12/graph-curve",
+   "nimi": "Rajakulma kuvaajasta",
+   "kysymys": "Kuvassa on kokonaisheijastumisen rajakulma $\\alpha_\\text{r}$ ilmaa vasten. Se on piirretty aineen taitekertoimen $n_1$ funktiona. Lasin taitekerroin on $1{,}50$. Mikä on valon rajakulma lasista ilmaan?",
+   "choices": [
+    {
+     "text": "Noin $34^\\circ$",
+     "feedback": "Kulmalla $34^\\circ$ olisi $\\sin 34^\\circ = 0{,}56$. Lasille tarvitaan $\\dfrac{1}{1{,}50} = 0{,}67$. Kuvaajasta luettu kulma on suurempi."
+    },
+    {
+     "text": "Noin $49^\\circ$",
+     "feedback": "Kulma $49^\\circ$ on veden rajakulma ($n = 1{,}33$, $\\sin 49^\\circ = 0{,}75$). Lasin taitekerroin on suurempi. Rajakulma on siis pienempi."
+    },
+    {
+     "text": "Noin $42^\\circ$",
+     "correct": true,
+     "feedback": "Oikein. $\\sin\\alpha_\\text{r} = \\dfrac{1}{1{,}50} = 0{,}667$, joten $\\alpha_\\text{r} = 41{,}8^\\circ$. Käyrä kulkee tässä kohdassa lähellä $42^\\circ$."
+    },
+    {
+     "text": "Noin $56^\\circ$",
+     "feedback": "Kulmalla $56^\\circ$ olisi $\\sin 56^\\circ = 0{,}83$ ja $n_1 = 1{,}2$. Lasille käyrä on selvästi alempana."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Kun $n_1 = 1{,}50$, käyrä on noin $42^\\circ$:n kohdalla. Se on viiden asteen ruutuviivojen välissä.",
+    "**Periaate:** Rajakulma ilmaa vasten on $\\sin\\alpha_\\text{r} = \\dfrac{n_2}{n_1} = \\dfrac{1{,}00}{1{,}50}$.",
+    "**Tarkistus:** $\\alpha_\\text{r} = \\sin^{-1}(0{,}667) = 41{,}8^\\circ$. Kuvaajan lukema ja laskettu arvo täsmäävät."
+   ]
+  }
+ ]
+}
