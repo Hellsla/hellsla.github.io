@@ -82,7 +82,6 @@
   "teho-min-60-vaarin": "The factor 60 went the wrong way. Minutes become seconds by multiplying the number by 60, and it belongs in the denominator: $P=\\Delta E/(60\\,\\Delta t)$.",
   "teho-min-tulo": "The product of energy and time is not power. Power is energy divided by time: $P=\\Delta E/\\Delta t$.",
   "teho-kwh-ei-minuutteja": "The time is still in minutes. Convert it to hours: $1\\,\\text{min}=\\dfrac{1}{60}\\,\\text{h}$, so the denominator is $\\dfrac{\\Delta t}{60}$.",
-  "teho-kwh-60-vaarin": "The factor 60 went the wrong way. Minutes become hours by dividing by 60: $\\Delta t=\\dfrac{ {{t}} }{60}\\,\\text{h}$, not by multiplying.",
   "teho-kwh-tulo": "The product of energy and time is not power. Power is energy divided by time: $P=\\Delta E/\\Delta t$."
  }
 }

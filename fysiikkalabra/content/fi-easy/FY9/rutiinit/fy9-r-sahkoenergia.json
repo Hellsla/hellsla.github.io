@@ -73,7 +73,7 @@
  },
  "virheet": {
   "Pt-J-unohtui-aika": "Tulos on pelkkä teho. Energia on teho kertaa aika: $E=Pt$.",
-  "Pt-J-jaettu": "Teho on jaettu ajalla. Energia on teho kertaa aika: $E=Pt$.",
+  "Pt-J-summa": "Teho ja aika on laskettu yhteen. Ne ovat eri suureita. Energia on niiden tulo: $E=Pt$.",
   "Pt-kJ-ei-kilo": "Tulos on jouleina. Kysytty yksikkö on $\\text{kJ}$. Muunna: $1\\,\\text{kJ}=1000\\,\\text{J}$, joten jaa tulos tuhannella.",
   "Pt-kJ-unohtui-aika": "Tulos on pelkkä teho. Energia on teho kertaa aika: $E=Pt$.",
   "Pt-kJ-jaettu": "Teho on jaettu ajalla. Energia on teho kertaa aika: $E=Pt$.",

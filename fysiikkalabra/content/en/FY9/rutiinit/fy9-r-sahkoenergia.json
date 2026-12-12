@@ -73,7 +73,7 @@
  },
  "virheet": {
   "Pt-J-unohtui-aika": "The result is just the power. Energy is power times time: $E=Pt$.",
-  "Pt-J-jaettu": "The power was divided by the time. Energy is power times time: $E=Pt$.",
+  "Pt-J-summa": "Power and time were added. They are different quantities, and energy is their product: $E=Pt$.",
   "Pt-kJ-ei-kilo": "The result is in joules. The requested unit is $\\text{kJ}$: $1\\,\\text{kJ}=1000\\,\\text{J}$, so divide the result by one thousand.",
   "Pt-kJ-unohtui-aika": "The result is just the power. Energy is power times time: $E=Pt$.",
   "Pt-kJ-jaettu": "The power was divided by the time. Energy is power times time: $E=Pt$.",

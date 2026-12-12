@@ -82,7 +82,6 @@
   "teho-min-60-vaarin": "Kerroin 60 meni väärin päin. Minuutit muutetaan sekunneiksi kertomalla ajan luku 60:llä, ja se tulee jakajaan: $P=\\Delta E/(60\\,\\Delta t)$.",
   "teho-min-tulo": "Energian ja ajan tulo ei ole teho. Teho on energia jaettuna ajalla: $P=\\Delta E/\\Delta t$.",
   "teho-kwh-ei-minuutteja": "Aika on vielä minuutteina. Muunna se tunneiksi: $1\\,\\text{min}=\\dfrac{1}{60}\\,\\text{h}$, jolloin jakajassa on $\\dfrac{\\Delta t}{60}$.",
-  "teho-kwh-60-vaarin": "Kerroin 60 meni väärin päin. Minuutit muutetaan tunneiksi jakamalla 60:llä: $\\Delta t=\\dfrac{ {{t}} }{60}\\,\\text{h}$, ei kertomalla.",
   "teho-kwh-tulo": "Energian ja ajan tulo ei ole teho. Teho on energia jaettuna ajalla: $P=\\Delta E/\\Delta t$."
  }
 }

@@ -234,7 +234,7 @@
     "tarkistus": "tavallinen"
    },
    "rajoitteet": [
-    "vastaus >= 3.00",
+    "vastaus >= 2.00",
     "vastaus < 1000"
    ],
    "virheet": [
@@ -326,10 +326,6 @@
      "kaava": "E / t"
     },
     {
-     "id": "teho-kwh-60-vaarin",
-     "kaava": "E / (60 * t)"
-    },
-    {
      "id": "teho-kwh-tulo",
      "kaava": "E * t"
     }
@@ -397,9 +393,9 @@
    "variantti": "teho-kw",
    "syote": {
     "E": "400",
-    "t": "20.0"
+    "t": "25.0"
    },
-   "vastaus": "20.0"
+   "vastaus": "16.0"
   },
   {
    "variantti": "teho-kw",

@@ -16,7 +16,7 @@
     "**Conversions.** None needed: the values are already in $\\text{m}$ and $\\text{s}$.",
     "**Substitution.** $k=\\dfrac{ {{s2}}\\,\\text{m}-{{s1}}\\,\\text{m} }{ {{t2}}\\,\\text{s}-{{t1}}\\,\\text{s} }$",
     "**Answer.** $k={{a}}\\,\\text{m/s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** The line rises, so the slope must be positive, and $k\\,(t_2-t_1)\\approx s_2-s_1$ must hold for ${{a}}\\,\\text{m/s}$."
+    "**Reasonableness.** The line rises, so the slope must be positive, and ${{a}}\\,\\text{m/s}$ times $t_2-t_1$ must roughly give the difference $s_2-s_1$."
    ]
   },
   "jousi": {
@@ -33,7 +33,7 @@
     "**Conversions.** None needed: the values are already in $\\text{N}$ and $\\text{m}$.",
     "**Substitution.** $k=\\dfrac{ {{f2}}\\,\\text{N}-{{f1}}\\,\\text{N} }{ {{x2}}\\,\\text{m}-{{x1}}\\,\\text{m} }$",
     "**Answer.** $k={{a}}\\,\\text{N/m}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** The line rises, so the slope must be positive, and $k\\,(x_2-x_1)\\approx F_2-F_1$ must hold for ${{a}}\\,\\text{N/m}$."
+    "**Reasonableness.** The line rises, so the slope must be positive, and ${{a}}\\,\\text{N/m}$ times $x_2-x_1$ must roughly give the difference $F_2-F_1$."
    ]
   },
   "lampotila": {
@@ -50,7 +50,7 @@
     "**Conversions.** None needed: the values are already in $\\text{K}$ and $\\text{min}$.",
     "**Substitution.** $k=\\dfrac{ {{tl2}}\\,\\text{K}-{{tl1}}\\,\\text{K} }{ {{t2}}\\,\\text{min}-{{t1}}\\,\\text{min} }$",
     "**Answer.** $k={{a}}\\,\\text{K/min}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** The line rises, so the slope must be positive, and $k\\,(t_2-t_1)\\approx T_2-T_1$ must hold for ${{a}}\\,\\text{K/min}$."
+    "**Reasonableness.** The line rises, so the slope must be positive, and ${{a}}\\,\\text{K/min}$ times $t_2-t_1$ must roughly give the difference $T_2-T_1$."
    ]
   }
  },

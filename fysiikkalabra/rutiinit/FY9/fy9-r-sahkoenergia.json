@@ -79,8 +79,8 @@
      "kaava": "P"
     },
     {
-     "id": "Pt-J-jaettu",
-     "kaava": "P / t"
+     "id": "Pt-J-summa",
+     "kaava": "P + t"
     }
    ]
   },
@@ -626,20 +626,20 @@
   {
    "variantti": "UIt",
    "syote": {
-    "U": "4.0",
-    "I": "1.0",
-    "t": "139"
+    "U": "6.0",
+    "I": "0.90",
+    "t": "130"
    },
-   "vastaus": "0.56"
+   "vastaus": "0.70"
   },
   {
    "variantti": "UIt",
    "syote": {
     "U": "5.5",
-    "I": "1.1",
+    "I": "1.5",
     "t": "270"
    },
-   "vastaus": "1.6"
+   "vastaus": "2.2"
   }
  ]
 }
