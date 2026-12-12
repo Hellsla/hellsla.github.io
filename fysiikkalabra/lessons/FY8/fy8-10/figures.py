@@ -235,7 +235,7 @@ def _opt_axes(f, x, y, xticks, yticks, xlabel, ylabel, **kw):
 
 def _eba_option(fid, desc, fn):
     f = _opt(fid, desc)
-    ax = _opt_axes(f, (0, 250), (0, 10), [100, 200], [4, 8], r"A", r"E_\text{B}/A")
+    ax = _opt_axes(f, (0, 250), (0, 10), [100, 200], [4, 8], r"A", r"E_\text{B}/A\ (\text{MeV})")
     ax.curve(fn, 1, 250, _INK, 3, steps=250)
     return f.svg()
 
