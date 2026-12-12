@@ -16,7 +16,7 @@
     "**Conversions.** None needed: the distance is in metres and the time in seconds.",
     "**Substitution.** $v=\\dfrac{ {{s}}\\,\\text{m} }{ {{t}}\\,\\text{s} }$",
     "**Answer.** $v={{a}}\\,\\text{m/s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: $s=v\\,t={{a}}\\,\\text{m/s}\\cdot{{t}}\\,\\text{s}\\approx{{s}}\\,\\text{m}$."
+    "**Reasonableness.** Check: $v\\,t\\approx{{s}}\\,\\text{m}$."
    ]
   },
   "nopeus-min": {
@@ -32,7 +32,7 @@
     "**Conversions.** The time is in minutes but the speed is wanted in $\\text{m/s}$: $1\\,\\text{min}=60\\,\\text{s}$, so $t={{t}}\\cdot60\\,\\text{s}$.",
     "**Substitution.** $v=\\dfrac{ {{s}}\\,\\text{m} }{ {{t}}\\cdot60\\,\\text{s} }$",
     "**Answer.** $v={{a}}\\,\\text{m/s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: $s=v\\,t={{a}}\\,\\text{m/s}\\cdot{{t}}\\cdot60\\,\\text{s}\\approx{{s}}\\,\\text{m}$."
+    "**Reasonableness.** Check: $v\\cdot60\\,t\\approx{{s}}\\,\\text{m}$."
    ]
   },
   "tiheys": {
@@ -48,7 +48,7 @@
     "**Conversions.** None needed: the mass is in kilograms and the volume in cubic metres.",
     "**Substitution.** $\\rho=\\dfrac{ {{m}}\\,\\text{kg} }{ {{V}}\\,\\text{m}^{3} }$",
     "**Answer.** $\\rho={{a}}\\,\\text{kg/m}^{3}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: $m=\\rho V={{a}}\\,\\text{kg/m}^{3}\\cdot{{V}}\\,\\text{m}^{3}\\approx{{m}}\\,\\text{kg}$."
+    "**Reasonableness.** Check: $\\rho V\\approx{{m}}\\,\\text{kg}$."
    ]
   },
   "massa-litra": {
@@ -62,7 +62,7 @@
     "**Principle.** When the formula is known and all values are given, the quantity follows by substitution. The units must fit together before calculating.",
     "**Formula.** $\\rho=\\dfrac{m}{V}\\ \\Rightarrow\\ m=\\rho V$",
     "**Conversions.** The volume is in litres but the density uses $\\text{m}^{3}$: $1\\,\\text{L}=0.001\\,\\text{m}^{3}$, so $V={{V}}\\cdot0.001\\,\\text{m}^{3}$.",
-    "**Substitution.** $m={{r}}\\,\\text{kg/m}^{3}\\cdot{{V}}\\cdot0.001\\,\\text{m}^{3}$",
+    "**Substitution.** $\\begin{aligned}m&={{r}}\\,\\text{kg/m}^{3}\\\\&\\cdot{{V}}\\cdot0.001\\,\\text{m}^{3}\\end{aligned}$",
     "**Answer.** $m={{a}}\\,\\text{kg}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
     "**Reasonableness.** One litre of a material with density ${{r}}\\,\\text{kg/m}^{3}$ has a mass of about $\\dfrac{ {{r}} }{1000}\\,\\text{kg}$, so ${{V}}\\,\\text{L}$ has roughly ${{a}}\\,\\text{kg}$."
    ]

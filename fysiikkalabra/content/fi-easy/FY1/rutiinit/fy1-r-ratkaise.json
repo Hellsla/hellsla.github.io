@@ -15,7 +15,7 @@
     "**Muunnokset.** Ei tarvita: $\\text{g}$, $\\text{g/cm}^{3}$ ja $\\text{cm}^{3}$ sopivat yhteen.",
     "**Laskeminen.** $V=\\dfrac{ {{m}}\\,\\text{g} }{ {{r}}\\,\\text{g/cm}^{3} }$",
     "**Vastaus.** $V={{a}}\\,\\text{cm}^{3}$. Epätarkimmassa annetussa luvussa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?** Kerro takaisin: $\\rho V={{r}}\\,\\text{g/cm}^{3}\\cdot{{a}}\\,\\text{cm}^{3}\\approx{{m}}\\,\\text{g}$."
+    "**Onko järkevä?** Kerro takaisin: $\\rho V\\approx{{m}}\\,\\text{g}$."
    ]
   },
   "massa": {
@@ -31,7 +31,7 @@
     "**Muunnokset.** Ei tarvita: $\\text{g/cm}^{3}\\cdot\\text{cm}^{3}=\\text{g}$.",
     "**Laskeminen.** $m={{r}}\\,\\text{g/cm}^{3}\\cdot{{V}}\\,\\text{cm}^{3}$",
     "**Vastaus.** $m={{a}}\\,\\text{g}$. Epätarkimmassa annetussa luvussa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?** Tarkista: $\\dfrac{m}{V}=\\dfrac{ {{a}}\\,\\text{g} }{ {{V}}\\,\\text{cm}^{3} }\\approx{{r}}\\,\\text{g/cm}^{3}$."
+    "**Onko järkevä?** Tarkista: $\\dfrac{m}{V}\\approx{{r}}\\,\\text{g/cm}^{3}$."
    ]
   },
   "aika": {
@@ -48,7 +48,7 @@
     "**Muunnokset.** Ei tarvita: $\\text{m}/(\\text{m/s})=\\text{s}$.",
     "**Laskeminen.** $t=\\dfrac{ {{s}}\\,\\text{m} }{ {{v}}\\,\\text{m/s} }$",
     "**Vastaus.** $t={{a}}\\,\\text{s}$. Epätarkimmassa annetussa luvussa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?** Tarkista: $v t={{v}}\\,\\text{m/s}\\cdot{{a}}\\,\\text{s}\\approx{{s}}\\,\\text{m}$."
+    "**Onko järkevä?** Tarkista: $v\\,t\\approx{{s}}\\,\\text{m}$."
    ]
   },
   "matka": {
@@ -65,7 +65,7 @@
     "**Muunnokset.** Ei tarvita: $\\text{m/s}\\cdot\\text{s}=\\text{m}$.",
     "**Laskeminen.** $s={{v}}\\,\\text{m/s}\\cdot{{t}}\\,\\text{s}$",
     "**Vastaus.** $s={{a}}\\,\\text{m}$. Epätarkimmassa annetussa luvussa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?** Tarkista: $\\dfrac{s}{t}=\\dfrac{ {{a}}\\,\\text{m} }{ {{t}}\\,\\text{s} }\\approx{{v}}\\,\\text{m/s}$."
+    "**Onko järkevä?** Tarkista: $\\dfrac{s}{t}\\approx{{v}}\\,\\text{m/s}$."
    ]
   }
  },

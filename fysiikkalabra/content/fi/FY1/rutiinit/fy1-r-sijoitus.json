@@ -16,7 +16,7 @@
     "**Muunnokset.** Ei tarvita: matka on metreinä ja aika sekunteina.",
     "**Sijoitus.** $v=\\dfrac{ {{s}}\\,\\text{m} }{ {{t}}\\,\\text{s} }$",
     "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Tarkistus: $s=v\\,t={{a}}\\,\\text{m/s}\\cdot{{t}}\\,\\text{s}\\approx{{s}}\\,\\text{m}$."
+    "**Järkevyys.** Tarkistus: $v\\,t\\approx{{s}}\\,\\text{m}$."
    ]
   },
   "nopeus-min": {
@@ -32,7 +32,7 @@
     "**Muunnokset.** Aika on minuutteina, mutta nopeus halutaan yksikössä $\\text{m/s}$: $1\\,\\text{min}=60\\,\\text{s}$, joten $t={{t}}\\cdot60\\,\\text{s}$.",
     "**Sijoitus.** $v=\\dfrac{ {{s}}\\,\\text{m} }{ {{t}}\\cdot60\\,\\text{s} }$",
     "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Tarkistus: $s=v\\,t={{a}}\\,\\text{m/s}\\cdot{{t}}\\cdot60\\,\\text{s}\\approx{{s}}\\,\\text{m}$."
+    "**Järkevyys.** Tarkistus: $v\\cdot60\\,t\\approx{{s}}\\,\\text{m}$."
    ]
   },
   "tiheys": {
@@ -48,7 +48,7 @@
     "**Muunnokset.** Ei tarvita: massa on kilogrammoina ja tilavuus kuutiometreinä.",
     "**Sijoitus.** $\\rho=\\dfrac{ {{m}}\\,\\text{kg} }{ {{V}}\\,\\text{m}^{3} }$",
     "**Vastaus.** $\\rho={{a}}\\,\\text{kg/m}^{3}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Tarkistus: $m=\\rho V={{a}}\\,\\text{kg/m}^{3}\\cdot{{V}}\\,\\text{m}^{3}\\approx{{m}}\\,\\text{kg}$."
+    "**Järkevyys.** Tarkistus: $\\rho V\\approx{{m}}\\,\\text{kg}$."
    ]
   },
   "massa-litra": {
@@ -62,7 +62,7 @@
     "**Periaate.** Kun kaava on tuttu ja kaikki tarvittavat arvot annettu, suure saadaan sijoittamalla. Yksiköiden pitää sopia yhteen ennen laskemista.",
     "**Kaava.** $\\rho=\\dfrac{m}{V}\\ \\Rightarrow\\ m=\\rho V$",
     "**Muunnokset.** Tilavuus on litroina, mutta tiheydessä on $\\text{m}^{3}$: $1\\,\\text{L}=0{,}001\\,\\text{m}^{3}$, joten $V={{V}}\\cdot0{,}001\\,\\text{m}^{3}$.",
-    "**Sijoitus.** $m={{r}}\\,\\text{kg/m}^{3}\\cdot{{V}}\\cdot0{,}001\\,\\text{m}^{3}$",
+    "**Sijoitus.** $\\begin{aligned}m&={{r}}\\,\\text{kg/m}^{3}\\\\&\\cdot{{V}}\\cdot0{,}001\\,\\text{m}^{3}\\end{aligned}$",
     "**Vastaus.** $m={{a}}\\,\\text{kg}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Yksi litra ainetta, jonka tiheys on ${{r}}\\,\\text{kg/m}^{3}$, painaa noin $\\dfrac{ {{r}} }{1000}\\,\\text{kg}$, joten ${{V}}\\,\\text{L}$ painaa suunnilleen ${{a}}\\,\\text{kg}$."
    ]

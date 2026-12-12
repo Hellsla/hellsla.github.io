@@ -15,7 +15,7 @@
     "**Conversions.** None needed: $\\text{g}$, $\\text{g/cm}^{3}$ and $\\text{cm}^{3}$ fit together.",
     "**Substitution.** $V=\\dfrac{ {{m}}\\,\\text{g} }{ {{r}}\\,\\text{g/cm}^{3} }$",
     "**Answer.** $V={{a}}\\,\\text{cm}^{3}$. The least precise given value has {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check by multiplying back: $\\rho V={{r}}\\,\\text{g/cm}^{3}\\cdot{{a}}\\,\\text{cm}^{3}\\approx{{m}}\\,\\text{g}$."
+    "**Reasonableness.** Check by multiplying back: $\\rho V\\approx{{m}}\\,\\text{g}$."
    ]
   },
   "massa": {
@@ -31,7 +31,7 @@
     "**Conversions.** None needed: $\\text{g/cm}^{3}\\cdot\\text{cm}^{3}=\\text{g}$.",
     "**Substitution.** $m={{r}}\\,\\text{g/cm}^{3}\\cdot{{V}}\\,\\text{cm}^{3}$",
     "**Answer.** $m={{a}}\\,\\text{g}$. The least precise given value has {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: $\\dfrac{m}{V}=\\dfrac{ {{a}}\\,\\text{g} }{ {{V}}\\,\\text{cm}^{3} }\\approx{{r}}\\,\\text{g/cm}^{3}$."
+    "**Reasonableness.** Check: $\\dfrac{m}{V}\\approx{{r}}\\,\\text{g/cm}^{3}$."
    ]
   },
   "aika": {
@@ -48,7 +48,7 @@
     "**Conversions.** None needed: $\\text{m}/(\\text{m/s})=\\text{s}$.",
     "**Substitution.** $t=\\dfrac{ {{s}}\\,\\text{m} }{ {{v}}\\,\\text{m/s} }$",
     "**Answer.** $t={{a}}\\,\\text{s}$. The least precise given value has {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: $v t={{v}}\\,\\text{m/s}\\cdot{{a}}\\,\\text{s}\\approx{{s}}\\,\\text{m}$."
+    "**Reasonableness.** Check: $v\\,t\\approx{{s}}\\,\\text{m}$."
    ]
   },
   "matka": {
@@ -65,7 +65,7 @@
     "**Conversions.** None needed: $\\text{m/s}\\cdot\\text{s}=\\text{m}$.",
     "**Substitution.** $s={{v}}\\,\\text{m/s}\\cdot{{t}}\\,\\text{s}$",
     "**Answer.** $s={{a}}\\,\\text{m}$. The least precise given value has {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: $\\dfrac{s}{t}=\\dfrac{ {{a}}\\,\\text{m} }{ {{t}}\\,\\text{s} }\\approx{{v}}\\,\\text{m/s}$."
+    "**Reasonableness.** Check: $\\dfrac{s}{t}\\approx{{v}}\\,\\text{m/s}$."
    ]
   }
  },
