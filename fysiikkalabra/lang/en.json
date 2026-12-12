@@ -3230,7 +3230,7 @@
     "counter": "Correct first time: {{ok}}/{{n}}",
     "sn_note": "The value is right. The answer needs {{n}} significant figures.",
     "clear": "Clear routine practice data",
-    "more": "Practise more:"
+    "practice_more": "Practise more:"
   },
   "coach": {
     "heat_h": "Practise",

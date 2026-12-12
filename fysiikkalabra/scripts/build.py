@@ -1172,7 +1172,7 @@ def chapter_nav(out, modules, built_ids, practice_built, exam_built=(), rutiini_
                    + (link("next", "next", nxt[0], T("lesson.chapter_next"), nxt[1]) if nxt else link("next up", "", course[0], T("lesson.chapter_up"), course[1]))
                    + "</nav>")
             link_line = ""   # Harjoittele lisää: the routine page's skills of this chapter (work queue 46.6, T4); an automatic part, no lesson text
-            if rutiini_links and name[:-5] in rutiini_links.get(code, {}): link_line = rutiini_sivu.lesson_link_html(code, rutiini_links[code][name[:-5]], T("rutiini.more"))
+            if rutiini_links and name[:-5] in rutiini_links.get(code, {}): link_line = rutiini_sivu.lesson_link_html(code, rutiini_links[code][name[:-5]], T("rutiini.practice_more"))
             f.write_text(f.read_text().replace(f"<!--fl-chapter-nav:{name[:-5]}-->", link_line + nav))
 
 
