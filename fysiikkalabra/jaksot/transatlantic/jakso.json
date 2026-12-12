@@ -623,6 +623,28 @@
         },
         {
           "type": "teksti",
+          "id": "case-astroscale",
+          "title": "Astroscale: getting close to space debris",
+          "text": [
+            "Astroscale is a company that works on removing and inspecting space debris. According to a summary supplied by the teacher (not Astroscale's own page), its ADRAS-J spacecraft approached a used upper stage of a Japanese H-IIA rocket that was launched in 2009, step by step during 2024, and in late November 2024 came as close as $15\\,\\text{m}$. The spacecraft used cameras and rendezvous sensors to look at how the stage rotates and moves, its surface wear, possible damage and its attitude (the way it is pointing).",
+            "(a) Physics question: for the last $15\\,\\text{m}$ the spacecraft approaches at a closing speed of $1\\,\\text{cm/s}$ (made-up number). How long does that take? Both objects move at about $7.5\\,\\text{km/s}$ around the Earth. Why does that not matter for how fast the gap closes? Then suppose (made-up numbers) a fitting on the stage is $1.5\\,\\text{m}$ from its axis and the stage turns once in $100\\,\\text{s}$. How fast does the fitting move, using $v = 2\\pi r / T$, and why does that make a capture harder?",
+            "(b) In your project: which of your measurements would you need to take before your team gets 'close' to a result, and how will you decide that you are close enough to stop?",
+            "Source: summary supplied by the teacher on 2026-12-12 (an AI-generated overview, not a company page; not yet confirmed on a readable source page). Status checked 2026-12-12."
+          ]
+        },
+        {
+          "type": "teksti",
+          "id": "case-kuva",
+          "title": "Kuva Space (Finland): satellites that measure colours",
+          "text": [
+            "Kuva Space is a Finnish company that builds small satellites with hyperspectral cameras. A hyperspectral camera splits the light from the ground into many narrow bands of wavelength instead of three colours. According to a summary supplied by the teacher (not Kuva Space's own page), its Hyperfield-1A satellite, the first hyperspectral satellite of the company, was launched in August 2024 on a SpaceX Falcon 9 in a rideshare mission, and Hyperfield-1B followed in June 2025.",
+            "(a) Physics question: two materials can look the same in a normal photo and still reflect light differently at some wavelengths. Why does a spectrum with many bands tell them apart better than three colours? Then estimate the size of one image from a camera with $1000 \\times 1000$ pixels, $200$ bands and $2$ bytes per value (made-up numbers). Why does that matter for sending data to the ground?",
+            "(b) In your project: if your prototype measured one quantity at many wavelengths or at many moments, how would you store and show the data so that a partner team can read it?",
+            "Source: summary supplied by the teacher on 2026-12-12 (an AI-generated overview, not a company page; not yet confirmed on a readable source page). Status checked 2026-12-12."
+          ]
+        },
+        {
+          "type": "teksti",
           "id": "case-varda",
           "title": "Varda Space: returning from orbit",
           "text": [
