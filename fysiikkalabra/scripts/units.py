@@ -91,7 +91,7 @@ def lang_of(uid):
     have = holders(uid)
     if not have: return None
     import local_courses
-    src = local_courses.load().get(load(uid, have[0]).get("course"), {}).get("language")
+    src = local_courses.load(registry=True).get(load(uid, have[0]).get("course"), {}).get("language")
     return src if src in have else have[0]
 
 
@@ -160,7 +160,7 @@ def number(uid):
     """The unit's number on its course page, "1.2" (the second unit of chapter 1, local_courses.py), or None. Its tasks
     carry it: "1.2-3" (practice.number, teacher 2026-11-04)."""
     import local_courses
-    for c in local_courses.load().values():
+    for c in local_courses.load(registry=True).values():
         for i, ch in enumerate(c.get("chapters", []), 1):
             for j, u in enumerate(ch.get("units", []), 1):
                 if u["id"] == uid: return f"{i}.{j}"
@@ -192,7 +192,7 @@ def check(uid, lang):
         if d.get(f) in (None, "", []): errs.append(f"{where}: no {f}")
     if d.get("kind") not in KINDS: errs.append(f"{where}: kind {d.get('kind')!r} is not one of {KINDS}")
     errs += [f"{where}: subject {s!r} is not one of {SUBJECTS}" for s in d.get("subjects", []) if s not in SUBJECTS]
-    reg = local_courses.load()
+    reg = local_courses.load(registry=True)
     c = reg.get(d.get("course"))
     if not c: errs.append(f"{where}: course {d.get('course')!r} is not in local-courses.json")
     else:
@@ -310,7 +310,7 @@ def course_nav(uid, lang, T, published):
     """Previous / next unit in the course's order (its chapters' unit lists), published units only; the first and
     the last lead back to the course page."""
     import local_courses
-    d = load(uid, lang); code = d["course"]; c = local_courses.load().get(code, {})
+    d = load(uid, lang); code = d["course"]; c = local_courses.load(registry=True).get(code, {})
     seq = [x["id"] for ch in c.get("chapters", []) for x in ch.get("units", []) if f"{x['id']}.html" in published or x["id"] == uid]
     i = seq.index(uid) if uid in seq else 0
     def link(cls, rel, href, direction, name):

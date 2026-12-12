@@ -530,6 +530,7 @@
     "subtitle": "Havaitse. Mittaa. Mallinna. Perustele.",
     "school": "Kiviruukin lukio",
     "status": "planning",
+    "hidden": true,
     "language": "fi",
     "sessions": 23,
     "description": "Kiviruukki CSI on suunniteltu rikostekniikan ja kokeellisen luonnontieteen kurssi, jossa fysiikan, kemian ja biologian mittauksia käytetään todisteiden tulkintaan. Laajuus ja sisältö ovat suunniteltuja ja vahvistettavia.",
