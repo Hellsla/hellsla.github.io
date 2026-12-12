@@ -1,0 +1,137 @@
+<!doctype html><html lang="fi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Valmentaja: mockup</title>
+<style>
+:root{--bg:#f7f3ec;--surface:#fff;--line:#e3dccb;--ink:#1f2933;--ink2:#52606d;--accent:#1a4d2e;--soft:#ecf5ee;--c0:#f1eee6;--c1:#fbe9d2;--c2:#fff3c4;--c3:#cfe8d3;--c4:#8fcf9b;--sans:"Plus Jakarta Sans",system-ui,-apple-system,sans-serif;--serif:"Fraunces","Iowan Old Style",Georgia,serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#14181a;--surface:#1d2326;--line:#2f383c;--ink:#e8ecee;--ink2:#a9b4ba;--accent:#8fd0a2;--soft:#1f2c25;--c0:#232a2d;--c1:#4a3a26;--c2:#4a4524;--c3:#2d4a37;--c4:#3d7a52}}
+:root[data-theme=dark]{--bg:#14181a;--surface:#1d2326;--line:#2f383c;--ink:#e8ecee;--ink2:#a9b4ba;--accent:#8fd0a2;--soft:#1f2c25;--c0:#232a2d;--c1:#4a3a26;--c2:#4a4524;--c3:#2d4a37;--c4:#3d7a52}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.6 var(--sans)}
+.demo{background:#222;color:#fff;font:13px/1.4 var(--sans);padding:.4rem 1rem;display:flex;gap:.4rem 1rem;flex-wrap:wrap;align-items:center}
+.demo b{opacity:.7;font-weight:600}.demo button{background:#444;color:#fff;border:0;border-radius:6px;padding:.25rem .6rem;font:inherit;cursor:pointer}.demo button[aria-pressed=true]{background:#fff;color:#222}
+main{max-width:40rem;margin:0 auto;padding:1rem 16px 4rem}
+h1{font:600 2rem/1.2 var(--serif);margin:.6rem 0}h2{font:700 1.125rem var(--sans);margin:1.6rem 0 .4rem}
+.top{display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+.icon{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.tabs{display:flex;border-bottom:1px solid var(--line);margin:.4rem 0 1.2rem;gap:.2rem}
+.tabs a{flex:1;text-align:center;padding:.7rem .3rem;min-height:44px;color:var(--ink2);text-decoration:none;font:700 .9375rem var(--sans);border-bottom:3px solid transparent}
+.tabs a[aria-selected=true]{color:var(--accent);border-color:var(--accent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 1.4rem;border-radius:999px;background:var(--accent);color:var(--bg);font:700 1rem var(--sans);border:0;text-decoration:none;cursor:pointer}
+.btn.full{width:100%}
+.link{background:none;border:0;color:var(--ink2);font:600 .9375rem var(--sans);min-height:44px;padding:0 .4rem;text-decoration:underline;cursor:pointer}
+.small{font-size:.9375rem;color:var(--ink2)}.eyebrow{font:700 .8rem var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--ink2)}
+.next{padding:1.1rem 1.25rem;background:var(--surface);border:1px solid var(--line);border-radius:14px}
+.next h2{font:600 1.5rem/1.25 var(--serif);margin:.2rem 0 .3rem}.next .why{margin:.2rem 0 1rem}
+.row{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap;margin-top:.4rem}
+.routes{list-style:none;margin:1.2rem 0 0;padding:0;border-top:1px solid var(--line)}.routes li{border-bottom:1px solid var(--line)}
+.routes a{display:flex;justify-content:space-between;min-height:48px;align-items:center;color:var(--ink);text-decoration:none;font-weight:600;font-size:.9375rem}.routes a span{color:var(--ink2);font-weight:400}
+.list{list-style:none;margin:.3rem 0;padding:0}.list li{display:flex;justify-content:space-between;gap:1rem;padding:.55rem 0;border-bottom:1px solid var(--line);min-height:44px;align-items:center}
+.st{font:700 .8125rem var(--sans);padding:.15rem .6rem;border-radius:999px;white-space:nowrap}.s0{background:var(--c0)}.s1{background:var(--c1)}.s2{background:var(--c3)}.s3{background:var(--c4)}
+details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px solid var(--line)}summary{min-height:48px;display:flex;align-items:center;cursor:pointer;font-weight:700;list-style:none}summary::before{content:"▸";margin-right:.6rem;color:var(--ink2)}details[open]>summary::before{content:"▾"}
+table{border-collapse:separate;border-spacing:3px;width:100%;font-size:.8125rem}td,th{text-align:center;padding:.35rem 0;border-radius:6px}th{font-weight:600;color:var(--ink2)}th:first-child{text-align:left}
+dialog{border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--ink);max-width:28rem;width:calc(100% - 32px);padding:1.2rem}
+dialog::backdrop{background:#0006}.seg{display:flex;gap:.4rem;flex-wrap:wrap;margin:.4rem 0 1rem}.seg label{border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;min-height:44px;display:inline-flex;align-items:center;cursor:pointer}.seg input{position:absolute;opacity:0}.seg input:checked+span{font-weight:700}.seg label:has(input:checked){background:var(--soft);border-color:var(--accent)}
+.view[hidden],[data-st][hidden]{display:none}
+.start{border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:14px;background:var(--surface);padding:1.1rem 1.25rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.9rem}.chip{display:inline-flex;align-items:center;min-height:44px;padding:0 1rem;border:1px solid var(--accent);border-radius:999px;color:var(--accent);font:700 .9375rem var(--sans);text-decoration:none}
+:focus-visible{outline:3px solid #2f74b5;outline-offset:2px}
+</style>
+<body>
+<div class="demo"><b>MOCKUP</b> sivu: <button data-page="coach" aria-pressed="true">Valmentaja</button><button data-page="course" aria-pressed="false">FY9-kurssisivu</button>
+ tila: <button data-s="new" aria-pressed="false">ensikäynti</button><button data-s="ev" aria-pressed="true">näyttöä, ei suunnitelmaa</button><button data-s="plan" aria-pressed="false">suunnitelma</button>
+ <button id="theme">tumma/vaalea</button></div>
+<main>
+<div id="course" hidden>
+ <p class="small">Ruukkilabra › FY9</p>
+ <p class="eyebrow">FY9 · lukiokohtainen opintojakso</p><h1>Fysiikan ylioppilaskertaus</h1>
+ <section class="start">
+  <a class="btn" href="#" data-st="new">Tee lähtötasotesti</a>
+  <a class="btn" href="#" data-st="ev plan" hidden>Jatka: Värähtely, aallot ja ääni</a>
+  <p class="small" data-st="ev plan" hidden style="margin:.5rem 0 0">Valmentajan suositus · ~6 min</p>
+  <div class="chips"><a class="chip" href="#chapters">Kertaa aihetta</a><a class="chip" href="#">Harjoittele YO-tehtäviä</a><a class="chip" href="#">Minikokeet</a><a class="chip" href="#">Käsitetakomo</a></div>
+  <p style="margin:.8rem 0 0"><a href="#" class="link" style="color:var(--accent)" data-goto="harjoittele">Valmentaja →</a> <span class="small" data-st="plan" hidden>· Tänään 4 tehtävää</span></p>
+ </section>
+ <p class="small" style="margin-top:1.2rem">Muutokset: "Valitse yo-tyylinen tehtävä" ja "YO-sekoitin" olivat sama linkki (yo-sekoitin.html), nyt yksi; "Oma lukusuunnitelma" siirtyy Valmentajan välilehdeksi, ja päivän harjoittelun painike näkyy tässä vain, kun suunnitelma on.</p>
+</div>
+
+<div id="coach">
+<div class="top"><h1>Valmentaja</h1><button class="icon" id="open-set" aria-label="Asetukset"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/></svg></button></div>
+<nav class="tabs" role="tablist" aria-label="Valmentaja"><a href="#harjoittele" role="tab" id="t-harjoittele">Harjoittele</a><a href="#osaaminen" role="tab" id="t-osaaminen">Osaaminen</a><a href="#lukusuunnitelma" role="tab" id="t-lukusuunnitelma">Lukusuunnitelma</a></nav>
+
+<section class="view" id="v-harjoittele" role="tabpanel">
+ <div class="next">
+  <p class="eyebrow" data-st="ev plan" hidden>Seuraavaksi</p><p class="eyebrow" data-st="new">Aloita tästä</p>
+  <h2 data-st="ev plan" hidden>Heilurin jaksonaika ja putoamiskiihtyvyys</h2><h2 data-st="new">Lähtötasotesti</h2>
+  <p class="small" style="margin:0" data-st="ev plan" hidden>Luku 4.1 Värähtely, aallot ja ääni · Perus · ~6 min</p>
+  <p class="small" style="margin:0" data-st="new">~30 min · Näet, mitä jo osaat ja mistä kannattaa aloittaa</p>
+  <p class="why" data-st="ev plan" hidden>Lisää harjoitusta tähän kohtaan.</p>
+  <p class="small" data-st="plan" hidden style="margin:.6rem 0 0">Päivän harjoittelu: 4 tehtävää · ~40 min · tehty 1/4</p>
+  <div class="row" style="margin-top:1rem"><a class="btn" href="#" data-st="new">Tee lähtötasotesti</a><a class="btn" href="#" data-st="ev" hidden>Aloita harjoittelu</a><a class="btn" href="#" data-st="plan" hidden>Aloita päivän harjoittelu</a><button class="link" data-st="ev plan" hidden>Ohita tämä</button></div>
+ </div>
+ <ul class="routes"><li><a href="#">Harjoittele vapaasti <span>valitse luku ja taso ›</span></a></li><li><a href="#">YO-sekoitin <span>sekalaisia tehtäviä ›</span></a></li><li><a href="#">Minikokeet ja harjoituskoe <span>aikaa vastaan ›</span></a></li></ul>
+</section>
+
+<section class="view" id="v-osaaminen" role="tabpanel" hidden>
+ <div data-st="new"><p>Ei vielä näyttöä. Osaaminen alkaa näkyä, kun olet tehnyt lähtötasotestin tai muutaman tehtävän.</p><p><a class="btn" href="#">Tee lähtötasotesti</a></p></div>
+ <div data-st="ev plan" hidden>
+ <h2 style="margin-top:.4rem">Mitä osaan</h2>
+ <ul class="list"><li>Mittaaminen <span class="st s3">Vahva osaaminen</span></li><li>Kaasut <span class="st s3">Vahva osaaminen</span></li><li>Lämpö <span class="st s2">Osaaminen kehittyy</span></li><li>Liike <span class="st s2">Osaaminen kehittyy</span></li></ul>
+ <h2>Mitä kannattaa vielä harjoitella</h2>
+ <ul class="list"><li><a href="#" style="color:var(--accent);font-weight:700">Värähtely, aallot ja ääni</a><span class="st s1">Tarvitsee harjoittelua</span></li><li><a href="#" style="color:var(--accent);font-weight:700">Virtapiirit</a><span class="st s1">Tarvitsee harjoittelua</span></li></ul>
+ <p class="small">Ei vielä näyttöä: Kenttä, Magnetismi, Moderni fysiikka, Harjoituskoe (4 aihetta).</p>
+ <div style="margin-top:1.2rem">
+ <details><summary>Osaamiskartta</summary><table aria-label="Osaamiskartta"><tr><th></th><th>Käsite</th><th>Lask.</th><th>Kuva</th><th>Koe</th></tr>
+  <tr><th>Mittaus</th><td class="s3">✓</td><td class="s2">↗</td><td class="s1">~</td><td class="s0">·</td></tr><tr><th>Lämpö</th><td class="s2">→</td><td class="s2">↗</td><td class="s2">↗</td><td class="s0">·</td></tr><tr><th>Liike</th><td class="s1">→</td><td class="s2">↗</td><td class="s2">↗</td><td class="s1">~</td></tr><tr><th>Aallot</th><td class="s3">✓</td><td class="s2">↗</td><td class="s1">→</td><td class="s0">·</td></tr></table><p class="small">· Ei vielä näyttöä · ~ Näyttöä vähän · → Harjoittele · ↗ Kehittyy · ✓ Vahva</p></details>
+ <details><summary>Vaikeustasoportaat</summary><p class="small">Rutiini 5/5 · Perus 3/5 · YO-tyyli 0/5 (valitun luvun portaat, nykyiset kortit).</p></details>
+ <details><summary>Osaamisalueet</summary><p class="small">Käsitteet · Laskeminen · Kuvaajat · Koe · Selittäminen · Soveltaminen (nykyinen lista).</p></details>
+ <details><summary>Vaikeat ratkaisuvaiheet</summary><p class="small">Näkyy, kun olet merkinnyt vaiheita vaikeiksi.</p></details>
+ <details><summary>Toistuvat virheet</summary><p class="small">Näkyy, kun sama virhe on toistunut vähintään kaksi kertaa.</p></details>
+ </div></div>
+</section>
+
+<section class="view" id="v-lukusuunnitelma" role="tabpanel" hidden>
+ <div data-st="new ev">
+  <h2 style="margin-top:.4rem">Tee lukusuunnitelma</h2>
+  <p>14 päivää · harjoittelua 5 päivänä viikossa · 40 min päivässä</p>
+  <p class="small">Valmentaja jakaa tehtävät päiville osaamisesi mukaan. Voit muuttaa suunnitelmaa milloin vain.</p>
+  <div class="row"><button class="btn" id="make">Luo suunnitelma</button><button class="link" id="chg">Muuta asetuksia</button></div>
+ </div>
+ <div data-st="plan" hidden>
+  <p style="margin:.2rem 0 .2rem"><b>14 päivää · 5 pv/vk · 40 min</b> <span class="small">· päivä 3/14</span></p>
+  <div class="next" style="margin-top:.8rem"><p class="eyebrow">Tänään · 4 tehtävää · ~40 min</p>
+   <ul class="list"><li>Heilurin jaksonaika <span class="small">~6 min</span></li><li>Aaltoliike: aallonpituus <span class="small">~10 min</span></li><li>Äänen nopeus <span class="small">~12 min</span></li><li>Kertaus: lämpö <span class="small">~12 min</span></li></ul>
+   <a class="btn full" href="#">Aloita päivän harjoittelu</a></div>
+  <h2>Seuraavat harjoituspäivät</h2>
+  <ul class="list"><li>Ti 15.12. <span class="small">4 tehtävää · ~40 min</span></li><li>Ke 16.12. <span class="small">Virtapiirit · ~40 min</span></li><li>To 17.12. <span class="small">Kertaus + minikoe</span></li></ul>
+  <details><summary>Näytä koko suunnitelma</summary><p class="small">14 päivän luettelo (nykyinen koko suunnitelma).</p></details>
+  <p><button class="link" id="chg2">Muokkaa suunnitelmaa</button></p>
+ </div>
+</section>
+</div>
+</main>
+
+<dialog id="set"><form method="dialog"><h2 style="margin-top:0">Asetukset</h2>
+ <div id="plan-set"><b>Lukusuunnitelma</b><div class="seg" role="group" aria-label="Kesto"><label><input type="radio" name="d" checked><span>14 päivää</span></label><label><input type="radio" name="d"><span>28 päivää</span></label><label><input type="radio" name="d"><span>Koepäivään</span></label></div>
+ <div class="seg" role="group" aria-label="Päiviä viikossa"><label><input type="radio" name="p" checked><span>5 pv/vk</span></label><label><input type="radio" name="p"><span>3 pv/vk</span></label><label><input type="radio" name="p"><span>7 pv/vk</span></label></div>
+ <div class="seg" role="group" aria-label="Minuuttia"><label><input type="radio" name="m"><span>20 min</span></label><label><input type="radio" name="m" checked><span>40 min</span></label><label><input type="radio" name="m"><span>60 min</span></label></div>
+ <p data-st="plan" hidden><button class="link" type="button" id="del" style="color:#b42318">Poista suunnitelma…</button></p></div>
+ <hr style="border:0;border-top:1px solid var(--line)"><b>Tavoitearvosana</b>
+ <div class="seg"><label><input type="radio" name="g"><span>L–E</span></label><label><input type="radio" name="g" checked><span>M–C</span></label><label><input type="radio" name="g"><span>B–A</span></label><label><input type="radio" name="g"><span>ei valittu</span></label></div>
+ <b>Käydyt kurssit</b><div class="seg"><label><input type="checkbox" checked><span>FY1</span></label><label><input type="checkbox" checked><span>FY2</span></label><label><input type="checkbox" checked><span>FY3</span></label><label><input type="checkbox"><span>FY4</span></label><label><input type="checkbox"><span>FY5</span></label><label><input type="checkbox"><span>FY6</span></label><label><input type="checkbox"><span>FY7</span></label><label><input type="checkbox"><span>FY8</span></label></div>
+ <p class="small"><button type="button" class="link" style="padding:0" id="clr">Tyhjennä valmentajan tiedot…</button></p>
+ <div class="row"><button class="btn" value="ok">Valmis</button></div></form></dialog>
+<dialog id="confirm"><form method="dialog"><p><b id="cq">Poistetaanko suunnitelma?</b></p><p class="small">Tätä ei voi perua. Tehtävähistoriasi säilyy.</p><div class="row"><button class="btn" value="y">Poista</button><button class="link" value="n">Peruuta</button></div></form></dialog>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+let st='ev';
+function applySt(){$$('[data-st]').forEach(e=>e.hidden=!e.dataset.st.split(' ').includes(st));$$('[data-s]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===st))}
+function tab(){let h=location.hash.slice(1);if(h==='coach-path')h='lukusuunnitelma';if(!['harjoittele','osaaminen','lukusuunnitelma'].includes(h))h='harjoittele';
+ ['harjoittele','osaaminen','lukusuunnitelma'].forEach(n=>{$('#v-'+n).hidden=n!==h;$('#t-'+n).setAttribute('aria-selected',n===h)})}
+addEventListener('hashchange',tab);tab();applySt();
+$$('[data-s]').forEach(b=>b.onclick=()=>{st=b.dataset.s;applySt()});
+$$('[data-page]').forEach(b=>b.onclick=()=>{$$('[data-page]').forEach(x=>x.setAttribute('aria-pressed',x===b));$('#coach').hidden=b.dataset.page!=='coach';$('#course').hidden=b.dataset.page!=='course'});
+$$('[data-goto]').forEach(a=>a.onclick=e=>{e.preventDefault();$('[data-page=coach]').click()});
+$('#theme').onclick=()=>{const r=document.documentElement,d=r.dataset.theme==='dark'||(!r.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches);r.dataset.theme=d?'light':'dark'};
+const set=$('#set');$('#open-set').onclick=()=>set.showModal();
+$('#chg').onclick=$('#chg2').onclick=()=>set.showModal();$('#make').onclick=()=>{st='plan';applySt()};
+function ask(q,f){$('#cq').textContent=q;const c=$('#confirm');c.showModal();c.onclose=()=>{if(c.returnValue==='y')f()}}
+$('#del').onclick=()=>{set.close();ask('Poistetaanko suunnitelma?',()=>{st='ev';applySt()})};$('#clr').onclick=()=>{set.close();ask('Tyhjennetäänkö valmentajan tiedot?',()=>{st='new';applySt()})};
+</script></html>

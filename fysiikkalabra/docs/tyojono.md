@@ -440,3 +440,6 @@ Viisi toteutusta, jotka kaikki halutaan: (1) lämpökartta aihe × osaaminen, (2
 ## 70. Tiekartan tilatietojen yhtenäistäminen ja strateginen kehitysnäkymä (opettaja 2026-12-08 koordinaattorin chatissa)
 70.0 **TEHTY** (PR #1181; opettaja hyväksyi suunnitelman, B 325) Selvitys ja suunnitelma, vain md ja mockup-kuvat (`docs/audits/2026-12-08-tiekartan-tilatiedot-suunnitelma.md`, `docs/audits/2026-12-08-tiekartan-strateginen-nakyma/`); ei koodia, skriptejä eikä workflow-muutoksia. Toteutus vasta opettajan päätösten jälkeen, jaettuna muutoksena yksin.
 76.2 **TEHTY (PR #1303; odottaa yhdistämistä)** test_onnenpyora.py CI:hin: checks-5:n askel ajaa sen joka ajossa; chi-neliö kiinteällä siemenellä (deterministinen) ja oikealla generaattorilla z = 7 (väärä hälytys ≈ 1e-12); cmp root-kopio vs. tyokalut/luokkanaytto.html testin alussa; ci_scope-rivi (ei sivuja). Alkuperäinen kuvaus: test_onnenpyora.py CI:hin (jaettu, yksin: `.github/workflows/fysiikkalabra-ci.yml`:n selaintestirivi; koordinaattori 2026-12-11; testi on 76.1:ssä, `scripts/test_onnenpyora.py`).
+
+## 77. FY9 Valmentaja: käyttöliittymän uudistus (opettaja 2026-12-12)
+- **77.0** `Varattu: claude/valmentaja-ux-selvitys`: analyysi, vertailu ja mockup (`docs/audits/2026-12-12-valmentaja-ux/`); toteutusta ei aloiteta ennen opettajan hyväksyntää. 77.1 (toteutus, jaettu, yksin) kirjataan hyväksynnän jälkeen.
