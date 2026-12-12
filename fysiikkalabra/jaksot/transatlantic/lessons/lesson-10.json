@@ -36,7 +36,7 @@
   {
    "type": "kappale",
    "id": "question-2",
-   "text": "Today you study a real failure. The lesson takes $75\\,\\text{min}$: $25\\,\\text{min}$ of input (this part of the page), then $35\\,\\text{min}$ of work and $15\\,\\text{min}$ of wrap-up. Engineers do not ask who was to blame. They ask what failed, why it failed and what the people did with the little they had."
+   "text": "Today you study a real failure. The lesson takes $75\\,\\text{min}$: $29\\,\\text{min}$ of input (this part of the page), then $31\\,\\text{min}$ of work and $15\\,\\text{min}$ of wrap-up. Engineers do not ask who was to blame. They ask what failed, why it failed and what the people did with the little they had."
   },
   {
    "type": "lista",
@@ -45,10 +45,10 @@
    "items": [
     "$7\\,\\text{min}$: read what happened on Apollo 13 and how a story differs from the record.",
     "$6\\,\\text{min}$: read how a crew breathes and how electrical power and energy are shared.",
-    "$6\\,\\text{min}$: Book Club III in your reading group.",
-    "$6\\,\\text{min}$: read the five questions of a failure analysis and the energy budget table."
+    "$12\\,\\text{min}$: Book Club III, first in your reading group and then in a mixed group.",
+    "$4\\,\\text{min}$: read the five questions of a failure analysis and the energy budget table."
    ],
-   "lead": "Input · $25\\,\\text{min}$. Your task for this part: in Figure 1, find one step where a check could have stopped the chain, and say which check.",
+   "lead": "Input · $29\\,\\text{min}$. Your task for this part: in Figure 1, find one step where a check could have stopped the chain, and say which check.",
    "ordered": true,
    "class": "jk-phases",
    "list_class": "jk-strip"
@@ -333,7 +333,7 @@
    "type": "teksti",
    "id": "bookclub",
    "text": [
-    "Today is Book Club III. You read the whole book at home, at your own pace. In the lesson you only talk about it in your reading group for $6\\,\\text{min}$. The books are not on this site: you read your own copy. If you have not read the part for today, listen to your group and prepare one question.",
+    "Today is Book Club III. You read the whole book at home, at your own pace. In the lesson you only talk about it, for $12\\,\\text{min}$ in all: $4\\,\\text{min}$ in your reading group, where you choose one speaker, and then $8\\,\\text{min}$ in a mixed group, where each speaker meets readers of the other two books and compares how the books treat the same questions: what fails, and who decides? The books are not on this site: you read your own copy. If you have not read the part for today, listen to your group and prepare one question.",
     "Your question: who decides what, when the technology fails, and how sure can they be? Roles as in Lesson 7: Discussion Leader, Science Detective, Vocabulary Explorer, Critical Thinker, Future Innovator."
    ],
    "title": "Book Club III: Science, Technology and Human Decisions"
@@ -377,7 +377,7 @@
     "Critical thinking: how plausible is one solution in your book? What would you need to know to be sure?",
     "Write one sentence in your Mission Log: what did the book show you about science and human decisions?"
    ],
-   "lead": "You have $6\\,\\text{min}$, so choose two of the questions. Use your role from the list of your group. Take the next role, so that nobody has the same role twice in a row.",
+   "lead": "You have $4\\,\\text{min}$ in your reading group, so choose two of the questions and choose a speaker. In the mixed group the speakers have $8\\,\\text{min}$: each gives one answer and the group compares them. Use your role from the list of your group. Take the next role, so that nobody has the same role twice in a row.",
    "ordered": true
   },
   {
@@ -423,10 +423,10 @@
    "id": "work-activities",
    "title": "Today's activities, part 2: work",
    "items": [
-    "$15\\,\\text{min}$: energy budget. Fill the table so that the systems fit the battery.",
+    "$11\\,\\text{min}$: energy budget. Fill the table so that the systems fit the battery.",
     "$20\\,\\text{min}$, no longer: adapter model. Sketch, build, test and improve."
    ],
-   "lead": "Work · $35\\,\\text{min}$. Your task for this part: keep the air, the navigation, the radio and the cooling running to the end of the trip, and join a square part to a round part with a few materials.",
+   "lead": "Work · $31\\,\\text{min}$. Your task for this part: keep the air, the navigation, the radio and the cooling running to the end of the trip, and join a square part to a round part with a few materials.",
    "ordered": true,
    "class": "jk-phases",
    "list_class": "jk-strip"

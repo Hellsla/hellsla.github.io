@@ -17,8 +17,8 @@
       "type": "kuva",
       "id": "fig-team",
       "file": "team-of-teams.svg",
-      "size": "medium",
-      "alt": "Two groups of three circles on opposite sides of a dotted wavy line labelled Atlantic: a dark group labelled Finland team on the left and a pink group labelled Florida team on the right. Below the line, two dark and one pink circle joined by a line form one team labelled international team.",
+      "size": "small",
+      "alt": "Two groups of three circles on opposite sides of a dotted wavy line labelled Atlantic: a dark group labelled Finland team on the left and a pink group labelled partner team on the right. Below the line, two dark and one pink circle joined by a line form one team labelled international team.",
       "caption": "Figure 1. Two school teams and the mixed team you form today. Drawn for this course."
     },
     {
@@ -101,7 +101,7 @@
         [
           "time zone",
           "a region that keeps the same clock time",
-          "Florida and Finland are in different time zones."
+          "A partner school in another country is in a different time zone."
         ],
         [
           "editor",
@@ -172,7 +172,7 @@
         },
         {
           "title": "Be clear about the clock",
-          "text": "Write both times, for example “15:00 Finland time, 08:00 Florida time”, and the day. See the time gap below."
+          "text": "Write both times, for example “15:00 Finland time, 08:00 partner time”, and the day. See the time gap below."
         },
         {
           "title": "Different schools work differently",
@@ -184,9 +184,9 @@
       "type": "teksti",
       "id": "clock",
       "text": [
-        "If your partners are in Florida, you are in different time zones. From spring to autumn, Finland is on $\\text{UTC}+3$ and Orlando, Florida on $\\text{UTC}-4$, so Finland is seven hours ahead (the west of Florida is on another time zone):",
-        "$$t_\\text{Florida}=t_\\text{Finland}-7\\,\\text{h}$$",
-        "The two countries change their clocks on different days, so for one to three weeks twice a year the gap is six hours. In winter Finland is on $\\text{UTC}+2$ and Orlando on $\\text{UTC}-5$, and the gap is again seven hours. Always check the gap for the exact date on a world-clock page before you plan a call."
+        "If your partner school is in another country, you are in different time zones. As an example, take a partner on the east coast of the United States. From spring to autumn, Finland is on $\\text{UTC}+3$ and that partner on $\\text{UTC}-4$, so Finland is seven hours ahead (the United States has several time zones, so check your own partner):",
+        "$$t_\\text{partner}=t_\\text{Finland}-7\\,\\text{h}$$",
+        "The two countries change their clocks on different days, so for one to three weeks twice a year the gap is six hours. In winter Finland is on $\\text{UTC}+2$ and the example partner on $\\text{UTC}-5$, and the gap is again seven hours. Always check the gap for the exact date on a world-clock page before you plan a call."
       ],
       "title": "The time gap"
     },
@@ -194,9 +194,9 @@
       "type": "kuva",
       "id": "fig-time",
       "file": "time-gap.svg",
-      "size": "medium",
-      "alt": "Two horizontal clock strips from 0 to 24 hours, one for Finland and one for Florida. A pink box on the Finland strip at 15:00 is joined by a dashed line to a pink box on the Florida strip at 08:00.",
-      "caption": "Figure 2. The same moment on two clocks: 15:00 in Finland is 08:00 in Florida when the gap is seven hours. Drawn for this course."
+      "size": "small",
+      "alt": "Two horizontal clock strips from 0 to 24 hours, one for Finland and one for an example partner school. A pink box on the Finland strip at 15:00 is joined by a dashed line to a pink box on the partner strip at 08:00.",
+      "caption": "Figure 2. The same moment on two clocks: 15:00 in Finland is 08:00 for the example partner when the gap is seven hours. Drawn for this course."
     },
     {
       "type": "taulukko",
@@ -252,11 +252,11 @@
       "id": "work-activities",
       "items": [
         "Prepare: read the safety list, write your guesses and your introduction card ($4\\,\\text{min}$).",
-        "Introduce yourself to your partner team (or the reader your teacher names), live or in writing, and ask two questions ($8\\,\\text{min}$).",
+        "Introduce yourself to your partner team (or the reader your teacher names), live or in writing, and ask two questions ($10\\,\\text{min}$).",
         "Form your international team of four to six students and agree how to talk ($4\\,\\text{min}$).",
-        "Brainstorm shared research challenges and choose one question that you can test in the same way in both places ($10\\,\\text{min}$).",
+        "Brainstorm shared research challenges and choose one question that you can test in the same way in both places ($13\\,\\text{min}$).",
         "Set up the editorial team: choose roles and a first list of topics ($4\\,\\text{min}$).",
-        "Book Club I: discuss how your book shows space exploration ($15\\,\\text{min}$)."
+        "Book Club I: discuss how your book shows space exploration ($10\\,\\text{min}$)."
       ],
       "title": "Today's work",
       "lead": "Work · $45\\,\\text{min}$. Your task for this part: leave with a first project idea and a role for every student. The challenge, the exercises and the Mission Log come after, as described in each section.",
@@ -442,7 +442,7 @@
       "type": "teksti",
       "id": "bookclub",
       "text": [
-        "Today is Book Club I, “Visions of Space Exploration”. Discuss in your reading group for $15\\,\\text{min}$. The reading before the lesson is the opening of your book; you read it at home before the lesson, and it takes at most about an hour. The rest of the book you also read at home, between the milestones. The books are not on this site: you read your own copy. If you have not read the opening yet, listen to your group, prepare one question and read the opening at home after the lesson.",
+        "Today is Book Club I, “Visions of Space Exploration”. Discuss in your reading group for $10\\,\\text{min}$. The reading before the lesson is the opening of your book; you read it at home before the lesson, and it takes at most about an hour. The rest of the book you also read at home, between the milestones. The books are not on this site: you read your own copy. If you have not read the opening yet, listen to your group, prepare one question and read the opening at home after the lesson.",
         "Your question: how does the book show space exploration, and how far does that fit with scientific reality?"
       ],
       "title": "Book Club I: Visions of Space Exploration"
@@ -559,7 +559,7 @@
       "type": "teksti",
       "id": "ex1",
       "text": [
-        "A Finnish class starts a video call at 15:30 Finland time. Finland is on $\\text{UTC}+3$ and Florida on $\\text{UTC}-4$. (a) What is the time difference? (b) What time is it in Florida when the call starts? (c) A Florida class has lunch at 12:00 Florida time. What time is that in Finland?"
+        "A Finnish class starts a video call at 15:30 Finland time. Finland is on $\\text{UTC}+3$ and the partner class is on $\\text{UTC}-4$. (a) What is the time difference? (b) What time is it for the partner class when the call starts? (c) The partner class has lunch at 12:00 its own time. What time is that in Finland?"
       ],
       "title": "Exercise 1 · Level 1",
       "lead": "Write your work in your notebook, symbols first and then numbers with units. Open a solution only after you have tried. The exercises are practice after the lesson; Exercise 6 is optional ($15\\,\\text{min}$)."
@@ -572,7 +572,7 @@
         {
           "type": "teksti",
           "text": [
-            "Given: $\\text{UTC}+3$ for Finland and $\\text{UTC}-4$ for Florida. Asked: the time difference and two clock times. Principle: a time zone is a fixed shift from UTC, so the difference of the shifts is the difference of the clocks."
+            "Given: $\\text{UTC}+3$ for Finland and $\\text{UTC}-4$ for the partner class. Asked: the time difference and two clock times. Principle: a time zone is a fixed shift from UTC, so the difference of the shifts is the difference of the clocks."
           ]
         },
         {
@@ -582,10 +582,10 @@
         {
           "type": "teksti",
           "text": [
-            "(a) Finland is $7\\,\\text{h}$ ahead of Florida. No unit conversion is needed.",
-            "(b) Florida is behind, so subtract: $t_\\text{Florida}=15{:}30-7\\,\\text{h}=08{:}30$.",
+            "(a) Finland is $7\\,\\text{h}$ ahead of the partner class. No unit conversion is needed.",
+            "(b) The partner class is behind, so subtract: $t_\\text{partner}=15{:}30-7\\,\\text{h}=08{:}30$.",
             "(c) Finland is ahead, so add: $t_\\text{Finland}=12{:}00+7\\,\\text{h}=19{:}00$.",
-            "Check: the Florida morning matches the Finnish afternoon, as in Figure 2, and the Florida lunch matches the Finnish evening, which is reasonable."
+            "Check: the partner morning matches the Finnish afternoon, as in Figure 2, and the partner lunch matches the Finnish evening, which is reasonable."
           ]
         }
       ]
@@ -607,7 +607,7 @@
           "type": "teksti",
           "text": [
             "Principle: say what you mean in short sentences and replace each idiom with its meaning. “Touch base” means “talk”, “get the ball rolling” means “start” and “a piece of cake” means “easy”. “Cheers” can be “Thank you”.",
-            "Model answer: “Hello! Can we talk on Tuesday at 15:00 Finland time, which is 08:00 Florida time? Then we can start the work. I think the first test is easy to do. Thank you!”",
+            "Model answer: “Hello! Can we talk on Tuesday at 15:00 Finland time, which is 08:00 your time? Then we can start the work. I think the first test is easy to do. Thank you!”",
             "Check: it has a day, both times, one question and no idiom. Each sentence has one idea."
           ]
         }
@@ -640,7 +640,7 @@
       "type": "teksti",
       "id": "ex4",
       "text": [
-        "Which of these questions can two schools test in the same way with ordinary items? Give a reason for each. (a) How fast does a rocket launched in Florida reach orbit? (b) How do wool, foil and bubble wrap change how fast a cup of warm water cools? (c) Which sky is more beautiful, the Finnish or the Florida one?"
+        "Which of these questions can two schools test in the same way with ordinary items? Give a reason for each. (a) How fast does a rocket launched from Earth reach orbit? (b) How do wool, foil and bubble wrap change how fast a cup of warm water cools? (c) Which sky is more beautiful, the Finnish or the Florida one?"
       ],
       "title": "Exercise 4 · Level 2"
     },
@@ -742,7 +742,7 @@
       "type": "lista",
       "id": "exit",
       "items": [
-        "It is 16:00 in Finland and the gap is seven hours. What time is it in Florida?",
+        "It is 16:00 in Finland and the gap is seven hours. What time is it for a partner on $\\text{UTC}-4$?",
         "Rewrite “Let's circle back after we crack this” in plain English.",
         "Which question can be a shared test: “Is wool warm?” or “How many degrees does the water in a wool-wrapped cup cool in $20\\,\\text{min}$?”"
       ],
@@ -758,7 +758,7 @@
         {
           "type": "teksti",
           "text": [
-            "1. $t_\\text{Florida}=16{:}00-7\\,\\text{h}=09{:}00$. Finland is ahead, so Florida shows an earlier time.",
+            "1. $t_\\text{partner}=16{:}00-7\\,\\text{h}=09{:}00$. Finland is ahead, so the partner shows an earlier time.",
             "2. “Let's talk again after we solve this.” “Circle back” means “return to a subject later” and “crack” means “solve”.",
             "3. The second one. It has a quantity that can be measured, a unit, a time and a method that any school can repeat. “Is wool warm?” has no measurement."
           ]

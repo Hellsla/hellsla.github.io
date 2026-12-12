@@ -37,21 +37,21 @@
   {
    "type": "kappale",
    "id": "question-2",
-   "text": "Today your team turns its results into one science article for the course magazine. The lesson takes $75\\,\\text{min}$: $15\\,\\text{min}$ of input (this part of the page), then $50\\,\\text{min}$ of work and $10\\,\\text{min}$ of wrap-up. The article is shared: every student writes one labelled section, and nobody writes a whole report alone."
+   "text": "Today your team turns its results into one science article for the course magazine. The lesson takes $75\\,\\text{min}$: $20\\,\\text{min}$ of input (this part of the page), then $45\\,\\text{min}$ of work and $10\\,\\text{min}$ of wrap-up. The article is shared: every student writes one labelled section, and nobody writes a whole report alone."
   },
   {
    "type": "lista",
    "id": "activities",
    "title": "Today's activities",
    "items": [
-    "Read how a claim, evidence and a limit fit together, and look at the example article. Time: $6\\,\\text{min}$.",
-    "Read how to show data honestly and how to give a source. Time: $4\\,\\text{min}$.",
-    "Book Club IV: discuss how your book connects to future innovation. Time: $5\\,\\text{min}$."
+    "Read how a claim, evidence and a limit fit together, and look at the example article. Time: $5\\,\\text{min}$.",
+    "Read how to show data honestly and how to give a source. Time: $3\\,\\text{min}$.",
+    "Book Club IV: discuss how your book connects to future innovation, in your reading group and then in a mixed group. Time: $12\\,\\text{min}$."
    ],
    "ordered": true,
    "class": "jk-phases",
    "list_class": "jk-strip",
-   "lead": "Input · $15\\,\\text{min}$. Your task for this part: decide what the one claim of your team's article is."
+   "lead": "Input · $20\\,\\text{min}$. Your task for this part: decide what the one claim of your team's article is."
   },
   {
    "type": "lista",
@@ -348,7 +348,7 @@
    "id": "bookclub",
    "title": "Book Club IV: From Literature to Future Innovation",
    "text": [
-    "Today is Book Club IV, the last of the four. Discuss in your reading group for $5\\,\\text{min}$. The reading before the lesson is the last section of your book; you read it at home before the lesson, and it takes at most about an hour. The books are not on this site: you read your own copy. If you have not read the section, listen to your group, prepare one question and read the section at home after the lesson.",
+    "Today is Book Club IV, the last of the four. Discuss for $12\\,\\text{min}$ in all: $4\\,\\text{min}$ in your reading group, where you choose one speaker, and then $8\\,\\text{min}$ in a mixed group, where each speaker meets readers of the other two books and compares how the books treat the same questions: what fails, and who decides? The reading before the lesson is the last section of your book; you read it at home before the lesson, and it takes at most about an hour. The books are not on this site: you read your own copy. If you have not read the section, listen to your group, prepare one question and read the section at home after the lesson.",
     "Your question: what does your book say about the future of technology, and which of its statements are evidence, which are imagination?"
    ]
   },
@@ -391,22 +391,22 @@
     "How does one idea from your book connect to your Mission Project or to your 2040 story?"
    ],
    "ordered": true,
-   "lead": "You have $5\\,\\text{min}$, so choose one question. Take a different role from the one you had last time."
+   "lead": "You have $4\\,\\text{min}$ in your reading group, so choose one question and a speaker; the speakers then have $8\\,\\text{min}$ in the mixed group. Take a different role from the one you had last time."
   },
   {
    "type": "lista",
    "id": "work-activities",
    "title": "Today's activities, part 2: work",
    "items": [
-    "Choose the claim of the article and share the sections. Time: $5\\,\\text{min}$.",
-    "Write your own section with the scaffold. Time: $30\\,\\text{min}$.",
-    "Peer review in the team: read one section, give one good point and one point to improve. Time: $10\\,\\text{min}$.",
+    "Choose the claim of the article and share the sections. Time: $4\\,\\text{min}$.",
+    "Write your own section with the scaffold. Time: $28\\,\\text{min}$.",
+    "Peer review in the team: read one section, give one good point and one point to improve. Time: $8\\,\\text{min}$.",
     "Fix your section, then check that the numbers in the whole article match. Time: $5\\,\\text{min}$."
    ],
    "ordered": true,
    "class": "jk-phases",
    "list_class": "jk-strip",
-   "lead": "Work · $50\\,\\text{min}$. Your task for this part: write your section of the team article and help another student to improve theirs."
+   "lead": "Work · $45\\,\\text{min}$. Your task for this part: write your section of the team article and help another student to improve theirs."
   },
   {
    "type": "teksti",
