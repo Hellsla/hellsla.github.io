@@ -559,6 +559,89 @@
         },
         {
           "type": "teksti",
+          "id": "cases",
+          "title": "Space industry cases",
+          "text": [
+            "Real companies work on the same physics as your project. Each case below has facts from a public source, one physics question and one question about your own project. The facts are checked on the date shown and can change. Mentioning a company is not a recommendation."
+          ]
+        },
+        {
+          "type": "teksti",
+          "id": "case-iceye",
+          "title": "ICEYE (Finland): radar satellites",
+          "text": [
+            "ICEYE is a Finnish company. Its first satellite, ICEYE-X1, was launched on 12 January 2018 on India's PSLV-C40 rocket. ICEYE called it the first microsatellite with a synthetic-aperture radar (SAR) and the first SAR satellite under 100 kg. ICEYE says its data can be collected day or night, and even through cloud cover.",
+            "Physics question: A SAR satellite looks sideways while it moves along its orbit and records the radar echoes. A radar uses microwaves, not visible light. Why can microwaves give a picture through clouds and in the dark, and what would happen to the frequency of the echo from one point on the ground as the satellite flies towards it and then away from it?",
+            "In your project: if your team measured something with a sensor that needs no light (for example distance or temperature), how would your test change at night, and what would you record to show it?",
+            "Source: ICEYE press release, 'ICEYE Launches World's first SAR Microsatellite', 12 January 2018 (iceye.com); ESA, 'Introduction to a SAR System', 1 October 2010 (esa.int). Status checked 2026-12-12."
+          ]
+        },
+        {
+          "type": "teksti",
+          "id": "case-spacex",
+          "title": "SpaceX: landing and reusing a rocket stage",
+          "text": [
+            "On 21 December 2015 a Falcon 9 first stage made the first soft landing of a rocket stage from an orbital launch, at Landing Zone 1 at Cape Canaveral, after a mission that put 11 satellites in orbit. On 30 March 2017 SpaceX launched the SES-10 satellite using a first stage that had flown before.",
+            "Physics question: A rocket gains speed by throwing mass backwards: the change of speed is $\\Delta v = v_e \\ln(m_0/m_f)$. If a stage must keep some propellant to slow down and land, what happens to $m_f$ and so to the payload it can carry? Explain why reuse is a trade-off and not free.",
+            "In your project: if your prototype were used again after the test, what would break first, what would you measure after each use, and how would you know it was still safe to use?",
+            "Source: Space.com, 'Wow! SpaceX Lands Orbital Rocket Successfully in Historic First', 21 December 2015; Space.com, 'In Photos: SpaceX Launches, Lands 1st Reused Falcon 9 Rocket', 1 April 2017. Status checked 2026-12-12."
+          ]
+        },
+        {
+          "type": "teksti",
+          "id": "case-spinlaunch",
+          "title": "SpinLaunch: launching with kinetic energy",
+          "text": [
+            "SpinLaunch develops a way to accelerate a payload with electricity instead of a rocket engine. Its A33 Suborbital Accelerator, a test facility with a steel vacuum chamber 100 metres in diameter, has completed 10 suborbital flight tests. In 2026 SpinLaunch separated from Meridian Space and says it now focuses on defence, hypersonic testing and lunar applications.",
+            "Physics question: A payload spun in a circle at speed $v$ has acceleration $a = v^2/r$ and kinetic energy $\\tfrac12 mv^2$. Suppose the arm is 40 m long. What speed gives an acceleration of $1000\\,g$, and why must a satellite part or sensor be built to survive it? Why is the spinning done in a vacuum?",
+            "In your project: which part of your design would fail first if it were accelerated much harder than in your test, and how would you find out safely without destroying it?",
+            "Source: SpinLaunch, company website (spinlaunch.com). Status checked 2026-12-12."
+          ]
+        },
+        {
+          "type": "teksti",
+          "id": "case-varda",
+          "title": "Varda Space: returning from orbit",
+          "text": [
+            "Varda describes itself as a company that processes materials in orbit and returns them to Earth. Its W-5 capsule launched on 28 November 2025 on the SpaceX Transporter-15 mission and re-entered on 29 January 2026 at the Koonibba Test Range in South Australia. Varda says its capsules enter the atmosphere at 18,000 miles per hour (Mach 25 or more) and land by parachute, with a heat shield made of an ablative material called C-PICA. W-5 carried a payload for the US Navy that collected data during re-entry.",
+            "Physics question: An ablative heat shield burns away slowly and carries energy with it. Estimate the kinetic energy per kilogram of a capsule at $8\\,\\text{km/s}$ and compare it with the energy needed to heat 1 kg of water from $20\\,^\\circ\\text{C}$ to boiling. What does the comparison say about why a shield is needed?",
+            "In your project: if your prototype had to survive one extreme moment (heat, cold, shock), how would you test a small version of it first?",
+            "Source: Varda Space Industries, 'W-5' mission page and home page (varda.com). Status checked 2026-12-12."
+          ]
+        },
+        {
+          "type": "linkit",
+          "id": "case-links",
+          "title": "Sources for the cases",
+          "links": [
+            {
+              "title": "ICEYE: press release on the launch of ICEYE-X1 (2018)",
+              "url": "https://www.iceye.com/press/press-releases/iceye-successfully-launches-worlds-first-sar-microsatellite-and-establishes-finlands-first-commercial-satellite"
+            },
+            {
+              "title": "ESA: Introduction to a SAR System",
+              "url": "https://www.esa.int/articles/introduction-to-a-sar-system"
+            },
+            {
+              "title": "Space.com: SpaceX lands an orbital rocket (2015)",
+              "url": "https://www.space.com/31420-spacex-rocket-landing-success.html"
+            },
+            {
+              "title": "Space.com: first reused Falcon 9 (2017)",
+              "url": "https://www.space.com/36283-spacex-first-reused-falcon-9-rocket-launch-photos.html"
+            },
+            {
+              "title": "SpinLaunch",
+              "url": "https://www.spinlaunch.com/"
+            },
+            {
+              "title": "Varda Space Industries: W-5",
+              "url": "https://www.varda.com/mission/w-5"
+            }
+          ]
+        },
+        {
+          "type": "teksti",
           "id": "safe",
           "title": "What you work with",
           "text": [
