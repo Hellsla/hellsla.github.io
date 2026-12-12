@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 430" role="img" aria-labelledby="t d"><title id="t">Luonnos: tutkintataulun rivi</title><desc id="d">Yhden tuloksen kortti, jossa kuusi kenttää ja hypoteesiriippuvuudet. Ei pisteytystä. Vain asettelu.</desc>
+<rect width="640" height="430" fill="#f7f3ec"/>
+<rect x="24" y="20" width="592" height="390" rx="10" fill="#fff" stroke="#c9c2b2"/>
+<rect x="24" y="20" width="592" height="42" rx="10" fill="#2b2f36"/><text x="40" y="47" font-family="sans-serif" font-size="15" font-weight="700" fill="#fff">Tulos T-03 · liittyy todisteeseen E-05</text>
+<g font-family="sans-serif" font-size="14" fill="#2b2f36">
+<text x="40" y="92" font-weight="700">Mitä havaittiin</text><line x1="40" y1="100" x2="600" y2="100" stroke="#c9c2b2"/>
+<text x="40" y="128" font-weight="700">Mitä tukee</text><text x="330" y="128" font-weight="700">Ristiriidassa</text>
+<rect x="40" y="136" width="270" height="30" rx="6" fill="#e8f1f1"/><text x="50" y="156" fill="#6b7480">H1 · H3 (valinta)</text>
+<rect x="330" y="136" width="270" height="30" rx="6" fill="#eef0f3"/><text x="340" y="156" fill="#6b7480">H2 (valinta)</text>
+<text x="40" y="198" font-weight="700">Luotettavuus</text><text x="330" y="198" font-weight="700">Mitä ei voi päätellä</text>
+<line x1="40" y1="208" x2="310" y2="208" stroke="#c9c2b2"/><line x1="330" y1="208" x2="600" y2="208" stroke="#c9c2b2"/>
+<text x="40" y="250" font-weight="700">Mitä lisätutkimuksia tarvitaan</text><line x1="40" y1="260" x2="600" y2="260" stroke="#c9c2b2"/>
+<rect x="40" y="290" width="560" height="64" rx="6" fill="#fffdf8" stroke="#2f6f78" stroke-dasharray="5 4"/>
+<text x="52" y="316" fill="#6b7480">Hypoteesi-sarakkeet H1 … H5: kukin tulos näkyy rivinä,</text><text x="52" y="338" fill="#6b7480">ei syyllisyyspisteitä, ei summaa.</text>
+<text x="40" y="388" fill="#6b7480" font-size="12">Kenttien nimet ovat toimeksiannon sanat; lopulliset tekstit: opettajan lupa tarvitaan.</text></g>
+</svg>
