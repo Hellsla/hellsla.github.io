@@ -267,7 +267,8 @@ def validate(icons=()):
 #                 stands on top of the card (75.S3). On a page with a projektit block, a kortit block has "mission": "a".."d" (also a kuva block that
 #                 belongs to a mission) and its cards get the anchor proj-<first word of the title>
 #   projektit     "id", "title", "lead"?, "legend", "all", "missions": [{"id": "a".."d", "label"}] (exactly the page's missions, in order), "summary",
-#                 "head": [project, mission, research question], "count_one", "count_many" ("Showing {n} of {total} projects"): a filter by mission
+#                 "head": [project, mission, research question] or six names (then also duration, level, result: each card has "duration", "level" and "result"
+#                 text, shown only in the table; "note"? is a line under the table, e.g. that the values are proposed), "count_one", "count_many" ("Showing {n} of {total} projects"): a filter by mission
 #                 (radio buttons; works without script, `:has()` in site.css) and a table of every card, taken from the cards themselves
 #   linkit        "links": [{"title", "href" | "url"}]
 #   pikavalikko   "title" (read aloud only), "items": [{"q", "href"}]: numbered quick answers
@@ -493,10 +494,13 @@ def _projects(d, b):
     chips = f'<input type="radio" name="kr-mission" id="kf-all" value="all" checked class="visually-hidden"><label for="kf-all">{esc(b["all"])}</label>'
     chips += "".join(f'<input type="radio" name="kr-mission" id="kf-{x["id"]}" value="{x["id"]}" class="visually-hidden"><label for="kf-{x["id"]}">{esc(x["label"])}</label>' for x in b["missions"])
     head = "".join(f'<th scope="col">{esc(h)}</th>' for h in b["head"])
+    extra = ("duration", "level", "result") if len(b["head"]) == 6 else ()
     rows = "".join(f'<tr data-mission="{m}"><th scope="row"><a href="#{_card_id(c)}">{esc(c["title"])}</a></th>'
-                   f'<td data-label="{esc(b["head"][1])}">{esc(label[m])}</td><td data-label="{esc(b["head"][2])}">{esc(_first_sentence(c["text"]))}</td></tr>' for m, c in cards)
+                   f'<td data-label="{esc(b["head"][1])}">{esc(label[m])}</td><td data-label="{esc(b["head"][2])}">{esc(_first_sentence(c["text"]))}</td>'
+                   + "".join(f'<td data-label="{esc(h)}">{esc(c[k])}</td>' for h, k in zip(b["head"][3:], extra)) + "</tr>" for m, c in cards)
+    note = f'<p class="kr-table-note">{esc(b["note"])}</p>' if b.get("note") else ""
     table = (f'<details class="kr-open kr-compare"><summary>{esc(b["summary"])}</summary><div class="kr-open-body">'
-             f'<table class="kr-table"><caption class="visually-hidden">{esc(b["summary"])}</caption><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div></details>')
+             f'<table class="kr-table"><caption class="visually-hidden">{esc(b["summary"])}</caption><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table>{note}</div></details>')
     inner = (f'<fieldset class="kr-filter"><legend>{esc(b["legend"])}</legend><div class="kr-chips">{chips}</div></fieldset>'
              f'<p class="kr-filter-status" role="status" data-one="{esc(b["count_one"])}" data-many="{esc(b["count_many"])}" data-total="{len(cards)}"></p>' + table
              + '<script src="projektit.js" defer></script>')
@@ -1183,7 +1187,9 @@ def validate_pages(jid, taken=()):
                 ids_ = [x.get("id") for x in b.get("missions", []) if isinstance(x, dict)]
                 if ids_ != used or len(set(used)) != len(used): errs.append(f"{bw}: its missions are exactly the missions of the page's kortit blocks, in their order ({used})")
                 if not all(isinstance(x, dict) and x.get("label") for x in b.get("missions", [])): errs.append(f"{bw}: every mission has an id and a label")
-                if len(b.get("head", [])) != 3: errs.append(f"{bw}: head names three columns (project, mission, research question)")
+                if len(b.get("head", [])) not in (3, 6): errs.append(f"{bw}: head names three columns (project, mission, research question) or six (and duration, level, result)")
+                if len(b.get("head", [])) == 6 and not all(isinstance(c.get(k), str) and c[k] for x in p.get("blocks", []) if x.get("type") == "kortit" and x.get("mission") for c in x["cards"] for k in ("duration", "level", "result")):
+                    errs.append(f"{bw}: with six columns every project card has duration, level and result")
                 for k in ("all", "legend", "summary", "count_one", "count_many"):
                     if not (isinstance(b.get(k), str) and b[k]): errs.append(f"{bw}: {k} is the text of the filter")
                 if "{n}" not in str(b.get("count_many")) or "{total}" not in str(b.get("count_many")): errs.append(f"{bw}: count_many has {{n}} and {{total}}")
