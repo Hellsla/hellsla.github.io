@@ -1,17 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: fab3dbae3a3ca3ca
+CONTENT-HASH: b90f42df338c94d4
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- [Minor] Prediction 1 option figures — the water block is only coarsely marked off from the air; fine at 240 px.
 
 ## Checked
-- Delta round 2, en. The diff removes the simulation's note line about the normal and rewords the broken-straw prompt in inquiry.json.
-- Opened review/shots/fy7-10-sim-390.png and fy7-10-sim-1280.png. Both show the simulation without the note: the dashed normal and the labels α1, β and α2 are still clear. The readout is in KaTeX with units, the controls are intact, and nothing is clipped or overflowing.
-- I did not open the contact sheets or the picture captures (webp files). They are marked as figures the teacher approved, and the diff shows no change to them beyond that.
-- I read the reworded straw prompt in the diff. It is fluent and unambiguous, with no maths or unit issues.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5 (the Finnish score is for the English text, which is what this review covers)
+- batch delta review: opened, at 360 and 768 px, element captures of the option figures rebuilt from the current preview (stage captures of fy7-9, fy7-10 and fy7-14 predate a later figure fix, so I judged the rebuilt page); not the contact sheets. The reflected option now shows the reflected ray to the upper right (the earlier capture showed it going back along the incident ray; the fix is in the rebuilt page). Same surface, normal and incident ray in all four.

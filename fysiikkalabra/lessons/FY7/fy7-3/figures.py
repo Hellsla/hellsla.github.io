@@ -301,7 +301,7 @@ def _opt_wire(fid, label, kind):
     f.circle(cx, cy, R, "none", RULE_LIGHT, 2.5)
     dot_out(f, cx, cy, 13)
     f.arrow(30, 70, 30, 22, MUTED, 3, 13)
-    f.tex(44, 34, r"\text{pohjoinen}", "start", MUTED, 22, w=120)
+    f.tex(44, 34, r"\text{pohjoinen}", "start", MUTED, 20, w=90)
     for phi in (0, 90, 180, 270):                         # E, N, W, S (counterclockwise from the east)
         a = math.radians(phi)
         ang = {"ccw": a + math.pi / 2, "cw": a - math.pi / 2, "out": a, "same": math.pi / 2}[kind]

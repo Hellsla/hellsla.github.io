@@ -1,13 +1,14 @@
-VERDICT: PASS
-CONTENT-HASH: 3f2e828fc2f8483e
+VERDICT: FAIL
+CONTENT-HASH: 8cec85c55e0310f4
 
 ## Blocking
+- [Major] fy7-14 exercise option figures (fy7-14/pick-*) — the middle layer is labelled "kalvo, n = 1.33" in Finnish on the English page, in all four options — add kalvo -> film (and vesi -> water, lasi -> glass for the concept task) to content/en/FY7/fy7-14/figures.json.
 
 ## Polish
-- [Minor] exercises.json, feedback of the "quarter of the wavelength in vacuum" option — "The result has same order of magnitude" lacks "the"; write "The result has the same order of magnitude".
+- [Minor] The lambda/2 circle sits on the left of the stack and is the same size in each option; good, keep.
 
 ## Checked
-- Delta: fy7-14-L2-09 solution (full-size captures open-exercises-L2-1280-10 and -11): the new reasonableness sentence (99.6 : 550 ≈ 0.18) renders cleanly with colon division, units upright, and no clipping. The reordered choices (the 10^2 m option replaces 10^-5 m) and their feedback were judged from the task text; formulas in it are valid LaTeX with decimal points. answers.py was not judged (code).
+- Opened at 360 and 768 px the element captures of the task's four option figures (rebuilt preview), not the other tasks. Equal base, markers legible at 360 px, colour not alone (circle plus label).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 4 · typography 5 · Finnish 3 · accessibility 4

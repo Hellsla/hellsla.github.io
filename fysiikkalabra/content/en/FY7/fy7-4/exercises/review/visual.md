@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 91a4bb84a032d7ab
+CONTENT-HASH: 1eb8a3dcc350779b
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- [Minor] fy7-4-L2-08 option figures — at 240 px the F label sits close to the wire; fine.
 
 ## Checked
-- Delta (changed Formula/Kaava blocks, numbers/formulas): opened current full-size captures at 1280 px in the lesson folder review/shots: open-exercises-L3-1280-5. Formula blocks render as aligned display blocks, with equals signs in one column, readable fractions and subscripts, no clipping or overflow, no red KaTeX; the card, the Conversions block and the following Substitution blocks keep their layout. Not every capture was opened; the unopened ones show the same component with other formulas.
-- Hash identical at start and end.
+- Opened at 360 and 768 px the element captures of the task's four option figures (rebuilt preview), not the other tasks. Same magnet, wire, B and I in all four; F red, B green, I purple, N/S in text and colour; all labels LaTeX; the English captions match; no overflow.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish (English) 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
