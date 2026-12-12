@@ -46,6 +46,12 @@ for l in LANGS:
     md = (ROOT / "content" / l / "tietosuoja.md").read_text(encoding="utf-8")
     expect(f"{l}: Tietosuoja names the routine practice counters and how to clear them", re.search(r"(?i)rutiini|routine|harjoitusten laskurit", md) is not None and
            (lang_json[l]["rutiini"]["clear"] in md or "rutiiniharjoitusten tiedot" in md or "routine practice data" in md or "harjoitusten tiedot" in md))
+for l in ("fi", "en", "fi-easy"):   # 46.6 (T4): the automatic link line of a chapter page
+    expect(f"{l}: the link text of the chapter pages", lang_json[l]["rutiini"].get("practice_more", "").strip() != "")
+_d = {"cards": [{"id": "fy1-r-yksikot", "nimi": "A"}, {"id": "fy1-r-sn", "nimi": "B"}, {"id": "fy1-r-etuliitteet", "nimi": "C"}]}
+_ll = rutiini_sivu.lesson_links("FY1", _d)
+expect("46.6: only fy1-2 and fy1-5...7 link, never fy1-1 or fy1-3", set(_ll) == {"fy1-2"} and "fy1-1" not in _ll and "fy1-3" not in _ll, _ll)
+expect("46.6: the link goes to the skill's card on the course page", 'href="FY1-rutiinit.html#r-fy1-r-sn"' in rutiini_sivu.lesson_link_html("FY1", _ll["fy1-2"], "X"))
 key = rutiini_sivu.storage_key("FY1")
 expect("the storage key", key == "ruukkilabra:fy1-rutiinit", key)
 pad = (ROOT / "templates" / "padstore.js").read_text(encoding="utf-8")
