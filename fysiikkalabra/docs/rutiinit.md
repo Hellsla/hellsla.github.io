@@ -33,7 +33,7 @@ Vain Python laskee vastauksen (päätös 1). Selain arpoo taulukosta rivin eikä
 | `kurssi`, `luvut`, `taito` | kurssi, luvut joihin linkitetään (PR 6), taidon tunnus |
 | `siemen` | kokonaisluku; ohjaa otantaa omalla generaattorilla (ei `random`-moduulia) |
 | `n` | ilmentymiä per variantti, oletus 300 (päätös 13) |
-| `varianttia[]` | `id`, `tyyppi` (`numero`; `valinta` tulee pohjien 3–5 mukana), `paino` ≥ 1 |
+| `varianttia[]` | `id`, `tyyppi` (`numero` tai `valinta`, katso alla), `paino` ≥ 1, valinnainen `kuva` |
 | `muuttujat` | `{nimi: {yksikko, sn, alue?}}`; luku on ruudukon arvo, jossa on `sn` merkitsevää numeroa |
 | `kontekstit[]` | `id` ja valinnainen `alue: {muuttuja: [min, max]}`; konteksti sitoo arvoalueen (juoksija ei kulje 250 km/h) |
 | `vastaus` | `kaava`, `yksikko`, `sn` (kokonaisluku, muuttujan nimi tai nimien luettelo = pienin), `tarkistus` (`tavallinen` = ±2 % tai puoli yksikköä, `tarkka` = vain yhtäsuuruus) |
@@ -53,7 +53,18 @@ Lausekkeissa: luvut (piste desimaalimerkkinä), nimet, `+ - * /`, `^` kokonaislu
 - **Käsin lasketut testit** verrataan generaattorin tulokseen; yksikin ero pysäyttää rakennuksen. Fysiikan katselmoija laskee ne uudestaan.
 - **Determinismi**: sama pohja antaa saman taulukon tavu tavulta; otos kattaa jokaisen kontekstin sekä jokaisen muuttujan ja vastauksen ala- ja ylärajan sekä lähimmän pyöristysrajan.
 
-Pohjakansio `rutiinit/_testi/` on generaattorin oma testipohja (ei julkaista, ei kielitiedostoja).
+## `valinta`-vastaus ja variantin kuva (work queue 46.8)
+
+**`valinta`** on monivalinta: oppilas valitsee yhden vaihtoehdon (radiopainikkeet, vaihtoehdot sekoitetaan joka tehtävään; Tarkista odottaa valintaa, uutta käyttöliittymätekstiä ei ole). Variantilla ei ole `vastaus`- eikä `virheet`-kenttää, vaan:
+- `vaihtoehdot[]`: `id`, valinnainen `virhe` (virhetunnus, jonka palautteen väärä valinta saa tiedoston `virheet`-kentästä; ilman sitä yleinen "yritä uudelleen") ja `kun` (ehto). Vaihtoehtoja 2–6; vaihtoehtojen tekstit ovat kielitiedoston `vaihtoehdot: {id: teksti}` (paikkamerkit `{{muuttuja}}` sallittu).
+- Oikea vaihtoehto on joko variantin `oikea: "<id>"` (sama kaikille riveille, esim. suunta km→m: "kerrotaan luvulla 1000") tai se vaihtoehto, jonka `kun`-ehto toteutuu (täsmälleen yksi; muuten rivi pudotetaan). Ehdon nimet: muuttujat ja `sn_<muuttuja>` = merkitsevien numeroiden määrä, jonka merkkijono näyttää (`0.00250` → 3; `1200` on monitulkintainen ja pudotetaan). Esim. "montako merkitsevää numeroa": `{"id": "n3", "kun": "sn_l == 3"}`.
+- Muuttujan `sn` saa olla luettelo (`[2, 3, 4]`): ruudukko on niiden yhdiste. Valinnassa oikeat vaihtoehdot tasataan (jokainen yhtä usein), joten suuri 4 numeron ruudukko ei hallitse.
+- Muuttujaton valinta-variantti on sallittu (`muuttujat` tyhjä): yksi rivi per konteksti, vähintään yksi käsin laskettu testi. `{{a}}` kielitiedostossa on oikean vaihtoehdon teksti.
+- Testin `vastaus` on oikean vaihtoehdon tunnus.
+
+**`kuva`** (variantin kenttä, valinnainen, kaikille tyypeille): staattinen kuva, sama kaikille variantin riveille: `"kuva": "pics/fy1/rutiini-sn.png"` (tiedosto `assets/pics/<kurssi>/`; build kopioi sen sivulle). Generaattori hylkää: puuttuvan tiedoston, yli 150 kt, muun kuin PNG:n (vain 256 värin paletti) tai WebP:n, toisen kurssin kansion. Sivun `<img>` saa `width`- ja `height`-attribuutit tiedostosta (ei asettelun hyppyä), `max-width: 100%`. **Alt-teksti on pakollinen jokaisella kielellä**: kielitiedoston variantin `kuva_alt` (`rutiini_sivu.py check` ja `check_i18n.py` vaativat sen; `kuva_alt` ilman kuvaa on virhe). Kuva sijoitetaan tilanteen ja kysymyksen väliin; sen tulee olla pieni, koska sivu lataa sen jokaisella arvonnalla.
+
+Pohjakansio `rutiinit/_testi/` on generaattorin oma testipohja (ei julkaista, ei kielitiedostoja; `testi-r-valinta.json` valinnalle).
 
 ## Sivu ja tekstit (PR 2)
 

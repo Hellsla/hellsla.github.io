@@ -1,0 +1,48 @@
+{
+  "v": 1,
+  "id": "testi-r-valinta",
+  "kurssi": "TESTI",
+  "luvut": [],
+  "taito": "valinta",
+  "siemen": 20261212,
+  "n": 120,
+  "varianttia": [
+    {
+      "id": "sn-maara",
+      "tyyppi": "valinta",
+      "paino": 2,
+      "muuttujat": { "l": { "yksikko": "m", "sn": [1, 2, 3, 4], "alue": ["0.00100", "9990"] } },
+      "kontekstit": [ { "id": "lanka" }, { "id": "rata", "alue": { "l": ["1.00", "999"] } } ],
+      "vaihtoehdot": [
+        { "id": "n1", "kun": "sn_l == 1", "virhe": "liian-vahan" },
+        { "id": "n2", "kun": "sn_l == 2", "virhe": "liian-vahan" },
+        { "id": "n3", "kun": "sn_l == 3", "virhe": "nollat" },
+        { "id": "n4", "kun": "sn_l == 4", "virhe": "nollat" }
+      ]
+    },
+    {
+      "id": "suunta",
+      "tyyppi": "valinta",
+      "paino": 1,
+      "muuttujat": { "v": { "yksikko": "km", "sn": 3, "alue": ["1.00", "99.9"] } },
+      "kontekstit": [ { "id": "matka" }, { "id": "reitti" } ],
+      "oikea": "kerro",
+      "vaihtoehdot": [
+        { "id": "kerro", "virhe": null },
+        { "id": "jaa", "virhe": "vaara-suunta" },
+        { "id": "ei-muunnosta", "virhe": "ei-muunnosta" }
+      ]
+    }
+  ],
+  "testit": [
+    { "variantti": "sn-maara", "syote": { "l": "0.00250" }, "vastaus": "n3" },
+    { "variantti": "sn-maara", "syote": { "l": "12.0" },    "vastaus": "n3" },
+    { "variantti": "sn-maara", "syote": { "l": "4" },       "vastaus": "n1" },
+    { "variantti": "sn-maara", "syote": { "l": "4065" },    "vastaus": "n4" },
+    { "variantti": "sn-maara", "syote": { "l": "2.5" },     "vastaus": "n2" },
+    { "variantti": "suunta",   "syote": { "v": "1.00" },    "vastaus": "kerro" },
+    { "variantti": "suunta",   "syote": { "v": "99.9" },    "vastaus": "kerro" },
+    { "variantti": "suunta",   "syote": { "v": "5.50" },    "vastaus": "kerro" },
+    { "variantti": "suunta",   "syote": { "v": "12.3" },    "vastaus": "kerro" }
+  ]
+}

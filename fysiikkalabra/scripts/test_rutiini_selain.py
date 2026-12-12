@@ -12,6 +12,8 @@ Builds a harness page from the generator's own test template (rutiinit/_testi, c
     the significant-figures note (T7) only where the variant asks for it
   - storage: one key, counts only (no typed answer, no instance), it survives a reload, the clear button removes it; the page works with storage blocked
   - layout: no sideways scroll, controls at least 40 px, the open solution fits, at 360 and 1280 px
+  - choice tasks and a variant's picture (46.8): radio options in a changing order, the option's own feedback, the label as {{a}}, the image with width, height
+    and the alt text of each language, inside the card at 360 and 1280 px (--keep-shots <dir> saves two captures)
 Exit status 1 on any failure."""
 import json, pathlib, re, shutil, sys, tempfile
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -239,6 +241,103 @@ try:
         # ?ratkaisut=1 opens the solution
         ctx = browser.new_context(viewport={"width": 360, "height": 800}); page = ctx.new_page(); page.goto((site / "fi.html").as_uri() + "?ratkaisut=1"); page.wait_for_selector("form.check")
         expect("?ratkaisut=1 shows the solution at once", page.locator("details.solution").is_visible()); ctx.close()
+
+        # ---- choice tasks and a variant's picture (work queue 46.8): course TESTV from rutiinit/_testi/testi-r-valinta.json ----
+        import struct, zlib
+        tid = "testi-r-valinta"
+        vt = rutiini.load(rutiini.RUTIINIT / "_testi" / f"{tid}.json"); vt["kurssi"] = "TESTV"; vt["varianttia"][1]["kuva"] = "pics/testv/mittakaava.png"
+        (tmp / "rutiinit" / "TESTV").mkdir(parents=True); (tmp / "rutiinit" / "TESTV" / f"{tid}.json").write_text(json.dumps(vt), encoding="utf-8")
+        pics = tmp / "assets" / "pics" / "testv"; pics.mkdir(parents=True)
+        W, H = 240, 90
+        ch = lambda t, d: struct.pack(">I", len(d)) + t + d + struct.pack(">I", zlib.crc32(t + d))
+        rows = b"".join(b"\x00" + bytes(1 + (x // 24) % 2 if 20 < y < 70 else 0 for x in range(W)) for y in range(H))
+        (pics / "mittakaava.png").write_bytes(b"\x89PNG\r\n\x1a\n" + ch(b"IHDR", struct.pack(">IIBBBBB", W, H, 8, 3, 0, 0, 0)) + ch(b"PLTE", bytes([255, 255, 255, 30, 90, 160, 200, 220, 240])) + ch(b"IDAT", zlib.compress(rows)) + ch(b"IEND", b""))
+        (site / "pics" / "testv").mkdir(parents=True); shutil.copy(pics / "mittakaava.png", site / "pics" / "testv" / "mittakaava.png")
+        old_pics = rutiini.PICS; rutiini.PICS = tmp / "assets" / "pics"
+        vtexts = {"fi": {"v": 1, "nimi": "Valintatehtävät", "variantit": {
+            "sn-maara": {"tilanne": {"lanka": "Langan pituus on $ {{l}}\\,\\text{m}$.", "rata": "Radan pituus on $ {{l}}\\,\\text{m}$."}, "kysymys": "Montako merkitsevää numeroa luvussa on?",
+                         "vaihtoehdot": {"n1": "Yksi merkitsevä numero", "n2": "Kaksi merkitsevää numeroa", "n3": "Kolme merkitsevää numeroa", "n4": "Neljä merkitsevää numeroa"},
+                         "ratkaisu": ["**Annettu ja kysytty.** $l={{l}}\\,\\text{m}$.", "**Periaate.** Nollasta eroava ensimmäinen numero alkaa.", "**Kaava.** Ei kaavaa.", "**Muunnokset.** Ei tarvita.", "**Sijoitus.** Luku {{l}}.", "**Vastaus.** {{a}}.", "**Järkevyys.** Loppunolla kuuluu lukuun."]},
+            "suunta": {"tilanne": {"matka": "Matka on $ {{v}}\\,\\text{km}$.", "reitti": "Reitin pituus on $ {{v}}\\,\\text{km}$."}, "kysymys": "Miten muunnat matkan metreiksi?", "kuva_alt": "Mittakaava, jossa vuorottelevat sinisen sävyn palkit kuvaavat kilometrejä.",
+                       "vaihtoehdot": {"kerro": "Kerrotaan luvulla $1000$", "jaa": "Jaetaan luvulla $1000$", "ei-muunnosta": "Luku pysyy samana"},
+                       "ratkaisu": ["**Annettu ja kysytty.** $v={{v}}\\,\\text{km}$.", "**Periaate.** Kilometri on tuhat metriä.", "**Kaava.** $s=1000\\,v$.", "**Muunnokset.** $1\\,\\text{km}=1000\\,\\text{m}$.", "**Sijoitus.** $s=1000\\cdot{{v}}$.", "**Vastaus.** {{a}}.", "**Järkevyys.** Metrejä on enemmän kuin kilometrejä."]}},
+            "virheet": {"liian-vahan": "Lue myös nollat, jotka tulevat nollasta eroavan numeron jälkeen.", "nollat": "Alussa olevat nollat eivät ole merkitseviä.", "vaara-suunta": "Metrejä on enemmän kuin kilometrejä.", "ei-muunnosta": "Yksikkö vaihtuu, joten luku muuttuu."}}}
+        vtexts["en"] = json.loads(json.dumps(vtexts["fi"], ensure_ascii=False).replace("Valintatehtävät", "Choice tasks").replace("Mittakaava, jossa vuorottelevat sinisen sävyn palkit kuvaavat kilometrejä.", "A scale whose alternating blue bars stand for kilometres."))
+        vtexts["fi-easy"] = vtexts["fi"]
+        for l, t in vtexts.items():
+            f = tmp / "content" / l / "TESTV" / "rutiinit" / f"{tid}.json"; f.parent.mkdir(parents=True); f.write_text(json.dumps(t, ensure_ascii=False), encoding="utf-8")
+        expect("the choice texts fit their template", all(not rutiini_sivu.problems(vt, t) for t in vtexts.values()), [rutiini_sivu.problems(vt, t) for t in vtexts.values()])
+        noalt = json.loads(json.dumps(vtexts["fi"])); del noalt["variantit"]["suunta"]["kuva_alt"]; noopt = json.loads(json.dumps(vtexts["fi"])); del noopt["variantit"]["sn-maara"]["vaihtoehdot"]["n3"]; nofb = json.loads(json.dumps(vtexts["fi"])); del nofb["virheet"]["nollat"]
+        stray = json.loads(json.dumps(vtexts["fi"])); stray["variantit"]["sn-maara"]["kuva_alt"] = "x"
+        expect("a missing alt text, a missing option label, a missing option feedback and an alt text without a picture are found",
+               any("kuva_alt" in x for x in rutiini_sivu.problems(vt, noalt)) and any("vaihtoehdot" in x for x in rutiini_sivu.problems(vt, noopt)) and any("nollat" in x for x in rutiini_sivu.problems(vt, nofb))
+               and any("no kuva" in x for x in rutiini_sivu.problems(vt, stray)))
+        for l in LANGS:
+            d = rutiini_sivu.data("TESTV", l, trans[l], root=tmp / "rutiinit", text_root=tmp / "content")
+            body = rutiini_sivu.page_body("TESTV", d)
+            (site / f"v-{l}.html").write_text(rutiini_sivu.add_scripts('<!doctype html><html lang="%s"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>t</title><link rel="stylesheet" href="site.css"></head><body><div class="page"><main class="reading rutiini-page" id="sisalto"><h1>t</h1>%s</main></div></body></html>' % (l[:2], body)), encoding="utf-8")
+        td = rutiini_sivu.data("TESTV", "fi", trans["fi"], root=tmp / "rutiinit", text_root=tmp / "content")["cards"][0]["varianttia"]
+        expect("the table carries the options and the picture as [path, width, height]; the right answer of a row is an option id",
+               td[1]["kuva"] == ["pics/testv/mittakaava.png", W, H] and "kuva" not in td[0] and [o[0] for o in td[0]["vaihtoehdot"]] == ["n1", "n2", "n3", "n4"] and td[1]["rivit"][0][2] == "kerro", td[1]["kuva"])
+        rutiini.PICS = old_pics
+
+        def vpage(l, width=360):
+            ctx = browser.new_context(viewport={"width": width, "height": 900}, locale="fi-FI"); pg = ctx.new_page(); errs = []
+            pg.on("pageerror", lambda e: errs.append(str(e)))
+            pg.goto((site / f"v-{l}.html").as_uri()); pg.wait_for_selector(".rutiini-kortti form.check")
+            return ctx, pg, errs
+
+        def draw(pg, want):   # new tasks until one is of the wanted kind ("sn": the digits task, "suunta": the one with the picture)
+            for _ in range(200):
+                has_pic = pg.locator("img.rutiini-kuva").count() == 1
+                if has_pic == (want == "suunta"): return True
+                pg.click(".rutiini-uusi")
+            return False
+        ctx, pg, errs = vpage("fi")
+        expect("choice: a task with radio buttons, their labels, no text field, and Tarkista waiting for a choice", draw(pg, "sn") and pg.locator(".rutiini-kortti input[type=radio]").count() == 4 and pg.locator(".rutiini-kortti input[type=text]").count() == 0
+               and pg.locator("form.check button").is_disabled() and pg.locator("[role=radiogroup]").count() == 1, errs)
+        labels = pg.locator(".rutiini-vaihtoehto").all_inner_texts()
+        expect("the option labels are the text file's, in some order", sorted(x.strip() for x in labels) == sorted(["Yksi merkitsevä numero", "Kaksi merkitsevää numeroa", "Kolme merkitsevää numeroa", "Neljä merkitsevää numeroa"]), labels)
+        shown = pg.evaluate("() => [document.querySelector('.rutiini-teksti annotation').textContent, document.querySelector('form.check').dataset.answer]")
+        digits = re.search(r"([\d{},]+)\\,", shown[0]).group(1).replace("{,}", ".")
+        right = "n%d" % rutiini.count_sn(digits)
+        expect("the form's answer is the id of the option with the shown number of digits", shown[1] == right, (shown, right))
+        wrong = next(x for x in ("n1", "n2", "n3", "n4") if x != right)
+        pg.check(f"input[value={wrong}]", force=True); expect("choosing enables the button", pg.locator("form.check button").is_enabled())
+        pg.click("form.check button"); out = pg.inner_text("form.check output")
+        expect("a wrong option gets its own feedback, the solution opens and the counter says 0/1", out in vtexts["fi"]["virheet"].values() and pg.locator("details.solution").is_visible() and pg.locator(".rutiini-laskuri").inner_text() == "Heti oikein: 0/1", out)
+        pg.check(f"input[value={right}]", force=True); pg.click("form.check button")
+        expect("the right option says Oikein, the choices lock, a second check does not count", pg.inner_text("form.check output") == lang_json["fi"]["js"]["correct"] and pg.locator("input[type=radio]").first.is_disabled() and pg.locator(".rutiini-laskuri").inner_text() == "Heti oikein: 0/1")
+        sol = pg.locator("details.solution .steps").text_content()
+        expect("{{a}} in the solution is the label of the right option", {"n1": "Yksi merkitsevä numero", "n2": "Kaksi merkitsevää numeroa", "n3": "Kolme merkitsevää numeroa", "n4": "Neljä merkitsevää numeroa"}[right] in sol, sol)
+        stored = pg.evaluate("(k) => localStorage.getItem(k)", "ruukkilabra:testv-rutiinit")
+        expect("storage: counts only, no option or number", json.loads(stored) == {"v": 1, "t": {tid: {"n": 1, "ok": 0, "viimeiset": [0]}}}, stored)
+        seen_orders = set()
+        for _ in range(40):
+            pg.click(".rutiini-uusi")
+            if draw(pg, "sn"): seen_orders.add(tuple(x.strip() for x in pg.locator(".rutiini-vaihtoehto").all_inner_texts()))
+        expect("the order of the options changes from task to task", len(seen_orders) > 3, len(seen_orders))
+        expect("choice: no script error", not errs, errs); ctx.close()
+        for l, alt_word in (("fi", "Mittakaava"), ("en", "A scale"), ("fi-easy", "Mittakaava")):
+            for w in (360, 1280):
+                ctx, pg, errs = vpage(l, w)
+                expect(f"{l} {w} px: a task with a picture shows the image with width, height and the alt text of the language", draw(pg, "suunta") and pg.locator("img.rutiini-kuva").count() == 1, errs)
+                pg.wait_for_function("() => { const i = document.querySelector('img.rutiini-kuva'); return i && i.complete; }")
+                im = pg.evaluate("""() => { const i = document.querySelector('img.rutiini-kuva'), c = document.querySelector('.rutiini-kortti').getBoundingClientRect(), r = i.getBoundingClientRect(), d = document.documentElement,
+                    small = [...document.querySelectorAll('.rutiini-vaihtoehto')].filter((e) => e.getBoundingClientRect().height < 40).length;
+                    return { alt: i.alt, w: i.getAttribute('width'), h: i.getAttribute('height'), nat: i.naturalWidth, inside: r.left >= c.left - 1 && r.right <= c.right + 1, over: d.scrollWidth - d.clientWidth, small, ratio: r.width / r.height }; }""")
+                expect(f"{l} {w} px: alt text, size attributes, loaded, inside the card, no sideways scroll, options at least 40 px tall, aspect kept",
+                       im["alt"].startswith(alt_word) and (im["w"], im["h"]) == (str(W), str(H)) and im["nat"] == W and im["inside"] and im["over"] <= 0 and im["small"] == 0 and abs(im["ratio"] - W / H) < 0.05, im)
+                if l == "fi" and w == 360:
+                    right = pg.evaluate("() => document.querySelector('form.check').dataset.answer")
+                    pg.check(f"input[value={right}]", force=True); pg.click("form.check button")
+                    pg.screenshot(path=str(tmp / "valinta-kuva-360.png"), full_page=True)
+                    if "--keep-shots" in sys.argv: shutil.copy(tmp / "valinta-kuva-360.png", pathlib.Path(sys.argv[sys.argv.index("--keep-shots") + 1]) / "valinta-kuva-360.png")
+                ctx.close()
+        ctx, pg, errs = vpage("fi", 360)
+        draw(pg, "sn")
+        if "--keep-shots" in sys.argv: pg.screenshot(path=str(pathlib.Path(sys.argv[sys.argv.index("--keep-shots") + 1]) / "valinta-360.png"), full_page=True)
+        ctx.close()
         browser.close()
 finally:
     shutil.rmtree(tmp, ignore_errors=True)

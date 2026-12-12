@@ -2971,6 +2971,13 @@ main:has(.jk-stagebar){--jk-main:var(--kr-navy,var(--accent-deep));--jk-accent:v
 .rutiini-teksti{outline:none}.rutiini-teksti p{margin:0 0 .5rem}.rutiini-kysymys{font-weight:600}
 .rutiini-uusi{font:600 var(--fs-ui) var(--sans);min-height:40px;padding:0 1rem;margin:.2rem 0;border:1px solid var(--accent-deep);border-radius:999px;background:var(--surface);color:var(--accent-deep);cursor:pointer}
 .rutiini-uusi:hover{background:var(--accent-soft)}
+.rutiini-kuva{display:block;max-width:100%;height:auto;margin:.2rem 0 .7rem;border-radius:var(--inner-radius)}
+.rutiini-vaihtoehdot{display:flex;flex-direction:column;gap:.5rem;margin:.2rem 0 .7rem}
+.rutiini-vaihtoehto{display:flex;gap:.7rem;align-items:flex-start;min-height:44px;padding:.55rem .8rem;border:1px solid var(--line);border-radius:var(--inner-radius);background:var(--surface);cursor:pointer;font-size:var(--fs-task,1.19rem);line-height:1.45}
+form.check .rutiini-vaihtoehto input{margin:.3rem 0 0;flex:none;width:1.25rem;min-width:1.25rem;min-height:0;height:1.25rem;padding:0;border-radius:50%;accent-color:var(--accent-deep)}
+.rutiini-vaihtoehto span{flex:1 1 auto;min-width:0}
+.rutiini-vaihtoehto:has(input:checked){border-color:var(--accent);background:var(--accent-soft)}
+form.rutiini-valinta{display:block}form.rutiini-valinta button:disabled{opacity:.55;cursor:not-allowed}
 .rutiini-laskuri{margin:.4rem 0 0;font-size:var(--fs-ui);color:var(--ink-2)}
 .rutiini-tyhjenna button{font:var(--fs-ui) var(--sans);min-height:40px;padding:0 1rem;border:1px solid var(--line-2);border-radius:999px;background:var(--surface);color:var(--ink-2);cursor:pointer}
 

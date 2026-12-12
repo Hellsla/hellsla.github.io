@@ -1544,8 +1544,11 @@ def build_language(lang):
     for code in curriculum:
         if code.startswith("_"): continue
         for tid, why in rutiini_sivu.published(code)[1]: print(f"WARNING {code} routine template {tid} left out ({why})")   # the three-review gate (46.3, plan part 9)
-        rd = rutiini_sivu.data(code, lang, T, gate=True)
+        rd = rutiini_sivu.data(code, lang, T, gate=True, up=UP)
         if not rd: continue
+        for ref in rutiini_sivu.pictures(code):   # a variant's static picture (46.8): the same file for every language
+            if not courses.pic_source(ref).is_file(): sys.exit(f"{code}: routine picture {ref} not found (expected assets/{ref})")
+            (SITE / ref).parent.mkdir(parents=True, exist_ok=True); shutil.copy(courses.pic_source(ref), SITE / ref); assets.append(ref)
         rname = rutiini_sivu.page_name(code)
         (out / rname).write_text(rutiini_sivu.add_scripts(page(T("rutiini.title"), rutiini_sivu.page_body(code, rd),
                                  f'<a href="index.html">{T("site.name")}</a> › <a href="{code}.html">{code}</a> › {T("rutiini.title")}', rname, T("rutiini.title"),

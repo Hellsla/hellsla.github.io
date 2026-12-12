@@ -1,7 +1,7 @@
 """Tests of the routine-exercise generator (scripts/rutiini.py, work queue 46.1). Usage: python scripts/test_rutiini.py
 No network, no browser. Part 1 the unit table and the parser; part 2 numbers (grid, rounding, ties, ambiguous digits);
 part 3 the good test template; part 4 three templates meant to be wrong, which the generator must reject; part 5 determinism."""
-import copy, json, pathlib, sys
+import copy, json, pathlib, shutil, sys, tempfile
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import rutiini as R
@@ -124,8 +124,66 @@ expect("the template file is language-neutral JSON with no HTML or text for stud
 expect("rutiini.py never imports random or reads the network", "import random" not in (HERE / "rutiini.py").read_text() and "urllib" not in (HERE / "rutiini.py").read_text())
 expect("check on the repository's templates passes", R.check() == 0)
 
+# ---- part 5b: choice tasks and pictures (work queue 46.8) ---------------------------------------------------------------------
+import collections, struct, zlib
+CH = R.load(R.RUTIINIT / "_testi" / "testi-r-valinta.json")
+cbuild = lambda t: R.build(t, U)
+ctab, creps = cbuild(CH)
+expect("the choice test template builds and its hand-calculated tests pass", len(ctab["variantit"]) == 2 and all(v["tyyppi"] == "valinta" for v in ctab["variantit"]))
+expect("count_sn: digits shown, trailing zeros after a point count, a whole number ending in zeros is ambiguous",
+       [R.count_sn(x) for x in ("0.00250", "12.0", "4", "1200", "1230.", "0.0405", "100", "10.0", "7000.0")] == [3, 3, 1, 0, 4, 3, 0, 3, 5])
+sn_rows = ctab["variantit"][0]["ilmentymat"]
+expect("every row's answer is the option whose condition holds (sn_l is what the string shows)", all(r["a"] == "n%d" % R.count_sn(r["p"]["l"]) for r in sn_rows))
+expect("the ambiguous values (4000, 20) are dropped, not shown", creps[0]["pudotettu"].get("monitulkintainen-lahtoarvo", 0) > 0 and not any(R.count_sn(r["p"]["l"]) == 0 for r in sn_rows))
+cnt = collections.Counter(r["a"] for r in sn_rows)
+expect("the right options are balanced (no option over 40 % though the 4-digit grid is a thousand times larger)", len(cnt) >= 3 and max(cnt.values()) <= 0.4 * len(sn_rows), cnt)
+expect("a fixed `oikea` gives the same answer on every row", {r["a"] for r in ctab["variantit"][1]["ilmentymat"]} == {"kerro"})
+expect("the table lists the options and the error id of each (the page picks the feedback)", ctab["variantit"][0]["vaihtoehdot"][2] == ["n3", "nollat"] and ctab["variantit"][1]["vaihtoehdot"][0] == ["kerro", None])
+expect("a choice table needs no unit or answer: yksikko is empty", ctab["variantit"][0]["yksikko"] == "" and "kuva" not in ctab["variantit"][0])
+expect("two builds are byte-identical (choice)", R.dumps(ctab) == R.dumps(cbuild(CH)[0]))
+cm = lambda f: (lambda t: (f(t), t)[1])(json.loads(json.dumps(CH)))
+bad = lambda f: raises(lambda: cbuild(cm(f)))
+expect("a wrong test answer stops the build (choice)", bad(lambda t: t["testit"][0].update(vastaus="n4")) is not None)
+expect("an option condition naming an unknown variable is refused", bad(lambda t: t["varianttia"][0]["vaihtoehdot"][0].update(kun="sn_x == 1")) is not None)
+expect("both `oikea` and `kun` is refused", bad(lambda t: t["varianttia"][1]["vaihtoehdot"][0].update(kun="v > 1")) is not None)
+expect("neither `oikea` nor `kun` is refused", bad(lambda t: t["varianttia"][1].pop("oikea")) is not None)
+expect("one option is too few, a right option that is not an option is refused", bad(lambda t: t["varianttia"][1].update(vaihtoehdot=t["varianttia"][1]["vaihtoehdot"][:1])) is not None and bad(lambda t: t["varianttia"][1].update(oikea="x")) is not None)
+expect("an answer or error list on a choice variant is refused", bad(lambda t: t["varianttia"][1].update(vastaus={"kaava": "v", "yksikko": "m", "sn": 3, "tarkistus": "tavallinen"})) is not None)
+expect("an overlapping set of conditions (two right options) drops the row, and no row left stops the build",
+       bad(lambda t: [o.update(kun="sn_l >= 1") for o in t["varianttia"][0]["vaihtoehdot"]]) is not None)
+expect("fewer than four tests of a variant with numbers is refused", bad(lambda t: t["testit"].__setitem__(slice(0, 3), [])) is not None)
+expect("the existing templates' tables carry no choice or picture field (unchanged tables)", all("vaihtoehdot" not in v and "kuva" not in v for v in R.build(GOOD, U)[0]["variantit"]))
+
+
+def png(path, w, h, colours=256, rgb=False):
+    """A tiny valid PNG: palette coded (colour type 3) or truecolour (2); content a gradient."""
+    rows = b"".join(b"\x00" + (bytes((x * 255 // max(w - 1, 1)) % 256 for x in range(w)) if not rgb else bytes(v for x in range(w) for v in (x % 256, y % 256, 0))) for y in range(h))
+    ch = lambda t, d: struct.pack(">I", len(d)) + t + d + struct.pack(">I", zlib.crc32(t + d))
+    ihdr = struct.pack(">IIBBBBB", w, h, 8, 2 if rgb else 3, 0, 0, 0)
+    plte = ch(b"PLTE", bytes(v for i in range(colours) for v in (i, i, i))) if not rgb else b""
+    pathlib.Path(path).write_bytes(b"\x89PNG\r\n\x1a\n" + ch(b"IHDR", ihdr) + plte + ch(b"IDAT", zlib.compress(rows)) + ch(b"IEND", b""))
+
+
+ptmp = pathlib.Path(tempfile.mkdtemp(prefix="rutiini-kuva-")); oldpics = R.PICS
+try:
+    (ptmp / "testi").mkdir(); R.PICS = ptmp
+    png(ptmp / "testi" / "pieni.png", 96, 64); png(ptmp / "testi" / "truecolor.png", 8, 8, rgb=True)
+    (ptmp / "testi" / "iso.png").write_bytes(b"\x89PNG\r\n\x1a\n" + b"\0" * (151 * 1024)); (ptmp / "testi" / "kuva.gif").write_bytes(b"GIF89a" + b"\0" * 20)
+    # VP8L (lossless) WebP header of 40 x 30: width-1 and height-1 in 14 bits each
+    bits = (40 - 1) | ((30 - 1) << 14)
+    (ptmp / "testi" / "w.webp").write_bytes(b"RIFF" + struct.pack("<I", 30) + b"WEBP" + b"VP8L" + struct.pack("<I", 10) + b"\x2f" + struct.pack("<I", bits) + b"\0" * 5)
+    withpic = lambda ref: cm(lambda t: t["varianttia"][1].update(kuva=ref))
+    t = withpic("pics/testi/pieni.png"); tab, _ = cbuild(t)
+    expect("a variant's picture: the table carries path, width and height read from the file", tab["variantit"][1]["kuva"] == {"src": "pics/testi/pieni.png", "w": 96, "h": 64} and "kuva" not in tab["variantit"][0], tab["variantit"][1].get("kuva"))
+    expect("a WebP's size is read from its header", R.image_info(ptmp / "testi" / "w.webp") == (40, 30), R.image_info(ptmp / "testi" / "w.webp"))
+    expect("a picture over 150 KB is refused", "KB" in (raises(lambda: cbuild(withpic("pics/testi/iso.png"))) or ""))
+    expect("a truecolour PNG (more than 256 colours) is refused", "paletti" in (raises(lambda: cbuild(withpic("pics/testi/truecolor.png"))) or ""))
+    expect("a GIF, a missing file, another course's folder and a path outside pics/ are refused",
+           all(raises(lambda r=r: cbuild(withpic(r))) for r in ("pics/testi/kuva.gif", "pics/testi/ei.png", "pics/fy1/pieni.png", "../x.png", "pieni.png")))
+finally:
+    R.PICS = oldpics; shutil.rmtree(ptmp, ignore_errors=True)
+
 # ---- part 6: the review gate and the translation check (work queue 46.3, plan part 9) ---------------------------------------
-import shutil, tempfile
 import rutiini_sivu as S, check_i18n as CI
 tmp = pathlib.Path(tempfile.mkdtemp(prefix="rutiini-portti-"))
 try:
