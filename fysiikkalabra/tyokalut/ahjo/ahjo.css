@@ -60,7 +60,9 @@ main{width:100%;max-width:84rem;margin:0 auto;padding:clamp(1.25rem,2.5vw,2rem) 
 .sec>h2 small{font:400 .9375rem var(--text);color:var(--ink-2);margin-left:.5rem}
 
 /* a tool that works now: a large link card */
-.now{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));margin:0;padding:0;list-style:none}
+.now{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));margin:0;padding:0;list-style:none}
+.now li{min-width:0}
+@media (min-width:88rem){.now{grid-template-columns:repeat(5,minmax(0,1fr))}}
 .now a{display:flex;gap:1rem;align-items:center;height:100%;padding:1.1rem 1.25rem;border:2px solid var(--navy);border-radius:var(--radius);background:#fff;color:var(--navy);text-decoration:none;transition:background-color .15s,box-shadow .15s}
 .now a:hover{background:var(--pink-soft);box-shadow:0 8px 24px rgba(1,33,105,.12)}
 .now .ico{flex:0 0 auto;width:3.5rem;height:3.5rem;border-radius:14px;background:var(--pink-soft);display:grid;place-items:center}
