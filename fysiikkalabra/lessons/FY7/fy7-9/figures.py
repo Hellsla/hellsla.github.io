@@ -268,7 +268,7 @@ def _shape(lam, p, h=1.0):
     return h * (p / lam) ** 5 / math.expm1(x) / g(1.0)
 
 
-def _opt_peak(fid, label, peak, h=1.0):
+def _opt_peak(fid, label, peak, h=1.6):
     f = Fig(fid, 270, label, width=300)
     ax = Axes(f, (50, 232), (240, 52), x=(0, 8), y=(0, 1.9), xticks=[L0], yticks=[], xlabel=r"\lambda",
               ylabel=r"I", xfmt=lambda v: r"\lambda_0", grid=True)
@@ -284,7 +284,7 @@ def _opt_peak(fid, label, peak, h=1.0):
 
 PK9 = ("Mustan kappaleen säteilyn spektri: vaaka-akselilla aallonpituus lambda, pystyakselilla säteilyn voimakkuus. "
        "Harmaa katkoviivakäyrä on alkuperäinen 3000 K:n käyrä, jonka huippu on merkityn aallonpituuden lambda nolla kohdalla. "
-       "Yhtenäinen pystyviiva ja piste osoittavat, missä vaihtoehdon mukaan 6000 K:n käyrän huippu on; uuden käyrän muotoa ei ole piirretty. Vaihtoehto: ")
+       "Yhtenäinen pystyviiva ja piste osoittavat, missä vaihtoehdon mukaan 6000 K:n käyrän huippu on; uuden käyrän muotoa ei ole piirretty. Kuumemmalla kappaleella huippu on aina alkuperäistä korkeammalla, ja pystyviivan korkeus ei ole mittakaavassa. Vaihtoehto: ")
 
 
 def opt_peak_half():

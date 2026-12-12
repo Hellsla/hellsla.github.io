@@ -1,16 +1,14 @@
-VERDICT: PASS
-CONTENT-HASH: 9993913aa3bc10eb
+VERDICT: FAIL
+CONTENT-HASH: 1463869eb81bbcc6
 
 ## Blocking
+- lessons/FY7/fy7-9/figures.py:270–301 (figures fy7-9/opt-peak-half, -double, -quarter; inquiry.json Ennuste 1) — B: In the three moving-peak options, the dot that marks the 6000 K peak is drawn at h = 1.0, the same height as the 3000 K peak. Only opt-peak-taller is drawn higher (1.6). So the correct option's picture shows a 6000 K peak no higher than the 3000 K one. In fact the peak value grows as T⁵ (32×). This contradicts lesson.md:266 ("säteilee jokaisella aallonpituudella enemmän … käyrä kokonaan yläpuolella") and the taller option's own feedback ("Käyrä nousee"). Next to the taller option, it suggests "the peak moves, the height stays". — Fix: make the marker show position only. Either draw the vertical line to the top of the plot with no dot of a given height in all four options (taller then differs only by its dashed-curve label), or draw every 6000 K dot above the 3000 K peak (e.g. an off-scale arrow), so that height is not what separates the taller option.
 
 ## Polish
-- inquiry.json:20 (hook `question`) — The shortened hook text no longer mentions the thermal camera, but the question still asks what it sees. The Miksi line (lesson.md:3) and the spectrum table give the context, so this is not an error. — Optionally keep half a sentence on the thermal camera in the hook text.
+- review/shots/fy7-9-fig-2…5-390.png are older than the figures (they still show a drawn 6000 K curve of equal height). Re-shoot before the visual review.
 
 ## Checked
-- Delta only: the hook, the Ennuste 1 prompt, the wave paragraph, the accelerating-charge paragraph, the basalt caption and the Wien paragraph. No numbers or symbols changed.
-- Ennuste 1: "lämpötila (kelvineinä) 3000 K → 6000 K" keeps the same physics. There is still exactly one correct option, because the peak halves (966 → 483 nm).
-- Wave: "kohtisuorassa eli suorassa kulmassa toisiinsa nähden" is correct, and the fields are still perpendicular to the direction of propagation.
-- Source: "kiihtyvässä liikkeessä eli sen nopeus tai suunta muuttuu" is the correct definition (a change in speed or direction is acceleration). It agrees with the antenna (oscillation) and the X-ray tube (deceleration).
-- Wien: "kelvinasteikon nollakohta on kaikkein kylmin mahdollinen lämpötila" is a fair simplification (C) for absolute zero, and the +273,15 K conversion is unchanged.
-- Basalt caption: the grey is reflected daylight and the own radiation is IR. This is the correct mechanism and fixes my earlier Polish item.
-- The hash was the same at the start and the end.
+- The keys match the options: half → λ0/2 (correct), double → 2λ0, taller → λ0 with h 1.6, quarter → λ0/4.
+- Wien: 2.898·10⁻³ m·K / 3000 K = 966 nm, at 6000 K 483 nm. The feedback numbers are right, and only one option is correct.
+- figures.json: the four alt texts in Selkeä suomi say the same as the Finnish alts.
+- Hash the same at the start and at the end.
