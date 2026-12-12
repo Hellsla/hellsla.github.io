@@ -67,6 +67,7 @@ fi-easy/fy9-magnetismi-valo	x_3 = 0{,}800\,\text{m} \cdot \tan 73{,}3^\circ \app
 fi-easy/fy9-magnetismi-valo-pankki	= 1{,}602 \cdot 10^{-19}\,\text{C} \cdot 2{,}0 \cdot 10^{6}\,\text{m/s
 fi-easy/fy9-mittaaminen	210\,\text{mm} = 210 \cdot 0{,}001\,\text{m} = 0{,}210\,\text{m}
 fi-easy/fy9-moderni	1{,}342 \cdot 10^{20}\,\tfrac{1}{\text{s}} \cdot 3{,}156 \cdot 10^{7}\
+fi-easy/fy9-moderni-pankki	1600 \to 800 \to 400 \to 200
 fi-easy/fy9-moderni-pankki	240 \cdot (8{,}5 - 7{,}6)\,\text{MeV} \approx 216\,\text{MeV}
 fi-easy/fy9-moderni-pankki	= 4{,}136 \cdot 10^{-15}\,\text{eV s} \cdot 12 \cdot 10^{14}\,\text{Hz
 fi-easy/fy9-moderni-pankki	= 6{,}80 \cdot 10^{15}\,\dfrac{1}{\text{s}} \cdot \dfrac{6{,}626 \cdot
@@ -111,6 +112,7 @@ fy9-magnetismi-valo	x_3 = 0{,}800\,\text{m} \cdot \tan 73{,}3^\circ \approx 2{,}
 fy9-magnetismi-valo-pankki	= 1{,}602 \cdot 10^{-19}\,\text{C} \cdot 2{,}0 \cdot 10^{6}\,\text{m/s
 fy9-mittaaminen	210\,\text{mm} = 210 \cdot 0{,}001\,\text{m} = 0{,}210\,\text{m}
 fy9-moderni	1{,}342 \cdot 10^{20}\,\tfrac{1}{\text{s}} \cdot 3{,}156 \cdot 10^{7}\
+fy9-moderni-pankki	1600 \to 800 \to 400 \to 200
 fy9-moderni-pankki	240 \cdot (8{,}5 - 7{,}6)\,\text{MeV} \approx 216\,\text{MeV}
 fy9-moderni-pankki	= 4{,}136 \cdot 10^{-15}\,\text{eV s} \cdot 12 \cdot 10^{14}\,\text{Hz
 fy9-moderni-pankki	= 6{,}80 \cdot 10^{15}\,\dfrac{1}{\text{s}} \cdot \dfrac{6{,}626 \cdot
