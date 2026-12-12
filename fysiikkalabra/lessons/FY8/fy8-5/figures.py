@@ -285,7 +285,7 @@ def _opt(fid, desc):
 
 
 def _opt_axes(f, x, y, xticks, yticks, xlabel, ylabel, **kw):
-    return _Axes(f, (46, 252), (262, 40), x=x, y=y, xticks=xticks, yticks=yticks, xlabel=xlabel, ylabel=ylabel,
+    return _Axes(f, (46, 252), (220, 40), x=x, y=y, xticks=xticks, yticks=yticks, xlabel=xlabel, ylabel=ylabel,
                  grid=False, origin_label=False, **kw)
 
 
