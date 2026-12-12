@@ -454,10 +454,11 @@ def _sim_card(jid, b, lang):
     canvas root, the page's strings, p5 and sim-embed.js, the sim's own files, the three closed boxes and the lead. The sim's
     strings come from lang "sims.<name>" (Finnish where the language has none)."""
     T = i18n.T(lang); name = b["sim"]; src, pub = sim_folder(jid, name), sim_pub(jid, name)
+    Tb = i18n.T("en") if english_only(jid, lang) else T   # the box titles sit inside the lang="en" block: English there (TSC-7 P2-2)
     strings = {"js": T("js"), "format": {"decimal": T("format.decimal")}, "sim": i18n.sim_strings(name, lang) or i18n.sim_strings(name)}
     css = f'<link rel="stylesheet" href="{pub}/sim.css">' if (src / "sim.css").is_file() else ""
     model = f'<script src="{pub}/model.js"></script>' if (src / "model.js").is_file() else ""
-    boxes = "".join(f'<details class="sim-box"><summary>{esc(T("inquiry.sim_" + k))}</summary><div>' + "".join(f"<p>{esc(x)}</p>" for x in b[k]) + "</div></details>"
+    boxes = "".join(f'<details class="sim-box"><summary>{esc(Tb("inquiry.sim_" + k))}</summary><div>' + "".join(f"<p>{esc(x)}</p>" for x in b[k]) + "</div></details>"
                     for k in ("howto", "model", "calc"))
     return (f'<div class="kr-sim sim-card2" id="{esc(b["id"])}"><section id="sim" aria-labelledby="h-{esc(b["id"])}"><h2 id="h-{esc(b["id"])}">{esc(b["title"])}</h2>{css}'
             f'<div id="sim-root" data-base="{pub}/"></div>'
@@ -878,7 +879,7 @@ def _stages_html(jid, d, p, lang, ctx):
     by = {b["id"]: b for b in p["blocks"] if b.get("id")}
     bar = "".join(f'<li><a href="#s-{esc(s["id"])}"><b aria-hidden="true">{i}</b><span>{esc(s["title"])}</span></a></li>' for i, s in enumerate(p["stages"], 1))
     n = len(p["stages"])
-    label = d.get("ui", {}).get("nav_label") or d.get("title", "")
+    label = d.get("ui", {}).get("stage_label") or i18n.T("en" if english_only(jid, lang) else lang)("units.stage_label")   # not nav_label: that names the unit's menu, and two navs may not share a name (TSC-7 P2-1)
     nav = (f'<nav class="jk-stagebar" aria-label="{esc(label)}" data-total="{n}"><ol class="jk-chips">{bar}</ol>'
            f'<button type="button" class="jk-phone" aria-expanded="false" hidden><span class="jk-phone-n">1/{n}</span> <span class="jk-phone-t">{esc(p["stages"][0]["title"])}</span></button></nav>')
     out = ""
