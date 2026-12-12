@@ -116,6 +116,7 @@ def shot(pg, name, full=False):
     from PIL import Image
     import io
     os.makedirs(SHOTS, exist_ok=True)
+    pg.evaluate("window.scrollTo(0, 0)")
     im = Image.open(io.BytesIO(pg.screenshot(full_page=full))).convert("RGB")
     if im.width > 1600:
         im = im.resize((im.width * 1280 // im.width, im.height * 1280 // im.width))
