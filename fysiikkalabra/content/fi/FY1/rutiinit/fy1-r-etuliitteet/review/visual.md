@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 50c0808159f42509
+CONTENT-HASH: 9b67389777af0af5
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] Shared JS (not the template): in nm-um and um-mm the unit span beside the input shows upright "µm" (\text{µm}), while the task, question and solution show an italic \mu (\mu\text{m}) rendered slanted. Visible in the fi-easy 360 px capture (nm-um card); cause is the shared answer-unit span. Same-looking glyph would be consistent.
-- [Minor] mg-g, nm-um etc. (fi/en/fi-easy): the "sata"/"miljoona" feedback texts say "Katso etuliitteiden kertoimet" without saying where; fine for the course page, but a link or table reference would help (for pedagogy).
-- [Minor] Mixed units in tasks such as "Reaktioaika on 100 ms" (3 s.f.) display the answer "0,100 s"; trailing zeros are kept as the sig-fig rule says, which is correct typography, only checked that the span stays on one line at 360 px.
-- [Minor] fi-easy heading "Etuliitteet" vs fi/en "Etuliitteet ja kymmenpotenssit" / "Prefixes and powers of ten": intended simplification, consistent within each language.
+(none new)
 
 ## Checked
-- Rebuilt harness from current content; 20 random loads x 3 languages x six widths (360-1280), solutions open: no horizontal scroll, no clipped formula, no .katex-error, no raw placeholders in any variant (mm-m, m-km, nm-um, um-mm, ms-s, mg-g seen in all languages).
-- Screenshots opened: fi 360 (um-mm card), fi 1280 (mm-m card), fi-easy 360 nm-um card (µm styling), feedback card fi (ms-s, same-number error) at 360.
-- The longest rows ('Muunnos' with two equalities and conversions to µm) wrap at meaningful boundaries at 360 px without overflow.
-- Thin space, decimal comma/point, upright units, LaTeX numbers with units in prose, question as own sentence, bold lead-ins: consistent across fi, en, fi-easy. No typos found.
+- Hash run at start and again at end; matches.
+- 20 loads each of fi, en, fi-easy at 360, 390, 640, 768, 1024 and 1280 px with ?ratkaisut=1 and solutions open: no page overflow, clipped KaTeX, .katex-error or unrendered $ / {{.
+- All feedback texts of both templates rendered with KaTeX in the card output at 360 px in fi, en and fi-easy (19 and 24 texts per language): no overflow, KaTeX error or stray $; tallest 120 px.
+- Screenshots opened: longest changed feedback (gcm3-kgm3-lineaarinen, fi, 360 px) and the fi 360 cards with open solutions; 'Sijoitus' is number first (d = 7,79 · 10^-3 mm; t = 4,78 · 60 s); min-s context "Kierroksen aika mitataan kellolla: 4,78 min" wraps cleanly.
