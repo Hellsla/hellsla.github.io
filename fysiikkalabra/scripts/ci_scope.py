@@ -69,6 +69,18 @@ docs/teacher-figures.tsv, docs/teacher-text.tsv) change no page: their unit test
   templates/sw.js, templates/offline.js, site/sw.js, site/offline.js                shared (every page registers the worker): smoke; scripts/test_offline.py runs in every run
   scripts/, templates/, other site/ files (site.css, lesson.js, vendor/ ...), curriculum.json, competencies.json,
   glossary.json, local-courses.json, the workflow file                                             full
+Light runs (work queue 83.1, teacher 2026-12-12 "Tee 1-4"; `python scripts/ci_scope.py --mode <base> [--draft true|false]` prints the run's mode):
+  draft   the pull request is a draft: only the `mode` and `light` jobs run, and `qa` FAILS on purpose (GitHub counts a skipped or neutral
+          required check as passed, so a failure is the only way a draft cannot merge); ready_for_review starts the full run
+  docs    every changed file is `fysiikkalabra/docs/**` Markdown, an image or HTML (DOCS_ONLY; not docs/painos, lops2019, figures, clipped-formulas,
+          assessment, coverage), none is a symlink or submodule and the diff is not empty (an empty diff proves nothing): `plan` and `light`
+          run, the browser and the other checks do not, and `qa` passes when they did and the plan names no page (CLAUDE.md rule 4, B 330)
+  full    everything else, and every push to main, schedule and manual run; any doubt (git fails, an odd mode) is full
+Local shared changes (LOCAL below) are shared files that cannot alter another page: a scripts/test_*.py that neither the base nor the head version
+ties to a browser (no "playwright") and no script imports; a NEW file under tyokalut/ (and its copy in site/tyokalut/); a lang/<lang>.json change that
+only adds keys to a file the base had. They are not "shared": the pages the two renders differ in are tested, plus SMOKE_LIGHT (three pages),
+so a change that did alter a page (a new key a template reads) still tests that page. Anything else in a file of that kind, a modified tyokalut/
+file, a changed or removed key, a test that opens a browser: shared as before.
 The site/ rows are sound because they come from rendering both commits: every page whose HTML a change alters differs
 between the two renders (checks-3 fails if the build is not deterministic).
 """
@@ -80,12 +92,63 @@ from courses import ROOT
 LANG = r"[a-z]{2,3}(?:-[a-z]+)?"
 REVIEW_SYSTEM = re.compile(r"scripts/(?:reviews|review_packet|test_reviews|ci_scope|ci_parallel|test_ci_parallel|valmentaja|test_valmentaja|painos_vartija|test_painos_vartija|test_korjaukset|yo_index|test_yo_index|test_needs|rutiini|test_rutiini|test_rutiini_selain|test_onnenpyora|pankki|test_pankki)\.py")   # tested by their own unit tests and reviews.py verify in every run; they render no page
 SMOKE = ("fy1-1", "fy2-1", "fy3-5", "fy3-10", "fy4-14", "fy5-8", "fy5-14", "fy6-2", "fy7-3", "fy8-15", "FY3-sovella", "lumatutor-tyopaja-ilmastodata")   # one or two pages of every course and kind, the ones that have failed before first; at most 12, so one job per check
+SMOKE_LIGHT = ("fy1-1", "fy3-5", "FY3-sovella")   # the sample of a local shared change (work queue 83.1): one page of each kind, never none
+DOCS_ONLY = re.compile(r"fysiikkalabra/docs/(?!(?:painos|lops2019|figures|clipped-formulas|assessment|coverage)/)[^/\n]+(?:/[^/\n]+)*\.(?:md|png|jpe?g|gif|webp|svg|html)")   # no page is built from these (CLAUDE.md rule 4, B 330)
 NOTHING = re.compile(rf"(?:docs/(?!visual-baseline\.tsv$).+|(?!content/)[^/]+\.md|(?!content/).+/README\.md|tests/models/.+|(?:news|newsletter|tips)/.+"
                      rf"|site/(?:sims|pics|kortit|vihkot)/.+|kortit/.+|kertaus/.+|yo/.+|rutiinit/.+|tyokalut/luokkanaytto\.html|content/{LANG}/FY9/pankki/.+|site/(?:{LANG}/)?valmentaja/.+|booklets/.+|assets/shared/vihkokuvitus/.+|content/{LANG}/(?:courses|lukuvinkit)\.json|content/{LANG}/(?:tietoa|tietosuoja)\.md|site/(?:{LANG}/)?(?:index|luvut|FY\d+(?:-valmentaja|-rutiinit)?|lukuvinkit|vihkot|korjaukset|nain-opiskelet|tietoa|tietosuoja|kasitteet|kaavat|simulaatiot|yo-sekoitin)\.html|site/(?:{LANG}/)?fy9-minikoe-[a-z0-9-]+\.html)")
 
 
 def git(*a):
     return subprocess.run(["git", *a], cwd=ROOT, capture_output=True, text=True, check=True).stdout
+
+
+def diff_entries(base, repo=None):
+    """[(path, old mode, new mode, status)] of `git diff base...HEAD` in repo (default: this repository), paths from the repository's root,
+    renames split into a deletion and an addition so both paths are seen. Raises when git fails."""
+    out = subprocess.run(["git", "-C", str(repo or ROOT), "diff", "--raw", "-z", "--no-renames", "--no-abbrev", f"{base}...HEAD"],
+                         capture_output=True, text=True, check=True).stdout.split("\0")
+    rows, i = [], 0
+    while i + 1 < len(out) and out[i].startswith(":"):
+        meta = out[i][1:].split()
+        rows.append((out[i + 1], meta[0], meta[1], meta[4])); i += 2
+    return rows
+
+
+def docs_only(entries):
+    """(True, "") when every changed file is a documentation file no page is built from, else (False, why)."""
+    if not entries: return False, "empty diff: nothing proves it is documentation"
+    for path, old, new, _ in entries:
+        if not DOCS_ONLY.fullmatch(path): return False, f"{path}: not a documentation file"
+        if {old, new} & {"120000", "160000"}: return False, f"{path}: a symlink or submodule"
+    return True, ""
+
+
+def mode(base, draft=False, repo=None):
+    """("draft" | "docs" | "full", why): how much of the CI a pull request runs (work queue 83.1). Doubt is full."""
+    if draft: return "draft", "a draft pull request: the light run only, qa fails until it is ready for review"
+    try: entries = diff_entries(base, repo)
+    except (subprocess.CalledProcessError, OSError, IndexError) as e: return "full", f"git failed ({e.__class__.__name__}): full run"
+    ok, why = docs_only(entries)
+    return ("docs", f"only documentation under fysiikkalabra/docs/ ({len(entries)} files)") if ok else ("full", why)
+
+
+def additions_only(old, new):
+    """True when `new` keeps everything `old` has, unchanged, and only adds dictionary keys (lists and values are compared whole)."""
+    if isinstance(old, dict) and isinstance(new, dict):
+        return all(k in new and additions_only(v, new[k]) for k, v in old.items())
+    return old == new
+
+
+BROWSERISH = re.compile(r"playwright|chromium|browser|check_layout|test_sims|test_inquiry|test_sim_text|test_fig_row|ci_parallel|build\.py|site/", re.I)   # a test that opens a page or builds the site is not local
+
+
+def local_test(name, head, base_text, importers):
+    """True for scripts/test_*.py that cannot alter a page or what a browser job runs: nothing browser-like (BROWSERISH) in the base or the head text, and no
+    other script imports it (importers: the texts of the other scripts)."""
+    m = re.fullmatch(r"scripts/(test_[A-Za-z0-9_]+)\.py", name)
+    if not m or BROWSERISH.search(head or "") or BROWSERISH.search(base_text or ""): return False
+    used = re.compile(rf"\b(?:import|from)\s+{m.group(1)}\b|{m.group(1)}\.py")
+    return not any(used.search(t) for t in importers)
 
 
 def page_of(course, lid):
@@ -144,6 +207,10 @@ def scope(base, built):
     for jid, sims in jaksot.sim_uses().items():                          # a unit's simulaatio block uses a simulation folder (71.1 PR 2.5s)
         for name, files in sims.items(): deps.setdefault(jaksot.sim_pub(jid, name), []).extend(files)
     add = lambda p, n: pages.setdefault(p, []).append(n)
+    added = set(git("diff", "--name-only", "--diff-filter=A", "--relative", f"{base}...HEAD").split())   # new files: a new tyokalut/ file is local
+    local = []                                                                                           # local shared changes (work queue 83.1)
+    def base_text(n):
+        return subprocess.run(["git", "show", f"{base}:./{n}"], cwd=ROOT, capture_output=True, text=True).stdout
     for n in names:
         if NOTHING.fullmatch(n) or REVIEW_SYSTEM.fullmatch(n): continue
         if n == "docs/visual-baseline.tsv": return "full", f"{n}: decides what publishes"
@@ -171,10 +238,18 @@ def scope(base, built):
         if n == "curriculum.json" and (pr := prior_only_change(base)) is not None:   # only the prerequisite map (work queue 48): the pages of the chapters whose `prior` changed
             for lid in pr: add(page_of(courses.course_of(lid), lid), n)
             continue
+        m = re.fullmatch(r"(?:site/)?(tyokalut/.+)", n)       # a NEW file of tyokalut/ (and its copy in site/tyokalut/): nothing existing refers to it
+        if m and m.group(1) in added and not (ROOT / m.group(1)).is_symlink(): local.append(n); continue
+        if re.fullmatch(r"scripts/test_[A-Za-z0-9_]+\.py", n):
+            others = [f.read_text(errors="replace") for d in ("scripts", "templates") for f in (ROOT / d).glob("*") if f.is_file() and f.suffix in (".py", ".js", ".sh") and f.name != pathlib.Path(n).name]
+            if (ROOT / n).is_file() and not (ROOT / n).is_symlink() and local_test(n, (ROOT / n).read_text(errors="replace"), base_text(n), others): local.append(n); continue
         if re.fullmatch(rf"lang/{LANG}\.json", n):
-            old = json.loads(subprocess.run(["git", "show", f"{base}:./{n}"], cwd=ROOT, capture_output=True, text=True).stdout or "{}")
+            old = json.loads(base_text(n) or "{}")
             new = json.loads((ROOT / n).read_text()) if (ROOT / n).exists() else {}
-            if {k: v for k, v in old.items() if k != "sims"} != {k: v for k, v in new.items() if k != "sims"}:
+            rest = lambda d: {k: v for k, v in d.items() if k != "sims"}
+            if old and additions_only(rest(old), rest(new)):
+                if rest(old) != rest(new): local.append(f"{n}: keys added")   # a key nothing used before cannot alter a page; one a template reads now shows in the two renders' difference
+            elif rest(old) != rest(new):
                 shared.append(f"{n}: interface texts changed")
             o, w = old.get("sims", {}), new.get("sims", {})
             for key in sorted(k for k in set(o) | set(w) if o.get(k) != w.get(k)):
@@ -187,6 +262,8 @@ def scope(base, built):
         for q in SMOKE: add(q, f"smoke sample ({shared[0]})")
     else:
         for q, why in rendered.items(): pages.setdefault(q, []).extend(why)
+        if local:                                       # a local shared change tests the pages the renders differ in and a small sample, never nothing
+            for q in SMOKE_LIGHT: add(q, f"local shared change ({local[0]})")
     return "pages", pages
 
 
@@ -227,6 +304,10 @@ if __name__ == "__main__":
         print(f"added {len(add)}, removed {len(gone)}, changed {len(changed)} pages")
         for label, ps in (("added", add), ("removed", gone), ("changed", changed)):
             for p in ps: print(f"  {label}: {p}")
+        sys.exit(0)
+    if argv[:1] == ["--mode"]:                         # --mode <base> [--draft true|false]: draft, docs or full (work queue 83.1)
+        m, why = mode(argv[1], "--draft" in argv and argv[argv.index("--draft") + 1:][:1] == ["true"])
+        print(m); print(f"{m} run: {why}", file=sys.stderr)
         sys.exit(0)
     if "--built" not in argv or len(argv) < 4:
         sys.exit("usage: ci_scope.py <base-ref> --built <base site dir> <head site dir>")   # the plan job falls back to a full run
