@@ -590,6 +590,17 @@
         },
         {
           "type": "teksti",
+          "id": "case-rocketlab",
+          "title": "Rocket Lab: a small rocket with electric pumps",
+          "text": [
+            "Rocket Lab's Electron is a small launch rocket. According to a summary supplied by the teacher (not Rocket Lab's own page), Electron reached orbit on 21 January 2018 on its second flight, called 'Still Testing', from Māhia in New Zealand, and carried three CubeSats (very small satellites). The same summary says its Rutherford engine is the first engine to fly to orbit with electric pumps: electric motors powered by lithium-polymer batteries drive the pumps instead of a gas turbine. It also says the rocket body and tanks are made of carbon-fibre composite and that Electron carries payloads of roughly $300\\,\\text{kg}$ to low Earth orbit.",
+            "(a) Physics question: a pump that raises the pressure of a liquid by $\\Delta p$ while it flows at a volume rate $Q$ needs a power of at least $P = \\Delta p \\, Q$. Suppose (made-up numbers) $\\Delta p = 5\\,\\text{MPa}$ and $Q = 10\\,\\text{L/s}$. What power must the battery give? How much energy is that in a $3\\,\\text{min}$ burn, and what would the battery weigh if it stores $200\\,\\text{Wh/kg}$?",
+            "(b) In your project: your prototype also has a power source. How would you measure how much energy it uses during one test, and what would you do if the battery were heavier than the part it powers?",
+            "Source: summary supplied by the teacher on 2026-12-12 (an AI-generated overview, not a company page; not yet confirmed on a readable source page). Status checked 2026-12-12."
+          ]
+        },
+        {
+          "type": "teksti",
           "id": "case-spinlaunch",
           "title": "SpinLaunch: launching with kinetic energy",
           "text": [
