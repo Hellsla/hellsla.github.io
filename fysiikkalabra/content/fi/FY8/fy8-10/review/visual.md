@@ -1,12 +1,14 @@
-VERDICT: FAIL
+VERDICT: PASS
 CONTENT-HASH: 1b265a9fa6ccf9a8
 
 ## Blocking
-- [Major] fy8-10 Ennusta 1 option figures (opt-huippu, opt-kasvaa, opt-vakio, opt-laskee; lessons/FY8/fy8-10/figures.py _eba_option) — the vertical axis shows numeric ticks 4 and 8 but no unit, so the number reads as unitless; NOTES §3 asks for quantity and unit on each axis — the value matters because the options are told apart by the level near 8 — change the label to $E_\text{B}/A\,(\text{MeV})$ (as fy8-5 does for r (nm) and fy8-6 for U (V)).
 
 ## Polish
-- [Minor] Ennusta figure cards — the graphs of neighbouring cards start at different heights because the option texts differ in length, so the two columns do not line up — align the figures to the card bottom in the shared component.
-- [Minor] Ennusta figure cards (all widths) — the sketches are qualitative and say so only in the alt text — acceptable; no change needed unless the teacher wants a visible 'suuntaa-antava' note.
+- [Minor] Ennusta figure cards — the graphs of neighbouring cards start at different heights (option texts differ in length) — align figures to the card bottom in the shared component.
+- [Minor] Ennusta figure cards — the sketches are qualitative and say so only in the alt text — acceptable; optional visible note if the teacher wants.
 
 ## Checked
-batch delta review: opened open-ennusta-1280 and the four option figures (fig-2..5-390) or stage-ennusta-390; labels are LaTeX, axes and arrows consistent, nothing clipped; no 360 px capture exists in the shots, so 360 px was not inspected separately (390 px is the nearest capture).
+- fig-2-390 and fig-5-390 (option graphs), stage-ennusta-390-1 (all four at 390 px), open-ennusta-1280-1 (all four at 1280 px). Each vertical axis now reads E_B/A (MeV) in LaTeX, with ticks 4 and 8; the label is fully inside the figure, nothing clipped or overlapping at either width. The round-1 Major is resolved. No 360 px capture; 390 px is the nearest.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
