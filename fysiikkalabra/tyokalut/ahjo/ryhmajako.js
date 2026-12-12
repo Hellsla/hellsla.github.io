@@ -1,0 +1,82 @@
+/* Ahjo – opettajan työkalut, PR 3 (work queue 79.3, BRIEF 4 E): the group maker.
+   The number of students and either the number of groups or the size of a group; random; the groups are as even as they
+   can be (sizes differ by at most one). The default is numbers 1..N: temporary labels, no names. An own list (names,
+   if the teacher wants) is read from the box, used for the split and kept only in this page's memory: nothing is stored
+   and nothing is sent. A large view shows the groups for the whole room. */
+(() => {
+  'use strict';
+  const { LANG, el, esc, say, big } = window.AhjoUI, R = window.AhjoRandom;
+  const T = {
+    fi: { h1: 'Ryhmäjako', who: 'Jaettavat', nums: 'Numerot', list: 'Oma lista', students: 'Oppilaita', by: 'Jako', groups: 'Ryhmien määrä', size: 'Ryhmän koko',
+      value: 'Määrä', listLabel: 'Yksi per rivi', ph: 'Esimerkiksi:\nA\nB\nC', split: 'Jaa', again: 'Jaa uudelleen', bigOpen: 'Suuri näyttö', bigClose: 'Sulje',
+      group: 'Ryhmä {n}', people: '{n} henkilöä', one: '1 henkilö', sizes: '{g} ryhmää: {s}', bad: 'Ryhmiä ei voi olla enemmän kuin jaettavia', badSize: 'Ryhmän koko ei voi olla suurempi kuin jaettavien määrä',
+      done: 'Jaettu {g} ryhmään', tmp: 'Tilapäinen jako, ei tallenneta', listCount: 'Rivejä: {n}', empty: 'Kirjoita vähintään kaksi riviä' },
+    en: { h1: 'Group maker', who: 'People', nums: 'Numbers', list: 'Own list', students: 'Students', by: 'Split by', groups: 'Number of groups', size: 'Group size',
+      value: 'Value', listLabel: 'One per line', ph: 'For example:\nA\nB\nC', split: 'Split', again: 'Split again', bigOpen: 'Large view', bigClose: 'Close',
+      group: 'Group {n}', people: '{n} people', one: '1 person', sizes: '{g} groups: {s}', bad: 'There cannot be more groups than people', badSize: 'A group cannot be larger than the number of people',
+      done: 'Split into {g} groups', tmp: 'Temporary split, not saved', listCount: 'Lines: {n}', empty: 'Write at least two lines' },
+  }[LANG];
+  const f = (s, o) => s.replace(/\{(\w+)\}/g, (_, k) => o[k]);
+  const MAXN = 200;
+
+  const mount = document.getElementById('tool');
+  mount.innerHTML =
+    `<div class="tool-head"><h1>${esc(T.h1)}</h1><button type="button" class="btn ghost" id="bigOpen" aria-expanded="false">${esc(T.bigOpen)}</button><button type="button" class="btn ghost bigonly" id="bigClose">${esc(T.bigClose)}</button></div>` +
+    `<div class="tool-grid groups-grid"><section class="panel" aria-label="${esc(T.h1)}">` +
+    `<div class="seg" role="group" aria-label="${esc(T.who)}"><button type="button" id="w-nums" aria-pressed="true">${esc(T.nums)}</button><button type="button" id="w-list" aria-pressed="false">${esc(T.list)}</button></div>` +
+    `<div id="p-nums" class="field"><label for="n">${esc(T.students)}</label><input id="n" type="number" inputmode="numeric" min="2" max="${MAXN}" value="24"></div>` +
+    `<div id="p-list" class="field" hidden><label for="lines">${esc(T.listLabel)}</label><textarea id="lines" rows="7" placeholder="${esc(T.ph)}"></textarea><p class="muted" id="lc"></p></div>` +
+    `<div class="seg" role="group" aria-label="${esc(T.by)}"><button type="button" id="b-groups" aria-pressed="true">${esc(T.groups)}</button><button type="button" id="b-size" aria-pressed="false">${esc(T.size)}</button></div>` +
+    `<div class="field"><label for="v" id="vl">${esc(T.groups)}</label><input id="v" type="number" inputmode="numeric" min="1" max="${MAXN}" value="6"></div>` +
+    `<div class="row"><button type="button" class="btn primary" id="split">${esc(T.split)}</button></div>` +
+    `<p class="muted note" id="msg" role="alert"></p><p class="muted">${esc(T.tmp)}</p></section>` +
+    `<section class="result-area" aria-live="off"><p class="sizes" id="sizes"></p><ol class="groups" id="out"></ol></section></div>`;
+
+  const $ = (id) => document.getElementById(id);
+  let who = 'nums', by = 'groups', done = false;
+
+  function people() {
+    if (who === 'nums') {
+      const n = Math.max(0, Math.min(MAXN, parseInt($('n').value, 10) || 0));
+      return Array.from({ length: n }, (_, i) => String(i + 1));
+    }
+    return $('lines').value.split('\n').map((s) => s.trim()).filter(Boolean).slice(0, MAXN);
+  }
+  function doSplit() {
+    const ppl = people(), msg = $('msg');
+    $('lc').textContent = who === 'list' ? f(T.listCount, { n: ppl.length }) : '';
+    msg.textContent = '';
+    const v = parseInt($('v').value, 10);
+    if (ppl.length < 2) { msg.textContent = who === 'list' ? T.empty : ''; $('out').innerHTML = ''; $('sizes').textContent = ''; return; }
+    const sz = R.sizes(ppl.length, by === 'groups' ? { groups: v } : { size: v });
+    if (!sz) { msg.textContent = by === 'groups' ? T.bad : T.badSize; return; }
+    const g = R.deal(ppl, sz);
+    $('sizes').textContent = f(T.sizes, { g: sz.length, s: sz.join(', ') });
+    $('out').innerHTML = g.map((members, i) =>
+      `<li class="gcard"><h2>${esc(f(T.group, { n: i + 1 }))}</h2><p class="muted gcount">${esc(members.length === 1 ? T.one : f(T.people, { n: members.length }))}</p>` +
+      `<ul class="chips ${who === 'nums' ? 'nums' : 'names'}">${members.map((m) => `<li>${esc(m)}</li>`).join('')}</ul></li>`).join('');
+    $('split').textContent = T.again;
+    done = true;
+    say(f(T.done, { g: sz.length }));
+  }
+  function setWho(w) {
+    who = w; $('w-nums').setAttribute('aria-pressed', w === 'nums'); $('w-list').setAttribute('aria-pressed', w === 'list');
+    $('p-nums').hidden = w !== 'nums'; $('p-list').hidden = w !== 'list';
+    $('lc').textContent = '';
+  }
+  function setBy(b) {
+    by = b; $('b-groups').setAttribute('aria-pressed', b === 'groups'); $('b-size').setAttribute('aria-pressed', b === 'size');
+    $('vl').textContent = b === 'groups' ? T.groups : T.size;
+    $('v').value = b === 'groups' ? 6 : 4;
+  }
+  $('w-nums').addEventListener('click', () => setWho('nums'));
+  $('w-list').addEventListener('click', () => { setWho('list'); $('lines').focus(); });
+  $('b-groups').addEventListener('click', () => setBy('groups'));
+  $('b-size').addEventListener('click', () => setBy('size'));
+  $('split').addEventListener('click', doSplit);
+  $('lines').addEventListener('input', () => { $('lc').textContent = f(T.listCount, { n: people().length }); });
+  mount.addEventListener('keydown', (e) => { if (e.key === 'Enter' && e.target.tagName === 'INPUT') { e.preventDefault(); doSplit(); } });
+  big(mount, $('bigOpen'), $('bigClose'));
+  doSplit();
+  window.AhjoGroups = { groups: () => [...document.querySelectorAll('#out > li')].map((li) => [...li.querySelectorAll('.chips li')].map((x) => x.textContent)) };
+})();

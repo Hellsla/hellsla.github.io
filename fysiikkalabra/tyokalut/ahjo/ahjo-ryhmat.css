@@ -1,0 +1,110 @@
+/* Ahjo – opettajan työkalut, PR 3 (work queue 79.3): the styles of the lucky wheel, the group maker and the team scores.
+   Loaded after ahjo.css, so it uses the same palette, fonts and root size (it grows with the screen: a projector reads
+   from the back of the room). The large view (#tool.big) is a fixed layer over the bar and the footer: the settings
+   (.panel) are hidden, the result stays. A pressed choice is shown with a check mark as well as a colour. No animation
+   of its own; under prefers-reduced-motion ahjo.css already removes transitions, and the wheel turns without animation. */
+[hidden]{display:none!important}
+main.tool{max-width:96rem}
+.tool-head{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem;margin-bottom:1rem}
+.tool-head h1{font-size:clamp(1.75rem,1.2rem + 1.6vw,2.75rem);margin-right:auto}
+.bigonly{display:none!important}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;min-height:2.75rem;min-width:2.75rem;padding:.4rem 1.1rem;border:2px solid var(--navy);border-radius:999px;background:#fff;color:var(--navy);font:700 1.0625rem/1.2 var(--text);cursor:pointer;transition:background-color .15s}
+.btn:hover:not(:disabled){background:var(--pink-soft)}
+.btn:disabled{border-color:var(--line-strong);color:#5b6785;cursor:not-allowed;background:var(--bg-tint)}
+.btn.primary{background:var(--navy);color:#fff;font-size:1.25rem;padding:.55rem 1.8rem;min-height:3.25rem}
+.btn.primary:hover:not(:disabled){background:var(--navy-deep)}
+.btn.primary:disabled{background:#5b6785;border-color:#5b6785;color:#fff}
+.btn.ghost{border-color:var(--line-strong)}
+.btn.sq{padding:.4rem .5rem;min-width:2.75rem}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem}
+.lbl{font-weight:700;color:var(--ink)}
+.muted{color:var(--ink-2);font-size:.9375rem;margin:.25rem 0 0}
+.note{min-height:1.4em}
+.muted a{display:inline-flex;align-items:center;min-height:2.75rem}
+.panel{display:flex;flex-direction:column;gap:1rem;min-width:0}
+.bar-panel{padding:.25rem 0 1rem}
+.bar-panel .row{gap:.6rem 1rem}
+.count{display:inline-block;min-width:1.6rem;text-align:center;font:900 1.5rem/1 var(--head);color:var(--navy)}
+
+/* segmented choice: pressed = navy, with a check mark (not colour alone) */
+.seg{display:flex;flex-wrap:wrap;gap:.4rem}
+.seg button{min-height:2.75rem;padding:.4rem 1rem;border:2px solid var(--navy);border-radius:12px;background:#fff;color:var(--navy);font:700 1.0625rem/1.2 var(--text);cursor:pointer;transition:background-color .15s}
+.seg button:hover{background:var(--pink-soft)}
+.seg button[aria-pressed="true"]{background:var(--navy);color:#fff}
+.seg button[aria-pressed="true"]::before{content:"✓\00a0"}
+.field{display:flex;flex-direction:column;gap:.35rem}
+.field label,.check span{font-weight:700}
+input[type=number],input[type=text],textarea{min-height:2.75rem;border:2px solid var(--navy);border-radius:12px;padding:.45rem .75rem;font:600 1.125rem/1.35 var(--text);color:var(--ink);background:#fff;max-width:100%}
+input[type=number]{width:7rem}
+textarea{width:100%;resize:vertical}
+textarea::placeholder{color:#4a5675;opacity:1}
+.check{display:flex;align-items:center;gap:.6rem;min-height:2.75rem;cursor:pointer}
+.check input{width:1.5rem;height:1.5rem;accent-color:var(--navy);flex:0 0 auto}
+
+.tool-grid{display:grid;gap:1.5rem 2.5rem;grid-template-columns:minmax(0,1fr);align-items:start}
+@media (min-width:56rem){.tool-grid{grid-template-columns:minmax(0,1.25fr) minmax(16rem,1fr)}.groups-grid{grid-template-columns:minmax(16rem,22rem) minmax(0,1fr)}}
+
+/* lucky wheel */
+.stage{display:flex;flex-direction:column;align-items:center;gap:.9rem;min-width:0}
+.wheel-box{position:relative;width:min(100%,34rem,calc(100vh - 25rem));min-width:15rem;padding-top:1.6rem}
+.wheel-box #wheel{display:block;width:100%;height:auto;aspect-ratio:1}
+.wheel-box .pointer{position:absolute;left:50%;top:0;width:3rem;height:3rem;transform:translateX(-50%)}
+.result{margin:0;min-height:1.2em;text-align:center;font:900 clamp(2.25rem,1.4rem + 3vw,4.5rem)/1.1 var(--head);color:var(--navy);overflow-wrap:anywhere}
+.result.long{font-size:clamp(1.5rem,1rem + 2vw,3rem)}
+#drawn{text-align:center;min-height:1.4em}
+
+/* group maker */
+.result-area{min-width:0}
+.sizes{margin:0 0 .75rem;color:var(--ink-2);font-weight:600}
+.groups{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,13rem),1fr));list-style:none;margin:0;padding:0}
+.gcard{border:2px solid var(--navy);border-radius:var(--radius);padding:.9rem 1rem 1rem;background:#fff}
+.gcard h2{font-size:1.25rem}
+.gcount{margin:.1rem 0 .6rem}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;list-style:none;margin:0;padding:0}
+.chips li{min-width:2.75rem;min-height:2.75rem;display:grid;place-items:center;padding:0 .7rem;border-radius:12px;background:var(--pink-soft);color:var(--navy);font:900 1.25rem/1 var(--head);font-variant-numeric:tabular-nums}
+.chips.names li{font:700 1.0625rem/1.2 var(--text);padding:.45rem .8rem}
+
+/* team scores */
+.lbl+.btn{margin-left:-.25rem}
+.teams{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));list-style:none;margin:0 0 1rem;padding:0}
+.team{border:3px solid var(--c);border-radius:var(--radius);background:#fff;display:flex;flex-direction:column;gap:.5rem;padding:0 0 .9rem;overflow:hidden}
+.team .tag{display:flex;align-items:center;justify-content:space-between;background:var(--c);color:var(--tink);padding:.35rem .9rem;font:900 1.25rem/1.2 var(--head)}
+.team .sym{font-size:1.5rem}
+.tname{margin:.1rem .9rem 0;font-weight:800;color:var(--navy)}
+.score{text-align:center;font:900 clamp(3.5rem,2.5rem + 4vw,6rem)/1 var(--head);color:var(--navy);font-variant-numeric:tabular-nums;padding:.25rem 0}
+.pm{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;padding:0 .9rem}
+.pm .btn{min-height:3.5rem;font-size:1.5rem;font-weight:900}
+.pm .plus{background:var(--navy);color:#fff}
+.pm .plus:hover:not(:disabled){background:var(--navy-deep)}
+.swatches{flex-direction:row;flex-wrap:wrap;gap:.4rem;padding:.25rem .9rem 0}
+.sw{width:2.75rem;height:2.75rem;border-radius:50%;border:2px solid var(--navy);background:var(--c);color:var(--ink);font:900 1.2rem/1 var(--head);cursor:pointer;display:grid;place-items:center;padding:0}
+.sw[aria-pressed="true"]{box-shadow:0 0 0 3px #fff,0 0 0 6px var(--navy)}
+
+/* the large view: a fixed layer over the bar and the footer; the settings are hidden, the result stays */
+body.has-big{overflow:hidden}
+#tool.big{position:fixed;inset:0;z-index:20;background:#fff;overflow:auto;padding:1rem var(--gutter) 1.5rem}
+.big .panel{display:none}
+.big #bigOpen{display:none}
+.big .bigonly{display:inline-flex!important}
+.big .tool-grid{grid-template-columns:minmax(0,1fr)}
+.big .wheel-box{width:min(100%,calc(100vh - 25rem),70vw)}
+.big .result{font-size:clamp(3rem,2rem + 5vw,9rem)}
+.big .groups{grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr));gap:1.25rem}
+.big .gcard{padding:1.2rem 1.4rem 1.4rem}
+.big .gcard h2{font-size:2.25rem}
+.big .gcount{font-size:1.125rem;margin-bottom:.9rem}
+.big .chips{gap:.6rem}
+.big .chips li{min-width:4rem;min-height:4rem;font-size:2.5rem}
+.big .chips.names li{font-size:1.75rem;min-height:3.25rem}
+.big .sizes{font-size:1.25rem}
+.big .teams{grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr))}
+.big .score{font-size:clamp(3.5rem,calc((100vh - 17rem) / var(--rows,1) / 2.6),14rem)}
+.big .cfg{display:none}
+.big .bar-panel{padding-bottom:.5rem}
+.big .tname{border-color:transparent;background:transparent;font-size:2rem;text-align:center}
+.big .team .tag{font-size:1.75rem}
+.big .pm .btn{min-height:4rem}
+.big .tool-head h1{font-size:1.5rem}
+
+@media (forced-colors:active){.btn,.seg button,.sw,.gcard,.team,.chips li{border:2px solid CanvasText}.seg button[aria-pressed="true"],.sw[aria-pressed="true"]{outline:3px solid Highlight}}
+@media print{.tool-head .btn,.panel,.pm{display:none}}
