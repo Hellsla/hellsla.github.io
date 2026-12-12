@@ -324,7 +324,7 @@ def _opt_radius(fid, label, k):
     f = Fig(fid, 210, label, width=330, size=22)
     x0, y0, r = OPT_X0, OPT_Y0, OPT_R
     arcs = [r * m for m in (0.5, 1, 2, 4)]
-    for i in range(8):                                   # the field marks: the same in all four, clear of every candidate orbit
+    for i in range(7):                                   # the field marks: the same in all four, clear of every candidate orbit
         for j in range(5):
             x, y = 60 + 38 * i, 22 + 38 * j
             if y > y0 - 12 or (y < 44 and x > 200): continue
