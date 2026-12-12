@@ -1,15 +1,12 @@
-VERDICT: FAIL
-CONTENT-HASH: b47b4158590a4b00
+VERDICT: PASS
+CONTENT-HASH: b9019660db0b94f1
 
 ## Blocking
-- [Major] fi ja fi-easy, tyo-cm / karry — "Kauppakärryä työnnetään vaakasuoraan voimalla $F\,\text{N}$ matka $s\,\text{cm}$." on epäkieliopillinen (puuttuu "matkan") ja poikkeaa muista tilanteista — kielioppivirhe uudessa tekstissä — korjaus: "…voimalla ${{F}}\,\text{N}$ matkan ${{s}}\,\text{cm}$."
-- [Major] fi-easy, kaikki variantit, Vastaus-riviä seuraava otsikko `**Onko järkevä?.**` — otsikossa on kysymysmerkin perässä piste, joten renderöitynä "Onko järkevä?." — näkyvä kirjoitusvirhe jokaisessa fi-easy-ratkaisussa (vain FY9-rutiineissa; muualla otsikko on `**Onko järkevä?**`) — poista piste: `**Onko järkevä?**`.
+- (none) Kierroksen 1 Blocking-kohdat korjattu: Kauppakärry-lause (fi, fi-easy) korjattu ("matkan"), "Onko järkevä?" -otsikko korjattu.
 
 ## Polish
-- [Minor] fi Järkevyys: tarkistus $W/s\approx F$ on kehäpäätelmä (palauttaa annetun arvon); kerro, mihin kokoluokkaan tulos sopii.
+- [Minor] Kierroksen 1 Polish-kohdat (kehätarkistukset Järkevyys-osissa, pienet sanamuotovaihtelut) harkittavissa; eivät estä.
 
 ## Checked
-- Näkökulma: visuaali/toimitus (LaTeX, yksiköt, lukujen muotoilu, kolme kieltä, tilanne ensin / kysymys viimeiseksi, johdonmukaisuus). Sivua ei ole rakennettu (46.9), joten arvioitu lähdetekstistä ja paketista, ei renderöinnistä.
-- Luettu content/fi, en ja fi-easy -tekstit kokonaan sekä katselmointipaketin yhteenvedot ja kontekstikohtaiset arvoalueet.
-- tilanne ennen kysymystä, yksiköt `\,\text{}`, `\cdot`, desimaalipilkku/piste kolmella kielellä, merkitsevät numerot: kunnossa. Pakettitaulukko: arvot ja konteksti (laatikko, kelkka, köysi, kassi, kärry) uskottavia.
+- Delta: aiemmat Blocking-kohdat varmistettu grepillä fi/en/fi-easy-teksteistä (ei jäljellä `järkevä?.`, `wateissa`, vanhoja virhelauseita). Muutetut tekstialueet luettu; uusia ongelmia ei. Sivua ei ole rakennettu (46.9), joten ei renderöintiä.
 - Hash alussa ja lopussa sama.

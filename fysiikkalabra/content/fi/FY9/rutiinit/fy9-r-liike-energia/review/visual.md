@@ -1,15 +1,12 @@
-VERDICT: FAIL
-CONTENT-HASH: 3c9866db92ddb26c
+VERDICT: PASS
+CONTENT-HASH: a3fd142d367c2f16
 
 ## Blocking
-- [Major] fi-easy, kaikki variantit, Vastaus-riviä seuraava otsikko `**Onko järkevä?.**` — otsikossa on kysymysmerkin perässä piste, joten renderöitynä "Onko järkevä?." — näkyvä kirjoitusvirhe jokaisessa fi-easy-ratkaisussa (vain FY9-rutiineissa; muualla otsikko on `**Onko järkevä?**`) — poista piste: `**Onko järkevä?**`.
+- (none) Kierroksen 1 Blocking-kohdat korjattu: fi-easy-otsikko "Onko järkevä?" korjattu.
 
 ## Polish
-- [Minor] fi ek-t Järkevyys: "noin puolet massasta kertaa nopeuden neliö tuhansina jouleina" on epäselvä lause; esim. "Laskettu arvo $\tfrac12mv^2$ jouleina jaetaan tuhannella, jotta saadaan kilojoulet."
-- [Minor] ek-kmh Järkevyys: fi "kilojoulen kokoluokkaa" vs en "a few kilojoules or more" — arvot ovat $0{,}6$–$194\,\text{kJ}$; sama muotoilu kielissä ja tarkempi kokoluokka.
+- [Minor] Kierroksen 1 Polish-kohdat (kehätarkistukset Järkevyys-osissa, pienet sanamuotovaihtelut) harkittavissa; eivät estä.
 
 ## Checked
-- Näkökulma: visuaali/toimitus (LaTeX, yksiköt, lukujen muotoilu, kolme kieltä, tilanne ensin / kysymys viimeiseksi, johdonmukaisuus). Sivua ei ole rakennettu (46.9), joten arvioitu lähdetekstistä ja paketista, ei renderöinnistä.
-- Luettu content/fi, en ja fi-easy -tekstit kokonaan sekä katselmointipaketin yhteenvedot ja kontekstikohtaiset arvoalueet.
-- kolme varianttia (ek-ms, ek-t, ek-kmh), murtolauseke `\dfrac{ {{v}} }{3{,}6}`, `\left(\right)^2`, `\tfrac12`: esitys johdonmukainen, tilanne ennen kysymystä; kontekstien arvoalueet uskottavia.
+- Delta: aiemmat Blocking-kohdat varmistettu grepillä fi/en/fi-easy-teksteistä (ei jäljellä `järkevä?.`, `wateissa`, vanhoja virhelauseita). Muutetut tekstialueet luettu; uusia ongelmia ei. Sivua ei ole rakennettu (46.9), joten ei renderöintiä.
 - Hash alussa ja lopussa sama.
