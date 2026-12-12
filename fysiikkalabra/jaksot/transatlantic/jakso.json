@@ -59,11 +59,16 @@
           ]
         },
         {
-          "type": "teksti",
+          "type": "lista",
           "id": "details",
-          "title": "Course details",
-          "text": [
-            "The start date, credits, assessment, English level and enrolment are to be confirmed."
+          "title": "Course facts",
+          "lead": "Some facts are not decided yet. This page has no enrolment form and promises nothing that is not written here.",
+          "items": [
+            "Credits: to be confirmed.",
+            "Start date: to be confirmed.",
+            "Enrolment: to be confirmed. Your teacher tells you how to join when it is decided.",
+            "Assessment: participation and output (to be confirmed).",
+            "English level: upper secondary reading level."
           ]
         },
         {
