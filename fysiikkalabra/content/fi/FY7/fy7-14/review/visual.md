@@ -1,9 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: bcc465e70eb033bf
+CONTENT-HASH: 524d6999b1b935e7
+
 ## Blocking
 
 ## Polish
-
+- [Minor] film figures (Ennuste and exercise 14-6) — the n labels run to the frame's right border and the lambda/2 circles cross the left border; add a few units of margin.
 
 ## Checked
-batch delta review, round 2: rendered the lesson at 390 px, opened every Pysähdy ja mieti answer and looked at the captures (label, question, answer, chain rows inside the aside, no katex-error, no horizontal overflow, aside width 358 px); ran check_layout.py at 360 px (fi, en, fi-easy) and fy7-1 also at 390 px: OK; read the diff for notation (decimal comma, units upright, `\cdot`, colon division) and Finnish wording. Old content not judged (scope note 2026-11-20); no Vanhan sisällön löydökset.
+- batch delta review: the new picture-option figures of the page opened at 360 and 768 px (own captures of every fieldset.choice.figures, stages opened), no horizontal overflow; the rest of the diff (text, numbers) not opened separately. Rebuilt after the hash changed (524d6999b1b935e7).
