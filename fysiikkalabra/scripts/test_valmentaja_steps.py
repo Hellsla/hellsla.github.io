@@ -104,7 +104,7 @@ with sync_playwright() as p:
         expect(f"a log that cannot be read ({bad[:8]}…): no row, the log stays as it is", t.locator(".hardstep").count() == 0 and t.evaluate(f"localStorage.getItem('{KEY}')") == bad)
         c4.close()
     # the coach page
-    CP = BASE + "FY9-valmentaja.html"
+    CP = BASE + "FY9-valmentaja.html#osaaminen"   # the views of the Osaaminen tab (78.2)
     c5 = b.new_context(viewport={"width": 1280, "height": 900}); t = c5.new_page(); e5 = []; t.on("pageerror", lambda e: e5.append(str(e))); t.goto(CP)
     expect("with no data neither box shows", t.locator("#coach-steps").is_hidden() and t.locator("#coach-mistakes").is_hidden())
     index = t.evaluate("JSON.parse(document.getElementById('fy9-index').textContent)")
@@ -127,7 +127,7 @@ with sync_playwright() as p:
     for w in (360, 1280):
         t.set_viewport_size({"width": w, "height": 900})
         expect(f"at {w} px the boxes do not overflow and the links are 40 px or more", t.evaluate("document.documentElement.scrollWidth <= window.innerWidth") and t.evaluate("[...document.querySelectorAll('#coach-steps a, #coach-mistakes a')].every(a => a.getBoundingClientRect().height >= 40)"))
-    t.once("dialog", lambda dlg: dlg.accept()); t.locator(".coach-clear").click(); t.wait_for_timeout(300)
+    t.evaluate("location.hash = 'asetukset'"); t.once("dialog", lambda dlg: dlg.accept()); t.locator(".coach-clear").click(); t.wait_for_timeout(300)
     expect("Tyhjennä removes the steps with the log", t.evaluate(STORE) is None and t.locator("#coach-steps").is_hidden() and t.locator("#coach-mistakes").is_hidden())
     expect("no script error on the coach page", not e5, e5)
     # golden cases of the pure functions

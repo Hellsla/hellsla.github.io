@@ -1,6 +1,6 @@
 """FY9 course page, the way in (work queue 33.1; templates/valmentaja.js, scripts/valmentaja.py row_html, local_courses.head).
 Usage: python scripts/test_fy9_start.py [site|preview]
-First visit: one main button "Tee lähtötasotesti" to the diagnostic, three other routes, the description behind a closed "Tietoa opintojaksosta",
+First visit: one main button "Tee lähtötasotesti" to the diagnostic, one row of four quiet links (78.2), the description behind a closed "Tietoa opintojaksosta",
   at 360 and 1280 px the main button inside the first screen and no overflow. A returning student: "Jatka kertausta" to the coach's next task
   with its name. An exam in progress: "Jatka kertausta" to that exam. Keyboard: Tab reaches the main button first, Enter follows it.
 Languages fi, en, fi-easy. Exit status 1 on any failure."""
@@ -41,22 +41,18 @@ with sync_playwright() as pw:
             main = p.locator("#fy9-main")
             expect(f"{tag}: first visit: the main button is the diagnostic, in the first screen", main.inner_text().strip() == T["start"] and main.get_attribute("href").endswith("fy9-koe.html#testi-ohje")
                    and main.bounding_box()["y"] + main.bounding_box()["height"] <= h, (main.inner_text(), main.bounding_box()))
-            routes = p.locator(".fy9-routes a")
             TC = json.loads((ROOT / "lang" / f"{lang}.json").read_text())
-            expect(f"{tag}: five other buttons with the approved names (68.1: six buttons in all)", routes.all_inner_texts() == [T["route_topic"], T["route_yo"], T["route_mini"], TC["cards"]["app_title"], TC["mixer"]["title"]] and
-                   [x.get_attribute("href") for x in routes.all()][:2] == ["#chapters", "yo-sekoitin.html"], routes.all_inner_texts())
             links = p.locator(".fy9-links a")
-            expect(f"{tag}: the coach and the plan are links on a row of their own, the word coach once", links.all_inner_texts() == [T["title"], T["plan"]]
-                   and [x.get_attribute("href") for x in links.all()] == ["FY9-valmentaja.html", "FY9-valmentaja.html#coach-path"] and p.locator("#fy9-start").inner_text().count(T["title"]) == 1)
-            if w == 1280:
-                ys = [round(x.bounding_box()["y"]) for x in [main] + routes.all()]
-                expect(f"{tag}: the six buttons stand on two rows of three", len(set(ys)) == 2 and ys[:3] == [ys[0]] * 3 and ys[3:] == [ys[3]] * 3, ys)
+            expect(f"{tag}: one quiet row of four links (78.2): the coach, the task mixer, the minikokeet, the concept cards; no separate plan, topic or second yo route",
+                   links.all_inner_texts() == [T["title"], TC["mixer"]["title"], T["route_mini"], TC["cards"]["app_title"]]
+                   and [x.get_attribute("href") for x in links.all()][:3] == ["FY9-valmentaja.html", "yo-sekoitin.html", "FY9-valmentaja.html#coach-mini"]
+                   and p.locator("#fy9-start").inner_text().count(T["title"]) == 1 and p.locator("#fy9-start .fy9-routes, #fy9-start .fy9-buttons").count() == 0, links.all_inner_texts())
             expect(f"{tag}: the course description is behind a closed '{T['about']}' and after the button", p.locator("details.fy9-about > summary").inner_text().strip() == T["about"]
                    and not p.evaluate("document.querySelector('.fy9-about').open") and not p.locator(".local-desc").is_visible()
                    and p.evaluate("document.getElementById('fy9-main').compareDocumentPosition(document.querySelector('.fy9-about')) & Node.DOCUMENT_POSITION_FOLLOWING") > 0)
             expect(f"{tag}: the line under the button is hidden on a first visit and nothing failed", not p.locator("#fy9-coach-row").is_visible() and not errs, errs)
             expect(f"{tag}: no horizontal overflow, buttons at least 44 px", p.evaluate("document.scrollingElement.scrollWidth - innerWidth") <= 1
-                   and all(x["height"] >= 44 for x in [e.bounding_box() for e in [main] + routes.all() + links.all()]))
+                   and all(x["height"] >= 44 for x in [e.bounding_box() for e in [main] + links.all()]))
             p.locator("details.fy9-about > summary").click()
             expect(f"{tag}: the box opens and shows the description", p.locator(".local-desc").is_visible())
             if w == 1280:   # keyboard
@@ -81,7 +77,7 @@ with sync_playwright() as pw:
                 p.evaluate("(k) => localStorage.setItem(k, JSON.stringify({v: 1, exams: {'m30-osa1-1': {state: 'run'}}}))", EXAM)
                 p.goto(BASE + pre + "FY9.html")
                 expect(f"{tag}: an exam in progress: '{T['resume']}' leads to that exam", p.locator("#fy9-main").get_attribute("href") == "fy9-minikoe-m30-osa1-1.html", p.locator("#fy9-main").get_attribute("href"))
-                p.locator(".fy9-routes a").nth(2).click()
+                p.locator(".fy9-links a").nth(2).click()
                 p.wait_for_url(re.compile(r"FY9-valmentaja\.html")); p.wait_for_function("() => { const m = document.getElementById('coach-mini'); return m && m.open && m.querySelectorAll('.coach-min').length > 0; }")   # the click navigates: wait for the page and its list
                 expect(f"{tag}: Tee minikoe opens the exam choice, open, with a 30 and a 60 minute set", "FY9-valmentaja.html" in p.url and p.evaluate("document.getElementById('coach-mini').open")
                        and p.locator("#coach-mini .coach-min").filter(has_text=re.compile(r"^30")).count() > 0 and p.locator("#coach-mini .coach-min").filter(has_text=re.compile(r"^60")).count() > 0)

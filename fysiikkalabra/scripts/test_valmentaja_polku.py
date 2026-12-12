@@ -8,8 +8,9 @@ Golden cases (window.flCoach.path and trainDays, pure, on a small fixed index; a
   only revisions and minikokeet; the same with a goal and with courses ticked
   a missed day piles nothing up: the path moves; a revisit that is due goes first; the end of the path
   the key: written, read, changed, removed; a damaged or a foreign one is ignored
-The page (fi, en, fi-easy): the box, the three choices, the days of the week as a list, change and delete, Tyhjennä, the row on the course
-  page, no request, no overflow and every control 40 px or more at 360 and 1280 px, blocked storage
+The page (fi, en, fi-easy; 78.2): the Lukusuunnitelma view of the tabbed coach page: the defaults on one line and Luo suunnitelma, the choices behind Muuta and
+  Muokkaa, today and the next days, the day's practice one task after another, delete asked first, Tyhjennä in the settings, the row on the course page,
+  no request, no overflow and every control 40 px or more at 360 and 1280 px, blocked storage
 Exit status 1 on any failure."""
 import functools, http.server, json, pathlib, re, sys, threading
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -179,96 +180,112 @@ with sync_playwright() as pw:
         localStorage.removeItem(f.PATH_KEY); out.push(String(f.writePath({ v: 1, start: '2026-11-24', days: 14, per: 9, min: 40 })), String(localStorage.getItem(f.PATH_KEY))); return out.join('|'); }""") == "null|null|null|null|null|null|false|null")
     ctx.close()
 
-    # ---- the pages ----
+    # ---- the pages (work queue 78.2: the Lukusuunnitelma view of the tabbed coach page) ----
     for lang in ("fi", "en", "fi-easy"):
         base = BASE + ("" if lang == "fi" else lang + "/")
         d = SITE / ("" if lang == "fi" else lang)
         if not (d / "FY9-valmentaja.html").is_file(): expect(f"{lang}: the coach page is built", False); continue
         for w, h in ((360, 800), (1280, 900)):
             c = b.new_context(viewport={"width": w, "height": h}, timezone_id="Europe/Helsinki"); p = c.new_page()
+            dismissed = []; p.on("dialog", lambda dlg: (dismissed.append(dlg.message), dlg.accept()))
             reqs = []; p.on("request", lambda r: reqs.append(r.url))
-            p.goto(base + "FY9-valmentaja.html")
+            p.goto(base + "FY9-valmentaja.html#lukusuunnitelma"); tag = f"{lang} {w}px"
             T = p.evaluate("() => JSON.parse(document.getElementById('fy9-coach').dataset.t)")
-            idx = p.evaluate("() => JSON.parse(document.getElementById('fy9-index').textContent)")
-            expect(f"{lang} {w}px: the revision path is there, closed, with the three choices and no path yet (nothing saved)", p.locator("#coach-path").is_visible() and not p.locator("#coach-path").evaluate("e => e.open") and p.locator("#coach-path > summary").inner_text() == T["path_h"] and p.evaluate("(k) => localStorage.getItem(k)", PKEY) is None)
-            p.locator("#coach-path > summary").click()
-            expect(f"{lang} {w}px: the date of the exam is hidden until the exam day is the choice, then it is there", not p.locator("#coach-path input[type=date]").is_visible() and (p.locator("#coach-path input[name=path-len][value=exam]").check() or True) and p.locator("#coach-path input[type=date]").is_visible() and (p.locator("#coach-path input[name=path-len][value='14']").check() or True) and not p.locator("#coach-path input[type=date]").is_visible())
-            expect(f"{lang} {w}px: the choices: 14, 28 days or an exam day; 3 to 7 days a week; 20, 40 or 60 minutes; one save button, no delete button before a path", p.locator("#coach-path input[name=path-len]").count() == 3 and p.locator("#coach-path input[name=path-per]").count() == 5 and p.locator("#coach-path input[name=path-min]").count() == 3 and p.locator(".coach-save").count() == 1 and p.locator(".coach-pathdel").count() == 0 and p.locator(".coach-pathdays").count() == 0)
-            small = p.evaluate("() => [...document.querySelectorAll('#coach-path label, #coach-path button, #coach-path input[type=date], #coach-path summary')].filter((e) => e.checkVisibility() && e.getBoundingClientRect().height < 40).length")
-            expect(f"{lang} {w}px: every control of the path is 40 px or higher", small == 0, small)
-            p.locator("#coach-path label", has_text=T["path_28"]).click()
-            p.locator("#coach-path input[name=path-per][value='4']").check(); p.locator("#coach-path input[name=path-min][value='40']").check()
-            p.locator(".coach-save").click()
+            panel = p.locator("#coach-path")
+            expect(f"{tag}: the address #lukusuunnitelma opens the plan view; the other two views are hidden", panel.is_visible() and p.locator("#coach-tab-plan").get_attribute("aria-selected") == "true"
+                   and not p.locator("#coach-p-train").is_visible() and not p.locator("#coach-p-know").is_visible())
+            expect(f"{tag}: no plan yet: the defaults on one line, one button to make it, the choices hidden behind '{T['path_change']}' and nothing saved",
+                   panel.locator(".coach-pathsum").inner_text() == T["path_sum"].format(days=14, per=5, min=40) and panel.locator(".coach-create").inner_text() == T["path_create"]
+                   and panel.locator("form").count() == 0 and panel.locator(".coach-pathedit").inner_text() == T["path_change"] and p.evaluate("(k) => localStorage.getItem(k)", PKEY) is None)
+            panel.locator(".coach-pathedit").click()
+            expect(f"{tag}: Muuta shows the three choices (14, 28 days or an exam day; 3 to 7 days a week; 20, 40 or 60 minutes), the exam date only when chosen", panel.locator("input[name=path-len]").count() == 3
+                   and panel.locator("input[name=path-per]").count() == 5 and panel.locator("input[name=path-min]").count() == 3 and not panel.locator("input[type=date]").is_visible()
+                   and panel.locator(".coach-pathdel").count() == 0)
+            small = p.evaluate("() => [...document.querySelectorAll('#coach-path label, #coach-path button, #coach-path input[type=date], #coach-path a')].filter((e) => e.checkVisibility() && e.getBoundingClientRect().height < 40).length")
+            expect(f"{tag}: every control of the plan view is 40 px or higher", small == 0, small)
+            panel.locator(".coach-create").click()
             saved = json.loads(p.evaluate("(k) => localStorage.getItem(k)", PKEY))
-            expect(f"{lang} {w}px: saving writes the one key on this device (28 days, 4 a week, 40 minutes, from today) and nothing else is written", saved["days"] == 28 and saved["per"] == 4 and saved["min"] == 40 and saved["exam"] is None and re.fullmatch(r"\d{4}-\d\d-\d\d", saved["start"]) and p.evaluate("() => Object.keys(localStorage).filter((k) => k.startsWith('ruukkilabra:')).sort().join()") == PKEY, saved)
-            lis = p.locator(".coach-pathday")
-            n = lis.count()
-            expect(f"{lang} {w}px: the days of this week are a list, with the date, the minutes, tasks with a link, the chapter and the minutes; today is marked", 1 <= n <= 4 and all(lis.nth(i).locator(".coach-pathitems a").count() >= 1 and lis.nth(i).locator("summary").inner_text() for i in range(n)) and p.locator(".coach-today").count() <= 1 and (p.locator(".coach-today").count() == 0 or p.locator(".coach-today").inner_text() == T["path_today"]), n)
-            hrefs = [lis.nth(i).locator(".coach-pathitems a").nth(j).get_attribute("href") for i in range(n) for j in range(lis.nth(i).locator(".coach-pathitems a").count())]
-            expect(f"{lang} {w}px: every task of the path exists on its page", all(f'id="{h.split("#")[1]}"' in (d / h.split("#")[0]).read_text(errors="ignore") for h in hrefs if "#" in h and "minikoe" not in h) and hrefs, hrefs[:4])
-            mins = [int(re.search(r"\d+", lis.nth(i).locator("summary .coach-min").inner_text()).group()) for i in range(n)]
-            expect(f"{lang} {w}px: no day is over the 40 minutes chosen", all(m <= 40 for m in mins), mins)
-            opn = p.evaluate("() => [...document.querySelectorAll('.coach-pathday details')].map((x) => [x.open, !!x.closest('.coach-pathday').querySelector('.coach-today')])")
-            expect(f"{lang} {w}px: only today's day is open, the others are one summary line (date, minutes, chapters)", all(o == t for o, t in opn) and (len(opn) < 2 or not all(o for o, _ in opn)) and all(lis.nth(i).locator("summary .coach-min").count() == 1 for i in range(n)), opn)
-            grp = p.evaluate("() => [...document.querySelectorAll('.coach-pathgroup')].map((g) => [g.querySelectorAll(':scope > .coach-where').length, g.querySelectorAll('.coach-pathtasks a').length, g.querySelectorAll('.coach-pathtasks .coach-where').length])")
-            expect(f"{lang} {w}px: the tasks of a day are grouped under one chapter line, which is not repeated under every link", grp and all(g[2] == 0 and g[0] <= 1 for g in grp), grp[:3])
-            allb = p.locator(".coach-pathall")
-            expect(f"{lang} {w}px: the whole-path button is a button with aria-expanded and opens every day, then closes back", allb.count() == 1 and allb.get_attribute("aria-expanded") == "false" and allb.inner_text() == T["path_all"], None)
-            allb.click()
-            expect(f"{lang} {w}px: after it every day is open, its text changes and aria-expanded is true", allb.get_attribute("aria-expanded") == "true" and allb.inner_text() == T["path_one"] and p.evaluate("() => [...document.querySelectorAll('.coach-pathday details')].every((x) => x.open)") and p.locator(".coach-pathday").count() >= n, None)
-            from collections import defaultdict
-            by = defaultdict(set)
-            for t in idx["tasks"]: by[t["title"]].add(t["unit"])
-            bare = [t for t in p.locator(".coach-pathtasks a").all_inner_texts() if len(by.get(t, ())) >= 3]
-            expect(f"{lang} {w}px: a title the same in three chapters or more (1. Käsite) never stands bare, the chapter's name is in front of it", not bare, bare[:3])
-            allb.click()
-            expect(f"{lang} {w}px: pressed again it goes back to this week with only today open", p.locator(".coach-pathday").count() == n and allb.get_attribute("aria-expanded") == "false", None)
-            tid = p.evaluate("() => { const a = document.querySelector('.coach-pathday details[open] .coach-pathtasks a'); return a ? a.getAttribute('href') : null; }")
-            if tid and tid.split('#')[0].startswith('fy9-') and '#' in tid:
-                key = tid.split('#')[0][:-5] + '#' + tid.split('#')[1]
-                keys = [t["id"] for t in idx["tasks"] if t["href"] == tid]
-                p.evaluate("([k, id]) => { localStorage.setItem(k, JSON.stringify({v: 1, log: [[new Date().toISOString(), id, 'a', 'ok', 0, 0, null, 'p']]})); }", [KEY, keys[0]])
-                p.reload(); p.locator("#coach-path > summary").click()
-                expect(f"{lang} {w}px: a task the existing log holds for today is marked done (the log is read, nothing new is stored)", p.locator(".coach-done").count() >= 1 and p.locator(".coach-done").first.inner_text() == T["path_done"] and p.evaluate("() => Object.keys(localStorage).filter((k) => k.startsWith('ruukkilabra:')).sort().join()") == PKEY + "," + KEY, p.locator(".coach-done").count())
-            expect(f"{lang} {w}px: the page says the path stays on this device and sends nothing", T["path_note"] in p.locator("#coach-path").inner_text() and "%" not in p.locator("#coach-path").inner_text())
-            over = p.evaluate("() => document.scrollingElement.scrollWidth - document.scrollingElement.clientWidth")
-            small = p.evaluate("() => [...document.querySelectorAll('main a, main button, main summary')].filter((e) => e.checkVisibility() && e.getBoundingClientRect().height < 40 && !e.closest('p') && !e.closest('td')).map((e) => e.textContent.trim().slice(0, 30))")
-            expect(f"{lang} {w}px: no horizontal overflow and every control 40 px or more with a path on the page", over <= 1 and not small, (over, small))
-            if lang == "fi": p.screenshot(path=f"/tmp/polku-{w}.png", full_page=True)
-            p.reload(); p.locator("#coach-path > summary").click()
-            expect(f"{lang} {w}px: the path comes back after a reload with its choices filled in, and the delete button is there", p.locator("#coach-path input[name=path-len]:checked").get_attribute("value") == "28" and p.locator("#coach-path input[name=path-per]:checked").get_attribute("value") == "4" and p.locator(".coach-pathdel").count() == 1)
-            p.locator("#coach-path input[name=path-min][value='20']").check(); p.locator(".coach-save").click()
+            expect(f"{tag}: Luo suunnitelma writes the one key with the defaults (14 days, 5 a week, 40 minutes, from today) and nothing else is written", saved["days"] == 14 and saved["per"] == 5 and saved["min"] == 40 and saved["exam"] is None
+                   and re.fullmatch(r"\d{4}-\d\d-\d\d", saved["start"]) and p.evaluate("(k) => localStorage.getItem(k)", KEY) is None)
+            expect(f"{tag}: with a plan the settings are hidden (no form), today's tasks are there, one main button and the edit button", panel.locator("form").count() == 0 and panel.locator(".coach-pathtoday").count() == 1
+                   and panel.locator(".coach-pathtasks a").count() >= 1 and panel.locator(".coach-daygo").inner_text() == T["day_go"] and panel.locator(".coach-pathedit").inner_text() == T["path_edit"])
+            expect(f"{tag}: the next days are compact rows (date, minutes, chapters), no box inside the view, no day over the 40 minutes", panel.locator(".coach-pathrow").count() >= 1 and panel.locator("details").count() == 0
+                   and all(int(re.search(r"\d+", m).group()) <= 40 for m in panel.locator(".coach-pathrow .coach-min").all_inner_texts()))
+            expect(f"{tag}: the plan view has one dominant button", panel.locator("a.coach-go, button.coach-go").count() == 1)
+            allb = panel.locator(".coach-pathall")
+            if allb.count():
+                allb.click()
+                expect(f"{tag}: the whole plan opens every day as a box of its tasks, and closes back", panel.locator(".coach-pathday details").count() >= 2 and allb.get_attribute("aria-expanded") == "true" and allb.inner_text() == T["path_one"], None)
+                allb.click()
+                expect(f"{tag}: pressed again it is the compact list", panel.locator("details").count() == 0 and allb.get_attribute("aria-expanded") == "false")
+            href = panel.locator(".coach-daygo").get_attribute("href")
+            expect(f"{tag}: the day's button leads to the first task with the rest of the day in the address (nothing stored)", "?pv=" in href and "&pk=1&pm=" in href, href)
+            # the line on the Harjoittele view
+            p.locator("#coach-tab-train").click()
+            expect(f"{tag}: the Harjoittele view has one line about today that leads to the plan", p.locator("#coach-todayrow a").is_visible() and p.locator("#coach-todayrow a").get_attribute("href") == "#lukusuunnitelma", None)
+            p.locator("#coach-todayrow a").click(); p.wait_for_function("() => document.getElementById('coach-tab-plan').getAttribute('aria-selected') === 'true'")
+            expect(f"{tag}: that link opens the plan view", p.locator("#coach-path").is_visible() and p.locator("#coach-tab-plan").get_attribute("aria-selected") == "true")
+            # Muokkaa: change, keep the start, exam day
+            panel.locator(".coach-pathedit").click()
+            expect(f"{tag}: Muokkaa shows the choices filled in, with the delete button", panel.locator("input[name=path-len]:checked").get_attribute("value") == "14" and panel.locator(".coach-pathdel").count() == 1)
+            panel.locator("input[name=path-min][value='20']").check(); panel.locator(".coach-save").click()
             s2 = json.loads(p.evaluate("(k) => localStorage.getItem(k)", PKEY))
-            expect(f"{lang} {w}px: changing the minutes keeps the start; the path is changed, not made again", s2["min"] == 20 and s2["start"] == saved["start"] and s2["days"] == 28)
-            p.locator("#coach-path input[name=path-len][value=exam]").check()
-            p.locator(".coach-save").click()
-            expect(f"{lang} {w}px: an exam day with no date is not saved", json.loads(p.evaluate("(k) => localStorage.getItem(k)", PKEY))["days"] == 28)
-            p.locator("#coach-path input[type=date]").fill(p.evaluate("() => { const e = document.querySelector('#coach-path input[type=date]'); return e.min; }"))
-            p.locator(".coach-save").click()
+            expect(f"{tag}: changing the minutes keeps the start; the plan is changed, not made again, and the choices close", s2["min"] == 20 and s2["start"] == saved["start"] and panel.locator("form").count() == 0)
+            panel.locator(".coach-pathedit").click(); panel.locator("input[name=path-len][value=exam]").check(); panel.locator(".coach-save").click()
+            expect(f"{tag}: an exam day with no date is not saved", json.loads(p.evaluate("(k) => localStorage.getItem(k)", PKEY))["days"] == 14)
+            panel.locator("input[type=date]").fill(p.evaluate("() => document.querySelector('#coach-path input[type=date]').min")); panel.locator(".coach-save").click()
             s3 = json.loads(p.evaluate("(k) => localStorage.getItem(k)", PKEY))
-            expect(f"{lang} {w}px: an exam day 7 days ahead is saved, and the path has no 14 or 28 any more", s3["exam"] and s3["days"] is None and s3["start"] != "")
-            # the row on the course page uses the day of the path
-            log = [row("2026-11-10", t["id"]) for t in idx["tasks"][:3]]
+            expect(f"{tag}: an exam day 7 days ahead is saved, and the plan has no 14 or 28 any more", s3["exam"] and s3["days"] is None)
+            # the day's practice: one task after another, nothing stored
+            panel.locator(".coach-pathedit").click(); panel.locator("input[name=path-len][value='14']").check(); panel.locator(".coach-save").click()
+            expect(f"{tag}: back to 14 days", json.loads(p.evaluate("(k) => localStorage.getItem(k)", PKEY))["days"] == 14)
+            mine = "() => JSON.stringify(Object.entries(localStorage).filter(([k]) => /fy9-(polku|tavoite|valmentaja)/.test(k)))"   # the coach's own keys; a lesson page keeps its own progress
+            before = p.evaluate(mine)
+            seen = 0
+            p.locator("#coach-path .coach-daygo").click(); p.wait_for_load_state()
+            pm = int(re.search(r"pm=(\d+)", p.url).group(1))
+            ok = True
+            while True:
+                seen += 1
+                bar = p.locator(".coach-daybar")
+                if not bar.count(): ok = False; break
+                nxt = bar.locator("a").get_attribute("href")
+                if "pv=" not in nxt: break
+                with p.expect_navigation(): bar.locator("a").click()
+                if seen > pm + 2: ok = False; break
+            expect(f"{tag}: Aloita päivän harjoittelu goes through the day's {pm} tasks one after another by the 'Seuraava tehtävä' link, and at the end only one link back to the coach",
+                   ok and seen == pm and p.locator(".coach-daybar a").get_attribute("href") == "FY9-valmentaja.html#lukusuunnitelma" and p.locator(".coach-daybar a").inner_text() == T["go"], (seen, pm, p.url))
+            expect(f"{tag}: nothing was stored by walking the day", p.evaluate(mine) == before)
+            # the row on the course page uses the day of the plan
+            p.goto(base + "FY9.html")
+            log = [row("2026-11-10", t["id"]) for t in p.evaluate("() => JSON.parse(document.getElementById('fy9-index').textContent).tasks")[:3]]
             p.evaluate("([k, d]) => localStorage.setItem(k, JSON.stringify(d))", [KEY, {"v": 1, "log": log}])
             p.goto(base + "FY9.html")
-            expect(f"{lang} {w}px: the course page row follows the path's day (tasks and minutes) when today is a practice day", p.locator("#fy9-coach-row").is_visible() and re.search(r"\d", p.locator("#fy9-coach-row").inner_text()), p.locator("#fy9-coach-row").inner_text())
-            p.goto(base + "FY9-valmentaja.html"); p.locator("#coach-path > summary").click()
-            p.locator(".coach-pathdel").click()
-            expect(f"{lang} {w}px: Poista polku removes the path at once and nothing else of the coach", p.evaluate("(k) => localStorage.getItem(k)", PKEY) is None and p.evaluate("(k) => localStorage.getItem(k) !== null", KEY) and p.locator(".coach-pathdays").count() == 0)
-            expect(f"{lang} {w}px: the page makes no request but to itself", all(u.startswith(BASE) for u in reqs), [u for u in reqs if not u.startswith(BASE)])
+            expect(f"{tag}: the course page row follows the plan's day (tasks and minutes) and links to the plan view", p.locator("#fy9-coach-row").is_visible() and re.search(r"\d", p.locator("#fy9-coach-row").inner_text())
+                   and p.locator(".fy9-next-day").get_attribute("href").endswith("FY9-valmentaja.html#lukusuunnitelma"), p.locator("#fy9-coach-row").inner_text())
+            # delete is asked first
+            p.goto(base + "FY9-valmentaja.html#lukusuunnitelma");
+            panel = p.locator("#coach-path"); panel.locator(".coach-pathedit").click()
+            dismissed.clear()
+            panel.locator(".coach-pathdel").click()
+            expect(f"{tag}: Poista suunnitelma asks first ({len(dismissed)} dialog) and then removes the plan and nothing else of the coach", len(dismissed) == 1 and p.evaluate("(k) => localStorage.getItem(k)", PKEY) is None
+                   and p.evaluate("(k) => localStorage.getItem(k) !== null", KEY) and panel.locator(".coach-create").count() == 1)
+            over = p.evaluate("() => document.scrollingElement.scrollWidth - document.scrollingElement.clientWidth")
+            expect(f"{tag}: no horizontal overflow", over <= 1, over)
+            expect(f"{tag}: the pages make no request but to themselves", all(u.startswith(BASE) for u in reqs), [u for u in reqs if not u.startswith(BASE)])
             c.close()
-        # Tyhjennä removes the path too
-        c = b.new_context(timezone_id="Europe/Helsinki"); p = c.new_page(); p.on("dialog", lambda dlg: dlg.accept()); p.goto(base + "FY9-valmentaja.html")
+        # Tyhjennä (now in the settings view) removes the plan too
+        c = b.new_context(timezone_id="Europe/Helsinki"); p = c.new_page(); p.on("dialog", lambda dlg: dlg.accept()); p.goto(base + "FY9-valmentaja.html#asetukset")
         p.evaluate("([k, v]) => localStorage.setItem(k, v)", [PKEY, json.dumps(P())])
         p.reload()
         with p.expect_navigation(): p.locator(".coach-clear").click()
-        expect(f"{lang}: Tyhjennä removes the path with the rest of the coach's data", p.evaluate("(k) => localStorage.getItem(k)", PKEY) is None)
+        expect(f"{lang}: Tyhjennä (in the settings) removes the plan with the rest of the coach's data", p.evaluate("(k) => localStorage.getItem(k)", PKEY) is None)
         c.close()
     # blocked storage
     c = b.new_context(); c.add_init_script("Object.defineProperty(window, 'localStorage', { get() { throw new Error('blocked'); } });")
-    p = c.new_page(); errs = []; p.on("pageerror", lambda e: errs.append(str(e))); p.goto(BASE + "FY9-valmentaja.html")
-    p.locator("#coach-path > summary").click(); p.locator(".coach-save").click()
-    expect("blocked storage: the path box works without an error, says it cannot save, and shows no path", not errs and p.locator("#coach-path .notice:visible").count() == 1 and p.locator(".coach-pathdays").count() == 0, errs)
+    p = c.new_page(); errs = []; p.on("pageerror", lambda e: errs.append(str(e))); p.goto(BASE + "FY9-valmentaja.html#lukusuunnitelma")
+    p.locator(".coach-create").click()
+    expect("blocked storage: the plan view works without an error, says it cannot save, and shows no plan", not errs and p.locator("#coach-path .notice:visible").count() == 1 and p.locator(".coach-pathrow").count() == 0, errs)
     c.close()
     b.close()
 print("FAILED" if fails else "all ok")
