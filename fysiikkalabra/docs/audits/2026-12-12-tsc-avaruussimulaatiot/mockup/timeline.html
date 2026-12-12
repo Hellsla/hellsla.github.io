@@ -1,0 +1,64 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Mockup A: animated space timeline</title><link rel=stylesheet href=mock.css>
+<style>
+.top{padding-bottom:26px!important;position:sticky;top:0;z-index:5;background:var(--navy);color:#fff;border-radius:14px;padding:10px 12px;display:grid;grid-template-columns:auto 1fr;gap:6px 14px;align-items:center}
+.year{font:800 44px/1 system-ui;font-variant-numeric:tabular-nums;color:var(--pink)}
+.era{font-size:14px;opacity:.9}
+.top .btn{background:var(--pink);border-color:var(--pink);color:var(--navy)}
+.top .btn.ghost{background:transparent;color:#fff;border-color:#fff}
+.bar{grid-column:1/-1;margin-bottom:18px;position:relative;height:30px;border-radius:8px;background:linear-gradient(90deg,#1b2f78 0 20%,#233a8c 20% 45%,#2b479f 45% 75%,#3555b3 75%)}
+.bar b{position:absolute;top:8px;width:4px;height:14px;border-radius:2px;background:#fff;opacity:.8}
+.bar u{position:absolute;top:-3px;bottom:-3px;width:3px;background:var(--pink);left:46%;box-shadow:0 0 0 2px var(--navy)}
+.bar span{position:absolute;bottom:-18px;font-size:11px;color:#c9d3f5}
+.layout{display:grid;gap:14px;margin-top:26px}
+.tl{position:relative;padding-left:20px;margin:0;list-style:none}
+.tl:before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:3px;background:var(--navy)}
+.ev{position:relative;margin:0 0 12px}.ev:before{content:"";position:absolute;left:-20px;top:14px;width:13px;height:13px;border-radius:50%;background:var(--pink);border:3px solid var(--navy)}
+.ev.done:before{background:var(--navy)}.ev.future{opacity:.38}.ev.future:before{background:#fff}
+.ev.now{outline:3px solid var(--pink);outline-offset:2px}
+.evc{display:grid;grid-template-columns:96px 1fr;gap:10px}.evc .ph{height:76px;border-radius:10px;background:linear-gradient(160deg,#0a1230,#27408f);position:relative;overflow:hidden}
+.ev .y{font:800 15px system-ui;color:var(--navy)}.ev .t{font-weight:700}.ev .tags{margin-top:4px;display:flex;gap:6px;flex-wrap:wrap}
+.pill{font-size:12px;font-weight:700;padding:1px 8px;border-radius:999px;border:1.5px solid}
+.p-moon{color:#6b5a00;border-color:#d9b800;background:#fff8d6}.p-rob{color:#0b5b64;border-color:#2c9aa6;background:#e2f5f7}.p-stn{color:#4b2d8a;border-color:#8b6fd0;background:#efe9fb}.p-co{color:#8a2a52;border-color:#e07aa5;background:#fde4ee}.p-tel{color:#1f5a2c;border-color:#5bae6c;background:#e5f5e8}
+.side .card{margin-bottom:12px}
+.legend{display:flex;gap:6px;flex-wrap:wrap}
+@media(min-width:900px){.layout{grid-template-columns:300px 1fr}.side{position:sticky;top:130px;align-self:start}.top{grid-template-columns:auto auto 1fr auto;}.top .bar{grid-column:1/-1}}
+@media(max-width:480px){.top{grid-template-columns:1fr}.top .row{justify-content:flex-start!important}.evc{grid-template-columns:76px 1fr}.year{font-size:36px}.chips{display:flex;flex-wrap:wrap;gap:6px}}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+svg{display:block}
+</style>
+<div class=wrap>
+<span class=tag>Mockup A · replaces the 7-event list in lesson 1</span>
+<h1>Space exploration timeline</h1>
+<div class=mock-note>Illustration of the idea only. Events, dates and photo credits are final-checked in the build phase; the pictures here are placeholders (photos: NASA/ESA, credited per picture; drawings: ours).</div>
+
+<div class=top>
+  <div class=year aria-live=off>1969</div>
+  <div><div class=era><b>Era:</b> The Moon race · 1957–1975</div><div class=era>12 of 26 events reached</div></div>
+  <div class=row style="justify-content:flex-end"><button class=btn>▶ Play</button><button class="btn ghost">Slow · <b>Normal</b> · Fast</button></div>
+  <div class=bar aria-hidden=true>
+   <b style=left:3%></b><b style=left:8%></b><b style=left:13%></b><b style=left:17%></b><b style=left:22%></b><b style=left:27%></b><b style=left:35%></b><b style=left:42%></b><b style=left:50%></b><b style=left:60%></b><b style=left:72%></b><b style=left:80%></b><b style=left:90%></b><b style=left:96%></b>
+   <u></u><span style=left:0>1957</span><span style=left:46%>1969</span><span style=left:90%>2026</span>
+  </div>
+</div>
+
+<div class=layout>
+ <div class=side>
+  <div class=card><h2>Show</h2>
+   <div class=chips><span class="chip on"><i style=background:#d9b800></i>The Moon</span><span class="chip on"><i style=background:#2c9aa6></i>Robots</span><span class="chip on"><i style=background:#8b6fd0></i>Stations</span><span class="chip"><i style=background:#5bae6c></i>Telescopes</span><span class="chip on"><i style=background:#e07aa5></i>Companies</span></div>
+   <p class=small style="margin:.6rem 0 0">Filters work without the clock. With no JavaScript every event is listed in order.</p></div>
+  <div class=card><h2>Distance record</h2>
+   <svg viewBox="0 0 280 70" width=100% role=img aria-label="Bar: how far from Earth the farthest crewed flight and the farthest probe have gone by this year"><rect x=0 y=8 width=280 height=14 rx=7 fill="#eef0f8"/><rect x=0 y=8 width=34 height=14 rx=7 fill="#d9b800"/><text x=0 y=40 font-size=12 fill="#474c5b">Farthest crewed flight</text><rect x=0 y=46 width=280 height=14 rx=7 fill="#eef0f8"/><rect x=0 y=46 width=120 height=14 rx=7 fill="#2c9aa6"/></svg>
+   <p class=small style="margin:.2rem 0 0">Bars grow as the clock runs (log scale).</p></div>
+ </div>
+ <ol class=tl>
+  <li class="ev done"><div class=card><div class=evc><div class=ph><svg viewBox="0 0 96 76"><circle cx=48 cy=38 r=5 fill="#fff"/><path d="M10 60h76" stroke="#fca5c7" stroke-width=2 stroke-dasharray="3 4"/><circle cx=14 cy=60 r=3 fill="#fca5c7"/></svg></div>
+   <div><div class=y>1957 · 4 Oct</div><div class=t>Sputnik 1</div><div class=small>First artificial satellite. It beeped for about three weeks.</div><div class=tags><span class="pill p-rob">Robots</span></div></div></div></div></li>
+  <li class="ev done"><div class=card><div class=evc><div class=ph style="background:linear-gradient(160deg,#10183e,#3a4e9c)"></div><div><div class=y>1966 · 3 Feb</div><div class=t>Luna 9</div><div class=small>First soft landing on the Moon: it sent back pictures from the surface.</div><div class=tags><span class="pill p-moon">The Moon</span><span class="pill p-rob">Robots</span></div></div></div></div></li>
+  <li class="ev now"><div class=card><div class=evc><div class=ph style="background:linear-gradient(160deg,#10183e,#6a6f86)"><svg viewBox="0 0 96 76"><circle cx=70 cy=18 r=9 fill="#5b8ad6"/><path d="M0 62q48-14 96 0v14H0z" fill="#8c8f9c"/></svg></div>
+   <div><div class=y>1969 · 20 Jul</div><div class=t>Apollo 11</div><div class=small>First people on the Moon. Tap to open a picture, the text and the source.</div><div class=tags><span class="pill p-moon">The Moon</span></div></div></div></div></li>
+  <li class="ev future"><div class=card><div class=evc><div class=ph></div><div><div class=y>1971 · 19 Apr</div><div class=t>Salyut 1</div><div class=small>First space station.</div></div></div></div></li>
+  <li class="ev future"><div class=card><div class=evc><div class=ph></div><div><div class=y>1977 · Sept</div><div class=t>Voyager 1</div><div class=small>…</div></div></div></div></li>
+ </ol>
+</div>
+<p class=small>Reduced motion: “Play” becomes “Step to next event”; the cursor and bars jump instead of gliding. Keyboard: Space = play/pause, ←/→ = previous/next event, Home/End.</p>
+</div>
