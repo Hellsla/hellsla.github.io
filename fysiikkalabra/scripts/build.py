@@ -1145,7 +1145,7 @@ def end_tiles(code, mod, T, lang, built_ids, exam_built, practice_built, rutiini
     return cardgrid.grid(items, ' id="moduulin-loppu"') if items else ""
 
 
-def chapter_nav(out, modules, built_ids, practice_built, exam_built=()):
+def chapter_nav(out, modules, built_ids, practice_built, exam_built=(), rutiini_links=None):
     """Edellinen luku / Seuraava luku under every lesson and Sovella page of this language (teacher 2026-10-29). The
     order is the module's lesson order in curriculum.json (the teaching order: FY3 is not numeric), only published
     pages are linked, the first chapter leads back to the module page, the last to the Esimerkkikoe and then
@@ -1171,7 +1171,9 @@ def chapter_nav(out, modules, built_ids, practice_built, exam_built=()):
                    + (link("prev", "prev", prev[0], T("lesson.chapter_prev"), prev[1]) if prev else link("prev up", "", course[0], T("lesson.chapter_up"), course[1]))
                    + (link("next", "next", nxt[0], T("lesson.chapter_next"), nxt[1]) if nxt else link("next up", "", course[0], T("lesson.chapter_up"), course[1]))
                    + "</nav>")
-            f.write_text(f.read_text().replace(f"<!--fl-chapter-nav:{name[:-5]}-->", nav))
+            link_line = ""   # Harjoittele lisää: the routine page's skills of this chapter (work queue 46.6, T4); an automatic part, no lesson text
+            if rutiini_links and name[:-5] in rutiini_links.get(code, {}): link_line = rutiini_sivu.lesson_link_html(code, rutiini_links[code][name[:-5]], T("rutiini.more"))
+            f.write_text(f.read_text().replace(f"<!--fl-chapter-nav:{name[:-5]}-->", link_line + nav))
 
 
 CRUMBS = re.compile(r'(<nav class="crumbs"[^>]*>).*?(</nav>)', re.S)
@@ -1540,7 +1542,7 @@ def build_language(lang):
 
     # Rutiiniharjoitukset (work queue 46.2): a course's page of randomised routine tasks, only where the course has templates (rutiinit/<COURSE>/)
     # and this language has their texts; the instance table is generated here from the templates and never committed (decision 14).
-    rutiini_built = set()
+    rutiini_built = set(); rutiini_links = {}
     for code in curriculum:
         if code.startswith("_"): continue
         for tid, why in rutiini_sivu.published(code)[1]: print(f"WARNING {code} routine template {tid} left out ({why})")   # the three-review gate (46.3, plan part 9)
@@ -1551,6 +1553,7 @@ def build_language(lang):
                                  f'<a href="index.html">{T("site.name")}</a> › <a href="{code}.html">{code}</a> › {T("rutiini.title")}', rname, T("rutiini.title"),
                                  main_class="reading rutiini-page"), UP))
         rutiini_built.add(code); print("built", rname)
+        if rutiini_sivu.lesson_links(code, rd): rutiini_links[code] = rutiini_sivu.lesson_links(code, rd)
 
     # Course pages and front page. Every module in curriculum.json gets a page; lessons built in this run are
     # links, the rest are listed as "tulossa" so students see the whole course and nav links always resolve.
@@ -1600,7 +1603,7 @@ def build_language(lang):
         (out / f"{code}.html").write_text(page(T("site.course_title", code=code, title=mod["title"]), body,
                                                 f'<a href="index.html">{T("site.name")}</a> › {code}', f"{code}.html", desc, main_class="reading module-page"))
 
-    chapter_nav(out, modules, built_ids, practice_built, exam_built)
+    chapter_nav(out, modules, built_ids, practice_built, exam_built, rutiini_links)
 
     # Lukiokohtaiset opintojaksot (teacher 2026-10-30, scripts/local_courses.py): school-specific courses from
     # local-courses.json, apart from the national modules; a page and a front-page row in each language that has the

@@ -3218,7 +3218,8 @@
     "new": "Uusi tehtävä",
     "counter": "Heti oikein: {{ok}}/{{n}}",
     "sn_note": "Arvo on oikein. Vastauksessa pitää olla {{n}} merkitsevää numeroa.",
-    "clear": "Tyhjennä rutiiniharjoitusten tiedot"
+    "clear": "Tyhjennä rutiiniharjoitusten tiedot",
+    "more": "Harjoittele lisää:"
   },
   "coach": {
     "heat_h": "Harjoittele",
