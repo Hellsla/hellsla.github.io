@@ -74,7 +74,7 @@
         },
         {
           "id": "kmh-ms-jaettu-1000",
-          "kaava": "v / 1000"
+          "kaava": "v * 1000"
         }
       ]
     },
@@ -296,16 +296,12 @@
         "kaava": "t",
         "yksikko": "s",
         "sn": "t",
-        "tarkistus": "tarkka"
+        "tarkistus": "tavallinen"
       },
       "virheet": [
         {
           "id": "min-s-ei-muunnosta",
           "kaava": "t"
-        },
-        {
-          "id": "min-s-jaettu-60",
-          "kaava": "t / 60"
         },
         {
           "id": "min-s-kerrottu-100",

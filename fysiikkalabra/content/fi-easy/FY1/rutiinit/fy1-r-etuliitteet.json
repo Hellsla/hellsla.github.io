@@ -14,7 +14,7 @@
         "**Periaate.** Suure pysyy samana, vaikka yksikkö vaihtuu. Muunnoskerroin on luku, jolla annettu luku kerrotaan. Sen saa siitä, kuinka monta uutta yksikköä on yhdessä vanhassa.",
         "**Kaava.** Uusi luku on muunnoskerroin kertaa annettu luku: $s_\\text{uusi}=k\\cdot s_\\text{annettu}$.",
         "**Muunnos.** $1\\,\\text{mm}=10^{-3}\\,\\text{m}$, joten $k=10^{-3}$.",
-        "**Laskeminen.** $s=10^{-3}\\cdot{{s}}\\,\\text{m}$",
+        "**Laskeminen.** $s={{s}}\\cdot10^{-3}\\,\\text{m}$",
         "**Vastaus.** $s={{a}}\\,\\text{m}$. Annetussa luvussa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
         "**Onko järkevä?** Yksikkö $\\text{m}$ on suurempi kuin $\\text{mm}$, joten luvun pitää pienentyä. Näin on: ${{s}}\\,\\text{mm}\\rightarrow{{a}}\\,\\text{m}$."
       ]
@@ -31,7 +31,7 @@
         "**Periaate.** Suure pysyy samana, vaikka yksikkö vaihtuu. Muunnoskerroin on luku, jolla annettu luku kerrotaan. Sen saa siitä, kuinka monta uutta yksikköä on yhdessä vanhassa.",
         "**Kaava.** Uusi luku on muunnoskerroin kertaa annettu luku: $s_\\text{uusi}=k\\cdot s_\\text{annettu}$.",
         "**Muunnos.** $1\\,\\text{km}=10^{3}\\,\\text{m}$, joten $1\\,\\text{m}=10^{-3}\\,\\text{km}$ ja $k=10^{-3}$.",
-        "**Laskeminen.** $s=10^{-3}\\cdot{{s}}\\,\\text{km}$",
+        "**Laskeminen.** $s={{s}}\\cdot10^{-3}\\,\\text{km}$",
         "**Vastaus.** $s={{a}}\\,\\text{km}$. Annetussa luvussa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
         "**Onko järkevä?** Yksikkö $\\text{km}$ on suurempi kuin $\\text{m}$, joten luvun pitää pienentyä. Näin on: ${{s}}\\,\\text{m}\\rightarrow{{a}}\\,\\text{km}$."
       ]
@@ -48,7 +48,7 @@
         "**Periaate.** Suure pysyy samana, vaikka yksikkö vaihtuu. Muunnoskerroin on luku, jolla annettu luku kerrotaan. Sen saa siitä, kuinka monta uutta yksikköä on yhdessä vanhassa.",
         "**Kaava.** Uusi luku on muunnoskerroin kertaa annettu luku: $l_\\text{uusi}=k\\cdot l_\\text{annettu}$.",
         "**Muunnos.** $1\\,\\text{nm}=10^{-9}\\,\\text{m}$ ja $1\\,\\mu\\text{m}=10^{-6}\\,\\text{m}$, joten $1\\,\\text{nm}=10^{-3}\\,\\mu\\text{m}$ ja $k=10^{-3}$.",
-        "**Laskeminen.** $l=10^{-3}\\cdot{{l}}\\,\\mu\\text{m}$",
+        "**Laskeminen.** $l={{l}}\\cdot10^{-3}\\,\\mu\\text{m}$",
         "**Vastaus.** $l={{a}}\\,\\mu\\text{m}$. Annetussa luvussa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
         "**Onko järkevä?** Yksikkö $\\mu\\text{m}$ on suurempi kuin $\\text{nm}$, joten luvun pitää pienentyä. Näin on: ${{l}}\\,\\text{nm}\\rightarrow{{a}}\\,\\mu\\text{m}$."
       ]
@@ -65,7 +65,7 @@
         "**Periaate.** Suure pysyy samana, vaikka yksikkö vaihtuu. Muunnoskerroin on luku, jolla annettu luku kerrotaan. Sen saa siitä, kuinka monta uutta yksikköä on yhdessä vanhassa.",
         "**Kaava.** Uusi luku on muunnoskerroin kertaa annettu luku: $d_\\text{uusi}=k\\cdot d_\\text{annettu}$.",
         "**Muunnos.** $1\\,\\mu\\text{m}=10^{-6}\\,\\text{m}$ ja $1\\,\\text{mm}=10^{-3}\\,\\text{m}$, joten $1\\,\\mu\\text{m}=10^{-3}\\,\\text{mm}$ ja $k=10^{-3}$.",
-        "**Laskeminen.** $d=10^{-3}\\cdot{{d}}\\,\\text{mm}$",
+        "**Laskeminen.** $d={{d}}\\cdot10^{-3}\\,\\text{mm}$",
         "**Vastaus.** $d={{a}}\\,\\text{mm}$. Annetussa luvussa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
         "**Onko järkevä?** Yksikkö $\\text{mm}$ on suurempi kuin $\\mu\\text{m}$, joten luvun pitää pienentyä. Näin on: ${{d}}\\,\\mu\\text{m}\\rightarrow{{a}}\\,\\text{mm}$."
       ]
@@ -82,7 +82,7 @@
         "**Periaate.** Suure pysyy samana, vaikka yksikkö vaihtuu. Muunnoskerroin on luku, jolla annettu luku kerrotaan. Sen saa siitä, kuinka monta uutta yksikköä on yhdessä vanhassa.",
         "**Kaava.** Uusi luku on muunnoskerroin kertaa annettu luku: $t_\\text{uusi}=k\\cdot t_\\text{annettu}$.",
         "**Muunnos.** $1\\,\\text{ms}=10^{-3}\\,\\text{s}$, joten $k=10^{-3}$.",
-        "**Laskeminen.** $t=10^{-3}\\cdot{{t}}\\,\\text{s}$",
+        "**Laskeminen.** $t={{t}}\\cdot10^{-3}\\,\\text{s}$",
         "**Vastaus.** $t={{a}}\\,\\text{s}$. Annetussa luvussa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
         "**Onko järkevä?** Yksikkö $\\text{s}$ on suurempi kuin $\\text{ms}$, joten luvun pitää pienentyä. Näin on: ${{t}}\\,\\text{ms}\\rightarrow{{a}}\\,\\text{s}$."
       ]
@@ -99,7 +99,7 @@
         "**Periaate.** Suure pysyy samana, vaikka yksikkö vaihtuu. Muunnoskerroin on luku, jolla annettu luku kerrotaan. Sen saa siitä, kuinka monta uutta yksikköä on yhdessä vanhassa.",
         "**Kaava.** Uusi luku on muunnoskerroin kertaa annettu luku: $m_\\text{uusi}=k\\cdot m_\\text{annettu}$.",
         "**Muunnos.** $1\\,\\text{mg}=10^{-3}\\,\\text{g}$, joten $k=10^{-3}$.",
-        "**Laskeminen.** $m=10^{-3}\\cdot{{m}}\\,\\text{g}$",
+        "**Laskeminen.** $m={{m}}\\cdot10^{-3}\\,\\text{g}$",
         "**Vastaus.** $m={{a}}\\,\\text{g}$. Annetussa luvussa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
         "**Onko järkevä?** Yksikkö $\\text{g}$ on suurempi kuin $\\text{mg}$, joten luvun pitää pienentyä. Näin on: ${{m}}\\,\\text{mg}\\rightarrow{{a}}\\,\\text{g}$."
       ]

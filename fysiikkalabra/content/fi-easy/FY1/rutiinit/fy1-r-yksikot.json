@@ -15,7 +15,7 @@
         "**Periaate.** Suure pysyy samana, vaikka yksikkö vaihtuu. Muunnoskerroin on luku, jolla annettu luku kerrotaan. Sen saa siitä, kuinka monta uutta yksikköä on yhdessä vanhassa.",
         "**Kaava.** Uusi luku on muunnoskerroin kertaa annettu luku: $v_\\text{uusi}=k\\cdot v_\\text{annettu}$.",
         "**Muunnos.** $1\\,\\dfrac{\\text{km}}{\\text{h}}=\\dfrac{1000\\,\\text{m}}{3600\\,\\text{s}}=\\dfrac{1}{3{,}6}\\,\\dfrac{\\text{m}}{\\text{s}}$, joten $k=\\dfrac{1}{3{,}6}$.",
-        "**Laskeminen.** $v=\\dfrac{1}{3{,}6}\\cdot{{v}}\\,\\text{m/s}$",
+        "**Laskeminen.** $v={{v}}\\cdot\\dfrac{1}{3{,}6}\\,\\text{m/s}$",
         "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Annetussa luvussa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
         "**Onko järkevä?** Yksikkö $\\text{m/s}$ on suurempi kuin $\\text{km/h}$, joten luvun pitää pienentyä. Näin on: ${{v}}\\,\\text{km/h}\\rightarrow{{a}}\\,\\text{m/s}$."
       ]
@@ -33,7 +33,7 @@
         "**Periaate.** Suure pysyy samana, vaikka yksikkö vaihtuu. Muunnoskerroin on luku, jolla annettu luku kerrotaan. Sen saa siitä, kuinka monta uutta yksikköä on yhdessä vanhassa.",
         "**Kaava.** Uusi luku on muunnoskerroin kertaa annettu luku: $v_\\text{uusi}=k\\cdot v_\\text{annettu}$.",
         "**Muunnos.** $1\\,\\dfrac{\\text{m}}{\\text{s}}=\\dfrac{10^{-3}\\,\\text{km}}{\\dfrac{1}{3600}\\,\\text{h}}=3{,}6\\,\\dfrac{\\text{km}}{\\text{h}}$, joten $k=3{,}6$.",
-        "**Laskeminen.** $v=3{,}6\\cdot{{v}}\\,\\text{km/h}$",
+        "**Laskeminen.** $v={{v}}\\cdot3{,}6\\,\\text{km/h}$",
         "**Vastaus.** $v={{a}}\\,\\text{km/h}$. Annetussa luvussa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
         "**Onko järkevä?** Yksikkö $\\text{km/h}$ on pienempi kuin $\\text{m/s}$, joten luvun pitää kasvaa. Näin on: ${{v}}\\,\\text{m/s}\\rightarrow{{a}}\\,\\text{km/h}$."
       ]
@@ -50,7 +50,7 @@
         "**Periaate.** Suure pysyy samana, vaikka yksikkö vaihtuu. Muunnoskerroin on luku, jolla annettu luku kerrotaan. Sen saa siitä, kuinka monta uutta yksikköä on yhdessä vanhassa.",
         "**Kaava.** Uusi luku on muunnoskerroin kertaa annettu luku: $A_\\text{uusi}=k\\cdot A_\\text{annettu}$.",
         "**Muunnos.** $1\\,\\text{cm}^{2}=(0{,}01\\,\\text{m})^{2}=0{,}0001\\,\\text{m}^{2}$, joten $k=0{,}0001$.",
-        "**Laskeminen.** $A=0{,}0001\\cdot{{A}}\\,\\text{m}^{2}$",
+        "**Laskeminen.** $A={{A}}\\cdot0{,}0001\\,\\text{m}^{2}$",
         "**Vastaus.** $A={{a}}\\,\\text{m}^{2}$. Annetussa luvussa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
         "**Onko järkevä?** Yksikkö $\\text{m}^{2}$ on suurempi kuin $\\text{cm}^{2}$, joten luvun pitää pienentyä. Näin on: ${{A}}\\,\\text{cm}^{2}\\rightarrow{{a}}\\,\\text{m}^{2}$."
       ]
@@ -66,7 +66,7 @@
         "**Periaate.** Suure pysyy samana, vaikka yksikkö vaihtuu. Muunnoskerroin on luku, jolla annettu luku kerrotaan. Sen saa siitä, kuinka monta uutta yksikköä on yhdessä vanhassa.",
         "**Kaava.** Uusi luku on muunnoskerroin kertaa annettu luku: $\\rho_\\text{uusi}=k\\cdot \\rho_\\text{annettu}$.",
         "**Muunnos.** $1\\,\\dfrac{\\text{g}}{\\text{cm}^{3}}=\\dfrac{10^{-3}\\,\\text{kg}}{10^{-6}\\,\\text{m}^{3}}=1000\\,\\dfrac{\\text{kg}}{\\text{m}^{3}}$, joten $k=1000$.",
-        "**Laskeminen.** $\\rho=1000\\cdot{{r}}\\,\\text{kg/m}^{3}$",
+        "**Laskeminen.** $\\rho={{r}}\\cdot1000\\,\\text{kg/m}^{3}$",
         "**Vastaus.** $\\rho={{a}}\\,\\text{kg/m}^{3}$. Annetussa luvussa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
         "**Onko järkevä?** Yksikkö $\\text{kg/m}^{3}$ on pienempi kuin $\\text{g/cm}^{3}$, joten luvun pitää kasvaa. Näin on: ${{r}}\\,\\text{g/cm}^{3}\\rightarrow{{a}}\\,\\text{kg/m}^{3}$."
       ]
@@ -74,7 +74,7 @@
     "min-s": {
       "tilanne": {
         "kierros": "Kierroksen aika mitataan kellolla: ${{t}}\\,\\text{min}$.",
-        "koe": "Kokeessa ajanotto näyttää ajaksi ${{t}}\\,\\text{min}$."
+        "koe": "Ajanotto näyttää ajaksi ${{t}}\\,\\text{min}$."
       },
       "kysymys": "Ilmoita aika yksikössä $\\text{s}$.",
       "ratkaisu": [
@@ -82,7 +82,7 @@
         "**Periaate.** Suure pysyy samana, vaikka yksikkö vaihtuu. Muunnoskerroin on luku, jolla annettu luku kerrotaan. Sen saa siitä, kuinka monta uutta yksikköä on yhdessä vanhassa.",
         "**Kaava.** Uusi luku on muunnoskerroin kertaa annettu luku: $t_\\text{uusi}=k\\cdot t_\\text{annettu}$.",
         "**Muunnos.** $1\\,\\text{min}=60\\,\\text{s}$, joten $k=60$.",
-        "**Laskeminen.** $t=60\\cdot{{t}}\\,\\text{s}$",
+        "**Laskeminen.** $t={{t}}\\cdot60\\,\\text{s}$",
         "**Vastaus.** $t={{a}}\\,\\text{s}$. Annetussa luvussa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
         "**Onko järkevä?** Yksikkö $\\text{s}$ on pienempi kuin $\\text{min}$, joten luvun pitää kasvaa. Näin on: ${{t}}\\,\\text{min}\\rightarrow{{a}}\\,\\text{s}$."
       ]
@@ -99,7 +99,7 @@
         "**Periaate.** Suure pysyy samana, vaikka yksikkö vaihtuu. Muunnoskerroin on luku, jolla annettu luku kerrotaan. Sen saa siitä, kuinka monta uutta yksikköä on yhdessä vanhassa.",
         "**Kaava.** Uusi luku on muunnoskerroin kertaa annettu luku: $V_\\text{uusi}=k\\cdot V_\\text{annettu}$.",
         "**Muunnos.** $1\\,\\text{cm}^{3}=10^{-3}\\,\\text{dm}^{3}$ ja $1\\,\\text{dm}^{3}=1\\,\\text{L}$, joten $1\\,\\text{cm}^{3}=10^{-3}\\,\\text{L}$ ja $k=0{,}001$.",
-        "**Laskeminen.** $V=0{,}001\\cdot{{V}}\\,\\text{L}$",
+        "**Laskeminen.** $V={{V}}\\cdot0{,}001\\,\\text{L}$",
         "**Vastaus.** $V={{a}}\\,\\text{L}$. Annetussa luvussa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
         "**Onko järkevä?** Yksikkö $\\text{L}$ on suurempi kuin $\\text{cm}^{3}$, joten luvun pitää pienentyä. Näin on: ${{V}}\\,\\text{cm}^{3}\\rightarrow{{a}}\\,\\text{L}$."
       ]
@@ -118,9 +118,8 @@
     "cm2-m2-vaarin-pain-ei-nelioity": "Muunnos meni väärään suuntaan, ja kerroin on neliöimättä. Yksikkö $\\text{m}^{2}$ on suurempi, joten luvun pitää pienentyä, ja pinta-alassa kerroin neliöidään: $1\\,\\text{cm}^{2}=(0{,}01\\,\\text{m})^{2}$.",
     "gcm3-kgm3-ei-muunnosta": "Vastauksessa on sama luku kuin tehtävässä. Muunna tiheys yksiköstä $\\text{g/cm}^{3}$ yksikköön $\\text{kg/m}^{3}$.",
     "gcm3-kgm3-vain-tilavuus": "Tilavuus on muutettu, mutta massaa ei: gramma on tuhannesosa kilogrammasta. Muunna myös massa: $1\\,\\text{g}=10^{-3}\\,\\text{kg}$.",
-    "gcm3-kgm3-lineaarinen": "Tilavuuden muunnoskerroin on kuutioitu: $1\\,\\text{cm}^{3}=(10^{-2}\\,\\text{m})^{3}=10^{-6}\\,\\text{m}^{3}$, ei $10^{-2}\\,\\text{m}^{3}$.",
+    "gcm3-kgm3-lineaarinen": "Tilavuuden muunnoskerroin on kuutioitu: $1\\,\\text{cm}^{3}=(10^{-2}\\,\\text{m})^{3}=10^{-6}\\,\\text{m}^{3}$, ei $10^{-2}\\,\\text{m}^{3}$. Muunna myös massa: $1\\,\\text{g}=10^{-3}\\,\\text{kg}$.",
     "min-s-ei-muunnosta": "Vastauksessa on sama luku kuin tehtävässä. Muunna aika minuuteista sekunneiksi.",
-    "min-s-jaettu-60": "Muunnos meni väärään suuntaan. Sekunti on pienempi yksikkö kuin minuutti, joten sekunteja on enemmän kuin minuutteja.",
     "min-s-kerrottu-100": "Minuutissa ei ole $100$ vaan $60$ sekuntia: $1\\,\\text{min}=60\\,\\text{s}$.",
     "cm3-l-ei-muunnosta": "Vastauksessa on sama luku kuin tehtävässä. Muunna tilavuus yksiköstä $\\text{cm}^{3}$ litroiksi.",
     "cm3-l-jaettu-100": "Tilavuuden kerroin ei ole $10^{-2}$. Yksi litra on $1\\,\\text{dm}^{3}=1000\\,\\text{cm}^{3}$.",

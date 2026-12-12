@@ -14,7 +14,7 @@
         "**Principle.** The quantity stays the same when its unit changes. The conversion factor comes from the relation between the units.",
         "**Formula.** The new value is the conversion factor times the given value: $s_\\text{new}=k\\cdot s_\\text{given}$.",
         "**Conversion.** $1\\,\\text{mm}=10^{-3}\\,\\text{m}$, so $k=10^{-3}$.",
-        "**Substitution.** $s=10^{-3}\\cdot{{s}}\\,\\text{m}$",
+        "**Substitution.** $s={{s}}\\cdot10^{-3}\\,\\text{m}$",
         "**Answer.** $s={{a}}\\,\\text{m}$. The given value has {{sn}} significant figures, so the answer has {{sn}}.",
         "**Reasonableness.** The unit $\\text{m}$ is bigger than $\\text{mm}$, so the number should get smaller. It does: ${{s}}\\,\\text{mm}\\rightarrow{{a}}\\,\\text{m}$."
       ]
@@ -31,7 +31,7 @@
         "**Principle.** The quantity stays the same when its unit changes. The conversion factor comes from the relation between the units.",
         "**Formula.** The new value is the conversion factor times the given value: $s_\\text{new}=k\\cdot s_\\text{given}$.",
         "**Conversion.** $1\\,\\text{km}=10^{3}\\,\\text{m}$, so $1\\,\\text{m}=10^{-3}\\,\\text{km}$ and $k=10^{-3}$.",
-        "**Substitution.** $s=10^{-3}\\cdot{{s}}\\,\\text{km}$",
+        "**Substitution.** $s={{s}}\\cdot10^{-3}\\,\\text{km}$",
         "**Answer.** $s={{a}}\\,\\text{km}$. The given value has {{sn}} significant figures, so the answer has {{sn}}.",
         "**Reasonableness.** The unit $\\text{km}$ is bigger than $\\text{m}$, so the number should get smaller. It does: ${{s}}\\,\\text{m}\\rightarrow{{a}}\\,\\text{km}$."
       ]
@@ -48,7 +48,7 @@
         "**Principle.** The quantity stays the same when its unit changes. The conversion factor comes from the relation between the units.",
         "**Formula.** The new value is the conversion factor times the given value: $l_\\text{new}=k\\cdot l_\\text{given}$.",
         "**Conversion.** $1\\,\\text{nm}=10^{-9}\\,\\text{m}$ and $1\\,\\mu\\text{m}=10^{-6}\\,\\text{m}$, so $1\\,\\text{nm}=10^{-3}\\,\\mu\\text{m}$ and $k=10^{-3}$.",
-        "**Substitution.** $l=10^{-3}\\cdot{{l}}\\,\\mu\\text{m}$",
+        "**Substitution.** $l={{l}}\\cdot10^{-3}\\,\\mu\\text{m}$",
         "**Answer.** $l={{a}}\\,\\mu\\text{m}$. The given value has {{sn}} significant figures, so the answer has {{sn}}.",
         "**Reasonableness.** The unit $\\mu\\text{m}$ is bigger than $\\text{nm}$, so the number should get smaller. It does: ${{l}}\\,\\text{nm}\\rightarrow{{a}}\\,\\mu\\text{m}$."
       ]
@@ -65,7 +65,7 @@
         "**Principle.** The quantity stays the same when its unit changes. The conversion factor comes from the relation between the units.",
         "**Formula.** The new value is the conversion factor times the given value: $d_\\text{new}=k\\cdot d_\\text{given}$.",
         "**Conversion.** $1\\,\\mu\\text{m}=10^{-6}\\,\\text{m}$ and $1\\,\\text{mm}=10^{-3}\\,\\text{m}$, so $1\\,\\mu\\text{m}=10^{-3}\\,\\text{mm}$ and $k=10^{-3}$.",
-        "**Substitution.** $d=10^{-3}\\cdot{{d}}\\,\\text{mm}$",
+        "**Substitution.** $d={{d}}\\cdot10^{-3}\\,\\text{mm}$",
         "**Answer.** $d={{a}}\\,\\text{mm}$. The given value has {{sn}} significant figures, so the answer has {{sn}}.",
         "**Reasonableness.** The unit $\\text{mm}$ is bigger than $\\mu\\text{m}$, so the number should get smaller. It does: ${{d}}\\,\\mu\\text{m}\\rightarrow{{a}}\\,\\text{mm}$."
       ]
@@ -82,7 +82,7 @@
         "**Principle.** The quantity stays the same when its unit changes. The conversion factor comes from the relation between the units.",
         "**Formula.** The new value is the conversion factor times the given value: $t_\\text{new}=k\\cdot t_\\text{given}$.",
         "**Conversion.** $1\\,\\text{ms}=10^{-3}\\,\\text{s}$, so $k=10^{-3}$.",
-        "**Substitution.** $t=10^{-3}\\cdot{{t}}\\,\\text{s}$",
+        "**Substitution.** $t={{t}}\\cdot10^{-3}\\,\\text{s}$",
         "**Answer.** $t={{a}}\\,\\text{s}$. The given value has {{sn}} significant figures, so the answer has {{sn}}.",
         "**Reasonableness.** The unit $\\text{s}$ is bigger than $\\text{ms}$, so the number should get smaller. It does: ${{t}}\\,\\text{ms}\\rightarrow{{a}}\\,\\text{s}$."
       ]
@@ -99,7 +99,7 @@
         "**Principle.** The quantity stays the same when its unit changes. The conversion factor comes from the relation between the units.",
         "**Formula.** The new value is the conversion factor times the given value: $m_\\text{new}=k\\cdot m_\\text{given}$.",
         "**Conversion.** $1\\,\\text{mg}=10^{-3}\\,\\text{g}$, so $k=10^{-3}$.",
-        "**Substitution.** $m=10^{-3}\\cdot{{m}}\\,\\text{g}$",
+        "**Substitution.** $m={{m}}\\cdot10^{-3}\\,\\text{g}$",
         "**Answer.** $m={{a}}\\,\\text{g}$. The given value has {{sn}} significant figures, so the answer has {{sn}}.",
         "**Reasonableness.** The unit $\\text{g}$ is bigger than $\\text{mg}$, so the number should get smaller. It does: ${{m}}\\,\\text{mg}\\rightarrow{{a}}\\,\\text{g}$."
       ]
