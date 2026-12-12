@@ -1,6 +1,7 @@
 # 75.F4: kumppani-oletukset ehdollisiksi (TSC lessonit 1, 3, 4, 8, 12, 15)
 
 Syy: 75.F-löydös (kumppanikoulu vahvistamatta, lessonit olettivat sen). Muutos vain `jaksot/transatlantic/lessons/`; ei jaettuja, ei kuvia.
+Huom. (CI, og:description ≤210): lessonien 4 ja 12 leadeihin ei lisätty varalausetta; se on tavoitteissa ja tehtävissä.
 Vakiolause: "(or the reader your teacher names)" / "if no partner school is confirmed, your teacher tells you …". Lessonin 4 sarake "The Garage (Orlando)" → "(US idea)".
 
 ## Delta-katselmoinnit (lähteet, ei kuvakaappauksia)
