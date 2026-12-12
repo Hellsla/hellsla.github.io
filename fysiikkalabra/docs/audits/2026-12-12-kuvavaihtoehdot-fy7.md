@@ -59,3 +59,20 @@ Avoimet kohdat: ratkaisukaavan leikkautumista (61.4a) ei havaittu yhdessäkään
 Kuvakaappaukset ennen ja jälkeen (360 px ja 1280 px, vastaukset kiinni): `2026-12-12-kuvavaihtoehdot-fy7-kuvat/` (jälkeen) ja
 `2026-12-12-kuvavaihtoehdot-fy7-kuvat/ennen/` (ennen; sama sivu ilman vaihtoehtokuvia). Kuvat ovat uusia piirroksia: opettajan hyväksyntä (B)
 ja sen jälkeen `reviews.py approve-figures` kunkin luvun ja tehtäväpankin osalta. Ei merkitty hyväksytyksi.
+
+## Muutokset hyväksynnän (B 386) jälkeen: tarvitsevat uuden hyväksynnän
+
+Viralliset tiedekatselmoinnit löysivät kaksi kuvaa, jotka olivat fysiikaltaan virheelliset. Ne piirrettiin uudelleen B 386:n jälkeen, joten
+`approve-figures` ei kata niitä ja ne (luvut fy7-3 ja fy7-9) ovat luonnoksia, kunnes opettaja on hyväksynyt uudet kuvat:
+
+- **fy7-3 `ennuste-2`** (4 kuvaajaa): käyrä 1 + (e − 1)x² laski käämin keskeltä liian aikaisin (0,875 puolivälissä, mallikäämillä 0,98).
+  Nyt käyrä seuraa mallikäämin omaa kenttäprofiilia: pysyy keskellä lähes tasaisena ja taipuu vasta päädyn lähellä arvoon 1 / 0,5 / 0,05 / 1,4.
+  Kuvatekstit kolmella kielellä muutettu ("pysyy keskellä lähes tasaisena ja …").
+- **fy7-9 `ennuste-huippu`** (4 kuvaa): pystymerkki on nyt kaikissa vaihtoehdoissa alkuperäisen 3000 K:n huipun yläpuolella (kuumempi kappale
+  säteilee jokaisella aallonpituudella enemmän; aiemmin merkki oli yhtä korkealla, mikä ei sopinut luvun tekstiin); y-akseli korotettu ja selite
+  siirretty, ettei merkki osu selitteeseen. Kuvatekstit kolmella kielellä muutettu.
+
+Uudet kuvat (360 ja 1280 px): `2026-12-12-kuvavaihtoehdot-fy7-kuvat/fy7-3-ennuste-2-*.png` ja `fy7-9-ennuste-huippu-*.png`. Hyväksynnän jälkeen
+`approve-figures fy7-3` ja `fy7-9`, `round.py fy7-3,fy7-9`, visuaaliset, tiede- ja pedagogiikkakatselmoinnit uudelleen kolmella kielellä.
+Muut seitsemän lukua (fy7-1, 2, 4, 10, 12, 14, 15) ovat `reviewed`; fy7-10:n tiede- ja pedagogiikkakatselmointi on carry (`teacher-figure`,
+`teacher-text`).
