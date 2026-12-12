@@ -23,7 +23,7 @@
    "tilanne": {
     "laatikko": "Työpöydän vetolaatikkoa vedetään ulos voimalla ${{F}}\\,\\text{N}$. Laatikko liikkuu matkan ${{s}}\\,\\text{cm}$. Voima on liikkeen suuntainen.",
     "kassi": "Ostoskassi nostetaan lattialta pöydälle tasaisesti. Nostovoima on ${{F}}\\,\\text{N}$ ja kassi nousee matkan ${{s}}\\,\\text{cm}$. Voima on liikkeen suuntainen.",
-    "karry": "Kauppakärryä työnnetään vaakasuoraan voimalla ${{F}}\\,\\text{N}$ matka ${{s}}\\,\\text{cm}$. Voima on liikkeen suuntainen."
+    "karry": "Kauppakärryä työnnetään vaakasuoraan voimalla ${{F}}\\,\\text{N}$ matkan ${{s}}\\,\\text{cm}$. Voima on liikkeen suuntainen."
    },
    "kysymys": "Laske voiman tekemä työ yksikössä $\\text{J}$.",
    "ratkaisu": [

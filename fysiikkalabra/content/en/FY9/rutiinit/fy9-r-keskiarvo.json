@@ -6,7 +6,7 @@
    "tilanne": {
     "heilahdus": "You measure the time of 10 swings of a pendulum four times: ${{x1}}\\,\\text{s}$, ${{x2}}\\,\\text{s}$, ${{x3}}\\,\\text{s}$ and ${{x4}}\\,\\text{s}$. The mean of the results is $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$.",
     "pallo": "You drop a ball from a height of two metres and measure the fall time four times: ${{x1}}\\,\\text{s}$, ${{x2}}\\,\\text{s}$, ${{x3}}\\,\\text{s}$ and ${{x4}}\\,\\text{s}$. The mean of the results is $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$.",
-    "juoksu": "A stopwatch measures the same student's 50 m running time in four runs: ${{x1}}\\,\\text{s}$, ${{x2}}\\,\\text{s}$, ${{x3}}\\,\\text{s}$ and ${{x4}}\\,\\text{s}$. The mean of the results is $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$."
+    "juoksu": "You time the same student's 50 m run with a stopwatch in four runs: ${{x1}}\\,\\text{s}$, ${{x2}}\\,\\text{s}$, ${{x3}}\\,\\text{s}$ and ${{x4}}\\,\\text{s}$. The mean of the results is $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$."
    },
    "kysymys": "Calculate the mean in $\\text{s}$.",
    "ratkaisu": [
@@ -38,9 +38,9 @@
   },
   "massa": {
    "tilanne": {
-    "peruna": "You weigh four similar potatoes, and their masses are ${{x1}}\\,\\text{g}$, ${{x2}}\\,\\text{g}$, ${{x3}}\\,\\text{g}$ and ${{x4}}\\,\\text{g}$. The mean of the results is $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$.",
-    "omena": "You weigh four apples, and their masses are ${{x1}}\\,\\text{g}$, ${{x2}}\\,\\text{g}$, ${{x3}}\\,\\text{g}$ and ${{x4}}\\,\\text{g}$. The mean of the results is $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$.",
-    "muna": "You weigh four eggs on a precision balance, and their masses are ${{x1}}\\,\\text{g}$, ${{x2}}\\,\\text{g}$, ${{x3}}\\,\\text{g}$ and ${{x4}}\\,\\text{g}$. The mean of the results is $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$."
+    "peruna": "You weigh the same potato four times on a kitchen scale, and the readings are ${{x1}}\\,\\text{g}$, ${{x2}}\\,\\text{g}$, ${{x3}}\\,\\text{g}$ and ${{x4}}\\,\\text{g}$. The mean of the results is $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$.",
+    "omena": "You weigh the same apple four times on a kitchen scale, and the readings are ${{x1}}\\,\\text{g}$, ${{x2}}\\,\\text{g}$, ${{x3}}\\,\\text{g}$ and ${{x4}}\\,\\text{g}$. The mean of the results is $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$.",
+    "muna": "You weigh the same egg four times on a precision balance, and the readings are ${{x1}}\\,\\text{g}$, ${{x2}}\\,\\text{g}$, ${{x3}}\\,\\text{g}$ and ${{x4}}\\,\\text{g}$. The mean of the results is $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$."
    },
    "kysymys": "Calculate the mean in $\\text{g}$.",
    "ratkaisu": [

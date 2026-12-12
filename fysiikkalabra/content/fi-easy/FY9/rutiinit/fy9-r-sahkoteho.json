@@ -40,7 +40,7 @@
    "tilanne": {
     "vastus": "Opiskelija lämmittää vettä sähkövastuksella. Vastuksen teho on ${{P}}\\,\\text{W}$ ja jännite ${{U}}\\,\\text{V}$.",
     "polttimo": "Auton polttimon teho on ${{P}}\\,\\text{W}$ ja käyttöjännite ${{U}}\\,\\text{V}$.",
-    "moottori": "Pieni sähkömoottori ottaa tehon ${{P}}\\,\\text{W}$ jännitteellä ${{U}}\\,\\text{V}$."
+    "moottori": "Pienen sähkömoottorin teho on ${{P}}\\,\\text{W}$ ja jännite ${{U}}\\,\\text{V}$."
    },
    "kysymys": "Laske laitteen läpi kulkeva virta yksikössä $\\text{A}$.",
    "ratkaisu": [

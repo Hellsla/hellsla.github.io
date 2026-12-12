@@ -4,7 +4,7 @@
  "variantit": {
   "Pt-J": {
    "tilanne": {
-    "moottori": "Pieni sähkömoottori nostaa kuormaa. Sen teho on ${{P}}\\,\\text{W}$, ja se on käynnissä ajan ${{t}}\\,\\text{s}$.",
+    "moottori": "Pieni sähkömoottori nostaa kuormaa. Sen sähköteho on ${{P}}\\,\\text{W}$, ja se on käynnissä ajan ${{t}}\\,\\text{s}$.",
     "polttimo": "Polttimon teho on ${{P}}\\,\\text{W}$, ja se palaa ajan ${{t}}\\,\\text{s}$.",
     "vastus": "Sähkövastus lämmittää pientä vesimäärää teholla ${{P}}\\,\\text{W}$ ajan ${{t}}\\,\\text{s}$."
    },
@@ -30,7 +30,7 @@
     "**Annettu ja kysytty.** Annettu: $P={{P}}\\,\\text{W}$, $t={{t}}\\,\\text{s}$. Kysytty: energia $E$ yksikössä $\\text{kJ}$.",
     "**Periaate.** Teho kertoo, kuinka paljon energiaa siirtyy joka sekunti. Kun laite toimii teholla $P$ ajan $t$, siirtyvä energia on teho kertaa aika: $1\\,\\text{W}\\cdot1\\,\\text{s}=1\\,\\text{J}$.",
     "**Kaava.** $E=Pt$",
-    "**Muunnokset.** Teho kertaa aika antaa jouleja. Kysytty on kilojoulet. Muunna: $1\\,\\text{kJ}=1000\\,\\text{J}$, joten tulos jaetaan tuhannella.",
+    "**Muunnokset.** Teho kertaa aika antaa jouleja. Kysytty yksikkö on kilojoule. Muunna: $1\\,\\text{kJ}=1000\\,\\text{J}$, joten tulos jaetaan tuhannella.",
     "**Laskeminen.** $E={{P}}\\,\\text{W}\\cdot{{t}}\\,\\text{s}\\cdot\\dfrac{1\\,\\text{kJ}}{1000\\,\\text{J}}$",
     "**Vastaus.** $E={{a}}\\,\\text{kJ}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Tarkista: $E/t\\approx P$, kun $E$ ilmoitetaan jouleina: ${{a}}\\,\\text{kJ}={{a}}\\cdot1000\\,\\text{J}$."
@@ -47,7 +47,7 @@
     "**Annettu ja kysytty.** Annettu: $P={{P}}\\,\\text{W}$, $t={{t}}\\,\\text{min}$. Kysytty: energia $E$ yksikössä $\\text{kJ}$.",
     "**Periaate.** Teho kertoo, kuinka paljon energiaa siirtyy joka sekunti. Kun laite toimii teholla $P$ ajan $t$, siirtyvä energia on teho kertaa aika: $1\\,\\text{W}\\cdot1\\,\\text{s}=1\\,\\text{J}$.",
     "**Kaava.** $E=Pt$",
-    "**Muunnokset.** Aika on minuutteina, mutta sen pitää olla sekunteina: $1\\,\\text{min}=60\\,\\text{s}$, joten $t={{t}}\\cdot60\\,\\text{s}$. Kysytty on kilojoulet. Muunna: $1\\,\\text{kJ}=1000\\,\\text{J}$.",
+    "**Muunnokset.** Aika on minuutteina, mutta sen pitää olla sekunteina: $1\\,\\text{min}=60\\,\\text{s}$, joten $t={{t}}\\cdot60\\,\\text{s}$. Kysytty yksikkö on kilojoule. Muunna: $1\\,\\text{kJ}=1000\\,\\text{J}$.",
     "**Laskeminen.** $E={{P}}\\,\\text{W}\\cdot{{t}}\\cdot60\\,\\text{s}\\cdot\\dfrac{1\\,\\text{kJ}}{1000\\,\\text{J}}$",
     "**Vastaus.** $E={{a}}\\,\\text{kJ}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Tarkista: $E/(60\\,t)\\approx P$, kun $E$ ilmoitetaan jouleina."
@@ -64,7 +64,7 @@
     "**Annettu ja kysytty.** Annettu: $U={{U}}\\,\\text{V}$, $I={{I}}\\,\\text{A}$, $t={{t}}\\,\\text{s}$. Kysytty: energia $E$ yksikössä $\\text{kJ}$.",
     "**Periaate.** Sähköteho on jännitteen ja virran tulo $P=UI$, ja energia on teho kertaa aika $E=Pt$. Siis $E=UIt$. Tulo $\\text{V}\\cdot\\text{A}\\cdot\\text{s}$ on jouleja.",
     "**Kaava.** $E=Pt=UIt$",
-    "**Muunnokset.** Tulo $\\text{V}\\cdot\\text{A}\\cdot\\text{s}$ antaa jouleja. Kysytty on kilojoulet. Muunna: $1\\,\\text{kJ}=1000\\,\\text{J}$, joten tulos jaetaan tuhannella.",
+    "**Muunnokset.** Tulo $\\text{V}\\cdot\\text{A}\\cdot\\text{s}$ antaa jouleja. Kysytty yksikkö on kilojoule. Muunna: $1\\,\\text{kJ}=1000\\,\\text{J}$, joten tulos jaetaan tuhannella.",
     "**Laskeminen.** $E={{U}}\\,\\text{V}\\cdot{{I}}\\,\\text{A}\\cdot{{t}}\\,\\text{s}\\cdot\\dfrac{1\\,\\text{kJ}}{1000\\,\\text{J}}$",
     "**Vastaus.** $E={{a}}\\,\\text{kJ}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Tarkista: $E/t\\approx UI$, kun $E$ ilmoitetaan jouleina."
@@ -79,7 +79,7 @@
   "Pt-kJ-jaettu": "Teho on jaettu ajalla. Energia on teho kertaa aika: $E=Pt$.",
   "Pt-min-ei-min-s": "Aika on käytetty minuutteina. Muunna se sekunneiksi: $1\\,\\text{min}=60\\,\\text{s}$, jolloin lausekkeessa on $60\\,t$.",
   "Pt-min-ei-kilo": "Tulos on jouleina. Kysytty yksikkö on $\\text{kJ}$. Muunna: $1\\,\\text{kJ}=1000\\,\\text{J}$, joten jaa tulos tuhannella.",
-  "Pt-min-ei-kumpaakaan": "Aika on minuutteina ja tulos jouleina. Muunna aika sekunneiksi ($1\\,\\text{min}=60\\,\\text{s}$). Jaa tulos tuhannella kilojouleiksi ($1\\,\\text{kJ}=1000\\,\\text{J}$).",
+  "Pt-min-ei-kumpaakaan": "Aika on minuutteina, eikä tulosta ole muunnettu kilojouleiksi. Muunna aika sekunneiksi ($1\\,\\text{min}=60\\,\\text{s}$). Jaa tulos tuhannella kilojouleiksi ($1\\,\\text{kJ}=1000\\,\\text{J}$).",
   "UIt-ei-kilo": "Tulos on jouleina. Kysytty yksikkö on $\\text{kJ}$. Muunna: $1\\,\\text{kJ}=1000\\,\\text{J}$, joten jaa tulos tuhannella.",
   "UIt-unohtui-aika": "Tulos on teho $UI$, ei energia. Energia on teho kertaa aika: $E=UIt$.",
   "UIt-unohtui-virta": "Virta puuttuu laskusta. Teho on $UI$, ja energia on teho kertaa aika: $E=UIt$."

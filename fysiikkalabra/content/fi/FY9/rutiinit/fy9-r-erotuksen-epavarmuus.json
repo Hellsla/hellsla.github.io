@@ -15,7 +15,7 @@
     "**Kaava.** $u(\\Delta x)=u_1+u_2$, ja koska $u_1=u_2=u$, saadaan $u(\\Delta x)=u+u$.",
     "**Muunnokset.** Ei tarvita: kaikki arvot ovat yksikössä $\\text{mm}$.",
     "**Sijoitus.** $u(\\Delta x)={{u}}\\,\\text{mm}+{{u}}\\,\\text{mm}$",
-    "**Vastaus.** $u(\\Delta x)={{a}}\\,\\text{mm}$. Annetuissa epävarmuuksissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Vastaus.** $u(\\Delta x)={{a}}\\,\\text{mm}$. Epävarmuus ilmoitetaan yleensä yhdellä tai kahdella merkitsevällä numerolla. Annetuissa epävarmuuksissa niitä on {{sn}}, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Erotuksen epävarmuus on suurempi kuin yhden lukeman epävarmuus: ${{a}}\\,\\text{mm}>{{u}}\\,\\text{mm}$."
    ]
   },
@@ -32,7 +32,7 @@
     "**Kaava.** $u(\\Delta x)=u_1+u_2$, ja koska $u_1=u_2=u$, saadaan $u(\\Delta x)=u+u$.",
     "**Muunnokset.** Ei tarvita: kaikki arvot ovat yksikössä $\\text{cm}$.",
     "**Sijoitus.** $u(\\Delta x)={{u}}\\,\\text{cm}+{{u}}\\,\\text{cm}$",
-    "**Vastaus.** $u(\\Delta x)={{a}}\\,\\text{cm}$. Annetuissa epävarmuuksissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Vastaus.** $u(\\Delta x)={{a}}\\,\\text{cm}$. Epävarmuus ilmoitetaan yleensä yhdellä tai kahdella merkitsevällä numerolla. Annetuissa epävarmuuksissa niitä on {{sn}}, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Erotuksen epävarmuus on suurempi kuin yhden lukeman epävarmuus: ${{a}}\\,\\text{cm}>{{u}}\\,\\text{cm}$."
    ]
   },
@@ -49,15 +49,15 @@
     "**Kaava.** $u(\\Delta m)=u_1+u_2$, ja koska $u_1=u_2=u$, saadaan $u(\\Delta m)=u+u$.",
     "**Muunnokset.** Ei tarvita: kaikki arvot ovat yksikössä $\\text{g}$.",
     "**Sijoitus.** $u(\\Delta m)={{u}}\\,\\text{g}+{{u}}\\,\\text{g}$",
-    "**Vastaus.** $u(\\Delta m)={{a}}\\,\\text{g}$. Annetuissa epävarmuuksissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Vastaus.** $u(\\Delta m)={{a}}\\,\\text{g}$. Epävarmuus ilmoitetaan yleensä yhdellä tai kahdella merkitsevällä numerolla. Annetuissa epävarmuuksissa niitä on {{sn}}, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Erotuksen epävarmuus on suurempi kuin yhden lukeman epävarmuus: ${{a}}\\,\\text{g}>{{u}}\\,\\text{g}$."
    ]
   },
   "aika": {
    "tilanne": {
     "video": "Opiskelija lukee videolta kaksi ajanhetkeä: kärryn lähdön $t_1={{t1}}\\,\\text{s}$ ja maaliintulon $t_2={{t2}}\\,\\text{s}$. Lähtöhetken epävarmuus on $u_1={{u1}}\\,\\text{s}$ ja maaliintulon $u_2={{u2}}\\,\\text{s}$.",
-    "kasikello": "Opiskelija lukee kokeen alkamis- ja päättymishetken seinäkellosta käsin merkiten: alku $t_1={{t1}}\\,\\text{s}$ ja loppu $t_2={{t2}}\\,\\text{s}$. Alun epävarmuus on $u_1={{u1}}\\,\\text{s}$ ja lopun $u_2={{u2}}\\,\\text{s}$.",
-    "kytkin": "Tiedonkeruulaite tallentaa kytkimen aukeamishetken $t_1={{t1}}\\,\\text{s}$ ja sulkeutumishetken $t_2={{t2}}\\,\\text{s}$. Aukeamisen epävarmuus on $u_1={{u1}}\\,\\text{s}$ ja sulkeutumisen $u_2={{u2}}\\,\\text{s}$."
+    "kasikello": "Opiskelija lukee puhelimen sekuntikellosta kokeen alkamis- ja päättymishetken: alku $t_1={{t1}}\\,\\text{s}$ ja loppu $t_2={{t2}}\\,\\text{s}$. Alun epävarmuus on $u_1={{u1}}\\,\\text{s}$ ja lopun $u_2={{u2}}\\,\\text{s}$, koska lopetushetken ajoittaminen on vaikeampaa.",
+    "kytkin": "Tiedonkeruulaite tallentaa kytkimen aukeamishetken $t_1={{t1}}\\,\\text{s}$ ja sulkeutumishetken $t_2={{t2}}\\,\\text{s}$. Aukeamisen epävarmuus on $u_1={{u1}}\\,\\text{s}$ ja sulkeutumisen $u_2={{u2}}\\,\\text{s}$, koska kosketin kimpoilee sulkeutuessaan."
    },
    "kysymys": "Laske erotuksen $\\Delta t=t_2-t_1$ epävarmuus $u(\\Delta t)$ yksikössä $\\text{s}$.",
    "ratkaisu": [
@@ -66,7 +66,7 @@
     "**Kaava.** $u(\\Delta t)=u_1+u_2$",
     "**Muunnokset.** Ei tarvita: kaikki arvot ovat yksikössä $\\text{s}$.",
     "**Sijoitus.** $u(\\Delta t)={{u1}}\\,\\text{s}+{{u2}}\\,\\text{s}$",
-    "**Vastaus.** $u(\\Delta t)={{a}}\\,\\text{s}$. Annetuissa epävarmuuksissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Vastaus.** $u(\\Delta t)={{a}}\\,\\text{s}$. Epävarmuus ilmoitetaan yleensä yhdellä tai kahdella merkitsevällä numerolla. Annetuissa epävarmuuksissa niitä on {{sn}}, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Erotuksen epävarmuus on suurempi kuin kumpikaan yksittäinen epävarmuus: ${{a}}\\,\\text{s}$ on enemmän kuin ${{u1}}\\,\\text{s}$ ja ${{u2}}\\,\\text{s}$."
    ]
   }

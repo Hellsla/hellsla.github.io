@@ -15,7 +15,7 @@
     "**Formula.** $u(\\Delta x)=u_1+u_2$, and since $u_1=u_2=u$, $u(\\Delta x)=u+u$.",
     "**Conversions.** None needed: all values are in $\\text{mm}$.",
     "**Substitution.** $u(\\Delta x)={{u}}\\,\\text{mm}+{{u}}\\,\\text{mm}$",
-    "**Answer.** $u(\\Delta x)={{a}}\\,\\text{mm}$. The given uncertainties have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Answer.** $u(\\Delta x)={{a}}\\,\\text{mm}$. An uncertainty is usually given with one or two significant figures. The given uncertainties have {{sn}}, so the answer has {{sn}}.",
     "**Reasonableness.** The uncertainty of the difference is larger than that of one reading: ${{a}}\\,\\text{mm}>{{u}}\\,\\text{mm}$."
    ]
   },
@@ -32,7 +32,7 @@
     "**Formula.** $u(\\Delta x)=u_1+u_2$, and since $u_1=u_2=u$, $u(\\Delta x)=u+u$.",
     "**Conversions.** None needed: all values are in $\\text{cm}$.",
     "**Substitution.** $u(\\Delta x)={{u}}\\,\\text{cm}+{{u}}\\,\\text{cm}$",
-    "**Answer.** $u(\\Delta x)={{a}}\\,\\text{cm}$. The given uncertainties have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Answer.** $u(\\Delta x)={{a}}\\,\\text{cm}$. An uncertainty is usually given with one or two significant figures. The given uncertainties have {{sn}}, so the answer has {{sn}}.",
     "**Reasonableness.** The uncertainty of the difference is larger than that of one reading: ${{a}}\\,\\text{cm}>{{u}}\\,\\text{cm}$."
    ]
   },
@@ -49,15 +49,15 @@
     "**Formula.** $u(\\Delta m)=u_1+u_2$, and since $u_1=u_2=u$, $u(\\Delta m)=u+u$.",
     "**Conversions.** None needed: all values are in $\\text{g}$.",
     "**Substitution.** $u(\\Delta m)={{u}}\\,\\text{g}+{{u}}\\,\\text{g}$",
-    "**Answer.** $u(\\Delta m)={{a}}\\,\\text{g}$. The given uncertainties have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Answer.** $u(\\Delta m)={{a}}\\,\\text{g}$. An uncertainty is usually given with one or two significant figures. The given uncertainties have {{sn}}, so the answer has {{sn}}.",
     "**Reasonableness.** The uncertainty of the difference is larger than that of one reading: ${{a}}\\,\\text{g}>{{u}}\\,\\text{g}$."
    ]
   },
   "aika": {
    "tilanne": {
     "video": "A student reads two instants from a video: the start of a cart $t_1={{t1}}\\,\\text{s}$ and its finish $t_2={{t2}}\\,\\text{s}$. The uncertainty of the start is $u_1={{u1}}\\,\\text{s}$ and of the finish $u_2={{u2}}\\,\\text{s}$.",
-    "kasikello": "A student notes the start and end of an experiment from a wall clock by hand: start $t_1={{t1}}\\,\\text{s}$ and end $t_2={{t2}}\\,\\text{s}$. The uncertainty of the start is $u_1={{u1}}\\,\\text{s}$ and of the end $u_2={{u2}}\\,\\text{s}$.",
-    "kytkin": "A data logger records the instant a switch opens, $t_1={{t1}}\\,\\text{s}$, and the instant it closes, $t_2={{t2}}\\,\\text{s}$. The uncertainty of opening is $u_1={{u1}}\\,\\text{s}$ and of closing $u_2={{u2}}\\,\\text{s}$."
+    "kasikello": "A student reads the start and end of an experiment from a phone stopwatch: start $t_1={{t1}}\\,\\text{s}$ and end $t_2={{t2}}\\,\\text{s}$. The uncertainty of the start is $u_1={{u1}}\\,\\text{s}$ and of the end $u_2={{u2}}\\,\\text{s}$, because the end is harder to time.",
+    "kytkin": "A data logger records the instant a switch opens, $t_1={{t1}}\\,\\text{s}$, and the instant it closes, $t_2={{t2}}\\,\\text{s}$. The uncertainty of opening is $u_1={{u1}}\\,\\text{s}$ and of closing $u_2={{u2}}\\,\\text{s}$, because the contact bounces when it closes."
    },
    "kysymys": "Calculate the uncertainty $u(\\Delta t)$ of the difference $\\Delta t=t_2-t_1$ in $\\text{s}$.",
    "ratkaisu": [
@@ -66,7 +66,7 @@
     "**Formula.** $u(\\Delta t)=u_1+u_2$",
     "**Conversions.** None needed: all values are in $\\text{s}$.",
     "**Substitution.** $u(\\Delta t)={{u1}}\\,\\text{s}+{{u2}}\\,\\text{s}$",
-    "**Answer.** $u(\\Delta t)={{a}}\\,\\text{s}$. The given uncertainties have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Answer.** $u(\\Delta t)={{a}}\\,\\text{s}$. An uncertainty is usually given with one or two significant figures. The given uncertainties have {{sn}}, so the answer has {{sn}}.",
     "**Reasonableness.** The uncertainty of the difference is larger than either single uncertainty: ${{a}}\\,\\text{s}$ is more than ${{u1}}\\,\\text{s}$ and ${{u2}}\\,\\text{s}$."
    ]
   }

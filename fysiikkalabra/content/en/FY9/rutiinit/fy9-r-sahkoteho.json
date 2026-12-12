@@ -40,7 +40,7 @@
    "tilanne": {
     "vastus": "A student heats water with an electric resistor. The power of the resistor is ${{P}}\\,\\text{W}$ and the voltage ${{U}}\\,\\text{V}$.",
     "polttimo": "The power of a car bulb is ${{P}}\\,\\text{W}$ and its operating voltage ${{U}}\\,\\text{V}$.",
-    "moottori": "A small electric motor takes a power of ${{P}}\\,\\text{W}$ at ${{U}}\\,\\text{V}$."
+    "moottori": "The power of a small electric motor is ${{P}}\\,\\text{W}$ and its voltage ${{U}}\\,\\text{V}$."
    },
    "kysymys": "Calculate the current through the device in $\\text{A}$.",
    "ratkaisu": [

@@ -11,7 +11,7 @@
    "kysymys": "Laske yhden heilahduksen jaksonaika $T$ yksikössä $\\text{s}$.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: 10 heilahduksen aika $t={{t}}\\,\\text{s}$ ja heilahdusten määrä $N=10$. Kysytty: jaksonaika $T$ yksikössä $\\text{s}$.",
-    "**Periaate.** Jaksonaika on yhden täyden heilahduksen kesto. Kun ajan otetaan monelle heilahdukselle, yhden heilahduksen aika saadaan jakamalla kokonaisaika heilahdusten määrällä.",
+    "**Periaate.** Jaksonaika on yhden täyden heilahduksen kesto. Kun aika otetaan monelle heilahdukselle, yhden heilahduksen aika saadaan jakamalla kokonaisaika heilahdusten määrällä.",
     "**Kaava.** $T=\\dfrac{t}{N}$",
     "**Muunnokset.** Ei tarvita: aika on sekunteina.",
     "**Laskeminen.** $T=\\dfrac{ {{t}}\\,\\text{s} }{10}$",
@@ -28,7 +28,7 @@
    "kysymys": "Laske yhden heilahduksen jaksonaika $T$ yksikössä $\\text{s}$.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: 20 heilahduksen aika $t={{t}}\\,\\text{s}$ ja heilahdusten määrä $N=20$. Kysytty: jaksonaika $T$ yksikössä $\\text{s}$.",
-    "**Periaate.** Jaksonaika on yhden täyden heilahduksen kesto. Kun ajan otetaan monelle heilahdukselle, yhden heilahduksen aika saadaan jakamalla kokonaisaika heilahdusten määrällä.",
+    "**Periaate.** Jaksonaika on yhden täyden heilahduksen kesto. Kun aika otetaan monelle heilahdukselle, yhden heilahduksen aika saadaan jakamalla kokonaisaika heilahdusten määrällä.",
     "**Kaava.** $T=\\dfrac{t}{N}$",
     "**Muunnokset.** Ei tarvita: aika on sekunteina.",
     "**Laskeminen.** $T=\\dfrac{ {{t}}\\,\\text{s} }{20}$",

@@ -4,9 +4,9 @@
  "variantit": {
   "nopeus": {
    "tilanne": {
-    "kavelija": "Kävelijän kulkema matka mitataan, ja mittauspisteiden kautta piirretään suora. Suora kulkee pisteiden $(t_1;\\,s_1)=({{t1}}\\,\\text{s};\\,{{s1}}\\,\\text{m})$ ja $(t_2;\\,s_2)=({{t2}}\\,\\text{s};\\,{{s2}}\\,\\text{m})$ kautta. Suoran kulmakerroin on $k=\\dfrac{s_2-s_1}{t_2-t_1}$.",
-    "juoksija": "Juoksijan kulkema matka mitataan, ja mittauspisteiden kautta piirretään suora. Suora kulkee pisteiden $(t_1;\\,s_1)=({{t1}}\\,\\text{s};\\,{{s1}}\\,\\text{m})$ ja $(t_2;\\,s_2)=({{t2}}\\,\\text{s};\\,{{s2}}\\,\\text{m})$ kautta. Suoran kulmakerroin on $k=\\dfrac{s_2-s_1}{t_2-t_1}$.",
-    "pyorailija": "Pyöräilijän kulkema matka mitataan, ja mittauspisteiden kautta piirretään suora. Suora kulkee pisteiden $(t_1;\\,s_1)=({{t1}}\\,\\text{s};\\,{{s1}}\\,\\text{m})$ ja $(t_2;\\,s_2)=({{t2}}\\,\\text{s};\\,{{s2}}\\,\\text{m})$ kautta. Suoran kulmakerroin on $k=\\dfrac{s_2-s_1}{t_2-t_1}$."
+    "kavelija": "Kävelijän etäisyys mittatolpasta mitataan ajan funktiona, ja mittauspisteiden kautta piirretään suora. Suora kulkee pisteiden $(t_1;\\,s_1)=({{t1}}\\,\\text{s};\\,{{s1}}\\,\\text{m})$ ja $(t_2;\\,s_2)=({{t2}}\\,\\text{s};\\,{{s2}}\\,\\text{m})$ kautta. Suoran kulmakerroin on $k=\\dfrac{s_2-s_1}{t_2-t_1}$.",
+    "juoksija": "Juoksijan etäisyys mittatolpasta mitataan ajan funktiona, ja mittauspisteiden kautta piirretään suora. Suora kulkee pisteiden $(t_1;\\,s_1)=({{t1}}\\,\\text{s};\\,{{s1}}\\,\\text{m})$ ja $(t_2;\\,s_2)=({{t2}}\\,\\text{s};\\,{{s2}}\\,\\text{m})$ kautta. Suoran kulmakerroin on $k=\\dfrac{s_2-s_1}{t_2-t_1}$.",
+    "pyorailija": "Pyöräilijän etäisyys mittatolpasta mitataan ajan funktiona, ja mittauspisteiden kautta piirretään suora. Suora kulkee pisteiden $(t_1;\\,s_1)=({{t1}}\\,\\text{s};\\,{{s1}}\\,\\text{m})$ ja $(t_2;\\,s_2)=({{t2}}\\,\\text{s};\\,{{s2}}\\,\\text{m})$ kautta. Suoran kulmakerroin on $k=\\dfrac{s_2-s_1}{t_2-t_1}$."
    },
    "kysymys": "Laske suoran kulmakerroin yksikössä $\\text{m/s}$.",
    "ratkaisu": [
@@ -21,26 +21,26 @@
   },
   "jousi": {
    "tilanne": {
-    "pehmea": "Pehmeän jousen venymä ja siihen tarvittava voima mitataan, ja mittauspisteiden kautta piirretään suora. Suora kulkee pisteiden $(x_1;\\,F_1)=({{x1}}\\,\\text{m};\\,{{f1}}\\,\\text{N})$ ja $(x_2;\\,F_2)=({{x2}}\\,\\text{m};\\,{{f2}}\\,\\text{N})$ kautta. Suoran kulmakerroin on $k=\\dfrac{F_2-F_1}{x_2-x_1}$.",
-    "keski": "Keskijäykän jousen venymä ja siihen tarvittava voima mitataan, ja mittauspisteiden kautta piirretään suora. Suora kulkee pisteiden $(x_1;\\,F_1)=({{x1}}\\,\\text{m};\\,{{f1}}\\,\\text{N})$ ja $(x_2;\\,F_2)=({{x2}}\\,\\text{m};\\,{{f2}}\\,\\text{N})$ kautta. Suoran kulmakerroin on $k=\\dfrac{F_2-F_1}{x_2-x_1}$.",
-    "jaykka": "Jäykän jousen venymä ja siihen tarvittava voima mitataan, ja mittauspisteiden kautta piirretään suora. Suora kulkee pisteiden $(x_1;\\,F_1)=({{x1}}\\,\\text{m};\\,{{f1}}\\,\\text{N})$ ja $(x_2;\\,F_2)=({{x2}}\\,\\text{m};\\,{{f2}}\\,\\text{N})$ kautta. Suoran kulmakerroin on $k=\\dfrac{F_2-F_1}{x_2-x_1}$."
+    "pehmea": "Pehmeän jousen pituus mitataan ripustetun massan funktiona, ja mittauspisteiden kautta piirretään suora. Suora kulkee pisteiden $(m_1;\\,l_1)=({{m1}}\\,\\text{kg};\\,{{l1}}\\,\\text{m})$ ja $(m_2;\\,l_2)=({{m2}}\\,\\text{kg};\\,{{l2}}\\,\\text{m})$ kautta. Suoran kulmakerroin on $k=\\dfrac{l_2-l_1}{m_2-m_1}$.",
+    "keski": "Keskijäykän jousen pituus mitataan ripustetun massan funktiona, ja mittauspisteiden kautta piirretään suora. Suora kulkee pisteiden $(m_1;\\,l_1)=({{m1}}\\,\\text{kg};\\,{{l1}}\\,\\text{m})$ ja $(m_2;\\,l_2)=({{m2}}\\,\\text{kg};\\,{{l2}}\\,\\text{m})$ kautta. Suoran kulmakerroin on $k=\\dfrac{l_2-l_1}{m_2-m_1}$.",
+    "jaykka": "Jäykän jousen pituus mitataan ripustetun massan funktiona, ja mittauspisteiden kautta piirretään suora. Suora kulkee pisteiden $(m_1;\\,l_1)=({{m1}}\\,\\text{kg};\\,{{l1}}\\,\\text{m})$ ja $(m_2;\\,l_2)=({{m2}}\\,\\text{kg};\\,{{l2}}\\,\\text{m})$ kautta. Suoran kulmakerroin on $k=\\dfrac{l_2-l_1}{m_2-m_1}$."
    },
-   "kysymys": "Laske suoran kulmakerroin yksikössä $\\text{N/m}$.",
+   "kysymys": "Laske suoran kulmakerroin yksikössä $\\text{m/kg}$.",
    "ratkaisu": [
-    "**Annettu ja kysytty.** Annettu: $x_1={{x1}}\\,\\text{m}$, $F_1={{f1}}\\,\\text{N}$, $x_2={{x2}}\\,\\text{m}$, $F_2={{f2}}\\,\\text{N}$. Kysytty: suoran kulmakerroin $k$ yksikössä $\\text{N/m}$.",
+    "**Annettu ja kysytty.** Annettu: $m_1={{m1}}\\,\\text{kg}$, $l_1={{l1}}\\,\\text{m}$, $m_2={{m2}}\\,\\text{kg}$, $l_2={{l2}}\\,\\text{m}$. Kysytty: suoran kulmakerroin $k$ yksikössä $\\text{m/kg}$.",
     "**Periaate.** Kulmakerroin kertoo, kuinka jyrkästi suora nousee. Se on pystysuuntainen muutos jaettuna vaakasuuntaisella muutoksella kahden suoran pisteen välillä. Molemmista pisteistä lasketaan erotus.",
-    "**Kaava.** $k=\\dfrac{F_2-F_1}{x_2-x_1}$",
-    "**Muunnokset.** Ei tarvita: arvot ovat jo yksiköissä $\\text{N}$ ja $\\text{m}$.",
-    "**Laskeminen.** $k=\\dfrac{ {{f2}}\\,\\text{N}-{{f1}}\\,\\text{N} }{ {{x2}}\\,\\text{m}-{{x1}}\\,\\text{m} }$",
-    "**Vastaus.** $k={{a}}\\,\\text{N/m}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?** Suora nousee, joten kulmakertoimen pitää olla positiivinen, ja ${{a}}\\,\\text{N/m}$ kertaa $x_2-x_1$ antaa suunnilleen erotuksen $F_2-F_1$."
+    "**Kaava.** $k=\\dfrac{l_2-l_1}{m_2-m_1}$",
+    "**Muunnokset.** Ei tarvita: arvot ovat jo yksiköissä $\\text{m}$ ja $\\text{kg}$.",
+    "**Laskeminen.** $k=\\dfrac{ {{l2}}\\,\\text{m}-{{l1}}\\,\\text{m} }{ {{m2}}\\,\\text{kg}-{{m1}}\\,\\text{kg} }$",
+    "**Vastaus.** $k={{a}}\\,\\text{m/kg}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Suora nousee, joten kulmakertoimen pitää olla positiivinen, ja ${{a}}\\,\\text{m/kg}$ kertaa $m_2-m_1$ antaa suunnilleen erotuksen $l_2-l_1$."
    ]
   },
   "lampotila": {
    "tilanne": {
-    "kattila": "Kattilassa lämpenevän veden lämpötila mitataan, ja mittauspisteiden kautta piirretään suora. Suora kulkee pisteiden $(t_1;\\,T_1)=({{t1}}\\,\\text{min};\\,{{tl1}}\\,\\text{K})$ ja $(t_2;\\,T_2)=({{t2}}\\,\\text{min};\\,{{tl2}}\\,\\text{K})$ kautta. Suoran kulmakerroin on $k=\\dfrac{T_2-T_1}{t_2-t_1}$.",
-    "neste": "Kuumennettavan nesteen lämpötila mitataan, ja mittauspisteiden kautta piirretään suora. Suora kulkee pisteiden $(t_1;\\,T_1)=({{t1}}\\,\\text{min};\\,{{tl1}}\\,\\text{K})$ ja $(t_2;\\,T_2)=({{t2}}\\,\\text{min};\\,{{tl2}}\\,\\text{K})$ kautta. Suoran kulmakerroin on $k=\\dfrac{T_2-T_1}{t_2-t_1}$.",
-    "huone": "Auringon lämmittämän huoneen lämpötila mitataan, ja mittauspisteiden kautta piirretään suora. Suora kulkee pisteiden $(t_1;\\,T_1)=({{t1}}\\,\\text{min};\\,{{tl1}}\\,\\text{K})$ ja $(t_2;\\,T_2)=({{t2}}\\,\\text{min};\\,{{tl2}}\\,\\text{K})$ kautta. Suoran kulmakerroin on $k=\\dfrac{T_2-T_1}{t_2-t_1}$."
+    "kattila": "Kattilassa lämpenevän veden lämpötila mitataan ajan funktiona, ja mittauspisteiden kautta piirretään suora. Suora kulkee pisteiden $(t_1;\\,T_1)=({{t1}}\\,\\text{min};\\,{{tl1}}\\,\\text{K})$ ja $(t_2;\\,T_2)=({{t2}}\\,\\text{min};\\,{{tl2}}\\,\\text{K})$ kautta. Suoran kulmakerroin on $k=\\dfrac{T_2-T_1}{t_2-t_1}$.",
+    "neste": "Kuumennettavan nesteen lämpötila mitataan ajan funktiona, ja mittauspisteiden kautta piirretään suora. Suora kulkee pisteiden $(t_1;\\,T_1)=({{t1}}\\,\\text{min};\\,{{tl1}}\\,\\text{K})$ ja $(t_2;\\,T_2)=({{t2}}\\,\\text{min};\\,{{tl2}}\\,\\text{K})$ kautta. Suoran kulmakerroin on $k=\\dfrac{T_2-T_1}{t_2-t_1}$.",
+    "oljy": "Levyllä lämpenevän öljyn lämpötila mitataan ajan funktiona, ja mittauspisteiden kautta piirretään suora. Suora kulkee pisteiden $(t_1;\\,T_1)=({{t1}}\\,\\text{min};\\,{{tl1}}\\,\\text{K})$ ja $(t_2;\\,T_2)=({{t2}}\\,\\text{min};\\,{{tl2}}\\,\\text{K})$ kautta. Suoran kulmakerroin on $k=\\dfrac{T_2-T_1}{t_2-t_1}$."
    },
    "kysymys": "Laske suoran kulmakerroin yksikössä $\\text{K/min}$.",
    "ratkaisu": [
@@ -56,13 +56,13 @@
  },
  "virheet": {
   "nopeus-kaanteinen": "Tulos on kulmakerroin väärin päin. Kulmakerroin on suureen $s$ muutos jaettuna suureen $t$ muutoksella, ei toisin päin.",
-  "nopeus-origo": "Jaoit vain toisen pisteen arvot keskenään, jolloin saat origon kautta kulkevan suoran kulmakertoimen. Tämä suora ei kulje origon kautta, joten laske molempien pisteiden erotukset: $k=\\dfrac{s_2-s_1}{t_2-t_1}$.",
+  "nopeus-origo": "Jaoit vain toisen pisteen arvot keskenään, jolloin saat origon kautta kulkevan suoran kulmakertoimen. Tämä suora ei kulje origon kautta, joten laske kummankin pisteen erotukset.",
   "nopeus-vain-x2": "Jakajassa on vain $t_2$. Jakajaan tulee erotus $t_2-t_1$, kuten osoittajassa on erotus.",
-  "jousi-kaanteinen": "Tulos on kulmakerroin väärin päin. Kulmakerroin on suureen $F$ muutos jaettuna suureen $x$ muutoksella, ei toisin päin.",
-  "jousi-origo": "Jaoit vain toisen pisteen arvot keskenään, jolloin saat origon kautta kulkevan suoran kulmakertoimen. Tämä suora ei kulje origon kautta, joten laske molempien pisteiden erotukset: $k=\\dfrac{F_2-F_1}{x_2-x_1}$.",
-  "jousi-vain-x2": "Jakajassa on vain $x_2$. Jakajaan tulee erotus $x_2-x_1$, kuten osoittajassa on erotus.",
+  "jousi-kaanteinen": "Tulos on kulmakerroin väärin päin. Kulmakerroin on suureen $l$ muutos jaettuna suureen $m$ muutoksella, ei toisin päin.",
+  "jousi-origo": "Jaoit vain toisen pisteen arvot keskenään, jolloin saat origon kautta kulkevan suoran kulmakertoimen. Tämä suora ei kulje origon kautta, joten laske kummankin pisteen erotukset.",
+  "jousi-vain-x2": "Jakajassa on vain $m_2$. Jakajaan tulee erotus $m_2-m_1$, kuten osoittajassa on erotus.",
   "lampotila-kaanteinen": "Tulos on kulmakerroin väärin päin. Kulmakerroin on suureen $T$ muutos jaettuna suureen $t$ muutoksella, ei toisin päin.",
-  "lampotila-origo": "Jaoit vain toisen pisteen arvot keskenään, jolloin saat origon kautta kulkevan suoran kulmakertoimen. Tämä suora ei kulje origon kautta, joten laske molempien pisteiden erotukset: $k=\\dfrac{T_2-T_1}{t_2-t_1}$.",
+  "lampotila-origo": "Jaoit vain toisen pisteen arvot keskenään, jolloin saat origon kautta kulkevan suoran kulmakertoimen. Tämä suora ei kulje origon kautta, joten laske kummankin pisteen erotukset.",
   "lampotila-vain-x2": "Jakajassa on vain $t_2$. Jakajaan tulee erotus $t_2-t_1$, kuten osoittajassa on erotus."
  }
 }

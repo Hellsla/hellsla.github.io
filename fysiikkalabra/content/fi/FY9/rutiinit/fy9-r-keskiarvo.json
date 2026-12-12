@@ -6,7 +6,7 @@
    "tilanne": {
     "heilahdus": "Mittaat heilurin 10 heilahduksen ajan neljä kertaa: ${{x1}}\\,\\text{s}$, ${{x2}}\\,\\text{s}$, ${{x3}}\\,\\text{s}$ ja ${{x4}}\\,\\text{s}$. Mittaustulosten keskiarvo on $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$.",
     "pallo": "Pudotat pallon kahden metrin korkeudesta ja mittaat putoamisajan neljä kertaa: ${{x1}}\\,\\text{s}$, ${{x2}}\\,\\text{s}$, ${{x3}}\\,\\text{s}$ ja ${{x4}}\\,\\text{s}$. Mittaustulosten keskiarvo on $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$.",
-    "juoksu": "Kello mittaa saman oppilaan 50 metrin juoksuajan neljällä juoksulla: ${{x1}}\\,\\text{s}$, ${{x2}}\\,\\text{s}$, ${{x3}}\\,\\text{s}$ ja ${{x4}}\\,\\text{s}$. Mittaustulosten keskiarvo on $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$."
+    "juoksu": "Mittaat sekuntikellolla saman oppilaan 50 metrin juoksuajan neljällä juoksulla: ${{x1}}\\,\\text{s}$, ${{x2}}\\,\\text{s}$, ${{x3}}\\,\\text{s}$ ja ${{x4}}\\,\\text{s}$. Mittaustulosten keskiarvo on $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$."
    },
    "kysymys": "Laske keskiarvo yksikössä $\\text{s}$.",
    "ratkaisu": [
@@ -16,7 +16,7 @@
     "**Muunnokset.** Ei tarvita: kaikki tulokset ovat samassa yksikössä $\\text{s}$.",
     "**Sijoitus.** $\\bar{x}=\\dfrac{ {{x1}}\\,\\text{s}+{{x2}}\\,\\text{s}+{{x3}}\\,\\text{s}+{{x4}}\\,\\text{s} }{4}$",
     "**Vastaus.** $\\bar{x}={{a}}\\,\\text{s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Keskiarvon pitää olla pienimmän ja suurimman tuloksen välissä, ja ${{a}}\\,\\text{s}$ on."
+    "**Järkevyys.** Keskiarvon pitää olla pienimmän ja suurimman tuloksen välissä, ja tulos ${{a}}\\,\\text{s}$ on tällä välillä."
    ]
   },
   "pituus": {
@@ -33,14 +33,14 @@
     "**Muunnokset.** Ei tarvita: kaikki tulokset ovat samassa yksikössä $\\text{cm}$.",
     "**Sijoitus.** $\\bar{x}=\\dfrac{ {{x1}}\\,\\text{cm}+{{x2}}\\,\\text{cm}+{{x3}}\\,\\text{cm}+{{x4}}\\,\\text{cm} }{4}$",
     "**Vastaus.** $\\bar{x}={{a}}\\,\\text{cm}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Keskiarvon pitää olla pienimmän ja suurimman tuloksen välissä, ja ${{a}}\\,\\text{cm}$ on."
+    "**Järkevyys.** Keskiarvon pitää olla pienimmän ja suurimman tuloksen välissä, ja tulos ${{a}}\\,\\text{cm}$ on tällä välillä."
    ]
   },
   "massa": {
    "tilanne": {
-    "peruna": "Punnitset neljä samanlaista perunaa, ja niiden massat ovat ${{x1}}\\,\\text{g}$, ${{x2}}\\,\\text{g}$, ${{x3}}\\,\\text{g}$ ja ${{x4}}\\,\\text{g}$. Mittaustulosten keskiarvo on $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$.",
-    "omena": "Punnitset neljä omenaa, ja niiden massat ovat ${{x1}}\\,\\text{g}$, ${{x2}}\\,\\text{g}$, ${{x3}}\\,\\text{g}$ ja ${{x4}}\\,\\text{g}$. Mittaustulosten keskiarvo on $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$.",
-    "muna": "Punnitset neljä kananmunaa tarkkuusvaa'alla, ja niiden massat ovat ${{x1}}\\,\\text{g}$, ${{x2}}\\,\\text{g}$, ${{x3}}\\,\\text{g}$ ja ${{x4}}\\,\\text{g}$. Mittaustulosten keskiarvo on $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$."
+    "peruna": "Punnitset saman perunan neljä kertaa keittiövaa'alla, ja lukemat ovat ${{x1}}\\,\\text{g}$, ${{x2}}\\,\\text{g}$, ${{x3}}\\,\\text{g}$ ja ${{x4}}\\,\\text{g}$. Mittaustulosten keskiarvo on $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$.",
+    "omena": "Punnitset saman omenan neljä kertaa keittiövaa'alla, ja lukemat ovat ${{x1}}\\,\\text{g}$, ${{x2}}\\,\\text{g}$, ${{x3}}\\,\\text{g}$ ja ${{x4}}\\,\\text{g}$. Mittaustulosten keskiarvo on $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$.",
+    "muna": "Punnitset saman kananmunan neljä kertaa tarkkuusvaa'alla, ja lukemat ovat ${{x1}}\\,\\text{g}$, ${{x2}}\\,\\text{g}$, ${{x3}}\\,\\text{g}$ ja ${{x4}}\\,\\text{g}$. Mittaustulosten keskiarvo on $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$."
    },
    "kysymys": "Laske keskiarvo yksikössä $\\text{g}$.",
    "ratkaisu": [
@@ -50,7 +50,7 @@
     "**Muunnokset.** Ei tarvita: kaikki tulokset ovat samassa yksikössä $\\text{g}$.",
     "**Sijoitus.** $\\bar{x}=\\dfrac{ {{x1}}\\,\\text{g}+{{x2}}\\,\\text{g}+{{x3}}\\,\\text{g}+{{x4}}\\,\\text{g} }{4}$",
     "**Vastaus.** $\\bar{x}={{a}}\\,\\text{g}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Keskiarvon pitää olla pienimmän ja suurimman tuloksen välissä, ja ${{a}}\\,\\text{g}$ on."
+    "**Järkevyys.** Keskiarvon pitää olla pienimmän ja suurimman tuloksen välissä, ja tulos ${{a}}\\,\\text{g}$ on tällä välillä."
    ]
   }
  },

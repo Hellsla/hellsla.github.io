@@ -33,7 +33,7 @@
     "**Muunnokset.** Massa on tonneina: $1\\,\\text{t}=1000\\,\\text{kg}$, joten $m={{m}}\\cdot1000\\,\\text{kg}$. Tulos muunnetaan kilojouleiksi: $1\\,\\text{kJ}=1000\\,\\text{J}$.",
     "**Sijoitus.** $E_\\text{k}=\\tfrac12\\cdot{{m}}\\cdot1000\\,\\text{kg}\\cdot\\left({{v}}\\,\\text{m/s}\\right)^2\\cdot\\dfrac{1\\,\\text{kJ}}{1000\\,\\text{J}}$",
     "**Vastaus.** $E_\\text{k}={{a}}\\,\\text{kJ}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Tarkistus: kun nopeus kaksinkertaistuu, liike-energia nelinkertaistuu. Tässä massa ${{m}}\\,\\text{t}$ ja nopeus ${{v}}\\,\\text{m/s}$ antavat ${{a}}\\,\\text{kJ}$: noin puolet massasta kertaa nopeuden neliö tuhansina jouleina."
+    "**Järkevyys.** Tarkistus: $\\dfrac{2E_\\text{k}}{v^2}=\\dfrac{2\\cdot{{a}}\\cdot1000\\,\\text{J}}{\\left({{v}}\\,\\text{m/s}\\right)^2}\\approx{{m}}\\cdot1000\\,\\text{kg}$."
    ]
   },
   "ek-kmh": {
@@ -50,7 +50,7 @@
     "**Muunnokset.** Nopeus on yksikössä $\\text{km/h}$: $1\\,\\text{km/h}=\\dfrac{1}{3{,}6}\\,\\text{m/s}$, joten $v=\\dfrac{ {{v}} }{3{,}6}\\,\\text{m/s}$. Tulos muunnetaan kilojouleiksi: $1\\,\\text{kJ}=1000\\,\\text{J}$.",
     "**Sijoitus.** $E_\\text{k}=\\tfrac12\\cdot{{m}}\\,\\text{kg}\\cdot\\left(\\dfrac{ {{v}} }{3{,}6}\\,\\text{m/s}\\right)^2\\cdot\\dfrac{1\\,\\text{kJ}}{1000\\,\\text{J}}$",
     "**Vastaus.** $E_\\text{k}={{a}}\\,\\text{kJ}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Tarkistus: kun nopeus kaksinkertaistuu, liike-energia nelinkertaistuu. Massa ${{m}}\\,\\text{kg}$ ja nopeus ${{v}}\\,\\text{km/h}$ antavat ${{a}}\\,\\text{kJ}$, joka on tämän kokoiselle kulkuneuvolle kilojoulen kokoluokkaa."
+    "**Järkevyys.** Tarkistus: $\\dfrac{2E_\\text{k}}{v^2}=\\dfrac{2\\cdot{{a}}\\cdot1000\\,\\text{J}}{\\left(\\dfrac{ {{v}} }{3{,}6}\\,\\text{m/s}\\right)^2}\\approx{{m}}\\,\\text{kg}$."
    ]
   }
  },
