@@ -1,18 +1,12 @@
-VERDICT: FAIL
-CONTENT-HASH: 7ef4ff75d6d3c6f8
+VERDICT: PASS
+CONTENT-HASH: 829f31cefa9fbbe4
 
 ## Blocking
-1. **jousi-variantti on ristiriidassa Hooken lain kanssa ja opettaa väärää mallia.** Tilanne on "jousen venymä ja voima", mutta pisteet eivät ole verrannollisia: esim. rivi 0000: x=0,0300 m, F=0,500 N (F/x=16,7 N/m) ja x=0,100 m, F=3,00 N (F/x=30 N/m); jäykällä jousella 67 vs 140 N/m. Jousen F-x-suora kulkee origon kautta, joten oppilas, joka tuntee F=kx, saa F/x:stä eri vastauksen kuin kaksi pistettä antaa. Palaute "jousi-origo" väittää lisäksi "Tämä suora ei kulje origon kautta", mikä on fysikaalisesti väärin jouselle. Korjaus: kuvaa muuttujat jousen pituutena (ei venymänä) tai tee F-x-pisteet verrannollisiksi; vaihtoehtoisesti poista jousi-variantti.
+None.
 
 ## Polish
-- nopeus-variantti: "kulkema matka" alkaa nollasta, joten suora kulkisi lähes origon kautta; käytä "paikka lähtöviivasta" tai "kuljettu matka t1:n jälkeen" tai pidä origo-palaute neutraalina.
-- Origo-palaute toistaa koko kaavan; riittäisi nimetä lipsahdus ja viitata tilanteen kaavaan.
-- Merkitsevät numerot erotuksissa (esim. 10,0 s - 2,00 s = 8,0 s) antavat vähemmän kuin {{sn}}; tämä on fysiikan katselmoijan asia, mutta ratkaisuteksti "annetuissa arvoissa on 3" voi harhauttaa.
-- fi-easy: "**Onko järkevä?.**" -otsikossa ylimääräinen piste.
+- Origo-palaute ei enää toista kaavaa; hyvä. Nopeus-variantin "etäisyys mittatolpasta" ratkaisee aiemman origo-huomion.
+- Jousi: kulmakerroin m/kg on vähemmän tuttu kuin N/m; hyväksyttävä, koska pituus-massa-kuvaaja on aito mittaus (jatkossa voisi kysyä käänteisluvun yhteyden jousivakioon eri kortissa).
 
 ## Checked
-Hash alussa/lopussa sama.
-- Taito yksi (kulmakerroin kahdesta pisteestä), kolme asiayhteyttä (nopeus, jousi, lämpötila) vaihtelevat pinnallisesti; arvoalueet leveät mutta vastausalueet järkeviä (lämpötila 0,06-8,9 K/min).
-- Virheet: käänteinen, origo, vain toinen aika; kukin nimeää yhden lipsahduksen, ei lukua, sävy neutraali.
-- Ratkaisu: periaate, kaava, sijoitus erotuksin, järkevyys (suora nousee, k·Δx ≈ Δy) opettaa; fi-easy selittää "kulmakertoimen" jyrkkyytenä.
-- Ei painetta, ei ajastinta.
+Kierros 2 (delta). Aiempi Blocking (jousi: F ja venymä eivät verrannollisia, palaute väitti virheellisesti) korjattu: jousi-variantti on nyt jousen pituus l ripustetun massan m funktiona, jolloin suora ei kulje origon kautta ja palaute "ei kulje origon kautta" on fysikaalisesti oikein. Uudet alueet tarkistettu: m 0,1-0,9 kg, l 0,10-0,30 m, kulmakertoimet 0,1-0,43 m/kg uskottavia, l2>l1 kaikissa. Muuttujanimet (m1,l1,m2,l2) ja virhepalautteet (-kaanteinen, -origo, -vain-x2) päivitetty johdonmukaisesti; fi-easy-versio ja lisätty öljy-tilanne luettu. "Onko järkevä?." korjattu. Hash alussa ja lopussa sama.
