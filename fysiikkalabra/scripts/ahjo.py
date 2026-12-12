@@ -372,7 +372,8 @@ def count(ui, key, n): return ui[key]["one" if n == 1 else "other"].replace("{n}
 def nav(d, current):
     u = d["ui"]
     items = [(PAGE, u["nav_home"]), (PAGE + "#opintojaksot", u["nav_courses"]), (BANK, u["nav_bank"]), (PROJECTS, u["nav_projects"]),
-             (PAGE + "#laitteisto", u["nav_equipment"]), (SAFETY, u["nav_safety"])]
+             (PAGE + "#laitteisto", u["nav_equipment"]), (SAFETY, u["nav_safety"])] \
+        + ([(u["nav_tools_href"], u["nav_tools"])] if u.get("nav_tools_href") else [])   # Ahjo – opettajan työkalut (work queue 79.1b, teacher B 373): the link both ways
     return (f'<nav class="ahjo-nav" aria-label="{esc(u["nav_label"])}"><ul>'
             + "".join(f'<li><a href="{h}"{" aria-current=\"page\"" if h == current else ""}>{esc(t)}</a></li>' for h, t in items)
             + '</ul></nav>')

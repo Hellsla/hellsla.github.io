@@ -12,6 +12,8 @@
     "nav_bank": "Resource bank",
     "nav_equipment": "Equipment",
     "nav_safety": "Safety",
+    "nav_tools": "Teacher tools",
+    "nav_tools_href": "tyokalut/ahjo/en/index.html",
     "courses_h": "Ahjo's courses",
     "courses_lead": "Ahjo 1 and Ahjo 2 are Kiviruukin lukio's own courses that use Ahjo's equipment and shared guides.",
     "course_status_planned": "Being planned",
