@@ -2837,6 +2837,7 @@
     "velocity": "velocity {{dir}};"
   },
   "units": {
+    "stage_label": "Lesson stages",
     "language_note_en": "This course is taught in English.",
     "authors": "Authors",
     "and": "and",

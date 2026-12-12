@@ -2837,6 +2837,7 @@
     "velocity": "nopeus {{dir}};"
   },
   "units": {
+    "stage_label": "Oppitunnin vaiheet",
     "language_note_en": "Tämä opintojakso on englanniksi. Oppitunnit ovat sivuston englanninkielisessä osassa.",
     "authors": "Tekijät",
     "and": "ja",

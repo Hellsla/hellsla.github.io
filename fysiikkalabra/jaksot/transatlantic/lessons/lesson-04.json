@@ -25,7 +25,7 @@
       "type": "lista",
       "id": "objectives",
       "items": [
-        "introduce yourself and ask a partner two questions in clear English, live or in writing;",
+        "introduce yourself and ask a partner (or the reader your teacher names) two questions in clear English, live or in writing;",
         "say two things that Ahjo and the Garage have in common and one difference;",
         "use polite frames to suggest an idea, agree, disagree and decide together;",
         "turn a shared problem into a research question that two schools can test with the same method;",
@@ -128,7 +128,7 @@
       "lead": "Read the two columns. What is the same and what is different? Use the frame “Both … , but Ahjo … while the Garage …” in your two sentences. Press the buttons to show one column or both.",
       "head": [
         "Ahjo (Finland)",
-        "The Garage (Orlando)"
+        "The Garage (US idea)"
       ],
       "rows": [
         {
@@ -184,7 +184,7 @@
       "type": "teksti",
       "id": "clock",
       "text": [
-        "Finland and Florida are in different time zones. From spring to autumn, Finland is on $\\text{UTC}+3$ and Orlando, Florida on $\\text{UTC}-4$, so Finland is seven hours ahead (the west of Florida is on another time zone):",
+        "If your partners are in Florida, you are in different time zones. From spring to autumn, Finland is on $\\text{UTC}+3$ and Orlando, Florida on $\\text{UTC}-4$, so Finland is seven hours ahead (the west of Florida is on another time zone):",
         "$$t_\\text{Florida}=t_\\text{Finland}-7\\,\\text{h}$$",
         "The two countries change their clocks on different days, so for one to three weeks twice a year the gap is six hours. In winter Finland is on $\\text{UTC}+2$ and Orlando on $\\text{UTC}-5$, and the gap is again seven hours. Always check the gap for the exact date on a world-clock page before you plan a call."
       ],
@@ -252,7 +252,7 @@
       "id": "work-activities",
       "items": [
         "Prepare: read the safety list, write your guesses and your introduction card ($4\\,\\text{min}$).",
-        "Introduce yourself to your partner team, live or in writing, and ask two questions ($8\\,\\text{min}$).",
+        "Introduce yourself to your partner team (or the reader your teacher names), live or in writing, and ask two questions ($8\\,\\text{min}$).",
         "Form your international team of four to six students and agree how to talk ($4\\,\\text{min}$).",
         "Brainstorm shared research challenges and choose one question that you can test in the same way in both places ($10\\,\\text{min}$).",
         "Set up the editorial team: choose roles and a first list of topics ($4\\,\\text{min}$).",
@@ -268,7 +268,7 @@
       "type": "teksti",
       "id": "predict",
       "text": [
-        "Before you meet your partners, write three guesses about their school in your notebook, for example about a school day, how they work in a project or what they find difficult. Use the frame: “I guess that …”.",
+        "Before you meet your partners (or read about them), write three guesses about their school in your notebook, for example about a school day, how they work in a project or what they find difficult. Use the frame: “I guess that …”.",
         "After the introductions, mark each guess: right, wrong or I do not know. A wrong guess is useful: it shows where you must ask."
       ],
       "title": "Predict first"

@@ -2829,6 +2829,7 @@
     "velocity": "nopeus {{dir}};"
   },
   "units": {
+    "stage_label": "Oppitunnin vaiheet",
     "language_note_en": "Opintojakso opiskellaan englanniksi. Oppituntien sivut ovat sivuston englanninkielisessä osassa.",
     "authors": "Tekijät",
     "and": "ja",
