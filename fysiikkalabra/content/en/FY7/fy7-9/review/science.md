@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 29bcbfe69b78f8f1
+CONTENT-HASH: e7b1d5a9635adad7
 
 ## Blocking
 
 ## Polish
-- inquiry.json:20 (hook `question`) — The shortened hook text no longer mentions the thermal camera, but the question still asks what it sees. The Why line (lesson.md:3) and the spectrum table give the context, so this is not an error. — Optionally keep half a sentence on the thermal camera in the hook text.
 
 ## Checked
-- Delta only (hook text, basalt caption); no numbers or symbols changed.
-- Hook: "as it gets hotter its colour changes" is correct and no longer gives the colour order before the prediction.
-- Basalt caption: the grey is reflected daylight, and the own radiation is almost only infrared, which the eye cannot see. This is the correct mechanism and fixes my earlier Polish item. It agrees with the theory, the 300 K peak of about 9.7 µm and the sim's "under 0.01 %" visible share.
-- The rest of the lesson is unchanged since my PASS at 4767acb6926783d8 (the hash was the same at the start and the end).
+- Delta: Prediction 1 now `layout: figures`, with a figure key on each option. The texts, the correct flag (peak halves) and the feedback are unchanged.
+- Recomputed with Wien's law, λ_max = b/T, b = 2.898·10⁻³ m·K: 966 nm at 3000 K and 483 nm at 6000 K. The feedback numbers and "λ_max T stays the same" are right, and exactly one option is correct.
+- opt-peak-half/double/taller/quarter (figures.py `_opt_peak`, peak at λ0/2, 2λ0, λ0, λ0/4 on the same dashed 3000 K Planck curve): each marker matches its option text, and no figure gives away the verdict.
+- Each figure draws only a marker for the new peak, not the new curve's shape. The descriptions (figures.json) say that the hotter body's peak is always higher (true: Planck curves for different T never cross) and that the marker height is not to scale (the real 6000 K peak is 2⁵ = 32 times higher). So the drawing leaves no wrong quantitative picture.
+- The distractors' feedback (shift to shorter wavelengths, the colour change, inverse proportionality) is still right.
+- Hash the same at start and end.
