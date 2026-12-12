@@ -1,0 +1,1018 @@
+{
+ "v": 1,
+ "tehtavat": [
+  {
+   "id": "p-1",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "communication"
+   ],
+   "min": 1,
+   "review": [
+    "fy8-1"
+   ],
+   "nimi": "Pieni fotonienergia, kirkas valo",
+   "kysymys": "Metallilevyn irrotustyö on $2{,}3\\,\\text{eV}$. Levyä valaistaan erittäin kirkkaalla punaisella valolla, jonka fotonin energia on $1{,}9\\,\\text{eV}$. Mitä tapahtuu?",
+   "choices": [
+    {
+     "text": "Elektroneja irtoaa, kun valo on riittävän kirkasta.",
+     "feedback": "Kirkkaus kasvattaa fotonien määrää, ei yhden fotonin energiaa. Yksi elektroni irtoaa vain, jos yksi fotoni antaa sille vähintään irrotustyön verran energiaa."
+    },
+    {
+     "text": "Elektroneja irtoaa, mutta ne ovat hitaita.",
+     "feedback": "Jos fotonin energia on pienempi kuin irrotustyö, elektroni ei irtoa lainkaan. Hitaita elektroneja ei synny."
+    },
+    {
+     "text": "Elektroneja ei irtoa, koska fotonin energia on pienempi kuin irrotustyö.",
+     "correct": true,
+     "feedback": "Oikein. Ehto on $hf \\geq W$, ja $1{,}9\\,\\text{eV} < 2{,}3\\,\\text{eV}$. Valon kirkkaus ei muuta tätä."
+    },
+    {
+     "text": "Elektroneja irtoaa, kun levyä valaistaan riittävän pitkään.",
+     "feedback": "Ilmiö ei kerry ajan mukana. Elektroni irtoaa heti, jos yksi fotoni riittää, ja ei koskaan, jos yksikään fotoni ei riitä."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Elektroni irtoaa metallista vain, jos yksittäisen fotonin energia on vähintään irrotustyö: $hf \\geq W$.",
+    "**Päätelmä:** $hf = 1{,}9\\,\\text{eV} < W = 2{,}3\\,\\text{eV}$, joten yksikään fotoni ei irrota elektronia. Kirkkaus lisää fotonien lukumäärää, mutta ei yksittäisen fotonin energiaa."
+   ]
+  },
+  {
+   "id": "p-2",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "graph"
+   ],
+   "min": 2,
+   "review": [
+    "fy8-1"
+   ],
+   "figure": "fy8-1/kuvaaja-ab",
+   "nimi": "Kumman metallin irrotustyö on suurempi?",
+   "kysymys": "Kuvassa on kahden metallin, A:n ja B:n, irtoavien elektronien suurin liike-energia valon taajuuden funktiona. Kumman metallin irrotustyö on suurempi?",
+   "choices": [
+    {
+     "text": "Metallin A, koska sen suora alkaa pienemmältä taajuudelta.",
+     "feedback": "Pienempi rajataajuus tarkoittaa pienempää irrotustyötä: $W = hf_0$. Metallin A irrotustyö on pienempi."
+    },
+    {
+     "text": "Metallin B, koska sen suora alkaa suuremmalta rajataajuudelta.",
+     "correct": true,
+     "feedback": "Oikein. Irrotustyö on $W = hf_0$, joten suurempi rajataajuus tarkoittaa suurempaa irrotustyötä."
+    },
+    {
+     "text": "Niillä on sama irrotustyö, koska suorat ovat yhdensuuntaiset.",
+     "feedback": "Suorien kulmakerroin on kummallakin $h$, ja siksi ne ovat yhdensuuntaiset. Irrotustyön kertoo suoran leikkauskohta taajuusakselilla."
+    },
+    {
+     "text": "Sitä ei voi päätellä, koska kuvassa ei ole irrotustyötä merkitty.",
+     "feedback": "Irrotustyö saadaan rajataajuudesta: $W = hf_0$. Rajataajuuden voi lukea suoran alkupisteestä."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Valosähköisessä ilmiössä $E_\\text{k,max} = hf - W$. Suora alkaa rajataajuudelta $f_0$, jolla $hf_0 = W$.",
+    "**Päätelmä:** Metallin B suora alkaa suuremmalta taajuudelta kuin metallin A. Siksi $W_\\text{B} = hf_{0,\\text{B}} > W_\\text{A}$."
+   ]
+  },
+  {
+   "id": "p-3",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "graph"
+   ],
+   "min": 2,
+   "review": [
+    "fy8-2"
+   ],
+   "figure": "fy8-2/lamp-spectrum",
+   "nimi": "Mitä spektriviivat kertovat?",
+   "kysymys": "Kuvassa on tuntemattoman lampun emissiospektri. Siinä on muutama kapea väriviiva mustalla pohjalla. Mitä tämä kertoo lampun kaasun atomeista?",
+   "choices": [
+    {
+     "text": "Atomit lähettävät kaikkia aallonpituuksia, mutta silmä erottaa vain muutaman.",
+     "feedback": "Jos kaikkia aallonpituuksia lähetettäisiin, spektri olisi jatkuva. Mustat välit tarkoittavat, ettei niillä aallonpituuksilla lähetetä valoa."
+    },
+    {
+     "text": "Atomien energiatasot ovat erillisiä, ja viiva syntyy, kun elektroni siirtyy tasolta toiselle ja lähettää fotonin.",
+     "correct": true,
+     "feedback": "Oikein. Fotonin energia on tasojen erotus $E_\\text{y} - E_\\text{a}$, ja jokainen siirtymä antaa oman aallonpituutensa."
+    },
+    {
+     "text": "Atomien energia voi saada mitä tahansa arvoja, mutta lamppu on värillinen.",
+     "feedback": "Jos energiat olisivat jatkuvia, spektri olisi jatkuva. Erilliset viivat osoittavat erilliset energiatasot."
+    },
+    {
+     "text": "Viivat ovat lampun lasin väriä, eivät atomien.",
+     "feedback": "Viivojen paikat riippuvat kaasun alkuaineesta. Eri alkuaineilla on eri viivat, joten ne kertovat atomien energiatasoista."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Viritetty atomi lähettää fotonin, kun elektroni siirtyy ylemmältä energiatasolta alemmalle: $hf = E_\\text{y} - E_\\text{a}$.",
+    "**Päätelmä:** Kapeat viivat tarkoittavat, että lähetetään vain tiettyjä fotonien energioita. Se on mahdollista vain, jos atomin energiatasot ovat erillisiä."
+   ]
+  },
+  {
+   "id": "p-4",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "graph"
+   ],
+   "min": 2,
+   "review": [
+    "fy8-3"
+   ],
+   "figure": "fy8-3/levels-task",
+   "nimi": "Suurin fotonin energia",
+   "kysymys": "Kuvassa ovat kuvitteellisen atomin energiatasot $E_1 = -8{,}0\\,\\text{eV}$, $E_2 = -5{,}0\\,\\text{eV}$, $E_3 = -3{,}0\\,\\text{eV}$ ja $E_4 = -2{,}0\\,\\text{eV}$. Elektroni on tasolla $E_4$. Mikä siirtymä lähettää suurienergisimmän fotonin?",
+   "choices": [
+    {
+     "text": "$E_4 \\to E_3$",
+     "feedback": "Tämä siirtymä vapauttaa vain $1{,}0\\,\\text{eV}$, koska tasojen erotus on pieni."
+    },
+    {
+     "text": "$E_4 \\to E_2$",
+     "feedback": "Tämä siirtymä lähettää fotonin, jonka energia on $3{,}0\\,\\text{eV}$. Alempi taso antaisi suuremman energian."
+    },
+    {
+     "text": "$E_4 \\to E_1$",
+     "correct": true,
+     "feedback": "Oikein. Tasojen erotus on suurin, $E_4 - E_1 = 6{,}0\\,\\text{eV}$, joten fotonin energia on suurin."
+    },
+    {
+     "text": "$E_3 \\to E_2$",
+     "feedback": "Elektroni on tasolla $E_4$ eikä $E_3$:lla. Lisäksi tämän siirtymän energia olisi vain $2{,}0\\,\\text{eV}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Fotonin energia on tasojen erotus: $hf = E_\\text{y} - E_\\text{a}$. Mitä alemmalle tasolle elektroni siirtyy, sitä suurempi energia vapautuu.",
+    "**Päätelmä:** Tasolta $E_4$ suurin pudotus on perustilaan $E_1$: $\\Delta E = -2{,}0\\,\\text{eV} - (-8{,}0\\,\\text{eV}) = 6{,}0\\,\\text{eV}$."
+   ]
+  },
+  {
+   "id": "p-5",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy8-9"
+   ],
+   "nimi": "Kaksi puoliintumisaikaa",
+   "kysymys": "Radioaktiivisen näytteen puoliintumisaika on $T_{1/2}$. Kuinka suuri osa alun hajoamattomista ytimistä on jäljellä ajan $2T_{1/2}$ kuluttua?",
+   "choices": [
+    {
+     "text": "Ei yhtään, koska kaksi puoliintumisaikaa hajottaa kaiken.",
+     "feedback": "Puoliintumisaika kertoo ajan, jossa puolet ytimistä hajoaa. Jäljellä oleva määrä lähestyy nollaa mutta ei saavuta sitä kahdessa puoliintumisajassa."
+    },
+    {
+     "text": "Puolet, koska puoliintumisaika on sama kaikille ytimille.",
+     "feedback": "Puolet on jäljellä vain yhden puoliintumisajan jälkeen."
+    },
+    {
+     "text": "Neljäsosa, koska jokainen puoliintumisaika puolittaa jäljellä olevan määrän.",
+     "correct": true,
+     "feedback": "Oikein. $N = N_0\\left(\\dfrac{1}{2}\\right)^{2} = \\dfrac{1}{4}N_0$."
+    },
+    {
+     "text": "Kolmasosa, koska $\\dfrac{1}{3}$ on lähellä puolta.",
+     "feedback": "Kolmasosa ei seuraa mistään puoliintumislain vaiheesta. Kahden puolituksen jälkeen jäljellä on $\\dfrac{1}{2} \\cdot \\dfrac{1}{2}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Hajoamislaki on $N = N_0\\left(\\dfrac{1}{2}\\right)^{t/T_{1/2}}$.",
+    "**Päätelmä:** Kun $t = 2T_{1/2}$, $N = N_0\\left(\\dfrac{1}{2}\\right)^{2} = \\dfrac{1}{4}N_0$. Ytimiä on jäljellä neljäsosa."
+   ]
+  },
+  {
+   "id": "p-6",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "graph"
+   ],
+   "min": 2,
+   "review": [
+    "fy8-11"
+   ],
+   "figure": "fy8-11/sidosenergia-luku",
+   "nimi": "Missä sidosenergia on suurin?",
+   "kysymys": "Kuvassa on ytimen sidosenergia nukleonia kohti massaluvun funktiona. Mitä kuvaajasta voi päätellä energian vapautumisesta?",
+   "choices": [
+    {
+     "text": "Vain kevyiden ytimien fuusio vapauttaa energiaa, koska kevyillä ytimillä käyrä nousee.",
+     "feedback": "Käyrä laskee myös raskaille ytimille, joten raskaan ytimen jakautuminen kahdeksi keskiraskaaksi vapauttaa energiaa."
+    },
+    {
+     "text": "Vain raskaiden ytimien fissio vapauttaa energiaa, koska ne ovat suuria.",
+     "feedback": "Kevyiden ytimien yhdistyminen vie ne kohti käyrän huippua, joten myös fuusio vapauttaa energiaa."
+    },
+    {
+     "text": "Sidosenergia nukleonia kohti on suurin massaluvulla noin $60$, joten sekä kevyiden ytimien fuusio että raskaiden ytimien fissio vapauttaa energiaa.",
+     "correct": true,
+     "feedback": "Oikein. Kummassakin reaktiossa ydin siirtyy kohti käyrän huippua, ja sidosenergia nukleonia kohti kasvaa."
+    },
+    {
+     "text": "Sidosenergia on kaikilla ytimillä sama, joten energiaa ei vapaudu.",
+     "feedback": "Sidosenergia nukleonia kohti riippuu massaluvusta. Kuvan käyrä ei ole vaakasuora."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Mitä suurempi sidosenergia nukleonia kohti, sitä tiukemmin sidottu ydin on. Reaktio, jossa sidosenergia nukleonia kohti kasvaa, vapauttaa energiaa.",
+    "**Päätelmä:** Käyrä on korkeimmillaan massaluvulla noin $60$. Kevyet ytimet ovat sen vasemmalla ja raskaat oikealla puolella, ja fuusio sekä fissio siirtävät ytimiä kohti huippua."
+   ]
+  },
+  {
+   "id": "p-7",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy8-13"
+   ],
+   "nimi": "Säteilylajit ja ekvivalenttiannos",
+   "kysymys": "Kudos absorboi saman energian kahdelta säteilylajilta: alfasäteilystä ja gammasäteilystä. Kummasta lajista kudoksen ekvivalenttiannos on suurempi?",
+   "choices": [
+    {
+     "text": "Alfasäteilystä, koska sen painotuskerroin on $20$ ja gammasäteilyn $1$.",
+     "correct": true,
+     "feedback": "Oikein. Ekvivalenttiannos on $H = w_\\text{R}D$, ja alfasäteily vahingoittaa kudosta enemmän samalla absorboituneella annoksella."
+    },
+    {
+     "text": "Gammasäteilystä, koska se läpäisee aineen paremmin.",
+     "feedback": "Läpäisykyky ei ole sama asia kuin vahingoittavuus. Alfasäteily luovuttaa energiansa lyhyelle matkalle ja vahingoittaa kudosta enemmän."
+    },
+    {
+     "text": "Ne ovat yhtä suuret, koska annos $D$ on sama.",
+     "feedback": "Absorboitunut annos $D$ on sama, mutta ekvivalenttiannos huomioi säteilyn laadun painotuskertoimella $w_\\text{R}$."
+    },
+    {
+     "text": "Sitä ei voi vertailla, koska yksiköt ovat eri.",
+     "feedback": "Absorboitunut annos mitataan grayeina ($\\text{Gy}$) ja ekvivalenttiannos siverteinä ($\\text{Sv}$). Siirtyminen niiden välillä tapahtuu kertoimella $w_\\text{R}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Ekvivalenttiannos on $H = w_\\text{R}D$. Painotuskerroin on alfasäteilylle $20$ ja beeta- ja gammasäteilylle $1$.",
+    "**Päätelmä:** Samalla $D$:llä alfasäteilyn $H$ on $20$-kertainen gammasäteilyn $H$:hon verrattuna."
+   ]
+  },
+  {
+   "id": "p-8",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy8-13"
+   ],
+   "nimi": "Etäisyys säteilylähteestä",
+   "kysymys": "Pistemäisen säteilylähteen annosnopeus on $4{,}0\\,\\mu\\text{Sv/h}$ metrin etäisyydellä. Ilma ei vaimenna säteilyä. Mikä on annosnopeus kahden metrin etäisyydellä?",
+   "choices": [
+    {
+     "text": "$2{,}0\\,\\mu\\text{Sv/h}$, koska etäisyys kaksinkertaistuu.",
+     "feedback": "Annosnopeus ei ole kääntäen verrannollinen etäisyyteen. Pistelähteen säteily jakautuu pallon pinnalle, jonka ala on suoraan verrannollinen etäisyyden neliöön."
+    },
+    {
+     "text": "$1{,}0\\,\\mu\\text{Sv/h}$, koska säteilyn intensiteetti on kääntäen verrannollinen etäisyyden neliöön.",
+     "correct": true,
+     "feedback": "Oikein. $\\dot{H}_2 = \\dot{H}_1\\left(\\dfrac{r_1}{r_2}\\right)^2 = 4{,}0\\,\\mu\\text{Sv/h} \\cdot \\dfrac{1}{4}$."
+    },
+    {
+     "text": "$8{,}0\\,\\mu\\text{Sv/h}$, koska annos kasvaa etäisyyden mukana.",
+     "feedback": "Annosnopeus pienenee, kun etäisyys lähteestä kasvaa, koska säteily jakautuu suuremmalle alalle."
+    },
+    {
+     "text": "$4{,}0\\,\\mu\\text{Sv/h}$, koska etäisyys ei vaikuta.",
+     "feedback": "Etäisyydellä on suuri vaikutus: pistelähteen säteily jakautuu pallon pinnalle, jonka ala kasvaa etäisyyden neliönä."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Pistelähteen säteily jakautuu pallon pinnalle, jonka ala on $4\\pi r^2$. Siksi $\\dot{H}_2 = \\dot{H}_1\\left(\\dfrac{r_1}{r_2}\\right)^2$.",
+    "**Päätelmä:** Kun etäisyys kaksinkertaistuu, annosnopeus on neljäsosa: $\\dfrac{4{,}0}{4} = 1{,}0\\,\\mu\\text{Sv/h}$."
+   ]
+  },
+  {
+   "id": "p-9",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy8-10"
+   ],
+   "nimi": "Ydinreaktion massa",
+   "kysymys": "Ydinreaktiossa vapautuu energiaa. Mitä reaktion lähtöaineiden ja tuotteiden massoille tapahtuu?",
+   "choices": [
+    {
+     "text": "Tuotteiden yhteenlaskettu massa on pienempi kuin lähtöaineiden, ja massaero on $\\Delta m = \\dfrac{E}{c^2}$.",
+     "correct": true,
+     "feedback": "Oikein. Vapautuva energia vastaa massan pienenemistä, $E = \\Delta mc^2$. Massaluku säilyy, mutta massa ei."
+    },
+    {
+     "text": "Tuotteiden yhteenlaskettu massa on suurempi kuin lähtöaineiden.",
+     "feedback": "Silloin reaktio vaatisi energiaa. Kun energiaa vapautuu, tuotteiden massa on pienempi."
+    },
+    {
+     "text": "Massa ei muutu, koska massa säilyy aina.",
+     "feedback": "Massaluku eli nukleonien lukumäärä säilyy, mutta massa muuttuu hieman, koska sidosenergia muuttuu."
+    },
+    {
+     "text": "Massa katoaa kokonaan.",
+     "feedback": "Vain pieni osa massasta muuttuu energiaksi. Suurin osa massasta säilyy tuotteissa."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Ydinreaktiossa vapautuva energia on $E = \\Delta mc^2$, jossa $\\Delta m = m_\\text{lähtöaineet} - m_\\text{tuotteet}$.",
+    "**Päätelmä:** Kun energiaa vapautuu, $\\Delta m > 0$, eli tuotteiden yhteismassa on lähtöaineiden massaa pienempi. Nukleonien lukumäärä eli massaluku silti säilyy."
+   ]
+  },
+  {
+   "id": "p-10",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy8-1"
+   ],
+   "nimi": "Vihreän fotonin energia",
+   "kysymys": "Vihreän valon aallonpituus on $500\\,\\text{nm}$. Laske yhden fotonin energia elektronivoltteina. Käytä arvoja $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J s}$ ja $c = 3{,}00 \\cdot 10^{8}\\,\\text{m/s}$.",
+   "answer": 2.48165,
+   "unit": "eV",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 3.9756e-19,
+     "feedback": "Ilmoitit energian joulina. Muunna elektronivoltteiksi jakamalla elektronin varauksella: $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$."
+    },
+    {
+     "value": 0.00248165,
+     "feedback": "Käytit aallonpituutta mikrometreinä. $500\\,\\text{nm} = 500 \\cdot 10^{-9}\\,\\text{m}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $\\lambda = 500 \\cdot 10^{-9}\\,\\text{m}$; kysytään fotonin energia $E$.",
+    "**Periaate:** Fotonin energia on $E = \\dfrac{hc}{\\lambda}$.",
+    "**Sijoitus:** $E = \\dfrac{6{,}626 \\cdot 10^{-34}\\,\\text{J s} \\cdot 3{,}00 \\cdot 10^{8}\\,\\text{m/s}}{500 \\cdot 10^{-9}\\,\\text{m}} = 3{,}98 \\cdot 10^{-19}\\,\\text{J} = 2{,}48\\,\\text{eV}$.",
+    "**Järkevyys:** Näkyvän valon fotonin energia on noin $1{,}6 \\ldots 3{,}2\\,\\text{eV}$, ja vihreä on tämän välin keskellä."
+   ]
+  },
+  {
+   "id": "p-11",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy8-1"
+   ],
+   "figure": "fy8-1/kuvaaja-ab",
+   "nimi": "Metallin A irrotustyö",
+   "kysymys": "Kuvassa on metallin A suurin irtoavien elektronien liike-energia valon taajuuden funktiona. Lue kuvasta metallin A rajataajuus ja laske sen irrotustyö elektronivoltteina. Käytä arvoa $h = 4{,}136 \\cdot 10^{-15}\\,\\text{eV s}$.",
+   "answer": 2.3,
+   "unit": "eV",
+   "tolerance": 0.05,
+   "mistakes": [
+    {
+     "value": 3.6846e-19,
+     "feedback": "Ilmoitit irrotustyön joulina. Kun $h$ annetaan yksikössä $\\text{eV s}$, tulos on suoraan elektronivoltteina."
+    },
+    {
+     "value": 6.61773,
+     "feedback": "Käytit taajuusakselin loppupäätä. Rajataajuus on taajuus, jolla suora alkaa vaaka-akselilta ja elektroneja alkaa irrota."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Suora alkaa vaaka-akselilta taajuudella $f_0 \\approx 5{,}6 \\cdot 10^{14}\\,\\text{Hz}$.",
+    "**Periaate:** Rajataajuudella fotonin energia on juuri irrotustyö: $W = hf_0$.",
+    "**Sijoitus:** $W = 4{,}136 \\cdot 10^{-15}\\,\\text{eV s} \\cdot 5{,}6 \\cdot 10^{14}\\,\\text{Hz} = 2{,}30\\,\\text{eV}$.",
+    "**Järkevyys:** Alkalimetallien irrotustyö on noin $2 \\ldots 3\\,\\text{eV}$. Tulos sopii tähän."
+   ]
+  },
+  {
+   "id": "p-12",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy8-3"
+   ],
+   "figure": "fy8-3/levels-task",
+   "nimi": "Siirtymän aallonpituus",
+   "kysymys": "Kuvitteellisen atomin energiatasot ovat kuvassa. Elektroni siirtyy tasolta $E_3$ tasolle $E_2$ ja lähettää fotonin. Laske fotonin aallonpituus nanometreinä. Käytä arvoja $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J s}$ ja $c = 3{,}00 \\cdot 10^{8}\\,\\text{m/s}$.",
+   "answer": 620.412,
+   "unit": "nm",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 248.165,
+     "feedback": "Käytit väärää siirtymää. Tässä elektroni siirtyy tasolta $E_3$ tasolle $E_2$, ja energian erotus on $-3{,}0\\,\\text{eV} - (-5{,}0\\,\\text{eV}) = 2{,}0\\,\\text{eV}$."
+    },
+    {
+     "value": 155.103,
+     "feedback": "Laskit tasojen energiat yhteen. Fotonin energia on tasojen erotus: $E_3 - E_2$."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** $E_3 = -3{,}0\\,\\text{eV}$ ja $E_2 = -5{,}0\\,\\text{eV}$, joten $\\Delta E = E_3 - E_2 = 2{,}0\\,\\text{eV} = 2{,}0 \\cdot 1{,}602 \\cdot 10^{-19}\\,\\text{J} = 3{,}204 \\cdot 10^{-19}\\,\\text{J}$.",
+    "**Periaate:** Fotonin energia on $E = \\Delta E = \\dfrac{hc}{\\lambda}$, joten $\\lambda = \\dfrac{hc}{\\Delta E}$.",
+    "**Sijoitus:** $\\lambda = \\dfrac{6{,}626 \\cdot 10^{-34}\\,\\text{J s} \\cdot 3{,}00 \\cdot 10^{8}\\,\\text{m/s}}{3{,}204 \\cdot 10^{-19}\\,\\text{J}} = 620\\,\\text{nm}$.",
+    "**Järkevyys:** Aallonpituus $620\\,\\text{nm}$ on oranssia valoa eli näkyvän valon alueella."
+   ]
+  },
+  {
+   "id": "p-13",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy8-5"
+   ],
+   "figure": "fy8-5/levels-n4",
+   "nimi": "Vetyatomin fotonin energia",
+   "kysymys": "Kuvassa on vetyatomin energiatasot. Elektroni siirtyy 4s-orbitaalilta 2p-orbitaalille ja lähettää fotonin. Kuvan mukaan energia on kuorella $n = 4$ arvo $-0{,}850\\,\\text{eV}$ ja kuorella $n = 2$ arvo $-3{,}40\\,\\text{eV}$. Laske fotonin energia elektronivoltteina.",
+   "answer": 2.55,
+   "unit": "eV",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 4.25,
+     "feedback": "Laskit energioiden itseisarvot yhteen. Fotonin energia on tasojen erotus: $E_\\text{y} - E_\\text{a} = -0{,}850\\,\\text{eV} - (-3{,}40\\,\\text{eV})$."
+    },
+    {
+     "value": 0.85,
+     "feedback": "Otit huomioon vain ylemmän tason energian. Fotonin energia on kahden tason erotus, ei yhden tason energia."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Ylempi taso on $E_\\text{y} = -0{,}850\\,\\text{eV}$ ($n = 4$) ja alempi $E_\\text{a} = -3{,}40\\,\\text{eV}$ ($n = 2$).",
+    "**Periaate:** Fotonin energia on tasojen erotus: $hf = E_\\text{y} - E_\\text{a}$.",
+    "**Sijoitus:** $hf = -0{,}850\\,\\text{eV} - (-3{,}40\\,\\text{eV}) = 2{,}55\\,\\text{eV}$.",
+    "**Järkevyys:** Energia on näkyvän valon alueella: aallonpituus on noin $486\\,\\text{nm}$, vetyspektrin sininen viiva."
+   ]
+  },
+  {
+   "id": "p-14",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy8-9"
+   ],
+   "figure": "fy8-9/aktiivisuus",
+   "nimi": "Hajoamisvakio kuvaajasta",
+   "kysymys": "Kuvassa on radioaktiivisen näytteen aktiivisuus ajan funktiona. Lue kuvasta puoliintumisaika ja laske hajoamisvakio yksikössä $1/\\text{h}$.",
+   "answer": 0.138629,
+   "unit": "1/h",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 0.2,
+     "feedback": "Unohdit luonnollisen logaritmin. Hajoamisvakio on $\\lambda = \\dfrac{\\ln 2}{T_{1/2}}$, ei pelkkä käänteisluku."
+    },
+    {
+     "value": 3.46574,
+     "feedback": "Kerroit jakamisen sijaan. Mitä pidempi puoliintumisaika, sitä pienempi hajoamisvakio: $\\lambda = \\dfrac{\\ln 2}{T_{1/2}}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Aktiivisuus on aluksi $720\\,\\text{kBq}$ ja puolittuu arvoon $360\\,\\text{kBq}$ kohdassa $t = 5{,}0\\,\\text{h}$. Siis $T_{1/2} = 5{,}0\\,\\text{h}$.",
+    "**Periaate:** Hajoamisvakio on $\\lambda = \\dfrac{\\ln 2}{T_{1/2}}$.",
+    "**Sijoitus:** $\\lambda = \\dfrac{0{,}693}{5{,}0\\,\\text{h}} = 0{,}139\\,\\dfrac{1}{\\text{h}}$.",
+    "**Järkevyys:** Hajoamisvakio on noin $14\\,\\%$ tunnissa. Alun $720\\,\\text{kBq}$ pienenee puolittuen $5{,}0\\,\\text{h}$:n välein, mikä sopii kuvaajaan."
+   ]
+  },
+  {
+   "id": "p-15",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy8-9"
+   ],
+   "nimi": "Aktiivisuus kolmen puoliintumisajan jälkeen",
+   "kysymys": "Radioaktiivisen näytteen aktiivisuus on aluksi $1600\\,\\text{Bq}$ ja puoliintumisaika $6{,}0\\,\\text{h}$. Laske aktiivisuus $18\\,\\text{h}$ kuluttua.",
+   "answer": 200.0,
+   "unit": "Bq",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 400.0,
+     "feedback": "Laskit vain kaksi puoliintumisaikaa. $18\\,\\text{h} / 6{,}0\\,\\text{h} = 3$, joten aktiivisuus puolittuu kolme kertaa."
+    },
+    {
+     "value": 800.0,
+     "feedback": "Puolitit aktiivisuuden vain kerran. Jokainen $6{,}0\\,\\text{h}$ puolittaa aktiivisuuden, ja aikaa on kulunut kolme sellaista jaksoa."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $A_0 = 1600\\,\\text{Bq}$, $T_{1/2} = 6{,}0\\,\\text{h}$ ja $t = 18\\,\\text{h}$; kysytään $A$.",
+    "**Periaate:** $A = A_0\\left(\\dfrac{1}{2}\\right)^{t/T_{1/2}}$. Puoliintumisaikoja on kulunut $\\dfrac{18\\,\\text{h}}{6{,}0\\,\\text{h}} = 3$.",
+    "**Sijoitus:** $A = 1600\\,\\text{Bq} \\cdot \\left(\\dfrac{1}{2}\\right)^{3} = \\dfrac{1600\\,\\text{Bq}}{8} = 200\\,\\text{Bq}$.",
+    "**Järkevyys:** Aktiivisuus on pienentynyt kahdeksasosaan: $1600 \\to 800 \\to 400 \\to 200$."
+   ]
+  },
+  {
+   "id": "p-16",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy8-13"
+   ],
+   "figure": "fy8-13/vaimennus",
+   "nimi": "Annosnopeus betoniseinän takana",
+   "kysymys": "Kuvassa on gammasäteilyn annosnopeus betoniseinän paksuuden funktiona. Lue kuvasta betonin puoliintumispaksuus ja laske annosnopeus $15\\,\\text{cm}$ paksun seinän takana.",
+   "answer": 10.0,
+   "unit": "µSv/h",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 26.6667,
+     "feedback": "Jaoit annosnopeuden kolmella. Joka $5{,}0\\,\\text{cm}$ puolittaa annosnopeuden: $15\\,\\text{cm}$ on kolme puoliintumispaksuutta, joten kerroin on $\\left(\\dfrac{1}{2}\\right)^3$."
+    },
+    {
+     "value": 20.0,
+     "feedback": "Laskit vain kaksi puolitusta. $15\\,\\text{cm} / 5{,}0\\,\\text{cm} = 3$, joten puolitus toistuu kolme kertaa."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Annosnopeus on seinän edessä $80\\,\\mu\\text{Sv/h}$ ja puolittuu arvoon $40\\,\\mu\\text{Sv/h}$ paksuudella $5{,}0\\,\\text{cm}$. Siis $d_{1/2} = 5{,}0\\,\\text{cm}$.",
+    "**Periaate:** $\\dot{H} = \\dot{H}_0\\left(\\dfrac{1}{2}\\right)^{x/d_{1/2}}$. Puoliintumispaksuuksia on $\\dfrac{15\\,\\text{cm}}{5{,}0\\,\\text{cm}} = 3$.",
+    "**Sijoitus:** $\\dot{H} = 80\\,\\mu\\text{Sv/h} \\cdot \\left(\\dfrac{1}{2}\\right)^{3} = 10\\,\\mu\\text{Sv/h}$.",
+    "**Järkevyys:** Kuvaajan mukaan arvo $10\\,\\mu\\text{Sv/h}$ vastaa kohtaa $15\\,\\text{cm}$: käyrä laskee $80 \\to 40 \\to 20 \\to 10$ viiden senttimetrin välein."
+   ]
+  },
+  {
+   "id": "p-17",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy8-13"
+   ],
+   "nimi": "Alfasäteilyn ekvivalenttiannos",
+   "kysymys": "Kudos absorboi alfasäteilystä annoksen $0{,}50\\,\\text{mGy}$. Alfasäteilyn painotuskerroin on $20$. Laske ekvivalenttiannos millisieverteinä.",
+   "answer": 10.0,
+   "unit": "mSv",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 0.5,
+     "feedback": "Unohdit painotuskertoimen. Ekvivalenttiannos on $H = w_\\text{R}D$, ja alfasäteilylle $w_\\text{R} = 20$."
+    },
+    {
+     "value": 0.025,
+     "feedback": "Jaoit painotuskertoimella. Ekvivalenttiannos saadaan kertomalla, $H = w_\\text{R}D$, koska alfasäteily vahingoittaa kudosta enemmän."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $D = 0{,}50\\,\\text{mGy}$ ja $w_\\text{R} = 20$; kysytään $H$.",
+    "**Periaate:** Ekvivalenttiannos on $H = w_\\text{R}D$.",
+    "**Sijoitus:** $H = 20 \\cdot 0{,}50\\,\\text{mGy} = 10\\,\\text{mSv}$.",
+    "**Järkevyys:** Alfasäteily vahingoittaa kudosta paljon enemmän kuin saman energian gammasäteily, joten $H$ on $20$ kertaa $D$."
+   ]
+  },
+  {
+   "id": "p-18",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy8-12"
+   ],
+   "figure": "fy8-12/tuntematon",
+   "nimi": "Suojalevyn paksuus",
+   "kysymys": "Kuvassa on gammasäteilyn nettopulssitaajuus tuntemattoman aineen levyjen takana levyn paksuuden funktiona. Lue kuvasta puoliintumispaksuus ja laske, kuinka paksun levyn takana pulssitaajuus on $100$ pulssia minuutissa.",
+   "answer": 36.0,
+   "unit": "mm",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 24.0,
+     "feedback": "Pulssitaajuus on silloin $200$ pulssia minuutissa. $100$ pulssia minuutissa vaatii vielä yhden puolituksen lisää."
+    },
+    {
+     "value": 96.0,
+     "feedback": "Jaoit $800$ luvulla $100$ ja kerroit tuloksen puoliintumispaksuudella. Luku $8$ on kokonaissuhde, ei puolitusten lukumäärä: $2^3 = 8$, joten puolituksia on $3$."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Pulssitaajuus on $800\\,\\text{min}^{-1}$ ja puolittuu arvoon $400\\,\\text{min}^{-1}$ paksuudella $12\\,\\text{mm}$. Siis $d_{1/2} = 12\\,\\text{mm}$.",
+    "**Periaate:** Tarvittava puolitusten määrä $n$ saadaan ehdosta $800 \\cdot \\left(\\dfrac{1}{2}\\right)^n = 100$.",
+    "**Sijoitus:** $\\left(\\dfrac{1}{2}\\right)^n = \\dfrac{1}{8}$, joten $n = 3$ ja $x = 3 \\cdot 12\\,\\text{mm} = 36\\,\\text{mm}$.",
+    "**Järkevyys:** Pulssitaajuus on puolittunut kolme kertaa: $800 \\to 400 \\to 200 \\to 100$."
+   ]
+  },
+  {
+   "id": "p-19",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 5,
+   "review": [
+    "fy8-1"
+   ],
+   "figure": "fy8-1/kuvaaja-ab",
+   "nimi": "Irtoavien elektronien liike-energia",
+   "kysymys": "Kuvassa on kahden metallin, A:n ja B:n, irtoavien elektronien suurin liike-energia valon taajuuden funktiona. Metallia B valaistaan valolla, jonka taajuus on $12 \\cdot 10^{14}\\,\\text{Hz}$. Lue kuvasta metallin B rajataajuus, laske sen irrotustyö ja irtoavien elektronien suurin liike-energia elektronivoltteina. Käytä arvoa $h = 4{,}136 \\cdot 10^{-15}\\,\\text{eV s}$.",
+   "answer": 2.0633,
+   "unit": "eV",
+   "tolerance": 0.05,
+   "mistakes": [
+    {
+     "value": 4.9633,
+     "feedback": "Unohdit vähentää irrotustyön. Suurin liike-energia on $E_\\text{k,max} = hf - W$, ei pelkkä fotonin energia."
+    },
+    {
+     "value": 7.8633,
+     "feedback": "Lisäsit irrotustyön fotonin energiaan. Irrotustyö kuluu elektronin irrottamiseen, joten se vähennetään: $E_\\text{k,max} = hf - W$."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Metallin B suora alkaa taajuudelta $f_0 \\approx 7{,}0 \\cdot 10^{14}\\,\\text{Hz}$.",
+    "**Irrotustyö:** $W = hf_0 = 4{,}136 \\cdot 10^{-15}\\,\\text{eV s} \\cdot 7{,}0 \\cdot 10^{14}\\,\\text{Hz} = 2{,}90\\,\\text{eV}$.",
+    "**Periaate ja sijoitus:** $E_\\text{k,max} = hf - W = 4{,}136 \\cdot 10^{-15}\\,\\text{eV s} \\cdot 12 \\cdot 10^{14}\\,\\text{Hz} - 2{,}90\\,\\text{eV} = 4{,}96\\,\\text{eV} - 2{,}90\\,\\text{eV} = 2{,}06\\,\\text{eV}$.",
+    "**Järkevyys:** Kuvasta voi tarkistaa tuloksen: taajuuden $12 \\cdot 10^{14}\\,\\text{Hz}$ kohdalla metallin B suora on noin $2{,}1\\,\\text{eV}$:n korkeudella."
+   ]
+  },
+  {
+   "id": "p-20",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "experiment",
+    "math"
+   ],
+   "min": 5,
+   "review": [
+    "fy8-6"
+   ],
+   "figure": "fy8-6/ryhma",
+   "nimi": "Planckin vakio LEDeistä",
+   "kysymys": "Ryhmä mittasi eri värisillä LEDeillä kynnysjännitteen $U_\\text{k}$ valon taajuuden $f$ funktiona. Kuvassa on mittauspisteet ja sovitettu suora, joka kulkee pisteiden $(4{,}6 \\cdot 10^{14}\\,\\text{Hz};\\ 1{,}80\\,\\text{V})$ ja $(7{,}0 \\cdot 10^{14}\\,\\text{Hz};\\ 2{,}80\\,\\text{V})$ kautta. Laske Planckin vakio suoran kulmakertoimesta, kun $eU_\\text{k} = hf - W$ ja $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$. Anna vastaus yksikössä $10^{-34}\\,\\text{J s}$.",
+   "answer": 6.675,
+   "unit": "10⁻³⁴ J s",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 667500000000000.0,
+     "feedback": "Unohdit taajuuden tehon $10^{14}$. Taajuusero on $2{,}4 \\cdot 10^{14}\\,\\text{Hz}$, ei $2{,}4\\,\\text{Hz}$."
+    },
+    {
+     "value": 6.408,
+     "feedback": "Käytit pelkkää toista pistettä. Suora ei kulje origon kautta, koska $eU_\\text{k} = hf - W$. Vain kulmakerroin antaa $\\dfrac{h}{e}$, ja se saadaan kahden pisteen erotuksesta."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Suoran kulmakerroin on $k = \\dfrac{\\Delta U_\\text{k}}{\\Delta f} = \\dfrac{2{,}80\\,\\text{V} - 1{,}80\\,\\text{V}}{7{,}0 \\cdot 10^{14}\\,\\text{Hz} - 4{,}6 \\cdot 10^{14}\\,\\text{Hz}} = 4{,}17 \\cdot 10^{-15}\\,\\text{V s}$.",
+    "**Periaate:** Ehdosta $eU_\\text{k} = hf - W$ saadaan $U_\\text{k} = \\dfrac{h}{e}f - \\dfrac{W}{e}$, joten kulmakerroin on $k = \\dfrac{h}{e}$ ja $h = ek$.",
+    "**Sijoitus:** $h = 1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 4{,}17 \\cdot 10^{-15}\\,\\text{V s} = 6{,}67 \\cdot 10^{-34}\\,\\text{J s}$.",
+    "**Järkevyys:** Tulos poikkeaa taulukkoarvosta $6{,}626 \\cdot 10^{-34}\\,\\text{J s}$ alle prosentin. Mittaus onnistui hyvin."
+   ]
+  },
+  {
+   "id": "p-21",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 5,
+   "review": [
+    "fy8-7"
+   ],
+   "figure": "fy8-7/rate-task2",
+   "nimi": "Laserin teho fotonien määrästä",
+   "kysymys": "Kuvassa on kahden laserin, X:n ja Y:n, sekunnissa lähettämien fotonien määrä aallonpituuden funktiona. Laske laserin X teho milliwatteina. Käytä arvoja $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J s}$ ja $c = 3{,}00 \\cdot 10^{8}\\,\\text{m/s}$.",
+   "answer": 3.00379,
+   "unit": "mW",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 1.68963,
+     "feedback": "Käytit toisen laserin aallonpituutta. Laserin X aallonpituus on $450\\,\\text{nm}$, ja laserin Y $800\\,\\text{nm}$."
+    },
+    {
+     "value": 3.00379e-09,
+     "feedback": "Et muuntanut aallonpituutta metreiksi. $450\\,\\text{nm} = 450 \\cdot 10^{-9}\\,\\text{m}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Laser X on aallonpituudella $\\lambda = 450\\,\\text{nm}$ ja lähettää $\\dfrac{N}{t} = 6{,}80 \\cdot 10^{15}\\,\\dfrac{1}{\\text{s}}$ fotonia sekunnissa.",
+    "**Periaate:** Teho on sekunnissa lähetettyjen fotonien energia: $P = \\dfrac{N}{t}\\,E = \\dfrac{N}{t}\\,\\dfrac{hc}{\\lambda}$.",
+    "**Sijoitus:** $P = 6{,}80 \\cdot 10^{15}\\,\\dfrac{1}{\\text{s}} \\cdot \\dfrac{6{,}626 \\cdot 10^{-34}\\,\\text{J s} \\cdot 3{,}00 \\cdot 10^{8}\\,\\text{m/s}}{450 \\cdot 10^{-9}\\,\\text{m}} = 0{,}0030\\,\\text{W} = 3{,}0\\,\\text{mW}$.",
+    "**Järkevyys:** Teho on laserosoittimen luokkaa. Laserille Y saadaan $1{,}0\\,\\text{mW}$, koska fotonit ovat energialtaan pienempiä ja niitä lähtee vähemmän."
+   ]
+  },
+  {
+   "id": "p-22",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 5,
+   "review": [
+    "fy8-8"
+   ],
+   "figure": "fy8-8/spectrum",
+   "nimi": "Gammafotonin aallonpituus",
+   "kysymys": "Kuvassa on koboltti-60-lähteen gammaspektri, jossa on kaksi kapeaa piikkiä. Laske korkeaenergisemmän piikin fotonin aallonpituus pikometreinä ($1\\,\\text{pm} = 10^{-12}\\,\\text{m}$). Käytä arvoja $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J s}$, $c = 3{,}00 \\cdot 10^{8}\\,\\text{m/s}$ ja $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$.",
+   "answer": 0.9312,
+   "unit": "pm",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 931.2,
+     "feedback": "Käytit energiaa kiloelektronivoltteina elektronivoltteina. $1332{,}5\\,\\text{keV} = 1{,}3325 \\cdot 10^{6}\\,\\text{eV}$."
+    },
+    {
+     "value": 1.05764,
+     "feedback": "Käytit matalaenergisempää piikkiä. Kysyttiin korkeaenergisempää piikkiä, jonka energia on $1332{,}5\\,\\text{keV}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Korkeampi piikki on kohdassa $E = 1332{,}5\\,\\text{keV} = 1332{,}5 \\cdot 10^{3} \\cdot 1{,}602 \\cdot 10^{-19}\\,\\text{J} = 2{,}135 \\cdot 10^{-13}\\,\\text{J}$.",
+    "**Periaate:** Fotonin energia on $E = \\dfrac{hc}{\\lambda}$, joten $\\lambda = \\dfrac{hc}{E}$.",
+    "**Sijoitus:** $\\lambda = \\dfrac{6{,}626 \\cdot 10^{-34}\\,\\text{J s} \\cdot 3{,}00 \\cdot 10^{8}\\,\\text{m/s}}{2{,}135 \\cdot 10^{-13}\\,\\text{J}} = 9{,}31 \\cdot 10^{-13}\\,\\text{m} = 0{,}93\\,\\text{pm}$.",
+    "**Järkevyys:** Aallonpituus on paljon pienempi kuin atomin koko ($\\approx 10^{-10}\\,\\text{m} = 100\\,\\text{pm}$). Gammafotonit ovat erittäin energisiä."
+   ]
+  },
+  {
+   "id": "p-23",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 5,
+   "review": [
+    "fy8-14"
+   ],
+   "figure": "fy8-14/fdg",
+   "nimi": "FDG-ruiskun aktiivisuus",
+   "kysymys": "Kuvassa on FDG-ruiskun aktiivisuus ajan funktiona. Lue kuvasta puoliintumisaika ja laske ruiskun aktiivisuus $3{,}0\\,\\text{h}$ kuluttua alkuhetkestä.",
+   "answer": 154.4,
+   "unit": "MBq",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 471.011,
+     "feedback": "Käytit aikaa tunteina, vaikka puoliintumisaika on minuutteina. Molemmat on ilmaistava samassa yksikössä: $3{,}0\\,\\text{h} = 180\\,\\text{min}$."
+    },
+    {
+     "value": 293.333,
+     "feedback": "Jaoit alkuaktiivisuuden aikasuhteella. Aktiivisuus ei pienene lineaarisesti vaan eksponentiaalisesti: $A = A_0\\left(\\dfrac{1}{2}\\right)^{t/T_{1/2}}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Aktiivisuus puolittuu arvosta $480\\,\\text{MBq}$ arvoon $240\\,\\text{MBq}$ noin $110\\,\\text{min}$:ssa, joten $T_{1/2} = 110\\,\\text{min}$. Aika on $t = 3{,}0\\,\\text{h} = 180\\,\\text{min}$.",
+    "**Periaate:** $A = A_0\\left(\\dfrac{1}{2}\\right)^{t/T_{1/2}}$.",
+    "**Sijoitus:** $A = 480\\,\\text{MBq} \\cdot \\left(\\dfrac{1}{2}\\right)^{180/110} = 154\\,\\text{MBq}$.",
+    "**Järkevyys:** Aikaa on kulunut $1{,}6$ puoliintumisaikaa, joten aktiivisuus on välillä $240\\,\\text{MBq}$ ($1$ puoliintumisaika) ja $120\\,\\text{MBq}$ ($2$ puoliintumisaikaa). Kuvaajan mukaan $180\\,\\text{min}$:n kohdalla käyrä on noin $155\\,\\text{MBq}$."
+   ]
+  },
+  {
+   "id": "p-24",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 5,
+   "review": [
+    "fy8-14"
+   ],
+   "figure": "fy8-14/kontrasti-points",
+   "nimi": "Luu ja pehmytkudos röntgenkuvassa",
+   "kysymys": "Kuvassa on röntgensäteilyn läpäisevä osuus pehmytkudoksen ja luun kerroksen paksuuden funktiona. Lue kuvasta kummankin puoliintumispaksuus. Kuinka paksu pehmytkudoskerros heikentää säteilyä yhtä paljon kuin $2{,}0\\,\\text{cm}$ luuta?",
+   "answer": 6.18182,
+   "unit": "cm",
+   "tolerance": 0.06,
+   "mistakes": [
+    {
+     "value": 0.647059,
+     "feedback": "Käänsit suhteen. Pehmytkudos heikentää säteilyä vähemmän kuin luu, joten tarvitaan paksumpi kerros pehmytkudosta."
+    },
+    {
+     "value": 4.3,
+     "feedback": "Lisäsit puoliintumispaksuuksien erotuksen paksuuteen. Heikennys on eksponentiaalista, joten ratkaisu saadaan vertaamalla puolitusten lukumäärää."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Läpäisevä osuus on $0{,}5$ luulle paksuudella $d_{1/2,\\text{luu}} \\approx 1{,}1\\,\\text{cm}$ ja pehmytkudokselle paksuudella $d_{1/2,\\text{pk}} \\approx 3{,}4\\,\\text{cm}$.",
+    "**Periaate:** Samaan heikennykseen tarvitaan sama määrä puolituksia. Luussa $2{,}0\\,\\text{cm}$ on $n = \\dfrac{2{,}0}{1{,}1} = 1{,}82$ puolituspaksuutta.",
+    "**Sijoitus:** Pehmytkudoksessa tarvitaan $x = n\\,d_{1/2,\\text{pk}} = 1{,}82 \\cdot 3{,}4\\,\\text{cm} = 6{,}2\\,\\text{cm}$.",
+    "**Järkevyys:** Pehmytkudoksen kerros on kolme kertaa luuta paksumpi, mikä vastaa suhdetta $\\dfrac{3{,}4}{1{,}1} \\approx 3{,}1$. Siksi luu näkyy röntgenkuvassa selvästi."
+   ]
+  },
+  {
+   "id": "p-25",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math",
+    "transfer"
+   ],
+   "min": 5,
+   "review": [
+    "fy8-11"
+   ],
+   "nimi": "Fuusioreaktion energia",
+   "kysymys": "Fuusioreaktiossa deuteroni ja tritoni yhdistyvät: ${}^{2}\\text{H} + {}^{3}\\text{H} \\to {}^{4}\\text{He} + \\text{n}$. Ytimien massat ovat $m_\\text{D} = 2{,}01355\\,\\text{u}$, $m_\\text{T} = 3{,}01550\\,\\text{u}$, $m_\\text{He} = 4{,}00151\\,\\text{u}$ ja $m_\\text{n} = 1{,}00866\\,\\text{u}$. Laske reaktiossa vapautuva energia megaelektronivoltteina, kun $1\\,\\text{u}$ vastaa energiaa $931{,}5\\,\\text{MeV}$.",
+   "answer": 17.5867,
+   "unit": "MeV",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 957.154,
+     "feedback": "Unohdit neutronin. Reaktiossa syntyy sekä heliumydin että neutroni, ja kumpikin kuuluu tuotteisiin."
+    },
+    {
+     "value": 0.01888,
+     "feedback": "Ilmoitit massaeron atomimassayksikköinä. Muunna energiaksi kertomalla luvulla $931{,}5\\,\\text{MeV/u}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Massaero:** Lähtöaineiden massa on $2{,}01355\\,\\text{u} + 3{,}01550\\,\\text{u} = 5{,}02905\\,\\text{u}$ ja tuotteiden $4{,}00151\\,\\text{u} + 1{,}00866\\,\\text{u} = 5{,}01017\\,\\text{u}$. Siis $\\Delta m = 0{,}01888\\,\\text{u}$.",
+    "**Periaate:** Vapautuva energia on $E = \\Delta mc^2$. Atomimassayksikköä vastaa energia $931{,}5\\,\\text{MeV}$.",
+    "**Sijoitus:** $E = 0{,}01888\\,\\text{u} \\cdot 931{,}5\\,\\dfrac{\\text{MeV}}{\\text{u}} = 17{,}6\\,\\text{MeV}$.",
+    "**Järkevyys:** Tulos on noin $17{,}6\\,\\text{MeV}$, deuteriumin ja tritiumin fuusion tunnettu energia, jota fuusiovoimaloiden suunnittelussa hyödynnetään. Ydinreaktiossa vapautuu noin miljoona kertaa enemmän energiaa kuin kemiallisessa reaktiossa."
+   ]
+  },
+  {
+   "id": "p-26",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "graph",
+    "concept"
+   ],
+   "min": 4,
+   "review": [
+    "fy8-10"
+   ],
+   "figure": "fy8-10/kayra-points",
+   "nimi": "Fissiossa vapautuva energia",
+   "kysymys": "Kuvassa on sidosenergia nukleonia kohti massaluvun funktiona. Ydin, jonka massaluku on $240$, jakautuu kahdeksi ytimeksi, joiden massaluku on $120$. Arvioi kuvaajan avulla, kuinka paljon energiaa reaktiossa vapautuu?",
+   "choices": [
+    {
+     "text": "Noin $0{,}9\\,\\text{MeV}$",
+     "feedback": "Tämä on sidosenergian kasvu yhtä nukleonia kohti. Reaktiossa on $240$ nukleonia, joten energia on jaettava niille kaikille."
+    },
+    {
+     "text": "Noin $200\\,\\text{MeV}$",
+     "correct": true,
+     "feedback": "Oikein. $240 \\cdot (8{,}5 - 7{,}6)\\,\\text{MeV} \\approx 216\\,\\text{MeV}$, eli noin $200\\,\\text{MeV}$."
+    },
+    {
+     "text": "Noin $8{,}5\\,\\text{MeV}$",
+     "feedback": "Tämä on tuotteiden sidosenergia nukleonia kohti, ei vapautuva energia. Vapautuva energia on sidosenergian muutos kaikille nukleoneille."
+    },
+    {
+     "text": "Noin $2\\,000\\,\\text{MeV}$",
+     "feedback": "Tämä on kymmenen kertaa liian suuri. Laske muutos nukleonia kohti, $0{,}9\\,\\text{MeV}$, ja kerro nukleonien lukumäärällä $240$."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Sidosenergia nukleonia kohti kasvaa arvosta $7{,}6\\,\\text{MeV}$ arvoon $8{,}5\\,\\text{MeV}$, eli $\\Delta\\dfrac{E_\\text{B}}{A} \\approx 0{,}9\\,\\text{MeV}$.",
+    "**Periaate:** Vapautuva energia on sidosenergian kokonaismuutos: $E = A \\cdot \\Delta\\dfrac{E_\\text{B}}{A}$.",
+    "**Päätelmä:** $E \\approx 240 \\cdot 0{,}9\\,\\text{MeV} \\approx 216\\,\\text{MeV}$, noin $200\\,\\text{MeV}$. Tämä on tyypillinen uraanin fission energia."
+   ]
+  },
+  {
+   "id": "p-27",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "transfer"
+   ],
+   "min": 3,
+   "review": [
+    "fy8-15"
+   ],
+   "figure": "fy8-15/skaalat",
+   "nimi": "Atomin ja ytimen kokoero",
+   "kysymys": "Kuvassa suurennetaan atomi, atomin ydin ja protoni. Atomin koko on noin $10^{-10}\\,\\text{m}$ ja ytimen noin $10^{-14}\\,\\text{m}$. Jos ydin olisi halkaisijaltaan $1\\,\\text{cm}$ kokoinen pallo, kuinka suuri olisi atomi samassa mittakaavassa?",
+   "choices": [
+    {
+     "text": "Noin $1\\,\\text{m}$",
+     "feedback": "Ytimen ja atomin kokosuhde on $\\dfrac{10^{-10}}{10^{-14}} = 10^{4}$, ei $100$. Atomi olisi satoja kertoja tätä suurempi."
+    },
+    {
+     "text": "Noin $100\\,\\text{m}$",
+     "correct": true,
+     "feedback": "Oikein. Suhde on $10^{4}$, joten atomi olisi $10^{4} \\cdot 1\\,\\text{cm} = 100\\,\\text{m}$ eli jalkapallokentän kokoinen."
+    },
+    {
+     "text": "Noin $10\\,\\text{km}$",
+     "feedback": "Tämä on $10^6$-kertainen. Kuvan mukaan koko suhde on $10^{4}$."
+    },
+    {
+     "text": "Noin $1\\,\\text{cm}$, koska atomi ja ydin ovat yhtä suuret.",
+     "feedback": "Atomin koko määräytyy elektronipilvestä, ja se on noin $10^4$ kertaa ytimen kokoa suurempi."
+    }
+   ],
+   "ratkaisu": [
+    "**Kuvasta:** Atomin koko on noin $10^{-10}\\,\\text{m}$ ja ytimen noin $10^{-14}\\,\\text{m}$, joten suhde on $\\dfrac{10^{-10}\\,\\text{m}}{10^{-14}\\,\\text{m}} = 10^{4}$.",
+    "**Periaate:** Mittakaavassa kaikki mitat kerrotaan samalla luvulla. Jos ydin on $1\\,\\text{cm}$, atomi on $10^{4}$ kertaa suurempi.",
+    "**Päätelmä:** $10^{4} \\cdot 1\\,\\text{cm} = 10^{4}\\,\\text{cm} = 100\\,\\text{m}$. Atomi on lähes tyhjää tilaa, ja lähes kaikki massa on pienessä ytimessä."
+   ]
+  },
+  {
+   "id": "p-28",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "experiment",
+    "concept"
+   ],
+   "min": 4,
+   "review": [
+    "fy8-12"
+   ],
+   "nimi": "Taustasäteily mittauksessa",
+   "kysymys": "Oppilas mittaa gammasäteilyn pulssitaajuutta eri paksuisten levyjen takana. Ilman näytettä laskuri rekisteröi taustasäteilystä $12$ pulssia minuutissa. Levyn takana mitataan $62$ pulssia minuutissa. Miten tulos tulee käsitellä ennen puoliintumispaksuuden määrittämistä?",
+   "choices": [
+    {
+     "text": "Käytetään mitattua arvoa $62$ suoraan, koska tausta on pieni.",
+     "feedback": "Tausta ei ole merkityksetön, kun mitattu arvo on pieni. Se vääristäisi puoliintumispaksuutta, varsinkin paksuilla levyillä."
+    },
+    {
+     "text": "Mitatusta arvosta vähennetään tausta, jolloin nettopulssitaajuus on $50$ pulssia minuutissa.",
+     "correct": true,
+     "feedback": "Oikein. Vain taustan yli menevä osa tulee näytteestä. Puoliintumispaksuus määritetään nettopulssitaajuudesta."
+    },
+    {
+     "text": "Mitattu arvo jaetaan taustalla: $62/12 \\approx 5{,}2$.",
+     "feedback": "Jakolasku ei poista taustaa. Tausta lisää pulsseja, joten se vähennetään, ei jaeta."
+    },
+    {
+     "text": "Taustapulssit lisätään mitattuun arvoon, jolloin saadaan $74$ pulssia minuutissa.",
+     "feedback": "Tausta on mukana jo mitatussa arvossa. Lisääminen laskisi sen kahteen kertaan."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Laskuri rekisteröi sekä näytteestä tulevan että taustasäteilyn pulssit. Näytteen vaikutus saadaan, kun tausta vähennetään.",
+    "**Päätelmä:** Nettopulssitaajuus on $62 - 12 = 50$ pulssia minuutissa. Puoliintumispaksuus määritetään nettoarvoista, ei raakamittauksista."
+   ]
+  }
+ ]
+}

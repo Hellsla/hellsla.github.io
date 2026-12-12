@@ -1,0 +1,1023 @@
+{
+ "v": 1,
+ "tehtavat": [
+  {
+   "id": "p-1",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy7-2"
+   ],
+   "nimi": "Magnetic force and speed",
+   "kysymys": "A positive particle moves perpendicular to a uniform magnetic field. What does the magnetic force do to the motion of the particle?",
+   "choices": [
+    {
+     "text": "It increases the speed of the particle, because the force acts all the time.",
+     "feedback": "The force does act all the time, but it is always perpendicular to the velocity. Then the force does no work and the kinetic energy does not change."
+    },
+    {
+     "text": "It bends the path of the particle but does not change its speed.",
+     "correct": true,
+     "feedback": "Correct. The force is perpendicular to the velocity, so it changes only the direction of motion. The particle moves in uniform circular motion."
+    },
+    {
+     "text": "It slows the particle down until it stops.",
+     "feedback": "Stopping would require the kinetic energy of the particle to decrease. A perpendicular force does no work, so the speed stays the same."
+    },
+    {
+     "text": "It has no effect, because the particle is electrically charged.",
+     "feedback": "A magnetic field acts precisely on a moving charged particle with the force $F_\\text{M} = QvB$."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** The magnetic force $F_\\text{M} = QvB_\\perp$ is perpendicular to both the velocity and the field.",
+    "**Conclusion:** A perpendicular force does no work, so the kinetic energy and the speed do not change. The force changes only the direction of the velocity, and the particle moves along a circular path."
+   ]
+  },
+  {
+   "id": "p-2",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "graph"
+   ],
+   "min": 2,
+   "review": [
+    "fy7-2"
+   ],
+   "figure": "fy7-2/track-sign",
+   "nimi": "Sign of the particle's charge",
+   "kysymys": "In a vacuum chamber the magnetic field points into the paper. A particle enters from the left, moving horizontally to the right, and its path curves downwards as shown in the figure. What kind of charge does the particle have?",
+   "choices": [
+    {
+     "text": "Positive, because the path curves downwards.",
+     "feedback": "A positive charge would experience an upward force in this situation. The path curves down, so the charge is the opposite."
+    },
+    {
+     "text": "Negative, because the path of a positive particle would curve upwards in this field.",
+     "correct": true,
+     "feedback": "Correct. By the right-hand rule a positive charge experiences an upward force. Since the path curves down, the force is opposite and the charge is negative."
+    },
+    {
+     "text": "The particle is uncharged, because the path is an arc of a circle.",
+     "feedback": "An uncharged particle would move straight through the magnetic field, because there is no magnetic force on it."
+    },
+    {
+     "text": "The sign of the charge cannot be found, because the direction of the field makes no difference.",
+     "feedback": "The direction of the field does matter: if the field were reversed, the path would curve to the other side. So the sign can be deduced from the curvature of the path."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** The force on a positive charge is $\\overline{F} = Q\\overline{v} \\times \\overline{B}$. In the right-hand rule the thumb shows the direction of the velocity, the index finger the field and the middle finger the force.",
+    "**Conclusion:** With the velocity to the right and the field into the paper, a positive charge experiences an upward force. The path of the particle curves down, so the force is opposite and the charge is negative, for example an electron."
+   ]
+  },
+  {
+   "id": "p-3",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "graph"
+   ],
+   "min": 2,
+   "review": [
+    "fy7-1"
+   ],
+   "figure": "fy7-1/two-magnets",
+   "nimi": "Two magnets end to end",
+   "kysymys": "The figure shows two unmarked bar magnets end to end. The magnetic field lines leave the gap-side end of each magnet and curve away from each other, and do not pass from one magnet to the other. Which poles face each other?",
+   "choices": [
+    {
+     "text": "Unlike poles, and the magnets attract each other.",
+     "feedback": "Between unlike poles the field lines would run from one pole to the other. In the figure the lines curve away."
+    },
+    {
+     "text": "Like poles, and the magnets repel each other.",
+     "correct": true,
+     "feedback": "Correct. The field lines of like poles push away from each other, and in the middle of the gap there is a point where the field is zero."
+    },
+    {
+     "text": "The end of one magnet is not a pole, because it faces the gap.",
+     "feedback": "Each end of a bar magnet has a pole. An end cannot be without a pole."
+    },
+    {
+     "text": "The poles cannot be deduced, because there are no arrows in the figure.",
+     "feedback": "The combination of poles can be deduced from the shape of the lines: unlike poles would join the lines, like poles do not."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** Field lines leave the north pole and return to the south pole. Between unlike poles the lines run from one pole to the other.",
+    "**Conclusion:** In the figure the lines curve away from each other and do not join the magnets, so the poles facing each other across the gap are like poles. Like poles repel."
+   ]
+  },
+  {
+   "id": "p-4",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "communication"
+   ],
+   "min": 1,
+   "review": [
+    "fy7-6"
+   ],
+   "nimi": "Magnet and copper ring",
+   "kysymys": "A bar magnet is pushed north pole first towards a copper ring that is perpendicular to the axis of the magnet. What happens in the ring?",
+   "choices": [
+    {
+     "text": "The ring stays unchanged, because copper is not magnetic.",
+     "feedback": "Induction does not require a magnetic material. The magnetic flux through the ring changes, and so a voltage is induced in it."
+    },
+    {
+     "text": "A current is induced in the ring whose field repels the approaching magnet.",
+     "correct": true,
+     "feedback": "Correct. By Lenz's law the induced current opposes the change in flux: against the approaching pole it produces the field of a like pole."
+    },
+    {
+     "text": "A current is induced in the ring that pulls the magnet in further.",
+     "feedback": "Then the increase in flux would reinforce itself and energy would not be conserved. Lenz's law: the current opposes the change."
+    },
+    {
+     "text": "The ring heats up but no current flows, because the ring is not connected to a circuit.",
+     "feedback": "The ring is itself a closed circuit. A current is induced in it, and it also heats the ring."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** A changing magnetic flux induces a voltage. By Lenz's law the field of the induced current opposes the change in flux.",
+    "**Conclusion:** As the magnet approaches, the flux through the ring increases. The current in the ring produces a field that reduces the increase in flux, so the ring repels the magnet."
+   ]
+  },
+  {
+   "id": "p-5",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "graph"
+   ],
+   "min": 2,
+   "review": [
+    "fy7-5"
+   ],
+   "figure": "fy7-5/flux-task",
+   "nimi": "Constant flux induces no voltage",
+   "kysymys": "The figure shows the magnetic flux through a coil as a function of time. What happens to the voltage of the coil in the time interval $0.20\\,\\text{s} \\ldots 0.50\\,\\text{s}$?",
+   "choices": [
+    {
+     "text": "The voltage is at its greatest, because the flux is then greatest.",
+     "feedback": "The induced voltage depends on the rate of change of the flux, not on the size of the flux. A large but constant flux does not induce a voltage."
+    },
+    {
+     "text": "The voltage is as large as in the interval $0 \\ldots 0.20\\,\\text{s}$.",
+     "feedback": "In the interval $0 \\ldots 0.20\\,\\text{s}$ the flux increases, so the voltage is then not zero. Now the flux is not increasing."
+    },
+    {
+     "text": "The voltage is zero, because the flux does not change.",
+     "correct": true,
+     "feedback": "Correct. When $\\dfrac{\\Delta\\Phi}{\\Delta t} = 0$, the induced voltage $e = -N\\dfrac{\\Delta\\Phi}{\\Delta t}$ is also zero."
+    },
+    {
+     "text": "The voltage is negative, because the flux has stayed large.",
+     "feedback": "The sign of the voltage tells the direction of the change in flux. When the flux is constant, the change is zero and the voltage is zero."
+    }
+   ],
+   "ratkaisu": [
+    "**From the figure:** The flux is $4.0\\,\\text{mWb}$ throughout the interval $0.20\\,\\text{s} \\ldots 0.50\\,\\text{s}$.",
+    "**Principle:** The induced voltage is $e = -N\\dfrac{\\Delta\\Phi}{\\Delta t}$. It depends on the rate of change of the flux.",
+    "**Conclusion:** The flux does not change, $\\Delta\\Phi = 0$, so $e = 0$. A large flux alone is not enough."
+   ]
+  },
+  {
+   "id": "p-6",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "graph"
+   ],
+   "min": 2,
+   "review": [
+    "fy7-13"
+   ],
+   "figure": "fy7-13/spectrum-q",
+   "nimi": "Colours of a grating spectrum",
+   "kysymys": "White light passes through a diffraction grating. The figure shows the first-order spectrum formed on the screen: violet is on the inner edge and red on the outer edge. Why is red light deflected more than violet light?",
+   "choices": [
+    {
+     "text": "The wavelength of red light is longer, and according to the grating equation $\\sin\\alpha = \\dfrac{\\lambda}{d}$ increases with the wavelength.",
+     "correct": true,
+     "feedback": "Correct. With the same grating spacing $d$ and order, a longer wavelength gives a larger angle."
+    },
+    {
+     "text": "Red light is refracted more, because the refractive index of glass is greater for red than for violet.",
+     "feedback": "That is the explanation for a prism, and even there violet is refracted most. A grating works by diffraction and interference, not by refraction."
+    },
+    {
+     "text": "Violet light has more energy, so it passes straight through the grating.",
+     "feedback": "The energy of a photon does not determine the deviation. The deviation is determined by the wavelength according to the grating equation $d\\sin\\alpha = n\\lambda$."
+    },
+    {
+     "text": "All colours are deflected equally, and the difference is caused by the colour of the screen.",
+     "feedback": "The maxima of different wavelengths are in different directions. That is why a grating splits white light into a spectrum."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** The maxima of a grating are in the directions $d\\sin\\alpha = n\\lambda$. With the same $d$ and $n$, the angle increases as the wavelength increases.",
+    "**Conclusion:** The wavelength of red is longer than that of violet, so the maximum of red is farther from the central maximum. In a prism the order is the opposite."
+   ]
+  },
+  {
+   "id": "p-7",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy7-7"
+   ],
+   "nimi": "Mains socket voltage",
+   "kysymys": "The alternating voltage of a mains socket is $230\\,\\text{V}$. Which statement is correct?",
+   "choices": [
+    {
+     "text": "$230\\,\\text{V}$ is the effective value, and the peak value is about $325\\,\\text{V}$.",
+     "correct": true,
+     "feedback": "Correct. The peak value is $u_0 = \\sqrt{2}\\,U_\\text{eff} \\approx 325\\,\\text{V}$."
+    },
+    {
+     "text": "$230\\,\\text{V}$ is the peak value, and the effective value is about $163\\,\\text{V}$.",
+     "feedback": "The stated voltage of a mains socket is the effective value. The peak value is greater than the effective value, not smaller."
+    },
+    {
+     "text": "$230\\,\\text{V}$ is the effective value, and the peak value is also $230\\,\\text{V}$.",
+     "feedback": "The peak value of a sinusoidal voltage is always $\\sqrt{2}$ times the effective value, not equal to it."
+    },
+    {
+     "text": "The voltage of a mains socket is a direct voltage with a value of $230\\,\\text{V}$.",
+     "feedback": "The voltage of a mains socket varies sinusoidally, so it is an alternating voltage."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** The effective value of a sinusoidal alternating voltage is $U_\\text{eff} = \\dfrac{u_0}{\\sqrt{2}}$. The stated mains voltage is the effective value.",
+    "**Conclusion:** $u_0 = \\sqrt{2} \\cdot 230\\,\\text{V} \\approx 325\\,\\text{V}$. The peak value is greater than the effective value."
+   ]
+  },
+  {
+   "id": "p-8",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy7-12"
+   ],
+   "nimi": "Total internal reflection",
+   "kysymys": "When does light undergo total internal reflection at a boundary between media?",
+   "choices": [
+    {
+     "text": "When light goes from a less dense medium to a denser one and the angle of incidence is large.",
+     "feedback": "When light is refracted from a less dense medium into a denser one, the angle of refraction is smaller than the angle of incidence. Total internal reflection does not occur."
+    },
+    {
+     "text": "Always, when the angle of incidence is over $45^\\circ$.",
+     "feedback": "The limit is not fixed. The critical angle depends on the refractive indices of the media: $\\sin\\alpha_\\text{r} = \\dfrac{n_2}{n_1}$."
+    },
+    {
+     "text": "When light goes from a denser medium to a less dense one and the angle of incidence is greater than the critical angle.",
+     "correct": true,
+     "feedback": "Correct. Then the law of refraction would give $\\sin\\alpha_2 > 1$, which is impossible, and the light is reflected completely back."
+    },
+    {
+     "text": "When light hits the surface perpendicularly.",
+     "feedback": "Light arriving perpendicularly ($\\alpha_1 = 0^\\circ$) passes through the boundary without being refracted, and only a small part is reflected."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** The critical angle satisfies $\\sin\\alpha_\\text{r} = \\dfrac{n_2}{n_1}$, and it exists only when $n_1 > n_2$.",
+    "**Conclusion:** Total internal reflection requires two conditions: the light goes from a medium with a greater refractive index to a medium with a smaller refractive index, and the angle of incidence is greater than the critical angle."
+   ]
+  },
+  {
+   "id": "p-9",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "graph"
+   ],
+   "min": 2,
+   "review": [
+    "fy7-15"
+   ],
+   "figure": "fy7-15/graph-task",
+   "nimi": "Fraction passing a polariser",
+   "kysymys": "The figure shows the fraction $\\dfrac{I}{I_0}$ of the intensity of polarised light passing through a polariser as a function of the angle $\\theta$. The angle $\\theta$ is the angle between the direction of polarisation of the light and the axis of the polariser. What fraction passes through when $\\theta = 90^\\circ$?",
+   "choices": [
+    {
+     "text": "$1$, because all of the light passes through.",
+     "feedback": "The whole intensity passes through only when $\\theta = 0^\\circ$ or $180^\\circ$."
+    },
+    {
+     "text": "$0.5$, because the angle is half of a right angle.",
+     "feedback": "The fraction $0.5$ is obtained when $\\cos^2\\theta = 0.5$, that is $\\theta = 45^\\circ$. At $90^\\circ$ the fraction is smaller."
+    },
+    {
+     "text": "$0$, because the polarisation of the light is perpendicular to the axis.",
+     "correct": true,
+     "feedback": "Correct. The curve in the graph drops to zero at $90^\\circ$, because $\\cos^2 90^\\circ = 0$."
+    },
+    {
+     "text": "$0.25$, because $\\cos 90^\\circ = 0.25$.",
+     "feedback": "$\\cos 90^\\circ = 0$. Not even squaring changes this: $\\cos^2 90^\\circ = 0$."
+    }
+   ],
+   "ratkaisu": [
+    "**From the figure:** The curve drops from $1$ to $0$ at the angle $90^\\circ$.",
+    "**Principle:** The fraction of polarised light that passes through is $\\dfrac{I}{I_0} = \\cos^2\\theta$ (Malus's law).",
+    "**Conclusion:** $\\cos^2 90^\\circ = 0$, so the polariser blocks light that is perpendicular to it completely."
+   ]
+  },
+  {
+   "id": "p-10",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy7-2"
+   ],
+   "nimi": "Force on a proton",
+   "kysymys": "A proton moves at a speed of $2.0 \\cdot 10^{6}\\,\\text{m/s}$ perpendicular to a uniform magnetic field. The magnetic flux density is $0.30\\,\\text{T}$. Calculate the magnitude of the magnetic force on the proton in femtonewtons ($1\\,\\text{fN} = 10^{-15}\\,\\text{N}$).",
+   "answer": 96.12,
+   "unit": "fN",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 320.4,
+     "feedback": "You forgot to multiply by the strength of the field. The force is $F_\\text{M} = QvB$, and the factor $B = 0.30\\,\\text{T}$ belongs in it."
+    },
+    {
+     "value": 1068.0,
+     "feedback": "You divided by the field instead of multiplying. The magnetic force increases with the field: $F_\\text{M} = QvB$."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $v = 2.0 \\cdot 10^{6}\\,\\text{m/s}$, $B = 0.30\\,\\text{T}$ and $Q = e = 1.602 \\cdot 10^{-19}\\,\\text{C}$; $F_\\text{M}$ is asked.",
+    "**Principle:** A charge moving perpendicular to the field experiences the force $F_\\text{M} = QvB$.",
+    "**Substitution:** $F_\\text{M} = 1.602 \\cdot 10^{-19}\\,\\text{C} \\cdot 2.0 \\cdot 10^{6}\\,\\text{m/s} \\cdot 0.30\\,\\text{T} = 9.6 \\cdot 10^{-14}\\,\\text{N} = 96.1\\,\\text{fN}$.",
+    "**Reasonableness:** The force is small, but compared with the mass of a proton ($1.7 \\cdot 10^{-27}\\,\\text{kg}$) it is enormous: the acceleration is about $6 \\cdot 10^{13}\\,\\text{m/s}^2$."
+   ]
+  },
+  {
+   "id": "p-11",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy7-4"
+   ],
+   "nimi": "Force on a current-carrying wire",
+   "kysymys": "A straight wire carrying a current of $8.0\\,\\text{A}$ is perpendicular to a uniform magnetic field. The length of wire in the field is $15\\,\\text{cm}$ and the magnetic flux density is $0.40\\,\\text{T}$. Calculate the magnitude of the force on the wire.",
+   "answer": 0.48,
+   "unit": "N",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 48.0,
+     "feedback": "You used the length in centimetres. Convert it to metres first: $15\\,\\text{cm} = 0.15\\,\\text{m}$."
+    },
+    {
+     "value": 0.06,
+     "feedback": "You forgot the current. The force on the wire is $F_\\text{M} = I\\ell B$, and the current $I$ belongs in the product."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $I = 8.0\\,\\text{A}$, $\\ell = 15\\,\\text{cm} = 0.15\\,\\text{m}$ and $B = 0.40\\,\\text{T}$; $F_\\text{M}$ is asked.",
+    "**Principle:** A current-carrying wire perpendicular to the field experiences the force $F_\\text{M} = I\\ell B$.",
+    "**Substitution:** $F_\\text{M} = 8.0\\,\\text{A} \\cdot 0.15\\,\\text{m} \\cdot 0.40\\,\\text{T} = 0.48\\,\\text{N}$.",
+    "**Reasonableness:** The force is about half a newton, which is the weight of a bar of chocolate. It is a typical force for a small part of an electric motor."
+   ]
+  },
+  {
+   "id": "p-12",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy7-3"
+   ],
+   "figure": "fy7-3/wire-graph-task",
+   "nimi": "Current in a wire from a graph",
+   "kysymys": "The figure shows the magnetic flux density $B$ of a long straight wire as a function of the distance $r$. Read $B$ at a distance of $2.0\\,\\text{cm}$ from the figure and calculate the current in the wire. Use the value $\\mu_0 = 4\\pi \\cdot 10^{-7}\\,\\text{Vs/(Am)}$.",
+   "answer": 6.0,
+   "unit": "A",
+   "tolerance": 0.05,
+   "mistakes": [
+    {
+     "value": 600.0,
+     "feedback": "You used the distance in centimetres. In the formula $r$ is in metres: $2.0\\,\\text{cm} = 0.020\\,\\text{m}$."
+    },
+    {
+     "value": 0.95493,
+     "feedback": "You forgot the factor $2\\pi$. For the field of a straight wire $B = \\dfrac{\\mu_0 I}{2\\pi r}$, so $I = \\dfrac{2\\pi r B}{\\mu_0}$."
+    }
+   ],
+   "ratkaisu": [
+    "**From the figure:** At $r = 2.0\\,\\text{cm}$ the curve is at $B = 60\\,\\mu\\text{T}$.",
+    "**Principle:** The magnetic flux density of a straight wire is $B = \\dfrac{\\mu_0}{2\\pi r}\\,I$, so $I = \\dfrac{2\\pi r B}{\\mu_0}$.",
+    "**Substitution:** $I = \\dfrac{2\\pi \\cdot 0.020\\,\\text{m} \\cdot 60 \\cdot 10^{-6}\\,\\text{T}}{4\\pi \\cdot 10^{-7}\\,\\text{Vs/(Am)}} = 6.0\\,\\text{A}$.",
+    "**Reasonableness:** Another point gives the same: $r = 4.0\\,\\text{cm}$ and $B = 30\\,\\mu\\text{T}$ also give $6.0\\,\\text{A}$. The field is inversely proportional to the distance."
+   ]
+  },
+  {
+   "id": "p-13",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy7-5"
+   ],
+   "figure": "fy7-5/flux-task",
+   "nimi": "Induced voltage from a flux graph",
+   "kysymys": "The figure shows the magnetic flux through a coil of $50$ turns as a function of time. Calculate the magnitude of the voltage induced in the coil in the time interval $0 \\ldots 0.20\\,\\text{s}$.",
+   "answer": 1.0,
+   "unit": "V",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 1000.0,
+     "feedback": "You forgot to convert the unit of the flux. The flux is in milliwebers: $4.0\\,\\text{mWb} = 4.0 \\cdot 10^{-3}\\,\\text{Wb}$."
+    },
+    {
+     "value": 0.02,
+     "feedback": "You forgot the number of turns. The same voltage is induced in each of the $50$ turns, and they add up: $e = N\\dfrac{\\Delta\\Phi}{\\Delta t}$."
+    }
+   ],
+   "ratkaisu": [
+    "**From the figure:** In the interval $0 \\ldots 0.20\\,\\text{s}$ the flux increases from $0$ to $4.0\\,\\text{mWb}$, so $\\Delta\\Phi = 4.0 \\cdot 10^{-3}\\,\\text{Wb}$ and $\\Delta t = 0.20\\,\\text{s}$.",
+    "**Principle:** The magnitude of the induced voltage is $|e| = N\\dfrac{\\Delta\\Phi}{\\Delta t}$.",
+    "**Substitution:** $|e| = 50 \\cdot \\dfrac{4.0 \\cdot 10^{-3}\\,\\text{Wb}}{0.20\\,\\text{s}} = 1.0\\,\\text{V}$.",
+    "**Reasonableness:** The voltage is constant, because the flux changes steadily. The voltage is small, because the flux is of the order of milliwebers."
+   ]
+  },
+  {
+   "id": "p-14",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy7-8"
+   ],
+   "nimi": "Secondary voltage of a transformer",
+   "kysymys": "The primary coil of a transformer has $1150$ turns and the secondary coil has $60$ turns. The primary voltage is $230\\,\\text{V}$. Calculate the secondary voltage.",
+   "answer": 12.0,
+   "unit": "V",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 4408.33,
+     "feedback": "You inverted the ratio of the numbers of turns. The secondary voltage is smaller, because the secondary coil has fewer turns: $\\dfrac{U_2}{U_1} = \\dfrac{N_2}{N_1}$."
+    },
+    {
+     "value": 120.0,
+     "feedback": "Your result is ten times too large. Check the division: $\\dfrac{60}{1150} \\approx 0.052$."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $N_1 = 1150$, $N_2 = 60$ and $U_1 = 230\\,\\text{V}$; $U_2$ is asked.",
+    "**Principle:** In a transformer $\\dfrac{N_1}{N_2} = \\dfrac{U_1}{U_2}$.",
+    "**Substitution:** $U_2 = U_1\\dfrac{N_2}{N_1} = 230\\,\\text{V} \\cdot \\dfrac{60}{1150} = 12.0\\,\\text{V}$.",
+    "**Reasonableness:** The secondary has far fewer turns, so the voltage drops: the result $12\\,\\text{V}$ suits, for example, the power supply of a low-voltage device."
+   ]
+  },
+  {
+   "id": "p-15",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy7-7"
+   ],
+   "figure": "fy7-7/trace",
+   "nimi": "Frequency of a generator from a graph",
+   "kysymys": "The figure shows the voltage of a generator as a function of time. Read the period of the voltage from the figure and calculate its frequency.",
+   "answer": 25.0,
+   "unit": "Hz",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 50.0,
+     "feedback": "You read from one zero to the next zero, but that is only half a period. The period is the interval between two successive peaks or between zeros in the same direction, $40\\,\\text{ms}$."
+    },
+    {
+     "value": 0.025,
+     "feedback": "You used the period in milliseconds. Convert it to seconds first: $T = 40\\,\\text{ms} = 0.040\\,\\text{s}$."
+    }
+   ],
+   "ratkaisu": [
+    "**From the figure:** The voltage is zero at the times $0$, $20\\,\\text{ms}$ and $40\\,\\text{ms}$ and the same pattern repeats. The period is $T = 40\\,\\text{ms} = 0.040\\,\\text{s}$.",
+    "**Principle:** The frequency is the reciprocal of the period: $f = \\dfrac{1}{T}$.",
+    "**Substitution:** $f = \\dfrac{1}{0.040\\,\\text{s}} = 25\\,\\text{Hz}$.",
+    "**Reasonableness:** The frequency is low, because the time scale of the graph is in milliseconds. Mains electricity is $50\\,\\text{Hz}$, and this generator turns more slowly."
+   ]
+  },
+  {
+   "id": "p-16",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy7-10"
+   ],
+   "figure": "fy7-10/protractor",
+   "nimi": "Refractive index of glass from a protractor disc",
+   "kysymys": "In the figure a ray of laser light goes from air into a semicircular glass block at the centre of a protractor disc. Read the angle of incidence and the angle of refraction from the figure and calculate the refractive index of the glass. The refractive index of air is $1.00$.",
+   "answer": 1.53209,
+   "unit": "1",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 0.652704,
+     "feedback": "You inverted the ratio. The refractive index is $n = \\dfrac{\\sin\\alpha_1}{\\sin\\alpha_2}$, where $\\alpha_1$ is the angle of incidence in air and $\\alpha_2$ the angle of refraction in glass."
+    },
+    {
+     "value": 1.66667,
+     "feedback": "You divided the angles instead of their sines. The law of refraction concerns the sines of the angles: $\\dfrac{\\sin\\alpha_1}{\\sin\\alpha_2} = \\dfrac{n_2}{n_1}$."
+    }
+   ],
+   "ratkaisu": [
+    "**From the figure:** The angle of incidence is $\\alpha_1 = 50^\\circ$ and the angle of refraction in the glass is $\\alpha_2 = 30^\\circ$, both measured from the normal.",
+    "**Principle:** The law of refraction is $\\dfrac{\\sin\\alpha_1}{\\sin\\alpha_2} = \\dfrac{n_2}{n_1}$, where $n_1 = 1.00$ is the refractive index of air.",
+    "**Substitution:** $n_2 = \\dfrac{\\sin 50^\\circ}{\\sin 30^\\circ} = \\dfrac{0.766}{0.500} = 1.53$.",
+    "**Reasonableness:** The result suits ordinary glass ($n \\approx 1.5$). The light is refracted towards the normal, because it goes from a less dense medium into a denser one."
+   ]
+  },
+  {
+   "id": "p-17",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy7-9"
+   ],
+   "nimi": "Frequency of a laser",
+   "kysymys": "The wavelength of the light of a laser pointer in a vacuum is $650\\,\\text{nm}$. Calculate the frequency of the light in terahertz ($1\\,\\text{THz} = 10^{12}\\,\\text{Hz}$). The speed of light is $3.00 \\cdot 10^{8}\\,\\text{m/s}$.",
+   "answer": 461.538,
+   "unit": "THz",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 0.461538,
+     "feedback": "You used the wavelength in micrometres. $650\\,\\text{nm} = 650 \\cdot 10^{-9}\\,\\text{m}$, not $10^{-6}\\,\\text{m}$."
+    },
+    {
+     "value": 195.0,
+     "feedback": "You multiplied the speed and the wavelength. The frequency is $f = \\dfrac{c}{\\lambda}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $\\lambda = 650\\,\\text{nm} = 650 \\cdot 10^{-9}\\,\\text{m}$ and $c = 3.00 \\cdot 10^{8}\\,\\text{m/s}$; $f$ is asked.",
+    "**Principle:** The basic wave equation is $c = f\\lambda$, so $f = \\dfrac{c}{\\lambda}$.",
+    "**Substitution:** $f = \\dfrac{3.00 \\cdot 10^{8}\\,\\text{m/s}}{650 \\cdot 10^{-9}\\,\\text{m}} = 4.62 \\cdot 10^{14}\\,\\text{Hz} = 462\\,\\text{THz}$.",
+    "**Reasonableness:** The frequency of visible light is hundreds of terahertz. Red light is at the low-frequency end of the visible range."
+   ]
+  },
+  {
+   "id": "p-18",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy7-9"
+   ],
+   "figure": "fy7-9/spectrum-task",
+   "nimi": "Temperature of a body from its spectrum",
+   "kysymys": "The figure shows the spectrum of the radiation from a glowing body. Read from the figure the wavelength at which the radiation is strongest and calculate the surface temperature of the body using Wien's displacement law. Use the constant $b = 2.898 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}$.",
+   "answer": 2415.0,
+   "unit": "K",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 2141.85,
+     "feedback": "You converted the result to degrees Celsius. In Wien's law the temperature is in kelvins, and the result $T = \\dfrac{b}{\\lambda_\\text{max}}$ is already in kelvins."
+    },
+    {
+     "value": 0.002415,
+     "feedback": "You did not convert the wavelength to metres. $1.2\\,\\mu\\text{m} = 1.2 \\cdot 10^{-6}\\,\\text{m}$."
+    }
+   ],
+   "ratkaisu": [
+    "**From the figure:** The peak of the curve is at the wavelength $\\lambda_\\text{max} = 1.2\\,\\mu\\text{m} = 1.2 \\cdot 10^{-6}\\,\\text{m}$.",
+    "**Principle:** Wien's displacement law is $\\lambda_\\text{max} = \\dfrac{b}{T}$, so $T = \\dfrac{b}{\\lambda_\\text{max}}$.",
+    "**Substitution:** $T = \\dfrac{2.898 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}}{1.2 \\cdot 10^{-6}\\,\\text{m}} = 2415\\,\\text{K}$.",
+    "**Reasonableness:** The peak is in the infrared, and the body glows reddish. The temperature is about $2100\\,{}^{\\circ}\\text{C}$, like a filament or the hot surface of a furnace."
+   ]
+  },
+  {
+   "id": "p-19",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 5,
+   "review": [
+    "fy7-2"
+   ],
+   "figure": "fy7-2/r-points",
+   "nimi": "Mass of a particle from the radius of its path",
+   "kysymys": "The figure shows the radius of the circular path of an unknown particle as a function of speed when the magnetic flux density is $0.20\\,\\text{T}$. The particle has the elementary charge $e = 1.602 \\cdot 10^{-19}\\,\\text{C}$. Read from the figure the radius at the speed $1.0 \\cdot 10^{6}\\,\\text{m/s}$ and calculate the mass of the particle in atomic mass units ($1\\,\\text{u} = 1.661 \\cdot 10^{-27}\\,\\text{kg}$).",
+   "answer": 2.01325,
+   "unit": "u",
+   "tolerance": 0.05,
+   "mistakes": [
+    {
+     "value": 201.325,
+     "feedback": "You used the radius in centimetres. Convert it to metres: $10.4\\,\\text{cm} = 0.104\\,\\text{m}$."
+    },
+    {
+     "value": 2013250000000.0,
+     "feedback": "You multiplied by the speed instead of dividing. For the radius of the path $r = \\dfrac{mv}{QB}$, so $m = \\dfrac{rQB}{v}$."
+    }
+   ],
+   "ratkaisu": [
+    "**From the figure:** When $v = 1.0 \\cdot 10^{6}\\,\\text{m/s}$, the radius is $r \\approx 10.4\\,\\text{cm} = 0.104\\,\\text{m}$.",
+    "**Principle:** The radius of a circular path is $r = \\dfrac{mv}{QB}$, so $m = \\dfrac{rQB}{v}$.",
+    "**Substitution:** $m = \\dfrac{0.104\\,\\text{m} \\cdot 1.602 \\cdot 10^{-19}\\,\\text{C} \\cdot 0.20\\,\\text{T}}{1.0 \\cdot 10^{6}\\,\\text{m/s}} = 3.3 \\cdot 10^{-27}\\,\\text{kg} = 2.01\\,\\text{u}$.",
+    "**Reasonableness:** The mass is about two atomic mass units, or about twice the mass of a proton. The particle could be a deuteron. The other point ($v = 2.0 \\cdot 10^{6}\\,\\text{m/s}$, $r \\approx 21\\,\\text{cm}$) gives the same mass."
+   ]
+  },
+  {
+   "id": "p-20",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "experiment",
+    "math"
+   ],
+   "min": 5,
+   "review": [
+    "fy7-3"
+   ],
+   "figure": "fy7-3/coil-fit",
+   "nimi": "Turns per unit length of a coil",
+   "kysymys": "The figure shows the magnetic flux density $B$ measured at the centre of a long coil as a function of the current $I$. A straight line has been fitted to the points. From the slope of the line, determine the number of turns per unit length of the coil, $\\dfrac{N}{\\ell}$. Use the value $\\mu_0 = 4\\pi \\cdot 10^{-7}\\,\\text{Vs/(Am)}$.",
+   "answer": 1961.58,
+   "unit": "1/m",
+   "tolerance": 0.05,
+   "mistakes": [
+    {
+     "value": 1961580.0,
+     "feedback": "You did not convert millitesla to tesla. The slope is $2.47\\,\\text{mT/A} = 2.47 \\cdot 10^{-3}\\,\\text{T/A}$."
+    },
+    {
+     "value": 3.09761e-09,
+     "feedback": "You multiplied the slope by the constant $\\mu_0$. For a coil $B = \\mu_0\\dfrac{N}{\\ell}I$, so the slope is $\\mu_0\\dfrac{N}{\\ell}$ and $\\dfrac{N}{\\ell}$ is found by dividing."
+    }
+   ],
+   "ratkaisu": [
+    "**From the figure:** The line passes almost through the origin and through the point $(2.5\\,\\text{A};\\ 6.2\\,\\text{mT})$. The slope is $k \\approx \\dfrac{6.2\\,\\text{mT}}{2.5\\,\\text{A}} \\approx 2.47\\,\\text{mT/A} = 2.47 \\cdot 10^{-3}\\,\\text{T/A}$.",
+    "**Principle:** At the centre of a long coil $B = \\mu_0\\dfrac{N}{\\ell}\\,I$. In the graph $B$ is a function of the current, so the slope is $k = \\mu_0\\dfrac{N}{\\ell}$ and $\\dfrac{N}{\\ell} = \\dfrac{k}{\\mu_0}$.",
+    "**Substitution:** $\\dfrac{N}{\\ell} = \\dfrac{2.47 \\cdot 10^{-3}\\,\\text{T/A}}{4\\pi \\cdot 10^{-7}\\,\\text{Vs/(Am)}} \\approx 1.96 \\cdot 10^{3}\\,\\dfrac{1}{\\text{m}}$.",
+    "**Reasonableness:** About $20$ turns per centimetre is a realistic density for a coil wound in layers with thin wire."
+   ]
+  },
+  {
+   "id": "p-21",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "experiment",
+    "math"
+   ],
+   "min": 5,
+   "review": [
+    "fy7-4"
+   ],
+   "figure": "fy7-4/balance-points",
+   "nimi": "Magnetic flux density with a current balance",
+   "kysymys": "In a current balance a wire $5.0\\,\\text{cm}$ long is perpendicular to a magnetic field. When a current flows through the wire, the reading of the balance changes as shown in the figure: the fitted line passes through the point $(5.0\\,\\text{A};\\ 1.50\\,\\text{g})$. From the slope of the line, determine the magnetic flux density in millitesla. The force is $F = \\Delta m\\,g$ and $g = 9.81\\,\\text{m/s}^2$.",
+   "answer": 58.86,
+   "unit": "mT",
+   "tolerance": 0.05,
+   "mistakes": [
+    {
+     "value": 58860.0,
+     "feedback": "You used the mass in grams. Convert it to kilograms: $0.30\\,\\text{g} = 0.30 \\cdot 10^{-3}\\,\\text{kg}$."
+    },
+    {
+     "value": 6.0,
+     "feedback": "You forgot to multiply by the acceleration of free fall. The reading of the balance $\\Delta m$ is a mass, and the force is $F = \\Delta m\\,g$."
+    }
+   ],
+   "ratkaisu": [
+    "**From the figure:** The line passes through the origin and the point $(5.0\\,\\text{A};\\ 1.50\\,\\text{g})$, so the slope is $\\dfrac{1.50\\,\\text{g}}{5.0\\,\\text{A}} = 0.30\\,\\text{g/A} = 0.30 \\cdot 10^{-3}\\,\\text{kg/A}$.",
+    "**Principle:** The force on the wire is $F = I\\ell B$, and the balance measures it as a mass, $F = \\Delta m\\,g$. So $\\Delta m = \\dfrac{\\ell B}{g}\\,I$ and the slope is $\\dfrac{\\ell B}{g}$.",
+    "**Substitution:** $B = \\dfrac{g}{\\ell} \\cdot \\text{slope} = \\dfrac{9.81\\,\\text{m/s}^2}{0.050\\,\\text{m}} \\cdot 0.30 \\cdot 10^{-3}\\,\\text{kg/A} = 59\\,\\text{mT}$.",
+    "**Reasonableness:** About $60\\,\\text{mT}$ is of the order of the field of a typical small permanent magnet. The points are close to the line, so the force is proportional to the current."
+   ]
+  },
+  {
+   "id": "p-22",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 5,
+   "review": [
+    "fy7-4"
+   ],
+   "figure": "fy7-4/force-angle",
+   "nimi": "Magnetic flux density from an angle graph",
+   "kysymys": "The figure shows the force on a straight wire in a uniform magnetic field as a function of the angle $\\alpha$ between the wire and the field. The wire carries a current of $3.0\\,\\text{A}$ and the length of wire in the field is $0.25\\,\\text{m}$. Read from the figure the force at the angle $30^\\circ$ and calculate the magnetic flux density.",
+   "answer": 0.586667,
+   "unit": "T",
+   "tolerance": 0.05,
+   "mistakes": [
+    {
+     "value": 0.293333,
+     "feedback": "You forgot the angle. The force on the wire depends only on the component of the field perpendicular to the wire: $F = I\\ell B\\sin\\alpha$."
+    },
+    {
+     "value": 0.338712,
+     "feedback": "You used the cosine. The angle $\\alpha$ is measured between the wire and the field, and the perpendicular component is $B\\sin\\alpha$. At $0^\\circ$ the force is zero."
+    }
+   ],
+   "ratkaisu": [
+    "**From the figure:** At the angle $30^\\circ$ the force is $F = 0.22\\,\\text{N}$.",
+    "**Principle:** $F = I\\ell B_\\perp = I\\ell B\\sin\\alpha$, so $B = \\dfrac{F}{I\\ell\\sin\\alpha}$.",
+    "**Substitution:** $B = \\dfrac{0.22\\,\\text{N}}{3.0\\,\\text{A} \\cdot 0.25\\,\\text{m} \\cdot \\sin 30^\\circ} = 0.59\\,\\text{T}$.",
+    "**Reasonableness:** At $90^\\circ$ the force is $0.45\\,\\text{N}$, and $B = \\dfrac{0.45}{3.0 \\cdot 0.25} = 0.60\\,\\text{T}$. The results agree within the accuracy of reading the graph."
+   ]
+  },
+  {
+   "id": "p-23",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 4,
+   "review": [
+    "fy7-5"
+   ],
+   "figure": "fy7-5/flux-task-2",
+   "nimi": "Change in flux from a graph",
+   "kysymys": "The figure shows the magnetic flux through a coil of $100$ turns as a function of time. Calculate the magnitude of the voltage induced in the coil in the time interval $0 \\ldots 0.40\\,\\text{s}$.",
+   "answer": 2.0,
+   "unit": "V",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 0.75,
+     "feedback": "You used only the final value of the flux. The voltage depends on the change in flux $\\Delta\\Phi = \\Phi_\\text{final} - \\Phi_\\text{initial}$."
+    },
+    {
+     "value": 0.5,
+     "feedback": "The flux changes from $+5.0\\,\\text{mWb}$ to $-3.0\\,\\text{mWb}$, so the magnitude of the change is $5.0 + 3.0 = 8.0\\,\\text{mWb}$, not $2.0\\,\\text{mWb}$."
+    }
+   ],
+   "ratkaisu": [
+    "**From the figure:** At time $0$ the flux is $5.0\\,\\text{mWb}$ and at $0.40\\,\\text{s}$ it is $-3.0\\,\\text{mWb}$. The change is $\\Delta\\Phi = -3.0\\,\\text{mWb} - 5.0\\,\\text{mWb} = -8.0\\,\\text{mWb}$ in the time $\\Delta t = 0.40\\,\\text{s}$.",
+    "**Principle:** $e = -N\\dfrac{\\Delta\\Phi}{\\Delta t}$, and the magnitude of the voltage is asked.",
+    "**Substitution:** $|e| = 100 \\cdot \\dfrac{8.0 \\cdot 10^{-3}\\,\\text{Wb}}{0.40\\,\\text{s}} = 2.0\\,\\text{V}$.",
+    "**Reasonableness:** The flux decreases steadily, so the voltage is constant throughout the interval. The change of sign of the flux increases the change: the plain difference $5.0 - 3.0$ would be wrong."
+   ]
+  },
+  {
+   "id": "p-24",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math",
+    "transfer"
+   ],
+   "min": 5,
+   "review": [
+    "fy7-8"
+   ],
+   "nimi": "Power loss in a transmission line",
+   "kysymys": "A power of $5.0\\,\\text{MW}$ is transmitted along a power line at a voltage of $110\\,\\text{kV}$. The resistance of the line is $8.0\\,\\Omega$. Calculate the power loss in the line that is converted to heat, in kilowatts.",
+   "answer": 16.5289,
+   "unit": "kW",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 1512500.0,
+     "feedback": "You used the transmission voltage as the voltage across the line. The transmission voltage is not across the line, so the formula $\\dfrac{U^2}{R}$ gives a far too large loss. First calculate the current $I = \\dfrac{P}{U}$."
+    },
+    {
+     "value": 0.363636,
+     "feedback": "You forgot to square the current. The power converted to internal energy in the line is $P_\\text{loss} = RI^2$, not $RI$."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $P = 5.0 \\cdot 10^{6}\\,\\text{W}$, $U = 110 \\cdot 10^{3}\\,\\text{V}$ and $R = 8.0\\,\\Omega$; $P_\\text{loss}$ is asked.",
+    "**Principle:** The current is $I = \\dfrac{P}{U}$ and the power loss in the line is $P_\\text{loss} = RI^2$.",
+    "**Substitution:** $I = \\dfrac{5.0 \\cdot 10^{6}\\,\\text{W}}{110 \\cdot 10^{3}\\,\\text{V}} = 45.5\\,\\text{A}$ and $P_\\text{loss} = 8.0\\,\\Omega \\cdot (45.5\\,\\text{A})^2 = 16.5\\,\\text{kW}$.",
+    "**Reasonableness:** The loss is only $\\dfrac{16.5\\,\\text{kW}}{5000\\,\\text{kW}} = 0.33\\,\\%$ of the transmitted power. A high voltage keeps the current small."
+   ]
+  },
+  {
+   "id": "p-25",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 5,
+   "review": [
+    "fy7-13"
+   ],
+   "figure": "fy7-13/setup-q",
+   "nimi": "Wavelength of light from a grating experiment",
+   "kysymys": "Laser light hits a diffraction grating perpendicularly; the grating has $600$ lines per millimetre. The figure shows the pattern formed on a screen $1.20\\,\\text{m}$ from the grating. Read from the figure the distance of the second-order ($k = 2$) spot from the central maximum and calculate the wavelength of the laser light in nanometres.",
+   "answer": 419.893,
+   "unit": "nm",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 839.785,
+     "feedback": "You forgot the order. The grating equation is $d\\sin\\alpha = k\\lambda$, and for the second-order spot $k = 2$, so $\\lambda = \\dfrac{d\\sin\\alpha}{2}$."
+    },
+    {
+     "value": 486.111,
+     "feedback": "You used the tangent instead of the sine. The angle is large ($30^\\circ$), so $\\sin\\alpha \\neq \\tan\\alpha$. Calculate the angle from $\\tan\\alpha = \\dfrac{x}{L}$ and take its sine."
+    }
+   ],
+   "ratkaisu": [
+    "**From the figure:** The second-order spot is at the distance $x = 70\\,\\text{cm} = 0.70\\,\\text{m}$ from the central maximum, with $L = 1.20\\,\\text{m}$. The grating spacing is $d = \\dfrac{1.0\\,\\text{mm}}{600} = 1.67 \\cdot 10^{-6}\\,\\text{m}$.",
+    "**Angle:** $\\tan\\alpha = \\dfrac{x}{L} = \\dfrac{0.70}{1.20}$, so $\\alpha = 30.3^\\circ$ and $\\sin\\alpha = 0.504$.",
+    "**Principle:** The grating equation is $d\\sin\\alpha = k\\lambda$, so $\\lambda = \\dfrac{d\\sin\\alpha}{k}$.",
+    "**Substitution:** $\\lambda = \\dfrac{1.67 \\cdot 10^{-6}\\,\\text{m} \\cdot 0.504}{2} = 420\\,\\text{nm}$.",
+    "**Reasonableness:** $420\\,\\text{nm}$ is violet light, and it is within the visible range. The first-order spot would be about $31\\,\\text{cm}$ from the central maximum."
+   ]
+  },
+  {
+   "id": "p-26",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "experiment",
+    "concept"
+   ],
+   "min": 4,
+   "review": [
+    "fy7-15"
+   ],
+   "figure": "fy7-15/fit",
+   "nimi": "Measuring Malus's law",
+   "kysymys": "The light from a phone screen passes through a polarising film. A light sensor measures the illuminance $E$ at different rotation angles $\\theta$ of the film. The figure shows $E$ as a function of $\\cos^2\\theta$, with a straight line fitted to the points. What can be concluded from the figure?",
+   "choices": [
+    {
+     "text": "The points are almost on a straight line, so $E$ is roughly proportional to $\\cos^2\\theta$. The line does not pass exactly through the origin, because the sensor also sees background light from the room.",
+     "correct": true,
+     "feedback": "Correct. The line rises from about $15\\,\\text{lx}$ to about $375\\,\\text{lx}$. The small constant term is the background light, and the slope describes the part of the light that is polarised."
+    },
+    {
+     "text": "The points are not on a straight line, so Malus's law does not hold.",
+     "feedback": "The points are clearly on a straight line, and the deviations are small. The line describes the measurement well, and Malus's law $I = I_0\\cos^2\\theta$ holds."
+    },
+    {
+     "text": "$E$ is directly proportional to the angle $\\theta$, because the points are on a straight line.",
+     "feedback": "The horizontal axis shows not the angle but the quantity $\\cos^2\\theta$. The line tells about proportionality to that, not to the angle."
+    },
+    {
+     "text": "The line should pass exactly through the origin, so the measurement has failed.",
+     "feedback": "A constant that shifts the line away from the origin is to be expected: the sensor also measures room light, which does not pass through the film in the same way. The measurement has succeeded."
+    }
+   ],
+   "ratkaisu": [
+    "**From the figure:** The measured points are close to a rising straight line. The line starts at about $15\\,\\text{lx}$ when $\\cos^2\\theta = 0$ and ends at about $375\\,\\text{lx}$ when $\\cos^2\\theta = 1$.",
+    "**Principle:** By Malus's law the intensity of polarised light is $I = I_0\\cos^2\\theta$. If $E$ is proportional to the intensity, $E(\\cos^2\\theta)$ is a straight line.",
+    "**Conclusion:** The points are on a line, so the proportionality holds. The small constant is due to background light, which the film does not attenuate according to the angle."
+   ]
+  },
+  {
+   "id": "p-27",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "graph",
+    "concept"
+   ],
+   "min": 4,
+   "review": [
+    "fy7-6"
+   ],
+   "figure": "fy7-6/brake-task",
+   "nimi": "Eddy-current braking and terminal motion",
+   "kysymys": "The figure shows the magnitude of the braking force on a magnet moving in an aluminium tube as a function of speed. As the magnet falls, its weight also acts on it, with a magnitude of $0.24\\,\\text{N}$. What is the final speed of the magnet after it has fallen for a long time in a long tube?",
+   "choices": [
+    {
+     "text": "About $0.15\\,\\text{m/s}$, because then the braking force is equal to the weight.",
+     "correct": true,
+     "feedback": "Correct. The line in the graph passes through the point $(0.15\\,\\text{m/s};\\ 0.24\\,\\text{N})$. When the braking force is $0.24\\,\\text{N}$, the resultant force is zero and the speed stays constant."
+    },
+    {
+     "text": "The speed keeps increasing, because the weight is constant.",
+     "feedback": "The braking force increases with the speed until it matches the weight. After that the speed no longer increases."
+    },
+    {
+     "text": "About $0.24\\,\\text{m/s}$, because the weight is $0.24\\,\\text{N}$.",
+     "feedback": "Speed and force are different quantities. From the graph you must read the speed at which the braking force is $0.24\\,\\text{N}$."
+    },
+    {
+     "text": "The magnet stops, because the braking force eventually becomes greater than the weight.",
+     "feedback": "The braking force is greater than the weight only if the speed exceeds $0.15\\,\\text{m/s}$. Then the magnet slows down until the speed returns to this value, and it does not stop."
+    }
+   ],
+   "ratkaisu": [
+    "**From the figure:** The line passes through the point $(0.15\\,\\text{m/s};\\ 0.24\\,\\text{N})$, so the braking force is $F = 1.6\\,\\text{N s/m} \\cdot v$.",
+    "**Principle:** The speed increases until the resultant force is zero, that is, until the braking force is equal to the weight, $F = mg = 0.24\\,\\text{N}$.",
+    "**Conclusion:** $v = \\dfrac{0.24\\,\\text{N}}{1.6\\,\\text{N s/m}} = 0.15\\,\\text{m/s}$. The magnet falls at this steady terminal speed."
+   ]
+  },
+  {
+   "id": "p-28",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "graph",
+    "concept"
+   ],
+   "min": 3,
+   "review": [
+    "fy7-12"
+   ],
+   "figure": "fy7-12/graph-curve",
+   "nimi": "Critical angle from a graph",
+   "kysymys": "The figure shows the critical angle $\\alpha_\\text{r}$ of total internal reflection against air as a function of the refractive index $n_1$ of the material. The refractive index of glass is $1.50$. What is the critical angle of light going from glass to air?",
+   "choices": [
+    {
+     "text": "About $34^\\circ$",
+     "feedback": "For the angle $34^\\circ$, $\\sin 34^\\circ = 0.56$, but for glass we need $\\dfrac{1}{1.50} = 0.67$. The angle read from the graph is greater."
+    },
+    {
+     "text": "About $49^\\circ$",
+     "feedback": "The angle $49^\\circ$ is the critical angle of water ($n = 1.33$, $\\sin 49^\\circ = 0.75$). The refractive index of glass is greater and the critical angle smaller."
+    },
+    {
+     "text": "About $42^\\circ$",
+     "correct": true,
+     "feedback": "Correct. $\\sin\\alpha_\\text{r} = \\dfrac{1}{1.50} = 0.667$, so $\\alpha_\\text{r} = 41.8^\\circ$. At this point the curve passes close to $42^\\circ$."
+    },
+    {
+     "text": "About $56^\\circ$",
+     "feedback": "The angle $56^\\circ$ would mean $\\sin 56^\\circ = 0.83$ and $n_1 = 1.2$. For glass the curve is clearly lower."
+    }
+   ],
+   "ratkaisu": [
+    "**From the figure:** When $n_1 = 1.50$, the curve is at about $42^\\circ$ (between the five-degree grid lines).",
+    "**Principle:** The critical angle against air is $\\sin\\alpha_\\text{r} = \\dfrac{n_2}{n_1} = \\dfrac{1.00}{1.50}$.",
+    "**Check:** $\\alpha_\\text{r} = \\sin^{-1}(0.667) = 41.8^\\circ$. The reading from the graph and the calculated value agree."
+   ]
+  }
+ ]
+}

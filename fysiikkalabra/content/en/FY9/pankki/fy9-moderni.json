@@ -1,0 +1,1018 @@
+{
+ "v": 1,
+ "tehtavat": [
+  {
+   "id": "p-1",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "communication"
+   ],
+   "min": 1,
+   "review": [
+    "fy8-1"
+   ],
+   "nimi": "Low photon energy, bright light",
+   "kysymys": "The work function of a metal plate is $2.3\\,\\text{eV}$. The plate is illuminated with very bright red light whose photon energy is $1.9\\,\\text{eV}$. What happens?",
+   "choices": [
+    {
+     "text": "Electrons are emitted if the light is bright enough.",
+     "feedback": "Brightness increases the number of photons, not the energy of a single photon. An electron is emitted only if a single photon gives it at least the work function in energy."
+    },
+    {
+     "text": "Electrons are emitted, but they are slow.",
+     "feedback": "If the photon energy is smaller than the work function, no electron is emitted at all. No slow electrons are produced."
+    },
+    {
+     "text": "No electrons are emitted, because the photon energy is smaller than the work function.",
+     "correct": true,
+     "feedback": "Correct. The condition is $hf \\geq W$, and $1.9\\,\\text{eV} < 2.3\\,\\text{eV}$. The brightness of the light does not change this."
+    },
+    {
+     "text": "Electrons are emitted if the plate is illuminated for long enough.",
+     "feedback": "The effect does not build up over time. An electron is emitted immediately if a single photon is enough, and never if no single photon is enough."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** An electron is emitted from the metal only if the energy of a single photon is at least the work function: $hf \\geq W$.",
+    "**Conclusion:** $hf = 1.9\\,\\text{eV} < W = 2.3\\,\\text{eV}$, so no photon releases an electron. Brightness increases the number of photons, but not the energy of a single photon."
+   ]
+  },
+  {
+   "id": "p-2",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "graph"
+   ],
+   "min": 2,
+   "review": [
+    "fy8-1"
+   ],
+   "figure": "fy8-1/kuvaaja-ab",
+   "nimi": "Which metal has the greater work function?",
+   "kysymys": "The figure shows the maximum kinetic energy of the emitted electrons for two metals, A and B, as a function of the frequency of the light. Which metal has the greater work function?",
+   "choices": [
+    {
+     "text": "Metal A, because its line starts at a lower frequency.",
+     "feedback": "A lower threshold frequency means a smaller work function: $W = hf_0$. The work function of metal A is smaller."
+    },
+    {
+     "text": "Metal B, because its line starts at a higher threshold frequency.",
+     "correct": true,
+     "feedback": "Correct. The work function is $W = hf_0$, so a higher threshold frequency means a greater work function."
+    },
+    {
+     "text": "They have the same work function, because the lines are parallel.",
+     "feedback": "The slope of both lines is $h$, which is why they are parallel. The work function is given by where the line crosses the frequency axis."
+    },
+    {
+     "text": "It cannot be determined, because the work function is not marked in the figure.",
+     "feedback": "The work function is obtained from the threshold frequency: $W = hf_0$. The threshold frequency can be read from the starting point of the line."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** In the photoelectric effect $E_\\text{k,max} = hf - W$. The line starts at the threshold frequency $f_0$, where $hf_0 = W$.",
+    "**Conclusion:** The line of metal B starts at a higher frequency than that of metal A. Therefore $W_\\text{B} = hf_{0,\\text{B}} > W_\\text{A}$."
+   ]
+  },
+  {
+   "id": "p-3",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "graph"
+   ],
+   "min": 2,
+   "review": [
+    "fy8-2"
+   ],
+   "figure": "fy8-2/lamp-spectrum",
+   "nimi": "What do the spectral lines tell us?",
+   "kysymys": "The figure shows the emission spectrum of an unknown lamp. It has a few narrow coloured lines on a black background. What does this tell us about the atoms of the gas in the lamp?",
+   "choices": [
+    {
+     "text": "The atoms emit all wavelengths, but the eye can distinguish only a few.",
+     "feedback": "If all wavelengths were emitted, the spectrum would be continuous. The black gaps mean that no light is emitted at those wavelengths."
+    },
+    {
+     "text": "The energy levels of the atoms are discrete, and a line is formed when an electron moves from one level to another and emits a photon.",
+     "correct": true,
+     "feedback": "Correct. The energy of the photon is the difference between the levels, $E_\\text{y} - E_\\text{a}$, and each transition gives its own wavelength."
+    },
+    {
+     "text": "The energy of the atoms can have any value, but the lamp is coloured.",
+     "feedback": "If the energies were continuous, the spectrum would be continuous. Separate lines show separate energy levels."
+    },
+    {
+     "text": "The lines are the colour of the glass of the lamp, not of the atoms.",
+     "feedback": "The positions of the lines depend on the element of the gas. Different elements have different lines, so they tell us about the energy levels of the atoms."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** An excited atom emits a photon when an electron moves from a higher energy level to a lower one: $hf = E_\\text{y} - E_\\text{a}$.",
+    "**Conclusion:** Narrow lines mean that only certain photon energies are emitted. This is possible only if the energy levels of the atom are discrete."
+   ]
+  },
+  {
+   "id": "p-4",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "graph"
+   ],
+   "min": 2,
+   "review": [
+    "fy8-3"
+   ],
+   "figure": "fy8-3/levels-task",
+   "nimi": "Greatest photon energy",
+   "kysymys": "The figure shows the energy levels of an imaginary atom: $E_1 = -8.0\\,\\text{eV}$, $E_2 = -5.0\\,\\text{eV}$, $E_3 = -3.0\\,\\text{eV}$ and $E_4 = -2.0\\,\\text{eV}$. The electron is on level $E_4$. Which transition emits the photon with the greatest energy?",
+   "choices": [
+    {
+     "text": "$E_4 \\to E_3$",
+     "feedback": "This transition releases only $1.0\\,\\text{eV}$, because the difference between the levels is small."
+    },
+    {
+     "text": "$E_4 \\to E_2$",
+     "feedback": "This transition emits a photon with an energy of $3.0\\,\\text{eV}$. A lower level would give a greater energy."
+    },
+    {
+     "text": "$E_4 \\to E_1$",
+     "correct": true,
+     "feedback": "Correct. The difference between the levels is the greatest, $E_4 - E_1 = 6.0\\,\\text{eV}$, so the photon energy is the greatest."
+    },
+    {
+     "text": "$E_3 \\to E_2$",
+     "feedback": "The electron is on level $E_4$, not on $E_3$. In addition, the energy of this transition would be only $2.0\\,\\text{eV}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** The photon energy is the difference between the levels: $hf = E_\\text{y} - E_\\text{a}$. The lower the level the electron moves to, the more energy is released.",
+    "**Conclusion:** From level $E_4$ the greatest drop is to the ground state $E_1$: $\\Delta E = -2.0\\,\\text{eV} - (-8.0\\,\\text{eV}) = 6.0\\,\\text{eV}$."
+   ]
+  },
+  {
+   "id": "p-5",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy8-9"
+   ],
+   "nimi": "Two half-lives",
+   "kysymys": "The half-life of a radioactive sample is $T_{1/2}$. What fraction of the original undecayed nuclei remains after a time $2T_{1/2}$?",
+   "choices": [
+    {
+     "text": "None, because two half-lives decay everything.",
+     "feedback": "The half-life is the time in which half of the nuclei decay. The remaining amount approaches zero but does not reach it in two half-lives."
+    },
+    {
+     "text": "Half, because the half-life is the same for all nuclei.",
+     "feedback": "Half remains only after one half-life."
+    },
+    {
+     "text": "A quarter, because each half-life halves the remaining amount.",
+     "correct": true,
+     "feedback": "Correct. $N = N_0\\left(\\dfrac{1}{2}\\right)^{2} = \\dfrac{1}{4}N_0$."
+    },
+    {
+     "text": "A third, because $\\dfrac{1}{3}$ is close to a half.",
+     "feedback": "A third does not follow from any step of the half-life law. After two halvings, $\\dfrac{1}{2} \\cdot \\dfrac{1}{2}$ remains."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** The decay law is $N = N_0\\left(\\dfrac{1}{2}\\right)^{t/T_{1/2}}$.",
+    "**Conclusion:** When $t = 2T_{1/2}$, $N = N_0\\left(\\dfrac{1}{2}\\right)^{2} = \\dfrac{1}{4}N_0$. A quarter of the nuclei remains."
+   ]
+  },
+  {
+   "id": "p-6",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "graph"
+   ],
+   "min": 2,
+   "review": [
+    "fy8-11"
+   ],
+   "figure": "fy8-11/sidosenergia-luku",
+   "nimi": "Where is the binding energy greatest?",
+   "kysymys": "The figure shows the binding energy per nucleon of a nucleus as a function of the mass number. What can be concluded from the graph about the release of energy?",
+   "choices": [
+    {
+     "text": "Only the fusion of light nuclei releases energy, because the curve rises for light nuclei.",
+     "feedback": "The curve also falls for heavy nuclei, so the splitting of a heavy nucleus into two medium-heavy ones releases energy."
+    },
+    {
+     "text": "Only the fission of heavy nuclei releases energy, because they are large.",
+     "feedback": "The joining of light nuclei takes them towards the top of the curve, so fusion also releases energy."
+    },
+    {
+     "text": "The binding energy per nucleon is greatest at a mass number of about $60$, so both the fusion of light nuclei and the fission of heavy nuclei release energy.",
+     "correct": true,
+     "feedback": "Correct. In both reactions the nucleus moves towards the top of the curve, and the binding energy per nucleon increases."
+    },
+    {
+     "text": "The binding energy is the same for all nuclei, so no energy is released.",
+     "feedback": "The binding energy per nucleon depends on the mass number. The curve in the figure is not horizontal."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** The greater the binding energy per nucleon, the more tightly bound the nucleus is. A reaction in which the binding energy per nucleon increases releases energy.",
+    "**Conclusion:** The curve is at its highest at a mass number of about $60$. Light nuclei are on its left and heavy nuclei on its right, and both fusion and fission move nuclei towards the top."
+   ]
+  },
+  {
+   "id": "p-7",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy8-13"
+   ],
+   "nimi": "Types of radiation and equivalent dose",
+   "kysymys": "Tissue absorbs the same energy from two types of radiation: alpha radiation and gamma radiation. For which type is the equivalent dose of the tissue greater?",
+   "choices": [
+    {
+     "text": "Alpha radiation, because its weighting factor is $20$ and that of gamma radiation is $1$.",
+     "correct": true,
+     "feedback": "Correct. The equivalent dose is $H = w_\\text{R}D$, and alpha radiation damages tissue more for the same absorbed dose."
+    },
+    {
+     "text": "Gamma radiation, because it penetrates matter better.",
+     "feedback": "Penetrating power is not the same thing as harmfulness. Alpha radiation gives up its energy over a short distance and damages tissue more."
+    },
+    {
+     "text": "They are equal, because the dose $D$ is the same.",
+     "feedback": "The absorbed dose $D$ is the same, but the equivalent dose takes the quality of the radiation into account with the weighting factor $w_\\text{R}$."
+    },
+    {
+     "text": "They cannot be compared, because the units are different.",
+     "feedback": "The absorbed dose is measured in grays ($\\text{Gy}$) and the equivalent dose in sieverts ($\\text{Sv}$). The conversion between them is done with the factor $w_\\text{R}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** The equivalent dose is $H = w_\\text{R}D$. The weighting factor is $20$ for alpha radiation and $1$ for beta and gamma radiation.",
+    "**Conclusion:** For the same $D$, the $H$ of alpha radiation is $20$ times the $H$ of gamma radiation."
+   ]
+  },
+  {
+   "id": "p-8",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy8-13"
+   ],
+   "nimi": "Distance from the radiation source",
+   "kysymys": "The dose rate of a point source of radiation is $4.0\\,\\mu\\text{Sv/h}$ at a distance of one metre. The air does not attenuate the radiation. What is the dose rate at a distance of two metres?",
+   "choices": [
+    {
+     "text": "$2.0\\,\\mu\\text{Sv/h}$, because the distance doubles.",
+     "feedback": "The dose rate is not inversely proportional to the distance. The radiation of a point source spreads over the surface of a sphere, whose area is directly proportional to the square of the distance."
+    },
+    {
+     "text": "$1.0\\,\\mu\\text{Sv/h}$, because the intensity of the radiation is inversely proportional to the square of the distance.",
+     "correct": true,
+     "feedback": "Correct. $\\dot{H}_2 = \\dot{H}_1\\left(\\dfrac{r_1}{r_2}\\right)^2 = 4.0\\,\\mu\\text{Sv/h} \\cdot \\dfrac{1}{4}$."
+    },
+    {
+     "text": "$8.0\\,\\mu\\text{Sv/h}$, because the dose increases with distance.",
+     "feedback": "The dose rate decreases as the distance from the source increases, because the radiation spreads over a larger area."
+    },
+    {
+     "text": "$4.0\\,\\mu\\text{Sv/h}$, because the distance has no effect.",
+     "feedback": "The distance has a large effect: the radiation of a point source spreads over the surface of a sphere, whose area grows as the square of the distance."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** The radiation of a point source spreads over the surface of a sphere with an area of $4\\pi r^2$. Therefore $\\dot{H}_2 = \\dot{H}_1\\left(\\dfrac{r_1}{r_2}\\right)^2$.",
+    "**Conclusion:** When the distance doubles, the dose rate is a quarter: $\\dfrac{4.0}{4} = 1.0\\,\\mu\\text{Sv/h}$."
+   ]
+  },
+  {
+   "id": "p-9",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy8-10"
+   ],
+   "nimi": "Mass in a nuclear reaction",
+   "kysymys": "Energy is released in a nuclear reaction. What happens to the masses of the reactants and the products of the reaction?",
+   "choices": [
+    {
+     "text": "The total mass of the products is smaller than that of the reactants, and the mass difference is $\\Delta m = \\dfrac{E}{c^2}$.",
+     "correct": true,
+     "feedback": "Correct. The energy released corresponds to the decrease in mass, $E = \\Delta mc^2$. The mass number is conserved, but the mass is not."
+    },
+    {
+     "text": "The total mass of the products is greater than that of the reactants.",
+     "feedback": "Then the reaction would require energy. When energy is released, the mass of the products is smaller."
+    },
+    {
+     "text": "The mass does not change, because mass is always conserved.",
+     "feedback": "The mass number, that is, the number of nucleons, is conserved, but the mass changes slightly, because the binding energy changes."
+    },
+    {
+     "text": "The mass disappears completely.",
+     "feedback": "Only a small part of the mass is converted into energy. Most of the mass remains in the products."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** The energy released in a nuclear reaction is $E = \\Delta mc^2$, where $\\Delta m = m_\\text{reactants} - m_\\text{products}$.",
+    "**Conclusion:** When energy is released, $\\Delta m > 0$, that is, the total mass of the products is smaller than the mass of the reactants. The number of nucleons, that is, the mass number, is still conserved."
+   ]
+  },
+  {
+   "id": "p-10",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy8-1"
+   ],
+   "nimi": "Energy of a green photon",
+   "kysymys": "The wavelength of green light is $500\\,\\text{nm}$. Calculate the energy of one photon in electronvolts. Use the values $h = 6.626 \\cdot 10^{-34}\\,\\text{J s}$ and $c = 3.00 \\cdot 10^{8}\\,\\text{m/s}$.",
+   "answer": 2.48165,
+   "unit": "eV",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 3.9756e-19,
+     "feedback": "You gave the energy in joules. Convert to electronvolts by dividing by the charge of the electron: $1\\,\\text{eV} = 1.602 \\cdot 10^{-19}\\,\\text{J}$."
+    },
+    {
+     "value": 0.00248165,
+     "feedback": "You used the wavelength in micrometres. $500\\,\\text{nm} = 500 \\cdot 10^{-9}\\,\\text{m}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $\\lambda = 500 \\cdot 10^{-9}\\,\\text{m}$; the energy $E$ of the photon is asked.",
+    "**Principle:** The energy of a photon is $E = \\dfrac{hc}{\\lambda}$.",
+    "**Substitution:** $E = \\dfrac{6.626 \\cdot 10^{-34}\\,\\text{J s} \\cdot 3.00 \\cdot 10^{8}\\,\\text{m/s}}{500 \\cdot 10^{-9}\\,\\text{m}} = 3.98 \\cdot 10^{-19}\\,\\text{J} = 2.48\\,\\text{eV}$.",
+    "**Reasonableness:** The energy of a photon of visible light is about $1.6 \\ldots 3.2\\,\\text{eV}$, and green is in the middle of this range."
+   ]
+  },
+  {
+   "id": "p-11",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy8-1"
+   ],
+   "figure": "fy8-1/kuvaaja-ab",
+   "nimi": "Work function of metal A",
+   "kysymys": "The figure shows the maximum kinetic energy of the emitted electrons of metal A as a function of the frequency of the light. Read the threshold frequency of metal A from the figure and calculate its work function in electronvolts. Use the value $h = 4.136 \\cdot 10^{-15}\\,\\text{eV s}$.",
+   "answer": 2.3,
+   "unit": "eV",
+   "tolerance": 0.05,
+   "mistakes": [
+    {
+     "value": 3.6846e-19,
+     "feedback": "You gave the work function in joules. When $h$ is given in the unit $\\text{eV s}$, the result is directly in electronvolts."
+    },
+    {
+     "value": 6.61773,
+     "feedback": "You used the end of the frequency axis. The threshold frequency is the frequency at which the line starts from the horizontal axis and electrons begin to be emitted."
+    }
+   ],
+   "ratkaisu": [
+    "**From the figure:** The line starts from the horizontal axis at the frequency $f_0 \\approx 5.6 \\cdot 10^{14}\\,\\text{Hz}$.",
+    "**Principle:** At the threshold frequency the photon energy is exactly the work function: $W = hf_0$.",
+    "**Substitution:** $W = 4.136 \\cdot 10^{-15}\\,\\text{eV s} \\cdot 5.6 \\cdot 10^{14}\\,\\text{Hz} = 2.30\\,\\text{eV}$.",
+    "**Reasonableness:** The work function of the alkali metals is about $2 \\ldots 3\\,\\text{eV}$. The result fits this."
+   ]
+  },
+  {
+   "id": "p-12",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy8-3"
+   ],
+   "figure": "fy8-3/levels-task",
+   "nimi": "Wavelength of a transition",
+   "kysymys": "The energy levels of an imaginary atom are shown in the figure. An electron moves from level $E_3$ to level $E_2$ and emits a photon. Calculate the wavelength of the photon in nanometres. Use the values $h = 6.626 \\cdot 10^{-34}\\,\\text{J s}$ and $c = 3.00 \\cdot 10^{8}\\,\\text{m/s}$.",
+   "answer": 620.412,
+   "unit": "nm",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 248.165,
+     "feedback": "You used the wrong transition. Here the electron moves from level $E_3$ to level $E_2$, and the energy difference is $-3.0\\,\\text{eV} - (-5.0\\,\\text{eV}) = 2.0\\,\\text{eV}$."
+    },
+    {
+     "value": 155.103,
+     "feedback": "You added the energies of the levels together. The photon energy is the difference between the levels: $E_3 - E_2$."
+    }
+   ],
+   "ratkaisu": [
+    "**From the figure:** $E_3 = -3.0\\,\\text{eV}$ and $E_2 = -5.0\\,\\text{eV}$, so $\\Delta E = E_3 - E_2 = 2.0\\,\\text{eV} = 2.0 \\cdot 1.602 \\cdot 10^{-19}\\,\\text{J} = 3.204 \\cdot 10^{-19}\\,\\text{J}$.",
+    "**Principle:** The photon energy is $E = \\Delta E = \\dfrac{hc}{\\lambda}$, so $\\lambda = \\dfrac{hc}{\\Delta E}$.",
+    "**Substitution:** $\\lambda = \\dfrac{6.626 \\cdot 10^{-34}\\,\\text{J s} \\cdot 3.00 \\cdot 10^{8}\\,\\text{m/s}}{3.204 \\cdot 10^{-19}\\,\\text{J}} = 620\\,\\text{nm}$.",
+    "**Reasonableness:** A wavelength of $620\\,\\text{nm}$ is orange light, that is, within the range of visible light."
+   ]
+  },
+  {
+   "id": "p-13",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy8-5"
+   ],
+   "figure": "fy8-5/levels-n4",
+   "nimi": "Photon energy of a hydrogen atom",
+   "kysymys": "The figure shows the energy levels of the hydrogen atom. An electron moves from the 4s orbital to the 2p orbital and emits a photon. According to the figure, the energy is $-0.850\\,\\text{eV}$ on shell $n = 4$ and $-3.40\\,\\text{eV}$ on shell $n = 2$. Calculate the energy of the photon in electronvolts.",
+   "answer": 2.55,
+   "unit": "eV",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 4.25,
+     "feedback": "You added the absolute values of the energies together. The photon energy is the difference between the levels: $E_\\text{y} - E_\\text{a} = -0.850\\,\\text{eV} - (-3.40\\,\\text{eV})$."
+    },
+    {
+     "value": 0.85,
+     "feedback": "You took into account only the energy of the upper level. The photon energy is the difference between the two levels, not the energy of one level."
+    }
+   ],
+   "ratkaisu": [
+    "**From the figure:** The upper level is $E_\\text{y} = -0.850\\,\\text{eV}$ ($n = 4$) and the lower is $E_\\text{a} = -3.40\\,\\text{eV}$ ($n = 2$).",
+    "**Principle:** The photon energy is the difference between the levels: $hf = E_\\text{y} - E_\\text{a}$.",
+    "**Substitution:** $hf = -0.850\\,\\text{eV} - (-3.40\\,\\text{eV}) = 2.55\\,\\text{eV}$.",
+    "**Reasonableness:** The energy is in the range of visible light: the wavelength is about $486\\,\\text{nm}$, the blue line of the hydrogen spectrum."
+   ]
+  },
+  {
+   "id": "p-14",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy8-9"
+   ],
+   "figure": "fy8-9/aktiivisuus",
+   "nimi": "Decay constant from a graph",
+   "kysymys": "The figure shows the activity of a radioactive sample as a function of time. Read the half-life from the figure and calculate the decay constant in the unit $1/\\text{h}$.",
+   "answer": 0.138629,
+   "unit": "1/h",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 0.2,
+     "feedback": "You forgot the natural logarithm. The decay constant is $\\lambda = \\dfrac{\\ln 2}{T_{1/2}}$, not just the reciprocal."
+    },
+    {
+     "value": 3.46574,
+     "feedback": "You multiplied instead of dividing. The longer the half-life, the smaller the decay constant: $\\lambda = \\dfrac{\\ln 2}{T_{1/2}}$."
+    }
+   ],
+   "ratkaisu": [
+    "**From the figure:** The activity is $720\\,\\text{kBq}$ at first and halves to $360\\,\\text{kBq}$ at $t = 5.0\\,\\text{h}$. So $T_{1/2} = 5.0\\,\\text{h}$.",
+    "**Principle:** The decay constant is $\\lambda = \\dfrac{\\ln 2}{T_{1/2}}$.",
+    "**Substitution:** $\\lambda = \\dfrac{0.693}{5.0\\,\\text{h}} = 0.139\\,\\dfrac{1}{\\text{h}}$.",
+    "**Reasonableness:** The decay constant is about $14\\,\\%$ per hour. The initial $720\\,\\text{kBq}$ halves every $5.0\\,\\text{h}$, which fits the graph."
+   ]
+  },
+  {
+   "id": "p-15",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy8-9"
+   ],
+   "nimi": "Activity after three half-lives",
+   "kysymys": "The activity of a radioactive sample is $1600\\,\\text{Bq}$ at first and its half-life is $6.0\\,\\text{h}$. Calculate the activity after $18\\,\\text{h}$.",
+   "answer": 200.0,
+   "unit": "Bq",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 400.0,
+     "feedback": "You counted only two half-lives. $18\\,\\text{h} / 6.0\\,\\text{h} = 3$, so the activity halves three times."
+    },
+    {
+     "value": 800.0,
+     "feedback": "You halved the activity only once. Every $6.0\\,\\text{h}$ halves the activity, and three such periods have passed."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $A_0 = 1600\\,\\text{Bq}$, $T_{1/2} = 6.0\\,\\text{h}$ and $t = 18\\,\\text{h}$; $A$ is asked.",
+    "**Principle:** $A = A_0\\left(\\dfrac{1}{2}\\right)^{t/T_{1/2}}$. The number of half-lives that have passed is $\\dfrac{18\\,\\text{h}}{6.0\\,\\text{h}} = 3$.",
+    "**Substitution:** $A = 1600\\,\\text{Bq} \\cdot \\left(\\dfrac{1}{2}\\right)^{3} = \\dfrac{1600\\,\\text{Bq}}{8} = 200\\,\\text{Bq}$.",
+    "**Reasonableness:** The activity has decreased to one eighth: $1600 \\to 800 \\to 400 \\to 200$."
+   ]
+  },
+  {
+   "id": "p-16",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy8-13"
+   ],
+   "figure": "fy8-13/vaimennus",
+   "nimi": "Dose rate behind a concrete wall",
+   "kysymys": "The figure shows the dose rate of gamma radiation as a function of the thickness of a concrete wall. Read the half-value thickness of concrete from the figure and calculate the dose rate behind a wall $15\\,\\text{cm}$ thick.",
+   "answer": 10.0,
+   "unit": "µSv/h",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 26.6667,
+     "feedback": "You divided the dose rate by three. Every $5.0\\,\\text{cm}$ halves the dose rate: $15\\,\\text{cm}$ is three half-value thicknesses, so the factor is $\\left(\\dfrac{1}{2}\\right)^3$."
+    },
+    {
+     "value": 20.0,
+     "feedback": "You counted only two halvings. $15\\,\\text{cm} / 5.0\\,\\text{cm} = 3$, so the halving is repeated three times."
+    }
+   ],
+   "ratkaisu": [
+    "**From the figure:** The dose rate is $80\\,\\mu\\text{Sv/h}$ in front of the wall and halves to $40\\,\\mu\\text{Sv/h}$ at a thickness of $5.0\\,\\text{cm}$. So $d_{1/2} = 5.0\\,\\text{cm}$.",
+    "**Principle:** $\\dot{H} = \\dot{H}_0\\left(\\dfrac{1}{2}\\right)^{x/d_{1/2}}$. The number of half-value thicknesses is $\\dfrac{15\\,\\text{cm}}{5.0\\,\\text{cm}} = 3$.",
+    "**Substitution:** $\\dot{H} = 80\\,\\mu\\text{Sv/h} \\cdot \\left(\\dfrac{1}{2}\\right)^{3} = 10\\,\\mu\\text{Sv/h}$.",
+    "**Reasonableness:** According to the graph, the value $10\\,\\mu\\text{Sv/h}$ corresponds to the point $15\\,\\text{cm}$: the curve falls $80 \\to 40 \\to 20 \\to 10$ at intervals of five centimetres."
+   ]
+  },
+  {
+   "id": "p-17",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy8-13"
+   ],
+   "nimi": "Equivalent dose of alpha radiation",
+   "kysymys": "Tissue absorbs a dose of $0.50\\,\\text{mGy}$ from alpha radiation. The weighting factor of alpha radiation is $20$. Calculate the equivalent dose in millisieverts.",
+   "answer": 10.0,
+   "unit": "mSv",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 0.5,
+     "feedback": "You forgot the weighting factor. The equivalent dose is $H = w_\\text{R}D$, and for alpha radiation $w_\\text{R} = 20$."
+    },
+    {
+     "value": 0.025,
+     "feedback": "You divided by the weighting factor. The equivalent dose is obtained by multiplying, $H = w_\\text{R}D$, because alpha radiation damages tissue more."
+    }
+   ],
+   "ratkaisu": [
+    "**Given and asked:** $D = 0.50\\,\\text{mGy}$ and $w_\\text{R} = 20$; $H$ is asked.",
+    "**Principle:** The equivalent dose is $H = w_\\text{R}D$.",
+    "**Substitution:** $H = 20 \\cdot 0.50\\,\\text{mGy} = 10\\,\\text{mSv}$.",
+    "**Reasonableness:** Alpha radiation damages tissue much more than gamma radiation of the same energy, so $H$ is $20$ times $D$."
+   ]
+  },
+  {
+   "id": "p-18",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 2,
+   "review": [
+    "fy8-12"
+   ],
+   "figure": "fy8-12/tuntematon",
+   "nimi": "Thickness of a shielding plate",
+   "kysymys": "The figure shows the net count rate of gamma radiation behind plates of an unknown material as a function of the thickness of the plate. Read the half-value thickness from the figure and calculate how thick a plate is needed for the count rate behind it to be $100$ counts per minute.",
+   "answer": 36.0,
+   "unit": "mm",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 24.0,
+     "feedback": "The count rate is then $200$ counts per minute. $100$ counts per minute requires one more halving."
+    },
+    {
+     "value": 96.0,
+     "feedback": "You divided $800$ by $100$ and multiplied the result by the half-value thickness. The number $8$ is the total ratio, not the number of halvings: $2^3 = 8$, so there are $3$ halvings."
+    }
+   ],
+   "ratkaisu": [
+    "**From the figure:** The count rate is $800\\,\\text{min}^{-1}$ and halves to $400\\,\\text{min}^{-1}$ at a thickness of $12\\,\\text{mm}$. So $d_{1/2} = 12\\,\\text{mm}$.",
+    "**Principle:** The required number of halvings $n$ is obtained from the condition $800 \\cdot \\left(\\dfrac{1}{2}\\right)^n = 100$.",
+    "**Substitution:** $\\left(\\dfrac{1}{2}\\right)^n = \\dfrac{1}{8}$, so $n = 3$ and $x = 3 \\cdot 12\\,\\text{mm} = 36\\,\\text{mm}$.",
+    "**Reasonableness:** The count rate has halved three times: $800 \\to 400 \\to 200 \\to 100$."
+   ]
+  },
+  {
+   "id": "p-19",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 5,
+   "review": [
+    "fy8-1"
+   ],
+   "figure": "fy8-1/kuvaaja-ab",
+   "nimi": "Kinetic energy of emitted electrons",
+   "kysymys": "The figure shows the maximum kinetic energy of the emitted electrons for two metals, A and B, as a function of the frequency of the light. Metal B is illuminated with light of frequency $12 \\cdot 10^{14}\\,\\text{Hz}$. Read the threshold frequency of metal B from the figure, calculate its work function and the maximum kinetic energy of the emitted electrons in electronvolts. Use the value $h = 4.136 \\cdot 10^{-15}\\,\\text{eV s}$.",
+   "answer": 2.0633,
+   "unit": "eV",
+   "tolerance": 0.05,
+   "mistakes": [
+    {
+     "value": 4.9633,
+     "feedback": "You forgot to subtract the work function. The maximum kinetic energy is $E_\\text{k,max} = hf - W$, not just the photon energy."
+    },
+    {
+     "value": 7.8633,
+     "feedback": "You added the work function to the photon energy. The work function is used to release the electron, so it is subtracted: $E_\\text{k,max} = hf - W$."
+    }
+   ],
+   "ratkaisu": [
+    "**From the figure:** The line of metal B starts at the frequency $f_0 \\approx 7.0 \\cdot 10^{14}\\,\\text{Hz}$.",
+    "**Work function:** $W = hf_0 = 4.136 \\cdot 10^{-15}\\,\\text{eV s} \\cdot 7.0 \\cdot 10^{14}\\,\\text{Hz} = 2.90\\,\\text{eV}$.",
+    "**Principle and substitution:** $E_\\text{k,max} = hf - W = 4.136 \\cdot 10^{-15}\\,\\text{eV s} \\cdot 12 \\cdot 10^{14}\\,\\text{Hz} - 2.90\\,\\text{eV} = 4.96\\,\\text{eV} - 2.90\\,\\text{eV} = 2.06\\,\\text{eV}$.",
+    "**Reasonableness:** The result can be checked from the figure: at the frequency $12 \\cdot 10^{14}\\,\\text{Hz}$ the line of metal B is at a height of about $2.1\\,\\text{eV}$."
+   ]
+  },
+  {
+   "id": "p-20",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "experiment",
+    "math"
+   ],
+   "min": 5,
+   "review": [
+    "fy8-6"
+   ],
+   "figure": "fy8-6/ryhma",
+   "nimi": "Planck's constant from LEDs",
+   "kysymys": "A group measured the threshold voltage $U_\\text{k}$ with LEDs of different colours as a function of the frequency $f$ of the light. The figure shows the measurement points and a fitted line that passes through the points $(4.6 \\cdot 10^{14}\\,\\text{Hz};\\ 1.80\\,\\text{V})$ and $(7.0 \\cdot 10^{14}\\,\\text{Hz};\\ 2.80\\,\\text{V})$. Calculate Planck's constant from the slope of the line, given that $eU_\\text{k} = hf - W$ and $e = 1.602 \\cdot 10^{-19}\\,\\text{C}$. Give the answer in the unit $10^{-34}\\,\\text{J s}$.",
+   "answer": 6.675,
+   "unit": "10⁻³⁴ J s",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 667500000000000.0,
+     "feedback": "You forgot the power $10^{14}$ of the frequency. The frequency difference is $2.4 \\cdot 10^{14}\\,\\text{Hz}$, not $2.4\\,\\text{Hz}$."
+    },
+    {
+     "value": 6.408,
+     "feedback": "You used only one of the points. The line does not pass through the origin, because $eU_\\text{k} = hf - W$. Only the slope gives $\\dfrac{h}{e}$, and it is obtained from the difference of two points."
+    }
+   ],
+   "ratkaisu": [
+    "**From the figure:** The slope of the line is $k = \\dfrac{\\Delta U_\\text{k}}{\\Delta f} = \\dfrac{2.80\\,\\text{V} - 1.80\\,\\text{V}}{7.0 \\cdot 10^{14}\\,\\text{Hz} - 4.6 \\cdot 10^{14}\\,\\text{Hz}} = 4.17 \\cdot 10^{-15}\\,\\text{V s}$.",
+    "**Principle:** From the condition $eU_\\text{k} = hf - W$ we get $U_\\text{k} = \\dfrac{h}{e}f - \\dfrac{W}{e}$, so the slope is $k = \\dfrac{h}{e}$ and $h = ek$.",
+    "**Substitution:** $h = 1.602 \\cdot 10^{-19}\\,\\text{C} \\cdot 4.17 \\cdot 10^{-15}\\,\\text{V s} = 6.67 \\cdot 10^{-34}\\,\\text{J s}$.",
+    "**Reasonableness:** The result differs from the table value $6.626 \\cdot 10^{-34}\\,\\text{J s}$ by less than one percent. The measurement was successful."
+   ]
+  },
+  {
+   "id": "p-21",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 5,
+   "review": [
+    "fy8-7"
+   ],
+   "figure": "fy8-7/rate-task2",
+   "nimi": "Laser power from the number of photons",
+   "kysymys": "The figure shows the number of photons emitted per second by two lasers, X and Y, as a function of the wavelength. Calculate the power of laser X in milliwatts. Use the values $h = 6.626 \\cdot 10^{-34}\\,\\text{J s}$ and $c = 3.00 \\cdot 10^{8}\\,\\text{m/s}$.",
+   "answer": 3.00379,
+   "unit": "mW",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 1.68963,
+     "feedback": "You used the wavelength of the other laser. The wavelength of laser X is $450\\,\\text{nm}$, and that of laser Y is $800\\,\\text{nm}$."
+    },
+    {
+     "value": 3.00379e-09,
+     "feedback": "You did not convert the wavelength to metres. $450\\,\\text{nm} = 450 \\cdot 10^{-9}\\,\\text{m}$."
+    }
+   ],
+   "ratkaisu": [
+    "**From the figure:** Laser X is at the wavelength $\\lambda = 450\\,\\text{nm}$ and emits $\\dfrac{N}{t} = 6.80 \\cdot 10^{15}\\,\\dfrac{1}{\\text{s}}$ photons per second.",
+    "**Principle:** The power is the energy of the photons emitted per second: $P = \\dfrac{N}{t}\\,E = \\dfrac{N}{t}\\,\\dfrac{hc}{\\lambda}$.",
+    "**Substitution:** $P = 6.80 \\cdot 10^{15}\\,\\dfrac{1}{\\text{s}} \\cdot \\dfrac{6.626 \\cdot 10^{-34}\\,\\text{J s} \\cdot 3.00 \\cdot 10^{8}\\,\\text{m/s}}{450 \\cdot 10^{-9}\\,\\text{m}} = 0.0030\\,\\text{W} = 3.0\\,\\text{mW}$.",
+    "**Reasonableness:** The power is of the order of a laser pointer. For laser Y we get $1.0\\,\\text{mW}$, because its photons have less energy and fewer of them are emitted."
+   ]
+  },
+  {
+   "id": "p-22",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 5,
+   "review": [
+    "fy8-8"
+   ],
+   "figure": "fy8-8/spectrum",
+   "nimi": "Wavelength of a gamma photon",
+   "kysymys": "The figure shows the gamma spectrum of a cobalt-60 source, which has two narrow peaks. Calculate the wavelength of the photon of the higher-energy peak in picometres ($1\\,\\text{pm} = 10^{-12}\\,\\text{m}$). Use the values $h = 6.626 \\cdot 10^{-34}\\,\\text{J s}$, $c = 3.00 \\cdot 10^{8}\\,\\text{m/s}$ and $1\\,\\text{eV} = 1.602 \\cdot 10^{-19}\\,\\text{J}$.",
+   "answer": 0.9312,
+   "unit": "pm",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 931.2,
+     "feedback": "You used the energy in kiloelectronvolts as if it were in electronvolts. $1332.5\\,\\text{keV} = 1.3325 \\cdot 10^{6}\\,\\text{eV}$."
+    },
+    {
+     "value": 1.05764,
+     "feedback": "You used the lower-energy peak. The question asked for the higher-energy peak, whose energy is $1332.5\\,\\text{keV}$."
+    }
+   ],
+   "ratkaisu": [
+    "**From the figure:** The higher peak is at $E = 1332.5\\,\\text{keV} = 1332.5 \\cdot 10^{3} \\cdot 1.602 \\cdot 10^{-19}\\,\\text{J} = 2.135 \\cdot 10^{-13}\\,\\text{J}$.",
+    "**Principle:** The photon energy is $E = \\dfrac{hc}{\\lambda}$, so $\\lambda = \\dfrac{hc}{E}$.",
+    "**Substitution:** $\\lambda = \\dfrac{6.626 \\cdot 10^{-34}\\,\\text{J s} \\cdot 3.00 \\cdot 10^{8}\\,\\text{m/s}}{2.135 \\cdot 10^{-13}\\,\\text{J}} = 9.31 \\cdot 10^{-13}\\,\\text{m} = 0.93\\,\\text{pm}$.",
+    "**Reasonableness:** The wavelength is much smaller than the size of an atom ($\\approx 10^{-10}\\,\\text{m} = 100\\,\\text{pm}$). Gamma photons are extremely energetic."
+   ]
+  },
+  {
+   "id": "p-23",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 5,
+   "review": [
+    "fy8-14"
+   ],
+   "figure": "fy8-14/fdg",
+   "nimi": "Activity of an FDG syringe",
+   "kysymys": "The figure shows the activity of an FDG syringe as a function of time. Read the half-life from the figure and calculate the activity of the syringe $3.0\\,\\text{h}$ after the initial moment.",
+   "answer": 154.4,
+   "unit": "MBq",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 471.011,
+     "feedback": "You used the time in hours although the half-life is in minutes. Both must be expressed in the same unit: $3.0\\,\\text{h} = 180\\,\\text{min}$."
+    },
+    {
+     "value": 293.333,
+     "feedback": "You divided the initial activity by the ratio of the times. The activity does not decrease linearly but exponentially: $A = A_0\\left(\\dfrac{1}{2}\\right)^{t/T_{1/2}}$."
+    }
+   ],
+   "ratkaisu": [
+    "**From the figure:** The activity halves from $480\\,\\text{MBq}$ to $240\\,\\text{MBq}$ in about $110\\,\\text{min}$, so $T_{1/2} = 110\\,\\text{min}$. The time is $t = 3.0\\,\\text{h} = 180\\,\\text{min}$.",
+    "**Principle:** $A = A_0\\left(\\dfrac{1}{2}\\right)^{t/T_{1/2}}$.",
+    "**Substitution:** $A = 480\\,\\text{MBq} \\cdot \\left(\\dfrac{1}{2}\\right)^{180/110} = 154\\,\\text{MBq}$.",
+    "**Reasonableness:** $1.6$ half-lives have passed, so the activity is between $240\\,\\text{MBq}$ ($1$ half-life) and $120\\,\\text{MBq}$ ($2$ half-lives). According to the graph, at $180\\,\\text{min}$ the curve is at about $155\\,\\text{MBq}$."
+   ]
+  },
+  {
+   "id": "p-24",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 5,
+   "review": [
+    "fy8-14"
+   ],
+   "figure": "fy8-14/kontrasti-points",
+   "nimi": "Bone and soft tissue in an X-ray image",
+   "kysymys": "The figure shows the fraction of X-ray radiation transmitted as a function of the thickness of a layer of soft tissue and of bone. Read the half-value thickness of each from the figure. How thick a layer of soft tissue attenuates the radiation as much as $2.0\\,\\text{cm}$ of bone?",
+   "answer": 6.18182,
+   "unit": "cm",
+   "tolerance": 0.06,
+   "mistakes": [
+    {
+     "value": 0.647059,
+     "feedback": "You inverted the ratio. Soft tissue attenuates radiation less than bone, so a thicker layer of soft tissue is needed."
+    },
+    {
+     "value": 4.3,
+     "feedback": "You added the difference of the half-value thicknesses to the thickness. The attenuation is exponential, so the solution is found by comparing the number of halvings."
+    }
+   ],
+   "ratkaisu": [
+    "**From the figure:** The transmitted fraction is $0.5$ for bone at a thickness of $d_{1/2,\\text{bone}} \\approx 1.1\\,\\text{cm}$ and for soft tissue at a thickness of $d_{1/2,\\text{st}} \\approx 3.4\\,\\text{cm}$.",
+    "**Principle:** The same attenuation requires the same number of halvings. In $2.0\\,\\text{cm}$ of bone there are $n = \\dfrac{2.0}{1.1} = 1.82$ half-value thicknesses.",
+    "**Substitution:** In soft tissue we need $x = n\\,d_{1/2,\\text{st}} = 1.82 \\cdot 3.4\\,\\text{cm} = 6.2\\,\\text{cm}$.",
+    "**Reasonableness:** The layer of soft tissue is three times as thick as the bone, which corresponds to the ratio $\\dfrac{3.4}{1.1} \\approx 3.1$. This is why bone shows up clearly in an X-ray image."
+   ]
+  },
+  {
+   "id": "p-25",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math",
+    "transfer"
+   ],
+   "min": 5,
+   "review": [
+    "fy8-11"
+   ],
+   "nimi": "Energy of a fusion reaction",
+   "kysymys": "In a fusion reaction a deuteron and a triton combine: ${}^{2}\\text{H} + {}^{3}\\text{H} \\to {}^{4}\\text{He} + \\text{n}$. The masses of the nuclei are $m_\\text{D} = 2.01355\\,\\text{u}$, $m_\\text{T} = 3.01550\\,\\text{u}$, $m_\\text{He} = 4.00151\\,\\text{u}$ and $m_\\text{n} = 1.00866\\,\\text{u}$. Calculate the energy released in the reaction in megaelectronvolts, given that $1\\,\\text{u}$ corresponds to an energy of $931.5\\,\\text{MeV}$.",
+   "answer": 17.5867,
+   "unit": "MeV",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 957.154,
+     "feedback": "You forgot the neutron. The reaction produces both a helium nucleus and a neutron, and both belong to the products."
+    },
+    {
+     "value": 0.01888,
+     "feedback": "You gave the mass difference in atomic mass units. Convert it to energy by multiplying by $931.5\\,\\text{MeV/u}$."
+    }
+   ],
+   "ratkaisu": [
+    "**Mass difference:** The mass of the reactants is $2.01355\\,\\text{u} + 3.01550\\,\\text{u} = 5.02905\\,\\text{u}$ and that of the products $4.00151\\,\\text{u} + 1.00866\\,\\text{u} = 5.01017\\,\\text{u}$. So $\\Delta m = 0.01888\\,\\text{u}$.",
+    "**Principle:** The energy released is $E = \\Delta mc^2$. An atomic mass unit corresponds to an energy of $931.5\\,\\text{MeV}$.",
+    "**Substitution:** $E = 0.01888\\,\\text{u} \\cdot 931.5\\,\\dfrac{\\text{MeV}}{\\text{u}} = 17.6\\,\\text{MeV}$.",
+    "**Reasonableness:** The result is about $17.6\\,\\text{MeV}$, the known energy of the fusion of deuterium and tritium, which is used in the design of fusion power plants. A nuclear reaction releases about a million times more energy than a chemical reaction."
+   ]
+  },
+  {
+   "id": "p-26",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "graph",
+    "concept"
+   ],
+   "min": 4,
+   "review": [
+    "fy8-10"
+   ],
+   "figure": "fy8-10/kayra-points",
+   "nimi": "Energy released in fission",
+   "kysymys": "The figure shows the binding energy per nucleon as a function of the mass number. A nucleus with a mass number of $240$ splits into two nuclei with a mass number of $120$. Use the graph to estimate how much energy is released in the reaction.",
+   "choices": [
+    {
+     "text": "About $0.9\\,\\text{MeV}$",
+     "feedback": "This is the increase in the binding energy per nucleon. There are $240$ nucleons in the reaction, so the energy must be multiplied by all of them."
+    },
+    {
+     "text": "About $200\\,\\text{MeV}$",
+     "correct": true,
+     "feedback": "Correct. $240 \\cdot (8.5 - 7.6)\\,\\text{MeV} \\approx 216\\,\\text{MeV}$, that is, about $200\\,\\text{MeV}$."
+    },
+    {
+     "text": "About $8.5\\,\\text{MeV}$",
+     "feedback": "This is the binding energy per nucleon of the products, not the energy released. The energy released is the change in binding energy for all the nucleons."
+    },
+    {
+     "text": "About $2\\,000\\,\\text{MeV}$",
+     "feedback": "This is ten times too large. Calculate the change per nucleon, $0.9\\,\\text{MeV}$, and multiply by the number of nucleons, $240$."
+    }
+   ],
+   "ratkaisu": [
+    "**From the figure:** The binding energy per nucleon increases from $7.6\\,\\text{MeV}$ to $8.5\\,\\text{MeV}$, that is, $\\Delta\\dfrac{E_\\text{B}}{A} \\approx 0.9\\,\\text{MeV}$.",
+    "**Principle:** The energy released is the total change in binding energy: $E = A \\cdot \\Delta\\dfrac{E_\\text{B}}{A}$.",
+    "**Conclusion:** $E \\approx 240 \\cdot 0.9\\,\\text{MeV} \\approx 216\\,\\text{MeV}$, about $200\\,\\text{MeV}$. This is the typical energy of the fission of uranium."
+   ]
+  },
+  {
+   "id": "p-27",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "concept",
+    "transfer"
+   ],
+   "min": 3,
+   "review": [
+    "fy8-15"
+   ],
+   "figure": "fy8-15/skaalat",
+   "nimi": "Size difference between an atom and a nucleus",
+   "kysymys": "The figure magnifies an atom, the nucleus of the atom and a proton. The size of the atom is about $10^{-10}\\,\\text{m}$ and that of the nucleus about $10^{-14}\\,\\text{m}$. If the nucleus were a sphere with a diameter of $1\\,\\text{cm}$, how large would the atom be on the same scale?",
+   "choices": [
+    {
+     "text": "About $1\\,\\text{m}$",
+     "feedback": "The ratio of the size of the atom to the size of the nucleus is $\\dfrac{10^{-10}}{10^{-14}} = 10^{4}$, not $100$. The atom would be hundreds of times larger than this."
+    },
+    {
+     "text": "About $100\\,\\text{m}$",
+     "correct": true,
+     "feedback": "Correct. The ratio is $10^{4}$, so the atom would be $10^{4} \\cdot 1\\,\\text{cm} = 100\\,\\text{m}$, the size of a football pitch."
+    },
+    {
+     "text": "About $10\\,\\text{km}$",
+     "feedback": "This is $10^6$ times larger. According to the figure, the size ratio is $10^{4}$."
+    },
+    {
+     "text": "About $1\\,\\text{cm}$, because the atom and the nucleus are the same size.",
+     "feedback": "The size of the atom is determined by the electron cloud, and it is about $10^4$ times larger than the nucleus."
+    }
+   ],
+   "ratkaisu": [
+    "**From the figure:** The size of the atom is about $10^{-10}\\,\\text{m}$ and that of the nucleus about $10^{-14}\\,\\text{m}$, so the ratio is $\\dfrac{10^{-10}\\,\\text{m}}{10^{-14}\\,\\text{m}} = 10^{4}$.",
+    "**Principle:** On a scale, all dimensions are multiplied by the same number. If the nucleus is $1\\,\\text{cm}$, the atom is $10^{4}$ times larger.",
+    "**Conclusion:** $10^{4} \\cdot 1\\,\\text{cm} = 10^{4}\\,\\text{cm} = 100\\,\\text{m}$. The atom is almost empty space, and almost all the mass is in the tiny nucleus."
+   ]
+  },
+  {
+   "id": "p-28",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "experiment",
+    "concept"
+   ],
+   "min": 4,
+   "review": [
+    "fy8-12"
+   ],
+   "nimi": "Background radiation in a measurement",
+   "kysymys": "A student measures the count rate of gamma radiation behind plates of different thicknesses. Without a sample the counter registers $12$ counts per minute from background radiation. Behind a plate $62$ counts per minute are measured. How should the result be treated before determining the half-value thickness?",
+   "choices": [
+    {
+     "text": "The measured value $62$ is used directly, because the background is small.",
+     "feedback": "The background is not insignificant when the measured value is small. It would distort the half-value thickness, especially for thick plates."
+    },
+    {
+     "text": "The background is subtracted from the measured value, so the net count rate is $50$ counts per minute.",
+     "correct": true,
+     "feedback": "Correct. Only the part above the background comes from the sample. The half-value thickness is determined from the net count rate."
+    },
+    {
+     "text": "The measured value is divided by the background: $62/12 \\approx 5.2$.",
+     "feedback": "Division does not remove the background. The background adds counts, so it is subtracted, not divided."
+    },
+    {
+     "text": "The background counts are added to the measured value, giving $74$ counts per minute.",
+     "feedback": "The background is already included in the measured value. Adding it would count it twice."
+    }
+   ],
+   "ratkaisu": [
+    "**Principle:** The counter registers the counts from both the sample and the background radiation. The effect of the sample is obtained by subtracting the background.",
+    "**Conclusion:** The net count rate is $62 - 12 = 50$ counts per minute. The half-value thickness is determined from the net values, not from the raw measurements."
+   ]
+  }
+ ]
+}
