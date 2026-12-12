@@ -26,6 +26,8 @@ In a browser:
   - scoring (teacher 2026-12-12): after a draw ✓ (meni oikein) / ✗ (meni väärin) count beside the wheel (✓ 3 · ✗ 1), the same button again takes
     a mark back and the other one changes it, a name shows its own small ✓/✗ tally, Nollaa zeroes everything; the score lives in memory only:
     a reload zeroes it, localStorage holds the same settings as before, no name or score in any storage, no network request
+  - round (Kierros: kaikki vastaavat; names, questions, name + question): nobody twice before everyone has answered, counter x/n beside the wheel,
+    a notice and the full wheel when a new round starts, Nollaa and list edits start over, nothing stored
   - symbol buttons: every control of the wheel has an aria-label equal to its title (Finnish and English) and no long visible text
   - 390 px wide: the card fits the screen, the buttons are at least 40 px high, nothing sticks out
 Exit status 1 on any failure."""
@@ -635,6 +637,47 @@ with sync_playwright() as pw:
     open_wheel(page); page.click("#wheelSpin"); page.click("#wheelOk"); page.reload(); page.wait_for_selector("#wheel", state="attached"); open_wheel(page)
     check((page.inner_text("#wheelOkN"), page.inner_text("#wheelNoN")) == ("0", "0"), "scoring: a reload zeroes the score")
     check(not errs, "scoring: no page errors: " + "; ".join(errs))
+    ctx.close()
+
+    # ---- Kierros: kaikki vastaavat (round: nobody twice before everyone has had a turn; memory only) --------------------
+    ctx, page, reqs, errs = open_page(br, reduced=True)
+    open_wheel(page); reqs.clear()
+    check(page.is_hidden("#wheelRound"), "round: the button is not shown in the numbers mode")
+    page.click("#wheelTabNames")
+    ls0 = page.evaluate("localStorage.getItem('kiviruukki.wheel')")   # after the mode was chosen: the round must add nothing
+    NAMES6 = ["Testinimi Alfa", "Testinimi Beeta", "Testinimi Gamma", "Testinimi Delta", "Testinimi Epsilon", "Testinimi Zeta"]
+    page.fill("#wheelNames", "\n".join(NAMES6))
+    check(page.get_attribute("#wheelRound", "aria-label") == "Kierros: kaikki vastaavat" and page.get_attribute("#wheelRound", "title") == "Kierros: kaikki vastaavat" and page.get_attribute("#wheelRound", "aria-pressed") == "false", "round: symbol button with aria-label and title, off by default")
+    page.click("#wheelRound")
+    check(page.get_attribute("#wheelRound", "aria-pressed") == "true" and page.is_disabled("#wheelRemove"), "round: on; 'remove the drawn one' is left to the round")
+    check(page.inner_text("#wheelNote") == "⟳ 0/6", f"round: the counter reads 0/6 ({page.inner_text('#wheelNote')})")
+    from collections import Counter
+    got = []
+    for k in range(12):
+        page.click("#wheelSpin"); got.append(page.inner_text("#wheelResult"))
+        page.wait_for_timeout(1500)           # the drawn one leaves the wheel after a moment
+        if k == 2: check(page.inner_text("#wheelNote") == "⟳ 3/6" and page.locator("#wheelSvg .wheel-seg[data-i]").count() == 3, f"round: after three draws the counter is 3/6 and 3 slices are left ({page.inner_text('#wheelNote')})")
+        if k == 5: check("Uusi kierros" in page.inner_text("#wheelNote") and page.locator("#wheelSvg .wheel-seg[data-i]").count() == 6, "round: when all six have answered a new round starts, with a notice and the full wheel")
+    check(sorted(got[:6]) == sorted(NAMES6) and sorted(got[6:]) == sorted(NAMES6), f"round: every name once per round, twice in two rounds ({Counter(got)})")
+    check(page.evaluate("localStorage.getItem('kiviruukki.wheel')") == ls0 and "Testinimi" not in page.evaluate("JSON.stringify({...localStorage})"), "round: nothing stored")
+    page.click("#wheelSpin"); page.click("#wheelReset")
+    check(page.inner_text("#wheelNote") == "⟳ 0/6", "round: Nollaa starts the round over")
+    page.fill("#wheelNames", "\n".join(NAMES6[:4]))
+    check(page.inner_text("#wheelNote") == "⟳ 0/4", "round: editing the list starts a new round")
+    page.click("#langBtn"); check(page.get_attribute("#wheelRound", "aria-label") == "Round: everyone answers", "round: English label"); page.click("#langBtn")
+    # questions: no repeat before all are used
+    page.click("#wheelTabQ"); page.fill("#wheelQuestions", "\n".join(f"Kysymys numero {i}" for i in range(1, 6)))
+    qs = []
+    for k in range(5):
+        page.click("#wheelSpin"); qs.append(page.inner_text("#wheelResult").split(".")[0]); page.wait_for_timeout(1500 if k == 4 else 0)
+    check(sorted(qs) == ["1", "2", "3", "4", "5"], f"round: no question repeats before all five are used ({qs})")
+    # name + question: names once per round, questions without repeat as well
+    page.click("#wheelTabB"); page.fill("#wheelNames", "\n".join(NAMES6[:3]))
+    pairs = []
+    for k in range(3):
+        page.click("#wheelSpin"); pairs.append((page.inner_text("#wheelResult .wr-name"), page.inner_text("#wheelResult .wr-q"))); page.wait_for_timeout(1500 if k == 2 else 0)
+    check(len({a for a, _ in pairs}) == 3 and len({b for _, b in pairs}) == 3, f"round: name + question: three names and three different questions ({pairs})")
+    check(not errs, "round: no page errors: " + "; ".join(errs))
     ctx.close()
 
     # ---- symbol buttons: aria-label = title, little visible text, fi and en ---------------------------------------------
