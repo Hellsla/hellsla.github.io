@@ -218,3 +218,39 @@ REUSE = {
     "reaktio": "reveals: U-238 alpha decay, mass before and after, 0,004583 u and Q = 4,27 MeV",
     "kayra-points": "safe: E_B/A of 32 nuclides against A, no names and no fusion or fission arrows",
 }
+
+
+# Kuvavaihtoehdot (work queue 61.8): options of Ennusta 1 (ennuste-1), 4 drawings on the same base, one difference each.
+from figlib import Axes as _Axes, Fig as _Fig, INK as _INK, MUTED as _MUTED
+
+
+def _opt(fid, desc):
+    return _Fig(fid, 300, desc, width=330, size=26)
+
+
+def _opt_axes(f, x, y, xticks, yticks, xlabel, ylabel, **kw):
+    return _Axes(f, (46, 252), (262, 40), x=x, y=y, xticks=xticks, yticks=yticks, xlabel=xlabel, ylabel=ylabel,
+                 grid=False, origin_label=False, **kw)
+
+
+def _eba_option(fid, desc, fn):
+    f = _opt(fid, desc)
+    ax = _opt_axes(f, (0, 250), (0, 10), [100, 200], [4, 8], r"A", r"E_\text{B}/A")
+    ax.curve(fn, 1, 250, _INK, 3, steps=250)
+    return f.svg()
+
+
+_EP = "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on ytimen massaluku A nollasta 250:een ja pystyakselilla sidosenergia nukleonia kohti nollasta 10 MeV:iin. "
+def opt_huippu(): return _eba_option("fy810-opt-huippu", _EP + "Käyrä nousee jyrkästi kevyillä ytimillä, on suurimmillaan noin kohdassa A = 60 ja laskee sen jälkeen loivasti.", lambda a: 8.8 * (1 - math.exp(-a / 12)) * (1 - 0.0008 * max(0, a - 60)))
+def opt_kasvaa(): return _eba_option("fy810-opt-kasvaa", _EP + "Käyrä nousee koko ajan: ensin jyrkästi ja sitten loivemmin, mutta se ei laske missään kohdassa.", lambda a: 9.6 * (1 - math.exp(-a / 70)))
+def opt_vakio(): return _eba_option("fy810-opt-vakio", _EP + "Käyrä on vaakasuora suora noin arvossa 8 MeV.", lambda a: 8.0)
+def opt_laskee(): return _eba_option("fy810-opt-laskee", _EP + "Käyrä laskee koko ajan vasemmalta oikealle.", lambda a: 9.0 * math.exp(-a / 200) + 0.5)
+
+
+FIGURES.update({"opt-huippu": opt_huippu, "opt-kasvaa": opt_kasvaa, "opt-vakio": opt_vakio, "opt-laskee": opt_laskee})
+REUSE.update({
+    "opt-huippu": "safe: one option of Ennusta 1 ((A, E_B/A) graph: a steep rise, a peak near A = 60 and a gentle fall), no verdict",
+    "opt-kasvaa": "safe: one option of Ennusta 1 ((A, E_B/A) graph: a curve that rises all the time and levels off), no verdict",
+    "opt-vakio": "safe: one option of Ennusta 1 ((A, E_B/A) graph: a horizontal line), no verdict",
+    "opt-laskee": "safe: one option of Ennusta 1 ((A, E_B/A) graph: a curve that falls all the time), no verdict",
+})

@@ -20,5 +20,9 @@
  "sininen": "sininen",
  "kulmakerroin ": "kulmakerroin ",
  "nm": "nm",
- "mA": "mA"
+ "mA": "mA",
+ "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on LEDin jännite U voltteina nollasta 2,5 volttiin ja pystyakselilla virta I. Suora nousee origosta ylöspäin oikealle.": "Vaihtoehto: kuvaaja. Vaaka-akselilla on LEDin jännite U voltteina nollasta 2,5 volttiin. Pystyakselilla on virta I. Suora nousee origosta ylös oikealle.",
+ "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on LEDin jännite U voltteina nollasta 2,5 volttiin ja pystyakselilla virta I. Käyrä on lähes vaakasuorana lähellä nollaa noin 1,8 V:iin asti ja nousee sen jälkeen jyrkästi ja lähes suoraviivaisesti.": "Vaihtoehto: kuvaaja. Vaaka-akselilla on LEDin jännite U voltteina nollasta 2,5 volttiin. Pystyakselilla on virta I. Käyrä on lähes vaakasuorana lähellä nollaa noin 1,8 V:iin asti. Sen jälkeen se nousee jyrkästi ja lähes suoraan.",
+ "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on LEDin jännite U voltteina nollasta 2,5 volttiin ja pystyakselilla virta I. Käyrä nousee origosta noin 1,8 V:iin asti ja jatkuu siitä vaakasuorana.": "Vaihtoehto: kuvaaja. Vaaka-akselilla on LEDin jännite U voltteina nollasta 2,5 volttiin. Pystyakselilla on virta I. Käyrä nousee origosta noin 1,8 V:iin asti. Siitä eteenpäin se on vaakasuora.",
+ "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on LEDin jännite U voltteina nollasta 2,5 volttiin ja pystyakselilla virta I. Käyrä nousee origosta ylöspäin oikealle yhä loivemmin.": "Vaihtoehto: kuvaaja. Vaaka-akselilla on LEDin jännite U voltteina nollasta 2,5 volttiin. Pystyakselilla on virta I. Käyrä nousee origosta ylös oikealle. Nousu on koko ajan loivempaa."
 }

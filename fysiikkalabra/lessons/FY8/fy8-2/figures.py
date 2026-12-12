@@ -316,3 +316,41 @@ REUSE = {
     "pick-kolme": "safe: a wrong option of task fy8-2-L2-08 (dark lines at 413, 496 and 653 nm, an absorption from an excited state added)",
     "pick-kaista": "safe: a wrong option of task fy8-2-L2-08 (everything from 380 to 496 nm dark, every photon with enough energy absorbed)",
 }
+
+
+# Kuvavaihtoehdot (work queue 61.8): options of Ennusta 1 (ennuste-1), 4 drawings on the same base, one difference each.
+from figlib import Axes as _Axes, Fig as _Fig, INK as _INK, MUTED as _MUTED
+
+
+def _opt(fid, desc):
+    return _Fig(fid, 300, desc, width=330, size=26)
+
+
+def _opt_axes(f, x, y, xticks, yticks, xlabel, ylabel, **kw):
+    return _Axes(f, (46, 252), (262, 40), x=x, y=y, xticks=xticks, yticks=yticks, xlabel=xlabel, ylabel=ylabel,
+                 grid=False, origin_label=False, **kw)
+
+
+def _lam_option(fid, desc, lams):
+    f = _opt(fid, desc)
+    ax = _opt_axes(f, (2.5, 6.5), (360, 720), [3, 4, 5, 6], [], r"n", r"\lambda")
+    pts = list(zip((3, 4, 5, 6), lams))
+    ax.line(pts, _MUTED, 1.5)
+    for a, b in pts: ax.point(a, b, _INK, 7)
+    return f.svg()
+
+
+_LP = "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on siirtymän lähtötaso n = 3, 4, 5 ja 6 ja pystyakselilla fotonin aallonpituus λ. "
+def opt_loivenee(): return _lam_option("fy82-opt-loivenee", _LP + "Neljä pistettä laskee vasemmalta oikealle ensin jyrkästi ja sitten yhä loivemmin: aallonpituus lyhenee, ja pisteiden väli pienenee.", (656, 486, 434, 410))
+def opt_nousee(): return _lam_option("fy82-opt-nousee", _LP + "Neljä pistettä nousee vasemmalta oikealle ensin loivasti ja sitten yhä jyrkemmin: aallonpituus pitenee.", (410, 434, 486, 656))
+def opt_tasaisesti(): return _lam_option("fy82-opt-tasaisesti", _LP + "Neljä pistettä on samalla laskevalla suoralla, ja niiden pystyväli on yhtä suuri: aallonpituus lyhenee joka kerta saman verran.", (656, 574, 492, 410))
+def opt_vaakasuora(): return _lam_option("fy82-opt-vaakasuora", _LP + "Neljä pistettä on vaakasuorassa rivissä samalla korkeudella: aallonpituus pysyy samana.", (530, 530, 530, 530))
+
+
+FIGURES.update({"opt-loivenee": opt_loivenee, "opt-nousee": opt_nousee, "opt-tasaisesti": opt_tasaisesti, "opt-vaakasuora": opt_vaakasuora})
+REUSE.update({
+    "opt-loivenee": "safe: one option of Ennusta 1 (four points (n, λ) of the transitions n → 2), no verdict",
+    "opt-nousee": "safe: one option of Ennusta 1 (four points (n, λ) of the transitions n → 2), no verdict",
+    "opt-tasaisesti": "safe: one option of Ennusta 1 (four points (n, λ) of the transitions n → 2), no verdict",
+    "opt-vaakasuora": "safe: one option of Ennusta 1 (four points (n, λ) of the transitions n → 2), no verdict",
+})

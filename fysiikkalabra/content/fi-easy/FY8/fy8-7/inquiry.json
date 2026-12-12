@@ -50,6 +50,7 @@
       "id": "ennuste-1",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Ennuste 1: pumppausta lisätään",
       "justify": true,
       "reveal": {
@@ -60,19 +61,23 @@
       "choices": [
         {
           "text": "Säteen teho kasvaa suoraan verrannollisena pumppaustehoon heti nollasta alkaen.",
+          "figure": "fy8-7/opt-suora",
           "feedback": "Mallin arvot kumoavat tämän. Tehoilla $0{,}5\\,\\text{W}$ ja $1{,}0\\,\\text{W}$ sädettä ei ole lainkaan, ja teholla $2{,}0\\,\\text{W}$ säteen teho on $35\\,\\text{mW}$. Valo vahvistuu vasta, kun ylätasolla on tarpeeksi enemmän atomeja kuin alatasolla."
         },
         {
           "text": "Sädettä ei synny ennen kuin pumppaus ylittää tietyn rajan. Sen jälkeen teho kasvaa tasaisesti.",
+          "figure": "fy8-7/opt-kynnys",
           "correct": true,
           "feedback": "Mallin arvot tukevat tätä: tehossa $1{,}0\\,\\text{W}$ säde on $0\\,\\text{mW}$, tehossa $1{,}5\\,\\text{W}$ $12{,}5\\,\\text{mW}$, tehossa $2{,}0\\,\\text{W}$ $35\\,\\text{mW}$ ja tehossa $3{,}0\\,\\text{W}$ $80\\,\\text{mW}$. Mallissa kynnys on noin $1{,}22\\,\\text{W}$. Vasta silloin vahvistuminen korvaa peilin läpi ja muualle menetetyn valon."
         },
         {
           "text": "Säteen teho kasvaa aluksi nopeasti ja tasaantuu, kun kaikki atomit ovat ylätilassa.",
+          "figure": "fy8-7/opt-tasaantuu",
           "feedback": "Mallin arvot kumoavat tämän. Kynnyksen jälkeen säteen teho kasvaa jokaista watin lisäystä kohti yhtä paljon: $35\\,\\text{mW}$:sta $80\\,\\text{mW}$:iin ja siitä $125\\,\\text{mW}$:iin. Ylätilassa on koko ajan vain $55\\,\\%$ atomeista, koska stimuloitu emissio purkaa tasoa."
         },
         {
           "text": "Sädettä syntyy heti pumppauksen alkaessa, mutta se on heikko, kunnes pumppaus on täysi.",
+          "figure": "fy8-7/opt-kiihtyva",
           "feedback": "Mallin arvot kumoavat tämän. Tehossa $1{,}0\\,\\text{W}$ sädettä ei ole lainkaan, vaikka atomeja on viritetty. Laser tarvitsee populaatioinversion. Lisäksi vahvistuksen pitää olla niin suuri, että se korvaa häviöt."
         }
       ]

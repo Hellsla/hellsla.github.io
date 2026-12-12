@@ -73,6 +73,7 @@
       "id": "ennuste-2",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Prediction 2: current as a function of voltage",
       "justify": true,
       "reveal": {
@@ -83,16 +84,24 @@
       "choices": [
         {
           "text": "The current grows steadily and in direct proportion to the voltage, starting from zero, as in a resistor.",
+          "figure": "fy8-6/opt-suora",
           "feedback": "The values of the model refute this: at the voltage $1.50\\,\\text{V}$ the current is practically zero, and even at $1.80\\,\\text{V}$ only $0.19\\,\\text{mA}$. Only above about $1.9\\,\\text{V}$ does the current grow, by about $5.6\\,\\text{mA}$ for every $0.10\\,\\text{V}$. An LED does not obey Ohm's law."
         },
         {
           "text": "The current is almost zero up to a certain voltage and then grows steeply and almost linearly.",
+          "figure": "fy8-6/opt-kynnys",
           "correct": true,
           "feedback": "The values of the model support this: in the range $1.50$–$1.80\\,\\text{V}$ the current is less than $0.2\\,\\text{mA}$, but at $2.00\\,\\text{V}$ it is $6.7\\,\\text{mA}$ and at $2.40\\,\\text{V}$ $28.9\\,\\text{mA}$. Because of conservation of energy, an electron must receive at least approximately the energy of a photon before the LED can emit light."
         },
         {
           "text": "The current grows until the LED lights up and stays the same after that, even if the voltage is raised further.",
+          "figure": "fy8-6/opt-tasanne",
           "feedback": "The values of the model refute this: after the LED lights up the current still grows, from $6.7\\,\\text{mA}$ at $2.00\\,\\text{V}$ to $28.9\\,\\text{mA}$ at $2.40\\,\\text{V}$, and the LED becomes brighter. Each electron creates at most one photon, so a greater current means more photons."
+        },
+        {
+          "text": "The current keeps growing but more and more slowly, as in a filament lamp.",
+          "figure": "fy8-6/opt-hidastuu",
+          "feedback": "The values of the model refute this: the current does not grow more slowly as the voltage rises. At $1.80\\,\\text{V}$ the current is only $0.19\\,\\text{mA}$, but from $2.00\\,\\text{V}$ on it grows steeply, by about $5.6\\,\\text{mA}$ for every $0.10\\,\\text{V}$, and the growth does not slow down."
         }
       ]
     },

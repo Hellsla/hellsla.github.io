@@ -238,3 +238,39 @@ REUSE = {
     "sovitus": "reveals: the fitted line of the six LEDs and that its slope is h/e",
     "ryhma": "safe: another group's points and fitted line on graph paper; the slope is not given",
 }
+
+
+# Kuvavaihtoehdot (work queue 61.8): options of Ennusta 2 (ennuste-2), 4 drawings on the same base, one difference each.
+from figlib import Axes as _Axes, Fig as _Fig, INK as _INK, MUTED as _MUTED
+
+
+def _opt(fid, desc):
+    return _Fig(fid, 300, desc, width=330, size=26)
+
+
+def _opt_axes(f, x, y, xticks, yticks, xlabel, ylabel, **kw):
+    return _Axes(f, (46, 252), (262, 40), x=x, y=y, xticks=xticks, yticks=yticks, xlabel=xlabel, ylabel=ylabel,
+                 grid=False, origin_label=False, **kw)
+
+
+def _led_option(fid, desc, fn):
+    f = _opt(fid, desc)
+    ax = _opt_axes(f, (0, 2.5), (0, 1), [1, 2], [], r"U\ (\text{V})", r"I")
+    ax.curve(fn, 0, 2.4, _INK, 3, steps=120)
+    return f.svg()
+
+
+_UP = "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on LEDin jännite U voltteina nollasta 2,5 volttiin ja pystyakselilla virta I. "
+def opt_suora(): return _led_option("fy86-opt-suora", _UP + "Suora nousee origosta ylöspäin oikealle.", lambda u: 0.9 * u / 2.4)
+def opt_kynnys(): return _led_option("fy86-opt-kynnys", _UP + "Käyrä on lähes vaakasuorana lähellä nollaa noin 1,8 V:iin asti ja nousee sen jälkeen jyrkästi ja lähes suoraviivaisesti.", lambda u: 0.9 * 0.06 * math.log(1 + math.exp((u - 1.9) / 0.06)) / 0.5)
+def opt_tasanne(): return _led_option("fy86-opt-tasanne", _UP + "Käyrä nousee origosta noin 1,8 V:iin asti ja jatkuu siitä vaakasuorana.", lambda u: 0.45 * min(u / 1.8, 1.0))
+def opt_hidastuu(): return _led_option("fy86-opt-hidastuu", _UP + "Käyrä nousee origosta ylöspäin oikealle yhä loivemmin.", lambda u: 0.9 * math.sqrt(u / 2.4))
+
+
+FIGURES.update({"opt-suora": opt_suora, "opt-kynnys": opt_kynnys, "opt-tasanne": opt_tasanne, "opt-hidastuu": opt_hidastuu})
+REUSE.update({
+    "opt-suora": "safe: one option of Ennusta 2 ((U, I) graph of an LED: a straight line through the origin), no verdict",
+    "opt-kynnys": "safe: one option of Ennusta 2 ((U, I) graph of an LED: almost zero current up to a threshold voltage, then a steep rise), no verdict",
+    "opt-tasanne": "safe: one option of Ennusta 2 ((U, I) graph of an LED: a rise to about 1,8 V and a flat line after it), no verdict",
+    "opt-hidastuu": "safe: one option of Ennusta 2 ((U, I) graph of an LED: a curve rising ever more gently from the origin), no verdict",
+})
