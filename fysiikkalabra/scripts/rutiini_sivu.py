@@ -180,6 +180,30 @@ def data(code, lang, T, tpls=None, root=None, text_root=None, gate=False, up="")
     return {"v": 1, "lang": lang, "up": up, "key": storage_key(code), "keep": KEEP, "js": js, "t": ui, "cards": cards}
 
 
+# Chapters that link to the course's routine page (work queue 46.6, teacher's decision 10 of the plan, T4): FY1 chapters fy1-2 and fy1-5...fy1-7 only,
+# although a template's `luvut` names more (fy1-1, fy1-3); a chapter outside the list gets no link until the teacher says so.
+LINK_LUVUT = {"FY1": ("fy1-2", "fy1-5", "fy1-6", "fy1-7")}
+
+
+def lesson_links(code, d, tpls=None, root=None):
+    """{lesson id: [(template id, skill name)]} for the chapters of LINK_LUVUT that a published template of the page names in `luvut`
+    (d is data(...gate=True)'s result, so only the templates on the page; the order is the page's)."""
+    if not d: return {}
+    names = {c["id"]: c["nimi"] for c in d["cards"]}
+    out = {}
+    for tpl, _ in (tpls if tpls is not None else templates(code, root)):
+        if tpl["id"] not in names: continue
+        for lid in tpl["luvut"]:
+            if lid in LINK_LUVUT.get(code, ()): out.setdefault(lid, []).append((tpl["id"], names[tpl["id"]]))
+    return out
+
+
+def lesson_link_html(code, items, label):
+    """The automatic line of a chapter page: `label` (T4) then one link per skill to its card on the course's routine page."""
+    links = ", ".join(f'<a href="{page_name(code)}#r-{esc(tid)}">{esc(nimi)}</a>' for tid, nimi in items)
+    return f'<p class="rutiini-linkki">{esc(label)} {links}</p>'
+
+
 def page_body(code, d):
     cards = "".join(f'<section class="rutiini-kortti" data-id="{esc(c["id"])}" aria-labelledby="r-{esc(c["id"])}"><h2 id="r-{esc(c["id"])}">{esc(c["nimi"])}</h2>'
                     f'<div class="rutiini-tehtava"></div></section>' for c in d["cards"])
