@@ -1,0 +1,48 @@
+{
+ "v": 1,
+ "nimi": "Spring energy",
+ "variantit": {
+  "jousi-m": {
+   "tilanne": {
+    "dynamometri": "The spring of a school dynamometer has a spring constant of ${{k}}\\,\\text{N/m}$. The spring is stretched ${{x}}\\,\\text{m}$ beyond its rest length.",
+    "lelu": "The spring of a toy has a spring constant of ${{k}}\\,\\text{N/m}$. The spring is compressed by ${{x}}\\,\\text{m}$.",
+    "pallonheitin": "The spring of a ball launcher has a spring constant of ${{k}}\\,\\text{N/m}$. The spring is compressed by ${{x}}\\,\\text{m}$."
+   },
+   "kysymys": "Calculate the energy of the spring in $\\text{J}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $k={{k}}\\,\\text{N/m}$, $x={{x}}\\,\\text{m}$. Asked: the spring energy $E_\\text{p}$ in $\\text{J}$.",
+    "**Principle.** The elastic energy of a compressed or stretched spring depends on the spring constant and on the square of the compression or extension.",
+    "**Formula.** $E_\\text{p}=\\tfrac12kx^2$",
+    "**Conversions.** Not needed: the spring constant is in $\\text{N/m}$ and the compression in metres.",
+    "**Substitution.** $E_\\text{p}=\\tfrac12\\cdot{{k}}\\,\\text{N/m}\\cdot\\left({{x}}\\,\\text{m}\\right)^2$",
+    "**Answer.** $E_\\text{p}={{a}}\\,\\text{J}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $\\dfrac{2E_\\text{p}}{x^2}=\\dfrac{2\\cdot{{a}}\\,\\text{J}}{\\left({{x}}\\,\\text{m}\\right)^2}\\approx{{k}}\\,\\text{N/m}$."
+   ]
+  },
+  "jousi-cm": {
+   "tilanne": {
+    "kyna": "The spring of a ballpoint pen has a spring constant of ${{k}}\\,\\text{N/m}$. The spring is compressed by ${{x}}\\,\\text{cm}$.",
+    "dynamometri": "The spring of a school dynamometer has a spring constant of ${{k}}\\,\\text{N/m}$. The spring is stretched ${{x}}\\,\\text{cm}$ beyond its rest length.",
+    "lelu": "The spring of a toy has a spring constant of ${{k}}\\,\\text{N/m}$. The spring is compressed by ${{x}}\\,\\text{cm}$."
+   },
+   "kysymys": "Calculate the energy of the spring in $\\text{J}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $k={{k}}\\,\\text{N/m}$, $x={{x}}\\,\\text{cm}$. Asked: the spring energy $E_\\text{p}$ in $\\text{J}$.",
+    "**Principle.** The elastic energy of a compressed or stretched spring depends on the spring constant and on the square of the compression or extension.",
+    "**Formula.** $E_\\text{p}=\\tfrac12kx^2$",
+    "**Conversions.** The compression is in centimetres, but the spring constant uses metres: $1\\,\\text{cm}=0.01\\,\\text{m}$, so $x={{x}}\\cdot0.01\\,\\text{m}$.",
+    "**Substitution.** $E_\\text{p}=\\tfrac12\\cdot{{k}}\\,\\text{N/m}\\cdot\\left({{x}}\\cdot0.01\\,\\text{m}\\right)^2$",
+    "**Answer.** $E_\\text{p}={{a}}\\,\\text{J}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $\\dfrac{2E_\\text{p}}{x^2}=\\dfrac{2\\cdot{{a}}\\,\\text{J}}{\\left({{x}}\\cdot0.01\\,\\text{m}\\right)^2}\\approx{{k}}\\,\\text{N/m}$."
+   ]
+  }
+ },
+ "virheet": {
+  "jousi-m-ei-nelio": "The compression has not been squared. In spring energy the compression is squared: $E_\\text{p}=\\tfrac12kx^2$.",
+  "jousi-m-ei-puolta": "The factor $\\tfrac12$ is missing. The spring energy is $E_\\text{p}=\\tfrac12kx^2$, not $kx^2$.",
+  "jousi-cm-ei-muunnosta": "The compression is still in centimetres. Convert it to metres: $1\\,\\text{cm}=0.01\\,\\text{m}$, and only then substitute.",
+  "jousi-cm-kerroin-10": "The conversion factor is wrong. One centimetre is $0.01\\,\\text{m}$, not $0.1\\,\\text{m}$.",
+  "jousi-cm-ei-nelio": "The compression has not been squared. In spring energy the compression is squared: $E_\\text{p}=\\tfrac12kx^2$.",
+  "jousi-cm-ei-puolta": "The factor $\\tfrac12$ is missing. The spring energy is $E_\\text{p}=\\tfrac12kx^2$, not $kx^2$."
+ }
+}

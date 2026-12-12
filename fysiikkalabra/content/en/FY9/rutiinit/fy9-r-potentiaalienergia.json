@@ -1,0 +1,69 @@
+{
+ "v": 1,
+ "nimi": "Gravitational potential energy",
+ "variantit": {
+  "ep-kg-m": {
+   "tilanne": {
+    "kirja": "A book is placed on a shelf. The mass of the book is ${{m}}\\,\\text{kg}$ and the shelf is ${{h}}\\,\\text{m}$ above the floor. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$.",
+    "paketti": "A parcel is lifted onto a shelf. The mass of the parcel is ${{m}}\\,\\text{kg}$ and the shelf is ${{h}}\\,\\text{m}$ above the floor. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$.",
+    "ampari": "A bucket of water is lifted onto a scaffold. The mass of the bucket and water together is ${{m}}\\,\\text{kg}$ and the scaffold is ${{h}}\\,\\text{m}$ above the ground. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$."
+   },
+   "kysymys": "Calculate the gravitational potential energy in $\\text{J}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{kg}$, $h={{h}}\\,\\text{m}$, $g={{g}}\\,\\text{m/s}^{2}$. Asked: the potential energy $E_\\text{p}$ in $\\text{J}$.",
+    "**Principle.** In the gravitational field a body has potential energy that depends on its mass, the gravitational acceleration and its height above the zero level.",
+    "**Formula.** $E_\\text{p}=mgh$",
+    "**Conversions.** Not needed: the mass is in kilograms and the height in metres.",
+    "**Substitution.** $E_\\text{p}={{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2}\\cdot{{h}}\\,\\text{m}$",
+    "**Answer.** $E_\\text{p}={{a}}\\,\\text{J}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $\\dfrac{E_\\text{p}}{mg}=\\dfrac{ {{a}}\\,\\text{J} }{ {{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2} }\\approx{{h}}\\,\\text{m}$."
+   ]
+  },
+  "ep-kj": {
+   "tilanne": {
+    "kiipeilija": "A climber ascends a rock face. The mass of the climber and equipment is ${{m}}\\,\\text{kg}$ and the climber rises ${{h}}\\,\\text{m}$ above the starting point. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$.",
+    "vesisailio": "A water tank has been raised onto a support. The mass of the tank and water together is ${{m}}\\,\\text{kg}$ and the tank is ${{h}}\\,\\text{m}$ above the ground. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$.",
+    "vaeltaja": "A hiker walks up a fell. The mass of the hiker and backpack is ${{m}}\\,\\text{kg}$ and the hiker rises ${{h}}\\,\\text{m}$ above the starting point. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$."
+   },
+   "kysymys": "Calculate the gravitational potential energy in $\\text{kJ}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{kg}$, $h={{h}}\\,\\text{m}$, $g={{g}}\\,\\text{m/s}^{2}$. Asked: the potential energy $E_\\text{p}$ in $\\text{kJ}$.",
+    "**Principle.** In the gravitational field a body has potential energy that depends on its mass, the gravitational acceleration and its height above the zero level.",
+    "**Formula.** $E_\\text{p}=mgh$",
+    "**Conversions.** The mass is in kilograms and the height in metres, so the result comes in joules. The result is converted to kilojoules: $1\\,\\text{kJ}=1000\\,\\text{J}$.",
+    "**Substitution.** $E_\\text{p}={{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2}\\cdot{{h}}\\,\\text{m}\\cdot\\dfrac{1\\,\\text{kJ}}{1000\\,\\text{J}}$",
+    "**Answer.** $E_\\text{p}={{a}}\\,\\text{kJ}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: doubling the height doubles the potential energy. A mass of ${{m}}\\,\\text{kg}$ and a height of ${{h}}\\,\\text{m}$ give ${{a}}\\,\\text{kJ}$, which fits lifting about ${{m}}\\,\\text{kg}$ by ${{h}}\\,\\text{m}$."
+   ]
+  },
+  "ep-g-cm": {
+   "tilanne": {
+    "kirja": "A book is on a shelf. The mass of the book is ${{m}}\\,\\text{g}$ and the shelf is ${{h}}\\,\\text{cm}$ above the floor. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$.",
+    "muki": "A mug is on a kitchen cupboard shelf. The mass of the mug is ${{m}}\\,\\text{g}$ and the shelf is ${{h}}\\,\\text{cm}$ above the floor. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$.",
+    "omena": "An apple hangs on a tree branch. The mass of the apple is ${{m}}\\,\\text{g}$ and the branch is ${{h}}\\,\\text{cm}$ above the ground. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$."
+   },
+   "kysymys": "Calculate the gravitational potential energy in $\\text{J}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{g}$, $h={{h}}\\,\\text{cm}$, $g={{g}}\\,\\text{m/s}^{2}$. Asked: the potential energy $E_\\text{p}$ in $\\text{J}$.",
+    "**Principle.** In the gravitational field a body has potential energy that depends on its mass, the gravitational acceleration and its height above the zero level.",
+    "**Formula.** $E_\\text{p}=mgh$",
+    "**Conversions.** The mass is in grams and the height in centimetres: $1\\,\\text{g}=0.001\\,\\text{kg}$ and $1\\,\\text{cm}=0.01\\,\\text{m}$, so $m={{m}}\\cdot0.001\\,\\text{kg}$ and $h={{h}}\\cdot0.01\\,\\text{m}$.",
+    "**Substitution.** $\\begin{aligned}E_\\text{p}&={{m}}\\cdot0.001\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2}\\\\&\\cdot{{h}}\\cdot0.01\\,\\text{m}\\end{aligned}$",
+    "**Answer.** $E_\\text{p}={{a}}\\,\\text{J}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: for a mass of about ${{m}}\\,\\text{g}$ at a height of about ${{h}}\\,\\text{cm}$ the potential energy is ${{a}}\\,\\text{J}$. The energy of a small object is of the order of a joule."
+   ]
+  }
+ },
+ "virheet": {
+  "ep-kg-m-ilman-g": "The gravitational acceleration $g$ is missing. Potential energy is $E_\\text{p}=mgh$, not $mh$.",
+  "ep-kg-m-h-nelio": "The height is not squared. Potential energy is directly proportional to the height: $E_\\text{p}=mgh$.",
+  "ep-kg-m-ilman-massaa": "The mass is missing. Potential energy also depends on the mass: $E_\\text{p}=mgh$.",
+  "ep-kj-ilman-g": "The gravitational acceleration $g$ is missing. Potential energy is $E_\\text{p}=mgh$, not $mh$.",
+  "ep-kj-h-nelio": "The height is not squared. Potential energy is directly proportional to the height: $E_\\text{p}=mgh$.",
+  "ep-kj-ei-kj": "The result is in joules. For kilojoules divide by 1000: $1\\,\\text{kJ}=1000\\,\\text{J}$.",
+  "ep-g-cm-ei-muunnoksia": "The mass is still in grams and the height in centimetres. Convert them to $\\text{kg}$ and $\\text{m}$: $1\\,\\text{g}=0.001\\,\\text{kg}$ and $1\\,\\text{cm}=0.01\\,\\text{m}$.",
+  "ep-g-cm-ei-cm": "The height is still in centimetres. Convert it to metres: $1\\,\\text{cm}=0.01\\,\\text{m}$.",
+  "ep-g-cm-ei-g": "The mass is still in grams. Convert it to kilograms: $1\\,\\text{g}=0.001\\,\\text{kg}$.",
+  "ep-g-cm-ilman-g": "The gravitational acceleration $g$ is missing. Potential energy is $E_\\text{p}=mgh$, not $mh$."
+ }
+}

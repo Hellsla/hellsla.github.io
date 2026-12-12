@@ -1,0 +1,87 @@
+{
+ "v": 1,
+ "nimi": "Electrical energy",
+ "variantit": {
+  "Pt-J": {
+   "tilanne": {
+    "moottori": "A small electric motor lifts a load. Its power is ${{P}}\\,\\text{W}$ and it runs for ${{t}}\\,\\text{s}$.",
+    "polttimo": "The power of a bulb is ${{P}}\\,\\text{W}$ and it stays on for ${{t}}\\,\\text{s}$.",
+    "vastus": "An electric resistor heats a small amount of water at a power of ${{P}}\\,\\text{W}$ for ${{t}}\\,\\text{s}$."
+   },
+   "kysymys": "Calculate the energy transferred to the device in $\\text{J}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $P={{P}}\\,\\text{W}$, $t={{t}}\\,\\text{s}$. Asked: the energy $E$ in $\\text{J}$.",
+    "**Principle.** Power tells how much energy is transferred per second. When a device works at power $P$ for a time $t$, the energy transferred is power times time: $1\\,\\text{W}\\cdot1\\,\\text{s}=1\\,\\text{J}$.",
+    "**Formula.** $E=Pt$",
+    "**Conversions.** None needed: the power is in watts and the time in seconds, so the result is in joules.",
+    "**Substitution.** $E={{P}}\\,\\text{W}\\cdot{{t}}\\,\\text{s}$",
+    "**Answer.** $E={{a}}\\,\\text{J}$. The least precise given value has {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $E/t\\approx{{P}}\\,\\text{W}$."
+   ]
+  },
+  "Pt-kJ": {
+   "tilanne": {
+    "vastus": "An electric resistor heats water at a power of ${{P}}\\,\\text{W}$ for ${{t}}\\,\\text{s}$.",
+    "kuumennin": "An immersion heater warms a vessel of water at a power of ${{P}}\\,\\text{W}$ for ${{t}}\\,\\text{s}$.",
+    "keitin": "A kettle heats water at a power of ${{P}}\\,\\text{W}$ for ${{t}}\\,\\text{s}$."
+   },
+   "kysymys": "Calculate the energy transferred to the device in $\\text{kJ}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $P={{P}}\\,\\text{W}$, $t={{t}}\\,\\text{s}$. Asked: the energy $E$ in $\\text{kJ}$.",
+    "**Principle.** Power tells how much energy is transferred per second. When a device works at power $P$ for a time $t$, the energy transferred is power times time: $1\\,\\text{W}\\cdot1\\,\\text{s}=1\\,\\text{J}$.",
+    "**Formula.** $E=Pt$",
+    "**Conversions.** Power times time gives joules. The question asks for kilojoules: $1\\,\\text{kJ}=1000\\,\\text{J}$, so the result is divided by one thousand.",
+    "**Substitution.** $E={{P}}\\,\\text{W}\\cdot{{t}}\\,\\text{s}\\cdot\\dfrac{1\\,\\text{kJ}}{1000\\,\\text{J}}$",
+    "**Answer.** $E={{a}}\\,\\text{kJ}$. The least precise given value has {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $E/t\\approx P$ when $E$ is in joules: ${{a}}\\,\\text{kJ}={{a}}\\cdot1000\\,\\text{J}$."
+   ]
+  },
+  "Pt-min": {
+   "tilanne": {
+    "vastus": "An electric resistor heats water at a power of ${{P}}\\,\\text{W}$ for ${{t}}\\,\\text{min}$.",
+    "kuumennin": "An immersion heater warms a vessel of water at a power of ${{P}}\\,\\text{W}$ for ${{t}}\\,\\text{min}$.",
+    "keitin": "A kettle heats water at a power of ${{P}}\\,\\text{W}$ for ${{t}}\\,\\text{min}$."
+   },
+   "kysymys": "Calculate the energy transferred to the device in $\\text{kJ}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $P={{P}}\\,\\text{W}$, $t={{t}}\\,\\text{min}$. Asked: the energy $E$ in $\\text{kJ}$.",
+    "**Principle.** Power tells how much energy is transferred per second. When a device works at power $P$ for a time $t$, the energy transferred is power times time: $1\\,\\text{W}\\cdot1\\,\\text{s}=1\\,\\text{J}$.",
+    "**Formula.** $E=Pt$",
+    "**Conversions.** The time is in minutes, but power times time gives joules only when the time is in seconds: $1\\,\\text{min}=60\\,\\text{s}$, so $t={{t}}\\cdot60\\,\\text{s}$. The question asks for kilojoules: $1\\,\\text{kJ}=1000\\,\\text{J}$.",
+    "**Substitution.** $E={{P}}\\,\\text{W}\\cdot{{t}}\\cdot60\\,\\text{s}\\cdot\\dfrac{1\\,\\text{kJ}}{1000\\,\\text{J}}$",
+    "**Answer.** $E={{a}}\\,\\text{kJ}$. The least precise given value has {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $E/(60\\,t)\\approx P$ when $E$ is in joules."
+   ]
+  },
+  "UIt": {
+   "tilanne": {
+    "vastus": "A student heats water with an electric resistor. The voltage across the resistor is ${{U}}\\,\\text{V}$ and the current ${{I}}\\,\\text{A}$. Heating lasts ${{t}}\\,\\text{s}$.",
+    "lamppu": "A lamp lights in a test circuit at ${{U}}\\,\\text{V}$ with a current of ${{I}}\\,\\text{A}$. It stays on for ${{t}}\\,\\text{s}$.",
+    "moottori": "A small electric motor lifts a load. The voltage across the motor is ${{U}}\\,\\text{V}$ and the current ${{I}}\\,\\text{A}$. It runs for ${{t}}\\,\\text{s}$."
+   },
+   "kysymys": "Calculate the energy transferred to the device in $\\text{kJ}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $U={{U}}\\,\\text{V}$, $I={{I}}\\,\\text{A}$, $t={{t}}\\,\\text{s}$. Asked: the energy $E$ in $\\text{kJ}$.",
+    "**Principle.** Electric power is the product of voltage and current, $P=UI$, and energy is power times time, $E=Pt$. So $E=UIt$, and the product $\\text{V}\\cdot\\text{A}\\cdot\\text{s}$ is in joules.",
+    "**Formula.** $E=Pt=UIt$",
+    "**Conversions.** The product $\\text{V}\\cdot\\text{A}\\cdot\\text{s}$ gives joules. The question asks for kilojoules: $1\\,\\text{kJ}=1000\\,\\text{J}$, so the result is divided by one thousand.",
+    "**Substitution.** $E={{U}}\\,\\text{V}\\cdot{{I}}\\,\\text{A}\\cdot{{t}}\\,\\text{s}\\cdot\\dfrac{1\\,\\text{kJ}}{1000\\,\\text{J}}$",
+    "**Answer.** $E={{a}}\\,\\text{kJ}$. The least precise given value has {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $E/t\\approx UI$ when $E$ is in joules."
+   ]
+  }
+ },
+ "virheet": {
+  "Pt-J-unohtui-aika": "The result is just the power. Energy is power times time: $E=Pt$.",
+  "Pt-J-jaettu": "The power was divided by the time. Energy is power times time: $E=Pt$.",
+  "Pt-kJ-ei-kilo": "The result is in joules. The requested unit is $\\text{kJ}$: $1\\,\\text{kJ}=1000\\,\\text{J}$, so divide the result by one thousand.",
+  "Pt-kJ-unohtui-aika": "The result is just the power. Energy is power times time: $E=Pt$.",
+  "Pt-kJ-jaettu": "The power was divided by the time. Energy is power times time: $E=Pt$.",
+  "Pt-min-ei-min-s": "The time was used in minutes. Convert it to seconds: $1\\,\\text{min}=60\\,\\text{s}$, so the expression has $60\\,t$.",
+  "Pt-min-ei-kilo": "The result is in joules. The requested unit is $\\text{kJ}$: $1\\,\\text{kJ}=1000\\,\\text{J}$, so divide the result by one thousand.",
+  "Pt-min-ei-kumpaakaan": "The time is in minutes and the result in joules. Convert the time to seconds ($1\\,\\text{min}=60\\,\\text{s}$) and divide the result by one thousand to get kilojoules ($1\\,\\text{kJ}=1000\\,\\text{J}$).",
+  "UIt-ei-kilo": "The result is in joules. The requested unit is $\\text{kJ}$: $1\\,\\text{kJ}=1000\\,\\text{J}$, so divide the result by one thousand.",
+  "UIt-unohtui-aika": "The result is the power $UI$, not the energy. Energy is power times time: $E=UIt$.",
+  "UIt-unohtui-virta": "The current is missing from the calculation. Power is $UI$, and energy is power times time: $E=UIt$."
+ }
+}

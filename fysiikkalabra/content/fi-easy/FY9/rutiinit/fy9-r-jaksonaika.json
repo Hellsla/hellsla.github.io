@@ -1,0 +1,66 @@
+{
+ "v": 1,
+ "nimi": "Jaksonaika monesta heilahduksesta",
+ "variantit": {
+  "jakso10": {
+   "tilanne": {
+    "heiluri": "Opiskelija mittaa heilurin jaksonajan. Hän ottaa kellolla ajan 10 täydelle edestakaiselle heilahdukselle. Aika on ${{t}}\\,\\text{s}$.",
+    "jousi": "Jouseen ripustettu punnus liikkuu ylös ja alas. Opiskelija ottaa ajan 10 täydelle värähdykselle. Aika on ${{t}}\\,\\text{s}$.",
+    "keinu": "Pihakeinu heilahtaa edestakaisin. Opiskelija ottaa kellolla ajan 10 täydelle heilahdukselle. Aika on ${{t}}\\,\\text{s}$."
+   },
+   "kysymys": "Laske yhden heilahduksen jaksonaika $T$ yksikössä $\\text{s}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: 10 heilahduksen aika $t={{t}}\\,\\text{s}$ ja heilahdusten määrä $N=10$. Kysytty: jaksonaika $T$ yksikössä $\\text{s}$.",
+    "**Periaate.** Jaksonaika on yhden täyden heilahduksen kesto. Kun ajan otetaan monelle heilahdukselle, yhden heilahduksen aika saadaan jakamalla kokonaisaika heilahdusten määrällä.",
+    "**Kaava.** $T=\\dfrac{t}{N}$",
+    "**Muunnokset.** Ei tarvita: aika on sekunteina.",
+    "**Laskeminen.** $T=\\dfrac{ {{t}}\\,\\text{s} }{10}$",
+    "**Vastaus.** $T={{a}}\\,\\text{s}$. Mitatussa ajassa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}. Heilahdusten määrä 10 on tarkka luku.",
+    "**Onko järkevä?** Tarkista: $10\\,T\\approx{{t}}\\,\\text{s}$. Yksi heilahdus kestää paljon vähemmän kuin koko mittaus."
+   ]
+  },
+  "jakso20": {
+   "tilanne": {
+    "heiluri": "Opiskelija mittaa pitkän heilurin jaksonajan. Hän ottaa ajan 20 täydelle edestakaiselle heilahdukselle. Aika on ${{t}}\\,\\text{s}$.",
+    "viivain": "Muoviviivain on kiinnitetty pöydän reunaan, ja sen vapaa pää värähtelee. Opiskelija ottaa ajan 20 täydelle värähdykselle. Aika on ${{t}}\\,\\text{s}$.",
+    "jousi": "Jouseen ripustettu punnus liikkuu ylös ja alas. Opiskelija ottaa ajan 20 täydelle värähdykselle. Aika on ${{t}}\\,\\text{s}$."
+   },
+   "kysymys": "Laske yhden heilahduksen jaksonaika $T$ yksikössä $\\text{s}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: 20 heilahduksen aika $t={{t}}\\,\\text{s}$ ja heilahdusten määrä $N=20$. Kysytty: jaksonaika $T$ yksikössä $\\text{s}$.",
+    "**Periaate.** Jaksonaika on yhden täyden heilahduksen kesto. Kun ajan otetaan monelle heilahdukselle, yhden heilahduksen aika saadaan jakamalla kokonaisaika heilahdusten määrällä.",
+    "**Kaava.** $T=\\dfrac{t}{N}$",
+    "**Muunnokset.** Ei tarvita: aika on sekunteina.",
+    "**Laskeminen.** $T=\\dfrac{ {{t}}\\,\\text{s} }{20}$",
+    "**Vastaus.** $T={{a}}\\,\\text{s}$. Mitatussa ajassa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}. Heilahdusten määrä 20 on tarkka luku.",
+    "**Onko järkevä?** Tarkista: $20\\,T\\approx{{t}}\\,\\text{s}$. Yksi heilahdus kestää paljon vähemmän kuin koko mittaus."
+   ]
+  },
+  "epavarmuus10": {
+   "tilanne": {
+    "heiluri": "Opiskelija mittaa heilurin 10 heilahduksen ajan käsin. Ajan epävarmuus on $u(t)={{u}}\\,\\text{s}$.",
+    "jousi": "Opiskelija ottaa jousessa värähtelevän punnuksen 10 värähdyksen ajan sekuntikellolla. Ajan epävarmuus on $u(t)={{u}}\\,\\text{s}$.",
+    "keinu": "Opiskelija ottaa keinun 10 heilahduksen ajan. Ajan epävarmuus on $u(t)={{u}}\\,\\text{s}$."
+   },
+   "kysymys": "Laske yhden heilahduksen jaksonajan epävarmuus $u(T)$ yksikössä $\\text{s}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: 10 heilahduksen ajan epävarmuus $u(t)={{u}}\\,\\text{s}$ ja heilahdusten määrä $N=10$. Kysytty: jaksonajan epävarmuus $u(T)$ yksikössä $\\text{s}$.",
+    "**Periaate.** Jaksonaika saadaan jakamalla kokonaisaika luvulla $N$. Siksi myös ajan epävarmuus jaetaan luvulla $N$. Monen heilahduksen ajanotto antaa jaksonajan tarkemmin kuin yhden heilahduksen ajanotto.",
+    "**Kaava.** $u(T)=\\dfrac{u(t)}{N}$",
+    "**Muunnokset.** Ei tarvita: epävarmuus on sekunteina.",
+    "**Laskeminen.** $u(T)=\\dfrac{ {{u}}\\,\\text{s} }{10}$",
+    "**Vastaus.** $u(T)={{a}}\\,\\text{s}$. Annetussa epävarmuudessa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkista: $10\\,u(T)\\approx{{u}}\\,\\text{s}$. Jaksonajan epävarmuuden pitää olla pienempi kuin 10 heilahduksen ajan epävarmuus."
+   ]
+  }
+ },
+ "virheet": {
+  "jakso10-ei-jaettu": "Tulos on koko mittausaika. Jaksonaika on yhden heilahduksen kesto. Jaa kokonaisaika heilahdusten määrällä: $T=t/N$.",
+  "jakso10-jaettu-9": "Jakajana on $N-1$. Jakajan pitää olla mitattujen heilahdusten määrä $N=10$, ei sitä yhtä pienempi luku.",
+  "jakso10-kerrottu": "Aika on kerrottu heilahdusten määrällä. Yhden heilahduksen aika on lyhyempi kuin kokonaisaika. Tulos pienenee: $T=t/N$.",
+  "jakso20-ei-jaettu": "Tulos on koko mittausaika. Jaksonaika on yhden heilahduksen kesto. Jaa kokonaisaika heilahdusten määrällä: $T=t/N$.",
+  "jakso20-jaettu-10": "Jakajana on 10, mutta heilahduksia mitattiin 20. Jaa kokonaisaika mitattujen heilahdusten määrällä $N=20$.",
+  "epavarmuus10-ei-jaettu": "Tulos on 10 heilahduksen ajan epävarmuus. Jaksonajan epävarmuus saadaan jakamalla se heilahdusten määrällä: $u(T)=u(t)/N$.",
+  "epavarmuus10-kerrottu": "Epävarmuus on kerrottu luvulla $N$. Jaksonaika lasketaan jakamalla, joten myös epävarmuus jaetaan: $u(T)=u(t)/N$."
+ }
+}

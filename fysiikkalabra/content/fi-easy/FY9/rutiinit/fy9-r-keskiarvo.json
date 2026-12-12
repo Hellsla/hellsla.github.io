@@ -1,0 +1,61 @@
+{
+ "v": 1,
+ "nimi": "Toistettujen mittausten keskiarvo",
+ "variantit": {
+  "aika": {
+   "tilanne": {
+    "heilahdus": "Mittaat heilurin 10 heilahduksen ajan neljä kertaa: ${{x1}}\\,\\text{s}$, ${{x2}}\\,\\text{s}$, ${{x3}}\\,\\text{s}$ ja ${{x4}}\\,\\text{s}$. Mittaustulosten keskiarvo on $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$.",
+    "pallo": "Pudotat pallon kahden metrin korkeudesta ja mittaat putoamisajan neljä kertaa: ${{x1}}\\,\\text{s}$, ${{x2}}\\,\\text{s}$, ${{x3}}\\,\\text{s}$ ja ${{x4}}\\,\\text{s}$. Mittaustulosten keskiarvo on $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$.",
+    "juoksu": "Kello mittaa saman oppilaan 50 metrin juoksuajan neljällä juoksulla: ${{x1}}\\,\\text{s}$, ${{x2}}\\,\\text{s}$, ${{x3}}\\,\\text{s}$ ja ${{x4}}\\,\\text{s}$. Mittaustulosten keskiarvo on $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$."
+   },
+   "kysymys": "Laske keskiarvo yksikössä $\\text{s}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $x_1={{x1}}\\,\\text{s}$, $x_2={{x2}}\\,\\text{s}$, $x_3={{x3}}\\,\\text{s}$, $x_4={{x4}}\\,\\text{s}$. Kysytty: mittaustulosten keskiarvo $\\bar{x}$ yksikössä $\\text{s}$.",
+    "**Periaate.** Keskiarvo on toistettujen mittausten paras arvio. Laske tulokset yhteen ja jaa summa mittausten määrällä.",
+    "**Kaava.** $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{n}$, missä $n=4$",
+    "**Muunnokset.** Ei tarvita: kaikki tulokset ovat samassa yksikössä $\\text{s}$.",
+    "**Laskeminen.** $\\bar{x}=\\dfrac{ {{x1}}\\,\\text{s}+{{x2}}\\,\\text{s}+{{x3}}\\,\\text{s}+{{x4}}\\,\\text{s} }{4}$",
+    "**Vastaus.** $\\bar{x}={{a}}\\,\\text{s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?.** Keskiarvon pitää olla pienimmän ja suurimman tuloksen välissä, ja ${{a}}\\,\\text{s}$ on."
+   ]
+  },
+  "pituus": {
+   "tilanne": {
+    "kirja": "Mittaat kirjan pituuden neljä kertaa: ${{x1}}\\,\\text{cm}$, ${{x2}}\\,\\text{cm}$, ${{x3}}\\,\\text{cm}$ ja ${{x4}}\\,\\text{cm}$. Mittaustulosten keskiarvo on $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$.",
+    "kyna": "Mittaat lyijykynän pituuden neljä kertaa: ${{x1}}\\,\\text{cm}$, ${{x2}}\\,\\text{cm}$, ${{x3}}\\,\\text{cm}$ ja ${{x4}}\\,\\text{cm}$. Mittaustulosten keskiarvo on $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$.",
+    "poyta": "Mittaat pöydän pituuden mittanauhalla neljä kertaa: ${{x1}}\\,\\text{cm}$, ${{x2}}\\,\\text{cm}$, ${{x3}}\\,\\text{cm}$ ja ${{x4}}\\,\\text{cm}$. Mittaustulosten keskiarvo on $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$."
+   },
+   "kysymys": "Laske keskiarvo yksikössä $\\text{cm}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $x_1={{x1}}\\,\\text{cm}$, $x_2={{x2}}\\,\\text{cm}$, $x_3={{x3}}\\,\\text{cm}$, $x_4={{x4}}\\,\\text{cm}$. Kysytty: mittaustulosten keskiarvo $\\bar{x}$ yksikössä $\\text{cm}$.",
+    "**Periaate.** Keskiarvo on toistettujen mittausten paras arvio. Laske tulokset yhteen ja jaa summa mittausten määrällä.",
+    "**Kaava.** $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{n}$, missä $n=4$",
+    "**Muunnokset.** Ei tarvita: kaikki tulokset ovat samassa yksikössä $\\text{cm}$.",
+    "**Laskeminen.** $\\bar{x}=\\dfrac{ {{x1}}\\,\\text{cm}+{{x2}}\\,\\text{cm}+{{x3}}\\,\\text{cm}+{{x4}}\\,\\text{cm} }{4}$",
+    "**Vastaus.** $\\bar{x}={{a}}\\,\\text{cm}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?.** Keskiarvon pitää olla pienimmän ja suurimman tuloksen välissä, ja ${{a}}\\,\\text{cm}$ on."
+   ]
+  },
+  "massa": {
+   "tilanne": {
+    "peruna": "Punnitset neljä samanlaista perunaa, ja niiden massat ovat ${{x1}}\\,\\text{g}$, ${{x2}}\\,\\text{g}$, ${{x3}}\\,\\text{g}$ ja ${{x4}}\\,\\text{g}$. Mittaustulosten keskiarvo on $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$.",
+    "omena": "Punnitset neljä omenaa, ja niiden massat ovat ${{x1}}\\,\\text{g}$, ${{x2}}\\,\\text{g}$, ${{x3}}\\,\\text{g}$ ja ${{x4}}\\,\\text{g}$. Mittaustulosten keskiarvo on $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$.",
+    "muna": "Punnitset neljä kananmunaa tarkkuusvaa'alla, ja niiden massat ovat ${{x1}}\\,\\text{g}$, ${{x2}}\\,\\text{g}$, ${{x3}}\\,\\text{g}$ ja ${{x4}}\\,\\text{g}$. Mittaustulosten keskiarvo on $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{4}$."
+   },
+   "kysymys": "Laske keskiarvo yksikössä $\\text{g}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $x_1={{x1}}\\,\\text{g}$, $x_2={{x2}}\\,\\text{g}$, $x_3={{x3}}\\,\\text{g}$, $x_4={{x4}}\\,\\text{g}$. Kysytty: mittaustulosten keskiarvo $\\bar{x}$ yksikössä $\\text{g}$.",
+    "**Periaate.** Keskiarvo on toistettujen mittausten paras arvio. Laske tulokset yhteen ja jaa summa mittausten määrällä.",
+    "**Kaava.** $\\bar{x}=\\dfrac{x_1+x_2+x_3+x_4}{n}$, missä $n=4$",
+    "**Muunnokset.** Ei tarvita: kaikki tulokset ovat samassa yksikössä $\\text{g}$.",
+    "**Laskeminen.** $\\bar{x}=\\dfrac{ {{x1}}\\,\\text{g}+{{x2}}\\,\\text{g}+{{x3}}\\,\\text{g}+{{x4}}\\,\\text{g} }{4}$",
+    "**Vastaus.** $\\bar{x}={{a}}\\,\\text{g}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?.** Keskiarvon pitää olla pienimmän ja suurimman tuloksen välissä, ja ${{a}}\\,\\text{g}$ on."
+   ]
+  }
+ },
+ "virheet": {
+  "keskiarvo-summa": "Tulos on pelkkä summa. Keskiarvoa varten summa pitää vielä jakaa mittausten lukumäärällä $n$.",
+  "keskiarvo-jaettu-3": "Jakaja on väärä. Jaa summa kaikkien mittausten lukumäärällä. Mittauksia on yksi enemmän kuin käyttämäsi jakaja."
+ }
+}

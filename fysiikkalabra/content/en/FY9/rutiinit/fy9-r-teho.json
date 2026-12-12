@@ -1,0 +1,88 @@
+{
+ "v": 1,
+ "nimi": "Power",
+ "variantit": {
+  "teho-w": {
+   "tilanne": {
+    "lamppu": "An LED lamp transforms electrical energy into light and internal energy. During ${{t}}\\,\\text{s}$ the amount ${{E}}\\,\\text{J}$ of energy is transformed.",
+    "moottori": "A small electric motor does the work ${{E}}\\,\\text{J}$ in the time ${{t}}\\,\\text{s}$.",
+    "laturi": "A phone charger transfers the electrical energy ${{E}}\\,\\text{J}$ to the battery in the time ${{t}}\\,\\text{s}$."
+   },
+   "kysymys": "Calculate the power in $\\text{W}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\Delta E={{E}}\\,\\text{J}$, $\\Delta t={{t}}\\,\\text{s}$. Asked: the power $P$ in $\\text{W}$.",
+    "**Principle.** Power tells how much energy is transferred or transformed per unit of time: power is the change of energy divided by the time.",
+    "**Formula.** $P=\\dfrac{\\Delta E}{\\Delta t}$",
+    "**Conversions.** Not needed: the energy is in joules and the time in seconds.",
+    "**Substitution.** $P=\\dfrac{ {{E}}\\,\\text{J} }{ {{t}}\\,\\text{s} }$",
+    "**Answer.** $P={{a}}\\,\\text{W}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $P\\,\\Delta t={{a}}\\,\\text{W}\\cdot{{t}}\\,\\text{s}\\approx{{E}}\\,\\text{J}$."
+   ]
+  },
+  "teho-kw": {
+   "tilanne": {
+    "vedenkeitin": "A kettle heats water. It uses the electrical energy ${{E}}\\,\\text{kJ}$ in the time ${{t}}\\,\\text{s}$.",
+    "hissi": "An elevator motor does the work ${{E}}\\,\\text{kJ}$ in the time ${{t}}\\,\\text{s}$.",
+    "liesilevy": "A hotplate heats up and uses the electrical energy ${{E}}\\,\\text{kJ}$ in the time ${{t}}\\,\\text{s}$."
+   },
+   "kysymys": "Calculate the power in $\\text{kW}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\Delta E={{E}}\\,\\text{kJ}$, $\\Delta t={{t}}\\,\\text{s}$. Asked: the power $P$ in $\\text{kW}$.",
+    "**Principle.** Power tells how much energy is transferred or transformed per unit of time: power is the change of energy divided by the time.",
+    "**Formula.** $P=\\dfrac{\\Delta E}{\\Delta t}$",
+    "**Conversions.** The energy is in kilojoules and the time in seconds, so the power comes directly in kilowatts: $1\\,\\text{kJ/s}=1\\,\\text{kW}$.",
+    "**Substitution.** $P=\\dfrac{ {{E}}\\,\\text{kJ} }{ {{t}}\\,\\text{s} }$",
+    "**Answer.** $P={{a}}\\,\\text{kW}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $P\\,\\Delta t={{a}}\\,\\text{kW}\\cdot{{t}}\\,\\text{s}\\approx{{E}}\\,\\text{kJ}$."
+   ]
+  },
+  "teho-min": {
+   "tilanne": {
+    "valaisin": "An LED luminaire uses the electrical energy ${{E}}\\,\\text{kJ}$ in the time ${{t}}\\,\\text{min}$.",
+    "kannettava": "A laptop uses ${{E}}\\,\\text{kJ}$ of its battery energy in the time ${{t}}\\,\\text{min}$.",
+    "polynimuri": "A vacuum cleaner uses the electrical energy ${{E}}\\,\\text{kJ}$ in the time ${{t}}\\,\\text{min}$."
+   },
+   "kysymys": "Calculate the power in $\\text{W}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\Delta E={{E}}\\,\\text{kJ}$, $\\Delta t={{t}}\\,\\text{min}$. Asked: the power $P$ in $\\text{W}$.",
+    "**Principle.** Power tells how much energy is transferred or transformed per unit of time: power is the change of energy divided by the time.",
+    "**Formula.** $P=\\dfrac{\\Delta E}{\\Delta t}$",
+    "**Conversions.** The energy is in kilojoules and the time in minutes: $1\\,\\text{kJ}=1000\\,\\text{J}$ and $1\\,\\text{min}=60\\,\\text{s}$, so $\\Delta E={{E}}\\cdot1000\\,\\text{J}$ and $\\Delta t={{t}}\\cdot60\\,\\text{s}$.",
+    "**Substitution.** $P=\\dfrac{ {{E}}\\cdot1000\\,\\text{J} }{ {{t}}\\cdot60\\,\\text{s} }$",
+    "**Answer.** $P={{a}}\\,\\text{W}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $P\\,\\Delta t={{a}}\\,\\text{W}\\cdot{{t}}\\cdot60\\,\\text{s}\\approx{{E}}\\cdot1000\\,\\text{J}$."
+   ]
+  },
+  "teho-kwh": {
+   "tilanne": {
+    "keitin": "A kettle uses the electrical energy ${{E}}\\,\\text{kWh}$ in the time ${{t}}\\,\\text{min}$.",
+    "uuni": "An electric oven uses the electrical energy ${{E}}\\,\\text{kWh}$ in the time ${{t}}\\,\\text{min}$.",
+    "kiuas": "A sauna's electric heater uses the electrical energy ${{E}}\\,\\text{kWh}$ in the time ${{t}}\\,\\text{min}$."
+   },
+   "kysymys": "Calculate the power in $\\text{kW}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\Delta E={{E}}\\,\\text{kWh}$, $\\Delta t={{t}}\\,\\text{min}$. Asked: the power $P$ in $\\text{kW}$.",
+    "**Principle.** Power tells how much energy is transferred or transformed per unit of time: power is the change of energy divided by the time.",
+    "**Formula.** $P=\\dfrac{\\Delta E}{\\Delta t}$",
+    "**Conversions.** The time is in minutes: $1\\,\\text{min}=\\dfrac{1}{60}\\,\\text{h}$, so $\\Delta t=\\dfrac{ {{t}} }{60}\\,\\text{h}$. The power then comes in $\\text{kWh/h}=\\text{kW}$.",
+    "**Substitution.** $P=\\dfrac{ {{E}}\\,\\text{kWh} }{ \\dfrac{ {{t}} }{60}\\,\\text{h} }$",
+    "**Answer.** $P={{a}}\\,\\text{kW}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $P\\,\\Delta t={{a}}\\,\\text{kW}\\cdot\\dfrac{ {{t}} }{60}\\,\\text{h}\\approx{{E}}\\,\\text{kWh}$."
+   ]
+  }
+ },
+ "virheet": {
+  "teho-w-tulo": "The product of energy and time is not power. Power is energy divided by time: $P=\\Delta E/\\Delta t$.",
+  "teho-w-kaanteinen": "The result is the reciprocal of power. Power is energy divided by time, not time divided by energy.",
+  "teho-kw-tulo": "The product of energy and time is not power. Power is energy divided by time: $P=\\Delta E/\\Delta t$.",
+  "teho-kw-kaanteinen": "The result is the reciprocal of power. Power is energy divided by time, not time divided by energy.",
+  "teho-kw-ei-kilo": "The result is in watts. With energy in kilojoules and time in seconds, the power comes directly in kilowatts: $1\\,\\text{kJ/s}=1\\,\\text{kW}$.",
+  "teho-min-ei-minuutteja": "The time is still in minutes. Convert it to seconds: $1\\,\\text{min}=60\\,\\text{s}$, so the denominator is $60\\,\\Delta t$.",
+  "teho-min-ei-kilo": "The energy is still in kilojoules. Convert it to joules: $1\\,\\text{kJ}=1000\\,\\text{J}$, so the numerator is $1000\\,\\Delta E$.",
+  "teho-min-60-vaarin": "The factor 60 went the wrong way. Minutes become seconds by multiplying the number by 60, and it belongs in the denominator: $P=\\Delta E/(60\\,\\Delta t)$.",
+  "teho-min-tulo": "The product of energy and time is not power. Power is energy divided by time: $P=\\Delta E/\\Delta t$.",
+  "teho-kwh-ei-minuutteja": "The time is still in minutes. Convert it to hours: $1\\,\\text{min}=\\dfrac{1}{60}\\,\\text{h}$, so the denominator is $\\dfrac{\\Delta t}{60}$.",
+  "teho-kwh-60-vaarin": "The factor 60 went the wrong way. Minutes become hours by dividing by 60: $\\Delta t=\\dfrac{ {{t}} }{60}\\,\\text{h}$, not by multiplying.",
+  "teho-kwh-tulo": "The product of energy and time is not power. Power is energy divided by time: $P=\\Delta E/\\Delta t$."
+ }
+}

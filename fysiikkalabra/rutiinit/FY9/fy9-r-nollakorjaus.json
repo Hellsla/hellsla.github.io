@@ -1,0 +1,431 @@
+{
+  "v": 1,
+  "id": "fy9-r-nollakorjaus",
+  "kurssi": "FY9",
+  "luvut": [
+    "fy9-mittaaminen"
+  ],
+  "taito": "nollakorjaus",
+  "siemen": 20261303,
+  "n": 300,
+  "varianttia": [
+    {
+      "id": "vaaka",
+      "tyyppi": "numero",
+      "paino": 1,
+      "muuttujat": {
+        "x": {
+          "yksikko": "g",
+          "sn": 3
+        },
+        "z": {
+          "yksikko": "g",
+          "sn": 2
+        }
+      },
+      "kontekstit": [
+        {
+          "id": "posti",
+          "alue": {
+            "x": [
+              "50.0",
+              "99.9"
+            ],
+            "z": [
+              "6.0",
+              "9.9"
+            ]
+          }
+        },
+        {
+          "id": "kemia",
+          "alue": {
+            "x": [
+              "20.0",
+              "59.9"
+            ],
+            "z": [
+              "3.0",
+              "5.9"
+            ]
+          }
+        },
+        {
+          "id": "keittio",
+          "alue": {
+            "x": [
+              "100",
+              "199"
+            ],
+            "z": [
+              "12",
+              "25"
+            ]
+          }
+        }
+      ],
+      "vastaus": {
+        "kaava": "x - z",
+        "yksikko": "g",
+        "sn": "x",
+        "tarkistus": "tavallinen"
+      },
+      "virheet": [
+        {
+          "id": "nolla-summa",
+          "kaava": "x + z"
+        },
+        {
+          "id": "nolla-ohitettu",
+          "kaava": "x"
+        }
+      ]
+    },
+    {
+      "id": "kello",
+      "tyyppi": "numero",
+      "paino": 1,
+      "muuttujat": {
+        "x": {
+          "yksikko": "s",
+          "sn": 3
+        },
+        "z": {
+          "yksikko": "s",
+          "sn": 2
+        }
+      },
+      "kontekstit": [
+        {
+          "id": "vaunu",
+          "alue": {
+            "x": [
+              "3.00",
+              "6.99"
+            ],
+            "z": [
+              "0.40",
+              "0.99"
+            ]
+          }
+        },
+        {
+          "id": "kuula",
+          "alue": {
+            "x": [
+              "4.00",
+              "8.99"
+            ],
+            "z": [
+              "0.50",
+              "0.99"
+            ]
+          }
+        },
+        {
+          "id": "kavelija",
+          "alue": {
+            "x": [
+              "10.0",
+              "19.9"
+            ],
+            "z": [
+              "1.2",
+              "2.5"
+            ]
+          }
+        }
+      ],
+      "vastaus": {
+        "kaava": "x - z",
+        "yksikko": "s",
+        "sn": "x",
+        "tarkistus": "tavallinen"
+      },
+      "virheet": [
+        {
+          "id": "nolla-summa",
+          "kaava": "x + z"
+        },
+        {
+          "id": "nolla-ohitettu",
+          "kaava": "x"
+        }
+      ]
+    },
+    {
+      "id": "viivain",
+      "tyyppi": "numero",
+      "paino": 1,
+      "muuttujat": {
+        "x": {
+          "yksikko": "mm",
+          "sn": 3
+        },
+        "z": {
+          "yksikko": "mm",
+          "sn": 2
+        }
+      },
+      "kontekstit": [
+        {
+          "id": "kyna",
+          "alue": {
+            "x": [
+              "30.0",
+              "69.9"
+            ],
+            "z": [
+              "5.0",
+              "9.9"
+            ]
+          }
+        },
+        {
+          "id": "ruuvi",
+          "alue": {
+            "x": [
+              "20.0",
+              "49.9"
+            ],
+            "z": [
+              "4.0",
+              "7.9"
+            ]
+          }
+        },
+        {
+          "id": "tikku",
+          "alue": {
+            "x": [
+              "60.0",
+              "99.9"
+            ],
+            "z": [
+              "8.0",
+              "9.9"
+            ]
+          }
+        }
+      ],
+      "vastaus": {
+        "kaava": "x - z",
+        "yksikko": "mm",
+        "sn": "x",
+        "tarkistus": "tavallinen"
+      },
+      "virheet": [
+        {
+          "id": "nolla-summa",
+          "kaava": "x + z"
+        },
+        {
+          "id": "nolla-ohitettu",
+          "kaava": "x"
+        }
+      ]
+    }
+  ],
+  "testit": [
+    {
+      "variantti": "vaaka",
+      "syote": {
+        "x": "80.0",
+        "z": "8.0"
+      },
+      "vastaus": "72.0"
+    },
+    {
+      "variantti": "vaaka",
+      "syote": {
+        "x": "50.0",
+        "z": "9.9"
+      },
+      "vastaus": "40.1"
+    },
+    {
+      "variantti": "vaaka",
+      "syote": {
+        "x": "99.9",
+        "z": "6.0"
+      },
+      "vastaus": "93.9"
+    },
+    {
+      "variantti": "vaaka",
+      "syote": {
+        "x": "86.4",
+        "z": "7.2"
+      },
+      "vastaus": "79.2"
+    },
+    {
+      "variantti": "vaaka",
+      "syote": {
+        "x": "73.5",
+        "z": "9.3"
+      },
+      "vastaus": "64.2"
+    },
+    {
+      "variantti": "vaaka",
+      "syote": {
+        "x": "20.0",
+        "z": "3.0"
+      },
+      "vastaus": "17.0"
+    },
+    {
+      "variantti": "vaaka",
+      "syote": {
+        "x": "59.9",
+        "z": "5.9"
+      },
+      "vastaus": "54.0"
+    },
+    {
+      "variantti": "vaaka",
+      "syote": {
+        "x": "150",
+        "z": "20"
+      },
+      "vastaus": "130"
+    },
+    {
+      "variantti": "vaaka",
+      "syote": {
+        "x": "199",
+        "z": "25"
+      },
+      "vastaus": "174"
+    },
+    {
+      "variantti": "kello",
+      "syote": {
+        "x": "5.00",
+        "z": "0.50"
+      },
+      "vastaus": "4.50"
+    },
+    {
+      "variantti": "kello",
+      "syote": {
+        "x": "3.00",
+        "z": "0.99"
+      },
+      "vastaus": "2.01"
+    },
+    {
+      "variantti": "kello",
+      "syote": {
+        "x": "6.99",
+        "z": "0.40"
+      },
+      "vastaus": "6.59"
+    },
+    {
+      "variantti": "kello",
+      "syote": {
+        "x": "4.37",
+        "z": "0.62"
+      },
+      "vastaus": "3.75"
+    },
+    {
+      "variantti": "kello",
+      "syote": {
+        "x": "6.40",
+        "z": "0.85"
+      },
+      "vastaus": "5.55"
+    },
+    {
+      "variantti": "kello",
+      "syote": {
+        "x": "8.99",
+        "z": "0.50"
+      },
+      "vastaus": "8.49"
+    },
+    {
+      "variantti": "kello",
+      "syote": {
+        "x": "15.0",
+        "z": "2.0"
+      },
+      "vastaus": "13.0"
+    },
+    {
+      "variantti": "kello",
+      "syote": {
+        "x": "19.9",
+        "z": "1.2"
+      },
+      "vastaus": "18.7"
+    },
+    {
+      "variantti": "viivain",
+      "syote": {
+        "x": "50.0",
+        "z": "6.0"
+      },
+      "vastaus": "44.0"
+    },
+    {
+      "variantti": "viivain",
+      "syote": {
+        "x": "30.0",
+        "z": "9.9"
+      },
+      "vastaus": "20.1"
+    },
+    {
+      "variantti": "viivain",
+      "syote": {
+        "x": "69.9",
+        "z": "5.0"
+      },
+      "vastaus": "64.9"
+    },
+    {
+      "variantti": "viivain",
+      "syote": {
+        "x": "47.3",
+        "z": "7.5"
+      },
+      "vastaus": "39.8"
+    },
+    {
+      "variantti": "viivain",
+      "syote": {
+        "x": "62.1",
+        "z": "8.4"
+      },
+      "vastaus": "53.7"
+    },
+    {
+      "variantti": "viivain",
+      "syote": {
+        "x": "20.0",
+        "z": "7.9"
+      },
+      "vastaus": "12.1"
+    },
+    {
+      "variantti": "viivain",
+      "syote": {
+        "x": "99.9",
+        "z": "8.0"
+      },
+      "vastaus": "91.9"
+    },
+    {
+      "variantti": "viivain",
+      "syote": {
+        "x": "35.0",
+        "z": "4.0"
+      },
+      "vastaus": "31.0"
+    }
+  ]
+}

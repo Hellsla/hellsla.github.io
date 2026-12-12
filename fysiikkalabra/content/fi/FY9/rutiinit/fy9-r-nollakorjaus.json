@@ -1,0 +1,61 @@
+{
+ "v": 1,
+ "nimi": "Nollakorjaus",
+ "variantit": {
+  "vaaka": {
+   "tilanne": {
+    "posti": "Postivaa'an lukema on tyhjänä ${{z}}\\,\\text{g}$ eli vaa'alla on nollavirhe. Kun kirje on vaa'alla, lukema on ${{x}}\\,\\text{g}$. Todellinen arvo on lukema miinus nollalukema: $m=x-z$.",
+    "kemia": "Pienen digitaalivaa'an lukema on tyhjänä ${{z}}\\,\\text{g}$ eli vaa'alla on nollavirhe. Kun näyte on vaa'alla, lukema on ${{x}}\\,\\text{g}$. Todellinen arvo on lukema miinus nollalukema: $m=x-z$.",
+    "keittio": "Keittiövaa'an lukema on tyhjänä ${{z}}\\,\\text{g}$ eli vaa'alla on nollavirhe. Kun jauhopussi on vaa'alla, lukema on ${{x}}\\,\\text{g}$. Todellinen arvo on lukema miinus nollalukema: $m=x-z$."
+   },
+   "kysymys": "Laske todellinen arvo yksikössä $\\text{g}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $x={{x}}\\,\\text{g}$, $z={{z}}\\,\\text{g}$. Kysytty: todellinen massa $m$ yksikössä $\\text{g}$.",
+    "**Periaate.** Mittari, joka näyttää nollatilassa nollasta poikkeavaa lukemaa, siirtää jokaista lukemaa saman verran. Nollalukema vähennetään lukemasta.",
+    "**Kaava.** $m=x-z$",
+    "**Muunnokset.** Ei tarvita: kumpikin lukema on yksikössä $\\text{g}$.",
+    "**Sijoitus.** $m={{x}}\\,\\text{g}-{{z}}\\,\\text{g}$",
+    "**Vastaus.** $m={{a}}\\,\\text{g}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Nollalukema on positiivinen, joten todellisen arvon pitää olla lukemaa pienempi: ${{a}}\\,\\text{g}<{{x}}\\,\\text{g}$ pitää paikkansa."
+   ]
+  },
+  "kello": {
+   "tilanne": {
+    "vaunu": "Sekuntikelloa ei ole nollattu: se näyttää ennen vaunun lähtöä ${{z}}\\,\\text{s}$. Kun vaunu saapuu maaliin, kello näyttää ${{x}}\\,\\text{s}$. Todellinen arvo on lukema miinus nollalukema: $t=x-z$.",
+    "kuula": "Sekuntikelloa ei ole nollattu: se näyttää ennen kuulan vierimistä ${{z}}\\,\\text{s}$. Kun kuula pysähtyy, kello näyttää ${{x}}\\,\\text{s}$. Todellinen arvo on lukema miinus nollalukema: $t=x-z$.",
+    "kavelija": "Sekuntikelloa ei ole nollattu: se näyttää ennen kävelijän lähtöä ${{z}}\\,\\text{s}$. Kun kävelijä saapuu maaliin, kello näyttää ${{x}}\\,\\text{s}$. Todellinen arvo on lukema miinus nollalukema: $t=x-z$."
+   },
+   "kysymys": "Laske todellinen arvo yksikössä $\\text{s}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $x={{x}}\\,\\text{s}$, $z={{z}}\\,\\text{s}$. Kysytty: todellinen kulunut aika $t$ yksikössä $\\text{s}$.",
+    "**Periaate.** Mittari, joka näyttää nollatilassa nollasta poikkeavaa lukemaa, siirtää jokaista lukemaa saman verran. Nollalukema vähennetään lukemasta.",
+    "**Kaava.** $t=x-z$",
+    "**Muunnokset.** Ei tarvita: kumpikin lukema on yksikössä $\\text{s}$.",
+    "**Sijoitus.** $t={{x}}\\,\\text{s}-{{z}}\\,\\text{s}$",
+    "**Vastaus.** $t={{a}}\\,\\text{s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Nollalukema on positiivinen, joten todellisen arvon pitää olla lukemaa pienempi: ${{a}}\\,\\text{s}<{{x}}\\,\\text{s}$ pitää paikkansa."
+   ]
+  },
+  "viivain": {
+   "tilanne": {
+    "kyna": "Viivaimen pää on kulunut, joten asteikko alkaa vasta lukemasta ${{z}}\\,\\text{mm}$. Lyijykynänpätkän alkupää on viivaimen päässä ja loppupää kohdassa ${{x}}\\,\\text{mm}$. Todellinen arvo on lukema miinus nollalukema: $\\ell=x-z$.",
+    "ruuvi": "Viivaimen pää on kulunut, joten asteikko alkaa vasta lukemasta ${{z}}\\,\\text{mm}$. Ruuvin alkupää on viivaimen päässä ja kanta kohdassa ${{x}}\\,\\text{mm}$. Todellinen arvo on lukema miinus nollalukema: $\\ell=x-z$.",
+    "tikku": "Viivaimen pää on kulunut, joten asteikko alkaa vasta lukemasta ${{z}}\\,\\text{mm}$. Askartelutikun alkupää on viivaimen päässä ja loppupää kohdassa ${{x}}\\,\\text{mm}$. Todellinen arvo on lukema miinus nollalukema: $\\ell=x-z$."
+   },
+   "kysymys": "Laske todellinen arvo yksikössä $\\text{mm}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $x={{x}}\\,\\text{mm}$, $z={{z}}\\,\\text{mm}$. Kysytty: kappaleen todellinen pituus $\\ell$ yksikössä $\\text{mm}$.",
+    "**Periaate.** Mittari, joka näyttää nollatilassa nollasta poikkeavaa lukemaa, siirtää jokaista lukemaa saman verran. Nollalukema vähennetään lukemasta.",
+    "**Kaava.** $\\ell=x-z$",
+    "**Muunnokset.** Ei tarvita: kumpikin lukema on yksikössä $\\text{mm}$.",
+    "**Sijoitus.** $\\ell={{x}}\\,\\text{mm}-{{z}}\\,\\text{mm}$",
+    "**Vastaus.** $\\ell={{a}}\\,\\text{mm}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Nollalukema on positiivinen, joten todellisen arvon pitää olla lukemaa pienempi: ${{a}}\\,\\text{mm}<{{x}}\\,\\text{mm}$ pitää paikkansa."
+   ]
+  }
+ },
+ "virheet": {
+  "nolla-summa": "Nollalukema lisättiin lukemaan. Nollalukema on mittarin virhe, joka on mukana jokaisessa lukemassa, joten se pitää vähentää, ei lisätä.",
+  "nolla-ohitettu": "Tulos on suoraan lukema. Mittari näytti nollalukeman jo ilman mitattavaa, joten se on mukana lukemassa ja pitää vähentää."
+ }
+}

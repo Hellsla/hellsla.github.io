@@ -1,0 +1,48 @@
+{
+ "v": 1,
+ "nimi": "Jousen energia",
+ "variantit": {
+  "jousi-m": {
+   "tilanne": {
+    "dynamometri": "Koulun dynamometrin jousen jousivakio on ${{k}}\\,\\text{N/m}$. Jousi venytetään ${{x}}\\,\\text{m}$ pitkäksi lepopituudestaan.",
+    "lelu": "Lelun jousen jousivakio on ${{k}}\\,\\text{N/m}$. Jousta puristetaan kokoon ${{x}}\\,\\text{m}$.",
+    "pallonheitin": "Pallonheittimen jousen jousivakio on ${{k}}\\,\\text{N/m}$. Jousi puristetaan ${{x}}\\,\\text{m}$ kokoon."
+   },
+   "kysymys": "Laske jousen energia yksikössä $\\text{J}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $k={{k}}\\,\\text{N/m}$, $x={{x}}\\,\\text{m}$. Kysytty: jousen energia $E_\\text{p}$ yksikössä $\\text{J}$.",
+    "**Periaate.** Puristetun tai venytetyn jousen jousienergia riippuu jousivakiosta ja puristuman tai venymän neliöstä.",
+    "**Kaava.** $E_\\text{p}=\\tfrac12kx^2$",
+    "**Muunnokset.** Ei tarvita: jousivakio on yksikössä $\\text{N/m}$ ja puristuma metreinä.",
+    "**Sijoitus.** $E_\\text{p}=\\tfrac12\\cdot{{k}}\\,\\text{N/m}\\cdot\\left({{x}}\\,\\text{m}\\right)^2$",
+    "**Vastaus.** $E_\\text{p}={{a}}\\,\\text{J}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $\\dfrac{2E_\\text{p}}{x^2}=\\dfrac{2\\cdot{{a}}\\,\\text{J}}{\\left({{x}}\\,\\text{m}\\right)^2}\\approx{{k}}\\,\\text{N/m}$."
+   ]
+  },
+  "jousi-cm": {
+   "tilanne": {
+    "kyna": "Kuulakärkikynän jousen jousivakio on ${{k}}\\,\\text{N/m}$. Jousi puristuu kokoon ${{x}}\\,\\text{cm}$.",
+    "dynamometri": "Koulun dynamometrin jousen jousivakio on ${{k}}\\,\\text{N/m}$. Jousi venytetään ${{x}}\\,\\text{cm}$ pitkäksi lepopituudestaan.",
+    "lelu": "Lelun jousen jousivakio on ${{k}}\\,\\text{N/m}$. Jousta puristetaan kokoon ${{x}}\\,\\text{cm}$."
+   },
+   "kysymys": "Laske jousen energia yksikössä $\\text{J}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $k={{k}}\\,\\text{N/m}$, $x={{x}}\\,\\text{cm}$. Kysytty: jousen energia $E_\\text{p}$ yksikössä $\\text{J}$.",
+    "**Periaate.** Puristetun tai venytetyn jousen jousienergia riippuu jousivakiosta ja puristuman tai venymän neliöstä.",
+    "**Kaava.** $E_\\text{p}=\\tfrac12kx^2$",
+    "**Muunnokset.** Puristuma on senttimetreinä, mutta jousivakiossa on metri: $1\\,\\text{cm}=0{,}01\\,\\text{m}$, joten $x={{x}}\\cdot0{,}01\\,\\text{m}$.",
+    "**Sijoitus.** $E_\\text{p}=\\tfrac12\\cdot{{k}}\\,\\text{N/m}\\cdot\\left({{x}}\\cdot0{,}01\\,\\text{m}\\right)^2$",
+    "**Vastaus.** $E_\\text{p}={{a}}\\,\\text{J}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $\\dfrac{2E_\\text{p}}{x^2}=\\dfrac{2\\cdot{{a}}\\,\\text{J}}{\\left({{x}}\\cdot0{,}01\\,\\text{m}\\right)^2}\\approx{{k}}\\,\\text{N/m}$."
+   ]
+  }
+ },
+ "virheet": {
+  "jousi-m-ei-nelio": "Puristumaa ei ole korotettu toiseen potenssiin. Jousen energiassa puristuma on neliössä: $E_\\text{p}=\\tfrac12kx^2$.",
+  "jousi-m-ei-puolta": "Kerroin $\\tfrac12$ puuttuu. Jousen energia on $E_\\text{p}=\\tfrac12kx^2$, ei $kx^2$.",
+  "jousi-cm-ei-muunnosta": "Puristuma on vielä senttimetreinä. Muunna se metreiksi: $1\\,\\text{cm}=0{,}01\\,\\text{m}$, ja sijoita vasta sitten.",
+  "jousi-cm-kerroin-10": "Muunnoskerroin on väärä. Yksi senttimetri on $0{,}01\\,\\text{m}$, ei $0{,}1\\,\\text{m}$.",
+  "jousi-cm-ei-nelio": "Puristumaa ei ole korotettu toiseen potenssiin. Jousen energiassa puristuma on neliössä: $E_\\text{p}=\\tfrac12kx^2$.",
+  "jousi-cm-ei-puolta": "Kerroin $\\tfrac12$ puuttuu. Jousen energia on $E_\\text{p}=\\tfrac12kx^2$, ei $kx^2$."
+ }
+}

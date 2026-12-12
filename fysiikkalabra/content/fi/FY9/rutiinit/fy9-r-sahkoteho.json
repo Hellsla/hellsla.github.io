@@ -1,0 +1,66 @@
+{
+ "v": 1,
+ "nimi": "Sähköteho",
+ "variantit": {
+  "teho": {
+   "tilanne": {
+    "vastus": "Opiskelija lämmittää vettä sähkövastuksella. Vastuksen jännite on ${{U}}\\,\\text{V}$ ja virta ${{I}}\\,\\text{A}$.",
+    "lamppu": "Lamppu palaa koekytkennässä. Lampun jännite on ${{U}}\\,\\text{V}$ ja virta ${{I}}\\,\\text{A}$.",
+    "moottori": "Pieni sähkömoottori nostaa kuormaa. Moottorin jännite on ${{U}}\\,\\text{V}$ ja virta ${{I}}\\,\\text{A}$."
+   },
+   "kysymys": "Laske laitteen sähköteho yksikössä $\\text{W}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $U={{U}}\\,\\text{V}$, $I={{I}}\\,\\text{A}$. Kysytty: sähköteho $P$ yksikössä $\\text{W}$.",
+    "**Periaate.** Sähköteho kertoo, kuinka paljon energiaa siirtyy laitteeseen sekunnissa. Se on jännitteen ja virran tulo: $1\\,\\text{V}\\cdot1\\,\\text{A}=1\\,\\text{W}$.",
+    "**Kaava.** $P=UI$",
+    "**Muunnokset.** Ei tarvita: jännite on voltteina ja virta ampeereina.",
+    "**Sijoitus.** $P={{U}}\\,\\text{V}\\cdot{{I}}\\,\\text{A}$",
+    "**Vastaus.** $P={{a}}\\,\\text{W}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $P/U\\approx{{I}}\\,\\text{A}$."
+   ]
+  },
+  "teho-mA": {
+   "tilanne": {
+    "polttimo": "Taskulampun polttimon jännite on ${{U}}\\,\\text{V}$ ja virta ${{I}}\\,\\text{mA}$.",
+    "moottori": "Leluauton pieni sähkömoottori toimii jännitteellä ${{U}}\\,\\text{V}$ ja ottaa virran ${{I}}\\,\\text{mA}$.",
+    "led": "Koekytkennän LED-valon jännite on ${{U}}\\,\\text{V}$ ja virta ${{I}}\\,\\text{mA}$."
+   },
+   "kysymys": "Laske laitteen sähköteho yksikössä $\\text{W}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $U={{U}}\\,\\text{V}$, $I={{I}}\\,\\text{mA}$. Kysytty: sähköteho $P$ yksikössä $\\text{W}$.",
+    "**Periaate.** Sähköteho on jännitteen ja virran tulo. Tulo $\\text{V}\\cdot\\text{A}$ antaa watteja vain, kun virta on ampeereina.",
+    "**Kaava.** $P=UI$",
+    "**Muunnokset.** Virta on milliampeereina, mutta kaava vaatii ampeerit: $1\\,\\text{mA}=0{,}001\\,\\text{A}$, joten $I={{I}}\\cdot0{,}001\\,\\text{A}$.",
+    "**Sijoitus.** $P={{U}}\\,\\text{V}\\cdot{{I}}\\cdot0{,}001\\,\\text{A}$",
+    "**Vastaus.** $P={{a}}\\,\\text{W}$. Annetuista arvoista jännitteessä on 2 merkitsevää numeroa, joten vastauksessa on 2.",
+    "**Järkevyys.** Tarkistus: virta on alle ampeerin, joten teho on pienempi kuin $U\\cdot1\\,\\text{A}={{U}}\\,\\text{W}$."
+   ]
+  },
+  "virta": {
+   "tilanne": {
+    "vastus": "Opiskelija lämmittää vettä sähkövastuksella. Vastuksen teho on ${{P}}\\,\\text{W}$ ja jännite ${{U}}\\,\\text{V}$.",
+    "polttimo": "Auton polttimon teho on ${{P}}\\,\\text{W}$ ja käyttöjännite ${{U}}\\,\\text{V}$.",
+    "moottori": "Pieni sähkömoottori ottaa tehon ${{P}}\\,\\text{W}$ jännitteellä ${{U}}\\,\\text{V}$."
+   },
+   "kysymys": "Laske laitteen läpi kulkeva virta yksikössä $\\text{A}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $P={{P}}\\,\\text{W}$, $U={{U}}\\,\\text{V}$. Kysytty: virta $I$ yksikössä $\\text{A}$.",
+    "**Periaate.** Sähköteho on jännitteen ja virran tulo. Kun teho ja jännite tunnetaan, virta saadaan ratkaisemalla kaava virralle.",
+    "**Kaava.** $P=UI\\ \\Rightarrow\\ I=\\dfrac{P}{U}$",
+    "**Muunnokset.** Ei tarvita: teho on watteina ja jännite voltteina.",
+    "**Sijoitus.** $I=\\dfrac{ {{P}}\\,\\text{W} }{ {{U}}\\,\\text{V} }$",
+    "**Vastaus.** $I={{a}}\\,\\text{A}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $UI\\approx{{P}}\\,\\text{W}$."
+   ]
+  }
+ },
+ "virheet": {
+  "teho-jaettu": "Jännite jaettuna virralla ei ole teho. Teho on jännitteen ja virran tulo: $P=UI$.",
+  "teho-summa": "Jännite ja virta ovat eri suureita, eikä niitä lasketa yhteen. Teho on niiden tulo: $P=UI$.",
+  "teho-mA-ei-muunnosta": "Virta on vielä milliampeereina. Muunna se ampeereiksi: $1\\,\\text{mA}=0{,}001\\,\\text{A}$.",
+  "teho-mA-jaettu-100": "Muunnoskerroin on väärä. Yksi milliampeeri on $0{,}001\\,\\text{A}$, ei $0{,}01\\,\\text{A}$.",
+  "teho-mA-kerrottu-1000": "Muunnos meni väärään suuntaan. Milliampeeri on ampeeria pienempi yksikkö, joten ampeereina luku on pienempi: $I={{I}}\\cdot0{,}001\\,\\text{A}$.",
+  "virta-tulo": "Teho ja jännite on kerrottu keskenään. Virta saadaan jakamalla teho jännitteellä: $I=P/U$.",
+  "virta-kaanteinen": "Tulos on virran käänteisluku. Jaa teho jännitteellä, älä jännitettä teholla: $I=P/U$."
+ }
+}

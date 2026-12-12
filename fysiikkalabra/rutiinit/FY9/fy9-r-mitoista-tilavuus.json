@@ -1,0 +1,393 @@
+{
+  "v": 1,
+  "id": "fy9-r-mitoista-tilavuus",
+  "kurssi": "FY9",
+  "luvut": [
+    "fy9-mittaaminen"
+  ],
+  "taito": "mitoista-laskeminen",
+  "siemen": 20261304,
+  "n": 300,
+  "varianttia": [
+    {
+      "id": "tilavuus",
+      "tyyppi": "numero",
+      "paino": 1,
+      "muuttujat": {
+        "l": {
+          "yksikko": "cm",
+          "sn": 3
+        },
+        "w": {
+          "yksikko": "cm",
+          "sn": 3
+        },
+        "h": {
+          "yksikko": "cm",
+          "sn": 3
+        }
+      },
+      "kontekstit": [
+        {
+          "id": "aski",
+          "alue": {
+            "l": [
+              "4.00",
+              "6.00"
+            ],
+            "w": [
+              "3.00",
+              "4.50"
+            ],
+            "h": [
+              "1.50",
+              "2.50"
+            ]
+          }
+        },
+        {
+          "id": "rasia",
+          "alue": {
+            "l": [
+              "12.0",
+              "18.0"
+            ],
+            "w": [
+              "8.00",
+              "12.0"
+            ],
+            "h": [
+              "2.00",
+              "4.00"
+            ]
+          }
+        },
+        {
+          "id": "puupala",
+          "alue": {
+            "l": [
+              "8.00",
+              "12.0"
+            ],
+            "w": [
+              "4.00",
+              "6.00"
+            ],
+            "h": [
+              "3.00",
+              "5.00"
+            ]
+          }
+        }
+      ],
+      "vastaus": {
+        "kaava": "l * w * h",
+        "yksikko": "cm^3",
+        "sn": [
+          "l",
+          "w",
+          "h"
+        ],
+        "tarkistus": "tavallinen"
+      },
+      "rajoitteet": [
+        "vastaus >= 10.0",
+        "vastaus < 1000"
+      ],
+      "virheet": [
+        {
+          "id": "tilavuus-summa",
+          "kaava": "l + w + h"
+        },
+        {
+          "id": "tilavuus-pohja",
+          "kaava": "l * w"
+        }
+      ]
+    },
+    {
+      "id": "ala",
+      "tyyppi": "numero",
+      "paino": 1,
+      "muuttujat": {
+        "l": {
+          "yksikko": "cm",
+          "sn": 3
+        },
+        "w": {
+          "yksikko": "cm",
+          "sn": 3
+        }
+      },
+      "kontekstit": [
+        {
+          "id": "paperi",
+          "alue": {
+            "l": [
+              "25.0",
+              "29.9"
+            ],
+            "w": [
+              "19.0",
+              "21.9"
+            ]
+          }
+        },
+        {
+          "id": "kortti",
+          "alue": {
+            "l": [
+              "8.00",
+              "9.00"
+            ],
+            "w": [
+              "5.00",
+              "6.00"
+            ]
+          }
+        },
+        {
+          "id": "levy",
+          "alue": {
+            "l": [
+              "30.0",
+              "39.9"
+            ],
+            "w": [
+              "15.0",
+              "24.9"
+            ]
+          }
+        }
+      ],
+      "vastaus": {
+        "kaava": "l * w",
+        "yksikko": "cm^2",
+        "sn": [
+          "l",
+          "w"
+        ],
+        "tarkistus": "tavallinen"
+      },
+      "rajoitteet": [
+        "vastaus < 1000"
+      ],
+      "virheet": [
+        {
+          "id": "ala-summa",
+          "kaava": "l + w"
+        },
+        {
+          "id": "ala-ymparys",
+          "kaava": "2 * (l + w)"
+        }
+      ]
+    }
+  ],
+  "testit": [
+    {
+      "variantti": "tilavuus",
+      "syote": {
+        "l": "5.00",
+        "w": "4.00",
+        "h": "2.00"
+      },
+      "vastaus": "40.0"
+    },
+    {
+      "variantti": "tilavuus",
+      "syote": {
+        "l": "4.00",
+        "w": "3.00",
+        "h": "1.50"
+      },
+      "vastaus": "18.0"
+    },
+    {
+      "variantti": "tilavuus",
+      "syote": {
+        "l": "6.00",
+        "w": "4.50",
+        "h": "2.50"
+      },
+      "vastaus": "67.5"
+    },
+    {
+      "variantti": "tilavuus",
+      "syote": {
+        "l": "5.20",
+        "w": "3.30",
+        "h": "1.70"
+      },
+      "vastaus": "29.2"
+    },
+    {
+      "variantti": "tilavuus",
+      "syote": {
+        "l": "15.0",
+        "w": "10.0",
+        "h": "3.00"
+      },
+      "vastaus": "450"
+    },
+    {
+      "variantti": "tilavuus",
+      "syote": {
+        "l": "12.0",
+        "w": "8.00",
+        "h": "2.00"
+      },
+      "vastaus": "192"
+    },
+    {
+      "variantti": "tilavuus",
+      "syote": {
+        "l": "18.0",
+        "w": "12.0",
+        "h": "4.00"
+      },
+      "vastaus": "864"
+    },
+    {
+      "variantti": "tilavuus",
+      "syote": {
+        "l": "14.5",
+        "w": "9.20",
+        "h": "2.80"
+      },
+      "vastaus": "374"
+    },
+    {
+      "variantti": "tilavuus",
+      "syote": {
+        "l": "10.0",
+        "w": "5.00",
+        "h": "4.00"
+      },
+      "vastaus": "200"
+    },
+    {
+      "variantti": "tilavuus",
+      "syote": {
+        "l": "8.00",
+        "w": "4.00",
+        "h": "3.00"
+      },
+      "vastaus": "96.0"
+    },
+    {
+      "variantti": "tilavuus",
+      "syote": {
+        "l": "12.0",
+        "w": "6.00",
+        "h": "5.00"
+      },
+      "vastaus": "360"
+    },
+    {
+      "variantti": "tilavuus",
+      "syote": {
+        "l": "9.40",
+        "w": "5.30",
+        "h": "3.70"
+      },
+      "vastaus": "184"
+    },
+    {
+      "variantti": "ala",
+      "syote": {
+        "l": "29.7",
+        "w": "21.0"
+      },
+      "vastaus": "624"
+    },
+    {
+      "variantti": "ala",
+      "syote": {
+        "l": "25.0",
+        "w": "19.0"
+      },
+      "vastaus": "475"
+    },
+    {
+      "variantti": "ala",
+      "syote": {
+        "l": "29.9",
+        "w": "21.9"
+      },
+      "vastaus": "655"
+    },
+    {
+      "variantti": "ala",
+      "syote": {
+        "l": "27.3",
+        "w": "20.4"
+      },
+      "vastaus": "557"
+    },
+    {
+      "variantti": "ala",
+      "syote": {
+        "l": "8.50",
+        "w": "5.40"
+      },
+      "vastaus": "45.9"
+    },
+    {
+      "variantti": "ala",
+      "syote": {
+        "l": "8.00",
+        "w": "5.00"
+      },
+      "vastaus": "40.0"
+    },
+    {
+      "variantti": "ala",
+      "syote": {
+        "l": "9.00",
+        "w": "6.00"
+      },
+      "vastaus": "54.0"
+    },
+    {
+      "variantti": "ala",
+      "syote": {
+        "l": "8.60",
+        "w": "5.30"
+      },
+      "vastaus": "45.6"
+    },
+    {
+      "variantti": "ala",
+      "syote": {
+        "l": "35.0",
+        "w": "20.0"
+      },
+      "vastaus": "700"
+    },
+    {
+      "variantti": "ala",
+      "syote": {
+        "l": "30.0",
+        "w": "15.0"
+      },
+      "vastaus": "450"
+    },
+    {
+      "variantti": "ala",
+      "syote": {
+        "l": "39.9",
+        "w": "24.9"
+      },
+      "vastaus": "994"
+    },
+    {
+      "variantti": "ala",
+      "syote": {
+        "l": "33.4",
+        "w": "17.6"
+      },
+      "vastaus": "588"
+    }
+  ]
+}

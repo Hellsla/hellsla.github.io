@@ -1,0 +1,85 @@
+{
+ "v": 1,
+ "nimi": "Uncertainty of a difference",
+ "variantit": {
+  "pituus-mm": {
+   "tilanne": {
+    "jousi": "A student measures the length of a spring with a ruler before loading and while loaded. The first reading is $x_1={{x1}}\\,\\text{mm}$ and the second $x_2={{x2}}\\,\\text{mm}$. The uncertainty of each reading is $u={{u}}\\,\\text{mm}$.",
+    "tanko": "A ruler is placed beside a metal rod. The reading at one end of the rod is $x_1={{x1}}\\,\\text{mm}$ and at the other end $x_2={{x2}}\\,\\text{mm}$. The uncertainty of each reading is $u={{u}}\\,\\text{mm}$.",
+    "kuminauha": "A student measures the length of a rubber band with a ruler, relaxed and stretched. The readings are $x_1={{x1}}\\,\\text{mm}$ and $x_2={{x2}}\\,\\text{mm}$. The uncertainty of each reading is $u={{u}}\\,\\text{mm}$."
+   },
+   "kysymys": "Calculate the uncertainty $u(\\Delta x)$ of the difference $\\Delta x=x_2-x_1$ in $\\text{mm}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: readings $x_1={{x1}}\\,\\text{mm}$ and $x_2={{x2}}\\,\\text{mm}$, the uncertainty of each reading $u={{u}}\\,\\text{mm}$. Asked: the uncertainty $u(\\Delta x)$ of the difference $\\Delta x=x_2-x_1$ in $\\text{mm}$.",
+    "**Principle.** When two readings are subtracted, the uncertainty of each affects the difference. In the worst case the errors are opposite, so the uncertainties add up. The value of the difference does not affect its uncertainty.",
+    "**Formula.** $u(\\Delta x)=u_1+u_2$, and since $u_1=u_2=u$, $u(\\Delta x)=u+u$.",
+    "**Conversions.** None needed: all values are in $\\text{mm}$.",
+    "**Substitution.** $u(\\Delta x)={{u}}\\,\\text{mm}+{{u}}\\,\\text{mm}$",
+    "**Answer.** $u(\\Delta x)={{a}}\\,\\text{mm}$. The given uncertainties have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The uncertainty of the difference is larger than that of one reading: ${{a}}\\,\\text{mm}>{{u}}\\,\\text{mm}$."
+   ]
+  },
+  "pituus-cm": {
+   "tilanne": {
+    "rata": "A student reads the positions of a cart on a track from a measuring tape: at the start $x_1={{x1}}\\,\\text{cm}$ and at the end $x_2={{x2}}\\,\\text{cm}$. The uncertainty of each reading is $u={{u}}\\,\\text{cm}$.",
+    "heiluri": "The length of a pendulum is measured with a ruler. The reading at the suspension point is $x_1={{x1}}\\,\\text{cm}$ and at the centre of the ball $x_2={{x2}}\\,\\text{cm}$. The uncertainty of each reading is $u={{u}}\\,\\text{cm}$.",
+    "pomppu": "The bounce height of a ball is read from a measuring stick on a wall: the lower edge of the ball reads $x_1={{x1}}\\,\\text{cm}$ at the start and $x_2={{x2}}\\,\\text{cm}$ at the top. The uncertainty of each reading is $u={{u}}\\,\\text{cm}$."
+   },
+   "kysymys": "Calculate the uncertainty $u(\\Delta x)$ of the difference $\\Delta x=x_2-x_1$ in $\\text{cm}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: readings $x_1={{x1}}\\,\\text{cm}$ and $x_2={{x2}}\\,\\text{cm}$, the uncertainty of each reading $u={{u}}\\,\\text{cm}$. Asked: the uncertainty $u(\\Delta x)$ of the difference $\\Delta x=x_2-x_1$ in $\\text{cm}$.",
+    "**Principle.** When two readings are subtracted, the uncertainty of each affects the difference. In the worst case the errors are opposite, so the uncertainties add up. The value of the difference does not affect its uncertainty.",
+    "**Formula.** $u(\\Delta x)=u_1+u_2$, and since $u_1=u_2=u$, $u(\\Delta x)=u+u$.",
+    "**Conversions.** None needed: all values are in $\\text{cm}$.",
+    "**Substitution.** $u(\\Delta x)={{u}}\\,\\text{cm}+{{u}}\\,\\text{cm}$",
+    "**Answer.** $u(\\Delta x)={{a}}\\,\\text{cm}$. The given uncertainties have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The uncertainty of the difference is larger than that of one reading: ${{a}}\\,\\text{cm}>{{u}}\\,\\text{cm}$."
+   ]
+  },
+  "massa": {
+   "tilanne": {
+    "keittio": "Water evaporates from a dish. A kitchen scale shows the mass of the dish and water as $m_1={{m1}}\\,\\text{g}$ at the start and $m_2={{m2}}\\,\\text{g}$ later. The uncertainty of each reading is $u={{u}}\\,\\text{g}$.",
+    "koulu": "A wet sand sample dries. A school balance shows the mass of the sample as $m_1={{m1}}\\,\\text{g}$ before drying and $m_2={{m2}}\\,\\text{g}$ after. The uncertainty of each reading is $u={{u}}\\,\\text{g}$.",
+    "tarkka": "A small plant sample dries. A precision balance shows the mass of the sample as $m_1={{m1}}\\,\\text{g}$ before drying and $m_2={{m2}}\\,\\text{g}$ after. The uncertainty of each reading is $u={{u}}\\,\\text{g}$."
+   },
+   "kysymys": "Calculate the uncertainty $u(\\Delta m)$ of the difference $\\Delta m=m_1-m_2$ in $\\text{g}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: readings $m_1={{m1}}\\,\\text{g}$ and $m_2={{m2}}\\,\\text{g}$, the uncertainty of each reading $u={{u}}\\,\\text{g}$. Asked: the uncertainty $u(\\Delta m)$ of the difference $\\Delta m=m_1-m_2$ in $\\text{g}$.",
+    "**Principle.** When two readings are subtracted, the uncertainty of each affects the difference. In the worst case the errors are opposite, so the uncertainties add up. The value of the difference does not affect its uncertainty.",
+    "**Formula.** $u(\\Delta m)=u_1+u_2$, and since $u_1=u_2=u$, $u(\\Delta m)=u+u$.",
+    "**Conversions.** None needed: all values are in $\\text{g}$.",
+    "**Substitution.** $u(\\Delta m)={{u}}\\,\\text{g}+{{u}}\\,\\text{g}$",
+    "**Answer.** $u(\\Delta m)={{a}}\\,\\text{g}$. The given uncertainties have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The uncertainty of the difference is larger than that of one reading: ${{a}}\\,\\text{g}>{{u}}\\,\\text{g}$."
+   ]
+  },
+  "aika": {
+   "tilanne": {
+    "video": "A student reads two instants from a video: the start of a cart $t_1={{t1}}\\,\\text{s}$ and its finish $t_2={{t2}}\\,\\text{s}$. The uncertainty of the start is $u_1={{u1}}\\,\\text{s}$ and of the finish $u_2={{u2}}\\,\\text{s}$.",
+    "kasikello": "A student notes the start and end of an experiment from a wall clock by hand: start $t_1={{t1}}\\,\\text{s}$ and end $t_2={{t2}}\\,\\text{s}$. The uncertainty of the start is $u_1={{u1}}\\,\\text{s}$ and of the end $u_2={{u2}}\\,\\text{s}$.",
+    "kytkin": "A data logger records the instant a switch opens, $t_1={{t1}}\\,\\text{s}$, and the instant it closes, $t_2={{t2}}\\,\\text{s}$. The uncertainty of opening is $u_1={{u1}}\\,\\text{s}$ and of closing $u_2={{u2}}\\,\\text{s}$."
+   },
+   "kysymys": "Calculate the uncertainty $u(\\Delta t)$ of the difference $\\Delta t=t_2-t_1$ in $\\text{s}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: readings $t_1={{t1}}\\,\\text{s}$ and $t_2={{t2}}\\,\\text{s}$, uncertainties $u_1={{u1}}\\,\\text{s}$ and $u_2={{u2}}\\,\\text{s}$. Asked: the uncertainty $u(\\Delta t)$ of the difference $\\Delta t=t_2-t_1$ in $\\text{s}$.",
+    "**Principle.** When two readings are subtracted, the uncertainty of each affects the difference. In the worst case the errors are opposite, so the uncertainties add up. The value of the difference does not affect its uncertainty.",
+    "**Formula.** $u(\\Delta t)=u_1+u_2$",
+    "**Conversions.** None needed: all values are in $\\text{s}$.",
+    "**Substitution.** $u(\\Delta t)={{u1}}\\,\\text{s}+{{u2}}\\,\\text{s}$",
+    "**Answer.** $u(\\Delta t)={{a}}\\,\\text{s}$. The given uncertainties have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The uncertainty of the difference is larger than either single uncertainty: ${{a}}\\,\\text{s}$ is more than ${{u1}}\\,\\text{s}$ and ${{u2}}\\,\\text{s}$."
+   ]
+  }
+ },
+ "virheet": {
+  "pituus-mm-yksi": "The result is the uncertainty of one reading only. The uncertainty of each reading affects the difference, so they are added: $u(\\Delta x)=u_1+u_2$.",
+  "pituus-mm-erotus": "The result is the difference of the readings, not its uncertainty. The uncertainty tells how precisely the difference is known, and it comes from the uncertainties of the readings: $u(\\Delta x)=u_1+u_2$.",
+  "pituus-cm-yksi": "The result is the uncertainty of one reading only. The uncertainty of each reading affects the difference, so they are added: $u(\\Delta x)=u_1+u_2$.",
+  "pituus-cm-erotus": "The result is the difference of the readings, not its uncertainty. The uncertainty tells how precisely the difference is known, and it comes from the uncertainties of the readings: $u(\\Delta x)=u_1+u_2$.",
+  "massa-yksi": "The result is the uncertainty of one reading only. The uncertainty of each reading affects the difference, so they are added: $u(\\Delta m)=u_1+u_2$.",
+  "massa-erotus": "The result is the difference of the readings, not its uncertainty. The uncertainty tells how precisely the difference is known, and it comes from the uncertainties of the readings: $u(\\Delta m)=u_1+u_2$.",
+  "aika-vain-u1": "The result is the uncertainty of the first reading only. The uncertainty of the second reading affects the difference too, so they are added: $u(\\Delta t)=u_1+u_2$.",
+  "aika-vain-u2": "The result is the uncertainty of the second reading only. The uncertainty of the first reading affects the difference too, so they are added: $u(\\Delta t)=u_1+u_2$.",
+  "aika-erotus": "The result is the difference of the readings, not its uncertainty. The uncertainty tells how precisely the difference is known, and it comes from the uncertainties of the readings: $u(\\Delta t)=u_1+u_2$."
+ }
+}

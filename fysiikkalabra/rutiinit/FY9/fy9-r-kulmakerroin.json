@@ -1,0 +1,774 @@
+{
+  "v": 1,
+  "id": "fy9-r-kulmakerroin",
+  "kurssi": "FY9",
+  "luvut": [
+    "fy9-mittaaminen"
+  ],
+  "taito": "kulmakerroin",
+  "siemen": 20261302,
+  "n": 300,
+  "varianttia": [
+    {
+      "id": "nopeus",
+      "tyyppi": "numero",
+      "paino": 1,
+      "muuttujat": {
+        "t1": {
+          "yksikko": "s",
+          "sn": 3
+        },
+        "s1": {
+          "yksikko": "m",
+          "sn": 3
+        },
+        "t2": {
+          "yksikko": "s",
+          "sn": 3
+        },
+        "s2": {
+          "yksikko": "m",
+          "sn": 3
+        }
+      },
+      "kontekstit": [
+        {
+          "id": "kavelija",
+          "alue": {
+            "t1": [
+              "2.00",
+              "3.00"
+            ],
+            "s1": [
+              "3.00",
+              "5.00"
+            ],
+            "t2": [
+              "10.0",
+              "12.0"
+            ],
+            "s2": [
+              "14.0",
+              "17.0"
+            ]
+          }
+        },
+        {
+          "id": "juoksija",
+          "alue": {
+            "t1": [
+              "2.00",
+              "3.00"
+            ],
+            "s1": [
+              "5.00",
+              "8.00"
+            ],
+            "t2": [
+              "10.0",
+              "12.0"
+            ],
+            "s2": [
+              "30.0",
+              "40.0"
+            ]
+          }
+        },
+        {
+          "id": "pyorailija",
+          "alue": {
+            "t1": [
+              "2.00",
+              "3.00"
+            ],
+            "s1": [
+              "10.0",
+              "15.0"
+            ],
+            "t2": [
+              "10.0",
+              "12.0"
+            ],
+            "s2": [
+              "60.0",
+              "75.0"
+            ]
+          }
+        }
+      ],
+      "vastaus": {
+        "kaava": "(s2 - s1) / (t2 - t1)",
+        "yksikko": "m/s",
+        "sn": [
+          "t1",
+          "s1",
+          "t2",
+          "s2"
+        ],
+        "tarkistus": "tavallinen"
+      },
+      "virheet": [
+        {
+          "id": "nopeus-kaanteinen",
+          "kaava": "(t2 - t1) / (s2 - s1)"
+        },
+        {
+          "id": "nopeus-origo",
+          "kaava": "s2 / t2"
+        },
+        {
+          "id": "nopeus-vain-x2",
+          "kaava": "(s2 - s1) / t2"
+        }
+      ]
+    },
+    {
+      "id": "jousi",
+      "tyyppi": "numero",
+      "paino": 1,
+      "muuttujat": {
+        "x1": {
+          "yksikko": "m",
+          "sn": 3
+        },
+        "f1": {
+          "yksikko": "N",
+          "sn": 3
+        },
+        "x2": {
+          "yksikko": "m",
+          "sn": 3
+        },
+        "f2": {
+          "yksikko": "N",
+          "sn": 3
+        }
+      },
+      "kontekstit": [
+        {
+          "id": "pehmea",
+          "alue": {
+            "x1": [
+              "0.0300",
+              "0.0400"
+            ],
+            "f1": [
+              "0.500",
+              "1.00"
+            ],
+            "x2": [
+              "0.100",
+              "0.120"
+            ],
+            "f2": [
+              "3.00",
+              "3.50"
+            ]
+          }
+        },
+        {
+          "id": "keski",
+          "alue": {
+            "x1": [
+              "0.0200",
+              "0.0300"
+            ],
+            "f1": [
+              "1.50",
+              "2.00"
+            ],
+            "x2": [
+              "0.0600",
+              "0.0700"
+            ],
+            "f2": [
+              "4.00",
+              "5.00"
+            ]
+          }
+        },
+        {
+          "id": "jaykka",
+          "alue": {
+            "x1": [
+              "0.0150",
+              "0.0200"
+            ],
+            "f1": [
+              "1.00",
+              "2.00"
+            ],
+            "x2": [
+              "0.0500",
+              "0.0600"
+            ],
+            "f2": [
+              "7.00",
+              "8.00"
+            ]
+          }
+        }
+      ],
+      "vastaus": {
+        "kaava": "(f2 - f1) / (x2 - x1)",
+        "yksikko": "N/m",
+        "sn": [
+          "x1",
+          "f1",
+          "x2",
+          "f2"
+        ],
+        "tarkistus": "tavallinen"
+      },
+      "virheet": [
+        {
+          "id": "jousi-kaanteinen",
+          "kaava": "(x2 - x1) / (f2 - f1)"
+        },
+        {
+          "id": "jousi-origo",
+          "kaava": "f2 / x2"
+        },
+        {
+          "id": "jousi-vain-x2",
+          "kaava": "(f2 - f1) / x2"
+        }
+      ]
+    },
+    {
+      "id": "lampotila",
+      "tyyppi": "numero",
+      "paino": 1,
+      "muuttujat": {
+        "t1": {
+          "yksikko": "min",
+          "sn": 3
+        },
+        "tl1": {
+          "yksikko": "K",
+          "sn": 3
+        },
+        "t2": {
+          "yksikko": "min",
+          "sn": 3
+        },
+        "tl2": {
+          "yksikko": "K",
+          "sn": 3
+        }
+      },
+      "kontekstit": [
+        {
+          "id": "kattila",
+          "alue": {
+            "t1": [
+              "1.00",
+              "2.00"
+            ],
+            "tl1": [
+              "291",
+              "296"
+            ],
+            "t2": [
+              "8.00",
+              "9.00"
+            ],
+            "tl2": [
+              "335",
+              "345"
+            ]
+          }
+        },
+        {
+          "id": "neste",
+          "alue": {
+            "t1": [
+              "1.00",
+              "2.00"
+            ],
+            "tl1": [
+              "293",
+              "296"
+            ],
+            "t2": [
+              "8.00",
+              "10.0"
+            ],
+            "tl2": [
+              "313",
+              "323"
+            ]
+          }
+        },
+        {
+          "id": "huone",
+          "alue": {
+            "t1": [
+              "10.0",
+              "20.0"
+            ],
+            "tl1": [
+              "291",
+              "293"
+            ],
+            "t2": [
+              "50.0",
+              "60.0"
+            ],
+            "tl2": [
+              "296",
+              "299"
+            ]
+          }
+        }
+      ],
+      "vastaus": {
+        "kaava": "(tl2 - tl1) / (t2 - t1)",
+        "yksikko": "K/min",
+        "sn": [
+          "t1",
+          "tl1",
+          "t2",
+          "tl2"
+        ],
+        "tarkistus": "tavallinen"
+      },
+      "virheet": [
+        {
+          "id": "lampotila-kaanteinen",
+          "kaava": "(t2 - t1) / (tl2 - tl1)"
+        },
+        {
+          "id": "lampotila-origo",
+          "kaava": "tl2 / t2"
+        },
+        {
+          "id": "lampotila-vain-x2",
+          "kaava": "(tl2 - tl1) / t2"
+        }
+      ]
+    }
+  ],
+  "testit": [
+    {
+      "variantti": "nopeus",
+      "syote": {
+        "t1": "2.00",
+        "s1": "4.00",
+        "t2": "10.0",
+        "s2": "16.0"
+      },
+      "vastaus": "1.50"
+    },
+    {
+      "variantti": "nopeus",
+      "syote": {
+        "t1": "2.00",
+        "s1": "5.00",
+        "t2": "10.0",
+        "s2": "15.0"
+      },
+      "vastaus": "1.25"
+    },
+    {
+      "variantti": "nopeus",
+      "syote": {
+        "t1": "3.00",
+        "s1": "5.00",
+        "t2": "10.0",
+        "s2": "14.0"
+      },
+      "vastaus": "1.29"
+    },
+    {
+      "variantti": "nopeus",
+      "syote": {
+        "t1": "3.00",
+        "s1": "3.00",
+        "t2": "10.0",
+        "s2": "17.0"
+      },
+      "vastaus": "2.00"
+    },
+    {
+      "variantti": "nopeus",
+      "syote": {
+        "t1": "2.00",
+        "s1": "8.00",
+        "t2": "10.0",
+        "s2": "30.0"
+      },
+      "vastaus": "2.75"
+    },
+    {
+      "variantti": "nopeus",
+      "syote": {
+        "t1": "3.00",
+        "s1": "5.00",
+        "t2": "10.0",
+        "s2": "30.0"
+      },
+      "vastaus": "3.57"
+    },
+    {
+      "variantti": "nopeus",
+      "syote": {
+        "t1": "3.00",
+        "s1": "8.00",
+        "t2": "10.0",
+        "s2": "40.0"
+      },
+      "vastaus": "4.57"
+    },
+    {
+      "variantti": "nopeus",
+      "syote": {
+        "t1": "2.00",
+        "s1": "10.0",
+        "t2": "10.0",
+        "s2": "74.0"
+      },
+      "vastaus": "8.00"
+    },
+    {
+      "variantti": "nopeus",
+      "syote": {
+        "t1": "2.50",
+        "s1": "11.0",
+        "t2": "11.0",
+        "s2": "68.0"
+      },
+      "vastaus": "6.71"
+    },
+    {
+      "variantti": "nopeus",
+      "syote": {
+        "t1": "3.00",
+        "s1": "10.0",
+        "t2": "10.0",
+        "s2": "60.0"
+      },
+      "vastaus": "7.14"
+    },
+    {
+      "variantti": "nopeus",
+      "syote": {
+        "t1": "3.00",
+        "s1": "10.0",
+        "t2": "12.0",
+        "s2": "60.0"
+      },
+      "vastaus": "5.56"
+    },
+    {
+      "variantti": "jousi",
+      "syote": {
+        "x1": "0.0400",
+        "f1": "0.500",
+        "x2": "0.100",
+        "f2": "3.00"
+      },
+      "vastaus": "41.7"
+    },
+    {
+      "variantti": "jousi",
+      "syote": {
+        "x1": "0.0300",
+        "f1": "0.500",
+        "x2": "0.100",
+        "f2": "3.50"
+      },
+      "vastaus": "42.9"
+    },
+    {
+      "variantti": "jousi",
+      "syote": {
+        "x1": "0.0300",
+        "f1": "1.00",
+        "x2": "0.120",
+        "f2": "3.00"
+      },
+      "vastaus": "22.2"
+    },
+    {
+      "variantti": "jousi",
+      "syote": {
+        "x1": "0.0350",
+        "f1": "0.800",
+        "x2": "0.110",
+        "f2": "3.20"
+      },
+      "vastaus": "32.0"
+    },
+    {
+      "variantti": "jousi",
+      "syote": {
+        "x1": "0.0400",
+        "f1": "0.600",
+        "x2": "0.100",
+        "f2": "3.40"
+      },
+      "vastaus": "46.7"
+    },
+    {
+      "variantti": "jousi",
+      "syote": {
+        "x1": "0.0300",
+        "f1": "0.500",
+        "x2": "0.120",
+        "f2": "3.50"
+      },
+      "vastaus": "33.3"
+    },
+    {
+      "variantti": "jousi",
+      "syote": {
+        "x1": "0.0200",
+        "f1": "2.00",
+        "x2": "0.0500",
+        "f2": "7.00"
+      },
+      "vastaus": "167"
+    },
+    {
+      "variantti": "jousi",
+      "syote": {
+        "x1": "0.0150",
+        "f1": "1.00",
+        "x2": "0.0600",
+        "f2": "8.00"
+      },
+      "vastaus": "156"
+    },
+    {
+      "variantti": "jousi",
+      "syote": {
+        "x1": "0.0200",
+        "f1": "1.00",
+        "x2": "0.0500",
+        "f2": "8.00"
+      },
+      "vastaus": "233"
+    },
+    {
+      "variantti": "jousi",
+      "syote": {
+        "x1": "0.0150",
+        "f1": "2.00",
+        "x2": "0.0600",
+        "f2": "7.00"
+      },
+      "vastaus": "111"
+    },
+    {
+      "variantti": "jousi",
+      "syote": {
+        "x1": "0.0200",
+        "f1": "1.50",
+        "x2": "0.0600",
+        "f2": "4.00"
+      },
+      "vastaus": "62.5"
+    },
+    {
+      "variantti": "jousi",
+      "syote": {
+        "x1": "0.0300",
+        "f1": "1.50",
+        "x2": "0.0700",
+        "f2": "5.00"
+      },
+      "vastaus": "87.5"
+    },
+    {
+      "variantti": "jousi",
+      "syote": {
+        "x1": "0.0200",
+        "f1": "2.00",
+        "x2": "0.0700",
+        "f2": "5.00"
+      },
+      "vastaus": "60.0"
+    },
+    {
+      "variantti": "jousi",
+      "syote": {
+        "x1": "0.0200",
+        "f1": "2.00",
+        "x2": "0.0700",
+        "f2": "4.00"
+      },
+      "vastaus": "40.0"
+    },
+    {
+      "variantti": "jousi",
+      "syote": {
+        "x1": "0.0300",
+        "f1": "1.50",
+        "x2": "0.0600",
+        "f2": "5.00"
+      },
+      "vastaus": "117"
+    },
+    {
+      "variantti": "lampotila",
+      "syote": {
+        "t1": "1.00",
+        "tl1": "293",
+        "t2": "9.00",
+        "tl2": "345"
+      },
+      "vastaus": "6.50"
+    },
+    {
+      "variantti": "lampotila",
+      "syote": {
+        "t1": "2.00",
+        "tl1": "296",
+        "t2": "8.00",
+        "tl2": "336"
+      },
+      "vastaus": "6.67"
+    },
+    {
+      "variantti": "lampotila",
+      "syote": {
+        "t1": "1.00",
+        "tl1": "296",
+        "t2": "9.00",
+        "tl2": "336"
+      },
+      "vastaus": "5.00"
+    },
+    {
+      "variantti": "lampotila",
+      "syote": {
+        "t1": "2.00",
+        "tl1": "291",
+        "t2": "8.00",
+        "tl2": "345"
+      },
+      "vastaus": "9.00"
+    },
+    {
+      "variantti": "lampotila",
+      "syote": {
+        "t1": "1.50",
+        "tl1": "294",
+        "t2": "8.50",
+        "tl2": "340"
+      },
+      "vastaus": "6.57"
+    },
+    {
+      "variantti": "lampotila",
+      "syote": {
+        "t1": "10.0",
+        "tl1": "292",
+        "t2": "50.0",
+        "tl2": "296"
+      },
+      "vastaus": "0.100"
+    },
+    {
+      "variantti": "lampotila",
+      "syote": {
+        "t1": "20.0",
+        "tl1": "291",
+        "t2": "50.0",
+        "tl2": "299"
+      },
+      "vastaus": "0.267"
+    },
+    {
+      "variantti": "lampotila",
+      "syote": {
+        "t1": "10.0",
+        "tl1": "293",
+        "t2": "60.0",
+        "tl2": "296"
+      },
+      "vastaus": "0.0600"
+    },
+    {
+      "variantti": "lampotila",
+      "syote": {
+        "t1": "15.0",
+        "tl1": "292",
+        "t2": "55.0",
+        "tl2": "298"
+      },
+      "vastaus": "0.150"
+    },
+    {
+      "variantti": "lampotila",
+      "syote": {
+        "t1": "12.0",
+        "tl1": "291",
+        "t2": "57.0",
+        "tl2": "297"
+      },
+      "vastaus": "0.133"
+    },
+    {
+      "variantti": "lampotila",
+      "syote": {
+        "t1": "1.00",
+        "tl1": "293",
+        "t2": "9.00",
+        "tl2": "313"
+      },
+      "vastaus": "2.50"
+    },
+    {
+      "variantti": "lampotila",
+      "syote": {
+        "t1": "2.00",
+        "tl1": "296",
+        "t2": "8.00",
+        "tl2": "323"
+      },
+      "vastaus": "4.50"
+    },
+    {
+      "variantti": "lampotila",
+      "syote": {
+        "t1": "1.00",
+        "tl1": "296",
+        "t2": "10.0",
+        "tl2": "313"
+      },
+      "vastaus": "1.89"
+    },
+    {
+      "variantti": "lampotila",
+      "syote": {
+        "t1": "2.00",
+        "tl1": "293",
+        "t2": "8.00",
+        "tl2": "323"
+      },
+      "vastaus": "5.00"
+    },
+    {
+      "variantti": "lampotila",
+      "syote": {
+        "t1": "1.50",
+        "tl1": "295",
+        "t2": "9.50",
+        "tl2": "319"
+      },
+      "vastaus": "3.00"
+    },
+    {
+      "variantti": "lampotila",
+      "syote": {
+        "t1": "1.00",
+        "tl1": "294",
+        "t2": "8.00",
+        "tl2": "320"
+      },
+      "vastaus": "3.71"
+    }
+  ]
+}

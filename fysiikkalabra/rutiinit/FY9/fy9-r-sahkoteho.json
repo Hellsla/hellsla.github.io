@@ -1,0 +1,428 @@
+{
+ "v": 1,
+ "id": "fy9-r-sahkoteho",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-kokeellisuus"
+ ],
+ "taito": "sahkoteho",
+ "siemen": 20261303,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "teho",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "U": {
+     "yksikko": "V",
+     "sn": 2
+    },
+    "I": {
+     "yksikko": "A",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "vastus",
+     "alue": {
+      "U": [
+       "4.0",
+       "12"
+      ],
+      "I": [
+       "0.50",
+       "3.0"
+      ]
+     }
+    },
+    {
+     "id": "lamppu",
+     "alue": {
+      "U": [
+       "3.0",
+       "12"
+      ],
+      "I": [
+       "0.20",
+       "0.60"
+      ]
+     }
+    },
+    {
+     "id": "moottori",
+     "alue": {
+      "U": [
+       "3.0",
+       "12"
+      ],
+      "I": [
+       "0.30",
+       "2.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "U * I",
+    "yksikko": "W",
+    "sn": [
+     "U",
+     "I"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "U / I >= 2.0",
+    "U / I <= 25"
+   ],
+   "virheet": [
+    {
+     "id": "teho-jaettu",
+     "kaava": "U / I"
+    },
+    {
+     "id": "teho-summa",
+     "kaava": "U + I"
+    }
+   ]
+  },
+  {
+   "id": "teho-mA",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "U": {
+     "yksikko": "V",
+     "sn": 2
+    },
+    "I": {
+     "yksikko": "mA",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "polttimo",
+     "alue": {
+      "U": [
+       "2.5",
+       "6.0"
+      ],
+      "I": [
+       "100",
+       "399"
+      ]
+     }
+    },
+    {
+     "id": "moottori",
+     "alue": {
+      "U": [
+       "3.0",
+       "6.0"
+      ],
+      "I": [
+       "200",
+       "599"
+      ]
+     }
+    },
+    {
+     "id": "led",
+     "alue": {
+      "U": [
+       "3.0",
+       "9.0"
+      ],
+      "I": [
+       "20.0",
+       "49.9"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "U * I",
+    "yksikko": "W",
+    "sn": [
+     "U",
+     "I"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "teho-mA-ei-muunnosta",
+     "kaava": "U * I"
+    },
+    {
+     "id": "teho-mA-jaettu-100",
+     "kaava": "U * I / 100"
+    },
+    {
+     "id": "teho-mA-kerrottu-1000",
+     "kaava": "U * I * 1000"
+    }
+   ]
+  },
+  {
+   "id": "virta",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "P": {
+     "yksikko": "W",
+     "sn": 2
+    },
+    "U": {
+     "yksikko": "V",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "vastus",
+     "alue": {
+      "P": [
+       "6.0",
+       "36"
+      ],
+      "U": [
+       "6.0",
+       "12"
+      ]
+     }
+    },
+    {
+     "id": "polttimo",
+     "alue": {
+      "P": [
+       "5.0",
+       "21"
+      ],
+      "U": [
+       "6.0",
+       "12"
+      ]
+     }
+    },
+    {
+     "id": "moottori",
+     "alue": {
+      "P": [
+       "3.0",
+       "24"
+      ],
+      "U": [
+       "3.0",
+       "12"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "P / U",
+    "yksikko": "A",
+    "sn": [
+     "P",
+     "U"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus >= 0.50",
+    "vastaus <= 3.5"
+   ],
+   "virheet": [
+    {
+     "id": "virta-tulo",
+     "kaava": "P * U"
+    },
+    {
+     "id": "virta-kaanteinen",
+     "kaava": "U / P"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "teho",
+   "syote": {
+    "U": "4.0",
+    "I": "0.50"
+   },
+   "vastaus": "2.0"
+  },
+  {
+   "variantti": "teho",
+   "syote": {
+    "U": "12",
+    "I": "3.0"
+   },
+   "vastaus": "36"
+  },
+  {
+   "variantti": "teho",
+   "syote": {
+    "U": "10",
+    "I": "1.5"
+   },
+   "vastaus": "15"
+  },
+  {
+   "variantti": "teho",
+   "syote": {
+    "U": "9.0",
+    "I": "0.60"
+   },
+   "vastaus": "5.4"
+  },
+  {
+   "variantti": "teho",
+   "syote": {
+    "U": "8.0",
+    "I": "1.6"
+   },
+   "vastaus": "13"
+  },
+  {
+   "variantti": "teho",
+   "syote": {
+    "U": "5.5",
+    "I": "2.1"
+   },
+   "vastaus": "12"
+  },
+  {
+   "variantti": "teho",
+   "syote": {
+    "U": "7.2",
+    "I": "1.3"
+   },
+   "vastaus": "9.4"
+  },
+  {
+   "variantti": "teho",
+   "syote": {
+    "U": "4.4",
+    "I": "1.1"
+   },
+   "vastaus": "4.8"
+  },
+  {
+   "variantti": "teho-mA",
+   "syote": {
+    "U": "3.0",
+    "I": "100"
+   },
+   "vastaus": "0.30"
+  },
+  {
+   "variantti": "teho-mA",
+   "syote": {
+    "U": "6.0",
+    "I": "399"
+   },
+   "vastaus": "2.4"
+  },
+  {
+   "variantti": "teho-mA",
+   "syote": {
+    "U": "4.5",
+    "I": "250"
+   },
+   "vastaus": "1.1"
+  },
+  {
+   "variantti": "teho-mA",
+   "syote": {
+    "U": "3.0",
+    "I": "20.0"
+   },
+   "vastaus": "0.060"
+  },
+  {
+   "variantti": "teho-mA",
+   "syote": {
+    "U": "9.0",
+    "I": "49.9"
+   },
+   "vastaus": "0.45"
+  },
+  {
+   "variantti": "teho-mA",
+   "syote": {
+    "U": "5.0",
+    "I": "360"
+   },
+   "vastaus": "1.8"
+  },
+  {
+   "variantti": "teho-mA",
+   "syote": {
+    "U": "4.5",
+    "I": "350"
+   },
+   "vastaus": "1.6"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "P": "12",
+    "U": "6.0"
+   },
+   "vastaus": "2.0"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "P": "36",
+    "U": "12"
+   },
+   "vastaus": "3.0"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "P": "6.0",
+    "U": "12"
+   },
+   "vastaus": "0.50"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "P": "10",
+    "U": "6.0"
+   },
+   "vastaus": "1.7"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "P": "7.0",
+    "U": "3.0"
+   },
+   "vastaus": "2.3"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "P": "9.5",
+    "U": "6.0"
+   },
+   "vastaus": "1.6"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "P": "24",
+    "U": "12"
+   },
+   "vastaus": "2.0"
+  }
+ ]
+}

@@ -1,0 +1,645 @@
+{
+ "v": 1,
+ "id": "fy9-r-sahkoenergia",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-kokeellisuus"
+ ],
+ "taito": "sahkoenergia",
+ "siemen": 20261304,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "Pt-J",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "P": {
+     "yksikko": "W",
+     "sn": 3
+    },
+    "t": {
+     "yksikko": "s",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "moottori",
+     "alue": {
+      "P": [
+       "4.00",
+       "4.99"
+      ],
+      "t": [
+       "30.0",
+       "49.9"
+      ]
+     }
+    },
+    {
+     "id": "polttimo",
+     "alue": {
+      "P": [
+       "2.00",
+       "2.99"
+      ],
+      "t": [
+       "60.0",
+       "89.9"
+      ]
+     }
+    },
+    {
+     "id": "vastus",
+     "alue": {
+      "P": [
+       "8.00",
+       "8.99"
+      ],
+      "t": [
+       "40.0",
+       "59.9"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "P * t",
+    "yksikko": "J",
+    "sn": [
+     "P",
+     "t"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "Pt-J-unohtui-aika",
+     "kaava": "P"
+    },
+    {
+     "id": "Pt-J-jaettu",
+     "kaava": "P / t"
+    }
+   ]
+  },
+  {
+   "id": "Pt-kJ",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "P": {
+     "yksikko": "W",
+     "sn": 3
+    },
+    "t": {
+     "yksikko": "s",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "vastus",
+     "alue": {
+      "P": [
+       "30.0",
+       "39.9"
+      ],
+      "t": [
+       "120",
+       "239"
+      ]
+     }
+    },
+    {
+     "id": "kuumennin",
+     "alue": {
+      "P": [
+       "150",
+       "249"
+      ],
+      "t": [
+       "200",
+       "299"
+      ]
+     }
+    },
+    {
+     "id": "keitin",
+     "alue": {
+      "P": [
+       "800",
+       "899"
+      ],
+      "t": [
+       "60.0",
+       "119"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "P * t",
+    "yksikko": "kJ",
+    "sn": [
+     "P",
+     "t"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "Pt-kJ-ei-kilo",
+     "kaava": "P * t"
+    },
+    {
+     "id": "Pt-kJ-unohtui-aika",
+     "kaava": "P"
+    },
+    {
+     "id": "Pt-kJ-jaettu",
+     "kaava": "P / t"
+    }
+   ]
+  },
+  {
+   "id": "Pt-min",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "P": {
+     "yksikko": "W",
+     "sn": 3
+    },
+    "t": {
+     "yksikko": "min",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "vastus",
+     "alue": {
+      "P": [
+       "30.0",
+       "39.9"
+      ],
+      "t": [
+       "2.00",
+       "2.99"
+      ]
+     }
+    },
+    {
+     "id": "kuumennin",
+     "alue": {
+      "P": [
+       "150",
+       "249"
+      ],
+      "t": [
+       "3.00",
+       "4.99"
+      ]
+     }
+    },
+    {
+     "id": "keitin",
+     "alue": {
+      "P": [
+       "800",
+       "899"
+      ],
+      "t": [
+       "1.00",
+       "1.99"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "P * t",
+    "yksikko": "kJ",
+    "sn": [
+     "P",
+     "t"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "Pt-min-ei-min-s",
+     "kaava": "P * t / 1000"
+    },
+    {
+     "id": "Pt-min-ei-kilo",
+     "kaava": "P * t * 60"
+    },
+    {
+     "id": "Pt-min-ei-kumpaakaan",
+     "kaava": "P * t"
+    }
+   ]
+  },
+  {
+   "id": "UIt",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "U": {
+     "yksikko": "V",
+     "sn": 2
+    },
+    "I": {
+     "yksikko": "A",
+     "sn": 2
+    },
+    "t": {
+     "yksikko": "s",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "vastus",
+     "alue": {
+      "U": [
+       "6.0",
+       "9.0"
+      ],
+      "I": [
+       "1.0",
+       "2.0"
+      ],
+      "t": [
+       "120",
+       "199"
+      ]
+     }
+    },
+    {
+     "id": "lamppu",
+     "alue": {
+      "U": [
+       "6.0",
+       "9.0"
+      ],
+      "I": [
+       "0.30",
+       "0.50"
+      ],
+      "t": [
+       "400",
+       "449"
+      ]
+     }
+    },
+    {
+     "id": "moottori",
+     "alue": {
+      "U": [
+       "4.0",
+       "6.0"
+      ],
+      "I": [
+       "0.50",
+       "1.0"
+      ],
+      "t": [
+       "100",
+       "139"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "U * I * t",
+    "yksikko": "kJ",
+    "sn": [
+     "U",
+     "I",
+     "t"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus >= 0.50"
+   ],
+   "virheet": [
+    {
+     "id": "UIt-ei-kilo",
+     "kaava": "U * I * t"
+    },
+    {
+     "id": "UIt-unohtui-aika",
+     "kaava": "U * I"
+    },
+    {
+     "id": "UIt-unohtui-virta",
+     "kaava": "U * t / 1000"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "Pt-J",
+   "syote": {
+    "P": "4.00",
+    "t": "30.0"
+   },
+   "vastaus": "120"
+  },
+  {
+   "variantti": "Pt-J",
+   "syote": {
+    "P": "4.99",
+    "t": "49.9"
+   },
+   "vastaus": "249"
+  },
+  {
+   "variantti": "Pt-J",
+   "syote": {
+    "P": "2.00",
+    "t": "60.0"
+   },
+   "vastaus": "120"
+  },
+  {
+   "variantti": "Pt-J",
+   "syote": {
+    "P": "2.99",
+    "t": "89.9"
+   },
+   "vastaus": "269"
+  },
+  {
+   "variantti": "Pt-J",
+   "syote": {
+    "P": "8.00",
+    "t": "40.0"
+   },
+   "vastaus": "320"
+  },
+  {
+   "variantti": "Pt-J",
+   "syote": {
+    "P": "8.99",
+    "t": "59.9"
+   },
+   "vastaus": "539"
+  },
+  {
+   "variantti": "Pt-J",
+   "syote": {
+    "P": "4.50",
+    "t": "35.5"
+   },
+   "vastaus": "160"
+  },
+  {
+   "variantti": "Pt-J",
+   "syote": {
+    "P": "4.55",
+    "t": "33.0"
+   },
+   "vastaus": "150"
+  },
+  {
+   "variantti": "Pt-J",
+   "syote": {
+    "P": "4.10",
+    "t": "33.5"
+   },
+   "vastaus": "137"
+  },
+  {
+   "variantti": "Pt-kJ",
+   "syote": {
+    "P": "30.0",
+    "t": "120"
+   },
+   "vastaus": "3.60"
+  },
+  {
+   "variantti": "Pt-kJ",
+   "syote": {
+    "P": "39.9",
+    "t": "239"
+   },
+   "vastaus": "9.54"
+  },
+  {
+   "variantti": "Pt-kJ",
+   "syote": {
+    "P": "150",
+    "t": "200"
+   },
+   "vastaus": "30.0"
+  },
+  {
+   "variantti": "Pt-kJ",
+   "syote": {
+    "P": "249",
+    "t": "299"
+   },
+   "vastaus": "74.5"
+  },
+  {
+   "variantti": "Pt-kJ",
+   "syote": {
+    "P": "800",
+    "t": "60.0"
+   },
+   "vastaus": "48.0"
+  },
+  {
+   "variantti": "Pt-kJ",
+   "syote": {
+    "P": "899",
+    "t": "119"
+   },
+   "vastaus": "107"
+  },
+  {
+   "variantti": "Pt-kJ",
+   "syote": {
+    "P": "35.5",
+    "t": "131"
+   },
+   "vastaus": "4.65"
+  },
+  {
+   "variantti": "Pt-kJ",
+   "syote": {
+    "P": "31.2",
+    "t": "145"
+   },
+   "vastaus": "4.52"
+  },
+  {
+   "variantti": "Pt-kJ",
+   "syote": {
+    "P": "850",
+    "t": "75.5"
+   },
+   "vastaus": "64.2"
+  },
+  {
+   "variantti": "Pt-min",
+   "syote": {
+    "P": "30.0",
+    "t": "2.00"
+   },
+   "vastaus": "3.60"
+  },
+  {
+   "variantti": "Pt-min",
+   "syote": {
+    "P": "39.9",
+    "t": "2.99"
+   },
+   "vastaus": "7.16"
+  },
+  {
+   "variantti": "Pt-min",
+   "syote": {
+    "P": "150",
+    "t": "3.00"
+   },
+   "vastaus": "27.0"
+  },
+  {
+   "variantti": "Pt-min",
+   "syote": {
+    "P": "249",
+    "t": "4.99"
+   },
+   "vastaus": "74.6"
+  },
+  {
+   "variantti": "Pt-min",
+   "syote": {
+    "P": "800",
+    "t": "1.00"
+   },
+   "vastaus": "48.0"
+  },
+  {
+   "variantti": "Pt-min",
+   "syote": {
+    "P": "899",
+    "t": "1.99"
+   },
+   "vastaus": "107"
+  },
+  {
+   "variantti": "Pt-min",
+   "syote": {
+    "P": "35.0",
+    "t": "2.50"
+   },
+   "vastaus": "5.25"
+  },
+  {
+   "variantti": "Pt-min",
+   "syote": {
+    "P": "31.5",
+    "t": "2.20"
+   },
+   "vastaus": "4.16"
+  },
+  {
+   "variantti": "UIt",
+   "syote": {
+    "U": "6.0",
+    "I": "1.4",
+    "t": "130"
+   },
+   "vastaus": "1.1"
+  },
+  {
+   "variantti": "UIt",
+   "syote": {
+    "U": "9.0",
+    "I": "2.0",
+    "t": "199"
+   },
+   "vastaus": "3.6"
+  },
+  {
+   "variantti": "UIt",
+   "syote": {
+    "U": "7.5",
+    "I": "1.5",
+    "t": "150"
+   },
+   "vastaus": "1.7"
+  },
+  {
+   "variantti": "UIt",
+   "syote": {
+    "U": "6.0",
+    "I": "1.2",
+    "t": "130"
+   },
+   "vastaus": "0.94"
+  },
+  {
+   "variantti": "UIt",
+   "syote": {
+    "U": "8.0",
+    "I": "1.8",
+    "t": "160"
+   },
+   "vastaus": "2.3"
+  },
+  {
+   "variantti": "UIt",
+   "syote": {
+    "U": "6.0",
+    "I": "0.30",
+    "t": "400"
+   },
+   "vastaus": "0.72"
+  },
+  {
+   "variantti": "UIt",
+   "syote": {
+    "U": "9.0",
+    "I": "0.50",
+    "t": "449"
+   },
+   "vastaus": "2.0"
+  },
+  {
+   "variantti": "UIt",
+   "syote": {
+    "U": "7.0",
+    "I": "0.40",
+    "t": "420"
+   },
+   "vastaus": "1.2"
+  },
+  {
+   "variantti": "UIt",
+   "syote": {
+    "U": "4.0",
+    "I": "1.0",
+    "t": "139"
+   },
+   "vastaus": "0.56"
+  },
+  {
+   "variantti": "UIt",
+   "syote": {
+    "U": "5.5",
+    "I": "1.1",
+    "t": "270"
+   },
+   "vastaus": "1.6"
+  }
+ ]
+}
