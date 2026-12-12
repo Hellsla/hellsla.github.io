@@ -21,7 +21,7 @@ Tiedostot: `rutiinit/FY1/*.json`, `content/{fi,en,fi-easy}/FY1/rutiinit/*.json`,
 
 **Säästö (arvio, ei mittaus).** 3 600 ilmentymää ≈ 107 tokenia katselmointia per ilmentymä. Käsin kirjoitettu harjoitus maksaa lukukohtaisen tehtäväsarjan katselmoinnissa `lesson.md`:n budjettien mukaan karkeasti 50–110 k tokenia 20 tehtävää kohti eli noin 2,5–5 k tokenia per tehtävä, ja tehtävä on yksi ilmentymä. Pohjan marginaalikustannus uudelle ilmentymälle on nolla, ja uusi variantti kasvattaa kustannusta vain tekstin verran. Säästö riippuu siitä, että harjoitus on rakenteeltaan toistuva (yksikönmuunnos, suora sijoitus); se ei koske pohdintaa vaativia tehtäviä.
 
-**Laatu oppilaan näkökulmasta.** Tilanteet ovat vaihtelevia mutta taito on yksi; palaute kertoo todennäköisen virheen (14 variantti- ja virhekohtaista palautetta per pohja), ei vastausta; ratkaisu noudattaa sääntöä 7 seitsemällä vaiheella ja aukeaa ensimmäisen tarkistuksen jälkeen. Sivu toimii 360 px:llä kaikilla kolmella kielellä (ei sivuttaisvieritystä, ei KaTeX-virheitä 20 satunnaisessa latauksessa kielittäin kuudella leveydellä).
+**Laatu oppilaan näkökulmasta.** Tilanteet ovat vaihtelevia mutta taito on yksi; palaute kertoo todennäköisen virheen (19 virhekohtaista palautetta pohjassa yksikot, 24 pohjassa etuliitteet), ei vastausta; ratkaisu noudattaa sääntöä 7 seitsemällä vaiheella ja aukeaa ensimmäisen tarkistuksen jälkeen. Sivu toimii 360 px:llä kaikilla kolmella kielellä (ei sivuttaisvieritystä, ei KaTeX-virheitä 20 satunnaisessa latauksessa kielittäin kuudella leveydellä).
 
 ## Rajoitukset ja opit
 
