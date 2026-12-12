@@ -28,3 +28,8 @@ Tavoite: Toteuta Ruukkilabraan mahdollisuus varmuuskopioida, palauttaa ja siirt�
 8. Testaus: tyhjä edistymishistoria; yhden opintojakson vienti/tuonti; kaikkien vienti/tuonti; kahdella laitteella tehtyjen yhdistäminen; ristiriitaiset itsearvioinnit; virheellinen ja vanhentunut JSON; liian suuri QR-paketti; kameran epääminen; haitallinen tuontitiedosto; iOS Safari ja Android Chrome (jos ei voi testata oikeilla laitteilla, kerro rajoite); 360 px; näppäimistö ja ruudunlukija; nykyisten edistymistoimintojen regressiot.
 9. Toimitus: ensin tiedostovienti ja -tuonti, sitten QR-siirto omana osakokonaisuutenaan. Erilliset PR:t, projektin nykyiset tarkistus- ja katselmointiprosessit, päivitä tiekartta. Ei Cloudflarea, Firebasea, Supabasea tai muuta taustapalvelua.
 ## TOIMEKSIANTO PÄÄTTYY
+
+## Opettajan vastaukset 2026-12-12 (mockupin kuvat nähtyään; B 374, `docs/hyvaksynnat.md`, docs-PR #1342)
+Kirjattu sanatarkasti B 374 -rivistä. Tila: B 374 ei ole vielä `main`issa (#1342 auki), joten toteutus ei ole alkanut (`CLAUDE.md` sääntö 5).
+(1) tuotu-avain: pieni "tuotu"-merkintä (suositus A), jonka tehty.js ja lesson.js lukevat; (2) itsearvioristiriita: uudempi voittaa, vaihdettavissa riveittäin esikatselussa; (4) sijoitus: jakson edistymisalue ja Tietosuoja-sivu, ei etusivua; (5) FY9-Valmentajan loki, tavoite ja kertauspolku viedään mukaan. Tekstit ja nimet (3) ovat luonnoksia, jotka katselmoidaan toteutuksen yhteydessä. Tulkinta: toteutus (80.1 PR A, jaettu, yksin) saa alkaa; QR-siirto (PR B) vasta PR A:n jälkeen.
+Huomioitavaa toteutuksessa: 78.1:n Valmentaja-UX (#1336) ja Ahjo PR 9: avainmuoto ja rekisterikuvaaja; `test_edistyminen.py` vartioi.
