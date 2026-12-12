@@ -99,7 +99,7 @@
   },
   "FY5": {
     "title": "Jaksollinen liike ja aallot",
-    "themes": ["Pyöriminen ja tasapaino", "Ympyräliike ja gravitaatio", "Värähtelyt", "Aaltoliike", "Ääni"],
+    "themes": ["Ympyräliike ja gravitaatio", "Värähtelyt", "Aaltoliike", "Ääni"],
     "tavoitteet": [
       "osaa kuvata planeettojen liikettä ympyräliikkeenä",
       "tutustuu värähtelyn ja aaltoliikkeen perusteisiin tutkimalla mekaanista värähtelyä ja ääntä",
@@ -190,7 +190,6 @@
     "title": "Aine, säteily ja kvantittuminen",
     "themes": [
       "Kvantittuminen ja atomi",
-      "Kvanttiteknologia",
       "Atomiydin ja ydinenergia",
       "Säteily ja ihminen",
       "Hiukkaset ja maailmankaikkeus"
