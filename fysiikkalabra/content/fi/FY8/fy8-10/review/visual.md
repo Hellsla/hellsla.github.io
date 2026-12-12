@@ -1,18 +1,12 @@
-VERDICT: PASS
-CONTENT-HASH: ab003325ed8faaaa
-SCOPE: delta teacher-figure,wording from 7084ccb626c436ab base ac80190
+VERDICT: FAIL
+CONTENT-HASH: 1b265a9fa6ccf9a8
 
 ## Blocking
-(none)
+- [Major] fy8-10 Ennusta 1 option figures (opt-huippu, opt-kasvaa, opt-vakio, opt-laskee; lessons/FY8/fy8-10/figures.py _eba_option) — the vertical axis shows numeric ticks 4 and 8 but no unit, so the number reads as unitless; NOTES §3 asks for quantity and unit on each axis — the value matters because the options are told apart by the level near 8 — change the label to $E_\text{B}/A\,(\text{MeV})$ (as fy8-5 does for r (nm) and fy8-6 for U (V)).
 
 ## Polish
-- [Minor] lesson text — the added parenthesis "(fissio, fuusio, alfahajoaminen)" appears three times (graph paragraph, concept task, misconception) and makes the misconception sentence long ("kun protonien ja neutronien lukumäärät eivät muutu (…) ja syntyvien ytimien sidosenergia on yhteensä suurempi"). Consider "kun nukleonien lukumäärät eivät muutu" in the misconception, and the full wording only once.
-- [Minor] carried from round 1: "Helium-4–atomissa" dash, and the missing particle-colour legend next to the simulation; not re-judged.
+- [Minor] Ennusta figure cards — the graphs of neighbouring cards start at different heights because the option texts differ in length, so the two columns do not line up — align the figures to the card bottom in the shared component.
+- [Minor] Ennusta figure cards (all widths) — the sketches are qualitative and say so only in the alt text — acceptable; no change needed unless the teacher wants a visible 'suuntaa-antava' note.
 
 ## Checked
-- Delta covers three wording changes: graph paragraph after the binding-energy figure, the concept task on nucleon counts, the misconception box.
-- fy8-10-theory-1280-3 (graph paragraph with the E_B/A figure beside it, layout intact), theory-1280-5 (misconception box closed, no layout shift), stage-selita-390-3 and -7 (390 px theory, nothing clipped), open-tarkista-1280-1 (Testaa ja arvioi cards, LaTeX units, hints and feedback readable).
-- The changed sentences contain no numbers or symbols beyond the existing ones; the text reads fluently and uses the glossary terms. Figures are unchanged and teacher-approved, so the earlier figure judgement carries.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+batch delta review: opened open-ennusta-1280 and the four option figures (fig-2..5-390) or stage-ennusta-390; labels are LaTeX, axes and arrows consistent, nothing clipped; no 360 px capture exists in the shots, so 360 px was not inspected separately (390 px is the nearest capture).
