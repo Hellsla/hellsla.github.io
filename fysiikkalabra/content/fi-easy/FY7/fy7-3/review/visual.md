@@ -1,12 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 30516f23f92713bb
+CONTENT-HASH: 2e7ac81231f6c4cf
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] fy7-3-fig-14..17-390 — the label pohjoinen almost touches the top compass in two options; move the label or the arrow left a little.
-- [Minor] fy7-3-fig-2..5-390 — the graph options are clean; the label B/B_keski has a tinted background that the rest of the chapter's graphs do not use.
+- [Minor] fy7-3 opt-wire-*: `pohjoinen` now clears the top compass at 360 and 768 px but is tight; at 768 px it renders about 9 px high (figure about 170 px wide). Optional: shorter label or larger figure.
 
 ## Checked
-batch delta review: opened the four option figures of the changed prediction (captures fig-N-390, the choice card at 390 px and at 1280 px) and judged equal base drawing, LaTeX labels, colour-plus-shape and the easy-Finnish figure descriptions; no 360 or 768 px captures exist in the packet (390 and 1280 only). Both option sets (graphs and compass rings) opened.
+- batch delta review: opened the four opt-wire picture options at 360 and 768 px (own shots), zoomed the `pohjoinen` label: clear of the compass, readable.

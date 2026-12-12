@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 162f719cdaf5eba9
+CONTENT-HASH: 1463869eb81bbcc6
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] fy7-9-fig-2..5-390 — the legend text 6000 K / 3000 K is small at 240 px; solid versus dashed carries the colour-free distinction well, keep it.
+- [Minor] fy7-9 opt-peak-*: the 6000 K marker is a stick with a dot; its meaning is carried by the alt text and the legend only. Acceptable.
 
 ## Checked
-batch delta review: opened the four option figures of the changed prediction (captures fig-N-390, the choice card at 390 px and at 1280 px) and judged equal base drawing, LaTeX labels, colour-plus-shape and the easy-Finnish figure descriptions; no 360 or 768 px captures exist in the packet (390 and 1280 only). Spectrum options: same axes, legend and 3000 K curve; only the 6000 K curve changes.
+- batch delta review: opened the four opt-peak options at 360 and 768 px (own shots): vertical marker plus dot shows the peak position, 3000 K dashed curve and legend consistent.
