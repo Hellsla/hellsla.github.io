@@ -3,7 +3,7 @@
    that works now, FI/EN) into <header data-ahjo-bar>, the footer into <footer data-ahjo-foot> and, on the start page,
    the cards into <div data-ahjo-home>. A later pull request adds a tool by changing its row (state "soon" -> "now",
    href) and adding its page; nothing else in the bar or the cards is written by hand.
-   Static and local: no request, no storage (not even the language: the language is the page's own address, fi in
+   Static and local: no request, no storage here (the tool pages store only lesson-pacing templates, see aika.js; not even the language: the language is the page's own address, fi in
    tyokalut/ahjo/, en in tyokalut/ahjo/en/), no analytics. Without JavaScript the page shows a plain link list. */
 (() => {
   'use strict';
@@ -18,9 +18,9 @@
       fi: ['Ruukkitaulu', 'Taulut, ajastin, kello, onnenpyörä, laskin'], en: ['Ruukkitaulu', 'Boards, timer, clock, lucky wheel, calculator'] },
     { id: 'kehaajastin', group: 'time', state: 'now', ext: '../ahjo-kehaajastin.html?min=5', icon: 'ring',
       fi: ['Kehäajastin', '5 min, aikaa voi lisätä'], en: ['Ring timer', '5 min, time can be added'] },
-    { id: 'ajastin', group: 'time', state: 'soon', pr: 2, icon: 'timer', fi: ['Ajastin'], en: ['Timer'] },
-    { id: 'sekuntikello', group: 'time', state: 'soon', pr: 2, icon: 'stopwatch', fi: ['Sekuntikello'], en: ['Stopwatch'] },
-    { id: 'rytmitys', group: 'time', state: 'soon', pr: 2, icon: 'phases', fi: ['Oppitunnin rytmitys'], en: ['Lesson pacing'] },
+    { id: 'ajastin', group: 'time', state: 'now', icon: 'timer', fi: ['Ajastin', '1–45 min tai oma aika, koko näyttö'], en: ['Timer', '1–45 min or any time, full screen'] },
+    { id: 'sekuntikello', group: 'time', state: 'now', icon: 'stopwatch', fi: ['Sekuntikello', 'Väliajat ja CSV, koenäkymä'], en: ['Stopwatch', 'Laps and CSV, experiment view'] },
+    { id: 'rytmitys', group: 'time', state: 'now', icon: 'phases', fi: ['Oppitunnin rytmitys', 'Vaiheet ja jäljellä oleva aika'], en: ['Lesson pacing', 'Phases and the time left'] },
     { id: 'onnenpyora', group: 'groups', state: 'soon', pr: 3, icon: 'wheel', fi: ['Onnenpyörä'], en: ['Lucky wheel'] },
     { id: 'ryhmajako', group: 'groups', state: 'soon', pr: 3, icon: 'groups', fi: ['Ryhmäjako'], en: ['Group maker'] },
     { id: 'joukkueet', group: 'groups', state: 'soon', pr: 3, icon: 'score', fi: ['Joukkueiden pisteet'], en: ['Team scores'] },
