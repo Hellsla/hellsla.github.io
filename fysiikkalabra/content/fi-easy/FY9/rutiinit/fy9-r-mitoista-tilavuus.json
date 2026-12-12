@@ -15,8 +15,8 @@
     "**Kaava.** $V=l\\,w\\,h$",
     "**Muunnokset.** Ei tarvita: kaikki pituudet ovat yksikössä $\\text{cm}$, joten tulos on yksikössä $\\text{cm}^{3}$.",
     "**Laskeminen.** $V={{l}}\\,\\text{cm}\\cdot{{w}}\\,\\text{cm}\\cdot{{h}}\\,\\text{cm}$",
-    "**Vastaus.** $V={{a}}\\,\\text{cm^3}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?.** Yksikkö on $\\text{cm}^{3}$, koska kolme pituutta kerrotaan keskenään. Korkeus on yli $1\\,\\text{cm}$, joten tilavuuden luvun pitää olla suurempi kuin pohjan ala $l\\,w$."
+    "**Vastaus.** $V={{a}}\\,\\text{cm}^{3}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Yksikkö on $\\text{cm}^{3}$, koska kolme pituutta kerrotaan keskenään. Korkeus on yli $1\\,\\text{cm}$, joten tilavuuden luvun pitää olla suurempi kuin pohjan ala $l\\,w$."
    ]
   },
   "ala": {
@@ -32,8 +32,8 @@
     "**Kaava.** $A=l\\,w$",
     "**Muunnokset.** Ei tarvita: kaikki pituudet ovat yksikössä $\\text{cm}$, joten tulos on yksikössä $\\text{cm}^{2}$.",
     "**Laskeminen.** $A={{l}}\\,\\text{cm}\\cdot{{w}}\\,\\text{cm}$",
-    "**Vastaus.** $A={{a}}\\,\\text{cm^2}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?.** Yksikkö on $\\text{cm}^{2}$, koska kaksi pituutta kerrotaan keskenään. Molemmat sivut ovat yli $1\\,\\text{cm}$, joten pinta-alan luvun pitää olla suurempi kuin kumpikaan sivu."
+    "**Vastaus.** $A={{a}}\\,\\text{cm}^{2}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Yksikkö on $\\text{cm}^{2}$, koska kaksi pituutta kerrotaan keskenään. Molemmat sivut ovat yli $1\\,\\text{cm}$, joten pinta-alan luvun pitää olla suurempi kuin kumpikaan sivu."
    ]
   }
  },

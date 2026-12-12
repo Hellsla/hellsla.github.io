@@ -16,7 +16,7 @@
     "**Muunnokset.** Ei tarvita: kaikki tulokset ovat samassa yksikössä $\\text{s}$.",
     "**Laskeminen.** $\\bar{x}=\\dfrac{ {{x1}}\\,\\text{s}+{{x2}}\\,\\text{s}+{{x3}}\\,\\text{s}+{{x4}}\\,\\text{s} }{4}$",
     "**Vastaus.** $\\bar{x}={{a}}\\,\\text{s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?.** Keskiarvon pitää olla pienimmän ja suurimman tuloksen välissä, ja ${{a}}\\,\\text{s}$ on."
+    "**Onko järkevä?** Keskiarvon pitää olla pienimmän ja suurimman tuloksen välissä, ja ${{a}}\\,\\text{s}$ on."
    ]
   },
   "pituus": {
@@ -33,7 +33,7 @@
     "**Muunnokset.** Ei tarvita: kaikki tulokset ovat samassa yksikössä $\\text{cm}$.",
     "**Laskeminen.** $\\bar{x}=\\dfrac{ {{x1}}\\,\\text{cm}+{{x2}}\\,\\text{cm}+{{x3}}\\,\\text{cm}+{{x4}}\\,\\text{cm} }{4}$",
     "**Vastaus.** $\\bar{x}={{a}}\\,\\text{cm}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?.** Keskiarvon pitää olla pienimmän ja suurimman tuloksen välissä, ja ${{a}}\\,\\text{cm}$ on."
+    "**Onko järkevä?** Keskiarvon pitää olla pienimmän ja suurimman tuloksen välissä, ja ${{a}}\\,\\text{cm}$ on."
    ]
   },
   "massa": {
@@ -50,7 +50,7 @@
     "**Muunnokset.** Ei tarvita: kaikki tulokset ovat samassa yksikössä $\\text{g}$.",
     "**Laskeminen.** $\\bar{x}=\\dfrac{ {{x1}}\\,\\text{g}+{{x2}}\\,\\text{g}+{{x3}}\\,\\text{g}+{{x4}}\\,\\text{g} }{4}$",
     "**Vastaus.** $\\bar{x}={{a}}\\,\\text{g}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?.** Keskiarvon pitää olla pienimmän ja suurimman tuloksen välissä, ja ${{a}}\\,\\text{g}$ on."
+    "**Onko järkevä?** Keskiarvon pitää olla pienimmän ja suurimman tuloksen välissä, ja ${{a}}\\,\\text{g}$ on."
    ]
   }
  },

@@ -16,7 +16,7 @@
     "**Muunnokset.** Ei tarvita: voima on newtoneina ja matka metreinä.",
     "**Laskeminen.** $W={{F}}\\,\\text{N}\\cdot{{s}}\\,\\text{m}$",
     "**Vastaus.** $W={{a}}\\,\\text{J}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?.** Tarkistus: $\\dfrac{W}{s}=\\dfrac{ {{a}}\\,\\text{J} }{ {{s}}\\,\\text{m} }\\approx{{F}}\\,\\text{N}$."
+    "**Onko järkevä?** Tarkistus: $\\dfrac{W}{s}=\\dfrac{ {{a}}\\,\\text{J} }{ {{s}}\\,\\text{m} }\\approx{{F}}\\,\\text{N}$."
    ]
   },
   "tyo-cm": {
@@ -33,7 +33,7 @@
     "**Muunnokset.** Matka on senttimetreinä, mutta työ lasketaan joulina eli yksiköillä $\\text{N}$ ja $\\text{m}$: $1\\,\\text{cm}=0{,}01\\,\\text{m}$, joten $s={{s}}\\cdot0{,}01\\,\\text{m}$.",
     "**Laskeminen.** $W={{F}}\\,\\text{N}\\cdot{{s}}\\cdot0{,}01\\,\\text{m}$",
     "**Vastaus.** $W={{a}}\\,\\text{J}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?.** Tarkistus: $\\dfrac{W}{s}=\\dfrac{ {{a}}\\,\\text{J} }{ {{s}}\\cdot0{,}01\\,\\text{m} }\\approx{{F}}\\,\\text{N}$."
+    "**Onko järkevä?** Tarkistus: $\\dfrac{W}{s}=\\dfrac{ {{a}}\\,\\text{J} }{ {{s}}\\cdot0{,}01\\,\\text{m} }\\approx{{F}}\\,\\text{N}$."
    ]
   }
  },

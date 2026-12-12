@@ -16,7 +16,7 @@
     "**Muunnokset.** Ei tarvita: arvot ovat jo yksiköissä $\\text{m}$ ja $\\text{s}$.",
     "**Laskeminen.** $k=\\dfrac{ {{s2}}\\,\\text{m}-{{s1}}\\,\\text{m} }{ {{t2}}\\,\\text{s}-{{t1}}\\,\\text{s} }$",
     "**Vastaus.** $k={{a}}\\,\\text{m/s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?.** Suora nousee, joten kulmakertoimen pitää olla positiivinen, ja ${{a}}\\,\\text{m/s}$ kertaa $t_2-t_1$ antaa suunnilleen erotuksen $s_2-s_1$."
+    "**Onko järkevä?** Suora nousee, joten kulmakertoimen pitää olla positiivinen, ja ${{a}}\\,\\text{m/s}$ kertaa $t_2-t_1$ antaa suunnilleen erotuksen $s_2-s_1$."
    ]
   },
   "jousi": {
@@ -33,7 +33,7 @@
     "**Muunnokset.** Ei tarvita: arvot ovat jo yksiköissä $\\text{N}$ ja $\\text{m}$.",
     "**Laskeminen.** $k=\\dfrac{ {{f2}}\\,\\text{N}-{{f1}}\\,\\text{N} }{ {{x2}}\\,\\text{m}-{{x1}}\\,\\text{m} }$",
     "**Vastaus.** $k={{a}}\\,\\text{N/m}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?.** Suora nousee, joten kulmakertoimen pitää olla positiivinen, ja ${{a}}\\,\\text{N/m}$ kertaa $x_2-x_1$ antaa suunnilleen erotuksen $F_2-F_1$."
+    "**Onko järkevä?** Suora nousee, joten kulmakertoimen pitää olla positiivinen, ja ${{a}}\\,\\text{N/m}$ kertaa $x_2-x_1$ antaa suunnilleen erotuksen $F_2-F_1$."
    ]
   },
   "lampotila": {
@@ -50,7 +50,7 @@
     "**Muunnokset.** Ei tarvita: arvot ovat jo yksiköissä $\\text{K}$ ja $\\text{min}$.",
     "**Laskeminen.** $k=\\dfrac{ {{tl2}}\\,\\text{K}-{{tl1}}\\,\\text{K} }{ {{t2}}\\,\\text{min}-{{t1}}\\,\\text{min} }$",
     "**Vastaus.** $k={{a}}\\,\\text{K/min}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?.** Suora nousee, joten kulmakertoimen pitää olla positiivinen, ja ${{a}}\\,\\text{K/min}$ kertaa $t_2-t_1$ antaa suunnilleen erotuksen $T_2-T_1$."
+    "**Onko järkevä?** Suora nousee, joten kulmakertoimen pitää olla positiivinen, ja ${{a}}\\,\\text{K/min}$ kertaa $t_2-t_1$ antaa suunnilleen erotuksen $T_2-T_1$."
    ]
   }
  },

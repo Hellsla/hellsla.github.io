@@ -16,7 +16,7 @@
     "**Muunnokset.** Ei tarvita: kumpikin lukema on yksikössä $\\text{g}$.",
     "**Laskeminen.** $m={{x}}\\,\\text{g}-{{z}}\\,\\text{g}$",
     "**Vastaus.** $m={{a}}\\,\\text{g}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?.** Nollalukema on positiivinen, joten todellisen arvon pitää olla lukemaa pienempi: ${{a}}\\,\\text{g}<{{x}}\\,\\text{g}$ pitää paikkansa."
+    "**Onko järkevä?** Nollalukema on positiivinen, joten todellisen arvon pitää olla lukemaa pienempi: ${{a}}\\,\\text{g}<{{x}}\\,\\text{g}$ pitää paikkansa."
    ]
   },
   "kello": {
@@ -33,7 +33,7 @@
     "**Muunnokset.** Ei tarvita: kumpikin lukema on yksikössä $\\text{s}$.",
     "**Laskeminen.** $t={{x}}\\,\\text{s}-{{z}}\\,\\text{s}$",
     "**Vastaus.** $t={{a}}\\,\\text{s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?.** Nollalukema on positiivinen, joten todellisen arvon pitää olla lukemaa pienempi: ${{a}}\\,\\text{s}<{{x}}\\,\\text{s}$ pitää paikkansa."
+    "**Onko järkevä?** Nollalukema on positiivinen, joten todellisen arvon pitää olla lukemaa pienempi: ${{a}}\\,\\text{s}<{{x}}\\,\\text{s}$ pitää paikkansa."
    ]
   },
   "viivain": {
@@ -50,7 +50,7 @@
     "**Muunnokset.** Ei tarvita: kumpikin lukema on yksikössä $\\text{mm}$.",
     "**Laskeminen.** $\\ell={{x}}\\,\\text{mm}-{{z}}\\,\\text{mm}$",
     "**Vastaus.** $\\ell={{a}}\\,\\text{mm}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?.** Nollalukema on positiivinen, joten todellisen arvon pitää olla lukemaa pienempi: ${{a}}\\,\\text{mm}<{{x}}\\,\\text{mm}$ pitää paikkansa."
+    "**Onko järkevä?** Nollalukema on positiivinen, joten todellisen arvon pitää olla lukemaa pienempi: ${{a}}\\,\\text{mm}<{{x}}\\,\\text{mm}$ pitää paikkansa."
    ]
   }
  },

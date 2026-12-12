@@ -16,7 +16,7 @@
     "**Muunnokset.** Ei tarvita: jousivakio on yksikössä $\\text{N/m}$ ja puristuma metreinä.",
     "**Laskeminen.** $E_\\text{p}=\\tfrac12\\cdot{{k}}\\,\\text{N/m}\\cdot\\left({{x}}\\,\\text{m}\\right)^2$",
     "**Vastaus.** $E_\\text{p}={{a}}\\,\\text{J}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?.** Tarkistus: $\\dfrac{2E_\\text{p}}{x^2}=\\dfrac{2\\cdot{{a}}\\,\\text{J}}{\\left({{x}}\\,\\text{m}\\right)^2}\\approx{{k}}\\,\\text{N/m}$."
+    "**Onko järkevä?** Tarkistus: $\\dfrac{2E_\\text{p}}{x^2}=\\dfrac{2\\cdot{{a}}\\,\\text{J}}{\\left({{x}}\\,\\text{m}\\right)^2}\\approx{{k}}\\,\\text{N/m}$."
    ]
   },
   "jousi-cm": {
@@ -33,7 +33,7 @@
     "**Muunnokset.** Puristuma on senttimetreinä, mutta jousivakiossa on metri: $1\\,\\text{cm}=0{,}01\\,\\text{m}$, joten $x={{x}}\\cdot0{,}01\\,\\text{m}$.",
     "**Laskeminen.** $E_\\text{p}=\\tfrac12\\cdot{{k}}\\,\\text{N/m}\\cdot\\left({{x}}\\cdot0{,}01\\,\\text{m}\\right)^2$",
     "**Vastaus.** $E_\\text{p}={{a}}\\,\\text{J}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?.** Tarkistus: $\\dfrac{2E_\\text{p}}{x^2}=\\dfrac{2\\cdot{{a}}\\,\\text{J}}{\\left({{x}}\\cdot0{,}01\\,\\text{m}\\right)^2}\\approx{{k}}\\,\\text{N/m}$."
+    "**Onko järkevä?** Tarkistus: $\\dfrac{2E_\\text{p}}{x^2}=\\dfrac{2\\cdot{{a}}\\,\\text{J}}{\\left({{x}}\\cdot0{,}01\\,\\text{m}\\right)^2}\\approx{{k}}\\,\\text{N/m}$."
    ]
   }
  },

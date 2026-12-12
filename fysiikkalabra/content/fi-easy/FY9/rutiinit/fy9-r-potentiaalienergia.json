@@ -16,7 +16,7 @@
     "**Muunnokset.** Ei tarvita: massa on kilogrammoina ja korkeus metreinä.",
     "**Laskeminen.** $E_\\text{p}={{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2}\\cdot{{h}}\\,\\text{m}$",
     "**Vastaus.** $E_\\text{p}={{a}}\\,\\text{J}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?.** Tarkistus: $\\dfrac{E_\\text{p}}{mg}=\\dfrac{ {{a}}\\,\\text{J} }{ {{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2} }\\approx{{h}}\\,\\text{m}$."
+    "**Onko järkevä?** Tarkistus: $\\dfrac{E_\\text{p}}{mg}=\\dfrac{ {{a}}\\,\\text{J} }{ {{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2} }\\approx{{h}}\\,\\text{m}$."
    ]
   },
   "ep-kj": {
@@ -33,7 +33,7 @@
     "**Muunnokset.** Massa on kilogrammoina ja korkeus metreinä, joten tulos tulee jouleina. Tulos muunnetaan kilojouleiksi: $1\\,\\text{kJ}=1000\\,\\text{J}$.",
     "**Laskeminen.** $E_\\text{p}={{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2}\\cdot{{h}}\\,\\text{m}\\cdot\\dfrac{1\\,\\text{kJ}}{1000\\,\\text{J}}$",
     "**Vastaus.** $E_\\text{p}={{a}}\\,\\text{kJ}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?.** Tarkistus: kun korkeus kaksinkertaistuu, potentiaalienergia kaksinkertaistuu. Massa ${{m}}\\,\\text{kg}$ ja korkeus ${{h}}\\,\\text{m}$ antavat ${{a}}\\,\\text{kJ}$, mikä sopii noin ${{m}}\\,\\text{kg}$ massan nostamiseen ${{h}}\\,\\text{m}$."
+    "**Onko järkevä?** Tarkistus: kun korkeus kaksinkertaistuu, potentiaalienergia kaksinkertaistuu. Massa ${{m}}\\,\\text{kg}$ ja korkeus ${{h}}\\,\\text{m}$ antavat ${{a}}\\,\\text{kJ}$, mikä sopii noin ${{m}}\\,\\text{kg}$ massan nostamiseen ${{h}}\\,\\text{m}$."
    ]
   },
   "ep-g-cm": {
@@ -50,7 +50,7 @@
     "**Muunnokset.** Massa on grammoina ja korkeus senttimetreinä: $1\\,\\text{g}=0{,}001\\,\\text{kg}$ ja $1\\,\\text{cm}=0{,}01\\,\\text{m}$, joten $m={{m}}\\cdot0{,}001\\,\\text{kg}$ ja $h={{h}}\\cdot0{,}01\\,\\text{m}$.",
     "**Laskeminen.** $\\begin{aligned}E_\\text{p}&={{m}}\\cdot0{,}001\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2}\\\\&\\cdot{{h}}\\cdot0{,}01\\,\\text{m}\\end{aligned}$",
     "**Vastaus.** $E_\\text{p}={{a}}\\,\\text{J}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?.** Tarkistus: kun massa on noin ${{m}}\\,\\text{g}$ ja korkeus noin ${{h}}\\,\\text{cm}$, painovoiman tekemä työ putoamisessa on ${{a}}\\,\\text{J}$. Pienen esineen energia on joulen kokoluokkaa."
+    "**Onko järkevä?** Tarkistus: kun massa on noin ${{m}}\\,\\text{g}$ ja korkeus noin ${{h}}\\,\\text{cm}$, painovoiman tekemä työ putoamisessa on ${{a}}\\,\\text{J}$. Pienen esineen energia on joulen kokoluokkaa."
    ]
   }
  },

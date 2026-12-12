@@ -15,7 +15,7 @@
     "**Formula.** $V=l\\,w\\,h$",
     "**Conversions.** None needed: all lengths are in $\\text{cm}$, so the result is in $\\text{cm}^{3}$.",
     "**Substitution.** $V={{l}}\\,\\text{cm}\\cdot{{w}}\\,\\text{cm}\\cdot{{h}}\\,\\text{cm}$",
-    "**Answer.** $V={{a}}\\,\\text{cm^3}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Answer.** $V={{a}}\\,\\text{cm}^{3}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
     "**Reasonableness.** The unit is $\\text{cm}^{3}$ because three lengths are multiplied. The height is over $1\\,\\text{cm}$, so the volume must be larger than the base area $l\\,w$."
    ]
   },
@@ -32,7 +32,7 @@
     "**Formula.** $A=l\\,w$",
     "**Conversions.** None needed: all lengths are in $\\text{cm}$, so the result is in $\\text{cm}^{2}$.",
     "**Substitution.** $A={{l}}\\,\\text{cm}\\cdot{{w}}\\,\\text{cm}$",
-    "**Answer.** $A={{a}}\\,\\text{cm^2}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Answer.** $A={{a}}\\,\\text{cm}^{2}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
     "**Reasonableness.** The unit is $\\text{cm}^{2}$ because two lengths are multiplied. Both sides are over $1\\,\\text{cm}$, so the area must be larger than either side."
    ]
   }

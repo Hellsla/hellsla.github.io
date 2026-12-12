@@ -76,7 +76,7 @@
   "teho-w-kaanteinen": "Tulos on tehon käänteisluku. Teho on energia jaettuna ajalla, ei aika jaettuna energialla.",
   "teho-kw-tulo": "Energian ja ajan tulo ei ole teho. Teho on energia jaettuna ajalla: $P=\\Delta E/\\Delta t$.",
   "teho-kw-kaanteinen": "Tulos on tehon käänteisluku. Teho on energia jaettuna ajalla, ei aika jaettuna energialla.",
-  "teho-kw-ei-kilo": "Tulos on wateissa. Kun energia on kilojouleina ja aika sekunteina, teho on suoraan kilowatteina: $1\\,\\text{kJ/s}=1\\,\\text{kW}$.",
+  "teho-kw-ei-kilo": "Tulos on watteina. Kun energia on kilojouleina ja aika sekunteina, teho on suoraan kilowatteina: $1\\,\\text{kJ/s}=1\\,\\text{kW}$.",
   "teho-min-ei-minuutteja": "Aika on vielä minuutteina. Muunna se sekunneiksi: $1\\,\\text{min}=60\\,\\text{s}$, jolloin jakajassa on $60\\,\\Delta t$.",
   "teho-min-ei-kilo": "Energia on vielä kilojouleina. Muunna se jouleiksi: $1\\,\\text{kJ}=1000\\,\\text{J}$, jolloin osoittajassa on $1000\\,\\Delta E$.",
   "teho-min-60-vaarin": "Kerroin 60 meni väärin päin. Minuutit muutetaan sekunneiksi kertomalla ajan luku 60:llä, ja se tulee jakajaan: $P=\\Delta E/(60\\,\\Delta t)$.",

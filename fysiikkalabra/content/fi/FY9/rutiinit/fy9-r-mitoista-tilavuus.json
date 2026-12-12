@@ -15,7 +15,7 @@
     "**Kaava.** $V=l\\,w\\,h$",
     "**Muunnokset.** Ei tarvita: kaikki pituudet ovat yksikössä $\\text{cm}$, joten tulos on yksikössä $\\text{cm}^{3}$.",
     "**Sijoitus.** $V={{l}}\\,\\text{cm}\\cdot{{w}}\\,\\text{cm}\\cdot{{h}}\\,\\text{cm}$",
-    "**Vastaus.** $V={{a}}\\,\\text{cm^3}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Vastaus.** $V={{a}}\\,\\text{cm}^{3}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Yksikkö on $\\text{cm}^{3}$, koska kolme pituutta kerrotaan keskenään. Korkeus on yli $1\\,\\text{cm}$, joten tilavuuden luvun pitää olla suurempi kuin pohjan ala $l\\,w$."
    ]
   },
@@ -32,7 +32,7 @@
     "**Kaava.** $A=l\\,w$",
     "**Muunnokset.** Ei tarvita: kaikki pituudet ovat yksikössä $\\text{cm}$, joten tulos on yksikössä $\\text{cm}^{2}$.",
     "**Sijoitus.** $A={{l}}\\,\\text{cm}\\cdot{{w}}\\,\\text{cm}$",
-    "**Vastaus.** $A={{a}}\\,\\text{cm^2}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Vastaus.** $A={{a}}\\,\\text{cm}^{2}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Yksikkö on $\\text{cm}^{2}$, koska kaksi pituutta kerrotaan keskenään. Molemmat sivut ovat yli $1\\,\\text{cm}$, joten pinta-alan luvun pitää olla suurempi kuin kumpikaan sivu."
    ]
   }
