@@ -1172,6 +1172,8 @@ label.crit-rasti .pts{white-space:nowrap}
 @media print{.crit-points,.rubric-total,.rubric-more{display:none!important}}
 /* Edellinen luku / Seuraava luku (teacher 2026-10-29, build.py chapter_nav): two large targets at the end of a
    lesson, side by side when there is room, stacked on a phone; the chapter's name says where a link goes. */
+p.rutiini-linkki{max-width:calc(var(--measure) + 3rem);margin:2rem 0 0;font-size:var(--fs-small)}
+p.rutiini-linkki a{display:inline-block;min-height:44px;line-height:44px;font-weight:700;color:var(--accent-deep)}
 nav.chapter-nav{max-width:calc(var(--measure) + 3rem);display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin:3rem 0 1rem;padding-top:1.5rem;border-top:1px solid var(--line)}
 nav.chapter-nav a{display:flex;flex-direction:column;gap:.2rem;min-height:44px;padding:.75rem 1rem;border:1px solid var(--line);border-radius:var(--card-radius);background:var(--surface);color:var(--ink);text-decoration:none;font-size:var(--fs-small);line-height:1.35;overflow-wrap:anywhere}
 nav.chapter-nav a.next{text-align:right;grid-column:2}
@@ -2594,8 +2596,8 @@ main.local-course>details.fy9-about{max-width:none;margin:1.2rem 0;padding:.2rem
 .coach-heat-table{display:table!important;overflow:visible!important;width:100%;table-layout:fixed;border-collapse:separate;border-spacing:3px;margin:0}
 .coach-heat-table th,.coach-heat-table td{padding:0;border:0;background:none;vertical-align:middle;font-weight:600;font-size:var(--fs-small);line-height:1.2}
 .coach-heat-table thead th{text-align:center;font-weight:600;font-size:.7rem;overflow-wrap:normal;hyphens:none;word-break:normal}
-.coach-heat-table tbody th{text-align:left;width:20%;padding-right:.3rem;overflow-wrap:anywhere;hyphens:auto}
-.coach-heat-table thead td{width:20%}
+.coach-heat-table tbody th{text-align:left;width:26%;padding-right:.4rem;overflow-wrap:break-word;hyphens:auto}   /* work queue 69.8: a wider name column and a break inside a word only when a word is wider than the column ('vastaustekniikk|a' at 1280 px) */
+.coach-heat-table thead td{width:26%}
 .hm-short{display:none}
 .hm{display:flex;align-items:center;justify-content:center;gap:.3rem;width:100%;min-height:44px;padding:0;border:1px solid var(--line);border-radius:8px;font:700 var(--fs-ui) var(--sans);color:var(--ink);cursor:pointer}
 .hm:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
@@ -2623,7 +2625,7 @@ main.local-course>details.fy9-about{max-width:none;margin:1.2rem 0;padding:.2rem
 .coach-tierlist li{justify-content:flex-start;align-items:center}.coach-tierlist .coach-min{margin-left:auto}
 @media (max-width:40rem){
 .coach-heat-table .hm-full{display:none}.coach-heat-table .hm-short{display:inline}
-.coach-heat-table tbody th{width:22%}.coach-heat-table thead td{width:20%}
+.coach-heat-table tbody th{width:22%;overflow-wrap:anywhere}.coach-heat-table thead td{width:22%}
 .hm-n{display:none}
 .coach-heat-table{border-spacing:2px}
 }
