@@ -273,7 +273,8 @@ def _opt_peak(fid, label, peak, h=1.0):
     ax = Axes(f, (50, 232), (240, 52), x=(0, 8), y=(0, 1.9), xticks=[L0], yticks=[], xlabel=r"\lambda",
               ylabel=r"I", xfmt=lambda v: r"\lambda_0", grid=True)
     ax.curve(lambda l: _shape(l, L0), 0.05, 8, MUTED, 3, steps=160, dash="9 6")
-    ax.curve(lambda l: _shape(l, peak, h), 0.05, 8, INK, 3.5, steps=160)
+    f.line(ax.X(peak), ax.Y(0), ax.X(peak), ax.Y(h), INK, 3.5)
+    f.circle(ax.X(peak), ax.Y(h), 7, INK)
     for i, (dash, col, t) in enumerate(((None, INK, r"6000\,\text{K}"), ("9 6", MUTED, r"3000\,\text{K}"))):
         y = ax.Y(1.75 - 0.3 * i)
         f.line(ax.X(4.9), y, ax.X(5.9), y, col, 3.5 if i == 0 else 3, dash)
@@ -281,25 +282,25 @@ def _opt_peak(fid, label, peak, h=1.0):
     return f.svg()
 
 
-PK9 = ("Mustan kappaleen säteilyn spektri: vaaka-akselilla aallonpituus lambda, pystyakselilla säteilyn voimakkuus, "
-       "eikä korkeuksia ole piirretty mittakaavassa. Harmaa katkoviivakäyrä on alkuperäinen 3000 K:n käyrä, jonka huippu on "
-       "merkityn aallonpituuden lambda nolla kohdalla. Yhtenäinen käyrä on vaihtoehdon väite 6000 K:n käyrästä: ")
+PK9 = ("Mustan kappaleen säteilyn spektri: vaaka-akselilla aallonpituus lambda, pystyakselilla säteilyn voimakkuus. "
+       "Harmaa katkoviivakäyrä on alkuperäinen 3000 K:n käyrä, jonka huippu on merkityn aallonpituuden lambda nolla kohdalla. "
+       "Yhtenäinen pystyviiva ja piste osoittavat, missä vaihtoehdon mukaan 6000 K:n käyrän huippu on; uuden käyrän muotoa ei ole piirretty. Vaihtoehto: ")
 
 
 def opt_peak_half():
-    return _opt_peak("fy79-peak-half", PK9 + "sen huippu on puolet alkuperäisestä aallonpituudesta, ja käyrä on kapeampi.", L0 / 2)
+    return _opt_peak("fy79-peak-half", PK9 + "huippu on puolet alkuperäisestä aallonpituudesta.", L0 / 2)
 
 
 def opt_peak_double():
-    return _opt_peak("fy79-peak-double", PK9 + "sen huippu on kaksinkertaisella aallonpituudella, ja käyrä on leveämpi.", L0 * 2)
+    return _opt_peak("fy79-peak-double", PK9 + "huippu on kaksinkertaisella aallonpituudella.", L0 * 2)
 
 
 def opt_peak_taller():
-    return _opt_peak("fy79-peak-taller", PK9 + "sen huippu on samalla aallonpituudella kuin alkuperäisellä, mutta käyrä on korkeampi.", L0, 1.6)
+    return _opt_peak("fy79-peak-taller", PK9 + "huippu on samalla aallonpituudella kuin alkuperäisellä, mutta korkeammalla.", L0, 1.6)
 
 
 def opt_peak_quarter():
-    return _opt_peak("fy79-peak-quarter", PK9 + "sen huippu on neljäsosalla alkuperäisestä aallonpituudesta, ja käyrä on kapea.", L0 / 4)
+    return _opt_peak("fy79-peak-quarter", PK9 + "huippu on neljäsosalla alkuperäisestä aallonpituudesta.", L0 / 4)
 
 
 FIGURES = {"opt-peak-half": opt_peak_half, "opt-peak-double": opt_peak_double, "opt-peak-taller": opt_peak_taller, "opt-peak-quarter": opt_peak_quarter, "hero": hero, "wave": wave, "antenna": antenna, "spectrum": spectrum, "curves": curves,

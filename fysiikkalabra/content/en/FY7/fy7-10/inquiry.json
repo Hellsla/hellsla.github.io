@@ -73,7 +73,7 @@
         {
           "text": "It is reflected from the surface back into the air and does not enter the water.",
           "figure": "fy7-10/opt-ray-reflect",
-          "feedback": "Part of the light is indeed reflected, and the angle of reflection equals the angle of incidence, but most of the light enters the water. A ray going from air into water cannot be totally reflected, because total reflection is possible only from an optically denser material to a less dense one. The prediction is tested in the next stage."
+          "feedback": "Part of the light is indeed reflected, and the angle of reflection equals the angle of incidence, but most of the light enters the water. A ray going from air into water cannot be totally reflected, because total reflection is possible only from an optically denser material to a less dense one."
         }
       ]
     },

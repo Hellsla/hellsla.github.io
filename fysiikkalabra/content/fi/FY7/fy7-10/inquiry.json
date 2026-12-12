@@ -73,7 +73,7 @@
         {
           "text": "Se heijastuu pinnasta takaisin ilmaan eikä mene veteen.",
           "figure": "fy7-10/opt-ray-reflect",
-          "feedback": "Osa valosta todella heijastuu, ja heijastuskulma on yhtä suuri kuin tulokulma, mutta suurin osa valosta menee veteen. Ilmasta veteen tuleva säde ei voi heijastua kokonaan, koska kokonaisheijastus on mahdollinen vain optisesti tiheämmästä aineesta harvempaan. Ennustetta testataan seuraavassa vaiheessa."
+          "feedback": "Osa valosta todella heijastuu, ja heijastuskulma on yhtä suuri kuin tulokulma, mutta suurin osa valosta menee veteen. Ilmasta veteen tuleva säde ei voi heijastua kokonaan, koska kokonaisheijastus on mahdollinen vain optisesti tiheämmästä aineesta harvempaan."
         }
       ]
     },
