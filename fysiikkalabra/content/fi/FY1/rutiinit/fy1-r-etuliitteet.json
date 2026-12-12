@@ -14,7 +14,7 @@
         "**Periaate.** Suure pysyy samana, vaikka sen yksikkö vaihtuu. Muunnoskerroin saadaan yksiköiden välisestä yhteydestä.",
         "**Kaava.** Uusi arvo on muunnoskerroin kertaa annettu arvo: $s_\\text{uusi}=k\\cdot s_\\text{annettu}$.",
         "**Muunnos.** $1\\,\\text{mm}=10^{-3}\\,\\text{m}$, joten $k=10^{-3}$.",
-        "**Sijoitus.** $s={{s}}\\,\\text{mm}=10^{-3}\\cdot{{s}}\\,\\text{m}$",
+        "**Sijoitus.** $s=10^{-3}\\cdot{{s}}\\,\\text{m}$",
         "**Vastaus.** $s={{a}}\\,\\text{m}$. Lähtöarvossa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
         "**Järkevyys.** Yksikkö $\\text{m}$ on suurempi kuin $\\text{mm}$, joten luvun pitää pienentyä. Näin on: ${{s}}\\,\\text{mm}\\rightarrow{{a}}\\,\\text{m}$."
       ]
@@ -30,8 +30,8 @@
         "**Annettu ja kysytty.** Annettu: $s={{s}}\\,\\text{m}$. Kysytty: pituus yksikössä $\\text{km}$.",
         "**Periaate.** Suure pysyy samana, vaikka sen yksikkö vaihtuu. Muunnoskerroin saadaan yksiköiden välisestä yhteydestä.",
         "**Kaava.** Uusi arvo on muunnoskerroin kertaa annettu arvo: $s_\\text{uusi}=k\\cdot s_\\text{annettu}$.",
-        "**Muunnos.** $1\\,\\text{km}=10^{3}\\,\\text{m}\\;\\Rightarrow\\;1\\,\\text{m}=10^{-3}\\,\\text{km}$, joten $k=10^{-3}$.",
-        "**Sijoitus.** $s={{s}}\\,\\text{m}=10^{-3}\\cdot{{s}}\\,\\text{km}$",
+        "**Muunnos.** $1\\,\\text{km}=10^{3}\\,\\text{m}$, joten $1\\,\\text{m}=10^{-3}\\,\\text{km}$ ja $k=10^{-3}$.",
+        "**Sijoitus.** $s=10^{-3}\\cdot{{s}}\\,\\text{km}$",
         "**Vastaus.** $s={{a}}\\,\\text{km}$. Lähtöarvossa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
         "**Järkevyys.** Yksikkö $\\text{km}$ on suurempi kuin $\\text{m}$, joten luvun pitää pienentyä. Näin on: ${{s}}\\,\\text{m}\\rightarrow{{a}}\\,\\text{km}$."
       ]
@@ -47,8 +47,8 @@
         "**Annettu ja kysytty.** Annettu: $l={{l}}\\,\\text{nm}$. Kysytty: pituus yksikössä $\\mu\\text{m}$.",
         "**Periaate.** Suure pysyy samana, vaikka sen yksikkö vaihtuu. Muunnoskerroin saadaan yksiköiden välisestä yhteydestä.",
         "**Kaava.** Uusi arvo on muunnoskerroin kertaa annettu arvo: $l_\\text{uusi}=k\\cdot l_\\text{annettu}$.",
-        "**Muunnos.** $1\\,\\text{nm}=10^{-9}\\,\\text{m},\\ 1\\,\\mu\\text{m}=10^{-6}\\,\\text{m}\\;\\Rightarrow\\;1\\,\\text{nm}=10^{-3}\\,\\mu\\text{m}$, joten $k=10^{-3}$.",
-        "**Sijoitus.** $l={{l}}\\,\\text{nm}=10^{-3}\\cdot{{l}}\\,\\mu\\text{m}$",
+        "**Muunnos.** $1\\,\\text{nm}=10^{-9}\\,\\text{m}$ ja $1\\,\\mu\\text{m}=10^{-6}\\,\\text{m}$, joten $1\\,\\text{nm}=10^{-3}\\,\\mu\\text{m}$ ja $k=10^{-3}$.",
+        "**Sijoitus.** $l=10^{-3}\\cdot{{l}}\\,\\mu\\text{m}$",
         "**Vastaus.** $l={{a}}\\,\\mu\\text{m}$. Lähtöarvossa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
         "**Järkevyys.** Yksikkö $\\mu\\text{m}$ on suurempi kuin $\\text{nm}$, joten luvun pitää pienentyä. Näin on: ${{l}}\\,\\text{nm}\\rightarrow{{a}}\\,\\mu\\text{m}$."
       ]
@@ -64,8 +64,8 @@
         "**Annettu ja kysytty.** Annettu: $d={{d}}\\,\\mu\\text{m}$. Kysytty: pituus yksikössä $\\text{mm}$.",
         "**Periaate.** Suure pysyy samana, vaikka sen yksikkö vaihtuu. Muunnoskerroin saadaan yksiköiden välisestä yhteydestä.",
         "**Kaava.** Uusi arvo on muunnoskerroin kertaa annettu arvo: $d_\\text{uusi}=k\\cdot d_\\text{annettu}$.",
-        "**Muunnos.** $1\\,\\mu\\text{m}=10^{-6}\\,\\text{m},\\ 1\\,\\text{mm}=10^{-3}\\,\\text{m}\\;\\Rightarrow\\;1\\,\\mu\\text{m}=10^{-3}\\,\\text{mm}$, joten $k=10^{-3}$.",
-        "**Sijoitus.** $d={{d}}\\,\\mu\\text{m}=10^{-3}\\cdot{{d}}\\,\\text{mm}$",
+        "**Muunnos.** $1\\,\\mu\\text{m}=10^{-6}\\,\\text{m}$ ja $1\\,\\text{mm}=10^{-3}\\,\\text{m}$, joten $1\\,\\mu\\text{m}=10^{-3}\\,\\text{mm}$ ja $k=10^{-3}$.",
+        "**Sijoitus.** $d=10^{-3}\\cdot{{d}}\\,\\text{mm}$",
         "**Vastaus.** $d={{a}}\\,\\text{mm}$. Lähtöarvossa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
         "**Järkevyys.** Yksikkö $\\text{mm}$ on suurempi kuin $\\mu\\text{m}$, joten luvun pitää pienentyä. Näin on: ${{d}}\\,\\mu\\text{m}\\rightarrow{{a}}\\,\\text{mm}$."
       ]
@@ -82,7 +82,7 @@
         "**Periaate.** Suure pysyy samana, vaikka sen yksikkö vaihtuu. Muunnoskerroin saadaan yksiköiden välisestä yhteydestä.",
         "**Kaava.** Uusi arvo on muunnoskerroin kertaa annettu arvo: $t_\\text{uusi}=k\\cdot t_\\text{annettu}$.",
         "**Muunnos.** $1\\,\\text{ms}=10^{-3}\\,\\text{s}$, joten $k=10^{-3}$.",
-        "**Sijoitus.** $t={{t}}\\,\\text{ms}=10^{-3}\\cdot{{t}}\\,\\text{s}$",
+        "**Sijoitus.** $t=10^{-3}\\cdot{{t}}\\,\\text{s}$",
         "**Vastaus.** $t={{a}}\\,\\text{s}$. Lähtöarvossa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
         "**Järkevyys.** Yksikkö $\\text{s}$ on suurempi kuin $\\text{ms}$, joten luvun pitää pienentyä. Näin on: ${{t}}\\,\\text{ms}\\rightarrow{{a}}\\,\\text{s}$."
       ]
@@ -99,7 +99,7 @@
         "**Periaate.** Suure pysyy samana, vaikka sen yksikkö vaihtuu. Muunnoskerroin saadaan yksiköiden välisestä yhteydestä.",
         "**Kaava.** Uusi arvo on muunnoskerroin kertaa annettu arvo: $m_\\text{uusi}=k\\cdot m_\\text{annettu}$.",
         "**Muunnos.** $1\\,\\text{mg}=10^{-3}\\,\\text{g}$, joten $k=10^{-3}$.",
-        "**Sijoitus.** $m={{m}}\\,\\text{mg}=10^{-3}\\cdot{{m}}\\,\\text{g}$",
+        "**Sijoitus.** $m=10^{-3}\\cdot{{m}}\\,\\text{g}$",
         "**Vastaus.** $m={{a}}\\,\\text{g}$. Lähtöarvossa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
         "**Järkevyys.** Yksikkö $\\text{g}$ on suurempi kuin $\\text{mg}$, joten luvun pitää pienentyä. Näin on: ${{m}}\\,\\text{mg}\\rightarrow{{a}}\\,\\text{g}$."
       ]
