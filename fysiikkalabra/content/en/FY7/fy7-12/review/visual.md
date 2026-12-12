@@ -1,11 +1,10 @@
-VERDICT: FAIL
-CONTENT-HASH: 945dd9a1b08a53fa
+VERDICT: PASS
+CONTENT-HASH: c202ef7e4516902b
 
 ## Blocking
-- [Major] Prediction 2 option figures (fy7-12/opt-*) — the label "n_2 = 1.46 (kuorilasi)" is Finnish on the English page, four times; "air" next to it is translated — add kuorilasi -> cladding glass to content/en/FY7/fy7-12/figures.json.
 
 ## Polish
-- [Minor] Same figures — at 360 px the labels are about 11 px; acceptable, but enlarge the label if the figure is redrawn.
+- [Minor] opt-kuori-* — the n_2 labels render at about 9 px at 360 px; the air and cladding panels have different frame widths. Larger labels and equal frames would help.
 
 ## Checked
-- batch delta review: opened, at 360 and 768 px, element captures of the option figures rebuilt from the current preview (stage captures of fy7-9, fy7-10 and fy7-14 predate a later figure fix, so I judged the rebuilt page); not the contact sheets. Each option shows the same fibre twice (air, cladding) with equal base drawing; the exercise figures are fine.
+batch delta review (round 2): Prediction 2 air/cladding figures (cladding glass, air labels translated; ray in air reflects, in cladding refracts out) and the exercise choice figures. Own element captures at 360 and 768 px of each picture-option task from the rebuilt English preview (all details opened); no horizontal overflow.

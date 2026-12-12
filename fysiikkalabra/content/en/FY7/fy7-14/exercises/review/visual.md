@@ -1,14 +1,13 @@
-VERDICT: FAIL
-CONTENT-HASH: 8cec85c55e0310f4
+VERDICT: PASS
+CONTENT-HASH: 44f9c78910463667
 
 ## Blocking
-- [Major] fy7-14 exercise option figures (fy7-14/pick-*) — the middle layer is labelled "kalvo, n = 1.33" in Finnish on the English page, in all four options — add kalvo -> film (and vesi -> water, lasi -> glass for the concept task) to content/en/FY7/fy7-14/figures.json.
 
 ## Polish
-- [Minor] The lambda/2 circle sits on the left of the stack and is the same size in each option; good, keep.
+- [Minor] The larger lambda/2 marker touches the left frame edge in the "both" option; a little more left margin would help.
 
 ## Checked
-- Opened at 360 and 768 px the element captures of the task's four option figures (rebuilt preview), not the other tasks. Equal base, markers legible at 360 px, colour not alone (circle plus label).
+- Rebuilt English preview; own element captures at 360 and 768 px of the four pick-* option figures (both, low, up, none) and of the concept task. Labels air/film/glass in English, markers legible, no overflow.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 3 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4
