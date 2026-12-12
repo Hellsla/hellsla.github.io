@@ -1,14 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: c07b770269aa34eb
+CONTENT-HASH: c7a65dd9ae174043
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] inquiry.json Ennuste 2: the range $1{,}7$–$3{,}3\,\text{eV}$ is two formulas and can break at the dash; set it as one.
+- [Minor] Ennusta figure options are qualitative sketches; the axes carry symbols and ticks only where the task needs them, which is consistent within the stage.
 
 ## Checked
-Delta. The premises and the cooler-gas paragraph were judged from the diff and from the Finnish capture open-ennusta-1280-1 (same formulas and layout); the added sentence "Absorptio tarkoittaa valon imeytymistä aineeseen" is clear and in S2 register (the paragraph is split into short sentences, one idea each). Layout checks green at all widths.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+- batch delta review: opened the four Ennusta option figures (fig-2..5, 390 px montage) and, for fy8-16, the stage-ennusta-390 capture: axes with LaTeX labels, no clipping, options distinguishable, figure sits under its option text.
