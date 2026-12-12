@@ -746,47 +746,45 @@
     open(sel && pool.has(sel) ? sel : '');
     heat.hidden = false;
   };
-  // 78.2: the Osaaminen view starts with a short summary by topic (chapter) of what the model already says: the number of cells in each state, nothing computed
-  // that the heat map does not show. Two questions: what do I know (Vahva, Kehittyy), what should I practise (Harjoittele, Ei vielä; a cell with little evidence is "Ei vielä")
+  // 78.2: the Osaaminen view starts with one short list by topic (chapter), one state each, from the cells of the competency model and nothing else (no number is made up):
+  // Ei vielä = no area of the topic has evidence ("few" counts as none); otherwise the weakest state with evidence: Harjoittele, else Kehittyy, else Vahva ("strongdue" is Vahva).
+  // Harjoittele is a link to the easiest task of the topic not yet tried. The practice exam is not a topic: it is in the minikokeet row of Harjoittele.
   const sum = document.getElementById('coach-sum');
   function showSum(res) {
     if (!sum) return;
-    const view = within(index, st.courses), topics = json2(sum.dataset.topics) || {}, have = [], todo = [], order = [];
+    const view = within(index, st.courses), topics = json2(sum.dataset.topics) || {}, order = [], exam = new Set(Object.keys(index.koetila || {}));
     const tasksOf = new Map();
     for (const tk of view.tasks) for (const c of compsOf(tk)) tasksOf.set(tk.unit + '|' + c, true);
-    const by = new Map();   // topic (chapter) -> the states its measured areas are in
-    let any = false;
+    const seen = new Set(evidence(d.log, index).map((e) => e.task)), by = new Map();
     for (const u of view.units) {
-      if (!by.has(u.chapter)) { by.set(u.chapter, { strong: 0, growing: 0, practise: 0, none: 0 }); order.push(u.chapter); }
-      const n = by.get(u.chapter);
+      if (exam.has(u.id)) continue;
+      if (!by.has(u.chapter)) { by.set(u.chapter, { strong: 0, growing: 0, practise: 0, units: new Set() }); order.push(u.chapter); }
+      const n = by.get(u.chapter); n.units.add(u.id);
       for (const c of COMPS) {
-        const k = u.id + '|' + c, cell = res.cells[k];
-        if (!tasksOf.has(k) || !cell) continue;
-        const s = cell.state === 'strongdue' ? 'strong' : cell.state === 'few' ? 'none' : cell.state;
-        n[s]++; if (s !== 'none') any = true;
+        const cell = res.cells[u.id + '|' + c];
+        if (!tasksOf.has(u.id + '|' + c) || !cell) continue;
+        const s = cell.state === 'strongdue' ? 'strong' : cell.state;
+        if (s in n) n[s]++;
       }
     }
+    const ul = el('ul'); let any = false;
     for (const ch of order) {
-      const n = by.get(ch), name = topics[ch] || fmt(T.chapter, { n: ch });
-      const row = (states) => {
-        const li = el('li'), words = el('span', 'coach-st');
-        li.append(el('span', '', name));
-        states.forEach((s, i) => { if (i) words.append(document.createTextNode(' · ')); const m = el('span', '', MARK[s]); m.setAttribute('aria-hidden', 'true'); words.append(m, document.createTextNode(' ' + (s === 'none' ? T.sum_none : T['state_' + s]))); });
-        li.append(words); return li;
-      };
-      const good = ['strong', 'growing'].filter((s) => n[s]), weak = ['practise', 'none'].filter((s) => n[s]);
-      if (good.length) have.push(row(good));
-      if (weak.length) todo.push(row(weak));
+      const n = by.get(ch), li = el('li'), name = topics[ch] || fmt(T.chapter, { n: ch });
+      const state = n.practise ? 'practise' : n.growing ? 'growing' : n.strong ? 'strong' : 'none';
+      if (state !== 'none') any = true;
+      li.append(el('span', '', name));
+      if (state === 'practise') {
+        const pool = view.tasks.filter((x) => n.units.has(x.unit)).sort((x, y) => (x.tier || 2) - (y.tier || 2) || x.min - y.min);
+        const go = pool.find((x) => !seen.has(x.id)) || pool[0], a = el('a', 'coach-st', T.state_practise);
+        if (go) { a.href = go.href; a.setAttribute('aria-label', T.state_practise + ': ' + name); li.append(a); } else li.append(el('span', 'coach-st', T.state_practise));
+      } else li.append(el('span', 'coach-st', state === 'none' ? T.sum_none : T['state_' + state]));
+      ul.append(li);
     }
     const parts = [];
     if (!any) {   // nothing measured yet: one line and the way to start
       const a = el('a', '', T.start); a.href = page.dataset.diag || 'fy9-koe.html#testi-ohje';
       const p = el('p', 'coach-sum-none', T.state_none + '. '); p.append(a); parts.push(p);
-    } else {
-      const block = (h, rows) => { if (!rows.length) return; const w = el('div', 'coach-sum-block'), ul = el('ul'); ul.append(...rows); w.append(el('h2', '', h), ul); parts.push(w); };
-      block(T.know_have, have); block(T.know_todo, todo);
-      parts.push(el('p', 'coach-note', T.note));
-    }
+    } else parts.push(ul, el('p', 'coach-note', T.note));
     sum.replaceChildren(...parts);
   }
   const todayRow = document.getElementById('coach-todayrow');

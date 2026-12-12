@@ -301,6 +301,13 @@ with sync_playwright() as pw:
             expect(f"{lang} {w}px: with a log there is ONE recommendation (78.2): no second list of competing ones", p.locator("li.coach-rec").count() == 0 and p.locator("#coach-one a.coach-go").count() == 1
                    and p.locator("#coach-one .coach-why").inner_text() in {T["why_wrong"], T["why_new"], T["why_more"]} | {re.sub(r"\{n\}", str(i), T["why_stale"]) for i in range(0, 400)})
             views(p, "know")
+            rows = p.locator("#coach-sum li")
+            words = {T["sum_none"], T["state_practise"], T["state_growing"], T["state_strong"]}
+            expect(f"{lang} {w}px: the summary is one list by topic with ONE state each (Ei vielä, Harjoittele, Kehittyy or Vahva), no mark, no topic twice, and the practice exam is no topic",
+                   1 <= rows.count() <= 6 and all(rows.nth(i).locator(".coach-st").inner_text() in words for i in range(rows.count()))
+                   and len(set(rows.all_inner_texts())) == rows.count() and not p.locator("#coach-sum h2").count() and "harjoituskoe" not in p.locator("#coach-sum").inner_text().lower(), p.locator("#coach-sum").inner_text()[:200])
+            expect(f"{lang} {w}px: Harjoittele in the summary is a link to a task of that topic", all(rows.nth(i).locator("a.coach-st").get_attribute("href") for i in range(rows.count()) if rows.nth(i).locator("a.coach-st").count()))
+            views(p, "know")
             comps = p.locator("div.coach-comp")
             expect(f"{lang} {w}px: the competency list has the six areas, flat (no box inside the box), each with its units, a word and a mark", comps.count() == 6 and p.locator("#coach-areas details").count() == 0, comps.count())
             body = p.locator("#coach-areas").inner_text()

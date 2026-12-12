@@ -3117,3 +3117,5 @@ body.has-daybar{padding-bottom:4.5rem}
 @media print{.coach-daybar{display:none}}
 .coach-pathtasks .coach-min{align-self:center;grid-column:auto;grid-row:auto}
 .coach-pathtoday{margin-top:1.1rem}
+.coach-sum li a.coach-st{font-weight:600;color:var(--accent-deep);display:inline-flex;align-items:center;min-height:40px}
+.coach-sum>ul{margin-top:0}
