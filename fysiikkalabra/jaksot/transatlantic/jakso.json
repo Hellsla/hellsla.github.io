@@ -600,6 +600,17 @@
         },
         {
           "type": "teksti",
+          "id": "case-isar",
+          "title": "Isar Aerospace (Germany): a small launcher",
+          "text": [
+            "Isar Aerospace is a German company. Its Spectrum rocket is 28 m tall and 2 m in diameter, has ten engines and is designed to carry up to 1000 kg to low Earth orbit. Spectrum's first test flight in 2025 flew for 30 seconds. On 5 September 2026 its second flight lifted off from Andøya Spaceport in Norway and reached orbit, carrying six commercial and educational CubeSats and an experiment. ESA says this was the first European company to reach orbit with its own launch vehicle.",
+            "Physics question: A satellite in low orbit moves at about $7.8\\,\\text{km/s}$. Compare its kinetic energy per kilogram with the energy per kilogram needed to lift it $400\\,\\text{km}$ against gravity (use $g \\approx 9\\,\\text{m/s}^2$). Which is larger, and what does that tell you about what a launcher mostly has to do?",
+            "In your project: the first flight ended after 30 seconds and the second reached orbit. How will your team record a failed test so the next version of your prototype learns from it?",
+            "Source: ESA, 'Isar Aerospace achieves first launch to orbit from continental Europe', 5 September 2026 (esa.int). Status checked 2026-12-12."
+          ]
+        },
+        {
+          "type": "teksti",
           "id": "case-varda",
           "title": "Varda Space: returning from orbit",
           "text": [
@@ -633,6 +644,10 @@
             {
               "title": "SpinLaunch",
               "url": "https://www.spinlaunch.com/"
+            },
+            {
+              "title": "ESA: Isar Aerospace reaches orbit (2026)",
+              "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Boost/Isar_Aerospace_achieves_first_launch_to_orbit_from_continental_Europe"
             },
             {
               "title": "Varda Space Industries: W-5",
