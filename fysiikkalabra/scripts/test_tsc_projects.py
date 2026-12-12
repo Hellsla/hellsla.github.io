@@ -34,7 +34,14 @@ expect("the filter's labels name every mission", all(f'for="kf-{m}"' in html for
 expect("a picture of a mission is hidden with it (the habitat figure belongs to A)", 'data-mission="a"' in html and all(x.get("mission") == "a" for x in page["blocks"] if x.get("id") == "fig-habitat"))
 low = html.lower()
 expect("nothing stored or tracked: no form, input of text, storage or network call", "<form" not in low and 'type="text"' not in low and "localstorage" not in pathlib.Path(jaksot.ROOT / "templates" / "projektit.js").read_text().lower() and "fetch(" not in pathlib.Path(jaksot.ROOT / "templates" / "projektit.js").read_text())
-expect("the table has no invented duration, difficulty or result column", not re.search(r"duration|difficulty|outcome|result", " ".join(next(b for b in page["blocks"] if b["type"] == "projektit")["head"]).lower()))
+_pb = next(b for b in page["blocks"] if b["type"] == "projektit")
+expect("a duration, level and result column is never invented: it exists only as the page's own six-name head, and the page then says the values are proposed", len(_pb["head"]) == 3 or (len(_pb["head"]) == 6 and all("proposed" in h.lower() for h in _pb["head"][3:]) and "proposed" in _pb.get("note", "").lower()), _pb["head"])
+_six = copy.deepcopy(d); _pg6 = next(p for p in _six["pages"] if p["file"] == PAGE); _pb6 = next(b for b in _pg6["blocks"] if b["type"] == "projektit")
+_pb6["head"] = ["Project", "Mission", "Question", "Duration", "Level", "Result"]; _pb6["note"] = "N"
+for _b in _pg6["blocks"]:
+    if _b["type"] == "kortit" and _b.get("mission"):
+        for _i, _c in enumerate(_b["cards"]): _c.update(duration=f"{_i+1} h", level="easy", result="a poster")
+expect("six columns: the extra cells come from the cards and the note stands under the table", (lambda h: h.count("<td data-label=\"Duration\">") == 12 and 'data-label="Result">a poster</td>' in h and '<p class="kr-table-note">N</p>' in h)(jaksot._projects(_six, next(b for b in _pg6["blocks"] if b["type"] == "projektit"))))
 expect("no money, prize or promise wording in the page", not re.search(r"€|\bEUR\b|guarantee|prize", jaksot.json.dumps(page)))
 
 # derivation: a card's text changed in a copy changes its table row, nothing else
