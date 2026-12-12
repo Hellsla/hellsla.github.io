@@ -23,6 +23,10 @@ In a browser:
     none when off or with reduced motion, no files, no network, no errors
   - Nimi + kysymys: one spin draws a name (wheel) and a question (independent crypto draw); both lists pasted, names converted to
     Etunimi S; removal applies to both; Nollaa restores both; no question left: the name alone; the large view shows both; nothing stored
+  - scoring (teacher 2026-12-12): after a draw ✓ (meni oikein) / ✗ (meni väärin) count beside the wheel (✓ 3 · ✗ 1), the same button again takes
+    a mark back and the other one changes it, a name shows its own small ✓/✗ tally, Nollaa zeroes everything; the score lives in memory only:
+    a reload zeroes it, localStorage holds the same settings as before, no name or score in any storage, no network request
+  - symbol buttons: every control of the wheel has an aria-label equal to its title (Finnish and English) and no long visible text
   - 390 px wide: the card fits the screen, the buttons are at least 40 px high, nothing sticks out
 Exit status 1 on any failure."""
 import os, pathlib, sys
@@ -202,11 +206,11 @@ with sync_playwright() as pw:
     res = page.inner_text("#wheelResult")
     page.click("#langBtn")
     check(page.inner_text("#wheelResult") == res, "the language switch leaves the drawn name alone")
-    check(page.inner_text("#wheelSpin") == "Spin" and page.inner_text("#wheelTabNames") == "Names", "English texts: Spin, Names")
+    check(page.get_attribute("#wheelSpin", "aria-label") == "Spin" and page.get_attribute("#wheelTabNames", "aria-label") == "Names", "English labels: Spin, Names")
     check("Student 1" in page.get_attribute("#wheelNames", "placeholder"), "English example 'Student 1'")
     check("Lucky wheel" in page.get_attribute("#wheelSvg", "aria-label"), "the wheel's label is translated")
     page.click("#langBtn")
-    check(page.inner_text("#wheelSpin") == "Pyöräytä", "Finnish again")
+    check(page.get_attribute("#wheelSpin", "aria-label") == "Pyöräytä" and page.get_attribute("#wheelSpin", "title") == "Pyöräytä", "Finnish again")
     # what the browser holds
     held = page.evaluate("""async () => {
       const out = {ls: JSON.stringify({...localStorage}), ss: JSON.stringify({...sessionStorage}), ck: document.cookie, idb: ''};
@@ -342,7 +346,7 @@ with sync_playwright() as pw:
         check(reqs == [], f"{tag}: no network request in the questions mode")
         # English
         page.click("#langBtn")
-        check(page.inner_text("#wheelTabQ") == "Questions" and page.inner_text("#wheelBig") == "Show large", f"{tag}: English: Questions, Show large")
+        check(page.get_attribute("#wheelTabQ", "aria-label") == "Questions" and page.get_attribute("#wheelBig", "aria-label") == "Show large", f"{tag}: English: Questions, Show large")
         check(page.get_attribute("#wheelQuestions", "placeholder").startswith("Question 1"), f"{tag}: English example 'Question 1'")
         page.click("#langBtn")
 
@@ -366,7 +370,7 @@ with sync_playwright() as pw:
         seq = []
         for _ in range(4):
             page.keyboard.press("Tab"); seq.append(page.evaluate("document.activeElement.id"))
-        check(set(seq) <= {"wheelSpin", "wheelReset", "wheelBigClose"} and len(set(seq)) == 3, f"{tag}: Tab cycles Spin, Nollaa, Sulje ({seq})")
+        check(set(seq) <= {"wheelSpin", "wheelOk", "wheelNo", "wheelReset", "wheelSound", "wheelBigClose"} and len(set(seq)) == 4, f"{tag}: Tab stays among the large view's buttons ({seq})")
         page.keyboard.press("Escape")
         check(not page.evaluate("document.getElementById('wheel').classList.contains('wheel-big')"), f"{tag}: Esc closes the large view")
         check(page.evaluate("document.activeElement.id") == "wheelBig", f"{tag}: focus returns to Näytä isona")
@@ -394,11 +398,11 @@ with sync_playwright() as pw:
         page.on("request", lambda r: reqs.append(r.url) if not r.url.startswith(("file:", "data:", "blob:", "about:")) else None)
         page.on("pageerror", lambda e: errs.append(str(e)))
         page.goto(PAGE); open_wheel(page); reqs.clear()
-        check(page.get_attribute("#wheelSound", "data-on") == "true" and "päällä" in page.inner_text("#wheelSound"), f"{tag}: the sound is on by default and says so")
+        check(page.get_attribute("#wheelSound", "data-on") == "true" and "päällä" in page.get_attribute("#wheelSound", "aria-label"), f"{tag}: the sound is on by default and says so")
         check(page.evaluate("window.__snd.contexts") == 0, f"{tag}: no AudioContext before the Spin click")
         if not soundOn:
             page.click("#wheelSound")
-            check(page.get_attribute("#wheelSound", "data-on") == "false" and "pois" in page.inner_text("#wheelSound"), f"{tag}: the button switches the sound off and says so")
+            check(page.get_attribute("#wheelSound", "data-on") == "false" and "pois" in page.get_attribute("#wheelSound", "aria-label"), f"{tag}: the button switches the sound off and says so")
             check(page.get_attribute("#wheelMute", "display") == "inline", f"{tag}: the icon shows the muted state")
             check('"sound":false' in page.evaluate("localStorage.getItem('kiviruukki.wheel')"), f"{tag}: the choice is remembered (the setting only)")
         page.fill("#wheelMax", "10"); page.press("#wheelMax", "Tab")
@@ -419,7 +423,7 @@ with sync_playwright() as pw:
             page.click("#wheelSound")
             page.screenshot(path=os.path.join(SHOTS, "onnenpyora-1280-aani-pois.png"))
             page.click("#langBtn")
-            check(page.inner_text("#wheelSoundTxt") == "Sound off", "English: Sound off")
+            check(page.get_attribute("#wheelSound", "aria-label") == "Sound off" and page.get_attribute("#wheelSound", "title") == "Sound off", "English: Sound off")
             page.click("#wheelBig")
             check(page.is_visible("#wheelSound"), "the sound button is also in the large view")
             page.screenshot(path=os.path.join(SHOTS, "onnenpyora-1280-isona-aani.png"))
@@ -522,7 +526,7 @@ with sync_playwright() as pw:
         if SHOTS: page.screenshot(path=os.path.join(SHOTS, f"onnenpyora-{w}-nimi-kysymys-isona.png"))
         page.keyboard.press("Escape")
         page.click("#langBtn")
-        check(page.inner_text("#wheelTabB") == "Name + question", f"{tag}: English tab text")
+        check(page.get_attribute("#wheelTabB", "aria-label") == "Name + question", f"{tag}: English tab label")
         held = page.evaluate("() => JSON.stringify([{...localStorage}, {...sessionStorage}, document.cookie])")
         check(not any(x in held for x in ("Opiskelija", "Henkilö", "Kolmas", "Kysymys", "example.invalid")), f"{tag}: no name or question in localStorage, sessionStorage or cookies")
         check(reqs == [], f"{tag}: no network request")
@@ -581,6 +585,91 @@ with sync_playwright() as pw:
             page.click("#wheelTabNums")
             page.screenshot(path=os.path.join(SHOTS, f"onnenpyora-{w}-numerot.png"))
         ctx.close()
+
+    # ---- scoring: ✓ / ✗ after a draw, in memory only ------------------------------------------------------------------
+    ctx, page, reqs, errs = open_page(br, reduced=True)
+    open_wheel(page); reqs.clear()      # the page's own font stylesheet is not the wheel's
+    page.click("#wheelTabNames")
+    page.fill("#wheelNames", "Testinimi Alfa")                      # one made-up name: every draw is the same name
+    ls0 = page.evaluate("localStorage.getItem('kiviruukki.wheel')")
+    check(page.is_disabled("#wheelOk") and page.is_disabled("#wheelNo"), "scoring: ✓ and ✗ are disabled before a draw")
+    page.click("#wheelSpin")
+    check(not page.is_disabled("#wheelOk") and not page.is_disabled("#wheelNo"), "scoring: ✓ and ✗ are enabled after a draw")
+    page.click("#wheelOk")
+    check(page.inner_text("#wheelOkN") == "1" and page.inner_text("#wheelNoN") == "0" and page.get_attribute("#wheelOk", "aria-pressed") == "true", "scoring: ✓ counts one and is pressed")
+    check(page.inner_text("#wheelResult .wheel-tally") == "✓1 ✗0", "scoring: the name shows a small tally beside it")
+    page.click("#wheelOk")
+    check(page.inner_text("#wheelOkN") == "0" and page.get_attribute("#wheelOk", "aria-pressed") == "false" and page.locator("#wheelResult .wheel-tally").count() == 0, "scoring: ✓ again takes the mark back")
+    page.click("#wheelNo"); page.click("#wheelOk")
+    check(page.inner_text("#wheelOkN") == "1" and page.inner_text("#wheelNoN") == "0", "scoring: ✓ after ✗ changes the mark, never counts twice")
+    page.click("#wheelSpin"); check(page.get_attribute("#wheelOk", "aria-pressed") == "false", "scoring: a new draw starts unmarked")
+    page.click("#wheelNo")
+    page.click("#wheelSpin"); page.click("#wheelOk")
+    check((page.inner_text("#wheelOkN"), page.inner_text("#wheelNoN")) == ("2", "1"), "scoring: the totals beside the wheel read ✓ 2 · ✗ 1")
+    check(page.inner_text("#wheelResult .wheel-tally") == "✓2 ✗1", "scoring: the same name collects its own tally (✓2 ✗1)")
+    check("2" in page.inner_text("#wheelScoreSr") and "1" in page.inner_text("#wheelScoreSr") and "Oikein" in page.inner_text("#wheelScoreSr"), "scoring: a status line tells the totals to a screen reader")
+    after = page.evaluate("localStorage.getItem('kiviruukki.wheel')")
+    held = page.evaluate("JSON.stringify({ls: {...localStorage}, ss: {...sessionStorage}, ck: document.cookie})")
+    check(after == ls0 and "Testinimi" not in held and "score" not in held.lower() and "✓" not in held, f"scoring: nothing of the score or a name is stored ({after})")
+    check(reqs == [], f"scoring: no network request ({reqs})")
+    page.click("#langBtn")
+    check(page.get_attribute("#wheelOk", "aria-label") == "Correct" and page.get_attribute("#wheelNo", "title") == "Wrong" and "Correct 2, wrong 1" in page.inner_text("#wheelScoreSr"), "scoring: English labels and status")
+    page.click("#langBtn")
+    page.click("#wheelReset")
+    check((page.inner_text("#wheelOkN"), page.inner_text("#wheelNoN")) == ("0", "0") and page.is_disabled("#wheelOk"), "scoring: Nollaa zeroes the score")
+    page.click("#wheelSpin"); page.click("#wheelOk"); page.click("#wheelTabNums")
+    check(page.inner_text("#wheelOkN") == "1" and page.is_disabled("#wheelOk"), "scoring: the total stays when the mode changes, nothing to mark until the next draw")
+    page.click("#wheelSpin"); page.click("#wheelNo")
+    check(page.locator("#wheelResult .wheel-tally").count() == 0 and (page.inner_text("#wheelOkN"), page.inner_text("#wheelNoN")) == ("1", "1"), "scoring: numbers count in the total, with no per-number tally")
+    # buttons while the wheel turns (real animation) are locked
+    ctx.close()
+    ctx, page, reqs, errs = open_page(br)
+    open_wheel(page)
+    page.click("#wheelSpin")
+    check(page.is_disabled("#wheelOk") and page.is_disabled("#wheelNo"), "scoring: ✓ and ✗ are locked while the wheel turns")
+    page.wait_for_function("!document.getElementById('wheelSpin').disabled", timeout=9000)
+    check(not page.is_disabled("#wheelOk"), "scoring: ✓ and ✗ unlock when it stops")
+    ctx.close()
+    # a reload zeroes the score
+    ctx, page, reqs, errs = open_page(br, reduced=True)
+    open_wheel(page); page.click("#wheelSpin"); page.click("#wheelOk"); page.reload(); page.wait_for_selector("#wheel", state="attached"); open_wheel(page)
+    check((page.inner_text("#wheelOkN"), page.inner_text("#wheelNoN")) == ("0", "0"), "scoring: a reload zeroes the score")
+    check(not errs, "scoring: no page errors: " + "; ".join(errs))
+    ctx.close()
+
+    # ---- symbol buttons: aria-label = title, little visible text, fi and en ---------------------------------------------
+    ctx, page, reqs, errs = open_page(br, reduced=True)
+    open_wheel(page)
+    page.click("#wheelTabB")                                     # shows both list panes
+    for lang in ("fi", "en"):
+        bad = page.evaluate("""() => [...document.querySelectorAll('#wheel button:not(.card-close):not(#wheelNums button), #wheel .wheel-check, #wheel .wheel-row')].map(e => {
+          const c = e.matches('label') ? e.querySelector('input') : e;
+          const al = (c.getAttribute('aria-label') || '').trim(), ti = (e.getAttribute('title') || '').trim();
+          const vis = [...e.querySelectorAll(':scope > span:not(.wheel-cnt), :scope > svg')].length;
+          const txt = [...e.childNodes].filter(n => n.nodeType === 3).map(n => n.data.trim()).join('');
+          return (al && ti && al === ti && !txt) ? null : (e.id || e.className) + ': ' + JSON.stringify([al, ti, txt]); }).filter(Boolean)""")
+        check(bad == [], f"symbol buttons ({lang}): every control has an aria-label equal to its title and no text of its own ({bad})")
+        page.click("#langBtn")
+    ctx.close()
+    ctx, page, reqs, errs = open_page(br, reduced=True)
+    open_wheel(page)
+    page.click("#wheelSpin"); page.click("#wheelBig")
+    check(page.is_visible("#wheelOk") and page.is_visible("#wheelNo"), "scoring: ✓ and ✗ are in the large view")
+    page.click("#wheelOk"); check(page.inner_text("#wheelOkN") == "1", "scoring: ✓ works in the large view")
+    ctx.close()
+    # screenshots (names, with a tally) at 360 and 1280 px
+    if SHOTS:
+        for (w, h) in ((1280, 720), (360, 780)):
+            ctx, page, reqs, errs = open_page(br, width=w, height=h, reduced=True, touch=(w < 500))
+            open_wheel(page); page.click("#wheelTabNames")
+            page.fill("#wheelNames", "\n".join(["Testinimi Alfa", "Testinimi Beeta", "Testinimi Gamma", "Testinimi Delta", "Testinimi Epsilon"]))
+            for k in range(6):
+                page.click("#wheelSpin"); page.click("#wheelOk" if k % 3 else "#wheelNo")
+            page.evaluate("document.querySelector('.wheel-body').scrollTop = 0")
+            page.screenshot(path=os.path.join(SHOTS, f"onnenpyora-{w}-pisteet.png"))
+            page.click("#wheelBig"); page.wait_for_timeout(200)
+            page.screenshot(path=os.path.join(SHOTS, f"onnenpyora-{w}-pisteet-isona.png"))
+            ctx.close()
     br.close()
 
 print("FAILED" if fails else "all ok")
