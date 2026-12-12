@@ -16,7 +16,7 @@ computed twice, independently (Decimal and exact Fractions), rounded half up wit
 rounding is a tie (or nearer than 1e-6 of one), whose sn would be ambiguous (1200 with 3 digits), or whose wrong-answer values
 the page could not tell apart from the right one is dropped and counted (4.2-4.4).
 No student data is collected here: this is a build-time tool and writes nothing a browser sends anywhere."""
-import argparse, itertools, json, pathlib, re, sys
+import argparse, itertools, json, pathlib, re, struct, sys
 from decimal import Decimal, ROUND_HALF_UP, localcontext
 from fractions import Fraction
 
@@ -31,7 +31,11 @@ SEPARATION = Fraction(5, 2)      # 4.4.3: a wrong value is at least 2.5 acceptan
 MIN_PER_VARIANT = 50             # fewer survivors than this means the template is wrong, not that the grid is small
 MIN_PER_CONTEXT = 5
 MIN_TESTS = 4                    # 4.5: typical, lower bound, upper bound, rounding boundary
-TASK_KINDS = ("numero",)
+TASK_KINDS = ("numero", "valinta")
+PICS = ROOT / "assets" / "pics"      # a variant's picture is `pics/<course>/<file>` here (work queue 46.8); a test points this elsewhere
+PIC_MAX_BYTES = 150 * 1024
+PIC_RE = re.compile(r"^pics/[a-z0-9]+/[A-Za-z0-9._-]+\.(png|webp)$")
+MAX_OPTIONS = 6
 ID_RE = re.compile(r"^[a-z0-9]+-r-[a-z0-9-]+$")
 NAME_RE = re.compile(r"^[a-z][a-zA-Z0-9_]*$|^[A-Za-z]$")
 
@@ -295,6 +299,59 @@ def sn_of(spec, svars):
     return min(svars[n] for n in names)
 
 
+# ---- choice tasks (46.8) and pictures ---------------------------------------------------------------------------------
+def count_sn(s):
+    """The significant digits a decimal string shows, or 0 when the reading is ambiguous (a whole number ending in zeros: 1200)."""
+    t = s.strip().lstrip("+-")
+    digits = t.replace(".", "").lstrip("0")
+    if not digits: return 0
+    if "." not in t and digits.endswith("0"): return 0
+    return len(digits)
+
+
+def sn_list(spec):
+    return [spec] if isinstance(spec, int) else list(spec)
+
+
+def choice_grid(lo, hi, sns):
+    """The union of the grids of the allowed digit counts (a choice task may show 2, 3 or 4 digits), each string once, in order of size."""
+    if len(sns) == 1: return grid(lo, hi, sns[0])
+    seen = {}
+    for sn in sns:
+        for v in grid(lo, hi, sn): seen.setdefault(v, None)
+    return sorted(seen, key=Decimal)
+
+
+def image_info(path):
+    """(width, height, ok-text) of a PNG or WebP file read from its header; PNG must be palette coded (at most 256 colours)."""
+    d = pathlib.Path(path).read_bytes()
+    if d[:8] == b"\x89PNG\r\n\x1a\n":
+        w, h, depth, ctype = struct.unpack(">IIBB", d[16:26])
+        if ctype != 3: raise Fail(f"kuva {pathlib.Path(path).name}: PNG ei ole 256 värin paletti (väritapa {ctype}); pienennä värit")
+        return w, h
+    if d[:4] == b"RIFF" and d[8:12] == b"WEBP":
+        kind = d[12:16]
+        if kind == b"VP8 ": return struct.unpack("<HH", d[26:30])[0] & 0x3FFF, struct.unpack("<HH", d[26:30])[1] & 0x3FFF
+        if kind == b"VP8L":
+            b = struct.unpack("<I", d[21:25])[0]
+            return (b & 0x3FFF) + 1, ((b >> 14) & 0x3FFF) + 1
+        if kind == b"VP8X": return int.from_bytes(d[24:27], "little") + 1, int.from_bytes(d[27:30], "little") + 1
+    raise Fail(f"kuva {pathlib.Path(path).name}: ei PNG- eikä WebP-tiedosto")
+
+
+def picture(var, course):
+    """{'src', 'w', 'h'} of a variant's `kuva` (or None); raises Fail for a missing, large or wrongly coded file."""
+    ref = var.get("kuva")
+    if ref is None: return None
+    if not isinstance(ref, str) or not PIC_RE.match(ref): raise Fail(f"kuva {ref!r}: muotoa pics/<kurssi>/<tiedosto>.png tai .webp")
+    if ref.split("/")[1] != course.lower(): raise Fail(f"kuva {ref}: kurssin {course} kuva on kansiossa pics/{course.lower()}/")
+    f = PICS / ref.split("/", 1)[1]
+    if not f.is_file(): raise Fail(f"kuva {ref}: tiedostoa ei ole ({f})")
+    if f.stat().st_size > PIC_MAX_BYTES: raise Fail(f"kuva {ref}: {f.stat().st_size // 1024} KB, enintään {PIC_MAX_BYTES // 1024} KB")
+    w, h = image_info(f)
+    return {"src": ref, "w": w, "h": h}
+
+
 # ---- template shape ----------------------------------------------------------------------------------------------------
 def variant_var_ranges(variant, ctx):
     out = {}
@@ -329,18 +386,24 @@ def validate(tpl, units):
             if var.get("tyyppi") not in TASK_KINDS: raise Fail(f"tyyppi {var.get('tyyppi')!r}: vain {TASK_KINDS} (valinta tulee pohjien 3–5 yhteydessä)")
             if not (isinstance(var.get("paino"), int) and var["paino"] >= 1): raise Fail("paino on kokonaisluku ≥ 1")
             mv = var.get("muuttujat") or {}
-            if not mv: raise Fail("ei muuttujia")
+            choice = var["tyyppi"] == "valinta"
+            if not mv and not choice: raise Fail("ei muuttujia")
             dims = {}
             for name, spec in mv.items():
                 if not NAME_RE.match(name): raise Fail(f"muuttujan nimi {name!r}")
-                if not (isinstance(spec.get("sn"), int) and 1 <= spec["sn"] <= 6): raise Fail(f"{name}: sn 1…6")
+                sns = sn_list(spec.get("sn")) if choice and isinstance(spec.get("sn"), (int, list)) else [spec.get("sn")]
+                if not (sns and all(isinstance(x, int) and 1 <= x <= 6 for x in sns)): raise Fail(f"{name}: sn 1…6" + (" (tai luettelo)" if choice else ""))
                 dims[name] = units.dim(spec["yksikko"])
             ctxs = var.get("kontekstit") or []
             if not ctxs: raise Fail("ei konteksteja")
             if len({c["id"] for c in ctxs}) != len(ctxs): raise Fail("kontekstin tunnus kahdesti")
             for c in ctxs:
                 for name, rng in variant_var_ranges(var, c).items():
-                    grid(rng[0], rng[1], mv[name]["sn"])
+                    choice_grid(rng[0], rng[1], sn_list(mv[name]["sn"]))
+            picture(var, tpl["kurssi"])
+            if choice:
+                validate_choice(var, mv)
+                continue
             ans = var.get("vastaus") or {}
             if ans.get("tarkistus") not in ("tavallinen", "tarkka"): raise Fail("vastaus.tarkistus on tavallinen tai tarkka")
             f = parse_expr(ans["kaava"])
@@ -363,15 +426,65 @@ def validate(tpl, units):
     variants = {v.get("id") for v in tpl["varianttia"]}
     for variant in variants:
         cnt = sum(1 for t in tpl["testit"] if t.get("variantti") == variant)
-        if cnt < MIN_TESTS: bad(f"{variant}: käsin laskettuja testejä {cnt}, vaaditaan vähintään {MIN_TESTS}")
+        need = MIN_TESTS if next(v for v in tpl["varianttia"] if v.get("id") == variant).get("muuttujat") else 1
+        if cnt < need: bad(f"{variant}: käsin laskettuja testejä {cnt}, vaaditaan vähintään {need}")
     for t in tpl["testit"]:
         if t.get("variantti") not in variants: bad(f"testi viittaa tuntemattomaan varianttiin {t.get('variantti')!r}")
     return err
 
 
+def validate_choice(var, mv):
+    """The shape of a `valinta` variant (46.8): options with ids (and the error id whose feedback a wrong choice gets), one right option
+    named by `oikea` or found by each option's `kun` condition (names: the variables and sn_<variable>, the digits the value shows)."""
+    for k in ("vastaus", "virheet"):
+        if var.get(k): raise Fail(f"valinta-variantilla ei ole kenttää '{k}' (vaihtoehdot ja niiden virhe-tunnukset)")
+    opts = var.get("vaihtoehdot") or []
+    if not (2 <= len(opts) <= MAX_OPTIONS): raise Fail(f"vaihtoehtoja 2…{MAX_OPTIONS}")
+    ids = [o.get("id") for o in opts]
+    if len(set(ids)) != len(ids) or not all(isinstance(i, str) and re.match(r"^[a-z0-9-]+$", i) for i in ids): raise Fail("vaihtoehtojen tunnukset puuttuvat tai toistuvat")
+    known = set(mv) | {f"sn_{n}" for n in mv}
+    if var.get("oikea") is not None:
+        if var["oikea"] not in ids: raise Fail(f"oikea {var['oikea']!r} ei ole vaihtoehto")
+        if any("kun" in o for o in opts): raise Fail("oikea ja vaihtoehtojen kun ovat vaihtoehtoja toisilleen")
+    elif not all(isinstance(o.get("kun"), str) for o in opts): raise Fail("joko oikea tai jokaisella vaihtoehdolla kun")
+    for o in opts:
+        if "kun" in o:
+            _, a, b = parse_constraint(o["kun"])
+            if not (names_of(a) | names_of(b)) <= known: raise Fail(f"vaihtoehto {o['id']}: kun '{o['kun']}': tuntematon nimi")
+        if o.get("virhe") is not None and not (isinstance(o["virhe"], str) and o["virhe"]): raise Fail(f"vaihtoehto {o['id']}: virhe on tunnus")
+    if var.get("oikea") is not None and any(o.get("virhe") for o in opts if o["id"] == var["oikea"]): raise Fail("oikealla vaihtoehdolla ei ole virhe-tunnusta")
+    for r in var.get("rajoitteet") or []:
+        _, a, b = parse_constraint(r)
+        if not (names_of(a) | names_of(b)) <= known: raise Fail(f"rajoite '{r}': tuntematon nimi")
+
+
+def make_choice(variant, values, ctx_id=None):
+    """(instance, None) or (None, drop reason) of a `valinta` variant: the answer `a` is the id of the one right option."""
+    mv = variant["muuttujat"]
+    p, env = {}, {}
+    for name, spec in mv.items():
+        s = values[name]
+        n = count_sn(s)
+        if not n: return None, "monitulkintainen-lahtoarvo"
+        if n not in sn_list(spec["sn"]) or round_sn(Decimal(s), n)[0] != s: raise Fail(f"{name} = {s}: ei ole sallittu luku ({sn_list(spec['sn'])} merkitsevää numeroa)")
+        p[name], env[name], env[f"sn_{name}"] = s, Fraction(s), Fraction(n)
+    for r in variant.get("rajoitteet") or []:
+        op, a, b = parse_constraint(r)
+        if not COMPARE[op](evaluate(a, env, Fraction), evaluate(b, env, Fraction)): return None, "rajoite"
+    if variant.get("oikea") is not None: right = [variant["oikea"]]
+    else:
+        right = []
+        for o in variant["vaihtoehdot"]:
+            op, a, b = parse_constraint(o["kun"])
+            if COMPARE[op](evaluate(a, env, Fraction), evaluate(b, env, Fraction)): right.append(o["id"])
+    if len(right) != 1: return None, "valinta-ei-yksiselitteinen"
+    return {"k": ctx_id, "p": p, "a": right[0], "sn": 0, "m": [], "_tie": 1.0, "_x": Fraction(0)}, None
+
+
 # ---- one instance ------------------------------------------------------------------------------------------------------
 def make_instance(units, variant, values, ctx_id=None):
     """(instance dict, None) or (None, drop reason). Raises Fail when the two ways of computing disagree (a generator fault)."""
+    if variant.get("tyyppi") == "valinta": return make_choice(variant, values, ctx_id)
     mv = variant["muuttujat"]
     dims = {n: units.dim(s["yksikko"]) for n, s in mv.items()}
     svars = {n: s["sn"] for n, s in mv.items()}
@@ -430,7 +543,7 @@ def contexts_candidates(variant, ctx, rng, cap=CAP):
     mv = variant["muuttujat"]
     ranges = variant_var_ranges(variant, ctx)
     names = list(mv)
-    grids = [grid(ranges[n][0], ranges[n][1], mv[n]["sn"]) for n in names]
+    grids = [choice_grid(ranges[n][0], ranges[n][1], sn_list(mv[n]["sn"])) for n in names]
     total = 1
     for g in grids: total *= len(g)
     if total <= cap:
@@ -456,13 +569,27 @@ def generate_variant(units, tpl, variant):
             else: dropped[why] = dropped.get(why, 0) + 1
         per_ctx.append(keep)
     survivors = sum(len(k) for k in per_ctx)
-    if survivors < MIN_PER_VARIANT: raise Fail(f"{variant['id']}: vain {survivors} ilmentymää jäi jäljelle (pudotettu: {dropped})")
+    min_var, min_ctx = (MIN_PER_VARIANT, MIN_PER_CONTEXT) if variant["muuttujat"] else (1, 1)
+    if survivors < min_var: raise Fail(f"{variant['id']}: vain {survivors} ilmentymää jäi jäljelle (pudotettu: {dropped})")
     chosen = []
     for ci, keep in enumerate(per_ctx):
-        if len(keep) < MIN_PER_CONTEXT: raise Fail(f"{variant['id']}/{ctxs[ci]['id']}: vain {len(keep)} ilmentymää jäi jäljelle")
+        if len(keep) < min_ctx: raise Fail(f"{variant['id']}/{ctxs[ci]['id']}: vain {len(keep)} ilmentymää jäi jäljelle")
         quota = n // len(ctxs) + (1 if ci < n % len(ctxs) else 0)
         if len(keep) <= quota:
             chosen += keep
+            continue
+        if variant["tyyppi"] == "valinta":      # every right option equally often (a grid of 4-digit numbers is a thousand times larger than one of 1-digit)
+            groups = {}
+            for i, inst in enumerate(keep): groups.setdefault(inst["a"], []).append(i)
+            for g in groups.values():
+                for j in range(len(g) - 1, 0, -1):
+                    k = rng.below(j + 1)
+                    g[j], g[k] = g[k], g[j]
+            pick = []
+            while len(pick) < quota and any(groups.values()):
+                for key in sorted(groups):
+                    if groups[key] and len(pick) < quota: pick.append(groups[key].pop())
+            chosen += [keep[i] for i in sorted(pick)]
             continue
         must = []
         for name in variant["muuttujat"]:
@@ -495,8 +622,14 @@ def build(tpl, units):
     table, reports = [], []
     for variant in tpl["varianttia"]:
         rows, rep = generate_variant(units, tpl, variant)
-        table.append({"variantti": variant["id"], "paino": variant["paino"], "tarkistus": variant["vastaus"]["tarkistus"],
-                      "yksikko": variant["vastaus"]["yksikko"], "ilmentymat": rows})
+        if variant["tyyppi"] == "valinta":
+            entry = {"variantti": variant["id"], "paino": variant["paino"], "tarkistus": "valinta", "yksikko": "", "tyyppi": "valinta", "ilmentymat": rows,
+                     "vaihtoehdot": [[o["id"], o.get("virhe")] for o in variant["vaihtoehdot"]]}
+        else:
+            entry = {"variantti": variant["id"], "paino": variant["paino"], "tarkistus": variant["vastaus"]["tarkistus"], "yksikko": variant["vastaus"]["yksikko"], "ilmentymat": rows}
+        pic = picture(variant, tpl["kurssi"])
+        if pic: entry["kuva"] = pic
+        table.append(entry)
         reports.append(rep)
     check_tests(tpl, units)
     return {"v": 1, "generaattori": VERSION, "id": tpl["id"], "n": tpl.get("n", DEFAULT_N), "variantit": table}, reports
@@ -559,7 +692,16 @@ def review(path):
         for n in names:
             vals = sorted((Fraction(r["p"][n]) for r in rows))
             print(f"- {n}: pienin {float(vals[0]):g}, suurin {float(vals[-1]):g}, mediaani {float(vals[len(vals) // 2]):g}")
+        if v.get("tyyppi") == "valinta":
+            from collections import Counter
+            print("- vaihtoehdot (id → virhe-tunnus): " + ", ".join(f"{i}→{e or '-'}" for i, e in v["vaihtoehdot"]) + "\n- oikeat vaihtoehdot: " + ", ".join(f"{k} {n}" for k, n in sorted(Counter(r["a"] for r in rows).items())))
+            if v.get("kuva"): print(f"- kuva: {v['kuva']['src']} ({v['kuva']['w']}×{v['kuva']['h']})")
+            print("\n| id | k | " + " | ".join(names) + " | oikea |\n|---|---|" + "---|" * len(names) + "---|")
+            for r in rows: print(f"| {r['id']} | {r['k']} | " + " | ".join(r["p"][n] for n in names) + f" | {r['a']} |")
+            print()
+            continue
         ans = sorted(Fraction(r["a"]) for r in rows)
+        if v.get("kuva"): print(f"- kuva: {v['kuva']['src']} ({v['kuva']['w']}×{v['kuva']['h']})")
         print(f"- vastaus ({v['yksikko']}, {v['tarkistus']}): pienin {float(ans[0]):g}, suurin {float(ans[-1]):g}, mediaani {float(ans[len(ans) // 2]):g}\n")
         print("| id | k | " + " | ".join(names) + " | vastaus | sn | virhearvot |\n|---|---|" + "---|" * len(names) + "---|---|---|")
         for r in rows:
