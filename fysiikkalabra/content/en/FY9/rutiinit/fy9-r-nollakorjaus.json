@@ -1,0 +1,61 @@
+{
+ "v": 1,
+ "nimi": "Zero correction",
+ "variantit": {
+  "vaaka": {
+   "tilanne": {
+    "posti": "A letter scale reads ${{z}}\\,\\text{g}$ when empty, so it has a zero error. With a letter on the scale the reading is ${{x}}\\,\\text{g}$. The true value is the reading minus the zero reading: $m=x-z$.",
+    "kemia": "A small digital scale reads ${{z}}\\,\\text{g}$ when empty, so it has a zero error. With a sample on the scale the reading is ${{x}}\\,\\text{g}$. The true value is the reading minus the zero reading: $m=x-z$.",
+    "keittio": "A kitchen scale reads ${{z}}\\,\\text{g}$ when empty, so it has a zero error. With a bag of flour on the scale the reading is ${{x}}\\,\\text{g}$. The true value is the reading minus the zero reading: $m=x-z$."
+   },
+   "kysymys": "Calculate the true mass in $\\text{g}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $x={{x}}\\,\\text{g}$, $z={{z}}\\,\\text{g}$. Asked: the true mass $m$ in $\\text{g}$.",
+    "**Principle.** An instrument that reads a nonzero value in the zero state shifts every reading by the same amount. The zero reading is subtracted from the reading.",
+    "**Formula.** $m=x-z$",
+    "**Conversions.** None needed: both readings are in $\\text{g}$.",
+    "**Substitution.** $m={{x}}\\,\\text{g}-{{z}}\\,\\text{g}$",
+    "**Answer.** $m={{a}}\\,\\text{g}$. Both readings are given with the same number of decimals, so the answer has the same number of decimals.",
+    "**Reasonableness.** The zero reading is positive, so the true value must be smaller than the reading: ${{a}}\\,\\text{g}<{{x}}\\,\\text{g}$ holds."
+   ]
+  },
+  "kello": {
+   "tilanne": {
+    "vaunu": "A stopwatch has not been reset: before the cart starts it shows ${{z}}\\,\\text{s}$. When the cart reaches the finish, the watch shows ${{x}}\\,\\text{s}$. The true value is the reading minus the zero reading: $t=x-z$.",
+    "kuula": "A stopwatch has not been reset: before the ball starts rolling it shows ${{z}}\\,\\text{s}$. When the ball stops, the watch shows ${{x}}\\,\\text{s}$. The true value is the reading minus the zero reading: $t=x-z$.",
+    "kavelija": "A stopwatch has not been reset: before the walker starts it shows ${{z}}\\,\\text{s}$. When the walker reaches the finish, the watch shows ${{x}}\\,\\text{s}$. The true value is the reading minus the zero reading: $t=x-z$."
+   },
+   "kysymys": "Calculate the true time in $\\text{s}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $x={{x}}\\,\\text{s}$, $z={{z}}\\,\\text{s}$. Asked: the true time $t$ in $\\text{s}$.",
+    "**Principle.** An instrument that reads a nonzero value in the zero state shifts every reading by the same amount. The zero reading is subtracted from the reading.",
+    "**Formula.** $t=x-z$",
+    "**Conversions.** None needed: both readings are in $\\text{s}$.",
+    "**Substitution.** $t={{x}}\\,\\text{s}-{{z}}\\,\\text{s}$",
+    "**Answer.** $t={{a}}\\,\\text{s}$. Both readings are given with the same number of decimals, so the answer has the same number of decimals.",
+    "**Reasonableness.** The zero reading is positive, so the true value must be smaller than the reading: ${{a}}\\,\\text{s}<{{x}}\\,\\text{s}$ holds."
+   ]
+  },
+  "viivain": {
+   "tilanne": {
+    "kyna": "The end of a ruler is worn, so its scale starts only at the reading ${{z}}\\,\\text{mm}$. A piece of pencil begins at the end of the ruler and ends at ${{x}}\\,\\text{mm}$. The true value is the reading minus the zero reading: $\\ell=x-z$.",
+    "ruuvi": "The end of a ruler is worn, so its scale starts only at the reading ${{z}}\\,\\text{mm}$. A screw begins at the end of the ruler and its head is at ${{x}}\\,\\text{mm}$. The true value is the reading minus the zero reading: $\\ell=x-z$.",
+    "tikku": "The end of a ruler is worn, so its scale starts only at the reading ${{z}}\\,\\text{mm}$. A craft stick begins at the end of the ruler and ends at ${{x}}\\,\\text{mm}$. The true value is the reading minus the zero reading: $\\ell=x-z$."
+   },
+   "kysymys": "Calculate the true length in $\\text{mm}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $x={{x}}\\,\\text{mm}$, $z={{z}}\\,\\text{mm}$. Asked: the true length $\\ell$ in $\\text{mm}$.",
+    "**Principle.** An instrument that reads a nonzero value in the zero state shifts every reading by the same amount. The zero reading is subtracted from the reading.",
+    "**Formula.** $\\ell=x-z$",
+    "**Conversions.** None needed: both readings are in $\\text{mm}$.",
+    "**Substitution.** $\\ell={{x}}\\,\\text{mm}-{{z}}\\,\\text{mm}$",
+    "**Answer.** $\\ell={{a}}\\,\\text{mm}$. Both readings are given with the same number of decimals, so the answer has the same number of decimals.",
+    "**Reasonableness.** The zero reading is positive, so the true value must be smaller than the reading: ${{a}}\\,\\text{mm}<{{x}}\\,\\text{mm}$ holds."
+   ]
+  }
+ },
+ "virheet": {
+  "nolla-summa": "The zero reading was added to the reading. The zero reading is an error of the instrument that is included in every reading, so it must be subtracted, not added.",
+  "nolla-ohitettu": "The result is simply the reading. The instrument already showed the zero reading without anything to measure, so it is included in the reading and must be subtracted."
+ }
+}

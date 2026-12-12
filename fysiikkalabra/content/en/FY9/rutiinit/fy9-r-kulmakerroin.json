@@ -1,0 +1,68 @@
+{
+ "v": 1,
+ "nimi": "Slope of a line",
+ "variantit": {
+  "nopeus": {
+   "tilanne": {
+    "kavelija": "A walker's distance from a marker post is measured as a function of time, and a line is drawn through the measured points. The line passes through the points $(t_1;\\,s_1)=({{t1}}\\,\\text{s};\\,{{s1}}\\,\\text{m})$ and $(t_2;\\,s_2)=({{t2}}\\,\\text{s};\\,{{s2}}\\,\\text{m})$. The slope of the line is $k=\\dfrac{s_2-s_1}{t_2-t_1}$.",
+    "juoksija": "A runner's distance from a marker post is measured as a function of time, and a line is drawn through the measured points. The line passes through the points $(t_1;\\,s_1)=({{t1}}\\,\\text{s};\\,{{s1}}\\,\\text{m})$ and $(t_2;\\,s_2)=({{t2}}\\,\\text{s};\\,{{s2}}\\,\\text{m})$. The slope of the line is $k=\\dfrac{s_2-s_1}{t_2-t_1}$.",
+    "pyorailija": "A cyclist's distance from a marker post is measured as a function of time, and a line is drawn through the measured points. The line passes through the points $(t_1;\\,s_1)=({{t1}}\\,\\text{s};\\,{{s1}}\\,\\text{m})$ and $(t_2;\\,s_2)=({{t2}}\\,\\text{s};\\,{{s2}}\\,\\text{m})$. The slope of the line is $k=\\dfrac{s_2-s_1}{t_2-t_1}$."
+   },
+   "kysymys": "Calculate the slope of the line in $\\text{m/s}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $t_1={{t1}}\\,\\text{s}$, $s_1={{s1}}\\,\\text{m}$, $t_2={{t2}}\\,\\text{s}$, $s_2={{s2}}\\,\\text{m}$. Asked: the slope $k$ of the line in $\\text{m/s}$.",
+    "**Principle.** The slope of a line is the change of the vertical quantity divided by the change of the horizontal quantity between two points of the line. Both points are used as differences.",
+    "**Formula.** $k=\\dfrac{s_2-s_1}{t_2-t_1}$",
+    "**Conversions.** None needed: the values are already in $\\text{m}$ and $\\text{s}$.",
+    "**Substitution.** $k=\\dfrac{ {{s2}}\\,\\text{m}-{{s1}}\\,\\text{m} }{ {{t2}}\\,\\text{s}-{{t1}}\\,\\text{s} }$",
+    "**Answer.** $k={{a}}\\,\\text{m/s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The line rises, so the slope must be positive, and ${{a}}\\,\\text{m/s}$ times $t_2-t_1$ must roughly give the difference $s_2-s_1$."
+   ]
+  },
+  "jousi": {
+   "tilanne": {
+    "pehmea": "The length of a soft spring is measured as a function of the hung mass, and a line is drawn through the measured points. The line passes through the points $(m_1;\\,l_1)=({{m1}}\\,\\text{kg};\\,{{l1}}\\,\\text{m})$ and $(m_2;\\,l_2)=({{m2}}\\,\\text{kg};\\,{{l2}}\\,\\text{m})$. The slope of the line is $k=\\dfrac{l_2-l_1}{m_2-m_1}$.",
+    "keski": "The length of a spring of medium stiffness is measured as a function of the hung mass, and a line is drawn through the measured points. The line passes through the points $(m_1;\\,l_1)=({{m1}}\\,\\text{kg};\\,{{l1}}\\,\\text{m})$ and $(m_2;\\,l_2)=({{m2}}\\,\\text{kg};\\,{{l2}}\\,\\text{m})$. The slope of the line is $k=\\dfrac{l_2-l_1}{m_2-m_1}$.",
+    "jaykka": "The length of a stiff spring is measured as a function of the hung mass, and a line is drawn through the measured points. The line passes through the points $(m_1;\\,l_1)=({{m1}}\\,\\text{kg};\\,{{l1}}\\,\\text{m})$ and $(m_2;\\,l_2)=({{m2}}\\,\\text{kg};\\,{{l2}}\\,\\text{m})$. The slope of the line is $k=\\dfrac{l_2-l_1}{m_2-m_1}$."
+   },
+   "kysymys": "Calculate the slope of the line in $\\text{m/kg}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m_1={{m1}}\\,\\text{kg}$, $l_1={{l1}}\\,\\text{m}$, $m_2={{m2}}\\,\\text{kg}$, $l_2={{l2}}\\,\\text{m}$. Asked: the slope $k$ of the line in $\\text{m/kg}$.",
+    "**Principle.** The slope of a line is the change of the vertical quantity divided by the change of the horizontal quantity between two points of the line. Both points are used as differences.",
+    "**Formula.** $k=\\dfrac{l_2-l_1}{m_2-m_1}$",
+    "**Conversions.** None needed: the values are already in $\\text{m}$ and $\\text{kg}$.",
+    "**Substitution.** $k=\\dfrac{ {{l2}}\\,\\text{m}-{{l1}}\\,\\text{m} }{ {{m2}}\\,\\text{kg}-{{m1}}\\,\\text{kg} }$",
+    "**Answer.** $k={{a}}\\,\\text{m/kg}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The line rises, so the slope must be positive, and ${{a}}\\,\\text{m/kg}$ times $m_2-m_1$ must roughly give the difference $l_2-l_1$."
+   ]
+  },
+  "lampotila": {
+   "tilanne": {
+    "kattila": "The temperature of water heating in a pot is measured as a function of time, and a line is drawn through the measured points. The line passes through the points $(t_1;\\,T_1)=({{t1}}\\,\\text{min};\\,{{tl1}}\\,\\text{K})$ and $(t_2;\\,T_2)=({{t2}}\\,\\text{min};\\,{{tl2}}\\,\\text{K})$. The slope of the line is $k=\\dfrac{T_2-T_1}{t_2-t_1}$.",
+    "neste": "The temperature of a heated liquid is measured as a function of time, and a line is drawn through the measured points. The line passes through the points $(t_1;\\,T_1)=({{t1}}\\,\\text{min};\\,{{tl1}}\\,\\text{K})$ and $(t_2;\\,T_2)=({{t2}}\\,\\text{min};\\,{{tl2}}\\,\\text{K})$. The slope of the line is $k=\\dfrac{T_2-T_1}{t_2-t_1}$.",
+    "oljy": "The temperature of oil heating on a hotplate is measured as a function of time, and a line is drawn through the measured points. The line passes through the points $(t_1;\\,T_1)=({{t1}}\\,\\text{min};\\,{{tl1}}\\,\\text{K})$ and $(t_2;\\,T_2)=({{t2}}\\,\\text{min};\\,{{tl2}}\\,\\text{K})$. The slope of the line is $k=\\dfrac{T_2-T_1}{t_2-t_1}$."
+   },
+   "kysymys": "Calculate the slope of the line in $\\text{K/min}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $t_1={{t1}}\\,\\text{min}$, $T_1={{tl1}}\\,\\text{K}$, $t_2={{t2}}\\,\\text{min}$, $T_2={{tl2}}\\,\\text{K}$. Asked: the slope $k$ of the line in $\\text{K/min}$.",
+    "**Principle.** The slope of a line is the change of the vertical quantity divided by the change of the horizontal quantity between two points of the line. Both points are used as differences.",
+    "**Formula.** $k=\\dfrac{T_2-T_1}{t_2-t_1}$",
+    "**Conversions.** None needed: the values are already in $\\text{K}$ and $\\text{min}$.",
+    "**Substitution.** $k=\\dfrac{ {{tl2}}\\,\\text{K}-{{tl1}}\\,\\text{K} }{ {{t2}}\\,\\text{min}-{{t1}}\\,\\text{min} }$",
+    "**Answer.** $k={{a}}\\,\\text{K/min}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The line rises, so the slope must be positive, and ${{a}}\\,\\text{K/min}$ times $t_2-t_1$ must roughly give the difference $T_2-T_1$."
+   ]
+  }
+ },
+ "virheet": {
+  "nopeus-kaanteinen": "The result is the slope upside down. The slope is the change of $s$ divided by the change of $t$, not the other way round.",
+  "nopeus-origo": "You divided the values of the second point alone, which gives the slope of a line through the origin. This line does not pass through the origin, so use the differences of both points.",
+  "nopeus-vain-x2": "The divisor has only $t_2$. The divisor must be the difference $t_2-t_1$, just like the numerator is a difference.",
+  "jousi-kaanteinen": "The result is the slope upside down. The slope is the change of $l$ divided by the change of $m$, not the other way round.",
+  "jousi-origo": "You divided the values of the second point alone, which gives the slope of a line through the origin. This line does not pass through the origin, so use the differences of both points.",
+  "jousi-vain-x2": "The divisor has only $m_2$. The divisor must be the difference $m_2-m_1$, just like the numerator is a difference.",
+  "lampotila-kaanteinen": "The result is the slope upside down. The slope is the change of $T$ divided by the change of $t$, not the other way round.",
+  "lampotila-origo": "You divided the values of the second point alone, which gives the slope of a line through the origin. This line does not pass through the origin, so use the differences of both points.",
+  "lampotila-vain-x2": "The divisor has only $t_2$. The divisor must be the difference $t_2-t_1$, just like the numerator is a difference."
+ }
+}

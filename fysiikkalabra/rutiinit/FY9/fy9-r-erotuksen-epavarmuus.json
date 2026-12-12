@@ -1,0 +1,648 @@
+{
+ "v": 1,
+ "id": "fy9-r-erotuksen-epavarmuus",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-kokeellisuus"
+ ],
+ "taito": "erotuksen-epavarmuus",
+ "siemen": 20261302,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "pituus-mm",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "x1": {
+     "yksikko": "mm",
+     "sn": 3
+    },
+    "x2": {
+     "yksikko": "mm",
+     "sn": 3
+    },
+    "u": {
+     "yksikko": "mm",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "jousi",
+     "alue": {
+      "x1": [
+       "100",
+       "119"
+      ],
+      "x2": [
+       "200",
+       "219"
+      ],
+      "u": [
+       "0.50",
+       "1.0"
+      ]
+     }
+    },
+    {
+     "id": "tanko",
+     "alue": {
+      "x1": [
+       "120",
+       "139"
+      ],
+      "x2": [
+       "300",
+       "319"
+      ],
+      "u": [
+       "0.50",
+       "1.0"
+      ]
+     }
+    },
+    {
+     "id": "kuminauha",
+     "alue": {
+      "x1": [
+       "300",
+       "319"
+      ],
+      "x2": [
+       "400",
+       "419"
+      ],
+      "u": [
+       "0.50",
+       "1.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "u + u",
+    "yksikko": "mm",
+    "sn": "u",
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "pituus-mm-yksi",
+     "kaava": "u"
+    },
+    {
+     "id": "pituus-mm-erotus",
+     "kaava": "x2 - x1"
+    }
+   ]
+  },
+  {
+   "id": "pituus-cm",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "x1": {
+     "yksikko": "cm",
+     "sn": 3
+    },
+    "x2": {
+     "yksikko": "cm",
+     "sn": 3
+    },
+    "u": {
+     "yksikko": "cm",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "rata",
+     "alue": {
+      "x1": [
+       "10.0",
+       "13.9"
+      ],
+      "x2": [
+       "60.0",
+       "63.9"
+      ],
+      "u": [
+       "0.050",
+       "0.10"
+      ]
+     }
+    },
+    {
+     "id": "heiluri",
+     "alue": {
+      "x1": [
+       "20.0",
+       "23.9"
+      ],
+      "x2": [
+       "90.0",
+       "93.9"
+      ],
+      "u": [
+       "0.050",
+       "0.10"
+      ]
+     }
+    },
+    {
+     "id": "pomppu",
+     "alue": {
+      "x1": [
+       "30.0",
+       "33.9"
+      ],
+      "x2": [
+       "70.0",
+       "73.9"
+      ],
+      "u": [
+       "0.050",
+       "0.10"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "u + u",
+    "yksikko": "cm",
+    "sn": "u",
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "pituus-cm-yksi",
+     "kaava": "u"
+    },
+    {
+     "id": "pituus-cm-erotus",
+     "kaava": "x2 - x1"
+    }
+   ]
+  },
+  {
+   "id": "massa",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "m1": {
+     "yksikko": "g",
+     "sn": 3
+    },
+    "m2": {
+     "yksikko": "g",
+     "sn": 3
+    },
+    "u": {
+     "yksikko": "g",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "keittio",
+     "alue": {
+      "m1": [
+       "150",
+       "169"
+      ],
+      "m2": [
+       "140",
+       "169"
+      ],
+      "u": [
+       "0.50",
+       "1.0"
+      ]
+     }
+    },
+    {
+     "id": "koulu",
+     "alue": {
+      "m1": [
+       "50.0",
+       "51.9"
+      ],
+      "m2": [
+       "46.0",
+       "51.9"
+      ],
+      "u": [
+       "0.050",
+       "0.10"
+      ]
+     }
+    },
+    {
+     "id": "tarkka",
+     "alue": {
+      "m1": [
+       "5.00",
+       "5.19"
+      ],
+      "m2": [
+       "4.60",
+       "5.19"
+      ],
+      "u": [
+       "0.0050",
+       "0.010"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "u + u",
+    "yksikko": "g",
+    "sn": "u",
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "m2 < m1",
+    "m2 >= 0.9 * m1"
+   ],
+   "virheet": [
+    {
+     "id": "massa-yksi",
+     "kaava": "u"
+    },
+    {
+     "id": "massa-erotus",
+     "kaava": "m1 - m2"
+    }
+   ]
+  },
+  {
+   "id": "aika",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "t1": {
+     "yksikko": "s",
+     "sn": 3
+    },
+    "t2": {
+     "yksikko": "s",
+     "sn": 3
+    },
+    "u1": {
+     "yksikko": "s",
+     "sn": 2
+    },
+    "u2": {
+     "yksikko": "s",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "video",
+     "alue": {
+      "t1": [
+       "1.00",
+       "1.09"
+      ],
+      "t2": [
+       "5.00",
+       "5.09"
+      ],
+      "u1": [
+       "0.020",
+       "0.040"
+      ],
+      "u2": [
+       "0.050",
+       "0.090"
+      ]
+     }
+    },
+    {
+     "id": "kasikello",
+     "alue": {
+      "t1": [
+       "10.0",
+       "10.9"
+      ],
+      "t2": [
+       "40.0",
+       "40.9"
+      ],
+      "u1": [
+       "0.10",
+       "0.20"
+      ],
+      "u2": [
+       "0.30",
+       "0.50"
+      ]
+     }
+    },
+    {
+     "id": "kytkin",
+     "alue": {
+      "t1": [
+       "1.00",
+       "1.09"
+      ],
+      "t2": [
+       "6.00",
+       "6.09"
+      ],
+      "u1": [
+       "0.010",
+       "0.030"
+      ],
+      "u2": [
+       "0.040",
+       "0.090"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "u1 + u2",
+    "yksikko": "s",
+    "sn": [
+     "u1",
+     "u2"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "u2 >= 1.5 * u1"
+   ],
+   "virheet": [
+    {
+     "id": "aika-vain-u1",
+     "kaava": "u1"
+    },
+    {
+     "id": "aika-vain-u2",
+     "kaava": "u2"
+    },
+    {
+     "id": "aika-erotus",
+     "kaava": "t2 - t1"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "pituus-mm",
+   "syote": {
+    "x1": "100",
+    "x2": "219",
+    "u": "0.50"
+   },
+   "vastaus": "1.0"
+  },
+  {
+   "variantti": "pituus-mm",
+   "syote": {
+    "x1": "119",
+    "x2": "200",
+    "u": "1.0"
+   },
+   "vastaus": "2.0"
+  },
+  {
+   "variantti": "pituus-mm",
+   "syote": {
+    "x1": "120",
+    "x2": "230",
+    "u": "0.73"
+   },
+   "vastaus": "1.5"
+  },
+  {
+   "variantti": "pituus-mm",
+   "syote": {
+    "x1": "120",
+    "x2": "230",
+    "u": "0.52"
+   },
+   "vastaus": "1.0"
+  },
+  {
+   "variantti": "pituus-mm",
+   "syote": {
+    "x1": "120",
+    "x2": "230",
+    "u": "0.53"
+   },
+   "vastaus": "1.1"
+  },
+  {
+   "variantti": "pituus-mm",
+   "syote": {
+    "x1": "110",
+    "x2": "210",
+    "u": "0.99"
+   },
+   "vastaus": "2.0"
+  },
+  {
+   "variantti": "pituus-cm",
+   "syote": {
+    "x1": "21.0",
+    "x2": "91.0",
+    "u": "0.050"
+   },
+   "vastaus": "0.10"
+  },
+  {
+   "variantti": "pituus-cm",
+   "syote": {
+    "x1": "21.0",
+    "x2": "91.0",
+    "u": "0.10"
+   },
+   "vastaus": "0.20"
+  },
+  {
+   "variantti": "pituus-cm",
+   "syote": {
+    "x1": "21.0",
+    "x2": "91.0",
+    "u": "0.073"
+   },
+   "vastaus": "0.15"
+  },
+  {
+   "variantti": "pituus-cm",
+   "syote": {
+    "x1": "21.0",
+    "x2": "91.0",
+    "u": "0.087"
+   },
+   "vastaus": "0.17"
+  },
+  {
+   "variantti": "pituus-cm",
+   "syote": {
+    "x1": "21.0",
+    "x2": "91.0",
+    "u": "0.062"
+   },
+   "vastaus": "0.12"
+  },
+  {
+   "variantti": "pituus-cm",
+   "syote": {
+    "x1": "21.0",
+    "x2": "91.0",
+    "u": "0.099"
+   },
+   "vastaus": "0.20"
+  },
+  {
+   "variantti": "massa",
+   "syote": {
+    "m1": "200",
+    "m2": "190",
+    "u": "0.50"
+   },
+   "vastaus": "1.0"
+  },
+  {
+   "variantti": "massa",
+   "syote": {
+    "m1": "200",
+    "m2": "190",
+    "u": "1.0"
+   },
+   "vastaus": "2.0"
+  },
+  {
+   "variantti": "massa",
+   "syote": {
+    "m1": "60.0",
+    "m2": "58.0",
+    "u": "0.050"
+   },
+   "vastaus": "0.10"
+  },
+  {
+   "variantti": "massa",
+   "syote": {
+    "m1": "60.0",
+    "m2": "58.0",
+    "u": "0.099"
+   },
+   "vastaus": "0.20"
+  },
+  {
+   "variantti": "massa",
+   "syote": {
+    "m1": "6.00",
+    "m2": "5.80",
+    "u": "0.0050"
+   },
+   "vastaus": "0.010"
+  },
+  {
+   "variantti": "massa",
+   "syote": {
+    "m1": "6.00",
+    "m2": "5.80",
+    "u": "0.0087"
+   },
+   "vastaus": "0.017"
+  },
+  {
+   "variantti": "massa",
+   "syote": {
+    "m1": "6.00",
+    "m2": "5.80",
+    "u": "0.010"
+   },
+   "vastaus": "0.020"
+  },
+  {
+   "variantti": "aika",
+   "syote": {
+    "t1": "1.05",
+    "t2": "5.05",
+    "u1": "0.020",
+    "u2": "0.030"
+   },
+   "vastaus": "0.050"
+  },
+  {
+   "variantti": "aika",
+   "syote": {
+    "t1": "1.05",
+    "t2": "5.05",
+    "u1": "0.040",
+    "u2": "0.060"
+   },
+   "vastaus": "0.10"
+  },
+  {
+   "variantti": "aika",
+   "syote": {
+    "t1": "1.05",
+    "t2": "5.05",
+    "u1": "0.060",
+    "u2": "0.090"
+   },
+   "vastaus": "0.15"
+  },
+  {
+   "variantti": "aika",
+   "syote": {
+    "t1": "1.05",
+    "t2": "5.05",
+    "u1": "0.021",
+    "u2": "0.034"
+   },
+   "vastaus": "0.055"
+  },
+  {
+   "variantti": "aika",
+   "syote": {
+    "t1": "10.5",
+    "t2": "40.5",
+    "u1": "0.10",
+    "u2": "0.20"
+   },
+   "vastaus": "0.30"
+  },
+  {
+   "variantti": "aika",
+   "syote": {
+    "t1": "10.5",
+    "t2": "40.5",
+    "u1": "0.13",
+    "u2": "0.37"
+   },
+   "vastaus": "0.50"
+  },
+  {
+   "variantti": "aika",
+   "syote": {
+    "t1": "10.5",
+    "t2": "40.5",
+    "u1": "0.20",
+    "u2": "0.50"
+   },
+   "vastaus": "0.70"
+  },
+  {
+   "variantti": "aika",
+   "syote": {
+    "t1": "10.5",
+    "t2": "40.5",
+    "u1": "0.17",
+    "u2": "0.38"
+   },
+   "vastaus": "0.55"
+  }
+ ]
+}
