@@ -31,9 +31,13 @@ Tiedostot: `rutiinit/FY1/*.json`, `content/{fi,en,fi-easy}/FY1/rutiinit/*.json`,
 - Tarkistukset, jotka olisivat löytäneet katselmointilöydökset koneellisesti: virhearvon kaavan ja palautetekstin vastaavuus ei ole mekaanisesti tarkistettavissa; ehdotus: pohjan `virheet`-kenttään lyhyt kuvaus ("v·1000 = vain kilometrit metreiksi"), jonka tiedekatselmoija vertaa. Ei toteutettu.
 - Aika: 46.4 vaati kaksi korjauskierrosta; seuraavissa pohjissa tehtävä on rakentaa virheitä ensin ja tarkistaa kaikkien rivien erottuvuus ennen katselmointia (`rutiini.py review` ajettuna kehittäjän päässä).
 
-## Yksi jaettu testirivi (koordinaattorin lupa 2026-12-12)
+## Kolme jaettua muutosta (koordinaattorin luvat 2026-12-12)
 
-Kun FY1:llä on ensimmäinen katselmoitu rutiinipohja, kurssisivulle tulee laatta `FY1-rutiinit.html`, jota `scripts/test_home.py` ei tuntenut (46.2/46.3 eivät julkaisseet yhtään pohjaa). Muutos on yksi testirivi: `test_home.py:108` poikkeustuplen lisäys `"-rutiinit.html"`. Koordinaattori antoi luvan tämän yhden rivin muutokseen tässä PR:ssä; muuta jaettua ei muutettu.
+Ensimmäinen julkaistu FY1-pohja toi esiin kaksi vikaa, joita 46.2/46.3 eivät voineet nähdä, koska mikään pohja ei ollut vielä julkaistu. Muu jaettu ei muuttunut.
+
+1. `scripts/test_home.py:108`: poikkeustuplen lisäys `"-rutiinit.html"` (kurssisivulle tulee laatta `FY1-rutiinit.html`).
+2. `scripts/rutiini_sivu.py` `add_scripts(html, up="")` ja `scripts/build.py` (kutsu välittää `UP`): `build.py` viimeistelee sivun `page()`:n `rebase()`n jälkeen, joten lisätyt KaTeX-, `virhe.js`- ja `rutiini.js`-linkit ja KaTeX-CSS:n korvaus eivät saaneet kielikansion `../`-etuliitettä ja `en/`- ja `fi-easy/`-sivut rikkoutuivat (CI: "broken relative link"). Suomenkielisen sivun HTML ei muutu (`up=""`); varmistettu paikallisella rakennuksella (`build.py fy1-1`: `preview/FY1-rutiinit.html` polut ilman etuliitettä, `en/` ja `fi-easy/` `../`-etuliitteellä).
+3. `scripts/test_rutiini_selain.py`: uusi tarkistus, että `add_scripts` antaa muun kielen sivun jaetuille tiedostoille `../`-etuliitteen ja suomenkieliselle ei.
 
 ## Jäljellä (kirjattu jonoon)
 

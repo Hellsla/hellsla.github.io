@@ -106,6 +106,11 @@ try:
         (site / f"{l}.html").write_text(rutiini_sivu.add_scripts(html), encoding="utf-8")
         return data
     data = {l: build_page(l) for l in LANGS}
+    _h = '<link rel="stylesheet" href="../site.css"></head><body></body>'
+    _up, _fi = rutiini_sivu.add_scripts(_h, "../"), rutiini_sivu.add_scripts(_h.replace("../", ""))
+    expect("a page of another language links the shared assets with the ../ prefix (46.4), the Finnish page without",
+           'href="../vendor/katex/katex.min.css"' in _up and 'src="../vendor/katex/katex.min.js"' in _up and 'src="../virhe.js"' in _up and 'src="../rutiini.js"' in _up
+           and 'src="vendor/katex/katex.min.js"' in _fi and 'href="vendor/katex/katex.min.css"' in _fi and 'src="rutiini.js"' in _fi and '../' not in _fi, (_up, _fi))
     expect("the page carries the table and the texts as JSON, nothing else of the answers", len(data["fi"]["cards"][0]["varianttia"]) == 2 and data["fi"]["key"] == "ruukkilabra:testi-rutiinit"
            and len(data["fi"]["cards"][0]["varianttia"][0]["rivit"]) >= 50)
     expect("a language without texts gets no page", rutiini_sivu.data("TESTI", "sv", trans["fi"], root=tmp / "rutiinit", text_root=tmp / "content") is None)
