@@ -1,12 +1,13 @@
-VERDICT: FAIL
-CONTENT-HASH: df24aa48d3d1ba0d
+VERDICT: PASS
+CONTENT-HASH: 109ac0b81e93c720
 
 ## Blocking
-- [Major] fy7-2/pick-oikea (task fy7-2-L2-08, option 'oikea') — the body rectangle is filled yellow while the other three options (ylos, ulos, vasen) have a pale cream body: the options do not share one base drawing, and the odd one out can cue the answer or read as meaning something — fill the body the same in all four.
-- [Major] fy7-2/opt-radius-quad, -half, -same, -double (Ennuste, proton radius) — the rightmost column of the green out-of-page dots is cut by the figure edge at 360 and 768 px (half circles) in every option — widen the viewBox or shorten the dot rows so the last dot is whole.
 
 ## Polish
-- [Minor] pick-figure option labels appear in the order B, D, A, C — number the shuffled options by position or drop the letters.
+- [Minor] radius options — the packet's stored captures (fy7-2-fig-2..5-390) are stale (older than the figure code); judged from my own rebuild instead.
 
 ## Checked
-- batch delta review: the new picture-option figures of the page opened at 360 and 768 px (own captures of every fieldset.choice.figures, stages opened), no horizontal overflow; the rest of the diff (text, numbers) not opened separately.
+batch delta round 2: own rebuild (build.py) and 2x-scale captures of the Ennuste 2 picture-option task at 360 and 768 px. Field marks now inside the frame, none cut by the edge or lying on an orbit; rako/ilmaisin/$\overline{B}$ ulos labels clear; dashed original and solid new orbit distinct; no horizontal overflow.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

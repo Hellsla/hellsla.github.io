@@ -4,8 +4,10 @@ CONTENT-HASH: b323738c7ee1ed56
 ## Blocking
 
 ## Polish
-- [Minor] fibre options — each option carries two small panels; their n2 labels are about 11 px at 360 px and the right ends touch the frame edge. Enlarge the label text or widen the frames.
-- [Minor] exercise 12-17 at 768 px — in a row the figure of the card with shorter text sits higher than its neighbour; align the figures.
+- [Minor] fy7-12-fig-2..5-390 stored captures are older than current code; judged from own rebuild.
 
 ## Checked
-- batch delta review: the new picture-option figures of the page opened at 360 and 768 px (own captures of every fieldset.choice.figures, stages opened), no horizontal overflow; the rest of the diff (text, numbers) not opened separately.
+batch delta round 2: lesson is unchanged in wording; own rebuilt captures of the task-12-17 picture options at 360 and 768 px (same figure family) show base drawing equal, labels LaTeX, rays distinct by direction and colour; the lesson's own figures from the stored captures (fig-2 ydin/kuori) legible.
+
+## Scores
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

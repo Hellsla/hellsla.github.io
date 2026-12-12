@@ -4,7 +4,10 @@ CONTENT-HASH: 524d6999b1b935e7
 ## Blocking
 
 ## Polish
-- [Minor] film figures (Ennuste and exercise 14-6) — the n labels run to the frame's right border and the lambda/2 circles cross the left border; add a few units of margin.
+- [Minor] n labels (ilma, kalvo n = 1,33) touch the frame's right border in the task figures; add a few px margin.
 
 ## Checked
-- batch delta review: the new picture-option figures of the page opened at 360 and 768 px (own captures of every fieldset.choice.figures, stages opened), no horizontal overflow; the rest of the diff (text, numbers) not opened separately. Rebuilt after the hash changed (524d6999b1b935e7).
+batch delta round 2: own rebuilt captures of the task 14-6 picture options at 360 and 768 px: the enlarged lambda/2 marker is legible and now lies inside the frame; markers on the right interface (top/bottom) distinguish the options; stored lesson captures (fig-7..16) are stale (small marker), judged from the rebuild.
+
+## Scores
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4
