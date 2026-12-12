@@ -30,6 +30,19 @@
 # to a newer Playwright, change the image tag and requirements-ci.txt together (scripts/ci_env.py check fails when they differ;
 # `python scripts/ci_env.py run <command>` runs a check locally in the same image, work queue 5). The jobs' reports are written under the
 # work space (ci-report), where the container and the upload step see the same path.
+# Light runs (work queue 83.1, teacher 2026-12-12 "Tee 1-4"; the mode job, scripts/ci_scope.py --mode): the queue of runs was 3+ hours, because a draft
+# pull request ran the whole CI on every push and a documentation pull request nearly all of it. A pull request is in one of three modes:
+#   draft  the pull request is a draft: only `mode` and `light` run (ci_env.py check, the scope and plan unit tests, the cheap data checks), and
+#          `qa` FAILS on purpose with "draft": GitHub counts a skipped or neutral required check as passed, so only a failure keeps a draft from
+#          merging. Marking it ready for review (type ready_for_review) starts the full run; converting it back (converted_to_draft) starts a draft
+#          run, so a green qa never stays on a draft. The concurrency group cancels the older run on each change of state.
+#   docs   every changed file is fysiikkalabra/docs/**: Markdown, images or HTML (not docs/painos, lops2019, figures, clipped-formulas, assessment,
+#          coverage), no symlink, and the diff is not empty (CLAUDE.md rule 4, B 330: no page is built from them). `mode`, `plan` and `light` run;
+#          qa passes only when they did and the plan names no page. checks-1 to -5, figrow and the browser jobs are skipped.
+#   full   anything else, a push to main, the weekly and a manual run: everything, as before. Any doubt is full.
+# qa recomputes the mode itself and fails if the mode job claimed a lighter one, and fails when a job that must have run was skipped.
+# Inside a full run scripts/ci_scope.py now tests only SMOKE_LIGHT (three pages) plus the pages the renders differ in for a LOCAL shared change: a
+# scripts/test_*.py that opens no browser, a new tyokalut/ file, added lang keys (see its header); every other shared change tests SMOKE as before.
 # The checks need about 20 core-hours for the whole site. As one job on one core a full run did not fit into the six
 # hours a job may take, and a failing simulation kept every later check from running. Each job fails on its own now.
 name: fysiikkalabra-ci
@@ -38,6 +51,7 @@ on:
     branches: [main]   # a pull request's branch is tested by its pull_request run (the required check qa)
     paths: ["fysiikkalabra/**", ".github/workflows/fysiikkalabra-ci.yml"]
   pull_request:
+    types: [opened, synchronize, reopened, ready_for_review, converted_to_draft]   # the two draft events: a run per change of state (cancel-in-progress below ends the older one)
     paths: ["fysiikkalabra/**", ".github/workflows/fysiikkalabra-ci.yml"]
   schedule: [{ cron: "0 19 * * 0" }]   # Sunday 21:00 Helsinki (winter time): weekly QA run
   workflow_dispatch: {}                 # a full run by hand (Actions -> fysiikkalabra-ci -> Run workflow)
@@ -47,7 +61,49 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 defaults: { run: { working-directory: fysiikkalabra, shell: "bash -e {0}" } }   # bash as before: a container job would otherwise run its steps with sh
 jobs:
+  mode:   # draft, docs or full (see the header); a few seconds, no build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      mode: ${{ steps.m.outputs.mode }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - id: m
+        env: { EVENT: "${{ github.event_name }}", BASE_REF: "${{ github.base_ref }}", DRAFT: "${{ github.event.pull_request.draft }}" }
+        run: |
+          mode=full; echo "full run ($EVENT)" > /tmp/mode.txt
+          if [ "$EVENT" = pull_request ]; then
+            if git rev-parse -q --verify HEAD^2 > /dev/null; then base="HEAD^1"; else base="origin/$BASE_REF"; fi   # as in the plan job
+            mode=$(python3 scripts/ci_scope.py --mode "$base" --draft "$DRAFT" 2> /tmp/mode.txt) || { mode=full; echo "scripts/ci_scope.py --mode failed: full run" > /tmp/mode.txt; }
+          fi
+          case "$mode" in full|docs|draft) ;; *) mode=full; echo "unknown mode: full run" >> /tmp/mode.txt;; esac
+          echo "mode=$mode" >> "$GITHUB_OUTPUT"
+          { echo "### CI mode: $mode"; sed 's/^/    /' /tmp/mode.txt; } | tee -a "$GITHUB_STEP_SUMMARY"
+  light:   # what a draft and a documentation pull request run instead of the full set: cheap, no build, no browser
+    needs: mode
+    if: needs.mode.outputs.mode != 'full'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements-ci.txt
+      - name: one Playwright version in requirements-ci.txt, the workflow's images and the instructions
+        run: python scripts/ci_env.py check
+      - name: the scope and plan unit tests (ci_scope.py, ci_parallel.py), the removal check's tests
+        run: python scripts/test_ci_scope.py && python scripts/test_ci_scope_built.py && python scripts/test_check_site_removals.py
+      - name: no tracked site/ and no tracked generated files (as in the plan job)
+        run: |
+          n=$(git ls-files fysiikkalabra/site fysiikkalabra/docs/figures/catalog.json fysiikkalabra/docs/assessment fysiikkalabra/docs/coverage fysiikkalabra/palautus/apps-script/Tehtavat.gs fysiikkalabra/palautus/apps-script/Virhe.gs 'fysiikkalabra/palautus/arviointi-*.html' | wc -l)
+          if [ "$n" != 0 ]; then echo "::error::$n tracked files of site/ or generated files (scripts/site_migrate.sh, scripts/generated_migrate.sh)"; exit 1; fi
+      - name: the cheap data checks (solutions, physics phrases, vector notation, practice tasks, units)
+        run: python scripts/check_solutions.py --all && python scripts/test_physics_phrases.py && python scripts/test_notation.py && python scripts/practice.py check && python scripts/units.py check
   plan:
+    needs: mode
+    if: needs.mode.outputs.mode != 'draft'   # a draft does no build; the ready run does
     runs-on: ubuntu-latest
     timeout-minutes: 45
     outputs:
@@ -113,6 +169,8 @@ jobs:
       - uses: actions/upload-artifact@v4   # the site to open (a pull request: site-preview, 14 days) and, on main, the site ruukkilabra-deploy.yml publishes (site)
         with: { name: "${{ github.event_name == 'pull_request' && 'site-preview' || 'site' }}", path: fysiikkalabra/site, if-no-files-found: error, retention-days: 14 }
   checks-1:   # the sources, the build and the built pages
+    needs: mode
+    if: needs.mode.outputs.mode == 'full'
     runs-on: ubuntu-latest
     container: { image: "mcr.microsoft.com/playwright/python:v1.65.0-noble", options: "--ipc=host" }   # Chromium and its system packages preinstalled (see the header)
     timeout-minutes: 90
@@ -182,6 +240,8 @@ jobs:
         run: python scripts/test_ci_parallel.py
       - name: ci_scope.py's built mode, the pages to test from two renders instead of the committed site/ diff (work queue 0g PR 1)
         run: python scripts/test_ci_scope_built.py
+      - name: ci_scope.py's modes (draft, docs, full) and local shared changes (work queue 83.1)
+        run: python scripts/test_ci_scope.py
       - name: built pages are accessible as static HTML (field names, aria references, unique ids, figure text alternatives, button names, page language; teacher 2026-10-30)
         run: python scripts/check_a11y.py site
       - name: a figure shown twice on a page has its own SVG ids (teacher 2026-10-29)
@@ -219,6 +279,8 @@ jobs:
       - name: the thermal-insulation simulation of Transatlantic Space Camp (model against the closed form, strings; 71.1 PR 2.5b)
         run: python scripts/test_thermal_insulation.py
   checks-2:   # the page components in a browser, the review rules, the inquiry engine
+    needs: mode
+    if: needs.mode.outputs.mode == 'full'
     runs-on: ubuntu-latest
     container: { image: "mcr.microsoft.com/playwright/python:v1.65.0-noble", options: "--ipc=host" }   # Chromium and its system packages preinstalled (see the header)
     timeout-minutes: 90
@@ -282,6 +344,8 @@ jobs:
       - name: whole-number answers are checked exactly (mass number, atomic number, neutrons, grating order; work queue 29.1)
         run: python scripts/test_tarkka.py
   checks-3:   # carried reviews, the course and language pipelines, answer positions, the built site, LaTeX
+    needs: mode
+    if: needs.mode.outputs.mode == 'full'
     runs-on: ubuntu-latest
     container: { image: "mcr.microsoft.com/playwright/python:v1.65.0-noble", options: "--ipc=host" }   # Chromium and its system packages preinstalled (see the header)
     timeout-minutes: 120
@@ -333,6 +397,8 @@ jobs:
           done
 
   checks-4:   # the lesson lint of every lesson (no build, no browser; its own job since 2026-12-03, B 196: it took 14-17 minutes of checks-1)
+    needs: mode
+    if: needs.mode.outputs.mode == 'full'
     runs-on: ubuntu-latest
     container: { image: "mcr.microsoft.com/playwright/python:v1.65.0-noble", options: "--ipc=host" }   # Chromium and its system packages preinstalled (see the header)
     timeout-minutes: 60
@@ -344,6 +410,8 @@ jobs:
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
       - run: python scripts/lint_lesson.py --all
   checks-5:   # the submission and grading trial and the course unit's translation pipeline (their own job since 2026-12-03, B 196: 9-11 and 8-11 minutes of checks-2 and checks-3)
+    needs: mode
+    if: needs.mode.outputs.mode == 'full'
     runs-on: ubuntu-latest
     container: { image: "mcr.microsoft.com/playwright/python:v1.65.0-noble", options: "--ipc=host" }   # Chromium and its system packages preinstalled (see the header)
     timeout-minutes: 90
@@ -362,6 +430,8 @@ jobs:
         run: python scripts/test_unit_i18n.py
   figrow:   # test_fig_row.py: one browser, one page after another, 19-28 minutes as a step of checks-2 until 2026-12-03 (B 196); now two jobs (--shard i/2), each page in exactly one
     name: figure units ${{ matrix.shard }} (scripts/test_fig_row.py)
+    needs: mode
+    if: needs.mode.outputs.mode == 'full'
     strategy: { fail-fast: false, matrix: { shard: ["0/2", "1/2"] } }
     runs-on: ubuntu-latest
     container: { image: "mcr.microsoft.com/playwright/python:v1.65.0-noble", options: "--ipc=host" }   # Chromium and its system packages preinstalled (see the header)
@@ -380,8 +450,8 @@ jobs:
 
   sims:
     name: simulations ${{ matrix.shard }} (every page, or the pull request's pages)
-    needs: plan
-    if: needs.plan.outputs.pages != ''
+    needs: [mode, plan]
+    if: needs.mode.outputs.mode == 'full' && needs.plan.outputs.pages != ''
     strategy: { fail-fast: false, matrix: { shard: "${{ fromJSON(needs.plan.outputs.sims) }}" } }
     runs-on: ubuntu-latest
     container: { image: "mcr.microsoft.com/playwright/python:v1.65.0-noble", options: "--ipc=host" }   # Chromium and its system packages preinstalled (see the header)
@@ -403,8 +473,8 @@ jobs:
         with: { name: "report-sims-${{ strategy.job-index }}", path: "ci-report", if-no-files-found: error, retention-days: 14 }
   simtext:
     name: picture text at 1366×650 ${{ matrix.shard }} (every simulation's labels at least 10 px on a short laptop screen; scripts/test_sim_text.py)
-    needs: plan
-    if: needs.plan.outputs.pages != ''
+    needs: [mode, plan]
+    if: needs.mode.outputs.mode == 'full' && needs.plan.outputs.pages != ''
     strategy: { fail-fast: false, matrix: { shard: "${{ fromJSON(needs.plan.outputs.simtext) }}" } }
     runs-on: ubuntu-latest
     container: { image: "mcr.microsoft.com/playwright/python:v1.65.0-noble", options: "--ipc=host" }   # Chromium and its system packages preinstalled (see the header)
@@ -426,8 +496,8 @@ jobs:
         with: { name: "report-simtext-${{ strategy.job-index }}", path: "ci-report", if-no-files-found: error, retention-days: 14 }
   inquiry:
     name: inquiry tests ${{ matrix.shard }} of every lesson with inquiry.json, or of the pull request's pages (gating, locks, reveal, options and feedback as rendered, navigation, 360 px)
-    needs: plan
-    if: needs.plan.outputs.pages != ''
+    needs: [mode, plan]
+    if: needs.mode.outputs.mode == 'full' && needs.plan.outputs.pages != ''
     strategy: { fail-fast: false, matrix: { shard: "${{ fromJSON(needs.plan.outputs.inquiry) }}" } }
     runs-on: ubuntu-latest
     container: { image: "mcr.microsoft.com/playwright/python:v1.65.0-noble", options: "--ipc=host" }   # Chromium and its system packages preinstalled (see the header)
@@ -449,8 +519,8 @@ jobs:
         with: { name: "report-inquiry-${{ strategy.job-index }}", path: "ci-report", if-no-files-found: error, retention-days: 14 }
   layout:
     name: "layout ${{ matrix.job.name }}: every published page at eight widths (640 = 1280 px at 200 % zoom), closed, with hints and solutions open and with everything open; no overflow, overlap, empty column beside an opened card or a figure, cards out of order, over-long lines, small text or controls, or headings under the sticky navigation (NOTES.md §8)"
-    needs: plan
-    if: needs.plan.outputs.pages != ''
+    needs: [mode, plan]
+    if: needs.mode.outputs.mode == 'full' && needs.plan.outputs.pages != ''
     strategy: { fail-fast: false, matrix: { job: "${{ fromJSON(needs.plan.outputs.layout) }}" } }
     runs-on: ubuntu-latest
     container: { image: "mcr.microsoft.com/playwright/python:v1.65.0-noble", options: "--ipc=host" }   # Chromium and its system packages preinstalled (see the header)
@@ -472,35 +542,61 @@ jobs:
         if: always()
         with: { name: "report-layout-${{ strategy.job-index }}", path: "ci-report", if-no-files-found: error, retention-days: 14 }
   qa:   # the required check of a pull request, and the run ruukkilabra-deploy.yml waits for on main
-    needs: [plan, checks-1, checks-2, checks-3, checks-4, checks-5, figrow, sims, simtext, inquiry, layout]
+    needs: [mode, light, plan, checks-1, checks-2, checks-3, checks-4, checks-5, figrow, sims, simtext, inquiry, layout]
     if: always()
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }   # the mode is recomputed from the diff
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install markdown
+      - name: the mode of this run (a draft fails qa on purpose, docs only if the diff is documentation as recomputed here, anything else is full)
+        id: mode
+        env: { CLAIMED: "${{ needs.mode.outputs.mode }}", EVENT: "${{ github.event_name }}", BASE_REF: "${{ github.base_ref }}", DRAFT: "${{ github.event.pull_request.draft }}" }
+        run: |
+          case "$CLAIMED" in full|docs|draft) ;; *) echo "::error::the mode job gave no mode ($CLAIMED): qa cannot pass"; exit 1;; esac
+          if [ "$CLAIMED" != full ]; then   # a lighter run than full must be one this job would also choose
+            [ "$EVENT" = pull_request ] || { echo "::error::mode $CLAIMED on a $EVENT run"; exit 1; }
+            if git rev-parse -q --verify HEAD^2 > /dev/null; then base="HEAD^1"; else base="origin/$BASE_REF"; fi
+            mine=$(python scripts/ci_scope.py --mode "$base" --draft "$DRAFT") || { echo "::error::scripts/ci_scope.py --mode failed here"; exit 1; }
+            [ "$mine" = "$CLAIMED" ] || { echo "::error::the mode job said $CLAIMED and qa finds $mine"; exit 1; }
+          fi
+          echo "mode=$CLAIMED" >> "$GITHUB_OUTPUT"
+          if [ "$CLAIMED" = draft ]; then
+            echo "::error::this pull request is a draft: only the light checks ran and qa fails on purpose. Mark it ready for review (the full run starts at once); a draft is never merged"
+            exit 1
+          fi
       - uses: actions/download-artifact@v4   # the site the plan job built (site/ is git-ignored, so the checkout has none): a full run's layout list is compared with it
         if: needs.plan.result == 'success'
         with: { name: "${{ github.event_name == 'pull_request' && 'site-preview' || 'site' }}", path: fysiikkalabra/site }
       - uses: actions/download-artifact@v4
         with: { pattern: "report-*", path: "${{ runner.temp }}/reports" }
       - name: every planned page was tested exactly once and passed (scripts/ci_parallel.py gate)
-        env: { PAGES: "${{ needs.plan.outputs.pages }}", PLAN: "${{ needs.plan.result }}" }
+        env: { PAGES: "${{ needs.plan.outputs.pages }}", PLAN: "${{ needs.plan.result }}", MODE: "${{ steps.mode.outputs.mode }}" }
         run: |
           [ "$PLAN" = success ] || { echo "::error::the plan job did not pass: nothing can be said about the browser checks"; exit 1; }
+          [ "$MODE" != docs ] || [ -z "$PAGES" ] || { echo "::error::a documentation-only run names pages ($PAGES): it needs the full run"; exit 1; }
           mkdir -p "${{ runner.temp }}/reports"
           python scripts/ci_parallel.py gate "${{ runner.temp }}/reports" --pages "$PAGES"
-      - name: every job passed (a browser job is skipped only when no page changed)
+      - name: every job passed (a browser job is skipped only when no page changed, and in a docs run only mode, plan and light ran)
         if: always()
-        env: { NEEDS: "${{ toJSON(needs) }}", PAGES: "${{ needs.plan.outputs.pages }}" }
+        env: { NEEDS: "${{ toJSON(needs) }}", PAGES: "${{ needs.plan.outputs.pages }}", MODE: "${{ steps.mode.outputs.mode }}" }
         run: |
           python - <<'EOF'
           import json, os, sys
-          needs, none = json.loads(os.environ["NEEDS"]), os.environ["PAGES"] == ""
-          bad = [f"{k}: {v['result']}" for k, v in needs.items()
-                 if v["result"] != "success" and not (none and k in ("sims", "simtext", "inquiry", "layout") and v["result"] == "skipped" and needs["plan"]["result"] == "success")]
-          print("\n".join(bad) or "every job passed")
+          needs, none, mode = json.loads(os.environ["NEEDS"]), os.environ["PAGES"] == "", os.environ["MODE"]
+          browser = ("sims", "simtext", "inquiry", "layout")
+          if mode not in ("full", "docs"): print("no mode: qa cannot pass"); sys.exit(1)
+          bad = []
+          for k, v in needs.items():
+              r = v["result"]
+              if mode == "docs": want = "success" if k in ("mode", "plan", "light") else "skipped"
+              elif k == "light": want = "skipped"
+              elif k in browser and none and needs["plan"]["result"] == "success": want = "success|skipped"
+              else: want = "success"
+              if r not in want.split("|"): bad.append(f"{k}: {r} (wanted {want})")
+          print("\n".join(bad) or f"every job passed ({mode} run)")
           sys.exit(1 if bad else 0)
           EOF
