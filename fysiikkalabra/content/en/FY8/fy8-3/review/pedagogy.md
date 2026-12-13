@@ -1,20 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: de9ca6c2b0cc4a21
+CONTENT-HASH: 4ca216fd2554f379
 
 ## Blocking
 (none)
 
 ## Polish
-- inquiry.json tarkistus-2 — the Laskutehtävä asks the transition 5 -> 3 with answer 1280 nm, identical to the Pysähdy in the Kaava section (answer shown in the theory just before), so the check tests recall, not the method — change the check to another transition, e.g. 6 -> 3 (about 1094 nm), and update answer, hints, mistakes, solution.
-- inquiry.json johtopaatos — the model answer uses data of the optional koe-2 (ultraviolet, below 122 nm) though the explain waits only for koe-1 and koe-3; a student who skipped koe-2 cannot meet criterion 1 from own data — either add koe-2 to `after` or phrase that sentence as "if you ran koe-2".
-- ennuste-3 prompt — it states 10,2 eV and 12,1 eV before the student predicts, so 11,0 eV between them nearly gives the answer away; consider giving only the ionisation energy and leaving the student to compute the first levels.
+- Each option now has a small graph beside its text. The graph shows the shape of the claim, so a student can choose by picking the matching picture; the `justify` step keeps the reasoning, so no change is needed. Keep the figure descriptions free of the answer's justification, as they are now.
 
 ## Checked
-- Path: prerequisites (hf = hc/lambda, line spectrum) -> levels -> transition photon -> series/absorption -> Bohr as a historical step; the opening question (four lines, can they be computed) is answered by the formula and the Balmer series; matches the slot's goals only.
-- Predictions (1 core, ennuste-3 core) each have an experiment that can refute them (koe-1 values 656/486/434/410 nm; koe-3 energies 10,20/11,00/12,10/14,00 eV); each wrong option's feedback repairs its misconception.
-- Sim at 390 and 1280 px: Bohr picture, level diagram and spectrum strip with readout; controls understandable; text sits behind Käyttöohje, Mallin oletukset, Laskennan selitys; levels 1-2 gap marked as shortened.
-- Hc = 1240 eV nm: derived in the Kaava section before its first use (Pysähdy), by substitution with the stated 1 eV; the staged example still goes through joules, consistent.
-- Worked example: seven stages, one step each; solutions follow the 7-step form; transfer task (ionisation from n = 4) has three hints and two real mistake values.
-- Exit ticket tests the core idea (differences of levels, series regions); explain criteria are observable and match the questions.
-- Workload: 2 core predictions/experiments, the rest optional; one lesson.
-- English: glossary terms, units in LaTeX, reading level fine.
+- Only the Ennusta activity changed; the figures are options of the same single prediction, which is still committed before the experiment reveals it (`reveal` unchanged).
+- Each option graph is legible in its 390 px capture, uses the same axes for every option and gives a reader without sight the same data through its description, without the answer.
+- Wrong options are plausible misconceptions; each figure matches its option text and each feedback repairs the misconception.
+- The correct option is not always in the same place across the lesson's options and is not visibly distinguished.
+
+- The experiment can still refute the prediction; the lesson path, workload and goals are unchanged.

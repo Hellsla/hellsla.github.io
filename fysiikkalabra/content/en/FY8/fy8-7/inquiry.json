@@ -50,6 +50,7 @@
       "id": "ennuste-1",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Prediction 1: the pumping is increased",
       "justify": true,
       "reveal": {
@@ -60,19 +61,23 @@
       "choices": [
         {
           "text": "The power of the beam grows in direct proportion to the pump power right from zero.",
+          "figure": "fy8-7/opt-suora",
           "feedback": "The values of the model refute this: at the powers $0.5\\,\\text{W}$ and $1.0\\,\\text{W}$ there is no beam at all, and at $2.0\\,\\text{W}$ the power of the beam is $35\\,\\text{mW}$. Light is amplified only when the upper level has enough more atoms than the lower level."
         },
         {
           "text": "No beam appears until the pumping exceeds a certain limit, and after that the power grows steadily.",
+          "figure": "fy8-7/opt-kynnys",
           "correct": true,
           "feedback": "The values of the model support this: $0\\,\\text{mW}$ at $1.0\\,\\text{W}$, $12.5\\,\\text{mW}$ at $1.5\\,\\text{W}$, $35\\,\\text{mW}$ at $2.0\\,\\text{W}$ and $80\\,\\text{mW}$ at $3.0\\,\\text{W}$. The threshold in the model is about $1.22\\,\\text{W}$: only then does the amplification make up for the light lost through the mirror and elsewhere."
         },
         {
           "text": "The power of the beam first grows quickly and levels off when all the atoms are in the upper state.",
+          "figure": "fy8-7/opt-tasaantuu",
           "feedback": "The values of the model refute this: after the threshold the power of the beam grows by the same amount for every watt, from $35\\,\\text{mW}$ to $80\\,\\text{mW}$ and from that to $125\\,\\text{mW}$. The upper state has only $55\\,\\%$ of the atoms all the time, because stimulated emission empties the level."
         },
         {
           "text": "A beam appears as soon as the pumping starts, but it is weak until the pumping is full.",
+          "figure": "fy8-7/opt-kiihtyva",
           "feedback": "The values of the model refute this: at $1.0\\,\\text{W}$ there is no beam at all, although atoms have been excited. A laser needs a population inversion and, in addition, so much amplification that it makes up for the losses."
         }
       ]

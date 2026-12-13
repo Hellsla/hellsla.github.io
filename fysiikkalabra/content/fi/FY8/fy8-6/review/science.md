@@ -1,15 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: ffa061c1a007bddf
+CONTENT-HASH: a0c7fcf65a1a9ec1
 
 ## Blocking
 
 ## Polish
-- inquiry.json:105 (sim model box) — "kuten oikeissa LEDeissä" still reads as universal (carried over from the last round) — write "kuten oikeissa LEDeissä yleensä", as the theory says.
 
 ## Checked
-- Hash ffa061c1a007bddf at the start and at the end. This was a delta review of the diff only.
-- exit-ticket.json: the new wording, "tämän luvun aineistoissa mitattu kynnysjännite on hieman tätä pienempi", is true. In the chapter's data the violet point is 2,95 V and hc/(eλ) = 3,062 V at 405 nm, a gap of 0,11 V. It no longer claims a general rule for GaN laser diodes, which fixes my earlier Polish item.
-- inquiry.json hook: "jännitelähteen jännite on kaikille sama (suojavastukset on jätetty pois kuvasta)" is now correct. With series resistors, the LEDs' own voltages differ and only the source voltage is common. The old "niiden jännite on joka hetki sama" was the inexact one.
-- lesson.md hero aria-label: "samassa syöttöjännitteessä (suojavastukset …)" agrees with the hook.
-- koe-1: min raised to 5, and the intro now asks for "ainakin viidellä". The six values (630–405 nm) are available, U stays locked at 2,20 V and λ is still the varied parameter. The ennuste-1 reveal (after koe-1, min 5) matches the experiment's min.
-- No number, formula, model or sim code changed in the diff.
+batch delta review: layout figures, four option figures and the new fourth option of Ennuste 2 with its feedback. Recomputed the model I = (s/R) ln(1+exp((U-U_k)/s)), s = 0,035 V, R = 18 ohm, U_k = 1,88 V: 1,80 V 0,188 mA -> 0,19; 2,00 V 6,73 mA -> 6,7; 2,40 V 28,9 mA; slope 55,6 mA/V = 5,6 mA per 0,10 V, linear above U_k, so 'kasvu ei hidastu' is right in the model. Incandescent lamp's current growing ever more slowly (resistance rises with temperature) is a correct description; the distractor is really wrong. opt-hidastuu (sqrt curve from origin) matches its text; other three figures match. Exactly one correct option.

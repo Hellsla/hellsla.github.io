@@ -76,6 +76,7 @@
       "id": "ennuste-2",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Prediction 2: how far from the nucleus?",
       "justify": true,
       "reveal": {
@@ -86,19 +87,23 @@
       "choices": [
         {
           "text": "All distances are the same, equal to the radius of the Bohr orbit.",
+          "figure": "fy8-5/opt-piikki",
           "feedback": "The values of the model refute this: the distances vary from almost zero to over $0.2\\,\\text{nm}$. The electron has no orbit, and $0.053\\,\\text{nm}$ is only the most common distance."
         },
         {
           "text": "The distances vary, and the most common of them is about $0.05\\,\\text{nm}$.",
+          "figure": "fy8-5/opt-kumpu",
           "correct": true,
           "feedback": "The values of the model support this: the tallest bar of the histogram is at about $0.05\\,\\text{nm}$, but there are many hits both closer and farther away. The radius of the Bohr orbit, $0.053\\,\\text{nm}$, is the most common distance in the wave model, not a path travelled."
         },
         {
           "text": "The most common distance is almost zero, because the cloud is densest at the nucleus.",
+          "figure": "fy8-5/opt-laskeva",
           "feedback": "The values of the model refute this: right next to the nucleus there are few hits. The cloud is densest at the nucleus, but a small sphere around the nucleus holds little volume. Spherical shells farther away hold more, so the most common distance is about $0.05\\,\\text{nm}$."
         },
         {
           "text": "The distances are spread evenly between zero and the greatest measured distance.",
+          "figure": "fy8-5/opt-tasainen",
           "feedback": "The values of the model refute this: the histogram has a clear peak at about $0.05\\,\\text{nm}$, and farther away there are fewer and fewer hits."
         }
       ]
