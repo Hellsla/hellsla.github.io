@@ -767,6 +767,7 @@ with sync_playwright() as pw:
     page.click("#eraserBtn"); stroke(page, 450); erased = page.evaluate(INK)
     check(erased < withrect, "undo: the eraser removed something")
     page.click("#undoBtn"); check(page.evaluate(INK) == withrect, "undo: Peruuta brings back what the eraser removed")
+    reqs = [u for u in reqs if "fonts.g" not in u]   # the page's own web-font link, there before this change
     check(not errs and not reqs, f"undo: no script error and no network request ({errs}, {reqs})")
     # everything undone
     while not UNDO_OFF(page): page.click("#undoBtn")
@@ -830,7 +831,7 @@ with sync_playwright() as pw:
     # Tallenna / Avaa: the file has the old format, holds the undone state, no history; an old file opens; nothing else is stored
     page.click("#undoBtn"); page.wait_for_timeout(100)
     with page.expect_download() as dl:
-        page.click(".board-io:first-of-type")
+        page.locator(".board-io").nth(0).click()
     import json as _json
     data = _json.loads(pathlib.Path(dl.value.path()).read_text(encoding="utf-8"))
     check(set(data) == {"app", "version", "exported", "boards"} and data["version"] == 1 and all(set(b) == {"id", "name", "html", "strokes", "created", "updated"} for b in data["boards"]),
@@ -852,10 +853,10 @@ with sync_playwright() as pw:
     # a phone: 360 px, touch; the buttons fit the screen, no sideways scrolling, and a tap works
     ctx, page, reqs, errs = board_page(360, 740, touch=True)
     box = page.locator("#undoBtn").bounding_box(); box2 = page.locator("#redoBtn").bounding_box()
-    check(box and box2 and box["x"] >= 0 and box2["x"] + box2["width"] <= 360 and box["height"] >= 30,
+    check(box and box2 and box["x"] >= 0 and box2["x"] + box2["width"] <= 360 and box["height"] >= 40 and box2["height"] >= 40,
           f"undo (360 px): both buttons are inside the screen ({box}, {box2})")
     check(page.evaluate("document.documentElement.scrollWidth <= window.innerWidth"), "undo (360 px): no sideways scrolling")
-    page.click("#penBtn"); stroke(page, 200, 40, 300); i1 = page.evaluate(INK); stroke(page, 300, 40, 300)
+    page.click("#penBtn"); stroke(page, 60, 40, 300); i1 = page.evaluate(INK); stroke(page, 140, 40, 300)
     page.tap("#undoBtn"); check(page.evaluate(INK) == i1, "undo (touch, 360 px): a tap on Peruuta removes the last stroke")
     page.tap("#redoBtn"); check(page.evaluate(INK) > i1, "undo (touch, 360 px): a tap on Tee uudelleen brings it back")
     if SHOTS:

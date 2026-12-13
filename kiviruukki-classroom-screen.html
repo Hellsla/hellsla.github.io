@@ -404,6 +404,7 @@ body:fullscreen .topbar,body:-webkit-full-screen .topbar{opacity:.06;transition:
 body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-full-screen .topbar:hover,body:-webkit-full-screen .topbar:focus-within{opacity:1}
 
 @media(max-width:700px){
+  #undoBtn,#redoBtn{min-height:40px}
   .topbar{align-items:flex-start}
   .toolbar-group.bg-group{display:none}
   .editor{--fs:clamp(32px,10vw,58px)}
@@ -716,7 +717,6 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     "Paksu": "Thick",
     "Pyyhekumi: pyyhi viivoja": "Eraser: erase lines",
     "Pyyhekumi": "Eraser",
-    "Peruuta": "Undo",
     "Peruuta viimeisin muutos (Ctrl+Z)": "Undo the last change (Ctrl+Z)",
     "Peruuta viimeisin muutos": "Undo the last change",
     "Tee uudelleen": "Redo",
@@ -2807,6 +2807,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
   function applyLang(){
     document.documentElement.lang = lang;
     translateTree(document.body);
+    undoBtn.textContent = lang === 'en' ? 'Undo' : 'Peruuta'; // "Peruuta" is also the dialogs' Cancel (one Finnish word, two English ones)
     editor.dataset.placeholder = t('Kirjoita tähän…');
     editor.setAttribute('aria-label', t('Luokan näytölle kirjoitettava teksti'));
     document.body.style.setProperty('--ph-label', JSON.stringify(t('Kirjoita…')));
