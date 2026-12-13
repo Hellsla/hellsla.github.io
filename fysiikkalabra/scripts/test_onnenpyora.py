@@ -492,7 +492,7 @@ with sync_playwright() as pw:
         page.click("#wheelTabB")
         check(page.get_attribute("#wheelTabB", "aria-pressed") == "true" and page.is_visible("#wheelNames") and page.is_visible("#wheelQuestions"), f"{tag}: Nimi + kysymys shows both lists")
         tabs = page.evaluate("[...document.querySelectorAll('#wheel .wheel-tabs button')].map(b => { const r = b.getBoundingClientRect(); const c = document.getElementById('wheel').getBoundingClientRect(); return [r.height >= 40, r.left >= c.left - 1 && r.right <= c.right + 1]; })")
-        check(len(tabs) == 4 and all(a and b for a, b in tabs), f"{tag}: the four tabs fit inside the card, each at least 40 px high")
+        check(len(tabs) == 5 and all(a and b for a, b in tabs), f"{tag}: the five tabs fit inside the card, each at least 40 px high")
         check(page.is_disabled("#wheelSpin"), f"{tag}: no names: spin is disabled")
         page.evaluate("""t => { const ta = document.getElementById('wheelNames'); const dt = new DataTransfer(); dt.setData('text', t);
           ta.dispatchEvent(new ClipboardEvent('paste', {clipboardData: dt, bubbles: true, cancelable: true})); }""",
@@ -690,12 +690,13 @@ with sync_playwright() as pw:
     check(not errs, "round: no page errors: " + "; ".join(errs))
     ctx.close()
 
+    # (the team settings, #wheelTeamsPane, have the labelled fields and the order words the teacher approved as text, B 405; their names are checked in the teams block)
     # ---- symbol buttons: aria-label = title, little visible text, fi and en ---------------------------------------------
     ctx, page, reqs, errs = open_page(br, reduced=True)
     open_wheel(page)
     page.click("#wheelTabB")                                     # shows both list panes
     for lang in ("fi", "en"):
-        bad = page.evaluate("""() => [...document.querySelectorAll('#wheel button:not(.card-close):not(#wheelNums button), #wheel .wheel-check, #wheel .wheel-row')].map(e => {
+        bad = page.evaluate("""() => [...document.querySelectorAll('#wheel button:not(.card-close):not(#wheelNums button):not(#wheelTeamsPane button), #wheel .wheel-check, #wheel .wheel-row:not(#wheelTeamsPane .wheel-row)')].map(e => {
           const c = e.matches('label') ? e.querySelector('input') : e;
           const al = (c.getAttribute('aria-label') || '').trim(), ti = (e.getAttribute('title') || '').trim();
           const vis = [...e.querySelectorAll(':scope > span:not(.wheel-cnt), :scope > svg')].length;
