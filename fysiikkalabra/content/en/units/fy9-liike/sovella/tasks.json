@@ -899,7 +899,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "Two significant figures, as in the values read from the graph; the velocity in $\\text{m/s}$ with its direction (to the right)."
+              "detail": "The result $3.0\\,\\text{m/s}$ to two significant figures (reading accuracy of the grid); the velocity in $\\text{m/s}$ with its direction (to the right)."
             }
           ]
         },

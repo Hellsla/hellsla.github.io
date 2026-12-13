@@ -899,7 +899,7 @@
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "Kaksi merkitsevää numeroa kuten kuvaajasta luetuissa arvoissa; nopeus yksikössä $\\text{m/s}$ ja suunta (oikealle)."
+       "detail": "Tulos $3{,}0\\,\\text{m/s}$ kahdella merkitsevällä numerolla (lukematarkkuus ruudukosta); nopeus yksikössä $\\text{m/s}$ ja suunta (oikealle)."
       }
      ]
     },

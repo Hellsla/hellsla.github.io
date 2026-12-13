@@ -899,7 +899,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "Vastauksessa on kaksi merkitsevää numeroa, kuten kuvaajasta luetuissa arvoissa. Yksikkö on $\\text{m/s}$ ja suunta on oikealle."
+              "detail": "Vastauksessa on kaksi merkitsevää numeroa ($3{,}0\\,\\text{m/s}$), koska luku luetaan ruudukosta. Yksikkö on $\\text{m/s}$ ja suunta on oikealle."
             }
           ]
         },
