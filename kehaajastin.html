@@ -4,10 +4,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light">
 <meta name="robots" content="noindex, nofollow">
-<title>Ahjo-kehäajastin | Kiviruukin lukio</title>
-<link rel="preconnect" href="https://fonts.googleapis.com/">
-<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<title>Kehäajastin | Kiviruukin lukio</title>
+<style>
+@font-face{font-family:"Lato";font-style:normal;font-weight:400;font-display:swap;src:url(fysiikkalabra/tyokalut/luokka/fonts/lato-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Lato";font-style:normal;font-weight:700;font-display:swap;src:url(fysiikkalabra/tyokalut/luokka/fonts/lato-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Lato";font-style:normal;font-weight:900;font-display:swap;src:url(fysiikkalabra/tyokalut/luokka/fonts/lato-latin-900-normal.woff2) format("woff2")}
+@font-face{font-family:"Work Sans";font-style:normal;font-weight:100 900;font-display:swap;src:url(fysiikkalabra/tyokalut/luokka/fonts/work-sans-latin-wght-normal.woff2) format("woff2")}
+</style>
 <!--
   Kevyt ajastin iframe-upotukseen.
   Oletusaika 60 s; toisen ajan saa URL-parametrilla, esim. ?min=5
@@ -92,7 +95,7 @@
     margin:0 0 2px;
   }
 
-  .ahjo-logo{
+  .emblem{
     display:block;
     width:118px;
     max-width:31%;
@@ -263,7 +266,7 @@
     50%{ transform:translateY(-7px); }
   }
 
-  /* Kivet ilmestyvät suoraan Ahjo-logon alasimelle ja valmiit timantit putoavat alas. */
+  /* Kivet ilmestyvät suoraan tunnuksen alasimelle ja valmiit timantit putoavat alas. */
   .belt{ display:none; }
 
   .items{
@@ -335,7 +338,7 @@
     to{ transform:translate(calc(-50% + var(--dx)), var(--dy)) rotate(var(--a)); opacity:0; }
   }
 
-  /* Ahjo: kaksi täsmällistä tilaa — pelkkä alasin tai alasin + kipinä. */
+  /* Tunnus: kaksi täsmällistä tilaa — pelkkä alasin tai alasin + kipinä. */
   .anvil-stage{
     position:absolute;
     left:50%;
@@ -420,35 +423,35 @@
   }
 
   .anvil-stage.hit .anvil-svg{
-    animation:ahjoHit .68s cubic-bezier(.2,.8,.3,1) 1;
+    animation:emblemHit .68s cubic-bezier(.2,.8,.3,1) 1;
     filter:drop-shadow(0 0 10px rgba(252,165,199,.75));
   }
 
-  .anvil-stage.hit .anvil-body-exact{ animation:ahjoBodyFlash .68s ease-out 1; }
-  .anvil-stage.hit .anvil-hearth-exact{ animation:ahjoHearthFlash .68s ease-out 1; }
-  .anvil-stage.hit .anvil-impact-glow{ animation:ahjoGlow .68s ease-out 1; }
+  .anvil-stage.hit .anvil-body-exact{ animation:emblemBodyFlash .68s ease-out 1; }
+  .anvil-stage.hit .anvil-hearth-exact{ animation:emblemHearthFlash .68s ease-out 1; }
+  .anvil-stage.hit .anvil-impact-glow{ animation:emblemGlow .68s ease-out 1; }
   .anvil-stage.hit .anvil-rays rect,
   .anvil-stage.hit .anvil-ray-base{ animation:rayFlash .68s ease-out 1; }
 
-  @keyframes ahjoHit{
+  @keyframes emblemHit{
     0%{ transform:translateY(0) scale(1); }
     18%{ transform:translateY(1px) scale(.988); }
     42%{ transform:translateY(-1px) scale(1.04); }
     100%{ transform:translateY(0) scale(1); }
   }
 
-  @keyframes ahjoBodyFlash{
+  @keyframes emblemBodyFlash{
     0%,100%{ fill:var(--navy); }
     22%{ fill:var(--pink); }
     45%{ fill:#ffffff; }
   }
 
-  @keyframes ahjoHearthFlash{
+  @keyframes emblemHearthFlash{
     0%,100%{ fill:var(--pink); }
     28%{ fill:#ffffff; }
   }
 
-  @keyframes ahjoGlow{
+  @keyframes emblemGlow{
     0%{ opacity:0; transform:scale(.78); }
     22%{ opacity:.62; transform:scale(1); }
     100%{ opacity:0; transform:scale(1.5); }
@@ -471,7 +474,7 @@
 
   @media (max-height:330px){
     .brandline{ display:none;  min-height:48px; margin-bottom:0; }
-    .ahjo-logo{ width:82px; }
+    .emblem{ width:82px; }
     .card{ padding-top:11px; }
   }
 
@@ -495,7 +498,7 @@
     .anvil-stage.hit .anvil-ray-base{ animation:none; }
     .spark{ display:none; }
   }
-  /* ---------- Kehäajastin: Ahjo ja aika kellotaulun sisällä ---------- */
+  /* ---------- Kehäajastin: tunnus ja aika kellotaulun sisällä ---------- */
   .scene{
     width:min(100%, calc(100vh - 100px));
     height:auto;
@@ -563,7 +566,7 @@
       <circle class="ring-fill empty" id="ringFill" cx="50" cy="50" r="46" pathLength="100"/>
     </svg>
     <div class="monster-stage">
-        <svg class="monster-svg swinging celebrate" id="monster" data-mood="glee" viewBox="0 0 200 200" role="img" aria-label="Kiviruukin teollinen Ahjo-maskotti">
+        <svg class="monster-svg swinging celebrate" id="monster" data-mood="glee" viewBox="0 0 200 200" role="img" aria-label="Kiviruukin teollinen maskotti">
           <g class="lean"><g class="idleBob">
               <path d="M60,172 L76,160 L95,164 L93,178 L66,179 Z" fill="#46516b"/><path d="M108,174 L125,161 L144,166 L141,180 L114,181 Z" fill="#46516b"/>
               <path d="M46,116 L42,96 L54,82 L69,88 L70,108 L59,121 Z" fill="#7f899d" stroke="#012169" stroke-width="3"/>
@@ -675,7 +678,7 @@
   var raf = null;
 
   // --- forge animation: stones appear on the anvil, are struck, then the
-  // finished gems drop away. This keeps the Ahjo rays readable. ---
+  // finished gems drop away. This keeps the emblem rays readable. ---
   var sceneEl = document.getElementById("scene");
   var beltEl = document.getElementById("belt");
   var itemsEl = document.getElementById("items");

@@ -1,4 +1,4 @@
-/* Ahjo – time tools: timer, stopwatch, lesson pacing (work queue 79.2). Loaded after ahjo.css; uses its tokens.
+/* Time tools: timer, stopwatch, lesson pacing (work queue 79.2). Loaded after luokka.css; uses its tokens.
    Big readable digits (they scale with the box, so a projector reads them from the back), buttons of at least 44 px,
    no animation (the ring changes only when the time changes), nothing but the page's own files. */
 .tool{--btn:3.25rem}
@@ -10,9 +10,11 @@
 .dial{position:relative;container-type:size;width:min(26rem,100%,36vh);aspect-ratio:1}
 .box.is-full .dial{width:min(92vw,68vh)}
 .dial svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
-.dial .trk{fill:none;stroke:var(--pink-soft);stroke-width:5}
-.dial .arc{fill:none;stroke:var(--navy);stroke-width:7;stroke-linecap:round}
-.dial.done .arc{stroke:var(--pink-deep)}
+.dial .trk{fill:none;stroke:var(--pink-soft);stroke-width:6}
+.dial .arc{fill:none;stroke:var(--pink-deep);stroke-width:7;stroke-linecap:round}
+/* the look of the ring timer (teacher 2026-12-13, B 404: "eli tää"): a pink ring, the makerspace emblem in the middle (the teacher's own exception), navy digits, a pink main button */
+.dial::before{content:"";position:absolute;left:50%;top:15%;width:36%;aspect-ratio:1;transform:translateX(-50%);background:url(brand/merkki.svg) center/contain no-repeat}
+.dial .read{padding-top:34%}
 .dial .read{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
 .time{font:900 19cqw/1 var(--head);font-variant-numeric:tabular-nums;color:var(--navy);letter-spacing:-.01em}
 .flag{min-height:1.4em;font:900 7cqw/1.2 var(--head);color:var(--navy)}
@@ -21,8 +23,8 @@
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:44px;min-width:44px;padding:.5rem 1.1rem;border:2px solid var(--navy);border-radius:999px;background:#fff;color:var(--navy);font:700 1rem/1.2 var(--text);cursor:pointer;transition:background-color .15s}
 .btn:hover:not(:disabled){background:var(--pink-soft)}
 .btn[aria-pressed="true"],.btn[aria-pressed="true"]:hover:not(:disabled){background:var(--navy);color:#fff}
-.btn.primary{background:var(--navy);color:#fff}
-.btn.primary:hover:not(:disabled){background:var(--navy-deep)}
+.btn.primary{background:var(--pink);color:var(--navy)}
+.btn.primary:hover:not(:disabled){background:#f98fb9}
 .btn.big{min-height:var(--btn);padding:.6rem 1.6rem;font-size:1.25rem}
 .btn:disabled{opacity:.45;cursor:not-allowed}
 .btn svg{width:1.4rem;height:1.4rem;flex:0 0 auto}
@@ -94,3 +96,7 @@ kbd{font:700 .875rem var(--text);border:1.5px solid var(--line-strong);border-bo
 @media (forced-colors:active){.btn,.btn.primary,.dial .arc{border:2px solid ButtonText}.dial .arc{stroke:Highlight}.plist li.is-now{outline:3px solid Highlight}}
 @media print{.box{border:0}}
 .msg:empty{position:absolute;min-height:0}
+
+/* stopwatch: the same pink frame around the digits, the emblem small above them (pacing has no dial: only the pink main button, the emblem would not sit cleanly) */
+.sw .face{border:.5rem solid var(--pink-soft);border-radius:2.5rem;background:#fff}
+.sw .face::before{content:"";display:block;width:5.5rem;height:5.5rem;margin:.9rem auto 0;background:url(brand/merkki.svg) center/contain no-repeat}

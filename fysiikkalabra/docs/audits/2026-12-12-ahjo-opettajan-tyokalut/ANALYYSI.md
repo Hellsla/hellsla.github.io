@@ -1,5 +1,10 @@
 # Ahjo – opettajan työkalut: kartoitus (työjono 79.1, 2026-12-12)
 
+> **Nimeäminen (opettaja 2026-12-13, B 400):** "Ahjo" on vain makerspace-tila ja Ahjo 1 / Ahjo 2. Opettajan työkalut ovat
+> **Luokkahuonetyökalut / Classroom tools**, polku `tyokalut/luokka/` (+ `en/`), ei Ahjo-nimeä, -merkkiä eikä ristiinlinkkejä; tämän tiedoston
+> polut `tyokalut/ahjo/`, `ahjo.js`, `ahjo.css`, `window.Ahjo`, `test_ahjo_tyokalut.py` ja avain `ahjo:v1:rytmitys` ovat nyt `tyokalut/luokka/`,
+> `luokka.js`, `luokka.css`, `window.Luokka`, `test_luokkatyokalut.py` ja `luokka:v1:rytmitys`. Kehäajastin: `ahjo-kehaajastin.html` → `kehaajastin.html` (tyokalut/ ja juuri; opettaja laajensi nimeämisen osoitteisiin 2026-12-13, ei ohjausta), `luokkanaytto.html` + juurikopio viittaavat uuteen nimeen. Muu teksti on historiaa sellaisenaan.
+
 Toimeksianto: `BRIEF.md`. Suunnitelma PR 1–10: `SUUNNITELMA.md`. Tämä tiedosto kertoo, mitä repossa jo on, mitä sitä ei
 pidä tehdä uudelleen ja mihin Ahjo kytkeytyy. Kaikki on luettu tiedostoista 2026-12-12 `main`-haarasta (ca18f1ca);
 mitä ei ole luettu, sanotaan erikseen.

@@ -1,22 +1,22 @@
-/* Ahjo – opettajan työkalut: the one place that knows the tools (work queue 79.1, teacher 2026-12-12).
-   Every Ahjo page loads this file. It draws, from the list TOOLS below, the shared bar (home link, a link to every tool
-   that works now, FI/EN) into <header data-ahjo-bar>, the footer into <footer data-ahjo-foot> and, on the start page,
-   the cards into <div data-ahjo-home>. A later pull request adds a tool by changing its row (state "soon" -> "now",
+/* Luokkahuonetyökalut (classroom tools): the one place that knows the tools (work queue 79.1, named B 400, teacher 2026-12-13).
+   Every page of the tools loads this file. It draws, from the list TOOLS below, the shared bar (home link, a link to every tool
+   that works now, FI/EN) into <header data-luokka-bar>, the footer into <footer data-luokka-foot> and, on the start page,
+   the cards into <div data-luokka-home>. A later pull request adds a tool by changing its row (state "soon" -> "now",
    href) and adding its page; nothing else in the bar or the cards is written by hand.
    Static and local: no request, no storage here (the tool pages store only lesson-pacing templates, see aika.js; not even the language: the language is the page's own address, fi in
-   tyokalut/ahjo/, en in tyokalut/ahjo/en/), no analytics. Without JavaScript the page shows a plain link list. */
+   tyokalut/luokka/, en in tyokalut/luokka/en/), no analytics. Without JavaScript the page shows a plain link list. */
 (() => {
   'use strict';
-  const BASE = new URL('.', document.currentScript ? document.currentScript.src : location.href);   // tyokalut/ahjo/
+  const BASE = new URL('.', document.currentScript ? document.currentScript.src : location.href);   // tyokalut/luokka/
   const LANG = document.documentElement.lang === 'en' ? 'en' : 'fi';
 
-  // state: now = works (a link) / soon = not yet (plain text, "Pian"); href: a page of Ahjo (local, one file per language)
-  // or a tool outside Ahjo that already exists (ext, relative to tyokalut/ahjo/; the same in both languages).
-  // pr = the pull request of the plan (docs/audits/2026-12-12-ahjo-opettajan-tyokalut/SUUNNITELMA.md) that makes it work.
+  // state: now = works (a link) / soon = not yet (plain text, "Pian"); href: a page of the tools (local, one file per language)
+  // or a tool outside this folder that already exists (ext, relative to tyokalut/luokka/; the same in both languages).
+  // pr = the pull request of the plan (work queue 79, SUUNNITELMA.md in docs/audits) that makes it work.
   const TOOLS = [
     { id: 'ruukkitaulu', group: 'screen', state: 'now', ext: '../luokkanaytto.html', icon: 'screen',
       fi: ['Ruukkitaulu', 'Taulut, ajastin, kello, onnenpyörä, laskin'], en: ['Ruukkitaulu', 'Boards, timer, clock, lucky wheel, calculator'] },
-    { id: 'kehaajastin', group: 'time', state: 'now', ext: '../ahjo-kehaajastin.html?min=5', icon: 'ring',
+    { id: 'kehaajastin', group: 'time', state: 'now', ext: '../kehaajastin.html?min=5', icon: 'ring',
       fi: ['Kehäajastin', '5 min, aikaa voi lisätä'], en: ['Ring timer', '5 min, time can be added'] },
     { id: 'ajastin', group: 'time', state: 'now', icon: 'timer', fi: ['Ajastin', '1–45 min tai oma aika, koko näyttö'], en: ['Timer', '1–45 min or any time, full screen'] },
     { id: 'sekuntikello', group: 'time', state: 'now', icon: 'stopwatch', fi: ['Sekuntikello', 'Väliajat ja CSV, koenäkymä'], en: ['Stopwatch', 'Laps and CSV, experiment view'] },
@@ -36,18 +36,18 @@
   const GROUPS = ['time', 'groups', 'teach', 'screen'];
 
   const UI = {
-    fi: { title: 'Ahjo – opettajan työkalut', sub: 'opettajan työkalut', lead: 'Avaa työkalu ja aloita. Ei kirjautumista.',
+    fi: { title: 'Luokkahuonetyökalut', lead: 'Avaa työkalu ja aloita. Ei kirjautumista.',
       now: 'Käytössä nyt', soon: 'Tulossa', soonTag: 'Pian', open: 'Avaa',
       group: { time: 'Aika', groups: 'Ryhmät ja työskentely', teach: 'Opetus', screen: 'Näyttö' },
-      tools: 'Työkalut', lang: 'Kieli', skip: 'Siirry sisältöön', home: 'Ahjon etusivu',
-      note: 'Ahjon omat sivut eivät tallenna eivätkä lähetä mitään.', privacy: 'Tietosuoja', priv_href: '../../tietosuoja.html',
+      tools: 'Työkalut', lang: 'Kieli', skip: 'Siirry sisältöön', home: 'Luokkahuonetyökalujen etusivu',
+      note: 'Mitään ei lähetetä. Valinnat tallentuvat vain tähän selaimeen, kun painat Tallenna.', privacy: 'Tietosuoja', priv_href: '../../tietosuoja.html',
       ruukkilabra: 'Ruukkilabra', r_href: '../../index.html', tools_page: 'Opettajan työkalut', t_href: '../../tyokalut.html',
       nojs: 'Tämä sivu tarvitsee JavaScriptin. Ruukkitaulu:' },
-    en: { title: 'Ahjo – teacher tools', sub: 'teacher tools', lead: 'Open a tool and start. No login.',
+    en: { title: 'Classroom tools', lead: 'Open a tool and start. No login.',
       now: 'Ready to use', soon: 'Coming', soonTag: 'Soon', open: 'Open',
       group: { time: 'Time', groups: 'Groups and work', teach: 'Teaching', screen: 'Display' },
-      tools: 'Tools', lang: 'Language', skip: 'Skip to content', home: 'Ahjo home',
-      note: 'Ahjo’s own pages store nothing and send nothing.', privacy: 'Privacy', priv_href: '../../../en/tietosuoja.html',
+      tools: 'Tools', lang: 'Language', skip: 'Skip to content', home: 'Classroom tools home',
+      note: 'Nothing is sent. Choices are saved only in this browser, when you press Save.', privacy: 'Privacy', priv_href: '../../../en/tietosuoja.html',
       ruukkilabra: 'Ruukkilabra', r_href: '../../../en/index.html', tools_page: 'Teacher tools', t_href: '../../../en/tyokalut.html',
       nojs: 'This page needs JavaScript. Ruukkitaulu:' },
   }[LANG];
@@ -87,12 +87,12 @@
     const links = TOOLS.filter((t) => t.state === 'now').map((t) =>
       `<li><a href="${esc(href(t))}"${t.id === current ? ' aria-current="page"' : ''}>${icon(t.icon)}<span>${esc(name(t))}</span></a></li>`).join('');
     host.innerHTML =
-      `<a class="ahjo-home" href="${esc(homeHref)}"${current ? '' : ' aria-current="page"'}><img src="${esc(new URL('brand/ahjo-merkki.svg', BASE).href)}" alt="" width="36" height="36"><b>Ahjo</b><span>${esc(UI.sub)}</span></a>` +
-      `<nav class="ahjo-tools" aria-label="${esc(UI.tools)}"><ul>${links}</ul></nav>` +
-      `<nav class="ahjo-lang" aria-label="${esc(UI.lang)}"><a href="${LANG === 'fi' ? '#' : esc(switchHref)}" lang="fi"${LANG === 'fi' ? ' aria-current="true"' : ''}>FI</a>` +
+      `<a class="luokka-home" href="${esc(homeHref)}"${current ? '' : ' aria-current="page"'}><img src="${esc(new URL('brand/luokka-merkki.svg', BASE).href)}" alt="" width="36" height="36"><b>${esc(UI.title)}</b></a>` +
+      `<nav class="luokka-tools" aria-label="${esc(UI.tools)}"><ul>${links}</ul></nav>` +
+      `<nav class="luokka-lang" aria-label="${esc(UI.lang)}"><a href="${LANG === 'fi' ? '#' : esc(switchHref)}" lang="fi"${LANG === 'fi' ? ' aria-current="true"' : ''}>FI</a>` +
       `<a href="${LANG === 'en' ? '#' : esc(switchHref)}" lang="en"${LANG === 'en' ? ' aria-current="true"' : ''}>EN</a></nav>`;
     // the current language is not a link to itself
-    host.querySelectorAll('.ahjo-lang a[aria-current]').forEach((a) => { a.removeAttribute('href'); });
+    host.querySelectorAll('.luokka-lang a[aria-current]').forEach((a) => { a.removeAttribute('href'); });
   }
 
   function home(host) {
@@ -113,9 +113,9 @@
     host.innerHTML = `<p>${esc(UI.note)}</p><a href="${esc(UI.r_href)}">${esc(UI.ruukkilabra)}</a><a href="${esc(UI.t_href)}">${esc(UI.tools_page)}</a><a href="${esc(UI.priv_href)}">${esc(UI.privacy)}</a>`;
   }
 
-  const b = document.querySelector('[data-ahjo-bar]'), h = document.querySelector('[data-ahjo-home]'), f = document.querySelector('[data-ahjo-foot]');
+  const b = document.querySelector('[data-luokka-bar]'), h = document.querySelector('[data-luokka-home]'), f = document.querySelector('[data-luokka-foot]');
   if (b) bar(b);
   if (h) home(h);
   if (f) foot(f);
-  window.Ahjo = { lang: LANG, tools: TOOLS, icon, href };
+  window.Luokka = { lang: LANG, title: UI.title, tools: TOOLS, icon, href };
 })();
