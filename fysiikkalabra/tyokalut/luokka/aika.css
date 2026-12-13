@@ -1,4 +1,4 @@
-/* Ahjo – time tools: timer, stopwatch, lesson pacing (work queue 79.2). Loaded after ahjo.css; uses its tokens.
+/* Time tools: timer, stopwatch, lesson pacing (work queue 79.2). Loaded after luokka.css; uses its tokens.
    Big readable digits (they scale with the box, so a projector reads them from the back), buttons of at least 44 px,
    no animation (the ring changes only when the time changes), nothing but the page's own files. */
 .tool{--btn:3.25rem}

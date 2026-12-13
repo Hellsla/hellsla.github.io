@@ -1,8 +1,8 @@
-"""Ahjo – opettajan työkalut, PR 1 and PR 2 (work queue 79.1, 79.2): the start page, the shared bar, the visual system and the time tools of tyokalut/ahjo/.
-Usage: python scripts/test_ahjo_tyokalut.py   (needs no built site; reads tyokalut/ahjo/ from the repository)
-With AHJO_SHOTS=<folder> the test saves screenshots (360, 768, 1440 px and a 3840 x 2160 projector example, fi; 360 en).
+"""Luokkahuonetyökalut / Classroom tools (named B 400; work queue 79.1, 79.2, 79.1b): the start page, the shared bar, the visual system and the time tools of tyokalut/luokka/.
+Usage: python scripts/test_luokkatyokalut.py   (needs no built site; reads tyokalut/luokka/ from the repository)
+With LUOKKA_SHOTS=<folder> the test saves screenshots (360, 768, 1440 px and a 3840 x 2160 projector example, fi; 360 en).
 
-In a browser, for tyokalut/ahjo/index.html (fi) and tyokalut/ahjo/en/index.html (en):
+In a browser, for tyokalut/luokka/index.html (fi) and tyokalut/luokka/en/index.html (en):
   - no request leaves the page (every request is file: or data:), no console error, no failed request
   - nothing is stored: localStorage, sessionStorage, cookies and IndexedDB are empty after load and a language switch
   - one h1, the landmarks (header, nav x2 with labels, main, footer), a skip link that comes first in the Tab order and works,
@@ -22,10 +22,15 @@ PR 2 (time tools; ajastin, sekuntikello, rytmitys, fi and en), with a fake clock
     (a clock jump while the tab is "in the background" leaves the right time), full screen, Space key
   - stopwatch: start / stop, laps, CSV export (the file's content), the experiment view, the clock jump
   - lesson pacing: the active phase, its time left and the next phase from the clock, skip, pause, the end, editing, and the
-    templates: nothing is stored until Save, then exactly the key ahjo:v1:rytmitys, a corrupt stored list is cleaned, a stored
+    templates: nothing is stored until Save, then exactly the key luokka:v1:rytmitys, a corrupt stored list is cleaned, a stored
     name is text and never markup, no other storage key is ever written
   - on every tool page: no request but file:/data:/blob:, no console error, no cookie, sessionStorage or IndexedDB; 360 px
     without sideways scroll, controls at least 44 px; reduced motion; the ring and the phase list say their state in words
+
+PR 1b (B 400, teacher 2026-12-13): the tools do not carry the Ahjo name (Ahjo is only the makerspace and its courses):
+  - no file of tyokalut/luokka/ (apart from the fonts' licences) holds the word Ahjo or a path that has it, except the name of the
+    ring timer's file ahjo-kehaajastin.html, which stays (a rename would touch the classroom screen)
+  - the ring timer (tyokalut/ahjo-kehaajastin.html and its root copy) loads no font from the network and draws with the local Lato
 Exit status 1 on any failure."""
 import os, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -33,9 +38,9 @@ from courses import ROOT
 from _browser import launch
 from playwright.sync_api import sync_playwright
 
-AHJO = ROOT / "tyokalut" / "ahjo"
-PAGES = {"fi": AHJO / "index.html", "en": AHJO / "en" / "index.html"}
-SHOTS = os.environ.get("AHJO_SHOTS")
+LUOKKA = ROOT / "tyokalut" / "luokka"
+PAGES = {"fi": LUOKKA / "index.html", "en": LUOKKA / "en" / "index.html"}
+SHOTS = os.environ.get("LUOKKA_SHOTS")
 fails = []
 
 
@@ -89,10 +94,10 @@ with sync_playwright() as pw:
         st = pg.evaluate("""async () => ({ls: localStorage.length, ss: sessionStorage.length, ck: document.cookie,
                             idb: (indexedDB.databases ? (await indexedDB.databases()).length : 0)})""")
         check(st == {"ls": 0, "ss": 0, "ck": "", "idb": 0}, f"{lang}: nothing stored {st}")
-        tools = pg.evaluate("window.Ahjo.tools.map(t => [t.id, t.state])")
+        tools = pg.evaluate("window.Luokka.tools.map(t => [t.id, t.state])")
         seen[lang] = tools
         # links: every bar link and every now card exists on disk; every soon tool is text
-        hrefs = pg.evaluate("[...document.querySelectorAll('.ahjo-tools a, .now a')].map(a => a.href)")
+        hrefs = pg.evaluate("[...document.querySelectorAll('.luokka-tools a, .now a')].map(a => a.href)")
         check(len(hrefs) >= 4, f"{lang}: {len(hrefs)} tool links (bar + cards)")
         for h in sorted(set(hrefs)):
             p = pathlib.Path(h.split("?")[0].replace("file://", ""))
@@ -100,7 +105,7 @@ with sync_playwright() as pw:
         soon = pg.evaluate("[...document.querySelectorAll('.soon li')].map(li => [li.querySelectorAll('a').length, li.querySelector('.tag').textContent])")
         want = "Pian" if lang == "fi" else "Soon"
         check(len(soon) == sum(1 for _, s in tools if s == "soon") and all(n == 0 and t == want for n, t in soon), f"{lang}: {len(soon)} soon tools are plain text tagged {want!r}")
-        # footer links point into the built site (../../ from tyokalut/ahjo/): only their shape is checked here
+        # footer links point into the built site (../../ from tyokalut/luokka/): only their shape is checked here
         flinks = pg.evaluate("[...document.querySelectorAll('footer a')].map(a => a.getAttribute('href'))")
         check(all(h.startswith("../../") for h in flinks), f"{lang}: footer and privacy links climb to the site root {flinks}")
         # keyboard: skip link first, then the bar, then the cards; a visible outline everywhere
@@ -122,11 +127,11 @@ with sync_playwright() as pw:
         check(pg.evaluate("location.hash") == "#main", f"{lang}: the skip link goes to #main")
         # language switch
         other = "en" if lang == "fi" else "fi"
-        pg.locator(f'.ahjo-lang a[lang="{other}"]').click(); pg.wait_for_load_state("load")
+        pg.locator(f'.luokka-lang a[lang="{other}"]').click(); pg.wait_for_load_state("load")
         check(pg.evaluate("document.documentElement.lang") == other and pg.url.startswith(PAGES[other].as_uri()), f"{lang}: the language link opens the {other} start page")
-        pg.locator(f'.ahjo-lang a[lang="{lang}"]').click(); pg.wait_for_load_state("load")
+        pg.locator(f'.luokka-lang a[lang="{lang}"]').click(); pg.wait_for_load_state("load")
         check(pg.evaluate("document.documentElement.lang") == lang, f"{lang}: and back")
-        check(pg.locator(f'.ahjo-lang a[lang="{lang}"]').get_attribute("href") is None, f"{lang}: the current language is not a link")
+        check(pg.locator(f'.luokka-lang a[lang="{lang}"]').get_attribute("href") is None, f"{lang}: the current language is not a link")
         st = pg.evaluate("({ls: localStorage.length, ss: sessionStorage.length, ck: document.cookie})")
         check(st == {"ls": 0, "ss": 0, "ck": ""}, f"{lang}: still nothing stored after the language switch")
         ctx.close()
@@ -148,7 +153,7 @@ with sync_playwright() as pw:
             if w == 1920: check(m["sh"] <= h, f"{lang} 1920x1080: the start page fits one projector screen without scrolling ({m['sh']} <= {h})")
             if SHOTS and ((lang == "fi" and w in (360, 768, 1440, 3840)) or (lang == "en" and w == 360)):
                 os.makedirs(SHOTS, exist_ok=True)
-                pg.screenshot(path=f"{SHOTS}/ahjo-{lang}-{w}.png", full_page=(w == 360))
+                pg.screenshot(path=f"{SHOTS}/luokka-{lang}-{w}.png", full_page=(w == 360))
             ctx.close()
         # reduced motion: no transition or animation anywhere
         ctx = br.new_context(viewport={"width": 1440, "height": 900}, reduced_motion="reduce")
@@ -170,7 +175,7 @@ with sync_playwright() as pw:
         createOscillator(){ window.__beeps++; return {type:'', frequency:{value:0}, connect(){}, start(){}, stop(){}}; }
         createGain(){ return {gain:{setValueAtTime(){}, exponentialRampToValueAtTime(){}}, connect(){}}; } }
       window.AudioContext = AC; window.webkitAudioContext = AC; })();"""
-    TOOLS_PAGES = {t: {l: AHJO / ("en" if l == "en" else ".") / f"{t}.html" for l in ("fi", "en")} for t in ("ajastin", "sekuntikello", "rytmitys")}
+    TOOLS_PAGES = {t: {l: LUOKKA / ("en" if l == "en" else ".") / f"{t}.html" for l in ("fi", "en")} for t in ("ajastin", "sekuntikello", "rytmitys")}
     for t, d in TOOLS_PAGES.items():
         for l, f in d.items(): check(f.is_file(), f"{f.relative_to(ROOT)} exists")
 
@@ -290,26 +295,26 @@ with sync_playwright() as pw:
         check(storage(pg)["ls"] == [], f"pacing {lang}: still nothing stored before Save")
         pg.click('[data-a="save"]'); check(txt(pg, '[data-r="tmsg"]') != "" and storage(pg)["ls"] == [], f"pacing {lang}: Save without a name is refused in words")
         pg.fill('[data-r="tname"]', "Koe <b>1</b>"); pg.click('[data-a="save"]')
-        st = storage(pg); check(st["ls"] == ["ahjo:v1:rytmitys"], f"pacing {lang}: Save writes exactly the key ahjo:v1:rytmitys {st['ls']}")
-        data = _json.loads(pg.evaluate("localStorage.getItem('ahjo:v1:rytmitys')"))
+        st = storage(pg); check(st["ls"] == ["luokka:v1:rytmitys"], f"pacing {lang}: Save writes exactly the key luokka:v1:rytmitys {st['ls']}")
+        data = _json.loads(pg.evaluate("localStorage.getItem('luokka:v1:rytmitys')"))
         check(data["v"] == 1 and set(data) == {"v", "templates"} and data["templates"][0]["name"] == "Koe <b>1</b>" and set(data["templates"][0]["phases"][0]) == {"n", "m"} and len(data["templates"][0]["phases"]) == 6, f"pacing {lang}: the stored list has only version, name and phases (name, minutes)")
         check(pg.locator(".tpl li b").count() == 0 and "<b>1</b>" in txt(pg, ".tpl li span"), f"pacing {lang}: a template name is shown as text, never as markup")
         pg.reload(); pg.wait_for_load_state("load")
         check(pg.locator(".tpl li").count() == 1, f"pacing {lang}: the template is there after a reload")
         pg.click('[data-a="open"]'); check(pg.input_value('input[data-i="0"][data-f="m"]') == "180", f"pacing {lang}: Open loads the template")
         pg.once("dialog", lambda d: d.accept()); pg.click('[data-a="clear"]')
-        check(pg.evaluate("localStorage.getItem('ahjo:v1:rytmitys')") is None and pg.locator(".tpl li").count() == 0, f"pacing {lang}: Delete all removes the key")
+        check(pg.evaluate("localStorage.getItem('luokka:v1:rytmitys')") is None and pg.locator(".tpl li").count() == 0, f"pacing {lang}: Delete all removes the key")
         # a stored list is data to check, never trusted
-        pg.evaluate("""localStorage.setItem('ahjo:v1:rytmitys', JSON.stringify({v:1, templates:[
+        pg.evaluate("""localStorage.setItem('luokka:v1:rytmitys', JSON.stringify({v:1, templates:[
             {name:'<img src=x onerror=window.__pwn=1>', phases:[{n:'<script>window.__pwn=1</script>', m:5, extra:1}], evil:1},
             {name:'bad', phases:[{n:'a', m:99999}]}, {name:5, phases:[]}, 'x', null]}))""")
         pg.reload(); pg.wait_for_load_state("load")
         check(pg.locator(".tpl li").count() == 1 and pg.locator(".tpl img").count() == 0 and not pg.evaluate("window.__pwn"), f"pacing {lang}: a corrupt stored list is cleaned and its text stays text")
-        pg.evaluate("localStorage.setItem('ahjo:v1:rytmitys', '{not json')"); pg.reload(); pg.wait_for_load_state("load")
+        pg.evaluate("localStorage.setItem('luokka:v1:rytmitys', '{not json')"); pg.reload(); pg.wait_for_load_state("load")
         check(pg.locator(".tpl li").count() == 0 and not log["err"], f"pacing {lang}: unreadable storage means no templates, no error {log['err'][:2]}")
         pg.click('[data-a="begin"]')
         check(all(u.startswith(("file:", "data:", "blob:")) for u in log["req"]) and not log["fail"], f"pacing {lang}: no outside request")
-        check(pg.evaluate("Object.keys(localStorage)") == ["ahjo:v1:rytmitys"] and pg.evaluate("sessionStorage.length") == 0 and pg.evaluate("document.cookie") == "" and idb(pg) == 0, f"pacing {lang}: only the one key, no session storage, cookie or IndexedDB")
+        check(pg.evaluate("Object.keys(localStorage)") == ["luokka:v1:rytmitys"] and pg.evaluate("sessionStorage.length") == 0 and pg.evaluate("document.cookie") == "" and idb(pg) == 0, f"pacing {lang}: only the one key, no session storage, cookie or IndexedDB")
         ctx.close()
         # storage that refuses (blocked site data): the page works, saving says so
         ctx, pg, log = newpage(url, lang)
@@ -328,14 +333,14 @@ with sync_playwright() as pw:
                 m = pg.evaluate("""() => ({sw: document.documentElement.scrollWidth, cw: document.documentElement.clientWidth, h1: document.querySelectorAll('h1').length,
                     small: [...document.querySelectorAll('button, a, input, select')].filter(e => { const r = e.getBoundingClientRect(); return r.width && (r.height < 43.5 || r.width < 43.5) && !e.matches('input[type=checkbox]'); }).map(e => (e.getAttribute('aria-label') || e.textContent || e.name || e.type).trim().slice(0, 20)),
                     fs: Math.min(...[...document.querySelectorAll('main *')].filter(e => [...e.childNodes].some(n => n.nodeType === 3 && n.textContent.trim()) && e.getBoundingClientRect().width).map(e => parseFloat(getComputedStyle(e).fontSize))),
-                    cur: document.querySelector('.ahjo-tools [aria-current=page]') && document.querySelector('.ahjo-tools [aria-current=page]').textContent.trim()})""")
+                    cur: document.querySelector('.luokka-tools [aria-current=page]') && document.querySelector('.luokka-tools [aria-current=page]').textContent.trim()})""")
                 check(m["sw"] <= m["cw"], f"{t} {lang} {w}px: no sideways scroll ({m['sw']} <= {m['cw']})")
                 check(not m["small"] and m["h1"] == 1, f"{t} {lang} {w}px: every control at least 44 px, one h1 {m['small']}")
                 check(m["fs"] >= 14 and bool(m["cur"]), f"{t} {lang} {w}px: smallest text {m['fs']:.1f} px, the tool is marked in the bar ({m['cur']})")
                 if w == 1920 and t != "rytmitys":
                     check(pg.evaluate("document.documentElement.scrollHeight") <= h + 60, f"{t} {lang} 1920x1080: the tool fits the projector screen ({pg.evaluate('document.documentElement.scrollHeight')})")
                 if SHOTS and ((lang == "fi" and w in (360, 1920)) or (lang == "en" and w == 1920 and t == "ajastin")):
-                    os.makedirs(SHOTS, exist_ok=True); pg.screenshot(path=f"{SHOTS}/ahjo-{t}-{lang}-{w}.png")
+                    os.makedirs(SHOTS, exist_ok=True); pg.screenshot(path=f"{SHOTS}/luokka-{t}-{lang}-{w}.png")
                 ctx.close()
             ctx = br.new_context(viewport={"width": 1440, "height": 900}, reduced_motion="reduce"); pg = ctx.new_page(); pg.goto(f.as_uri())
             mo = pg.evaluate("[...document.querySelectorAll('*')].filter(e => { const c = getComputedStyle(e); return parseFloat(c.transitionDuration) > 0 || parseFloat(c.animationDuration) > 0; }).length")
@@ -345,9 +350,21 @@ with sync_playwright() as pw:
     # the bar links to the three tools from the start page and from each tool, and each link target exists
     for lang in ("fi", "en"):
         ctx = br.new_context(); pg = ctx.new_page(); pg.goto(PAGES[lang].as_uri())
-        hs = pg.evaluate("[...document.querySelectorAll('.ahjo-tools a')].map(a => a.getAttribute('href'))")
+        hs = pg.evaluate("[...document.querySelectorAll('.luokka-tools a')].map(a => a.getAttribute('href'))")
         for t in TOOLS_PAGES: check(any(h.endswith(t + ".html") for h in hs), f"{lang}: the bar links to {t}")
         ctx.close()
+    import re as _re
+    named = [str(f.relative_to(ROOT)) for f in LUOKKA.rglob("*") if f.is_file() and "fonts" not in f.parts
+             and (_re.search("ahjo", f.name, _re.I) or (f.suffix in (".html", ".js", ".css", ".svg") and _re.search("ahjo", f.read_text(encoding="utf-8").replace("ahjo-kehaajastin.html", ""), _re.I)))]
+    check(not named, f"no file of tyokalut/luokka/ carries the Ahjo name {named}")
+    for f in (ROOT / "tyokalut" / "ahjo-kehaajastin.html", ROOT.parent / "ahjo-kehaajastin.html"):
+        t = f.read_text(encoding="utf-8")
+        check("googleapis" not in t and "gstatic" not in t, f"{f.relative_to(ROOT.parent)}: no Google Fonts link")
+    ctx = br.new_context(viewport={"width": 600, "height": 600}); pg = ctx.new_page(); rq = []
+    pg.on("request", lambda r: rq.append(r.url)); pg.goto((ROOT / "tyokalut" / "ahjo-kehaajastin.html").as_uri() + "?min=5"); pg.wait_for_load_state("networkidle")
+    check(all(u.startswith(("file:", "data:")) for u in rq) and any("lato-latin" in u or "work-sans" in u for u in rq), f"ring timer: only local requests, local fonts used ({len(rq)} requests)")
+    check(pg.evaluate("document.fonts.check('900 20px Lato')"), "ring timer: Lato 900 is loaded")
+    ctx.close()
     check([t[0] for t in seen["fi"]] == [t[0] for t in seen["en"]], "fi and en list the same tools in the same order")
     br.close()
 

@@ -1,9 +1,9 @@
-/* Ahjo – opettajan työkalut: the shared style of every Ahjo page (work queue 79.1, teacher 2026-12-12).
-   The look is Ahjo's own, taken from the site's Ahjo pages (templates/site.css, main.ahjo-page): navy #012169, pink
+/* Luokkahuonetyökalut: the shared style of every page of the tools (work queue 79.1, named B 400).
+   The palette and type are the school's own, shared with Ruukkitaulu (no makerspace mark or logo here): navy #012169, pink
    #fca5c7 and white, Lato for headings and Work Sans for text, self-hosted in fonts/ (no CDN). Light only: a classroom
    projector shows a light page best. Sizes grow with the screen (root size 16 px at 360 px, about 20 px at 1920 px,
    about 29 px at 4K) so a projector reads from the back of the room. No animation except a short colour change, none
-   under prefers-reduced-motion. Icons are inline SVG from ahjo.js (stroke = currentColor, pink accent). */
+   under prefers-reduced-motion. Icons are inline SVG from luokka.js (stroke = currentColor, pink accent). */
 @font-face{font-family:"Lato";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/lato-latin-400-normal.woff2) format("woff2")}
 @font-face{font-family:"Lato";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/lato-latin-700-normal.woff2) format("woff2")}
 @font-face{font-family:"Lato";font-style:normal;font-weight:900;font-display:swap;src:url(fonts/lato-latin-900-normal.woff2) format("woff2")}
@@ -28,33 +28,31 @@ h1,h2,h3{font-family:var(--head);font-weight:900;line-height:1.2;margin:0;color:
 .skip{position:absolute;left:var(--gutter);top:-4rem;background:var(--navy);color:#fff;padding:.7rem 1rem;border-radius:0 0 10px 10px;z-index:10;font-weight:700}
 .skip:focus{top:0}
 
-/* ---- the shared bar (ahjo.js renders it into <header data-ahjo-bar>) ---- */
-.ahjo-bar{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;gap:.25rem .75rem;padding:.5rem var(--gutter)}
-.ahjo-home{display:flex;align-items:center;gap:.6rem;min-height:44px;text-decoration:none;color:var(--navy);flex:0 0 auto;margin-right:auto}
-.ahjo-home img{width:2.25rem;height:2.25rem;display:block}
-.ahjo-home b{font:900 1.25rem/1 var(--head)}
-.ahjo-home span{font-size:.875rem;color:var(--ink-2);display:none}
-.ahjo-tools{order:3;flex:1 0 100%;min-width:0;overflow-x:auto;scrollbar-width:thin;padding:2px 2px 6px}
-.ahjo-tools ul{display:flex;gap:.4rem;margin:0;padding:0;list-style:none}
-.ahjo-tools a{display:flex;align-items:center;gap:.45rem;min-height:44px;padding:.35rem .8rem .35rem .55rem;border-radius:999px;border:1.5px solid var(--line);text-decoration:none;color:var(--navy);font-weight:600;font-size:.9375rem;white-space:nowrap;background:#fff;transition:background-color .15s}
-.ahjo-tools a:hover{background:var(--pink-soft)}
-.ahjo-tools a[aria-current="page"]{background:var(--navy);border-color:var(--navy);color:#fff}
-.ahjo-tools svg{width:1.4rem;height:1.4rem;flex:0 0 auto}
-.ahjo-lang{display:flex;gap:.25rem;order:2}
-.ahjo-lang a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:0 .5rem;border-radius:10px;text-decoration:none;font-weight:700;color:var(--navy);border:1.5px solid transparent}
-.ahjo-lang a[aria-current="true"]{border-color:var(--navy);background:var(--pink-soft)}
-.ahjo-lang a:hover{background:var(--pink-soft)}
+/* ---- the shared bar (luokka.js renders it into <header data-luokka-bar>) ---- */
+.luokka-bar{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;gap:.25rem .75rem;padding:.5rem var(--gutter)}
+.luokka-home{display:flex;align-items:center;gap:.6rem;min-height:44px;text-decoration:none;color:var(--navy);flex:0 0 auto;margin-right:auto}
+.luokka-home img{width:2.25rem;height:2.25rem;display:block}
+.luokka-home b{font:900 1.25rem/1 var(--head)}
+.luokka-tools{order:3;flex:1 0 100%;min-width:0;overflow-x:auto;scrollbar-width:thin;padding:2px 2px 6px}
+.luokka-tools ul{display:flex;gap:.4rem;margin:0;padding:0;list-style:none}
+.luokka-tools a{display:flex;align-items:center;gap:.45rem;min-height:44px;padding:.35rem .8rem .35rem .55rem;border-radius:999px;border:1.5px solid var(--line);text-decoration:none;color:var(--navy);font-weight:600;font-size:.9375rem;white-space:nowrap;background:#fff;transition:background-color .15s}
+.luokka-tools a:hover{background:var(--pink-soft)}
+.luokka-tools a[aria-current="page"]{background:var(--navy);border-color:var(--navy);color:#fff}
+.luokka-tools svg{width:1.4rem;height:1.4rem;flex:0 0 auto}
+.luokka-lang{display:flex;gap:.25rem;order:2}
+.luokka-lang a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:0 .5rem;border-radius:10px;text-decoration:none;font-weight:700;color:var(--navy);border:1.5px solid transparent}
+.luokka-lang a[aria-current="true"]{border-color:var(--navy);background:var(--pink-soft)}
+.luokka-lang a:hover{background:var(--pink-soft)}
 @media (min-width:56rem){
-  .ahjo-home span{display:inline}
-  .ahjo-tools{order:2;flex:1 1 auto;overflow:visible}
-  .ahjo-tools ul{flex-wrap:wrap}
-  .ahjo-lang{order:3}
+    .luokka-tools{order:2;flex:1 1 auto;overflow:visible}
+  .luokka-tools ul{flex-wrap:wrap}
+  .luokka-lang{order:3}
 }
 
 /* ---- page ---- */
 main{width:100%;max-width:84rem;margin:0 auto;padding:clamp(1rem,2vw,1.75rem) var(--gutter) 1.25rem;flex:1 0 auto}
-.ahjo-hero h1{font-size:clamp(1.75rem,1.2rem + 2vw,3rem)}
-.ahjo-hero p{margin:.5rem 0 0;color:var(--ink-2);font-size:1.125rem;max-width:42rem}
+.luokka-hero h1{font-size:clamp(1.75rem,1.2rem + 2vw,3rem)}
+.luokka-hero p{margin:.5rem 0 0;color:var(--ink-2);font-size:1.125rem;max-width:42rem}
 .sec{margin-top:clamp(1rem,1.6vw,1.5rem)}
 .sec>h2{font-size:1.25rem;margin-bottom:.75rem}
 .sec>h2 small{font:400 .9375rem var(--text);color:var(--ink-2);margin-left:.5rem}
@@ -90,5 +88,5 @@ noscript p{margin:1rem 0;padding:.9rem 1.1rem;border-left:5px solid var(--pink);
 
 /* a tool page of the next pull requests: <main class="tool"> holds the tool; the classroom view (PR 5) drops bar and footer */
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
-@media print{.ahjo-bar,.foot,.skip,body::before{display:none}}
-@media (forced-colors:active){.now a,.soon li,.ahjo-tools a{border:2px solid CanvasText}.ahjo-tools a[aria-current="page"]{outline:2px solid Highlight}}
+@media print{.luokka-bar,.foot,.skip,body::before{display:none}}
+@media (forced-colors:active){.now a,.soon li,.luokka-tools a{border:2px solid CanvasText}.luokka-tools a[aria-current="page"]{outline:2px solid Highlight}}
