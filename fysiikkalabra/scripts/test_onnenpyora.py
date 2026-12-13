@@ -28,6 +28,10 @@ In a browser:
     a reload zeroes it, localStorage holds the same settings as before, no name or score in any storage, no network request
   - round (Kierros: kaikki vastaavat; names, questions, name + question): nobody twice before everyone has answered, counter x/n beside the wheel,
     a notice and the full wheel when a new round starts, Nollaa and list edits start over, nothing stored
+  - formulas in questions (work queue 76.8): $…$ in a question is LaTeX rendered with the local MathQuill in the result, the large view and
+    Nimi + kysymys; Lisää kaava opens a formula field, ✓ writes $latex$ at the caret, Peruuta (✕ or Esc) closes it and changes nothing;
+    an old list without $ behaves as before; typed HTML / script in or outside $…$ never runs (text nodes only); \$ is a dollar sign;
+    nothing stored or sent; 360 px: the panel fits
   - symbol buttons: every control of the wheel has an aria-label equal to its title (Finnish and English) and no long visible text
   - 390 px wide: the card fits the screen, the buttons are at least 40 px high, nothing sticks out
 Exit status 1 on any failure."""
@@ -701,6 +705,89 @@ with sync_playwright() as pw:
     page.click("#wheelSpin"); page.click("#wheelBig")
     check(page.is_visible("#wheelOk") and page.is_visible("#wheelNo"), "scoring: ✓ and ✗ are in the large view")
     page.click("#wheelOk"); check(page.inner_text("#wheelOkN") == "1", "scoring: ✓ works in the large view")
+    ctx.close()
+    # ---- formulas in questions (76.8) -------------------------------------
+    ctx, page, reqs, errs = open_page(br, reduced=True)
+    open_wheel(page); page.click("#wheelTabQ")
+    old_list = "Mikä on nopeus?\nKuinka paljon maksaa 5 $ ja 6 €?\n3. Selitä kitka"
+    page.fill("#wheelQuestions", old_list)
+    check(page.is_visible("#wheelAddF"), "formulas: the Lisää kaava button is in the question pane")
+    check(not page.is_visible("#wheelFormula"), "formulas: the formula panel is closed at first")
+    page.click("#wheelAddF")
+    check(page.is_visible("#wheelFormula") and page.get_attribute("#wheelAddF", "aria-expanded") == "true", "formulas: the button opens the panel (aria-expanded)")
+    # Peruuta changes nothing
+    page.keyboard.type("x^2")
+    page.click("#wheelFCancel")
+    check(page.input_value("#wheelQuestions") == old_list and not page.is_visible("#wheelFormula"), "formulas: Peruuta closes the panel and the list is unchanged")
+    check(page.evaluate("document.activeElement.id") == "wheelAddF", "formulas: after Peruuta focus returns to the Lisää kaava button")
+    page.click("#wheelAddF"); page.keyboard.type("v^2"); page.keyboard.press("Escape")
+    check(page.input_value("#wheelQuestions") == old_list and not page.is_visible("#wheelFormula"), "formulas: Esc cancels too, the list is unchanged")
+    page.click("#wheelAddF")
+    check(page.evaluate("document.querySelector('#wheelFField textarea') === document.activeElement"), "formulas: the formula field has the keyboard focus")
+    check(page.get_attribute("#wheelFField textarea", "aria-label") == "Kaavan syöttökenttä", "formulas: the formula field has an aria-label")
+    # reopening starts from an empty field
+    check(page.evaluate("document.querySelector('#wheelFField .mq-root-block').textContent.replace(/\\u200b/g,'').trim()") == "", "formulas: the field is empty after Peruuta")
+    # build a formula with keys: fraction, power, sqrt, Greek
+    page.click('#wheelFKeys button[title="Murtoluku"]'); page.keyboard.type("1"); page.keyboard.press("ArrowDown"); page.keyboard.type("2")
+    page.keyboard.press("ArrowRight"); page.keyboard.type("mv"); page.click('#wheelFKeys button[title="Potenssi"]'); page.keyboard.type("2")
+    page.click("#wheelFOk")
+    v = page.input_value("#wheelQuestions")
+    check("$\\frac{1}{2}mv^2$" in v and v.startswith(old_list), "formulas: Lisää writes $latex$ at the caret of the list (" + repr(v[-30:]) + ")")
+    check(not page.is_visible("#wheelFormula") and page.evaluate("document.activeElement.id") == "wheelQuestions", "formulas: the panel closes and the list has the focus after Lisää")
+    # insertion at the caret in the middle of a line, on a list with a stored selection
+    page.fill("#wheelQuestions", "Laske ja\nseuraava")
+    page.evaluate("(() => { const t = document.getElementById('wheelQuestions'); t.focus(); t.setSelectionRange(8, 8); })()")
+    page.click("#wheelAddF"); page.keyboard.type("F=ma"); page.keyboard.press("Enter")
+    check(page.input_value("#wheelQuestions") == "Laske ja$F=ma$\nseuraava", "formulas: Enter in the field inserts at the caret of the list")
+    # rendering in the result: the formula is MathQuill, the other text stays
+    page.fill("#wheelQuestions", "Laske $\\frac{1}{2}mv^2$ kun $m=2{,}0\\,\\text{kg}$")
+    page.click("#wheelSpin"); page.wait_for_function("!document.getElementById('wheelSpin').disabled", timeout=15000)
+    page.wait_for_selector("#wheelResult .wr-math .mq-root-block")
+    res = page.evaluate("""() => { const r = document.getElementById('wheelResult');
+      return {n: r.querySelectorAll('.wr-math').length, root: r.querySelectorAll('.wr-math .mq-root-block').length,
+              txt: [...r.childNodes].filter(n => n.nodeType === 3).map(n => n.data).join('|'), labels: [...r.querySelectorAll('.wr-math')].map(x => x.getAttribute('aria-label')), frac: !!r.querySelector('.mq-fraction'), sup: !!r.querySelector('.mq-supsub')}; }""")
+    check(res["n"] == 2 and res["root"] == 2 and res["frac"] and res["sup"] and res["txt"].startswith("1. Laske ") and "kun" in res["txt"], f"formulas: the result shows two rendered formulas and the plain text ({res['txt']!r})")
+    check(page.evaluate("document.getElementById('wheelResult').textContent.includes('2,0')") and not page.evaluate("/2,0,\\s*kg/.test(document.getElementById('wheelResult').textContent.replace(/\\u200b/g, ''))"), "formulas: a thin space \\, in a unit is a space, not a comma")
+    check(res["labels"][0] == "\\frac{1}{2}mv^2", "formulas: a rendered formula has its LaTeX as the accessible name (role=img)")
+    check(page.evaluate("document.getElementById('wheelResult').scrollWidth <= document.getElementById('wheelResult').clientWidth + 1"), "formulas: the result does not overflow its box")
+    # large view and Nimi + kysymys
+    page.click("#wheelBig")
+    check(page.evaluate("!!document.querySelector('#wheelResult .mq-fraction') && document.querySelector('#wheel').classList.contains('wheel-big')"), "formulas: the formula is rendered in the large view")
+    page.keyboard.press("Escape")
+    page.click("#wheelTabB"); page.fill("#wheelNames", "Testinimi Alfa"); page.fill("#wheelQuestions", "Mikä on $\\sqrt{2}$?")
+    page.click("#wheelSpin"); page.wait_for_function("!document.getElementById('wheelSpin').disabled", timeout=15000)
+    check(page.evaluate("!!document.querySelector('#wheelResult .wr-q .wr-math .mq-sqrt-prefix, #wheelResult .wr-q .wr-math .mq-sqrt-stem')"), "formulas: Nimi + kysymys renders the formula of the question")
+    # safety: HTML and script never run
+    page.click("#wheelTabQ")
+    evil = ['<img src=x onerror="window.__pwn=1">', '$<img src=x onerror="window.__pwn=2">$', '$\\href{javascript:window.__pwn=3}{x}$', '<script>window.__pwn=4</script>', '$\\text{<b onmouseover=window.__pwn=5>}$']
+    for k, e in enumerate(evil):
+        page.fill("#wheelQuestions", e); page.click("#wheelSpin"); page.wait_for_function("!document.getElementById('wheelSpin').disabled", timeout=15000)
+        page.wait_for_timeout(50)
+        nel = page.evaluate("document.getElementById('wheelResult').querySelectorAll('img,script,b,a,iframe,[onerror],[onmouseover]').length")
+        check(nel == 0 and page.evaluate("window.__pwn === undefined"), f"formulas: input {k + 1} ({e[:28]}…) makes no element and runs nothing")
+    page.fill("#wheelQuestions", "Hinta on 5 \\$ ja 6 \\$ ja $x$")
+    page.click("#wheelSpin"); page.wait_for_function("!document.getElementById('wheelSpin').disabled", timeout=15000)
+    check(page.evaluate("document.getElementById('wheelResult').textContent.replace(/\\s+/g, ' ').includes('Hinta on 5 $ ja 6 $ ja')"), "formulas: \\$ is a plain dollar sign")
+    # an old list (no formula, one stray dollar sign) is unchanged
+    page.fill("#wheelQuestions", old_list); page.click("#wheelSpin"); page.wait_for_function("!document.getElementById('wheelSpin').disabled", timeout=15000)
+    check(page.evaluate("document.querySelectorAll('#wheelResult .wr-math').length") == 0 and "$" in page.evaluate("document.getElementById('wheelResult').textContent + (document.getElementById('wheelQuestions').value)"), "formulas: an old list with a single $ shows as plain text")
+    # storage and network
+    st = page.evaluate("JSON.stringify([localStorage, sessionStorage])")
+    check("frac" not in st and "Laske" not in st and "mv^2" not in st, "formulas: no formula or question in storage")
+    # (the timer card's own frame, a separate page, is not the wheel; the formula code makes no request in the page itself)
+    check(not errs and not page.evaluate("performance.getEntriesByType('resource').filter(e => !/^(file|data|blob):/.test(e.name) && e.initiatorType !== 'iframe').map(e => e.name)"), f"formulas: no network request from the page, no page error ({errs[:2]})")
+    # English
+    page.click("#langBtn") if page.query_selector("#langBtn") else None
+    ctx.close()
+    # 360 px: the panel fits
+    ctx, page, reqs, errs = open_page(br, width=360, height=780, touch=True)
+    open_wheel(page); page.click("#wheelTabQ"); page.click("#wheelAddF")
+    page.evaluate("document.getElementById('wheelFormula').scrollIntoView()")
+    g = page.evaluate("""() => { const p = document.getElementById('wheelFormula').getBoundingClientRect(), w = document.documentElement;
+      return {right: p.right, vw: innerWidth, over: w.scrollWidth - w.clientWidth, small: [...document.querySelectorAll('#wheelFormula button')].filter(b => b.getBoundingClientRect().height < 40 || b.getBoundingClientRect().width < 40).map(b => b.title)}; }""")
+    check(g["right"] <= g["vw"] + 1 and g["over"] <= 1 and not g["small"], f"formulas: at 360 px the panel fits and every control is at least 40 px ({g})")
+    if SHOTS:
+        page.keyboard.type("\\frac{1}{2}mv^2"); page.screenshot(path=os.path.join(SHOTS, "onnenpyora-360-kaavasyotto.png"))
     ctx.close()
     # screenshots (names, with a tally) at 360 and 1280 px
     if SHOTS:

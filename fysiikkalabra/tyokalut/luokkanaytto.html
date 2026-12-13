@@ -382,6 +382,20 @@ button:disabled{opacity:.5;cursor:default;filter:none}
   .wheel-big .wheel-close{top:8px;right:10px;min-height:44px;padding:6px 16px;font-size:17px}
 }
 .wheel-hidden{display:none!important}
+/* formulas in questions: $…$ in the list, rendered with the local MathQuill (static, never HTML) */
+.wr-math{display:inline-block;vertical-align:middle;font-weight:400;letter-spacing:0;white-space:nowrap;max-width:100%;overflow-x:auto;overflow-y:hidden}
+.wr-math .mq-math-mode,.wheel-formula .mq-math-mode{font-size:1em}
+.wr-math.raw{font-family:ui-monospace,Consolas,monospace;font-size:.7em;white-space:normal;overflow-wrap:anywhere}
+.wheel-qrow{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 0}
+.wheel-formula{margin-top:10px;padding:10px;border:2px solid var(--navy);border-radius:14px;background:#fff;display:flex;flex-direction:column;gap:8px}
+.wheel-fkeys{display:flex;flex-wrap:wrap;gap:6px}
+.wheel-fkeys button{min-width:42px;min-height:42px;padding:4px 8px;font-size:18px;font-weight:800;border:2px solid var(--navy);border-radius:10px;background:#fff;color:var(--navy)}
+.wheel-ffield{min-height:46px;padding:6px 10px;border:2px solid var(--navy);border-radius:12px;font-size:24px;background:#fff;overflow-x:auto}
+.wheel-ffield .mq-editable-field{border:0!important;box-shadow:none!important;min-width:2em;display:block}
+.wheel-ffield:focus-within{outline:3px solid #fca5c7;outline-offset:1px}
+.wheel-fbtns{display:flex;gap:8px;flex-wrap:wrap}
+.wheel-fbtns .primary{background:var(--navy);color:#fff}
+.wheel-fbtns button{min-width:96px}
 @media(prefers-reduced-motion:reduce){.wheel-widget *{transition:none!important}}
 @media(forced-colors:active){.wheel-seg{stroke:CanvasText}}
 
@@ -581,7 +595,13 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
           </div>
           <div id="wheelQPane" class="wheel-hidden">
             <textarea class="wheel-names" id="wheelQuestions" aria-label="Kysymyslista, yksi kysymys per rivi" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-noi18n></textarea>
-            <p style="margin:8px 0 0"><button type="button" class="wheel-small" id="wheelClearQ" title="Tyhjennä lista" aria-label="Tyhjennä lista"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-trash"/></svg></button></p>
+            <p class="wheel-qrow"><button type="button" class="wheel-small" id="wheelClearQ" title="Tyhjennä lista" aria-label="Tyhjennä lista"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-trash"/></svg></button><button type="button" class="wheel-small" id="wheelAddF" aria-expanded="false" aria-controls="wheelFormula" title="Lisää kaava" aria-label="Lisää kaava"><span aria-hidden="true">∑</span></button></p>
+            <div class="wheel-formula wheel-hidden" id="wheelFormula" role="group" aria-label="Kaavan lisäys">
+              <div class="wheel-fkeys" id="wheelFKeys" role="group" aria-label="Kaavan merkit"></div>
+              <div class="wheel-ffield" id="wheelFField"></div>
+              <div class="wheel-fbtns"><button type="button" class="wheel-small primary" id="wheelFOk" title="Lisää" aria-label="Lisää"><span aria-hidden="true">✓</span></button><button type="button" class="wheel-small" id="wheelFCancel" title="Peruuta" aria-label="Peruuta"><span aria-hidden="true">✕</span></button></div>
+              <p class="wheel-hint">Kaava tallentuu listaan merkkien $…$ väliin.</p>
+            </div>
           </div>
           <div id="wheelNumsPane">
             <label class="wheel-row" for="wheelMax" title="Suurin numero"><span aria-hidden="true">1 –</span> <input id="wheelMax" aria-label="Suurin numero" type="number" inputmode="numeric" min="2" max="100" value="30"></label>
@@ -770,6 +790,14 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     "Numerot": "Numbers",
     "Nimilista, yksi nimi per rivi": "Name list, one name per line",
     "Tyhjennä lista": "Clear list",
+    "Lisää kaava": "Add formula",
+    "Kaavan lisäys": "Add a formula",
+    "Kaavan merkit": "Formula symbols",
+    "Kaavan syöttökenttä": "Formula input",
+    "Lisää": "Add",
+    "Peruuta": "Cancel",
+    "Kaava tallentuu listaan merkkien $…$ väliin.": "The formula is saved in the list between $…$ signs.",
+    "Potenssi": "Power", "Indeksi": "Subscript", "Murtoluku": "Fraction", "Neliöjuuri": "Square root", "Yksikkö": "Unit",
     "Suurin numero": "Largest number",
     "Käytössä olevat numerot": "Numbers in use",
     "Kaikki numerot": "All numbers",
@@ -1916,6 +1944,33 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       return x % n;
     }
     const randUnit = () => randU32() / TWO32; // [0, 1)
+    // Formulas in a question: $…$ is LaTeX, \$ a plain dollar sign. Text goes in as text nodes. A formula goes through MathQuill's static
+    // renderer, but MathQuill builds HTML from \text{…}, so the source never reaches it with < > & " ' (they become LaTeX symbols), and the
+    // result is checked: only the plain tags MathQuill itself uses, no attribute but class / id / style / mathquill-*; else the source is shown as text.
+    const WMQ = window.MathQuill ? window.MathQuill.getInterface(2) : null;
+    const SAFE_TAGS = new Set(['SPAN', 'VAR', 'BIG', 'SUP', 'SUB']);
+    function mathIsSafe(root){
+      return [...root.querySelectorAll('*')].every(n => SAFE_TAGS.has(n.tagName) && [...n.attributes].every(a => /^(class|style|mathquill-(block|command)-id|aria-hidden)$/.test(a.name) && !/url\(|expression|javascript/i.test(a.value)));
+    }
+    function fillRich(node, text){
+      node.textContent = '';
+      const src = String(text), re = /\\[\s\S]|\$((?:\\[\s\S]|[^$\\])+?)\$/g;   // an escaped pair (\$ …) is skipped, never an end of a formula
+      const plain = s => { if (s) node.append(document.createTextNode(s.replace(/\\\$/g, '$'))); };
+      let last = 0, m;
+      while ((m = re.exec(src))){
+        if (m[1] === undefined) continue;
+        plain(src.slice(last, m.index)); last = re.lastIndex;
+        const latex = m[1].trim().slice(0, 300);
+        if (!latex){ plain(m[0]); continue; }
+        const shown = latex.replace(/\\[,;:]/g, '\\ ').replace(/\\!/g, '').replace(/</g, '\\lt ').replace(/>/g, '\\gt ').replace(/[&"']/g, '');   // MathQuill has no \, \; \: \!
+        const sp = document.createElement('span'); sp.className = 'wr-math'; sp.setAttribute('role', 'img'); sp.setAttribute('aria-label', latex);
+        let ok = false;
+        if (WMQ){ try { const inner = document.createElement('span'); sp.append(inner); WMQ.StaticMath(inner).latex(shown); ok = !!inner.querySelector('.mq-root-block') && mathIsSafe(inner); } catch (e) { ok = false; } }
+        if (!ok){ sp.textContent = latex; sp.classList.add('raw'); }
+        node.append(sp);
+      }
+      plain(src.slice(last));
+    }
     function parseLines(text){
       const out = [];
       String(text).split(/\r?\n/).forEach((l, i) => { const s = l.replace(/\s+/g, ' ').trim(); if (s) out.push({label: s, line: i}); });
@@ -2102,8 +2157,9 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       el.result.textContent = '';
       if (!W.busy && W.result && W.result.q){   // name + question: the name large, the question under it
         const a = document.createElement('span'), b = document.createElement('span'); a.className = 'wr-name'; b.className = 'wr-q';
-        a.textContent = W.result.label; b.textContent = W.result.q.text; el.result.append(a, b);
-      } else el.result.textContent = (!W.busy && W.result) ? (W.result.text !== undefined ? `${W.result.n}. ${W.result.text}` : W.result.label) : '?';
+        a.textContent = W.result.label; fillRich(b, W.result.q.text); el.result.append(a, b);
+      } else if (!W.busy && W.result && W.result.text !== undefined) fillRich(el.result, `${W.result.n}. ${W.result.text}`);
+      else el.result.textContent = (!W.busy && W.result) ? W.result.label : '?';
       { const key = !W.busy ? nameKey(W.result) : null, tl = key && W.tally.get(key);   // a small ✓/✗ tally beside a name that has marks
         if (tl && (tl.ok || tl.no)){
           const sp = document.createElement('span'); sp.className = 'wheel-tally';
@@ -2232,6 +2288,48 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     el.clearNames.addEventListener('click', () => { flush(); pasted = 0; showPasteNote(); el.names.value = ''; W.removed = []; W.tally.clear(); W.roundUsed.clear(); W.history = []; W.result = null; W.winIdx = -1; W.rot = 0; refresh(); el.names.focus(); });
     el.questions.addEventListener('input', () => { flush(); W.roundQ.clear(); W.roundMsg = false; W.usedQ.clear(); W.history = []; W.result = null; W.winIdx = -1; W.rot = 0; refresh(); }); // plain text: never converted
     el.clearQ.addEventListener('click', () => { flush(); el.questions.value = ''; W.usedQ.clear(); W.roundQ.clear(); W.history = []; W.result = null; W.winIdx = -1; W.rot = 0; refresh(); el.questions.focus(); });
+    // --- Formula input for the question list: Lisää kaava opens a MathQuill field; Lisää writes $latex$ at the caret of the list,
+    //     Peruuta (or Esc) closes it and changes nothing. Old lists have no $…$ and work as before. Nothing is stored or sent. ---
+    { const panel = $('#wheelFormula'), fieldBox = $('#wheelFField'), keys = $('#wheelFKeys'), openB = $('#wheelAddF'), okB = $('#wheelFOk'), noB = $('#wheelFCancel');
+      let mf = null;
+      const KEYS = [['x²', 'Potenssi', 'cmd', '^'], ['x₁', 'Indeksi', 'cmd', '_'], ['a/b', 'Murtoluku', 'cmd', '/'], ['√', 'Neliöjuuri', 'cmd', '\\sqrt'], ['m/s', 'Yksikkö', 'cmd', '\\text'],
+        ['°', '°', 'write', '^{\\circ}'], ['Δ', 'Δ', 'write', '\\Delta'], ['α', 'α', 'write', '\\alpha'], ['β', 'β', 'write', '\\beta'], ['λ', 'λ', 'write', '\\lambda'], ['μ', 'μ', 'write', '\\mu'],
+        ['π', 'π', 'write', '\\pi'], ['ρ', 'ρ', 'write', '\\rho'], ['ω', 'ω', 'write', '\\omega'], ['θ', 'θ', 'write', '\\theta'], ['Ω', 'Ω', 'write', '\\Omega']];
+      function close(focusBack){
+        panel.classList.add('wheel-hidden'); openB.setAttribute('aria-expanded', 'false');
+        if (mf) mf.latex('');
+        if (focusBack) openB.focus();
+      }
+      function insert(){
+        const latex = mf ? mf.latex().replace(/\s+/g, ' ').trim() : '';
+        if (!latex || W.busy){ close(true); return; }
+        const ta = el.questions, a = ta.selectionStart, b = ta.selectionEnd;
+        ta.setRangeText('$' + latex + '$', a, b, 'end');
+        close(false); ta.focus();
+        ta.dispatchEvent(new Event('input', {bubbles: true}));
+      }
+      function open(){
+        if (!WMQ) return;
+        if (!mf){
+          KEYS.forEach(([lab, name, how, arg]) => {
+            const b = document.createElement('button'); b.type = 'button'; b.textContent = lab; b.title = t(name); b.setAttribute('aria-label', t(name));
+            b.addEventListener('mousedown', e => e.preventDefault());   // keep the caret in the formula field
+            b.addEventListener('click', () => { how === 'cmd' ? mf.cmd(arg) : mf.write(arg); mf.focus(); });
+            keys.append(b);
+          });
+          const inner = document.createElement('span'); fieldBox.append(inner);
+          mf = WMQ.MathField(inner, {spaceBehavesLikeTab: false, autoCommands: 'pi sqrt theta alpha beta lambda mu rho omega Delta Omega', handlers: {enter: insert}});
+          const ta = fieldBox.querySelector('textarea'); if (ta) ta.setAttribute('aria-label', t('Kaavan syöttökenttä'));
+        }
+        panel.classList.remove('wheel-hidden'); openB.setAttribute('aria-expanded', 'true');
+        mf.focus();
+      }
+      openB.addEventListener('click', () => panel.classList.contains('wheel-hidden') ? open() : close(true));
+      okB.addEventListener('click', insert);
+      noB.addEventListener('click', () => close(true));
+      panel.addEventListener('keydown', e => { e.stopPropagation(); if (e.key === 'Escape'){ e.preventDefault(); close(true); } });
+      if (!WMQ) openB.classList.add('wheel-hidden');   // no equation library: the list stays plain text
+    }
 
     // --- Show large: the wheel and the result fill the screen (Fullscreen API where it works, else the CSS alone) ---
     const isBig = () => el.card.classList.contains('wheel-big');
