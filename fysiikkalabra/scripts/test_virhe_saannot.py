@@ -156,6 +156,12 @@ def main():
         expect("page: 1/2400 names kaanteinen, which has no text here, so the general message", out in ("check_retry", "check_magnitude") and det.get("diag") == "kaanteinen", f"{out!r} {det}")
         texts = " ".join(STAGES.values())
         expect("no hint text carries a number from the task", not any(n in texts for n in ("2400", "216", "720", "0,30", "0.30")), texts)
+        import re
+        for lang in ("fi", "en", "fi-easy"):
+            js = json.loads((ROOT / "lang" / f"{lang}.json").read_text(encoding="utf-8"))["js"]
+            tx = {k: v for k, v in js.items() if k.startswith("virhe_")}
+            expect(f"lang {lang}: nine hint texts, all three families and stages", len(tx) == 9 and {k.rsplit("_", 1)[1] for k in tx} == {"1", "2", "3"}, sorted(tx))
+            expect(f"lang {lang}: no digit, no section name the student never sees (Selitä, Sovella, Explain, Apply)", not [k for k, v in tx.items() if re.search(r"\d|Selitä|Sovella|Explain|Apply", v)], tx)
         # --- 5. old data
         serve(page(STRINGS)); run("216")
         keys = pg.evaluate("Object.keys(localStorage)")
