@@ -252,5 +252,42 @@ with sync_playwright() as pw:
         pg.goto((SITE / "FY3.html").as_uri()); pg.wait_for_timeout(500)
         row = pg.evaluate("(() => { const s = document.querySelector('#jatka strong'); if (!s) return null; const c = s.cloneNode(true); c.querySelectorAll('.katex-mathml').forEach((m) => m.remove()); return [c.textContent, s.querySelectorAll('.katex').length]; })()")
         expect("the module page row sets the formula once in KaTeX", bool(row) and row[1] == 1 and "$" not in row[0] and "\\" not in row[0], row)
+    # 82.1 (work queue 82, teacher 2026-12-12 B 380): Jatka leads to the stage where the reader was: file#stage-id for stage 2-7
+    # (stage 1 keeps the chapter's opening in view), on the front page and the module page, under the sticky stage bar;
+    # a record of a chapter the tiles no longer list is not followed; the teacher's own link is not changed by any record
+    pg.evaluate("localStorage.clear()")
+    pg.goto((SITE / f"{OPEN}.html").as_uri()); pg.wait_for_timeout(500)
+    stages = pg.evaluate("[...document.querySelectorAll('section.stage')].map((s) => s.id)")
+    expect("82.1: the chapter has its seven stages", len(stages) == 7, stages)
+    base = pg.evaluate("JSON.parse(localStorage.getItem('ruukkilabra:viimeisin'))")
+    for vp in ((1280, 800), (390, 800)):
+        for k, sid in enumerate(stages):
+            rec = {**base, "stage": sid, "n": k + 1, "of": 7, "label": f"S{k + 1}", "t": 1}
+            want = f"{OPEN}.html" + (f"#{sid}" if k else "")
+            pg.set_viewport_size({"width": vp[0], "height": vp[1]})
+            pg.goto((SITE / "index.html").as_uri()); pg.evaluate("(r) => localStorage.setItem('ruukkilabra:viimeisin', JSON.stringify(r))", rec); pg.reload(); pg.wait_for_timeout(120)
+            h1 = pg.evaluate("document.querySelector('#jatka a.button').getAttribute('href')")
+            pg.goto((SITE / f"{COURSE}.html").as_uri()); pg.wait_for_timeout(120)
+            h2 = pg.evaluate("(document.querySelector('#jatka a') || {}).getAttribute?.('href')")
+            expect(f"82.1: stage {k + 1}/7 at {vp[0]} px: Jatka on the front page and on the module page leads to {want}", h1 == want and h2 == want, (h1, h2))
+            if k in (0, 3, 6) and vp[0] == 390:
+                pg.goto((SITE / "index.html").as_uri()); pg.click("#jatka a.button"); pg.wait_for_timeout(1500)
+                pos = pg.evaluate("(id) => { const t = document.getElementById(id).getBoundingClientRect().top, bar = document.querySelector('nav.toc').getBoundingClientRect().bottom, cur = document.querySelector('nav.toc [aria-current]'); return [Math.round(t), Math.round(bar), cur && cur.getAttribute('href'), Math.round(scrollY)]; }", sid)
+                ok = (pos[3] == 0) if k == 0 else (pos[0] >= pos[1] - 1 and pos[0] <= pos[1] + 80 and pos[2] == f"#{sid}")
+                expect(f"82.1: stage {k + 1}/7: after Jatka the page shows that stage under the stage bar and marks it", ok, pos)
+                pg.go_back(); pg.wait_for_timeout(300)
+                expect("82.1: the back button returns to the page Jatka was on", pg.url.endswith("index.html"), pg.url)
+    stale = {**base, "file": f"{COURSE.lower()}-99.html", "num": f"{COURSE} · Luku 99", "title": "Poistunut luku", "stage": "selita", "n": 4}
+    pg.evaluate("localStorage.clear()"); pg.goto((SITE / "index.html").as_uri())
+    pg.evaluate("(r) => localStorage.setItem('ruukkilabra:viimeisin', JSON.stringify(r))", stale); pg.reload(); pg.wait_for_timeout(150)
+    big = pg.evaluate(BIG)
+    expect("82.1: a record of a chapter that is no longer published is not followed: the static tile, Aloita, no dead link", big["go"] == TX["start"] and big["href"] == STATIC_HREF and not big["clear"], big)
+    pg.evaluate("(r) => localStorage.setItem('ruukkilabra:viimeisin', JSON.stringify(r))", {**stale, "stage": "a b<c"}); pg.reload(); pg.wait_for_timeout(100)
+    pg.evaluate("(r) => localStorage.setItem('ruukkilabra:viimeisin', JSON.stringify(r))", {**base, "stage": "a b<c", "n": 4}); pg.reload(); pg.wait_for_timeout(100)
+    expect("82.1: a stage id that is not a plain id gives no anchor", pg.evaluate("document.querySelector('#jatka a.button').getAttribute('href')") == f"{OPEN}.html")
+    pg.evaluate("(r) => localStorage.setItem('ruukkilabra:viimeisin', JSON.stringify(r))", {**base, "stage": stages[3], "n": 4})
+    pg.goto((SITE / f"{OPEN}.html").as_uri() + "#" + stages[5]); pg.wait_for_timeout(1200)
+    expect("82.1: a link with its own anchor (the teacher's) opens that stage whatever the record says",
+           pg.evaluate("(id) => { const t = document.getElementById(id).getBoundingClientRect().top; return t > 0 && t < 200; }", stages[5]))
     b.close()
 print("\n" + ("all passed" if not fails else f"{fails} failed")); sys.exit(1 if fails else 0)
