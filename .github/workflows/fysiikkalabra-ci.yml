@@ -223,6 +223,8 @@ jobs:
         run: python scripts/units.py check
       - name: CSI course base (registry row, unit naming, the key guard; work queue 81.1 B0)
         run: python scripts/csi.py check && python scripts/test_csi_ei_avainta.py
+      - name: CSI investigation folder (tyokalut/csi: storage, export/import, 360 px; work queue 81.1 B3)
+        run: python scripts/test_csi_tutkintakansio.py
       - name: "the generated reports (none is committed; work queue 0h PR 2): the figure catalog builds and is deterministic, the assessment and coverage reports build, the force-diagram gate holds, the cache of figcat.load() works, and figures in tasks resolve, render and hash as they should"
         run: |
           t0=$(date +%s)
