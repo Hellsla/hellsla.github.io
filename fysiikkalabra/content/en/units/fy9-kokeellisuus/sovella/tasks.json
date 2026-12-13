@@ -40,7 +40,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "Chooses an instrument whose resolution is sufficient to detect the difference and mentions it: the spring balance scale interval $0.2\\,\\text{N}$ and the kitchen scale resolution $1\\,\\text{g}$."
+              "detail": "Names the instrument and justifies why its resolution is sufficient to detect the difference: the spring balance scale interval $0.2\\,\\text{N}$ and the kitchen scale resolution $1\\,\\text{g}$."
             }
           ]
         },
@@ -73,7 +73,7 @@
             {
               "key": "calculation",
               "points": 1,
-              "detail": "Example: an angle $\\alpha_0 = 25^\\circ$ gives $\\mu_0 = \\tan 25^\\circ \\approx 0.47$; the coefficient of static friction is a ratio with no unit."
+              "detail": "Calculates the coefficient with $\\mu_0 = \\tan\\alpha_0$ or $\\mu_0 = \\tfrac{F}{mg}$ and gives it without a unit, for example $25^\\circ \\to \\mu_0 \\approx 0.47$."
             }
           ]
         },
@@ -638,9 +638,9 @@
               "detail": "$\\rho = (2680 \\pm 80)\\,\\text{kg/m}^3$."
             },
             {
-              "key": "error_sources",
+              "key": "uncertainty",
               "points": 1,
-              "detail": "Assumes that the stone is solid and all air bubbles have been removed; otherwise the displaced volume is wrong."
+              "detail": "States the relative uncertainty: $\\tfrac{80}{2680} \\approx 3\\,\\%$."
             }
           ]
         },

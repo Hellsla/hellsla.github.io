@@ -40,7 +40,7 @@
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "Valitsee välineen, jonka resoluutio riittää eron havaitsemiseen, ja mainitsee sen: jousivaa'an asteikkoväli $0{,}2\\,\\text{N}$ ja keittiövaa'an resoluutio $1\\,\\text{g}$."
+       "detail": "Nimeää välineen ja perustelee, miksi sen resoluutio riittää eron havaitsemiseen: jousivaa'an asteikkoväli $0{,}2\\,\\text{N}$ ja keittiövaa'an resoluutio $1\\,\\text{g}$."
       }
      ]
     },
@@ -73,7 +73,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "Esimerkki: kulma $\\alpha_0 = 25^\\circ$ antaa $\\mu_0 = \\tan 25^\\circ \\approx 0{,}47$; lepokitkakerroin on suhdeluku ilman yksikköä."
+       "detail": "Laskee kertoimen kaavalla $\\mu_0 = \\tan\\alpha_0$ tai $\\mu_0 = \\tfrac{F}{mg}$ ja ilmoittaa sen yksiköttömänä, esimerkiksi $25^\\circ \\to \\mu_0 \\approx 0{,}47$."
       }
      ]
     },
@@ -638,9 +638,9 @@
        "detail": "$\\rho = (2680 \\pm 80)\\,\\text{kg/m}^3$."
       },
       {
-       "key": "error_sources",
+       "key": "uncertainty",
        "points": 1,
-       "detail": "Olettaa, että kivi on tiivis ja kaikki ilmakuplat on poistettu; muuten syrjäytetty tilavuus on väärä."
+       "detail": "Ilmoittaa suhteellisen epävarmuuden: $\\tfrac{80}{2680} \\approx 3\\,\\%$."
       }
      ]
     },

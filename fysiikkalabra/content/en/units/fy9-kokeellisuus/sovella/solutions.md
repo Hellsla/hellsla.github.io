@@ -276,7 +276,7 @@ A density of $2.7\,\text{g/cm}^3$ is greater than that of water, $1.0\,\text{g/c
 **Answer:** $\Delta\rho \approx 80\,\text{kg/m}^3$, one significant figure, so $\rho = (2680 \pm 80)\,\text{kg/m}^3$.
 **Reasonableness:** The relative uncertainty $80 : 2680 \approx 3\,\%$ is almost the same as the relative uncertainty of the volume, $2 : 70 \approx 2.9\,\%$, because the uncertainty of the mass is very small.
 
-Assumes that the stone is solid and all air bubbles have been removed; otherwise the displaced volume is wrong.
+The relative uncertainty is $\tfrac{80}{2680} \approx 3\,\%$.
 
 ### c)
 **Find:** whether the stone can be identified as granite or basalt by its density

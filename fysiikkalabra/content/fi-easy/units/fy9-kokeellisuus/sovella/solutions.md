@@ -276,7 +276,7 @@ Tiheys $2{,}7\,\text{g/cm}^3$ on suurempi kuin veden $1{,}0\,\text{g/cm}^3$. Se 
 **Vastaus:** $\Delta\rho \approx 80\,\text{kg/m}^3$, yksi merkitsevä numero, joten $\rho = (2680 \pm 80)\,\text{kg/m}^3$.
 **Järkevyys:** Suhteellinen epävarmuus $80 : 2680 \approx 3\,\%$ on lähes sama kuin tilavuuden suhteellinen epävarmuus $2 : 70 \approx 2{,}9\,\%$, koska massan epävarmuus on hyvin pieni.
 
-Olettaa, että kivi on tiivis ja kaikki ilmakuplat on poistettu. Muuten syrjäytetty tilavuus on väärä.
+Suhteellinen epävarmuus on $\tfrac{80}{2680} \approx 3\,\%$.
 
 ### c)
 **Kysytty:** voiko kiven tunnistaa graniitiksi tai basaltiksi tiheyden perusteella
