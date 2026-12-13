@@ -213,7 +213,7 @@
       const M = R ? S / R : 0, days = new Set(last.map((e) => e.day)).size, auto = last.some((e) => e.auto);
       const sch = schedule(perDay(mine[k] || []), old.length ? sum : null);   // a summary already holds its own days' steps
       const due = !!(sch.next && num(sch.next) <= num(todayStr));
-      let state = W === 0 ? 'none' : W < 2 ? 'few' : M < 0.5 ? 'practise' : M < 0.8 ? 'growing' : (W >= 3 && days >= 2 && auto) ? (due ? 'strongdue' : 'strong') : 'growing';
+      let state = W === 0 ? 'none' : W < 2 ? (M < 0.5 ? 'practise' : 'few') : M < 0.5 ? 'practise' : M < 0.8 ? 'growing' : (W >= 3 && days >= 2 && auto) ? (due ? 'strongdue' : 'strong') : 'growing';
       out[k] = { state, M, W, n: new Set(last.map((e) => e.task || e.day)).size, days, own: all.length > 0 && !auto, next: sch.next, step: sch.step, due, last: all.length ? all[all.length - 1] : null };
     }
     return out;
@@ -1101,7 +1101,7 @@
   const refresh = () => {
     for (const m of mods) {
       const mine = [...m.querySelectorAll(SEL)], done = mine.filter(state);
-      m.querySelector('.lt-count').textContent = done.length + '/' + mine.length;
+      m.querySelector('.lt-count').textContent = (sec.dataset.right || '{n}/{m}').replace('{n}', mine.filter((c) => state(c) === 'ok').length).replace('{m}', mine.length);   // how many were right (the existing text n/m oikein), not how many were answered (76.5-B)
       const sum = m.querySelector('.lt-sum'), last = mine[mine.length - 1];
       for (const c of mine) {
         const st = state(c); let act = c.querySelector(':scope > .lt-actions');
@@ -1127,7 +1127,8 @@
       const nextMod = mods[mods.indexOf(m) + 1], tgt = nextMod && unanswered(nextMod);
       const row = mk('p', 'lt-actions');
       if (tgt) { const b = mk('button', 'lt-next', sec.dataset.next); b.type = 'button'; b.addEventListener('click', () => go(tgt)); row.append(b); }
-      else { const a = mk('a', 'lt-revise', sec.dataset.coachT); a.href = sec.dataset.coach; row.append(a); }
+      else if (cards.every(state)) { const a = mk('a', 'lt-revise', sec.dataset.coachT); a.href = sec.dataset.coach; row.append(a); }   // the whole test answered: on to the coach
+      else { const left = cards.find((c) => !state(c)), b = mk('button', 'lt-next', sec.dataset.next); b.type = 'button'; b.addEventListener('click', () => go(left)); row.append(b); }
       sum.append(row);
     }
   };
