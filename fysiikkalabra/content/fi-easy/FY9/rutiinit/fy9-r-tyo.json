@@ -1,0 +1,48 @@
+{
+ "v": 1,
+ "nimi": "Voiman tekemä työ",
+ "variantit": {
+  "tyo-m": {
+   "tilanne": {
+    "laatikko": "Varastossa työnnetään laatikkoa vaakasuoraan lattiaa pitkin. Työntövoima on ${{F}}\\,\\text{N}$ ja laatikko liikkuu matkan ${{s}}\\,\\text{m}$. Voima on liikkeen suuntainen.",
+    "kelkka": "Lapsi vetää kelkkaa lumella vaakasuoraan voimalla ${{F}}\\,\\text{N}$ matkan ${{s}}\\,\\text{m}$. Voiman oletetaan olevan liikkeen suuntainen.",
+    "koysi": "Laatikko nostetaan köydellä tasaisesti ylös. Köyden voima on ${{F}}\\,\\text{N}$ ja laatikko nousee matkan ${{s}}\\,\\text{m}$. Voima on liikkeen suuntainen."
+   },
+   "kysymys": "Laske voiman tekemä työ yksikössä $\\text{J}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $F={{F}}\\,\\text{N}$, $s={{s}}\\,\\text{m}$. Kysytty: voiman tekemä työ $W$ yksikössä $\\text{J}$.",
+    "**Periaate.** Kun vakiovoima on liikkeen suuntainen, sen tekemä työ on voiman ja matkan tulo.",
+    "**Kaava.** $W=Fs$",
+    "**Muunnokset.** Ei tarvita: voima on newtoneina ja matka metreinä.",
+    "**Laskeminen.** $W={{F}}\\,\\text{N}\\cdot{{s}}\\,\\text{m}$",
+    "**Vastaus.** $W={{a}}\\,\\text{J}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $\\dfrac{W}{s}=\\dfrac{ {{a}}\\,\\text{J} }{ {{s}}\\,\\text{m} }\\approx{{F}}\\,\\text{N}$."
+   ]
+  },
+  "tyo-cm": {
+   "tilanne": {
+    "laatikko": "Työpöydän vetolaatikkoa vedetään ulos voimalla ${{F}}\\,\\text{N}$. Laatikko liikkuu matkan ${{s}}\\,\\text{cm}$. Voima on liikkeen suuntainen.",
+    "kassi": "Ostoskassi nostetaan lattialta pöydälle tasaisesti. Nostovoima on ${{F}}\\,\\text{N}$ ja kassi nousee matkan ${{s}}\\,\\text{cm}$. Voima on liikkeen suuntainen.",
+    "karry": "Kauppakärryä työnnetään vaakasuoraan voimalla ${{F}}\\,\\text{N}$ matkan ${{s}}\\,\\text{cm}$. Voima on liikkeen suuntainen."
+   },
+   "kysymys": "Laske voiman tekemä työ yksikössä $\\text{J}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $F={{F}}\\,\\text{N}$, $s={{s}}\\,\\text{cm}$. Kysytty: voiman tekemä työ $W$ yksikössä $\\text{J}$.",
+    "**Periaate.** Kun vakiovoima on liikkeen suuntainen, sen tekemä työ on voiman ja matkan tulo.",
+    "**Kaava.** $W=Fs$",
+    "**Muunnokset.** Matka on senttimetreinä, mutta työ lasketaan joulina eli yksiköillä $\\text{N}$ ja $\\text{m}$: $1\\,\\text{cm}=0{,}01\\,\\text{m}$, joten $s={{s}}\\cdot0{,}01\\,\\text{m}$.",
+    "**Laskeminen.** $W={{F}}\\,\\text{N}\\cdot{{s}}\\cdot0{,}01\\,\\text{m}$",
+    "**Vastaus.** $W={{a}}\\,\\text{J}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $\\dfrac{W}{s}=\\dfrac{ {{a}}\\,\\text{J} }{ {{s}}\\cdot0{,}01\\,\\text{m} }\\approx{{F}}\\,\\text{N}$."
+   ]
+  }
+ },
+ "virheet": {
+  "tyo-jaettu": "Voima jaettuna matkalla ei ole työ. Työ on voiman ja matkan tulo: $W=Fs$.",
+  "tyo-summa": "Voiman ja matkan summa ei ole työ. Työ on voiman ja matkan tulo: $W=Fs$.",
+  "tyo-cm-ei-muunnosta": "Matka on vielä senttimetreinä. Muunna se metreiksi: $1\\,\\text{cm}=0{,}01\\,\\text{m}$, jolloin työ saadaan joulina.",
+  "tyo-cm-kerrottu": "Muunnos meni väärin päin. Senttimetrit muutetaan metreiksi jakamalla sadalla, ei kertomalla: $s_\\text{m}=s_\\text{cm}/100$.",
+  "tyo-cm-kerroin-10": "Muunnoskerroin on väärä. Yksi senttimetri on $0{,}01\\,\\text{m}$, ei $0{,}1\\,\\text{m}$.",
+  "tyo-cm-jaettu": "Voima jaettuna matkalla ei ole työ. Työ on voiman ja matkan tulo: $W=Fs$."
+ }
+}

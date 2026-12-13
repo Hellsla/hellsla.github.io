@@ -1226,6 +1226,12 @@ li.is-done .ex-done{color:var(--accent-deep)}
 .my-wrap{margin:0 0 1rem}.my-wrap>summary{display:none}.my-toggle{background:none;display:inline-flex;align-items:center;gap:.4rem;min-height:44px;padding:.45rem 1.1rem;border:1.5px solid var(--accent-deep);border-radius:999px;font:600 var(--fs-ui) var(--sans);color:var(--accent-deep);cursor:pointer;list-style:none}
 .my-toggle[hidden]{display:none}.my-toggle::before{content:"▸";display:inline-block;width:1.2em;flex:none}.my-toggle[aria-expanded="true"]::before{content:"▾"}
 .my-row{display:grid;gap:1rem;margin:0 0 1.8rem;align-items:start}.my-row>.my-progress{margin:0}
+/* Siirrä edistyminen (work queue 80.1; templates/edistyminen.js): one closed panel under Oma eteneminen and on Tietosuoja */
+.siirto{max-width:var(--measure);margin:0 0 1.8rem;padding:var(--card-pad);background:var(--surface);border:1px solid var(--line);border-radius:var(--card-radius)}.siirto>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font:700 1.25rem var(--sans)}
+.siirto-body>*{margin:.7rem 0 0}.siirto-lead{margin-top:.3rem}.siirto-scope{border:0;padding:0;display:flex;flex-wrap:wrap;gap:.4rem 1.2rem}.siirto-scope label,.siirto-conflicts label,.siirto-replace label{display:inline-flex;align-items:center;gap:.4rem;min-height:44px}.siirto-note{font-size:var(--fs-small);color:var(--text-muted)}
+.siirto-preview{padding-top:.8rem;border-top:1px solid var(--line)}.siirto-preview h3{margin:0 0 .4rem;font-size:1.1rem;overflow-wrap:anywhere}.siirto-preview ul{margin:0 0 .7rem;padding-left:1.2rem}.siirto-conflicts{border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem}.siirto-conflicts p{margin:.4rem 0}.siirto-replace{margin-top:.9rem}.siirto-replace>summary{cursor:pointer;min-height:44px;display:flex;align-items:center}
+@media print{.siirto{display:none!important}}
+
 @media (min-width:60rem){.my-row{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .my-selfmap{padding:var(--card-pad);background:var(--surface);border:1px solid var(--line);border-radius:var(--card-radius)}
 .my-selfmap>h2{margin:0 0 .35rem}.sm-count{margin:0 0 .7rem;font:700 var(--fs-body) var(--sans);font-variant-numeric:tabular-nums}
