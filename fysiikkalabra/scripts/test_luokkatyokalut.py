@@ -28,9 +28,9 @@ PR 2 (time tools; ajastin, sekuntikello, rytmitys, fi and en), with a fake clock
     without sideways scroll, controls at least 44 px; reduced motion; the ring and the phase list say their state in words
 
 PR 1b (B 400, teacher 2026-12-13): the tools do not carry the Ahjo name (Ahjo is only the makerspace and its courses):
-  - no file of tyokalut/luokka/ (apart from the fonts' licences) holds the word Ahjo or a path that has it, except the name of the
-    ring timer's file ahjo-kehaajastin.html, which stays (a rename would touch the classroom screen)
-  - the ring timer (tyokalut/ahjo-kehaajastin.html and its root copy) loads no font from the network and draws with the local Lato
+  - the word Ahjo is in no file name of tyokalut/ (and none of the tools' root copies), nor in any text of tyokalut/luokka/, the ring timer
+    (tyokalut/kehaajastin.html and the root copy kehaajastin.html) or the classroom screen (B 400, teacher 2026-12-13: Ahjo is only the makerspace)
+  - the ring timer loads no font from the network and draws with the local Lato
 Exit status 1 on any failure."""
 import os, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -355,13 +355,18 @@ with sync_playwright() as pw:
         ctx.close()
     import re as _re
     named = [str(f.relative_to(ROOT)) for f in LUOKKA.rglob("*") if f.is_file() and "fonts" not in f.parts
-             and (_re.search("ahjo", f.name, _re.I) or (f.suffix in (".html", ".js", ".css", ".svg") and _re.search("ahjo", f.read_text(encoding="utf-8").replace("ahjo-kehaajastin.html", ""), _re.I)))]
+             and (_re.search("ahjo", f.name, _re.I) or (f.suffix in (".html", ".js", ".css", ".svg") and _re.search("ahjo", f.read_text(encoding="utf-8"), _re.I)))]
     check(not named, f"no file of tyokalut/luokka/ carries the Ahjo name {named}")
-    for f in (ROOT / "tyokalut" / "ahjo-kehaajastin.html", ROOT.parent / "ahjo-kehaajastin.html"):
+    tools = [ROOT / "tyokalut" / "kehaajastin.html", ROOT / "tyokalut" / "luokkanaytto.html", ROOT.parent / "kehaajastin.html", ROOT.parent / "kiviruukki-classroom-screen.html"]
+    check(all(f.is_file() for f in tools), "the ring timer and the classroom screen (and their root copies) exist under their neutral names")
+    check(not [str(f.relative_to(ROOT.parent)) for f in tools if _re.search("ahjo", f.read_text(encoding="utf-8"), _re.I)], "no text of the ring timer or the classroom screen holds the word Ahjo")
+    bad = [str(f.relative_to(ROOT)) for f in (ROOT / "tyokalut").rglob("*") if f.is_file() and "lib" not in f.relative_to(ROOT / "tyokalut").parts and _re.search("ahjo", f.name, _re.I)]
+    check(not bad and not list(ROOT.parent.glob("*ahjo-kehaajastin*")), f"no file name under tyokalut/ has Ahjo in it {bad}")
+    for f in (ROOT / "tyokalut" / "kehaajastin.html", ROOT.parent / "kehaajastin.html"):
         t = f.read_text(encoding="utf-8")
         check("googleapis" not in t and "gstatic" not in t, f"{f.relative_to(ROOT.parent)}: no Google Fonts link")
     ctx = br.new_context(viewport={"width": 600, "height": 600}); pg = ctx.new_page(); rq = []
-    pg.on("request", lambda r: rq.append(r.url)); pg.goto((ROOT / "tyokalut" / "ahjo-kehaajastin.html").as_uri() + "?min=5"); pg.wait_for_load_state("networkidle")
+    pg.on("request", lambda r: rq.append(r.url)); pg.goto((ROOT / "tyokalut" / "kehaajastin.html").as_uri() + "?min=5"); pg.wait_for_load_state("networkidle")
     check(all(u.startswith(("file:", "data:")) for u in rq) and any("lato-latin" in u or "work-sans" in u for u in rq), f"ring timer: only local requests, local fonts used ({len(rq)} requests)")
     check(pg.evaluate("document.fonts.check('900 20px Lato')"), "ring timer: Lato 900 is loaded")
     ctx.close()

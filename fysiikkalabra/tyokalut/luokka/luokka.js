@@ -16,7 +16,7 @@
   const TOOLS = [
     { id: 'ruukkitaulu', group: 'screen', state: 'now', ext: '../luokkanaytto.html', icon: 'screen',
       fi: ['Ruukkitaulu', 'Taulut, ajastin, kello, onnenpyörä, laskin'], en: ['Ruukkitaulu', 'Boards, timer, clock, lucky wheel, calculator'] },
-    { id: 'kehaajastin', group: 'time', state: 'now', ext: '../ahjo-kehaajastin.html?min=5', icon: 'ring',
+    { id: 'kehaajastin', group: 'time', state: 'now', ext: '../kehaajastin.html?min=5', icon: 'ring',
       fi: ['Kehäajastin', '5 min, aikaa voi lisätä'], en: ['Ring timer', '5 min, time can be added'] },
     { id: 'ajastin', group: 'time', state: 'now', icon: 'timer', fi: ['Ajastin', '1–45 min tai oma aika, koko näyttö'], en: ['Timer', '1–45 min or any time, full screen'] },
     { id: 'sekuntikello', group: 'time', state: 'now', icon: 'stopwatch', fi: ['Sekuntikello', 'Väliajat ja CSV, koenäkymä'], en: ['Stopwatch', 'Laps and CSV, experiment view'] },
