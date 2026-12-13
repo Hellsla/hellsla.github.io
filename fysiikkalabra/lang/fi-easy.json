@@ -476,6 +476,8 @@
     "exp_copied": "Kopioitu",
     "exp_copy_failed": "Kopiointi ei onnistunut. Valitse taulukko tekstikentästä ja kopioi se itse.",
     "exp_copy_text": "Mittaustaulukko tekstinä",
+    "export_tag": "simuloitu",
+    "export_tag_noise": "simuloitu-hajonta",
     "ra_resume": "Jatka",
     "ra_stop": "Lopeta kuuntelu",
     "ra_prev": "Edellinen lause",

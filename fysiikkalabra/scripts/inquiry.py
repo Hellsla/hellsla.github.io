@@ -132,6 +132,32 @@ def _check_numeric(a, path, errs):
             errs.append(f"{path}.mistakes[{i}]: {{\"value\": number, \"feedback\": text}}")
 
 
+def _check_export(a, path, errs):
+    """An experiment's CSV export (work queue 52.1; templates/inquiry.js part 3c): one icon button that downloads the recorded rows for
+    Graphical Analysis Pro. Columns: the varied parameter first, then measured keys; `noise` (sigma >= 0, a measured key only) is the built-in scatter."""
+    ex = a["export"]
+    if not isinstance(ex, dict) or set(ex) != {"columns"} or not isinstance(ex["columns"], list) or not ex["columns"]:
+        errs.append(f"{path}.export: {{\"columns\": [{{\"key\", \"name\", \"unit\", \"decimals\", optional \"noise\"}}, ...]}}"); return
+    keys = [m["key"] if isinstance(m, dict) else m for m in a["measure"]] if isinstance(a.get("measure"), list) else []
+    cols = ex["columns"]
+    if not isinstance(cols[0], dict) or cols[0].get("key") != a.get("vary"): errs.append(f"{path}.export.columns[0].key: the varied parameter ({a.get('vary')})")
+    seen = set()
+    for i, c in enumerate(cols):
+        p = f"{path}.export.columns[{i}]"
+        if not isinstance(c, dict) or not {"key", "name", "unit", "decimals"} <= set(c) or set(c) - {"key", "name", "unit", "decimals", "noise"}:
+            errs.append(f"{p}: {{\"key\", \"name\", \"unit\", \"decimals\", optional \"noise\"}}"); continue
+        if c["key"] in seen: errs.append(f"{p}.key: used twice")
+        seen.add(c["key"])
+        if i and c["key"] not in keys: errs.append(f"{p}.key: one of the measured keys ({', '.join(map(str, keys))})")
+        for f_ in ("name", "unit"):
+            if not isinstance(c[f_], str) or re.search(r"[,\"\n\r$\\]|[^\x20-\x7e]", c[f_]) or (f_ == "name" and not c[f_].strip()):
+                errs.append(f"{p}.{f_}: plain ASCII text without comma, quote or LaTeX (the file header reads \"name (unit)\"; m/s2, not m/s²)")
+        if not isinstance(c["decimals"], int) or isinstance(c["decimals"], bool) or not 0 <= c["decimals"] <= 6: errs.append(f"{p}.decimals: an integer 0-6")
+        if "noise" in c:
+            if i == 0: errs.append(f"{p}.noise: the varied parameter carries no scatter")
+            elif isinstance(c["noise"], bool) or not isinstance(c["noise"], (int, float)) or c["noise"] < 0: errs.append(f"{p}.noise: sigma, a number >= 0")
+
+
 def _check_predict(a, path, errs):
     """An experiment's numeric prediction (work queue 53.1): the student writes the value of one measured key before
     the first measurement; the page compares it with the reading. No score, nothing sent."""
@@ -253,6 +279,7 @@ def validate(folder, inquiry, lesson_md):
             for key in ("units", "names"):
                 if key in a and (not isinstance(a[key], dict) or not all(isinstance(v, str) for v in a[key].values())): errs.append(f"{path}.{key}: {{param: text}}")
             if "predict" in a: _check_predict(a, path, errs)
+            if "export" in a: _check_export(a, path, errs)
         elif t == "sim":
             for k, _ in SIM_INFO:
                 if k in a and (not isinstance(a[k], str) or not a[k].strip()): errs.append(f"{path}.{k}: markdown text")
@@ -520,6 +547,7 @@ def question_html(q, md, lid, aid):
 
 _SVG = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">'
 ICON_RESET = _SVG + '<path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>'   # ↺
+ICON_EXPORT = _SVG + '<path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 21h16"/></svg>'   # arrow down into a tray (teacher 2026-12-05, icon A)
 ICON_COPY = _SVG + '<rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></svg>'
 
 
@@ -562,15 +590,19 @@ def experiment_html(a, md, lid):
                    f'<output aria-live="polite"></output></form>')
         result = '<p class="exp-predict-result" role="status" aria-live="polite" hidden></p>'
     q = f'<div class="exp-question" data-min="{a.get("min", 2)}">{question_html(a["question"], md, lid, a["id"])}</div>' if a.get("question") else ""
+    export_btn, export_attr = "", ""   # the CSV download (52.1): one icon button, its accessible name is the existing "Lataa CSV" (exp_csv)
+    if a.get("export"):
+        export_btn = f'<button type="button" class="exp-export exp-icon" aria-label="{esc(T("inquiry.exp_csv"))}" title="{esc(T("inquiry.exp_csv"))}" disabled>{ICON_EXPORT}</button>'
+        export_attr = f' data-export=\'{esc(json.dumps(a["export"], ensure_ascii=False))}\''
     return (f'<div class="experiment" data-initial=\'{esc(json.dumps(a["initial"]))}\' data-locked=\'{esc(json.dumps(a["locked"]))}\' '
-            f'data-vary="{esc(a["vary"])}" data-vary-name="{nm(a["vary"])}" data-locked-names=\'{esc(json.dumps([_h.unescape(tex_name(names.get(k, k))) for k in a["locked"]], ensure_ascii=False))}\' data-measure=\'{esc(measure)}\' data-min="{a.get("min", 2)}"' + (f' data-words=\'{esc(json.dumps(words, ensure_ascii=False))}\'' if words else "") + '>'
+            f'data-vary="{esc(a["vary"])}" data-vary-name="{nm(a["vary"])}" data-locked-names=\'{esc(json.dumps([_h.unescape(tex_name(names.get(k, k))) for k in a["locked"]], ensure_ascii=False))}\' data-measure=\'{esc(measure)}\' data-min="{a.get("min", 2)}"' + export_attr + (f' data-words=\'{esc(json.dumps(words, ensure_ascii=False))}\'' if words else "") + '>'
             f'<div class="intro">{md(a["intro"])}</div>'
             f'<dl class="exp-setup"><div><dt>{T("inquiry.setup").rstrip(":")}</dt><dd>{init}</dd></div>'
             f'<div><dt>{T("inquiry.locked").rstrip(":")}</dt><dd>{locked}</dd></div>'
             f'<div><dt>{T("inquiry.varied").rstrip(":")}</dt><dd>{tn(a["vary"])}</dd></div></dl>'
             f'{predict}<div class="exp-controls"><button type="button" class="exp-start" aria-label="{esc(T("inquiry.exp_start"))}" title="{esc(T("inquiry.exp_start"))}">{T("inquiry.exp_start_short")}</button><button type="button" class="exp-record" aria-label="{esc(T("inquiry.exp_record"))}" title="{esc(T("inquiry.exp_record"))}">{T("inquiry.exp_record_short")}</button>'
             f'<span class="exp-icons"><button type="button" class="exp-reset exp-icon" aria-label="{esc(T("inquiry.exp_reset"))}" title="{esc(T("inquiry.exp_reset"))}">{ICON_RESET}</button>'
-            f'<button type="button" class="exp-copy exp-icon" aria-label="{esc(T("inquiry.exp_copy"))}" title="{esc(T("inquiry.exp_copy"))}" disabled>{ICON_COPY}</button></span>'
+            f'<button type="button" class="exp-copy exp-icon" aria-label="{esc(T("inquiry.exp_copy"))}" title="{esc(T("inquiry.exp_copy"))}" disabled>{ICON_COPY}</button>{export_btn}</span>'
             f'<span class="exp-export-status" role="status" aria-live="polite"></span></div>'   # the table's export (teacher 2026-11-03, templates/inquiry.js part 3)
             f'<table class="exp-table"><caption>{T("inquiry.exp_table")}</caption><thead><tr><th data-plain="{esc(vary_plain)}">{tn(a["vary"])}</th>{cols}</tr></thead><tbody></tbody></table>'
             f'{result}<p class="exp-status" role="status" aria-live="polite"></p>{q}</div>')
