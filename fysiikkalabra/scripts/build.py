@@ -1326,7 +1326,7 @@ def pankki_card(t, md):
                          solution="\n\n".join(t["ratkaisu"])), md, t["id"]), count=1, flags=re.S)   # the solution is read for the shown answer's precision (answers_shown), and shown in the bank's own layout
     meta = f'{T("coach.tier_" + str(t["tier"]))} · {T("coach.min", n="{n}").replace("{n}", str(t["min"]))}'
     return (f'<div class="activity act-{"choice" if t["kind"] == "choice" else "numeric"} task-card{" bank-choice" if t["kind"] == "choice" else ""}" id="{esc(t["id"])}" data-type="{t["kind"] if t["kind"] == "choice" else "numeric"}" data-tier="{t["tier"]}">'
-            f'<h3>{md(t["nimi"]).replace("<p>", "").replace("</p>", "").strip()} <span class="pts">{meta}</span></h3>{content}</div>')
+            f'<h2 class="bank-h">{md(t["nimi"]).replace("<p>", "").replace("</p>", "").strip()} <span class="pts">{meta}</span></h2>{content}</div>')
 
 
 def build_pankki(lang, out, unit_pub):

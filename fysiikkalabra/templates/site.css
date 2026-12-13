@@ -2621,7 +2621,7 @@ main.local-course>details.fy9-about{max-width:none;margin:1.2rem 0;padding:.2rem
 .coach-done{color:var(--accent-deep);font-weight:700;font-size:var(--fs-ui);white-space:nowrap}
 .coach-tierlist li{justify-content:flex-start;align-items:center}.coach-tierlist .coach-min{margin-left:auto}
 @media (max-width:40rem){
-.coach-heat-table .hm-full{display:none}.coach-heat-table .hm-short{display:inline}
+.coach-heat-table .hm-full{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.coach-heat-table .hm-short{display:inline}   /* the full name stays for a screen reader where the short one shows (76.5-G) */
 .coach-heat-table tbody th{width:22%;overflow-wrap:anywhere}.coach-heat-table thead td{width:22%}
 .hm-n{display:none}
 .coach-heat-table{border-spacing:2px}
@@ -2644,7 +2644,7 @@ main.local-course>details.fy9-about{max-width:none;margin:1.2rem 0;padding:.2rem
 .coach-ladder-list{list-style:none;margin:.8rem 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem}
 .coach-rung{display:flex;flex-direction:column;align-items:flex-start;gap:.35rem;padding:1rem 1.1rem;background:var(--surface);border:1px solid var(--line);border-radius:16px}
 .coach-rung.cur{border:2px solid var(--accent);background:var(--accent-soft)}
-.coach-rung h4{margin:0;font:700 var(--fs-h3) var(--sans)}
+.coach-rung h3{margin:0;font:700 var(--fs-h3) var(--sans)}
 .coach-dots{display:flex;gap:6px}
 .coach-dots b{width:18px;height:18px;border-radius:50%;border:2px solid var(--accent-deep);display:inline-block;box-sizing:border-box}
 .coach-dots b.f{background:var(--accent-deep)}
@@ -3127,3 +3127,4 @@ body.has-daybar{padding-bottom:4.5rem}
 .coach-pathtoday{margin-top:1.1rem}
 .coach-sum li a.coach-st{font-weight:600;color:var(--accent-deep);display:inline-flex;align-items:center;min-height:40px}
 .coach-sum>ul{margin-top:0}
+.bank-page .task-card>h2.bank-h{margin:0 0 .5rem;font:700 var(--fs-h3)/var(--lh-head) var(--sans)}   /* the bank cards are h2 under the page's h1 (76.5-G); they look as the h3 did */
