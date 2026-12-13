@@ -142,12 +142,17 @@
    "type": "ohjelinkit",
    "id": "inspiration",
    "title": "Watch for inspiration",
-   "lead": "Optional. Three videos that ask “What if?” about space. Before you use an idea in your story, label it with the five labels.",
+   "lead": "Optional. Four videos that ask “What if?” about space. Before you use an idea in your story, label it with the five labels.",
    "guides": [
     {
      "title": "How to Build a Dyson Sphere – The Ultimate Megastructure (Kurzgesagt – In a Nutshell)",
      "url": "https://www.youtube.com/watch?v=pP44EPBMb8A",
      "text": "A far-future idea built on real physics about energy and stars: which label would you give it?"
+    },
+    {
+     "title": "Fusion Power Explained – Future or Failure (Kurzgesagt – In a Nutshell)",
+     "url": "https://www.youtube.com/watch?v=mZsaaturR6E",
+     "text": "A technology that works in the lab but not yet as a power plant: a good case for deciding between technological possibility and speculation."
     },
     {
      "title": "Building a Marsbase is a Horrible Idea: Let’s do it! (Kurzgesagt – In a Nutshell)",
