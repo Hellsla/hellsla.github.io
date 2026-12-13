@@ -1,15 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 9e1b2086d0392948
+CONTENT-HASH: 7ee6066e91ec1379
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] lesson.md hc block — "\text{eV m}" and "\text{eV nm}" still have a plain space inside \text; use "\text{eV}\,\text{m}" and "1240\,\text{eV}\,\text{nm}".
+- [Minor] Ennusta figure options are qualitative sketches; the axes carry symbols and ticks only where the task needs them, which is consistent within the stage.
 
 ## Checked
-- Delta (one word: "Tulolle" -> "Yhdistelmälle"). Opened stage-selita-390-4 (Teoria, 366 px): the sentence "Yhdistelmälle $hc$ saadaan elektronivoltteina:" reads fluently and S2-clearly, the hc aligned block renders in KaTeX without clipping, layout of the formula boxes and pysahdy box intact. The earlier Polish item about "tulo" is resolved.
-- Figures are teacher-approved and unchanged: not re-judged.
-
-## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+- batch delta review: opened the four Ennusta option figures (fig-2..5, 390 px montage) and, for fy8-16, the stage-ennusta-390 capture: axes with LaTeX labels, no clipping, options distinguishable, figure sits under its option text.

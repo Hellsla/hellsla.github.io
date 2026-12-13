@@ -1,0 +1,16 @@
+VERDICT: PASS (no P0)
+Maths checked: Rocket Lab 74 kW x 180 s = 13.3 MJ = 3.7 kWh, battery 18.5 kg at 200 Wh/kg. Astroscale 15 m / 0.01 m/s = 1500 s = 25 min; v = 2*pi*1.5/100 = 0.094 m/s = 9.4 cm/s (about 9x the closing speed, a good surprise). Kuva 1000*1000*200*2 B = 400 MB. All made-up numbers are labelled. No logos, money, contacts or promises. Tone neutral.
+
+P1
+1. Rocketlab (a) packs four tasks into one paragraph, and "Why is the battery mass a disadvantage" needs the rocket equation/payload idea students may not have. Fix: split into (a1) energy in MJ and kWh, (a2) battery mass, (a3) one sentence: "Every kilogram of battery is a kilogram that cannot be payload or fuel." Then ask only "why might it still be worth it?". Also give 1 kWh = 3.6 MJ or 1 Wh = 3600 J as a hint.
+2. Astroscale (a): "Both objects move at about 7.5 km/s ... Why does that not matter for how fast the gap closes?" is a relative-motion question with no hint. Fix: add "(think of two cars side by side on a motorway)". "closing speed" needs a gloss: "closing speed (how fast the distance between them shrinks)". "the stage turns once in 100 s" - say "the stage tumbles (rotates) once in 100 s".
+3. Astroscale (b): "what must you measure before your team gets 'close' to a result" is vague and the quotes around close are a pun that ESL readers may miss. Fix: "Which quantity shows how close your prototype is to its goal (for example a target value and an allowed error)? How will you decide it is close enough to stop testing?"
+4. Kuva (a): the first question ("Why does a spectrum with many bands tell them apart better...") has no worked anchor. Fix: add a one-line example, e.g. "Two green paints look equal in RGB but one reflects strongly at 750 nm (made-up)". Give units: "1 byte = 8 bits; 1 MB = 10^6 bytes". "why processing on board helps" needs a hint: "think of how much data can be sent to the ground in a few minutes".
+
+P2
+- Jargon to gloss: "sun-synchronous orbit" (Rocketlab; "an orbit that passes over each place at the same local time"), "lithium-polymer batteries" (rechargeable), "carbon composite", "rideshare flight" and "Transporter-11" (Kuva; "a launch shared by many customers"), "6U CubeSat" (Kuva; "a satellite built from 10 cm cubes, here 6 of them"), "constellation" (a group of satellites), "wavelength bands", "fitting" (Astroscale; "a part sticking out").
+- Rocketlab: "described as the first electric-pump-fed engine" is correctly hedged, good; "its second flight ... first commercial launch" is a lot of dates for a phone reader; drop the 21 Jan 2018 sentence or the CubeSat clause.
+- Rocketlab (b): "the battery heavier than the part it powers" is a good question but add "what could you change?" examples (smaller test, mains supply, lower duty cycle) only if students are stuck; keep as is otherwise.
+- Kuva (b): "store and show the data so that a partner team can read it" is the most useful (b) of the three; add "name the file format, units and column headings" to make it concrete.
+- Astroscale facts: the "Later in 2024 ... 15 m" sentence is sourced second-hand; the source line says so, which is fine.
+- Length: each fact paragraph is 90-110 words, ok on a phone, but (a) paragraphs at 60-90 words with 3-4 questions are the heavy part; use line breaks per sub-question.
