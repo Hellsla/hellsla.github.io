@@ -11,3 +11,6 @@ Opettaja: kurssisivun teemarivit eivät saa jättää lähes tyhjiä rivejä. FY
 
 ## 77.2 FY5:n ja FY8:n teemarivit (2026-12-12)
 Opettaja B 372: FY5 "Pyöriminen ja tasapaino" (luvut 1–2) yhdistetty teemaan "Ympyräliike ja gravitaatio" (nyt luvut 1–6) ja FY8 "Kvanttiteknologia" (luvut 6–7) teemaan "Kvantittuminen ja atomi" (nyt luvut 1–7); FY8 "Hiukkaset ja maailmankaikkeus" ennallaan. Muutos: `curriculum.json`, `content/en|fi-easy/courses.json`. Vihkot eivät muutu: teemat vaikuttavat vain `booklet_parts.module_starts`-suosintaan, ja nykyiset leikkaukset (FY5 ennen lukuja 6, 10, 14; FY8 ennen lukuja 5, 8, 12, 15) eivät ole poistuneilla rajoilla (FY5 luku 3, FY8 luku 6), joten sivumäärät, PDF-osat ja hakemisto ovat samat.
+
+## 0g PR 4 ja 0h PR 3: mittaus (2026-12-13)
+85 PR:ää (#1244–#1361): 0 muuttanut `site/`, `catalog.json`, `assessment/`, `coverage/` tai `palautus/`; mainin yhdistyskommitteja 0,71 / PR. Raportti `docs/audits/2026-12-13-0g-0h-mittaus.md`. Jäljellä: `.claude/commands/exam.md` ja `practice.md` neuvovat yhä commitoimaan `docs/coverage/`.
