@@ -765,6 +765,8 @@ with sync_playwright() as pw:
         page.wait_for_timeout(50)
         nel = page.evaluate("document.getElementById('wheelResult').querySelectorAll('img,script,b,a,iframe,[onerror],[onmouseover]').length")
         check(nel == 0 and page.evaluate("window.__pwn === undefined"), f"formulas: input {k + 1} ({e[:28]}…) makes no element and runs nothing")
+    page.fill("#wheelQuestions", "$f'(x)$ ja $v'$"); page.click("#wheelSpin"); page.wait_for_function("!document.getElementById('wheelSpin').disabled", timeout=15000)
+    check(page.evaluate("document.getElementById('wheelResult').textContent.includes('f\\u2032') && document.getElementById('wheelResult').textContent.includes('v\\u2032')"), "formulas: a prime (f', v') is kept, not dropped")
     page.fill("#wheelQuestions", "Hinta on 5 \\$ ja 6 \\$ ja $x$")
     page.click("#wheelSpin"); page.wait_for_function("!document.getElementById('wheelSpin').disabled", timeout=15000)
     check(page.evaluate("document.getElementById('wheelResult').textContent.replace(/\\s+/g, ' ').includes('Hinta on 5 $ ja 6 $ ja')"), "formulas: \\$ is a plain dollar sign")

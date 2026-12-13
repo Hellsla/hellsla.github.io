@@ -797,7 +797,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     "Lisää": "Add",
     "Peruuta": "Cancel",
     "Kaava tallentuu listaan merkkien $…$ väliin.": "The formula is saved in the list between $…$ signs.",
-    "Potenssi": "Power", "Indeksi": "Subscript", "Murtoluku": "Fraction", "Neliöjuuri": "Square root", "Yksikkö": "Unit",
+    "Potenssi": "Power", "Vektori": "Vector", "Indeksi": "Subscript", "Murtoluku": "Fraction", "Neliöjuuri": "Square root", "Yksikkö": "Unit",
     "Suurin numero": "Largest number",
     "Käytössä olevat numerot": "Numbers in use",
     "Kaikki numerot": "All numbers",
@@ -1962,7 +1962,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
         plain(src.slice(last, m.index)); last = re.lastIndex;
         const latex = m[1].trim().slice(0, 300);
         if (!latex){ plain(m[0]); continue; }
-        const shown = latex.replace(/\\[,;:]/g, '\\ ').replace(/\\!/g, '').replace(/</g, '\\lt ').replace(/>/g, '\\gt ').replace(/[&"']/g, '');   // MathQuill has no \, \; \: \!
+        const shown = latex.replace(/\\[,;:]/g, '\\ ').replace(/\\!/g, '').replace(/</g, '\\lt ').replace(/>/g, '\\gt ').replace(/'/g, '^{\\prime}').replace(/&/g, '＆').replace(/"/g, '');   // MathQuill has no \, \; \: \!
         const sp = document.createElement('span'); sp.className = 'wr-math'; sp.setAttribute('role', 'img'); sp.setAttribute('aria-label', latex);
         let ok = false;
         if (WMQ){ try { const inner = document.createElement('span'); sp.append(inner); WMQ.StaticMath(inner).latex(shown); ok = !!inner.querySelector('.mq-root-block') && mathIsSafe(inner); } catch (e) { ok = false; } }
@@ -2292,8 +2292,8 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     //     Peruuta (or Esc) closes it and changes nothing. Old lists have no $…$ and work as before. Nothing is stored or sent. ---
     { const panel = $('#wheelFormula'), fieldBox = $('#wheelFField'), keys = $('#wheelFKeys'), openB = $('#wheelAddF'), okB = $('#wheelFOk'), noB = $('#wheelFCancel');
       let mf = null;
-      const KEYS = [['x²', 'Potenssi', 'cmd', '^'], ['x₁', 'Indeksi', 'cmd', '_'], ['a/b', 'Murtoluku', 'cmd', '/'], ['√', 'Neliöjuuri', 'cmd', '\\sqrt'], ['m/s', 'Yksikkö', 'cmd', '\\text'],
-        ['°', '°', 'write', '^{\\circ}'], ['Δ', 'Δ', 'write', '\\Delta'], ['α', 'α', 'write', '\\alpha'], ['β', 'β', 'write', '\\beta'], ['λ', 'λ', 'write', '\\lambda'], ['μ', 'μ', 'write', '\\mu'],
+      const KEYS = [['x²', 'Potenssi', 'cmd', '^'], ['x₁', 'Indeksi', 'cmd', '_'], ['a/b', 'Murtoluku', 'cmd', '/'], ['√', 'Neliöjuuri', 'cmd', '\\sqrt'], ['m/s', 'Yksikkö', 'unit', ''], ['F̄', 'Vektori', 'cmd', '\\overline'], ['≈', '≈', 'write', '\\approx'], ['±', '±', 'write', '\\pm'],
+        ['°', '°', 'write', '^{\\circ}'], ['Δ', 'Δ', 'write', '\\Delta'], ['δ', 'δ', 'write', '\\delta'], ['φ', 'φ', 'write', '\\phi'], ['η', 'η', 'write', '\\eta'], ['α', 'α', 'write', '\\alpha'], ['β', 'β', 'write', '\\beta'], ['λ', 'λ', 'write', '\\lambda'], ['μ', 'μ', 'write', '\\mu'],
         ['π', 'π', 'write', '\\pi'], ['ρ', 'ρ', 'write', '\\rho'], ['ω', 'ω', 'write', '\\omega'], ['θ', 'θ', 'write', '\\theta'], ['Ω', 'Ω', 'write', '\\Omega']];
       function close(focusBack){
         panel.classList.add('wheel-hidden'); openB.setAttribute('aria-expanded', 'false');
@@ -2314,11 +2314,11 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
           KEYS.forEach(([lab, name, how, arg]) => {
             const b = document.createElement('button'); b.type = 'button'; b.textContent = lab; b.title = t(name); b.setAttribute('aria-label', t(name));
             b.addEventListener('mousedown', e => e.preventDefault());   // keep the caret in the formula field
-            b.addEventListener('click', () => { how === 'cmd' ? mf.cmd(arg) : mf.write(arg); mf.focus(); });
+            b.addEventListener('click', () => { if (how === 'unit'){ mf.write('\\ '); mf.cmd('\\text'); } else if (how === 'cmd') mf.cmd(arg); else mf.write(arg); mf.focus(); });
             keys.append(b);
           });
           const inner = document.createElement('span'); fieldBox.append(inner);
-          mf = WMQ.MathField(inner, {spaceBehavesLikeTab: false, autoCommands: 'pi sqrt theta alpha beta lambda mu rho omega Delta Omega', handlers: {enter: insert}});
+          mf = WMQ.MathField(inner, {spaceBehavesLikeTab: false, autoCommands: 'pi sqrt theta alpha beta lambda mu rho omega Delta Omega delta phi eta', handlers: {enter: insert}});
           const ta = fieldBox.querySelector('textarea'); if (ta) ta.setAttribute('aria-label', t('Kaavan syöttökenttä'));
         }
         panel.classList.remove('wheel-hidden'); openB.setAttribute('aria-expanded', 'true');
