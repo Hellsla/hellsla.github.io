@@ -3333,6 +3333,7 @@
     "donut_title": "Yo-kokeen tehtävät aiheittain",
     "donut_n": "tehtävää",
     "donut_src": "Lähde: yo-fysiikan kokeet K2019–S2026, jokainen tehtävä sen pääkurssin mukaan.",
+    "donut_note": "Alustava luokittelu. Tämä ei ole YTL:n virallinen tilasto.",
     "donut_alt": "Yo-kokeen {{n}} tehtävää aiheittain, osuus kursseittain",
     "path_len": "Kesto",
     "path_14": "14 päivää",
