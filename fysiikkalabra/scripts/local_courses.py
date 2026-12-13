@@ -76,6 +76,7 @@ def order(code):
     """Sort key of a course code: its letters, then its number as a number (FY9 < FY10 < FY14); the courses without a
     number (UNNUMBERED) after them in the teacher's order."""
     if code in UNNUMBERED: return ("~", UNNUMBERED.index(code))
+    if code == "CSI": return ("FY", 14.5)   # right after FY14, before the other courses (teacher 2026-12-13: the CSI tile after the FY courses)
     m = re.fullmatch(r"([A-Za-z]*)(\d*)", code)
     return (m.group(1), int(m.group(2) or 0)) if m else ("~~" + code, 0)
 
