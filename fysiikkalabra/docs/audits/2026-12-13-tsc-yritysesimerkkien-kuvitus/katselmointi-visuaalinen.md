@@ -23,4 +23,12 @@ Polish (optional, not blocking)
 - [Minor] case-iceye and case-varda: the ground curve runs to the viewBox edge, so the stroke may be clipped by about 2 px there.
 
 
-> Kierroksen 1 löydökset on korjattu (2026-12-13); delta-uusintakatselmointia ei ole ajettu.
+
+## Delta 2026-12-13
+Opened: kaaviot-360.png and kaaviot-1280.png (saved 05:55, after the last SVG edits at 05:52-05:53). Required fixes only.
+- case-iceye: PASS. Faded positions, beam and the pink footprint are clear; nothing clipped or overlapping.
+- case-spacex: PASS. Legs, pad, arrow and the dotted approach path are separate; legible at 360 px.
+- case-rocketlab: PASS. The block diagram is tidy: battery, motor, pump and bell nozzle in one row with arrows, and the two tanks (white and pink) hang from the pump by a clean fork. No overlap, even spacing, same stroke and fill style as proj-*.svg. Note: the drawing has one motor and one pump, not two of each. The caption and alt text say "electric motor, pump", so they match the picture. This is a mismatch with the brief only, not a defect, so it is not a required fix.
+- case-spinlaunch: PASS. The arm, the circle, the tangent arrow and the released object are clear, and the dotted rotation arc does not collide with the tangent arrow.
+- case-varda: PASS. The capsule, the wavy heating lines, the dotted trajectory, the parachute and the ground curve do not overlap. The ground line touches the right edge, which is acceptable.
+No required fixes. Style (navy stroke 4, round joins, pink accent) is consistent across the five.

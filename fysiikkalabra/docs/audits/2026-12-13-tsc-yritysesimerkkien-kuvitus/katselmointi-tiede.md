@@ -25,4 +25,16 @@ Fix: rotate the capsule about −58° (shield normal along the velocity) and put
 No logos or company images. No diagram shows a company-specific fact the card does not state (Isar's and SpinLaunch's drawings are explicitly generic).
 
 
-> Kierroksen 1 löydökset on korjattu (2026-12-13); delta-uusintakatselmointia ei ole ajettu.
+
+## Delta 2026-12-13
+
+Overall: PASS. I checked the coordinates in the current SVGs. Note: `kaaviot-1280.png` still shows the round-1 versions of ICEYE, SpaceX and Rocket Lab, so it is out of date. Render it again before the visual reviewer looks.
+
+- **case-iceye: PASS.** The satellites sit at x = 80, 225 and 370, symmetric about the patch at x = 225. The solid beam is close to vertical and ends at the patch. The caption now says the real beam points to the side of the ground track, out of the drawing. (C: the left faded beam starts at x = 90, not 80. This is not a finding.)
+- **case-spacex: PASS.** The path ends at (240, 34), 10 px above the nose, and its last segment heads straight down (control point (240, 20)). The rise before it reads as the coast arc. The path no longer climbs into the stage.
+- **case-spinlaunch: PASS.** The arc has sweep-flag 0, so it runs counter-clockwise on screen, and its arrowhead at (130, 78) points along that motion. At (300, 160) the velocity is therefore upward, the same direction as the release arrow, and perpendicular to the arm.
+- **case-varda: PASS.** The capsule centre (137, 70) lies on the path at t ≈ 0.33, where the tangent points 25° below horizontal. With the 60° rotation, the shield normal points 30° below horizontal, about 5° from the velocity. The hot-air lines are ahead of the shield. The alt and caption match.
+- **case-rocketlab: PASS.** Each tank has its own pump on its own line, and each pump is driven by its own motor; one battery feeds both motors. Two separate lines run into the chamber. The chamber narrows to a throat (y ≈ 205) and then widens to the exit (y = 272). The alt matches. (C: the nozzle widens as a straight cone, not a curved bell. That is fine for a schematic.)
+- **case-kuva (alt): PASS.** The alt now says the light fans out "below the satellite", which matches the drawing.
+
+No required fixes.

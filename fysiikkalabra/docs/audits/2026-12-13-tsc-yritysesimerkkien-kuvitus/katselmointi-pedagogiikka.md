@@ -17,4 +17,13 @@ Per diagram:
 No company images or logos in any diagram. Alt texts describe the picture without giving answers.
 
 
-> Kierroksen 1 löydökset on korjattu (2026-12-13); delta-uusintakatselmointia ei ole ajettu.
+
+## Delta 2026-12-13
+Checked from the current SVG sources (rendered separately; the contact sheets kaaviot-360/1280.png are older than the last rocketlab edit and show its previous layout) and the alt/caption in jakso.json.
+- case-varda: PASS. Capsule is now rotate(-60): shield and hot-air wavy lines point down-right, along the dotted path. Alt ("shield facing the direction of travel", "wavy lines in front of the shield") and caption now match. No new misconception.
+- case-iceye: PASS. Repeated positions, one patch; alt and caption honest (caption notes the beam really points sideways).
+- case-spacex: PASS. Upright stage, legs, pad, downward arrow; alt matches. Optional: a "kept propellant" cue for part (a).
+- case-spinlaunch: PASS. Counterclockwise arc, object at the right rim, tangent arrow upward: direction consistent. Caption says it is not the real machine.
+- case-rocketlab: PASS. Two motors, two pumps, two tanks, readable and matching the alt. Polish only: tank colours (white vs pink) separate fuel and oxygen with no label or legend, and the alt does not say which is which. Say so in the alt, or make both tanks the same.
+- case-kuva (alt): PASS. Alt now matches the picture (five lines, five bands, two curves). Polish still open: the small graph has no axis labels and the alt does not name the axes.
+Required fixes: none.
