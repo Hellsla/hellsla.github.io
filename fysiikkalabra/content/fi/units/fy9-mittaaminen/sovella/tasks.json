@@ -91,7 +91,7 @@
     {
      "id": "c",
      "kind": "word",
-     "points": 3,
+     "points": 4,
      "text": "Mira juoksi samassa lähdössä. Voidaanko näillä mittauksilla osoittaa, että Liisa oli nopeampi? Perustele.",
      "hints": [
       "Jos kummankin juoksijan aika ilmoitetaan keskiarvona ja epävarmuutena, mitä tapahtuu, kun vertaat heidän aikojensa välejä?",
@@ -113,6 +113,11 @@
        "key": "conclusion",
        "points": 1,
        "detail": "Eroa ei voida näillä mittauksilla osoittaa; päällekkäisyys ei kuitenkaan todista, että ajat olisivat yhtä suuret."
+      },
+      {
+       "key": "reasonableness",
+       "points": 1,
+       "detail": "Keskiarvojen ero $0{,}25\\,\\text{s}$ on samaa suuruusluokkaa kuin epävarmuudet $0{,}16\\,\\text{s}$ ja $0{,}19\\,\\text{s}$, joten päällekkäisyys on odotettavaa."
       }
      ]
     },
@@ -327,7 +332,7 @@
     {
      "id": "a",
      "kind": "graph",
-     "points": 3,
+     "points": 2,
      "text": "Esitä mittaustulokset kuvaajana, josta voi määrittää myös suoran vakiotermin.",
      "hints": [
       "Kumpi suure on riippumaton ja kumpi riippuva muuttuja? Kumpi kuuluu vaaka- ja kumpi pystyakselille?",
@@ -338,17 +343,12 @@
       {
        "key": "graph_axes",
        "points": 1,
-       "detail": "Vaaka-akselilla $V\\ (\\text{ml})$ ja pystyakselilla $m\\ (\\text{g})$, tasavälinen asteikko; pystyakseli voi alkaa esimerkiksi $100\\,\\text{g}$:sta, kun se on merkitty."
+       "detail": "Vaaka-akselilla $V\\ (\\text{ml})$ ja pystyakselilla $m\\ (\\text{g})$, tasavälinen asteikko; vaaka-akseli ulottuu nollaan asti, jotta suoraa voi jatkaa pystyakselille. Pystyakseli voi alkaa esimerkiksi $100\\,\\text{g}$:sta, kun se on merkitty."
       },
       {
        "key": "graph_points",
        "points": 1,
        "detail": "Kaikki yhdeksän pistettä oikeilla paikoillaan; rivin $60\\,\\text{ml}$ piste erottuu muista."
-      },
-      {
-       "text": "Vaaka-akseli ulottuu nollaan asti, jotta suoraa voi jatkaa pystyakselille, ja pisteet täyttävät suurimman osan kuvaajasta.",
-       "tag": "graph",
-       "points": 1
       }
      ]
     },
@@ -458,7 +458,7 @@
     {
      "id": "e",
      "kind": "calc",
-     "points": 3,
+     "points": 2,
      "text": "Opiskelija haluaa arvioida tuloksen avulla, kuinka paljon $1{,}50\\,\\text{l}$ tätä nestettä painaa. Laske massa ja arvioi, onko tuloksen käyttö näin kaukana mitatun alueen ulkopuolella perusteltua.",
      "hints": [
       "Mitä mittalasin suoran vakiotermi kuvaa? Kuuluuko sen massa nesteen massaan?",
@@ -474,12 +474,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "$m = \\rho V$ ilman mittalasin massaa: $$\n\\begin{aligned}\n&0{,}919\\,\\text{g/cm}^3 \\cdot 1500\\,\\text{cm}^3 \\\\\n&\\approx 1380\\,\\text{g}\n\\end{aligned}\n$$."
-      },
-      {
-       "key": "units_precision",
-       "points": 1,
-       "detail": "$1{,}50\\,\\text{l} = 1500\\,\\text{cm}^3$ ja vastaus $1{,}38\\,\\text{kg}$."
+       "detail": "$m = \\rho V$ ilman mittalasin massaa; $1{,}50\\,\\text{l} = 1500\\,\\text{cm}^3$, joten $m \\approx 0{,}919\\,\\text{g/cm}^3 \\cdot 1500\\,\\text{cm}^3 \\approx 1{,}38\\,\\text{kg}$."
       },
       {
        "key": "assumptions",
@@ -513,7 +508,7 @@
     {
      "id": "a",
      "kind": "word",
-     "points": 4,
+     "points": 5,
      "text": "Mitä virhelajeja aineistossa näkyy? Perustele aineiston luvuilla.",
      "hints": [
       "Vertaa jokaisen punnuksen lukemia toisiinsa ja punnuksen todelliseen massaan. Mikä toistuu ja mikä vaihtelee?",
@@ -540,13 +535,18 @@
        "text": "Karkeaa virhettä ei ole: mikään lukema ei poikkea selvästi saman punnuksen muista lukemista.",
        "tag": "experiment",
        "points": 1
+      },
+      {
+       "key": "calculation",
+       "points": 1,
+       "detail": "Lukemien keskiarvot $101{,}7$, $204{,}3$, $510{,}3$ ja $1020{,}3\\,\\text{g}$; suhteellinen ero punnuksen massaan on joka kerta noin $2\\,\\%$."
       }
      ]
     },
     {
      "id": "b",
      "kind": "word",
-     "points": 4,
+     "points": 5,
      "text": "Ystävä sanoo: ”Vaaka näyttää grammat, joten kun se näyttää jauhoille $765\\,\\text{g}$, jauhoja on $(765 \\pm 0{,}5)\\,\\text{g}$.” Arvioi väite ja anna parempi arvio jauhojen massasta.",
      "hints": [
       "Mitä näytön resoluutio kertoo ja mitä se jättää kertomatta? Mitä vaa'an tarkistus kertoi vaa'an lukemista?",
@@ -573,13 +573,18 @@
        "key": "conclusion",
        "points": 1,
        "detail": "Väite on väärä: jauhoja on noin $(750 \\pm 2)\\,\\text{g}$, ei $(765 \\pm 0{,}5)\\,\\text{g}$."
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "Vastaus ilmoitetaan epävarmuuden tarkkuudella: $(750 \\pm 2)\\,\\text{g}$, ei enempää numeroita kuin epävarmuus sallii."
       }
      ]
     },
     {
      "id": "c",
      "kind": "word",
-     "points": 4,
+     "points": 5,
      "text": "Kuvaile, miltä kuvaaja näyttää, kun vaaka-akselilla on punnuksen massa ja pystyakselilla lukemien keskiarvo, ja selitä, miten kuvaajasta näkee virheen laadun. Miksi punnitusten toistaminen ei korjaa virhettä?",
      "hints": [
       "Millainen kuvaaja olisi, jos vaaka olisi täysin oikein? Mitä saat, kun piirrät lukemien keskiarvon punnuksen massan funktiona?",
@@ -606,6 +611,11 @@
        "text": "Virhe korjataan jakamalla lukemat kulmakertoimella $1{,}02$ tai kalibroimalla vaaka.",
        "tag": "experiment",
        "points": 1
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "Akselit nimetty yksiköineen: vaaka-akselilla $m_\\text{punnus}\\ (\\text{g})$ ja pystyakselilla lukemien keskiarvo $(\\text{g})$; kulmakertoimella ei ole yksikköä, koska se on kahden massan suhde."
       }
      ]
     }
@@ -712,7 +722,7 @@
     {
      "id": "c",
      "kind": "word",
-     "points": 4,
+     "points": 5,
      "text": "Ryhmä haluaa parantaa mittausta. Ehdota kaksi parannusta, joista toinen koskee mahdollista systemaattista virhettä, ja perustele ne.",
      "hints": [
       "Mistä kaikki videolta luetut paikat voivat saada saman suhteellisen virheen? Mistä pisteiden satunnainen hajonta suoran ympärillä tulee?",
@@ -739,6 +749,11 @@
        "key": "conclusion",
        "points": 1,
        "detail": "Kumpikin parannus on perusteltu sillä, miten se muuttaa tulosta tai sen epävarmuutta."
+      },
+      {
+       "key": "reasonableness",
+       "points": 1,
+       "detail": "Parannuksen vaikutus arvioidaan suuruusluokkana: esimerkiksi kaksi kertaa pidempi matka pienentää kulmakertoimen suhteellista epävarmuutta noin puoleen."
       }
      ]
     }
@@ -794,7 +809,7 @@
     {
      "id": "b",
      "kind": "graph",
-     "points": 5,
+     "points": 4,
      "text": "Esitä aineisto kuvaajana, jossa riippuvuus on suoraviivainen, ja sovita pisteisiin suora.",
      "hints": [
       "Ruiskun lukema ei kerro koko ilman tilavuutta. Mikä tilavuus puuttuu lukemasta ja miten se pitää ottaa huomioon yhtälössä?",
@@ -805,12 +820,7 @@
       {
        "key": "graph_axes",
        "points": 1,
-       "detail": "Esimerkiksi vaaka-akselilla $\\tfrac{1}{p}\\ (\\tfrac{1}{\\text{MPa}})$ ja pystyakselilla $V\\ (\\text{ml})$; pystyakseli ulottuu negatiiviselle puolelle."
-      },
-      {
-       "key": "graph_points",
-       "points": 1,
-       "detail": "Paineen käänteisluku on laskettu jokaiselle riville oikein."
+       "detail": "Esimerkiksi vaaka-akselilla $\\tfrac{1}{p}\\ (\\tfrac{1}{\\text{MPa}})$ ja pystyakselilla $V\\ (\\text{ml})$; pystyakseli ulottuu negatiiviselle puolelle ja paineen käänteisluku on laskettu jokaiselle riville oikein."
       },
       {
        "text": "Valinta on perusteltu: kun lämpötila ja ilman määrä pysyvät samoina, $p(V + V_0)$ on vakio, joten $V = \\tfrac{C}{p} - V_0$.",
@@ -832,7 +842,7 @@
     {
      "id": "c",
      "kind": "calc",
-     "points": 5,
+     "points": 4,
      "text": "Määritä kuvaajasta letkun ja anturin ilmatilavuus $V_0$ ja ilman ainemäärä.",
      "hints": [
       "Mitä kuvaajan vakiotermi ja kulmakerroin kertovat yhtälöstä $V = \\dfrac{C}{p} - V_0$?",
@@ -865,14 +875,9 @@
        "detail": "Kulmakerroin on $C = p(V + V_0) = nRT$, joten $n = \\tfrac{C}{RT}$."
       },
       {
-       "key": "units_precision",
-       "points": 1,
-       "detail": "$$\n\\begin{aligned}\n&1\\,\\text{MPa} \\cdot \\text{ml} \\\\\n&= 10^{6}\\,\\text{Pa} \\cdot 10^{-6}\\,\\text{m}^3 \\\\\n&= 1\\,\\text{J}\n\\end{aligned}\n$$ ja $T = 295{,}15\\,\\text{K}$."
-      },
-      {
        "key": "calculation",
        "points": 1,
-       "detail": "$V_0 \\approx 1{,}8\\,\\text{ml}$ ja $n \\approx 1{,}06 \\cdot 10^{-3}\\,\\text{mol}$."
+       "detail": "Yksikkömuunnos $1\\,\\text{MPa} \\cdot \\text{ml} = 1\\,\\text{J}$ ja $T = 295{,}15\\,\\text{K}$ antavat $V_0 \\approx 1{,}8\\,\\text{ml}$ ja $n \\approx 1{,}06 \\cdot 10^{-3}\\,\\text{mol}$."
       },
       {
        "key": "reasonableness",
@@ -946,7 +951,7 @@
     {
      "id": "a",
      "kind": "calc",
-     "points": 5,
+     "points": 6,
      "text": "Sovita pisteisiin suora ja määritä jousen jousivakio $k$ epävarmuuksineen.",
      "hints": [
       "Mikä on suoran kulmakertoimen fysikaalinen merkitys, kun pystyakselilla on voima ja vaaka-akselilla venymä?",
@@ -983,6 +988,11 @@
        "key": "units_precision",
        "points": 1,
        "detail": "$k = (30{,}0 \\pm 1{,}2)\\,\\text{N/m}$: epävarmuudessa kaksi numeroa, koska sen ensimmäinen numero on $1$, ja jousivakio samaan desimaaliin."
+      },
+      {
+       "key": "reasonableness",
+       "points": 1,
+       "detail": "Jousivakio $30\\,\\text{N/m}$ on järkevä: massa $0{,}10\\,\\text{kg}$ ($0{,}98\\,\\text{N}$) venyttäisi jousta noin $3{,}3\\,\\text{cm}$."
       }
      ]
     },
@@ -1022,7 +1032,7 @@
     {
      "id": "c",
      "kind": "calc",
-     "points": 4,
+     "points": 5,
      "text": "Jousta venytetään voimalla $4{,}5\\,\\text{N}$. Arvioi, kuinka paljon jousi venyy, ja kommentoi tuloksen luotettavuutta.",
      "hints": [
       "Mikä yhteys antaa venymän, kun voima ja jousi tunnetaan? Mitä tarvitset a-kohdasta?",
@@ -1054,6 +1064,11 @@
        "text": "Arvioi luotettavuutta: voima $4{,}5\\,\\text{N}$ ja venymä $15\\,\\text{cm}$ ovat kuvaajan alueen ($2{,}94\\,\\text{N}$ ja $9{,}8\\,\\text{cm}$) ulkopuolella, joten tulos on ekstrapolointia. Jousi voi ylittää kimmorajansa, ja ilmoitettu epävarmuus kertoo vain kulmakertoimen epävarmuudesta, joten todellinen epävarmuus on suurempi.",
        "tag": "graph",
        "points": 1
+      },
+      {
+       "key": "reasonableness",
+       "points": 1,
+       "detail": "Venymä on suoraan verrannollinen voimaan: voima $4{,}5\\,\\text{N}$ on $1{,}5$-kertainen kuvaajan $3{,}0\\,\\text{N}$:iin nähden, joten venymä $15\\,\\text{cm}$ on $1{,}5$-kertainen $10\\,\\text{cm}$:iin nähden."
       }
      ]
     }
@@ -1120,7 +1135,7 @@
     {
      "id": "b",
      "kind": "calc",
-     "points": 5,
+     "points": 6,
      "text": "Määritä kuvaajasta putoamiskiihtyvyys $g$ epävarmuuksineen.",
      "hints": [
       "Mihin suureeseen kulmakerroin liittyy yhtälössä $s = \\tfrac{1}{2}gt^2$? Miten saat sen suoran kahdesta pisteestä?",
@@ -1157,6 +1172,11 @@
        "key": "units_precision",
        "points": 1,
        "detail": "$g = (10{,}35 \\pm 0{,}15)\\,\\text{m/s}^2$: epävarmuudessa kaksi numeroa, koska sen ensimmäinen numero on $1$, ja tulos samaan desimaaliin."
+      },
+      {
+       "key": "reasonableness",
+       "points": 1,
+       "detail": "Tulos $10{,}35\\,\\text{m/s}^2$ on samaa suuruusluokkaa kuin $9{,}81\\,\\text{m/s}^2$ (ero alle $6\\,\\%$), joten laskussa ei ole kymmenkertaista virhettä."
       }
      ]
     },
@@ -1217,7 +1237,7 @@
     {
      "id": "a",
      "kind": "word",
-     "points": 5,
+     "points": 6,
      "text": "Päätä, mitä suureita laskemalla ja mille akseleille kuvaaja piirretään, jotta putoamiskiihtyvyys $g$ saadaan suoran kulmakertoimesta. Laske tarvittavat sarakkeet ja perustele valinta.",
      "hints": [
       "Taulukossa on kymmenen heilahduksen aika senttimetrien pituuksilla. Mikä suure mallissa on jaksonaika, ja missä yksikössä pituus kuuluu olla?",
@@ -1249,13 +1269,18 @@
        "key": "graph_fit",
        "points": 1,
        "detail": "Yksi suora pisteiden lomaan; vakiotermi on lähellä nollaa ($-0{,}003\\,\\text{s}^2$), mutta suoraa ei ole pakotettu origon kautta."
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "Sarakkeiden yksiköt ovat $\\text{m}$ ja $\\text{s}^2$, ja $T^2$ annetaan kahdella desimaalilla, koska $t_{10}$ on mitattu $0{,}1\\,\\text{s}$:n tarkkuudella."
       }
      ]
     },
     {
      "id": "b",
      "kind": "calc",
-     "points": 4,
+     "points": 5,
      "text": "Määritä kuvaajan suorasta putoamiskiihtyvyys $g$.",
      "hints": [
       "Mihin suureisiin kulmakerroin liittyy yhtälössä $T^2 = \\tfrac{4\\pi^2}{g}\\,L$? Ratkaise $g$ symbolein.",
@@ -1287,13 +1312,18 @@
        "key": "units_precision",
        "points": 1,
        "detail": "$g \\approx 9{,}78\\,\\text{m/s}^2$: kolme merkitsevää numeroa on kulmakertoimen tarkkuus, ja yksikkö on $\\text{m/s}^2$ eli $\\tfrac{\\text{m}}{\\text{s}^2}$."
+      },
+      {
+       "key": "reasonableness",
+       "points": 1,
+       "detail": "Tulos $9{,}78\\,\\text{m/s}^2$ poikkeaa arvosta $9{,}81\\,\\text{m/s}^2$ alle $0{,}5\\,\\%$, joten se on uskottava."
       }
      ]
     },
     {
      "id": "c",
      "kind": "word",
-     "points": 3,
+     "points": 4,
      "text": "Arvioi, mikä olisi jaksonaika, kun $L = 1{,}50\\,\\text{m}$, ja kuinka luotettava arvio on. Missä tilanteessa malli ei enää kuvaa heiluria?",
      "hints": [
       "Mikä on suurin mitattu pituus? Onko $1{,}50\\,\\text{m}$ mitatulla alueella vai sen ulkopuolella?",
@@ -1315,6 +1345,11 @@
        "key": "assumptions",
        "points": 1,
        "detail": "Malli pätee pienillä heilahduskulmilla (alle noin $10^\\circ$) ja kevyellä langalla. Suurella kulmalla jaksonaika kasvaa, joten kulmakerroin kasvaa ja $g$ saadaan liian pieneksi."
+      },
+      {
+       "key": "reasonableness",
+       "points": 1,
+       "detail": "Tarkistus teoriasta: $T = 2\\pi\\sqrt{L/g} = 2\\pi\\sqrt{1{,}50/9{,}81}\\,\\text{s} \\approx 2{,}46\\,\\text{s}$, joten arvio $2{,}5\\,\\text{s}$ sopii."
       }
      ]
     }
@@ -1342,7 +1377,7 @@
     {
      "id": "a",
      "kind": "calc",
-     "points": 4,
+     "points": 5,
      "text": "Muunna nopeudet yksikköön $\\text{m/s}$ ja määritä auton kiihtyvyys jarrutuksen aikana $(t, v)$-kuvaajan suoran kulmakertoimesta rivien $t = 2\\,\\text{s}$ ja $t = 6\\,\\text{s}$ avulla.",
      "hints": [
       "Mitä suuretta $(t, v)$-kuvaajan kulmakerroin kuvaa? Missä yksikössä nopeus pitää antaa, jotta kulmakertoimen yksikkö on $\\text{m/s}^2$?",
@@ -1374,13 +1409,18 @@
        "key": "reasonableness",
        "points": 1,
        "detail": "Hidastuvuus noin $3\\,\\text{m/s}^2$ on kohtalaista jarrutusta, selvästi alle $g$:n (hätäjarrutuksessa $7$–$9\\,\\text{m/s}^2$)."
+      },
+      {
+       "key": "graph_read",
+       "points": 1,
+       "detail": "Rivit $t = 3\\ldots 6\\,\\text{s}$ ovat samalla suoralla: nopeus pienenee tasaisesti noin $2{,}9$–$3{,}1\\,\\text{m/s}$ sekunnissa, joten suora on perusteltu."
       }
      ]
     },
     {
      "id": "b",
      "kind": "calc",
-     "points": 5,
+     "points": 6,
      "text": "Kuinka pitkän matkan auto kulkee hetkestä $t = 0$ pysähtymiseen? Laske matka $(t, v)$-kuvaajan pinta-alana.",
      "hints": [
       "Matka on nopeuden ja ajan tulon summa, eli $(t, v)$-kuvaajan ja vaaka-akselin välinen pinta-ala. Mihin hetkeen laskenta päättyy?",
@@ -1417,13 +1457,18 @@
        "key": "reasonableness",
        "points": 1,
        "detail": "Jarrutusmatka $37{,}5\\,\\text{m}$ vastaa kaavaa $\\tfrac{v_0^2}{2|a|} = \\tfrac{(15{,}0\\,\\text{m/s})^2}{2 \\cdot 3{,}0\\,\\text{m/s}^2} = 37{,}5\\,\\text{m}$."
+      },
+      {
+       "key": "assumptions",
+       "points": 1,
+       "detail": "Laskenta olettaa nopeuden muuttuvan tasaisesti rivien välillä: hidastuvuus on vakio ja kuvaaja on suora, joten pinta-ala on suorakulmio ja kolmio."
       }
      ]
     },
     {
      "id": "c",
      "kind": "word",
-     "points": 3,
+     "points": 4,
      "text": "Lokin viimeiset rivit ovat $t = 7\\,\\text{s}$ ja $t = 8\\,\\text{s}$, ja kolme ensimmäistä riviä ovat samat. Miksi jarrutuksen suoraan sovitetaan vain osa rivejä? Mitä tapahtuisi, jos jarrutuksen suoraa jatkettaisiin hetkeen $t = 8\\,\\text{s}$?",
      "hints": [
       "Katso rivejä: milloin nopeus muuttuu, ja milloin se on vakio? Mitkä rivit kuvaavat jarrutusta?",
@@ -1445,6 +1490,11 @@
        "text": "Jatkettuna hetkeen $8\\,\\text{s}$ suora antaisi nopeuden $-2{,}9\\,\\text{m/s}$, eli auto peruuttaisi. Se on mallin ekstrapolointi pätevyysalueen ulkopuolelle, ei fysikaalinen tulos.",
        "tag": "graph",
        "points": 1
+      },
+      {
+       "key": "uncertainty",
+       "points": 1,
+       "detail": "Loki antaa nopeuden vain sekunnin välein: auto on pysähtynyt viimeistään hetkellä $7\\,\\text{s}$, ja suora antaa tarkemman arvion $7{,}0\\,\\text{s}$."
       }
      ]
     }
