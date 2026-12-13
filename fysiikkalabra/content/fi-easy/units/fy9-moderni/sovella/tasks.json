@@ -1124,7 +1124,7 @@
           "hints": [
             "Lue kuvaajalta annosnopeus ilman seinää ja yksi toinen piste kaukana alkupisteestä. Miten eksponentiaalinen malli ratkaistaan tuntemattoman $\\mu$:n suhteen?",
             "Malli on $\\dot{H} = \\dot{H}_0\\,e^{-\\mu d}$. Tässä $\\dot{H}_0$ on annosnopeus kohdassa $d = 0$. Ratkaise $\\mu$ ottamalla yhtälön molemmilta puolilta luonnollinen logaritmi.",
-            "Laske suhde $\\dot{H}_0 / \\dot{H}$ valitsemastasi pisteestä ennen logaritmin ottamista. Paksuus on senttimetreinä ja annosnopeudet ovat samassa yksikössä. Siksi $\\mu$ saa yksikön $1/\\text{cm}$."
+            "Laske suhde $\\dot{H}_0 / \\dot{H}$ valitsemastasi pisteestä ennen logaritmin ottamista. Paksuus on senttimetreinä ja annosnopeudet ovat samassa yksikössä. Siksi $\\mu$ saa yksikön $1/\\text{cm}$. Anna tulos kahdella merkitsevällä numerolla, kuten kuvaajasta luetut arvot."
           ],
           "answer": {
             "value": 0.139,
@@ -1162,7 +1162,7 @@
           "hints": [
             "Mikä malli antaa annosnopeuden seinän paksuuden funktiona? Mitkä arvot sinulla on jo?",
             "Käytä mallia $\\dot{H} = \\dot{H}_0\\,e^{-\\mu d}$. Tässä $\\dot{H}_0$ on annosnopeus ilman seinää ja $d = 18\\,\\text{cm}$.",
-            "Laske eksponentti $\\mu d$ ensin. Sillä ei ole yksikköä. Käytä a-kohdan vaimennuskerrointa (kertoo, kuinka voimakkaasti seinä vaimentaa säteilyä) mahdollisimman tarkasti, älä pyöristettyä arvoa."
+            "Laske eksponentti $\\mu d$ ensin. Sillä ei ole yksikköä. Käytä a-kohdan vaimennuskerrointa (kertoo, kuinka voimakkaasti seinä vaimentaa säteilyä) mahdollisimman tarkasti, älä pyöristettyä arvoa. Tarkista lopuksi, sopiiko tulos kuvaajaan: onko se paksuuksien $15\\,\\text{cm}$ ja $20\\,\\text{cm}$ arvojen välissä?"
           ],
           "answer": {
             "value": 6.6,
@@ -1292,7 +1292,7 @@
           "hints": [
             "Mikä kuvaajan suoran ominaisuus on Hubblen vakio? Missä pisteessä suora kulkee?",
             "Hubblen lain $v = H_0\\,d$ mukaan $H_0 = \\dfrac{v}{d}$. Suoralta luettujen kahden pisteen avulla:\n$$\nH_0 = \\dfrac{v_2 - v_1}{d_2 - d_1}\n$$",
-            "Valitse suoralta piste, jonka arvot voi lukea tarkasti ja joka on kaukana origosta. Lue sekä $v$ että $d$."
+            "Valitse suoralta piste, jonka arvot voi lukea tarkasti ja joka on kaukana origosta. Lue sekä $v$ että $d$. Anna tulos kahdella merkitsevällä numerolla, kuten kuvaajasta luetut arvot."
           ],
           "answer": {
             "value": 72,
@@ -1363,7 +1363,7 @@
           "hints": [
             "Jos etäisyys kasvaa koko ajan samalla nopeudella, kuinka kauan siltä kuluu, että etäisyys kasvaa nollasta nykyiseen arvoonsa?",
             "Aika on matka jaettuna nopeudella. Mitä on $\\dfrac{d}{v}$, kun $v = H_0\\,d$?",
-            "Muunna $H_0$ yksikköön $1/\\text{s}$: $1\\,\\text{Mpc} = 3{,}086 \\cdot 10^{19}\\,\\text{km}$, jolloin $\\text{km}$ supistuu. Muunna aika lopuksi vuosiksi: $1\\,\\text{a} = 3{,}156 \\cdot 10^{7}\\,\\text{s}$."
+            "Muunna $H_0$ yksikköön $1/\\text{s}$: $1\\,\\text{Mpc} = 3{,}086 \\cdot 10^{19}\\,\\text{km}$, jolloin $\\text{km}$ supistuu. Muunna aika lopuksi vuosiksi: $1\\,\\text{a} = 3{,}156 \\cdot 10^{7}\\,\\text{s}$. Tarkista lopuksi suuruusluokka: onko aika sekunteja, miljoonia vai miljardeja vuosia?"
           ],
           "answer": {
             "value": 13580000000,
@@ -1394,7 +1394,7 @@
             {
               "key": "reasonableness",
               "points": 1,
-              "detail": "Tulos $1{,}4 \\cdot 10^{10}\\,\\text{a}$ eli noin $14$ miljardia vuotta on järkevä: aika on miljardeja vuosia, ei sekunteja eikä miljoonia vuosia. Yksikkö on $\\text{a}$."
+              "detail": "Tulos $1{,}4 \\cdot 10^{10}\\,\\text{a}$ eli noin $14$ miljardia vuotta on järkevä: aika on miljardeja vuosia, ei sekunteja eikä miljoonia vuosia. Yksikkö on $\\text{a}$. Myös $13{,}6$ miljardia vuotta kelpaa."
             }
           ]
         },

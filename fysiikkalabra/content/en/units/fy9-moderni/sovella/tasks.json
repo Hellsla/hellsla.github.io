@@ -1124,7 +1124,7 @@
           "hints": [
             "Read from the graph the dose rate without the wall and one other point far from the first one. How is the exponential model solved for the unknown $\\mu$?",
             "The model is $\\dot{H} = \\dot{H}_0\\,e^{-\\mu d}$, and $\\dot{H}_0$ is the dose rate at $d = 0$. Solve $\\mu$ by taking the natural logarithm of both sides of the equation.",
-            "Calculate the ratio $\\dot{H}_0 / \\dot{H}$ for the point you chose before taking the logarithm. The thickness is in centimetres and the dose rates in the same unit, so $\\mu$ gets the unit $1/\\text{cm}$."
+            "Calculate the ratio $\\dot{H}_0 / \\dot{H}$ for the point you chose before taking the logarithm. The thickness is in centimetres and the dose rates in the same unit, so $\\mu$ gets the unit $1/\\text{cm}$. Give the result to two significant figures, like the values read from the graph."
           ],
           "answer": {
             "value": 0.139,
@@ -1162,7 +1162,7 @@
           "hints": [
             "Which model gives the dose rate as a function of the wall thickness? Which values do you already have?",
             "Use the model $\\dot{H} = \\dot{H}_0\\,e^{-\\mu d}$, where $\\dot{H}_0$ is the dose rate without the wall and $d = 18\\,\\text{cm}$.",
-            "Calculate the exponent $\\mu d$ first: it has no unit. Use the attenuation coefficient of part a as accurately as possible, not the rounded value."
+            "Calculate the exponent $\\mu d$ first: it has no unit. Use the attenuation coefficient of part a as accurately as possible, not the rounded value. Finally check whether the result agrees with the graph: does it lie between the values at $15\\,\\text{cm}$ and $20\\,\\text{cm}$?"
           ],
           "answer": {
             "value": 6.6,
@@ -1292,7 +1292,7 @@
           "hints": [
             "Which property of the line in the graph is the Hubble constant? Through which point does the line pass?",
             "According to Hubble's law $v = H_0\\,d$, $H_0 = \\dfrac{v}{d}$. With two points read on the line:\n$$\nH_0 = \\dfrac{v_2 - v_1}{d_2 - d_1}\n$$",
-            "Choose a grid point on the line whose values can be read accurately and which is far from the origin. Read both $v$ and $d$. Do not use a measured point that is not on the line."
+            "Choose a grid point on the line whose values can be read accurately and which is far from the origin. Read both $v$ and $d$. Do not use a measured point that is not on the line. Give the result to two significant figures, like the values read from the graph."
           ],
           "answer": {
             "value": 72,
@@ -1363,7 +1363,7 @@
           "hints": [
             "If the distance has grown at the same rate all the time, how long does it take for the distance to grow from zero to its present value?",
             "The time is the distance divided by the speed. What is $\\dfrac{d}{v}$ when $v = H_0\\,d$?",
-            "Convert $H_0$ to the unit $1/\\text{s}$: $1\\,\\text{Mpc} = 3.086 \\cdot 10^{19}\\,\\text{km}$, so $\\text{km}$ cancels. Finally convert the time to years, $1\\,\\text{a} = 3.156 \\cdot 10^{7}\\,\\text{s}$."
+            "Convert $H_0$ to the unit $1/\\text{s}$: $1\\,\\text{Mpc} = 3.086 \\cdot 10^{19}\\,\\text{km}$, so $\\text{km}$ cancels. Finally convert the time to years, $1\\,\\text{a} = 3.156 \\cdot 10^{7}\\,\\text{s}$. Finally check the order of magnitude: is the time seconds, millions or billions of years?"
           ],
           "answer": {
             "value": 13580000000,
@@ -1394,7 +1394,7 @@
             {
               "key": "reasonableness",
               "points": 1,
-              "detail": "The result $1.4 \\cdot 10^{10}\\,\\text{a}$, about $14$ billion years, is reasonable: the time is billions of years, not seconds or millions of years, and the unit is $\\text{a}$."
+              "detail": "The result $1.4 \\cdot 10^{10}\\,\\text{a}$, about $14$ billion years, is reasonable: the time is billions of years, not seconds or millions of years, and the unit is $\\text{a}$. Also $13.6$ billion years is accepted."
             }
           ]
         },
