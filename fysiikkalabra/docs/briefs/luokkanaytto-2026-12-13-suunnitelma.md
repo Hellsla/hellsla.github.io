@@ -2,6 +2,58 @@
 
 Laatija: Ruukkilabran työntekijä (Sonnet), 2026-12-13. Vain docs; sivuston koodia ei ole muutettu. Toimeksianto: `luokkanaytto-2026-12-13.md` (numerot 1–22 alla viittaavat sen kohtiin). Tämä on kartoitus koodista ja jonosta; kohdat, joita ei ole avattu ja tarkistettu, on merkitty **[tarkistettava]**, eikä niistä väitetä mitään.
 
+## 0. Taaksepäin yhteensopivuus (pakollinen)
+
+Opettajan vaatimus 2026-12-13 (koordinaattorin välittämänä), pakollinen jokaiselle 84.x-työlle: **vanhat tallennetut taulut toimivat edelleen.** Se menee kaikkien muiden kohtien edelle; PR, joka ei täytä sitä, ei mene läpi.
+
+**(1) Inventaario nykyisistä tallennusmuodoista** (luettu koodista; tarkka skeema varmistetaan L2:ssa lukemalla `serialize`/`put`/tuontikoodi ja kirjataan testin kommenttiin)
+| Paikka | Avain / rakenne | Sisältö |
+|---|---|---|
+| IndexedDB `kiviruukki-classroom` v1, store `boards`, keyPath `id` | `{id, name, html, strokes, created, updated}` | `html` = muistiinpanon `contenteditable`-HTML (teksti, muotoilu, MathQuill-kaavat, kuvat data-URLeina); `strokes` = piirrokset |
+| localStorage `kiviruukki.cards` | `{clock|timer|calc|wheel: {x,y,w,h (% työtilasta), open}}` | widget-sijainnit ja -koot (`open` nollataan joka latauksella) |
+| localStorage `kiviruukki.board` | taulun id | viimeksi avattu taulu |
+| localStorage `kiviruukki.bg`, `lang`, `editorSize`, `toolbar`, `penColor`, `penSize`, `penTool`, `timerMinutes`, `calcScaled`, `wheel` | merkkijonoja/lukuja; `wheel` = `{mode,max,off,remove,sound}` | asetukset |
+| localStorage `kiviruukki.note`, `kiviruukki.drawing` | vanhin muoto (ennen useita tauluja) | siirretään ensiajolla Tauluun 1 ja poistetaan; **tämä muoto pitää edelleen lukea** |
+| JSON-varmuuskopio | `{app:'kiviruukki-classroom', version:1, exported, boards:[{id,name,html,strokes,created,updated}]}`, tiedosto `taulu.PP-KK.json` | Tallenna/Avaa |
+Versio- ja skeemakentät: vain `version:1` varmuuskopiossa ja IndexedDB-versio 1; taulun omaa skeemaversiota ei ole.
+
+**(2) Säännöt**
+- Uusi koodi lukee **kaikki** yllä olevat muodot (myös vanhimman `note`/`drawing`-muodon ja varmuuskopion, jossa kenttiä puuttuu).
+- **Ei koskaan ylikirjoiteta eikä poisteta vanhaa dataa ilman varmuuskopiota.** Migraatio on vain lisäävä: uusi kenttä lisätään taululle, kun taulu ensi kerran tallennetaan; vanhoja kenttiä ei poisteta eikä nimetä. Poistuvat vanhat avaimet (kuten `note`) poistetaan vasta, kun tieto on varmasti kirjoitettu uuteen paikkaan (nykyinen käytäntö säilytetään).
+- IndexedDB pysyy versiossa 1 `boards`-storessa (uusi data omiin kantoihin, ks. 2.2); varmuuskopion `version` pysyy 1 tai nousee vain, jos uusi lukija hyväksyy myös 1:n ja vanha tiedosto tuodaan sellaisenaan.
+- **Vanhat widget-sijainnit säilyvät** (`kiviruukki.cards` ei koskaan hylätä hiljaa; Telakoitu/Vapaa-kytkin ei pyyhi niitä, ja Vapaa-tilaan palatessa ne ovat ennallaan).
+- Uudet ominaisuudet, jotka tallentuvat taululle (Ratkaisu, pohjat, työskentelytila), tallentuvat `html`-kenttään tai uusina valinnaisina kenttinä; vanha taulu ilman niitä avautuu samanlaisena kuin ennen.
+
+**(3) Migraatiotesti** (`scripts/test_luokkanaytto.py`, valmistuu 84.L2:ssa, ennen kuin mikään muu PR muuttaa tallennusta)
+- Kiinteät esimerkkitallenteet `scripts/testdata/luokkanaytto/` (luodaan nykyisellä `main`in koodilla ennen muutoksia): vähintään (a) vanhin `note`+`drawing`-localStorage-muoto, (b) yksi IndexedDB-taulu: teksti ja muotoilu, kaavat, kuvat, piirrokset, (c) useampi taulu, (d) `kiviruukki.cards`-sijainnit (myös vanhan kokoisen laskimen `calcScaled`-tapaus), (e) JSON-varmuuskopio `version:1` jokaisella sisältötyypillä.
+- Testi lataa jokaisen uudella koodilla ja vertaa: taulun teksti, kaavat (LaTeX), kuvien lukumäärä ja koko, piirrosten pisteet ja widgetien sijainnit ovat **identtiset** (DOM- ja kuvakaappausvertailu, ei vain "latautuu").
+- Kierros vienti → tuonti: nykyinen versio vie, uusi tuo ja päinvastoin (vanha varmuuskopiotiedosto tuodaan uuteen; uuden vienti avautuu, kun tarpeellinen, vanhassa kentät ohittaen).
+- Testidata ei sisällä oppilaiden nimiä.
+
+**(4) Vika- ja palautustilanteet**: tuntematon tai rikkinäinen tallenne (virheellinen JSON, puuttuva kenttä, tuntematon `version`, liian suuri, tuntematon `kiviruukki.*`-arvo) **ei kaada sivua eikä häviä**: virheellinen kohde ohitetaan ja jää koskematta talteen, näytetään selkeä viesti, muut taulut avautuvat. Tuonti ei korvaa nykyisiä tauluja, vaan lisää ne (nykyinen käytös: jo olemassa olevat id:t ohitetaan, "Kaikki taulut olivat jo täällä"). Ennen mitään migraatiota otetaan taulusta kopio muistiin ja tarjotaan Vie tiedostoon, jos kirjoitus epäonnistuu (84.L8). Testataan: rikkinäinen JSON, rikkinäinen `cards`, tallennus epäonnistuu.
+
+**(5) Merkintä jokaiselle 84.x-PR:lle** (täytetään PR:n kuvaukseen ja tähän taulukkoon, kun työ valmistuu): "vaikuttaako tallennusmuotoon" ja migraatio/testi.
+| PR | Vaikuttaa tallennusmuotoon? | Migraatio / testi |
+|---|---|---|
+| L1 moduulijako | ei | L2:n migraatiotesti ennen ja jälkeen |
+| L2 testikehys | ei (luo testidatan) | on migraatiotesti |
+| L3 koko näyttö | ei | – |
+| L4 esitystila | ei (`kiviruukki.mode` vain asetus) | taulun sisältö identtinen esityksen jälkeen |
+| L5a–c telakointi | **kyllä, asetus**: uusi `kiviruukki.layout`; `cards` pysyy ennallaan | vanhat `cards` säilyvät Telakoitu → Vapaa -kierroksella; testi |
+| L6a/b työkalurivi | ei | – |
+| L7 responsiivisuus | ei | – |
+| L8 tallennustila | ei muotoa; vaikuttaa kirjoitukseen ja virhetilaan | tallennusvirheen testi, ei häviä |
+| L9 ajastin | ei (`timerMinutes` ennallaan) | – |
+| L10 Ratkaisu | **kyllä, `html`**: uusi lohko taulun HTML:ssä | vanha taulu avautuu entisellään; vienti ilman ratkaisuja oletuksena; testi |
+| L11 pohjat/käynnistys | asetus `kiviruukki.startup`; sisäänrakennetut pohjat koodissa | vanha taulu ei muutu; testi |
+| L12 työskentelytila | mahdollisesti `html` tai asetus | vanha taulu ennallaan |
+| L13 taulujen hallinta | **kyllä**: järjestys/lisäkentät (`order`, poistettujen kumoamispuskuri) valinnaisina kenttinä | vanha taulu ilman kenttää lajitellaan `created`illa (nykyinen) |
+| L14 kohdevalo/laser | ei (ei tallennu) | testi: ei kirjoitu `strokes`iin |
+| L15–L16 | ei / nimet vain muistissa | yksityisyystesti |
+| L17 vienti | **kyllä, tiedostomuoto** jos kenttiä lisätään | vanha tiedosto tuodaan; kierros |
+| L18 omat pohjat | **uusi kanta** `kiviruukki-templates` | `kiviruukki-classroom` ei muutu |
+| L19 teemat | asetus `kiviruukki.theme`; `bg` säilyy | – |
+
 ## 1. Nykytila (luettu `main` 00be5016:sta)
 
 ### 1.1 Tiedostot ja ylläpito
