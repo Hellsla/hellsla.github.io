@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Itsenäisen opiskelun täydennykset: rautalankamallit (työjono 87.0)</title>
+<style>
+/* Rautalankamallit suunnitelman osaan C. Ruukkilabran omat värit ja kirjasinpinot (templates/site.css :root);
+   ei ulkoisia tiedostoja. Jokainen uusi teksti on ehdotus ja vaatii B-hyväksynnän. */
+:root{color-scheme:light;--bg:#f7f3ec;--tint:#efeadd;--surface:#fff;--ink:#14171e;--ink2:#474c5b;--line:#e3dccb;--acc:#1a4d2e;--accsoft:#ecf5ee;
+  --sa-a:#1a4d2e;--sa-b:#5f9460;--sa-c:#d6a744;--sa-d:#bd5538;--sa-x:#d9d4c6;--warn:#8a3b1f;--warnsoft:#fbeee8;
+  --new:#1a4d2e;--queue:#1f4f8f;--has:#6b7480;
+  --serif:"Fraunces","Iowan Old Style",Georgia,serif;--sans:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"JetBrains Mono",ui-monospace,Menlo,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:#e9e4d8;color:var(--ink);font:16px/1.55 var(--sans)}
+main{max-width:1180px;margin:0 auto;padding:28px 20px 60px}
+h1{font:600 30px/1.2 var(--serif);margin:0 0 6px}
+h2{font:600 22px/1.25 var(--serif);margin:0 0 4px}
+.lead{color:var(--ink2);max-width:70ch;margin:0 0 14px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0 0 30px;font-size:14px}
+.tag{display:inline-block;font:600 11px/1 var(--mono);padding:3px 6px;border-radius:5px;vertical-align:middle;white-space:nowrap}
+.tag.n{background:var(--new);color:#fff}.tag.q{background:#dfe9f7;color:var(--queue)}.tag.h{background:#e6e2d8;color:var(--has)}
+section{display:grid;grid-template-columns:minmax(0,auto) minmax(260px,1fr);gap:26px;align-items:start;padding:26px 0;border-top:1px solid #cfc8b6}
+@media(max-width:820px){section{grid-template-columns:1fr}}
+.frames{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start}
+.phone{width:340px;max-width:100%;background:var(--bg);border:1px solid #bdb5a1;border-radius:22px;padding:14px 14px 16px;box-shadow:0 2px 0 #cfc8b6}
+.phone>.cap{font:600 11px/1 var(--mono);color:var(--has);text-transform:uppercase;letter-spacing:.04em;margin:0 0 10px}
+.notes{font-size:15px}.notes ul{margin:8px 0 0;padding-left:18px}.notes li{margin:0 0 6px}
+.bar{display:flex;justify-content:space-between;align-items:center;font-weight:700;margin:0 0 12px}
+.bar .brand{font:600 18px/1 var(--serif)}.bar .lang{font-size:13px;border:1px solid var(--line);border-radius:999px;padding:4px 10px;background:var(--surface)}
+.h1{font:600 24px/1.15 var(--serif);margin:4px 0 4px}.sub{color:var(--ink2);font-size:14px;margin:0 0 10px}
+.search{display:flex;align-items:center;gap:8px;background:var(--surface);border:1.5px solid var(--acc);border-radius:12px;padding:10px 12px;font-size:15px;color:var(--ink2)}
+.search b{color:var(--ink);font-weight:600}
+.chips{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}
+.chip{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px;font-size:14px;font-weight:600;text-align:center;min-height:44px;display:flex;align-items:center;justify-content:center}
+.row{background:var(--accsoft);border:1px solid #c9dfce;border-radius:12px;padding:10px 12px;display:flex;gap:10px;align-items:center;font-size:14px;margin:10px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:10px;background:var(--acc);color:#fff;font-weight:700;font-size:15px;border:0}
+.btn.ghost{background:var(--surface);color:var(--acc);border:1.5px solid var(--acc)}.btn.danger{background:var(--warn)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px;font-size:13px;min-height:62px}
+.tile b{display:block;font:600 15px/1.2 var(--serif)}.tile i{display:block;height:4px;border-radius:2px;background:var(--tint);margin-top:8px;font-style:normal}
+.tile i span{display:block;height:4px;border-radius:2px;background:var(--acc)}
+.foot{margin-top:12px;padding-top:10px;border-top:1px solid var(--line);font-size:12.5px;color:var(--ink2)}
+.grp{font:600 11px/1 var(--mono);color:var(--has);text-transform:uppercase;letter-spacing:.05em;margin:14px 0 6px}
+.res{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:9px 11px;margin:0 0 6px;font-size:14px}
+.res b{display:block}.res small{color:var(--ink2)}.res .acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.res .acts span{border:1px solid var(--line);border-radius:999px;padding:3px 9px;font-size:12.5px;color:var(--acc);font-weight:600}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px}
+.card h3{font:600 15px/1.3 var(--sans);margin:0 0 6px}.card p{margin:0 0 8px;font-size:14px}
+.ans{display:flex;gap:8px;align-items:center;margin:8px 0}
+.ans .in{flex:1;border:1.5px solid #9a927d;border-radius:9px;padding:9px 10px;font:15px var(--mono);background:#fff;min-height:44px}
+.ans .u{font-weight:600}
+.fb{border-left:4px solid var(--sa-d);background:var(--warnsoft);border-radius:0 9px 9px 0;padding:8px 10px;font-size:14px;margin:6px 0 0}
+.fb.ok{border-color:var(--acc);background:var(--accsoft)}.fb.gen{border-color:#9a927d;background:var(--tint)}
+.menu{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:6px;font-size:14px;width:150px;margin-left:auto;box-shadow:0 4px 14px rgba(0,0,0,.08)}
+.menu div{padding:8px 10px;border-radius:7px}.menu .on{background:var(--accsoft);font-weight:700}
+.stage{display:flex;justify-content:space-between;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:13px;font-weight:600;margin:0 0 10px}
+.sa{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:8px 0}
+.sa span{min-height:44px;border-radius:9px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:12.5px;font-weight:700;padding:4px;color:#fff}
+.sa .a{background:var(--sa-a)}.sa .b{background:var(--sa-b)}.sa .c{background:var(--sa-c);color:var(--ink)}.sa .d{background:var(--sa-d)}.sa .x{background:var(--sa-x);color:var(--ink)}
+.sa .sel{outline:3px solid var(--ink);outline-offset:2px}
+.rec{border:1px dashed var(--acc);border-radius:10px;padding:9px 10px;font-size:14px;background:var(--accsoft)}
+.lv{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--line);font-size:14px}
+.lv:first-of-type{border-top:0}.lv .dot{flex:0 0 12px;height:12px;border-radius:3px;margin-top:5px}
+.tl{display:flex;justify-content:space-between;align-items:center;padding:7px 0;border-top:1px solid var(--line);font-size:14px}
+.mk{font:700 13px/1 var(--mono);width:22px;height:22px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;border:1.5px solid var(--ink2);color:var(--ink2)}
+.mk.ok{background:var(--acc);border-color:var(--acc);color:#fff}
+.path{display:grid;grid-template-columns:64px 1fr;gap:10px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 10px;margin:0 0 8px;font-size:13.5px}
+.path b{display:block;font-size:14px}.path code{font:12.5px var(--mono);color:var(--acc)}
+.dlg{background:var(--surface);border:1px solid #9a927d;border-radius:14px;padding:14px;box-shadow:0 8px 24px rgba(0,0,0,.14);font-size:14px}
+.dlg h3{font:600 17px/1.25 var(--serif);margin:0 0 8px}.dlg ul{margin:6px 0 10px;padding-left:18px}.dlg .acts{display:flex;flex-direction:column;gap:8px}
+svg{display:block}
+</style>
+</head>
+<body>
+<main>
+<h1>Itsenäisen opiskelun täydennykset: rautalankamallit</h1>
+<p class="lead">Suunnitelman osa C (työjono 87.0). Kuvat ovat luonnoksia Ruukkilabran omilla väreillä, eivät toteutusta. Jokainen uusi teksti on ehdotus ja vaatii opettajan hyväksynnän. Merkki kertoo, kenen työtä osa on.</p>
+<p class="legend"><span><span class="tag n">87.x</span> uutta, rivi 87</span><span><span class="tag q">86.x</span> jo jonossa (rivit 85 ja 86)</span><span><span class="tag h">on</span> nykyinen sivu</span></p>
+
+<section>
+<div class="frames"><div class="phone"><p class="cap">1 · Etusivu, 360 px</p>
+  <div class="bar"><span class="brand">Ruukkilabra</span><span class="lang">Suomi ▾</span></div>
+  <p class="h1">Tutki. Oivalla. Sovella.</p><p class="sub">Simulaatiot, esimerkit ja tehtävät kaikkiin lukion fysiikan moduuleihin.</p>
+  <div class="search">⌕ <span>Hae aihetta, käsitettä tai kaavaa…</span> <span class="tag q">86.3</span></div>
+  <div class="chips"><div class="chip">Simulaatiot</div><div class="chip">Kaavat</div><div class="chip">Käsitetakomo</div><div class="chip">YO-kertaus</div></div>
+  <div class="row"><span class="btn">Jatka</span><span>FY4 · Kiihtyvyys ja tasaisesti kiihtyvä liike · Tehtävät <span class="tag h">on</span></span></div>
+  <div class="grid"><div class="tile"><b>FY1</b>8/8 lukua<i><span style="width:100%"></span></i></div><div class="tile"><b>FY2</b>5/8 lukua<i><span style="width:62%"></span></i></div><div class="tile"><b>FY3</b>2/16 lukua<i><span style="width:12%"></span></i></div><div class="tile"><b>FY4</b>1/17 lukua<i><span style="width:6%"></span></i></div></div>
+  <p class="foot">Maksuton. Ei kirjautumista. Ei mainoksia. Edistymisesi tallentuu omalle laitteellesi. · <u>Tietosuoja</u> <span class="tag n">87.8</span></p>
+</div></div>
+<div class="notes"><h2>1. Etusivu</h2>
+<ul><li>Hakukenttä ja neljä pikalinkkiä tulevat riviltä 86.3 etusivun evoluution (85.2) valmiiseen paikkaan. Paikkamerkki on opettajan 13.12. antama.</li>
+<li>Jatka-rivi ja moduuliruudukko ovat ennallaan.</li>
+<li>Ainoa uusi osa on alatunnisteen tietosuojarivi (87.8). Se ei mene sivun yläosaan, jotta yläosaan ei tule lisää tekstiä.</li></ul></div>
+</section>
+
+<section>
+<div class="frames"><div class="phone"><p class="cap">2 · Haku suomenkielisellä sivulla</p>
+  <div class="search">⌕ <b>acceleration</b></div>
+  <p class="grp">Käsite</p>
+  <div class="res"><b>Kiihtyvyys <small>· Acceleration</small> <span class="tag n">87.5a</span></b><small>Kertoo nopeuden muuttumisnopeuden.</small></div>
+  <p class="grp">Luku <span class="tag q">86.2</span></p>
+  <div class="res"><b>FY4 · Kiihtyvyys ja tasaisesti kiihtyvä liike</b><div class="acts"><span>Tutki</span><span>Teoria</span><span>Esimerkit</span><span>Tehtävät</span></div></div>
+  <p class="grp">Kaava</p>
+  <div class="res"><b>Keskikiihtyvyys</b><small>a<sub>k</sub> = Δv / Δt · luvussa Kiihtyvyys ja tasaisesti kiihtyvä liike</small></div>
+  <p class="grp">Simulaatio</p>
+  <div class="res"><b>Kiihtyvyys ja tasaisesti kiihtyvä liike</b><small>FY4 · luvun simulaatio</small><div class="acts"><span>Avaa simulaatio</span></div></div>
+</div></div>
+<div class="notes"><h2>2. Haku kahdella kielellä</h2>
+<ul><li>Indeksi, tulosryhmät ja vaihelinkit ovat rivien 86.1 ja 86.2 työtä. Jokainen kieli hakee omasta sisällöstään (B 409 päätös 4).</li>
+<li>Uutta on vain hakusana: käsitekortin toisen kielen nimi lisätään aliakseksi. Aineisto on valmiina: 691 korttia, joilla on sama tunniste suomeksi ja englanniksi.</li>
+<li>Tehtävätekstejä ei indeksoida (päätös 12), joten tulos vie luvun Tehtävät-vaiheeseen.</li></ul></div>
+</section>
+
+<section>
+<div class="frames">
+<div class="phone"><p class="cap">3a · Tehtävä suomeksi, valikko auki</p>
+  <div class="bar"><span class="brand">Ruukkilabra</span><span class="lang">Suomi ▴</span></div>
+  <div class="menu"><div class="on">Suomi</div><div>English</div><div>Selkeä suomi</div></div>
+  <div class="stage" style="margin-top:10px"><span>Vaihe 6/7 Tehtävät</span><span>▾</span></div>
+  <div class="card"><h3>2-7 · Ydintehtävä · Perus</h3><p>Kuvaaja esittää potkulaudan nopeuden ajan funktiona hetkestä 0 hetkeen 5,0 s. Kuinka pitkän matkan potkulauta kulkee tänä aikana?</p>
+  <svg viewBox="0 0 280 90" width="100%" role="img" aria-label="Nopeus kasvaa suoraan arvosta 2,0 m/s arvoon 7,0 m/s"><rect width="280" height="90" fill="#fffdf8"/><path d="M30 78H270M30 78V8" stroke="#6b7480"/><path d="M30 60L250 15" stroke="#1a4d2e" stroke-width="2.5" fill="none"/><text x="34" y="18" font-size="10" fill="#474c5b">v (m/s)</text><text x="238" y="88" font-size="10" fill="#474c5b">t (s)</text></svg>
+  <div class="ans"><span class="in">22,5</span><span class="u">m</span><span class="btn">Tarkista</span></div></div>
+</div>
+<div class="phone"><p class="cap">3b · Sama kohta englanniksi</p>
+  <div class="bar"><span class="brand">Ruukkilabra</span><span class="lang">English ▾</span></div>
+  <div class="stage"><span>Stage 6/7 Exercises</span><span>▾</span></div>
+  <div class="card"><h3>2-7 · Core exercise · Basic</h3><p>The graph shows the velocity of a kick scooter as a function of time from 0 to 5.0 s. How far does the scooter travel during this time?</p>
+  <svg viewBox="0 0 280 90" width="100%" role="img" aria-label="The same graph"><rect width="280" height="90" fill="#fffdf8"/><path d="M30 78H270M30 78V8" stroke="#6b7480"/><path d="M30 60L250 15" stroke="#1a4d2e" stroke-width="2.5" fill="none"/><text x="34" y="18" font-size="10" fill="#474c5b">v (m/s)</text><text x="238" y="88" font-size="10" fill="#474c5b">t (s)</text></svg>
+  <div class="ans"><span class="in">22,5</span><span class="u">m</span><span class="btn">Check</span></div></div>
+  <p class="foot"><span class="tag n">87.3</span> Sama tehtävä, sama vieritys, kirjoitettu vastaus mukana.</p>
+</div></div>
+<div class="notes"><h2>3. Tehtävä toisella kielellä</h2>
+<ul><li>Nyt: kielen vaihto tehtävän kohdalta vie luvun alkuun (mitattu: vieritys 14 418 px → 0) ja numerovastaus jää toisen kielen avaimeen.</li>
+<li>Ehdotus: kielivalikon linkki saa näkyvissä olevan tehtävän tai vaiheen ankkurin. Tunnisteet ovat samat kaikilla kielillä.</li>
+<li>Tehtäväkohtaista kolmen kielen valitsinta ei ehdoteta: se kolminkertaistaisi tehtävätekstin jokaisella sivulla ja toisi uuden ohjaimen 2 680 tehtävään. Valikko tekee saman.</li></ul></div>
+</section>
+
+<section>
+<div class="frames">
+<div class="phone"><p class="cap">4a · Tunnistettu virhe</p>
+  <div class="card"><h3>2-7 · Potkulaudan matka</h3><div class="ans"><span class="in">35</span><span class="u">m</span><span class="btn">Tarkista</span></div>
+  <div class="fb">Kerroit loppunopeuden koko ajalla. Nopeus kasvaa alusta loppuun, joten käytä keskinopeutta. <span class="tag n">87.2</span></div></div>
+  <p class="cap" style="margin-top:14px">4b · Väärä yksikkö</p>
+  <div class="card"><div class="ans"><span class="in">22,5 km</span><span class="u">m</span><span class="btn">Tarkista</span></div>
+  <div class="fb">Tarkista yksikkö: etuliite ei sovi vastaukseen. <span class="tag n">87.1</span></div>
+  <div class="ans"><span class="in">22,5 kg</span><span class="u">m</span><span class="btn">Tarkista</span></div>
+  <div class="fb">Tarkista yksikkö. Vastaus annetaan yksikössä m. <span class="tag n">87.1</span></div>
+  <div class="ans"><span class="in">2250 cm</span><span class="u">m</span><span class="btn">Tarkista</span></div>
+  <div class="fb ok">Oikein. <span class="tag n">87.1</span></div></div>
+</div>
+<div class="phone"><p class="cap">4c · Toinen väärä yritys</p>
+  <div class="card"><h3>2-7 · Potkulaudan matka</h3><div class="ans"><span class="in">35</span><span class="u">m</span><span class="btn">Tarkista</span></div>
+  <div class="fb">Matka on kuvaajan ja aika-akselin väliin jäävä pinta-ala. Minkä muotoinen alue on? <span class="tag q">86.9</span></div>
+  <div class="fb gen">Vastaus ja ratkaisu löytyvät alta. <span class="tag h">on</span></div>
+  <p style="margin-top:10px"><span class="btn ghost">Näytä ratkaisu</span></p></div>
+  <p class="cap" style="margin-top:14px">4d · Tunnistamaton virhe</p>
+  <div class="card"><div class="ans"><span class="in">18</span><span class="u">m</span><span class="btn">Tarkista</span></div>
+  <div class="fb gen">Ei aivan. Yritä uudelleen. <span class="tag h">on</span></div></div>
+</div></div>
+<div class="notes"><h2>4. Virhepalaute portaittain</h2>
+<ul><li>4a: teksti on FY9-pankin tehtävän p-20 oma palaute. Sitä ei kopioida lukuun, vaan luku viittaa siihen. Nyt sama syöte antaa yleisen viestin.</li>
+<li>4b: nyt <code>22,5 km</code>, <code>22,5 kg</code> ja <code>22,5 s</code> kuitataan oikeiksi ja <code>2250 cm</code> vääräksi. Tekstit ovat ehdotuksia. Palaute ei kerro, että luku on oikea.</li>
+<li>4c: toisen portaan teksti ja vastauksen avautuminen ovat rivin 86.9 ja päätöksen B 409 mukaiset. Ratkaisun avaaminen säilyy.</li>
+<li>4d: virhettä ei arvata. Jos arvo ei osu yhteen tunnettuun virheeseen, viesti on nykyinen.</li></ul></div>
+</section>
+
+<section>
+<div class="frames"><div class="phone"><p class="cap">5 · Tavoitteen itsearvio, 360 px</p>
+  <div class="card"><h3>Osaan laskea tasaisesti kiihtyvän liikkeen nopeuden, paikan ja ajan.</h3>
+  <div class="sa"><span class="a">Osaan opettaa</span><span class="b">Osaan</span><span class="c sel">Osaan osittain ✓</span></div>
+  <div class="sa" style="grid-template-columns:repeat(2,1fr)"><span class="d">Harjoittelen vielä</span><span class="x">Ei vielä</span></div>
+  <p style="margin:4px 0 8px"><span class="tag q">86.4</span> nimet näkyvissä, kaksi riviä, valinta myös merkillä</p>
+  <div class="rec"><b>Seuraavaksi:</b> katso ohjattu esimerkki ja tee sitten yksi ydintehtävä.<br><span class="btn ghost" style="margin-top:8px">Esimerkit →</span> <span class="btn ghost" style="margin-top:8px">Ydintehtävät →</span> <span class="tag q">86.12</span></div></div>
+</div></div>
+<div class="notes"><h2>5. Itsearviointi kosketuksella ja näppäimistöllä</h2>
+<ul><li>Koko kuva on rivien 86.4 ja 86.12 työtä: tasojen nimet näkyviin alle 700 px:n näytöillä, valittu tila reunalla ja merkillä, suositus tavoitteen alle.</li>
+<li>Tälle riville ei ehdoteta mitään uutta. Kuva on mukana, jotta kahdeksan pyydettyä näkymää ovat samassa paikassa.</li></ul></div>
+</section>
+
+<section>
+<div class="frames">
+<div class="phone"><p class="cap">6a · Taso → seuraava askel</p>
+  <div class="card">
+  <div class="lv"><span class="dot" style="background:var(--sa-x)"></span><span><b>Ei vielä</b> → Teoria ja Pohjatiedot</span></div>
+  <div class="lv"><span class="dot" style="background:var(--sa-d)"></span><span><b>Harjoittelen vielä</b> → Tutki: simulaatio</span></div>
+  <div class="lv"><span class="dot" style="background:var(--sa-c)"></span><span><b>Osaan osittain</b> → Esimerkit</span></div>
+  <div class="lv"><span class="dot" style="background:var(--sa-b)"></span><span><b>Osaan</b> → Ydintehtävät</span></div>
+  <div class="lv"><span class="dot" style="background:var(--sa-a)"></span><span><b>Osaan opettaa</b> → Haastava tehtävä</span></div>
+  <p style="margin:8px 0 0"><span class="tag q">86.11–86.12</span> varapolku kaikissa 114 luvussa</p></div>
+</div>
+<div class="phone"><p class="cap">6b · Tehtävälista: yritys ja osaaminen</p>
+  <div class="card"><h3>Perustehtävät · 4/8 tehty <span class="tag h">on</span></h3>
+  <div class="tl"><span>2-4 Potkulaudan kiihtyvyys kuvaajasta</span><span class="mk ok" title="oikein ensimmäisellä">✓</span></div>
+  <div class="tl"><span>2-5 Juna lähtee asemalta</span><span class="mk" title="yritetty">○</span></div>
+  <div class="tl"><span>2-6 Auto jarruttaa: kiihtyvyyden suunta</span><span class="mk ok">✓</span></div>
+  <div class="tl"><span>2-7 Potkulaudan matka kuvaajasta</span><span class="mk">○</span></div>
+  <p style="margin:8px 0 0"><span class="tag n">87.7</span> ✓ oikein ensimmäisellä · ○ yritetty. Ei prosentteja, ei sanaa "hallittu".</p></div>
+</div></div>
+<div class="notes"><h2>6. Mitä harjoittelen seuraavaksi?</h2>
+<ul><li>6a on jo päätetty (86.11–86.12): suositus tulee tavoitteen alle, ei erilliseen paneeliin. Se on ehdotus eikä lukitse mitään.</li>
+<li>6b on uutta: nyt tehtävä on "tehty", kun se on tarkistettu kerran, oikein tai väärin. Laskuri ei muutu, mutta rinnalle tulee merkki, joka erottaa yrityksen ja ensimmäisellä oikein menneen.</li>
+<li>Tämä näyttö on myös edellytys myöhemmälle ajoitetulle kertaukselle (86.13).</li></ul></div>
+</section>
+
+<section>
+<div class="frames"><div class="phone"><p class="cap">7 · Teemapolku, FY9:n alla</p>
+  <p class="h1" style="font-size:21px">Mitä pinta-ala kertoo?</p><p class="sub">Neljä kuvaajaa, sama ajatus. <span class="tag n">87.6</span></p>
+  <div class="path"><svg viewBox="0 0 64 44" width="64"><rect width="64" height="44" fill="#fffdf8"/><path d="M8 38H60M8 38V6" stroke="#6b7480"/><path d="M8 14H38V26H56V38H8Z" fill="#cfe3c2" stroke="#1a4d2e"/></svg><span><b>FY3 · Kelkan vetäminen</b>voima (N) · matka (m) → <code>N · m = J</code> työ</span></div>
+  <div class="path"><svg viewBox="0 0 64 44" width="64"><rect width="64" height="44" fill="#fffdf8"/><path d="M8 38H60M8 38V6" stroke="#6b7480"/><path d="M8 30L56 10V38H8Z" fill="#cfe3c2" stroke="#1a4d2e"/></svg><span><b>FY4 · Potkulaudan matka</b>nopeus (m/s) · aika (s) → <code>m</code> siirtymä</span></div>
+  <div class="path"><svg viewBox="0 0 64 44" width="64"><rect width="64" height="44" fill="#fffdf8"/><path d="M8 38H60M8 38V6" stroke="#6b7480"/><path d="M8 26H24V12H42V20H56V38H8Z" fill="#cfe3c2" stroke="#1a4d2e"/></svg><span><b>FY6 · Keittolevyn teho</b>teho (W) · aika (s) → <code>W · s = J</code> energia</span></div>
+  <div class="path"><svg viewBox="0 0 64 44" width="64"><rect width="64" height="44" fill="#fffdf8"/><path d="M8 38H60M8 38V6" stroke="#6b7480"/><path d="M8 12H34L56 38H8Z" fill="#cfe3c2" stroke="#1a4d2e"/></svg><span><b>FY6 · Akun lataus</b>virta (A) · aika (h) → <code>Ah</code> varaus</span></div>
+  <div class="card"><h3>Siirtotehtävä</h3><p>Selitä, miten akselien suureista ja yksiköistä voi päätellä, mitä kuvaajan ja vaaka-akselin välinen pinta-ala tarkoittaa. Mitä tarkoittaa pinta-ala akselin alapuolella?</p><span class="btn ghost">Kirjoita vastaus</span></div>
+</div></div>
+<div class="notes"><h2>7. Teemapolku moduulien yli</h2>
+<ul><li>Neljä tehtävää ovat olemassa (fy3-2-L1-04, fy4-2-L1-07, fy6-6-L2-09, fy6-9-L1-05). Sivu leikkaa niiden kortit rakennetuilta lukusivuilta samalla tavalla kuin minikokeet, joten tekstiä ei kopioida ja vastaus tallentuu samalle tunnisteelle kuin luvussa.</li>
+<li>Uutta sisältöä on vain johdanto ja siirtotehtävä mallivastauksineen.</li>
+<li>Paikka on kertaus (FY9), koska kaksi tehtävistä on FY6:sta.</li>
+<li>Yksi pilotti ja pysähdys. Kymmenestä ehdotetusta polusta kuusi on jo katettu muulla sisällöllä.</li></ul></div>
+</section>
+
+<section>
+<div class="frames"><div class="phone"><p class="cap">8 · Tietosuoja-sivu</p>
+  <p class="h1" style="font-size:21px">Miten poistan tiedot?</p>
+  <p class="sub">Tiedot ovat vain tämän laitteen selaimessa.</p>
+  <span class="btn danger">Poista kaikki oppimistietoni</span> <span class="tag n">87.8</span>
+  <div class="dlg" style="margin-top:14px"><h3>Poistetaanko oppimistiedot tästä selaimesta?</h3>
+  Poistuu:<ul><li>37 kirjoitettua ratkaisua ja niiden kuvat</li><li>vastaukset, ennusteet ja itsearviot</li><li>112 tehdyksi merkittyä tehtävää</li><li>käsitekorttien ja Valmentajan tiedot</li></ul>
+  Säilyy: verkottomaan käyttöön tallennetut sivut ja ääneenluvun ääni. Poistoa ei voi perua.
+  <div class="acts" style="margin-top:10px"><span class="btn ghost">Tallenna ensin varmuuskopio</span><span class="btn danger">Poista</span><span class="btn ghost">Peruuta</span></div></div>
+</div></div>
+<div class="notes"><h2>8. Omien tietojen poisto ja yhteiskone</h2>
+<ul><li>Nyt sivu neuvoo tyhjentämään selaimen sivustotiedot. Osapoistoja on kolme (Jatkan Tyhjennä, Valmentajan tiedot, rutiinilaskurit), ja ne säilyttävät vastaukset tarkoituksella. Ne pysyvät erillään tästä.</li>
+<li>Vahvistus nimeää, mitä poistuu ja mitä säilyy, ja tarjoaa ensin varmuuskopion (koko työn tiedosto on jo olemassa).</li>
+<li>Erillistä jaetun laitteen tilaa ei ehdoteta: se pitäisi kytkeä 15 skriptiin, ja unohtunut tila hukkaisi työn huomaamatta. Yksityinen selausikkuna tekee saman, ja tämä painike kattaa tilanteen, jossa työ on jo tehty.</li></ul></div>
+</section>
+</main>
+</body>
+</html>
