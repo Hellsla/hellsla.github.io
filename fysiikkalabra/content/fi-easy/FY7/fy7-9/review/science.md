@@ -1,14 +1,15 @@
-VERDICT: FAIL
-CONTENT-HASH: 1463869eb81bbcc6
+VERDICT: PASS
+CONTENT-HASH: f9b864c83126fd57
 
 ## Blocking
-- lessons/FY7/fy7-9/figures.py:270–301 (figures fy7-9/opt-peak-half, -double, -quarter; inquiry.json Ennuste 1) — B: In the three moving-peak options, the dot that marks the 6000 K peak is drawn at h = 1.0, the same height as the 3000 K peak. Only opt-peak-taller is drawn higher (1.6). So the correct option's picture shows a 6000 K peak no higher than the 3000 K one. In fact the peak value grows as T⁵ (32×). This contradicts lesson.md:266 ("säteilee jokaisella aallonpituudella enemmän … käyrä kokonaan yläpuolella") and the taller option's own feedback ("Käyrä nousee"). Next to the taller option, it suggests "the peak moves, the height stays". — Fix: make the marker show position only. Either draw the vertical line to the top of the plot with no dot of a given height in all four options (taller then differs only by its dashed-curve label), or draw every 6000 K dot above the 3000 K peak (e.g. an off-scale arrow), so that height is not what separates the taller option.
 
 ## Polish
-- review/shots/fy7-9-fig-2…5-390.png are older than the figures (they still show a drawn 6000 K curve of equal height). Re-shoot before the visual review.
 
 ## Checked
-- The keys match the options: half → λ0/2 (correct), double → 2λ0, taller → λ0 with h 1.6, quarter → λ0/4.
-- Wien: 2.898·10⁻³ m·K / 3000 K = 966 nm, at 6000 K 483 nm. The feedback numbers are right, and only one option is correct.
-- figures.json: the four alt texts in Selkeä suomi say the same as the Finnish alts.
+- Rendered the current `_opt_peak` figures from lessons/FY7/fy7-9/figures.py. In all four options the 6000 K marker is at h = 1.6, above the 3000 K peak (1.0). Height no longer separates the "taller" option from the others, and the correct option no longer shows an equal-height peak. My previous Blocking finding is fixed.
+- Marker positions: half at λ0/2 (correct), double at 2λ0, taller at λ0, quarter at λ0/4. Each matches its option text and the `figure` id in inquiry.json.
+- The dashed reference is Planck's law scaled to the peak at λ0, so its shape is right.
+- Alt texts (figures.json, Selkeä suomi): "Kuumemmalla kappaleella huippu on aina alkuperäistä korkeammalla" is true for a black body (the peak value grows as T⁵, here 32×), and "pystyviivan korkeus ei ole mittakaavassa" states the figure's limit. The texts say the same as the Finnish source alts. They do not reveal the peak position.
+- Wien: 2.898·10⁻³ m·K / 3000 K = 966 nm, and at 6000 K 483 nm. The feedback numbers are right, and exactly one option is correct.
+- The diff adds only `layout: figures`, the figure ids and the translated alts. No option text, correct flag or feedback changed.
 - Hash the same at the start and at the end.

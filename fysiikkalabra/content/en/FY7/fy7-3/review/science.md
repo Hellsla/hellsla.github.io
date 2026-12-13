@@ -1,14 +1,16 @@
-VERDICT: FAIL
-CONTENT-HASH: 0469a0deb989be33
+VERDICT: PASS
+CONTENT-HASH: 7b4ad8453ac40903
 
 ## Blocking
-- lessons/FY7/fy7-3/figures.py `_opt_axis` (inquiry.json Prediction 2, the correct option's figure `fy7-3/opt-axis-half`) — A: the curve is 1 + (e − 1)x², so the field drops steadily from the centre: B/B_centre = 0.97 at a quarter, 0.875 halfway and 0.72 at three quarters of the way to the end. The lesson's own model (lesson-answers.py `axis`, R = 2.0 cm, l = 20 cm, the values the student records in koe-2 before the reveal) gives 0.996, 0.979 and 0.905, and the field falls to 0.507 only in the last few centimetres. The confirmed answer's picture therefore shows the field inside the coil as not uniform, which contradicts lesson.md:38 and 207 ("almost uniform inside"), this option's own feedback text, and the koe-2 data. It also makes the "flat" distractor look like the only uniform profile. The alt text "laskee tasaisesti" repeats the error. — Fix: draw every curve as 1 + (e − 1)·g(x), with g(x) = (1 − b(x)) / (1 − b(1)), where b(x) is the model's B(x)/B(0) for the 20 cm coil. Then each curve is flat over the middle and bends near the end to its value (1, 0.5, 0.05, 1.4). Change the descriptions to "pysyy lähes vakiona keskiosassa ja muuttuu pään lähellä arvoon …".
 
 ## Polish
 
 ## Checked
-- Prediction 2 texts, the correct flag and the feedback are unchanged. Recomputed with my own finite-coil formula: 2.46 mT at the centre, 1.25 mT at the end (ratio 0.507), 0.363 mT 2 cm beyond the end. All right; only the figure shape is at fault.
-- The end values of the option curves (1, 0.5, 0.05, 1.4) each match their option text, and exactly one option is right.
-- Check 1 figures (`_opt_wire`): seen from above, a current up (out of the page) gives an anticlockwise field. The ccw needle angle is a + π/2 (at the east compass, N points north), so opt-wire-ccw is the one correct figure. The cw, radial and all-north figures show exactly the errors their feedback names. The prompt's condition (wire field much stronger than the Earth's) justifies ignoring the Earth's field.
-- No option figure reveals the verdict beyond its own option.
-- Hash the same at start and end.
+- Rendered the current `_opt_axis` figures from lessons/FY7/fy7-3/figures.py. Each curve is 1 + (e − 1)(1 − b(x))/(1 − b(1)), where b is the finite-coil axial profile (L = 20 cm, R = 2 cm). The b(z) code is the right formula: the mean of the two end cosines, normalised to the centre value.
+- Recomputed b at x = 0.25, 0.5, 0.75, 0.9 and 1: 0.996, 0.979, 0.905, 0.735 and 0.507. The correct option's curve (opt-axis-half) gives 0.996, 0.979, 0.903, 0.731 and 0.500. That is the model's own profile, flat in the middle and falling only near the end. My previous Blocking finding is fixed.
+- The distractor curves end at 1, 0.05 and 1.4 and are flat over the middle. Each matches its option text. The flat curve is no longer the only uniform-looking profile.
+- Alt texts (Finnish in figures.py; English in figures.json) say "stays nearly flat in the middle and falls/rises … at the end", which agrees with lesson.md ("almost uniform inside") and the feedback.
+- Prediction 2 numbers recomputed: 2.46 mT at the centre and 1.25 mT at the end (ratio 0.507). Two centimetres beyond the end, b = 0.147, so 0.36 mT. The feedback is right, and exactly one option is correct.
+- Check 1 opt-wire figures are unchanged from my previous check: ccw is the only correct one, and cw, radial and all-same show exactly the errors their feedback names.
+- The diff adds only `layout: figures` and the figure ids. No option text, correct flag or feedback changed.
+- Hash the same at the start and at the end.
