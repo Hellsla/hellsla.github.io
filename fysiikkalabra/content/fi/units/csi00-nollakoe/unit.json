@@ -1,0 +1,14 @@
+{
+ "id": "csi00-nollakoe",
+ "course": "CSI",
+ "chapter": 1,
+ "order": 1,
+ "title": "Nollakoe",
+ "description": "Kurssin pohjan tekninen tarkistus; poistetaan, kun CSI.01 tulee.",
+ "kind": "common",
+ "minutes": 45,
+ "subjects": [
+  "physics"
+ ],
+ "sources": []
+}

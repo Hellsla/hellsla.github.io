@@ -1,18 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: fb750494b9795e08
+CONTENT-HASH: 7241dc403a10a9a5
 
 ## Blocking
-(none)
+none
 
 ## Polish
-- inquiry.json ennuste-1/ennuste-2: the added premises (E_n formula; 10,2 eV vs 1,7–3,3 eV) make ennuste-2 nearly derivable by comparison alone. It still needs the rule "absorption needs a transition from an occupied state", so it stays a real prediction. No change required.
-- Earlier polish items (tunnista 5 nm read-off, pohdi optional, siirto "luovuttaa lämpönä") are unchanged and still open.
+- Option figures carry no numeric ticks; fine for a shape prediction. Wrong-option 'tasaisesti' is drawn linear, the distinction from the correct curve is clear.
 
 ## Checked
-- Delta only: ennuste-1 and ennuste-2 premises, the "cooler than the source" condition, and the split paragraph.
-- Ennuste 1: E_n given as data (as the scope says); a student can compute the 3->2 and 6->2 energies before the experiment. koe-1 can still refute the "equal spacing" rival.
-- Ennuste 2: 10,2 eV is correct (13,6·3/4); visible 1,7–3,3 eV is correct. koe-2 (UV only, 94–122 nm) can still refute "visible dark lines". Wording makes sense when the box is reopened.
-- "Cooler than the source" is the physically needed condition for absorption lines. It matches the Sun example and fixes a missing assumption.
-- The split paragraph separates the mechanism from the "which transitions" point; both are under 120 words and read in order.
-- Premises add two short sentences, no new stage and no extra workload.
-- Not judged: exercises (reviewed apart).
+The figures turn the abstract prediction (wavelength vs starting level) into a graph the student can reason on; justify field kept; the 4 options each have a misconception (direction, equal spacing, constant, ignoring starting level).
+Ennusta (the changed activity): each option has its own small figure, the figures show the shape of the claim (no verdict, no answer marker), feedback per option repairs its misconception, no answer disclosed before commitment, 390 px capture legible, reading column kept. Focused review of the change and the packet criteria; the rest of the lesson not re-judged.

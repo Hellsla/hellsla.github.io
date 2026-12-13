@@ -1,16 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: a76f5fe6c8520631
+CONTENT-HASH: d32b93f2ff835e04
 
 ## Blocking
-(none)
+
 
 ## Polish
-(none)
+- [Minor] Ennusta figure cards — the graphs of neighbouring cards start at different heights because the option texts differ in length, so the two columns do not line up — align the figures to the card bottom in the shared component.
+- [Minor] Ennusta figure cards (all widths) — the sketches are qualitative and say so only in the alt text — acceptable; no change needed unless the teacher wants a visible 'suuntaa-antava' note.
 
 ## Checked
-- Delta: one string in inquiry.json ("Teoriatiivistelmän kohdan" -> "Teorian kohdan"); the heading "Maailmankaikkeus laajenee" exists in lesson.md and the stage is named Teoria, so the wording is now consistent.
-- Opened fy8-16-stage-ennusta-390-1 (Ennusta at 390 px): layout intact, no clipping.
-- Figures and the rest are unchanged since the earlier PASS; not re-opened.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+batch delta review: opened open-ennusta-1280 and the four option figures (fig-2..5-390) or stage-ennusta-390; labels are LaTeX, axes and arrows consistent, nothing clipped; no 360 px capture exists in the shots, so 360 px was not inspected separately (390 px is the nearest capture).

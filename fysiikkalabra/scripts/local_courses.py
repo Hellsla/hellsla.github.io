@@ -44,6 +44,8 @@ A course's fields (all texts in the language of the file):
   front_title                            optional: a course without a course code shows its title in the code's place
                                          (green) and this short title after it on the front page, like Ahjo's rows
                                          (LUMA-tutor, Kilparobotiikka; teacher 2026-11-12)
+  hidden                                 optional: true keeps the course off the site (no front-page tile, no course page) while
+                                         its units are written; load(registry=True) and units.py still see it (CSI, 81.1)
   theme                                  optional: "kiviruukki" = the page in Kiviruukin lukio's colours and fonts with
                                          the header symbol in them, like the Ahjo pages (Kilparobotiikka, teacher 2026-11-08)
   pathway                                investigation ids in the course's order; the course page lists its published
@@ -89,11 +91,12 @@ AHJO_CODES = ("AHJO1", "AHJO2", "DRONELABRA")
 
 def load(lang=i18n.SOURCE, registry=False):
     """{code: course} published in lang: the Finnish registry with that language's texts over it. A test copy of the
-    project without the registry has no local courses. Ahjo's courses (AHJO_CODES) only with registry=True."""
+    project without the registry has no local courses. Ahjo's courses (AHJO_CODES) and a course with "hidden": true (Kiviruukki
+    CSI until its theme and the teacher's go-ahead, work queue 81.1) only with registry=True: no tile, no course page."""
     src = ROOT / REGISTRY
     if not src.is_file(): return {}
     # In course-number order (teacher 2026-11-04 "kurssit numeroiden mukaisessa järjestyksessä"): FY9 before FY10, FY14
-    base = dict(sorted(((k, v) for k, v in json.loads(src.read_text()).items() if not k.startswith("_") and (registry or k not in AHJO_CODES)), key=lambda kv: order(kv[0])))
+    base = dict(sorted(((k, v) for k, v in json.loads(src.read_text()).items() if not k.startswith("_") and (registry or (k not in AHJO_CODES and not v.get("hidden")))), key=lambda kv: order(kv[0])))
     if lang == i18n.SOURCE: return base
     tr = ROOT / "content" / lang / REGISTRY
     tr = {k: v for k, v in json.loads(tr.read_text()).items() if not k.startswith("_")} if tr.is_file() else {}

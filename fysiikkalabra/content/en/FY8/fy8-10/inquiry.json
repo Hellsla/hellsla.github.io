@@ -49,6 +49,7 @@
       "id": "ennuste-1",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Prediction 1: from light to heavy",
       "justify": true,
       "reveal": {
@@ -59,19 +60,23 @@
       "choices": [
         {
           "text": "It first rises steeply, is highest for medium-heavy nuclei and falls gently towards the heaviest.",
+          "figure": "fy8-10/opt-huippu",
           "correct": true,
           "feedback": "The values of the model support this: for deuterium $1.112\\,\\text{MeV}$, for oxygen-16 $7.976\\,\\text{MeV}$, for iron-56 $8.790\\,\\text{MeV}$ and for nickel-62 $8.795\\,\\text{MeV}$, but for lead-208 $7.868\\,\\text{MeV}$ and for uranium-238 $7.570\\,\\text{MeV}$. In heavy nuclei the electric repulsion of the protons weakens the binding."
         },
         {
           "text": "It rises all the time, because in a larger nucleus each nucleon is pulled by more neighbours.",
+          "figure": "fy8-10/opt-kasvaa",
           "feedback": "The values of the model refute this: for uranium-238 $\\tfrac{E_\\text{B}}{A} = 7.570\\,\\text{MeV}$ is smaller than $8.790\\,\\text{MeV}$ for iron-56. The strong interaction pulls only the nearest neighbours, so in a large nucleus no more neighbours are added, but every proton is repelled by all the other protons."
         },
         {
           "text": "It is roughly the same for all nuclei, because the same strong interaction binds all nucleons.",
+          "figure": "fy8-10/opt-vakio",
           "feedback": "The values of the model refute this: for deuterium the value is $1.112\\,\\text{MeV}$ and for iron-56 $8.790\\,\\text{MeV}$, almost eight times as much. In a small nucleus a nucleon has few neighbours to which it is bound."
         },
         {
           "text": "It falls all the time, because the electric repulsion of the protons grows as the nucleus grows.",
+          "figure": "fy8-10/opt-laskee",
           "feedback": "The values of the model refute this: the value rises from $1.112\\,\\text{MeV}$ for deuterium to $8.790\\,\\text{MeV}$ for iron-56. The repulsion begins to dominate only in heavy nuclei, where the value falls to $7.570\\,\\text{MeV}$ for uranium-238."
         }
       ]

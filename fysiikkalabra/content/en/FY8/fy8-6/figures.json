@@ -20,5 +20,9 @@
  "sininen": "blue",
  "kulmakerroin ": "slope ",
  "nm": "nm",
- "mA": "mA"
+ "mA": "mA",
+ "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on LEDin jännite U voltteina nollasta 2,5 volttiin ja pystyakselilla virta I. Suora nousee origosta ylöspäin oikealle.": "Option: a graph with the voltage U of the LED in volts from zero to 2.5 volts on the horizontal axis and the current I on the vertical axis. A straight line rises from the origin up to the right.",
+ "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on LEDin jännite U voltteina nollasta 2,5 volttiin ja pystyakselilla virta I. Käyrä on lähes vaakasuorana lähellä nollaa noin 1,8 V:iin asti ja nousee sen jälkeen jyrkästi ja lähes suoraviivaisesti.": "Option: a graph with the voltage U of the LED in volts from zero to 2.5 volts on the horizontal axis and the current I on the vertical axis. The curve is almost flat near zero up to about 1.8 V and then rises steeply and almost in a straight line.",
+ "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on LEDin jännite U voltteina nollasta 2,5 volttiin ja pystyakselilla virta I. Käyrä nousee origosta noin 1,8 V:iin asti ja jatkuu siitä vaakasuorana.": "Option: a graph with the voltage U of the LED in volts from zero to 2.5 volts on the horizontal axis and the current I on the vertical axis. The curve rises from the origin up to about 1.8 V and continues horizontally from there.",
+ "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on LEDin jännite U voltteina nollasta 2,5 volttiin ja pystyakselilla virta I. Käyrä nousee origosta ylöspäin oikealle yhä loivemmin.": "Option: a graph with the voltage U of the LED in volts from zero to 2.5 volts on the horizontal axis and the current I on the vertical axis. The curve rises from the origin up to the right, more and more gently."
 }
