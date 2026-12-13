@@ -79,8 +79,11 @@ def read(path) -> str:
 
 def pr_claims(line: str):
     """(number, 'done'|'open') for each #N the line says something about; an open word near the reference wins."""
-    for m in re.finditer(r"#(\d{2,5})\b", line):
-        win = line[max(0, m.start() - 30): m.end() + 40]
+    refs = list(re.finditer(r"#(\d{2,5})\b", line))
+    for i, m in enumerate(refs):
+        lo = max(refs[i - 1].end() if i else 0, m.start() - 30)
+        hi = min(refs[i + 1].start() if i + 1 < len(refs) else len(line), m.end() + 40)
+        win = line[lo:hi]
         if OPEN_WORDS.search(win):
             yield int(m.group(1)), "open"
         elif DONE_WORDS.search(win):
@@ -219,7 +222,8 @@ def check_log(loki: str, pulls: dict[int, dict], exceptions=frozenset()) -> list
 
 # ---------------------------------------------------------------- the command
 
-def run_check(pulls_list: list[dict], docs: pathlib.Path = DOCS) -> list[Finding]:
+def run_check(pulls_list: list[dict], docs: "pathlib.Path | None" = None) -> list[Finding]:
+    docs = docs or DOCS
     pulls = {p["number"]: p for p in pulls_list}
     branches = {p["head"]["ref"]: p for p in pulls_list if p.get("head", {}).get("ref")}
     queue, loki, appr = read(docs / "tyojono.md"), read(docs / "tyojono-loki.md"), read(docs / "hyvaksynnat.md")

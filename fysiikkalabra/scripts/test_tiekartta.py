@@ -40,6 +40,7 @@ def q(queue, loki="", pulls=PULLS, appr=APPR):
 
 # E1: called done, GitHub says not merged
 check("E1 TEHTY on a closed-unmerged and on an open PR", codes(q("5.1 TEHTY (#1002)\n5.2 yhdistetty #1004\n")) == ["E1", "E1"])
+check("two references on one line are judged each by its own words", codes(q("5.1 #1000 TEHTY, #1004 luonnos\n")) == [] and codes(q("5.1 #1004 TEHTY, #1000 luonnos\n")) == ["E1", "E2"])
 check("E1 not raised for a merged PR", q("5.1 TEHTY (#1000)\n") == [])
 # E2: merged PR called open
 check("E2 merged PR called luonnos", codes(q("5.1 luonnos #1000\n")) == ["E2"])
@@ -63,7 +64,7 @@ check("E10 % and ~ in generated text", codes(t.check_generated_text("a 50 % valm
 f = q("5.1 Varattu: claude/a\n5.2 TEHTY Varattu: claude/b\n5.3 Varattu: claude/d\n")
 check("E14 merged branch without TEHTY is a note, not a failure", codes(f) == ["E14"] and not f[0].fatal)
 f = q("x\n" * 201)
-check("E16 queue over 200 lines is a note", codes(f) == ["E16"] and not f[0].fatal)
+check("E16 queue over 200 lines is a note, 200 is not", codes(f) == ["E16"] and not f[0].fatal and q("x\n" * 200) == [])
 
 # the day log: E5, E6, E9
 LOG = "### 2026-12-05 (1)\n- 10.53 #1000 a\n### 2026-12-07 (1)\n- 00.30 #1001 b\n"
@@ -96,6 +97,11 @@ with tempfile.TemporaryDirectory() as tmp:
     check("run_check returns the findings of a docs folder", codes(t.run_check(PULLS, d)) == ["E1", "E5"])
     (d / "tyojono.md").write_text("5.1 TEHTY (#1000)\n", encoding="utf-8")
     pj = d / "pulls.json"; pj.write_text(json.dumps(PULLS), encoding="utf-8")
+    (d / "tyojono.md").write_text("5.1 TEHTY (#1004)\n", encoding="utf-8")
+    t.DOCS = d
+    check("main --pulls exits 1 on a failure and 0 on a clean queue", (t.run_check(PULLS, d) and True) and t.main(["check", "--pulls", str(pj)]) == 1)
+    (d / "tyojono.md").write_text("5.1 TEHTY (#1000)\n", encoding="utf-8")
+    check("main --pulls exits 0 when only notes remain", t.main(["check", "--pulls", str(pj)]) == 0)
     check("run_check with a clean queue has only the log note", [x.fatal for x in t.run_check(PULLS, d)] == [False])
 
 sys.exit(1 if fails else 0)
