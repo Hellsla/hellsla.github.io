@@ -1,6 +1,6 @@
 # Toimeksianto: strateginen pedagoginen ja UX-kehitys (opettaja 2026-12-13)
 
-Tallennettu tiivistettynä työjonon kohtaa 87 varten; kaikki vaatimukset mukana, pisin sanamuoto lyhennetty. Opettajan kysymys
+Tallennettu tiivistettynä työjonon kohtaa 88 varten; kaikki vaatimukset mukana, pisin sanamuoto lyhennetty. Opettajan kysymys
 toimeksiannon alla: "what would you add to ruukkilab roadmap?" Vastaus: `itsenainen-opiskelu-2026-12-13-suunnitelma.md` ja
 `itsenainen-opiskelu-2026-12-13-rautalangat.html`.
 
