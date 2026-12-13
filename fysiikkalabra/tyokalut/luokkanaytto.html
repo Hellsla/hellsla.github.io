@@ -1954,14 +1954,15 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     }
     function fillRich(node, text){
       node.textContent = '';
-      const src = String(text), re = /\\[\s\S]|\$((?:\\[\s\S]|[^$\\])+?)\$/g;   // an escaped pair (\$ …) is skipped, never an end of a formula
+      const src = String(text), re = /\\[\s\S]|\$(?![\s$])((?:\\[\s\S]|[^$\\])*?[^\s$\\])\$(?!\d)/g;   // an escaped pair (\$ …) is skipped; as in TeX/pandoc no space after the opening $ or before the closing $ and no digit after it, so old texts like "5 $ ja 6 $" or "$5–$10" stay plain text
       const plain = s => { if (s) node.append(document.createTextNode(s.replace(/\\\$/g, '$'))); };
       let last = 0, m;
       while ((m = re.exec(src))){
         if (m[1] === undefined) continue;
         plain(src.slice(last, m.index)); last = re.lastIndex;
         const latex = m[1].trim().slice(0, 300);
-        if (!latex){ plain(m[0]); continue; }
+        // a stray pair of dollar signs in an old text ("10 tai 3$ ja 4$") is not a formula: three plain letters in a row outside a command or braces is a word
+        if (!latex || /[A-Za-z]{3,}/.test(latex.replace(/\\[A-Za-z]+/g, '').replace(/\{[^{}]*\}/g, ''))){ plain(m[0]); continue; }
         const shown = latex.replace(/\\[,;:]/g, '\\ ').replace(/\\!/g, '').replace(/</g, '\\lt ').replace(/>/g, '\\gt ').replace(/'/g, '^{\\prime}').replace(/&/g, '＆').replace(/"/g, '');   // MathQuill has no \, \; \: \!
         const sp = document.createElement('span'); sp.className = 'wr-math'; sp.setAttribute('role', 'img'); sp.setAttribute('aria-label', latex);
         let ok = false;

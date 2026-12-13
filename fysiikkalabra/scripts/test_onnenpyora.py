@@ -791,6 +791,33 @@ with sync_playwright() as pw:
     if SHOTS:
         page.keyboard.type("\\frac{1}{2}mv^2"); page.screenshot(path=os.path.join(SHOTS, "onnenpyora-360-kaavasyotto.png"))
     ctx.close()
+    # ---- old saved data (teacher's requirement: saved boards and settings load as before) -----------------
+    ctx, page, reqs, errs = open_page(br, reduced=True)
+    DBN, STOREN = 'kiviruukki-classroom', 'boards'
+    OLD_NOTE = '<p>Hinta 5 $ ja 6 $ yhteensä</p><p>Maksu $5–$10 tai 3$ ja 4$</p><p><span class="math" contenteditable="false" data-latex="x^2+1">x</span> ja \\$ päällä</p>'
+    page.evaluate("""([n, DBN, STOREN]) => { localStorage.setItem('kiviruukki.wheel', JSON.stringify({mode: 'numbers', max: 12, off: [3, 5], remove: true, sound: false}));
+      return new Promise(res => { const r = indexedDB.open(DBN, 1); r.onupgradeneeded = () => r.result.createObjectStore(STOREN, {keyPath: 'id'});
+        r.onsuccess = () => { const t = r.result.transaction(STOREN, 'readwrite'); t.objectStore(STOREN).put({id: 'bold1', name: 'Vanha taulu', html: n, strokes: [], created: 1}); t.oncomplete = () => res(); }; }); }""", [OLD_NOTE, DBN, STOREN])
+    page.reload(); page.wait_for_selector("#wheel", state="attached"); page.wait_for_selector(".board-tab")
+    page.click(".board-tab button:text('Vanha taulu')")
+    page.wait_for_function("document.querySelector('#editor .math .mq-root-block')", timeout=10000)
+    check(page.evaluate("document.getElementById('editor').querySelectorAll('p').length") == 3 and "Hinta 5 $ ja 6 $ yhteensä" in page.inner_text("#editor") and "Maksu $5–$10 tai 3$ ja 4$" in page.inner_text("#editor"),
+          "old saved board: a saved board with dollar signs opens as it was")
+    check(page.evaluate("document.querySelector('#editor .math').dataset.latex") == "x^2+1", "old saved board: an existing equation (data-latex) is still there")
+    open_wheel(page)
+    st = page.evaluate("({mode: window.kiviruukkiWheel && document.getElementById('wheelTabNums').getAttribute('aria-pressed'), max: document.getElementById('wheelMax').value, off: [...document.querySelectorAll('#wheelNums button[aria-pressed=false]')].map(b => b.textContent), remove: document.getElementById('wheelRemove').checked, snd: document.getElementById('wheelSound').dataset.on})")
+    check(st["mode"] == "true" and st["max"] == "12" and st["off"] == ["3", "5"] and st["remove"] is True and st["snd"] == "false", f"old saved settings (mode, max, off numbers, remove, sound) load unchanged ({st})")
+    # the saved settings are written back in the same shape (no new field)
+    page.click("#wheelTabQ")
+    keys = page.evaluate("Object.keys(JSON.parse(localStorage.getItem('kiviruukki.wheel')))")
+    check(sorted(keys) == ["max", "mode", "off", "remove", "sound"], f"the wheel settings keep their shape (no new stored field: {keys})")
+    # old question texts with dollar signs show as plain text, formulas only with the TeX rule
+    for q, expect_math in (("Hinta on 5 $ ja 6 $ yhteensä", 0), ("Maksu $5–$10 tai 3$ ja 4$", 0), ("Se maksaa 5$ ja $ 6", 0), ("Tuplana $$ ei kaava", 0), ("Laske $x^2$ nyt", 1), ("$a$ ja $b$", 2)):
+        page.fill("#wheelQuestions", q); page.click("#wheelSpin"); page.wait_for_function("!document.getElementById('wheelSpin').disabled", timeout=15000)
+        n = page.evaluate("document.querySelectorAll('#wheelResult .wr-math').length")
+        plain = page.evaluate("document.getElementById('wheelResult').textContent.replace(/^1\\.\\s*/, '')")
+        check(n == expect_math and (expect_math or plain.strip() == q), f"old text with dollar signs {q!r}: {n} formula(s), text {'unchanged' if not expect_math else 'with formulas'}")
+    ctx.close()
     # screenshots (names, with a tally) at 360 and 1280 px
     if SHOTS:
         for (w, h) in ((1280, 720), (360, 780)):
