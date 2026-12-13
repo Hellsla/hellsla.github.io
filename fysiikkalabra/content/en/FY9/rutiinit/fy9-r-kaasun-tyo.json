@@ -16,13 +16,13 @@
     "**Conversions.** The pressure is in kilopascals and the change in volume in litres: $1\\,\\text{kPa}=1000\\,\\text{Pa}$ and $1\\,\\text{L}=0.001\\,\\text{m}^{3}$, so $p={{p}}\\cdot1000\\,\\text{Pa}$ and $\\Delta V={{dV}}\\cdot0.001\\,\\text{m}^{3}$.",
     "**Substitution.** $W={{p}}\\cdot1000\\,\\text{Pa}\\cdot{{dV}}\\cdot0.001\\,\\text{m}^{3}$",
     "**Answer.** $W={{a}}\\,\\text{J}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: $W/p={{a}}\\,\\text{J}/({{p}}\\cdot1000\\,\\text{Pa})\\approx{{dV}}\\cdot0.001\\,\\text{m}^{3}$. Since $1\\,\\text{kPa}\\cdot1\\,\\text{L}=1\\,\\text{J}$, the work is of the order of a hundred joules when the pressure is hundreds of kilopascals and the volume grows by about a litre."
+    "**Reasonableness.** Check: $W/p={{a}}\\,\\text{J}/({{p}}\\cdot1000\\,\\text{Pa})\\approx{{dV}}\\cdot0.001\\,\\text{m}^{3}$. Since $1\\,\\text{kPa}\\cdot1\\,\\text{L}=1\\,\\text{J}$, the work is tens or hundreds of joules when the pressure is hundreds of kilopascals and the volume grows by less than a litre or a few litres."
    ]
   },
   "tyo-kj": {
    "tilanne": {
     "hoyry": "In the cylinder of a steam engine the steam expands at a constant pressure of $ {{p}}\\,\\text{kPa}$. The volume of the steam increases by $ {{dV}}\\,\\text{m}^{3}$.",
-    "kuumailma": "The air in a hot-air balloon expands at atmospheric pressure, $ {{p}}\\,\\text{kPa}$, and its volume increases by $ {{dV}}\\,\\text{m}^{3}$.",
+    "kuumailma": "The air in a large air bag expands at atmospheric pressure, $ {{p}}\\,\\text{kPa}$, and its volume increases by $ {{dV}}\\,\\text{m}^{3}$.",
     "astia": "A gas expands in a vessel closed by a piston at a constant pressure of $ {{p}}\\,\\text{kPa}$. The volume increases by $ {{dV}}\\,\\text{m}^{3}$."
    },
    "kysymys": "Calculate the work done by the expanding gas in $\\text{kJ}$.",
@@ -50,7 +50,7 @@
     "**Conversions.** The pressure is in kilopascals and the change in volume in cubic centimetres: $1\\,\\text{kPa}=1000\\,\\text{Pa}$ and $1\\,\\text{cm}^{3}=10^{-6}\\,\\text{m}^{3}$, so $p={{p}}\\cdot1000\\,\\text{Pa}$ and $\\Delta V={{dV}}\\cdot10^{-6}\\,\\text{m}^{3}$.",
     "**Substitution.** $W={{p}}\\cdot1000\\,\\text{Pa}\\cdot{{dV}}\\cdot10^{-6}\\,\\text{m}^{3}$",
     "**Answer.** $W={{a}}\\,\\text{J}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: $W/p={{a}}\\,\\text{J}/({{p}}\\cdot1000\\,\\text{Pa})\\approx{{dV}}\\cdot10^{-6}\\,\\text{m}^{3}$. A small change in volume gives only a joule or a few tens of joules, because a cubic centimetre is a very small volume."
+    "**Reasonableness.** Check: $W/p={{a}}\\,\\text{J}/({{p}}\\cdot1000\\,\\text{Pa})\\approx{{dV}}\\cdot10^{-6}\\,\\text{m}^{3}$. A cubic centimetre is a small volume, so the work is from one joule to a few hundred joules."
    ]
   },
   "tyo-dv": {
@@ -67,7 +67,7 @@
     "**Conversions.** The pressure is in kilopascals: $1\\,\\text{kPa}=1000\\,\\text{Pa}$, so $p={{p}}\\cdot1000\\,\\text{Pa}$. The volume comes out in cubic metres, and $1\\,\\text{m}^{3}=1000\\,\\text{L}$.",
     "**Substitution.** $\\Delta V=\\dfrac{ {{W}}\\,\\text{J} }{ {{p}}\\cdot1000\\,\\text{Pa} }$ in cubic metres; in litres the result is a thousand times this.",
     "**Answer.** $\\Delta V={{a}}\\,\\text{L}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: $p\\Delta V={{p}}\\cdot1000\\,\\text{Pa}\\cdot{{a}}\\cdot0.001\\,\\text{m}^{3}\\approx{{W}}\\,\\text{J}$. At a pressure of a hundred kilopascals one litre gives about a hundred joules, and the result is in proportion to this."
+    "**Reasonableness.** Check: $p\\Delta V={{p}}\\cdot1000\\,\\text{Pa}\\cdot{{a}}\\cdot0.001\\,\\text{m}^{3}\\approx{{W}}\\,\\text{J}$. The change in volume is directly proportional to the work and inversely proportional to the pressure: at a pressure of a hundred kilopascals one litre gives about a hundred joules."
    ]
   }
  },
@@ -78,7 +78,7 @@
   "tyo-kj-joulina": "The result is in joules. Divide it by $1000$ to get kilojoules: $1\\,\\text{kJ}=1000\\,\\text{J}$.",
   "tyo-kj-ei-kilopascaleja": "The pressure is still in kilopascals. Convert it to pascals: $1\\,\\text{kPa}=1000\\,\\text{Pa}$, which gives the result in joules.",
   "tyo-kj-jako": "Work is the product of the pressure and the change in volume, not the quotient: $W=p\\Delta V$.",
-  "tyo-cm3-ei-muunnoksia": "The result is a thousand times too large. Convert the pressure to pascals ($1\\,\\text{kPa}=1000\\,\\text{Pa}$) and the volume to cubic metres ($1\\,\\text{cm}^{3}=10^{-6}\\,\\text{m}^{3}$); together the factor is $0.001$.",
+  "tyo-cm3-ei-muunnoksia": "The result is in $\\text{kPa}\\cdot\\text{cm}^{3}$, not in joules. Convert the pressure to pascals ($1\\,\\text{kPa}=1000\\,\\text{Pa}$) and the volume to cubic metres ($1\\,\\text{cm}^{3}=10^{-6}\\,\\text{m}^{3}$).",
   "tyo-cm3-ei-kilopascaleja": "The pressure is still in kilopascals. Convert it to pascals: $1\\,\\text{kPa}=1000\\,\\text{Pa}$.",
   "tyo-cm3-kuutiokerroin": "A cubic centimetre is not $0.01\\,\\text{m}^{3}$. The volume conversion factor is cubed: $1\\,\\text{cm}^{3}=(0.01\\,\\text{m})^{3}=10^{-6}\\,\\text{m}^{3}$.",
   "tyo-dv-ei-kilopascaleja": "The pressure is still in kilopascals. Convert it to pascals: $1\\,\\text{kPa}=1000\\,\\text{Pa}$.",

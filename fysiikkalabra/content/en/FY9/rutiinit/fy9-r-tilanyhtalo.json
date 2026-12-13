@@ -5,7 +5,7 @@
   "ty-p": {
    "tilanne": {
     "astia": "A closed vessel contains $ {{n}}\\,\\text{mol}$ of ideal gas. The temperature of the gas is $ {{T}}\\,\\text{K}$ and the volume of the vessel is $ {{V}}\\,\\text{L}$. The gas constant is $R={{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})$.",
-    "rengas": "A car tyre contains $ {{n}}\\,\\text{mol}$ of air at a temperature of $ {{T}}\\,\\text{K}$. The inner volume of the tyre is $ {{V}}\\,\\text{L}$. The gas constant is $R={{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})$.",
+    "rengas": "A car tyre contains $ {{n}}\\,\\text{mol}$ of air at a temperature of $ {{T}}\\,\\text{K}$. The inner volume of the tyre is $ {{V}}\\,\\text{L}$. Pressure means the total pressure, atmospheric pressure included. The gas constant is $R={{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})$.",
     "pullo": "A gas cylinder contains $ {{n}}\\,\\text{mol}$ of gas at a temperature of $ {{T}}\\,\\text{K}$. The volume of the cylinder is $ {{V}}\\,\\text{L}$. The gas constant is $R={{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})$."
    },
    "kysymys": "Calculate the pressure of the gas in $\\text{kPa}$.",
@@ -23,7 +23,7 @@
    "tilanne": {
     "ilmapallo": "A balloon contains $ {{n}}\\,\\text{mol}$ of air at a temperature of $ {{T}}\\,\\text{K}$. The pressure of the air in the balloon is $ {{p}}\\,\\text{kPa}$. The gas constant is $R={{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})$.",
     "pullo": "A gas cylinder contains $ {{n}}\\,\\text{mol}$ of gas at a temperature of $ {{T}}\\,\\text{K}$ and a pressure of $ {{p}}\\,\\text{kPa}$. The gas constant is $R={{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})$.",
-    "ruisku": "A syringe contains $ {{n}}\\,\\text{mol}$ of air at a temperature of $ {{T}}\\,\\text{K}$ and a pressure of $ {{p}}\\,\\text{kPa}$. The gas constant is $R={{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})$."
+    "pumppu": "The cylinder of a bicycle pump contains $ {{n}}\\,\\text{mol}$ of air at a temperature of $ {{T}}\\,\\text{K}$ and a pressure of $ {{p}}\\,\\text{kPa}$. The gas constant is $R={{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})$."
    },
    "kysymys": "Calculate the volume of the gas in $\\text{L}$.",
    "ratkaisu": [
@@ -33,13 +33,13 @@
     "**Conversions.** The pressure is in kilopascals: $1\\,\\text{kPa}=1000\\,\\text{Pa}$, so $p={{p}}\\cdot1000\\,\\text{Pa}$. The temperature is already in kelvins. The volume comes out in cubic metres, and $1\\,\\text{m}^{3}=1000\\,\\text{L}$.",
     "**Substitution.** $V=\\dfrac{ {{n}}\\,\\text{mol}\\cdot{{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})\\cdot{{T}}\\,\\text{K} }{ {{p}}\\cdot1000\\,\\text{Pa} }$ in cubic metres; in litres the result is a thousand times this.",
     "**Answer.** $V={{a}}\\,\\text{L}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: $pV={{p}}\\cdot1000\\,\\text{Pa}\\cdot{{a}}\\cdot0.001\\,\\text{m}^{3}\\approx{{n}}\\,\\text{mol}\\cdot{{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})\\cdot{{T}}\\,\\text{K}$. At normal atmospheric pressure and room temperature one mole of gas takes up about $24\\,\\text{L}$, and the result is in proportion to the amount of substance."
+    "**Reasonableness.** Check: $pV={{p}}\\cdot1000\\,\\text{Pa}\\cdot{{a}}\\cdot0.001\\,\\text{m}^{3}\\approx{{n}}\\,\\text{mol}\\cdot{{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})\\cdot{{T}}\\,\\text{K}$. For comparison, one mole of gas takes up about $24\\,\\text{L}$ at atmospheric pressure ($101\\,\\text{kPa}$) and room temperature, so the volume is about $ {{n}}\\,\\text{mol}\\cdot24\\,\\text{L/mol}\\cdot\\dfrac{101\\,\\text{kPa}}{ {{p}}\\,\\text{kPa} }$."
    ]
   },
   "ty-n": {
    "tilanne": {
     "ilmapallo": "The pressure of a balloon is $ {{p}}\\,\\text{kPa}$, its volume is $ {{V}}\\,\\text{L}$ and its temperature is $ {{T}}\\,\\text{K}$. The gas constant is $R={{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})$.",
-    "rengas": "The pressure in a car tyre is $ {{p}}\\,\\text{kPa}$ and its inner volume is $ {{V}}\\,\\text{L}$. The temperature of the air is $ {{T}}\\,\\text{K}$. The gas constant is $R={{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})$.",
+    "rengas": "The total pressure in a car tyre (atmospheric pressure included) is $ {{p}}\\,\\text{kPa}$ and its inner volume is $ {{V}}\\,\\text{L}$. The temperature of the air is $ {{T}}\\,\\text{K}$. The gas constant is $R={{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})$.",
     "pullo": "The pressure in a gas cylinder is $ {{p}}\\,\\text{kPa}$ and its volume is $ {{V}}\\,\\text{L}$. The temperature of the gas is $ {{T}}\\,\\text{K}$. The gas constant is $R={{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})$."
    },
    "kysymys": "Calculate the amount of substance of the gas in $\\text{mol}$.",
@@ -50,7 +50,7 @@
     "**Conversions.** The pressure is in kilopascals and the volume in litres: $1\\,\\text{kPa}=1000\\,\\text{Pa}$ and $1\\,\\text{L}=0.001\\,\\text{m}^{3}$, so $p={{p}}\\cdot1000\\,\\text{Pa}$ and $V={{V}}\\cdot0.001\\,\\text{m}^{3}$. The temperature is already in kelvins.",
     "**Substitution.** $n=\\dfrac{ {{p}}\\cdot1000\\,\\text{Pa}\\cdot{{V}}\\cdot0.001\\,\\text{m}^{3} }{ {{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})\\cdot{{T}}\\,\\text{K} }$",
     "**Answer.** $n={{a}}\\,\\text{mol}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: $nRT={{a}}\\,\\text{mol}\\cdot{{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})\\cdot{{T}}\\,\\text{K}\\approx{{p}}\\cdot1000\\,\\text{Pa}\\cdot{{V}}\\cdot0.001\\,\\text{m}^{3}$. At normal atmospheric pressure one mole of gas takes up about $24\\,\\text{L}$, so the amount of substance is of the order of the volume divided by $24\\,\\text{L}$ and multiplied by the pressure relative to atmospheric pressure."
+    "**Reasonableness.** Check: $nRT={{a}}\\,\\text{mol}\\cdot{{R}}\\,\\text{J}/(\\text{mol}\\cdot\\text{K})\\cdot{{T}}\\,\\text{K}\\approx{{p}}\\cdot1000\\,\\text{Pa}\\cdot{{V}}\\cdot0.001\\,\\text{m}^{3}$. For comparison, one mole of gas takes up about $24\\,\\text{L}$ at atmospheric pressure ($101\\,\\text{kPa}$), so the amount of substance is about $\\dfrac{ {{V}}\\,\\text{L} }{24\\,\\text{L/mol}}\\cdot\\dfrac{ {{p}}\\,\\text{kPa} }{101\\,\\text{kPa}}$."
    ]
   }
  },

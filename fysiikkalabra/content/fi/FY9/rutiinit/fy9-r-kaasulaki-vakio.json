@@ -6,7 +6,7 @@
    "tilanne": {
     "ilmapallo": "Ilmapallo tuodaan kylmästä lämpimään. Sen tilavuus on aluksi $ {{va}}\\,\\text{L}$ ja lämpötila $ {{ta}}\\,\\text{K}$. Lämpimässä ilman lämpötila on $ {{tb}}\\,\\text{K}$. Paine pysyy vakiona ja ilmamäärä ennallaan.",
     "manta": "Sylinterissä on kaasua, jonka tilavuus on $ {{va}}\\,\\text{L}$ ja lämpötila $ {{ta}}\\,\\text{K}$. Kaasua lämmitetään männän liikkuessa vapaasti, kunnes lämpötila on $ {{tb}}\\,\\text{K}$. Paine pysyy vakiona.",
-    "ruisku": "Suljetussa ruiskussa on ilmaa, jonka tilavuus on $ {{va}}\\,\\text{L}$ ja lämpötila $ {{ta}}\\,\\text{K}$. Ruisku lämmitetään lämpötilaan $ {{tb}}\\,\\text{K}$ männän liikkuessa vapaasti. Paine pysyy vakiona."
+    "astia": "Joustavan kannen sulkemassa astiassa on ilmaa, jonka tilavuus on $ {{va}}\\,\\text{L}$ ja lämpötila $ {{ta}}\\,\\text{K}$. Astia lämmitetään lämpötilaan $ {{tb}}\\,\\text{K}$ kannen liikkuessa vapaasti. Paine pysyy vakiona."
    },
    "kysymys": "Laske kaasun tilavuus lämmityksen jälkeen yksikössä $\\text{L}$.",
    "ratkaisu": [
@@ -39,7 +39,7 @@
   "kl-isokoori-p": {
    "tilanne": {
     "pullo": "Jäykässä kaasupullossa on kaasua, jonka paine on $ {{pa}}\\,\\text{kPa}$ ja lämpötila $ {{ta}}\\,\\text{K}$. Pullo lämpenee lämpötilaan $ {{tb}}\\,\\text{K}$. Pullon tilavuus ja kaasun määrä pysyvät ennallaan.",
-    "rengas": "Auton renkaassa on ilmaa, jonka paine on $ {{pa}}\\,\\text{kPa}$ ja lämpötila $ {{ta}}\\,\\text{K}$. Ajossa ilma lämpenee lämpötilaan $ {{tb}}\\,\\text{K}$. Renkaan tilavuuden oletetaan pysyvän vakiona.",
+    "rengas": "Auton renkaassa on ilmaa, jonka kokonaispaine (ilmanpaine mukaan lukien) on $ {{pa}}\\,\\text{kPa}$ ja lämpötila $ {{ta}}\\,\\text{K}$. Ajossa ilma lämpenee lämpötilaan $ {{tb}}\\,\\text{K}$. Renkaan tilavuuden oletetaan pysyvän vakiona.",
     "astia": "Suljetussa jäykässä astiassa on kaasua, jonka paine on $ {{pa}}\\,\\text{kPa}$ ja lämpötila $ {{ta}}\\,\\text{K}$. Astiaa kuumennetaan, kunnes kaasun lämpötila on $ {{tb}}\\,\\text{K}$. Tilavuus ja kaasun määrä pysyvät ennallaan."
    },
    "kysymys": "Laske kaasun paine lämpenemisen jälkeen yksikössä $\\text{kPa}$.",
@@ -56,7 +56,7 @@
   "kl-isoterminen-p": {
    "tilanne": {
     "pumppu": "Polkupyöräpumpun sylinterissä on ilmaa, jonka paine on $ {{pa}}\\,\\text{kPa}$ ja tilavuus $ {{va}}\\,\\text{L}$. Mäntää painetaan niin hitaasti, että lämpötila pysyy vakiona, kunnes tilavuus on $ {{vb}}\\,\\text{L}$.",
-    "ruisku": "Suljetussa ruiskussa on ilmaa, jonka paine on $ {{pa}}\\,\\text{kPa}$ ja tilavuus $ {{va}}\\,\\text{L}$. Mäntää painetaan hitaasti lämpötilan pysyessä vakiona, kunnes tilavuus on $ {{vb}}\\,\\text{L}$.",
+    "astia": "Männällä suljetussa astiassa on ilmaa, jonka paine on $ {{pa}}\\,\\text{kPa}$ ja tilavuus $ {{va}}\\,\\text{L}$. Mäntää painetaan hitaasti lämpötilan pysyessä vakiona, kunnes tilavuus on $ {{vb}}\\,\\text{L}$.",
     "manta": "Sylinterissä oleva kaasu, jonka paine on $ {{pa}}\\,\\text{kPa}$ ja tilavuus $ {{va}}\\,\\text{L}$, laajenee hitaasti lämpötilan pysyessä vakiona tilavuuteen $ {{vb}}\\,\\text{L}$."
    },
    "kysymys": "Laske kaasun paine lopussa yksikössä $\\text{kPa}$.",
@@ -64,7 +64,7 @@
     "**Annettu ja kysytty.** Annettu: $p_1={{pa}}\\,\\text{kPa}$, $V_1={{va}}\\,\\text{L}$, $V_2={{vb}}\\,\\text{L}$. Kysytty: paine $p_2$ yksikössä $\\text{kPa}$.",
     "**Periaate.** Suljetun kaasumäärän suure $\\dfrac{pV}{T}$ pysyy vakiona. Kun lämpötila pysyy vakiona, $pV$ on vakio.",
     "**Kaava.** $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$; kun $T_1=T_2$, saadaan $p_1V_1=p_2V_2$, josta $p_2=p_1\\dfrac{V_1}{V_2}$.",
-    "**Muunnokset.** Ei tarvita: lämpötilat ovat jo kelvineinä, ja suhteessa samat yksiköt supistuvat.",
+    "**Muunnokset.** Ei tarvita: paineet ovat samassa yksikössä ja tilavuudet samassa yksikössä, joten ne supistuvat suhteessa. Lämpötilaa ei tarvita, koska se pysyy vakiona.",
     "**Sijoitus.** $p_2={{pa}}\\,\\text{kPa}\\cdot\\dfrac{ {{va}}\\,\\text{L} }{ {{vb}}\\,\\text{L} }$",
     "**Vastaus.** $p_2={{a}}\\,\\text{kPa}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Tarkistus: $p_2V_2={{a}}\\,\\text{kPa}\\cdot{{vb}}\\,\\text{L}\\approx{{pa}}\\,\\text{kPa}\\cdot{{va}}\\,\\text{L}$. Kun tilavuus pienenee, paineen pitää kasvaa, ja kun tilavuus kasvaa, paineen pitää pienentyä."

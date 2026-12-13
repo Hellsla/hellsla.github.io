@@ -4,7 +4,7 @@
  "variantit": {
   "hp-kpa": {
    "tilanne": {
-    "bensiini": "Bensiinitankissa on bensiiniä, jonka tiheys on $ {{rho}}\\,\\text{kg/m}^{3}$. Neste on tankin pohjalla syvyydellä $ {{h}}\\,\\text{m}$ pinnasta. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
+    "bensiini": "Bensiinitankissa on bensiiniä, jonka tiheys on $ {{rho}}\\,\\text{kg/m}^{3}$. Tankin pohja on syvyydellä $ {{h}}\\,\\text{m}$ bensiinin pinnasta. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
     "oljy": "Varastosäiliössä on öljyä, jonka tiheys on $ {{rho}}\\,\\text{kg/m}^{3}$. Öljyn syvyys säiliössä on $ {{h}}\\,\\text{m}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
     "kasvioljy": "Pullossa on ruokaöljyä, jonka tiheys on $ {{rho}}\\,\\text{kg/m}^{3}$. Öljypatsaan korkeus on $ {{h}}\\,\\text{m}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$."
    },
@@ -16,7 +16,7 @@
     "**Muunnokset.** Tiheys, putoamiskiihtyvyys ja syvyys ovat SI-yksiköissä, joten paine tulee pascaleina. Kilopascaleiksi: $1\\,\\text{kPa}=1000\\,\\text{Pa}$.",
     "**Laskeminen.** $p={{rho}}\\,\\text{kg/m}^{3}\\cdot{{g}}\\,\\text{m/s}^{2}\\cdot{{h}}\\,\\text{m}$ pascaleina; kilopascaleina tulos on tämän tuhannesosa.",
     "**Vastaus.** $p={{a}}\\,\\text{kPa}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?** Tarkistus: $p/(\\rho g)={{a}}\\cdot1000\\,\\text{Pa}/({{rho}}\\,\\text{kg/m}^{3}\\cdot{{g}}\\,\\text{m/s}^{2})\\approx{{h}}\\,\\text{m}$. Paine on pieni verrattuna ilmanpaineeseen, noin $101\\,\\text{kPa}$, koska syvyys on pieni."
+    "**Onko järkevä?** Tarkistus: $p/(\\rho g)={{a}}\\cdot1000\\,\\text{Pa}/({{rho}}\\,\\text{kg/m}^{3}\\cdot{{g}}\\,\\text{m/s}^{2})\\approx{{h}}\\,\\text{m}$. Paine on pienempi kuin ilmanpaine ($101\\,\\text{kPa}$), koska syvyys on vain joitakin metrejä."
    ]
   },
   "hp-vesi": {
@@ -39,7 +39,7 @@
   "hp-syvyys": {
    "tilanne": {
     "sukeltaja": "Sukeltaja mittaa järvessä veden aiheuttamaksi paineeksi $ {{p}}\\,\\text{kPa}$. Veden tiheys on $ {{rho}}\\,\\text{g/cm}^{3}$ ja putoamiskiihtyvyys $g={{g}}\\,\\text{m/s}^{2}$.",
-    "torni": "Vesitornin vesisäiliön pinnasta alas mitattuna vesi aiheuttaa putkessa paineen $ {{p}}\\,\\text{kPa}$. Veden tiheys on $ {{rho}}\\,\\text{g/cm}^{3}$ ja putoamiskiihtyvyys $g={{g}}\\,\\text{m/s}^{2}$.",
+    "torni": "Vesitornin putki on syvyydellä, jonka mittaus alkaa säiliön vedenpinnasta. Vesi aiheuttaa putkessa paineen $ {{p}}\\,\\text{kPa}$. Veden tiheys on $ {{rho}}\\,\\text{g/cm}^{3}$ ja putoamiskiihtyvyys $g={{g}}\\,\\text{m/s}^{2}$.",
     "sukellusvene": "Sukellusveneen ulkopuolella meriveden aiheuttama paine on $ {{p}}\\,\\text{kPa}$. Meriveden tiheys on $ {{rho}}\\,\\text{g/cm}^{3}$ ja putoamiskiihtyvyys $g={{g}}\\,\\text{m/s}^{2}$."
    },
    "kysymys": "Laske syvyys veden pinnasta yksikössä $\\text{m}$.",

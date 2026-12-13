@@ -16,7 +16,7 @@
     "**Conversions.** The density, the gravitational acceleration and the depth are in SI units, so the pressure comes out in pascals. To kilopascals: $1\\,\\text{kPa}=1000\\,\\text{Pa}$.",
     "**Substitution.** $p={{rho}}\\,\\text{kg/m}^{3}\\cdot{{g}}\\,\\text{m/s}^{2}\\cdot{{h}}\\,\\text{m}$ in pascals; in kilopascals the result is a thousandth of this.",
     "**Answer.** $p={{a}}\\,\\text{kPa}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: $p/(\\rho g)={{a}}\\cdot1000\\,\\text{Pa}/({{rho}}\\,\\text{kg/m}^{3}\\cdot{{g}}\\,\\text{m/s}^{2})\\approx{{h}}\\,\\text{m}$. The pressure is small compared with atmospheric pressure, about $101\\,\\text{kPa}$, because the depth is small."
+    "**Reasonableness.** Check: $p/(\\rho g)={{a}}\\cdot1000\\,\\text{Pa}/({{rho}}\\,\\text{kg/m}^{3}\\cdot{{g}}\\,\\text{m/s}^{2})\\approx{{h}}\\,\\text{m}$. The pressure is smaller than atmospheric pressure ($101\\,\\text{kPa}$) because the depth is only a few metres."
    ]
   },
   "hp-vesi": {
@@ -39,7 +39,7 @@
   "hp-syvyys": {
    "tilanne": {
     "sukeltaja": "A diver measures the pressure caused by the water in a lake as $ {{p}}\\,\\text{kPa}$. The density of the water is $ {{rho}}\\,\\text{g/cm}^{3}$ and the gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$.",
-    "torni": "Measured down from the surface of the water in a water tower, the water causes a pressure of $ {{p}}\\,\\text{kPa}$ in a pipe. The density of the water is $ {{rho}}\\,\\text{g/cm}^{3}$ and the gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$.",
+    "torni": "A pipe is at a depth that is measured from the surface of the water in a water tower. The water causes a pressure of $ {{p}}\\,\\text{kPa}$ in the pipe. The density of the water is $ {{rho}}\\,\\text{g/cm}^{3}$ and the gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$.",
     "sukellusvene": "Outside a submarine the pressure caused by the sea water is $ {{p}}\\,\\text{kPa}$. The density of the sea water is $ {{rho}}\\,\\text{g/cm}^{3}$ and the gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$."
    },
    "kysymys": "Calculate the depth below the surface of the water in $\\text{m}$.",

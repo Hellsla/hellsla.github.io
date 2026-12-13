@@ -22,7 +22,7 @@
   "paine-pa": {
    "tilanne": {
     "kirja": "Kirja lepää pöydällä. Pöytä kantaa kirjaa voimalla $ {{F}}\\,\\text{N}$, ja kirjan alapinnan pinta-ala on $ {{A}}\\,\\text{m}^{2}$.",
-    "patja": "Henkilö makaa ilmapatjalla. Patja tukee häntä voimalla $ {{F}}\\,\\text{N}$, ja kosketuspinnan pinta-ala on $ {{A}}\\,\\text{m}^{2}$.",
+    "patja": "Henkilö makaa ilmapatjalla, joka on lattialla. Lattia tukee patjaa voimalla $ {{F}}\\,\\text{N}$, ja patjan pohjan pinta-ala on $ {{A}}\\,\\text{m}^{2}$.",
     "laatikko": "Laatikko on lattialla. Laatikko painaa lattiaa voimalla $ {{F}}\\,\\text{N}$, ja sen pohjan pinta-ala on $ {{A}}\\,\\text{m}^{2}$."
    },
    "kysymys": "Laske paine yksikössä $\\text{Pa}$.",
@@ -38,7 +38,7 @@
   },
   "paine-voima": {
    "tilanne": {
-    "rengas": "Autonrenkaan sisällä paine on $ {{p}}\\,\\text{kPa}$. Paine vaikuttaa pinta-alaltaan $ {{A}}\\,\\text{cm}^{2}$ olevaan renkaan sisäpintaan.",
+    "rengas": "Autonrenkaan sisällä paine on $ {{p}}\\,\\text{kPa}$. Paine vaikuttaa renkaan sisäpinnan osaan, jonka pinta-ala on $ {{A}}\\,\\text{cm}^{2}$.",
     "manta": "Kaasun paine on $ {{p}}\\,\\text{kPa}$ ja se vaikuttaa pumpun mäntään. Männän pinta-ala on $ {{A}}\\,\\text{cm}^{2}$.",
     "imukuppi": "Imukupin ja seinän välissä on alipaine, joten ulkoilma painaa kuppia paine-eron $ {{p}}\\,\\text{kPa}$ verran. Kupin pinta-ala on $ {{A}}\\,\\text{cm}^{2}$."
    },
@@ -59,7 +59,7 @@
   "paine-kpa-tulo": "Voiman ja pinta-alan tulo ei ole paine. Paine on voima jaettuna pinta-alalla: $p=F/A$.",
   "paine-kpa-neliokerroin": "Neliösenttimetri ei ole $0{,}01\\,\\text{m}^{2}$. Pinta-alan muunnoskerroin on neliö: $1\\,\\text{cm}^{2}=(0{,}01\\,\\text{m})^{2}=0{,}0001\\,\\text{m}^{2}$.",
   "paine-pa-kaanteinen": "Tulos on paineen käänteisluku. Paine on voima jaettuna pinta-alalla, ei pinta-ala jaettuna voimalla: $p=F/A$.",
-  "paine-voima-ei-muunnoksia": "Tulos on kymmenkertainen. Muunna ensin paine pascaleiksi ($1\\,\\text{kPa}=1000\\,\\text{Pa}$) ja pinta-ala neliömetreiksi ($1\\,\\text{cm}^{2}=0{,}0001\\,\\text{m}^{2}$); tulon kerroin on yhteensä $0{,}1$.",
+  "paine-voima-ei-muunnoksia": "Tulos on yksikössä $\\text{kPa}\\cdot\\text{cm}^{2}$, ei newtoneina. Muunna paine pascaleiksi ($1\\,\\text{kPa}=1000\\,\\text{Pa}$) ja pinta-ala neliömetreiksi ($1\\,\\text{cm}^{2}=0{,}0001\\,\\text{m}^{2}$).",
   "paine-voima-neliokerroin": "Neliösenttimetri ei ole $0{,}01\\,\\text{m}^{2}$. Pinta-alan muunnoskerroin on neliö: $1\\,\\text{cm}^{2}=(0{,}01\\,\\text{m})^{2}=0{,}0001\\,\\text{m}^{2}$.",
   "paine-voima-jako": "Voima saadaan kertomalla paine pinta-alalla, ei jakamalla: $F=pA$."
  }

@@ -22,7 +22,7 @@
   "paine-pa": {
    "tilanne": {
     "kirja": "A book rests on a table. The table supports the book with a force of $ {{F}}\\,\\text{N}$, and the bottom of the book has an area of $ {{A}}\\,\\text{m}^{2}$.",
-    "patja": "A person lies on an air mattress. The mattress supports them with a force of $ {{F}}\\,\\text{N}$, and the contact area is $ {{A}}\\,\\text{m}^{2}$.",
+    "patja": "A person lies on an air mattress that is on the floor. The floor supports the mattress with a force of $ {{F}}\\,\\text{N}$, and the area of the bottom of the mattress is $ {{A}}\\,\\text{m}^{2}$.",
     "laatikko": "A box is on the floor. The box presses on the floor with a force of $ {{F}}\\,\\text{N}$, and the area of its base is $ {{A}}\\,\\text{m}^{2}$."
    },
    "kysymys": "Calculate the pressure in $\\text{Pa}$.",
@@ -38,7 +38,7 @@
   },
   "paine-voima": {
    "tilanne": {
-    "rengas": "The pressure inside a car tyre is $ {{p}}\\,\\text{kPa}$. It acts on an inner surface of the tyre with an area of $ {{A}}\\,\\text{cm}^{2}$.",
+    "rengas": "The pressure inside a car tyre is $ {{p}}\\,\\text{kPa}$. It acts on a part of the inner surface of the tyre with an area of $ {{A}}\\,\\text{cm}^{2}$.",
     "manta": "The pressure of a gas is $ {{p}}\\,\\text{kPa}$ and it acts on the piston of a pump. The area of the piston is $ {{A}}\\,\\text{cm}^{2}$.",
     "imukuppi": "There is a partial vacuum between a suction cup and a wall, so the outside air presses on the cup by a pressure difference of $ {{p}}\\,\\text{kPa}$. The area of the cup is $ {{A}}\\,\\text{cm}^{2}$."
    },
@@ -59,7 +59,7 @@
   "paine-kpa-tulo": "The product of force and area is not pressure. Pressure is force divided by area: $p=F/A$.",
   "paine-kpa-neliokerroin": "A square centimetre is not $0.01\\,\\text{m}^{2}$. The area conversion factor is squared: $1\\,\\text{cm}^{2}=(0.01\\,\\text{m})^{2}=0.0001\\,\\text{m}^{2}$.",
   "paine-pa-kaanteinen": "The result is the inverse of the pressure. Pressure is force divided by area, not area divided by force: $p=F/A$.",
-  "paine-voima-ei-muunnoksia": "The result is ten times too large. First convert the pressure to pascals ($1\\,\\text{kPa}=1000\\,\\text{Pa}$) and the area to square metres ($1\\,\\text{cm}^{2}=0.0001\\,\\text{m}^{2}$); together the factor is $0.1$.",
+  "paine-voima-ei-muunnoksia": "The result is in $\\text{kPa}\\cdot\\text{cm}^{2}$, not in newtons. Convert the pressure to pascals ($1\\,\\text{kPa}=1000\\,\\text{Pa}$) and the area to square metres ($1\\,\\text{cm}^{2}=0.0001\\,\\text{m}^{2}$).",
   "paine-voima-neliokerroin": "A square centimetre is not $0.01\\,\\text{m}^{2}$. The area conversion factor is squared: $1\\,\\text{cm}^{2}=(0.01\\,\\text{m})^{2}=0.0001\\,\\text{m}^{2}$.",
   "paine-voima-jako": "The force is found by multiplying the pressure by the area, not dividing: $F=pA$."
  }
