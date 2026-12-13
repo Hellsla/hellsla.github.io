@@ -37,6 +37,7 @@ ICONS = {
     "AHJO2": "idean hehkulamppu Ahjon alasimella (scripts/ahjo.py course_icon_svg)",
     "KILPAROBO": "robottikäsi Ahjon alasimella (the anvil's paths as in the Ahjo course icons, teacher 2026-11-12)",
     "TSC": "rocket and Moon arc above the Ahjo anvil (the anvil's paths as in the Ahjo course icons; teacher 2026-12-08: new icon with the Ahjo base; awaits approval, queue 71.1)",
+    "CSI": "suurennuslasi, jonka linssissä on asteikko ja todistemerkki (Kiviruukki CSI, teacher 2026-12-13: \"tee ikoni etusivulle\")",
     "DRONELABRA": "drone Ahjon alasimen yllä (the anvil's paths as in the Ahjo course icons)",
 }
 
