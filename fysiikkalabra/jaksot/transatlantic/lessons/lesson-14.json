@@ -139,6 +139,30 @@
    ]
   },
   {
+   "type": "ohjelinkit",
+   "id": "inspiration",
+   "title": "Watch for inspiration",
+   "lead": "Optional. Three videos that ask “What if?” about space. Before you use an idea in your story, label it with the five labels.",
+   "guides": [
+    {
+     "title": "How to Build a Dyson Sphere – The Ultimate Megastructure (Kurzgesagt – In a Nutshell)",
+     "url": "https://www.youtube.com/watch?v=pP44EPBMb8A",
+     "text": "A far-future idea built on real physics about energy and stars: which label would you give it?"
+    },
+    {
+     "title": "Building a Marsbase is a Horrible Idea: Let’s do it! (Kurzgesagt – In a Nutshell)",
+     "url": "https://www.youtube.com/watch?v=uqKGREZs6-w",
+     "text": "A story setting that is close to 2040: what problems would people on Mars have to solve?"
+    },
+    {
+     "title": "How to Move the Sun: Stellar Engines (Kurzgesagt – In a Nutshell)",
+     "url": "https://www.youtube.com/watch?v=v3y8AIEX_dU",
+     "text": "Another idea that no law forbids but nobody knows how to build: a good example of speculation."
+    }
+   ],
+   "note": "The videos are made by Kurzgesagt – In a Nutshell and open on YouTube in a new tab. They are not part of the course content: check any number you use in your story against a source."
+  },
+  {
    "type": "teksti",
    "id": "labels",
    "title": "How believable is your idea?",
@@ -763,6 +787,7 @@
    "blocks": [
     "vocabulary",
     "why",
+    "inspiration",
     "labels",
     "fig-labels",
     "label-examples",
