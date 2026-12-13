@@ -1,15 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 078af3bd35e90d33
+CONTENT-HASH: 714294d8ed502d9e
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- [Minor] Ennusta figure options are qualitative sketches; the axes carry symbols and ticks only where the task needs them, which is consistent within the stage.
 
 ## Checked
-- Delta: only inquiry.json changed, one pending text in prediction 2 ("Teoriatiivistelmän kohdan" -> "Teorian kohdan"). Opened stage-ennusta-390-1 and -2: the prediction cards, closed "Lisää ennusteita" box and answer buttons render cleanly, no clipping or overflow. The pending line appears only after an answer, so the layout cannot be affected by one shorter word.
-- The new wording matches the stage name "Teoria" and the heading "Maailmankaikkeus laajenee" exists in the theory. Natural Finnish, case ending correct, no figures, numbers or units touched. Hash re-run at the end unchanged.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+- batch delta review: opened the four Ennusta option figures (fig-2..5, 390 px montage) and, for fy8-16, the stage-ennusta-390 capture: axes with LaTeX labels, no clipping, options distinguishable, figure sits under its option text.
