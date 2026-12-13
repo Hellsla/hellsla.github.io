@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 4bf9e1a78eb3d0cb
+CONTENT-HASH: 56337aaf03026271
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] paine-voima/rengas (fi, en, fi-easy) — "pinta-alaltaan 10–20 cm² olevaan renkaan sisäpintaan" is a little odd, because the inner surface of a tyre is far larger. Write "renkaan sisäpinnan osaan, jonka pinta-ala on ...".
+- [Minor] Round 1 polish items remain optional; none blocks.
 
 ## Checked
-- Template, fi/en/fi-easy texts and packet summary. Script check: placeholders and LaTeX identical across languages; decimal comma in fi and fi-easy, point in en; every number with its unit in LaTeX and a thin space; no plain-text numbers with units; no ×.
-- Error values against the formula by hand (ei-muunnoksia 1/10, neliokerroin 1/100, voima ×10 or ×100 correct); feedback matches each and does not give the answer; seven steps in the same order in all three languages; fi-easy cut like fi.
+- Round 2 delta: packet regenerated; earlier Blocking items verified fixed in fi, en and fi-easy (hydrostaattinen: tank bottom depth wording; tilanyhtalo: syringe context replaced and "ainemäärän" corrected; kaasulaki-vakio: balloon ratio 1.08-1.2, syringe contexts replaced by pumppu/astia, conversion step reworded). Changed ranges give realistic contexts; no new defects found in the changed text.
