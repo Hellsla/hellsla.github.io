@@ -3333,7 +3333,7 @@
     "donut_title": "Exam tasks by topic",
     "donut_n": "tasks",
     "donut_src": "Source: physics matriculation exams K2019–S2026, each task by its main module.",
-    "donut_note": "Preliminary classification, not an official YTL statistic.",
+    "donut_note": "Preliminary classification",
     "donut_alt": "The {{n}} exam tasks by topic, share per module",
     "path_len": "Length",
     "path_14": "14 days",
