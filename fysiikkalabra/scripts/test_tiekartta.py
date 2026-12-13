@@ -64,7 +64,7 @@ check("E10 % and ~ in generated text", codes(t.check_generated_text("a 50 % valm
 f = q("5.1 Varattu: claude/a\n5.2 TEHTY Varattu: claude/b\n5.3 Varattu: claude/d\n")
 check("E14 merged branch without TEHTY is a note, not a failure", codes(f) == ["E14"] and not f[0].fatal)
 f = q("x\n" * 201)
-check("E16 queue over 200 lines is a note, 200 is not", codes(f) == ["E16"] and not f[0].fatal and q("x\n" * 200) == [])
+check("E16 queue of 200 lines is a note, 199 is not", codes(f) == ["E16"] and not f[0].fatal and q("x\n" * 199) == [])
 
 # the day log: E5, E6, E9
 LOG = "### 2026-12-05 (1)\n- 10.53 #1000 a\n### 2026-12-07 (1)\n- 00.30 #1001 b\n"
@@ -104,4 +104,10 @@ with tempfile.TemporaryDirectory() as tmp:
     check("main --pulls exits 0 when only notes remain", t.main(["check", "--pulls", str(pj)]) == 0)
     check("run_check with a clean queue has only the log note", [x.fatal for x in t.run_check(PULLS, d)] == [False])
 
+check("E10 Arvio needs an estimator, not only a date", codes(q("5.1 Arvio: 2026-12-12 (2026-12-08)\n")) == ["E10"])
+with tempfile.TemporaryDirectory() as tmp2:
+    (pathlib.Path(tmp2) / "tyojono.md").write_text("5.1 Varattu: b\n", encoding="utf-8")
+    check("E14 branch: an open PR wins over an older closed PR of the same branch", codes(t.run_check([pr(1, "closed", ref="b"), pr(2, "open", ref="b")], pathlib.Path(tmp2))) == ["E5"])
+f = t.check_log("### 2026-12-05 (1)\n#### sub\n- 10.53 #1000, #1001 a\n", LP)
+check("log: a sub-heading keeps the day, a row may list several PRs", "E5" in codes(f) and not any("count" in x.text for x in f))
 sys.exit(1 if fails else 0)

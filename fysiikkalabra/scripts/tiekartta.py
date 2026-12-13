@@ -20,7 +20,7 @@ Rules (numbers of the plan §5):
   E9  a log row's time is merged_at in Europe/Helsinki and sits under that local day
   E10 an `Arvio:` has a date, an estimator and a date of making; no `%` or `~` in generated roadmap text
   E14 (note) a `Varattu` branch whose pull request is merged or closed, on a line without TEHTY
-  E16 (note) docs/tyojono.md over 200 lines
+  E16 (note) docs/tyojono.md of 200 lines or more
 Day log format (docs/tyojono-loki.md): `### YYYY-MM-DD (N)` and rows `- HH.MM #NNNN title`; a file with no such header
 skips E5, E6 and E9 (the note says so). E4 is the generated roadmap's (70.2)."""
 import argparse, datetime as dt, json, pathlib, re, subprocess, sys
@@ -93,9 +93,9 @@ def pr_claims(line: str):
 def check_queue(queue: str, loki: str, approvals: str, pulls: dict[int, dict], branches: dict[str, dict]) -> list[Finding]:
     f: list[Finding] = []
     lines = queue.splitlines()
-    if len(lines) > QUEUE_MAX_LINES:
-        f.append(Finding("E16", f"tyojono.md has {len(lines)} lines (limit {QUEUE_MAX_LINES})", False))
-    known_steps = set(re.findall(rf"^\s*(?:[-*]\s+)?(?:\*\*)?({STEP})\b", queue, re.M)) | set(re.findall(rf"(?<![\w.])({STEP})(?![\w.])", loki))
+    if len(lines) >= QUEUE_MAX_LINES:
+        f.append(Finding("E16", f"tyojono.md has {len(lines)} lines (must stay under {QUEUE_MAX_LINES})", False))
+    known_steps = set(re.findall(rf"^\s*(?:[-*]\s+|#+\s+|\|\s*)?(?:\*\*)?({STEP})\b", queue, re.M)) | set(re.findall(rf"(?<![\w.])({STEP})(?![\w.])", loki))
     b_rows = set(re.findall(r"^\|\s*(\d+)\s*\|", approvals, re.M))
     seen_ids, seen_branches = {}, {}
     for n, line in enumerate(lines, 1):
@@ -113,9 +113,10 @@ def check_queue(queue: str, loki: str, approvals: str, pulls: dict[int, dict], b
                 f.append(Finding("E2", f"{where}: #{num} is called open but is merged"))
             elif claim == "open" and st == "closed":
                 f.append(Finding("E3", f"{where}: #{num} is called open but was closed without merging"))
-        for m in re.finditer(rf"(?:vasta|Edellyttää|edellyttää)\s+(?:kohdan\s+)?({STEP})", line):
-            if m.group(1) not in known_steps:
-                f.append(Finding("E7", f"{where}: dependency {m.group(1)} is not a step anywhere"))
+        for m in re.finditer(rf"(?:vasta|Edellyttää|edellyttää)\s+(?:kohdan\s+)?({STEP}(?:\s*(?:,|ja|–|-)\s*{STEP})*)", line):
+            for dep in re.findall(STEP, m.group(1)):
+                if dep not in known_steps:
+                    f.append(Finding("E7", f"{where}: dependency {dep} is not a step anywhere"))
         for m in re.finditer(r"\bB\s+(\d{2,4})\b", line):
             if b_rows and m.group(1) not in b_rows:
                 f.append(Finding("E7", f"{where}: B {m.group(1)} has no row in hyvaksynnat.md"))
@@ -134,7 +135,7 @@ def check_queue(queue: str, loki: str, approvals: str, pulls: dict[int, dict], b
             p = branches.get(br)
             if p and pr_state(p) in ("merged", "closed") and not DONE_WORDS.search(line):
                 f.append(Finding("E14", f"{where}: Varattu {br}, but #{p['number']} is {pr_state(p)} and the line has no TEHTY", False))
-        if re.search(r"\bArvio:", line) and not re.search(r"Arvio:\s*\d{4}-\d{2}-\d{2}\s*\([^)]*\d{4}-\d{2}-\d{2}\)", line):
+        if re.search(r"\bArvio:", line) and not re.search(r"Arvio:\s*\d{4}-\d{2}-\d{2}\s*\([^)\d]*[^)\d\s][^)\d]*\d{4}-\d{2}-\d{2}\)", line):
             f.append(Finding("E10", f"{where}: Arvio needs `Arvio: YYYY-MM-DD (arvioija YYYY-MM-DD)`"))
     return f
 
@@ -159,10 +160,11 @@ def parse_log(loki: str):
             cur = (n, h.group(1), int(h.group(2)), [])
             days.append(cur)
             continue
-        r = re.match(r"\s*[-*]\s+(\d{1,2})[.:](\d{2})\s+#(\d+)\b", line)
+        r = re.match(r"\s*[-*]\s+(\d{1,2})[.:](\d{2})\s+((?:#\d+[,\s]*)+)", line)
         if r and cur:
-            cur[3].append((n, f"{int(r.group(1)):02d}.{r.group(2)}", int(r.group(3))))
-        elif line.startswith("#"):
+            for num in re.findall(r"#(\d+)", r.group(3)):
+                cur[3].append((n, f"{int(r.group(1)):02d}.{r.group(2)}", int(num)))
+        elif re.match(r"#{1,3}\s", line):
             cur = None
     return days
 
@@ -185,7 +187,8 @@ def check_log(loki: str, pulls: dict[int, dict], exceptions=frozenset()) -> list
     if not days:
         return [Finding("E5", "tyojono-loki.md has no `### YYYY-MM-DD (N)` day headers: E5, E6 and E9 skipped", False)]
     f: list[Finding] = []
-    merged = {n: helsinki(p["merged_at"]) for n, p in pulls.items() if p.get("merged_at")}
+    merged = {n: helsinki(p["merged_at"]) for n, p in pulls.items()
+              if p.get("merged_at") and p.get("base", {}).get("ref", "main") == "main"}
     by_day: dict[str, set[int]] = {}
     for num, t in merged.items():
         by_day.setdefault(t.date().isoformat(), set()).add(num)
@@ -205,7 +208,7 @@ def check_log(loki: str, pulls: dict[int, dict], exceptions=frozenset()) -> list
                     f.append(Finding("E9", f"tyojono-loki.md:{rn}: #{num} merged {t:%Y-%m-%d %H.%M} Helsinki, listed under {day}"))
                 elif hhmm != want and ("E9", num) not in exceptions:
                     f.append(Finding("E9", f"tyojono-loki.md:{rn}: #{num} time {hhmm}, merged_at in Helsinki is {want}"))
-            elif pulls:
+            elif pulls and ("E6", num) not in exceptions:
                 f.append(Finding("E6", f"tyojono-loki.md:{rn}: #{num} is not a merged pull request"))
     start = min(d[1] for d in days)
     for num, t in sorted(merged.items()):
@@ -225,7 +228,11 @@ def check_log(loki: str, pulls: dict[int, dict], exceptions=frozenset()) -> list
 def run_check(pulls_list: list[dict], docs: "pathlib.Path | None" = None) -> list[Finding]:
     docs = docs or DOCS
     pulls = {p["number"]: p for p in pulls_list}
-    branches = {p["head"]["ref"]: p for p in pulls_list if p.get("head", {}).get("ref")}
+    branches = {}   # a branch with several pull requests: an open one wins, else the newest number
+    for p in sorted(pulls_list, key=lambda x: x["number"]):
+        r = p.get("head", {}).get("ref")
+        if r and not (r in branches and pr_state(branches[r]) in ("open", "draft") and pr_state(p) in ("closed", "merged")):
+            branches[r] = p
     queue, loki, appr = read(docs / "tyojono.md"), read(docs / "tyojono-loki.md"), read(docs / "hyvaksynnat.md")
     exc = parse_exceptions(read(docs / "tiekartta-poikkeukset.tsv"))
     out = check_queue(queue, loki, appr, pulls, branches) + check_log(loki, pulls, exc)
