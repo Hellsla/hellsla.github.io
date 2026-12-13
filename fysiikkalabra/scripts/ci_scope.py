@@ -84,7 +84,7 @@ only adds keys to a file the base had. They are not "shared": the pages the two 
 so a change that did alter a page (a new key a template reads) still tests that page. Anything else in a file of that kind, a modified tyokalut/
 file, a changed or removed key, a test that opens a browser: shared as before.
 The site/ rows are sound because they come from rendering both commits: every page whose HTML a change alters differs
-between the two renders (checks-3 fails if the build is not deterministic).
+between the two renders (checks-15 fails if the build is not deterministic).
 """
 import json, re, subprocess, sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
