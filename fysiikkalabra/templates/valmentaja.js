@@ -623,7 +623,7 @@
     const draw = () => {
       const lad = ladder(d.log, index, ladderUnit), rows = [];
       for (const x of lad.tiers) {
-        const li = el('li', 'coach-rung' + (x.tier === lad.cur ? ' cur' : '')), h = el('h4', '', T['tier_' + x.tier]);
+        const li = el('li', 'coach-rung' + (x.tier === lad.cur ? ' cur' : '')), h = el('h3', '', T['tier_' + x.tier]);
         const dots = el('span', 'coach-dots'); dots.setAttribute('aria-hidden', 'true');
         for (let i = 0; i < RUNG; i++) dots.append(el('b', i < x.dots ? 'f' : ''));
         const txt = fmt(T.right_n, { n: x.dots, m: RUNG }), cnt = el('span', 'coach-rung-n', txt);
