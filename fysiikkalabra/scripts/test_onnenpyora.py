@@ -376,6 +376,8 @@ with sync_playwright() as pw:
         page.keyboard.press("Escape")
         check(not page.evaluate("document.getElementById('wheel').classList.contains('wheel-big')"), f"{tag}: Esc closes the large view")
         check(page.evaluate("document.activeElement.id") == "wheelBig", f"{tag}: focus returns to Näytä isona")
+        # exitFullscreen is asynchronous and its fullscreenchange closes a large view that is open by then: wait for it to settle
+        page.wait_for_function("!document.fullscreenElement")
         page.click("#wheelBig"); page.click("#wheelBigClose")
         check(not page.evaluate("document.getElementById('wheel').classList.contains('wheel-big')") and page.is_visible("#wheelQuestions"), f"{tag}: Sulje closes it, the settings are back")
         check(not errs, f"{tag}: no page errors: " + "; ".join(errs))

@@ -1,0 +1,69 @@
+{
+ "v": 1,
+ "nimi": "Painovoiman potentiaalienergia",
+ "variantit": {
+  "ep-kg-m": {
+   "tilanne": {
+    "kirja": "Kirja nostetaan hyllylle. Kirjan massa on ${{m}}\\,\\text{kg}$ ja hylly on korkeudella ${{h}}\\,\\text{m}$ lattiasta. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
+    "paketti": "Paketti nostetaan hyllylle. Paketin massa on ${{m}}\\,\\text{kg}$ ja hylly on korkeudella ${{h}}\\,\\text{m}$ lattiasta. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
+    "ampari": "Vesiämpäri nostetaan rakennustelineelle. Ämpärin ja veden yhteismassa on ${{m}}\\,\\text{kg}$ ja teline on korkeudella ${{h}}\\,\\text{m}$ maasta. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$."
+   },
+   "kysymys": "Laske painovoiman potentiaalienergia yksikössä $\\text{J}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$, $h={{h}}\\,\\text{m}$, $g={{g}}\\,\\text{m/s}^{2}$. Kysytty: potentiaalienergia $E_\\text{p}$ yksikössä $\\text{J}$.",
+    "**Periaate.** Painovoimakentässä kappaleella on potentiaalienergiaa, joka riippuu massasta, putoamiskiihtyvyydestä ja korkeudesta nollatason yläpuolella.",
+    "**Kaava.** $E_\\text{p}=mgh$",
+    "**Muunnokset.** Ei tarvita: massa on kilogrammoina ja korkeus metreinä.",
+    "**Laskeminen.** $E_\\text{p}={{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2}\\cdot{{h}}\\,\\text{m}$",
+    "**Vastaus.** $E_\\text{p}={{a}}\\,\\text{J}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $\\dfrac{E_\\text{p}}{mg}=\\dfrac{ {{a}}\\,\\text{J} }{ {{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2} }\\approx{{h}}\\,\\text{m}$."
+   ]
+  },
+  "ep-kj": {
+   "tilanne": {
+    "kiipeilija": "Kiipeilijä nousee kalliolla ylös. Kiipeilijän ja varusteiden massa on ${{m}}\\,\\text{kg}$ ja hän nousee ${{h}}\\,\\text{m}$ lähtöpaikastaan. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
+    "vesisailio": "Vesisäiliö on nostettu tukirakenteen päälle. Säiliön ja veden yhteismassa on ${{m}}\\,\\text{kg}$ ja säiliö on korkeudella ${{h}}\\,\\text{m}$ maasta. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
+    "vaeltaja": "Vaeltaja kävelee ylös tunturiin. Vaeltajan ja repun massa on ${{m}}\\,\\text{kg}$ ja hän nousee ${{h}}\\,\\text{m}$ lähtöpaikastaan. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$."
+   },
+   "kysymys": "Laske painovoiman potentiaalienergia yksikössä $\\text{kJ}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$, $h={{h}}\\,\\text{m}$, $g={{g}}\\,\\text{m/s}^{2}$. Kysytty: potentiaalienergia $E_\\text{p}$ yksikössä $\\text{kJ}$.",
+    "**Periaate.** Painovoimakentässä kappaleella on potentiaalienergiaa, joka riippuu massasta, putoamiskiihtyvyydestä ja korkeudesta nollatason yläpuolella.",
+    "**Kaava.** $E_\\text{p}=mgh$",
+    "**Muunnokset.** Massa on kilogrammoina ja korkeus metreinä, joten tulos tulee jouleina. Tulos muunnetaan kilojouleiksi: $1\\,\\text{kJ}=1000\\,\\text{J}$.",
+    "**Laskeminen.** $E_\\text{p}={{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2}\\cdot{{h}}\\,\\text{m}\\cdot\\dfrac{1\\,\\text{kJ}}{1000\\,\\text{J}}$",
+    "**Vastaus.** $E_\\text{p}={{a}}\\,\\text{kJ}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: kun korkeus kaksinkertaistuu, potentiaalienergia kaksinkertaistuu. Massa ${{m}}\\,\\text{kg}$ ja korkeus ${{h}}\\,\\text{m}$ antavat ${{a}}\\,\\text{kJ}$, mikä sopii noin ${{m}}\\,\\text{kg}$ massan nostamiseen ${{h}}\\,\\text{m}$."
+   ]
+  },
+  "ep-g-cm": {
+   "tilanne": {
+    "kirja": "Kirja on hyllyllä. Kirjan massa on ${{m}}\\,\\text{g}$ ja hylly on ${{h}}\\,\\text{cm}$ lattian yläpuolella. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
+    "muki": "Muki on keittiön kaapin hyllyllä. Mukin massa on ${{m}}\\,\\text{g}$ ja hylly on ${{h}}\\,\\text{cm}$ lattian yläpuolella. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
+    "omena": "Omena roikkuu puun oksassa. Omenan massa on ${{m}}\\,\\text{g}$ ja oksa on ${{h}}\\,\\text{cm}$ maan yläpuolella. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$."
+   },
+   "kysymys": "Laske painovoiman potentiaalienergia yksikössä $\\text{J}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{g}$, $h={{h}}\\,\\text{cm}$, $g={{g}}\\,\\text{m/s}^{2}$. Kysytty: potentiaalienergia $E_\\text{p}$ yksikössä $\\text{J}$.",
+    "**Periaate.** Painovoimakentässä kappaleella on potentiaalienergiaa, joka riippuu massasta, putoamiskiihtyvyydestä ja korkeudesta nollatason yläpuolella.",
+    "**Kaava.** $E_\\text{p}=mgh$",
+    "**Muunnokset.** Massa on grammoina ja korkeus senttimetreinä: $1\\,\\text{g}=0{,}001\\,\\text{kg}$ ja $1\\,\\text{cm}=0{,}01\\,\\text{m}$, joten $m={{m}}\\cdot0{,}001\\,\\text{kg}$ ja $h={{h}}\\cdot0{,}01\\,\\text{m}$.",
+    "**Laskeminen.** $\\begin{aligned}E_\\text{p}&={{m}}\\cdot0{,}001\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2}\\\\&\\cdot{{h}}\\cdot0{,}01\\,\\text{m}\\end{aligned}$",
+    "**Vastaus.** $E_\\text{p}={{a}}\\,\\text{J}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: kun massa on noin ${{m}}\\,\\text{g}$ ja korkeus noin ${{h}}\\,\\text{cm}$, painovoiman tekemä työ putoamisessa on ${{a}}\\,\\text{J}$. Pienen esineen energia on joulen kokoluokkaa."
+   ]
+  }
+ },
+ "virheet": {
+  "ep-kg-m-ilman-g": "Putoamiskiihtyvyys $g$ puuttuu laskusta. Potentiaalienergia on $E_\\text{p}=mgh$, ei $mh$.",
+  "ep-kg-m-h-nelio": "Korkeus ei ole neliössä. Potentiaalienergia on suoraan verrannollinen korkeuteen: $E_\\text{p}=mgh$.",
+  "ep-kg-m-ilman-massaa": "Massa puuttuu laskusta. Potentiaalienergia riippuu myös massasta: $E_\\text{p}=mgh$.",
+  "ep-kj-ilman-g": "Putoamiskiihtyvyys $g$ puuttuu laskusta. Potentiaalienergia on $E_\\text{p}=mgh$, ei $mh$.",
+  "ep-kj-h-nelio": "Korkeus ei ole neliössä. Potentiaalienergia on suoraan verrannollinen korkeuteen: $E_\\text{p}=mgh$.",
+  "ep-kj-ei-kj": "Tulos on joulina. Kun vastaus halutaan kilojouleina, jaa tuhannella: $1\\,\\text{kJ}=1000\\,\\text{J}$.",
+  "ep-g-cm-ei-muunnoksia": "Massa on vielä grammoina ja korkeus senttimetreinä. Muunna ne yksiköihin $\\text{kg}$ ja $\\text{m}$: $1\\,\\text{g}=0{,}001\\,\\text{kg}$ ja $1\\,\\text{cm}=0{,}01\\,\\text{m}$.",
+  "ep-g-cm-ei-cm": "Korkeus on vielä senttimetreinä. Muunna se metreiksi: $1\\,\\text{cm}=0{,}01\\,\\text{m}$.",
+  "ep-g-cm-ei-g": "Massa on vielä grammoina. Muunna se kilogrammoiksi: $1\\,\\text{g}=0{,}001\\,\\text{kg}$.",
+  "ep-g-cm-ilman-g": "Putoamiskiihtyvyys $g$ puuttuu laskusta. Potentiaalienergia on $E_\\text{p}=mgh$, ei $mh$."
+ }
+}
