@@ -269,7 +269,7 @@ with sync_playwright() as p:
     pg.evaluate(f"() => localStorage.setItem('{EKEY}', JSON.stringify({{ v: 1, exams: {{}} }}))")
     pg.evaluate(f"() => localStorage.setItem('{VKEY}', JSON.stringify({{ v: 1, log: [] }}))")
     pg.reload(); pg.wait_for_timeout(500)
-    pg.click(".coach-clear"); pg.wait_for_timeout(800)
+    pg.evaluate("location.hash = 'asetukset'"); pg.click(".coach-clear"); pg.wait_for_timeout(800)
     expect("Tyhjennä takes the exam mode's key away too", pg.evaluate(f"() => localStorage.getItem('{EKEY}')") is None)
     ctx.close()
     br.close()
