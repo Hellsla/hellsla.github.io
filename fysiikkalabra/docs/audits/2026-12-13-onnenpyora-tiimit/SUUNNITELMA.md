@@ -12,6 +12,8 @@ Opettajan toive 13.12.: "jos on ihmiset ja kysymykset tai tiimit ja kysymykset, 
 7. **Lopussa** yhteenveto: voittaja(t) (tasapeli sallittu, kaikki jaetun kärjen tiimit nimetään) ja pisteet, painike **Aloita alusta** (nollaa kierrokset ja pisteet, asetukset säilyvät).
 8. **Tietosuoja:** pisteet ja tiimien nimet vain muistissa (kuten 76.4); ei localStorage-tallennusta, ei verkkoa, ei oppilaiden henkilötietoja (tiiminimet ovat vapaata tekstiä, testissä keksityt). Vain tila (välilehti) tallentuu kuten ennen.
 
+9. **Vanhat tallenteet toimivat (opettajan vaatimus 13.12.):** uudet tila-, kierros- ja tiimikentät ovat vain lisääviä. Pyörän tallennettu asetusolio (`kiviruukki.wheel`: mode, max, off, remove, sound) ei saa uusia pakollisia kenttiä; tila `teams` hyväksytään vain, jos se on tunnettu arvo, ja puuttuva tai tuntematon kenttä saa oletuksen (numerot). Tiimien nimet, kierrokset ja pisteet eivät tallennu. Vanhat taulut (IndexedDB) ja asetukset latautuvat identtisinä; testi vanhasta tallenteesta ajetaan ennen ja jälkeen muutoksen (kuten 76.8:ssa).
+
 ## Mitä ei tehdä
 Ei erillistä pisteiden vientiä, ei kaksois-pisteitä eikä aikarajaa vastaukselle (voi ehdottaa myöhemmin). Ihmiset + kysymykset: kierrosmäärä ja pistetaulu nimeittäin (jo olemassa oleva ✓/✗-laskuri); erillistä tiimiryhmittelyä ei.
 
