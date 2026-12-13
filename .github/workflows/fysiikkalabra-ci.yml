@@ -514,6 +514,8 @@ jobs:
         run: python scripts/test_answer_check.py
       - name: general common-mistake recognition of a wrong number (templates/virhe.js, work queue 17c PR 1)
         run: python scripts/test_virhe.py
+      - name: misconception engine (scripts/virhe_saannot.py, templates/virhe.js flDiagnose; work queue 86.8): derived wrong answers, sufficient evidence, coverage report
+        run: python scripts/virhe_saannot.py check && python scripts/virhe_saannot.py report && python scripts/test_virhe_saannot.py
 
   checks-11:   # the inquiry framework's suite (test_inquiry.py builds the pilot page itself; no build step before it; work queue 83.2)
     needs: mode

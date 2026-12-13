@@ -26,6 +26,23 @@
     return null;
   };
 
+  // The misconception engine's browser half (work queue 86.8, B 409; the derivation is scripts/virhe_saannot.py, build time).
+  // window.flDiagnose(value, wrong, answer, tol, step) -> { id, need } | null. `wrong` is the page's data-wrong: [{id, v, n}], the
+  // numbers a known mistake would give, derived from the task's own answer expression. A diagnosis needs sufficient evidence:
+  // the value lies in the check's band of exactly one family (two families, or a value in none, is null: the general hint),
+  // and not near the answer itself. `need` is how many wrong attempts with the same id are needed before it is told (1 or 2).
+  // Pure: no page, no storage; never prints a number.
+  window.flDiagnose = (value, wrong, answer, tol, step) => {
+    const v = Number(value), a = Number(answer);
+    if (!Array.isArray(wrong) || !wrong.length || !Number.isFinite(v) || !Number.isFinite(a) || a === 0) return null;
+    const rel = Math.max(0.02, Number(tol) || 0), half = (Number(step) || 0) / 2;
+    if (Math.abs(v - a) <= Math.max(0.05 * Math.abs(a), half) * (1 + 1e-9)) return null;   // the answer's own "Lähellä" band
+    const hit = wrong.filter((w) => Number.isFinite(Number(w.v)) && Math.abs(v - w.v) <= Math.max(rel * Math.abs(w.v), half) * (1 + 1e-9));
+    const ids = [...new Set(hit.map((w) => w.id))];
+    if (ids.length !== 1) return null;
+    return { id: ids[0], need: Math.max(1, ...hit.map((w) => Number(w.n) || 1)) };
+  };
+
   // A typed number (teacher 2026-11-10, FY6 fixes): a decimal comma or point, spaces between digit groups (10 000),
   // a power of ten as 9,99e17, 9,99 · 10^17, 9,99×10^{17}, 9,99*10^-19 or 3,73 × 10⁻¹⁹ (teacher 2026-11-10, FY8), an optional "x =" before it and a unit
   // after it (3 Ω, 2,5 m/s). Anything else that is not one number, such as 2/3 or 2,5,3, is NaN and never another number.
