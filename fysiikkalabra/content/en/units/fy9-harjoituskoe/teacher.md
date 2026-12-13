@@ -6,7 +6,7 @@ The practice exam is full length: $6\,\text{h}$, $12$ problems, of which the stu
 - Book a hall or classroom for the whole day, for example from 9 to 15, and computers with calculator, spreadsheet, graphing and formula editor programs. If the school uses a practice environment for the exam, the problems can be copied there; otherwise the students answer in a word processor and attach the graphs as screenshots.
 - The model answers on the page are locked until the student marks the problem as done, but they can be opened. During the exam only the problems are read from the page: ask the students to close the page once they have copied or printed the problems, or hand out the problems on paper or in your own exam environment.
 - The multiple-choice items and short calculations of Part I can be done on the page if you make sure that the other parts are not opened. Otherwise hand out Part I on paper.
-- Explain the time plan (unit.md): $15\,\text{min}$ for reading and choosing, Part I about $50\,\text{min}$, the problems of Part II about $40\,\text{min}$ and those of Part III about $55\,\text{min}$ each, and checking at the end. Give a reminder halfway through.
+- Explain the time plan (unit.md): $25\,\text{min}$ for reading and choosing, Part I about $60\,\text{min}$, the problems of Part II about $35\,\text{min}$ and those of Part III about $55\,\text{min}$ each, and checking at the end. Give a reminder halfway through.
 - Food and drinks may be brought in, as in the real exam.
 
 ### In parts, if six hours are not available
@@ -24,7 +24,7 @@ The practice exam is full length: $6\,\text{h}$, $12$ problems, of which the stu
 ## After the exam
 - Collect which problems were chosen and which gave the fewest points. The problems left unchosen show which topics the students avoid; go through one of them together.
 - Every problem has a list of the chapters whose skills it uses. Guide the student to review the chapters in whose problems they got less than half the points, and to do one problem from them from the course's exam task mixer.
-- Ask the students to compare their use of time with the plan. Many spend too long on Part I; for them a drill with five minutes for each item of Part I is suitable.
+- Ask the students to compare their use of time with the plan. Many spend too long on Part I; for them a drill with six minutes for each item of Part I is suitable.
 
 ## Differentiation
 - **Fast students**: if time is left, the student solves one of the unchosen problems without the model answer and marks it separately. It is not counted in the points of the exam.

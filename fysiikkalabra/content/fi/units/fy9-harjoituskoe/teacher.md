@@ -6,7 +6,7 @@ Harjoituskoe on täysimittainen: $6\,\text{h}$, $12$ tehtävää, joista opiskel
 - Varaa sali tai luokka koko päiväksi, esimerkiksi klo 9–15, ja koneet, joissa on laskin-, taulukkolaskenta-, kuvaaja- ja kaavaeditoriohjelmat. Jos koulussa on käytössä kokeen harjoitusympäristö, tehtävät voi kopioida sinne; muuten opiskelijat vastaavat tekstinkäsittelyyn ja liittävät kuvaajat kuvakaappauksina.
 - Sivun mallivastaukset ovat lukossa, kunnes opiskelija merkitsee tehtävän tehdyksi, mutta ne voi avata. Kokeen aikana sivulta luetaan vain tehtävät: pyydä opiskelijoita sulkemaan sivu, kun he ovat kopioineet tai tulostaneet tehtävät, tai jaa tehtävät paperilla tai omassa koeympäristössä.
 - Osan I monivalinnat ja lyhyet laskut voi tehdä sivulla, jos valvot, ettei muita osia avata. Muuten jaa Osa I paperilla.
-- Ohjeista aikasuunnitelma (unit.md): $15\,\text{min}$ lukemiseen ja valintaan, Osa I noin $50\,\text{min}$, Osan II tehtävät noin $40\,\text{min}$ ja Osan III noin $55\,\text{min}$ kukin, lopuksi tarkistus. Muistuta puolivälissä ajasta.
+- Ohjeista aikasuunnitelma (unit.md): $25\,\text{min}$ lukemiseen ja valintaan, Osa I noin $60\,\text{min}$, Osan II tehtävät noin $35\,\text{min}$ ja Osan III noin $55\,\text{min}$ kukin, lopuksi tarkistus. Muistuta puolivälissä ajasta.
 - Eväät ja juomat saa ottaa mukaan kuten oikeassa kokeessa.
 
 ### Osissa, jos kuutta tuntia ei saa
@@ -24,7 +24,7 @@ Harjoituskoe on täysimittainen: $6\,\text{h}$, $12$ tehtävää, joista opiskel
 ## Kokeen jälkeen
 - Kokoa, mitä tehtäviä valittiin ja mistä saatiin vähiten pisteitä. Valitsematta jääneet tehtävät kertovat, mitä aiheita opiskelijat välttelevät; käy niistä yksi läpi yhdessä.
 - Jokaisessa tehtävässä on luettelo luvuista, joiden taitoja se käyttää. Ohjaa opiskelija kertaamaan ne luvut, joiden tehtävistä hän sai alle puolet pisteistä, ja tekemään niistä yhden tehtävän kurssin YO-sekoittimesta.
-- Pyydä opiskelijoita vertaamaan ajankäyttöään suunnitelmaan. Moni käyttää Osaan I liikaa aikaa; heille sopii harjoitus, jossa Osan I kohtiin on viisi minuuttia kuhunkin.
+- Pyydä opiskelijoita vertaamaan ajankäyttöään suunnitelmaan. Moni käyttää Osaan I liikaa aikaa; heille sopii harjoitus, jossa Osan I kohtiin on kuusi minuuttia kuhunkin.
 
 ## Eriyttäminen
 - **Nopeat**: jos aikaa jää, opiskelija ratkaisee yhden valitsematta jääneen tehtävän ilman mallivastausta ja pisteyttää sen erikseen. Sitä ei lasketa kokeen pisteisiin.
