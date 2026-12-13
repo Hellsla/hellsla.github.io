@@ -1,17 +1,18 @@
-VERDICT: FAIL
-CONTENT-HASH: 36ad4ecc6e1c2b92
+VERDICT: PASS
+CONTENT-HASH: 9fe54dfb6e00d3d6
 
 ## Blocking
-1. **ty-v / ruisku: unrealistic volume (A).** With $n=0{,}0100\ldots0{,}0500\,\text{mol}$ and $p=100\ldots300\,\text{kPa}$, the syringe holds 0,082–1,35 L (median 0,44 L). Ordinary syringes are 5–60 mL. Use $n\approx0{,}0005\ldots0{,}002\,\text{mol}$, or another container.
-2. **ty-v step 7 (B).** "yksi mooli vie noin 24 L, ja tulos on samassa suhteessa aineenmäärään" is true only near 101 kPa. In the pullo context (300–800 kPa) the volume is 3–8 times smaller than $24\,\text{L}\cdot n$, so the check fails. Add the pressure ratio, as ty-n step 7 does.
-3. **rengas (ty-p, ty-n): absolute pressure not said, and values are unlike a real tyre (B).** $pV=nRT$ needs the total pressure. ty-p gives 114–405 kPa (median 211), which is a nearly flat tyre. ty-n uses $p=200\ldots300\,\text{kPa}$, which students know as a gauge reading. Say "kokonaispaine (ilmanpaine mukaan lukien)" and move the ranges (for example ty-p $n\approx3{,}5\ldots5{,}0$; ty-n $p\approx300\ldots350\,\text{kPa}$).
+None.
 
 ## Polish
-- Step 2 says "aineenmäärän" but the question says "ainemäärä". Use the glossary form "ainemäärä" everywhere.
+- ty-p / rengas: $n=3{,}00\ldots4{,}00\,\text{mol}$ gives a total pressure of 211–366 kPa (median 275 kPa, about 175 kPa gauge). The low end is an underinflated tyre. $n\approx3{,}5\ldots4{,}2$ would centre it near 320 kPa.
 
 ## Checked
-- `rutiini-hash` was the same at the start and the end: 36ad4ecc6e1c2b92.
-- All 14 tests recomputed in SI ($nRT/(V\cdot10^{-3})/10^{3}$, $nRT/(p\cdot10^{3})\cdot10^{3}$, $p\cdot10^{3}V\cdot10^{-3}/(RT)$, R = 8,31): all agree.
-- All 900 rows and all error values recomputed: 0 mismatches. Error models checked by hand. Raw $nRT/V_\text{L}$ already equals $p$ in kPa, so "ei-litroja" (ratio 10⁻³) really means litres were kept while Pa was converted to kPa, as the feedback says. The same holds for ty-v and ty-n (ratios 10⁻³ and 10³). ilman-r ≈ 1/8,31 or 8,3.
-- Temperatures are 270–330 K and the gas bottle is up to about 1 MPa: realistic.
-- 7 steps, three languages, all error texts. `physics_phrases.py`: 0 hits.
+- `rutiini-hash` was the same at the start and the end: 9fe54dfb6e00d3d6.
+- Blocking 1 is fixed: ruisku became pumppu (a bicycle pump cylinder), with 0,194–0,763 L (median 0,39 L), which is realistic. Changed in fi, en and fi-easy.
+- Blocking 2 is fixed: ty-v step 7 now scales by $101\,\text{kPa}/p$, so the check holds for the bottle at 300–800 kPa too. ty-n step 7 now has the same form. Both are in all three languages.
+- Blocking 3 is fixed: ty-p and ty-n rengas now say "kokonaispaine (ilmanpaine mukaan lukien)", in all three languages. ty-n uses 250–330 kPa total and gives 2,74–4,69 mol.
+- The Polish item is done: "ainemäärä" is used everywhere.
+- Changed tests: $0{,}0200\cdot8{,}31\cdot290/105\,000\,\text{m}^{3}=0{,}459\,\text{L}$ and $260\,000\cdot0{,}0300/(8{,}31\cdot300)=3{,}13\,\text{mol}$. All other tests agree as well.
+- New packet: 900 rows and all error values recomputed: 0 mismatches. Error ratios are unchanged (10^±3, ≈1/8,3).
+- Three-language check: clean. `physics_phrases.py`: 0 hits.

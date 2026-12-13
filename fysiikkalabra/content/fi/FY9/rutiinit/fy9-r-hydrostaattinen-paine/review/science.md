@@ -1,18 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 06c31daf122af260
+CONTENT-HASH: 8f5b79c4bdc4caf8
 
 ## Blocking
 None.
 
 ## Polish
-- hp-kpa / bensiini: "Neste on tankin pohjalla syvyydellä $h$ pinnasta" is clearer as "Tankin pohja on syvyydellä $h$ bensiinin pinnasta".
-- hp-kpa step 7: "Paine on pieni … koska syvyys on pieni". This holds for 1–35 kPa, but in the 4 m oil tank 35 kPa is a third of air pressure. "pienempi kuin ilmanpaine" would be safer.
-- hp-vesi / meri: depths up to 90 m are technical diving. Possible, but 5–40 m is more typical for a "sukeltaja".
+- hp-kpa step 7: "koska syvyys on vain joitakin metrejä". The petrol tank (0,2–0,6 m) and the cooking-oil contexts (0,2–0,4 m) are decimetres, not metres. "enintään muutaman metrin" would fit every context. The physics is right: the maximum is 35,3 kPa, below 101 kPa.
 
 ## Checked
-- `rutiini-hash` was the same at the start and the end: 06c31daf122af260.
-- All 14 tests recomputed ($\rho g h/10^{3}$; $\rho\cdot10^{3} g h/10^{3}$; $p\cdot10^{3}/(\rho\cdot10^{3}g)$): all agree (15,7; 1,41; 35,3; 2,24; 19,6; 10,8; 909; 123; 50,0; 10,2; 5,10; 89,1; 25,5; 19,1).
-- All 900 rows and all error values recomputed: 0 mismatches. Error ratios match their causes: ilman-g ≈ 1/9,81; pascaleina 1000; ei-tiheyden-muunnosta 10⁻³ (hp-vesi) or 10³ (hp-syvyys, where p is converted and ρ is not); ei-paineen-muunnosta 10⁻³; syvyys-ilman-g ≈ 9,8; jaettu-h far off. The feedback describes exactly what produces each value.
-- Densities are realistic: petrol 720–750, oil 800–900, cooking oil 910–930 kg/m³, water 1,00, sea water 1,02–1,03 g/cm³. g = 9,81. "Hydrostaattinen paine" and "veden aiheuttama paine" consistently mean the pressure caused by the liquid only (no air pressure), so $h=p/(\rho g)$ is correct.
-- Step 7 checks (10 kPa/m) hold within rounding for every context.
-- 7 steps, all three languages, every error has a text. `physics_phrases.py`: 0 hits.
+- `rutiini-hash` was the same at the start and the end: 8f5b79c4bdc4caf8.
+- This template passed in round 1. The developer took up the round 1 Polish items, so I checked the changes. The bensiini sentence is now clear in fi, en and fi-easy. Step 7 now says "pienempi kuin ilmanpaine", in all three languages. The torni wording is correct. The meri range is 5,00–40,0 m (50–404 kPa) and the sukellusvene range is 100–400 kPa (9,9–40 m).
+- Changed tests recomputed: $1030\cdot9{,}81\cdot40{,}0\,\text{Pa}=404\,\text{kPa}$ and $400\,000/(1030\cdot9{,}81)=39{,}6\,\text{m}$. All other tests agree as well.
+- New packet: 900 rows and all error values recomputed: 0 mismatches. Error ratios are unchanged (≈1/9,8; 10³; 10⁻³).
+- Three-language check: clean. `physics_phrases.py`: 0 hits.
