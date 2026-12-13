@@ -823,7 +823,7 @@
         {
           "id": "a",
           "kind": "calc",
-          "points": 3,
+          "points": 4,
           "text": "By how many kelvins does the temperature of the block rise per second?",
           "hints": [
             "The graph shows temperature as a function of time. Which feature of the graph tells by how many kelvins the temperature rises per second?",
@@ -850,6 +850,11 @@
               "key": "calculation",
               "points": 1,
               "detail": "$\\dfrac{60\\,{}^\\circ\\text{C} - 20\\,{}^\\circ\\text{C}}{180\\,\\text{s}} \\approx 0.22\\,\\text{K/s}$"
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$0.22\\,\\text{K/s}$ to two significant figures like the values read from the graph; the unit is kelvin per second."
             }
           ]
         },
@@ -1074,7 +1079,7 @@
         {
           "id": "d",
           "kind": "calc",
-          "points": 5,
+          "points": 4,
           "text": "How much ice is left when the temperature has settled?",
           "hints": [
             "Part of the energy given out by the water goes to warming the ice to $0\\,{}^\\circ\\text{C}$. Where does the rest go?",
@@ -1096,11 +1101,6 @@
               "key": "calculation",
               "points": 2,
               "detail": "$$\n\\begin{aligned}\nm_\\text{melt} &= \\dfrac{20.1\\,\\text{kJ} - 3.78\\,\\text{kJ}}{334\\,\\text{kJ/kg}} \\\\\n&\\approx 0.0489\\,\\text{kg}\n\\end{aligned}\n$$ and $$\n\\begin{aligned}\nm_\\text{i} &= 0.150\\,\\text{kg} - 0.0489\\,\\text{kg} \\\\\n&\\approx 0.101\\,\\text{kg}\n\\end{aligned}\n$$"
-            },
-            {
-              "key": "reasonableness",
-              "points": 1,
-              "detail": "$0.101\\,\\text{kg}$ is less than the initial mass of ice, $0.150\\,\\text{kg}$, but more than half of it: the water gave out only about $20\\,\\text{kJ}$ while melting all the ice would have needed $54\\,\\text{kJ}$."
             },
             {
               "key": "units_precision",

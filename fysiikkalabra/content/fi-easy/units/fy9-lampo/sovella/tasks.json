@@ -823,7 +823,7 @@
         {
           "id": "a",
           "kind": "calc",
-          "points": 3,
+          "points": 4,
           "text": "Kuinka monta kelvintä kappaleen lämpötila nousee sekunnissa?",
           "hints": [
             "Kuvaajassa lämpötila on ajan funktiona. Mikä kuvaajan ominaisuus kertoo, kuinka monta kelvintä lämpötila nousee sekunnissa?",
@@ -850,6 +850,11 @@
               "key": "calculation",
               "points": 1,
               "detail": "$\\dfrac{60\\,{}^\\circ\\text{C} - 20\\,{}^\\circ\\text{C}}{180\\,\\text{s}} \\approx 0{,}22\\,\\text{K/s}$"
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$0{,}22\\,\\text{K/s}$ kahdella merkitsevällä numerolla kuten luetut arvot. Yksikkö on kelvin sekunnissa."
             }
           ]
         },
@@ -1074,7 +1079,7 @@
         {
           "id": "d",
           "kind": "calc",
-          "points": 5,
+          "points": 4,
           "text": "Kuinka paljon jäätä on jäljellä, kun lämpötila on tasaantunut?",
           "hints": [
             "Osa veden antamasta energiasta menee jään lämmittämiseen $0\\,{}^\\circ\\text{C}$:seen. Mihin loppu energia menee?",
@@ -1096,11 +1101,6 @@
               "key": "calculation",
               "points": 2,
               "detail": "$$\n\\begin{aligned}\nm_\\text{s} &= \\dfrac{20{,}1\\,\\text{kJ} - 3{,}78\\,\\text{kJ}}{334\\,\\text{kJ/kg}} \\\\\n&\\approx 0{,}0489\\,\\text{kg}\n\\end{aligned}\n$$ ja $$\n\\begin{aligned}\nm_\\text{j} &= 0{,}150\\,\\text{kg} - 0{,}0489\\,\\text{kg} \\\\\n&\\approx 0{,}101\\,\\text{kg}\n\\end{aligned}\n$$"
-            },
-            {
-              "key": "reasonableness",
-              "points": 1,
-              "detail": "$0{,}101\\,\\text{kg}$ on vähemmän kuin jään alkumassa $0{,}150\\,\\text{kg}$, mutta yli puolet siitä. Vesi antoi vain noin $20\\,\\text{kJ}$, ja kaiken jään sulattamiseen olisi tarvittu $54\\,\\text{kJ}$."
             },
             {
               "key": "units_precision",
