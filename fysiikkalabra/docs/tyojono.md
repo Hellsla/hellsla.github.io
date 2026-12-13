@@ -140,7 +140,7 @@ Järjestys: 17a PR 1–2, 17b PR 1, 17c PR 1, 17e PR 1, 17d PR 1, 17e PR 2, sitt
 17e PR 2 (valintojen jakauma luokan yhteenvetoon, jaettu): **opettaja 2026-11-26 koordinaattorin chatissa: "yes"** (tehdään omana PR:nään); PR #886; tekstit (Valinnat, Oikea vaihtoehto, Väärä vaihtoehto, Vaihtoehto N) ja kuvat **opettaja 2026-11-27 tässä sessiossa ("ok")**; yhdistetty 2026-11-27. Vaatii oikean vaihtoehdon `Tehtavat.gs`:ään ja oppilaan valinnan olemassa olevaan palautustaulukkoon; ei uutta keruukanavaa, ei kirjautumista. Uudet tekstit ja kuvat opettajalle tekijäsessiossa. 17d PR 1:n jälkeen.
 17d PR 1 (ajoitettu kertaus, jaettu, `kortit.js`) tehty: PR #883 yhdistetty 2026-11-27; ei uusia käyttöliittymätekstejä; kuvat (360 px ja leveä) **opettaja 2026-11-26 tässä sessiossa ("Hyväksyn kuvat")**. Kortit palaavat pakkaan 5, 10 ja 20 vrk:n päästä (`porras`, `era`); ennen muutosta poistuneita ei ajoiteta.
 ## 19. 45 soveltavaa aineistotehtävää FY1–FY9: tehty (loki §19)
-Kaikki 45 tehty (FY1–FY9, A1–A5). Avoin vain: opettaja avaa Tukesin kaksi linkkiä (FY6 A3, A4) selaimessa ennen yhdistämistä. Poistetaan, kun se on tehty.
+Kaikki 45 tehty (FY1–FY9, A1–A5). Tukesin kaksi linkkiä (fy6-15 ja fy6-9) opettaja avasi selaimessa 2026-12-13: "fy6 molemmat linkit aukeavat". Kohta suljettu.
 ## 15. Kustannustoimituksellinen lopputarkistus FY1–FY8 (opettaja 2026-11-14, kevennetty 2026-11-16)
 Toiseksi viimeinen: kohtien 17, 18, 13 jälkeen, sen jälkeen 14 ja viimeisenä 16. Ensin pelkkä raportti (`docs/audits/`), korjaukset vasta opettajan luettua. Kevennetty:
 (1) automaattiset läpikäynnit (concepts.py, coverage.py --all, physics_phrases, check_a11y; yksi raportti); (2) otos: täysi tarkistus yhdelle luvulle per kurssi, raportti opettajalle;
