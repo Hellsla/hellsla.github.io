@@ -1,0 +1,46 @@
+{
+ "v": 1,
+ "nimi": "Mitoista laskeminen",
+ "variantit": {
+  "tilavuus": {
+   "tilanne": {
+    "aski": "Mittaat tulitikkuaskin särmät: pituus ${{l}}\\,\\text{cm}$, leveys ${{w}}\\,\\text{cm}$ ja korkeus ${{h}}\\,\\text{cm}$. Särmiön tilavuus on $V=l\\,w\\,h$.",
+    "rasia": "Mittaat suklaarasian särmät: pituus ${{l}}\\,\\text{cm}$, leveys ${{w}}\\,\\text{cm}$ ja korkeus ${{h}}\\,\\text{cm}$. Särmiön tilavuus on $V=l\\,w\\,h$.",
+    "puupala": "Mittaat suorakulmaisen puupalan särmät: pituus ${{l}}\\,\\text{cm}$, leveys ${{w}}\\,\\text{cm}$ ja korkeus ${{h}}\\,\\text{cm}$. Särmiön tilavuus on $V=l\\,w\\,h$."
+   },
+   "kysymys": "Laske tilavuus yksikössä $\\text{cm}^{3}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $l={{l}}\\,\\text{cm}$, $w={{w}}\\,\\text{cm}$, $h={{h}}\\,\\text{cm}$. Kysytty: tilavuus $V$ yksikössä $\\text{cm}^{3}$.",
+    "**Periaate.** Särmiön tilavuus saadaan kertomalla pituus, leveys ja korkeus keskenään.",
+    "**Kaava.** $V=l\\,w\\,h$",
+    "**Muunnokset.** Ei tarvita: kaikki pituudet ovat yksikössä $\\text{cm}$, joten tulos on yksikössä $\\text{cm}^{3}$.",
+    "**Laskeminen.** $V={{l}}\\,\\text{cm}\\cdot{{w}}\\,\\text{cm}\\cdot{{h}}\\,\\text{cm}$",
+    "**Vastaus.** $V={{a}}\\,\\text{cm}^{3}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Yksikkö on $\\text{cm}^{3}$, koska kolme pituutta kerrotaan keskenään. Korkeus on yli $1\\,\\text{cm}$, joten tilavuuden luvun pitää olla suurempi kuin pohjan ala $l\\,w$."
+   ]
+  },
+  "ala": {
+   "tilanne": {
+    "paperi": "Mittaat paperiarkin sivut: pituus ${{l}}\\,\\text{cm}$ ja leveys ${{w}}\\,\\text{cm}$. Suorakulmion pinta-ala on $A=l\\,w$.",
+    "kortti": "Mittaat käyntikortin sivut: pituus ${{l}}\\,\\text{cm}$ ja leveys ${{w}}\\,\\text{cm}$. Suorakulmion pinta-ala on $A=l\\,w$.",
+    "levy": "Mittaat suorakulmaisen vanerilevyn sivut: pituus ${{l}}\\,\\text{cm}$ ja leveys ${{w}}\\,\\text{cm}$. Suorakulmion pinta-ala on $A=l\\,w$."
+   },
+   "kysymys": "Laske pinta-ala yksikössä $\\text{cm}^{2}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $l={{l}}\\,\\text{cm}$, $w={{w}}\\,\\text{cm}$. Kysytty: pinta-ala $A$ yksikössä $\\text{cm}^{2}$.",
+    "**Periaate.** Suorakulmion pinta-ala saadaan kertomalla pituus ja leveys keskenään.",
+    "**Kaava.** $A=l\\,w$",
+    "**Muunnokset.** Ei tarvita: kaikki pituudet ovat yksikössä $\\text{cm}$, joten tulos on yksikössä $\\text{cm}^{2}$.",
+    "**Laskeminen.** $A={{l}}\\,\\text{cm}\\cdot{{w}}\\,\\text{cm}$",
+    "**Vastaus.** $A={{a}}\\,\\text{cm}^{2}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Yksikkö on $\\text{cm}^{2}$, koska kaksi pituutta kerrotaan keskenään. Molemmat sivut ovat yli $1\\,\\text{cm}$, joten pinta-alan luvun pitää olla suurempi kuin kumpikaan sivu."
+   ]
+  }
+ },
+ "virheet": {
+  "tilavuus-summa": "Särmien summa ei ole tilavuus. Kerro kolme särmää keskenään.",
+  "tilavuus-pohja": "Tulos on pohjan pinta-ala. Tilavuuteen tarvitaan vielä kolmas särmä eli korkeus.",
+  "ala-summa": "Sivujen summa ei ole pinta-ala. Kerro sivut keskenään.",
+  "ala-ymparys": "Tulos on ympärysmitta eli sivujen yhteispituus. Pinta-ala saadaan kertomalla sivut keskenään."
+ }
+}

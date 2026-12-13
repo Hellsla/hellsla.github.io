@@ -9,6 +9,8 @@ language lists the units and links to them there.
   python scripts/units.py status             reviewed | draft of every unit
   python scripts/units.py figures <id> [--check]   lessons/units/<id>/figures.py into unit.md
 
+Kiviruukki CSI (work queue 81.1 B0) adds the kinds chemistry, biology and common and the subjects chemistry and biology.
+
 A unit reuses the lesson's inquiry stages (scripts/inquiry.py, docs/inquiry.md: Think about it → Predict →
 Investigate → Theory summary → Apply → Check your understanding) and the lesson template, so it looks and behaves
 like every other chapter. What a history, language or lab unit needs beyond those activity types are the course's
@@ -18,7 +20,7 @@ pronunciation, videos, the timeline, the map and the explorers), placed in the t
 
   content/<lang>/units/<id>/unit.json    id, course (a code of local-courses.json), chapter (its number in the
         course's chapters), title, description (one sentence), kind (one of KINDS), minutes (the planned class time),
-        subjects (physics, english, french), sim (optional: "<course slug>/<name>", a folder of assets/sims/ with
+        subjects (physics, english, french, chemistry, biology), sim (optional: "<course slug>/<name>", a folder of assets/sims/ with
         sim.js and strings.json), sources [{title, url, checked: "YYYY-MM-DD", note?}] (shown as "Sources and
         verification" at the end of a preview, never on the published page; every fact that may change carries a checked date), media
         [{file, title, creator, source, licence, licence_url?}] (credits of every photograph and video used)
@@ -55,8 +57,8 @@ import courses, i18n
 ROOT = courses.ROOT
 DIR = "units"
 TEXTS = ("unit.json", "unit.md", "inquiry.json", "teacher.md")
-KINDS = ("physics", "history", "clil", "french", "lab", "explorer", "review")   # review: a lesson of the exam review course FY9
-SUBJECTS = ("physics", "english", "french")
+KINDS = ("physics", "history", "clil", "french", "lab", "explorer", "review", "chemistry", "biology", "common")   # review: a lesson of the exam review course FY9; chemistry, biology, common: Kiviruukki CSI (work queue 81.1 B0)
+SUBJECTS = ("physics", "english", "french", "chemistry", "biology")
 ASSET_REF = re.compile(r"""(?:src=\\?["']|data-src=\\?["']|\]\()(units/[a-z0-9]+/[^"'\\)\s]+)""")   # also inside inquiry.json, where quotes are \"
 esc = lambda s: _h.escape(str(s), quote=True)
 
@@ -89,7 +91,7 @@ def lang_of(uid):
     have = holders(uid)
     if not have: return None
     import local_courses
-    src = local_courses.load().get(load(uid, have[0]).get("course"), {}).get("language")
+    src = local_courses.load(registry=True).get(load(uid, have[0]).get("course"), {}).get("language")
     return src if src in have else have[0]
 
 
@@ -158,7 +160,7 @@ def number(uid):
     """The unit's number on its course page, "1.2" (the second unit of chapter 1, local_courses.py), or None. Its tasks
     carry it: "1.2-3" (practice.number, teacher 2026-11-04)."""
     import local_courses
-    for c in local_courses.load().values():
+    for c in local_courses.load(registry=True).values():
         for i, ch in enumerate(c.get("chapters", []), 1):
             for j, u in enumerate(ch.get("units", []), 1):
                 if u["id"] == uid: return f"{i}.{j}"
@@ -190,7 +192,7 @@ def check(uid, lang):
         if d.get(f) in (None, "", []): errs.append(f"{where}: no {f}")
     if d.get("kind") not in KINDS: errs.append(f"{where}: kind {d.get('kind')!r} is not one of {KINDS}")
     errs += [f"{where}: subject {s!r} is not one of {SUBJECTS}" for s in d.get("subjects", []) if s not in SUBJECTS]
-    reg = local_courses.load()
+    reg = local_courses.load(registry=True)
     c = reg.get(d.get("course"))
     if not c: errs.append(f"{where}: course {d.get('course')!r} is not in local-courses.json")
     else:
@@ -308,7 +310,7 @@ def course_nav(uid, lang, T, published):
     """Previous / next unit in the course's order (its chapters' unit lists), published units only; the first and
     the last lead back to the course page."""
     import local_courses
-    d = load(uid, lang); code = d["course"]; c = local_courses.load().get(code, {})
+    d = load(uid, lang); code = d["course"]; c = local_courses.load(registry=True).get(code, {})
     seq = [x["id"] for ch in c.get("chapters", []) for x in ch.get("units", []) if f"{x['id']}.html" in published or x["id"] == uid]
     i = seq.index(uid) if uid in seq else 0
     def link(cls, rel, href, direction, name):

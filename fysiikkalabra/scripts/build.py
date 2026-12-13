@@ -47,7 +47,7 @@ if SITE.name == "site.tmp":
 else:
     SITE.mkdir(exist_ok=True)                         # preview/ is shared by agents building at the same time, so it is never wiped
 TPL = ROOT / "templates"
-for f in ("site.css", "lesson.js", "sim-embed.js", "inquiry.js", "selfassess.js", "investigation.js", "invfilter.js", "padstore.js", "palautus.js", "readaloud.js", "kortit.js", "tehty.js", "omaarvio.js", "valmentaja.js", "koetila.js", "rutiini.js", "jatka.js", "mediafilter.js", "jakso-vaiheet.js", "projektit.js", "ahjo.js", "lumatutor.js", "offline.js", "kaikki.js", "virhe.js"): shutil.copy(TPL / f, SITE / f)
+for f in ("site.css", "lesson.js", "sim-embed.js", "inquiry.js", "selfassess.js", "investigation.js", "invfilter.js", "padstore.js", "palautus.js", "readaloud.js", "kortit.js", "tehty.js", "omaarvio.js", "valmentaja.js", "koetila.js", "rutiini.js", "jatka.js", "mediafilter.js", "jakso-vaiheet.js", "projektit.js", "ahjo.js", "lumatutor.js", "offline.js", "kaikki.js", "siirto.js", "edistyminen.js", "virhe.js"): shutil.copy(TPL / f, SITE / f)
 card_files = concept_cards.publish(SITE)   # site/kortit/<module>.json, read by Käsitetakomo (scripts/concept_cards.py)
 # p5 + KaTeX, no CDN needed. The read-aloud model and onnxruntime-web are not part of the site (teacher 2026-11-04,
 # UI fix 3): they are in the repository Hellsla/ruukkilabra-models, copied into the published site's models/ folder
@@ -194,7 +194,7 @@ def progress_view(themes, given, block, always=False):
     verbal statements and the fingerprint under the themes; omaarvio.js) behind one button, shown by the scripts. With
     assigned tasks (FY3) the counter is over them and their Tehty marks; otherwise over every task of the module, a
     task with a saved solution counting as done (FY1-FY9, no marks on the tasks)."""
-    strings = {k: v for k, v in T("js").items() if k.startswith(("done_", "progress_", "palautus_", "work_", "selfmap_"))}
+    strings = {k: v for k, v in T("js").items() if k.startswith(("done_", "progress_", "palautus_", "work_", "selfmap_", "siirto_"))}
     strings.update({k: v for k, v in T("inquiry").items() if k in ("sa_a", "sa_b", "sa_c", "sa_d", "sa_x", "sa_x_short", "sa_a_short", "sa_b_short", "sa_c_short", "sa_d_short")})
     prog = (f'<section class="my-progress" id="oma-eteneminen" hidden><h2>{T("js.progress_title")}</h2>'
             '<p class="pm-count visually-hidden" aria-live="polite"></p><div class="pm-bar" role="progressbar" aria-valuemin="0"><span></span></div>'
@@ -209,7 +209,7 @@ def progress_view(themes, given, block, always=False):
     return (top +
             f'<details class="my-wrap" id="omat-tiedot"{" open" if always else ""} hidden><summary>{T("js.progress_show")}</summary><div class="my-row">' + prog + mine + '</div></details>'
             '<script id="fl-strings" type="application/json">' + json.dumps({"js": strings}, ensure_ascii=False).replace("</", "<\\/") + "</script>"
-            + block + ("" if given else '<script src="tehty.js"></script>') + '<script src="omaarvio.js"></script>')
+            + block + ("" if given else '<script src="tehty.js"></script>') + '<script src="omaarvio.js"></script><script src="siirto.js"></script><script src="edistyminen.js"></script>')
 
 
 def progress_section(course, lang, mod=None):
@@ -226,10 +226,10 @@ def progress_section(course, lang, mod=None):
 def kaikki_block():
     """Whole-work file (work queue 17b PR 1): the texts and scripts of Tallenna kaikki työni tiedostoon / Avaa kaikki
     työni tiedostosta on Tietosuoja (templates/kaikki.js; its place is <div id="kaikki-tyo"> in tietosuoja.md)."""
-    strings = {k: v for k, v in T("js").items() if k.startswith("kaikki_") or k in ("palautus_busy", "palautus_failed", "palautus_no_storage", "palautus_opened", "palautus_nothing",
+    strings = {k: v for k, v in T("js").items() if k.startswith("kaikki_") or k.startswith("siirto_") or k in ("palautus_busy", "palautus_failed", "palautus_no_storage", "palautus_opened", "palautus_nothing",
                                                                                      "palautus_broken", "palautus_newer", "palautus_conflict", "palautus_open_failed")}
     return ('<script id="fl-kaikki" type="application/json">' + json.dumps(strings, ensure_ascii=False).replace("</", "<\\/") + "</script>"
-            '<script src="padstore.js"></script><script src="kaikki.js"></script>')
+            '<script src="padstore.js"></script><script src="kaikki.js"></script><script src="siirto.js"></script><script src="edistyminen.js"></script>')
 
 
 FY9_THEME_ICONS = ("koe", "energia-lampo", "liike", "aallot", "sahko-magnetismi", "moderni", "harjoituskoe")   # the course's seven chapters in order (assets/shared/theme-icons/)
@@ -1145,7 +1145,7 @@ def end_tiles(code, mod, T, lang, built_ids, exam_built, practice_built, rutiini
     return cardgrid.grid(items, ' id="moduulin-loppu"') if items else ""
 
 
-def chapter_nav(out, modules, built_ids, practice_built, exam_built=()):
+def chapter_nav(out, modules, built_ids, practice_built, exam_built=(), rutiini_links=None):
     """Edellinen luku / Seuraava luku under every lesson and Sovella page of this language (teacher 2026-10-29). The
     order is the module's lesson order in curriculum.json (the teaching order: FY3 is not numeric), only published
     pages are linked, the first chapter leads back to the module page, the last to the Esimerkkikoe and then
@@ -1171,7 +1171,9 @@ def chapter_nav(out, modules, built_ids, practice_built, exam_built=()):
                    + (link("prev", "prev", prev[0], T("lesson.chapter_prev"), prev[1]) if prev else link("prev up", "", course[0], T("lesson.chapter_up"), course[1]))
                    + (link("next", "next", nxt[0], T("lesson.chapter_next"), nxt[1]) if nxt else link("next up", "", course[0], T("lesson.chapter_up"), course[1]))
                    + "</nav>")
-            f.write_text(f.read_text().replace(f"<!--fl-chapter-nav:{name[:-5]}-->", nav))
+            link_line = ""   # Harjoittele lisää: the routine page's skills of this chapter (work queue 46.6, T4); an automatic part, no lesson text
+            if rutiini_links and name[:-5] in rutiini_links.get(code, {}): link_line = rutiini_sivu.lesson_link_html(code, rutiini_links[code][name[:-5]], T("rutiini.practice_more"))
+            f.write_text(f.read_text().replace(f"<!--fl-chapter-nav:{name[:-5]}-->", link_line + nav))
 
 
 CRUMBS = re.compile(r'(<nav class="crumbs"[^>]*>).*?(</nav>)', re.S)
@@ -1290,10 +1292,13 @@ def build_units(lang, out, unit_pub):
             embedded += (f'<script type="application/json" class="fx-src" data-for="{ref}">'
                          + json.dumps(json.loads(units.asset_source(ref).read_text()), ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + "</script>")
         body = chapter_eyebrow(body, code, units.number(uid)) if tasks_html else body   # "FY9 · Luku 1.2": the number its tasks carry
+        import pankki   # work queue 78.2 (P3): a revision chapter links to its topic's task bank, when that page is built (the same condition as build_pankki)
+        bank_link = (f'<p class="kt-abitti"><a href="{uid}-pankki.html">{esc(T("coach.bank_link"))}</a></p>' if code == "FY9" and pankki.PAGES and lang in valmentaja.languages()
+                     and uid in pankki.units_with_bank() and pankki.status(uid)["state"] == "reviewed" else "")
         notice_html = "" if st["state"] == "reviewed" else f'<p class="notice" role="note">{T("units.notice_draft")}</p>'
         html = (texts(tpl).replace("{{title}}", esc(d["title"])).replace("{{course}}", code).replace("{{notice}}", notice_html)
                 .replace("{{strings}}", block + head).replace("{{back_to_course}}", esc(T("site.back_to_course", course=code)))
-                .replace("{{toc}}", toc).replace("{{main}}", f'<article id="teoria" class="inquiry unit unit-{d["kind"]}" data-course="{code.lower()}">{body}{units.course_nav(uid, lang, T, published)}{tail}</article>' + embedded)   # Previous / Next before the credits (teacher 2026-11-06)
+                .replace("{{toc}}", toc).replace("{{main}}", f'<article id="teoria" class="inquiry unit unit-{d["kind"]}" data-course="{code.lower()}">{body}{bank_link}{units.course_nav(uid, lang, T, published)}{tail}</article>' + embedded)   # Previous / Next before the credits (teacher 2026-11-06)
                 .replace("{{scripts}}", f'<script src="inquiry.js"></script>' + ('<script src="selfassess.js"></script>' if tasks_html else "") + ('<script src="koetila.js"></script>' if kspec else "")
                          + (f'<script src="units/{code.lower()}/units.js"></script>' if cdir.is_dir() else "")
                          + (f'<script src="valmentaja.js" data-t="{valmentaja.unit_json(T)}"></script>' if code == "FY9" else "")   # the evidence log of the FY9 coach (work queue 11b PR 3; invisible)
@@ -1540,7 +1545,7 @@ def build_language(lang):
 
     # Rutiiniharjoitukset (work queue 46.2): a course's page of randomised routine tasks, only where the course has templates (rutiinit/<COURSE>/)
     # and this language has their texts; the instance table is generated here from the templates and never committed (decision 14).
-    rutiini_built = set()
+    rutiini_built = set(); rutiini_links = {}
     for code in curriculum:
         if code.startswith("_"): continue
         for tid, why in rutiini_sivu.published(code)[1]: print(f"WARNING {code} routine template {tid} left out ({why})")   # the three-review gate (46.3, plan part 9)
@@ -1551,6 +1556,7 @@ def build_language(lang):
                                  f'<a href="index.html">{T("site.name")}</a> › <a href="{code}.html">{code}</a> › {T("rutiini.title")}', rname, T("rutiini.title"),
                                  main_class="reading rutiini-page"), UP))
         rutiini_built.add(code); print("built", rname)
+        if rutiini_sivu.lesson_links(code, rd): rutiini_links[code] = rutiini_sivu.lesson_links(code, rd)
 
     # Course pages and front page. Every module in curriculum.json gets a page; lessons built in this run are
     # links, the rest are listed as "tulossa" so students see the whole course and nav links always resolve.
@@ -1600,7 +1606,7 @@ def build_language(lang):
         (out / f"{code}.html").write_text(page(T("site.course_title", code=code, title=mod["title"]), body,
                                                 f'<a href="index.html">{T("site.name")}</a> › {code}', f"{code}.html", desc, main_class="reading module-page"))
 
-    chapter_nav(out, modules, built_ids, practice_built, exam_built)
+    chapter_nav(out, modules, built_ids, practice_built, exam_built, rutiini_links)
 
     # Lukiokohtaiset opintojaksot (teacher 2026-10-30, scripts/local_courses.py): school-specific courses from
     # local-courses.json, apart from the national modules; a page and a front-page row in each language that has the
@@ -1767,7 +1773,7 @@ def build_language(lang):
         if cindex["units"]:
             crumb = f' › <a href="{mcode}.html">{mcode}</a>' if mcode in local else ""
             chapters = {n: c["title"] for n, c in enumerate((local.get(mcode) or local_courses.load()[mcode])["chapters"], 1)}
-            (out / valmentaja.PAGE).write_text(page(T("coach.title"), valmentaja.page_body(T, cindex, f"{mcode}.html", lang, koetila.mini_titles(T, cindex, chapters)),
+            (out / valmentaja.PAGE).write_text(page(T("coach.title"), valmentaja.page_body(T, cindex, f"{mcode}.html", lang, koetila.mini_titles(T, cindex, chapters), chapters),
                                                     f'<a href="index.html">{T("site.name")}</a>{crumb} › {T("coach.title")}', valmentaja.PAGE, T("coach.description"), main_class="reading coach-page"))
             mixer_built.append(valmentaja.PAGE)
             by_id = {t["id"]: t for t in cindex["tasks"]}
@@ -1984,7 +1990,7 @@ link_languages()
 i18n.set_lang(i18n.SOURCE)
 # Cache busting (teacher 2026-11-03: a page fetched just after a deploy showed new HTML with yesterday's cached site.css):
 # every link to a shared stylesheet or script carries ?v=<first 8 hex of its SHA-256>, so a changed file is a new URL.
-SHARED = ("site.css", "lesson.js", "sim-embed.js", "inquiry.js", "selfassess.js", "investigation.js", "invfilter.js", "padstore.js", "palautus.js", "readaloud.js", "kortit.js", "tehty.js", "omaarvio.js", "valmentaja.js", "koetila.js", "rutiini.js", "jatka.js", "jakso-vaiheet.js", "projektit.js", "ahjo.js", "lumatutor.js", "offline.js", "kaikki.js", "virhe.js")
+SHARED = ("site.css", "lesson.js", "sim-embed.js", "inquiry.js", "selfassess.js", "investigation.js", "invfilter.js", "padstore.js", "palautus.js", "readaloud.js", "kortit.js", "tehty.js", "omaarvio.js", "valmentaja.js", "koetila.js", "rutiini.js", "jatka.js", "jakso-vaiheet.js", "projektit.js", "ahjo.js", "lumatutor.js", "offline.js", "kaikki.js", "siirto.js", "edistyminen.js", "virhe.js")
 _ver = {f: hashlib.sha256((SITE / f).read_bytes()).hexdigest()[:8] for f in SHARED if (SITE / f).is_file()}
 # Service worker (work queue 17a PR 1): site/sw.js at the root covers the language folders too. Its text carries the hash of the shared
 # files, so a new release is a new worker. FL_SW_KILL=1 publishes the self-removing worker instead (docs/audits/2026-11-15-kehitys-ilman-kirjautumista.md).
@@ -2031,7 +2037,7 @@ for _page in SITE.rglob("*.html"):
         sys.exit(f"{_page.relative_to(SITE)}: English-only unit content has soft hyphens (Finnish hyphenation of English words, scripts/tablefit.py finnish_page)")
     if _new != _old: _page.write_text(_new)
 if SITE.name == "site.tmp":                      # check the render, then swap it in; the old site comes back if the swap fails
-    expected += ["site.css", "lesson.js", "sim-embed.js", "inquiry.js", "selfassess.js", "investigation.js", "invfilter.js", "padstore.js", "palautus.js", "readaloud.js", "kortit.js", "tehty.js", "omaarvio.js", "valmentaja.js", "koetila.js", "rutiini.js", "jatka.js", "jakso-vaiheet.js", "projektit.js", "ahjo.js", "lumatutor.js", "offline.js", "kaikki.js", "virhe.js", "sw.js"] + [("" if l == i18n.SOURCE else l + "/") + f for l in LANGS for f in ("manifest.webmanifest", "needs.json")] + card_files + assets
+    expected += ["site.css", "lesson.js", "sim-embed.js", "inquiry.js", "selfassess.js", "investigation.js", "invfilter.js", "padstore.js", "palautus.js", "readaloud.js", "kortit.js", "tehty.js", "omaarvio.js", "valmentaja.js", "koetila.js", "rutiini.js", "jatka.js", "jakso-vaiheet.js", "projektit.js", "ahjo.js", "lumatutor.js", "offline.js", "kaikki.js", "siirto.js", "edistyminen.js", "virhe.js", "sw.js"] + [("" if l == i18n.SOURCE else l + "/") + f for l in LANGS for f in ("manifest.webmanifest", "needs.json")] + card_files + assets
     broken = [n for n in expected if not (SITE / n).is_file() or (SITE / n).stat().st_size == 0]
     if broken or not (SITE / "vendor").is_dir(): sys.exit(f"build check failed, site/ left unchanged: missing or empty {broken or ['vendor/']}")
     old = ROOT / "site.old"

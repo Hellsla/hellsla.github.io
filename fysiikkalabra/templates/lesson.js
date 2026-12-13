@@ -56,8 +56,8 @@
     const map = (k) => { try { return JSON.parse(localStorage.getItem(k) || '{}') || {}; } catch (e) { return {}; } };
     const marks = levels.map((d) => { const m = document.createElement('span'); m.className = 'level-done'; m.hidden = true; d.querySelector('summary').append(' ', m); return m; });
     const draw = () => {
-      const checked = map(CHECKED), saved = map('ruukkilabra:ratkaistu');
-      const done = (li) => !!(checked[li.id] && checked[li.id].done) || typeof saved[li.id] === 'string';
+      const checked = map(CHECKED), saved = map('ruukkilabra:ratkaistu'), brought = (map('ruukkilabra:tuotu').done || {});   // brought: done on another device (edistyminen.js)
+      const done = (li) => !!(checked[li.id] && checked[li.id].done) || typeof saved[li.id] === 'string' || typeof brought[li.id] === 'string';
       levels.forEach((d, k) => { const all = [...d.querySelectorAll('ol > li[id]')], n = all.filter(done).length;
         marks[k].hidden = n === 0; marks[k].textContent = msg('ex_level_done', { n, total: all.length }); marks[k].classList.toggle('is-all', n === all.length && n > 0); });
     };
