@@ -11,12 +11,12 @@
    "kysymys": "Laske kokonaisvoima yksikössä $\\text{N}$.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$, $a={{ak}}\\,\\text{m/s}^{2}$. Kysytty: kokonaisvoima $\\Sigma F$ yksikössä $\\text{N}$.",
-    "**Periaate.** Newtonin II lain mukaan kappaleen kokonaisvoima on massan ja kiihtyvyyden tulo. Kokonaisvoima on kaikkien kappaleeseen vaikuttavien voimien summa.",
+    "**Periaate.** Newtonin II lain mukaan kappaleeseen vaikuttava kokonaisvoima on massan ja kiihtyvyyden tulo. Kokonaisvoima on kaikkien kappaleeseen vaikuttavien voimien summa.",
     "**Kaava.** $\\Sigma F=ma$",
     "**Muunnokset.** Ei tarvita: massa on kilogrammoina ja kiihtyvyys yksikössä $\\text{m/s}^{2}$.",
     "**Sijoitus.** $\\Sigma F={{m}}\\,\\text{kg}\\cdot{{ak}}\\,\\text{m/s}^{2}$",
     "**Vastaus.** $\\Sigma F={{a}}\\,\\text{N}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Tarkistus: $\\dfrac{\\Sigma F}{m}=\\dfrac{ {{a}}\\,\\text{N} }{ {{m}}\\,\\text{kg} }\\approx{{ak}}\\,\\text{m/s}^{2}$. Kokonaisvoima on pieni verrattuna saman massan painoon, kun kiihtyvyys on paljon pienempi kuin $g$."
+    "**Järkevyys.** Tarkistus: $\\dfrac{\\Sigma F}{m}=\\dfrac{ {{a}}\\,\\text{N} }{ {{m}}\\,\\text{kg} }\\approx{{ak}}\\,\\text{m/s}^{2}$. Kokonaisvoima on pienempi kuin saman massan paino, koska kiihtyvyys on pienempi kuin $g$."
    ]
   },
   "n2-a": {
@@ -33,7 +33,7 @@
     "**Muunnokset.** Ei tarvita: voima on newtoneina ja massa kilogrammoina.",
     "**Sijoitus.** $a=\\dfrac{ {{fk}}\\,\\text{N} }{ {{m}}\\,\\text{kg} }$",
     "**Vastaus.** $a={{a}}\\,\\text{m/s}^{2}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Tarkistus: $ma={{m}}\\,\\text{kg}\\cdot{{a}}\\,\\text{m/s}^{2}\\approx{{fk}}\\,\\text{N}$, mikä on annettu kokonaisvoima. Arkipäivän kiihtyvyys on selvästi pienempi kuin $g$."
+    "**Järkevyys.** Tarkistus: $ma={{m}}\\,\\text{kg}\\cdot{{a}}\\,\\text{m/s}^{2}\\approx{{fk}}\\,\\text{N}$, mikä on annettu kokonaisvoima. Kiihtyvyys on pienempi kuin $g$."
    ]
   },
   "n2-m": {
@@ -62,7 +62,7 @@
    "kysymys": "Laske kokonaisvoima yksikössä $\\text{kN}$.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{t}$, $a={{ak}}\\,\\text{m/s}^{2}$. Kysytty: kokonaisvoima $\\Sigma F$ yksikössä $\\text{kN}$.",
-    "**Periaate.** Newtonin II lain mukaan kappaleen kokonaisvoima on massan ja kiihtyvyyden tulo. Kokonaisvoima on kaikkien kappaleeseen vaikuttavien voimien summa.",
+    "**Periaate.** Newtonin II lain mukaan kappaleeseen vaikuttava kokonaisvoima on massan ja kiihtyvyyden tulo. Kokonaisvoima on kaikkien kappaleeseen vaikuttavien voimien summa.",
     "**Kaava.** $\\Sigma F=ma$",
     "**Muunnokset.** Massa on tonneina ja tulos halutaan kilonewtoneina: $1\\,\\text{t}=1000\\,\\text{kg}$ ja $1\\,\\text{kN}=1000\\,\\text{N}$.",
     "**Sijoitus.** $\\Sigma F={{m}}\\cdot1000\\,\\text{kg}\\cdot{{ak}}\\,\\text{m/s}^{2}\\cdot\\dfrac{1\\,\\text{kN}}{1000\\,\\text{N}}$",

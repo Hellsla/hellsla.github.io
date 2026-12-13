@@ -16,7 +16,7 @@
     "**Muunnokset.** Ei tarvita: massa on kilogrammoina.",
     "**Laskeminen.** $G={{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2}$",
     "**Vastaus.** $G={{a}}\\,\\text{N}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?.** Tarkistus: $\\dfrac{G}{m}=\\dfrac{ {{a}}\\,\\text{N} }{ {{m}}\\,\\text{kg} }\\approx{{g}}\\,\\text{N/kg}$. Tämä on sama kuin $g$."
+    "**Onko järkevä?** Tarkistus: $\\dfrac{G}{m}=\\dfrac{ {{a}}\\,\\text{N} }{ {{m}}\\,\\text{kg} }\\approx{{g}}\\,\\text{m/s}^{2}$. Tämä on sama kuin $g$."
    ]
   },
   "g-g": {
@@ -33,7 +33,7 @@
     "**Muunnokset.** Massa on grammoina, mutta kaavassa tarvitaan kilogrammoja: $1\\,\\text{g}=0{,}001\\,\\text{kg}$. Siis $m={{m}}\\cdot0{,}001\\,\\text{kg}$.",
     "**Laskeminen.** $G={{m}}\\cdot0{,}001\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2}$",
     "**Vastaus.** $G={{a}}\\,\\text{N}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?.** Tarkistus: $\\dfrac{G}{m}=\\dfrac{ {{a}}\\,\\text{N} }{ {{m}}\\cdot0{,}001\\,\\text{kg} }\\approx{{g}}\\,\\text{N/kg}$. Pieni esine painaa vain muutaman newtonin."
+    "**Onko järkevä?** Tarkistus: $\\dfrac{G}{m}=\\dfrac{ {{a}}\\,\\text{N} }{ {{m}}\\cdot0{,}001\\,\\text{kg} }\\approx{{g}}\\,\\text{m/s}^{2}$. Pieni esine painaa korkeintaan noin $10\\,\\text{N}$."
    ]
   },
   "g-kn": {
@@ -50,7 +50,7 @@
     "**Muunnokset.** Massa on tonneina ja tulos halutaan kilonewtoneina: $1\\,\\text{t}=1000\\,\\text{kg}$ ja $1\\,\\text{kN}=1000\\,\\text{N}$.",
     "**Laskeminen.** $G={{m}}\\cdot1000\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2}\\cdot\\dfrac{1\\,\\text{kN}}{1000\\,\\text{N}}$",
     "**Vastaus.** $G={{a}}\\,\\text{kN}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?.** Tarkistus: $\\dfrac{ {{a}}\\cdot1000\\,\\text{N} }{ {{m}}\\cdot1000\\,\\text{kg} }\\approx{{g}}\\,\\text{N/kg}$. Tonnin massan paino on noin $10\\,\\text{kN}$."
+    "**Onko järkevä?** Tarkistus: $\\dfrac{ {{a}}\\cdot1000\\,\\text{N} }{ {{m}}\\cdot1000\\,\\text{kg} }\\approx{{g}}\\,\\text{m/s}^{2}$. Yhden tonnin massaisen kappaleen paino on noin $10\\,\\text{kN}$."
    ]
   },
   "g-massa": {
@@ -67,7 +67,7 @@
     "**Muunnokset.** Ei tarvita: painovoima on newtoneina.",
     "**Laskeminen.** $m=\\dfrac{ {{G}}\\,\\text{N} }{ {{g}}\\,\\text{m/s}^{2} }$",
     "**Vastaus.** $m={{a}}\\,\\text{kg}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?.** Tarkistus: $mg={{a}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2}\\approx{{G}}\\,\\text{N}$. Tämä on annettu painovoima."
+    "**Onko järkevä?** Tarkistus: $mg={{a}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2}\\approx{{G}}\\,\\text{N}$. Tämä on annettu painovoima."
    ]
   }
  },

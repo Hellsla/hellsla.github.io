@@ -6,7 +6,7 @@
    "tilanne": {
     "jaapala": "Ice cubes with the total mass ${{m}}\\,\\text{g}$ melt at their melting point. The specific heat of fusion of ice is $ {{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$.",
     "jaalohkare": "An ice block has the mass ${{m}}\\,\\text{g}$ and melts at its melting point. The specific heat of fusion of ice is $ {{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$.",
-    "lumi": "A frozen snowball of mass ${{m}}\\,\\text{g}$ melts at its melting point. The specific heat of fusion of ice is $ {{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$."
+    "lumi": "An ice ball of mass ${{m}}\\,\\text{g}$ melts at its melting point. The specific heat of fusion of ice is $ {{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$."
    },
    "kysymys": "Calculate the heat transferred to the ice in $\\text{kJ}$.",
    "ratkaisu": [
@@ -33,7 +33,7 @@
     "**Conversions.** $r$ is in $\\text{kJ/kg}$, so the mass is converted to kilograms: $1\\,\\text{g}=\\dfrac{1}{1000}\\,\\text{kg}$, so $m=\\dfrac{ {{m}} }{1000}\\,\\text{kg}$.",
     "**Substitution.** $Q={{r}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}\\cdot\\dfrac{ {{m}} }{1000}\\,\\text{kg}$",
     "**Answer.** $Q={{a}}\\,\\text{kJ}$. The number of the mass has {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: less than a kilogram of water takes less than $ {{r}}\\,\\text{kJ}$. Vaporising takes far more heat than melting: the answer ${{a}}\\,\\text{kJ}$ is about 6.8 times the heat needed to melt the same mass."
+    "**Reasonableness.** Check: less than a kilogram of water takes less than $ {{r}}\\,\\text{kJ}$. Vaporising takes far more heat than melting: the answer ${{a}}\\,\\text{kJ}$ is about $6.8$ times the heat needed to melt the same mass."
    ]
   },
   "olomuoto-hoyrystyminen-mj": {
@@ -50,14 +50,14 @@
     "**Conversions.** The result comes out in kilojoules. The answer is asked in megajoules: $1\\,\\text{MJ}=1000\\,\\text{kJ}$, so the kilojoules are divided by $1000$.",
     "**Substitution.** $Q={{r}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}\\cdot{{m}}\\,\\text{kg}={{r}}\\cdot{{m}}\\,\\text{kJ}=\\dfrac{ {{r}}\\cdot{{m}} }{1000}\\,\\text{MJ}$",
     "**Answer.** $Q={{a}}\\,\\text{MJ}$. The number of the mass has {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: about $2.26\\,\\text{MJ}$ is needed per kilogram, so ${{m}}\\,\\text{kg}$ takes about ${{m}}$ times that, ${{a}}\\,\\text{MJ}$."
+    "**Reasonableness.** Check: about $2.26\\,\\text{MJ}$ is needed per kilogram, so ${{m}}\\,\\text{kg}$ takes about ${{m}}\\cdot2.26\\,\\text{MJ}$, that is ${{a}}\\,\\text{MJ}$."
    ]
   },
   "olomuoto-sulaminen-m": {
    "tilanne": {
     "jaahdytys": "The heat ${{Q}}\\,\\text{kJ}$ is transferred to ice, and the ice melts at its melting point. The specific heat of fusion of ice is $ {{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$.",
-    "jaatikko": "The heat ${{Q}}\\,\\text{kJ}$ is transferred to glacier ice, and the ice melts at its melting point. The specific heat of fusion of ice is $ {{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$.",
-    "jaakaappi": "The heat ${{Q}}\\,\\text{kJ}$ is transferred to ice from a freezer, and the ice melts at its melting point. The specific heat of fusion of ice is $ {{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$."
+    "jaatikko": "The heat ${{Q}}\\,\\text{kJ}$ is transferred to an ice block, and the ice melts at its melting point. The specific heat of fusion of ice is $ {{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$.",
+    "jaakaappi": "The heat ${{Q}}\\,\\text{kJ}$ is transferred to an ice cube, and the ice melts at its melting point. The specific heat of fusion of ice is $ {{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$."
    },
    "kysymys": "Calculate the mass of the ice that melts in $\\text{g}$.",
    "ratkaisu": [

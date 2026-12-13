@@ -15,14 +15,14 @@
     "**Formula.** $Q=cm\\Delta T$",
     "**Conversions.** The specific heat capacity is in $\\text{J/(kg·K)}$, so the result comes out in joules. The answer is asked in kilojoules: $1\\,\\text{kJ}=1000\\,\\text{J}$. The temperature change $\\Delta T$ is the same in kelvins and in degrees Celsius.",
     "**Substitution.** $Q={{c}}\\,\\dfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}\\cdot{{m}}\\,\\text{kg}\\cdot{{dT}}\\,\\text{K}={{c}}\\cdot{{m}}\\cdot{{dT}}\\,\\text{J}=\\dfrac{ {{c}}\\cdot{{m}}\\cdot{{dT}} }{1000}\\,\\text{kJ}$",
-    "**Answer.** $Q={{a}}\\,\\text{kJ}$. The given values has {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Answer.** $Q={{a}}\\,\\text{kJ}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
     "**Reasonableness.** Check: warming one kilogram by one kelvin takes $ {{c}}\\,\\text{J}$. With the mass ${{m}}\\,\\text{kg}$ and the change ${{dT}}\\,\\text{K}$ the heat is a multiple of this, and in kilojoules the number is a thousandth of the number of joules."
    ]
   },
   "lampomaara-vesi-g": {
    "tilanne": {
     "tee": "Water of mass ${{m}}\\,\\text{g}$ is heated for tea. The temperature of the water rises by ${{dT}}\\,\\text{K}$. The specific heat capacity of water is $ {{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$.",
-    "kylpy": "Washing water of mass ${{m}}\\,\\text{g}$ is warmed so that its temperature rises by ${{dT}}\\,\\text{K}$. The specific heat capacity of water is $ {{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$.",
+    "kylpy": "Water of mass ${{m}}\\,\\text{g}$ in a wash basin is warmed so that its temperature rises by ${{dT}}\\,\\text{K}$. The specific heat capacity of water is $ {{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$.",
     "keitto": "Water of mass ${{m}}\\,\\text{g}$ is heated in a pot. The temperature of the water rises by ${{dT}}\\,\\text{K}$. The specific heat capacity of water is $ {{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$."
    },
    "kysymys": "Calculate the heat transferred to the water in $\\text{kJ}$.",
@@ -32,8 +32,8 @@
     "**Formula.** $Q=cm\\Delta T$",
     "**Conversions.** The mass must be in kilograms because $c$ is in $\\text{kJ/(kg·K)}$: $1\\,\\text{g}=\\dfrac{1}{1000}\\,\\text{kg}$, so $m=\\dfrac{ {{m}} }{1000}\\,\\text{kg}$. The temperature change $\\Delta T$ is the same in kelvins and in degrees Celsius.",
     "**Substitution.** $Q={{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}\\cdot\\dfrac{ {{m}} }{1000}\\,\\text{kg}\\cdot{{dT}}\\,\\text{K}$",
-    "**Answer.** $Q={{a}}\\,\\text{kJ}$. The given values has {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: there is less than a kilogram of water, and warming one kilogram by one kelvin takes $ {{c}}\\,\\text{kJ}$. So the heat must be smaller than $ {{c}}\\,\\text{kJ}\\cdot{{dT}}$."
+    "**Answer.** $Q={{a}}\\,\\text{kJ}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: there is less than a kilogram of water, and warming one kilogram by one kelvin takes $ {{c}}\\,\\text{kJ}$. So the heat must be smaller than $ {{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}\\cdot1\\,\\text{kg}\\cdot{{dT}}\\,\\text{K}$."
    ]
   },
   "lampomaara-dt": {
@@ -49,7 +49,7 @@
     "**Formula.** $Q=cm\\Delta T\\;\\Rightarrow\\;\\Delta T=\\dfrac{Q}{cm}$",
     "**Conversions.** $c$ is in joules, so the heat is converted to joules: $1\\,\\text{kJ}=1000\\,\\text{J}$, so $Q={{Q}}\\cdot1000\\,\\text{J}$. The temperature change $\\Delta T$ is the same in kelvins and in degrees Celsius.",
     "**Substitution.** $\\Delta T=\\dfrac{ {{Q}}\\cdot1000\\,\\text{J} }{ {{c}}\\,\\dfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}\\cdot{{m}}\\,\\text{kg} }$",
-    "**Answer.** $\\Delta T={{a}}\\,\\text{K}$. The given values has {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Answer.** $\\Delta T={{a}}\\,\\text{K}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
     "**Reasonableness.** Check: with $\\Delta T={{a}}\\,\\text{K}$ the heat calculated back, $cm\\Delta T={{c}}\\cdot{{m}}\\cdot{{a}}\\,\\text{J}$, is about ${{Q}}\\cdot1000\\,\\text{J}$. The temperature does not rise by thousands of degrees either, so the number is believable."
    ]
   },
@@ -66,8 +66,8 @@
     "**Formula.** $Q=cm\\Delta T\\;\\Rightarrow\\;m=\\dfrac{Q}{c\\Delta T}$",
     "**Conversions.** The heat and $c$ are both in kilojoules, so the units cancel and the mass comes out in kilograms. The answer is asked in grams: $1\\,\\text{kg}=1000\\,\\text{g}$. The temperature change $\\Delta T$ is the same in kelvins and in degrees Celsius.",
     "**Substitution.** $m=\\dfrac{ {{Q}}\\,\\text{kJ} }{ {{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}\\cdot{{dT}}\\,\\text{K} }=\\dfrac{ {{Q}} }{ {{c}}\\cdot{{dT}} }\\,\\text{kg}=\\dfrac{ {{Q}} }{ {{c}}\\cdot{{dT}} }\\cdot1000\\,\\text{g}$",
-    "**Answer.** $m={{a}}\\,\\text{g}$. The given values has {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: $ {{a}}\\,\\text{g}$ is under a kilogram or a few kilograms of water, which fits a household container. Calculated back, $cm\\Delta T={{c}}\\,\\text{kJ/(kg·K)}\\cdot\\dfrac{ {{a}} }{1000}\\,\\text{kg}\\cdot{{dT}}\\,\\text{K}\\approx{{Q}}\\,\\text{kJ}$."
+    "**Answer.** $m={{a}}\\,\\text{g}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $ {{a}}\\,\\text{g}$ is under a kilogram of water, which fits a household container. Calculated back, $cm\\Delta T={{c}}\\,\\text{kJ/(kg·K)}\\cdot\\dfrac{ {{a}} }{1000}\\,\\text{kg}\\cdot{{dT}}\\,\\text{K}\\approx{{Q}}\\,\\text{kJ}$."
    ]
   }
  },

@@ -4,9 +4,9 @@
  "variantit": {
   "res-n": {
    "tilanne": {
-    "laatikko": "Laatikkoa työnnetään vaakasuoraan lattialla voimalla ${{f1}}\\,\\text{N}$ oikealle. Liukukitka vastustaa liikettä voimalla ${{f2}}\\,\\text{N}$ vasemmalle. Voiman $F_1$ suunta valitaan positiiviseksi.",
-    "lapset": "Kaksi lasta vetää samaa köyttä vastakkaisiin suuntiin. Toinen vetää voimalla ${{f1}}\\,\\text{N}$ oikealle. Toinen vetää voimalla ${{f2}}\\,\\text{N}$ vasemmalle. Voiman $F_1$ suunta valitaan positiiviseksi.",
-    "kelkka": "Kelkkaa vedetään lumella voimalla ${{f1}}\\,\\text{N}$ eteenpäin. Kitka ja ilmanvastus vastustavat liikettä yhteensä voimalla ${{f2}}\\,\\text{N}$ taaksepäin. Voiman $F_1$ suunta valitaan positiiviseksi."
+    "laatikko": "Laatikkoa työnnetään vaakasuoraan lattialla voimalla ${{f1}}\\,\\text{N}$ oikealle. Liukukitka vastustaa liikettä voimalla ${{f2}}\\,\\text{N}$ vasemmalle. Ensimmäinen voima on $F_1$ ja vastakkainen voima on $F_2$. Voiman $F_1$ suunta valitaan positiiviseksi.",
+    "lapset": "Kaksi lasta vetää samaa köyttä vastakkaisiin suuntiin. Toinen vetää voimalla ${{f1}}\\,\\text{N}$ oikealle. Toinen vetää voimalla ${{f2}}\\,\\text{N}$ vasemmalle. Ensimmäinen voima on $F_1$ ja vastakkainen voima on $F_2$. Voiman $F_1$ suunta valitaan positiiviseksi.",
+    "kelkka": "Kelkkaa vedetään lumella voimalla ${{f1}}\\,\\text{N}$ eteenpäin. Kitka ja ilmanvastus vastustavat liikettä yhteensä voimalla ${{f2}}\\,\\text{N}$ taaksepäin. Ensimmäinen voima on $F_1$ ja vastakkainen voima on $F_2$. Voiman $F_1$ suunta valitaan positiiviseksi."
    },
    "kysymys": "Laske kokonaisvoiman suuruus yksikössä $\\text{N}$.",
    "ratkaisu": [
@@ -16,14 +16,14 @@
     "**Muunnokset.** Ei tarvita: kaikki voimat ovat newtoneina.",
     "**Laskeminen.** $\\Sigma F={{f1}}\\,\\text{N}-{{f2}}\\,\\text{N}$",
     "**Vastaus.** $\\Sigma F={{a}}\\,\\text{N}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?.** Tarkistus: kokonaisvoima ${{a}}\\,\\text{N}$ on pienempi kuin suurempi voima ${{f1}}\\,\\text{N}$. Vastakkainen voima pienentää sitä. Lisäksi $ {{a}}\\,\\text{N}+{{f2}}\\,\\text{N}={{f1}}\\,\\text{N}$."
+    "**Onko järkevä?** Tarkistus: kokonaisvoima ${{a}}\\,\\text{N}$ on pienempi kuin suurempi voima ${{f1}}\\,\\text{N}$. Vastakkainen voima pienentää sitä. Lisäksi $ {{a}}\\,\\text{N}+{{f2}}\\,\\text{N}={{f1}}\\,\\text{N}$."
    ]
   },
   "res-kn": {
    "tilanne": {
-    "kuorma": "Kuorma-auton moottori työntää autoa eteenpäin voimalla ${{f1}}\\,\\text{kN}$. Vierintävastus ja ilmanvastus vastustavat liikettä yhteensä voimalla ${{f2}}\\,\\text{kN}$ taaksepäin. Voiman $F_1$ suunta valitaan positiiviseksi.",
-    "nosturi": "Nosturin vaijeri vetää kuormaa ylöspäin voimalla ${{f1}}\\,\\text{kN}$. Kuorman painovoima vetää sitä alaspäin voimalla ${{f2}}\\,\\text{kN}$. Voiman $F_1$ suunta valitaan positiiviseksi.",
-    "traktori": "Traktori vetää perävaunua eteenpäin voimalla ${{f1}}\\,\\text{kN}$. Vastusvoimat vastustavat liikettä yhteensä voimalla ${{f2}}\\,\\text{kN}$ taaksepäin. Voiman $F_1$ suunta valitaan positiiviseksi."
+    "kuorma": "Kuorma-auton moottori työntää autoa eteenpäin voimalla ${{f1}}\\,\\text{kN}$. Vierintävastus ja ilmanvastus vastustavat liikettä yhteensä voimalla ${{f2}}\\,\\text{kN}$ taaksepäin. Ensimmäinen voima on $F_1$ ja vastakkainen voima on $F_2$. Voiman $F_1$ suunta valitaan positiiviseksi.",
+    "hinaaja": "Hinaaja vetää proomua eteenpäin voimalla ${{f1}}\\,\\text{kN}$. Veden vastus vastustaa liikettä voimalla ${{f2}}\\,\\text{kN}$ taaksepäin. Ensimmäinen voima on $F_1$ ja vastakkainen voima on $F_2$. Voiman $F_1$ suunta valitaan positiiviseksi.",
+    "traktori": "Traktori vetää perävaunua eteenpäin voimalla ${{f1}}\\,\\text{kN}$. Vastusvoimat vastustavat liikettä yhteensä voimalla ${{f2}}\\,\\text{kN}$ taaksepäin. Ensimmäinen voima on $F_1$ ja vastakkainen voima on $F_2$. Voiman $F_1$ suunta valitaan positiiviseksi."
    },
    "kysymys": "Laske kokonaisvoiman suuruus yksikössä $\\text{kN}$.",
    "ratkaisu": [
@@ -33,7 +33,7 @@
     "**Muunnokset.** Ei tarvita: molemmat voimat ovat kilonewtoneina ja vastaus halutaan kilonewtoneina.",
     "**Laskeminen.** $\\Sigma F={{f1}}\\,\\text{kN}-{{f2}}\\,\\text{kN}$",
     "**Vastaus.** $\\Sigma F={{a}}\\,\\text{kN}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?.** Tarkistus: kokonaisvoima ${{a}}\\,\\text{kN}$ on pienempi kuin suurempi voima ${{f1}}\\,\\text{kN}$. Vastakkainen voima pienentää sitä. Lisäksi $ {{a}}\\,\\text{kN}+{{f2}}\\,\\text{kN}={{f1}}\\,\\text{kN}$."
+    "**Onko järkevä?** Tarkistus: kokonaisvoima ${{a}}\\,\\text{kN}$ on pienempi kuin suurempi voima ${{f1}}\\,\\text{kN}$. Vastakkainen voima pienentää sitä. Lisäksi $ {{a}}\\,\\text{kN}+{{f2}}\\,\\text{kN}={{f1}}\\,\\text{kN}$."
    ]
   },
   "res-sama": {
@@ -50,16 +50,16 @@
     "**Muunnokset.** Ei tarvita: kaikki voimat ovat newtoneina.",
     "**Laskeminen.** $\\Sigma F={{f1}}\\,\\text{N}+{{f2}}\\,\\text{N}$",
     "**Vastaus.** $\\Sigma F={{a}}\\,\\text{N}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?.** Tarkistus: kokonaisvoima ${{a}}\\,\\text{N}$ on suurempi kuin kumpikaan voima yksin. Näin pitää olla, kun voimat vaikuttavat samaan suuntaan."
+    "**Onko järkevä?** Tarkistus: kokonaisvoima ${{a}}\\,\\text{N}$ on suurempi kuin kumpikaan voima yksin. Näin pitää olla, kun voimat vaikuttavat samaan suuntaan."
    ]
   },
   "res-tuntematon": {
    "tilanne": {
-    "laatikko": "Laatikkoa työnnetään lattialla voimalla ${{f1}}\\,\\text{N}$ oikealle. Liukukitka vaikuttaa vasemmalle. Laatikkoon vaikuttava kokonaisvoima on ${{fk}}\\,\\text{N}$ oikealle. Voiman $F_1$ suunta valitaan positiiviseksi.",
-    "auto": "Pieni kärry kulkee tiellä. Moottori työntää sitä eteenpäin voimalla ${{f1}}\\,\\text{N}$. Vastusvoimat vaikuttavat taaksepäin. Kärryyn vaikuttava kokonaisvoima on ${{fk}}\\,\\text{N}$ eteenpäin. Voiman $F_1$ suunta valitaan positiiviseksi.",
-    "kelkka": "Kelkkaa vedetään lumella voimalla ${{f1}}\\,\\text{N}$ eteenpäin. Kitka ja ilmanvastus vaikuttavat taaksepäin. Kelkkaan vaikuttava kokonaisvoima on ${{fk}}\\,\\text{N}$ eteenpäin. Voiman $F_1$ suunta valitaan positiiviseksi."
+    "laatikko": "Laatikkoa työnnetään lattialla voimalla ${{f1}}\\,\\text{N}$ oikealle. Liukukitka vaikuttaa vasemmalle. Laatikkoon vaikuttava kokonaisvoima on ${{fk}}\\,\\text{N}$ oikealle. Ensimmäinen voima on $F_1$ ja vastakkainen voima on $F_2$. Voiman $F_1$ suunta valitaan positiiviseksi.",
+    "karry": "Kauppakärryä työnnetään lattialla voimalla ${{f1}}\\,\\text{N}$ eteenpäin. Vastusvoimat vaikuttavat taaksepäin. Kärryyn vaikuttava kokonaisvoima on ${{fk}}\\,\\text{N}$ eteenpäin. Ensimmäinen voima on $F_1$ ja vastakkainen voima on $F_2$. Voiman $F_1$ suunta valitaan positiiviseksi.",
+    "kelkka": "Kelkkaa vedetään lumella voimalla ${{f1}}\\,\\text{N}$ eteenpäin. Kitka ja ilmanvastus vaikuttavat taaksepäin. Kelkkaan vaikuttava kokonaisvoima on ${{fk}}\\,\\text{N}$ eteenpäin. Ensimmäinen voima on $F_1$ ja vastakkainen voima on $F_2$. Voiman $F_1$ suunta valitaan positiiviseksi."
    },
-   "kysymys": "Laske taaksepäin vaikuttavien voimien suuruus yksikössä $\\text{N}$.",
+   "kysymys": "Laske vastakkaiseen suuntaan vaikuttavan voiman $F_2$ suuruus yksikössä $\\text{N}$.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $F_1={{f1}}\\,\\text{N}$, $\\Sigma F={{fk}}\\,\\text{N}$. Kysytty: vastakkaisen voiman suuruus $F_2$ yksikössä $\\text{N}$.",
     "**Periaate.** Kaksi voimaa vaikuttaa samalla suoralla vastakkaisiin suuntiin. Silloin kokonaisvoima on suurempi voima miinus pienempi voima. Pienempi voima saadaan, kun suuremmasta voimasta vähennetään kokonaisvoima.",
@@ -67,7 +67,7 @@
     "**Muunnokset.** Ei tarvita: kaikki voimat ovat newtoneina.",
     "**Laskeminen.** $F_2={{f1}}\\,\\text{N}-{{fk}}\\,\\text{N}$",
     "**Vastaus.** $F_2={{a}}\\,\\text{N}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?.** Tarkistus: $F_1-F_2={{f1}}\\,\\text{N}-{{a}}\\,\\text{N}={{fk}}\\,\\text{N}$. Tämä on annettu kokonaisvoima. Vastakkainen voima on pienempi kuin $F_1$, koska kokonaisvoima osoittaa $F_1$:n suuntaan."
+    "**Onko järkevä?** Tarkistus: $F_1-F_2={{f1}}\\,\\text{N}-{{a}}\\,\\text{N}={{fk}}\\,\\text{N}$. Tämä on annettu kokonaisvoima. Vastakkainen voima on pienempi kuin $F_1$, koska kokonaisvoima osoittaa $F_1$:n suuntaan."
    ]
   }
  },

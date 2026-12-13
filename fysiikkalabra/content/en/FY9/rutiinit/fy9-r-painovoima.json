@@ -16,7 +16,7 @@
     "**Conversions.** Not needed: the mass is in kilograms.",
     "**Substitution.** $G={{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2}$",
     "**Answer.** $G={{a}}\\,\\text{N}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: $\\dfrac{G}{m}=\\dfrac{ {{a}}\\,\\text{N} }{ {{m}}\\,\\text{kg} }\\approx{{g}}\\,\\text{N/kg}$, which is the value of the acceleration of free fall."
+    "**Reasonableness.** Check: $\\dfrac{G}{m}=\\dfrac{ {{a}}\\,\\text{N} }{ {{m}}\\,\\text{kg} }\\approx{{g}}\\,\\text{m/s}^{2}$, which is the value of the acceleration of free fall."
    ]
   },
   "g-g": {
@@ -33,7 +33,7 @@
     "**Conversions.** The mass is in grams, but the formula needs kilograms: $1\\,\\text{g}=0.001\\,\\text{kg}$, so $m={{m}}\\cdot0.001\\,\\text{kg}$.",
     "**Substitution.** $G={{m}}\\cdot0.001\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2}$",
     "**Answer.** $G={{a}}\\,\\text{N}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: $\\dfrac{G}{m}=\\dfrac{ {{a}}\\,\\text{N} }{ {{m}}\\cdot0.001\\,\\text{kg} }\\approx{{g}}\\,\\text{N/kg}$. A small object weighs only a few newtons."
+    "**Reasonableness.** Check: $\\dfrac{G}{m}=\\dfrac{ {{a}}\\,\\text{N} }{ {{m}}\\cdot0.001\\,\\text{kg} }\\approx{{g}}\\,\\text{m/s}^{2}$. A small object weighs at most about $10\\,\\text{N}$."
    ]
   },
   "g-kn": {
@@ -50,7 +50,7 @@
     "**Conversions.** The mass is in tonnes and the result is wanted in kilonewtons: $1\\,\\text{t}=1000\\,\\text{kg}$ and $1\\,\\text{kN}=1000\\,\\text{N}$.",
     "**Substitution.** $G={{m}}\\cdot1000\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2}\\cdot\\dfrac{1\\,\\text{kN}}{1000\\,\\text{N}}$",
     "**Answer.** $G={{a}}\\,\\text{kN}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: $\\dfrac{ {{a}}\\cdot1000\\,\\text{N} }{ {{m}}\\cdot1000\\,\\text{kg} }\\approx{{g}}\\,\\text{N/kg}$. The weight of a one-tonne mass is about $10\\,\\text{kN}$."
+    "**Reasonableness.** Check: $\\dfrac{ {{a}}\\cdot1000\\,\\text{N} }{ {{m}}\\cdot1000\\,\\text{kg} }\\approx{{g}}\\,\\text{m/s}^{2}$. The weight of an object with a mass of one tonne is about $10\\,\\text{kN}$."
    ]
   },
   "g-massa": {

@@ -16,7 +16,7 @@
     "**Muunnokset.** Ei tarvita: massa on kilogrammoina.",
     "**Sijoitus.** $G={{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2}$",
     "**Vastaus.** $G={{a}}\\,\\text{N}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Tarkistus: $\\dfrac{G}{m}=\\dfrac{ {{a}}\\,\\text{N} }{ {{m}}\\,\\text{kg} }\\approx{{g}}\\,\\text{N/kg}$, mikä on putoamiskiihtyvyyden arvo."
+    "**Järkevyys.** Tarkistus: $\\dfrac{G}{m}=\\dfrac{ {{a}}\\,\\text{N} }{ {{m}}\\,\\text{kg} }\\approx{{g}}\\,\\text{m/s}^{2}$, mikä on putoamiskiihtyvyyden arvo."
    ]
   },
   "g-g": {
@@ -33,7 +33,7 @@
     "**Muunnokset.** Massa on grammoina, mutta kaavassa tarvitaan kilogrammoja: $1\\,\\text{g}=0{,}001\\,\\text{kg}$, joten $m={{m}}\\cdot0{,}001\\,\\text{kg}$.",
     "**Sijoitus.** $G={{m}}\\cdot0{,}001\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2}$",
     "**Vastaus.** $G={{a}}\\,\\text{N}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Tarkistus: $\\dfrac{G}{m}=\\dfrac{ {{a}}\\,\\text{N} }{ {{m}}\\cdot0{,}001\\,\\text{kg} }\\approx{{g}}\\,\\text{N/kg}$. Pieni esine painaa vain muutaman newtonin."
+    "**Järkevyys.** Tarkistus: $\\dfrac{G}{m}=\\dfrac{ {{a}}\\,\\text{N} }{ {{m}}\\cdot0{,}001\\,\\text{kg} }\\approx{{g}}\\,\\text{m/s}^{2}$. Pieni esine painaa korkeintaan noin $10\\,\\text{N}$."
    ]
   },
   "g-kn": {
@@ -50,7 +50,7 @@
     "**Muunnokset.** Massa on tonneina ja tulos halutaan kilonewtoneina: $1\\,\\text{t}=1000\\,\\text{kg}$ ja $1\\,\\text{kN}=1000\\,\\text{N}$.",
     "**Sijoitus.** $G={{m}}\\cdot1000\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2}\\cdot\\dfrac{1\\,\\text{kN}}{1000\\,\\text{N}}$",
     "**Vastaus.** $G={{a}}\\,\\text{kN}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Tarkistus: $\\dfrac{ {{a}}\\cdot1000\\,\\text{N} }{ {{m}}\\cdot1000\\,\\text{kg} }\\approx{{g}}\\,\\text{N/kg}$. Tonnin massan paino on noin $10\\,\\text{kN}$."
+    "**Järkevyys.** Tarkistus: $\\dfrac{ {{a}}\\cdot1000\\,\\text{N} }{ {{m}}\\cdot1000\\,\\text{kg} }\\approx{{g}}\\,\\text{m/s}^{2}$. Yhden tonnin massaisen kappaleen paino on noin $10\\,\\text{kN}$."
    ]
   },
   "g-massa": {

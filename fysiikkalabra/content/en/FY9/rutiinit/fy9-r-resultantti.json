@@ -4,9 +4,9 @@
  "variantit": {
   "res-n": {
    "tilanne": {
-    "laatikko": "A crate is pushed horizontally across a floor with a force of ${{f1}}\\,\\text{N}$ to the right. Sliding friction opposes the motion with a force of ${{f2}}\\,\\text{N}$ to the left. The direction of the force $F_1$ is taken as positive.",
-    "lapset": "Two children pull the same rope in opposite directions. One pulls with a force of ${{f1}}\\,\\text{N}$ to the right and the other with a force of ${{f2}}\\,\\text{N}$ to the left. The direction of the force $F_1$ is taken as positive.",
-    "kelkka": "A sledge is pulled over snow with a force of ${{f1}}\\,\\text{N}$ forwards. Friction and air resistance oppose the motion with a total force of ${{f2}}\\,\\text{N}$ backwards. The direction of the force $F_1$ is taken as positive."
+    "laatikko": "A crate is pushed horizontally across a floor with a force of ${{f1}}\\,\\text{N}$ to the right. Sliding friction opposes the motion with a force of ${{f2}}\\,\\text{N}$ to the left. Call the first force $F_1$ and the opposing force $F_2$. The direction of $F_1$ is taken as positive.",
+    "lapset": "Two children pull the same rope in opposite directions. One pulls with a force of ${{f1}}\\,\\text{N}$ to the right and the other with a force of ${{f2}}\\,\\text{N}$ to the left. Call the first force $F_1$ and the opposing force $F_2$. The direction of $F_1$ is taken as positive.",
+    "kelkka": "A sledge is pulled over snow with a force of ${{f1}}\\,\\text{N}$ forwards. Friction and air resistance oppose the motion with a total force of ${{f2}}\\,\\text{N}$ backwards. Call the first force $F_1$ and the opposing force $F_2$. The direction of $F_1$ is taken as positive."
    },
    "kysymys": "Calculate the magnitude of the net force in $\\text{N}$.",
    "ratkaisu": [
@@ -21,9 +21,9 @@
   },
   "res-kn": {
    "tilanne": {
-    "kuorma": "A lorry's engine drives it forwards with a force of ${{f1}}\\,\\text{kN}$. Rolling resistance and air resistance oppose the motion with a total force of ${{f2}}\\,\\text{kN}$ backwards. The direction of the force $F_1$ is taken as positive.",
-    "nosturi": "A crane cable pulls a load upwards with a force of ${{f1}}\\,\\text{kN}$. The gravitational force pulls the load downwards with a force of ${{f2}}\\,\\text{kN}$. The direction of the force $F_1$ is taken as positive.",
-    "traktori": "A tractor pulls a trailer forwards with a force of ${{f1}}\\,\\text{kN}$. Resistive forces oppose the motion with a total force of ${{f2}}\\,\\text{kN}$ backwards. The direction of the force $F_1$ is taken as positive."
+    "kuorma": "A lorry's engine drives it forwards with a force of ${{f1}}\\,\\text{kN}$. Rolling resistance and air resistance oppose the motion with a total force of ${{f2}}\\,\\text{kN}$ backwards. Call the first force $F_1$ and the opposing force $F_2$. The direction of $F_1$ is taken as positive.",
+    "hinaaja": "A tug pulls a barge forwards with a force of ${{f1}}\\,\\text{kN}$. Water resistance opposes the motion with a force of ${{f2}}\\,\\text{kN}$ backwards. Call the first force $F_1$ and the opposing force $F_2$. The direction of $F_1$ is taken as positive.",
+    "traktori": "A tractor pulls a trailer forwards with a force of ${{f1}}\\,\\text{kN}$. Resistive forces oppose the motion with a total force of ${{f2}}\\,\\text{kN}$ backwards. Call the first force $F_1$ and the opposing force $F_2$. The direction of $F_1$ is taken as positive."
    },
    "kysymys": "Calculate the magnitude of the net force in $\\text{kN}$.",
    "ratkaisu": [
@@ -55,11 +55,11 @@
   },
   "res-tuntematon": {
    "tilanne": {
-    "laatikko": "A crate is pushed across a floor with a force of ${{f1}}\\,\\text{N}$ to the right. Sliding friction acts to the left. The net force on the crate is ${{fk}}\\,\\text{N}$ to the right. The direction of the force $F_1$ is taken as positive.",
-    "auto": "A small cart moves along a road. Its motor pushes it forwards with a force of ${{f1}}\\,\\text{N}$. Resistive forces act backwards. The net force on the cart is ${{fk}}\\,\\text{N}$ forwards. The direction of the force $F_1$ is taken as positive.",
-    "kelkka": "A sledge is pulled over snow with a force of ${{f1}}\\,\\text{N}$ forwards. Friction and air resistance act backwards. The net force on the sledge is ${{fk}}\\,\\text{N}$ forwards. The direction of the force $F_1$ is taken as positive."
+    "laatikko": "A crate is pushed across a floor with a force of ${{f1}}\\,\\text{N}$ to the right. Sliding friction acts to the left. The net force on the crate is ${{fk}}\\,\\text{N}$ to the right. Call the first force $F_1$ and the opposing force $F_2$. The direction of $F_1$ is taken as positive.",
+    "karry": "A shopping trolley is pushed across a floor with a force of ${{f1}}\\,\\text{N}$ forwards. Resistive forces act backwards. The net force on the trolley is ${{fk}}\\,\\text{N}$ forwards. Call the first force $F_1$ and the opposing force $F_2$. The direction of $F_1$ is taken as positive.",
+    "kelkka": "A sledge is pulled over snow with a force of ${{f1}}\\,\\text{N}$ forwards. Friction and air resistance act backwards. The net force on the sledge is ${{fk}}\\,\\text{N}$ forwards. Call the first force $F_1$ and the opposing force $F_2$. The direction of $F_1$ is taken as positive."
    },
-   "kysymys": "Calculate the magnitude of the backward forces in $\\text{N}$.",
+   "kysymys": "Calculate the magnitude of the opposing force $F_2$ in $\\text{N}$.",
    "ratkaisu": [
     "**Given and asked.** Given: $F_1={{f1}}\\,\\text{N}$, $\\Sigma F={{fk}}\\,\\text{N}$. Asked: the magnitude of the opposing force $F_2$ in $\\text{N}$.",
     "**Principle.** When two forces act along the same line in opposite directions, the net force is the larger force minus the smaller force. When the net force and the larger force are known, the smaller force is found by subtracting the net force from the larger force.",

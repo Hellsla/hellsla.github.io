@@ -16,7 +16,7 @@
     "**Muunnokset.** Ei tarvita: massa on kilogrammoina ja kiihtyvyys yksikössä $\\text{m/s}^{2}$.",
     "**Laskeminen.** $\\Sigma F={{m}}\\,\\text{kg}\\cdot{{ak}}\\,\\text{m/s}^{2}$",
     "**Vastaus.** $\\Sigma F={{a}}\\,\\text{N}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?.** Tarkistus: $\\dfrac{\\Sigma F}{m}=\\dfrac{ {{a}}\\,\\text{N} }{ {{m}}\\,\\text{kg} }\\approx{{ak}}\\,\\text{m/s}^{2}$. Kokonaisvoima on pieni verrattuna saman massan painoon, koska kiihtyvyys on paljon pienempi kuin $g$."
+    "**Onko järkevä?** Tarkistus: $\\dfrac{\\Sigma F}{m}=\\dfrac{ {{a}}\\,\\text{N} }{ {{m}}\\,\\text{kg} }\\approx{{ak}}\\,\\text{m/s}^{2}$. Kokonaisvoima on pienempi kuin saman massan paino, koska kiihtyvyys on pienempi kuin $g$."
    ]
   },
   "n2-a": {
@@ -33,7 +33,7 @@
     "**Muunnokset.** Ei tarvita: voima on newtoneina ja massa kilogrammoina.",
     "**Laskeminen.** $a=\\dfrac{ {{fk}}\\,\\text{N} }{ {{m}}\\,\\text{kg} }$",
     "**Vastaus.** $a={{a}}\\,\\text{m/s}^{2}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?.** Tarkistus: $ma={{m}}\\,\\text{kg}\\cdot{{a}}\\,\\text{m/s}^{2}\\approx{{fk}}\\,\\text{N}$. Tämä on annettu kokonaisvoima. Arkipäivän kiihtyvyys on selvästi pienempi kuin $g$."
+    "**Onko järkevä?** Tarkistus: $ma={{m}}\\,\\text{kg}\\cdot{{a}}\\,\\text{m/s}^{2}\\approx{{fk}}\\,\\text{N}$. Tämä on annettu kokonaisvoima. Kiihtyvyys on pienempi kuin $g$."
    ]
   },
   "n2-m": {
@@ -50,7 +50,7 @@
     "**Muunnokset.** Ei tarvita: voima on newtoneina ja kiihtyvyys yksikössä $\\text{m/s}^{2}$.",
     "**Laskeminen.** $m=\\dfrac{ {{fk}}\\,\\text{N} }{ {{ak}}\\,\\text{m/s}^{2} }$",
     "**Vastaus.** $m={{a}}\\,\\text{kg}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?.** Tarkistus: $ma={{a}}\\,\\text{kg}\\cdot{{ak}}\\,\\text{m/s}^{2}\\approx{{fk}}\\,\\text{N}$. Tämä on annettu kokonaisvoima."
+    "**Onko järkevä?** Tarkistus: $ma={{a}}\\,\\text{kg}\\cdot{{ak}}\\,\\text{m/s}^{2}\\approx{{fk}}\\,\\text{N}$. Tämä on annettu kokonaisvoima."
    ]
   },
   "n2-kn": {
@@ -67,7 +67,7 @@
     "**Muunnokset.** Massa on tonneina ja tulos halutaan kilonewtoneina: $1\\,\\text{t}=1000\\,\\text{kg}$ ja $1\\,\\text{kN}=1000\\,\\text{N}$.",
     "**Laskeminen.** $\\Sigma F={{m}}\\cdot1000\\,\\text{kg}\\cdot{{ak}}\\,\\text{m/s}^{2}\\cdot\\dfrac{1\\,\\text{kN}}{1000\\,\\text{N}}$",
     "**Vastaus.** $\\Sigma F={{a}}\\,\\text{kN}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?.** Tarkistus: $\\dfrac{ {{a}}\\cdot1000\\,\\text{N} }{ {{m}}\\cdot1000\\,\\text{kg} }\\approx{{ak}}\\,\\text{m/s}^{2}$. Kokonaisvoima on pienempi kuin saman kappaleen paino, koska kiihtyvyys on pienempi kuin $g$."
+    "**Onko järkevä?** Tarkistus: $\\dfrac{ {{a}}\\cdot1000\\,\\text{N} }{ {{m}}\\cdot1000\\,\\text{kg} }\\approx{{ak}}\\,\\text{m/s}^{2}$. Kokonaisvoima on pienempi kuin saman kappaleen paino, koska kiihtyvyys on pienempi kuin $g$."
    ]
   }
  },

@@ -6,7 +6,7 @@
    "tilanne": {
     "jaapala": "Jääpalat, joiden massa on yhteensä ${{m}}\\,\\text{g}$, sulavat sulamispisteessään. Jään ominaissulamislämpö on $ {{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$.",
     "jaalohkare": "Jäälohkareen massa on ${{m}}\\,\\text{g}$, ja se sulaa sulamispisteessään. Jään ominaissulamislämpö on $ {{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$.",
-    "lumi": "Jäätynyt lumipallo, jonka massa on ${{m}}\\,\\text{g}$, sulaa sulamispisteessään. Jään ominaissulamislämpö on $ {{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$."
+    "lumi": "Jääpallo, jonka massa on ${{m}}\\,\\text{g}$, sulaa sulamispisteessään. Jään ominaissulamislämpö on $ {{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$."
    },
    "kysymys": "Laske jäähän siirtyvä lämpömäärä yksikössä $\\text{kJ}$.",
    "ratkaisu": [
@@ -33,7 +33,7 @@
     "**Muunnokset.** $r$ on yksikössä $\\text{kJ/kg}$, joten massa muunnetaan kilogrammoiksi: $1\\,\\text{g}=\\dfrac{1}{1000}\\,\\text{kg}$, joten $m=\\dfrac{ {{m}} }{1000}\\,\\text{kg}$.",
     "**Sijoitus.** $Q={{r}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}\\cdot\\dfrac{ {{m}} }{1000}\\,\\text{kg}$",
     "**Vastaus.** $Q={{a}}\\,\\text{kJ}$. Massan luvussa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Tarkistus: alle kilogramma vettä vaatii alle $ {{r}}\\,\\text{kJ}$. Höyrystäminen vaatii paljon enemmän lämpömäärää kuin sulattaminen: vastaus ${{a}}\\,\\text{kJ}$ on noin 6,8 kertaa saman massan sulattamiseen tarvittava lämpömäärä."
+    "**Järkevyys.** Tarkistus: alle kilogramma vettä vaatii alle $ {{r}}\\,\\text{kJ}$. Höyrystäminen vaatii paljon enemmän lämpömäärää kuin sulattaminen: vastaus ${{a}}\\,\\text{kJ}$ on noin $6{,}8$ kertaa saman massan sulattamiseen tarvittava lämpömäärä."
    ]
   },
   "olomuoto-hoyrystyminen-mj": {
@@ -50,14 +50,14 @@
     "**Muunnokset.** Tulos tulee kilojouleina. Vastaus kysytään megajouleina: $1\\,\\text{MJ}=1000\\,\\text{kJ}$, joten kilojoulet jaetaan luvulla $1000$.",
     "**Sijoitus.** $Q={{r}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}\\cdot{{m}}\\,\\text{kg}={{r}}\\cdot{{m}}\\,\\text{kJ}=\\dfrac{ {{r}}\\cdot{{m}} }{1000}\\,\\text{MJ}$",
     "**Vastaus.** $Q={{a}}\\,\\text{MJ}$. Massan luvussa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Tarkistus: jokaista kilogrammaa kohti tarvitaan noin $2{,}26\\,\\text{MJ}$, joten ${{m}}\\,\\text{kg}$ vaatii noin ${{m}}$-kertaisen lämpömäärän, ${{a}}\\,\\text{MJ}$."
+    "**Järkevyys.** Tarkistus: jokaista kilogrammaa kohti tarvitaan noin $2{,}26\\,\\text{MJ}$, joten ${{m}}\\,\\text{kg}$ vaatii noin ${{m}}\\cdot2{,}26\\,\\text{MJ}$, eli ${{a}}\\,\\text{MJ}$."
    ]
   },
   "olomuoto-sulaminen-m": {
    "tilanne": {
     "jaahdytys": "Jäähän siirtyy lämpömäärä ${{Q}}\\,\\text{kJ}$, ja jää sulaa sulamispisteessään. Jään ominaissulamislämpö on $ {{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$.",
-    "jaatikko": "Jäätikön jäähän siirtyy lämpömäärä ${{Q}}\\,\\text{kJ}$, ja jää sulaa sulamispisteessään. Jään ominaissulamislämpö on $ {{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$.",
-    "jaakaappi": "Pakastimen jäähän siirtyy lämpömäärä ${{Q}}\\,\\text{kJ}$, ja jää sulaa sulamispisteessään. Jään ominaissulamislämpö on $ {{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$."
+    "jaatikko": "Jäälohkareeseen siirtyy lämpömäärä ${{Q}}\\,\\text{kJ}$, ja jää sulaa sulamispisteessään. Jään ominaissulamislämpö on $ {{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$.",
+    "jaakaappi": "Jääpalaan siirtyy lämpömäärä ${{Q}}\\,\\text{kJ}$, ja jää sulaa sulamispisteessään. Jään ominaissulamislämpö on $ {{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$."
    },
    "kysymys": "Laske sulaneen jään massa yksikössä $\\text{g}$.",
    "ratkaisu": [

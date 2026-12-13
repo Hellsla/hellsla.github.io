@@ -16,14 +16,14 @@
     "**Conversions.** Not needed: the mass is in kilograms and the acceleration in $\\text{m/s}^{2}$.",
     "**Substitution.** $\\Sigma F={{m}}\\,\\text{kg}\\cdot{{ak}}\\,\\text{m/s}^{2}$",
     "**Answer.** $\\Sigma F={{a}}\\,\\text{N}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: $\\dfrac{\\Sigma F}{m}=\\dfrac{ {{a}}\\,\\text{N} }{ {{m}}\\,\\text{kg} }\\approx{{ak}}\\,\\text{m/s}^{2}$. The net force is small compared with the weight of the same mass, because the acceleration is much smaller than $g$."
+    "**Reasonableness.** Check: $\\dfrac{\\Sigma F}{m}=\\dfrac{ {{a}}\\,\\text{N} }{ {{m}}\\,\\text{kg} }\\approx{{ak}}\\,\\text{m/s}^{2}$. The net force is smaller than the weight of the same mass, because the acceleration is smaller than $g$."
    ]
   },
   "n2-a": {
    "tilanne": {
-    "karry": "A shopping trolley has a mass of ${{m}}\\,\\text{kg}$ and the net force on it is ${{fk}}\\,\\text{N}$ along its motion.",
-    "pyora": "A cyclist and bicycle have a total mass of ${{m}}\\,\\text{kg}$ and the net force on them is ${{fk}}\\,\\text{N}$ along the motion.",
-    "kelkka": "A child and a sledge have a total mass of ${{m}}\\,\\text{kg}$ and the net force on them is ${{fk}}\\,\\text{N}$ along the motion."
+    "karry": "A shopping trolley has a mass of ${{m}}\\,\\text{kg}$ and the net force on it is ${{fk}}\\,\\text{N}$ in the direction of motion.",
+    "pyora": "A cyclist and bicycle have a total mass of ${{m}}\\,\\text{kg}$ and the net force on them is ${{fk}}\\,\\text{N}$ in the direction of motion.",
+    "kelkka": "A child and a sledge have a total mass of ${{m}}\\,\\text{kg}$ and the net force on them is ${{fk}}\\,\\text{N}$ in the direction of motion."
    },
    "kysymys": "Calculate the acceleration in $\\text{m/s}^{2}$.",
    "ratkaisu": [
@@ -33,7 +33,7 @@
     "**Conversions.** Not needed: the force is in newtons and the mass in kilograms.",
     "**Substitution.** $a=\\dfrac{ {{fk}}\\,\\text{N} }{ {{m}}\\,\\text{kg} }$",
     "**Answer.** $a={{a}}\\,\\text{m/s}^{2}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: $ma={{m}}\\,\\text{kg}\\cdot{{a}}\\,\\text{m/s}^{2}\\approx{{fk}}\\,\\text{N}$, which is the given net force. An everyday acceleration is clearly smaller than $g$."
+    "**Reasonableness.** Check: $ma={{m}}\\,\\text{kg}\\cdot{{a}}\\,\\text{m/s}^{2}\\approx{{fk}}\\,\\text{N}$, which is the given net force. The acceleration is smaller than $g$."
    ]
   },
   "n2-m": {
