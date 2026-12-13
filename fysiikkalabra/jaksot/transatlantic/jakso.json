@@ -581,8 +581,8 @@
           "type": "kuva",
           "id": "case-iceye-fig",
           "file": "case-iceye.svg",
-          "alt": "Diagram, side view. A satellite with two solar panels flies along a dotted orbit line from left to right. Faded copies of it at the left and the right show earlier and later positions. From each position a dashed line looks sideways and down at the same pink patch on the curved ground; the solid beam from the middle position is a pair of lines.",
-          "caption": "A SAR satellite looks sideways at the ground while it flies past (schematic, not to scale). It sees the same patch from many positions along its orbit.",
+          "alt": "Diagram, side view. A satellite with two solar panels flies along a dotted orbit line from left to right. Faded copies of it at the left and the right show earlier and later positions. From each position a dashed line leads to the same pink patch on the curved ground, which lies directly under the middle position; the solid beam from the middle position is a pair of lines.",
+          "caption": "A SAR satellite looks sideways at the ground while it flies past, and sees the same patch from many positions along its orbit (schematic, not to scale; the real beam points to the side of the ground track, out of this drawing).",
           "size": "small"
         },
         {
@@ -620,8 +620,8 @@
           "type": "kuva",
           "id": "case-rocketlab-fig",
           "file": "case-rocketlab.svg",
-          "alt": "Block diagram with symbols and arrows. A battery sends power along an arrow to an electric motor, drawn as a pink wheel. The motor turns a pump, drawn as a circle with a spiral. Two tanks below the pump feed it through pipes. An arrow leads from the pump to an engine with a bell-shaped nozzle and a pink flame.",
-          "caption": "Block diagram of an electric-pump-fed engine (simplified): battery, electric motor, pump, engine. The two tanks supply the propellants (fuel and oxygen) that the pump pushes into the engine.",
+          "alt": "Block diagram with symbols and pipes. A battery on the left sends power to two electric motors, drawn as pink circles. Each motor turns its own pump, drawn as a circle with a spiral: one pump above and one below. Each pump takes propellant from its own tank at the far left and pushes it along a separate pipe into the chamber of an engine on the right. The engine narrows to a throat and widens into a bell-shaped nozzle with a pink flame.",
+          "caption": "Block diagram of an electric-pump-fed engine (simplified): the battery powers electric motors, the motors drive the fuel and oxygen pumps, and the pumps push the propellants into the engine.",
           "size": "small"
         },
         {
@@ -696,7 +696,7 @@
           "type": "kuva",
           "id": "case-kuva-fig",
           "file": "case-kuva.svg",
-          "alt": "Diagram. The Sun at the upper left lights two leaves on the ground. A satellite with two panels is above them. Dotted lines go from the leaves up to the satellite. Inside the satellite, light fans out into five thin lines that end on a strip of five narrow bands. At the right, a small graph shows two curves, a solid pink one and a dotted dark one, each with its own peaks and dips.",
+          "alt": "Diagram. The Sun at the upper left lights two leaves on the ground. A satellite with two panels is above them. Dotted lines go from the leaves up to the satellite. Below the satellite, the light fans out into five thin lines that end on a strip of five narrow bands. At the right, a small graph shows two curves, a solid pink one and a dotted dark one, each with its own peaks and dips.",
           "caption": "The idea of hyperspectral imaging (schematic): the light from the ground is split into many narrow wavelength bands, and each material gives its own curve across the bands.",
           "size": "small"
         },
@@ -715,7 +715,7 @@
           "type": "kuva",
           "id": "case-varda-fig",
           "file": "case-varda.svg",
-          "alt": "Diagram. A capsule falls along a dotted curve towards the curved Earth. Wavy lines on its front side show the hot air, and its pink heat shield faces forward. At the lower right a second capsule hangs under a pink parachute above the ground.",
+          "alt": "Diagram. A capsule falls along a dotted curve towards the curved Earth, with its pink heat shield facing the direction of travel. Wavy lines in front of the shield show the hot air. At the lower right a second capsule hangs under a pink parachute above the ground.",
           "caption": "A capsule returning from orbit (schematic): first the heat shield faces the hot air, then a parachute slows the capsule for landing.",
           "size": "small"
         },

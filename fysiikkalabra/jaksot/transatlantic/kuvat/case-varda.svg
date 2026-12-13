@@ -2,7 +2,7 @@
 <g stroke="var(--kr-navy,#012169)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none">
 <path d="M10 290Q240 210 470 290" fill="var(--kr-pink,#FCA5C7)" fill-opacity=".22"/>
 <path d="M40 40C150 60 220 110 270 190" stroke-dasharray="2 9"/>
-<g transform="translate(150 100) rotate(40)"><path d="M-26 -16H26L40 20H-40Z" fill="var(--surface,#fff)"/><path d="M-40 20Q0 38 40 20" fill="var(--kr-pink,#FCA5C7)"/><path d="M-46 38Q-30 52 -14 38T18 38T46 38" opacity=".8"/><path d="M-34 52Q-18 66 -2 52T30 52" opacity=".6"/></g>
+<g transform="translate(137 70) rotate(-60)"><path d="M-26 -16H26L40 20H-40Z" fill="var(--surface,#fff)"/><path d="M-40 20Q0 38 40 20" fill="var(--kr-pink,#FCA5C7)"/><path d="M-46 38Q-30 52 -14 38T18 38T46 38" opacity=".8"/><path d="M-34 52Q-18 66 -2 52T30 52" opacity=".6"/></g>
 <path d="M380 130C380 90 450 90 450 130Z" fill="var(--kr-pink,#FCA5C7)"/><path d="M380 130L408 190M450 130L422 190M415 130V190"/><path d="M396 190H434L440 220H390Z" fill="var(--surface,#fff)"/><path d="M390 220Q415 232 440 220" fill="var(--kr-pink,#FCA5C7)"/>
 <path d="M350 280H470"/>
 </g>
