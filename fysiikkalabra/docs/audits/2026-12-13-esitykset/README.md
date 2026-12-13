@@ -41,6 +41,8 @@ Kaikki selaimella tehty mittaus on toistettavissa: esitykset tarjoiltiin rakenne
 
 ## Päätökset opettajalle (suosituksineen)
 
+**Tila: hyväksytty (B 413).** Koordinaattori välitti 2026-12-13, että opettaja vastasi päätöksiin 1–12 "kyllä kaikkiin suosituksen mukaan". Sanatarkka kirjaus tulee koordinaattorin docs-PR:llä `docs/hyvaksynnat.md`:hen mainiin; kunnes se on siellä, tämä merkintä on välitetty tieto eikä itsessään hyväksyntä (juuren `CLAUDE.md` sääntö 5). Toteutus 87.x aloitetaan PR kerrallaan koordinaattorin kautta.
+
 1. **Kielitietoisen dia 12 heiluri: oppilastyö vai tahaton virhe?** Lähteistä ei voi päätellä. *Suositus:* merkitse "Opiskelijan vastaus A/B (virheet säilytetty)", korosta virheet reveal-askeleella, lisää korjattu rivi 0,99 m ja keskustelukysymys. Jos tahaton: korjaa fi+en.
 2. **Katalogivaihtoehto:** A lista / B ruudukko / **C esittelyesitys + ryhmitellyt kortit**. *Suositus:* C. Ryhmittely portfolion kolmen kysymyksen mukaan on sisällöllinen päätös (mikä esitys mihin).
 3. **Tietosuojadian korvaava teksti** (reflective 2): hyväksytäänkö ehdotettu 46/48 sanan teksti ja päiväys? *Suositus:* kyllä, mutta tarjoajaehdot tarkistetaan viralliselta sivulta ennen julkaisua (tässä vain Anthropic luettu).
