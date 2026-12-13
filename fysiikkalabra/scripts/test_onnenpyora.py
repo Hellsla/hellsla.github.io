@@ -29,6 +29,10 @@ In a browser:
   - round (Kierros: kaikki vastaavat; names, questions, name + question): nobody twice before everyone has answered, counter x/n beside the wheel,
     a notice and the full wheel when a new round starts, Nollaa and list edits start over, nothing stored
   - symbol buttons: every control of the wheel has an aria-label equal to its title (Finnish and English) and no long visible text
+  - Peruuta / Tee uudelleen (work queue 76.9, the classroom screen's board): one history per board (Taulu 1 vs Taulu 2) of pen strokes, shapes,
+    erasing, text, Tyhjennä and Ctrl+A clearing; several steps back and forth, a new change ends the redo line, at most 50 steps, Ctrl+Z / Cmd+Z and
+    Ctrl+Y / Ctrl+Shift+Z, buttons disabled when there is nothing to undo or redo, aria-labels, fi/en, touch at 360 px; Tallenna / Avaa keep
+    the file format (the undone state is what is saved; an old file opens; no history in any file or storage); no network request
   - 390 px wide: the card fits the screen, the buttons are at least 40 px high, nothing sticks out
 Exit status 1 on any failure."""
 import os, pathlib, sys
@@ -715,6 +719,155 @@ with sync_playwright() as pw:
             page.click("#wheelBig"); page.wait_for_timeout(200)
             page.screenshot(path=os.path.join(SHOTS, f"onnenpyora-{w}-pisteet-isona.png"))
             ctx.close()
+
+    # ---- Peruuta / Tee uudelleen: one history per board (work queue 76.9) ----------------------------------------------
+    INK = "(() => { const c = document.getElementById('drawCanvas'); const d = c.getContext('2d').getImageData(0, 0, c.width, c.height).data; let n = 0; for (let i = 3; i < d.length; i += 4) if (d[i]) n++; return n; })()"
+    ST = lambda page: page.evaluate("document.getElementById('editor').innerText.replace(/\\s+/g, ' ').trim()")
+    UNDO_OFF = lambda page: page.is_disabled("#undoBtn")
+    REDO_OFF = lambda page: page.is_disabled("#redoBtn")
+
+    def board_page(width=1280, height=720, touch=False):
+        ctx, page, reqs, errs = open_page(br, width=width, height=height, reduced=True, touch=touch)
+        page.wait_for_selector(".board-tab.on")
+        return ctx, page, reqs, errs
+
+    def stroke(page, y, x0=200, x1=500):
+        box = page.locator("#drawCanvas").bounding_box()
+        page.mouse.move(box["x"] + x0, box["y"] + y); page.mouse.down()
+        page.mouse.move(box["x"] + (x0 + x1) / 2, box["y"] + y + 20, steps=4); page.mouse.move(box["x"] + x1, box["y"] + y, steps=4)
+        page.mouse.up()
+
+    def type_step(page, txt):
+        page.click("#editor"); page.keyboard.press("End"); page.keyboard.type(txt); page.wait_for_timeout(450)
+
+    ctx, page, reqs, errs = board_page()
+    check(UNDO_OFF(page) and REDO_OFF(page), "undo: both buttons are disabled on a new board")
+    check(page.get_attribute("#undoBtn", "aria-label") == "Peruuta viimeisin muutos" and page.get_attribute("#redoBtn", "aria-label") == "Tee uudelleen peruttu muutos"
+          and page.inner_text("#undoBtn") == "Peruuta" and page.inner_text("#redoBtn") == "Tee uudelleen",
+          "undo: buttons are named Peruuta and Tee uudelleen, with aria-labels that contain the visible name")
+    page.click("#penBtn")
+    ink = [0]
+    for k, y in enumerate((150, 250, 350)):
+        stroke(page, y); ink.append(page.evaluate(INK))
+    check(ink[0] < ink[1] < ink[2] < ink[3] and not UNDO_OFF(page) and REDO_OFF(page), f"undo: three pen strokes draw ink {ink}, Peruuta is enabled, Tee uudelleen is not")
+    page.click("#undoBtn"); a = page.evaluate(INK)
+    page.click("#undoBtn"); b = page.evaluate(INK)
+    check((a, b) == (ink[2], ink[1]), f"undo: two clicks on Peruuta remove the last two strokes one at a time ({a}, {b})")
+    check(not REDO_OFF(page), "undo: Tee uudelleen is enabled after Peruuta")
+    page.click("#redoBtn"); check(page.evaluate(INK) == ink[2], "undo: Tee uudelleen brings the stroke back")
+    stroke(page, 450); new = page.evaluate(INK)
+    check(REDO_OFF(page) and new > ink[2], "undo: a new stroke ends the redo line")
+    page.keyboard.press("Control+z"); check(page.evaluate(INK) == ink[2], "undo: Ctrl+Z in pen mode removes the last stroke")
+    page.keyboard.press("Control+Shift+z"); check(page.evaluate(INK) == new, "undo: Ctrl+Shift+Z redoes it")
+    page.keyboard.press("Control+z"); page.keyboard.press("Control+y"); check(page.evaluate(INK) == new, "undo: Ctrl+Y redoes it")
+    # shapes and the eraser are steps too
+    page.click('#penBar [data-tool="rect"]'); stroke(page, 520, 100, 300); withrect = page.evaluate(INK)
+    page.click("#undoBtn"); check(page.evaluate(INK) < withrect, "undo: a drawn shape is one step")
+    page.click("#redoBtn")
+    page.click("#eraserBtn"); stroke(page, 450); erased = page.evaluate(INK)
+    check(erased < withrect, "undo: the eraser removed something")
+    page.click("#undoBtn"); check(page.evaluate(INK) == withrect, "undo: Peruuta brings back what the eraser removed")
+    check(not errs and not reqs, f"undo: no script error and no network request ({errs}, {reqs})")
+    # everything undone
+    while not UNDO_OFF(page): page.click("#undoBtn")
+    check(page.evaluate(INK) == 0, "undo: all the way back the board is empty and Peruuta is disabled")
+    ctx.close()
+
+    # text, mixed with a drawing; Tyhjennä and Ctrl+A clearing are one step each
+    ctx, page, reqs, errs = board_page()
+    type_step(page, "Alfa"); type_step(page, " Beeta"); type_step(page, " Gamma")
+    page.keyboard.press("Control+z"); check(ST(page) == "Alfa Beeta", f"undo: Ctrl+Z in the text undoes the last typed piece ({ST(page)!r})")
+    page.click("#undoBtn"); check(ST(page) == "Alfa", "undo: Peruuta undoes the next piece")
+    page.keyboard.press("Control+y"); check(ST(page) == "Alfa Beeta", "undo: Ctrl+Y redoes text")
+    page.click("#penBtn"); stroke(page, 300); page.click("#penDoneBtn"); inked = page.evaluate(INK)
+    page.click("#clearText"); page.click("#uiOk"); page.wait_for_timeout(100)
+    check(ST(page) == "" and page.evaluate(INK) == 0, "undo: Tyhjennä clears text and drawing")
+    page.click("#undoBtn")
+    check(ST(page) == "Alfa Beeta" and page.evaluate(INK) == inked, "undo: one Peruuta brings back both the text and the drawing after Tyhjennä")
+    page.click("#editor"); page.keyboard.press("Control+a"); page.keyboard.press("Delete"); page.wait_for_timeout(100)
+    check(ST(page) == "" and page.evaluate(INK) == 0, "undo: Ctrl+A and Delete clear the board")
+    page.keyboard.press("Control+z")
+    check(ST(page) == "Alfa Beeta" and page.evaluate(INK) == inked, "undo: Ctrl+Z brings back everything after Ctrl+A Delete")
+    # a bold word and an equation are steps; the equation comes back as an equation
+    page.evaluate("""() => { const e = document.getElementById('editor'); e.focus(); const r = document.createRange(); r.selectNodeContents(e); getSelection().removeAllRanges(); getSelection().addRange(r); }""")
+    page.click('#fmtBar [data-cmd="bold"]'); page.wait_for_timeout(450)
+    check(page.evaluate("!!document.querySelector('#editor b, #editor strong')"), "undo: bold applied")
+    page.click("#undoBtn"); check(not page.evaluate("!!document.querySelector('#editor b, #editor strong')"), "undo: Peruuta takes the bold back")
+    page.click("#editor"); page.keyboard.press("End"); page.keyboard.press("Control+e"); page.wait_for_timeout(200)
+    page.keyboard.type("x^2"); page.keyboard.press("Control+e"); page.wait_for_timeout(450)
+    check(page.evaluate("document.querySelectorAll('#editor .math').length") == 1, "undo: an equation was added")
+    page.click("#undoBtn"); check(page.evaluate("document.querySelectorAll('#editor .math').length") == 0, "undo: Peruuta removes the equation")
+    page.click("#redoBtn"); check(page.evaluate("document.querySelectorAll('#editor .math').length") == 1 and page.evaluate("document.querySelector('#editor .math').dataset.latex") == "x^2",
+                                  "undo: Tee uudelleen brings it back with its LaTeX")
+    ctx.close()
+
+    # at most 50 steps
+    ctx, page, reqs, errs = board_page()
+    for k in range(60):
+        page.evaluate("(k) => { const e = document.getElementById('editor'); e.append(document.createTextNode('x' + k + ' ')); e.dispatchEvent(new Event('input', {bubbles: true})); }", k)
+        page.wait_for_timeout(330)
+    n = 0
+    while not UNDO_OFF(page) and n < 80:
+        page.click("#undoBtn"); n += 1
+    check(n == 50, f"undo: the history holds exactly 50 steps ({n})")
+    ctx.close()
+
+    # boards: each board has its own history; the one you left keeps it
+    ctx, page, reqs, errs = board_page()
+    type_step(page, "Yksi"); type_step(page, " kaksi")
+    page.click(".board-add"); page.fill("#uiInput", "Taulu 2"); page.click("#uiOk"); page.wait_for_timeout(400)
+    check(UNDO_OFF(page) and ST(page) == "", "undo (boards): a new board starts with nothing to undo")
+    type_step(page, "Toinen"); type_step(page, " taulu")
+    page.click(".board-tab:first-child > button"); page.wait_for_timeout(400)
+    check(ST(page) == "Yksi kaksi" and not UNDO_OFF(page), "undo (boards): back on the first board its own history is still there")
+    page.click("#undoBtn"); check(ST(page) == "Yksi", "undo (boards): Peruuta on Taulu 1 touches only Taulu 1")
+    page.click(".board-tab:nth-child(2) > button"); page.wait_for_timeout(400)
+    check(ST(page) == "Toinen taulu", "undo (boards): Taulu 2 was not changed by it")
+    page.click("#undoBtn"); check(ST(page) == "Toinen", "undo (boards): Peruuta on Taulu 2 undoes its own last step")
+    page.click(".board-tab:first-child > button"); page.wait_for_timeout(400)
+    check(ST(page) == "Yksi" and not REDO_OFF(page), "undo (boards): Taulu 1 keeps its redo step")
+    page.click("#redoBtn"); check(ST(page) == "Yksi kaksi", "undo (boards): Tee uudelleen restores Taulu 1's text")
+    # Tallenna / Avaa: the file has the old format, holds the undone state, no history; an old file opens; nothing else is stored
+    page.click("#undoBtn"); page.wait_for_timeout(100)
+    with page.expect_download() as dl:
+        page.click(".board-io:first-of-type")
+    import json as _json
+    data = _json.loads(pathlib.Path(dl.value.path()).read_text(encoding="utf-8"))
+    check(set(data) == {"app", "version", "exported", "boards"} and data["version"] == 1 and all(set(b) == {"id", "name", "html", "strokes", "created", "updated"} for b in data["boards"]),
+          "undo (save): the board file keeps its format (no history in it)")
+    first = next(b for b in data["boards"] if "Yksi" in b["html"])
+    check("kaksi" not in first["html"], "undo (save): the file holds the undone state of Taulu 1")
+    store = page.evaluate("JSON.stringify([Object.entries(localStorage), Object.entries(sessionStorage)])")
+    check("Yksi" not in store and "hist" not in store.lower(), "undo: no board text or history in localStorage or sessionStorage")
+    old = {"app": "kiviruukki-classroom", "version": 1, "exported": "2026-12-01T00:00:00Z",
+           "boards": [{"id": "vanha1", "name": "Vanha taulu", "html": "<div>Vanha teksti</div>", "strokes": [{"c": "#012169", "w": 6, "p": [[20, 20], [120, 60], [220, 20]]}], "created": 1, "updated": 1}]}
+    pathlib.Path("/tmp/_vanha_taulu.json").write_text(_json.dumps(old), encoding="utf-8")
+    page.set_input_files("input[type=file][accept*=json]", "/tmp/_vanha_taulu.json"); page.wait_for_selector("#uiOk"); page.click("#uiOk"); page.wait_for_timeout(500)
+    check(ST(page) == "Vanha teksti" and page.evaluate(INK) > 0 and UNDO_OFF(page), "undo (open): an old board file opens with its text and drawing and nothing to undo")
+    stroke_ok = True
+    page.click("#penBtn"); stroke(page, 200); inked2 = page.evaluate(INK); page.click("#undoBtn")
+    check(page.evaluate(INK) < inked2 and ST(page) == "Vanha teksti", "undo (open): a stroke on an opened board can be undone")
+    ctx.close()
+
+    # a phone: 360 px, touch; the buttons fit the screen, no sideways scrolling, and a tap works
+    ctx, page, reqs, errs = board_page(360, 740, touch=True)
+    box = page.locator("#undoBtn").bounding_box(); box2 = page.locator("#redoBtn").bounding_box()
+    check(box and box2 and box["x"] >= 0 and box2["x"] + box2["width"] <= 360 and box["height"] >= 30,
+          f"undo (360 px): both buttons are inside the screen ({box}, {box2})")
+    check(page.evaluate("document.documentElement.scrollWidth <= window.innerWidth"), "undo (360 px): no sideways scrolling")
+    page.click("#penBtn"); stroke(page, 200, 40, 300); i1 = page.evaluate(INK); stroke(page, 300, 40, 300)
+    page.tap("#undoBtn"); check(page.evaluate(INK) == i1, "undo (touch, 360 px): a tap on Peruuta removes the last stroke")
+    page.tap("#redoBtn"); check(page.evaluate(INK) > i1, "undo (touch, 360 px): a tap on Tee uudelleen brings it back")
+    if SHOTS:
+        os.makedirs(SHOTS, exist_ok=True); page.screenshot(path=os.path.join(SHOTS, "peruuta-360-jalkeen.png"))
+    ctx.close()
+
+    # English
+    ctx, page, reqs, errs = board_page()
+    page.click("#langBtn")
+    check(page.inner_text("#undoBtn") == "Undo" and page.inner_text("#redoBtn") == "Redo" and page.get_attribute("#undoBtn", "aria-label") == "Undo the last change"
+          and page.get_attribute("#redoBtn", "title") == "Redo the undone change (Ctrl+Y)", "undo (en): the buttons and their labels are in English")
+    ctx.close()
     br.close()
 
 print("FAILED" if fails else "all ok")

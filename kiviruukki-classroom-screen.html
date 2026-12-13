@@ -464,6 +464,8 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
           <input id="imageInput" aria-label="Lisää kuva" type="file" accept="image/*" multiple hidden>
           <button id="textSmaller" title="Pienennä tekstiä">A−</button>
           <button id="textLarger" title="Suurenna tekstiä">A+</button>
+          <button id="undoBtn" title="Peruuta viimeisin muutos (Ctrl+Z)" aria-label="Peruuta viimeisin muutos" disabled>Peruuta</button>
+          <button id="redoBtn" title="Tee uudelleen peruttu muutos (Ctrl+Y)" aria-label="Tee uudelleen peruttu muutos" disabled>Tee uudelleen</button>
           <button id="clearText">Tyhjennä</button>
         </div>
       </div>
@@ -487,7 +489,6 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
         <button class="size" data-size="14" title="Paksu" aria-label="Paksu"><i style="width:14px;height:14px"></i></button>
         <span class="tb-sep"></span>
         <button id="eraserBtn" title="Pyyhekumi: pyyhi viivoja">Pyyhekumi</button>
-        <button id="undoDrawBtn" title="Kumoa viimeisin viiva (Ctrl+Z)">Kumoa</button>
         <button id="clearDrawBtn" title="Poista kaikki piirrokset">Tyhjennä piirros</button>
         <button id="penDoneBtn" title="Lopeta piirtäminen (Esc)">Valmis</button>
       </div>
@@ -715,8 +716,12 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     "Paksu": "Thick",
     "Pyyhekumi: pyyhi viivoja": "Eraser: erase lines",
     "Pyyhekumi": "Eraser",
-    "Kumoa viimeisin viiva (Ctrl+Z)": "Undo the last line (Ctrl+Z)",
-    "Kumoa": "Undo",
+    "Peruuta": "Undo",
+    "Peruuta viimeisin muutos (Ctrl+Z)": "Undo the last change (Ctrl+Z)",
+    "Peruuta viimeisin muutos": "Undo the last change",
+    "Tee uudelleen": "Redo",
+    "Tee uudelleen peruttu muutos (Ctrl+Y)": "Redo the undone change (Ctrl+Y)",
+    "Tee uudelleen peruttu muutos": "Redo the undone change",
     "Poista kaikki piirrokset": "Delete all drawings",
     "Tyhjennä piirros": "Clear drawing",
     "Lopeta piirtäminen (Esc)": "Stop drawing (Esc)",
@@ -866,8 +871,8 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     if (editor.textContent.trim() || editor.querySelector('img,.math') || strokes.length) {
       if (!await askConfirm(t('Tyhjennetäänkö taulu?'), t('Teksti, kaavat, kuvat ja piirrokset poistetaan.'), t('Tyhjennä'))) return;
     }
-    closeMath(false); hideImgBar(); clearDrawing();
-    editor.innerHTML=''; saveNow(); editor.focus();
+    closeMath(false); hideImgBar();
+    editor.innerHTML = ''; clearDrawing(); saveNow(); editor.focus();
   });
   if (editorSize) applyEditorSize();
 
@@ -1057,6 +1062,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
   let boardStore = null; // set once the board database (IndexedDB) is open
   function saveNow(){
     clearTimeout(saveTimer);
+    histRecord();
     if (boardStore){ boardStore.save({html: serialize()}); return; }
     try{
       localStorage.setItem('kiviruukki.note', serialize());
@@ -1069,6 +1075,75 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
   function save(){ clearTimeout(saveTimer); saveTimer = setTimeout(saveNow, 300); }
   editor.addEventListener('input', save);
   window.addEventListener('beforeunload', saveNow);
+
+  // --- Undo / redo (Peruuta / Tee uudelleen) ------------------------------------
+  // One history per board (Taulu 1, Taulu 2, …), kept in memory only: a snapshot of the text, equations,
+  // images and pen strokes is taken whenever the board is saved, so every kind of change is one step.
+  // At most HIST_MAX steps per board and about HIST_CHARS characters of snapshots; only the HIST_BOARDS
+  // most recently used boards keep their history. The saved board format is unchanged.
+  const HIST_MAX = 50, HIST_CHARS = 12e6, HIST_BOARDS = 6;
+  const histories = new Map();   // board id -> {stack: [{html, strokes, n}], i: index of the snapshot on screen}
+  let histKey = '_', restoring = false;
+  const undoBtn = $('#undoBtn'), redoBtn = $('#redoBtn');
+  function histSnap(){
+    const html = serialize(), st = strokes.slice();
+    return {html, strokes: st, n: html.length + st.reduce((a, s) => a + s.p.length * 12 + 40, 0)};
+  }
+  function histSame(a, b){ return a.html === b.html && a.strokes.length === b.strokes.length && a.strokes.every((x, k) => x === b.strokes[k]); }
+  function histUpdate(){
+    const h = histories.get(histKey);
+    undoBtn.disabled = !(h && h.i > 0);
+    redoBtn.disabled = !(h && h.stack && h.i < h.stack.length - 1);
+  }
+  function histOpen(id){          // a board is shown: switch to its history, or start one from what is on screen
+    histKey = id;
+    let h = histories.get(id);
+    if (h) histories.delete(id); else h = {stack: [histSnap()], i: 0};
+    histories.set(id, h);
+    while (histories.size > HIST_BOARDS) histories.delete(histories.keys().next().value);
+    histUpdate();
+  }
+  function histForget(id){ histories.delete(id); }
+  function histRecord(){
+    if (restoring) return;
+    let h = histories.get(histKey);
+    if (!h){ histOpen(histKey); return; }
+    const s = histSnap();
+    if (histSame(h.stack[h.i], s)) return;
+    h.stack.length = h.i + 1;     // a new change ends the redo line
+    h.stack.push(s);
+    let total = h.stack.reduce((a, x) => a + x.n, 0);
+    while (h.stack.length > HIST_MAX + 1 || (total > HIST_CHARS && h.stack.length > 2)){ total -= h.stack.shift().n; }
+    h.i = h.stack.length - 1;
+    histUpdate();
+  }
+  function histApply(s){
+    restoring = true;
+    try{
+      closeMath(false); hideImgBar();
+      editor.innerHTML = s.html;
+      editor.querySelectorAll('.math').forEach(m => { m.contentEditable = 'false'; renderMath(m); });
+      normalizeImages();
+      strokes = s.strokes.slice(); current = null;
+      sizeCanvas(); saveDrawing(); saveNow();
+    } finally { restoring = false; }
+  }
+  function histStep(d){
+    if (active) closeMath(false);
+    histRecord();                 // typing still waiting for its debounced save becomes a step first
+    const h = histories.get(histKey);
+    if (h && h.i + d >= 0 && h.i + d < h.stack.length){ h.i += d; histApply(h.stack[h.i]); }
+    histUpdate();
+  }
+  const undoBoard = () => histStep(-1), redoBoard = () => histStep(1);
+  undoBtn.addEventListener('click', undoBoard);
+  redoBtn.addEventListener('click', redoBoard);
+  editor.addEventListener('input', () => { if (!restoring) undoBtn.disabled = false; });
+  // the browser's own undo (Edit menu, a phone's shake or keyboard) would fight the board's history
+  editor.addEventListener('beforeinput', e => {
+    if (e.inputType === 'historyUndo'){ e.preventDefault(); undoBoard(); }
+    else if (e.inputType === 'historyRedo'){ e.preventDefault(); redoBoard(); }
+  });
 
   // --- Equations (Abitti-style: MathQuill + LaTeX source side by side) ----
   const MQ = window.MathQuill ? window.MathQuill.getInterface(2) : null;
@@ -1648,8 +1723,8 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
   // --- Ctrl+A on the board: select everything; Delete / Backspace / typing then
   // clears the whole board (text, equations, images, drawings). The browser's own
   // select-all selects nothing once a board has an image, so it is done here.
-  // Ctrl+Z right after brings it all back.
-  let allSelected = false, clearedBoard = null;
+  // Peruuta (Ctrl+Z) right after brings it all back.
+  let allSelected = false;
   function selectWholeBoard(){
     const r = document.createRange(); r.selectNodeContents(editor);
     const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r);
@@ -1658,22 +1733,12 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
   function setAllSelected(on){ allSelected = on; editor.classList.toggle('all-selected', on); }
   function boardIsEmpty(){ return !editor.textContent.replace(/[\s\u200B]/g, '') && !editor.querySelector('img,.math') && !strokes.length; }
   function clearWholeBoard(){
-    if (!boardIsEmpty()) clearedBoard = {html: serialize(), strokes: strokes.slice()};
     closeMath(false); hideImgBar();
     editor.innerHTML = '';
     strokes = []; current = null; redraw(); saveDrawing();
     saveNow();
     editor.focus();
     setAllSelected(false);
-  }
-  function restoreClearedBoard(){
-    if (!clearedBoard || !boardIsEmpty()) return false;
-    editor.innerHTML = clearedBoard.html;
-    editor.querySelectorAll('.math').forEach(m => { m.contentEditable = 'false'; renderMath(m); });
-    normalizeImages();
-    strokes = clearedBoard.strokes; clearedBoard = null;
-    sizeCanvas(); saveDrawing(); saveNow();
-    return true;
   }
   editor.addEventListener('mousedown', () => setAllSelected(false));
   editor.addEventListener('blur', () => setAllSelected(false));
@@ -1682,7 +1747,6 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     const mod = e.ctrlKey || e.metaKey;
     if (!e.target.closest('.math-editor')){
       if (mod && !e.altKey && e.key.toLowerCase() === 'a'){ e.preventDefault(); selectWholeBoard(); return; }
-      if (mod && !e.altKey && !e.shiftKey && e.key.toLowerCase() === 'z' && restoreClearedBoard()){ e.preventDefault(); return; }
       if (allSelected && !getSelection().isCollapsed){
         if (e.key === 'Delete' || e.key === 'Backspace'){ e.preventDefault(); clearWholeBoard(); return; }
         if (e.key.length === 1 && !mod && !e.altKey) clearWholeBoard(); // the typed letter replaces everything
@@ -2312,9 +2376,13 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       e.preventDefault(); active ? closeMath(true) : openMath('');
       return;
     }
+    if((e.ctrlKey||e.metaKey) && !e.altKey && !uiDialog.open && !e.target.closest('input,textarea,select,.math-editor,.lbl-text')){
+      const k=e.key.toLowerCase();
+      if(k==='z' && !e.shiftKey){ e.preventDefault(); undoBoard(); return; }
+      if(k==='y' || (k==='z' && e.shiftKey)){ e.preventDefault(); redoBoard(); return; }
+    }
     if(noteWidget.classList.contains('drawing') && !e.target.closest('input,textarea')){
       if(e.key==='Escape'){ e.preventDefault(); setPen(false); return; }
-      if((e.ctrlKey||e.metaKey) && e.key.toLowerCase()==='z'){ e.preventDefault(); undoDrawing(); return; }
     }
     const typing=e.target.isContentEditable || e.target.closest('input,textarea,select,[contenteditable="true"],.math-editor');
     if(typing || e.ctrlKey || e.metaKey || e.altKey) return;
@@ -2347,6 +2415,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
   let penTool = TOOLS.includes(localStorage.getItem('kiviruukki.penTool')) ? localStorage.getItem('kiviruukki.penTool') : 'pen';
 
   function saveDrawing(){
+    histRecord();
     if (boardStore){ boardStore.save({strokes}); return; }
     try{ localStorage.setItem('kiviruukki.drawing', JSON.stringify(strokes)); }
     catch(_){ noteFooter.textContent = t('Piirroksen tallennus ei onnistunut: selaimen muisti on täynnä.'); noteFooter.classList.add('warn'); }
@@ -2491,11 +2560,9 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     $$('#penBar .tool').forEach(x => x.classList.toggle('on', !on && x.dataset.tool === penTool));
     noteWidget.classList.toggle('erasing', on);
   }
-  function undoDrawing(){ if (strokes.length){ strokes.pop(); redraw(); saveDrawing(); } }
   penBtn.addEventListener('click', () => setPen(!noteWidget.classList.contains('drawing')));
   $('#penDoneBtn').addEventListener('click', () => setPen(false));
   eraserBtn.addEventListener('click', () => setEraser(!erasing));
-  $('#undoDrawBtn').addEventListener('click', undoDrawing);
   $('#clearDrawBtn').addEventListener('click', async () => { if (strokes.length && await askConfirm(t('Poistetaanko kaikki piirrokset?'), '', t('Poista'))) clearDrawing(); });
   function setTool(t){
     penTool = t; localStorage.setItem('kiviruukki.penTool', t);
@@ -2543,6 +2610,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       // capture what is on screen right now (typing may still be waiting for its debounced save)
       clearTimeout(saveTimer);
       if (!current) return Promise.resolve();
+      histRecord();
       if (active) closeMath(false);
       current.html = serialize(); current.strokes = strokes.slice(); current.updated = Date.now();
       return put(current);
@@ -2599,6 +2667,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       strokes = Array.isArray(b.strokes) ? b.strokes : [];
       current = null; sizeCanvas();
       noteBody.scrollTop = 0;
+      histOpen(b.id);
     }
     async function open(id){
       if (current && current.id === id) return;
@@ -2627,7 +2696,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       const b = list.find(x => x.id === id); if (!b) return;
       if (!await askConfirm(t('Poistetaanko taulu') + ' "' + b.name + '"?', t('Sen sisältö häviää pysyvästi.'))) return;
       await req(tx('readwrite').delete(id)).catch(() => {});
-      list = list.filter(x => x.id !== id);
+      list = list.filter(x => x.id !== id); histForget(id);
       if (current && current.id === id){
         current = null;
         if (!list.length){ const nb = {id: uid(), name: t('Taulu') + ' 1', html: '', strokes: [], created: Date.now()}; list.push(nb); await put(nb); }
