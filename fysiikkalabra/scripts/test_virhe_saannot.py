@@ -46,12 +46,16 @@ def unit_tests():
     expect("0.5 m v**2: a forgotten square is potenssi at level B", "potenssi" in c and abs(c["potenssi"]["v"] - 0.5 * 4 * 5) < 1e-12 and c["potenssi"]["level"] == "B", c)
     ans, c, d = derive("1 / 2 * m * v ** 2", m=4.0, v=5.0)
     expect("sqrt: a forgotten root is potenssi", "potenssi" in derive("math.sqrt(x) * k", x=16.0, k=3.0)[1], derive("math.sqrt(x) * k", x=16.0, k=3.0)[1])
+    expect("a negative power is not a forgotten square (2/x**-1: nothing)", derive("2.0 / x ** -1", x=4.0)[1] == {}, derive("2.0 / x ** -1", x=4.0)[1])
+    expect("a plain number is not a quantity: x/60, e/2 give no kerto-jako or kaanteinen", derive("x / 60", x=120.0)[1] == {} and derive("e / 2", e=9.0)[1] == {})
+    expect("only squares and square roots are potenssi (T**4: nothing); a forgotten square always needs two attempts",
+           derive("s * t ** 4", s=2.0, t=3.0)[1] == {} and derive("m * v ** 2 / 2", m=2.0, v=3.0)[1].get("potenssi", {}).get("need") == 2)
     ans, c, d = derive("620 - 380")
     expect("a difference gives no candidate (the engine does not guess)", c == {} and d == [], c)
     ans, c, d = derive("3.6 * v", v=20.0)
     expect("a swap that is only a 3,6 or 10^k ratio of the answer is left to flMistake, not derived", all(x[0] != "kerto-jako" for x in [(k,) for k in c]) or abs(c["kerto-jako"]["v"] / ans - 1 / 3.6 ** 2) > 1e-6, c)
-    ans, c, d = derive("x * 2", x=5.0)   # x*2 -> x/2 = 2.5 vs 10: a clean level A candidate
-    expect("x * 2: x / 2", abs(c["kerto-jako"]["v"] - 2.5) < 1e-12, c)
+    ans, c, d = derive("x * 3", x=5.0)
+    expect("x * 3: x / 3", abs(c["kerto-jako"]["v"] - 5 / 3) < 1e-12, c)
     ans, c, d = derive("a / b / c", a=60.0, b=4.0, c=3.0)   # candidates: a*b/c = 80, a/(b*c)... wait: swap b: a*b/c = 80; swap c: a/b*c = 45
     expect("a / b / c: a chain of three gives two kerto-jako candidates, level B", c["kerto-jako"]["level"] == "B", c)
     # two families on the same value: m / (m) ... F / A with F = A**-1? use a case built to collide: x * y with y = 1 -> x / y == x * y (answer itself) -> dropped as covered

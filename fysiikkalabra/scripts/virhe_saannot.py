@@ -7,7 +7,10 @@ family turns the chain into a candidate wrong value ("what a student who made th
 
   kerto-jako   one `*` and `/` swapped (F/A -> F*A)
   kaanteinen   a quotient the wrong way round (F/A -> A/F), only for exactly two factors
-  potenssi     a power or a square root forgotten (m * v**2 -> m * v)
+  potenssi     a square or a square root forgotten (m * v**2 -> m * v), exponents 2, -2 and 1/2 only; always needs the same mistake twice
+
+kerto-jako swaps one factor at a time, so for a / (b * c) it gives a*b/c and a*c/b (the calculator mistake a / b * c), not a*b*c; plain numbers
+(2, 1/2, 10^k, 3,6, 60, 3600) are never swapped, and there is no `kaanteinen` for them: the hints talk about quantities.
 
 Sign, order of magnitude (10^k), time/speed (3,6, 60, 3600) and kelvin are already named by templates/virhe.js
 `flMistake`; a candidate that rule would name (or that the answer's own check would call "Lähellä") is dropped here, so
@@ -104,9 +107,12 @@ class Factor:
             self.base, self.pow = _num(n.args[0], env), 0.5
         elif _leaf(n, env): self.base = _num(n, env)
         self.ok = self.base is not None
+        # a plain number of a formula or a unit factor (2, ½, 10^k, 3,6, 60, 3600) is not a quantity: the hints talk about quantities
+        v = self.base
+        self.plain = isinstance(n, ast.Constant) and v is not None and (v in (2.0, 0.5, 3.6, 60.0, 3600.0) or any(abs(abs(math.log10(abs(v))) - k) < 1e-9 for k in range(1, 10)) if v else False)
 
     def value(self, drop_power=False):
-        v = self.base if (self.pow is None or drop_power) else self.base ** self.pow
+        v = self.base ** math.copysign(1, self.pow) if (self.pow is not None and drop_power) else self.base if self.pow is None else self.base ** self.pow
         return 1 / v if self.inv else v
 
 
@@ -163,12 +169,12 @@ def candidates(node, env, unit="", tol=BAND):
         first_inv = fs[0].inv
         for i, f in enumerate(fs):
             if i == 0 and not first_inv: continue          # the leading factor has no operator in front of it
-            if f.pow is not None: continue                  # a power: the potenssi family handles it
+            if f.pow is not None or f.plain: continue       # a power: the potenssi family; a plain number or unit factor is not a quantity
             raw.append(("kerto-jako", _product(fs, swap=i), level))
-        if len(fs) == 2 and fs[0].pow is None and fs[1].pow is None and fs[1].inv and not fs[0].inv:
+        if len(fs) == 2 and fs[0].pow is None and fs[1].pow is None and fs[1].inv and not fs[0].inv and not fs[0].plain and not fs[1].plain:
             raw.append(("kaanteinen", 1 / ans, "A"))
         for i, f in enumerate(fs):
-            if f.pow is not None and f.pow not in (1, 1.0): raw.append(("potenssi", _product(fs, drop_power=i), "B"))
+            if f.pow is not None and f.pow in (2.0, 0.5, -2.0): raw.append(("potenssi", _product(fs, drop_power=i), "B"))
     cands, dropped = [], []
     for fam, v, lv in raw:
         if not math.isfinite(v) or v == 0: continue
@@ -187,7 +193,7 @@ def candidates(node, env, unit="", tol=BAND):
         keep.append(c)
     for c in keep:
         close = [o for o in merged if o is not c and abs(o["v"] - c["v"]) <= LEVEL_B_CLEAR * max(abs(o["v"]), abs(c["v"]))]
-        c["need"] = 1 if c["level"] == "A" or not close else 2
+        c["need"] = 2 if c["id"] == "potenssi" else 1 if c["level"] == "A" or not close else 2   # a forgotten power: always the same mistake twice (plan 4.3)
     return ans, keep, dropped
 
 
