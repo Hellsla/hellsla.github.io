@@ -138,7 +138,7 @@ Pikanäppäinsääntö kaikissa: ei kirjoituksen, MathQuillin, numerokenttien, d
 - Moduulijako rikkoo `file://`-käytön, jos käytetään ES-moduuleita: käytetään klassisia skriptejä.
 - IndexedDB-versio: ei päivitetä (2.2). Vanha varmuuskopio pitää tuoda; testi L2:ssa.
 - PNG-vienti ja kaavat (MathQuill DOM → kuva ilman kirjastoa): spike ennen L17:ää.
-- Konfliktit: avoimet PR:t (1.6). Mikä tahansa ihmisen ajama "ei pushata" -rajoite koskee kohtaa 22: draft-PR:t pushataan, koordinaattori yhdistää.
+- Konfliktit: avoimet PR:t (1.6). Toimeksiannon kohdan 22 "ei pushata" tarkoittaa tässä projektissa: ei yhdistetä eikä julkaista; draft-PR:t pushataan, koordinaattori yhdistää.
 - Pitkä sarja kuluttaa: pidä PR:t lyhyinä, malli Sonnet; ei Opus-orkestrointia ilman opettajan sanaa.
 - Opettajan tekstit: uudet pohjat ja ohjeet ovat uutta sisältöä, vaativat hyväksynnän (`hyvaksynnat.md`).
 
