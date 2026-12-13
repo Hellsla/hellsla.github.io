@@ -1,0 +1,152 @@
+cp -r palautus/apps-script/Tehtavat.gs palautus/apps-script/Virhe.gs palautus/arviointi-*.html generated-palautus/
+for d in content/fi/*/*/; do case "$d" in *_gold*) continue;; esac python scripts/check_latex.py "$d" done
+mkdir -p generated-palautus
+python scripts/ahjo.py
+python scripts/answers_shown.py
+python scripts/build.py rm -rf /tmp/site-first && cp -a site /tmp/site-first python scripts/build.py diff -rq /tmp/site-first site || { echo "two builds of one commit differ: the pages a pull request alters cannot be told from build noise"; exit 1; }
+python scripts/check_a11y.py site
+python scripts/check_choices.py --all
+python scripts/check_i18n.py
+python scripts/check_layout.py fy9-minikoe-m30-osa1-1 fy9-minikoe-m30-aihe-1 fy9-minikoe-m60-osa2-1 fy9-minikoe-m60-aineisto-1 fy9-harjoituskoe --width 1280 --site
+python scripts/check_layout.py fy9-minikoe-m30-osa1-1 fy9-minikoe-m30-aihe-1 fy9-minikoe-m60-osa2-1 fy9-minikoe-m60-aineisto-1 fy9-harjoituskoe --width 360 --site
+python scripts/check_layout.py luvut --width 1024 --dir site/en
+python scripts/check_layout.py luvut --width 1024 --dir site/fi-easy
+python scripts/check_layout.py luvut --width 1024 --site
+python scripts/check_layout.py luvut --width 1280 --dir site/en
+python scripts/check_layout.py luvut --width 1280 --dir site/fi-easy
+python scripts/check_layout.py luvut --width 1280 --site
+python scripts/check_layout.py luvut --width 1440 --dir site/en
+python scripts/check_layout.py luvut --width 1440 --dir site/fi-easy
+python scripts/check_layout.py luvut --width 1440 --site
+python scripts/check_layout.py luvut --width 1920 --dir site/en
+python scripts/check_layout.py luvut --width 1920 --dir site/fi-easy
+python scripts/check_layout.py luvut --width 1920 --site
+python scripts/check_layout.py luvut --width 360 --dir site/en
+python scripts/check_layout.py luvut --width 360 --dir site/fi-easy
+python scripts/check_layout.py luvut --width 360 --site
+python scripts/check_layout.py luvut --width 390 --dir site/en
+python scripts/check_layout.py luvut --width 390 --dir site/fi-easy
+python scripts/check_layout.py luvut --width 390 --site
+python scripts/check_layout.py luvut --width 640 --dir site/en
+python scripts/check_layout.py luvut --width 640 --dir site/fi-easy
+python scripts/check_layout.py luvut --width 640 --site
+python scripts/check_layout.py luvut --width 768 --dir site/en
+python scripts/check_layout.py luvut --width 768 --dir site/fi-easy
+python scripts/check_layout.py luvut --width 768 --site
+python scripts/check_solutions.py --all
+python scripts/check_tsc_audit.py --dir site --quick
+python scripts/check_tsc_links.py --dir site
+python scripts/check_tsc_projects.py --dir site
+python scripts/ci_env.py check
+python scripts/csi.py check
+python scripts/deploy_site.py /tmp/ruukkilab
+python scripts/fbdspec.py check
+python scripts/guides.py check
+python scripts/investigations.py check
+python scripts/jaksot.py
+python scripts/kilparobo.py
+python scripts/koetila.py check
+python scripts/korjaukset.py
+python scripts/lint_lesson.py --all
+python scripts/lumatutor.py
+python scripts/needs.py check
+python scripts/needs.py check --from-prior
+python scripts/needs.py removed "origin/${{ github.base_ref }}"
+python scripts/objectives.py
+python scripts/painos_vartija.py "origin/${{ github.base_ref }}" | tee -a "$GITHUB_STEP_SUMMARY"
+python scripts/pankki.py check
+python scripts/practice.py check
+python scripts/reviews.py impact "origin/${{ github.base_ref }}" | tee -a "$GITHUB_STEP_SUMMARY"
+python scripts/reviews.py verify
+python scripts/rutiini.py check
+python scripts/rutiini_sivu.py check
+python scripts/svgids.py site
+python scripts/test_ahjo.py
+python scripts/test_answer_check.py
+python scripts/test_booklet_parts.py
+python scripts/test_booklet_whiten.py
+python scripts/test_chapter_nav.py site
+python scripts/test_check_layout.py
+python scripts/test_check_site_removals.py
+python scripts/test_ci_parallel.py
+python scripts/test_ci_scope.py
+python scripts/test_ci_scope_built.py
+python scripts/test_cleanurls.py
+python scripts/test_courses.py
+python scripts/test_csi_ei_avainta.py
+python scripts/test_deploy_site.py
+python scripts/test_edistyminen.py
+python scripts/test_exercise_bank.py
+python scripts/test_fbd.py
+python scripts/test_fbdspec.py
+python scripts/test_fig_row.py --shard "${{ matrix.shard }}"
+python scripts/test_figanim.py
+python scripts/test_figimage.py
+python scripts/test_figsize.py
+python scripts/test_fy9_start.py
+python scripts/test_hint_formula.py
+python scripts/test_home.py
+python scripts/test_i18n.py
+python scripts/test_inquiry.py
+python scripts/test_itsearviointi.py
+python scripts/test_jaksot.py
+python scripts/test_jatka.py
+python scripts/test_kaavat.py
+python scripts/test_kaikki.py
+python scripts/test_kilparobo.py
+python scripts/test_kirjasto.py
+python scripts/test_koetila.py
+python scripts/test_koko.py
+python scripts/test_korjaukset.py
+python scripts/test_lahtotaso.py
+python scripts/test_lint_figures.py
+python scripts/test_long_check.py
+python scripts/test_lumatutor.py
+python scripts/test_luokka.py
+python scripts/test_luvut.py
+python scripts/test_mathlayout.py
+python scripts/test_models.py
+python scripts/test_needs.py
+python scripts/test_notation.py
+python scripts/test_objectives.py
+python scripts/test_offline.py
+python scripts/test_oikotiet.py
+python scripts/test_onnenpyora.py
+python scripts/test_painos_vartija.py
+python scripts/test_palautus.py
+python scripts/test_pankki.py
+python scripts/test_physics_phrases.py
+python scripts/test_practice.py
+python scripts/test_progress.py
+python scripts/test_rasti.py
+python scripts/test_readaloud.py
+python scripts/test_reviews.py
+python scripts/test_round.py
+python scripts/test_rutiini.py
+python scripts/test_rutiini_selain.py
+python scripts/test_share.py
+python scripts/test_stagebar.py
+python scripts/test_stopthink.py
+python scripts/test_svgids.py
+python scripts/test_tarkka.py
+python scripts/test_tehty.py
+python scripts/test_thermal_insulation.py
+python scripts/test_tsc_flightplan.py
+python scripts/test_tsc_meta.py
+python scripts/test_tsc_missioncontrol.py
+python scripts/test_tsc_missionlog.py
+python scripts/test_tsc_projects.py
+python scripts/test_tunnistuskaavio.py
+python scripts/test_unit_i18n.py
+python scripts/test_valmentaja.py
+python scripts/test_valmentaja_coach.py
+python scripts/test_valmentaja_log.py
+python scripts/test_valmentaja_polku.py
+python scripts/test_valmentaja_steps.py
+python scripts/test_virhe.py
+python scripts/test_writepad.py
+python scripts/test_yo_index.py
+python scripts/units.py check
+python scripts/valmentaja.py check
+python scripts/yo_index.py check
+t0=$(date +%s) python scripts/figcat.py build --gate --out generated-docs/figures/catalog.json python scripts/assessment.py --all --gate --out generated-docs/assessment python scripts/coverage.py --all --gate --out generated-docs/coverage t1=$(date +%s) python scripts/test_generated.py python scripts/test_figcat.py t2=$(date +%s) du -sk generated-docs echo "### Generated reports (0h PR 2): gates $((t1-t0)) s, test_generated.py $((t2-t1)) s, generated-docs $(du -sk generated-docs | cut -f1) kB" | tee -a "$GITHUB_STEP_SUMMARY"
