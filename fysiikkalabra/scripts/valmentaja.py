@@ -217,7 +217,7 @@ def languages():
 
 # ---- the pages (work queue 11b PR 4; plan 6.1-6.2): the coach page and the row and tile on the course page ---------------
 PAGE = "FY9-valmentaja.html"
-UI_KEYS = ("heat_h", "heat_one", "heat_n", "open_pack", "one_h", "one_n", "one_more", "one_go", "skip", "cont", "right_n", "tier_1", "tier_2", "tier_3", "diag", "min", "why_stale", "why_wrong", "why_new", "why_more", "basis", "own", "note", "row_one", "row_n", "go", "resume", "clear", "clear_confirm", "nostore", "goal_h", "goal_lead", "goal_none", "goal_LE", "goal_MC", "goal_BA", "courses_h", "courses_lead", "courses_none", "set_note", "steps_h", "mistakes_h", "mistakes_n", "mini_item", "mini_exam") + ("path_h", "path_len", "path_14", "path_28", "path_exam", "path_per", "path_min", "path_mins", "path_save", "path_del", "path_today", "path_over", "path_note", "path_chapters", "path_done", "path_all", "path_one")
+UI_KEYS = ("heat_h", "heat_one", "heat_n", "open_pack", "one_h", "one_n", "one_more", "one_go", "skip", "cont", "right_n", "tier_1", "tier_2", "tier_3", "diag", "min", "why_stale", "why_wrong", "why_new", "why_more", "basis", "own", "note", "row_one", "row_n", "go", "resume", "clear", "clear_confirm", "nostore", "goal_h", "goal_lead", "goal_none", "goal_LE", "goal_MC", "goal_BA", "courses_h", "courses_lead", "courses_none", "set_note", "steps_h", "mistakes_h", "mistakes_n", "mini_item", "mini_exam") + ("path_h", "path_len", "path_14", "path_28", "path_exam", "path_per", "path_min", "path_mins", "path_save", "path_del", "path_today", "path_over", "path_note", "path_chapters", "path_done", "path_all", "path_one") + ("tab_train", "tab_know", "tab_plan", "set_h", "one_start", "sum_none", "map_h", "ladder_h", "free", "start", "path_create", "path_change", "path_edit", "path_sum", "path_del_confirm", "day_go", "go", "mini_h")
 STATES = ("none", "few", "practise", "growing", "strong", "strongdue")
 
 
@@ -239,7 +239,7 @@ def step_labels(T):
 
 def unit_json(T):
     """The texts of the "Mikä vaihe oli vaikein?" row on a unit page (data-t of its script tag)."""
-    return _esc(json.dumps({"q": T("coach.hard_q"), "steps": step_labels(T)}, ensure_ascii=False))
+    return _esc(json.dumps({"q": T("coach.hard_q"), "steps": step_labels(T), "day_h": T("coach.day_h"), "day_next": T("coach.one_h"), "day_end": T("coach.day_end"), "day_back": T("coach.go")}, ensure_ascii=False))
 
 
 def ui_json(T):
@@ -258,23 +258,37 @@ def index_script(index):
     return '<script type="application/json" id="fy9-index">' + dumps(index).strip().replace("</", "<\\/") + "</script>"
 
 
-def page_body(T, index, course_page, lang=None, mini=None):
-    """The coach page: heading, the next tasks, the competency areas and the data row, filled by templates/valmentaja.js; without the
-    script it says so and links to the lessons and the task mixer (plan 7.3)."""
-    return (f'<h1>{T("coach.title")}</h1>'
+def page_body(T, index, course_page, lang=None, mini=None, topics=None):
+    """The coach page (work queue 78.2): the heading, a link to the settings and three views in tabs, Harjoittele (the one next task and the other
+    ways to practise), Osaaminen (a short summary, the detailed views closed) and Lukusuunnitelma; one panel shows at a time and all are filled
+    once by templates/valmentaja.js, so a change of tab resets nothing. The ids of the former page stay (coach-one, coach-mini, coach-heat,
+    coach-areas, coach-steps, coach-mistakes, coach-path, coach-set, coach-data) and the old anchors #coach-path and #coach-mini open their view.
+    Without the script it says so (plan 7.3)."""
+    tab = lambda k, sel: f'<button type="button" role="tab" id="coach-tab-{k}" aria-controls="coach-p-{k}" aria-selected="{"true" if sel else "false"}" data-tab="{k}"{"" if sel else " tabindex=-1"}>{T("coach.tab_" + {"train": "train", "know": "know", "plan": "plan"}[k])}</button>'
+    mini_box = (f'<details class="coach-mini-box" id="coach-mini" data-mini="{_esc(json.dumps(mini, ensure_ascii=False))}"><summary>{T("coach.mini_h")}</summary><div class="coach-mini-body"></div></details>' if mini else '')
+    return (f'<div class="coach-head"><h1>{T("coach.title")}</h1><a class="coach-setlink" id="coach-setlink" href="#asetukset">{T("coach.set_h")}</a></div>'
             f'<div class="coach" id="fy9-coach" data-t="{ui_json(T)}" data-diag="fy9-koe.html#testi-ohje">'
             f'<noscript><p class="notice" role="note">{T("coach.nojs")}</p></noscript>'
-            f'<section aria-labelledby="coach-next-h"><h2 id="coach-next-h">{T("coach.next")}</h2><div id="coach-recs"></div>'
-            f'<p class="coach-free"><a href="yo-sekoitin.html">{T("coach.free")}</a> · <a href="{course_page}">{T("site.back_to_course", course="FY9")}</a></p></section>'
-            f'<section class="coach-one" id="coach-one" aria-labelledby="coach-one-h" hidden><h2 id="coach-one-h">{T("coach.one_h")}</h2><div class="coach-one-body" aria-live="polite"></div></section>'
-            f'<section class="coach-heat" id="coach-heat" aria-labelledby="coach-heat-h" hidden><h2 id="coach-heat-h">{T("coach.heat_h")}</h2><div class="coach-heat-body"></div></section>'
-            f'<details class="coach-set" id="coach-set" hidden><summary>{T("coach.goal_h")}</summary><div class="coach-set-body"></div></details>'
-            f'<details class="coach-areas" id="coach-areas" hidden><summary>{T("coach.areas")}</summary><div class="coach-areas-body"></div></details>'
-            f'<details class="coach-areas" id="coach-steps" hidden><summary>{T("coach.steps_h")}</summary><div class="coach-steps-body"></div></details>'
-            f'<details class="coach-areas" id="coach-mistakes" hidden><summary>{T("coach.mistakes_h")}</summary><div class="coach-mistakes-body"></div></details>'
-            f'<details class="coach-areas" id="coach-path"><summary>{T("coach.path_h")}</summary><div class="coach-path-body"></div></details>'
-            + (f'<details class="coach-areas" id="coach-mini" data-mini="{_esc(json.dumps(mini, ensure_ascii=False))}"><summary>{T("coach.mini_h")}</summary><div class="coach-mini-body"></div></details>' if mini else "") +
-            f'<div class="coach-data" id="coach-data"></div></div>' + index_script(index) + (mistakes_script(lang, index) if lang else "") + '<script src="valmentaja.js"></script>')
+            f'<div class="coach-main" id="coach-main">'
+            f'<div class="coach-tabs" role="tablist" aria-label="{T("coach.title")}">{tab("train", True)}{tab("know", False)}{tab("plan", False)}</div>'
+            f'<div role="tabpanel" id="coach-p-train" aria-labelledby="coach-tab-train" tabindex="0">'
+            f'<section class="coach-one" id="coach-one" aria-labelledby="coach-one-h" hidden><h2 id="coach-one-h" class="visually-hidden">{T("coach.one_h")}</h2><div class="coach-one-body" aria-live="polite"></div></section>'
+            f'<p class="coach-todayrow" id="coach-todayrow" hidden></p>'
+            f'<ul class="coach-more"><li><a href="#coach-ladder" id="coach-free">{T("coach.free")}</a></li><li><a href="yo-sekoitin.html">{T("mixer.title")}</a></li>'
+            + (f'<li>{mini_box}</li>' if mini else '') + '</ul></div>'
+            f'<div role="tabpanel" id="coach-p-know" aria-labelledby="coach-tab-know" tabindex="0" hidden>'
+            f'<div class="coach-sum" id="coach-sum" data-topics="{_esc(json.dumps(topics or {}, ensure_ascii=False))}"></div>'
+            f'<div class="coach-views">'
+            f'<details class="coach-view" id="coach-heat" hidden><summary id="coach-heat-h">{T("coach.map_h")}</summary><div class="coach-heat-body"></div></details>'
+            f'<details class="coach-view" id="coach-ladder" hidden><summary>{T("coach.ladder_h")}</summary><div class="coach-ladder-holder"></div></details>'
+            f'<details class="coach-view" id="coach-areas" hidden><summary>{T("coach.areas")}</summary><div class="coach-areas-body"></div></details>'
+            f'<details class="coach-view" id="coach-steps" hidden><summary>{T("coach.steps_h")}</summary><div class="coach-steps-body"></div></details>'
+            f'<details class="coach-view" id="coach-mistakes" hidden><summary>{T("coach.mistakes_h")}</summary><div class="coach-mistakes-body"></div></details></div></div>'
+            f'<div role="tabpanel" id="coach-path" aria-labelledby="coach-tab-plan" tabindex="0" hidden><div class="coach-path-body"></div></div></div>'
+            f'<section class="coach-settings" id="coach-settings" aria-labelledby="coach-settings-h" hidden><h2 id="coach-settings-h">{T("coach.set_h")}</h2>'
+            f'<div class="coach-set-body" id="coach-set"></div><div class="coach-data" id="coach-data"></div>'
+            f'<p><a href="#harjoittele" id="coach-setback">&larr; {T("coach.go")}</a></p></section></div>'
+            + index_script(index) + (mistakes_script(lang, index) if lang else "") + '<script src="valmentaja.js"></script>')
 
 
 def mistakes_data(lang, index):
@@ -320,22 +334,18 @@ def btn_icon(name):
 
 
 def row_html(T, index):
-    """The start block under the course page's heading (33.1; 68.1, mockup C9): the main button (the diagnostic until this browser holds evidence, then the
-    coach's next task or an exam in progress; the script fills the line under it) and the five other ways to practise as one group of
-    six buttons (3 + 3 on a wide screen), then the links to the coach and the study plan on a row of their own (the word Valmentaja once)."""
+    """The start block under the course page's heading (33.1; 68.1; 78.2): the one main button (the diagnostic until this browser holds evidence, then the
+    coach's next task or an exam in progress; the script fills the line under it) and one quiet row of links: the coach, the task mixer, the minikokeet
+    and the concept cards. The study plan and the topic list are not separate routes any more (the plan is a view of the coach, the chapters are below)."""
     import concept_cards
     return (f'<section class="fy9-start" id="fy9-start">'
-            f'<div class="fy9-buttons">'
             f'<a class="fy9-main" id="fy9-main" href="fy9-koe.html#testi-ohje">{btn_icon("start")}{T("coach.start")}</a>'
-            f'<nav class="fy9-routes" aria-label="{T("coach.title")}">'
-            f'<a href="#chapters">{btn_icon("topic")}{T("coach.route_topic")}</a>'
-            f'<a href="yo-sekoitin.html">{btn_icon("yo")}{T("coach.route_yo")}</a>'
-            f'<a href="{PAGE}#coach-mini">{btn_icon("mini")}{T("coach.route_mini")}</a>'
-            f'<a href="{concept_cards.APP}">{btn_icon("takomo")}{T("cards.app_title")}</a>'
-            f'<a href="yo-sekoitin.html" class="fy9-mixer">{btn_icon("mixer")}{T("mixer.title")}</a></nav></div>'
             f'<p class="fy9-next" id="fy9-coach-row" data-href="{PAGE}" data-t="{ui_json(T)}" hidden></p>'
-            f'<p class="fy9-links"><a href="{PAGE}">{btn_icon("coach")}{T("coach.title")}</a>'
-            f'<a href="{PAGE}#coach-path">{btn_icon("plan")}{T("coach.plan")}</a></p></section>'
+            f'<nav class="fy9-links" aria-label="{T("coach.title")}">'
+            f'<a href="{PAGE}">{btn_icon("coach")}{T("coach.title")}</a>'
+            f'<a href="yo-sekoitin.html">{btn_icon("mixer")}{T("mixer.title")}</a>'
+            f'<a href="{PAGE}#coach-mini">{btn_icon("mini")}{T("coach.route_mini")}</a>'
+            f'<a href="{concept_cards.APP}">{btn_icon("takomo")}{T("cards.app_title")}</a></nav></section>'
             + index_script(index) + '<script src="valmentaja.js"></script>')
 
 

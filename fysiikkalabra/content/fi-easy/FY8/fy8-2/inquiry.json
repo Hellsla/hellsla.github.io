@@ -48,6 +48,7 @@
       "id": "ennuste-1",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Ennuste 1: viivat tasolle 2",
       "prompt": "Atomin elektroniverhon energia voi olla vain tietyillä arvoilla. Näitä tiloja sanotaan energiatiloiksi eli energiatasoiksi. Alin tila on perustila. Kuumassa vetykaasussa atomit siirtyvät tasolle $n = 2$ ylemmiltä tasoilta $n = 3$, $4$, $5$ ja $6$. Jokainen siirtymä lähettää fotonin. Tilan $n$ energia on $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$. Miten fotonien aallonpituudet muuttuvat, kun lähtötaso on yhä ylempänä?",
       "justify": true,
@@ -58,19 +59,23 @@
       "choices": [
         {
           "text": "Aallonpituus lyhenee, ja peräkkäisten viivojen välit pienenevät.",
+          "figure": "fy8-2/opt-loivenee",
           "correct": true,
           "feedback": "Mallin arvot tukevat tätä: $656\\,\\text{nm}$, $486\\,\\text{nm}$, $434\\,\\text{nm}$ ja $410\\,\\text{nm}$. Välit ovat $170\\,\\text{nm}$, $52\\,\\text{nm}$ ja $24\\,\\text{nm}$. Ylempi lähtötaso antaa suuremman energiaeron ja siksi lyhyemmän aallonpituuden. Ylimmät tasot ovat lähellä toisiaan, joten energiaero kasvaa yhä vähemmän. Siksi viivat tihenevät violetin pään lähelle."
         },
         {
           "text": "Aallonpituus pitenee, koska elektroni putoaa pidemmän matkan.",
+          "figure": "fy8-2/opt-nousee",
           "feedback": "Mallin arvot kumoavat tämän: aallonpituudet lyhenevät, $656\\,\\text{nm}$ → $486\\,\\text{nm}$ → $434\\,\\text{nm}$ → $410\\,\\text{nm}$. Suurempi energiaero $E_\\text{y} - E_\\text{a}$ tarkoittaa suurempaa fotonin energiaa $\\tfrac{hc}{\\lambda}$. Siksi aallonpituus on *lyhyempi*."
         },
         {
           "text": "Aallonpituus lyhenee tasaisin välein, koska lähtötaso nousee aina yhdellä.",
+          "figure": "fy8-2/opt-tasaisesti",
           "feedback": "Aallonpituus lyhenee, mutta välit eivät ole tasaiset: $170\\,\\text{nm}$, $52\\,\\text{nm}$ ja $24\\,\\text{nm}$. Tasot eivät ole tasavälein. Ylimmät tasot ovat yhä lähempänä toisiaan, joten energiaero kasvaa yhä vähemmän."
         },
         {
           "text": "Aallonpituus pysyy samana, koska kaikki siirtymät päättyvät samalle tasolle.",
+          "figure": "fy8-2/opt-vaakasuora",
           "feedback": "Mallin arvot kumoavat tämän: viivoja on neljä eri aallonpituudella. Fotonin energia on *kahden* tason erotus. Lähtötaso vaikuttaa siihen yhtä paljon kuin loppumistaso."
         }
       ]

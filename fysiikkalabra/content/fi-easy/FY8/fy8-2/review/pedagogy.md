@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: c07b770269aa34eb
+CONTENT-HASH: c7a65dd9ae174043
 
 ## Blocking
 (none)
 
 ## Polish
-- inquiry.json ennuste-1/ennuste-2: the added premises (E_n formula; 10,2 eV vs 1,7–3,3 eV) make ennuste-2 nearly derivable by comparison alone. It still needs the rule "absorption needs a transition from an occupied state", so it stays a real prediction. No change required.
-- Earlier polish items (tunnista 5 nm read-off, pohdi optional, siirto "luovuttaa lämpönä") are unchanged and still open.
+(none)
 
 ## Checked
-- Delta only: ennuste-1 and ennuste-2 premises, the "cooler than the source" condition, and the split paragraph.
-- Ennuste 1: E_n given as data (as the scope says); a student can compute the 3->2 and 6->2 energies before the experiment. koe-1 can still refute the "equal spacing" rival.
-- Ennuste 2: 10,2 eV is correct (13,6·3/4); visible 1,7–3,3 eV is correct. koe-2 (UV only, 94–122 nm) can still refute "visible dark lines". Wording makes sense when the box is reopened.
-- "Cooler than the source" is the physically needed condition for absorption lines. It matches the Sun example and fixes a missing assumption.
-- The split paragraph separates the mechanism from the "which transitions" point; both are under 120 words and read in order.
-- Premises add two short sentences, no new stage and no extra workload.
-- Not judged: exercises (reviewed apart).
+- Changed Ennusta prediction: each option shows a small qualitative sketch (labelled axes, no numbers) beside its text; the sketches give shapes only, so the student must still decide which shape the physics supports and nothing reveals the model values before the experiment.
+- Four options, each a different curve shape that matches its text; each distractor is a recognisable misconception.
+- Figures are legible and uncluttered in the 390 px capture; the option text carries the meaning, so the figure is not colour-dependent.
+- Commitment, justify and reveal-after-experiment settings are unchanged; each option's feedback still refutes or supports with model values.
+- Plain Selkeä suomi in the option texts; physics terms unchanged; workload unchanged.
+- Rest of the lesson (path, goals, staging, exit ticket) unchanged and not re-judged beyond the packet's checks.
