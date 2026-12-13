@@ -18,7 +18,7 @@ Rules (numbers of the plan §5):
   E7  a dependency (vasta N.k:n jälkeen, Edellyttää N.k, #NNNN, B NNN) points at something that exists
   E8  one step id and one `Varattu` branch on one line only (a line saying `rinnakkain` may repeat its id)
   E9  a log row's time is merged_at in Europe/Helsinki and sits under that local day
-  E10 an `Arvio:` has a date, an estimator and a date of making; no `%` or `~` in generated roadmap text
+  E10 an `Arvio:` has a date, an estimator and a date of making; `check_generated_text` (run on docs/tiekartta.md once 70.2 writes it) allows no `%` or `~`
   E14 (note) a `Varattu` branch whose pull request is merged or closed, on a line without TEHTY
   E16 (note) docs/tyojono.md of 200 lines or more
 Day log format (docs/tyojono-loki.md): `### YYYY-MM-DD (N)` and rows `- HH.MM #NNNN title`; a file with no such header
@@ -117,7 +117,7 @@ def check_queue(queue: str, loki: str, approvals: str, pulls: dict[int, dict], b
             for dep in re.findall(STEP, m.group(1)):
                 if dep not in known_steps:
                     f.append(Finding("E7", f"{where}: dependency {dep} is not a step anywhere"))
-        for m in re.finditer(r"\bB\s+(\d{2,4})\b", line):
+        for m in re.finditer(r"\bB\s+(\d{2,3})\b", line):
             if b_rows and m.group(1) not in b_rows:
                 f.append(Finding("E7", f"{where}: B {m.group(1)} has no row in hyvaksynnat.md"))
         sid = re.match(rf"\s*(?:[-*]\s+)?({STEP})\b", line)
