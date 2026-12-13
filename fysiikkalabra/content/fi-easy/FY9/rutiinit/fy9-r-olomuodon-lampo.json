@@ -57,7 +57,7 @@
    "tilanne": {
     "jaahdytys": "Jäähän siirtyy lämpömäärä ${{Q}}\\,\\text{kJ}$, ja jää sulaa sulamispisteessään. Jään ominaissulamislämpö on $ {{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$.",
     "jaatikko": "Jäälohkareeseen siirtyy lämpömäärä ${{Q}}\\,\\text{kJ}$, ja jää sulaa sulamispisteessään. Jään ominaissulamislämpö on $ {{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$.",
-    "jaakaappi": "Jääpalaan siirtyy lämpömäärä ${{Q}}\\,\\text{kJ}$, ja jää sulaa sulamispisteessään. Jään ominaissulamislämpö on $ {{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$."
+    "jaakaappi": "Jääpaloihin siirtyy lämpömäärä ${{Q}}\\,\\text{kJ}$, ja jää sulaa sulamispisteessään. Jään ominaissulamislämpö on $ {{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$."
    },
    "kysymys": "Laske sulaneen jään massa yksikössä $\\text{g}$.",
    "ratkaisu": [

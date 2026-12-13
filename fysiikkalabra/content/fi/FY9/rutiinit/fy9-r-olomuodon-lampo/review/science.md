@@ -1,14 +1,15 @@
-VERDICT: FAIL
-CONTENT-HASH: a23b09528b793c53
+VERDICT: PASS
+CONTENT-HASH: a3cd740fdbd9d436
 
 ## Blocking
-1. **(A, unrealistic context, new in this round) `olomuoto-sulaminen-m` / `jaakaappi`: "Jääpalaan" / "an ice cube" (fi-easy "Jääpalaan") melts 120–749 g.** I recomputed m = Q/s·1000 over the 100 jaakaappi rows and got 120–749 g. An ice cube is about 10–30 g. The old "pakastimen jää" was fine. Fix in all three languages: use the plural, as `jaapala` in sulaminen-q does ("Jääpaloihin siirtyy …" / "ice cubes"), or a container such as "Pakastimesta otettuun jäähän".
+None.
 
 ## Polish
-- `jaatikko` "Jäälohkare" for 0.30–0.90 kg: "lohkare" suggests something much bigger. "Jääpala" or "jäänpala" fits better. The physics is right.
+- `jaatikko` "Jäälohkare" for 0.30–0.90 kg: "lohkare" suggests something much bigger. "Jääpala" or "jäänpala" would fit better. The physics is right.
 - `pyykki`: evaporation at the boiling point is a stated assumption (C).
 
 ## Checked
-- Round 2 delta. The earlier items are fixed in fi, en and fi-easy: the hoyrystyminen-mj step 7 now reads m·2,26 MJ = a MJ (correct), `$6{,}8$` / `$6.8$` is in LaTeX (2260/334 = 6.77), the snowball is now "Jääpallo" / "ice ball", jaahdytys now says "Jäähän", and the fi-easy heading is fixed.
-- Changed range `pyykki` m 2.00–5.00 kg: Q = 4.52–11.3 MJ (recomputed), a realistic laundry load.
-- Regenerated packet: I recomputed all 1200 rows with my own formulas (answers and error values): 0 mismatches, and no error value within 5 % of its answer. The other per-context ranges are unchanged and plausible.
+- Round 3 delta. The earlier Blocking item is fixed. The `olomuoto-sulaminen-m` / `jaakaappi` context is now plural in all three languages: fi and fi-easy say "Jääpaloihin siirtyy …, ja jää sulaa", and en says "transferred to ice cubes". The melted mass is 120–749 g, which is realistic for several ice cubes (a tray of them). The wording matches `jaapala` in sulaminen-q.
+- Diff since round 2 (`git diff HEAD`): these three context lines are the only change. The template `rutiinit/FY9/fy9-r-olomuodon-lampo.json` is unchanged, so the numbers, ranges and error values are as in the round-2 packet (/tmp/claude-0/s/239950393910/scratchpad/pk2/olomuodon-lampo.txt). That packet had 1200 rows, all recomputed, with 0 mismatches, and it still applies.
+- The changed text has no new defects. Numbers and units are in LaTeX, the situation comes first, and "jää sulaa" still agrees in number with the plural subject.
+- The round-2 fixes are still in place: the hoyrystyminen-mj step 7, `$6{,}8$`, "Jääpallo", "Jäähän" and the fi-easy heading.

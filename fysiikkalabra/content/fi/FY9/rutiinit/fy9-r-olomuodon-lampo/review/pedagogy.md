@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: a23b09528b793c53
+CONTENT-HASH: a3cd740fdbd9d436
 
 ## Blocking
 (ei ole)
 
 ## Polish
-- Aiemmat Polish-kohdat (jäätikön jää, pyykin 8 kg, "Jääpalaan") ennallaan; ei estä.
+- Aiemmat Polish-kohdat ennallaan; ei estä.
 
 ## Checked
-- fi-easy-otsikon ylimääräinen piste poistettu.
-- Ei uusia tekstivirheitä; rakenne fi/en/fi-easy täsmää.
+- Muutos: jaakaappi-konteksti monikkoon ("Jääpaloihin" / "ice cubes") fi, en ja fi-easy; kieliopti ja tilanne kunnossa, ei uusia virheitä.
+- Numerot, yksiköt ja rakenne ennallaan; fi/en/fi-easy täsmäävät.

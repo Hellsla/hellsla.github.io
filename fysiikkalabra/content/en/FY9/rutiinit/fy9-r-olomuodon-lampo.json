@@ -57,7 +57,7 @@
    "tilanne": {
     "jaahdytys": "The heat ${{Q}}\\,\\text{kJ}$ is transferred to ice, and the ice melts at its melting point. The specific heat of fusion of ice is $ {{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$.",
     "jaatikko": "The heat ${{Q}}\\,\\text{kJ}$ is transferred to an ice block, and the ice melts at its melting point. The specific heat of fusion of ice is $ {{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$.",
-    "jaakaappi": "The heat ${{Q}}\\,\\text{kJ}$ is transferred to an ice cube, and the ice melts at its melting point. The specific heat of fusion of ice is $ {{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$."
+    "jaakaappi": "The heat ${{Q}}\\,\\text{kJ}$ is transferred to ice cubes, and the ice melts at its melting point. The specific heat of fusion of ice is $ {{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$."
    },
    "kysymys": "Calculate the mass of the ice that melts in $\\text{g}$.",
    "ratkaisu": [
