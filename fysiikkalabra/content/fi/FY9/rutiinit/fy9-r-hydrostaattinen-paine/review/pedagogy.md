@@ -1,18 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 06c31daf122af260
+CONTENT-HASH: 8f5b79c4bdc4caf8
 
 ## Blocking
 (none)
 
 ## Polish
-- `hp-kpa` bensiini: "Neste on tankin pohjalla syvyydellä h pinnasta" is awkward (the liquid is not at the bottom); say "Tankin pohja on syvyydellä h nesteen pinnasta".
-- `hp-syvyys` torni: "pinnasta alas mitattuna vesi aiheuttaa putkessa paineen" is clumsy; "Vesitornin putkessa, h metriä veden pinnan alapuolella, paine on p".
-- `hp-vesi` meri up to 90 m for a diver is beyond recreational diving; cap near 40 m or say "tutkimussukellusvene".
-- `hp-syvyys-ilman-g` and `hp-kpa-pascaleina` feedbacks could stop at naming the slip; the formula repeats the solution.
-- fi-easy only renames steps and glosses "merkitsevä numero"; slight easing.
+- torni fi/fi-easy: 'putki on syvyydellä, jonka mittaus alkaa säiliön vedenpinnasta' is still clumsy; 'Vesitornin putki on h metriä vedenpinnan alapuolella' would read better (h is the unknown, so wording must stay neutral).
+- hp-syvyys-ilman-g and hp-kpa-pascaleina feedbacks still repeat the formula.
 
 ## Checked
-- Skill per card: p=ρgh in kPa with kg/m³, same with g/cm³ density conversion, and h from p. Situation, then question; seven steps; conversions explicit.
-- Error values vs feedback: ilman g, pascaleina, jaettu h, tiheyden muunnos missing (×1/1000), paineen muunnos missing: formulas in the template match each message; none gives a number.
-- Contexts and ranges realistic (petrol 0,2–0,6 m, oil 1,5–4 m, lake 10–60 m); sanity step uses 10 kPa per metre correctly.
-- fi, en, fi-easy equal in structure; hash unchanged at end.
+- Earlier polish applied: bensiini wording (fi, en, fi-easy), diver depth capped at 40 m (answer 404 kPa), järkevyys text corrected.
+- Packet regenerated; error values match feedback; en/fi-easy cut like fi.
