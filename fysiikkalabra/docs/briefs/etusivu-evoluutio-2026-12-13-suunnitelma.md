@@ -128,7 +128,7 @@ kuvakaappaukset ennen/jälkeen 390, 768, 1366, 1440 (`docs/audits/2026-12-1x-etu
 - **Testit:** `test_home.py`: sarakkeet 4/2/1 rajoilla 1000, 560; **1440×1000: FY8-rivin alareuna ≤ 1000 ja FY9-kaista ≤ 1000** (D:n jälkeen myös kokokorttineen); kortit samankorkuisia riveittäin; fontti ≥ 13 px.
 
 ### PR D0 – Kuvaehdotus (vain docs; ei koodia)
-- `docs/briefs/` + PNG: staattinen SVG 740 × 280 kolmella syvyydellä (0, 10, 20 m), leveä ja kapea (mobiili) versio, kolmella leveydellä. Opettaja hyväksyy kuvan (uusi kuva ei kuulu pysyvään hyväksyntään A2, CLAUDE.md "teacher-figure"). Voi kulkea rinnakkain A–C:n kanssa.
+- **Valmis:** `docs/briefs/etusivu-evoluutio-d0/` (README, `lake.py`, SVG:t, `kuvaehdotus-1280.png`, `kuvaehdotus-360.png`). Sisältö: staattinen SVG 740 × 280 kolmella syvyydellä (0, 10, 20 m), leveä ja kapea (mobiili) versio, kolmella leveydellä. Opettaja hyväksyy kuvan (uusi kuva ei kuulu pysyvään hyväksyntään A2, CLAUDE.md "teacher-figure"). Voi kulkea rinnakkain A–C:n kanssa.
 
 ### PR D – Esiteltävä koe (jaettu; uudet tekstit ja kuva)
 - **Tiedostot (uudet):** `etusivun-kokeet.json` (konfiguraatio), `scripts/home_experiment.py` (kuvan ja kortin generointi + fysiikan puhdas funktio), `templates/etusivukoe.js` (~80 riviä vanilla), `scripts/test_home_experiment.py`; **muutettavat:** `scripts/build.py` (osio ennen iso laattaa; `copy` listat r. 50, 1993, 2040), `templates/site.css`, `lang/{fi,en,fi-easy}.json`, `scripts/ci_scope.py` ja `ci_parallel.py` (uusi selaintesti), `templates/sw.js`/precache-lista tarvittaessa (offline: skripti ja JSON osana `SHARED`).
