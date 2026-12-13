@@ -74,6 +74,7 @@ work is in `CLAUDE.md` at the repository root. Update it when the teacher change
 25. After the booklets (teacher 2026-11-20): an individual learning path, pilot in FY1, entirely in the browser: a short
     pre-test on typical misconceptions recommends a route (review first / core tasks / challenges); no server, login or
     student data. Planned first in a Claude project and approved by the teacher; a teacher view is a separate project.
+80. Progress export, import and transfer between devices (queue 80, teacher 2026-12-12, B 374, `docs/audits/2026-12-12-edistyminen-vienti-tuonti/`): 80.1 PR A the progress file `ruukkilabra-edistyminen` (Lataa/Tuo varmuuskopio on a module's progress area and Tietosuoja; shared, alone: `templates/siirto.js` core for the teacher's tools too (queue 79), `templates/edistyminen.js`, `ruukkilabra:tuotu`, `test_edistyminen.py`); 80.2 PR B the QR transfer, only after PR A is merged.
 
 81. **Ehdotus, odottaa opettajan hyväksyntää** (Kiviruukki CSI, opettaja 2026-12-12, työjono 81; suunnitelma `docs/audits/2026-12-12-csi-suunnittelu/`, erityisesti `D5`):
     uusi paikallinen opintojakso (suunniteltu 2 op, 23 × 75 min, vahvistettava). Vaihe A (suunnittelu, 81.0a–d) on docs-PR:issä; vaihe B (pilotti: CSI-etusivu, polku, CSI.01, CSI.03, CSI.07, CSI.09, tutkintakansio) alkaa vasta hyväksynnän
