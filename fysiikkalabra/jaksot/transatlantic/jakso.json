@@ -578,6 +578,14 @@
           ]
         },
         {
+          "type": "kuva",
+          "id": "case-iceye-fig",
+          "file": "case-iceye.svg",
+          "alt": "Diagram, side view. A satellite with two solar panels flies along a dotted orbit line from left to right. Faded copies of it at the left and the right show earlier and later positions. From each position a dashed line looks sideways and down at the same pink patch on the curved ground; the solid beam from the middle position is a pair of lines.",
+          "caption": "A SAR satellite looks sideways at the ground while it flies past (schematic, not to scale). It sees the same patch from many positions along its orbit.",
+          "size": "small"
+        },
+        {
           "type": "teksti",
           "id": "case-spacex",
           "title": "SpaceX: landing and reusing a rocket stage",
@@ -587,6 +595,14 @@
             "(b) In your project: if your prototype were used again after the test, what would wear out first, and what would you measure after each use to know it is still safe?",
             "Source: Space.com, 'Wow! SpaceX Lands Orbital Rocket Successfully in Historic First', published 22 December 2015; Space.com, 'In Photos: SpaceX Launches, Lands 1st Reused Falcon 9 Rocket', published 1 April 2017. Status checked 2026-12-12."
           ]
+        },
+        {
+          "type": "kuva",
+          "id": "case-spacex-fig",
+          "file": "case-spacex.svg",
+          "alt": "Diagram. A dotted curve arrives from the upper left and ends at a rocket first stage that stands upright with landing legs spread out. A small downward arrow beside it shows the direction of motion. The stage stands on a pink landing pad on the ground.",
+          "caption": "A first stage coming back to land on legs on a landing pad (schematic, not to scale).",
+          "size": "small"
         },
         {
           "type": "teksti",
@@ -601,6 +617,14 @@
           ]
         },
         {
+          "type": "kuva",
+          "id": "case-rocketlab-fig",
+          "file": "case-rocketlab.svg",
+          "alt": "Block diagram with symbols and arrows. A battery sends power along an arrow to an electric motor, drawn as a pink wheel. The motor turns a pump, drawn as a circle with a spiral. Two tanks below the pump feed it through pipes. An arrow leads from the pump to an engine with a bell-shaped nozzle and a pink flame.",
+          "caption": "Block diagram of an electric-pump-fed engine (simplified): battery, electric motor, pump, engine. The two tanks supply the propellants (fuel and oxygen) that the pump pushes into the engine.",
+          "size": "small"
+        },
+        {
           "type": "teksti",
           "id": "case-spinlaunch",
           "title": "SpinLaunch: launching with kinetic energy",
@@ -610,6 +634,14 @@
             "(b) In your project: which part of your design would fail first if it were accelerated much harder than in your test, and how could you find out safely, without destroying it?",
             "Source: SpinLaunch, company website (spinlaunch.com), a company statement. Status checked 2026-12-12."
           ]
+        },
+        {
+          "type": "kuva",
+          "id": "case-spinlaunch-fig",
+          "file": "case-spinlaunch.svg",
+          "alt": "Top-view diagram. A large pink circle with a dark centre has an arm reaching from the centre to a small object at the rim. A dotted curved arrow shows the circular motion. From the object a straight arrow points away from the circle along the tangent, and a small square payload sits at its tip.",
+          "caption": "A simplified model of kinetic acceleration (schematic): an arm spins an object in a circle, and when it is let go it moves in a straight line, along the tangent. The drawing does not show SpinLaunch's real machine.",
+          "size": "small"
         },
         {
           "type": "teksti",
@@ -623,6 +655,14 @@
           ]
         },
         {
+          "type": "kuva",
+          "id": "case-isar-fig",
+          "file": "case-isar.svg",
+          "alt": "Diagram in three parts. On the left, a two-stage rocket stands upright, with a dashed line across the joint between the lower and upper stage. In the middle, the upper stage with its nose cone continues upwards while the empty lower stage, drawn faded, drops away on a dotted arrow. On the right, a dotted curve rises to a group of six small squares, the satellites in orbit.",
+          "caption": "A generic two-stage launch vehicle (schematic, not Spectrum's real shape or size): the lower stage separates and falls away, and the upper stage carries the satellites on to orbit.",
+          "size": "small"
+        },
+        {
           "type": "teksti",
           "id": "case-astroscale",
           "title": "Astroscale: getting close to space debris",
@@ -632,6 +672,14 @@
             "(b) In your project: choose one measured value that you want to reach, and write down how far from it your result may be and still count as good enough. How will you decide that you are close enough to stop?",
             "Source: JAXA press release on ADRAS-J's fixed-point observation, June 2024 (global.jaxa.jp); Wikipedia, 'Astroscale' (en.wikipedia.org), read 2026-12-12. The $15\\,\\text{m}$ approach and the fly-around are from Wikipedia, which carries a conflict-of-interest notice on that page; they were not read on Astroscale's own page. Status checked 2026-12-12."
           ]
+        },
+        {
+          "type": "kuva",
+          "id": "case-astroscale-fig",
+          "file": "case-astroscale.svg",
+          "alt": "Diagram of distances in a straight line. A debris object, a rocket stage, stands at the right. A faded spacecraft at the left is at a distance of 50 metres from it. A solid spacecraft nearer the debris is at a distance of 15 metres. Two measuring lines with end ticks show the distances and carry the labels 50 m and 15 m.",
+          "caption": "The two confirmed distances of the ADRAS-J approach (schematic): about $50\\,\\text{m}$ on 23 May 2024 and later $15\\,\\text{m}$. The distances are drawn to scale with each other.",
+          "size": "small"
         },
         {
           "type": "teksti",
@@ -645,6 +693,14 @@
           ]
         },
         {
+          "type": "kuva",
+          "id": "case-kuva-fig",
+          "file": "case-kuva.svg",
+          "alt": "Diagram. The Sun at the upper left lights two leaves on the ground. A satellite with two panels is above them. Dotted lines go from the leaves up to the satellite. Inside the satellite, light fans out into five thin lines that end on a strip of five narrow bands. At the right, a small graph shows two curves, a solid pink one and a dotted dark one, each with its own peaks and dips.",
+          "caption": "The idea of hyperspectral imaging (schematic): the light from the ground is split into many narrow wavelength bands, and each material gives its own curve across the bands.",
+          "size": "small"
+        },
+        {
           "type": "teksti",
           "id": "case-varda",
           "title": "Varda Space: returning from orbit",
@@ -654,6 +710,14 @@
             "(b) In your project: if your prototype had to survive one extreme moment (heat, cold or shock), how would you test a small version of it first?",
             "Source: Varda Space Industries, 'W-5' mission page and home page (varda.com). Status checked 2026-12-12."
           ]
+        },
+        {
+          "type": "kuva",
+          "id": "case-varda-fig",
+          "file": "case-varda.svg",
+          "alt": "Diagram. A capsule falls along a dotted curve towards the curved Earth. Wavy lines on its front side show the hot air, and its pink heat shield faces forward. At the lower right a second capsule hangs under a pink parachute above the ground.",
+          "caption": "A capsule returning from orbit (schematic): first the heat shield faces the hot air, then a parachute slows the capsule for landing.",
+          "size": "small"
         },
         {
           "type": "linkit",
