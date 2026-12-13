@@ -1133,8 +1133,8 @@ def end_tiles(code, mod, T, lang, built_ids, exam_built, practice_built, rutiini
         items += cardgrid.card(exam_built[code], T("exam.title"), practice.page_name(code + practice.EXAM), svg=end_img("exam"), cls=" me-tile")
     if code in practice_built:
         items += cardgrid.card(practice_built[code], T("practice.title"), practice.page_name(code), svg=end_img("challenge"), cls=" me-tile")
-    if code in rutiini_built:   # Rutiiniharjoitukset (work queue 46.2, plan 7: a tile on the course page; no new picture)
-        items += cardgrid.card("", T("rutiini.title"), rutiini_sivu.page_name(code), cls=" me-tile")
+    if code in rutiini_built:   # Rutiiniharjoitukset (work queue 46.2, plan 7: a tile on the course page; its own shared picture, 46.9)
+        items += cardgrid.card("", T("rutiini.title"), rutiini_sivu.page_name(code), svg=end_img("rutiini"), cls=" me-tile")
     goals = mod.get("tavoitteet", [])
     if goals:
         img = end_img("goals")
