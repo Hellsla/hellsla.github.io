@@ -36,16 +36,17 @@
   function decimals(u) {
     if (!(u > 0) || !Number.isFinite(u)) return 2;
     const e = Math.floor(Math.log10(u)), lead = Math.floor(u / Math.pow(10, e));
-    return Math.max(0, lead === 1 ? 1 - e : -e);
+    return lead === 1 ? 1 - e : -e;                                // negative: round to tens, hundreds
   }
-  const fmt = (v, d, dec) => v.toFixed(d).replace('.', dec);
+  const fmt = (v, d, dec) => (d >= 0 ? v.toFixed(d) : String(Math.round(v / Math.pow(10, -d)) * Math.pow(10, -d))).replace('.', dec);
   // TSV text of the rows ([{n, label, length, u, unit, rf, urf}]) for a spreadsheet; dec is '.' or ','
+  const rd = (r) => Math.max(0, decimals(r.urf));
   function tsv(rows, head, dec) {
     const out = [head.join('\t')];
     for (const r of rows) {
       const d = decimals(r.u);
       out.push([r.n, r.label, r.length === null ? '' : fmt(r.length, d, dec), r.u === null ? '' : fmt(r.u, d, dec), r.unit,
-        r.rf === null || r.rf === undefined ? '' : fmt(r.rf, 3, dec), r.urf === null || r.urf === undefined ? '' : fmt(r.urf, 3, dec)].join('\t'));
+        r.rf === null || r.rf === undefined ? '' : fmt(r.rf, rd(r), dec), r.urf === null || r.urf === undefined ? '' : fmt(r.urf, rd(r), dec)].join('\t'));
     }
     return out.join('\n');
   }

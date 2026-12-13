@@ -31,7 +31,8 @@ check('Rf above 1 is flagged implausible', M.rf(f, a, 1).plausible === false && 
 check('Rf of a spot at the start is 0 with u > 0', (() => { const r = M.rf(M.measure({ x: 0, y: 0 }, { x: 0, y: 0 }, null, 1), f, 1); return r.rf === 0 && r.u > 0; })());
 
 // rounding and the TSV
-check('decimals: u 0,23 -> 1, u 0,12 -> 2 (leading 1 keeps two digits), u 2,4 -> 0, u 17 -> 0', M.decimals(0.23) === 1 && M.decimals(0.12) === 2 && M.decimals(2.4) === 0 && M.decimals(17) === 0);
+check('decimals: u 0,23 -> 1, u 0,12 -> 2 (leading 1 keeps two digits), u 2,4 -> 0, u 17 -> 0', M.decimals(0.23) === 1 && M.decimals(0.12) === 2 && M.decimals(2.4) === 0 && M.decimals(17) === 0 && M.decimals(24) === -1 && M.decimals(240) === -2);
+check('fmt rounds to tens for u = 24: 1234 -> 1230', M.fmt(1234, M.decimals(24), ',') === '1230' && M.fmt(5.04, 2, ',') === '5,04');
 check('decimals of nonsense', M.decimals(0) === 2 && M.decimals(NaN) === 2 && M.decimals(Infinity) === 2);
 const t = M.tsv([{ n: 1, label: 'a', length: 5.04, u: 0.12, unit: 'mm', rf: 0.4, urf: 0.01 }, { n: 2, label: 'b', length: null, u: null, unit: 'mm' }], ['#', 'x', 'L', 'u', 'yks', 'Rf', 'u(Rf)'], ',');
 check('TSV: header, comma decimals, tabs, empty cells', t.split('\n').length === 3 && t.split('\n')[1] === '1\ta\t5,04\t0,12\tmm\t0,400\t0,010' && t.split('\n')[2] === '2\tb\t\t\tmm\t\t', t);

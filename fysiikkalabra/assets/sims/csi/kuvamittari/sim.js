@@ -40,16 +40,20 @@ new p5((p) => {
       rf: F.map((r) => (r ? r.rf : 0)), vaihe: need, labels: null };
     readout.textContent = __(need);
     const t = document.createElement('table'), tr = (cells, th) => { const r = t.insertRow(); cells.forEach((x) => { const e = document.createElement(th ? 'th' : 'td'); e.textContent = x; r.appendChild(e); }); };
-    tr(['#', __('th_pituus'), mode() === 'rf' ? 'Rf' : ''], true);
+    tr(mode() === 'rf' ? ['#', __('th_pituus'), 'Rf'] : ['#', __('th_pituus')], true);
     R.forEach((r, i) => {
       const d = r.u === null ? MD.decimals(r.uPx) : MD.decimals(r.u), val = r.length === null ? r.px : r.length, u = r.u === null ? r.uPx : r.u, un = r.length === null ? 'px' : selUnit.value;
       const f = mode() === 'rf' && i % 2 === 1 ? F[(i - 1) / 2] : null;
-      tr([String(i + 1), `${num(val, d)} ± ${num(u, d)} ${un}`, f ? `${num(f.rf, 2)} ± ${num(f.u, 2)}${f.plausible ? '' : ' ' + __('rf_yli')}` : ''], false);
+      tr([String(i + 1), `${num(val, d)} ± ${num(u, d)} ${un}`, f ? `${num(f.rf, 2)} ± ${num(f.u, 2)}${f.plausible ? '' : ' ' + __('rf_yli')}` : ''].slice(0, mode() === 'rf' ? 3 : 2), false);
     });
     tableDiv.replaceChildren(R.length ? t : document.createTextNode(''));
     p.redraw();
   }
 
+  function nudge(dx, dy) {   // the last point by one screen pixel (a finger hides the spot; no arrow keys on a phone)
+    const q = pts[pts.length - 1]; if (!q || !img) return; const s = 1 / fit().k;
+    q.x = Math.min(img.width, Math.max(0, q.x + dx * s)); q.y = Math.min(img.height, Math.max(0, q.y + dy * s)); update();
+  }
   function place(cx, cy) {
     if (!img) return;
     const q = toImg(cx, cy);
@@ -60,7 +64,7 @@ new p5((p) => {
   p.setup = () => {
     p.createCanvas(W, H).parent('sim-root'); canvasEl = p.canvas; canvasEl.setAttribute('tabindex', '0'); canvasEl.setAttribute('aria-label', __('canvas_selite')); canvasEl.style.touchAction = 'none';
     const controls = p.createDiv('').parent('sim-root').class('controls');
-    readout = p.createDiv('').parent('sim-root').class('readout');
+    readout = p.createDiv('').parent('sim-root').class('readout'); readout.elt.setAttribute('role', 'status'); readout.elt.setAttribute('aria-live', 'polite');
     tableDiv = p.createDiv('').parent('sim-root').class('kuvamittari-taulu').elt;
     const lf = p.createElement('label').parent(controls); p.createSpan(__('avaa')).parent(lf);
     fileIn = document.createElement('input'); fileIn.type = 'file'; fileIn.accept = 'image/*'; lf.elt.appendChild(fileIn);
@@ -73,6 +77,11 @@ new p5((p) => {
     const ld = p.createElement('label').parent(controls); p.createSpan(__('tarkkuus')).parent(ld); const sd = p.createSelect().parent(ld); selDelta = sd.elt;
     for (const d of ['1', '2', '4']) sd.option(d + ' px', d); sd.selected('2');
     const bU = p.createButton(__('kumoa')).parent(controls), bC = p.createButton(__('tyhjenna')).parent(controls), bT = p.createButton(__('kopioi')).parent(controls);
+    const nud = p.createDiv('').parent('sim-root').class('controls');
+    for (const [g, dx, dy, key] of [['←', -1, 0, 'siirra_vas'], ['↑', 0, -1, 'siirra_ylos'], ['↓', 0, 1, 'siirra_alas'], ['→', 1, 0, 'siirra_oik']]) {
+      const b = p.createButton(g).parent(nud); b.elt.setAttribute('aria-label', __(key)); b.elt.style.minWidth = '44px'; b.elt.style.minHeight = '44px';
+      b.elt.addEventListener('click', () => nudge(dx, dy));
+    }
     note = p.createP(__('turva')).parent('sim-root').class('note');
     const undo = () => { pts.pop(); update(); };
     bU.elt.addEventListener('click', undo); bC.elt.addEventListener('click', () => { pts = []; update(); });
@@ -92,9 +101,9 @@ new p5((p) => {
       im.src = url;
     });
     canvasEl.addEventListener('pointerdown', (ev) => { const r = canvasEl.getBoundingClientRect(); ev.preventDefault(); canvasEl.focus(); place((ev.clientX - r.left) * W / r.width, (ev.clientY - r.top) * H / r.height); });
-    canvasEl.addEventListener('keydown', (ev) => {   // fine adjustment of the last point by one image pixel: for a finger on a phone and for the keyboard
-      const q = pts[pts.length - 1], d = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[ev.key];
-      if (ev.key === 'Backspace') { ev.preventDefault(); undo(); } else if (q && d) { ev.preventDefault(); q.x += d[0]; q.y += d[1]; update(); }
+    canvasEl.addEventListener('keydown', (ev) => {   // fine adjustment of the last point by one screen pixel: arrow keys, and the four buttons for a phone
+      const d = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[ev.key];
+      if (ev.key === 'Backspace') { ev.preventDefault(); undo(); } else if (d && pts.length) { ev.preventDefault(); nudge(d[0], d[1]); }
     });
     p.textFont('Arial'); p.noLoop();
     if (window.defineSimAdapter) window.defineSimAdapter({   // sovitin: the inputs only; the points are set by pointing at the picture, so a script sets mode, unit, known length and precision and reads simState
@@ -108,13 +117,14 @@ new p5((p) => {
   p.draw = () => {
     const c = p.drawingContext; c.clearRect(0, 0, W, H); c.fillStyle = '#f1f3f5'; c.fillRect(0, 0, W, H);
     if (img) { const f = fit(); c.drawImage(img, f.ox, f.oy, img.width * f.k, img.height * f.k); }
-    else { c.fillStyle = '#6b7480'; c.font = '16px Arial'; c.textAlign = 'center'; c.fillText(__('ei_kuvaa'), W / 2, H / 2); c.textAlign = 'left'; }
+    else { c.fillStyle = '#5a6270'; c.font = '16px Arial'; c.textAlign = 'center'; c.fillText(__('ei_kuvaa'), W / 2, H / 2); c.textAlign = 'left'; }
     const P = pts.map(toCan);
-    const line = (a, b, col, dash) => { c.save(); c.strokeStyle = col; c.lineWidth = 2; c.setLineDash(dash ? [6, 4] : []); c.beginPath(); c.moveTo(a.x, a.y); c.lineTo(b.x, b.y); c.stroke(); c.restore(); };
+    const line = (a, b, col, dash) => { c.save(); c.strokeStyle = '#fff'; c.lineWidth = 5; c.beginPath(); c.moveTo(a.x, a.y); c.lineTo(b.x, b.y); c.stroke(); c.strokeStyle = col; c.lineWidth = 2; c.setLineDash(dash ? [6, 4] : []); c.beginPath(); c.moveTo(a.x, a.y); c.lineTo(b.x, b.y); c.stroke(); c.restore(); };
     for (let i = 0; i + 1 < P.length; i += 2) line(P[i], P[i + 1], i < nCal() ? RED : BLUE, i < nCal());
     P.forEach((a, i) => {
       const col = i < nCal() ? RED : BLUE; c.save(); c.strokeStyle = col; c.fillStyle = '#fff'; c.lineWidth = 2;
-      c.beginPath(); c.arc(a.x, a.y, 5, 0, 6.2832); c.fill(); c.stroke(); c.beginPath(); c.moveTo(a.x - 9, a.y); c.lineTo(a.x + 9, a.y); c.moveTo(a.x, a.y - 9); c.lineTo(a.x, a.y + 9); c.stroke(); c.restore();
+      c.beginPath(); c.arc(a.x, a.y, 5, 0, 6.2832); c.fill(); c.stroke(); c.beginPath(); c.moveTo(a.x - 9, a.y); c.lineTo(a.x + 9, a.y); c.moveTo(a.x, a.y - 9); c.lineTo(a.x, a.y + 9); c.stroke();
+      c.fillStyle = col; c.font = 'bold 13px Arial'; c.lineWidth = 3; c.strokeStyle = '#fff'; const lb = i < nCal() ? 'K' + (i + 1) : String(Math.floor((i - nCal()) / 2) + 1) + (((i - nCal()) % 2) ? 'b' : 'a'); c.strokeText(lb, a.x + 8, a.y - 8); c.fillText(lb, a.x + 8, a.y - 8); c.restore();
     });
   };
 });

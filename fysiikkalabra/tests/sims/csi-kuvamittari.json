@@ -52,10 +52,10 @@
  },
  {
   "setup": "document.querySelector('#sim-root canvas').dispatchEvent(new KeyboardEvent('keydown',{key:'ArrowRight',bubbles:true,cancelable:true}));",
-  "expr": "(() => { const S=window.simState; return Math.abs(S.pituudet[0]-1.21)<1e-9 ? 1 : 0 })()",
+  "expr": "(() => { const S=window.simState; return Math.abs(S.pituudet[0]-1.2066666667)<1e-6 ? 1 : 0 })()",
   "expected": 1,
   "tol": 0,
-  "note": "an arrow key moves the last point by one image pixel (1,21 mm)"
+  "note": "an arrow key moves the last point by one image pixel (1 screen px = 0,67 image px: 1,207 mm)"
  },
  {
   "setup": "document.querySelector('#sim-root canvas').dispatchEvent(new KeyboardEvent('keydown',{key:'Backspace',bubbles:true,cancelable:true}));",

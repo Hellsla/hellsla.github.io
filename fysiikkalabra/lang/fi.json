@@ -616,7 +616,7 @@
       "canvas_selite": "Kuva. Osoita pisteet: nuolinäppäimet siirtävät viimeistä pistettä, askelpalautin kumoaa.",
       "ei_kuvaa": "Avaa oma kuva.",
       "kalibroi": "Osoita kaksi pistettä, joiden etäisyys tiedetään.",
-      "tunnettu_pitkaa": "Anna kalibrointipisteiden tunnettu pituus ja valitse pisteet eri kohdista.",
+      "tunnettu_pitkaa": "Anna kalibrointipisteiden tunnettu pituus (yli 0) ja osoita pisteet eri kohdista.",
       "seuraava_alku": "Osoita mitattavan matkan alkupiste.",
       "seuraava_loppu": "Osoita mitattavan matkan loppupiste.",
       "th_pituus": "Tulos",
@@ -625,8 +625,12 @@
       "rivi_nimi": "Mittaus",
       "rivi_aine": "aine",
       "rivi_rintama": "liuotinrintama",
-      "rf_yli": "(yli 1?)",
-      "virhe_kuva": "Kuvaa ei voi avata."
+      "rf_yli": "Rf yli 1: tarkista pisteiden järjestys",
+      "virhe_kuva": "Kuvaa ei voi avata.",
+      "siirra_vas": "Siirrä viimeistä pistettä vasemmalle",
+      "siirra_ylos": "Siirrä viimeistä pistettä ylös",
+      "siirra_alas": "Siirrä viimeistä pistettä alas",
+      "siirra_oik": "Siirrä viimeistä pistettä oikealle"
     },
       "thermal-insulation": {
         "tauko": "Pause",
