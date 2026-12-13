@@ -1,17 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: d783013350327a0b
-SCOPE: delta experiment,numbers from 6869cb4aeb7e19a2 base 823cb96
+CONTENT-HASH: 40da76c362852266
 
 ## Blocking
-(none)
+
 
 ## Polish
-- [Minor] Esimerkki 3 solution — the substitution row shows $96{,}311\,\text{W}$ and the answer then $96{,}3\,\text{W} \to 97\,\text{W}$; consistent, but the hint's $1096{,}3\,\text{W}$ has no thin-space thousands separator (optional: $1\,096{,}3$).
+- [Minor] Ennusta figure cards — the graphs of neighbouring cards start at different heights because the option texts differ in length, so the two columns do not line up — align the figures to the card bottom in the shared component.
+- [Minor] Ennusta figure cards (all widths) — the sketches are qualitative and say so only in the alt text — acceptable; no change needed unless the teacher wants a visible 'suuntaa-antava' note.
 
 ## Checked
-- stage-sovella-390-2 (Esimerkki 3 task text at 390 px: numbers and units in LaTeX, layout intact, solution closed).
-- Diff of inquiry.json read: answer 96.3 → 97 and the solution's Vastaus row; all numbers with units are LaTeX, formula chain and Vastaus/Järkevyys structure unchanged, the rounding-up reason stated.
-- Surrounding stage layout survived; figures and simulation untouched by the diff (passed earlier).
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+batch delta review: opened open-ennusta-1280 and the four option figures (fig-2..5-390) or stage-ennusta-390; labels are LaTeX, axes and arrows consistent, nothing clipped; no 360 px capture exists in the shots, so 360 px was not inspected separately (390 px is the nearest capture).

@@ -1,14 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 474895944b55972d
+CONTENT-HASH: 0cd01612b796f030
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] inquiry.json Prediction 2: the range $1.7$–$3.3\,\text{eV}$ is split into two formulas; set it as one formula so it cannot break at the dash.
+- [Minor] Ennusta option graphs: the beige box behind the axis-title letter (λ, N, I, v) reads as a stray highlight on a white card; consider a transparent or white label background.
 
 ## Checked
-Delta. Opened en open-ennusta-1280-1: both new premises (E_n with fraction, $10.2\,\text{eV}$, the range) render cleanly with decimal points. The cooler-gas wording and the paragraph split were judged from the diff; layout checks are green at all widths.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+batch delta review: opened the option figures (fig-2..5 of fy8-2, contact montage) and, for fy8-4, the Ennusta stage at 390 and 1280 px (stacked at 390, two-column grid at 1280): each graph matches its option text, axes and units labelled in LaTeX, legible, nothing clipped.
