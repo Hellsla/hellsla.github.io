@@ -481,3 +481,6 @@ Auditointi ensin (82.0); toteutus vain todennetuille kohteille ja vasta päätö
 
 ## 79. Ahjo – opettajan työkalut (opettaja 2026-12-12)
 - 79.1 **Varattu: claude/79-1-ahjo-opettajan-tyokalut** (opettaja 2026-12-12, B-rivi odottaa koordinaattoria; toimeksianto `docs/audits/2026-12-12-ahjo-opettajan-tyokalut/BRIEF.md`) Ahjo – opettajan työkalut, PR 1: kartoitus (`ANALYYSI.md`), suunnitelma PR 1–10 (`SUUNNITELMA.md`) ja Ahjon rakenne, etusivu, jaettu navigaatio ja visuaalinen järjestelmä (`tyokalut/ahjo/`, staattinen, fi + en, ei CDN:ää, ei tallennusta); PR 2–10 jonoon riveiksi 79.2–79.10 vasta kun koordinaattori on kirjannut hyväksynnän (B-rivi) ja suunnitelman (`SUUNNITELMA.md`). Ei jaettuja tiedostoja; linkki `tyokalut.html`:stä, CI-rivi ja tietosuojasivun teksti ovat erillinen pieni jaettu PR (79.1b).
+
+## 84. Työjonon siivous (koordinaattori 2026-12-13)
+84.1 **Varattu: claude/tyojonon-siivous-tilannekuva** Työjonon tilannekuva: yhdistetyt kohdat TEHTY-merkinnöin, kaksoisrivit pois ja `docs/audits/2026-12-13-tyojonon-tilannekuva.md` (vain docs, ei sisältömuutoksia).
