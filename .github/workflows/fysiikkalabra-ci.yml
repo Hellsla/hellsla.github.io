@@ -215,6 +215,8 @@ jobs:
         run: python scripts/yo_index.py check && python scripts/test_yo_index.py
       - name: the routine exercise generator (rutiinit/ templates and unit table, hand-calculated tests, determinism; work queue 46.1)
         run: python scripts/rutiini.py check && python scripts/rutiini_sivu.py check && python scripts/test_rutiini.py
+      - name: the simulations' preview pictures (every simulation has a small 3:2 picture taken from its current code; work queue 86.6)
+        run: python scripts/sim_esikatselu.py check && python scripts/test_sim_esikatselu.py
       - name: experimental investigations (metadata, prerequisites, F/E levels, working-mode blocks, help links, figures; teacher 2026-10-30)
         run: python scripts/investigations.py check
       - name: TVT-ohjeet (fields, links to and from investigations, figures; teacher 2026-10-31)

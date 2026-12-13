@@ -73,6 +73,8 @@ if (ROOT / "assets/units").is_dir():                          # the local course
     shutil.copytree(ROOT / "assets/units", SITE / "units", dirs_exist_ok=True)
 if (ROOT / "assets/audio").is_dir():                          # recorded read-aloud (scripts/readaloud_audio.py): the manifests audio/fi/<page>.json, read by readaloud.js; the mp3 files are in Hellsla/ruukkilabra-audio and join the published site in the deploy
     shutil.copytree(ROOT / "assets/audio", SITE / "audio", dirs_exist_ok=True)
+if (ROOT / "assets/shared/sim-esikatselu").is_dir():          # the simulations' preview pictures (scripts/sim_esikatselu.py, work queue 86.6); the gallery (86.7) shows them
+    shutil.copytree(ROOT / "assets/shared/sim-esikatselu", SITE / "sim-esikatselu", dirs_exist_ok=True, ignore=shutil.ignore_patterns("manifest.json"))
 if module_icons.DIR.is_dir():                                 # one icon per module (scripts/module_icons.py), front page and module pages
     shutil.copytree(module_icons.DIR, SITE / module_icons.PUBLISHED, dirs_exist_ok=True)
 tpl = (TPL / "lesson.html").read_text()
