@@ -487,4 +487,5 @@ Auditointi ensin (82.0); toteutus vain todennetuille kohteille ja vasta päätö
 - 79.1b **Varattu: PR #1354**; 79.2 **Varattu: PR #1343** (ajanhallinta); 79.3 **Varattu: PR #1345** (onnenpyörä, ryhmäjako, pisteet); 79.4–79.10 kirjataan `SUUNNITELMA.md`:n mukaan koordinaattorin kautta.
 
 ## 84. Työjonon siivous (koordinaattori 2026-12-13)
+84.0 **Varattu: claude/84-0-luokkanaytto-suunnitelma** (opettaja 2026-12-13; vain docs) Luokkanäytön uudistuksen kartoitus ja PR-sarja: toimeksianto `docs/briefs/luokkanaytto-2026-12-13.md`, suunnitelma `docs/briefs/luokkanaytto-2026-12-13-suunnitelma.md`. Ei koodia; toteutusrivit (84.L1…) luonnoksena suunnitelmassa, siirretään tähän vasta koordinaattorin ja opettajan päätöksen jälkeen.
 84.1 **Varattu: claude/tyojonon-siivous-tilannekuva** Työjonon tilannekuva: yhdistetyt kohdat TEHTY-merkinnöin, kaksoisrivit pois ja `docs/audits/2026-12-13-tyojonon-tilannekuva.md` (vain docs, ei sisältömuutoksia).
