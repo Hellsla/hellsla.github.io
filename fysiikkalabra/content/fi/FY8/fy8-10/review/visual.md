@@ -1,18 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: ab003325ed8faaaa
-SCOPE: delta teacher-figure,wording from 7084ccb626c436ab base ac80190
+CONTENT-HASH: 1b265a9fa6ccf9a8
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] lesson text — the added parenthesis "(fissio, fuusio, alfahajoaminen)" appears three times (graph paragraph, concept task, misconception) and makes the misconception sentence long ("kun protonien ja neutronien lukumäärät eivät muutu (…) ja syntyvien ytimien sidosenergia on yhteensä suurempi"). Consider "kun nukleonien lukumäärät eivät muutu" in the misconception, and the full wording only once.
-- [Minor] carried from round 1: "Helium-4–atomissa" dash, and the missing particle-colour legend next to the simulation; not re-judged.
+- [Minor] Ennusta figure cards — the graphs of neighbouring cards start at different heights (option texts differ in length) — align figures to the card bottom in the shared component.
+- [Minor] Ennusta figure cards — the sketches are qualitative and say so only in the alt text — acceptable; optional visible note if the teacher wants.
 
 ## Checked
-- Delta covers three wording changes: graph paragraph after the binding-energy figure, the concept task on nucleon counts, the misconception box.
-- fy8-10-theory-1280-3 (graph paragraph with the E_B/A figure beside it, layout intact), theory-1280-5 (misconception box closed, no layout shift), stage-selita-390-3 and -7 (390 px theory, nothing clipped), open-tarkista-1280-1 (Testaa ja arvioi cards, LaTeX units, hints and feedback readable).
-- The changed sentences contain no numbers or symbols beyond the existing ones; the text reads fluently and uses the glossary terms. Figures are unchanged and teacher-approved, so the earlier figure judgement carries.
+- fig-2-390 and fig-5-390 (option graphs), stage-ennusta-390-1 (all four at 390 px), open-ennusta-1280-1 (all four at 1280 px). Each vertical axis now reads E_B/A (MeV) in LaTeX, with ticks 4 and 8; the label is fully inside the figure, nothing clipped or overlapping at either width. The round-1 Major is resolved. No 360 px capture; 390 px is the nearest.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

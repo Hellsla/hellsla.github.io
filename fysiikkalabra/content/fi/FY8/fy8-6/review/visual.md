@@ -1,18 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: ffa061c1a007bddf
+CONTENT-HASH: a0c7fcf65a1a9ec1
 
 ## Blocking
-(none)
+
 
 ## Polish
-(none)
+- [Minor] Ennusta figure cards — the graphs of neighbouring cards start at different heights because the option texts differ in length, so the two columns do not line up — align the figures to the card bottom in the shared component.
+- [Minor] Ennusta figure cards (all widths) — the sketches are qualitative and say so only in the alt text — acceptable; no change needed unless the teacher wants a visible 'suuntaa-antava' note.
 
 ## Checked
-- Diff read: hook text in inquiry.json (now "jännitelähteen jännite on kaikille sama (suojavastukset on jätetty pois kuvasta)"), hero aria-label (same remark), reveal/min 3 to 5 in two places, "ainakin viidellä" in the koe-1 intro, one exit-ticket sentence.
-- fy8-6-top-390.png: the hero (voltage source, board, four LEDs, no resistors) matches the new alt text; layout intact.
-- fy8-6-stage-herata-390.png: the new hook sentence reads fluently, the parenthesis is clear, no clipping.
-- fy8-6-stage-tutki-390-1.png: the koe-1 intro "ainakin viidellä" renders; the sim and the experiment card are intact.
-- Not opened, unchanged: the other figures, the theory, the exercises.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+batch delta review: opened open-ennusta-1280 and the four option figures (fig-2..5-390) or stage-ennusta-390; labels are LaTeX, axes and arrows consistent, nothing clipped; no 360 px capture exists in the shots, so 360 px was not inspected separately (390 px is the nearest capture).
