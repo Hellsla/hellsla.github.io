@@ -1,6 +1,6 @@
 # 75.H: TSC:n yritysesimerkkikorttien kuvitus, vaihe 1 (8 kaaviota)
 
-Opettaja 2026-12-13 "Joo". Kuvat ovat opettajan hyväksyttävänä: **ei merkitty hyväksytyiksi** (ei `approve-figures`). Hyväksyntä vasta, kun koordinaattori kertoo B-rivin olevan mainissa.
+Opettaja 2026-12-13 "Joo". Kuvat ovat opettajan hyväksyttävänä: **hyväksytty: B 390** (`docs/hyvaksynnat.md`, opettajan "Hyväksyn" 2026-12-13). `approve-figures` ja `round.py --finish` eivät koske jaksojen kuvia (ne toimivat vain oppitunneille, `content/fi/<id>/`; "no lesson folder for 'transatlantic'"), joten kuvilla ei ole kirjattavaa hyväksyntätiedostoa; hyväksyntä on B-rivi.
 
 Kuvat: `jaksot/transatlantic/kuvat/case-<yritys>.svg`, `kuva`-lohkot `case-<yritys>-fig` (size small) kunkin kortin jälkeen sivulla Mission Projects. Oma piirretty kaavio per kortti; ei logoja, yritysten kuvia eikä valokuvia; tyyli kuten `proj-*.svg`; ainoat merkinnät ovat Astroscalen LaTeX-arvot 50 m ja 15 m (piirretty mittakaavassa keskenään).
 
