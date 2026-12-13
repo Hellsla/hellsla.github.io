@@ -395,7 +395,7 @@ JS = """() => { const R = (e) => e.getBoundingClientRect(), out = [];
   for (const e of document.querySelectorAll('header.top a, header.top summary, .tile, details.more-tips > summary'))
     if (e.checkVisibility() && R(e).height < 43.5) out.push(`target ${Math.round(R(e).height)} px: ${e.textContent.trim().slice(0, 30)}`);
   for (const g of document.querySelectorAll('.tiles')) {                      // the bento front page (restyle 1a)
-    const want = innerWidth >= 1000 ? 4 : innerWidth >= 560 ? 2 : 1, n = getComputedStyle(g).gridTemplateColumns.split(' ').length;
+    const want = innerWidth >= 1100 ? 5 : innerWidth >= 1000 ? 4 : innerWidth >= 560 ? 2 : 1, n = getComputedStyle(g).gridTemplateColumns.split(' ').length;
     if (n !== want) out.push(`${n} columns at ${innerWidth} px`);
     const tiles = [...g.querySelectorAll('.tile')];
     for (let i = 0; i < tiles.length; i += n) {                               // the tiles of a row are equally tall, none overlaps the next row
@@ -407,8 +407,9 @@ JS = """() => { const R = (e) => e.getBoundingClientRect(), out = [];
       for (const k of t.querySelectorAll('.mod-icon, .mod-code, .mod-title, .mod-q')) if (R(k).bottom > R(t).bottom + .5 || R(k).right > R(t).right + .5) out.push('content outside its tile: ' + t.getAttribute('href'));
       const i = R(t.querySelector('.mod-icon')), c = t.querySelector('.mod-code'), h = R(t.querySelector('.mod-title')), q = R(t.querySelector('.mod-q'));   // option B, 48 px (teacher 2026-12-06)
       if (c && !(R(c).left >= i.right && R(c).top < i.bottom && R(c).bottom > i.top)) out.push('code not beside its icon: ' + t.getAttribute('href'));
-      if (!(h.top >= i.bottom - .5 && q.top >= h.bottom - .5 && Math.abs(h.left - i.left) < 1 && Math.abs(q.left - i.left) < 1)) out.push('title and question not under the icon row: ' + t.getAttribute('href'));
-      if (Math.round(i.width) !== 48) out.push('icon ' + Math.round(i.width) + ' px: ' + t.getAttribute('href'));
+      const compact = innerWidth >= 1100;   // 85.1 (teacher 2026-12-13, B 392): from 1100 px the title stands beside the icon, under the code, and the question under both
+      if (compact ? !(h.left >= i.right && q.top >= h.bottom - .5 && q.top >= i.bottom - .5 && Math.abs(q.left - i.left) < 1) : !(h.top >= i.bottom - .5 && q.top >= h.bottom - .5 && Math.abs(h.left - i.left) < 1 && Math.abs(q.left - i.left) < 1)) out.push('title and question not under the icon row: ' + t.getAttribute('href'));
+      if (Math.round(i.width) !== (compact ? 32 : 48)) out.push('icon ' + Math.round(i.width) + ' px: ' + t.getAttribute('href'));
     }
   }
   return out; }"""
