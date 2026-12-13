@@ -32,6 +32,10 @@ In a browser:
     Nimi + kysymys; Lisää kaava opens a formula field, ✓ writes $latex$ at the caret, Peruuta (✕ or Esc) closes it and changes nothing;
     an old list without $ behaves as before; typed HTML / script in or outside $…$ never runs (text nodes only); \$ is a dollar sign;
     nothing stored or sent; 360 px: the panel fits
+  - Tiimit + kysymys (work queue 76.10): 2-8 teams, rounds 1-50, Kiertävä (fixed order) or Satunnainen (every team once in each round, shuffled);
+    the chip shows whose turn it is and Kierros n/N; ✓ gives the team on turn a point, ✗ none, the same button again takes it back; the scoreboard
+    follows; after the last answer the winner (or a tie) and Aloita alusta (zeroes rounds and points, settings kept); settings locked after the first
+    draw; questions start again when all have been asked; large view and 360 px; English; nothing stored (names, rounds, points) and no network
   - symbol buttons: every control of the wheel has an aria-label equal to its title (Finnish and English) and no long visible text
   - 390 px wide: the card fits the screen, the buttons are at least 40 px high, nothing sticks out
 Exit status 1 on any failure."""
@@ -817,6 +821,103 @@ with sync_playwright() as pw:
         n = page.evaluate("document.querySelectorAll('#wheelResult .wr-math').length")
         plain = page.evaluate("document.getElementById('wheelResult').textContent.replace(/^1\\.\\s*/, '')")
         check(n == expect_math and (expect_math or plain.strip() == q), f"old text with dollar signs {q!r}: {n} formula(s), text {'unchanged' if not expect_math else 'with formulas'}")
+    ctx.close()
+    # ---- Tiimit + kysymys (76.10) -----------------------------------------
+    ctx, page, reqs, errs = open_page(br, width=1280, height=1000, reduced=True)
+    open_wheel(page); page.click("#wheelTabT")
+    chip = lambda: page.inner_text("#wheelTeamBar").replace("\n", " ")
+    board = lambda: page.inner_text("#wheelBoard").replace("\n", " ")
+    def draw(mark=None):
+        page.click("#wheelSpin"); page.wait_for_function("!document.getElementById('wheelSpin').disabled || document.querySelector('.wheel-end')", timeout=15000)
+        if mark: page.click("#wheelOk" if mark == "ok" else "#wheelNo")
+    check(page.get_attribute("#wheelTabT", "aria-pressed") == "true" and page.is_visible("#wheelTeamsPane") and page.is_visible("#wheelQPane"), "teams: the tab shows the team settings and the question list")
+    check(page.input_value("#wheelTeamN") == "4" and page.input_value("#wheelTeamRounds") == "10" and page.get_attribute("#wheelOrdCyc", "aria-pressed") == "true", "teams: defaults 4 teams, 10 rounds, Kiertävä")
+    check(chip() == "Vuorossa: Tiimi 1 Kierros 1/10", f"teams: before the first draw the chip names the first team and the round ({chip()!r})")
+    page.fill("#wheelQuestions", "Kysymys A\nKysymys B\nKysymys C\nKysymys D")
+    page.fill("#wheelTeamN", "3"); page.dispatch_event("#wheelTeamN", "change"); page.fill("#wheelTeamRounds", "2"); page.dispatch_event("#wheelTeamRounds", "change")
+    page.fill('#wheelTeamNames input[data-i="0"]', "Testinimi Alfa"); page.fill('#wheelTeamNames input[data-i="1"]', "Testinimi Beeta")
+    check(page.locator("#wheelBoard .wheel-brow").count() == 3 and "Testinimi Alfa" in board() and "Tiimi 3" in board(), f"teams: three scoreboard rows, own names and defaults ({board()!r})")
+    seq = []
+    for k, m in enumerate(["ok", "ok", "no", "no", "ok", "ok"]):
+        draw(m)
+        seq.append(chip() if k < 5 else page.inner_text("#wheelTeamBar").replace("\n", " "))
+        if k == 0:
+            check(page.is_disabled("#wheelTeamN") and page.is_disabled("#wheelTeamRounds") and page.is_disabled("#wheelOrdRnd"), "teams: number, rounds and order are locked after the first draw")
+            check(not page.is_disabled('#wheelTeamNames input[data-i="0"]'), "teams: a team name can still be edited")
+            check(board().replace(" ", "").startswith("TestinimiAlfa1"), f"teams: ✓ gives the team on turn one point ({board()!r})")
+    check(seq[:5] == ["Vuorossa: Testinimi Alfa Kierros 1/2", "Vuorossa: Testinimi Beeta Kierros 1/2", "Vuorossa: Tiimi 3 Kierros 1/2", "Vuorossa: Testinimi Alfa Kierros 2/2", "Vuorossa: Testinimi Beeta Kierros 2/2"] and seq[5] == "Kierros 2/2",
+          f"teams: fixed order, three teams, two rounds, the chip and round follow ({seq})")
+    b = board().replace(" ", "")
+    check("TestinimiAlfa1" in b and "TestinimiBeeta2" in b and "Tiimi31" in b and "Voittaja:TestinimiBeeta(2p)" in b, f"teams: points Alfa 1, Beeta 2, Tiimi 3 one and the winner ({board()!r})")
+    check(page.is_disabled("#wheelSpin") and page.is_visible(".wheel-end button"), "teams: the game is over: Pyöräytä locked, Aloita alusta shown")
+    page.click("#wheelOk")   # take the last mark back: the winner goes away and the game is open again
+    check(not page.is_visible(".wheel-end") and not page.is_disabled("#wheelSpin"), "teams: taking the last mark back reopens the last turn")
+    page.click("#wheelOk")
+    page.click(".wheel-end button")
+    check(chip() == "Vuorossa: Testinimi Alfa Kierros 1/2" and all(x == "0" for x in page.eval_on_selector_all(".wheel-bpts", "e => e.map(x => x.textContent)")), f"teams: Aloita alusta zeroes rounds and points ({chip()!r})")
+    check(not page.is_disabled("#wheelTeamN") and page.input_value("#wheelTeamN") == "3" and page.input_value('#wheelTeamNames input[data-i="0"]') == "Testinimi Alfa", "teams: after Aloita alusta the settings are open and kept")
+    # tie, mark change and take-back
+    draw("ok"); check(page.inner_text("#wheelOkN") == "1", "teams: ✓ counted")
+    page.click("#wheelNo"); check("1" not in board().replace("Testinimi Alfa", "").replace("Testinimi Beeta", "").replace("Tiimi 3", "") , f"teams: ✗ after ✓ changes the mark and the point goes ({board()!r})")
+    page.click("#wheelNo"); draw("ok")
+    for _ in range(3): draw("ok" if _ % 2 else "no")
+    draw("no")
+    tie = page.inner_text(".wheel-end span") if page.is_visible(".wheel-end") else ""
+    check(tie.startswith("Tasapeli:") or tie.startswith("Voittaja:"), f"teams: the end line is a winner or a tie ({tie!r})")
+    # a tie for sure: 2 teams, 1 round, one ✓ each
+    page.click("#wheelReset"); page.click("#wheelOrdCyc")
+    page.fill("#wheelTeamN", "2"); page.dispatch_event("#wheelTeamN", "change"); page.fill("#wheelTeamRounds", "1"); page.dispatch_event("#wheelTeamRounds", "change")
+    draw("ok"); draw("ok")
+    check(page.inner_text(".wheel-end span").startswith("Tasapeli: Testinimi Alfa, Testinimi Beeta (1 p)"), f"teams: a tie is named as a tie ({page.inner_text('.wheel-end span')!r})")
+    # questions start again: 2 questions, 6 draws
+    page.fill("#wheelQuestions", "Eka\nToka"); page.click("#wheelReset")
+    page.fill("#wheelTeamN", "3"); page.dispatch_event("#wheelTeamN", "change"); page.fill("#wheelTeamRounds", "2"); page.dispatch_event("#wheelTeamRounds", "change")
+    n = 0
+    for k in range(6):
+        if page.is_disabled("#wheelSpin"): break
+        draw("ok"); n += 1
+    check(n == 6 and page.is_visible(".wheel-end"), f"teams: with two questions six draws work (the list starts again) ({n})")
+    # random order: every team once in every round
+    page.click("#wheelReset"); page.click("#wheelOrdRnd")
+    page.fill("#wheelTeamN", "4"); page.dispatch_event("#wheelTeamN", "change"); page.fill("#wheelTeamRounds", "3"); page.dispatch_event("#wheelTeamRounds", "change")
+    rounds = {}
+    for k in range(12):
+        draw("ok" if k % 3 else None)
+        c = chip(); m = __import__("re").search(r"Vuorossa: (.+?) Kierros (\d+)/3", c)
+        if m: rounds.setdefault(m.group(2), []).append(m.group(1))
+        elif k == 11: rounds.setdefault("3", []).append(page.eval_on_selector(".wheel-bname:has(+ .wheel-bbar)", "e => e.textContent") and "")
+    ok = all(sorted(v)[:3] == sorted(set(v))[:3] for v in rounds.values()) and all(len(set(rounds[r])) == len(rounds[r]) for r in ("1", "2"))
+    check(ok and len(rounds["1"]) == 4 and len(rounds["2"]) == 4, f"teams: random order: in rounds 1 and 2 every team answers exactly once ({rounds})")
+    # nothing stored, nothing sent
+    st = page.evaluate("JSON.stringify([localStorage, sessionStorage])")
+    check("Testinimi" not in st and "Eka" not in st, "teams: no team name or question in storage")
+    keys = page.evaluate("Object.keys(JSON.parse(localStorage.getItem('kiviruukki.wheel') || '{}'))")
+    check(sorted(keys) == ["max", "mode", "off", "remove", "sound"], f"teams: the stored wheel settings keep their shape ({keys})")
+    check(not errs and not page.evaluate("performance.getEntriesByType('resource').filter(e => !/^(file|data|blob):/.test(e.name) && e.initiatorType !== 'iframe').map(e => e.name)"), f"teams: no network request from the page, no page error ({errs[:2]})")
+    # a reload: nothing of the game is left (mode may be remembered, the teams are not)
+    page.reload(); page.wait_for_selector("#wheel", state="attached"); open_wheel(page)
+    check(page.input_value("#wheelTeamN") == "4" and page.get_attribute("#wheelTabT", "aria-pressed") != "x", "teams: a reload starts clean (default settings)")
+    ctx.close()
+    # large view and English
+    ctx, page, reqs, errs = open_page(br, width=1280, height=720, reduced=True)
+    open_wheel(page); page.click("#wheelTabT"); page.fill("#wheelQuestions", "Eka\nToka\nKolmas")
+    page.click("#wheelSpin"); page.click("#wheelOk"); page.click("#wheelBig")
+    g = page.evaluate("""() => { const r = e => document.querySelector(e).getBoundingClientRect(); const b = r('#wheelBoard'), c = r('#wheelTeamBar'), w = r('#wheel');
+      return {board: b.height > 0 && b.bottom <= w.bottom + 1 && b.right <= w.right + 1, bar: c.height > 0 && c.top >= w.top - 1}; }""")
+    check(g["board"] and g["bar"] and page.is_visible("#wheelBoard") and page.is_visible("#wheelTeamBar"), f"teams: the large view shows the chip and the scoreboard inside the screen ({g})")
+    page.keyboard.press("Escape")
+    page.click("#langBtn")
+    check(page.inner_text("#wheelTeamBar").replace("\n", " ").startswith("Turn: ") and "Round 1/10" in page.inner_text("#wheelTeamBar") and page.get_attribute("#wheelTabT", "aria-label") == "Teams + question", f"teams: English texts ({page.inner_text('#wheelTeamBar')!r})")
+    ctx.close()
+    # 360 px
+    ctx, page, reqs, errs = open_page(br, width=360, height=780, touch=True, reduced=True)
+    open_wheel(page); page.click("#wheelTabT"); page.fill("#wheelQuestions", "Eka\nToka")
+    page.click("#wheelSpin"); page.click("#wheelOk")
+    g = page.evaluate("""() => { const w = document.documentElement; const small = [...document.querySelectorAll('#wheelTeamsPane button, #wheelTeamsPane input, #wheelTabT, #wheelSpin, #wheelOk, #wheelNo, .wheel-end button')].filter(b => b.offsetParent && (b.getBoundingClientRect().height < 40 || b.getBoundingClientRect().width < 40)).map(b => b.id || b.title);
+      const wb = document.querySelector('.wheel-body'); return {over: w.scrollWidth - w.clientWidth, inner: wb.scrollWidth - wb.clientWidth, small}; }""")
+    check(g["over"] <= 1 and g["inner"] <= 1 and not g["small"], f"teams: at 360 px nothing sticks out and every control is at least 40 px ({g})")
+    if SHOTS:
+        page.screenshot(path=os.path.join(SHOTS, "onnenpyora-360-tiimit.png"))
     ctx.close()
     # screenshots (names, with a tally) at 360 and 1280 px
     if SHOTS:

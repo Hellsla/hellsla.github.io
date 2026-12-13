@@ -1,4 +1,4 @@
-# 76.10 Onnenpyörä: tiimit, kierrokset ja tiimikohtaiset pisteet (vaihe 1: suunnitelma ja mockupit, ei koodia)
+# 76.10 Onnenpyörä: tiimit, kierrokset ja tiimikohtaiset pisteet (vaihe 1: suunnitelma ja mockupit; vaihe 2 toteutettu opettajan hyväksynnän jälkeen, kuvat `toteutus-*`)
 
 Opettajan toive 13.12.: "jos on ihmiset ja kysymykset tai tiimit ja kysymykset, haluan määrittää kierrosten lukumäärän ja että pyörä pitää pisteitä tiimeittäin." Koskee Ruukkitaulun onnenpyörää (`tyokalut/luokkanaytto.html`), ei #1345:n Luokkahuonetyökalut-pyörää.
 
