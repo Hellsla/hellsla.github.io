@@ -488,3 +488,6 @@ Auditointi ensin (82.0); toteutus vain todennetuille kohteille ja vasta päätö
 
 ## 84. Työjonon siivous (koordinaattori 2026-12-13)
 84.1 **Varattu: claude/tyojonon-siivous-tilannekuva** Työjonon tilannekuva: yhdistetyt kohdat TEHTY-merkinnöin, kaksoisrivit pois ja `docs/audits/2026-12-13-tyojonon-tilannekuva.md` (vain docs, ei sisältömuutoksia).
+
+## 86. Löydettävyys ja itsenäinen opiskelu (opettaja 2026-12-13; toimeksianto `docs/briefs/loydettavyys-2026-12-13.md`)
+86.0 **Varattu: claude/86-0-loydettavyys-kartoitus** Kartoitus ja PR-sarjan suunnitelma (vain docs: `docs/briefs/loydettavyys-2026-12-13-suunnitelma.md`, mobiilimittaukset `docs/briefs/loydettavyys-kuvat/`). Toteutus 86.1… omina PR:einään vasta suunnitelman ja päätöslistan hyväksynnän jälkeen.
