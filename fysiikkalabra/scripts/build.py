@@ -28,7 +28,7 @@ stay in their lesson folders and keep their <id>-sim.js URLs.
 """
 import needs, fnmatch, hashlib, json, os, sys, re, shutil, pathlib, atexit, html as _h, markdown
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); from reviews import status as review_status, published_exercises, WorkTree
-import rutiini_sivu, koetila, kaavahakemisto, simulaatiogalleria, media_tips, ahjo, answers_shown, figsize, jaksot, kaavat, kilparobo, lumatutor, assigned, booklets, korjaukset, cardgrid, concept_cards, courses, fbdspec, figcat, guides, i18n, inquiry, investigations, local_courses, mathlayout, mixer, module_icons, practice, luvut, reading_tips, stopthink, subpart, svgids, units, tablefit, valmentaja
+import rutiini_sivu, koetila, haku, kaavahakemisto, simulaatiogalleria, media_tips, ahjo, answers_shown, figsize, jaksot, kaavat, kilparobo, lumatutor, assigned, booklets, korjaukset, cardgrid, concept_cards, courses, fbdspec, figcat, guides, i18n, inquiry, investigations, local_courses, mathlayout, mixer, module_icons, practice, luvut, reading_tips, stopthink, subpart, svgids, units, tablefit, valmentaja
 from i18n import t as T
 
 ROOT = pathlib.Path(os.environ.get("FYSIIKKALABRA_ROOT") or pathlib.Path(__file__).resolve().parents[1])   # tests build a copy
@@ -1846,6 +1846,14 @@ def build_language(lang):
         names = {c: course_text(c, curriculum[c])["title"] for c in concept_cards.modules(concept_cards.data_lang(lang))}
         (out / concept_cards.APP).write_text(page(T("cards.app_title"), concept_cards.app_page_body(T, lang, names, {k: v for c in names for k, v in chapter_titles(c).items()}, FORMULA_PAGE, SIM_PAGE),
                                              f'<a href="index.html">{T("site.name")}</a> › {T("cards.app_title")}', concept_cards.APP, T("cards.app_description"), main_class="reading kc-app-page"))
+    # Hakuindeksi (work queue 86.1, scripts/haku.py): haku/<lang>.json, generated from the pages and sources above; no interface yet (86.2)
+    hk_units = [(u, v[0], v[1]) for u, v in kaava_pub.items() if u in unit_pub]
+    hk_pages = [(title, f) for title, f in ((T("simulaatiot.title"), SIM_PAGE), (T("kaavat.title"), FORMULA_PAGE), (T("cards.app_title"), concept_cards.APP),
+                                            (T("mixer.title"), mixer.PAGE), (T("coach.title"), valmentaja.PAGE)) if f and (out / f).is_file()]
+    expected.append((out.relative_to(SITE) / haku.write(
+        lang, out, modules=modules, built=built_ids, kaava_mods=kaava_mods, sim_mods=sim_mods, local={c: v["title"] for c, v in local.items()}, units=hk_units, pages=hk_pages,
+        labels={**dict(inquiry.stages()), "exercises": inquiry.exercises_title()},
+        type_words={"s": T("simulaatiot.title"), "f": T("kaavat.title"), "k": T("cards.app_title")})).as_posix())
     # Lukuvinkit (teacher 2026-11-03, scripts/reading_tips.py): a reading list of physics books, linked from every header (not the footer, teacher 2026-11-04)
     rt = reading_tips.load(lang) if reading_tips.SOURCE.is_file() else None
     if rt: (out / reading_tips.PAGE).write_text(page(rt["title"], reading_tips.body(T, lang), f'<a href="index.html">{T("site.name")}</a> › {esc(rt["title"])}',
