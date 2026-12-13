@@ -488,3 +488,7 @@ Auditointi ensin (82.0); toteutus vain todennetuille kohteille ja vasta päätö
 
 ## 84. Työjonon siivous (koordinaattori 2026-12-13)
 84.1 **Varattu: claude/tyojonon-siivous-tilannekuva** Työjonon tilannekuva: yhdistetyt kohdat TEHTY-merkinnöin, kaksoisrivit pois ja `docs/audits/2026-12-13-tyojonon-tilannekuva.md` (vain docs, ei sisältömuutoksia).
+
+## 86. Löydettävyys ja itsenäinen opiskelu (opettaja 2026-12-13; toimeksianto `docs/briefs/loydettavyys-2026-12-13.md`)
+86.0 **Varattu: claude/86-0-loydettavyys-kartoitus** Kartoitus ja PR-sarjan suunnitelma (vain docs: `docs/briefs/loydettavyys-2026-12-13-suunnitelma.md`, mobiilimittaukset `docs/briefs/loydettavyys-kuvat/`). Toteutus 86.1… omina PR:einään vasta suunnitelman ja päätöslistan hyväksynnän jälkeen.
+86.1–86.13 **Ehdotus, odottaa opettajan hyväksyntää (B-rivi koordinaattorilta)**, suunnitelma `docs/briefs/loydettavyys-2026-12-13-suunnitelma.md` kohta 3: 86.1 hakuindeksi (jaettu, heti) · 86.2 hakuliittymä · 86.3 etusivun kenttä ja pikalinkit (vasta 85.2:n toteutuksen jälkeen) · 86.4 itsearvioinnin tasot nimin (päätös 1) · 86.5 moduulisivun painikkeiden ryhmittely (#1341 ja 80.2 jälkeen) · 86.6 simulaatioiden esikatselukuvat (heti) · 86.7 galleria · 86.8 virhemoottorin ydin (heti, ei tekstejä) · 86.9 FY3-pilotin tekstit · 86.10a–h muut kurssit yksi kerrallaan · 86.11–86.12 tavoite→resurssi-kartta ja suositus (**korvaa 82.4:n**) · 86.13 adaptiivinen harjoittelu (myöhemmäksi). Oppituntinavigointi (5B) kuuluu riville 82.3 ja simulaatioiden mobiili (5D) riville 53.2; ei omia PR:ejä.
