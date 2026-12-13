@@ -93,8 +93,8 @@ jobs:
       - run: pip install -r requirements-ci.txt
       - name: one Playwright version in requirements-ci.txt, the workflow's images and the instructions
         run: python scripts/ci_env.py check
-      - name: the scope and plan unit tests (ci_scope.py, ci_parallel.py), the removal check's tests
-        run: python scripts/test_ci_scope.py && python scripts/test_ci_scope_built.py && python scripts/test_check_site_removals.py
+      - name: the scope and plan unit tests (ci_scope.py, ci_parallel.py), the removal check's tests, the roadmap check's tests (tiekartta.py, work queue 70.1)
+        run: python scripts/test_ci_scope.py && python scripts/test_ci_scope_built.py && python scripts/test_check_site_removals.py && python scripts/test_tiekartta.py
       - name: no tracked site/ and no tracked generated files (as in the plan job)
         run: |
           n=$(git ls-files fysiikkalabra/site fysiikkalabra/docs/figures/catalog.json fysiikkalabra/docs/assessment fysiikkalabra/docs/coverage fysiikkalabra/palautus/apps-script/Tehtavat.gs fysiikkalabra/palautus/apps-script/Virhe.gs 'fysiikkalabra/palautus/arviointi-*.html' | wc -l)
