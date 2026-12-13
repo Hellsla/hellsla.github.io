@@ -11,5 +11,9 @@
  "ennen": "ennen",
  "jälkeen": "jälkeen",
  "levossa": "levossa",
- "liikemäärät": "liikemäärät"
+ "liikemäärät": "liikemäärät",
+ "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on paikka x varjostimella (nolla keskellä) ja pystyakselilla osumien määrä N. Käyrässä on useita kapeita huippuja tasaisin välein, ja huippujen välissä osumia on lähes nolla; huippujen korkeus pienenee keskeltä reunoille.": "Vaihtoehto: kuvaaja. Vaaka-akselilla on paikka x varjostimella, ja nolla on keskellä. Pystyakselilla on osumien määrä N. Käyrässä on useita kapeita huippuja tasaisin välein. Huippujen välissä osumia on lähes nolla. Huiput pienenevät keskeltä reunoille.",
+ "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on paikka x varjostimella (nolla keskellä) ja pystyakselilla osumien määrä N. Käyrä on yksi leveä, tasainen huippu keskellä, ja sen reunat laskevat loivasti kohti nollaa.": "Vaihtoehto: kuvaaja. Vaaka-akselilla on paikka x varjostimella, ja nolla on keskellä. Pystyakselilla on osumien määrä N. Käyrä on yksi leveä ja tasainen huippu keskellä. Sen reunat laskevat loivasti kohti nollaa.",
+ "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on paikka x varjostimella (nolla keskellä) ja pystyakselilla osumien määrä N. Käyrässä on kaksi kapeaa korkeaa huippua kummallakin puolella keskikohtaa, ja niiden ulkopuolella osumia on lähes nolla.": "Vaihtoehto: kuvaaja. Vaaka-akselilla on paikka x varjostimella, ja nolla on keskellä. Pystyakselilla on osumien määrä N. Käyrässä on kaksi kapeaa ja korkeaa huippua, yksi kummallakin puolella keskikohtaa. Niiden ulkopuolella osumia on lähes nolla.",
+ "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on paikka x varjostimella (nolla keskellä) ja pystyakselilla osumien määrä N. Käyrässä on useita matalia aaltoja tasaisin välein, mutta osumat eivät putoa nollaan huippujen välissäkään; aaltojen korkeus pienenee keskeltä reunoille.": "Vaihtoehto: kuvaaja. Vaaka-akselilla on paikka x varjostimella, ja nolla on keskellä. Pystyakselilla on osumien määrä N. Käyrässä on useita matalia aaltoja tasaisin välein. Osumat eivät putoa nollaan edes huippujen välissä. Aallot pienenevät keskeltä reunoille."
 }

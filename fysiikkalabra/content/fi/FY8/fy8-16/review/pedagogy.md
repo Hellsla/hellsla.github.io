@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: a76f5fe6c8520631
+CONTENT-HASH: d32b93f2ff835e04
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- Previous Polish items (exit-ticket wording, koe-1 intro, dense "Ensimmäiset ytimet" paragraph) are unchanged by this diff and still stand as optional.
+1. fy8-16 ennuste-1 — figures plot v against d while the prompt says punasiirtymä and nopeus; the text names both, the axes only v. Optional: say 'v tai z' in the description.
 
 ## Checked
-- Diff is one string: the pending text of the second prediction now says "Teorian kohdan Maailmankaikkeus laajenee" instead of "Teoriatiivistelmän".
-- The page's stage is titled "Teoria" in the captures, so the new wording matches what the student sees.
-- The heading "Maailmankaikkeus laajenee" exists in lesson.md (line 65), so the pointer is correct.
-- Correct Finnish; the pending text still discloses nothing before the student commits.
-- Reveal gate (after teoria-osa) is unchanged.
+- Ennusta change only (the option figures), judged at 390 px capture; the rest of the lesson not re-judged.
+- Each option's figure shows the shape the option's words claim, with axis names; no figure marks the right one.
+- Prediction stays committed before reveal; feedback still repairs the misconception, unchanged.
+- Figures sit under their option, one column, legible at 390 px, nothing clipped.
+- The scatter option is drawn without a trend, a clear contrast to the linear one.
