@@ -1,14 +1,12 @@
-VERDICT: FAIL
-CONTENT-HASH: 46047e6a9caf4f50
+VERDICT: PASS
+CONTENT-HASH: bf722895bdec826f
 
 ## Blocking
-- [Major] content/fi-easy/FY9/rutiinit/fy9-r-painovoima.json, all four variants, step 7 heading — `**Onko järkevä?.**` has a stray full stop after the question mark (text defect, visible in every solution; other fi-easy templates use `**Onko järkevä?**`) — fix: `**Onko järkevä?**`.
+(none)
 
 ## Polish
-- [Minor] g-g Järkevyys (fi, en, fi-easy) — "Pieni esine painaa vain muutaman newtonin" is loose when the apple gives about 1 N; "korkeintaan noin $10\,\text{N}$" would fit the whole range.
-- [Minor] g-kn Järkevyys — "Tonnin massan paino" -> "Tonnin painoisen kappaleen"? Better: "Yhden tonnin massaisen kappaleen paino".
+- [Minor] Round 1 Polish items remain optional.
 
 ## Checked
-- Template, fi/en/fi-easy texts, packet summary and rows. Structure, placeholders and $-count match across languages (fi-easy wording differs only in sentence splits). Every number has LaTeX unit, \cdot used, decimal comma fi/fi-easy and point en, 7 steps, situation first and question last, sn consistent (3), error values match feedback and none gives the answer, contexts realistic.
-
-Scores: n/a (no render)
+Round 2 delta: earlier Blocking items verified fixed in fi, en and fi-easy (fi-easy step 7 heading "**Onko järkevä?**" without stray dot; template-specific fixes below). Packet regenerated (pk2/painovoima.txt) and read by summary; no render (FY9).
+- painovoima: only the heading defect, fixed.
