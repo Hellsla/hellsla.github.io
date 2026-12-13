@@ -315,7 +315,7 @@
     // 66.3a (teacher B 287, decision 4): rust only on the button of the first unanswered core task; the class only styles
     const markNext = () => {
       document.querySelectorAll('.next-task').forEach((b) => b.classList.remove('next-task'));
-      const u = [...document.querySelectorAll('.core-card')].flatMap((c) => [...c.querySelectorAll(REQUIRED)]).find((x) => !answered(x));
+      const u = [...document.querySelectorAll('.core-card, #exercises .practice-task')].flatMap((c) => [...c.querySelectorAll(REQUIRED)]).find((x) => !answered(x));
       const b = u && u.querySelector('button:not([disabled])');
       if (b) b.classList.add('next-task');
     };
