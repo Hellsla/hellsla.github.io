@@ -53,7 +53,7 @@
   var HIDS = HYP.map(function (h) { return h[0]; });
   function cleanRow(r) {
     if (!r || typeof r !== "object" || typeof r.id !== "string" || !/^[A-Za-z0-9_-]{1,40}$/.test(r.id)) return null;
-    var lu = Number(r.luotettavuus), mu = Number(r.muokattu);
+    var lu = typeof r.luotettavuus === "number" ? r.luotettavuus : 0, mu = Number(r.muokattu);
     return { id: r.id, todiste: str(r.todiste, 40), havaittu: str(r.havaittu, 4000),
       tukee: list(r.tukee, HIDS), tukeeMiksi: str(r.tukeeMiksi, 2000), vastaan: list(r.vastaan, HIDS), vastaanMiksi: str(r.vastaanMiksi, 2000),
       riippuvuus: DEP.some(function (d) { return d[0] === r.riippuvuus; }) ? r.riippuvuus : "", riippuvuusMiksi: str(r.riippuvuusMiksi, 2000),
@@ -109,6 +109,7 @@
     selEv = id;
     [].forEach.call(document.querySelectorAll("[data-ev]"), function (n) {
       var on = n.getAttribute("data-ev") === id;
+      if (n.classList.contains("mk")) n.setAttribute("aria-pressed", on ? "true" : "false");
       n.classList.toggle("sel", on);
       if (n.classList.contains("card")) { if (on) n.setAttribute("aria-current", "true"); else n.removeAttribute("aria-current"); }
     });
@@ -230,15 +231,15 @@
     return { taulu: t, paiv: p, n: n };
   }
   function merge(imp) {
-    var ids = {}; taulu.forEach(function (r) { ids[r.id] = r; });
+    var ids = Object.create(null); taulu.forEach(function (r) { ids[r.id] = r; });
     imp.taulu.forEach(function (r) {
       var old = ids[r.id];
       if (!old) { taulu.push(r); ids[r.id] = r; } else if (r.muokattu > old.muokattu) { taulu[taulu.indexOf(old)] = r; ids[r.id] = r; }
     });
     taulu = taulu.slice(0, MAXROWS);
     LUVUT.forEach(function (l) {
-      var cur = paiv[l[0]] = paiv[l[0]] || [], have = {}; cur.forEach(function (e) { have[e.id] = 1; });
-      imp.paiv[l[0]].forEach(function (e) { if (!have[e.id]) cur.push(e); });
+      var cur = paiv[l[0]] = paiv[l[0]] || [], have = Object.create(null); cur.forEach(function (e) { have[e.id] = 1; });
+      imp.paiv[l[0]].forEach(function (e) { if (!have[e.id]) { have[e.id] = 1; cur.push(e); } });
       paiv[l[0]] = cur.slice(0, MAXENTRIES);
     });
   }
