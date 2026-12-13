@@ -868,7 +868,7 @@
         {
           "id": "a",
           "kind": "calc",
-          "points": 3,
+          "points": 4,
           "text": "Determine the velocity of the cart in the first phase of the motion.",
           "hints": [
             "Which property of a $(t,x)$ graph gives the velocity?",
@@ -895,6 +895,11 @@
               "key": "calculation",
               "points": 1,
               "detail": "$v = \\dfrac{16\\,\\text{m} - 4\\,\\text{m}}{4\\,\\text{s}} = 3.0\\,\\text{m/s}$, positive, so to the right."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "Two significant figures, as in the values read from the graph; the velocity in $\\text{m/s}$ with its direction (to the right)."
             }
           ]
         },
