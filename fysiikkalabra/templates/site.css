@@ -1004,7 +1004,7 @@ details.level>ol>li:last-child,.core-card>ol>li:last-child{border-bottom:0}
 .core-card .ex-num,.practice-task h3 .ex-num{display:inline-grid;place-items:center;min-width:2rem;height:2rem;padding:0 .35rem;box-sizing:border-box;border-radius:999px;border:2px solid var(--accent-deep);font-size:var(--fs-ui)}
 form.check button.next-task,.choice-actions button.next-task{background:var(--copper-ink);border-color:var(--copper-ink);color:#fff}
 form.check button.next-task:hover,.choice-actions button.next-task:hover{background:var(--copper-ink);filter:brightness(.88)}
-@media print{.core-card .ex-num,.practice-task h3 .ex-num{border:0;min-width:0;height:auto;padding:0}form.check button.next-task,.choice-actions button.next-task{background:none;color:inherit}}
+@media print{.core-card .ex-num,.practice-task h3 .ex-num{border:0;min-width:0;height:auto;padding:0}form.check button.next-task,.choice-actions button.next-task{background:none;color:inherit;border-color:inherit}}
 .ex-num{display:inline-block;margin:0 .6rem .25rem 0;font:700 var(--fs-h3) var(--sans);color:var(--accent-deep);white-space:nowrap;font-variant-numeric:tabular-nums}
 .ex-head .ex-num{margin:0}.practice-task h3 .ex-num{font:inherit;color:var(--accent-deep);margin:0 .35rem 0 0}
 @media (max-width:600px){details.level,.core-card{padding:0 .8rem}.feedback{margin-left:0}}
