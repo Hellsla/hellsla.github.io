@@ -539,7 +539,7 @@
             {
               "key": "calculation",
               "points": 1,
-              "detail": "The means of the readings are $101.7$, $204.3$, $510.3$ and $1020.3\\,\\text{g}$; the relative difference from the mass of the weight is about $2\\,\\%$ every time."
+              "detail": "The means of the readings are $101.7$, $204.3$, $510.3$ and $1020.3\\,\\text{g}$; the relative difference from the mass of the weight is $1.7$–$2.2\\,\\%$ every time."
             }
           ]
         },

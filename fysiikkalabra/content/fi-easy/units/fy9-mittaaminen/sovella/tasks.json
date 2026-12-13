@@ -539,7 +539,7 @@
             {
               "key": "calculation",
               "points": 1,
-              "detail": "Lukemien keskiarvot ovat $101{,}7$, $204{,}3$, $510{,}3$ ja $1020{,}3\\,\\text{g}$. Ero punnuksen massaan on joka kerta noin $2\\,\\%$."
+              "detail": "Lukemien keskiarvot ovat $101{,}7$, $204{,}3$, $510{,}3$ ja $1020{,}3\\,\\text{g}$. Ero punnuksen massaan on joka kerta $1{,}7$–$2{,}2\\,\\%$."
             }
           ]
         },
