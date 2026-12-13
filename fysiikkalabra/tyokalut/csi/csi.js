@@ -12,10 +12,10 @@
     ["EV-01", "Kaksi mustaa raidallista jälkeä lattialla vaunun paikan B edessä; kuvat mittakaavasauvalla; lattian korkeusprofiili; vaunun punnitus ilman laitetta", "valokuvat 07:25; mittaukset 07:50", "FY: mekaniikka (CSI.02)", "jälkien pituus ja leveys valokuvasta; kaltevuus; massa; vierintä- ja liukukitka vertailuvaunulla (EV-02)", [310, 165], [718, 330]],
     ["EV-02", "Vertailuvaunu VV-1 (sama malli, kouluvarastosta) ja siihen liittyvä vertailukokeiden ohjeistus", "ei rikospaikalta; vertailu", "FY: mekaniikka", "vierintävastus ja liukukitka jousivaa'alla, videoanalyysi jarrutusmatkasta ja nopeudesta", null, null],
     ["EV-03", "Laitteen telemetriatiedosto (CSV): lämpötilat, kosteus, hiilidioksidi, akun jännite, ulkoisen virran tila, kuorma; laitteen tapahtumaloki", "palvelimen tallenne; tiedosto kopioitu 08:05", "FY: lämpö ja sähkö (CSI.03)", "lämpötilahistorian muoto, mallin sovitus, akun energia ja kesto, ajoitukset (aika on laitteen oma kello)", null, null],
-    ["EV-04", "Laitteen mikrofonilokit: äänitaso 10 s välein, spektripiikit, lyhyet leikkeet yli 70 dB:n tapahtumista ja spektrogrammit", "palvelimen tallenne", "FY: akustiikka (CSI.04)", "taajuus, taso, kesto, spektrogrammi; vertailu luokan omiin referenssiäänityksiin; kellon synkronointi tunnetuilla äänilähteillä", null, null],
+    ["EV-04", "Laitteen mikrofonilokit: äänitaso 10 s välein, spektripiikit, lyhyet leikkeet yli 70 dB:n tapahtumista ja ääniaineiston spektrogrammit", "palvelimen tallenne", "FY: akustiikka (CSI.04)", "taajuus, taso, kesto, spektrogrammi; vertailu luokan omiin referenssiäänityksiin; kellon synkronointi tunnetuilla äänilähteillä", null, null],
     ["EV-05", "Kylmälaukku (20 L), kaksi jäähdytyselementtiä, viisi ruiskua", "laukku Leenan avaamana, kuvat 07:30", "FY: lämpö (CSI.03)", "jäähdytyselementin sulamislämpö kalorimetrialla, laukun lämmönsiirtokerroin (vertailulaukku VL-1, vertailuelementti VE-1)", [390, 165], [770, 340]],
     ["EV-06", "Infrapunakuva vaunusta ja kylmälaukusta pe 07:24", "kuva-aineisto", "FY: lämpökuvaus (CSI.03/05)", "pintalämpötilat, emissiviteetin vaikutus", [470, 165], [785, 322]],
-    ["EV-07", "Valokuvat jäljistä ja tuuletinkaapin kolhusta mittakaavasauvalla, kuvattu vinosti", "valokuvat 07:25", "FY: optiikka ja kuva-analyysi (CSI.05)", "mittakaava, perspektiivikorjaus, pituuksien epävarmuus", [550, 165], [826, 320]],
+    ["EV-07", "Valokuvat jäljistä ja tuuletinkaapin kolhusta mittakaavasauvalla, kuvattu vinosti", "valokuvat 07:25", "FY: optiikka ja kuva-analyysi (CSI.05)", "mittakaava, perspektiivikorjaus, pituuksien epävarmuus", [550, 165], [860, 330]],
     ["EV-08", "Kolme valkoista jauhetta J1 (vaunun alahyllyltä, paperikupista), J2 (lattialta kaapin edestä), J3 (kaapin hyllyltä, avattu rasia)", "numeroidut purkit 07:55", "KE: tunnistus (CSI.06)", "liukoisuus, pH, johtavuus, tunnistusreaktiot, systemaattinen analyysi; vertailuaineet A–G", [630, 165], [795, 350]],
     ["EV-09", "Kirkas neste N1 nimeämättömässä 100 mL:n pullossa vaunun hyllyllä", "pullo 07:55", "KE: tunnistus, FY: optiikka (CSI.06, CSI.05)", "pH, johtavuus, tiheys, taitekerroin; vertailusarja", [710, 165], [778, 318]],
     ["EV-10", "Kalibrointiliuospullo KAL-B (tähde), sinisen nesteen tahra vaunun alahyllyllä (pyyhkäisy), valmistusohjekortti nimellispitoisuuksineen, tuore vertailuliuos KAL-0", "pullo ja tahranäyte 07:55", "KE: spektrofotometria (CSI.08)", "absorbanssi 630 nm:ssä, Beer–Lambert, kalibrointisuora, pitoisuus, johtavuus", [350, 232], [800, 336]],
@@ -94,7 +94,7 @@
       card.appendChild(el("h3", {}, [el("span", { "class": "badge", text: e[0] })]));
       var dl = el("dl");
       [["Mitä löydettiin", e[1]], ["Pakkaus ja ketju", e[2]], ["Tutkimus", e[3]], ["Mitä mitataan ja millä menetelmällä", e[4]],
-       ["Paikka kartalla", e[5] ? "Merkitty kartalle löytöpaikan kohdalle." : "Ei merkintää kartalla."]].forEach(function (p) {
+       ["Paikka kartalla", e[5] ? "Merkintä kartalla on suuntaa-antava, ei tarkka löytöpaikka; ks. kuvaus." : "Ei merkintää kartalla."]].forEach(function (p) {
         dl.appendChild(el("dt", { text: p[0] })); dl.appendChild(el("dd", { text: p[1] }));
       });
       card.appendChild(dl);
