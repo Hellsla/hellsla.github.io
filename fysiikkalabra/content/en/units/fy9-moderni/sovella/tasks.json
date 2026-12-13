@@ -1119,7 +1119,7 @@
         {
           "id": "a",
           "kind": "calc",
-          "points": 3,
+          "points": 4,
           "text": "Use the graph to determine the attenuation coefficient $\\mu$ of concrete.",
           "hints": [
             "Read from the graph the dose rate without the wall and one other point far from the first one. How is the exponential model solved for the unknown $\\mu$?",
@@ -1146,13 +1146,18 @@
               "key": "calculation",
               "points": 1,
               "detail": "$$\n\\begin{aligned}\n\\mu &= \\dfrac{\\ln(80 : 20)}{10\\,\\text{cm}} \\\\\n&= \\dfrac{1.39}{10\\,\\text{cm}} \\\\\n&\\approx 0.14\\,\\dfrac{1}{\\text{cm}}\n\\end{aligned}\n$$"
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "Attenuation coefficient $\\mu \\approx 0.14\\,\\dfrac{1}{\\text{cm}}$ to two significant figures, like the values read from the graph; unit $1/\\text{cm}$."
             }
           ]
         },
         {
           "id": "b",
           "kind": "calc",
-          "points": 3,
+          "points": 4,
           "text": "What is the dose rate in the corridor behind the wall?",
           "hints": [
             "Which model gives the dose rate as a function of the wall thickness? Which values do you already have?",
@@ -1179,6 +1184,11 @@
               "key": "units_precision",
               "points": 1,
               "detail": "$\\dot{H} \\approx 6.6\\,\\mu\\text{Sv/h}$"
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "The result is reasonable: $18\\,\\text{cm}$ is about $3.6$ half-value layers ($\\ln 2 / \\mu \\approx 5.0\\,\\text{cm}$), so the dose rate is below $\\tfrac{1}{8}\\,\\dot{H}_0 = 10\\,\\mu\\text{Sv/h}$ and between the graph's values at $15\\,\\text{cm}$ and $20\\,\\text{cm}$."
             }
           ]
         },
@@ -1277,7 +1287,7 @@
         {
           "id": "a",
           "kind": "calc",
-          "points": 3,
+          "points": 4,
           "text": "Use the graph to determine the Hubble constant $H_0$.",
           "hints": [
             "Which property of the line in the graph is the Hubble constant? Through which point does the line pass?",
@@ -1304,6 +1314,11 @@
               "key": "calculation",
               "points": 1,
               "detail": "$H_0 = \\dfrac{18\\,000\\,\\text{km/s}}{250\\,\\text{Mpc}} = 72\\,\\dfrac{\\text{km/s}}{\\text{Mpc}}$"
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$H_0 = 72\\,\\dfrac{\\text{km/s}}{\\text{Mpc}}$ to two significant figures, like the values read from the graph; unit $\\text{km/s/Mpc}$."
             }
           ]
         },
@@ -1343,7 +1358,7 @@
         {
           "id": "c",
           "kind": "calc",
-          "points": 4,
+          "points": 5,
           "text": "Estimate how long ago the distances between the galaxies were zero, assuming that the distances have grown at the same rate all the time. Give the answer in years.",
           "hints": [
             "If the distance has grown at the same rate all the time, how long does it take for the distance to grow from zero to its present value?",
@@ -1375,6 +1390,11 @@
               "key": "units_precision",
               "points": 1,
               "detail": "$t \\approx 1.4 \\cdot 10^{10}\\,\\text{a}$, two significant figures."
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "The result $1.4 \\cdot 10^{10}\\,\\text{a}$, about $14$ billion years, is reasonable: the time is billions of years, not seconds or millions of years, and the unit is $\\text{a}$."
             }
           ]
         },
