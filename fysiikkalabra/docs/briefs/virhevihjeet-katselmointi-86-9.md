@@ -22,3 +22,7 @@ korjattavaa; B 411:n mukaan muuttuvat sanamuodot palaavat opettajalle. PR #1413 
 
 ## Hyväksyttävissä sellaisenaan
 kerto-jako 1 (kaikki kielet), kaanteinen 1 (en, fi-easy), potenssi 2 (fi, fi-easy), ±5 %/±2 % -kaistat, kahden perheen törmäyssääntö, merkki/10^k/aika-pudotus; mikään teksti ei sisällä lukua, vastausta tai lauseketta.
+
+## Uusintakatselmointi (B 412:n muutosten jälkeen)
+- Pedagoginen: kaikki hyväksyttävissä. Tieteellinen: tekstit hyväksyttävissä; yksi **valinnainen** fi-easy-ehdotus opettajalle, `virhe_kaanteinen_2`: "Jos luvuilla on sama yksikkö" → "Jos molemmilla on sama yksikkö, katso suureen määritelmästä, mikä jaetaan millä." (ei sovellettu, odottaa opettajaa).
+- Moottorikorjaukset uusinnasta tehty: eksponentin on oltava kirjoitettu (2, −2, ½), ei datasta laskettu (`0.5 ** (t/T)`); π ja √2, √3 ovat kertoimia eikä suureita. Kattavuus nyt 664/2278 (29 %), 646 yhden yrityksen.

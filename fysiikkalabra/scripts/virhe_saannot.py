@@ -10,7 +10,8 @@ family turns the chain into a candidate wrong value ("what a student who made th
   potenssi     a square or a square root forgotten (m * v**2 -> m * v), exponents 2, -2 and 1/2 only; always needs the same mistake twice
 
 kerto-jako swaps one factor at a time, so for a / (b * c) it gives a*b/c and a*c/b (the calculator mistake a / b * c), not a*b*c; plain numbers
-(2, 1/2, 10^k, 3,6, 60, 3600) are never swapped, and there is no `kaanteinen` for them: the hints talk about quantities.
+(2, 1/2, 10^k, 3,6, 60, 3600), pi and sqrt(2), sqrt(3) are never swapped or taken as a forgotten power; exponents must be written in the
+expression (2, -2, 1/2), never computed from the data; a whole-number coefficient such as the 3 in 4/3*pi*r**3 still looks like data and can be swapped, and there is no `kaanteinen` for them: the hints talk about quantities.
 
 Sign, order of magnitude (10^k), time/speed (3,6, 60, 3600) and kelvin are already named by templates/virhe.js
 `flMistake`; a candidate that rule would name (or that the answer's own check would call "Lähellä") is dropped here, so
@@ -96,17 +97,28 @@ def read_answers(path):
 
 # ----------------------------------------------------------------------------------------------- deriving candidates
 
+def _literal(n):
+    """A written exponent (2, -2, 0.5, 1/2), never one computed from the data (0.5 ** (t / T))."""
+    if isinstance(n, ast.UnaryOp) and isinstance(n.op, ast.USub): n = n.operand
+    if isinstance(n, ast.BinOp) and isinstance(n.op, ast.Div):
+        return isinstance(n.left, ast.Constant) and isinstance(n.right, ast.Constant) and (n.left.value, n.right.value) == (1, 2)
+    return isinstance(n, ast.Constant)
+
+
 class Factor:
     """One factor of a product/quotient chain: a leaf (constant or name), a leaf to a power, or a square root of a leaf."""
     def __init__(self, node, env, inv):
         self.inv, self.pow, self.base = inv, None, None
         n = node
-        if isinstance(n, ast.BinOp) and isinstance(n.op, ast.Pow) and _num(n.right, env) is not None and _leaf(n.left, env):
+        if isinstance(n, ast.BinOp) and isinstance(n.op, ast.Pow) and _literal(n.right) and _num(n.right, env) is not None and _leaf(n.left, env):
             self.base, self.pow = _num(n.left, env), _num(n.right, env)
         elif isinstance(n, ast.Call) and getattr(n.func, "attr", getattr(n.func, "id", "")) == "sqrt" and len(n.args) == 1 and _leaf(n.args[0], env):
             self.base, self.pow = _num(n.args[0], env), 0.5
         elif _leaf(n, env): self.base = _num(n, env)
         self.ok = self.base is not None
+        # a coefficient that is not a quantity: pi, or the square root of 2 or 3 (4 pi**2 / T**2, sqrt(3) * U * I); `e` is the elementary charge, a quantity
+        bn = n.left if isinstance(n, ast.BinOp) and isinstance(n.op, ast.Pow) else n.args[0] if isinstance(n, ast.Call) and n.args else n
+        self.coef = getattr(bn, "id", None) == "pi" or (isinstance(bn, ast.Attribute) and bn.attr == "pi") or (self.pow == 0.5 and isinstance(bn, ast.Constant) and bn.value in (2, 3))
         # a plain number of a formula or a unit factor (2, ½, 10^k, 3,6, 60, 3600) is not a quantity: the hints talk about quantities
         v = self.base
         self.plain = isinstance(n, ast.Constant) and v is not None and (v in (2.0, 0.5, 3.6, 60.0, 3600.0) or any(abs(abs(math.log10(abs(v))) - k) < 1e-9 for k in range(1, 10)) if v else False)
@@ -169,12 +181,12 @@ def candidates(node, env, unit="", tol=BAND):
         first_inv = fs[0].inv
         for i, f in enumerate(fs):
             if i == 0 and not first_inv: continue          # the leading factor has no operator in front of it
-            if f.pow is not None or f.plain: continue       # a power: the potenssi family; a plain number or unit factor is not a quantity
+            if f.pow is not None or f.plain or f.coef: continue       # a power: the potenssi family; a plain number or unit factor is not a quantity
             raw.append(("kerto-jako", _product(fs, swap=i), level))
         if len(fs) == 2 and fs[0].pow is None and fs[1].pow is None and fs[1].inv and not fs[0].inv and not fs[0].plain and not fs[1].plain:
             raw.append(("kaanteinen", 1 / ans, "A"))
         for i, f in enumerate(fs):
-            if f.pow is not None and f.pow in (2.0, 0.5, -2.0): raw.append(("potenssi", _product(fs, drop_power=i), "B"))
+            if f.pow is not None and not f.coef and f.pow in (2.0, 0.5, -2.0): raw.append(("potenssi", _product(fs, drop_power=i), "B"))
     cands, dropped = [], []
     for fam, v, lv in raw:
         if not math.isfinite(v) or v == 0: continue

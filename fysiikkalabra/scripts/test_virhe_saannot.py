@@ -50,6 +50,8 @@ def unit_tests():
     expect("a plain number is not a quantity: x/60, e/2 give no kerto-jako or kaanteinen", derive("x / 60", x=120.0)[1] == {} and derive("e / 2", e=9.0)[1] == {})
     expect("only squares and square roots are potenssi (T**4: nothing); a forgotten square always needs two attempts",
            derive("s * t ** 4", s=2.0, t=3.0)[1] == {} and derive("m * v ** 2 / 2", m=2.0, v=3.0)[1].get("potenssi", {}).get("need") == 2)
+    expect("an exponent computed from the data is not a forgotten square (half-life 0.5 ** (t / T))", derive("100 * 0.5 ** (t / T)", t=6.8, T=3.4)[1].get("potenssi") is None)
+    expect("sqrt(3) * U * I: no potenssi", "potenssi" not in derive("math.sqrt(3) * U * I", U=400.0, I=10.0)[1])
     ans, c, d = derive("620 - 380")
     expect("a difference gives no candidate (the engine does not guess)", c == {} and d == [], c)
     ans, c, d = derive("3.6 * v", v=20.0)
