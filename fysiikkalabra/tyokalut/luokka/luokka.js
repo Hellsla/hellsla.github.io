@@ -16,9 +16,7 @@
   const TOOLS = [
     { id: 'ruukkitaulu', group: 'screen', state: 'now', ext: '../luokkanaytto.html', icon: 'screen',
       fi: ['Ruukkitaulu', 'Taulut, kello, laskin'], en: ['Ruukkitaulu', 'Boards, clock, calculator'] },
-    { id: 'kehaajastin', group: 'time', state: 'now', ext: '../kehaajastin.html?min=5', icon: 'ring',
-      fi: ['Kehäajastin', '5 min, aikaa voi lisätä'], en: ['Ring timer', '5 min, time can be added'] },
-    { id: 'ajastin', group: 'time', state: 'now', icon: 'timer', fi: ['Ajastin', '1–45 min tai oma aika, koko näyttö'], en: ['Timer', '1–45 min or any time, full screen'] },
+    { id: 'ajastin', group: 'time', state: 'now', icon: 'ring', fi: ['Ajastin', '5 min, 1–45 min tai oma aika, koko näyttö'], en: ['Timer', '5 min, 1–45 min or any time, full screen'] },
     { id: 'sekuntikello', group: 'time', state: 'now', icon: 'stopwatch', fi: ['Sekuntikello', 'Väliajat ja CSV, koenäkymä'], en: ['Stopwatch', 'Laps and CSV, experiment view'] },
     { id: 'rytmitys', group: 'time', state: 'now', icon: 'phases', fi: ['Oppitunnin rytmitys', 'Vaiheet ja jäljellä oleva aika'], en: ['Lesson pacing', 'Phases and the time left'] },
     { id: 'onnenpyora', group: 'groups', state: 'now', icon: 'wheel', fi: ['Onnenpyörä', 'Numerot ja tehtävät'], en: ['Lucky wheel', 'Numbers and tasks'] },
@@ -86,9 +84,11 @@
     const switchHref = new URL((LANG === 'en' ? '' : 'en/') + here, BASE).href;
     const links = TOOLS.filter((t) => t.state === 'now').map((t) =>
       `<li><a href="${esc(href(t))}"${t.id === current ? ' aria-current="page"' : ''}>${icon(t.icon)}<span>${esc(name(t))}</span></a></li>`).join('');
+    // the start page shows the tools once, as cards, and its title once, as the heading: its bar has only the mark and the language (work queue 79.4, B 422)
+    const isHome = document.body.getAttribute('data-page') === 'home';
     host.innerHTML =
-      `<a class="luokka-home" href="${esc(homeHref)}"${current ? '' : ' aria-current="page"'}><img src="${esc(new URL('brand/luokka-merkki.svg', BASE).href)}" alt="" width="36" height="36"><b>${esc(UI.title)}</b></a>` +
-      `<nav class="luokka-tools" aria-label="${esc(UI.tools)}"><ul>${links}</ul></nav>` +
+      `<a class="luokka-home" href="${esc(homeHref)}"${current ? '' : ' aria-current="page"'}${isHome ? ` aria-label="${esc(UI.home)}"` : ''}><img src="${esc(new URL('brand/luokka-merkki.svg', BASE).href)}" alt="" width="36" height="36">${isHome ? '' : `<b>${esc(UI.title)}</b>`}</a>` +
+      (isHome ? '' : `<nav class="luokka-tools" aria-label="${esc(UI.tools)}"><ul>${links}</ul></nav>`) +
       `<nav class="luokka-lang" aria-label="${esc(UI.lang)}"><a href="${LANG === 'fi' ? '#' : esc(switchHref)}" lang="fi"${LANG === 'fi' ? ' aria-current="true"' : ''}>FI</a>` +
       `<a href="${LANG === 'en' ? '#' : esc(switchHref)}" lang="en"${LANG === 'en' ? ' aria-current="true"' : ''}>EN</a></nav>`;
     // the current language is not a link to itself
