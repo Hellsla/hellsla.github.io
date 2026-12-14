@@ -983,7 +983,7 @@ def copy_pics(who, texts):
         (SITE / ref).parent.mkdir(parents=True, exist_ok=True); shutil.copy(courses.pic_source(ref), SITE / ref); assets.append(ref)
 for _jid in jaksot.ids():   # the unit's own pictures (kuva blocks, scripts/jaksot.py): local files shared by every language
     for _f in jaksot.raster_files(_jid):
-        _ref = f"{jaksot.PIC_DIR}/{_jid}/{_f.name}"
+        _ref = f"{jaksot.PIC_DIR}/{_jid}/{_f.relative_to(jaksot.DIR / _jid / jaksot.PICS).as_posix()}"
         (SITE / _ref).parent.mkdir(parents=True, exist_ok=True); shutil.copy(_f, SITE / _ref); assets.append(_ref)
 for _jid, _sims in jaksot.sim_uses().items():   # the simulations a unit's simulaatio blocks use (assets/sims/<unit id>/<name>/): published whole, like a lesson's
     for _name in _sims:

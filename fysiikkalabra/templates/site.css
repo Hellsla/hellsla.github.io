@@ -3134,3 +3134,11 @@ body.has-daybar{padding-bottom:4.5rem}
 .coach-pathtoday{margin-top:1.1rem}
 .coach-sum li a.coach-st{font-weight:600;color:var(--accent-deep);display:inline-flex;align-items:center;min-height:40px}
 .coach-sum>ul{margin-top:0}
+
+/* 75.I TSC partner logo ("partners" in jakso.json, scripts/jaksot.py): unaltered, no link; a strip at the foot of every page, and on the front page also at the right edge from 56 rem (below that only the foot, as on every page). */
+.kr-partners{margin:2.5rem 0 1rem;padding-top:1rem;border-top:1px solid var(--line)}
+.kr-partners ul{display:flex;flex-wrap:wrap;align-items:center;gap:1rem;margin:0;padding:0;list-style:none}
+.kr-partners img{display:block;width:96px;height:96px;object-fit:contain}
+.kr-partners-edge{display:none}
+@media (min-width:56rem){.kr-partners-edge{display:block;float:right;margin:0 0 1rem 1.5rem;padding:0;border:0}.kr-partners-edge img{width:112px;height:112px}}
+@media print{.kr-partners-edge{display:none}}

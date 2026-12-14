@@ -173,7 +173,7 @@ def pic_file(jid, name, lang=i18n.SOURCE):
 def raster_files(jid):
     """The raster pictures of the unit's kuvat/ folder (one set for every language)."""
     d = DIR / jid / PICS
-    return sorted(f for f in d.iterdir() if f.is_file() and f.suffix.lower() in RASTER) if d.is_dir() else []
+    return sorted(f for f in d.rglob("*") if f.is_file() and f.suffix.lower() in RASTER) if d.is_dir() else []   # subfolders too (kumppanit/)
 
 
 def svg_problem(text):
@@ -894,6 +894,15 @@ def _stages_html(jid, d, p, lang, ctx):
     return nav + out + '<script src="jakso-vaiheet.js" defer></script>'
 
 
+def _partners(jid, d, edge=False):
+    """The unit's partner logos ("partners": [{"file", "alt", "width", "height"}], files of kuvat/, shown unaltered, no link, no text): a strip
+    at the foot of every page; on the first page also at the right edge of the hero's row (75.I, teacher 2026-12-13)."""
+    ps = d.get("partners")
+    if not ps: return ""
+    imgs = "".join(f'<li><img src="{PIC_DIR}/{esc(jid)}/{esc(x["file"])}" alt="{esc(x["alt"])}" width="{int(x["width"])}" height="{int(x["height"])}" loading="lazy" decoding="async"></li>' for x in ps)
+    return f'<aside class="kr-partners{" kr-partners-edge" if edge else ""}" lang="en" aria-label="{esc(d.get("ui", {}).get("partners", "Partners"))}"><ul>{imgs}</ul></aside>'
+
+
 def page_body(jid, d, file, lang=i18n.SOURCE, ctx=None):
     """The body HTML of one page of a unit written as pages. ctx (all optional): "head" (the title block of a page that
     is also a course page of the registry: it stands in place of the unit's own heading), "ref" (chapter id -> (title,
@@ -907,12 +916,14 @@ def page_body(jid, d, file, lang=i18n.SOURCE, ctx=None):
     else:
         head = (f'<header class="kr-head"><p class="ahjo-eyebrow">{esc(d.get("_course_title") or d.get("title", ""))}</p><h1>{esc(p["title"])}</h1>'
                 f'<p class="lead">{esc(p["lead"])}</p></header>')
+    if file == d["pages"][0]["file"]: head = _partners(jid, d, edge=True) + head   # the front page's right edge (wide screens only; CSS)
     blocks = [] if p.get("stages") else [_block(jid, d, b, lang, ctx) for b in p["blocks"]]
     if notes and blocks:
         at = next((i for i, b in enumerate(p["blocks"]) if b["type"] in ("johdanto", "teksti", "kappale", "hero")), None)
         if at is None: at = next((i for i, b in enumerate(p["blocks"]) if b["type"] == "kuva"), -1)
         blocks.insert(at + 1, notes)
     inner = menu(d, file) + _lesson_where(d, file) + ("".join(blocks) if blocks else _stages_html(jid, d, p, lang, ctx)) + _lesson_pager(d, file)
+    inner += _partners(jid, d)
     if english_only(jid, lang):   # the unit is written in English and served as it is in every site language: its words are English (71.5, B1)
         inner = f'<div class="kr-en" lang="en">{inner}</div>'
     return head + inner
