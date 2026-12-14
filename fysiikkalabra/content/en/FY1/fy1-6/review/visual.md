@@ -1,17 +1,19 @@
-VERDICT: FAIL
+VERDICT: PASS
 CONTENT-HASH: 9e535817176ebc85
 
 ## Blocking
-- [Major] fy1-6-sim-1280.png, fy1-6-sim-390.png, fy1-6-lab-1280.png — visual verification incomplete: the delta redraws the air scene (sky, sun, clouds, hills, grass), the falling-ball states (speed streaks, new velocity arrow, shadows, trail-dot glows) and the moving graph (line glow, pulsing ring), but every capture shows only the initial vacuum state at t = 0 (balls at rest, no arrow, no lines). I cannot judge that the new arrow stays blue and visibly distinct from the ball colours, that the white speed streaks and the sun and clouds do not hide the balls, trail dots or labels, or that the graph glow still separates A and B and the whole-second markers — fix: add captures of the air environment and of a mid-fall moment (for example t = 2 s, both environments) to the screenshot set, then re-request the delta.
+- none
 
 ## Polish
-- [Minor] sim at 390 px — scene and graph are small: tick labels on the m scale and the graph are about 8 to 9 px; acceptable but the fullscreen button helps only if it is noticed.
+- [Minor] sim scene, B-ball with the velocity arrow — the arrow is velocity blue (FY convention) and ball B is also blue, so on B the arrow and ball share a hue; the white edge keeps them apart, but a note in the legend or a different B colour is a project-wide choice, so only the implication is named.
+- [Minor] en-fy1-6-extra-1280-run.png — near 80 m the long arrow tip reaches the ground strip and the canvas edge; still legible, but a cap on the arrow length near the ground would be tidier.
+- [Minor] speed streaks above falling balls are very faint (white on pale sky); they add little in air.
+- [Minor] sim at 390 px — scale and graph tick labels are small (about 9 px); fullscreen helps.
 
 ## Checked
-- fy1-6-sim-1280.png and fy1-6-sim-390.png: vacuum initial state. Tube with metal end caps and tinted glass reads well, balls A and B and their labels sit clear of the caps, graph card with shadow, legend and axes are clean, controls and readouts are intact, nothing is clipped, no overflow.
-- fy1-6-lab-1280.png: simulation next to the experiments, layout intact.
-- The diff (the sim.js drawing code) was read. No text, formula or lesson content changed.
-- Not opened: air state and mid-fall states (no captures exist).
+- en-fy1-6-extra-1280-air3, -vac2, -run; en-fy1-6-extra-390-air3, -run (air with A 0.3 kg and B 5.0 kg at t = 3 s, vacuum at t = 2.5 s, running air). The sky, sun, clouds and hills sit behind the scale and balls without hiding the balls, trail dots, labels or scale. The arrows are sharp and blue. The graph glow keeps A and B and the whole-second markers distinct, and the pulsing ring and halo mark the present moment clearly. Nothing is clipped.
+- fy1-6-sim-1280, fy1-6-sim-390, fy1-6-lab-1280 (vacuum initial state): tube, end caps and controls fine.
+- The diff (drawing only) was read; no text or formula changed.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4
