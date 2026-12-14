@@ -96,7 +96,7 @@ def _col(f, ox, title, kind, sub, Gn, Fn, a_dir, vlen, alen, rel):
     if sub == "rise": vline(f, ox + 148, 150, 150 - vlen, col=COLD, lab_dx=8)
     cx, cy, w, h = ox + 96, 262, 64, 40
     d = FBD(f, 0.8, body=(cx, cy, w, h), a_dir=a_dir)
-    d.force("G", (0, -Gn), (cx, cy), "gravity", lab=(44, -2))
+    d.force("G", (0, -Gn), (cx, cy), "gravity", lab=(54, -2))
     d.force("F_noste", (0, Fn), (cx - 24, cy + h / 2), "buoyancy", tex=FN, lab=(-10, 44), push=True)
     d.draw(label_size=26)
     if alen:
