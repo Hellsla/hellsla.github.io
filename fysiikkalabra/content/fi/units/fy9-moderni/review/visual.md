@@ -1,22 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 130521c173e235d4
+CONTENT-HASH: eb14e9d9eb78ee5e
+
+Delta review of the changed tasks under B 312; the rest not re-judged.
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- [Minor] fotonit figure (selita-1280-2, selita-390-2) — the visible-light band (1,7–3,3 eV) is a tiny bar beside the LED dot and its grey caption is small; at 390 px labels are about 10 px — enlarge the band or add a leader line, raise the label font.
-- [Minor] Säteily ja annos paragraph (selita-1280-4) — "Etäisyydellä $r_1$ ($\text{m}$) lähteestä" puts a bare unit in brackets after a symbol; reads oddly — write "Etäisyydellä $r_1$ lähteestä (yksikkö $\text{m}$)" or drop the bracket.
-- [Minor] Kaava "missä N on…" paragraph (selita-1280-3, selita-390-3) — one dense block of about 110 words (symbols, decay-law variant, conservation rules, binding energy, fission and fusion) — split into symbols / hajoamissäännöt / sidosenergia.
-- [Minor] "Lue kuvaaja: sidosenergia nukleonia kohti" (sovella-1280-1) — real-data plot has no source or illustrative note and the points for A < 20 overlap — add a short source line.
-- [Minor] puolitus graph (selita-1280-3) — the 1/8 label sits on the guide lines and has no axis tick label like 1/2 and 1/4 — put 1/8 beside the axis.
+- [Minor] s8 b calculation: the exponent `-0,1386 \cdot 18` has no units (1/cm and cm), unlike the model solution; add them if the criterion is shown to students.
+- [Minor] unit written both as `\dfrac{1}{\text{cm}}` and `1/\text{cm}` within one criterion (s8 a, s9 a `km/s/Mpc`); acceptable, optionally unify.
 
 ## Checked
-- Contact sheets 1 and 2 (captures #1–#24); top/intro via sheet, intro-1280 not opened separately.
-- selita-1280-2 (fotonit figure, formula tables, Pysähdy ja mieti), selita-1280-3 (hajoamislaki block, puolitus graph), selita-1280-4 (pallo diagram, derivation boxes).
-- selita-390-3 (formula tables and symbol paragraph at phone width, nothing clipped).
-- sovella-1280-1 (Esimerkit, binding-energy graph, choice tasks); solution and hint states from sheet #17–24.
-- Not opened at full size: kartta figure, tarkista, exercises, teacher page (sheets only); the s3 solution graphs.
-
-## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+- Changed criteria texts of s8 a, b and s9 a, c (fi packet): all numbers with units in LaTeX, aligned blocks well formed, no clipped formulas.
+- Wording and numbers consistent across the three language versions.
