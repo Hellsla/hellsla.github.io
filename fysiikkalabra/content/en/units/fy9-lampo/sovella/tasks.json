@@ -1100,7 +1100,7 @@
             {
               "key": "calculation",
               "points": 2,
-              "detail": "$$\n\\begin{aligned}\nm_\\text{melt} &= \\dfrac{20.1\\,\\text{kJ} - 3.78\\,\\text{kJ}}{334\\,\\text{kJ/kg}} \\\\\n&\\approx 0.0489\\,\\text{kg}\n\\end{aligned}\n$$ and $$\n\\begin{aligned}\nm_\\text{i} &= 0.150\\,\\text{kg} - 0.0489\\,\\text{kg} \\\\\n&\\approx 0.101\\,\\text{kg}\n\\end{aligned}\n$$"
+              "detail": "$$\n\\begin{aligned}\nm_\\text{melt} &= \\dfrac{20.1\\,\\text{kJ} - 3.78\\,\\text{kJ}}{334\\,\\text{kJ/kg}} \\\\\n&\\approx 0.0489\\,\\text{kg}\n\\end{aligned}\n$$ and $$\n\\begin{aligned}\nm_\\text{left} &= 0.150\\,\\text{kg} - 0.0489\\,\\text{kg} \\\\\n&\\approx 0.101\\,\\text{kg}\n\\end{aligned}\n$$"
             },
             {
               "key": "units_precision",
