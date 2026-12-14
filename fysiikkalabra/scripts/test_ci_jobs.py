@@ -164,6 +164,11 @@ every = set(J) - {"qa"}
 check("qa waits for every other job", set(qa) == every, f"missing: {sorted(every - set(qa))}; extra: {sorted(set(qa) - every)}")
 for n in ("sims", "simtext", "inquiry", "layout"):
     check(f"{n} waits for mode and plan only (it builds its own pages)", (needs_of(J[n]) or []) == ["mode", "plan"], str(needs_of(J[n])))
+# work queue 83.6: the inquiry job's workers build their pages in work trees of HEAD, so the job builds nothing in its own checkout; test_oikotiet.py is in checks-10
+I = commands(J["inquiry"])
+check("inquiry: no whole-site build in the job (the work trees build their pages)", "python scripts/build.py --all" not in I and "python scripts/build.py" not in I, str(I))
+check("inquiry: the matrix is the plan's inquiry shards and the runner command takes the shard", "fromJSON(needs.plan.outputs.inquiry)" in "\n".join(J["inquiry"]) and any("ci_parallel.py inquiry" in c and '--shard "${{ matrix.shard }}"' in c for c in I), str(I))
+check("test_oikotiet.py runs once, in checks-10 (it was in checks-7)", [n for n, cs in jobs.items() if "python scripts/test_oikotiet.py" in cs] == ["checks-10"])
 Q = "\n".join(J["qa"])
 check("qa: the site artifact is read only after plan and site passed", "needs.plan.result == 'success' && needs.site.result == 'success'" in Q)
 check("qa: a documentation run needs mode, plan, site and light to pass", '("mode", "plan", "site", "light")' in Q)
