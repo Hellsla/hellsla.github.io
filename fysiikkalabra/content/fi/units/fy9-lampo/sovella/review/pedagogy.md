@@ -1,22 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: e3b0c44298fc1c14
+CONTENT-HASH: fd4ee2d3635b2309
+
+Delta review of the changed tasks under B 312; the rest not re-judged.
 
 ## Blocking
-- Ei yhtään.
+None.
 
 ## Polish
-- Intro lupaa lämpölaajenemisen, mutta yksikään tehtävä ei laske $\Delta l$ tai $\Delta V$ eikä käsittele reikää. Vain s4 a koskee veden tiheyspoikkeamaa. Lisää pieni laajenemisosa (esim. s6:n jarrulevy tai s7:n kappale) tai muuta intron luettelo. Myös $\Delta U = Q + W$ jää kokonaan ilman tehtävää.
-- s7 ja s8 ovat lähellä rutiinia. s7 antaa suoran kuvaajan, ja osat a–c ohjaavat vaihe vaiheelta. s8 on oppikirjatyyppinen lämpötasapaino ilman tilannetta, ja osat a–b antavat energiavertailun valmiina. Tämä on hyväksyttävää ylioppilaskokeen tasolla, mutta s8:n voisi sijoittaa tilanteeseen (esim. jäävesi juomassa) ja jättää vertailun opiskelijalle.
-- s4 on pelkkää sanallista selittämistä ilman lukuarvoa. Annettu $40\,\text{cm}$ jää käyttämättä, joten joko poista se tai laske sen avulla (esim. $334\,\text{kJ/kg}$ per neliömetri). Muuten s4 on hyvä: uusi tilanne, väite arvioitavaksi ja eri osat tukevat toisiaan.
-- s3 c: vastauksen toleranssi $0{,}3$ on hyvin tiukka, jos se tarkoittaa wattia. Käsin piirretystä kuvaajasta leikkauskohta luetaan korkeintaan noin 10 W:n tarkkuudella. Varmista, että $0{,}3$ on suhteellinen, tai kasvata sitä.
-- s6 d on vain 3 pisteen perustelu, ja moottorijarrutus on lähes irrallaan lämpöopista. Siitä voisi kysyä, minne energia menee, kun jarrut eivät ota sitä.
-- `practice.py hash` antoi tyhjän sisällön tiivisteen (e3b0c44298fc1c14). Tarkista, että tiiviste lasketaan oikeasta tiedostosta. Yksikön tiiviste on b31d9bc6f9461878.
+- s7 a: graph_read and equation (slope) are close to each other; both are observable, acceptable. Part a is the easiest part yet weighs 4 p like b and c; a lighter weight would match demand better, not blocking.
+- s8 d: the new total (4 p) drops the reasonableness point; the units_precision point is observable and sensible.
+- s8 c: the conclusion criterion partly repeats the first "own" criterion; the third "own" criterion is long for a single point (workload for the marker, not for the student).
 
 ## Checked
-- Kaikki 8 tehtävää ovat tuntemattomia ja uskottavia tilanteita. Ne sisältävät väitteen arvioimista (s1, s4, s5), mittausaineiston (s3, s5, s7) ja useita yhteen liittyviä osia, joiden vaativuus nousee laskusta selittämiseen.
-- Otsikot ja tehtävätekstit eivät nimeä kaavaa. Kaavat ovat vasta vihjeissä, jotka etenevät kysymyksestä kaavaan ja muunnoksiin.
-- Laskin tarkistuksena s1 (21,9 GJ, 17,4 h), s5 (371 → 333 kJ/kg), s6 (31 K, 134 K, noin 60 % ilmaan) ja s7 (900 J/(kg·K)). Luvut täsmäävät.
-- Rubriikit ovat täsmällisiä ja pisteet menevät kysyttyyn. Mallivastaukset ovat Annettu–Kysytty–Periaate–Kaava–Sijoitus–Järkevyys-muodossa ja kertovat tulosten järkevyyden. Yleiset virheet ovat aitoja: sulamislämmön unohtaminen, senttimetrit, ja kylmän siirtyminen lumesta.
-- Työmäärä on 8 tehtävää ja noin 100 pistettä, mikä sopii 75 minuutin kertaukseen. Tehtävät vaihtelevat laskusta kuvaajaan ja selittämiseen.
-- Suomi on sujuvaa. Unit.md:n teksti on eheä, joten pakettiin ei jäänyt katkaistua lausetta.
-- Kattavuusasiakirjaa ei ollut paketissa, joten sitä ei arvioitu.
+- Points sum to 15 in s7 (4+4+4+3) and s8 (4+3+4+4); weights follow demand and no mandatory task was added.
+- The changed criteria (s7 a precision, s8 d merge) are observable and a 16-19-year-old can see what earns each point.
