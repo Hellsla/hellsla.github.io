@@ -1,19 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: ae0d34a7145ea30a
+CONTENT-HASH: 5624556fa8feb9cb
 
 ## Blocking
 
-
 ## Polish
 
-
 ## Checked
-- Delta round 4: pysahdy rivi 376–380, vain sanamuoto "vaakasuora"/"Maan kentän vaakakomponenttia" muuttui; luvut ja symbolit ennallaan.
-- Edellinen Polish korjattu: "vaakasuora kokonaiskenttä" tarkoittaa nyt yksiselitteisesti kahden vaakasuoran kentän summaa $\overline{B}_1 + \overline{B}_2$ (rivi 362), ei Maan koko kenttää pystykomponentteineen (kuva 7).
-- "Sen vaakasuora kenttä … kohtisuorassa Maan kentän vaakakomponenttia vastaan" sulkee pois pystysuoran magneetin kentän; Pythagoraan lauseen ehto (kohtisuorat kentät, rivit 367–374) täyttyy.
-- $B = \sqrt{30^2 + 40^2}\,\mu\text{T} = 50\,\mu\text{T}$ laskettu uudelleen; vastaus ja yksikkö oikein.
-- Sopii seuraavaan kappaleeseen (rivi 382: kompassi kääntyy vaakasuoran kokonaiskentän suuntaan, $\tan\theta = B_\text{m} : B_\text{h}$).
-- Hash sama alussa ja lopussa. Scope: vain pysahdy-lohkot (teacher 2026-11-20), neljäs rajattu kierros.
-
-## Vanhan sisällön löydökset
-Ei löydöksiä tällä kierroksella.
+- Delta: `layout: figures` and one figure key on each option of Ennuste 2. No text, number or verdict changed.
+- Each key matches its option: opt-needle-west (angle π, N tip to the west, toward S of the magnet that has N on the east), south (−π/2), north (π/2), east (0). The screenshot fig-2 shows west and fig-3 shows south.
+- The needle's N half is red and pointed, the same colour as the magnet's N pole. The "pohjoinen" arrow points up, matching the bar orientation stated in the prompt.
+- The correct option is still exactly one (west). Its figure shows the field along the side of the magnet from N to S, matching the feedback and the explain model answer.
+- The figures carry no verdict (REUSE "safe … no verdict"). The other approved figures (two-magnets, pictures) were not re-judged.
+- Hash the same at the start and at the end.

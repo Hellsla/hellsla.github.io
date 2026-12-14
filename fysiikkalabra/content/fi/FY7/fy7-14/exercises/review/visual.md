@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 2bbaaafd7c5191b8
+CONTENT-HASH: 53a4aef1200d1fe5
 
 ## Blocking
 
 ## Polish
-- [Minor] solutions.md fy7-14-L2-09 Periaate — "tästä seuraa luvun kaava $d = \lambda : (4n)$" is garbled — "tästä seuraa kaava $d = \lambda : (4n)$".
-- [Minor] same task, "Kerroin 9,96" is plain text beside $3$ in maths — "$9{,}96$".
-- [Minor] Tarkempi lasku is a comma list of three equalities — one chain $d = \dfrac{550\,\text{nm}}{4\cdot1{,}38} = 99{,}6\,\text{nm} = 9{,}96\cdot10^{-8}\,\text{m}$.
+- [Minor] task 14-6 — n labels reach the frame's right border (1,00 / 1,33 touch it); add margin.
+- [Minor] light is incident normally but drawn slanted; say 'kaaviokuva' in the description.
 
 ## Checked
-- open-exercises-L2-1280-9 and -10 (task 14-18): new choice $10^{2}\,\text{m}$ and its feedback, changed Järkevyys with $99{,}6 : 550 \approx 0{,}18$; render cleanly, no clipping.
+delta round 2: own rebuild and captures of task 14-6 at 360 and 768 px (element and 2x figure crops). Larger lambda/2 marker legible and inside the frame at both widths; present only at the interface where the wave flips; no overflow.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 5
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

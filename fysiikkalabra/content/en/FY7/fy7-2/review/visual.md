@@ -1,14 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 4de4c7ddcd601053
+CONTENT-HASH: 83e92c9fdeba1f95
 
 ## Blocking
 
 ## Polish
-- [Minor] theory-1280-4 (Particle accelerator photo) — the photo with its longer caption is taller than the paragraph beside it, so there is an empty area of about 150 px under the paragraph, in the left column — shorten the credit line or move the photo after the following LHC paragraph if it bothers the teacher.
+- [Minor] opt-radius-* figures — the field-dot grid has irregular gaps around the paths; dots are no longer cut, so fine. Optional: a regular grid.
 
 ## Checked
-- Delta: only the Berkeley cyclotron caption changed. Opened fy7-2-theory-1280-4 (photo, new caption, credit line, surrounding paragraphs).
-- The caption reads fluently, the photo and credit are intact, and nothing is clipped or overflowing. The layout survived.
-
-## Scores
-illustrations 4 · typography 5 · Finnish n/a (en) · accessibility 4
+batch delta review (round 2): Prediction 2 four option figures (slit, detector, B out translated; dots whole, radii r/2, r, 2r, 4r clear). fy7-2/pick-oikea not judged (approved earlier). Own element captures at 360 and 768 px of each picture-option task from the rebuilt English preview (all details opened); no horizontal overflow.

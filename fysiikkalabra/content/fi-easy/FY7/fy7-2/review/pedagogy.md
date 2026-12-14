@@ -1,23 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: a7ba32c6ba5e8651
+CONTENT-HASH: 00012fe1bd4c476b
 
 ## Blocking
+(none)
 
 ## Polish
-- inquiry.json "virhe" option 2 feedback — a display $$...$$ block sits mid-sentence and ends with ".": the sentence breaks on the page — write "2,0 kV = 2000 V" inline and put the full stop inside the sentence.
-- exit-ticket.json q2 — the answer says the electron radius is about 1840 times smaller, but the question gives no mass ratio; the student cannot derive it — add "protonin massa on noin 1840-kertainen elektronin massaan verrattuna" to the question.
-- inquiry.json ennuste-2 / ennuste-3 prompts — the fi-easy text uses "keskeisvoima", "isotooppi" and "ioni" with explanations only in the theory (ioni is explained in the hook); add a short gloss at the first use in the prediction ("voima, joka osoittaa kohti ympyrän keskipistettä").
-- inquiry.json koe-1 — the table has no row for the equal-speed check of ennuste-1 beyond "v lopussa"; add one sentence in the intro telling the student to compare v lopussa with the starting speed, since that comparison is the evidence for ennuste-1.
-- lesson.md Hiukkaskiihdytin — the thematic part is mostly prose and photos with no figure of the accelerator principle; a small schematic (gap with E, magnets bending) would help, though not required by the slot.
+- inquiry.json ennuste-2 (figures opt-radius-*) — the pictures are good: all four share the slit, the detector and the dashed original radius, so the student compares arcs without the answer being given. But the dashed arc has no label. A reader who cannot see the picture, or who sees it for the first time, does not know what the dashed line means. Fix: add `\text{alkuperäinen rata}` or put it into each option's figure description ("katkoviiva: rata vauhdilla $1{,}0 \cdot 10^{6}\,\text{m/s}$").
+- inquiry.json ennuste-2 — the arc is drawn in blue, the same as the velocity arrow in the simulation. That fits the course colours. The picture is "to scale" only roughly (the double arc is about twice the dashed one), which is right for the prediction, but say "periaatekuva" in the description if it is not drawn to scale.
+- inquiry.json ennuste-3 — the option "kaartuu, koska kentät on säädetty protonin massan mukaan" speaks about mass although the real mistake is about charge or speed. The option's feedback repairs it well, so only polish: "koska kentät on säädetty protonia varten".
+- lesson.md "Hiukkaskiihdytin" — the paragraph "Rengaskiihdyttimessä…" and the LHC paragraph introduce several new terms (rengaskiihdytin, taivutusmagneetti, suprajohtava). For S2 readers, one short explanation of each term at first use would help.
 
 ## Checked
-- Path: retrieval (E field, W = qU), prediction, experiment, theory, staged example (7 stages), error spotting, transfer task, checks, exit ticket; the opening question (C-14 vs C-12) is answered in the spectrometer section and in the reflect task.
-- Slot goals covered: F = qvB, circular path, velocity selector, mass spectrometer, accelerator; nothing beyond (relativity only mentioned).
-- Ennuste 1 and 2 are refutable by koe-1 (v, d, v at the end); ennuste 3 by koe-2 (deflection y 0 for all particles); one parameter varied each time, others locked.
-- Wrong options carry misconception-based feedback (magnet attracts, force grows with v, charge decides); correct feedback names the evidence as model values.
-- Sim at 390 px: controls and readout legible, force arrow direction right for proton with B out of the page; text sits behind Käyttöohje, Mallin oletukset, Laskennan selitys.
-- Figures fig-11 (track-sign) and r-graph legible at 390 px; the r-graph shows r, and the text says d = 2r; fig-11 does not give away the sign.
-- The worked example (neon, spectrometer) differs from the transfer task (boron implanter) and the checks; solutions follow the seven-step form.
-- Tarkistus-3 and explain criteria are observable and match the question.
-- Workload is one lesson: kertaus, pohdi and tarkistus-4 are optional.
-- Finnish and case endings ($24{,}9\,\text{cm}$:n) fine in the read parts.
+- Learning path: the opening question (how a magnet separates ions that differ only in mass) is answered by $r = mv : (|q|B)$ and the isotope example. The slot's goals (F = qvB, circle, velocity selector, mass spectrometer, accelerator) are all covered.
+- Predictions: three predictions, each refutable by koe-1 or koe-2. The wrong options repair real misconceptions (the magnetic field speeds up or slows down the particle, linear or quadratic radius, a heavier particle bends in the selector).
+- Picture options in ennuste-2: legible at 390 px (capture #18), a distinct arc for each option, the option text agrees with the picture, and the picture does not reveal the answer.
+- Experiments lock the right variables (koe-1 varies only v, koe-2 only the particle) and can refute the predictions. Numbers are called model values.
+- The worked example has seven stages, one step each, with a sanity check against the neon-20 mass. It differs from the transfer task (boron ion, two-stage).
+- Etsi virhe and the transfer task have realistic mistakes with feedback that repairs them. The transfer task has three progressive hints.
+- Tarkistus 2 uses the track-sign figure, which needs the figure to answer. The feedback walks through the right-hand rule.
+- Exit ticket tests v = E : B and the proton–electron difference. Workload is one lesson, with optional items marked.
+- Finnish: terms agree with the glossary. Case after number and unit is correct.
+- Exercises were not judged (a separate packet).

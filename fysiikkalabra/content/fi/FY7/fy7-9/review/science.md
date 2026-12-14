@@ -1,13 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 82a6d1dbb34b2451
+CONTENT-HASH: 88f8dbd2b2ddb850
 
 ## Blocking
 
 ## Polish
-- inquiry.json:21 (hook `question`) — The shortened hook text no longer mentions the thermal camera, but the question still asks what it sees. The Miksi line (lesson.md:3) and the spectrum table give the context, so this is not an error. — Optionally keep half a sentence on the thermal camera in the hook text.
+- lessons/FY7/fy7-9/figures.py:278 — the legend still shows a solid line labelled 6000 K, but the option figures draw only a peak marker (line and dot); a marker symbol in the legend would match what is drawn. In opt-peak-double the marker (λ = 2λ0, height 1,6) now runs into the legend (visual reviewer's call).
 
 ## Checked
-- Delta only (hook text, basalt caption); no numbers, symbols or other files changed.
-- Hook: "kuumetessaan sen väri muuttuu" is correct and gives away nothing before the student commits to a prediction (the colour order is no longer stated in the hook).
-- Basalt caption: the grey now comes from reflected daylight, and the own emission is "lähes pelkästään infrapunaa, jota silmä ei näe". This is the correct mechanism and fixes my earlier Polish item. It agrees with the theory ("Kaikki kappaleet säteilevät"), the Wien values (about 9,7 µm at 300 K; a cooled crust of a few hundred K still peaks in IR) and the sim's visible share below 0,01 %.
-- The rest of the lesson is unchanged since my PASS at 4612c17ebdb6e5fc (the hash was the same at the start and the end).
+- Delta review, round 1, redone: the lesson changed during my first pass (commit f659349cd3: every peak marker raised to 1,6 and the alt text now says the hotter peak is always higher and the height is not to scale). Judged the current version.
+- `"layout": "figures"` and figure keys on Ennuste 1 (inquiry.json:49); texts, correct flag and feedback unchanged.
+- The listed captures fig-2…fig-5 predate the marker figures; I rendered the current opt-peak figures from figures.py instead.
+- Current figures: the 3000 K Planck curve dashed with its peak at λ0, and a marker above it at λ0/2, 2λ0, λ0/4 or λ0, matching keys half/double/quarter/taller. The earlier drawn 6000 K curves (below the 3000 K curve at long wavelengths, which a Planck curve never is) are gone, and no marker now suggests an unchanged peak height.
+- Wien: λmax = b/T, b = 2,898·10⁻³ m·K: 966 nm at 3000 K, 483 nm at 6000 K; the correct option (halves) and every feedback number agree.
+- No option figure gives away the verdict.
+- Content hash 88f8dbd2b2ddb850 at start and end of the redone review.
+
+## Vanhan sisällön löydökset
+Ei löydöksiä.

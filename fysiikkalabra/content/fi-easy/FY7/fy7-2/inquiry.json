@@ -77,6 +77,7 @@
       "id": "ennuste-2",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Ennuste 2: kaksinkertainen vauhti",
       "prompt": "Samaan magneettikenttään lähetetään protoni kaksinkertaisella vauhdilla. Miten käy protonin ympyräradan säteelle $r$? Simulaatiossa osumakohdan etäisyys raosta on radan halkaisija $d = 2r$.",
       "justify": true,
@@ -87,19 +88,23 @@
       "choices": [
         {
           "text": "Säde puolittuu, koska suurempaan vauhtiin vaikuttaa suurempi voima.",
+          "figure": "fy7-2/opt-radius-half",
           "feedback": "Mallin arvot kumoavat tämän. Vauhdilla $1{,}0 \\cdot 10^{6}\\,\\text{m/s}$ protoni osuu ilmaisimeen $10{,}4\\,\\text{cm}$:n päähän raosta. Vauhdilla $2{,}0 \\cdot 10^{6}\\,\\text{m/s}$ se osuu $20{,}9\\,\\text{cm}$:n päähän. Voima kyllä kaksinkertaistuu. Nopeamman hiukkasen pitäminen samalla radalla vaatisi kuitenkin keskeisvoiman $mv^2 : r$, ja se kasvaa vauhdin neliön mukana."
         },
         {
           "text": "Säde pysyy samana, koska voima kasvaa samassa suhteessa kuin vauhti.",
+          "figure": "fy7-2/opt-radius-same",
           "feedback": "Mallin arvot kumoavat tämän. Osumakohta siirtyy $10{,}4\\,\\text{cm}$:stä $20{,}9\\,\\text{cm}$:iin. Voima kasvaa vauhdin mukana. Keskeisvoiman tarve $mv^2 : r$ kasvaa kuitenkin vauhdin neliön mukana, joten rata loivenee."
         },
         {
           "text": "Säde kaksinkertaistuu, koska rata loivenee vauhdin kasvaessa.",
+          "figure": "fy7-2/opt-radius-double",
           "correct": true,
           "feedback": "Mallin arvot tukevat tätä. Osumakohdan etäisyys raosta eli radan halkaisija kasvaa $10{,}4\\,\\text{cm}$:stä $20{,}9\\,\\text{cm}$:iin. Yhtälöstä $qvB = mv^2 : r$ saadaan $r = mv : (qB)$. Säde on siis suoraan verrannollinen vauhtiin."
         },
         {
           "text": "Säde nelinkertaistuu, koska liike-energia nelinkertaistuu.",
+          "figure": "fy7-2/opt-radius-quad",
           "feedback": "Mallin arvot kumoavat tämän. Osumakohta vain kaksinkertaistuu: $10{,}4\\,\\text{cm}$:stä $20{,}9\\,\\text{cm}$:iin. Säde riippuu tulosta $mv$ eikä liike-energiasta: $r = mv : (qB)$."
         }
       ]

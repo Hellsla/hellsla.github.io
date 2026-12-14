@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 61f780b944ff6bd7
-SCOPE: delta added-exercise from ae54749381545bc8 base 267855b7335a
+CONTENT-HASH: 9d90e182dd208d40
 
 ## Blocking
 
 ## Polish
-- [Minor] closer calculation — "The factor 4.9" is in text font while "3" is maths; set both as maths.
+- [Minor] Exercise option figures — "air" and "water" are text-font labels in KaTeX \\text; fine.
 
 ## Checked
-- Delta: added exercise fy7-12-L2-10 (order of magnitude), solution and feedback. Opened at full size: fy7-12-open-exercises-L2-1280-13. KaTeX renders, display fractions and the aligned estimate/closer-calculation rows are readable, equals signs aligned, units upright with thin spaces, answer boxed, no clipping or overflow; the set still reads as one with the other estimation tasks. Other tasks untouched.
+- Opened at 360 and 768 px the element captures of the task's four option figures (rebuilt preview), not the other tasks. fy7-12: the four options share the water, the air, the normal and the blue incident ray; only the pink ray differs (along the surface, reflected, both, refracted); equal base, English labels.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

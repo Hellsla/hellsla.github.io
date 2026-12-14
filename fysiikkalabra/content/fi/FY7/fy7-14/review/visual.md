@@ -1,9 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: bcc465e70eb033bf
+CONTENT-HASH: 524d6999b1b935e7
+
 ## Blocking
 
 ## Polish
-
+- [Minor] n labels (ilma, kalvo n = 1,33) touch the frame's right border in the task figures; add a few px margin.
 
 ## Checked
-batch delta review, round 2: rendered the lesson at 390 px, opened every Pysähdy ja mieti answer and looked at the captures (label, question, answer, chain rows inside the aside, no katex-error, no horizontal overflow, aside width 358 px); ran check_layout.py at 360 px (fi, en, fi-easy) and fy7-1 also at 390 px: OK; read the diff for notation (decimal comma, units upright, `\cdot`, colon division) and Finnish wording. Old content not judged (scope note 2026-11-20); no Vanhan sisällön löydökset.
+batch delta round 2: own rebuilt captures of the task 14-6 picture options at 360 and 768 px: the enlarged lambda/2 marker is legible and now lies inside the frame; markers on the right interface (top/bottom) distinguish the options; stored lesson captures (fig-7..16) are stale (small marker), judged from the rebuild.
+
+## Scores
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

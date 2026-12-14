@@ -72,6 +72,7 @@
       "id": "ennuste-kuori",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Ennuste 2: ilma vai kuori",
       "prompt": "Valo tulee lasiseen ytimeen ($n_1 = 1{,}48$) kulmassa $30^\\circ$ akseliin nähden. Ytimen ympärillä on joko ilmaa ($n_2 = 1{,}00$) tai kuorilasia ($n_2 = 1{,}46$). Kummassa tapauksessa valo pysyy ytimessä?",
       "justify": true,
@@ -82,19 +83,23 @@
       "choices": [
         {
           "text": "Kun ympärillä on ilmaa.",
+          "figure": "fy7-12/opt-kuori-air",
           "correct": true,
           "feedback": "Mallin arvot tukevat tätä. Säde osuu seinään tulokulmassa $70{,}25^\\circ$. Ilmaa vasten rajakulma on vain $42{,}51^\\circ$, joten valo kokonaisheijastuu. Kuorta $1{,}46$ vasten rajakulma on $80{,}57^\\circ$, ja valoa vuotaa. Mitä suurempi taitekertoimien ero on, sitä pienempi on rajakulma."
         },
         {
           "text": "Kun ympärillä on kuorilasia.",
+          "figure": "fy7-12/opt-kuori-clad",
           "feedback": "Mallin arvot kumoavat tämän. Kuorta $1{,}46$ vasten rajakulma on $80{,}57^\\circ$. Se on suurempi kuin säteen tulokulma $70{,}25^\\circ$, joten valoa vuotaa. Ilmaa vasten rajakulma on $42{,}51^\\circ$, ja valo pysyy ytimessä. Kuori ei siis paranna heijastusta vaan suojaa rajapintaa."
         },
         {
           "text": "Molemmissa, koska valo tulee aina aineesta, jonka taitekerroin on suurempi, aineeseen, jonka taitekerroin on pienempi.",
+          "figure": "fy7-12/opt-kuori-both",
           "feedback": "Suunta on oikea, mutta se ei riitä. Tulokulman on myös oltava suurempi kuin rajakulma. Mallissa tulokulma on $70{,}25^\\circ$. Ilmaa vasten rajakulma on $42{,}51^\\circ$, mutta kuorta $1{,}46$ vasten se on $80{,}57^\\circ$. Kuoren tapauksessa valoa siis vuotaa."
         },
         {
           "text": "Ei kummassakaan, koska $30^\\circ$ on liian jyrkkä kulma kuidulle.",
+          "figure": "fy7-12/opt-kuori-none",
           "feedback": "Mallin arvot kumoavat tämän. Ilmaa vasten rajakulma on $42{,}51^\\circ$. Säteen tulokulma seinään on $70{,}25^\\circ$, joka on suurempi, joten valo pysyy ytimessä. Kulma on liian jyrkkä vain kuorilasin tapauksessa, jossa rajakulma on $80{,}57^\\circ$."
         }
       ]

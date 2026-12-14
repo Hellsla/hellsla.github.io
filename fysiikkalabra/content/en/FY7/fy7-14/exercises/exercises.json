@@ -55,19 +55,23 @@
       "choices": [
         {
           "text": "At both surfaces, because there is exactly the same material, namely air, on both sides of the film.",
+          "figure": "fy7-14/pick-both",
           "feedback": "The material on both sides of the film is the same, but inversion depends on the refractive indices at the interface. Only a surface at which the refractive index increases inverts the wave, and the two surfaces are of different kinds."
         },
         {
           "text": "Only at the lower surface, because the light is reflected there from a material with a smaller refractive index.",
+          "figure": "fy7-14/pick-low",
           "feedback": "The other way round: from the film into air (1.33 → 1.00) the light is reflected from a material with a smaller refractive index, and then the wave is not inverted. The reflection at the lower surface keeps its phase."
         },
         {
           "text": "Only at the upper surface, because the light is reflected there from a material with a greater refractive index.",
+          "figure": "fy7-14/pick-up",
           "correct": true,
           "feedback": "Correct: from air into the film (1.00 → 1.33) the light is reflected from a material with a greater refractive index, and then the wave is inverted. That is why the reflection at the upper surface gets a shift of half a wavelength."
         },
         {
           "text": "At neither surface, because light arriving at normal incidence is reflected straight back.",
+          "figure": "fy7-14/pick-none",
           "feedback": "Normal incidence does not prevent inversion. A reflection always inverts the wave when the light arrives at an interface with a material of greater refractive index, regardless of the direction of incidence."
         }
       ]

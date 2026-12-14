@@ -238,19 +238,23 @@
       "choices": [
         {
           "text": "Johdin heilahtaa oikealle kohti etelänapaa.",
+          "figure": "fy7-4/pick-oikea",
           "feedback": "Tässä johdin liikkuu kenttäviivojen suuntaan kohti toista napaa, ikään kuin magneetti vetäisi sitä. Virtajohtimeen kohdistuva voima on kuitenkin kohtisuorassa kenttää vastaan eikä kentän suuntainen."
         },
         {
           "text": "Johdin heilahtaa kohti katsojaa.",
+          "figure": "fy7-4/pick-katsoja",
           "correct": true,
           "feedback": "Oikein. Valitse seuraavaksi perustelu, joka selittää vastauksesi."
         },
         {
           "text": "Johdin heilahtaa poispäin katsojasta.",
+          "figure": "fy7-4/pick-pois",
           "feedback": "Suunta on väärin päin. Oikean käden sääntö annetaan virran suunnalle. Virran suunta on positiivisen varauksen liikkeen suunta. Sääntöä ei siis käännetä elektronien takia."
         },
         {
           "text": "Johdin ei heilahda lainkaan.",
+          "figure": "fy7-4/pick-nolla",
           "feedback": "Kupari ei ole ferromagneettista, joten magneetti ei vedä johdinta, jossa ei kulje virtaa. Kun johtimessa kulkee virta, kenttä kohdistaa voiman liikkuviin varauksiin. Varaukset siirtävät voiman johtimeen."
         }
       ],

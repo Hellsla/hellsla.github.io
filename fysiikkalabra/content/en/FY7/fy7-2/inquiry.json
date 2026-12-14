@@ -77,6 +77,7 @@
       "id": "ennuste-2",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Prediction 2: double the speed",
       "prompt": "A proton is sent into the same magnetic field at twice the speed. What happens to the radius $r$ of the circular path of the proton? In the simulation the distance of the point of impact from the slit is the diameter $d = 2r$ of the path.",
       "justify": true,
@@ -87,19 +88,23 @@
       "choices": [
         {
           "text": "The radius halves, because a greater force acts on the greater speed.",
+          "figure": "fy7-2/opt-radius-half",
           "feedback": "The values of the model contradict this: at a speed of $1.0 \\cdot 10^{6}\\,\\text{m/s}$ the proton strikes the detector $10.4\\,\\text{cm}$ from the slit, at a speed of $2.0 \\cdot 10^{6}\\,\\text{m/s}$ $20.9\\,\\text{cm}$ from it. The force does double, but turning a faster particle onto the same path would need a centripetal force $mv^2 : r$, which grows as the square of the speed."
         },
         {
           "text": "The radius stays the same, because the force grows in the same proportion as the speed.",
+          "figure": "fy7-2/opt-radius-same",
           "feedback": "The values of the model contradict this: the point of impact moves from $10.4\\,\\text{cm}$ to $20.9\\,\\text{cm}$. The force grows with the speed, but the centripetal force needed, $mv^2 : r$, grows as the square of the speed, so the path becomes gentler."
         },
         {
           "text": "The radius doubles, because the path becomes gentler as the speed increases.",
+          "figure": "fy7-2/opt-radius-double",
           "correct": true,
           "feedback": "The values of the model support this: the distance of the point of impact from the slit, that is the diameter of the path, grows from $10.4\\,\\text{cm}$ to $20.9\\,\\text{cm}$. From the equation $qvB = mv^2 : r$ we get $r = mv : (qB)$, so the radius is directly proportional to the speed."
         },
         {
           "text": "The radius quadruples, because the kinetic energy quadruples.",
+          "figure": "fy7-2/opt-radius-quad",
           "feedback": "The values of the model contradict this: the point of impact only doubles, from $10.4\\,\\text{cm}$ to $20.9\\,\\text{cm}$. The radius depends on the product $mv$, not on the kinetic energy: $r = mv : (qB)$."
         }
       ]

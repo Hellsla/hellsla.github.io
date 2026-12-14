@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 843f965dfdd7ad68
+CONTENT-HASH: f10a2da70502052c
 
 ## Blocking
 
-
 ## Polish
 
-
 ## Checked
-batch delta review: fy7-14 round 2: saippuakalvo ilmassa, yksi kääntyminen, joten vahvistava ehto $2nd = (k + \tfrac{1}{2})\lambda$ kuten rivit 401 ja 486; $k = 0$: $\lambda = 4nd = 665\,\text{nm}$, punainen — laskettu uudelleen. Scope: only the pysahdy blocks (teacher 2026-11-20).
+- Delta: figure keys on check 1 (kääntävät heijastukset). No text or verdict changed.
+- The keys match the options: both (a λ/2 mark at air→water and at water→glass; the correct option), top (only air→water, screenshot fig-14), bottom, none (no mark, screenshot fig-13).
+- Physics: 1.00 → 1.33 → 1.52, so each reflection is off a higher-index medium and both are shifted by λ/2. The feedback for every distractor is correct.
+- The layer indices are labelled correctly (ilma 1.00, vesi 1.33, lasi 1.52). The oblique ray for normal incidence is drawn for legibility and is a C-level simplification.
+- Hash the same at the start and at the end.

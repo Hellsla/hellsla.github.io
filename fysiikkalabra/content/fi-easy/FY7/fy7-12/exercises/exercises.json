@@ -261,19 +261,23 @@
       "choices": [
         {
           "text": "Osa valosta taittuu ilmaan, ja osa heijastuu veteen.",
+          "figure": "fy7-12/pick-vesi-part",
           "feedback": "Näin käy, kun tulokulma on pienempi kuin rajakulma. Tässä tulokulma mitataan normaalista eli pinnan kohtisuorasta suunnasta. Se on $90^\\circ - 40{,}0^\\circ = 50{,}0^\\circ$ ja suurempi kuin rajakulma. Siksi taittunutta sädettä ei ole."
         },
         {
           "text": "Kaikki valo heijastuu vedenpinnasta takaisin veteen.",
+          "figure": "fy7-12/pick-vesi-all",
           "correct": true,
           "feedback": "Oikein: säde kokonaisheijastuu. Valoa ei pääse vedenpinnasta ilmaan."
         },
         {
           "text": "Kaikki valo taittuu ilmaan, eikä valoa heijastu.",
+          "figure": "fy7-12/pick-vesi-refr",
           "feedback": "Tämä olettaa, että läpinäkyvä rajapinta päästää kaiken valon läpi. Rajapinnassa osa valosta heijastuu aina. Tässä tulokulma $50{,}0^\\circ$ on suurempi kuin rajakulma, joten kaikki valo heijastuu."
         },
         {
           "text": "Valo taittuu ilmaan ja kulkee pitkin vedenpintaa.",
+          "figure": "fy7-12/pick-vesi-along",
           "feedback": "Taitekulma on $90^\\circ$ vain, kun tulokulma on täsmälleen rajakulma. Tulokulma $50{,}0^\\circ$ on suurempi kuin rajakulma. Silloin taittumislaista ei saada taitekulmaa, ja valo heijastuu kokonaan."
         }
       ],

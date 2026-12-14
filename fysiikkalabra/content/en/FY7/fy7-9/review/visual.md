@@ -1,15 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 29bcbfe69b78f8f1
+CONTENT-HASH: e7b1d5a9635adad7
 
 ## Blocking
 
 ## Polish
-- [Minor] fy7-9-fig-3-390 — (carried) the "antenna" label and the "E" arrow sit close to the dashed wavefront — optional: nudge the label.
+- [Minor] Prediction 1 options — the height of the peak marker differs between options (the quarter option is lowest), which can read as an intensity claim; make the markers equal in height.
 
 ## Checked
-- Delta: opened stage-herata-390 (shortened hook reads fluently, layout intact) and theory-1280-2 (lava photo with the new caption wraps cleanly beside the text, credit line intact, no overlap; surrounding figures and table fine).
-- The caption is natural English; no quantities, so no LaTeX needed. Alt text unchanged and accurate.
-- Did not re-open untouched figures or exercises.
-
-## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+batch delta review (round 2): Prediction 1 spectrum options: vertical peak marker and dot at lambda_0 reference visible, legend 6000 K / 3000 K legible. Own element captures at 360 and 768 px of each picture-option task from the rebuilt English preview (all details opened); no horizontal overflow.

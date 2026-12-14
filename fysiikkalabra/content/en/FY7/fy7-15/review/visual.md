@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 9ace94216814e81f
+CONTENT-HASH: 04c5b36cb19eeb64
+
 ## Blocking
-(none)
+
 ## Polish
-(none)
-## Vanhan sisällön löydökset
-(none found in the captures; old content is untouched by this change)
+- [Minor] Prediction 2 graphs — the quarter ticks on the y axis show only 1, 1/2 and 0; fine, the options differ in shape.
+
 ## Checked
-batch delta review: the new "Stop and think" blocks (```pysahdy) rendered at 390 px with the answer open (aside, question, Answer summary, answer text and aligned calculation rows): no clipping or horizontal overflow (page scrollWidth 390), maths in KaTeX with units upright and a thin space, decimal point and \cdot/colon notation as the English text uses, fluent wording, block placed right after the paragraph it tests; listed figure captures and fig-row unchanged in layout. The third block sits inside the closed optional box on the Malus's law measurement, so it is not visible until that box is opened; that is by design. Hash identical at start and end.
+- batch delta review: opened, at 360 and 768 px, element captures of the option figures rebuilt from the current preview (stage captures of fy7-9, fy7-10 and fy7-14 predate a later figure fix, so I judged the rebuilt page); not the contact sheets. Four I/I_1 graphs against theta with identical axes, curves in one colour, captions English, LaTeX labels.

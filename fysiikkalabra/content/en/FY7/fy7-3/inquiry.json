@@ -76,6 +76,7 @@
       "id": "ennuste-2",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Prediction 2: the end of the coil",
       "justify": true,
       "reveal": {
@@ -86,19 +87,23 @@
       "choices": [
         {
           "text": "Equal, because inside the coil the field is uniform right up to the ends.",
+          "figure": "fy7-3/opt-axis-flat",
           "feedback": "The values of the model contradict this: at the centre $B = 2.46\\,\\text{mT}$, at the end only $1.25\\,\\text{mT}$. The field is almost uniform in the middle part, but at the end there are no turns on the other side any more, and the field lines spread out."
         },
         {
           "text": "About half of the value at the centre, because there are turns on one side only.",
+          "figure": "fy7-3/opt-axis-half",
           "correct": true,
           "feedback": "The values of the model support this: at the centre $B = 2.46\\,\\text{mT}$ and at the end $1.25\\,\\text{mT}$, about half. At the centre there are turns on both sides, at the end on one side only."
         },
         {
           "text": "Almost zero, because the end of the coil is already outside the coil.",
+          "figure": "fy7-3/opt-axis-zero",
           "feedback": "The values of the model contradict this: at the end $B = 1.25\\,\\text{mT}$, about half of the value $2.46\\,\\text{mT}$ at the centre. The field weakens quickly only outside the coil: at $2\\,\\text{cm}$ beyond the end it is only about $0.36\\,\\text{mT}$."
         },
         {
           "text": "Greater than at the centre, because the field lines are densest at the poles.",
+          "figure": "fy7-3/opt-axis-up",
           "feedback": "The values of the model contradict this: at the end $B = 1.25\\,\\text{mT}$ is smaller than at the centre, $2.46\\,\\text{mT}$. At the end of the coil the field lines do not get denser but spread out as they turn to the outside."
         }
       ]
@@ -387,24 +392,29 @@
       "id": "tarkistus-1",
       "stage": "tarkista",
       "type": "choice",
+      "layout": "figures",
       "title": "1. Direction of the field",
       "prompt": "A vertical wire passes through a table top, and a strong current flows up in it. Four compasses are placed on the table around the wire, one in each compass direction. The field of the wire is much stronger than the Earth's field. How do the compass needles settle, seen from above?",
       "choices": [
         {
           "text": "They settle along the tangent of the circle round the wire, and the north ends go round anticlockwise.",
+          "figure": "fy7-3/opt-wire-ccw",
           "correct": true,
           "feedback": "Correct. The field lines are circles round the wire. Put the thumb of the right hand up, in the direction of the current, and the fingers curl anticlockwise seen from above."
         },
         {
           "text": "They settle along the tangent of the circle round the wire, and the north ends go round clockwise.",
+          "figure": "fy7-3/opt-wire-cw",
           "feedback": "The field goes round the wire, but the direction is wrong. Put the thumb of the right hand up, in the direction of the current: seen from above the fingers curl anticlockwise. The field would go round clockwise if the current flowed down."
         },
         {
           "text": "They point straight away from the wire, like the electric field lines from a charged wire.",
+          "figure": "fy7-3/opt-wire-out",
           "feedback": "The magnetic field lines of a current-carrying wire do not start from the wire; they are closed circles round the wire. That is why the needles settle across the radius."
         },
         {
           "text": "They all point in the same direction, because the field of the wire is uniform, like inside a coil.",
+          "figure": "fy7-3/opt-wire-same",
           "feedback": "The field of a straight wire is not uniform: its direction goes round the wire and its magnitude decreases as the distance grows. A uniform field is found inside a long coil."
         }
       ]
