@@ -82,12 +82,12 @@
       "data": {
         "caption": "Reading of the spring scale",
         "columns": [
-          "kappale",
+          "body",
           "$T\\,(\\text{N})$"
         ],
         "rows": [
           [
-            "ilmassa",
+            "in air",
             "21.5"
           ],
           [

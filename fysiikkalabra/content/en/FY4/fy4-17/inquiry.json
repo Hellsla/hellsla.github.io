@@ -154,8 +154,8 @@
         "aine": "substance, density $\\rho_\\text{body}$",
         "neste": "liquid, density $\\rho_\\text{liquid}$",
         "V": "volume $V$",
-        "tila": "kuutio",
-        "syvyys": "syvyys"
+        "tila": "cube",
+        "syvyys": "depth"
       },
       "units": {
         "aine": "kg/m³",
@@ -165,7 +165,7 @@
       },
       "values": {
         "neste": {
-          "1000": "vesi"
+          "1000": "water"
         },
         "V": {
           "1": "$1.0\\,\\text{dm}^3$"
@@ -236,8 +236,8 @@
         "aine": "substance, density $\\rho_\\text{body}$",
         "neste": "liquid, density $\\rho_\\text{liquid}$",
         "V": "volume $V$",
-        "tila": "kuutio",
-        "syvyys": "syvyys"
+        "tila": "cube",
+        "syvyys": "depth"
       },
       "units": {
         "aine": "kg/m³",
@@ -247,13 +247,13 @@
       },
       "values": {
         "neste": {
-          "1000": "vesi"
+          "1000": "water"
         },
         "V": {
           "1": "$1.0\\,\\text{dm}^3$"
         },
         "tila": {
-          "vapaa": "vapautetaan"
+          "vapaa": "released"
         },
         "syvyys": {
           "0": "$0\\,\\text{cm}$"
@@ -323,8 +323,8 @@
         "aine": "substance, density $\\rho_\\text{body}$",
         "neste": "liquid, density $\\rho_\\text{liquid}$",
         "V": "volume $V$",
-        "tila": "kuutio",
-        "syvyys": "syvyys"
+        "tila": "cube",
+        "syvyys": "depth"
       },
       "units": {
         "aine": "kg/m³",
@@ -334,10 +334,10 @@
       },
       "values": {
         "aine": {
-          "2700": "alumiini"
+          "2700": "aluminium"
         },
         "neste": {
-          "1000": "vesi"
+          "1000": "water"
         },
         "V": {
           "1": "$1.0\\,\\text{dm}^3$"
@@ -402,8 +402,8 @@
         "aine": "substance, density $\\rho_\\text{body}$",
         "neste": "liquid, density $\\rho_\\text{liquid}$",
         "V": "volume $V$",
-        "tila": "kuutio",
-        "syvyys": "syvyys"
+        "tila": "cube",
+        "syvyys": "depth"
       },
       "units": {
         "aine": "kg/m³",
@@ -419,7 +419,7 @@
           "1": "$1.0\\,\\text{dm}^3$"
         },
         "tila": {
-          "vapaa": "vapautetaan"
+          "vapaa": "released"
         },
         "syvyys": {
           "0": "$0\\,\\text{cm}$"
