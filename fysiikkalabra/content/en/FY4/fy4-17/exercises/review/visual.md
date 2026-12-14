@@ -1,16 +1,16 @@
-VERDICT: FAIL
-CONTENT-HASH: d528549dbc953b9c
+VERDICT: PASS
+CONTENT-HASH: afb4cfac0777845b
 
 ## Blocking
-- [Major] exercise solutions with a free-body diagram (open-exercises-L2-1280-3, -L3-1280-3, level 1 part 3) — the diagram label reads $\overline{F}_\text{noste}$ (Finnish) on the English page, and the labels are about 8 px, the arrows tiny in a large empty box — a wrong-language symbol in a model solution and an unreadable figure — use $\overline{F}_\text{buoyancy}$ in the English figure and draw the diagram at the size of the lesson's fig 3.
 
 ## Polish
-- [Minor] 9-12 graph — good (units, ticks, points only), the "example data" note is present; no change.
-- [Minor] 9-12 solution "$4901.96\,\text{m}^3$" shows more digits than the answer; fine as an intermediate, optionally round the line to 5 figures.
-- [Minor] a substitution row shows "$0.0632745\,\text{N}$"; round to one extra figure.
+- [Minor] free-body diagrams in the solutions (captures #59, #66, #69, #74) — the $\overline{F}_\text{buoyancy}$ and $\overline{G}$ labels are small and the figure has an empty band at the sides (shared with the Finnish figures).
+- [Minor] graph in 9-12 (capture #66) — mark the points as example data in the figure itself, not only in the text.
+- [Minor] 9-20 solution figure — the weight and buoyancy arrows differ only slightly; "drawn for volume 1.00 dm³" is a good note but a short "not to scale" would help.
 
 ## Checked
-- open-exercises-1280-3, open-exercises-L2-1280-3, open-exercises-L3-1280-3. Other parts were not opened; verdict rests on these.
+- Contact sheets #49–#78 (exercises levels 1–3, opened solutions at 390 and 1280 px) and the capture open-exercises-L2-1280-4 at readable size: complete solution structure, aligned chains, answers boxed, units in LaTeX, no clipping or overflow.
+- Language: clear task texts, situation then question, consistent terms.
 
 ## Scores
-illustrations 2 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

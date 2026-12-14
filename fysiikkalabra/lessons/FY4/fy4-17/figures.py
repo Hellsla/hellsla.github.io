@@ -99,7 +99,7 @@ def _col(f, ox, title, kind, sub, Gn, Fn, a_dir, vlen, alen, rel):
     wide = figlib.DECIMAL != "{,}"            # English labels (buoyancy) are wider than the Finnish ones: keep them apart; the Finnish figure is unchanged
     d = FBD(f, 0.8, body=(cx, cy, w, h), a_dir=a_dir)
     d.force("G", (0, -Gn), (cx, cy), "gravity", lab=(58 if wide and sub == "sink" else 44, -2))
-    d.force("F_noste", (0, Fn), (cx - 24, cy + h / 2), "buoyancy", tex=FN, lab=(-6 if wide and sub == "sink" else -10, 22), push=True)
+    d.force("F_noste", (0, Fn), (cx - 24, cy + h / 2), "buoyancy", tex=FN, lab=((-6, 66) if wide and sub == "sink" else (-10, 22)), push=True)
     d.draw(label_size=26)
     if alen:
         up = a_dir[1] > 0
@@ -195,7 +195,7 @@ def _float(name, desc, wrong=None, mode="right"):
     d = FBD(f, 0.8, body=(cx, cy, w, h), a_dir=(0, 0) if not wrong else None, wrong=wrong)
     Fn = {"right": 70, "weight": 0, "more": 110, "extra": 70}[mode]
     d.force("G", (0, -70), (cx, cy), "gravity", lab=(24, -2))
-    if Fn: d.force("F_noste", (0, Fn), (cx - 18, cy + h / 2), "buoyancy", tex=FN, lab=(-12, 24), push=True)
+    if Fn: d.force("F_noste", (0, Fn), (cx - 18, cy + h / 2), "buoyancy", tex=FN, lab=(20 if figlib.DECIMAL != "{,}" else -12, 24), push=True)
     if mode == "extra": d.force("F", (0, 50), (cx + 20, cy - h / 2), "other", lab=(20, 0))
     d.draw()
     return f.svg()

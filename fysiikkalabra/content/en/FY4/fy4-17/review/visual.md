@@ -1,20 +1,18 @@
 VERDICT: FAIL
-CONTENT-HASH: 13f783618b1e3863
+CONTENT-HASH: 1bca141e5eaad6ec
 
 ## Blocking
-- [Major] fig 2 (`ydin`, fig-2-390) — in the "sinks" panel the label $\overline{F}_\text{buoyancy}$ runs over the weight arrow, $\overline{a}$ and $\overline{G}$ crowd each other, and the labels render at about 9 px at 390 px (the lint rule is 24 px in a 600-wide viewBox) — the key figure of the chapter is hard to read exactly where the forces are compared — move the labels clear of the arrows and enlarge the type, or draw the three panels one under another.
-- [Major] example free-body diagram (`esimerkki`, example-390-1) — the arrows and the labels $\overline{G}$, $\overline{F}_\text{buoyancy}$ are about 8 px tall on a phone, with a large empty band around them — the figure of the step it belongs to cannot be read — draw the diagram larger (the same scale as fig 3) and crop the empty space.
-- [Major] task figures `check-a…d` (fig-24…27-390) — the label $\overline{F}_\text{buoyancy}$ is much larger than $\overline{G}$, overlaps the vessel wall and the dashed divider, and sits outside the arrow it names; option B/D labels differ in scale from A/C — options that must be compared look inconsistent, which can mislead the choice — give every label the same size, place it beside its own arrow, and keep it off the vessel and divider.
+- [Major] figure "ydin" (fig-2-390, fig-row-1280, theory-section figure) — in the "sinks" free-body diagram the English subscript "buoyancy" is crossed by the long weight arrow $\overline{G}$ (the label is struck through); the English label is wider than the Finnish "noste" for which the box was placed — the key symbol is hard to read in the chapter's central figure — move the $\overline{F}_\text{buoyancy}$ label left of the arrow or beneath it clear of the arrow, as in the "floats" panel.
+- [Major] concept-task figures (fig-24…fig-27-390, "2. Concept task") — the label $\overline{F}_\text{buoyancy}$ starts on the vessel wall and runs over the dashed divider; the F touches the tank outline — overlapping label in four option figures, English text overflows the Finnish-sized box — shift the label right of the divider or shorten its box start.
 
 ## Polish
-- [Minor] sim readout — "$F_\text{rod} = \dots\,\text{N}$" shows a placeholder when no rod is used; hide it.
-- [Minor] fig 3 — $V$ and $V_\text{disp}$ labels are muted and small beside the brackets; use the ink colour.
-- [Minor] worked example, step 8 — the result is split by a display chain so that "is" sits alone above it; let the sentence run on to the formula.
-- [Minor] sim option "1,0 dm³" in the English page is a native option, left as is (not a finding).
+- [Minor] free-body diagrams in solutions and example (example-390, #59, #66) — label text is small at 390 px, and the figure has an empty band on each side (shared with the Finnish figures).
+- [Minor] simulation readout shows "$F_\text{rod} = \ldots$ N" before any value — show a dash or hide until defined (shared).
+- [Minor] sim select "1,0 dm³" keeps a decimal comma in English (allowed for native option; no action).
 
 ## Checked
-- contact-1; fig-2, fig-3, fig-24 (fig-25…27 on the contact sheet), top/hero fig-1, intro-1280, example-390-1 and -3, sim-1280, theory-1280-1.
-- Not opened at full size: the other contact sheets, stage and experiment captures, open-tarkista and exit ticket (seen only as listed); the example result figure was seen only partly cropped.
+- All seven contact sheets (#1–#78) and, at readable size: fig-2, fig-3, fig-24, fig-26, fig-row-1280, sim-1280, exercise capture L2-4. Opening, theory, example, stages, opened exercise solutions (#56–#78) seen in the sheets; no clipping, overflow or red KaTeX source.
+- Calculation chains, aligned rows and answers well set; English prose reads naturally, terms consistent (buoyant force, Archimedes' principle).
 
 ## Scores
-illustrations 2 · typography 4 · Finnish 4 · accessibility 3
+illustrations 3 · typography 4 · Finnish 4 · accessibility 4

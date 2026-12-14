@@ -131,8 +131,8 @@ a 0
 ## fy4-17-L2-02
 **Given:** the density of ice $\rho_\text{body} = 917\,\text{kg/m}^3$, from the table the density of water $\rho_\text{liquid} = 1000\,\text{kg/m}^3$
 **Find:** the fraction of the volume above the surface of the water, as a percentage
-**Principle:** The raft floats at rest, so the buoyant force equals the weight. The buoyant force is the weight of the water displaced by the part under water, so the fraction under water is the ratio of the densities. The rest is above the surface.
-**Free-body diagram:** The raft as a rectangle, positive direction up. The weight $\overline{G}$ from the centre down and the buoyant force $\overline{F}_\text{buoyancy}$ from the bottom surface up, equally long. The mass of the raft is not given, so the arrows are equally long but not to scale.
+**Principle:** The ice floe floats at rest, so the buoyant force equals the weight. The buoyant force is the weight of the water displaced by the part under water, so the fraction under water is the ratio of the densities. The rest is above the surface.
+**Free-body diagram:** The ice floe as a rectangle, positive direction up. The weight $\overline{G}$ from the centre down and the buoyant force $\overline{F}_\text{buoyancy}$ from the bottom surface up, equally long. The mass of the raft is not given, so the arrows are equally long but not to scale.
 ```voimakuvio
 G 100
 F_noste 100 ylös työntö @ala
@@ -142,7 +142,7 @@ a 0
 **Conversions:** The ratio of the densities has no unit, and the fraction is changed into a percentage by multiplying by $100\,\%$.
 **Substitution:** $1 - \dfrac{917\,\text{kg/m}^3}{1000\,\text{kg/m}^3} = 1 - 0.917 = 0.083 = 8.3\,\%$
 **Answer:** $8.3\,\%$, two significant figures, because the difference $1 - 0.917 = 0.083$ is accurate to two figures.
-**Reasonableness:** The density of ice is close to the density of water, so most of the raft is under water and only about a tenth is above it. $91.7\,\%$ is under water and $8.3\,\%$ above, $100\,\%$ in all.
+**Reasonableness:** The density of ice is close to the density of water, so most of the ice floe is under water and only about a tenth is above it. $91.7\,\%$ is under water and $8.3\,\%$ above, $100\,\%$ in all.
 
 ## fy4-17-L2-03
 **Given:** $m = 5.00 \cdot 10^3\,\text{t}$, from the table the density of sea water $\rho = 1.02 \cdot 10^3\,\text{kg/m}^3$; $g = 9.81\,\text{m/s}^2$

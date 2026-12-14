@@ -1,20 +1,20 @@
-VERDICT: PASS
-CONTENT-HASH: 91a6e3456c1397d4
+VERDICT: FAIL
+CONTENT-HASH: afb4cfac0777845b
 
 ## Blocking
-(none)
+- exercises/solutions.md, fy4-17-L2-02 (Principle, Free-body diagram, Reasonableness) — the task is about an ice floe, but the solution speaks of "the raft" three times ("The raft floats at rest", "The raft as a rectangle", "most of the raft"), a copy from another task, and a student comparing it with the task will be confused — replace "raft" with "ice floe" in all three places.
 
 ## Polish
-1. exercises.json L1-06 data table — Finnish words "kappale", "ilmassa" in the English table (and the heading cell); translate: "body", "in air".
-2. L1-04 — the balloon's mass .00\,\text{g}$ is not needed and makes the answer look like a weight comparison; fine as a distractor, but say so in the solution ("the mass is not needed") so the student sees why.
-3. L3-04 — one formula in a few steps and the question names the method ("force caused by the pressure difference"); it is more level 2 than 3 — either keep it as bridge to the lesson's derivation or raise the demand (ask the student to compare with $\rho V g$).
-4. L1-03 — the wrong option "no buoyant force acts because only a part is under water" and the one about the whole volume are good; consider shortening the correct option so its length does not cue it.
+- fy4-17-L3-01 — a level 3 task but only L2-02 with sea water and one more subtraction; the context (iceberg) is also the hook and exit ticket Q3 — make the level 3 reasoning real, for example give the visible volume and ask for the mass of the whole iceberg, or have a student judge a claim.
+- solutions.md L3-04 — no diagram before the equations, although the force-diagram standard wants one in every solution; add a small figure of the pressure forces $\overline{F}_\text{top}$ down and $\overline{F}_\text{bottom}$ up on the cube.
+- fy4-17-L1-05 — the "Draw …" sentence comes after the question; the rule "question last" wants the drawing first. Reorder.
+- fy4-17-L1-04 — "room air with 1.29 kg/m³ (0 °C)": a room is not at 0 °C. Say "air with a density of 1.29 kg/m³" and keep the MAFY source.
+- Exercises tagged `fbd` only as `equations`; the drawing itself is practised in the lesson's check-3, which is enough for the slot. Consider `"draw": true` on L1-02 or L2-01 so the student can mark the diagram against the model.
 
 ## Checked
-- Counts 8/7/5 meet the minimums; core tasks are levels 1 and 2 only.
-- Levels fit: L1 one step or concept, L2 two steps / graph / conversion, L3 reasoning (iceberg, stone in boat, raft, pressure force, release acceleration).
-- Variety: calculation, true/false, error spotting, data table, graph (L2-04 figure gives weight 8.0 N and 6.0 N, description matches, no answer disclosed), conceptual reasoning.
-- Spot-checked answers: L2-04 4000, L3-02 1.2 dm³, L3-03 576 kg, L2-07 9.11 kg, L3-05 6.54 m/s².
-- Solutions follow the seven steps with diagram before equation (L1-06, L3-03 read in full); the principle is explained.
-- Force diagrams: most tasks ask for the diagram; the student draws alone in the check of the lesson; distractor feedback names the error.
-- Not checked: Finnish/phone captures not opened (English translation).
+- Levels: 8 + 7 + 5 = 20, over the FY4 minimums. Core tasks are only levels 1 and 2. No task repeats the worked example.
+- Kinds: concept (L1-03, L1-07, L2-06), error (L1-08), data (L1-06) and graph (L2-04) all work. The statements in L1-07 each have their own feedback. The distractors in L1-03 and L2-06 are real misconceptions and their feedback repairs them.
+- L2-04: the figure gives 8.0 N and 6.0 N and the plateau without the answer; the graph-reading step is shown in the solution.
+- Answers recomputed: L1-01 19.6, L1-06 1.50, L2-03 4.90·10³, L2-07 9.11, L3-03 576, L3-05 6.54. Significant figures are justified in the solutions.
+- The solutions have given, find, principle, diagram, symbolic formula, conversions, substitution, answer and reasonableness; numeric tasks draw the diagram before the equation.
+- Phone readability was not checked from 360 px captures; only 1280 px captures were given.
