@@ -1,18 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 3a35a46cc96a3321
+CONTENT-HASH: bfd8edee0198af73
 
 ## Blocking
 
 ## Polish
-- [Minor] Käsitetehtävä 2, 1280 px, feedback open: the feedback opens under the chosen option inside its grid cell. The neighbouring option's card stretches to the same height and shows an empty area below its figure. This is a shared-component matter.
-- [Minor] Käsitetehtävä 2, 390 px: option figures are 274 px wide, so tick numbers come to about 8-9 px. They are readable and the drawings are teacher-approved.
+- [Minor] sim canvas, 390 px — the picture is small, so the sun, clouds and hills in the air scene are tiny. They stay quiet behind the balls and the data, so nothing needs changing. Optional.
+- [Minor] sim canvas — the white speed streaks, the pulsing ring on the graph and the glow under the lines appear only while the clock runs, and the stills I opened could not show them. I judged them from the code only: they are drawn in white or the line's own colour, thin, and hidden when idle. Check them once by hand against `prefers-reduced-motion`.
 
 ## Checked
-- Delta: the "layout": "figures" option and the four option figures (opt-rising, opt-flat, opt-curve, opt-falling) in the tarkista stage.
-- Opened fy1-6-stage-tarkista-390-1 (390 px): each figure sits under its option text inside the clickable row. The selection highlight and the Pohdintatehtävä above are intact. No clipping or overflow. The first captures show the first three options; the fourth is at the foot of the crop, with its description in the figure inventory.
-- Opened fy1-6-open-tarkista-1280-1: the two-column grid, the selected state with the feedback strip, and the surrounding solution and self-assessment row all survived.
-- The drawings are not judged (teacher-approved). They match their option texts: the curve, the rising line from the origin, the horizontal line at 20 m/s, and the falling line from 40 m/s. The axes show v (m/s) and t (s), with a gridline at every tick.
-- Option text and feedback wording is Finnish with the symbols and units in LaTeX; no plain quantities.
+- Delta: `sim.js` is a drawing-only change (comments, simulation). Positions still use SY(fallen distance), the colours are unchanged, and the labels are still LaTeX.
+- Opened `fy1-6-sim-390`, `fy1-6-sim-1280` and `fy1-6-lab-1280`. The vacuum tube has a tint, metal end caps and reflections, and the balls and the lab floor sit inside it. The scale numbers 0–80 m, the letters A and B and the white graph card with a shadow are all clear. Nothing is clipped or overflowing.
+- Opened `fy1-6-exp-exp-3-390-1`, the air scene at t = 4 s: sky, sun, clouds, hills, grass, ball shadows, trail dots with a glow, and a blue velocity arrow with a sharp head on a white edge. The two lines and the dashed law g t read correctly on the graph. The arrows still point down, with length proportional to v.
+- Opened `fy1-6-stage-tutki-390-1`. The sim, controls and readout are intact below the canvas, and the table and text layout survived.
+- The colour convention holds: velocity blue arrow, A orange, B blue-line markers (the existing pairing of this sim).
+- Not opened: the rest of the page, which the diff does not touch (stills only; no motion captures).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4
