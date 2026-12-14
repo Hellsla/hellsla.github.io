@@ -9,12 +9,16 @@
 # On a pull request the three browser checks (simulations, inquiry tests, layout at eight widths) test only the pages the
 # change can alter (scripts/ci_scope.py; teacher 2026-11-01); a change to anything shared runs them in full. Every other
 # check, the nightly and a manual run is full; a push to main is scoped as in the lines above. Which pages a change can alter is read from two renders
-# of the site (the base commit's and this one's, built in the plan job): site/ is no longer something a pull request builds or commits
-# (work queue 0g PR 2, 2026-11-22). The plan job uploads the head render: `site-preview` on a pull request (open it to see the pages), `site` on
-# main, which ruukkilabra-deploy.yml publishes. A newer push to a pull request cancels its older run.
+# of the site (the base commit's and this one's, built side by side in the plan job): site/ is no longer something a pull request builds or commits
+# (work queue 0g PR 2, 2026-11-22). The `site` job (work queue 83.4; it was a step of plan) builds the head render again, adds the grading page and uploads it: `site-preview` on a pull request (open it to see the pages),
+# `site` on main, which ruukkilabra-deploy.yml publishes. A newer push to a pull request cancels its older run.
 #
 # Jobs (2026-11-11; the same commands, pages, widths and verdicts as the one job this workflow was until then):
-#   plan                    which pages the browser checks test, and in how many jobs (scripts/ci_scope.py, ci_parallel.py plan)
+#   plan                    which pages the browser checks test, and in how many jobs (scripts/ci_scope.py, ci_parallel.py plan). Work queue 83.4: nothing but this is in it. A job's
+#                           outputs are known only when the whole job has ended, and every browser job waits for them, so the build of the head and of the base commit
+#                           run side by side (two processes of one runner; they were one after the other, 7 + 7 minutes), and the grading page, the site artifact
+#                           (no browser job reads it) and its upload are the job `site`, which runs beside plan from the start
+#   site                    the site artifact: its own build of the head commit, the grading page, the upload (`site-preview` / `site`); qa waits for it
 #   checks-1 to -16, figrow  every check that is not one of the browser checks above, in sixteen jobs and the two shards of test_fig_row.py
 #                           (2026-12-03, B 196: checks-2 took 47-65 minutes, 19-28 of them test_fig_row.py in one browser; the lint, the
 #                           submission trial and the unit translation pipeline moved out into checks-4 and -5. Work queue 83.2, 2026-12-13:
@@ -141,7 +145,7 @@ jobs:
           if [ "$n" != 0 ]; then echo "::error::$n tracked files of site/ or generated files (scripts/site_migrate.sh, scripts/generated_migrate.sh)"; exit 1; fi
       - name: the cheap data checks (solutions, physics phrases, vector notation, practice tasks, units)
         run: python scripts/check_solutions.py --all && python scripts/test_physics_phrases.py && python scripts/test_notation.py && python scripts/practice.py check && python scripts/units.py check
-  plan:
+  plan:   # the scope only (work queue 83.4): the two builds side by side and ci_scope.py; a job's outputs wait for the whole job, so nothing else belongs here
     needs: mode
     if: needs.mode.outputs.mode != 'draft'   # a draft does no build; the ready run does
     runs-on: ubuntu-latest
@@ -161,13 +165,8 @@ jobs:
       - run: pip install -r requirements-ci.txt
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
-      - name: build the site of this commit (site/; the scope, the artifact and the summary read it; work queue 0g PR 2, 2026-11-22)
-        run: |
-          t0=$(date +%s)
-          python scripts/build.py > /tmp/build-head.log 2>&1 || { tail -30 /tmp/build-head.log; exit 1; }
-          echo "head $(( $(date +%s) - t0 )) s" > /tmp/build-times.txt
-      - name: which pages the browser checks test (the pages two renders differ in, the base commit's and this one's, or full; scripts/ci_scope.py, teacher 2026-11-01)
-        id: scope
+      - name: which commit the renders are compared with (the pull request's base, on main the last passed commit; none means a full run; work queue 83.4, found first so that the base build starts with the head build)
+        id: base
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           base=""
@@ -183,28 +182,32 @@ jobs:
             [ -n "$base" ] && git cat-file -e "$base^{commit}" 2> /dev/null || base=""
             echo "last passed commit of main: ${base:-none}" > /tmp/base-note.txt
           fi
-          if [ -z "$base" ]; then pages=full; echo "full run (${{ github.event_name }}; $(cat /tmp/base-note.txt 2> /dev/null || echo 'no comparison commit'))" > /tmp/scope.txt
-          else
-            t0=$(date +%s)
+          echo "$base" > /tmp/base.txt
+      - name: build the site of this commit and the base commit's side by side (site/; the scope and the summary read both; work queue 0g PR 2, 83.4, two processes of one runner with the base build in the background)
+        run: |
+          base=$(cat /tmp/base.txt); t0=$(date +%s)
+          if [ -n "$base" ]; then
             git worktree add --detach /tmp/base-tree "$base" > /dev/null 2>&1
-            if (cd /tmp/base-tree/fysiikkalabra && python scripts/build.py > /tmp/build-base.log 2>&1); then
-              echo "base $(( $(date +%s) - t0 )) s" >> /tmp/build-times.txt
-              main=""; [ "${{ github.event_name }}" = push ] && main="--main"   # on main a shared change is a full run (work queue 83.3)
-              pages=$(python scripts/ci_scope.py "$base" $main --built /tmp/base-tree/fysiikkalabra/site site 2> /tmp/scope.txt) || { pages=full; echo "scripts/ci_scope.py failed: full run" >> /tmp/scope.txt; }
-            else tail -20 /tmp/build-base.log; pages=full; echo "the base commit did not build: full run" > /tmp/scope.txt; fi
+            (cd /tmp/base-tree/fysiikkalabra && t1=$(date +%s) && python scripts/build.py > /tmp/build-base.log 2>&1 && echo "base $(( $(date +%s) - t1 )) s" > /tmp/build-base-ok.txt) &
+            base_pid=$!
           fi
+          python scripts/build.py > /tmp/build-head.log 2>&1 || { tail -30 /tmp/build-head.log; exit 1; }
+          echo "head $(( $(date +%s) - t0 )) s" > /tmp/build-times.txt
+          if [ -n "$base" ]; then wait "$base_pid" || true; cat /tmp/build-base-ok.txt >> /tmp/build-times.txt 2> /dev/null || tail -20 /tmp/build-base.log; fi
+      - name: which pages the browser checks test (the pages two renders differ in, the base commit's and this one's, or full; scripts/ci_scope.py, teacher 2026-11-01)
+        id: scope
+        run: |
+          base=$(cat /tmp/base.txt)
+          if [ -z "$base" ]; then pages=full; echo "full run (${{ github.event_name }}; $(cat /tmp/base-note.txt 2> /dev/null || echo 'no comparison commit'))" > /tmp/scope.txt
+          elif [ -f /tmp/build-base-ok.txt ]; then
+            main=""; [ "${{ github.event_name }}" = push ] && main="--main"   # on main a shared change is a full run (work queue 83.3)
+            pages=$(python scripts/ci_scope.py "$base" $main --built /tmp/base-tree/fysiikkalabra/site site 2> /tmp/scope.txt) || { pages=full; echo "scripts/ci_scope.py failed: full run" >> /tmp/scope.txt; }
+          else pages=full; echo "the base commit did not build: full run" > /tmp/scope.txt; fi
           echo "pages=$pages" >> "$GITHUB_OUTPUT"
           python scripts/ci_parallel.py plan --pages "$pages" | tee -a "$GITHUB_OUTPUT"
           { echo "### Browser checks: ${pages:-no page changed}"; sed 's/^/    /' /tmp/scope.txt
             echo "### Builds: $(tr '\n' ',' < /tmp/build-times.txt)"
             if [ -d /tmp/base-tree/fysiikkalabra/site ]; then echo "### Pages this change alters (two renders)"; python scripts/ci_scope.py --changed /tmp/base-tree/fysiikkalabra/site site | sed 's/^/    /'; fi; } | tee -a "$GITHUB_STEP_SUMMARY"
-      - name: the grading page into the built site (palautus/arviointi-*.html is made from the built pages in a browser and is not committed; build.py links it by name, this adds the file to site/tyokalut/ before the artifact is taken; work queue 0h PR 2)
-        run: |
-          python -m playwright install --with-deps chromium > /tmp/playwright-install.log 2>&1 || { tail -20 /tmp/playwright-install.log; exit 1; }
-          t0=$(date +%s)
-          python scripts/palautus_tasks.py
-          ls site/tyokalut/arviointi-*.html
-          echo "### Grading page for site/tyokalut/: $(( $(date +%s) - t0 )) s" | tee -a "$GITHUB_STEP_SUMMARY"
       - name: a pull request removes no published page without a row in docs/site-removals.tsv (work queue 20; the pages the base render has and this one lacks)
         if: github.event_name == 'pull_request'
         run: python scripts/check_site_removals.py --built /tmp/base-tree/fysiikkalabra/site site
@@ -218,6 +221,28 @@ jobs:
           n=$(git ls-files fysiikkalabra/docs/figures/catalog.json fysiikkalabra/docs/assessment fysiikkalabra/docs/coverage fysiikkalabra/palautus/apps-script/Tehtavat.gs fysiikkalabra/palautus/apps-script/Virhe.gs 'fysiikkalabra/palautus/arviointi-*.html' | wc -l)
           if [ "$n" != 0 ]; then echo "::error::$n generated files are tracked. Run scripts/generated_migrate.sh (git rm --cached; the files stay in your working folder as git-ignored caches)"; git ls-files fysiikkalabra/docs/figures/catalog.json fysiikkalabra/docs/assessment fysiikkalabra/docs/coverage fysiikkalabra/palautus/apps-script/Tehtavat.gs fysiikkalabra/palautus/apps-script/Virhe.gs 'fysiikkalabra/palautus/arviointi-*.html' | head -10; exit 1; fi
           echo "### No tracked generated files: OK" | tee -a "$GITHUB_STEP_SUMMARY"
+  site:   # the site to open and to publish: its own build, the grading page and the artifact (work queue 83.4: moved out of plan, so that plan ends with the scope and the browser jobs start a build, a grading page and an upload earlier)
+    needs: mode
+    if: needs.mode.outputs.mode != 'draft'   # a draft does no build; the ready run does
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }   # the build reads the exercises' reviewed version from history
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements-ci.txt
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - name: build the site of this commit (site/)
+        run: python scripts/build.py
+      - name: the grading page into the built site (palautus/arviointi-*.html is made from the built pages in a browser and is not committed; build.py links it by name, this adds the file to site/tyokalut/ before the artifact is taken; work queue 0h PR 2)
+        run: |
+          python -m playwright install --with-deps chromium > /tmp/playwright-install.log 2>&1 || { tail -20 /tmp/playwright-install.log; exit 1; }
+          t0=$(date +%s)
+          python scripts/palautus_tasks.py
+          ls site/tyokalut/arviointi-*.html
+          echo "### Grading page for site/tyokalut/: $(( $(date +%s) - t0 )) s" | tee -a "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4   # the site to open (a pull request: site-preview, 14 days) and, on main, the site ruukkilabra-deploy.yml publishes (site)
         with: { name: "${{ github.event_name == 'pull_request' && 'site-preview' || 'site' }}", path: fysiikkalabra/site, if-no-files-found: error, retention-days: 14 }
   checks-1:   # the sources: every check that needs no build and no browser run of its own (the first half of the former checks-1; the routine generator moved to checks-8 and -9, work queue 83.2)
@@ -780,7 +805,7 @@ jobs:
         if: always()
         with: { name: "report-layout-${{ strategy.job-index }}", path: "ci-report", if-no-files-found: error, retention-days: 14 }
   qa:   # the required check of a pull request, and the run ruukkilabra-deploy.yml waits for on main
-    needs: [mode, light, plan, checks-1, checks-2, checks-3, checks-4, checks-5, checks-6, checks-7, checks-8, checks-9, checks-10, checks-11, checks-12, checks-13, checks-14, checks-15, checks-16, figrow, sims, simtext, inquiry, layout]
+    needs: [mode, light, plan, site, checks-1, checks-2, checks-3, checks-4, checks-5, checks-6, checks-7, checks-8, checks-9, checks-10, checks-11, checks-12, checks-13, checks-14, checks-15, checks-16, figrow, sims, simtext, inquiry, layout]
     if: always()
     runs-on: ubuntu-latest
     timeout-minutes: 15
@@ -806,8 +831,8 @@ jobs:
             echo "::error::this pull request is a draft: only the light checks ran and qa fails on purpose. Mark it ready for review (the full run starts at once); a draft is never merged"
             exit 1
           fi
-      - uses: actions/download-artifact@v4   # the site the plan job built (site/ is git-ignored, so the checkout has none): a full run's layout list is compared with it
-        if: needs.plan.result == 'success'
+      - uses: actions/download-artifact@v4   # the site the site job built (site/ is git-ignored, so the checkout has none): a full run's layout list is compared with it
+        if: needs.plan.result == 'success' && needs.site.result == 'success'
         with: { name: "${{ github.event_name == 'pull_request' && 'site-preview' || 'site' }}", path: fysiikkalabra/site }
       - uses: actions/download-artifact@v4
         with: { pattern: "report-*", path: "${{ runner.temp }}/reports" }
@@ -830,7 +855,7 @@ jobs:
           bad = []
           for k, v in needs.items():
               r = v["result"]
-              if mode == "docs": want = "success" if k in ("mode", "plan", "light") else "skipped"
+              if mode == "docs": want = "success" if k in ("mode", "plan", "site", "light") else "skipped"
               elif k == "light": want = "skipped"
               elif k in browser and none and needs["plan"]["result"] == "success": want = "success|skipped"
               else: want = "success"
