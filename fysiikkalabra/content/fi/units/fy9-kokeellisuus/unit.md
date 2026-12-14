@@ -160,174 +160,386 @@ Miksi kokeessa muutetaan vain yhtä muuttujaa kerrallaan?
 Jos muuttuisi kaksi muuttujaa yhtä aikaa, tuloksen muutoksen syytä ei voisi päätellä: muutos voisi johtua kummasta tahansa.
 ```
 
-<svg data-fig="kartta" viewBox="0 0 380 1706" role="img" aria-label="Tunnistuskaavio: mikä menetelmä sopii kokeellisen tehtävän kysymykseen? Jokaisen tunnusmerkin alla on kuva. Mittaustuloksia on monta: paras arvio on keskiarvo, eli tulosten summa jaettuna lukumäärällä. Kuvassa tulokset ovat lukusuoralla ja keskiarvo on katkoviivalla. Kuinka paljon tulos vaihtelee: vaihteluvälin puolikas, suurin miinus pienin tulos jaettuna kahdella. Kuvassa pienimmän ja suurimman tuloksen väli on merkitty kahdella delta x. Ilmoita lopullinen tulos: keskiarvo plus miinus virhearvio. Kuvassa keskiarvon ympärillä on virhearvion väli. Onko epävarmuus pieni: suhteellinen epävarmuus on virhearvio jaettuna keskiarvolla. Kuvassa keskiarvoa kuvaavan palkin päässä on virhearvion delta x väli. Suureet riippuvat lineaarisesti: sovita suora y on k x plus b. Kuvassa mittauspisteet ovat lähellä suoraa. Tulos kulmakertoimesta: kulmakerroin luetaan suoran kahdesta kaukana toisistaan olevasta pisteestä, k on delta y per delta x. Kuvassa on suoran kulmakertoimen kolmio, jonka sivut ovat delta x ja delta y. Malli kulkee origon kautta, mutta suora ei: vakio b ei ole nolla, mikä viittaa systemaattiseen virheeseen. Kuvassa suora leikkaa y-akselin pisteessä b ja katkoviiva origon kautta kulkeva suora jää sen alle." style="max-width:100%;font-size:21px">
-  <line x1="14" y1="80" x2="14" y2="1594" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="8" y="8" width="364" height="72" rx="12" fill="#f1dfb5" stroke="#d9b26a" stroke-width="2.5"/>
-  <foreignObject x="25" y="21.5" width="330" height="25" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:21px">$\textbf{mistä tunnistan menetelmän?}$</div></foreignObject>
-  <foreignObject x="20" y="52" width="340" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px">$\text{tehtävä kysyy, menetelmä vastaa}$</div></foreignObject>
-  <line x1="14" y1="202" x2="30" y2="202" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="98" width="342" height="208" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="108.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{mittaustuloksia on monta}$</div></foreignObject>
-  <line x1="40" y1="138" x2="362" y2="138" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="144" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{paras arvio}$</div></foreignObject>
-  <rect x="212" y="142" width="150" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="216" y="134.5" width="142" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\bar{x} = \sum x_i / n$</div></foreignObject>
-  <rect x="40" y="172" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
-  <g transform="translate(86,176) scale(1.6)">
-  <line x1="8" y1="54" x2="137" y2="54" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="138" y1="54" x2="130" y2="58.5" stroke="#1f2933" stroke-width="2" stroke-linecap="round"/>
-  <line x1="138" y1="54" x2="130" y2="49.5" stroke="#1f2933" stroke-width="2" stroke-linecap="round"/>
-  <circle cx="44" cy="44" r="3.8" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
-  <circle cx="56" cy="44" r="3.8" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
-  <circle cx="62" cy="44" r="3.8" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
-  <circle cx="70" cy="44" r="3.8" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
-  <circle cx="78" cy="44" r="3.8" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
-  <circle cx="92" cy="44" r="3.8" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
-  <line x1="67" y1="18" x2="67" y2="58" stroke="#e8590c" stroke-width="2" stroke-linecap="butt" stroke-dasharray="4 3"/>
-  <foreignObject x="57.5" y="3.5" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#e8590c">$\bar{x}$</div></foreignObject>
+<svg data-fig="kartta" viewBox="0 0 344 630" role="img" aria-label="Tunnistuskaavio: mikä menetelmä sopii kokeellisen tehtävän kysymykseen? Jokaisen tunnusmerkin alla on kuva. Mittaustuloksia on monta: paras arvio on keskiarvo, eli tulosten summa jaettuna lukumäärällä. Kuvassa tulokset ovat lukusuoralla ja keskiarvo on katkoviivalla. Kuinka paljon tulos vaihtelee: vaihteluvälin puolikas, suurin miinus pienin tulos jaettuna kahdella. Kuvassa pienimmän ja suurimman tuloksen väli on merkitty kahdella delta x. Ilmoita lopullinen tulos: keskiarvo plus miinus virhearvio. Kuvassa keskiarvon ympärillä on virhearvion väli. Onko epävarmuus pieni: suhteellinen epävarmuus on virhearvio jaettuna keskiarvolla. Kuvassa keskiarvoa kuvaavan palkin päässä on virhearvion delta x väli. Suureet riippuvat lineaarisesti: sovita suora y on k x plus b. Kuvassa mittauspisteet ovat lähellä suoraa. Tulos kulmakertoimesta: kulmakerroin luetaan suoran kahdesta kaukana toisistaan olevasta pisteestä, k on delta y per delta x. Kuvassa on suoran kulmakertoimen kolmio, jonka sivut ovat delta x ja delta y. Malli kulkee origon kautta, mutta suora ei: vakio b ei ole nolla, mikä viittaa systemaattiseen virheeseen. Kuvassa suora leikkaa y-akselin pisteessä b ja katkoviiva origon kautta kulkeva suora jää sen alle." class="fig-rows1" style="max-width:100%;font-size:19px">
+  <foreignObject x="4" y="1.5" width="336" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\textbf{mistä tunnistan menetelmän?}$</div></foreignObject>
+  <foreignObject x="4" y="27" width="336" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\text{tehtävä kysyy, menetelmä vastaa}$</div></foreignObject>
+  <path d="M4,51.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,62)">
+  <path d="M4,46 L60,46" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M56.1,43.8 L60,46 L56.1,48.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="12" cy="38" r="3.2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="21" cy="38" r="3.2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="25" cy="38" r="3.2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="31" cy="38" r="3.2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="37" cy="38" r="3.2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="49" cy="38" r="3.2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <path d="M30.7,16 V50" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
+  <foreignObject x="24" y="1" width="14" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\bar{x}$</div></foreignObject>
   </g>
-  <line x1="14" y1="439" x2="30" y2="439" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="320" width="342" height="238" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="330.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{kuinka paljon tulos vaihtelee?}$</div></foreignObject>
-  <line x1="40" y1="360" x2="362" y2="360" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="366" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{vaihteluvälin puolikas}$</div></foreignObject>
-  <rect x="44" y="392" width="160" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="48" y="395" width="152" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Delta x = \tfrac{x_\text{max} - x_\text{min}}{2}$</div></foreignObject>
-  <rect x="40" y="424" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
-  <g transform="translate(86,428) scale(1.6)">
-  <line x1="8" y1="54" x2="137" y2="54" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="138" y1="54" x2="130" y2="58.5" stroke="#1f2933" stroke-width="2" stroke-linecap="round"/>
-  <line x1="138" y1="54" x2="130" y2="49.5" stroke="#1f2933" stroke-width="2" stroke-linecap="round"/>
-  <circle cx="44" cy="44" r="3.8" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
-  <circle cx="56" cy="44" r="3.8" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
-  <circle cx="62" cy="44" r="3.8" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
-  <circle cx="70" cy="44" r="3.8" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
-  <circle cx="78" cy="44" r="3.8" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
-  <circle cx="92" cy="44" r="3.8" fill="#1971c2" stroke="#1f2933" stroke-width="1.5"/>
-  <line x1="44" y1="22" x2="44" y2="40" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="3 3"/>
-  <line x1="92" y1="22" x2="92" y2="40" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="3 3"/>
-  <line x1="44" y1="20" x2="92" y2="20" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="44" y1="15" x2="44" y2="25" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="92" y1="15" x2="92" y2="25" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="55.5" y="1.5" width="25" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$2\Delta x$</div></foreignObject>
+  <foreignObject x="78" y="56" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{mittaustuloksia on monta}$</div></foreignObject>
+  <foreignObject x="78" y="81" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{paras arvio}$</div></foreignObject>
+  <rect x="78" y="106" width="150" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="98.5" width="142" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\bar{x} = \sum x_i / n$</div></foreignObject>
+  <path d="M4,135.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,146)">
+  <path d="M4,46 L60,46" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M56.1,43.8 L60,46 L56.1,48.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="12" cy="38" r="3.2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="21" cy="38" r="3.2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="25" cy="38" r="3.2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="31" cy="38" r="3.2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="37" cy="38" r="3.2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="49" cy="38" r="3.2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <path d="M12,25 V44 M49,25 V44" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3"/>
+  <path d="M12,20 H49 M12,15 v10 M49,15 v10" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="18.5" y="1" width="24" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$2\Delta x$</div></foreignObject>
   </g>
-  <line x1="14" y1="676" x2="30" y2="676" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="572" width="342" height="208" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="582.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{ilmoita lopullinen tulos}$</div></foreignObject>
-  <line x1="40" y1="612" x2="362" y2="612" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="618" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{virhearvio mukaan}$</div></foreignObject>
-  <rect x="262" y="616" width="100" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="266" y="619" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\bar{x} \pm \Delta x$</div></foreignObject>
-  <rect x="40" y="646" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
-  <g transform="translate(86,650) scale(1.6)">
-  <line x1="8" y1="54" x2="137" y2="54" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="138" y1="54" x2="130" y2="58.5" stroke="#1f2933" stroke-width="2" stroke-linecap="round"/>
-  <line x1="138" y1="54" x2="130" y2="49.5" stroke="#1f2933" stroke-width="2" stroke-linecap="round"/>
-  <circle cx="68" cy="40" r="4.5" fill="#e8590c" stroke="#1f2933" stroke-width="1.5"/>
-  <line x1="40" y1="40" x2="96" y2="40" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
-  <line x1="40" y1="34" x2="40" y2="46" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
-  <line x1="96" y1="34" x2="96" y2="46" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
-  <foreignObject x="33" y="15.5" width="70" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$\bar{x} \pm \Delta x$</div></foreignObject>
+  <foreignObject x="78" y="140" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kuinka paljon tulos vaihtelee?}$</div></foreignObject>
+  <foreignObject x="78" y="165" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{vaihteluvälin puolikas}$</div></foreignObject>
+  <rect x="78" y="190" width="160" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="193" width="152" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Delta x = \tfrac{x_\text{max} - x_\text{min}}{2}$</div></foreignObject>
+  <path d="M4,219.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,230)">
+  <path d="M4,46 L60,46" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M56.1,43.8 L60,46 L56.1,48.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="31" cy="38" r="4" fill="#d76a10" stroke="#1a4b2e" stroke-width="1.5"/>
+  <path d="M14,38 H50 M14,32 v12 M50,32 v12" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="4" y="13" width="56" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\bar{x} \pm \Delta x$</div></foreignObject>
   </g>
-  <line x1="14" y1="913" x2="30" y2="913" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="794" width="342" height="238" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="804.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{onko epävarmuus pieni?}$</div></foreignObject>
-  <line x1="40" y1="834" x2="362" y2="834" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="840" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{suhteellinen epävarmuus}$</div></foreignObject>
-  <rect x="44" y="866" width="150" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="48" y="869" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\varepsilon = \Delta x / \bar{x}$</div></foreignObject>
-  <rect x="40" y="898" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
-  <g transform="translate(86,902) scale(1.6)">
-  <rect x="14" y="34" width="96" height="16" rx="2" fill="#d0e6fb" stroke="#1f2933" stroke-width="2"/>
-  <foreignObject x="52.5" y="35.5" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$\bar{x}$</div></foreignObject>
-  <line x1="96" y1="20" x2="124" y2="20" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
-  <line x1="96" y1="15" x2="96" y2="25" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
-  <line x1="124" y1="15" x2="124" y2="25" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
-  <foreignObject x="100.5" y="1.5" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#e8590c">$\Delta x$</div></foreignObject>
+  <foreignObject x="78" y="224" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{ilmoita lopullinen tulos}$</div></foreignObject>
+  <foreignObject x="78" y="249" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{virhearvio mukaan}$</div></foreignObject>
+  <rect x="78" y="274" width="100" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="277" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\bar{x} \pm \Delta x$</div></foreignObject>
+  <path d="M4,303.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,314)">
+  <rect x="6" y="32" width="40" height="14" rx="2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <foreignObject x="19" y="32" width="14" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\bar{x}$</div></foreignObject>
+  <path d="M38,20 H54 M38,15 v10 M54,15 v10" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="36" y="0" width="20" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\Delta x$</div></foreignObject>
   </g>
-  <line x1="14" y1="1150" x2="30" y2="1150" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="1046" width="342" height="208" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="1056.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{suureet riippuvat lineaarisesti}$</div></foreignObject>
-  <line x1="40" y1="1086" x2="362" y2="1086" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="1092" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{sovita suora}$</div></foreignObject>
-  <rect x="262" y="1090" width="100" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="266" y="1093" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$y = kx + b$</div></foreignObject>
-  <rect x="40" y="1120" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
-  <g transform="translate(86,1124) scale(1.6)">
-  <line x1="20" y1="62" x2="133" y2="62" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="134" y1="62" x2="126" y2="66.5" stroke="#1f2933" stroke-width="2" stroke-linecap="round"/>
-  <line x1="134" y1="62" x2="126" y2="57.5" stroke="#1f2933" stroke-width="2" stroke-linecap="round"/>
-  <line x1="20" y1="62" x2="20" y2="7" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="20" y1="6" x2="24.5" y2="14" stroke="#1f2933" stroke-width="2" stroke-linecap="round"/>
-  <line x1="20" y1="6" x2="15.5" y2="14" stroke="#1f2933" stroke-width="2" stroke-linecap="round"/>
-  <foreignObject x="119" y="64.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:11px">$x$</div></foreignObject>
-  <foreignObject x="25" y="-2.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px">$y$</div></foreignObject>
-  <line x1="20" y1="56" x2="128" y2="10" stroke="#1971c2" stroke-width="2.2" stroke-linecap="butt"/>
-  <circle cx="30" cy="52" r="3.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.8"/>
-  <circle cx="46" cy="46" r="3.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.8"/>
-  <circle cx="60" cy="42" r="3.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.8"/>
-  <circle cx="74" cy="32" r="3.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.8"/>
-  <circle cx="90" cy="30" r="3.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.8"/>
-  <circle cx="104" cy="20" r="3.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.8"/>
-  <circle cx="118" cy="16" r="3.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.8"/>
+  <foreignObject x="78" y="308" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{onko epävarmuus pieni?}$</div></foreignObject>
+  <foreignObject x="78" y="333" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{suhteellinen epävarmuus}$</div></foreignObject>
+  <rect x="78" y="358" width="150" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="361" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\varepsilon = \Delta x / \bar{x}$</div></foreignObject>
+  <path d="M4,387.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,392)">
+  <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M9,52 L9,5" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M6.8,8.9 L9,5 L11.2,8.9" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="46.5" y="53" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$x$</div></foreignObject>
+  <foreignObject x="10.5" y="0" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$y$</div></foreignObject>
+  <path d="M12,50 L58,12" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="14" cy="44" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
+  <circle cx="20" cy="39" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
+  <circle cx="27" cy="34" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
+  <circle cx="34" cy="33" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
+  <circle cx="42" cy="25" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
+  <circle cx="49" cy="21" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
+  <circle cx="56" cy="14" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
   </g>
-  <line x1="14" y1="1372" x2="30" y2="1372" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="1268" width="342" height="208" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="1278.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{tulos kulmakertoimesta}$</div></foreignObject>
-  <line x1="40" y1="1308" x2="362" y2="1308" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="1314" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{kaukaiset pisteet}$</div></foreignObject>
-  <rect x="232" y="1312" width="130" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="236" y="1315" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$k = \Delta y / \Delta x$</div></foreignObject>
-  <rect x="40" y="1342" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
-  <g transform="translate(86,1346) scale(1.6)">
-  <line x1="20" y1="62" x2="133" y2="62" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="134" y1="62" x2="126" y2="66.5" stroke="#1f2933" stroke-width="2" stroke-linecap="round"/>
-  <line x1="134" y1="62" x2="126" y2="57.5" stroke="#1f2933" stroke-width="2" stroke-linecap="round"/>
-  <line x1="20" y1="62" x2="20" y2="7" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="20" y1="6" x2="24.5" y2="14" stroke="#1f2933" stroke-width="2" stroke-linecap="round"/>
-  <line x1="20" y1="6" x2="15.5" y2="14" stroke="#1f2933" stroke-width="2" stroke-linecap="round"/>
-  <foreignObject x="119" y="64.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:11px">$x$</div></foreignObject>
-  <foreignObject x="25" y="-2.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px">$y$</div></foreignObject>
-  <line x1="20" y1="56" x2="128" y2="10" stroke="#1971c2" stroke-width="2.2" stroke-linecap="butt"/>
-  <circle cx="30" cy="52" r="3.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.8"/>
-  <circle cx="46" cy="46" r="3.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.8"/>
-  <circle cx="60" cy="42" r="3.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.8"/>
-  <circle cx="74" cy="32" r="3.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.8"/>
-  <circle cx="90" cy="30" r="3.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.8"/>
-  <circle cx="104" cy="20" r="3.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.8"/>
-  <circle cx="118" cy="16" r="3.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.8"/>
-  <line x1="30" y1="52" x2="118" y2="52" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="4 3"/>
-  <line x1="118" y1="52" x2="118" y2="14" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="4 3"/>
-  <foreignObject x="91" y="36.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$\Delta x$</div></foreignObject>
-  <foreignObject x="124" y="27.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px">$\Delta y$</div></foreignObject>
+  <foreignObject x="78" y="400" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{suureet riippuvat lineaarisesti}$</div></foreignObject>
+  <foreignObject x="78" y="425" width="134" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{sovita suora}$</div></foreignObject>
+  <rect x="220" y="423" width="100" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="224" y="426" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$y = kx + b$</div></foreignObject>
+  <path d="M4,459.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,470)">
+  <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M9,52 L9,5" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M6.8,8.9 L9,5 L11.2,8.9" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="46.5" y="53" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$x$</div></foreignObject>
+  <foreignObject x="10.5" y="0" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$y$</div></foreignObject>
+  <path d="M12,50 L58,12" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="14" cy="44" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
+  <circle cx="20" cy="39" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
+  <circle cx="26" cy="38.5" r="3" fill="#d76a10" stroke="#1a4b2e" stroke-width="1.3"/>
+  <circle cx="48" cy="20.5" r="3" fill="#d76a10" stroke="#1a4b2e" stroke-width="1.3"/>
+  <path d="M26,38.4 H48 V20.3" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 2.5"/>
+  <foreignObject x="28" y="40.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta x$</div></foreignObject>
+  <foreignObject x="50" y="23.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px;color:#1a4b2e">$\Delta y$</div></foreignObject>
   </g>
-  <line x1="14" y1="1594" x2="30" y2="1594" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
-  <rect x="30" y="1490" width="342" height="208" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
-  <foreignObject x="44" y="1500.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{malli origon kautta, suora ei}$</div></foreignObject>
-  <line x1="40" y1="1530" x2="362" y2="1530" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="44" y="1536" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{systemaattinen virhe}$</div></foreignObject>
-  <rect x="282" y="1534" width="80" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="286" y="1537" width="72" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$b \neq 0$</div></foreignObject>
-  <rect x="40" y="1564" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
-  <g transform="translate(86,1568) scale(1.6)">
-  <line x1="20" y1="62" x2="133" y2="62" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="134" y1="62" x2="126" y2="66.5" stroke="#1f2933" stroke-width="2" stroke-linecap="round"/>
-  <line x1="134" y1="62" x2="126" y2="57.5" stroke="#1f2933" stroke-width="2" stroke-linecap="round"/>
-  <line x1="20" y1="62" x2="20" y2="7" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="20" y1="6" x2="24.5" y2="14" stroke="#1f2933" stroke-width="2" stroke-linecap="round"/>
-  <line x1="20" y1="6" x2="15.5" y2="14" stroke="#1f2933" stroke-width="2" stroke-linecap="round"/>
-  <foreignObject x="119" y="64.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:11px">$x$</div></foreignObject>
-  <foreignObject x="25" y="-2.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px">$y$</div></foreignObject>
-  <line x1="20" y1="62" x2="128" y2="20" stroke="#6b7480" stroke-width="1.8" stroke-linecap="butt" stroke-dasharray="5 3"/>
-  <line x1="20" y1="46" x2="128" y2="8" stroke="#1971c2" stroke-width="2.2" stroke-linecap="butt"/>
-  <circle cx="34" cy="45" r="3.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.8"/>
-  <circle cx="56" cy="36" r="3.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.8"/>
-  <circle cx="80" cy="28" r="3.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.8"/>
-  <circle cx="104" cy="18" r="3.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.8"/>
-  <circle cx="120" cy="13" r="3.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.8"/>
-  <circle cx="20" cy="46" r="3.5" fill="#e8590c" stroke="#1f2933" stroke-width="1.5"/>
-  <foreignObject x="28" y="45.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px;color:#e8590c">$b$</div></foreignObject>
+  <foreignObject x="78" y="464" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{tulos kulmakertoimesta}$</div></foreignObject>
+  <foreignObject x="78" y="489" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{kaukaiset pisteet}$</div></foreignObject>
+  <rect x="78" y="514" width="130" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="517" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$k = \Delta y / \Delta x$</div></foreignObject>
+  <path d="M4,543.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,554)">
+  <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M9,52 L9,5" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M6.8,8.9 L9,5 L11.2,8.9" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="46.5" y="53" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$x$</div></foreignObject>
+  <foreignObject x="10.5" y="0" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$y$</div></foreignObject>
+  <path d="M9,52 L58,22" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
+  <path d="M9,38 L58,10" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="18" cy="34" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
+  <circle cx="26" cy="28" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
+  <circle cx="34" cy="24" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
+  <circle cx="42" cy="19" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
+  <circle cx="50" cy="15" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
+  <circle cx="9" cy="38" r="3.2" fill="#d76a10" stroke="#1a4b2e" stroke-width="1.3"/>
+  <foreignObject x="-1" y="24.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$b$</div></foreignObject>
   </g>
+  <foreignObject x="78" y="548" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{malli origon kautta, suora ei}$</div></foreignObject>
+  <foreignObject x="78" y="573" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{systemaattinen virhe}$</div></foreignObject>
+  <rect x="78" y="598" width="80" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="601" width="72" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$b \neq 0$</div></foreignObject>
+  <path d="M4,627.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+</svg>
+<svg data-fig="kartta-2" viewBox="0 0 702 368" role="img" aria-label="Tunnistuskaavio: mikä menetelmä sopii kokeellisen tehtävän kysymykseen? Jokaisen tunnusmerkin alla on kuva. Mittaustuloksia on monta: paras arvio on keskiarvo, eli tulosten summa jaettuna lukumäärällä. Kuvassa tulokset ovat lukusuoralla ja keskiarvo on katkoviivalla. Kuinka paljon tulos vaihtelee: vaihteluvälin puolikas, suurin miinus pienin tulos jaettuna kahdella. Kuvassa pienimmän ja suurimman tuloksen väli on merkitty kahdella delta x. Ilmoita lopullinen tulos: keskiarvo plus miinus virhearvio. Kuvassa keskiarvon ympärillä on virhearvion väli. Onko epävarmuus pieni: suhteellinen epävarmuus on virhearvio jaettuna keskiarvolla. Kuvassa keskiarvoa kuvaavan palkin päässä on virhearvion delta x väli. Suureet riippuvat lineaarisesti: sovita suora y on k x plus b. Kuvassa mittauspisteet ovat lähellä suoraa. Tulos kulmakertoimesta: kulmakerroin luetaan suoran kahdesta kaukana toisistaan olevasta pisteestä, k on delta y per delta x. Kuvassa on suoran kulmakertoimen kolmio, jonka sivut ovat delta x ja delta y. Malli kulkee origon kautta, mutta suora ei: vakio b ei ole nolla, mikä viittaa systemaattiseen virheeseen. Kuvassa suora leikkaa y-akselin pisteessä b ja katkoviiva origon kautta kulkeva suora jää sen alle." class="fig-rows2" style="max-width:100%;font-size:19px">
+  <foreignObject x="4" y="1.5" width="287" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\textbf{mistä tunnistan menetelmän?}$</div></foreignObject>
+  <foreignObject x="297" y="4" width="401" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\text{tehtävä kysyy, menetelmä vastaa}$</div></foreignObject>
+  <path d="M4,29.5 h694" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,40)">
+  <path d="M4,46 L60,46" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M56.1,43.8 L60,46 L56.1,48.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="12" cy="38" r="3.2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="21" cy="38" r="3.2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="25" cy="38" r="3.2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="31" cy="38" r="3.2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="37" cy="38" r="3.2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="49" cy="38" r="3.2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <path d="M30.7,16 V50" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
+  <foreignObject x="24" y="1" width="14" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\bar{x}$</div></foreignObject>
+  </g>
+  <foreignObject x="78" y="34" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{mittaustuloksia on monta}$</div></foreignObject>
+  <foreignObject x="78" y="59" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{paras arvio}$</div></foreignObject>
+  <rect x="78" y="84" width="150" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="76.5" width="142" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\bar{x} = \sum x_i / n$</div></foreignObject>
+  <path d="M4,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(362,40)">
+  <path d="M4,46 L60,46" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M56.1,43.8 L60,46 L56.1,48.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="12" cy="38" r="3.2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="21" cy="38" r="3.2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="25" cy="38" r="3.2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="31" cy="38" r="3.2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="37" cy="38" r="3.2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="49" cy="38" r="3.2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <path d="M12,25 V44 M49,25 V44" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3"/>
+  <path d="M12,20 H49 M12,15 v10 M49,15 v10" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="18.5" y="1" width="24" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$2\Delta x$</div></foreignObject>
+  </g>
+  <foreignObject x="436" y="34" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kuinka paljon tulos vaihtelee?}$</div></foreignObject>
+  <foreignObject x="436" y="59" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{vaihteluvälin puolikas}$</div></foreignObject>
+  <rect x="436" y="84" width="160" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="440" y="87" width="152" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Delta x = \tfrac{x_\text{max} - x_\text{min}}{2}$</div></foreignObject>
+  <path d="M362,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,124)">
+  <path d="M4,46 L60,46" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M56.1,43.8 L60,46 L56.1,48.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="31" cy="38" r="4" fill="#d76a10" stroke="#1a4b2e" stroke-width="1.5"/>
+  <path d="M14,38 H50 M14,32 v12 M50,32 v12" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="4" y="13" width="56" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\bar{x} \pm \Delta x$</div></foreignObject>
+  </g>
+  <foreignObject x="78" y="118" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{ilmoita lopullinen tulos}$</div></foreignObject>
+  <foreignObject x="78" y="143" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{virhearvio mukaan}$</div></foreignObject>
+  <rect x="78" y="168" width="100" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="171" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\bar{x} \pm \Delta x$</div></foreignObject>
+  <path d="M4,197.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(362,124)">
+  <rect x="6" y="32" width="40" height="14" rx="2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <foreignObject x="19" y="32" width="14" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\bar{x}$</div></foreignObject>
+  <path d="M38,20 H54 M38,15 v10 M54,15 v10" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="36" y="0" width="20" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\Delta x$</div></foreignObject>
+  </g>
+  <foreignObject x="436" y="118" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{onko epävarmuus pieni?}$</div></foreignObject>
+  <foreignObject x="436" y="143" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{suhteellinen epävarmuus}$</div></foreignObject>
+  <rect x="436" y="168" width="150" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="440" y="171" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\varepsilon = \Delta x / \bar{x}$</div></foreignObject>
+  <path d="M362,197.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,208)">
+  <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M9,52 L9,5" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M6.8,8.9 L9,5 L11.2,8.9" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="46.5" y="53" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$x$</div></foreignObject>
+  <foreignObject x="10.5" y="0" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$y$</div></foreignObject>
+  <path d="M12,50 L58,12" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="14" cy="44" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
+  <circle cx="20" cy="39" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
+  <circle cx="27" cy="34" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
+  <circle cx="34" cy="33" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
+  <circle cx="42" cy="25" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
+  <circle cx="49" cy="21" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
+  <circle cx="56" cy="14" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
+  </g>
+  <foreignObject x="78" y="216" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{suureet riippuvat lineaarisesti}$</div></foreignObject>
+  <foreignObject x="78" y="241" width="134" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{sovita suora}$</div></foreignObject>
+  <rect x="220" y="239" width="100" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="224" y="242" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$y = kx + b$</div></foreignObject>
+  <path d="M4,281.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(362,208)">
+  <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M9,52 L9,5" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M6.8,8.9 L9,5 L11.2,8.9" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="46.5" y="53" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$x$</div></foreignObject>
+  <foreignObject x="10.5" y="0" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$y$</div></foreignObject>
+  <path d="M12,50 L58,12" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="14" cy="44" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
+  <circle cx="20" cy="39" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
+  <circle cx="26" cy="38.5" r="3" fill="#d76a10" stroke="#1a4b2e" stroke-width="1.3"/>
+  <circle cx="48" cy="20.5" r="3" fill="#d76a10" stroke="#1a4b2e" stroke-width="1.3"/>
+  <path d="M26,38.4 H48 V20.3" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 2.5"/>
+  <foreignObject x="28" y="40.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta x$</div></foreignObject>
+  <foreignObject x="50" y="23.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px;color:#1a4b2e">$\Delta y$</div></foreignObject>
+  </g>
+  <foreignObject x="436" y="202" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{tulos kulmakertoimesta}$</div></foreignObject>
+  <foreignObject x="436" y="227" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{kaukaiset pisteet}$</div></foreignObject>
+  <rect x="436" y="252" width="130" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="440" y="255" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$k = \Delta y / \Delta x$</div></foreignObject>
+  <path d="M362,281.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,292)">
+  <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M9,52 L9,5" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M6.8,8.9 L9,5 L11.2,8.9" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="46.5" y="53" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$x$</div></foreignObject>
+  <foreignObject x="10.5" y="0" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$y$</div></foreignObject>
+  <path d="M9,52 L58,22" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
+  <path d="M9,38 L58,10" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="18" cy="34" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
+  <circle cx="26" cy="28" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
+  <circle cx="34" cy="24" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
+  <circle cx="42" cy="19" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
+  <circle cx="50" cy="15" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
+  <circle cx="9" cy="38" r="3.2" fill="#d76a10" stroke="#1a4b2e" stroke-width="1.3"/>
+  <foreignObject x="-1" y="24.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$b$</div></foreignObject>
+  </g>
+  <foreignObject x="78" y="286" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{malli origon kautta, suora ei}$</div></foreignObject>
+  <foreignObject x="78" y="311" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{systemaattinen virhe}$</div></foreignObject>
+  <rect x="78" y="336" width="80" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="339" width="72" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$b \neq 0$</div></foreignObject>
+  <path d="M4,365.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+</svg>
+<svg data-fig="kartta-3" viewBox="0 0 1060 284" role="img" aria-label="Tunnistuskaavio: mikä menetelmä sopii kokeellisen tehtävän kysymykseen? Jokaisen tunnusmerkin alla on kuva. Mittaustuloksia on monta: paras arvio on keskiarvo, eli tulosten summa jaettuna lukumäärällä. Kuvassa tulokset ovat lukusuoralla ja keskiarvo on katkoviivalla. Kuinka paljon tulos vaihtelee: vaihteluvälin puolikas, suurin miinus pienin tulos jaettuna kahdella. Kuvassa pienimmän ja suurimman tuloksen väli on merkitty kahdella delta x. Ilmoita lopullinen tulos: keskiarvo plus miinus virhearvio. Kuvassa keskiarvon ympärillä on virhearvion väli. Onko epävarmuus pieni: suhteellinen epävarmuus on virhearvio jaettuna keskiarvolla. Kuvassa keskiarvoa kuvaavan palkin päässä on virhearvion delta x väli. Suureet riippuvat lineaarisesti: sovita suora y on k x plus b. Kuvassa mittauspisteet ovat lähellä suoraa. Tulos kulmakertoimesta: kulmakerroin luetaan suoran kahdesta kaukana toisistaan olevasta pisteestä, k on delta y per delta x. Kuvassa on suoran kulmakertoimen kolmio, jonka sivut ovat delta x ja delta y. Malli kulkee origon kautta, mutta suora ei: vakio b ei ole nolla, mikä viittaa systemaattiseen virheeseen. Kuvassa suora leikkaa y-akselin pisteessä b ja katkoviiva origon kautta kulkeva suora jää sen alle." class="fig-rows3" style="max-width:100%;font-size:19px">
+  <foreignObject x="4" y="1.5" width="287" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\textbf{mistä tunnistan menetelmän?}$</div></foreignObject>
+  <foreignObject x="297" y="4" width="759" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\text{tehtävä kysyy, menetelmä vastaa}$</div></foreignObject>
+  <path d="M4,29.5 h1052" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,40)">
+  <path d="M4,46 L60,46" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M56.1,43.8 L60,46 L56.1,48.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="12" cy="38" r="3.2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="21" cy="38" r="3.2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="25" cy="38" r="3.2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="31" cy="38" r="3.2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="37" cy="38" r="3.2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="49" cy="38" r="3.2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <path d="M30.7,16 V50" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
+  <foreignObject x="24" y="1" width="14" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\bar{x}$</div></foreignObject>
+  </g>
+  <foreignObject x="78" y="34" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{mittaustuloksia on monta}$</div></foreignObject>
+  <foreignObject x="78" y="59" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{paras arvio}$</div></foreignObject>
+  <rect x="78" y="84" width="150" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="76.5" width="142" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\bar{x} = \sum x_i / n$</div></foreignObject>
+  <path d="M4,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(362,40)">
+  <path d="M4,46 L60,46" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M56.1,43.8 L60,46 L56.1,48.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="12" cy="38" r="3.2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="21" cy="38" r="3.2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="25" cy="38" r="3.2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="31" cy="38" r="3.2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="37" cy="38" r="3.2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <circle cx="49" cy="38" r="3.2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <path d="M12,25 V44 M49,25 V44" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3"/>
+  <path d="M12,20 H49 M12,15 v10 M49,15 v10" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="18.5" y="1" width="24" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$2\Delta x$</div></foreignObject>
+  </g>
+  <foreignObject x="436" y="34" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kuinka paljon tulos vaihtelee?}$</div></foreignObject>
+  <foreignObject x="436" y="59" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{vaihteluvälin puolikas}$</div></foreignObject>
+  <rect x="436" y="84" width="160" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="440" y="87" width="152" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Delta x = \tfrac{x_\text{max} - x_\text{min}}{2}$</div></foreignObject>
+  <path d="M362,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(720,40)">
+  <path d="M4,46 L60,46" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M56.1,43.8 L60,46 L56.1,48.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="31" cy="38" r="4" fill="#d76a10" stroke="#1a4b2e" stroke-width="1.5"/>
+  <path d="M14,38 H50 M14,32 v12 M50,32 v12" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="4" y="13" width="56" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\bar{x} \pm \Delta x$</div></foreignObject>
+  </g>
+  <foreignObject x="794" y="34" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{ilmoita lopullinen tulos}$</div></foreignObject>
+  <foreignObject x="794" y="59" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{virhearvio mukaan}$</div></foreignObject>
+  <rect x="794" y="84" width="100" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="798" y="87" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\bar{x} \pm \Delta x$</div></foreignObject>
+  <path d="M720,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,124)">
+  <rect x="6" y="32" width="40" height="14" rx="2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <foreignObject x="19" y="32" width="14" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\bar{x}$</div></foreignObject>
+  <path d="M38,20 H54 M38,15 v10 M54,15 v10" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="36" y="0" width="20" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\Delta x$</div></foreignObject>
+  </g>
+  <foreignObject x="78" y="118" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{onko epävarmuus pieni?}$</div></foreignObject>
+  <foreignObject x="78" y="143" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{suhteellinen epävarmuus}$</div></foreignObject>
+  <rect x="78" y="168" width="150" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="171" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\varepsilon = \Delta x / \bar{x}$</div></foreignObject>
+  <path d="M4,197.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(362,124)">
+  <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M9,52 L9,5" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M6.8,8.9 L9,5 L11.2,8.9" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="46.5" y="53" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$x$</div></foreignObject>
+  <foreignObject x="10.5" y="0" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$y$</div></foreignObject>
+  <path d="M12,50 L58,12" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="14" cy="44" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
+  <circle cx="20" cy="39" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
+  <circle cx="27" cy="34" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
+  <circle cx="34" cy="33" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
+  <circle cx="42" cy="25" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
+  <circle cx="49" cy="21" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
+  <circle cx="56" cy="14" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
+  </g>
+  <foreignObject x="436" y="132" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{suureet riippuvat lineaarisesti}$</div></foreignObject>
+  <foreignObject x="436" y="157" width="134" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{sovita suora}$</div></foreignObject>
+  <rect x="578" y="155" width="100" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="582" y="158" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$y = kx + b$</div></foreignObject>
+  <path d="M362,197.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(720,124)">
+  <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M9,52 L9,5" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M6.8,8.9 L9,5 L11.2,8.9" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="46.5" y="53" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$x$</div></foreignObject>
+  <foreignObject x="10.5" y="0" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$y$</div></foreignObject>
+  <path d="M12,50 L58,12" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="14" cy="44" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
+  <circle cx="20" cy="39" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
+  <circle cx="26" cy="38.5" r="3" fill="#d76a10" stroke="#1a4b2e" stroke-width="1.3"/>
+  <circle cx="48" cy="20.5" r="3" fill="#d76a10" stroke="#1a4b2e" stroke-width="1.3"/>
+  <path d="M26,38.4 H48 V20.3" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 2.5"/>
+  <foreignObject x="28" y="40.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta x$</div></foreignObject>
+  <foreignObject x="50" y="23.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px;color:#1a4b2e">$\Delta y$</div></foreignObject>
+  </g>
+  <foreignObject x="794" y="118" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{tulos kulmakertoimesta}$</div></foreignObject>
+  <foreignObject x="794" y="143" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{kaukaiset pisteet}$</div></foreignObject>
+  <rect x="794" y="168" width="130" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="798" y="171" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$k = \Delta y / \Delta x$</div></foreignObject>
+  <path d="M720,197.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,208)">
+  <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M9,52 L9,5" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M6.8,8.9 L9,5 L11.2,8.9" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="46.5" y="53" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$x$</div></foreignObject>
+  <foreignObject x="10.5" y="0" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$y$</div></foreignObject>
+  <path d="M9,52 L58,22" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
+  <path d="M9,38 L58,10" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="18" cy="34" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
+  <circle cx="26" cy="28" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
+  <circle cx="34" cy="24" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
+  <circle cx="42" cy="19" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
+  <circle cx="50" cy="15" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
+  <circle cx="9" cy="38" r="3.2" fill="#d76a10" stroke="#1a4b2e" stroke-width="1.3"/>
+  <foreignObject x="-1" y="24.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$b$</div></foreignObject>
+  </g>
+  <foreignObject x="78" y="202" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{malli origon kautta, suora ei}$</div></foreignObject>
+  <foreignObject x="78" y="227" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{systemaattinen virhe}$</div></foreignObject>
+  <rect x="78" y="252" width="80" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="255" width="72" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$b \neq 0$</div></foreignObject>
+  <path d="M4,281.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
 </svg>
 
 ### Virhe, epävarmuus ja resoluutio
