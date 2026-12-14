@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: afb4cfac0777845b
+CONTENT-HASH: 12873c722f860c00
 
 ## Blocking
 
 ## Polish
-- [Minor] free-body diagrams in the solutions (captures #59, #66, #69, #74) — the $\overline{F}_\text{buoyancy}$ and $\overline{G}$ labels are small and the figure has an empty band at the sides (shared with the Finnish figures).
-- [Minor] graph in 9-12 (capture #66) — mark the points as example data in the figure itself, not only in the text.
-- [Minor] 9-20 solution figure — the weight and buoyancy arrows differ only slightly; "drawn for volume 1.00 dm³" is a good note but a short "not to scale" would help.
+- [Minor] solutions.md 9-10 (Free-body diagram line) — the edit changed "raft" to "ice floe" elsewhere but this line still says "The mass of the raft is not given" — write "The mass of the ice floe is not given".
+- [Minor] free-body diagrams in the solutions — the labels are small and the figure has an empty band at the sides (shared with the Finnish figures; unchanged).
+- [Minor] graph in 9-12 — mark the points as example data in the figure itself, not only in the text (unchanged).
 
 ## Checked
-- Contact sheets #49–#78 (exercises levels 1–3, opened solutions at 390 and 1280 px) and the capture open-exercises-L2-1280-4 at readable size: complete solution structure, aligned chains, answers boxed, units in LaTeX, no clipping or overflow.
-- Language: clear task texts, situation then question, consistent terms.
+- Delta only: the changed solution (ice floe, 8.3 %) in captures fy4-17-open-exercises-L2-1280-2 and -3 at readable size: substitution, answer box and reasonableness block render aligned, units in LaTeX, no clipping or overflow; the following solution 9-11 and the 9-12 graph show the layout survived.
+- The edit changes only the object name (raft to ice floe); no figure, number or formula changed.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

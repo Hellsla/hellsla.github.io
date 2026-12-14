@@ -1,20 +1,26 @@
 VERDICT: FAIL
-CONTENT-HASH: afb4cfac0777845b
+CONTENT-HASH: 37c0d2a9eb9abc3a
 
 ## Blocking
-- exercises/solutions.md, fy4-17-L2-02 (Principle, Free-body diagram, Reasonableness) — the task is about an ice floe, but the solution speaks of "the raft" three times ("The raft floats at rest", "The raft as a rectangle", "most of the raft"), a copy from another task, and a student comparing it with the task will be confused — replace "raft" with "ice floe" in all three places.
+- solutions.md, fy4-17-L2-02 (Free-body diagram, line 135): "The mass of the raft is not given" is a leftover from another task. The task is about an ice floe, and the round 2 finding is only partly fixed. Write "ice floe".
 
 ## Polish
-- fy4-17-L3-01 — a level 3 task but only L2-02 with sea water and one more subtraction; the context (iceberg) is also the hook and exit ticket Q3 — make the level 3 reasoning real, for example give the visible volume and ask for the mass of the whole iceberg, or have a student judge a claim.
-- solutions.md L3-04 — no diagram before the equations, although the force-diagram standard wants one in every solution; add a small figure of the pressure forces $\overline{F}_\text{top}$ down and $\overline{F}_\text{bottom}$ up on the cube.
-- fy4-17-L1-05 — the "Draw …" sentence comes after the question; the rule "question last" wants the drawing first. Reorder.
-- fy4-17-L1-04 — "room air with 1.29 kg/m³ (0 °C)": a room is not at 0 °C. Say "air with a density of 1.29 kg/m³" and keep the MAFY source.
-- Exercises tagged `fbd` only as `equations`; the drawing itself is practised in the lesson's check-3, which is enough for the slot. Consider `"draw": true` on L1-02 or L2-01 so the student can mark the diagram against the model.
+- fy4-17-L3-04 solution: no force diagram before the equations (the standard wants one in every solution). Add a small figure of the pressure forces on the cube, the force on the top surface down and on the bottom surface up.
+- fy4-17-L3-01: this is the L2-02 task with sea water and one more subtraction, and the iceberg is also the hook of the lesson. Make the reasoning real, for example give the visible volume and ask for the whole volume or the mass.
+- fy4-17-L1-04: "room air ... (MAFY, 0 °C)". A room is not at 0 °C. Say "air with a density of 1.29 kg/m³".
+- fy4-17-L1-05: the "Draw ..." sentence comes after the question.
+- fy4-17-L1-08: only the number is assessed, and the student's error is not. Consider asking for the error in words.
+- fy4-17-L1-03 and L2-06: the correct option is the longest and most detailed, a test-wise cue. Level the lengths. The "waves" distractor in L2-06 is not a real misconception.
+- Only `equations` is tagged as fbd, and no task has `"draw": true`. The drawing is practised in the lesson, which is enough. One L1 or L2 task with `draw` would let the student check their own diagram against the model.
 
 ## Checked
-- Levels: 8 + 7 + 5 = 20, over the FY4 minimums. Core tasks are only levels 1 and 2. No task repeats the worked example.
-- Kinds: concept (L1-03, L1-07, L2-06), error (L1-08), data (L1-06) and graph (L2-04) all work. The statements in L1-07 each have their own feedback. The distractors in L1-03 and L2-06 are real misconceptions and their feedback repairs them.
-- L2-04: the figure gives 8.0 N and 6.0 N and the plateau without the answer; the graph-reading step is shown in the solution.
-- Answers recomputed: L1-01 19.6, L1-06 1.50, L2-03 4.90·10³, L2-07 9.11, L3-03 576, L3-05 6.54. Significant figures are justified in the solutions.
-- The solutions have given, find, principle, diagram, symbolic formula, conversions, substitution, answer and reasonableness; numeric tasks draw the diagram before the equation.
-- Phone readability was not checked from 360 px captures; only 1280 px captures were given.
+- Counts: 8, 7 and 5 tasks, above the minimums.
+- Levels rise sensibly: direct formula and force balance, then floating fraction, ship and barge, graph and helium balloon, then the stone in the boat, the raft, the pressure derivation and the released ball.
+- The buoyancy misconceptions are covered: whole volume or partial submersion (L1-03, L1-08), weight dependence (L1-07), salt water (L2-06), buoyancy always equal to the weight.
+- L2-04: the figure is needed, its description gives the same data and does not give the density or the buoyant force. Points only, no curve.
+- The Level 1 data table (L1-06) is usable.
+- Feedback in the multiple-choice and true/false items explains the misconception.
+- Each solution follows given, find, principle, diagram, formula, conversions, substitution, answer and reasonableness. Significant figures are justified.
+- Finnish and notation use are consistent with the lesson's symbols.
+- Workload is suitable.
+- Hash at start and end: 37c0d2a9eb9abc3a. The packet header gave a different hash, but exercises.json and solutions.md match the packet text.

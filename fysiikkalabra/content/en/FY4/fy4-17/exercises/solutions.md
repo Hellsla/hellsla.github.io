@@ -132,7 +132,7 @@ a 0
 **Given:** the density of ice $\rho_\text{body} = 917\,\text{kg/m}^3$, from the table the density of water $\rho_\text{liquid} = 1000\,\text{kg/m}^3$
 **Find:** the fraction of the volume above the surface of the water, as a percentage
 **Principle:** The ice floe floats at rest, so the buoyant force equals the weight. The buoyant force is the weight of the water displaced by the part under water, so the fraction under water is the ratio of the densities. The rest is above the surface.
-**Free-body diagram:** The ice floe as a rectangle, positive direction up. The weight $\overline{G}$ from the centre down and the buoyant force $\overline{F}_\text{buoyancy}$ from the bottom surface up, equally long. The mass of the raft is not given, so the arrows are equally long but not to scale.
+**Free-body diagram:** The ice floe as a rectangle, positive direction up. The weight $\overline{G}$ from the centre down and the buoyant force $\overline{F}_\text{buoyancy}$ from the bottom surface up, equally long. The mass of the ice floe is not given, so the arrows are equally long but not to scale.
 ```voimakuvio
 G 100
 F_noste 100 ylös työntö @ala
