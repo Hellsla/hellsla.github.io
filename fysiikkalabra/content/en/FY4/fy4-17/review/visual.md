@@ -1,18 +1,20 @@
-VERDICT: FAIL
-CONTENT-HASH: 1bca141e5eaad6ec
+VERDICT: PASS
+CONTENT-HASH: 9f0540c615249e39
 
 ## Blocking
-- [Major] figure "ydin" (fig-2-390, fig-row-1280, theory-section figure) — in the "sinks" free-body diagram the English subscript "buoyancy" is crossed by the long weight arrow $\overline{G}$ (the label is struck through); the English label is wider than the Finnish "noste" for which the box was placed — the key symbol is hard to read in the chapter's central figure — move the $\overline{F}_\text{buoyancy}$ label left of the arrow or beneath it clear of the arrow, as in the "floats" panel.
-- [Major] concept-task figures (fig-24…fig-27-390, "2. Concept task") — the label $\overline{F}_\text{buoyancy}$ starts on the vessel wall and runs over the dashed divider; the F touches the tank outline — overlapping label in four option figures, English text overflows the Finnish-sized box — shift the label right of the divider or shorten its box start.
+(none)
 
 ## Polish
-- [Minor] free-body diagrams in solutions and example (example-390, #59, #66) — label text is small at 390 px, and the figure has an empty band on each side (shared with the Finnish figures).
-- [Minor] simulation readout shows "$F_\text{rod} = \ldots$ N" before any value — show a dash or hide until defined (shared).
-- [Minor] sim select "1,0 dm³" keeps a decimal comma in English (allowed for native option; no action).
+- [Minor] sim readout (sim-390, sim-1280) — "$F_\text{rod} = \dots\,\text{N}$" shows a placeholder when the cube is released, which looks like unfinished text — write a dash or omit the term until a rod is used.
+- [Minor] fig-2 "ydin" at 390 px — the labels $\overline{G}$ and $\overline{a}$ in the "sinks" panel sit close together beside the small arrows, and $a = 0$ floats between the panels — separate the labels slightly.
+- [Minor] fig-3 "kaava" — the grey $V$ and $V_\text{disp}$ brackets are muted and small at 390 px — a little darker ink would help.
+- [Minor] for science: in the "rises" panel of fig-2 the body is drawn fully under water with $\overline{F}_\text{buoyancy}$ longer than $\overline{G}$; check that this matches the text about a body rising to the surface.
 
 ## Checked
-- All seven contact sheets (#1–#78) and, at readable size: fig-2, fig-3, fig-24, fig-26, fig-row-1280, sim-1280, exercise capture L2-4. Opening, theory, example, stages, opened exercise solutions (#56–#78) seen in the sheets; no clipping, overflow or red KaTeX source.
-- Calculation chains, aligned rows and answers well set; English prose reads naturally, terms consistent (buoyant force, Archimedes' principle).
+- contact-1…7 opened in full (all 78 captures triaged).
+- Opened at full size: fig-1 (hero), fig-2, fig-3, fig-24 (concept-task option), sim-1280, example-390-2 and -3, theory-1280-1.
+- Triaged on the sheets: top, intro, all stages at 390, the experiments, the opened states at 1280, the exit ticket and exercise levels 1–3, including the graph in 9-12.
+- Formulas: aligned blocks and chains break at the equals signs on a phone, with no clipping. Units upright with a thin space, $\cdot$ used for multiplication, colon used for division.
 
 ## Scores
-illustrations 3 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4
