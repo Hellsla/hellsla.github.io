@@ -310,6 +310,17 @@
         if (saved.done.includes(s.t.id)) show(s);
       });
       if (changed) save();
+      markNext();
+    };
+    // 66.3a (teacher B 287, decision 4): rust only on the button of the first unanswered core task; the class only styles
+    const markNext = () => {
+      document.querySelectorAll('.next-task').forEach((b) => b.classList.remove('next-task'));
+      const target = (x) => x.matches('form') ? x.querySelector(':scope > button:not([disabled])') : x.matches('fieldset') ? x.querySelector('.choice-actions > button.commit:not([disabled])') : null;
+      const done = (x) => answered(x) || saved.answered.includes(unitKey(x));   // the progress record too: a reload keeps it
+      const units = [...document.querySelectorAll('.core-card, #exercises .practice-task')].flatMap((c) => required(c));
+      const u = units.find((x) => !done(x) && target(x));
+      const b = u && target(u);
+      if (b) b.classList.add('next-task');
     };
     if (stages.length) {
       const later = () => setTimeout(check, 0);       // after the page's own handlers (inquiry.js) have run
