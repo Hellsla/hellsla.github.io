@@ -33,6 +33,8 @@ In a browser:
     erasing, text, Tyhjennä and Ctrl+A clearing; several steps back and forth, a new change ends the redo line, at most 50 steps, Ctrl+Z / Cmd+Z and
     Ctrl+Y / Ctrl+Shift+Z, buttons disabled when there is nothing to undo or redo, aria-labels, fi/en, touch at 360 px; Tallenna / Avaa keep
     the file format (the undone state is what is saved; an old file opens; no history in any file or storage); no network request
+  - pen colours (work queue 76.11, B 423): the pen has the same colours as the text (same hex values, names, titles and aria-labels, same order),
+    a stroke in Liila / Ruskea / Musta is saved with that colour and undone like any other, old strokes keep their colour
   - 390 px wide: the card fits the screen, the buttons are at least 40 px high, nothing sticks out
 Exit status 1 on any failure."""
 import os, pathlib, sys
@@ -765,7 +767,7 @@ with sync_playwright() as pw:
           "undo: buttons are named Peruuta and Tee uudelleen, with aria-labels that contain the visible name")
     page.click("#penBtn")
     ink = [0]
-    for k, y in enumerate((150, 250, 350)):
+    for k, y in enumerate((90, 160, 230)):
         stroke(page, y); ink.append(page.evaluate(INK))
     check(ink[0] < ink[1] < ink[2] < ink[3] and not UNDO_OFF(page) and REDO_OFF(page), f"undo: three pen strokes draw ink {ink}, Peruuta is enabled, Tee uudelleen is not")
     page.click("#undoBtn"); a = page.evaluate(INK)
@@ -773,16 +775,16 @@ with sync_playwright() as pw:
     check((a, b) == (ink[2], ink[1]), f"undo: two clicks on Peruuta remove the last two strokes one at a time ({a}, {b})")
     check(not REDO_OFF(page), "undo: Tee uudelleen is enabled after Peruuta")
     page.click("#redoBtn"); check(page.evaluate(INK) == ink[2], "undo: Tee uudelleen brings the stroke back")
-    stroke(page, 450); new = page.evaluate(INK)
+    stroke(page, 300); new = page.evaluate(INK)
     check(REDO_OFF(page) and new > ink[2], "undo: a new stroke ends the redo line")
     page.keyboard.press("Control+z"); check(page.evaluate(INK) == ink[2], "undo: Ctrl+Z in pen mode removes the last stroke")
     page.keyboard.press("Control+Shift+z"); check(page.evaluate(INK) == new, "undo: Ctrl+Shift+Z redoes it")
     page.keyboard.press("Control+z"); page.keyboard.press("Control+y"); check(page.evaluate(INK) == new, "undo: Ctrl+Y redoes it")
     # shapes and the eraser are steps too
-    page.click('#penBar [data-tool="rect"]'); stroke(page, 520, 100, 300); withrect = page.evaluate(INK)
+    page.click('#penBar [data-tool="rect"]'); stroke(page, 370, 100, 300); withrect = page.evaluate(INK)
     page.click("#undoBtn"); check(page.evaluate(INK) < withrect, "undo: a drawn shape is one step")
     page.click("#redoBtn")
-    page.click("#eraserBtn"); stroke(page, 450); erased = page.evaluate(INK)
+    page.click("#eraserBtn"); stroke(page, 300); erased = page.evaluate(INK)
     check(erased < withrect, "undo: the eraser removed something")
     page.click("#undoBtn"); check(page.evaluate(INK) == withrect, "undo: Peruuta brings back what the eraser removed")
     reqs = [u for u in reqs if "fonts.g" not in u]   # the page's own web-font link, there before this change
@@ -886,6 +888,24 @@ with sync_playwright() as pw:
     page.click("#langBtn")
     check(page.inner_text("#undoBtn") == "Undo" and page.inner_text("#redoBtn") == "Redo" and page.get_attribute("#undoBtn", "aria-label") == "Undo the last change"
           and page.get_attribute("#redoBtn", "title") == "Redo the undone change (Ctrl+Y)", "undo (en): the buttons and their labels are in English")
+    ctx.close()
+
+    # ---- pen colours = text colours (work queue 76.11, B 423) ------------------------------------------------------------
+    ctx, page, reqs, errs = board_page()
+    txt = page.evaluate("[...document.querySelectorAll('#fmtBar .fmt-swatch')].map(b => [b.dataset.color, b.title, b.getAttribute('aria-label')])")
+    pen = page.evaluate("[...document.querySelectorAll('#penBar .swatch')].map(b => [b.dataset.color, b.title, b.getAttribute('aria-label')])")
+    check(txt == pen and len(pen) == 9 and ["#a030e0", "Liila", "Liila"] in pen and ["#b34a00", "Ruskea", "Ruskea"] in pen,
+          f"pen colours: the pen has exactly the text colours, Liila and Ruskea included ({pen})")
+    page.click("#penBtn")
+    for hexc in ("#a030e0", "#b34a00", "#111111"):
+        page.click(f'#penBar .swatch[data-color="{hexc}"]'); n0 = page.evaluate(INK)
+        stroke(page, 90 + 70 * ["#a030e0", "#b34a00", "#111111"].index(hexc))
+        check(page.evaluate(INK) > n0 and page.evaluate("document.querySelector('#penBar .swatch.on').dataset.color") == hexc, f"pen colours: {hexc} can be chosen and draws")
+    px = page.evaluate("""() => { const c = document.getElementById('drawCanvas'), d = c.getContext('2d').getImageData(0, 0, c.width, c.height).data, seen = new Set();
+      for (let i = 0; i < d.length; i += 4) if (d[i + 3] === 255) seen.add('#' + [d[i], d[i + 1], d[i + 2]].map(v => v.toString(16).padStart(2, '0')).join('')); return [...seen]; }""")
+    check({"#a030e0", "#b34a00", "#111111"} <= set(px), f"pen colours: the three new colours are on the canvas ({px[:6]})")
+    page.click("#undoBtn"); page.click("#undoBtn"); page.click("#undoBtn")
+    check(page.evaluate(INK) == 0, "pen colours: strokes in the new colours are undone like any other")
     ctx.close()
     br.close()
 
