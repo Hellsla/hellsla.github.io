@@ -38,8 +38,11 @@ and the map of checks `fysiikkalabra/docs/QUALITY.md`.
    word for word into `fysiikkalabra/docs/hyvaksynnat.md` on `main`. That file says what A covers and how B is recorded.
 6. **Green pull-request CI does not mean a green `main`.** The browser checks test only the pages a change can alter
    (`scripts/ci_scope.py`), and the run on `main` after the merge compares against a different base than the pull
-   request did, so it can test pages the pull request's run did not (#528 → en/fy1-1, 2026-11-13). Only the weekly
-   or a manual run tests the whole site. After a merge, look at the run on `main`.
+   request did, so it can test pages the pull request's run did not (#528 → en/fy1-1, 2026-11-13). Since work queue 83.3
+   (teacher 2026-12-13, B 415) the run on `main` is compared with the last commit of `main` whose run passed, so every
+   commit since it counts, and a change to anything shared (rule 3's list) runs the browser checks over the whole site on
+   `main` too. Only the nightly full run (01:30 UTC) or a manual run tests the whole site otherwise; a red nightly run is a
+   red `main` (rule 1). After a merge, look at the run on `main`.
 7. **Cost.** Keep worker sessions short; follow the model routing and budgets in `.claude/commands/lesson.md`. Planning
    and writing that changes no file in this repository belongs in a Claude project, not a Claude Code session.
 
