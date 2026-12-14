@@ -11,9 +11,9 @@ new p5((p) => {
   const T = 10, SMAX = 60;                                               // run time (s), visible track and graph range (m)
   const VEL = [25, 113, 194];                                            // blue = velocity (the velocity arrow), as in every figure
   const COL = [232, 118, 28];                                            // orange = the car, on the track, the arrow and the graph
-  const LANE = { y: 72, h: 48, x0: 36, x1: 496 };                        // road
-  const RULER_Y = 144;
-  const G = { x0: 74, x1: 520, y0: 350, y1: 216 };                       // graph box: t 0…10, s 0…60
+  const LANE = { y: 68, h: 48, x0: 36, x1: 496 };                        // road
+  const RULER_Y = 138;
+  const G = { x0: 74, x1: 520, y0: 357, y1: 196 };                       // graph box: t 0…10, s 0…60
   let btn, sS0, lS0, sV, lV, sT, lT, selSp, readout;
   let tau = 0, tmax = 0, running = false, k = 1, labels = [];
 
@@ -186,8 +186,8 @@ new p5((p) => {
   // --- the (t,s) graph: a white card, gridlines, the line drawn so far, whole-second dots, slope triangle, the present moment ---
   function graph(s0, v, pos, tri, fh) {
     // the plot lies on a white card; its soft shadow is three pale outlines (no canvas blur: light on a phone)
-    p.noFill(); for (const [w, a] of [[7, 7], [4, 10], [1.5, 16]]) { p.stroke(31, 41, 51, a); p.strokeWeight(w); p.rect(8, 187, 584, 208, 10); }
-    p.noStroke(); p.fill(255); p.rect(8, 186, 584, 208, 10);
+    p.noFill(); for (const [w, a] of [[7, 7], [4, 10], [1.5, 16]]) { p.stroke(31, 41, 51, a); p.strokeWeight(w); p.rect(8, 177, 584, 219, 10); }
+    p.noStroke(); p.fill(255); p.rect(8, 176, 584, 219, 10);
     p.stroke(228); p.strokeWeight(1);
     for (let t = 1; t <= T; t++) p.line(GX(t), G.y0, GX(t), G.y1);
     for (let m = 10; m <= SMAX; m += 10) p.line(G.x0, GY(m), G.x1, GY(m));
