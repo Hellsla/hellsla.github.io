@@ -132,7 +132,7 @@ new p5((p) => {
       for (const [dy, f] of [[-17, 0.8], [-11, 1], [-5, 0.65], [1, 0.9]]) { p.stroke(255, 255, 255, 150 * f); p.line(cx - 36, wy + dy, cx - 36 - v * 7 * f, wy + dy); }
     }
     carShape(cx, wy, v * tau * (LANE.x1 - LANE.x0) / SMAX / 10.5);        // the wheels roll without slipping (radius 10,5 px)
-    arrow(cx + 36, wy - 7, cx + 36 + v * 11, wy - 7);
+    arrow(cx, wy - 43, cx + v * 14, wy - 43);                           // above the car, from its middle: length = speed (14 px per m/s)
     // ruler
     p.strokeCap(p.SQUARE);
     p.stroke(60); p.strokeWeight(1.5); p.line(X(0), RULER_Y, X(SMAX), RULER_Y);
@@ -178,8 +178,8 @@ new p5((p) => {
     }
     c.restore();
   }
-  // the velocity vector: a straight shaft and a sharp filled head, velocity blue on a white edge, from the car's nose;
-  // its length is v · 11 px (the head shrinks with a very short vector so that the tip always marks the length)
+  // the velocity vector: a straight shaft and a sharp filled head, velocity blue on a white edge, above the car;
+  // its length is v · 14 px (the head shrinks with a very short vector so that the tip always marks the length)
   function arrow(x1, y1, x2, y2) {
     const c = p.drawingContext, L = x2 - x1, hl = Math.min(15, L * 0.7), hw = hl * 0.42, blue = `rgb(${VEL.join(',')})`;
     c.save(); c.translate(x1, y1); c.lineCap = 'butt'; c.lineJoin = 'miter';
