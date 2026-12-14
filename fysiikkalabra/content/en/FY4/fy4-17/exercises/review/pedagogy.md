@@ -1,26 +1,23 @@
-VERDICT: FAIL
-CONTENT-HASH: 37c0d2a9eb9abc3a
+VERDICT: PASS
+CONTENT-HASH: cf55cc570bb5e568
 
 ## Blocking
-- solutions.md, fy4-17-L2-02 (Free-body diagram, line 135): "The mass of the raft is not given" is a leftover from another task. The task is about an ice floe, and the round 2 finding is only partly fixed. Write "ice floe".
 
 ## Polish
-- fy4-17-L3-04 solution: no force diagram before the equations (the standard wants one in every solution). Add a small figure of the pressure forces on the cube, the force on the top surface down and on the bottom surface up.
-- fy4-17-L3-01: this is the L2-02 task with sea water and one more subtraction, and the iceberg is also the hook of the lesson. Make the reasoning real, for example give the visible volume and ask for the whole volume or the mass.
-- fy4-17-L1-04: "room air ... (MAFY, 0 °C)". A room is not at 0 °C. Say "air with a density of 1.29 kg/m³".
-- fy4-17-L1-05: the "Draw ..." sentence comes after the question.
-- fy4-17-L1-08: only the number is assessed, and the student's error is not. Consider asking for the error in words.
-- fy4-17-L1-03 and L2-06: the correct option is the longest and most detailed, a test-wise cue. Level the lengths. The "waves" distractor in L2-06 is not a real misconception.
-- Only `equations` is tagged as fbd, and no task has `"draw": true`. The drawing is practised in the lesson, which is enough. One L1 or L2 task with `draw` would let the student check their own diagram against the model.
+- exercises.json L1-05 (text) — the question "What is the reading of the scale…?" comes before the instruction "Draw the free-body diagram…", so the question is not last — move the drawing sentence before the question.
+- exercises.json L1-01…L3-05 — every `fbd` tag is `equations`; the plan's `draw` skill is carried only by the wording "Draw the free-body diagram" (nothing is graded) — fine for exercises, but check that coverage.py counts the inquiry's `draw: true` task, not these.
+- exercises.json L2-06 — the correct option is the longest and the only one that explains a mechanism; the distractors are shorter. Lengthen distractor 3 (e.g. "…because the weight and the volume of the ship do not change") so length is no hint.
+- exercises.json L1-01, L2-01, L3-03, L3-05 — the density of water is not given; the solutions say "from the table". Add "(MAFY)" to the task text, as L1-04, L2-02 and L2-03 do for their densities.
+- exercises.json L3-04 — no `fbd` tag and no diagram, so the force is calculated without a drawn body; acceptable as a derivation task, but one sentence in the text that this force is the buoyant force would help students link it to the other exercises. Do not add it if it gives away the "Archimedes agrees" check in the solution.
 
 ## Checked
-- Counts: 8, 7 and 5 tasks, above the minimums.
-- Levels rise sensibly: direct formula and force balance, then floating fraction, ship and barge, graph and helium balloon, then the stone in the boat, the raft, the pressure derivation and the released ball.
-- The buoyancy misconceptions are covered: whole volume or partial submersion (L1-03, L1-08), weight dependence (L1-07), salt water (L2-06), buoyancy always equal to the weight.
-- L2-04: the figure is needed, its description gives the same data and does not give the density or the buoyant force. Points only, no curve.
-- The Level 1 data table (L1-06) is usable.
-- Feedback in the multiple-choice and true/false items explains the misconception.
-- Each solution follows given, find, principle, diagram, formula, conversions, substitution, answer and reasonableness. Significant figures are justified.
-- Finnish and notation use are consistent with the lesson's symbols.
-- Workload is suitable.
-- Hash at start and end: 37c0d2a9eb9abc3a. The packet header gave a different hash, but exercises.json and solutions.md match the packet text.
+- Counts: 8 / 7 / 5 = 20, above the FY4 minimums of 5/4/3, with core tasks at levels 1 and 2.
+- Mix: calculations, a multiple-choice concept task, true/false statements, an error-analysis task (L1-08), a table (L1-06) and a graph (L2-04), qualitative reasoning, and a derivation from pressure (L3-04).
+- Level 3 asks for reasoning or modelling: stone thrown from the boat, a raft at maximum load, a balloon released under water, an iceberg. None is a routine plug-in.
+- Distractors in L1-03, L2-06 and L1-07 each target one misconception (the partly submerged block, "salt water is heavier", buoyancy equal to weight when sinking). The feedback repairs the idea and does not just restate the answer.
+- L2-04 figure `ex-nosto-points`: the description gives every value needed (G, the plateau at 6.0 N) as data and does not give the buoyant force or the density; the answer cannot be read off it.
+- Solutions follow the 7-step form. The diagram comes before any equation; every force diagram's arrow lengths match the numbers (checked 153 N, 126.5 N, 11.77 kN, 1177 kN, 49050 kN).
+- L3-05 states its idealisation (no resistance, no motion of the surrounding water) in the task, so there is no hidden trap.
+- Phone: the 390 px capture of the exercise stage is readable, with nothing clipped, and the inputs and the solution button are usable.
+- Previous Blocking (the raft diagram line in L2-02) is gone; L2-02 now uses an ice floe.
+- Finnish was not judged; this is the English set.
