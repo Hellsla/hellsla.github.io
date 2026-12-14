@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 30524f2e33e29239
+CONTENT-HASH: 1c9ab36f0276f19a
 
-This is a delta review of the new tasks s10 and s11 only (re-review after the edits).
+Delta review of the changed tasks under B 312; the rest not re-judged.
 
 ## Blocking
-- None. The missing figure is Polish: the force diagram is student-drawn and the model answer states its content.
+None.
 
 ## Polish
-- The solution headings "Yleisiä virheitä" and "Hyväksytään myös" stay in Finnish; fine only if the build requires them.
-- "Freeboard" and "draught" are used in hints and solutions; check the task text introduces "freeboard" once.
-- Same content points as fi (s10 a reasonableness criterion; s11 c states equal buoyancy; a correct-diagram figure would help).
+- s8 b: units_precision (T0 -> degrees Celsius) repeats the end of calculation ("theta_0 = -273 C"); and "prediction, not measurement" is in both own and reasonableness. A student could be credited twice for one statement. Move the Celsius conversion out of calculation, and keep the prediction remark in one criterion only.
+- s8 c: units_precision (T2 = 253 K) overlaps calculation, which already shows T2. Same fix.
+- s8 a, s9 a: units_precision partly restates calculation (the comparison method, the 1.85 kJ result). The decimal rule (2.60 - 0.75 = 1.85 kJ) is a good separate point; keep only that.
 
 ## Checked
-- Faithful to fi: numbers, units, points, hints, criteria, solutions. The `\rho_\text{sea}` subscript is fixed in s11 c, and the s10 c physics sentence and the "two or three" significant-figure wording match fi.
-- Clear questions; staged hints; seven-step model answers with independent checks; realistic mistakes; 15 points per task; `intro` still fits.
+- Weights: s8 a 5 (2+1+1+1), b 6, c 4 and s9 a 4 are sensible for the demand; the sums match 15 and no mandatory task is added.
+- Criteria are mostly observable (a reading, a value, a stated check); the new reasonableness criteria (a second temperature, extrapolation range) are concrete and a 16-19-year-old can tell what earns each point.
