@@ -1,16 +1,16 @@
-/* Ahjo – time tools: timer, stopwatch and lesson pacing (work queue 79.2, teacher 2026-12-12, BRIEF.md item 3 A–C).
-   One file for the three pages (ajastin, sekuntikello, rytmitys; fi in tyokalut/ahjo/, en in tyokalut/ahjo/en/); the page
+/* Time tools: timer, stopwatch and lesson pacing (work queue 79.2, teacher 2026-12-12, BRIEF.md item 3 A–C).
+   One file for the three pages (ajastin, sekuntikello, rytmitys; fi in tyokalut/luokka/, en in tyokalut/luokka/en/); the page
    says which with <body data-tool>. Static and local: no request, no CDN, no analytics.
    Time is the real clock, never a counter of ticks: the timer keeps its end time (Date.now), the stopwatch and the pacing
    keep a start time, so a hidden tab, a slow computer or a sleeping screen cannot make them wrong; every tick and every
    return to the tab only recomputes the display from the clock.
-   Storage: nothing, except the lesson-pacing templates under the one key ahjo:v1:rytmitys, and only when the teacher presses
+   Storage: nothing, except the lesson-pacing templates under the one key luokka:v1:rytmitys, and only when the teacher presses
    Save (the list is read when the page opens, never written otherwise). A storage that is not available is not an error. */
 (() => {
   'use strict';
   const LANG = document.documentElement.lang === 'en' ? 'en' : 'fi';
   const TOOL = document.body.getAttribute('data-tool');
-  const host = document.querySelector('[data-ahjo-tool]');
+  const host = document.querySelector('[data-luokka-tool]');
   if (!host) return;
 
   const S = {
@@ -70,7 +70,7 @@
   const fmtUp = (ms) => { const c = Math.floor(Math.max(0, ms) / 10), s = Math.floor(c / 100), h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60); return (h ? `${h}:${pad(m)}:` : `${m}:`) + `${pad(s % 60)}${LANG === 'fi' ? ',' : '.'}${pad(c % 100)}`; };
   const num = (x, d = 2) => x.toFixed(d).replace('.', LANG === 'fi' ? ',' : '.');
   const live = (t) => { const e = $('[data-r="live"]'); if (e) { e.textContent = ''; setTimeout(() => { e.textContent = t; }, 30); } };
-  const setTitle = (t) => { document.title = t ? `${t} – ${S[{ ajastin: 'tName', sekuntikello: 'swName', rytmitys: 'pName' }[TOOL]]} – Ahjo` : TITLE0; };
+  const setTitle = (t) => { document.title = t ? `${t} – ${S[{ ajastin: 'tName', sekuntikello: 'swName', rytmitys: 'pName' }[TOOL]]} – ${(window.Luokka && window.Luokka.title) || ''}` : TITLE0; };
   const TITLE0 = document.title;
 
   // ---- the sound signal: Web Audio, made only after a click (browsers refuse earlier), three short beeps ----
@@ -257,7 +257,7 @@
   // =====================================================================================================
   // C. lesson pacing
   // =====================================================================================================
-  const KEY = 'ahjo:v1:rytmitys', ALLOWED = [KEY];       // the only key this page may touch
+  const KEY = 'luokka:v1:rytmitys', ALLOWED = [KEY];       // the only key this page may touch
   const store = {
     read(k) { if (!ALLOWED.includes(k)) throw new Error('key'); try { return window.localStorage.getItem(k); } catch (e) { return null; } },
     write(k, v) { if (!ALLOWED.includes(k)) throw new Error('key'); try { window.localStorage.setItem(k, v); return true; } catch (e) { return false; } },
