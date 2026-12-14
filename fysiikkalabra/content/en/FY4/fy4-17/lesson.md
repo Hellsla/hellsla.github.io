@@ -81,10 +81,10 @@ Besides the weight and the buoyant force, a body in a liquid may be acted on by 
   <rect x="64" y="242" width="64" height="40" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
   <line x1="96" y1="262" x2="96" y2="325" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
   <path d="M96,342 L88,324 L104,324 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="122.5" y="324.5" width="35" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <foreignObject x="132.5" y="324.5" width="35" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{G}$</div></foreignObject>
   <line x1="72" y1="311.5" x2="72" y2="299" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
   <path d="M72,282 L80,300 L64,300 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="-9.5" y="318" width="143" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{F}_\text{buoyancy}$</div></foreignObject>
+  <foreignObject x="-9.5" y="340" width="143" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{F}_\text{buoyancy}$</div></foreignObject>
   <line x1="160" y1="236" x2="160" y2="274" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
   <path d="M153.5,263 L160,276 L166.5,263" fill="none" stroke="#e8590c" stroke-width="2.5" stroke-linejoin="round"/>
   <foreignObject x="140.5" y="276" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px;color:#e8590c">$\overline{a}$</div></foreignObject>
@@ -101,10 +101,10 @@ Besides the weight and the buoyant force, a body in a liquid may be acted on by 
   <rect x="264" y="242" width="64" height="40" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
   <line x1="296" y1="262" x2="296" y2="293" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
   <path d="M296,310 L288,292 L304,292 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="322.5" y="292.5" width="35" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <foreignObject x="332.5" y="292.5" width="35" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{G}$</div></foreignObject>
   <line x1="272" y1="330" x2="272" y2="299" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
   <path d="M272,282 L280,300 L264,300 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="190.5" y="336.5" width="143" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{F}_\text{buoyancy}$</div></foreignObject>
+  <foreignObject x="190.5" y="358.5" width="143" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{F}_\text{buoyancy}$</div></foreignObject>
   <foreignObject x="332.5" y="196" width="55" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px;color:#6b7480">$a = 0$</div></foreignObject>
   <foreignObject x="206" y="406" width="180" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$F_\text{buoyancy} = G$</div></foreignObject>
   <foreignObject x="461" y="7.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{rises}$</div></foreignObject>
@@ -122,10 +122,10 @@ Besides the weight and the buoyant force, a body in a liquid may be acted on by 
   <rect x="464" y="242" width="64" height="40" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
   <line x1="496" y1="262" x2="496" y2="293" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
   <path d="M496,310 L488,292 L504,292 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="522.5" y="292.5" width="35" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <foreignObject x="532.5" y="292.5" width="35" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{G}$</div></foreignObject>
   <line x1="472" y1="362" x2="472" y2="299" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
   <path d="M472,282 L480,300 L464,300 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="390.5" y="368.5" width="143" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{F}_\text{buoyancy}$</div></foreignObject>
+  <foreignObject x="390.5" y="390.5" width="143" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{F}_\text{buoyancy}$</div></foreignObject>
   <line x1="560" y1="266" x2="560" y2="232" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
   <path d="M566.5,243 L560,230 L553.5,243" fill="none" stroke="#e8590c" stroke-width="2.5" stroke-linejoin="round"/>
   <foreignObject x="540.5" y="186" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px;color:#e8590c">$\overline{a}$</div></foreignObject>
