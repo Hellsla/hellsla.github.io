@@ -81,10 +81,10 @@ Nesteessä olevaan kappaleeseen vaikuttavat painon ja nosteen lisäksi joskus la
   <rect x="64" y="242" width="64" height="40" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
   <line x1="96" y1="262" x2="96" y2="325" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
   <path d="M96,342 L88,324 L104,324 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="136.5" y="324.5" width="35" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <foreignObject x="122.5" y="324.5" width="35" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{G}$</div></foreignObject>
   <line x1="72" y1="311.5" x2="72" y2="299" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
   <path d="M72,282 L80,300 L64,300 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="14.5" y="318" width="103" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{F}_\text{noste}$</div></foreignObject>
+  <foreignObject x="10.5" y="318" width="103" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{F}_\text{noste}$</div></foreignObject>
   <line x1="160" y1="236" x2="160" y2="274" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
   <path d="M153.5,263 L160,276 L166.5,263" fill="none" stroke="#e8590c" stroke-width="2.5" stroke-linejoin="round"/>
   <foreignObject x="140.5" y="276" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px;color:#e8590c">$\overline{a}$</div></foreignObject>

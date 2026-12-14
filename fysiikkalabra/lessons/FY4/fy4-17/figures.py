@@ -5,6 +5,7 @@ beside a dashed divider; no point-particle diagrams. The weight starts at the bo
 (the liquid presses on it from below), tension at the face where the thread is attached. Velocity is blue, acceleration
 orange and forces red in every figure (FBD.motion, FBD.force)."""
 import math
+import figlib
 from figlib import (Fig, Axes, INK, MUTED, WHITE, RULE, RULE_LIGHT, SAND_LIGHT, SAND, SAND_DARK, GRAIN, COPPER, ICE, GLASS,
                     COLD, COLD_LIGHT, HOT, HEAT, HEAT_LIGHT, GOOD, GOOD_LIGHT, IRON, ALUMINIUM, METAL_EDGE, WATER, WATER_LIGHT, n, fi)
 from fbd import FBD, open_head
@@ -95,9 +96,10 @@ def _col(f, ox, title, kind, sub, Gn, Fn, a_dir, vlen, alen, rel):
     if sub == "sink": vline(f, ox + 148, 90, 90 + vlen, lab_dx=8)
     if sub == "rise": vline(f, ox + 148, 150, 150 - vlen, col=COLD, lab_dx=8)
     cx, cy, w, h = ox + 96, 262, 64, 40
+    wide = figlib.DECIMAL != "{,}"            # English labels (buoyancy) are wider than the Finnish ones: keep them apart; the Finnish figure is unchanged
     d = FBD(f, 0.8, body=(cx, cy, w, h), a_dir=a_dir)
-    d.force("G", (0, -Gn), (cx, cy), "gravity", lab=(58 if sub == "sink" else 44, -2))
-    d.force("F_noste", (0, Fn), (cx - 24, cy + h / 2), "buoyancy", tex=FN, lab=(-6 if sub == "sink" else -10, 22), push=True)
+    d.force("G", (0, -Gn), (cx, cy), "gravity", lab=(58 if wide and sub == "sink" else 44, -2))
+    d.force("F_noste", (0, Fn), (cx - 24, cy + h / 2), "buoyancy", tex=FN, lab=(-6 if wide and sub == "sink" else -10, 22), push=True)
     d.draw(label_size=26)
     if alen:
         up = a_dir[1] > 0
