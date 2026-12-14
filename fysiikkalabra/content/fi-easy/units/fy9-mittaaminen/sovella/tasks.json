@@ -117,7 +117,7 @@
             {
               "key": "reasonableness",
               "points": 1,
-              "detail": "Keskiarvojen ero $0{,}25\\,\\text{s}$ on yhtä suuri kuin epävarmuudet $0{,}16\\,\\text{s}$ ja $0{,}19\\,\\text{s}$. Siksi välien päällekkäisyys on odotettavaa."
+              "detail": "Keskiarvojen ero $0{,}25\\,\\text{s}$ on samaa suuruusluokkaa kuin epävarmuudet $0{,}16\\,\\text{s}$ ja $0{,}19\\,\\text{s}$. Siksi välien päällekkäisyys on odotettavaa."
             }
           ]
         },
