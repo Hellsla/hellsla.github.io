@@ -706,6 +706,24 @@ with sync_playwright() as pw:
     check(page.is_visible("#wheelOk") and page.is_visible("#wheelNo"), "scoring: ✓ and ✗ are in the large view")
     page.click("#wheelOk"); check(page.inner_text("#wheelOkN") == "1", "scoring: ✓ works in the large view")
     ctx.close()
+    # ---- text colour palette (teacher 2026-12-13): Studeo's violet and brown added at the end, existing colours and order kept ----
+    ctx, page, reqs, errs = open_page(br, width=360, height=780, touch=True)
+    sw = page.evaluate("""() => [...document.querySelectorAll('#fmtBar .fmt-swatch')].map(b => {
+      const r = b.getBoundingClientRect();
+      return {c: b.dataset.color, t: b.title, a: b.getAttribute('aria-label'), r: r.right, l: r.left};})""")
+    check([x["c"] for x in sw] == ["#012169", "#f35f9f", "#e11d48", "#16a34a", "#2563eb", "#f59e0b", "#111111", "#a030e0", "#b34a00"],
+          f"palette: the old seven colours in their order, then violet and brown ({[x['c'] for x in sw]})")
+    check([x["t"] for x in sw][-2:] == ["Liila", "Ruskea"] and all(x["t"] == x["a"] and x["t"] for x in sw),
+          "palette: every colour button has an aria-label equal to its title")
+
+    def _lum(h):
+        c = [int(h[i:i + 2], 16) / 255 for i in (1, 3, 5)]
+        c = [v / 12.92 if v <= .03928 else ((v + .055) / 1.055) ** 2.4 for v in c]
+        return .2126 * c[0] + .7152 * c[1] + .0722 * c[2]
+    for x in sw[-2:]:
+        check(1.05 / (_lum(x["c"]) + .05) >= 4.5, f"palette: {x['t']} {x['c']} has contrast >= 4.5:1 on white")
+    check(page.evaluate("document.documentElement.scrollWidth <= innerWidth"), "palette: nothing sticks out at 360 px")
+    ctx.close()
     # screenshots (names, with a tally) at 360 and 1280 px
     if SHOTS:
         for (w, h) in ((1280, 720), (360, 780)):

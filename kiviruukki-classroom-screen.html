@@ -447,6 +447,8 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
             <button class="fmt-swatch" data-color="#2563eb" style="background:#2563eb" title="Sininen" aria-label="Sininen"></button>
             <button class="fmt-swatch" data-color="#f59e0b" style="background:#f59e0b" title="Oranssi" aria-label="Oranssi"></button>
             <button class="fmt-swatch" data-color="#111111" style="background:#111111" title="Musta" aria-label="Musta"></button>
+            <button class="fmt-swatch" data-color="#a030e0" style="background:#a030e0" title="Liila" aria-label="Liila"></button>
+            <button class="fmt-swatch" data-color="#b34a00" style="background:#b34a00" title="Ruskea" aria-label="Ruskea"></button>
             <button data-cmd="insertUnorderedList" title="Luettelo">• Lista</button>
             <button data-cmd="insertOrderedList" title="Numeroitu luettelo">1. Lista</button>
             <select id="fmtSize" title="Valitun tekstin koko" aria-label="Valitun tekstin koko">
@@ -535,7 +537,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       <div class="card-bar"><span class="card-grip">⠿ Ajastin</span>
         <span class="timer-set"><input id="timeInput" type="text" inputmode="decimal" value="5:00" aria-label="Aseta aika (min tai mm:ss)" title="Kirjoita minuutit (esim. 5 tai 2:30) ja paina Enter"><button id="setTime">Aseta</button></span>
         <button class="card-close" title="Piilota ajastin" aria-label="Piilota ajastin">×</button></div>
-      <iframe class="timer-frame" id="timerFrame" title="Ahjo-kehäajastin"></iframe>
+      <iframe class="timer-frame" id="timerFrame" title="Kehäajastin"></iframe>
       <div class="card-resize" title="Muuta kokoa vetämällä"></div>
     </section>
     <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
@@ -825,7 +827,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     "Äänet pois": "Sound off",
     "Aikaa kulunut": "Time elapsed",
     "Jäljellä oleva aika": "Time left",
-    "Kiviruukin teollinen Ahjo-maskotti": "The Kiviruukki Ahjo mascot"
+    "Kiviruukin teollinen maskotti": "The Kiviruukki mascot"
     };
   const FI = Object.fromEntries(Object.entries(EN).map(([f, e]) => [e, f]));
   let lang = localStorage.getItem('kiviruukki.lang') === 'en' ? 'en' : 'fi';
@@ -1815,7 +1817,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
   updateClock();
   setInterval(updateClock, 250);
 
-  // --- Timer: the Ahjo-kehäajastin page (ahjo-kehaajastin.html) in the card ---
+  // --- Timer: the ring timer page (kehaajastin.html) in the card ---
   // The set time is passed as ?min=…; the page's own buttons do the rest.
   const timerFrame = $('#timerFrame');
   const timeInput = $('#timeInput');
@@ -1833,7 +1835,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
   let timerMin = Number(localStorage.getItem('kiviruukki.timerMinutes')) || 5;
   function loadTimer(){
     timeInput.value = fmtMin(timerMin);
-    timerFrame.src = 'ahjo-kehaajastin.html?min=' + encodeURIComponent(String(+timerMin.toFixed(4)));
+    timerFrame.src = 'kehaajastin.html?min=' + encodeURIComponent(String(+timerMin.toFixed(4)));
   }
   function applyTimeInput(){
     const v = parseTime(timeInput.value);

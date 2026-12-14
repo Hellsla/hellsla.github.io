@@ -1,6 +1,6 @@
 """The thermal-insulation simulation of Transatlantic Space Camp (71.1 PR 2.5b), without a browser. Usage: python scripts/test_thermal_insulation.py
 
-1. The model's physics is tests/models/thermal-insulation.test.js (scripts/test_models.py, CI checks-1).
+1. The model's physics is tests/models/thermal-insulation.test.js (scripts/test_models.py, CI checks-2).
 2. The simulation's words: every key sim.js passes to __() is in the "sims.thermal-insulation" block of lang/fi.json, en.json and
    fi-easy.json, and sim.js holds no literal text of its own (a canvas label is LaTeX or a string from the block).
 The page checks (the speed control, the readout against kAΔT/d in the browser, the layout) are tests/sims/transatlantic-lesson-2.json
