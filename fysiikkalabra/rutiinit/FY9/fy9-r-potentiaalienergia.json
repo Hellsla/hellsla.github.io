@@ -1,0 +1,454 @@
+{
+ "v": 1,
+ "id": "fy9-r-potentiaalienergia",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-energia"
+ ],
+ "taito": "potentiaalienergia",
+ "siemen": 20261303,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "ep-kg-m",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "m": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "h": {
+     "yksikko": "m",
+     "sn": 3
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kirja",
+     "alue": {
+      "m": [
+       "0.300",
+       "1.50"
+      ],
+      "h": [
+       "0.500",
+       "2.00"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "paketti",
+     "alue": {
+      "m": [
+       "2.00",
+       "15.0"
+      ],
+      "h": [
+       "0.500",
+       "2.50"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "ampari",
+     "alue": {
+      "m": [
+       "3.00",
+       "12.0"
+      ],
+      "h": [
+       "0.800",
+       "4.00"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "m * g * h",
+    "yksikko": "J",
+    "sn": [
+     "m",
+     "h"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 1000"
+   ],
+   "virheet": [
+    {
+     "id": "ep-kg-m-ilman-g",
+     "kaava": "m * h"
+    },
+    {
+     "id": "ep-kg-m-h-nelio",
+     "kaava": "m * g * h^2"
+    },
+    {
+     "id": "ep-kg-m-ilman-massaa",
+     "kaava": "g * h"
+    }
+   ]
+  },
+  {
+   "id": "ep-kj",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "m": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "h": {
+     "yksikko": "m",
+     "sn": 3
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kiipeilija",
+     "alue": {
+      "m": [
+       "55.0",
+       "95.0"
+      ],
+      "h": [
+       "5.00",
+       "40.0"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "vesisailio",
+     "alue": {
+      "m": [
+       "200",
+       "900"
+      ],
+      "h": [
+       "2.00",
+       "15.0"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "vaeltaja",
+     "alue": {
+      "m": [
+       "60.0",
+       "100"
+      ],
+      "h": [
+       "100",
+       "900"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "m * g * h",
+    "yksikko": "kJ",
+    "sn": [
+     "m",
+     "h"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 1000"
+   ],
+   "virheet": [
+    {
+     "id": "ep-kj-ilman-g",
+     "kaava": "m * h / 1000"
+    },
+    {
+     "id": "ep-kj-h-nelio",
+     "kaava": "m * g * h^2 / 1000"
+    },
+    {
+     "id": "ep-kj-ei-kj",
+     "kaava": "m * g * h"
+    }
+   ]
+  },
+  {
+   "id": "ep-g-cm",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "m": {
+     "yksikko": "g",
+     "sn": 3
+    },
+    "h": {
+     "yksikko": "cm",
+     "sn": 3
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kirja",
+     "alue": {
+      "m": [
+       "200",
+       "900"
+      ],
+      "h": [
+       "50.0",
+       "199"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "muki",
+     "alue": {
+      "m": [
+       "250",
+       "450"
+      ],
+      "h": [
+       "120",
+       "199"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "omena",
+     "alue": {
+      "m": [
+       "100",
+       "250"
+      ],
+      "h": [
+       "150",
+       "399"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "m * g * h",
+    "yksikko": "J",
+    "sn": [
+     "m",
+     "h"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "ep-g-cm-ei-muunnoksia",
+     "kaava": "m * g * h"
+    },
+    {
+     "id": "ep-g-cm-ei-cm",
+     "kaava": "m * g * h / 1000"
+    },
+    {
+     "id": "ep-g-cm-ei-g",
+     "kaava": "m * g * h / 100"
+    },
+    {
+     "id": "ep-g-cm-ilman-g",
+     "kaava": "m * h / 100000"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "ep-kg-m",
+   "syote": {
+    "m": "2.00",
+    "h": "1.50",
+    "g": "9.81"
+   },
+   "vastaus": "29.4"
+  },
+  {
+   "variantti": "ep-kg-m",
+   "syote": {
+    "m": "0.300",
+    "h": "0.500",
+    "g": "9.81"
+   },
+   "vastaus": "1.47"
+  },
+  {
+   "variantti": "ep-kg-m",
+   "syote": {
+    "m": "15.0",
+    "h": "2.50",
+    "g": "9.81"
+   },
+   "vastaus": "368"
+  },
+  {
+   "variantti": "ep-kg-m",
+   "syote": {
+    "m": "3.00",
+    "h": "4.00",
+    "g": "9.81"
+   },
+   "vastaus": "118"
+  },
+  {
+   "variantti": "ep-kg-m",
+   "syote": {
+    "m": "7.30",
+    "h": "3.10",
+    "g": "9.81"
+   },
+   "vastaus": "222"
+  },
+  {
+   "variantti": "ep-kg-m",
+   "syote": {
+    "m": "1.20",
+    "h": "1.85",
+    "g": "9.81"
+   },
+   "vastaus": "21.8"
+  },
+  {
+   "variantti": "ep-kj",
+   "syote": {
+    "m": "70.0",
+    "h": "20.0",
+    "g": "9.81"
+   },
+   "vastaus": "13.7"
+  },
+  {
+   "variantti": "ep-kj",
+   "syote": {
+    "m": "55.0",
+    "h": "5.00",
+    "g": "9.81"
+   },
+   "vastaus": "2.70"
+  },
+  {
+   "variantti": "ep-kj",
+   "syote": {
+    "m": "100",
+    "h": "900",
+    "g": "9.81"
+   },
+   "vastaus": "883"
+  },
+  {
+   "variantti": "ep-kj",
+   "syote": {
+    "m": "250",
+    "h": "6.40",
+    "g": "9.81"
+   },
+   "vastaus": "15.7"
+  },
+  {
+   "variantti": "ep-kj",
+   "syote": {
+    "m": "730",
+    "h": "11.3",
+    "g": "9.81"
+   },
+   "vastaus": "80.9"
+  },
+  {
+   "variantti": "ep-g-cm",
+   "syote": {
+    "m": "400",
+    "h": "100",
+    "g": "9.81"
+   },
+   "vastaus": "3.92"
+  },
+  {
+   "variantti": "ep-g-cm",
+   "syote": {
+    "m": "100",
+    "h": "150",
+    "g": "9.81"
+   },
+   "vastaus": "1.47"
+  },
+  {
+   "variantti": "ep-g-cm",
+   "syote": {
+    "m": "900",
+    "h": "199",
+    "g": "9.81"
+   },
+   "vastaus": "17.6"
+  },
+  {
+   "variantti": "ep-g-cm",
+   "syote": {
+    "m": "250",
+    "h": "120",
+    "g": "9.81"
+   },
+   "vastaus": "2.94"
+  },
+  {
+   "variantti": "ep-g-cm",
+   "syote": {
+    "m": "330",
+    "h": "137",
+    "g": "9.81"
+   },
+   "vastaus": "4.44"
+  }
+ ]
+}

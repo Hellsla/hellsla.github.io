@@ -12,7 +12,7 @@ A map, not new rules (teacher 2026-11-13). The rules are in `CLAUDE.md` (this fo
 | 3. Pedagogy review | pedagogy-reviewer | whether a 16–19-year-old can learn from it, on a phone and a laptop | physics |
 | 4. Visual and editorial review | visual-editorial-reviewer, from the captures | figures, graphs, mathematical typography, Finnish, presentation | physics (sent to the science reviewer) |
 | 5. Publication rule | `scripts/reviews.py` | a part is built only when all three PASS for its current hash; `scope` decides who looks again, `carry` records a PASS that holds | whether the teacher agrees |
-| 6. CI | `fysiikkalabra-ci` | every check of 1 in full, `reviews.py verify`, the build is deterministic (two renders equal), a page leaves the site only with a row in `docs/site-removals.tsv`, `site-preview` artifact on a pull request; a draft pull request runs only the light set and `qa` fails on it by design, a documentation-only pull request (`fysiikkalabra/docs/**` Markdown, images, HTML) runs plan and the light set only (work queue 83.1, header of the workflow); browser checks (simulations, inquiry, layout at eight widths) only for the pages `ci_scope.py` names | pages outside the scope until the weekly run |
+| 6. CI | `fysiikkalabra-ci` | every check of 1 in full, `reviews.py verify`, the build is deterministic (two renders equal), a page leaves the site only with a row in `docs/site-removals.tsv`, `site-preview` artifact on a pull request; a draft pull request runs only the light set and `qa` fails on it by design, a documentation-only pull request (`fysiikkalabra/docs/**` Markdown, images, HTML) runs plan and the light set only (work queue 83.1, header of the workflow); browser checks (simulations, inquiry, layout at eight widths) only for the pages `ci_scope.py` names; the job `plan` holds only that scope (the head and base builds side by side) and the job `site` makes the artifact (work queue 83.4) | pages outside the scope until the nightly full run |
 | 7. Teacher | the teacher | figure approvals (`approve-figures`), presentation-only rows, plans, merging = publication | — |
 
 The three reviewers each see only their own packet and never another's report. Automatic review never replaces the
@@ -35,8 +35,9 @@ teacher's approval of a figure, of a plan, or of a material content change: the 
 
 ## Known gaps (2026-11-13; 1 and 2 narrowed 2026-11-16, work queue 5)
 1. **Browser checks are scoped.** A pull request tests the pages it can change, `main` the pages its push can change
-   against the previous `main`; the two can differ. A page can be broken without any run testing it until the weekly
-   run (Sunday 21:00). After a merge, look at the run on `main`. A page whose only change is its `?v=` cache tokens is
+   against the last commit of `main` whose run passed (work queue 83.3), and a shared change tests the whole site there;
+   the two can differ. A page can be broken without any run testing it until the nightly full run (01:30 UTC; it
+   replaced the weekly run, 83.3), and a red nightly run is a red `main`. After a merge, look at the run on `main`. A page whose only change is its `?v=` cache tokens is
    not counted as changed (`ci_scope.py`); a layout failure names its task, solution step and element, so a failure on
    `main` can be fixed from the log.
 2. **Local runs differ from CI unless run in CI's image.** CI runs the browser checks in
