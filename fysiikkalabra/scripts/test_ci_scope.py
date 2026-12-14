@@ -156,7 +156,7 @@ for name, ch in (("a script", {L + "scripts/other.py": "print(5)\n"}), ("a templ
         check(f"pull request: {name} stays the sample, not full", kind2 == "pages" and set(cs.SMOKE_LIGHT) <= set(pg2), f"{kind2} {pg2}")
 # work queue 87.1: the presentations (assets/shared/esitykset/) are tested by scripts/test_esitykset.py, which needs no built page; they are no longer "shared by every page"
 for name, ch in (("a presentation", {L + "assets/shared/esitykset/flare.html": "<html></html>"}), ("the engine of the presentations", {L + "assets/shared/esitykset/kalvot.js": "x"}),
-                 ("the test of the presentations", {L + "scripts/test_esitykset.py": "print(1)\n"}), ("their baseline", {L + "scripts/esitykset_baseline.json": "{}"})):
+                 ("the test of the presentations", {L + "scripts/test_esitykset.py": "print(1)\n"}), ("their state files", {L + "scripts/esitykset_tila/flare.json": "{}"})):
     for main in (True, False):
         kind, pg = main_scope(ch, main=main)
         check(f"{'main' if main else 'pull request'}: {name} tests no lesson page", kind == "pages" and pg == {}, f"{kind} {pg}")

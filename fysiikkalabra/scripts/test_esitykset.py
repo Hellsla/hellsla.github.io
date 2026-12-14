@@ -4,7 +4,7 @@
   python scripts/test_esitykset.py --wide          also 1920x1080
   python scripts/test_esitykset.py --only flare    one presentation (file name without .html)
   python scripts/test_esitykset.py --selftest        plants faults in a copy and checks that the static checks find them
-  python scripts/test_esitykset.py --update-baseline   rewrite scripts/esitykset_baseline.json (slides and reveal steps)
+  python scripts/test_esitykset.py --update-baseline   rewrite the slide and step counts in scripts/esitykset_tila/*.json
 
 Until now nothing tested the presentations: scripts/ci_scope.py counted assets/shared/esitykset/** as "shared by every page" and built
 no check of them. This test needs no build: it serves the folder from a temporary tree of symbolic links shaped like the published
@@ -19,13 +19,13 @@ In a browser, per presentation, language and width (reduced motion, so no wait f
   - every slide and every reveal state is walked forward with the arrow key until the end: no console error, no failed request, no
     broken image, no horizontal scroll of the page, no element outside its slide (a scrollable box and an SVG excepted), no focusable
     element inside a reveal step that is not shown yet, the smallest text is not under 10 px
-  - the numbers of slides and reveal steps equal scripts/esitykset_baseline.json (a change of the counts is on purpose or a mistake)
+  - the numbers of slides and reveal steps equal scripts/esitykset_tila/<deck>.json (a change of the counts is on purpose or a mistake)
   - ?lang=en#5 opens slide 5 in English; the language button keeps the slide and puts ?lang=fi#5 in the address; the way back to the
     list carries the language (index.html?lang=en)
   - at 390 px a sideways swipe on a box that scrolls sideways does not change the slide (CDP touch events)
   - the animation of kehitystyon-organisointi fits the phone's width
   - printing a deck of kalvot.js gives one page per slide
-KNOWN holds the defects the audit of 2026-12-13 found (docs/audits/2026-12-13-esitykset/A-auditointi.md): each is expected to fail and is
+The `known` of each scripts/esitykset_tila/<deck>.json holds the defects the audit of 2026-12-13 found (docs/audits/2026-12-13-esitykset/A-auditointi.md): each is expected to fail and is
 counted, not hidden; when one is fixed its check passes and this test then FAILS until the line is removed from KNOWN (so nobody forgets
 to). A new failure that is not in KNOWN fails at once. Exit status 1 on any failure."""
 import argparse, functools, glob, http.server, json, os, pathlib, re, socketserver, sys, tempfile, threading
@@ -33,26 +33,19 @@ import argparse, functools, glob, http.server, json, os, pathlib, re, socketserv
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent
 EX = ROOT / "assets/shared/esitykset"
-BASE = HERE / "esitykset_baseline.json"
 
-# --- defects known on 2026-12-13 (87.1); the work queue row that fixes each is in the text; remove a line when it passes ---
-KNOWN = {
-    # 87.2: the swipe of a deck of kalvot.js changes the slide on a sideways swipe over a box that scrolls sideways
-    "swipe:kielitietoinen-fysiikan-opetus#7": "87.2",
-    "swipe:kiviruukin-lukion-painotus#9": "87.2", "swipe:reflective-education-in-the-ai-era#17": "87.2",
-    "swipe:reflective-education-in-the-ai-era#25": "87.2", "swipe:flare#5": "87.2",
-    # 87.6b: the animation's SVG is forced 680 px wide (CSS min-width) on a phone
-    "phone-fit:kehitystyon-organisointi": "87.6b",
-    # 87.4: the animation keeps its language in localStorage, not in the address, and has no scene addresses
-    "deeplink:kehitystyon-organisointi": "87.4", "langurl:kehitystyon-organisointi": "87.4",
-    # 87.7: the cover screenshot of ruukkilabran-pedagogiikka is cut off at the bottom of the slide at 1280x720 (found by this test, 2026-12-14)
-    "walk:ruukkilabran-pedagogiikka:fi:1280:inside-slide": "87.7", "walk:ruukkilabran-pedagogiikka:en:1280:inside-slide": "87.7",
-}
-# 87.2 / the decks' own rows: the smallest text on a slide is under 10 px (deck: widths, measured 2026-12-14)
-for _d, _ws in {"flare": (390,), "kielitietoinen-fysiikan-opetus": (1280, 390), "kiviruukin-lukion-painotus": (390,), "reflective-education-in-the-ai-era": (390,),
-                "ruukkilabran-pedagogiikka": (390,), "tekoalyagentit": (390,)}.items():
-    for _l in ("fi", "en"):
-        for _w in _ws: KNOWN[f"walk:{_d}:{_l}:{_w}:text-size"] = "87.2"
+# --- the state of each presentation: scripts/esitykset_tila/<deck>.json (one file per presentation, so the pull requests of different
+# presentations never touch the same lines): "slides" and "steps" (the baseline) and "known", the defects found by the audit of 2026-12-13
+# (docs/audits/2026-12-13-esitykset/) and by this test: check name -> the work queue row that fixes it. A known defect is expected to fail
+# and is counted; when it is fixed the check passes and this test FAILS until the line is removed (so nobody forgets to).
+TILA = HERE / "esitykset_tila"
+
+
+def load_tila():
+    return {p.stem: json.loads(p.read_text()) for p in sorted(TILA.glob("*.json"))}
+
+
+KNOWN = {k: v for t in load_tila().values() for k, v in t.get("known", {}).items()}
 
 passed = failed = xfailed = 0
 failures = []
@@ -192,8 +185,7 @@ def swipe(ctx, page, x, y, dx):
 
 def browser(names, base, widths, only_baseline=False, update=False):
     from playwright.sync_api import sync_playwright
-    baseline = json.loads(BASE.read_text()) if BASE.exists() else {}
-    newbase = {}
+    tila = load_tila(); newbase = {}
     with sync_playwright() as pw:
         b = launch(pw)
         for n in names:
@@ -219,7 +211,7 @@ def browser(names, base, widths, only_baseline=False, update=False):
                     sl, st = counts(p)
                     if lang == "fi" and w == widths[0][0]:
                         newbase[n] = {"slides": sl, "steps": st}
-                        if not update: check(f"counts:{n}", baseline.get(n) == {"slides": sl, "steps": st}, f"{sl} slides and {st} steps, the baseline has {baseline.get(n)}")
+                        if not update: check(f"counts:{n}", (tila.get(n, {}).get("slides"), tila.get(n, {}).get("steps")) == (sl, st), f"{sl} slides and {st} steps, scripts/esitykset_tila/{n}.json has {tila.get(n, {}).get('slides')} and {tila.get(n, {}).get('steps')}")
                     check(f"walk:{tag}:no-errors", not errs, "; ".join(errs[:3]))
                     check(f"walk:{tag}:no-page-scroll", not any(m["docX"] for m in ms), "the page scrolls sideways at " + ", ".join(m["id"] for m in ms if m["docX"])[:80])
                     over = [(m["id"], m["over"][:2]) for m in ms if m["over"]]
@@ -260,7 +252,10 @@ def browser(names, base, widths, only_baseline=False, update=False):
             ctx.close()
         b.close()
     if update:
-        BASE.write_text(json.dumps(newbase, indent=1, sort_keys=True) + "\n"); print(f"wrote {BASE.name}")
+        for n, c in newbase.items():
+            t = tila.get(n, {}); t.update(c); t.setdefault("known", {})
+            (TILA / f"{n}.json").write_text(json.dumps(t, indent=1, ensure_ascii=False, sort_keys=True) + "\n")
+        print("wrote scripts/esitykset_tila/")
 
 
 def check_swipes(ctx, page, base, n, lang, ms):
