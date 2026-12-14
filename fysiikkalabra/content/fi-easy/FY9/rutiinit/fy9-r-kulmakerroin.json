@@ -1,0 +1,68 @@
+{
+ "v": 1,
+ "nimi": "Suoran kulmakerroin",
+ "variantit": {
+  "nopeus": {
+   "tilanne": {
+    "kavelija": "Kävelijän etäisyys mittatolpasta mitataan ajan funktiona, ja mittauspisteiden kautta piirretään suora. Suora kulkee pisteiden $(t_1;\\,s_1)=({{t1}}\\,\\text{s};\\,{{s1}}\\,\\text{m})$ ja $(t_2;\\,s_2)=({{t2}}\\,\\text{s};\\,{{s2}}\\,\\text{m})$ kautta. Suoran kulmakerroin on $k=\\dfrac{s_2-s_1}{t_2-t_1}$.",
+    "juoksija": "Juoksijan etäisyys mittatolpasta mitataan ajan funktiona, ja mittauspisteiden kautta piirretään suora. Suora kulkee pisteiden $(t_1;\\,s_1)=({{t1}}\\,\\text{s};\\,{{s1}}\\,\\text{m})$ ja $(t_2;\\,s_2)=({{t2}}\\,\\text{s};\\,{{s2}}\\,\\text{m})$ kautta. Suoran kulmakerroin on $k=\\dfrac{s_2-s_1}{t_2-t_1}$.",
+    "pyorailija": "Pyöräilijän etäisyys mittatolpasta mitataan ajan funktiona, ja mittauspisteiden kautta piirretään suora. Suora kulkee pisteiden $(t_1;\\,s_1)=({{t1}}\\,\\text{s};\\,{{s1}}\\,\\text{m})$ ja $(t_2;\\,s_2)=({{t2}}\\,\\text{s};\\,{{s2}}\\,\\text{m})$ kautta. Suoran kulmakerroin on $k=\\dfrac{s_2-s_1}{t_2-t_1}$."
+   },
+   "kysymys": "Laske suoran kulmakerroin yksikössä $\\text{m/s}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $t_1={{t1}}\\,\\text{s}$, $s_1={{s1}}\\,\\text{m}$, $t_2={{t2}}\\,\\text{s}$, $s_2={{s2}}\\,\\text{m}$. Kysytty: suoran kulmakerroin $k$ yksikössä $\\text{m/s}$.",
+    "**Periaate.** Kulmakerroin kertoo, kuinka jyrkästi suora nousee. Se on pystysuuntainen muutos jaettuna vaakasuuntaisella muutoksella kahden suoran pisteen välillä. Molemmista pisteistä lasketaan erotus.",
+    "**Kaava.** $k=\\dfrac{s_2-s_1}{t_2-t_1}$",
+    "**Muunnokset.** Ei tarvita: arvot ovat jo yksiköissä $\\text{m}$ ja $\\text{s}$.",
+    "**Laskeminen.** $k=\\dfrac{ {{s2}}\\,\\text{m}-{{s1}}\\,\\text{m} }{ {{t2}}\\,\\text{s}-{{t1}}\\,\\text{s} }$",
+    "**Vastaus.** $k={{a}}\\,\\text{m/s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Suora nousee, joten kulmakertoimen pitää olla positiivinen, ja ${{a}}\\,\\text{m/s}$ kertaa $t_2-t_1$ antaa suunnilleen erotuksen $s_2-s_1$."
+   ]
+  },
+  "jousi": {
+   "tilanne": {
+    "pehmea": "Pehmeän jousen pituus mitataan ripustetun massan funktiona, ja mittauspisteiden kautta piirretään suora. Suora kulkee pisteiden $(m_1;\\,l_1)=({{m1}}\\,\\text{kg};\\,{{l1}}\\,\\text{m})$ ja $(m_2;\\,l_2)=({{m2}}\\,\\text{kg};\\,{{l2}}\\,\\text{m})$ kautta. Suoran kulmakerroin on $k=\\dfrac{l_2-l_1}{m_2-m_1}$.",
+    "keski": "Keskijäykän jousen pituus mitataan ripustetun massan funktiona, ja mittauspisteiden kautta piirretään suora. Suora kulkee pisteiden $(m_1;\\,l_1)=({{m1}}\\,\\text{kg};\\,{{l1}}\\,\\text{m})$ ja $(m_2;\\,l_2)=({{m2}}\\,\\text{kg};\\,{{l2}}\\,\\text{m})$ kautta. Suoran kulmakerroin on $k=\\dfrac{l_2-l_1}{m_2-m_1}$.",
+    "jaykka": "Jäykän jousen pituus mitataan ripustetun massan funktiona, ja mittauspisteiden kautta piirretään suora. Suora kulkee pisteiden $(m_1;\\,l_1)=({{m1}}\\,\\text{kg};\\,{{l1}}\\,\\text{m})$ ja $(m_2;\\,l_2)=({{m2}}\\,\\text{kg};\\,{{l2}}\\,\\text{m})$ kautta. Suoran kulmakerroin on $k=\\dfrac{l_2-l_1}{m_2-m_1}$."
+   },
+   "kysymys": "Laske suoran kulmakerroin yksikössä $\\text{m/kg}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m_1={{m1}}\\,\\text{kg}$, $l_1={{l1}}\\,\\text{m}$, $m_2={{m2}}\\,\\text{kg}$, $l_2={{l2}}\\,\\text{m}$. Kysytty: suoran kulmakerroin $k$ yksikössä $\\text{m/kg}$.",
+    "**Periaate.** Kulmakerroin kertoo, kuinka jyrkästi suora nousee. Se on pystysuuntainen muutos jaettuna vaakasuuntaisella muutoksella kahden suoran pisteen välillä. Molemmista pisteistä lasketaan erotus.",
+    "**Kaava.** $k=\\dfrac{l_2-l_1}{m_2-m_1}$",
+    "**Muunnokset.** Ei tarvita: arvot ovat jo yksiköissä $\\text{m}$ ja $\\text{kg}$.",
+    "**Laskeminen.** $k=\\dfrac{ {{l2}}\\,\\text{m}-{{l1}}\\,\\text{m} }{ {{m2}}\\,\\text{kg}-{{m1}}\\,\\text{kg} }$",
+    "**Vastaus.** $k={{a}}\\,\\text{m/kg}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Suora nousee, joten kulmakertoimen pitää olla positiivinen, ja ${{a}}\\,\\text{m/kg}$ kertaa $m_2-m_1$ antaa suunnilleen erotuksen $l_2-l_1$."
+   ]
+  },
+  "lampotila": {
+   "tilanne": {
+    "kattila": "Kattilassa lämpenevän veden lämpötila mitataan ajan funktiona, ja mittauspisteiden kautta piirretään suora. Suora kulkee pisteiden $(t_1;\\,T_1)=({{t1}}\\,\\text{min};\\,{{tl1}}\\,\\text{K})$ ja $(t_2;\\,T_2)=({{t2}}\\,\\text{min};\\,{{tl2}}\\,\\text{K})$ kautta. Suoran kulmakerroin on $k=\\dfrac{T_2-T_1}{t_2-t_1}$.",
+    "neste": "Kuumennettavan nesteen lämpötila mitataan ajan funktiona, ja mittauspisteiden kautta piirretään suora. Suora kulkee pisteiden $(t_1;\\,T_1)=({{t1}}\\,\\text{min};\\,{{tl1}}\\,\\text{K})$ ja $(t_2;\\,T_2)=({{t2}}\\,\\text{min};\\,{{tl2}}\\,\\text{K})$ kautta. Suoran kulmakerroin on $k=\\dfrac{T_2-T_1}{t_2-t_1}$.",
+    "oljy": "Levyllä lämpenevän öljyn lämpötila mitataan ajan funktiona, ja mittauspisteiden kautta piirretään suora. Suora kulkee pisteiden $(t_1;\\,T_1)=({{t1}}\\,\\text{min};\\,{{tl1}}\\,\\text{K})$ ja $(t_2;\\,T_2)=({{t2}}\\,\\text{min};\\,{{tl2}}\\,\\text{K})$ kautta. Suoran kulmakerroin on $k=\\dfrac{T_2-T_1}{t_2-t_1}$."
+   },
+   "kysymys": "Laske suoran kulmakerroin yksikössä $\\text{K/min}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $t_1={{t1}}\\,\\text{min}$, $T_1={{tl1}}\\,\\text{K}$, $t_2={{t2}}\\,\\text{min}$, $T_2={{tl2}}\\,\\text{K}$. Kysytty: suoran kulmakerroin $k$ yksikössä $\\text{K/min}$.",
+    "**Periaate.** Kulmakerroin kertoo, kuinka jyrkästi suora nousee. Se on pystysuuntainen muutos jaettuna vaakasuuntaisella muutoksella kahden suoran pisteen välillä. Molemmista pisteistä lasketaan erotus.",
+    "**Kaava.** $k=\\dfrac{T_2-T_1}{t_2-t_1}$",
+    "**Muunnokset.** Ei tarvita: arvot ovat jo yksiköissä $\\text{K}$ ja $\\text{min}$.",
+    "**Laskeminen.** $k=\\dfrac{ {{tl2}}\\,\\text{K}-{{tl1}}\\,\\text{K} }{ {{t2}}\\,\\text{min}-{{t1}}\\,\\text{min} }$",
+    "**Vastaus.** $k={{a}}\\,\\text{K/min}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Suora nousee, joten kulmakertoimen pitää olla positiivinen, ja ${{a}}\\,\\text{K/min}$ kertaa $t_2-t_1$ antaa suunnilleen erotuksen $T_2-T_1$."
+   ]
+  }
+ },
+ "virheet": {
+  "nopeus-kaanteinen": "Tulos on kulmakerroin väärin päin. Kulmakerroin on suureen $s$ muutos jaettuna suureen $t$ muutoksella, ei toisin päin.",
+  "nopeus-origo": "Jaoit vain toisen pisteen arvot keskenään, jolloin saat origon kautta kulkevan suoran kulmakertoimen. Tämä suora ei kulje origon kautta, joten laske kummankin pisteen erotukset.",
+  "nopeus-vain-x2": "Jakajassa on vain $t_2$. Jakajaan tulee erotus $t_2-t_1$, kuten osoittajassa on erotus.",
+  "jousi-kaanteinen": "Tulos on kulmakerroin väärin päin. Kulmakerroin on suureen $l$ muutos jaettuna suureen $m$ muutoksella, ei toisin päin.",
+  "jousi-origo": "Jaoit vain toisen pisteen arvot keskenään, jolloin saat origon kautta kulkevan suoran kulmakertoimen. Tämä suora ei kulje origon kautta, joten laske kummankin pisteen erotukset.",
+  "jousi-vain-x2": "Jakajassa on vain $m_2$. Jakajaan tulee erotus $m_2-m_1$, kuten osoittajassa on erotus.",
+  "lampotila-kaanteinen": "Tulos on kulmakerroin väärin päin. Kulmakerroin on suureen $T$ muutos jaettuna suureen $t$ muutoksella, ei toisin päin.",
+  "lampotila-origo": "Jaoit vain toisen pisteen arvot keskenään, jolloin saat origon kautta kulkevan suoran kulmakertoimen. Tämä suora ei kulje origon kautta, joten laske kummankin pisteen erotukset.",
+  "lampotila-vain-x2": "Jakajassa on vain $t_2$. Jakajaan tulee erotus $t_2-t_1$, kuten osoittajassa on erotus."
+ }
+}
