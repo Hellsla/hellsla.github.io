@@ -876,7 +876,14 @@ with sync_playwright() as pw:
     check(box and box2 and box["x"] >= 0 and box2["x"] + box2["width"] <= 360 and box["height"] >= 40 and box2["height"] >= 40,
           f"undo (360 px): both buttons are inside the screen ({box}, {box2})")
     check(page.evaluate("document.documentElement.scrollWidth <= window.innerWidth"), "undo (360 px): no sideways scrolling")
-    page.click("#penBtn"); stroke(page, 60, 40, 300); i1 = page.evaluate(INK); stroke(page, 140, 40, 300)
+    page.click("#penBtn")
+    # in pen mode on a phone the text bar and the pen bar take most of the screen: the drawing area must still be at least 100 px high and
+    # lie inside the screen, and the strokes are drawn inside it (a stroke below its bottom edge draws nothing)
+    cb = page.locator("#drawCanvas").bounding_box(); area = page.evaluate("(() => { const r = document.getElementById('noteBody').getBoundingClientRect(); return Math.min(r.bottom, innerHeight) - Math.max(r.top, 0); })()")
+    check(area >= 100, f"undo (360 px): the drawing area in pen mode is at least 100 px high ({area:.0f} px)")
+    y1, y2 = 30, min(area - 30, 90)
+    stroke(page, y1, 40, 300); i1 = page.evaluate(INK); stroke(page, y2, 40, 300)
+    check(page.evaluate(INK) > i1, "undo (360 px): the second stroke was drawn inside the drawing area")
     page.tap("#undoBtn"); check(page.evaluate(INK) == i1, "undo (touch, 360 px): a tap on Peruuta removes the last stroke")
     page.tap("#redoBtn"); check(page.evaluate(INK) > i1, "undo (touch, 360 px): a tap on Tee uudelleen brings it back")
     if SHOTS:
