@@ -1,0 +1,435 @@
+{
+ "v": 1,
+ "id": "fy9-r-hydrostaattinen-paine",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-kaasut"
+ ],
+ "taito": "hydrostaattinen-paine",
+ "siemen": 20261602,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "hp-kpa",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "rho": {
+     "yksikko": "kg/m^3",
+     "sn": 3
+    },
+    "h": {
+     "yksikko": "m",
+     "sn": 3
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "bensiini",
+     "alue": {
+      "rho": [
+       "720",
+       "750"
+      ],
+      "h": [
+       "0.200",
+       "0.600"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "oljy",
+     "alue": {
+      "rho": [
+       "800",
+       "900"
+      ],
+      "h": [
+       "1.50",
+       "4.00"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "kasvioljy",
+     "alue": {
+      "rho": [
+       "910",
+       "930"
+      ],
+      "h": [
+       "0.200",
+       "0.400"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "rho * g * h",
+    "yksikko": "kPa",
+    "sn": [
+     "rho",
+     "h"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus >= 1.00"
+   ],
+   "virheet": [
+    {
+     "id": "hp-kpa-ilman-g",
+     "kaava": "rho * h / 1000"
+    },
+    {
+     "id": "hp-kpa-pascaleina",
+     "kaava": "rho * g * h"
+    },
+    {
+     "id": "hp-kpa-jaettu-h",
+     "kaava": "rho * g / h / 1000"
+    }
+   ]
+  },
+  {
+   "id": "hp-vesi",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "rho": {
+     "yksikko": "g/cm^3",
+     "sn": 3
+    },
+    "h": {
+     "yksikko": "m",
+     "sn": 3
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "allas",
+     "alue": {
+      "rho": [
+       "1.00",
+       "1.00"
+      ],
+      "h": [
+       "1.10",
+       "4.00"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "meri",
+     "alue": {
+      "rho": [
+       "1.02",
+       "1.03"
+      ],
+      "h": [
+       "5.00",
+       "40.0"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "jarvi",
+     "alue": {
+      "rho": [
+       "1.00",
+       "1.00"
+      ],
+      "h": [
+       "10.0",
+       "60.0"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "rho * g * h",
+    "yksikko": "kPa",
+    "sn": [
+     "rho",
+     "h"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 1000"
+   ],
+   "virheet": [
+    {
+     "id": "hp-vesi-ei-tiheyden-muunnosta",
+     "kaava": "rho * g * h / 1000"
+    },
+    {
+     "id": "hp-vesi-pascaleina",
+     "kaava": "rho * g * h * 1000"
+    },
+    {
+     "id": "hp-vesi-ilman-g",
+     "kaava": "rho * h"
+    }
+   ]
+  },
+  {
+   "id": "hp-syvyys",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "p": {
+     "yksikko": "kPa",
+     "sn": 3
+    },
+    "rho": {
+     "yksikko": "g/cm^3",
+     "sn": 3
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "sukeltaja",
+     "alue": {
+      "p": [
+       "50.0",
+       "300"
+      ],
+      "rho": [
+       "1.00",
+       "1.00"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "torni",
+     "alue": {
+      "p": [
+       "150",
+       "500"
+      ],
+      "rho": [
+       "1.00",
+       "1.00"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "sukellusvene",
+     "alue": {
+      "p": [
+       "100",
+       "400"
+      ],
+      "rho": [
+       "1.02",
+       "1.03"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "p / (rho * g)",
+    "yksikko": "m",
+    "sn": [
+     "p",
+     "rho"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 1000"
+   ],
+   "virheet": [
+    {
+     "id": "hp-syvyys-ei-tiheyden-muunnosta",
+     "kaava": "p / (rho * g) * 1000"
+    },
+    {
+     "id": "hp-syvyys-ei-paineen-muunnosta",
+     "kaava": "p / (rho * g) / 1000"
+    },
+    {
+     "id": "hp-syvyys-ilman-g",
+     "kaava": "p / rho"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "hp-kpa",
+   "syote": {
+    "rho": "800",
+    "h": "2.00",
+    "g": "9.81"
+   },
+   "vastaus": "15.7"
+  },
+  {
+   "variantti": "hp-kpa",
+   "syote": {
+    "rho": "720",
+    "h": "0.200",
+    "g": "9.81"
+   },
+   "vastaus": "1.41"
+  },
+  {
+   "variantti": "hp-kpa",
+   "syote": {
+    "rho": "900",
+    "h": "4.00",
+    "g": "9.81"
+   },
+   "vastaus": "35.3"
+  },
+  {
+   "variantti": "hp-kpa",
+   "syote": {
+    "rho": "913",
+    "h": "0.250",
+    "g": "9.81"
+   },
+   "vastaus": "2.24"
+  },
+  {
+   "variantti": "hp-vesi",
+   "syote": {
+    "rho": "1.00",
+    "h": "2.00",
+    "g": "9.81"
+   },
+   "vastaus": "19.6"
+  },
+  {
+   "variantti": "hp-vesi",
+   "syote": {
+    "rho": "1.00",
+    "h": "1.10",
+    "g": "9.81"
+   },
+   "vastaus": "10.8"
+  },
+  {
+   "variantti": "hp-vesi",
+   "syote": {
+    "rho": "1.03",
+    "h": "40.0",
+    "g": "9.81"
+   },
+   "vastaus": "404"
+  },
+  {
+   "variantti": "hp-vesi",
+   "syote": {
+    "rho": "1.00",
+    "h": "12.5",
+    "g": "9.81"
+   },
+   "vastaus": "123"
+  },
+  {
+   "variantti": "hp-vesi",
+   "syote": {
+    "rho": "1.02",
+    "h": "5.00",
+    "g": "9.81"
+   },
+   "vastaus": "50.0"
+  },
+  {
+   "variantti": "hp-syvyys",
+   "syote": {
+    "p": "100",
+    "rho": "1.00",
+    "g": "9.81"
+   },
+   "vastaus": "10.2"
+  },
+  {
+   "variantti": "hp-syvyys",
+   "syote": {
+    "p": "50.0",
+    "rho": "1.00",
+    "g": "9.81"
+   },
+   "vastaus": "5.10"
+  },
+  {
+   "variantti": "hp-syvyys",
+   "syote": {
+    "p": "400",
+    "rho": "1.03",
+    "g": "9.81"
+   },
+   "vastaus": "39.6"
+  },
+  {
+   "variantti": "hp-syvyys",
+   "syote": {
+    "p": "250",
+    "rho": "1.00",
+    "g": "9.81"
+   },
+   "vastaus": "25.5"
+  },
+  {
+   "variantti": "hp-syvyys",
+   "syote": {
+    "p": "187",
+    "rho": "1.00",
+    "g": "9.81"
+   },
+   "vastaus": "19.1"
+  }
+ ]
+}

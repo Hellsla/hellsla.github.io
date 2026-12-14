@@ -1,0 +1,482 @@
+{
+ "v": 1,
+ "id": "fy9-r-painovoima",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-voimat"
+ ],
+ "taito": "painovoima",
+ "siemen": 20261401,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "g-kg",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "m": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kirja",
+     "alue": {
+      "m": [
+       "0.300",
+       "2.00"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "reppu",
+     "alue": {
+      "m": [
+       "3.00",
+       "12.0"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "pyora",
+     "alue": {
+      "m": [
+       "8.00",
+       "20.0"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "m * g",
+    "yksikko": "N",
+    "sn": "m",
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 1000"
+   ],
+   "virheet": [
+    {
+     "id": "g-kg-ilman-g",
+     "kaava": "m"
+    },
+    {
+     "id": "g-kg-jaettu",
+     "kaava": "m / g"
+    }
+   ]
+  },
+  {
+   "id": "g-g",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "m": {
+     "yksikko": "g",
+     "sn": 3
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "omena",
+     "alue": {
+      "m": [
+       "100",
+       "250"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "puhelin",
+     "alue": {
+      "m": [
+       "120",
+       "250"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "kirja",
+     "alue": {
+      "m": [
+       "200",
+       "900"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "m * g",
+    "yksikko": "N",
+    "sn": "m",
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "g-g-ei-muunnosta",
+     "kaava": "m * g"
+    },
+    {
+     "id": "g-g-ilman-g",
+     "kaava": "m / 1000"
+    },
+    {
+     "id": "g-g-jaettu",
+     "kaava": "m / g / 1000"
+    }
+   ]
+  },
+  {
+   "id": "g-kn",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "m": {
+     "yksikko": "t",
+     "sn": 3
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "henkiloauto",
+     "alue": {
+      "m": [
+       "0.800",
+       "2.50"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "linja",
+     "alue": {
+      "m": [
+       "10.0",
+       "18.0"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "kuorma",
+     "alue": {
+      "m": [
+       "15.0",
+       "40.0"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "m * g",
+    "yksikko": "kN",
+    "sn": "m",
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "g-kn-ei-kn",
+     "kaava": "m * g * 1000"
+    },
+    {
+     "id": "g-kn-t-kg",
+     "kaava": "m * g / 1000"
+    },
+    {
+     "id": "g-kn-ilman-g",
+     "kaava": "m"
+    }
+   ]
+  },
+  {
+   "id": "g-massa",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "G": {
+     "yksikko": "N",
+     "sn": 3
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kassi",
+     "alue": {
+      "G": [
+       "20.0",
+       "120"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "ihminen",
+     "alue": {
+      "G": [
+       "400",
+       "900"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "kirja",
+     "alue": {
+      "G": [
+       "3.00",
+       "20.0"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "G / g",
+    "yksikko": "kg",
+    "sn": "G",
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "g-massa-kerrottu",
+     "kaava": "G * g"
+    },
+    {
+     "id": "g-massa-ilman-g",
+     "kaava": "G"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "g-kg",
+   "syote": {
+    "m": "2.00",
+    "g": "9.81"
+   },
+   "vastaus": "19.6"
+  },
+  {
+   "variantti": "g-kg",
+   "syote": {
+    "m": "0.300",
+    "g": "9.81"
+   },
+   "vastaus": "2.94"
+  },
+  {
+   "variantti": "g-kg",
+   "syote": {
+    "m": "20.0",
+    "g": "9.81"
+   },
+   "vastaus": "196"
+  },
+  {
+   "variantti": "g-kg",
+   "syote": {
+    "m": "0.510",
+    "g": "9.81"
+   },
+   "vastaus": "5.00"
+  },
+  {
+   "variantti": "g-kg",
+   "syote": {
+    "m": "7.50",
+    "g": "9.81"
+   },
+   "vastaus": "73.6"
+  },
+  {
+   "variantti": "g-g",
+   "syote": {
+    "m": "100",
+    "g": "9.81"
+   },
+   "vastaus": "0.981"
+  },
+  {
+   "variantti": "g-g",
+   "syote": {
+    "m": "900",
+    "g": "9.81"
+   },
+   "vastaus": "8.83"
+  },
+  {
+   "variantti": "g-g",
+   "syote": {
+    "m": "250",
+    "g": "9.81"
+   },
+   "vastaus": "2.45"
+  },
+  {
+   "variantti": "g-g",
+   "syote": {
+    "m": "330",
+    "g": "9.81"
+   },
+   "vastaus": "3.24"
+  },
+  {
+   "variantti": "g-g",
+   "syote": {
+    "m": "770",
+    "g": "9.81"
+   },
+   "vastaus": "7.55"
+  },
+  {
+   "variantti": "g-kn",
+   "syote": {
+    "m": "1.20",
+    "g": "9.81"
+   },
+   "vastaus": "11.8"
+  },
+  {
+   "variantti": "g-kn",
+   "syote": {
+    "m": "0.800",
+    "g": "9.81"
+   },
+   "vastaus": "7.85"
+  },
+  {
+   "variantti": "g-kn",
+   "syote": {
+    "m": "40.0",
+    "g": "9.81"
+   },
+   "vastaus": "392"
+  },
+  {
+   "variantti": "g-kn",
+   "syote": {
+    "m": "10.0",
+    "g": "9.81"
+   },
+   "vastaus": "98.1"
+  },
+  {
+   "variantti": "g-kn",
+   "syote": {
+    "m": "1.55",
+    "g": "9.81"
+   },
+   "vastaus": "15.2"
+  },
+  {
+   "variantti": "g-massa",
+   "syote": {
+    "G": "686",
+    "g": "9.81"
+   },
+   "vastaus": "69.9"
+  },
+  {
+   "variantti": "g-massa",
+   "syote": {
+    "G": "400",
+    "g": "9.81"
+   },
+   "vastaus": "40.8"
+  },
+  {
+   "variantti": "g-massa",
+   "syote": {
+    "G": "900",
+    "g": "9.81"
+   },
+   "vastaus": "91.7"
+  },
+  {
+   "variantti": "g-massa",
+   "syote": {
+    "G": "3.00",
+    "g": "9.81"
+   },
+   "vastaus": "0.306"
+  },
+  {
+   "variantti": "g-massa",
+   "syote": {
+    "G": "49.0",
+    "g": "9.81"
+   },
+   "vastaus": "4.99"
+  },
+  {
+   "variantti": "g-massa",
+   "syote": {
+    "G": "49.5",
+    "g": "9.81"
+   },
+   "vastaus": "5.05"
+  }
+ ]
+}

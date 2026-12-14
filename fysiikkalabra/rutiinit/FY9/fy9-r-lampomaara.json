@@ -1,0 +1,537 @@
+{
+ "v": 1,
+ "id": "fy9-r-lampomaara",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-lampo"
+ ],
+ "taito": "lampomaara",
+ "siemen": 20261501,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "lampomaara-kj",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "c": {
+     "yksikko": "J/kg/K",
+     "sn": 3
+    },
+    "m": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "dT": {
+     "yksikko": "K",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kupari",
+     "alue": {
+      "c": [
+       "385",
+       "385"
+      ],
+      "m": [
+       "0.500",
+       "5.00"
+      ],
+      "dT": [
+       "10.0",
+       "80.0"
+      ]
+     }
+    },
+    {
+     "id": "alumiini",
+     "alue": {
+      "c": [
+       "897",
+       "897"
+      ],
+      "m": [
+       "0.500",
+       "5.00"
+      ],
+      "dT": [
+       "10.0",
+       "80.0"
+      ]
+     }
+    },
+    {
+     "id": "rauta",
+     "alue": {
+      "c": [
+       "449",
+       "449"
+      ],
+      "m": [
+       "1.00",
+       "5.00"
+      ],
+      "dT": [
+       "20.0",
+       "80.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "c * m * dT",
+    "yksikko": "kJ",
+    "sn": [
+     "c",
+     "m",
+     "dT"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 1000"
+   ],
+   "virheet": [
+    {
+     "id": "lampomaara-kj-ei-kilo",
+     "kaava": "c * m * dT"
+    },
+    {
+     "id": "lampomaara-kj-kerroin-vaarin",
+     "kaava": "c * m * dT * 1000"
+    }
+   ]
+  },
+  {
+   "id": "lampomaara-vesi-g",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "c": {
+     "yksikko": "kJ/kg/K",
+     "sn": 3
+    },
+    "m": {
+     "yksikko": "g",
+     "sn": 3
+    },
+    "dT": {
+     "yksikko": "K",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "tee",
+     "alue": {
+      "c": [
+       "4.19",
+       "4.19"
+      ],
+      "m": [
+       "150",
+       "400"
+      ],
+      "dT": [
+       "50.0",
+       "80.0"
+      ]
+     }
+    },
+    {
+     "id": "kylpy",
+     "alue": {
+      "c": [
+       "4.19",
+       "4.19"
+      ],
+      "m": [
+       "100",
+       "500"
+      ],
+      "dT": [
+       "10.0",
+       "40.0"
+      ]
+     }
+    },
+    {
+     "id": "keitto",
+     "alue": {
+      "c": [
+       "4.19",
+       "4.19"
+      ],
+      "m": [
+       "250",
+       "900"
+      ],
+      "dT": [
+       "60.0",
+       "90.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "c * m * dT",
+    "yksikko": "kJ",
+    "sn": [
+     "c",
+     "m",
+     "dT"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 1000"
+   ],
+   "virheet": [
+    {
+     "id": "lampomaara-vesi-g-ei-kilo",
+     "kaava": "c * m * dT"
+    },
+    {
+     "id": "lampomaara-vesi-g-kerroin-vaarin",
+     "kaava": "c * m * dT * 1000"
+    }
+   ]
+  },
+  {
+   "id": "lampomaara-dt",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "Q": {
+     "yksikko": "kJ",
+     "sn": 3
+    },
+    "c": {
+     "yksikko": "J/kg/K",
+     "sn": 3
+    },
+    "m": {
+     "yksikko": "kg",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kupari",
+     "alue": {
+      "Q": [
+       "10.0",
+       "60.0"
+      ],
+      "c": [
+       "385",
+       "385"
+      ],
+      "m": [
+       "0.500",
+       "2.00"
+      ]
+     }
+    },
+    {
+     "id": "alumiini",
+     "alue": {
+      "Q": [
+       "10.0",
+       "100"
+      ],
+      "c": [
+       "897",
+       "897"
+      ],
+      "m": [
+       "0.500",
+       "3.00"
+      ]
+     }
+    },
+    {
+     "id": "rauta",
+     "alue": {
+      "Q": [
+       "10.0",
+       "100"
+      ],
+      "c": [
+       "449",
+       "449"
+      ],
+      "m": [
+       "0.500",
+       "3.00"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "Q / (c * m)",
+    "yksikko": "K",
+    "sn": [
+     "Q",
+     "c",
+     "m"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus >= 2.00",
+    "vastaus <= 150"
+   ],
+   "virheet": [
+    {
+     "id": "lampomaara-dt-ei-kilo",
+     "kaava": "Q / (c * m)"
+    }
+   ]
+  },
+  {
+   "id": "lampomaara-m",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "Q": {
+     "yksikko": "kJ",
+     "sn": 3
+    },
+    "c": {
+     "yksikko": "kJ/kg/K",
+     "sn": 3
+    },
+    "dT": {
+     "yksikko": "K",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kahvi",
+     "alue": {
+      "Q": [
+       "30.0",
+       "100"
+      ],
+      "c": [
+       "4.19",
+       "4.19"
+      ],
+      "dT": [
+       "40.0",
+       "60.0"
+      ]
+     }
+    },
+    {
+     "id": "kattila",
+     "alue": {
+      "Q": [
+       "100",
+       "250"
+      ],
+      "c": [
+       "4.19",
+       "4.19"
+      ],
+      "dT": [
+       "50.0",
+       "80.0"
+      ]
+     }
+    },
+    {
+     "id": "pesu",
+     "alue": {
+      "Q": [
+       "30.0",
+       "150"
+      ],
+      "c": [
+       "4.19",
+       "4.19"
+      ],
+      "dT": [
+       "20.0",
+       "40.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "Q / (c * dT)",
+    "yksikko": "g",
+    "sn": [
+     "Q",
+     "c",
+     "dT"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus >= 10.0",
+    "vastaus < 1000"
+   ],
+   "virheet": [
+    {
+     "id": "lampomaara-m-ei-grammoja",
+     "kaava": "Q / (c * dT)"
+    },
+    {
+     "id": "lampomaara-m-kaanteinen",
+     "kaava": "c * dT / Q * 1000"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "lampomaara-kj",
+   "syote": {
+    "c": "385",
+    "m": "2.00",
+    "dT": "50.0"
+   },
+   "vastaus": "38.5"
+  },
+  {
+   "variantti": "lampomaara-kj",
+   "syote": {
+    "c": "385",
+    "m": "0.510",
+    "dT": "10.0"
+   },
+   "vastaus": "1.96"
+  },
+  {
+   "variantti": "lampomaara-kj",
+   "syote": {
+    "c": "897",
+    "m": "5.00",
+    "dT": "80.0"
+   },
+   "vastaus": "359"
+  },
+  {
+   "variantti": "lampomaara-kj",
+   "syote": {
+    "c": "449",
+    "m": "1.50",
+    "dT": "30.0"
+   },
+   "vastaus": "20.2"
+  },
+  {
+   "variantti": "lampomaara-vesi-g",
+   "syote": {
+    "c": "4.19",
+    "m": "200",
+    "dT": "60.0"
+   },
+   "vastaus": "50.3"
+  },
+  {
+   "variantti": "lampomaara-vesi-g",
+   "syote": {
+    "c": "4.19",
+    "m": "110",
+    "dT": "10.0"
+   },
+   "vastaus": "4.61"
+  },
+  {
+   "variantti": "lampomaara-vesi-g",
+   "syote": {
+    "c": "4.19",
+    "m": "500",
+    "dT": "40.0"
+   },
+   "vastaus": "83.8"
+  },
+  {
+   "variantti": "lampomaara-vesi-g",
+   "syote": {
+    "c": "4.19",
+    "m": "330",
+    "dT": "45.0"
+   },
+   "vastaus": "62.2"
+  },
+  {
+   "variantti": "lampomaara-dt",
+   "syote": {
+    "Q": "20.0",
+    "c": "897",
+    "m": "1.00"
+   },
+   "vastaus": "22.3"
+  },
+  {
+   "variantti": "lampomaara-dt",
+   "syote": {
+    "Q": "10.0",
+    "c": "897",
+    "m": "3.00"
+   },
+   "vastaus": "3.72"
+  },
+  {
+   "variantti": "lampomaara-dt",
+   "syote": {
+    "Q": "50.0",
+    "c": "385",
+    "m": "1.00"
+   },
+   "vastaus": "130"
+  },
+  {
+   "variantti": "lampomaara-dt",
+   "syote": {
+    "Q": "33.0",
+    "c": "449",
+    "m": "1.20"
+   },
+   "vastaus": "61.2"
+  },
+  {
+   "variantti": "lampomaara-m",
+   "syote": {
+    "Q": "100",
+    "c": "4.19",
+    "dT": "50.0"
+   },
+   "vastaus": "477"
+  },
+  {
+   "variantti": "lampomaara-m",
+   "syote": {
+    "Q": "30.0",
+    "c": "4.19",
+    "dT": "60.0"
+   },
+   "vastaus": "119"
+  },
+  {
+   "variantti": "lampomaara-m",
+   "syote": {
+    "Q": "200",
+    "c": "4.19",
+    "dT": "50.0"
+   },
+   "vastaus": "955"
+  },
+  {
+   "variantti": "lampomaara-m",
+   "syote": {
+    "Q": "75.0",
+    "c": "4.19",
+    "dT": "40.0"
+   },
+   "vastaus": "447"
+  }
+ ]
+}

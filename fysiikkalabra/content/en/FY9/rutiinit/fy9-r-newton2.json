@@ -1,0 +1,85 @@
+{
+ "v": 1,
+ "nimi": "Newton's second law",
+ "variantit": {
+  "n2-f": {
+   "tilanne": {
+    "karry": "A shopping trolley has a mass of ${{m}}\\,\\text{kg}$ and accelerates on a level floor at ${{ak}}\\,\\text{m/s}^{2}$.",
+    "pyora": "A cyclist and bicycle have a total mass of ${{m}}\\,\\text{kg}$ and set off with an acceleration of ${{ak}}\\,\\text{m/s}^{2}$.",
+    "juoksija": "A sprinter has a mass of ${{m}}\\,\\text{kg}$ and accelerates at the start at ${{ak}}\\,\\text{m/s}^{2}$."
+   },
+   "kysymys": "Calculate the net force in $\\text{N}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{kg}$, $a={{ak}}\\,\\text{m/s}^{2}$. Asked: the net force $\\Sigma F$ in $\\text{N}$.",
+    "**Principle.** By Newton's second law the net force on an object is the product of its mass and acceleration. The net force is the sum of all the forces acting on the object.",
+    "**Formula.** $\\Sigma F=ma$",
+    "**Conversions.** Not needed: the mass is in kilograms and the acceleration in $\\text{m/s}^{2}$.",
+    "**Substitution.** $\\Sigma F={{m}}\\,\\text{kg}\\cdot{{ak}}\\,\\text{m/s}^{2}$",
+    "**Answer.** $\\Sigma F={{a}}\\,\\text{N}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $\\dfrac{\\Sigma F}{m}=\\dfrac{ {{a}}\\,\\text{N} }{ {{m}}\\,\\text{kg} }\\approx{{ak}}\\,\\text{m/s}^{2}$. The net force is smaller than the weight of the same mass, because the acceleration is smaller than $g$."
+   ]
+  },
+  "n2-a": {
+   "tilanne": {
+    "karry": "A shopping trolley has a mass of ${{m}}\\,\\text{kg}$ and the net force on it is ${{fk}}\\,\\text{N}$ in the direction of motion.",
+    "pyora": "A cyclist and bicycle have a total mass of ${{m}}\\,\\text{kg}$ and the net force on them is ${{fk}}\\,\\text{N}$ in the direction of motion.",
+    "kelkka": "A child and a sledge have a total mass of ${{m}}\\,\\text{kg}$ and the net force on them is ${{fk}}\\,\\text{N}$ in the direction of motion."
+   },
+   "kysymys": "Calculate the acceleration in $\\text{m/s}^{2}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\Sigma F={{fk}}\\,\\text{N}$, $m={{m}}\\,\\text{kg}$. Asked: the acceleration $a$ in $\\text{m/s}^{2}$.",
+    "**Principle.** By Newton's second law the acceleration is the net force divided by the mass: the greater the net force, the greater the acceleration, and the greater the mass, the smaller the acceleration.",
+    "**Formula.** $\\Sigma F=ma\\ \\Rightarrow\\ a=\\dfrac{\\Sigma F}{m}$",
+    "**Conversions.** Not needed: the force is in newtons and the mass in kilograms.",
+    "**Substitution.** $a=\\dfrac{ {{fk}}\\,\\text{N} }{ {{m}}\\,\\text{kg} }$",
+    "**Answer.** $a={{a}}\\,\\text{m/s}^{2}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $ma={{m}}\\,\\text{kg}\\cdot{{a}}\\,\\text{m/s}^{2}\\approx{{fk}}\\,\\text{N}$, which is the given net force. The acceleration is smaller than $g$."
+   ]
+  },
+  "n2-m": {
+   "tilanne": {
+    "karry": "The net force on a shopping trolley is ${{fk}}\\,\\text{N}$ and the trolley accelerates at ${{ak}}\\,\\text{m/s}^{2}$.",
+    "pyora": "The net force on a cyclist and bicycle is ${{fk}}\\,\\text{N}$ and they accelerate at ${{ak}}\\,\\text{m/s}^{2}$.",
+    "kelkka": "The net force on a child and a sledge is ${{fk}}\\,\\text{N}$ and they accelerate at ${{ak}}\\,\\text{m/s}^{2}$."
+   },
+   "kysymys": "Calculate the mass of the object in $\\text{kg}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\Sigma F={{fk}}\\,\\text{N}$, $a={{ak}}\\,\\text{m/s}^{2}$. Asked: the mass $m$ in $\\text{kg}$.",
+    "**Principle.** By Newton's second law $\\Sigma F=ma$. When the net force and the acceleration are known, the mass is found by dividing the net force by the acceleration.",
+    "**Formula.** $\\Sigma F=ma\\ \\Rightarrow\\ m=\\dfrac{\\Sigma F}{a}$",
+    "**Conversions.** Not needed: the force is in newtons and the acceleration in $\\text{m/s}^{2}$.",
+    "**Substitution.** $m=\\dfrac{ {{fk}}\\,\\text{N} }{ {{ak}}\\,\\text{m/s}^{2} }$",
+    "**Answer.** $m={{a}}\\,\\text{kg}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $ma={{a}}\\,\\text{kg}\\cdot{{ak}}\\,\\text{m/s}^{2}\\approx{{fk}}\\,\\text{N}$, which is the given net force."
+   ]
+  },
+  "n2-kn": {
+   "tilanne": {
+    "auto": "A car has a mass of ${{m}}\\,\\text{t}$ and accelerates at ${{ak}}\\,\\text{m/s}^{2}$.",
+    "kuorma": "A loaded lorry has a mass of ${{m}}\\,\\text{t}$ and accelerates at ${{ak}}\\,\\text{m/s}^{2}$.",
+    "juna": "A train has a mass of ${{m}}\\,\\text{t}$ and accelerates at ${{ak}}\\,\\text{m/s}^{2}$."
+   },
+   "kysymys": "Calculate the net force in $\\text{kN}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{t}$, $a={{ak}}\\,\\text{m/s}^{2}$. Asked: the net force $\\Sigma F$ in $\\text{kN}$.",
+    "**Principle.** By Newton's second law the net force on an object is the product of its mass and acceleration. The net force is the sum of all the forces acting on the object.",
+    "**Formula.** $\\Sigma F=ma$",
+    "**Conversions.** The mass is in tonnes and the result is wanted in kilonewtons: $1\\,\\text{t}=1000\\,\\text{kg}$ and $1\\,\\text{kN}=1000\\,\\text{N}$.",
+    "**Substitution.** $\\Sigma F={{m}}\\cdot1000\\,\\text{kg}\\cdot{{ak}}\\,\\text{m/s}^{2}\\cdot\\dfrac{1\\,\\text{kN}}{1000\\,\\text{N}}$",
+    "**Answer.** $\\Sigma F={{a}}\\,\\text{kN}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $\\dfrac{ {{a}}\\cdot1000\\,\\text{N} }{ {{m}}\\cdot1000\\,\\text{kg} }\\approx{{ak}}\\,\\text{m/s}^{2}$. The net force is smaller than the weight of the same object, because the acceleration is smaller than $g$."
+   ]
+  }
+ },
+ "virheet": {
+  "n2-f-summa": "The sum of the mass and the acceleration is not a force. Newton's second law is $\\Sigma F=ma$: multiply the mass by the acceleration.",
+  "n2-f-jaettu": "The mass is not divided by the acceleration. The net force is the product of the mass and the acceleration: $\\Sigma F=ma$.",
+  "n2-f-kaanteinen": "The acceleration is not divided by the mass when a force is wanted. The net force is the product of the mass and the acceleration: $\\Sigma F=ma$.",
+  "n2-a-kerrottu": "The force is not multiplied by the mass. The acceleration is found by dividing the net force by the mass: $a=\\Sigma F/m$.",
+  "n2-a-kaanteinen": "The division is the wrong way round. The acceleration is the net force divided by the mass, not the mass divided by the force: $a=\\Sigma F/m$.",
+  "n2-m-kerrottu": "The force is not multiplied by the acceleration. The mass is found by dividing the net force by the acceleration: $m=\\Sigma F/a$.",
+  "n2-m-kaanteinen": "The division is the wrong way round. The mass is the net force divided by the acceleration, not the acceleration divided by the force: $m=\\Sigma F/a$.",
+  "n2-kn-ei-kn": "The result is in newtons. To get kilonewtons, divide by a thousand: $1\\,\\text{kN}=1000\\,\\text{N}$.",
+  "n2-kn-t-kg": "A tonne is $1000\\,\\text{kg}$, not $1\\,\\text{kg}$. Convert the mass to kilograms before calculating: $1\\,\\text{t}=1000\\,\\text{kg}$."
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "v": 1,
+ "nimi": "Tilanyhtälö vakioainemäärälle",
+ "variantit": {
+  "kl-isobaari-v": {
+   "tilanne": {
+    "ilmapallo": "Ilmapallo tuodaan kylmästä lämpimään. Sen tilavuus on aluksi $ {{va}}\\,\\text{L}$ ja lämpötila $ {{ta}}\\,\\text{K}$. Lämpimässä ilman lämpötila on $ {{tb}}\\,\\text{K}$. Paine pysyy vakiona ja ilmamäärä ennallaan.",
+    "manta": "Sylinterissä on kaasua, jonka tilavuus on $ {{va}}\\,\\text{L}$ ja lämpötila $ {{ta}}\\,\\text{K}$. Kaasua lämmitetään männän liikkuessa vapaasti, kunnes lämpötila on $ {{tb}}\\,\\text{K}$. Paine pysyy vakiona.",
+    "astia": "Joustavan kannen sulkemassa astiassa on ilmaa, jonka tilavuus on $ {{va}}\\,\\text{L}$ ja lämpötila $ {{ta}}\\,\\text{K}$. Astia lämmitetään lämpötilaan $ {{tb}}\\,\\text{K}$ kannen liikkuessa vapaasti. Paine pysyy vakiona."
+   },
+   "kysymys": "Laske kaasun tilavuus lämmityksen jälkeen yksikössä $\\text{L}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $V_1={{va}}\\,\\text{L}$, $T_1={{ta}}\\,\\text{K}$, $T_2={{tb}}\\,\\text{K}$. Kysytty: tilavuus $V_2$ yksikössä $\\text{L}$.",
+    "**Periaate.** Suljetun kaasumäärän suure $\\dfrac{pV}{T}$ pysyy vakiona. Kun paine pysyy vakiona, $\\dfrac{V}{T}$ on vakio.",
+    "**Kaava.** $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$; kun $p_1=p_2$, saadaan $\\dfrac{V_1}{T_1}=\\dfrac{V_2}{T_2}$, josta $V_2=V_1\\dfrac{T_2}{T_1}$.",
+    "**Muunnokset.** Ei tarvita: lämpötilat ovat jo kelvineinä, ja suhteessa samat yksiköt supistuvat.",
+    "**Sijoitus.** $V_2={{va}}\\,\\text{L}\\cdot\\dfrac{ {{tb}}\\,\\text{K} }{ {{ta}}\\,\\text{K} }$",
+    "**Vastaus.** $V_2={{a}}\\,\\text{L}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $\\dfrac{V_2}{T_2}=\\dfrac{ {{a}}\\,\\text{L} }{ {{tb}}\\,\\text{K} }\\approx\\dfrac{ {{va}}\\,\\text{L} }{ {{ta}}\\,\\text{K} }$. Lämpötila nousi, joten tilavuuden pitää kasvaa: $V_2>V_1$."
+   ]
+  },
+  "kl-isobaari-t": {
+   "tilanne": {
+    "ilmapallo": "Ilmapallon tilavuus on aluksi $ {{va}}\\,\\text{L}$ ja lämpötila $ {{ta}}\\,\\text{K}$. Pallo lämpenee, ja sen tilavuus kasvaa arvoon $ {{vb}}\\,\\text{L}$. Paine pysyy vakiona ja ilmamäärä ennallaan.",
+    "manta": "Sylinterissä on kaasua, jonka tilavuus on $ {{va}}\\,\\text{L}$ ja lämpötila $ {{ta}}\\,\\text{K}$. Kaasua lämmitetään männän liikkuessa vapaasti, kunnes tilavuus on $ {{vb}}\\,\\text{L}$. Paine pysyy vakiona.",
+    "sylinteri": "Kaasun tilavuus on $ {{va}}\\,\\text{L}$ ja lämpötila $ {{ta}}\\,\\text{K}$. Kaasu lämpenee vakiopaineessa ja laajenee tilavuuteen $ {{vb}}\\,\\text{L}$."
+   },
+   "kysymys": "Laske kaasun lämpötila lämmityksen jälkeen yksikössä $\\text{K}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $V_1={{va}}\\,\\text{L}$, $V_2={{vb}}\\,\\text{L}$, $T_1={{ta}}\\,\\text{K}$. Kysytty: lämpötila $T_2$ yksikössä $\\text{K}$.",
+    "**Periaate.** Suljetun kaasumäärän suure $\\dfrac{pV}{T}$ pysyy vakiona. Kun paine pysyy vakiona, $\\dfrac{V}{T}$ on vakio.",
+    "**Kaava.** $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$; kun $p_1=p_2$, saadaan $\\dfrac{V_1}{T_1}=\\dfrac{V_2}{T_2}$, josta $T_2=T_1\\dfrac{V_2}{V_1}$.",
+    "**Muunnokset.** Ei tarvita: lämpötilat ovat jo kelvineinä, ja suhteessa samat yksiköt supistuvat.",
+    "**Sijoitus.** $T_2={{ta}}\\,\\text{K}\\cdot\\dfrac{ {{vb}}\\,\\text{L} }{ {{va}}\\,\\text{L} }$",
+    "**Vastaus.** $T_2={{a}}\\,\\text{K}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $\\dfrac{V_2}{T_2}=\\dfrac{ {{vb}}\\,\\text{L} }{ {{a}}\\,\\text{K} }\\approx\\dfrac{ {{va}}\\,\\text{L} }{ {{ta}}\\,\\text{K} }$. Tilavuus kasvoi, joten lämpötilan pitää nousta: $T_2>T_1$."
+   ]
+  },
+  "kl-isokoori-p": {
+   "tilanne": {
+    "pullo": "Jäykässä kaasupullossa on kaasua, jonka paine on $ {{pa}}\\,\\text{kPa}$ ja lämpötila $ {{ta}}\\,\\text{K}$. Pullo lämpenee lämpötilaan $ {{tb}}\\,\\text{K}$. Pullon tilavuus ja kaasun määrä pysyvät ennallaan.",
+    "rengas": "Auton renkaassa on ilmaa, jonka kokonaispaine (ilmanpaine mukaan lukien) on $ {{pa}}\\,\\text{kPa}$ ja lämpötila $ {{ta}}\\,\\text{K}$. Ajossa ilma lämpenee lämpötilaan $ {{tb}}\\,\\text{K}$. Renkaan tilavuuden oletetaan pysyvän vakiona.",
+    "astia": "Suljetussa jäykässä astiassa on kaasua, jonka paine on $ {{pa}}\\,\\text{kPa}$ ja lämpötila $ {{ta}}\\,\\text{K}$. Astiaa kuumennetaan, kunnes kaasun lämpötila on $ {{tb}}\\,\\text{K}$. Tilavuus ja kaasun määrä pysyvät ennallaan."
+   },
+   "kysymys": "Laske kaasun paine lämpenemisen jälkeen yksikössä $\\text{kPa}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $p_1={{pa}}\\,\\text{kPa}$, $T_1={{ta}}\\,\\text{K}$, $T_2={{tb}}\\,\\text{K}$. Kysytty: paine $p_2$ yksikössä $\\text{kPa}$.",
+    "**Periaate.** Suljetun kaasumäärän suure $\\dfrac{pV}{T}$ pysyy vakiona. Kun tilavuus pysyy vakiona, $\\dfrac{p}{T}$ on vakio.",
+    "**Kaava.** $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$; kun $V_1=V_2$, saadaan $\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}$, josta $p_2=p_1\\dfrac{T_2}{T_1}$.",
+    "**Muunnokset.** Ei tarvita: lämpötilat ovat jo kelvineinä, ja suhteessa samat yksiköt supistuvat.",
+    "**Sijoitus.** $p_2={{pa}}\\,\\text{kPa}\\cdot\\dfrac{ {{tb}}\\,\\text{K} }{ {{ta}}\\,\\text{K} }$",
+    "**Vastaus.** $p_2={{a}}\\,\\text{kPa}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $\\dfrac{p_2}{T_2}=\\dfrac{ {{a}}\\,\\text{kPa} }{ {{tb}}\\,\\text{K} }\\approx\\dfrac{ {{pa}}\\,\\text{kPa} }{ {{ta}}\\,\\text{K} }$. Lämpötila nousi, joten paineen pitää kasvaa: $p_2>p_1$."
+   ]
+  },
+  "kl-isoterminen-p": {
+   "tilanne": {
+    "pumppu": "Polkupyöräpumpun sylinterissä on ilmaa, jonka paine on $ {{pa}}\\,\\text{kPa}$ ja tilavuus $ {{va}}\\,\\text{L}$. Mäntää painetaan niin hitaasti, että lämpötila pysyy vakiona, kunnes tilavuus on $ {{vb}}\\,\\text{L}$.",
+    "astia": "Männällä suljetussa astiassa on ilmaa, jonka paine on $ {{pa}}\\,\\text{kPa}$ ja tilavuus $ {{va}}\\,\\text{L}$. Mäntää painetaan hitaasti lämpötilan pysyessä vakiona, kunnes tilavuus on $ {{vb}}\\,\\text{L}$.",
+    "manta": "Sylinterissä oleva kaasu, jonka paine on $ {{pa}}\\,\\text{kPa}$ ja tilavuus $ {{va}}\\,\\text{L}$, laajenee hitaasti lämpötilan pysyessä vakiona tilavuuteen $ {{vb}}\\,\\text{L}$."
+   },
+   "kysymys": "Laske kaasun paine lopussa yksikössä $\\text{kPa}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $p_1={{pa}}\\,\\text{kPa}$, $V_1={{va}}\\,\\text{L}$, $V_2={{vb}}\\,\\text{L}$. Kysytty: paine $p_2$ yksikössä $\\text{kPa}$.",
+    "**Periaate.** Suljetun kaasumäärän suure $\\dfrac{pV}{T}$ pysyy vakiona. Kun lämpötila pysyy vakiona, $pV$ on vakio.",
+    "**Kaava.** $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$; kun $T_1=T_2$, saadaan $p_1V_1=p_2V_2$, josta $p_2=p_1\\dfrac{V_1}{V_2}$.",
+    "**Muunnokset.** Ei tarvita: paineet ovat samassa yksikössä ja tilavuudet samassa yksikössä, joten ne supistuvat suhteessa. Lämpötilaa ei tarvita, koska se pysyy vakiona.",
+    "**Sijoitus.** $p_2={{pa}}\\,\\text{kPa}\\cdot\\dfrac{ {{va}}\\,\\text{L} }{ {{vb}}\\,\\text{L} }$",
+    "**Vastaus.** $p_2={{a}}\\,\\text{kPa}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $p_2V_2={{a}}\\,\\text{kPa}\\cdot{{vb}}\\,\\text{L}\\approx{{pa}}\\,\\text{kPa}\\cdot{{va}}\\,\\text{L}$. Kun tilavuus pienenee, paineen pitää kasvaa, ja kun tilavuus kasvaa, paineen pitää pienentyä."
+   ]
+  }
+ },
+ "virheet": {
+  "kl-isobaari-v-kaanteinen": "Suhde on väärin päin. Vakiopaineessa tilavuus on suoraan verrannollinen lämpötilaan, joten $V_2=V_1\\cdot\\dfrac{T_2}{T_1}$.",
+  "kl-isobaari-v-erotus": "Lämpötilan muutosta ei lisätä tilavuuteen. Tilavuus kerrotaan lämpötilojen suhteella: $V_2=V_1\\cdot\\dfrac{T_2}{T_1}$.",
+  "kl-isobaari-t-kaanteinen": "Suhde on väärin päin. Vakiopaineessa lämpötila on suoraan verrannollinen tilavuuteen, joten $T_2=T_1\\cdot\\dfrac{V_2}{V_1}$.",
+  "kl-isobaari-t-erotus": "Tilavuuden muutosta ei lisätä lämpötilaan. Lämpötila kerrotaan tilavuuksien suhteella: $T_2=T_1\\cdot\\dfrac{V_2}{V_1}$.",
+  "kl-isokoori-p-kaanteinen": "Suhde on väärin päin. Vakiotilavuudessa paine on suoraan verrannollinen lämpötilaan, joten $p_2=p_1\\cdot\\dfrac{T_2}{T_1}$.",
+  "kl-isoterminen-p-suora": "Suhde on väärin päin. Vakiolämpötilassa paine on kääntäen verrannollinen tilavuuteen: kun tilavuus pienenee, paine kasvaa. Siksi $p_2=p_1\\cdot\\dfrac{V_1}{V_2}$."
+ }
+}
