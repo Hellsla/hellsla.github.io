@@ -226,6 +226,7 @@ Kysymys, jonka koordinaattori esitti (kohta 2): "Saako FY9-tekijä tehdä #1002:
 | # | PR | kohde | mitä hyväksytään |
 |---|---|---|---|
 | 49 | #1002 | fy9-kaasut, s8 b ratkaisun "Sijoitus"-rivi (fi, en, fi-easy) | Neljäs katselmointikierros vain tähän: rivin jako kahtia, visual-katselmointi kolmella kielellä ja `round.py --finish`. Ei muita muutoksia. |
+| 440 | työjono 91 (simulaatioiden grafiikka, FY1 fy1-6 Putoamiskiihtyvyys, PR #1441): kuvat | Kuvat hyväksytty | Opettajalle näytettiin 2026-12-14 kuvat `docs/audits/2026-12-14-sim-grafiikka-fy1/fy1-6-ennen-jalkeen.png` ja `fy1-6-pari-390.png` (PR #1441, haara claude/91-sim-grafiikka-fy1-6): vain grafiikka, ei siirrettyjä paikkoja, nimiöitä eikä tekstejä; katselmoinnit 9/9 PASS (tiede, pedagogiikka, visuaalinen × fi, en, fi-easy). Opettajan vastaus sanatarkasti: "hyväksyn". Tulkinta: fy1-6:n näytetyt kuvat hyväksytty (B 429:n rajoin: sama grafiikkatyyli, ei käyttöliittymämuutoksia, ei fysiikkamuutoksia). #1441 yhdistetään vasta kun opettajan 24 h:n ruuhkan purun linjaus sallii simulaatiosarjan jatkon ja CI on vihreä; en-version desimaalipilkku (vanha polish-löydös) ja `screenshot.py`:n liiketilojen kaappaus (jaettu muutos) jäävät erillisiksi riveiksi. |
 
 Opettajan vastaus sanatarkasti: "25 left, may" (kohta 1: 25 % kiintiöstä jäljellä; kohta 2: may = lupa).
 Lähde kirjauksiin: `Koottu hyväksyntä B 2026-12-01 49, docs/hyvaksynnat.md`.
