@@ -1,4 +1,4 @@
-"""The jobs of .github/workflows/fysiikkalabra-ci.yml: no check is dropped or run twice when the checks are divided between jobs (work queue 83.2).
+"""The jobs of .github/workflows/fysiikkalabra-ci.yml: no check is dropped or run twice when the checks are divided between jobs (work queue 83.2), and the critical path of a full run (83.4).
 
   python scripts/test_ci_jobs.py
   python scripts/test_ci_jobs.py --list [workflow.yml]     the commands of the checks-* jobs and figrow, one per line (how ci_checks_83_1.txt was made)
@@ -12,6 +12,7 @@ and fails when
   - a command is in two jobs (a check runs twice), except the ones that are repeated on purpose: the build and the grading page, which each job that
     opens the built pages makes for itself
   - `qa` does not need every checks job and figrow (a job nobody waits for gates nothing), or a checks job is not limited to a full run
+  - `plan` holds more than the scope, the base build does not run beside the head build, `qa` does not wait for every job, or a browser job waits for more than plan (83.4)
   - the `paths` of a push to main start a run for a push of documentation only (the pattern list agrees with DOCS_ONLY of ci_scope.py for the files below)
 New checks need no change here: a command that is not in the list is only checked for running once."""
 import pathlib, re, sys
@@ -139,7 +140,37 @@ check("push paths: a deploy workflow change starts no run (as before)", not star
 # the concurrency: a pull request's older run is cancelled, no other run is
 cc = re.search(r"^concurrency:\n  group: (.*)\n  cancel-in-progress: (.*)\n", text, re.M)
 check("concurrency: cancel only a pull request's run", cc is not None and "github.event_name == 'pull_request'" in cc.group(2) and "||" not in cc.group(2) and "true" not in cc.group(2).lower().replace("pull_request", ""), str(cc and cc.groups()))
-check("concurrency: the group of a push is the branch, of a pull request its number", cc is not None and "github.event.pull_request.number || github.ref" in cc.group(1), str(cc and cc.group(1)))
+check("concurrency: the group of a push is the branch, of a pull request its number, of the nightly and a manual run their event (83.3)", cc is not None and "github.event.pull_request.number || (github.event_name == 'push' && github.ref) || github.event_name" in cc.group(1), str(cc and cc.group(1)))
+
+# work queue 83.3: the push to main compares with the last passed run, the nightly is full, the deploy publishes a whole site
+P = "\n".join(J["plan"])
+check("plan: a push to main picks the last passed run of main as its base (not github.event.before)", "--pick-base HEAD" in P and "status=success" in P and "github.event.before" not in P)
+check("plan: only successful runs that are not pull requests count", 'select(.event != "pull_request")' in P)
+check("plan: no passed run found is a full run", '[ -n "$base" ] && git cat-file' in P and 'if [ -z "$base" ]; then pages=full' in P)
+check("plan: a push passes --main to ci_scope.py, a pull request does not", re.search(r'= push \] && main="--main"', P) is not None and '$main --built' in P)
+check("plan: the job may read the run list (actions: read)", any("permissions:" in l and "actions: read" in l for l in J["plan"]))
+check("plan: builds the head site (the scope reads it)", "python scripts/build.py >" in P)
+S = "\n".join(J["site"])
+check("site: builds the whole site and uploads it as `site` on main (the deploy needs the whole site)", "python scripts/build.py" in S and "'site-preview' || 'site'" in S and "path: fysiikkalabra/site" in S)
+check("site: makes the grading page before the upload", "palautus_tasks.py" in S and S.index("palautus_tasks.py") < S.index("upload-artifact"))
+
+# work queue 83.4: plan ends with the scope (a job's outputs wait for its whole job), the base build runs beside the head build, nothing else is in the way
+check("plan: no grading page, upload or browser install after the scope (they are in `site`)", not any(w in P for w in ("palautus_tasks", "upload-artifact", "playwright install")))
+bi = P.find("/tmp/base-tree/fysiikkalabra && ")
+check("plan: the base build runs in the background (`&`) and plan waits for it after the head build", bi >= 0 and ") &\n" in P[bi:bi + 400] and P.index("wait \"$base_pid\"") > P.index("/tmp/build-head.log"))
+check("plan: the scope step is the last that sets an output, and it reads the finished base build", 'id: scope' in P and "/tmp/build-base-ok.txt" in P.split("id: scope")[1])
+check("site: needs only mode, runs unless a draft, so it runs beside plan", any(l.startswith("    needs: mode") for l in J["site"]) and any("mode != 'draft'" in l for l in J["site"] if l.startswith("    if:")))
+every = set(J) - {"qa"}
+check("qa waits for every other job", set(qa) == every, f"missing: {sorted(every - set(qa))}; extra: {sorted(set(qa) - every)}")
+for n in ("sims", "simtext", "inquiry", "layout"):
+    check(f"{n} waits for mode and plan only (it builds its own pages)", (needs_of(J[n]) or []) == ["mode", "plan"], str(needs_of(J[n])))
+Q = "\n".join(J["qa"])
+check("qa: the site artifact is read only after plan and site passed", "needs.plan.result == 'success' && needs.site.result == 'success'" in Q)
+check("qa: a documentation run needs mode, plan, site and light to pass", '("mode", "plan", "site", "light")' in Q)
+check("the nightly runs every night and the weekly cron is gone", re.search(r'schedule: \[\{ cron: "\d+ \d+ \* \* \*" \}\]', text) is not None and "* * 0" not in text.split("workflow_dispatch")[0])
+check("mode: a push, the schedule and a manual run are full", 'mode=full; echo "full run' in "\n".join(J["mode"]) and 'if [ "$EVENT" = pull_request ]' in "\n".join(J["mode"]))
+D = (HERE.parents[1] / ".github/workflows/ruukkilabra-deploy.yml").read_text()
+check("deploy: publishes the `site` artifact of the run's own head_sha after a passed run (a scoped run's site is whole)", "workflow_run.head_sha" in D and "name: site" in D and "conclusion == 'success'" in D and "event != 'pull_request'" in D)
 check("the deploy workflow never cancels a deploy that is running", "cancel-in-progress: false" in (HERE.parents[1] / ".github/workflows/ruukkilabra-deploy.yml").read_text())
 
 print(f"\n{passed} passed, {failed} failed")

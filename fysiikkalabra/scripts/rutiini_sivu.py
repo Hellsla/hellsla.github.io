@@ -11,7 +11,9 @@ a number is written in the language's own way, so the author puts the dollar sig
 
     { "v": 1, "nimi": "...",
       "variantit": { "<variant id>": { "tilanne": "..." | { "<context id>": "...", "*": "..." }, "kysymys": "...",
-                                        "ratkaisu": ["step 1", ..., "step 7"], "sn_huomautus": true (optional) } },
+                                        "ratkaisu": ["step 1", ..., "step 7"], "sn_huomautus": true (optional),
+                                        "vaihtoehdot": { "<option id>": "label" }       (a `valinta` variant: one label per option, placeholders allowed),
+                                        "kuva_alt": "..." (required where the variant has a `kuva`, in every language, and only there) } },
       "virheet": { "<error id>": "feedback" } }
 
   python scripts/rutiini_sivu.py check     the text files against their templates (every variant, context and error has its text)
@@ -118,6 +120,16 @@ def problems(tpl, txt):
             if missing: out.append(f"{tpl['id']}/{v['id']}: no tilanne for the contexts {missing}")
         elif not (isinstance(sit, str) and sit.strip()): out.append(f"{tpl['id']}/{v['id']}: tilanne missing")
         if not str(t.get("kysymys", "")).strip(): out.append(f"{tpl['id']}/{v['id']}: kysymys missing")
+        if v.get("tyyppi") == "valinta":
+            labels = t.get("vaihtoehdot") or {}
+            ids = [o["id"] for o in v["vaihtoehdot"]]
+            if set(labels) != set(ids) or not all(isinstance(x, str) and x.strip() for x in labels.values()): out.append(f"{tpl['id']}/{v['id']}: vaihtoehdot must give one label for each of {ids}")
+            for o in v["vaihtoehdot"]:
+                if o.get("virhe") and o["virhe"] not in txt.get("virheet", {}): out.append(f"{tpl['id']}/{v['id']}: no feedback for the error {o['virhe']}")
+        elif t.get("vaihtoehdot"): out.append(f"{tpl['id']}/{v['id']}: vaihtoehdot in a variant that is not a choice")
+        has_alt = bool(str(t.get("kuva_alt", "")).strip())
+        if v.get("kuva") and not has_alt: out.append(f"{tpl['id']}/{v['id']}: kuva_alt missing (the alt text of the picture is required in every language)")
+        if has_alt and not v.get("kuva"): out.append(f"{tpl['id']}/{v['id']}: kuva_alt but the variant has no kuva")
         steps = t.get("ratkaisu")
         if not (isinstance(steps, list) and len(steps) == 7 and all(isinstance(s, str) and s.strip() for s in steps)):
             out.append(f"{tpl['id']}/{v['id']}: ratkaisu must have the seven steps of rule 7")
@@ -136,11 +148,22 @@ def table_json(tpl):
     [context, {variable: value}, answer, sn, [[error id, value], ...]]."""
     units = rutiini.Units(rutiini.UNITS_FILE)
     table, _ = rutiini.build(tpl, units)
-    return [{"id": v["variantti"], "paino": v["paino"], "tarkistus": v["tarkistus"], "yksikko": v["yksikko"],
-             "rivit": [[i["k"], i["p"], i["a"], i["sn"], [[m["id"], m["a"]] for m in i["m"]]] for i in v["ilmentymat"]]} for v in table["variantit"]]
+    out = []
+    for v in table["variantit"]:
+        d = {"id": v["variantti"], "paino": v["paino"], "tarkistus": v["tarkistus"], "yksikko": v["yksikko"],
+             "rivit": [[i["k"], i["p"], i["a"], i["sn"], [[m["id"], m["a"]] for m in i["m"]]] for i in v["ilmentymat"]]}
+        if v.get("tyyppi") == "valinta": d["vaihtoehdot"] = v["vaihtoehdot"]       # [[option id, error id or null], ...]; the row's answer is an option id
+        if v.get("kuva"): d["kuva"] = [v["kuva"]["src"], v["kuva"]["w"], v["kuva"]["h"]]   # the picture is the same in every language; its alt text is the variant's `kuva_alt`
+        out.append(d)
+    return out
 
 
-def data(code, lang, T, tpls=None, root=None, text_root=None, gate=False):
+def pictures(code, root=None):
+    """The picture files (pics/<course>/<file>) the course's templates use, for build.py to copy."""
+    return sorted({v["kuva"] for tpl, _ in templates(code, root) for v in tpl["varianttia"] if v.get("kuva")})
+
+
+def data(code, lang, T, tpls=None, root=None, text_root=None, gate=False, up=""):
     """The JSON the page carries, or None when this language has no text for any template of the course. With gate (build.py) only the templates
     whose three reviews pass for the current fingerprint are on the page (46.3); a page with none is not built."""
     cards = []
@@ -154,7 +177,7 @@ def data(code, lang, T, tpls=None, root=None, text_root=None, gate=False):
     js = {k: T("js." + k) for k in JS_KEYS}
     ui = {k: T("rutiini." + k) for k in TEXT_KEYS}
     ui.update(check=T("lesson.check"), solution=T("lesson.solution"))
-    return {"v": 1, "lang": lang, "key": storage_key(code), "keep": KEEP, "js": js, "t": ui, "cards": cards}
+    return {"v": 1, "lang": lang, "up": up, "key": storage_key(code), "keep": KEEP, "js": js, "t": ui, "cards": cards}
 
 
 # Chapters that link to the course's routine page (work queue 46.6, teacher's decision 10 of the plan, T4): FY1 chapters fy1-2 and fy1-5...fy1-7 only,
