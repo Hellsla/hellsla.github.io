@@ -1,0 +1,26 @@
+{
+ "flare": {
+  "slides": 12,
+  "steps": 2
+ },
+ "kielitietoinen-fysiikan-opetus": {
+  "slides": 18,
+  "steps": 20
+ },
+ "kiviruukin-lukion-painotus": {
+  "slides": 11,
+  "steps": 19
+ },
+ "reflective-education-in-the-ai-era": {
+  "slides": 28,
+  "steps": 17
+ },
+ "ruukkilabran-pedagogiikka": {
+  "slides": 12,
+  "steps": 0
+ },
+ "tekoalyagentit": {
+  "slides": 18,
+  "steps": 78
+ }
+}
