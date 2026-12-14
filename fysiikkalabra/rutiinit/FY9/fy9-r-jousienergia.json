@@ -1,0 +1,253 @@
+{
+ "v": 1,
+ "id": "fy9-r-jousienergia",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-energia"
+ ],
+ "taito": "jousienergia",
+ "siemen": 20261304,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "jousi-m",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "k": {
+     "yksikko": "N/m",
+     "sn": 3
+    },
+    "x": {
+     "yksikko": "m",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "dynamometri",
+     "alue": {
+      "k": [
+       "20.0",
+       "100"
+      ],
+      "x": [
+       "0.0500",
+       "0.300"
+      ]
+     }
+    },
+    {
+     "id": "lelu",
+     "alue": {
+      "k": [
+       "100",
+       "400"
+      ],
+      "x": [
+       "0.0500",
+       "0.200"
+      ]
+     }
+    },
+    {
+     "id": "pallonheitin",
+     "alue": {
+      "k": [
+       "300",
+       "800"
+      ],
+      "x": [
+       "0.0500",
+       "0.150"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "0.5 * k * x^2",
+    "yksikko": "J",
+    "sn": [
+     "k",
+     "x"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "jousi-m-ei-nelio",
+     "kaava": "0.5 * k * x"
+    },
+    {
+     "id": "jousi-m-ei-puolta",
+     "kaava": "k * x^2"
+    }
+   ]
+  },
+  {
+   "id": "jousi-cm",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "k": {
+     "yksikko": "N/m",
+     "sn": 3
+    },
+    "x": {
+     "yksikko": "cm",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kyna",
+     "alue": {
+      "k": [
+       "200",
+       "800"
+      ],
+      "x": [
+       "0.400",
+       "0.999"
+      ]
+     }
+    },
+    {
+     "id": "dynamometri",
+     "alue": {
+      "k": [
+       "20.0",
+       "100"
+      ],
+      "x": [
+       "5.00",
+       "30.0"
+      ]
+     }
+    },
+    {
+     "id": "lelu",
+     "alue": {
+      "k": [
+       "100",
+       "400"
+      ],
+      "x": [
+       "5.00",
+       "20.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "0.5 * k * x^2",
+    "yksikko": "J",
+    "sn": [
+     "k",
+     "x"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "jousi-cm-ei-muunnosta",
+     "kaava": "0.5 * k * x^2"
+    },
+    {
+     "id": "jousi-cm-kerroin-10",
+     "kaava": "0.5 * k * (x / 10)^2"
+    },
+    {
+     "id": "jousi-cm-ei-nelio",
+     "kaava": "0.5 * k * x / 100"
+    },
+    {
+     "id": "jousi-cm-ei-puolta",
+     "kaava": "k * x^2 / 10000"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "jousi-m",
+   "syote": {
+    "k": "50.0",
+    "x": "0.200"
+   },
+   "vastaus": "1.00"
+  },
+  {
+   "variantti": "jousi-m",
+   "syote": {
+    "k": "20.0",
+    "x": "0.0500"
+   },
+   "vastaus": "0.0250"
+  },
+  {
+   "variantti": "jousi-m",
+   "syote": {
+    "k": "800",
+    "x": "0.150"
+   },
+   "vastaus": "9.00"
+  },
+  {
+   "variantti": "jousi-m",
+   "syote": {
+    "k": "137",
+    "x": "0.0830"
+   },
+   "vastaus": "0.472"
+  },
+  {
+   "variantti": "jousi-m",
+   "syote": {
+    "k": "260",
+    "x": "0.135"
+   },
+   "vastaus": "2.37"
+  },
+  {
+   "variantti": "jousi-cm",
+   "syote": {
+    "k": "50.0",
+    "x": "20.0"
+   },
+   "vastaus": "1.00"
+  },
+  {
+   "variantti": "jousi-cm",
+   "syote": {
+    "k": "200",
+    "x": "0.400"
+   },
+   "vastaus": "0.00160"
+  },
+  {
+   "variantti": "jousi-cm",
+   "syote": {
+    "k": "400",
+    "x": "20.0"
+   },
+   "vastaus": "8.00"
+  },
+  {
+   "variantti": "jousi-cm",
+   "syote": {
+    "k": "137",
+    "x": "8.30"
+   },
+   "vastaus": "0.472"
+  },
+  {
+   "variantti": "jousi-cm",
+   "syote": {
+    "k": "85.0",
+    "x": "12.5"
+   },
+   "vastaus": "0.664"
+  }
+ ]
+}

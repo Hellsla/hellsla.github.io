@@ -54,7 +54,8 @@ HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent
 PY = sys.executable
 WIDTHS = "360 390 640 768 1024 1280 1440 1920"   # the eight widths of the layout check (NOTES.md §8)
-SIMS_SHARDS, INQUIRY_SHARDS, LAYOUT_SHARDS, SIMTEXT_SHARDS, SMALL = 8, 4, 2, 2, 12   # the jobs of a full run (layout: per width); up to SMALL pages run in one job per check
+SIMS_SHARDS, INQUIRY_SHARDS, LAYOUT_SHARDS, SIMTEXT_SHARDS, SMALL = 8, 8, 2, 2, 12   # the jobs of a full run (layout: per width); up to SMALL pages run in one job per check
+INQUIRY_UNITS = 4   # inquiry units per job (work queue 83.6): a unit is one core for 5.4-6.5 min whatever the lesson, two run at a time, so 4 units are two rounds, about 12 min
 SLOW = "slow: not judged"
 TIMEOUT = {"simtext": 300, "sims": 2400, "layout": 600, "inquiry": 1500}   # seconds a unit may take; the slowest measured: 750, 60 and 410 (fy3-10)
 
@@ -201,15 +202,23 @@ def run(kind, args):
     sys.exit(1 if failed else 0)
 
 
+def inquiry_shards(pages):
+    """Inquiry jobs of a run (work queue 83.6): one per INQUIRY_UNITS units the run tests (a unit takes the same 5-6 min whether the lesson has
+    54 or 147 checks, so the units, not the pages, tell the time), at least one, at most INQUIRY_SHARDS. The units are read from content/ here and
+    by `gate` in the same checkout, so the plan and the gate agree."""
+    ids = universe("inquiry") if pages == "full" else select(universe("inquiry"), pages, "0/1")[0]
+    return max(1, min(INQUIRY_SHARDS, math.ceil(len(ids) / INQUIRY_UNITS)))
+
+
 def plan(pages):
     """The jobs of a run. A full run: SIMS_SHARDS simulation jobs, LAYOUT_SHARDS layout jobs for each width,
-    INQUIRY_SHARDS inquiry jobs. A few pages: one job per check. No page: no browser job."""
+    up to INQUIRY_SHARDS inquiry jobs (inquiry_shards). A few pages: one job for each other check. No page: no browser job."""
     n = None if pages == "full" else len(pages.split())
     if n == 0: return {"sims": [], "layout": [], "inquiry": [], "simtext": []}
+    inq = inquiry_shards(pages)
     if n is not None and n <= SMALL:
-        return {"sims": ["0/1"], "layout": [{"name": "all widths", "widths": WIDTHS, "shard": "0/1"}], "inquiry": ["0/1"], "simtext": ["0/1"]}
+        return {"sims": ["0/1"], "layout": [{"name": "all widths", "widths": WIDTHS, "shard": "0/1"}], "inquiry": [f"{i}/{inq}" for i in range(inq)], "simtext": ["0/1"]}
     sims = SIMS_SHARDS if n is None else min(SIMS_SHARDS, math.ceil(n / 12))
-    inq = INQUIRY_SHARDS if n is None else min(INQUIRY_SHARDS, math.ceil(n / 30))
     stx = SIMTEXT_SHARDS if n is None else 1
     lay = LAYOUT_SHARDS if n is None else min(LAYOUT_SHARDS, math.ceil(n / 140))
     return {"sims": [f"{i}/{sims}" for i in range(sims)], "inquiry": [f"{i}/{inq}" for i in range(inq)], "simtext": [f"{i}/{stx}" for i in range(stx)],
