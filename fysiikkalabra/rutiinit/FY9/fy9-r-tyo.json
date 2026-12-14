@@ -1,0 +1,259 @@
+{
+ "v": 1,
+ "id": "fy9-r-tyo",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-energia"
+ ],
+ "taito": "tyo",
+ "siemen": 20261301,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "tyo-m",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "F": {
+     "yksikko": "N",
+     "sn": 3
+    },
+    "s": {
+     "yksikko": "m",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "laatikko",
+     "alue": {
+      "F": [
+       "20.0",
+       "150"
+      ],
+      "s": [
+       "2.00",
+       "6.00"
+      ]
+     }
+    },
+    {
+     "id": "kelkka",
+     "alue": {
+      "F": [
+       "15.0",
+       "60.0"
+      ],
+      "s": [
+       "10.0",
+       "40.0"
+      ]
+     }
+    },
+    {
+     "id": "koysi",
+     "alue": {
+      "F": [
+       "50.0",
+       "300"
+      ],
+      "s": [
+       "1.50",
+       "3.00"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "F * s",
+    "yksikko": "J",
+    "sn": [
+     "F",
+     "s"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 1000"
+   ],
+   "virheet": [
+    {
+     "id": "tyo-jaettu",
+     "kaava": "F / s"
+    },
+    {
+     "id": "tyo-summa",
+     "kaava": "F + s"
+    }
+   ]
+  },
+  {
+   "id": "tyo-cm",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "F": {
+     "yksikko": "N",
+     "sn": 3
+    },
+    "s": {
+     "yksikko": "cm",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "laatikko",
+     "alue": {
+      "F": [
+       "4.00",
+       "30.0"
+      ],
+      "s": [
+       "20.0",
+       "95.0"
+      ]
+     }
+    },
+    {
+     "id": "kassi",
+     "alue": {
+      "F": [
+       "20.0",
+       "80.0"
+      ],
+      "s": [
+       "40.0",
+       "95.0"
+      ]
+     }
+    },
+    {
+     "id": "karry",
+     "alue": {
+      "F": [
+       "10.0",
+       "50.0"
+      ],
+      "s": [
+       "50.0",
+       "99.9"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "F * s",
+    "yksikko": "J",
+    "sn": [
+     "F",
+     "s"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 1000"
+   ],
+   "virheet": [
+    {
+     "id": "tyo-cm-ei-muunnosta",
+     "kaava": "F * s"
+    },
+    {
+     "id": "tyo-cm-kerrottu",
+     "kaava": "F * s * 100"
+    },
+    {
+     "id": "tyo-cm-kerroin-10",
+     "kaava": "F * s / 10"
+    },
+    {
+     "id": "tyo-cm-jaettu",
+     "kaava": "F / s"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "tyo-m",
+   "syote": {
+    "F": "40.0",
+    "s": "5.00"
+   },
+   "vastaus": "200"
+  },
+  {
+   "variantti": "tyo-m",
+   "syote": {
+    "F": "15.0",
+    "s": "10.2"
+   },
+   "vastaus": "153"
+  },
+  {
+   "variantti": "tyo-m",
+   "syote": {
+    "F": "300",
+    "s": "3.00"
+   },
+   "vastaus": "900"
+  },
+  {
+   "variantti": "tyo-m",
+   "syote": {
+    "F": "33.3",
+    "s": "4.01"
+   },
+   "vastaus": "134"
+  },
+  {
+   "variantti": "tyo-m",
+   "syote": {
+    "F": "87.5",
+    "s": "2.40"
+   },
+   "vastaus": "210"
+  },
+  {
+   "variantti": "tyo-cm",
+   "syote": {
+    "F": "20.0",
+    "s": "50.0"
+   },
+   "vastaus": "10.0"
+  },
+  {
+   "variantti": "tyo-cm",
+   "syote": {
+    "F": "4.00",
+    "s": "20.0"
+   },
+   "vastaus": "0.800"
+  },
+  {
+   "variantti": "tyo-cm",
+   "syote": {
+    "F": "80.0",
+    "s": "95.0"
+   },
+   "vastaus": "76.0"
+  },
+  {
+   "variantti": "tyo-cm",
+   "syote": {
+    "F": "33.3",
+    "s": "45.1"
+   },
+   "vastaus": "15.0"
+  },
+  {
+   "variantti": "tyo-cm",
+   "syote": {
+    "F": "12.7",
+    "s": "88.3"
+   },
+   "vastaus": "11.2"
+  }
+ ]
+}

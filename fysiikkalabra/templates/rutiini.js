@@ -77,19 +77,28 @@
     };
     const task = () => {
       const { v, row } = pick(), [ctx, vals, ans, sn, errs] = row, tx = (C.tekstit[v.id] || {});
-      const fill = (s) => say(s, Object.assign({}, Object.fromEntries(Object.entries(vals).map(([k, x]) => [k, fmt(x, D.lang)])), { a: fmt(ans, D.lang), sn }));
+      const choice = Array.isArray(v.vaihtoehdot), labels = tx.vaihtoehdot || {};   // a choice variant: the row's answer is the id of the right option (46.8)
+      const nums = Object.fromEntries(Object.entries(vals).map(([k, x]) => [k, fmt(x, D.lang)]));
+      const fill = (s) => say(s, Object.assign({}, nums, { a: choice ? say(labels[ans] || '', nums) : fmt(ans, D.lang), sn }));
       const sit = typeof tx.tilanne === 'string' ? tx.tilanne : (tx.tilanne[ctx] || tx.tilanne['*'] || '');
       host.textContent = '';
       const q = document.createElement('div'); q.className = 'rutiini-teksti'; q.tabIndex = -1;
-      q.innerHTML = '<p>' + rich(fill(sit)) + '</p><p class="rutiini-kysymys">' + rich(fill(tx.kysymys || '')) + '</p>';
+      const pic = v.kuva && tx.kuva_alt ? '<img class="rutiini-kuva" src="' + esc((D.up || '') + v.kuva[0]) + '" width="' + Number(v.kuva[1]) + '" height="' + Number(v.kuva[2]) + '" alt="' + esc(tx.kuva_alt).replace(/"/g, '&quot;') + '">' : '';
+      q.innerHTML = '<p>' + rich(fill(sit)) + '</p>' + pic + '<p class="rutiini-kysymys">' + rich(fill(tx.kysymys || '')) + '</p>';
       const qid = card.dataset.id + '-q'; q.id = qid;
       const exact = v.tarkistus === 'tarka' || v.tarkistus === 'tarkka';
       const form = document.createElement('form');
       form.className = 'check'; form.noValidate = true;
-      form.innerHTML = '<input type="text" inputmode="decimal" autocomplete="off" enterkeyhint="done" placeholder="?" aria-describedby="' + qid + '">'
+      if (choice) {   // radio buttons in a fresh order; the button waits for a choice (no new interface text)
+        const order = shuffle(v.vaihtoehdot.map((o) => o[0])), gid = card.dataset.id + '-v';
+        form.classList.add('rutiini-valinta');
+        form.innerHTML = '<div class="rutiini-vaihtoehdot" role="radiogroup" aria-labelledby="' + qid + '">' + order.map((id, i) => '<label class="rutiini-vaihtoehto"><input type="radio" name="' + gid + '" value="' + esc(id) + '"><span>'
+          + rich(fill(labels[id] || id)) + '</span></label>').join('') + '</div><button type="submit" disabled></button><output aria-live="polite"></output>';
+        form.addEventListener('change', () => { form.querySelector('button').disabled = false; });
+      } else form.innerHTML = '<input type="text" inputmode="decimal" autocomplete="off" enterkeyhint="done" placeholder="?" aria-describedby="' + qid + '">'
         + '<span class="unit">$' + unitTex(v.yksikko) + '$</span><button type="submit"></button><output aria-live="polite"></output>';
       form.querySelector('button').textContent = T.check;
-      form.querySelector('input').setAttribute('aria-label', say(T.check));
+      if (!choice) form.querySelector('input').setAttribute('aria-label', say(T.check));
       const input = form.querySelector('input'), out = form.querySelector('output');
       const sol = document.createElement('details'); sol.className = 'solution'; sol.hidden = !OPEN;
       sol.innerHTML = '<summary>' + esc(T.solution) + '</summary><div class="steps">' + (tx.ratkaisu || []).map((p) => '<p>' + rich(fill(p)) + '</p>').join('') + '</div>';
@@ -97,13 +106,27 @@
       host.append(q, form, sol, again, counter);
       typeset(host);
       drawCounter();
-      const A = Number(ans), step = stepOf(ans), tol = exact ? 0 : 0.02;
+      const A = Number(ans), step = choice ? 0 : stepOf(ans), tol = exact ? 0 : 0.02;
       Object.assign(form.dataset, { answer: ans, tol: String(tol), unit: v.yksikko, step: String(step) });   // as every other number task's form (the test reads them)
+      if (choice) form.dataset.valinta = '1';
       if (exact) form.dataset.exact = '1';
-      const mist = errs.map(([id, a]) => ({ id, value: Number(a), step: stepOf(a) }));
+      const mist = (errs || []).map(([id, a]) => ({ id, value: Number(a), step: stepOf(a) }));
       let tries = 0;
       form.addEventListener('submit', (e) => {
         e.preventDefault();
+        if (choice) {
+          const on = form.querySelector('input:checked');
+          if (!on) return;
+          tries += 1;
+          let text;
+          if (on.value === ans) { text = J.correct; form.classList.add('is-ok'); form.querySelectorAll('input').forEach((x) => { x.disabled = true; }); }
+          else { const wrong = (v.vaihtoehdot.find((o) => o[0] === on.value) || [])[1]; text = (wrong && C.virheet[wrong]) || (tries >= 2 ? J.check_give_up : J.check_retry); }
+          out.textContent = text; out.dataset.state = on.value === ans ? 'ok' : 'wrong';
+          if (text.includes('$')) typeset(out);
+          if (tries === 1) { record(C.id, on.value === ans); drawCounter(); showClear(); }
+          sol.hidden = false;
+          return;
+        }
         const j = window.flJudge(input.value, A, tol, v.yksikko, step, exact);
         if (!j) { out.textContent = J.check_number; out.dataset.state = 'hint'; return; }
         tries += 1;

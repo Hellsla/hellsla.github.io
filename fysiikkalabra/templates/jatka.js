@@ -20,6 +20,9 @@
   const T = (() => { try { return JSON.parse(box.dataset.t || '{}'); } catch (e) { return {}; } })();
   const fmt = (s, v) => String(s || '').replace(/%(\w+)/g, (m, k) => (v && k in v ? String(v[k]) : m));
   const PRE = (location.pathname.match(/(?:^|\/)((?:en|fi-easy|fr|sv)\/)[^/]*$/) || [])[1] || '';
+  // Jatka goes to the stage where the reader was (82.1): file#stage-id from the chapter opened last (ruukkilabra:viimeisin.stage).
+  // Stage 1 has no anchor, so that the chapter's opening (question, picture, goals) stays in view; an id that is not a plain id gives none.
+  const withStage = (file, v) => file + (v && v.n > 1 && typeof v.stage === 'string' && /^[\w-]+$/.test(v.stage) ? '#' + v.stage : '');
   const read = (k) => { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } };
   const state = (file) => {
     const v = read('ruukkilabra:' + PRE + file.replace(/\.html$/, ''));
@@ -91,12 +94,13 @@
     .filter((t) => /^[\w.-]+\.html$/.test(t.file));
   if (box.classList.contains('tile-start')) {   // the front page: the large tile and the course tiles' progress
     const all = [];                          // every chapter of every tile, in the page's order
-    let any = !!last;
+    let any = false;
+    const listed = new Set();                // the courses whose chapters the tiles list (a course without a list, as FY10, has its record trusted)
     document.querySelectorAll('a.tile[data-chapters]').forEach((a) => {
       let list = []; try { list = JSON.parse(a.dataset.chapters) || []; } catch (e) { /* no progress for this tile */ }
       list = list.filter((c) => Array.isArray(c) && /^[\w.-]+\.html$/.test(c[0]));
       if (!list.length) return;
-      const code = ((a.querySelector('.mod-code') || {}).textContent || '').trim();
+      const code = ((a.querySelector('.mod-code') || {}).textContent || '').trim(); listed.add(code);
       let n = 0;
       list.forEach((c) => { const s = state(c[0]); if (s.finished) n++; if (s.started) any = true;
         all.push({ file: c[0], s, num: code + (c[1] ? ' · ' + fmt(T.chapter_n, { n: c[1] }) : ''), title: String(c[2] || '') }); });
@@ -109,14 +113,17 @@
       }
       a.append(p); a.dataset.state = n >= list.length ? 'done' : 'doing';
     });
-    if (!any) return;                        // nothing started: the static tile, Aloita
     const mine = last && all.findIndex((c) => c.file === last.file);
+    const stale = last && mine < 0 && listed.has(String(last.num || '').split(' · ')[0].trim());
+    const live = last && !stale ? last : null;   // 82.1: a record of a chapter that is no longer published (not in the tiles) is not followed (it led to a missing page)
+    if (live) any = true;
+    if (!any) return;                        // nothing started: the static tile, Aloita
     let pick = null;
-    if (last && last.title && !(mine >= 0 && all[mine].s.finished)) pick = { file: last.file, num: last.num || '', title: mend(last.title), stage: stageText(last), s: mine >= 0 ? all[mine].s : null };
+    if (live && live.title && !(mine >= 0 && all[mine].s.finished)) pick = { file: live.file, href: withStage(live.file, live), num: live.num || '', title: mend(live.title), stage: stageText(live), s: mine >= 0 ? all[mine].s : null };
     else {
-      const from = last && mine >= 0 ? mine : all.reduce((k, c, i) => (c.s.started ? i : k), -1);
+      const from = live && mine >= 0 ? mine : all.reduce((k, c, i) => (c.s.started ? i : k), -1);
       const open = (c) => !c.s.finished;
-      const c = (last && mine >= 0 ? null : all.slice(0, from + 1).find((x) => x.s.started && open(x))) || all.slice(from + 1).find(open) || all.find(open) || all[from] || (last && last.title ? { file: last.file, num: last.num || '', title: mend(last.title), s: { done: 0, of: 0 } } : null);
+      const c = (live && mine >= 0 ? null : all.slice(0, from + 1).find((x) => x.s.started && open(x))) || all.slice(from + 1).find(open) || all.find(open) || all[from] || (live && live.title ? { file: live.file, num: live.num || '', title: mend(live.title), s: { done: 0, of: 0 } } : null);
       if (c) pick = { file: c.file, num: c.num, title: c.title, s: c.s, stage: c.s.of ? fmt(T.stage, { n: Math.min(c.s.done + 1, c.s.of), of: c.s.of }) : '' };
     }
     if (!pick) return;
@@ -129,7 +136,7 @@
       if (pick.s && pick.s.of) { const bar = el('span', 'tile-bar'); bar.setAttribute('aria-hidden', 'true'); bar.style.setProperty('--p', String(Math.min(pick.s.done, pick.s.of) / pick.s.of)); st.append(bar); }
       st.append(el('span', 'tile-stage-text', pick.stage)); text.append(st);
     }
-    const go = el('a', 'button', T.resume || 'Jatka'); go.href = pick.file; go.setAttribute('aria-describedby', 'jatka-title');
+    const go = el('a', 'button', T.resume || 'Jatka'); go.href = pick.href || pick.file; go.setAttribute('aria-describedby', 'jatka-title');
     const del = el('button', 'resume-clear', T.clear || 'Tyhjennä'); del.type = 'button';
     if (T.clear_label) del.title = T.clear_label;
     del.addEventListener('click', clear);
@@ -151,11 +158,11 @@
   });
   const mine = last && tiles.find((t) => t.file === last.file);
   if (!any && !mine) return;
-  if (mine && !mine.s.finished) pick = { t: mine, stage: stageText(last) };
+  if (mine && !mine.s.finished) pick = { t: mine, href: withStage(mine.file, last), stage: stageText(last) };
   else {
     const from = tiles.reduce((k, t, i) => (t.s.started ? i : k), -1);                 // the last chapter that was opened
     const next = tiles.slice(0, from + 1).find((t) => t.s.started && !t.s.finished) || tiles[from + 1];
     if (next) pick = { t: next, stage: next.s.of ? fmt(T.stage, { n: Math.min(next.s.done + 1, next.s.of), of: next.s.of }) : '' };
   }
-  if (pick) show(pick.t.file, pick.t.num != null ? pick.t.num : ((pick.t.box.querySelector('.l-num') || {}).textContent || '').trim(), tileTitle(pick.t.a), pick.stage);
+  if (pick) show(pick.href || pick.t.file, pick.t.num != null ? pick.t.num : ((pick.t.box.querySelector('.l-num') || {}).textContent || '').trim(), tileTitle(pick.t.a), pick.stage);
 })();

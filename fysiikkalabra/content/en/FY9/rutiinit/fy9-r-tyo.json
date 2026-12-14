@@ -1,0 +1,48 @@
+{
+ "v": 1,
+ "nimi": "Work done by a force",
+ "variantit": {
+  "tyo-m": {
+   "tilanne": {
+    "laatikko": "In a storeroom a crate is pushed horizontally along the floor. The pushing force is ${{F}}\\,\\text{N}$ and the crate moves a distance of ${{s}}\\,\\text{m}$. The force is along the motion.",
+    "kelkka": "A child pulls a sled horizontally on snow with a force of ${{F}}\\,\\text{N}$ for a distance of ${{s}}\\,\\text{m}$. The force is assumed to be along the motion.",
+    "koysi": "A box is lifted steadily upwards with a rope. The force of the rope is ${{F}}\\,\\text{N}$ and the box rises ${{s}}\\,\\text{m}$. The force is along the motion."
+   },
+   "kysymys": "Calculate the work done by the force in $\\text{J}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $F={{F}}\\,\\text{N}$, $s={{s}}\\,\\text{m}$. Asked: the work $W$ done by the force in $\\text{J}$.",
+    "**Principle.** When a constant force points along the motion, the work it does is the force times the distance.",
+    "**Formula.** $W=Fs$",
+    "**Conversions.** Not needed: the force is in newtons and the distance in metres.",
+    "**Substitution.** $W={{F}}\\,\\text{N}\\cdot{{s}}\\,\\text{m}$",
+    "**Answer.** $W={{a}}\\,\\text{J}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $\\dfrac{W}{s}=\\dfrac{ {{a}}\\,\\text{J} }{ {{s}}\\,\\text{m} }\\approx{{F}}\\,\\text{N}$."
+   ]
+  },
+  "tyo-cm": {
+   "tilanne": {
+    "laatikko": "A desk drawer is pulled out with a force of ${{F}}\\,\\text{N}$. The drawer moves ${{s}}\\,\\text{cm}$. The force is along the motion.",
+    "kassi": "A shopping bag is lifted steadily from the floor onto a table. The lifting force is ${{F}}\\,\\text{N}$ and the bag rises ${{s}}\\,\\text{cm}$. The force is along the motion.",
+    "karry": "A shopping trolley is pushed horizontally with a force of ${{F}}\\,\\text{N}$ for ${{s}}\\,\\text{cm}$. The force is along the motion."
+   },
+   "kysymys": "Calculate the work done by the force in $\\text{J}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $F={{F}}\\,\\text{N}$, $s={{s}}\\,\\text{cm}$. Asked: the work $W$ done by the force in $\\text{J}$.",
+    "**Principle.** When a constant force points along the motion, the work it does is the force times the distance.",
+    "**Formula.** $W=Fs$",
+    "**Conversions.** The distance is in centimetres, but work in joules needs $\\text{N}$ and $\\text{m}$: $1\\,\\text{cm}=0.01\\,\\text{m}$, so $s={{s}}\\cdot0.01\\,\\text{m}$.",
+    "**Substitution.** $W={{F}}\\,\\text{N}\\cdot{{s}}\\cdot0.01\\,\\text{m}$",
+    "**Answer.** $W={{a}}\\,\\text{J}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $\\dfrac{W}{s}=\\dfrac{ {{a}}\\,\\text{J} }{ {{s}}\\cdot0.01\\,\\text{m} }\\approx{{F}}\\,\\text{N}$."
+   ]
+  }
+ },
+ "virheet": {
+  "tyo-jaettu": "The force divided by the distance is not work. Work is the product of force and distance: $W=Fs$.",
+  "tyo-summa": "The sum of force and distance is not work. Work is the product of force and distance: $W=Fs$.",
+  "tyo-cm-ei-muunnosta": "The distance is still in centimetres. Convert it to metres: $1\\,\\text{cm}=0.01\\,\\text{m}$, then the work comes out in joules.",
+  "tyo-cm-kerrottu": "The conversion went the wrong way. Centimetres become metres by dividing by 100, not multiplying: $s_\\text{m}=s_\\text{cm}/100$.",
+  "tyo-cm-kerroin-10": "The conversion factor is wrong. One centimetre is $0.01\\,\\text{m}$, not $0.1\\,\\text{m}$.",
+  "tyo-cm-jaettu": "The force divided by the distance is not work. Work is the product of force and distance: $W=Fs$."
+ }
+}
