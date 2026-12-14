@@ -1,0 +1,311 @@
+{
+  "level1": [
+    {
+      "id": "fy4-17-L1-01",
+      "level": 1,
+      "core": true,
+      "text": "The volume of a steel block is $2.00\\,\\text{dm}^3$ and its mass $15.6\\,\\text{kg}$. The block is completely under water and sinks towards the bottom. Draw the free-body diagram of the block. How large is the buoyant force on the block?",
+      "answer": 19.62,
+      "unit": "N",
+      "tolerance": 0.02,
+      "fbd": "equations"
+    },
+    {
+      "id": "fy4-17-L1-02",
+      "level": 1,
+      "text": "The mass of a wooden block is $0.450\\,\\text{kg}$. It floats at rest in water. Draw the free-body diagram of the block. How large is the buoyant force on the block?",
+      "answer": 4.4145,
+      "unit": "N",
+      "tolerance": 0.02,
+      "fbd": "equations"
+    },
+    {
+      "id": "fy4-17-L1-03",
+      "level": 1,
+      "core": true,
+      "text": "A wooden block floats at rest in water. Which of the following statements about the forces acting on the block is correct?",
+      "kind": [
+        "concept"
+      ],
+      "answer": "The buoyant force equals the weight and points up, because the net force is zero",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "The buoyant force is greater than the weight, because the block stays at the surface of the water",
+          "feedback": "If the buoyant force were greater than the weight, the net force would point up and the block would accelerate upwards. The block is at rest, so the forces are equal."
+        },
+        {
+          "text": "The buoyant force equals the weight and points up, because the net force is zero",
+          "correct": true,
+          "feedback": "Correct: at rest the net force is zero, so the buoyant force pointing up cancels the weight pointing down."
+        },
+        {
+          "text": "No buoyant force acts on the block, because only a part of it is under water",
+          "feedback": "The buoyant force acts on a body partly inside a liquid too: it is the weight of the water displaced by the part under water. That is exactly what keeps a floating block at the surface."
+        },
+        {
+          "text": "The buoyant force is the weight of the water displaced by the whole volume of the block, although a part of the block is above the water",
+          "feedback": "The displaced water is only in the place of the part under water. A floating block displaces only a part of its volume, and the buoyant force is the weight of the water displaced by this part."
+        }
+      ]
+    },
+    {
+      "id": "fy4-17-L1-04",
+      "level": 1,
+      "text": "The total mass of a balloon and its gas is $5.00\\,\\text{g}$ and the volume of the balloon is $5.00\\,\\text{dm}^3$. The balloon is in room air with a density of $1.29\\,\\text{kg/m}^3$ (MAFY, $0^\\circ\\text{C}$). Draw the free-body diagram of the balloon. How large is the buoyant force on the balloon?",
+      "answer": 0.0632745,
+      "unit": "N",
+      "tolerance": 0.02,
+      "fbd": "equations"
+    },
+    {
+      "id": "fy4-17-L1-05",
+      "level": 1,
+      "text": "A metal body hangs from a spring scale in air, and the reading of the scale is $5.40\\,\\text{N}$. When the body is lowered completely into water, a buoyant force of $2.00\\,\\text{N}$ acts on it. What is the reading of the scale in water when the body is at rest? Draw the free-body diagram of the body.",
+      "answer": 3.4000000000000004,
+      "unit": "N",
+      "tolerance": 0.02,
+      "fbd": "equations"
+    },
+    {
+      "id": "fy4-17-L1-06",
+      "level": 1,
+      "text": "The table gives the reading of a spring scale when a metal body hangs in air and when it is at rest completely under water. The table is example data.\n\nCalculate the volume of the body. Answer in cubic decimetres.",
+      "kind": [
+        "data"
+      ],
+      "answer": 1.4984709480122322,
+      "unit": "dm³",
+      "tolerance": 0.02,
+      "fbd": "equations",
+      "data": {
+        "caption": "Reading of the spring scale",
+        "columns": [
+          "kappale",
+          "$T\\,(\\text{N})$"
+        ],
+        "rows": [
+          [
+            "ilmassa",
+            "21.5"
+          ],
+          [
+            "completely under water",
+            "6.8"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "fy4-17-L1-07",
+      "level": 1,
+      "text": "An object is completely inside a liquid.\n\nDecide which statements are true and which are false.",
+      "kind": [
+        "concept"
+      ],
+      "answer": "1 true, 2 false, 3 true, 4 false, 5 true",
+      "unit": "",
+      "tolerance": 0.02,
+      "statements": [
+        {
+          "text": "The buoyant force equals the weight of the liquid displaced by the object.",
+          "true": true,
+          "feedback": "True: this is Archimedes' principle. An object completely inside a liquid displaces a volume of liquid equal to its whole volume."
+        },
+        {
+          "text": "The buoyant force is greater if the object is made of a heavier substance.",
+          "true": false,
+          "feedback": "False: the buoyant force depends on the density of the liquid and the displaced volume, not on the substance or the weight of the object. Two objects of the same size get the same buoyant force."
+        },
+        {
+          "text": "When the object is moved deeper but it stays completely inside the liquid, the buoyant force does not change.",
+          "true": true,
+          "feedback": "True: the displaced volume stays the same, so the buoyant force stays the same. Pressure increases with depth, but by the same amount on the top and the bottom surface."
+        },
+        {
+          "text": "The buoyant force always equals the weight of the object.",
+          "true": false,
+          "feedback": "False: the buoyant force equals the weight only when the object is at rest in the liquid or floats. For a sinking object the buoyant force is smaller than the weight and for a rising one greater."
+        },
+        {
+          "text": "A buoyant force acts on the object even when it sinks.",
+          "true": true,
+          "feedback": "True: a buoyant force acts on a sinking object too, but it is smaller than the weight. That is why the object feels lighter in water than in air."
+        }
+      ]
+    },
+    {
+      "id": "fy4-17-L1-08",
+      "level": 1,
+      "text": "The volume of a body is $2.00\\,\\text{dm}^3$, and it floats in water so that exactly half of its volume is under water.\n\nA student calculated the buoyant force like this: \"The buoyant force is the weight of the displaced water, so $F_\\text{buoyancy} = \\rho V g = 19.6\\,\\text{N}$.\"\n\nFind the student's error in thinking and calculate the buoyant force correctly. The answer box takes the correct buoyant force.",
+      "kind": [
+        "error"
+      ],
+      "answer": 9.81,
+      "unit": "N",
+      "tolerance": 0.02,
+      "fbd": "equations"
+    }
+  ],
+  "level2": [
+    {
+      "id": "fy4-17-L2-01",
+      "level": 2,
+      "core": true,
+      "text": "The density of a wooden block is $600\\,\\text{kg/m}^3$ and its volume $3.00\\,\\text{dm}^3$. The block floats at rest in water. Draw the free-body diagram of the block. How large a volume of the block is under water? Answer in cubic decimetres.",
+      "answer": 1.8,
+      "unit": "dm³",
+      "tolerance": 0.02,
+      "fbd": "equations"
+    },
+    {
+      "id": "fy4-17-L2-02",
+      "level": 2,
+      "text": "The density of the ice of an ice floe is $917\\,\\text{kg/m}^3$ (MAFY, $0^\\circ\\text{C}$), and the floe floats in fresh water. Draw the free-body diagram of the floe. What percentage of the volume of the floe is above the surface of the water?",
+      "answer": 8.299999999999997,
+      "unit": "%",
+      "tolerance": 0.02,
+      "fbd": "equations"
+    },
+    {
+      "id": "fy4-17-L2-03",
+      "level": 2,
+      "text": "A cargo ship floats in sea water. The mass of the ship with its cargo is $5.00 \\cdot 10^3$ tonnes. The density of sea water is $1.02 \\cdot 10^3\\,\\text{kg/m}^3$ (MAFY). Draw the free-body diagram of the ship. How large a volume of water does the ship displace? Answer in cubic metres.",
+      "answer": 4901.9607843137255,
+      "unit": "m³",
+      "tolerance": 0.02,
+      "fbd": "equations"
+    },
+    {
+      "id": "fy4-17-L2-04",
+      "level": 2,
+      "text": "A metal body hanging from a spring scale is lowered slowly into water. The graph shows the reading $T$ of the scale as a function of how deep the bottom surface of the body is below the surface of the water. The points are example data.\n\nRead from the graph the weight of the body and the magnitude of the buoyant force when the body is completely under water. Calculate the density of the body. Answer in $\\text{kg/m}^3$.",
+      "kind": [
+        "data",
+        "graph",
+        "model"
+      ],
+      "answer": 4000.0,
+      "unit": "kg/m³",
+      "tolerance": 0.03,
+      "fbd": "equations",
+      "figure": "fy4-17/ex-nosto-points"
+    },
+    {
+      "id": "fy4-17-L2-05",
+      "level": 2,
+      "text": "The bottom of a rectangular barge is $6.00\\,\\text{m}$ wide and $20.0\\,\\text{m}$ long, and its sides are vertical. The mass of the barge with its cargo is $1.20 \\cdot 10^5\\,\\text{kg}$, and it floats in fresh water. Draw the free-body diagram of the barge. How deep is the bottom of the barge below the surface of the water?",
+      "answer": 1.0,
+      "unit": "m",
+      "tolerance": 0.02,
+      "fbd": "equations"
+    },
+    {
+      "id": "fy4-17-L2-06",
+      "level": 2,
+      "text": "A ship moves from a river into the sea. In the river the water is fresh and in the sea salty, so the density of sea water is $1.02 \\cdot 10^3\\,\\text{kg/m}^3$, slightly greater than that of fresh water. The mass of the ship with its cargo does not change. What happens to the depth of the ship?",
+      "kind": [
+        "concept",
+        "reasoning"
+      ],
+      "answer": "The ship rises slightly higher, because it displaces a smaller volume to support the same weight",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "The ship sinks deeper, because salt water is heavier",
+          "feedback": "The density of salt water is greater, so the same weight is supported by a smaller displaced volume. The buoyant force still equals the weight of the ship, but the ship does not need to be submerged as deep."
+        },
+        {
+          "text": "The ship rises slightly higher, because it displaces a smaller volume to support the same weight",
+          "correct": true,
+          "feedback": "Correct: the buoyant force equals the weight of the ship, $\\rho V_\\text{disp} g = G$. When the density $\\rho$ increases and the weight stays the same, the displaced volume $V_\\text{disp}$ decreases."
+        },
+        {
+          "text": "The depth of the ship does not change, because the weight of the ship does not change",
+          "feedback": "The weight does not change, but the buoyant force also depends on the density of the liquid. With the same displaced volume sea water would give a buoyant force greater than the weight, so the ship rises until the buoyant force again equals the weight."
+        },
+        {
+          "text": "The ship sinks deeper, because waves in the sea press it down",
+          "feedback": "Even in a calm sea the depth of the ship changes because of the density. The buoyant force is caused by the pressure of the liquid, and a greater density gives the same buoyant force with a smaller submersion; waves are not part of this problem."
+        }
+      ]
+    },
+    {
+      "id": "fy4-17-L2-07",
+      "level": 2,
+      "text": "The mass of the shell of a helium balloon is $2.00\\,\\text{kg}$ and the volume of the balloon is $10.0\\,\\text{m}^3$. The density of helium is $0.179\\,\\text{kg/m}^3$ and that of air $1.29\\,\\text{kg/m}^3$. The balloon hovers in place in the air when a load is attached to it. Draw the free-body diagram of the balloon and the load as one body. How large is the mass of the load? Answer in kilograms.",
+      "answer": 9.11,
+      "unit": "kg",
+      "tolerance": 0.02,
+      "fbd": "equations"
+    }
+  ],
+  "level3": [
+    {
+      "id": "fy4-17-L3-01",
+      "level": 3,
+      "text": "The whole volume of an iceberg is $1.00 \\cdot 10^5\\,\\text{m}^3$. The density of ice is $917\\,\\text{kg/m}^3$ and that of sea water $1.02 \\cdot 10^3\\,\\text{kg/m}^3$ (MAFY). The iceberg floats at rest in sea water. Draw the free-body diagram of the iceberg. How large a volume of the iceberg is above the surface of the water? Answer in cubic metres.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": 10098.039215686273,
+      "unit": "m³",
+      "tolerance": 0.02,
+      "fbd": "equations"
+    },
+    {
+      "id": "fy4-17-L3-02",
+      "level": 3,
+      "text": "A boat with a stone in it floats in a pond. The mass of the stone is $2.00\\,\\text{kg}$ and its density $2.50 \\cdot 10^3\\,\\text{kg/m}^3$. The stone is thrown from the boat into the water, and it sinks to the bottom. The density of water is $1000\\,\\text{kg/m}^3$. Draw the free-body diagram of the boat and the stone together before the throw. By how much does the volume of water displaced by the boat and the stone together decrease? Answer in cubic decimetres.",
+      "kind": [
+        "reasoning",
+        "model"
+      ],
+      "answer": 1.2000000000000002,
+      "unit": "dm³",
+      "tolerance": 0.02,
+      "fbd": "equations"
+    },
+    {
+      "id": "fy4-17-L3-03",
+      "level": 3,
+      "text": "A raft is made of eight pine logs. The volume of each log is $0.150\\,\\text{m}^3$ and its density $520\\,\\text{kg/m}^3$. The raft floats in fresh water. Draw the free-body diagram of the raft when it is just barely completely under water with its load. How large a mass can be loaded onto the raft? Answer in kilograms.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": 576.0,
+      "unit": "kg",
+      "tolerance": 0.02,
+      "fbd": "equations"
+    },
+    {
+      "id": "fy4-17-L3-04",
+      "level": 3,
+      "text": "The side of a cube is $0.200\\,\\text{m}$, and it is completely under water so that its top surface is at a depth of $0.150\\,\\text{m}$. The pressure of water $p = p_0 + \\rho g h$ acts perpendicularly on every surface of the cube. The forces on the side surfaces cancel each other. Calculate the force caused by the pressure difference between the top and bottom surfaces, which pushes the cube upwards. Answer in newtons.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": 78.48000000000002,
+      "unit": "N",
+      "tolerance": 0.02
+    },
+    {
+      "id": "fy4-17-L3-05",
+      "level": 3,
+      "text": "The density of a wooden ball is $600\\,\\text{kg/m}^3$. The ball is held deep under water and released from rest. Draw the free-body diagram of the ball just after the release. What is the acceleration of the ball just after the release? The resistance of the liquid and the motion of the surrounding water are ignored. Answer in $\\text{m/s}^2$.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": 6.540000000000001,
+      "unit": "m/s²",
+      "tolerance": 0.02,
+      "fbd": "equations"
+    }
+  ]
+}
