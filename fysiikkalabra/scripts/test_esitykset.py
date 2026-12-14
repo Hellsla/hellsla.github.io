@@ -5,9 +5,9 @@
   python scripts/test_esitykset.py --only flare    one presentation (file name without .html)
   python scripts/test_esitykset.py --selftest        plants faults in a copy and checks that the static checks find them
   python scripts/test_esitykset.py --update-baseline   rewrite the slide and step counts in scripts/esitykset_tila/*.json
+  python scripts/test_esitykset.py --update-known      rewrite the measures of the known defects (after a fix that left one smaller)
 
-Until now nothing tested the presentations: scripts/ci_scope.py counted assets/shared/esitykset/** as "shared by every page" and built
-no check of them. This test needs no build: it serves the folder from a temporary tree of symbolic links shaped like the published
+This test needs no build: it serves the folder from a temporary tree of symbolic links shaped like the published
 site (esitykset/, vendor/, brand/, pics/), so it runs in seconds and a change to a presentation can be tested alone.
 
 Static (every esitykset/*.html except the list):
@@ -25,9 +25,13 @@ In a browser, per presentation, language and width (reduced motion, so no wait f
   - at 390 px a sideways swipe on a box that scrolls sideways does not change the slide (CDP touch events)
   - the animation of kehitystyon-organisointi fits the phone's width
   - printing a deck of kalvot.js gives one page per slide
-The `known` of each scripts/esitykset_tila/<deck>.json holds the defects the audit of 2026-12-13 found (docs/audits/2026-12-13-esitykset/A-auditointi.md): each is expected to fail and is
-counted, not hidden; when one is fixed its check passes and this test then FAILS until the line is removed from KNOWN (so nobody forgets
-to). A new failure that is not in KNOWN fails at once. Exit status 1 on any failure."""
+The `known` of each scripts/esitykset_tila/<deck>.json holds defects found by the audit of 2026-12-13 (docs/audits/2026-12-13-esitykset/A-auditointi.md):
+each is expected to fail and is counted, not hidden. A known defect carries what it measured (the smallest text in px, the width of the SVG,
+the number of slides that overflow): a check that fails by another measure fails the test, so a new or a worse fault cannot hide under a
+known one. When one is fixed its check passes and the test FAILS until the line is removed. A failure that is not known fails at once.
+A test that walked nothing is a failure: no presentation, an unknown --only name, or an arrow key that stops moving fails too.
+Not checked here: that scripts/build.py copies the folder into site/esitykset (build.py:66, no build-level test).
+Exit status 1 on any failure."""
 import argparse, functools, glob, http.server, json, os, pathlib, re, socketserver, sys, tempfile, threading
 
 HERE = pathlib.Path(__file__).resolve().parent
@@ -52,11 +56,24 @@ failures = []
 seen = set()
 
 
-def check(name, ok, detail=""):
+measured = {}                                          # check name -> what a known defect measured this run (--update-known)
+
+
+def known_row(name):
+    k = KNOWN[name]
+    return (k["row"], k.get("measure")) if isinstance(k, dict) else (k, None)
+
+
+def check(name, ok, detail="", measure=None):
+    """measure: a number that says how bad a defect is (px, count); a known defect must fail by exactly the measure its file records."""
     global passed, failed, xfailed
     seen.add(name)
     if name in KNOWN:
-        if ok: failed += 1; failures.append(f"{name}: expected to fail ({KNOWN[name]}) but passes: remove it from KNOWN")
+        row, want = known_row(name)
+        if measure is not None: measured[name] = measure
+        if ok: failed += 1; failures.append(f"{name}: expected to fail ({row}) but passes: remove it from the known defects of its esitykset_tila file")
+        elif want is not None and measure != want:
+            failed += 1; failures.append(f"{name}: the known defect ({row}) measured {want}, now {measure}: a new or a worse fault, or a fix that left one smaller (--update-known)")
         else: xfailed += 1
         return
     if ok: passed += 1
@@ -156,9 +173,9 @@ def serve():
     return srv, f"http://127.0.0.1:{srv.server_address[1]}/esitykset/"
 
 
-def walk(page, k):
-    """Every slide and reveal state, forward with the arrow key. Returns the list of metrics, the number of slides and of reveal steps."""
-    seen, ms, steps = None, [], 0
+def walk(page):
+    """Every slide and reveal state, forward with the arrow key until the state stops changing. Returns the metrics of every state."""
+    seen, ms = None, []
     for _ in range(400):
         st = page.evaluate(STATE)
         if st == seen: break
@@ -183,13 +200,13 @@ def swipe(ctx, page, x, y, dx):
     page.wait_for_timeout(150)
 
 
-def browser(names, base, widths, only_baseline=False, update=False):
+def browser(names, base, widths, update=False, update_known=False):
     from playwright.sync_api import sync_playwright
     tila = load_tila(); newbase = {}
     with sync_playwright() as pw:
         b = launch(pw)
         for n in names:
-            src = (EX / f"{n}.html").read_text(); k = kind(src); two = k != "scenes" or True
+            src = (EX / f"{n}.html").read_text(); k = kind(src)
             for lang in ("fi", "en"):
                 for (w, h) in widths:
                     mobile = w < 760
@@ -204,22 +221,25 @@ def browser(names, base, widths, only_baseline=False, update=False):
                         geo = p.evaluate("""() => { const sv = document.getElementById('sv'), r = sv.getBoundingClientRect(), par = sv.parentElement;
                           return [r.width, par.clientWidth, document.documentElement.scrollWidth, document.documentElement.clientWidth]; }""")
                         check(f"scenes:{tag}:no-page-scroll", geo[2] <= geo[3] + 1, str(geo))
-                        if mobile and lang == "fi": check(f"phone-fit:{n}", geo[0] <= geo[1] + 1, f"the SVG is {geo[0]:.0f} px in a box of {geo[1]} px")
+                        if mobile and lang == "fi": check(f"phone-fit:{n}", geo[0] <= geo[1] + 1, f"the SVG is {geo[0]:.0f} px in a box of {geo[1]} px", measure=round(geo[0]))
                         check(f"scenes:{tag}:no-errors", not errs, "; ".join(errs[:3]))
                         ctx.close(); continue
-                    ms = walk(p, k)
+                    ms = walk(p)
                     sl, st = counts(p)
+                    last = int(ms[-1]["id"].split("|")[0])
+                    need = sl + st if k == "kalvot" else sl     # kalvot.js: a state per slide and per reveal step; the other engine also has sub-steps of its own
+                    check(f"walk:{tag}:reached-end", last == sl and len(ms) >= need, f"the arrow key ended on slide {last} of {sl} after {len(ms)} states (at least {need} expected)")
                     if lang == "fi" and w == widths[0][0]:
                         newbase[n] = {"slides": sl, "steps": st}
                         if not update: check(f"counts:{n}", (tila.get(n, {}).get("slides"), tila.get(n, {}).get("steps")) == (sl, st), f"{sl} slides and {st} steps, scripts/esitykset_tila/{n}.json has {tila.get(n, {}).get('slides')} and {tila.get(n, {}).get('steps')}")
                     check(f"walk:{tag}:no-errors", not errs, "; ".join(errs[:3]))
                     check(f"walk:{tag}:no-page-scroll", not any(m["docX"] for m in ms), "the page scrolls sideways at " + ", ".join(m["id"] for m in ms if m["docX"])[:80])
                     over = [(m["id"], m["over"][:2]) for m in ms if m["over"]]
-                    check(f"walk:{tag}:inside-slide", not over, f"{over[:3]}")
+                    check(f"walk:{tag}:inside-slide", not over, f"{over[:3]}", measure=len(over))
                     check(f"walk:{tag}:no-broken-image", not any(m["broken"] for m in ms), str([m["broken"] for m in ms if m["broken"]][:2]))
                     check(f"walk:{tag}:hidden-focus", not any(m["hidden"] for m in ms), "a focusable element in a step not shown yet")
                     small = min(m["small"] for m in ms)
-                    check(f"walk:{tag}:text-size", small >= 10, f"the smallest text is {small:.1f} px")
+                    check(f"walk:{tag}:text-size", small >= 10, f"the smallest text is {small:.1f} px", measure=round(small, 1))
                     if mobile and lang == "fi" and k == "kalvot":
                         check_swipes(ctx, p, base, n, lang, ms)
                     ctx.close()
@@ -236,7 +256,7 @@ def browser(names, base, widths, only_baseline=False, update=False):
                 url = p.evaluate("() => location.search + location.hash")
                 check(f"langurl:{n}", "lang=fi" in url, f"the address after the language button is {url!r}")
                 p.goto(f"{base}{n}.html?lang=en#5"); p.wait_for_timeout(300)
-                check(f"deeplink:{n}", False, "scenes have no addresses") if f"deeplink:{n}" in KNOWN else None
+                check(f"deeplink:{n}", False, "the scenes of an animation have no addresses (#n opens nothing)")   # fails by design until 87.4 gives them addresses
                 ctx2.close(); continue
             cur = p.evaluate(STATE).split("|")[0]
             check(f"deeplink:{n}", cur == "5" and p.evaluate("document.documentElement.lang") == "en", f"slide {cur}")
@@ -256,6 +276,13 @@ def browser(names, base, widths, only_baseline=False, update=False):
             t = tila.get(n, {}); t.update(c); t.setdefault("known", {})
             (TILA / f"{n}.json").write_text(json.dumps(t, indent=1, ensure_ascii=False, sort_keys=True) + "\n")
         print("wrote scripts/esitykset_tila/")
+    if update_known:
+        for f in TILA.glob("*.json"):
+            t = json.loads(f.read_text()); kn = t.get("known", {})
+            for key in list(kn):
+                if key in measured: kn[key] = {"row": known_row(key)[0], "measure": measured[key]}
+            f.write_text(json.dumps(t, indent=1, ensure_ascii=False, sort_keys=True) + "\n")
+        print("wrote the measures of the known defects")
 
 
 def check_swipes(ctx, page, base, n, lang, ms):
@@ -290,14 +317,15 @@ def selftest():
 
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("--only"); ap.add_argument("--wide", action="store_true"); ap.add_argument("--update-baseline", action="store_true"); ap.add_argument("--selftest", action="store_true")
+    ap = argparse.ArgumentParser(); ap.add_argument("--only"); ap.add_argument("--wide", action="store_true"); ap.add_argument("--update-baseline", action="store_true"); ap.add_argument("--selftest", action="store_true"); ap.add_argument("--update-known", action="store_true")
     a = ap.parse_args()
     if a.selftest: selftest()
     names = [n for n in decks() if not a.only or n == a.only]
+    if not names: sys.exit(f"no presentation to test ({'unknown --only ' + a.only if a.only else 'esitykset/ holds none'})")
     static(names)
     srv, base = serve()
     widths = [(1280, 720), (390, 844)] + ([(1920, 1080)] if a.wide else [])
-    browser(names, base, widths, update=a.update_baseline)
+    browser(names, base, widths, update=a.update_baseline, update_known=a.update_known)
     srv.shutdown()
     if not a.only:
         for k in sorted(set(KNOWN) - seen): failures.append(f"{k}: in KNOWN but never checked (a stale line)"); globals()["failed"] += 1

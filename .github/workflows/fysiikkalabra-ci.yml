@@ -19,7 +19,7 @@
 #                           run side by side (two processes of one runner; they were one after the other, 7 + 7 minutes), and the grading page, the site artifact
 #                           (no browser job reads it) and its upload are the job `site`, which runs beside plan from the start
 #   site                    the site artifact: its own build of the head commit, the grading page, the upload (`site-preview` / `site`); qa waits for it
-#   checks-1 to -17, figrow  every check that is not one of the browser checks above, in sixteen jobs and the two shards of test_fig_row.py
+#   checks-1 to -17, figrow  every check that is not one of the browser checks above, in seventeen jobs and the two shards of test_fig_row.py
 #                           (2026-12-03, B 196: checks-2 took 47-65 minutes, 19-28 of them test_fig_row.py in one browser; the lint, the
 #                           submission trial and the unit translation pipeline moved out into checks-4 and -5. Work queue 83.2, 2026-12-13:
 #                           the measured step times of a full main run (checks-1 to -3 and -5 took 54-70 minutes each, 14-22 of them the
