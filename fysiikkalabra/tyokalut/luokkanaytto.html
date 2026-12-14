@@ -235,6 +235,9 @@ button:hover{filter:brightness(.975)}
 .note-widget.drawing.erasing .draw-canvas{cursor:cell}
 .pen-bar{display:none;flex-wrap:wrap;align-items:center;gap:6px;padding:8px 18px;border-bottom:1px solid var(--line);background:#f8f9fc}
 .note-widget.drawing .pen-bar{display:flex}
+/* drawing mode (work queue 76.12): the text bar is hidden and one pen bar stays; Peruuta / Tee uudelleen move into it (setPen) */
+.note-widget.drawing .widget-head{display:none}
+.undo-grp,.undo-slot{display:contents}
 .pen-bar button{padding:6px 11px;font-size:13px;background:#fff;border:1px solid var(--line)}
 .pen-bar button.on{background:var(--pink);border-color:var(--pink-strong)}
 .pen-bar .swatch{width:30px;height:30px;padding:0;border:3px solid #fff;box-shadow:0 0 0 1px var(--line)}
@@ -467,8 +470,10 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
           <input id="imageInput" aria-label="Lisää kuva" type="file" accept="image/*" multiple hidden>
           <button id="textSmaller" title="Pienennä tekstiä">A−</button>
           <button id="textLarger" title="Suurenna tekstiä">A+</button>
-          <button id="undoBtn" title="Peruuta viimeisin muutos (Ctrl+Z)" aria-label="Peruuta viimeisin muutos" disabled>Peruuta</button>
-          <button id="redoBtn" title="Tee uudelleen peruttu muutos (Ctrl+Y)" aria-label="Tee uudelleen peruttu muutos" disabled>Tee uudelleen</button>
+          <span class="undo-grp" id="undoGrp">
+            <button id="undoBtn" title="Peruuta viimeisin muutos (Ctrl+Z)" aria-label="Peruuta viimeisin muutos" disabled>Peruuta</button>
+            <button id="redoBtn" title="Tee uudelleen peruttu muutos (Ctrl+Y)" aria-label="Tee uudelleen peruttu muutos" disabled>Tee uudelleen</button>
+          </span>
           <button id="clearText">Tyhjennä</button>
         </div>
       </div>
@@ -495,6 +500,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
         <button class="size" data-size="14" title="Paksu" aria-label="Paksu"><i style="width:14px;height:14px"></i></button>
         <span class="tb-sep"></span>
         <button id="eraserBtn" title="Pyyhekumi: pyyhi viivoja">Pyyhekumi</button>
+        <span id="undoSlot" class="undo-slot"></span>
         <button id="clearDrawBtn" title="Poista kaikki piirrokset">Tyhjennä piirros</button>
         <button id="penDoneBtn" title="Lopeta piirtäminen (Esc)">Valmis</button>
       </div>
@@ -2553,8 +2559,10 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
   canvas.addEventListener('pointerup', endStroke);
   canvas.addEventListener('pointercancel', endStroke);
 
+  const undoGrp = $('#undoGrp'), undoHome = undoGrp.parentNode, undoSlot = $('#undoSlot');
   function setPen(on){
     noteWidget.classList.toggle('drawing', on);
+    if (on) undoSlot.append(undoGrp); else undoHome.insertBefore(undoGrp, $('#clearText'));
     penBtn.classList.toggle('on', on);
     if (on){ closeMath(false); hideImgBar(); editor.blur(); sizeCanvas(); }
     else setEraser(false);

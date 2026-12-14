@@ -35,6 +35,8 @@ In a browser:
     the file format (the undone state is what is saved; an old file opens; no history in any file or storage); no network request
   - pen colours (work queue 76.11, B 423): the pen has the same colours as the text (same hex values, names, titles and aria-labels, same order),
     a stroke in Liila / Ruskea / Musta is saved with that colour and undone like any other, old strokes keep their colour
+  - drawing mode (work queue 76.12, B 428): the text bar is hidden and one pen bar stays: one Kynä, one Tyhjennä (Tyhjennä piirros), Peruuta and Tee uudelleen
+    in the pen bar, Valmis takes everything back (Peruuta and Tee uudelleen back in the text bar, history kept); only visibility changed; at 390 and 360 px the drawing area is large
   - 390 px wide: the card fits the screen, the buttons are at least 40 px high, nothing sticks out
 Exit status 1 on any failure."""
 import os, pathlib, sys
@@ -914,6 +916,32 @@ with sync_playwright() as pw:
     page.click("#undoBtn"); page.click("#undoBtn"); page.click("#undoBtn")
     check(page.evaluate(INK) == 0, "pen colours: strokes in the new colours are undone like any other")
     ctx.close()
+
+    # ---- drawing mode: one pen bar (work queue 76.12, B 428) -------------------------------------------------------------
+    VIS = "(sel) => [...document.querySelectorAll(sel)].filter(e => { const r = e.getBoundingClientRect(); const cs = getComputedStyle(e); return r.width > 0 && r.height > 0 && cs.visibility !== 'hidden'; })"
+    for (w, h, touch) in ((1280, 720, False), (390, 780, True), (360, 740, True)):
+        ctx, page, reqs, errs = board_page(w, h, touch=touch)
+        type_step(page, "Teksti")
+        page.click("#penBtn"); stroke(page, 30, 40, 250); stroke(page, 60, 40, 250)
+        vis = lambda sel: page.evaluate(f"({VIS})({sel!r}).map(e => (e.id || e.className) + ':' + e.textContent.trim())")
+        check(vis("#fmtBar, #addMathBtn, #toolbarBtn, #addImageBtn, #penBtn, #textSmaller, #textLarger, #clearText") == [], f"drawing mode ({w}): the text bar is hidden ({vis('#fmtBar, #penBtn, #clearText')})")
+        kyna = [t for t in vis("button") if "Kynä" in t]
+        tyh = [t for t in vis("button") if t.split(":", 1)[1].startswith("Tyhjennä")]
+        check(len(kyna) == 1 and len(tyh) == 1, f"drawing mode ({w}): one Kynä and one Tyhjennä button are visible ({kyna}, {tyh})")
+        inbar = page.evaluate(f"({VIS})('#penBar #undoBtn, #penBar #redoBtn, #penBar #eraserBtn, #penBar #penDoneBtn, #penBar .swatch, #penBar .size, #penBar .tool').length")
+        check(inbar == 5 + 9 + 3 + 4 and page.evaluate("!!document.querySelector('#penBar #undoGrp')"), f"drawing mode ({w}): the pen bar holds the tools, 9 colours, 3 sizes, Pyyhekumi, Peruuta, Tee uudelleen and Valmis ({inbar})")
+        area = page.evaluate("(() => { const r = document.getElementById('noteBody').getBoundingClientRect(); return Math.min(r.bottom, innerHeight) - Math.max(r.top, 0); })()")
+        check(area >= (400 if w == 1280 else 250 if w == 390 else 200), f"drawing mode ({w}): the drawing area is large ({area:.0f} px)")
+        ink2 = page.evaluate(INK)
+        page.click("#undoBtn"); check(page.evaluate(INK) < ink2 and not page.is_disabled("#redoBtn"), f"drawing mode ({w}): Peruuta in the pen bar removes the last stroke")
+        page.click("#redoBtn"); check(page.evaluate(INK) == ink2, f"drawing mode ({w}): Tee uudelleen in the pen bar brings it back")
+        page.click("#penDoneBtn")
+        back = page.evaluate("!!document.querySelector('.widget-tools #undoGrp') && !document.querySelector('#penBar #undoGrp')")
+        check(back and len(vis("#fmtBar, #penBtn, #clearText, #undoBtn, #redoBtn")) == 5 and vis("#penBar") == [], f"drawing mode ({w}): Valmis brings the text bar back with Peruuta and Tee uudelleen")
+        page.click("#undoBtn"); check(page.evaluate(INK) < ink2, f"drawing mode ({w}): the history survived leaving the drawing mode")
+        if SHOTS:
+            os.makedirs(SHOTS, exist_ok=True)
+        ctx.close()
     br.close()
 
 print("FAILED" if fails else "all ok")
