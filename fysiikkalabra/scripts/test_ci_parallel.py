@@ -28,7 +28,20 @@ check("job names of a matrix are unique", len({j["name"] for j in full["layout"]
 check("the widths are the eight of NOTES.md §8", cp.WIDTHS.split() == "360 390 640 768 1024 1280 1440 1920".split())
 check("a full run's simulation shards are 0/n … n-1/n", full["sims"] == [f"{i}/{cp.SIMS_SHARDS}" for i in range(cp.SIMS_SHARDS)])
 check("a few pages: one job per check, all eight widths in it", few == {"sims": ["0/1"], "layout": [{"name": "all widths", "widths": cp.WIDTHS, "shard": "0/1"}], "inquiry": ["0/1"], "simtext": ["0/1"]})
-check("many pages: every width still planned", sorted(w for j in many["layout"] for w in j["widths"].split()) == sorted(cp.WIDTHS.split()) and len(many["sims"]) == 5 and len(many["inquiry"]) == 2)
+check("many pages: every width still planned", sorted(w for j in many["layout"] for w in j["widths"].split()) == sorted(cp.WIDTHS.split()) and len(many["sims"]) == 5 and many["inquiry"] == ["0/1"])   # sixty ids that are no lesson: no inquiry unit, one job (83.6)
+# work queue 83.6: the inquiry jobs follow the number of units the run tests (4 per job, at most INQUIRY_SHARDS), and every unit is in exactly one of them
+real = cp.universe("inquiry")
+check("the checkout has inquiry units", len(real) > 100, str(len(real)))
+smoke = " ".join(sorted(real)[::11][:10])   # ten lessons, as a shared pull request's sample
+p10 = cp.plan(smoke)["inquiry"]
+check("ten units: three inquiry jobs of at most four units", p10 == ["0/3", "1/3", "2/3"] and max(len(cp.select(real, smoke, s)[1]) for s in p10) <= cp.INQUIRY_UNITS, str(p10))
+check("a full run: INQUIRY_SHARDS jobs, none over 15 units", cp.INQUIRY_SHARDS >= 8 and full["inquiry"] == [f"{i}/{cp.INQUIRY_SHARDS}" for i in range(cp.INQUIRY_SHARDS)] and max(len(cp.select(real, "full", s)[1]) for s in full["inquiry"]) <= 15)
+for k in (0, 1, 4, 5, 9, 12, 33, 200):
+    ids = sorted(real)[:k] if k <= len(real) else sorted(real) + [f"x-{i}" for i in range(k - len(real))]
+    cp_universe, cp.universe = cp.universe, (lambda kind, root=cp.ROOT, _ids=ids: {i: [] for i in _ids} if kind == "inquiry" else cp_universe(kind, root))
+    try: n = cp.inquiry_shards(" ".join(ids) if ids else "none-1"); sh = [f"{i}/{n}" for i in range(n)]; got = [u for s in sh for u in cp.select({i: [] for i in ids}, " ".join(ids) or "none-1", s)[1]]
+    finally: cp.universe = cp_universe
+    check(f"{k} inquiry units: {n} jobs, each unit in exactly one, none over {cp.INQUIRY_UNITS} unless capped", sorted(got) == sorted(ids) and 1 <= n <= cp.INQUIRY_SHARDS and (n == cp.INQUIRY_SHARDS or max(len(cp.select({i: [] for i in ids}, " ".join(ids) or "none-1", s)[1]) for s in sh) <= cp.INQUIRY_UNITS), str((n, len(got))))
 check("no page: no browser job", none == {"sims": [], "layout": [], "inquiry": [], "simtext": []})
 check("a full run's picture-text shards are 0/n … n-1/n", full["simtext"] == [f"{i}/{cp.SIMTEXT_SHARDS}" for i in range(cp.SIMTEXT_SHARDS)] and many["simtext"] == ["0/1"])
 check("picture-text: the verdict lines are PASS|FAIL <page>", cp.verdict("simtext", ["preview/fy4-1"], None, 0, "PASS preview/fy4-1 23 labels\n")[0] and not cp.verdict("simtext", ["preview/fy4-1"], None, 1, "FAIL preview/fy4-1\n")[0])
