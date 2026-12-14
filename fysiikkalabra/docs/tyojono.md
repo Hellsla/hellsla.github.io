@@ -81,6 +81,7 @@ FY8 tehty (0f-PR claude/fy8-0f: fy8-1, 2, 4–16; `docs/audits/2026-11-18-8j-FY8
 FY1:n fy1-1 ja fy1-8 TEHTY (#935) ja fy2-1 TEHTY (#937), yhdistetty 2026-11-30 (ks. kohta 43; kohdan 20 "ohitetaan" korvautui). Sääntö: `herata`-vaiheen retrieval-`choice` kysyy pohjatietoa saman ilmiön kautta. Lopuksi sivupohjan muutos:
 Pohdinnan järjestys ilmiö → kertaustehtävä → pohdintakysymys (`inquiry.py`/js; kirjataan `docs/inquiry.md`:hen).
 ## 8l-b. "Esimerkkiaineisto" pois otsikoista (opettaja 2026-11-16)
+**Varattu: claude/8l-b-fy6-11-alkukirjain** (fy6-11 `solutions.md` alkukirjain; FY14 fotonin en-kehote jo tehty, tarkistettu 2026-12-13).
 `caption-label` tunnistaa kaikki muodot (#658); poistettu FY1, FY2, FY4, FY6, FY7, FY8 (fy8-2, fi, fi-easy, en; 0f-PR claude/fy8-0f). FY5 tehty (0f-PR #671). FY3: tehtävien text-kentät tehty (PR #742). Jäljellä muut kurssit:
 otsikot `reviews.caption_label_free`-funktiolla ja `reviews.py carry <id> --exercises [--lang]`; tehdään kurssin muiden töiden mukana (0f).
 Tehty (PR #852, 2026-11-24): tehtävätekstien ja tutkimusvaiheen alkuetuliite "Esimerkkiaineisto:" / "Example data:" pois fi, fi-easy ja en: fy1-6 (tutkimusvaihe), fy4-16, fy5-10, fy6-1, fy6-5, fy6-11, fy8-4, fy8-5, fy8-7, fy8-16 (tehtävät); delta-katselmoinnit PASS. Ei carry-reittiä: jäljellä ei ollut `caption`-kenttiä.
