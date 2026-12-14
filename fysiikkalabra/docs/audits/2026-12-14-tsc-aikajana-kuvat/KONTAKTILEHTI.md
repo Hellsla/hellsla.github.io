@@ -52,14 +52,14 @@ Sarakkeet: # · tapahtuma · ehdokas · lähdesivu · tekijä/credit · lupa · 
 
 ## Yhteenveto
 
-| Luokka | Lukumäärä |
-|---|---|
-| Varma valokuva (lupa varmistettu kuvasivulta) | **0** |
-| Ehkä (sopiva kuva todennäköinen, lupa/tunniste varmistettava) | 21 (rivit 3–10, 12–22, 24–25, mukaan lukien 9) |
-| Jää piirretyksi | 2 (rivit 1 ja 11; rivi 2 todennäköisesti myös) |
-| Jo mukana PR #1358:ssa | 3 (Artemis I, ISS ×2 kuvakorttia, Perseverance-itsekuva Ingenuity-kortissa) |
+| Luokka | Lukumäärä | Rivit |
+|---|---|---|
+| Varma valokuva (lupa varmistettu kuvasivulta) | **0** | – |
+| Jo PR #1358:ssa oleva NASA-kuva, lupa vain PR:n oman lähderivin varassa | 1 | 23 |
+| Ehkä (sopiva kuva todennäköinen, lupa ja tunniste varmistettava) | 21 | 3–10, 12–22, 24, 25 |
+| Jää piirretyksi (ei selvää kuvaa) | 3 | 1, 2, 11 |
 
-Lukujen laskenta: 25 tapahtumaa = 1 ei kuvaa (1), 2 ei kuvaa/jää piirretyksi todennäköisesti (2, 11), loput ehkä; yksikään ei ole "varma" koska lupia ei voitu lukea.
+Yhteensä 25. Rivit 18–25 perustuvat vain ennakkotietoon (hakuagentin tulos katosi uudelleenkäynnistyksessä).
 
 ## Ehdotus opettajalle
 
