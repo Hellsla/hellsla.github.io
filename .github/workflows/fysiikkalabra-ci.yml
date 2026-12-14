@@ -2,11 +2,13 @@
 # tests, check answer positions, carried reviews and that the build is deterministic. No AI task repeats these checks.
 # This repository serves GitHub Pages from its root branch (the teacher's other sites). Ruukkilabra itself is published at
 # https://ruukkilab.fi/ by .github/workflows/ruukkilabra-deploy.yml after this workflow has passed on main (teacher 2026-11-04).
-# Since 2026-11-11 a push to main is scoped like a pull request (against the commit main had before the push), and a shared
-# change tests a fixed sample of pages (ci_scope.py SMOKE) instead of the whole site; the whole site is tested weekly and by hand.
+# Since 2026-11-11 a push to main is scoped like a pull request, and a shared change on a pull request tests a fixed sample of pages (ci_scope.py
+# SMOKE). Work queue 83.3 (teacher 2026-12-13, B 415): on main the comparison is the last commit of main whose run PASSED (not github.event.before,
+# which skips what a replaced or failed run left untested), a shared change on main is a full run, and the whole site is tested every night
+# (01:30 UTC) and by hand. The plan job always builds and uploads the whole site, so the deploy needs nothing else: only the browser steps are scoped.
 # On a pull request the three browser checks (simulations, inquiry tests, layout at eight widths) test only the pages the
 # change can alter (scripts/ci_scope.py; teacher 2026-11-01); a change to anything shared runs them in full. Every other
-# check, and the whole run on main, weekly and on a manual run, is full. Which pages a change can alter is read from two renders
+# check, the nightly and a manual run is full; a push to main is scoped as in the lines above. Which pages a change can alter is read from two renders
 # of the site (the base commit's and this one's, built in the plan job): site/ is no longer something a pull request builds or commits
 # (work queue 0g PR 2, 2026-11-22). The plan job uploads the head render: `site-preview` on a pull request (open it to see the pages), `site` on
 # main, which ruukkilabra-deploy.yml publishes. A newer push to a pull request cancels its older run.
@@ -50,7 +52,8 @@
 #   docs   every changed file is fysiikkalabra/docs/**: Markdown, images or HTML (not docs/painos, lops2019, figures, clipped-formulas, assessment,
 #          coverage), no symlink, and the diff is not empty (CLAUDE.md rule 4, B 330: no page is built from them). `mode`, `plan` and `light` run;
 #          qa passes only when they did and the plan names no page. checks-1 to -16, figrow and the browser jobs are skipped.
-#   full   anything else, a push to main, the weekly and a manual run: everything, as before. Any doubt is full.
+#   full   anything else, a push to main, the nightly and a manual run: every check; the browser checks of a push to main only for the pages its commits since
+#          the last passed run changed (work queue 83.3), of the nightly and a manual run for the whole site. Any doubt is full.
 # qa recomputes the mode itself and fails if the mode job claimed a lighter one, and fails when a job that must have run was skipped.
 # Inside a full run scripts/ci_scope.py now tests only SMOKE_LIGHT (three pages) plus the pages the renders differ in for a LOCAL shared change: a
 # scripts/test_*.py that opens no browser, a new tyokalut/ file, added lang keys (see its header); every other shared change tests SMOKE as before.
@@ -84,16 +87,17 @@ on:
   pull_request:
     types: [opened, synchronize, reopened, ready_for_review, converted_to_draft]   # the two draft events: a run per change of state (cancel-in-progress below ends the older one)
     paths: ["fysiikkalabra/**", ".github/workflows/fysiikkalabra-ci.yml"]
-  schedule: [{ cron: "0 19 * * 0" }]   # Sunday 21:00 Helsinki (winter time): weekly QA run
+  schedule: [{ cron: "30 1 * * *" }]   # work queue 83.3: the whole site every night (03:30 Helsinki in winter), replacing the weekly run; a red nightly run is a red main
   workflow_dispatch: {}                 # a full run by hand (Actions -> fysiikkalabra-ci -> Run workflow)
 permissions: { contents: read }
 # Work queue 83.2: a pull request's run is cancelled by its own newer push (group per pull request, cancel-in-progress true). Every other run (a push to main,
-# the weekly and a manual run) is in the group of its branch with cancel-in-progress false: a run that is already running is never cancelled by a later push;
+# the nightly and a manual run) is in a group with cancel-in-progress false (below): a run that is already running is never cancelled by a later push;
 # the later runs wait, and of the runs that wait only the newest is kept (GitHub holds one pending run per group: a run in between is cancelled before it
 # starts). That is enough for the site: a run tests and publishes its whole commit, and the commit contains everything merged before it
 # (ruukkilabra-deploy.yml publishes the `site` artifact of the run that passed, and skips a commit older than the live one).
+# Work queue 83.3: the nightly and a manual run have a group of their own (by event): a waiting full run is never replaced by a push's run, nor a push's by it.
 concurrency:
-  group: fysiikkalabra-ci-${{ github.event.pull_request.number || github.ref }}
+  group: fysiikkalabra-ci-${{ github.event.pull_request.number || (github.event_name == 'push' && github.ref) || github.event_name }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 defaults: { run: { working-directory: fysiikkalabra, shell: "bash -e {0}" } }   # bash as before: a container job would otherwise run its steps with sh
 jobs:
@@ -142,6 +146,7 @@ jobs:
     if: needs.mode.outputs.mode != 'draft'   # a draft does no build; the ready run does
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    permissions: { contents: read, actions: read }   # work queue 83.3: a push to main reads the list of its own passed runs
     outputs:
       pages: ${{ steps.scope.outputs.pages }}
       sims: ${{ steps.scope.outputs.sims }}
@@ -163,18 +168,29 @@ jobs:
           echo "head $(( $(date +%s) - t0 )) s" > /tmp/build-times.txt
       - name: which pages the browser checks test (the pages two renders differ in, the base commit's and this one's, or full; scripts/ci_scope.py, teacher 2026-11-01)
         id: scope
+        env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           base=""
           if [ "${{ github.event_name }}" = pull_request ]; then if git rev-parse -q --verify HEAD^2 > /dev/null; then base="HEAD^1"; else base="origin/${{ github.base_ref }}"; fi   # HEAD is the merge commit GitHub made when the branch was pushed: its first parent is the base that merge used; origin/main may have moved on while the run waited, which made every queued pull request look as if it removed the newer pages (2026-12-10)
-          elif [ "${{ github.event_name }}" = push ] && [ -n "${{ github.event.before }}" ] && git cat-file -e "${{ github.event.before }}^{commit}" 2> /dev/null; then base="${{ github.event.before }}"   # a push to main: what changed since the commit main had before it (every commit of the push); an unknown commit falls through to a full run
+          elif [ "${{ github.event_name }}" = push ]; then
+            # work queue 83.3: a push to main is compared with the LAST COMMIT OF MAIN WHOSE RUN PASSED, so every commit since it counts, also one whose run was
+            # replaced by a newer waiting run (concurrency) or failed. the `before` of the push event is the previous push, which may never have been tested. A passed run
+            # vouches for everything up to its commit: a scoped run's own base was such a commit, and the nightly and manual runs are full. No such commit
+            # (the list is empty, the API fails, none is an ancestor): the run is full.
+            if gh api "repos/${{ github.repository }}/actions/workflows/fysiikkalabra-ci.yml/runs?branch=main&status=success&per_page=50" --jq '[.workflow_runs[] | select(.event != "pull_request")][].head_sha' > /tmp/passed-shas.txt 2> /tmp/passed-err.txt; then
+              base=$(python3 scripts/ci_scope.py --pick-base HEAD < /tmp/passed-shas.txt) || base=""
+            else cat /tmp/passed-err.txt; fi
+            [ -n "$base" ] && git cat-file -e "$base^{commit}" 2> /dev/null || base=""
+            echo "last passed commit of main: ${base:-none}" > /tmp/base-note.txt
           fi
-          if [ -z "$base" ]; then pages=full; echo "full run (${{ github.event_name }})" > /tmp/scope.txt
+          if [ -z "$base" ]; then pages=full; echo "full run (${{ github.event_name }}; $(cat /tmp/base-note.txt 2> /dev/null || echo 'no comparison commit'))" > /tmp/scope.txt
           else
             t0=$(date +%s)
             git worktree add --detach /tmp/base-tree "$base" > /dev/null 2>&1
             if (cd /tmp/base-tree/fysiikkalabra && python scripts/build.py > /tmp/build-base.log 2>&1); then
               echo "base $(( $(date +%s) - t0 )) s" >> /tmp/build-times.txt
-              pages=$(python scripts/ci_scope.py "$base" --built /tmp/base-tree/fysiikkalabra/site site 2> /tmp/scope.txt) || { pages=full; echo "scripts/ci_scope.py failed: full run" >> /tmp/scope.txt; }
+              main=""; [ "${{ github.event_name }}" = push ] && main="--main"   # on main a shared change is a full run (work queue 83.3)
+              pages=$(python scripts/ci_scope.py "$base" $main --built /tmp/base-tree/fysiikkalabra/site site 2> /tmp/scope.txt) || { pages=full; echo "scripts/ci_scope.py failed: full run" >> /tmp/scope.txt; }
             else tail -20 /tmp/build-base.log; pages=full; echo "the base commit did not build: full run" > /tmp/scope.txt; fi
           fi
           echo "pages=$pages" >> "$GITHUB_OUTPUT"
