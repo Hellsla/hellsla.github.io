@@ -36,7 +36,7 @@ FIXTURES = {
     # fy8-2 L3-06: the denominator "405 nm · 1,602·10^-19 J/eV" ran out of the box
     "fx-bad-denominator": solution(chain((r"$E_\text{viol}$", r"$= \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{405 \cdot 10^{-9}\,\text{m} \cdot 1{,}602 \cdot 10^{-19}\,\tfrac{\text{J}}{\text{eV}} \cdot 1{,}000}$"))),
     # fy8-2 L2-09 Järkevyys: an inline formula that cannot wrap, scrolled on its own line, "eV" cut
-    "fx-bad-inline": solution(r"<p>Likiarvo $1240\,\text{eV}\,\text{nm} : 436\,\text{nm} \approx 2{,}84\,\text{eV} \approx 2{,}8\,\text{eV}$ antaa saman tuloksen kuin laskettu arvo.</p>"),
+    "fx-bad-inline": solution(r"<p>Likiarvo $1240\,\text{eV}\,\text{nm} : 436\,\text{nm} \approx 2{,}84\,\text{eV} \approx 2{,}8\,\text{eV} \approx 2{,}8 \cdot 1{,}6 \cdot 10^{-19}\,\text{J}$ antaa saman tuloksen kuin laskettu arvo.</p>"),
     # fy8-1 L2-08 (#590, en, round 1): the unit Hz at the end of the chain cut off
     "fx-bad-hz": solution(chain((r"$E_\text{k,max}$", r"$= 0.4136\,\tfrac{\text{eV}}{10^{14}\,\text{Hz}} \cdot (12 - 5.56) \cdot 10^{14}\,\text{Hz} = 2.66\,\text{eV}$"))),
     # the same calculations broken into rows, and short formulas: nothing to report
