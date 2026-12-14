@@ -1,4 +1,4 @@
-// fy1-5 Tasainen liike ja (t,s)-kuvaaja: a car drives along a straight track at a constant speed and draws the (t,s) graph.
+// fy1-5 Tasainen liike ja (t,s)-kuvaaja: a toy car drives along a straight track at a constant speed and draws the (t,s) graph.
 // Model: uniform motion, s = s0 + v t (constant v, no friction, no acceleration, the car starts at full speed). Controls:
 // the starting position s0 (0…10 m), the speed v (0,5…5,0 m/s) and the clock t (0…10 s). Changing s0 or v restarts the run.
 // The student reads positions off the track and the graph; the sim shows s and the distance travelled Δs = s − s0, never a
@@ -126,13 +126,13 @@ new p5((p) => {
     p.stroke(40); p.strokeWeight(2); p.line(fx, LANE.y - 28, fx, LANE.y + 2);
     c.save(); const fg = c.createLinearGradient(fx, 0, fx + 16, 0); fg.addColorStop(0, 'rgb(54,158,76)'); fg.addColorStop(1, 'rgb(36,120,54)');
     c.fillStyle = fg; c.beginPath(); c.moveTo(fx + 1, LANE.y - 28); c.lineTo(fx + 17, LANE.y - 21); c.lineTo(fx + 1, LANE.y - 14); c.closePath(); c.fill(); c.restore();
-    const cx = X(pos(tau)), wy = LANE.y + 33;                             // car centre, wheel-axle height
+    const cx = X(pos(tau)), wy = LANE.y + 31;                             // car centre, wheel-axle height
     if (running) {                                                        // speed streaks while the car is driving: the longer, the faster
       p.strokeWeight(2);
       for (const [dy, f] of [[-17, 0.8], [-11, 1], [-5, 0.65], [1, 0.9]]) { p.stroke(255, 255, 255, 150 * f); p.line(cx - 36, wy + dy, cx - 36 - v * 7 * f, wy + dy); }
     }
-    carShape(cx, wy, v * tau * (LANE.x1 - LANE.x0) / SMAX / 9);           // the wheels roll without slipping (radius 9 px)
-    arrow(cx, LANE.y - 4, cx + v * 11, LANE.y - 4);
+    carShape(cx, wy, v * tau * (LANE.x1 - LANE.x0) / SMAX / 10.5);        // the wheels roll without slipping (radius 10,5 px)
+    arrow(cx + 36, wy - 7, cx + 36 + v * 11, wy - 7);
     // ruler
     p.strokeCap(p.SQUARE);
     p.stroke(60); p.strokeWeight(1.5); p.line(X(0), RULER_Y, X(SMAX), RULER_Y);
@@ -142,45 +142,53 @@ new p5((p) => {
     lab('$s\\ (\\text{m})$', X(SMAX) + ts(16), RULER_Y + 8 + fh, 'l', fh);
   }
 
-  // the car (it faces +s): a soft shadow on the road, a shaded body with a highlight, glass, lamps and two alloy wheels
-  // (tyre, rim, five spokes, hub) that turn with the distance driven; cx is the car's middle, wy the height of the axles
+  // the toy car (it faces +s): a soft shadow on the road, a chunky glossy body with one big window, a wind-up key on the
+  // back that turns while the car drives, and two oversized wheels whose hub holes turn with the distance driven;
+  // cx is the car's middle, wy the height of the axles
   function carShape(cx, wy, rot) {
     const c = p.drawingContext, rgb = (q) => `rgb(${q.map((u) => Math.max(0, Math.min(255, Math.round(u)))).join(',')})`;
-    c.save(); c.translate(cx, wy + 10); c.scale(1, 0.16); const sh = c.createRadialGradient(0, 0, 2, 0, 0, 42); sh.addColorStop(0, 'rgba(0,0,0,0.5)'); sh.addColorStop(1, 'rgba(0,0,0,0)');
+    c.save(); c.translate(cx, wy + 11); c.scale(1, 0.16); const sh = c.createRadialGradient(0, 0, 2, 0, 0, 42); sh.addColorStop(0, 'rgba(0,0,0,0.5)'); sh.addColorStop(1, 'rgba(0,0,0,0)');
     c.fillStyle = sh; c.beginPath(); c.arc(0, 0, 42, 0, 2 * Math.PI); c.fill(); c.restore();
-    c.save(); c.translate(cx, wy);
-    // body: bonnet, windscreen, roof, rear
-    const body = new Path2D('M -33 2 L -33 -9 Q -33 -14 -27 -15 L -19 -16 Q -13 -29 -2 -29 L 6 -29 Q 14 -29 21 -16 L 30 -14 Q 34 -13 34 -7 L 34 2 Z');
-    const bg = c.createLinearGradient(0, -29, 0, 2); bg.addColorStop(0, rgb(COL.map((q) => q + 70))); bg.addColorStop(0.45, rgb(COL)); bg.addColorStop(1, rgb(COL.map((q) => q * 0.7)));
-    c.fillStyle = bg; c.strokeStyle = 'rgba(0,0,0,0.45)'; c.lineWidth = 1; c.lineJoin = 'round'; c.fill(body); c.stroke(body);
-    // windows with a glint
-    const gg = c.createLinearGradient(0, -27, 0, -15); gg.addColorStop(0, 'rgb(240,248,255)'); gg.addColorStop(1, 'rgb(150,190,226)');
-    c.fillStyle = gg; c.strokeStyle = 'rgba(0,0,0,0.35)';
-    for (const w of ['M -16 -16 Q -11 -26 -3 -26 L -3 -16 Z', 'M 0 -26 L 5 -26 Q 12 -26 17 -16 L 0 -16 Z']) { const q = new Path2D(w); c.fill(q); c.stroke(q); }
-    c.strokeStyle = 'rgba(255,255,255,0.85)'; c.lineWidth = 1.3; c.beginPath(); c.moveTo(-12, -18); c.lineTo(-8, -24); c.moveTo(4, -18); c.lineTo(8, -24); c.stroke();
-    // highlight along the shoulder, sill, door line, lamps
-    c.strokeStyle = 'rgba(255,255,255,0.5)'; c.lineWidth = 1.5; c.beginPath(); c.moveTo(-29, -12); c.lineTo(30, -11); c.stroke();
-    c.strokeStyle = 'rgba(0,0,0,0.28)'; c.lineWidth = 1; c.beginPath(); c.moveTo(-1.5, -15); c.lineTo(-1.5, 0); c.moveTo(-31, -1); c.lineTo(32, -1); c.stroke();
-    c.fillStyle = 'rgb(255,246,204)'; c.beginPath(); c.roundRect(30, -11, 4, 5, 1.5); c.fill();
-    c.fillStyle = 'rgb(201,42,42)'; c.beginPath(); c.roundRect(-33.5, -11, 3, 5, 1.2); c.fill();
-    // wheels in their arches
-    for (const wx of [-19, 19]) {
-      c.fillStyle = 'rgb(30,32,36)'; c.beginPath(); c.arc(wx, 0, 11.5, Math.PI, 0); c.fill();                      // arch
-      c.fillStyle = 'rgb(34,36,40)'; c.strokeStyle = 'rgb(12,12,14)'; c.lineWidth = 1; c.beginPath(); c.arc(wx, 0, 9, 0, 2 * Math.PI); c.fill(); c.stroke();
-      const rg = c.createRadialGradient(wx - 1.5, -1.5, 0.5, wx, 0, 6); rg.addColorStop(0, 'rgb(236,240,244)'); rg.addColorStop(1, 'rgb(150,160,172)');
-      c.fillStyle = rg; c.beginPath(); c.arc(wx, 0, 5.8, 0, 2 * Math.PI); c.fill();
-      c.strokeStyle = 'rgb(70,78,88)'; c.lineWidth = 1.4; c.beginPath();
-      for (let i = 0; i < 5; i++) { const a = rot + i * 1.2566; c.moveTo(wx, 0); c.lineTo(wx + 5.4 * Math.cos(a), 5.4 * Math.sin(a)); } c.stroke();
-      c.fillStyle = 'rgb(52,58,66)'; c.beginPath(); c.arc(wx, 0, 1.8, 0, 2 * Math.PI); c.fill();
+    c.save(); c.translate(cx, wy); c.lineJoin = 'round'; c.lineCap = 'round';
+    // wind-up key: a stem on the rear deck and a two-winged key seen turning (its width follows the wheels)
+    const kw = 7 * Math.abs(Math.cos(rot * 0.5)) + 1.5;
+    c.strokeStyle = 'rgb(108,117,125)'; c.lineWidth = 2.5; c.beginPath(); c.moveTo(-22, -16); c.lineTo(-22, -24); c.stroke();
+    c.fillStyle = 'rgb(196,204,212)'; c.strokeStyle = 'rgb(88,96,106)'; c.lineWidth = 1.2;
+    for (const sgn of [-1, 1]) { c.beginPath(); c.ellipse(-22 + sgn * kw * 0.55, -28, kw * 0.55, 4.5, 0, 0, 2 * Math.PI); c.fill(); c.stroke(); }
+    // body: one rounded block with a domed cabin, thick outline, glossy
+    const body = new Path2D('M -32 -3 L -32 -10 Q -32 -17 -25 -17 L -15 -17 Q -13 -31 0 -31 L 4 -31 Q 15 -31 18 -17 L 27 -17 Q 34 -17 34 -10 L 34 -3 Q 34 3 28 3 L -26 3 Q -32 3 -32 -3 Z');
+    const bg = c.createLinearGradient(0, -31, 0, 3); bg.addColorStop(0, rgb(COL.map((q) => q + 80))); bg.addColorStop(0.4, rgb(COL)); bg.addColorStop(1, rgb(COL.map((q) => q * 0.72)));
+    c.fillStyle = bg; c.strokeStyle = 'rgb(122,58,10)'; c.lineWidth = 1.8; c.fill(body); c.stroke(body);
+    // one big window
+    const win = new Path2D('M -10 -18 Q -9 -27 0 -27 L 4 -27 Q 12 -27 13.5 -18 Z');
+    const gg = c.createLinearGradient(0, -27, 0, -18); gg.addColorStop(0, 'rgb(244,250,255)'); gg.addColorStop(1, 'rgb(160,198,232)');
+    c.fillStyle = gg; c.strokeStyle = 'rgb(122,58,10)'; c.lineWidth = 1.2; c.fill(win); c.stroke(win);
+    c.strokeStyle = 'rgba(255,255,255,0.9)'; c.lineWidth = 1.5; c.beginPath(); c.moveTo(-4, -20); c.lineTo(0, -25); c.stroke();
+    // gloss along the shoulder, a round headlamp
+    c.strokeStyle = 'rgba(255,255,255,0.6)'; c.lineWidth = 2.2; c.beginPath(); c.moveTo(-26, -13); c.lineTo(28, -13); c.stroke();
+    c.fillStyle = 'rgb(255,246,204)'; c.strokeStyle = 'rgb(122,58,10)'; c.lineWidth = 1; c.beginPath(); c.arc(31, -9, 2.6, 0, 2 * Math.PI); c.fill(); c.stroke();
+    // oversized toy wheels: black tyre, bright hub, four holes that show the turning
+    for (const wx of [-18, 19]) {
+      c.fillStyle = 'rgb(34,36,40)'; c.strokeStyle = 'rgb(10,10,12)'; c.lineWidth = 1.2; c.beginPath(); c.arc(wx, 0, 10.5, 0, 2 * Math.PI); c.fill(); c.stroke();
+      const rg = c.createRadialGradient(wx - 2, -2, 0.5, wx, 0, 6.5); rg.addColorStop(0, 'rgb(255,255,255)'); rg.addColorStop(1, 'rgb(214,220,228)');
+      c.fillStyle = rg; c.beginPath(); c.arc(wx, 0, 6.2, 0, 2 * Math.PI); c.fill();
+      c.fillStyle = 'rgb(70,78,88)';
+      for (let i = 0; i < 4; i++) { const a = rot + i * Math.PI / 2; c.beginPath(); c.arc(wx + 3.6 * Math.cos(a), 3.6 * Math.sin(a), 1.25, 0, 2 * Math.PI); c.fill(); }
+      c.beginPath(); c.arc(wx, 0, 1.3, 0, 2 * Math.PI); c.fill();
     }
     c.restore();
   }
+  // the velocity vector: a straight shaft and a sharp filled head, velocity blue on a white edge, from the car's nose;
+  // its length is v · 11 px (the head shrinks with a very short vector so that the tip always marks the length)
   function arrow(x1, y1, x2, y2) {
-    p.stroke(255, 255, 255, 220); p.strokeWeight(6); p.line(x1, y1, x2, y2);
-    p.stroke(...VEL); p.strokeWeight(3.5); p.line(x1, y1, x2, y2);
-    const a = Math.atan2(y2 - y1, x2 - x1), L = 8;
-    p.fill(...VEL); p.stroke(255, 255, 255, 220); p.strokeWeight(1.5);
-    p.triangle(x2 + 3 * Math.cos(a), y2 + 3 * Math.sin(a), x2 - L * Math.cos(a - 0.5), y2 - L * Math.sin(a - 0.5), x2 - L * Math.cos(a + 0.5), y2 - L * Math.sin(a + 0.5));
+    const c = p.drawingContext, L = x2 - x1, hl = Math.min(15, L * 0.7), hw = hl * 0.42, blue = `rgb(${VEL.join(',')})`;
+    c.save(); c.translate(x1, y1); c.lineCap = 'butt'; c.lineJoin = 'miter';
+    const head = () => { c.beginPath(); c.moveTo(L, 0); c.lineTo(L - hl, -hw); c.lineTo(L - hl * 0.8, 0); c.lineTo(L - hl, hw); c.closePath(); };
+    c.strokeStyle = 'rgba(255,255,255,0.95)'; c.lineWidth = 7.5; c.beginPath(); c.moveTo(-1.5, 0); c.lineTo(L - hl * 0.8, 0); c.stroke();
+    head(); c.lineWidth = 4; c.lineJoin = 'round'; c.stroke();
+    c.strokeStyle = blue; c.lineWidth = 4; c.beginPath(); c.moveTo(0, 0); c.lineTo(L - hl * 0.8, 0); c.stroke();
+    head(); c.fillStyle = blue; c.fill();
+    c.restore();
   }
 
   // --- the (t,s) graph: a white card, gridlines, the line drawn so far, whole-second dots, slope triangle, the present moment ---
@@ -205,7 +213,7 @@ new p5((p) => {
       p.stroke(40); p.strokeWeight(1.5); p.drawingContext.setLineDash([6, 4]); p.noFill();
       p.line(xa, ya, xa, yb); p.line(xa, yb, xb, yb); p.drawingContext.setLineDash([]);
       lab('$\\Delta t$', (xa + xb) / 2, yb - 6, 'c', fh);
-      lab('$\\Delta s$', xa - 8, ya - yb > 2.2 * fh ? (ya + yb) / 2 + fh * 0.36 : yb - 4, 'r', fh);
+      lab('$\\Delta s$', xa - 4, Math.min((ya + yb) / 2 + fh * 0.36, ya - 0.25 * fh - 2), 'r', fh);   // tight against the vertical leg: at its middle, or resting on its foot when the leg is short
     }
     // the present moment: a dashed vertical line and a ring on the line
     p.stroke(90); p.strokeWeight(1.2); p.drawingContext.setLineDash([5, 5]); p.line(GX(tau), G.y0, GX(tau), G.y1); p.drawingContext.setLineDash([]);
