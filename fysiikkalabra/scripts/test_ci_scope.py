@@ -121,5 +121,61 @@ for name, ch in (("a browser test", {L + "scripts/test_web.py": "import playwrig
 kind, pg = scope_of({L + "docs/new.md": "a"})
 check("docs only: no page", kind == "pages" and pg == {}, f"{kind} {pg}")
 
+# work queue 83.3: a push to main
+def main_scope(changes, main=True):
+    with tempfile.TemporaryDirectory() as tmp:
+        git(tmp, "init", "-q", "-b", "main")
+        for rel, text in BASE_FILES.items(): put(tmp, rel, text)
+        put(tmp, L + "content/fi/FY3/fy3-5/lesson.md", "a\n"); put(tmp, L + "content/fi/FY4/fy4-3/lesson.md", "a\n")
+        git(tmp, "add", "-A"); git(tmp, "commit", "-qm", "base"); git(tmp, "checkout", "-qb", "pr")
+        for rel, text in changes.items(): put(tmp, rel, text)
+        git(tmp, "add", "-A")
+        if subprocess.run(["git", "-C", tmp, "status", "--porcelain"], capture_output=True, text=True).stdout.strip(): git(tmp, "commit", "-qm", "pr")
+        old = cs.ROOT; cs.ROOT = pathlib.Path(tmp) / "fysiikkalabra"
+        try: return cs.scope("main", (tmp, tmp), main)
+        finally: cs.ROOT = old
+
+
+content = {L + "content/fi/FY4/fy4-3/lesson.md": "changed\n"}
+kind, pg = main_scope(content)
+check("main: course content only tests that lesson's page", kind == "pages" and set(pg) == {"fy4-3"}, f"{kind} {pg}")
+kind, pg = main_scope({**content, L + "content/fi/FY3/fy3-5/lesson.md": "changed\n"})
+check("main: two lessons test those two pages", kind == "pages" and set(pg) == {"fy4-3", "fy3-5"}, f"{kind} {pg}")
+kind, pg = main_scope({})
+check("main: an empty change set tests no page", kind == "pages" and pg == {}, f"{kind} {pg}")
+kind, pg = main_scope({L + "docs/new.md": "a"})
+check("main: documentation tests no page", kind == "pages" and pg == {}, f"{kind} {pg}")
+for name, ch in (("a script", {L + "scripts/other.py": "print(5)\n"}), ("a template", {L + "templates/site.css": "a{}"}), ("lang texts changed", {L + "lang/fi.json": json.dumps({"a": "2", "nav": {"x": "y"}, "sims": {}})}),
+                 ("curriculum.json", {L + "curriculum.json": json.dumps({"FY1": {"lessons": [{"id": "fy1-1", "title": "x"}]}})}), ("local-courses.json", {L + "local-courses.json": "{}"}), ("a browser test", {L + "scripts/test_web.py": "import playwright\nprint(1)\n"}), ("the workflow", {".github/workflows/fysiikkalabra-ci.yml": "a"}),
+                 ("a shared file with a lesson", {**content, L + "scripts/other.py": "print(5)\n"}),
+                 ("the generated palautus/ files other courses use", {L + "palautus/apps-script/Koodi.gs": "a"})):
+    kind, pg = main_scope(ch)
+    check(f"main: a shared change is full: {name}", kind == "full", f"{kind} {pg}")
+    kind2, pg2 = main_scope(ch, main=False)
+    if name not in ("the workflow", "the generated palautus/ files other courses use") and name != "a shared file with a lesson":
+        check(f"pull request: {name} stays the sample, not full", kind2 == "pages" and set(cs.SMOKE_LIGHT) <= set(pg2), f"{kind2} {pg2}")
+kind, pg = main_scope({L + "scripts/test_plain.py": "print(9)\n"})
+check("main: a local shared change (a plain test) stays light, as on a pull request", kind == "pages" and set(pg) == set(cs.SMOKE_LIGHT), f"{kind} {pg}")
+
+# the comparison commit: the last passed commit that is an ancestor, never head, never a commit outside the history
+A, B, C, X = ("%040x" % i for i in (1, 2, 3, 9))
+anc = lambda have: (lambda a, b: a in have)
+check("base: the newest passed commit that is an ancestor", cs.pick_base([B, A], C, anc({A, B})) == B)
+check("base: skips a commit that is not an ancestor (rewritten history)", cs.pick_base([X, B], C, anc({B})) == B)
+check("base: skips head itself (a re-run proves nothing about it)", cs.pick_base([C, B], C, anc({A, B, C})) == B)
+check("base: no passed run is no base (a full run)", cs.pick_base([], C, anc({A})) is None and cs.pick_base([X], C, anc({A})) is None)
+check("base: ignores anything that is not a commit id", cs.pick_base(["", "null", "abc", B], C, anc({B, "abc", "null"})) == B)
+check("base: never the push's own `before` when that run was not tested (a cancelled run is not in the passed list)", cs.pick_base([A], C, anc({A, B})) == A)
+with tempfile.TemporaryDirectory() as tmp:     # real git: A <- B <- head, and a side branch
+    git(tmp, "init", "-q", "-b", "main")
+    for n in "abc": put(tmp, f"fysiikkalabra/{n}.txt", n); git(tmp, "add", "-A"); git(tmp, "commit", "-qm", n)
+    shas = subprocess.run(["git", "-C", tmp, "rev-list", "HEAD"], capture_output=True, text=True).stdout.split()   # newest first
+    git(tmp, "checkout", "-qb", "side", shas[2]); put(tmp, "fysiikkalabra/s.txt", "s"); git(tmp, "add", "-A"); git(tmp, "commit", "-qm", "s")
+    side = subprocess.run(["git", "-C", tmp, "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
+    old = cs.ROOT; cs.ROOT = pathlib.Path(tmp) / "fysiikkalabra"
+    try:
+        check("base: real git, the side commit is no ancestor of main's head, the first commit is", cs.pick_base([side, shas[2]], shas[0]) == shas[2] and cs.pick_base([shas[0]], shas[0]) is None)
+    finally: cs.ROOT = old
+
 print(f"test_ci_scope: {passed} passed, {failed} failed")
 sys.exit(1 if failed else 0)
