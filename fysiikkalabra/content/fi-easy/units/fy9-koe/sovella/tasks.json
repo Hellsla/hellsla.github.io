@@ -414,7 +414,7 @@
             {
               "key": "reasonableness",
               "points": 1,
-              "detail": "Tulos on järkevä: teho on hyvin pieni verrattuna avoimeen mukiin, jossa sama jäähtyminen veisi noin kymmenen minuuttia ja teho olisi kymmeniä watteja."
+              "detail": "Tulos on järkevä (mikä tahansa perusteltu vertailu kelpaa): teho on hyvin pieni, esimerkiksi verrattuna avoimeen mukiin, jossa sama jäähtyminen veisi noin kymmenen minuuttia ja teho olisi kymmeniä watteja."
             }
           ]
         },
