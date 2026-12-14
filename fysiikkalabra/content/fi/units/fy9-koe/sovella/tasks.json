@@ -280,7 +280,7 @@
     {
      "id": "d",
      "kind": "word",
-     "points": 4,
+     "points": 3,
      "text": "Sovitettu suora ei kulje origon kautta. Selitä, mistä tämä johtuu, ja arvioi, vaikuttaako se c-kohdan tulokseen.",
      "hints": [
       "Mitä mittari näyttää, kun langan pituus lähestyy nollaa? Mitä muuta virtapiirissä on kuin lanka?",
@@ -289,14 +289,9 @@
      ],
      "criteria": [
       {
-       "key": "graph_read",
-       "points": 1,
-       "detail": "Suora leikkaa $R$-akselin noin arvossa $0{,}4\\,\\Omega$, vaikka lyhyen langan resistanssin pitäisi lähestyä nollaa."
-      },
-      {
        "key": "error_sources",
        "points": 2,
-       "detail": "Pihtien ja johtojen kosketusresistanssi on sarjassa langan kanssa ja yhtä suuri jokaisessa mittauksessa, joten se lisää jokaiseen $R$:ään saman vakion. Virhe on systemaattinen."
+       "detail": "Suora leikkaa $R$-akselin noin arvossa $0{,}4\\,\\Omega$, vaikka lyhyen langan resistanssin pitäisi lähestyä nollaa. Syy: pihtien ja johtojen kosketusresistanssi on sarjassa langan kanssa ja yhtä suuri jokaisessa mittauksessa, joten se lisää jokaiseen $R$:ään saman vakion. Virhe on systemaattinen."
       },
       {
        "key": "conclusion",
@@ -389,7 +384,7 @@
     {
      "id": "c",
      "kind": "calc",
-     "points": 3,
+     "points": 4,
      "text": "Laske keskimääräinen lämpöteho, jolla energiaa siirtyy teestä ympäristöön kuuden tunnin aikana.",
      "hints": [
       "Lämpöteho kertoo, kuinka paljon energiaa siirtyy aikayksikössä. Paljonko energiaa tee luovuttaa kuuden tunnin aikana?",
@@ -415,6 +410,11 @@
        "key": "units_precision",
        "points": 1,
        "detail": "$t = 6{,}0 \\cdot 3600\\,\\text{s}$; $P \\approx 1{,}5\\,\\text{W}$, kaksi merkitsevää numeroa."
+      },
+      {
+       "key": "reasonableness",
+       "points": 1,
+       "detail": "Tulos on järkevä: teho on hyvin pieni verrattuna avoimeen mukiin, jossa sama jäähtyminen veisi noin kymmenen minuuttia ja teho olisi kymmeniä watteja."
       }
      ]
     },
@@ -545,7 +545,7 @@
     {
      "id": "c",
      "kind": "word",
-     "points": 4,
+     "points": 3,
      "text": "Arvioi kokeen virhelähteitä ja kerro, miten niiden vaikutusta voi pienentää.",
      "hints": [
       "Mihin kaikkeen energiamittarin lukemasta voi kulua muuhun kuin veden lämmittämiseen? Mitkä mittaukset ovat epätarkimpia?",
@@ -556,12 +556,7 @@
       {
        "key": "error_sources",
        "points": 2,
-       "detail": "Esimerkiksi vettä haihtuu lämmitettäessä, keitin on lämmin edellisestä mittauksesta ja lämpömittari mittaa vain yhdestä kohdasta."
-      },
-      {
-       "key": "uncertainty",
-       "points": 1,
-       "detail": "Energiamittarin lukema $0{,}001\\,\\text{kWh}$:n tarkkuudella on noin $2\\,\\%$ lukemasta $0{,}054\\,\\text{kWh}$ ja vielä suurempi osuus pienillä vesimäärillä."
+       "detail": "Esimerkiksi vettä haihtuu lämmitettäessä, keitin on lämmin edellisestä mittauksesta, lämpömittari mittaa vain yhdestä kohdasta ja energiamittarin lukema $0{,}001\\,\\text{kWh}$:n tarkkuudella on noin $2\\,\\%$ lukemasta $0{,}054\\,\\text{kWh}$."
       },
       {
        "text": "Ehdottaa toimenpiteitä: kansi kiinni, keitin jäähdytetään, vesi sekoitetaan ennen lukemaa ja mittaukset toistetaan.",
