@@ -112,8 +112,8 @@ korjauksia. Jaksojen tekstejä, tehtäväpankkia ja jaettuja skriptejä ei ole m
 
   | Sivu | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 |
   |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-  | Kuvateksti (pt) | 8,0 | 8,1 | 8,0 | 8,5 | 8,1 | 8,0 | 8,0 | 8,0 | 8,0 | 8,1 | 8,0 | 8,0 | 8,1 | 8,0 |
-  | Kuvan pienin nimiö (pt) | 9,4 | 7,3 | 10,4 | 8,8 | 8,1 | 9,3 | 8,6 | 8,3 | 9,5 | 7,9 | 10,1 | 8,9 | 7,8 | 7,9 |
+  | Kuvateksti (pt) | 8,0 | 8,1 | 8,0 | 8,5 | 8,1 | 8,0 | 8,0 | 8,0 | 8,0 | 8,1 | 8,0 | 8,0 | 8,1 | 8,1 |
+  | Kuvan pienin nimiö (pt) | 9,4 | 7,3 | 10,4 | 8,8 | 8,1 | 9,3 | 8,6 | 8,3 | 9,5 | 7,9 | 10,1 | 8,9 | 7,8 | 7,8 |
 
   Alle 8 pt on vain kuvien sisäisiä tunnuksia sivuilla 2, 10, 13 ja 14 (pienin 7,3 pt sivulla 2: esimerkiksi
   $9{,}81\ \text{m/s}^2$ ja $g \pm \Delta g$) sekä ala- ja yläindeksejä. Sivun alle jää tyhjää vain sivulla 9 (1,5 cm).
@@ -159,6 +159,10 @@ tulos on tiedostossa [mafy-vertailu.md](mafy-vertailu.md).
 - **Jätetty ennalleen ja listattu opettajalle:** opettajan aiemmin pyytämät muodot, jotka poikkeavat MAFY:sta
   ($W = Fs\cos\alpha$, itseisarvot, $W_\text{k}$, keskiteho), laatikoiden lyhennetyt nimet ja MAFY:n kaavat, joita
   kartoissa ei ole.
+- **Lisätty olemassa oleviin laatikoihin (opettaja 2026-12-15: ”ju”):** $P = Fv$ laatikkoon ”hetkellinen teho” (03),
+  $A = A_0 e^{-\lambda t}$ laatikkoon ”aktiivisuus” (14) ja fotonin liikemäärä $p = \frac{E}{c} = \frac{h}{\lambda}$
+  laatikkoon ”fotonin energia”, jonka nimi on nyt ”fotonin energia ja liikemäärä” (14). Kortteja ei lisätty (163).
+  Opettajan aiemmin pyytämät MAFY:sta poikkeavat muodot pidetään (sama vastaus).
 - PDF:n kuvateksti on yhä vähintään 8,0 pt jokaisella sivulla; sivun 9 alla on tyhjää 1,5 cm (oli 1,8 cm).
 
 ## Korjauskierros 2026-12-15
@@ -226,7 +230,7 @@ jäävän tilan haarojen väleihin (nykyiset koot: Toinen tarkistus). Puhelinase
   määritelmäyhtälöt, joita MAFY kutsuu yhtälöiksi, ovat hiekkaa.
   Jännitehäviö $U = RI$ on yhä hiekkaa. Kartoissa 1, 2 ja 6 ei ole yhtään vihreää laatikkoa.
 - **Kaavat, jotka poikkeavat jakson tekstistä**, ovat nimettyinä syineen tiedostossa [poikkeamat.md](poikkeamat.md)
-  (54 kaavaa). Suurin osa on opettajan korjauslistan vaatimia muotoja ($W = Fs\cos\alpha$,
+  (56 kaavaa). Suurin osa on opettajan korjauslistan vaatimia muotoja ($W = Fs\cos\alpha$,
   $\Sigma F_\text{n} = mv^2/r$, $\eta = W_\text{k}/Q_1$, $p_\text{kok}$, itseisarvot, $\Phi = BA\cos\theta$) ja kartan 2
   heiluriesimerkin kaavat. Jaksojen tekstejä ei ole muutettu.
 - **Jakson teksti sanoo toisin kuin kartta** kahdessa kohdassa: `fy9-kokeellisuus` sanoo yhä, että $b \ne 0$ on

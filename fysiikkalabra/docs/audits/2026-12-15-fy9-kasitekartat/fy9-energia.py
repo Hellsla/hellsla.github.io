@@ -133,6 +133,7 @@ def p_ketju(f):                      # turbine, generator, lamp: every stage has
 
 
 POIKKEAMAT = {
+    r"P = Fv": "MAFY: hetkellinen teho P = Fv (F on nopeuden suuntainen voima); ei jakson tekstissä. Opettaja 2026-12-15: lisätään olemassa olevaan laatikkoon",
     r"W = Fs\cos\alpha": "opettaja 2026-12-15: työn yhtälö täsmennetään muotoon W = Fs cos α; jakson tekstissä on MAFY:n W = Fs (voima liikkeen suuntainen)",
     r"P_\text{ka} = \frac{\Delta E}{\Delta t}": "opettaja 2026-12-15: keskiteho erotetaan hetkellisestä tehosta; jakson tekstissä sama kaava on P = ΔE/Δt ja lause 'epätasaisessa käytössä kaava antaa keskitehon', eikä keskiteholla ole siinä omaa tunnusta. Alaindeksi ka kuten keskivoimassa F_ka jakson fy9-sailymislait kartassa; P_k sekoittuisi liike-energian tunnukseen E_k (riippumaton arvio 2026-12-15)",
     r"E_{\text{p}0} + E_{\text{k}0} = E_\text{p} + E_\text{k} + \Delta U": "opettaja 2026-12-15: kokonaisenergia säilyy, vaikka mekaaninen energia vähenee; jakson tekstissä tämä on sanoina ('kaikkien energialajien summa, myös sisäenergian'). Tunnukset kuten jaksossa fy9-sailymislait ja ΔU kuten jaksossa fy9-lampo",
@@ -158,8 +159,8 @@ MAINS = [
             {"k": "concept", "n": "keskiteho", "f": r"P_\text{ka} = \frac{\Delta E}{\Delta t}",
              "c": [T("sama energia samassa ajassa"), r"\text{kuin tasaisella teholla }P_\text{ka}"], "pic": p_keskiteho}]},
         {"label": [T("luettuna kuvaajalta"), T("yhdellä hetkellä on")], "boxes": [
-            {"k": "concept", "n": "hetkellinen teho",
-             "c": [r"\text{lue }P_1 = P(t_1)\text{ käyrältä;}", r"P(t_1) \approx \Delta E/\Delta t\text{, kun }\Delta t\text{ on hyvin lyhyt}"], "see": "fy9-tasavirta", "pic": p_hetki}]},
+            {"k": "concept", "n": "hetkellinen teho", "f": r"P = Fv",
+             "c": [r"F\text{ = nopeuden suuntainen voima;}", r"\text{kuvaajasta: lue }P_1 = P(t_1)\text{ käyrältä}"], "see": "fy9-tasavirta", "pic": p_hetki}]},
         {"label": [T("ajan funktiona piirrettynä:"), T("kuvaajan alle jäävä ala on")], "boxes": [
             {"k": "concept", "n": "energia", "f": r"E = P\,t",
              "c": [r"\text{tasainen teho: suorakulmio, }t = t_2 - t_1\text{;}", T("muuten ala lasketaan paloina")], "see": "fy9-mittaaminen", "pic": p_pt},

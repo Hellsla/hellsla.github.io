@@ -179,13 +179,13 @@ def p_pistemainen(f):                # a point source: r1 and r2 = 2 r1 are meas
     t(f, sx + r1 + 3, sy - 8, r"\dot{H}_1", INK, "start", 12); t(f, sx + r2 + 3, sy - 13, r"\dot{H}_2 = \dot{H}_1/4", INK, "start", 12)
 
 
-ARIA = ("Käsitekartta: fotoni (fotonin energia, valosähköinen ilmiö, emissio ja absorptio), atomiydin (hajoamislaki, puoliintumisaika, "
+ARIA = ("Käsitekartta: fotoni (fotonin energia ja liikemäärä, valosähköinen ilmiö, emissio ja absorptio), atomiydin (hajoamislaki, puoliintumisaika, "
         "aktiivisuus, massavaje ja ydinreaktion massaero) ja ionisoiva säteily (absorboitunut annos, ekvivalenttiannos, heikennyslaki, pistemäinen lähde).")
 
 MAINS = [
     {"title": ["FOTONI"], "branches": [
         {"label": [T("on valon kvantti, ja sen"), T("taajuudesta seuraa")], "boxes": [
-            {"k": "concept", "n": "fotonin energia", "f": r"E = hf = \frac{hc}{\lambda}", "pic": p_fotoni, "see": "fy9-aallot",
+            {"k": "concept", "n": "fotonin energia ja liikemäärä", "f": [r"E = hf = \frac{hc}{\lambda}", r"p = \frac{E}{c} = \frac{h}{\lambda}"], "pic": p_fotoni, "see": "fy9-aallot",
              "c": [T("samalla taajuudella suurempi intensiteetti:"), T("enemmän fotoneja pinta-alaa ja aikaa kohti")]}]},
         {"label": [T("irrottaa metallista elektronin,"), r"\text{kun }hf \geq W\text{, ja tapahtuu}"], "boxes": [
             {"k": "concept", "n": "valosähköinen ilmiö", "f": r"hf = W + E_\text{k,max}", "pic": p_valosahko, "frame": VS,
@@ -202,7 +202,7 @@ MAINS = [
              "c": [r"N\text{ = hajoamatta olevien ytimien määrä}", r"\text{jokainen }T_{1/2}\text{ puolittaa sen}"]},
             {"k": "concept", "n": "puoliintumisaika ja hajoamisvakio", "f": r"\lambda = \frac{\ln 2}{T_{1/2}}", "arrow": True, "pic": p_puoliintuminen, "frame": PA,
              "c": [r"T_{1/2}\text{: aika, jossa puolet ytimistä hajoaa}", r"\lambda\text{ = hajoamisvakio; suuri }\lambda\text{: lyhyt }T_{1/2}"]},
-            {"k": "concept", "n": "aktiivisuus", "f": r"A = \lambda N", "arrow": True, "pic": p_aktiivisuus,
+            {"k": "concept", "n": "aktiivisuus", "f": [r"A = \lambda N", r"A = A_0 e^{-\lambda t}"], "arrow": True, "pic": p_aktiivisuus,
              "c": [r"\text{hajoamisia aikayksikössä; }1\,\text{Bq} = 1/\text{s}", r"\text{renkaat: ajassa }\Delta t\text{ hajonneet ytimet}"]}]},
         {"label": [T("on erillisiä osiaan kevyempi;"), T("sidoksen lujuuden kertoo")], "boxes": [
             {"k": "concept", "n": "ytimen massavaje", "f": [r"\Delta m = Z\,m_\text{H} + N\,m_\text{n} - m_\text{atomi}", r"E_\text{b} = \Delta m\,c^2"], "pic": p_massavaje, "frame": MB,
@@ -227,6 +227,7 @@ MAINS = [
 ]
 
 POIKKEAMAT = {
+    r"A = A_0 e^{-\lambda t}": "MAFY: hajoamislaki aktiivisuudelle A = A_0 e^{−λt} (A_0 on alkuaktiivisuus); ei jakson tekstissä. Opettaja 2026-12-15: lisätään olemassa olevaan laatikkoon",
     r"\frac{\dot{H}_2}{\dot{H}_1} = \frac{r_1^2}{r_2^2}": "jaksossa johdon osana: annosnopeuksien suhteen ketjun ensimmäinen ja viimeinen jäsen",
     r"E_\text{b} = \Delta m\,c^2": "MAFY: ytimen sidosenergia E_b = Δmc²; luvussa Massavaje ja ytimen sidosenergia (fy8-10) tunnus on E_B",
     r"\Delta m = Z\,m_\text{H} + N\,m_\text{n} - m_\text{atomi}": "ei jakson tekstissä; opettaja 2026-12-15: määrittele massavaje ja sen etumerkki. Muoto on luvun Massavaje ja ytimen sidosenergia (fy8-10) ja sanaston",

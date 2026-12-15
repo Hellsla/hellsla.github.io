@@ -36,7 +36,7 @@ Nämä ovat opettajan aiemmin pyytämiä muotoja tai jakson tekstin muotoja. Pä
 | 04 lämpötila | $T = (\theta + 273{,}15)\ \text{K}$ | ei kaavaa (yksikkömuunnos) | opettaja (toinen tarkistus) |
 
 Lyhennetyt muodot, joissa kartan kaava on osa MAFY:n kaavaa: 04 $Q = cm\Delta T$ (MAFY: $Q = C\Delta T = cm\Delta T$),
-13 taittumislaki ilman jäsentä $= n_{12}$, 14 hajoamislaki ilman muotoa $A = A_0 e^{-\lambda t}$, 03 hyötysuhde kahdessa
+13 taittumislaki ilman jäsentä $= n_{12}$, 03 hyötysuhde kahdessa
 laatikossa ($\frac{W_\text{a}}{W_\text{o}}$ ja $\frac{P_\text{a}}{P_\text{o}}$).
 
 Ladonta: kartoissa sanalliset alaindeksit ovat pystykirjaimia ($E_\text{k}$, $v_\text{L}$), MAFY:ssa kursiivia ($E_k$, $v_L$).
@@ -86,16 +86,25 @@ Kartan 03 kuvatekstistä jäi pois ”lämpöarvo (MJ/kg)” ja kartan 14 kuvate
 
 ## 5. MAFY:n kaavat, joita kartoissa ei ole
 
-Kortteja ei ole lisätty (toisen tarkistuksen ohje). Lista on opettajan päätettäväksi.
+Kortteja ei ole lisätty (toisen tarkistuksen ohje).
+
+**Lisätty olemassa oleviin laatikoihin (opettaja 2026-12-15: ”ju”):**
+
+| Kartta ja laatikko | Lisätty kaava | Muu muutos laatikossa |
+|---|---|---|
+| 03 hetkellinen teho | $P = Fv$ | kuvateksti: ”$F$ = nopeuden suuntainen voima; kuvaajasta: lue $P_1 = P(t_1)$ käyrältä”. Pois jäi rivi ”$P(t_1) \approx \Delta E/\Delta t$, kun $\Delta t$ on hyvin lyhyt” (toinen tarkistus: ”Hetkellisen tehon kuvaan riittää Lue $P(t_1)$ käyrältä”). |
+| 14 aktiivisuus | $A = A_0 e^{-\lambda t}$ | toinen kaavarivi; kuvateksti ennallaan, $A_0$ (alkuaktiivisuus) ei mahdu siihen |
+| 14 fotonin energia | $p = \frac{E}{c} = \frac{h}{\lambda}$ | toinen kaavarivi; laatikon nimi on nyt ”fotonin energia ja liikemäärä” |
+
+Loput ovat yhä opettajan päätettävissä.
 
 **Jakson tekstissä on, kartassa ei:**
 
 - Wienin siirtymälaki $\lambda_\text{max} = \frac{b}{T}$ (jakso `fy9-magnetismi-valo`); kartassa 13 on jo 16 laatikkoa.
-- fotonin liikemäärä $p = \frac{E}{c} = \frac{h}{\lambda}$ (jakso `fy9-moderni`).
 
 **MAFY:ssa on, FY9-jaksojen kaavalistassa (`docs/fy9/kaavanimet.tsv`) ja kartoissa ei:**
 
-- Mekaniikka: hetkellinen teho $P = Fv$; työperiaate $E_{k0} + W = E_k$; harmonisen värähtelijän potentiaalienergia
+- Mekaniikka: työperiaate $E_{k0} + W = E_k$; harmonisen värähtelijän potentiaalienergia
   $E_p = \frac{1}{2}kx^2$; Newtonin gravitaatiolain mukainen potentiaalienergia $E_p = -\gamma\frac{m_1 m_2}{r}$;
   keskivauhti; kulmanopeus, kierrosaika ja kierrostaajuus; massakeskipiste; tiheys ja noste;
   harmonisen värähtelijän paikka $x(t) = A\sin(2\pi f t + \varphi)$.
@@ -104,9 +113,5 @@ Kortteja ei ole lisätty (toisen tarkistuksen ohje). Lista on opettajan päätet
 - Sähkö ja magnetismi: pistevarauksen sähkökentän voimakkuus ja potentiaali; kondensaattorit sarjaan ja rinnan;
   suoraan johtimeen indusoituva jännite $e = \ell vB\sin\alpha$; induktanssi, itseinduktio ja käämin energia;
   yhdensuuntaisten johdinten välinen voima; vaihtovirran tehollinen arvo.
-- Aallot ja moderni fysiikka: Brewsterin ja Braggin lait; ytimen sidososuus $b = \frac{E_b}{A}$; aktiivisuuden
-  hajoamislaki $A = A_0 e^{-\lambda t}$; hajoamisyhtälöt; Stefanin–Boltzmannin laki; de Broglien aallonpituus;
+- Aallot ja moderni fysiikka: Brewsterin ja Braggin lait; ytimen sidososuus $b = \frac{E_b}{A}$; hajoamisyhtälöt; Stefanin–Boltzmannin laki; de Broglien aallonpituus;
   vetyatomin energiatasot.
-
-Ehdotus, jos jotain lisätään olemassa oleviin laatikoihin ilman uusia kortteja: $P = Fv$ laatikkoon ”hetkellinen teho”
-(03), $A = A_0 e^{-\lambda t}$ laatikkoon ”aktiivisuus” (14) ja fotonin liikemäärä laatikkoon ”fotonin energia” (14).

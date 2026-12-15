@@ -37,6 +37,7 @@ Koneellisesti koottu (`python3 tarkista.py --md`) karttojen tiedostoista (`POIKK
 | $E_{\text{p}0} + E_{\text{k}0} = E_\text{p} + E_\text{k} + \Delta U$ | opettaja 2026-12-15: kokonaisenergia säilyy, vaikka mekaaninen energia vähenee; jakson tekstissä tämä on sanoina ('kaikkien energialajien summa, myös sisäenergian'). Tunnukset kuten jaksossa fy9-sailymislait ja ΔU kuten jaksossa fy9-lampo |
 | $W = Fs\cos\alpha$ | opettaja 2026-12-15: työn yhtälö täsmennetään muotoon W = Fs cos α; jakson tekstissä on MAFY:n W = Fs (voima liikkeen suuntainen) |
 | $P_\text{ka} = \frac{\Delta E}{\Delta t}$ | opettaja 2026-12-15: keskiteho erotetaan hetkellisestä tehosta; jakson tekstissä sama kaava on P = ΔE/Δt ja lause 'epätasaisessa käytössä kaava antaa keskitehon', eikä keskiteholla ole siinä omaa tunnusta. Alaindeksi ka kuten keskivoimassa F_ka jakson fy9-sailymislait kartassa; P_k sekoittuisi liike-energian tunnukseen E_k (riippumaton arvio 2026-12-15) |
+| $P = Fv$ | MAFY: hetkellinen teho P = Fv (F on nopeuden suuntainen voima); ei jakson tekstissä. Opettaja 2026-12-15: lisätään olemassa olevaan laatikkoon |
 
 ## 4 Lämpö ja olomuodon muutokset (`fy9-lampo`)
 
@@ -112,6 +113,7 @@ Koneellisesti koottu (`python3 tarkista.py --md`) karttojen tiedostoista (`POIKK
 
 | Kartassa | Miksi eri kuin jakson tekstissä |
 |---|---|
+| $A = A_0 e^{-\lambda t}$ | MAFY: hajoamislaki aktiivisuudelle A = A_0 e^{−λt} (A_0 on alkuaktiivisuus); ei jakson tekstissä. Opettaja 2026-12-15: lisätään olemassa olevaan laatikkoon |
 | $\Delta m = Z\,m_\text{H} + N\,m_\text{n} - m_\text{atomi}$ | ei jakson tekstissä; opettaja 2026-12-15: määrittele massavaje ja sen etumerkki. Muoto on luvun Massavaje ja ytimen sidosenergia (fy8-10) ja sanaston |
 | $E_\text{b} = \Delta m\,c^2$ | MAFY: ytimen sidosenergia E_b = Δmc²; luvussa Massavaje ja ytimen sidosenergia (fy8-10) tunnus on E_B |
 | $\frac{\dot{H}_2}{\dot{H}_1} = \frac{r_1^2}{r_2^2}$ | jaksossa johdon osana: annosnopeuksien suhteen ketjun ensimmäinen ja viimeinen jäsen |
