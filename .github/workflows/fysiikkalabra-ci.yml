@@ -13,19 +13,20 @@
 # (work queue 0g PR 2, 2026-11-22). The `site` job (work queue 83.4; it was a step of plan) builds the head render again, adds the grading page and uploads it: `site-preview` on a pull request (open it to see the pages),
 # `site` on main, which ruukkilabra-deploy.yml publishes. A newer push to a pull request cancels its older run.
 #
-# Work queue 83.4b (teacher 2026-12-14, B 437): the site is built ONCE per run. The jobs build-site (site/), build-preview (preview/, every lesson) and build-base (the
-# base commit's site/) build side by side from the start and upload their folder with its manifest (scripts/ci_built.py: every file with its SHA-256) as an artifact for
-# one day; every job that opens the built pages downloads it and verifies the manifest before its first check (a page that is missing fails there with its name, never
-# as a test that skips it), instead of building it itself (24 builds of 7-22 minutes of a job). plan builds nothing: it downloads the head and base renders and runs
-# ci_scope.py; checks-15 (two builds in one job) is replaced by build-site-b (a second render on another machine, only its manifest) and qa's comparison of the two manifests.
+# Work queue 83.4b (teacher 2026-12-14, B 437): the site is built ONCE per run. The plan job builds the head and the base commit side by side (as since 83.4) and uploads the
+# head render, and build-preview builds preview/ (every lesson) beside it; each uploads its folder with its manifest (scripts/ci_built.py: every file with its SHA-256) as an
+# artifact for one day. Every job that opens the built pages waits for them, downloads them and verifies the manifest before its first check (a page that is missing fails
+# there with its name, never as a test that skips it), instead of building it itself (24 builds of 7-22 minutes of a job). checks-15 (two builds in one job) is replaced by
+# build-site-b (a second render of the commit on another machine, only its manifest) and qa's comparison of the two manifests. (A first version had separate build-site and
+# build-base jobs and a plan that built nothing: it saved the same runner minutes but the scope came 4 minutes later, because the plan job needs its own checkout.)
 #
 # Jobs (2026-11-11; the same commands, pages, widths and verdicts as the one job this workflow was until then):
-#   build-site, build-preview, build-base, build-site-b   the builds (above); no test, no browser
+#   build-preview, build-site-b   the builds (above); no test, no browser
 #   plan                    which pages the browser checks test, and in how many jobs (scripts/ci_scope.py, ci_parallel.py plan). Work queue 83.4: nothing but this is in it. A job's
-#                           outputs are known only when the whole job has ended, and every browser job waits for them. Since 83.4b it builds nothing (the head and the
-#                           base render come from build-site and build-base, which run side by side); the grading page, the site artifact (no browser job reads it)
-#                           and its upload are the job `site`, which runs beside plan
-#   site                    the site artifact: build-site's render, the grading page, the upload (`site-preview` / `site`); qa waits for it
+#                           outputs are known only when the whole job has ended, and every browser job waits for them, so the build of the head and of the base commit
+#                           run side by side (two processes of one runner), and since 83.4b the head render is uploaded here for the jobs that open site/ (they wait for
+#                           plan); the grading page and the site artifact are the job `site`, which runs after plan
+#   site                    the site artifact: the plan job's render, the grading page, the upload (`site-preview` / `site`); qa waits for it
 #   checks-1 to -17, figrow  every check that is not one of the browser checks above, in sixteen jobs (checks-15 is gone, 83.4b) and the two shards of test_fig_row.py
 #                           (2026-12-03, B 196: checks-2 took 47-65 minutes, 19-28 of them test_fig_row.py in one browser; the lint, the
 #                           submission trial and the unit translation pipeline moved out into checks-4 and -5. Work queue 83.2, 2026-12-13:
@@ -154,37 +155,7 @@ jobs:
           if [ "$n" != 0 ]; then echo "::error::$n tracked files of site/ or generated files (scripts/site_migrate.sh, scripts/generated_migrate.sh)"; exit 1; fi
       - name: the cheap data checks (solutions, physics phrases, vector notation, practice tasks, units)
         run: python scripts/check_solutions.py --all && python scripts/test_physics_phrases.py && python scripts/test_notation.py && python scripts/practice.py check && python scripts/units.py check
-  build-site:   # the one build of the site of this commit (work queue 83.4b, B 437): every job that opens the built pages downloads it, none builds it again
-    needs: mode
-    if: needs.mode.outputs.mode != 'draft'   # a draft does no build; the ready run does
-    runs-on: ubuntu-latest
-    timeout-minutes: 45
-    steps:
-      - uses: actions/checkout@v4
-        with: { fetch-depth: 0 }   # the build reads the exercises' reviewed version from history
-      - uses: actions/setup-python@v5
-        with: { python-version: "3.12" }
-      - run: pip install -r requirements-ci.txt
-      - uses: actions/setup-node@v4
-        with: { node-version: "22" }
-      - name: build the site of this commit (site/) and list its files with their hashes (ci-built/site.manifest)
-        run: |
-          t0=$(date +%s)
-          python scripts/build.py
-          python scripts/ci_built.py write site
-          echo "### Build of site/: $(( $(date +%s) - t0 )) s, $(du -sm site | cut -f1) MB" | tee -a "$GITHUB_STEP_SUMMARY"
-      - uses: actions/upload-artifact@v4   # what the other jobs download (site/ and its manifest, one day; the manifest again alone, for qa's comparison of two renders)
-        with:
-          name: built-site
-          path: |
-            fysiikkalabra/site
-            fysiikkalabra/ci-built/site.manifest
-          include-hidden-files: true
-          if-no-files-found: error
-          retention-days: 1
-      - uses: actions/upload-artifact@v4
-        with: { name: manifest-build-site, path: fysiikkalabra/ci-built/site.manifest, if-no-files-found: error, retention-days: 1 }
-  build-site-b:   # the second render of this commit, on another machine: qa compares its manifest with build-site's (work queue 83.4b; it replaces checks-15, which built twice in one job)
+  build-site-b:   # the second render of this commit, on another machine: qa compares its manifest with the plan job's (work queue 83.4b; it replaces checks-15, which built twice in one job)
     needs: mode
     if: needs.mode.outputs.mode == 'full'
     runs-on: ubuntu-latest
@@ -197,7 +168,7 @@ jobs:
       - run: pip install -r requirements-ci.txt
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
-      - name: build the site again (the same command as build-site) and list its files
+      - name: build the site again (the same command as the plan job) and list its files
         run: python scripts/build.py && python scripts/ci_built.py write site
       - uses: actions/upload-artifact@v4
         with: { name: manifest-build-site-b, path: fysiikkalabra/ci-built/site.manifest, if-no-files-found: error, retention-days: 1 }
@@ -229,19 +200,21 @@ jobs:
           include-hidden-files: true
           if-no-files-found: error
           retention-days: 1
-  build-base:   # the base commit's site, for the scope: which commit it is (the pull request's base, on main the last passed commit; none means a full run; work queue 83.3) and its build (work queue 83.4b: it was a step of plan)
+  plan:   # the scope and the head render (work queue 83.4, 83.4b): the two builds side by side, ci_scope.py, and the head render uploaded for every job that opens it; a job's outputs wait for the whole job, so nothing else belongs here
     needs: mode
-    if: needs.mode.outputs.mode != 'draft'
+    if: needs.mode.outputs.mode != 'draft'   # a draft does no build; the ready run does
     runs-on: ubuntu-latest
     timeout-minutes: 45
     permissions: { contents: read, actions: read }   # work queue 83.3: a push to main reads the list of its own passed runs
     outputs:
-      base: ${{ steps.base.outputs.base }}     # the base commit's hash ("" = none: a full run)
-      built: ${{ steps.build.outputs.built }}  # "true" when its site was built and uploaded as built-base
-      note: ${{ steps.base.outputs.note }}
+      pages: ${{ steps.scope.outputs.pages }}
+      sims: ${{ steps.scope.outputs.sims }}
+      layout: ${{ steps.scope.outputs.layout }}
+      inquiry: ${{ steps.scope.outputs.inquiry }}
+      simtext: ${{ steps.scope.outputs.simtext }}
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 0 }   # ci_scope.py compares with the base branch, and the build reads the exercises' reviewed version from history
+        with: { fetch-depth: 0 }   # ci_scope.py compares with the base branch
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -r requirements-ci.txt
@@ -251,7 +224,7 @@ jobs:
         id: base
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
-          base=""; note=""
+          base=""
           if [ "${{ github.event_name }}" = pull_request ]; then if git rev-parse -q --verify HEAD^2 > /dev/null; then base="HEAD^1"; else base="origin/${{ github.base_ref }}"; fi   # HEAD is the merge commit GitHub made when the branch was pushed: its first parent is the base that merge used; origin/main may have moved on while the run waited, which made every queued pull request look as if it removed the newer pages (2026-12-10)
           elif [ "${{ github.event_name }}" = push ]; then
             # work queue 83.3: a push to main is compared with the LAST COMMIT OF MAIN WHOSE RUN PASSED, so every commit since it counts, also one whose run was
@@ -262,77 +235,50 @@ jobs:
               base=$(python3 scripts/ci_scope.py --pick-base HEAD < /tmp/passed-shas.txt) || base=""
             else cat /tmp/passed-err.txt; fi
             [ -n "$base" ] && git cat-file -e "$base^{commit}" 2> /dev/null || base=""
-            note="last passed commit of main: ${base:-none}"
+            echo "last passed commit of main: ${base:-none}" > /tmp/base-note.txt
           fi
-          if [ -n "$base" ]; then base=$(git rev-parse "$base^{commit}"); fi   # a hash: the plan job (another checkout, maybe a later origin/main) reads the same commit
-          echo "base=$base" >> "$GITHUB_OUTPUT"
-          echo "note=$note" >> "$GITHUB_OUTPUT"
-      - name: build the base commit's site (a work tree of its own) and list its files; a base that does not build is a full run (plan reads `built`)
-        id: build
+          echo "$base" > /tmp/base.txt
+      - name: build the site of this commit and the base commit's side by side (site/; the scope and the summary read both; work queue 0g PR 2, 83.4, two processes of one runner with the base build in the background)
         run: |
-          base="${{ steps.base.outputs.base }}"; t0=$(date +%s)
+          base=$(cat /tmp/base.txt); t0=$(date +%s)
           if [ -n "$base" ]; then
             git worktree add --detach /tmp/base-tree "$base" > /dev/null 2>&1
-            if (cd /tmp/base-tree/fysiikkalabra && python scripts/build.py > /tmp/build-base.log 2>&1 && python "$GITHUB_WORKSPACE/fysiikkalabra/scripts/ci_built.py" write site --root /tmp/base-tree/fysiikkalabra > /dev/null 2>&1); then
-              echo "built=true" >> "$GITHUB_OUTPUT"; echo "### Build of the base commit $base: $(( $(date +%s) - t0 )) s" | tee -a "$GITHUB_STEP_SUMMARY"
-            else tail -20 /tmp/build-base.log; echo "built=false" >> "$GITHUB_OUTPUT"; fi
-          else echo "built=false" >> "$GITHUB_OUTPUT"; fi
-      - uses: actions/upload-artifact@v4
-        if: steps.build.outputs.built == 'true'
+            (cd /tmp/base-tree/fysiikkalabra && t1=$(date +%s) && python scripts/build.py > /tmp/build-base.log 2>&1 && echo "base $(( $(date +%s) - t1 )) s" > /tmp/build-base-ok.txt) &
+            base_pid=$!
+          fi
+          python scripts/build.py > /tmp/build-head.log 2>&1 || { tail -30 /tmp/build-head.log; exit 1; }
+          echo "head $(( $(date +%s) - t0 )) s" > /tmp/build-times.txt
+          if [ -n "$base" ]; then wait "$base_pid" || true; cat /tmp/build-base-ok.txt >> /tmp/build-times.txt 2> /dev/null || tail -20 /tmp/build-base.log; fi
+      - name: list the files of the head render with their hashes (ci-built/site.manifest; the jobs that download it verify it, qa compares it with build-site-b's second render)
+        run: python scripts/ci_built.py write site
+      - uses: actions/upload-artifact@v4   # the head render for the jobs that open site/ (work queue 83.4b: none of them builds it again); one day. The manifest again alone, for qa's comparison of two renders
         with:
-          name: built-base
+          name: built-site
           path: |
-            /tmp/base-tree/fysiikkalabra/site
-            /tmp/base-tree/fysiikkalabra/ci-built/site.manifest
+            fysiikkalabra/site
+            fysiikkalabra/ci-built/site.manifest
           include-hidden-files: true
           if-no-files-found: error
           retention-days: 1
-  plan:   # the scope only (work queue 83.4, 83.4b): it builds nothing, it downloads the head and base renders and runs ci_scope.py; a job's outputs wait for the whole job, so nothing else belongs here
-    needs: [mode, build-site, build-base]
-    if: needs.mode.outputs.mode != 'draft'   # a draft does no build; the ready run does
-    runs-on: ubuntu-latest
-    timeout-minutes: 45
-    outputs:
-      pages: ${{ steps.scope.outputs.pages }}
-      sims: ${{ steps.scope.outputs.sims }}
-      layout: ${{ steps.scope.outputs.layout }}
-      inquiry: ${{ steps.scope.outputs.inquiry }}
-      simtext: ${{ steps.scope.outputs.simtext }}
-    steps:
-      - uses: actions/checkout@v4
-        with: { fetch-depth: 0 }   # ci_scope.py compares with the base commit
-      - uses: actions/setup-python@v5
-        with: { python-version: "3.12" }
-      - run: pip install -r requirements-ci.txt
-      - uses: actions/download-artifact@v4   # the head render (site/), as build-site made it
-        with: { name: built-site, path: fysiikkalabra }
-      - name: the downloaded site is exactly the files build-site listed (a missing page fails here, before the scope reads it)
-        run: python scripts/ci_built.py verify site
-      - uses: actions/download-artifact@v4   # the base commit's render, as build-base made it
-        if: needs.build-base.outputs.built == 'true'
-        with: { name: built-base, path: /tmp/base-built }
-      - name: the downloaded base site is exactly the files build-base listed
-        if: needs.build-base.outputs.built == 'true'
-        run: python scripts/ci_built.py verify site --root /tmp/base-built
+      - uses: actions/upload-artifact@v4
+        with: { name: manifest-build-site, path: fysiikkalabra/ci-built/site.manifest, if-no-files-found: error, retention-days: 1 }
       - name: which pages the browser checks test (the pages two renders differ in, the base commit's and this one's, or full; scripts/ci_scope.py, teacher 2026-11-01)
         id: scope
-        env: { BASE: "${{ needs.build-base.outputs.base }}", BASE_BUILT: "${{ needs.build-base.outputs.built }}", BASE_NOTE: "${{ needs.build-base.outputs.note }}" }
         run: |
-          base="$BASE"
-          if [ -n "$base" ] && ! git cat-file -e "$base^{commit}" 2> /dev/null; then base=""; BASE_NOTE="the base commit $BASE is not in this checkout"; fi
-          if [ -z "$base" ]; then pages=full; echo "full run (${{ github.event_name }}; ${BASE_NOTE:-no comparison commit})" > /tmp/scope.txt
-          elif [ "$BASE_BUILT" = true ]; then
+          base=$(cat /tmp/base.txt)
+          if [ -z "$base" ]; then pages=full; echo "full run (${{ github.event_name }}; $(cat /tmp/base-note.txt 2> /dev/null || echo 'no comparison commit'))" > /tmp/scope.txt
+          elif [ -f /tmp/build-base-ok.txt ]; then
             main=""; [ "${{ github.event_name }}" = push ] && main="--main"   # on main a shared change is a full run (work queue 83.3)
-            pages=$(python scripts/ci_scope.py "$base" $main --built /tmp/base-built/site site 2> /tmp/scope.txt) || { pages=full; echo "scripts/ci_scope.py failed: full run" >> /tmp/scope.txt; }
+            pages=$(python scripts/ci_scope.py "$base" $main --built /tmp/base-tree/fysiikkalabra/site site 2> /tmp/scope.txt) || { pages=full; echo "scripts/ci_scope.py failed: full run" >> /tmp/scope.txt; }
           else pages=full; echo "the base commit did not build: full run" > /tmp/scope.txt; fi
           echo "pages=$pages" >> "$GITHUB_OUTPUT"
           python scripts/ci_parallel.py plan --pages "$pages" | tee -a "$GITHUB_OUTPUT"
           { echo "### Browser checks: ${pages:-no page changed}"; sed 's/^/    /' /tmp/scope.txt
-            echo "### Builds: site/ by build-site, the base render by build-base (their own summaries)"
-            if [ -d /tmp/base-built/site ]; then echo "### Pages this change alters (two renders)"; python scripts/ci_scope.py --changed /tmp/base-built/site site | sed 's/^/    /'; fi; } | tee -a "$GITHUB_STEP_SUMMARY"
+            echo "### Builds: $(tr '\n' ',' < /tmp/build-times.txt)"
+            if [ -d /tmp/base-tree/fysiikkalabra/site ]; then echo "### Pages this change alters (two renders)"; python scripts/ci_scope.py --changed /tmp/base-tree/fysiikkalabra/site site | sed 's/^/    /'; fi; } | tee -a "$GITHUB_STEP_SUMMARY"
       - name: a pull request removes no published page without a row in docs/site-removals.tsv (work queue 20; the pages the base render has and this one lacks)
         if: github.event_name == 'pull_request'
-        run: python scripts/check_site_removals.py --built /tmp/base-built/site site
+        run: python scripts/check_site_removals.py --built /tmp/base-tree/fysiikkalabra/site site
       - name: no tracked site/ (the site is built by CI and published from its artifact; a committed copy would again make every pull request conflict; work queue 0g PR 3)
         run: |
           n=$(git ls-files fysiikkalabra/site | wc -l)
@@ -343,8 +289,8 @@ jobs:
           n=$(git ls-files fysiikkalabra/docs/figures/catalog.json fysiikkalabra/docs/assessment fysiikkalabra/docs/coverage fysiikkalabra/palautus/apps-script/Tehtavat.gs fysiikkalabra/palautus/apps-script/Virhe.gs 'fysiikkalabra/palautus/arviointi-*.html' | wc -l)
           if [ "$n" != 0 ]; then echo "::error::$n generated files are tracked. Run scripts/generated_migrate.sh (git rm --cached; the files stay in your working folder as git-ignored caches)"; git ls-files fysiikkalabra/docs/figures/catalog.json fysiikkalabra/docs/assessment fysiikkalabra/docs/coverage fysiikkalabra/palautus/apps-script/Tehtavat.gs fysiikkalabra/palautus/apps-script/Virhe.gs 'fysiikkalabra/palautus/arviointi-*.html' | head -10; exit 1; fi
           echo "### No tracked generated files: OK" | tee -a "$GITHUB_STEP_SUMMARY"
-  site:   # the site to open and to publish: build-site's render, the grading page and the artifact (work queue 83.4b: it downloads build-site's render instead of building it again)
-    needs: [mode, build-site]
+  site:   # the site to open and to publish: the plan job's render of the head commit, the grading page and the artifact (work queue 83.4b: it downloads the plan job's render instead of building it again)
+    needs: [mode, plan]
     if: needs.mode.outputs.mode != 'draft'   # a draft does no build; the ready run does
     runs-on: ubuntu-latest
     timeout-minutes: 45
@@ -358,7 +304,7 @@ jobs:
         with: { node-version: "22" }
       - uses: actions/download-artifact@v4
         with: { name: built-site, path: fysiikkalabra }
-      - name: the downloaded site is exactly the files build-site listed
+      - name: the downloaded site is exactly the files the plan job listed
         run: python scripts/ci_built.py verify site
       - name: the grading page into the built site (palautus/arviointi-*.html is made from the built pages in a browser and is not committed; build.py links it by name, this adds the file to site/tyokalut/ before the artifact is taken; work queue 0h PR 2)
         run: |
@@ -438,7 +384,7 @@ jobs:
         with: { name: generated-docs, path: fysiikkalabra/generated-docs, if-no-files-found: error, retention-days: 14 }
 
   checks-2:   # the built site's static checks (the second half of the former checks-1), the TSC pages and the solution editor in a browser, the review rules
-    needs: [mode, build-site, build-preview]
+    needs: [mode, plan, build-preview]
     if: needs.mode.outputs.mode == 'full'
     runs-on: ubuntu-latest
     container: { image: "mcr.microsoft.com/playwright/python:v1.65.0-noble", options: "--ipc=host" }   # Chromium and its system packages preinstalled (see the header)
@@ -451,11 +397,11 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
-      - uses: actions/download-artifact@v4   # the site as build-site made it (work queue 83.4b: no job builds it again)
+      - uses: actions/download-artifact@v4   # the site as the plan job built it (work queue 83.4b: no job builds it again)
         with: { name: built-site, path: fysiikkalabra }
       - uses: actions/download-artifact@v4   # preview/ (every lesson) as build-preview made it
         with: { name: built-preview, path: fysiikkalabra }
-      - name: the downloaded site and preview is exactly the files the build job listed (a page that is missing fails here, before any test)
+      - name: the downloaded site and preview is exactly the files the build job (the plan job for site/) listed (a page that is missing fails here, before any test)
         run: python scripts/ci_built.py verify site preview
       - name: the browser checks' runner and gate (plan, shards, verdicts; a page not tested, tested twice or failed fails the gate; scripts/ci_parallel.py, 2026-11-11)
         run: python scripts/test_ci_parallel.py
@@ -517,7 +463,7 @@ jobs:
       - run: python scripts/test_reviews.py
 
   checks-3:   # page components in a browser: FY9 exam mode, offline use, read aloud, progress bar, menu and Jatka, hint formula, Luvut
-    needs: [mode, build-site, build-preview]
+    needs: [mode, plan, build-preview]
     if: needs.mode.outputs.mode == 'full'
     runs-on: ubuntu-latest
     container: { image: "mcr.microsoft.com/playwright/python:v1.65.0-noble", options: "--ipc=host" }   # Chromium and its system packages preinstalled (see the header)
@@ -530,11 +476,11 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
-      - uses: actions/download-artifact@v4   # the site as build-site made it (work queue 83.4b: no job builds it again)
+      - uses: actions/download-artifact@v4   # the site as the plan job built it (work queue 83.4b: no job builds it again)
         with: { name: built-site, path: fysiikkalabra }
       - uses: actions/download-artifact@v4   # preview/ (every lesson) as build-preview made it
         with: { name: built-preview, path: fysiikkalabra }
-      - name: the downloaded site and preview is exactly the files the build job listed (a page that is missing fails here, before any test)
+      - name: the downloaded site and preview is exactly the files the build job (the plan job for site/) listed (a page that is missing fails here, before any test)
         run: python scripts/ci_built.py verify site preview
       - name: "Tehtavat.gs, Virhe.gs and the grading page are generated from the built site (none is committed; work queue 0h PR 2); the tests below and the site's tyokalut/ read them"
         run: python scripts/palautus_tasks.py && mkdir -p generated-palautus && cp -r palautus/apps-script/Tehtavat.gs palautus/apps-script/Virhe.gs palautus/arviointi-*.html generated-palautus/
@@ -574,7 +520,7 @@ jobs:
       - run: python scripts/lint_lesson.py --all
 
   checks-5:   # the submission and grading trial, part 1 of 3 (the twenty-one commands of the former checks-5 step, palautus_tasks.py first in each; work queue 83.2)
-    needs: [mode, build-site, build-preview]
+    needs: [mode, plan, build-preview]
     if: needs.mode.outputs.mode == 'full'
     runs-on: ubuntu-latest
     container: { image: "mcr.microsoft.com/playwright/python:v1.65.0-noble", options: "--ipc=host" }   # Chromium and its system packages preinstalled (see the header)
@@ -587,17 +533,17 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
-      - uses: actions/download-artifact@v4   # the site as build-site made it (work queue 83.4b: no job builds it again)
+      - uses: actions/download-artifact@v4   # the site as the plan job built it (work queue 83.4b: no job builds it again)
         with: { name: built-site, path: fysiikkalabra }
       - uses: actions/download-artifact@v4   # preview/ (every lesson) as build-preview made it
         with: { name: built-preview, path: fysiikkalabra }
-      - name: the downloaded site and preview is exactly the files the build job listed (a page that is missing fails here, before any test)
+      - name: the downloaded site and preview is exactly the files the build job (the plan job for site/) listed (a page that is missing fails here, before any test)
         run: python scripts/ci_built.py verify site preview
       - name: submission and grading trial (part 1 of 3), FY3-1 (Lataa ratkaisut, Apps Script import and grading view against a mock; teacher 2026-11-05)
         run: python scripts/palautus_tasks.py && python scripts/test_palautus.py && python scripts/test_luokka.py && python scripts/test_tehty.py && python scripts/test_koko.py && python scripts/test_kaikki.py && python scripts/test_edistyminen.py && python scripts/test_valmentaja_log.py
 
   checks-6:   # the submission and grading trial, part 2 of 3 (the twenty-one commands of the former checks-5 step, palautus_tasks.py first in each; work queue 83.2)
-    needs: [mode, build-site, build-preview]
+    needs: [mode, plan, build-preview]
     if: needs.mode.outputs.mode == 'full'
     runs-on: ubuntu-latest
     container: { image: "mcr.microsoft.com/playwright/python:v1.65.0-noble", options: "--ipc=host" }   # Chromium and its system packages preinstalled (see the header)
@@ -610,17 +556,17 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
-      - uses: actions/download-artifact@v4   # the site as build-site made it (work queue 83.4b: no job builds it again)
+      - uses: actions/download-artifact@v4   # the site as the plan job built it (work queue 83.4b: no job builds it again)
         with: { name: built-site, path: fysiikkalabra }
       - uses: actions/download-artifact@v4   # preview/ (every lesson) as build-preview made it
         with: { name: built-preview, path: fysiikkalabra }
-      - name: the downloaded site and preview is exactly the files the build job listed (a page that is missing fails here, before any test)
+      - name: the downloaded site and preview is exactly the files the build job (the plan job for site/) listed (a page that is missing fails here, before any test)
         run: python scripts/ci_built.py verify site preview
       - name: submission and grading trial (part 2 of 3), FY3-1 (Lataa ratkaisut, Apps Script import and grading view against a mock; teacher 2026-11-05)
         run: python scripts/palautus_tasks.py && python scripts/test_valmentaja_coach.py && python scripts/test_kirjasto.py && python scripts/test_valmentaja_steps.py && python scripts/test_long_check.py && python scripts/test_valmentaja_polku.py && python scripts/test_koetila.py && python scripts/test_rutiini_selain.py
 
   checks-7:   # the submission and grading trial, part 3 of 3 (the twenty-one commands of the former checks-5 step, palautus_tasks.py first in each; work queue 83.2)
-    needs: [mode, build-site, build-preview]
+    needs: [mode, plan, build-preview]
     if: needs.mode.outputs.mode == 'full'
     runs-on: ubuntu-latest
     container: { image: "mcr.microsoft.com/playwright/python:v1.65.0-noble", options: "--ipc=host" }   # Chromium and its system packages preinstalled (see the header)
@@ -633,11 +579,11 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
-      - uses: actions/download-artifact@v4   # the site as build-site made it (work queue 83.4b: no job builds it again)
+      - uses: actions/download-artifact@v4   # the site as the plan job built it (work queue 83.4b: no job builds it again)
         with: { name: built-site, path: fysiikkalabra }
       - uses: actions/download-artifact@v4   # preview/ (every lesson) as build-preview made it
         with: { name: built-preview, path: fysiikkalabra }
-      - name: the downloaded site and preview is exactly the files the build job listed (a page that is missing fails here, before any test)
+      - name: the downloaded site and preview is exactly the files the build job (the plan job for site/) listed (a page that is missing fails here, before any test)
         run: python scripts/ci_built.py verify site preview
       - name: submission and grading trial (part 3 of 3), FY3-1 (Lataa ratkaisut, Apps Script import and grading view against a mock; teacher 2026-11-05)
         run: python scripts/palautus_tasks.py && python scripts/test_fy9_start.py && python scripts/test_lahtotaso.py && python scripts/test_itsearviointi.py && python scripts/test_rasti.py && python scripts/test_onnenpyora.py && python scripts/test_luokkatyokalut.py   # test_luokkatyokalut.py (79.1b, B 400): the classroom-tools start page, bar, time tools, no external request, no Ahjo name; test_onnenpyora.py (76.2): the lucky wheel of the classroom screen; also cmp of kiviruukki-classroom-screen.html with tyokalut/luokkanaytto.html
@@ -679,7 +625,7 @@ jobs:
         run: python scripts/test_rutiini.py
 
   checks-10:   # browser tests of the clipped-formula check, the FY9 recognition chart, the stage bar and the answer checks (after the grading page)
-    needs: [mode, build-site, build-preview]
+    needs: [mode, plan, build-preview]
     if: needs.mode.outputs.mode == 'full'
     runs-on: ubuntu-latest
     container: { image: "mcr.microsoft.com/playwright/python:v1.65.0-noble", options: "--ipc=host" }   # Chromium and its system packages preinstalled (see the header)
@@ -692,11 +638,11 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
-      - uses: actions/download-artifact@v4   # the site as build-site made it (work queue 83.4b: no job builds it again)
+      - uses: actions/download-artifact@v4   # the site as the plan job built it (work queue 83.4b: no job builds it again)
         with: { name: built-site, path: fysiikkalabra }
       - uses: actions/download-artifact@v4   # preview/ (every lesson) as build-preview made it
         with: { name: built-preview, path: fysiikkalabra }
-      - name: the downloaded site and preview is exactly the files the build job listed (a page that is missing fails here, before any test)
+      - name: the downloaded site and preview is exactly the files the build job (the plan job for site/) listed (a page that is missing fails here, before any test)
         run: python scripts/ci_built.py verify site preview
       - run: python scripts/palautus_tasks.py   # the grading page into site/tyokalut/ (generated, not committed; work queue 0h PR 2): the link check below finds it
       - name: the clipped-formula check of check_layout.py on the findings of fy8-1 and fy8-2 (work queue 5b, teacher 2026-11-15)
@@ -766,7 +712,7 @@ jobs:
       - run: python scripts/reviews.py verify
 
   checks-14:   # the course and language pipelines, answer positions, the built site's published copy, LaTeX (what was left of the former checks-3)
-    needs: [mode, build-site, build-preview]
+    needs: [mode, plan, build-preview]
     if: needs.mode.outputs.mode == 'full'
     runs-on: ubuntu-latest
     container: { image: "mcr.microsoft.com/playwright/python:v1.65.0-noble", options: "--ipc=host" }   # Chromium and its system packages preinstalled (see the header)
@@ -779,11 +725,11 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
-      - uses: actions/download-artifact@v4   # the site as build-site made it (work queue 83.4b: no job builds it again)
+      - uses: actions/download-artifact@v4   # the site as the plan job built it (work queue 83.4b: no job builds it again)
         with: { name: built-site, path: fysiikkalabra }
       - uses: actions/download-artifact@v4   # preview/ (every lesson) as build-preview made it
         with: { name: built-preview, path: fysiikkalabra }
-      - name: the downloaded site and preview is exactly the files the build job listed (a page that is missing fails here, before any test)
+      - name: the downloaded site and preview is exactly the files the build job (the plan job for site/) listed (a page that is missing fails here, before any test)
         run: python scripts/ci_built.py verify site preview
       - run: python scripts/palautus_tasks.py   # the grading page into site/tyokalut/ (generated, not committed; work queue 0h PR 2): the link check below finds it
       - name: a temporary FY4 course through the whole pipeline (nothing is published)
@@ -817,7 +763,7 @@ jobs:
           done
 
   checks-16:   # a course unit's translation through translate_kit, the checks, the reviews and the build
-    needs: [mode, build-site, build-preview]
+    needs: [mode, plan, build-preview]
     if: needs.mode.outputs.mode == 'full'
     runs-on: ubuntu-latest
     container: { image: "mcr.microsoft.com/playwright/python:v1.65.0-noble", options: "--ipc=host" }   # Chromium and its system packages preinstalled (see the header)
@@ -830,11 +776,11 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
-      - uses: actions/download-artifact@v4   # the site as build-site made it (work queue 83.4b: no job builds it again)
+      - uses: actions/download-artifact@v4   # the site as the plan job built it (work queue 83.4b: no job builds it again)
         with: { name: built-site, path: fysiikkalabra }
       - uses: actions/download-artifact@v4   # preview/ (every lesson) as build-preview made it
         with: { name: built-preview, path: fysiikkalabra }
-      - name: the downloaded site and preview is exactly the files the build job listed (a page that is missing fails here, before any test)
+      - name: the downloaded site and preview is exactly the files the build job (the plan job for site/) listed (a page that is missing fails here, before any test)
         run: python scripts/ci_built.py verify site preview
       - run: python scripts/palautus_tasks.py   # the grading page into site/tyokalut/ first, as the former checks-5 step did: the pages link it, and test_unit_i18n compares the built site's pages with its own build of them
       - name: a course unit's translation through translate_kit, the checks, the reviews and the build (nothing is published)
@@ -855,7 +801,7 @@ jobs:
 
   figrow:   # test_fig_row.py: one browser, one page after another, 19-28 minutes as a step of checks-2 until 2026-12-03 (B 196); now two jobs (--shard i/2), each page in exactly one
     name: figure units ${{ matrix.shard }} (scripts/test_fig_row.py)
-    needs: [mode, build-site]
+    needs: [mode, plan]
     if: needs.mode.outputs.mode == 'full'
     strategy: { fail-fast: false, matrix: { shard: ["0/2", "1/2"] } }
     runs-on: ubuntu-latest
@@ -869,9 +815,9 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
-      - uses: actions/download-artifact@v4   # the site as build-site made it (work queue 83.4b: no job builds it again)
+      - uses: actions/download-artifact@v4   # the site as the plan job built it (work queue 83.4b: no job builds it again)
         with: { name: built-site, path: fysiikkalabra }
-      - name: the downloaded site is exactly the files the build job listed (a page that is missing fails here, before any test)
+      - name: the downloaded site is exactly the files the build job (the plan job for site/) listed (a page that is missing fails here, before any test)
         run: python scripts/ci_built.py verify site
       - name: a figure beside its text never squeezes the text (fy3-6, fy7-14 at 1280 px, 2026-11-18; every page with a figure unit or a pair of tables, every other page of the sorted list per shard)
         run: python scripts/test_fig_row.py --shard "${{ matrix.shard }}"
@@ -894,7 +840,7 @@ jobs:
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
       - uses: actions/download-artifact@v4   # preview/ (every lesson) as build-preview made it
         with: { name: built-preview, path: fysiikkalabra }
-      - name: the downloaded preview is exactly the files the build job listed (a page that is missing fails here, before any test)
+      - name: the downloaded preview is exactly the files the build job (the plan job for site/) listed (a page that is missing fails here, before any test)
         run: python scripts/ci_built.py verify preview
       - name: simulations (scripts/test_sims.py page by page, two at a time; scripts/ci_parallel.py)
         env: { PAGES: "${{ needs.plan.outputs.pages }}" }
@@ -920,7 +866,7 @@ jobs:
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
       - uses: actions/download-artifact@v4   # preview/ (every lesson) as build-preview made it
         with: { name: built-preview, path: fysiikkalabra }
-      - name: the downloaded preview is exactly the files the build job listed (a page that is missing fails here, before any test)
+      - name: the downloaded preview is exactly the files the build job (the plan job for site/) listed (a page that is missing fails here, before any test)
         run: python scripts/ci_built.py verify preview
       - name: picture text (scripts/test_sim_text.py page by page, two at a time; scripts/ci_parallel.py)
         env: { PAGES: "${{ needs.plan.outputs.pages }}" }
@@ -954,7 +900,7 @@ jobs:
         with: { name: "report-inquiry-${{ strategy.job-index }}", path: "ci-report", if-no-files-found: error, retention-days: 14 }
   layout:
     name: "layout ${{ matrix.job.name }}: every published page at eight widths (640 = 1280 px at 200 % zoom), closed, with hints and solutions open and with everything open; no overflow, overlap, empty column beside an opened card or a figure, cards out of order, over-long lines, small text or controls, or headings under the sticky navigation (NOTES.md §8)"
-    needs: [mode, plan, build-site]
+    needs: [mode, plan]
     if: needs.mode.outputs.mode == 'full' && needs.plan.outputs.pages != ''
     strategy: { fail-fast: false, matrix: { job: "${{ fromJSON(needs.plan.outputs.layout) }}" } }
     runs-on: ubuntu-latest
@@ -968,9 +914,9 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
-      - uses: actions/download-artifact@v4   # the site as build-site made it (work queue 83.4b: no job builds it again)
+      - uses: actions/download-artifact@v4   # the site as the plan job built it (work queue 83.4b: no job builds it again)
         with: { name: built-site, path: fysiikkalabra }
-      - name: the downloaded site is exactly the files the build job listed (a page that is missing fails here, before any test)
+      - name: the downloaded site is exactly the files the build job (the plan job for site/) listed (a page that is missing fails here, before any test)
         run: python scripts/ci_built.py verify site
       - name: layout (scripts/check_layout.py --site page by page, two at a time; scripts/ci_parallel.py)
         env: { PAGES: "${{ needs.plan.outputs.pages }}" }
@@ -979,7 +925,7 @@ jobs:
         if: always()
         with: { name: "report-layout-${{ strategy.job-index }}", path: "ci-report", if-no-files-found: error, retention-days: 14 }
   qa:   # the required check of a pull request, and the run ruukkilabra-deploy.yml waits for on main
-    needs: [mode, light, build-site, build-site-b, build-preview, build-base, plan, site, checks-1, checks-2, checks-3, checks-4, checks-5, checks-6, checks-7, checks-8, checks-9, checks-10, checks-11, checks-12, checks-13, checks-14, checks-16, checks-17, figrow, sims, simtext, inquiry, layout]
+    needs: [mode, light, build-site-b, build-preview, plan, site, checks-1, checks-2, checks-3, checks-4, checks-5, checks-6, checks-7, checks-8, checks-9, checks-10, checks-11, checks-12, checks-13, checks-14, checks-16, checks-17, figrow, sims, simtext, inquiry, layout]
     if: always()
     runs-on: ubuntu-latest
     timeout-minutes: 15
@@ -1018,12 +964,12 @@ jobs:
           mkdir -p "${{ runner.temp }}/reports"
           python scripts/ci_parallel.py gate "${{ runner.temp }}/reports" --pages "$PAGES"
       - uses: actions/download-artifact@v4   # the two renders' manifests (work queue 83.4b): a few hundred kB
-        if: steps.mode.outputs.mode == 'full' && needs.build-site.result == 'success' && needs.build-site-b.result == 'success'
+        if: steps.mode.outputs.mode == 'full' && needs.plan.result == 'success' && needs.build-site-b.result == 'success'
         with: { pattern: "manifest-*", path: "${{ runner.temp }}/manifests" }
       - name: the build is deterministic (two renders of one commit, made on two machines, are the same files; it replaces checks-15, which built twice in one job; work queue 0g PR 2, 83.4b)
         if: steps.mode.outputs.mode == 'full'
         run: python scripts/ci_built.py same "${{ runner.temp }}/manifests/manifest-build-site/site.manifest" "${{ runner.temp }}/manifests/manifest-build-site-b/site.manifest"
-      - name: every job passed (a browser job is skipped only when no page changed, and in a docs run only mode, light, the builds of the site and the base, plan and site ran)
+      - name: every job passed (a browser job is skipped only when no page changed, and in a docs run only mode, plan, site and light ran)
         if: always()
         env: { NEEDS: "${{ toJSON(needs) }}", PAGES: "${{ needs.plan.outputs.pages }}", MODE: "${{ steps.mode.outputs.mode }}" }
         run: |
@@ -1035,7 +981,7 @@ jobs:
           bad = []
           for k, v in needs.items():
               r = v["result"]
-              if mode == "docs": want = "success" if k in ("mode", "plan", "site", "light", "build-site", "build-base") else "skipped"
+              if mode == "docs": want = "success" if k in ("mode", "plan", "site", "light") else "skipped"
               elif k == "light": want = "skipped"
               elif k in browser and none and needs["plan"]["result"] == "success": want = "success|skipped"
               else: want = "success"

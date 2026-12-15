@@ -4,8 +4,8 @@
   python scripts/ci_built.py verify site [preview ...] [--root DIR]    fail unless DIR/site holds exactly the files of that manifest, byte for byte
   python scripts/ci_built.py same A.manifest B.manifest                 fail unless two manifests (two renders of one commit) are equal
 
-One job builds `site/` (build.py), one `preview/` (build.py --all) and one the base commit's `site/`; each uploads its folder together with its manifest
-as a build artifact, and every job that opens the built pages downloads it instead of building it again (a build is 7-22 minutes of a job, and the
+The plan job builds `site/` (build.py; it builds the base commit's beside it for the scope), build-preview `preview/` (build.py --all); each uploads its folder
+together with its manifest as a build artifact, and every job that opens the built pages downloads it instead of building it again (a build is 7-22 minutes of a job, and the
 jobs repeated it 24 times). A job that downloads verifies the manifest before any test: a file that is missing, extra or changed (an artifact that was
 cut short, a folder that was not downloaded, a stale or hidden file lost on the way) fails here with its name, never as a test that skips a page
 (scripts/test_oikotiet.py before 83.7 passed on an empty folder). The manifest is also how `qa` tells that two renders of one commit, made on two

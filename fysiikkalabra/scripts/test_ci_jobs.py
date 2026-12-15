@@ -13,7 +13,7 @@ and fails when
     opens the built pages makes for itself, and the manifest check of what a job downloaded
   - `qa` does not need every checks job and figrow (a job nobody waits for gates nothing), or a checks job is not limited to a full run
   - `plan` holds more than the scope, `qa` does not wait for every job, or a browser job waits for more than plan (83.4)
-  - (83.4b) a job other than build-site, build-site-b, build-preview and build-base runs `build.py`; a job that opens `site/` or `preview/` does not wait for its build job,
+  - (83.4b) a job other than plan, build-site-b and build-preview runs `build.py`; a job that opens `site/` or `preview/` does not wait for its build job,
     does not download it or does not verify the manifest before its first check; the second render (`build-site-b`) and qa's comparison of the two manifests are missing
   - the `paths` of a push to main start a run for a push of documentation only (the pattern list agrees with DOCS_ONLY of ci_scope.py for the files below)
 New checks need no change here: a command that is not in the list is only checked for running once."""
@@ -166,53 +166,57 @@ check("concurrency: cancel only a pull request's run", cc is not None and "githu
 check("concurrency: the group of a push is the branch, of a pull request its number, of the nightly and a manual run their event (83.3)", cc is not None and "github.event.pull_request.number || (github.event_name == 'push' && github.ref) || github.event_name" in cc.group(1), str(cc and cc.group(1)))
 
 # work queue 83.3: the push to main compares with the last passed run, the nightly is full, the deploy publishes a whole site
-P, B = "\n".join(J["plan"]), "\n".join(J["build-base"])
-check("build-base: a push to main picks the last passed run of main as its base (not github.event.before)", "--pick-base HEAD" in B and "status=success" in B and "github.event.before" not in B)
-check("build-base: only successful runs that are not pull requests count", 'select(.event != "pull_request")' in B)
-check("build-base: no passed run found is no base, and plan then says a full run", '[ -n "$base" ] && git cat-file' in B and 'if [ -z "$base" ]; then pages=full' in P)
+# work queue 83.3: the push to main compares with the last passed run, the nightly is full, the deploy publishes a whole site
+P = "\n".join(J["plan"])
+check("plan: a push to main picks the last passed run of main as its base (not github.event.before)", "--pick-base HEAD" in P and "status=success" in P and "github.event.before" not in P)
+check("plan: only successful runs that are not pull requests count", 'select(.event != "pull_request")' in P)
+check("plan: no passed run found is a full run", '[ -n "$base" ] && git cat-file' in P and 'if [ -z "$base" ]; then pages=full' in P)
 check("plan: a push passes --main to ci_scope.py, a pull request does not", re.search(r'= push \] && main="--main"', P) is not None and '$main --built' in P)
-check("build-base: the job may read the run list (actions: read)", any("permissions:" in l and "actions: read" in l for l in J["build-base"]))
-check("build-base: the base is a commit hash (the plan job's checkout may see a later origin/main)", 'git rev-parse "$base^{commit}"' in B and "base: ${{ steps.base.outputs.base }}" in B)
+check("plan: the job may read the run list (actions: read)", any("permissions:" in l and "actions: read" in l for l in J["plan"]))
+check("plan: builds the head site (the scope reads it)", "python scripts/build.py >" in P)
 
-# work queue 83.4b (B 437): the site, preview/ and the base commit's site are built once, by their own jobs; everything else downloads them and checks the manifest
-BUILD_JOBS = ("build-site", "build-site-b", "build-preview", "build-base")
+# work queue 83.4, 83.4b: plan is the scope and the head render (a job's outputs wait for its whole job: nothing else is in the way), the base build runs beside the head build
+check("plan: no grading page and no browser install (they are in `site`)", not any(w in P for w in ("palautus_tasks", "playwright install")))
+bi = P.find("/tmp/base-tree/fysiikkalabra && ")
+check("plan: the base build runs in the background (`&`) and plan waits for it after the head build", bi >= 0 and ") &\n" in P[bi:bi + 400] and P.index("wait \"$base_pid\"") > P.index("/tmp/build-head.log"))
+check("plan: the scope step reads the finished base build", 'id: scope' in P and "/tmp/build-base-ok.txt" in P.split("id: scope")[1])
+check("plan: needs only mode (the builds start at once)", needs_of(J["plan"]) == ["mode"], str(needs_of(J["plan"])))
+
+# work queue 83.4b (B 437): the site is built by plan, preview/ by build-preview, both once; everything else downloads them and checks the manifest
+BUILD_JOBS = ("plan", "build-site-b", "build-preview")
 for n in BUILD_JOBS: check(f"{n} is a job", n in J)
 for n in J:
     cs = commands(J[n])
     check(f"{n}: runs build.py only if it is a build job (83.4b)", n in BUILD_JOBS or not any("scripts/build.py" in c for c in cs), str([c for c in cs if "scripts/build.py" in c]))
-for n in BUILD_JOBS:
+for n in ("build-site-b", "build-preview"):
     check(f"{n} waits for mode only", needs_of(J[n]) == ["mode"], str(needs_of(J[n])))
     check(f"{n} runs no test and no grading page", not any(w in "\n".join(commands(J[n])) for w in ("palautus_tasks", "test_", "check_layout")))
+for n in BUILD_JOBS:
     check(f"{n}: its artifacts keep one day", "retention-days: 1" in "\n".join(J[n]) and "retention-days: 14" not in "\n".join(J[n]))
-BS, BP, BB, BSB = ("\n".join(J[n]) for n in ("build-site", "build-preview", "build-base", "build-site-b"))
-check("build-site: builds the site, lists it and uploads site/ with its manifest as built-site (hidden files included)", "python scripts/build.py\n" in BS and "ci_built.py write site" in BS and "name: built-site" in BS and "fysiikkalabra/site\n" in BS and "ci-built/site.manifest" in BS and "include-hidden-files: true" in BS)
-check("build-site: uploads its manifest alone as manifest-build-site (qa compares it)", "name: manifest-build-site," in BS)
+BP, BSB = "\n".join(J["build-preview"]), "\n".join(J["build-site-b"])
+i_w, i_u = P.index("ci_built.py write site"), P.index("name: built-site")
+check("plan: lists the head render (ci_built.py write site) after building it and before the upload as built-site, hidden files included", P.index("/tmp/build-head.log") < i_w < i_u and "fysiikkalabra/site\n" in P and "ci-built/site.manifest" in P and "include-hidden-files: true" in P)
+check("plan: uploads its manifest alone as manifest-build-site (qa compares it)", "name: manifest-build-site," in P)
 check("build-preview: builds every lesson (--all), lists preview/ and uploads it as built-preview, in a full run only", "python scripts/build.py --all" in BP and "ci_built.py write preview" in BP and "name: built-preview" in BP and "include-hidden-files: true" in BP and any("mode == 'full'" in l for l in J["build-preview"] if l.startswith("    if:")))
-check("build-base: builds the base commit's site in a work tree and uploads it as built-base only if it built", "git worktree add --detach /tmp/base-tree" in BB and "name: built-base" in BB and "if: steps.build.outputs.built == 'true'" in BB and "built: ${{ steps.build.outputs.built }}" in BB)
-check("build-base: the manifest is written with the head checkout's script (the base commit may not have it)", 'python "$GITHUB_WORKSPACE/fysiikkalabra/scripts/ci_built.py" write site --root /tmp/base-tree/fysiikkalabra' in BB)
 check("build-site-b: builds the site again and uploads only its manifest (manifest-build-site-b), in a full run only", "python scripts/build.py && python scripts/ci_built.py write site" in BSB and "name: manifest-build-site-b" in BSB and "name: built-site" not in BSB and any("mode == 'full'" in l for l in J["build-site-b"] if l.startswith("    if:")))
-check("plan: needs mode, build-site and build-base, builds nothing and verifies both downloads", set(needs_of(J["plan"]) or []) == {"mode", "build-site", "build-base"} and "scripts/build.py" not in P and "name: built-site" in P and "name: built-base" in P and "ci_built.py verify site\n" in P + "\n" and "ci_built.py verify site --root /tmp/base-built" in P)
-check("plan: the scope reads the downloaded base render", "--built /tmp/base-built/site site" in P and "/tmp/base-tree" not in P)
 S = "\n".join(J["site"])
-check("site: downloads build-site's render (it builds nothing), makes the grading page and uploads it as `site` on main (the deploy needs the whole site)", "name: built-site" in S and "scripts/build.py" not in S and "ci_built.py verify site" in S and "'site-preview' || 'site'" in S and "path: fysiikkalabra/site" in S)
+check("site: downloads the plan job's render (it builds nothing), makes the grading page and uploads it as `site` on main (the deploy needs the whole site)", "name: built-site" in S and "scripts/build.py" not in S and "ci_built.py verify site" in S and "'site-preview' || 'site'" in S and "path: fysiikkalabra/site" in S)
 check("site: makes the grading page before the upload", "palautus_tasks.py" in S and S.index("palautus_tasks.py") < S.index("upload-artifact"))
-check("site: needs mode and build-site, runs unless a draft", set(needs_of(J["site"]) or []) == {"mode", "build-site"} and any("mode != 'draft'" in l for l in J["site"] if l.startswith("    if:")))
+check("site: needs mode and plan, runs unless a draft", set(needs_of(J["site"]) or []) == {"mode", "plan"} and any("mode != 'draft'" in l for l in J["site"] if l.startswith("    if:")))
 
-# work queue 83.4: plan ends with the scope (a job's outputs wait for its whole job), nothing else is in the way
-check("plan: no grading page, upload or browser install (they are in `site`)", not any(w in P for w in ("palautus_tasks", "upload-artifact", "playwright install")))
-check("plan: the scope step is the last that sets an output, and it reads the base build's result", 'id: scope' in P and "needs.build-base.outputs.built" in P.split("id: scope")[1])
-
-# 83.4b: who opens what. site/ readers wait for build-site, download it and verify it before their first check; preview/ readers the same with build-preview
+# 83.4b: who opens what. site/ readers wait for plan, download it and verify it before their first check; preview/ readers the same with build-preview
 SITE_READERS = {"checks-2", "checks-3", "checks-5", "checks-6", "checks-7", "checks-10", "checks-14", "checks-16", "figrow", "layout"}
 PREVIEW_READERS = {"checks-2", "checks-3", "checks-5", "checks-6", "checks-7", "checks-10", "checks-14", "checks-16", "sims", "simtext"}
 for n in sorted(SITE_READERS | PREVIEW_READERS):
     cs, L = commands(J[n]), "\n".join(J[n])
-    for need, art, readers in (("build-site", "built-site", SITE_READERS), ("build-preview", "built-preview", PREVIEW_READERS)):
+    for need, art, readers in (("plan", "built-site", SITE_READERS), ("build-preview", "built-preview", PREVIEW_READERS)):
         if n in readers:
             check(f"{n} waits for {need}", need in (needs_of(J[n]) or []), str(needs_of(J[n])))
             check(f"{n} downloads {art} into fysiikkalabra/", f"with: {{ name: {art}, path: fysiikkalabra }}" in L)
-        else:
+        elif need == "build-preview":
             check(f"{n} does not wait for or download {art} (it does not open that folder)", f"name: {art}" not in L and need not in (needs_of(J[n]) or []))
+        else:
+            check(f"{n} does not download {art} (it does not open site/)", f"name: {art}" not in L)
     want = ("site", "preview") if n in SITE_READERS and n in PREVIEW_READERS else ("site",) if n in SITE_READERS else ("preview",)
     verify = "python scripts/ci_built.py verify " + " ".join(want)
     check(f"{n} verifies the manifest of {' and '.join(want)}", verify in cs, str(cs[:3]))
@@ -220,14 +224,15 @@ for n in sorted(SITE_READERS | PREVIEW_READERS):
     check(f"{n}: the manifest check comes before the first check", verify in cs and (not tests or cs.index(verify) < tests[0]), str(cs[:4]))
     check(f"{n}: the download comes before the manifest check", "name: built-" in L and L.index("name: built-") < L.index(verify))
 for n in ("checks-1", "checks-4", "checks-8", "checks-9", "checks-11", "checks-12", "checks-13", "checks-17", "inquiry", "mode", "light"):
-    check(f"{n} neither waits for a build job nor downloads one (it opens no built folder)", not any(b in (needs_of(J[n]) or []) for b in BUILD_JOBS) and "name: built-" not in "\n".join(J[n]))
+    check(f"{n} waits for no build job (it opens no built folder)", not {"build-preview", "build-site-b"} & set(needs_of(J[n]) or []) and (n == "inquiry" or n in ("mode", "light") or "plan" not in (needs_of(J[n]) or [])), str(needs_of(J[n])))
+    check(f"{n} downloads no build artifact", "name: built-" not in "\n".join(J[n]))
 check("checks-15 is gone: the determinism check is build-site-b and qa's manifest comparison (the former check is not lost)", "checks-15" not in J)
 every = set(J) - {"qa"}
 check("qa waits for every other job", set(qa) == every, f"missing: {sorted(every - set(qa))}; extra: {sorted(set(qa) - every)}")
 check("inquiry waits for mode and plan only (its workers build their pages)", (needs_of(J["inquiry"]) or []) == ["mode", "plan"], str(needs_of(J["inquiry"])))
-for n in ("sims", "simtext", "layout"):
-    extra = "build-site" if n == "layout" else "build-preview"
-    check(f"{n} waits for mode, plan and {extra} (and nothing else)", (needs_of(J[n]) or []) == ["mode", "plan", extra], str(needs_of(J[n])))
+check("layout waits for mode and plan only (plan uploads the site it opens)", (needs_of(J["layout"]) or []) == ["mode", "plan"], str(needs_of(J["layout"])))
+for n in ("sims", "simtext"):
+    check(f"{n} waits for mode, plan and build-preview (and nothing else)", (needs_of(J[n]) or []) == ["mode", "plan", "build-preview"], str(needs_of(J[n])))
 # work queue 83.6: the inquiry job's workers build their pages in work trees of HEAD, so the job builds nothing in its own checkout; test_oikotiet.py moved to checks-10 and, work queue 83.7, back to checks-7 (checks-10 took 37 minutes with it)
 I = commands(J["inquiry"])
 check("inquiry: no whole-site build in the job (the work trees build their pages)", "python scripts/build.py --all" not in I and "python scripts/build.py" not in I, str(I))
@@ -235,7 +240,7 @@ check("inquiry: the matrix is the plan's inquiry shards and the runner command t
 check("test_oikotiet.py runs once, in checks-7 (83.6 moved it to checks-10, which then took 37 minutes; 83.7 moved it back)", [n for n, cs in jobs.items() if "python scripts/test_oikotiet.py" in cs] == ["checks-7"])
 Q = "\n".join(J["qa"])
 check("qa: the site artifact is read only after plan and site passed", "needs.plan.result == 'success' && needs.site.result == 'success'" in Q)
-check("qa: a documentation run needs mode, light, build-site, build-base, plan and site to pass", '("mode", "plan", "site", "light", "build-site", "build-base")' in Q)
+check("qa: a documentation run needs mode, plan, site and light to pass", '("mode", "plan", "site", "light")' in Q)
 check("qa: compares the manifests of the two renders (ci_built.py same) in a full run, after the gate", "ci_built.py same" in Q and "manifest-build-site/site.manifest" in Q and "manifest-build-site-b/site.manifest" in Q and 'pattern: "manifest-*"' in Q and Q.index("ci_parallel.py gate") < Q.index("ci_built.py same") and "steps.mode.outputs.mode == 'full'" in Q)
 check("the nightly runs every night and the weekly cron is gone", re.search(r'schedule: \[\{ cron: "\d+ \d+ \* \* \*" \}\]', text) is not None and "* * 0" not in text.split("workflow_dispatch")[0])
 check("mode: a push, the schedule and a manual run are full", 'mode=full; echo "full run' in "\n".join(J["mode"]) and 'if [ "$EVENT" = pull_request ]' in "\n".join(J["mode"]))
