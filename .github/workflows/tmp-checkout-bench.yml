@@ -1,0 +1,46 @@
+# TEMPORARY (work queue 83.9): measures actions/checkout variants; removed before the pull request is ready.
+name: tmp-checkout-bench
+on:
+  pull_request: { paths: [".github/workflows/tmp-checkout-bench.yml"] }
+  workflow_dispatch: {}
+permissions: { contents: read }
+jobs:
+  bench:
+    name: bench ${{ matrix.where }} ${{ matrix.n }}
+    strategy: { fail-fast: false, matrix: { where: [plain, playwright], n: [1, 2] } }
+    runs-on: ubuntu-latest
+    container: ${{ matrix.where == 'playwright' && fromJSON('{"image":"mcr.microsoft.com/playwright/python:v1.65.0-noble","options":"--ipc=host"}') || null }}
+    timeout-minutes: 30
+    steps:
+      - name: v0 depth0
+        uses: actions/checkout@v4
+        with: { fetch-depth: 0, path: v0 }
+      - name: v1 depth1
+        uses: actions/checkout@v4
+        with: { fetch-depth: 1, path: v1 }
+      - name: v2 depth1 sparse
+        uses: actions/checkout@v4
+        with: { fetch-depth: 1, path: v2, sparse-checkout: fysiikkalabra, sparse-checkout-cone-mode: true }
+      - name: v3 blobless depth0
+        uses: actions/checkout@v4
+        with: { fetch-depth: 0, filter: "blob:none", path: v3 }
+      - name: v4 blobless depth0 sparse
+        uses: actions/checkout@v4
+        with: { fetch-depth: 0, filter: "blob:none", path: v4, sparse-checkout: fysiikkalabra, sparse-checkout-cone-mode: true }
+      - name: history probe (what the build reads from history), per variant
+        shell: bash
+        run: |
+          git config --global --add safe.directory '*'
+          for v in v0 v3 v4; do
+            cd "$GITHUB_WORKSPACE/$v"
+            s=$(date +%s.%N)
+            n=0
+            for f in $(git ls-tree -r --name-only HEAD fysiikkalabra/content | grep 'exercises.json$' | head -150); do
+              git log -n 3 --format=%H -- "$f" > /tmp/l.txt; c=$(sed -n 2p /tmp/l.txt); [ -n "$c" ] && git show "$c:$f" > /dev/null 2>&1 && n=$((n+1)) || true
+            done
+            e=$(date +%s.%N)
+            echo "PROBE $v files=$n seconds=$(echo "$e - $s" | bc) size=$(du -sm .git | cut -f1)M"
+          done
+      - name: sizes
+        shell: bash
+        run: for v in v0 v1 v2 v3 v4; do echo "SIZE $v git=$(du -sm $GITHUB_WORKSPACE/$v/.git | cut -f1)M tree=$(du -sm --exclude=.git $GITHUB_WORKSPACE/$v | cut -f1)M"; done
