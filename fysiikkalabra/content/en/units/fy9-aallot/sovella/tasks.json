@@ -963,7 +963,7 @@
         {
           "id": "b",
           "kind": "calc",
-          "points": 2,
+          "points": 3,
           "text": "Calculate the wavelength of the loudspeakers' sound in air.",
           "hints": [
             "Which quantities describe a sine sound, and which of them are given?",
@@ -985,13 +985,18 @@
               "key": "calculation",
               "points": 1,
               "detail": "$\\lambda = \\dfrac{343.4\\,\\text{m/s}}{343\\,\\text{Hz}} \\approx 1.00\\,\\text{m}$"
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "Three significant figures, as in the frequency $343\\,\\text{Hz}$; the wavelength in metres."
             }
           ]
         },
         {
           "id": "c",
           "kind": "word",
-          "points": 3,
+          "points": 4,
           "text": "Is the sound loud or quiet at the microphone, at the point $\\text{P}$? Justify using the results of parts a and b.",
           "hints": [
             "How many wavelengths is the path difference? What does it tell you about the phase of the waves of the loudspeakers at the point $\\text{P}$?",
@@ -1008,13 +1013,18 @@
               "key": "conclusion",
               "points": 1,
               "detail": "Waves in opposite phase cancel each other, so $\\text{P}$ is a point of quiet sound (silent, a nodal point, when the difference in loudness is ignored)."
+            },
+            {
+              "key": "equation",
+              "points": 1,
+              "detail": "The condition for cancelling, $\\Delta s = \\left(n + \\tfrac{1}{2}\\right)\\lambda$, and for reinforcing, $\\Delta s = n\\lambda$; here $n = 0$ and $\\Delta s = \\tfrac{1}{2}\\lambda$."
             }
           ]
         },
         {
           "id": "d",
           "kind": "calc",
-          "points": 3,
+          "points": 4,
           "text": "The frequency of the generator is raised from $343\\,\\text{Hz}$. At what lowest frequency is the sound at the point $\\text{P}$ loud again?",
           "hints": [
             "What condition must the path difference satisfy for a loud sound? What stays the same when the frequency is raised, the path difference or the wavelength?",
@@ -1041,6 +1051,11 @@
               "key": "reasonableness",
               "points": 1,
               "detail": "The frequency is about double the original: the wavelength halves, so $\\Delta s$ is then one whole wavelength."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "Two significant figures, as in the path difference $0.50\\,\\text{m}$; the unit is $\\text{Hz}$."
             }
           ]
         }
@@ -1067,7 +1082,7 @@
         {
           "id": "a",
           "kind": "calc",
-          "points": 3,
+          "points": 4,
           "text": "Determine the wavelength $\\lambda$ on the string from the figure.",
           "hints": [
             "What do the ruler and the figure tell you about the length of the string and the number of loops? What fraction of a wavelength is one loop?",
@@ -1094,6 +1109,11 @@
               "key": "calculation",
               "points": 1,
               "detail": "$\\lambda = \\dfrac{2 \\cdot 1.20\\,\\text{m}}{4} = 0.600\\,\\text{m}$"
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "Three significant figures, as in the length $1.20\\,\\text{m}$; the number of loops is exact."
             }
           ]
         },
@@ -1133,7 +1153,7 @@
         {
           "id": "c",
           "kind": "calc",
-          "points": 4,
+          "points": 5,
           "text": "The frequency of the vibrator is changed so that there are three equally long loops on the string. What frequency must the vibrator be set to?",
           "hints": [
             "What changes on the string when the frequency of the vibrator is changed, and what stays the same? What does the speed of a wave on the string depend on?",
@@ -1165,6 +1185,11 @@
               "key": "units_precision",
               "points": 1,
               "detail": "$f_3 \\approx 38\\,\\text{Hz}$; the frequency is lower than at the start because the wavelength is longer."
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "With three loops the wavelength $0.80\\,\\text{m}$ is greater than $0.600\\,\\text{m}$, so the frequency must be below $50\\,\\text{Hz}$: $38\\,\\text{Hz} < 50\\,\\text{Hz}$."
             }
           ]
         },

@@ -1,18 +1,24 @@
 VERDICT: PASS
-CONTENT-HASH: 7ab2622e60aa4fde
+CONTENT-HASH: fbfc0b34ab6f1091
 
-Round 4 (B 239). Delta since bc14b869a2: s9 rubric split, drawings list instead of table, reliability table, small wording polish.
+Delta review of the changed tasks under B 312; the rest not re-judged.
 
-Blocking
+## Blocking
 None.
 
-Polish
-- s9 part a: the new rubric line is fair and observable. The 3 points are unchanged (1 closed circuit, 1 meter placement, 1 symbols). It matches the task text (ammeter between battery and variable resistor, voltmeter across the resistor), so the voltmeter-in-series error is penalised once and not twice. The student does not see the placement from the criterion before drawing, because the hint only repeats the task text.
-- s9 part d: the model answer now says the error is R_A I, "the same when the current is the same". That is accurate and repairs the point that repetition does not remove a systematic error. The inquiry feedback gained "Jos volttimittari mittaa myös ampeerimittarin yli", which fixes a statement that was too general.
-- Sovella task on the angle disc, part c: the added clause says the percentage is of the change in sin α and not of 0,5°. It removes an ambiguity without giving away the method. The wording is slightly long but clear.
-- The drawings list (bold name, three bullets) reads better on a phone than the four-column table. The reliability table is now two columns with the type in the first cell, so it fits 360 px. No content was lost.
+## Polish
+- s1 a: the 1 p "names the instrument and justifies its resolution" partly overlaps the 2 p "describes the measurement"; accept either wording but do not double-credit the same sentence.
+- s5 b and c both award 1 p for the 3 % relative uncertainty; c should be credited for using it to compare ranges, not for restating it.
 
-Checked
-- Read the diff: unit.md, tasks.json, solutions.md and inquiry.json. The learning path, worked example stages and exit ticket are unchanged since the round 3 PASS.
-- Rubric points of s9 still sum to the part's 3. Solutions and rubric agree about the circuit.
-- Hash re-read: 7ab2622e60aa4fde (the Sovella hash command printed e3b0c44298fc1c14, the empty-input hash, because the unit's task set is part of the unit hash).
+## Checked
+- Point weights follow demand (the design and error parts weigh the most); each task totals 15; no new tasks.
+- The new reasonableness and uncertainty criteria are observable (a check, a comparison, a stated percentage), and each ties to a number in the model solution.
+- The fi, en and fi-easy structures and point splits match.
+
+## Layout re-review (B 312, formulas moved into aligned blocks, no change to numbers or physics)
+## Blocking
+None.
+## Polish
+The full stop after the closing `$$` may render as a lone "." line after the display block. Better to put it inside the block (`\\ ... = 8{,}0\,\text{kJ}.`) or drop it.
+## Checked
+The check step is unchanged. The product and the result sit on two rows, so the "product = result" step is still easy to follow. The `aligned` block is well formed. The numbers and units are identical to the version before the change.

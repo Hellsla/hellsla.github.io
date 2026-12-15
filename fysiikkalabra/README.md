@@ -82,13 +82,13 @@ whose reviews went stale is left out of the build with a WARNING (a CI annotatio
 On a pull request the browser steps (simulations, inquiry tests, layout at eight widths) test only the pages the change
 can alter (teacher 2026-11-01): `python scripts/ci_scope.py origin/main` prints them, or `full` when a shared file
 (scripts, templates, shared site files, configuration, interface texts, the visual baseline, the workflow) changed. Its
-docstring is the mapping. Main, the weekly run and a manual run (`workflow_dispatch`) test everything.
+docstring is the mapping. A push to `main` is scoped like a pull request against the last commit of `main` whose run passed, except that a shared change tests everything there (work queue 83.3); the nightly run (01:30 UTC) and a manual run (`workflow_dispatch`) test everything.
 
 ## Publishing at ruukkilab.fi
 Teacher 2026-11-04: the source stays in this repository, and the public repository `Hellsla/ruukkilabra` holds only
 the published copy, served by its GitHub Pages (branch `main`, folder `/`, custom domain `ruukkilab.fi`).
 `.github/workflows/ruukkilabra-deploy.yml` runs when `fysiikkalabra-ci` has passed on a main commit (a merged pull
-request, the weekly run or a manual run; never a pull request's own run). It takes the `site` artifact of that CI run (a manual run builds the commit itself),
+request, the nightly run or a manual run; never a pull request's own run). It takes the `site` artifact of that CI run (a manual run builds the commit itself),
 puts it at the root of the publishing repository, adds the read-aloud models of `Hellsla/ruukkilabra-models`
 (`supertonic3-v1/`, `ort/`) under `models/`, and pushes. The published repository's `.source-sha` names the live commit; an older commit is never published over a newer one. A rollback is
 the manual run with the input `sha`. A manual run (Actions → ruukkilabra-deploy → Run workflow) publishes the newest main

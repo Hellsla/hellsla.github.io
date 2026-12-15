@@ -1,0 +1,15 @@
+{
+ "known": {
+  "swipe:flare#5": "87.2",
+  "walk:flare:en:390:text-size": {
+   "measure": 9.4,
+   "row": "87.2"
+  },
+  "walk:flare:fi:390:text-size": {
+   "measure": 9.4,
+   "row": "87.2"
+  }
+ },
+ "slides": 12,
+ "steps": 2
+}

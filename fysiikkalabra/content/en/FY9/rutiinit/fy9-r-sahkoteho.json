@@ -1,0 +1,66 @@
+{
+ "v": 1,
+ "nimi": "Electric power",
+ "variantit": {
+  "teho": {
+   "tilanne": {
+    "vastus": "A student heats water with an electric resistor. The voltage across the resistor is ${{U}}\\,\\text{V}$ and the current ${{I}}\\,\\text{A}$.",
+    "lamppu": "A lamp lights in a test circuit. The voltage across the lamp is ${{U}}\\,\\text{V}$ and the current ${{I}}\\,\\text{A}$.",
+    "moottori": "A small electric motor lifts a load. The voltage across the motor is ${{U}}\\,\\text{V}$ and the current ${{I}}\\,\\text{A}$."
+   },
+   "kysymys": "Calculate the electric power of the device in $\\text{W}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $U={{U}}\\,\\text{V}$, $I={{I}}\\,\\text{A}$. Asked: the electric power $P$ in $\\text{W}$.",
+    "**Principle.** Electric power tells how much energy is transferred to the device per second. It is the product of voltage and current: $1\\,\\text{V}\\cdot1\\,\\text{A}=1\\,\\text{W}$.",
+    "**Formula.** $P=UI$",
+    "**Conversions.** None needed: the voltage is in volts and the current in amperes.",
+    "**Substitution.** $P={{U}}\\,\\text{V}\\cdot{{I}}\\,\\text{A}$",
+    "**Answer.** $P={{a}}\\,\\text{W}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $P/U\\approx{{I}}\\,\\text{A}$."
+   ]
+  },
+  "teho-mA": {
+   "tilanne": {
+    "polttimo": "The voltage across a torch bulb is ${{U}}\\,\\text{V}$ and the current ${{I}}\\,\\text{mA}$.",
+    "moottori": "The small electric motor of a toy car runs on ${{U}}\\,\\text{V}$ and draws a current of ${{I}}\\,\\text{mA}$.",
+    "led": "The voltage across an LED in a test circuit is ${{U}}\\,\\text{V}$ and the current ${{I}}\\,\\text{mA}$."
+   },
+   "kysymys": "Calculate the electric power of the device in $\\text{W}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $U={{U}}\\,\\text{V}$, $I={{I}}\\,\\text{mA}$. Asked: the electric power $P$ in $\\text{W}$.",
+    "**Principle.** Electric power is the product of voltage and current. The product $\\text{V}\\cdot\\text{A}$ gives watts only when the current is in amperes.",
+    "**Formula.** $P=UI$",
+    "**Conversions.** The current is in milliamperes, but the formula needs amperes: $1\\,\\text{mA}=0.001\\,\\text{A}$, so $I={{I}}\\cdot0.001\\,\\text{A}$.",
+    "**Substitution.** $P={{U}}\\,\\text{V}\\cdot{{I}}\\cdot0.001\\,\\text{A}$",
+    "**Answer.** $P={{a}}\\,\\text{W}$. The voltage has 2 significant figures, so the answer has 2.",
+    "**Reasonableness.** Check: the current is below one ampere, so the power is less than $U\\cdot1\\,\\text{A}={{U}}\\,\\text{W}$."
+   ]
+  },
+  "virta": {
+   "tilanne": {
+    "vastus": "A student heats water with an electric resistor. The power of the resistor is ${{P}}\\,\\text{W}$ and the voltage ${{U}}\\,\\text{V}$.",
+    "polttimo": "The power of a car bulb is ${{P}}\\,\\text{W}$ and its operating voltage ${{U}}\\,\\text{V}$.",
+    "moottori": "The power of a small electric motor is ${{P}}\\,\\text{W}$ and its voltage ${{U}}\\,\\text{V}$."
+   },
+   "kysymys": "Calculate the current through the device in $\\text{A}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $P={{P}}\\,\\text{W}$, $U={{U}}\\,\\text{V}$. Asked: the current $I$ in $\\text{A}$.",
+    "**Principle.** Electric power is the product of voltage and current. When power and voltage are known, the current follows by solving the formula for it.",
+    "**Formula.** $P=UI\\ \\Rightarrow\\ I=\\dfrac{P}{U}$",
+    "**Conversions.** None needed: the power is in watts and the voltage in volts.",
+    "**Substitution.** $I=\\dfrac{ {{P}}\\,\\text{W} }{ {{U}}\\,\\text{V} }$",
+    "**Answer.** $I={{a}}\\,\\text{A}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $UI\\approx{{P}}\\,\\text{W}$."
+   ]
+  }
+ },
+ "virheet": {
+  "teho-jaettu": "Voltage divided by current is not power. Power is the product of voltage and current: $P=UI$.",
+  "teho-summa": "Voltage and current are different quantities and are not added. Power is their product: $P=UI$.",
+  "teho-mA-ei-muunnosta": "The current is still in milliamperes. Convert it to amperes: $1\\,\\text{mA}=0.001\\,\\text{A}$.",
+  "teho-mA-jaettu-100": "The conversion factor is wrong. One milliampere is $0.001\\,\\text{A}$, not $0.01\\,\\text{A}$.",
+  "teho-mA-kerrottu-1000": "The conversion went the wrong way. A milliampere is smaller than an ampere, so the number in amperes is smaller: $I={{I}}\\cdot0.001\\,\\text{A}$.",
+  "virta-tulo": "Power and voltage were multiplied. The current is found by dividing power by voltage: $I=P/U$.",
+  "virta-kaanteinen": "The result is the reciprocal of the current. Divide power by voltage, not voltage by power: $I=P/U$."
+ }
+}

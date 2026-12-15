@@ -23,6 +23,14 @@
     "log_add": "Add this to your Mission Log",
     "log_open": "Open the Mission Log"
   },
+  "partners": [
+    {
+      "file": "kumppanit/opetushallitus-rahoittaa-hanketta.webp",
+      "alt": "Funded by the Finnish National Agency for Education (Opetushallitus)",
+      "width": 600,
+      "height": 600
+    }
+  ],
   "pages": [
     {
       "file": "TSC.html",

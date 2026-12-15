@@ -971,7 +971,7 @@
         {
           "id": "a",
           "kind": "calc",
-          "points": 4,
+          "points": 5,
           "text": "Kuinka monta prosenttia kaasun A ainemäärästä kaasun B ainemäärä on? Perustele vertailu.",
           "hints": [
             "Astiat ovat samanlaisia. Mikä kaasujen suure on eri, jos ainemäärät ovat eri suuret samassa lämpötilassa?",
@@ -998,13 +998,18 @@
               "key": "units_precision",
               "points": 1,
               "detail": "Vertailu tehdään samassa lämpötilassa kahdesta kuvaajasta luetusta arvosta. Tulos ilmoitetaan prosentteina."
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "Tarkistaa suhteen toisessa lämpötilassa: $\\dfrac{30\\,\\text{kPa}}{50\\,\\text{kPa}} = 0{,}60$ lämpötilassa $200\\,\\text{K}$. Suhde ei riipu lämpötilasta."
             }
           ]
         },
         {
           "id": "b",
           "kind": "calc",
-          "points": 4,
+          "points": 6,
           "text": "Jatka kaasun A suoraa kuvaajassa kohti alempia lämpötiloja, kunnes paine on nolla. Missä lämpötilassa, celsiusasteina, näin käy? Selitä, miksi kaasun B suora päätyy samaan pisteeseen.",
           "hints": [
             "Mitä kuvaajan suoran muoto kertoo paineen riippuvuudesta kelvinlämpötilasta? Mitä oletetaan, kun suora jatketaan?",
@@ -1036,13 +1041,23 @@
               "text": "Selittää, miksi kaasun B suora päätyy samaan pisteeseen: tilavuus on vakio, joten $p = \\dfrac{nR}{V}\\,T$ kulkee origon kautta. Ainemäärä muuttaa vain suoran kulmakerrointa. Jatke on mallin ennuste, ei mittaus.",
               "tag": "concept",
               "points": 1
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$T_0 = 0\\,\\text{K}$ muutetaan celsiusasteiksi: $\\theta_0 \\approx -273\\,{}^\\circ\\text{C}$."
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "Toteaa, että jatke ulottuu mittausten ulkopuolelle yhtä kauas kuin koko mittausväli. Tulos on ennuste, ei mittaus."
             }
           ]
         },
         {
           "id": "c",
           "kind": "calc",
-          "points": 3,
+          "points": 4,
           "text": "Astia A jäähtyy pakkasessa lämpötilaan $-20\\,{}^\\circ\\text{C}$. Mikä on kaasun A paine silloin?",
           "hints": [
             "Mikä pysyy samana, kun astia jäähtyy? Miten kaasun paine silloin riippuu lämpötilasta?",
@@ -1069,6 +1084,11 @@
               "key": "reasonableness",
               "points": 1,
               "detail": "Paine on pienempi kuin $100\\,\\text{kPa}$, koska lämpötila on alempi; arvo on kuvaajan pisteiden $50\\,\\text{kPa}$ ja $100\\,\\text{kPa}$ välissä, kuten lämpötilakin."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$p_2 \\approx 63\\,\\text{kPa}$ kahdella merkitsevällä numerolla. Lämpötila on muutettu kelvineiksi, $253\\,\\text{K}$."
             }
           ]
         }
@@ -1095,7 +1115,7 @@
         {
           "id": "a",
           "kind": "calc",
-          "points": 3,
+          "points": 4,
           "text": "Kaasu saa laajenemisen aikana ympäristöltä lämpöä $2{,}60\\,\\text{kJ}$. Kuinka paljon kaasun sisäenergia muuttuu?",
           "hints": [
             "Mihin kaasun saama lämpö käytetään? Mitä p–V-kuvaajan pinta-ala kertoo?",
@@ -1122,6 +1142,11 @@
               "key": "calculation",
               "points": 1,
               "detail": "$W_\\text{k} = 250\\,\\text{kPa} \\cdot 3{,}0\\,\\textsf{l} = 750\\,\\text{J}$ ja $\\Delta U = 2600\\,\\text{J} - 750\\,\\text{J} = 1850\\,\\text{J}$, eli noin $1{,}85\\,\\text{kJ}$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$\\Delta U \\approx 1{,}85\\,\\text{kJ}$ annettujen arvojen desimaalien mukaan. Työn yksikkö on $\\text{Pa} \\cdot \\text{m}^3 = \\text{J}$."
             }
           ]
         },

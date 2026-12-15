@@ -902,7 +902,7 @@
         {
           "id": "a",
           "kind": "calc",
-          "points": 4,
+          "points": 3,
           "text": "Calculate the skydiver's average acceleration in the time intervals $0\\ldots 2\\,\\text{s}$ and $6\\ldots 10\\,\\text{s}$.",
           "hints": [
             "You can read the velocity at two moments from the graph. Which quantity tells how fast the velocity changes?",
@@ -937,19 +937,14 @@
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$$\n\\begin{aligned}\na_1 &= \\dfrac{18.6\\,\\text{m/s} - 0}{2\\,\\text{s}} \\\\\n&= 9.3\\,\\text{m/s}^2\n\\end{aligned}\n$$ and $$\n\\begin{aligned}\na_2 &= \\dfrac{46.4\\,\\text{m/s} - 40.4\\,\\text{m/s}}{4\\,\\text{s}} \\\\\n&= 1.5\\,\\text{m/s}^2\n\\end{aligned}\n$$"
-            },
-            {
-              "key": "units_precision",
-              "points": 1,
-              "detail": "$a_1 \\approx 9.3\\,\\text{m/s}^2$ and $a_2 \\approx 1.5\\,\\text{m/s}^2$, two significant figures like the velocities read; the acceleration decreases because air resistance grows."
+              "detail": "$$\n\\begin{aligned}\na_1 &= \\dfrac{18.6\\,\\text{m/s} - 0}{2\\,\\text{s}} \\\\\n&= 9.3\\,\\text{m/s}^2\n\\end{aligned}\n$$ and $$\n\\begin{aligned}\na_2 &= \\dfrac{46.4\\,\\text{m/s} - 40.4\\,\\text{m/s}}{4\\,\\text{s}} \\\\\n&= 1.5\\,\\text{m/s}^2\n\\end{aligned}\n$$; two significant figures, as in the values read from the graph."
             }
           ]
         },
         {
           "id": "b",
           "kind": "calc",
-          "points": 5,
+          "points": 4,
           "text": "Estimate the magnitude of air resistance at the moment $8\\,\\text{s}$ using the average acceleration $a_2$ of part a.",
           "hints": [
             "Which forces act on the skydiver, and what is the net force when the acceleration is small?",
@@ -975,12 +970,7 @@
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$$\n\\begin{aligned}\nF_\\text{v} &= 75.0\\,\\text{kg} \\\\\n&\\quad \\cdot (9.81\\,\\text{m/s}^2 \\\\\n&\\qquad - 1.5\\,\\text{m/s}^2) \\\\\n&\\approx 623\\,\\text{N}\n\\end{aligned}\n$$"
-            },
-            {
-              "key": "units_precision",
-              "points": 1,
-              "detail": "$$\n\\begin{aligned}\nF_\\text{v} &\\approx 6.2 \\cdot 10^2\\,\\text{N}\n\\end{aligned}\n$$, two significant figures like the acceleration"
+              "detail": "$$\n\\begin{aligned}\nF_\\text{v} &= 75.0\\,\\text{kg} \\\\\n&\\quad \\cdot (9.81\\,\\text{m/s}^2 \\\\\n&\\qquad - 1.5\\,\\text{m/s}^2) \\\\\n&\\approx 623\\,\\text{N}\n\\end{aligned}\n$$; $F_\\text{v} \\approx 6.2 \\cdot 10^2\\,\\text{N}$ to two significant figures."
             },
             {
               "key": "reasonableness",
@@ -1193,7 +1183,7 @@
         {
           "id": "d",
           "kind": "calc",
-          "points": 4,
+          "points": 5,
           "text": "How far does the lift travel downwards in the time interval $1.0\\ldots 8.7\\,\\text{s}$?",
           "hints": [
             "The velocity of the elevator in the different periods is known from parts a–c. What kind of $(t,v)$ graph do they give?",
@@ -1225,6 +1215,11 @@
               "key": "units_precision",
               "points": 1,
               "detail": "$s \\approx 12\\,\\text{m}$, two significant figures like the acceleration"
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "The distance $12\\,\\text{m}$ is less than it would be at a constant $2.29\\,\\text{m/s}$ ($2.29\\,\\text{m/s} \\cdot 7.7\\,\\text{s} \\approx 17.6\\,\\text{m}$), because the speed is lower for part of the time."
             }
           ]
         },

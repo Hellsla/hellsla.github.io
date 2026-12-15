@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b10ed4a4fc3944f3
+CONTENT-HASH: 64a452d7610ae18a
 
-Delta review of tasks s10–s16 (previously PASSed at 02ea8484, b57f894d and fadf5024); this round covers the formula margin re-breaks since fadf5024. The rest of the unit is unchanged and not re-judged. Rebuilt the unit; check_layout at 360 and 390 px is OK for this language; at 320 px every failure is in #fy9-magnetismi-valo-s1…-s9, #tarkistus-2, #lt-5 or #exit (the exit ticket, unchanged since fadf5024), none in s10–s16. Screenshots at 360 px (fi page) of the display blocks of s11 (sums, k, ΔΦ), s12 (r, Δx, unit checks), s13 (B, sums) and s16 (t, v, P): aligned at the equals signs, readable, nothing clipped, tall but tidy.
+Delta review of task s9 (points 12→15 p, weighting only). Only numbers changed: parts 4→5 p, criteria 1→2 p; no text, figure or layout change, so only the point labels ("5 p", "2 p") differ. Same one-digit width, no layout risk. The rest of the unit is unchanged and not re-judged.
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] s12 — the display "m = 20 u = … = 3,32 · 10^-26 kg." ends with a full stop inside the formula, while the neighbouring blocks end with a comma or nothing — keep one punctuation habit.
+- none
 
 ## Checked
-- 360 px captures of the formula blocks of s11, s12, s13 and s16 (fi), opened as stitched images; the en and fi-easy pages share the same breaks, checked through check_layout at 320, 360 and 390 px.
+- Diff (delta.diff): only "points" lines differ, nothing else.
+- Existing en Sovella captures (sovella-390-*) opened for layout; the point labels are single-digit and cannot change wrapping. No new capture made.

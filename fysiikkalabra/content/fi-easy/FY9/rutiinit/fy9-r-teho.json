@@ -1,0 +1,87 @@
+{
+ "v": 1,
+ "nimi": "Teho",
+ "variantit": {
+  "teho-w": {
+   "tilanne": {
+    "lamppu": "LED-lamppu muuttaa sähköenergiaa valoksi ja sisäenergiaksi. Aikana ${{t}}\\,\\text{s}$ energiaa muuttuu ${{E}}\\,\\text{J}$.",
+    "moottori": "Pieni sähkömoottori tekee työtä ${{E}}\\,\\text{J}$ ajassa ${{t}}\\,\\text{s}$.",
+    "laturi": "Puhelimen laturi siirtää akkuun sähköenergiaa ${{E}}\\,\\text{J}$ ajassa ${{t}}\\,\\text{s}$."
+   },
+   "kysymys": "Laske teho yksikössä $\\text{W}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\Delta E={{E}}\\,\\text{J}$, $\\Delta t={{t}}\\,\\text{s}$. Kysytty: teho $P$ yksikössä $\\text{W}$.",
+    "**Periaate.** Teho kertoo, kuinka paljon energiaa siirtyy tai muuttuu aikayksikössä: teho on energian muutos jaettuna ajalla.",
+    "**Kaava.** $P=\\dfrac{\\Delta E}{\\Delta t}$",
+    "**Muunnokset.** Ei tarvita: energia on joulina ja aika sekunteina.",
+    "**Laskeminen.** $P=\\dfrac{ {{E}}\\,\\text{J} }{ {{t}}\\,\\text{s} }$",
+    "**Vastaus.** $P={{a}}\\,\\text{W}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $P\\,\\Delta t={{a}}\\,\\text{W}\\cdot{{t}}\\,\\text{s}\\approx{{E}}\\,\\text{J}$."
+   ]
+  },
+  "teho-kw": {
+   "tilanne": {
+    "vedenkeitin": "Vedenkeitin lämmittää vettä. Se käyttää sähköenergiaa ${{E}}\\,\\text{kJ}$ ajassa ${{t}}\\,\\text{s}$.",
+    "hissi": "Hissin moottori tekee työtä ${{E}}\\,\\text{kJ}$ ajassa ${{t}}\\,\\text{s}$.",
+    "liesilevy": "Liesilevy kuumenee ja käyttää sähköenergiaa ${{E}}\\,\\text{kJ}$ ajassa ${{t}}\\,\\text{s}$."
+   },
+   "kysymys": "Laske teho yksikössä $\\text{kW}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\Delta E={{E}}\\,\\text{kJ}$, $\\Delta t={{t}}\\,\\text{s}$. Kysytty: teho $P$ yksikössä $\\text{kW}$.",
+    "**Periaate.** Teho kertoo, kuinka paljon energiaa siirtyy tai muuttuu aikayksikössä: teho on energian muutos jaettuna ajalla.",
+    "**Kaava.** $P=\\dfrac{\\Delta E}{\\Delta t}$",
+    "**Muunnokset.** Energia on kilojouleina ja aika sekunteina, joten teho tulee suoraan kilowatteina: $1\\,\\text{kJ/s}=1\\,\\text{kW}$.",
+    "**Laskeminen.** $P=\\dfrac{ {{E}}\\,\\text{kJ} }{ {{t}}\\,\\text{s} }$",
+    "**Vastaus.** $P={{a}}\\,\\text{kW}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $P\\,\\Delta t={{a}}\\,\\text{kW}\\cdot{{t}}\\,\\text{s}\\approx{{E}}\\,\\text{kJ}$."
+   ]
+  },
+  "teho-min": {
+   "tilanne": {
+    "valaisin": "Ledivalaisin käyttää sähköenergiaa ${{E}}\\,\\text{kJ}$ ajassa ${{t}}\\,\\text{min}$.",
+    "kannettava": "Kannettava tietokone käyttää akun energiaa ${{E}}\\,\\text{kJ}$ ajassa ${{t}}\\,\\text{min}$.",
+    "polynimuri": "Pölynimuri käyttää sähköenergiaa ${{E}}\\,\\text{kJ}$ ajassa ${{t}}\\,\\text{min}$."
+   },
+   "kysymys": "Laske teho yksikössä $\\text{W}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\Delta E={{E}}\\,\\text{kJ}$, $\\Delta t={{t}}\\,\\text{min}$. Kysytty: teho $P$ yksikössä $\\text{W}$.",
+    "**Periaate.** Teho kertoo, kuinka paljon energiaa siirtyy tai muuttuu aikayksikössä: teho on energian muutos jaettuna ajalla.",
+    "**Kaava.** $P=\\dfrac{\\Delta E}{\\Delta t}$",
+    "**Muunnokset.** Energia on kilojouleina ja aika minuutteina: $1\\,\\text{kJ}=1000\\,\\text{J}$ ja $1\\,\\text{min}=60\\,\\text{s}$, joten $\\Delta E={{E}}\\cdot1000\\,\\text{J}$ ja $\\Delta t={{t}}\\cdot60\\,\\text{s}$.",
+    "**Laskeminen.** $P=\\dfrac{ {{E}}\\cdot1000\\,\\text{J} }{ {{t}}\\cdot60\\,\\text{s} }$",
+    "**Vastaus.** $P={{a}}\\,\\text{W}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $P\\,\\Delta t={{a}}\\,\\text{W}\\cdot{{t}}\\cdot60\\,\\text{s}\\approx{{E}}\\cdot1000\\,\\text{J}$."
+   ]
+  },
+  "teho-kwh": {
+   "tilanne": {
+    "keitin": "Vedenkeitin käyttää sähköenergiaa ${{E}}\\,\\text{kWh}$ ajassa ${{t}}\\,\\text{min}$.",
+    "uuni": "Sähköuuni käyttää sähköenergiaa ${{E}}\\,\\text{kWh}$ ajassa ${{t}}\\,\\text{min}$.",
+    "kiuas": "Saunan sähkökiuas käyttää sähköenergiaa ${{E}}\\,\\text{kWh}$ ajassa ${{t}}\\,\\text{min}$."
+   },
+   "kysymys": "Laske teho yksikössä $\\text{kW}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\Delta E={{E}}\\,\\text{kWh}$, $\\Delta t={{t}}\\,\\text{min}$. Kysytty: teho $P$ yksikössä $\\text{kW}$.",
+    "**Periaate.** Teho kertoo, kuinka paljon energiaa siirtyy tai muuttuu aikayksikössä: teho on energian muutos jaettuna ajalla.",
+    "**Kaava.** $P=\\dfrac{\\Delta E}{\\Delta t}$",
+    "**Muunnokset.** Aika on minuutteina: $1\\,\\text{min}=\\dfrac{1}{60}\\,\\text{h}$, joten $\\Delta t=\\dfrac{ {{t}} }{60}\\,\\text{h}$. Tällöin teho tulee yksikössä $\\text{kWh/h}=\\text{kW}$.",
+    "**Laskeminen.** $P=\\dfrac{ {{E}}\\,\\text{kWh} }{ \\dfrac{ {{t}} }{60}\\,\\text{h} }$",
+    "**Vastaus.** $P={{a}}\\,\\text{kW}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $P\\,\\Delta t={{a}}\\,\\text{kW}\\cdot\\dfrac{ {{t}} }{60}\\,\\text{h}\\approx{{E}}\\,\\text{kWh}$."
+   ]
+  }
+ },
+ "virheet": {
+  "teho-w-tulo": "Energian ja ajan tulo ei ole teho. Teho on energia jaettuna ajalla: $P=\\Delta E/\\Delta t$.",
+  "teho-w-kaanteinen": "Tulos on tehon käänteisluku. Teho on energia jaettuna ajalla, ei aika jaettuna energialla.",
+  "teho-kw-tulo": "Energian ja ajan tulo ei ole teho. Teho on energia jaettuna ajalla: $P=\\Delta E/\\Delta t$.",
+  "teho-kw-kaanteinen": "Tulos on tehon käänteisluku. Teho on energia jaettuna ajalla, ei aika jaettuna energialla.",
+  "teho-kw-ei-kilo": "Tulos on watteina. Kun energia on kilojouleina ja aika sekunteina, teho on suoraan kilowatteina: $1\\,\\text{kJ/s}=1\\,\\text{kW}$.",
+  "teho-min-ei-minuutteja": "Aika on vielä minuutteina. Muunna se sekunneiksi: $1\\,\\text{min}=60\\,\\text{s}$, jolloin jakajassa on $60\\,\\Delta t$.",
+  "teho-min-ei-kilo": "Energia on vielä kilojouleina. Muunna se jouleiksi: $1\\,\\text{kJ}=1000\\,\\text{J}$, jolloin osoittajassa on $1000\\,\\Delta E$.",
+  "teho-min-60-vaarin": "Kerroin 60 meni väärin päin. Minuutit muutetaan sekunneiksi kertomalla ajan luku 60:llä, ja se tulee jakajaan: $P=\\Delta E/(60\\,\\Delta t)$.",
+  "teho-min-tulo": "Energian ja ajan tulo ei ole teho. Teho on energia jaettuna ajalla: $P=\\Delta E/\\Delta t$.",
+  "teho-kwh-ei-minuutteja": "Aika on vielä minuutteina. Muunna se tunneiksi: $1\\,\\text{min}=\\dfrac{1}{60}\\,\\text{h}$, jolloin jakajassa on $\\dfrac{\\Delta t}{60}$.",
+  "teho-kwh-tulo": "Energian ja ajan tulo ei ole teho. Teho on energia jaettuna ajalla: $P=\\Delta E/\\Delta t$."
+ }
+}

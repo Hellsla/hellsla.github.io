@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 7cf0294cfa76a90c
+CONTENT-HASH: 320a10d9596edc7f
+
+Delta review of the changed tasks under B 312; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- None. Numbers carry units in LaTeX with thin spaces, colon division, decimal comma/point as per language, no malformed formulas.
 
 ## Checked
-Round 2 delta (en): rebuilt preview, 34 hint-bearing parts at 390 and 1280 px closed and open; no page overflow, hint boxes and formulas unclipped; changed hints (s3 hint 3 "pieni tai nolla", house-model hint 2, Hyundai Inster hint 3; en also the renamed subscripts) opened and read. Spot-checked all 102 hints for decimal separator, LaTeX units and language; no findings.
+- All [NEW/CHANGED] criteria texts in packet-en.md (s1 a-b, s3 b-c, s4 a/c, s5 a, s6 c, s8 d).
+- LaTeX units, spacing, operators, wording parity with the other language versions.
