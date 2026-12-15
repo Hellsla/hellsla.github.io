@@ -63,6 +63,8 @@ Esimerkki (mallijakso, jonka kuvat opettaja on jo kommentoinut kerran):
   `fy9-aallot`, `fy9-lampo` ja `fy9-mittaaminen`. Mallijakson `fy9-sailymislait` kuvien sisältö on ennallaan.
 - Tilannekuvalla ei ole omaa valkoista pohjaa eikä kehystä (opettaja 2026-12-15: ”voiko kuvat olla transparent”): kuva
   piirtyy suoraan laatikon värin päälle. Peitteenä käytetyt valkoiset ja puoliläpinäkyvät täytöt on vaihdettu.
+- Kytkentälauseella ei ole taustaväriä (opettaja 2026-12-15: ”tuo tekstin taustaväri on outo”): viiva katkeaa lauseen
+  kohdalla. Luonnoskuvat piirretään sivuston omalle pohjavärille (`--bg`, #f7f3ec), jolla kartta sivullakin on.
 - Jakson kuvat suurennettuina yhdellä arkilla: `kuvat/<jakso>-kuvat.png` (`python3 arkki.py --all`).
 
 ## Tiedostot

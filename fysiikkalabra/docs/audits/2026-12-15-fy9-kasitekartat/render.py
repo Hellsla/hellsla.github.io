@@ -8,7 +8,7 @@ HEAD = f"""<!doctype html><html lang="fi"><head><meta charset="utf-8">
 <link rel="stylesheet" href="file://{TEMPLATES}/vendor/katex/katex.min.css">
 <link rel="stylesheet" href="file://{TEMPLATES}/site.css">
 <script src="file://{TEMPLATES}/vendor/katex/katex.min.js"></script>
-<style>body{{background:#fff;margin:0;padding:0}}article{{margin:0;padding:10px;max-width:none}}svg{{display:block}}</style></head><body><article>"""
+<style>body{{background:#f7f3ec;margin:0;padding:0}}article{{margin:0;padding:10px;max-width:none}}svg{{display:block}}</style></head><body><article>"""
 TAIL = """</article><script>
 document.querySelectorAll('.fig-tex, .m').forEach(d=>{const walk=n=>{if(n.nodeType===3){const m=n.textContent.match(/^\\$(.*)\\$$/s);if(m){const s=document.createElement('span');katex.render(m[1],s,{throwOnError:false});n.replaceWith(s)}}else[...n.childNodes].forEach(walk)};walk(d)});
 </script></body></html>"""
