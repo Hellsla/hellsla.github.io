@@ -26,10 +26,10 @@ kuin jakson tekstissä: [poikkeamat.md](poikkeamat.md).
 | 10 | Värähtely, aallot ja ääni (`fy9-aallot`) | värähtely, aalto, ääni | 15 | 1 | 2, 13, 14 | [leveä](kuvat/fy9-aallot-levea.png) · [puhelin](kuvat/fy9-aallot-puhelin.png) · [kuvat](kuvat/fy9-aallot-kuvat.png) |
 | 11 | Tasavirtapiirit ja sähköenergia (`fy9-tasavirta`) | tasavirta, virtapiiri, sähköteho | 11 | 2 | 3, 12 | [leveä](kuvat/fy9-tasavirta-levea.png) · [puhelin](kuvat/fy9-tasavirta-puhelin.png) · [kuvat](kuvat/fy9-tasavirta-kuvat.png) |
 | 12 | Sähkökenttä ja kondensaattori (`fy9-sahkokentta`) | sähkökenttä, jännite, kondensaattori | 9 | 1 | 1 | [leveä](kuvat/fy9-sahkokentta-levea.png) · [puhelin](kuvat/fy9-sahkokentta-puhelin.png) · [kuvat](kuvat/fy9-sahkokentta-kuvat.png) |
-| 13 | Magnetismi, induktio ja valo (`fy9-magnetismi-valo`) | magneettikenttä, magneettivuo, valo | 16 | 5 | 9, 10, 11 | [leveä](kuvat/fy9-magnetismi-valo-levea.png) · [puhelin](kuvat/fy9-magnetismi-valo-puhelin.png) · [kuvat](kuvat/fy9-magnetismi-valo-kuvat.png) |
+| 13 | Magnetismi, induktio ja valo (`fy9-magnetismi-valo`) | magneettikenttä, magneettivuo, valo | 16 | 4 | 9, 10, 11 | [leveä](kuvat/fy9-magnetismi-valo-levea.png) · [puhelin](kuvat/fy9-magnetismi-valo-puhelin.png) · [kuvat](kuvat/fy9-magnetismi-valo-kuvat.png) |
 | 14 | Kvantti-ilmiöt, ydin ja säteily (`fy9-moderni`) | fotoni, atomiydin, ionisoiva säteily | 13 | 2 | 10 | [leveä](kuvat/fy9-moderni-levea.png) · [puhelin](kuvat/fy9-moderni-puhelin.png) · [kuvat](kuvat/fy9-moderni-kuvat.png) |
 
-Laatikoita on yhteensä 163, joista 30 on vihreitä.
+Laatikoita on yhteensä 163, joista 29 on vihreitä.
 
 Kaikki kartat yhtenä tulosteena, yksi kartta A4-sivulla: [kuvat/fy9-kasitekartat.pdf](kuvat/fy9-kasitekartat.pdf)
 (vektorigrafiikkaa, teksti valittavissa).
@@ -47,7 +47,7 @@ Esimerkki:
   laatikosta toiseen tarkoittaa, että edellinen johtaa seuraavaan.
 - **Vihreäkehyksinen laatikko** on laki tai periaate, josta ratkaisu aloitetaan (Newtonin lait, säilymislait,
   energiaperiaate, tasapainoehdot, gravitaatiolaki, Coulombin laki, Kirchhoffin lait, lämpöopin pääsääntö, kaasun
-  tilanyhtälö, induktiolaki ja Lenzin laki, taittumislaki, Malusin laki, aaltoliikkeen perusyhtälö, hajoamislaki ja
+  tilanyhtälö, induktiolaki ja Lenzin laki, taittumislaki, aaltoliikkeen perusyhtälö, hajoamislaki ja
   heikennyslaki). **Hiekanvärinen laatikko** on suure, määritelmä, malli tai erikoistapaus.
   Selite on jokaisen kartan alareunassa.
 - Laatikon **pienet rivit** kertovat mallin ehdon tai sen, mistä tilanteen tunnistaa kuvasta tai kuvaajasta
@@ -99,7 +99,8 @@ törmäys; avoin ja toisesta päästä suljettu putki) tai missä ketjusta puutt
 12. *Sähkökenttä.* Kenttä, jännite potentiaalien erotuksena, kondensaattori. Uusi laatikko sähkökentän voimakkuus
     (voiman suunta positiiviseen ja negatiiviseen varaukseen).
 13. *Magnetismi ja valo.* Vuo yleisessä muodossa $\Phi = BA\cos\theta$; Lenzin laki; muuntaja ja siirtojohdon
-    häviöteho vierekkäin; taittuminen ja kokonaisheijastus lasketuilla kulmilla; hila ja Malusin laki.
+    häviöteho vierekkäin; taittuminen ja kokonaisheijastus lasketuilla kulmilla; hila ja valon polarisaatio
+    laadullisena (ei Malusin lakia: LOPS 2019 FY7 ”valon polarisaatio kvalitatiivisesti”, opettaja 2026-12-15).
 14. *Moderni.* Fotoni, atomiydin, ionisoiva säteily. Massavaje ja sen etumerkki; hajoamislaki ja aktiivisuus;
     absorptio; annosnopeus ja etäisyys.
 
@@ -118,8 +119,8 @@ jäävän tilan haarojen väleihin: sivun alle jää tyhjää enintään 1,2 cm 
   (`scripts/fbd.py`) piirtävät kiihtyvyyden oranssilla ja kokonaisvoiman vihreällä ääriviivanuolella. Näissä
   kartoissa kokonaisvoima on punainen voimanuoli, jonka nimiössä on summamerkki.
 - **Vihreän kehyksen sääntö on muuttunut.** Aiempi sääntö oli ”kaava, jonka MAFY nimeää laiksi, periaatteeksi tai
-  yhtälöksi, ja peruslait”. Nyt sääntö on pedagoginen: laki tai periaate, josta ratkaisu aloitetaan. Muutoksia:
-  Malusin laki on vihreä (aiemmin hiekka), ja määritelmäyhtälöt, joita MAFY kutsuu yhtälöiksi, ovat hiekkaa.
+  yhtälöksi, ja peruslait”. Nyt sääntö on pedagoginen: laki tai periaate, josta ratkaisu aloitetaan. Muutos:
+  määritelmäyhtälöt, joita MAFY kutsuu yhtälöiksi, ovat hiekkaa.
   Jännitehäviö $U = RI$ on yhä hiekkaa. Kartoissa 1, 2 ja 6 ei ole yhtään vihreää laatikkoa.
 - **Kaavat, jotka poikkeavat jakson tekstistä**, ovat nimettyinä syineen tiedostossa [poikkeamat.md](poikkeamat.md)
   (49 kaavaa). Suurin osa on opettajan korjauslistan vaatimia muotoja ($W = Fs\cos\alpha$,
@@ -169,7 +170,7 @@ jäävän tilan haarojen väleihin: sivun alle jää tyhjää enintään 1,2 cm 
 
 1. Kommentit karttoihin ja kuviin.
 2. Päätös väreistä: jääkö kiihtyvyys vihreäksi vain näissä kartoissa, vai muutetaanko myös sivuston voimakuviot
-   (`scripts/fbd.py`, jaettu tiedosto)? Jääkö Malusin laki vihreäksi?
+   (`scripts/fbd.py`, jaettu tiedosto)?
 3. Muutetaanko jaksojen tekstit vastaamaan karttoja (lista: [poikkeamat.md](poikkeamat.md))? Se on eri työ, koska
    jakson tekstin muutos vaatii katselmoinnit.
 4. Kartan paikka jakson sivulla. Ehdotus: kaavaosion alkuun ilman uutta otsikkoa; tunnistuskaavio pysyy paikallaan.

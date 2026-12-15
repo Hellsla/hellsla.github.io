@@ -6,7 +6,8 @@ Numeroita ei ole piirretty kuviin. Sarake **Tila** kertoo, mitä kuvalle tehtiin
 *jaettu* tai *korvattu*. Riippumaton tarkastaja kävi jokaisen rivin läpi valmiista kuvasta, ei tekijän raportista;
 tarkastajien löydökset on sen jälkeen korjattu ja rivit päivitetty.
 
-Tunnuksia on 137: korjattu 24, jaettu 1 ja korvattu 1 (opettajan 26 ”Korjaa ensin”), viimeistelty 76, säilytetty 35.
+Tunnuksia on 137: korjattu 24, jaettu 1 ja korvattu 1 (opettajan 26 ”Korjaa ensin”), viimeistelty 75, säilytetty 35;
+lisäksi 13.14 (oli ”Viimeistele”) on korvattu opettajan 2026-12-15 huomautuksen jälkeen.
 Jokaisen kartan viimeinen rivi luettelee kuvat, joita alkuperäisellä arkilla ei ollut.
 
 Yhteiset säännöt kaikissa kuvissa: voimat punaisia, nopeudet sinisiä, kiihtyvyydet vihreitä; mittaviivat tummia ja
@@ -246,7 +247,7 @@ Kartta on rakennettu uudelleen yhden kokeen, heilurikokeen, ympärille.
 | 13.11 | taittumislaki | korjattu | Ilma–vesi: 60° → 40,6° laskettuna; kulmat normaalista. |
 | 13.12 | rajakulma | korjattu | Tiheämpi aine alla, rajakulma 48,8°, taittunut säde rajapintaa pitkin sen yläpuolella. |
 | 13.13 | hilayhtälö | viimeistelty | $d$ vierekkäisten rakojen keskeltä keskelle, kulma keskisuunnasta. |
-| 13.14 | Malusin laki | viimeistelty | Laskettu $\cos^2$-käyrä, 0°, 90° ja 180° merkitty. |
+| 13.14 | valon polarisaatio | korvattu | Opettaja 2026-12-15: Malusin laki ei kuulu LOPS 2019:n sisältöön (FY7: ”valon polarisaatio kvalitatiivisesti”). $\cos^2$-käyrän tilalla ristikkäiset polarisaattorit: polarisoimaton valo, yksi värähtelysuunta ensimmäisen jälkeen, ei valoa toisen jälkeen. Laatikossa ei ole kaavaa. |
 | uudet | Lenzin laki, aaltoliikkeen perusyhtälö | lisätty | Induktiovirran suunta; valon nopeus ja aallonpituus tyhjiössä ja aineessa. |
 
 ## 14 Kvantti-ilmiöt, ydin ja säteily

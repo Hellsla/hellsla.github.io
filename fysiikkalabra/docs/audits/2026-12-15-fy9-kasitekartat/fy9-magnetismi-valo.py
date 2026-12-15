@@ -18,7 +18,7 @@ from yhteiset_sahko import *
 ARIA = ("Käsitekartta: magneettikenttä (suoran virtajohtimen ja pitkän käämin magneettivuon tiheys, hiukkaseen ja johtimeen "
         "kohdistuva magneettinen voima, ympyräradan säde), magneettivuo (jännite vuon muutosnopeudesta, vaihtojännitteen "
         "huippuarvo ja tehollisarvo, Lenzin laki, muuntaja, siirtojohdon häviöteho) ja valo (aaltoliikkeen perusyhtälö ja "
-        "taitekerroin, taittumislaki, rajakulma, hilayhtälö, Malusin laki).")
+        "taitekerroin, taittumislaki, rajakulma, hilayhtälö, valon polarisaatio).")
 
 POIKKEAMAT = {
     r"F_\text{M} = |Q|vB_\perp": "opettaja 2026-12-15: voiman suuruudessa varauksen itseisarvo; jaksossa ja MAFY:ssa F_M = QvB_⊥",
@@ -204,14 +204,22 @@ def p_hila(f):                       # a grating: the incoming ray, the zeroth o
     angle_arc(f, gx + 2.5, ys[2], 30, 0, a); t(f, 68.5, 28.5, r"\alpha")
 
 
-def p_polarisaatio(f):               # the Malus law: the intensity through the second filter as a function of the angle
-    x0, y0, W, H = 16, 43, 60, 25
-    vel(f, x0, y0, 89, y0, INK, 1.4); vel(f, x0, y0, x0, 4, INK, 1.4)
-    t(f, x0 + 5, 7.5, "I", INK, "start", 12); t(f, 86, y0 - 8, r"\theta", INK, "middle", 12)
-    f.line(x0, y0 - H, x0 + W, y0 - H, MUTED, 1.2, "3 2.5"); t(f, x0 + W / 2, y0 - H - 7, "I_0", INK, "middle", 12)
-    smooth(f, lambda x: y0 - H * math.cos(math.pi * (x - x0) / W) ** 2, x0, x0 + W, INK, 2)
-    for i, lab in enumerate((r"0^\circ", r"90^\circ", r"180^\circ")):
-        x = x0 + i * W / 2; f.line(x, y0, x, y0 + 2.5, INK, 1.2); t(f, x + 1, y0 + 9, lab, INK, "middle", 12)
+def p_polarisaatio(f):               # crossed polarisers: unpolarised light, one direction of vibration after the first, none after the second
+    y = 30                           # a wider frame (120 x 60): the box has no formula
+    def kalvo(x, deg):               # a polarising sheet seen at a slant, its lines along the direction it lets through
+        f.add(f'<ellipse cx="{x}" cy="{y}" rx="7" ry="19" fill="{COLD_LIGHT}" stroke="{INK}" stroke-width="1.4"/>')
+        for k in (-1, 0, 1):
+            h = 19 * math.sqrt(1 - (k * 3.3 / 7) ** 2) - 3; w = 7 * math.sqrt(1 - (k * 8 / 19) ** 2) - 2
+            if deg == 90: f.line(x + k * 3.3, y - h, x + k * 3.3, y + h, INK, 1)
+            else: f.line(x - w, y + k * 8, x + w, y + k * 8, INK, 1)
+    def nuoli(x, deg, L=11):         # a direction of vibration: a two-headed arrow across the ray
+        ux, uy = unit(deg)
+        f.line(x - L * ux, y - L * uy, x + L * ux, y + L * uy, INK, 1.3)
+        head(f, x + L * ux, y + L * uy, deg, INK, 1.2, 3.4); head(f, x - L * ux, y - L * uy, deg + 180, INK, 1.2, 3.4)
+    f.line(3, y, 31, y, LIGHT, 2); f.line(45, y, 73, y, LIGHT, 2)
+    for deg in (90, 30, 150): nuoli(15, deg)                                                  # unpolarised: every direction
+    kalvo(38, 90); nuoli(59, 90); kalvo(80, 0)
+    f.line(88, y, 117, y, MUTED, 1.2, "3 2.5")                                                # nothing comes through
 
 
 MAINS = [
@@ -263,10 +271,11 @@ MAINS = [
         {"label": [T("kokonaisheijastuu, kun"), T("tulokulma on suurempi kuin")], "boxes": [
             {"k": "concept", "n": "rajakulma", "f": r"\sin\alpha_\text{r} = \frac{n_2}{n_1}",
              "c": [r"\text{vain kun }n_1 > n_2\text{ (tiheämmästä harvempaan)}", r"\text{rajakulmalla taitekulma on }90^\circ"], "pic": p_rajakulma}]},
-        {"label": [T("interferoi ja polarisoituu"), T("poikittaisena aaltona: pätee")], "boxes": [
+        {"label": [T("on poikittaista aaltoliikettä:"), T("siitä seuraavat")], "boxes": [
             {"k": "concept", "n": "hilayhtälö", "f": r"d\sin\alpha = n\lambda",
              "c": [r"\text{kohtisuora valo; maksimit }n = 0, 1, 2, \ldots", r"d = \text{vierekkäisten rakojen väli (hilavakio)}"], "pic": p_hila},
-            {"k": "law", "n": "Malusin laki", "f": r"I = I_0\cos^2\theta",
-             "c": [r"\text{tuleva valo on polarisoitua (}I_0\text{)}", r"\theta = \text{polarisaation ja läpäisysuunnan kulma}"], "pic": p_polarisaatio}]},
+            {"k": "concept", "n": "valon polarisaatio",
+             "c": [T("polarisaattori läpäisee yhden värähtelysuunnan"), T("valo polarisoituu myös heijastuessaan eristeestä")],
+             "pic": p_polarisaatio, "frame": (120, 60)}]},
     ]},
 ]
