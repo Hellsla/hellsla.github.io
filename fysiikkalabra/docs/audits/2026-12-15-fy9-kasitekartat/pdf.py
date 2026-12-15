@@ -1,9 +1,10 @@
 """python3 pdf.py   kuvat/fy9-kasitekartat.pdf: every map on its own A4 page, as vector graphics with text that can be selected.
 
-The print layout is the tree drawn at the width that fills the page best: for each width of K.PRINT_WIDTHS the tree's
-height is computed, and the width that lets the map be printed largest (limited by the page's width or its height) wins.
-A narrow tree puts the boxes of a branch under each other, so a map with few boxes is printed large instead of leaving
-the lower half of the page empty."""
+The print layout is the wide layout (K.grid) drawn at the width that fills the page best: for each width of
+K.PRINT_WIDTHS (two or three columns of boxes) the map's height is computed, and the width that lets the map be printed
+largest (limited by the page's width or its height) wins. Then the pictures are enlarged as far as the page's height
+allows and the room that is left is spread between the branches, so a map with few boxes is printed large instead of
+leaving the lower half of the page empty."""
 import os, re, sys, tempfile
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import kasitekartta as K, render

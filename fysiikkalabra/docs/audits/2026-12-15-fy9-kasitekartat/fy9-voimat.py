@@ -70,7 +70,7 @@ def p_voimakuvio(f):                 # the whole free-body diagram of a crate sl
     S.draw(f, gap=(s0 - fmu - 1.5, s0)); cx, cy = S.crate(f, s0, w, h); px, py = S.at(s0)
     X = (cx + gx * S.u[0], cy + gx * S.u[1]); Y = (cx - gy * S.nrm[0], cy - gy * S.nrm[1])      # G_x reaches well out of the crate
     d = h / 2 + 0.8                                                           # how far over the surface the line of G_x lies
-    comp(f, cx, cy, *X); comp(f, cx, cy, *Y); force(f, cx, cy, cx, cy + G)
+    osa(f, cx, cy, *X); comp(f, cx, cy, *Y); force(f, cx, cy, cx, cy + G)      # the components as in 07.08: along the slope thin and solid, across it dashed
     N = (px + gy * S.nrm[0], py + gy * S.nrm[1]); force(f, px, py, *N)       # as long as G_y: no acceleration across the slope
     F = S.at(s0 - fmu); force(f, px, py, *F)                                 # on the contact surface, up the slope; shorter than G_x
     gl = S.at(s0 + gx - 6, d + 10.5); t(f, *gl, r"\overline{G}_x", FORCE); t(f, Y[0] - 9, Y[1] + 1, r"\overline{G}_y", FORCE); t(f, cx + 9, cy + G - 5, r"\overline{G}", FORCE)

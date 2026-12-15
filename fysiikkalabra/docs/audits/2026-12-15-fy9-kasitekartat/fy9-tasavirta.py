@@ -7,7 +7,7 @@ ARIA = ("Käsitekartta: tasavirta (sähkövirta, johtimen resistanssi, jännite 
         "(sarjaan ja rinnan kytketyt vastukset, Kirchhoffin lait) ja sähköteho (lampun ja vastuksen teho, sähköenergia).")
 
 POIKKEAMAT = {
-    r"I_1 = I_2 + I_3": "opettaja 2026-12-15: Kirchhoffin 1. laki kuvan haarapisteelle; jaksossa vain yleinen muoto",
+    r"I_1 = I_2 + I_3": "opettaja 2026-12-15: Kirchhoffin 1. laki kuvan haarautumispisteelle; jaksossa vain yleinen muoto",
     r"E - U_1 - U_2 = 0": "opettaja 2026-12-15: Kirchhoffin 2. laki kuvan silmukalle (ideaalinen lähde, kierto myötäpäivään); jaksossa E - R_s I - RI = 0",
     r"P = UI = RI^2 = \frac{U^2}{R}": "opettaja 2026-12-15: vastuksen tehon kolme muotoa yhtenä ketjuna; jakso johtaa muodot RI^2 ja U^2/R erikseen",
     r"W = P\Delta t": "jaksossa muodossa P = W/Δt; ratkaistu energian suhteen, jotta käyttöehto voidaan sanoa",
@@ -44,7 +44,7 @@ def p_napa(f):                       # the (I, U) graph of a battery: a falling 
     t(f, X0 - 3, YE, "E", INK, "end")
     xa, xb = 46, 64                                    # the slope triangle under the line: both of its corners are on the line
     f.line(xa, y(xa), xa, y(xb), MUTED, 1.2, "3 2.5"); f.line(xa, y(xb), xb, y(xb), MUTED, 1.2, "3 2.5")
-    t(f, xa - 3, (y(xa) + y(xb)) / 2 + 1, r"\Delta U", INK, "end", 12); t(f, (xa + xb) / 2, y(xb) + 7.5, r"\Delta I", INK, "middle", 12)
+    t(f, xa - 3, (y(xa) + y(xb)) / 2 + 3.5, r"\Delta U", INK, "end", 12); t(f, (xa + xb) / 2, y(xb) + 7.5, r"\Delta I", INK, "middle", 12)
 
 
 def p_sarja(f):                      # two resistors in series: one path, the same current
@@ -64,19 +64,22 @@ def p_rinnan(f):                     # two resistors in parallel: two paths betw
 
 def p_kirchhoff1(f):                 # a junction: I_1 comes in, I_2 and I_3 leave
     px, py = 38, 30
-    wire(f, (6, py), (px, py)); wire(f, (px, py), (80, 10)); wire(f, (px, py), (80, 50)); dot(f, px, py)
+    wire(f, (6, py), (px, py)); dot(f, px, py)
     vel(f, 9, py - 7, 29, py - 7, INK); t(f, 19, 12, "I_1")
-    for (ex, ey), lab, ly in (((80, 10), "I_2", 13), ((80, 50), "I_3", 47)):
+    for (ex, ey), lab in (((80, 10), "I_2"), ((80, 50), "I_3")):
         L = math.hypot(ex - px, ey - py); ux, uy = (ex - px) / L, (ey - py) / L; s = 1 if ey > py else -1
         nx, ny = -uy * s, ux * s                       # the side away from the other branch; the arrow runs 7 from its wire
+        wire(f, (px, py), (px + 35 * ux, py + 35 * uy))                                       # the branch wire stops short of its label
         vel(f, px + 14 * ux + 7 * nx, py + 14 * uy + 7 * ny, px + 32 * ux + 7 * nx, py + 32 * uy + 7 * ny, INK)
-        t(f, 38.5, ly, lab)
+        t(f, px + 46 * ux, py + 46 * uy, lab)          # the label at the far end of its own wire, on the wire's line
+    dot(f, px, py)
 
 
 def p_kirchhoff2(f):                 # a loop travelled once clockwise: up through the source (+E), then down over U_1 and U_2
-    wire(f, (14, 20), (24, 20)); res(f, 33, 20); wire(f, (42, 20), (52, 20)); res(f, 61, 20)
-    wire(f, (70, 20), (80, 20), (80, 52), (14, 52), (14, 39)); wire(f, (14, 33), (14, 20)); cell(f, 14, 36)
-    t(f, 33, 9, "U_1"); t(f, 61, 9, "U_2"); t(f, 25, 37, "E", INK, "start"); t(f, 6.5, 25, "+", INK, "middle", 12)
+    wire(f, (14, 20), (31, 20)); res(f, 40, 20); wire(f, (49, 20), (56, 20)); res(f, 65, 20)
+    wire(f, (74, 20), (80, 20), (80, 52), (14, 52), (14, 39)); wire(f, (14, 33), (14, 20)); cell(f, 14, 36)
+    t(f, 40, 9, "U_1"); t(f, 65, 9, "U_2"); t(f, 25, 37, "E", INK, "start"); t(f, 6.5, 25, "+", INK, "middle", 12)
+    head(f, 27.5, 20, 0, INK, 1.6, 5.5); t(f, 22, 10, "I")                                    # the current leaves the + pole: clockwise, as the loop is travelled
     turn(f, 56, 37, 8.5, 225, -45, MUTED, 1.6)
 
 
@@ -108,7 +111,7 @@ MAINS = [
         {"label": [T("on vastuksessa sitä suurempi,"), T("mitä suurempi on")], "boxes": [
             {"k": "concept", "n": "jännite vastuksen yli", "f": r"U = RI",
              "c": [r"R\text{ on vakio vain, kun lämpötila ei muutu}", T("virran suuntaan potentiaali laskee")], "pic": p_jannite}]},
-        {"label": [T("kulkee myös pariston sisällä,"), T("jolloin navoille jää")], "boxes": [
+        {"label": [T("kulkee myös pariston sisällä,"), T("jolloin napojen välille jää")], "boxes": [
             {"k": "concept", "n": "napajännite", "f": r"U = E - R_\text{s}I",
              "c": [r"(I, U)\text{-kuvaaja: kulmakerroin }{-R_\text{s}}", r"\text{kuvaaja leikkaa }U\text{-akselin kohdassa }E"], "pic": p_napa}]},
     ]},
@@ -118,22 +121,22 @@ MAINS = [
              "c": [r"\text{yksi virtareitti: sama virta }I", T("lähteen jännite jakautuu vastuksille")], "pic": p_sarja},
             {"k": "concept", "n": "rinnan kytketyt vastukset", "f": r"\frac{1}{R_\text{kok}} = \Sigma\frac{1}{R}",
              "c": [T("sama jännite molempien vastusten yli"), T("virta jakautuu haaroihin")], "pic": p_rinnan}]},
-        {"label": [T("haarautuu:"), T("haarapisteessä pätee")], "boxes": [
+        {"label": [T("haarautuu:"), T("haarautumispisteessä pätee")], "boxes": [
             {"k": "law", "n": "Kirchhoffin 1. laki", "f": [r"\Sigma I_\text{t} = \Sigma I_\text{l}", r"I_1 = I_2 + I_3"],
-             "c": [T("haarapisteessä, koska varaus säilyy"), T("alempi yhtälö: kuvan haarapiste")], "pic": p_kirchhoff1}]},
+             "c": [T("koska varaus säilyy: ei kerry pisteeseen"), T("alempi yhtälö: kuvan haarautumispiste")], "pic": p_kirchhoff1}]},
         {"label": [T("on suljettu silmukka,"), T("jota kierrettäessä pätee")], "boxes": [
             {"k": "law", "n": "Kirchhoffin 2. laki", "f": [r"\Sigma \Delta V = 0", r"E - U_1 - U_2 = 0"],
-             "c": [T("silmukka kierretään kerran"), r"\text{alempi: kuva myötäpäivään, }R_\text{s} = 0"], "pic": p_kirchhoff2}]},
+             "c": [r"\text{lähde }{-}\,{\to}\,{+}\text{: nousu; vastus }I\text{:n suuntaan: lasku}", r"\text{alempi: kuva myötäpäivään, }R_\text{s} = 0"], "pic": p_kirchhoff2}]},
     ]},
     {"title": ["SÄHKÖTEHO"], "f": r"P = \frac{W}{\Delta t}", "branches": [
-        {"label": [T("on komponentissa jännitteen"), T("ja virran tulo, esimerkiksi")], "boxes": [
+        {"label": [T("lasketaan komponentin"), T("jännitteestä ja virrasta:")], "boxes": [
             {"k": "concept", "n": "lampun sähköteho", "f": r"P = UI",
              "c": [T("pätee kaikille komponenteille")], "see": "fy9-energia", "pic": p_lamppu},
             {"k": "concept", "n": "vastuksen teho", "f": r"P = UI = RI^2 = \frac{U^2}{R}", "arrow": True,
-             "c": [T("vain vastukselle, jolle Ohmin laki pätee"), T("energia muuttuu sisäenergiaksi")], "pic": p_vastus}]},
-        {"label": [T("kertoo, kuinka"), T("nopeasti muuttuu")], "boxes": [
+             "c": [T("vastukselle, jolle Ohmin laki pätee"), r"U = \text{jännite juuri tämän vastuksen yli}"], "pic": p_vastus}]},
+        {"label": [T("kertoo, kuinka nopeasti"), T("muuksi energiaksi muuttuu")], "boxes": [
             {"k": "concept", "n": "sähköenergia", "f": [r"W = P\Delta t", r"W = UQ"],
-             "c": [r"\text{kun teho }P\text{ ja jännite }U\text{ ovat vakioita}", r"\text{ala }(Q, U)\text{-kuvaajassa: suorakulmio}"],
+             "c": [r"P\Delta t\text{: }P\text{ vakio; }UQ\text{: }U\text{ vakio}", r"\text{ala }(Q, U)\text{-kuvaajassa: suorakulmio}"],
              "see": "fy9-sahkokentta", "pic": p_energia}]},
     ]},
 ]

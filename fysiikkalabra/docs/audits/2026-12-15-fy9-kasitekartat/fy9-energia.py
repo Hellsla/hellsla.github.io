@@ -1,16 +1,11 @@
 """Concept map of the unit fy9-energia, Energia, teho ja hyötysuhde (draft, work queue 95.0; correction round of
 2026-12-15). `python3 render.py fy9-energia` draws and checks it."""
 from kasitekartta import *
+from yhteiset_mekaniikka import *    # FAINT, helper() and the sliding crate with its friction force (kitka), as in fy9-voimat
 
 ARIA = ("Käsitekartta: energia säilyy ja siirtyy työnä tai vapautuu polttoaineesta, teho on keskiteho tai hetkellinen teho "
         "ja sen aikakuvaajan pinta-ala on energia, ja hyötysuhde kertoo, kuinka suuri osa otetusta energiasta tulee hyödyksi.")
-FAINT = "#aab1ba"                    # an earlier or a later position of a body: a dashed outline, no fill (as in yhteiset_mekaniikka.py)
 LIGHT, LIGHT_EDGE = "#ffe066", "#f08c00"     # light, the useful part of a lamp's energy
-
-
-def helper(f, x1, y1, x2, y2, col=MUTED):
-    """A helper line: thinner than everything else and dashed."""
-    f.line(x1, y1, x2, y2, col, 1, "2 2.2")
 
 
 # ---- energia ----
@@ -25,7 +20,7 @@ def p_sailyy(f):                     # a small block slides down a smooth track:
     a, U = 4, 0.85                                   # half the block's side; where on the parabola it starts
     curve(f, [(XS + i * (XE - XS) / 40, rata(XS + i * (XE - XS) / 40)) for i in range(41)] + [(72, YB)], INK, 1.9)
     x0 = XE - U * (XE - XS); th = math.atan(2 * HH * U / (XE - XS))      # the slope of the track at the start, from the drawn parabola
-    cx, cy = x0 + math.sin(th) * (a + 1), rata(x0) - math.cos(th) * (a + 1)      # the centre: half a side (and the line's width) out along the normal
+    cx, cy = x0 + math.sin(th) * (a + 2.4), rata(x0) - math.cos(th) * (a + 2.4)      # the centre: half a side out along the normal, and the dashed outline clear of the track line
     f.add(f'<rect x="{n(cx - a)}" y="{n(cy - a)}" width="{2 * a}" height="{2 * a}" rx="1.5" fill="none" stroke="{FAINT}" stroke-width="1.4" '
           f'stroke-dasharray="3 2.5" transform="rotate({math.degrees(th):.1f} {n(cx)} {n(cy)})"/>')
     bx, by = 54, YB - a - 1                          # the block now, on the level part: its velocity is along the track
@@ -38,11 +33,9 @@ def p_sailyy(f):                     # a small block slides down a smooth track:
 
 
 def p_sisa(f):                       # a crate slides on a rough floor and slows down: the surfaces warm, the internal energy grows
-    yf = 40; x, w, h = 42, 22, 15; yb = yf - 1.8                     # the crate just touches the floor line
+    yf = 40; x, w, h = 42, 22, 15
     f.rect(18, yf, x + w - 18, 4.5, HEAT_LIGHT, None, 0)             # the warmed surfaces: behind and under the crate
-    floor(f, yf); crate(f, x, yb, w, h)
-    force(f, x, yf - 3, x - 24, yf - 3); t(f, x - 14, yf - 13, r"\overline{F}_{\mu}", FORCE)      # sliding friction on the contact surface, against the motion
-    vel(f, x + w / 2 - 12, yb - h - 7, x + w / 2 + 12, yb - h - 7); t(f, x + w / 2, yb - h - 16, r"\overline{v}", VELOCITY)
+    kitka(f, 26, r"\overline{F}_{\mu}", v=True, yf=yf, x0=x, w=w, h=h, rough=False, vy=7)      # the sliding crate of fy9-voimat: friction on the contact surface, against the motion
     t(f, 41, yf + 10.5, r"\Delta U")
 
 
@@ -62,7 +55,7 @@ def p_poltto(f):                     # a burning log of mass m: the heat Q goes 
 
 
 # ---- teho: the same (t, P) curve read in two ways ----
-GX0, GY0, TA, TB = 22, 37, 32, 74    # the origin of the graphs; the interval of the curve
+GX0, GY0, TA, TB = 25, 37, 34, 75    # the origin of the graphs; the interval of the curve
 
 
 def teho(x):
@@ -74,12 +67,12 @@ def kayra(f):
     curve(f, [(TA + i * (TB - TA) / 60, GY0 - teho(TA + i * (TB - TA) / 60)) for i in range(61)], HEAT, 1.9)
 
 
-def p_keskiteho(f):                  # the area under the curve is the energy; the level P_k gives the same area in the same time
+def p_keskiteho(f):                  # the area under the curve is the energy; the level P_ka gives the same area in the same time
     k = 400; mean = sum(teho(TA + (i + .5) * (TB - TA) / k) for i in range(k)) / k        # computed from the drawn curve
     f.path("M" + " L".join(f"{TA + i * (TB - TA) / 60:.2f},{GY0 - teho(TA + i * (TB - TA) / 60):.2f}" for i in range(61)) + f" L{TB},{GY0} L{TA},{GY0} Z", HEAT_LIGHT, None, 0)
     axes(f, "t", "P", GX0, GY0, 88, 4); kayra(f)
     for x in (TA, TB): f.line(x, GY0, x, GY0 - teho(x), INK, 1.1)
-    f.line(GX0, GY0 - mean, TB, GY0 - mean, INK, 1.3, "4 2.5"); t(f, GX0 - 3, GY0 - mean, r"P_\text{k}", INK, "end")
+    f.line(GX0, GY0 - mean, TB, GY0 - mean, INK, 1.3, "4 2.5"); t(f, GX0 - 3, GY0 - mean, r"P_\text{ka}", INK, "end")
     t(f, 55, GY0 - 6.5, r"\Delta E", INK, "middle", 12); dim_h(f, TA, TB, GY0 + 5.5, r"\Delta t", 7.5)
 
 
@@ -111,7 +104,7 @@ def p_kwh(f):                        # the same graph with numbers: 1 kW for 1 h
 def p_haviot(f):                     # a lamp: the energy taken in splits into light (useful) and into warming the surroundings (losses)
     wo, wa = 7, 2.6; wh = wo - wa                    # the widths of the flows: taken = useful + losses
     flow(f, 4, 36, 33, 36, w=wo); t(f, 12, 22, r"W_\text{o}")
-    flow(f, 45, 25, 45, 5, MUTED, GREY, wh); t(f, 60, 12, r"W_\text{h}")
+    flow(f, 45, 25, 45, 5, w=wh); t(f, 60, 12, r"W_\text{h}")      # the losses warm the surroundings: the colours of heat (grey is work in the maps of heat and gases)
     flow(f, 56, 36, 84, 36, LIGHT_EDGE, LIGHT, wa); t(f, 71, 47, r"W_\text{a}")
     bulb(f, 45, 35, 8.5, lit=False); f.circle(45, 35, 8.5, LIGHT, INK, 1.8)
 
@@ -141,7 +134,7 @@ def p_ketju(f):                      # turbine, generator, lamp: every stage has
 
 POIKKEAMAT = {
     r"W = Fs\cos\alpha": "opettaja 2026-12-15: työn yhtälö täsmennetään muotoon W = Fs cos α; jakson tekstissä on MAFY:n W = Fs (voima liikkeen suuntainen)",
-    r"P_\text{k} = \frac{\Delta E}{\Delta t}": "opettaja 2026-12-15: keskiteho erotetaan hetkellisestä tehosta; jakson tekstissä sama kaava on P = ΔE/Δt ja lause 'epätasaisessa käytössä kaava antaa keskitehon'. Alaindeksi k kuten MAFY:n keskinopeudessa ja -kiihtyvyydessä",
+    r"P_\text{ka} = \frac{\Delta E}{\Delta t}": "opettaja 2026-12-15: keskiteho erotetaan hetkellisestä tehosta; jakson tekstissä sama kaava on P = ΔE/Δt ja lause 'epätasaisessa käytössä kaava antaa keskitehon', eikä keskiteholla ole siinä omaa tunnusta. Alaindeksi ka kuten keskivoimassa F_ka jakson fy9-sailymislait kartassa; P_k sekoittuisi liike-energian tunnukseen E_k (riippumaton arvio 2026-12-15)",
     r"E_{\text{p}0} + E_{\text{k}0} = E_\text{p} + E_\text{k} + \Delta U": "opettaja 2026-12-15: kokonaisenergia säilyy, vaikka mekaaninen energia vähenee; jakson tekstissä tämä on sanoina ('kaikkien energialajien summa, myös sisäenergian'). Tunnukset kuten jaksossa fy9-sailymislait ja ΔU kuten jaksossa fy9-lampo",
 }
 
@@ -155,18 +148,18 @@ MAINS = [
              "c": [T("kitka ja ilmanvastus muuttavat"), T("mekaanista energiaa sisäenergiaksi")], "pic": p_sisa}]},
         {"label": [T("siirtyy, kun voima vaikuttaa"), T("matkalla: määrän kertoo")], "boxes": [
             {"k": "concept", "n": "voiman tekemä työ", "f": r"W = Fs\cos\alpha",
-             "c": [r"\alpha\text{ on voiman ja siirtymän välinen kulma;}", r"\text{kuvassa }\alpha = 0\text{, joten }W = Fs"], "pic": p_tyo}]},
+             "c": [r"\alpha\text{ on voiman ja siirtymän välinen kulma;}", r"\text{kuvassa }\alpha = 0\text{, joten }W = Fs"], "see": "fy9-sailymislait", "pic": p_tyo}]},
         {"label": [T("saadaan polttoaineesta:"), T("sen määrä on")], "boxes": [
             {"k": "concept", "n": "palamisessa vapautuva lämpö", "f": r"Q = Hm",
              "c": [T("kun polttoaine palaa täydellisesti;"), r"H\text{ on lämpöarvo (MJ/kg)}"], "pic": p_poltto}]},
     ]},
     {"title": ["TEHO"], "f": r"P = \frac{\Delta E}{\Delta t}", "branches": [
         {"label": [T("laskettuna koko aikavälin"), T("energiasta on")], "boxes": [
-            {"k": "concept", "n": "keskiteho", "f": r"P_\text{k} = \frac{\Delta E}{\Delta t}",
-             "c": [T("sama energia samassa ajassa"), r"\text{kuin tasaisella teholla }P_\text{k}"], "pic": p_keskiteho}]},
+            {"k": "concept", "n": "keskiteho", "f": r"P_\text{ka} = \frac{\Delta E}{\Delta t}",
+             "c": [T("sama energia samassa ajassa"), r"\text{kuin tasaisella teholla }P_\text{ka}"], "pic": p_keskiteho}]},
         {"label": [T("luettuna kuvaajalta"), T("yhdellä hetkellä on")], "boxes": [
             {"k": "concept", "n": "hetkellinen teho",
-             "c": [r"(t, P)\text{-kuvaajan arvo hetkellä }t_1\text{;}", r"\text{sähkölaitteelle }P = UI"], "see": "fy9-tasavirta", "pic": p_hetki}]},
+             "c": [r"\Delta E/\Delta t\text{ hyvin lyhyellä aikavälillä;}", r"\text{kuvaajan arvo hetkellä }t_1"], "see": "fy9-tasavirta", "pic": p_hetki}]},
         {"label": [T("ajan funktiona piirrettynä:"), T("kuvaajan alle jäävä ala on")], "boxes": [
             {"k": "concept", "n": "energia", "f": r"E = P\,t",
              "c": [r"\text{tasainen teho: suorakulmio, }t = t_2 - t_1\text{;}", T("muuten ala lasketaan paloina")], "see": "fy9-mittaaminen", "pic": p_pt},
@@ -179,8 +172,8 @@ MAINS = [
              "c": [T("energia säilyy: häviöt muuttuvat"), T("sisäenergiaksi, eivät katoa")], "pic": p_haviot}]},
         {"label": [T("on tasaisesti käyvällä"), T("laitteella sama kuin")], "boxes": [
             {"k": "concept", "n": "tehojen suhde", "f": r"\eta = \frac{P_\text{a}}{P_\text{o}}",
-             "c": [T("annettu hyötyteho jaettuna"), T("otetulla teholla")], "pic": p_tehot}]},
-        {"label": [T("kerrotaan energiaketjussa"), T("vaihe vaiheelta: tulo on")], "boxes": [
+             "c": [r"P_\text{a}\text{ = annettu hyötyteho, }P_\text{o}\text{ = otettu teho}"], "pic": p_tehot}]},
+        {"label": [T("on energiaketjussa vaiheiden"), T("hyötysuhteiden tulo:")], "boxes": [
             {"k": "concept", "n": "koko ketjun hyötysuhde", "f": r"\eta = \eta_1\eta_2\eta_3",
              "c": [T("vaiheen antama teho on"), T("seuraavan vaiheen ottama teho")], "pic": p_ketju}]},
     ]},

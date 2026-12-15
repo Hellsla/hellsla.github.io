@@ -98,27 +98,25 @@ def p_puoliintuminen(f):             # N(t) = N0 e^(-lambda t): the dashed lines
 
 
 def p_aktiivisuus(f):                # a sample of N nuclei (the bracket along it); the ones that decay during the time dt are ringed
-    x0, y0, dx, dy = 10, 9.5, 9.5, 8; xl, xr = x0 - 6, x0 + 4 * dx + 6        # the grid of 5 x 4 nuclei and the sides of the sample
-    f.rect(xl, 4, xr - xl, 35, "none", INK, 1.5, 6)
-    ringed = [(4, 0), (4, 1), (4, 2)]                                    # one group, so that one bracket counts them: A dt of them
+    x0, y0, dx, dy, r = 17, 24, 9.5, 8.4, 3.7; xl, xr, yt, yb = x0 - 6, x0 + 4 * dx + 6, y0 - 6, y0 + 3 * dy + 6      # the grid of 5 x 4 nuclei, a ring's radius, the sides of the sample
+    f.rect(xl, yt, xr - xl, yb - yt, "none", INK, 1.5, 6)
+    ringed = [(1, 0), (3, 2), (4, 1)]                                    # scattered: which nucleus decays is random
     for i in range(5):
         for j in range(4):
             x, y = x0 + dx * i, y0 + dy * j
-            if (i, j) in ringed: f.circle(x, y, 1.6, RAD); f.circle(x, y, 4.2, "none", RAD, 1.4)
+            if (i, j) in ringed: f.circle(x, y, 1.6, RAD); f.circle(x, y, r, "none", RAD, 1.4)
             else: f.circle(x, y, 2.8, COLD_LIGHT, COLD, 1.3)
-    dim_h(f, xl, xr, 43.5, "N", 7)                                       # N: every nucleus of the sample
-    ys = [y0 + dy * j for _, j in ringed]; xb = xr + 5
-    f.line(xb, min(ys) - 4.2, xb, max(ys) + 4.2, RAD, 1.2)
-    for yy in (min(ys) - 4.2, max(ys) + 4.2): f.line(xb - 3, yy, xb + 3, yy, RAD, 1.2)
-    t(f, xb + 5, (min(ys) + max(ys)) / 2, r"A\,\Delta t", RAD, "start", 12)
+    y = yt - 8; f.circle(xl + 12, y, 1.6, RAD); f.circle(xl + 12, y, r, "none", RAD, 1.4)      # the key over the sample: there are A dt ringed nuclei
+    t(f, xl + 19, y, r"\text{:}\ A\,\Delta t", RAD, "start", 12)
+    dim_v(f, xr + 5, yt, yb, "N")                                        # N: every nucleus of the sample
 
 
 MB = (120, 64)
-def _pylvaat(f, lab1, lab2, h1=36, h2=25):
+def _pylvaat(f, lab1, lab2, h1=38, h2=27):
     """Two masses as bars from the same zero level; the difference of their heights is the mass difference. Really it is
     under one per cent of the masses, so both bars are cut near the base line (a double slash: the bar is drawn in two
     pieces) and only their tops are compared. Returns the places of the bars: (x, top, width)."""
-    y0, w, xa, xb, xd = 48, 26, 27, 84, 68; yc, s, g = 42.6, 1.5, 2.4       # the cut: its middle level, half its slant, its width
+    y0, w, xa, xb, xd = 48, 26, 29, 84, 69; yc, s, g = 41.6, 1.5, 2.4       # the cut: its middle level, half its slant, its width
     vel(f, 10, y0, 10, 4, INK, 1.4); t(f, 15, 8, "m", INK, "start", 12)
     for x, h in ((xa, h1), (xb, h2)):
         f.path(f"M{x},{y0 - h} H{x + w} V{yc - s - g / 2} L{x},{yc + s - g / 2} Z", SAND_DARK, GRAIN, 1.5, 'stroke-linejoin="round"')
@@ -208,7 +206,7 @@ MAINS = [
              "c": [r"\text{hajoamisia aikayksikössä; }1\,\text{Bq} = 1/\text{s}", r"\text{renkaat: ajassa }\Delta t\text{ hajonneet ytimet}"]}]},
         {"label": [T("on erillisiä osiaan kevyempi;"), T("sidoksen lujuuden kertoo")], "boxes": [
             {"k": "concept", "n": "ytimen massavaje", "f": [r"\Delta m = Z\,m_\text{H} + N\,m_\text{n} - m_\text{atomi}", r"E_\text{B} = \Delta m\,c^2"], "pic": p_massavaje, "frame": MB,
-             "c": [r"m_\text{H}\text{: vetyatomin massa (elektronit kumoutuvat)}", r"E_\text{B}\text{: ytimen purkamiseen tarvittava energia}"]}]},
+             "c": [r"m_\text{H}\text{: vetyatomin massa (elektronit kumoutuvat)}", r"E_\text{B}\text{: sidosenergia, tarvitaan ytimen purkamiseen}"]}]},
         {"label": [T("muuttuu ydinreaktiossa, ja"), T("vapautuvan energian kertoo")], "boxes": [
             {"k": "concept", "n": "ydinreaktion massaero", "f": [r"\Delta m = m_\text{lähtöaineet} - m_\text{tuotteet}", r"E = \Delta m c^2"], "pic": p_massaero, "frame": MB,
              "c": [r"\Delta m > 0\text{: massa pienenee, energiaa vapautuu}", T("nukleoniluku ja varaus säilyvät, massa ei")]}]},

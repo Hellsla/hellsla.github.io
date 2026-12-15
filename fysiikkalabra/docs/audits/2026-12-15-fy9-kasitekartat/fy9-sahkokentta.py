@@ -36,12 +36,12 @@ def p_kentta(f):                     # a field to the right: the force on a posi
 
 
 def p_coulomb(f):                    # two like charges push each other apart with forces of the same size; r is from centre to centre
-    xa, xb, y = 26, 66, 36
-    for x in (xa, xb): f.line(x, 18, x, y - 7, MUTED, 1.1, "2.5 2")
+    xa, xb, y, R, L = 36, 64, 36, 6.5, 15.5            # the charges' centres and radius, the length of both force arrows
+    for x in (xa, xb): f.line(x, 18, x, y - R, MUTED, 1.1, "2.5 2")
     dim_h(f, xa, xb, 16, "r", -7.5)
-    charge(f, xa, y, 1, 7); charge(f, xb, y, 1, 7)
-    force(f, xa - 7, y, xa - 21, y); force(f, xb + 7, y, xb + 21, y)
-    t(f, 11, 26, r"\overline{F}_E", FORCE); t(f, 81, 26, r"\overline{F}_E", FORCE)
+    charge(f, xa, y, 1, R); charge(f, xb, y, 1, R)
+    force(f, xa - R, y, xa - R - L, y); force(f, xb + R, y, xb + R + L, y)
+    t(f, 16, 24, r"-\overline{F}_E", FORCE); t(f, 79, 24, r"\overline{F}_E", FORCE)          # a pair of opposite vectors, equally long
     t(f, xa, 51, "Q_1"); t(f, xb, 51, "Q_2")
 
 
@@ -87,12 +87,13 @@ def p_energia(f): uq_area(f, "tri")
 
 
 def p_lapilyonti(f):                 # the field reaches the insulator's strength: a spark jumps across the gap d at the voltage U_max
-    plates_h(f, 30, 70, 14, 46)
-    wire(f, (30, 12), (11, 12)); wire(f, (30, 48), (11, 48))
+    x0 = 26                          # the left end of the plates; the spark and E_max are placed from it, clear of the dimension d
+    plates_h(f, x0, x0 + 40, 14, 46)
+    wire(f, (x0, 12), (11, 12)); wire(f, (x0, 48), (11, 48))
     for y in (12, 48): f.circle(9, y, 2, WHITE, INK, 1.4)
-    t(f, 3, 30, r"U_\text{max}", INK, "start")
-    curve(f, [(43, 14), (37, 23), (46, 28), (38, 37), (43, 46)], HOT, 2)
-    t(f, 50, 23, r"E_\text{max}", INK, "start", 12)
+    t(f, 2, 30, r"U_\text{max}", INK, "start")
+    curve(f, [(x0 + dx, y) for dx, y in ((13, 14), (7, 23), (16, 28), (8, 37), (13, 46))], HOT, 2)
+    t(f, x0 + 20, 23, r"E_\text{max}", INK, "start", 12)
     dim_v(f, 77, 14, 46, "d")
 
 
@@ -104,29 +105,29 @@ MAINS = [
         {"label": [T("kohdistaa varaukseen voiman,"), T("jonka suuruuden määrää")], "boxes": [
             {"k": "concept", "n": "sähkökentän voimakkuus", "f": [r"E = \frac{F_E}{Q}", r"\overline{F}_E = Q\overline{E}"],
              "c": [T("positiiviseen varaukseen kentän suuntaan,"), T("negatiiviseen kenttää vastaan")], "pic": p_kentta}]},
-        {"label": [T("välittää kahden varauksen"), T("voiman: pistevarauksille saadaan")], "boxes": [
+        {"label": [T("välittää varausten välisen voiman;"), T("pistevarauksille lasketaan")], "boxes": [
             {"k": "law", "n": "Coulombin voiman suuruus", "f": r"F_E = k\,\frac{|Q_1 Q_2|}{r^2}",
              "c": [r"r = \text{varausten keskipisteiden väli}", T("samanmerkkiset hylkivät, erimerkkiset vetävät")], "pic": p_coulomb}]},
-        {"label": [T("on laajojen levyjen välissä"), T("homogeeninen: lasketaan")], "boxes": [
+        {"label": [T("on laajojen yhdensuuntaisten levyjen"), T("välissä vakio; siitä saadaan")], "boxes": [
             {"k": "concept", "n": "jännite homogeenisessa sähkökentässä", "f": r"U = Ed",
              "c": [T("vain yhdensuuntaisten levyjen välissä"), r"\text{kenttä osoittaa }{+}\text{ levystä }{-}\text{ levyyn}"], "pic": p_homogeeninen}]},
     ]},
     {"title": ["JÄNNITE"], "f": r"U_{AB} = V_A - V_B", "branches": [
-        {"label": [T("on kahden pisteen välinen"), T("ero suureessa")], "boxes": [
+        {"label": [T("kertoo, kuinka paljon kahden"), T("pisteen välillä muuttuu")], "boxes": [
             {"k": "concept", "n": "sähkökentän potentiaali", "f": r"V = \frac{E_\text{p}}{Q}",
              "c": [T("nollakohta valitaan; kenttä osoittaa"), T("suuremmasta potentiaalista pienempään")],
              "pic": p_potentiaali, "frame": (120, 68)}]},
         {"label": [T("kertoo varausta kohti,"), T("kuinka suuri on")], "boxes": [
             {"k": "concept", "n": "sähkökentän tekemä työ", "f": r"W = QU_{AB}",
-             "c": [r"\text{työ ei riipu reitistä }A\text{:sta }B\text{:hen}", T("vapaa varaus saa työn liike-energiaksi")], "pic": p_tyo}]},
+             "c": [r"\text{työ ei riipu reitistä }A\text{:sta }B\text{:hen}", T("vapaa varaus: liike-energia kasvaa työn verran")], "pic": p_tyo}]},
     ]},
     {"title": ["KONDENSAATTORI"], "f": r"Q = CU", "branches": [
-        {"label": [T("varastoi varausta sitä"), T("enemmän, mitä suurempi on")], "boxes": [
+        {"label": [T("varastoi samalla jännitteellä sitä"), T("enemmän varausta, mitä suurempi on")], "boxes": [
             {"k": "concept", "n": "levykondensaattorin kapasitanssi", "f": r"C = \varepsilon_0\varepsilon_\text{r}\,\frac{A}{d}",
              "c": [r"A = \text{levyjen kohdakkain oleva pinta-ala}", r"d\text{ on pieni levyn kokoon verrattuna}"], "pic": p_kapasitanssi}]},
         {"label": [T("varastoi kenttäänsä energiaa:"), T("kuvaajan pinta-alasta saadaan")], "boxes": [
             {"k": "concept", "n": "kondensaattorin energia", "f": [r"W = \frac{1}{2}QU", r"W = \frac{1}{2}CU^2"],
-             "c": [r"(Q, U)\text{-kuvaajan alle jää kolmio:}", r"\text{ala on puolet tulosta }QU\text{, siksi kerroin }\tfrac12"],
+             "c": [r"(Q, U)\text{-kuvaajan alle jää kolmio:}", r"\text{ala on puolet tulosta }QU\text{, siksi kerroin }1/2"],
              "see": "fy9-mittaaminen", "pic": p_energia}]},
         {"label": [T("kestää jännitettä, kunnes"), T("saavutetaan")], "boxes": [
             {"k": "concept", "n": "läpilyöntijännite", "f": r"U_\text{max} = E_\text{max}d",

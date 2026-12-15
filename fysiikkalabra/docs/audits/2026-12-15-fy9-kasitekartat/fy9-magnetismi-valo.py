@@ -53,7 +53,7 @@ def p_johtimen_b(f):                 # the field lines round a straight wire who
 
 
 def p_kaamin_b(f):                   # a long coil: the current runs down the front of every turn, the field inside points right
-    x0, turns, p, R, e, cy = 21, 5, 10, 10, 3.2, 28    # five turns with a wide pitch: the picture is read at phone size
+    x0, turns, p, R, e, cy = 21, 5, 10, 11, 3.2, 28    # five turns with a wide pitch: the picture is read at phone size
     def half(i, a0, a1, k=24):       # the turn i from the angle a0 to a1 (0 = the top, pi = the bottom, front half first)
         return [(x0 + p * (i + a / (2 * math.pi)) + e * math.sin(a), cy - R * math.cos(a))
                 for a in (a0 + (a1 - a0) * j / k for j in range(k + 1))]
@@ -63,11 +63,11 @@ def p_kaamin_b(f):                   # a long coil: the current runs down the fr
     xe = x0 + p * turns
     f.line(x0, cy - R, x0, 5, COPPER, 2.3, cap="round"); f.line(xe, cy - R, xe, 5, COPPER, 2.3, cap="round")      # the free ends
     for i in (1, 3):                 # the current on the near side of two turns: downwards, along the wire
-        (xa, ya), (xb, yb) = half(i, 0.78 * math.pi, 0.84 * math.pi, 1)
-        head(f, xb, yb, math.degrees(math.atan2(ya - yb, xb - xa)), INK, 1.8, 7)
+        (xa, ya), (xb, yb) = half(i, 0.80 * math.pi, 0.86 * math.pi, 1)
+        head(f, xb, yb, math.degrees(math.atan2(ya - yb, xb - xa)), INK, 1.8, 6.5)      # under the axis, clear of it
     head(f, x0, 14, 270, INK, 1.7, 6); head(f, xe, 7.5, 90, INK, 1.7, 6)                      # in at the left end, out at the right
     t(f, 13, 9, "I"); t(f, 46, 9, "N")
-    dim_h(f, x0, xe, 44, r"\ell", 6.5)
+    dim_h(f, x0, xe, 44.5, r"\ell", 6.3)
 
 
 def p_voima_hiukkaseen(f):           # a positive particle moving to the right in a field into the page: the force is up
@@ -115,8 +115,8 @@ def p_generaattori(f):               # the generator from the side: the field is
     angle_arc(f, cx, cy, 13, 0, th); t(f, 65.5, 22, r"\theta")
     f.circle(cx, cy, 2.2, WHITE, INK, 1.4)             # the axis of rotation
     turn(f, cx, cy, 21, 152, 212, VELOCITY, 1.6); t(f, 19, 40, "f", VELOCITY)
-    sx, sy = cx - 10 * ux, cy - 10 * uy                # a point on the coil: N turns, the area A
-    f.line(62, 43.2, sx, sy, INK, 0.9); f.circle(sx, sy, 1.3, INK); t(f, 63.5, 45.5, "N, A", INK, "start")
+    sx, sy = cx - 8 * ux, cy - 8 * uy                  # a point on the coil: N turns, the area A
+    f.line(60, 42.5, sx, sy, INK, 0.9); f.circle(sx, sy, 1.3, INK); t(f, 61.5, 45.5, "N, A", INK, "start", 12)
 
 
 def p_tehollinen(f):                 # one period of a sinusoidal voltage: the effective value is u_0 / sqrt(2) above zero
@@ -226,7 +226,7 @@ MAINS = [
              "c": [r"B_\perp = B\sin\alpha\text{ (}\alpha\text{: johdin tai }\overline{v}\text{ ja kenttä)}", r"\ell = \text{johtimen pituus kentässä}"],
              "pic": p_voima_johtimeen},
             {"k": "concept", "n": "hiukkaseen kohdistuva magneettinen voima", "f": r"F_\text{M} = |Q|vB_\perp",
-             "c": [r"\text{voima }\perp\overline{v}\text{ ja }\perp\overline{B}\text{: oikean käden sääntö}", r"\text{negatiivinen }Q\text{: voiman suunta vastakkainen}"],
+             "c": [r"\text{voima }{\perp}\,\overline{v}\text{ ja }{\perp}\,\overline{B}\text{: oikean käden sääntö}", r"\text{negatiivinen }Q\text{: voiman suunta vastakkainen}"],
              "pic": p_voima_hiukkaseen},
             {"k": "concept", "n": "ympyräradan säde", "f": r"r = \frac{mv}{|Q|B}", "arrow": True,
              "c": [r"\text{kun }\overline{v} \perp \overline{B}\text{: voima kääntää suuntaa,}", T("vauhti ei muutu (normaalikiihtyvyys)")],
