@@ -423,8 +423,6 @@ A constant term of zero tells that the zero point is right, and the slope $1.02$
 
 Repetition reduces the effect of random error in the mean, because readings that are too large and too small partly cancel each other. A systematic error, however, is the same in every weighing, so the mean is just as wrong as a single reading. The error is corrected by dividing the readings by the slope $1.02$ or by calibrating the scale with a weight.
 
-The axes are named with units: $m_\text{weight}\ (\text{g})$ on the horizontal axis and the mean of the readings $(\text{g})$ on the vertical axis. The slope has no unit because it is the ratio of two masses.
-
 ### Yleisiä virheitä
 - All the deviations are taken as random because they are small; they are, however, all in the same direction.
 - The error is taken as a constant $2\,\text{g}$, and the correction subtracts $2\,\text{g}$ from the reading; the error is relative.
@@ -527,8 +525,6 @@ The result is $v = (0.477 \pm 0.014)\,\text{m/s}$, when the uncertainty keeps tw
 **Model answer:** *Checking the scale.* If the measuring tape is closer to the camera than the car, or the camera films at an angle, a metre in the video is not a metre on the car's path. Then all the positions and the speed are wrong in the same proportion, and the error does not show in the spread of the points. The measuring tape is placed on the car's path, the camera perpendicular to the motion and far enough away, and the scale is checked by measuring some other known length from the video.
 
 *More and longer data.* When the car is filmed over a longer distance and the position is marked, for example, every $0.1\,\text{s}$, the slope is determined from more points and over a longer interval. Then the marking error of one point matters less, and the difference between the steepest and the shallowest line gets smaller. Repeated runs also tell whether the speed of the car varies from run to run.
-
-The effect of an improvement can be estimated as an order of magnitude: a distance twice as long roughly doubles the displacement used for the slope, so the relative effect of the same position reading error on the slope is halved.
 
 ### Hyväksytään myös
 - In part b, a calculator or spreadsheet fit of a straight line without the point $1.5\,\text{s}$: $v = 0.477\,\text{m/s}$ and constant term $0.358\,\text{m}$. Speeds $0.46$–$0.50\,\text{m/s}$ are accepted.
@@ -728,8 +724,6 @@ k &= 0.49\,\text{N} : 0.017\,\text{m} \\
 &= 28.8\,\text{N/m}
 \end{aligned}
 $$, and it fits within the calculated range $28.8\ldots 31.3\,\text{N/m}$. A spring that stretches $10\,\text{cm}$ under a force of three newtons (a mass of about $0.3\,\text{kg}$) is an ordinary laboratory spring.
-
-Reasonableness: a spring constant of $30\,\text{N/m}$ is reasonable, because a mass of $0.10\,\text{kg}$ ($0.98\,\text{N}$) would stretch the spring by about $3.3\,\text{cm}$.
 
 ### b)
 **Given:** the graph and lines of part a; the intercept of the fitted line on the $F_\text{v}$ axis is $-0.002\,\text{N}$; the limiting lines cross the $x$ axis at $-0.20\,\text{cm}$ and $+0.27\,\text{cm}$
@@ -932,8 +926,6 @@ $$ that is, about $2.7\,\%$ longer than assumed. The frame rate would then be lo
 
 The horizontal axis is $L\ (\text{m})$ and the vertical axis $T^2\ (\text{s}^2)$, with evenly spaced scales. The points $(L,\ T^2)$ are marked as separate points and one line is fitted between them. If $(L,\ T)$ were drawn, the points would form a curve from which a slope could not be read. The constant term of the line is about $-0.003\,\text{s}^2$, almost zero, as the model predicts. The line is still not forced through the origin.
 
-The units of the columns are $\text{m}$ and $\text{s}^2$. $T^2$ is given to two decimals because $t_{10}$ was measured to $0.1\,\text{s}$.
-
 ### b)
 **Given:** the $(L,\ T^2)$ line of part a
 **Find:** the acceleration of free fall $g$ in $\text{m/s}^2$
@@ -953,8 +945,6 @@ The units of the columns are $\text{m}$ and $\text{s}^2$. $T^2$ is given to two 
 so $T = \sqrt{6.06\,\text{s}^2} \approx 2.5\,\text{s}$.
 
 The estimate is an extrapolation: $1.50\,\text{m}$ is $\tfrac{1.50}{0.80} \approx 1.9$ times the greatest measured length, so the result is a prediction of the model. It is fairly reliable, because the extrapolation is less than double and the points lie well on a line. The model holds only for small amplitudes, below about $10^\circ$, with a light string and a small bob. At a large amplitude the period is longer than the model gives, so the slope grows and $g$ comes out too small.
-
-Reasonableness: from theory $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1.50/9.81}\,\text{s} \approx 2.46\,\text{s}$, so the estimate $2.5\,\text{s}$ fits.
 
 ### Yleisiä virheitä
 - In part a an $(L,\ T)$ graph is drawn and a line is fitted to it, or the length is not converted to metres.
@@ -978,8 +968,6 @@ Reasonableness: from theory $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1.50/9.81}\,\text{s}
 **Answer:** $a \approx -2.99\,\text{m/s}^2$, three significant figures like the speeds. The minus sign tells that the acceleration is opposite to the velocity, that is the car slows down.
 **Reasonableness:** A deceleration of about $3\,\text{m/s}^2$ is moderate braking, clearly below $g$ (emergency braking is $7$–$9\,\text{m/s}^2$). The rows $t = 3\,\text{s}$ and $t = 5\,\text{s}$ give $a = \dfrac{(21.5 - 43.0)/3.6\,\text{m/s}}{2\,\text{s}} = -2.99\,\text{m/s}^2$, the same value.
 
-The rows $t = 3\ldots 6\,\text{s}$ lie on the same line: the speed decreases by about $2.9$–$3.1\,\text{m/s}$ every second, so a line of constant deceleration is justified.
-
 ### b)
 **Given:** the speeds of part a in $\text{m/s}$: $15.0$ at $0$–$2\,\text{s}$, then a steady decrease to zero at $7\,\text{s}$; $a = -3.0\,\text{m/s}^2$
 **Find:** the distance $s$ travelled from $t = 0$ until the car stops
@@ -990,8 +978,6 @@ The rows $t = 3\ldots 6\,\text{s}$ lie on the same line: the speed decreases by 
 **Answer:** $s \approx 67.5\,\text{m}$. Two significant figures ($68\,\text{m}$) are also justified, because the times $2.0\,\text{s}$ and $5.0\,\text{s}$ are given to two figures; both are accepted.
 **Reasonableness:** The braking distance $\dfrac{v_0^2}{2|a|} = \dfrac{(15.0\,\text{m/s})^2}{2 \cdot 3.0\,\text{m/s}^2} = 37.5\,\text{m}$ agrees with the area of the triangle. The mean speed is $\tfrac{67.5\,\text{m}}{7\,\text{s}} = 9.6\,\text{m/s}$, below the initial speed $15\,\text{m/s}$, as it should be.
 
-Assumption: the speed changes steadily between the rows, the deceleration is constant and the graph is straight, so the area is a rectangle and a triangle.
-
 ### c)
 **Find:** why only some of the rows belong to the line of the braking, and what extending it to $8\,\text{s}$ would give
 **Principle:** A fit holds only over the interval in which its assumption is true. The model of the braking is a steady deceleration, and it describes the car only while it moves and brakes.
@@ -1000,8 +986,6 @@ Assumption: the speed changes steadily between the rows, the deceleration is con
 The line of the braking reaches zero at $t \approx 7.0\,\text{s}$. Extended to $8\,\text{s}$ it would give the speed $$\begin{aligned} &15.0\,\text{m/s} \\ &\quad - 2.99\,\text{m/s}^2 \cdot 6\,\text{s} \\ &\approx -2.9\,\text{m/s}, \end{aligned}$$
 
 that is the car would reverse. This is an extrapolation of the model outside its range of validity: a brake stops the car but does not turn it back.
-
-The log gives the speed only once a second: the car has stopped by $7\,\text{s}$ at the latest, and the line gives a better estimate, $7.0\,\text{s}$.
 
 ### Yleisiä virheitä
 - In part a the speeds are not converted to $\text{m/s}$ before dividing, so the acceleration comes out in $\text{km/h}$ per second, or the sign of the acceleration is forgotten.

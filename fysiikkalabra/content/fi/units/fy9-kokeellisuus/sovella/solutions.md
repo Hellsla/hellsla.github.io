@@ -13,16 +13,12 @@ Jos kulma kasvaa niin suureksi, ettei mittaus onnistu, käytän vetomenetelmää
 
 *Toistot.* Mittaan kummallakin kengällä viisi kertaa vuorotellen, jotta mahdollinen pinnan muuttuminen vaikuttaa molempiin yhtä paljon. Kirjaan jokaisen lukeman taulukkoon.
 
-Valitsee välineen, jonka resoluutio riittää eron havaitsemiseen, ja mainitsee sen: jousivaa'an asteikkoväli $0{,}2\,\text{N}$ ja keittiövaa'an resoluutio $1\,\text{g}$.
-
 ### b)
 **Kysytty:** miten lepokitkakerroin lasketaan mittauksista ja miten kenkien ero osoitetaan
 **Periaate:** Rajakulmassa lepokitka on suurimmillaan ja yhtä suuri kuin painon rinteen suuntainen komponentti: $\mu_0\, mg\cos\alpha_0 = mg\sin\alpha_0$. Vetomenetelmässä vaakasuoralla laudalla $F = \mu_0 mg$. Toistojen vaihtelu kertoo, kuinka suuri ero voi syntyä pelkästä sattumasta.
 **Mallivastaus:** Kallistusmenetelmässä massa supistuu, ja jokaisesta mittauksesta saadaan $\mu_0 = \tan\alpha_0$. Vetomenetelmässä $\mu_0 = \tfrac{F}{mg}$, missä $F$ on jousivaa'an suurin lukema ja $m$ kengän ja punnuksen massa. Lasken kummallekin kengälle viiden tuloksen keskiarvon ja virhearvion vaihteluvälin puolikkaana, esimerkiksi $\mu_0 = 0{,}62 \pm 0{,}03$.
 
 Ero on todennäköisesti todellinen, jos kenkien välit $\bar{\mu}_0 \pm \Delta\mu_0$ eivät mene päällekkäin. Jos välit menevät päällekkäin, ero ei ole mittausten vaihtelua suurempi eikä sitä voi osoittaa näillä mittauksilla. Se ei silti todista, että kengät pitävät yhtä hyvin.
-
-Esimerkki: kulma $\alpha_0 = 25^\circ$ antaa $\mu_0 = \tan 25^\circ \approx 0{,}47$; lepokitkakerroin on suhdeluku ilman yksikköä.
 
 ### c)
 **Kysytty:** kaksi merkittävää virhelähdettä ja keinot pienentää niiden vaikutusta
@@ -32,8 +28,6 @@ Esimerkki: kulma $\alpha_0 = 25^\circ$ antaa $\mu_0 = \tan 25^\circ \approx 0{,}
 *Pinnan muuttuminen.* Pöly, hiekka tai kosteus laudalla tai pohjassa muuttaa kitkaa, ja pohjan kuluminen mittausten aikana voi muuttaa sitä vähitellen. Keino: pyyhin laudan ja pohjat ennen jokaista mittausta ja mittaan kengillä vuorotellen, jotta muutos vaikuttaa kumpaankin samalla tavalla.
 
 Myös jousivaa'an nollakohta tarkistetaan ennen mittausta vaa'an omassa mittausasennossa.
-
-Arvioi virhelähteen suuruuden: jousivaa'an lukemavirhe $0{,}1\,\text{N}$ on $1\,\%$ voimasta $10\,\text{N}$ mutta $5\,\%$ voimasta $2\,\text{N}$, joten suurempi voima pienentää suhteellista virhettä.
 
 ### Yleisiä virheitä
 - Pidon mitaksi valitaan pelkkä vetovoima, vaikka kengät painavat eri paljon. Painavampi kenkä vaatii suuremman voiman, vaikka sen pohja ei pitäisi paremmin.
@@ -77,8 +71,6 @@ Käytän kuvaajan alkuosaa, koska kun öljy lämpenee ympäristöä lämpimämm�
 **Sijoitus:** $t = \dfrac{2000\,\text{J/(kg}\cdot\text{K)} \cdot 0{,}200\,\text{kg} \cdot 20\,\text{K}}{50\,\text{W}} = \dfrac{8000\,\text{J}}{50\,\text{J/s}} = 160\,\text{s}$
 **Vastaus:** $t \approx 160\,\text{s}$ eli noin $2{,}7\,\text{min}$. Kaksi merkitsevää numeroa kuten ominaislämpökapasiteetissa $2{,}0\,\text{kJ/(kg}\cdot\text{K)}$ ja tehossa $50\,\text{W}$.
 **Järkevyys:** Saman massan vesi vaatisi noin kaksinkertaisen ajan, koska veden ominaislämpökapasiteetti $4190\,\text{J/(kg}\cdot\text{K)}$ on noin kaksinkertainen. Muutaman minuutin mittaus $30\,\text{s}$:n välein antaa kuusi pistettä, mikä riittää suoran sovittamiseen.
-
-Tulos on järkevä: teho $50\,\text{W}$ antaa ajassa $160\,\text{s}$ energian $8{,}0\,\text{kJ}$, ja $0{,}200\,\text{kg} \cdot 2{,}0\,\text{kJ/(kg}\cdot\text{K)} \cdot 20\,\text{K} = 8{,}0\,\text{kJ}$.
 
 ### d)
 **Kysytty:** tuleeko ominaislämpökapasiteetista lämpöhäviöiden vuoksi liian suuri vai liian pieni, ja miten vaikutusta pienennetään
@@ -124,16 +116,12 @@ Vaihtoehtoinen tapa on aloittaa muutama aste huoneenlämpöä alempaa ja sovitta
 **Vastaus:** $g = (9{,}7 \pm 0{,}9)\,\text{m/s}^2$. Virhearvio pyöristetään yhteen merkitsevään numeroon ja tulos samaan desimaaliin.
 **Järkevyys:** Taulukkoarvo $9{,}81\,\text{m/s}^2$ on välin $8{,}8\text{–}10{,}6\,\text{m/s}^2$ sisällä. Suhteellinen epävarmuus on noin $9\,\%$, mikä sopii siihen, että ajan vaihtelu $\pm 0{,}035\,\text{s}$ on noin $4{,}5\,\%$ ajasta ja toinen potenssi kaksinkertaistaa sen.
 
-Tulos $9{,}7\,\text{m/s}^2$ on epävarmuuden $0{,}9\,\text{m/s}^2$ sisällä arvosta $9{,}81\,\text{m/s}^2$, joten mittaus on sopusoinnussa tunnetun arvon kanssa.
-
 ### c)
 **Kysytty:** parannettu menetelmä ja se, miten tulos lasketaan
 **Periaate:** Suurin virhelähde on käsin ajoitus. Se poistuu, kun ajan mittaa laite. Useampi korkeus ja kuvaaja tekevät tuloksesta riippumattoman yksittäisestä mittauksesta.
 **Mallivastaus:** Kuvaan pudotuksen puhelimella pystysuoran mittanauhan edestä, kamera pallon puolivälin korkeudella, jotta perspektiivi ei vääristä lukemia. Videolta luen pallon paikan kuva kerrallaan; kuvanopeudella $60\,\text{kuvaa/s}$ kuvien väli on noin $0{,}017\,\text{s}$, mikä on paljon vähemmän kuin reaktioaika. Vaihtoehtoisesti käytän kahta valoporttia.
 
 Pudotan pallon esimerkiksi viideltä korkeudelta $0{,}5\text{–}3{,}0\,\text{m}$ ja jokaiselta kolme kertaa. Piirrän $(t^2, h)$-kuvaajan: mallin $h = \tfrac{1}{2}gt^2$ mukaan se on origon kautta kulkeva suora, jonka kulmakerroin on $\tfrac{g}{2}$, joten $g$ on kaksi kertaa kulmakerroin. Videolta voi myös laskea nopeuden ja piirtää $(t, v)$-kuvaajan, jonka kulmakerroin on $g$. Tennispallon sijasta kannattaa käyttää pientä raskasta palloa, jolloin ilmanvastus on pienempi.
-
-Perustelee parannuksen epävarmuudella: videon kuvaväli, esimerkiksi $\tfrac{1}{30}\,\text{s}$, on selvästi pienempi kuin käsin ajoituksen reaktioaika noin $0{,}1\,\text{s}$.
 
 ### Yleisiä virheitä
 - Puutteiksi luetellaan vain ”mittausvirheet” tai ”inhimilliset virheet” kertomatta, mikä virhe on kyseessä ja miten se vaikuttaa tulokseen.
@@ -264,8 +252,6 @@ $$, ja mitattu $T$ on $1{,}000\,\text{m}$:n kohdalla $2{,}03\,\text{s}$, mikä s
 **Vastaus:** $\rho \approx 2{,}7 \cdot 10^{3}\,\text{kg/m}^3$ (laskettu $2677\,\text{kg/m}^3$). Kaksi merkitsevää numeroa, koska tilavuus $70\,\text{cm}^3$ on lukemien erotus ja kahden numeron luku. Kun epävarmuus lasketaan (b-kohta), tulos kirjoitetaan epävarmuuden desimaaliin: $(2680 \pm 80)\,\text{kg/m}^3$.
 **Järkevyys:** Tiheys on noin $2{,}7$-kertainen veden tiheyteen nähden, mikä on tavallisille kivilajeille tyypillistä: kivi uppoaa, ja kämmenen kokoinen kivi painaa satoja grammoja.
 
-Tiheys $2{,}7\,\text{g/cm}^3$ on suurempi kuin veden $1{,}0\,\text{g/cm}^3$, mikä sopii siihen, että kivi uppoaa, ja se on kiven tyypillinen arvo.
-
 ### b)
 **Annettu:** $m = (187{,}4 \pm 0{,}1)\,\text{g}$; lukemat $120\,\text{m}\textsf{l}$ ja $190\,\text{m}\textsf{l}$, kummankin epävarmuus puolet asteikkovälistä $2\,\text{m}\textsf{l}$ eli $1\,\text{m}\textsf{l}$
 **Kysytty:** tiheyden epävarmuus $\Delta\rho$ yksikössä $\text{kg/m}^3$
@@ -276,16 +262,12 @@ Tiheys $2{,}7\,\text{g/cm}^3$ on suurempi kuin veden $1{,}0\,\text{g/cm}^3$, mik
 **Vastaus:** $\Delta\rho \approx 80\,\text{kg/m}^3$, yksi merkitsevä numero, joten $\rho = (2680 \pm 80)\,\text{kg/m}^3$.
 **Järkevyys:** Suhteellinen epävarmuus $80 : 2680 \approx 3\,\%$ on lähes sama kuin tilavuuden suhteellinen epävarmuus $2 : 70 \approx 2{,}9\,\%$, koska massan epävarmuus on hyvin pieni.
 
-Suhteellinen epävarmuus on $\tfrac{80}{2680} \approx 3\,\%$.
-
 ### c)
 **Kysytty:** voiko kiven tunnistaa graniitiksi tai basaltiksi tiheyden perusteella
 **Periaate:** Tulosta verrataan taulukon alueisiin epävarmuus huomioon ottaen. Jos epävarmuusväli osuu vain yhden kivilajin alueelle, tulos tukee sitä.
 **Mallivastaus:** Kiven tiheys on todennäköisesti välillä $2600\text{–}2760\,\text{kg/m}^3$. Väli on kokonaan graniitin tyypillisellä alueella $2600\text{–}2800\,\text{kg/m}^3$, ja basaltin alaraja $2800\,\text{kg/m}^3$ on välin ulkopuolella. Tulos tukee siis graniittia, ja basaltti on epätodennäköinen.
 
 Tiheys yksin ei kuitenkaan todista kivilajia: taulukon arvot ovat tyypillisiä, eivät ehdottomia rajoja, ja monella muullakin kivilajilla on tiheys $2{,}6\text{–}2{,}8\,\text{g/cm}^3$. Varmuuden saa vasta, kun tiheyttä verrataan esimerkiksi kiven väriin, rakeisiin ja kovuuteen.
-
-Suhteellinen epävarmuus $\tfrac{80}{2680} \approx 3\,\%$: alueita voi erottaa vain, jos ne ovat yli $3\,\%$:n päässä toisistaan.
 
 ### d)
 **Kysytty:** kumpi mittaus rajoittaa tarkkuutta enemmän ja miten tulosta tarkennetaan
@@ -498,8 +480,6 @@ Toinen heikkous on, että jokaisella tukivoimalla on vain yksi mittaus ja asteik
 \end{aligned}
 $$ Parannus: jokainen mittaus toistetaan kolme kertaa ja lasketaan keskiarvo, mittauspisteitä lisätään ja suuria tukivoimia käytetään enemmän, jolloin suhteellinen virhe pienenee.
 
-Pisteiden vaihtelu noin $0{,}1\,\text{N}$ on jousivaa'an asteikkovälin suuruinen, joten vaa'an resoluutio rajoittaa tulosta.
-
 ### Yleisiä virheitä
 - a-kohdassa pisteiden hajonta sekoitetaan systemaattiseen virheeseen: satunnainen vaihtelu ei siirrä kaikkia pisteitä samaan suuntaan.
 - b-kohdassa kerroin lasketaan vain yhdestä pisteestä tai kuvaajan kulmakerroin luetaan väärin, esimerkiksi $\Delta N : \Delta F$.
@@ -549,8 +529,6 @@ I &= \dfrac{12\,\text{mT}}{2{,}47\,\text{mT/A}} \\
 $$
 **Vastaus:** Tarvittava virta on noin $4{,}9\,\text{A}$, kaksi merkitsevää numeroa kuten luetuissa arvoissa.
 **Järkevyys:** Virta on $4{,}9 : 2{,}5 \approx 2$ kertaa suurin mitattu virta, joten tulos on ekstrapolointia mittausalueen ulkopuolelle. Mallin $B = \mu_0 n I$ mukaan riippuvuus pysyy suorana, mutta sitä ei ole mitattu tällä alueella. Lisäksi käämin johtimen ja virtalähteen on kestettävä tällainen virta. Tulos on siis arvio, ja se tarkistetaan mittaamalla.
-
-Tarkistus: $4{,}9\,\text{A} \cdot 2{,}47\,\text{mT/A} \approx 12\,\text{mT}$.
 
 ### c)
 **Annettu:** nollalukema $B_0 = 0{,}04\,\text{mT}$ virralla $0\,\text{A}$

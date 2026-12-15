@@ -1,14 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 23c89d583a653137
-
-Delta review of the changed tasks under B 312; the rest not re-judged.
+CONTENT-HASH: 6db158cb3141889a
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- None worth changing.
+(none)
 
 ## Checked
-- All [NEW/CHANGED] criteria texts in fi-easy (s1 a-c, s2 c, s3 b-c, s4 c, s5 a-c, s7 d, s8 b): numbers with units in LaTeX, decimal comma/point per language, fractions, percent and degree signs well-formed.
-- Symbols consistent: mu_0, alpha_0, F, m, g; b = kr with r, k, d; P, t, c, m, Delta T; no symbol used for two quantities. Same meaning and numbers as fi (fi-easy only splits sentences; en matches fi).
+- Round 6 visual delta only: the two re-broken calculation chains, rendered at 360 px in headless Chrome with the page's own KaTeX.
+- Crate weight chain G = mg = 20 kg · 9,81 m/s² = 196 N (#kertaus-teoria): three aligned rows, `=` under `=`, no clipping (display 326/326 px), no page overflow (document scrollWidth 360).
+- s9 solution percentage chain (mj-narrow): four rows aligned at `=` and `≈`, no right shift, 276 px in a 278 px container, no scroll, no KaTeX errors.
+- s9 rubric criterion detail (mj-narrow): three rows aligned, 271 px in a 273 px container, no scroll.
+- The solution and rubric chains sit in collapsed panels, so I made them visible and ran KaTeX on those spans myself.
+- Captures opened: k0.png, u0.png, u1.png (scratchpad).
+
+## Scores
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4
