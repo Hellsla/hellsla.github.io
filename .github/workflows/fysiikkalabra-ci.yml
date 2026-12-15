@@ -19,7 +19,7 @@
 #                           run side by side (two processes of one runner; they were one after the other, 7 + 7 minutes), and the grading page, the site artifact
 #                           (no browser job reads it) and its upload are the job `site`, which runs beside plan from the start
 #   site                    the site artifact: its own build of the head commit, the grading page, the upload (`site-preview` / `site`); qa waits for it
-#   checks-1 to -16, figrow  every check that is not one of the browser checks above, in sixteen jobs and the two shards of test_fig_row.py
+#   checks-1 to -17, figrow  every check that is not one of the browser checks above, in seventeen jobs and the two shards of test_fig_row.py
 #                           (2026-12-03, B 196: checks-2 took 47-65 minutes, 19-28 of them test_fig_row.py in one browser; the lint, the
 #                           submission trial and the unit translation pipeline moved out into checks-4 and -5. Work queue 83.2, 2026-12-13:
 #                           the measured step times of a full main run (checks-1 to -3 and -5 took 54-70 minutes each, 14-22 of them the
@@ -58,7 +58,7 @@
 #          run, so a green qa never stays on a draft. The concurrency group cancels the older run on each change of state.
 #   docs   every changed file is fysiikkalabra/docs/**: Markdown, images or HTML (not docs/painos, lops2019, figures, clipped-formulas, assessment,
 #          coverage), no symlink, and the diff is not empty (CLAUDE.md rule 4, B 330: no page is built from them). `mode`, `plan` and `light` run;
-#          qa passes only when they did and the plan names no page. checks-1 to -16, figrow and the browser jobs are skipped.
+#          qa passes only when they did and the plan names no page. checks-1 to -17, figrow and the browser jobs are skipped.
 #   full   anything else, a push to main, the nightly and a manual run: every check; the browser checks of a push to main only for the pages its commits since
 #          the last passed run changed (work queue 83.3), of the nightly and a manual run for the whole site. Any doubt is full.
 # qa recomputes the mode itself and fails if the mode job claimed a lighter one, and fails when a job that must have run was skipped.
@@ -696,6 +696,19 @@ jobs:
       - name: a course unit's translation through translate_kit, the checks, the reviews and the build (nothing is published)
         run: python scripts/test_unit_i18n.py
 
+  checks-17:   # the presentations of ruukkilab.fi/esitykset in a browser: slides, reveal steps, languages, deep links, phone swipe, print (scripts/test_esitykset.py; no build, about a minute; work queue 87.1)
+    needs: mode
+    if: needs.mode.outputs.mode == 'full'
+    runs-on: ubuntu-latest
+    container: { image: "mcr.microsoft.com/playwright/python:v1.65.0-noble", options: "--ipc=host" }   # Chromium and its system packages preinstalled (see the header)
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"   # the container runs as root; the checkout belongs to the runner's user
+        working-directory: .
+      - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12; the browser is the image's
+      - run: python scripts/test_esitykset.py
+
   figrow:   # test_fig_row.py: one browser, one page after another, 19-28 minutes as a step of checks-2 until 2026-12-03 (B 196); now two jobs (--shard i/2), each page in exactly one
     name: figure units ${{ matrix.shard }} (scripts/test_fig_row.py)
     needs: mode
@@ -811,7 +824,7 @@ jobs:
         if: always()
         with: { name: "report-layout-${{ strategy.job-index }}", path: "ci-report", if-no-files-found: error, retention-days: 14 }
   qa:   # the required check of a pull request, and the run ruukkilabra-deploy.yml waits for on main
-    needs: [mode, light, plan, site, checks-1, checks-2, checks-3, checks-4, checks-5, checks-6, checks-7, checks-8, checks-9, checks-10, checks-11, checks-12, checks-13, checks-14, checks-15, checks-16, figrow, sims, simtext, inquiry, layout]
+    needs: [mode, light, plan, site, checks-1, checks-2, checks-3, checks-4, checks-5, checks-6, checks-7, checks-8, checks-9, checks-10, checks-11, checks-12, checks-13, checks-14, checks-15, checks-16, checks-17, figrow, sims, simtext, inquiry, layout]
     if: always()
     runs-on: ubuntu-latest
     timeout-minutes: 15
