@@ -11,7 +11,7 @@ The practice exam is full length: $6\,\text{h}$, $12$ problems, of which the stu
 
 ### In parts, if six hours are not available
 - **Three $2\,\text{h}$ sessions**: (1) reading and choosing, Part I and one problem of Part II; (2) three problems of Part II; (3) two problems of Part III. The student chooses the problems in the first session and writes the choice down, so that the choice does not change after the problems have been seen.
-- **$75\,\text{min}$ lessons** (five sessions): (1) reading and choosing and Part I; (2) and (3) two problems of Part II at a time; (4) and (5) one problem of Part III at a time. The student writes down the choice in the first session. The model answers are opened only after all the sessions.
+- **$75\,\text{min}$ lessons** (five sessions): (1) reading and choosing and the first eight items of Part I ($25 + 48 = 73\,\text{min}$); (2) and (3) two problems of Part II at a time; (4) and (5) one problem of Part III at a time; in session (4) the last two items of Part I are also done ($55 + 12 = 67\,\text{min}$). The student writes down the choice in the first session. The model answers are opened only after all the sessions.
 - Done at home, the exam is good practice, but then the use of time and the aids are not comparable.
 
 ## Assessment with the marking scheme

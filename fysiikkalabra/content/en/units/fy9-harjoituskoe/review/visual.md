@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 114f11a0f3dbea48
+CONTENT-HASH: a366ee56ba19ade4
+Delta review of the changed text and figure under B 312; the rest not re-judged.
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] fy9-harjoituskoe-s11-graph (en, 1280 px capture exercises-1280-48) — the dashed guide lines run through the tick labels 10 and 30 on both time axes (same as the Finnish original, which passed) — optional: give the tick labels a white background like the B (mT) label.
+- [Minor] none.
 
 ## Checked
-- Scope only: task s11 and its graph, and the counts in unit.md (12 problems, 7 answered, Part II 4 of 8).
-- exercises-1280-48 and -49 (en): s11 b) graph at readable size: axes B (mT) and e (V), labels 19, −19, 0.75, −0.75 and t (ms) all LaTeX; decimal point in English, as it should be; minus signs correct, colours blue and orange distinct, both axes clear, dashed lines connect the two graphs. The unit.md counts match the Finnish original.
-- The aria-label in the packet is in English, plain, and uses the decimal point, and it describes both graphs.
-- The 390 px captures of the exercises were not matched to s11 one by one; the page has the same layout as the Finnish original, so I judged the graph at 1280 px and checked that the solution rows around it do not overflow in -49.
+- shots/fy9-harjoituskoe-stage-sovella-390-2.png and -1280-2.png: plan figure, bullets, Structure area (contact-1 for the rest).
+- Bar is proportional (25+60+140+110+25 = 360 min); dividers and brackets correct; labels legible at 390 px, nothing clipped; bullets match the figure.
+- Plan figure aria-label (unit.md and figures.json) now reads 25/60/140/35 min, matching the figure; grep finds no '15 min' or '160 min' left. Captures predate this aria-only fix, valid for the visual judgement.
+- Rakenne sentence on seven vs eight Part II problems: natural English; minutes carry LaTeX units.
+- Diff of unit.md, figures.json, teacher.md read.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish (English) 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

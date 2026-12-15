@@ -332,7 +332,7 @@ Use the same aids as in the real exam: the computer's calculator program, a spre
 
 Six hours are $360\,\text{min}$. Divide your time roughly according to the points and keep time for checking at the end:
 
-<svg data-fig="plan" viewBox="0 0 600 270" role="img" aria-label="Kaavio mittakaavassa: kuuden tunnin eli 360 minuutin aikasuunnitelma yhtenä palkkina. Lukeminen ja valinta 25 min, Osa I 60 min, Osa II 140 min eli neljä tehtävää noin 35 min kukin, Osa III 110 min eli kaksi tehtävää noin 55 min kukin ja tarkistus 25 min. Palkin yläpuolella ovat tuntimerkit 0–6 h." style="max-width:100%;font-size:26px">
+<svg data-fig="plan" viewBox="0 0 600 270" role="img" aria-label="Scale diagram: the time plan of six hours, or 360 minutes, as a single bar. Reading and choosing 25 min, Part I 60 min, Part II 140 min, that is four problems of about 35 min each, Part III 110 min, that is two problems of about 55 min each, and checking 25 min. Above the bar are hour marks 0–6 h." style="max-width:100%;font-size:26px">
   <line x1="20" y1="60" x2="20" y2="70" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
   <foreignObject x="20" y="24.5" width="49" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:26px;color:#6b7480">$0\,\text{h}$</div></foreignObject>
   <line x1="113.5" y1="60" x2="113.5" y2="70" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>

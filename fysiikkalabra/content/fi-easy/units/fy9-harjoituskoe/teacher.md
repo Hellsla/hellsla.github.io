@@ -11,7 +11,7 @@ Harjoituskoe on täysimittainen: $6\,\text{h}$, $12$ tehtävää, joista opiskel
 
 ### Osissa, jos kuutta tuntia ei saa
 - **Kolme $2\,\text{h}$:n kertaa**: (1) lukeminen ja valinta, Osa I ja yksi Osan II tehtävä; (2) kolme Osan II tehtävää; (3) kaksi Osan III tehtävää. Opiskelija valitsee tehtävänsä ensimmäisellä kerralla ja kirjaa valintansa, jotta valinta ei muutu tehtävien näkemisen jälkeen.
-- **$75\,\text{min}$:n oppitunnit** (viisi kertaa): (1) lukeminen ja valinta sekä Osa I; (2) ja (3) kaksi Osan II tehtävää kerrallaan; (4) ja (5) yksi Osan III tehtävä kerrallaan. Opiskelija kirjaa valintansa ensimmäisellä kerralla. Mallivastaukset avataan vasta kaikkien kertojen jälkeen.
+- **$75\,\text{min}$:n oppitunnit** (viisi kertaa): (1) lukeminen ja valinta sekä Osan I kahdeksan ensimmäistä kohtaa ($25 + 48 = 73\,\text{min}$); (2) ja (3) kaksi Osan II tehtävää kerrallaan; (4) ja (5) yksi Osan III tehtävä kerrallaan; kerralla (4) tehdään lisäksi Osan I kaksi viimeistä kohtaa ($55 + 12 = 67\,\text{min}$). Opiskelija kirjaa valintansa ensimmäisellä kerralla. Mallivastaukset avataan vasta kaikkien kertojen jälkeen.
 - Kotona tehtynä koe on hyvä harjoitus, mutta ajankäyttö ja apuvälineet eivät ole silloin vertailukelpoisia.
 
 ## Arviointi pisteytysohjeella
