@@ -1,102 +1,137 @@
-"""Concept map of the unit fy9-ympyraliike, Tasapaino, ympyräliike ja gravitaatio (draft, work queue 95.0).
-`python3 render.py fy9-ympyraliike` draws and checks it."""
+"""Concept map of the unit fy9-ympyraliike, Tasapaino, ympyräliike ja gravitaatio (work queue 95.0; rewritten after
+the teacher's corrections of 2026-12-15, lists 9 and 09.01-09.09). `python3 render.py fy9-ympyraliike` draws and checks it."""
 from kasitekartta import *
+from yhteiset_mekaniikka import *
+
+ARIA = ("Käsitekartta: tasapaino, voiman momentti ja kaksi tasapainoehtoa; ympyräliikkeen ratanopeus, normaalikiihtyvyys ja "
+        "Newtonin 2. laki säteen suunnassa; gravitaatiolaki, gravitaatiokentän voimakkuus sekä satelliitin liikeyhtälö ja ratanopeus.")
 
 
-def ring(f, cx, cy, r):
-    f.path(f"M{cx + r},{cy} A{r},{r} 0 0 1 {cx - r},{cy} A{r},{r} 0 0 1 {cx + r},{cy}", "none", MUTED, 1.5, 'stroke-dasharray="3 3"')
+def orbit(f, cx, cy, r): f.circle(cx, cy, r, "none", MUTED, 1.4)
 
 
-def arc(f, cx, cy, r, a0, a1):
-    """A dashed piece of a circle from angle a0 to a1 (degrees, anticlockwise, y up on screen)."""
-    p = lambda a: (cx + r * math.cos(math.radians(a)), cy - r * math.sin(math.radians(a)))
-    (x0, y0), (x1, y1) = p(a0), p(a1)
-    f.path(f"M{x0:.1f},{y0:.1f} A{r},{r} 0 0 {1 if a1 < a0 else 0} {x1:.1f},{y1:.1f}", "none", MUTED, 1.5, 'stroke-dasharray="3 3"')
+def radius(f, cx, cy, r, deg, tex="r", dx=0, dy=0, size=13):
+    """A dashed radius from the centre to the path, deg degrees anticlockwise from the direction to the right, and its name."""
+    c, s = math.cos(math.radians(deg)), -math.sin(math.radians(deg))
+    helper(f, cx, cy, cx + r * c, cy + r * s, INK); t(f, cx + r * c / 2 + dx, cy + r * s / 2 + dy, tex, INK, "middle", size)
 
 
-def p_momentti(f):                   # a spanner turns a nut: the force at the end of the arm r
-    wrench(f, 16, 32, 56)
-    force(f, 68, 32, 68, 55); t(f, 79, 48, r"\overline{F}", FORCE)
-    dim_h(f, 16, 68, 18, "r", -7)
+def p_momentti(f):                   # 09.01: a spanner pushed straight down: the arm r is the distance at right angles to the force's line
+    nx, ny, L, deg = 18, 44, 54, -32; a = math.radians(deg)
+    wrench(f, nx, ny, L, deg)
+    fx, fy = nx + (L - 4) * math.cos(a), ny + (L - 4) * math.sin(a)             # where the hand pushes
+    helper(f, fx, fy + 15, fx, ny, INK)                                         # the force's line of action, down to the arm
+    f.line(nx, ny, fx, ny, INK, 1.2)
+    for x in (nx, fx): f.line(x, ny - 3, x, ny + 3, INK, 1.2)
+    right_angle(f, fx, ny, -1, 0, 0, -1, 3.5)
+    force(f, fx, fy, fx, fy + 15); t(f, fx + 10, fy + 8, r"\overline{F}", FORCE); t(f, (nx + fx) / 2 + 4, ny + 7, "r")
 
 
-def p_voimat(f):                     # a crate at rest: the support force from the surface and the weight from the centre
-    floor(f, 40); crate(f, 28, 40, 40, 18)
-    force(f, 42, 40, 42, 15); t(f, 32, 17, r"\overline{N}", FORCE)             # as long as the weight: the forces balance
-    force(f, 54, 31, 54, 56); t(f, 65, 51, r"\overline{G}", FORCE)
+def p_voimat(f):                     # 09.02: a crate at rest: support force and weight on the same vertical line, equally long
+    floor(f, 40); crate(f, 26, on_floor(40), 40, 18); cx, cy = 46, 29.2
+    force(f, cx, cy, cx, cy - 20); t(f, cx - 10, cy - 14, r"\overline{N}", FORCE)
+    force(f, cx, cy, cx, cy + 20); t(f, cx + 10, cy + 19, r"\overline{G}", FORCE)
+    f.circle(cx, cy, 1.4, FORCE)
 
 
-def p_momentit(f):                   # a balanced seesaw: the heavy load near the pivot, the light one far from it
-    floor(f, 50); f.path("M46,28 L54,50 H38 Z", GREY, INK, 1.6, 'stroke-linejoin="round"')
-    f.rect(8, 24, 78, 4, SAND, GRAIN, 1.5, 1)
-    crate(f, 22, 24, 16, 14); crate(f, 72, 24, 9, 8)
-    force(f, 30, 28, 30, 48); t(f, 19, 40, r"\overline{F}_1", FORCE)
-    force(f, 76.5, 28, 76.5, 43); t(f, 66, 40, r"\overline{F}_2", FORCE)      # F1 r1 = F2 r2: 20 * 20 = 15 * 26,5
+def p_momentit(f):                   # 09.03: a level seesaw in balance: the load at r is twice the load at 2r
+    px, r, F1 = 40, 18, 22; yb = 34                                             # the pivot, the shorter arm, the larger force
+    f.line(26, 63, 54, 63, INK, 2, cap="round"); f.path(f"M{px},{yb + 4} L{px + 8},63 H{px - 8} Z", GREY, INK, 1.6, 'stroke-linejoin="round"')
+    f.rect(8, yb, 78, 4, SAND, GRAIN, 1.5, 1)
+    crate(f, px - r - 7, yb - 0.8, 14, 12); crate(f, px + 2 * r - 5, yb - 0.8, 10, 8)
+    for x, y in ((px - r, yb - 13), (px, yb), (px + 2 * r, yb - 9)): helper(f, x, 17, x, y)
+    dim_h(f, px - r, px, 17, "r", -7); dim_h(f, px, px + 2 * r, 17, "2r", -7)
+    force(f, px - r, yb + 4, px - r, yb + 4 + F1); t(f, px - r - 10, yb + 17, r"\overline{F}_1", FORCE)
+    force(f, px + 2 * r, yb + 4, px + 2 * r, yb + 4 + F1 / 2); t(f, px + 2 * r - 9, yb + 13, r"\overline{F}_2", FORCE)      # F1 r = F2 2r
 
 
-def p_ratanopeus(f):                 # a turntable: a point on the rim moves with v, the disc turns with omega
-    f.circle(32, 32, 24, GREY, INK, 1.6); f.circle(32, 32, 1.5, INK, INK, 1)
+def p_ratanopeus(f):                 # 09.04: a turntable turning anticlockwise: a point on the rim moves along the tangent
+    f.circle(32, 32, 24, GREY, INK, 1.6); centre(f, 32, 32)
     f.line(32, 32, 56, 32, INK, 1.5, "3 3"); t(f, 44, 42, "r")
-    f.circle(56, 32, 4, SAND, GRAIN, 1.6); vel(f, 56, 26, 56, 8); t(f, 68, 14, r"\overline{v}", VELOCITY)
+    f.circle(56, 32, 4, SAND, GRAIN, 1.6); vel(f, 56, 28, 56, 8); t(f, 68, 14, r"\overline{v}", VELOCITY)
     f.path("M44,32 A12,12 0 0 0 32,20", "none", VELOCITY, 1.6); vel(f, 37, 20, 32, 20); t(f, 20, 22, r"\omega", VELOCITY)
-def p_normaali(f):                   # a body on a circular path: velocity along the tangent, acceleration towards the centre
-    f.circle(38, 37, 21, "none", MUTED, 1.5); f.circle(38, 37, 1.6, INK)
-    acc(f, 38, 16, 38, 32); t(f, 50, 29, r"\overline{a}_\text{n}", ACCEL)
+
+
+def p_normaali(f):                   # 09.05: velocity along the tangent, normal acceleration towards the centre of the path
+    orbit(f, 38, 37, 21); centre(f, 38, 37)
+    acc(f, 38, 16, 38, 32); t(f, 50, 28, r"\overline{a}_\text{n}", ACCEL)
     ball(f, 38, 16, 5)
-    vel(f, 43, 16, 70, 16); t(f, 60, 7, r"\overline{v}", VELOCITY)
+    vel(f, 43, 16, 70, 16); t(f, 62, 7.5, r"\overline{v}", VELOCITY)
 
 
-def p_newton2(f):                    # a car in a bend seen from above: the net force points to the centre of the bend
-    f.path("M8,54 A36,36 0 0 1 80,54", "none", "#b8bec6", 12); f.path("M8,54 A36,36 0 0 1 80,54", "none", WHITE, 1.2, 'stroke-dasharray="4 4"')
-    f.circle(44, 54, 1.8, INK); f.line(44, 54, 44, 42, MUTED, 1.2, "3 3")
+def p_newton2(f):                    # 09.06: a car in a bend, seen from above: the net force points to the centre of the bend
+    cx, cy, R = 44, 54, 36
+    f.path(f"M{cx - R},{cy} A{R},{R} 0 0 1 {cx + R},{cy}", "none", "#b8bec6", 12); f.path(f"M{cx - R},{cy} A{R},{R} 0 0 1 {cx + R},{cy}", "none", WHITE, 1.2, 'stroke-dasharray="4 4"')
+    centre(f, cx, cy); helper(f, cx, cy, cx, cy - R + 5, INK); t(f, cx - 6, cy - 8, "r", INK, "middle", 12)
     f.rect(35, 13, 18, 10, COLD_LIGHT, INK, 1.6, 3); f.rect(46.5, 14.8, 3.5, 6.4, WHITE, INK, .8, 1); f.rect(37, 14.8, 2.5, 6.4, WHITE, INK, .8, 1)
-    force(f, 44, 23, 44, 41); t(f, 58, 37, r"\Sigma\overline{F}", FORCE)
-    vel(f, 55, 18, 74, 18); t(f, 82, 12, r"\overline{v}", VELOCITY)
+    force(f, cx, 23, cx, 41); t(f, 58, 36, r"\Sigma\overline{F}", FORCE)
+    vel(f, 55, 18, 76, 18); t(f, 84, 12, r"\overline{v}", VELOCITY)
 
 
-def p_gravlaki(f):                   # the Earth and the Moon pull each other with equal forces
-    earth(f, 20, 31, 12); f.circle(74, 31, 6, GREY, MUTED, 1.5)
-    force(f, 32, 31, 46, 31); force(f, 68, 31, 54, 31); t(f, 50, 20, r"F_\text{g}", FORCE)
-    t(f, 20, 10, r"m_1", INK); t(f, 74, 16, r"m_2", INK)
-    dim_h(f, 20, 74, 52, "r", -7)
+def p_gravlaki(f):                   # 09.07: the Earth and the Moon pull each other with equally large forces, r from centre to centre
+    earth(f, 20, 30, 12); f.circle(74, 30, 6, GREY, MUTED, 1.5)
+    force(f, 20, 30, 42, 30); force(f, 74, 30, 52, 30); t(f, 47, 19, r"F_\text{g}", FORCE)
+    t(f, 20, 9, r"m_1", INK); t(f, 74, 15, r"m_2", INK)
+    helper(f, 20, 43, 20, 52); helper(f, 74, 37, 74, 52); dim_h(f, 20, 74, 52, "r", -7)
 
 
-def p_kentta(f):                     # the field of the Earth at the distance r: a body there falls with g
-    earth(f, 20, 31, 12); t(f, 20, 10, "M", INK)
-    ball(f, 76, 31, 4.5); acc(f, 71, 31, 50, 31); t(f, 60, 21, "g", ACCEL)
-    dim_h(f, 20, 76, 52, "r", -7)
+def p_kentta(f):                     # 09.08: the field at a point at the distance r: the acceleration of free fall there, towards the centre
+    earth(f, 20, 30, 12); t(f, 20, 9, "M", INK)
+    acc(f, 76, 30, 52, 30); f.circle(76, 30, 1.8, INK); t(f, 64, 20, r"\overline{g}", ACCEL)
+    helper(f, 20, 43, 20, 52); helper(f, 76, 32.5, 76, 52); dim_h(f, 20, 76, 52, "r", -7)
 
 
-def p_satelliitti(f):                # a satellite in a circular orbit: gravity is its centripetal force
-    f.circle(38, 31, 25, "none", MUTED, 1.4); earth(f, 38, 31, 8)
-    f.line(38, 31, 20.3, 48.7, MUTED, 1.2, "3 3"); t(f, 24, 36, "r", INK, "middle", 12)
-    force(f, 59, 31, 48, 31)
-    satellite(f, 63, 31, .85)
-    vel(f, 63, 27, 63, 7); t(f, 74, 12, r"\overline{v}", VELOCITY)
+def p_satelliitti(f):                # 09.09: a satellite on a circular orbit: gravitation is the only force, towards the centre
+    cx, cy, R = 40, 32, 24
+    orbit(f, cx, cy, R); earth(f, cx, cy, 7); radius(f, cx, cy, R, 222, "r", -5, -3, 12); t(f, cx, cy - 12.5, "M", INK, "middle", 12)
+    satellite(f, cx + R, cy, .6, 45)
+    force(f, cx + R, cy, cx + R - 14, cy); t(f, cx + R - 6, cy + 11.5, r"\overline{F}_\text{g}", FORCE)
+    vel(f, cx + R, cy - 3, cx + R, cy - 23); t(f, cx + R + 9, cy - 17, r"\overline{v}", VELOCITY)
 
+
+def p_radat(f):                      # two orbits round the same body: at the double radius the speed is 1/sqrt(2) of the inner one
+    cx, cy, r1, v1, re = 52, 38, 18, 18, 4; r2 = 2 * r1; v2 = v1 * math.sqrt(r1 / r2)
+    orbit(f, cx, cy, r1); orbit(f, cx, cy, r2); earth(f, cx, cy, re); t(f, cx + 1, cy + 10.5, "M", INK, "middle", 12)
+    helper(f, cx - re, cy, cx - r1, cy, INK); t(f, cx - 10.5, cy - 6, "r_1", INK, "middle", 12)
+    helper(f, cx + re, cy, cx + r2, cy, INK); t(f, cx + 26, cy + 6.5, "r_2", INK, "middle", 12)
+    satellite(f, cx - r1, cy, .5, 45); vel(f, cx - r1, cy + 2, cx - r1, cy + 2 + v1); t(f, cx - r1 - 8.5, cy + 10, r"\overline{v}_1", VELOCITY)   # anticlockwise: downwards on the left
+    satellite(f, cx + r2, cy, .5, 45); vel(f, cx + r2, cy - 2, cx + r2, cy - 2 - v2); t(f, cx + r2 + 10, cy - 9, r"\overline{v}_2", VELOCITY)   # and upwards on the right
+
+
+POIKKEAMAT = {
+    r"\Sigma F_\text{n} = m\frac{v^2}{r}": "opettaja 2026-12-15: ympyräliikkeessä säteen suuntainen voimayhtälö ΣF_n = mv²/r (jaksossa ΣF = ma_n = mv²/r)",
+}
 
 MAINS = [
     {"title": ["TASAPAINO"], "branches": [
-        {"label": [T("kierto riippuu voimasta"), T("ja voiman varresta")], "boxes": [
-            {"k": "concept", "n": "voiman momentti", "f": r"M = Fr", "pic": p_momentti}]},
-        {"label": [T("kappale pysyy"), T("tasapainossa, kun")], "boxes": [
-            {"k": "law", "n": "voimien summa", "f": r"\Sigma\overline{F} = \overline{0}", "pic": p_voimat},
-            {"k": "law", "n": "momenttien summa", "f": r"\Sigma M = 0", "pic": p_momentit}]},
+        {"label": [T("rikkoutuu, jos kappaletta"), T("kiertää kumoutumaton")], "boxes": [
+            {"k": "concept", "n": "voiman momentti", "f": r"M = Fr",
+             "c": [r"r\text{: akselin kohtisuora etäisyys}", T("voiman vaikutussuorasta")], "pic": p_momentti}]},
+        {"label": [T("vallitsee vain, kun"), T("samaan aikaan toteutuu")], "boxes": [
+            {"k": "law", "n": "tasapainoehto voimille", "f": r"\Sigma\overline{F} = \overline{0}", "c": [T("kappale ei lähde etenemään")], "pic": p_voimat},
+            {"k": "law", "n": "tasapainoehto momenteille", "f": r"\Sigma M = 0",
+             "c": [r"\text{kuvassa }F_1 r - F_2\cdot 2r = 0", T("vastapäivään kiertävä on positiivinen")], "pic": p_momentit, "frame": (92, 70)}]},
     ]},
     {"title": ["YMPYRÄLIIKE"], "branches": [
-        {"label": [T("kappaleen vauhti"), T("radalla on")], "boxes": [
-            {"k": "concept", "n": "ratanopeus", "f": r"v = \omega r", "pic": p_ratanopeus}]},
-        {"label": [T("nopeuden suunta muuttuu,"), T("joten kiihtyvyys osoittaa"), T("keskipisteeseen")], "boxes": [
+        {"label": [T("etenee radalla vauhdilla,"), T("joka on")], "boxes": [
+            {"k": "concept", "n": "ratanopeus", "f": [r"v = \omega r", r"v = \frac{2\pi r}{T}"], "c": [r"T\text{: yhden kierroksen aika}"], "pic": p_ratanopeus}]},
+        {"label": [T("kääntää nopeuden suuntaa,"), T("joten kappaleella on")], "boxes": [
             {"k": "concept", "n": "normaalikiihtyvyys", "f": r"a_\text{n} = \frac{v^2}{r} = \omega^2 r", "pic": p_normaali}]},
-        {"label": [T("kokonaisvoima antaa"), T("normaalikiihtyvyyden")], "boxes": [
-            {"k": "law", "n": "Newtonin 2. laki", "f": r"\Sigma F = m\frac{v^2}{r}", "pic": p_newton2}]},
+        {"label": [T("vaatii kokonaisvoiman kohti"), T("keskipistettä; sen kertoo")], "boxes": [
+            {"k": "law", "n": "Newtonin 2. laki säteen suunnassa", "f": r"\Sigma F_\text{n} = m\frac{v^2}{r}",
+             "c": [T("tasainen ympyräliike:"), T("keskipisteeseen päin positiivinen")], "see": "fy9-voimat", "pic": p_newton2}]},
     ]},
     {"title": ["GRAVITAATIO"], "branches": [
-        {"label": [T("vetää kappaleita"), T("toisiaan kohti")], "boxes": [
-            {"k": "law", "n": "Newtonin gravitaatiolaki", "f": r"F_\text{g} = \gamma\frac{m_1 m_2}{r^2}", "pic": p_gravlaki}]},
-        {"label": [T("voimakkuus riippuu"), T("keskuskappaleen massasta")], "boxes": [
-            {"k": "concept", "n": "gravitaatiokentän voimakkuus", "f": r"g = \gamma\frac{M}{r^2}", "pic": p_kentta}]},
-        {"label": [T("pitää satelliitin"), T("ympyräradalla, jolloin")], "boxes": [
-            {"k": "concept", "n": "satelliitin ratanopeus", "f": r"v = \sqrt{\frac{\gamma M}{r}}", "pic": p_satelliitti}]},
+        {"label": [T("vetää kappaleita toisiaan"), T("kohti voimalla, jonka kertoo")], "boxes": [
+            {"k": "law", "n": "Newtonin gravitaatiolaki", "f": r"F_\text{g} = \gamma\frac{m_1 m_2}{r^2}",
+             "c": [r"r\text{: keskipisteiden välinen etäisyys}"], "pic": p_gravlaki}]},
+        {"label": [T("antaa putoavalle kappaleelle"), T("kiihtyvyyden, joka on")], "boxes": [
+            {"k": "concept", "n": "gravitaatiokentän voimakkuus", "f": r"g = \gamma\frac{M}{r^2}",
+             "c": [T("Maan pinnalla putoamiskiihtyvyys")], "pic": p_kentta}]},
+        {"label": [T("on satelliitin ainoa voima;"), T("siitä seuraa")], "boxes": [
+            {"k": "concept", "n": "satelliitin liikeyhtälö", "f": r"\gamma\frac{Mm}{r^2} = m\frac{v^2}{r}",
+             "c": [T("gravitaatiovoima antaa"), T("normaalikiihtyvyyden")], "pic": p_satelliitti},
+            {"k": "concept", "n": "satelliitin ratanopeus", "f": r"v = \sqrt{\frac{\gamma M}{r}}", "arrow": True,
+             "c": [T("kauempana ratanopeus on pienempi;"), r"\text{kiertoaika }T = 2\pi r/v"], "pic": p_radat, "frame": (112, 76)}]},
     ]},
 ]

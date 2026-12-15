@@ -1,76 +1,131 @@
-"""Concept map of the unit fy9-lampo, Lämpö ja olomuodon muutokset (draft, work queue 95.0)."""
+"""Concept map of the unit fy9-lampo, Lämpö ja olomuodon muutokset (draft, work queue 95.0; correction round of
+2026-12-15). `python3 render.py fy9-lampo` draws and checks it."""
 from kasitekartta import *
 from yhteiset_lampo import *
 
-def hot(f, x1, y1, x2, y2): f.arrow(x1, y1, x2, y2, HEAT, 1.5, 6.5)
+ARIA = ("Käsitekartta: sisäenergia muuttuu lämmön ja työn verran ja on eri suure kuin lämpötila, lämpö joko nostaa "
+        "lämpötilaa tai muuttaa olomuotoa ja siirtyy kuumasta kylmään, ja lämpölaajeneminen on verrannollinen lämpötilan muutokseen.")
+
 
 def p_paasaanto(f): first_law(f)
 def p_lampotila(f): two_scales(f)
-def p_cmdt(f):                       # water of mass m warms on a flame: the thermometer rises by dT
-    vessel(f, 20, 40, 36, 22, .72); t(f, 31, 32, "m", INK, "middle", 12)
-    f.line(14, 41.5, 62, 41.5, INK, 1.8, cap="round"); flame(f, 38, 57, 13)
-    thermometer(f, 47, 5, 33, .65, FORCE, 3.6)
-    t(f, 70, 13, r"\Delta T", INK); hot(f, 60, 54, 60, 44); t(f, 72, 50, "Q", HEAT)
 
 
-def _plateau(f, pts, a, b, y, dy):
-    axes(f, "Q", "T"); curve(f, pts, INK, 1.9); f.line(a, y, b, y, HEAT, 4.5, cap="round")
-    for x in (a, b): f.line(x, y, x, y - dy + 3, MUTED, 1.2, "3 3")
-    dim_h(f, a, b, y - dy, "Q", dy=-9)
-def p_sulaminen(f):                  # ice melts in water: heat goes in, the temperature stays at 0 degrees
-    vessel(f, 36, 52, 40, 30, .62)
-    ice(f, 43, 38, 10); ice(f, 57, 36.5, 9)
-    hot(f, 6, 40, 30, 40); t(f, 17, 29, "Q", HEAT)
-    t(f, 56, 11, r"0\,{}^\circ\text{C}", INK, "middle", 12)
+# ---- the heating curve: every corner comes from KAYRA, so the curve, the helper lines and the dimensions agree ----
+KAYRA = [(9, 55), (15, 47), (43, 47), (81, 22), (106, 22), (111, 14.5)]     # solid warms, melts, liquid warms, boils, gas warms
+
+
+def p_kayra(f):                      # (Q, T): rising parts are warming (cm dT), level parts are changes of state (sm, rm)
+    x0, y0 = 9, 60
+    vel(f, x0, y0, 118, y0, INK, 1.4); vel(f, x0, y0, x0, 4, INK, 1.4); t(f, 113.5, y0 - 8.5, "Q", INK, "middle", 12); t(f, x0 + 6, 10, "T", INK, "start", 12)
+    for x, y in KAYRA[1:5]: helper(f, x, y, x, y0 + 8)
+    for i in (1, 3): f.line(KAYRA[i][0], KAYRA[i][1], KAYRA[i + 1][0], KAYRA[i + 1][1], HEAT, 4.2)      # the temperature stays: a change of state
+    curve(f, KAYRA, INK, 1.9)
+    for (xa, _), (xb, _), tex in ((KAYRA[1], KAYRA[2], "sm"), (KAYRA[2], KAYRA[3], r"cm\Delta T"), (KAYRA[3], KAYRA[4], "rm")):
+        f.line(xa, y0 + 6, xb, y0 + 6, INK, 1.2)                # the heat each part takes is its length along the Q axis
+        for xx in (xa, xb): f.line(xx, y0 + 3, xx, y0 + 9, INK, 1.2)
+        t(f, (xa + xb) / 2, y0 + 15, tex, INK, "middle", 12)
+    t(f, (KAYRA[1][0] + KAYRA[2][0]) / 2, KAYRA[1][1] - 8.5, r"\text{sulaa}", INK, "middle", 12)
+    t(f, (KAYRA[3][0] + KAYRA[4][0]) / 2 - 5, KAYRA[3][1] - 8.5, r"\text{kiehuu}", INK, "middle", 12)
+
+
+def pot(f, x, yb, w=36, h=22, frac=.7):
+    """A vessel of water on a stand over a flame; returns the level of the water."""
+    vessel(f, x, yb, w, h, frac); f.line(x - 6, yb + 1.5, x + w + 6, yb + 1.5, INK, 1.8, cap="round")
+    flame(f, x + w / 2 - 5, 57.5, 57.5 - yb - 3.5); return yb - h * frac
+
+
+def p_cmdt(f):                       # water of mass m warms on a flame: the column of the thermometer rises by dT from its old level
+    x, yb = 14, 40; pot(f, x, yb); t(f, x + 10, yb - 7, "m")
+    xt, yt, ybulb, r = x + 26, 3, 32.5, 3.6          # the thermometer: its bulb is in the water, clear of the bottom
+    thermometer(f, xt, yt, ybulb, .82, FORCE, r)
+    lev = lambda fr: ybulb - r - (ybulb - r - yt - 3) * fr       # the level of the column, as thermometer() draws it
+    y_old, y_new, xd = lev(.34), lev(.82), xt + 13
+    f.line(xt - 4.5, y_old, xd + 3, y_old, INK, 1.1, "2.5 2"); f.line(xt + 2.5, y_new, xd + 3, y_new, INK, 1.1)
+    f.line(xd, y_old, xd, y_new, INK, 1.2)
+    for yy in (y_old, y_new): f.line(xd - 3, yy, xd + 3, yy, INK, 1.2)
+    t(f, xd + 6, (y_old + y_new) / 2, r"\Delta T", INK, "start")
+    heat(f, x + 31, 57, x + 31, yb + 4, 4); t(f, x + 43, 50, "Q")
+
+
+def p_sulaminen(f):                  # ice melts in water: heat goes in, the temperature stays at 0 degrees; the ice floats almost under the surface
+    x, yb, w, h, fr = 38, 52, 42, 30, .66; vessel(f, x, yb, w, h, fr); lv = yb - h * fr
+    ice(f, x + 6, lv + 9, 10); ice(f, x + 23, lv + 8.2, 9)           # a tenth of a floating cube is above the water
+    heat(f, 5, 42, x - 2, 42, 5); t(f, 14, 30.5, "Q")
+    t(f, x + w / 2, 11, r"0\,{}^\circ\text{C}")
 
 
 def p_hoyrystys(f):                  # water boils: heat goes in, the temperature stays at 100 degrees
-    vessel(f, 12, 40, 36, 20, .6)
-    for x, y in ((22, 35), (30, 32), (38, 36)): f.circle(x, y, 1.6, WHITE, WATER, 1)
-    f.line(8, 41.5, 52, 41.5, INK, 1.8, cap="round"); flame(f, 30, 57, 13); steam(f, 30, 18, 3, 12)
-    hot(f, 52, 54, 52, 44); t(f, 63, 50, "Q", HEAT)
-    t(f, 70, 22, r"100\,{}^\circ\text{C}", INK, "middle", 12)
+    x, yb = 12, 40; lv = pot(f, x, yb, 36, 20, .62)
+    for bx, by in ((22, 35.5), (30, 32), (38, 36)): f.circle(bx, by, 1.6, WHITE, WATER, 1)
+    steam(f, x + 18, 17.5, 3, 7)
+    heat(f, x + 31, 57, x + 31, yb + 4, 4); t(f, x + 43, 50, "Q")
+    t(f, 71, 26, r"100\,{}^\circ\text{C}")
 
 
-def p_tasapaino(f):                  # a hot piece of metal in cool water in an insulated cup: heat flows until they are as warm
-    f.rect(16, 12, 60, 44, "none", MUTED, 1.4, 5, 'stroke-dasharray="4 3"')
-    vessel(f, 22, 52, 48, 34, .78)
-    f.rect(40, 38, 13, 13, HEAT_LIGHT, HEAT, 1.8, 1.5)
-    hot(f, 54, 44.5, 66, 44.5); hot(f, 39, 44.5, 27, 44.5); t(f, 61, 32, "Q", HEAT, size=12)
+def p_tasapaino(f):                  # a hot piece in cooler water in an insulated vessel: heat still flows from the piece to the water
+    f.rect(13, 7, 66, 50, "none", MUTED, 1.4, 5, 'stroke-dasharray="4 3"')
+    vessel(f, 21, 53, 50, 38, .82)
+    f.rect(39, 36, 14, 14, HEAT_LIGHT, HEAT, 1.8, 1.5)
+    heat(f, 54.5, 43, 66, 43, 3.4); heat(f, 37.5, 43, 26, 43, 3.4); t(f, 61, 31.5, "Q")
 
 
-def p_pituus(f):                     # a rod before and after warming
-    f.rect(8, 10, 52, 8, GREY, INK, 1.6, 2); t(f, 34, 26, "l_0")
-    f.rect(8, 36, 64, 8, HEAT_LIGHT, INK, 1.6, 2); t(f, 34, 51, "l")
-    f.line(60, 12, 60, 46, MUTED, 1.2, "3 3")
-    f.line(60, 50, 72, 50, INK, 1.5); f.line(60, 46, 60, 54, INK, 1.5); f.line(72, 46, 72, 54, INK, 1.5)
-    t(f, 82, 50, r"\Delta l", size=12)
-def p_tilavuus(f):                   # a liquid expands up a narrow tube
-    f.circle(34, 46, 10, "#cfe5f5", INK, 1.9); f.rect(30, 8, 8, 36, WHITE, INK, 1.9, 2)
-    f.rect(31.5, 20, 5, 26, COLD, None, 0); f.circle(34, 46, 8.5, COLD, None, 0)
-    f.line(40, 38, 56, 38, MUTED, 1.2, "3 3"); f.line(40, 20, 56, 20, INK, 1.5)
-    t(f, 60, 38, "V_0", anchor="start"); t(f, 60, 20, "V", anchor="start")
+def p_pituus(f):                     # a rod before and after warming: the left ends are level, dl is the difference of the right ends
+    x0, l0, l = 8, 46, 60
+    f.rect(x0, 7, l0, 8, GREY, INK, 1.6, 2); t(f, x0 + l0 / 2, 22, "l_0")
+    f.rect(x0, 30, l, 8, HEAT_LIGHT, INK, 1.6, 2); t(f, x0 + l0 / 2, 45, "l")
+    helper(f, x0 + l0, 5, x0 + l0, 49); helper(f, x0 + l, 39, x0 + l, 49)
+    f.line(x0 + l0, 46, x0 + l, 46, INK, 1.2)
+    for xx in (x0 + l0, x0 + l): f.line(xx, 43, xx, 49, INK, 1.2)
+    t(f, x0 + l + 4, 46, r"\Delta l", INK, "start")
+
+
+def p_tilavuus(f):                   # an expansion flask: a round bulb and a narrow neck; the level rises along the straight neck
+    xc, yc, R, a = 46, 41, 13, 3.4; yj = yc - math.sqrt(R * R - a * a)       # where the neck meets the bulb
+    y0, y1 = 24, 11                                                            # the level at first and when warm: both on the straight neck
+    body = f"M{xc - a},{yj:.2f} A{R},{R} 0 1 0 {xc + a},{yj:.2f}"
+    f.path(body + f" V{y1} H{xc - a} Z", WATER_LIGHT, None, 0)                  # the liquid
+    f.path(f"M{xc - a},4 V{yj:.2f} A{R},{R} 0 1 0 {xc + a},{yj:.2f} V4", "none", INK, 1.8, 'stroke-linecap="round"')
+    f.line(xc - a, y1, xc + a, y1, WATER, 1.5)
+    helper(f, xc - 20, y0, xc + a, y0, INK); f.line(xc + a, y1, xc + 20, y1, INK, 1.1)      # the first level (dashed) and the level now
+    t(f, xc - 23, y0, "V_0", INK, "end"); t(f, xc + 23, y1, "V", INK, "start")
+
+
+POIKKEAMAT = {
+    r"T = \theta + 273{,}15\,\text{K}": "opettaja 2026-12-15: kelvinlämpötilan merkinnät yhtenäistetään kartan 5 (fy9-kaasut) kanssa; tämän jakson tekstissä kaava on ilman yksikköä, T = θ + 273,15",
+}
 
 MAINS = [
     {"title": ["SISÄENERGIA"], "branches": [
-        {"label": [r"\text{muuttuu, kun lämpöä }Q", T("siirtyy tai tehdään työtä")], "boxes": [
-            {"k": "law", "n": "lämpöopin 1. pääsääntö", "f": r"\Delta U = Q + W", "pic": p_paasaanto}]},
-        {"label": [T("hiukkasten lämpöliikkeen"), T("voimakkuutta kuvaa")], "boxes": [
-            {"k": "concept", "n": "lämpötila", "f": r"T = \theta + 273{,}15", "pic": p_lampotila}]},
+        {"label": [T("muuttuu systeemiin tuodun"), T("lämmön ja työn verran: pätee")], "boxes": [
+            {"k": "law", "n": "lämpöopin 1. pääsääntö", "f": r"\Delta U = Q + W",
+             "c": [r"Q > 0\text{: lämpöä siirtyy systeemiin;}", r"W > 0\text{: systeemiin tehdään työtä}"], "see": "fy9-kaasut", "pic": p_paasaanto}]},
+        {"label": [T("on eri suure kuin hiukkasten"), T("lämpöliikettä kuvaava")], "boxes": [
+            {"k": "concept", "n": "lämpötila", "f": r"T = \theta + 273{,}15\,\text{K}",
+             "c": [r"\theta\text{ on celsiuslämpötilan lukuarvo;}", r"\Delta T\text{ on sama kelvineinä ja asteina}"], "pic": p_lampotila, "frame": SCALES_FRAME}]},
     ]},
-    {"title": ["LÄMPÖMÄÄRÄ"], "branches": [
-        {"label": [T("nostaa lämpötilaa, kun"), T("olomuoto ei muutu")], "boxes": [
-            {"k": "concept", "n": "siirtynyt lämpömäärä", "f": r"Q = cm\Delta T", "pic": p_cmdt}]},
-        {"label": [T("muuttaa olomuotoa, jolloin"), T("lämpötila pysyy vakiona")], "boxes": [
-            {"k": "concept", "n": "sulamislämpö", "f": r"Q = sm", "pic": p_sulaminen},
-            {"k": "concept", "n": "höyrystymislämpö", "f": r"Q = rm", "pic": p_hoyrystys}]},
-        {"label": [T("siirtyy eristetyssä"), T("astiassa, kunnes"), T("lämpötila on sama")], "boxes": [
-            {"k": "law", "n": "lämpötasapaino", "f": r"Q_\text{luovutettu} = Q_\text{vastaanotettu}", "pic": p_tasapaino}]},
+    {"title": ["LÄMPÖ"], "branches": [
+        {"label": [T("nostaa lämpötilaa tai muuttaa"), T("olomuotoa: sen näyttää")], "boxes": [
+            {"k": "concept", "n": "lämmityskäyrä",
+             "c": [T("nouseva osa: aine lämpenee;"), T("vaakasuora osa: olomuoto muuttuu")], "pic": p_kayra, "frame": (120, 84)}]},
+        {"label": [T("on lämpötilan muuttuessa,"), T("kun olomuoto pysyy samana,")], "boxes": [
+            {"k": "concept", "n": "siirtynyt lämpömäärä", "f": r"Q = cm\Delta T",
+             "c": [r"c\text{ riippuu aineesta ja olomuodosta}"], "pic": p_cmdt}]},
+        {"label": [T("on olomuodon muuttuessa,"), T("kun lämpötila pysyy vakiona,")], "boxes": [
+            {"k": "concept", "n": "sulamislämpö", "f": r"Q = sm",
+             "c": [r"\text{puhdas aine vakiopaineessa: }T\text{ ei muutu;}", T("kuvassa vesi normaalipaineessa")], "pic": p_sulaminen},
+            {"k": "concept", "n": "höyrystymislämpö", "f": r"Q = rm",
+             "c": [T("veden kiehuminen normaalipaineessa")], "pic": p_hoyrystys}]},
+        {"label": [T("siirtyy eristetyssä astiassa"), T("kuumasta kylmään: kuljetaan")], "boxes": [
+            {"k": "law", "n": "kohti lämpötasapainoa", "f": r"Q_\text{luovutettu} = Q_\text{vastaanotettu}",
+             "c": [T("lopussa sama lämpötila,"), T("ei nettolämpövirtaa")], "see": "fy9-energia", "pic": p_tasapaino}]},
     ]},
-    {"title": ["LÄMPÖ-", "LAAJENEMINEN"], "branches": [
-        {"label": [T("lämpötilan muuttuessa"), T("kappaleen pituus muuttuu")], "boxes": [
-            {"k": "concept", "n": "pituuden lämpölaajeneminen", "f": r"l = l_0(1 + \alpha\Delta T)", "pic": p_pituus}]},
-        {"label": [T("samalla muuttuu"), T("myös tilavuus")], "boxes": [
-            {"k": "concept", "n": "tilavuuden lämpölaajeneminen", "f": r"V = V_0(1 + \gamma\Delta T)", "pic": p_tilavuus}]},
+    {"title": ["LÄMPÖLAAJENEMINEN"], "branches": [
+        {"label": [T("on verrannollinen lämpötilan"), T("muutokseen: sauvalle pätee")], "boxes": [
+            {"k": "concept", "n": "pituuden lämpölaajeneminen", "f": r"l = l_0(1 + \alpha\Delta T)",
+             "c": [r"\text{kiinteä aine, }\Delta T\text{ enintään noin }100\,\text{K}"], "pic": p_pituus}]},
+        {"label": [T("koskee kaikkia suuntia:"), T("nesteelle ja kappaleelle pätee")], "boxes": [
+            {"k": "concept", "n": "tilavuuden lämpölaajeneminen", "f": r"V = V_0(1 + \gamma\Delta T)",
+             "c": [r"\text{nesteen }\gamma\text{ vain taulukon lämpötilan}", T("lähellä; vesi on poikkeus")], "pic": p_tilavuus}]},
     ]},
 ]

@@ -45,9 +45,9 @@ LAW_FILL = "#e7f1ea"        # a light tint of it: a law or principle
 GREY = "#dee2e6"            # a neutral body: a slope, a table, a block of material
 COND = "#495057"            # the small rows of a box: when the model holds, how the situation is recognised
 PW, PH, PAD = 92, 60, 7                              # the default frame a picture is drawn in, and the padding round it in a box
-TREE = dict(W=1060, MX=10, PS=1.45, name=17, form=20, link=16, cond=14, NAMEW=215)
 NARROW = dict(W=340, X0=22, X1=334, SP=10, PS=1.2, name=17, form=18, link=16, cond=14)     # PS: how much a picture is enlarged
-PRINT_WIDTHS = range(700, 1081, 20)                  # the widths pdf.py tries for an A4 page (the tallest fit wins)
+GRID = dict(NARROW, W=1060, MX=10, SP=24, XB=44, G=30)       # the wide layout: the phone's boxes in columns; SP the spine, XB the first column, G the space between columns
+PRINT_WIDTHS = (712, 1054)                           # the widths pdf.py tries for an A4 page: two or three columns
 WIDTHS, HEIGHTS = {}, {}    # {(tex, size): px}, measured by render.py; an estimate is used until then
 PROBLEMS = []               # what the layout itself finds (render.py prints them with the browser's findings)
 ORDER = ["fy9-mittaaminen", "fy9-kokeellisuus", "fy9-energia", "fy9-lampo", "fy9-kaasut", "fy9-liike", "fy9-voimat",
@@ -97,17 +97,25 @@ def name_tex(b): return b.get("nt") or T(b["n"])              # "nt": the name a
 def see_tex(uid): return rf"\rightarrow\ \text{{{SEE[uid]}}}"
 
 
+def parts(name):
+    """The pieces a name may be broken between: its words, and the halves of a word joined by a hyphen."""
+    return [p for w in name.split(" ") for p in re.split(r"(?<=[a-zåäö]-)(?=[a-zåäö])", w)]
+
+
+def glue(ps): return "".join(p if p.endswith("-") else p + " " for p in ps).strip()
+
+
 def spans(b):
-    """Every run of consecutive words of a box's name, as LaTeX: what a wrapped name can consist of."""
+    """Every run of consecutive pieces of a box's name, as LaTeX: what a wrapped name can consist of."""
     if b.get("nt"): return [b["nt"]]
-    w = b["n"].split(" ")
-    return [T(" ".join(w[i:j])) for i in range(len(w)) for j in range(i + 1, len(w) + 1)]
+    w = parts(b["n"])
+    return [T(glue(w[i:j])) for i in range(len(w)) for j in range(i + 1, len(w) + 1)]
 
 
 def wrap(b, size, room):
     """The name on as few lines as fit in room (at most three), the lines as even as they can be."""
     if b.get("nt"): return [b["nt"]]
-    w = b["n"].split(" "); W = lambda i, j: width(T(" ".join(w[i:j])), size)
+    w = parts(b["n"]); W = lambda i, j: width(T(glue(w[i:j])), size)
     best = None
     for k in (1, 2, 3):
         if k > len(w): break
@@ -118,7 +126,13 @@ def wrap(b, size, room):
         if best[0] <= room: break
         if k < 3 and k < len(w): best = None
     e = best[1]
-    return [T(" ".join(w[e[i]:e[i + 1]])) for i in range(len(e) - 1)]
+    return [T(glue(w[e[i]:e[i + 1]])) for i in range(len(e) - 1)]
+
+
+def most(b, sz):
+    """The largest scale of a box's picture that still leaves its name room beside it (pdf.py enlarges pictures)."""
+    need = max(width(t, sz["name"]) for t in wrap(b, sz["name"], 0))
+    return (sz["X1"] - sz["X0"] - 2 * PAD - 18 - need) / frame(b)[0]
 
 
 def row_h(kind, tex, size):
@@ -129,9 +143,9 @@ def row_h(kind, tex, size):
 class Box:
     """One box laid out for a layout: its width w, its height H, and draw(f, x, y, H)."""
 
-    def __init__(self, b, sz, mode):
+    def __init__(self, b, sz, mode, ps=None):
         self.b, self.sz, self.mode = b, sz, mode
-        fw, fh = frame(b); self.pw, self.ph = math.ceil(fw * sz["PS"]), math.ceil(fh * sz["PS"])
+        fw, fh = frame(b); self.ps = ps or sz["PS"]; self.pw, self.ph = math.ceil(fw * self.ps), math.ceil(fh * self.ps)
         forms = [("form", D(x), sz["form"]) for x in flist(b.get("f"))]
         tail = [("cond", t, sz["cond"]) for t in b.get("c", [])] + ([("see", see_tex(b["see"]), sz["cond"])] if b.get("see") else [])
         W = lambda rows: max([width(t, s) for _, t, s in rows] + [0])
@@ -165,19 +179,20 @@ class Box:
             h = row_h(kind, t, s)
             f.tex(xc, y + h / 2, t, "middle", {"cond": COND, "see": ACCENT}.get(kind, INK), size=s, w=w); y += h; prev = kind
 
-    def draw(self, f, x, y, H=None):
-        b, sz = self.b, self.sz; H = H or self.H
+    def draw(self, f, x, y, H=None, w=None):
+        """Draws the box at (x, y), H high and w wide (its own measures when they are not given)."""
+        b, sz = self.b, self.sz; H = H or self.H; own, self.w = self.w, w or self.w
         fill, stroke, sw = {"concept": (SAND_LIGHT, SAND, 2), "law": (LAW_FILL, ACCENT, 2.5)}[b["k"]]
         top = H - 2 * PAD - (self.bh + 6 if self.below else 0)          # the zone of the picture and the text beside it
         f.add(f'<g class="kk-box" data-name="{b["n"]}">'); f.rect(x, y, self.w, H, fill, stroke, sw, 10)
         px, py = x + PAD, y + PAD + (top - self.ph) / 2
         f.rect(px, py, self.pw, self.ph, "none", None, 0, 6, 'class="kk-frame"')      # the picture's frame: no fill, the picture stands on the box's own colour (teacher 2026-12-15)
-        f.add(f'<g class="kk-pic" transform="translate({n(px)},{n(py)}) scale({sz["PS"]})">'); b["pic"](f); f.add("</g>")
+        f.add(f'<g class="kk-pic" transform="translate({n(px)},{n(py)}) scale({self.ps:.3f})">'); b["pic"](f); f.add("</g>")
         xa, xb = x + PAD + self.pw + 10, x + self.w - 10
         f.add('<g class="kk-text">')
         self.rows_at(f, (xa + xb) / 2, y + PAD + (top - self.rh) / 2, self.right, xb - xa)
         if self.below: self.rows_at(f, x + self.w / 2, y + PAD + top + 6, self.below, self.w - 2 * PAD)
-        f.add("</g></g>")
+        f.add("</g></g>"); self.w = own
 
 
 def main_rows(m, sz, title):
@@ -210,10 +225,11 @@ def texts(mains):
     out = {(t, 13) for _, t in LEGEND}
     for m in mains:
         for t in m["title"] + [join_title(m["title"])]: out.add((B(t), 18))
-        for sz in (TREE, NARROW):
+        for sz in (NARROW,):
             for x in flist(m.get("f")): out.add((D(x), sz["form"]))
             for br in m["branches"]:
                 for t in br["label"]: out.add((t, sz["link"]))
+                out.add((phrase(br), sz["link"]))
                 for b in br["boxes"]:
                     for t in spans(b): out.add((t, sz["name"]))
                     for x in flist(b.get("f")): out.add((D(x), sz["form"]))
@@ -222,74 +238,80 @@ def texts(mains):
     return sorted(out)
 
 
-def tree(fid, aria, mains, W=None, sz=TREE, name="kasitekartta-2", gaps=(18, 30)):
-    """The left-to-right tree: main concept, spine, a linking phrase on its own line, the boxes of the branch.
-    The boxes of a branch stand side by side while they fit and continue on the next row when they do not; a box that
-    follows from the one before it ("arrow") is joined to it by an arrow, any other by a plain line from the branch.
-    gaps: the space between two branches and between two main concepts (pdf.py widens them to fill an A4 page)."""
-    W = W or sz["W"]; MX = sz["MX"]; GB, GM = gaps
+def phrase(br): return r"\ ".join(br["label"])               # the linking phrase on one line
+
+
+def grid(fid, aria, mains, W=None, name="kasitekartta-2", gaps=(20, 30)):
+    """The wide and the printed map: the boxes of the phone layout in columns (three at 1 060 units).
+    Each main concept is a bar on the left with a spine under it. A branch is a group: its linking phrase stands on
+    the branch's line and its boxes hang from that line side by side; a box that follows from the one before it
+    ("arrow") is joined to it by an arrow instead. Groups follow each other on the same line while they fit.
+    gaps: the space between two rows of groups and between two main concepts (pdf.py widens them to fill an A4 page)."""
+    sz = GRID; W = W or sz["W"]; MX, SP, X0, G = sz["MX"], sz["SP"], sz["XB"], sz["G"]; GB, GM = gaps
+    avail = W - X0 - MX; ncol = max(1, int((avail + G) // (sz["X1"] - sz["X0"] + G))); cw = (avail - (ncol - 1) * G) / ncol
+    col = lambda i: X0 + i * (cw + G)
+    y = 8; plan = []
     for m in mains:
         for t in m["title"]:
             if t.endswith("-"): PROBLEMS.append(f"pääkäsitteen '{join_title(m['title'])}' otsikko on tavutettu")
-    MW = clamp(max(width(t, s) for m in mains for t, s, _ in main_rows(m, sz, m["title"])) + 34, 150, 260)
-    LW = clamp(max(width(t, sz["link"]) for m in mains for br in m["branches"] for t in br["label"]) + 20, 120, 250)
-    SPX = MX + MW + 18; BUS = SPX + LW; BX = BUS + 14
-    y = 10; plan = []
-    for m in mains:
-        mtop = y; brs = []
+        one = width(B(join_title(m["title"])), 18) <= W - 2 * MX - 40
+        mr = main_rows(m, sz, [join_title(m["title"])] if one else m["title"]); mh = sum(r[2] for r in mr) + 22
+        mw = max(max(width(t, s) for t, s, _ in mr) + 44, 230); mtop = y; y += mh + 6
+        ps = sz["PS"]                                    # one picture scale for the pictures of a main concept: they are compared with each other
+        if ps > NARROW["PS"]: ps = clamp(min([most(b, sz) for br in m["branches"] for b in br["boxes"] if frame(b)[0] <= PW + 4] + [ps]), NARROW["PS"], ps)
+        own = lambda b: ps if ps == NARROW["PS"] else clamp(most(b, sz), NARROW["PS"], ps)      # a picture in a wider frame is large as it is
+        rows, cur, used = [], [], 0                      # a row: [(first column, branch, its boxes, the lines of its phrase)]
         for br in m["branches"]:
-            if len(br["label"]) > 2: PROBLEMS.append(f"puu: kytkentälauseessa yli 2 riviä: {br['label']}")
-            rows, cur, x = [], [], BX
-            for bx in (Box(b, sz, "tree") for b in br["boxes"]):
-                gap = 0 if not cur else 36 if bx.b.get("arrow") else 16
-                if cur and x + gap + bx.w > W - MX: rows.append(cur); cur, x, gap = [], BX, 0
-                if x + gap + bx.w > W - MX: PROBLEMS.append(f"puu ({W}): laatikko '{bx.b['n']}' on {x + gap + bx.w - (W - MX):.0f} yksikköä liian leveä")
-                cur.append((x + gap, bx)); x += gap + bx.w
-            rows.append(cur); ry = []
-            for i, row in enumerate(rows):
-                if i: y += 22 if row[0][1].b.get("arrow") else 12
-                h = max(bx.H for _, bx in row)
-                if not i and h / 2 < 19 * len(br["label"]) + 8: y += 19 * len(br["label"]) + 8 - h / 2      # room for the phrase over the line
-                ry.append((y, h)); y += h
-            brs.append((br, rows, ry)); y += GB
-        y -= GB; mr = main_rows(m, sz, m["title"]); mh = sum(r[2] for r in mr) + 24
-        if y - mtop < mh: y = mtop + mh
-        plan.append((m, mtop, y, brs, mr, mh)); y += GM
+            if len(br["label"]) > 2: PROBLEMS.append(f"kytkentälauseessa yli 2 riviä: {br['label']}")
+            boxes = [Box(b, sz, "narrow", own(b)) for b in br["boxes"]]
+            for k in range(0, len(boxes), ncol):         # a branch with more boxes than columns goes on in the next row
+                part = boxes[k:k + ncol]
+                if cur and (used + len(part) > ncol or k or cur[-1][4]): rows.append(cur); cur, used = [], 0      # a row that goes on from the row above holds nothing else
+                room = len(part) * cw + (len(part) - 1) * G - 6
+                lines = [] if k else [phrase(br)] if width(phrase(br), sz["link"]) <= room else list(br["label"])
+                for t in lines:
+                    if width(t, sz["link"]) > room: PROBLEMS.append(f"leveä ({W}): kytkentärivi {t} ei mahdu ryhmänsä päälle ({width(t, sz['link']):.0f} > {room:.0f})")
+                cur.append((used, br, part, lines, k)); used += len(part)
+        rows.append(cur); placed = []
+        for row in rows:
+            k = max(len(g[3]) for g in row); cont = not k
+            yl = y + (8 + 20 * k if k else 0); top = yl + (12 if k else 4); h = max(bx.H for g in row for bx in g[2])
+            placed.append((yl, top, h, row, cont)); y = top + h + GB
+        plan.append((m, mtop, mw, mh, mr, placed)); y += GM - GB
     H = y - GM + 34
-    f = Fig(fid, H, aria, width=W, size=19)
-    for m, mtop, mbot, brs, mr, mh in plan:
-        ys = [ry[0][0] + ry[0][1] / 2 for _, _, ry in brs]
-        yc = clamp((ys[0] + ys[-1]) / 2, mtop + mh / 2, max(mtop + mh / 2, mbot - mh / 2))
-        f.line(MX + MW, yc, SPX, yc, MUTED, 2); f.line(SPX, min(ys[0], yc), SPX, max(ys[-1], yc), MUTED, 2)
-        for (br, rows, ry), cy in zip(brs, ys):
-            f.line(SPX, cy, BX, cy, MUTED, 2)
-            k = len(br["label"]); f.add('<g class="kk-link">')
-            for i, t in enumerate(br["label"]): f.tex(SPX + LW / 2, cy - 13 - 19 * (k - 1 - i), t, "middle", INK, size=sz["link"])      # the whole phrase stands on the line
-            f.add("</g>")
-            ticks = [y0 + h / 2 for (y0, h), row in zip(ry[1:], rows[1:]) if not row[0][1].b.get("arrow")]
-            if ticks:
-                f.line(BUS, cy, BUS, ticks[-1], MUTED, 2)
-                for ty in ticks: f.line(BUS, ty, BX, ty, MUTED, 2)
-            for i, (row, (y0, h)) in enumerate(zip(rows, ry)):
-                if i and row[0][1].b.get("arrow"): f.arrow(BX + 40, ry[i - 1][0] + ry[i - 1][1] + 1, BX + 40, y0 - 1, MUTED, 2.5, 9)
-                for j, (x, bx) in enumerate(row):
-                    if j:
-                        px = row[j - 1][0] + row[j - 1][1].w
-                        if bx.b.get("arrow"): f.arrow(px + 5, y0 + h / 2, x - 3, y0 + h / 2, MUTED, 2.5, 9)
-                        else: f.line(px, y0 + h / 2, x, y0 + h / 2, MUTED, 2)
-                    bx.draw(f, x, y0, h)
-        draw_main(f, MX, yc - mh / 2, MW, mr)
+    f = Fig(fid, H, aria, width=W, size=17)
+    for m, mtop, mw, mh, mr, placed in plan:
+        rails = [yl for yl, top, h, row, cont in placed if not cont]
+        f.line(SP, mtop + mh, SP, rails[-1], MUTED, 2)
+        prev = None                                      # the last box drawn: (x, y, h), for an arrow that goes on in the next row
+        for yl, top, h, row, cont in placed:
+            if not cont: f.line(SP, yl, col(row[-1][0] + sum(1 for j, bx in enumerate(row[-1][2]) if not (j and bx.b.get('arrow'))) - 1) + 24, yl, MUTED, 2)
+            for c0, br, part, lines, k in row:
+                f.add('<g class="kk-link">')
+                for i, t in enumerate(lines): f.tex(col(c0) + 3, yl - 12 - 20 * (len(lines) - 1 - i), t, "start", INK, size=sz["link"])
+                f.add("</g>")
+                for j, bx in enumerate(part):
+                    x = col(c0 + j)
+                    if bx.b.get("arrow") and (j or k):
+                        if j: f.arrow(x - G + 4, top + h / 2, x - 3, top + h / 2, MUTED, 2.5, 9)
+                        else:                              # from the last box of the row above, round to the first of this one
+                            px, py, ph = prev; ym = py + ph + (top - py - ph) / 2
+                            f.line(px + cw / 2, py + ph, px + cw / 2, ym, MUTED, 2.5); f.line(px + cw / 2, ym, x + 24, ym, MUTED, 2.5); f.arrow(x + 24, ym, x + 24, top - 1, MUTED, 2.5, 8)
+                    elif cont: f.line(SP, top + h / 2, x, top + h / 2, MUTED, 2) if not j else f.line(x - G, top + h / 2, x, top + h / 2, MUTED, 2)
+                    else: f.line(x + 24, yl, x + 24, top, MUTED, 2)
+                    bx.draw(f, x, top, h, cw); prev = (x, top, h)
+        draw_main(f, MX, mtop, mw, mr)
     legend(f, MX + 2, H - 14, sz)
     return f.svg(name)
 
 
-def wide(fid, aria, mains): return tree(fid, aria, mains)
+def wide(fid, aria, mains): return grid(fid, aria, mains)
 
 
-def tree_height(mains, W):
-    """The height of the tree at the width W, without keeping what the trial run found."""
-    keep = list(PROBLEMS); svg = tree("kk-koe", "", mains, W); found = PROBLEMS[len(keep):]; PROBLEMS[:] = keep
-    return float(re.search(r'viewBox="0 0 \S+ (\S+)"', svg).group(1)), [p for p in found if "liian leveä" in p]
+def grid_height(mains, W, gaps=(20, 30)):
+    """The height of the wide layout at the width W, without keeping what the trial run found."""
+    keep = list(PROBLEMS); svg = grid("kk-koe", "", mains, W, gaps=gaps); found = PROBLEMS[len(keep):]; PROBLEMS[:] = keep
+    return float(re.search(r'viewBox="0 0 \S+ (\S+)"', svg).group(1)), found
 
 
 def narrow(fid, aria, mains):

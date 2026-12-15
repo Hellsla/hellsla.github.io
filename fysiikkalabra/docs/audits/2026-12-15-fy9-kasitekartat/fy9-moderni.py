@@ -1,90 +1,225 @@
-"""Concept map of the unit fy9-moderni, Kvantti-ilmiöt, ydin ja säteily (draft, work queue 95.0).
-`python3 render.py fy9-moderni` draws and checks it."""
+"""Concept map of the unit fy9-moderni, Kvantti-ilmiöt, ydin ja säteily (work queue 95.0; the teacher's corrections of 2026-12-15).
+`python3 render.py fy9-moderni` draws and checks it. Radiation is orange in every picture: a photon is a wavy arrow, a beam a
+wide outlined arrow whose width is its intensity. Curves, crossings, counts and widths are computed from the box's formula."""
 from kasitekartta import *
 
-
-def wave(f, x0, x1, y, amp=4, period=12, col=COLD, w=2.2):
-    """A sine wave from x0 to x1 about the line y."""
-    pts = [(x0 + (x1 - x0) * i / 60, y - amp * math.sin(2 * math.pi * (x1 - x0) * i / 60 / period)) for i in range(61)]
-    curve(f, pts, col, w)
+RAD, RAD_LIGHT = HEAT, HEAT_LIGHT            # radiation: photons, beams, rays
+pi, sin, cos = math.pi, math.sin, math.cos
 
 
-def p_valosahko(f):                  # light hits a metal plate and an electron leaves it
-    f.rect(6, 46, 80, 8, ALUMINIUM, INK, 1.6, 1)
-    group(f, 8, 6, 40); wave(f, 0, 36, 0, 3.5, 12); f.path("M44,0 l-9,-4.5 l0,9 z", COLD); end(f)
-    t(f, 40, 13, "hf", COLD, "start")
-    ball(f, 66, 38, 4, COLD_LIGHT); f.line(64, 38, 68, 38, INK, 1.5)
-    vel(f, 66, 31, 66, 10); t(f, 72, 20, r"E_\text{k}", VELOCITY, "start")
-def p_kvanttihyppy(f):               # two energy levels and a photon leaving in a downward transition
-    for y, lab in ((12, r"E_\text{y}"), (50, r"E_\text{a}")):
-        f.line(30, y, 86, y, INK, 2.2, cap="round"); t(f, 27, y, lab, INK, "end")
-    f.arrow(42, 15, 42, 47, MUTED, 1.5, 6.5)
-    f.path("M64,15 Q71,23 64,31 Q57,39 64,47", "none", HEAT, 1.9); f.path("M64,47 l-4,-8 l8,0 z", HEAT)
-    t(f, 72, 31, "hf", HEAT, "start")
-def p_aktiivisuus(f):                # many nuclei, radiation leaves them: how many decays per second
-    for x, y in ((12, 17), (22, 11), (30, 19), (16, 26), (26, 29), (34, 9), (36, 28), (20, 37), (31, 39)):
-        f.circle(x, y, 4, COLD_LIGHT, VELOCITY, 1.5)
-    f.arrow(46, 24, 80, 8, HEAT, 1.5, 6.5); f.arrow(46, 38, 80, 54, HEAT, 1.5, 6.5)
-    t(f, 24, 49, "N", INK); t(f, 74, 31, "A", HEAT)
-def p_hajoamisvakio(f):              # N(t) falls to half in the half-life
-    x0, y0 = 12, 40
-    vel(f, x0, y0, 88, y0, INK); vel(f, x0, y0, x0, 5, INK)
-    t(f, 86, y0 - 10, "t", INK, "end", 12); t(f, x0 + 7, 8, "N", INK, "start", 12)
-    pts = [(x0 + 72 * i / 40, y0 - 26 * math.exp(-0.0289 * 72 * i / 40)) for i in range(41)]
-    curve(f, [(x0 + 4, 10)] + pts[1:] if False else pts, COLD, 1.9)
-    xh = x0 + 24; yh = y0 - 13
-    f.line(x0, yh, xh, yh, MUTED, 1.2, "3 3"); f.line(xh, yh, xh, y0, MUTED, 1.2, "3 3")
-    f.line(x0, 46, xh, 46, INK, 1.2); f.line(x0, 43, x0, 49, INK, 1.2); f.line(xh, 43, xh, 49, INK, 1.2)
-    t(f, xh + 4, 47, r"T_{1/2}", INK, "start", 12)
-def p_massaero(f):                   # a nucleus splits: the products weigh less by Δm and the energy E is released
-    nucleus(f, 15, 30, 3.2)
-    vel(f, 28, 30, 42, 30, INK); t(f, 35, 41, r"\Delta m", INK, "middle", 12)
-    nucleus(f, 54, 18, 2.1); nucleus(f, 54, 42, 2.1)
-    f.arrow(62, 30, 77, 30, HEAT, 1.8, 6.5); t(f, 84, 30, "E", HEAT, "middle", 13)
+def guide(f, x1, y1, x2, y2):
+    """A helper line: thinner than a dimension line, dashed."""
+    f.line(x1, y1, x2, y2, MUTED, 1, "2.5 2")
 
 
-def p_ekviv(f):                      # alpha, beta and gamma radiation reach a person: the same dose harms differently
-    person(f, 80, 56, 34)
-    f.arrow(22, 10, 62, 10, HEAT, 4, 8); t(f, 12, 10, r"\alpha", HEAT, "middle", 12)
-    f.arrow(22, 30, 66, 30, VELOCITY, 1.8, 6.5); t(f, 12, 29, r"\beta", VELOCITY, "middle", 12)
-    wave(f, 22, 62, 49, 3.5, 10, COLD, 1.6); f.path("M68,49 l-7,-3.5 l0,7 z", COLD); t(f, 12, 49, r"\gamma", COLD, "middle", 12)
+def photon(f, x1, y1, x2, y2, lam=8, amp=2.6, col=RAD, head=6):
+    """A photon: a wavy line from (x1, y1) with an arrowhead at (x2, y2); a whole number of wavelengths near lam."""
+    L = math.hypot(x2 - x1, y2 - y1); ux, uy = (x2 - x1) / L, (y2 - y1) / L; nx, ny = -uy, ux
+    body = L - head; lam = body / max(1, round(body / lam)); k = max(24, int(body * 3))
+    curve(f, [(x1 + ux * s + nx * amp * sin(2 * pi * s / lam), y1 + uy * s + ny * amp * sin(2 * pi * s / lam)) for s in (body * i / k for i in range(k + 1))], col, 1.8)
+    bx, by, hw = x2 - ux * head, y2 - uy * head, head * .45
+    f.path(f"M{x2:.2f},{y2:.2f} L{bx + nx * hw:.2f},{by + ny * hw:.2f} L{bx - nx * hw:.2f},{by - ny * hw:.2f} Z", col)
+    return lam
 
 
-def p_heikeneminen(f):               # a wide beam in, a weaker one out of a layer of thickness x
-    f.rect(34, 4, 24, 32, GREY, INK, 1.6, 2)
-    f.arrow(6, 20, 33, 20, COLD, 6, 10); f.arrow(59, 20, 86, 20, COLD, 1.5, 6.5)
-    t(f, 18, 10, r"I_0", COLD); t(f, 74, 12, "I", COLD); dim_h(f, 34, 58, 42, "x", dy=7)
-def p_pistemainen(f):                # a point source radiates in all directions; spheres of radius r and 2r
-    f.circle(10, 30, 4, HEAT, INK, 1.5)
-    for ang in (-20, 0, 20):
-        a = math.radians(ang); f.line(10 + 6 * math.cos(a), 30 + 6 * math.sin(a), 10 + 68 * math.cos(a), 30 + 68 * math.sin(a), HEAT, 1.5)
-    for r in (30, 60):
-        a = math.radians(24)
-        f.path(f"M{n(10 + r * math.cos(-a))},{n(30 - r * math.sin(a))} A{r},{r} 0 0 1 {n(10 + r * math.cos(a))},{n(30 + r * math.sin(a))}", "none", INK, 1.6)
-    t(f, 25, 16, r"r_1"); t(f, 50, 51, r"r_2")
+def proton(f, x, y, r=3.2):           # a proton carries a plus sign, so that it is told from a neutron without colour too
+    f.circle(x, y, r, FORCE_LIGHT, FORCE, 1.2); f.line(x - 1.7, y, x + 1.7, y, FORCE, 1); f.line(x, y - 1.7, x, y + 1.7, FORCE, 1)
 
+
+def neutron(f, x, y, r=3.2): f.circle(x, y, r, GREY, MUTED, 1.2)
+
+
+# ---- fotoni ----
+def p_fotoni(f):                     # two photons: half the wavelength, twice the energy (E = hc / lambda)
+    for y, lam, e, lab, x1 in ((15, 24, "E", r"\lambda", 40), (41, 12, "2E", r"\lambda/2", 28)):
+        lam = photon(f, 6, y, 66, y, lam, 4)
+        a, b = 6 + lam * .75, 6 + lam * 1.75                             # two successive crests (the wave starts downwards on the page)
+        for x in (a, b): guide(f, x, y - 4, x, y + 10)
+        f.line(a, y + 10, b, y + 10, INK, 1.2)
+        for x in (a, b): f.line(x, y + 7, x, y + 13, INK, 1.2)
+        t(f, b + 4, y + 10, lab, INK, "start", 12); t(f, 78, y, e, RAD)
+
+
+VS = (108, 60)
+def p_valosahko(f):                  # a photon reaches the metal surface; an electron leaves from the same spot
+    sx, sy = 40, 43; ex, ey = 58, 25; ux, uy = (ex - sx) / math.hypot(ex - sx, ey - sy), (ey - sy) / math.hypot(ex - sx, ey - sy)
+    f.rect(6, sy, 96, 12, ALUMINIUM, INK, 1.6, 1); t(f, 92, sy + 6, "W", INK, "middle", 12)
+    photon(f, 9, 7, sx, sy, 9, 2.8); t(f, 30, 14, "hf", RAD, "start")
+    guide(f, sx, sy, ex, ey)                                             # the electron's track from where the photon arrived
+    vel(f, ex, ey, ex + 19 * ux, ey + 19 * uy); t(f, ex + 19 * ux + 5, ey + 19 * uy - 1, "v", VELOCITY, "start")
+    charge(f, ex, ey, -1, 4)
+    t(f, ex + 7, ey + 7, r"E_\text{k,max}", INK, "start", 12)           # a scalar: written beside the electron, not on the arrow
+
+
+def _tasot(f, x0, x1, lx, anchor):   # two energy levels of an atom, named at one end
+    for y, lab in ((13, r"E_\text{y}"), (47, r"E_\text{a}")):
+        f.line(x0, y, x1, y, INK, 2.2, cap="round"); t(f, lx, y, lab, INK, anchor)
+
+
+def p_emissio(f):                    # the atom drops to the lower level; the photon leaves sideways, outside the levels
+    _tasot(f, 24, 58, 21, "end")
+    f.circle(41, 13, 2.6, INK); f.arrow(41, 16, 41, 45, INK, 1.5, 6.5)
+    photon(f, 62, 30, 90, 30, 7); t(f, 75, 19, "hf", RAD)
+
+
+def p_absorptio(f):                  # a photon of exactly the right energy arrives from outside; the atom rises to the upper level
+    _tasot(f, 34, 68, 71, "start")
+    photon(f, 2, 30, 30, 30, 7); t(f, 15, 19, "hf", RAD)
+    f.circle(51, 47, 2.6, INK); f.arrow(51, 44, 51, 15, INK, 1.5, 6.5)
+
+
+# ---- ydin ----
+ORDER_OF_DECAY = (5, 14, 0, 11, 7, 2, 12, 9, 3, 13, 6, 8, 15, 1, 10, 4)       # the cells of a 4 x 4 sample in the order their nuclei decay
+HL = (104, 60)
+def p_hajoamislaki(f):               # the same sample at t = 0, T and 2T: every half-life halves the nuclei that are left
+    for i, (lab, tl) in enumerate(((r"N_0", "0"), (r"N_0/2", r"T_{1/2}"), (r"N_0/4", r"2T_{1/2}"))):
+        cx = 18 + 34 * i; left = round(16 * .5 ** i); gone = ORDER_OF_DECAY[:16 - left]
+        for c in range(16):
+            x, y = cx - 9 + 6 * (c % 4), 17.3 + 6 * (c // 4)
+            if c in gone: f.circle(x, y, 1.1, MUTED)
+            else: f.circle(x, y, 2.1, COLD_LIGHT, COLD, 1.2)
+        t(f, cx, 7, lab, INK, "middle", 12); t(f, cx, 50, tl, INK, "middle", 12)
+        if i: vel(f, cx - 20.5, 26.3, cx - 13.5, 26.3, INK, 1.2)
+
+
+PA = (96, 66)
+def p_puoliintuminen(f):             # N(t) = N0 e^(-lambda t): the dashed lines meet on the curve at (T, N0 / 2)
+    x0, y0, h, T = 24, 48, 34, 24; lam = math.log(2) / T
+    Y = lambda x: y0 - h * math.exp(-lam * (x - x0))
+    vel(f, x0, y0, 93, y0, INK, 1.4); vel(f, x0, y0, x0, 3, INK, 1.4)
+    t(f, x0 + 5, 7.5, "N", INK, "start", 12); t(f, 92, y0 + 8, "t", INK, "end", 12)
+    guide(f, x0, Y(x0 + T), x0 + T, Y(x0 + T)); guide(f, x0 + T, Y(x0 + T), x0 + T, y0 + 6)
+    smooth(f, Y, x0, x0 + 62, COLD, 2, k=80)
+    f.circle(x0 + T, Y(x0 + T), 2, INK)
+    for y, lab in ((Y(x0), "N_0"), (Y(x0 + T), r"\frac{N_0}{2}")): f.line(x0 - 2.5, y, x0 + 2.5, y, INK, 1.2); t(f, x0 - 5, y, lab, INK, "end", 12)
+    f.line(x0, y0 + 6, x0 + T, y0 + 6, INK, 1.2)
+    for x in (x0, x0 + T): f.line(x, y0 + 3, x, y0 + 9, INK, 1.2)
+    t(f, x0 + T + 4, y0 + 8, r"T_{1/2}", INK, "start", 12)
+
+
+def p_aktiivisuus(f):                # a sample: the nuclei that decayed during the time dt are ringed (A dt of them), N are left
+    f.rect(5, 8, 52, 44, "none", INK, 1.5, 6)
+    ringed = {(1, 0), (3, 2), (0, 3)}
+    for i in range(5):
+        for j in range(4):
+            x, y = 12 + 9.5 * i, 15.5 + 9.7 * j
+            if (i, j) in ringed: f.circle(x, y, 1.6, RAD); f.circle(x, y, 4.2, "none", RAD, 1.4)
+            else: f.circle(x, y, 2.8, COLD_LIGHT, COLD, 1.3)
+    f.line(52.5, 15.5, 62, 15.5, MUTED, 1); t(f, 64, 15.5, "N", INK, "start")
+    f.line(45, 34.9, 61, 38, MUTED, 1); t(f, 63, 39, r"A\,\Delta t", RAD, "start")
+
+
+MB = (120, 64)
+def _pylvaat(f, lab1, lab2, h1=36, h2=25):
+    """Two masses as bars from the same zero level; the difference of their heights is the mass difference (drawn far larger
+    than it is, so that it shows). Returns the places of the bars: (x, top, width)."""
+    y0, w, xa, xb, xd = 48, 26, 27, 84, 68
+    vel(f, 10, y0, 10, 4, INK, 1.4); t(f, 15, 8, "m", INK, "start", 12); f.line(6, y0, 114, y0, INK, 1.8, cap="round")
+    for x, h in ((xa, h1), (xb, h2)): f.rect(x, y0 - h, w, h, SAND_DARK, GRAIN, 1.5)
+    guide(f, xa + w, y0 - h1, xd + 4, y0 - h1); guide(f, xd - 4, y0 - h2, xb, y0 - h2)
+    dim_v(f, xd, y0 - h1, y0 - h2, r"\Delta m")
+    t(f, 4, y0 + 8, lab1, INK, "start", 12); t(f, 116, y0 + 8, lab2, INK, "end", 12)
+    return (xa, y0 - h1, w), (xb, y0 - h2, w)
+
+
+def p_massavaje(f):                  # helium-4: two protons and two neutrons apart are heavier than the nucleus they form
+    (xa, ya, w), (xb, yb, _) = _pylvaat(f, r"Z\,m_\text{H} + N\,m_\text{n}", r"m_\text{atomi}")
+    cx, cy = xa + w / 2, ya + 15
+    proton(f, cx - 6, cy - 6); neutron(f, cx + 6, cy - 6); neutron(f, cx - 6, cy + 6); proton(f, cx + 6, cy + 6)
+    cx, cy = xb + w / 2, yb + 11
+    proton(f, cx - 3.2, cy - 3.2); neutron(f, cx + 3.2, cy - 3.2); neutron(f, cx - 3.2, cy + 3.2); proton(f, cx + 3.2, cy + 3.2)
+
+
+def p_massaero(f):                   # a nuclear reaction: the products weigh less than what the reaction started from
+    _pylvaat(f, r"m_\text{lähtöaineet}", r"m_\text{tuotteet}")
+
+
+# ---- säteily ----
+def p_annos(f):                      # the energy E of the radiation stays in tissue of the mass m
+    f.rect(44, 12, 38, 36, HOT_LIGHT, HOT, 1.6, 5); t(f, 70, 30, "m", INK)
+    flow(f, 6, 30, 58, 30, RAD, RAD_LIGHT, 7); t(f, 22, 16, "E", RAD)
+
+
+EK = (120, 60)
+def p_ekviv(f):                      # the same absorbed dose D of two kinds of radiation: H is 20 squares for alpha, one for beta and gamma
+    u = 5
+    sq = lambda x, y: f.rect(x, y, u, u, RAD_LIGHT, RAD, 1)
+    t(f, 34.5, 7, "D", INK, "middle", 12); t(f, 102.5, 7, "H", INK, "middle", 12)
+    for y, lab, w in ((25, r"\alpha", 20), (48, r"\beta, \gamma", 1)):
+        t(f, 4, y, lab, INK, "start"); sq(32, y - u / 2)
+        t(f, 62, y, rf"w_\text{{R}} = {w}", INK, "middle", 12)
+        rows = -(-w // 5)
+        for k in range(w): sq(90 + u * (k % 5), y - rows * u / 2 + u * (k // 5))
+
+
+def p_heikennys(f):                  # a beam through a slab of the thickness x: the width of the arrow is the intensity, I = I0 e^(-mu x)
+    xa, xb, w0, mux = 36, 58, 8, math.log(3)                             # the two faces of the slab; here mu x = ln 3, so I = I0 / 3
+    f.rect(xa, 5, xb - xa, 36, GREY, INK, 1.6, 1)
+    flow(f, 4, 23, xa - 1, 23, RAD, RAD_LIGHT, w0); flow(f, xb + 1, 23, 89, 23, RAD, RAD_LIGHT, w0 * math.exp(-mux))
+    t(f, 14, 8, "I_0", RAD); t(f, 74, 12, "I", RAD)
+    dim_h(f, xa, xb, 45, "x", 6)
+
+
+def p_pistemainen(f):                # a point source: r1 and r2 = 2 r1 are measured along the same ray, from the centre of the source to the two arcs
+    sx, sy, r1, a = 9, 34, 28, math.radians(30); r2 = 2 * r1
+    for ang in (0, a): f.line(sx, sy, sx + 61 * cos(ang), sy - 61 * sin(ang), RAD, 1.4)
+    for r in (r1, r2): f.path(f"M{sx + r:.2f},{sy} A{r},{r} 0 0 0 {sx + r * cos(a):.2f},{sy - r * sin(a):.2f}", "none", INK, 1.6)
+    f.line(sx, sy + 4, sx, sy + 18, INK, 1.2)                            # both distances start at the centre of the source
+    for r, dy, lab in ((r1, 7, "r_1"), (r2, 15, "r_2")):
+        f.line(sx, sy + dy, sx + r, sy + dy, INK, 1.2); f.line(sx + r, sy + dy - 3, sx + r, sy + dy + 3, INK, 1.2)
+        t(f, sx + r + 4, sy + dy, lab, INK, "start")
+    f.circle(sx, sy, 3.2, RAD, INK, 1.3)
+    t(f, sx + r1 + 3, sy - 9, r"\dot{H}_1", INK, "start", 12); t(f, sx + r2 + 3, sy - 14, r"\dot{H}_2", INK, "start", 12)
+
+
+ARIA = ("Käsitekartta: fotoni (fotonin energia, valosähköinen ilmiö, emissio ja absorptio), atomiydin (hajoamislaki, puoliintumisaika, "
+        "aktiivisuus, massavaje ja ydinreaktion massaero) ja ionisoiva säteily (absorboitunut annos, ekvivalenttiannos, heikennyslaki, pistemäinen lähde).")
 
 MAINS = [
-    {"title": ["FOTONIN", "ENERGIA"], "f": r"E = hf = \frac{hc}{\lambda}", "branches": [
-        {"label": [T("irrottaa metallista"), r"\text{elektronin, kun }hf \geq W"], "boxes": [
-            {"k": "concept", "n": "valosähköinen ilmiö", "f": r"hf = W + E_\text{k,max}", "pic": p_valosahko}]},
-        {"label": [T("siirtää atomin"), T("energiatilalta toiselle")], "boxes": [
-            {"k": "concept", "n": "kvanttihyppy", "f": r"hf = E_\text{y} - E_\text{a}", "pic": p_kvanttihyppy}]},
+    {"title": ["FOTONI"], "branches": [
+        {"label": [T("on valon kvantti, ja sen"), T("taajuudesta seuraa")], "boxes": [
+            {"k": "concept", "n": "fotonin energia", "f": r"E = hf = \frac{hc}{\lambda}", "pic": p_fotoni, "see": "fy9-aallot",
+             "c": [T("taajuus määrää yhden fotonin energian"), T("intensiteetti kertoo fotonien määrän")]}]},
+        {"label": [T("irrottaa metallista elektronin,"), r"\text{kun }hf \geq W\text{, ja tapahtuu}"], "boxes": [
+            {"k": "concept", "n": "valosähköinen ilmiö", "f": r"hf = W + E_\text{k,max}", "pic": p_valosahko, "frame": VS,
+             "c": [r"W\text{ = irrotustyö, metallin ominaisuus}", T("yksi fotoni irrottaa yhden elektronin")]}]},
+        {"label": [T("syntyy, kun atomin energia"), T("pienenee, ja tapahtuu")], "boxes": [
+            {"k": "concept", "n": "emissio", "f": r"hf = E_\text{y} - E_\text{a}", "pic": p_emissio,
+             "c": [T("atomi siirtyy ylemmältä tilalta alemmalle"), T("spektrissä kirkas viiva")]}]},
+        {"label": [T("häviää, kun atomi ottaa"), T("sen energian, ja tapahtuu")], "boxes": [
+            {"k": "concept", "n": "absorptio", "f": r"hf = E_\text{y} - E_\text{a}", "pic": p_absorptio,
+             "c": [r"\text{vain kun }hf\text{ on täsmälleen tasojen erotus}", T("spektrissä tumma viiva")]}]},
     ]},
-    {"title": ["YTIMEN", "HAJOAMINEN"], "f": r"N = N_0 e^{-\lambda t}", "branches": [
-        {"label": [T("aktiivisuus riippuu"), T("ytimien määrästä")], "boxes": [
-            {"k": "concept", "n": "aktiivisuus", "f": r"A = \lambda N", "pic": p_aktiivisuus}]},
-        {"label": [T("nopeus riippuu"), T("puoliintumisajasta")], "boxes": [
-            {"k": "concept", "n": "hajoamisvakio", "f": r"\lambda = \frac{\ln 2}{T_{1/2}}", "pic": p_hajoamisvakio}]},
-        {"label": [T("vapauttaa energiaa,"), T("koska massa pienenee")], "boxes": [
-            {"k": "concept", "n": "ydinreaktiossa vapautuva energia", "f": r"E = \Delta m c^2", "pic": p_massaero}]},
+    {"title": ["ATOMIYDIN"], "branches": [
+        {"label": [T("voi hajota itsestään, ja"), T("suurta ydinjoukkoa kuvaa")], "boxes": [
+            {"k": "law", "n": "hajoamislaki", "f": r"N = N_0 e^{-\lambda t}", "pic": p_hajoamislaki, "frame": HL,
+             "c": [r"N\text{ = hajoamatta olevien ytimien määrä}", r"\text{jokainen }T_{1/2}\text{ puolittaa sen}"]},
+            {"k": "concept", "n": "puoliintumisaika ja hajoamisvakio", "f": r"\lambda = \frac{\ln 2}{T_{1/2}}", "arrow": True, "pic": p_puoliintuminen, "frame": PA,
+             "c": [r"T_{1/2}\text{: aika, jossa puolet ytimistä hajoaa}", r"\text{suuri }\lambda\text{: lyhyt puoliintumisaika}"]},
+            {"k": "concept", "n": "aktiivisuus", "f": r"A = \lambda N", "arrow": True, "pic": p_aktiivisuus,
+             "c": [r"\text{hajoamisia aikayksikössä; }1\,\text{Bq} = 1/\text{s}", r"\text{renkaat: ajassa }\Delta t\text{ hajonneet ytimet}"]}]},
+        {"label": [T("luovuttaa energiaa, kun massa"), T("pienenee; määrän kertoo")], "boxes": [
+            {"k": "concept", "n": "ytimen massavaje", "f": [r"\Delta m = Z\,m_\text{H} + N\,m_\text{n} - m_\text{atomi}", r"E_\text{B} = \Delta m\,c^2"], "pic": p_massavaje, "frame": MB,
+             "c": [r"\Delta m > 0\text{: ydin on osiaan kevyempi}", r"E_\text{B}\text{ = ytimen sidosenergia}"]},
+            {"k": "concept", "n": "ydinreaktion massaero", "f": [r"\Delta m = m_\text{lähtöaineet} - m_\text{tuotteet}", r"E = \Delta m c^2"], "pic": p_massaero, "frame": MB,
+             "c": [r"\Delta m > 0\text{: massa pienenee, energiaa vapautuu}", T("nukleoniluku ja varaus säilyvät, massa ei")]}]},
     ]},
-    {"title": ["SÄTEILY"], "f": r"D = \frac{E}{m}", "branches": [
-        {"label": [T("annos painotetaan"), T("säteilylajin mukaan")], "boxes": [
-            {"k": "concept", "n": "ekvivalenttiannos", "f": r"H = w_\text{R} D", "pic": p_ekviv}]},
-        {"label": [T("heikkenee aineessa,"), r"\text{jonka paksuus on }x"], "boxes": [
-            {"k": "law", "n": "heikennyslaki", "f": r"I = I_0 e^{-\mu x}", "pic": p_heikeneminen}]},
-        {"label": [T("annosnopeus muuttuu,"), T("kun etäisyys muuttuu")], "boxes": [
-            {"k": "concept", "n": "pistemäinen lähde", "f": r"\frac{\dot{H}_2}{\dot{H}_1} = \frac{r_1^2}{r_2^2}", "pic": p_pistemainen}]},
+    {"title": ["IONISOIVA", "SÄTEILY"], "branches": [
+        {"label": [T("luovuttaa kudokseen energiaa;"), T("altistusta mittaa")], "boxes": [
+            {"k": "concept", "n": "absorboitunut annos", "f": r"D = \frac{E}{m}", "pic": p_annos,
+             "c": [r"\text{yksikkö gray: }1\,\text{Gy} = 1\,\text{J/kg}", r"E\text{ = kudokseen absorboitunut energia}"]},
+            {"k": "concept", "n": "ekvivalenttiannos", "f": r"H = w_\text{R} D", "arrow": True, "pic": p_ekviv, "frame": EK,
+             "c": [r"\text{yksikkö sievert (Sv); }w_\text{R}\text{ = painotuskerroin}", r"\text{sama }D\text{, eri säteilylaji: eri }H"]}]},
+        {"label": [T("vaimenee väliaineessa"), T("eksponentiaalisesti; sen kertoo")], "boxes": [
+            {"k": "law", "n": "heikennyslaki", "f": r"I = I_0 e^{-\mu x}", "pic": p_heikennys,
+             "c": [T("nuolen leveys esittää intensiteettiä"), T("pätee fotonisäteilylle (gamma, röntgen)")]}]},
+        {"label": [T("heikkenee etäisyyden"), T("kasvaessa, kun lähteenä on")], "boxes": [
+            {"k": "concept", "n": "pistemäinen lähde", "f": r"\frac{\dot{H}_2}{\dot{H}_1} = \frac{r_1^2}{r_2^2}", "pic": p_pistemainen, "see": "fy9-aallot",
+             "c": [T("kaksinkertainen etäisyys, neljäsosa"), T("intensiteetistä, kun väliaine ei vaimenna")]}]},
     ]},
 ]
+
+POIKKEAMAT = {
+    r"\frac{\dot{H}_2}{\dot{H}_1} = \frac{r_1^2}{r_2^2}": "jaksossa johdon osana: annosnopeuksien suhteen ketjun ensimmäinen ja viimeinen jäsen",
+    r"\Delta m = Z\,m_\text{H} + N\,m_\text{n} - m_\text{atomi}": "ei jakson tekstissä; opettaja 2026-12-15: määrittele massavaje ja sen etumerkki. Muoto on luvun Massavaje ja ytimen sidosenergia (fy8-10) ja sanaston",
+}

@@ -1,101 +1,139 @@
-"""Concept map of the unit fy9-tasavirta, Tasavirtapiirit ja sähköenergia (draft, work queue 95.0).
-`python3 render.py fy9-tasavirta` draws and checks it."""
+"""Concept map of the unit fy9-tasavirta, Tasavirtapiirit ja sähköenergia (draft, work queue 95.0; correction round
+of the teacher 2026-12-15). `python3 render.py fy9-tasavirta` draws and checks it."""
 from kasitekartta import *
+from yhteiset_sahko import *
+
+ARIA = ("Käsitekartta: tasavirta (sähkövirta, johtimen resistanssi, jännite vastuksen yli, napajännite), virtapiiri "
+        "(sarjaan ja rinnan kytketyt vastukset, Kirchhoffin lait) ja sähköteho (lampun ja vastuksen teho, sähköenergia).")
+
+POIKKEAMAT = {
+    r"I_1 = I_2 + I_3": "opettaja 2026-12-15: Kirchhoffin 1. laki kuvan haarapisteelle; jaksossa vain yleinen muoto",
+    r"E - U_1 - U_2 = 0": "opettaja 2026-12-15: Kirchhoffin 2. laki kuvan silmukalle (ideaalinen lähde, kierto myötäpäivään); jaksossa E - R_s I - RI = 0",
+    r"P = UI = RI^2 = \frac{U^2}{R}": "opettaja 2026-12-15: vastuksen tehon kolme muotoa yhtenä ketjuna; jakso johtaa muodot RI^2 ja U^2/R erikseen",
+    r"W = P\Delta t": "jaksossa muodossa P = W/Δt; ratkaistu energian suhteen, jotta käyttöehto voidaan sanoa",
+}
 
 
-def w(f, *pts):
-    for (x1, y1), (x2, y2) in zip(pts, pts[1:]): f.line(x1, y1, x2, y2, INK, 1.6, cap="round")
+def p_virta(f):                      # positive charges move through a wire; the charge dQ passes the cross-section in the time dt
+    f.rect(5, 21, 82, 22, GREY, INK, 1.6, 3)
+    f.path("M40,21 A4.5,11 0 0 1 40,43 A4.5,11 0 0 1 40,21", "none", MUTED, 1.4, 'stroke-dasharray="3 2.5"')      # the cross-section
+    for x, y in ((13, 28), (25, 36), (51, 28), (61, 36), (72, 29)): charge(f, x, y, 1, 3.8)      # every charge clear of the wire's edges
+    brace(f, 45, 78, 18.5); t(f, 61.5, 7, r"\Delta Q")     # the charge that has passed the cross-section
+    vel(f, 30, 50.5, 56, 50.5, INK); t(f, 60, 50.5, "I", INK, "start")
 
 
-def cell(f, x, y):                   # a cell on a vertical wire: the long plate (+) up
-    f.line(x - 8, y - 3, x + 8, y - 3, INK, 2.2); f.line(x - 4, y + 3, x + 4, y + 3, INK, 2.2)
+def p_resistanssi(f):                # a piece of wire: its length, the area of its end face, its material
+    f.rect(8, 10, 62, 24, GREY, INK, 1.6, 2)
+    f.path("M70,10 A6,12 0 0 1 70,34 A6,12 0 0 1 70,10 Z", "#cfd4da", INK, 1.6)
+    dim_h(f, 8, 70, 43, r"\ell", 8); t(f, 39, 22, r"\rho")
+    f.line(80.5, 14.5, 72, 21, INK, 0.9); f.circle(72, 21, 1.1, INK); t(f, 84, 10, "A")      # A is the end face
 
 
-def res(f, x, y, vertical=False, L=18, Wd=8):
-    if vertical: f.rect(x - Wd / 2, y - L / 2, Wd, L, WHITE, INK, 1.6, 1)
-    else: f.rect(x - L / 2, y - Wd / 2, L, Wd, WHITE, INK, 1.6, 1)
+def p_jannite(f):                    # a resistor in a circuit: the voltage over it, the current through it from + to -
+    wire(f, (10, 22), (28, 22)); res(f, 40, 22, L=24); wire(f, (52, 22), (70, 22), (70, 52), (10, 52), (10, 40)); wire(f, (10, 34), (10, 22))
+    cell(f, 10, 37); t(f, 40, 10, "R")
+    t(f, 24, 14, "+", INK, "middle", 12); t(f, 56, 14, "-", INK, "middle", 12)      # the current enters at the end of the higher potential
+    dim_h(f, 28, 52, 34, "U", 9)
+    vel(f, 78, 30, 78, 44, INK); t(f, 85, 37, "I")
 
 
-def dot(f, x, y): f.circle(x, y, 2.6, INK)
+def p_napa(f):                       # the (I, U) graph of a battery: a falling line from E, its slope is -R_s
+    X0, YE, K = 22, 16, 0.45                           # the U axis, the intercept E and the slope of the drawn line (y grows downwards)
+    y = lambda x: YE + K * (x - X0)
+    axes(f, "I", "U", x0=X0); curve(f, [(X0, YE), (72, y(72))], INK, 2.2)
+    t(f, X0 - 3, YE, "E", INK, "end")
+    xa, xb = 46, 64                                    # the slope triangle under the line: both of its corners are on the line
+    f.line(xa, y(xa), xa, y(xb), MUTED, 1.2, "3 2.5"); f.line(xa, y(xb), xb, y(xb), MUTED, 1.2, "3 2.5")
+    t(f, xa - 3, (y(xa) + y(xb)) / 2 + 1, r"\Delta U", INK, "end", 12); t(f, (xa + xb) / 2, y(xb) + 7.5, r"\Delta I", INK, "middle", 12)
 
 
-def p_virta(f):                      # charges move through a wire; ΔQ passes the cross-section in time Δt
-    f.rect(6, 22, 80, 22, GREY, INK, 1.6, 2)
-    f.line(46, 17, 46, 49, MUTED, 1.5, "4 3")
-    for x, y in ((14, 39), (30, 26), (62, 40), (78, 26)):
-        f.circle(x, y, 4, HEAT_LIGHT, FORCE, 1.5)
-    vel(f, 38, 33, 72, 33, INK); t(f, 46, 10, r"\Delta Q"); t(f, 56, 51, "I", INK, "middle")
-def p_resistanssi(f):                # a wire: length, cross-section area
-    f.rect(8, 8, 62, 24, GREY, INK, 1.6, 2)
-    f.path("M70,8 A6,12 0 0 1 70,32 A6,12 0 0 1 70,8 Z", "#cfd4da", INK, 1.6)
-    dim_h(f, 8, 70, 40, r"\ell", 9); t(f, 80, 20, "A", INK, "start"); t(f, 39, 20, r"\rho")
-def p_jannitehavio(f):               # a resistor in a circuit: the voltage over it, the current through it
-    w(f, (10, 20), (34, 20)); res(f, 46, 20, L=24); w(f, (58, 20), (78, 20), (78, 52), (10, 52), (10, 39)); w(f, (10, 33), (10, 20))
-    cell(f, 10, 36); t(f, 46, 9, "R", INK, "middle", 12)
-    dim_h(f, 34, 58, 34, "U", 9); vel(f, 70, 30, 70, 44, INK); t(f, 65, 38, "I", INK, "end")
-def p_napa(f):                       # the (I, U) graph of a battery: a falling line from E
-    axes(f, "I", "U", x0=20); curve(f, [(20, 22), (76, 50)], INK, 2.2)
-    t(f, 17, 22, "E", INK, "end")
 def p_sarja(f):                      # two resistors in series: one path, the same current
-    w(f, (10, 20), (18, 20)); res(f, 26, 20); w(f, (35, 20), (46, 20)); res(f, 55, 20); w(f, (64, 20), (68, 20), (68, 52), (10, 52), (10, 39)); w(f, (10, 33), (10, 20))
-    cell(f, 10, 36); t(f, 25, 9, "R_1", INK, "middle", 12); t(f, 56, 9, "R_2", INK, "middle", 12)
-    vel(f, 75, 32, 75, 46, INK); t(f, 84, 39, "I", INK, "middle")
-def p_rinnan(f):                     # two resistors in parallel: two paths, the same voltage
-    w(f, (10, 12), (62, 12)); w(f, (10, 52), (62, 52)); w(f, (10, 12), (10, 29)); w(f, (10, 35), (10, 52)); cell(f, 10, 32)
-    for x in (34, 62):
-        w(f, (x, 12), (x, 23)); w(f, (x, 41), (x, 52)); res(f, x, 32, True, 18, 8); dot(f, x, 12); dot(f, x, 52)
-    t(f, 43, 32, "R_1", INK, "start", 12); t(f, 71, 32, "R_2", INK, "start", 12)
-def p_kirchhoff1(f):                 # a junction: the current in equals the currents out
-    w(f, (6, 30), (38, 30)); w(f, (38, 30), (80, 10)); w(f, (38, 30), (80, 50)); dot(f, 38, 30)
-    vel(f, 8, 24, 30, 24, INK); t(f, 19, 12, "I_1", INK)
-    vel(f, 50, 15, 66, 7, INK); t(f, 46, 12, "I_2", INK, "end")
-    vel(f, 50, 41, 66, 49, INK); t(f, 46, 46, "I_3", INK, "end")
-def p_kirchhoff2(f):                 # a loop travelled once: the potential rises and falls, the sum is zero
-    w(f, (12, 14), (22, 14)); res(f, 31, 14, L=18); w(f, (40, 14), (52, 14)); res(f, 61, 14, L=18); w(f, (70, 14), (78, 14), (78, 52), (12, 52), (12, 36)); w(f, (12, 30), (12, 14))
-    cell(f, 12, 33)
-    f.path("M35.5,30.5 A11,11 0 1 1 35.5,41.5", "none", MUTED, 1.6); f.path("M33,46 L38,44.5 L33.5,40 Z", MUTED)
-    t(f, 46, 36, r"\Sigma", INK, "middle", 12)
-def p_teho(f):                       # a lamp lit by a cell: the voltage over it and the current through it
-    w(f, (10, 18), (30, 18)); f.circle(42, 18, 9, WHITE, INK, 1.6)
-    for d in (-6.4, 6.4): f.line(42 - 6.4, 18 + d, 42 + 6.4, 18 - d, INK, 1.5)
-    w(f, (51, 18), (70, 18), (70, 52), (10, 52), (10, 35)); w(f, (10, 29), (10, 18)); cell(f, 10, 32)
-    for a in (-50, 0, 50):
-        sa, ca = math.sin(math.radians(a)), math.cos(math.radians(a))
-        f.line(42 + 13 * sa, 18 - 13 * ca, 42 + 18 * sa, 18 - 18 * ca, HEAT, 1.6, cap="round")
-    dim_h(f, 33, 51, 36, "U", 9); vel(f, 75, 30, 75, 44, INK); t(f, 85, 37, "I", INK, "middle")
-def p_vastus(f):                     # a resistor heats while the current I flows through it
-    w(f, (6, 40), (30, 40)); res(f, 46, 40, L=32, Wd=14); w(f, (62, 40), (86, 40))
-    t(f, 46, 40, "R", INK, "middle", 12)
-    for x in (38, 46, 54): f.line(x, 30, x, 18, HEAT, 1.9, cap="round")
-    vel(f, 8, 28, 30, 28, INK); t(f, 19, 17, "I", INK)
-def p_akku(f):                       # a battery stores the energy W = UQ
-    f.rect(14, 18, 54, 30, GREY, INK, 1.9, 4); f.rect(68, 27, 6, 12, INK, INK, 1, 1)
-    t(f, 24, 33, "+", INK, "middle", 16); t(f, 58, 33, "−", INK, "middle", 16)
-    t(f, 41, 33, "Q", INK); t(f, 41, 8, "U", INK)
+    wire(f, (10, 24), (18, 24)); res(f, 27, 24); wire(f, (36, 24), (46, 24)); res(f, 55, 24)
+    wire(f, (64, 24), (68, 24), (68, 52), (10, 52), (10, 41)); wire(f, (10, 35), (10, 24)); cell(f, 10, 38)
+    t(f, 27, 10, "R_1"); t(f, 55, 10, "R_2")
+    vel(f, 76, 31, 76, 45, INK); t(f, 84, 38, "I")
+
+
+def p_rinnan(f):                     # two resistors in parallel: two paths between the same two nodes, the same voltage
+    wire(f, (10, 12), (68, 12)); wire(f, (10, 52), (68, 52))          # the upper and the lower node, each one unbroken wire
+    wire(f, (10, 12), (10, 29)); wire(f, (10, 35), (10, 52)); cell(f, 10, 32)
+    for x in (40, 68): wire(f, (x, 12), (x, 23)); wire(f, (x, 41), (x, 52)); res(f, x, 32, True)
+    dot(f, 40, 12); dot(f, 40, 52)                                    # dots only where the wire branches
+    t(f, 34, 32, "R_1", INK, "end"); t(f, 74, 32, "R_2", INK, "start")
+
+
+def p_kirchhoff1(f):                 # a junction: I_1 comes in, I_2 and I_3 leave
+    px, py = 38, 30
+    wire(f, (6, py), (px, py)); wire(f, (px, py), (80, 10)); wire(f, (px, py), (80, 50)); dot(f, px, py)
+    vel(f, 9, py - 7, 29, py - 7, INK); t(f, 19, 12, "I_1")
+    for (ex, ey), lab, ly in (((80, 10), "I_2", 13), ((80, 50), "I_3", 47)):
+        L = math.hypot(ex - px, ey - py); ux, uy = (ex - px) / L, (ey - py) / L; s = 1 if ey > py else -1
+        nx, ny = -uy * s, ux * s                       # the side away from the other branch; the arrow runs 7 from its wire
+        vel(f, px + 14 * ux + 7 * nx, py + 14 * uy + 7 * ny, px + 32 * ux + 7 * nx, py + 32 * uy + 7 * ny, INK)
+        t(f, 38.5, ly, lab)
+
+
+def p_kirchhoff2(f):                 # a loop travelled once clockwise: up through the source (+E), then down over U_1 and U_2
+    wire(f, (14, 20), (24, 20)); res(f, 33, 20); wire(f, (42, 20), (52, 20)); res(f, 61, 20)
+    wire(f, (70, 20), (80, 20), (80, 52), (14, 52), (14, 39)); wire(f, (14, 33), (14, 20)); cell(f, 14, 36)
+    t(f, 33, 9, "U_1"); t(f, 61, 9, "U_2"); t(f, 25, 37, "E", INK, "start"); t(f, 6.5, 25, "+", INK, "middle", 12)
+    turn(f, 56, 37, 8.5, 225, -45, MUTED, 1.6)
+
+
+def p_lamppu(f):                     # a lamp lit by a cell: the voltage over it and the current through it
+    cx, cy, r = 40, 24, 9
+    wire(f, (10, cy), (cx - r, cy)); wire(f, (cx + r, cy), (70, cy), (70, 54), (10, 54), (10, 42)); wire(f, (10, 36), (10, cy)); cell(f, 10, 39)
+    f.circle(cx, cy, r, WHITE, INK, 1.6)
+    for d in (-6.4, 6.4): f.line(cx - 6.4, cy + d, cx + 6.4, cy - d, INK, 1.5)
+    for a in (40, 90, 140):
+        ux, uy = unit(a); f.line(cx + 12.5 * ux, cy + 12.5 * uy, cx + 16.5 * ux, cy + 16.5 * uy, HEAT, 1.6, cap="round")
+    dim_h(f, cx - r, cx + r, 39, "U", 8)
+    vel(f, 78, 32, 78, 46, INK); t(f, 85, 39, "I")
+
+
+def p_vastus(f): heating_resistor(f)
+
+
+def p_energia(f): uq_area(f, "rect")
+
 
 MAINS = [
-    {"title": ["VIRTA JA", "JÄNNITE"], "branches": [
-        {"label": [r"\text{varaus }\Delta Q\text{ kulkee}", r"\text{ajassa }\Delta t"], "boxes": [
-            {"k": "concept", "n": "sähkövirta", "f": r"I = \frac{\Delta Q}{\Delta t}", "pic": p_virta}]},
-        {"label": [T("resistanssi riippuu"), T("johtimen mitoista"), T("ja aineesta")], "boxes": [
-            {"k": "concept", "n": "johtimen resistanssi", "f": r"R = \rho\,\frac{\ell}{A}", "pic": p_resistanssi},
-            {"k": "concept", "n": "jännitehäviö johtimessa", "f": r"U = RI", "arrow": True, "pic": p_jannitehavio}]},
-        {"label": [T("lähteen napajännite"), T("pienenee, kun"), T("virta kasvaa")], "boxes": [
-            {"k": "concept", "n": "napajännite", "f": r"U = E - R_\text{s}I", "pic": p_napa}]},
+    {"title": ["TASAVIRTA"], "branches": [
+        {"label": [T("on koko ajan samaan"), T("suuntaan kulkeva")], "boxes": [
+            {"k": "concept", "n": "sähkövirta", "f": r"I = \frac{\Delta Q}{\Delta t}",
+             "c": [r"\Delta Q\text{ kulkee poikkipinnan (katkoviiva)}", r"\text{läpi ajassa }\Delta t"], "pic": p_virta}]},
+        {"label": [T("on samalla jännitteellä sitä"), T("pienempi, mitä suurempi on")], "boxes": [
+            {"k": "concept", "n": "johtimen resistanssi", "f": r"R = \rho\,\frac{\ell}{A}",
+             "c": [r"\text{tasapaksu johdin; }\rho\text{ riippuu aineesta}"], "pic": p_resistanssi}]},
+        {"label": [T("on vastuksessa sitä suurempi,"), T("mitä suurempi on")], "boxes": [
+            {"k": "concept", "n": "jännite vastuksen yli", "f": r"U = RI",
+             "c": [r"R\text{ on vakio vain, kun lämpötila ei muutu}", T("virran suuntaan potentiaali laskee")], "pic": p_jannite}]},
+        {"label": [T("kulkee myös pariston sisällä,"), T("jolloin navoille jää")], "boxes": [
+            {"k": "concept", "n": "napajännite", "f": r"U = E - R_\text{s}I",
+             "c": [r"(I, U)\text{-kuvaaja: kulmakerroin }{-R_\text{s}}", r"\text{kuvaaja leikkaa }U\text{-akselin kohdassa }E"], "pic": p_napa}]},
     ]},
-    {"title": ["KYTKENNÄT"], "branches": [
-        {"label": [T("kokonaisresistanssi on")], "boxes": [
-            {"k": "concept", "n": "sarjaan kytketyt vastukset", "f": r"R_\text{kok} = \Sigma R", "pic": p_sarja},
-            {"k": "concept", "n": "rinnan kytketyt vastukset", "f": r"\frac{1}{R_\text{kok}} = \Sigma\frac{1}{R}", "pic": p_rinnan}]},
-        {"label": [T("haarapisteessä ja"), T("silmukassa pätevät")], "boxes": [
-            {"k": "law", "n": "Kirchhoffin 1. laki", "f": r"\Sigma I_\text{t} = \Sigma I_\text{l}", "pic": p_kirchhoff1},
-            {"k": "law", "n": "Kirchhoffin 2. laki", "f": r"\Sigma \Delta V = 0", "pic": p_kirchhoff2}]},
+    {"title": ["VIRTAPIIRI"], "branches": [
+        {"label": [T("ratkaistaan tunnistamalla"), T("ensin")], "boxes": [
+            {"k": "concept", "n": "sarjaan kytketyt vastukset", "f": r"R_\text{kok} = \Sigma R",
+             "c": [r"\text{yksi virtareitti: sama virta }I", T("lähteen jännite jakautuu vastuksille")], "pic": p_sarja},
+            {"k": "concept", "n": "rinnan kytketyt vastukset", "f": r"\frac{1}{R_\text{kok}} = \Sigma\frac{1}{R}",
+             "c": [T("sama jännite molempien vastusten yli"), T("virta jakautuu haaroihin")], "pic": p_rinnan}]},
+        {"label": [T("haarautuu:"), T("haarapisteessä pätee")], "boxes": [
+            {"k": "law", "n": "Kirchhoffin 1. laki", "f": [r"\Sigma I_\text{t} = \Sigma I_\text{l}", r"I_1 = I_2 + I_3"],
+             "c": [T("haarapisteessä, koska varaus säilyy"), T("alempi yhtälö: kuvan haarapiste")], "pic": p_kirchhoff1}]},
+        {"label": [T("on suljettu silmukka,"), T("jota kierrettäessä pätee")], "boxes": [
+            {"k": "law", "n": "Kirchhoffin 2. laki", "f": [r"\Sigma \Delta V = 0", r"E - U_1 - U_2 = 0"],
+             "c": [T("silmukka kierretään kerran"), r"\text{alempi: kuva myötäpäivään, }R_\text{s} = 0"], "pic": p_kirchhoff2}]},
     ]},
-    {"title": ["TEHO JA", "ENERGIA"], "f": r"P = \frac{W}{\Delta t}", "branches": [
-        {"label": [T("komponentissa teho on")], "boxes": [
-            {"k": "concept", "n": "tehonkulutus johtimessa", "f": r"P = UI", "pic": p_teho},
-            {"k": "concept", "n": "vastuksen teho", "f": r"P = RI^2", "arrow": True, "pic": p_vastus}]},
-        {"label": [T("akun energia on")], "boxes": [
-            {"k": "concept", "n": "sähköenergia", "f": r"W = UQ", "pic": p_akku}]},
+    {"title": ["SÄHKÖTEHO"], "f": r"P = \frac{W}{\Delta t}", "branches": [
+        {"label": [T("on komponentissa jännitteen"), T("ja virran tulo, esimerkiksi")], "boxes": [
+            {"k": "concept", "n": "lampun sähköteho", "f": r"P = UI",
+             "c": [T("pätee kaikille komponenteille")], "see": "fy9-energia", "pic": p_lamppu},
+            {"k": "concept", "n": "vastuksen teho", "f": r"P = UI = RI^2 = \frac{U^2}{R}", "arrow": True,
+             "c": [T("vain vastukselle, jolle Ohmin laki pätee"), T("energia muuttuu sisäenergiaksi")], "pic": p_vastus}]},
+        {"label": [T("kertoo, kuinka"), T("nopeasti muuttuu")], "boxes": [
+            {"k": "concept", "n": "sähköenergia", "f": [r"W = P\Delta t", r"W = UQ"],
+             "c": [r"\text{kun teho }P\text{ ja jännite }U\text{ ovat vakioita}", r"\text{ala }(Q, U)\text{-kuvaajassa: suorakulmio}"],
+             "see": "fy9-sahkokentta", "pic": p_energia}]},
     ]},
 ]
