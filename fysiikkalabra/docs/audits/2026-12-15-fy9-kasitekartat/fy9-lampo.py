@@ -1,5 +1,6 @@
 """Concept map of the unit fy9-lampo, Lämpö ja olomuodon muutokset (draft, work queue 95.0)."""
 from kasitekartta import *
+from yhteiset_lampo import *
 
 def hot(f, x1, y1, x2, y2): f.arrow(x1, y1, x2, y2, HEAT, 1.5, 6.5)
 

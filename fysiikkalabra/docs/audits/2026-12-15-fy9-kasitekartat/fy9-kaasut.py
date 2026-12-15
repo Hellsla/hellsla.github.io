@@ -1,5 +1,6 @@
 """Concept map of the unit fy9-kaasut, Paine, kaasut ja lämpövoimakone (draft, work queue 95.0)."""
 from kasitekartta import *
+from yhteiset_lampo import *
 
 
 def tank(f, label=True):
