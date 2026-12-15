@@ -98,7 +98,7 @@ def tangentti(f, pos="x"):
     f.line(24, Y(24), 74, Y(74), VELOCITY, 1.7, cap="round"); ring(f, xc, yc, 2.4)
 
 
-SEK_FRAME = (92, 68)           # the secant picture: room under the time axis for the two instants
+SEK_FRAME = (92, 70)           # the secant picture: room under the time axis for the two instants
 _SEK_DX = 8                    # and left of the position axis for the two positions
 
 
@@ -120,7 +120,7 @@ def sekantti(f, pos="x"):
 def ala(f, v0=0.0, slope=0.5, x_end=74, alue=r"\Delta x", t_end="t_1", v0_label=None, v_label=None):
     """The filled area under a rising velocity line from the start to the instant t_end (marked on the time axis);
     v0 is the line's height at the start, slope its rise per unit. The axes are drawn on top of the fill."""
-    x0, y0 = (20 if v0_label else 12), 44
+    x0, y0 = (20 if v0_label else 12), 42               # the axis stands high enough for the instant's name under it
     ya, yb = y0 - v0, y0 - v0 - slope * (x_end - x0)
     f.path(f"M{x0},{y0} L{x0},{ya:.2f} L{x_end},{yb:.2f} L{x_end},{y0} Z", COLD_LIGHT)
     f.line(x_end, yb, x_end, y0, INK, 1.2, "3 2")                       # the limit ends at the axis: it must not run into the instant's name

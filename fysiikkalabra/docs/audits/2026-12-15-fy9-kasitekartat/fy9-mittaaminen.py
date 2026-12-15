@@ -2,7 +2,7 @@
 round of 2026-12-15). `python3 render.py fy9-mittaaminen` draws and checks it. Every dashed line, fitted line and
 triangle is computed from the points or the function drawn in the same picture."""
 from kasitekartta import *
-from yhteiset_mittaus import kulmakerroin, vakiotermi, tangentti, sekantti, ala, dot, FIT_FRAME
+from yhteiset_mittaus import kulmakerroin, vakiotermi, tangentti, sekantti, ala, dot, FIT_FRAME, SEK_FRAME
 
 XS = (20, 30, 36, 54, 66)                      # five repeated results on the scale (01.01, 01.02)
 MEAN = sum(XS) / len(XS)
@@ -95,7 +95,7 @@ def p_t2x(f):                        # 01.10: the same heights, the horizontal p
 
 
 def p_hetkellinen(f): tangentti(f)   # 01.11 (shared with 06.07)
-def p_keskinopeus(f): sekantti(f)
+def p_keskinopeus(f): sekantti(f)    # the secant: the two points' coordinates on the axes (frame SEK_FRAME)
 def p_ala(f): ala(f)                 # 01.12
 
 
@@ -117,12 +117,13 @@ MAINS = [
     {"title": ["SUORAN", "SOVITUS"], "f": r"y = kx + b", "branches": [
         {"label": [T("antaa suoran,"), T("josta luetaan")], "boxes": [
             {"k": "concept", "n": "kulmakerroin", "f": r"k = \frac{\Delta y}{\Delta x}",
-             "c": [T("suoran kahdesta kaukaisesta pisteestä,"), T("ei mittauspisteistä")], "pic": p_kulmakerroin, "frame": FIT_FRAME},
-            {"k": "concept", "n": "vakiotermi", "f": r"b", "c": [r"y\text{:n arvo, kun } x = 0"], "pic": p_vakiotermi, "frame": FIT_FRAME}]},
-        {"label": [T("toistetaan jyrkimmälle ja"), T("loivimmalle suoralle: saadaan")], "boxes": [
+             "c": [T("suoran kahdesta toisistaan kaukana"), T("olevasta pisteestä, ei mittauspisteistä")], "pic": p_kulmakerroin, "frame": FIT_FRAME},
+            {"k": "concept", "n": "vakiotermi", "f": r"b = y(0)",
+             "c": [r"\text{suoran ja }y\text{-akselin leikkauskohta;}", r"\text{sama yksikkö kuin suureella }y"], "pic": p_vakiotermi, "frame": FIT_FRAME}]},
+        {"label": [T("antaa myös jyrkimmän ja loivimman"), T("suoran, joista saadaan")], "boxes": [
             {"k": "concept", "n": "kulmakertoimen epävarmuus", "f": r"\Delta k = \frac{k_\text{max} - k_\text{min}}{2}",
              "c": [T("kumpikin suora kulkee"), T("jokaisen epävarmuusjanan kautta")], "pic": p_dk, "frame": FIT_FRAME}]},
-        {"label": [T("vaatii käyrältä linearisoinnin,"), T("jonka vaiheet ovat")], "boxes": [
+        {"label": [T("vaatii kaarevalta aineistolta"), T("linearisoinnin, jonka vaiheet ovat")], "boxes": [
             {"k": "concept", "n": "alkuperäinen mittaus", "f": r"x = \frac{a}{2} \cdot t^2",
              "c": [r"(t, x)\text{-pisteet kaartuvat: suora ei sovi}"], "pic": p_alkuperainen},
             {"k": "concept", "n": "(t², x)-kuvaaja", "nt": r"(t^2, x)\text{-kuvaaja}", "f": [r"k = \frac{a}{2}", r"a = 2k"], "arrow": True,
@@ -130,12 +131,12 @@ MAINS = [
              "see": "fy9-kokeellisuus", "pic": p_t2x}]},
     ]},
     {"title": ["KUVAAJAN", "TULKINTA"], "branches": [
-        {"label": [T("käyttää käyrän tangenttia,"), T("jonka kulmakerroin on")], "boxes": [
+        {"label": [r"\text{käyttää }(t, x)\text{-käyrän tangenttia,}", T("jonka kulmakerroin on")], "boxes": [
             {"k": "concept", "n": "hetkellinen nopeus", "f": r"v = \frac{\Delta x}{\Delta t}",
              "c": [r"\Delta x \text{ ja } \Delta t \text{ luetaan tangentilta;}", r"(t, v)\text{-käyrän tangentista kiihtyvyys}"], "pic": p_hetkellinen}]},
-        {"label": [T("käyttää käyrän kahta pistettä,"), T("joiden välinen kulmakerroin on")], "boxes": [
-            {"k": "concept", "n": "keskinopeus", "f": r"v_\text{k} = \frac{\Delta x}{\Delta t}",
-             "c": [T("koko aikaväliltä, ei yhdeltä hetkeltä")], "pic": p_keskinopeus}]},
+        {"label": [r"\text{käyttää }(t, x)\text{-käyrän sekanttia,}", T("jonka kulmakerroin on")], "boxes": [
+            {"k": "concept", "n": "keskinopeus", "f": r"v_\text{k} = \frac{x_2 - x_1}{t_2 - t_1}",
+             "c": [T("koko aikaväliltä, ei yhdeltä hetkeltä")], "pic": p_keskinopeus, "frame": SEK_FRAME}]},
         {"label": [T("antaa uuden suureen, kun"), T("käyrän alta lasketaan")], "boxes": [
             {"k": "concept", "n": "pinta-ala", "f": [r"(t, v)\!:\ \Delta x \qquad (t, F)\!:\ I", r"(s, F)\!:\ W \qquad (t, P)\!:\ E"],
              "c": [T("kuvassa siirtymä nopeuskuvaajasta;"), T("yksikkö on akselien yksiköiden tulo")], "see": "fy9-liike", "pic": p_ala}]},
@@ -147,10 +148,11 @@ POIKKEAMAT = {
     r"\varepsilon = \frac{\Delta x}{|\bar{x}|}": "Opettaja 2026-12-15: merkintä yhtenäiseksi kartan 2 kanssa; kuvaohje 01.03 käyttää itseisarvoa. Jaksossa lisäksi kerroin 100 %.",
     r"x = \frac{a}{2} \cdot t^2": "Opettaja 2026-12-15 (01.09–01.12): sama paikan tunnus x kaikissa kuvissa; jakson tekstissä s.",
     r"v = \frac{\Delta x}{\Delta t}": "Jakson tekstissä tunnuksella s; tässä kartassa paikan tunnus on x (opettaja 01.09–01.12).",
-    r"v_\text{k} = \frac{\Delta x}{\Delta t}": "Opettaja 2026-12-15: erota hetkellinen nopeus ja keskinopeus. Kaava on jaksossa fy9-liike.",
+    r"v_\text{k} = \frac{x_2 - x_1}{t_2 - t_1}": "Opettaja 2026-12-15: erota hetkellinen nopeus ja keskinopeus. Sekantin kahden pisteen koordinaatein; jaksossa fy9-liike muodossa v_k = Δx/Δt, missä Δx = x_2 − x_1.",
+    r"b = y(0)": "Jaksossa sanoin: vakiotermi b on y:n arvo, kun x = 0.",
     r"(t, v)\!:\ \Delta x \qquad (t, F)\!:\ I": "Ei kaava: mitä pinta-ala tarkoittaa eri akseleilla (opettaja 2026-12-15).",
     r"(s, F)\!:\ W \qquad (t, P)\!:\ E": "Ei kaava: mitä pinta-ala tarkoittaa eri akseleilla (opettaja 2026-12-15).",
 }
 
 ARIA = ("Käsitekartta: mittaustulos on keskiarvo ja sen epävarmuus, suoran sovitus antaa kulmakertoimen ja vakiotermin, "
-        "ja kuvaajan tulkinnassa tangentin kulmakerroin, kahden pisteen välinen kulmakerroin ja pinta-ala antavat kukin oman suureensa.")
+        "ja kuvaajan tulkinnassa tangentin kulmakerroin, sekantin eli kahden pisteen kautta kulkevan suoran kulmakerroin ja pinta-ala antavat kukin oman suureensa.")

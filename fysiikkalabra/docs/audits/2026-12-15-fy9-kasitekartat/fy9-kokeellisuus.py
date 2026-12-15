@@ -38,8 +38,11 @@ def _kaari(f, px, R, a0, a1, col=MUTED, w=1.1, dash="3 2", heads=False):
             for q in (1, -1): f.line(x, y, x + 5 * tx - q * 2.6 * ty, y + 5 * ty + q * 2.6 * tx, col, w, cap="round")
 
 
+SMALL = 12                           # the small angle the pendulums are drawn at (fy9-aallot draws 8 degrees); the there-and-back picture uses 14
+
+
 def p_malli(f):                      # the model's quantities: the pendulum's length l and g; the dashed arc is the bob's path
-    px, L, deg = 48, 36, 20; a = math.radians(deg)
+    px, L, deg = 48, 36, SMALL; a = math.radians(deg)
     _katto(f, 28, 68); f.line(px, CEIL, px, 50, MUTED, 1, "3 2"); _kaari(f, px, L, -deg, deg)
     bx, by = _heiluri(f, px, L, deg)
     t(f, (px + bx) / 2 + 6 * math.cos(a), (CEIL + by) / 2 - 6 * math.sin(a) + 1, PIT)
@@ -53,18 +56,19 @@ def p_muutettava(f):                 # the same pendulum at three lengths
 
 
 def p_mitattava(f):                  # one full swing there and back, timed with a stopwatch
-    px, L, deg = 30, 32, 22
+    px, L, deg = 30, 32, 14          # the two positions of the bob stay apart
     _katto(f, 10, 50); _heiluri(f, px, L, -deg, 4.5, ghost=True); _heiluri(f, px, L, deg)
     _kaari(f, px, L + 9, -deg, deg, INK, 1.2, None, heads=True)
     stopwatch(f, 74, 24, 10); t(f, 74, 45, "T")
 
 
 def p_vakioitavat(f):                # what stays the same: the small angle of release and the bob
-    px, L, deg = 38, 36, 24; a = math.radians(deg)
+    px, L, deg, R = 38, 36, SMALL, 22; a = math.radians(deg)
     _katto(f, 18, 58); f.line(px, CEIL, px, 50, MUTED, 1, "3 2")
     bx, by = _heiluri(f, px, L, deg, 5)
-    _kaari(f, px, 19, 0, deg, INK, 1.2, None)
-    t(f, px + 27 * math.sin(a / 2), CEIL + 27 * math.cos(a / 2), r"\theta"); t(f, bx + 9, by, "m", INK, "start")
+    _kaari(f, px, R, 0, deg, INK, 1.2, None)
+    mx, my = px + (R + 1.5) * math.sin(a / 2), CEIL + (R + 1.5) * math.cos(a / 2)      # the angle is named outside its narrow arc, as in fy9-aallot
+    f.line(mx, my, 27.5, 35, MUTED, 1); t(f, 26, 36, r"\theta", INK, "end"); t(f, bx + 9, by, "m", INK, "start")
 
 
 TIMES = (24, 52, 62)                 # three timings of the same pendulum on one time axis (02.01, 02.03)
@@ -97,12 +101,11 @@ PARANNUS_FRAME = (112, 60)
 
 def p_parannus(f):                   # 02.02: the same timing uncertainty beside one period and beside ten, on one time scale
     x0, ya = 28, 45
-    vel(f, x0, ya, 110, ya, INK, 1.4); t(f, 108, ya + 6.5, "t", INK, "end", 12); f.line(x0, 6, x0, ya, INK, 1.4, cap="round")
+    vel(f, x0, ya, 110, ya, INK, 1.4); t(f, 101, ya + 7, "t", INK, "end", 12); f.line(x0, 6, x0, ya, INK, 1.4, cap="round")
     for y, k, name in ((15, 1, "T"), (34, N, rf"{N}T")):
         xe = x0 + k * T1
         f.rect(x0, y - 4, k * T1, 8, COLD_LIGHT, INK, 1.3)
-        f.line(xe - DT, y, xe + DT, y, HEAT, 1.8)
-        for x in (xe - DT, xe + DT): f.line(x, y - 5.5, x, y + 5.5, HEAT, 1.3)
+        f.rect(xe - DT, y - 4, 2 * DT, 8, HEAT)          # the timing uncertainty: a block 2 Δt wide round the bar's end, the same in both rows
         t(f, x0 - 4, y, name, INK, "end", 12)
     t(f, x0 + T1 + DT + 3, 15, r"\pm\Delta t", INK, "start", 12); t(f, x0 + N * T1 + DT, 23.5, r"\pm\Delta t", INK, "end", 12)
 
@@ -123,8 +126,8 @@ def p_satunnais(f): hajonta(f, PIT, "T^2", FIT_WIDE[0])                         
 
 def p_tulkinta(f):                   # the result with its uncertainty on the g axis, and the table value inside the interval
     y = 42; xm, e, ref = 42, 17, 51
-    vel(f, 6, y, 88, y, INK, 1.4); t(f, 86, y - 10, "g", INK, "end", 12)
-    f.line(ref, 15, ref, y + 4, INK, 1.3, "3 2"); t(f, ref, 8.5, r"9{,}81\,\text{m/s}^2", INK, "middle", 12)
+    vel(f, 6, y, 88, y, INK, 1.4); t(f, 79, y - 11, "g", INK, "end", 12)
+    f.line(ref, 15, ref, y, INK, 1.3, "3 2"); t(f, ref, 8.5, r"9{,}81\,\text{m/s}^2", INK, "middle", 12)
     f.line(xm - e, 30, xm + e, 30, HEAT, 1.8)
     for x in (xm - e, xm + e): f.line(x, 25.5, x, 34.5, HEAT, 1.8)
     f.circle(xm, 30, 3, HEAT, INK, 1.2); t(f, xm, 51.5, r"g \pm \Delta g", INK, "middle", 12)
@@ -139,13 +142,13 @@ def p_systemaattinen(f):             # 02.08: two parallel dimensions from the p
 
 MAINS = [
     {"title": ["KOKEEN", "SUUNNITTELU"], "branches": [
-        {"label": [T("alkaa mallista,"), T("joka tässä on")], "boxes": [
+        {"label": [r"\text{alkaa kysymyksestä (mikä on }g\text{?)}", T("ja mallista, jonka antaa")], "boxes": [
             {"k": "concept", "n": "matemaattisen heilurin jaksonaika", "f": [rf"T = 2\pi\sqrt{{\frac{{{PIT}}}{{g}}}}", rf"T^2 = \frac{{4\pi^2}}{{g}}\,{PIT}"],
              "c": [T("pieni heilahduskulma; mallin mukaan"), rf"({PIT}, T^2)\text{{-kuvaaja on suora origon kautta}}"],
              "see": "fy9-aallot", "pic": p_malli}]},
         {"label": [T("vaatii, että nimetään")], "boxes": [
             {"k": "concept", "n": "muutettava suure", "c": [rf"\text{{heilurin pituus }}{PIT}\text{{:}}", T("monta arvoa laajalta väliltä")], "pic": p_muutettava},
-            {"k": "concept", "n": "mitattava suure", "c": [r"\text{jaksonaika }T\text{ sekuntikellolla}"], "pic": p_mitattava},
+            {"k": "concept", "n": "mitattava suure", "c": [r"\text{jaksonaika }T\text{: edestakainen heilahdus}"], "pic": p_mitattava},
             {"k": "concept", "n": "vakioitavat suureet", "c": [r"\text{heilahduskulma }\theta\text{ ja punnus }m\text{ samoina:}", T("vain yksi suure muuttuu kerrallaan")],
              "pic": p_vakioitavat}]},
     ]},
@@ -155,25 +158,27 @@ MAINS = [
             {"k": "concept", "n": "mittaustulos", "f": r"\bar{T} \pm \Delta T", "c": [r"\Delta T\text{: esimerkiksi vaihteluvälin puolikas}"],
              "see": "fy9-mittaaminen", "arrow": True, "pic": p_tulos}]},
         {"label": [T("jatkuu sovituksella,"), T("josta luetaan")], "boxes": [
-            {"k": "concept", "n": "kulmakerroin", "f": rf"k = \frac{{\Delta(T^2)}}{{\Delta {PIT}}}", "c": [T("suoran kahdesta kaukaisesta pisteestä")],
-             "see": "fy9-mittaaminen", "pic": p_kulmakerroin, "frame": FIT_WIDE},
-            {"k": "concept", "n": "vakiotermi", "f": r"b", "c": [r"b \neq 0\text{ ei yksin todista mittausvirhettä:}", T("vertaa siihen, mitä malli ennustaa")],
+            {"k": "concept", "n": "kulmakerroin", "f": rf"k = \frac{{\Delta(T^2)}}{{\Delta {PIT}}}", "c": [T("suoran kahdesta toisistaan kaukana"), T("olevasta pisteestä, ei mittauspisteistä")],
+             "pic": p_kulmakerroin, "frame": FIT_WIDE},
+            {"k": "concept", "n": "vakiotermi", "f": rf"T^2 = k\,{PIT} + b",
+             "c": [r"b\text{: }T^2\text{-akselin leikkauskohta; mallissa }b = 0", r"b \neq 0\text{ ei yksin todista mittausvirhettä}"],
              "pic": p_vakiotermi, "frame": FIT_WIDE}]},
         {"label": [T("päättyy, kun kulmakertoimelle"), T("annetaan")], "boxes": [
             {"k": "concept", "n": "fysikaalinen tulkinta", "f": [r"k = \frac{4\pi^2}{g}", r"g = \frac{4\pi^2}{k}"],
-             "c": [T("tulos tukee mallia, jos taulukkoarvo"), T("on epävarmuusvälin sisällä")], "pic": p_tulkinta}]},
+             "c": [r"\Delta g\text{ jyrkimmästä ja loivimmasta suorasta;}", r"\text{tulos tukee mallia, jos }9{,}81\,\text{m/s}^2\text{ on välissä}"],
+             "see": "fy9-mittaaminen", "pic": p_tulkinta}]},
     ]},
     {"title": ["TULOSTEN", "LUOTETTAVUUDEN", "ARVIOINTI"], "branches": [
         {"label": [T("päättelee hajonnasta,"), T("kuinka suuri on")], "boxes": [
             {"k": "concept", "n": "satunnaisvirhe", "c": [T("pisteet suoran molemmin puolin;"), T("toistot ja sovitus vaimentavat")],
              "pic": p_satunnais, "frame": FIT_WIDE}]},
-        {"label": [T("kysyy, onko mittauksessa")], "boxes": [
-            {"k": "concept", "n": "systemaattinen virhe", "c": [rf"\text{{jos jokainen }}{PIT}\text{{ on säteen }}r\text{{ verran lyhyt,}}", T("suora siirtyy mutta kulmakerroin säilyy")],
+        {"label": [T("kysyy, vääristääkö"), T("kaikkia tuloksia")], "boxes": [
+            {"k": "concept", "n": "systemaattinen virhe", "c": [rf"\text{{jos jokainen }}{PIT}\text{{ on säteen }}r\text{{ verran lyhyt,}}", r"\text{suora siirtyy (}b = kr\text{), mutta }k\text{ säilyy}"],
              "pic": p_systemaattinen}]},
         {"label": [T("laskee, kuinka suuri on")], "boxes": [
             {"k": "concept", "n": "suhteellinen epävarmuus", "f": r"\varepsilon = \frac{\Delta x}{|\bar{x}|}",
-             "c": [r"\text{sama }\Delta t\text{: yhdestä jaksosta }20\,\%\text{,}", r"\text{kymmenestä jaksosta }2\,\%"], "pic": p_suhteellinen}]},
-        {"label": [T("päättyy ehdotukseen,"), T("joka on")], "boxes": [
+             "c": [r"\text{tässä }x\text{ on mitattu aika: yhdestä}", r"\text{jaksosta }20\,\%\text{, kymmenestä }2\,\%"], "pic": p_suhteellinen}]},
+        {"label": [T("päättyy perusteltuun"), T("ehdotukseen:")], "boxes": [
             {"k": "concept", "n": "mittausmenetelmän parantaminen", "f": r"T = \frac{t_{10}}{10}",
              "c": [T("kohdistuu suurimpaan virhelähteeseen:"), r"\text{sama }\Delta t\text{ jakautuu kymmenelle jaksolle}"], "pic": p_parannus, "frame": PARANNUS_FRAME}]},
     ]},
@@ -187,6 +192,7 @@ POIKKEAMAT = {
     r"\bar{T} \pm \Delta T": _HEILURI + " Jakson merkintä x̄ ± Δx jaksonajalle (kuvaohje 02.03).",
     rf"k = \frac{{\Delta(T^2)}}{{\Delta {PIT}}}": _HEILURI + " Jakson kaava k = Δy/Δx akseleilla l ja T² (kuvaohje 02.05).",
     r"k = \frac{4\pi^2}{g}": _HEILURI + " Linearisoidun mallin kulmakerroin.",
+    rf"T^2 = k\,{PIT} + b": _HEILURI + " Jakson sovitussuora y = kx + b akseleilla l ja T² (kuvaohje 02.06: nimeä vakiotermi b:ksi).",
     r"g = \frac{4\pi^2}{k}": _HEILURI + " Kulmakertoimesta ratkaistu putoamiskiihtyvyys.",
     r"\varepsilon = \frac{\Delta x}{|\bar{x}|}": "Opettaja 2026-12-15: merkintä yhtenäiseksi kartan 1 kanssa; kuvaohje 01.03 käyttää itseisarvoa. Jaksossa ilman itseisarvoa.",
     r"T = \frac{t_{10}}{10}": _HEILURI + " Jaksossa fy9-mittaaminen muodossa T = t₁₀/10; tässä jaksossa sanoin (aika mitataan kymmenestä heilahduksesta).",
