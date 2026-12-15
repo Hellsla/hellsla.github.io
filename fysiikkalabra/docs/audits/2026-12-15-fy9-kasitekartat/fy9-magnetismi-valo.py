@@ -42,7 +42,8 @@ def p_ympyrarata(f):                 # a particle circling: the force points to 
     f.circle(cx, cy, r, "none", COLD, 1.6)
     f.circle(cx + r, cy, 4.5, HEAT_LIGHT, FORCE, 1.6)
     vel(f, cx + r, cy - 6, cx + r, cy - 22); t(f, 82, 22, r"\overline{v}", VELOCITY)
-    force(f, cx + r - 5, cy, cx + 3, cy); t(f, 59, 21, r"\overline{F}_\text{M}", FORCE)
+    force(f, cx + r - 5, cy, cx + 6, cy); t(f, 59, 21, r"\overline{F}_\text{M}", FORCE)
+    f.circle(cx, cy, 1.3, INK, None); f.line(cx, cy, cx - 17, cy + 17, INK, 1.3, "3 3"); t(f, 36, 33, "r", INK)
 
 
 def p_induktio(f):                   # a (t, Phi) graph: the slope is dPhi/dt
@@ -62,11 +63,12 @@ def p_generaattori(f):               # a loop turning in the field
     t(f, 84, 29, r"\omega", HEAT)
 
 
-def p_tehollinen(f):                 # a sine voltage: peak u_0 and the effective value
-    axes(f, "t", r"u_0", 12, 38, 88, 5)
-    curve(f, [(12 + i, 38 - 22 * math.sin(2 * math.pi * i / 46)) for i in range(0, 47)], ACCEL, 1.9)
-    f.line(12, 16, 23, 16, MUTED, 1.2, "3 3")
-    f.line(12, 38 - 22 / math.sqrt(2), 56, 38 - 22 / math.sqrt(2), INK, 1.5, "4 3"); t(f, 59, 21, r"U_\text{eff}", INK, "start")
+def p_tehollinen(f):                 # a sine voltage: the peak u_0 and the effective value, 71 % of it
+    axes(f, "t", "u", 22, 34, 88, 5)
+    curve(f, [(22 + i, 34 - 15 * math.sin(2 * math.pi * i / 44)) for i in range(0, 45)], ACCEL, 1.9)
+    f.line(22, 19, 33, 19, MUTED, 1.2, "3 3"); t(f, 19, 19, "u_0", INK, "end", 12)
+    ue = 34 - 15 / math.sqrt(2)
+    f.line(22, ue, 55, ue, INK, 1.5, "4 3"); t(f, 57, ue, r"U_\text{eff}", INK, "start")
 
 
 def p_muuntaja(f):                   # an iron core with two coils
@@ -118,26 +120,26 @@ def p_polarisaatio(f):               # the Malus law graph: the intensity throug
 MAINS = [
     {"title": ["MAGNEETTI-", "KENTTÄ"], "f": r"B_\perp = B\sin\alpha", "branches": [
         {"label": [T("syntyy, kun virta"), T("kulkee johtimessa")], "boxes": [
-            {"k": "concept", "n": "johtimen kenttä", "f": r"B = \frac{\mu_0}{2\pi r}\,I", "pic": p_johtimen_b},
-            {"k": "concept", "n": "käämin kenttä", "f": r"B = N\,\frac{\mu_0}{\ell}\,I", "pic": p_kaamin_b}]},
+            {"k": "concept", "n": "suoran virtajohtimen magneettivuon tiheys", "f": r"B = \frac{\mu_0}{2\pi r}\,I", "pic": p_johtimen_b},
+            {"k": "concept", "n": "pitkän käämin magneettivuon tiheys", "f": r"B = N\,\frac{\mu_0}{\ell}\,I", "pic": p_kaamin_b}]},
         {"label": [T("kohdistaa voiman, kun"), T("liike ei ole kentän"), T("suuntainen")], "boxes": [
-            {"k": "concept", "n": "voima hiukkaseen", "f": r"F_\text{M} = QvB_\perp", "pic": p_voima_hiukkaseen},
-            {"k": "concept", "n": "voima johtimeen", "f": r"F_\text{M} = I\ell B_\perp", "pic": p_voima_johtimeen}]},
+            {"k": "concept", "n": "hiukkaseen kohdistuva magneettinen voima", "f": r"F_\text{M} = QvB_\perp", "pic": p_voima_hiukkaseen},
+            {"k": "concept", "n": "johtimeen kohdistuva magneettinen voima", "f": r"F_\text{M} = I\ell B_\perp", "pic": p_voima_johtimeen}]},
         {"label": [T("kääntää kohtisuoraan"), T("liikkuvan hiukkasen"), T("ympyräradalle")], "boxes": [
             {"k": "concept", "n": "ympyräradan säde", "f": r"r = \frac{mv}{QB}", "pic": p_ympyrarata}]},
     ]},
     {"title": ["MAGNEETTIVUO"], "f": r"\Phi = BA", "branches": [
-        {"label": [T("indusoi jännitteen,"), T("kun vuo muuttuu")], "boxes": [
-            {"k": "law", "n": "induktiojännite", "f": r"e = -N\frac{\Delta\Phi}{\Delta t}", "pic": p_induktio}]},
+        {"label": [T("indusoi käämiin"), T("jännitteen, kun se muuttuu")], "boxes": [
+            {"k": "law", "n": "käämiin indusoituva jännite", "f": r"e = -N\frac{\Delta\Phi}{\Delta t}", "pic": p_induktio}]},
         {"label": [T("muuttuu generaattorin"), T("pyörivässä käämissä")], "boxes": [
-            {"k": "concept", "n": "huippuarvo", "f": r"u_0 = NAB\cdot 2\pi f", "pic": p_generaattori},
-            {"k": "concept", "n": "tehollinen arvo", "f": r"U_\text{eff} = \frac{u_0}{\sqrt{2}}", "arrow": True, "pic": p_tehollinen}]},
+            {"k": "concept", "n": "vaihtojännitteen huippuarvo", "f": r"u_0 = NAB\cdot 2\pi f", "pic": p_generaattori},
+            {"k": "concept", "n": "vaihtojännitteen tehollinen arvo", "f": r"U_\text{eff} = \frac{u_0}{\sqrt{2}}", "arrow": True, "pic": p_tehollinen}]},
         {"label": [T("kulkee muuntajan"), T("molempien käämien läpi")], "boxes": [
             {"k": "concept", "n": "muuntaja", "f": r"\frac{N_1}{N_2} = \frac{U_1}{U_2}", "pic": p_muuntaja},
             {"k": "concept", "n": "häviöteho", "f": r"P_\text{h} = \frac{RP^2}{U^2}", "arrow": True, "pic": p_johtohavio}]},
     ]},
     {"title": ["VALO"], "f": r"c = f\lambda", "branches": [
-        {"label": [T("siirtyy aineesta"), T("toiseen")], "boxes": [
+        {"label": [T("taittuu, kun se siirtyy"), T("aineesta toiseen")], "boxes": [
             {"k": "law", "n": "taittumislaki", "f": r"\frac{\sin\alpha_1}{\sin\alpha_2} = \frac{n_2}{n_1}", "pic": p_taittuminen},
             {"k": "concept", "n": "rajakulma", "f": r"\sin\alpha_\text{r} = \frac{n_2}{n_1}", "arrow": True, "pic": p_kokonaisheijastus}]},
         {"label": [T("käyttäytyy aaltona")], "boxes": [

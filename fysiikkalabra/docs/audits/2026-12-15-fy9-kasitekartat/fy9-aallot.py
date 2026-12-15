@@ -31,7 +31,7 @@ def p_heiluri(f):                    # a pendulum of length l swung by the angle
     a = math.radians(35); bx, by = 46 + 42 * math.sin(a), 6 + 42 * math.cos(a)
     f.line(46, 6, bx, by, INK, 1.5); ball(f, bx, by, 6)
     f.path(f"M46,34 A28,28 0 0 0 {n(46 + 28 * math.sin(a))},{n(6 + 28 * math.cos(a))}", "none", INK, 1.5)
-    t(f, 51, 21, r"\theta", INK); t(f, 34, 34, "l", INK, "end")
+    t(f, 51, 21, r"\theta", INK); t(f, 62, 17, "l", INK, "start")                 # beside the string, whose length it is
 def p_aalto(f):                      # a wave travelling to the right: the wavelength and the speed
     f.line(6, 28, 86, 28, RULE, 1.2)
     wave(f, 6, 86, 28, 8, 32)
@@ -111,9 +111,9 @@ MAINS = [
     {"title": ["VÄRÄHTELY"], "f": r"f = \frac{1}{T}", "branches": [
         {"label": [T("jousen voima vie kohti"), T("tasapainoa, jolloin")], "boxes": [
             {"k": "concept", "n": "harmoninen voima", "f": r"\overline{F} = -k\overline{x}", "pic": p_jousivoima},
-            {"k": "concept", "n": "jousen jaksonaika", "f": r"T = 2\pi\sqrt{\frac{m}{k}}", "arrow": True, "pic": p_jakso_jousi}]},
+            {"k": "concept", "n": "harmonisen värähtelijän jaksonaika", "f": r"T = 2\pi\sqrt{\frac{m}{k}}", "arrow": True, "pic": p_jakso_jousi}]},
         {"label": [T("heilurilla, kun"), T("kulma on pieni")], "boxes": [
-            {"k": "concept", "n": "heilurin jaksonaika", "f": r"T = 2\pi\sqrt{\frac{l}{g}}", "pic": p_heiluri}]},
+            {"k": "concept", "n": "matemaattisen heilurin jaksonaika", "f": r"T = 2\pi\sqrt{\frac{l}{g}}", "pic": p_heiluri}]},
     ]},
     {"title": ["AALTO"], "branches": [
         {"label": [r"\text{etenee nopeudella }v\text{,}", T("jonka väliaine määrää")], "boxes": [
@@ -128,11 +128,11 @@ MAINS = [
     {"title": ["ÄÄNI"], "branches": [
         {"label": [T("kahdesta lähes samasta"), T("taajuudesta syntyy")], "boxes": [
             {"k": "concept", "n": "huojunta", "f": r"f_\text{H} = |f_1 - f_2|", "pic": p_huojunta}]},
-        {"label": [T("kuultu taajuus muuttuu,"), T("kun lähde liikkuu")], "boxes": [
+        {"label": [T("Dopplerin ilmiössä"), T("kuultu taajuus muuttuu,"), T("kun lähde liikkuu")], "boxes": [
             {"k": "concept", "n": "lähde lähestyy", "f": r"f = f_0\,\frac{v}{v - v_\text{L}}", "pic": p_kohti},
             {"k": "concept", "n": "lähde loittonee", "f": r"f = f_0\,\frac{v}{v + v_\text{L}}", "pic": p_pois}]},
         {"label": [T("voimakkuutta kuvaa")], "boxes": [
             {"k": "concept", "n": "intensiteetti", "f": r"I = \frac{P}{A}", "pic": p_intensiteetti},
-            {"k": "concept", "n": "intensiteettitaso", "f": r"L = 10\lg\left(\frac{I}{I_0}\right)\,\text{dB}", "arrow": True, "pic": p_taso}]},
+            {"k": "concept", "n": "äänen intensiteettitaso", "f": r"L = 10\lg\left(\frac{I}{I_0}\right)\,\text{dB}", "arrow": True, "pic": p_taso}]},
     ]},
 ]

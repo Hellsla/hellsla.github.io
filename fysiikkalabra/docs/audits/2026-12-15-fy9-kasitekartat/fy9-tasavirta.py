@@ -32,7 +32,7 @@ def p_resistanssi(f):                # a wire: length, cross-section area
 def p_jannitehavio(f):               # a resistor in a circuit: the voltage over it, the current through it
     w(f, (10, 20), (34, 20)); res(f, 46, 20, L=24); w(f, (58, 20), (78, 20), (78, 52), (10, 52), (10, 39)); w(f, (10, 33), (10, 20))
     cell(f, 10, 36); t(f, 46, 9, "R", INK, "middle", 12)
-    dim_h(f, 34, 58, 34, "U", 9); vel(f, 70, 30, 70, 44, INK)
+    dim_h(f, 34, 58, 34, "U", 9); vel(f, 70, 30, 70, 44, INK); t(f, 65, 38, "I", INK, "end")
 def p_napa(f):                       # the (I, U) graph of a battery: a falling line from E
     axes(f, "I", "U", x0=20); curve(f, [(20, 22), (76, 50)], INK, 2.2)
     t(f, 17, 22, "E", INK, "end")
@@ -78,22 +78,22 @@ MAINS = [
         {"label": [r"\text{varaus }\Delta Q\text{ kulkee}", r"\text{ajassa }\Delta t"], "boxes": [
             {"k": "concept", "n": "sähkövirta", "f": r"I = \frac{\Delta Q}{\Delta t}", "pic": p_virta}]},
         {"label": [T("resistanssi riippuu"), T("johtimen mitoista"), T("ja aineesta")], "boxes": [
-            {"k": "concept", "n": "resistanssi", "f": r"R = \rho\,\frac{\ell}{A}", "pic": p_resistanssi},
-            {"k": "concept", "n": "jännitehäviö", "f": r"U = RI", "arrow": True, "pic": p_jannitehavio}]},
+            {"k": "concept", "n": "johtimen resistanssi", "f": r"R = \rho\,\frac{\ell}{A}", "pic": p_resistanssi},
+            {"k": "concept", "n": "jännitehäviö johtimessa", "f": r"U = RI", "arrow": True, "pic": p_jannitehavio}]},
         {"label": [T("lähteen napajännite"), T("pienenee, kun"), T("virta kasvaa")], "boxes": [
             {"k": "concept", "n": "napajännite", "f": r"U = E - R_\text{s}I", "pic": p_napa}]},
     ]},
     {"title": ["KYTKENNÄT"], "branches": [
         {"label": [T("kokonaisresistanssi on")], "boxes": [
-            {"k": "concept", "n": "sarjaan kytketyt", "f": r"R_\text{kok} = \Sigma R", "pic": p_sarja},
-            {"k": "concept", "n": "rinnan kytketyt", "f": r"\frac{1}{R_\text{kok}} = \Sigma\frac{1}{R}", "pic": p_rinnan}]},
+            {"k": "concept", "n": "sarjaan kytketyt vastukset", "f": r"R_\text{kok} = \Sigma R", "pic": p_sarja},
+            {"k": "concept", "n": "rinnan kytketyt vastukset", "f": r"\frac{1}{R_\text{kok}} = \Sigma\frac{1}{R}", "pic": p_rinnan}]},
         {"label": [T("haarapisteessä ja"), T("silmukassa pätevät")], "boxes": [
             {"k": "law", "n": "Kirchhoffin 1. laki", "f": r"\Sigma I_\text{t} = \Sigma I_\text{l}", "pic": p_kirchhoff1},
             {"k": "law", "n": "Kirchhoffin 2. laki", "f": r"\Sigma \Delta V = 0", "pic": p_kirchhoff2}]},
     ]},
     {"title": ["TEHO JA", "ENERGIA"], "f": r"P = \frac{W}{\Delta t}", "branches": [
         {"label": [T("komponentissa teho on")], "boxes": [
-            {"k": "concept", "n": "tehonkulutus", "f": r"P = UI", "pic": p_teho},
+            {"k": "concept", "n": "tehonkulutus johtimessa", "f": r"P = UI", "pic": p_teho},
             {"k": "concept", "n": "vastuksen teho", "f": r"P = RI^2", "arrow": True, "pic": p_vastus}]},
         {"label": [T("akun energia on")], "boxes": [
             {"k": "concept", "n": "sähköenergia", "f": r"W = UQ", "pic": p_akku}]},

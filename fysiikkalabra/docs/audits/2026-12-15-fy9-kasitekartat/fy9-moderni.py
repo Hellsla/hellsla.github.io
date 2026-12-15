@@ -77,7 +77,7 @@ MAINS = [
         {"label": [T("nopeus riippuu"), T("puoliintumisajasta")], "boxes": [
             {"k": "concept", "n": "hajoamisvakio", "f": r"\lambda = \frac{\ln 2}{T_{1/2}}", "pic": p_hajoamisvakio}]},
         {"label": [T("vapauttaa energiaa,"), T("koska massa pienenee")], "boxes": [
-            {"k": "concept", "n": "vapautuva energia", "f": r"E = \Delta m c^2", "pic": p_massaero}]},
+            {"k": "concept", "n": "ydinreaktiossa vapautuva energia", "f": r"E = \Delta m c^2", "pic": p_massaero}]},
     ]},
     {"title": ["SÄTEILY"], "f": r"D = \frac{E}{m}", "branches": [
         {"label": [T("annos painotetaan"), T("säteilylajin mukaan")], "boxes": [

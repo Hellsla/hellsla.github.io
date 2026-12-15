@@ -13,7 +13,8 @@ def sheet(uid):
     for i, b in enumerate(boxes):
         x, y = 8 + (i % COLS) * cw, 8 + (i // COLS) * ch
         f.add(f'<g transform="translate({x},{y}) scale({S})">'); f.rect(0, 0, K.PW, K.PH, {"concept": K.SAND_LIGHT, "law": K.LAW_FILL}[b["k"]], K.RULE, 0.6, 3); b["pic"](f); f.add("</g>")
-        f.tex(x + K.PW * S / 2, y + K.PH * S + 16, K.name_tex(b), "middle", K.INK, size=17)
+        wn = K.width(K.name_tex(b), 17)                 # a long name is set smaller, so that it stays under its own picture
+        f.tex(x + K.PW * S / 2, y + K.PH * S + 16, K.name_tex(b), "middle", K.INK, size=17 if wn <= cw - 6 else round(17 * (cw - 6) / wn, 1))
     tmp = tempfile.mkdtemp(prefix="kk-"); html = os.path.join(tmp, "arkki.html")
     open(html, "w").write(render.HEAD + f.svg("kasitekartta") + render.TAIL)
     render.node("shot", html, os.path.join(HERE, "kuvat", f"{uid}-kuvat.png"), str(COLS * cw + 28))

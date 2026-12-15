@@ -22,7 +22,7 @@ def p_momentti(f):                   # a spanner turns a nut: the force at the e
 
 def p_voimat(f):                     # a crate at rest: the support force from the surface and the weight from the centre
     floor(f, 40); crate(f, 28, 40, 40, 18)
-    force(f, 42, 40, 42, 10); t(f, 32, 12, r"\overline{N}", FORCE)
+    force(f, 42, 40, 42, 15); t(f, 32, 17, r"\overline{N}", FORCE)             # as long as the weight: the forces balance
     force(f, 54, 31, 54, 56); t(f, 65, 51, r"\overline{G}", FORCE)
 
 
@@ -31,7 +31,7 @@ def p_momentit(f):                   # a balanced seesaw: the heavy load near th
     f.rect(8, 24, 78, 4, SAND, GRAIN, 1.5, 1)
     crate(f, 22, 24, 16, 14); crate(f, 72, 24, 9, 8)
     force(f, 30, 28, 30, 48); t(f, 19, 40, r"\overline{F}_1", FORCE)
-    force(f, 76.5, 28, 76.5, 39); t(f, 66, 40, r"\overline{F}_2", FORCE)
+    force(f, 76.5, 28, 76.5, 43); t(f, 66, 40, r"\overline{F}_2", FORCE)      # F1 r1 = F2 r2: 20 * 20 = 15 * 26,5
 
 
 def p_ratanopeus(f):                 # a turntable: a point on the rim moves with v, the disc turns with omega

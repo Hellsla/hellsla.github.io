@@ -44,7 +44,9 @@ Esimerkki (mallijakso, jonka kuvat opettaja on jo kommentoinut kerran):
   `python3 tarkista.py` vertaa ne koneellisesti. Kaksi kaavaa on jaksossa johdon viimeisenä muotona eikä omana
   kaavanaan, ja ne on tarkistettu käsin: siirtojohdon häviöteho $P_\text{h} = \frac{RP^2}{U^2}$ (`fy9-magnetismi-valo`)
   ja pistemäisen lähteen annosnopeuksien suhde (`fy9-moderni`).
-- Termit ovat jakson omia. Siksi sama suure $\Delta x$ on jaksossa `fy9-mittaaminen` ”mittausepävarmuus” ja jaksossa
+- Laatikon nimi on kaavan MAFY-nimi (`docs/fy9/kaavanimet.tsv`) aina, kun kaavalla on sellainen, esimerkiksi
+  ”johtimen resistanssi”, ”sarjaan kytketyt vastukset” ja ”matemaattisen heilurin jaksonaika”. Muut nimet ovat
+  jakson omia termejä. Siksi sama suure $\Delta x$ on jaksossa `fy9-mittaaminen` ”mittausepävarmuus” ja jaksossa
   `fy9-kokeellisuus` ”virhearvio”, ja kelvinlämpötilan kaavassa on yksikkö vain jaksossa `fy9-kaasut`.
 - Kuvissa noudatetaan opettajan korjausta 2026-12-15: kitka piirretään kosketuspinnalta pinnan suuntaan ja nopeus
   kappaleen yläpuolelle keskelle.
@@ -66,6 +68,22 @@ Esimerkki (mallijakso, jonka kuvat opettaja on jo kommentoinut kerran):
 - Kytkentälauseella ei ole taustaväriä (opettaja 2026-12-15: ”tuo tekstin taustaväri on outo”): viiva kulkee ehjänä ja
   lause on sen ylä- ja alapuolella. Luonnoskuvat piirretään sivuston omalle pohjavärille (`--bg`, #f7f3ec), jolla kartta sivullakin on.
 - Jakson kuvat suurennettuina yhdellä arkilla: `kuvat/<jakso>-kuvat.png` (`python3 arkki.py --all`).
+
+## Viimeinen läpikäynti (opettaja 2026-12-15: ”käy vielä kerran läpi onko kuvat parhaat mahdolliset ja onko kaikki tekstit yms. parhaat”)
+
+- **Nimet.** 22 laatikon nimi oli oma lyhenne (”resistanssi”, ”sarjaan”, ”jousi ja punnus”); ne ovat nyt MAFY-nimet.
+- **Kytkentälauseet.** Dopplerin ilmiö mainitaan nimeltä, magneettivuo ”indusoi käämiin jännitteen, kun se muuttuu”
+  ja valo ”taittuu, kun se siirtyy aineesta toiseen”.
+- **Voimanuolten pituudet.** Tasapainossa nuolet ovat yhtä pitkät: laskuvarjohyppääjän $\overline{F}_\text{v}$ ja
+  $\overline{G}$, levossa olevan laatikon $\overline{N}$ ja $\overline{G}$. Keinulaudalla $F_1 r_1 = F_2 r_2$ myös
+  piirrettynä (20 · 20 = 15 · 26,5).
+- **Puuttuvat tai väärässä paikassa olleet nimiöt.** Ympyräradan säteen kuvassa on nyt $r$, ideaalikaasun kuvassa $p$,
+  jännitehäviön kuvassa $I$; heilurin $l$ on langan vieressä; tehollisen arvon kuvassa $u_0$ on akselin vieressä eikä
+  käyrä mene kehyksen yli; lämpötasapainon $Q$ ei koske nuoleen.
+- **Sama asia samalla kuvalla.** Lämpöopin 1. pääsääntö ja lämpömittarin kaksi asteikkoa piirretään jaksoissa
+  `fy9-lampo` ja `fy9-kaasut` samalla funktiolla (`first_law`, `two_scales`).
+- Kaikki 14 kuva-arkkia katsottiin suurennettuina tämän jälkeen. Leveistä kartoista katsottiin `fy9-aallot` ja
+  `fy9-magnetismi-valo`, puhelinasetteluista `fy9-tasavirta`; muissa luotetaan `render.py`:n tarkistukseen.
 
 ## Tiedostot
 

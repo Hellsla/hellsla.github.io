@@ -57,9 +57,9 @@ def p_rinne(f):                      # a crate on a slope: the weight and its co
 
 
 def p_ilma(f):                       # a parachutist falling at constant speed: air resistance up, weight down
-    group(f, 46, 14, 0, .9); parachute(f, 0, 0); end(f)
-    force(f, 46, 14, 46, 1.5); t(f, 61, 8, r"\overline{F}_\text{v}", FORCE)
-    force(f, 46, 40, 46, 57); t(f, 57, 51, r"\overline{G}", FORCE)
+    group(f, 46, 16, 0, .85); parachute(f, 0, 0); end(f)
+    force(f, 46, 16, 46, 2); t(f, 61, 9, r"\overline{F}_\text{v}", FORCE)             # equally long: at the terminal speed the forces balance
+    force(f, 46, 42, 46, 56); t(f, 57, 50, r"\overline{G}", FORCE)
     vel(f, 16, 20, 16, 40); t(f, 16, 49, r"\overline{v}", VELOCITY)
 
 

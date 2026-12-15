@@ -24,10 +24,10 @@ def dots(f, pts, col=INK):
     for x, y in pts: f.circle(x, y, 2.2, col, None)
 
 
-def p_tila(f):                       # a closed vessel of gas: amount n, volume V, temperature T
+def p_tila(f):                       # a closed vessel of gas: pressure p, volume V, amount n, temperature T
     f.rect(12, 8, 44, 30, WHITE, INK, 1.9, 3)
     dots(f, [(20, 14), (34, 14), (48, 18), (22, 30), (40, 30), (50, 32), (24, 22)])
-    t(f, 34, 49, "V"); t(f, 70, 23, "T", HEAT); t(f, 34, 22, "n", INK, "middle", 12)
+    t(f, 34, 49, "V"); t(f, 70, 15, "p"); t(f, 70, 32, "T", HEAT); t(f, 34, 22, "n", INK, "middle", 12)     # all four quantities of pV = nRT
 
 
 def p_kaksi(f):                      # a gas goes from state 1 to state 2 in a cylinder with a piston
@@ -39,11 +39,7 @@ def p_kaksi(f):                      # a gas goes from state 1 to state 2 in a c
     vel(f, 38, 33, 50, 33, INK, 1.6)
 
 
-def p_kelvin(f):                     # thermometer with two scales
-    f.path("M30,8 a5,5 0 0 1 10,0 V38 a9,9 0 1 1 -10,0 Z", WHITE, INK, 1.6)
-    f.line(35, 20, 35, 46, HOT, 4, cap="round"); f.circle(35, 47, 6, HOT, None)
-    for y in (14, 24, 34): f.line(41, y, 47, y, INK, 1.5); f.line(23, y, 29, y, INK, 1.5)
-    t(f, 14, 24, r"\theta", INK, "middle", 13); t(f, 64, 24, "T", INK, "middle", 13)
+def p_kelvin(f): two_scales(f)
 
 
 def p_tyo(f):                        # (V, p) graph: constant pressure, the area under it is the work
@@ -52,12 +48,7 @@ def p_tyo(f):                        # (V, p) graph: constant pressure, the area
     f.line(12, 22, 30, 22, MUTED, 1.2, "3 3")
 
 
-def p_paasaanto(f):                  # piston: work W done on gas, heat Q in
-    f.rect(16, 28, 32, 24, SAND_LIGHT, None, 0)
-    f.path("M16,8 V52 H48 V8", "none", INK, 1.9)
-    f.rect(16, 23, 32, 5, GREY, INK, 1.6)
-    force(f, 32, 6, 32, 20, FORCE); t(f, 54, 13, "W", FORCE, "start")
-    vel(f, 86, 40, 52, 40, ACCEL); t(f, 70, 50, "Q", ACCEL)
+def p_paasaanto(f): first_law(f)
 
 
 def p_kone(f):                       # a heat engine between a hot and a cold reservoir: Q1 in, work out, Q2 out
@@ -92,7 +83,7 @@ MAINS = [
     ]},
     {"title": ["KAASUN TYÖ"], "branches": [
         {"label": [T("vakiopaineessa laajeneva"), T("kaasu tekee työn")], "boxes": [
-            {"k": "concept", "n": "laajenemistyö", "f": r"W_\text{k} = p\Delta V", "pic": p_tyo}]},
+            {"k": "concept", "n": "kaasun tekemä laajenemistyö", "f": r"W_\text{k} = p\Delta V", "pic": p_tyo}]},
         {"label": [T("sisäenergiaa muuttavat"), T("lämpö ja kaasuun"), r"\text{tehty työ }W"], "boxes": [
             {"k": "law", "n": "lämpöopin 1. pääsääntö", "f": r"\Delta U = Q + W", "pic": p_paasaanto}]},
         {"label": [T("lämpövoimakoneessa työn"), T("osuus otetusta lämmöstä on")], "boxes": [

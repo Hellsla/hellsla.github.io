@@ -57,16 +57,16 @@ MAINS = [
         {"label": [T("kohdistaa varauksiin"), T("voiman")], "boxes": [
             {"k": "law", "n": "Coulombin voiman suuruus", "f": r"F_E = k\,\frac{Q_1 Q_2}{r^2}", "pic": p_coulomb}]},
         {"label": [T("on levyjen välissä"), T("homogeeninen, jolloin")], "boxes": [
-            {"k": "concept", "n": "jännite", "f": r"U = Ed", "pic": p_homogeeninen}]},
+            {"k": "concept", "n": "jännite homogeenisessa sähkökentässä", "f": r"U = Ed", "pic": p_homogeeninen}]},
         {"label": [T("tekee työtä, kun"), T("varaus siirtyy")], "boxes": [
-            {"k": "concept", "n": "potentiaali", "f": r"V = \frac{E_\text{p}}{Q}", "pic": p_potentiaali},
-            {"k": "concept", "n": "kentän tekemä työ", "f": r"W = QU", "arrow": True, "pic": p_tyo}]},
+            {"k": "concept", "n": "sähkökentän potentiaali", "f": r"V = \frac{E_\text{p}}{Q}", "pic": p_potentiaali},
+            {"k": "concept", "n": "sähkökentän tekemä työ", "f": r"W = QU", "arrow": True, "pic": p_tyo}]},
     ]},
     {"title": ["KONDEN-", "SAATTORI"], "f": r"Q = CU", "branches": [
         {"label": [T("kapasitanssi riippuu"), T("levyistä ja eristeestä")], "boxes": [
-            {"k": "concept", "n": "levykondensaattori", "f": r"C = \varepsilon_0\varepsilon_\text{r}\,\frac{A}{d}", "pic": p_kapasitanssi}]},
+            {"k": "concept", "n": "levykondensaattorin kapasitanssi", "f": r"C = \varepsilon_0\varepsilon_\text{r}\,\frac{A}{d}", "pic": p_kapasitanssi}]},
         {"label": [T("varastoi energiaa")], "boxes": [
-            {"k": "concept", "n": "varastoitu energia", "f": r"W = \tfrac12 CU^2", "pic": p_energia}]},
+            {"k": "concept", "n": "kondensaattorin energia", "f": r"W = \tfrac12 CU^2", "pic": p_energia}]},
         {"label": [T("kestää, kunnes"), r"E = E_\text{max}"], "boxes": [
             {"k": "concept", "n": "suurin jännite", "f": r"U_\text{max} = E_\text{max}d", "pic": p_lapilyonti}]},
     ]},
