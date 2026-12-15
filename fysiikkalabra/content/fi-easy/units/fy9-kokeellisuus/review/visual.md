@@ -1,19 +1,25 @@
 VERDICT: PASS
-CONTENT-HASH: 6db158cb3141889a
+CONTENT-HASH: c08a202ba4f54e83
+
+Delta review of the changed tasks under B 312; the rest not re-judged.
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+- None worth changing.
 
 ## Checked
-- Round 6 visual delta only: the two re-broken calculation chains, rendered at 360 px in headless Chrome with the page's own KaTeX.
-- Crate weight chain G = mg = 20 kg · 9,81 m/s² = 196 N (#kertaus-teoria): three aligned rows, `=` under `=`, no clipping (display 326/326 px), no page overflow (document scrollWidth 360).
-- s9 solution percentage chain (mj-narrow): four rows aligned at `=` and `≈`, no right shift, 276 px in a 278 px container, no scroll, no KaTeX errors.
-- s9 rubric criterion detail (mj-narrow): three rows aligned, 271 px in a 273 px container, no scroll.
-- The solution and rubric chains sit in collapsed panels, so I made them visible and ran KaTeX on those spans myself.
-- Captures opened: k0.png, u0.png, u1.png (scratchpad).
+- All [NEW/CHANGED] criteria texts in fi-easy (s1 a-c, s2 c, s3 b-c, s4 c, s5 a-c, s7 d, s8 b): numbers with units in LaTeX, decimal comma/point per language, fractions, percent and degree signs well-formed.
+- Symbols consistent: mu_0, alpha_0, F, m, g; b = kr with r, k, d; P, t, c, m, Delta T; no symbol used for two quantities. Same meaning and numbers as fi (fi-easy only splits sentences; en matches fi).
 
-## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+## Layout re-review (B 312, formulas moved into aligned blocks, no change to numbers or physics)
+
+## Blocking
+None.
+
+## Polish
+- Minor: the full stop after the closing `$$` falls outside the maths and may render as a lone "." on its own line. Put it inside the block (`\\ ... \text{kJ}.`) or drop it. The same in all three languages.
+
+## Checked
+- diff.patch only: the aligned block is well-formed, with `\,` thin spaces, upright `\text` units, `\cdot`, and a decimal comma where the language needs it (fi, fi-easy). The lead-in sentence ending in "ja" / "and" still reads into the block. The three languages match in structure. I opened no captures.
