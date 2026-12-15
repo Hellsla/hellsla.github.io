@@ -1,0 +1,101 @@
+"""Concept map of the unit fy9-kaasut, Paine, kaasut ja lämpövoimakone (draft, work queue 95.0)."""
+from kasitekartta import *
+
+
+def tank(f, label=True):
+    f.rect(12, 22, 62, 30, WATER_LIGHT, None, 0)
+    f.path("M12,14 V52 H74 V14", "none", INK, 2.5)
+    f.line(12, 22, 74, 22, WATER, 2)
+
+
+def p_neste(f):                      # depth h in a liquid of density rho
+    tank(f); f.circle(34, 44, 2.5, INK, None); dim_v(f, 34, 22, 44, "h", -1)
+    t(f, 58, 38, r"\rho")
+
+
+def p_kokonais(f):                   # air presses on the surface: p_0 plus the liquid's pressure
+    tank(f); f.line(12, 22, 74, 22, WATER, 2)
+    for x in (30, 54): force(f, x, 3, x, 19)
+    t(f, 42, 10, r"p_0", FORCE, "middle", 12)
+    f.circle(34, 44, 2.5, INK, None); dim_v(f, 34, 22, 44, "h", -1)
+
+
+def dots(f, pts, col=INK):
+    for x, y in pts: f.circle(x, y, 2.2, col, None)
+
+
+def p_tila(f):                       # a closed vessel of gas: amount n, volume V, temperature T
+    f.rect(12, 8, 44, 30, WHITE, INK, 2.5, 3)
+    dots(f, [(20, 14), (34, 14), (48, 18), (22, 30), (40, 30), (50, 32), (24, 22)])
+    t(f, 34, 49, "V"); t(f, 70, 23, "T", HEAT); t(f, 34, 22, "n", INK, "middle", 12)
+
+
+def p_kaksi(f):                      # a gas goes from state 1 to state 2 in a cylinder with a piston
+    for x0, top, lab, vx in ((6, 30, "V_1", 18), (52, 16, "V_2", 64)):
+        f.rect(x0, top, 30, 44 - top, SAND_LIGHT, None, 0)
+        f.path(f"M{x0},8 V44 H{x0 + 30} V8", "none", INK, 2.5)
+        f.rect(x0, top - 5, 30, 5, GREY, INK, 2)
+        t(f, vx, 51, lab, INK, "middle", 12)
+    vel(f, 38, 33, 50, 33, INK, 2)
+
+
+def p_kelvin(f):                     # thermometer with two scales
+    f.path("M30,8 a5,5 0 0 1 10,0 V38 a9,9 0 1 1 -10,0 Z", WHITE, INK, 2)
+    f.line(35, 20, 35, 46, HOT, 4, cap="round"); f.circle(35, 47, 6, HOT, None)
+    for y in (14, 24, 34): f.line(41, y, 47, y, INK, 1.5); f.line(23, y, 29, y, INK, 1.5)
+    t(f, 14, 24, r"\theta", INK, "middle", 13); t(f, 64, 24, "T", INK, "middle", 13)
+
+
+def p_tyo(f):                        # (V, p) graph: constant pressure, the area under it is the work
+    f.path("M30,22 H68 V50 H30 Z", FORCE_LIGHT, FORCE, 2)
+    axes(f, "V", "p"); t(f, 49, 38, "W")
+    f.line(12, 22, 30, 22, MUTED, 1.2, "3 3")
+
+
+def p_paasaanto(f):                  # piston: work W done on gas, heat Q in
+    f.rect(16, 28, 32, 24, SAND_LIGHT, None, 0)
+    f.path("M16,8 V52 H48 V8", "none", INK, 2.5)
+    f.rect(16, 23, 32, 5, GREY, INK, 2)
+    force(f, 32, 6, 32, 20, FORCE); t(f, 41, 15, "W", FORCE, "start")
+    vel(f, 86, 40, 52, 40, ACCEL); t(f, 70, 29, "Q", ACCEL)
+
+
+def p_kone(f):                       # heat engine: Q1 in, W out, Q2 out
+    f.rect(26, 20, 28, 20, GREY, INK, 2, 3)
+    vel(f, 40, 2, 40, 17, ACCEL); t(f, 28, 9, r"Q_1", ACCEL, "end")
+    force(f, 56, 30, 80, 30); t(f, 68, 21, "W", FORCE)
+    vel(f, 40, 42, 40, 57, ACCEL); t(f, 28, 51, r"Q_2", ACCEL, "end")
+
+
+def p_kierros(f):                    # the heat Q1 splits into the work W and the heat Q2
+    f.rect(30, 6, 22, 18, FORCE_LIGHT, FORCE, 2)
+    f.rect(30, 24, 22, 30, SAND_LIGHT, GRAIN, 2)
+    dim_v(f, 24, 6, 54, r"Q_1", -1)
+    t(f, 56, 15, "W", FORCE, "start"); t(f, 56, 39, r"Q_2", GRAIN, "start", 12)
+
+
+MAINS = [
+    {"title": ["PAINE"], "f": r"p = \frac{F}{A}", "branches": [
+        {"label": [T("kasvaa nesteessä"), T("syvyyden mukana")], "boxes": [
+            {"k": "concept", "n": "hydrostaattinen paine", "f": r"p = \rho g h", "pic": p_neste}]},
+        {"label": [T("lisäksi pinnan paine"), r"\text{ilmanpaine }p_0"], "boxes": [
+            {"k": "concept", "n": "kokonaispaine", "f": r"p_0 + \rho g h", "pic": p_kokonais}]},
+    ]},
+    {"title": ["KAASUN", "TILA"], "branches": [
+        {"label": [T("kuvaa kaasun, kun"), T("ainemäärä tunnetaan")], "boxes": [
+            {"k": "law", "n": "ideaalikaasun tilanyhtälö", "f": r"pV = nRT", "pic": p_tila}]},
+        {"label": [T("tilanmuutoksessa, kun"), T("ainemäärä pysyy samana")], "boxes": [
+            {"k": "law", "n": "tilanyhtälö vakioainemäärälle", "f": r"\frac{pV}{T} = \text{vakio}", "pic": p_kaksi}]},
+        {"label": [T("vaatii lämpötilan"), T("kelvineinä")], "boxes": [
+            {"k": "concept", "n": "kelvinlämpötila", "f": r"T = \theta + 273{,}15\,\text{K}", "pic": p_kelvin}]},
+    ]},
+    {"title": ["LÄMPÖ JA", "TYÖ"], "branches": [
+        {"label": [T("muuttaa sisäenergiaa, kun"), T("kaasu tekee työn")], "boxes": [
+            {"k": "concept", "n": "laajenemistyö", "f": r"W = p\Delta V", "pic": p_tyo},
+            {"k": "law", "n": "lämpöopin 1. pääsääntö", "f": r"\Delta U = Q + W", "arrow": True, "pic": p_paasaanto}]},
+        {"label": [T("on työn osuus"), T("otetusta lämmöstä")], "boxes": [
+            {"k": "concept", "n": "lämpövoimakoneen hyötysuhde", "f": r"\eta = \frac{W}{Q_1}", "pic": p_kone}]},
+        {"label": [T("kierroksessa"), r"\text{ja }\Delta U = 0"], "boxes": [
+            {"k": "law", "n": "koneen tekemä työ", "f": r"W_\text{k} = Q_1 - Q_2", "pic": p_kierros}]},
+    ]},
+]
