@@ -181,14 +181,14 @@ MAINS = [
     ]},
     {"title": ["TULOSTEN", "LUOTETTAVUUDEN", "ARVIOINTI"], "branches": [
         {"label": [T("päättelee hajonnasta,"), T("kuinka suuri on")], "boxes": [
-            {"k": "concept", "n": "satunnaisvirhe", "c": [T("pisteet suoran molemmin puolin;"), T("toistot ja sovitus vaimentavat")],
+            {"k": "concept", "n": "satunnaisvirhe", "c": [T("pisteet suoran molemmin puolin;"), T("toistot ja sovitus pienentävät vaikutusta")],
              "pic": p_satunnais, "frame": FIT_WIDE}]},
         {"label": [T("kysyy, vääristääkö"), T("kaikkia tuloksia")], "boxes": [
             {"k": "concept", "n": "systemaattinen virhe", "c": [rf"\text{{jos jokainen }}{PIT}\text{{ on säteen }}r\text{{ verran lyhyt,}}", r"\text{suora siirtyy (}b = kr\text{), mutta }k\text{ säilyy}"],
              "pic": p_systemaattinen}]},
         {"label": [T("laskee, kuinka suuri on")], "boxes": [
             {"k": "concept", "n": "suhteellinen epävarmuus", "f": r"\varepsilon = \frac{\Delta x}{|\bar{x}|}",
-             "c": [r"\text{sama ajanoton epävarmuus }{\pm}0{,}2\,\text{s:}", r"\text{ajasta }1{,}0\,\text{s osuus on }20\,\%\text{, ajasta }10{,}0\,\text{s }2\,\%"],
+             "c": [r"\text{sama ajanoton epävarmuus }{\pm}0{,}2\,\text{s:}", r"\text{ajasta }1{,}0\,\text{s se on }20\,\%\text{, ajasta }10{,}0\,\text{s }2\,\%"],
              "pic": p_suhteellinen, "frame": SUHT_FRAME}]},
         {"label": [T("päättyy perusteltuun"), T("ehdotukseen:")], "boxes": [
             {"k": "concept", "n": "mittausmenetelmän parantaminen", "f": r"T = \frac{t_{10}}{10}",

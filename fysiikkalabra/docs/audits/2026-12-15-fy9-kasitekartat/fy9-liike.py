@@ -140,7 +140,7 @@ MAINS = [
              "c": [T("määritelmä: pätee myös,"), T("kun kiihtyvyys muuttuu")], "pic": p_keskikiihtyvyys, "frame": KK_FRAME}]},
         {"label": [T("erottavat paikan muutoksen ja"), T("reitin pituuden; pari on")], "boxes": [
             {"k": "concept", "n": "siirtymä ja matka", "f": [r"\Delta x = A_1 - A_2", r"s = A_1 + A_2"],
-             "c": [r"A_1\text{, }A_2\text{: alojen suuruudet; akselin alapuolinen}", T("vähennetään siirtymässä, lisätään matkassa")], "pic": p_matka, "frame": MATKA_FRAME}]},
+             "c": [r"A_1\text{, }A_2\text{: alojen suuruudet; alapuolinen ala}", T("vähennetään siirtymässä, lisätään matkassa")], "pic": p_matka, "frame": MATKA_FRAME}]},
     ]},
     {"title": ["LIIKKEEN", "MALLI"], "branches": [
         {"label": [T("on yksinkertaisimmillaan")], "boxes": [

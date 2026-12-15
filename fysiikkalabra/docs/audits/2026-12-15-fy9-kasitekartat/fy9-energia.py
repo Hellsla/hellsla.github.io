@@ -146,20 +146,20 @@ MAINS = [
         {"label": [T("säilyy: mekaanisen energian"), T("vähetessä kasvaa yhtä paljon")], "boxes": [
             {"k": "concept", "n": "sisäenergia", "f": r"E_{\text{p}0} + E_{\text{k}0} = E_\text{p} + E_\text{k} + \Delta U",
              "c": [T("kitka ja ilmanvastus muuttavat"), T("mekaanista energiaa sisäenergiaksi")], "pic": p_sisa}]},
-        {"label": [T("siirtyy, kun voima vaikuttaa"), T("matkalla: määrän kertoo")], "boxes": [
+        {"label": [T("siirtyy, kun työtä tekee voiman"), T("siirtymän suuntainen komponentti:")], "boxes": [
             {"k": "concept", "n": "voiman tekemä työ", "f": r"W = Fs\cos\alpha",
              "c": [r"\alpha\text{ on voiman ja siirtymän välinen kulma;}", r"\text{kuvassa }\alpha = 0\text{, joten }W = Fs"], "see": "fy9-sailymislait", "pic": p_tyo}]},
         {"label": [T("saadaan polttoaineesta:"), T("sen määrä on")], "boxes": [
             {"k": "concept", "n": "palamisessa vapautuva lämpö", "f": r"Q = Hm",
              "c": [T("kun polttoaine palaa täydellisesti;"), r"H\text{ on lämpöarvo (MJ/kg)}"], "pic": p_poltto}]},
     ]},
-    {"title": ["TEHO"], "f": r"P = \frac{\Delta E}{\Delta t}", "branches": [
+    {"title": ["TEHO"], "branches": [      # no general formula under the title: P = dE/dt is the mean power, and it stands in its own box with the index ka (teacher 2026-12-15, second check)
         {"label": [T("laskettuna koko aikavälin"), T("energiasta on")], "boxes": [
             {"k": "concept", "n": "keskiteho", "f": r"P_\text{ka} = \frac{\Delta E}{\Delta t}",
              "c": [T("sama energia samassa ajassa"), r"\text{kuin tasaisella teholla }P_\text{ka}"], "pic": p_keskiteho}]},
         {"label": [T("luettuna kuvaajalta"), T("yhdellä hetkellä on")], "boxes": [
             {"k": "concept", "n": "hetkellinen teho",
-             "c": [r"\Delta E/\Delta t\text{ hyvin lyhyellä aikavälillä;}", r"\text{kuvaajan arvo hetkellä }t_1"], "see": "fy9-tasavirta", "pic": p_hetki}]},
+             "c": [r"\text{lue }P_1 = P(t_1)\text{ käyrältä;}", r"P(t_1) \approx \Delta E/\Delta t\text{, kun }\Delta t\text{ on hyvin lyhyt}"], "see": "fy9-tasavirta", "pic": p_hetki}]},
         {"label": [T("ajan funktiona piirrettynä:"), T("kuvaajan alle jäävä ala on")], "boxes": [
             {"k": "concept", "n": "energia", "f": r"E = P\,t",
              "c": [r"\text{tasainen teho: suorakulmio, }t = t_2 - t_1\text{;}", T("muuten ala lasketaan paloina")], "see": "fy9-mittaaminen", "pic": p_pt},

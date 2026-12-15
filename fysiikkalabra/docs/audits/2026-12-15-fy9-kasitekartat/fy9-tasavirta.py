@@ -110,7 +110,7 @@ MAINS = [
              "c": [r"\text{tasapaksu johdin; }\rho\text{ riippuu aineesta}"], "pic": p_resistanssi}]},
         {"label": [T("on vastuksessa sitä suurempi,"), T("mitä suurempi on")], "boxes": [
             {"k": "concept", "n": "jännite vastuksen yli", "f": r"U = RI",
-             "c": [r"\text{ohminen vastus: }R\text{ on vakio vakiolämpötilassa}", T("virran suuntaan potentiaali laskee")], "pic": p_jannite}]},
+             "c": [r"\text{ohminen vastus: }R\text{ vakio vakiolämpötilassa}", T("virran suuntaan potentiaali laskee")], "pic": p_jannite}]},
         {"label": [T("kulkee myös pariston sisällä,"), T("jolloin napojen välille jää")], "boxes": [
             {"k": "concept", "n": "napajännite", "f": r"U = E - R_\text{s}I",
              "c": [r"(I, U)\text{-kuvaaja: kulmakerroin }{-R_\text{s}}", r"\text{kuvaaja leikkaa }U\text{-akselin kohdassa }E"], "pic": p_napa}]},
@@ -126,7 +126,7 @@ MAINS = [
              "c": [T("koska varaus säilyy: ei kerry pisteeseen"), T("alempi yhtälö: kuvan haarautumispiste")], "pic": p_kirchhoff1}]},
         {"label": [T("koostuu suljetuista silmukoista,"), T("joista jokaisessa pätee")], "boxes": [
             {"k": "law", "n": "Kirchhoffin 2. laki", "f": [r"\Sigma \Delta V = 0", r"E - U_1 - U_2 = 0"],
-             "c": [r"\text{lähde }{-}\,{\to}\,{+}\text{: nousu; vastus }I\text{:n suuntaan: lasku}", r"\text{alempi: kuva myötäpäivään, }R_\text{s} = 0"], "pic": p_kirchhoff2}]},
+             "c": [r"{+}E\text{: lähde }{-}{\to}{+}\text{; }{-}U\text{: vastus }I\text{:n suuntaan}", r"\text{alempi: kuva myötäpäivään, }R_\text{s} = 0"], "pic": p_kirchhoff2}]},
     ]},
     {"title": ["SÄHKÖTEHO"], "f": r"P = \frac{W}{\Delta t}", "branches": [
         {"label": [T("lasketaan komponentin"), T("jännitteestä ja virrasta:")], "boxes": [

@@ -204,7 +204,7 @@ ARIA = ("Käsitekartta: värähtely (harmoninen voima, jousen ja heilurin jakson
         "kielen ja putkien seisovat aallot) ja ääni (huojunta, Dopplerin ilmiö, intensiteetti ja intensiteettitaso).")
 
 NOLLASTA = r"n = 0, 1, 2, \ldots"                                           # the second formula row of the two interference boxes
-VIIVAT = r"\Delta s = |s_2 - s_1|\text{; viivat aallonpituuden välein}"      # their second small row: what the ticks on the paths are
+VIIVAT = r"\Delta s = |s_2 - s_1|\text{; viivat }\lambda\text{:n välein}"      # their second small row: what the ticks on the paths are
 
 MAINS = [
     {"title": ["VÄRÄHTELY"], "f": r"f = \frac{1}{T}", "branches": [
@@ -225,10 +225,10 @@ MAINS = [
             {"k": "concept", "n": "vahvistuminen", "f": [r"\Delta s = n\lambda", NOLLASTA], "pic": p_vahvistaa, "frame": IF,
              "c": [T("lähteillä sama taajuus ja alkuvaihe"), VIIVAT]},
             {"k": "concept", "n": "heikkeneminen", "f": [r"\Delta s = \left(n + \frac{1}{2}\right)\lambda", NOLLASTA], "pic": p_heikentaa, "frame": IF,
-             "c": [T("lähteillä sama taajuus ja alkuvaihe"), T("yhtä suuret amplitudit: aallot kumoutuvat")]}]},
+             "c": [T("lähteillä sama taajuus ja alkuvaihe"), T("samat amplitudit: aallot kumoutuvat")]}]},
         {"label": [T("jää seisovaksi; kielen ja ilmapatsaan"), T("ominaistaajuudet riippuvat reunaehdoista:")], "boxes": [
             {"k": "concept", "n": "molemmista päistä kiinnitetty kieli", "f": r"f_n = n \cdot \frac{v}{2L}", "pic": p_kieli, "frame": SW,
-             "c": [r"n = 1, 2, 3, \ldots\text{; perusmuoto: }L \approx \lambda/2", r"v\text{ = aallon nopeus kielessä; käyrä: siirtymä}"]},
+             "c": [r"n = 1, 2, 3, \ldots\text{; perusmuoto: }L \approx \lambda/2", r"v\text{ = nopeus kielessä; käyrä: siirtymä}"]},
             {"k": "concept", "n": "molemmista päistä avoin putki", "f": r"f_n = n \cdot \frac{v}{2L}", "pic": p_avoin, "frame": SW,
              "c": [r"n = 1, 2, 3, \ldots\text{; perusmuoto: }L \approx \lambda/2", r"v\text{ = äänen nopeus; käyrä: ilman siirtymä}"]},
             {"k": "concept", "n": "toisesta päästä suljettu putki", "f": r"f_n = n \cdot \frac{v}{4L}", "pic": p_suljettu, "frame": SW,
@@ -244,7 +244,7 @@ MAINS = [
             {"k": "concept", "n": "lähde loittonee", "f": r"f = f_0\,\frac{v}{v + v_\text{L}}", "pic": p_pois,
              "c": [T("havaitsija levossa ilman suhteen"), r"\text{rintamat harvassa: }f < f_0"]},
             {"k": "concept", "n": "havaitsija lähestyy", "f": [r"f = f_0\,\frac{v + v_\text{H}}{v}", r"f = f_0\,\frac{v - v_\text{H}}{v}"], "pic": p_havaitsija,
-             "c": [T("lähde levossa ilman suhteen"), r"\text{kuva: suoraan kohti, kaava }(+)\text{; poispäin }(-)"]}]},
+             "c": [T("lähde levossa ilman suhteen"), r"\text{kuva: kohti, kaava }(+)\text{; poispäin }(-)"]}]},
         {"label": [T("on sitä voimakkaampi,"), T("mitä suurempi on")], "boxes": [
             {"k": "concept", "n": "intensiteetti", "f": r"I = \frac{P}{A}", "pic": p_intensiteetti, "see": "fy9-moderni",
              "c": [r"P\text{ = pinnan }A\text{ läpi kulkeva teho}", r"A\text{ kohtisuorassa etenemissuuntaan}"]},

@@ -131,7 +131,7 @@ MAINS = [
             {"k": "concept", "n": "liike-energia", "f": r"E_\text{k} = \frac{1}{2}mv^2", "pic": p_liike},
             {"k": "concept", "n": "potentiaalienergia", "f": r"E_\text{p} = mgh", "c": [r"h\text{: korkeus valitusta nollatasosta}"], "pic": p_korkeus, "frame": (112, 60)}]},
         {"label": [T("muuttuu sen verran kuin on"), T("muiden voimien kuin painon")], "boxes": [
-            {"k": "concept", "n": "työ", "f": r"W = F_\parallel\,s", "c": [r"F_\parallel = F\cos\alpha\text{: komponentti siirtymän suuntaan}", T("voima ja matka tunnetaan: energia")], "pic": p_tyo, "frame": (104, 60)}]},
+            {"k": "concept", "n": "työ", "f": r"W = F_\parallel\,s", "c": [r"F_\parallel = F\cos\alpha\text{: siirtymän suuntaan}", T("voima ja matka tunnetaan: energia")], "pic": p_tyo, "frame": (104, 60)}]},
         {"label": [T("lasketaan alussa ja lopussa;"), T("tilat yhdistää")], "boxes": [
             {"k": "law", "n": "mekaniikan energiaperiaate", "f": r"E_{\text{p}0} + E_{\text{k}0} + W = E_\text{p} + E_\text{k}",
              "c": [r"W\text{: muiden voimien kuin painon työ;}", T("kitkan työ on negatiivinen")], "pic": p_periaate_e}]},
@@ -156,7 +156,7 @@ MAINS = [
         {"label": [T("muuttaa liike-energiaa eniten"), T("sisäenergiaksi, jos se on")], "boxes": [
             {"k": "concept", "n": "täysin kimmoton törmäys", "f": r"v_1' = v_2' = v'",
              "c": [ALKU, r"\text{liike-energia }5mu^2 \rightarrow mu^2"], "pic": p_kimmoton, "frame": (112, 60)}]},
-        {"label": [T("lasketaan liikemäärällä, kitkaton"), T("mäki energialla, kun tehtävässä on")], "boxes": [
+        {"label": [T("lasketaan liikemäärällä, kitkaton mäki"), T("mekaanisella energialla, kun tehtävässä on")], "boxes": [
             {"k": "concept", "n": "mäki ja törmäys peräkkäin",
              "c": [T("törmäys: liikemäärä säilyy, kun ulkoinen"), T("kokonaisimpulssi on mitätön")], "pic": p_maki, "frame": (120, 58)}]},
     ]},

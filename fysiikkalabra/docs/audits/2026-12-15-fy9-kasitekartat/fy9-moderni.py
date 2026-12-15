@@ -207,7 +207,7 @@ MAINS = [
         {"label": [T("on erillisiä osiaan kevyempi;"), T("sidoksen lujuuden kertoo")], "boxes": [
             {"k": "concept", "n": "ytimen massavaje", "f": [r"\Delta m = Z\,m_\text{H} + N\,m_\text{n} - m_\text{atomi}", r"E_\text{B} = \Delta m\,c^2"], "pic": p_massavaje, "frame": MB,
              "c": [r"m_\text{H}\text{: vetyatomin massa (elektronit kumoutuvat)}", r"E_\text{B}\text{: sidosenergia, tarvitaan ytimen purkamiseen}"]}]},
-        {"label": [T("muuttuu ydinreaktiossa, ja"), T("vapautuvan energian kertoo")], "boxes": [
+        {"label": [T("muuttuu reaktiossa: nukleoniluku ja varaus"), T("säilyvät; vapautuvan energian kertoo")], "boxes": [
             {"k": "concept", "n": "ydinreaktion massaero", "f": [r"\Delta m = m_\text{lähtöaineet} - m_\text{tuotteet}", r"E = \Delta m c^2"], "pic": p_massaero, "frame": MB,
              "c": [T("kun energiaa vapautuu, tuotteiden lepomassa"), T("on yhteensä pienempi kuin lähtöhiukkasten")]}]},
     ]},
@@ -222,7 +222,7 @@ MAINS = [
              "c": [T("nuolen leveys esittää intensiteettiä"), T("pätee fotonisäteilylle (gamma, röntgen)")]}]},
         {"label": [T("heikkenee kääntäen verrannollisesti"), T("etäisyyden neliöön, kun sen lähettää")], "boxes": [
             {"k": "concept", "n": "pistemäinen lähde", "f": r"\frac{\dot{H}_2}{\dot{H}_1} = \frac{r_1^2}{r_2^2}", "pic": p_pistemainen, "frame": PL, "see": "fy9-aallot",
-             "c": [r"\text{etäisyys }2r \rightarrow \text{neljäsosa alkuperäisestä}", r"\text{annosnopeudesta }\dot{H}\text{, kun väliaine ei vaimenna}"]}]},
+             "c": [r"\text{etäisyys }2r \rightarrow \text{neljäsosa alkuperäisestä}", r"\text{annosnopeudesta }\dot{H}\text{; väliaine ei vaimenna}"]}]},
     ]},
 ]
 

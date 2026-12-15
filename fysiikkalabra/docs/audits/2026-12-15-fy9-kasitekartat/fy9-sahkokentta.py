@@ -108,10 +108,10 @@ MAINS = [
              "c": [r"n\text{ ylimääräistä elektronia: }Q = -ne", r"\text{elektronin varaus on }{-}e"], "pic": p_varaus}]},
         {"label": [T("kohdistaa varaukseen voiman,"), T("jonka suuruuden määrää")], "boxes": [
             {"k": "concept", "n": "sähkökentän voimakkuus", "f": [r"E = \frac{F_E}{|Q|}", r"\overline{F}_E = Q\overline{E}"],
-             "c": [r"F_E = \text{voiman suuruus, }Q \neq 0", r"Q > 0\text{: voima kentän suuntaan; }Q < 0\text{: vastaan}"], "pic": p_kentta}]},
+             "c": [r"F_E = \text{voiman suuruus, }Q \neq 0", r"Q > 0\text{: kentän suuntaan; }Q < 0\text{: vastaan}"], "pic": p_kentta}]},
         {"label": [T("välittää varausten välisen voiman;"), T("pistevarauksille lasketaan")], "boxes": [
             {"k": "law", "n": "Coulombin voiman suuruus", "f": r"F_E = k\,\frac{|Q_1 Q_2|}{r^2}",
-             "c": [r"r = \text{varausten keskipisteiden väli}", T("samanmerkkiset hylkivät, erimerkkiset vetävät")], "pic": p_coulomb}]},
+             "c": [r"r = \text{varausten keskipisteiden väli}", T("sama merkki: hylkivät; eri merkki: vetävät")], "pic": p_coulomb}]},
         {"label": [T("on levyjen keskialueella likimain"), T("homogeeninen; siitä saadaan")], "boxes": [
             {"k": "concept", "n": "jännite homogeenisessa sähkökentässä", "f": r"U = Ed",
              "c": [r"\text{kun }d\text{ mitataan kentän suuntaan}", r"\text{kenttä osoittaa }{+}\text{ levystä }{-}\text{ levyyn}"], "pic": p_homogeeninen}]},

@@ -45,7 +45,7 @@ def p_tuki(f):                       # 07.05: a book at rest on a table: the tab
 # the criterion of the friction branch is whether the surfaces slide on each other (teacher 2026-12-15, second check)
 # the three friction pictures share the crate, the floor and the scale of the force arrows: kitka() of yhteiset_mekaniikka.py
 def p_lepokitka(f): kitka(f, 16, r"\overline{F}_{\mu}", pull=16)           # at rest: the friction is as large as the pull
-def p_lahtokitka(f): kitka(f, 26, r"\overline{F}_{\mu 0}", pull=26)        # 07.07: just before sliding: the greatest static friction
+def p_lahtokitka(f): kitka(f, 26, r"\overline{F}_{\mu_0}", pull=26)        # 07.07: just before sliding: the greatest static friction
 def p_liukukitka(f): kitka(f, 20, r"\overline{F}_{\mu}", v=True)           # 07.06: sliding to the right: friction to the left, smaller than 26
 
 

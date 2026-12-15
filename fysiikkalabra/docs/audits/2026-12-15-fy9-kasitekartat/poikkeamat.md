@@ -13,7 +13,7 @@ Koneellisesti koottu (`python3 tarkista.py --md`) karttojen tiedostoista (`POIKK
 | $v = \frac{\Delta x}{\Delta t}$ | Jakson tekstissä tunnuksella s; tässä kartassa paikan tunnus on x (opettaja 01.09–01.12). |
 | $v_\text{k} = \frac{x_2 - x_1}{t_2 - t_1}$ | Opettaja 2026-12-15: erota hetkellinen nopeus ja keskinopeus. Sekantin kahden pisteen koordinaatein; jaksossa fy9-liike muodossa v_k = Δx/Δt, missä Δx = x_2 − x_1. |
 | $(t, v)\!:\ \Delta x \qquad (t, F)\!:\ I$ | Ei kaava: mitä pinta-ala tarkoittaa eri akseleilla (opettaja 2026-12-15). |
-| $(s, F)\!:\ W \qquad (t, P)\!:\ E$ | Ei kaava: mitä pinta-ala tarkoittaa eri akseleilla (opettaja 2026-12-15). |
+| $(s, F_\parallel)\!:\ W \qquad (t, P)\!:\ E$ | Ei kaava: mitä pinta-ala tarkoittaa eri akseleilla (opettaja 2026-12-15). Opettaja 2026-12-15 (toinen tarkistus): työ on siirtymän suuntaisen voimakomponentin F∥ kuvaajan ala; jaksossa: F(x)-kuvaajasta työ W. |
 
 ## 2 Kokeellinen työ ja sen arviointi (`fy9-kokeellisuus`)
 
@@ -42,13 +42,14 @@ Koneellisesti koottu (`python3 tarkista.py --md`) karttojen tiedostoista (`POIKK
 
 | Kartassa | Miksi eri kuin jakson tekstissä |
 |---|---|
-| $T = \theta + 273{,}15\,\text{K}$ | opettaja 2026-12-15: kelvinlämpötilan merkinnät yhtenäistetään kartan 5 (fy9-kaasut) kanssa; tämän jakson tekstissä kaava on ilman yksikköä, T = θ + 273,15 |
+| $T = (\theta + 273{,}15)\,\text{K}$ | opettaja 2026-12-15 (toinen tarkistus): θ on celsiuslämpötilan lukuarvo, joten yksikkö K kuuluu koko summalle; sama muoto kuin kartassa 5 (fy9-kaasut); jaksossa: T = θ + 273,15 (ilman yksikköä) |
 
 ## 5 Paine, kaasut ja lämpövoimakone (`fy9-kaasut`)
 
 | Kartassa | Miksi eri kuin jakson tekstissä |
 |---|---|
 | $p_\text{kok} = p_0 + \rho g h$ | opettaja 2026-12-15: hydrostaattinen paine ja kokonaispaine erotetaan; jakson tekstissä kokonaispaine on lauseke p_0 + ρgh ilman omaa tunnusta |
+| $T = (\theta + 273{,}15)\,\text{K}$ | opettaja 2026-12-15 (toinen tarkistus): θ on celsiuslämpötilan lukuarvo, joten yksikkö K kuuluu koko summalle; sama muoto kuin kartassa 4 (fy9-lampo); jaksossa: T = θ + 273,15 K |
 | $\eta = \frac{W_\text{k}}{Q_1}$ | opettaja 2026-12-15: lämpövoimakoneen työllä sama tunnus kaikissa yhtälöissä ja kuvissa; jakson tekstissä ja MAFY:ssa kaava on η = W/Q_1, ja teksti sanoo, että tämä W on koneen tekemä työ W_k |
 
 ## 6 Liike kuvaajina (`fy9-liike`)
@@ -67,8 +68,9 @@ Koneellisesti koottu (`python3 tarkista.py --md`) karttojen tiedostoista (`POIKK
 | Kartassa | Miksi eri kuin jakson tekstissä |
 |---|---|
 | $\text{rajanopeudella: }F_\text{v} = G$ | jaksossa sama yhtälö lauseessa 'Rajanopeudella kiihtyvyys on nolla, joten F_v = G'; ehto kirjoitetaan kaavariville, jottei yhtälöä lueta ilmanvastuksen määritelmäksi (riippumaton arvio 2026-12-15) |
+| $G_y = -mg\cos\alpha$ | opettaja 2026-12-15 (toinen tarkistus): etumerkillinen komponentti, kun y-akseli osoittaa pinnasta ulospäin; jaksossa: G_y = mg cos α 'rinnettä kohti' (komponentin suuruus) |
 | $G_x - F_\mu = ma$ | kokonaisen voimakuvion liikeyhtälö x-akselin suuntaan (jakson yleinen muoto: ΣF_x = ma_x); opettaja 2026-12-15: kokonainen voimakuvio ja koordinaatiston valinta |
-| $N - G_y = 0$ | saman voimakuvion yhtälö y-akselin suuntaan (jaksossa N = mg cos α) |
+| $N + G_y = 0$ | opettaja 2026-12-15 (toinen tarkistus): saman voimakuvion yhtälö y-akselin suuntaan etumerkillisellä komponentilla G_y = −mg cos α; jaksossa: N = mg cos α |
 | $F_\mu \le \mu_0 N$ | jaksossa sanoin: lepokitka on enintään lähtökitkan suuruinen; opettaja 2026-12-15: erota lepokitka, lähtökitka ja liukukitka |
 
 ## 9 Tasapaino, ympyräliike ja gravitaatio (`fy9-ympyraliike`)
@@ -91,6 +93,7 @@ Koneellisesti koottu (`python3 tarkista.py --md`) karttojen tiedostoista (`POIKK
 | Kartassa | Miksi eri kuin jakson tekstissä |
 |---|---|
 | $Q = \pm ne$ | opettaja 2026-12-15: elektronin varaus on -e ja kuvan kappaleen Q = -4e; jaksossa Q = ne (suuruus) |
+| $E = \frac{F_E}{\vert Q\vert }$ | opettaja 2026-12-15 (toinen tarkistus): suuruusyhtälössä varauksen itseisarvo, koska F_E on voiman suuruus (Q ≠ 0); jaksossa E = F_E/Q |
 | $F_E = k\,\frac{\vert Q_1 Q_2\vert }{r^2}$ | opettaja 2026-12-15: voiman suuruudessa varausten tulon itseisarvo; jaksossa ja MAFY:ssa ilman itseisarvoa |
 | $W = QU_{AB}$ | jaksossa W = QU, missä U = U_AB = V_A - V_B; indeksi yhdistää työn pääkäsitteen kaavaan ja kuvan pisteisiin |
 

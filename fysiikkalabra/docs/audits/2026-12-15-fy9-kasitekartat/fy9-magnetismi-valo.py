@@ -240,7 +240,7 @@ MAINS = [
              "c": [r"B_\perp = B\sin\alpha\text{ (}\alpha\text{: johdin tai }\overline{v}\text{ ja kenttä)}", r"\ell = \text{johtimen pituus kentässä}"],
              "pic": p_voima_johtimeen},
             {"k": "concept", "n": "hiukkaseen kohdistuva magneettinen voima", "f": r"F_\text{M} = |Q|vB_\perp",
-             "c": [r"\text{voima }{\perp}\,\overline{v}\text{ ja }{\perp}\,\overline{B}\text{: oikean käden sääntö}", r"\text{negatiivinen }Q\text{: voiman suunta vastakkainen}"],
+             "c": [r"\text{voima }{\perp}\,\overline{v}\text{ ja }{\perp}\,\overline{B}\text{: oikean käden sääntö}", r"\text{negatiivinen }Q\text{: vastakkainen suunta}"],
              "pic": p_voima_hiukkaseen},
             {"k": "concept", "n": "ympyräradan säde", "f": r"r = \frac{mv}{|Q|B}", "arrow": True,
              "c": [r"\text{kun }\overline{v} \perp \overline{B}\text{: voima kääntää suuntaa,}", T("vauhti ei muutu (normaalikiihtyvyys)")],
@@ -249,18 +249,18 @@ MAINS = [
     {"title": ["MAGNEETTIVUO"], "f": r"\Phi = BA\cos\theta", "branches": [
         {"label": [T("muuttuu, jolloin käämiin"), T("indusoituu jännite: lasketaan")], "boxes": [
             {"k": "law", "n": "jännite vuon muutosnopeudesta", "f": r"e = -N\frac{\Delta\Phi}{\Delta t}",
-             "c": [r"\text{aikavälin }\Delta t\text{ keskimääräinen induktiojännite}", T("kuvan suora: hetkellinen jännite on vakio")], "pic": p_induktio},
+             "c": [r"\text{keskimääräinen jännite aikavälillä }\Delta t", T("kuvan suora: jännite on vakio")], "pic": p_induktio},
             {"k": "concept", "n": "vaihtojännitteen huippuarvo", "f": r"u_0 = NAB\cdot 2\pi f", "arrow": True,
-             "c": [r"\theta = \text{normaalin }\overline{n}\text{ ja kentän }\overline{B}\text{ välinen kulma}",
+             "c": [r"\theta = \text{normaalin }\overline{n}\text{ ja kentän }\overline{B}\text{ kulma}",
                    r"\text{huippu, kun }\overline{n} \perp \overline{B}\text{: vuo käy nollassa}"], "pic": p_generaattori},
             {"k": "concept", "n": "vaihtojännitteen tehollisarvo", "f": r"U_\text{eff} = \frac{u_0}{\sqrt{2}}", "arrow": True,
              "c": [T("sinimuotoisen jännitteen tehollisarvo"), r"\text{verkkojännitteen }230\,\text{V on tehollisarvo}"], "pic": p_tehollinen}]},
         {"label": [T("muuttuu: induktiovirran"), T("suunnan kertoo")], "boxes": [
             {"k": "law", "n": "Lenzin laki",
-             "c": [T("magneetti lähestyy: vuo silmukassa kasvaa,"), T("induktiovirran kenttä vastustaa muutosta")], "pic": p_lenz, "frame": (120, 70)}]},
+             "c": [T("magneetti lähestyy: vuo kasvaa,"), T("induktiovirta vastustaa vuon muutosta")], "pic": p_lenz, "frame": (120, 70)}]},
         {"label": [T("kulkee rautasydämessä kahden"), T("käämin läpi: laite on")], "boxes": [
             {"k": "concept", "n": "muuntaja", "f": r"\frac{N_1}{N_2} = \frac{U_1}{U_2} \approx \frac{I_2}{I_1}",
-             "c": [T("toimii vain vaihtojännitteellä (vuo muuttuu)"), T("virtojen suhde: häviötön muuntaja")], "pic": p_muuntaja}]},
+             "c": [T("vain vaihtojännitteellä (vuo muuttuu)"), T("virtojen suhde: häviötön muuntaja")], "pic": p_muuntaja}]},
         {"label": [T("muuttuu muuntajassa: siirtojännite nousee,"), T("ja samalla siirtoteholla pienenevät virta ja")], "boxes": [
             {"k": "concept", "n": "siirtojohdon häviöteho", "f": [r"P_\text{h} = RI^2", r"P_\text{h} = \frac{RP^2}{U^2}"],
              "c": [r"\text{sama siirtoteho }P = UI\text{: suuri }U\text{, pieni }I", r"U = \text{siirtojännite, ei johdon jännitehäviö}"],
@@ -269,14 +269,14 @@ MAINS = [
     {"title": ["VALO"], "branches": [
         {"label": [T("on sähkömagneettinen aalto,"), T("jolle pätee")], "boxes": [
             {"k": "law", "n": "aaltoliikkeen perusyhtälö", "f": [r"c = f\lambda", r"n = \frac{c}{v}"],
-             "c": [r"c\text{ tyhjiössä, }v\text{ aineessa (taitekerroin }n\text{)}", T("aineessa taajuus säilyy, aallonpituus lyhenee")],
+             "c": [r"c\text{ tyhjiössä, }v\text{ aineessa (taitekerroin }n\text{)}", r"\text{aineessa }f\text{ säilyy ja }\lambda\text{ lyhenee}"],
              "see": "fy9-aallot", "pic": p_aalto}]},
         {"label": [T("taittuu rajapinnassa, koska"), T("sen nopeus muuttuu: pätee")], "boxes": [
             {"k": "law", "n": "taittumislaki", "f": r"\frac{\sin\alpha_1}{\sin\alpha_2} = \frac{v_1}{v_2} = \frac{n_2}{n_1}",
              "c": [T("kulmat mitataan pinnan normaalista"), r"\text{suurempi }n\text{: säde lähempänä normaalia}"], "pic": p_taittuminen}]},
         {"label": [T("kokonaisheijastuu, kun"), T("tulokulma on suurempi kuin")], "boxes": [
             {"k": "concept", "n": "rajakulma", "f": r"\sin\alpha_\text{r} = \frac{n_2}{n_1}",
-             "c": [r"\text{vain kun }n_1 > n_2\text{ (tiheämmästä harvempaan)}", r"\text{rajakulmalla taitekulma on }90^\circ"], "pic": p_rajakulma}]},
+             "c": [r"n_1 > n_2\text{: tiheämmästä harvempaan}", r"\text{rajakulmalla taitekulma on }90^\circ"], "pic": p_rajakulma}]},
         {"label": [T("interferoi: eri raoista tulevat valoaallot"), T("muodostavat hilamaksimit; suunnat kertoo")], "boxes": [
             {"k": "concept", "n": "hilayhtälö", "f": r"d\sin\alpha = n\lambda",
              "c": [r"\text{kohtisuora valo; maksimit }n = 0, 1, 2, \ldots", r"d = \text{vierekkäisten rakojen väli (hilavakio)}"], "pic": p_hila}]},

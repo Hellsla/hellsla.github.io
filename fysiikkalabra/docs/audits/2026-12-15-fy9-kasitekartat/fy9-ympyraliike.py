@@ -109,7 +109,7 @@ MAINS = [
             {"k": "concept", "n": "voiman momentti", "f": r"M = Fr",
              "c": [r"r\text{: akselin kohtisuora etäisyys}", T("voiman vaikutussuorasta")], "pic": p_momentti}]},
         {"label": [T("vallitsee vain, kun"), T("samaan aikaan toteutuu")], "boxes": [
-            {"k": "law", "n": "tasapainoehto voimille", "f": r"\Sigma\overline{F} = \overline{0}", "c": [T("kappale ei lähde etenemään")], "pic": p_voimat},
+            {"k": "law", "n": "tasapainoehto voimille", "f": r"\Sigma\overline{F} = \overline{0}", "c": [T("massakeskipisteen kiihtyvyys on nolla")], "pic": p_voimat},
             {"k": "law", "n": "tasapainoehto momenteille", "f": r"\Sigma M = 0",
              "c": [r"\text{kuvassa }F_1 r - F_2\cdot 2r = 0", T("vastapäivään kiertävä on positiivinen")], "pic": p_momentit, "frame": (92, 70)}]},
     ]},
@@ -119,9 +119,9 @@ MAINS = [
         {"label": [T("kääntää nopeuden suuntaa,"), T("joten kappaleella on")], "boxes": [
             {"k": "concept", "n": "normaalikiihtyvyys", "f": r"a_\text{n} = \frac{v^2}{r} = \omega^2 r",
              "c": [T("aina kohti keskipistettä,"), T("kohtisuoraan nopeutta vastaan")], "pic": p_normaali}]},
-        {"label": [T("vaatii kokonaisvoiman kohti"), T("keskipistettä; sen kertoo")], "boxes": [
+        {"label": [T("vaatii kokonaisvoimalta säteen"), T("suuntaisen komponentin; sen kertoo")], "boxes": [
             {"k": "law", "n": "Newtonin 2. laki säteen suunnassa", "f": r"\Sigma F_\text{n} = m\frac{v^2}{r}",
-             "c": [T("kuvassa tasainen ympyräliike;"), T("keskipisteeseen päin positiivinen")], "see": "fy9-voimat", "pic": p_newton2}]},
+             "c": [T("komponentti osoittaa kohti keskipistettä;"), r"\text{tasaisessa ympyräliikkeessä (kuva) koko }\Sigma\overline{F}"], "see": "fy9-voimat", "pic": p_newton2}]},
     ]},
     {"title": ["GRAVITAATIO"], "branches": [
         {"label": [T("vetää kappaleita toisiaan"), T("kohti voimalla, jonka kertoo")], "boxes": [
@@ -130,9 +130,9 @@ MAINS = [
         {"label": [T("antaa putoavalle kappaleelle"), T("kiihtyvyyden, joka on")], "boxes": [
             {"k": "concept", "n": "gravitaatiokentän voimakkuus", "f": r"g = \gamma\frac{M}{r^2}",
              "c": [T("Maan pinnalla putoamiskiihtyvyys")], "pic": p_kentta}]},
-        {"label": [T("on satelliitin ainoa voima;"), T("siitä seuraa")], "boxes": [
+        {"label": [T("on mallissa satelliitin ainoa"), T("voima; siitä seuraa")], "boxes": [
             {"k": "concept", "n": "satelliitin liikeyhtälö", "f": r"\gamma\frac{Mm}{r^2} = m\frac{v^2}{r}",
-             "c": [T("gravitaatiovoima antaa"), T("normaalikiihtyvyyden")], "pic": p_satelliitti},
+             "c": [T("ympyrärata, vain gravitaatio huomioidaan;"), T("gravitaatiovoima antaa normaalikiihtyvyyden")], "pic": p_satelliitti},
             {"k": "concept", "n": "satelliitin ratanopeus", "f": r"v = \sqrt{\frac{\gamma M}{r}}", "arrow": True,
              "c": [T("kauempana ratanopeus on pienempi;"), r"\text{kiertoaika }T = 2\pi r/v"], "pic": p_radat, "frame": (112, 84)}]},
     ]},

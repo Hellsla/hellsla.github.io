@@ -20,6 +20,28 @@ Kaksitoista olennaisinta korjausta rinnakkain, alkuperäinen vasemmalla ja uusi 
 
 ![Ennen ja jälkeen: 01.08, 01.11, 05.08, 07.08, 08.08, 09.03](kuvat/ennen-jalkeen-1.png)
 
+## Toinen tarkistus 2026-12-15: piirrosten muutokset
+
+Opettajan toinen tarkistus muutti näitä kuvia; muut kuvat ovat ennallaan, ja alla olevat karttakohtaiset taulukot
+kuvaavat edellistä kierrosta. Sanamuotojen muutokset ovat README:n osiossa ”Toinen tarkistus”.
+
+| Kuva | Muutos |
+|---|---|
+| 02 mitattava suure | Kaksi kaarinuolta (meno ja paluu): jaksonaika on yhden edestakaisen heilahduksen kesto. |
+| 02 suhteellinen epävarmuus | Pylväät samalla asteikolla; rivit $1{,}0$ s (20 %) ja $10{,}0$ s (2 %). |
+| 07 painon komponentit | Akseliristi lisätty ($x$ rinnettä alas, $y$ pinnasta ulospäin); molemmat komponentit ohuita katkoviivanuolia. |
+| 07 liukuva kappale kaltevalla tasolla | Voimat samoista arvoista (30°, $\mu = 0{,}4$): $N$ yhtä pitkä kuin $G_y$ ja lähtee laatikon keskeltä; $F_\mu$ pinnalla. |
+| 07 lähtökitka | Nimiö $\overline{F}_{\mu_0}$ samassa muodossa kuin kaavassa. |
+| 10 heikkeneminen | Samat amplitudit; summa on suora viiva. |
+| 12 jännite homogeenisessa sähkökentässä | $d$ levyjen välissä kentän suuntaisena kaksipäisenä mittana. |
+| 12 levykondensaattorin kapasitanssi | $A$:n osoitin levyllä. |
+| 13 Lenzin laki | Silmukan etupuoli paksu, takapuoli ohut katkoviiva; virta vastapäivään magneetista katsottuna. |
+| 14 pistemäinen lähde | $r_2 = 2r_1$ ja $\dot{H}_2 = \dot{H}_1/4$ merkitty kuvaan. |
+
+Ennen ja jälkeen, sama pääkäsite vanhoista ja uusista lähteistä:
+[07 rinne](kuvat/ennen-jalkeen-07-rinne.png) · [12 sähkökenttä](kuvat/ennen-jalkeen-12-sahkokentta.png) ·
+[13 valo](kuvat/ennen-jalkeen-13-valo.png) · [14 emissio ja absorptio](kuvat/ennen-jalkeen-14-emissio-absorptio.png)
+
 ## Yhteiset piirrokset
 
 Sama asia piirretään yhdellä funktiolla, joten virhe korjataan yhdessä paikassa.

@@ -6,9 +6,10 @@ kommentoitavaksi. Mikään sivu ei muutu: jaksojen tiedostoihin ei ole koskettu,
 kommenttien jälkeen (työjono 95.1–). Kustantajan oppikirjan käsitekarttaa, jonka opettaja näytti malliksi, ei ole
 repossa; asettelu ja kuvat ovat omat.
 
-Tila 2026-12-15: opettajan korjauskierros (fysiikka, pedagogiikka, visuaalinen toteutus) ja pienkuvien korjauslista on
-tehty kaikkiin 14 karttaan. Kuva kuvalta: [kuvamuutokset.md](kuvamuutokset.md). Kaavat, jotka on kirjoitettu toisin
-kuin jakson tekstissä: [poikkeamat.md](poikkeamat.md).
+Tila 2026-12-15: opettajan korjauskierros (fysiikka, pedagogiikka, visuaalinen toteutus), pienkuvien korjauslista ja
+toinen tarkistus (viimeistely ja taitto) on tehty kaikkiin 14 karttaan. Viimeisin kierros: [Toinen tarkistus](#toinen-tarkistus-2026-12-15).
+Kuva kuvalta: [kuvamuutokset.md](kuvamuutokset.md). Kaavat, jotka on kirjoitettu toisin kuin jakson tekstissä:
+[poikkeamat.md](poikkeamat.md). Karttoja ei ole julkaistu sivustolle.
 
 ## Kartat
 
@@ -29,7 +30,7 @@ kuin jakson tekstissä: [poikkeamat.md](poikkeamat.md).
 | 13 | Magnetismi, induktio ja valo (`fy9-magnetismi-valo`) | magneettikenttä, magneettivuo, valo | 16 | 4 | 9, 10, 11 | [leveä](kuvat/fy9-magnetismi-valo-levea.png) · [puhelin](kuvat/fy9-magnetismi-valo-puhelin.png) · [kuvat](kuvat/fy9-magnetismi-valo-kuvat.png) |
 | 14 | Kvantti-ilmiöt, ydin ja säteily (`fy9-moderni`) | fotoni, atomiydin, ionisoiva säteily | 13 | 2 | 10 | [leveä](kuvat/fy9-moderni-levea.png) · [puhelin](kuvat/fy9-moderni-puhelin.png) · [kuvat](kuvat/fy9-moderni-kuvat.png) |
 
-Laatikoita on yhteensä 163, joista 29 on vihreitä.
+Laatikoita on yhteensä 163, joista 27 on vihreitä.
 
 Kaikki kartat yhtenä tulosteena, yksi kartta A4-sivulla: [kuvat/fy9-kasitekartat.pdf](kuvat/fy9-kasitekartat.pdf)
 (vektorigrafiikkaa, teksti valittavissa).
@@ -43,8 +44,8 @@ Esimerkki:
 - **Tummanvihreä palkki** on pääkäsite. Sen alta lähtee pystyviiva, josta haarat erkanevat.
 - **Kytkentälause** on haaran vaakaviivan päällä. Pääkäsite, lause ja laatikon nimi luetaan yhtenä virkkeenä:
   ”LIIKEMÄÄRÄ muuttuu, kun kappaleeseen vaikuttaa voiman impulssi.” Jokainen kartan virke on luettu näin.
-- Kun haarassa on useita laatikoita, **paksumpi viivan pätkä** yhdistää ne: lause koskee niitä kaikkia. Nuoli
-  laatikosta toiseen tarkoittaa, että edellinen johtaa seuraavaan.
+- Kun haarassa on useita laatikoita, ne riippuvat samasta haaran viivasta: lause koskee niitä kaikkia. Haaralla on
+  yksi tasapaksu viiva. Nuoli laatikosta toiseen tarkoittaa, että edellinen johtaa seuraavaan.
 - **Vihreäkehyksinen laatikko** on laki tai periaate, josta ratkaisu aloitetaan (Newtonin lait, säilymislait,
   energiaperiaate, tasapainoehdot, gravitaatiolaki, Coulombin laki, Kirchhoffin lait, lämpöopin pääsääntö, kaasun
   tilanyhtälö, induktiolaki ja Lenzin laki, taittumislaki, aaltoliikkeen perusyhtälö, hajoamislaki ja
@@ -57,6 +58,92 @@ Esimerkki:
   siirtymä, impulssi, työ, energia, kondensaattorin energia).
 - Kuvissa voima on punainen, nopeus sininen ja kiihtyvyys vihreä. Voiman komponentti on ohuempi katkoviivanuoli,
   mittaviiva tumma ja päätemerkillinen, apuviiva ohut katkoviiva ja energian siirto leveä ääriviivallinen nuoli.
+
+## Toinen tarkistus 2026-12-15
+
+Opettajan viesti ”käsitekarttojen toinen tarkistus”: rajattu viimeistelykierros. Ulkoasu, värit, 14 karttaa ja
+kuvatyyli ovat ennallaan, eikä yhtään laatikkoa lisätty (163). Muutokset ovat lyhyempiä sanamuotoja ja piirrosten
+korjauksia. Jaksojen tekstejä, tehtäväpankkia ja jaettuja skriptejä ei ole muutettu.
+
+**Korjattu ensin**
+
+- *07 Voimat.* $y$-akseli osoittaa pinnasta ulospäin: $G_y = -mg\cos\alpha$ ja $N + G_y = 0$. Rinnekuvat lasketaan
+  samoista arvoista (kulma 30°, $\mu = 0{,}4$): $N$ on yhtä pitkä kuin $G_y$, molemmat painon komponentit ovat ohuita
+  katkoviivanuolia, $N$ lähtee laatikon keskeltä ja akseliristi on myös kuvassa ”painon komponentit”. Kitkan kolme
+  lausetta: pinnat eivät liu’u (lepokitka), juuri liukumisen rajalla (lähtökitka), pinnat liukuvat (liukukitka).
+- *08 Säilymislait.* Kuvatekstit sanovat, että kimmoisalla ja täysin kimmottomalla törmäyksellä on sama alku
+  ($3u$ ja $-u$, liikemäärä $2mu$) ja että liikemäärä säilyy, kun ulkoinen kokonaisimpulssi on mitätön.
+- *09 Ympyräliike.* ”YMPYRÄLIIKE vaatii kokonaisvoimalta säteen suuntaisen komponentin”; tasaisessa ympyräliikkeessä
+  (kuva) se on koko $\Sigma\overline{F}$. Satelliitti: ympyrärata, vain gravitaatio huomioidaan.
+- *12 Sähkökenttä.* $E = F_E/|Q|$; kenttä on levyjen keskialueella likimain homogeeninen; $d$ on piirretty levyjen
+  väliin kentän suuntaisena mittana; $A$ osoittaa levyä ja on levyjen päällekkäinen pinta-ala.
+- *13 Magnetismi ja valo.* Hila ja polarisaatio ovat eri haaroissa (hila: interferenssi; polarisaatio: poikittainen
+  aalto). Lenzin lain silmukka: etupuoli paksu, takapuoli ohut katkoviiva, virran suunta tarkistettu oikean käden
+  säännöllä. Muuntajan ja häviötehon lause sanoo syyn: siirtojännite nousee, samalla siirtoteholla virta pienenee.
+- *14 Moderni.* Intensiteetti: samalla taajuudella enemmän fotoneja pinta-alaa ja aikaa kohti. Emissio ja absorptio
+  ovat yksi haara (fotoni syntyy tai häviää, kun atomin energiatila muuttuu). Ydinreaktio: nukleoniluku ja varaus
+  säilyvät, tuotteiden lepomassa on pienempi. Pistemäisen lähteen kuvassa $r_2 = 2r_1$ ja $\dot{H}_2 = \dot{H}_1/4$.
+
+**Viimeistelty**
+
+- *01 Mittaaminen.* Satunnaisvirhe: riippumattomat toistot pienentävät keskiarvon satunnaisepävarmuutta; suhteellinen
+  epävarmuus verrataan tuloksen itseisarvoon; muuttujanvaihto suoristaa kuvaajan; pinta-alan merkitys $(s, F_\parallel)$.
+- *02 Kokeellisuus.* Jaksonaika on yhden edestakaisen heilahduksen kesto (kaksi kaarinuolta); suhteellisen
+  epävarmuuden pylväät samalla asteikolla ($1{,}0$ s: 20 %, $10{,}0$ s: 2 %); vertailuarvo on välillä $g \pm \Delta g$.
+- *03 Energia.* Työtä tekee voiman siirtymän suuntainen komponentti; hetkellinen teho luetaan käyrältä,
+  $P(t_1) \approx \Delta E/\Delta t$ lyhyellä välillä.
+- *04 Lämpö, 05 Kaasut.* $T = (\theta + 273{,}15)$ K; pituuden lämpölaajenemiskerroin likimain vakio; vesi supistuu
+  lämmetessään 0 °C:sta 4 °C:seen; kaasun työ on etumerkillinen pinta-ala.
+- *06 Liike.* Kaksi nuolta, jotka eivät olleet johtamista, on poistettu; pinta-alat: $(t, a)$ antaa $\Delta v$:n ja
+  $(t, v)$ antaa $\Delta x$:n.
+- *10 Aallot.* Heikkenemisen kuvassa amplitudit ovat samat ja tulos on suora viiva; seisovan aallon lause sanoo, että
+  ominaistaajuudet riippuvat reunaehdoista; kolmas Dopplerin laatikko on ”havaitsija lähestyy”.
+- *11 Tasavirta.* Virtapiiri koostuu suljetuista silmukoista, joissa pätee Kirchhoffin 2. laki; virran nuoli on sovittu
+  virran suunta; ohminen vastus: $R$ vakio vakiolämpötilassa.
+
+**Taitto**
+
+- *Leveä asettelu ja PDF.* Kun haaran rivillä on täsmälleen kaksi laatikkoa, ne piirretään kahtena leveämpänä korttina
+  ja pienet rivit menevät kuvan viereen (esimerkiksi kartan 14 emissio ja absorptio). Haaralla on yksi tasapaksu
+  viiva; paksumpi yhdistävä pätkä on poistettu.
+- *PDF.* Yksi kartta A4-sivulla; `pdf.py` valitsee sivulle leveyden, kuvien koon ja pienen tekstin koon niin, että
+  kuvateksti on vähintään 8 pt. PDF:stä mitattuna (pdfplumber) kuvateksti on 8,0–8,5 pt jokaisella sivulla
+  (ennen 6,2 pt sivuilla 10 ja 13):
+
+  | Sivu | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 |
+  |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+  | Kuvateksti (pt) | 8,0 | 8,1 | 8,0 | 8,5 | 8,1 | 8,0 | 8,0 | 8,0 | 8,0 | 8,1 | 8,0 | 8,0 | 8,1 | 8,0 |
+  | Kuvan pienin nimiö (pt) | 9,4 | 7,3 | 10,4 | 8,8 | 8,1 | 9,3 | 8,6 | 8,3 | 9,5 | 7,9 | 10,1 | 8,9 | 7,8 | 7,9 |
+
+  Alle 8 pt on vain kuvien sisäisiä tunnuksia sivuilla 2, 10, 13 ja 14 (pienin 7,3 pt sivulla 2: esimerkiksi
+  $9{,}81\ \text{m/s}^2$ ja $g \pm \Delta g$) sekä ala- ja yläindeksejä. Sivun alle jää tyhjää vain sivulla 9 (1,8 cm).
+- *Puhelin.* Pystyasettelu on ennallaan; kuvateksti ja ehto ovat kuvansa kanssa samassa laatikossa. Kaikki 14 karttaa
+  läpäisevät tarkistuksen 360 ja 390 pikselin leveydellä; kartat 07, 10, 13 ja 14 on lisäksi katsottu kokonaan
+  360 pikselin kuvasta.
+- *Paketti.* `paketti.py` kokoaa ladattavan ZIP-paketin samoista lähteistä kuin kansion kuvat: PDF juuressa, kansiot
+  `levea/`, `puhelin/`, `kuva-arkit/`, `ennen-jalkeen/` ja `lahteet/`. README:n linkit kirjoitetaan paketin kansioihin,
+  ja jokainen linkki testataan puretusta paketista.
+
+**Ennen ja jälkeen** (sama pääkäsite vanhoista ja uusista lähteistä):
+[07 rinne](kuvat/ennen-jalkeen-07-rinne.png) · [12 sähkökenttä](kuvat/ennen-jalkeen-12-sahkokentta.png) ·
+[13 valo](kuvat/ennen-jalkeen-13-valo.png) · [14 emissio ja absorptio](kuvat/ennen-jalkeen-14-emissio-absorptio.png)
+
+**Avoimet kohdat**
+
+- *08.* Yhteinen alku näkyy kuvateksteissä; leveässä kartassa ”ennen”-laatikko (liikemäärän säilymislaki) on rivillä
+  kahden lopputuloksen yläpuolella, ei niiden välissä. Kuvien sisällä lukee ”ennen” ja ”jälkeen” ilman törmäyksen nimeä.
+  Viimeisessä laatikossa mekaanisen energian säilyminen sanotaan kytkentälauseessa (”kitkaton mäki mekaanisella
+  energialla”), ei kuvatekstissä.
+- *Tiivistetyt kuvatekstit.* 8 pt:n raja vaati lyhentämään rivejä; pois jäi: 05 hydrostaattinen paine ”ylipaine” ja
+  ”ei astian muodosta”; 13 induktiojännite ”vuo ei muutu: jännitettä ei indusoidu”; 14 ydinreaktio ”$\Delta m > 0$”;
+  02 fysikaalinen tulkinta ”$\Delta g$ jyrkimmästä ja loivimmasta suorasta”; 11 vastuksen ehto on yhdellä rivillä.
+- *10.* ”AALTO jää seisovaksi” on nyt ilman ehtoa (ehto on laatikoiden nimissä: kiinnitetty kieli, avoin ja suljettu putki).
+- *04, 05.* Lämpömittarin kuvassa otsikko $\theta$ on lukeman 0 °C päällä.
+- *PDF.* Kuvien sisäiset tunnukset ovat 7,3–7,9 pt sivuilla 2, 10, 13 ja 14 (taulukko yllä); kuvatekstiraja 8 pt täyttyy.
+- *Jaksojen tekstit ja tehtäväpankki* sanovat yhä toisin kuin kartat ($E = F_E/Q$, ”$U = Ed$ pätee vain…”,
+  $T = \theta + 273{,}15$, $G_y = mg\cos\alpha$, Malusin laki, ”toisto vaimentaa”); lista: [poikkeamat.md](poikkeamat.md).
+- Tällä kierroksella ei tehty riippumatonta tarkastusta; muutokset on tarkistettu koneellisesti ja katsomalla
+  (ks. Tarkistukset).
 
 ## Korjauskierros 2026-12-15
 
@@ -110,7 +197,7 @@ tekstin läpi ja jokainen laatikko liittyy näkyvästi yhteen pääkäsitteeseen
 ladotaan täysikokoisina (murtoluvut ja indeksit), ja kuvien tunnukset ovat vähintään 12 yksikköä.
 
 **PDF ja puhelin.** `pdf.py` valitsee sivulle kahden tai kolmen sarakkeen leveyden, suurentaa kuvia ja jakaa jäljelle
-jäävän tilan haarojen väleihin: sivun alle jää tyhjää enintään 1,2 cm (kartta 9; muissa ei yhtään, ennen 7–14 cm). Puhelinasettelu on yksi pystysarake; se tarkistetaan
+jäävän tilan haarojen väleihin (nykyiset koot: Toinen tarkistus). Puhelinasettelu on yksi pystysarake; se tarkistetaan
 360 ja 390 pikselin leveydellä, ja pitkä yhtälö menee kuvan alle koko laatikon leveydelle.
 
 ## Poikkeamat ja päätökset, jotka opettajan on hyvä tietää
@@ -123,7 +210,7 @@ jäävän tilan haarojen väleihin: sivun alle jää tyhjää enintään 1,2 cm 
   määritelmäyhtälöt, joita MAFY kutsuu yhtälöiksi, ovat hiekkaa.
   Jännitehäviö $U = RI$ on yhä hiekkaa. Kartoissa 1, 2 ja 6 ei ole yhtään vihreää laatikkoa.
 - **Kaavat, jotka poikkeavat jakson tekstistä**, ovat nimettyinä syineen tiedostossa [poikkeamat.md](poikkeamat.md)
-  (49 kaavaa). Suurin osa on opettajan korjauslistan vaatimia muotoja ($W = Fs\cos\alpha$,
+  (52 kaavaa). Suurin osa on opettajan korjauslistan vaatimia muotoja ($W = Fs\cos\alpha$,
   $\Sigma F_\text{n} = mv^2/r$, $\eta = W_\text{k}/Q_1$, $p_\text{kok}$, itseisarvot, $\Phi = BA\cos\theta$) ja kartan 2
   heiluriesimerkin kaavat. Jaksojen tekstejä ei ole muutettu.
 - **Jakson teksti sanoo toisin kuin kartta** kahdessa kohdassa: `fy9-kokeellisuus` sanoo yhä, että $b \ne 0$ on
@@ -147,6 +234,11 @@ jäävän tilan haarojen väleihin: sivun alle jää tyhjää enintään 1,2 cm 
 - Tarkastajien löydösten korjausten jälkeen katsottiin kaikki 14 kuva-arkkia ja kaikki 14 PDF-sivua, leveistä
   kartoista kolme (`fy9-liike`, `fy9-kokeellisuus`, `fy9-magnetismi-valo`) ja puhelinkartoista neljä (`fy9-voimat`,
   `fy9-energia`, `fy9-lampo`, `fy9-moderni`) täydessä koossa. Toista riippumatonta tarkastusta ei tehty korjausten jälkeen.
+- Toinen tarkistus: `render.py --all` (14 karttaa ”ei huomautuksia”), `tarkista.py` (0 selittämätöntä), `pdf.py` ja
+  tekstikokojen mittaus valmiista PDF:stä (pdfplumber). Katsottu: kaikki 14 PDF-sivua, puhelinkartat 07, 10, 13 ja 14
+  kokonaan (360 px), kuva-arkit 02, 07, 08, 12, 13 ja 14 sekä neljä ennen–jälkeen-kuvaa. Lenzin lain virran suunta on
+  laskettu uudelleen oikean käden säännöllä. Riippumatonta tarkastusta ei tehty tällä kierroksella.
+- `python3 paketti.py <kansio>`: kokoaa ZIP-paketin ja seuraa jokaisen linkin puretusta paketista. Tila: 0 rikki.
 - Tarkistamatta: puhelinasettelusta 390 pikselin leveydellä on vain numeerinen tarkistus, ei kuvaa. Karttoja ei ole
   kokeiltu oikealla puhelimella eikä tulostettu paperille.
 
@@ -158,12 +250,15 @@ jäävän tilan haarojen väleihin: sivun alle jää tyhjää enintään 1,2 cm 
 - `yhteiset_mittaus.py`, `yhteiset_mekaniikka.py`, `yhteiset_lampo.py`, `yhteiset_sahko.py`: piirrokset, joita useampi
   kartta käyttää (sama aineisto ja sovite, tangentti, pinta-ala, kalteva taso ja kitka, lämpöopin pääsääntö, kaksi
   asteikkoa, lämpenevä vastus, $(Q, U)$-ala). Yhteinen virhe korjataan yhdessä paikassa.
-- `render.py`, `render.js`: piirtää kuvat kansioon `kuvat/` ja tarkistaa ne selaimessa.
-- `arkki.py`: jakson tilannekuvat suurennettuina yhdelle arkille nimineen ja kuvateksteineen (`kuvat/<jakso>-kuvat.png`).
-- `pdf.py`: `kuvat/fy9-kasitekartat.pdf`.
+- `render.py`, `render.js`: piirtää leveän kartan ja puhelinkartan ja tarkistaa ne selaimessa.
+- `arkki.py`: jakson tilannekuvat suurennettuina yhdelle arkille nimineen ja kuvateksteineen.
+- `pdf.py`: kaikki kartat yhtenä PDF:nä, [kuvat/fy9-kasitekartat.pdf](kuvat/fy9-kasitekartat.pdf).
+- `paketti.py`: ladattava ZIP-paketti. Repossa kaikki tulosteet ovat yhdessä kansiossa; paketissa PDF on juuressa ja
+  kuvat kansioissa leveä kartta, puhelinkartta, kuva-arkki ja ennen–jälkeen (`levea/`, `puhelin/`, `kuva-arkit/`,
+  `ennen-jalkeen/`), lähteet kansiossa `lahteet/`.
 - `tarkista.py`: kaavojen vertailu jaksojen tekstiin; `python3 tarkista.py --md` kirjoittaa `poikkeamat.md`.
-- `kuvamuutokset.md`: pienkuvien muutokset opettajan tunnuksin, yhteiset piirrokset ja ennen–jälkeen-kuvat
-  (`kuvat/ennen-jalkeen-1.png`, `-2.png`).
+- `kuvamuutokset.md`: pienkuvien muutokset opettajan tunnuksin, yhteiset piirrokset, toisen tarkistuksen muutokset ja
+  ennen–jälkeen-kuvat.
 - `poikkeamat.md`: kaavat, jotka on kirjoitettu toisin kuin jakson tekstissä, syineen.
 
 ## Opettajalta tarvitaan
@@ -171,7 +266,8 @@ jäävän tilan haarojen väleihin: sivun alle jää tyhjää enintään 1,2 cm 
 1. Kommentit karttoihin ja kuviin.
 2. Päätös väreistä: jääkö kiihtyvyys vihreäksi vain näissä kartoissa, vai muutetaanko myös sivuston voimakuviot
    (`scripts/fbd.py`, jaettu tiedosto)?
-3. Muutetaanko jaksojen tekstit vastaamaan karttoja (lista: [poikkeamat.md](poikkeamat.md))? Se on eri työ, koska
+3. Muutetaanko jaksojen tekstit ja tehtäväpankki vastaamaan karttoja (lista: [poikkeamat.md](poikkeamat.md);
+   myös Malusin laki, joka on yhä jakson `fy9-magnetismi-valo` tekstissä ja tehtävissä)? Se on eri työ, koska
    jakson tekstin muutos vaatii katselmoinnit.
 4. Kartan paikka jakson sivulla. Ehdotus: kaavaosion alkuun ilman uutta otsikkoa; tunnistuskaavio pysyy paikallaan.
 5. Kielet. Ehdotus: fi ja fi-easy samalla kartalla (selkosuomen kytkentälauseet tarkistetaan erikseen) ja en käännettynä.
