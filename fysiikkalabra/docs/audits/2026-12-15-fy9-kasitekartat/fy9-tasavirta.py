@@ -77,17 +77,17 @@ MAINS = [
     {"title": ["VIRTA JA", "JÄNNITE"], "branches": [
         {"label": [r"\text{varaus }\Delta Q\text{ kulkee}", r"\text{ajassa }\Delta t"], "boxes": [
             {"k": "concept", "n": "sähkövirta", "f": r"I = \frac{\Delta Q}{\Delta t}", "pic": p_virta}]},
-        {"label": [T("riippuu johtimen mitoista"), T("ja aineesta")], "boxes": [
+        {"label": [T("resistanssi riippuu"), T("johtimen mitoista"), T("ja aineesta")], "boxes": [
             {"k": "concept", "n": "resistanssi", "f": r"R = \rho\,\frac{\ell}{A}", "pic": p_resistanssi},
             {"k": "concept", "n": "jännitehäviö", "f": r"U = RI", "arrow": True, "pic": p_jannitehavio}]},
-        {"label": [T("on lähdejännitettä"), T("pienempi, kun lähteestä"), T("kulkee virta")], "boxes": [
+        {"label": [T("lähteen napajännite"), T("pienenee, kun"), T("virta kasvaa")], "boxes": [
             {"k": "concept", "n": "napajännite", "f": r"U = E - R_\text{s}I", "pic": p_napa}]},
     ]},
     {"title": ["KYTKENNÄT"], "branches": [
         {"label": [T("kokonaisresistanssi on")], "boxes": [
             {"k": "concept", "n": "sarjaan kytketyt", "f": r"R_\text{kok} = \Sigma R", "pic": p_sarja},
             {"k": "concept", "n": "rinnan kytketyt", "f": r"\frac{1}{R_\text{kok}} = \Sigma\frac{1}{R}", "pic": p_rinnan}]},
-        {"label": [T("pätee haarapisteessä"), T("ja silmukassa")], "boxes": [
+        {"label": [T("haarapisteessä ja"), T("silmukassa pätevät")], "boxes": [
             {"k": "law", "n": "Kirchhoffin 1. laki", "f": r"\Sigma I_\text{t} = \Sigma I_\text{l}", "pic": p_kirchhoff1},
             {"k": "law", "n": "Kirchhoffin 2. laki", "f": r"\Sigma \Delta V = 0", "pic": p_kirchhoff2}]},
     ]},

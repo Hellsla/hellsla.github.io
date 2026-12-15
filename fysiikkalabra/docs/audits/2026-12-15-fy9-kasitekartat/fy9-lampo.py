@@ -72,7 +72,7 @@ MAINS = [
         {"label": [T("muuttaa olomuotoa, jolloin"), T("lämpötila pysyy vakiona")], "boxes": [
             {"k": "concept", "n": "sulamislämpö", "f": r"Q = sm", "pic": p_sulaminen},
             {"k": "concept", "n": "höyrystymislämpö", "f": r"Q = rm", "pic": p_hoyrystys}]},
-        {"label": [T("eristetyssä astiassa")], "boxes": [
+        {"label": [T("siirtyy eristetyssä"), T("astiassa, kunnes"), T("lämpötila on sama")], "boxes": [
             {"k": "law", "n": "lämpötasapaino", "f": r"Q_\text{luovutettu} = Q_\text{vastaanotettu}", "pic": p_tasapaino}]},
     ]},
     {"title": ["LÄMPÖ-", "LAAJENEMINEN"], "branches": [

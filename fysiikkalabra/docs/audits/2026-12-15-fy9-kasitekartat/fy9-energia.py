@@ -33,18 +33,24 @@ def p_kwh(f):                        # an electricity meter
     f.rect(22, 6, 48, 48, WHITE, INK, 1.6, 6); f.rect(28, 12, 36, 14, GLASS, INK, 1.5, 2)
     t(f, 46, 19, r"\text{kWh}", INK, "middle", 12)
     f.circle(46, 41, 9, WHITE, INK, 1.6); f.line(46, 41, 52, 37, HEAT, 1.9, cap="round"); f.circle(46, 41, 2, INK)
-def p_hyoty(f):                      # the energy taken splits into useful energy and losses
-    f.block_arrow(4, 30, 34, 30, HEAT_LIGHT, 18, 16, 0)
-    f.block_arrow(34, 22, 66, 22, HEAT, 10, 16, 10); f.block_arrow(34, 36, 58, 48, "#d0d5da", 6, 12, 8)
-    t(f, 16, 14, r"W_\text{o}", INK); t(f, 80, 22, r"W_\text{a}", INK, "middle", 13); t(f, 74, 50, r"W_\text{h}", INK, "middle", 13)
+def p_hyoty(f):                      # a lamp: the energy taken becomes light (the useful part) and warms the lamp (the losses)
+    bulb(f, 40, 36, 9, lit=False); f.circle(40, 36, 9, "#ffe066", INK, 1.8)
+    force(f, 4, 36, 28, 36, HEAT); t(f, 14, 26, r"W_\text{o}", INK, "middle", 12)
+    for dy in (-7, 0, 7): f.line(53, 36 + dy, 60, 36 + 1.6 * dy, "#f08c00", 1.8, cap="round")
+    f.arrow(63, 36, 74, 36, "#f08c00", 1.8, 6.5); t(f, 81, 36, r"W_\text{a}", INK, "middle", 12)
+    steam(f, 40, 23, 3, 10, MUTED); t(f, 58, 13, r"W_\text{h}", INK, "middle", 12)
+
+
 def p_tehot(f):                      # two bars: the power taken and the smaller power given
     f.line(8, 52, 84, 52, INK, 1.9, cap="round")
     f.rect(16, 8, 24, 44, HEAT_LIGHT, HEAT, 1.6, 2); f.rect(52, 24, 24, 28, HEAT, "#c2410c", 1.6, 2)
     t(f, 28, 30, r"P_\text{o}", INK, "middle", 13); t(f, 64, 40, r"P_\text{a}", WHITE, "middle", 13)
-def p_ketju(f):                      # three devices in a row, each with its own efficiency
-    for k, cx in enumerate((20, 46, 72)):
-        f.rect(cx - 8, 26, 16, 16, WHITE, INK, 1.6, 4); t(f, cx, 34, rf"\eta_{k + 1}", INK, "middle", 12)
-    for x in (2, 28, 54, 80): force(f, x, 34, x + 10, 34, HEAT)
+def p_ketju(f):                      # fuel, generator, lamp: every step has its own efficiency
+    flame(f, 14, 34, 16); f.circle(46, 26, 9, GREY, INK, 1.6); t(f, 46, 26, r"\text{G}", INK, "middle", 12)
+    bulb(f, 78, 25, 6.5)
+    force(f, 23, 26, 35, 26, HEAT); force(f, 57, 26, 64, 26, HEAT)
+    for k, cx in enumerate((14, 46, 78)): t(f, cx, 48, rf"\eta_{k + 1}", INK, "middle", 12)
+
 
 MAINS = [
     {"title": ["ENERGIA"], "branches": [
@@ -58,13 +64,13 @@ MAINS = [
     {"title": ["TEHO"], "f": r"P = \frac{\Delta E}{\Delta t}", "branches": [
         {"label": [T("tasaisella teholla"), T("energia on")], "boxes": [
             {"k": "concept", "n": "energia", "f": r"E = P\,t", "pic": p_pt}]},
-        {"label": [T("energian yksikkönä")], "boxes": [
+        {"label": [T("antaa energialle"), T("yksikön")], "boxes": [
             {"k": "concept", "n": "kilowattitunti", "f": r"1\,\text{kWh} = 3{,}6\,\text{MJ}", "pic": p_kwh}]},
     ]},
     {"title": ["HYÖTYSUHDE"], "f": r"\eta = \frac{W_\text{a}}{W_\text{o}}", "branches": [
-        {"label": [T("otettu energia"), T("jakautuu")], "boxes": [
+        {"label": [T("otettu energia jakautuu"), T("hyödyksi ja häviöiksi")], "boxes": [
             {"k": "concept", "n": "häviöt", "f": r"W_\text{o} = W_\text{a} + W_\text{h}", "pic": p_hyoty}]},
-        {"label": [T("tasaisella teholla")], "boxes": [
+        {"label": [T("saadaan myös"), T("tehojen suhteena")], "boxes": [
             {"k": "concept", "n": "hyötysuhde tehoista", "f": r"\eta = \frac{P_\text{a}}{P_\text{o}}", "pic": p_tehot}]},
         {"label": [T("energiaketjussa"), T("vaiheet kerrotaan")], "boxes": [
             {"k": "concept", "n": "koko ketjun hyötysuhde", "f": r"\eta = \eta_1\eta_2\eta_3", "pic": p_ketju}]},

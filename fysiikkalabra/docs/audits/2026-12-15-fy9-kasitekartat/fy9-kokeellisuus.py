@@ -68,13 +68,13 @@ MAINS = [
             {"k": "concept", "n": "virhearvio", "f": r"\Delta x = \frac{x_\text{max} - x_\text{min}}{2}", "pic": p_virhearvio}]},
         {"label": [T("ilmoitetaan muodossa")], "boxes": [
             {"k": "concept", "n": "mittaustulos", "f": r"\bar{x} \pm \Delta x", "pic": p_tulos}]},
-        {"label": [T("kertoo, onko virhe"), T("tuloksen kokoon nähden"), T("pieni")], "boxes": [
+        {"label": [T("kertoo, onko virhe pieni"), T("tuloksen kokoon nähden")], "boxes": [
             {"k": "concept", "n": "suhteellinen epävarmuus", "f": r"\varepsilon = \frac{\Delta x}{\bar{x}}", "pic": p_suhteellinen}]},
     ]},
     {"title": ["SOVITETTU", "SUORA"], "f": r"y = kx + b", "branches": [
-        {"label": [T("luetaan kahdesta"), T("kaukaisesta pisteestä")], "boxes": [
+        {"label": [T("jyrkkyys luetaan kahdesta"), T("kaukaisesta pisteestä")], "boxes": [
             {"k": "concept", "n": "kulmakerroin", "f": r"k = \frac{\Delta y}{\Delta x}", "pic": p_kulmakerroin}]},
-        {"label": [T("on suoran ja"), T("pystyakselin")], "boxes": [
+        {"label": [T("leikkaa pystyakselin"), T("kohdassa")], "boxes": [
             {"k": "concept", "n": "leikkauskohta", "f": r"b", "pic": p_leikkauskohta}]},
     ]},
     {"title": ["VIRHEEN", "LAJIT"], "branches": [

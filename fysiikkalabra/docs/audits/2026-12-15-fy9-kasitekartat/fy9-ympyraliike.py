@@ -47,11 +47,11 @@ def p_normaali(f):                   # a body on a circular path: velocity along
 
 
 def p_newton2(f):                    # a car in a bend seen from above: the net force points to the centre of the bend
-    f.path("M8,48 A38,38 0 0 1 80,48", "none", GREY, 11); f.path("M8,48 A38,38 0 0 1 80,48", "none", WHITE, 1, 'stroke-dasharray="4 4"')
-    f.circle(44, 56, 1.8, INK); f.line(44, 56, 44, 42, MUTED, 1.2, "3 3")
-    f.rect(37, 12.5, 14, 9, COLD_LIGHT, INK, 1.6, 2.5); f.rect(45, 14, 3, 6, WHITE, INK, .8, 1)
-    force(f, 44, 22, 44, 41); t(f, 61, 36, r"\Sigma\overline{F}", FORCE)
-    vel(f, 52, 17, 72, 17); t(f, 81, 16, r"\overline{v}", VELOCITY)
+    f.path("M8,54 A36,36 0 0 1 80,54", "none", "#b8bec6", 12); f.path("M8,54 A36,36 0 0 1 80,54", "none", WHITE, 1.2, 'stroke-dasharray="4 4"')
+    f.circle(44, 54, 1.8, INK); f.line(44, 54, 44, 42, MUTED, 1.2, "3 3")
+    f.rect(35, 13, 18, 10, COLD_LIGHT, INK, 1.6, 3); f.rect(46.5, 14.8, 3.5, 6.4, WHITE, INK, .8, 1); f.rect(37, 14.8, 2.5, 6.4, WHITE, INK, .8, 1)
+    force(f, 44, 23, 44, 41); t(f, 58, 37, r"\Sigma\overline{F}", FORCE)
+    vel(f, 55, 18, 74, 18); t(f, 82, 12, r"\overline{v}", VELOCITY)
 
 
 def p_gravlaki(f):                   # the Earth and the Moon pull each other with equal forces
@@ -79,7 +79,7 @@ MAINS = [
     {"title": ["TASAPAINO"], "branches": [
         {"label": [T("kierto riippuu voimasta"), T("ja voiman varresta")], "boxes": [
             {"k": "concept", "n": "voiman momentti", "f": r"M = Fr", "pic": p_momentti}]},
-        {"label": [T("ei etene eikä kierry, kun")], "boxes": [
+        {"label": [T("kappale pysyy"), T("tasapainossa, kun")], "boxes": [
             {"k": "law", "n": "voimien summa", "f": r"\Sigma\overline{F} = \overline{0}", "pic": p_voimat},
             {"k": "law", "n": "momenttien summa", "f": r"\Sigma M = 0", "pic": p_momentit}]},
     ]},
@@ -96,7 +96,7 @@ MAINS = [
             {"k": "law", "n": "Newtonin gravitaatiolaki", "f": r"F_\text{g} = \gamma\frac{m_1 m_2}{r^2}", "pic": p_gravlaki}]},
         {"label": [T("voimakkuus riippuu"), T("keskuskappaleen massasta")], "boxes": [
             {"k": "concept", "n": "gravitaatiokentän voimakkuus", "f": r"g = \gamma\frac{M}{r^2}", "pic": p_kentta}]},
-        {"label": [T("on satelliitin keskeisvoima,"), T("joten")], "boxes": [
+        {"label": [T("pitää satelliitin"), T("ympyräradalla, jolloin")], "boxes": [
             {"k": "concept", "n": "satelliitin ratanopeus", "f": r"v = \sqrt{\frac{\gamma M}{r}}", "pic": p_satelliitti}]},
     ]},
 ]

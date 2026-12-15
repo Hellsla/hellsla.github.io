@@ -36,11 +36,13 @@ def p_hajoamisvakio(f):              # N(t) falls to half in the half-life
     f.line(x0, yh, xh, yh, MUTED, 1.2, "3 3"); f.line(xh, yh, xh, y0, MUTED, 1.2, "3 3")
     f.line(x0, 46, xh, 46, INK, 1.2); f.line(x0, 43, x0, 49, INK, 1.2); f.line(xh, 43, xh, 49, INK, 1.2)
     t(f, xh + 4, 47, r"T_{1/2}", INK, "start", 12)
-def p_massaero(f):                   # the starting masses outweigh the products: the difference is Δm
-    f.line(6, 46, 54, 46, INK, 1.6, cap="round")
-    f.rect(8, 12, 18, 34, COLD_LIGHT, INK, 1.6, 1); f.rect(34, 24, 18, 22, SAND_LIGHT, INK, 1.6, 1)
-    f.line(26, 12, 58, 12, MUTED, 1.2, "3 3"); f.line(52, 24, 58, 24, MUTED, 1.2, "3 3")
-    dim_v(f, 58, 12, 24, r"\Delta m", 1)
+def p_massaero(f):                   # a nucleus splits: the products weigh less by Δm and the energy E is released
+    nucleus(f, 15, 30, 3.2)
+    vel(f, 28, 30, 42, 30, INK); t(f, 35, 41, r"\Delta m", INK, "middle", 12)
+    nucleus(f, 54, 18, 2.1); nucleus(f, 54, 42, 2.1)
+    f.arrow(62, 30, 77, 30, HEAT, 1.8, 6.5); t(f, 84, 30, "E", HEAT, "middle", 13)
+
+
 def p_ekviv(f):                      # alpha, beta and gamma radiation reach a person: the same dose harms differently
     person(f, 80, 56, 34)
     f.arrow(22, 10, 62, 10, HEAT, 4, 8); t(f, 12, 10, r"\alpha", HEAT, "middle", 12)
@@ -74,7 +76,7 @@ MAINS = [
             {"k": "concept", "n": "aktiivisuus", "f": r"A = \lambda N", "pic": p_aktiivisuus}]},
         {"label": [T("nopeus riippuu"), T("puoliintumisajasta")], "boxes": [
             {"k": "concept", "n": "hajoamisvakio", "f": r"\lambda = \frac{\ln 2}{T_{1/2}}", "pic": p_hajoamisvakio}]},
-        {"label": [T("massaero vapauttaa"), T("energiaa")], "boxes": [
+        {"label": [T("vapauttaa energiaa,"), T("koska massa pienenee")], "boxes": [
             {"k": "concept", "n": "vapautuva energia", "f": r"E = \Delta m c^2", "pic": p_massaero}]},
     ]},
     {"title": ["SÄTEILY"], "f": r"D = \frac{E}{m}", "branches": [

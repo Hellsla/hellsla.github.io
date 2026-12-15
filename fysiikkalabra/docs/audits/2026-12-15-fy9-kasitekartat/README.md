@@ -11,9 +11,9 @@ Tummanvihreä laatikko on pääkäsite, hiekanvärinen käsite ja vihreäkehyksi
 (opettaja 2026-12-15: ”vihreät laeille jotka löytyy mafy?”, valinta ”MAFY:n lait + peruslait”): kaava, jonka MAFY nimeää
 laiksi, periaatteeksi, pääsäännöksi tai yhtälöksi (`docs/fy9/kaavanimet.tsv`), ja lisäksi MAFY:sta puuttuvat peruslait:
 Newtonin 1. ja 3. laki, energian ja liikemäärän säilyminen (myös $Q_\text{luovutettu} = Q_\text{vastaanotettu}$) ja
-tasapainoehdot $\Sigma\overline{F} = \overline{0}$ ja $\Sigma M = 0$. Kaikki muu on hiekanväristä. Säännön mukaan
-hiekanvärisiksi jäävät myös Coulombin voiman suuruus, jännitehäviö $U = RI$, induktiojännite ja Malusin laki, koska MAFY
-ei nimeä niitä laeiksi tai kaava ei ole MAFY:ssa; opettaja päättää, nostetaanko jokin niistä vihreäksi. Viivan päällä oleva
+tasapainoehdot $\Sigma\overline{F} = \overline{0}$ ja $\Sigma M = 0$. Kaikki muu on hiekanväristä. Opettajan päätöksellä
+(2026-12-15: ”ok tee suositusten mukaan”) vihreitä ovat lisäksi Coulombin voiman suuruus (jakson tekstissä Coulombin laki)
+ja induktiojännite (induktiolaki). Hiekanvärisiksi jäävät jännitehäviö $U = RI$ ja Malusin laki. Viivan päällä oleva
 teksti luetaan lauseena pääkäsitteestä laatikkoon. Leveä asettelu on 1 060 yksikköä leveä (kuten tunnistuskaavion
 leveä muoto), puhelinasettelu 380.
 

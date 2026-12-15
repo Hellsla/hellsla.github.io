@@ -123,16 +123,16 @@ MAINS = [
         {"label": [T("kohdistaa voiman, kun"), T("liike ei ole kentän"), T("suuntainen")], "boxes": [
             {"k": "concept", "n": "voima hiukkaseen", "f": r"F_\text{M} = QvB_\perp", "pic": p_voima_hiukkaseen},
             {"k": "concept", "n": "voima johtimeen", "f": r"F_\text{M} = I\ell B_\perp", "pic": p_voima_johtimeen}]},
-        {"label": [T("nopeus kohtisuorassa"), T("kenttää vastaan:"), T("hiukkanen kiertää ympyrää")], "boxes": [
+        {"label": [T("kääntää kohtisuoraan"), T("liikkuvan hiukkasen"), T("ympyräradalle")], "boxes": [
             {"k": "concept", "n": "ympyräradan säde", "f": r"r = \frac{mv}{QB}", "pic": p_ympyrarata}]},
     ]},
     {"title": ["MAGNEETTIVUO"], "f": r"\Phi = BA", "branches": [
         {"label": [T("indusoi jännitteen,"), T("kun vuo muuttuu")], "boxes": [
-            {"k": "concept", "n": "induktiojännite", "f": r"e = -N\frac{\Delta\Phi}{\Delta t}", "pic": p_induktio}]},
-        {"label": [T("generaattorissa"), T("pyörivä käämi")], "boxes": [
+            {"k": "law", "n": "induktiojännite", "f": r"e = -N\frac{\Delta\Phi}{\Delta t}", "pic": p_induktio}]},
+        {"label": [T("muuttuu generaattorin"), T("pyörivässä käämissä")], "boxes": [
             {"k": "concept", "n": "huippuarvo", "f": r"u_0 = NAB\cdot 2\pi f", "pic": p_generaattori},
             {"k": "concept", "n": "tehollinen arvo", "f": r"U_\text{eff} = \frac{u_0}{\sqrt{2}}", "arrow": True, "pic": p_tehollinen}]},
-        {"label": [T("sähkön siirrossa")], "boxes": [
+        {"label": [T("kulkee muuntajan"), T("molempien käämien läpi")], "boxes": [
             {"k": "concept", "n": "muuntaja", "f": r"\frac{N_1}{N_2} = \frac{U_1}{U_2}", "pic": p_muuntaja},
             {"k": "concept", "n": "häviöteho", "f": r"P_\text{h} = \frac{RP^2}{U^2}", "arrow": True, "pic": p_johtohavio}]},
     ]},
