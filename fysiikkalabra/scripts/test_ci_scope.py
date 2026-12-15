@@ -117,7 +117,7 @@ for name, ch in (("a browser test", {L + "scripts/test_web.py": "import playwrig
                  ("a changed lang key", {L + "lang/fi.json": json.dumps({"a": "2", "nav": {"x": "y"}, "sims": {}})}), ("a removed lang key", {L + "lang/fi.json": json.dumps({"nav": {"x": "y"}, "sims": {}})}),
                  ("a test and a script", {L + "scripts/test_plain.py": "print(9)\n", L + "scripts/other.py": "print(5)\n"})):
     kind, pg = scope_of(ch)
-    check(f"shared as before: {name} tests the whole smoke sample", kind == "pages" and set(pg) == set(cs.SMOKE), f"{kind} {sorted(pg) if kind == 'pages' else pg}")
+    check(f"shared: {name} tests the whole site on a pull request (work queue 83.8a)", kind == "full", f"{kind} {sorted(pg) if kind == 'pages' else pg}")
 kind, pg = scope_of({L + "docs/new.md": "a"})
 check("docs only: no page", kind == "pages" and pg == {}, f"{kind} {pg}")
 
@@ -152,8 +152,7 @@ for name, ch in (("a script", {L + "scripts/other.py": "print(5)\n"}), ("a templ
     kind, pg = main_scope(ch)
     check(f"main: a shared change is full: {name}", kind == "full", f"{kind} {pg}")
     kind2, pg2 = main_scope(ch, main=False)
-    if name not in ("the workflow", "the generated palautus/ files other courses use") and name != "a shared file with a lesson":
-        check(f"pull request: {name} stays the sample, not full", kind2 == "pages" and set(cs.SMOKE_LIGHT) <= set(pg2), f"{kind2} {pg2}")
+    check(f"pull request: {name} is full too (work queue 83.8a: the pull request tests the whole site before it merges, main then skips the identical tree)", kind2 == "full", f"{kind2} {pg2}")
 # work queue 87.1: the presentations (assets/shared/esitykset/) are tested by scripts/test_esitykset.py, which needs no built page; they are no longer "shared by every page"
 for name, ch in (("a presentation", {L + "assets/shared/esitykset/flare.html": "<html></html>"}), ("the engine of the presentations", {L + "assets/shared/esitykset/kalvot.js": "x"}),
                  ("the test of the presentations", {L + "scripts/test_esitykset.py": "print(1)\n"}), ("their state files", {L + "scripts/esitykset_tila/flare.json": "{}"})):
