@@ -1,5 +1,6 @@
-"""Pictures and geometry that the maps of mechanics share (fy9-voimat, fy9-sailymislait, fy9-ympyraliike): the same
-thing is drawn by the same function in every unit, and every direction on a slope comes from the slope's own angle."""
+"""Pictures and geometry that the maps of mechanics share (fy9-voimat, fy9-sailymislait, fy9-ympyraliike, and the
+sliding crate of fy9-energia): the same thing is drawn by the same function in every unit, and every direction on a
+slope comes from the slope's own angle."""
 from kasitekartta import *
 
 FAINT = "#aab1ba"           # an earlier or a later position of a body (a dashed outline, no fill)
@@ -17,6 +18,19 @@ def ground(f, y, x0=6, x1=86, rough=False, gap=None):
 
 
 def on_floor(yf): return yf - 1.8           # the bottom to give crate() or cart() so that the body just touches the floor line yf
+
+
+def kitka(f, fric, tex, pull=0, v=False, yf=46, x0=34, w=24, h=17, rough=True, vy=8.2):
+    """A crate on a floor with the friction force on it (07.06, 07.07; the three friction pictures of fy9-voimat and
+    the sliding crate of fy9-energia): the friction force lies on the contact surface from its middle, fric long to
+    the left, and the dark floor line is left out behind it. pull: a pulling force to the right from the crate's side;
+    v: the velocity over the middle of the crate, vy above its top. Returns the middle of the crate's bottom."""
+    cx = x0 + w / 2; top = on_floor(yf) - h
+    ground(f, yf, rough=rough, gap=(cx - fric - 1.5, cx)); crate(f, x0, on_floor(yf), w, h)
+    force(f, cx, yf, cx - fric, yf); t(f, cx - fric / 2 - 16, yf - 12, tex, FORCE)
+    if pull: force(f, x0 + w, yf - 10.3, x0 + w + pull, yf - 10.3); t(f, x0 + w + pull / 2 + 1, yf - 21, r"\overline{F}", FORCE)
+    if v: vel(f, cx - 12, top - vy, cx + 12, top - vy); t(f, cx, top - vy - 9.5, r"\overline{v}", VELOCITY)
+    return cx
 
 
 def ghost_rect(f, x, y, w, h, rx=2, deg=0, col=FAINT):

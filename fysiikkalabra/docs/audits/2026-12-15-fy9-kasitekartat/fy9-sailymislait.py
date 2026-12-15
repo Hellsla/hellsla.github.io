@@ -28,28 +28,33 @@ def p_liike(f):                      # 08.01: the cart rolls: its mass and its v
 
 
 def p_korkeus(f):                    # 08.02: the same crate lifted from the floor onto a ledge: h between the heights of its centre
-    floor(f, 52); f.rect(52, 30, 26, 22, GREY, INK, 1.6)
-    ghost_rect(f, 10, 36.2, 20, 14); crate(f, 55, 28.4, 20, 14); t(f, 84, 21, "m", INK)
-    y0, y1 = 43.2, 21.4                                                        # the two heights of the centre
-    helper(f, 20, y0, 42, y0); helper(f, 42, y1, 65, y1); f.circle(20, y0, 1.3, INK); f.circle(65, y1, 1.3, INK)
-    dim_v(f, 42, y1, y0, "h", -1)
+    yf, w, hc = 52, 20, 14; xg, xd, xl = 44, 77, 84                           # the floor; the crate; its left edge at the start, the dimension line, the ledge
+    floor(f, yf, x0=4, x1=108); f.rect(xl, 30, 24, yf - 30, GREY, INK, 1.6)
+    ghost_rect(f, xg, on_floor(yf) - hc, w, hc); crate(f, xl + 2, 28.4, w, hc); t(f, xl - 6, 12, "m", INK)
+    y0, y1 = on_floor(yf) - hc / 2, 28.4 - hc / 2; c0, c1 = xg + w / 2, xl + 2 + w / 2      # the two heights of the centre
+    helper(f, 4, y0, xd, y0); helper(f, xd, y1, c1, y1); f.circle(c0, y0, 1.3, INK); f.circle(c1, y1, 1.3, INK)
+    t(f, 4, y0 - 8, r"E_\text{p} = 0", INK, "start", 12)                      # the zero level chosen: the height of the centre at the start
+    dim_v(f, xd, y1, y0, "h", -1)
 
 
 def p_tyo(f):                        # 08.03: a slanting pull moves the crate the distance s: only the component along s does work
-    yf, a, F = 46, math.radians(35), 26
-    floor(f, yf, x0=4, x1=96); crate(f, 8, on_floor(yf), 20, 18); ghost_rect(f, 64, yf - 19.8, 20, 18)
-    x0, y0 = 28, 31; fx, fy = F * math.cos(a), F * math.sin(a)
-    helper(f, x0 + fx, y0 - fy, x0 + fx, y0); comp(f, x0, y0, x0 + fx, y0); force(f, x0, y0, x0 + fx, y0 - fy)
-    t(f, x0 + fx + 8, y0 - fy, r"\overline{F}", FORCE); t(f, x0 + fx + 7.5, y0 + 1, r"\overline{F}_{\parallel}", FORCE, "middle", 12)
-    for x in (28, 84): helper(f, x, yf + 1.5, x, 53)                           # the same face of the crate at the start and at the end
-    f.line(28, 53, 84, 53, INK, 1.2)
-    for x in (28, 84): f.line(x, 50, x, 56, INK, 1.2)
-    t(f, 91, 50.5, "s")
+    yf, deg, F, xa, s = 46, 42, 30, 26, 64; a = math.radians(deg)             # the floor, the angle of the pull, its length, the pulled face, the displacement
+    floor(f, yf, x0=4, x1=100); crate(f, xa - 20, on_floor(yf), 20, 18); ghost_rect(f, xa - 20 + s, yf - 19.8, 20, 18)
+    x0, y0 = xa, 31; fx, fy = F * math.cos(a), F * math.sin(a); r = 11
+    helper(f, x0 + fx, y0 - fy, x0 + fx, y0); comp(f, x0, y0, x0 + fx, y0)
+    f.path(f"M{n(x0 + r)},{n(y0)} A{r},{r} 0 0 0 {n(x0 + r * math.cos(a))},{n(y0 - r * math.sin(a))}", "none", INK, 1.1)      # the angle between the force and the displacement
+    t(f, x0 + (r + 7) * math.cos(a / 2), y0 - (r + 7) * math.sin(a / 2) + 0.5, r"\alpha", INK, "middle", 12)
+    force(f, x0, y0, x0 + fx, y0 - fy)
+    t(f, x0 + fx + 8, y0 - fy + 1.5, r"\overline{F}", FORCE); t(f, x0 + fx + 7.5, y0 + 1, r"\overline{F}_{\parallel}", FORCE, "middle", 12)
+    for x in (xa, xa + s): helper(f, x, yf + 1.5, x, 53)                       # the same face of the crate at the start and at the end
+    f.line(xa, 53, xa + s, 53, INK, 1.2)
+    for x in (xa, xa + s): f.line(x, 50, x, 56, INK, 1.2)
+    t(f, xa + s + 7, 50.5, "s")
 
 
 def p_periaate_e(f):                 # 08.04: a crate slides down a rough slope: the friction force does negative work
     S = Slope(8, 86, 54, 18); s0 = 36; fmu = 21
-    S.draw(f, rough=True, gap=(s0 - fmu - 1.5, s0)); S.crate(f, s0, 22, 15)
+    S.draw(f, rough=True, gap=(s0 - fmu - 1.5, s0)); S.crate(f, s0 + 32, 22, 15, ghost=True); S.crate(f, s0, 22, 15)      # and where it is later, lower down
     force(f, *S.at(s0), *S.at(s0 - fmu))                                       # on the contact surface, up the slope
     vel(f, *S.at(s0 - 12, 24), *S.at(s0 + 12, 24))                             # over the middle of the crate, down the slope
     x, y = S.at(s0 - fmu - 1, 11); t(f, x, y, r"\overline{F}_{\mu}", FORCE); x, y = S.at(s0 + 20, 23); t(f, x, y, r"\overline{v}", VELOCITY)
@@ -64,7 +69,7 @@ def p_sailyy_e(f):                   # 08.05: a ball in a smooth bowl: it rises 
 
 
 def p_impulssi(f):                   # 08.06: a force that changes: the impulse is the area, and the mean force gives the same area
-    x0, y0, t0, dt, Fm = 12, 40, 32, 42, 30
+    x0, y0, t0, dt, Fm = 12, 40, 36, 40, 30
     F = lambda x: Fm * math.sin(math.pi * (x - t0) / dt) ** 2                 # its area is exactly Fm dt / 2: the mean force is Fm / 2
     pts = [(t0 + i * dt / 60, y0 - F(t0 + i * dt / 60)) for i in range(61)]
     curve(f, pts, FORCE, 1.6, fill=FORCE_LIGHT)
@@ -78,32 +83,34 @@ def p_impulssi(f):                   # 08.06: a force that changes: the impulse 
 
 
 def p_periaate_p(f):                 # 08.07: a ball comes to a wall and leaves it at the same speed: two stages on one line
-    f.rect(80, 8, 7, 44, ALUMINIUM, INK, 1.6, 1); L = 18
-    ghost_ball(f, 26, 34, 6, MUTED); vel(f, 26 - L / 2, 22, 26 + L / 2, 22); t(f, 26, 12, r"\overline{v}", VELOCITY)             # coming in
-    ball(f, 64, 34, 6); vel(f, 64 + L / 2, 22, 64 - L / 2, 22); t(f, 64, 12, r"\overline{v}'", VELOCITY)                      # going out
-    vel(f, 63, 50, 63 - 2 * L, 50, INK); t(f, 23, 49.5, r"\Delta\overline{p}", INK, "end")                                      # m(v' - v): to the left, 2mv long
+    f.rect(82, 8, 7, 46, ALUMINIUM, INK, 1.6, 1); L = 18; xe, xj, y = 21, 60, 34
+    ghost_ball(f, xe, y, 6, MUTED); vel(f, xe - L / 2, 22, xe + L / 2, 22); t(f, xe, 12, r"\overline{v}", VELOCITY)            # coming in
+    ball(f, xj, y, 6); vel(f, xj + L / 2, 22, xj - L / 2, 22); t(f, xj, 12, r"\overline{v}'", VELOCITY)                     # going out
+    t(f, xe, y + 11.5, T("ennen"), INK, "middle", 12); t(f, xj, y + 11.5, T("jälkeen"), INK, "middle", 12)
+    vel(f, xj + 2, 62.5, xj + 2 - 2 * L, 62.5, INK); t(f, xj - 2 * L - 2, 62, r"\Delta\overline{p}", INK, "end")              # m(v' - v): to the left, 2mv long
 
 
-def plus(f, x=44, y=53):             # the positive direction of the collision series: to the right
+def plus(f, when, x=60, y=53):       # the collision series: which stage the picture shows, and the positive direction (to the right)
+    t(f, 8, y, T(when), INK, "start", 12)
     vel(f, x, y, x + 18, y, INK, 1.1); t(f, x + 25, y - 0.5, "+", INK, "middle", 12)
 
 
 def p_ennen(f):                      # 08.08: before: the blue cart 3u to the right, the yellow one u to the left (arrows 3 : 1)
     floor(f, 44, x0=6, x1=106); b, _ = vaunu(f, 15, 44, BLUE); y, _ = vaunu(f, 71, 44, YELLOW)
     vel(f, b - 1.5 * U, 19, b + 1.5 * U, 19); t(f, b, 9.5, r"v_1 = 3u", VELOCITY)
-    vel(f, y + U / 2, 19, y - U / 2, 19); t(f, y + 2, 9.5, r"v_2 = -u", VELOCITY); plus(f)
+    vel(f, y + U / 2, 19, y - U / 2, 19); t(f, y + 2, 9.5, r"v_2 = -u", VELOCITY); plus(f, "ennen")
 
 
 def p_kimmoisa(f):                   # 08.09: after an elastic collision: equal masses exchange velocities, a gap between the carts
     floor(f, 44, x0=6, x1=106); b, _ = vaunu(f, 24, 44, BLUE); y, _ = vaunu(f, 66, 44, YELLOW)
     vel(f, b + U / 2, 19, b - U / 2, 19); t(f, b - 6, 9.5, r"v_1' = -u", VELOCITY)
-    vel(f, y - 1.5 * U, 19, y + 1.5 * U, 19); t(f, y + 4, 9.5, r"v_2' = 3u", VELOCITY); plus(f)
+    vel(f, y - 1.5 * U, 19, y + 1.5 * U, 19); t(f, y + 4, 9.5, r"v_2' = 3u", VELOCITY); plus(f, "jälkeen")
 
 
 def p_kimmoton(f):                   # 08.10: after a perfectly inelastic collision: the carts coupled, the common velocity u to the right
     floor(f, 44, x0=6, x1=106); b, cy = vaunu(f, 31, 44, BLUE); y, _ = vaunu(f, 57, 44, YELLOW)
     f.line(55, cy + 2, 57, cy + 2, INK, 2.2)                                   # the coupling
-    m = (b + y) / 2; vel(f, m - U / 2, 19, m + U / 2, 19); t(f, m, 9.5, r"v' = u", VELOCITY); plus(f)
+    m = (b + y) / 2; vel(f, m - U / 2, 19, m + U / 2, 19); t(f, m, 9.5, r"v' = u", VELOCITY); plus(f, "jälkeen")
 
 
 def p_maki(f):                       # a hill and then a collision: energy gives the speed at the foot, momentum the speed after
@@ -119,9 +126,9 @@ MAINS = [
     {"title": ["MEKAANINEN", "ENERGIA"], "branches": [
         {"label": [T("koostuu kahdesta osasta,"), T("joista toinen on")], "boxes": [
             {"k": "concept", "n": "liike-energia", "f": r"E_\text{k} = \frac{1}{2}mv^2", "pic": p_liike},
-            {"k": "concept", "n": "potentiaalienergia", "f": r"E_\text{p} = mgh", "c": [r"h\text{: korkeus valitusta nollatasosta}"], "pic": p_korkeus}]},
+            {"k": "concept", "n": "potentiaalienergia", "f": r"E_\text{p} = mgh", "c": [r"h\text{: korkeus valitusta nollatasosta}"], "pic": p_korkeus, "frame": (112, 60)}]},
         {"label": [T("muuttuu sen verran kuin on"), T("muiden voimien kuin painon")], "boxes": [
-            {"k": "concept", "n": "työ", "f": r"W = F_\parallel\,s", "c": [r"F_\parallel\text{: komponentti siirtymän suuntaan}"], "pic": p_tyo, "frame": (100, 60)}]},
+            {"k": "concept", "n": "työ", "f": r"W = F_\parallel\,s", "c": [r"F_\parallel = F\cos\alpha\text{: komponentti siirtymän suuntaan}", T("voima ja matka tunnetaan: energia")], "pic": p_tyo, "frame": (104, 60)}]},
         {"label": [T("lasketaan alussa ja lopussa;"), T("tilat yhdistää")], "boxes": [
             {"k": "law", "n": "mekaniikan energiaperiaate", "f": r"E_{\text{p}0} + E_{\text{k}0} + W = E_\text{p} + E_\text{k}",
              "c": [r"W\text{: muiden voimien kuin painon työ;}", T("kitkan työ on negatiivinen")], "pic": p_periaate_e}]},
@@ -134,7 +141,7 @@ MAINS = [
             {"k": "concept", "n": "voiman impulssi", "f": r"\overline{I} = \overline{F}\Delta t",
              "c": [r"(t, F)\text{-kuvaajan pinta-ala; muuttuvalle}", r"\text{voimalle }F\text{ on keskivoima }F_\text{ka}"], "see": "fy9-mittaaminen", "pic": p_impulssi},
             {"k": "law", "n": "impulssi-liikemääräperiaate", "f": r"\overline{I} = \Delta\overline{p}", "arrow": True,
-             "c": [r"\text{sama vauhti takaisin: }\Delta p = -2mv"], "pic": p_periaate_p}]},
+             "c": [r"\text{sama vauhti takaisin: }\Delta p = -2mv", T("voima ja aika tunnetaan: impulssi")], "pic": p_periaate_p, "frame": (92, 70)}]},
         {"label": [T("säilyy systeemin kappaleiden"), T("summana, kuten sanoo")], "boxes": [
             {"k": "law", "n": "liikemäärän säilymislaki", "f": r"m_1 v_1 + m_2 v_2 = m_1 v_1' + m_2 v_2'",
              "c": [T("törmäyksessä: ulkoisten voimien"), T("impulssi on merkityksettömän pieni")], "pic": p_ennen, "frame": (112, 60)}]},
@@ -148,6 +155,6 @@ MAINS = [
              "c": [r"\text{liikemäärä }2mu\text{ säilyy}", r"\text{liike-energia }5mu^2 \rightarrow mu^2"], "pic": p_kimmoton, "frame": (112, 60)}]},
         {"label": [T("lasketaan liikemäärällä, mäki"), T("energialla, kun tehtävässä on")], "boxes": [
             {"k": "concept", "n": "mäki ja törmäys peräkkäin",
-             "c": [T("mäessä mekaaninen energia säilyy,"), T("törmäyksessä vain liikemäärä")], "pic": p_maki, "frame": (120, 58)}]},
+             "c": [T("mäki: mekaaninen energia säilyy;"), r"\text{törmäys: liikemäärä aina, }E_\text{k}\text{ vain kimmoisassa}"], "pic": p_maki, "frame": (120, 58)}]},
     ]},
 ]

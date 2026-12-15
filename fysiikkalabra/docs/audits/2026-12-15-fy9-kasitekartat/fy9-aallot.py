@@ -77,18 +77,19 @@ def _meet(d1, d2):
 
 def _interferenssi(f, n1, n2):
     """Two loudspeakers in phase and a listening point n1 and n2 wavelengths away from them. The ticks on the paths are a
-    wavelength apart, counted from each source. Beside the point: what a microphone there records, the sum of the two waves
+    wavelength apart, counted from each source (a tick that would fall on the listening point is left out). Beside the point: what a microphone there records, the sum of the two waves
     (the amplitude of each falls as 1/distance), on the same scale in both pictures."""
     d1, d2 = n1 * LAM, n2 * LAM; P = _meet(d1, d2)
     for S, d in ((S1, d1), (S2, d2)):
         ux, uy = (P[0] - S[0]) / d, (P[1] - S[1]) / d
         f.line(S[0], S[1], P[0], P[1], MUTED, 1.3)
         for k in range(1, int(d / LAM + 1e-6) + 1):
+            if d - k * LAM < 1: continue                                  # the listening point itself marks this one
             x, y = S[0] + k * LAM * ux, S[1] + k * LAM * uy
             f.line(x + 2.8 * uy, y - 2.8 * ux, x - 2.8 * uy, y + 2.8 * ux, INK, 1.3)
         speaker(f, S[0] - 4, S[1], 1, .8)
     f.circle(P[0], P[1], 2.4, INK)
-    g0, g1, per = 70, 108, 9.5                                           # the small time graph, clearly apart from the point
+    g0, g1, per = 74, 110, 9.5                                           # the small time graph, clearly apart from the point
     f.line(g0, P[1] - 10.5, g0, P[1] + 10.5, INK, 1); vel(f, g0, P[1], g1, P[1], INK, 1)
     amp = [(A0 * 2 * LAM / d, 2 * pi * d / LAM) for d in (d1, d2)]
     smooth(f, lambda x: P[1] - sum(a * cos(2 * pi * (x - g0) / per - ph) for a, ph in amp), g0, g1 - 8, SIG, 1.8, k=120)
@@ -102,14 +103,14 @@ def p_vahvistaa(f):                  # the listening point is as far from both s
 
 def p_heikentaa(f):                  # the same sources, the point moved: the lower path is half a wavelength longer
     _interferenssi(f, 1.5, 2)
-    t(f, 14, 8, r"s_1 = 1{,}5\lambda", INK, "start"); t(f, 38, 46, r"s_2 = 2\lambda", INK, "start")
+    t(f, 13, 8, r"s_1 = 1{,}5\lambda", INK, "start"); t(f, 38, 46, r"s_2 = 2\lambda", INK, "start")
 
 
-SW = (112, 62); XA, XB, YS, AS, WALL = 14, 98, 27, 9.5, 12     # the three standing waves: frame, the ends, the axis, amplitude, a pipe's half width
-def _seisova(f, shape):
+SW = (112, 62); XA, XB, YS, AS, WALL, AP = 14, 98, 27, 9.5, 12, 7.5     # the three standing waves: frame, the ends, the axis, the string's amplitude, a pipe's half width, the amplitude in a pipe (clear of its walls)
+def _seisova(f, shape, amp=AS):
     """The two extreme positions of the fundamental: the displacement shape(u) along the length, u = 0 ... 1."""
     f.line(XA, YS, XB, YS, RULE, 1)
-    for sg in (1, -1): smooth(f, lambda x: YS - sg * AS * shape((x - XA) / (XB - XA)), XA, XB, SIG, 1.9, k=90)
+    for sg in (1, -1): smooth(f, lambda x: YS - sg * amp * shape((x - XA) / (XB - XA)), XA, XB, SIG, 1.9, k=90)
     dim_h(f, XA, XB, 45, "L", 7)
 
 
@@ -128,12 +129,12 @@ def p_kieli(f):                      # a string fixed at both ends: displacement
 
 
 def p_avoin(f):                      # a pipe open at both ends: antinodes of the air's displacement at the ends, a node in the middle
-    _putki(f, False); _seisova(f, lambda u: cos(pi * u))
+    _putki(f, False); _seisova(f, lambda u: cos(pi * u), AP)
     _kohta(f, 5, "kupu", "start"); _kohta(f, (XA + XB) / 2, "solmu"); _kohta(f, 107, "kupu", "end")
 
 
 def p_suljettu(f):                   # a pipe closed at the right end: an antinode at the open end, a node at the closed one; a quarter wave
-    _putki(f, True); _seisova(f, lambda u: cos(pi * u / 2))
+    _putki(f, True); _seisova(f, lambda u: cos(pi * u / 2), AP)
     _kohta(f, 5, "kupu", "start"); _kohta(f, 107, "solmu", "end")
 
 
@@ -162,7 +163,7 @@ def _doppler(f, d):
             a = math.asin(min(13 / R, .59))                              # every arc stays clear of the road
             f.path(f"M{cx + R * cos(a):.2f},{YSRC - R * sin(a):.2f} A{R:.2f},{R:.2f} 0 0 1 {cx + R * cos(a):.2f},{YSRC + R * sin(a):.2f}", "none", SIG, 1.6, 'stroke-linecap="round"')
     person(f, EAR, 52, 28)
-    if d: vel(f, x + 16 - 10 * d, 21, x + 16 + 10 * d, 21); t(f, x + 16, 11, r"v_\text{L}", VELOCITY)      # over the middle of the car
+    if d: vel(f, x + 16 - 10 * d, 21, x + 16 + 10 * d, 21); t(f, x + 16, 9, r"v_\text{L}", VELOCITY)      # over the middle of the car
 
 
 def p_kohti(f): _doppler(f, 1)       # the fronts ahead of the source are packed: (v - v_L) T apart
@@ -173,7 +174,7 @@ def p_pois(f): _doppler(f, -1)       # behind the source they are (v + v_L) T ap
 
 def p_havaitsija(f):                 # the source stands, the fronts are v T apart; the listener walks towards it and meets them more often
     _doppler(f, 0)
-    vel(f, EAR + 7, 17, EAR - 11, 17); t(f, EAR - 2, 8, r"v_\text{H}", VELOCITY)
+    vel(f, EAR + 8, 17, EAR - 7, 17); t(f, EAR + 1, 8, r"v_\text{H}", VELOCITY)      # clear of the outermost front
 
 
 def p_intensiteetti(f):              # the power P that passes through the area A, which stands at right angles to the direction of travel
@@ -201,6 +202,9 @@ def p_taso(f):                       # L = 10 lg(I / I0) dB against a linear I a
 ARIA = ("Käsitekartta: värähtely (harmoninen voima, jousen ja heilurin jaksonaika), aalto (perusyhtälö, interferenssin ehdot, "
         "kielen ja putkien seisovat aallot) ja ääni (huojunta, Dopplerin ilmiö, intensiteetti ja intensiteettitaso).")
 
+NOLLASTA = r"n = 0, 1, 2, \ldots"                                           # the second formula row of the two interference boxes
+VIIVAT = r"\Delta s = |s_2 - s_1|\text{; viivat aallonpituuden välein}"      # their second small row: what the ticks on the paths are
+
 MAINS = [
     {"title": ["VÄRÄHTELY"], "f": r"f = \frac{1}{T}", "branches": [
         {"label": [T("on harmonista, kun"), T("kappaleeseen vaikuttaa")], "boxes": [
@@ -213,24 +217,24 @@ MAINS = [
              "c": [r"\text{pieni heilahduskulma (kuvassa }8^\circ\text{)}", T("ei riipu massasta")]}]},
     ]},
     {"title": ["AALTO"], "branches": [
-        {"label": [T("etenee väliaineen määräämällä"), T("nopeudella, jonka antaa")], "boxes": [
+        {"label": [T("etenee väliaineen määräämällä"), T("nopeudella; suureet sitoo yhteen")], "boxes": [
             {"k": "law", "n": "aaltoliikkeen perusyhtälö", "f": r"v = f\lambda", "pic": p_aalto, "see": "fy9-magnetismi-valo",
              "c": [T("taajuuden määrää lähde"), r"\text{tilannekuva: }\lambda\text{ huipusta huippuun}"]}]},
         {"label": [T("kohtaa toisen aallon, ja"), T("matkaeron mukaan seuraa")], "boxes": [
-            {"k": "concept", "n": "vahvistuminen", "f": r"\Delta s = n\lambda", "pic": p_vahvistaa, "frame": IF,
-             "c": [T("lähteillä sama taajuus ja alkuvaihe"), r"\Delta s = |s_2 - s_1|\text{, }n = 0, 1, 2, \ldots"]},
-            {"k": "concept", "n": "heikkeneminen", "f": r"\Delta s = \left(n + \frac{1}{2}\right)\lambda", "pic": p_heikentaa, "frame": IF,
-             "c": [T("lähteillä sama taajuus ja alkuvaihe"), r"\Delta s = |s_2 - s_1|\text{, }n = 0, 1, 2, \ldots"]}]},
+            {"k": "concept", "n": "vahvistuminen", "f": [r"\Delta s = n\lambda", NOLLASTA], "pic": p_vahvistaa, "frame": IF,
+             "c": [T("lähteillä sama taajuus ja alkuvaihe"), VIIVAT]},
+            {"k": "concept", "n": "heikkeneminen", "f": [r"\Delta s = \left(n + \frac{1}{2}\right)\lambda", NOLLASTA], "pic": p_heikentaa, "frame": IF,
+             "c": [T("lähteillä sama taajuus ja alkuvaihe"), VIIVAT]}]},
         {"label": [T("jää seisovaksi vain"), T("ominaistaajuuksilla, kun soi")], "boxes": [
             {"k": "concept", "n": "molemmista päistä kiinnitetty kieli", "f": r"f_n = n \cdot \frac{v}{2L}", "pic": p_kieli, "frame": SW,
-             "c": [r"n = 1, 2, 3, \ldots\text{; perusmuoto: }L \approx \lambda/2", T("käyrä: kielen siirtymä")]},
+             "c": [r"n = 1, 2, 3, \ldots\text{; perusmuoto: }L \approx \lambda/2", r"v\text{ = aallon nopeus kielessä; käyrä: siirtymä}"]},
             {"k": "concept", "n": "molemmista päistä avoin putki", "f": r"f_n = n \cdot \frac{v}{2L}", "pic": p_avoin, "frame": SW,
-             "c": [r"n = 1, 2, 3, \ldots\text{; perusmuoto: }L \approx \lambda/2", T("käyrä: ilman hiukkasten siirtymä")]},
+             "c": [r"n = 1, 2, 3, \ldots\text{; perusmuoto: }L \approx \lambda/2", r"v\text{ = äänen nopeus; käyrä: ilman siirtymä}"]},
             {"k": "concept", "n": "toisesta päästä suljettu putki", "f": r"f_n = n \cdot \frac{v}{4L}", "pic": p_suljettu, "frame": SW,
-             "c": [r"n = 1, 3, 5, \ldots\text{; perusmuoto: }L \approx \lambda/4", T("käyrä: ilman hiukkasten siirtymä")]}]},
+             "c": [r"n = 1, 3, 5, \ldots\text{; perusmuoto: }L \approx \lambda/4", r"v\text{ = äänen nopeus; käyrä: ilman siirtymä}"]}]},
     ]},
     {"title": ["ÄÄNI"], "branches": [
-        {"label": [T("sykkii, kun kahdesta lähes"), T("samasta taajuudesta syntyy")], "boxes": [
+        {"label": [T("voimistuu ja heikkenee vuorotellen,"), T("kun kaksi lähes samaa taajuutta soi:")], "boxes": [
             {"k": "concept", "n": "huojunta", "f": r"f_\text{H} = |f_1 - f_2|", "pic": p_huojunta,
              "c": [r"1/f_\text{H}\text{: voimakkuuden huipusta seuraavaan}"]}]},
         {"label": [T("kuuluu Dopplerin ilmiössä"), T("eri taajuudella, kun")], "boxes": [
@@ -239,7 +243,7 @@ MAINS = [
             {"k": "concept", "n": "lähde loittonee", "f": r"f = f_0\,\frac{v}{v + v_\text{L}}", "pic": p_pois,
              "c": [T("havaitsija levossa ilman suhteen"), r"\text{rintamat harvassa: }f < f_0"]},
             {"k": "concept", "n": "havaitsija liikkuu", "f": [r"f = f_0\,\frac{v + v_\text{H}}{v}", r"f = f_0\,\frac{v - v_\text{H}}{v}"], "pic": p_havaitsija,
-             "c": [T("lähde levossa ilman suhteen"), T("+ kohti lähdettä, − poispäin")]}]},
+             "c": [T("lähde levossa ilman suhteen"), T("liike suoraan kohti (+) tai poispäin (−)")]}]},
         {"label": [T("on sitä voimakkaampi,"), T("mitä suurempi on")], "boxes": [
             {"k": "concept", "n": "intensiteetti", "f": r"I = \frac{P}{A}", "pic": p_intensiteetti, "see": "fy9-moderni",
              "c": [r"P\text{ = pinnan }A\text{ läpi kulkeva teho}", r"A\text{ kohtisuorassa etenemissuuntaan}"]},

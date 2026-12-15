@@ -17,10 +17,10 @@ def p_laki1(f):                      # 07.01: a puck glides on ice at constant v
 
 
 def p_laki2(f):                      # 07.02: a pushed cart speeds up: the net force on the cart and its acceleration
-    floor(f, 52); person(f, 18, 52, 32, 1, "push")
-    cart(f, 30, on_floor(52), 30, 17)
-    force(f, 45, 37.7, 69, 37.7); t(f, 80, 37, r"\Sigma\overline{F}", FORCE)
-    acc(f, 33, 22, 57, 22); t(f, 45, 12.5, r"\overline{a}", ACCEL)
+    x = 27; floor(f, 52); person(f, x - 12, 52, 32, 1, "push")                # the label of the net force stays 4 inside the right edge
+    cart(f, x, on_floor(52), 30, 17)
+    force(f, x + 15, 37.7, x + 39, 37.7); t(f, x + 50, 37, r"\Sigma\overline{F}", FORCE)
+    acc(f, x + 3, 22, x + 27, 22); t(f, x + 15, 12.5, r"\overline{a}", ACCEL)
 
 
 def p_laki3(f):                      # 07.03: two bodies push each other: one force on each body, equal and opposite
@@ -42,41 +42,41 @@ def p_tuki(f):                       # 07.05: a book at rest on a table: the tab
     force(f, 45, 40, 45, 10); t(f, 56, 16, r"\overline{N}", FORCE)
 
 
-def kitka(f, fric, tex, pull=0, v=False):
-    """The three friction pictures share the crate, the floor and the scale of the force arrows (07.06, 07.07):
-    the friction force lies on the contact surface from its middle, the dark floor line is left out behind it."""
-    yf, x0, w, h = 46, 34, 24, 17; cx = x0 + w / 2
-    ground(f, yf, rough=True, gap=(cx - fric - 1.5, cx)); crate(f, x0, on_floor(yf), w, h)
-    force(f, cx, yf, cx - fric, yf); t(f, cx - fric / 2 - 16, yf - 12, tex, FORCE)
-    if pull: force(f, x0 + w, yf - 10.3, x0 + w + pull, yf - 10.3); t(f, x0 + w + pull / 2 + 1, yf - 21, r"\overline{F}", FORCE)
-    if v: vel(f, cx - 12, 19, cx + 12, 19); t(f, cx, 9.5, r"\overline{v}", VELOCITY)
-
-
+# the three friction pictures share the crate, the floor and the scale of the force arrows: kitka() of yhteiset_mekaniikka.py
 def p_lepokitka(f): kitka(f, 16, r"\overline{F}_{\mu}", pull=16)           # at rest: the friction is as large as the pull
-def p_lahtokitka(f): kitka(f, 26, r"\overline{F}_{\mu_0}", pull=26)        # 07.07: just before sliding: the greatest static friction
+def p_lahtokitka(f): kitka(f, 26, r"\overline{F}_{\mu 0}", pull=26)        # 07.07: just before sliding: the greatest static friction
 def p_liukukitka(f): kitka(f, 20, r"\overline{F}_{\mu}", v=True)           # 07.06: sliding to the right: friction to the left, smaller than 26
 
 
+def osa(f, x1, y1, x2, y2, col=FORCE):
+    """The component of a force along the slope in 07.08: a solid arrow, thinner than the force, with an open head."""
+    L = math.hypot(x2 - x1, y2 - y1); ux, uy = (x2 - x1) / L, (y2 - y1) / L
+    f.line(x1, y1, x2 - ux, y2 - uy, col, 1.3)
+    for s in (1, -1): f.line(x2, y2, x2 - 5 * ux - s * 2.6 * uy, y2 - 5 * uy + s * 2.6 * ux, col, 1.3, cap="round")
+
+
 def p_rinne(f):                      # 07.08: the weight and its two components, projected at the slope's own angle
-    S = Slope(8, 98, 60, 30); S.draw(f); cx, cy = S.crate(f, 40); G = 30; a = math.radians(S.deg)
+    S = Slope(8, 98, 60, 30); S.draw(f); cx, cy = S.crate(f, 40, 16, 12); G = 34; a = math.radians(S.deg)      # the crate of p_voimakuvio: G_x reaches out of it
     gx, gy = G * math.sin(a), G * math.cos(a)
     X = (cx + gx * S.u[0], cy + gx * S.u[1]); Y = (cx - gy * S.nrm[0], cy - gy * S.nrm[1]); tip = (cx, cy + G)
     helper(f, *X, *tip); helper(f, *Y, *tip)                                  # the two sides that close the rectangle
-    comp(f, cx, cy, *X); comp(f, cx, cy, *Y); force(f, cx, cy, *tip)
-    t(f, X[0] + 10, X[1] - 5, r"\overline{G}_x", FORCE); t(f, Y[0] - 9, Y[1] + 1, r"\overline{G}_y", FORCE); t(f, tip[0] + 14, tip[1] - 1, r"\overline{G}", FORCE)
+    osa(f, cx, cy, *X); comp(f, cx, cy, *Y); force(f, cx, cy, *tip)           # G solid, G_x thinner, the perpendicular one dashed (teacher 07.08)
+    t(f, X[0] + 10, X[1] - 5, r"\overline{G}_x", FORCE); t(f, Y[0] - 9, Y[1] + 1, r"\overline{G}_y", FORCE); t(f, tip[0] + 14, tip[1] - 5, r"\overline{G}", FORCE)
     S.angle(f)
 
 
 def p_voimakuvio(f):                 # the whole free-body diagram of a crate sliding down a rough slope, with the axes
-    S = Slope(6, 114, 78, 30); s0 = 52; w, h = 20, 14; G = 36; a = math.radians(S.deg); gx, gy = G * math.sin(a), G * math.cos(a); fmu = 15
+    S = Slope(6, 114, 80, 30); s0 = 46; w, h = 16, 12; G = 40; a = math.radians(S.deg); gx, gy = G * math.sin(a), G * math.cos(a); fmu = 15
     S.draw(f, gap=(s0 - fmu - 1.5, s0)); cx, cy = S.crate(f, s0, w, h); px, py = S.at(s0)
-    X = (cx + gx * S.u[0], cy + gx * S.u[1]); Y = (cx - gy * S.nrm[0], cy - gy * S.nrm[1])
+    X = (cx + gx * S.u[0], cy + gx * S.u[1]); Y = (cx - gy * S.nrm[0], cy - gy * S.nrm[1])      # G_x reaches well out of the crate
+    d = h / 2 + 0.8                                                           # how far over the surface the line of G_x lies
     comp(f, cx, cy, *X); comp(f, cx, cy, *Y); force(f, cx, cy, cx, cy + G)
     N = (px + gy * S.nrm[0], py + gy * S.nrm[1]); force(f, px, py, *N)       # as long as G_y: no acceleration across the slope
     F = S.at(s0 - fmu); force(f, px, py, *F)                                 # on the contact surface, up the slope; shorter than G_x
-    t(f, X[0] + 9, X[1] - 6, r"\overline{G}_x", FORCE); t(f, Y[0] - 9, Y[1] + 1, r"\overline{G}_y", FORCE); t(f, cx + 9, cy + G - 4, r"\overline{G}", FORCE)
+    gl = S.at(s0 + gx - 6, d + 10.5); t(f, *gl, r"\overline{G}_x", FORCE); t(f, Y[0] - 9, Y[1] + 1, r"\overline{G}_y", FORCE); t(f, cx + 9, cy + G - 5, r"\overline{G}", FORCE)
     t(f, N[0] + 9, N[1] + 3, r"\overline{N}", FORCE); t(f, F[0] - 6, F[1] - 12, r"\overline{F}_{\mu}", FORCE)
-    a0, a1 = S.at(s0 + 27, 7), S.at(s0 + 43, 7); acc(f, *a0, *a1); t(f, a1[0] + 2, a1[1] - 10, r"\overline{a}", ACCEL)
+    for k, (draw, tex, col) in enumerate(((vel, r"\overline{v}", VELOCITY), (acc, r"\overline{a}", ACCEL))):      # down the slope, on the line of G_x, each named over its middle
+        sa = s0 + gx + 6 + 24 * k; draw(f, *S.at(sa, d), *S.at(sa + 18, d)); t(f, *S.at(sa + 9, d + 9.5), tex, col)
     ox, oy = 94, 27                                                           # the axes chosen: x down the slope, y out of the surface
     vel(f, ox, oy, ox + 15 * S.u[0], oy + 15 * S.u[1], INK, 1.2); vel(f, ox, oy, ox + 15 * S.nrm[0], oy + 15 * S.nrm[1], INK, 1.2)
     t(f, ox + 20 * S.u[0], oy + 20 * S.u[1] + 1, "x", INK, "middle", 12); t(f, ox + 20 * S.nrm[0] + 1, oy + 20 * S.nrm[1], "y", INK, "middle", 12)
@@ -91,6 +91,7 @@ def p_ilma(f):                       # 07.09: a parachutist at the terminal spee
 
 
 POIKKEAMAT = {
+    r"\text{rajanopeudella: }F_\text{v} = G": "jaksossa sama yhtälö lauseessa 'Rajanopeudella kiihtyvyys on nolla, joten F_v = G'; ehto kirjoitetaan kaavariville, jottei yhtälöä lueta ilmanvastuksen määritelmäksi (riippumaton arvio 2026-12-15)",
     r"F_\mu \le \mu_0 N": "jaksossa sanoin: lepokitka on enintään lähtökitkan suuruinen; opettaja 2026-12-15: erota lepokitka, lähtökitka ja liukukitka",
     r"G_x - F_\mu = ma": "kokonaisen voimakuvion liikeyhtälö x-akselin suuntaan (jakson yleinen muoto: ΣF_x = ma_x); opettaja 2026-12-15: kokonainen voimakuvio ja koordinaatiston valinta",
     r"N - G_y = 0": "saman voimakuvion yhtälö y-akselin suuntaan (jaksossa N = mg cos α)",
@@ -110,14 +111,14 @@ MAINS = [
         {"label": [T("näyttää yhteen kappaleeseen"), T("vaikuttavat voimat, kuten")], "boxes": [
             {"k": "concept", "n": "painovoima", "f": r"\overline{G} = m\overline{g}", "pic": p_paino},
             {"k": "concept", "n": "tukivoima", "c": [T("pöydän tukivoima kirjaan:"), T("kohtisuoraan pintaa vastaan")], "pic": p_tuki},
-            {"k": "concept", "n": "ilmanvastus", "f": r"F_\text{v} = G", "c": [T("laskuvarjohyppääjä rajanopeudella:"), T("kiihtyvyys on nolla")],
+            {"k": "concept", "n": "ilmanvastus", "f": r"\text{rajanopeudella: }F_\text{v} = G", "c": [T("laskuvarjohyppääjä rajanopeudella:"), T("kiihtyvyys on nolla")],
              "pic": p_ilma, "frame": (92, 68)}]},
-        {"label": [T("erottaa voiman"), T("vastavoimasta, jonka kertoo")], "boxes": [
+        {"label": [T("näyttää voimaparista vain"), T("toisen; parin kertoo")], "boxes": [
             {"k": "law", "n": "Newtonin 3. laki", "f": r"\overline{F}_{AB} = -\overline{F}_{BA}",
              "c": [T("voimat vaikuttavat eri kappaleisiin,"), T("joten ne eivät kumoa toisiaan")], "pic": p_laki3}]},
         {"label": [T("vaatii akselien valinnan;"), T("rinteessä tarvitaan")], "boxes": [
             {"k": "concept", "n": "painon komponentit", "f": [r"G_x = mg\sin\alpha", r"G_y = mg\cos\alpha"],
-             "c": [T("komponentit ovat yhden voiman osia")], "pic": p_rinne, "frame": (104, 66)}]},
+             "c": [T("komponentit ovat yhden voiman osia;"), r"x\text{ rinnettä alas, }y\text{ kohtisuoraan pintaa vastaan}"], "pic": p_rinne, "frame": (104, 66)}]},
         {"label": [T("kokoaa kaikki voimat"), T("ja akselit, esimerkkinä")], "boxes": [
             {"k": "concept", "n": "liukuva kappale kaltevalla tasolla", "f": [r"G_x - F_\mu = ma", r"N - G_y = 0"],
              "c": [r"x\text{-akseli rinnettä alas, }y\text{ kohtisuoraan}"], "pic": p_voimakuvio, "frame": (120, 84)}]},
@@ -126,7 +127,7 @@ MAINS = [
         {"label": [T("on levossa olevalla"), T("kappaleella")], "boxes": [
             {"k": "concept", "n": "lepokitka", "f": r"F_\mu \le \mu_0 N",
              "c": [T("vain niin suuri kuin tilanne vaatii")], "pic": p_lepokitka}]},
-        {"label": [T("on suurimmillaan,"), T("kun se on")], "boxes": [
+        {"label": [T("on levossa enintään")], "boxes": [
             {"k": "concept", "n": "lähtökitka, eli täysin kehittynyt lepokitka", "f": r"F_{\mu_0} = \mu_0 N",
              "c": [T("juuri ennen liukumista")], "pic": p_lahtokitka}]},
         {"label": [T("on liukuvalla"), T("kappaleella")], "boxes": [

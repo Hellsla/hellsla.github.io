@@ -46,7 +46,8 @@ def first_law(f):
 
 def two_scales(f, kelvin=False):
     """One thermometer, one column of liquid, and one pair of readings on the same line: 0 degrees Celsius is 273,15 K.
-    The names of the two scales (theta, T) stand over them. kelvin=True stresses the kelvin side (fy9-kaasut).
+    The names of the two scales (theta, T) stand over them. kelvin=True stresses the kelvin side (fy9-kaasut): its reading is underlined and
+    the Celsius side is grey; the T itself is plain.
     Drawn in SCALES_FRAME."""
     xc, yl = 43, 27                                         # the thermometer's axis and the level of the liquid
     f.path(f"M{xc - 4.5},9 a4.5,4.5 0 0 1 9,0 V39 a8.5,8.5 0 1 1 -9,0 Z", WHITE, INK, 1.6)
@@ -54,5 +55,5 @@ def two_scales(f, kelvin=False):
     dim = MUTED if kelvin else INK                          # the Celsius side steps back when the kelvin side is stressed
     f.line(xc - 11, yl, xc - 4.5, yl, dim, 1.4); f.line(xc + 4.5, yl, xc + 11, yl, INK, 2.4 if kelvin else 1.4)      # the one line both readings are on
     t(f, xc - 13, yl, r"0\,{}^\circ\text{C}", dim, "end"); t(f, xc - 22, 10, r"\theta", dim)
-    t(f, xc + 13, yl, r"273{,}15\,\text{K}", INK, "start"); t(f, xc + 33, 10, r"\boldsymbol{T}" if kelvin else "T", INK)
+    t(f, xc + 13, yl, r"273{,}15\,\text{K}", INK, "start"); t(f, xc + 33, 10, "T", INK)
     if kelvin: f.line(xc + 13, yl + 8.5, xc + 62, yl + 8.5, INK, 1.4)          # the kelvin reading is underlined

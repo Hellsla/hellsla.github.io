@@ -82,51 +82,59 @@ def p_hajoamislaki(f):               # the same sample at t = 0, T and 2T: every
         if i: vel(f, cx - 20.5, 26.3, cx - 13.5, 26.3, INK, 1.2)
 
 
-PA = (96, 66)
+PA = (104, 66)
 def p_puoliintuminen(f):             # N(t) = N0 e^(-lambda t): the dashed lines meet on the curve at (T, N0 / 2)
-    x0, y0, h, T = 24, 48, 34, 24; lam = math.log(2) / T
+    x0, y0, h, T = 33, 48, 34, 24; lam = math.log(2) / T                 # the origin leaves room for the label N_0/2 on one line
     Y = lambda x: y0 - h * math.exp(-lam * (x - x0))
-    vel(f, x0, y0, 93, y0, INK, 1.4); vel(f, x0, y0, x0, 3, INK, 1.4)
-    t(f, x0 + 5, 7.5, "N", INK, "start", 12); t(f, 92, y0 + 8, "t", INK, "end", 12)
+    vel(f, x0, y0, x0 + 69, y0, INK, 1.4); vel(f, x0, y0, x0, 3, INK, 1.4)
+    t(f, x0 + 5, 7.5, "N", INK, "start", 12); t(f, x0 + 68, y0 + 8, "t", INK, "end", 12)
     guide(f, x0, Y(x0 + T), x0 + T, Y(x0 + T)); guide(f, x0 + T, Y(x0 + T), x0 + T, y0 + 6)
     smooth(f, Y, x0, x0 + 62, COLD, 2, k=80)
     f.circle(x0 + T, Y(x0 + T), 2, INK)
-    for y, lab in ((Y(x0), "N_0"), (Y(x0 + T), r"\frac{N_0}{2}")): f.line(x0 - 2.5, y, x0 + 2.5, y, INK, 1.2); t(f, x0 - 5, y, lab, INK, "end", 12)
+    for y, lab in ((Y(x0), "N_0"), (Y(x0 + T), "N_0/2")): f.line(x0 - 2.5, y, x0 + 2.5, y, INK, 1.2); t(f, x0 - 5, y, lab, INK, "end", 12)
     f.line(x0, y0 + 6, x0 + T, y0 + 6, INK, 1.2)
     for x in (x0, x0 + T): f.line(x, y0 + 3, x, y0 + 9, INK, 1.2)
     t(f, x0 + T + 4, y0 + 8, r"T_{1/2}", INK, "start", 12)
 
 
-def p_aktiivisuus(f):                # a sample: the nuclei that decayed during the time dt are ringed (A dt of them), N are left
-    f.rect(5, 8, 52, 44, "none", INK, 1.5, 6)
-    ringed = {(1, 0), (3, 2), (0, 3)}
+def p_aktiivisuus(f):                # a sample of N nuclei (the bracket along it); the ones that decay during the time dt are ringed
+    x0, y0, dx, dy = 10, 9.5, 9.5, 8; xl, xr = x0 - 6, x0 + 4 * dx + 6        # the grid of 5 x 4 nuclei and the sides of the sample
+    f.rect(xl, 4, xr - xl, 35, "none", INK, 1.5, 6)
+    ringed = [(4, 0), (4, 1), (4, 2)]                                    # one group, so that one bracket counts them: A dt of them
     for i in range(5):
         for j in range(4):
-            x, y = 12 + 9.5 * i, 15.5 + 9.7 * j
+            x, y = x0 + dx * i, y0 + dy * j
             if (i, j) in ringed: f.circle(x, y, 1.6, RAD); f.circle(x, y, 4.2, "none", RAD, 1.4)
             else: f.circle(x, y, 2.8, COLD_LIGHT, COLD, 1.3)
-    f.line(52.5, 15.5, 62, 15.5, MUTED, 1); t(f, 64, 15.5, "N", INK, "start")
-    f.line(45, 34.9, 61, 38, MUTED, 1); t(f, 63, 39, r"A\,\Delta t", RAD, "start")
+    dim_h(f, xl, xr, 43.5, "N", 7)                                       # N: every nucleus of the sample
+    ys = [y0 + dy * j for _, j in ringed]; xb = xr + 5
+    f.line(xb, min(ys) - 4.2, xb, max(ys) + 4.2, RAD, 1.2)
+    for yy in (min(ys) - 4.2, max(ys) + 4.2): f.line(xb - 3, yy, xb + 3, yy, RAD, 1.2)
+    t(f, xb + 5, (min(ys) + max(ys)) / 2, r"A\,\Delta t", RAD, "start", 12)
 
 
 MB = (120, 64)
 def _pylvaat(f, lab1, lab2, h1=36, h2=25):
-    """Two masses as bars from the same zero level; the difference of their heights is the mass difference (drawn far larger
-    than it is, so that it shows). Returns the places of the bars: (x, top, width)."""
-    y0, w, xa, xb, xd = 48, 26, 27, 84, 68
-    vel(f, 10, y0, 10, 4, INK, 1.4); t(f, 15, 8, "m", INK, "start", 12); f.line(6, y0, 114, y0, INK, 1.8, cap="round")
-    for x, h in ((xa, h1), (xb, h2)): f.rect(x, y0 - h, w, h, SAND_DARK, GRAIN, 1.5)
+    """Two masses as bars from the same zero level; the difference of their heights is the mass difference. Really it is
+    under one per cent of the masses, so both bars are cut near the base line (a double slash: the bar is drawn in two
+    pieces) and only their tops are compared. Returns the places of the bars: (x, top, width)."""
+    y0, w, xa, xb, xd = 48, 26, 27, 84, 68; yc, s, g = 42.6, 1.5, 2.4       # the cut: its middle level, half its slant, its width
+    vel(f, 10, y0, 10, 4, INK, 1.4); t(f, 15, 8, "m", INK, "start", 12)
+    for x, h in ((xa, h1), (xb, h2)):
+        f.path(f"M{x},{y0 - h} H{x + w} V{yc - s - g / 2} L{x},{yc + s - g / 2} Z", SAND_DARK, GRAIN, 1.5, 'stroke-linejoin="round"')
+        f.path(f"M{x},{yc + s + g / 2} L{x + w},{yc - s + g / 2} V{y0} H{x} Z", SAND_DARK, GRAIN, 1.5, 'stroke-linejoin="round"')
+    f.line(6, y0, 114, y0, INK, 1.8, cap="round")
     guide(f, xa + w, y0 - h1, xd + 4, y0 - h1); guide(f, xd - 4, y0 - h2, xb, y0 - h2)
     dim_v(f, xd, y0 - h1, y0 - h2, r"\Delta m")
     t(f, 4, y0 + 8, lab1, INK, "start", 12); t(f, 116, y0 + 8, lab2, INK, "end", 12)
     return (xa, y0 - h1, w), (xb, y0 - h2, w)
 
 
-def p_massavaje(f):                  # helium-4: two protons and two neutrons apart are heavier than the nucleus they form
+def p_massavaje(f):                  # helium-4: two protons and two neutrons apart are heavier than the nucleus they form (the difference is drawn far larger than it is)
     (xa, ya, w), (xb, yb, _) = _pylvaat(f, r"Z\,m_\text{H} + N\,m_\text{n}", r"m_\text{atomi}")
     cx, cy = xa + w / 2, ya + 15
     proton(f, cx - 6, cy - 6); neutron(f, cx + 6, cy - 6); neutron(f, cx - 6, cy + 6); proton(f, cx + 6, cy + 6)
-    cx, cy = xb + w / 2, yb + 11
+    cx, cy = xb + w / 2, yb + 9                                           # the nucleus stays above the cut of the bar
     proton(f, cx - 3.2, cy - 3.2); neutron(f, cx + 3.2, cy - 3.2); neutron(f, cx - 3.2, cy + 3.2); proton(f, cx + 3.2, cy + 3.2)
 
 
@@ -182,7 +190,7 @@ MAINS = [
              "c": [T("taajuus määrää yhden fotonin energian"), T("intensiteetti kertoo fotonien määrän")]}]},
         {"label": [T("irrottaa metallista elektronin,"), r"\text{kun }hf \geq W\text{, ja tapahtuu}"], "boxes": [
             {"k": "concept", "n": "valosähköinen ilmiö", "f": r"hf = W + E_\text{k,max}", "pic": p_valosahko, "frame": VS,
-             "c": [r"W\text{ = irrotustyö, metallin ominaisuus}", T("yksi fotoni irrottaa yhden elektronin")]}]},
+             "c": [r"W\text{ = irrotustyö, metallin ominaisuus}", T("yksi fotoni antaa energiansa yhdelle elektronille")]}]},
         {"label": [T("syntyy, kun atomin energia"), T("pienenee, ja tapahtuu")], "boxes": [
             {"k": "concept", "n": "emissio", "f": r"hf = E_\text{y} - E_\text{a}", "pic": p_emissio,
              "c": [T("atomi siirtyy ylemmältä tilalta alemmalle"), T("spektrissä kirkas viiva")]}]},
@@ -195,12 +203,13 @@ MAINS = [
             {"k": "law", "n": "hajoamislaki", "f": r"N = N_0 e^{-\lambda t}", "pic": p_hajoamislaki, "frame": HL,
              "c": [r"N\text{ = hajoamatta olevien ytimien määrä}", r"\text{jokainen }T_{1/2}\text{ puolittaa sen}"]},
             {"k": "concept", "n": "puoliintumisaika ja hajoamisvakio", "f": r"\lambda = \frac{\ln 2}{T_{1/2}}", "arrow": True, "pic": p_puoliintuminen, "frame": PA,
-             "c": [r"T_{1/2}\text{: aika, jossa puolet ytimistä hajoaa}", r"\text{suuri }\lambda\text{: lyhyt puoliintumisaika}"]},
+             "c": [r"T_{1/2}\text{: aika, jossa puolet ytimistä hajoaa}", r"\lambda\text{ = hajoamisvakio; suuri }\lambda\text{: lyhyt }T_{1/2}"]},
             {"k": "concept", "n": "aktiivisuus", "f": r"A = \lambda N", "arrow": True, "pic": p_aktiivisuus,
              "c": [r"\text{hajoamisia aikayksikössä; }1\,\text{Bq} = 1/\text{s}", r"\text{renkaat: ajassa }\Delta t\text{ hajonneet ytimet}"]}]},
-        {"label": [T("luovuttaa energiaa, kun massa"), T("pienenee; määrän kertoo")], "boxes": [
+        {"label": [T("on erillisiä osiaan kevyempi;"), T("sidoksen lujuuden kertoo")], "boxes": [
             {"k": "concept", "n": "ytimen massavaje", "f": [r"\Delta m = Z\,m_\text{H} + N\,m_\text{n} - m_\text{atomi}", r"E_\text{B} = \Delta m\,c^2"], "pic": p_massavaje, "frame": MB,
-             "c": [r"\Delta m > 0\text{: ydin on osiaan kevyempi}", r"E_\text{B}\text{ = ytimen sidosenergia}"]},
+             "c": [r"m_\text{H}\text{: vetyatomin massa (elektronit kumoutuvat)}", r"E_\text{B}\text{: ytimen purkamiseen tarvittava energia}"]}]},
+        {"label": [T("muuttuu ydinreaktiossa, ja"), T("vapautuvan energian kertoo")], "boxes": [
             {"k": "concept", "n": "ydinreaktion massaero", "f": [r"\Delta m = m_\text{lähtöaineet} - m_\text{tuotteet}", r"E = \Delta m c^2"], "pic": p_massaero, "frame": MB,
              "c": [r"\Delta m > 0\text{: massa pienenee, energiaa vapautuu}", T("nukleoniluku ja varaus säilyvät, massa ei")]}]},
     ]},
@@ -213,9 +222,9 @@ MAINS = [
         {"label": [T("vaimenee väliaineessa"), T("eksponentiaalisesti; sen kertoo")], "boxes": [
             {"k": "law", "n": "heikennyslaki", "f": r"I = I_0 e^{-\mu x}", "pic": p_heikennys,
              "c": [T("nuolen leveys esittää intensiteettiä"), T("pätee fotonisäteilylle (gamma, röntgen)")]}]},
-        {"label": [T("heikkenee etäisyyden"), T("kasvaessa, kun lähteenä on")], "boxes": [
+        {"label": [T("heikkenee kääntäen verrannollisesti"), T("etäisyyden neliöön, kun sen lähettää")], "boxes": [
             {"k": "concept", "n": "pistemäinen lähde", "f": r"\frac{\dot{H}_2}{\dot{H}_1} = \frac{r_1^2}{r_2^2}", "pic": p_pistemainen, "see": "fy9-aallot",
-             "c": [T("kaksinkertainen etäisyys: neljäsosa"), T("annosnopeudesta, kun väliaine ei vaimenna")]}]},
+             "c": [r"\dot{H}\text{ = annosnopeus; kaksinkertainen etäisyys:}", T("neljäsosa, kun väliaine ei vaimenna")]}]},
     ]},
 ]
 

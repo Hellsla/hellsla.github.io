@@ -41,9 +41,9 @@ def _kaari(f, px, R, a0, a1, col=MUTED, w=1.1, dash="3 2", heads=False):
 SMALL = 12                           # the small angle the pendulums are drawn at (fy9-aallot draws 8 degrees); the there-and-back picture uses 14
 
 
-def p_malli(f):                      # the model's quantities: the pendulum's length l and g; the dashed arc is the bob's path
+def p_malli(f):                      # the model's quantities: the pendulum's length l and g
     px, L, deg = 48, 36, SMALL; a = math.radians(deg)
-    _katto(f, 28, 68); f.line(px, CEIL, px, 50, MUTED, 1, "3 2"); _kaari(f, px, L, -deg, deg)
+    _katto(f, 28, 68); f.line(px, CEIL, px, 50, MUTED, 1, "3 2")
     bx, by = _heiluri(f, px, L, deg)
     t(f, (px + bx) / 2 + 6 * math.cos(a), (CEIL + by) / 2 - 6 * math.sin(a) + 1, PIT)
     acc(f, 20, 18, 20, 38); t(f, 12, 28, "g", ACCEL)

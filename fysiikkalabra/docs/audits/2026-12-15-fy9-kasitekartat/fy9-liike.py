@@ -46,14 +46,15 @@ def p_tasainen(f):                   # 06.02: (t, x), a rising straight line tha
     t(f, 11, 38, "x_0", INK, "middle", 12)
 
 
-KK_FRAME = (112, 62)
-def p_keskikiihtyvyys(f):            # 06.03: the same car earlier and later; both velocities in one scale, the interval on a stopwatch
-    yb, w, xa, xb = 52, 26, 6, 62; ma, mb = _keski(xa, w), _keski(xb, w); v1, v2 = 12, 28
+KK_FRAME = (112, 66)
+def p_keskikiihtyvyys(f):            # 06.03: the same car at t1 and at t2 (as 06.01); both velocities in one scale, the interval between the two instants
+    yb, w, xa, xb = 56, 26, 6, 62; ma, mb = _keski(xa, w), _keski(xb, w); v1, v2 = 12, 28; yv, yt = 34, 8.5; mid = (ma + mb) / 2
     floor(f, yb, x0=4, x1=108); _haamuauto(f, xa, yb, w); car(f, xb, yb, 1, COLD_LIGHT, w)
-    vel(f, ma, 30, ma + v1, 30); t(f, ma + v1 / 2, 20.5, r"\overline{v}_1", VELOCITY, "middle", 12)
-    vel(f, mb, 30, mb + v2, 30); t(f, mb + v2 / 2, 20.5, r"\overline{v}_2", VELOCITY, "middle", 12)
-    acc(f, 38, 44, 55, 44); t(f, 46.5, 35, r"\overline{a}_\text{k}", ACCEL, "middle", 12)
-    stopwatch(f, 44, 14, 6); t(f, 53, 14, r"\Delta t", INK, "start", 12)
+    vel(f, ma, yv, ma + v1, yv); t(f, ma + v1 / 2, yv - 9.5, r"\overline{v}_1", VELOCITY, "middle", 12)
+    vel(f, mb, yv, mb + v2, yv); t(f, mb + v2 / 2, yv - 9.5, r"\overline{v}_2", VELOCITY, "middle", 12)
+    t(f, ma, yt, "t_1", INK, "middle", 12); t(f, mb, yt, "t_2", INK, "middle", 12); t(f, mid, yt, r"\Delta t", INK, "middle", 12)
+    for x1, x2 in ((mid - 9, ma + 7), (mid + 9, mb - 7)): vel(f, x1, yt, x2, yt, INK, 1.1)       # the interval reaches from the one instant to the other (heads, so that the lines are not read as minus signs)
+    acc(f, 38, 49, 55, 49); t(f, 46.5, 35.5, r"\overline{a}_\text{k}", ACCEL, "middle", 12)      # the label stands clear above its arrow
 
 
 def p_nopeus(f):                     # 06.04: (t, v), a rising straight line that starts at v0
@@ -90,9 +91,10 @@ def p_kohtaaminen(f):                # 06.06: two bodies in one coordinate syste
     ka, kb, ya, yb = -0.56, 0.36, 42, 18                 # A moves forward from behind, B comes towards it
     xc = 12 + (ya - yb) / (kb - ka); yc = ya + ka * (xc - 12)
     f.line(12, yc, xc, yc, MUTED, 1, "2 2"); f.line(xc, yc, xc, 50, MUTED, 1, "2 2")
-    f.line(12, ya, 64, ya + ka * 52, INK, 1.9, cap="round"); f.line(12, yb, 64, yb + kb * 52, INK, 1.9, "5 3")
+    xe = 56                                              # the lines end early enough to leave their names well clear of the axis name t
+    f.line(12, ya, xe, ya + ka * (xe - 12), INK, 1.9, cap="round"); f.line(12, yb, xe, yb + kb * (xe - 12), INK, 1.9, "5 3")
     f.circle(xc, yc, 2.8, WHITE, INK, 1.5)
-    t(f, 73, ya + ka * 52, r"x_\text{A}", INK, "middle", 12); t(f, 73, yb + kb * 52, r"x_\text{B}", INK, "middle", 12)
+    t(f, xe + 3, ya + ka * (xe - 12), r"x_\text{A}", INK, "start", 12); t(f, xe + 3, yb + kb * (xe - 12), r"x_\text{B}", INK, "start", 12)
 
 
 def p_hetkellinen(f): tangentti(f)   # 06.07 (shared with 01.11)
@@ -106,12 +108,12 @@ def p_kiihtyvyys(f):                 # 06.08: the velocity line of 06.04 and a s
 
 
 def p_muutos(f):                     # new: (t, a) of the same motion: the area under the constant acceleration is the change of velocity
-    y0, xe, ya = 44, 74, 44 - 18
+    y0, xe = 42, 74; ya = y0 - 18
     f.rect(XT, ya, xe - XT, y0 - ya, COLD_LIGHT)
-    f.line(xe, ya, xe, y0 + 2.5, INK, 1.2, "3 2")
+    f.line(xe, ya, xe, y0, INK, 1.2, "3 2")              # the limit ends at the axis, clear of the instant's name
     f.line(XT, ya, xe + 7, ya, ACCEL, 1.9, cap="round")
     axes(f, "t", "a", XT, y0)
-    t(f, xe, y0 + 7.5, "t", INK, "middle", 12); t(f, (XT + xe) / 2, (ya + y0) / 2, r"\Delta v")
+    t(f, xe, y0 + 9.5, "t", INK, "middle", 12); t(f, (XT + xe) / 2, (ya + y0) / 2, r"\Delta v")
 
 
 def p_siirtyma(f):                   # 06.09: the trapezium under the velocity line of 06.04 (shared with 01.12)
@@ -119,7 +121,7 @@ def p_siirtyma(f):                   # 06.09: the trapezium under the velocity l
 
 
 MATKA_FRAME = (104, 68)
-def p_matka(f):                      # new (06.09's separate version): the velocity changes sign, and the area under the axis counts as negative
+def p_matka(f):                      # new (06.09's separate version): the velocity changes sign; A1 and A2 are the sizes of the two areas
     x0, y0, k, ys, xe = XT, 34, 0.6, 10, 94; xc = x0 + (y0 - ys) / k; ye = ys + k * (xe - x0)
     f.path(f"M{x0},{y0} L{x0},{ys} L{xc:.2f},{y0} Z", COLD_LIGHT); f.path(f"M{xc:.2f},{y0} L{xe},{y0} L{xe},{ye:.2f} Z", COLD_LIGHT)
     f.line(xe, y0, xe, ye, INK, 1.2, "3 2")
@@ -136,15 +138,15 @@ MAINS = [
              "c": [T("määritelmä: pätee myös,"), T("kun nopeus muuttuu")], "pic": p_keskinopeus, "frame": KN_FRAME},
             {"k": "concept", "n": "keskikiihtyvyys", "f": r"\overline{a}_\text{k} = \frac{\Delta\overline{v}}{\Delta t}",
              "c": [T("määritelmä: pätee myös,"), T("kun kiihtyvyys muuttuu")], "pic": p_keskikiihtyvyys, "frame": KK_FRAME}]},
-        {"label": [T("sisältävät parin, joka eroaa,"), T("kun nopeus vaihtaa merkkiä:")], "boxes": [
+        {"label": [T("erottavat paikan muutoksen ja"), T("reitin pituuden; pari on")], "boxes": [
             {"k": "concept", "n": "siirtymä ja matka", "f": [r"\Delta x = A_1 - A_2", r"s = A_1 + A_2"],
-             "c": [T("kappale kääntyy: siirtymässä akselin"), T("alapuolinen ala on negatiivinen, matkassa ei")], "pic": p_matka, "frame": MATKA_FRAME}]},
+             "c": [r"A_1\text{, }A_2\text{: alojen suuruudet; akselin alapuolinen}", T("vähennetään siirtymässä, lisätään matkassa")], "pic": p_matka, "frame": MATKA_FRAME}]},
     ]},
     {"title": ["LIIKKEEN", "MALLI"], "branches": [
         {"label": [T("on yksinkertaisimmillaan")], "boxes": [
             {"k": "concept", "n": "tasainen liike", "f": r"x = x_0 + v\,t",
              "c": [T("vain kun nopeus on vakio:"), r"(t, x)\text{-kuvaaja on suora}"], "pic": p_tasainen}]},
-        {"label": [T("kertoo ajan funktiona,"), T("mikä on")], "boxes": [
+        {"label": [T("on tasaisesti kiihtyvässä liikkeessä"), T("yhtälöpari, jonka toinen yhtälö on")], "boxes": [
             {"k": "concept", "n": "nopeus vakiokiihtyvyydellä", "f": r"v = v_0 + a\,t",
              "c": [r"(t, v)\text{-kuvaaja on suora}"], "pic": p_nopeus},
             {"k": "concept", "n": "paikka vakiokiihtyvyydellä", "f": r"x = x_0 + v_0\,t + \frac{1}{2}\,a\,t^2",
@@ -154,19 +156,19 @@ MAINS = [
              "c": [T("vertaa termi termiltä paikan yhtälöön;"), T("pätee, kun kiihtyvyys on vakio")], "pic": p_sovite}]},
         {"label": [T("kirjoitetaan kahdelle"), T("kappaleelle, kun ratkaistaan")], "boxes": [
             {"k": "concept", "n": "kohtaaminen", "f": r"x_\text{A}(t) = x_\text{B}(t)",
-             "c": [T("sama koordinaatisto ja sama kello:"), r"(t, x)\text{-viivojen leikkauspiste}"], "pic": p_kohtaaminen}]},
+             "c": [T("sama koordinaatisto ja sama kello:"), r"(t, x)\text{-kuvaajien leikkauspiste}"], "pic": p_kohtaaminen}]},
     ]},
     {"title": ["LIIKKEEN", "KUVAAJAT"], "f": r"(t, x),\ \ (t, v),\ \ (t, a)", "branches": [
         {"label": [T("kertovat kulmakertoimellaan,"), T("mikä on")], "boxes": [
             {"k": "concept", "n": "hetkellinen nopeus", "f": r"v = \frac{\Delta x}{\Delta t}",
-             "c": [r"(t, x)\text{-kuvaajan tangentin}", T("kulmakerroin antaa nopeuden")], "see": "fy9-mittaaminen", "pic": p_hetkellinen},
+             "c": [r"(t, x)\text{-kuvaajan tangentin kulmakerroin;}", r"\Delta x\text{ ja }\Delta t\text{ luetaan tangentilta}"], "see": "fy9-mittaaminen", "pic": p_hetkellinen},
             {"k": "concept", "n": "kiihtyvyys", "f": r"a = \frac{\Delta v}{\Delta t}", "arrow": True,
              "c": [r"(t, v)\text{-kuvaajan kulmakerroin;}", T("suoralla sama joka kohdassa")], "pic": p_kiihtyvyys}]},
         {"label": [T("kertovat pinta-alallaan,"), T("mikä on")], "boxes": [
             {"k": "concept", "n": "nopeuden muutos", "f": r"\Delta v = a\,t",
              "c": [r"(t, a)\text{-kuvaajan ja aika-akselin}", T("välinen ala; tässä kiihtyvyys on vakio")], "pic": p_muutos},
             {"k": "concept", "n": "siirtymä", "f": r"\Delta x = \frac{v_0 + v}{2}\,t", "arrow": True,
-             "c": [r"(t, v)\text{-kuvaajan ja aika-akselin}", T("välinen ala; tässä puolisuunnikas")], "see": "fy9-mittaaminen", "pic": p_siirtyma}]},
+             "c": [r"(t, v)\text{-kuvaajan ja aika-akselin välinen ala;}", T("kaava pätee, kun kiihtyvyys on vakio")], "see": "fy9-mittaaminen", "pic": p_siirtyma}]},
     ]},
 ]
 
