@@ -1,20 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: e566f8d01939bc1e
+CONTENT-HASH: 8f7846df7039553c
 
 ## Blocking
 None.
 
 ## Polish
-- s11 d model answer (all languages): "jos renkaan oma kenttä pitäisi kokonaisvuon vakiona, virran syy katoaisi" holds because the ring has resistance ($RI = -\Delta\Phi/\Delta t$). A superconducting ring would keep its flux constant. Naming the resistance in one clause would prevent that transfer (C).
-- s11 c: e0' = 1,88 mV (substitution) and 0,75 V/400 = 1,875 mV (reasonableness) agree. You could say so once.
+- s4 c Järkevyys: the line power is 114 W and the devices receive 3,17 kW. That is about 3,6 %, so "noin $4\,\%$" fits better than "noin $3\,\%$".
+- s3 d: with the unrounded $f_1 = 65{,}50\,\text{Hz}$ the overtones are 196 Hz and 327 Hz. The solution gives 197 Hz and 328 Hz, which come from the rounded chain.
+- s1 Hyväksytään myös d: the accepted answer is 3,12 MJ "kun tarkkuus perustellaan veden lämpökapasiteetilla". But 1,2 l has only two significant figures, so a third figure cannot be justified that way.
+- s9 f Periaate: "ytimen sidosenergiaa vapautuu" is loose. The energy released equals the increase in the total binding energy of the products. The model answer ("vapautuu energiaa") is fine.
+- answers.py, Osa I item 1: the stale line `12.40 * 3.1` (38 cm²) should be the item's 14,62 · 6,8 = 99 cm². Students do not see it.
 
 ## Checked
-- I recomputed everything in my own script. B0 = 18,998 mT, so 19 mT (answers.py agrees; tasks.json 19.0). R = 1,665 mΩ, e0' = 1,875 mV and P = e0'²/(2R) = 1,056 mW (tasks.json 1.06; rounded chain 1,058). I_eff = 0,796 A. With R = 1,7 mΩ, P = 1,03 mW, which is within the relative tolerance of 0,06. The peak-voltage mistake gives 2,1 mW. The ratio to the Earth's field is 380 (≈ 400).
-- Model: ωL/R ≈ 0,007, and the ring's own field at its centre is ≈ 0,4 % of B0. So neglecting it is justified and "oma kenttä on pieni" is true.
-- Signs: with the normal pointing up, e = −0,75 V·cos(2πft). That is negative while B grows. The figure code (sine 19 mT, −0,75 cos, dashed lines at B's extrema and zeros) and the alt text match it.
-- Lenz: B points up and grows, so the induced field points down inside the ring. The current is therefore clockwise seen from above, which is correct in fi, en and fi-easy. Also correct: the reversal when B falls, the energy coming from the supply of the field coil, and the "muutos, ei kenttä" mistake line.
-- The mean power with e0'/√2 is right for a resistive ring. Units and conversions are correct, and two significant figures are justified for a and c.
-- Rubric: 3 + 4 + 4 + 4 = 15 p. Each criterion asks only what its part asks, and the alternatives (I²R, eI, T units, direction without "myötäpäivään") are accepted. Nothing is presented as measured. Scope: FY6–FY7.
-- en and fi-easy s11 have the same numbers, signs and direction as fi.
-- unit.md, unit.json and teacher.md agree: 12 tasks, answer 7, Osa II 4 of 8, 20 + 60 + 40 = 120 p.
-- The unit hash is the same at the start and the end.
+- Time plan: 25 + 60 + 4·35 + 2·55 + 25 = 360 min. Osa I gets 60/10 = 6 min per item, which matches "kuusi minuuttia". The same numbers appear in the unit.md bullets, the aria-label of the plan figure, teacher.md (fi, en and fi-easy) and `PLAN` in figures.py. The figure is to scale at 560 px per 360 min: the block edges at 39 px, 152 px and 370 px, the Osa II dividers at 206,5 px, 261 px and 315,5 px, and the leader lines at X(12,5) and X(347,5) all match. The support version is 25 + 60 + 70 + 55 = 210 min ≈ 3,5 h, and 20 + 30 + 20 = 70 p.
+- The new Rakenne sentence (in the real exam Osa II has 7 tasks and you choose 4; here 8) agrees with the table, unit.json, teacher.md, the koetila setting "Osa II 4 of 7" and the en and fi-easy versions. 20 + 60 + 40 = 120 p.
+- I wrote one script with my own formulas that recomputes all 30 answers in tasks.json. Every relative difference is 0,4 % or less. Every rounded value in the solutions is within its tolerance.
+- The same script recomputes every intermediate value in the solutions and the Osa I answers and mistake values (99 cm², 11 %, 1,07, 0,497 s, 35,3 Ω, 3,06 eV).
+- Points: 8 · 15 + 3 · 20 = 180. Every part's criteria add up to its points.
+- Physics checked: the direction of static friction, $a_\text{max} = \mu_0 g$ independent of mass, the open and stopped pipe, Lenz's law and induction, the critical angle and the net force from hydrostatic pressure, the C-14 decay, and the drag model (v² through the origin).
+- The fits: s9 residuals are under 0,5 °C, and s10 gives $m_\text{j} \approx m_\text{s}/3$.
+- Significant figures and their reasons are correct. Scope is FY1–FY8. The hash is the same at the start and the end.
+- teacher.md, 75-minute lessons: session (1) is 25 + 8·6 = 73 min and session (4) is 55 + 2·6 = 67 min, both within 75 min; 8 + 2 = 10 Osa I items, and the earlier 85-minute concern is resolved. The hash changed only by this line.
