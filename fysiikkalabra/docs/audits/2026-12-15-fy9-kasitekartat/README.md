@@ -161,7 +161,9 @@ jäävän tilan haarojen väleihin: sivun alle jää tyhjää enintään 1,2 cm 
 - `arkki.py`: jakson tilannekuvat suurennettuina yhdelle arkille nimineen ja kuvateksteineen (`kuvat/<jakso>-kuvat.png`).
 - `pdf.py`: `kuvat/fy9-kasitekartat.pdf`.
 - `tarkista.py`: kaavojen vertailu jaksojen tekstiin; `python3 tarkista.py --md` kirjoittaa `poikkeamat.md`.
-- `kuvamuutokset.md`: pienkuvien muutokset opettajan tunnuksin.
+- `kuvamuutokset.md`: pienkuvien muutokset opettajan tunnuksin, yhteiset piirrokset ja ennen–jälkeen-kuvat
+  (`kuvat/ennen-jalkeen-1.png`, `-2.png`).
+- `poikkeamat.md`: kaavat, jotka on kirjoitettu toisin kuin jakson tekstissä, syineen.
 
 ## Opettajalta tarvitaan
 

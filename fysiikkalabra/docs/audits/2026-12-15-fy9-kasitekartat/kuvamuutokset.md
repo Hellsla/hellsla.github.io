@@ -13,6 +13,35 @@ Yhteiset säännöt kaikissa kuvissa: voimat punaisia, nopeudet sinisiä, kiihty
 päätemerkillisiä, apuviivat ohuita katkoviivoja, energian siirto leveä ääriviivallinen nuoli; vektoreilla yläviiva;
 käyrät, tangentit, projektiot ja mitat lasketaan samasta geometriasta; rajoitukset ovat kuvatekstissä, eivät kuvassa.
 
+Kaksitoista olennaisinta korjausta rinnakkain, alkuperäinen vasemmalla ja uusi oikealla:
+[kuvat/ennen-jalkeen-1.png](kuvat/ennen-jalkeen-1.png) (01.08, 01.11, 05.08, 07.08, 08.08, 09.03) ja
+[kuvat/ennen-jalkeen-2.png](kuvat/ennen-jalkeen-2.png) (10.06, 10.13, 12.05, 13.07, 13.11, 14.06).
+
+![Ennen ja jälkeen: 01.08, 01.11, 05.08, 07.08, 08.08, 09.03](kuvat/ennen-jalkeen-1.png)
+
+## Yhteiset piirrokset
+
+Sama asia piirretään yhdellä funktiolla, joten virhe korjataan yhdessä paikassa.
+
+| Piirros | Käyttö | Tiedosto |
+|---|---|---|
+| Kuuden pisteen aineisto ja sen pienimmän neliösumman suora | 01.06, 01.07, 02.05, 02.06, 02.07 | `yhteiset_mittaus.py` |
+| Käyrä ja sen laskettu tangentti | 01.11, 06.07 | `yhteiset_mittaus.py` |
+| Käyrä ja kahden pisteen kautta kulkeva suora | keskinopeus (kartta 1) | `yhteiset_mittaus.py` |
+| $(t, v)$-kuvaajan ja aika-akselin välinen ala | 01.12, 06.09 | `yhteiset_mittaus.py` |
+| Kalteva taso: rinne, laatikko, kulma, projektiot | 07.08, liukuva kappale kaltevalla tasolla, 08.04, mäki ja törmäys peräkkäin | `yhteiset_mekaniikka.py` |
+| Kitka vaakasuoralla pinnalla | lepokitka, 07.07, 07.06, sisäenergia (kartta 3) | `yhteiset_mekaniikka.py` |
+| Haalea alku- tai loppuasema; apuviiva; suora kulma ja keskipiste | kartat 7 ja 8; kartat 3, 7, 8 ja 9; kartta 9 | `yhteiset_mekaniikka.py` |
+| Vaunusarja: samat vaunut ja sama nopeuden mittakaava | 08.01, 08.08, 08.09, 08.10, mäki ja törmäys peräkkäin | `fy9-sailymislait.py` |
+| Heilurisarja: sama heiluri | kartan 2 suunnittelukuvat ja 02.08 | `fy9-kokeellisuus.py` |
+| Lämpöopin 1. pääsääntö: mäntä, lämpö ja työ | 04.01, 05.07 | `yhteiset_lampo.py` |
+| Lämpömittari ja kaksi asteikkoa | 04.02, 05.05 | `yhteiset_lampo.py` |
+| Lämpenevä vastus | 11.10, 13.10 | `yhteiset_sahko.py` |
+| $(Q, U)$-kuvaajan ala: suorakulmio ja kolmio | 11.11, 12.07 | `yhteiset_sahko.py` |
+| Virtapiirin osat: johdin, paristo, vastus, haarautumispiste | kartat 11 ja 12 | `yhteiset_sahko.py` |
+| Seisova aalto; äänilähde ja kaksi matkaa; Dopplerin rintamat | 10.07, 10.08; 10.05, 10.06; 10.10, 10.11, havaitsija liikkuu | `fy9-aallot.py` |
+| Massapylväät samasta nollatasosta | ytimen massavaje, 14.05 | `fy9-moderni.py` |
+
 ## 01 Mittaaminen, epävarmuus ja kuvaajat
 
 | Tunnus | Kuva nyt | Tila | Mitä tehtiin |
@@ -86,8 +115,8 @@ Kartta on rakennettu uudelleen yhden kokeen, heilurikokeen, ympärille.
 | 05.05 | kelvinlämpötila | viimeistelty | Sama piirros kuin 04.02, kelvinpuoli korostettu. |
 | 05.06 | kaasun tekemä laajenemistyö | viimeistelty | $V_1$ ja $V_2$ akselilla, nuoli prosessin suuntaan, täyttö vain niiden välissä. |
 | 05.07 | lämpöopin 1. pääsääntö | säilytetty | Yhteinen kuva; $W$ on kaasuun tehty työ. |
-| 05.08 | koneen tekemä työ | korjattu | $Q_1$ kuumasta koneeseen, $W_\text{k}$ ulos, $Q_2$ kylmään; nuolten leveyksille $Q_1 = W_\text{k} + Q_2$. |
-| 05.09 | lämpövoimakoneen hyötysuhde | säilytetty | Pinottu palkki, $W_\text{k}$ ja $Q_2$ osiensa keskellä. |
+| 05.08 | lämpövoimakoneen hyötysuhde | korjattu | $Q_1$ kuumasta koneeseen, $W_\text{k}$ ulos, $Q_2$ kylmään; säiliöt nimetty sanoin (kuuma, kylmä); nuolten leveyksille $Q_1 = W_\text{k} + Q_2$. |
+| 05.09 | koneen tekemä työ | säilytetty | Pinottu palkki, $W_\text{k}$ ja $Q_2$ osiensa keskellä. |
 
 ## 06 Liike kuvaajina
 
@@ -110,12 +139,12 @@ Kartta on rakennettu uudelleen yhden kokeen, heilurikokeen, ympärille.
 | Tunnus | Kuva nyt | Tila | Mitä tehtiin |
 |---|---|---|---|
 | 07.01 | Newtonin 1. laki | viimeistelty | Nopeus sininen, yhtä pitkät aikavälit. |
-| 07.02 | Newtonin 2. laki | viimeistelty | Kiihtyvyys vihreä, $\Sigma\overline{F}$ vaunusta. |
+| 07.02 | Newtonin 2. laki (dynamiikan peruslaki) | viimeistelty | Kiihtyvyys vihreä, $\Sigma\overline{F}$ vaunusta. |
 | 07.03 | Newtonin 3. laki | säilytetty | Kaksi kappaletta, kummassakin yksi nuoli. |
 | 07.04 | painovoima | viimeistelty | $\overline{G}$ pallon keskeltä, $m$ ja $\overline{G}$ vaikutussuoran eri puolilla, maaviiva irti alareunasta. |
 | 07.05 | tukivoima | säilytetty | Pöydän jalat lyhennetty; kuvateksti ”pöydän tukivoima kirjaan”. |
 | 07.06 | liukukitka | viimeistelty | Nuoli kosketuspinnalla pinnan suuntaan, lattiaviiva katkaistu sen kohdalta. |
-| 07.07 | lähtökitka | viimeistelty | $\overline{F}_{\mu 0}$, ”juuri ennen liukumista”, ei nopeutta. |
+| 07.07 | lähtökitka, eli täysin kehittynyt lepokitka | viimeistelty | $\overline{F}_{\mu 0}$, ”juuri ennen liukumista”, ei nopeutta. |
 | 07.08 | painon komponentit | korjattu | Opettajan ohjeen mukaan: $\overline{G}$ yhtenäinen, rinteen suuntainen komponentti ohuempi nuoli, kohtisuora komponentti katkoviivana, projektion apuviivat; kaikki samasta kulmasta laskettuna, kulman kaari, laatikko rinteellä. |
 | 07.09 | ilmanvastus | viimeistelty | Rajanopeudella nuolet yhtä pitkät, nopeus erikseen; yhtälön edessä ehto ”rajanopeudella”. |
 | uudet | liukuva kappale kaltevalla tasolla, lepokitka | lisätty | Koko voimakuvio rinteellä akseleineen, komponentit samalla tyylillä kuin 07.08; lepo-, lähtö- ja liukukitka samalla piirroksella ja mittakaavalla. |
