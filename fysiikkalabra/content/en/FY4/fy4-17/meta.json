@@ -1,0 +1,21 @@
+{
+  "id": "fy4-17",
+  "course": "FY4",
+  "title": "Buoyancy",
+  "goals": [
+    "LOPS FY4: weight and friction",
+    "Clarification: other forces such as the buoyant force can also be treated; buoyancy (Archimedes' principle in a liquid and in air), floating and a partly submerged body (teacher 2026-12-08, B 321, because of the matriculation examination)",
+    "Free-body diagram: the buoyant force straight up, the weight down; the buoyant force of a floating body equals its weight; a submerged body."
+  ],
+  "prerequisites": [
+    "fy4-6"
+  ],
+  "glossary": [
+    "noste",
+    "Arkhimedeen laki",
+    "kelluminen"
+  ],
+  "sim": true,
+  "solutions": "all",
+  "image": false
+}

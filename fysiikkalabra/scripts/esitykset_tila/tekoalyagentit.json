@@ -1,0 +1,14 @@
+{
+ "known": {
+  "walk:tekoalyagentit:en:390:text-size": {
+   "measure": 8.4,
+   "row": "87.2"
+  },
+  "walk:tekoalyagentit:fi:390:text-size": {
+   "measure": 8.4,
+   "row": "87.2"
+  }
+ },
+ "slides": 18,
+ "steps": 78
+}

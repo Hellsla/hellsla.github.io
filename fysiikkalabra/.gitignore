@@ -23,3 +23,5 @@ docs/coverage/
 palautus/apps-script/Tehtavat.gs
 palautus/apps-script/Virhe.gs
 palautus/arviointi-*.html
+# the manifests of the shared build artifacts (scripts/ci_built.py, work queue 83.4b)
+ci-built/

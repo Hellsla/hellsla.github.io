@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 7cf0294cfa76a90c
+CONTENT-HASH: 320a10d9596edc7f
 
-Blocking: none.
+Delta review of the changed tasks under B 312; the rest not re-judged.
 
-Round 2: all hints of all written parts (s1 a to s9 d) read in full in fi, fi-easy and en.
+## Blocking
+None.
 
-Ladder: hint 1 is a guiding question, hint 2 the relation or representation, hint 3 one intermediate step that leaves the calculation or argument to the student. No hint states a part's final answer or makes a rubric point free. The fixed hints now work: s3 d hint 2 no longer gives the 12 kWh (it says only "the other electricity use the task gives"); s2 d hint 3 and s7 d hint 3 point at the comparison without giving the conclusion. Evaluation and design parts (s2 d, s4 a/b, s5 b/c, s6 d, s7 d/e) guide the reasoning and leave the conclusion open. Symbols agree with the solutions (en: P_el, P_dh, E_int, s_c, s_meas, s_stated).
+## Polish
+- s8 d: the 1 p "reasonableness" (5,6 > 4,7 m/s) partly overlaps the 2 p "own" criterion, which already says the speed is lower with friction. Consider making the 1 p a check of the energy ratio (500 J / 700 J) instead.
+- s4 a: the new 1 p units_precision (same unit, two significant figures) is a thin criterion beside four content points; acceptable, but it rewards form more than the argument.
+- s6 c: the 1 p units_precision includes a check by division (216/289); the student can only earn it by also stating 75 %, so the wording is clear but two things are asked in one point.
 
-Language: English read in full; same physics as fi, decimal point and units correct.
-
-Polish:
-1. s3 b hint 2 (all languages) mixes slope and average power in one hint; acceptable, since both are needed, but splitting the thought across hints 2 and 3 would be tidier.
-2. s7 c hint 3 (all languages) comes close to prescribing the chain structure; acceptable because the rubric asks for exactly that reasoning, not a conclusion.
-
-Checked: hints on all 40 written parts, three languages, against the brief's ladder, no-giveaway and fi-easy readability criteria.
+## Checked
+- Part and task points sum to 15 (s1, s4, s5, s6, s8) and 20 (s3); the weights fit the demand (the multi-step parts a/b of s1 and s3 b carry the most; s6 b at 3 p is a plain one-step calculation).
+- The new reasonableness / precision criteria are observable (a stated comparison or number) and a 16-19-year-old can see what earns each point; no new mandatory tasks. The structure and points match across fi, en and fi-easy.
