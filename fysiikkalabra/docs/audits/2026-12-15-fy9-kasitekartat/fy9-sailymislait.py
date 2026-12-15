@@ -123,7 +123,7 @@ def p_maki(f):                       # a hill and then a collision: energy gives
 
 
 # the picture "ennen" (box liikemäärän säilymislaki) is the one start of both collisions: both outcome boxes name it in the same words
-ALKU = r"\text{ennen }3u\text{ ja }{-u}\text{: liikemäärä }2mu\text{ säilyy}"
+ALKU = r"\text{sama alku }3u\text{ ja }{-u}\text{: liikemäärä }2mu\text{ säilyy}"
 
 MAINS = [
     {"title": ["MEKAANINEN", "ENERGIA"], "branches": [
