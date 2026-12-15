@@ -215,7 +215,7 @@ MAINS = [
              "c": [T("nuolen leveys esittää intensiteettiä"), T("pätee fotonisäteilylle (gamma, röntgen)")]}]},
         {"label": [T("heikkenee etäisyyden"), T("kasvaessa, kun lähteenä on")], "boxes": [
             {"k": "concept", "n": "pistemäinen lähde", "f": r"\frac{\dot{H}_2}{\dot{H}_1} = \frac{r_1^2}{r_2^2}", "pic": p_pistemainen, "see": "fy9-aallot",
-             "c": [T("kaksinkertainen etäisyys, neljäsosa"), T("intensiteetistä, kun väliaine ei vaimenna")]}]},
+             "c": [T("kaksinkertainen etäisyys: neljäsosa"), T("annosnopeudesta, kun väliaine ei vaimenna")]}]},
     ]},
 ]
 

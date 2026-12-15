@@ -1,8 +1,9 @@
 """Drafts of the FY9 concept maps (work queue 95.0): one data structure per unit, drawn in three layouts.
 
-    wide(...)     the tree at 1 060 units: main concept, a linking phrase on its own line, the boxes of the branch
-    narrow(...)   340 units wide: the same content stacked for a phone (checked at 360 and 390 px)
-    tree(.., W)   the same tree at any width; pdf.py picks the width that fills an A4 page best
+    wide(...)     1 060 units wide: the boxes in three columns; each main concept is a bar over its branches, a branch's
+                  linking phrase stands on a line and the branch's boxes hang from that line side by side
+    narrow(...)   340 units wide: the same boxes stacked for a phone (checked at 360 and 390 px)
+    grid(.., W)   the wide layout at any width; pdf.py picks the width and the picture size that fill an A4 page best
 
 A unit's file `<unit id>.py` in this folder defines MAINS and its small situation pictures; `python3 render.py <unit id>`
 measures the texts in the browser, draws the layouts, checks them and writes kuvat/<unit id>-levea.png and -puhelin.png.
@@ -143,24 +144,19 @@ def row_h(kind, tex, size):
 class Box:
     """One box laid out for a layout: its width w, its height H, and draw(f, x, y, H)."""
 
-    def __init__(self, b, sz, mode, ps=None):
-        self.b, self.sz, self.mode = b, sz, mode
+    def __init__(self, b, sz, ps=None):
+        self.b, self.sz = b, sz
         fw, fh = frame(b); self.ps = ps or sz["PS"]; self.pw, self.ph = math.ceil(fw * self.ps), math.ceil(fh * self.ps)
         forms = [("form", D(x), sz["form"]) for x in flist(b.get("f"))]
         tail = [("cond", t, sz["cond"]) for t in b.get("c", [])] + ([("see", see_tex(b["see"]), sz["cond"])] if b.get("see") else [])
         W = lambda rows: max([width(t, s) for _, t, s in rows] + [0])
-        if mode == "tree":
-            room = clamp(max(W(forms), W(tail)), sz["NAMEW"], 300)
-            self.right = [("name", t, sz["name"]) for t in wrap(b, sz["name"], room)] + forms + tail; self.below = []
-            self.tw = W(self.right); self.w = math.ceil(PAD + self.pw + 12 + self.tw + 14)
-        else:
-            self.w = sz["X1"] - sz["X0"]; room = self.w - self.pw - 2 * PAD - 16; full = self.w - 2 * PAD - 8
-            names = [("name", t, sz["name"]) for t in wrap(b, sz["name"], room)]
-            if W(names) > room: PROBLEMS.append(f"puhelin: nimi '{b['n']}' ei mahdu ({W(names):.0f} > {room})")
-            side = bool(forms) and W(forms) <= room                    # the formulas beside the picture when every one fits there
-            self.right = names + (forms if side else []); self.below = ([] if side else forms) + tail; self.tw = room
-            for _, t, s in self.below:
-                if width(t, s) > full: PROBLEMS.append(f"puhelin: rivi {t} ei mahdu laatikkoon '{b['n']}' ({width(t, s):.0f} > {full})")
+        self.w = sz["X1"] - sz["X0"]; room = self.w - self.pw - 2 * PAD - 16; full = self.w - 2 * PAD - 8
+        names = [("name", t, sz["name"]) for t in wrap(b, sz["name"], room)]
+        if W(names) > room: PROBLEMS.append(f"puhelin: nimi '{b['n']}' ei mahdu ({W(names):.0f} > {room})")
+        side = bool(forms) and W(forms) <= room                    # the formulas beside the picture when every one fits there
+        self.right = names + (forms if side else []); self.below = ([] if side else forms) + tail; self.tw = room
+        for _, t, s in self.below:
+            if width(t, s) > full: PROBLEMS.append(f"puhelin: rivi {t} ei mahdu laatikkoon '{b['n']}' ({width(t, s):.0f} > {full})")
         self.rh = self.block_h(self.right); self.bh = self.block_h(self.below)
         self.top = max(self.ph, self.rh)
         self.H = math.ceil(2 * PAD + self.top + (self.bh + 6 if self.below else 0))
@@ -263,7 +259,7 @@ def grid(fid, aria, mains, W=None, name="kasitekartta-2", gaps=(20, 30)):
         rows, cur, used = [], [], 0                      # a row: [(first column, branch, its boxes, the lines of its phrase)]
         for br in m["branches"]:
             if len(br["label"]) > 2: PROBLEMS.append(f"kytkentälauseessa yli 2 riviä: {br['label']}")
-            boxes = [Box(b, sz, "narrow", own(b)) for b in br["boxes"]]
+            boxes = [Box(b, sz, own(b)) for b in br["boxes"]]
             for k in range(0, len(boxes), ncol):         # a branch with more boxes than columns goes on in the next row
                 part = boxes[k:k + ncol]
                 if cur and (used + len(part) > ncol or k or cur[-1][4]): rows.append(cur); cur, used = [], 0      # a row that goes on from the row above holds nothing else
@@ -285,7 +281,7 @@ def grid(fid, aria, mains, W=None, name="kasitekartta-2", gaps=(20, 30)):
         f.line(SP, mtop + mh, SP, rails[-1], MUTED, 2)
         prev = None                                      # the last box drawn: (x, y, h), for an arrow that goes on in the next row
         for yl, top, h, row, cont in placed:
-            if not cont: f.line(SP, yl, col(row[-1][0] + sum(1 for j, bx in enumerate(row[-1][2]) if not (j and bx.b.get('arrow'))) - 1) + 24, yl, MUTED, 2)
+            if not cont: f.line(SP, yl, col(row[-1][0] + max(j for j, bx in enumerate(row[-1][2]) if not (j and bx.b.get('arrow')))) + 24, yl, MUTED, 2)      # to the last box that hangs from the line
             for c0, br, part, lines, k in row:
                 f.add('<g class="kk-link">')
                 for i, t in enumerate(lines): f.tex(col(c0) + 3, yl - 12 - 20 * (len(lines) - 1 - i), t, "start", INK, size=sz["link"])
@@ -327,7 +323,7 @@ def narrow(fid, aria, mains):
             for i, t in enumerate(br["label"]): ops.append(("label", ly + i * 20, t))
             y = ly + 20 * (len(br["label"]) - 1) + 20
             for j, b in enumerate(br["boxes"]):
-                bx = Box(b, sz, "narrow")
+                bx = Box(b, sz)
                 if j and b.get("arrow"): ops.append(("down", X0 + 40, y - 3, y + 15)); y += 16
                 ops.append(("box", X0, y, bx)); y += bx.H + 8
             y += 6
