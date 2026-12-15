@@ -1,15 +1,24 @@
 VERDICT: PASS
-CONTENT-HASH: c8a58a63173a07d5
+CONTENT-HASH: 19e8fb6cea9bc37c
 
-Round 4 (delta since bc14b869a2, judged from the diff and what it touches).
+Delta review of the changed tasks under B 312; the rest not re-judged.
 
-The s9 a rubric now gives one point for a closed series circuit and one for the voltmeter in parallel with the variable resistor and the ammeter on the battery side. This matches the "voltmeter in parallel" requirement of the drawings skill path and the circuit-diagram flaw it names, and it is observable. The s9 d model answer ("reduces the reading by R_A I, the same at the same current") explains why the error is systematic, and it fits the inquiry feedback, which is now conditioned ("if the voltmeter also measures across the ammeter"). The s? angle-disc task (part c) now says that the percentage is the change in sin α, not the 0.5° itself. This removes a real ambiguity without disclosing the method, because the hints still carry the Δ(sin α) ≈ cos α·Δα step. The drawings list is easier to read on a phone than the six-column table, and no content was lost. The reliability table with the kind in the first cell keeps the three sources, directions and sizes; it reads well in two columns.
-
-Blocking
+## Blocking
 None.
 
-Polish
-1. The worked-example list items under "drawings" still end the common-flaw lines without a full stop; consistent with the rest, so only a style note.
-2. Round 3 polish items (teacher.md on which Apply tasks to drop first; s3 hint 2 listing the shortcomings) are still open and are not blocking.
+## Polish
+- s1 a: the 1 p "names the instrument and justifies its resolution" partly overlaps the 2 p "describes the measurement"; accept either wording but do not double-credit the same sentence.
+- s5 b and c both award 1 p for the 3 % relative uncertainty; c should be credited for using it to compare ranges, not for restating it.
 
-Checked: the diff of unit.md, tasks.json, solutions.md and inquiry.json; practice.py check OK; the rubric points still sum correctly with the split item.
+## Checked
+- Point weights follow demand (the design and error parts weigh the most); each task totals 15; no new tasks.
+- The new reasonableness and uncertainty criteria are observable (a check, a comparison, a stated percentage), and each ties to a number in the model solution.
+- The fi, en and fi-easy structures and point splits match.
+
+## Layout re-review (B 312, formulas moved into aligned blocks, no change to numbers or physics)
+## Blocking
+None.
+## Polish
+The full stop after the closing `$$` may render as a lone "." line after the display block. Better to put it inside the block (`\\ ... = 8{,}0\,\text{kJ}.`) or drop it.
+## Checked
+The check step is unchanged. The product and the result sit on two rows, so the "product = result" step is still easy to follow. The `aligned` block is well formed. The numbers and units are identical to the version before the change.
