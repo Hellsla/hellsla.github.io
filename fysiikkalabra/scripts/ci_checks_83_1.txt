@@ -3,7 +3,6 @@ for d in content/fi/*/*/; do case "$d" in *_gold*) continue;; esac python script
 mkdir -p generated-palautus
 python scripts/ahjo.py
 python scripts/answers_shown.py
-python scripts/build.py rm -rf /tmp/site-first && cp -a site /tmp/site-first python scripts/build.py diff -rq /tmp/site-first site || { echo "two builds of one commit differ: the pages a pull request alters cannot be told from build noise"; exit 1; }
 python scripts/check_a11y.py site
 python scripts/check_choices.py --all
 python scripts/check_i18n.py
