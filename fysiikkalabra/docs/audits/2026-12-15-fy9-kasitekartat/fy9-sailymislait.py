@@ -122,6 +122,9 @@ def p_maki(f):                       # a hill and then a collision: energy gives
     f.circle(hx, hy, 1.2, MUTED); helper(f, hx, hy, 44, hy); helper(f, 44, cy, 62, cy); dim_v(f, 44, hy, cy, "h")
 
 
+# the picture "ennen" (box liikemäärän säilymislaki) is the one start of both collisions: both outcome boxes name it in the same words
+ALKU = r"\text{ennen }3u\text{ ja }{-u}\text{: liikemäärä }2mu\text{ säilyy}"
+
 MAINS = [
     {"title": ["MEKAANINEN", "ENERGIA"], "branches": [
         {"label": [T("koostuu kahdesta osasta,"), T("joista toinen on")], "boxes": [
@@ -144,17 +147,17 @@ MAINS = [
              "c": [r"\text{sama vauhti takaisin: }\Delta p = -2mv", T("voima ja aika tunnetaan: impulssi")], "pic": p_periaate_p, "frame": (92, 70)}]},
         {"label": [T("säilyy systeemin kappaleiden"), T("summana, kuten sanoo")], "boxes": [
             {"k": "law", "n": "liikemäärän säilymislaki", "f": r"m_1 v_1 + m_2 v_2 = m_1 v_1' + m_2 v_2'",
-             "c": [T("törmäyksessä: ulkoisten voimien"), T("impulssi on merkityksettömän pieni")], "pic": p_ennen, "frame": (112, 60)}]},
+             "c": [T("kun ulkoinen kokonaisimpulssi on mitätön"), T("ennen: sama alku kummallekin törmäykselle")], "pic": p_ennen, "frame": (112, 60)}]},
     ]},
     {"title": ["TÖRMÄYS"], "branches": [
         {"label": [T("säilyttää liikemäärän lisäksi"), T("liike-energian, jos se on")], "boxes": [
             {"k": "concept", "n": "kimmoisa törmäys", "f": r"\Delta E_\text{k} = 0",
-             "c": [r"\text{liikemäärä }2mu\text{ säilyy}", r"\text{liike-energia }5mu^2\text{ säilyy}"], "pic": p_kimmoisa, "frame": (112, 60)}]},
+             "c": [ALKU, r"\text{liike-energia }5mu^2\text{ säilyy}"], "pic": p_kimmoisa, "frame": (112, 60)}]},
         {"label": [T("muuttaa liike-energiaa eniten"), T("sisäenergiaksi, jos se on")], "boxes": [
             {"k": "concept", "n": "täysin kimmoton törmäys", "f": r"v_1' = v_2' = v'",
-             "c": [r"\text{liikemäärä }2mu\text{ säilyy}", r"\text{liike-energia }5mu^2 \rightarrow mu^2"], "pic": p_kimmoton, "frame": (112, 60)}]},
-        {"label": [T("lasketaan liikemäärällä, mäki"), T("energialla, kun tehtävässä on")], "boxes": [
+             "c": [ALKU, r"\text{liike-energia }5mu^2 \rightarrow mu^2"], "pic": p_kimmoton, "frame": (112, 60)}]},
+        {"label": [T("lasketaan liikemäärällä, kitkaton"), T("mäki energialla, kun tehtävässä on")], "boxes": [
             {"k": "concept", "n": "mäki ja törmäys peräkkäin",
-             "c": [T("mäki: mekaaninen energia säilyy;"), r"\text{törmäys: liikemäärä aina, }E_\text{k}\text{ vain kimmoisassa}"], "pic": p_maki, "frame": (120, 58)}]},
+             "c": [T("törmäys: liikemäärä säilyy, kun ulkoinen"), T("kokonaisimpulssi on mitätön")], "pic": p_maki, "frame": (120, 58)}]},
     ]},
 ]

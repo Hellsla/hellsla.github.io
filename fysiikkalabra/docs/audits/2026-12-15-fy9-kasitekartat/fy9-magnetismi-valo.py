@@ -10,8 +10,13 @@ Directions (right-hand rule), with x to the right, y up and z towards the reader
     p_ympyrarata        Q > 0 at the right end of the orbit, v = +y, B = -z: (+y) x (-z) = -x, the force is to the left,
                         towards the centre; the particle circles counter-clockwise.
     p_lenz              the N pole comes from the left: the magnet's field through the loop is +x and grows. The induced
-                        field is -x, so the current is +y (up) on the loop's near side (the thick arc, at z > 0) and -y on
-                        the far side: counter-clockwise seen from the magnet, a north pole towards the coming north pole."""
+                        field is -x: right hand, thumb along -x, and the fingers curl from +z over +y to -z. So the current
+                        is +y (up) on the loop's near side (z > 0) and -y (down) on the far side. Seen from the magnet (the
+                        eye at -x looks along +x, up is +y, so its right is x cross y = +z, the near side) the current runs
+                        up on the right and down on the left: counter-clockwise, a north pole towards the coming north pole.
+                        The loop is drawn as seen from the front and a little from the magnet's side, so its face towards
+                        the magnet shows: the near half is the right arc (thick, unbroken, over the field arrows), the far
+                        half the left arc (thin, dashed, under them), and the current runs counter-clockwise on the page too."""
 from kasitekartta import *
 from yhteiset_sahko import *
 
@@ -134,13 +139,14 @@ def p_lenz(f):                       # a north pole comes towards a loop: the in
     group(f, 44, cy + 6.5, 180); magnet(f, 0, 0, 38, 13); end(f)                              # N (red) on the right
     t(f, 15.5, cy, "S"); t(f, 34.5, cy, "N")
     vel(f, 12, 19.5, 38, 19.5); t(f, 25, 10.5, r"\overline{v}", VELOCITY)
-    ex, rx, ry = 80, 7.5, 25
+    ex, rx, ry = 82, 12, 25          # the loop, seen from the front and a little from the magnet's side: its near half is the right arc
     arc = lambda a0, a1: [(ex + rx * math.sin(math.radians(a)), cy - ry * math.cos(math.radians(a))) for a in range(a0, a1 + 1, 6)]
-    curve(f, arc(180, 360), COPPER, 1.2)                                                      # the far side of the loop
-    vel(f, 52, 25, 114, 25, INK); t(f, 106, 14, r"\overline{B}")                              # the magnet's field through the loop
-    vel(f, 114, 45, 52, 45, COPPER, 1.8); t(f, 104, 58.5, r"\overline{B}_\text{ind}", COPPER)  # the induced field: against the growth
-    curve(f, arc(0, 180), COPPER, 2.4)                                                        # the near side
-    head(f, ex + rx, cy - 3.5, 90, INK, 1.8, 6.5); t(f, ex + rx + 9, cy, "I")                 # the current on the near side: up
+    curve(f, arc(180, 360), COPPER, 1.2, dash="3 2.5")                                        # the far half: thin and dashed, behind the field arrows
+    head(f, ex - rx, cy + 3, 270, INK, 1.3, 5)                                                # the current on the far half: down
+    vel(f, 52, 25, 116, 25, INK); t(f, 109, 14, r"\overline{B}")                              # the magnet's field through the loop
+    vel(f, 116, 45, 52, 45, COPPER, 1.8); t(f, 106, 58.5, r"\overline{B}_\text{ind}", COPPER)  # the induced field: against the growth
+    curve(f, arc(0, 180), COPPER, 2.8)                                                        # the near half: thick and unbroken, in front of the arrows
+    head(f, ex + rx, cy - 3.5, 90, INK, 1.8, 6.5); t(f, ex + rx + 8, cy, "I")                 # the current on the near half: up
 
 
 def p_muuntaja(f):                   # two coils round the legs of one iron core, different numbers of turns
@@ -243,7 +249,7 @@ MAINS = [
     {"title": ["MAGNEETTIVUO"], "f": r"\Phi = BA\cos\theta", "branches": [
         {"label": [T("muuttuu, jolloin käämiin"), T("indusoituu jännite: lasketaan")], "boxes": [
             {"k": "law", "n": "jännite vuon muutosnopeudesta", "f": r"e = -N\frac{\Delta\Phi}{\Delta t}",
-             "c": [r"(t, \Phi)\text{-kuvaajan kulmakerroin kertaa }{-N}", T("vuo ei muutu: jännitettä ei indusoidu")], "pic": p_induktio},
+             "c": [r"\text{aikavälin }\Delta t\text{ keskimääräinen induktiojännite}", T("kuvan suora: hetkellinen jännite on vakio")], "pic": p_induktio},
             {"k": "concept", "n": "vaihtojännitteen huippuarvo", "f": r"u_0 = NAB\cdot 2\pi f", "arrow": True,
              "c": [r"\theta = \text{normaalin }\overline{n}\text{ ja kentän }\overline{B}\text{ välinen kulma}",
                    r"\text{huippu, kun }\overline{n} \perp \overline{B}\text{: vuo käy nollassa}"], "pic": p_generaattori},
@@ -255,7 +261,7 @@ MAINS = [
         {"label": [T("kulkee rautasydämessä kahden"), T("käämin läpi: laite on")], "boxes": [
             {"k": "concept", "n": "muuntaja", "f": r"\frac{N_1}{N_2} = \frac{U_1}{U_2} \approx \frac{I_2}{I_1}",
              "c": [T("toimii vain vaihtojännitteellä (vuo muuttuu)"), T("virtojen suhde: häviötön muuntaja")], "pic": p_muuntaja}]},
-        {"label": [T("muuttuu muuntajassa niin, että"), T("siirtojännite nousee: pienenee")], "boxes": [
+        {"label": [T("muuttuu muuntajassa: siirtojännite nousee,"), T("ja samalla siirtoteholla pienenevät virta ja")], "boxes": [
             {"k": "concept", "n": "siirtojohdon häviöteho", "f": [r"P_\text{h} = RI^2", r"P_\text{h} = \frac{RP^2}{U^2}"],
              "c": [r"\text{sama siirtoteho }P = UI\text{: suuri }U\text{, pieni }I", r"U = \text{siirtojännite, ei johdon jännitehäviö}"],
              "see": "fy9-tasavirta", "pic": heating_resistor}]},
@@ -271,9 +277,10 @@ MAINS = [
         {"label": [T("kokonaisheijastuu, kun"), T("tulokulma on suurempi kuin")], "boxes": [
             {"k": "concept", "n": "rajakulma", "f": r"\sin\alpha_\text{r} = \frac{n_2}{n_1}",
              "c": [r"\text{vain kun }n_1 > n_2\text{ (tiheämmästä harvempaan)}", r"\text{rajakulmalla taitekulma on }90^\circ"], "pic": p_rajakulma}]},
-        {"label": [T("on poikittaista aaltoliikettä:"), T("siitä seuraavat")], "boxes": [
+        {"label": [T("interferoi: eri raoista tulevat valoaallot"), T("muodostavat hilamaksimit; suunnat kertoo")], "boxes": [
             {"k": "concept", "n": "hilayhtälö", "f": r"d\sin\alpha = n\lambda",
-             "c": [r"\text{kohtisuora valo; maksimit }n = 0, 1, 2, \ldots", r"d = \text{vierekkäisten rakojen väli (hilavakio)}"], "pic": p_hila},
+             "c": [r"\text{kohtisuora valo; maksimit }n = 0, 1, 2, \ldots", r"d = \text{vierekkäisten rakojen väli (hilavakio)}"], "pic": p_hila}]},
+        {"label": [T("on poikittaista aaltoliikettä"), T("ja voi siksi polarisoitua: ilmiö on")], "boxes": [
             {"k": "concept", "n": "valon polarisaatio",
              "c": [T("polarisaattori läpäisee yhden värähtelysuunnan"), T("valo polarisoituu myös heijastuessaan eristeestä")],
              "pic": p_polarisaatio, "frame": (120, 60)}]},

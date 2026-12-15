@@ -14,7 +14,7 @@ POIKKEAMAT = {
 }
 
 
-def p_virta(f):                      # positive charges move through a wire; the charge dQ passes the cross-section in the time dt
+def p_virta(f):                      # positive charges move through a wire (the agreed direction of the current, as the box says); dQ passes the cross-section in dt
     f.rect(5, 21, 82, 22, GREY, INK, 1.6, 3)
     f.path("M40,21 A4.5,11 0 0 1 40,43 A4.5,11 0 0 1 40,21", "none", MUTED, 1.4, 'stroke-dasharray="3 2.5"')      # the cross-section
     for x, y in ((13, 28), (25, 36), (51, 28), (61, 36), (72, 29)): charge(f, x, y, 1, 3.8)      # every charge clear of the wire's edges
@@ -104,13 +104,13 @@ MAINS = [
     {"title": ["TASAVIRTA"], "branches": [
         {"label": [T("on koko ajan samaan"), T("suuntaan kulkeva")], "boxes": [
             {"k": "concept", "n": "sähkövirta", "f": r"I = \frac{\Delta Q}{\Delta t}",
-             "c": [r"\Delta Q\text{ kulkee poikkipinnan (katkoviiva)}", r"\text{läpi ajassa }\Delta t"], "pic": p_virta}]},
+             "c": [r"\Delta Q\text{ kulkee poikkipinnan (katkoviiva)}", r"\text{läpi ajassa }\Delta t\text{; nuoli }I\text{: sovittu virran suunta}"], "pic": p_virta}]},
         {"label": [T("on samalla jännitteellä sitä"), T("pienempi, mitä suurempi on")], "boxes": [
             {"k": "concept", "n": "johtimen resistanssi", "f": r"R = \rho\,\frac{\ell}{A}",
              "c": [r"\text{tasapaksu johdin; }\rho\text{ riippuu aineesta}"], "pic": p_resistanssi}]},
         {"label": [T("on vastuksessa sitä suurempi,"), T("mitä suurempi on")], "boxes": [
             {"k": "concept", "n": "jännite vastuksen yli", "f": r"U = RI",
-             "c": [r"R\text{ on vakio vain, kun lämpötila ei muutu}", T("virran suuntaan potentiaali laskee")], "pic": p_jannite}]},
+             "c": [r"\text{ohminen vastus: }R\text{ on vakio vakiolämpötilassa}", T("virran suuntaan potentiaali laskee")], "pic": p_jannite}]},
         {"label": [T("kulkee myös pariston sisällä,"), T("jolloin napojen välille jää")], "boxes": [
             {"k": "concept", "n": "napajännite", "f": r"U = E - R_\text{s}I",
              "c": [r"(I, U)\text{-kuvaaja: kulmakerroin }{-R_\text{s}}", r"\text{kuvaaja leikkaa }U\text{-akselin kohdassa }E"], "pic": p_napa}]},
@@ -124,7 +124,7 @@ MAINS = [
         {"label": [T("haarautuu:"), T("haarautumispisteessä pätee")], "boxes": [
             {"k": "law", "n": "Kirchhoffin 1. laki", "f": [r"\Sigma I_\text{t} = \Sigma I_\text{l}", r"I_1 = I_2 + I_3"],
              "c": [T("koska varaus säilyy: ei kerry pisteeseen"), T("alempi yhtälö: kuvan haarautumispiste")], "pic": p_kirchhoff1}]},
-        {"label": [T("on suljettu silmukka,"), T("jota kierrettäessä pätee")], "boxes": [
+        {"label": [T("koostuu suljetuista silmukoista,"), T("joista jokaisessa pätee")], "boxes": [
             {"k": "law", "n": "Kirchhoffin 2. laki", "f": [r"\Sigma \Delta V = 0", r"E - U_1 - U_2 = 0"],
              "c": [r"\text{lähde }{-}\,{\to}\,{+}\text{: nousu; vastus }I\text{:n suuntaan: lasku}", r"\text{alempi: kuva myötäpäivään, }R_\text{s} = 0"], "pic": p_kirchhoff2}]},
     ]},

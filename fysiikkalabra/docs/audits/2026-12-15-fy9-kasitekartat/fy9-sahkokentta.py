@@ -50,9 +50,9 @@ def p_homogeeninen(f):               # two plates, the field from + to - in thei
     x0, x1, ya, yb = 8, 84, 18, 44                     # the plates' ends and their inner surfaces
     plates_h(f, x0, x1, ya, yb)
     for x in (16, 36, 56, 76): sign(f, x, 7.5); sign(f, x, 54, False)
-    for x in (30, 42, 54): vel(f, x, ya + 4, x, yb - 4, INK, 1.5)                             # only in the middle region: there the field is homogeneous
-    t(f, 20, (ya + yb) / 2, r"\overline{E}")
-    xd = 66                                            # d: from surface to surface, parallel to the field arrows and beside them (teacher 2026-12-15)
+    for x in (28, 39, 50): vel(f, x, ya + 4, x, yb - 4, INK, 1.5)                             # only in the middle region: there the field is homogeneous
+    t(f, 18, (ya + yb) / 2, r"\overline{E}")
+    xd = 65                                            # d: from surface to surface, parallel to the field arrows and beside them (teacher 2026-12-15)
     f.line(xd, ya + 1, xd, yb - 1, INK, 1.2); head(f, xd, ya + 0.6, 90, INK, 1.2, 4.5); head(f, xd, yb - 0.6, 270, INK, 1.2, 4.5)
     t(f, xd + 6, (ya + yb) / 2, "d", INK, "start")     # a thin two-headed measure: the plates are its end marks
 

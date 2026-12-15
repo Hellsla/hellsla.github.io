@@ -244,7 +244,7 @@ MAINS = [
             {"k": "concept", "n": "lähde loittonee", "f": r"f = f_0\,\frac{v}{v + v_\text{L}}", "pic": p_pois,
              "c": [T("havaitsija levossa ilman suhteen"), r"\text{rintamat harvassa: }f < f_0"]},
             {"k": "concept", "n": "havaitsija lähestyy", "f": [r"f = f_0\,\frac{v + v_\text{H}}{v}", r"f = f_0\,\frac{v - v_\text{H}}{v}"], "pic": p_havaitsija,
-             "c": [T("lähde levossa ilman suhteen; liike suoraan kohti"), r"\text{kuva: ylempi kaava }(+)\text{; loitotessa alempi }(-)"]}]},
+             "c": [T("lähde levossa ilman suhteen"), r"\text{kuva: suoraan kohti, kaava }(+)\text{; poispäin }(-)"]}]},
         {"label": [T("on sitä voimakkaampi,"), T("mitä suurempi on")], "boxes": [
             {"k": "concept", "n": "intensiteetti", "f": r"I = \frac{P}{A}", "pic": p_intensiteetti, "see": "fy9-moderni",
              "c": [r"P\text{ = pinnan }A\text{ läpi kulkeva teho}", r"A\text{ kohtisuorassa etenemissuuntaan}"]},
