@@ -131,12 +131,12 @@ MAINS = [
              "c": [T("nouseva osa: aine lämpenee"), T("vaakasuora osa: olomuoto muuttuu")], "pic": p_kayra, "frame": (120, 84)}]},
         {"label": [T("muuttaa lämpötilaa, kun olomuoto"), T("pysyy samana: lasketaan")], "boxes": [
             {"k": "concept", "n": "siirtynyt lämpömäärä", "f": r"Q = cm\Delta T",
-             "c": [r"c\text{ riippuu aineesta ja olomuodosta}"], "pic": p_cmdt}]},
+             "c": [r"c\text{ riippuu aineesta ja olomuodosta}", r"c\text{: taulukko Ominaislämpökapasiteetteja}"], "pic": p_cmdt}]},
         {"label": [T("muuttaa olomuotoa, kun lämpötila"), T("pysyy vakiona: lasketaan")], "boxes": [
             {"k": "concept", "n": "sulamislämpö", "f": r"Q = sm",
              "c": [r"\text{puhdas aine vakiopaineessa: }T\text{ ei muutu}", T("kuvassa vesi normaalipaineessa")], "pic": p_sulaminen},
             {"k": "concept", "n": "höyrystymislämpö", "f": r"Q = rm",
-             "c": [T("veden kiehuminen normaalipaineessa")], "pic": p_hoyrystys}]},
+             "c": [T("veden kiehuminen normaalipaineessa"), r"s\text{ ja }r\text{: taulukko Aineiden olomuodon muutokset}"], "pic": p_hoyrystys}]},
         {"label": [T("siirtyy eristetyssä astiassa"), T("kuumasta kylmään: systeemi etenee")], "boxes": [
             {"k": "law", "n": "kohti lämpötasapainoa", "f": r"Q_\text{luovutettu} = Q_\text{vastaanotettu}",
              "c": [r"T_1 > T_2\text{: lämpö siirtyy kappaleesta veteen}", T("lopussa sama lämpötila")], "see": "fy9-energia", "pic": p_tasapaino}]},

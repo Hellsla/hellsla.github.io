@@ -135,6 +135,6 @@ MAINS = [
              "see": "fy9-mittaaminen", "pic": p_energia}]},
         {"label": [T("kestää jännitettä, kunnes"), T("saavutetaan")], "boxes": [
             {"k": "concept", "n": "läpilyöntijännite", "f": r"U_\text{max} = E_\text{max}d",
-             "c": [T("läpilyönti, kun kenttä saavuttaa"), r"\text{eristeen läpilyöntilujuuden }E_\text{max}"], "pic": p_lapilyonti}]},
+             "c": [r"\text{kenttä saavuttaa läpilyöntilujuuden }E_\text{max}\text{;}", T("taulukossa nimellä läpilyöntikestävyys")], "pic": p_lapilyonti}]},
     ]},
 ]

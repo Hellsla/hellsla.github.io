@@ -28,7 +28,7 @@ ARIA = ("Käsitekartta: magneettikenttä (suoran virtajohtimen ja pitkän kääm
 POIKKEAMAT = {
     r"F_\text{M} = |Q|vB_\perp": "opettaja 2026-12-15: voiman suuruudessa varauksen itseisarvo; jaksossa ja MAFY:ssa F_M = QvB_⊥",
     r"r = \frac{mv}{|Q|B}": "opettaja 2026-12-15: säteessä varauksen itseisarvo; jaksossa r = mv/(QB)",
-    r"\Phi = BA\cos\theta": "opettaja 2026-12-15: vuo yleisessä muodossa, kulma pinnan normaalista; jaksossa vain erikoistapaus Φ = BA (kenttä kohtisuorassa pintaa vastaan)",
+    r"\Phi = AB_\perp = BA\cos\theta": "MAFY: magneettivuo Φ = AB⊥ (pintaan nähden kohtisuora magneettivuon tiheys); opettaja 2026-12-15: kulma pinnan normaalista, B⊥ = B cos θ. Jaksossa vain erikoistapaus Φ = BA.",
     r"P_\text{h} = RI^2": "jaksossa P = RI² tasavirran jaksossa ja täällä ketjun osana; rivi näyttää, mistä häviöteho tulee (yhteys tasavirtakarttaan)",
     r"P_\text{h} = \frac{RP^2}{U^2}": "jaksossa ketjuna P_h = R(P/U)² = RP²/U²; tässä ketjun viimeinen muoto",
 }
@@ -246,7 +246,7 @@ MAINS = [
              "c": [r"\text{kun }\overline{v} \perp \overline{B}\text{: voima kääntää suuntaa,}", T("vauhti ei muutu (normaalikiihtyvyys)")],
              "see": "fy9-ympyraliike", "pic": p_ympyrarata, "frame": (92, 68)}]},
     ]},
-    {"title": ["MAGNEETTIVUO"], "f": r"\Phi = BA\cos\theta", "branches": [
+    {"title": ["MAGNEETTIVUO"], "f": r"\Phi = AB_\perp = BA\cos\theta", "branches": [
         {"label": [T("muuttuu, jolloin käämiin"), T("indusoituu jännite: lasketaan")], "boxes": [
             {"k": "law", "n": "jännite vuon muutosnopeudesta", "f": r"e = -N\frac{\Delta\Phi}{\Delta t}",
              "c": [r"\text{keskimääräinen jännite aikavälillä }\Delta t", T("kuvan suora: jännite on vakio")], "pic": p_induktio},

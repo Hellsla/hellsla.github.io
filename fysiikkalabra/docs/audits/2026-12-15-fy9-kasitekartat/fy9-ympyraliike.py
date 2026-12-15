@@ -126,7 +126,7 @@ MAINS = [
     {"title": ["GRAVITAATIO"], "branches": [
         {"label": [T("vetää kappaleita toisiaan"), T("kohti voimalla, jonka kertoo")], "boxes": [
             {"k": "law", "n": "Newtonin gravitaatiolaki", "f": r"F_\text{g} = \gamma\frac{m_1 m_2}{r^2}",
-             "c": [r"r\text{: keskipisteiden välinen etäisyys}"], "pic": p_gravlaki}]},
+             "c": [r"r\text{: massakeskipisteiden välinen etäisyys}", r"\gamma\text{: taulukko Luonnonvakiot}"], "pic": p_gravlaki}]},
         {"label": [T("antaa putoavalle kappaleelle"), T("kiihtyvyyden, joka on")], "boxes": [
             {"k": "concept", "n": "gravitaatiokentän voimakkuus", "f": r"g = \gamma\frac{M}{r^2}",
              "c": [T("Maan pinnalla putoamiskiihtyvyys")], "pic": p_kentta}]},

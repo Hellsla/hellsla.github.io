@@ -146,6 +146,6 @@ MAINS = [
              "c": [T("lepokitkan suurin arvo")], "pic": p_lahtokitka}]},
         {"label": [T("on, kun pinnat liukuvat"), T("toistensa suhteen,")], "boxes": [
             {"k": "concept", "n": "liukukitka", "f": r"F_\mu = \mu N",
-             "c": [T("osoittaa liukumissuuntaa vastaan")], "pic": p_liukukitka}]},
+             "c": [T("osoittaa liukumissuuntaa vastaan"), r"\mu\text{ ja }\mu_0\text{: taulukko Kitkakertoimia}"], "pic": p_liukukitka}]},
     ]},
 ]

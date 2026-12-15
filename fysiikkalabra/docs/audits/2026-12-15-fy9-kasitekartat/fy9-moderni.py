@@ -189,7 +189,7 @@ MAINS = [
              "c": [T("samalla taajuudella suurempi intensiteetti:"), T("enemmän fotoneja pinta-alaa ja aikaa kohti")]}]},
         {"label": [T("irrottaa metallista elektronin,"), r"\text{kun }hf \geq W\text{, ja tapahtuu}"], "boxes": [
             {"k": "concept", "n": "valosähköinen ilmiö", "f": r"hf = W + E_\text{k,max}", "pic": p_valosahko, "frame": VS,
-             "c": [r"W\text{ = irrotustyö, metallin ominaisuus}", T("yksi fotoni antaa energiansa yhdelle elektronille")]}]},
+             "c": [r"W\text{ = irrotustyö: taulukko Irrotustöitä}", T("yksi fotoni antaa energiansa yhdelle elektronille")]}]},
         {"label": [T("syntyy tai häviää, kun atomin"), T("energiatila muuttuu ja tapahtuu")], "boxes": [      # one branch: the pair stands side by side (teacher 2026-12-15, second check)
             {"k": "concept", "n": "emissio", "f": r"hf = E_\text{y} - E_\text{a}", "pic": p_emissio,
              "c": [T("atomi siirtyy ylemmältä tilalta alemmalle"), T("fotoni syntyy; spektrissä kirkas viiva")]},
@@ -205,8 +205,8 @@ MAINS = [
             {"k": "concept", "n": "aktiivisuus", "f": r"A = \lambda N", "arrow": True, "pic": p_aktiivisuus,
              "c": [r"\text{hajoamisia aikayksikössä; }1\,\text{Bq} = 1/\text{s}", r"\text{renkaat: ajassa }\Delta t\text{ hajonneet ytimet}"]}]},
         {"label": [T("on erillisiä osiaan kevyempi;"), T("sidoksen lujuuden kertoo")], "boxes": [
-            {"k": "concept", "n": "ytimen massavaje", "f": [r"\Delta m = Z\,m_\text{H} + N\,m_\text{n} - m_\text{atomi}", r"E_\text{B} = \Delta m\,c^2"], "pic": p_massavaje, "frame": MB,
-             "c": [r"m_\text{H}\text{: vetyatomin massa (elektronit kumoutuvat)}", r"E_\text{B}\text{: sidosenergia, tarvitaan ytimen purkamiseen}"]}]},
+            {"k": "concept", "n": "ytimen massavaje", "f": [r"\Delta m = Z\,m_\text{H} + N\,m_\text{n} - m_\text{atomi}", r"E_\text{b} = \Delta m\,c^2"], "pic": p_massavaje, "frame": MB,
+             "c": [r"m_\text{H}\text{: vetyatomin massa (elektronit kumoutuvat)}", r"E_\text{b}\text{: sidosenergia, tarvitaan ytimen purkamiseen}"]}]},
         {"label": [T("muuttuu reaktiossa: nukleoniluku ja varaus"), T("säilyvät; vapautuvan energian kertoo")], "boxes": [
             {"k": "concept", "n": "ydinreaktion massaero", "f": [r"\Delta m = m_\text{lähtöaineet} - m_\text{tuotteet}", r"E = \Delta m c^2"], "pic": p_massaero, "frame": MB,
              "c": [T("kun energiaa vapautuu, tuotteiden lepomassa"), T("on yhteensä pienempi kuin lähtöhiukkasten")]}]},
@@ -216,7 +216,7 @@ MAINS = [
             {"k": "concept", "n": "absorboitunut annos", "f": r"D = \frac{E}{m}", "pic": p_annos,
              "c": [r"\text{yksikkö gray: }1\,\text{Gy} = 1\,\text{J/kg}", r"E\text{ = kudokseen absorboitunut energia}"]},
             {"k": "concept", "n": "ekvivalenttiannos", "f": r"H = w_\text{R} D", "arrow": True, "pic": p_ekviv, "frame": EK,
-             "c": [r"\text{yksikkö sievert (Sv); }w_\text{R}\text{ = painotuskerroin}", r"\text{sama }D\text{, eri säteilylaji: eri }H"]}]},
+             "c": [r"w_\text{R}\text{ = painotuskerroin taulukosta}", r"\text{yksikkö Sv; sama }D\text{, eri säteilylaji: eri }H"]}]},
         {"label": [T("vaimenee väliaineessa"), T("eksponentiaalisesti; sen kertoo")], "boxes": [
             {"k": "law", "n": "heikennyslaki", "f": r"I = I_0 e^{-\mu x}", "pic": p_heikennys,
              "c": [T("nuolen leveys esittää intensiteettiä"), T("pätee fotonisäteilylle (gamma, röntgen)")]}]},
@@ -228,5 +228,6 @@ MAINS = [
 
 POIKKEAMAT = {
     r"\frac{\dot{H}_2}{\dot{H}_1} = \frac{r_1^2}{r_2^2}": "jaksossa johdon osana: annosnopeuksien suhteen ketjun ensimmäinen ja viimeinen jäsen",
+    r"E_\text{b} = \Delta m\,c^2": "MAFY: ytimen sidosenergia E_b = Δmc²; luvussa Massavaje ja ytimen sidosenergia (fy8-10) tunnus on E_B",
     r"\Delta m = Z\,m_\text{H} + N\,m_\text{n} - m_\text{atomi}": "ei jakson tekstissä; opettaja 2026-12-15: määrittele massavaje ja sen etumerkki. Muoto on luvun Massavaje ja ytimen sidosenergia (fy8-10) ja sanaston",
 }

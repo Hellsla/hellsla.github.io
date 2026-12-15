@@ -90,7 +90,7 @@ def heating_resistor(f):
 
 def uq_area(f, shape):
     """The (Q, U) graph whose area is the energy W. shape "rect": the voltage stays the same while the charge Q passes,
-    W = UQ (a battery, 11.11). shape "tri": the voltage of a capacitor grows with its charge, W = QU / 2 (12.07).
+    W = QU (a battery, 11.11). shape "tri": the voltage of a capacitor grows with its charge, W = QU / 2 (12.07).
     The same axes and the same scale in both, so that the two are read as a pair."""
     x0, y0, xq, yu = 12, 50, 66, 22                    # the origin, and the point (Q, U) the graph ends at
     pts = [(x0, y0), (x0, yu), (xq, yu), (xq, y0)] if shape == "rect" else [(x0, y0), (xq, yu), (xq, y0)]

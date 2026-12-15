@@ -10,6 +10,7 @@ POIKKEAMAT = {
     r"I_1 = I_2 + I_3": "opettaja 2026-12-15: Kirchhoffin 1. laki kuvan haarautumispisteelle; jaksossa vain yleinen muoto",
     r"E - U_1 - U_2 = 0": "opettaja 2026-12-15: Kirchhoffin 2. laki kuvan silmukalle (ideaalinen lähde, kierto myötäpäivään); jaksossa E - R_s I - RI = 0",
     r"P = UI = RI^2 = \frac{U^2}{R}": "opettaja 2026-12-15: vastuksen tehon kolme muotoa yhtenä ketjuna; jakso johtaa muodot RI^2 ja U^2/R erikseen",
+    r"W = QU": "MAFY: sähkökentän tekemä työ W = QU; jaksossa samat tekijät järjestyksessä W = UQ",
     r"W = P\Delta t": "jaksossa muodossa P = W/Δt; ratkaistu energian suhteen, jotta käyttöehto voidaan sanoa",
 }
 
@@ -107,7 +108,7 @@ MAINS = [
              "c": [r"\Delta Q\text{ kulkee poikkipinnan (katkoviiva)}", r"\text{läpi ajassa }\Delta t\text{; nuoli }I\text{: sovittu virran suunta}"], "pic": p_virta}]},
         {"label": [T("on samalla jännitteellä sitä"), T("pienempi, mitä suurempi on")], "boxes": [
             {"k": "concept", "n": "johtimen resistanssi", "f": r"R = \rho\,\frac{\ell}{A}",
-             "c": [r"\text{tasapaksu johdin; }\rho\text{ riippuu aineesta}"], "pic": p_resistanssi}]},
+             "c": [r"\text{tasapaksu johdin; }\rho\text{ riippuu aineesta}", r"\rho\text{: taulukko Resistiivisyyksiä}"], "pic": p_resistanssi}]},
         {"label": [T("on vastuksessa sitä suurempi,"), T("mitä suurempi on")], "boxes": [
             {"k": "concept", "n": "jännite vastuksen yli", "f": r"U = RI",
              "c": [r"\text{ohminen vastus: }R\text{ vakio vakiolämpötilassa}", T("virran suuntaan potentiaali laskee")], "pic": p_jannite}]},
@@ -135,8 +136,8 @@ MAINS = [
             {"k": "concept", "n": "vastuksen teho", "f": r"P = UI = RI^2 = \frac{U^2}{R}", "arrow": True,
              "c": [T("vastukselle, jolle Ohmin laki pätee"), r"U = \text{jännite juuri tämän vastuksen yli}"], "pic": p_vastus}]},
         {"label": [T("kertoo, kuinka nopeasti"), T("muuksi energiaksi muuttuu")], "boxes": [
-            {"k": "concept", "n": "sähköenergia", "f": [r"W = P\Delta t", r"W = UQ"],
-             "c": [r"P\Delta t\text{: }P\text{ vakio; }UQ\text{: }U\text{ vakio}", r"\text{ala }(Q, U)\text{-kuvaajassa: suorakulmio}"],
+            {"k": "concept", "n": "sähköenergia", "f": [r"W = P\Delta t", r"W = QU"],
+             "c": [r"P\Delta t\text{: }P\text{ vakio; }QU\text{: }U\text{ vakio}", r"\text{ala }(Q, U)\text{-kuvaajassa: suorakulmio}"],
              "see": "fy9-sahkokentta", "pic": p_energia}]},
     ]},
 ]

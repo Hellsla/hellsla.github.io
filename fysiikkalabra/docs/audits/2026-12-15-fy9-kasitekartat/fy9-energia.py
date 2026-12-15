@@ -151,7 +151,7 @@ MAINS = [
              "c": [r"\alpha\text{ on voiman ja siirtymän välinen kulma;}", r"\text{kuvassa }\alpha = 0\text{, joten }W = Fs"], "see": "fy9-sailymislait", "pic": p_tyo}]},
         {"label": [T("saadaan polttoaineesta:"), T("sen määrä on")], "boxes": [
             {"k": "concept", "n": "palamisessa vapautuva lämpö", "f": r"Q = Hm",
-             "c": [T("kun polttoaine palaa täydellisesti;"), r"H\text{ on lämpöarvo (MJ/kg)}"], "pic": p_poltto}]},
+             "c": [T("kun polttoaine palaa täydellisesti;"), r"H\text{: taulukko Polttoaineiden lämpöarvoja}"], "pic": p_poltto}]},
     ]},
     {"title": ["TEHO"], "branches": [      # no general formula under the title: P = dE/dt is the mean power, and it stands in its own box with the index ka (teacher 2026-12-15, second check)
         {"label": [T("laskettuna koko aikavälin"), T("energiasta on")], "boxes": [

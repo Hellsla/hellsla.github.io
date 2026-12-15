@@ -9,7 +9,7 @@ repossa; asettelu ja kuvat ovat omat.
 Tila 2026-12-15: opettajan korjauskierros (fysiikka, pedagogiikka, visuaalinen toteutus), pienkuvien korjauslista ja
 toinen tarkistus (viimeistely ja taitto) on tehty kaikkiin 14 karttaan. Viimeisin kierros: [Toinen tarkistus](#toinen-tarkistus-2026-12-15).
 Kuva kuvalta: [kuvamuutokset.md](kuvamuutokset.md). Kaavat, jotka on kirjoitettu toisin kuin jakson tekstissä:
-[poikkeamat.md](poikkeamat.md). Karttoja ei ole julkaistu sivustolle.
+[poikkeamat.md](poikkeamat.md). Vertailu MAFY-taulukoihin: [mafy-vertailu.md](mafy-vertailu.md). Karttoja ei ole julkaistu sivustolle.
 
 ## Kartat
 
@@ -116,7 +116,7 @@ korjauksia. Jaksojen tekstejä, tehtäväpankkia ja jaettuja skriptejä ei ole m
   | Kuvan pienin nimiö (pt) | 9,4 | 7,3 | 10,4 | 8,8 | 8,1 | 9,3 | 8,6 | 8,3 | 9,5 | 7,9 | 10,1 | 8,9 | 7,8 | 7,9 |
 
   Alle 8 pt on vain kuvien sisäisiä tunnuksia sivuilla 2, 10, 13 ja 14 (pienin 7,3 pt sivulla 2: esimerkiksi
-  $9{,}81\ \text{m/s}^2$ ja $g \pm \Delta g$) sekä ala- ja yläindeksejä. Sivun alle jää tyhjää vain sivulla 9 (1,8 cm).
+  $9{,}81\ \text{m/s}^2$ ja $g \pm \Delta g$) sekä ala- ja yläindeksejä. Sivun alle jää tyhjää vain sivulla 9 (1,5 cm).
 - *Puhelin.* Pystyasettelu on ennallaan; kuvateksti ja ehto ovat kuvansa kanssa samassa laatikossa. Kaikki 14 karttaa
   läpäisevät tarkistuksen 360 ja 390 pikselin leveydellä; kartat 07, 10, 13 ja 14 on lisäksi katsottu kokonaan
   360 pikselin kuvasta.
@@ -144,6 +144,22 @@ korjauksia. Jaksojen tekstejä, tehtäväpankkia ja jaettuja skriptejä ei ole m
   $T = \theta + 273{,}15$, $G_y = mg\cos\alpha$, Malusin laki, ”toisto vaimentaa”); lista: [poikkeamat.md](poikkeamat.md).
 - Tällä kierroksella ei tehty riippumatonta tarkastusta; muutokset on tarkistettu koneellisesti ja katsomalla
   (ks. Tarkistukset).
+
+## Vertailu MAFY-taulukoihin 2026-12-15
+
+Opettajan pyyntö: kaavat samassa muodossa kuin MAFY-taulukoissa ja puuttuvat olennaiset tiedot (esimerkiksi mistä
+taulukosta arvo löytyy). Jokainen karttojen kaava on verrattu sivuston mafytaulukot.fi seitsemään fysiikan kaavasivuun;
+tulos on tiedostossa [mafy-vertailu.md](mafy-vertailu.md).
+
+- **Korjattu MAFY-muotoon:** 13 magneettivuo $\Phi = AB_\perp = BA\cos\theta$, 14 sidosenergia $E_\text{b}$, 11
+  sähköenergia $W = QU$, 09 massakeskipisteiden välinen etäisyys.
+- **Lisätty taulukkovihje yhdeksään kuvatekstiin:** lämpöarvo (03), ominaislämpökapasiteetti ja olomuodon muutokset
+  (04), kitkakertoimet (07), gravitaatiovakio (09), resistiivisyys (11), läpilyöntikestävyys (12), irrotustyö ja
+  painotuskerroin (14).
+- **Jätetty ennalleen ja listattu opettajalle:** opettajan aiemmin pyytämät muodot, jotka poikkeavat MAFY:sta
+  ($W = Fs\cos\alpha$, itseisarvot, $W_\text{k}$, keskiteho), laatikoiden lyhennetyt nimet ja MAFY:n kaavat, joita
+  kartoissa ei ole.
+- PDF:n kuvateksti on yhä vähintään 8,0 pt jokaisella sivulla; sivun 9 alla on tyhjää 1,5 cm (oli 1,8 cm).
 
 ## Korjauskierros 2026-12-15
 
@@ -210,7 +226,7 @@ jäävän tilan haarojen väleihin (nykyiset koot: Toinen tarkistus). Puhelinase
   määritelmäyhtälöt, joita MAFY kutsuu yhtälöiksi, ovat hiekkaa.
   Jännitehäviö $U = RI$ on yhä hiekkaa. Kartoissa 1, 2 ja 6 ei ole yhtään vihreää laatikkoa.
 - **Kaavat, jotka poikkeavat jakson tekstistä**, ovat nimettyinä syineen tiedostossa [poikkeamat.md](poikkeamat.md)
-  (52 kaavaa). Suurin osa on opettajan korjauslistan vaatimia muotoja ($W = Fs\cos\alpha$,
+  (54 kaavaa). Suurin osa on opettajan korjauslistan vaatimia muotoja ($W = Fs\cos\alpha$,
   $\Sigma F_\text{n} = mv^2/r$, $\eta = W_\text{k}/Q_1$, $p_\text{kok}$, itseisarvot, $\Phi = BA\cos\theta$) ja kartan 2
   heiluriesimerkin kaavat. Jaksojen tekstejä ei ole muutettu.
 - **Jakson teksti sanoo toisin kuin kartta** kahdessa kohdassa: `fy9-kokeellisuus` sanoo yhä, että $b \ne 0$ on
@@ -260,6 +276,7 @@ jäävän tilan haarojen väleihin (nykyiset koot: Toinen tarkistus). Puhelinase
 - `kuvamuutokset.md`: pienkuvien muutokset opettajan tunnuksin, yhteiset piirrokset, toisen tarkistuksen muutokset ja
   ennen–jälkeen-kuvat.
 - `poikkeamat.md`: kaavat, jotka on kirjoitettu toisin kuin jakson tekstissä, syineen.
+- `mafy-vertailu.md`: karttojen kaavat verrattuna MAFY-taulukoihin, lisätyt taulukkovihjeet ja MAFY:n kaavat, joita kartoissa ei ole.
 
 ## Opettajalta tarvitaan
 

@@ -87,6 +87,7 @@ Koneellisesti koottu (`python3 tarkista.py --md`) karttojen tiedostoista (`POIKK
 | $E - U_1 - U_2 = 0$ | opettaja 2026-12-15: Kirchhoffin 2. laki kuvan silmukalle (ideaalinen lähde, kierto myötäpäivään); jaksossa E - R_s I - RI = 0 |
 | $P = UI = RI^2 = \frac{U^2}{R}$ | opettaja 2026-12-15: vastuksen tehon kolme muotoa yhtenä ketjuna; jakso johtaa muodot RI^2 ja U^2/R erikseen |
 | $W = P\Delta t$ | jaksossa muodossa P = W/Δt; ratkaistu energian suhteen, jotta käyttöehto voidaan sanoa |
+| $W = QU$ | MAFY: sähkökentän tekemä työ W = QU; jaksossa samat tekijät järjestyksessä W = UQ |
 
 ## 12 Sähkökenttä ja kondensaattori (`fy9-sahkokentta`)
 
@@ -103,7 +104,7 @@ Koneellisesti koottu (`python3 tarkista.py --md`) karttojen tiedostoista (`POIKK
 |---|---|
 | $F_\text{M} = \vert Q\vert vB_\perp$ | opettaja 2026-12-15: voiman suuruudessa varauksen itseisarvo; jaksossa ja MAFY:ssa F_M = QvB_⊥ |
 | $r = \frac{mv}{\vert Q\vert B}$ | opettaja 2026-12-15: säteessä varauksen itseisarvo; jaksossa r = mv/(QB) |
-| $\Phi = BA\cos\theta$ | opettaja 2026-12-15: vuo yleisessä muodossa, kulma pinnan normaalista; jaksossa vain erikoistapaus Φ = BA (kenttä kohtisuorassa pintaa vastaan) |
+| $\Phi = AB_\perp = BA\cos\theta$ | MAFY: magneettivuo Φ = AB⊥ (pintaan nähden kohtisuora magneettivuon tiheys); opettaja 2026-12-15: kulma pinnan normaalista, B⊥ = B cos θ. Jaksossa vain erikoistapaus Φ = BA. |
 | $P_\text{h} = RI^2$ | jaksossa P = RI² tasavirran jaksossa ja täällä ketjun osana; rivi näyttää, mistä häviöteho tulee (yhteys tasavirtakarttaan) |
 | $P_\text{h} = \frac{RP^2}{U^2}$ | jaksossa ketjuna P_h = R(P/U)² = RP²/U²; tässä ketjun viimeinen muoto |
 
@@ -112,4 +113,5 @@ Koneellisesti koottu (`python3 tarkista.py --md`) karttojen tiedostoista (`POIKK
 | Kartassa | Miksi eri kuin jakson tekstissä |
 |---|---|
 | $\Delta m = Z\,m_\text{H} + N\,m_\text{n} - m_\text{atomi}$ | ei jakson tekstissä; opettaja 2026-12-15: määrittele massavaje ja sen etumerkki. Muoto on luvun Massavaje ja ytimen sidosenergia (fy8-10) ja sanaston |
+| $E_\text{b} = \Delta m\,c^2$ | MAFY: ytimen sidosenergia E_b = Δmc²; luvussa Massavaje ja ytimen sidosenergia (fy8-10) tunnus on E_B |
 | $\frac{\dot{H}_2}{\dot{H}_1} = \frac{r_1^2}{r_2^2}$ | jaksossa johdon osana: annosnopeuksien suhteen ketjun ensimmäinen ja viimeinen jäsen |
