@@ -71,7 +71,7 @@ Esimerkki (mallijakso, jonka kuvat opettaja on jo kommentoinut kerran):
 
 ## Viimeinen läpikäynti (opettaja 2026-12-15: ”käy vielä kerran läpi onko kuvat parhaat mahdolliset ja onko kaikki tekstit yms. parhaat”)
 
-- **Nimet.** 22 laatikon nimi oli oma lyhenne (”resistanssi”, ”sarjaan”, ”jousi ja punnus”); ne ovat nyt MAFY-nimet.
+- **Nimet.** 22 laatikon nimi oli oma lyhenne (”resistanssi”, ”sarjaan kytketyt”, ”jousen jaksonaika”, ”voima hiukkaseen”); ne ovat nyt MAFY-nimet.
 - **Kytkentälauseet.** Dopplerin ilmiö mainitaan nimeltä, magneettivuo ”indusoi käämiin jännitteen, kun se muuttuu”
   ja valo ”taittuu, kun se siirtyy aineesta toiseen”.
 - **Voimanuolten pituudet.** Tasapainossa nuolet ovat yhtä pitkät: laskuvarjohyppääjän $\overline{F}_\text{v}$ ja
