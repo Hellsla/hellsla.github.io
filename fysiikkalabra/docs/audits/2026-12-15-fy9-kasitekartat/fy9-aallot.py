@@ -110,7 +110,7 @@ def _ambulanssi(f, x, d):            # an ambulance on the road, heading d
 MAINS = [
     {"title": ["VÄRÄHTELY"], "f": r"f = \frac{1}{T}", "branches": [
         {"label": [T("jousen voima vie kohti"), T("tasapainoa, jolloin")], "boxes": [
-            {"k": "law", "n": "harmoninen voima", "f": r"\overline{F} = -k\overline{x}", "pic": p_jousivoima},
+            {"k": "concept", "n": "harmoninen voima", "f": r"\overline{F} = -k\overline{x}", "pic": p_jousivoima},
             {"k": "concept", "n": "jousen jaksonaika", "f": r"T = 2\pi\sqrt{\frac{m}{k}}", "arrow": True, "pic": p_jakso_jousi}]},
         {"label": [T("heilurilla, kun"), T("kulma on pieni")], "boxes": [
             {"k": "concept", "n": "heilurin jaksonaika", "f": r"T = 2\pi\sqrt{\frac{l}{g}}", "pic": p_heiluri}]},
@@ -119,8 +119,8 @@ MAINS = [
         {"label": [r"\text{etenee nopeudella }v\text{,}", T("jonka väliaine määrää")], "boxes": [
             {"k": "law", "n": "aaltoliikkeen perusyhtälö", "f": r"v = f\lambda", "pic": p_aalto}]},
         {"label": [T("kahden lähteen aaltojen"), T("matkaero ratkaisee")], "boxes": [
-            {"k": "law", "n": "vahvistuminen", "f": r"\Delta s = n\lambda", "pic": p_vahvistaa},
-            {"k": "law", "n": "heikkeneminen", "f": r"\Delta s = \left(n + \tfrac12\right)\lambda", "pic": p_heikentaa}]},
+            {"k": "concept", "n": "vahvistuminen", "f": r"\Delta s = n\lambda", "pic": p_vahvistaa},
+            {"k": "concept", "n": "heikkeneminen", "f": r"\Delta s = \left(n + \tfrac12\right)\lambda", "pic": p_heikentaa}]},
         {"label": [T("seisova aalto syntyy"), T("ominaistaajuuksilla")], "boxes": [
             {"k": "concept", "n": "kieli, avoin putki", "f": r"f_n = n \cdot \tfrac{v}{2L}", "pic": p_kieli},
             {"k": "concept", "n": "suljettu putki", "f": r"f_n = n \cdot \tfrac{v}{4L}", "pic": p_putki}]},
@@ -129,8 +129,8 @@ MAINS = [
         {"label": [T("kahdesta lähes samasta"), T("taajuudesta syntyy")], "boxes": [
             {"k": "concept", "n": "huojunta", "f": r"f_\text{H} = |f_1 - f_2|", "pic": p_huojunta}]},
         {"label": [T("kuultu taajuus muuttuu,"), T("kun lähde liikkuu")], "boxes": [
-            {"k": "law", "n": "lähde lähestyy", "f": r"f = f_0\,\frac{v}{v - v_\text{L}}", "pic": p_kohti},
-            {"k": "law", "n": "lähde loittonee", "f": r"f = f_0\,\frac{v}{v + v_\text{L}}", "pic": p_pois}]},
+            {"k": "concept", "n": "lähde lähestyy", "f": r"f = f_0\,\frac{v}{v - v_\text{L}}", "pic": p_kohti},
+            {"k": "concept", "n": "lähde loittonee", "f": r"f = f_0\,\frac{v}{v + v_\text{L}}", "pic": p_pois}]},
         {"label": [T("voimakkuutta kuvaa")], "boxes": [
             {"k": "concept", "n": "intensiteetti", "f": r"I = \frac{P}{A}", "pic": p_intensiteetti},
             {"k": "concept", "n": "intensiteettitaso", "f": r"L = 10\lg\left(\frac{I}{I_0}\right)\,\text{dB}", "arrow": True, "pic": p_taso}]},

@@ -98,6 +98,6 @@ MAINS = [
         {"label": [T("lämpövoimakoneessa työn"), T("osuus otetusta lämmöstä on")], "boxes": [
             {"k": "concept", "n": "lämpövoimakoneen hyötysuhde", "f": r"\eta = \frac{W}{Q_1}", "pic": p_kone}]},
         {"label": [T("koneen kierroksessa"), r"\Delta U = 0\text{, joten}"], "boxes": [
-            {"k": "law", "n": "koneen tekemä työ", "f": r"W_\text{k} = Q_1 - Q_2", "pic": p_kierros}]},
+            {"k": "concept", "n": "koneen tekemä työ", "f": r"W_\text{k} = Q_1 - Q_2", "pic": p_kierros}]},
     ]},
 ]

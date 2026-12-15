@@ -121,19 +121,19 @@ MAINS = [
             {"k": "concept", "n": "johtimen kenttä", "f": r"B = \frac{\mu_0}{2\pi r}\,I", "pic": p_johtimen_b},
             {"k": "concept", "n": "käämin kenttä", "f": r"B = N\,\frac{\mu_0}{\ell}\,I", "pic": p_kaamin_b}]},
         {"label": [T("kohdistaa voiman, kun"), T("liike ei ole kentän"), T("suuntainen")], "boxes": [
-            {"k": "law", "n": "voima hiukkaseen", "f": r"F_\text{M} = QvB_\perp", "pic": p_voima_hiukkaseen},
-            {"k": "law", "n": "voima johtimeen", "f": r"F_\text{M} = I\ell B_\perp", "pic": p_voima_johtimeen}]},
+            {"k": "concept", "n": "voima hiukkaseen", "f": r"F_\text{M} = QvB_\perp", "pic": p_voima_hiukkaseen},
+            {"k": "concept", "n": "voima johtimeen", "f": r"F_\text{M} = I\ell B_\perp", "pic": p_voima_johtimeen}]},
         {"label": [T("nopeus kohtisuorassa"), T("kenttää vastaan:"), T("hiukkanen kiertää ympyrää")], "boxes": [
             {"k": "concept", "n": "ympyräradan säde", "f": r"r = \frac{mv}{QB}", "pic": p_ympyrarata}]},
     ]},
     {"title": ["MAGNEETTIVUO"], "f": r"\Phi = BA", "branches": [
         {"label": [T("indusoi jännitteen,"), T("kun vuo muuttuu")], "boxes": [
-            {"k": "law", "n": "induktiojännite", "f": r"e = -N\frac{\Delta\Phi}{\Delta t}", "pic": p_induktio}]},
+            {"k": "concept", "n": "induktiojännite", "f": r"e = -N\frac{\Delta\Phi}{\Delta t}", "pic": p_induktio}]},
         {"label": [T("generaattorissa"), T("pyörivä käämi")], "boxes": [
             {"k": "concept", "n": "huippuarvo", "f": r"u_0 = NAB\cdot 2\pi f", "pic": p_generaattori},
             {"k": "concept", "n": "tehollinen arvo", "f": r"U_\text{eff} = \frac{u_0}{\sqrt{2}}", "arrow": True, "pic": p_tehollinen}]},
         {"label": [T("sähkön siirrossa")], "boxes": [
-            {"k": "law", "n": "muuntaja", "f": r"\frac{N_1}{N_2} = \frac{U_1}{U_2}", "pic": p_muuntaja},
+            {"k": "concept", "n": "muuntaja", "f": r"\frac{N_1}{N_2} = \frac{U_1}{U_2}", "pic": p_muuntaja},
             {"k": "concept", "n": "häviöteho", "f": r"P_\text{h} = \frac{RP^2}{U^2}", "arrow": True, "pic": p_johtohavio}]},
     ]},
     {"title": ["VALO"], "f": r"c = f\lambda", "branches": [
@@ -142,6 +142,6 @@ MAINS = [
             {"k": "concept", "n": "rajakulma", "f": r"\sin\alpha_\text{r} = \frac{n_2}{n_1}", "arrow": True, "pic": p_kokonaisheijastus}]},
         {"label": [T("käyttäytyy aaltona")], "boxes": [
             {"k": "law", "n": "hilayhtälö", "f": r"d\sin\alpha = n\lambda", "pic": p_hila},
-            {"k": "law", "n": "Malusin laki", "f": r"I = I_0\cos^2\theta", "pic": p_polarisaatio}]},
+            {"k": "concept", "n": "Malusin laki", "f": r"I = I_0\cos^2\theta", "pic": p_polarisaatio}]},
     ]},
 ]

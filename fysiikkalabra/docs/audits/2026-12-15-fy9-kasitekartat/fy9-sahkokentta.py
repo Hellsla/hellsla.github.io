@@ -55,7 +55,7 @@ MAINS = [
         {"label": [T("syntyy varauksesta")], "boxes": [
             {"k": "concept", "n": "varaus", "f": r"Q = ne", "pic": p_varaus}]},
         {"label": [T("kohdistaa varauksiin"), T("voiman")], "boxes": [
-            {"k": "law", "n": "Coulombin voiman suuruus", "f": r"F_E = k\,\frac{Q_1 Q_2}{r^2}", "pic": p_coulomb}]},
+            {"k": "concept", "n": "Coulombin voiman suuruus", "f": r"F_E = k\,\frac{Q_1 Q_2}{r^2}", "pic": p_coulomb}]},
         {"label": [T("levyjen välillä tasainen:"), T("antaa jännitteen")], "boxes": [
             {"k": "concept", "n": "jännite", "f": r"U = Ed", "pic": p_homogeeninen}]},
         {"label": [T("tekee työtä, kun"), T("varaus siirtyy")], "boxes": [

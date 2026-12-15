@@ -57,14 +57,14 @@ MAINS = [
     {"title": ["LIIKKEEN", "YHTÄLÖT"], "branches": [
         {"label": [T("kun nopeus on vakio")], "boxes": [
             {"k": "concept", "n": "keskinopeus", "f": r"\overline{v}_\text{k} = \frac{\Delta\overline{x}}{\Delta t}", "pic": p_keskinopeus},
-            {"k": "law", "n": "tasainen liike", "f": r"x = x_0 + v\,t", "arrow": True, "pic": p_tasainen}]},
+            {"k": "concept", "n": "tasainen liike", "f": r"x = x_0 + v\,t", "arrow": True, "pic": p_tasainen}]},
         {"label": [T("kun kiihtyvyys on vakio")], "boxes": [
             {"k": "concept", "n": "keskikiihtyvyys", "f": r"\overline{a}_\text{k} = \frac{\Delta\overline{v}}{\Delta t}", "pic": p_kiihtyvyys},
-            {"k": "law", "n": "nopeus", "f": r"v = v_0 + a\,t", "arrow": True, "pic": p_nopeus_t}]},
+            {"k": "concept", "n": "nopeus", "f": r"v = v_0 + a\,t", "arrow": True, "pic": p_nopeus_t}]},
         {"label": [T("kun kiihtyvyys on vakio"), T("ja kysytään paikkaa")], "boxes": [
-            {"k": "law", "n": "paikka", "f": r"x = x_0 + v_0\,t + \tfrac{1}{2}\,a\,t^2", "pic": p_paikka}]},
+            {"k": "concept", "n": "paikka", "f": r"x = x_0 + v_0\,t + \tfrac{1}{2}\,a\,t^2", "pic": p_paikka}]},
         {"label": [T("kaksi kappaletta"), T("kohtaavat, kun")], "boxes": [
-            {"k": "law", "n": "kohtaaminen", "f": r"x_\text{A}(t) = x_\text{B}(t)", "pic": p_kohtaaminen}]},
+            {"k": "concept", "n": "kohtaaminen", "f": r"x_\text{A}(t) = x_\text{B}(t)", "pic": p_kohtaaminen}]},
     ]},
     {"title": ["KUVAAJA"], "branches": [
         {"label": [r"(t,x)\text{-kuvaajan}", T("tangentin kulmakerroin on")], "boxes": [

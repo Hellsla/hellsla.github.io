@@ -79,7 +79,7 @@ MAINS = [
             {"k": "concept", "n": "sähkövirta", "f": r"I = \frac{\Delta Q}{\Delta t}", "pic": p_virta}]},
         {"label": [T("riippuu johtimen mitoista"), T("ja aineesta")], "boxes": [
             {"k": "concept", "n": "resistanssi", "f": r"R = \rho\,\frac{\ell}{A}", "pic": p_resistanssi},
-            {"k": "law", "n": "jännitehäviö", "f": r"U = RI", "arrow": True, "pic": p_jannitehavio}]},
+            {"k": "concept", "n": "jännitehäviö", "f": r"U = RI", "arrow": True, "pic": p_jannitehavio}]},
         {"label": [T("on lähdejännitettä"), T("pienempi, kun lähteestä"), T("kulkee virta")], "boxes": [
             {"k": "concept", "n": "napajännite", "f": r"U = E - R_\text{s}I", "pic": p_napa}]},
     ]},

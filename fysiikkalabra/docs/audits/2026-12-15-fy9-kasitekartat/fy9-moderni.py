@@ -64,9 +64,9 @@ def p_pistemainen(f):                # a point source radiates in all directions
 MAINS = [
     {"title": ["FOTONIN", "ENERGIA"], "f": r"E = hf = \frac{hc}{\lambda}", "branches": [
         {"label": [T("irrottaa metallista"), r"\text{elektronin, kun }hf \geq W"], "boxes": [
-            {"k": "law", "n": "valosähköinen ilmiö", "f": r"hf = W + E_\text{k,max}", "pic": p_valosahko}]},
+            {"k": "concept", "n": "valosähköinen ilmiö", "f": r"hf = W + E_\text{k,max}", "pic": p_valosahko}]},
         {"label": [T("siirtää atomin"), T("energiatilalta toiselle")], "boxes": [
-            {"k": "law", "n": "kvanttihyppy", "f": r"hf = E_\text{y} - E_\text{a}", "pic": p_kvanttihyppy}]},
+            {"k": "concept", "n": "kvanttihyppy", "f": r"hf = E_\text{y} - E_\text{a}", "pic": p_kvanttihyppy}]},
     ]},
     {"title": ["YTIMEN", "HAJOAMINEN"], "f": r"N = N_0 e^{-\lambda t}", "branches": [
         {"label": [T("aktiivisuus riippuu"), T("ytimien määrästä")], "boxes": [
@@ -74,7 +74,7 @@ MAINS = [
         {"label": [T("nopeus riippuu"), T("puoliintumisajasta")], "boxes": [
             {"k": "concept", "n": "hajoamisvakio", "f": r"\lambda = \frac{\ln 2}{T_{1/2}}", "pic": p_hajoamisvakio}]},
         {"label": [T("massaero vapauttaa"), T("energiaa")], "boxes": [
-            {"k": "law", "n": "vapautuva energia", "f": r"E = \Delta m c^2", "pic": p_massaero}]},
+            {"k": "concept", "n": "vapautuva energia", "f": r"E = \Delta m c^2", "pic": p_massaero}]},
     ]},
     {"title": ["SÄTEILY"], "f": r"D = \frac{E}{m}", "branches": [
         {"label": [T("annos painotetaan"), T("säteilylajin mukaan")], "boxes": [
@@ -82,6 +82,6 @@ MAINS = [
         {"label": [T("heikkenee aineessa,"), r"\text{jonka paksuus on }x"], "boxes": [
             {"k": "law", "n": "heikennyslaki", "f": r"I = I_0 e^{-\mu x}", "pic": p_heikeneminen}]},
         {"label": [T("annosnopeus muuttuu,"), T("kun etäisyys muuttuu")], "boxes": [
-            {"k": "law", "n": "pistemäinen lähde", "f": r"\frac{\dot{H}_2}{\dot{H}_1} = \frac{r_1^2}{r_2^2}", "pic": p_pistemainen}]},
+            {"k": "concept", "n": "pistemäinen lähde", "f": r"\frac{\dot{H}_2}{\dot{H}_1} = \frac{r_1^2}{r_2^2}", "pic": p_pistemainen}]},
     ]},
 ]
