@@ -6,13 +6,13 @@ def p_liike(f):                      # a cart rolling: mass and velocity
     floor(f, 46); cart(f, 16, 46.5, 30, 16)
     t(f, 31, 33, "m"); vel(f, 52, 34, 80, 34); t(f, 66, 22, r"\overline{v}", VELOCITY)
 def p_korkeus(f):                    # a crate on a ledge at height h
-    floor(f, 52); f.rect(10, 28, 40, 24, GREY, INK, 2); crate(f, 18, 27, 24, 17); t(f, 30, 18, "m")
+    floor(f, 52); f.rect(10, 28, 40, 24, GREY, INK, 1.6); crate(f, 18, 27, 24, 17); t(f, 30, 18, "m")
     f.line(50, 28, 70, 28, MUTED, 1.2, "3 3"); dim_v(f, 66, 28, 52, "h")
 def p_tyo(f):                        # a force pulls a crate the distance s
     floor(f, 31); crate(f, 12, 30, 24, 17); force(f, 36, 21, 64, 21); t(f, 74, 20, r"\overline{F}", FORCE)
     dim_h(f, 24, 64, 41, "s")
 def p_periaate_e(f):                 # a crate slides down a rough slope: friction, along the surface, does work
-    f.path("M8,30 L84,55 L8,55 Z", GREY, INK, 2)
+    f.path("M8,30 L84,55 L8,55 Z", GREY, INK, 1.6)
     for k in range(1, 8): x = 8 + k * 9.5; y = 30 + k * 3.125; f.line(x, y + 1, x - 2, y + 6, MUTED, 1.5, cap="round")
     group(f, 46, 42.5, 18.2)
     crate(f, -11, -1, 22, 15)
@@ -21,14 +21,14 @@ def p_periaate_e(f):                 # a crate slides down a rough slope: fricti
     end(f)
     t(f, 25, 19, r"\overline{F}_{\mu}", FORCE); t(f, 73, 30, r"\overline{v}", VELOCITY)
 def p_sailyy_e(f):                   # a ball in a smooth half-pipe: at rest on top, fast at the bottom
-    f.path("M10,6 C10,62 82,62 82,6", "none", INK, 2.5)
+    f.path("M10,6 C10,62 82,62 82,6", "none", INK, 1.9)
     f.add(f'<circle cx="17" cy="13" r="5" fill="{WHITE}" stroke="{GRAIN}" stroke-width="2" stroke-dasharray="3 2"/>')
     ball(f, 46, 41.5, 5); vel(f, 44, 26, 68, 26); t(f, 56, 15, r"\overline{v}", VELOCITY)
 def p_impulssi(f):                   # a (t, F) graph: the impulse is the area under the curve
-    f.path("M22,50 C36,50 36,14 48,14 C60,14 60,50 74,50 Z", FORCE_LIGHT, FORCE, 2)
+    f.path("M22,50 C36,50 36,14 48,14 C60,14 60,50 74,50 Z", FORCE_LIGHT, FORCE, 1.6)
     axes(f, "t", "F"); t(f, 48, 37, "I")
 def p_periaate_p(f):                 # a ball hits a wall and comes back: the momentum changes
-    f.rect(78, 6, 9, 48, ALUMINIUM, INK, 2, 1); ball(f, 68, 30, 7)
+    f.rect(78, 6, 9, 48, ALUMINIUM, INK, 1.6, 1); ball(f, 68, 30, 7)
     vel(f, 16, 21, 50, 21); t(f, 33, 10, r"\overline{v}", VELOCITY)
     vel(f, 50, 38, 16, 38); t(f, 33, 49, r"\overline{v}'", VELOCITY)
 def p_sailyy_p(f):                   # two carts towards each other

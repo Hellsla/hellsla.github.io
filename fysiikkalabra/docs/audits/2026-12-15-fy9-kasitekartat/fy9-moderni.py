@@ -10,43 +10,46 @@ def wave(f, x0, x1, y, amp=4, period=12, col=COLD, w=2.2):
 
 
 def p_valosahko(f):                  # light hits a metal plate and an electron leaves it
-    f.rect(6, 46, 80, 8, ALUMINIUM, INK, 2, 1)
+    f.rect(6, 46, 80, 8, ALUMINIUM, INK, 1.6, 1)
     group(f, 8, 6, 40); wave(f, 0, 36, 0, 3.5, 12); f.path("M44,0 l-9,-4.5 l0,9 z", COLD); end(f)
     t(f, 40, 13, "hf", COLD, "start")
     ball(f, 66, 38, 4, COLD_LIGHT); f.line(64, 38, 68, 38, INK, 1.5)
     vel(f, 66, 31, 66, 10); t(f, 72, 20, r"E_\text{k}", VELOCITY, "start")
 def p_kvanttihyppy(f):               # two energy levels and a photon leaving in a downward transition
     for y, lab in ((12, r"E_\text{y}"), (50, r"E_\text{a}")):
-        f.line(30, y, 86, y, INK, 3, cap="round"); t(f, 27, y, lab, INK, "end")
-    f.arrow(42, 15, 42, 47, MUTED, 2.5, 8)
-    f.path("M64,15 Q71,23 64,31 Q57,39 64,47", "none", HEAT, 2.5); f.path("M64,47 l-4,-8 l8,0 z", HEAT)
+        f.line(30, y, 86, y, INK, 2.2, cap="round"); t(f, 27, y, lab, INK, "end")
+    f.arrow(42, 15, 42, 47, MUTED, 1.5, 6.5)
+    f.path("M64,15 Q71,23 64,31 Q57,39 64,47", "none", HEAT, 1.9); f.path("M64,47 l-4,-8 l8,0 z", HEAT)
     t(f, 72, 31, "hf", HEAT, "start")
 def p_aktiivisuus(f):                # many nuclei, radiation leaves them: how many decays per second
     for x, y in ((12, 17), (22, 11), (30, 19), (16, 26), (26, 29), (34, 9), (36, 28), (20, 37), (31, 39)):
         f.circle(x, y, 4, COLD_LIGHT, VELOCITY, 1.5)
-    f.arrow(46, 24, 80, 8, HEAT, 2.5, 8); f.arrow(46, 38, 80, 54, HEAT, 2.5, 8)
+    f.arrow(46, 24, 80, 8, HEAT, 1.5, 6.5); f.arrow(46, 38, 80, 54, HEAT, 1.5, 6.5)
     t(f, 24, 49, "N", INK); t(f, 74, 31, "A", HEAT)
 def p_hajoamisvakio(f):              # N(t) falls to half in the half-life
     x0, y0 = 12, 40
     vel(f, x0, y0, 88, y0, INK); vel(f, x0, y0, x0, 5, INK)
     t(f, 86, y0 - 10, "t", INK, "end", 12); t(f, x0 + 7, 8, "N", INK, "start", 12)
     pts = [(x0 + 72 * i / 40, y0 - 26 * math.exp(-0.0289 * 72 * i / 40)) for i in range(41)]
-    curve(f, [(x0 + 4, 10)] + pts[1:] if False else pts, COLD, 2.5)
+    curve(f, [(x0 + 4, 10)] + pts[1:] if False else pts, COLD, 1.9)
     xh = x0 + 24; yh = y0 - 13
     f.line(x0, yh, xh, yh, MUTED, 1.2, "3 3"); f.line(xh, yh, xh, y0, MUTED, 1.2, "3 3")
     dim_h(f, x0, xh, 44, r"T_{1/2}", dy=6)
 def p_massaero(f):                   # the starting masses outweigh the products: the difference is Δm
-    f.line(6, 46, 54, 46, INK, 2, cap="round")
-    f.rect(8, 12, 18, 34, COLD_LIGHT, INK, 2, 1); f.rect(34, 24, 18, 22, SAND_LIGHT, INK, 2, 1)
+    f.line(6, 46, 54, 46, INK, 1.6, cap="round")
+    f.rect(8, 12, 18, 34, COLD_LIGHT, INK, 1.6, 1); f.rect(34, 24, 18, 22, SAND_LIGHT, INK, 1.6, 1)
     f.line(26, 12, 58, 12, MUTED, 1.2, "3 3"); f.line(52, 24, 58, 24, MUTED, 1.2, "3 3")
     dim_v(f, 58, 12, 24, r"\Delta m", 1)
-def p_ekviv(f):                      # alpha, beta and gamma radiation, weighted differently
-    f.arrow(26, 12, 46, 12, HEAT, 5, 8); t(f, 14, 12, r"\alpha", HEAT)
-    f.arrow(26, 30, 66, 30, VELOCITY, 3, 8); t(f, 14, 30, r"\beta", VELOCITY)
-    wave(f, 26, 80, 48, 4, 14, COLD, 2.2); f.path("M84,48 l-8,-4 l0,8 z", COLD); t(f, 14, 48, r"\gamma", COLD)
+def p_ekviv(f):                      # alpha, beta and gamma radiation reach a person: the same dose harms differently
+    person(f, 80, 56, 34)
+    f.arrow(22, 10, 62, 10, HEAT, 4, 8); t(f, 12, 10, r"\alpha", HEAT, "middle", 12)
+    f.arrow(22, 30, 66, 30, VELOCITY, 1.8, 6.5); t(f, 12, 29, r"\beta", VELOCITY, "middle", 12)
+    wave(f, 22, 62, 49, 3.5, 10, COLD, 1.6); f.path("M68,49 l-7,-3.5 l0,7 z", COLD); t(f, 12, 49, r"\gamma", COLD, "middle", 12)
+
+
 def p_heikeneminen(f):               # a wide beam in, a weaker one out of a layer of thickness x
-    f.rect(34, 4, 24, 32, GREY, INK, 2, 2)
-    f.arrow(6, 20, 33, 20, COLD, 6, 10); f.arrow(59, 20, 86, 20, COLD, 2.5, 8)
+    f.rect(34, 4, 24, 32, GREY, INK, 1.6, 2)
+    f.arrow(6, 20, 33, 20, COLD, 6, 10); f.arrow(59, 20, 86, 20, COLD, 1.5, 6.5)
     t(f, 18, 10, r"I_0", COLD); t(f, 74, 12, "I", COLD); dim_h(f, 34, 58, 42, "x", dy=7)
 def p_pistemainen(f):                # a point source radiates in all directions; spheres of radius r and 2r
     f.circle(10, 30, 4, HEAT, INK, 1.5)
@@ -54,7 +57,7 @@ def p_pistemainen(f):                # a point source radiates in all directions
         a = math.radians(ang); f.line(10 + 6 * math.cos(a), 30 + 6 * math.sin(a), 10 + 68 * math.cos(a), 30 + 68 * math.sin(a), HEAT, 1.5)
     for r in (30, 60):
         a = math.radians(24)
-        f.path(f"M{n(10 + r * math.cos(-a))},{n(30 - r * math.sin(a))} A{r},{r} 0 0 1 {n(10 + r * math.cos(a))},{n(30 + r * math.sin(a))}", "none", INK, 2)
+        f.path(f"M{n(10 + r * math.cos(-a))},{n(30 - r * math.sin(a))} A{r},{r} 0 0 1 {n(10 + r * math.cos(a))},{n(30 + r * math.sin(a))}", "none", INK, 1.6)
     t(f, 25, 16, r"r_1"); t(f, 50, 51, r"r_2")
 
 

@@ -2,59 +2,78 @@
 from kasitekartta import *
 
 def _dot(f, x, y, col=COLD): f.circle(x, y, 3.2, col, INK, 1.5)
-def _line_nums(f, y=46): f.line(8, y, 86, y, INK, 2.5, cap="round")
+def _line_nums(f, y=46): f.line(8, y, 86, y, INK, 1.9, cap="round")
 def _para(u): return 50 - 40 * u * u
 
-def p_keskiarvo(f):                  # results on a number line, the mean dashed
-    _line_nums(f)
-    for x in (28, 38, 44, 54, 60): _dot(f, x, 46)
-    f.line(45, 24, 45, 46, MUTED, 1.5, "3 3"); t(f, 45, 15, r"\bar{x}")
-def p_dx(f):                         # half of the range from the mean to the largest result
-    _line_nums(f, 48)
-    for x in (24, 35, 46, 58, 68): _dot(f, x, 48)
-    for x in (46, 68): f.line(x, 26, x, 48, MUTED, 1.5, "3 3")
-    dim_h(f, 46, 68, 26, r"\Delta x", -9)
-def p_eps(f):                        # a bar of height x-bar with an error bar of length delta x
-    f.rect(26, 22, 30, 32, COLD_LIGHT, COLD, 2, 1); t(f, 41, 40, r"\bar{x}")
-    f.line(41, 8, 41, 22, INK, 2); f.line(36, 8, 46, 8, INK, 2); f.line(36, 22, 46, 22, INK, 2)
-    t(f, 52, 14, r"\Delta x", INK, "start")
-def p_satunnais(f):                  # results on both sides of the true value
-    _line_nums(f, 48)
-    for x in (28, 38, 44, 54, 60): _dot(f, x, 48)
-    f.line(46, 22, 46, 48, MUTED, 1.5, "3 3"); t(f, 46, 13, "x_0")
-def p_systemaattinen(f):             # all results on the same side of the true value
-    _line_nums(f, 48)
-    for x in (56, 62, 68, 74, 80): _dot(f, x, 48)
-    f.line(36, 22, 36, 48, MUTED, 1.5, "3 3"); t(f, 36, 13, "x_0")
+def p_keskiarvo(f):                  # repeated results on a scale and their mean
+    _asteikko(f); _tulokset(f)
+    f.line(42, 16, 42, 48, HEAT, 1.8, "4 2.5"); t(f, 42, 8, r"\bar{x}", HEAT)
+
+
+def p_dx(f):                         # the smallest and the largest result: the uncertainty is half of their distance
+    _asteikko(f, 40); _tulokset(f, y=33)
+    for x in (24, 62): f.line(x, 14, x, 29, MUTED, 1.1, "3 2.5")
+    f.line(24, 18, 62, 18, INK, 1.2); f.line(43, 15, 43, 21, INK, 1.2)
+    for x in (24, 62): f.line(x, 15, x, 21, INK, 1.2)
+    t(f, 33.5, 9, r"\Delta x", INK, "middle", 12); t(f, 52.5, 9, r"\Delta x", INK, "middle", 12)
+    t(f, 24, 51, r"x_\text{min}", INK, "middle", 12); t(f, 62, 51, r"x_\text{max}", INK, "middle", 12)
+
+
+def p_eps(f):                        # a long bar for the mean, a short piece for the uncertainty
+    f.rect(8, 32, 74, 14, COLD_LIGHT, INK, 1.4, 2); t(f, 36, 39, r"\bar{x}")
+    f.line(62, 20, 82, 20, HEAT, 1.8)
+    for x in (62, 82): f.line(x, 16, x, 24, HEAT, 1.8)
+    t(f, 72, 10, r"\Delta x", HEAT)
+
+
+def p_satunnais(f):                  # hits scattered round the centre of a target
+    target(f, 46, 30, 25, ((-9, -6), (8, -11), (11, 7), (-5, 10), (-14, 4), (4, 1)))
+
+
+def p_systemaattinen(f):             # hits close together, all to the same side of the centre
+    target(f, 46, 30, 25, ((10, -10), (14, -6), (9, -5), (13, -12), (15, -9)))
+
+
 def p_k(f):                          # a fitted line and its slope triangle
     axes(f, "x", "y", 12, 54)
-    f.line(12, 42, 82, 8, INK, 2.5)
+    f.line(12, 42, 82, 8, INK, 1.9)
     for x, y in ((20, 41), (30, 31), (42, 29), (52, 20), (74, 10)): _dot(f, x, y)
     curve(f, [(24, 36), (64, 36), (64, 17)], INK, 1.5)
     t(f, 44, 46, r"\Delta x"); t(f, 70, 27, r"\Delta y", INK, "start")
 def p_b(f):                          # the intercept b on the vertical axis
     axes(f, "x", "y", 18, 54)
-    f.line(18, 34, 86, 10, INK, 2.5); _dot(f, 18, 34, WHITE)
+    f.line(18, 34, 86, 10, INK, 1.9); _dot(f, 18, 34, WHITE)
     dim_v(f, 28, 34, 54, "b")
-def p_dk(f):                         # the steepest and the shallowest line through the points
-    vel(f, 14, 54, 88, 54, INK); vel(f, 14, 54, 14, 5, INK); t(f, 20, 11, "y", INK, "start", 12); t(f, 86, 47, "x", INK, "end", 12)
-    f.line(30, 48, 56, 22, INK, 2.5); f.line(30, 37, 56, 30.5, INK, 2.5, "5 3")
-    for x, y in ((30, 44), (38, 31), (46, 36), (54, 24)): _dot(f, x, y)
-    t(f, 59, 10, r"k_\text{max}", INK, "start", 12); t(f, 59, 28, r"k_\text{min}", INK, "start", 12)
+def p_dk(f):                         # the steepest and the shallowest line that still fit the points
+    axes(f, "x", "y", 12, 52, 88, 4)
+    f.line(22, 48, 62, 10, INK, 1.6); f.line(20, 39, 64, 23.2, INK, 1.6, "4 2.5")
+    for x, y in ((26, 41), (36, 32), (46, 31), (56, 20)): _dot(f, x, y)
+    t(f, 66, 8, r"k_\text{max}", INK, "start", 12); t(f, 67, 25, r"k_\text{min}", INK, "start", 12)
+
+
 def p_st(f):                         # a curved (t, s) graph
     axes(f, "t", "s")
     curve(f, [(12 + 70 * u / 20, _para(u / 20)) for u in range(0, 21)], INK)
 def p_t2s(f):                        # a straight (t^2, s) graph through the origin
     axes(f, r"t^2", "s")
-    f.line(12, 50, 82, 16, INK, 2.5)
+    f.line(12, 50, 82, 16, INK, 1.9)
     for x, y in ((24, 44), (38, 36), (52, 32), (66, 22)): _dot(f, x, y)
 def p_tangentti(f):                  # a tangent to a (t, s) curve: its slope is the velocity
     axes(f, "t", "s")
     curve(f, [(12 + 70 * u / 20, _para(u / 20)) for u in range(0, 21)], INK)
-    f.line(32, 49.3, 76, 19.1, VELOCITY, 2.5, cap="round"); _dot(f, 54, 35.6, VELOCITY); t(f, 68, 42, "v", VELOCITY)
+    f.line(32, 49.3, 76, 19.1, VELOCITY, 1.9, cap="round"); _dot(f, 54, 35.6, VELOCITY); t(f, 68, 42, "v", VELOCITY)
 def p_ala(f):                        # the area under a (t, v) line
-    f.path("M12,50 L76,14 L76,50 Z", COLD_LIGHT, COLD, 2)
+    f.path("M12,50 L76,14 L76,50 Z", COLD_LIGHT, COLD, 1.6)
     axes(f, "t", "v"); t(f, 62, 42, "s")
+
+def _asteikko(f, y=44):              # a measuring scale: the line of the results
+    f.line(6, y, 86, y, INK, 1.6, cap="round")
+    for x in range(10, 86, 8): f.line(x, y, x, y + 3.5, INK, 1)
+
+
+def _tulokset(f, xs=(24, 34, 40, 50, 62), y=37):
+    for x in xs: f.circle(x, y, 3.2, COLD, INK, 1.2)
+
 
 MAINS = [
     {"title": ["MITTAUSTULOS"], "f": r"\bar{x} \pm \Delta x", "branches": [

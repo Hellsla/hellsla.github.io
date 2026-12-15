@@ -43,14 +43,30 @@ Esimerkki (mallijakso, jonka kuvat opettaja on jo kommentoinut kerran):
 - Kuvissa noudatetaan opettajan korjausta 2026-12-15: kitka piirretään kosketuspinnalta pinnan suuntaan ja nopeus
   kappaleen yläpuolelle keskelle.
 
+## Kuvien parannuskierros (opettaja 2026-12-15: ”Paranna kuvia”, ”Miksi nuolet ovat noin paksuja?”)
+
+- Tilannekuva on laatikossa noin kolmanneksen suurempi (leveässä asettelussa 120 × 78 yksikköä, ennen 92 × 60).
+  Pitkä käsitteen nimi jakautuu kahdelle riville, ja jos haaran kaksi laatikkoa ei mahdu rinnakkain, toinen menee
+  ensimmäisen alle.
+- Voima-, nopeus- ja akselinuolet sekä kappaleiden ääriviivat ovat ohuemmat koko sarjassa (nuoli 1,6–1,8 yksikköä,
+  ennen 2,5–3; nuolenkärki pienempi).
+- Käyrät piirretään kahden desimaalin tarkkuudella, joten sinikäyrät ja paraabelit eivät enää porrastu.
+- Abstraktit kaaviot on vaihdettu tunnistettaviin tilanteisiin: auto, työntävä ihminen, laskuvarjohyppääjä, kattila
+  liedellä, jääpalat vedessä, kiintoavain, keinulauta, kaiuttimet, ambulanssi ja kuulija, maalitaulut (satunnais- ja
+  systemaattinen virhe), Maa ja Kuu. Uudelleen piirrettyjä kuvia on eniten jaksoissa `fy9-voimat`, `fy9-ympyraliike`,
+  `fy9-aallot`, `fy9-lampo` ja `fy9-mittaaminen`. Mallijakson `fy9-sailymislait` kuvien sisältö on ennallaan.
+- Jakson kuvat suurennettuina yhdellä arkilla: `kuvat/<jakso>-kuvat.png` (`python3 arkki.py --all`).
+
 ## Tiedostot
 
-- `kasitekartta.py`: piirtäjä. Yksi tietorakenne (`MAINS`) piirtyy sekä leveäksi että puhelinasetteluksi.
+- `kasitekartta.py`: piirtäjä ja kuvien yhteiset osat (auto, ihminen, astia, lämpömittari, kaiutin, jousi ja muut).
+  Yksi tietorakenne (`MAINS`) piirtyy sekä leveäksi että puhelinasetteluksi.
 - `fy9-<jakso>.py`: jakson kartan sisältö ja tilannekuvat.
 - `render.py`: `python3 render.py --all` piirtää kuvat kansioon `kuvat/` ja tarkistaa selaimessa, että tekstit mahtuvat
   laatikoihinsa, kuvien nimiöt pysyvät kehyksen sisällä eivätkä ole päällekkäin. Tila 2026-12-15: kaikissa 14 jaksossa
   ”ei huomautuksia”.
 - `tarkista.py`: kaavojen vertailu jaksojen tekstiin.
+- `arkki.py`: jakson tilannekuvat kolminkertaisina yhdelle arkille nimineen, kuvien katselmointia varten.
 
 ## Opettajalta tarvitaan
 
