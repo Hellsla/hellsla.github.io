@@ -68,7 +68,7 @@ def p_aalto(f):                      # the snapshot of a wave travelling to the 
     vel(f, 50, 7, 74, 7); t(f, 80, 7, "v", VELOCITY)
 
 
-IF = (112, 64); S1, S2, LAM, A0 = (11, 21), (11, 53), 24, 4.5     # the frame, the two sources, the wavelength in the picture, one wave's amplitude two wavelengths away
+IF = (112, 64); S1, S2, LAM, A0 = (11, 21), (11, 53), 24, 4.5     # the frame, the two sources, the wavelength in the picture, the amplitude of each wave at the listening point
 def _meet(d1, d2):
     """The point to the right of the sources that is d1 from the upper source and d2 from the lower one."""
     y = (d1 ** 2 - d2 ** 2 + S2[1] ** 2 - S1[1] ** 2) / (2 * (S2[1] - S1[1]))
@@ -77,8 +77,9 @@ def _meet(d1, d2):
 
 def _interferenssi(f, n1, n2):
     """Two loudspeakers in phase and a listening point n1 and n2 wavelengths away from them. The ticks on the paths are a
-    wavelength apart, counted from each source (a tick that would fall on the listening point is left out). Beside the point: what a microphone there records, the sum of the two waves
-    (the amplitude of each falls as 1/distance), on the same scale in both pictures."""
+    wavelength apart, counted from each source (a tick that would fall on the listening point is left out). Beside the point: what a microphone there records, the sum of the two waves,
+    on the same scale in both pictures. The two waves have the same amplitude A0 at the point (teacher 2026-12-15, second check), so
+    half a wavelength of path difference gives a straight line: the sum is zero."""
     d1, d2 = n1 * LAM, n2 * LAM; P = _meet(d1, d2)
     for S, d in ((S1, d1), (S2, d2)):
         ux, uy = (P[0] - S[0]) / d, (P[1] - S[1]) / d
@@ -91,7 +92,7 @@ def _interferenssi(f, n1, n2):
     f.circle(P[0], P[1], 2.4, INK)
     g0, g1, per = 74, 110, 9.5                                           # the small time graph, clearly apart from the point
     f.line(g0, P[1] - 10.5, g0, P[1] + 10.5, INK, 1); vel(f, g0, P[1], g1, P[1], INK, 1)
-    amp = [(A0 * 2 * LAM / d, 2 * pi * d / LAM) for d in (d1, d2)]
+    amp = [(A0, 2 * pi * d / LAM) for d in (d1, d2)]                     # (amplitude, phase lag) of each wave at the point
     smooth(f, lambda x: P[1] - sum(a * cos(2 * pi * (x - g0) / per - ph) for a, ph in amp), g0, g1 - 8, SIG, 1.8, k=120)
     t(f, g1 - 2, P[1] + 7, "t", INK, "middle", 12)
 
@@ -101,7 +102,7 @@ def p_vahvistaa(f):                  # the listening point is as far from both s
     t(f, 22, 15, r"s_1 = 2\lambda", INK, "start"); t(f, 32, 55, r"s_2 = 2\lambda", INK, "start")
 
 
-def p_heikentaa(f):                  # the same sources, the point moved: the lower path is half a wavelength longer
+def p_heikentaa(f):                  # the same sources, the point moved: the lower path is half a wavelength longer; equal amplitudes, so the record is a straight line
     _interferenssi(f, 1.5, 2)
     t(f, 13, 8, r"s_1 = 1{,}5\lambda", INK, "start"); t(f, 38, 46, r"s_2 = 2\lambda", INK, "start")
 
@@ -224,8 +225,8 @@ MAINS = [
             {"k": "concept", "n": "vahvistuminen", "f": [r"\Delta s = n\lambda", NOLLASTA], "pic": p_vahvistaa, "frame": IF,
              "c": [T("lähteillä sama taajuus ja alkuvaihe"), VIIVAT]},
             {"k": "concept", "n": "heikkeneminen", "f": [r"\Delta s = \left(n + \frac{1}{2}\right)\lambda", NOLLASTA], "pic": p_heikentaa, "frame": IF,
-             "c": [T("lähteillä sama taajuus ja alkuvaihe"), VIIVAT]}]},
-        {"label": [T("jää seisovaksi vain"), T("ominaistaajuuksilla, kun soi")], "boxes": [
+             "c": [T("lähteillä sama taajuus ja alkuvaihe"), T("yhtä suuret amplitudit: aallot kumoutuvat")]}]},
+        {"label": [T("jää seisovaksi; kielen ja ilmapatsaan"), T("ominaistaajuudet riippuvat reunaehdoista:")], "boxes": [
             {"k": "concept", "n": "molemmista päistä kiinnitetty kieli", "f": r"f_n = n \cdot \frac{v}{2L}", "pic": p_kieli, "frame": SW,
              "c": [r"n = 1, 2, 3, \ldots\text{; perusmuoto: }L \approx \lambda/2", r"v\text{ = aallon nopeus kielessä; käyrä: siirtymä}"]},
             {"k": "concept", "n": "molemmista päistä avoin putki", "f": r"f_n = n \cdot \frac{v}{2L}", "pic": p_avoin, "frame": SW,
@@ -242,8 +243,8 @@ MAINS = [
              "c": [r"\text{havaitsija levossa ilman suhteen, }v_\text{L} < v", r"\text{rintamat tiheässä: }f > f_0"]},
             {"k": "concept", "n": "lähde loittonee", "f": r"f = f_0\,\frac{v}{v + v_\text{L}}", "pic": p_pois,
              "c": [T("havaitsija levossa ilman suhteen"), r"\text{rintamat harvassa: }f < f_0"]},
-            {"k": "concept", "n": "havaitsija liikkuu", "f": [r"f = f_0\,\frac{v + v_\text{H}}{v}", r"f = f_0\,\frac{v - v_\text{H}}{v}"], "pic": p_havaitsija,
-             "c": [T("lähde levossa ilman suhteen"), T("liike suoraan kohti (+) tai poispäin (−)")]}]},
+            {"k": "concept", "n": "havaitsija lähestyy", "f": [r"f = f_0\,\frac{v + v_\text{H}}{v}", r"f = f_0\,\frac{v - v_\text{H}}{v}"], "pic": p_havaitsija,
+             "c": [T("lähde levossa ilman suhteen; liike suoraan kohti"), r"\text{kuva: ylempi kaava }(+)\text{; loitotessa alempi }(-)"]}]},
         {"label": [T("on sitä voimakkaampi,"), T("mitä suurempi on")], "boxes": [
             {"k": "concept", "n": "intensiteetti", "f": r"I = \frac{P}{A}", "pic": p_intensiteetti, "see": "fy9-moderni",
              "c": [r"P\text{ = pinnan }A\text{ läpi kulkeva teho}", r"A\text{ kohtisuorassa etenemissuuntaan}"]},

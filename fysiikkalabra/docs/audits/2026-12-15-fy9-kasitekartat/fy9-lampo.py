@@ -113,7 +113,7 @@ def p_tilavuus(f):                   # an expansion flask: a round bulb and a na
 
 
 POIKKEAMAT = {
-    r"T = \theta + 273{,}15\,\text{K}": "opettaja 2026-12-15: kelvinlämpötilan merkinnät yhtenäistetään kartan 5 (fy9-kaasut) kanssa; tämän jakson tekstissä kaava on ilman yksikköä, T = θ + 273,15",
+    r"T = (\theta + 273{,}15)\,\text{K}": "opettaja 2026-12-15 (toinen tarkistus): θ on celsiuslämpötilan lukuarvo, joten yksikkö K kuuluu koko summalle; sama muoto kuin kartassa 5 (fy9-kaasut); jaksossa: T = θ + 273,15 (ilman yksikköä)",
 }
 
 MAINS = [
@@ -122,7 +122,7 @@ MAINS = [
             {"k": "law", "n": "lämpöopin 1. pääsääntö", "f": r"\Delta U = Q + W",
              "c": [r"Q > 0\text{: lämpöä siirtyy systeemiin}", r"W > 0\text{: systeemiin tehdään työtä}"], "see": "fy9-kaasut", "pic": p_paasaanto}]},
         {"label": [T("on eri suure kuin hiukkasten"), T("lämpöliikettä kuvaava")], "boxes": [
-            {"k": "concept", "n": "lämpötila", "f": r"T = \theta + 273{,}15\,\text{K}",
+            {"k": "concept", "n": "lämpötila", "f": r"T = (\theta + 273{,}15)\,\text{K}",
              "c": [r"\theta\text{ on celsiuslämpötilan lukuarvo}", r"\Delta T\text{ on sama kelvineinä ja asteina}"], "pic": p_lampotila, "frame": SCALES_FRAME}]},
     ]},
     {"title": ["LÄMPÖ"], "branches": [
@@ -144,9 +144,9 @@ MAINS = [
     {"title": ["LÄMPÖLAAJENEMINEN"], "branches": [
         {"label": [T("on verrannollinen lämpötilan"), T("muutokseen: sauvalla se on")], "boxes": [
             {"k": "concept", "n": "pituuden lämpölaajeneminen", "f": r"l = l_0(1 + \alpha\Delta T)",
-             "c": [r"\text{kiinteä aine, }\Delta T\text{ enintään noin }100\,\text{K}"], "pic": p_pituus}]},
+             "c": [T("kiinteä aine, kun pituuden"), r"\text{lämpölaajenemiskerroin }\alpha\text{ on likimain vakio}"], "pic": p_pituus}]},
         {"label": [T("koskee kaikkia suuntia:"), T("nesteellä ja kappaleella se on")], "boxes": [
             {"k": "concept", "n": "tilavuuden lämpölaajeneminen", "f": r"V = V_0(1 + \gamma\Delta T)",
-             "c": [r"\text{nesteen }\gamma\text{ vain taulukon lämpötilan}", T("lähellä; vesi on poikkeus")], "pic": p_tilavuus}]},
+             "c": [r"\text{nesteen }\gamma\text{ vain taulukon lämpötilan lähellä}", r"\text{vesi supistuu lämmetessään }0\,{}^\circ\text{C:sta }4\,{}^\circ\text{C:seen}"], "pic": p_tilavuus}]},
     ]},
 ]

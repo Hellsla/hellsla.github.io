@@ -107,11 +107,11 @@ MAINS = [
         {"label": [T("ilmoittaa epävarmuuden,"), T("jonka yksi arvio on")], "boxes": [
             {"k": "concept", "n": "vaihteluvälin puolikas", "f": r"\Delta x = \frac{x_\text{max} - x_\text{min}}{2}",
              "c": [T("karkea arvio muutaman toiston hajonnasta;"), T("ei paljasta systemaattista virhettä")], "pic": p_puolikas}]},
-        {"label": [T("on sitä tarkempi,"), T("mitä pienempi on")], "boxes": [
+        {"label": [T("ilmoittaa epävarmuuden, joka"), T("tulokseen verrattuna on")], "boxes": [
             {"k": "concept", "n": "suhteellinen epävarmuus", "f": r"\varepsilon = \frac{\Delta x}{|\bar{x}|}",
-             "c": [T("kuvassa neljäsosa eli ") + r"25\,\%"], "see": "fy9-kokeellisuus", "pic": p_suhteellinen}]},
+             "c": [T("vertaa epävarmuutta tuloksen itseisarvoon;"), T("kuvassa neljäsosa eli ") + r"25\,\%"], "see": "fy9-kokeellisuus", "pic": p_suhteellinen}]},
         {"label": [T("poikkeaa oikeasta arvosta,"), T("kun mittauksessa on")], "boxes": [
-            {"k": "concept", "n": "satunnaisvirhe", "c": [T("tulokset hajallaan oikean arvon"), T("ympärillä; toisto vaimentaa")], "pic": p_satunnais},
+            {"k": "concept", "n": "satunnaisvirhe", "c": [T("tulokset hajallaan; riippumattomat toistot"), T("pienentävät keskiarvon satunnaisepävarmuutta")], "pic": p_satunnais},
             {"k": "concept", "n": "systemaattinen virhe", "c": [T("kaikki tulokset samaan suuntaan;"), T("toisto ei poista")], "pic": p_systemaattinen}]},
     ]},
     {"title": ["SUORAN", "SOVITUS"], "f": r"y = kx + b", "branches": [
@@ -120,14 +120,14 @@ MAINS = [
              "c": [T("suoran kahdesta toisistaan kaukana"), T("olevasta pisteestä, ei mittauspisteistä")], "pic": p_kulmakerroin, "frame": FIT_FRAME},
             {"k": "concept", "n": "vakiotermi", "f": r"b = y(0)",
              "c": [r"\text{suoran ja }y\text{-akselin leikkauskohta;}", r"\text{sama yksikkö kuin suureella }y"], "pic": p_vakiotermi, "frame": FIT_FRAME}]},
-        {"label": [T("antaa myös jyrkimmän ja loivimman"), T("suoran, joista saadaan")], "boxes": [
+        {"label": [T("antaa myös jyrkimmän ja loivimman"), T("suoran: yksi tapa arvioida, mikä on")], "boxes": [
             {"k": "concept", "n": "kulmakertoimen epävarmuus", "f": r"\Delta k = \frac{k_\text{max} - k_\text{min}}{2}",
              "c": [T("kumpikin suora kulkee"), T("jokaisen epävarmuusjanan kautta")], "pic": p_dk, "frame": FIT_FRAME}]},
-        {"label": [T("vaatii kaarevalta aineistolta"), T("linearisoinnin, jonka vaiheet ovat")], "boxes": [
+        {"label": [T("onnistuu, kun sopiva muuttujanvaihto"), T("suoristaa kuvaajan; vaiheet ovat")], "boxes": [
             {"k": "concept", "n": "alkuperäinen mittaus", "f": r"x = \frac{a}{2} \cdot t^2",
-             "c": [r"(t, x)\text{-pisteet kaartuvat: suora ei sovi}"], "pic": p_alkuperainen},
+             "c": [r"\text{kun }a\text{ on vakio ja }x_0 = v_0 = 0\text{;}", r"(t, x)\text{-pisteet kaartuvat: suora ei sovi}"], "pic": p_alkuperainen},
             {"k": "concept", "n": "(t², x)-kuvaaja", "nt": r"(t^2, x)\text{-kuvaaja}", "f": [r"k = \frac{a}{2}", r"a = 2k"], "arrow": True,
-             "c": [T("samat pisteet: origon kautta kulkeva"), T("suora, kun lähtö levosta hetkellä ") + r"t = 0"],
+             "c": [T("samat pisteet: origon kautta kulkeva suora")],
              "see": "fy9-kokeellisuus", "pic": p_t2x}]},
     ]},
     {"title": ["KUVAAJAN", "TULKINTA"], "branches": [
@@ -138,7 +138,7 @@ MAINS = [
             {"k": "concept", "n": "keskinopeus", "f": r"v_\text{k} = \frac{x_2 - x_1}{t_2 - t_1}",
              "c": [T("koko aikaväliltä, ei yhdeltä hetkeltä")], "pic": p_keskinopeus, "frame": SEK_FRAME}]},
         {"label": [T("antaa uuden suureen, kun"), T("käyrän alta lasketaan")], "boxes": [
-            {"k": "concept", "n": "pinta-ala", "f": [r"(t, v)\!:\ \Delta x \qquad (t, F)\!:\ I", r"(s, F)\!:\ W \qquad (t, P)\!:\ E"],
+            {"k": "concept", "n": "pinta-ala", "f": [r"(t, v)\!:\ \Delta x \qquad (t, F)\!:\ I", r"(s, F_\parallel)\!:\ W \qquad (t, P)\!:\ E"],
              "c": [T("kuvassa siirtymä nopeuskuvaajasta;"), T("yksikkö on akselien yksiköiden tulo")], "see": "fy9-liike", "pic": p_ala}]},
     ]},
 ]
@@ -151,7 +151,7 @@ POIKKEAMAT = {
     r"v_\text{k} = \frac{x_2 - x_1}{t_2 - t_1}": "Opettaja 2026-12-15: erota hetkellinen nopeus ja keskinopeus. Sekantin kahden pisteen koordinaatein; jaksossa fy9-liike muodossa v_k = Δx/Δt, missä Δx = x_2 − x_1.",
     r"b = y(0)": "Jaksossa sanoin: vakiotermi b on y:n arvo, kun x = 0.",
     r"(t, v)\!:\ \Delta x \qquad (t, F)\!:\ I": "Ei kaava: mitä pinta-ala tarkoittaa eri akseleilla (opettaja 2026-12-15).",
-    r"(s, F)\!:\ W \qquad (t, P)\!:\ E": "Ei kaava: mitä pinta-ala tarkoittaa eri akseleilla (opettaja 2026-12-15).",
+    r"(s, F_\parallel)\!:\ W \qquad (t, P)\!:\ E": "Ei kaava: mitä pinta-ala tarkoittaa eri akseleilla (opettaja 2026-12-15). Opettaja 2026-12-15 (toinen tarkistus): työ on siirtymän suuntaisen voimakomponentin F∥ kuvaajan ala; jaksossa: F(x)-kuvaajasta työ W.",
 }
 
 ARIA = ("Käsitekartta: mittaustulos on keskiarvo ja sen epävarmuus, suoran sovitus antaa kulmakertoimen ja vakiotermin, "

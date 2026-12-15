@@ -166,16 +166,17 @@ def p_heikennys(f):                  # a beam through a slab of the thickness x:
     dim_h(f, xa, xb, 45, "x", 6)
 
 
+PL = (120, 60)
 def p_pistemainen(f):                # a point source: r1 and r2 = 2 r1 are measured along the same ray, from the centre of the source to the two arcs
-    sx, sy, r1, a = 9, 34, 28, math.radians(30); r2 = 2 * r1
-    for ang in (0, a): f.line(sx, sy, sx + 61 * cos(ang), sy - 61 * sin(ang), RAD, 1.4)
+    sx, sy, r1, a = 9, 34, 24, math.radians(30); r2 = 2 * r1; ray = r2 + 5      # the outer arc is longer, but the dose rate there is a quarter: both marks say so (teacher 2026-12-15, second check)
+    for ang in (0, a): f.line(sx, sy, sx + ray * cos(ang), sy - ray * sin(ang), RAD, 1.4)
     for r in (r1, r2): f.path(f"M{sx + r:.2f},{sy} A{r},{r} 0 0 0 {sx + r * cos(a):.2f},{sy - r * sin(a):.2f}", "none", INK, 1.6)
     f.line(sx, sy + 4, sx, sy + 18, INK, 1.2)                            # both distances start at the centre of the source
-    for r, dy, lab in ((r1, 7, "r_1"), (r2, 15, "r_2")):
+    for r, dy, lab in ((r1, 7, "r_1"), (r2, 15, "r_2 = 2r_1")):
         f.line(sx, sy + dy, sx + r, sy + dy, INK, 1.2); f.line(sx + r, sy + dy - 3, sx + r, sy + dy + 3, INK, 1.2)
         t(f, sx + r + 4, sy + dy, lab, INK, "start")
     f.circle(sx, sy, 3.2, RAD, INK, 1.3)
-    t(f, sx + r1 + 3, sy - 9, r"\dot{H}_1", INK, "start", 12); t(f, sx + r2 + 3, sy - 14, r"\dot{H}_2", INK, "start", 12)
+    t(f, sx + r1 + 3, sy - 8, r"\dot{H}_1", INK, "start", 12); t(f, sx + r2 + 3, sy - 13, r"\dot{H}_2 = \dot{H}_1/4", INK, "start", 12)
 
 
 ARIA = ("Käsitekartta: fotoni (fotonin energia, valosähköinen ilmiö, emissio ja absorptio), atomiydin (hajoamislaki, puoliintumisaika, "
@@ -185,16 +186,15 @@ MAINS = [
     {"title": ["FOTONI"], "branches": [
         {"label": [T("on valon kvantti, ja sen"), T("taajuudesta seuraa")], "boxes": [
             {"k": "concept", "n": "fotonin energia", "f": r"E = hf = \frac{hc}{\lambda}", "pic": p_fotoni, "see": "fy9-aallot",
-             "c": [T("taajuus määrää yhden fotonin energian"), T("intensiteetti kertoo fotonien määrän")]}]},
+             "c": [T("samalla taajuudella suurempi intensiteetti:"), T("enemmän fotoneja pinta-alaa ja aikaa kohti")]}]},
         {"label": [T("irrottaa metallista elektronin,"), r"\text{kun }hf \geq W\text{, ja tapahtuu}"], "boxes": [
             {"k": "concept", "n": "valosähköinen ilmiö", "f": r"hf = W + E_\text{k,max}", "pic": p_valosahko, "frame": VS,
              "c": [r"W\text{ = irrotustyö, metallin ominaisuus}", T("yksi fotoni antaa energiansa yhdelle elektronille")]}]},
-        {"label": [T("syntyy, kun atomin energia"), T("pienenee, ja tapahtuu")], "boxes": [
+        {"label": [T("syntyy tai häviää, kun atomin"), T("energiatila muuttuu ja tapahtuu")], "boxes": [      # one branch: the pair stands side by side (teacher 2026-12-15, second check)
             {"k": "concept", "n": "emissio", "f": r"hf = E_\text{y} - E_\text{a}", "pic": p_emissio,
-             "c": [T("atomi siirtyy ylemmältä tilalta alemmalle"), T("spektrissä kirkas viiva")]}]},
-        {"label": [T("häviää, kun atomi ottaa"), T("sen energian, ja tapahtuu")], "boxes": [
+             "c": [T("atomi siirtyy ylemmältä tilalta alemmalle"), T("fotoni syntyy; spektrissä kirkas viiva")]},
             {"k": "concept", "n": "absorptio", "f": r"hf = E_\text{y} - E_\text{a}", "pic": p_absorptio,
-             "c": [r"\text{vain kun }hf\text{ on täsmälleen tasojen erotus}", T("spektrissä tumma viiva")]}]},
+             "c": [r"\text{vain kun }hf\text{ on täsmälleen tasojen erotus}", T("fotoni häviää; spektrissä tumma viiva")]}]},
     ]},
     {"title": ["ATOMIYDIN"], "branches": [
         {"label": [T("voi hajota itsestään, ja"), T("suurta ydinjoukkoa kuvaa")], "boxes": [
@@ -209,7 +209,7 @@ MAINS = [
              "c": [r"m_\text{H}\text{: vetyatomin massa (elektronit kumoutuvat)}", r"E_\text{B}\text{: sidosenergia, tarvitaan ytimen purkamiseen}"]}]},
         {"label": [T("muuttuu ydinreaktiossa, ja"), T("vapautuvan energian kertoo")], "boxes": [
             {"k": "concept", "n": "ydinreaktion massaero", "f": [r"\Delta m = m_\text{lähtöaineet} - m_\text{tuotteet}", r"E = \Delta m c^2"], "pic": p_massaero, "frame": MB,
-             "c": [r"\Delta m > 0\text{: massa pienenee, energiaa vapautuu}", T("nukleoniluku ja varaus säilyvät, massa ei")]}]},
+             "c": [T("kun energiaa vapautuu, tuotteiden lepomassa"), T("on yhteensä pienempi kuin lähtöhiukkasten")]}]},
     ]},
     {"title": ["IONISOIVA", "SÄTEILY"], "branches": [
         {"label": [T("luovuttaa kudokseen energiaa;"), T("altistusta mittaa")], "boxes": [
@@ -221,8 +221,8 @@ MAINS = [
             {"k": "law", "n": "heikennyslaki", "f": r"I = I_0 e^{-\mu x}", "pic": p_heikennys,
              "c": [T("nuolen leveys esittää intensiteettiä"), T("pätee fotonisäteilylle (gamma, röntgen)")]}]},
         {"label": [T("heikkenee kääntäen verrannollisesti"), T("etäisyyden neliöön, kun sen lähettää")], "boxes": [
-            {"k": "concept", "n": "pistemäinen lähde", "f": r"\frac{\dot{H}_2}{\dot{H}_1} = \frac{r_1^2}{r_2^2}", "pic": p_pistemainen, "see": "fy9-aallot",
-             "c": [r"\dot{H}\text{ = annosnopeus; kaksinkertainen etäisyys:}", T("neljäsosa, kun väliaine ei vaimenna")]}]},
+            {"k": "concept", "n": "pistemäinen lähde", "f": r"\frac{\dot{H}_2}{\dot{H}_1} = \frac{r_1^2}{r_2^2}", "pic": p_pistemainen, "frame": PL, "see": "fy9-aallot",
+             "c": [r"\text{etäisyys }2r \rightarrow \text{neljäsosa alkuperäisestä}", r"\text{annosnopeudesta }\dot{H}\text{, kun väliaine ei vaimenna}"]}]},
     ]},
 ]
 

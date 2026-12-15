@@ -162,13 +162,13 @@ MAINS = [
         {"label": [T("kertovat kulmakertoimellaan,"), T("mikä on")], "boxes": [
             {"k": "concept", "n": "hetkellinen nopeus", "f": r"v = \frac{\Delta x}{\Delta t}",
              "c": [r"(t, x)\text{-kuvaajan tangentin kulmakerroin;}", r"\Delta x\text{ ja }\Delta t\text{ luetaan tangentilta}"], "see": "fy9-mittaaminen", "pic": p_hetkellinen},
-            {"k": "concept", "n": "kiihtyvyys", "f": r"a = \frac{\Delta v}{\Delta t}", "arrow": True,
+            {"k": "concept", "n": "kiihtyvyys", "f": r"a = \frac{\Delta v}{\Delta t}",
              "c": [r"(t, v)\text{-kuvaajan kulmakerroin;}", T("suoralla sama joka kohdassa")], "pic": p_kiihtyvyys}]},
         {"label": [T("kertovat pinta-alallaan,"), T("mikä on")], "boxes": [
             {"k": "concept", "n": "nopeuden muutos", "f": r"\Delta v = a\,t",
-             "c": [r"(t, a)\text{-kuvaajan ja aika-akselin}", T("välinen ala; tässä kiihtyvyys on vakio")], "pic": p_muutos},
-            {"k": "concept", "n": "siirtymä", "f": r"\Delta x = \frac{v_0 + v}{2}\,t", "arrow": True,
-             "c": [r"(t, v)\text{-kuvaajan ja aika-akselin välinen ala;}", T("kaava pätee, kun kiihtyvyys on vakio")], "see": "fy9-mittaaminen", "pic": p_siirtyma}]},
+             "c": [r"(t, a)\text{-kuvaajan ala antaa }\Delta v\text{:n;}", T("kaava pätee, kun kiihtyvyys on vakio")], "pic": p_muutos},
+            {"k": "concept", "n": "siirtymä", "f": r"\Delta x = \frac{v_0 + v}{2}\,t",
+             "c": [r"(t, v)\text{-kuvaajan ala antaa }\Delta x\text{:n;}", T("kaava pätee, kun kiihtyvyys on vakio")], "see": "fy9-mittaaminen", "pic": p_siirtyma}]},
     ]},
 ]
 

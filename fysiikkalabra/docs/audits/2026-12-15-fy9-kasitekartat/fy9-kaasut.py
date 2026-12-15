@@ -81,6 +81,7 @@ def p_kierros(f):                    # the heat Q_1 taken in a cycle splits into
 
 
 POIKKEAMAT = {
+    r"T = (\theta + 273{,}15)\,\text{K}": "opettaja 2026-12-15 (toinen tarkistus): θ on celsiuslämpötilan lukuarvo, joten yksikkö K kuuluu koko summalle; sama muoto kuin kartassa 4 (fy9-lampo); jaksossa: T = θ + 273,15 K",
     r"p_\text{kok} = p_0 + \rho g h": "opettaja 2026-12-15: hydrostaattinen paine ja kokonaispaine erotetaan; jakson tekstissä kokonaispaine on lauseke p_0 + ρgh ilman omaa tunnusta",
     r"\eta = \frac{W_\text{k}}{Q_1}": "opettaja 2026-12-15: lämpövoimakoneen työllä sama tunnus kaikissa yhtälöissä ja kuvissa; jakson tekstissä ja MAFY:ssa kaava on η = W/Q_1, ja teksti sanoo, että tämä W on koneen tekemä työ W_k",
 }
@@ -89,7 +90,7 @@ MAINS = [
     {"title": ["PAINE"], "f": r"p = \frac{F}{A}", "branches": [
         {"label": [T("syntyy nesteessä yläpuolisen"), T("nesteen painosta: se on")], "boxes": [
             {"k": "concept", "n": "hydrostaattinen paine", "f": r"p = \rho g h",
-             "c": [T("ylipaine: riippuu vain syvyydestä ja"), T("tiheydestä, ei astian muodosta")], "pic": p_neste}]},
+             "c": [r"\text{kun }g\text{ on vakio, paine-ero pintaan riippuu}", T("syvyydestä ja nesteen tiheydestä")], "pic": p_neste}]},
         {"label": [T("on kaikkiaan pinnan paineen"), T("ja nesteen paineen summa eli")], "boxes": [
             {"k": "concept", "n": "kokonaispaine", "f": r"p_\text{kok} = p_0 + \rho g h",
              "c": [T("kokonaispaine = absoluuttinen paine"), T("kaasulakeihin tarvitaan kokonaispaine")], "pic": p_kokonais}]},
@@ -102,11 +103,11 @@ MAINS = [
             {"k": "law", "n": "tilanyhtälö vakioainemäärälle", "f": [r"\frac{pV}{T} = \text{vakio}", r"\frac{p_1 V_1}{T_1} = \frac{p_2 V_2}{T_2}"],
              "c": [T("ainemäärä ei muutu: kaasua ei"), T("lisätä eikä päästetä pois")], "pic": p_kaksi, "frame": KAKSI}]},
         {"label": [T("riippuu lämpötilasta, joka"), T("kaasulaeissa on aina")], "boxes": [
-            {"k": "concept", "n": "kelvinlämpötila", "f": r"T = \theta + 273{,}15\,\text{K}",
+            {"k": "concept", "n": "kelvinlämpötila", "f": r"T = (\theta + 273{,}15)\,\text{K}",
              "c": [r"\theta\text{ on celsiuslämpötilan lukuarvo}", T("lämpötilojen suhteet vain kelvineinä")], "pic": p_kelvin, "frame": SCALES_FRAME}]},
     ]},
     {"title": ["KAASUN TYÖ"], "branches": [
-        {"label": [r"\text{on }(V, p)\text{-kuvaajan alle jäävä}", T("pinta-ala, vakiopaineessa")], "boxes": [
+        {"label": [T("on etumerkillinen pinta-ala"), r"(V, p)\text{-kuvaajan alla, vakiopaineessa}"], "boxes": [
             {"k": "concept", "n": "kaasun tekemä laajenemistyö", "f": r"W_\text{k} = p\Delta V",
              "c": [r"\text{nuoli oikealle: kaasu laajenee, }W_\text{k} > 0", r"\Delta V = V_2 - V_1\text{; puristuksessa }W_\text{k} < 0"], "see": "fy9-mittaaminen", "pic": p_tyo}]},
         {"label": [T("muuttaa lämmön ohella"), T("kaasun sisäenergiaa: pätee")], "boxes": [

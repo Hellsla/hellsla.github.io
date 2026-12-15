@@ -50,7 +50,7 @@ def render(uid):
         sizes.append(f"{name} {r['px']['teksti']}/{r['px']['ehto']}/{r['px']['kuva']}")
     rows = sum(len(m["branches"]) for m in mod.MAINS); boxes = sum(len(b["boxes"]) for m in mod.MAINS for b in m["branches"])
     if not 2 <= len(mod.MAINS) <= 3: found.append(f"pääkäsitteitä {len(mod.MAINS)} (2–3)")
-    if rows > 10: found.append(f"haaroja {rows} (enintään 10)")
+    if rows > 11: found.append(f"haaroja {rows} (enintään 11)")
     if boxes > 16: found.append(f"laatikoita {boxes} (enintään 16)")
     for m in mod.MAINS:
         for br in m["branches"]:

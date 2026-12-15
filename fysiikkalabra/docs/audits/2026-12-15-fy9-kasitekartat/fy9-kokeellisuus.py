@@ -4,7 +4,7 @@ round of 2026-12-15). `python3 render.py fy9-kokeellisuus` draws and checks it.
 One experiment runs through the whole map: the acceleration of free fall from the period of a pendulum (the teacher's
 proposal; the unit's own text has no single running experiment, and its opening illustration is a pendulum). The
 pictures of one measurement share their numbers: the three timings and their mean (02.01, 02.03), the timing
-uncertainty against one and ten periods (02.02, 02.04), one data set and its fitted line (02.05, 02.06, 02.07)."""
+uncertainty against one and ten periods (02.02, 02.04; in seconds 0,2 s against 1,0 s and 10,0 s), one data set and its fitted line (02.05, 02.06, 02.07)."""
 from kasitekartta import *
 from yhteiset_mittaus import kulmakerroin, vakiotermi, hajonta, dot, FIT_WIDE
 
@@ -38,6 +38,14 @@ def _kaari(f, px, R, a0, a1, col=MUTED, w=1.1, dash="3 2", heads=False):
             for q in (1, -1): f.line(x, y, x + 5 * tx - q * 2.6 * ty, y + 5 * ty + q * 2.6 * tx, col, w, cap="round")
 
 
+def _kaarinuoli(f, px, R, a0, a1, col=INK, w=1.3):
+    """An arc arrow along the bob's path about the pivot (px, CEIL): from the angle a0 to a1, its head at a1."""
+    P = lambda a: (px + R * math.sin(math.radians(a)), CEIL + R * math.cos(math.radians(a)))
+    curve(f, [P(a0 + (a1 - a0) * i / 24) for i in range(25)], col, w)
+    s = 1 if a1 > a0 else -1; (x, y) = P(a1); tx, ty = s * math.cos(math.radians(a1)), -s * math.sin(math.radians(a1))      # the direction of travel at the tip
+    for q in (1, -1): f.line(x, y, x - 5.5 * tx - q * 2.8 * ty, y - 5.5 * ty + q * 2.8 * tx, col, w, cap="round")
+
+
 SMALL = 12                           # the small angle the pendulums are drawn at (fy9-aallot draws 8 degrees); the there-and-back picture uses 14
 
 
@@ -55,10 +63,11 @@ def p_muutettava(f):                 # the same pendulum at three lengths
         _heiluri(f, px, L, 0, 4); t(f, px + 4, CEIL + (L - 4) / 2 + 1, rf"{PIT}_{i + 1}", INK, "start")
 
 
-def p_mitattava(f):                  # one full swing there and back, timed with a stopwatch
-    px, L, deg = 30, 32, 14          # the two positions of the bob stay apart
+def p_mitattava(f):                  # one whole period, timed with a stopwatch: from one extreme position to the other, and back
+    px, L, deg = 30, 28, 18          # the two extreme positions of the bob stay apart
     _katto(f, 10, 50); _heiluri(f, px, L, -deg, 4.5, ghost=True); _heiluri(f, px, L, deg)
-    _kaari(f, px, L + 9, -deg, deg, INK, 1.2, None, heads=True)
+    _kaarinuoli(f, px, L + 9.5, deg, -deg)               # there: from the bob's extreme position to the other one (dashed)
+    _kaarinuoli(f, px, L + 17, -deg, deg)                # and back: a separate arrow, so that the two halves of the period are told apart
     stopwatch(f, 74, 24, 10); t(f, 74, 45, "T")
 
 
@@ -96,6 +105,7 @@ def p_tulos(f):                      # 02.03: the mean with its two-sided bar; o
 
 T1, N, REL = 7.8, 10, 0.2            # one period on the time scale of 02.02, the periods timed at once, and the timing uncertainty as a part of one period
 DT = REL * T1
+T_S = 1.0; DT_S = REL * T_S          # the same in seconds (the teacher's example, second check): a period of 1,0 s, timed to within 0,2 s
 PARANNUS_FRAME = (112, 60)
 
 
@@ -110,13 +120,14 @@ def p_parannus(f):                   # 02.02: the same timing uncertainty beside
     t(f, x0 + T1 + DT + 3, 15, r"\pm\Delta t", INK, "start", 12); t(f, x0 + N * T1 + DT, 23.5, r"\pm\Delta t", INK, "end", 12)
 
 
-def p_suhteellinen(f):               # 02.04: the two relative uncertainties of 02.02 as percent bars from one zero, on one scale
-    x0, unit = 28, 1.5               # the picture's width of one per cent
+SUHT_FRAME = (104, 60)
+def p_suhteellinen(f):               # 02.04: the two relative uncertainties of 02.02 as percent bars from one zero, on one scale; each row is named by the time measured
+    x0, unit = 40, 1.4               # the picture's width of one per cent, the same for both bars
     f.line(x0, 8, x0, 52, INK, 1.4, cap="round")
-    for y, k, name in ((20, 1, "T"), (40, N, rf"{N}T")):
-        pct = 100 * DT / (k * T1); w = pct * unit
+    for y, k in ((20, 1), (40, N)):
+        pct = 100 * DT_S / (k * T_S); w = pct * unit
         f.rect(x0, y - 5, w, 10, HEAT_LIGHT, HEAT, 1.4)
-        t(f, x0 - 4, y, name, INK, "end"); t(f, x0 + w + 3.5, y, rf"{figlib.fi(round(pct, 6))}\,\%", INK, "start")
+        t(f, x0 - 4, y, rf"{figlib.fi(k * T_S, 1)}\,\text{{s}}", INK, "end"); t(f, x0 + w + 3.5, y, rf"{figlib.fi(round(pct, 6))}\,\%", INK, "start")
 
 
 def p_kulmakerroin(f): kulmakerroin(f, PIT, "T^2", rf"\Delta {PIT}", r"\Delta(T^2)", FIT_WIDE[0])       # 02.05 (shared with 01.06)
@@ -148,7 +159,7 @@ MAINS = [
              "see": "fy9-aallot", "pic": p_malli}]},
         {"label": [T("vaatii, että nimetään")], "boxes": [
             {"k": "concept", "n": "muutettava suure", "c": [rf"\text{{heilurin pituus }}{PIT}\text{{:}}", T("monta arvoa laajalta väliltä")], "pic": p_muutettava},
-            {"k": "concept", "n": "mitattava suure", "c": [r"\text{jaksonaika }T\text{: edestakainen heilahdus}"], "pic": p_mitattava},
+            {"k": "concept", "n": "mitattava suure", "c": [r"\text{jaksonaika }T\text{ on yhden edestakaisen}", T("heilahduksen kesto")], "pic": p_mitattava},
             {"k": "concept", "n": "vakioitavat suureet", "c": [r"\text{heilahduskulma }\theta\text{ ja punnus }m\text{ samoina:}", T("vain yksi suure muuttuu kerrallaan")],
              "pic": p_vakioitavat}]},
     ]},
@@ -165,7 +176,7 @@ MAINS = [
              "pic": p_vakiotermi, "frame": FIT_WIDE}]},
         {"label": [T("päättyy, kun kulmakertoimelle"), T("annetaan")], "boxes": [
             {"k": "concept", "n": "fysikaalinen tulkinta", "f": [r"k = \frac{4\pi^2}{g}", r"g = \frac{4\pi^2}{k}"],
-             "c": [r"\Delta g\text{ jyrkimmästä ja loivimmasta suorasta;}", r"\text{tulos tukee mallia, jos }9{,}81\,\text{m/s}^2\text{ on välissä}"],
+             "c": [r"\text{vertailuarvo }9{,}81\,\text{m/s}^2\text{ on mittaustuloksen}", r"\text{epävarmuusvälillä }g \pm \Delta g"],
              "see": "fy9-mittaaminen", "pic": p_tulkinta}]},
     ]},
     {"title": ["TULOSTEN", "LUOTETTAVUUDEN", "ARVIOINTI"], "branches": [
@@ -177,7 +188,8 @@ MAINS = [
              "pic": p_systemaattinen}]},
         {"label": [T("laskee, kuinka suuri on")], "boxes": [
             {"k": "concept", "n": "suhteellinen epävarmuus", "f": r"\varepsilon = \frac{\Delta x}{|\bar{x}|}",
-             "c": [r"\text{tässä }x\text{ on mitattu aika: yhdestä}", r"\text{jaksosta }20\,\%\text{, kymmenestä }2\,\%"], "pic": p_suhteellinen}]},
+             "c": [r"\text{sama ajanoton epävarmuus }{\pm}0{,}2\,\text{s:}", r"\text{ajasta }1{,}0\,\text{s osuus on }20\,\%\text{, ajasta }10{,}0\,\text{s }2\,\%"],
+             "pic": p_suhteellinen, "frame": SUHT_FRAME}]},
         {"label": [T("päättyy perusteltuun"), T("ehdotukseen:")], "boxes": [
             {"k": "concept", "n": "mittausmenetelmän parantaminen", "f": r"T = \frac{t_{10}}{10}",
              "c": [T("kohdistuu suurimpaan virhelähteeseen:"), r"\text{sama }\Delta t\text{ jakautuu kymmenelle jaksolle}"], "pic": p_parannus, "frame": PARANNUS_FRAME}]},

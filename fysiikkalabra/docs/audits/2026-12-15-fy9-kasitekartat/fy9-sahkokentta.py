@@ -9,6 +9,7 @@ ARIA = ("Käsitekartta: sähkökenttä (varaus, sähkökentän voimakkuus ja voi
 
 POIKKEAMAT = {
     r"Q = \pm ne": "opettaja 2026-12-15: elektronin varaus on -e ja kuvan kappaleen Q = -4e; jaksossa Q = ne (suuruus)",
+    r"E = \frac{F_E}{|Q|}": "opettaja 2026-12-15 (toinen tarkistus): suuruusyhtälössä varauksen itseisarvo, koska F_E on voiman suuruus (Q ≠ 0); jaksossa E = F_E/Q",
     r"F_E = k\,\frac{|Q_1 Q_2|}{r^2}": "opettaja 2026-12-15: voiman suuruudessa varausten tulon itseisarvo; jaksossa ja MAFY:ssa ilman itseisarvoa",
     r"W = QU_{AB}": "jaksossa W = QU, missä U = U_AB = V_A - V_B; indeksi yhdistää työn pääkäsitteen kaavaan ja kuvan pisteisiin",
 }
@@ -45,12 +46,15 @@ def p_coulomb(f):                    # two like charges push each other apart wi
     t(f, xa, 51, "Q_1"); t(f, xb, 51, "Q_2")
 
 
-def p_homogeeninen(f):               # two plates, a homogeneous field from + to -, the distance d between the inner surfaces
-    plates_h(f, 14, 68, 18, 44)
-    for x in (21, 34, 48, 61): sign(f, x, 7.5); sign(f, x, 54, False)
-    for x in (30, 44, 58): vel(f, x, 22, x, 40, INK, 1.5)
-    t(f, 20, 31, r"\overline{E}")
-    dim_v(f, 76, 18, 44, "d")
+def p_homogeeninen(f):               # two plates, the field from + to - in their middle region, and d measured along the field
+    x0, x1, ya, yb = 8, 84, 18, 44                     # the plates' ends and their inner surfaces
+    plates_h(f, x0, x1, ya, yb)
+    for x in (16, 36, 56, 76): sign(f, x, 7.5); sign(f, x, 54, False)
+    for x in (30, 42, 54): vel(f, x, ya + 4, x, yb - 4, INK, 1.5)                             # only in the middle region: there the field is homogeneous
+    t(f, 20, (ya + yb) / 2, r"\overline{E}")
+    xd = 66                                            # d: from surface to surface, parallel to the field arrows and beside them (teacher 2026-12-15)
+    f.line(xd, ya + 1, xd, yb - 1, INK, 1.2); head(f, xd, ya + 0.6, 90, INK, 1.2, 4.5); head(f, xd, yb - 0.6, 270, INK, 1.2, 4.5)
+    t(f, xd + 6, (ya + yb) / 2, "d", INK, "start")     # a thin two-headed measure: the plates are its end marks
 
 
 def p_potentiaali(f):                # the potential falls along the field: A is higher than B, and the difference of the heights is U_AB
@@ -80,7 +84,7 @@ def p_kapasitanssi(f):               # plate area A, gap d, insulator between
     f.rect(18, 20, 52, 22, "#e7f0f9", None, 0)
     t(f, 46, 31, r"\varepsilon_\text{r}")
     dim_v(f, 77, 20, 42, "d")
-    f.line(11, 27.5, 24, 20.4, INK, 0.9); f.circle(24, 20.4, 1.1, INK); t(f, 7, 30, "A")      # A: the face of a plate that is towards the other plate
+    f.line(11, 27.5, 26, 18.2, INK, 0.9); f.circle(26, 18.2, 1.3, INK); t(f, 7, 30, "A")      # A: the pointer ends on the plate itself, at its face towards the other plate
 
 
 def p_energia(f): uq_area(f, "tri")
@@ -103,14 +107,14 @@ MAINS = [
             {"k": "concept", "n": "varaus", "f": r"Q = \pm ne",
              "c": [r"n\text{ ylimääräistä elektronia: }Q = -ne", r"\text{elektronin varaus on }{-}e"], "pic": p_varaus}]},
         {"label": [T("kohdistaa varaukseen voiman,"), T("jonka suuruuden määrää")], "boxes": [
-            {"k": "concept", "n": "sähkökentän voimakkuus", "f": [r"E = \frac{F_E}{Q}", r"\overline{F}_E = Q\overline{E}"],
-             "c": [T("positiiviseen varaukseen kentän suuntaan,"), T("negatiiviseen kenttää vastaan")], "pic": p_kentta}]},
+            {"k": "concept", "n": "sähkökentän voimakkuus", "f": [r"E = \frac{F_E}{|Q|}", r"\overline{F}_E = Q\overline{E}"],
+             "c": [r"F_E = \text{voiman suuruus, }Q \neq 0", r"Q > 0\text{: voima kentän suuntaan; }Q < 0\text{: vastaan}"], "pic": p_kentta}]},
         {"label": [T("välittää varausten välisen voiman;"), T("pistevarauksille lasketaan")], "boxes": [
             {"k": "law", "n": "Coulombin voiman suuruus", "f": r"F_E = k\,\frac{|Q_1 Q_2|}{r^2}",
              "c": [r"r = \text{varausten keskipisteiden väli}", T("samanmerkkiset hylkivät, erimerkkiset vetävät")], "pic": p_coulomb}]},
-        {"label": [T("on laajojen yhdensuuntaisten levyjen"), T("välissä vakio; siitä saadaan")], "boxes": [
+        {"label": [T("on levyjen keskialueella likimain"), T("homogeeninen; siitä saadaan")], "boxes": [
             {"k": "concept", "n": "jännite homogeenisessa sähkökentässä", "f": r"U = Ed",
-             "c": [T("vain yhdensuuntaisten levyjen välissä"), r"\text{kenttä osoittaa }{+}\text{ levystä }{-}\text{ levyyn}"], "pic": p_homogeeninen}]},
+             "c": [r"\text{kun }d\text{ mitataan kentän suuntaan}", r"\text{kenttä osoittaa }{+}\text{ levystä }{-}\text{ levyyn}"], "pic": p_homogeeninen}]},
     ]},
     {"title": ["JÄNNITE"], "f": r"U_{AB} = V_A - V_B", "branches": [
         {"label": [T("kertoo, kuinka paljon kahden"), T("pisteen välillä muuttuu")], "boxes": [
@@ -124,7 +128,7 @@ MAINS = [
     {"title": ["KONDENSAATTORI"], "f": r"Q = CU", "branches": [
         {"label": [T("varastoi samalla jännitteellä sitä"), T("enemmän varausta, mitä suurempi on")], "boxes": [
             {"k": "concept", "n": "levykondensaattorin kapasitanssi", "f": r"C = \varepsilon_0\varepsilon_\text{r}\,\frac{A}{d}",
-             "c": [r"A = \text{levyjen kohdakkain oleva pinta-ala}", r"d\text{ on pieni levyn kokoon verrattuna}"], "pic": p_kapasitanssi}]},
+             "c": [r"A = \text{levyjen päällekkäinen pinta-ala}", r"d\text{ on pieni levyn kokoon verrattuna}"], "pic": p_kapasitanssi}]},
         {"label": [T("varastoi kenttäänsä energiaa:"), T("kuvaajan pinta-alasta saadaan")], "boxes": [
             {"k": "concept", "n": "kondensaattorin energia", "f": [r"W = \frac{1}{2}QU", r"W = \frac{1}{2}CU^2"],
              "c": [r"(Q, U)\text{-kuvaajan alle jää kolmio:}", r"\text{ala on puolet tulosta }QU\text{, siksi kerroin }1/2"],
