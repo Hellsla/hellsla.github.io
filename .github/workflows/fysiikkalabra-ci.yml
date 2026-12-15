@@ -604,8 +604,8 @@ jobs:
     container: { image: "mcr.microsoft.com/playwright/python:v1.65.0-noble", options: "--ipc=host" }   # Chromium and its system packages preinstalled (see the header)
     timeout-minutes: 60
     steps:
-      - uses: actions/checkout@v4
-        with: { fetch-depth: 0, filter: "blob:none" }   # reviews.py verify re-derives carried reviews from history, and the build reads the exercises' reviewed version from it
+      - uses: actions/checkout@v4   # work queue 83.9: the whole history with contents; reviews.py verify reads thousands of old files and a blobless checkout fetched them one by one until the 60 minutes were out (run 49477868418)
+        with: { fetch-depth: 0 }   # reviews.py verify re-derives carried reviews from history, and the build reads the exercises' reviewed version from it
       - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"   # the container runs as root; the checkout belongs to the runner's user
         working-directory: .
       - uses: actions/setup-node@v4
