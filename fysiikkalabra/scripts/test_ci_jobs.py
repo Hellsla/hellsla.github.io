@@ -198,5 +198,16 @@ D = (HERE.parents[1] / ".github/workflows/ruukkilabra-deploy.yml").read_text()
 check("deploy: publishes the `site` artifact of the run's own head_sha after a passed run (a scoped run's site is whole)", "workflow_run.head_sha" in D and "name: site" in D and "conclusion == 'success'" in D and "event != 'pull_request'" in D)
 check("the deploy workflow never cancels a deploy that is running", "cancel-in-progress: false" in (HERE.parents[1] / ".github/workflows/ruukkilabra-deploy.yml").read_text())
 
+# work queue 83.9: every checkout that takes the history leaves the file contents out (`filter: "blob:none"`, 24 s against 110-140 s measured); only the jobs below read no history
+SHALLOW = {"checks-9", "checks-17"}
+for n, l in J.items():
+    body = "\n".join(l)
+    co = re.findall(r"uses: actions/checkout@v4(?:[^\n]*)\n(?:\s+with: (\{[^\n]*\}))?", body)
+    if not co: continue
+    withs = co[0]
+    deep = "fetch-depth: 0" in withs
+    check(f"{n}: a checkout with history is blobless (83.9)", (not deep) or 'filter: "blob:none"' in withs, withs)
+    check(f"{n}: history only where the job reads it (83.9)", deep != (n in SHALLOW), withs)
+
 print(f"\n{passed} passed, {failed} failed")
 sys.exit(1 if failed else 0)
