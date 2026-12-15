@@ -29,7 +29,7 @@ def p_systemaattinen(f):             # all results on the same side of the true 
 def p_k(f):                          # a fitted line and its slope triangle
     axes(f, "x", "y", 12, 54)
     f.line(12, 42, 82, 8, INK, 2.5)
-    for x, y in ((20, 46), (30, 36), (42, 34), (52, 20), (64, 20), (74, 10)): _dot(f, x, y)
+    for x, y in ((20, 41), (30, 31), (42, 29), (52, 20), (74, 10)): _dot(f, x, y)
     curve(f, [(24, 36), (64, 36), (64, 17)], INK, 1.5)
     t(f, 44, 46, r"\Delta x"); t(f, 70, 27, r"\Delta y", INK, "start")
 def p_b(f):                          # the intercept b on the vertical axis
@@ -38,9 +38,9 @@ def p_b(f):                          # the intercept b on the vertical axis
     dim_v(f, 28, 34, 54, "b")
 def p_dk(f):                         # the steepest and the shallowest line through the points
     axes(f, "x", "y", 14, 54)
-    f.line(30, 46, 60, 16, INK, 2.5); f.line(30, 36, 60, 28, INK, 2.5, "5 3")
-    for x, y in ((30, 41), (38, 34), (46, 31), (54, 22), (60, 22)): _dot(f, x, y)
-    t(f, 63, 11, r"k_\text{max}", INK, "start", 12); t(f, 63, 26, r"k_\text{min}", INK, "start", 12)
+    f.line(30, 48, 56, 22, INK, 2.5); f.line(30, 37, 56, 30.5, INK, 2.5, "5 3")
+    for x, y in ((30, 44), (38, 31), (46, 36), (54, 24)): _dot(f, x, y)
+    t(f, 59, 11, r"k_\text{max}", INK, "start", 12); t(f, 59, 26, r"k_\text{min}", INK, "start", 12)
 def p_st(f):                         # a curved (t, s) graph
     axes(f, "t", "s")
     curve(f, [(12 + 70 * u / 20, _para(u / 20)) for u in range(0, 21)], INK)
@@ -51,7 +51,7 @@ def p_t2s(f):                        # a straight (t^2, s) graph through the ori
 def p_tangentti(f):                  # a tangent to a (t, s) curve: its slope is the velocity
     axes(f, "t", "s")
     curve(f, [(12 + 70 * u / 20, _para(u / 20)) for u in range(0, 21)], INK)
-    vel(f, 32, 49.3, 76, 19.1); _dot(f, 54, 35.6, VELOCITY); t(f, 68, 42, "v", VELOCITY)
+    f.line(32, 49.3, 76, 19.1, VELOCITY, 2.5, cap="round"); _dot(f, 54, 35.6, VELOCITY); t(f, 68, 42, "v", VELOCITY)
 def p_ala(f):                        # the area under a (t, v) line
     f.path("M12,50 L76,14 L76,50 Z", COLD_LIGHT, COLD, 2)
     axes(f, "t", "v"); t(f, 62, 42, "s")

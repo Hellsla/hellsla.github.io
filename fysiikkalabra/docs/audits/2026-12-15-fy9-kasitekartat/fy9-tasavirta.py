@@ -22,13 +22,13 @@ def dot(f, x, y): f.circle(x, y, 2.6, INK)
 def p_virta(f):                      # charges move through a wire; ΔQ passes the cross-section in time Δt
     f.rect(6, 22, 80, 22, GREY, INK, 2, 2)
     f.line(46, 17, 46, 49, MUTED, 1.5, "4 3")
-    for x, y in ((16, 33), (30, 28), (62, 38), (76, 31)):
+    for x, y in ((14, 36), (28, 28), (62, 36), (78, 28)):
         f.circle(x, y, 4, HEAT_LIGHT, FORCE, 1.5)
-    vel(f, 50, 33, 66, 33, INK); t(f, 46, 10, r"\Delta Q"); t(f, 72, 49, "I", INK, "middle")
+    vel(f, 38, 33, 72, 33, INK); t(f, 46, 10, r"\Delta Q"); t(f, 56, 52, "I", INK, "middle")
 def p_resistanssi(f):                # a wire: length, cross-section area
-    f.rect(8, 10, 62, 24, GREY, INK, 2, 2)
-    f.path("M70,10 A6,12 0 0 1 70,34 A6,12 0 0 1 70,10 Z", "#cfd4da", INK, 2)
-    dim_h(f, 8, 70, 44, r"\ell", 10); t(f, 80, 22, "A", INK, "start"); t(f, 39, 22, r"\rho")
+    f.rect(8, 8, 62, 24, GREY, INK, 2, 2)
+    f.path("M70,8 A6,12 0 0 1 70,32 A6,12 0 0 1 70,8 Z", "#cfd4da", INK, 2)
+    dim_h(f, 8, 70, 40, r"\ell", 9); t(f, 80, 20, "A", INK, "start"); t(f, 39, 20, r"\rho")
 def p_jannitehavio(f):               # a resistor in a circuit: the voltage over it, the current through it
     w(f, (10, 20), (34, 20)); res(f, 46, 20, L=24); w(f, (58, 20), (78, 20), (78, 52), (10, 52), (10, 39)); w(f, (10, 33), (10, 20))
     cell(f, 10, 36); t(f, 46, 9, "R", INK, "middle", 12)
@@ -37,8 +37,8 @@ def p_napa(f):                       # the (I, U) graph of a battery: a falling 
     axes(f, "I", "U", x0=20); curve(f, [(20, 22), (76, 50)], INK, 3)
     t(f, 17, 22, "E", INK, "end")
 def p_sarja(f):                      # two resistors in series: one path, the same current
-    w(f, (10, 20), (20, 20)); res(f, 28, 20); w(f, (37, 20), (45, 20)); res(f, 53, 20); w(f, (62, 20), (68, 20), (68, 52), (10, 52), (10, 39)); w(f, (10, 33), (10, 20))
-    cell(f, 10, 36); t(f, 28, 9, "R_1", INK, "middle", 12); t(f, 53, 9, "R_2", INK, "middle", 12)
+    w(f, (10, 20), (18, 20)); res(f, 26, 20); w(f, (35, 20), (46, 20)); res(f, 55, 20); w(f, (64, 20), (68, 20), (68, 52), (10, 52), (10, 39)); w(f, (10, 33), (10, 20))
+    cell(f, 10, 36); t(f, 25, 9, "R_1", INK, "middle", 12); t(f, 56, 9, "R_2", INK, "middle", 12)
     vel(f, 75, 32, 75, 46, INK); t(f, 84, 39, "I", INK, "middle")
 def p_rinnan(f):                     # two resistors in parallel: two paths, the same voltage
     w(f, (10, 12), (62, 12)); w(f, (10, 52), (62, 52)); w(f, (10, 12), (10, 29)); w(f, (10, 35), (10, 52)); cell(f, 10, 32)
@@ -53,8 +53,8 @@ def p_kirchhoff1(f):                 # a junction: the current in equals the cur
 def p_kirchhoff2(f):                 # a loop travelled once: the potential rises and falls, the sum is zero
     w(f, (12, 14), (22, 14)); res(f, 31, 14, L=18); w(f, (40, 14), (52, 14)); res(f, 61, 14, L=18); w(f, (70, 14), (78, 14), (78, 52), (12, 52), (12, 36)); w(f, (12, 30), (12, 14))
     cell(f, 12, 33)
-    f.path("M52,28 A13,13 0 1 1 38,37", "none", MUTED, 2); f.path("M32,31 L40,32 L37,40 Z", MUTED)
-    t(f, 45, 34, r"\Sigma", INK, "middle", 12)
+    f.path("M35.5,30.5 A11,11 0 1 1 35.5,41.5", "none", MUTED, 2); f.path("M33,46 L38,44.5 L33.5,40 Z", MUTED)
+    t(f, 46, 36, r"\Sigma", INK, "middle", 12)
 def p_teho(f):                       # a lamp lit by a cell: the voltage over it and the current through it
     w(f, (10, 18), (30, 18)); f.circle(42, 18, 9, WHITE, INK, 2)
     for d in (-6.4, 6.4): f.line(42 - 6.4, 18 + d, 42 + 6.4, 18 - d, INK, 1.5)
@@ -75,7 +75,7 @@ def p_akku(f):                       # a battery stores the energy W = UQ
 
 MAINS = [
     {"title": ["VIRTA JA", "JÄNNITE"], "branches": [
-        {"label": [T("kulkee ajassa Δt")], "boxes": [
+        {"label": [r"\text{varaus }\Delta Q\text{ kulkee}", r"\text{ajassa }\Delta t"], "boxes": [
             {"k": "concept", "n": "sähkövirta", "f": r"I = \frac{\Delta Q}{\Delta t}", "pic": p_virta}]},
         {"label": [T("riippuu johtimen mitoista"), T("ja aineesta")], "boxes": [
             {"k": "concept", "n": "resistanssi", "f": r"R = \rho\,\frac{\ell}{A}", "pic": p_resistanssi},

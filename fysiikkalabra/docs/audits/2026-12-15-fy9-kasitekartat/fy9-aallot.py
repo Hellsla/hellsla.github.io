@@ -18,31 +18,28 @@ def p_jousivoima(f):                 # a mass on a spring pulled to the right: t
     curve(f, pts, INK, 2)
     crate(f, 50, 36, 24, 20)
     f.line(48, 10, 48, 42, MUTED, 1.2, "3 3")
-    force(f, 62, 26, 40, 26); t(f, 44, 15, r"\overline{F}", FORCE)
+    force(f, 62, 26, 40, 26); t(f, 30, 20, r"\overline{F}", FORCE)
     dim_h(f, 48, 62, 43, "x", 9)
 def p_jakso_jousi(f):                # the (t, x) graph of the spring oscillator, one period marked
-    axes(f, "t", "x", y0=30, y1=5)
-    sine(f, 12, 76, 30, 14, 32, 0, COLD)
-    dim_h(f, 12, 44, 51, "T", 0) if False else None
-    f.line(12, 49, 44, 49, INK, 1.5)
-    for xx in (12, 44): f.line(xx, 45, xx, 53, INK, 1.5)
-    t(f, 28, 38, "T", INK)
+    axes(f, "t", "x", y0=26, y1=5)
+    sine(f, 12, 76, 26, 11, 32, math.pi, COLD)
+    f.line(12, 46, 44, 46, INK, 1.5)
+    for xx in (12, 44): f.line(xx, 42, xx, 50, INK, 1.5)
+    t(f, 28, 55, "T", INK)
 def p_heiluri(f):                    # a pendulum of length l swung by the angle theta
     f.line(24, 6, 68, 6, INK, 3)
     f.line(46, 6, 46, 56, MUTED, 1.5, "4 3")
-    a = math.radians(28); bx, by = 46 + 42 * math.sin(a), 6 + 42 * math.cos(a)
+    a = math.radians(35); bx, by = 46 + 42 * math.sin(a), 6 + 42 * math.cos(a)
     f.line(46, 6, bx, by, INK, 1.8); ball(f, bx, by, 6)
-    f.path(f"M46,22 A16,16 0 0 0 {n(46 + 16 * math.sin(a))},{n(6 + 16 * math.cos(a))}", "none", INK, 1.5)
-    t(f, 53, 31, r"\theta", INK, "start"); t(f, 28, 30, "l", INK, "end")
+    f.path(f"M46,34 A28,28 0 0 0 {n(46 + 28 * math.sin(a))},{n(6 + 28 * math.cos(a))}", "none", INK, 1.5)
+    t(f, 51, 21, r"\theta", INK); t(f, 34, 34, "l", INK, "end")
 def p_aalto(f):                      # a travelling wave: the wavelength and the velocity
     f.line(6, 30, 86, 30, RULE, 1.5)
-    sine(f, 8, 84, 30, 11, 38, 0, COLD)
-    dim_h(f, 8, 46, 49, r"\lambda", 0) if False else None
+    sine(f, 8, 84, 30, 8, 38, 0, COLD)
     f.line(8, 50, 46, 50, INK, 1.5)
     for xx in (8, 46): f.line(xx, 46, xx, 54, INK, 1.5)
-    t(f, 27, 40, r"\lambda", INK, "middle")
-    vel(f, 54, 10, 82, 10); t(f, 68, 20, "", VELOCITY) if False else None
-    t(f, 68, 20, r"v", VELOCITY)
+    t(f, 27, 43, r"\lambda", INK)
+    vel(f, 50, 12, 76, 12); t(f, 83, 12, "v", VELOCITY)
 def _two_sources(f):
     for y in (14, 46):
         f.circle(10, y, 3.5, INK); f.line(10, y, 62, 30, MUTED, 1.5)
@@ -53,12 +50,12 @@ def p_vahvistaa(f):
 def p_heikentaa(f):
     _two_sources(f); f.line(68, 30, 88, 30, COLD, 2.5)
 def p_kieli(f):                      # a string fixed at both ends: a standing wave, length L
-    sine(f, 10, 82, 28, 14, 144, 0, COLD, 2.5)
-    sine(f, 10, 82, 28, -14, 144, 0, COLD, 2.5)
-    for x in (10, 46, 82): f.circle(x, 28, 3, INK)
-    f.line(10, 48, 82, 48, INK, 1.5)
-    for xx in (10, 82): f.line(xx, 44, xx, 52, INK, 1.5)
-    t(f, 46, 38, "L", INK)
+    sine(f, 10, 82, 26, 12, 144, 0, COLD, 2.5)
+    sine(f, 10, 82, 26, -12, 144, 0, COLD, 2.5)
+    for x in (10, 46, 82): f.circle(x, 26, 3, INK)
+    f.line(10, 45, 82, 45, INK, 1.5)
+    for xx in (10, 82): f.line(xx, 41, xx, 49, INK, 1.5)
+    t(f, 46, 54, "L", INK)
 def p_putki(f):                      # a pipe closed at the right end: an antinode at the open end, a node at the closed
     f.rect(8, 14, 74, 28, WHITE, INK, 2.5, 2)
     f.line(8, 15, 8, 41, WHITE, 4)                    # the open end
@@ -73,19 +70,14 @@ def p_huojunta(f):                   # two nearly equal frequencies: the loudnes
     env = lambda x: abs(math.cos(math.pi * (x - 6) / 40))
     sine(f, 6, 86, 30, 20, 6, 0, COLD, 1.3, env, 0.75)
     for sg in (1, -1): curve(f, [(x, 30 - sg * 20 * env(x)) for x in range(6, 87, 2)], HEAT, 1.8, dash="4 3")
-def _doppler(f, sgn):
-    for k, (cx, r) in enumerate(((46 - sgn * 24, 7), (46 - sgn * 17, 14), (46 - sgn * 8, 22), (46 + sgn * 4, 31)) if False else ()): pass
-    x0 = 52 + sgn * 0
-    for r, cx in ((8, 46 + sgn * 22), (16, 46 + sgn * 11), (24, 46), (32, 46 - sgn * 11)):
-        f.circle(cx, 30, r, "none", COLD, 1.8)
 def p_kohti(f):                      # the source moves right, towards the ear: the fronts are close together ahead of it
-    for r, cx in ((6, 52), (14, 44), (22, 36), (30, 28)): f.circle(cx, 30, r, "none", COLD, 1.8)
+    for r in (6, 12, 18): f.circle(52 - 0.5 * r, 30, r, "none", COLD, 1.8)
     f.circle(52, 30, 3.5, INK)
-    vel(f, 56, 10, 82, 10); t(f, 70, 20, r"v_\text{L}", VELOCITY, size=12)
+    vel(f, 50, 8, 76, 8); t(f, 72, 52, r"v_\text{L}", VELOCITY)
 def p_pois(f):                       # the source moves left, away from the ear on the right: the fronts are sparse there
-    for r, cx in ((6, 40), (14, 48), (22, 56), (30, 64)): f.circle(cx, 30, r, "none", COLD, 1.8)
+    for r in (6, 12, 18): f.circle(40 + 0.5 * r, 30, r, "none", COLD, 1.8)
     f.circle(40, 30, 3.5, INK)
-    vel(f, 36, 10, 10, 10); t(f, 22, 20, r"v_\text{L}", VELOCITY, size=12)
+    vel(f, 42, 8, 16, 8); t(f, 20, 52, r"v_\text{L}", VELOCITY)
 def p_intensiteetti(f):              # the power P of a point source spreads over the area A
     f.circle(10, 30, 3.5, INK); t(f, 10, 44, "P", INK)
     f.line(10, 30, 72, 12, MUTED, 1.5); f.line(10, 30, 72, 48, MUTED, 1.5); f.line(10, 30, 72, 30, MUTED, 1.5)

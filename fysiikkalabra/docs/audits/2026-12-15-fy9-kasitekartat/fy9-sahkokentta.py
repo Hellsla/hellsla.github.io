@@ -38,7 +38,7 @@ def p_kapasitanssi(f):               # plate area A, gap d, insulator between
     f.rect(14, 22, 64, 22, "#e7f0f9", None, 0)
     t(f, 46, 33, r"\varepsilon_\text{r}"); t(f, 46, 7, "A")
     f.line(82, 22, 82, 44, INK, 1.5); f.line(78, 22, 86, 22, INK, 1.5); f.line(78, 44, 86, 44, INK, 1.5)
-    t(f, 82, 52, "d")
+    t(f, 82, 51, "d")
 def p_energia(f):                    # the (Q, U) graph is a straight line: the area is the energy W
     axes(f, "Q", "U"); f.path("M12,50 L70,14 L70,50 Z", HEAT_LIGHT, HEAT, 2); t(f, 58, 40, "W")
 def p_lapilyonti(f):                 # a spark jumps across the gap

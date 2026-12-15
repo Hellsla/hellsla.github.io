@@ -23,38 +23,32 @@ def p_kvanttihyppy(f):               # two energy levels and a photon leaving in
     f.path("M64,15 Q71,23 64,31 Q57,39 64,47", "none", HEAT, 2.5); f.path("M64,47 l-4,-8 l8,0 z", HEAT)
     t(f, 72, 31, "hf", HEAT, "start")
 def p_aktiivisuus(f):                # many nuclei, radiation leaves them: how many decays per second
-    for x, y in ((12, 22), (22, 16), (30, 24), (16, 31), (26, 34), (34, 14), (36, 33), (20, 42), (31, 44)):
+    for x, y in ((12, 17), (22, 11), (30, 19), (16, 26), (26, 29), (34, 9), (36, 28), (20, 37), (31, 39)):
         f.circle(x, y, 4, COLD_LIGHT, VELOCITY, 1.5)
     f.arrow(46, 24, 80, 8, HEAT, 2.5, 8); f.arrow(46, 38, 80, 54, HEAT, 2.5, 8)
-    t(f, 24, 53, "N", INK); t(f, 74, 31, "A", HEAT)
+    t(f, 24, 49, "N", INK); t(f, 74, 31, "A", HEAT)
 def p_hajoamisvakio(f):              # N(t) falls to half in the half-life
-    x0, y0 = 12, 44
+    x0, y0 = 12, 40
     vel(f, x0, y0, 88, y0, INK); vel(f, x0, y0, x0, 5, INK)
     t(f, 86, y0 - 10, "t", INK, "end", 12); t(f, x0 + 6, 11, "N", INK, "start", 12)
-    pts = [(x0 + 72 * i / 40, y0 - 34 * math.exp(-0.0289 * 72 * i / 40)) for i in range(41)]
+    pts = [(x0 + 72 * i / 40, y0 - 30 * math.exp(-0.0289 * 72 * i / 40)) for i in range(41)]
     curve(f, [(x0 + 4, 10)] + pts[1:] if False else pts, COLD, 2.5)
-    xh = x0 + 24; yh = y0 - 17
+    xh = x0 + 24; yh = y0 - 15
     f.line(x0, yh, xh, yh, MUTED, 1.2, "3 3"); f.line(xh, yh, xh, y0, MUTED, 1.2, "3 3")
-    dim_h(f, x0, xh, 51, r"T_{1/2}", dy=7)
+    dim_h(f, x0, xh, 44, r"T_{1/2}", dy=6)
 def p_massaero(f):                   # the starting masses outweigh the products: the difference is Δm
-    f.line(8, 44, 60, 44, INK, 2, cap="round")
-    f.rect(10, 12, 18, 32, COLD_LIGHT, INK, 2, 1); f.rect(40, 24, 18, 20, SAND_LIGHT, INK, 2, 1)
-    f.line(28, 12, 66, 12, MUTED, 1.2, "3 3"); f.line(58, 24, 66, 24, MUTED, 1.2, "3 3")
-    dim_v(f, 63, 12, 24, r"\Delta m", 1)
-    f.arrow(14, 52, 54, 52, MUTED, 2, 7) if False else None
-def p_energia(f):                    # a nucleus splits and energy leaves
-    f.circle(18, 30, 11, COLD_LIGHT, INK, 2)
-    f.arrow(34, 30, 46, 30, MUTED, 2.5, 7)
-    f.circle(58, 21, 6, COLD_LIGHT, INK, 2); f.circle(58, 39, 6, COLD_LIGHT, INK, 2)
-    wave(f, 68, 88, 30, 3.5, 9, HEAT, 2.2); t(f, 78, 14, "E", HEAT)
+    f.line(6, 46, 54, 46, INK, 2, cap="round")
+    f.rect(8, 12, 18, 34, COLD_LIGHT, INK, 2, 1); f.rect(34, 24, 18, 22, SAND_LIGHT, INK, 2, 1)
+    f.line(26, 12, 58, 12, MUTED, 1.2, "3 3"); f.line(52, 24, 58, 24, MUTED, 1.2, "3 3")
+    dim_v(f, 58, 12, 24, r"\Delta m", 1)
 def p_ekviv(f):                      # alpha, beta and gamma radiation, weighted differently
     f.arrow(26, 12, 46, 12, HEAT, 5, 8); t(f, 14, 12, r"\alpha", HEAT)
     f.arrow(26, 30, 66, 30, VELOCITY, 3, 8); t(f, 14, 30, r"\beta", VELOCITY)
     wave(f, 26, 80, 48, 4, 14, COLD, 2.2); f.path("M84,48 l-8,-4 l0,8 z", COLD); t(f, 14, 48, r"\gamma", COLD)
 def p_heikeneminen(f):               # a wide beam in, a weaker one out of a layer of thickness x
-    f.rect(34, 4, 24, 38, GREY, INK, 2, 2)
-    f.arrow(6, 23, 33, 23, COLD, 6, 10); f.arrow(59, 23, 86, 23, COLD, 2.5, 8)
-    t(f, 18, 10, r"I_0", COLD); t(f, 74, 12, "I", COLD); dim_h(f, 34, 58, 48, "x", dy=7)
+    f.rect(34, 4, 24, 32, GREY, INK, 2, 2)
+    f.arrow(6, 20, 33, 20, COLD, 6, 10); f.arrow(59, 20, 86, 20, COLD, 2.5, 8)
+    t(f, 18, 10, r"I_0", COLD); t(f, 74, 12, "I", COLD); dim_h(f, 34, 58, 42, "x", dy=7)
 def p_pistemainen(f):                # a point source radiates in all directions; spheres of radius r and 2r
     f.circle(10, 30, 4, HEAT, INK, 1.5)
     for ang in (-20, 0, 20):
@@ -78,9 +72,8 @@ MAINS = [
             {"k": "concept", "n": "aktiivisuus", "f": r"A = \lambda N", "pic": p_aktiivisuus}]},
         {"label": [T("nopeus riippuu"), T("puoliintumisajasta")], "boxes": [
             {"k": "concept", "n": "hajoamisvakio", "f": r"\lambda = \frac{\ln 2}{T_{1/2}}", "pic": p_hajoamisvakio}]},
-        {"label": [T("ydinreaktiossa massa"), T("pienenee")], "boxes": [
-            {"k": "concept", "n": "massaero", "f": r"\Delta m = m_\text{lähtöaineet} - m_\text{tuotteet}", "pic": p_massaero},
-            {"k": "law", "n": "vapautuva energia", "f": r"E = \Delta m c^2", "arrow": True, "pic": p_energia}]},
+        {"label": [T("ydinreaktion massaero"), T("vapauttaa energiaa")], "boxes": [
+            {"k": "law", "n": "vapautuva energia", "f": r"E = \Delta m c^2", "pic": p_massaero}]},
     ]},
     {"title": ["SÄTEILY"], "f": r"D = \frac{E}{m}", "branches": [
         {"label": [T("painotetaan"), T("säteilylajilla")], "boxes": [
