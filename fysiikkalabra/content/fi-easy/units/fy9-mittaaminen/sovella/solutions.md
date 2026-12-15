@@ -954,7 +954,13 @@ joten $T = \sqrt{6{,}06\,\text{s}^2} \approx 2{,}5\,\text{s}$.
 
 Arvio on ekstrapolointi: $1{,}50\,\text{m}$ on $\tfrac{1{,}50}{0{,}80} \approx 1{,}9$-kertainen suurimpaan mitattuun pituuteen nähden, joten tulos on mallin ennuste. Se on kohtuullisen luotettava, koska ekstrapolointi on alle kaksinkertainen ja pisteet ovat hyvin suoralla. Malli pätee vain pienillä heilahduskulmilla, alle noin $10^\circ$, ja kun lanka on kevyt ja kuula pieni. Suurella heilahduskulmalla jaksonaika on pidempi kuin malli antaa, joten kulmakerroin kasvaa ja $g$ saadaan liian pieneksi.
 
-Järkevyys: teoriasta $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1{,}50/9{,}81}\,\text{s} \approx 2{,}46\,\text{s}$. Arvio $2{,}5\,\text{s}$ sopii tähän.
+Järkevyys: teoriasta $$
+\begin{aligned}
+T &= 2\pi\sqrt{L/g} \\
+&= 2\pi\sqrt{1{,}50/9{,}81}\,\text{s} \\
+&\approx 2{,}46\,\text{s}
+\end{aligned}
+$$. Arvio $2{,}5\,\text{s}$ sopii tähän.
 
 ### Yleisiä virheitä
 - a-kohdassa piirretään $(L,\ T)$-kuvaaja ja sovitetaan siihen suora, tai pituutta ei muuteta metreiksi.

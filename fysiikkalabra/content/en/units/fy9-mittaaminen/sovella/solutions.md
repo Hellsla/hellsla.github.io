@@ -954,7 +954,13 @@ so $T = \sqrt{6.06\,\text{s}^2} \approx 2.5\,\text{s}$.
 
 The estimate is an extrapolation: $1.50\,\text{m}$ is $\tfrac{1.50}{0.80} \approx 1.9$ times the greatest measured length, so the result is a prediction of the model. It is fairly reliable, because the extrapolation is less than double and the points lie well on a line. The model holds only for small amplitudes, below about $10^\circ$, with a light string and a small bob. At a large amplitude the period is longer than the model gives, so the slope grows and $g$ comes out too small.
 
-Reasonableness: from theory $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1.50/9.81}\,\text{s} \approx 2.46\,\text{s}$, so the estimate $2.5\,\text{s}$ fits.
+Reasonableness: from theory $$
+\begin{aligned}
+T &= 2\pi\sqrt{L/g} \\
+&= 2\pi\sqrt{1.50/9.81}\,\text{s} \\
+&\approx 2.46\,\text{s}
+\end{aligned}
+$$, so the estimate $2.5\,\text{s}$ fits.
 
 ### Yleisiä virheitä
 - In part a an $(L,\ T)$ graph is drawn and a line is fitted to it, or the length is not converted to metres.

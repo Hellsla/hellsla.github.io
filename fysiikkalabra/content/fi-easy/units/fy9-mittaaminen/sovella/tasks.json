@@ -474,7 +474,7 @@
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$m = \\rho V$ ilman mittalasin massaa. Koska $1{,}50\\,\\text{l} = 1500\\,\\text{cm}^3$, saadaan $m \\approx 0{,}919\\,\\text{g/cm}^3 \\cdot 1500\\,\\text{cm}^3 \\approx 1{,}38\\,\\text{kg}$."
+              "detail": "$m = \\rho V$ ilman mittalasin massaa. Koska $1{,}50\\,\\text{l} = 1500\\,\\text{cm}^3$, saadaan $$\n\\begin{aligned}\nm &\\approx 0{,}919\\,\\text{g/cm}^3 \\cdot 1500\\,\\text{cm}^3 \\\\\n&\\approx 1{,}38\\,\\text{kg}\n\\end{aligned}\n$$."
             },
             {
               "key": "assumptions",
@@ -1349,7 +1349,7 @@
             {
               "key": "reasonableness",
               "points": 1,
-              "detail": "Tarkistus teoriasta: $T = 2\\pi\\sqrt{L/g} = 2\\pi\\sqrt{1{,}50/9{,}81}\\,\\text{s} \\approx 2{,}46\\,\\text{s}$. Arvio $2{,}5\\,\\text{s}$ sopii tähän."
+              "detail": "Tarkistus teoriasta: $$\n\\begin{aligned}\nT &= 2\\pi\\sqrt{L/g} \\\\\n&= 2\\pi\\sqrt{1{,}50/9{,}81}\\,\\text{s} \\\\\n&\\approx 2{,}46\\,\\text{s}\n\\end{aligned}\n$$. Arvio $2{,}5\\,\\text{s}$ sopii tähän."
             }
           ]
         }
