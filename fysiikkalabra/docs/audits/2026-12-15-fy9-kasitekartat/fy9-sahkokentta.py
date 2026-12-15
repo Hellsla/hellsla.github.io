@@ -10,7 +10,6 @@ ARIA = ("Käsitekartta: sähkökenttä (varaus, sähkökentän voimakkuus ja voi
 POIKKEAMAT = {
     r"Q = \pm ne": "opettaja 2026-12-15: elektronin varaus on -e ja kuvan kappaleen Q = -4e; jaksossa Q = ne (suuruus)",
     r"F_E = k\,\frac{|Q_1 Q_2|}{r^2}": "opettaja 2026-12-15: voiman suuruudessa varausten tulon itseisarvo; jaksossa ja MAFY:ssa ilman itseisarvoa",
-    r"\overline{F}_E = Q\overline{E}": "jaksossa tekstin sisällä vektoriyhtälönä; tässä omana rivinään, koska se kertoo voiman suunnan",
     r"W = QU_{AB}": "jaksossa W = QU, missä U = U_AB = V_A - V_B; indeksi yhdistää työn pääkäsitteen kaavaan ja kuvan pisteisiin",
 }
 
