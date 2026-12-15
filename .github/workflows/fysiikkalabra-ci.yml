@@ -76,6 +76,11 @@
 # qa recomputes the mode itself and fails if the mode job claimed a lighter one, and fails when a job that must have run was skipped.
 # Inside a full run scripts/ci_scope.py now tests only SMOKE_LIGHT (three pages) plus the pages the renders differ in for a LOCAL shared change: a
 # scripts/test_*.py that opens no browser, a new tyokalut/ file, added lang keys (see its header); every other shared change tests SMOKE as before.
+# Mode `reuse` (work queue 83.8a, teacher 2026-12-14 "joo", B 431, and B 432 "ajo automaattisesti yöllä"; scripts/ci_reuse.py): a pull request that changes anything shared now tests the WHOLE
+# site in its own run (ci_scope.py: `full`; before it tested the SMOKE sample and main then tested everything again). When that run passes, its `qa` job uploads the artifact
+# `tested-<tree>` (the tree of the commit it tested). A push to main whose `HEAD^{tree}` is that very tree has nothing left to test: the mode is `reuse`, and the run does only `mode`,
+# `plan` (it builds the site), `site` (the artifact the deploy publishes, built from this commit as always) and `qa`; every other job is skipped. Every other push, the nightly run
+# (01:30 UTC, automatic) and a manual run are `full` as before and are never `reuse`; a red nightly run is a red main. `qa` decides again, itself, and fails a `reuse` it cannot confirm.
 # The checks need about 20 core-hours for the whole site. As one job on one core a full run did not fit into the six
 # hours a job may take, and a failing simulation kept every later check from running. Each job fails on its own now.
 name: fysiikkalabra-ci
@@ -120,28 +125,32 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 defaults: { run: { working-directory: fysiikkalabra, shell: "bash -e {0}" } }   # bash as before: a container job would otherwise run its steps with sh
 jobs:
-  mode:   # draft, docs or full (see the header); a few seconds, no build
+  mode:   # draft, docs, full or reuse (see the header); a few seconds, no build
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    permissions: { contents: read, actions: read }   # work queue 83.8a: a push to main looks for the artifact `tested-<tree>` of a passed pull request run
     outputs:
       mode: ${{ steps.m.outputs.mode }}
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 0 }
       - id: m
-        env: { EVENT: "${{ github.event_name }}", BASE_REF: "${{ github.base_ref }}", DRAFT: "${{ github.event.pull_request.draft }}" }
+        env: { EVENT: "${{ github.event_name }}", BASE_REF: "${{ github.base_ref }}", DRAFT: "${{ github.event.pull_request.draft }}", GH_TOKEN: "${{ github.token }}", REPO: "${{ github.repository }}" }
         run: |
           mode=full; echo "full run ($EVENT)" > /tmp/mode.txt
           if [ "$EVENT" = pull_request ]; then
             if git rev-parse -q --verify HEAD^2 > /dev/null; then base="HEAD^1"; else base="origin/$BASE_REF"; fi   # as in the plan job
             mode=$(python3 scripts/ci_scope.py --mode "$base" --draft "$DRAFT" 2> /tmp/mode.txt) || { mode=full; echo "scripts/ci_scope.py --mode failed: full run" > /tmp/mode.txt; }
+          elif [ "$EVENT" = push ]; then   # work queue 83.8a: only a push to main, never the nightly run or a manual run, and only a tree that a passed whole-site pull request run tested
+            tree=$(git rev-parse 'HEAD^{tree}')
+            if [ "$(python3 scripts/ci_reuse.py decide --event "$EVENT" --tree "$tree" --repo "$REPO" 2> /tmp/mode.txt)" = true ]; then mode=reuse; fi
           fi
-          case "$mode" in full|docs|draft) ;; *) mode=full; echo "unknown mode: full run" >> /tmp/mode.txt;; esac
+          case "$mode" in full|docs|draft|reuse) ;; *) mode=full; echo "unknown mode: full run" >> /tmp/mode.txt;; esac
           echo "mode=$mode" >> "$GITHUB_OUTPUT"
           { echo "### CI mode: $mode"; sed 's/^/    /' /tmp/mode.txt; } | tee -a "$GITHUB_STEP_SUMMARY"
   light:   # what a draft and a documentation pull request run instead of the full set: cheap, no build, no browser
     needs: mode
-    if: needs.mode.outputs.mode != 'full'
+    if: needs.mode.outputs.mode == 'draft' || needs.mode.outputs.mode == 'docs'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -153,7 +162,7 @@ jobs:
       - name: one Playwright version in requirements-ci.txt, the workflow's images and the instructions
         run: python scripts/ci_env.py check
       - name: the scope and plan unit tests (ci_scope.py, ci_parallel.py), the removal check's tests
-        run: python scripts/test_ci_scope.py && python scripts/test_ci_scope_built.py && python scripts/test_check_site_removals.py && python scripts/test_ci_jobs.py
+        run: python scripts/test_ci_scope.py && python scripts/test_ci_scope_built.py && python scripts/test_check_site_removals.py && python scripts/test_ci_jobs.py && python scripts/test_ci_reuse.py
       - name: no tracked site/ and no tracked generated files (as in the plan job)
         run: |
           n=$(git ls-files fysiikkalabra/site fysiikkalabra/docs/figures/catalog.json fysiikkalabra/docs/assessment fysiikkalabra/docs/coverage fysiikkalabra/palautus/apps-script/Tehtavat.gs fysiikkalabra/palautus/apps-script/Virhe.gs 'fysiikkalabra/palautus/arviointi-*.html' | wc -l)
@@ -227,10 +236,11 @@ jobs:
         with: { node-version: "22" }
       - name: which commit the renders are compared with (the pull request's base, on main the last passed commit; none means a full run; work queue 83.4, found first so that the base build starts with the head build)
         id: base
-        env: { GH_TOKEN: "${{ github.token }}" }
+        env: { GH_TOKEN: "${{ github.token }}", MODE: "${{ needs.mode.outputs.mode }}" }
         run: |
           base=""
-          if [ "${{ github.event_name }}" = pull_request ]; then if git rev-parse -q --verify HEAD^2 > /dev/null; then base="HEAD^1"; else base="origin/${{ github.base_ref }}"; fi   # HEAD is the merge commit GitHub made when the branch was pushed: its first parent is the base that merge used; origin/main may have moved on while the run waited, which made every queued pull request look as if it removed the newer pages (2026-12-10)
+          if [ "$MODE" = reuse ]; then echo "reuse run: this tree was tested whole by a pull request run (scripts/ci_reuse.py); no comparison build" > /tmp/base-note.txt   # work queue 83.8a: the scope is not read, qa gates nothing of the browser
+          elif [ "${{ github.event_name }}" = pull_request ]; then if git rev-parse -q --verify HEAD^2 > /dev/null; then base="HEAD^1"; else base="origin/${{ github.base_ref }}"; fi   # HEAD is the merge commit GitHub made when the branch was pushed: its first parent is the base that merge used; origin/main may have moved on while the run waited, which made every queued pull request look as if it removed the newer pages (2026-12-10)
           elif [ "${{ github.event_name }}" = push ]; then
             # work queue 83.3: a push to main is compared with the LAST COMMIT OF MAIN WHOSE RUN PASSED, so every commit since it counts, also one whose run was
             # replaced by a newer waiting run (concurrency) or failed. the `before` of the push event is the previous push, which may never have been tested. A passed run
@@ -416,6 +426,8 @@ jobs:
         run: python scripts/test_ci_scope.py
       - name: the checks are divided between the jobs without losing or repeating one, qa waits for every job, a push of documentation only starts no run (work queue 83.2)
         run: python scripts/test_ci_jobs.py
+      - name: mode reuse, the decision and qa's verdict (a push to main whose tree a passed whole-site pull request run tested; work queue 83.8a)
+        run: python scripts/test_ci_reuse.py
       - name: a check that ran nothing is red (ci_ran.py, test_oikotiet.py on an empty or missing built directory; work queue 83.7)
         run: python scripts/test_ci_ran.py
       - name: the shared build artifact's manifest (a missing, extra or changed file fails the job that downloaded it; two renders of one commit are compared; work queue 83.4b)
@@ -942,6 +954,7 @@ jobs:
     if: always()
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    permissions: { contents: read, actions: read }   # work queue 83.8a: a `reuse` is confirmed against the artifact list and the pull request run
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 0 }   # the mode is recomputed from the diff
@@ -950,10 +963,14 @@ jobs:
       - run: pip install markdown
       - name: the mode of this run (a draft fails qa on purpose, docs only if the diff is documentation as recomputed here, anything else is full)
         id: mode
-        env: { CLAIMED: "${{ needs.mode.outputs.mode }}", EVENT: "${{ github.event_name }}", BASE_REF: "${{ github.base_ref }}", DRAFT: "${{ github.event.pull_request.draft }}" }
+        env: { CLAIMED: "${{ needs.mode.outputs.mode }}", EVENT: "${{ github.event_name }}", BASE_REF: "${{ github.base_ref }}", DRAFT: "${{ github.event.pull_request.draft }}", GH_TOKEN: "${{ github.token }}", REPO: "${{ github.repository }}" }
         run: |
-          case "$CLAIMED" in full|docs|draft) ;; *) echo "::error::the mode job gave no mode ($CLAIMED): qa cannot pass"; exit 1;; esac
-          if [ "$CLAIMED" != full ]; then   # a lighter run than full must be one this job would also choose
+          case "$CLAIMED" in full|docs|draft|reuse) ;; *) echo "::error::the mode job gave no mode ($CLAIMED): qa cannot pass"; exit 1;; esac
+          if [ "$CLAIMED" = reuse ]; then   # work queue 83.8a: a push to main whose tree a passed whole-site pull request run tested; qa decides again and fails what it cannot confirm
+            [ "$EVENT" = push ] || { echo "::error::mode reuse on a $EVENT run"; exit 1; }
+            tree=$(git rev-parse 'HEAD^{tree}')
+            [ "$(python scripts/ci_reuse.py decide --event "$EVENT" --tree "$tree" --repo "$REPO")" = true ] || { echo "::error::the mode job said reuse and qa cannot confirm that tree $tree was tested whole by a passed pull request run"; exit 1; }
+          elif [ "$CLAIMED" != full ]; then   # a lighter run than full must be one this job would also choose
             [ "$EVENT" = pull_request ] || { echo "::error::mode $CLAIMED on a $EVENT run"; exit 1; }
             if git rev-parse -q --verify HEAD^2 > /dev/null; then base="HEAD^1"; else base="origin/$BASE_REF"; fi
             mine=$(python scripts/ci_scope.py --mode "$base" --draft "$DRAFT") || { echo "::error::scripts/ci_scope.py --mode failed here"; exit 1; }
@@ -970,6 +987,7 @@ jobs:
       - uses: actions/download-artifact@v4
         with: { pattern: "report-*", path: "${{ runner.temp }}/reports" }
       - name: every planned page was tested exactly once and passed (scripts/ci_parallel.py gate)
+        if: steps.mode.outputs.mode != 'reuse'   # a reuse run tests nothing: its pull request run did (the mode step above confirmed it)
         env: { PAGES: "${{ needs.plan.outputs.pages }}", PLAN: "${{ needs.plan.result }}", MODE: "${{ steps.mode.outputs.mode }}" }
         run: |
           [ "$PLAN" = success ] || { echo "::error::the plan job did not pass: nothing can be said about the browser checks"; exit 1; }
@@ -982,23 +1000,18 @@ jobs:
       - name: the build is deterministic (two renders of one commit, made on two machines, are the same files; it replaces checks-15, which built twice in one job; work queue 0g PR 2, 83.4b)
         if: steps.mode.outputs.mode == 'full'
         run: python scripts/ci_built.py same "${{ runner.temp }}/manifests/manifest-build-site/site.manifest" "${{ runner.temp }}/manifests/manifest-build-site-b/site.manifest"
-      - name: every job passed (a browser job is skipped only when no page changed, and in a docs run only mode, plan, site and light ran)
+      - name: every job passed (a browser job is skipped only when no page changed; in a docs run only mode, plan, site and light ran, in a reuse run only mode, plan and site; scripts/ci_reuse.py verdict)
         if: always()
         env: { NEEDS: "${{ toJSON(needs) }}", PAGES: "${{ needs.plan.outputs.pages }}", MODE: "${{ steps.mode.outputs.mode }}" }
+        run: python scripts/ci_reuse.py verdict
+      - name: this exact tree was tested whole and passed (work queue 83.8a; a push to main with the same tree is then a reuse run)
+        id: tested
+        if: success() && github.event_name == 'pull_request' && steps.mode.outputs.mode == 'full' && needs.plan.outputs.pages == 'full'
+        env: { RUN_ID: "${{ github.run_id }}", SHA: "${{ github.event.pull_request.head.sha }}" }
         run: |
-          python - <<'EOF'
-          import json, os, sys
-          needs, none, mode = json.loads(os.environ["NEEDS"]), os.environ["PAGES"] == "", os.environ["MODE"]
-          browser = ("sims", "simtext", "inquiry", "layout")
-          if mode not in ("full", "docs"): print("no mode: qa cannot pass"); sys.exit(1)
-          bad = []
-          for k, v in needs.items():
-              r = v["result"]
-              if mode == "docs": want = "success" if k in ("mode", "plan", "site", "light") else "skipped"
-              elif k == "light": want = "skipped"
-              elif k in browser and none and needs["plan"]["result"] == "success": want = "success|skipped"
-              else: want = "success"
-              if r not in want.split("|"): bad.append(f"{k}: {r} (wanted {want})")
-          print("\n".join(bad) or f"every job passed ({mode} run)")
-          sys.exit(1 if bad else 0)
-          EOF
+          tree=$(git rev-parse 'HEAD^{tree}')
+          python scripts/ci_reuse.py record --tree "$tree" --sha "$SHA" --run-id "$RUN_ID" --out "${{ runner.temp }}/tested"
+          echo "tree=$tree" >> "$GITHUB_OUTPUT"; echo "### Tested whole: tree $tree (artifact tested-$tree)" | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: steps.tested.outputs.tree != ''
+        with: { name: "tested-${{ steps.tested.outputs.tree }}", path: "${{ runner.temp }}/tested/tested.json", if-no-files-found: error, retention-days: 14 }

@@ -41,8 +41,12 @@ and the map of checks `fysiikkalabra/docs/QUALITY.md`.
    request did, so it can test pages the pull request's run did not (#528 → en/fy1-1, 2026-11-13). Since work queue 83.3
    (teacher 2026-12-13, B 415) the run on `main` is compared with the last commit of `main` whose run passed, so every
    commit since it counts, and a change to anything shared (rule 3's list) runs the browser checks over the whole site on
-   `main` too. Only the nightly full run (01:30 UTC) or a manual run tests the whole site otherwise; a red nightly run is a
-   red `main` (rule 1). After a merge, look at the run on `main`.
+   `main` too. Since work queue 83.8a (teacher 2026-12-14 "joo", B 431, and "hyväksyn sen mutta ajo automaattisesti yöllä", B 432) a
+   shared pull request tests the whole site itself before it merges (no longer the SMOKE sample), and a push to `main` whose tree
+   (`HEAD^{tree}`) is exactly the tree that a passed whole-site pull request run tested (its artifact `tested-<tree>`) is not tested
+   again: that run (mode `reuse`) only builds and publishes the site. If `main` moved on after the pull request's run, the tree
+   differs and the run on `main` is as before. Otherwise only the nightly full run (01:30 UTC, automatic) or a manual run tests the whole site of `main` itself, and neither is ever
+   skipped; a red nightly run is a red `main` (rule 1). A `reuse` run published a site only if its own `site` job built it and `qa` passed. After a merge, look at the run on `main`.
 7. **Cost.** Keep worker sessions short; follow the model routing and budgets in `.claude/commands/lesson.md`. Planning
    and writing that changes no file in this repository belongs in a Claude project, not a Claude Code session.
 

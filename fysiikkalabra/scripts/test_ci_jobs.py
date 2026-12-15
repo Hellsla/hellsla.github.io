@@ -269,10 +269,35 @@ check("inquiry: the matrix is the plan's inquiry shards and the runner command t
 check("test_oikotiet.py runs once, in checks-7 (83.6 moved it to checks-10, which then took 37 minutes; 83.7 moved it back)", [n for n, cs in jobs.items() if "python scripts/test_oikotiet.py" in cs] == ["checks-7"])
 Q = "\n".join(J["qa"])
 check("qa: the site artifact is read only after plan and site passed", "needs.plan.result == 'success' && needs.site.result == 'success'" in Q)
-check("qa: a documentation run needs mode, plan, site and light to pass", '("mode", "plan", "site", "light")' in Q)
+check("qa: its verdict is scripts/ci_reuse.py's (a documentation run needs mode, plan, site and light, a reuse run mode, plan and site; test_ci_reuse.py)", "python scripts/ci_reuse.py verdict" in Q and '("mode", "plan", "site", "light") if mode == "docs" else ("mode", "plan", "site")' in (HERE / "ci_reuse.py").read_text())
 check("qa: compares the manifests of the two renders (ci_built.py same) in a full run, after the gate", "ci_built.py same" in Q and "manifest-build-site/site.manifest" in Q and "manifest-build-site-b/site.manifest" in Q and 'pattern: "manifest-*"' in Q and Q.index("ci_parallel.py gate") < Q.index("ci_built.py same") and "steps.mode.outputs.mode == 'full'" in Q)
 check("the nightly runs every night and the weekly cron is gone", re.search(r'schedule: \[\{ cron: "\d+ \d+ \* \* \*" \}\]', text) is not None and "* * 0" not in text.split("workflow_dispatch")[0])
 check("mode: a push, the schedule and a manual run are full", 'mode=full; echo "full run' in "\n".join(J["mode"]) and 'if [ "$EVENT" = pull_request ]' in "\n".join(J["mode"]))
+# work queue 83.8a (B 431, B 432): mode `reuse`. A push to main whose tree a passed whole-site pull request run tested does only mode, plan, site and qa; the nightly and a manual run never do
+M = "\n".join(J["mode"])
+check("reuse: only a push can be reuse (the decision is inside the `push` branch of the mode job, after the pull request branch)", re.search(r'elif \[ "\$EVENT" = push \]; then[^\n]*\n\s+tree=\$\(git rev-parse \'HEAD\^\{tree\}\'\)\n\s+if \[ "\$\(python3 scripts/ci_reuse\.py decide --event "\$EVENT" --tree "\$tree" --repo "\$REPO"', M) is not None)
+check("reuse: the mode job may read the artifact list (actions: read) and has the token", any("permissions:" in l and "actions: read" in l for l in J["mode"]) and "GH_TOKEN" in M)
+check("reuse: the schedule is on (the nightly run is automatic, B 432) and a manual run exists; neither is a pull request or a push, so neither is reuse", re.search(r'schedule: \[\{ cron: "30 1 \* \* \*" \}\]', text) is not None and "workflow_dispatch: {}" in text and re.search(r'^  schedule: ', text, re.M) is not None)
+import ci_reuse
+check("reuse: decide() refuses every event but push (the nightly and manual runs are full)", all(ci_reuse.decide(e, "a" * 40, 1, lambda n: [], lambda i: {}, lambda a: {})[0] is False for e in ("schedule", "workflow_dispatch", "pull_request")) and "event != \"push\"" in (HERE / "ci_reuse.py").read_text())
+for n in J:
+    if n in ("mode", "plan", "site", "qa"): continue
+    ln = [l for l in J[n] if l.startswith("    if:")]
+    check(f"reuse: {n} is skipped in a reuse run (its condition is a full run, or a draft or docs run)", bool(ln) and ("mode == 'full'" in ln[0] or "mode == 'draft' || needs.mode.outputs.mode == 'docs'" in ln[0]), str(ln))
+check("reuse: plan and site run in a reuse run (the deploy takes the `site` artifact of the run: a reuse run must still build it)", all(any("mode != 'draft'" in l for l in J[n] if l.startswith("    if:")) for n in ("plan", "site")))
+check("reuse: plan compares with no base commit in a reuse run (no second build)", 'if [ "$MODE" = reuse ]; then' in P and 'MODE: "${{ needs.mode.outputs.mode }}"' in P)
+check("reuse: qa confirms a reuse itself (ci_reuse.py decide, push only) and fails when it cannot", 'if [ "$CLAIMED" = reuse ]' in Q and 'ci_reuse.py decide --event "$EVENT"' in Q and '[ "$EVENT" = push ] ||' in Q and "cannot confirm" in Q)
+check("reuse: qa's gate of browser reports is skipped only in a reuse run", "if: steps.mode.outputs.mode != 'reuse'" in Q[Q.index("every planned page was tested"):Q.index('ci_parallel.py gate "')])
+check("reuse: qa waits for the site artifact (a reuse run passes only when `site` passed, verdict) and needs permissions: actions read", any("permissions:" in l and "actions: read" in l for l in J["qa"]))
+tq = Q[Q.index("this exact tree was tested whole"):]
+check("tested: qa records the tree only after every job passed, on a pull request, in a full run, with the whole site tested", "if: success() && github.event_name == 'pull_request' && steps.mode.outputs.mode == 'full' && needs.plan.outputs.pages == 'full'" in tq and Q.index("ci_reuse.py verdict") < Q.index("this exact tree was tested whole"))
+check("tested: the artifact is named after the tree and kept 14 days", 'name: "tested-${{ steps.tested.outputs.tree }}"' in tq and "retention-days: 14" in tq and "git rev-parse 'HEAD^{tree}'" in tq)
+check("tested: the mode job and qa read the tree the same way (HEAD^{tree})", "git rev-parse 'HEAD^{tree}'" in M and "git rev-parse 'HEAD^{tree}'" in Q)
+check("tested: a shared change on a pull request is a full scope (ci_scope.py), so a passed pull request run has tested every page", ci_scope.scope.__doc__ is not None and 'return "full", f"shared change' in (HERE / "ci_scope.py").read_text())
+# the deploy chain: it publishes only a passed run, and the `site` artifact of that run, which a reuse run builds itself
+check("deploy: still waits for a run that concluded success, and publishes that run's own `site` artifact (a reuse run's `site` job built it; if it did not, qa fails and nothing is published)", "workflow_run.conclusion == 'success'" in (HERE.parents[1] / ".github/workflows/ruukkilabra-deploy.yml").read_text() and "run-id: \"${{ github.event.workflow_run.id }}\"" in (HERE.parents[1] / ".github/workflows/ruukkilabra-deploy.yml").read_text() and "'site-preview' || 'site'" in S)
+check("deploy: the deploy's `site` is uploaded by the site job on every push run, a reuse run included (not by a job a reuse run skips)", "uses: actions/upload-artifact@v4" in S and any("mode != 'draft'" in l for l in J["site"] if l.startswith("    if:")) and not any(("upload-artifact" in l and "name: site" in l) for n in J if n != "site" for l in J[n]))
+
 D = (HERE.parents[1] / ".github/workflows/ruukkilabra-deploy.yml").read_text()
 check("deploy: publishes the `site` artifact of the run's own head_sha after a passed run (a scoped run's site is whole)", "workflow_run.head_sha" in D and "name: site" in D and "conclusion == 'success'" in D and "event != 'pull_request'" in D)
 check("the deploy workflow never cancels a deploy that is running", "cancel-in-progress: false" in (HERE.parents[1] / ".github/workflows/ruukkilabra-deploy.yml").read_text())
