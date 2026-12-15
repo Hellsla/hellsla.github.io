@@ -1,22 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: e0518edd92ad5453
+CONTENT-HASH: 3cad84f80b87dae3
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- inquiry.json pred-2, option "Koko kuutio ... imee vettä" — the distractor's feedback repairs it with force balance but never says that wood's absorption does not change the displaced-volume argument; one clause would help. Low priority.
-- inquiry.json johtopaatos criteria 3 — "omalla mittauksella perusteltuna (männyllä, jäällä)" assumes the student recorded ice; exp-2 intro asks for pine, ice, aluminium, so fine, but min is 3: say "ainakin kahdella aineella".
-- lesson.md "Uppoaa, kelluu tai nousee" — the paragraph with the stop-and-think (`pysahdy`) comes after the figure only; consider a short pause on the floating case too (the figure already shows it). Taste.
-- exit-ticket.json 3 — "noin 10 %" is a good transfer, but the sea-water density is introduced only in the formula section; fine, but name it as a table value in the question.
+- The hook's question ends "mikä voima pitää kelluvan kappaleen pinnalla?" and so names that a force is involved before the student commits. It is mild, since the lesson is about that force; the question could drop "voima".
+- pred-3 and exp-3 are optional, so the key claim "noste ei riipu syvyydestä" is tested only in an optional experiment, while the theory and the common-misconceptions box state it. Fine for the one-hour core, but consider mentioning it in the conclusion if the student did exp-3.
+- The conclusion's criterion 4 (alumiini) depends on exp-2 data, which is good; criterion 1 requires exp-1 numbers (9,81 N), also fine.
 
 ## Checked
-- Path: prior fy4-6, paine and tiheys retrieved (optional, via the same phenomenon); the hook's Miksi (ship vs steel ball) is answered in "Miksi teräslaiva kelluu?" and the exit ticket; nothing beyond the slot's goals (liquids, air, floating, partly submerged).
-- Predictions are committed before evidence, each with a misconception-based distractor whose feedback repairs it (weight/aine, "50 % always", "pressure grows so buoyancy grows").
-- exp-1 and exp-2 can refute their predictions (the table shows equal buoyancy for pine/steel; floating fractions differ by material); variables locked, one varied; exp-3 and exp-4 are optional, so the workload stays at one lesson.
-- Sim at 390 px: picture, controls and key values only, explanations behind Käyttöohje / Mallin oletukset / Laskennan selitys; model values and simplifications (no added mass, linear drag) named.
-- Figures legible at 390 px; ydin figure compares three cases with a=0 and arrows to scale, colour paired with symbols; theory figure comes after the evidence stage and does not pre-empt the predictions.
-- Worked example: seven stages, force diagram before the equation, symbolic first, unit conversion, sensible-result check; does not repeat the transfer task.
-- Force-diagram plan: identify (check-1 with four figure options, each with one error named in the feedback), draw (check-3, `draw: true`, criteria observable), equations (check-2, siirto); solutions place the diagram before the equation.
-- Explain criteria are observable and match the prompt; model answer uses model values.
-- Finnish and notation (overline vectors, LaTeX units) read correctly; hash unchanged at the end.
+- Path: hook, optional retrieval, three predictions (two core), simulation and four experiments (two core), explain conclusion, theory, example, exercises, three checks, exit ticket. The workload fits one hour.
+- Every prediction is refutable by its experiment: exp-1 (a rod holds a pine and a steel cube, same V; the table shows G, F_noste and F_p), exp-2 (released cubes settle, with the fraction in the table), exp-3 (depth varied, V_syrj and F_noste measured). Variable control is correct: only one quantity varies and the rest are locked, with min 2 or 3 records.
+- Wrong options are real misconceptions (heavy means more buoyancy, floating bodies are always half submerged, pressure grows so buoyancy grows, the 55 % complement). Their feedback repairs the idea with model values and does not just restate the answer. Model values are called model values.
+- The simulation's text sits behind Käyttöohje, Mallin oletukset and Laskennan selitys. The model states its simplifications (drag, no added mass, no air buoyancy).
+- Theory is in staged, short paragraphs. The ydin figure (uppoaa, kelluu, nousee with forces to scale, a and v separate from the forces) teaches and is legible at 390 px. The opening illustration is recognisable (ship, iceberg, steel ball). The worked example has seven stages and a force diagram before the equation. The reasonableness check is physical.
+- Force-diagram plan: identify (check-1, four diagrams each with one named error, feedback names it), draw (check-3, draw:true, model figure, criteria observable), equations (check-2, siirto). Solutions put the diagram before any equation. No figure gives away the answer: the check-1 figures are the answer choices and have no numbers.
+- Exercise set already reviewed PASS. Exit ticket: ship, balloon at rest (the cause of buoyancy), iceberg (a quantitative reasoning). Finnish terms match the glossary (noste, Arkhimedeen laki, kelluminen). The layout checks at 360 to 1280 px pass.
+- Hash at the start and the end: 3cad84f80b87dae3.
