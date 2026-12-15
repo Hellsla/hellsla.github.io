@@ -20,8 +20,9 @@ are run, not what they check:
   universe  the units of a full run are listed exactly as the scripts list their pages (every page with a simulation in
             preview/ or site/, every lesson page of site/, every content/fi/<COURSE>/<id>/inquiry.json); a pull request's
             run takes from them the pages scripts/ci_scope.py names
-  shard     --shard i/n takes every n-th unit of the sorted universe, starting from the i-th: the n jobs of a matrix
-            test each unit exactly once
+  shard     --shard i/n takes the i-th of n parts of the universe: the n jobs of a matrix test each unit exactly once. The parts are
+            balanced by the seconds of scripts/ci_durations.json (ci_shard.py, longest unit first into the lightest part; work queue 83,
+            B 437); units the file does not know weigh the same, so without it a part is every n-th unit of the sorted list
   workers   N units at a time, each in its own process and browser. Default: half the machine's cores, because the
             checks wait fixed times for a page to settle and the simulations run in real time: one test's browser used
             0.9-1.3 cores when it had the whole four-core runner (measured 2026-11-11), so two at a time leave every
@@ -48,14 +49,16 @@ work trees would not show what is being tested, so the tests then run one at a t
 The report (JSON) lists the universe and every unit's verdict; `gate` reads the reports of all jobs of a run and fails
 unless every planned check reported, the jobs agree on the universe, every unit of it was tested exactly once and every
 unit passed. So a page no job tested fails the run."""
+import ci_shard
 import argparse, concurrent.futures as cf, json, math, os, pathlib, re, shutil, signal, subprocess, sys, tempfile, threading, time
 
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent
 PY = sys.executable
 WIDTHS = "360 390 640 768 1024 1280 1440 1920"   # the eight widths of the layout check (NOTES.md §8)
-SIMS_SHARDS, INQUIRY_SHARDS, LAYOUT_SHARDS, SIMTEXT_SHARDS, SMALL = 8, 8, 2, 2, 12   # the jobs of a full run (layout: per width); up to SMALL pages run in one job per check
-INQUIRY_UNITS = 4   # inquiry units per job (work queue 83.6): a unit is one core for 5.4-6.5 min whatever the lesson, two run at a time, so 4 units are two rounds, about 12 min
+SIMS_SHARDS, INQUIRY_SHARDS, LAYOUT_SHARDS, SIMTEXT_SHARDS, SMALL = 8, 20, 2, 2, 12   # the jobs of a full run (layout: per width); up to SMALL pages run in one job per check
+INQUIRY_UNITS = 2   # inquiry units per job (83.6: 4; shard work, B 437: 2): a unit is one core for 5-8 min whatever the lesson (ci_durations.json: the units differ by 10 %, the runners by 2x), two run at a time, so 2 units are one round
+# INQUIRY_SHARDS: a full run's inquiry jobs: 114 units at 6 a job are three rounds, about 22 min (8 jobs of 14 units took 39-72 min on 2026-12-15)
 SLOW = "slow: not judged"
 TIMEOUT = {"simtext": 300, "sims": 2400, "layout": 600, "inquiry": 1500}   # seconds a unit may take; the slowest measured: 750, 60 and 410 (fy3-10)
 
@@ -87,12 +90,11 @@ def universe(kind, root=ROOT):
     return units
 
 
-def select(units, pages, shard):
+def select(units, pages, shard, kind=None):
+    """(the units the run tests, sorted; this shard's units, the longest first by ci_durations.json of `kind`)."""
     ids = sorted(units)
     if pages != "full": ids = [i for i in ids if i in set(pages.split())]
-    i, n = (int(x) for x in shard.split("/"))
-    if not 0 <= i < n: sys.exit(f"--shard {shard}: not i/n with 0 <= i < n")
-    return ids, ids[i::n]
+    return ids, ci_shard.pick(kind, ids, shard)
 
 
 def command(kind, uid, width, root):
@@ -128,7 +130,7 @@ def cpu_seconds():
 
 def run(kind, args):
     units = universe(kind)
-    ids, mine = select(units, args.pages, args.shard)
+    ids, mine = select(units, args.pages, args.shard, kind)
     widths = [int(w) for w in args.widths.split()] if kind == "layout" else [None]
     tasks = [(u, w) for w in widths for u in mine]
     workers = max(1, min(args.workers or (os.cpu_count() or 2) // 2, len(tasks) or 1))

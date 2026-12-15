@@ -34,7 +34,7 @@ real = cp.universe("inquiry")
 check("the checkout has inquiry units", len(real) > 100, str(len(real)))
 smoke = " ".join(sorted(real)[::11][:10])   # ten lessons, as a shared pull request's sample
 p10 = cp.plan(smoke)["inquiry"]
-check("ten units: three inquiry jobs of at most four units", p10 == ["0/3", "1/3", "2/3"] and max(len(cp.select(real, smoke, s)[1]) for s in p10) <= cp.INQUIRY_UNITS, str(p10))
+check("ten units: five inquiry jobs of at most INQUIRY_UNITS (2) units, one round of the two workers", p10 == [f"{i}/5" for i in range(5)] and max(len(cp.select(real, smoke, s)[1]) for s in p10) <= cp.INQUIRY_UNITS, str(p10))
 check("a full run: INQUIRY_SHARDS jobs, none over 15 units", cp.INQUIRY_SHARDS >= 8 and full["inquiry"] == [f"{i}/{cp.INQUIRY_SHARDS}" for i in range(cp.INQUIRY_SHARDS)] and max(len(cp.select(real, "full", s)[1]) for s in full["inquiry"]) <= 15)
 for k in (0, 1, 4, 5, 9, 12, 33, 200):
     ids = sorted(real)[:k] if k <= len(real) else sorted(real) + [f"x-{i}" for i in range(k - len(real))]
@@ -45,6 +45,35 @@ for k in (0, 1, 4, 5, 9, 12, 33, 200):
 check("no page: no browser job", none == {"sims": [], "layout": [], "inquiry": [], "simtext": []})
 check("a full run's picture-text shards are 0/n … n-1/n", full["simtext"] == [f"{i}/{cp.SIMTEXT_SHARDS}" for i in range(cp.SIMTEXT_SHARDS)] and many["simtext"] == ["0/1"])
 check("picture-text: the verdict lines are PASS|FAIL <page>", cp.verdict("simtext", ["preview/fy4-1"], None, 0, "PASS preview/fy4-1 23 labels\n")[0] and not cp.verdict("simtext", ["preview/fy4-1"], None, 1, "FAIL preview/fy4-1\n")[0])
+
+# work queue 83 (B 437): the shards are balanced by the measured seconds (ci_shard.py, scripts/ci_durations.json) and stay a partition
+import ci_shard
+us = [f"u{i:02d}" for i in range(40)]
+rr = lambda n, i: us[i::n]
+check("no durations: a part is every n-th unit of the sorted list, as before", all(ci_shard.pick("x", us, f"{i}/{n}", {}) == rr(n, i) for n in (1, 2, 3, 7) for i in range(n)))
+known = {"x": {u: (50 if k < 3 else 1 + k % 5) for k, u in enumerate(us)}}   # three units weigh 50, the rest 1-5
+for n in (1, 2, 3, 5, 8, 40, 60):
+    parts = [ci_shard.pick("x", us, f"{i}/{n}", known) for i in range(n)]
+    check(f"durations, {n} parts: every unit exactly once", sorted(u for p in parts for u in p) == us and sum(map(len, parts)) == len(us))
+w = ci_shard.weights("x", us, known)
+load = lambda n: [sum(w[u] for u in ci_shard.pick("x", us, f"{i}/{n}", known)) for i in range(n)]
+rrload = lambda n: [sum(w[u] for u in rr(n, i)) for i in range(n)]
+check("durations: the heaviest part is no heavier than the round robin's, and within one unit of the mean when the units allow", max(load(4)) <= max(rrload(4)) and max(load(3)) <= sum(w.values()) / 3 + max(w.values()), f"{load(3)} {rrload(3)}")
+check("a unit the file does not know weighs the median of the known ones, and nothing known weighs 1", ci_shard.weights("x", ["a", "u00", "u05"], {"x": {"u00": 10.0, "u05": 20.0}}) == {"a": 15.0, "u00": 10.0, "u05": 20.0} and ci_shard.weights("x", ["a"], {}) == {"a": 1.0})
+check("the same input gives the same parts (deterministic, ties by id)", ci_shard.pick("x", us, "1/3", known) == ci_shard.pick("x", list(reversed(us)), "1/3", known))
+check("a part is listed longest first", all(w[a] >= w[b] for p in [ci_shard.pick("x", us, "0/3", known)] for a, b in zip(p, p[1:])))
+for bad in ("3/3", "-1/2", "1/0", "x", "1"):
+    try: ci_shard.parse(bad); ok = False
+    except SystemExit: ok = True
+    check(f"--shard {bad} is refused", ok)
+real_t = ci_shard.table()
+check("scripts/ci_durations.json knows every inquiry unit of the checkout and gives them a partition in real shards", all(u in real_t.get("inquiry", {}) for u in real), "inquiry units missing from the file")
+parts20 = [cp.select(real, "full", f"{i}/20", "inquiry")[1] for i in range(20)]
+check("20 real inquiry shards cover every unit once", sorted(u for p in parts20 for u in p) == sorted(real))
+import ci_durations
+rep = [{"kind": "sims", "shard": "0/2", "units": [{"id": "a", "seconds": 10.0}, {"id": "b", "seconds": 30.0}]}, {"kind": "sims", "shard": "1/2", "units": [{"id": "c", "seconds": 40.0}, {"id": "d", "seconds": 60.0}, {"id": "e", "seconds": 5.0, "alone": True}]}]
+m = ci_durations.measure(rep)["sims"]
+check("ci_durations: a slow runner's units are brought to an average runner's seconds, a unit run again alone is left out", set(m) == {"a", "b", "c", "d"} and abs(m["a"] / m["b"] - 1 / 3) < 0.01 and abs(m["c"] / m["d"] - 2 / 3) < 0.01 and m["a"] < m["c"] < m["d"] < m["b"], str(m))
 
 # the shards: every unit exactly once, for any number of shards
 units = {f"fy{c}-{i}": [] for c in range(1, 9) for i in range(1, 17)}
