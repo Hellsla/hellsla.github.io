@@ -218,7 +218,7 @@
             {
               "key": "reasonableness",
               "points": 1,
-              "detail": "The result is reasonable: a power of $50\\,\\text{W}$ gives an energy of $8.0\\,\\text{kJ}$ in $160\\,\\text{s}$, and $0.200\\,\\text{kg} \\cdot 2.0\\,\\text{kJ/(kg}\\cdot\\text{K)} \\cdot 20\\,\\text{K} = 8.0\\,\\text{kJ}$."
+              "detail": "The result is reasonable: a power of $50\\,\\text{W}$ gives an energy of $8.0\\,\\text{kJ}$ in $160\\,\\text{s}$, and $$\n\\begin{aligned}\n&0.200\\,\\text{kg} \\cdot 2.0\\,\\text{kJ/(kg}\\cdot\\text{K)} \\cdot 20\\,\\text{K} \\\\\n&= 8.0\\,\\text{kJ}\n\\end{aligned}\n$$."
             }
           ]
         },

@@ -218,7 +218,7 @@
       {
        "key": "reasonableness",
        "points": 1,
-       "detail": "Tulos on järkevä: teho $50\\,\\text{W}$ antaa ajassa $160\\,\\text{s}$ energian $8{,}0\\,\\text{kJ}$, ja $0{,}200\\,\\text{kg} \\cdot 2{,}0\\,\\text{kJ/(kg}\\cdot\\text{K)} \\cdot 20\\,\\text{K} = 8{,}0\\,\\text{kJ}$."
+       "detail": "Tulos on järkevä: teho $50\\,\\text{W}$ antaa ajassa $160\\,\\text{s}$ energian $8{,}0\\,\\text{kJ}$, ja $$\n\\begin{aligned}\n&0{,}200\\,\\text{kg} \\cdot 2{,}0\\,\\text{kJ/(kg}\\cdot\\text{K)} \\cdot 20\\,\\text{K} \\\\\n&= 8{,}0\\,\\text{kJ}\n\\end{aligned}\n$$."
       }
      ]
     },
