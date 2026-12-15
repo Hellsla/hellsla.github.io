@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b1b6451201f903df
+CONTENT-HASH: ce55857e0cd9a7fd
 
 Delta review of the changed tasks under B 312; the rest not re-judged.
 
@@ -14,3 +14,11 @@ None.
 - Point weights follow demand (the design and error parts weigh the most); each task totals 15; no new tasks.
 - The new reasonableness and uncertainty criteria are observable (a check, a comparison, a stated percentage), and each ties to a number in the model solution.
 - The fi, en and fi-easy structures and point splits match.
+
+## Layout re-review (B 312, formulas moved into aligned blocks, no change to numbers or physics)
+## Blocking
+None.
+## Polish
+The full stop after the closing `$$` may render as a lone "." line after the display block. Better to put it inside the block (`\\ ... = 8{,}0\,\text{kJ}.`) or drop it.
+## Checked
+The check step is unchanged. The product and the result sit on two rows, so the "product = result" step is still easy to follow. The `aligned` block is well formed. The numbers and units are identical to the version before the change.
