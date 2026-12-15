@@ -668,6 +668,8 @@ jobs:
       - run: python scripts/palautus_tasks.py   # the grading page into site/tyokalut/ (generated, not committed; work queue 0h PR 2): the link check below finds it
       - name: the clipped-formula check of check_layout.py on the findings of fy8-1 and fy8-2 (work queue 5b, teacher 2026-11-15)
         run: python scripts/test_check_layout.py
+      - name: the motion frames of a simulation in the reviewers' captures (sim_motion.py, screenshot.py; work queue 93, B 445)
+        run: python scripts/test_sim_motion.py
       - name: the FY9 recognition chart in two layouts from the same rows, one column under 1024 px and in print, two from 1024 px (work queue 60, B 274 and B 279)
         run: python scripts/test_tunnistuskaavio.py
       - name: the sticky stage bar covers what scrolls under it and marks the right stage, with and without the tasks' side panel (work queue 51.1, 2026-12-05)

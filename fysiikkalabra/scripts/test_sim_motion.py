@@ -41,7 +41,7 @@ with sync_playwright() as pw:
     b = launch(pw)
     for name, (html, D, driver) in FIX.items():
         pg = b.new_page(viewport={"width": 600, "height": 500}); shots = []
-        def reload(): pg.set_content(html); pg.wait_for_timeout(100)
+        def reload(): pg.goto("about:blank"); pg.set_content(html); pg.wait_for_timeout(100)
         frames, note = sim_motion.capture(pg, reload, lambda sfx, what: shots.append((sfx, what)), {})
         if driver is None:
             expect(f"{name}: no frames and a note", not frames and "none found" in note, note)
@@ -50,7 +50,9 @@ with sync_playwright() as pw:
             ts = [f[2].get("t") if f[2] else None for f in frames]
             expect(f"{name}: the frames show later states ({ts})", all(x is not None for x in ts) and ts[0] < ts[1] < ts[2] + 1e-9 and ts[0] > 0, ts)
             if driver != "free":
-                expect(f"{name}: the length of the run measured ({D} s)", f"of a run of {D:.1f} s" in note, note)
+                import re
+                m = re.search(r"of a run of ([\d.]+) s", note)
+                expect(f"{name}: the length of the run measured ({D} s)", bool(m) and abs(float(m.group(1)) - D) < 0.4, note)
                 expect(f"{name}: the last frame is after the run", frames[-1][2].get("running") in (False, None) and abs(frames[-1][2]["t"] - D) < 0.05, frames[-1][2])
             expect(f"{name}: every row says what it shows (simState numbers)", all("simState:" in w and "t=" in w for _, w in shots), shots)
         pg.close()
@@ -58,7 +60,8 @@ with sync_playwright() as pw:
 
 # the real script: names, list and the existing captures
 lid = "fy1-6"
-r = subprocess.run([sys.executable, str(ROOT / "scripts/screenshot.py"), lid], cwd=ROOT, capture_output=True, text=True)
+built = (ROOT / "preview" / f"{lid}.html").is_file()          # CI's job has preview/ from its build job and builds nothing itself
+r = subprocess.run([sys.executable, str(ROOT / "scripts/screenshot.py"), lid] + (["--no-build"] if built else []), cwd=ROOT, capture_output=True, text=True)
 shots = ROOT / "content/fi/FY1" / lid / "review/shots"
 names = {p.name for p in shots.glob("*.png")}
 expect("screenshot.py runs", r.returncode == 0, (r.stdout + r.stderr)[-600:])

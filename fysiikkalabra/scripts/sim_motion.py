@@ -107,12 +107,19 @@ def capture(pg, reload, shot, cache=None):
     driver, D = cache["driver"], cache["D"]
     if driver is None:
         return [], "motion: none found (simState does not change by itself or after any button): only the initial state is captured"
-    reload(); start(pg, driver); t0 = time.monotonic(); frames = []
+    reload(); label = None if driver == "free" else buttons(pg).nth(driver).inner_text(); start(pg, driver); t0 = time.monotonic(); frames = []
     for f in FRACTIONS:
         target = D * f / 100 + (0.2 if f == 100 else 0)          # the last frame after the run has ended
         while time.monotonic() - t0 < target: pg.wait_for_timeout(40)
-        s = snap(pg); el = time.monotonic() - t0
-        frames.append((f"t{f}", f"the sim running, {f} % of a run of {D:.1f} s ({el:.1f} s after the start); simState: {brief(s)}", s))
-        shot(f"t{f}", frames[-1][1])
+        el = time.monotonic() - t0
+        paused = False
+        if driver != "free" and f != 100 and (snap(pg) or {}).get("running") is True and buttons(pg).nth(driver).inner_text() != label:   # only a button that became "Tauko": another would restart the run
+            buttons(pg).nth(driver).click(); settle(pg, 60)      # the play button pauses: the frame shows one state, not the sim running on while it is saved
+            paused = (snap(pg) or {}).get("running") is False
+            if not paused: buttons(pg).nth(driver).click()       # it did not pause (no toggle): undo the click and capture the sim running
+        s = snap(pg)
+        frames.append((f"t{f}", f"the sim {'paused' if paused else 'running' if f != 100 else 'at the end of the run'}, {f} % of a run of {D:.1f} s ({el:.1f} s after the start); simState: {brief(s)}", s))
+        tp = time.monotonic(); shot(f"t{f}", frames[-1][1])
+        if paused: buttons(pg).nth(driver).click(); t0 += time.monotonic() - tp   # resume; the time of the capture does not count
     how = "moves by itself" if driver == "free" else f"started with button {driver + 1}"
     return frames, f"motion: {'/'.join(str(f) + ' %' for f in FRACTIONS)} of a run of {D:.1f} s ({how}); t0 is the initial-state capture of the sim"
