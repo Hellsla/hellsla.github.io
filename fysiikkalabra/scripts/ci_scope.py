@@ -21,10 +21,10 @@ every language (site/<id>.html, site/en/<id>.html, site/fi-easy/<id>.html).
 
 A changed file maps to pages, or to nothing, or is shared. Since 2026-11-11 (teacher: one axis name must not start 33
 jobs over the whole site) a shared change (a script, a template, the style sheet, shared site files, configuration,
-other interface texts, the workflow) tests SMOKE, a fixed sample of pages of every kind and course, together with the
-pages the change names by their own sources; the site/ HTML that a shared change re-renders on every page is then not
-counted page by page. On a push to main (`main=True`, work queue 83.3) a shared change is "full" instead: nothing shared reaches main
-with a sample only. The whole site is tested by the nightly run and by a manual run (Actions -> fysiikkalabra-ci -> Run workflow),
+other interface texts, the workflow) tested SMOKE, a fixed sample of pages, on a pull request. Work queue 83.8a (teacher 2026-12-14, B 431/B 432): a
+shared change is "full" on a pull request too: the pull request tests the whole site before it merges, and the push of the very same tree to main
+is then not tested again (scripts/ci_reuse.py: mode `reuse`); the sample SMOKE is kept for the tests that name it. Nothing shared reaches main
+with a sample only (since 83.3). The whole site is tested by the nightly run and by a manual run (Actions -> fysiikkalabra-ci -> Run workflow),
 and by a push to main whose comparison commit is not known. A push to main is scoped like a pull request, against the LAST COMMIT OF MAIN
 WHOSE RUN PASSED (pick_base; every commit since it counts, also the ones whose run was replaced by a newer waiting run or failed), never
 against github.event.before: that is the previous push, and a push whose run was cancelled or failed was never tested.
@@ -77,7 +77,7 @@ docs/teacher-figures.tsv, docs/teacher-text.tsv) change no page: their unit test
   docs/visual-baseline.tsv                                     full (decides what publishes)
   templates/sw.js, templates/offline.js, site/sw.js, site/offline.js                shared (every page registers the worker): smoke; scripts/test_offline.py runs in every run
   scripts/, templates/, other site/ files (site.css, lesson.js, vendor/ ...), curriculum.json, competencies.json,
-  glossary.json, local-courses.json, the workflow file                                             shared: SMOKE on a pull request, full on main
+  glossary.json, local-courses.json, the workflow file                                             shared: full, on a pull request and on main (work queue 83.8a)
 Light runs (work queue 83.1, teacher 2026-12-12 "Tee 1-4"; `python scripts/ci_scope.py --mode <base> [--draft true|false]` prints the run's mode):
   draft   the pull request is a draft: only the `mode` and `light` jobs run, and `qa` FAILS on purpose (GitHub counts a skipped or neutral
           required check as passed, so a failure is the only way a draft cannot merge); ready_for_review starts the full run
@@ -91,7 +91,7 @@ only adds keys to a file the base had. They are not "shared": the pages the two 
 so a change that did alter a page (a new key a template reads) still tests that page. Anything else in a file of that kind, a modified tyokalut/
 file, a changed or removed key, a test that opens a browser: shared as before.
 The site/ rows are sound because they come from rendering both commits: every page whose HTML a change alters differs
-between the two renders (checks-15 fails if the build is not deterministic).
+between the two renders (qa fails if two renders of one commit differ: build-site-b, work queue 83.4b).
 """
 import json, re, subprocess, sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -99,11 +99,11 @@ import courses
 from courses import ROOT
 
 LANG = r"[a-z]{2,3}(?:-[a-z]+)?"
-REVIEW_SYSTEM = re.compile(r"scripts/(?:reviews|review_packet|test_reviews|ci_scope|ci_parallel|test_ci_parallel|valmentaja|test_valmentaja|painos_vartija|test_painos_vartija|test_korjaukset|yo_index|test_yo_index|test_needs|rutiini|test_rutiini|test_rutiini_selain|test_onnenpyora|test_luokkatyokalut|pankki|test_pankki|csi|test_csi_ei_avainta)\.py")   # tested by their own unit tests and reviews.py verify in every run; they render no page
+REVIEW_SYSTEM = re.compile(r"scripts/(?:reviews|review_packet|test_reviews|ci_scope|ci_parallel|test_ci_parallel|valmentaja|test_valmentaja|painos_vartija|test_painos_vartija|test_korjaukset|yo_index|test_yo_index|test_needs|rutiini|test_rutiini|test_rutiini_selain|test_onnenpyora|test_luokkatyokalut|pankki|test_pankki|csi|test_csi_ei_avainta|test_esitykset|ci_reuse|test_ci_reuse)\.py")   # tested by their own unit tests and reviews.py verify in every run; they render no page
 SMOKE = ("fy1-1", "fy2-1", "fy3-5", "fy3-10", "fy4-14", "fy5-8", "fy5-14", "fy6-2", "fy7-3", "fy8-15", "FY3-sovella", "lumatutor-tyopaja-ilmastodata")   # one or two pages of every course and kind, the ones that have failed before first; at most 12, so one job per check
 SMOKE_LIGHT = ("fy1-1", "fy3-5", "FY3-sovella")   # the sample of a local shared change (work queue 83.1): one page of each kind, never none
 DOCS_ONLY = re.compile(r"fysiikkalabra/docs/(?!(?:painos|lops2019|figures|clipped-formulas|assessment|coverage)/)[^/\n]+(?:/[^/\n]+)*\.(?:md|png|jpe?g|gif|webp|svg|html)")   # no page is built from these (CLAUDE.md rule 4, B 330)
-NOTHING = re.compile(rf"(?:docs/(?!visual-baseline\.tsv$).+|(?!content/)[^/]+\.md|(?!content/).+/README\.md|tests/models/.+|(?:news|newsletter|tips)/.+"
+NOTHING = re.compile(rf"(?:docs/(?!visual-baseline\.tsv$).+|assets/shared/esitykset/.+|scripts/esitykset_tila/.+\.json|(?!content/)[^/]+\.md|(?!content/).+/README\.md|tests/models/.+|(?:news|newsletter|tips)/.+"
                      rf"|site/(?:sims|pics|kortit|vihkot)/.+|kortit/.+|kertaus/.+|yo/.+|rutiinit/.+|tyokalut/luokkanaytto\.html|tyokalut/kehaajastin\.html|tyokalut/(?:luokka|ahjo)/.+|content/{LANG}/FY9/pankki/.+|site/(?:{LANG}/)?valmentaja/.+|booklets/.+|assets/shared/vihkokuvitus/.+|content/{LANG}/(?:courses|lukuvinkit)\.json|content/{LANG}/(?:tietoa|tietosuoja)\.md|site/(?:{LANG}/)?(?:index|luvut|FY\d+(?:-valmentaja|-rutiinit)?|lukuvinkit|vihkot|korjaukset|nain-opiskelet|tietoa|tietosuoja|kasitteet|kaavat|simulaatiot|yo-sekoitin)\.html|site/(?:{LANG}/)?fy9-minikoe-[a-z0-9-]+\.html)")
 
 
@@ -218,7 +218,8 @@ def pick_base(candidates, head, is_ancestor=None):
 def scope(base, built, main=False):
     """("full", reason) or ("pages", {page id: [why, ...]}).
     built = (base_site_dir, head_site_dir): the two renders give the site/ rows; a committed site/ diff is not read (work queue 0g).
-    main: a push to main (work queue 83.3): a shared change is full, not the SMOKE sample."""
+    main: a push to main (work queue 83.3). Since work queue 83.8a a shared change is full on a pull request too (the SMOKE sample is no longer a scope; it is kept
+    as the list of pages test_ci_parallel.py and the local runs name)."""
     names = [n for n in git("diff", "--name-only", "--relative", f"{base}...HEAD").split() if not n.startswith("site/")] + built_names(*built)
     # the workflow first: it lies outside fysiikkalabra/, so a pull request that changes nothing else has no name above,
     # and returning "no page" for it skipped every browser check of a change to how they are run (2026-11-11)
@@ -282,9 +283,7 @@ def scope(base, built, main=False):
                 for u in users: add(u, f"{n} sims.{key}")
             continue
         shared.append(f"{n}: shared by every page (scripts, templates, site files, configuration)")
-    if shared and main: return "full", f"shared change on main: {shared[0]}"
-    if shared:                                          # the sample, and the pages the change names by their own sources
-        for q in SMOKE: add(q, f"smoke sample ({shared[0]})")
+    if shared: return "full", f"shared change{' on main' if main else ''}: {shared[0]}"   # work queue 83.8a (B 431): a shared pull request tests the whole site itself, so a push of its identical tree to main is not tested again (scripts/ci_reuse.py)
     else:
         for q, why in rendered.items(): pages.setdefault(q, []).extend(why)
         if local:                                       # a local shared change tests the pages the renders differ in and a small sample, never nothing

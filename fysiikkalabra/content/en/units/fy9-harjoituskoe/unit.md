@@ -311,6 +311,8 @@ The practice exam is built like the physics matriculation exam. You have six hou
 | Part II | $4$ problems out of eight | $4 \cdot 15$ p |
 | Part III | $2$ data-based problems out of three | $2 \cdot 20$ p |
 
+In the real exam Part II has seven problems, of which you choose four. This practice exam has eight, so that there is more to choose from.
+
 The maximum score of the exam is $120$ p. If you answer more problems in Part II or III than the instructions say, the real exam counts the answers with the lowest scores. Do the same when you assess the practice exam: count only as many answers as the instructions allow, the ones with the lowest scores. The page does not add up the points for you.
 
 ### Points in Part I
@@ -330,7 +332,7 @@ Use the same aids as in the real exam: the computer's calculator program, a spre
 
 Six hours are $360\,\text{min}$. Divide your time roughly according to the points and keep time for checking at the end:
 
-<svg data-fig="plan" viewBox="0 0 600 270" role="img" aria-label="Scale diagram: the time plan of six hours, or 360 minutes, as a single bar. Reading and choosing 15 min, Part I 50 min, Part II 160 min, that is four problems of about 40 min each, Part III 110 min, that is two problems of about 55 min each, and checking 25 min. Above the bar are hour marks 0–6 h." style="max-width:100%;font-size:26px">
+<svg data-fig="plan" viewBox="0 0 600 270" role="img" aria-label="Scale diagram: the time plan of six hours, or 360 minutes, as a single bar. Reading and choosing 25 min, Part I 60 min, Part II 140 min, that is four problems of about 35 min each, Part III 110 min, that is two problems of about 55 min each, and checking 25 min. Above the bar are hour marks 0–6 h." style="max-width:100%;font-size:26px">
   <line x1="20" y1="60" x2="20" y2="70" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
   <foreignObject x="20" y="24.5" width="49" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:26px;color:#6b7480">$0\,\text{h}$</div></foreignObject>
   <line x1="113.5" y1="60" x2="113.5" y2="70" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
@@ -345,32 +347,32 @@ Six hours are $360\,\text{min}$. Divide your time roughly according to the point
   <foreignObject x="462" y="24.5" width="49" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#6b7480">$5\,\text{h}$</div></foreignObject>
   <line x1="580" y1="60" x2="580" y2="70" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
   <foreignObject x="531" y="24.5" width="49" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:26px;color:#6b7480">$6\,\text{h}$</div></foreignObject>
-  <rect x="20" y="70" width="23.5" height="70" fill="#eef5f9" stroke="#1f2933" stroke-width="2"/>
-  <rect x="43.5" y="70" width="78" height="70" fill="#d0e6fb" stroke="#1f2933" stroke-width="2"/>
-  <foreignObject x="44" y="89.5" width="76" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px">$\text{Part I}$</div></foreignObject>
-  <rect x="121" y="70" width="249" height="70" fill="#f1dfb5" stroke="#1f2933" stroke-width="2"/>
-  <line x1="183.5" y1="78" x2="183.5" y2="132" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="5 4"/>
-  <line x1="308" y1="78" x2="308" y2="132" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="5 4"/>
-  <line x1="245.5" y1="74" x2="245.5" y2="86" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="5 4"/>
-  <line x1="245.5" y1="124" x2="245.5" y2="136" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="5 4"/>
-  <foreignObject x="201" y="89.5" width="89" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px">$\text{Part II}$</div></foreignObject>
+  <rect x="20" y="70" width="39" height="70" fill="#eef5f9" stroke="#1f2933" stroke-width="2"/>
+  <rect x="59" y="70" width="93.5" height="70" fill="#d0e6fb" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="67.5" y="89.5" width="76" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px">$\text{Part I}$</div></foreignObject>
+  <rect x="152" y="70" width="218" height="70" fill="#f1dfb5" stroke="#1f2933" stroke-width="2"/>
+  <line x1="206.5" y1="78" x2="206.5" y2="132" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="5 4"/>
+  <line x1="315.5" y1="78" x2="315.5" y2="132" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="5 4"/>
+  <line x1="261" y1="74" x2="261" y2="86" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="5 4"/>
+  <line x1="261" y1="124" x2="261" y2="136" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="5 4"/>
+  <foreignObject x="216.5" y="89.5" width="89" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px">$\text{Part II}$</div></foreignObject>
   <rect x="370" y="70" width="171" height="70" fill="#b2f2bb" stroke="#1f2933" stroke-width="2"/>
   <line x1="455.5" y1="74" x2="455.5" y2="86" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="5 4"/>
   <line x1="455.5" y1="124" x2="455.5" y2="136" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="5 4"/>
   <foreignObject x="404" y="89.5" width="103" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px">$\text{Part III}$</div></foreignObject>
   <rect x="541" y="70" width="39" height="70" fill="#eef5f9" stroke="#1f2933" stroke-width="2"/>
-  <foreignObject x="20" y="198.5" width="269" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:26px;color:#6b7480">$\text{Read and choose}\ 15\,\text{min}$</div></foreignObject>
-  <foreignObject x="37.5" y="154.5" width="89" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#6b7480">$50\,\text{min}$</div></foreignObject>
-  <foreignObject x="194" y="154.5" width="103" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#6b7480">$160\,\text{min}$</div></foreignObject>
+  <foreignObject x="20" y="198.5" width="269" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:26px;color:#6b7480">$\text{Read and choose}\ 25\,\text{min}$</div></foreignObject>
+  <foreignObject x="61" y="154.5" width="89" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#6b7480">$60\,\text{min}$</div></foreignObject>
+  <foreignObject x="209.5" y="154.5" width="103" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#6b7480">$140\,\text{min}$</div></foreignObject>
   <foreignObject x="404" y="154.5" width="103" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#6b7480">$110\,\text{min}$</div></foreignObject>
   <foreignObject x="419" y="198.5" width="161" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:26px;color:#6b7480">$\text{Check}\ 25\,\text{min}$</div></foreignObject>
-  <line x1="31.5" y1="140" x2="31.5" y2="196" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="39.5" y1="140" x2="39.5" y2="196" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="560.5" y1="140" x2="560.5" y2="196" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
 </svg>
 
-- **Read and choose, $15\,\text{min}$.** Read all the problems. From Part II choose the four, and from Part III the two, whose phenomenon you recognise and whose every part you can begin to answer.
-- **Part I, $50\,\text{min}$.** About five minutes per item. If an item does not open up, move on to the next one and come back to it at the end.
-- **Part II, $160\,\text{min}$.** About $40\,\text{min}$ per problem.
+- **Read and choose, $25\,\text{min}$.** Read all the problems. From Part II choose the four, and from Part III the two, whose phenomenon you recognise and whose every part you can begin to answer.
+- **Part I, $60\,\text{min}$.** About six minutes per item. If an item does not open up, move on to the next one and come back to it at the end.
+- **Part II, $140\,\text{min}$.** About $35\,\text{min}$ per problem.
 - **Part III, $110\,\text{min}$.** About $55\,\text{min}$ per problem. In a data-based problem drawing the graph takes time, so start with it.
 - **Check, $25\,\text{min}$.** Go through the units, the significant figures and that every question has been answered.
 

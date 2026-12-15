@@ -1,17 +1,24 @@
 VERDICT: PASS
-CONTENT-HASH: 7d1974c0ae631c09
+CONTENT-HASH: 480e8c318cddf69c
+
+Delta review of the changed tasks under B 312; the rest not re-judged.
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- [Minor] sovella/solutions.md s3 d) — after the framed answer box the text starts with a lowercase fragment ("; epävarmuuden ensimmäinen numero …" / its translation); not part of this diff, pre-existing — begin the sentence properly.
+None. Symbols are used consistently in the changed criteria: m, V, ρ, T, t_10, V_0, n, p each keep one meaning (m_punnus and m_weight are the same quantity in fi and en).
 
 ## Checked
-- Round 1, full mode; change = md-paragraphs only in sovella/solutions.md (git diff origin/main...HEAD; tasks.json and inquiry.json unchanged here). Sovella tasks render in the unit page's exercises stage.
-- Opened stage-exercises-390-6 only (s1 d model answer end and Hyväksytään myös: paragraphs and display block render cleanly). The other changed spots are the same cut as the Finnish text and were not opened in this language (gap, not a finding).
-- Figures s3, s5, s6, s8 unchanged (diff touches text only); not re-opened, a gap not a finding.
-- Captures post-date the solutions.md edit, content of the captures shows the new breaks.
+All [NEW/CHANGED] criteria texts in the en packet: LaTeX for numbers with units, thin spaces, decimal comma or point, formulas, cross-language wording.
 
-## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+## Layout re-review (B 312, formulas moved into aligned blocks, no change to numbers or physics)
+
+## Blocking
+None.
+
+## Polish
+- Display block ends with a comma or full stop at line start of the following text; acceptable, same pattern as other units' sovella aligned blocks.
+
+## Checked
+Diff only (solutions.md 1 block, tasks.json 2 blocks): aligned blocks well-formed, `\\` row breaks, units upright with `\,`, numbers identical, sentence continues correctly after the block, the three languages consistent.

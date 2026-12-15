@@ -1,19 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: dc7d2e6f6a18f34a
+CONTENT-HASH: 3836cf021de5481a
 
-This is a delta review of the new tasks fy9-lampo-s9 and fy9-lampo-s10 only (fi); the rest of the unit was not judged. It is the second round, after the fixes to the first round's Blocking items. Since then only the s9 d `calculation` rubric detail was shortened to `ρV = 376 g; 484 g − 376 g ≈ 108 g`; it is still correct.
+Delta review of the changed tasks under B 312; the rest not re-judged.
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- s9 d, Yleisiä virheitä: could add $(p_\text{v}-p_\text{k}(10\,{}^\circ\text{C}))\,VM/(RT_{10}) \approx 126\,\text{g}$. This forgets that the vapour pressure itself falls as the closed room cools.
-- s9 c, Hyväksytään myös: this uses $17{,}29\,\text{g/m}^3$, which the task text does not give. MAFY allows it, so this is fine.
+- s8 d: the "reasonableness" criterion was dropped, but the model solution still has a Järkevyys/reasonableness paragraph (33 % vs 37 %). That is fine as an unscored model step.
 
 ## Checked
-- Fixes since the first round: s10 a tolerance is 0,02, so the error 101 kPa (2,4 % off) is no longer accepted as correct. s10 b and c have `check: false` and are marked by the rubric only, so the named error 104,4 kPa can no longer pass a field. The s9 d model answer now states the assumptions the rubric's `assumptions` point asks for, and the criterion matches it. The s10 b hint uses $p_\text{ilma}/T$. The s10 d model answer now says "neljä kertaa niin paljon kuin ilman osapaine", consistent with the ×43 growth stated after it.
-- Recomputed independently: s9 $p_\text{v}=1{,}637$ kPa; ratio 1,33; $n=26{,}88$ mol; $m=483{,}9$ g (density route 484,1 g); $\rho V=376{,}4$ g; condensed water 107,5–108,4 g by all three routes. s10: 98,66 kPa; 102,03 + 4,246 = 106,27 kPa; 125,59 + 101,325 = 226,9 kPa; Δp_air 26,9 and Δp_vap 99,0 kPa (79 %); ×43 vs ×1,27; 0,59 g of vapour at 100 °C.
-- MAFY values are used at the right temperatures. "Dew point between 10 and 20 °C" holds because vapour pressure rises steadily with temperature (≈ 14,4 °C).
-- Model: rigid vessel, liquid remains, constant amount of air, saturated vapour, Dalton. These are consistent, and the mechanism in d is right.
-- Marking: points 15 + 15, every criterion earned by the model answer, alternative methods accepted. Units and significant figures are fine. The remaining fields (s9 a 3 %, s9 c 4 %, s10 a 2 %) reject the listed errors.
-- Tasks are original.
+- Recomputed: 40/180 = 0.222 K/s; c = 900 J/(kg K) (0.4 % from 896); t = 360 s; Q = 3.78 + 50.1 = 53.9 kJ; Qv = 20.1 kJ; m_s = 0.0489 kg, left 0.101 kg. All match the criteria.
+- Part points sum to 15 in s7 (4+4+4+3) and s8 (4+3+4+4); the criteria of each part sum to the part points.
+- The significant figures stated (2 in s7, 3 in s8) are consistent with the data.

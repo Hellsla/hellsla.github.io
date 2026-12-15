@@ -660,10 +660,19 @@ def load(path):
     return json.loads(pathlib.Path(path).read_text(encoding="utf-8"))
 
 
-def check(names=()):
+def shard_files(files, shard):
+    """The template files of part `shard` ("i/n") of `files`: balanced by the seconds of ci_durations.json (kind rutiini, key the path under rutiinit/), every file in exactly one part."""
+    import ci_shard
+    key = lambda f: f.relative_to(RUTIINIT).as_posix() if RUTIINIT in f.parents else f.name
+    by = {key(f): f for f in files}
+    return [by[k] for k in ci_shard.pick("rutiini", list(by), shard)]
+
+
+def check(names=(), shard=None):
     units = Units()
     bad = 0
     files = template_files(names)
+    if shard: files = shard_files(files, shard)
     for f in files:
         try:
             tpl = load(f)
@@ -713,12 +722,12 @@ def review(path):
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     sub = ap.add_subparsers(dest="cmd", required=True)
-    c = sub.add_parser("check"); c.add_argument("files", nargs="*")
+    c = sub.add_parser("check"); c.add_argument("files", nargs="*"); c.add_argument("--shard", help="i/n: only the i-th of n parts of the template files (CI; every file is in exactly one part)")
     b = sub.add_parser("build"); b.add_argument("file"); b.add_argument("-o", "--out")
     r = sub.add_parser("review"); r.add_argument("file")
     a = ap.parse_args(argv)
     try:
-        if a.cmd == "check": return check(a.files)
+        if a.cmd == "check": return check(a.files, a.shard)
         if a.cmd == "review": return review(a.file)
         table, _ = build(load(a.file), Units())
         text = dumps(table)
