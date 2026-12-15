@@ -99,11 +99,11 @@ import courses
 from courses import ROOT
 
 LANG = r"[a-z]{2,3}(?:-[a-z]+)?"
-REVIEW_SYSTEM = re.compile(r"scripts/(?:reviews|review_packet|test_reviews|ci_scope|ci_parallel|test_ci_parallel|valmentaja|test_valmentaja|painos_vartija|test_painos_vartija|test_korjaukset|yo_index|test_yo_index|test_needs|rutiini|test_rutiini|test_rutiini_selain|test_onnenpyora|test_luokkatyokalut|pankki|test_pankki|csi|test_csi_ei_avainta)\.py")   # tested by their own unit tests and reviews.py verify in every run; they render no page
+REVIEW_SYSTEM = re.compile(r"scripts/(?:reviews|review_packet|test_reviews|ci_scope|ci_parallel|test_ci_parallel|valmentaja|test_valmentaja|painos_vartija|test_painos_vartija|test_korjaukset|yo_index|test_yo_index|test_needs|rutiini|test_rutiini|test_rutiini_selain|test_onnenpyora|test_luokkatyokalut|pankki|test_pankki|csi|test_csi_ei_avainta|test_esitykset)\.py")   # tested by their own unit tests and reviews.py verify in every run; they render no page
 SMOKE = ("fy1-1", "fy2-1", "fy3-5", "fy3-10", "fy4-14", "fy5-8", "fy5-14", "fy6-2", "fy7-3", "fy8-15", "FY3-sovella", "lumatutor-tyopaja-ilmastodata")   # one or two pages of every course and kind, the ones that have failed before first; at most 12, so one job per check
 SMOKE_LIGHT = ("fy1-1", "fy3-5", "FY3-sovella")   # the sample of a local shared change (work queue 83.1): one page of each kind, never none
 DOCS_ONLY = re.compile(r"fysiikkalabra/docs/(?!(?:painos|lops2019|figures|clipped-formulas|assessment|coverage)/)[^/\n]+(?:/[^/\n]+)*\.(?:md|png|jpe?g|gif|webp|svg|html)")   # no page is built from these (CLAUDE.md rule 4, B 330)
-NOTHING = re.compile(rf"(?:docs/(?!visual-baseline\.tsv$).+|(?!content/)[^/]+\.md|(?!content/).+/README\.md|tests/models/.+|(?:news|newsletter|tips)/.+"
+NOTHING = re.compile(rf"(?:docs/(?!visual-baseline\.tsv$).+|assets/shared/esitykset/.+|scripts/esitykset_tila/.+\.json|(?!content/)[^/]+\.md|(?!content/).+/README\.md|tests/models/.+|(?:news|newsletter|tips)/.+"
                      rf"|site/(?:sims|pics|kortit|vihkot)/.+|kortit/.+|kertaus/.+|yo/.+|rutiinit/.+|tyokalut/luokkanaytto\.html|tyokalut/kehaajastin\.html|tyokalut/(?:luokka|ahjo)/.+|content/{LANG}/FY9/pankki/.+|site/(?:{LANG}/)?valmentaja/.+|booklets/.+|assets/shared/vihkokuvitus/.+|content/{LANG}/(?:courses|lukuvinkit)\.json|content/{LANG}/(?:tietoa|tietosuoja)\.md|site/(?:{LANG}/)?(?:index|luvut|FY\d+(?:-valmentaja|-rutiinit)?|lukuvinkit|vihkot|korjaukset|nain-opiskelet|tietoa|tietosuoja|kasitteet|kaavat|simulaatiot|yo-sekoitin)\.html|site/(?:{LANG}/)?fy9-minikoe-[a-z0-9-]+\.html)")
 
 
