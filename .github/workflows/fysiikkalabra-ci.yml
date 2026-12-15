@@ -493,7 +493,7 @@ jobs:
       - run: python scripts/build.py --all && python scripts/build.py   # preview/ (every lesson) and site/ (the published ones; it is not committed fresh any more, work queue 0g PR 2)
       - name: submission and grading trial (part 3 of 3), FY3-1 (Lataa ratkaisut, Apps Script import and grading view against a mock; teacher 2026-11-05)
         run: python scripts/palautus_tasks.py && python scripts/test_fy9_start.py && python scripts/test_lahtotaso.py && python scripts/test_itsearviointi.py && python scripts/test_rasti.py && python scripts/test_onnenpyora.py && python scripts/test_luokkatyokalut.py   # test_luokkatyokalut.py (79.1b, B 400): the classroom-tools start page, bar, time tools, no external request, no Ahjo name; test_onnenpyora.py (76.2): the lucky wheel of the classroom screen; also cmp of kiviruukki-classroom-screen.html with tyokalut/luokkanaytto.html
-      - name: the FY9 shortcuts on the course and exam pages (test_oikotiet.py: back in checks-7, which builds the site and has 20 minutes, from checks-10 which it made 37; work queue 83.7; ci_ran.py fails it when fewer than 400 checks ran, docs/ci-min-tests.tsv)
+      - name: the FY9 shortcuts on the course and exam pages (test_oikotiet.py, back in checks-7, which builds the site and has 20 minutes, from checks-10 which it made 37 minutes long; work queue 83.7; ci_ran.py fails it when fewer than 400 checks ran, docs/ci-min-tests.tsv)
         run: python scripts/ci_ran.py 400 -- python scripts/test_oikotiet.py
 
   checks-8:   # the routine exercise generator's checks (rutiini.py, rutiini_sivu.py; no build; 15 minutes of the 30 the one step took; work queue 83.2)
