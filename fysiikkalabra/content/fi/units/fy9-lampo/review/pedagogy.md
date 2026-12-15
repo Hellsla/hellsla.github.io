@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: dc7d2e6f6a18f34a
+CONTENT-HASH: 3836cf021de5481a
 
-Tämä on vain uusien tehtävien s9 ja s10 delta-arvio (uusinta-arvio muutosten jälkeen).
+Delta review of the changed tasks under B 312; the rest not re-judged.
 
 ## Blocking
-Ei ole.
+None.
 
 ## Polish
-- s9 d assumption "pinnat eivät sido vettä" on opiskelijalle hämärä; asia on, että kylmille pinnoille tiivistyvä vesi lasketaan silti tiivistyneeksi. Sano se näin tai jätä lause pois.
-- Edelliset huomautukset (neljä kertaa, lasin pinta) on korjattu.
+- s7 a: graph_read and equation (slope) are close to each other; both are observable, acceptable. Part a is the easiest part yet weighs 4 p like b and c; a lighter weight would match demand better, not blocking.
+- s8 d: the new total (4 p) drops the reasonableness point; the units_precision point is observable and sensible.
+- s8 c: the conclusion criterion partly repeats the first "own" criterion; the third "own" criterion is long for a single point (workload for the marker, not for the student).
 
 ## Checked
-- Re-read the refreshed packet: new tasks s9 and s10 with solutions, answers.py and the chapter excerpt; changed items checked: s10 a tolerance 0,02, s10 b/c without `answer` (rubric-marked), s9 d assumptions in the model answer, glass wording, s10 d "neljä kertaa niin paljon kuin ilman osapaineen kasvu".
-- Point splits s9 3+4+4+4 and s10 3+5+4+3 = 15; criteria match the questions; the unit `intro` still describes the set.
-- Hints go question, relation, step without the answer; model answers keep Annettu/Kysytty/Periaate/Kaava/Muunnokset/Sijoitus/Vastaus/Järkevyys; mistakes realistic; s10 assumptions clear in the task text.
-- The removal of the numeric answer from s10 b/c is fine: the rubric (concept, equation, calculation with 102,0 and 106,3 / 125,6 and 227, units) is gradable by a student alone and the model answer shows the values.
-- Re-checked s9 d calculation criterion after the shortening: still gradable (the 9,41 x 40 substitution stays in the model answer).
+- Points sum to 15 in s7 (4+4+4+3) and s8 (4+3+4+4); weights follow demand and no mandatory task was added.
+- The changed criteria (s7 a precision, s8 d merge) are observable and a 16-19-year-old can see what earns each point.

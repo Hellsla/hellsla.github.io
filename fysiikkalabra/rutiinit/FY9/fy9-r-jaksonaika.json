@@ -1,0 +1,299 @@
+{
+ "v": 1,
+ "id": "fy9-r-jaksonaika",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-kokeellisuus"
+ ],
+ "taito": "jaksonaika-toistoista",
+ "siemen": 20261301,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "jakso10",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "t": {
+     "yksikko": "s",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "heiluri",
+     "alue": {
+      "t": [
+       "14.0",
+       "25.0"
+      ]
+     }
+    },
+    {
+     "id": "jousi",
+     "alue": {
+      "t": [
+       "5.00",
+       "13.0"
+      ]
+     }
+    },
+    {
+     "id": "keinu",
+     "alue": {
+      "t": [
+       "30.0",
+       "45.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "t / 10",
+    "yksikko": "s",
+    "sn": "t",
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "jakso10-ei-jaettu",
+     "kaava": "t"
+    },
+    {
+     "id": "jakso10-jaettu-9",
+     "kaava": "t / 9"
+    },
+    {
+     "id": "jakso10-kerrottu",
+     "kaava": "t * 10"
+    }
+   ]
+  },
+  {
+   "id": "jakso20",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "t": {
+     "yksikko": "s",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "heiluri",
+     "alue": {
+      "t": [
+       "28.0",
+       "50.0"
+      ]
+     }
+    },
+    {
+     "id": "viivain",
+     "alue": {
+      "t": [
+       "4.00",
+       "9.99"
+      ]
+     }
+    },
+    {
+     "id": "jousi",
+     "alue": {
+      "t": [
+       "10.0",
+       "24.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "t / 20",
+    "yksikko": "s",
+    "sn": "t",
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "jakso20-ei-jaettu",
+     "kaava": "t"
+    },
+    {
+     "id": "jakso20-jaettu-10",
+     "kaava": "t / 10"
+    }
+   ]
+  },
+  {
+   "id": "epavarmuus10",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "u": {
+     "yksikko": "s",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "heiluri",
+     "alue": {
+      "u": [
+       "0.10",
+       "0.49"
+      ]
+     }
+    },
+    {
+     "id": "jousi",
+     "alue": {
+      "u": [
+       "0.10",
+       "0.30"
+      ]
+     }
+    },
+    {
+     "id": "keinu",
+     "alue": {
+      "u": [
+       "0.20",
+       "0.49"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "u / 10",
+    "yksikko": "s",
+    "sn": "u",
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "epavarmuus10-ei-jaettu",
+     "kaava": "u"
+    },
+    {
+     "id": "epavarmuus10-kerrottu",
+     "kaava": "u * 10"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "jakso10",
+   "syote": {
+    "t": "14.0"
+   },
+   "vastaus": "1.40"
+  },
+  {
+   "variantti": "jakso10",
+   "syote": {
+    "t": "25.0"
+   },
+   "vastaus": "2.50"
+  },
+  {
+   "variantti": "jakso10",
+   "syote": {
+    "t": "5.00"
+   },
+   "vastaus": "0.500"
+  },
+  {
+   "variantti": "jakso10",
+   "syote": {
+    "t": "45.0"
+   },
+   "vastaus": "4.50"
+  },
+  {
+   "variantti": "jakso10",
+   "syote": {
+    "t": "17.3"
+   },
+   "vastaus": "1.73"
+  },
+  {
+   "variantti": "jakso20",
+   "syote": {
+    "t": "28.0"
+   },
+   "vastaus": "1.40"
+  },
+  {
+   "variantti": "jakso20",
+   "syote": {
+    "t": "50.0"
+   },
+   "vastaus": "2.50"
+  },
+  {
+   "variantti": "jakso20",
+   "syote": {
+    "t": "4.00"
+   },
+   "vastaus": "0.200"
+  },
+  {
+   "variantti": "jakso20",
+   "syote": {
+    "t": "9.98"
+   },
+   "vastaus": "0.499"
+  },
+  {
+   "variantti": "jakso20",
+   "syote": {
+    "t": "28.4"
+   },
+   "vastaus": "1.42"
+  },
+  {
+   "variantti": "jakso20",
+   "syote": {
+    "t": "17.7"
+   },
+   "vastaus": "0.885"
+  },
+  {
+   "variantti": "epavarmuus10",
+   "syote": {
+    "u": "0.10"
+   },
+   "vastaus": "0.010"
+  },
+  {
+   "variantti": "epavarmuus10",
+   "syote": {
+    "u": "0.49"
+   },
+   "vastaus": "0.049"
+  },
+  {
+   "variantti": "epavarmuus10",
+   "syote": {
+    "u": "0.20"
+   },
+   "vastaus": "0.020"
+  },
+  {
+   "variantti": "epavarmuus10",
+   "syote": {
+    "u": "0.37"
+   },
+   "vastaus": "0.037"
+  },
+  {
+   "variantti": "epavarmuus10",
+   "syote": {
+    "u": "0.15"
+   },
+   "vastaus": "0.015"
+  }
+ ]
+}

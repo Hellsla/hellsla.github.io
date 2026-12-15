@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 1896009dee3b9458
+CONTENT-HASH: e7d492cb14a01a51
+
+Delta review of the changed tasks under B 312; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-1. [Minor] lift distance part, hint 1 (en): the hint says "elevator" while the task says "lift". Use one word, preferably "lift".
-2. The new texts ("Decide, with a justification, how to treat it", "using the speed (the magnitude of the velocity)") are idiomatic English.
+None. (Minor: the criterion mixes a chained aligned block with trailing prose; acceptable.)
 
-## Checked (round 2, delta)
-Cards at 390 and 1280 px, closed and open, for every part whose hint text changed: line-reading part, uncertainty part (hint 3), car force diagram, air resistance, lift distance (hint 2). The row of closed hints, the open boxes, the formulas and the reading order are fine. No overflow and no clipped formula.
+## Checked
+- Changed criteria texts in packet-en.md: LaTeX for every number with unit, aligned blocks, decimal comma/point per language, wording parity across languages.
