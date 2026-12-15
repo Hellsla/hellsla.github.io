@@ -70,6 +70,20 @@ real_t = ci_shard.table()
 check("scripts/ci_durations.json knows every inquiry unit of the checkout and gives them a partition in real shards", all(u in real_t.get("inquiry", {}) for u in real), "inquiry units missing from the file")
 parts20 = [cp.select(real, "full", f"{i}/20", "inquiry")[1] for i in range(20)]
 check("20 real inquiry shards cover every unit once", sorted(u for p in parts20 for u in p) == sorted(real))
+# the scripts divided with --shard: every template file, test part and page unit of theirs is in exactly one part, for 1-6 parts, and the file knows them
+import rutiini as RU
+tpl = [f.relative_to(RU.RUTIINIT).as_posix() for f in RU.template_files()]
+inq_parts = re.findall(r"^# ci-shard: (\w+)$", (HERE / "test_inquiry.py").read_text(), re.M)
+tarkka_units = re.search(r'^UNITS = (\[.*\])$', (HERE / "test_tarkka.py").read_text(), re.M)
+check("test_inquiry.py has the parts classic, main, predict and end", inq_parts == ["classic", "main", "predict", "end"], str(inq_parts))
+suites = {"rutiini": tpl + ["_rest"], "inquiry-suite": ["defs"] + [x for x in inq_parts if x != "end"], "tarkka": json.loads(tarkka_units.group(1)) if tarkka_units else []}
+check("test_tarkka.py lists its units", suites["tarkka"] == ["data", "fy8-8", "fy7-13"], str(suites["tarkka"]))
+for kind, ids in suites.items():
+    check(f"{kind}: ci_durations.json has seconds for every unit ({len(ids)})", all(u in ci_shard.table().get(kind, {}) for u in ids), str([u for u in ids if u not in ci_shard.table().get(kind, {})]))
+    for n in range(1, 7):
+        got = [u for i in range(n) for u in ci_shard.pick(kind, ids, f"{i}/{n}")]
+        check(f"{kind}: {n} parts cover every unit exactly once", sorted(got) == sorted(ids), f"{len(got)} of {len(ids)}")
+check("rutiini.py check --shard: every template file in exactly one of 2 parts", sorted(f.name for i in range(2) for f in RU.shard_files(RU.template_files(), f"{i}/2")) == sorted(f.name for f in RU.template_files()))
 import ci_durations
 rep = [{"kind": "sims", "shard": "0/2", "units": [{"id": "a", "seconds": 10.0}, {"id": "b", "seconds": 30.0}]}, {"kind": "sims", "shard": "1/2", "units": [{"id": "c", "seconds": 40.0}, {"id": "d", "seconds": 60.0}, {"id": "e", "seconds": 5.0, "alone": True}]}]
 m = ci_durations.measure(rep)["sims"]

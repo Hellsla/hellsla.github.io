@@ -75,8 +75,22 @@ def unwrap(c):
     return m.group(2) if m else c
 
 
+SHARD_FLAG = ' --shard "${{ matrix.shard }}"'
+
+
+def unshard(c):
+    """`python scripts/test_x.py --shard "${{ matrix.shard }}"` is the check `python scripts/test_x.py` (work queue 83, B 437: a check divided between the jobs of a matrix; the matrix is checked below)."""
+    return c.replace(SHARD_FLAG, "")
+
+
+def matrix_shards(job_lines):
+    """The shards of a job's `strategy: { …, matrix: { shard: ["0/2", "1/2"] } }`, or None."""
+    m = re.search(r'matrix: \{ shard: \[([^\]]*)\] \}', "\n".join(job_lines))
+    return re.findall(r'"([^"]+)"', m.group(1)) if m else None
+
+
 def checks_jobs(text, raw=False):
-    return {n: [c if raw else unwrap(c) for c in commands(l)] for n, l in jobs_of(text).items() if re.fullmatch(r"checks-\d+|figrow", n)}
+    return {n: [c if raw else unshard(unwrap(c)) for c in commands(l)] for n, l in jobs_of(text).items() if re.fullmatch(r"checks-\d+|figrow", n)}
 
 
 def needs_of(job_lines):
@@ -97,7 +111,7 @@ former = [l.rstrip("\n") for l in FORMER.read_text().split("\n") if l.strip()]
 where = {}
 for n, cs in jobs.items():
     for c in cs: where.setdefault(c, []).append(n)
-lost = [c for c in former if c not in where]
+lost = [c for c in former if unshard(c) not in where]
 check("every command of the former checks jobs is still in a job", not lost, "lost: " + "; ".join(c[:90] for c in lost))
 twice = {c: ns for c, ns in where.items() if len(ns) > 1 and c not in ON_PURPOSE}
 check("no command runs in two jobs (except the grading page and the manifest check)", not twice, "; ".join(f"{c[:70]} in {ns}" for c, ns in twice.items()))
@@ -105,6 +119,21 @@ for n, cs in jobs.items():
     if n != "figrow": check(f"{n} has a check of its own", any(c not in ON_PURPOSE for c in cs), str(cs))
 dup_in_job = {n: [c for c in set(cs) if cs.count(c) > 1 and c not in ON_PURPOSE] for n, cs in jobs.items()}
 check("no job repeats a command", not any(dup_in_job.values()), str(dup_in_job))
+
+# work queue 83 (B 437): a check divided between the jobs of a matrix (`--shard "${{ matrix.shard }}"`) has the shards 0/n … n-1/n, every one of them once, and the command runs once per shard
+for n, l in J.items():
+    if n not in jobs: continue
+    flagged = [c for c in commands(l) if SHARD_FLAG in c]
+    sh = matrix_shards(l)
+    check(f"{n}: a command with the shard flag has a matrix of shards 0/k … k-1/k, each once", not flagged or (sh is not None and len(sh) >= 2 and sh == [f"{i}/{len(sh)}" for i in range(len(sh))]), f"{flagged} {sh}")
+    check(f"{n}: a matrix of shards has a command that takes the shard", sh is None or bool(flagged), str(sh))
+    check(f"{n}: every check that is divided takes the shard and no other check of the job does by accident", not flagged or all(c.startswith("python scripts/") for c in flagged))
+SPLIT = {"checks-8": "python scripts/rutiini.py check", "checks-9": "python scripts/test_rutiini.py", "checks-11": "python scripts/test_inquiry.py", "checks-12": "python scripts/test_tarkka.py", "figrow": "python scripts/test_fig_row.py"}
+for n, c in SPLIT.items():
+    check(f"{n}: {c} runs with the shard flag in a matrix of at least two shards (it is one check divided, not dropped)", c + SHARD_FLAG in "\n".join(commands(J[n])) and len(matrix_shards(J[n]) or []) >= 2, str(matrix_shards(J[n])))
+# the scripts accept --shard i/n (their own tests: test_ci_parallel.py for the units, the scripts' own parse)
+for f in ("rutiini.py", "test_rutiini.py", "test_tarkka.py", "test_inquiry.py"):
+    check(f"{f} takes --shard", '--shard' in (HERE / f).read_text() and "ci_shard" in (HERE / f).read_text())
 
 # work queue 83.7 (B 426, B 437): a guarded check must run something. docs/ci-min-tests.tsv lists the commands that go through scripts/ci_ran.py MIN
 GUARDED = {}

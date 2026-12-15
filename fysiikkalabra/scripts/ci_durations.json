@@ -566,5 +566,39 @@
 "tvt-videoanalyysi": 1.5,
 "yo-sekoitin": 3.4
 },
-"_source": "seed 2026-12-15 from the job logs of the full run 49512622926 on main (unit seconds relative to an average runner; sims/layout reconstructed from the log's completion times with two workers); replace with python scripts/ci_durations.py <reports> --write"
+"_source": "seed 2026-12-15 from the job logs of the full run 49512622926 on main (unit seconds relative to an average runner; sims/layout reconstructed from the log's completion times with two workers); replace with python scripts/ci_durations.py <reports> --write; rutiini: local run of test_rutiini.py 2026-12-15 (seconds per template file, _rest = the other parts); tarkka and inquiry-suite: estimates from the 990 s and 915 s of the checks-12 and checks-11 jobs of that run (two builds, three builds) until a report exists",
+"rutiini": {
+"FY1/fy1-r-etuliitteet.json": 4,
+"FY1/fy1-r-ratkaise.json": 65,
+"FY1/fy1-r-sijoitus.json": 60,
+"FY1/fy1-r-sn.json": 60,
+"FY1/fy1-r-yksikot.json": 6,
+"FY9/fy9-r-erotuksen-epavarmuus.json": 45,
+"FY9/fy9-r-jaksonaika.json": 44,
+"FY9/fy9-r-jousienergia.json": 51,
+"FY9/fy9-r-keskiarvo.json": 36,
+"FY9/fy9-r-kulmakerroin.json": 91,
+"FY9/fy9-r-liike-energia.json": 80,
+"FY9/fy9-r-mitoista-tilavuus.json": 33,
+"FY9/fy9-r-nollakorjaus.json": 34,
+"FY9/fy9-r-potentiaalienergia.json": 85,
+"FY9/fy9-r-sahkoenergia.json": 68,
+"FY9/fy9-r-sahkoteho.json": 16,
+"FY9/fy9-r-teho.json": 78,
+"FY9/fy9-r-tyo.json": 43,
+"_rest": 55,
+"_testi/testi-r-valinta.json": 16,
+"_testi/testi-r-yksikot.json": 2
+},
+"tarkka": {
+"data": 1,
+"fy7-13": 460,
+"fy8-8": 520
+},
+"inquiry-suite": {
+"classic": 155,
+"defs": 2,
+"main": 450,
+"predict": 300
+}
 }

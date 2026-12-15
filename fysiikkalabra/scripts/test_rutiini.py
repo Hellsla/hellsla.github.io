@@ -1,4 +1,4 @@
-"""Tests of the routine-exercise generator (scripts/rutiini.py, work queue 46.1). Usage: python scripts/test_rutiini.py
+"""Tests of the routine-exercise generator (scripts/rutiini.py, work queue 46.1). Usage: python scripts/test_rutiini.py [--shard i/n]
 No network, no browser. Part 1 the unit table and the parser; part 2 numbers (grid, rounding, ties, ambiguous digits);
 part 3 the good test template; part 4 three templates meant to be wrong, which the generator must reject; part 5 determinism."""
 import copy, json, pathlib, shutil, sys, tempfile
@@ -22,6 +22,21 @@ def raises(fn):
         return str(ex)
     return None
 
+
+# --shard i/n (work queue 83, B 437): the check of the repository's templates (part 5) is most of the time (one build twice per file), so the files are divided between the jobs by
+# their seconds (ci_shard.py, kind rutiini) and everything else (`_rest`: the parts that need no template file but the test one) goes with one of the parts; every file and `_rest` is in exactly one.
+SHARD = sys.argv[sys.argv.index("--shard") + 1] if "--shard" in sys.argv else None
+MINE, REST = None, True
+if SHARD:
+    import ci_shard
+    _ids = [f.relative_to(R.RUTIINIT).as_posix() for f in R.template_files()] + ["_rest"]
+    _mine = ci_shard.pick("rutiini", _ids, SHARD)
+    REST, MINE = "_rest" in _mine, [str(R.RUTIINIT / k) for k in _mine if k != "_rest"]
+    print(f"shard {SHARD}: {len(MINE)} of {len(_ids) - 1} template files" + (" and the other tests" if REST else ""))
+    if not REST:
+        expect("check on this part of the repository's templates passes", not MINE or R.check(MINE) == 0)
+        print(f"\n{len(failures)} failure(s)" if failures else "\nall tests passed")
+        sys.exit(1 if failures else 0)
 
 U = R.Units()
 GOOD = R.load(R.RUTIINIT / "_testi" / "testi-r-yksikot.json")
@@ -122,7 +137,7 @@ other = mutate(lambda t: t.update(siemen=1))
 expect("a different seed changes the sample but not the validity", R.dumps(R.build(other, U)[0]) != a)
 expect("the template file is language-neutral JSON with no HTML or text for students", "<" not in json.dumps(GOOD) and not any(k in GOOD for k in ("otsikko", "tehtava")))
 expect("rutiini.py never imports random or reads the network", "import random" not in (HERE / "rutiini.py").read_text() and "urllib" not in (HERE / "rutiini.py").read_text())
-expect("check on the repository's templates passes", R.check() == 0)
+expect("check on the repository's templates passes", (not MINE or R.check(MINE) == 0) if SHARD else R.check() == 0)
 
 # ---- part 5b: choice tasks and pictures (work queue 46.8) ---------------------------------------------------------------------
 import collections, struct, zlib
