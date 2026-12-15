@@ -286,6 +286,8 @@ def grid(fid, aria, mains, W=None, name="kasitekartta-2", gaps=(20, 30)):
                 f.add('<g class="kk-link">')
                 for i, t in enumerate(lines): f.tex(col(c0) + 3, yl - 12 - 20 * (len(lines) - 1 - i), t, "start", INK, size=sz["link"])
                 f.add("</g>")
+                hang = [j for j, bx in enumerate(part) if not (cont or (bx.b.get("arrow") and (j or k)))]      # the boxes that hang from the line
+                if len(hang) > 1: f.line(col(c0 + hang[0]) + 24, yl, col(c0 + hang[-1]) + 24, yl, MUTED, 5, cap="round")      # one branch: a thicker stretch joins its boxes
                 for j, bx in enumerate(part):
                     x = col(c0 + j)
                     if bx.b.get("arrow") and (j or k):
