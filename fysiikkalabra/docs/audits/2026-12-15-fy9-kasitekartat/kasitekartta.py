@@ -50,7 +50,14 @@ def width(tex, size):
     return len(s) * size * 0.56 + 4
 
 
-def name_tex(b): return rf"\text{{{b['n']}}}"
+def name_tex(b): return b.get("nt") or rf"\text{{{b['n']}}}"      # "nt": the name as raw LaTeX, when it holds a symbol
+
+
+def join_title(lines):
+    """The title on one line: a line that ends in a hyphen is joined to the next without it."""
+    out = ""
+    for t in lines: out = out[:-1] + t if out.endswith("-") else (out + " " + t).strip()
+    return out
 
 
 def text_w(b, sz):
@@ -90,7 +97,7 @@ def texts(mains):
     for m in mains:
         for sz in (WIDE, NARROW):
             for t in m["title"]: out.add((rf"\textbf{{{t}}}", 18))
-            out.add((rf"\textbf{{{' '.join(m['title'])}}}", 18))
+            out.add((rf"\textbf{{{join_title(m['title'])}}}", 18))
             if m.get("f"): out.add((m["f"], sz["form"]))
             for br in m["branches"]:
                 for t in br["label"]: out.add((t, sz["link"]))
@@ -137,8 +144,8 @@ def narrow(fid, aria, mains):
     sz = NARROW; W, X0, X1, SP = (sz[k] for k in ("W", "X0", "X1", "SP"))
     y = 8; ops = []
     for m in mains:
-        one = width(rf"\textbf{{{' '.join(m['title'])}}}", 18) <= W - 16 - 16
-        title = [" ".join(m["title"])] if one else m["title"]
+        one = width(rf"\textbf{{{join_title(m['title'])}}}", 18) <= W - 16 - 16
+        title = [join_title(m["title"])] if one else m["title"]
         mh = 22 + 25 * (len(title) + (1 if m.get("f") else 0))
         ops.append(("main", y, mh, title, m.get("f"))); top = y + mh; y += mh + 12; last = y
         for br in m["branches"]:

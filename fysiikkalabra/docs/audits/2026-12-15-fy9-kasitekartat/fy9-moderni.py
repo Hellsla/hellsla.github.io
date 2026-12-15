@@ -11,8 +11,7 @@ def wave(f, x0, x1, y, amp=4, period=12, col=COLD, w=2.2):
 
 def p_valosahko(f):                  # light hits a metal plate and an electron leaves it
     f.rect(6, 46, 80, 8, ALUMINIUM, INK, 2, 1)
-    group(f, 8, 6, 40); wave(f, 0, 38, 0, 3.5, 12); end(f)
-    f.path("M43,41 l-9,-2 l5,-7 z", COLD)
+    group(f, 8, 6, 40); wave(f, 0, 36, 0, 3.5, 12); f.path("M44,0 l-9,-4.5 l0,9 z", COLD); end(f)
     t(f, 40, 13, "hf", COLD, "start")
     ball(f, 66, 38, 4, COLD_LIGHT); f.line(64, 38, 68, 38, INK, 1.5)
     vel(f, 66, 31, 66, 10); t(f, 72, 20, r"E_\text{k}", VELOCITY, "start")
@@ -30,10 +29,10 @@ def p_aktiivisuus(f):                # many nuclei, radiation leaves them: how m
 def p_hajoamisvakio(f):              # N(t) falls to half in the half-life
     x0, y0 = 12, 40
     vel(f, x0, y0, 88, y0, INK); vel(f, x0, y0, x0, 5, INK)
-    t(f, 86, y0 - 10, "t", INK, "end", 12); t(f, x0 + 6, 11, "N", INK, "start", 12)
-    pts = [(x0 + 72 * i / 40, y0 - 30 * math.exp(-0.0289 * 72 * i / 40)) for i in range(41)]
+    t(f, 86, y0 - 10, "t", INK, "end", 12); t(f, x0 + 7, 8, "N", INK, "start", 12)
+    pts = [(x0 + 72 * i / 40, y0 - 26 * math.exp(-0.0289 * 72 * i / 40)) for i in range(41)]
     curve(f, [(x0 + 4, 10)] + pts[1:] if False else pts, COLD, 2.5)
-    xh = x0 + 24; yh = y0 - 15
+    xh = x0 + 24; yh = y0 - 13
     f.line(x0, yh, xh, yh, MUTED, 1.2, "3 3"); f.line(xh, yh, xh, y0, MUTED, 1.2, "3 3")
     dim_h(f, x0, xh, 44, r"T_{1/2}", dy=6)
 def p_massaero(f):                   # the starting masses outweigh the products: the difference is Δm
@@ -56,8 +55,7 @@ def p_pistemainen(f):                # a point source radiates in all directions
     for r in (30, 60):
         a = math.radians(24)
         f.path(f"M{n(10 + r * math.cos(-a))},{n(30 - r * math.sin(a))} A{r},{r} 0 0 1 {n(10 + r * math.cos(a))},{n(30 + r * math.sin(a))}", "none", INK, 2)
-    dim_h(f, 10, 40, 14, "r", dy=-8) if False else None
-    t(f, 25, 17, "r"); t(f, 50, 50, "2r")
+    t(f, 25, 16, r"r_1"); t(f, 50, 51, r"r_2")
 
 
 MAINS = [
@@ -67,20 +65,20 @@ MAINS = [
         {"label": [T("siirtää atomin"), T("energiatilalta toiselle")], "boxes": [
             {"k": "law", "n": "kvanttihyppy", "f": r"hf = E_\text{y} - E_\text{a}", "pic": p_kvanttihyppy}]},
     ]},
-    {"title": ["HAJOAMINEN"], "f": r"N = N_0 e^{-\lambda t}", "branches": [
+    {"title": ["YTIMEN", "HAJOAMINEN"], "f": r"N = N_0 e^{-\lambda t}", "branches": [
         {"label": [T("aktiivisuus riippuu"), T("ytimien määrästä")], "boxes": [
             {"k": "concept", "n": "aktiivisuus", "f": r"A = \lambda N", "pic": p_aktiivisuus}]},
         {"label": [T("nopeus riippuu"), T("puoliintumisajasta")], "boxes": [
             {"k": "concept", "n": "hajoamisvakio", "f": r"\lambda = \frac{\ln 2}{T_{1/2}}", "pic": p_hajoamisvakio}]},
-        {"label": [T("ydinreaktion massaero"), T("vapauttaa energiaa")], "boxes": [
+        {"label": [T("massaero vapauttaa"), T("energiaa")], "boxes": [
             {"k": "law", "n": "vapautuva energia", "f": r"E = \Delta m c^2", "pic": p_massaero}]},
     ]},
     {"title": ["SÄTEILY"], "f": r"D = \frac{E}{m}", "branches": [
-        {"label": [T("painotetaan"), T("säteilylajilla")], "boxes": [
+        {"label": [T("annos painotetaan"), T("säteilylajin mukaan")], "boxes": [
             {"k": "concept", "n": "ekvivalenttiannos", "f": r"H = w_\text{R} D", "pic": p_ekviv}]},
-        {"label": [T("heikkenee aineessa,"), T("jonka paksuus on x")], "boxes": [
+        {"label": [T("heikkenee aineessa,"), r"\text{jonka paksuus on }x"], "boxes": [
             {"k": "law", "n": "heikennyslaki", "f": r"I = I_0 e^{-\mu x}", "pic": p_heikeneminen}]},
         {"label": [T("annosnopeus muuttuu,"), T("kun etäisyys muuttuu")], "boxes": [
-            {"k": "law", "n": "pistemäinen lähde", "f": r"\dot{H}_2 = \dot{H}_1 \left(\frac{r_1}{r_2}\right)^2", "pic": p_pistemainen}]},
+            {"k": "law", "n": "pistemäinen lähde", "f": r"\frac{\dot{H}_2}{\dot{H}_1} = \frac{r_1^2}{r_2^2}", "pic": p_pistemainen}]},
     ]},
 ]

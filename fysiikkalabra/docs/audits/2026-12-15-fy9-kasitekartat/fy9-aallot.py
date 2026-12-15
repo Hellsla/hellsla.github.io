@@ -12,20 +12,19 @@ def sine(f, x0, x1, y, amp, period, ph=0.0, col=COLD, w=2.5, env=None, step=1.5)
 
 
 def p_jousivoima(f):                 # a mass on a spring pulled to the right: the force points back to equilibrium
-    f.line(6, 10, 6, 36, INK, 3)
-    floor(f, 36, x0=6, x1=86)
-    pts = [(7, 32)] + [(11 + k * 3.6, 32 + (4 if k % 2 else -4)) for k in range(10)] + [(50, 32)]
+    f.line(6, 6, 6, 38, INK, 3)
+    floor(f, 38, x0=6, x1=86)
+    pts = [(7, 30)] + [(11 + k * 3.9, 30 + (4 if k % 2 else -4)) for k in range(10)] + [(52, 30)]
     curve(f, pts, INK, 2)
-    crate(f, 50, 36, 24, 20)
-    f.line(48, 10, 48, 42, MUTED, 1.2, "3 3")
-    force(f, 62, 26, 40, 26); t(f, 30, 20, r"\overline{F}", FORCE)
-    dim_h(f, 48, 62, 43, "x", 9)
+    crate(f, 52, 38, 24, 18)
+    force(f, 52, 17, 26, 17); t(f, 39, 8, r"\overline{F}", FORCE)
+    dim_h(f, 50, 64, 44, "x", 7)
 def p_jakso_jousi(f):                # the (t, x) graph of the spring oscillator, one period marked
-    axes(f, "t", "x", y0=26, y1=5)
-    sine(f, 12, 76, 26, 11, 32, math.pi, COLD)
-    f.line(12, 46, 44, 46, INK, 1.5)
-    for xx in (12, 44): f.line(xx, 42, xx, 50, INK, 1.5)
-    t(f, 28, 55, "T", INK)
+    axes(f, "t", "x", y0=24, y1=5)
+    sine(f, 12, 76, 24, 10, 32, math.pi, COLD)
+    f.line(12, 41, 44, 41, INK, 1.5)
+    for xx in (12, 44): f.line(xx, 37, xx, 45, INK, 1.5)
+    t(f, 28, 50, "T", INK)
 def p_heiluri(f):                    # a pendulum of length l swung by the angle theta
     f.line(24, 6, 68, 6, INK, 3)
     f.line(46, 6, 46, 56, MUTED, 1.5, "4 3")
@@ -50,22 +49,18 @@ def p_vahvistaa(f):
 def p_heikentaa(f):
     _two_sources(f); f.line(68, 30, 88, 30, COLD, 2.5)
 def p_kieli(f):                      # a string fixed at both ends: a standing wave, length L
-    sine(f, 10, 82, 26, 12, 144, 0, COLD, 2.5)
-    sine(f, 10, 82, 26, -12, 144, 0, COLD, 2.5)
-    for x in (10, 46, 82): f.circle(x, 26, 3, INK)
-    f.line(10, 45, 82, 45, INK, 1.5)
-    for xx in (10, 82): f.line(xx, 41, xx, 49, INK, 1.5)
-    t(f, 46, 54, "L", INK)
+    sine(f, 10, 82, 24, 11, 144, 0, COLD, 2.5)
+    sine(f, 10, 82, 24, -11, 144, 0, COLD, 2.5)
+    for x in (10, 82): f.circle(x, 24, 3, INK)
+    f.line(10, 41, 82, 41, INK, 1.5)
+    for xx in (10, 82): f.line(xx, 37, xx, 45, INK, 1.5)
+    t(f, 46, 50, "L", INK)
 def p_putki(f):                      # a pipe closed at the right end: an antinode at the open end, a node at the closed
-    f.rect(8, 14, 74, 28, WHITE, INK, 2.5, 2)
-    f.line(8, 15, 8, 41, WHITE, 4)                    # the open end
-    f.rect(82, 12, 4, 32, INK, INK, 1, 1)
-    pts = [(10 + k, 28 - 11 * math.cos(2 * math.pi * k / 288 * 1.0)) for k in range(0, 73, 2)]
-    pts = [(10 + k, 28 - 11 * math.cos(math.pi / 2 * k / 72)) for k in range(0, 73, 2)]
-    curve(f, pts, COLD, 2.5); curve(f, [(x, 56 - y) for x, y in pts], COLD, 2.5)
-    f.line(8, 50, 82, 50, INK, 1.5)
-    for xx in (8, 82): f.line(xx, 46, xx, 54, INK, 1.5)
-    t(f, 46, 30, "", INK) if False else None
+    f.line(8, 8, 82, 8, INK, 2.5); f.line(8, 32, 82, 32, INK, 2.5)
+    f.rect(82, 6, 4, 28, INK, INK, 1, 1)
+    pts = [(10 + k, 20 - 9 * math.cos(math.pi / 2 * k / 72)) for k in range(0, 73, 2)]
+    curve(f, pts, COLD, 2.5); curve(f, [(x, 40 - y) for x, y in pts], COLD, 2.5)
+    dim_h(f, 8, 82, 42, "L", 8)
 def p_huojunta(f):                   # two nearly equal frequencies: the loudness swells and fades
     env = lambda x: abs(math.cos(math.pi * (x - 6) / 40))
     sine(f, 6, 86, 30, 20, 6, 0, COLD, 1.3, env, 0.75)
@@ -73,11 +68,11 @@ def p_huojunta(f):                   # two nearly equal frequencies: the loudnes
 def p_kohti(f):                      # the source moves right, towards the ear: the fronts are close together ahead of it
     for r in (6, 12, 18): f.circle(52 - 0.5 * r, 30, r, "none", COLD, 1.8)
     f.circle(52, 30, 3.5, INK)
-    vel(f, 50, 8, 76, 8); t(f, 72, 52, r"v_\text{L}", VELOCITY)
+    vel(f, 50, 8, 76, 8); t(f, 72, 50, r"v_\text{L}", VELOCITY)
 def p_pois(f):                       # the source moves left, away from the ear on the right: the fronts are sparse there
     for r in (6, 12, 18): f.circle(40 + 0.5 * r, 30, r, "none", COLD, 1.8)
     f.circle(40, 30, 3.5, INK)
-    vel(f, 42, 8, 16, 8); t(f, 20, 52, r"v_\text{L}", VELOCITY)
+    vel(f, 42, 8, 16, 8); t(f, 20, 50, r"v_\text{L}", VELOCITY)
 def p_intensiteetti(f):              # the power P of a point source spreads over the area A
     f.circle(10, 30, 3.5, INK); t(f, 10, 44, "P", INK)
     f.line(10, 30, 72, 12, MUTED, 1.5); f.line(10, 30, 72, 48, MUTED, 1.5); f.line(10, 30, 72, 30, MUTED, 1.5)
@@ -92,26 +87,26 @@ MAINS = [
         {"label": [T("jousen voima vie kohti"), T("tasapainoa, jolloin")], "boxes": [
             {"k": "law", "n": "harmoninen voima", "f": r"\overline{F} = -k\overline{x}", "pic": p_jousivoima},
             {"k": "concept", "n": "jousen jaksonaika", "f": r"T = 2\pi\sqrt{\frac{m}{k}}", "arrow": True, "pic": p_jakso_jousi}]},
-        {"label": [T("riippuu pituudesta, kun"), T("kulma on pieni")], "boxes": [
+        {"label": [T("heilurilla, kun"), T("kulma on pieni")], "boxes": [
             {"k": "concept", "n": "heilurin jaksonaika", "f": r"T = 2\pi\sqrt{\frac{l}{g}}", "pic": p_heiluri}]},
     ]},
     {"title": ["AALTO"], "branches": [
-        {"label": [T("etenee nopeudella v,"), T("jonka väliaine määrää")], "boxes": [
+        {"label": [r"\text{etenee nopeudella }v\text{,}", T("jonka väliaine määrää")], "boxes": [
             {"k": "law", "n": "aaltoliikkeen perusyhtälö", "f": r"v = f\lambda", "pic": p_aalto}]},
-        {"label": [T("kahden lähteen aallot"), T("kohtaavat, kun matkaero")], "boxes": [
+        {"label": [T("kahden lähteen aaltojen"), T("matkaero ratkaisee")], "boxes": [
             {"k": "law", "n": "vahvistuminen", "f": r"\Delta s = n\lambda", "pic": p_vahvistaa},
             {"k": "law", "n": "heikkeneminen", "f": r"\Delta s = \left(n + \tfrac12\right)\lambda", "pic": p_heikentaa}]},
-        {"label": [T("seisova aalto, kun"), T("pituus L mahtuu aaltoon")], "boxes": [
+        {"label": [T("seisova aalto syntyy"), T("ominaistaajuuksilla")], "boxes": [
             {"k": "concept", "n": "kieli, avoin putki", "f": r"f_n = n \cdot \tfrac{v}{2L}", "pic": p_kieli},
             {"k": "concept", "n": "suljettu putki", "f": r"f_n = n \cdot \tfrac{v}{4L}", "pic": p_putki}]},
     ]},
     {"title": ["ÄÄNI"], "branches": [
-        {"label": [T("kaksi lähes samaa"), T("taajuutta")], "boxes": [
+        {"label": [T("kahdesta lähes samasta"), T("taajuudesta syntyy")], "boxes": [
             {"k": "concept", "n": "huojunta", "f": r"f_\text{H} = |f_1 - f_2|", "pic": p_huojunta}]},
         {"label": [T("kuultu taajuus muuttuu,"), T("kun lähde liikkuu")], "boxes": [
             {"k": "law", "n": "lähde lähestyy", "f": r"f = f_0\,\frac{v}{v - v_\text{L}}", "pic": p_kohti},
             {"k": "law", "n": "lähde loittonee", "f": r"f = f_0\,\frac{v}{v + v_\text{L}}", "pic": p_pois}]},
-        {"label": [T("voimakkuus mitataan")], "boxes": [
+        {"label": [T("voimakkuutta kuvaa")], "boxes": [
             {"k": "concept", "n": "intensiteetti", "f": r"I = \frac{P}{A}", "pic": p_intensiteetti},
             {"k": "concept", "n": "intensiteettitaso", "f": r"L = 10\lg\left(\frac{I}{I_0}\right)\,\text{dB}", "arrow": True, "pic": p_taso}]},
     ]},

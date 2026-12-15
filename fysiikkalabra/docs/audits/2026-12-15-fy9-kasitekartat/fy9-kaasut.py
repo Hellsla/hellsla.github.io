@@ -48,7 +48,7 @@ def p_kelvin(f):                     # thermometer with two scales
 
 def p_tyo(f):                        # (V, p) graph: constant pressure, the area under it is the work
     f.path("M30,22 H68 V50 H30 Z", FORCE_LIGHT, FORCE, 2)
-    axes(f, "V", "p"); t(f, 49, 38, "W")
+    axes(f, "V", "p"); t(f, 49, 38, r"W_\text{k}")
     f.line(12, 22, 30, 22, MUTED, 1.2, "3 3")
 
 
@@ -56,8 +56,8 @@ def p_paasaanto(f):                  # piston: work W done on gas, heat Q in
     f.rect(16, 28, 32, 24, SAND_LIGHT, None, 0)
     f.path("M16,8 V52 H48 V8", "none", INK, 2.5)
     f.rect(16, 23, 32, 5, GREY, INK, 2)
-    force(f, 32, 6, 32, 20, FORCE); t(f, 41, 15, "W", FORCE, "start")
-    vel(f, 86, 40, 52, 40, ACCEL); t(f, 70, 29, "Q", ACCEL)
+    force(f, 32, 6, 32, 20, FORCE); t(f, 54, 13, "W", FORCE, "start")
+    vel(f, 86, 40, 52, 40, ACCEL); t(f, 70, 50, "Q", ACCEL)
 
 
 def p_kone(f):                       # heat engine: Q1 in, W out, Q2 out
@@ -71,14 +71,14 @@ def p_kierros(f):                    # the heat Q1 splits into the work W and th
     f.rect(30, 6, 22, 18, FORCE_LIGHT, FORCE, 2)
     f.rect(30, 24, 22, 30, SAND_LIGHT, GRAIN, 2)
     dim_v(f, 24, 6, 54, r"Q_1", -1)
-    t(f, 56, 15, "W", FORCE, "start"); t(f, 56, 39, r"Q_2", GRAIN, "start", 12)
+    t(f, 56, 15, r"W_\text{k}", FORCE, "start"); t(f, 56, 39, r"Q_2", GRAIN, "start", 12)
 
 
 MAINS = [
     {"title": ["PAINE"], "f": r"p = \frac{F}{A}", "branches": [
         {"label": [T("kasvaa nesteessä"), T("syvyyden mukana")], "boxes": [
             {"k": "concept", "n": "hydrostaattinen paine", "f": r"p = \rho g h", "pic": p_neste}]},
-        {"label": [T("lisäksi pinnan paine"), r"\text{ilmanpaine }p_0"], "boxes": [
+        {"label": [T("pinnalla on lisäksi"), r"\text{ilmanpaine }p_0"], "boxes": [
             {"k": "concept", "n": "kokonaispaine", "f": r"p_0 + \rho g h", "pic": p_kokonais}]},
     ]},
     {"title": ["KAASUN", "TILA"], "branches": [
@@ -89,13 +89,14 @@ MAINS = [
         {"label": [T("vaatii lämpötilan"), T("kelvineinä")], "boxes": [
             {"k": "concept", "n": "kelvinlämpötila", "f": r"T = \theta + 273{,}15\,\text{K}", "pic": p_kelvin}]},
     ]},
-    {"title": ["LÄMPÖ JA", "TYÖ"], "branches": [
-        {"label": [T("muuttaa sisäenergiaa, kun"), T("kaasu tekee työn")], "boxes": [
-            {"k": "concept", "n": "laajenemistyö", "f": r"W = p\Delta V", "pic": p_tyo},
-            {"k": "law", "n": "lämpöopin 1. pääsääntö", "f": r"\Delta U = Q + W", "arrow": True, "pic": p_paasaanto}]},
-        {"label": [T("on työn osuus"), T("otetusta lämmöstä")], "boxes": [
+    {"title": ["KAASUN TYÖ"], "branches": [
+        {"label": [T("vakiopaineessa laajeneva"), T("kaasu tekee työn")], "boxes": [
+            {"k": "concept", "n": "laajenemistyö", "f": r"W_\text{k} = p\Delta V", "pic": p_tyo}]},
+        {"label": [T("sisäenergiaa muuttavat"), T("lämpö ja kaasuun"), r"\text{tehty työ }W"], "boxes": [
+            {"k": "law", "n": "lämpöopin 1. pääsääntö", "f": r"\Delta U = Q + W", "pic": p_paasaanto}]},
+        {"label": [T("lämpövoimakoneessa työn"), T("osuus otetusta lämmöstä on")], "boxes": [
             {"k": "concept", "n": "lämpövoimakoneen hyötysuhde", "f": r"\eta = \frac{W}{Q_1}", "pic": p_kone}]},
-        {"label": [T("kierroksessa"), r"\text{ja }\Delta U = 0"], "boxes": [
+        {"label": [T("koneen kierroksessa"), r"\Delta U = 0\text{, joten}"], "boxes": [
             {"k": "law", "n": "koneen tekemä työ", "f": r"W_\text{k} = Q_1 - Q_2", "pic": p_kierros}]},
     ]},
 ]

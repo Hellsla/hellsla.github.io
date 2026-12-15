@@ -45,22 +45,22 @@ MAINS = [
     {"title": ["SISÄENERGIA"], "branches": [
         {"label": [r"\text{muuttuu, kun lämpöä }Q", T("siirtyy tai tehdään työtä")], "boxes": [
             {"k": "law", "n": "lämpöopin 1. pääsääntö", "f": r"\Delta U = Q + W", "pic": p_paasaanto}]},
-        {"label": [T("mitataan lämpötilalla")], "boxes": [
+        {"label": [T("hiukkasten lämpöliikkeen"), T("voimakkuutta kuvaa")], "boxes": [
             {"k": "concept", "n": "lämpötila", "f": r"T = \theta + 273{,}15", "pic": p_lampotila}]},
     ]},
     {"title": ["LÄMPÖMÄÄRÄ"], "branches": [
         {"label": [T("nostaa lämpötilaa, kun"), T("olomuoto ei muutu")], "boxes": [
             {"k": "concept", "n": "siirtynyt lämpömäärä", "f": r"Q = cm\Delta T", "pic": p_cmdt}]},
-        {"label": [T("olomuutos: lämpötila"), T("pysyy vakiona")], "boxes": [
+        {"label": [T("muuttaa olomuotoa, jolloin"), T("lämpötila pysyy vakiona")], "boxes": [
             {"k": "concept", "n": "sulamislämpö", "f": r"Q = sm", "pic": p_sulaminen},
             {"k": "concept", "n": "höyrystymislämpö", "f": r"Q = rm", "pic": p_hoyrystys}]},
         {"label": [T("eristetyssä astiassa")], "boxes": [
             {"k": "law", "n": "lämpötasapaino", "f": r"Q_\text{luovutettu} = Q_\text{vastaanotettu}", "pic": p_tasapaino}]},
     ]},
     {"title": ["LÄMPÖ-", "LAAJENEMINEN"], "branches": [
-        {"label": [T("lämpötilan noustessa")], "boxes": [
+        {"label": [T("lämpötilan muuttuessa"), T("kappaleen pituus muuttuu")], "boxes": [
             {"k": "concept", "n": "pituuden lämpölaajeneminen", "f": r"l = l_0(1 + \alpha\Delta T)", "pic": p_pituus}]},
-        {"label": [T("lämpötilan noustessa")], "boxes": [
+        {"label": [T("samalla muuttuu"), T("myös tilavuus")], "boxes": [
             {"k": "concept", "n": "tilavuuden lämpölaajeneminen", "f": r"V = V_0(1 + \gamma\Delta T)", "pic": p_tilavuus}]},
     ]},
 ]

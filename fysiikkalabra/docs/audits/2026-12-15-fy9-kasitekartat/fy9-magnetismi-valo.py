@@ -8,11 +8,11 @@ def cross(f, x, y, a=3):             # the magnetic field into the page: a cross
 
 
 def p_johtimen_b(f):                 # field lines round a straight wire, current out of the page
-    cx, cy = 46, 30
-    f.circle(cx, cy, 12, "none", MUTED, 1.5); f.circle(cx, cy, 22, "none", MUTED, 1.5)
+    cx, cy = 46, 32
+    f.circle(cx, cy, 13, "none", MUTED, 1.5); f.circle(cx, cy, 23, "none", MUTED, 1.5)
     f.circle(cx, cy, 5, WHITE, INK, 2); f.circle(cx, cy, 1.6, INK)
-    vel(f, 53, 19, 39, 19, INK)
-    t(f, 62, 33, "I"); t(f, 74, 12, r"\overline{B}", INK)
+    vel(f, 56, 10.5, 36, 9.5, INK)
+    t(f, 62, 35, "I"); t(f, 76, 14, r"\overline{B}", INK)
 
 
 def p_kaamin_b(f):                   # a long coil: the field inside runs along the axis
@@ -21,35 +21,35 @@ def p_kaamin_b(f):                   # a long coil: the field inside runs along 
 
 
 def p_voima_hiukkaseen(f):           # a positive particle crossing the field: force up
-    for x, y in ((12, 10), (44, 10), (76, 10), (76, 32)): cross(f, x, y)
+    for x, y in ((10, 10), (72, 8), (84, 26), (10, 52), (84, 52)): cross(f, x, y)
     f.circle(26, 40, 5, HEAT_LIGHT, FORCE, 2); f.line(23, 40, 29, 40, INK, 2); f.line(26, 37, 26, 43, INK, 2)
     vel(f, 33, 40, 66, 40); t(f, 50, 51, r"\overline{v}", VELOCITY)
     force(f, 26, 34, 26, 12); t(f, 34, 22, r"\overline{F}_\text{M}", FORCE, "start")
 
 
 def p_voima_johtimeen(f):            # a current-carrying wire in the field: force up
-    for x, y in ((12, 10), (44, 10), (80, 10), (80, 30)): cross(f, x, y)
-    f.rect(8, 38, 76, 9, "#e9ecef", METAL_EDGE, 2, 2)
-    vel(f, 14, 42.5, 54, 42.5, INK); t(f, 70, 51, "I")
-    force(f, 46, 38, 46, 14); t(f, 54, 22, r"\overline{F}_\text{M}", FORCE, "start")
+    for x, y in ((10, 10), (30, 10), (62, 8), (84, 8), (10, 28), (28, 28), (84, 30)): cross(f, x, y)
+    f.rect(8, 36, 76, 9, "#e9ecef", METAL_EDGE, 2, 2)
+    vel(f, 14, 40.5, 54, 40.5, INK); t(f, 70, 51, "I")
+    force(f, 46, 36, 46, 14); t(f, 54, 22, r"\overline{F}_\text{M}", FORCE, "start")
 
 
 def p_ympyrarata(f):                 # a particle circling: the force points to the centre
-    for x, y in ((10, 8), (82, 8), (10, 52), (82, 52)): cross(f, x, y)
-    cx, cy, r = 46, 28, 20
+    for x, y in ((10, 8), (10, 52), (86, 52), (84, 8)): cross(f, x, y)
+    cx, cy, r = 48, 30, 24
     f.circle(cx, cy, r, "none", COLD, 2)
-    f.circle(cx, cy + r, 4.5, HEAT_LIGHT, FORCE, 2)
-    vel(f, 52, cy + r, 74, cy + r); t(f, 66, 40, r"\overline{v}", VELOCITY)
-    force(f, cx, cy + r - 5, cx, cy + 5); t(f, cx + 6, cy + 8, r"\overline{F}_\text{M}", FORCE, "start")
+    f.circle(cx + r, cy, 4.5, HEAT_LIGHT, FORCE, 2)
+    vel(f, cx + r, cy - 6, cx + r, cy - 22); t(f, 82, 22, r"\overline{v}", VELOCITY)
+    force(f, cx + r - 5, cy, cx + 3, cy); t(f, 59, 21, r"\overline{F}_\text{M}", FORCE)
 
 
-def p_induktio(f):                   # a (t, Φ) graph: the slope is ΔΦ/Δt
+def p_induktio(f):                   # a (t, Phi) graph: the slope is dPhi/dt
     axes(f, "t", r"\Phi")
-    curve(f, [(20, 44), (76, 14)], INK, 2.5)
-    k = -30 / 56
-    y1 = 44 + k * (36 - 20); y2 = 44 + k * (66 - 20)
-    f.line(36, y1, 66, y1, MUTED, 1.5, "3 3"); f.line(66, y1, 66, y2, MUTED, 1.5, "3 3")
-    t(f, 51, y1 + 8, r"\Delta t"); t(f, 74, (y1 + y2) / 2 + 3, r"\Delta\Phi", INK, "start")
+    curve(f, [(20, 38), (76, 10)], INK, 2.5)
+    k = -28 / 56
+    y1 = 38 + k * (26 - 20); y2 = 38 + k * (52 - 20)
+    f.line(26, y1, 52, y1, MUTED, 1.5, "3 3"); f.line(52, y1, 52, y2, MUTED, 1.5, "3 3")
+    t(f, 39, y1 + 7, r"\Delta t"); t(f, 56, (y1 + y2) / 2 + 3, r"\Delta\Phi", INK, "start")
 
 
 def p_generaattori(f):               # a loop turning in the field
@@ -61,11 +61,10 @@ def p_generaattori(f):               # a loop turning in the field
 
 
 def p_tehollinen(f):                 # a sine voltage: peak u_0 and the effective value
-    axes(f, "t", "u", 12, 34, 88, 5)
-    pts = [(12 + i * 2, 34 - 20 * math.sin(2 * math.pi * i * 2 / 56)) for i in range(0, 38)]
-    curve(f, pts, ACCEL, 2.5)
-    f.line(12, 14, 26, 14, MUTED, 1.2, "3 3"); t(f, 40, 8, r"u_0", INK)
-    f.line(12, 34 - 20 / math.sqrt(2), 86, 34 - 20 / math.sqrt(2), INK, 1.5, "4 3"); t(f, 80, 28, r"U_\text{eff}", INK, "end")
+    axes(f, "t", r"u_0", 12, 38, 88, 5)
+    curve(f, [(12 + i, 38 - 22 * math.sin(2 * math.pi * i / 46)) for i in range(0, 47)], ACCEL, 2.5)
+    f.line(12, 16, 23, 16, MUTED, 1.2, "3 3")
+    f.line(12, 38 - 22 / math.sqrt(2), 56, 38 - 22 / math.sqrt(2), INK, 1.5, "4 3"); t(f, 59, 21, r"U_\text{eff}", INK, "start")
 
 
 def p_muuntaja(f):                   # an iron core with two coils
@@ -78,7 +77,7 @@ def p_johtohavio(f):                 # a power line: the resistance of the cable
     f.line(6, 38, 86, 38, INK, 2.5)
     f.rect(30, 31, 32, 14, HEAT_LIGHT, INK, 2, 2); t(f, 46, 38, "R")
     for x in (36, 46, 56): f.path(f"M{x},27 q-3,-4 0,-8 q3,-4 0,-8", "none", HEAT, 2.2)
-    vel(f, 8, 50, 34, 50, INK); t(f, 46, 51, "I")
+    vel(f, 36, 51, 60, 51, INK); t(f, 70, 50, "I")
 
 
 def p_taittuminen(f):                # a ray bends towards the normal on entering the denser medium
@@ -87,7 +86,7 @@ def p_taittuminen(f):                # a ray bends towards the normal on enterin
     a, b = math.radians(45), math.radians(28)
     vel(f, 46 - 30 * math.sin(a), 30 - 30 * math.cos(a), 46, 30, HEAT)
     vel(f, 46, 30, 46 + 24 * math.sin(b), 30 + 24 * math.cos(b), HEAT)
-    t(f, 38, 14, r"\alpha"); t(f, 51, 49, r"\beta")
+    t(f, 56, 16, r"\alpha_1"); t(f, 36, 46, r"\alpha_2")
 
 
 def p_kokonaisheijastus(f):          # the critical angle: the refracted ray runs along the surface
@@ -95,8 +94,8 @@ def p_kokonaisheijastus(f):          # the critical angle: the refracted ray run
     f.line(6, 30, 86, 30, INK, 2); f.line(46, 54, 46, 6, MUTED, 1.5, "4 3")
     a = math.radians(42)
     vel(f, 46 - 28 * math.sin(a), 30 + 28 * math.cos(a), 46, 30, HEAT)
-    vel(f, 48, 25, 82, 25, HEAT)
-    t(f, 53, 45, r"\alpha_\text{r}", INK, "start")
+    vel(f, 48, 30, 84, 30, HEAT, 3)
+    t(f, 52, 42, r"\alpha_\text{r}", INK, "start")
 
 
 def p_hila(f):                       # light through a grating: a beam in the direction alpha
@@ -109,10 +108,10 @@ def p_hila(f):                       # light through a grating: a beam in the di
     t(f, 66, 30, r"\alpha")
 
 
-def p_polarisaatio(f):               # the Malus law graph: I = I_0 cos^2 θ
+def p_polarisaatio(f):               # the Malus law graph: I = I_0 cos^2 theta
     axes(f, r"\theta", "I")
-    curve(f, [(12 + i * 2, 50 - 38 * math.cos(math.pi * i / 38) ** 2) for i in range(0, 39)], HEAT, 2.5)
-    f.line(12, 12, 20, 12, MUTED, 1.2, "3 3"); t(f, 40, 9, r"I_0", INK, "middle")
+    curve(f, [(12 + i * 2, 50 - 30 * math.cos(math.pi * i / 36) ** 2) for i in range(0, 37)], HEAT, 2.5)
+    f.line(12, 20, 20, 20, MUTED, 1.2, "3 3"); t(f, 34, 14, r"I_0", INK)
 
 
 MAINS = [
@@ -123,7 +122,7 @@ MAINS = [
         {"label": [T("kohdistaa voiman, kun"), T("liike ei ole kentän"), T("suuntainen")], "boxes": [
             {"k": "law", "n": "voima hiukkaseen", "f": r"F_\text{M} = QvB_\perp", "pic": p_voima_hiukkaseen},
             {"k": "law", "n": "voima johtimeen", "f": r"F_\text{M} = I\ell B_\perp", "pic": p_voima_johtimeen}]},
-        {"label": [T("hiukkanen kiertää"), T("ympyrää, kun"), r"\text{liike on kohtisuorassa}"], "boxes": [
+        {"label": [T("nopeus kohtisuorassa"), T("kenttää vastaan:"), T("hiukkanen kiertää ympyrää")], "boxes": [
             {"k": "concept", "n": "ympyräradan säde", "f": r"r = \frac{mv}{QB}", "pic": p_ympyrarata}]},
     ]},
     {"title": ["MAGNEETTIVUO"], "f": r"\Phi = BA", "branches": [

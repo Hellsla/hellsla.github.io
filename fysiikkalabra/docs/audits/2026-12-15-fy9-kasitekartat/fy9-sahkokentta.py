@@ -59,7 +59,7 @@ MAINS = [
             {"k": "concept", "n": "potentiaali", "f": r"V = \frac{E_\text{p}}{Q}", "pic": p_potentiaali},
             {"k": "concept", "n": "kentän tekemä työ", "f": r"W = QU", "arrow": True, "pic": p_tyo}]},
     ]},
-    {"title": ["KAPASITANSSI"], "f": r"Q = CU", "branches": [
+    {"title": ["KONDEN-", "SAATTORI"], "f": r"Q = CU", "branches": [
         {"label": [T("kapasitanssi riippuu"), T("levyistä ja eristeestä")], "boxes": [
             {"k": "concept", "n": "levykondensaattori", "f": r"C = \varepsilon_0\varepsilon_\text{r}\,\frac{A}{d}", "pic": p_kapasitanssi}]},
         {"label": [T("varastoi energiaa")], "boxes": [

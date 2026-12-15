@@ -57,18 +57,16 @@ MAINS = [
             {"k": "law", "n": "nopeus", "f": r"v = v_0 + a\,t", "arrow": True, "pic": p_nopeus_t}]},
         {"label": [T("kun kiihtyvyys on vakio"), T("ja kysytään paikkaa")], "boxes": [
             {"k": "law", "n": "paikka", "f": r"x = x_0 + v_0\,t + \tfrac{1}{2}\,a\,t^2", "pic": p_paikka}]},
+        {"label": [T("kaksi kappaletta"), T("kohtaavat, kun")], "boxes": [
+            {"k": "law", "n": "kohtaaminen", "f": r"x_\text{A}(t) = x_\text{B}(t)", "pic": p_kohtaaminen}]},
     ]},
     {"title": ["KUVAAJA"], "branches": [
-        {"label": [T("(t,x)-kuvaajan tangentin"), T("kulmakerroin k on")], "boxes": [
+        {"label": [r"(t,x)\text{-kuvaajan}", T("tangentin kulmakerroin on")], "boxes": [
             {"k": "concept", "n": "hetkellinen nopeus", "pic": p_tangentti}]},
-        {"label": [T("(t,v)-kuvaajan"), T("kulmakerroin on")], "boxes": [
+        {"label": [r"(t,v)\text{-kuvaajan}", T("kulmakerroin on")], "boxes": [
             {"k": "concept", "n": "kiihtyvyys", "f": r"a = \tfrac{\Delta v}{\Delta t}", "pic": p_kulmakerroin_v}]},
-        {"label": [T("(t,v)-kuvaajan ja"), T("aika-akselin pinta-ala on")], "boxes": [
+        {"label": [r"(t,v)\text{-kuvaajan ja}", T("aika-akselin välinen"), T("pinta-ala on")], "boxes": [
             {"k": "concept", "n": "siirtymä", "f": r"\Delta x = \frac{v_0 + v}{2}\,t", "pic": p_ala}]},
-    ]},
-    {"title": ["KAKSI", "KAPPALETTA"], "branches": [
-        {"label": [T("kohtaavat, kun")], "boxes": [
-            {"k": "law", "n": "kohtaaminen", "f": r"x_\text{A}(t) = x_\text{B}(t)", "pic": p_kohtaaminen}]},
         {"label": [T("mittauspisteisiin"), T("sovitetaan")], "boxes": [
             {"k": "concept", "n": "toisen asteen sovite", "f": r"x = A\,t^2 + B\,t + C", "pic": p_sovite}]},
     ]},

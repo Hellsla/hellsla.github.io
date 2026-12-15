@@ -1,0 +1,64 @@
+# FY9: käsitekarttojen luonnokset (työjono 95.0)
+
+Opettajan pyyntö 2026-12-15: jokaiseen kertausjaksoon käsitekartta, jossa jokaisella käsitteellä on yksinkertainen
+tilannekuva, josta nuori tunnistaa, mistä on kyse. Tässä kansiossa ovat luonnokset 14 aihejaksoon opettajan
+kommentoitavaksi. Mikään sivu ei muutu: jaksojen tiedostoihin ei ole koskettu, ja kartat viedään jaksoihin vasta
+kommenttien jälkeen (työjono 95.1–).
+
+## Kartat
+
+Tummanvihreä laatikko on pääkäsite, hiekanvärinen käsite ja vihreäkehyksinen laki tai periaate. Viivan päällä oleva
+teksti luetaan lauseena pääkäsitteestä laatikkoon. Leveä asettelu on 1 060 yksikköä leveä (kuten tunnistuskaavion
+leveä muoto), puhelinasettelu 380.
+
+| Jakso | Pääkäsitteet | Laatikoita | Leveä | Puhelin |
+|---|---|---|---|---|
+| Mittaaminen, epävarmuus ja kuvaajat (`fy9-mittaaminen`) | mittaustulos, suoran sovitus, kuvaajan tulkinta | 12 | [leveä](kuvat/fy9-mittaaminen-levea.png) | [puhelin](kuvat/fy9-mittaaminen-puhelin.png) |
+| Kokeellinen työ ja sen arviointi (`fy9-kokeellisuus`) | mittaustulos, sovitettu suora, virheen lajit | 8 | [leveä](kuvat/fy9-kokeellisuus-levea.png) | [puhelin](kuvat/fy9-kokeellisuus-puhelin.png) |
+| Energia, teho ja hyötysuhde (`fy9-energia`) | energia, teho, hyötysuhde | 8 | [leveä](kuvat/fy9-energia-levea.png) | [puhelin](kuvat/fy9-energia-puhelin.png) |
+| Lämpö ja olomuodon muutokset (`fy9-lampo`) | sisäenergia, lämpömäärä, lämpölaajeneminen | 8 | [leveä](kuvat/fy9-lampo-levea.png) | [puhelin](kuvat/fy9-lampo-puhelin.png) |
+| Paine, kaasut ja lämpövoimakone (`fy9-kaasut`) | paine, kaasun tila, kaasun työ | 9 | [leveä](kuvat/fy9-kaasut-levea.png) | [puhelin](kuvat/fy9-kaasut-puhelin.png) |
+| Liike kuvaajina (`fy9-liike`) | liikkeen yhtälöt, kuvaaja | 10 | [leveä](kuvat/fy9-liike-levea.png) | [puhelin](kuvat/fy9-liike-puhelin.png) |
+| Newtonin lait ja voimakuvio (`fy9-voimat`) | newtonin lait, voimakuvio | 9 | [leveä](kuvat/fy9-voimat-levea.png) | [puhelin](kuvat/fy9-voimat-puhelin.png) |
+| Mekaaninen energia ja liikemäärä (`fy9-sailymislait`) | mekaaninen energia, liikemäärä | 10 | [leveä](kuvat/fy9-sailymislait-levea.png) | [puhelin](kuvat/fy9-sailymislait-puhelin.png) |
+| Tasapaino, ympyräliike ja gravitaatio (`fy9-ympyraliike`) | tasapaino, ympyräliike, gravitaatio | 9 | [leveä](kuvat/fy9-ympyraliike-levea.png) | [puhelin](kuvat/fy9-ympyraliike-puhelin.png) |
+| Värähtely, aallot ja ääni (`fy9-aallot`) | värähtely, aalto, ääni | 13 | [leveä](kuvat/fy9-aallot-levea.png) | [puhelin](kuvat/fy9-aallot-puhelin.png) |
+| Tasavirtapiirit ja sähköenergia (`fy9-tasavirta`) | virta ja jännite, kytkennät, teho ja energia | 11 | [leveä](kuvat/fy9-tasavirta-levea.png) | [puhelin](kuvat/fy9-tasavirta-puhelin.png) |
+| Sähkökenttä ja kondensaattori (`fy9-sahkokentta`) | sähkökenttä, kondensaattori | 8 | [leveä](kuvat/fy9-sahkokentta-levea.png) | [puhelin](kuvat/fy9-sahkokentta-puhelin.png) |
+| Magnetismi, induktio ja valo (`fy9-magnetismi-valo`) | magneettikenttä, magneettivuo, valo | 14 | [leveä](kuvat/fy9-magnetismi-valo-levea.png) | [puhelin](kuvat/fy9-magnetismi-valo-puhelin.png) |
+| Kvantti-ilmiöt, ydin ja säteily (`fy9-moderni`) | fotonin energia, ytimen hajoaminen, säteily | 8 | [leveä](kuvat/fy9-moderni-levea.png) | [puhelin](kuvat/fy9-moderni-puhelin.png) |
+
+Esimerkki (mallijakso, jonka kuvat opettaja on jo kommentoinut kerran):
+
+![Mekaaninen energia ja liikemäärä, leveä asettelu](kuvat/fy9-sailymislait-levea.png)
+
+## Mistä sisältö on
+
+- Jokainen kaava on jakson omasta tekstistä (`content/fi/units/<jakso>/unit.md`) samassa muodossa.
+  `python3 tarkista.py` vertaa ne koneellisesti. Kaksi kaavaa on jaksossa johdon viimeisenä muotona eikä omana
+  kaavanaan, ja ne on tarkistettu käsin: siirtojohdon häviöteho $P_\text{h} = \frac{RP^2}{U^2}$ (`fy9-magnetismi-valo`)
+  ja pistemäisen lähteen annosnopeuksien suhde (`fy9-moderni`).
+- Termit ovat jakson omia. Siksi sama suure $\Delta x$ on jaksossa `fy9-mittaaminen` ”mittausepävarmuus” ja jaksossa
+  `fy9-kokeellisuus` ”virhearvio”, ja kelvinlämpötilan kaavassa on yksikkö vain jaksossa `fy9-kaasut`.
+- Kuvissa noudatetaan opettajan korjausta 2026-12-15: kitka piirretään kosketuspinnalta pinnan suuntaan ja nopeus
+  kappaleen yläpuolelle keskelle.
+
+## Tiedostot
+
+- `kasitekartta.py`: piirtäjä. Yksi tietorakenne (`MAINS`) piirtyy sekä leveäksi että puhelinasetteluksi.
+- `fy9-<jakso>.py`: jakson kartan sisältö ja tilannekuvat.
+- `render.py`: `python3 render.py --all` piirtää kuvat kansioon `kuvat/` ja tarkistaa selaimessa, että tekstit mahtuvat
+  laatikoihinsa, kuvien nimiöt pysyvät kehyksen sisällä eivätkä ole päällekkäin. Tila 2026-12-15: kaikissa 14 jaksossa
+  ”ei huomautuksia”.
+- `tarkista.py`: kaavojen vertailu jaksojen tekstiin.
+
+## Opettajalta tarvitaan
+
+1. Kommentit karttoihin: väärä tai puuttuva käsite, huono kytkentälause, kuva, josta tilannetta ei tunnista.
+2. Kartan paikka jakson sivulla. Ehdotus: kaavaosion alkuun ilman uutta otsikkoa; tunnistuskaavio pysyy paikallaan.
+3. Kielet. Ehdotus: fi ja fi-easy samalla kartalla (selkosuomen kytkentälauseet tarkistetaan erikseen) ja en käännettynä.
+4. `fy9-mittaaminen` ja `fy9-kokeellisuus` ovat sisällöltään osin samat (keskiarvo, $\Delta x$, suhteellinen epävarmuus,
+   suoran sovitus, virhelajit), joten karttakin toistuu. Sopiiko se, vai painotetaanko toisessa muuta?
+
+Jaksoihin vienti koskee samoja tiedostoja kuin avoin #1333 (tunnistuskaaviot riviasetteluun), joten se tehdään sen
+jälkeen. Piirtäjä siirtyy silloin kansioon `scripts/` (jaettu tiedosto, yksin ensin).

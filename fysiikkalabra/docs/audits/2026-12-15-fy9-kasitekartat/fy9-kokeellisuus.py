@@ -28,10 +28,10 @@ def p_suhteellinen(f):               # a long bar for the mean, a short piece fo
     t(f, 72, 9, r"\Delta x", HEAT)
 def p_kulmakerroin(f):               # slope triangle between two far points
     vel(f, 12, 56, 88, 56, INK); vel(f, 12, 56, 12, 5, INK); t(f, 18, 11, "y", INK, "start", 12)
-    f.line(12, 56, 82, 14, COLD, 2.2)
-    f.line(26, 47.6, 62, 47.6, INK, 1.5, "4 3"); f.line(62, 47.6, 62, 26, INK, 1.5, "4 3")
-    pts(f, ((26, 47.6), (62, 26)))
-    t(f, 53, 40.5, r"\Delta x"); t(f, 67, 37, r"\Delta y", INK, "start")
+    f.line(12, 46, 84, 10, COLD, 2.2)
+    f.line(28, 38, 66, 38, INK, 1.5, "4 3"); f.line(66, 38, 66, 19, INK, 1.5, "4 3")
+    pts(f, ((28, 38), (66, 19)))
+    t(f, 47, 46, r"\Delta x"); t(f, 70, 29, r"\Delta y", INK, "start")
 def p_leikkauskohta(f):              # the line cuts the vertical axis at b
     axes(f, "x", "y"); f.line(12, 38, 84, 12, COLD, 2.2)
     f.circle(12, 38, 3.5, HEAT, INK, 1.5); t(f, 22, 44, "b", HEAT, "start")

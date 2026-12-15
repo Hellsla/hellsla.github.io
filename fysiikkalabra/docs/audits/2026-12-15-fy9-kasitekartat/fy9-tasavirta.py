@@ -22,9 +22,9 @@ def dot(f, x, y): f.circle(x, y, 2.6, INK)
 def p_virta(f):                      # charges move through a wire; ΔQ passes the cross-section in time Δt
     f.rect(6, 22, 80, 22, GREY, INK, 2, 2)
     f.line(46, 17, 46, 49, MUTED, 1.5, "4 3")
-    for x, y in ((14, 36), (28, 28), (62, 36), (78, 28)):
+    for x, y in ((14, 39), (30, 26), (62, 40), (78, 26)):
         f.circle(x, y, 4, HEAT_LIGHT, FORCE, 1.5)
-    vel(f, 38, 33, 72, 33, INK); t(f, 46, 10, r"\Delta Q"); t(f, 56, 52, "I", INK, "middle")
+    vel(f, 38, 33, 72, 33, INK); t(f, 46, 10, r"\Delta Q"); t(f, 56, 51, "I", INK, "middle")
 def p_resistanssi(f):                # a wire: length, cross-section area
     f.rect(8, 8, 62, 24, GREY, INK, 2, 2)
     f.path("M70,8 A6,12 0 0 1 70,32 A6,12 0 0 1 70,8 Z", "#cfd4da", INK, 2)
@@ -47,7 +47,7 @@ def p_rinnan(f):                     # two resistors in parallel: two paths, the
     t(f, 43, 32, "R_1", INK, "start", 12); t(f, 71, 32, "R_2", INK, "start", 12)
 def p_kirchhoff1(f):                 # a junction: the current in equals the currents out
     w(f, (6, 30), (38, 30)); w(f, (38, 30), (80, 10)); w(f, (38, 30), (80, 50)); dot(f, 38, 30)
-    vel(f, 8, 23, 30, 23, INK); t(f, 19, 13, "I_1", INK)
+    vel(f, 8, 24, 30, 24, INK); t(f, 19, 12, "I_1", INK)
     vel(f, 50, 15, 66, 7, INK); t(f, 46, 12, "I_2", INK, "end")
     vel(f, 50, 41, 66, 49, INK); t(f, 46, 46, "I_3", INK, "end")
 def p_kirchhoff2(f):                 # a loop travelled once: the potential rises and falls, the sum is zero

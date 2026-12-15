@@ -37,10 +37,10 @@ def p_b(f):                          # the intercept b on the vertical axis
     f.line(18, 34, 86, 10, INK, 2.5); _dot(f, 18, 34, WHITE)
     dim_v(f, 28, 34, 54, "b")
 def p_dk(f):                         # the steepest and the shallowest line through the points
-    axes(f, "x", "y", 14, 54)
+    vel(f, 14, 54, 88, 54, INK); vel(f, 14, 54, 14, 5, INK); t(f, 20, 11, "y", INK, "start", 12); t(f, 86, 47, "x", INK, "end", 12)
     f.line(30, 48, 56, 22, INK, 2.5); f.line(30, 37, 56, 30.5, INK, 2.5, "5 3")
     for x, y in ((30, 44), (38, 31), (46, 36), (54, 24)): _dot(f, x, y)
-    t(f, 59, 11, r"k_\text{max}", INK, "start", 12); t(f, 59, 26, r"k_\text{min}", INK, "start", 12)
+    t(f, 59, 10, r"k_\text{max}", INK, "start", 12); t(f, 59, 28, r"k_\text{min}", INK, "start", 12)
 def p_st(f):                         # a curved (t, s) graph
     axes(f, "t", "s")
     curve(f, [(12 + 70 * u / 20, _para(u / 20)) for u in range(0, 21)], INK)
@@ -61,9 +61,9 @@ MAINS = [
         {"label": [T("toistetun mittauksen"), T("paras arvio ja hajonta")], "boxes": [
             {"k": "concept", "n": "keskiarvo", "f": r"\bar{x}", "pic": p_keskiarvo},
             {"k": "concept", "n": "mittausepävarmuus", "f": r"\Delta x = \frac{x_\text{max} - x_\text{min}}{2}", "arrow": True, "pic": p_dx}]},
-        {"label": [T("virheen suuruus"), T("keskiarvoon verrattuna")], "boxes": [
+        {"label": [T("epävarmuuden suuruus"), T("keskiarvoon verrattuna")], "boxes": [
             {"k": "concept", "n": "suhteellinen epävarmuus", "f": r"\varepsilon = \frac{\Delta x}{\bar{x}} \cdot 100\,\%", "pic": p_eps}]},
-        {"label": [T("toisto vaimentaa vain"), T("ensimmäistä virhettä")], "boxes": [
+        {"label": [T("mittausvirheen lajit")], "boxes": [
             {"k": "concept", "n": "satunnaisvirhe", "pic": p_satunnais},
             {"k": "concept", "n": "systemaattinen virhe", "pic": p_systemaattinen}]},
     ]},
@@ -77,10 +77,10 @@ MAINS = [
     {"title": ["KUVAAJAN", "TULKINTA"], "branches": [
         {"label": [T("kun malli ei ole suora,"), T("akselit valitaan niin,"), T("että kuvaaja on suora")], "boxes": [
             {"k": "concept", "n": "linearisointi", "f": r"s = \tfrac{a}{2} \cdot t^2", "pic": p_st},
-            {"k": "concept", "n": "(t², s)-kuvaaja", "f": r"k = \tfrac{a}{2}", "arrow": True, "pic": p_t2s}]},
+            {"k": "concept", "n": "(t², s)-kuvaaja", "nt": r"(t^2, s)\text{-kuvaaja}", "f": r"k = \tfrac{a}{2}", "arrow": True, "pic": p_t2s}]},
         {"label": [T("käyrän jyrkkyys"), T("tietyllä hetkellä")], "boxes": [
             {"k": "concept", "n": "tangentin kulmakerroin", "f": r"v = \tfrac{\Delta s}{\Delta t}", "pic": p_tangentti}]},
-        {"label": [T("käyrän ja akselin"), T("välinen alue kertoo")], "boxes": [
-            {"k": "concept", "n": "pinta-ala kuvaajan alla", "f": r"s = \tfrac{1}{2} \cdot t \cdot v", "pic": p_ala}]},
+        {"label": [T("käyrän ja vaaka-akselin"), T("välistä luetaan")], "boxes": [
+            {"k": "concept", "n": "pinta-ala", "pic": p_ala}]},
     ]},
 ]
