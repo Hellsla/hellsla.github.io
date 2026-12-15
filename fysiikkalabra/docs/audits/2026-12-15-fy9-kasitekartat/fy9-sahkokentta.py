@@ -48,7 +48,7 @@ def p_lapilyonti(f):                 # a spark jumps across the gap
     f.line(14, 8, 78, 8, INK, 4, cap="round"); f.line(14, 52, 78, 52, INK, 4, cap="round")
     curve(f, [(46, 10), (38, 22), (50, 28), (40, 40), (46, 50)], HOT, 2.2)
     f.line(85, 8, 85, 52, INK, 1.5); f.line(81, 8, 89, 8, INK, 1.5); f.line(81, 52, 89, 52, INK, 1.5)
-    t(f, 51, 30, r"U_\text{max}", INK, "start", 12)
+    t(f, 57, 30, r"U_\text{max}", INK, "start", 12)
 
 MAINS = [
     {"title": ["SÄHKÖKENTTÄ"], "f": r"E = \frac{F_E}{Q}", "branches": [

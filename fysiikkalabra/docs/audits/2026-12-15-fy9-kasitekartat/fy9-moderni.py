@@ -34,7 +34,8 @@ def p_hajoamisvakio(f):              # N(t) falls to half in the half-life
     curve(f, [(x0 + 4, 10)] + pts[1:] if False else pts, COLD, 1.9)
     xh = x0 + 24; yh = y0 - 13
     f.line(x0, yh, xh, yh, MUTED, 1.2, "3 3"); f.line(xh, yh, xh, y0, MUTED, 1.2, "3 3")
-    dim_h(f, x0, xh, 44, r"T_{1/2}", dy=6)
+    f.line(x0, 46, xh, 46, INK, 1.2); f.line(x0, 43, x0, 49, INK, 1.2); f.line(xh, 43, xh, 49, INK, 1.2)
+    t(f, xh + 4, 47, r"T_{1/2}", INK, "start", 12)
 def p_massaero(f):                   # the starting masses outweigh the products: the difference is Δm
     f.line(6, 46, 54, 46, INK, 1.6, cap="round")
     f.rect(8, 12, 18, 34, COLD_LIGHT, INK, 1.6, 1); f.rect(34, 24, 18, 22, SAND_LIGHT, INK, 1.6, 1)

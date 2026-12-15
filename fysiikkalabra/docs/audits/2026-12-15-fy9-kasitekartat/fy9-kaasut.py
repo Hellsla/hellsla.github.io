@@ -70,9 +70,9 @@ def p_kone(f):                       # a heat engine between a hot and a cold re
 
 def p_kierros(f):                    # the heat Q1 splits into the work W and the heat Q2
     f.rect(30, 6, 22, 18, FORCE_LIGHT, FORCE, 1.6)
-    f.rect(30, 24, 22, 30, SAND_LIGHT, GRAIN, 1.6)
+    f.rect(30, 24, 22, 30, COLD_LIGHT, COLD, 1.6)
     dim_v(f, 24, 6, 54, r"Q_1", -1)
-    t(f, 56, 15, r"W_\text{k}", FORCE, "start"); t(f, 56, 39, r"Q_2", GRAIN, "start", 12)
+    t(f, 56, 15, r"W_\text{k}", FORCE, "start"); t(f, 56, 39, r"Q_2", COLD, "start", 12)
 
 
 MAINS = [

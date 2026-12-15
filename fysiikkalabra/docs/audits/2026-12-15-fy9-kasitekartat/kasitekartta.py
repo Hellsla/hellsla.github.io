@@ -148,13 +148,13 @@ def wide(fid, aria, mains):
         for t in m["title"]:
             if width(rf"\textbf{{{t}}}", 18) > MW - 16: PROBLEMS.append(f"leveä: pääkäsitteen rivi '{t}' on liian pitkä ({width(rf'{chr(92)}textbf{{{t}}}', 18):.0f} > {MW - 16})")
         for br, (by, stack) in zip(m["branches"], rows):
-            k = len(br["label"]); st = 20
-            gap = max(width(t, sz["link"]) for t in br["label"]) / 2 + 7; xm = (SPX + BX) / 2     # the line stops at the phrase: no patch behind the text
-            f.line(SPX, by, xm - gap, by, MUTED, 2); f.line(xm + gap, by, BX, by, MUTED, 2)
+            k = len(br["label"]); xm = (SPX + BX) / 2
+            f.line(SPX, by, BX, by, MUTED, 2)
+            lys = {1: [-13], 2: [-13, 13], 3: [-33, -13, 13]}[k]      # the phrase stands on the line and under it: the line is whole and the text needs no patch behind it
             f.add('<g class="kk-link">')
             for i, t in enumerate(br["label"]):
                 if width(t, sz["link"]) > BX - SPX - 14: PROBLEMS.append(f"leveä: kytkentärivi {t} on liian pitkä ({width(t, sz['link']):.0f} > {BX - SPX - 14})")
-                f.tex(xm, by - st * (k - 1) / 2 + i * st, t, "middle", INK, size=sz["link"])
+                f.tex(xm, by + lys[i], t, "middle", INK, size=sz["link"])
             f.add("</g>")
             x = BX
             for j, b in enumerate(br["boxes"]):
