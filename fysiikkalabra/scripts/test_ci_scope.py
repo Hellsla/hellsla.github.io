@@ -154,6 +154,14 @@ for name, ch in (("a script", {L + "scripts/other.py": "print(5)\n"}), ("a templ
     kind2, pg2 = main_scope(ch, main=False)
     if name not in ("the workflow", "the generated palautus/ files other courses use") and name != "a shared file with a lesson":
         check(f"pull request: {name} stays the sample, not full", kind2 == "pages" and set(cs.SMOKE_LIGHT) <= set(pg2), f"{kind2} {pg2}")
+# work queue 87.1: the presentations (assets/shared/esitykset/) are tested by scripts/test_esitykset.py, which needs no built page; they are no longer "shared by every page"
+for name, ch in (("a presentation", {L + "assets/shared/esitykset/flare.html": "<html></html>"}), ("the engine of the presentations", {L + "assets/shared/esitykset/kalvot.js": "x"}),
+                 ("the test of the presentations", {L + "scripts/test_esitykset.py": "print(1)\n"}), ("their state files", {L + "scripts/esitykset_tila/flare.json": "{}"})):
+    for main in (True, False):
+        kind, pg = main_scope(ch, main=main)
+        check(f"{'main' if main else 'pull request'}: {name} tests no lesson page", kind == "pages" and pg == {}, f"{kind} {pg}")
+kind, pg = main_scope({**content, L + "assets/shared/esitykset/flare.html": "<html></html>"})
+check("a presentation with a lesson tests only that lesson's page", kind == "pages" and set(pg) == {"fy4-3"}, f"{kind} {pg}")
 kind, pg = main_scope({L + "scripts/test_plain.py": "print(9)\n"})
 check("main: a local shared change (a plain test) stays light, as on a pull request", kind == "pages" and set(pg) == set(cs.SMOKE_LIGHT), f"{kind} {pg}")
 

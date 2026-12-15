@@ -63,8 +63,17 @@ def commands(job_lines):
     return [c for c in out if c and not c.startswith(INFRA)]
 
 
-def checks_jobs(text):
-    return {n: commands(l) for n, l in jobs_of(text).items() if re.fullmatch(r"checks-\d+|figrow", n)}
+WRAP = re.compile(r"^python scripts/ci_ran\.py (\d+) -- (.+)$")
+
+
+def unwrap(c):
+    """`python scripts/ci_ran.py 400 -- python scripts/test_x.py` is the command `python scripts/test_x.py` (work queue 83.7: it must have run checks)."""
+    m = WRAP.match(c)
+    return m.group(2) if m else c
+
+
+def checks_jobs(text, raw=False):
+    return {n: [c if raw else unwrap(c) for c in commands(l)] for n, l in jobs_of(text).items() if re.fullmatch(r"checks-\d+|figrow", n)}
 
 
 def needs_of(job_lines):
@@ -93,6 +102,17 @@ for n, cs in jobs.items():
     if n != "figrow": check(f"{n} has a check of its own", any(c not in ON_PURPOSE for c in cs), str(cs))
 dup_in_job = {n: [c for c in set(cs) if cs.count(c) > 1 and c not in ON_PURPOSE] for n, cs in jobs.items()}
 check("no job repeats a command", not any(dup_in_job.values()), str(dup_in_job))
+
+# work queue 83.7 (B 426, B 437): a guarded check must run something. docs/ci-min-tests.tsv lists the commands that go through scripts/ci_ran.py MIN
+GUARDED = {}
+for l in (HERE.parent / "docs" / "ci-min-tests.tsv").read_text().split("\n")[1:]:
+    if l.strip(): GUARDED[l.split("\t")[0]] = int(l.split("\t")[1])
+check("the guarded table is not empty", bool(GUARDED))
+raw = {c for cs in checks_jobs(text, raw=True).values() for c in cs}
+for cmd, need in GUARDED.items():
+    check(f"guarded: {cmd} runs through ci_ran.py with at least {need} checks", f"python scripts/ci_ran.py {need} -- {cmd}" in raw, f"not in the workflow as `python scripts/ci_ran.py {need} -- {cmd}`")
+    check(f"guarded: {cmd} is in a job", cmd in where, cmd)
+check("guarded: no other ci_ran.py call than the table's", all(unwrap(c) in GUARDED for c in raw if c.startswith("python scripts/ci_ran.py")), str([c for c in raw if c.startswith("python scripts/ci_ran.py") and unwrap(c) not in GUARDED]))
 
 qa = needs_of(J["qa"]) or []
 check("qa needs every checks job and figrow", set(jobs) <= set(qa), f"missing: {sorted(set(jobs) - set(qa))}")
@@ -164,11 +184,11 @@ every = set(J) - {"qa"}
 check("qa waits for every other job", set(qa) == every, f"missing: {sorted(every - set(qa))}; extra: {sorted(set(qa) - every)}")
 for n in ("sims", "simtext", "inquiry", "layout"):
     check(f"{n} waits for mode and plan only (it builds its own pages)", (needs_of(J[n]) or []) == ["mode", "plan"], str(needs_of(J[n])))
-# work queue 83.6: the inquiry job's workers build their pages in work trees of HEAD, so the job builds nothing in its own checkout; test_oikotiet.py is in checks-10
+# work queue 83.6: the inquiry job's workers build their pages in work trees of HEAD, so the job builds nothing in its own checkout; test_oikotiet.py moved to checks-10 and, work queue 83.7, back to checks-7 (checks-10 took 37 minutes with it)
 I = commands(J["inquiry"])
 check("inquiry: no whole-site build in the job (the work trees build their pages)", "python scripts/build.py --all" not in I and "python scripts/build.py" not in I, str(I))
 check("inquiry: the matrix is the plan's inquiry shards and the runner command takes the shard", "fromJSON(needs.plan.outputs.inquiry)" in "\n".join(J["inquiry"]) and any("ci_parallel.py inquiry" in c and '--shard "${{ matrix.shard }}"' in c for c in I), str(I))
-check("test_oikotiet.py runs once, in checks-10 (it was in checks-7)", [n for n, cs in jobs.items() if "python scripts/test_oikotiet.py" in cs] == ["checks-10"])
+check("test_oikotiet.py runs once, in checks-7 (83.6 moved it to checks-10, which then took 37 minutes; 83.7 moved it back)", [n for n, cs in jobs.items() if "python scripts/test_oikotiet.py" in cs] == ["checks-7"])
 Q = "\n".join(J["qa"])
 check("qa: the site artifact is read only after plan and site passed", "needs.plan.result == 'success' && needs.site.result == 'success'" in Q)
 check("qa: a documentation run needs mode, plan, site and light to pass", '("mode", "plan", "site", "light")' in Q)
