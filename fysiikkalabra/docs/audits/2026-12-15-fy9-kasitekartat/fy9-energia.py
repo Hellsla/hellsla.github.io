@@ -4,7 +4,7 @@ from kasitekartta import *
 
 def p_sailyy(f):                     # a ball on a smooth track: at rest at height h, fast at the bottom
     f.path("M28,8 C30,48 42,54 58,54 L86,54", "none", INK, 1.9)
-    f.add(f'<circle cx="33" cy="12" r="5" fill="{WHITE}" stroke="{GRAIN}" stroke-width="2" stroke-dasharray="3 2"/>')
+    f.add(f'<circle cx="33" cy="12" r="5" fill="none" stroke="{GRAIN}" stroke-width="2" stroke-dasharray="3 2"/>')
     ball(f, 66, 48.5, 5); vel(f, 60, 34, 84, 34); t(f, 72, 22, r"\overline{v}", VELOCITY)
     dim_v(f, 12, 12, 54, "h")
 def p_tyo(f):                        # a person pushes a crate the distance s with the force F
@@ -27,7 +27,7 @@ def p_teho(f):                       # energy delivered to a lamp during the tim
     f.circle(68, 28, 13, WHITE, INK, 1.6); f.rect(65, 11, 6, 4, INK); f.line(68, 28, 68, 19, INK, 1.6, cap="round"); f.line(68, 28, 74, 31, INK, 1.6, cap="round")
     t(f, 68, 51, r"\Delta t", INK)
 def p_pt(f):                         # a (t, P) graph: the area under a constant P is the energy
-    f.rect(12, 22, 58, 28, HEAT_LIGHT, None, 0, 0, 'fill-opacity="0.7"')
+    f.rect(12, 22, 58, 28, HEAT_LIGHT, None, 0, 0)
     axes(f, "t", "P"); f.line(12, 22, 70, 22, HEAT, 1.9); f.line(70, 22, 70, 50, INK, 1.5, "4 3"); t(f, 41, 36, "E")
 def p_kwh(f):                        # an electricity meter
     f.rect(22, 6, 48, 48, WHITE, INK, 1.6, 6); f.rect(28, 12, 36, 14, GLASS, INK, 1.5, 2)

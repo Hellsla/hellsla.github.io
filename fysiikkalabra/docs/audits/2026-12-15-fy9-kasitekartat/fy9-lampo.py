@@ -41,7 +41,7 @@ def p_hoyrystys(f):                  # water boils: heat goes in, the temperatur
 
 
 def p_tasapaino(f):                  # a hot piece of metal in cool water in an insulated cup: heat flows until they are as warm
-    f.rect(16, 12, 60, 44, WHITE, MUTED, 1.4, 5, 'stroke-dasharray="4 3"')
+    f.rect(16, 12, 60, 44, "none", MUTED, 1.4, 5, 'stroke-dasharray="4 3"')
     vessel(f, 22, 52, 48, 34, .78)
     f.rect(40, 36, 13, 13, HEAT_LIGHT, HEAT, 1.8, 1.5)
     hot(f, 54, 42.5, 66, 42.5); hot(f, 39, 42.5, 27, 42.5); t(f, 61, 35, "Q", HEAT, size=12)

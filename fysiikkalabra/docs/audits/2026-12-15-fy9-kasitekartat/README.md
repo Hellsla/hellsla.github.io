@@ -55,6 +55,8 @@ Esimerkki (mallijakso, jonka kuvat opettaja on jo kommentoinut kerran):
   liedellä, jääpalat vedessä, kiintoavain, keinulauta, kaiuttimet, ambulanssi ja kuulija, maalitaulut (satunnais- ja
   systemaattinen virhe), Maa ja Kuu. Uudelleen piirrettyjä kuvia on eniten jaksoissa `fy9-voimat`, `fy9-ympyraliike`,
   `fy9-aallot`, `fy9-lampo` ja `fy9-mittaaminen`. Mallijakson `fy9-sailymislait` kuvien sisältö on ennallaan.
+- Tilannekuvalla ei ole omaa valkoista pohjaa eikä kehystä (opettaja 2026-12-15: ”voiko kuvat olla transparent”): kuva
+  piirtyy suoraan laatikon värin päälle. Peitteenä käytetyt valkoiset ja puoliläpinäkyvät täytöt on vaihdettu.
 - Jakson kuvat suurennettuina yhdellä arkilla: `kuvat/<jakso>-kuvat.png` (`python3 arkki.py --all`).
 
 ## Tiedostot

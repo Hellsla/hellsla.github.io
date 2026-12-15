@@ -22,7 +22,7 @@ def p_periaate_e(f):                 # a crate slides down a rough slope: fricti
     t(f, 25, 19, r"\overline{F}_{\mu}", FORCE); t(f, 73, 30, r"\overline{v}", VELOCITY)
 def p_sailyy_e(f):                   # a ball in a smooth half-pipe: at rest on top, fast at the bottom
     f.path("M10,6 C10,62 82,62 82,6", "none", INK, 1.9)
-    f.add(f'<circle cx="17" cy="13" r="5" fill="{WHITE}" stroke="{GRAIN}" stroke-width="2" stroke-dasharray="3 2"/>')
+    f.add(f'<circle cx="17" cy="13" r="5" fill="none" stroke="{GRAIN}" stroke-width="2" stroke-dasharray="3 2"/>')
     ball(f, 46, 41.5, 5); vel(f, 44, 26, 68, 26); t(f, 56, 15, r"\overline{v}", VELOCITY)
 def p_impulssi(f):                   # a (t, F) graph: the impulse is the area under the curve
     f.path("M22,50 C36,50 36,14 48,14 C60,14 60,50 74,50 Z", FORCE_LIGHT, FORCE, 1.6)

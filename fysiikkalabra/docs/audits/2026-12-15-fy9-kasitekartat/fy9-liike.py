@@ -38,7 +38,7 @@ def p_kulmakerroin_v(f):             # (t,v) straight line with a slope triangle
     f.line(30, 36.1, 60, 36.1, INK, 1.2, "3 2"); f.line(60, 36.1, 60, 22.9, INK, 1.2, "3 2")
     t(f, 45, 43, r"\Delta t", INK, "middle", 12); t(f, 64, 30, r"\Delta v", INK, "start", 12)
 def p_ala(f):                        # (t,v): trapezoid area marked with the displacement
-    f.path("M12,50 L12,36 L76,14 L76,50 Z", VELOCITY + "33", VELOCITY, 1.6)
+    f.path("M12,50 L12,36 L76,14 L76,50 Z", COLD_LIGHT, VELOCITY, 1.6)
     axes(f, "t", "v"); t(f, 46, 40, r"\Delta x", INK, "middle", 13)
 def p_kohtaaminen(f):                # two bodies: their (t, x) lines cross where they meet
     axes(f, "t", "x"); curve(f, [(12, 42), (58, 14)], FORCE, 1.9); curve(f, [(12, 16), (58, 34)], VELOCITY, 1.9)

@@ -91,7 +91,7 @@ def draw_box(f, x, y, w, b, sz, form=None, room=None):
     H, P = bh(sz), pw(sz)
     f.add('<g class="kk-box">')
     f.rect(x, y, w, H, fill, stroke, sw, 10)
-    f.rect(x + PAD, y + PAD, P, H - 2 * PAD, WHITE, RULE, 1.5, 6)
+    f.rect(x + PAD, y + PAD, P, H - 2 * PAD, "none", None, 0, 6)      # the picture's frame: no fill, the picture stands on the box's own colour (teacher 2026-12-15)
     f.add(f'<g class="kk-pic" transform="translate({n(x + PAD)},{n(y + PAD)}) scale({sz["PS"]})">'); b["pic"](f); f.add("</g>")
     tx = x + PAD + P + (w - PAD - P) / 2; tw = w - P - 2 * PAD - 8
     names = name_lines(b, sz, room or sz.get("WRAP", 999)); k = len(names); yc = y + H / 2

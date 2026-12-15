@@ -83,7 +83,7 @@ def p_johtohavio(f):                 # a power line: the resistance of the cable
 
 
 def p_taittuminen(f):                # a ray bends towards the normal on entering the denser medium
-    f.rect(6, 4, 80, 26, WHITE, None, 0); f.rect(6, 30, 80, 26, WATER_LIGHT, None, 0)
+    f.rect(6, 30, 80, 26, WATER_LIGHT, None, 0)
     f.line(6, 30, 86, 30, INK, 1.6); f.line(46, 6, 46, 54, MUTED, 1.5, "4 3")
     a, b = math.radians(45), math.radians(28)
     vel(f, 46 - 30 * math.sin(a), 30 - 30 * math.cos(a), 46, 30, HEAT)
@@ -92,7 +92,7 @@ def p_taittuminen(f):                # a ray bends towards the normal on enterin
 
 
 def p_kokonaisheijastus(f):          # the critical angle: the refracted ray runs along the surface
-    f.rect(6, 4, 80, 26, WHITE, None, 0); f.rect(6, 30, 80, 26, WATER_LIGHT, None, 0)
+    f.rect(6, 30, 80, 26, WATER_LIGHT, None, 0)
     f.line(6, 30, 86, 30, INK, 1.6); f.line(46, 54, 46, 6, MUTED, 1.5, "4 3")
     a = math.radians(42)
     vel(f, 46 - 28 * math.sin(a), 30 + 28 * math.cos(a), 46, 30, HEAT)
@@ -101,8 +101,7 @@ def p_kokonaisheijastus(f):          # the critical angle: the refracted ray run
 
 
 def p_hila(f):                       # light through a grating: a beam in the direction alpha
-    f.line(32, 4, 32, 56, INK, 4)
-    for y in (14, 26, 38, 50): f.line(32, y - 2.5, 32, y + 2.5, WHITE, 5)
+    for y0, y1 in ((4, 11.5), (16.5, 23.5), (28.5, 35.5), (40.5, 47.5), (52.5, 56)): f.line(32, y0, 32, y1, INK, 4)
     dim_v(f, 22, 14, 26, "d", -1)
     vel(f, 6, 38, 30, 38, COLD)
     a = math.radians(24)
