@@ -82,6 +82,17 @@
 .grp .gh img{width:4.2em;height:4.2em;object-fit:contain;flex:none}
 .grp .gc{display:block;font:900 2.2em/1 var(--serif)}.grp .gn{display:block;font:800 1.05em/1.2 var(--sans);margin-top:.2em}
 .grp p{margin:0;font-size:.95em;max-width:24em}
+.opening .hp{color:var(--pink)}
+html[lang=en] .opening h1{font-size:2.45em}
+.opening h1{font-size:2.9em;line-height:1.08}
+.opening .eyebrow{font-size:1.05em;color:#fff;letter-spacing:.02em;font-weight:700;opacity:.9}
+.rays.big{width:46%;right:2%;bottom:6%}
+.anvil.big{right:calc(2% + 23% - 13%);bottom:3.2%;width:26%}
+.band{position:absolute;left:0;right:0;bottom:0;height:.9em;background:var(--bar);background:linear-gradient(90deg,#0a4fd6 0 55%,#7566fd 55% 80%,#fca5c7 80%)}
+.bgframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.ask2{position:absolute;left:5%;bottom:8%;color:#fff;max-width:40%}
+.ask2 p{margin:0 0 .3em;font-size:1em}.ask2 .lead{font-size:1.35em}
+@media (max-width:759px){.opening .main{max-width:none!important}.opening h1{font-size:2.3em}.rays.big{width:70%;opacity:.5;bottom:4%}.anvil.big{display:none}.bgframe{position:relative;height:60vh;display:block}.ask2{position:static;padding:1em 1.3em 1.3em}}
 </style>
 <script>document.documentElement.className+=' js'</script>
 </head><body>
@@ -89,14 +100,15 @@
 <p class="top"><a href="index.html"><l-t lang="fi">‹ Esitykset</l-t><l-t lang="en">‹ Presentations</l-t></a></p>
 <div class="stagebox"><div class="stage" id="stage">
 
-<section class="slide dark">
+<section class="slide dark opening">
  <img class="logo" src="kiviruukki/logo.svg" width="1456" height="959" alt="Kiviruukin lukio" data-fi-alt="Kiviruukin lukio" data-en-alt="Kiviruukki upper secondary school">
- <div class="main" style="max-width:62%">
+ <div class="main" style="max-width:50%">
   <p class="eyebrow"><l-t lang="fi">Tiede, teknologia ja yrittäjyys</l-t><l-t lang="en">Science, technology and entrepreneurship</l-t></p>
-  <h1><l-t lang="fi">Mitä sinä haluaisit kokeilla lukiossa?</l-t><l-t lang="en">What would you like to try in upper secondary school?</l-t></h1>
-  <p class="lead" style="margin-top:.6em"><l-t lang="fi">Kivenlahti, Espoo</l-t><l-t lang="en">Kivenlahti, Espoo</l-t></p>
+  <h1><l-t lang="fi">Mitä sinä haluaisit <span class="hp">kokeilla lukiossa?</span></l-t><l-t lang="en">What would you like to <span class="hp">try in upper secondary school?</span></l-t></h1>
+  <p class="lead" style="margin-top:.8em"><l-t lang="fi">Kivenlahti, Espoo</l-t><l-t lang="en">Kivenlahti, Espoo</l-t></p>
  </div>
- <img class="rays" src="kiviruukki/sateet.svg" width="1203" height="857" alt="">
+ <img class="rays big" src="kiviruukki/sateet.svg" width="1203" height="857" alt=""><img class="anvil big" src="kiviruukki/alasin-pinkki.webp" width="499" height="183" alt="">
+ <i class="band" aria-hidden="true"></i>
 </section>
 
 <section class="slide">
@@ -204,14 +216,12 @@
  </div>
 </section>
 
-<section class="slide dark">
- <img class="logo" src="kiviruukki/logo.svg" width="1456" height="959" alt="Kiviruukin lukio" data-fi-alt="Kiviruukin lukio" data-en-alt="Kiviruukki upper secondary school">
- <div class="main" style="max-width:58%">
-  <h1><l-t lang="fi">Meillä taotaan<br>tulevaisuuksia</l-t><l-t lang="en">Here we forge<br>futures</l-t></h1>
-  <p class="lead" style="margin-top:1em"><b><l-t lang="fi">Tule mukaan syksyllä 2027!</l-t><l-t lang="en">Join us in autumn 2027!</l-t></b></p>
-  <p style="margin-top:.4em"><l-t lang="fi">Löydät meidät Kivenlahden metroaseman vierestä.</l-t><l-t lang="en">You will find us next to the Kivenlahti metro station.</l-t></p>
+<section class="slide dark" style="padding:0">
+ <iframe class="bgframe" data-src="kiviruukki/meilla-taotaan.html?kerran" title="Animaatio: Meillä taotaan ideoita, prototyyppejä, ratkaisuja, yhdessä." tabindex="-1" data-fi-title="Animaatio: Meillä taotaan ideoita, prototyyppejä, ratkaisuja, yhdessä." data-en-title="Animation: Here we forge ideas, prototypes, solutions, together."></iframe>
+ <div class="ask2">
+  <p class="lead"><b><l-t lang="fi">Tule mukaan syksyllä 2027!</l-t><l-t lang="en">Join us in autumn 2027!</l-t></b></p>
+  <p><l-t lang="fi">Löydät meidät Kivenlahden metroaseman vierestä.</l-t><l-t lang="en">You will find us next to the Kivenlahti metro station.</l-t></p>
  </div>
- <img class="rays" src="kiviruukki/sateet.svg" width="1203" height="857" alt=""><img class="anvil" src="kiviruukki/alasin-pinkki.webp" width="499" height="183" alt="">
 </section>
 
 </div></div>
