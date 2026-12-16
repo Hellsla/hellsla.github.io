@@ -6,6 +6,7 @@
 // All sizes are rounded orders of magnitude (see OBJ). Controls: ±1 power of ten buttons (animated), a log slider, a jump-to-object
 // select (glides to the view in which that object is the nearest one), drag / wheel / keys
 // on the canvas, the map at the bottom, an auto-zoom with the speed select (hidas · normaali · nopea = 0,5 · 1 · 2 powers of ten per second).
+// Drawing only (work queue 91): the scene has depth (a floor, light, specks that drift with the zoom); no position, label or number depends on it.
 // Every canvas text goes through lab(), which pushes its ink box to simState.labels. p5.js 1.9 instance mode.
 new p5((p) => {
   const LMIN = -34, LMAX = 27.5, VIEW = 560, GAP = 20, CAP = 340;
