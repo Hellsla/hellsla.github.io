@@ -84,7 +84,7 @@
       var f = parseFloat(getComputedStyle(e).fontSize); if (f * sc < MIN) small.push([e, f]); low = Math.min(low, f);
     });
     if (!small.length) return;
-    if (phone.matches && MIN / (low * sc) > 1.35) { svg.style.minWidth = Math.ceil(vb.width * MIN / low) + 'px'; if (host) host.classList.add('kv-pan'); return; }
+    if (phone.matches && MIN / (low * sc) > 1.35) { var need = Math.ceil(vb.width * MIN / low); svg.style.minWidth = need + 'px'; if (host && need > host.clientWidth) host.classList.add('kv-pan'); return; }
     small.forEach(function (x) { x[0].style.fontSize = (MIN / sc) + 'px'; x[0].setAttribute('data-kv-fs', ''); });
   }
   // a box that scrolls sideways can be reached with the keyboard and has a name (the slide's heading)
