@@ -44,7 +44,7 @@
    "id": "activities",
    "title": "Today's activities",
    "items": [
-    "Read how science fiction explores the future, how to label an idea and how to check one number ($15\\,\\text{min}$)."
+    "Essential · Read how science fiction explores the future, how to label an idea and how to check one number ($15\\,\\text{min}$)."
    ],
    "ordered": true,
    "class": "jk-phases",
@@ -304,11 +304,11 @@
    "id": "work-activities",
    "title": "Today's activities, part 2: work",
    "items": [
-    "Read the safety rules, then fill in the Story Planner ($10\\,\\text{min}$).",
-    "Label your technology and check one number ($5\\,\\text{min}$).",
-    "Write your story ($20\\,\\text{min}$).",
-    "Make a simple sketch for the story ($5\\,\\text{min}$).",
-    "Swap with a neighbour, read and give one piece of feedback ($10\\,\\text{min}$)."
+    "Essential · Read the safety rules, then fill in the Story Planner ($10\\,\\text{min}$).",
+    "Essential · Label your technology and check one number ($5\\,\\text{min}$).",
+    "Essential · Write your story ($20\\,\\text{min}$).",
+    "Recommended · Make a simple sketch for the story ($5\\,\\text{min}$).",
+    "Recommended · Swap with a neighbour, read and give one piece of feedback ($10\\,\\text{min}$)."
    ],
    "ordered": true,
    "class": "jk-phases",

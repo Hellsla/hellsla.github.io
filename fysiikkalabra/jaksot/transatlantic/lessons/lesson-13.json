@@ -44,9 +44,9 @@
    "id": "activities",
    "title": "Today's activities",
    "items": [
-    "Read how a claim, evidence and a limit fit together, and look at the example article. Time: $5\\,\\text{min}$.",
-    "Read how to show data honestly and how to give a source. Time: $3\\,\\text{min}$.",
-    "Book Club IV: discuss how your book connects to future innovation, in your reading group and then in a mixed group. Time: $12\\,\\text{min}$."
+    "Essential · Read how a claim, evidence and a limit fit together, and look at the example article. Time: $5\\,\\text{min}$.",
+    "Essential · Read how to show data honestly and how to give a source. Time: $3\\,\\text{min}$.",
+    "Essential · Book Club IV: discuss how your book connects to future innovation, in your reading group and then in a mixed group. Time: $12\\,\\text{min}$."
    ],
    "ordered": true,
    "class": "jk-phases",
@@ -398,10 +398,10 @@
    "id": "work-activities",
    "title": "Today's activities, part 2: work",
    "items": [
-    "Choose the claim of the article and share the sections. Time: $4\\,\\text{min}$.",
-    "Write your own section with the scaffold. Time: $28\\,\\text{min}$.",
-    "Peer review in the team: read one section, give one good point and one point to improve. Time: $8\\,\\text{min}$.",
-    "Fix your section, then check that the numbers in the whole article match. Time: $5\\,\\text{min}$."
+    "Essential · Choose the claim of the article and share the sections. Time: $4\\,\\text{min}$.",
+    "Essential · Write your own section with the scaffold. Time: $28\\,\\text{min}$.",
+    "Essential · Peer review in the team: read one section, give one good point and one point to improve. Time: $8\\,\\text{min}$.",
+    "Essential · Fix your section, then check that the numbers in the whole article match. Time: $5\\,\\text{min}$."
    ],
    "ordered": true,
    "class": "jk-phases",

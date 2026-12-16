@@ -43,9 +43,9 @@
    "id": "activities",
    "title": "Today's activities",
    "items": [
-    "$4\\,\\text{min}$: read what a minimum viable prototype is and which version of your project is yours.",
-    "$6\\,\\text{min}$: Book Club II. Discuss how limits on resources, time, energy and knowledge shape the problem in your book.",
-    "Then, at the start of the work part: choose the one job of your prototype and write your prediction."
+    "Essential · $4\\,\\text{min}$: read what a minimum viable prototype is and which version of your project is yours.",
+    "Essential · $6\\,\\text{min}$: Book Club II. Discuss how limits on resources, time, energy and knowledge shape the problem in your book.",
+    "Essential · Then, at the start of the work part: choose the one job of your prototype and write your prediction."
    ],
    "class": "jk-phases",
    "list_class": "jk-strip",
@@ -345,10 +345,10 @@
    "id": "work-activities",
    "title": "Today's activities, part 2: work",
    "items": [
-    "$5\\,\\text{min}$: plan. Write your MVP card and your prediction.",
-    "$30\\,\\text{min}$: build the smallest version, one piece at a time, and test each piece.",
-    "$8\\,\\text{min}$: first check. Run the check you wrote and record the result.",
-    "$12\\,\\text{min}$: document. Photo, sketch, code or calculation, and notes."
+    "Essential · $5\\,\\text{min}$: plan. Write your MVP card and your prediction.",
+    "Essential · $30\\,\\text{min}$: build the smallest version, one piece at a time, and test each piece.",
+    "Essential · $8\\,\\text{min}$: first check. Run the check you wrote and record the result.",
+    "Essential · $12\\,\\text{min}$: document. Photo, sketch, code or calculation, and notes."
    ],
    "class": "jk-phases",
    "list_class": "jk-strip",

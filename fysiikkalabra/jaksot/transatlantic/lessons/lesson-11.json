@@ -43,9 +43,9 @@
    "id": "activities",
    "title": "Today's activities",
    "items": [
-    "Read how technology made for space is used on Earth, and who uses it ($8\\,\\text{min}$).",
-    "Read about users, customers, value, costs and impact ($8\\,\\text{min}$).",
-    "Look at the cost calculator and the pitch frames ($4\\,\\text{min}$)."
+    "Recommended · Read how technology made for space is used on Earth, and who uses it ($8\\,\\text{min}$).",
+    "Essential · Read about users, customers, value, costs and impact ($8\\,\\text{min}$).",
+    "Essential · Look at the cost calculator and the pitch frames ($4\\,\\text{min}$)."
    ],
    "lead": "Input · $20\\,\\text{min}$. Your task for this part: decide who your user is and what they need.",
    "ordered": true,
@@ -268,10 +268,10 @@
    "id": "work-activities",
    "title": "Today's activities, part 2: work",
    "items": [
-    "Look at your Mission Project from the user's side and write down what you know and what you guess ($8\\,\\text{min}$).",
-    "Fill in the Innovation Canvas ($12\\,\\text{min}$).",
-    "Fill in the cost calculator ($8\\,\\text{min}$).",
-    "Write your $60$-second pitch and give it once in pairs ($12\\,\\text{min}$)."
+    "Essential · Look at your Mission Project from the user's side and write down what you know and what you guess ($8\\,\\text{min}$).",
+    "Essential · Fill in the Innovation Canvas ($12\\,\\text{min}$).",
+    "Essential · Fill in the cost calculator ($8\\,\\text{min}$).",
+    "Essential · Write your $60$-second pitch and give it once in pairs ($12\\,\\text{min}$)."
    ],
    "lead": "Work · $40\\,\\text{min}$. Your task for this part: find out who needs your Mission Project, and say it in $60\\,\\text{s}$.",
    "ordered": true,

@@ -276,7 +276,7 @@
       "file": "transatlantic-flight-plan.html",
       "nav": "Flight Plan",
       "title": "Flight Plan",
-      "lead": "Sixteen lessons, each built around one question you can answer by the end of it. Lessons open here as they are finished. Reading your Book Club book is homework, separate from the $75\\,\\text{min}$ lessons.",
+      "lead": "Sixteen lessons, each built around one question you can answer by the end of it. Lessons open here as they are finished. Reading your Book Club book is homework, separate from the $75\\,\\text{min}$ lessons. In the lessons, the steps are marked Essential or Recommended. Do the Essential steps first; if time runs short, leave out a Recommended step. Go further is optional.",
       "blocks": [
         {
           "type": "rata",
@@ -327,6 +327,17 @@
                 16
               ]
             }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "outside",
+          "title": "Work outside the lessons",
+          "lead": "Your teacher says what is due and when.",
+          "items": [
+            "Book Club: read the whole book at home. Plan about $60\\,\\text{min}$ of reading before each of lessons 4, 7, 10 and 13, and read the rest between them.",
+            "Exercises and the engineering challenge: practice after a lesson, as your teacher sets them.",
+            "Lesson 16: finish your Mission Log, answer the final survey and send the feedback your teacher asks for."
           ]
         }
       ]

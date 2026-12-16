@@ -43,8 +43,8 @@
    "id": "activities",
    "title": "Today's activities",
    "items": [
-    "Read what makes a test fair and why you repeat a measurement ($5\\,\\text{min}$).",
-    "Read how NASA tested a parachute, and look at the test plan and the test table ($5\\,\\text{min}$)."
+    "Essential · Read what makes a test fair and why you repeat a measurement ($5\\,\\text{min}$).",
+    "Recommended · Read how NASA tested a parachute, and look at the test plan and the test table ($5\\,\\text{min}$)."
    ],
    "lead": "Input · $10\\,\\text{min}$. Your task for this part: decide what your team will change in its test and what it will keep the same.",
    "ordered": true,
@@ -268,10 +268,10 @@
    "id": "work-activities",
    "title": "Today's activities, part 2: work",
    "items": [
-    "Read the safety rules, collect your prototype and tools, and write the test plan ($10\\,\\text{min}$).",
-    "Run the test at least five times and fill the test record ($25\\,\\text{min}$).",
-    "Look at your failures, change one thing and test again ($10\\,\\text{min}$).",
-    "Write the project update for your partner team ($10\\,\\text{min}$)."
+    "Essential · Read the safety rules, collect your prototype and tools, and write the test plan ($10\\,\\text{min}$).",
+    "Essential · Run the test at least five times and fill the test record ($25\\,\\text{min}$).",
+    "Essential · Look at your failures, change one thing and test again ($10\\,\\text{min}$).",
+    "Essential · Write the project update for your partner team ($10\\,\\text{min}$)."
    ],
    "lead": "Work · $55\\,\\text{min}$. Your task for this part: find out whether your prototype passes the test you wrote before you began.",
    "ordered": true,
