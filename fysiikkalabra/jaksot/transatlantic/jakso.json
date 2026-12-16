@@ -873,8 +873,8 @@
           "lead": "How does the material of the wall layer change how far $200\\,\\text{mL}$ of warm water cools in a closed cup in $10\\,\\text{min}$?",
           "items": [
             "You measure: the temperature drop $\\Delta T$ in $\\text{K}$: the start temperature minus the temperature after $10\\,\\text{min}$. Why: The drop shows directly how much the water cooled, and so how much heat left it. With the same start temperature in every run the drops can be compared.",
-            "You change: the material of the layer: for example wool felt, bubble wrap, cardboard and aluminium foil, and a bare cup. Why: This is the one thing the question asks about. Your teacher tells you which materials your group has.",
-            "You keep the same: the start temperature, the volume of water, the cup, the lid, the thickness of the layer, the place and the time. Why: If two of these change at once you cannot tell which one caused the difference.",
+            "You change: the material of the layer: for example wool felt, bubble wrap, cardboard and aluminium foil (choose three), and a bare cup. Why: This is the one thing the question asks about. Your teacher tells you which materials your group has.",
+            "You keep the same: the start temperature, the volume of water, the cup, the lid, the thickness of the layer where possible (write down each thickness), the place and the time. Why: If two of these change at once you cannot tell which one caused the difference.",
             "Same for every run: the depth of the probe, the starting moment and the reading moment. Why: A probe that is moved, or a lid that is lifted, lets heat out and spoils the comparison."
           ]
         },
@@ -1226,8 +1226,8 @@
           "lead": "How do the temperature and the light level inside a closed box change over a day, and can a simple rule keep the temperature in a range that you choose?",
           "items": [
             "You measure: the temperature inside the box in $^\\circ\\text{C}$ and the light level, at a fixed time interval. Count the share of readings that are in your range. Why: The share of readings in range tells you how well the box looks after itself.",
-            "You change: the rule: first no rule (logging only), then a rule that switches a fan or a lamp on and off. Why: This is the one thing the question asks about.",
-            "You keep the same: the box, its place and direction, the sensor position, the logging interval and the length of the run. Why: A different place or interval changes the readings and hides the effect of the rule.",
+            "You change: the rule: first no rule (logging only), then a rule that switches a fan (for temperature) or a lamp (for light level) on and off. Why: This is the one thing the question asks about.",
+            "You keep the same: the box, its holes, its place and direction, the sensor position, the logging interval and the length of the run. Why: A different place or interval changes the readings and hides the effect of the rule.",
             "You cannot fully control: weather and sunlight from day to day. Why: Run the two tests at the same time in two identical boxes if you can. If not, write down the weather of each day and say so in your conclusion."
           ]
         },
@@ -1254,7 +1254,7 @@
           "items": [
             "A transparent box or container with a lid, as the greenhouse. A small plant or a pot of seeds is optional.",
             "A temperature sensor and a light sensor with a board that logs the readings, as in Lesson 5. With no board, one thermometer and a paper log sheet.",
-            "For the rule: a small fan, or an LED as a stand-in that tests only the logic of your program (an LED cannot change the temperature). Use batteries or a USB supply only, never mains electricity.",
+            "For the rule: a small fan, or an LED as a stand-in that tests only the logic of your program (an LED cannot change the temperature). Use batteries, a USB power bank or a computer port only, never mains electricity.",
             "A place with daylight, for example a window sill, and a watch or timer.",
             "A source for the temperature range of the plant that you choose: a growing guide or a seed packet."
           ]
@@ -1285,7 +1285,7 @@
           "items": [
             "Put the sensors inside the box, with the temperature sensor away from direct sunlight and the light sensor facing the light.",
             "Connect the board and write a program that reads both sensors and logs them at your interval. Test it for a few minutes.",
-            "Place the box in its position and write down the direction. Do not move it during the runs.",
+            "Cut the fan opening and a second hole for incoming air before Run 1, so that only the rule differs between the runs. Place the box in its position and write down the direction. Do not move it during the runs.",
             "Draw a labelled diagram: box, sensors, board and the place of the fan or lamp.",
             "Later, add the rule: if the temperature is above the upper limit, switch the fan on; below the lower limit, switch it off. Use an LED instead of a fan for the first test of the program; the fan is the real test."
           ]
@@ -1393,7 +1393,7 @@
           "items": [
             "Draw the temperature against time for both runs, with your range marked. Where does the temperature leave the range, and what is happening then?",
             "Compare with your prediction. What did you assume that was wrong?",
-            "Improve one thing: move a limit, add a second limit to stop flicker, or change where the sensor is. Change only that, predict the effect and test again.",
+            "Improve one thing: move a limit, widen the gap between the two limits to stop flicker, or change where the sensor is. Change only that, predict the effect and test again.",
             "Write one sentence: “We chose … because … This means … but it costs …”."
           ]
         },
@@ -1449,7 +1449,7 @@
               "type": "lista",
               "items": [
                 "Use two limits and test different gaps between them. Count the switchings for each gap.",
-                "Measure the current of the fan and work out the energy used in a day, $E=Pt$, with and without the rule.",
+                "Measure the current of the fan and work out the energy used in a day, $E=Pt$, with the fan always on and with the rule.",
                 "Add a second box with a different wall, for example one with bubble wrap on the outside, and compare how fast it warms in the morning. Remember that bubble wrap also lets less light in, so it changes two things at once."
               ]
             }
@@ -1528,7 +1528,7 @@
           "title": "What you need",
           "lead": "Your teacher tells you what your group has.",
           "items": [
-            "A small solar cell with leads, a fixed load resistor and a voltmeter, or a board that reads voltage.",
+            "A small solar cell with leads, a small fixed load resistor (a few ohms) and a voltmeter, or a board that reads voltage.",
             "A stand that holds the cell at an angle, and a protractor or a printed angle scale.",
             "A lamp as a light source, at a fixed distance. An LED lamp stays cooler than a bulb.",
             "A ruler or tape measure, and a way to darken the room.",
@@ -1558,7 +1558,7 @@
           "lead": "One cell, one lamp and one circuit. Build it before you change the angle.",
           "ordered": true,
           "items": [
-            "Connect the cell to the load resistor. Connect the voltmeter, or the board, across the resistor. Write down the resistance $R$.",
+            "Connect the cell to the load resistor. Connect the voltmeter, or the board, across the resistor. Write down the resistance $R$. Check that $U$ at $0^\\circ$ is well below the voltage of the cell with no load; if it is not, use a smaller $R$.",
             "Put the lamp straight above the cell at a fixed height, with the cell lying flat. This is the angle $0^\\circ$.",
             "Fix the stand so that the cell turns around its own centre, directly below the lamp, and the angle can be read from the scale.",
             "Darken the room. Check that the reading stays steady for a minute.",
@@ -1581,12 +1581,12 @@
             {
               "type": "teksti",
               "text": [
-                "The power in the load resistor is $P=U^2/R$. Example with made-up numbers: if the voltmeter shows $U=1.2\\,\\text{V}$ across $R=47\\,\\Omega$, then"
+                "The power in the load resistor is $P=U^2/R$. Example with made-up numbers: if the voltmeter shows $U=0.12\\,\\text{V}$ across $R=4.7\\,\\Omega$, then"
               ]
             },
             {
               "type": "kappale",
-              "text": "$$\\begin{aligned}P&=\\frac{U^2}{R}\\\\&=\\frac{(1.2\\,\\text{V})^2}{47\\,\\Omega}\\\\&=0.031\\,\\text{W}\\end{aligned}$$"
+              "text": "$$\\begin{aligned}P&=\\frac{U^2}{R}\\\\&=\\frac{(0.12\\,\\text{V})^2}{4.7\\,\\Omega}\\\\&=0.0031\\,\\text{W}\\end{aligned}$$"
             },
             {
               "type": "teksti",
@@ -1634,6 +1634,7 @@
             "Angle $\\theta$ ($^\\circ$)",
             "Run",
             "Voltage $U$ ($\\text{V}$)",
+            "Current $I=U/R$ ($\\text{A}$)",
             "Power $P$ ($\\text{W}$)"
           ],
           "rows": [
@@ -1641,23 +1642,27 @@
               "0",
               "1",
               "",
+              "",
               ""
             ],
             [
               "0",
               "2",
               "",
+              "",
               ""
             ],
             [
               "30",
               "1",
               "",
+              "",
               ""
             ],
             [
               "30",
               "2",
+              "",
               "",
               ""
             ],
@@ -1665,11 +1670,13 @@
               "60",
               "1",
               "",
+              "",
               ""
             ],
             [
               "60",
               "2",
+              "",
               "",
               ""
             ],
@@ -1677,11 +1684,13 @@
               "90",
               "1",
               "",
+              "",
               ""
             ],
             [
               "90",
               "2",
+              "",
               "",
               ""
             ]
@@ -1739,7 +1748,7 @@
               "type": "teksti",
               "text": [
                 "Entrepreneurship: your customer is a settlement or a house owner who needs power for a small area. Say in one sentence what a good tilt saves, and what your data shows. Lesson 11 is about space entrepreneurship.",
-                "Magazine: the graph of power against angle, with the $\\cos\\theta$ curve and a caption, is the figure of your article. Say what you measured, what you found and what you cannot conclude.",
+                "Magazine: the graph of current against angle, with the $\\cos\\theta$ curve and a caption, is the figure of your article. Say what you measured, what you found and what you cannot conclude.",
                 "Pitch: one slide with the graph, your claim and your estimate of the number of panels, with its sources."
               ]
             }
