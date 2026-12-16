@@ -443,7 +443,8 @@
               "image": {
                 "file": "proj-a1.svg",
                 "alt": "A dome-shaped habitat made of three layers, with a door at the bottom, and a thermometer standing beside it. Arrows point up and outward from the dome, showing heat escaping through the layers."
-              }
+              },
+              "href": "transatlantic-project-a1.html"
             },
             {
               "title": "A2 · A greenhouse that looks after itself",
@@ -451,7 +452,8 @@
               "image": {
                 "file": "proj-a2.svg",
                 "alt": "A small greenhouse with a pitched roof and a young plant inside, the Sun in the corner and a small controller box on the left joined to the greenhouse by a dotted wire."
-              }
+              },
+              "href": "transatlantic-project-a2.html"
             },
             {
               "title": "A3 · Power for a Mars settlement",
@@ -459,7 +461,8 @@
               "image": {
                 "file": "proj-a3.svg",
                 "alt": "A solar panel tilted on a stand on bumpy ground, with the Sun at upper left and a dashed ray of light running toward the panel."
-              }
+              },
+              "href": "transatlantic-project-a3.html"
             }
           ]
         },
@@ -842,6 +845,956 @@
             {
               "title": "Mission Control",
               "href": "TSC.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "transatlantic-project-a1.html",
+      "nav": "A1 · Keep the habitat warm",
+      "menu": false,
+      "title": "A1 · Keep the habitat warm",
+      "lead": "Which wall layer keeps a warm container warm for longest? Build small test cups, measure how far the water cools in a set time and use the data to improve your design.",
+      "blocks": [
+        {
+          "type": "teksti",
+          "id": "briefing",
+          "title": "Mission briefing",
+          "text": [
+            "You are the thermal-design team of a start-up that wants to build a small habitat on the Moon. On the Moon the night lasts about two weeks, and the ground is far colder than a Finnish winter night. Every watt of heat that leaks out through the wall is a watt that the crew's solar panels and batteries must replace. Your job is to find a wall layer that lets as little heat out as possible without being too thick or too heavy.",
+            "The same problem is on Earth. A house in a Finnish winter loses heat through its walls, roof and floor, and the heating costs energy and money. Better insulation is one of the cheapest ways to use less energy, so the habitat and the house are two versions of one question."
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "question",
+          "title": "Research question",
+          "lead": "How does the material of the wall layer change how far $200\\,\\text{mL}$ of warm water cools in a closed cup in $10\\,\\text{min}$?",
+          "items": [
+            "You measure: the temperature drop $\\Delta T$ in $\\text{K}$: the start temperature minus the temperature after $10\\,\\text{min}$. Why: The drop shows directly how much the water cooled, and so how much heat left it. With the same start temperature in every run the drops can be compared.",
+            "You change: the material of the layer: for example wool felt, bubble wrap, cardboard and aluminium foil, and a bare cup. Why: This is the one thing the question asks about. Your teacher tells you which materials your group has.",
+            "You keep the same: the start temperature, the volume of water, the cup, the lid, the thickness of the layer, the place and the time. Why: If two of these change at once you cannot tell which one caused the difference.",
+            "Same for every run: the depth of the probe, the starting moment and the reading moment. Why: A probe that is moved, or a lid that is lifted, lets heat out and spoils the comparison."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "background",
+          "summary": "Scientific background",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Heat is energy that moves from a hotter place to a colder one. Through a solid wall it moves by conduction: energy passes from particle to particle. A material that conducts heat badly is an insulator. Many insulators, such as wool, foam and bubble wrap, hold still air in small pockets, and still air conducts heat badly.",
+                "Insulation does not make heat. It only slows its escape. The warm water in your cup does not get warmer when you wrap it; it cools more slowly. Lesson 2 explains the three ways heat moves and has a simulation of this experiment."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "need",
+          "title": "What you need",
+          "lead": "Your teacher tells you what your group has. The experiment works with ordinary classroom tools.",
+          "items": [
+            "Cups with lids, all identical: one for each material and one bare cup. A small hole in each lid takes the probe.",
+            "One thermometer or temperature sensor for each cup. With fewer, move them in the same order each time and put the lid back at once.",
+            "The layer materials, cut so that each wraps one cup, and tape.",
+            "A ruler for the thickness of the layer, a measuring jug, a timer and a tray.",
+            "Warm water, not above $50\\,{}^\\circ\\text{C}$, and paper towels. Never use boiling water."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "constraints",
+          "summary": "Design constraints",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Safety: warm water only, at most $50\\,{}^\\circ\\text{C}$. Keep the cups on a tray and wipe up spills at once. Keep cables and sensor boxes away from the water.",
+                "Time: a round of $10\\,\\text{min}$ of cooling and about $3\\,\\text{min}$ of refilling takes about $13\\,\\text{min}$. Three materials with three repeats are $9$ runs. With three cups at once that is $3$ rounds, about $39\\,\\text{min}$. Count your own set-up before you start.",
+                "Limit of the model: a cup is not a habitat. The cup also loses heat through its lid and its probe hole, and a real habitat on the Moon is in a vacuum, where heat leaves by radiation as well. The test shows how insulation works in conduction only.",
+                "Mass: a thicker layer insulates better but weighs more. A habitat has to be carried to the Moon, so mass matters."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "build",
+          "title": "Build it",
+          "lead": "One wrapped cup for each material. Build them all in the same way.",
+          "ordered": true,
+          "items": [
+            "Choose the thickness of the layer, the same for every material, and write it down in $\\text{mm}$.",
+            "Wrap the cup in its layer and tape it. The bare cup has no layer.",
+            "Make a small hole in the lid for the probe. Fit the probe so that its tip is in the middle of the water, at the same depth in every cup.",
+            "Label each cup with its material.",
+            "Draw a labelled side view of one cup before you pour: lid, probe, water, layer and its thickness."
+          ]
+        },
+        {
+          "type": "kuva",
+          "id": "fig-build",
+          "file": "a1-cup-build.svg",
+          "size": "small",
+          "alt": "Side view of a cup. A thick pink layer wraps the cup and a lid with a small hole sits on top. A probe hangs through the hole into the middle of the water, which has a dashed surface line. A small gauge under the left wall marks the thickness of the layer. A timer shows at upper right.",
+          "caption": "The build (schematic): one cup wrapped in a layer, with a lid and a probe in the middle of the water. The gauge under the wall marks the thickness of the layer, which you write down."
+        },
+        {
+          "type": "avattava",
+          "id": "physics",
+          "summary": "Physics and mathematics",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "For a wall with a steady temperature difference, the heat power through the wall is:"
+              ]
+            },
+            {
+              "type": "kappale",
+              "text": "$$P = \\frac{kA\\Delta T}{d}$$"
+            },
+            {
+              "type": "teksti",
+              "text": [
+                "Here $P$ is the heat power in $\\text{W}$, $k$ is the thermal conductivity of the material in $\\text{W}/(\\text{m}\\cdot\\text{K})$, $A$ is the area of the wall, $\\Delta T$ is the temperature difference between the two sides and $d$ is the thickness. A small $k$ or a large $d$ gives a small $P$. Look up each $k$ you use in a source and write the source down; values in tables are approximate.",
+                "The water gives out the energy $Q=cm\\Delta T$. Example with made-up numbers: $200\\,\\text{mL}$ of water has a mass of about $m = 0.200\\,\\text{kg}$ and $c = 4190\\,\\text{J}/(\\text{kg}\\cdot\\text{K})$. A drop of $5.0\\,\\text{K}$ then means:"
+              ]
+            },
+            {
+              "type": "kappale",
+              "text": "$$\\begin{aligned}Q&=cm\\Delta T\\\\&=4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}\\cdot 0.200\\,\\text{kg}\\cdot 5.0\\,\\text{K}\\\\&=4.2\\,\\text{kJ}\\end{aligned}$$"
+            },
+            {
+              "type": "teksti",
+              "text": [
+                "Over $600\\,\\text{s}$ the mean heat power is $4190\\,\\text{J}/600\\,\\text{s}\\approx 7.0\\,\\text{W}$. Remember the model: $P=kA\\Delta T/d$ is for a flat wall and a steady difference, and your cup is neither flat nor steady, because the water cools while you measure. Use the formula to predict the direction of a change, not the exact number."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "test",
+          "title": "Test and measure",
+          "lead": "Predict first: write down which material you expect to cool least, and why.",
+          "ordered": true,
+          "items": [
+            "Fill each cup with $200\\,\\text{mL}$ of warm water of the same temperature. Put on the lids and the probes.",
+            "Start the timer. Read each temperature at the start and again after exactly $10\\,\\text{min}$. Do not lift the lids.",
+            "Write the values in the table, with one decimal if your thermometer shows one. Note anything unusual, such as a spill or a loose layer.",
+            "Empty the cups, let them reach room temperature and repeat. Three runs of each material make a fair comparison."
+          ]
+        },
+        {
+          "type": "taulukko",
+          "id": "readings",
+          "title": "Table of readings",
+          "open": false,
+          "caption": "Empty table for the start and final temperatures of each run",
+          "head": [
+            "Material",
+            "Run",
+            "Start ($^\\circ\\text{C}$)",
+            "After $10\\,\\text{min}$ ($^\\circ\\text{C}$)",
+            "Drop $\\Delta T$ ($\\text{K}$)"
+          ],
+          "rows": [
+            [
+              "Bare cup",
+              "1",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Bare cup",
+              "2",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Bare cup",
+              "3",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Material 1",
+              "1",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Material 1",
+              "2",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Material 1",
+              "3",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Material 2",
+              "1",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Material 2",
+              "2",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Material 2",
+              "3",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Material 3",
+              "1",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Material 3",
+              "2",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Material 3",
+              "3",
+              "",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "criteria",
+          "summary": "Criteria for success",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "The three runs of one material differ by less than $1\\,\\text{K}$. If they differ more, find out why before you compare materials.",
+                "Two materials differ by clearly more than their runs differ among themselves. A difference smaller than the spread of the runs is not a result.",
+                "Your graph has labelled axes with units and shows every run, not only the mean.",
+                "You state one claim with the evidence for it, and one thing the test cannot show."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "improve",
+          "title": "Analyse and improve",
+          "lead": "Your data should change what you do next.",
+          "ordered": true,
+          "items": [
+            "Work out $\\Delta T$ for every run and the mean of each material. Draw a bar chart of the means and mark the spread of the three runs.",
+            "Compare with your prediction. Was it right? If not, what did you assume?",
+            "Name the two largest sources of error, for example a moved probe or unequal starting temperatures, and say in which direction each could push the result.",
+            "Improve one thing: for example double the thickness of the best material, or use two layers. Change only that, predict the new result and test it with three runs.",
+            "Write one sentence: “We chose … because … This means … but it costs …”."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "compare",
+          "summary": "Compare with another team",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Agree with another group, or with a partner team if one is arranged (to be confirmed), on the same volume ($200\\,\\text{mL}$), the same time ($10\\,\\text{min}$) and the same table headings. Swap your tables, with no names in them. Do the two sets of data agree within their spread? If they do not, list what could differ: the materials, the thickness, the start temperature or the room."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "connections",
+          "summary": "Entrepreneurship, magazine and pitch",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Entrepreneurship: your customer is a crew that needs warm rooms for little energy. Say in one sentence what problem you solve for them and what your data shows. Lesson 11 is about space entrepreneurship.",
+                "Magazine: your bar chart, with a caption that says what it shows and what it does not, is the first figure of your article. Say what you measured, what you found and what you cannot conclude.",
+                "Pitch: one slide with the chart, your claim and the improvement you made."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "beginner",
+          "summary": "Beginner version",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Two cups only: one bare and one wrapped in one material. One thermometer, moved in the same order each time.",
+                "One table: start temperature, temperature after $10\\,\\text{min}$ and the drop. Three runs.",
+                "One sentence: which cup cooled less, and by how much more than the runs differ."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "advanced",
+          "summary": "Advanced extension",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Record the temperature every $2\\,\\text{min}$ for $20\\,\\text{min}$ and draw the cooling curve of each cup.",
+                "Test three thicknesses of one material and plot the drop against the thickness. The formula $P=kA\\Delta T/d$ suggests that the heat power is proportional to $1/d$. Does your data follow that? A cup is not a flat wall, so an exact match is not expected.",
+                "Look up $k$ for each material and compare the order of your results with the order of $k$."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "linkit",
+          "id": "more",
+          "title": "Related pages",
+          "links": [
+            {
+              "title": "Mission Projects: all twelve projects",
+              "href": "transatlantic-mission-projects.html#mission-a"
+            },
+            {
+              "title": "Lesson 6 · Mission Design",
+              "href": "transatlantic-lesson-6.html"
+            },
+            {
+              "title": "Flight Plan: all 16 lessons",
+              "href": "transatlantic-flight-plan.html"
+            },
+            {
+              "title": "Lesson 2 · Living Beyond Earth",
+              "href": "transatlantic-lesson-2.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "transatlantic-project-a2.html",
+      "nav": "A2 · A greenhouse that looks after itself",
+      "menu": false,
+      "title": "A2 · A greenhouse that looks after itself",
+      "lead": "Log the temperature and light inside a closed box over a day, choose a range that suits a plant and test a simple rule that keeps the box in that range.",
+      "blocks": [
+        {
+          "type": "teksti",
+          "id": "briefing",
+          "title": "Mission briefing",
+          "text": [
+            "You are the life-support team of a start-up that wants to grow fresh food at a Moon or Mars base. A crew cannot pop to a shop, and a greenhouse there must manage on its own: light that is weaker or missing, temperatures that swing and a small battery. Your job is to build a model of the control system, a closed box that watches its own temperature and light and reacts.",
+            "The same problem is on Earth. In Finland the winter days are short and dark, and greenhouses use energy for light and heat. A controller that switches heat, light or a fan only when it is needed saves energy, so a self-regulating greenhouse is useful on Earth as well as in space."
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "question",
+          "title": "Research question",
+          "lead": "How do the temperature and the light level inside a closed box change over a day, and can a simple rule keep the temperature in a range that you choose?",
+          "items": [
+            "You measure: the temperature inside the box in $^\\circ\\text{C}$ and the light level, at a fixed time interval. Count the share of readings that are in your range. Why: The share of readings in range tells you how well the box looks after itself.",
+            "You change: the rule: first no rule (logging only), then a rule that switches a fan or a lamp on and off. Why: This is the one thing the question asks about.",
+            "You keep the same: the box, its place and direction, the sensor position, the logging interval and the length of the run. Why: A different place or interval changes the readings and hides the effect of the rule.",
+            "You cannot fully control: weather and sunlight from day to day. Why: Run the two tests at the same time in two identical boxes if you can. If not, write down the weather of each day and say so in your conclusion."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "background",
+          "summary": "Scientific background",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "A closed box in the light warms up because light passes through its clear walls, is absorbed inside and turns into internal energy, while the walls stop the warm air from mixing with the cold air outside. This is a large part of why a real greenhouse is warm. On a sunny day the inside can get too warm, so real greenhouses have vents and fans.",
+                "A controller needs a sensor, a rule and an output. In the simplest rule the output switches on above an upper limit and off again below a lower limit. Two limits, not one, stop the output from switching on and off all the time near the limit. Lesson 5 shows the three parts of such a system.",
+                "On Mars, sunlight is weaker than on Earth because Mars is farther from the Sun. At Mars's mean distance of about $1.52$ times Earth's, the light on a surface facing the Sun is about $1/1.52^2\\approx 0.43$ of Earth's, and dust in the air can reduce it more."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "need",
+          "title": "What you need",
+          "lead": "Your teacher tells you what your group has. Build C of Lesson 5 shows how to do the project with no electronics.",
+          "items": [
+            "A transparent box or container with a lid, as the greenhouse. A small plant or a pot of seeds is optional.",
+            "A temperature sensor and a light sensor with a board that logs the readings, as in Lesson 5. With no board, one thermometer and a paper log sheet.",
+            "For the rule: a small fan or an LED as a stand-in. Use batteries or a USB supply only, never mains electricity.",
+            "A place with daylight, for example a window sill, and a watch or timer.",
+            "A source for the temperature range of the plant that you choose: a growing guide or a seed packet."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "constraints",
+          "summary": "Design constraints",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Safety: low voltage only. Never connect anything in this project to the mains. A lamp, if you use one, is a battery lamp or an LED. Keep the sensors dry.",
+                "Memory and time: the board holds only so many readings. Lesson 5, Exercise 5 shows how to work out the longest log for your interval.",
+                "Energy: a fan or lamp takes current from a battery. Time the battery lasts is the charge divided by the current, $t=Q/I$.",
+                "Range: take the range for your plant from a source and name it. Do not use a number from memory.",
+                "Model: a closed box is a model of a greenhouse. A real greenhouse is larger, has vents and loses heat differently."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "build",
+          "title": "Build it",
+          "lead": "Start with the minimum viable prototype: a box that only logs. Add the rule after you have data.",
+          "ordered": true,
+          "items": [
+            "Put the sensors inside the box, with the temperature sensor away from direct sunlight and the light sensor facing the light.",
+            "Connect the board and write a program that reads both sensors and logs them at your interval. Test it for a few minutes.",
+            "Place the box in its position and write down the direction. Do not move it during the runs.",
+            "Draw a labelled diagram: box, sensors, board and the place of the fan or lamp.",
+            "Later, add the rule: if the temperature is above the upper limit, switch the fan on; below the lower limit, switch it off. Use an LED instead of a fan for the first test."
+          ]
+        },
+        {
+          "type": "kuva",
+          "id": "fig-build",
+          "file": "a2-greenhouse-build.svg",
+          "size": "small",
+          "alt": "A small greenhouse with a pitched roof and a young plant inside. A light sensor and a temperature sensor hang inside, and a round fan symbol sits in the left wall. Dotted wires from the sensors and the fan run to a controller box on the right with a pink LED. The Sun shines from the upper left.",
+          "caption": "The build (schematic): sensors inside the box send readings by dotted wires to a controller. The controller switches the fan, or an LED standing in for it."
+        },
+        {
+          "type": "avattava",
+          "id": "physics",
+          "summary": "Physics and mathematics",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Electrical power is $P=UI$. Example with made-up numbers: a small fan on $5.0\\,\\text{V}$ takes $0.10\\,\\text{A}$, so $P=5.0\\,\\text{V}\\cdot 0.10\\,\\text{A}=0.50\\,\\text{W}$. A battery pack that stores $2.0\\,\\text{Ah}$ runs it for"
+              ]
+            },
+            {
+              "type": "kappale",
+              "text": "$$\\begin{aligned}t&=\\frac{Q}{I}\\\\&=\\frac{2.0\\,\\text{Ah}}{0.10\\,\\text{A}}\\\\&=20\\,\\text{h}\\end{aligned}$$"
+            },
+            {
+              "type": "teksti",
+              "text": [
+                "if the fan ran all the time. A rule that runs it for only part of the day makes the battery last longer.",
+                "To measure how well the box is regulated, count the readings. If $n$ of $N$ readings are inside your range, the share in range is $n/N$, usually given in per cent. A light sensor with a fixed resistor gives a voltage that falls or rises with the light, and the board turns it into a reading. Check what your sensor does, and say that the light readings are relative: they are not in lux unless you have a calibrated meter."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "test",
+          "title": "Test and measure",
+          "lead": "Predict first: will the box be too warm or too cold, and at what time of day?",
+          "ordered": true,
+          "items": [
+            "Run 1, with no rule: log for the whole day, or as long as you can. Write down the weather, the start time and the interval.",
+            "Work out the share of readings in your range.",
+            "Run 2, with the rule: log the same way for the same length of time, ideally at the same time in a second box.",
+            "Work out the share again. Note how many times the output switched on, and look for flicker near a limit."
+          ]
+        },
+        {
+          "type": "taulukko",
+          "id": "readings",
+          "title": "Table of results",
+          "open": false,
+          "caption": "Empty table for the two runs",
+          "head": [
+            "Run",
+            "Readings $N$",
+            "In range $n$",
+            "Share in range",
+            "Highest ($^\\circ\\text{C}$)",
+            "Lowest ($^\\circ\\text{C}$)"
+          ],
+          "rows": [
+            [
+              "1 · no rule",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "2 · with rule",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "criteria",
+          "summary": "Criteria for success",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Your log has no gaps and you can say what the sensors measure and in which units.",
+                "You chose a range and named its source.",
+                "You compare the share in range with and without the rule, and you say what else could explain the difference, for example the weather.",
+                "You state one claim with the evidence for it, and one thing the test cannot show."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "improve",
+          "title": "Analyse and improve",
+          "lead": "Your data should change what you do next.",
+          "ordered": true,
+          "items": [
+            "Draw the temperature against time for both runs, with your range marked. Where does the temperature leave the range, and what is happening then?",
+            "Compare with your prediction. What did you assume that was wrong?",
+            "Improve one thing: move a limit, add a second limit to stop flicker, or change where the sensor is. Change only that, predict the effect and test again.",
+            "Write one sentence: “We chose … because … This means … but it costs …”."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "compare",
+          "summary": "Compare with another team",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Agree with another group, or with a partner team if one is arranged (to be confirmed), on the same logging interval and the same table headings. Swap your tables, with no names in them. Boxes in different places and climates will differ, which is useful: what stays the same in both, and what does not?"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "connections",
+          "summary": "Entrepreneurship, magazine and pitch",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Entrepreneurship: your customer is a crew, or a grower in a cold climate, who needs plants to stay in range with little energy. Say in one sentence what your rule saves and what your data shows. Lesson 11 is about space entrepreneurship.",
+                "Magazine: the graph with and without the rule, with a caption, is the figure of your article. Say what you measured, what you found and what you cannot conclude.",
+                "Pitch: one slide with the graph, your claim and the improvement you made."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "beginner",
+          "summary": "Beginner version",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "No board: one thermometer and a paper log sheet. Read it every $30\\,\\text{min}$ for a school day and write the values in a table.",
+                "No rule. Choose a range and count how many readings are in it.",
+                "One sentence: when was the box too warm or too cold?"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "advanced",
+          "summary": "Advanced extension",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Use two limits and test different gaps between them. Count the switchings for each gap.",
+                "Measure the current of the fan and work out the energy used in a day, $E=Pt$, with and without the rule.",
+                "Add a second box with a different wall, for example one with bubble wrap on the outside, and compare how fast it warms in the morning."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "linkit",
+          "id": "more",
+          "title": "Related pages",
+          "links": [
+            {
+              "title": "Mission Projects: all twelve projects",
+              "href": "transatlantic-mission-projects.html#mission-a"
+            },
+            {
+              "title": "Lesson 6 · Mission Design",
+              "href": "transatlantic-lesson-6.html"
+            },
+            {
+              "title": "Flight Plan: all 16 lessons",
+              "href": "transatlantic-flight-plan.html"
+            },
+            {
+              "title": "Lesson 5 · Engineering Toolkit",
+              "href": "transatlantic-lesson-5.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "transatlantic-project-a3.html",
+      "nav": "A3 · Power for a Mars settlement",
+      "menu": false,
+      "title": "A3 · Power for a Mars settlement",
+      "lead": "Measure how the tilt of a small solar cell changes its power, then use a model and published data to estimate how many panels a settlement on Mars would need.",
+      "blocks": [
+        {
+          "type": "teksti",
+          "id": "briefing",
+          "title": "Mission briefing",
+          "text": [
+            "You are the power team of a start-up that plans a settlement on Mars. Sunlight is the simplest source of power there, but a solar panel gives the most power only when it is turned the right way, and the sunlight on Mars is weaker than on Earth. Your job is to find out, with a small model, how much the angle of a panel matters, and to estimate how many panels a settlement would need.",
+            "The same problem is on Earth. In Finland the Sun is low in the sky in winter, so the angle of a roof panel changes how much energy it gives. A panel that is turned well gives more power from the same area."
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "question",
+          "title": "Research question",
+          "lead": "How does the tilt of a small solar cell change its electric power, and how many panels would a settlement on Mars need?",
+          "items": [
+            "You measure: the electric power $P$ of the cell in $\\text{W}$: the voltage $U$ across a load resistor $R$ gives $P=U^2/R$. Why: Power is what a settlement needs, and a voltage is easy to measure.",
+            "You change: the tilt angle of the cell, for example $0^\\circ$, $30^\\circ$, $60^\\circ$ and $90^\\circ$ from lying flat under a lamp that is straight above. Why: The angle is the one thing the question asks about.",
+            "You keep the same: the lamp, its height above the cell, the cell, the load resistor, the warm-up time of the lamp and a dark room. Why: Any change in the light that reaches the cell would look like an effect of the angle.",
+            "Second part: the number of panels: a calculation, not a measurement. Use a model and published data, cited. Why: You cannot measure Mars in a classroom, so you say which numbers you took from where."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "background",
+          "summary": "Scientific background",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "A solar cell turns light into electric energy. The power it gives depends on the light that falls on its surface. The light that falls on a surface is largest when the light arrives straight on, at right angles to the surface. If the surface is tilted by an angle $\\theta$ away from facing the light, the power of light on it is smaller by the factor $\\cos\\theta$ for light from a distant source such as the Sun.",
+                "Sunlight on Mars is weaker because Mars is farther from the Sun. At Mars's mean distance of about $1.52$ times Earth's, the light on a surface facing the Sun is about $1/1.52^2\\approx 0.43$ of Earth's, and dust in the air can reduce it more. A Mars day, a sol, lasts about $24\\,\\text{h}\\,40\\,\\text{min}$, and solar panels give nothing at night, so a settlement also needs a way to store energy."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "need",
+          "title": "What you need",
+          "lead": "Your teacher tells you what your group has.",
+          "items": [
+            "A small solar cell with leads, a fixed load resistor and a voltmeter, or a board that reads voltage.",
+            "A stand that holds the cell at an angle, and a protractor or a printed angle scale.",
+            "A lamp as a light source, at a fixed distance. An LED lamp stays cooler than a bulb.",
+            "A ruler or tape measure, and a way to darken the room.",
+            "A source for the sunlight on Mars, such as the NASA Mars fact sheet, for the second part."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "constraints",
+          "summary": "Design constraints",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Safety: a small cell gives only a few volts and is safe. Keep the lamp away from paper and fabric, and do not touch a hot bulb. Never look straight into a bright lamp or the Sun.",
+                "Light: a lamp close to the cell is not a distant source like the Sun, so $\\cos\\theta$ is only an approximation. Keep the lamp far enough away, and say what you did.",
+                "Repeatability: let the lamp warm up and keep its place. A small shift in distance changes the power more than you might expect.",
+                "Scale: a cell on a desk is not a settlement. The second part is an estimate that depends on every number you choose, so say where each number is from."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "build",
+          "title": "Build it",
+          "lead": "One cell, one lamp and one circuit. Build it before you change the angle.",
+          "ordered": true,
+          "items": [
+            "Connect the cell to the load resistor. Connect the voltmeter, or the board, across the resistor. Write down the resistance $R$.",
+            "Put the lamp straight above the cell at a fixed height, with the cell lying flat. This is the angle $0^\\circ$.",
+            "Fix the stand so that the cell turns around its lower edge and the angle can be read from the scale.",
+            "Darken the room. Check that the reading stays steady for a minute.",
+            "Draw a labelled diagram of the set-up: lamp, rays, cell, angle, resistor and voltmeter."
+          ]
+        },
+        {
+          "type": "kuva",
+          "id": "fig-build",
+          "file": "a3-panel-angle.svg",
+          "size": "small",
+          "alt": "A lamp at the top with three straight arrows pointing down onto a solar panel that is tilted on a stand. A dashed horizontal line runs from the stand, and a small arc between it and the panel marks the angle of the tilt. Wires from the panel run to a resistor box and a round voltmeter dial at the right.",
+          "caption": "The set-up (schematic): a lamp straight above lights a tilted cell. The arc marks the angle of the tilt from flat, and the voltage across the resistor gives the power."
+        },
+        {
+          "type": "avattava",
+          "id": "physics",
+          "summary": "Physics and mathematics",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "The power in the load resistor is $P=U^2/R$. Example with made-up numbers: if the voltmeter shows $U=1.2\\,\\text{V}$ across $R=47\\,\\Omega$, then"
+              ]
+            },
+            {
+              "type": "kappale",
+              "text": "$$\\begin{aligned}P&=\\frac{U^2}{R}\\\\&=\\frac{(1.2\\,\\text{V})^2}{47\\,\\Omega}\\\\&=0.031\\,\\text{W}\\end{aligned}$$"
+            },
+            {
+              "type": "teksti",
+              "text": [
+                "Prediction to test: if the cell is tilted by an angle $\\theta$ from lying flat under the lamp, the light power on it is proportional to $\\cos\\theta$, so the electric power should follow the same curve, roughly. Plot $P$ against $\\theta$ and draw the curve $\\cos\\theta$ scaled to your first point. A cell's power is not exactly proportional to the light, and your lamp is near, so do not expect an exact match.",
+                "Estimate for Mars, with made-up numbers for practice only, not Mars data: a settlement needs a mean power $P_\\text{need}=10\\,\\text{kW}$. A panel has area $A=2.0\\,\\text{m}^2$ and efficiency $\\eta=0.20$, and the light on it is $I=500\\,\\text{W/m}^2$. One panel then gives"
+              ]
+            },
+            {
+              "type": "kappale",
+              "text": "$$\\begin{aligned}P_1&=\\eta A I\\\\&=0.20\\cdot 2.0\\,\\text{m}^2\\cdot 500\\,\\tfrac{\\text{W}}{\\text{m}^2}\\\\&=200\\,\\text{W}\\end{aligned}$$"
+            },
+            {
+              "type": "kappale",
+              "text": "$$\\begin{aligned}N&=\\frac{P_\\text{need}}{P_1}\\\\&=\\frac{10\\,000\\,\\text{W}}{200\\,\\text{W}}\\\\&=50\\end{aligned}$$"
+            },
+            {
+              "type": "teksti",
+              "text": [
+                "This leaves out night, dust, the angle of the Sun and the storage of energy, so the real number is larger. Your own estimate uses a cited value of $I$ for Mars and says what you left out."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "test",
+          "title": "Test and measure",
+          "lead": "Predict first: sketch the graph of power against angle that you expect.",
+          "ordered": true,
+          "items": [
+            "With the cell flat, read the voltage three times. If the readings differ, find out why.",
+            "Turn the cell to the next angle. Wait for the reading to settle and read it. Do not change the lamp or the distance.",
+            "Do all your angles, and then go back to $0^\\circ$ to see whether the first reading has drifted.",
+            "Repeat the whole series once more. Work out $P=U^2/R$ for each reading."
+          ]
+        },
+        {
+          "type": "taulukko",
+          "id": "readings",
+          "title": "Table of readings",
+          "open": false,
+          "caption": "Empty table for the voltage and power at each angle",
+          "head": [
+            "Angle $\\theta$ ($^\\circ$)",
+            "Run",
+            "Voltage $U$ ($\\text{V}$)",
+            "Power $P$ ($\\text{W}$)"
+          ],
+          "rows": [
+            [
+              "0",
+              "1",
+              "",
+              ""
+            ],
+            [
+              "0",
+              "2",
+              "",
+              ""
+            ],
+            [
+              "30",
+              "1",
+              "",
+              ""
+            ],
+            [
+              "30",
+              "2",
+              "",
+              ""
+            ],
+            [
+              "60",
+              "1",
+              "",
+              ""
+            ],
+            [
+              "60",
+              "2",
+              "",
+              ""
+            ],
+            [
+              "90",
+              "1",
+              "",
+              ""
+            ],
+            [
+              "90",
+              "2",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "criteria",
+          "summary": "Criteria for success",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Your readings at $0^\\circ$ at the start and at the end agree, so the lamp and the set-up did not drift.",
+                "You have at least four angles and two runs, and the graph shows every point.",
+                "You compare the graph with $\\cos\\theta$ and say where they differ and one possible reason.",
+                "For Mars, every number has its source and you list what the estimate leaves out."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "improve",
+          "title": "Analyse and improve",
+          "lead": "Your data should change what you do next.",
+          "ordered": true,
+          "items": [
+            "Plot $P$ against $\\theta$ with the $\\cos\\theta$ curve. Where does your data leave the curve?",
+            "Compare with your prediction. What did you assume that was wrong?",
+            "Name the two largest sources of error, for example stray light or a lamp that moved, and say in which direction each could push the result.",
+            "Improve one thing: move the lamp farther away, shield the cell from stray light or add angles near where the curve changes most. Predict the effect and test again.",
+            "Redo the Mars estimate with your cited value and your own numbers, and say how many panels you get and what that number does not include."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "compare",
+          "summary": "Compare with another team",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Agree with another group, or with a partner team if one is arranged (to be confirmed), on the same angles and the same table headings. Swap your tables, with no names in them. The cells and lamps differ, so compare the shape of the graph, for example each series divided by its value at $0^\\circ$, not the number of watts."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "connections",
+          "summary": "Entrepreneurship, magazine and pitch",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Entrepreneurship: your customer is a settlement or a house owner who needs power for a small area. Say in one sentence what a good tilt saves, and what your data shows. Lesson 11 is about space entrepreneurship.",
+                "Magazine: the graph of power against angle, with the $\\cos\\theta$ curve and a caption, is the figure of your article. Say what you measured, what you found and what you cannot conclude.",
+                "Pitch: one slide with the graph, your claim and your estimate of the number of panels, with its sources."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "beginner",
+          "summary": "Beginner version",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Three angles, for example $0^\\circ$, $45^\\circ$ and $90^\\circ$, in one table, one run each.",
+                "Compare the three readings and say at which angle the power was greatest.",
+                "For Mars, only read how strong the sunlight is on Mars compared with Earth, from one source, and say what that means for the number of panels."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "advanced",
+          "summary": "Advanced extension",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Measure the current as well. A cell's power depends on the load, so try several resistors at one angle and find which gives the most power.",
+                "Add a day of the Moon or Mars as a model: change the angle in steps over time and calculate the energy for one day with $E=\\sum P\\,\\Delta t$.",
+                "Estimate the battery that would carry a settlement through a night, using your own made-up needs and saying so."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "linkit",
+          "id": "more",
+          "title": "Related pages",
+          "links": [
+            {
+              "title": "Mission Projects: all twelve projects",
+              "href": "transatlantic-mission-projects.html#mission-a"
+            },
+            {
+              "title": "Lesson 6 · Mission Design",
+              "href": "transatlantic-lesson-6.html"
+            },
+            {
+              "title": "Flight Plan: all 16 lessons",
+              "href": "transatlantic-flight-plan.html"
+            },
+            {
+              "title": "Lesson 7 · Engineering Lab I: Build",
+              "href": "transatlantic-lesson-7.html"
             }
           ]
         }
