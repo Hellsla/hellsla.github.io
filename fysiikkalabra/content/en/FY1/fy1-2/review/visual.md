@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: bc7fbaf57acd2371
+CONTENT-HASH: c1dfc691275bab8e
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] sim canvas, stars near the strip — the brightest glint stars (four-ray) can sit close to the strip (e.g. Voyager 2 view); they are dimmed only within 20 px of it — if one still reads as a body, widen the dimmed band to about 30 px.
+- [Minor] sim canvas, Voyager 2 view (1280 px) — the four-ray glint star at the lower right (about x 770, y 397) is still fairly bright, though it is clear of the strip and the Voyager ring — if it ever reads as a body, dim glints a little more — optional.
 
 ## Checked
-- Delta (sim.js, drawing only): extra captures at 1280 px: Sun, Sun's edge, Earth and Moon (light pulse), Saturn, Voyager 2, Sun edge view; at 360 px: Jupiter, Saturn; plus fy1-2-sim-t50-1280 (sim in the page, controls and readout).
-- Backdrop depth (stars, dust, haze) is subtle, the strip and bodies stay clear; no star imitates a body. Sun, with granulation, spots and rim, still reads as a disc with its 401 px label legible. Saturn's rings and shadow are clean at both widths. Voyager 2 pin and ring are readable. The light pulse (gradient trail and flare) is distinct from the Earth and Moon finder rings. The panel gradient and rim do not hurt the ruler, labels or the d (km) axis.
-- The page layout around the simulation is unchanged, with nothing clipped. Every canvas label is still LaTeX. No text changed, so there is nothing to review in the typography or Finnish.
+- Delta (sim.js only: the decimal sign now follows the page language, and the dimmed star band near the strip is 30 px instead of 20 px). Extra captures at 1280 px: Sun, Earth and Moon, Saturn, Voyager 2, light pulse. At 360 px: Saturn, Voyager 2. Also fy1-2-sim-t50-1280, which shows the sim in the page with its controls and readout.
+- English canvas labels now use the decimal point ("Earth, 3.7 px", "Moon, 1.0 px", "3.47 · 10^5 km"). They are consistent with the English prose and readout, and every canvas label is still LaTeX and legible.
+- The wider dim band keeps the stars near the strip plain. No star imitates the Moon, the Earth or a planet. The light pulse, the finder rings, the Sun's disc, Saturn's rings and the Voyager 2 pin are unchanged and clear at both widths.
+- The layout around the sim is intact, with nothing clipped. No lesson text changed, so typography and Finnish are unaffected.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 4

@@ -1,22 +1,21 @@
-VERDICT: FAIL
-CONTENT-HASH: bc7fbaf57acd2371
+VERDICT: PASS
+CONTENT-HASH: c1dfc691275bab8e
 
 ## Blocking
-- assets/sims/fy1/fy1-2/sim.js:42,47,54 (`tx`, `sci`, `num3`) — **A** (misleading magnitude, internal inconsistency). The English page's readout always uses a decimal comma: the capture `review/shots/fy1-2-sim-390.png` shows "$v = 15,341\,\text{km/s}$", "$d = 2,17\cdot10^{10}\,\text{km}$" and "$t = 20,1\,\text{h}$". In English the comma separates thousands, so "15,341 km/s" reads as fifteen thousand km/s, a factor of 1000 too large. It also contradicts the lesson, the inquiry and the model box, which all give $15.341\,\text{km/s}$. The slider title ("$10^{6,00}$") and the canvas labels ("$3,47\cdot10^{5}\,\text{km}$", "$1,0\,\text{px}$") have the same problem, and students read the slider title to set the values in Experiment 1. — Fix: take the decimal separator from the page language (a lang string or `document.documentElement.lang`), with a comma for fi and fi-easy and a point for en.
 
 ## Polish
-- inquiry.json `simulaatio.model`, `voyager-malli.source_note`; sim.js header — the brief and the scope note give 119.7 AU (NASA/JPL) as the crossing distance. The lesson uses 119.0 AU (Burlaga et al. 2019), which is correctly sourced and self-consistent: it gives 142.6 AU for Feb 2026, against JPL's Earth distance of 143.05 AU. Tell the teacher about the deviation from the brief.
-- inquiry.json `simulaatio.model`: "$15.341\,\text{km/s}$ … the value at the crossing". JPL's mission-status figure is a recent value, not the 2018 one, which was about $0.08\,\text{km/s}$ higher by the stated deceleration. "Speed relative to the Sun (JPL)" would avoid the claim. The effect on the distance is about 0.1 AU.
-- lesson.md:100 (quantity figure aria-label) — says "1 cm is 40 units". The labels on the page are about 38.7 units apart per cm. The ticks and labels line up in the capture, so the figure is still to scale. Only the stated ratio is off.
+- exit-ticket.json:2 — `500 µm` drops the two significant figures of `0.50 mm` (a bare 500 is ambiguous) — write `5.0·10^{2}\,\mu\text{m}`.
+- assets/sims/fy1/fy1-2/sim.js:989/992 — at the Sun the slider is clamped to n = 6, so the title reads "10^{6.00} km" while the readout says d = 0 km — show the title differently when nView < N_MIN.
+- lesson.md:100 aria-label — "1 cm is 40 units": the rescaled raster puts the published labels 38.7 units apart. The pencil still reads 0–12.0 cm correctly — drop the unit count.
+- inquiry.json simulaatio/voyager-malli — d0 = 119.0 AU (Burlaga et al. 2019) is not the brief's 119.7 AU. I accept it: it is the published crossing distance and fits JPL's 143.05 AU (Feb 2026, from Earth) better, at 142.6 AU from the Sun — record the change in the brief.
 
 ## Checked
-- One Python script recomputed every number from the task data: 1 AU in 499 s = 8.32 min; worked example $4.50\cdot10^{9}\,\text{km}$ and 4.17 h; 1.702 → 1.7 m²; $10^{9}\,\text{km}$ = 6.68 AU = 3340 s; 33.4/334/3340 s; 1 h ≈ 7.2 AU; 1 week ≈ 1212 AU; 1 ly ≈ 63 000 AU; transfer task 3.236 AU/a and its mistakes 3236 and $4.84\cdot10^{8}$; Saturn 79 min (distractor 0.87); Mercury 3.22 min (193 s, 0.0536 h). All agree.
-- Voyager model, recomputed: 2026-01-01 gives 142.2 AU and 19.7 h (ratio 142); the 2018/2022/2026/2030 table rows give 119.0/131.9/144.9/157.8 AU and 16.5/18.3/20.1/21.9 h; solar deceleration over 2018–26 ≈ 0.08 km/s ("about 0.1" holds); the ±8 min Earth–Sun offset is correct.
-- Sim scale: the Sun is 401 px, the Earth 3.7 px, the Moon 110 px from the Earth, Neptune $1.29\cdot10^{6}$ px from the Sun; c = 86.3 px/s; ruler ticks are $10^{5}$ km apart and its labels are in Gm; the light trip runs in simulated time, so the speed setting changes only the pace.
-- `simState` holds `dAU`, `tLight`, `vAU` and `vTh` at the experiments' settings. Experiment 1 varies only n (the date is locked and has no effect). Experiment 2 varies only the date.
-- Every choice item has exactly one correct option. The distractors are wrong and their feedback explains why correctly.
-- The SI table, the luminous-intensity symbol, the Kibble balance and Planck constant caption, the prefixes figure and the magnitudes in the scale table (H atom 0.11 nm, proton 1.7 fm, ly $9.46\cdot10^{15}$ m) are correct.
-- The significant-figure rules match the guardrails (230 V has three figures; set time spans are exact).
-- The unit check (t = cs gives m²/s) and its stated limit (numerical factors) are correct.
-- The exit ticket ($500\,\mu\text{m}$) and the explain model answers are consistent with the theory.
-- The scope stays in FY1: s = ct and d = d0 + vt are used only as ready-made linear models.
+- Recomputed in one script: AU light time 499 s / 8.32 min; worked example 4.503·10^9 km, 4.17 h; Mercury 3.22 min (mistakes 193, 0.0536); transfer 3.236 AU/a (mistake 3236); Saturn 79 and 0.87 min; 1.70 m².
+- Voyager model: 142.2 AU and 19.7 h (2026-01-01); the table rows 119.0/131.9/144.9/157.8 AU, 1.78–2.36·10^10 km, 16.5–21.9 h; ratio 142; deceleration about 0.09 km/s over 8 years; the Earth-offset bound of 8 min.
+- Experiment 1: 33.4/334/3340 s and 6.68 AU. The slider sets dKm = 10^n exactly. simState has dAU, tLight, vAU and vTh. Both setups isolate n or the date.
+- Distractor numbers: 7.2 AU per hour, 1212 AU per week, 63 000 AU per light-year.
+- Every choice item has exactly one correct option, and each distractor's feedback names the real error.
+- Simulation scale: Sun 401 px, Earth 3.7 px, Moon 1 px at 110.7 px, Neptune 1.29·10^6 px, c = 86.3 px/s, ruler 10^5 km ticks and 1 Gm labels. The speed setting changes only the pace.
+- The model box states its limits: one line, semi-major axes, the enlarged probe, constant speed, signal time from the Sun.
+- Theory checked: SI table, prefixes, sig-fig rules (230 V, 10 min), scale table values, the unit check and its limits.
+- Scope: s = ct and s = s0 + vt as given models only. The heliopause statement matches fy1-1.
