@@ -8,7 +8,7 @@ Yksityisyys: kuvista, joissa on tunnistettavia nuoria ja toisen koulun nimikilpi
 |---|---|---|
 | iter-nosto.webp | ITERin kokoonpanohalli, nosto (pysty) | FY14 ITER Road to Fusion -kalvo |
 | iter-tyontila.webp | ITERin tokamak-kuoppa ja keskipylväs | FY14 ITER Road to Fusion -kalvo (kaksi ITER-kuvaa) |
-| lamposaa-flir.webp | Lämpökamera, mittaus (puhelimen FLIR) | Fysiikka/tutkimuksellisuus (kalvo 3 tai Kokeellinen fysiikka) |
+| lamposaa-flir.webp | Lämpökamera, mittaus (laitteen tuotemerkkiteksti peitetty ja alareuna rajattu) | Fysiikka/tutkimuksellisuus (kalvo 3 tai Kokeellinen fysiikka) |
 | arduino-auto.webp | Arduino-ohjattu auto | Ahjo 1 -kalvo |
 | pehmolelu-elektroniikka.webp | Pehmoleluun rakennettu elektroniikka | Innovaatioleiri tai Ahjo |
 | robotti-rakennus.webp | VEX-robotin rakennus (rajattu: vain robotti ja kädet) | Kilparobotiikka |
