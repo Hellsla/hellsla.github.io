@@ -38,20 +38,21 @@ new p5((p) => {
   const trip = { on: false, active: false, start: 0, pos: 0, end: 0 };    // the light pulse: running, drawn, start/position/stop (px)
   const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
 
-  // --- numbers for LaTeX: decimal comma, three significant figures, powers of ten ---
-  const tx = (x, d) => x.toFixed(d).replace('.', '{,}').replace('-', '−');
+  // --- numbers for LaTeX: the page language's decimal sign (lang "format.decimal"), three significant figures, powers of ten ---
+  const DEC = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent).format.decimal === '.' ? '.' : '{,}'; } catch (err) { return '{,}'; } })();
+  const tx = (x, d) => x.toFixed(d).replace('.', DEC).replace('-', '−');
   const sci = (x) => {                                                    // 2,18\cdot10^{10}
     if (!x) return '0';
     let e = Math.floor(Math.log10(Math.abs(x))), m = x / Math.pow(10, e), s = m.toPrecision(3);
     if (parseFloat(s) >= 10) { m /= 10; e += 1; s = m.toPrecision(3); }
-    return `${s.replace('.', '{,}')}\\cdot10^{${e}}`;
+    return `${s.replace('.', DEC)}\\cdot10^{${e}}`;
   };
   const num3 = (x) => {                                                   // three significant figures, no exponent
     if (!x) return '0';
     if (Math.abs(x) >= 1e5 || Math.abs(x) < 1e-3) return sci(x);
     let s = x.toPrecision(3);
     if (s.includes('e')) s = String(Number(s));
-    return s.replace('.', '{,}');
+    return s.replace('.', DEC);
   };
   const group = (v) => String(Math.round(v)).replace(/\B(?=(\d{3})+(?!\d))/g, '\\,');
   const tTex = (s) => (s < 100 ? `${num3(s)}\\,\\text{s}` : s < 6000 ? `${num3(s / 60)}\\,\\text{min}` : `${num3(s / 3600)}\\,\\text{h}`);
@@ -192,7 +193,7 @@ new p5((p) => {
     const mx = sx(EARTH.x + MOON.fromEarth / MOON_KM);                     // the Moon: 1 px, 110 px from the Earth
     if (mx > -120 && mx < W + 120) {
       p.noStroke(); p.fill(205, 208, 214); p.circle(mx, AY, 1); ring(mx);
-      tags.push({ x: mx, r: 0.5, text: `$\\text{${__('kuu')}},\\ 1{,}0\\,\\text{px}$`, up: false });
+      tags.push({ x: mx, r: 0.5, text: `$\\text{${__('kuu')}},\\ ${tx(1, 1)}\\,\\text{px}$`, up: false });
     }
     const vxs = sx(vz.x);
     if (vxs > -120 && vxs < W + 120) { probe(vxs); tags.push({ x: vxs, r: 7, text: `$\\text{${__('voyager_2')}}\\ (\\text{${__('malli')}})$`, up: true, big: true }); }
@@ -227,7 +228,7 @@ new p5((p) => {
     }
     for (let i = 0; i < 70; i++) {                                       // stars: the brighter, the nearer
       const a = frac(Math.sin(i * 12.9898 + 4.1) * 43758.5453), b = frac(Math.sin(i * 78.233 + 1.7) * 12345.678), r = frac(Math.sin(i * 39.346 + 9.2) * 9876.54);
-      const x = wrap(W * a - drift * (0.12 + 0.5 * r * r), W + 12) - 6, y = H * 0.8 * b, near = Math.abs(y - AY) < 20;   // near the strip a star stays dim and plain: nothing there may look like a body
+      const x = wrap(W * a - drift * (0.12 + 0.5 * r * r), W + 12) - 6, y = H * 0.8 * b, near = Math.abs(y - AY) < 30;   // near the strip a star stays dim and plain: nothing there may look like a body
       const t = frac(Math.sin(i * 53.11 + 3.3) * 5381.77), al = (70 + 140 * r) / 255 * (near ? 0.4 : 1), d = 0.8 + 1.2 * r;
       const tint = t < 0.3 ? '200,218,255' : t > 0.8 ? '255,236,205' : '255,255,255';
       if (r > 0.8 && !near) {                                                  // a soft halo and a four-ray glint on the brightest
