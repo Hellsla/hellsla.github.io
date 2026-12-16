@@ -44,7 +44,7 @@
 .village ul{font-size:.86em}
 .rib{justify-content:center}
 .rib li{background:var(--surface);border:0;border-bottom:.22em solid var(--c);border-radius:0;padding:.1em .3em}
-.bgframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.bgframe{position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none}
 .ask{position:absolute;left:5%;bottom:9%;font-size:1.15em;margin:0}
 .ask li::before{background:#fff!important;width:.28em;height:.28em;top:.62em}
 @media (min-width:760px){
@@ -52,7 +52,7 @@
  .cl.c3{columns:3}
  .village{grid-template-columns:repeat(4,minmax(0,1fr))}
 }
-@media (max-width:759px){.icons{flex-wrap:wrap}.icons img{width:3.4em;height:3.4em}.gl{min-width:52em}.glcols{font-size:.8em}.rays{width:70%;opacity:.5}.ask{position:static}.bgframe{position:relative;height:60vh}}
+@media (max-width:759px){.icons{flex-wrap:wrap}.icons img{width:3.4em;height:3.4em}.gl{min-width:52em}.slide .glcols{font-size:.8em}.rays{width:70%;opacity:.5}.ask{position:static}.bgframe{position:relative;height:60vh}}
 .gl{aspect-ratio:1080/262;flex:none}
 .gl text{font-size:12.5px}
 .gl .nm{font-weight:800}
