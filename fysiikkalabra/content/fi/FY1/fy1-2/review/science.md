@@ -1,28 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 077526f52b093241
+CONTENT-HASH: 9e4118c2f1fd4424
 
 ## Blocking
 
 ## Polish
-- assets/sims/fy1/fy1-2/sim.js:1051–1092 (sky) — the new depth effect makes the stars and dust slide when the view scrolls. At Solar System distances real stars show no visible parallax, so a student could take the slide as a physical effect. The comment says only the ruler and the bodies are true, but students never read it. One clause in the `model` box would fix it ("taustan tähtien liike on vain koriste"), or keep the drift very small.
-- inquiry.json simulaatio.model, voyager-malli.source_note; sim.js:12 — 15,341 km/s is called the speed "at the crossing". JPL's mission-status page gives the probe's current heliocentric speed. The difference is about 0,08 km/s, roughly 0,1 AU by 2026, so no number changes. Check the attribution or say "nykyinen nopeus".
-- Scope note vs inquiry.json/sim.js — $d_0 = 119{,}0\,\text{AU}$ (Burlaga 2019) instead of the brief's 119,7 AU. The lesson is internally consistent and cites its source. Carried from earlier rounds: tell the teacher or update the scope note.
+- assets/sims/fy1/fy1-2/sim.js:1005 — when the view is at the Sun (reset, d = 0 km) the slider label reads $d = 10^{6{,}00}\,\text{km}$, but the readout under it says $d = 0\,\text{km}$. The slider's lower limit is clamped, so two of its own readings disagree. Not misleading for the experiments (koe-1 starts at n = 7), but the label could show "< 10^6" or hide the exponent when nView < N_MIN.
+- exit-ticket.json:2 — $0{,}50\,\text{mm} = 500\,\mu\text{m}$ drops the two significant figures the lesson just taught. $5{,}0\cdot10^{2}\,\mu\text{m}$ keeps them.
+- inquiry.json ennuste-1, option "Noin tunti" — "7 AU, vähän vähemmän kuin … Saturnukseen (9,5 AU)": 7 is about a quarter less than 9,5. "selvästi vähemmän" or "Jupiterin ja Saturnuksen välillä" would be more accurate.
+- Scope note vs lesson: the scope note gives the heliopause crossing at 119,7 AU (NASA/JPL), while the lesson and sim use 119,0 AU (Burlaga et al. 2019, which is the value that paper gives). The lesson is internally consistent and cites its source; the curriculum note may need updating, not the lesson.
 
 ## Checked
-- I recomputed every number in one script (scratchpad re.py) with my own formulas. All of these agree to the shown figures:
-  - Voyager model: 142,2 AU and 19,7 h on 2026-01-01; 142,6 AU on 2026-02-15; the table rows 2018/2022/2026/2030 in AU, km and h.
-  - Light: one hour of light ≈ 7,2 AU, one week ≈ 1210 AU, one light-year ≈ 63 200 AU; $10^9\,\text{km}$ = 6,68 AU = 3340 s; 33,4 s at $n=7$.
-  - Exercises: siirto 3,236 AU/a and its mistakes ($4{,}84\cdot10^8$, 3236); Merkurius 3,22 min (mistakes 193 s, 0,0536 h); 1 AU = 499 s = 8,32 min; Saturnus 79 min and the 0,87 distractor.
-- Worked example: $4{,}503\cdot10^9\,\text{km}$, $1{,}502\cdot10^4\,\text{s}$, 4,17 h. It solves symbolically first, rounds to three significant figures from 30,1 AU, and its reasonableness check is a real check.
-- Theory: SI table, prefixes, significant-figure rules (0,0250 → 3; 1,702 → 1,7 m²), km² = $10^6$ m², light-year as a length, the dimension argument for $s=ct$, and the Kibble balance and Planck-constant caption are all correct. The scale table magnitudes are right (H atom 0,11 nm, proton 1,7 fm, red cell ~$10^{-5}$ m).
-- Predictions: ennuste-1 and ennuste-2 each have exactly one correct option, and every distractor's feedback gives the right physics and numbers. kertaus ($10^{10}$ km), virhe, merkitsevat, check-c2 and tarkistus-1 are also correct.
-- Experiments:
-  - koe-1: the slider sets $x = 10^n/3474$, so simState dAU and tLight depend only on $n$, and the locked pvm does not affect them.
-  - koe-2: vAU and vTh depend only on pvm.
-  - Both setups isolate the varied parameter.
-- Sim physics: the code diff 6c9e2d0→4f0a7a3 changes only graphics; $d_0$, $v$, $c$, AU, the body data and simState are unchanged.
-  - Scale checks: Sun 401 px, Earth 3,7 px, Moon gap 111 px, CPX 86,3 px/s. Saturn's new rings span 1,11–2,27 $R_\text{S}$, which is to scale.
-  - Pace changes only the animation rate. The 1280 px capture's readout (145 AU, 20,1 h on 16.12.2026) matches the model.
-- Model limits are stated: Sun-based signal time (±~8 min to Earth), the solar slowing of ~0,1 km/s (I recomputed 0,08 km/s), planets drawn on one line, Voyager marker enlarged.
-- johtopaatos and tarkistus-3 model answers and the exit ticket (500 µm) agree with the theory.
-- The content hash was the same at the start and the end.
+- All lesson numbers recomputed in one script with my own formulas: 1 AU light time 499 s = 8,32 min; Neptune 4,50·10⁹ km, 4,17 h; 10⁷/10⁸/10⁹ km → 33,4/334/3340 s and 6,68 AU; siirto 3,236 AU/a; Mercury 3,22 min (mistakes 193 s and 0,0536 h are the right slips); Saturn 79 min; 1 h ≈ 7,2 AU, a week ≈ 1212 AU, 1 ly ≈ 63 200 AU.
+- Voyager 2 model d = d₀ + v(t − t₀): 1.1.2026 142,2 AU / 19,7 h (ratio 142); 15.2.2026 142,6 AU vs JPL 143,05 AU from Earth (within the stated ±1 AU); Nov 5 table rows 119,0/131,9/144,9/157,8 AU, 1,78–2,36·10¹⁰ km, 16,5–21,9 h are all right; the ~0,1 km/s gravitational slowing over 2018–2026 is right (GM/r² ≈ 95 m/s).
+- Sim scale: Sun 401 px, Earth 3,7 px, Moon 110 px from Earth, Neptune 1,29·10⁶ px; JPL semi-major axes and NASA diameters; ruler 10⁵ km = 28,8 px; scale bar 3,47·10⁵ km; light pulse in simulated time, so pace does not change elapsed time or distance. The model box states the one-line, Sun-referenced and constant-speed limits.
+- Experiments: koe-1 varies n with the slider and reads dAU and tLight, which simState gives at exact n. Koe-2 varies pvm and reads vAU and vTh. Each setup isolates its varied parameter.
+- Exactly one correct option in each choice item; every distractor is wrong and its feedback gives the correct reason.
+- Worked example: symbolic t = s/c, conversions, three significant figures from 30,1 AU, real check.
+- Significant-figure rules match the house rules (230 V, exact 10 min, 0,0250 m three, 1,702 → 1,7 m²).
+- SI table, prefixes figure, scale table (H atom 0,11 nm, proton 1,7 fm, ly 9,46·10¹⁵ m) are right; the light-year is called a length unit everywhere.
+- Dimensional-analysis section: correct, and its limit (numerical factors) is stated.
+- Quantity figure is to scale (0–12 cm ticks equal; tip at 0, end at 12,0).

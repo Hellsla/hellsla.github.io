@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 077526f52b093241
+CONTENT-HASH: 9e4118c2f1fd4424
 
 ## Blocking
 - none
@@ -8,9 +8,11 @@ CONTENT-HASH: 077526f52b093241
 - none
 
 ## Checked
-- Delta (assets/sims/fy1/fy1-2/sim.js only: starfield with depth, Sun glow and grain, softer planet bands, Saturn ring shadow, Voyager pin, light pulse, panel styling). No text, lesson or figure changed.
-- Opened fy1-2-sim-390 (Sun view), sim-t100-390, sim-t25-1280 and sim-t50-1280. In these the labels (scale bar, "Aurinko, 401 px", the Gm ruler, the distance panel) read clearly on the new backdrop. The stars and haze stay dim and away from the strip. The light pulse and flare read as the pulse. The panel's d (km) scale and its dots are legible. The controls, readout and closed boxes are intact, with no clipping or overflow.
-- Not opened: the planet globes (Jupiter, Saturn, Uranus, Neptune) and the Voyager pin have no capture in this packet. I judged them from the diff only. The pin's gold ring still marks a body smaller than a pixel, and the finder ring is kept.
+- Delta (assets/sims/fy1/fy1-2/sim.js only: page-language decimal sign via DEC, the Moon tag's number through tx(), stars near the strip kept dim within 30 px instead of 20 px). No lesson text or figure changed.
+- Opened contact-1 (top, sim 390 px, figures 1-5, worked example).
+- Opened the extra captures at 1280 px: Sun, Sun's edge, Mercury, Saturn, Voyager 2, light pulse (Earth and Moon). Opened at 360 px: Jupiter, Neptune.
+- Labels (scale bar, body name with px size, Gm ruler, the d (km) panel) read clearly on the starfield. The Jupiter bands, Saturn's ring and its shadow, and the Voyager pin with its gold ring read as intended. The Moon tag shows "Kuu, 1,0 px" with the decimal comma in Finnish. The stars near the dashed strip are dim and plain, so nothing there passes for a body.
+- Not opened: Uranus, and the 360 px Sun, Saturn and Voyager captures. They share the layout of the ones opened.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
