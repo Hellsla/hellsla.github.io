@@ -1,0 +1,659 @@
+{
+  "version": 1,
+  "contribution": "The buoyant force is included in the free-body diagram and the equation of motion: the simulation shows that the buoyant force is the weight of the displaced liquid and depends on the displaced volume, not on the substance of the body, that for a floating body $F_\\text{buoyancy} = G$ and the volume under water is given by the ratio of the densities, and that completely under water the buoyant force does not depend on the depth.",
+  "learn": [
+    "explain why a body sinks, rises or floats by comparing the buoyant force and the weight.",
+    "draw the free-body diagram of a body in a liquid when the buoyant force is one of the forces.",
+    "calculate the buoyant force, the displaced volume and the depth of a floating body from Archimedes' principle."
+  ],
+  "prior": [
+    "Pressure increases with depth in a liquid: $p = p_0 + \\rho g h$ (chapter *Pressure and hydrostatic pressure*)",
+    "The mass of a body is $m = \\rho V$ (chapter *Density: $m = \\rho V$*)",
+    "A body is at rest when the forces acting on it cancel each other, and the weight is $G = mg$ (chapter *Weight, friction and the inclined plane*)"
+  ],
+  "activities": [
+    {
+      "id": "hook",
+      "stage": "herata",
+      "type": "hook",
+      "text": "A cargo ship whose mass with its cargo is tens of thousands of tonnes stands in a harbour. It floats without moving, although it is made of steel. On the quay someone drops a small steel ball, with a mass of only a few grams, into the water, and the ball sinks straight to the bottom. An iceberg floating in the northern sea, on the other hand, shows only its small white tip, and most of it is under water.",
+      "question": "What decides whether a body sinks or floats, and which force keeps a floating body at the surface?"
+    },
+    {
+      "id": "kertaus",
+      "stage": "herata",
+      "type": "choice",
+      "title": "Revision: pressure in a liquid",
+      "optional": true,
+      "prompt": "A cube is completely under water. On which surface of the cube does the water press with the greater pressure, the top surface or the bottom surface?",
+      "choices": [
+        {
+          "text": "On the bottom surface, because it is deeper.",
+          "correct": true,
+          "feedback": "Correct. In the chapter *Pressure and hydrostatic pressure* you learned that pressure increases with depth: $p = p_0 + \\rho g h$. So the force on the bottom surface is greater than on the top surface, and the difference pushes the cube upwards. In this chapter this force is called the buoyant force."
+        },
+        {
+          "text": "On the top surface, because there is water above it.",
+          "feedback": "There is water above the top surface, but the bottom surface is deeper by the height of the cube, so there is a taller column of water above it. Pressure depends on depth, and the bottom surface is deeper, so the pressure there is greater."
+        },
+        {
+          "text": "On both with the same pressure, because the cube is in the same water.",
+          "feedback": "The pressure is not the same everywhere in water but increases with depth by the same amount for every metre, $\\rho g = 9.81\\,\\text{kPa}$ per metre. The top surface and the bottom surface are at different depths, so the pressures differ."
+        }
+      ]
+    },
+    {
+      "id": "pred-1",
+      "stage": "ennusta",
+      "type": "choice",
+      "title": "Prediction 1: buoyant force and substance",
+      "justify": true,
+      "reveal": {
+        "after": "exp-1",
+        "min": 2
+      },
+      "prompt": "Two cubes of the same size, one of pine and the other of steel, are held on a rod completely under water. The volume of each is $1.0\\,\\text{dm}^3$. Which cube is acted on by the greater buoyant force?",
+      "choices": [
+        {
+          "text": "Both are acted on by an equally great buoyant force, because the volume is the same.",
+          "correct": true,
+          "feedback": "Correct. The buoyant force is the weight of the displaced water, and each cube displaces $1.0\\,\\text{dm}^3$ of water. With the values of the model the buoyant force is $9.81\\,\\text{N}$ for both, although the weight of the pine cube is only $4.41\\,\\text{N}$ and that of the steel cube $76.5\\,\\text{N}$."
+        },
+        {
+          "text": "The steel cube, because it is heavier.",
+          "feedback": "The weight does not affect the buoyant force. The buoyant force depends on how much liquid the body displaces, and each cube displaces the same volume. With the values of the model the buoyant force is $9.81\\,\\text{N}$ for both; the weight decides only whether the cube sinks."
+        },
+        {
+          "text": "The pine cube, because it tends to rise to the surface.",
+          "feedback": "Pine tends to rise because its weight $4.41\\,\\text{N}$ is smaller than the buoyant force. The buoyant force itself is not greater: it is $9.81\\,\\text{N}$ for both, because the displaced volume of water is the same. With the values of the model the force of the rod is downwards for the pine cube and upwards for the steel cube."
+        }
+      ]
+    },
+    {
+      "id": "pred-2",
+      "stage": "ennusta",
+      "type": "choice",
+      "title": "Prediction 2: a floating body",
+      "justify": true,
+      "reveal": {
+        "after": "exp-2",
+        "min": 2
+      },
+      "prompt": "The density of a pine cube is $450\\,\\text{kg/m}^3$ and that of water $1000\\,\\text{kg/m}^3$. The cube is released at the surface of the water and settles to float at rest. What fraction of the volume of the cube is then under water?",
+      "choices": [
+        {
+          "text": "About $45\\,\\%$.",
+          "correct": true,
+          "feedback": "Correct. When a body floats, the buoyant force equals the weight, and it follows that the fraction under water is the ratio of the densities, $\\dfrac{450}{1000} = 0.45$. With the values of the model $45.0\\,\\%$ of the volume of the cube is under water, whatever the size of the cube."
+        },
+        {
+          "text": "About $55\\,\\%$.",
+          "feedback": "The figure $55\\,\\%$ is the part above the surface of the water, $1 - 0.45$. The fraction under water is the ratio of the densities, $\\dfrac{450}{1000} = 0.45$, that is, $45\\,\\%$. With the values of the model $45.0\\,\\%$ of the volume is under water."
+        },
+        {
+          "text": "Exactly half, $50\\,\\%$, because a floating body is always half under water.",
+          "feedback": "The fraction under water depends on the densities. A denser body sinks deeper and a lighter one less: with the values of the model ice, with a density of $917\\,\\text{kg/m}^3$, is $91.7\\,\\%$ under water and pine $45.0\\,\\%$."
+        },
+        {
+          "text": "The whole cube, because the cube is made of wood, which absorbs water.",
+          "feedback": "In the model the cube does not soak full of water. If the whole cube were under water, the buoyant force would be $9.81\\,\\text{N}$, which is greater than the weight $4.41\\,\\text{N}$, and the cube would rise to the surface. It settles to float only when the buoyant force has decreased to the magnitude of the weight."
+        }
+      ]
+    },
+    {
+      "id": "pred-3",
+      "stage": "ennusta",
+      "type": "choice",
+      "title": "Prediction 3: depth",
+      "justify": true,
+      "reveal": {
+        "after": "exp-3",
+        "min": 2
+      },
+      "prompt": "An aluminium cube is held on a rod under water and pushed deeper and deeper until it is completely under water. How does the buoyant force change when the cube is pushed still deeper?",
+      "choices": [
+        {
+          "text": "The buoyant force does not change once the cube is completely under water.",
+          "correct": true,
+          "feedback": "Correct. The buoyant force is the weight of the displaced water, and a cube completely under water always displaces a volume of water equal to its whole volume. With the values of the model the buoyant force of a cube of $1.0\\,\\text{dm}^3$ is $9.81\\,\\text{N}$ when the cube is completely under water, and it stays so. The buoyant force increases only while the cube is still sinking into the water."
+        },
+        {
+          "text": "The buoyant force increases, because pressure increases with depth.",
+          "feedback": "Pressure does increase with depth, but it increases by the same amount on the top and the bottom surface, so the pressure difference stays the same. The buoyant force equals the weight of the displaced water, and it stays constant when the cube is completely under water."
+        },
+        {
+          "text": "The buoyant force decreases, because the cube is harder to hold in place.",
+          "feedback": "The force of the rod neither increases nor decreases: it is the weight minus the buoyant force, and neither changes. The buoyant force does not decrease as the depth increases but stays the same."
+        }
+      ],
+      "optional": true
+    },
+    {
+      "id": "simulaatio",
+      "stage": "tutki",
+      "type": "sim",
+      "text": "In the simulation a cube is released into a liquid or held on a rod. On the left is the vessel and on the right the free-body diagram of the cube, in which the arrows of the weight and the buoyant force are to the same scale.",
+      "howto": "Choose the substance of the cube, the liquid and the volume. With the choice *released*, press *Start*: the cube is released from rest at the depth given by the slider ($0\\,\\text{cm}$ means the bottom surface of the cube is at the surface of the water), and it moves until it has settled. The readings appear in full only after it has settled. With the choice *held by a rod* the rod holds the cube in place at the depth given by the slider, and the readings appear at once. *Reset* returns the cube to the start. *Speed* changes only the speed of the presentation, not the readings. If a force arrow does not fit in the diagram, its magnitude can be seen in the readings.",
+      "model": "The values are model values calculated by the simulation. The cube is acted on by the weight $\\overline{G}$ and the buoyant force $\\overline{F}_\\text{buoyancy}$, and when necessary also the normal force of the bottom $\\overline{N}$, the force of the rod $\\overline{F}_\\text{rod}$ and, when moving, the resistance of the liquid $\\overline{F}_\\text{d}$. The vessel is so wide that the surface of the liquid neither rises nor falls. The buoyant force is calculated as the weight of the displaced liquid according to the part of the cube under water, not from the density of the cube. In the model the resistance of the liquid is proportional to the speed and chosen so that the motion is damped quickly; it does not affect the final state. The motion during settling is only an illustration, because the model does not take into account the water that moves with the cube. When the motion has been damped, a floating cube is set exactly at the equilibrium depth. The buoyant force caused by air is not taken into account for the cube. The densities are pine $450\\,\\text{kg/m}^3$ and birch $650\\,\\text{kg/m}^3$ (averages of the ranges in the MAFY table), ice $917\\,\\text{kg/m}^3$, aluminium $2700\\,\\text{kg/m}^3$, steel $7800\\,\\text{kg/m}^3$; water $1000\\,\\text{kg/m}^3$, sea water $1020\\,\\text{kg/m}^3$ and mercury $13530\\,\\text{kg/m}^3$.",
+      "calc": "The positive direction is up. The buoyant force is $F_\\text{buoyancy} = \\rho_\\text{liquid} V_\\text{disp} g$, where $V_\\text{disp}$ is the volume of the part of the cube under water, and the weight is $G = \\rho_\\text{body} V g$ ($g = 9.81\\,\\text{m/s}^2$). For a cube held on a rod the force of the rod is $F_\\text{rod} = G - F_\\text{buoyancy}$; a positive value points up. The motion of a free cube is calculated from the equation of motion $F_\\text{buoyancy} + F_\\text{d} - G = ma$ in steps of one millisecond. At rest on the bottom $N = G - F_\\text{buoyancy}$. The fraction under water is $\\dfrac{V_\\text{disp}}{V}$."
+    },
+    {
+      "id": "exp-1",
+      "stage": "tutki",
+      "type": "experiment",
+      "title": "Experiment 1: buoyant force and substance",
+      "intro": "Test prediction 1. The initial state chooses water, a cube volume of $1.0\\,\\text{dm}^3$ and a rod that holds the cube completely under water. Change only the substance. Record a measurement at least for pine ($450\\,\\text{kg/m}^3$) and steel ($7800\\,\\text{kg/m}^3$). In the table compare the weight, the buoyant force and the force of the rod $F_\\text{rod}$, whose positive value points up.",
+      "initial": {
+        "aine": "450",
+        "neste": "1000",
+        "V": "1",
+        "tila": "pito",
+        "syvyys": "15"
+      },
+      "names": {
+        "aine": "substance, density $\\rho_\\text{body}$",
+        "neste": "liquid, density $\\rho_\\text{liquid}$",
+        "V": "volume $V$",
+        "tila": "cube",
+        "syvyys": "depth"
+      },
+      "units": {
+        "aine": "kg/m³",
+        "neste": "kg/m³",
+        "V": "dm³",
+        "syvyys": "cm"
+      },
+      "values": {
+        "neste": {
+          "1000": "water"
+        },
+        "V": {
+          "1": "$1.0\\,\\text{dm}^3$"
+        },
+        "tila": {
+          "pito": "held by a rod"
+        },
+        "syvyys": {
+          "15": "$15\\,\\text{cm}$"
+        }
+      },
+      "locked": [
+        "neste",
+        "V",
+        "tila",
+        "syvyys"
+      ],
+      "vary": "aine",
+      "measure": [
+        {
+          "key": "G",
+          "label": "$G$ (N)"
+        },
+        {
+          "key": "Fn",
+          "label": "$F_\\text{buoyancy}$ (N)"
+        },
+        {
+          "key": "Fp",
+          "label": "$F_\\text{rod}$ (N)"
+        }
+      ],
+      "min": 2,
+      "question": {
+        "type": "choice",
+        "prompt": "In the table, compare cubes of different substances. What can you conclude about the buoyant force?",
+        "choices": [
+          {
+            "text": "The buoyant force is equally great for all, although the weights are very different.",
+            "correct": true,
+            "feedback": "Correct. All the cubes displace the same volume of water, so the buoyant force is the same, $9.81\\,\\text{N}$. The weight, on the other hand, varies, and the force of the rod is the difference of the weight and the buoyant force: the rod of the pine cube pushes down and the rod of the steel cube pulls up."
+          },
+          {
+            "text": "The buoyant force increases with the weight of the body.",
+            "feedback": "In the table the weight increases from $4.41\\,\\text{N}$ for the pine cube to $76.5\\,\\text{N}$ for the steel cube, but the buoyant force stays at $9.81\\,\\text{N}$. The buoyant force depends not on the weight but on the displaced volume."
+          },
+          {
+            "text": "The buoyant force is greatest for a light body, because it tends to go up.",
+            "feedback": "A light body tends to go up because its weight is smaller than the buoyant force. The buoyant force itself is equally great for all: in the table $9.81\\,\\text{N}$ for every substance."
+          }
+        ]
+      }
+    },
+    {
+      "id": "exp-2",
+      "stage": "tutki",
+      "type": "experiment",
+      "title": "Experiment 2: floating",
+      "intro": "Test prediction 2. The initial state chooses water, a volume of $1.0\\,\\text{dm}^3$ and release from the surface of the water. Change only the substance. Press *Start* and record a measurement when the cube has settled. Try at least pine, ice and aluminium.",
+      "initial": {
+        "aine": "450",
+        "neste": "1000",
+        "V": "1",
+        "tila": "vapaa",
+        "syvyys": "0"
+      },
+      "names": {
+        "aine": "substance, density $\\rho_\\text{body}$",
+        "neste": "liquid, density $\\rho_\\text{liquid}$",
+        "V": "volume $V$",
+        "tila": "cube",
+        "syvyys": "depth"
+      },
+      "units": {
+        "aine": "kg/m³",
+        "neste": "kg/m³",
+        "V": "dm³",
+        "syvyys": "cm"
+      },
+      "values": {
+        "neste": {
+          "1000": "water"
+        },
+        "V": {
+          "1": "$1.0\\,\\text{dm}^3$"
+        },
+        "tila": {
+          "vapaa": "released"
+        },
+        "syvyys": {
+          "0": "$0\\,\\text{cm}$"
+        }
+      },
+      "locked": [
+        "neste",
+        "V",
+        "tila",
+        "syvyys"
+      ],
+      "vary": "aine",
+      "measure": [
+        {
+          "key": "G",
+          "label": "$G$ (N)"
+        },
+        {
+          "key": "FnS",
+          "label": "$F_\\text{buoyancy}$ (N)"
+        },
+        {
+          "key": "VsS",
+          "label": "$V_\\text{disp}$ (dm³)"
+        },
+        {
+          "key": "fracS",
+          "label": "$\\dfrac{V_\\text{disp}}{V}$ (%)"
+        }
+      ],
+      "min": 3,
+      "question": {
+        "type": "choice",
+        "prompt": "Compare the buoyant force and the weight of the cubes that have settled to float, and the fraction under water, with the density. What do you notice?",
+        "choices": [
+          {
+            "text": "For a floating cube the buoyant force equals the weight, and the volume under water is given by the ratio of the densities.",
+            "correct": true,
+            "feedback": "Correct. For pine the buoyant force and the weight are both $4.41\\,\\text{N}$ and the fraction is $45.0\\,\\%$, since $\\dfrac{450}{1000} = 0.45$. For ice the fraction is $91.7\\,\\%$. Aluminium does not float: its buoyant force $9.81\\,\\text{N}$ remains below the weight $26.5\\,\\text{N}$, and it lies completely under water on the bottom."
+          },
+          {
+            "text": "The buoyant force is always $9.81\\,\\text{N}$, so a floating cube is also completely under water and only the weight varies.",
+            "feedback": "The buoyant force $9.81\\,\\text{N}$ belongs to a cube that is completely under water. A floating cube displaces only a part of its volume, so the buoyant force decreases to the magnitude of the weight: for pine $4.41\\,\\text{N}$."
+          },
+          {
+            "text": "The heavier the cube, the higher it rises above the surface of the water, because the weight is greater.",
+            "feedback": "Cubes with a greater density are deeper under water: pine $45.0\\,\\%$, ice $91.7\\,\\%$. The closer the density of the body is to the density of water, the greater the part under water."
+          }
+        ]
+      }
+    },
+    {
+      "id": "exp-3",
+      "stage": "tutki",
+      "type": "experiment",
+      "title": "Experiment 3: depth",
+      "optional": true,
+      "intro": "Test prediction 3. The initial state chooses an aluminium cube, water and a rod. Change only the depth of the bottom surface of the cube: try at least $0\\,\\text{cm}$, $5\\,\\text{cm}$, $10\\,\\text{cm}$ and $20\\,\\text{cm}$. The side of the cube is $10\\,\\text{cm}$.",
+      "initial": {
+        "aine": "2700",
+        "neste": "1000",
+        "V": "1",
+        "tila": "pito",
+        "syvyys": "0"
+      },
+      "names": {
+        "aine": "substance, density $\\rho_\\text{body}$",
+        "neste": "liquid, density $\\rho_\\text{liquid}$",
+        "V": "volume $V$",
+        "tila": "cube",
+        "syvyys": "depth"
+      },
+      "units": {
+        "aine": "kg/m³",
+        "neste": "kg/m³",
+        "V": "dm³",
+        "syvyys": "cm"
+      },
+      "values": {
+        "aine": {
+          "2700": "aluminium"
+        },
+        "neste": {
+          "1000": "water"
+        },
+        "V": {
+          "1": "$1.0\\,\\text{dm}^3$"
+        },
+        "tila": {
+          "pito": "held by a rod"
+        }
+      },
+      "locked": [
+        "aine",
+        "neste",
+        "V",
+        "tila"
+      ],
+      "vary": "syvyys",
+      "measure": [
+        {
+          "key": "Vs",
+          "label": "$V_\\text{disp}$ (dm³)"
+        },
+        {
+          "key": "Fn",
+          "label": "$F_\\text{buoyancy}$ (N)"
+        }
+      ],
+      "min": 2,
+      "question": {
+        "type": "choice",
+        "prompt": "Look at the table. When does the buoyant force increase with depth and when does it not?",
+        "choices": [
+          {
+            "text": "It increases while the cube sinks into the water and stays the same once the cube is completely under water.",
+            "correct": true,
+            "feedback": "Correct. At a depth of $0\\,\\text{cm}$ the cube displaces no water and the buoyant force is zero. At a depth of $5\\,\\text{cm}$ half of the cube is under water and the buoyant force is $4.91\\,\\text{N}$. From a depth of $10\\,\\text{cm}$ on, the cube is completely under water and the buoyant force is $9.81\\,\\text{N}$ at all depths."
+          },
+          {
+            "text": "It increases all the time with depth, because pressure increases with depth.",
+            "feedback": "In the table the buoyant force is the same, $9.81\\,\\text{N}$, at depths of $10\\,\\text{cm}$ and $20\\,\\text{cm}$. When the cube is completely under water, the displaced volume does not grow, so the buoyant force does not grow."
+          },
+          {
+            "text": "It decreases as the depth increases, because the cube is then harder to hold in place.",
+            "feedback": "In the table the buoyant force does not decrease: at depths of $10\\,\\text{cm}$ and $20\\,\\text{cm}$ it is $9.81\\,\\text{N}$. The force of the rod is the weight minus the buoyant force, and neither changes when the cube is completely under water."
+          }
+        ]
+      }
+    },
+    {
+      "id": "exp-4",
+      "stage": "tutki",
+      "type": "experiment",
+      "title": "Experiment 4: liquid",
+      "optional": true,
+      "intro": "Investigate how the density of the liquid has an effect. The initial state chooses a steel cube and release from the surface of the water. Change only the liquid and record a measurement for each of the three liquids once the cube has settled.",
+      "initial": {
+        "aine": "7800",
+        "neste": "1000",
+        "V": "1",
+        "tila": "vapaa",
+        "syvyys": "0"
+      },
+      "names": {
+        "aine": "substance, density $\\rho_\\text{body}$",
+        "neste": "liquid, density $\\rho_\\text{liquid}$",
+        "V": "volume $V$",
+        "tila": "cube",
+        "syvyys": "depth"
+      },
+      "units": {
+        "aine": "kg/m³",
+        "neste": "kg/m³",
+        "V": "dm³",
+        "syvyys": "cm"
+      },
+      "values": {
+        "aine": {
+          "7800": "steel"
+        },
+        "V": {
+          "1": "$1.0\\,\\text{dm}^3$"
+        },
+        "tila": {
+          "vapaa": "released"
+        },
+        "syvyys": {
+          "0": "$0\\,\\text{cm}$"
+        }
+      },
+      "locked": [
+        "aine",
+        "V",
+        "tila",
+        "syvyys"
+      ],
+      "vary": "neste",
+      "measure": [
+        {
+          "key": "G",
+          "label": "$G$ (N)"
+        },
+        {
+          "key": "FnS",
+          "label": "$F_\\text{buoyancy}$ (N)"
+        },
+        {
+          "key": "NS",
+          "label": "$N$ (N)"
+        },
+        {
+          "key": "fracS",
+          "label": "$\\dfrac{V_\\text{disp}}{V}$ (%)"
+        }
+      ],
+      "min": 2,
+      "question": {
+        "type": "choice",
+        "prompt": "A steel cube floats in mercury. Why?",
+        "choices": [
+          {
+            "text": "The density of mercury is greater than that of steel, so the buoyant force equals the weight already when the cube is partly submerged.",
+            "correct": true,
+            "feedback": "Correct. The density of mercury, $13530\\,\\text{kg/m}^3$, is greater than that of steel, $7800\\,\\text{kg/m}^3$. The cube floats, and $\\dfrac{7800}{13530} = 0.576$, that is, $57.6\\,\\%$ of the cube is below the surface of the mercury. In water and in sea water steel sinks."
+          },
+          {
+            "text": "Mercury is a metal and not water, so Archimedes' principle does not apply to it and it produces no buoyant force.",
+            "feedback": "The buoyant force acts on every body immersed in a liquid: it is the weight of the displaced liquid. In mercury there is a great buoyant force, because mercury is dense: if the whole cube were under the surface, the buoyant force would be $133\\,\\text{N}$, greater than the weight $76.5\\,\\text{N}$."
+          },
+          {
+            "text": "In mercury the weight of steel is smaller, because the acceleration of free fall is smaller there.",
+            "feedback": "The acceleration of free fall is the same $9.81\\,\\text{m/s}^2$ in all liquids, and the weight stays $76.5\\,\\text{N}$. In mercury the buoyant force is greater, because its density is greater."
+          }
+        ]
+      }
+    },
+    {
+      "id": "johtopaatos",
+      "stage": "tutki",
+      "type": "explain",
+      "title": "Conclusion",
+      "after": [
+        "exp-1",
+        "exp-2"
+      ],
+      "prompt": "Using your own measurements, explain what the buoyant force depends on, when a cube floats and what can be concluded from the fraction under water.",
+      "criteria": [
+        "The answer says that the buoyant force is the weight of the displaced water and depends on the displaced volume, not on the substance or the weight of the cube; as your own measurement, for example the same buoyant force $9.81\\,\\text{N}$ for pine and steel.",
+        "The answer says that for a floating cube the buoyant force equals the weight and the net force is zero.",
+        "The answer says that the fraction under water is the ratio of the densities of the cube and the water, justified with your own measurement (for pine $45.0\\,\\%$, for ice $91.7\\,\\%$).",
+        "The answer explains why an aluminium cube does not float: its weight is greater than the buoyant force even when the cube is completely under water."
+      ],
+      "model": "In experiment 1 the buoyant force of the pine cube and the steel cube was $9.81\\,\\text{N}$ for both, although the weights were $4.41\\,\\text{N}$ and $76.5\\,\\text{N}$. The buoyant force is the weight of the displaced water, and both cubes displaced the same volume of water, $1.0\\,\\text{dm}^3$. In experiment 2 pine and ice settled to float, and for them the buoyant force equalled the weight, $4.41\\,\\text{N}$ and $9.00\\,\\text{N}$, so the net force was zero. $45.0\\,\\%$ of the pine and $91.7\\,\\%$ of the ice was under water, which is the same as the ratios of the densities, $\\dfrac{450}{1000}$ and $\\dfrac{917}{1000}$. The aluminium cube did not float: completely under water its buoyant force $9.81\\,\\text{N}$ was smaller than the weight $26.5\\,\\text{N}$, so it sank to the bottom, where the normal force of the bottom in addition carried the difference. So floating requires that the density of the body is smaller than that of the liquid."
+    },
+    {
+      "id": "theory",
+      "stage": "selita",
+      "type": "theory",
+      "sections": [
+        "Ydinajatus",
+        "Kaava"
+      ]
+    },
+    {
+      "id": "reflect",
+      "stage": "selita",
+      "type": "reflect",
+      "title": "Return to your predictions",
+      "optional": true,
+      "prompt": "Compare your predictions with the measurements. What surprised you most? Write in your own words why the buoyant force of a heavy ship can be equal to its weight.",
+      "predictions": [
+        "pred-1",
+        "pred-2",
+        "pred-3"
+      ]
+    },
+    {
+      "id": "example",
+      "stage": "sovella",
+      "type": "theory",
+      "sections": [
+        "Esimerkki"
+      ]
+    },
+    {
+      "id": "siirto",
+      "stage": "sovella",
+      "type": "numeric",
+      "title": "Apply to a new situation",
+      "fbd": "equations",
+      "optional": true,
+      "prompt": "An inflatable rubber boat has a mass of $12.0\\,\\text{kg}$ and a whole volume of $0.300\\,\\text{m}^3$. The boat is in fresh water, and it can float at most so that the whole boat is under water. How large can the mass of the additional load be when the boat stays floating at rest? Answer in kilograms.",
+      "answer": 288.0,
+      "unit": "kg",
+      "tolerance": 0.02,
+      "hints": [
+        "Which forces act on the boat and the load when they are at rest? What is the net force then?",
+        "The buoyant force is greatest when the boat displaces a volume of water equal to its whole volume: $F_\\text{buoyancy} = \\rho V g$. Set it equal to the combined weight of the boat and the load.",
+        "The mass of the displaced water is the density times the volume, $\\rho V$. Subtract the mass of the boat itself from it."
+      ],
+      "mistakes": [
+        {
+          "value": 300,
+          "feedback": "This is the whole mass of the displaced water. It includes the mass of the boat itself, $12.0\\,\\text{kg}$, so less is left for the load: $m_\\text{load} = \\rho V - m_\\text{boat}$."
+        },
+        {
+          "value": 12,
+          "feedback": "This is the mass of the boat itself. The question is about the additional load that the boat can carry in addition to its own mass: the buoyant force corresponds to the whole, $\\rho V$."
+        }
+      ],
+      "solution": "**Given:** boat $m_\\text{boat} = 12.0\\,\\text{kg}$, volume $V = 0.300\\,\\text{m}^3$, from the table the density of water $\\rho = 1000\\,\\text{kg/m}^3$; $g = 9.81\\,\\text{m/s}^2$\n\n**Find:** the greatest mass of the additional load $m_\\text{load}$ in $\\text{kg}$\n\n**Principle:** We choose the boat with its load as the body. The Earth (weight) and the water (buoyant force) act on it. When the boat floats at rest, the net force is zero, so the buoyant force equals the weight. The buoyant force is greatest when the boat is completely under water, because it cannot displace more water than its whole volume.\n\n**Free-body diagram:** The boat with its load as a rectangle, positive direction up. The weight $\\overline{G}$ from the centre down and the buoyant force $\\overline{F}_\\text{buoyancy}$ from the bottom surface up, equally long.\n```voimakuvio\nG 2943\nF_noste 2943 ylös työntö @ala\na 0\n```\n\n**Formula:** $F_\\text{buoyancy} - G = 0$ and $G = (m_\\text{boat} + m_\\text{load})g$. The greatest buoyant force is $F_\\text{buoyancy} = \\rho V g$, so $\\rho V g = (m_\\text{boat} + m_\\text{load})g$ and $m_\\text{load} = \\rho V - m_\\text{boat}$\n\n**Conversions:** All the quantities are in SI units, so no conversions are needed. The acceleration of free fall $g$ cancels.\n\n**Substitution:** $\\rho V = 1000\\,\\text{kg/m}^3 \\cdot 0.300\\,\\text{m}^3 = 300\\,\\text{kg}$ and $m_\\text{load} = 300\\,\\text{kg} - 12.0\\,\\text{kg} = 288\\,\\text{kg}$\n\n**Answer:** $288\\,\\text{kg}$, three significant figures like the mass of the boat $12.0\\,\\text{kg}$ and the volume $0.300\\,\\text{m}^3$.\n\n**Reasonableness:** A third of a cubic metre of water weighs about $300\\,\\text{kg}$, so the boat can carry a load of almost that much. The mass of the boat itself, $12.0\\,\\text{kg}$, is small compared with it, so the result is only a little below $300\\,\\text{kg}$."
+    },
+    {
+      "id": "tehtavat",
+      "stage": "sovella",
+      "type": "exercises",
+      "text": "Practise on three levels. First draw the free-body diagram: choose the body, mark the weight down and the buoyant force up. Choose the positive direction and only then write the equation."
+    },
+    {
+      "id": "check-1",
+      "stage": "tarkista",
+      "type": "choice",
+      "title": "1. Concept",
+      "fbd": "identify",
+      "layout": "figures",
+      "prompt": "A wooden block floats at rest in water, partly under water. In which diagram is the free-body diagram of the block correct? Each wrong diagram has one error.",
+      "choices": [
+        {
+          "text": "",
+          "figure": "fy4-17/check-a",
+          "correct": true,
+          "feedback": "Correct. The Earth (weight, down) and the water (buoyant force, up) act on the block. The block is at rest, so the net force is zero and the arrows are equally long."
+        },
+        {
+          "text": "",
+          "figure": "fy4-17/check-b",
+          "feedback": "The buoyant force is missing from the diagram. The water pushes the floating block upwards, and that is what cancels the weight. If only the weight acted, the block would accelerate downwards."
+        },
+        {
+          "text": "",
+          "figure": "fy4-17/check-c",
+          "feedback": "In the diagram the buoyant force is longer than the weight, so the net force would point up and the block would accelerate upwards. For a block at rest the buoyant force equals the weight."
+        },
+        {
+          "text": "",
+          "figure": "fy4-17/check-d",
+          "feedback": "The diagram has an extra force pointing up that has no cause: nothing pulls the block up. The buoyant force is already this force, and it cancels the weight."
+        }
+      ]
+    },
+    {
+      "id": "check-2",
+      "stage": "tarkista",
+      "type": "numeric",
+      "title": "2. Calculation",
+      "fbd": "equations",
+      "prompt": "The mass of a wooden cube is $0.320\\,\\text{kg}$ and its volume $0.500\\,\\text{dm}^3$. The cube floats at rest in water. How large a volume of the cube is under water? Answer in cubic decimetres.",
+      "answer": 0.32,
+      "unit": "dm³",
+      "tolerance": 0.02,
+      "hints": [
+        "The cube is at rest. What is the net force then, and how do the buoyant force and the weight compare?",
+        "Draw the free-body diagram: the weight down and the buoyant force up. With the positive direction up, $F_\\text{buoyancy} - G = 0$. The buoyant force is $\\rho V_\\text{disp} g$.",
+        "The volume of the cube, $0.500\\,\\text{dm}^3$, is not needed: $V_\\text{disp} = \\dfrac{m}{\\rho}$."
+      ],
+      "mistakes": [
+        {
+          "value": 0.5,
+          "feedback": "This is the whole volume of the cube. The cube floats, so only a part of it is under water: the displaced volume is smaller than the volume of the cube."
+        },
+        {
+          "value": 0.18,
+          "feedback": "This is the part above the surface of the water, $V - V_\\text{disp}$. The question is about the part under water."
+        }
+      ],
+      "solution": "**Given:** $m = 0.320\\,\\text{kg}$, $V = 0.500\\,\\text{dm}^3$, from the table the density of water $\\rho = 1000\\,\\text{kg/m}^3$; $g = 9.81\\,\\text{m/s}^2$\n\n**Find:** the displaced volume $V_\\text{disp}$ in $\\text{dm}^3$\n\n**Principle:** We choose the cube as the body. The Earth (weight) and the water (buoyant force) act on it. The cube floats at rest, so the net force is zero and the buoyant force equals the weight. By Archimedes' principle the buoyant force is the weight of the displaced water.\n\n**Free-body diagram:** The cube as a rectangle, positive direction up. The weight $\\overline{G}$ from the centre down and the buoyant force $\\overline{F}_\\text{buoyancy}$ from the bottom surface up, equally long.\n```voimakuvio\nG 3,139\nF_noste 3,139 ylös työntö @ala\na 0\n```\n\n**Formula:** $F_\\text{buoyancy} - G = 0$, $\\rho V_\\text{disp} g = mg$ and $V_\\text{disp} = \\dfrac{m}{\\rho}$\n\n**Conversions:** $V_\\text{disp}$ is calculated in cubic metres and finally converted into cubic decimetres: $1\\,\\text{m}^3 = 1000\\,\\text{dm}^3$.\n\n**Substitution:** $V_\\text{disp} = \\dfrac{0.320\\,\\text{kg}}{1000\\,\\text{kg/m}^3} = 3.20 \\cdot 10^{-4}\\,\\text{m}^3 = 3.20 \\cdot 10^{-4} \\cdot 1000\\,\\text{dm}^3 = 0.320\\,\\text{dm}^3$\n\n**Answer:** $0.320\\,\\text{dm}^3$, three significant figures like the mass $0.320\\,\\text{kg}$.\n\n**Reasonableness:** The density of the cube is $\\dfrac{0.320\\,\\text{kg}}{0.500\\,\\text{dm}^3} = 0.640\\,\\text{kg/dm}^3$, so $64.0\\,\\%$ of the cube is under water, and $64.0\\,\\%$ of $0.500\\,\\text{dm}^3$ is $0.320\\,\\text{dm}^3$. The result is smaller than the whole volume, as it should be for a floating body."
+    },
+    {
+      "id": "check-3",
+      "stage": "tarkista",
+      "type": "explain",
+      "title": "3. Draw it yourself",
+      "fbd": "draw",
+      "draw": true,
+      "model_figure": "fy4-17/malli-lanka",
+      "prompt": "The mass of an aluminium body is $0.270\\,\\text{kg}$ and its volume $100\\,\\text{cm}^3$. It hangs on a string completely under water and is at rest. Draw the free-body diagram of the body on paper: the body as a rectangle and each force at its point of application. Then write the equation of motion, with the positive direction up.",
+      "criteria": [
+        {
+          "key": "fbd_object",
+          "detail": "The diagram has only the aluminium body, not the string, the vessel of water or the water with its own forces."
+        },
+        {
+          "key": "fbd_forces",
+          "detail": "Three forces: the weight, the buoyant force and the tension of the string. No separate force that would hold the body under water."
+        },
+        {
+          "key": "fbd_directions",
+          "detail": "The weight down, the buoyant force up and the tension up, along the string."
+        },
+        {
+          "key": "fbd_representation",
+          "detail": "The weight from the centre, the buoyant force from the bottom surface up, the tension from the top surface up; each with its own symbol, for example $\\overline{G}$, $\\overline{F}_\\text{buoyancy}$ and $\\overline{T}$."
+        },
+        {
+          "key": "fbd_magnitudes",
+          "detail": "The weight is the longest and the buoyant force the shortest. The arrows pointing up are together as long as the weight."
+        },
+        {
+          "key": "fbd_equations",
+          "detail": "$T + F_\\text{buoyancy} - G = 0$, so $T = G - F_\\text{buoyancy}$."
+        }
+      ],
+      "model": "The Earth (weight $\\overline{G}$), the water (buoyant force $\\overline{F}_\\text{buoyancy}$) and the string (tension $\\overline{T}$) act on the body. The weight is $G = mg \\approx 2.65\\,\\text{N}$ down. The buoyant force is the weight of the displaced water: the mass of the water is $0.100\\,\\text{kg}$ (density $1000\\,\\text{kg/m}^3$ times volume $0.000100\\,\\text{m}^3$), so $F_\\text{buoyancy} \\approx 0.981\\,\\text{N}$ up. The body is at rest, so with the positive direction up the equation of motion is $T + F_\\text{buoyancy} - G = 0$ and $T = G - F_\\text{buoyancy} \\approx 1.67\\,\\text{N}$. So the string pulls with a force smaller than the weight, and a spring scale in water would show a reading of $1.67\\,\\text{N}$ and not $2.65\\,\\text{N}$."
+    },
+    {
+      "id": "lahtolippu",
+      "stage": "tarkista",
+      "type": "exit",
+      "text": "Finally three quick questions. Answer first yourself and open the answer only then."
+    }
+  ]
+}

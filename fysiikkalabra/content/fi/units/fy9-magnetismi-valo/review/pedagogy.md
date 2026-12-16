@@ -1,16 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: caf81c9de7adc65b
+CONTENT-HASH: 7d66b199c543f320
 
-Delta review of task s9 (points 12→15 p, weighting only). The extra point goes to the criterion that holds the most work in each part, so the weighting is fair and a student can self-score it without confusion.
+Delta review (Malusin laki poisto), scope: the unit "Valo" formula block and the paragraph after it. The row and the two explanation sentences (I_0, theta) are removed cleanly. The list of symbols now runs from the grating equation straight to the thin-film sentence, with no dangling "and" or orphan reference to Malus. The text reads smoothly in this language. The only remaining mention is the review link to fy7-15 (Valon polarisaatio), which is right for a prerequisite pointer.
 
 ## Blocking
 None.
 
 ## Polish
 None.
-
-## Checked
-- a: criteria 1+1+2+1 = 5 p. The calculation criterion covers two voltages (e1 and e3), so 2 p is natural.
-- b: criteria 1+1+2+1 = 5 p. The calculation sums two energies, so 2 p fits.
-- c: criteria add up to 5 p. The 2 p criterion is the hardest step, that flux zero does not change the voltage or the current direction, so it is rightly weighted.
-- Total 15 p, yo-style. No text changed, so the rubric stays as clear as before. The weighting needs no extra explanation.

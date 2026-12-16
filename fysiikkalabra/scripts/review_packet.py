@@ -510,10 +510,12 @@ def shots_visual(review, current, cmd):
     """The whole screenshot list (the visual reviewer looks at everything relevant) and whether it shows this version."""
     f = review / "shots.md"
     rows = [l for l in f.read_text().splitlines() if l.startswith("| review/")] if f.exists() else []
+    motion = [l for l in f.read_text().splitlines() if l.startswith(("Motion, ", "No motion frames, "))] if f.exists() else []
     stamp = (review / "shots" / "stamp.txt").read_text().strip() if (review / "shots" / "stamp.txt").exists() else ""
     state = "current: they show the content hash above" if rows and stamp.startswith(current) else f"STALE or MISSING: run `{cmd}` first and use the list it writes to review/shots.md"
     return ("\n## Screenshots (" + state + "; paths relative to the folder that holds review/; contact sheets first, then the captures your judgement needs at full size)\n"
-            "| file | shows | px | ≈ tokens |\n|---|---|---|---|\n" + "\n".join(rows) + "\n")
+            "| file | shows | px | ≈ tokens |\n|---|---|---|---|\n" + "\n".join(rows) + "\n"
+            + (("\nThe simulation's motion: sim-<w> is its initial state (t0); the sim-t25/-t50/-t100 captures show it moving (the simState numbers are in their rows).\n" if any(m.startswith("Motion, ") for m in motion) else "\nThe simulation's motion:\n") + "\n".join(motion) + "\n" if motion else ""))
 
 
 def visual_report_rules(path, hash_cmd, both=None):

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fi" data-fi-title="Funktio, LLM, agentit ja harness" data-en-title="Function, LLM, agents and harness" data-fi-description="Esitys: miten laskukone, joka kääntää luvun toiseksi, muuttui järjestelmäksi, joka tekee työtä itse. Funktio, kielimalli, agentti ja harness." data-en-description="Presentation: how a calculator that turns one number into another became a system that does the work itself. Function, language model, agent and harness."><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="fi" data-fi-title="Funktio, LLM, agentit ja harness" data-en-title="Function, LLM, agents and harness" data-fi-description="Esitys: miten laskukone, joka kääntää luvun toiseksi, muuttui järjestelmäksi, joka tekee työtä itse. Funktio, kielimalli, agentti ja harness." data-en-description="Presentation: how a calculator that turns one number into another became a system that does the work itself. Function, language model, agent and harness." data-fi-kortti="Funktiosta kielimalliin, agenttiin ja harnessiin: kuka päättää askeleet." data-en-kortti="From a function to a language model, an agent and a harness: who decides the steps." data-fi-kysymys="Mikä erottaa funktion, kielimallin, agentin ja harnessin toisistaan?" data-en-kysymys="What separates a function, a language model, an agent and a harness?" data-fi-yleisö="Opettajat ja tekoälystä kiinnostuneet" data-en-yleisö="Teachers and anyone interested in AI" data-kesto="30" data-ryhma="3"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#f7f3ec"><meta name="robots" content="noindex">
 <meta name="description" content="Esitys: miten laskukone, joka kääntää luvun toiseksi, muuttui järjestelmäksi, joka tekee työtä itse. Funktio, kielimalli, agentti ja harness.">
 <title>Ruukkilabra | Funktio, LLM, agentit ja harness</title>
@@ -16,7 +16,7 @@
 .box2{background:var(--surface);border:1.5px solid var(--accent);border-radius:.6em;padding:.55em .8em;font-weight:600;line-height:1.28}
 .box2.dk{background:var(--accent);color:var(--on-accent)}
 .box2.hot{background:var(--hot-soft);border-color:var(--hot)}
-.era{font:700 .64em/1.2 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--hot);margin:0 0 .5em}
+.era{font:700 .64em/1.2 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--hot-text);margin:0 0 .5em}
 .pills{display:flex;flex-wrap:wrap;gap:.4em;margin:0;padding:0}
 .pills li{list-style:none;padding:.22em .8em;margin:0;border-radius:99em;border:1.5px solid var(--accent);background:var(--surface);font-size:.78em;font-weight:600}
 .slide .pills li::before{display:none}
@@ -92,7 +92,7 @@
 <div class="stagebox"><div class="stage" id="stage">
 
 <!-- 1 -->
-<section class="slide dark">
+<section class="slide dark" id="funktio-llm-agentit">
  <div class="main">
   <p class="eyebrow"><l-t lang="fi">Tekoäly selitettynä</l-t><l-t lang="en">AI explained</l-t></p>
   <h1><l-t lang="fi">Funktio + LLM<br>+ Agentit + Harness</l-t><l-t lang="en">Function + LLM<br>+ Agents + Harness</l-t></h1>
@@ -103,7 +103,7 @@
 </section>
 
 <!-- 2 -->
-<section class="slide">
+<section class="slide" id="nelja-askelta-joista">
  <p class="eyebrow"><l-t lang="fi">Kartta</l-t><l-t lang="en">Map</l-t></p>
  <h2><l-t lang="fi">Neljä askelta, joista jokainen rakentuu edellisen päälle</l-t><l-t lang="en">Four steps, each building on the one before</l-t></h2>
  <div class="main">
@@ -119,7 +119,7 @@
 </section>
 
 <!-- 3 -->
-<section class="slide">
+<section class="slide" id="taksimittari-on-funktio">
  <p class="eyebrow"><l-t lang="fi">01 / Säännöistä malleihin</l-t><l-t lang="en">01 / From rules to models</l-t></p>
  <h2><l-t lang="fi">Taksimittari on funktio</l-t><l-t lang="en">A taxi meter is a function</l-t></h2>
  <div class="cols c46 top-al" style="align-items:center">
@@ -142,7 +142,7 @@
 </section>
 
 <!-- 4 -->
-<section class="slide">
+<section class="slide" id="enta-jos-saantoa">
  <p class="eyebrow"><l-t lang="fi">01 / Säännöistä malleihin</l-t><l-t lang="en">01 / From rules to models</l-t></p>
  <h2><l-t lang="fi">Entä jos sääntöä ei kerrota, vain kuitit?</l-t><l-t lang="en">What if the rule isn't given, only the receipts?</l-t></h2>
  <div class="cols c64 top-al" style="align-items:center">
@@ -165,7 +165,7 @@
 </section>
 
 <!-- 5 -->
-<section class="slide">
+<section class="slide" id="lisaa-parametreja-lisaa">
  <p class="eyebrow"><l-t lang="fi">01 / Säännöistä malleihin</l-t><l-t lang="en">01 / From rules to models</l-t></p>
  <h2><l-t lang="fi">Lisää parametreja, lisää mutkia</l-t><l-t lang="en">More parameters, more bends</l-t></h2>
  <div class="main">
@@ -186,7 +186,7 @@
 </section>
 
 <!-- 6 -->
-<section class="slide">
+<section class="slide" id="kielimalli-on-funktio">
  <p class="eyebrow"><l-t lang="fi">01 / Säännöistä malleihin</l-t><l-t lang="en">01 / From rules to models</l-t></p>
  <h2><l-t lang="fi">Kielimalli on funktio tekstistä tekstiin</l-t><l-t lang="en">A language model is a function from text to text</l-t></h2>
  <p class="lead"><l-t lang="fi">Se arvaa, mikä sana tulee seuraavaksi. Tuhansia kertoja peräkkäin.</l-t><l-t lang="en">It guesses which word comes next. Thousands of times in a row.</l-t></p>
@@ -206,7 +206,7 @@
 </section>
 
 <!-- 7 -->
-<section class="slide">
+<section class="slide" id="yksi-kutsu-yksi">
  <p class="eyebrow"><l-t lang="fi">02 / Mallista työkaluihin</l-t><l-t lang="en">02 / From model to tools</l-t></p>
  <h2><l-t lang="fi">Yksi kutsu, yksi vastaus</l-t><l-t lang="en">One call, one answer</l-t></h2>
  <div class="main">
@@ -224,7 +224,7 @@
 </section>
 
 <!-- 8 -->
-<section class="slide">
+<section class="slide" id="funktiokutsu-malli-pyytaa">
  <p class="eyebrow"><l-t lang="fi">02 / Mallista työkaluihin</l-t><l-t lang="en">02 / From model to tools</l-t></p>
  <h2><l-t lang="fi">Funktiokutsu: malli pyytää, ohjelma tekee</l-t><l-t lang="en">Function calling: the model asks, the program does</l-t></h2>
  <div class="main">
@@ -246,7 +246,7 @@
 </section>
 
 <!-- 9 -->
-<section class="slide">
+<section class="slide" id="luonnollinen-kieli-on">
  <p class="eyebrow"><l-t lang="fi">02 / Mallista työkaluihin</l-t><l-t lang="en">02 / From model to tools</l-t></p>
  <h2><l-t lang="fi">Luonnollinen kieli on uusi käyttöliittymä</l-t><l-t lang="en">Natural language is the new interface</l-t></h2>
  <div class="main">
@@ -266,7 +266,7 @@
 </section>
 
 <!-- 10 -->
-<section class="slide">
+<section class="slide" id="turingin-koneesta-agenttiin">
  <p class="eyebrow"><l-t lang="fi">02 / Mallista työkaluihin</l-t><l-t lang="en">02 / From model to tools</l-t></p>
  <h2><l-t lang="fi">Turingin koneesta agenttiin</l-t><l-t lang="en">From the Turing machine to the agent</l-t></h2>
  <div class="main">
@@ -295,7 +295,7 @@
 </section>
 
 <!-- 11 -->
-<section class="slide">
+<section class="slide" id="tyonkulku-ihminen-piirsi">
  <p class="eyebrow"><l-t lang="fi">03 / Kuka päättää vaiheet?</l-t><l-t lang="en">03 / Who decides the steps?</l-t></p>
  <h2><l-t lang="fi">Työnkulku: ihminen piirsi askeleet etukäteen</l-t><l-t lang="en">Workflow: a person drew the steps in advance</l-t></h2>
  <p class="lead"><l-t lang="fi">Sama malli kolme kertaa, joka kerta eri ohjeella.</l-t><l-t lang="en">The same model three times, each time with a different instruction.</l-t></p>
@@ -314,7 +314,7 @@
 </section>
 
 <!-- 12 -->
-<section class="slide">
+<section class="slide" id="agentti-malli-valitsee">
  <p class="eyebrow"><l-t lang="fi">03 / Kuka päättää vaiheet?</l-t><l-t lang="en">03 / Who decides the steps?</l-t></p>
  <h2><l-t lang="fi">Agentti: malli valitsee askeleet itse</l-t><l-t lang="en">Agent: the model chooses the steps itself</l-t></h2>
  <p class="lead"><l-t lang="fi">Virheraportti: rekisteröityminen kaatuu, kun nimessä on ä.</l-t><l-t lang="en">Bug report: sign-up crashes when the name contains ä.</l-t></p>
@@ -339,7 +339,7 @@
 </section>
 
 <!-- 13 -->
-<section class="slide">
+<section class="slide" id="agentit-pystyvat-yha">
  <p class="eyebrow"><l-t lang="fi">03 / Kuka päättää vaiheet?</l-t><l-t lang="en">03 / Who decides the steps?</l-t></p>
  <h2><l-t lang="fi">Agentit pystyvät yhä pidempiin tehtäviin</l-t><l-t lang="en">Agents can handle ever longer tasks</l-t></h2>
  <p class="lead"><l-t lang="fi">Tehtävän pituus, jonka tekoäly saa itse valmiiksi, kasvaa nopeasti.</l-t><l-t lang="en">The length of task that AI completes on its own is growing fast.</l-t></p>
@@ -356,7 +356,7 @@
 </section>
 
 <!-- 14 -->
-<section class="slide">
+<section class="slide" id="harness-mallin-ymparille">
  <p class="eyebrow"><l-t lang="fi">04 / Agentin toimintaympäristö</l-t><l-t lang="en">04 / The agent's environment</l-t></p>
  <h2><l-t lang="fi">Harness: mallin ympärille rakennettu järjestelmä</l-t><l-t lang="en">Harness: the system built around the model</l-t></h2>
  <div class="cols c64 top-al" style="align-items:center">
@@ -382,7 +382,7 @@
 </section>
 
 <!-- 15 -->
-<section class="slide">
+<section class="slide" id="kun-agentti-voi">
  <p class="eyebrow"><l-t lang="fi">04 / Agentin toimintaympäristö</l-t><l-t lang="en">04 / The agent's environment</l-t></p>
  <h2><l-t lang="fi">Kun agentti voi vaikuttaa maailmaan</l-t><l-t lang="en">When the agent can affect the world</l-t></h2>
  <p class="lead"><l-t lang="fi">Työkalut tuovat mahdollisuuksia — ja uusia riskejä.</l-t><l-t lang="en">Tools bring opportunities — and new risks.</l-t></p>
@@ -403,7 +403,7 @@
 </section>
 
 <!-- 16 -->
-<section class="slide">
+<section class="slide" id="simuloitu-paatos-ei">
  <p class="eyebrow"><l-t lang="fi">04 / Agentin toimintaympäristö</l-t><l-t lang="en">04 / The agent's environment</l-t></p>
  <h2><l-t lang="fi">Simuloitu päätös ei ole todellinen ennuste</l-t><l-t lang="en">A simulated decision is not a real forecast</l-t></h2>
  <div class="cols c46 top-al" style="align-items:center">
@@ -425,7 +425,7 @@
 </section>
 
 <!-- 17 -->
-<section class="slide">
+<section class="slide" id="yhtalo-joka-kokoaa">
  <p class="eyebrow"><l-t lang="fi">Kokonaiskuva</l-t><l-t lang="en">The whole picture</l-t></p>
  <h2><l-t lang="fi">Yhtälö, joka kokoaa kaiken</l-t><l-t lang="en">The equation that gathers it all</l-t></h2>
  <div class="main">
@@ -439,7 +439,7 @@
 </section>
 
 <!-- 18 -->
-<section class="slide dark">
+<section class="slide dark" id="mita-muuttuu-kun">
  <p class="eyebrow"><l-t lang="fi">Pohdittavaa · opetus</l-t><l-t lang="en">To think about · teaching</l-t></p>
  <h2><l-t lang="fi">Mitä muuttuu, kun malli alkaa toimia?</l-t><l-t lang="en">What changes when the model starts to act?</l-t></h2>
  <div class="main">

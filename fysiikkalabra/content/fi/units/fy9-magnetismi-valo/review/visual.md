@@ -1,14 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: caf81c9de7adc65b
+CONTENT-HASH: 7d66b199c543f320
 
-Delta review of task s9 (points 12→15 p, weighting only). Only numbers changed: parts 4→5 p, criteria 1→2 p; no text, figure or layout change, so only the point labels ("5 p", "2 p") differ. Same one-digit width, no layout risk. The rest of the unit is unchanged and not re-judged.
+Delta review (Malusin laki poisto), scope: fi unit. Valo kaavat block now 4 rows (no stray separators; fenced block closes cleanly), the symbol paragraph after it: Malus-law sentence and I_0 clause removed, the list ends with a full stop and the next sentence (thin film) follows naturally; no number/unit or decimal-comma issues, no figure changed.
 
 ## Blocking
 - none
 
 ## Polish
 - none
-
-## Checked
-- Diff (delta.diff): only "points" lines differ, nothing else.
-- Existing fi Sovella captures (sovella-390-*) opened for layout; the point labels are single-digit and cannot change wrapping. No new capture made.

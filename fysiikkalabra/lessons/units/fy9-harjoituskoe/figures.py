@@ -15,7 +15,7 @@ import herolib as H
 
 figlib.set_language({}, ",")
 
-PLAN = [("Lue ja valitse", 15, GLASS), ("Osa I", 50, COLD_LIGHT), ("Osa II", 160, SAND_LIGHT), ("Osa III", 110, GOOD_LIGHT),
+PLAN = [("Lue ja valitse", 25, GLASS), ("Osa I", 60, COLD_LIGHT), ("Osa II", 140, SAND_LIGHT), ("Osa III", 110, GOOD_LIGHT),
         ("Tarkista", 25, GLASS)]
 
 
@@ -118,7 +118,7 @@ def plan():
     the wide blocks, the minutes under the bar and the hour marks over it."""
     total = sum(m for _, m, _ in PLAN)
     f = Fig("fy9hk-plan", 270, "Kaavio mittakaavassa: kuuden tunnin eli 360 minuutin aikasuunnitelma yhtenä palkkina. Lukeminen ja "
-            "valinta 15 min, Osa I 50 min, Osa II 160 min eli neljä tehtävää noin 40 min kukin, Osa III 110 min eli kaksi "
+            "valinta 25 min, Osa I 60 min, Osa II 140 min eli neljä tehtävää noin 35 min kukin, Osa III 110 min eli kaksi "
             "tehtävää noin 55 min kukin ja tarkistus 25 min. Palkin yläpuolella ovat tuntimerkit 0–6 h.", size=26)
     x0, x1, y, h = 20, 580, 70, 70
     X = lambda m: x0 + (x1 - x0) * m / total
@@ -142,7 +142,7 @@ def plan():
         elif i == 4: f.tex(X(total), y + h + 74, rf"\text{{Tarkista}}\ {m}\,\text{{min}}", "end", MUTED)
         else: f.tex(X(t + m / 2), y + h + 30, rf"{m}\,\text{{min}}", "middle", MUTED)
         t += m
-    f.line(X(7.5), y + h, X(7.5), y + h + 56, MUTED, 1.5)
+    f.line(X(12.5), y + h, X(12.5), y + h + 56, MUTED, 1.5)
     f.line(X(total - 12.5), y + h, X(total - 12.5), y + h + 56, MUTED, 1.5)
     return f.svg()
 
