@@ -1,22 +1,14 @@
 {
  "known": {
-  "walk:ruukkilabran-pedagogiikka:en:1280:inside-slide": {
-   "measure": 2,
-   "row": "87.7"
-  },
   "walk:ruukkilabran-pedagogiikka:en:390:text-size": {
    "measure": 7.4,
    "row": "87.2"
-  },
-  "walk:ruukkilabran-pedagogiikka:fi:1280:inside-slide": {
-   "measure": 1,
-   "row": "87.7"
   },
   "walk:ruukkilabran-pedagogiikka:fi:390:text-size": {
    "measure": 7.4,
    "row": "87.2"
   }
  },
- "slides": 12,
+ "slides": 11,
  "steps": 0
 }
