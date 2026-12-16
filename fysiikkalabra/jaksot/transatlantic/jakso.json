@@ -67,6 +67,16 @@
           ]
         },
         {
+          "type": "teksti",
+          "id": "big-question",
+          "title": "The big question of the course",
+          "text": [
+            "How can space science and technology help us solve real problems on Earth and beyond?",
+            "Every lesson, the project, the book and the magazine help you build your answer."
+          ],
+          "class": "jk-why"
+        },
+        {
           "type": "lista",
           "id": "details",
           "title": "Course facts",
