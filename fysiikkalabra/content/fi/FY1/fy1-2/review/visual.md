@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 19ac10836fb8b7b2
+CONTENT-HASH: 077526f52b093241
 
 ## Blocking
 - none
@@ -8,8 +8,9 @@ CONTENT-HASH: 19ac10836fb8b7b2
 - none
 
 ## Checked
-- Delta (inquiry.json, one feedback sentence in activity 7: "15. helmikuuta 2026 ... $142{,}6\,\text{AU}$" replaces "noin $142{,}5\,\text{AU}$"): the text is plain prose with LaTeX number+unit, same form as the neighbouring $143{,}05\,\text{AU}$ and $1\,\text{AU}$; the Finnish date and the thin-space unit are correct.
-- Opened fy1-2-open-ennusta-1280, fy1-2-open-tarkista-1280-1, -2, -3, -4 to see that the layout around the opened stages survived (KaTeX, cards, hint boxes, self-assessment row all intact, no clipping). The changed feedback only shows after the answer is chosen and is not in a capture; judged from source and the neighbouring rendering. No figures changed.
+- Delta (assets/sims/fy1/fy1-2/sim.js only: starfield with depth, Sun glow and grain, softer planet bands, Saturn ring shadow, Voyager pin, light pulse, panel styling). No text, lesson or figure changed.
+- Opened fy1-2-sim-390 (Sun view), sim-t100-390, sim-t25-1280 and sim-t50-1280. In these the labels (scale bar, "Aurinko, 401 px", the Gm ruler, the distance panel) read clearly on the new backdrop. The stars and haze stay dim and away from the strip. The light pulse and flare read as the pulse. The panel's d (km) scale and its dots are legible. The controls, readout and closed boxes are intact, with no clipping or overflow.
+- Not opened: the planet globes (Jupiter, Saturn, Uranus, Neptune) and the Voyager pin have no capture in this packet. I judged them from the diff only. The pin's gold ring still marks a body smaller than a pixel, and the finder ring is kept.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
