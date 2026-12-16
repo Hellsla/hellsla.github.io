@@ -1924,7 +1924,16 @@
             {
               "type": "teksti",
               "text": [
-                "Example with made-up readings: $1010.2\\,\\text{hPa}$ at the bottom and $1009.0\\,\\text{hPa}$ at $10\\,\\text{m}$ higher give $\\Delta p=1.2\\,\\text{hPa}=120\\,\\text{Pa}$. Solving for the density gives $\\rho=\\Delta p/(g\\Delta h)=120/(9.81\\cdot 10)\\,\\text{kg/m}^3\\approx 1.2\\,\\text{kg/m}^3$.",
+                "Example with made-up readings: $1010.2\\,\\text{hPa}$ at the bottom and $1009.0\\,\\text{hPa}$ at $10\\,\\text{m}$ higher give $\\Delta p=1.2\\,\\text{hPa}=120\\,\\text{Pa}$. Solving for the density gives"
+              ]
+            },
+            {
+              "type": "kappale",
+              "text": "$$\\begin{aligned}\\rho&=\\frac{\\Delta p}{g\\Delta h}\\\\&=\\frac{120\\,\\text{Pa}}{9.81\\,\\tfrac{\\text{m}}{\\text{s}^2}\\cdot 10\\,\\text{m}}\\\\&\\approx 1.2\\,\\tfrac{\\text{kg}}{\\text{m}^3}\\end{aligned}$$"
+            },
+            {
+              "type": "teksti",
+              "text": [
                 "The formula is for a small height, because the density of air falls with height, so it is only an approximation on a high hill. The smallest change you can trust is about the spread of repeated readings at one height. If readings at one height differ by $\\pm 0.1\\,\\text{hPa}$, a change smaller than about $0.2\\,\\text{hPa}$ is not a result."
               ]
             }
@@ -2196,7 +2205,7 @@
               "items": [
                 "Data: write down the source, the date you read it and how the data was processed. Do not take a number from a page without its source.",
                 "Gaps: clouds hide the ground. Count the days with no usable data. Some data products fill the gaps by estimating, so choose data that still shows its gaps.",
-                "Pixel size: a pixel of $250\\,\\text{m}$ covers $0.25\\,\\text{km}\\cdot 0.25\\,\\text{km}=0.0625\\,\\text{km}^2$, so a feature smaller than one pixel cannot be seen as a separate shape.",
+                "Pixel size: a pixel of $250\\,\\text{m}$ covers $(0.25\\,\\text{km})^2=0.0625\\,\\text{km}^2$, so a feature smaller than one pixel cannot be seen as a separate shape.",
                 "People: use no images in which a person can be recognised. Satellite images at this scale show none, but do not follow people.",
                 "Scale: you take one quantity and a short period. A good graph of one thing is better than a poor graph of many."
               ]
