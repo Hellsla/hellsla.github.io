@@ -1,20 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: aa560a893cb8af54
+CONTENT-HASH: 1eb737de74e10c91
 
 ## Blocking
 
 ## Polish
-- inquiry.json ennuste-2, third option's feedback — extrapolates from the measured point 78,5 g to "noin 63 g", while the correct option, koe-2 and the conclusion say about 61 g (best b with k locked at 0,80 g/ml is 61,5 g; the line is at 77,5 g at 20 ml). Not wrong (least-squares b = 62,3 g), but it reads a raw point, against the lesson's own rule — start from the line or say "noin 61–63 g".
-- lesson.md Lineaarinen malli — "Sen ulkopuolelta mittaukset eivät kerro mitään" sits next to "Suoraa voi jatkaa … Tulos on vain arvio"; "eivät kerro varmasti" would avoid seeming to forbid the extrapolation the lesson then uses.
-- inquiry.json ennuste-1, "origo ja ensimmäinen piste" feedback — 0,44 m against 0,12 m is about 3,6-fold; "noin nelinkertainen" is generous.
-- lesson.md pysahdy (interpolointi) — "kuormituksen x" has no quantity or unit.
+- inquiry.json ennuste-2, third option — the feedback ends at "≈ 63 g" (point minus 16 g) while the correct option and the model answer say about 61 g — add "eli suunnilleen tyhjän lasin massa (noin 61 g)" so the two numbers do not seem to disagree.
+- inquiry.json tarkistus-3 model — "Δx:n kymmenkertaistaminen pienentää suhteellisen epävarmuuden kymmenesosaan" holds only for a fixed reading error — add "kun lukemavirhe pysyy samana".
+- inquiry.json koe-1 / sim.js — with dataset 1 the box "Näytä laskettu paras suora" draws the unconstrained least-squares line (k = 0,48 m/s, b = 0,05 m), while the experiment locks b = 0 (best k = 0,49 m/s). A student may read the small difference as an error. One clause in `model` ("laskettu paras suora saa myös vakiotermin vapaasti") would fix it.
+- lesson.md pysähdy (interpolation) — "kuormituksen x" has no unit or physical meaning; a concrete quantity with a unit would be clearer.
 
 ## Checked
-- Every number in the text, options, feedback, solutions and exit ticket is the same as in the reviewed Finnish version (compared by script); figure geometry identical.
-- Recomputed in one script: cart RMS d = 0,758 / 0,379 / 0,122 / 0,436 m at k = 0,30 / 0,40 / 0,50 / 0,60 m/s (best 0,49 m/s); broken-line slopes 0,2; 0,8; 0,5; 0,3; 0,5 m/s; s/t 0,60; 0,40; 0,53 m/s.
-- Glass data: d = 61,3 g at b = 0, minimum 1,2 g at b = 61,5 g; coffee data (b = 80 °C) minimum 5,80 °C at k = −1,90 °C/min with residuals positive at both ends and negative in the middle.
-- Worked example k = 8,0 °C/min, b = 20 °C, t = 2,5 min (least squares 7,85; 20,5; 2,48), max residual 0,8 °C; condition of constant power and small losses kept.
-- Numeric answers 15 km/h, 20 vrk, 7,0 h and their mistake values (16,7; 0,067; 25; 16; 8,3; 5,5) right; extrapolation flagged as an estimate.
-- Simplified sentences keep the physics: "yleensä" in the fit sentence, outlier not removed automatically, "systemaattisesti eli aina samalla tavalla", origin line justified by the start at s = 0, t = 0.
-- sim.js shared with the Finnish page: RMS d and least-squares line correct; initial values within slider ranges; simState gives d; model box states assumptions.
-- Exactly one correct option per choice; each distractor's feedback names its actual error.
+- Recomputed in one script: polyline slopes 0,2/0,8/0,5/0,3/0,5 m/s; d(b = 0) = 0,758/0,379/0,122/0,436 m for k = 0,3/0,4/0,5/0,6, and the slider minimum k = 0,49 m/s, d = 0,119 m. The options' "nelinkertainen/kolminkertainen" hold.
+- Dataset 2: d(k = 0,8; b = 0) = 61,3 g; best b = 61,5 g, d = 1,23 g; 3 points above and 3 below. Dataset 3 with b = 80 locked: best k = −1,9 °C/min, d = 5,80 °C; residuals +10/−0,9/−5,7/−6,2/−3,7/+0,9/+7,0, so the ends-above, middle-below pattern is real. The correct option is the only right one.
+- Worked example: k = 8,0 °C/min, b = 20 °C, t = 2,5 min (least squares gives 7,85, 20,5 and 2,48); deviations ≤ 0,8 °C, 3 above and 3 below; the condition that heat losses are small is stated.
+- Cyclist 15 km/h (mistakes 16,7 and 0,067); plant 20 d (25, 16); hike 7,0 h (8,3, 5,5); exit ticket 1,5 m/s and 2,0 m; pysähdy 2,0 m/s. All correct.
+- Figures (scatter, slope, kettle, cyclist): pixel coordinates match the stated data and lines to scale.
+- sim.js: the deviations, RMS d and least-squares k, b are correct; the adapter sets aineisto, then k and b (the koe-2 capture shows k = 0,80, b = 0, d = 61,35 g); `simState.d` is present; every initial value is inside its slider range.
+- Line through the origin for the cart is justified (pushed off from s = 0 at t = 0); extrapolation assumptions are stated in siirto and tarkistus-2.
+- Outlier handling, "yleensä" in the fitting sentence, and slope read from the fitted line all follow the guardrails.
+- Distractor feedback in kertaus, virhe, tarkistus-1 and check-c2 is physically correct.
+- Scope: graphs and the linear model only, inside FY1.
