@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="fi" data-fi-title="Kiviruukin lukio: tiede, teknologia ja yrittäjyys 9. luokkalaisille" data-en-title="Kiviruukki upper secondary school: science, technology and entrepreneurship for 9th graders" data-fi-description="Esitys 9. luokkalaisille: mitä voisit kokeilla Kiviruukin lukion tiede-, teknologia- ja yrittäjyysopinnoissa." data-en-description="Presentation for 9th graders: what you could try in the science, technology and entrepreneurship studies of Kiviruukki upper secondary school."><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#012169"><meta name="robots" content="noindex">
+<meta name="description" content="Esitys 9. luokkalaisille: mitä voisit kokeilla Kiviruukin lukion tiede-, teknologia- ja yrittäjyysopinnoissa.">
+<title>Ruukkilabra | Kiviruukin lukio: tiede, teknologia ja yrittäjyys 9. luokkalaisille</title>
+<link rel="icon" href="../brand/ruukkilabra-32.png">
+<link rel="stylesheet" href="kalvot.css">
+<style>
+/* Kiviruukin lukion ilme: Yönsininen, Marjapuuro, Lato ja Work Sans (fontit sivuston vendor-kansiosta). */
+@font-face{font-family:"Lato";font-weight:900;font-display:swap;src:url(../vendor/fonts/lato-latin-900-normal.woff2) format("woff2")}
+@font-face{font-family:"Work Sans";font-weight:100 900;font-display:swap;src:url(../vendor/fonts/work-sans-latin-wght-normal.woff2) format("woff2")}
+:root{--navy:#012169;--pink:#fca5c7;--lilac:#7566fd;--blue:#0a4fd6;--magenta:#d6297b;
+ --bg:#eceef7;--surface:#fff;--soft:#f1f3fb;--warm:#fff0f6;--ink:#012169;--ink2:#3c4a80;--line:#d3d8ee;--accent:#012169;--on-accent:#fff;--call:#012169;--on-call:#fff;--hot:#d6297b;--hot-soft:#ffe3ee;--sh:rgba(1,33,105,.28);
+ --serif:"Lato","Plus Jakarta Sans",system-ui,sans-serif;--sans:"Work Sans","Plus Jakarta Sans",system-ui,sans-serif;
+ --bar:linear-gradient(90deg,#012169 0 64%,#0a4fd6 64% 78%,#7566fd 78% 90%,#fca5c7 90%);color-scheme:light}
+.slide h1,.slide h2{font-weight:900;letter-spacing:-.01em}
+.slide h2{display:inline-block;align-self:flex-start;padding-bottom:.18em;border-bottom:.09em solid var(--pink)}
+.slide ul>li::before{background:var(--pink)}
+.q{font-style:normal;font-weight:900}
+.slide.dark{background:var(--navy);color:#fff;border-color:var(--navy)}
+.slide.dark::before{display:none}
+.slide.dark .eyebrow{color:var(--pink)}
+.logo{width:9.5em;height:auto;display:block}
+.rays{position:absolute;right:3%;bottom:0;width:44%;height:auto;pointer-events:none}
+.slide .eyebrow{color:var(--blue);text-transform:none;letter-spacing:0;font-size:.74em;font-weight:700;margin:0 0 .3em!important}
+.slide.dark .eyebrow{color:var(--pink);font-size:.9em}
+.slide.soft{background:var(--warm)}
+.slide h2{margin-bottom:.45em}
+.items{gap:1em}.items h3{font:900 1.12em/1.2 var(--serif);margin:0 0 .25em}.items p{margin:0;font-size:.92em;line-height:1.38}
+.note{margin:auto 0 0!important;padding-top:.8em}
+.callout-note{font-size:.85em;margin-top:auto!important}
+@media (min-width:760px){.cols.c64r{grid-template-columns:minmax(0,6fr) minmax(0,3fr)}.cols.c64r .fig{order:2}}
+.slide:not(.dark) .fig img{max-height:100%}
+.maphead{display:flex;justify-content:space-between;align-items:flex-end;gap:1em;flex-wrap:wrap;margin-bottom:.5em}
+.maphead h2{margin:0}.lead2{margin:0;font-size:.8em;font-weight:700;color:var(--magenta)}
+.map{display:grid;grid-template-columns:minmax(0,1fr);gap:.5em;font-size:.6em;line-height:1.25}
+.mh{display:none;font:900 1.35em/1.1 var(--serif)}
+.mr{display:contents}
+.ml{display:flex;align-items:center;gap:.6em;font:900 1.25em/1.1 var(--serif);background:var(--navy);color:#fff;padding:.5em .8em;border-radius:.4em;margin-top:.7em}
+.ml img{width:2.2em;height:2.2em;object-fit:contain;background:#fff;border-radius:50%;padding:.25em;margin-left:auto}
+.mc{min-width:0;padding-top:.2em}
+.mc ul{margin:0}.mc li{padding-left:0;margin:.18em 0;display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:.4em}
+.mc li::before{display:none}
+.cd{font-weight:800;color:var(--navy)}.nm{font-weight:700}
+.yr{font:800 1em/1.2 var(--sans);margin:.3em 0 .1em;color:var(--blue)}
+.alt{margin:.3em 0 0;font-size:.95em}.dip{margin:.9em 0 0;font-size:1em}
+.dip b{font-weight:800}
+.gi{display:inline-block;vertical-align:-.2em;width:1.25em;height:1.25em;margin-left:.3em;color:var(--magenta)}
+.gi svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.6}
+.legend{display:flex;flex-wrap:wrap;align-items:center;gap:.4em .9em;margin:auto 0 0!important;padding-top:.5em}
+.legend img{width:3.4em;height:3.4em;object-fit:contain;margin-right:.3em}
+.legend .gi{margin:0}
+.mc.e{display:none}
+@media (min-width:760px){
+ .map{grid-template-columns:7.6em minmax(0,1.5fr) minmax(0,1.5fr) minmax(0,.8fr);gap:0 1.2em}
+ .mh{display:block;grid-column:auto}.mh:first-child{grid-column:1}
+ .yr{display:none}
+ .ml{flex-direction:column;align-items:flex-start;justify-content:center;border-radius:0 1.6em 1.6em 0;margin:0;padding:.5em .6em;min-height:5em}
+ .ml img{margin:.3em 0 0;width:2.4em;height:2.4em}
+ .mc.e{display:block}
+ .mc{border-top:.28em solid var(--pink);margin-top:.3em;padding-top:.4em;position:relative}
+ .mc::before{content:"";position:absolute;left:0;top:-.62em;width:.7em;height:.7em;border-radius:50%;background:#fff;border:.18em solid var(--navy)}
+ .mr{display:contents}
+ .mr .ml{margin-top:.3em;align-self:stretch}
+ .mr.r2 .mc,.mr.r3 .mc{margin-top:.3em}
+ .mc.e::before{display:none}.mc.e{border-top-style:dotted;opacity:.5}
+ .mr .mc:nth-child(n){margin-bottom:.9em}
+}
+@media (max-width:759px){.legend img{width:2.6em;height:2.6em}.rays{width:70%;opacity:.5}.slide.dark .main{max-width:none!important}.fig img{max-width:12em}}
+.grp .gh{display:flex;align-items:center;gap:.9em;margin-bottom:.4em}
+.grp .gh img{width:4.2em;height:4.2em;object-fit:contain;flex:none}
+.grp .gc{display:block;font:900 2.2em/1 var(--serif)}.grp .gn{display:block;font:800 1.05em/1.2 var(--sans);margin-top:.2em}
+.grp p{margin:0;font-size:.95em;max-width:24em}
+</style>
+<script>document.documentElement.className+=' js'</script>
+</head><body>
+<div class="wrap" id="wrap">
+<p class="top"><a href="index.html"><l-t lang="fi">‹ Esitykset</l-t><l-t lang="en">‹ Presentations</l-t></a></p>
+<div class="stagebox"><div class="stage" id="stage">
+
+<section class="slide dark">
+ <img class="logo" src="kiviruukki/logo.svg" width="1456" height="959" alt="Kiviruukin lukio" data-fi-alt="Kiviruukin lukio" data-en-alt="Kiviruukki upper secondary school">
+ <div class="main" style="max-width:62%">
+  <p class="eyebrow"><l-t lang="fi">Tiede, teknologia ja yrittäjyys</l-t><l-t lang="en">Science, technology and entrepreneurship</l-t></p>
+  <h1><l-t lang="fi">Mitä sinä haluaisit kokeilla lukiossa?</l-t><l-t lang="en">What would you like to try in upper secondary school?</l-t></h1>
+  <p class="lead" style="margin-top:.6em"><l-t lang="fi">Kivenlahti, Espoo</l-t><l-t lang="en">Kivenlahti, Espoo</l-t></p>
+ </div>
+ <img class="rays" src="kiviruukki/sateet.svg" width="1203" height="857" alt="">
+</section>
+
+<section class="slide">
+ <div class="maphead"><h2><l-t lang="fi">Tiede, teknologia ja yrittäjyys</l-t><l-t lang="en">Science, technology and entrepreneurship</l-t></h2><p class="lead2"><l-t lang="fi">Voit yhdistellä opintoja kaikilta kolmelta polulta.</l-t><l-t lang="en">You can combine studies from all three paths.</l-t></p></div>
+ <div class="map">
+  <div class="mh"></div><div class="mh"><l-t lang="fi">1. vuosi</l-t><l-t lang="en">1st year</l-t></div><div class="mh"><l-t lang="fi">2. vuosi</l-t><l-t lang="en">2nd year</l-t></div><div class="mh"><l-t lang="fi">Abivuosi</l-t><l-t lang="en">Final year</l-t></div>
+  <div class="mr r1"><div class="ml"><span><l-t lang="fi">Tiede</l-t><l-t lang="en">Science</l-t></span><img src="kiviruukki/ikoni-mikroskooppi.webp" alt="" width="1254" height="1254"></div><div class="mc"><h4 class="yr"><l-t lang="fi">1. vuosi</l-t><l-t lang="en">1st year</l-t></h4><ul><li><span class="cd">STEAM04:</span><span class="nm"><l-t lang="fi">Kilparobotiikka</l-t><l-t lang="en">Competitive robotics</l-t></span></li><li><span class="cd">OP14:</span><span class="nm"><l-t lang="fi">LUMA-tutor</l-t><l-t lang="en">LUMA tutor</l-t></span></li><li><span class="cd">BI09:</span><span class="nm"><l-t lang="fi">Planetaarinen puutarha</l-t><l-t lang="en">Planetary garden</l-t></span></li><li><span class="cd">FY15:</span><span class="nm">Transatlantic Space Camp<span class="gi" role="img" aria-label="Kansainvälinen opintojakso" data-fi-aria-label="Kansainvälinen opintojakso" data-en-aria-label="International study unit"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.2" ry="10"/><path d="M2 12h20M4 6.5h16M4 17.5h16"/></svg></span></span></li></ul></div><div class="mc"><h4 class="yr"><l-t lang="fi">2. vuosi</l-t><l-t lang="en">2nd year</l-t></h4><ul><li><span class="cd">BI08:</span><span class="nm"><l-t lang="fi">Biologian laboroinnit</l-t><l-t lang="en">Biology laboratory work</l-t></span></li><li><span class="cd">KE08:</span><span class="nm"><l-t lang="fi">Kemian laboratoriotyöt</l-t><l-t lang="en">Chemistry laboratory work</l-t></span></li><li><span class="cd">FY14:</span><span class="nm">ITER Road to Fusion<span class="gi" role="img" aria-label="Kansainvälinen opintojakso" data-fi-aria-label="Kansainvälinen opintojakso" data-en-aria-label="International study unit"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.2" ry="10"/><path d="M2 12h20M4 6.5h16M4 17.5h16"/></svg></span></span></li></ul><p class="alt"><l-t lang="fi">Vaihtoehtona vuorovuosin FY11: CERN</l-t><l-t lang="en">Alternating years, FY11: CERN as the alternative</l-t><span class="gi" role="img" aria-label="Kansainvälinen opintojakso" data-fi-aria-label="Kansainvälinen opintojakso" data-en-aria-label="International study unit"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.2" ry="10"/><path d="M2 12h20M4 6.5h16M4 17.5h16"/></svg></span></p></div><div class="mc"><h4 class="yr"><l-t lang="fi">Abivuosi</l-t><l-t lang="en">Final year</l-t></h4><ul><li><span class="cd">FY10:</span><span class="nm"><l-t lang="fi">Kokeellinen fysiikka</l-t><l-t lang="en">Experimental physics</l-t></span></li></ul></div></div>
+  <div class="mr r2"><div class="ml"><span><l-t lang="fi">Teknologia</l-t><l-t lang="en">Technology</l-t></span><img src="kiviruukki/ikoni-drone.webp" alt="" width="1254" height="1254"></div><div class="mc"><h4 class="yr"><l-t lang="fi">1. vuosi</l-t><l-t lang="en">1st year</l-t></h4><ul><li><span class="cd">STEAM01:</span><span class="nm"><l-t lang="fi">Ahjo 1 – Teknologian perusteet</l-t><l-t lang="en">Ahjo 1 – Fundamentals of technology</l-t></span></li><li><span class="cd">STEAM03:</span><span class="nm"><l-t lang="fi">Dronelab</l-t><l-t lang="en">Dronelab</l-t></span></li><li><span class="cd">TO03:</span><span class="nm"><l-t lang="fi">Tulevaisuuden kuluttaja</l-t><l-t lang="en">The consumer of the future</l-t></span></li><li><span class="cd">STEAM07:</span><span class="nm"><l-t lang="fi">Äänentoisto ja salitekniikka</l-t><l-t lang="en">Sound reproduction and hall technology</l-t></span></li></ul></div><div class="mc"><h4 class="yr"><l-t lang="fi">2. vuosi</l-t><l-t lang="en">2nd year</l-t></h4><ul><li><span class="cd">STEAM05:</span><span class="nm"><l-t lang="fi">Pelinteko</l-t><l-t lang="en">Game making</l-t></span></li></ul><p class="dip"><b>TTLD7 <l-t lang="fi">(vapaaehtoinen)</l-t><l-t lang="en">(optional)</l-t></b><br><l-t lang="fi">Tiede ja teknologia -lukiodiplomi</l-t><l-t lang="en">Science and technology diploma</l-t></p></div><div class="mc e"></div></div>
+  <div class="mr r3"><div class="ml"><span><l-t lang="fi">Yrittäjyys</l-t><l-t lang="en">Entrepreneurship</l-t></span><img src="kiviruukki/ikoni-kaavio.webp" alt="" width="1254" height="1254"></div><div class="mc"><h4 class="yr"><l-t lang="fi">1. vuosi</l-t><l-t lang="en">1st year</l-t></h4><ul><li><span class="cd">YH05:</span><span class="nm"><l-t lang="fi">Innovaatioleiri</l-t><l-t lang="en">Innovation Camp</l-t></span></li><li><span class="cd">TAT01:</span><span class="nm"><l-t lang="fi">Oman talouden hallinta</l-t><l-t lang="en">Managing your own finances</l-t></span></li><li><span class="cd">KU12:</span><span class="nm"><l-t lang="fi">Media ja markkinointi</l-t><l-t lang="en">Media and marketing</l-t></span></li><li><span class="cd">FY16:</span><span class="nm"><l-t lang="fi">Lasten tiedefestivaalit</l-t><l-t lang="en">Children's science festivals</l-t></span></li></ul></div><div class="mc"><h4 class="yr"><l-t lang="fi">2. vuosi</l-t><l-t lang="en">2nd year</l-t></h4><ul><li><span class="cd">TAT02:</span><span class="nm"><l-t lang="fi">Sijoittaminen</l-t><l-t lang="en">Investing</l-t></span></li><li><span class="cd">ENA20:</span><span class="nm">Business English</span></li></ul><p class="dip"><b>YRLD8 <l-t lang="fi">(vapaaehtoinen)</l-t><l-t lang="en">(optional)</l-t></b><br><l-t lang="fi">Yrittäjyyden lukiodiplomi</l-t><l-t lang="en">Entrepreneurship diploma</l-t></p></div><div class="mc"><h4 class="yr"><l-t lang="fi">Abivuosi</l-t><l-t lang="en">Final year</l-t></h4><ul><li><span class="cd">KU10:</span><span class="nm"><l-t lang="fi">Vuosikertomus</l-t><l-t lang="en">Annual report</l-t></span></li></ul></div></div>
+ </div>
+ <p class="legend tiny muted"><img src="kiviruukki/ahjo-logo.webp" width="1254" height="1254" alt="Ahjo, Kiviruukin makerspace" data-fi-alt="Ahjo, Kiviruukin makerspace" data-en-alt="Ahjo, the makerspace of Kiviruukki"><span class="gi" role="img" aria-label="Kansainvälinen opintojakso" data-fi-aria-label="Kansainvälinen opintojakso" data-en-aria-label="International study unit"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.2" ry="10"/><path d="M2 12h20M4 6.5h16M4 17.5h16"/></svg></span><span><l-t lang="fi">Kansainvälinen opintojakso</l-t><l-t lang="en">International study unit</l-t></span><span class="sep"></span><span><l-t lang="fi">Tarjonta ja koodit ovat alustavia. Kilparobotiikka voi toteutua kerhona. Äänentoistoa ja salitekniikkaa harkitaan lukuvuodelle 2028–2029.</l-t><l-t lang="en">The offering and the codes are preliminary. Competitive robotics may take place as a club. Sound reproduction and hall technology is being considered for the school year 2028–2029.</l-t></span></p>
+</section>
+
+<section class="slide">
+ <p class="eyebrow"><l-t lang="fi">1. vuosi, uusia kurssi-ideoita</l-t><l-t lang="en">1st year, new course ideas</l-t></p>
+ <h2><l-t lang="fi">Mitä rakentaisit Ahjossa?</l-t><l-t lang="en">What would you build in Ahjo?</l-t></h2>
+ <div class="cols c37">
+  <figure class="fig"><img src="kiviruukki/ahjo-logo.webp" width="1254" height="1254" alt="Ahjo, Kiviruukin makerspace: alasin, jonka takaa nousevat säteet." data-fi-alt="Ahjo, Kiviruukin makerspace: alasin, jonka takaa nousevat säteet." data-en-alt="Ahjo, the makerspace of Kiviruukki: an anvil with rays rising behind it."></figure>
+  <div class="stack items"><div><h3>STEAM01: <l-t lang="fi">Ahjo 1 – Teknologian perusteet</l-t><l-t lang="en">Ahjo 1 – Fundamentals of technology</l-t></h3><p><l-t lang="fi">Ahjo on lukion oma työpaja. Siellä voisit suunnitella robotille osan ja tulostaa sen 3D-tulostimella.</l-t><l-t lang="en">Ahjo is the school's own workshop. There you could design a part for a robot and print it with a 3D printer.</l-t></p></div><div><h3>STEAM04: <l-t lang="fi">Kilparobotiikka</l-t><l-t lang="en">Competitive robotics</l-t></h3><p><l-t lang="fi">Miten saisit robotin pysymään radalla? Rakentaisit ja ohjelmoisit sen yhdessä tiimisi kanssa.</l-t><l-t lang="en">How would you make a robot stay on the track? You would build and program it together with your team.</l-t></p></div><div><h3>STEAM03: <l-t lang="fi">Dronelab</l-t><l-t lang="en">Dronelab</l-t></h3><p><l-t lang="fi">Miltä Kivenlahti näyttää ilmasta? Voisit kuvata alueen droonilla ja tehdä kuvista kartan.</l-t><l-t lang="en">What does Kivenlahti look like from the air? You could film the area with a drone and make a map from the images.</l-t></p></div></div>
+ </div>
+ <p class="note tiny muted"><l-t lang="fi">Koodit ovat ehdotuksia. Kilparobotiikka voi toteutua myös kerhona.</l-t><l-t lang="en">The codes are proposals. Competitive robotics may also take place as a club.</l-t></p>
+</section>
+
+<section class="slide">
+ <p class="eyebrow"><l-t lang="fi">1. vuosi, uusia kurssi-ideoita</l-t><l-t lang="en">1st year, new course ideas</l-t></p>
+ <h2><l-t lang="fi">Mitä haluaisit tutkia?</l-t><l-t lang="en">What would you like to investigate?</l-t></h2>
+ <div class="cols c37">
+  <figure class="fig"><img src="kiviruukki/kipinat.webp" width="1400" height="788" alt=""></figure>
+  <div class="stack items"><div><h3>BI09: <l-t lang="fi">Planetaarinen puutarha</l-t><l-t lang="en">Planetary garden</l-t></h3><p>Miten saisit yrtit kasvamaan koululla mahdollisimman vähällä vedällä?</p></div><div><h3>TO03: <l-t lang="fi">Tulevaisuuden kuluttaja</l-t><l-t lang="en">The consumer of the future</l-t></h3><p><l-t lang="fi">Mistä materiaalista tekisit pakkauksen, jota voisi käyttää uudelleen?</l-t><l-t lang="en">What material would you make a package from that could be used again?</l-t></p></div><div><h3>FY15: Transatlantic Space Camp</h3><p><l-t lang="fi">Miten satelliitti auttaa tutkimaan maapalloa? Voisit etsiä vastausta kansainvälisessä ryhmässä.</l-t><l-t lang="en">How does a satellite help to study the Earth? You could look for the answer in an international group.</l-t></p></div></div>
+ </div>
+ <p class="note tiny muted"><l-t lang="fi">Näiden opintojen toteutus ja koodit ovat vielä avoinna.</l-t><l-t lang="en">How these studies are carried out, and their codes, are still open.</l-t></p>
+</section>
+
+<section class="slide">
+ <p class="eyebrow"><l-t lang="fi">1. vuosi, yrittäjyys ja viestintä</l-t><l-t lang="en">1st year, entrepreneurship and communication</l-t></p>
+ <h2><l-t lang="fi">Miten saisit muut mukaan ideaasi?</l-t><l-t lang="en">How would you get others on board with your idea?</l-t></h2>
+ <div class="cols c37">
+  <figure class="fig"><img src="kiviruukki/ikoni-kaavio.webp" width="1254" height="1254" alt=""></figure>
+  <div class="stack items"><div><h3>YH05: <l-t lang="fi">Innovaatioleiri</l-t><l-t lang="en">Innovation Camp</l-t></h3><p><l-t lang="fi">Kehitä tiimisi kanssa idea ja esittele se muille. Mitä muuttaisitte palautteen perusteella?</l-t><l-t lang="en">Develop an idea with your team and present it to others. What would you change based on the feedback?</l-t></p></div><div><h3>KU12: <l-t lang="fi">Media ja markkinointi</l-t><l-t lang="en">Media and marketing</l-t></h3><p><l-t lang="fi">Viestintätiimissä kerrot koulun tapahtumista. Millaisen videon tekisit koulun juhlista?</l-t><l-t lang="en">In the communications team you report on school events. What kind of video would you make of the school party?</l-t></p></div><div><h3>TAT01: <l-t lang="fi">Oman talouden hallinta</l-t><l-t lang="en">Managing your own finances</l-t></h3><p><l-t lang="fi">Paljonko kesätöistä pitäisi säästää, jos haluaisit ostaa oman tietokoneen?</l-t><l-t lang="en">How much of your summer job earnings would you need to save if you wanted to buy your own computer?</l-t></p></div></div>
+ </div>
+ 
+</section>
+
+<section class="slide soft">
+ <p class="eyebrow"><l-t lang="fi">1. vuosi, uusia ideoita</l-t><l-t lang="en">1st year, new ideas</l-t></p>
+ <h2><l-t lang="fi">Millaiset tiedefestarit järjestäisit?</l-t><l-t lang="en">What kind of science festival would you organise?</l-t></h2>
+ <div class="cols c37">
+  <figure class="fig"><img src="kiviruukki/ikoni-robotti.webp" width="1254" height="1254" alt=""></figure>
+  <div class="stack items"><div><h3>FY16: <l-t lang="fi">Lasten tiedefestivaalit</l-t><l-t lang="en">Children's science festivals</l-t></h3><p><l-t lang="fi">Minkä kokeen näyttäisit alakoululaisille? Voisit suunnitella oman tiedepisteen kavereidesi kanssa.</l-t><l-t lang="en">Which experiment would you show to primary school pupils? You could plan your own science stand with your friends.</l-t></p></div><div><h3>OP14: <l-t lang="fi">LUMA-tutor</l-t><l-t lang="en">LUMA tutor</l-t></h3><p><l-t lang="fi">Voisit opastaa nuorempia oppilaita ja näyttää, miten robotin saa liikkumaan.</l-t><l-t lang="en">You could guide younger pupils and show how to make a robot move.</l-t></p></div><div><h3>STEAM07: <l-t lang="fi">Äänentoisto ja salitekniikka</l-t><l-t lang="en">Sound reproduction and hall technology</l-t></h3><p><l-t lang="fi">Miten saisit äänen kuulumaan myös takariviin? Hifikurssia suunnitellaan lukuvuodelle 2028–2029.</l-t><l-t lang="en">How would you get the sound to be heard in the back row too? A hi-fi course is being planned for the school year 2028–2029.</l-t></p></div></div>
+ </div>
+ <p class="note tiny muted"><l-t lang="fi">Koodit ovat ehdotuksia. Osa toiminnasta voi toteutua kerhoissa.</l-t><l-t lang="en">The codes are proposals. Some of the activity may take place in clubs.</l-t></p>
+</section>
+
+<section class="slide">
+ <p class="eyebrow"><l-t lang="fi">2. vuosi, tiede</l-t><l-t lang="en">2nd year, science</l-t></p>
+ <h2><l-t lang="fi">Miten Aurinko tuottaa energiaa?</l-t><l-t lang="en">How does the Sun produce energy?</l-t></h2>
+ <div class="cols c37">
+  <figure class="fig"><img src="kiviruukki/ikoni-mikroskooppi.webp" width="1254" height="1254" alt=""></figure>
+  <div class="stack items"><div><h3>FY14: ITER Road to Fusion</h3><p><l-t lang="fi">Auringon energia syntyy fuusiossa. Miten samaa ilmiötä voisi hyödyntää sähköntuotannossa?</l-t><l-t lang="en">The Sun's energy comes from fusion. How could the same phenomenon be used to produce electricity?</l-t></p></div><div><h3>BI08: <l-t lang="fi">Biologian laboroinnit</l-t><l-t lang="en">Biology laboratory work</l-t></h3><p><l-t lang="fi">Miltä kasvin solut näyttävät mikroskoopissa? Voit tehdä oman näytteen ja tutkia sitä.</l-t><l-t lang="en">What do plant cells look like under a microscope? You can make your own sample and study it.</l-t></p></div><div><h3>KE08: <l-t lang="fi">Kemian laboratoriotyöt</l-t><l-t lang="en">Chemistry laboratory work</l-t></h3><p><l-t lang="fi">Miten tunnistaisit kaksi väritöntä liuosta? Suunnittele koe ja testaa päätelmäsi.</l-t><l-t lang="en">How would you identify two colourless solutions? Design an experiment and test your conclusion.</l-t></p></div></div>
+ </div>
+ <p class="note tiny muted"><l-t lang="fi">FY14: ITER ja FY11: CERN vuorottelevat eri lukuvuosina.</l-t><l-t lang="en">FY14: ITER and FY11: CERN alternate in different school years.</l-t></p>
+</section>
+
+<section class="slide">
+ <p class="eyebrow"><l-t lang="fi">2. vuosi, teknologia ja yrittäjyys</l-t><l-t lang="en">2nd year, technology and entrepreneurship</l-t></p>
+ <h2><l-t lang="fi">Millaisen pelin sinä tekisit?</l-t><l-t lang="en">What kind of game would you make?</l-t></h2>
+ <div class="cols c37">
+  <figure class="fig"><img src="kiviruukki/ikoni-koodi.webp" width="1254" height="1254" alt=""></figure>
+  <div class="stack items"><div><h3>STEAM05: <l-t lang="fi">Pelinteko</l-t><l-t lang="en">Game making</l-t></h3><p><l-t lang="fi">Suunnittele pelin säännöt ja ohjelmoi ensimmäinen versio. Mikä saisi kaverisi pelaamaan uudelleen?</l-t><l-t lang="en">Design the rules of the game and program the first version. What would make your friend play again?</l-t></p></div><div><h3>TAT02: <l-t lang="fi">Sijoittaminen</l-t><l-t lang="en">Investing</l-t></h3><p><l-t lang="fi">Mitä pelin tekeminen maksaisi? Laske, kuinka monta peliä pitäisi myydä, jotta saisit kulut katettua.</l-t><l-t lang="en">What would making the game cost? Calculate how many games you would have to sell to cover the costs.</l-t></p></div><div><h3>ENA20: Business English*</h3><p><l-t lang="fi">Miten esittelisit pelisi englanniksi vaikkapa kansainvälisillä pelimessuilla?</l-t><l-t lang="en">How would you present your game in English, for example at an international games fair?</l-t></p></div></div>
+ </div>
+ <p class="note tiny muted"><l-t lang="fi">* Business English on uusi kurssi-idea. Myös koodi on ehdotus.</l-t><l-t lang="en">* Business English is a new course idea. The code is also a proposal.</l-t></p>
+</section>
+
+<section class="slide">
+ <p class="eyebrow"><l-t lang="fi">2. vuosi, vapaaehtoiset lukiodiplomit</l-t><l-t lang="en">2nd year, optional upper secondary diplomas</l-t></p>
+ <h2><l-t lang="fi">Voisiko pelistäsi tehdä lukiodiplomin?</l-t><l-t lang="en">Could you make a diploma out of your game?</l-t></h2>
+ <div class="cols c64">
+  <div class="stack items">
+   <div><h3><l-t lang="fi">Tiede ja teknologia -lukiodiplomi</l-t><l-t lang="en">Science and technology diploma</l-t></h3><p><l-t lang="fi">Ohjelmoi kaksi versiota pelistä. Anna kavereiden testata niitä ja tutki, miten vaikeustaso vaikuttaa heidän valintoihinsa.</l-t><l-t lang="en">Program two versions of the game. Let your friends test them and study how the difficulty level affects their choices.</l-t></p></div>
+   <div><h3><l-t lang="fi">Yrittäjyyden lukiodiplomi</l-t><l-t lang="en">Entrepreneurship diploma</l-t></h3><p><l-t lang="fi">Kokeile pelin myyntiä. Miten asiakkaiden palaute vaikuttaisi pelin hintaan tai seuraavaan versioon?</l-t><l-t lang="en">Try selling the game. How would customers' feedback affect the price of the game or the next version?</l-t></p></div>
+  </div>
+  <figure class="fig"><img src="kiviruukki/kaksi-polkua.webp" width="1400" height="788" alt=""></figure>
+ </div>
+ <p class="note callout-note"><b><l-t lang="fi">Suunnitelmana on 6 opintopistettä pohjaopintoja ja 2 opintopisteen diplomityö.</l-t><l-t lang="en">The plan is 6 credits of basic studies and a diploma project of 2 credits.</l-t></b></p>
+</section>
+
+<section class="slide">
+ <p class="eyebrow"><l-t lang="fi">Abivuosi</l-t><l-t lang="en">Final year</l-t></p>
+ <h2><l-t lang="fi">Mitä haluaisit muistaa lukioajasta?</l-t><l-t lang="en">What would you like to remember from your time in upper secondary school?</l-t></h2>
+ <div class="cols c64r">
+  <figure class="fig"><img src="kiviruukki/ahjo-logo.webp" width="1254" height="1254" alt="Ahjo, Kiviruukin makerspace: alasin, jonka takaa nousevat säteet." data-fi-alt="Ahjo, Kiviruukin makerspace: alasin, jonka takaa nousevat säteet." data-en-alt="Ahjo, the makerspace of Kiviruukki: an anvil with rays rising behind it."></figure>
+  <div class="stack items"><div><h3>FY10: <l-t lang="fi">Kokeellinen fysiikka</l-t><l-t lang="en">Experimental physics</l-t></h3><p><l-t lang="fi">Miksi ääni kaikuu eri tavoin eri tiloissa? Voisit vertailla mittaustuloksia Ahjossa ja koulun juhlasalissa.</l-t><l-t lang="en">Why does sound echo differently in different spaces? You could compare measurement results in Ahjo and in the school's assembly hall.</l-t></p></div><div><h3>KU10: <l-t lang="fi">Vuosikertomus</l-t><l-t lang="en">Annual report</l-t></h3><p><l-t lang="fi">Valitse lukuvuoden parhaat kuvat ja haastattele kavereitasi. Minkä yhteisen hetken nostaisit kanteen?</l-t><l-t lang="en">Choose the best pictures of the school year and interview your friends. Which shared moment would you put on the cover?</l-t></p></div></div>
+ </div>
+ 
+</section>
+
+<section class="slide">
+ <h2><l-t lang="fi">Mistä tunnistat painotusryhmän?</l-t><l-t lang="en">How do you recognise an emphasis group?</l-t></h2>
+ <div class="main" style="justify-content:flex-start;gap:.9em">
+  <p><l-t lang="fi">Myös valtakunnallisissa pakollisissa ja valinnaisissa opinnoissa voit valita ryhmiä, joissa tiede, teknologia ja yrittäjyys näkyvät erityisesti.</l-t><l-t lang="en">In the national compulsory and optional studies too, you can choose groups where science, technology and entrepreneurship are especially present.</l-t></p>
+  <p class="lead"><b><l-t lang="fi">Tunnistat painotusryhmän ryhmäkoodin lopussa olevasta tähdestä (*).</l-t><l-t lang="en">You recognise an emphasis group by the star (*) at the end of the group code.</l-t></b></p>
+  <div class="cols" style="flex:none;align-items:start;gap:1.2em">
+   <div class="grp"><div class="gh"><img src="kiviruukki/ikoni-kaavio.webp" width="1254" height="1254" alt=""><div><b class="gc">MAB6*</b><b class="gn"><l-t lang="fi">Lyhyt matematiikka</l-t><l-t lang="en">Short mathematics</l-t></b></div></div><p><l-t lang="fi">Kuinka paljon yrityksesi maksaisi 3D-tulostimesta, jos ostaisit sen osamaksulla?</l-t><l-t lang="en">How much would a 3D printer cost your company if you bought it by instalments?</l-t></p></div>
+   <div class="grp"><div class="gh"><img src="kiviruukki/ikoni-robotti.webp" width="1254" height="1254" alt=""><div><b class="gc">FY01*</b><b class="gn"><l-t lang="fi">Fysiikka</l-t><l-t lang="en">Physics</l-t></b></div></div><p><l-t lang="fi">Miten mittaisit Ahjossa rakennetun robotin nopeuden puhelimen kameralla?</l-t><l-t lang="en">How would you measure the speed of a robot built in Ahjo with the camera of a phone?</l-t></p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide dark">
+ <img class="logo" src="kiviruukki/logo.svg" width="1456" height="959" alt="Kiviruukin lukio" data-fi-alt="Kiviruukin lukio" data-en-alt="Kiviruukki upper secondary school">
+ <div class="main" style="max-width:58%">
+  <h1><l-t lang="fi">Meillä taotaan<br>tulevaisuuksia</l-t><l-t lang="en">Here we forge<br>futures</l-t></h1>
+  <p class="lead" style="margin-top:1em"><b><l-t lang="fi">Tule mukaan syksyllä 2027!</l-t><l-t lang="en">Join us in autumn 2027!</l-t></b></p>
+  <p style="margin-top:.4em"><l-t lang="fi">Löydät meidät Kivenlahden metroaseman vierestä.</l-t><l-t lang="en">You will find us next to the Kivenlahti metro station.</l-t></p>
+ </div>
+ <img class="rays" src="kiviruukki/sateet.svg" width="1203" height="857" alt="">
+</section>
+
+</div></div>
+</div>
+<script src="kalvot.js"></script>
+</body></html>
