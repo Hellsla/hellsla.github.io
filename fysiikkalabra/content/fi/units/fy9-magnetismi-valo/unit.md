@@ -481,10 +481,9 @@ aaltoliikkeen perusyhtälö :: c = f\lambda
 Wienin siirtymälaki :: \lambda_\text{max} = \frac{b}{T}
 taittumislaki (Snellin laki) :: \frac{\sin\alpha_1}{\sin\alpha_2} = \frac{v_1}{v_2} = \frac{n_2}{n_1}
 hilayhtälö :: d\sin\alpha = n\lambda
-I = I_0\cos^2\theta
 ```
 
-missä $c = 3{,}00 \cdot 10^8\,\text{m/s}$, $f$ taajuus, $\lambda$ aallonpituus, $T$ absoluuttinen lämpötila ($\text{K}$), $b = 2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}$, $n = \tfrac{c}{v}$ taitekerroin ja $v$ valon nopeus aineessa, $\alpha_1$ ja $\alpha_2$ tulo- ja taitekulma normaalista, $d$ hilavakio, hilayhtälössä $\alpha$ maksimin suunta ja $n = 0, 1, 2, \ldots$ kertaluku (tässä $n$ ei ole taitekerroin; tehtävissä ja YO-vastauksissa kertaluku $k$) ja $I_0$ polarisoituneen valon intensiteetti ennen analysaattoria. Malusin laissa $\theta$ on polarisaation suunnan ja analysaattorin läpäisysuunnan välinen kulma. Ohuessa kalvossa matkaero on $2nd$, kun valo tulee lähes kohtisuoraan. Kun vain toinen heijastus kääntää aallon, $2nd = \left(k + \tfrac12\right)\lambda$ antaa vahvistavan interferenssin; kun molemmat kääntävät, $2nd = k\lambda$.
+missä $c = 3{,}00 \cdot 10^8\,\text{m/s}$, $f$ taajuus, $\lambda$ aallonpituus, $T$ absoluuttinen lämpötila ($\text{K}$), $b = 2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}$, $n = \tfrac{c}{v}$ taitekerroin ja $v$ valon nopeus aineessa, $\alpha_1$ ja $\alpha_2$ tulo- ja taitekulma normaalista, $d$ hilavakio, hilayhtälössä $\alpha$ maksimin suunta ja $n = 0, 1, 2, \ldots$ kertaluku (tässä $n$ ei ole taitekerroin; tehtävissä ja YO-vastauksissa kertaluku $k$). Ohuessa kalvossa matkaero on $2nd$, kun valo tulee lähes kohtisuoraan. Kun vain toinen heijastus kääntää aallon, $2nd = \left(k + \tfrac12\right)\lambda$ antaa vahvistavan interferenssin; kun molemmat kääntävät, $2nd = k\lambda$.
 
 Kun valo tulee suuremman taitekertoimen aineesta pienemmän taitekertoimen aineeseen ($n_1 > n_2$), taitekulma on tulokulmaa suurempi. Tulokulma, jolla taitekulma on $90^\circ$, on rajakulma $\alpha_\text{r}$, ja sitä suuremmilla tulokulmilla valo kokonaisheijastuu.
 
