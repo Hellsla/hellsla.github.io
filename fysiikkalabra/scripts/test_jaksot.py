@@ -286,6 +286,12 @@ expect("a stage check: a block in no stage, in two stages, an unknown block, one
        and bool(bad(lambda p: p["stages"][0]["blocks"].append("nope"))) and bool(bad(lambda p: p.update(stages=p["stages"][:1])))
        and bool(bad(lambda p: p["stages"][4]["blocks"][0].update(task=["ex1", "ex2"]))) and bool(bad(lambda p: p["stages"][0].update(blocks=["question", {"x": 1}]))))
 
+# "menu": false keeps a page out of the unit's menu (98.3: project pages are reached from their cards)
+_m = {"ui": {"nav_label": "N"}, "pages": [{"file": "u.html", "nav": "One", "title": "One"}, {"file": "u-two.html", "nav": "Two", "title": "Two"},
+      {"file": "u-proj.html", "nav": "Proj", "title": "Proj", "menu": False}]}
+expect("menu: false leaves a page out of the menu, the others stay", (lambda h: "u-two.html" in h and "u-proj.html" not in h)(jaksot.menu(_m, "u.html")))
+expect("menu: false page still shows the menu of the others", "u-two.html" in jaksot.menu(_m, "u-proj.html"))
+
 # 71.10a: one file per lesson page in lessons/, merged after jakso.json's own pages by lesson number
 real_dir = jaksot.DIR; T2 = pathlib.Path(tempfile.mkdtemp(prefix="fysiikkalabra-lessons-"))
 try:
