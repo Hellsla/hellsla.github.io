@@ -184,7 +184,7 @@ Käsittelyjärjestys on sama kuin taulukon; 97.3 voisi tarvittaessa nousta ennen
 5. **Projekti:** onko olemassa opettajien (Hellsten, Inkala) jo sopimia projektisisältöjä tai arviointitapaa? Jos ei, merkitäänkö toimeksiannon ehdotus työversioksi (kuten toimeksianto sanoo)?
 6. **Tutkimusaiheet 1–8:** kaikki kahdeksan vai valittu osa; ryhmäkoko ja ryhmien lukumäärä 30 hengelle (esim. 6–8 ryhmää)?
 7. **Arviointi:** riittääkö laadullinen työversio ilman asteikkoa, kuten toimeksianto sanoo? Kuka päättää ranskan osaamiskuvausten tason?
-8. **Ranska ja CLIL:** kuka katselmoi (ranskan opettaja Inkala?); nykyisen "en français" -osion laajuus kaikissa fysiikkayksiköissä säilytetäänkö ennallaan?
+8. **Ranska ja CLIL:** kuka katselmoi ranskan; nykyisen "en français" -osion laajuus kaikissa fysiikkayksiköissä säilytetäänkö ennallaan?
 9. **Uudet opiskelijanäkyvät tekstit** (ehdotuksia, ei toteutettu): "Your Road to Fusion" (kurssisivun osion otsikko, toimeksiannossa), "Essential background", "Go further", "En français", "Why is fusion still so difficult?" ja "Last fact-checked". Hyväksytäänkö nämä englanninkieliset otsikot sellaisenaan ja saako kurssisivu uuden osion (CLAUDE.md "General UI line")?
 10. **Uudet kuvat/ikoni:** tarvitaanko FY14-teemakuva ("Road to Fusion"-polku) vai riittääkö nykyinen ulkoasu ja kurssin hero? (ehdotus: ei uutta kuvaa ennen kuin 97.3 näytetään.)
 11. **B 413 -viittaus:** toimeksiannon työjonorivi viittaa "B 413":een kuvien/tekstien hyväksyntänä; `docs/hyvaksynnat.md`:n rivi 413 koskee Esityksiä (työjono 87.0). Koordinaattori tarkistaa, mikä kirjaus oli tarkoitus.
@@ -217,5 +217,5 @@ Nelijako (toimeksianto 11): (1) experimentally demonstrated results, (2) officia
 
 - Ei muutettu sivuja, sisältöä, kuvia, skriptejä eikä `tyojono.md`:tä.
 - Ei lupauksia rahoituksesta, matkoista (ITER/CEA) tai opintopisteistä; ei oppilastietojen keruuta; ei uusia virallisia esitietovaatimuksia, arviointiasteikkoa, painokertoimia tai poissaoloja.
-- Henkilönimet: vain `local-courses.json`:ssa jo olevat tekijät (kysymys 8) mainittu; ITER-organisaation nimeä käytetään vain lähdeluokkana.
+- Henkilönimiä käytetään vain, kun ne ovat jo `local-courses.json`:ssa (tekijät, kysymys 5); ITER-organisaation nimeä vain lähdeluokkana.
 - Yksikköjen tila on luettu tiedostoista ja raporteista; tämä PR ei ajanut `units.py check`:iä, rakennusta eikä selaintestejä.
