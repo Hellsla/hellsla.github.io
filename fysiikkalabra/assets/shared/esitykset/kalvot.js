@@ -2,6 +2,9 @@
    Slides are <section class="slide"> inside #stage; an element with class "f" is a step that appears on "next"
    (elements sharing a data-f value appear together). Keys: arrows, PageUp/PageDown, space, Home, End, F (full screen).
    The address keeps the slide number (#3). No request leaves the page and nothing is stored.
+   On a phone-width card (under 760 px, also a zoomed desktop window) space, page down and the up and down arrows scroll the card first and
+   change the slide only at its end; shift+space goes back. A box that scrolls sideways is its own: a swipe over it moves the box,
+   not the slide, and the keyboard reaches it (tabindex, a name from the slide's heading).
    Two languages: a deck that has <l-t lang> (or .L[lang]) pairs gets a language button. The page opens in its own
    language (<html lang>) unless the address says ?lang=fi or ?lang=en; kalvot.css hides the other language.
    data-fi-alt / data-en-alt (also aria-label, title; on <html> data-fi-title, data-fi-description) carry the attributes. */
@@ -27,6 +30,7 @@
     });
     return out;
   }
+  var phone = window.matchMedia('(max-width:759px)');
   var ST = S.map(steps), shown = S.map(function () { return 0; });
   function setSteps(j, k) {
     shown[j] = Math.max(0, Math.min(ST[j].length, k));
@@ -55,15 +59,56 @@
     });
     if (i !== old || dir === 0) setSteps(i, dir < 0 ? ST[i].length : 0);
     // a background page of a slide (an animation) starts when its slide is shown
-    if (i !== old) [].forEach.call(S[i].querySelectorAll('iframe[data-src]'), function (f) { f.src = f.getAttribute('data-src'); });
+    if (i !== old) [].forEach.call(S[i].querySelectorAll('iframe[data-src]'), function (f) { if (!f.getAttribute('src')) f.src = f.getAttribute('data-src'); });
     num.textContent = (i + 1) + ' / ' + n;
     num.setAttribute('aria-label', T.slide + ' ' + (i + 1) + ' ' + T.of + ' ' + n);
     progI.style.width = (n > 1 ? (i / (n - 1)) * 100 : 100) + '%';
     bPrev.disabled = i === 0 && shown[i] === 0;
     bNext.disabled = i === n - 1 && shown[i] === ST[i].length;
     try { history.replaceState(null, '', '#' + (i + 1)); } catch (e) {}
-    if (window.matchMedia('(max-width:759px)').matches && i !== old) window.scrollTo(0, 0);
+    if (phone.matches && i !== old) window.scrollTo(0, 0);
+    fit();
   }
+  // the smallest text of a drawing: under MIN px a drawing on a narrow card is read in a box that scrolls sideways (the drawing keeps the size
+  // that makes its smallest text MIN px); a small shortfall, and a drawing on a wide stage, grow the text in place
+  var MIN = 10.5;
+  function ownText(e) { return [].some.call(e.childNodes, function (c) { return c.nodeType === 3 && c.textContent.trim().length > 1; }); }
+  function fitSvg(svg) {
+    var vb = svg.viewBox && svg.viewBox.baseVal, host = svg.closest('.fig,.scroll') || svg.parentElement;
+    svg.style.minWidth = ''; if (host) host.classList.remove('kv-pan');
+    [].forEach.call(svg.querySelectorAll('[data-kv-fs]'), function (e) { e.style.fontSize = ''; e.removeAttribute('data-kv-fs'); });
+    var w = svg.getBoundingClientRect().width; if (!vb || !vb.width || !w) return;
+    var sc = w / vb.width, small = [], low = 1e9;
+    [].forEach.call(svg.querySelectorAll('text,tspan'), function (e) {
+      if (!ownText(e) || !e.getClientRects().length) return;
+      var f = parseFloat(getComputedStyle(e).fontSize); if (f * sc < MIN) small.push([e, f]); low = Math.min(low, f);
+    });
+    if (!small.length) return;
+    if (phone.matches && MIN / (low * sc) > 1.35) { var need = Math.ceil(vb.width * MIN / low); svg.style.minWidth = need + 'px'; if (host && need > host.clientWidth) host.classList.add('kv-pan'); return; }
+    small.forEach(function (x) { x[0].style.fontSize = (MIN / sc) + 'px'; x[0].setAttribute('data-kv-fs', ''); });
+  }
+  // a box that scrolls sideways can be reached with the keyboard and has a name (the slide's heading)
+  function markScrollers(s) {
+    var h = s.querySelector('h1,h2'); if (h && !h.id) h.id = 'kv-h' + S.indexOf(s);
+    [].forEach.call(s.querySelectorAll('.scroll,.kv-pan,table.t'), function (e) {
+      var sc = /auto|scroll/.test(getComputedStyle(e).overflowX) && e.scrollWidth > e.clientWidth + 1;
+      if (sc) {
+        e.setAttribute('tabindex', '0'); e.setAttribute('data-kv-sc', '');
+        if (e.tagName !== 'TABLE') e.setAttribute('role', 'region');
+        if (h) e.setAttribute('aria-labelledby', h.id);
+      } else if (e.hasAttribute('data-kv-sc')) {
+        ['tabindex', 'data-kv-sc', 'role', 'aria-labelledby'].forEach(function (a) { e.removeAttribute(a); });
+      }
+    });
+  }
+  function edge(e) { e.classList.toggle('kv-end', e.scrollLeft + e.clientWidth >= e.scrollWidth - 2 || e.scrollWidth <= e.clientWidth + 1); }
+  stage.addEventListener('scroll', function (ev) { if (ev.target.classList && ev.target.classList.contains) edge(ev.target); }, true);
+  function fit() { var s = S[i]; if (!s) return; [].forEach.call(s.querySelectorAll('svg[viewBox]'), fitSvg); markScrollers(s); [].forEach.call(s.querySelectorAll('.scroll,.kv-pan'), edge); }
+  var fitT = 0;
+  function fitSoon() { cancelAnimationFrame(fitT); fitT = requestAnimationFrame(fit); }
+  window.addEventListener('resize', fitSoon); window.addEventListener('load', fitSoon);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitSoon);
+
   function next() { if (shown[i] < ST[i].length) { setSteps(i, shown[i] + 1); show(i, 1); } else if (i < n - 1) show(i + 1, 1); }
   function prev() { if (shown[i] > 0) { setSteps(i, shown[i] - 1); show(i, 1); } else if (i > 0) show(i - 1, -1); }
   function fs() { if (document.fullscreenElement) document.exitFullscreen(); else if (wrap.requestFullscreen) { var r = wrap.requestFullscreen(); if (r && r.catch) r.catch(function () {}); } }
@@ -94,25 +139,55 @@
   }
   bPrev.onclick = prev; bNext.onclick = next; bFs.onclick = fs;
   bLang.onclick = function () { setLang(lang === 'fi' ? 'en' : 'fi', true); };
+  // can the card (or a focused box) still scroll in this direction? then the browser does it and the slide stays
+  function canScroll(dir) {
+    var el = document.scrollingElement || root;
+    return dir > 0 ? el.scrollTop + window.innerHeight < el.scrollHeight - 2 : el.scrollTop > 0;
+  }
+  function boxCanScroll(t, dx) {
+    var b = t && t.closest && t.closest('[data-kv-sc]'); if (!b) return false;
+    return dx > 0 ? b.scrollLeft + b.clientWidth < b.scrollWidth - 1 : b.scrollLeft > 0;
+  }
   document.addEventListener('keydown', function (e) {
-    if (e.altKey || e.ctrlKey || e.metaKey) return;
-    var t = e.target, tag = t && t.tagName;
-    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
-    if ((tag === 'BUTTON' || tag === 'A') && (e.key === ' ' || e.key === 'Enter')) return;
-    if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ' || e.key === 'ArrowDown') { next(); e.preventDefault(); }
-    else if (e.key === 'ArrowLeft' || e.key === 'PageUp' || e.key === 'ArrowUp') { prev(); e.preventDefault(); }
-    else if (e.key === 'Home') show(0, 0);
-    else if (e.key === 'End') show(n - 1, 0);
-    else if (e.key === 'f' || e.key === 'F') fs();
+    if (e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey || e.isComposing) return;
+    var t = e.target, tag = t && t.tagName, k = e.key;
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (t && t.isContentEditable)) return;
+    if ((tag === 'BUTTON' || tag === 'A') && (k === ' ' || k === 'Enter')) return;
+    // shift is the browser's (a selection, shift+arrow) except shift+space, which goes back, and the F of caps lock
+    if (e.shiftKey && k !== ' ' && k !== 'F') return;
+    var back = k === 'ArrowLeft' || k === 'PageUp' || k === 'ArrowUp' || (k === ' ' && e.shiftKey);
+    var fwd = !back && (k === 'ArrowRight' || k === 'PageDown' || k === ' ' || k === 'ArrowDown');
+    if (!back && !fwd) {
+      if (k === 'Home') show(0, 0); else if (k === 'End') show(n - 1, 0); else if (k === 'f' || k === 'F') fs();
+      return;
+    }
+    var vertical = k === 'ArrowUp' || k === 'ArrowDown' || k === 'PageUp' || k === 'PageDown' || k === ' ';
+    if (vertical && phone.matches && canScroll(fwd ? 1 : -1)) return;
+    if (!vertical && boxCanScroll(t, fwd ? 1 : -1)) return;
+    if (fwd) next(); else prev();
+    e.preventDefault();
   });
   // a sideways swipe on a touch screen
+  // a swipe that starts on a box that scrolls sideways (a table, a wide drawing) belongs to the box
+  function inScroller(t) {
+    for (var a = t; a && a !== stage; a = a.parentElement) {
+      if (a.nodeType !== 1) continue;
+      if (a.hasAttribute && a.hasAttribute('data-noswipe')) return true;
+      if (a.scrollWidth > a.clientWidth + 1 && /auto|scroll/.test(getComputedStyle(a).overflowX)) return true;
+    }
+    return false;
+  }
   var x0 = null, y0 = null;
-  stage.addEventListener('touchstart', function (e) { if (e.touches.length === 1) { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; } }, { passive: true });
+  stage.addEventListener('touchstart', function (e) {
+    x0 = null;
+    if (e.touches.length === 1 && !inScroller(e.target)) { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }
+  }, { passive: true });
   stage.addEventListener('touchend', function (e) {
     if (x0 === null) return;
     var dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0; x0 = null;
     if (Math.abs(dx) > 60 && Math.abs(dx) > 2 * Math.abs(dy)) { if (dx < 0) next(); else prev(); }
   }, { passive: true });
+  stage.addEventListener('touchcancel', function () { x0 = null; }, { passive: true });
   window.addEventListener('hashchange', function () { var h = parseInt(location.hash.slice(1), 10); if (h > 0 && h - 1 !== i) show(h - 1, 0); });
 
   setLang(lang, false);
