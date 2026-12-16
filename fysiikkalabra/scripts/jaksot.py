@@ -829,7 +829,7 @@ def _lesson_pager(d, file):
 
 def menu(d, current):
     """The unit's own menu: its pages by their "nav" names, this page marked; nothing for a unit of one page."""
-    items = [(p["file"], p.get("nav") or p["title"]) for p in d["pages"] if lesson_number(p["file"]) is None]   # the lessons are on the Flight Plan, not in the menu
+    items = [(p["file"], p.get("nav") or p["title"]) for p in d["pages"] if lesson_number(p["file"]) is None and p.get("menu", True)]   # the lessons are on the Flight Plan, not in the menu; a page with "menu": false (a project page) is reached from its card
     if len(items) < 2: return ""
     here = "page"
     if lesson_number(current) is not None: current, here = track_file(d), "true"   # on a lesson page the Flight Plan is the page it belongs to
@@ -1225,6 +1225,7 @@ def validate_pages(jid, taken=()):
                 if x.get("icon") and x["icon"] not in ICONS: errs.append(f"{bw}: unknown icon {x['icon']!r} (jaksot.ICONS)")
     for k, p in enumerate(d["pages"]):
         if lesson_number(p.get("file")) is not None and p.get("status", "live") not in LESSON_STATUSES: errs.append(f'{where} pages[{k}]: status is one of {LESSON_STATUSES}')
+        if "menu" in p and not isinstance(p["menu"], bool): errs.append(f'{where} pages[{k}]: menu is true or false')
         if lesson_number(p.get("file")) is None and "status" in p: errs.append(f"{where} pages[{k}]: only a lesson page has a status")
     if sum(1 for p in d["pages"] for b in p.get("blocks", []) if b.get("type") == "logi") > 1: errs.append(f"{where}: one Mission Log (logi) block at most")
     if sum(1 for p in d["pages"] for b in p.get("blocks", []) if b.get("type") == "rata") > 1: errs.append(f"{where}: one Flight Plan (rata) block at most")
