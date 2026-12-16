@@ -18,6 +18,7 @@ capture(pg, reload, shot, widths_cache) takes a page positioned at the sim, a re
 initial state and shot(name, what) that saves the capture of #sim; it returns (rows taken, note)."""
 import json, time
 
+VERSION = 2        # in screenshot.py's stamp: a change of how the frames are taken makes `--if-stale` capture again
 FRACTIONS = (25, 50, 100)
 CAP_S = 8.0        # the longest run measured
 FREE_S = 4.0       # the window of a sim that moves on its own
@@ -108,18 +109,34 @@ def capture(pg, reload, shot, cache=None):
     if driver is None:
         return [], "motion: none found (simState does not change by itself or after any button): only the initial state is captured"
     reload(); label = None if driver == "free" else buttons(pg).nth(driver).inner_text(); start(pg, driver); t0 = time.monotonic(); frames = []
+    capped = driver != "free" and D >= CAP_S - 1e-9           # the run was longer than we measure: the last frame is not its end
+
+    def pause_button():
+        """The index of the play button now (its label changed at the start: "Tauko"): found by that label among the visible buttons, never by its old place; None when not exactly one."""
+        if driver == "free": return None
+        texts = buttons(pg).all_inner_texts()
+        if driver >= len(texts) or texts[driver] == label: return None
+        hits = [i for i, t in enumerate(texts) if t == texts[driver]]
+        return hits[0] if len(hits) == 1 else None
+
     for f in FRACTIONS:
         target = D * f / 100 + (0.2 if f == 100 else 0)          # the last frame after the run has ended
         while time.monotonic() - t0 < target: pg.wait_for_timeout(40)
         el = time.monotonic() - t0
-        paused = False
-        if driver != "free" and f != 100 and (snap(pg) or {}).get("running") is True and buttons(pg).nth(driver).inner_text() != label:   # only a button that became "Tauko": another would restart the run
-            buttons(pg).nth(driver).click(); settle(pg, 60)      # the play button pauses: the frame shows one state, not the sim running on while it is saved
+        paused, pb = False, pause_button()
+        if pb is not None and f != 100 and (snap(pg) or {}).get("running") is True:      # only a button that became "Tauko": another would restart the run
+            buttons(pg).nth(pb).click(); settle(pg, 60)                           # the frame shows one state, not the sim running on while it is saved
             paused = (snap(pg) or {}).get("running") is False
-            if not paused: buttons(pg).nth(driver).click()       # it did not pause (no toggle): undo the click and capture the sim running
+            if not paused: buttons(pg).nth(pb).click()                            # it did not pause: undo the click and capture the sim running
         s = snap(pg)
-        frames.append((f"t{f}", f"the sim {'paused' if paused else 'running' if f != 100 else 'at the end of the run'}, {f} % of a run of {D:.1f} s ({el:.1f} s after the start); simState: {brief(s)}", s))
+        if paused: state = "paused"
+        elif f != 100: state = "running, not paused: the picture can be up to about 0.5 s after these numbers"
+        elif driver == "free": state = f"free-running, the last of a {D:.0f} s window"
+        elif capped: state = f"capped at {CAP_S:.0f} s: the run may go on"
+        elif (s or {}).get("running") is True: state = "still running at the end of the measured run"
+        else: state = "after the end of the run"
+        frames.append((f"t{f}", f"the sim {state}, {f} % of {'a window' if driver == 'free' else 'a run'} of {D:.1f} s ({el:.1f} s after the start); simState: {brief(s)}", s))
         tp = time.monotonic(); shot(f"t{f}", frames[-1][1])
-        if paused: buttons(pg).nth(driver).click(); t0 += time.monotonic() - tp   # resume; the time of the capture does not count
-    how = "moves by itself" if driver == "free" else f"started with button {driver + 1}"
-    return frames, f"motion: {'/'.join(str(f) + ' %' for f in FRACTIONS)} of a run of {D:.1f} s ({how}); t0 is the initial-state capture of the sim"
+        if paused: buttons(pg).nth(pb).click(); t0 += time.monotonic() - tp   # resume; the time of the capture does not count
+    how = "moves by itself" if driver == "free" else f"started with button {driver + 1}" + (f", run capped at {CAP_S:.0f} s" if capped else "")
+    return frames, f"{'/'.join(str(f) + ' %' for f in FRACTIONS)} of a {'window' if driver == 'free' else 'run'} of {D:.1f} s ({how}); t0 is the initial-state capture sim-<w>"

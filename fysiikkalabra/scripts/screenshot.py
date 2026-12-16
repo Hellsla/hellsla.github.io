@@ -36,6 +36,7 @@ from playwright.sync_api import sync_playwright
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); from _browser import launch
 import courses, sim_motion
 TILE = 1400
+MOTION = "--no-motion" not in sys.argv        # the simulation's running frames (work queue 93): extra captures, the initial state stays sim-<w>
 
 LANG = sys.argv[sys.argv.index("--lang") + 1] if "--lang" in sys.argv else courses.SOURCE_LANG   # a translation's page (preview/<lang>/)
 args = [a for i, a in enumerate(sys.argv[1:], 1) if not a.startswith("--") and sys.argv[i - 1] != "--lang"]
@@ -78,7 +79,7 @@ def stamp():
     h = hashlib.sha256(page_file.read_bytes())
     for f in sorted((courses.ROOT / "templates").rglob("*")):
         if f.is_file(): h.update(f.name.encode() + f.read_bytes())
-    return f"{hashes} page {h.hexdigest()[:16]}"
+    return f"{hashes} page {h.hexdigest()[:16]} motion {sim_motion.VERSION if MOTION else 0}"   # motion frames asked for or not, and how they are taken (work queue 93)
 
 
 OUT = review / "shots"
@@ -89,7 +90,6 @@ if OUT.exists(): shutil.rmtree(OUT)
 OUT.mkdir(parents=True)
 for old in review.glob(f"{lid}-*.png"): old.unlink()          # the full-page captures of the earlier script
 rows = []
-MOTION = "--no-motion" not in sys.argv        # the simulation's running frames (work queue 93): extra captures, the initial state stays sim-<w>
 motion_notes, motion_cache = [], {}
 
 
@@ -124,10 +124,13 @@ def motion(b, w, hgt):
             mp.goto(page_file.resolve().as_uri()); mp.evaluate("try { localStorage.clear() } catch (e) {}"); mp.reload(); mp.wait_for_timeout(700)
             mp.add_style_tag(content="header.top, nav.toc, nav.crumbs { visibility: hidden !important; }")
             mp.locator("#sim").first.scroll_into_view_if_needed(); mp.wait_for_timeout(300)
+        n0 = len(rows)
         frames, note = sim_motion.capture(mp, reload, lambda sfx, what: save(mp, f"sim-{sfx}-{w}", f"{what} (at {w} px)", locator=mp.locator("#sim").first), motion_cache)
-        motion_notes.append(f"{w} px: {note}")
+        saved = [r[0] for r in rows[n0:]]                         # what was really written: save() returns quietly when #sim is not visible
+        if saved: motion_notes.append(f"Motion, {w} px: {note}; frames saved: {len(saved)}")
+        else: motion_notes.append(f"No motion frames, {w} px: " + (note if not frames else "the captures were not saved (the sim was not visible)") + "; only the initial state is captured")
     except Exception as e:
-        motion_notes.append(f"{w} px: motion frames failed ({type(e).__name__}: {str(e)[:120]}); only the initial state is captured")
+        motion_notes.append(f"No motion frames, {w} px: failed ({type(e).__name__}: {str(e)[:120]}); only the initial state is captured")
     finally:
         mp.close()
 
@@ -227,7 +230,7 @@ lines = [f"# Screenshots of {lid} ({page_file.parent.name}/{page_file.name})", "
          "| file | shows | px | ≈ tokens |", "|---|---|---|---|"]
 lines += [f"| review/shots/{f} | {what} | {w}×{h} | {w * h // 750} |" for f, what, w, h in sheets]
 lines += [f"| review/shots/{f} | #{i + 1} {what} | {w}×{h} | {w * h // 750} |" for i, (f, what, w, h) in enumerate(rows)]
-if motion_notes: lines += [""] + [f"Motion, {n}" for n in motion_notes]
+if motion_notes: lines += [""] + motion_notes
 (review / "shots.md").write_text("\n".join(lines) + "\n")
 STAMP.write_text(stamp() + "\n")
 print(f"wrote {len(rows)} captures and {len(sheets)} contact sheet(s) to {OUT.relative_to(courses.ROOT)}/ and the list to {(review / 'shots.md').relative_to(courses.ROOT)}")
