@@ -1939,7 +1939,7 @@
           "items": [
             "At the bottom, wait for the reading to settle and write down five readings in a row and put their mean in the table. Their spread shows the noise of the sensor.",
             "Carry the sensor to the next height, wait for it to settle and write down the reading. Do the same at every height.",
-            "At the end, go back to the bottom and read again. Compare with the first reading.",
+            "At the end, go back to the bottom, write down five readings again and compare their mean with the first mean.",
             "Repeat the whole walk once more."
           ]
         },
@@ -2154,7 +2154,7 @@
           "title": "Research question",
           "lead": "What does open satellite data show about one measurable quantity in Finland and one in Florida, and how reliable is your graph?",
           "items": [
-            "You measure: one quantity for each place from a series of dated data: for example snow cover on each day in Finland (yes or no, or the share of a chosen area that is covered), or the sea-surface temperature near the coast of Florida on each day, with the share of days that have usable data. Why: A single number or image is not enough: you need a series and a way to say how complete it is.",
+            "You measure: one quantity for each place from a series of dated data: for example snow cover on each day in Finland (yes or no, or the share of a chosen area that is covered) and, for Florida, the sea-surface temperature near the coast of Florida on each day, with the share of days that have usable data. Why: A single number or image is not enough: you need a series and a way to say how complete it is.",
             "You change: the place (Finland or Florida). Why: The comparison is the question.",
             "You keep the same: the way you count: the same period, the same rule for a usable day and the same way of counting for each place. Why: Snow cover and sea temperature are different data, so compare what each shows and how complete it is, not the numbers. If the counting rule changes between places, a difference could come from the rule and not from the place.",
             "You cannot control: clouds and gaps in the data. Why: Count the days with no usable data and say so: they limit what the graph can show."
@@ -2490,7 +2490,7 @@
           "items": [
             "Sketch each design from the side and mark the bars. Count them and write down how many.",
             "Cut the edge bars to the same length, cut each diagonal to fit and build the frames with the same joints.",
-            "Weigh each frame and write its mass in $\\text{g}$.",
+            "Weigh each frame and the plate, and write the mass of each frame in $\\text{g}$.",
             "Label each frame with its design and number.",
             "Plan the test: where the plate sits, how much load you add each time and what counts as giving way."
           ]
@@ -2538,8 +2538,8 @@
           "ordered": true,
           "items": [
             "Place the first frame in the tray with the plate on top. Check that the plate sits level.",
-            "Add the load in small equal steps. After each step wait a few seconds and measure how far the top has moved down.",
-            "Weigh the plate. Stop when the frame has given way by your rule. Write down the load $M$ in $\\text{kg}$, with the plate, and where it failed: a bar, a joint or a buckled bar. If a frame carries the largest load your teacher allows without giving way, stop and record $M$ as more than that load.",
+            "Add the load in small equal steps. After each step wait a few seconds and measure how far the top has moved down. Write the load and the movement in a separate table for each frame.",
+            "Stop when the frame has given way by your rule. Write down the load $M$ in $\\text{kg}$, with the plate, and where it failed: a bar, a joint or a buckled bar. If a frame carries the largest load your teacher allows without giving way, stop and record $M$ as more than that load.",
             "Do the same for every frame. Do not reuse a frame that has been bent."
           ]
         },
@@ -2624,7 +2624,7 @@
           "lead": "Your data should change what you do next.",
           "ordered": true,
           "items": [
-            "Work out $M/m$ for every frame and the mean for each design. Draw a bar chart with the spread.",
+            "Work out $M/m$ for every frame and the mean for each design. If $M$ was recorded as more than the largest load, its $M/m$ is only a lower limit: mark it, leave it out of the mean and say in your comparison that this design carried at least that much. Draw a bar chart with the spread.",
             "Look at where the frames failed. Did a bar buckle, did a joint open or did the frame lean?",
             "Compare with your prediction. What did you assume?",
             "Improve one thing: strengthen the joint that failed, add a bar where the frame leaned or remove a bar that did no work. Predict the new ratio and test three new frames.",
