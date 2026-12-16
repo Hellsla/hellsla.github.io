@@ -1346,8 +1346,8 @@
             "Readings $N$",
             "In range $n$",
             "Share in range",
-            "Highest ($^\\circ\\text{C}$)",
-            "Lowest ($^\\circ\\text{C}$)"
+            "Max ($^\\circ\\text{C}$)",
+            "Min ($^\\circ\\text{C}$)"
           ],
           "rows": [
             [
