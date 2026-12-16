@@ -1849,7 +1849,7 @@
               "type": "teksti",
               "text": [
                 "Air has weight. At any height, the air pressure comes from the weight of the air above. Higher up there is less air above, so the pressure is lower. Near the ground the air is nearly the same density over a few metres, so the pressure falls by about the same amount for each metre.",
-                "Satellites and rockets use sensors of this kind: a barometer measures air pressure, and the pressure tells how high the vehicle is in the lower atmosphere. Lesson 3 looks at how satellites measure from a distance."
+                "Rockets, weather balloons and CanSats (model satellites the size of a drink can) use sensors of this kind: a barometer measures air pressure, and the pressure tells how high the vehicle is in the lower atmosphere. Lesson 3 looks at how satellites measure from a distance."
               ]
             }
           ]
@@ -1937,7 +1937,7 @@
           "lead": "Predict first: how much lower will the pressure be at the top, in $\\text{hPa}$?",
           "ordered": true,
           "items": [
-            "At the bottom, wait for the reading to settle and write down five readings in a row. Their spread shows the noise of the sensor.",
+            "At the bottom, wait for the reading to settle and write down five readings in a row and put their mean in the table. Their spread shows the noise of the sensor.",
             "Carry the sensor to the next height, wait for it to settle and write down the reading. Do the same at every height.",
             "At the end, go back to the bottom and read again. Compare with the first reading.",
             "Repeat the whole walk once more."
@@ -1957,7 +1957,7 @@
           ],
           "rows": [
             [
-              "0 (readings 1–5)",
+              "0 (mean of 5)",
               "1",
               "",
               ""
@@ -1987,7 +1987,7 @@
               ""
             ],
             [
-              "0 (readings 1–5)",
+              "0 (mean of 5)",
               "2",
               "",
               ""
@@ -2101,7 +2101,7 @@
               "type": "lista",
               "items": [
                 "Log pressure and time continuously while you walk, and plot the log. Find the steps where you changed floors.",
-                "Add a temperature reading and say whether the weather or the building changed during the walk.",
+                "Add a temperature reading and say whether the temperature of the sensor changed during the walk.",
                 "Use your slope to estimate the air density $\\rho$, and compare it with a cited value."
               ]
             }
@@ -2154,8 +2154,8 @@
           "title": "Research question",
           "lead": "What does open satellite data show about one measurable quantity in Finland and one in Florida, and how reliable is your graph?",
           "items": [
-            "You measure: one quantity for each place from a series of dated data: for example the number of days with snow cover in Finland, or the sea-surface temperature near the coast of Florida, with the share of days that have usable data. Why: A single number or image is not enough: you need a series and a way to say how complete it is.",
-            "You change: the place (Finland or Florida) or the period, for example one month against another. Why: The comparison is the question.",
+            "You measure: one quantity for each place from a series of dated data: for example snow cover on each day in Finland (yes or no, or the share of a chosen area that is covered), or the sea-surface temperature near the coast of Florida on each day, with the share of days that have usable data. Why: A single number or image is not enough: you need a series and a way to say how complete it is.",
+            "You change: the place (Finland or Florida). Why: The comparison is the question.",
             "You keep the same: the way you count: the same period, the same rule for a usable day and the same way of counting for each place. Why: Snow cover and sea temperature are different data, so compare what each shows and how complete it is, not the numbers. If the counting rule changes between places, a difference could come from the rule and not from the place.",
             "You cannot control: clouds and gaps in the data. Why: Count the days with no usable data and say so: they limit what the graph can show."
           ]
@@ -2539,7 +2539,7 @@
           "items": [
             "Place the first frame in the tray with the plate on top. Check that the plate sits level.",
             "Add the load in small equal steps. After each step wait a few seconds and measure how far the top has moved down.",
-            "Stop when the frame has given way by your rule. Write down the load $M$ in $\\text{kg}$ and where it failed: a bar, a joint or a buckled bar.",
+            "Weigh the plate. Stop when the frame has given way by your rule. Write down the load $M$ in $\\text{kg}$, with the plate, and where it failed: a bar, a joint or a buckled bar. If a frame carries the largest load your teacher allows without giving way, stop and record $M$ as more than that load.",
             "Do the same for every frame. Do not reuse a frame that has been bent."
           ]
         },
@@ -2610,7 +2610,7 @@
               "type": "lista",
               "items": [
                 "Every frame fits the size limit and is weighed before it is loaded.",
-                "The frames of one design give similar results, so that the comparison between designs is fair.",
+                "The frames of one design give similar results, so that the comparison between designs is reliable.",
                 "You find which design has the largest mean $M/m$, and show that the difference is larger than the spread.",
                 "You say where each design failed and what that tells you."
               ]
@@ -2682,8 +2682,8 @@
             {
               "type": "lista",
               "items": [
-                "Plot the force $F=Mg$ in $\\text{N}$ against how far the top moved down, $x$ in $\\text{m}$, and find the part of the graph that is a straight line. Its slope $F/x$, in $\\text{N/m}$, is the stiffness of the frame.",
-                "Design a third frame with the same mass as the best one and fewer bars, and test it.",
+                "Plot the force $F=Mg$ in $\\text{N}$ against how far the top moved down, $x$ in $\\text{m}$, and find the part of the graph that is a straight line. Its slope $\\Delta F/\\Delta x$, in $\\text{N/m}$, is the stiffness of the frame.",
+                "Design a third frame with the same mass as the best one and fewer bars (a new comparison, because the bars then differ), and test it.",
                 "Print or build a frame in a second material and compare the ratio $M/m$."
               ]
             }
