@@ -34,7 +34,7 @@ GROUPS = {
 }
 # The order the teacher has had in the list so far (file names without .html); a new one comes last in its group, by name.
 ORDER = ["kielitietoinen-fysiikan-opetus", "flare", "ruukkilabran-pedagogiikka", "reflective-education-in-the-ai-era", "tekoalyagentit",
-         "kehitystyon-organisointi", "kiviruukin-lukion-painotus"]
+         "kehitystyon-organisointi", "kiviruukin-lukion-painotus", "kiviruukin-lukio-9lk"]
 FIELDS = ("title", "kortti", "kysymys", "yleisö")
 # The words of the card itself (fi, en).
 TXT = {
