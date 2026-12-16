@@ -914,8 +914,8 @@
               "type": "lista",
               "items": [
                 "Safety: warm water only, at most $50\\,{}^\\circ\\text{C}$. Keep the cups on a tray and wipe up spills at once. Keep cables and sensor boxes away from the water.",
-                "Time: a round of $10\\,\\text{min}$ of cooling and about $3\\,\\text{min}$ of refilling takes about $13\\,\\text{min}$. Three materials with three repeats are $9$ runs. With three cups at once that is $3$ rounds, about $39\\,\\text{min}$. Count your own set-up before you start.",
-                "Limit of the model: a cup is not a habitat. The cup also loses heat through its lid and its probe hole, and a real habitat on the Moon is in a vacuum, where heat leaves by radiation as well. The test shows how insulation works in conduction only.",
+                "Time: a round of $10\\,\\text{min}$ of cooling and about $3\\,\\text{min}$ of refilling takes about $13\\,\\text{min}$. Three materials and the bare cup, with three repeats, are $12$ runs. With four cups at once that is $3$ rounds, about $39\\,\\text{min}$, plus time for the cups to reach room temperature between rounds. Count your own set-up before you start.",
+                "Limit of the model: a cup is not a habitat. The cup also loses heat through its lid and its probe hole, and a real habitat on the Moon is in a vacuum, where heat leaves by radiation as well. In the classroom, heat also leaves the outside of the layer by convection to the air and by radiation. On the Moon there is no air, so only radiation (and conduction to the ground) carries heat away. The test compares whole wrappings, not conduction alone. Aluminium foil works mainly by reflecting radiation, not by a low $k$.",
                 "Mass: a thicker layer insulates better but weighs more. A habitat has to be carried to the Moon, so mass matters."
               ]
             }
@@ -928,9 +928,9 @@
           "lead": "One wrapped cup for each material. Build them all in the same way.",
           "ordered": true,
           "items": [
-            "Choose the thickness of the layer, the same for every material, and write it down in $\\text{mm}$.",
+            "Choose the thickness of the layer, the same for every material where you can, and measure and write down the thickness of each in $\\text{mm}$ (foil and bubble wrap come in fixed thicknesses).",
             "Wrap the cup in its layer and tape it. The bare cup has no layer.",
-            "Make a small hole in the lid for the probe. Fit the probe so that its tip is in the middle of the water, at the same depth in every cup.",
+            "Make a small hole in the lid for the probe (use a lid with a ready-made hole, or ask your teacher to make it). Fit the probe so that its tip is in the middle of the water, at the same depth in every cup.",
             "Label each cup with its material.",
             "Draw a labelled side view of one cup before you pour: lid, probe, water, layer and its thickness."
           ]
@@ -956,12 +956,12 @@
             },
             {
               "type": "kappale",
-              "text": "$$P = \\frac{kA\\Delta T}{d}$$"
+              "text": "$$P = \\frac{kA\\Delta T_\\text{wall}}{d}$$"
             },
             {
               "type": "teksti",
               "text": [
-                "Here $P$ is the heat power in $\\text{W}$, $k$ is the thermal conductivity of the material in $\\text{W}/(\\text{m}\\cdot\\text{K})$, $A$ is the area of the wall, $\\Delta T$ is the temperature difference between the two sides and $d$ is the thickness. A small $k$ or a large $d$ gives a small $P$. Look up each $k$ you use in a source and write the source down; values in tables are approximate.",
+                "Here $P$ is the heat power in $\\text{W}$, $k$ is the thermal conductivity of the material in $\\text{W}/(\\text{m}\\cdot\\text{K})$, $A$ is the area of the wall, $\\Delta T_\\text{wall}$ is the temperature difference between the two sides and $d$ is the thickness. A small $k$ or a large $d$ gives a small $P$. Look up each $k$ you use in a source and write the source down; values in tables are approximate.",
                 "The water gives out the energy $Q=cm\\Delta T$. Example with made-up numbers: $200\\,\\text{mL}$ of water has a mass of about $m = 0.200\\,\\text{kg}$ and $c = 4190\\,\\text{J}/(\\text{kg}\\cdot\\text{K})$. A drop of $5.0\\,\\text{K}$ then means:"
               ]
             },
@@ -972,7 +972,7 @@
             {
               "type": "teksti",
               "text": [
-                "Over $600\\,\\text{s}$ the mean heat power is $4190\\,\\text{J}/600\\,\\text{s}\\approx 7.0\\,\\text{W}$. Remember the model: $P=kA\\Delta T/d$ is for a flat wall and a steady difference, and your cup is neither flat nor steady, because the water cools while you measure. Use the formula to predict the direction of a change, not the exact number."
+                "Over $600\\,\\text{s}$ the mean heat power is $4190\\,\\text{J}/600\\,\\text{s}\\approx 7.0\\,\\text{W}$. Remember the model: $P=kA\\Delta T_\\text{wall}/d$ is for a flat wall and a steady difference, and your cup is neither flat nor steady, because the water cools while you measure. Use the formula to predict the direction of a change, not the exact number."
               ]
             }
           ]
@@ -987,7 +987,7 @@
             "Fill each cup with $200\\,\\text{mL}$ of warm water of the same temperature. Put on the lids and the probes.",
             "Start the timer. Read each temperature at the start and again after exactly $10\\,\\text{min}$. Do not lift the lids.",
             "Write the values in the table, with one decimal if your thermometer shows one. Note anything unusual, such as a spill or a loose layer.",
-            "Empty the cups, let them reach room temperature and repeat. Three runs of each material make a fair comparison."
+            "Empty the cups, let them reach room temperature (this takes longer than refilling) and repeat. Three runs of each material make a fair comparison."
           ]
         },
         {
@@ -1172,8 +1172,8 @@
               "type": "lista",
               "items": [
                 "Record the temperature every $2\\,\\text{min}$ for $20\\,\\text{min}$ and draw the cooling curve of each cup.",
-                "Test three thicknesses of one material and plot the drop against the thickness. The formula $P=kA\\Delta T/d$ suggests that the heat power is proportional to $1/d$. Does your data follow that? A cup is not a flat wall, so an exact match is not expected.",
-                "Look up $k$ for each material and compare the order of your results with the order of $k$."
+                "Test three thicknesses of one material and plot the drop against the thickness. The formula $P=kA\\Delta T_\\text{wall}/d$ suggests that the heat power is proportional to $1/d$. Does your data follow that? A cup is not a flat wall, and the air next to the surface also resists the flow of heat, so an exact match is not expected.",
+                "Look up $k$ for each material and compare the order of your results with the order of $k$. Where they disagree, ask why: foil has a high $k$ but is thin and reflects radiation."
               ]
             }
           ]
@@ -1239,8 +1239,8 @@
             {
               "type": "teksti",
               "text": [
-                "A closed box in the light warms up because light passes through its clear walls, is absorbed inside and turns into internal energy, while the walls stop the warm air from mixing with the cold air outside. This is a large part of why a real greenhouse is warm. On a sunny day the inside can get too warm, so real greenhouses have vents and fans.",
-                "A controller needs a sensor, a rule and an output. In the simplest rule the output switches on above an upper limit and off again below a lower limit. Two limits, not one, stop the output from switching on and off all the time near the limit. Lesson 5 shows the three parts of such a system.",
+                "A closed box in the light warms up because light passes through its clear walls, is absorbed inside and turns into internal energy, while the closed walls stop the warm air from rising away and being replaced by cooler air from outside. This is a large part of why a real greenhouse is warm. On a sunny day the inside can get too warm, so real greenhouses have vents and fans.",
+                "A controller needs a sensor, a rule and an output. In the simplest rule for a cooling fan, the output switches on above an upper limit and off again below a lower limit. For a lamp used as a heater it is the other way round: on below the lower limit, off above the upper limit (a small LED gives almost no heat). A fan cools the box only if it blows air out through a hole, with a second hole letting outside air in; in a sealed box it only stirs the air. Two limits, not one, stop the output from switching on and off all the time near the limit. Lesson 5 shows the three parts of such a system.",
                 "On Mars, sunlight is weaker than on Earth because Mars is farther from the Sun. At Mars's mean distance of about $1.52$ times Earth's, the light on a surface facing the Sun is about $1/1.52^2\\approx 0.43$ of Earth's, and dust in the air can reduce it more."
               ]
             }
@@ -1254,7 +1254,7 @@
           "items": [
             "A transparent box or container with a lid, as the greenhouse. A small plant or a pot of seeds is optional.",
             "A temperature sensor and a light sensor with a board that logs the readings, as in Lesson 5. With no board, one thermometer and a paper log sheet.",
-            "For the rule: a small fan or an LED as a stand-in. Use batteries or a USB supply only, never mains electricity.",
+            "For the rule: a small fan, or an LED as a stand-in that tests only the logic of your program (an LED cannot change the temperature). Use batteries or a USB supply only, never mains electricity.",
             "A place with daylight, for example a window sill, and a watch or timer.",
             "A source for the temperature range of the plant that you choose: a growing guide or a seed packet."
           ]
@@ -1267,9 +1267,9 @@
             {
               "type": "lista",
               "items": [
-                "Safety: low voltage only. Never connect anything in this project to the mains. A lamp, if you use one, is a battery lamp or an LED. Keep the sensors dry.",
+                "Safety: low voltage only. Never connect anything in this project to the mains. A lamp, if you use one, is a battery lamp or an LED. Keep the sensors dry. In direct sun a closed box can get hotter than $50\\,{}^\\circ\\text{C}$, so keep batteries and the board outside it.",
                 "Memory and time: the board holds only so many readings. Lesson 5, Exercise 5 shows how to work out the longest log for your interval.",
-                "Energy: a fan or lamp takes current from a battery. Time the battery lasts is the charge divided by the current, $t=Q/I$.",
+                "Energy: a fan or lamp takes current from a battery. The time a battery lasts is, ideally, the charge divided by the current, $t=Q/I$; a real pack gives less.",
                 "Range: take the range for your plant from a source and name it. Do not use a number from memory.",
                 "Model: a closed box is a model of a greenhouse. A real greenhouse is larger, has vents and loses heat differently."
               ]
@@ -1287,7 +1287,7 @@
             "Connect the board and write a program that reads both sensors and logs them at your interval. Test it for a few minutes.",
             "Place the box in its position and write down the direction. Do not move it during the runs.",
             "Draw a labelled diagram: box, sensors, board and the place of the fan or lamp.",
-            "Later, add the rule: if the temperature is above the upper limit, switch the fan on; below the lower limit, switch it off. Use an LED instead of a fan for the first test."
+            "Later, add the rule: if the temperature is above the upper limit, switch the fan on; below the lower limit, switch it off. Use an LED instead of a fan for the first test of the program; the fan is the real test."
           ]
         },
         {
@@ -1450,7 +1450,7 @@
               "items": [
                 "Use two limits and test different gaps between them. Count the switchings for each gap.",
                 "Measure the current of the fan and work out the energy used in a day, $E=Pt$, with and without the rule.",
-                "Add a second box with a different wall, for example one with bubble wrap on the outside, and compare how fast it warms in the morning."
+                "Add a second box with a different wall, for example one with bubble wrap on the outside, and compare how fast it warms in the morning. Remember that bubble wrap also lets less light in, so it changes two things at once."
               ]
             }
           ]
@@ -1516,7 +1516,7 @@
             {
               "type": "teksti",
               "text": [
-                "A solar cell turns light into electric energy. The power it gives depends on the light that falls on its surface. The light that falls on a surface is largest when the light arrives straight on, at right angles to the surface. If the surface is tilted by an angle $\\theta$ away from facing the light, the power of light on it is smaller by the factor $\\cos\\theta$ for light from a distant source such as the Sun.",
+                "A solar cell turns light into electric energy. The power it gives depends on the light that falls on its surface. The light that falls on a surface is largest when the light arrives straight on, at right angles to the surface. If the surface is tilted by an angle $\\theta$ away from facing the light, the power of light on it is multiplied by $\\cos\\theta$ for light from a distant source such as the Sun.",
                 "Sunlight on Mars is weaker because Mars is farther from the Sun. At Mars's mean distance of about $1.52$ times Earth's, the light on a surface facing the Sun is about $1/1.52^2\\approx 0.43$ of Earth's, and dust in the air can reduce it more. A Mars day, a sol, lasts about $24\\,\\text{h}\\,40\\,\\text{min}$, and solar panels give nothing at night, so a settlement also needs a way to store energy."
               ]
             }
@@ -1543,7 +1543,7 @@
             {
               "type": "lista",
               "items": [
-                "Safety: a small cell gives only a few volts and is safe. Keep the lamp away from paper and fabric, and do not touch a hot bulb. Never look straight into a bright lamp or the Sun.",
+                "Safety: a small cell gives only a few volts and is safe. Keep the lamp away from paper and fabric, do not touch a hot bulb and keep a path clear in the darkened room. Never look straight into a bright lamp or the Sun.",
                 "Light: a lamp close to the cell is not a distant source like the Sun, so $\\cos\\theta$ is only an approximation. Keep the lamp far enough away, and say what you did.",
                 "Repeatability: let the lamp warm up and keep its place. A small shift in distance changes the power more than you might expect.",
                 "Scale: a cell on a desk is not a settlement. The second part is an estimate that depends on every number you choose, so say where each number is from."
@@ -1560,7 +1560,7 @@
           "items": [
             "Connect the cell to the load resistor. Connect the voltmeter, or the board, across the resistor. Write down the resistance $R$.",
             "Put the lamp straight above the cell at a fixed height, with the cell lying flat. This is the angle $0^\\circ$.",
-            "Fix the stand so that the cell turns around its lower edge and the angle can be read from the scale.",
+            "Fix the stand so that the cell turns around its own centre, directly below the lamp, and the angle can be read from the scale.",
             "Darken the room. Check that the reading stays steady for a minute.",
             "Draw a labelled diagram of the set-up: lamp, rays, cell, angle, resistor and voltmeter."
           ]
@@ -1591,13 +1591,13 @@
             {
               "type": "teksti",
               "text": [
-                "Prediction to test: if the cell is tilted by an angle $\\theta$ from lying flat under the lamp, the light power on it is proportional to $\\cos\\theta$, so the electric power should follow the same curve, roughly. Plot $P$ against $\\theta$ and draw the curve $\\cos\\theta$ scaled to your first point. A cell's power is not exactly proportional to the light, and your lamp is near, so do not expect an exact match.",
-                "Estimate for Mars, with made-up numbers for practice only, not Mars data: a settlement needs a mean power $P_\\text{need}=10\\,\\text{kW}$. A panel has area $A=2.0\\,\\text{m}^2$ and efficiency $\\eta=0.20$, and the light on it is $I=500\\,\\text{W/m}^2$. One panel then gives"
+                "Prediction to test: if the cell is tilted by an angle $\\theta$ from lying flat under the lamp, the light power on it is proportional to $\\cos\\theta$, so the current from the cell, $I=U/R$, should follow the same curve if the load resistance $R$ is small (a few ohms), because then the cell acts like a current source. The power $P=I^2R$ then follows $\\cos^2\\theta$, and with a large $R$ it barely changes. Plot $I$ and $P$ against $\\theta$ and draw the curves $\\cos\\theta$ and $\\cos^2\\theta$ scaled to your first point. Your lamp is near, so do not expect an exact match.",
+                "Estimate for Mars, with made-up numbers for practice only, not Mars data: a settlement needs a mean power $P_\\text{need}=10\\,\\text{kW}$. A panel has area $A=2.0\\,\\text{m}^2$ and efficiency $\\eta=0.20$, and the light on it is $G=500\\,\\text{W/m}^2$. One panel then gives"
               ]
             },
             {
               "type": "kappale",
-              "text": "$$\\begin{aligned}P_1&=\\eta A I\\\\&=0.20\\cdot 2.0\\,\\text{m}^2\\cdot 500\\,\\tfrac{\\text{W}}{\\text{m}^2}\\\\&=200\\,\\text{W}\\end{aligned}$$"
+              "text": "$$\\begin{aligned}P_1&=\\eta A G\\\\&=0.20\\cdot 2.0\\,\\text{m}^2\\cdot 500\\,\\tfrac{\\text{W}}{\\text{m}^2}\\\\&=200\\,\\text{W}\\end{aligned}$$"
             },
             {
               "type": "kappale",
@@ -1606,7 +1606,7 @@
             {
               "type": "teksti",
               "text": [
-                "This leaves out night, dust, the angle of the Sun and the storage of energy, so the real number is larger. Your own estimate uses a cited value of $I$ for Mars and says what you left out."
+                "This leaves out night, dust, the angle of the Sun and the storage of energy, so the real number is larger. Your own estimate uses a cited value of $G$ for Mars and says what you left out."
               ]
             }
           ]
@@ -1697,7 +1697,7 @@
               "items": [
                 "Your readings at $0^\\circ$ at the start and at the end agree, so the lamp and the set-up did not drift.",
                 "You have at least four angles and two runs, and the graph shows every point.",
-                "You compare the graph with $\\cos\\theta$ and say where they differ and one possible reason.",
+                "You compare the graphs with $\\cos\\theta$ and $\\cos^2\\theta$ and say where they differ and one possible reason.",
                 "For Mars, every number has its source and you list what the estimate leaves out."
               ]
             }
@@ -1710,7 +1710,7 @@
           "lead": "Your data should change what you do next.",
           "ordered": true,
           "items": [
-            "Plot $P$ against $\\theta$ with the $\\cos\\theta$ curve. Where does your data leave the curve?",
+            "Plot $I$ and $P$ against $\\theta$ with the $\\cos\\theta$ and $\\cos^2\\theta$ curves. Where does your data leave the curve?",
             "Compare with your prediction. What did you assume that was wrong?",
             "Name the two largest sources of error, for example stray light or a lamp that moved, and say in which direction each could push the result.",
             "Improve one thing: move the lamp farther away, shield the cell from stray light or add angles near where the curve changes most. Predict the effect and test again.",
