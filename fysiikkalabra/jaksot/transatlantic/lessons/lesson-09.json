@@ -44,9 +44,9 @@
    "id": "activities",
    "title": "Today's activities",
    "items": [
-    "Read how to organise readings and draw a graph ($6\\,\\text{min}$).",
-    "Read about the mean, the range and uncertainty, and how to tell whether two results differ ($8\\,\\text{min}$).",
-    "Read about sources of error, look at the English frames and at an example results paragraph ($6\\,\\text{min}$)."
+    "Essential · Read how to organise readings and draw a graph ($6\\,\\text{min}$).",
+    "Essential · Read about the mean, the range and uncertainty, and how to tell whether two results differ ($8\\,\\text{min}$).",
+    "Recommended · Read about sources of error, look at the English frames and at an example results paragraph ($6\\,\\text{min}$)."
    ],
    "lead": "Input · $20\\,\\text{min}$. Your task for this part: decide which quantity goes on which axis of your graph.",
    "ordered": true,
@@ -400,11 +400,11 @@
    "id": "work-activities",
    "title": "Today's activities, part 2: work",
    "items": [
-    "Read the safety rules, collect your data and tools, and put the readings in a table ($8\\,\\text{min}$).",
-    "Work out the mean, the range and the uncertainty by hand, then check with a calculator or spreadsheet ($10\\,\\text{min}$).",
-    "Draw the graph ($12\\,\\text{min}$).",
-    "Name two sources of error and say how each could change the result ($5\\,\\text{min}$).",
-    "Write the results paragraph ($10\\,\\text{min}$)."
+    "Essential · Read the safety rules, collect your data and tools, and put the readings in a table ($8\\,\\text{min}$).",
+    "Essential · Work out the mean, the range and the uncertainty by hand, then check with a calculator or spreadsheet ($10\\,\\text{min}$).",
+    "Essential · Draw the graph ($12\\,\\text{min}$).",
+    "Essential · Name two sources of error and say how each could change the result ($5\\,\\text{min}$).",
+    "Essential · Write the results paragraph ($10\\,\\text{min}$)."
    ],
    "lead": "Work · $45\\,\\text{min}$. Your task for this part: find out what your own data shows and write it down with the evidence.",
    "ordered": true,

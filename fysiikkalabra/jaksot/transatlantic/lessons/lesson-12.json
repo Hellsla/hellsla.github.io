@@ -44,7 +44,7 @@
    "id": "activities",
    "title": "Today's activities",
    "items": [
-    "Read how the improvement loop works and how to tell a real improvement from chance ($5\\,\\text{min}$)."
+    "Essential · Read how the improvement loop works and how to tell a real improvement from chance ($5\\,\\text{min}$)."
    ],
    "lead": "Input · $5\\,\\text{min}$. Your task for this part: decide what evidence you will use to choose your change.",
    "ordered": true,
@@ -238,11 +238,11 @@
    "id": "work-activities",
    "title": "Today's activities, part 2: work",
    "items": [
-    "Read the safety rules, then read your test record and the partner feedback and list the weaknesses ($10\\,\\text{min}$).",
-    "Choose one weakness, write the change and your prediction ($5\\,\\text{min}$).",
-    "Make the change ($20\\,\\text{min}$).",
-    "Test version 2 in the same way, at least five tries ($15\\,\\text{min}$).",
-    "Fill in the before-and-after table, decide whether the change helped and share it ($10\\,\\text{min}$)."
+    "Essential · Read the safety rules, then read your test record and the partner feedback and list the weaknesses ($10\\,\\text{min}$).",
+    "Essential · Choose one weakness, write the change and your prediction ($5\\,\\text{min}$).",
+    "Essential · Make the change ($20\\,\\text{min}$).",
+    "Essential · Test version 2 in the same way, at least five tries ($15\\,\\text{min}$).",
+    "Essential · Fill in the before-and-after table, decide whether the change helped and share it ($10\\,\\text{min}$)."
    ],
    "lead": "Work · $60\\,\\text{min}$. Your task for this part: find out whether version 2 is better than version 1, and show the evidence.",
    "ordered": true,

@@ -38,10 +38,10 @@
       "title": "Today’s activities",
       "lead": "Input · $25\\,\\text{min}$. Your task for this part: choose the most important event on the timeline and say why.",
       "items": [
-        "Explore the timeline and the three eras of space exploration, and press the buttons to compare them ($8\\,\\text{min}$).",
-        "Read how space science reaches everyday life ($4\\,\\text{min}$).",
-        "Read what you do in this course: four missions, a book, a magazine and a pitch ($8\\,\\text{min}$).",
-        "Choose the event on the timeline that you find most important. Write one sentence with the frame “I think [event] is the most important because [reason].” ($5\\,\\text{min}$)."
+        "Essential · Explore the timeline and the three eras of space exploration, and press the buttons to compare them ($8\\,\\text{min}$).",
+        "Recommended · Read how space science reaches everyday life ($4\\,\\text{min}$).",
+        "Essential · Read what you do in this course: four missions, a book, a magazine and a pitch ($8\\,\\text{min}$).",
+        "Essential · Choose the event on the timeline that you find most important. Write one sentence with the frame “I think [event] is the most important because [reason].” ($5\\,\\text{min}$)."
       ],
       "ordered": true,
       "class": "jk-phases",
@@ -346,10 +346,10 @@
       "title": "Today’s activities, part 2: work",
       "lead": "Work · $35\\,\\text{min}$. Your task for this part: choose a challenge, write a question for it and introduce yourself.",
       "items": [
-        "Discuss in pairs which challenges science and technology could help solve and pick one. Time: $6\\,\\text{min}$.",
-        "Write your personal introduction for your partners. Time: $13\\,\\text{min}$.",
-        "Answer the initial survey, the school’s own form. Time: $10\\,\\text{min}$.",
-        "Write one research question for your challenge (the Challenge part below). Time: $6\\,\\text{min}$."
+        "Essential · Discuss in pairs which challenges science and technology could help solve and pick one. Time: $6\\,\\text{min}$.",
+        "Essential · Write your personal introduction for your partners. Time: $13\\,\\text{min}$.",
+        "Essential · Answer the initial survey, the school’s own form. Time: $10\\,\\text{min}$.",
+        "Essential · Write one research question for your challenge (the Challenge part below). Time: $6\\,\\text{min}$."
       ],
       "ordered": true,
       "class": "jk-phases",

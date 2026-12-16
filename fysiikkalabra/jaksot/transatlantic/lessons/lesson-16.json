@@ -43,8 +43,8 @@
    "id": "activities",
    "title": "Today's activities",
    "items": [
-    "Read how a pitch of about $4\\,\\text{min}$ is built, how to show a demo and how to answer questions. Time: $6\\,\\text{min}$.",
-    "Read how to give feedback and which route your team takes, live or recorded. Time: $4\\,\\text{min}$."
+    "Essential · Read how a pitch of about $4\\,\\text{min}$ is built, how to show a demo and how to answer questions. Time: $6\\,\\text{min}$.",
+    "Essential · Read how to give feedback and which route your team takes, live or recorded. Time: $4\\,\\text{min}$."
    ],
    "lead": "Input · $10\\,\\text{min}$. Your task for this part: decide the one thing that you want your audience to remember and write it in your notebook.",
    "ordered": true,
@@ -233,11 +233,11 @@
    "id": "work-activities",
    "title": "Today's activities, part 2: work",
    "items": [
-    "Set up and run your demo once. Time: $5\\,\\text{min}$.",
-    "Summit round: pitch and questions in your room. Time: $28\\,\\text{min}$.",
-    "Write your feedback for a partner team. Time: $8\\,\\text{min}$.",
-    "Browse the magazine and write one question. Time: $6\\,\\text{min}$.",
-    "Answer the careers questions. Time: $8\\,\\text{min}$."
+    "Essential · Set up and run your demo once. Time: $5\\,\\text{min}$.",
+    "Essential · Summit round: pitch and questions in your room. Time: $28\\,\\text{min}$.",
+    "Essential · Write your feedback for a partner team. Time: $8\\,\\text{min}$.",
+    "Recommended · Browse the magazine and write one question. Time: $6\\,\\text{min}$.",
+    "Recommended · Answer the careers questions. Time: $8\\,\\text{min}$."
    ],
    "lead": "Work · $55\\,\\text{min}$. Your task for this part: show what your team made, with evidence, and learn from the other teams.",
    "ordered": true,
