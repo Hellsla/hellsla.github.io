@@ -14,15 +14,14 @@ Written by hand on the <html> element of each presentation (the teacher's own wo
   data-kesto                           minutes, the presenter's estimate (not measured; the card says "arvio" / "estimate")
   data-ryhma                           1, 2, 3: the three questions of the portfolio (GROUPS); 4: a presentation that answers none of them
 assets/shared/esitykset/index.html is the template of the page: the line <!--KORTIT--> is replaced by the cards. A new presentation needs its attributes and
-nothing else (a presentation not named in ORDER is listed last in its group). The Lue (read) button of a card is not written until the reading mode exists
-(LUE; work queue 87.4). No fetch at run time: the cards are plain HTML, so the page works from file:// too."""
+nothing else (a presentation not named in ORDER is listed last in its group). The Lue (read) button of a card is written for a presentation of kalvot.js (the reading mode is in it; work queue 87.4);
+the two decks with an engine of their own have none yet. No fetch at run time: the cards are plain HTML, so the page works from file:// too."""
 import html, json, pathlib, re, subprocess, sys
 from html.parser import HTMLParser
 
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent
 EX = ROOT / "assets/shared/esitykset"
-LUE = False                                    # the reading mode arrives with 87.4; until then the button is not written
 LANGS = ("fi", "en")
 MARK = "<!--KORTIT-->"
 
@@ -52,11 +51,12 @@ class Scan(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
         self.root = {}; self.slides = 0; self.scenes = 0; self.steps = 0; self.langs = set(); self.ids = []
-        self._keys = None
+        self._keys = None; self.kalvot = False
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs); cls = (a.get("class") or "").split()
         if tag == "html" and not self.root: self.root = a
+        if tag == "script" and (a.get("src") or "").endswith("kalvot.js"): self.kalvot = True
         if tag == "section" and "slide" in cls:
             self.slides += 1; self._keys = set()
             if a.get("id"): self.ids.append(a["id"])
@@ -92,7 +92,7 @@ def collect(src=EX, out=None, dates=True):
     out = pathlib.Path(out) if out else None; res = []
     for n in decks(src):
         p = pathlib.Path(src) / f"{n}.html"; s = scan(p); r = s.root
-        d = {"id": n, "file": f"{n}.html", "slides": s.slides or s.scenes, "kind": "slides" if s.slides else "scenes", "steps": s.steps,
+        d = {"id": n, "file": f"{n}.html", "slides": s.slides or s.scenes, "kind": "slides" if s.slides else "scenes", "steps": s.steps, "read": s.kalvot,
              "langs": [l for l in LANGS if l in s.langs],
              "group": int(r["data-ryhma"]) if (r.get("data-ryhma") or "").isdigit() else None,
              "minutes": int(r["data-kesto"]) if (r.get("data-kesto") or "").isdigit() else None,
@@ -136,7 +136,7 @@ def card(d):
     meta = [t("minutes", n=d["minutes"]), t("scenes" if d["kind"] == "scenes" else "slides", n=d["slides"]),
             lt(*(e(TXT["audience"][i].format(s=d["yleisö"][l])) for i, l in enumerate(LANGS))), "FI · EN" if d["langs"] == list(LANGS) else " · ".join(l.upper() for l in d["langs"])]
     if d["updated"]: meta.append(lt(*(e(TXT["updated"][i].format(d=date_text(d["updated"], l))) for i, l in enumerate(LANGS))))
-    btn = f'<a class="btn" href="{e(d["file"])}">{t("present")}</a>' + (f'<a class="btn alt" href="{e(d["file"])}#lue">{t("read")}</a>' if LUE else "")
+    btn = f'<a class="btn" href="{e(d["file"])}">{t("present")}</a>' + (f'<a class="btn alt" href="{e(d["file"])}?tila=lue">{t("read")}</a>' if d["read"] else "")
     return (f'<li class="card" id="{e(d["id"])}">{"<div class=pic>" + pre + "</div>" if pre else ""}<div class="txt"><h3>{lt(e(d["title"]["fi"]), e(d["title"]["en"]))}</h3>'
             f'<p class="q">{lt(e(d["kysymys"]["fi"]), e(d["kysymys"]["en"]))}</p><p class="d">{lt(e(d["kortti"]["fi"]), e(d["kortti"]["en"]))}</p>'
             f'<ul class="meta">{"".join("<li>" + m + "</li>" for m in meta)}</ul><p class="btns">{btn}</p></div></li>')
