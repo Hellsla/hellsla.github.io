@@ -101,7 +101,9 @@
       }
     });
   }
-  function fit() { var s = S[i]; if (!s) return; [].forEach.call(s.querySelectorAll('svg[viewBox]'), fitSvg); markScrollers(s); }
+  function edge(e) { e.classList.toggle('kv-end', e.scrollLeft + e.clientWidth >= e.scrollWidth - 2 || e.scrollWidth <= e.clientWidth + 1); }
+  stage.addEventListener('scroll', function (ev) { if (ev.target.classList && ev.target.classList.contains) edge(ev.target); }, true);
+  function fit() { var s = S[i]; if (!s) return; [].forEach.call(s.querySelectorAll('svg[viewBox]'), fitSvg); markScrollers(s); [].forEach.call(s.querySelectorAll('.scroll,.kv-pan'), edge); }
   var fitT = 0;
   function fitSoon() { cancelAnimationFrame(fitT); fitT = requestAnimationFrame(fit); }
   window.addEventListener('resize', fitSoon); window.addEventListener('load', fitSoon);
