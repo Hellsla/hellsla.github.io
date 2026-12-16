@@ -13,6 +13,7 @@ site (esitykset/, vendor/, brand/, pics/), so it runs in seconds and a change to
 Static (every esitykset/*.html except the list):
   - every local src / href / data-src exists (links to the site's own pages, ../index.html and ../en/*.html, are not resolved here);
     nothing is loaded from the network (script, stylesheet, image, iframe: a link a reader follows is allowed); every <img> has an alt
+  - the list (index.html) is made from the presentations by scripts/esitykset.py: the test renders it; the cards are tested by test_esitykset_katalogi.py
   - the <l-t lang="fi"> and <l-t lang="en"> of a presentation are equal in number; a two-language presentation names itself in both
     (data-fi-title, data-en-title on <html>); the list lists every presentation; a deck of kalvot.js loads kalvot.js and kalvot.css
 In a browser, per presentation, language and width (reduced motion, so no wait for a transition):
@@ -35,6 +36,7 @@ Exit status 1 on any failure."""
 import argparse, functools, glob, http.server, json, os, pathlib, re, socketserver, sys, tempfile, threading
 
 HERE = pathlib.Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE)); import esitykset
 ROOT = HERE.parent
 EX = ROOT / "assets/shared/esitykset"
 
@@ -96,7 +98,7 @@ SITE_PAGE = re.compile(r"^\.\./(?:en/|fi/)?[A-Za-z0-9_.-]*\.html?(?:[?#].*)?$|^\
 
 
 def static(names):
-    index = (EX / "index.html").read_text()
+    index = esitykset.render_index(EX)[0]             # the list is made from the presentations (work queue 87.3): the template holds no card
     for n in names:
         src = (EX / f"{n}.html").read_text()
         k = kind(src)
@@ -162,7 +164,11 @@ def launch(pw):
 
 def serve():
     tmp = tempfile.mkdtemp(prefix="esitykset-")
-    for name, target in (("esitykset", EX), ("vendor", ROOT / "templates/vendor"), ("brand", ROOT / "assets/shared/brand"), ("pics", ROOT / "assets/shared/pics")):
+    os.mkdir(os.path.join(tmp, "esitykset"))          # the folder as the build makes it: the files as they are, and index.html with its cards (no preview pictures)
+    for f in EX.iterdir():
+        if f.name != "index.html": os.symlink(f, os.path.join(tmp, "esitykset", f.name))
+    (pathlib.Path(tmp) / "esitykset" / "index.html").write_text(esitykset.render_index(EX)[0], encoding="utf-8")
+    for name, target in (("vendor", ROOT / "templates/vendor"), ("brand", ROOT / "assets/shared/brand"), ("pics", ROOT / "assets/shared/pics")):
         if target.exists(): os.symlink(target, os.path.join(tmp, name))
     handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory=tmp)
     handler.log_message = lambda *a: None

@@ -328,6 +328,8 @@ jobs:
           python scripts/palautus_tasks.py
           ls site/tyokalut/arviointi-*.html
           echo "### Grading page for site/tyokalut/: $(( $(date +%s) - t0 )) s" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: the previews of the presentations (the first slide of each, fi and en, 480 px WebP into site/esitykset/esikatselu/, and the catalogue page again with them and with the dates of git; made, not committed; work queue 87.3)
+        run: python scripts/esitykset_esikatselut.py
       - uses: actions/upload-artifact@v4   # the site to open (a pull request: site-preview, 14 days) and, on main, the site ruukkilabra-deploy.yml publishes (site)
         with: { name: "${{ github.event_name == 'pull_request' && 'site-preview' || 'site' }}", path: fysiikkalabra/site, if-no-files-found: error, retention-days: 14 }
   checks-1:   # the sources: every check that needs no build and no browser run of its own (the first half of the former checks-1; the routine generator moved to checks-8 and -9, work queue 83.2)
@@ -825,6 +827,8 @@ jobs:
         working-directory: .
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12; the browser is the image's
       - run: python scripts/test_esitykset.py
+      - name: the catalogue of the presentations (cards equal presentations, planted faults, dates, previews in a browser; work queue 87.3)
+        run: python scripts/test_esitykset_katalogi.py
 
   figrow:   # test_fig_row.py: one browser, one page after another, 19-28 minutes as a step of checks-2 until 2026-12-03 (B 196); two jobs (--shard i/2) until 2026-12-15 (work queue 83 --shard: one of two took 20 minutes in a pull request run), now three (--shard i/3), each page in exactly one
     name: figure units ${{ matrix.shard }} (scripts/test_fig_row.py)
