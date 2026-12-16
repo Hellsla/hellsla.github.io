@@ -1,16 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 64a452d7610ae18a
+CONTENT-HASH: b73662d5c008530b
 
-Delta review of task s9 (points 12→15 p, weighting only). Only point values changed; no text.
+Delta review (Malusin laki poisto), scope: unit.md formula row I = I_0 cos^2 theta and its two explanation sentences removed from the Valo kaavat block and paragraph.
 
 ## Blocking
-None.
+None. The remaining symbols (c, f, lambda, T, b, n, v, alpha_1, alpha_2, d, k, thin-film 2nd) are all still defined. No leftover Malus, I_0 or analyser wording remains in the unit (grep). The grating-order and thin-film sentences are unchanged and read coherently after the removal.
 
 ## Polish
 None.
-
-## Checked
-- Recomputed: e1 = 120·8,0 mWb/0,40 s = 2,4 V; e3 = 120·3,0 mWb/0,20 s = 1,8 V; W = 0,288 J + 0,081 J = 0,369 J ≈ 0,37 J. Answers and tolerances unchanged and correct.
-- Parts a, b, c each 5 p; criteria sum 1+1+2+1, 1+1+2+1, 1+1+1+2 = 5 each, total 15 p.
-- Weighted criteria (calculation in a and b; communication criterion in c) are the demanding steps; each rubric criterion still matches what the task asks and the solution shows.
-- en and fi-easy have identical points to fi.
