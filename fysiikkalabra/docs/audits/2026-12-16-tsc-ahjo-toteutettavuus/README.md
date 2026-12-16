@@ -8,11 +8,12 @@ Mitään sivua, kurssisisältöä, skriptiä tai mallia ei muutettu.
 
 **Vahvistettu (opettaja, B 465, kirjaus tulossa `docs/hyvaksynnat.md`:een): Ahjossa on micro:bit, Raspberry Pi, Vernier-anturit ja 3D-tulostin ("nämä on").**
 Ainoa muu käytetty lähtö on se, mitä TSC-sivut jo sanovat tavallisina luokkahuonevälineinä (kupit, lämpömittari, viivain, mittakannu, ajastin, pöytälamppu, teippi, pahvi, paperi, taulukkolaskenta).
-**Ei vahvistettu eikä oleteta:** robotit (maarobotit, linjaa seuraava vaunu, robottialusta), kamerat, Arduino, muut kortit, ultraääni- tai etäisyysanturit, moottorit ja ohjaimet, aurinkokennot, volttimittarit, tuuletin, ilmanpaineanturi, voimamittari, määrät, mallit (esim. micro:bit V1 vai V2, mitkä Vernier-anturit ja mikä liitäntälaite), hinnat, toimitusajat ja saatavuus.
+**Päivitys (opettaja, B 467, kirjaus tulossa):** laitemäärät eivät ole rajoite (välineitä on riittävästi); **robottialusta on olemassa, tyyppiä ei kerrottu**; oppitunnin pituus 75 min on vahvistettu. Mallit ja versiot eivät silti ole tiedossa, eikä ilmanpaineanturia ole mainittu.
+**Ei vahvistettu eikä oleteta:** robottialustan tyyppi, moottorit ja anturit, kamerat, Arduino, muut kortit, ultraääni- tai etäisyysanturit, moottorit ja ohjaimet, aurinkokennot, volttimittarit, tuuletin, ilmanpaineanturi, voimamittari, määrät, mallit (esim. micro:bit V1 vai V2, mitkä Vernier-anturit ja mikä liitäntälaite), hinnat, toimitusajat ja saatavuus.
 Näistä ei kirjoiteta lupauksia; ne ovat kysymyksiä luvussa 7. Ei lupauksia rahoituksesta, matkoista tai opintopisteistä.
 Huom: kurssin lessonit 5 ja 7 puhuvat "boardista" (blueprintin hyväksytty linja "micro:bit tai Arduino"); vain micro:bit on vahvistettu.
 
-Lähtötiedot kurssista (sivuilta): 16 oppituntia × 75 min (blueprintin oletus A4, avoin); rakennus L7, testi L8, data L9; 4 vaihetta; lessonit 5, 6 ja 12 sanovat, ettei juottamista eikä lämmitystä (juottokolvi, liimapyssy, kuumailmapuhallin) ole; L7 `resources` sanoo 3D-tulostuksesta: "vain jos koulussa on tulostin ja opettaja sallii; tulostus on usein hitaampaa kuin oppitunti".
+Lähtötiedot kurssista (sivuilta): 16 oppituntia × 75 min (vahvistettu, B 467); rakennus L7, testi L8, data L9; 4 vaihetta; lessonit 5, 6 ja 12 sanovat, ettei juottamista eikä lämmitystä (juottokolvi, liimapyssy, kuumailmapuhallin) ole; L7 `resources` sanoo 3D-tulostuksesta: "vain jos koulussa on tulostin ja opettaja sallii; tulostus on usein hitaampaa kuin oppitunti".
 Projektisivut on tehty vain A1–A3:lle (PR #1503). B1–D3:sta on vain kortti (tutkimuskysymys) ja missionin johdanto; niiden välinetarpeet alla ovat **päätelmiä kortin kysymyksestä, ei sivun tekstiä**, ja ne on merkitty niin. Kun B–D-sivut tehdään (98.3b–d), niiden "What you need" -lista pitää tarkistaa tätä opasta vasten.
 
 ## 1. Välinematriisi
@@ -28,14 +29,14 @@ Merkinnät: **●** projektin tarvitsema ja vahvistettu laite / **○** hyödyll
 | **B1** Send a sensor up the hill | ○ kirjaus, mutta micro:bitissä ei ole ilmanpaineanturia (päätelmä) | ○ jos ilmanpaineanturi on | ○ vain jos Vernier-valikoimassa on ilmanpaine-/korkeusanturi | ○ kotelo | ● kirjauslomake, kerrosten/mäen korkeuden mittaus | ? ilmanpaineanturi (kortin ydin); ? korkeuden mittaus (mittanauha, rakennuksen portaat) |
 | **B2** Finland and Florida from space | – | ○ jos halutaan oma analyysiohjelma | – | – | ● tietokone ja avoin satelliittidata (verkkoyhteys) | – |
 | **B3** The strongest satellite frame | – | – | ○ voima-anturi, jos on | ○ kehysosat | ● pahvi, puutikut, teippi, liima, punnukset, vaaka, viivain | ? voima-anturi (muuten punnukset); ? 3D-tulostuksen aika |
-| **C1** Rover that dodges obstacles | ? ohjausaivot | ○ | – | ○ alusta/osat | ● pahvi/muovi esteet, mittanauha, ajastin | **? robottialusta, moottorit, ohjain, etäisyysanturi** (kortti sanoo "rover"; mikään ei ole vahvistettu) |
+| **C1** Rover that dodges obstacles | ○ ohjaus, jos alusta sallii | ○ | – | ○ osat | ● pahvi/muovi esteet, mittanauha, ajastin | ● robottialusta (olemassa, tyyppi ei tiedossa); **? etäisyysanturi ja ohjelmointitapa: kysymys** |
 | **C2** Map a disaster area | – | ○ | – | – | ● ruudukko (paperi/lattia), tietokone; **simulaatio** (kortti: "in a simulation") | – |
-| **C3** Deliver the load | ? | ○ | – | ○ vaunun osat | ● rata (teippi), kuorma, ajastin | **? vaunu, moottorit, linjasensori** |
+| **C3** Deliver the load | ○ | ○ | – | ○ osat | ● rata (teippi), kuorma, ajastin | ● robottialusta (olemassa, tyyppi ei tiedossa); **? linjasensori: kuuluuko alustaan, kysymys** |
 | **D1** Catch the faulty sensor | ○ datan tuotto | ○ analyysi Pythonilla | ○ datan tuotto | – | ● tietokone, taulukkolaskenta; data voi olla annettu tai A/B-projektien lokista | – |
 | **D2** The screen mission control needs | – | ○ näyttö/käyttöliittymä | – | – | ● paperi tai tietokone, ajastin, virhelaskenta | – |
 | **D3** Rules or AI? | – | ○ | – | – | ● taulukkolaskenta/skenaario | – |
 
-Luettavissa: kuusi projektia (A1, B2, C2, D1, D2, D3) toimii kokonaan tavallisilla välineillä ja tietokoneella; A2 ja A3 toimivat perusvälineillä ja varaversiolla, mutta täysi versio vaatii vahvistamattomia osia (A3: kenno ja mittari; A2: tuuletin); B1, B3, C1 ja C3 riippuvat laitteesta, jota ei ole vahvistettu tai jonka mallia ei tiedetä (B3 toimii punnuksilla).
+Luettavissa: kuusi projektia (A1, B2, C2, D1, D2, D3) toimii kokonaan tavallisilla välineillä ja tietokoneella; A2 ja A3 toimivat perusvälineillä ja varaversiolla, mutta täysi versio vaatii vahvistamattomia osia (A3: kenno ja mittari; A2: tuuletin); B1 riippuu ilmanpaineanturista, jota ei ole mainittu; C1 ja C3 tehdään robottialustalla, jonka tyyppiä ei tiedetä (anturit ja ohjelmointitapa selviävät kysymyksellä 5); B3 toimii punnuksilla.
 Aloittelijaversiot (jokaiselle kortille vaatimus "vähintään yksi edullinen ja matalan kynnyksen versio", osio 6): A1–A3 sivuilla on; B1–D3:lle ehdotus luvussa 4.
 
 ## 2. Turvallisuus
@@ -60,7 +61,7 @@ Perusta: opettajan päätös B 463 kohta 4: **kaikki kokeet ovat turvallisia ja 
 
 ## 3. Aikataulu, rakennusaika ja opettajan valmistelu
 
-Rakennus ja testi mahtuvat kolmeen tuntiin: L7 (rakennus, 75 min), L8 (testi, 75 min) ja L9 (data); suunnittelu on L6. Ennen L7:ää projekti pitää olla valittu ja välineet paikalla.
+Rakennus ja testi mahtuvat kolmeen oppituntiin (75 min vahvistettu): L7 (rakennus, 75 min), L8 (testi, 75 min) ja L9 (data); suunnittelu on L6. Ennen L7:ää projekti pitää olla valittu ja välineet paikalla.
 Vain A1:lle sivu antaa luvut: yksi kierros 10 min jäähtymistä + noin 3 min täyttöä = noin 13 min; kolme ainetta + paljas kuppi × kolme toistoa = 12 ajoa; neljällä kupilla yhtä aikaa 3 kierrosta, noin 39 min, plus kuppien lämpötilan tasaantuminen kierrosten välillä. Tämä mahtuu yhteen testitunnin 75 minuutista, kun kupit on rakennettu etukäteen.
 Muiden projektien rakennus- ja testiaikoja sivuilla ei ole. Alla on **dokumentin laatijan arvio kortin ja A1–A3-sivujen rakenteesta, ei mittaus eikä vahvistettu aika**; merkittävät kohdat tulee tarkistaa kun B–D-sivut kirjoitetaan.
 
@@ -72,9 +73,9 @@ Muiden projektien rakennus- ja testiaikoja sivuilla ei ole. Alla on **dokumentin
 | B1 | Riippuu anturista (kortti; ei sivua) | Mittaus rakennuksessa/mäellä: aikaa liikkua | Ilmanpaineanturin hankinta tai korvaava versio; kirjausohjelma |
 | B2 | Ei rakennusta | Datan haku ja analyysi | Dataportaalin linkit (tarkistettava sivun kirjoituksessa), tietokoneet, verkkoyhteys |
 | B3 | Kevyt: kehys pahvista/tikuista | Kuormitustesti, punnukset | Materiaalierä, punnukset ja vaaka; (tulostetut osat etukäteen) |
-| C1 | **Tuntematon**: riippuu robottialustasta | Esteradan teko ja toistot | Robotti jos on; muuten simulaatio tai pappinen malli |
+| C1 | **Tuntematon**: riippuu alustan tyypistä ja ohjelmoinnista | Esteradan teko ja toistot | Alustan ohjelmapohja ja testaus ennen tuntia; varana simulaatio tai pahvimalli |
 | C2 | Ei rakennusta | Simulaatio ja reittivertailu | Ruudukko/ohjelmapohja |
-| C3 | **Tuntematon**: vaunu ja linjasensori | Rata ja toistot | Vaunu jos on; muuten malli |
+| C3 | **Tuntematon**: alusta ja linjan seuranta | Rata ja toistot | Alustan ohjelmapohja ja testaus ennen tuntia; varana simulaatio tai malli |
 | D1–D3 | Ei rakennusta | Datasarja, vertailu, laskenta | Annettu data tai A/B-lokit; taulukko- tai Python-pohja; D2:ssa käyttöliittymäluonnos |
 
 Opettajan valmistelun yhteinen osa: ryhmäjako ja projektien jako (jos ryhmät valitsevat samoja projekteja, välineet loppuvat; katso luku 5), laitteiden testaus ennen tuntia, ohjelmapohjat valmiiksi (micro:bitille L5 build A ja B).
@@ -91,17 +92,16 @@ Periaate (osio 6): yhden laitteen puute ei pysäytä ryhmää; jokaisesta projek
 | B1 | Ei ilmanpaineanturia: analysoidaan annettu tai julkaistu ilmanpaine–korkeus-datasarja; tai lasketaan odotettu muutos kerroksittain | Kuvaaja, mittaustarkkuuden pohdinta ("kuinka pieni muutos havaitaan") | Osin |
 | B2 | Ei puutu | – | Kyllä |
 | B3 | Ei 3D-tulostinta: pahvi/tikku/teippi-kehys; ei voima-anturia: punnuksilla | Rakennus, testaus rikkoutumiseen asti sopivalla kuormalla | Kyllä (suure on massa tai kuorma ennen taipumista) |
-| C1 | Ei robottia: **vain simulaatio** tai pahvirover, jota liikutetaan käsin ja jonka "päätökset" kirjataan sääntötaulukkoon | Suunnittelee havaintosäännön, vertaa toistoja | Osin: mittaus on simulaation/päätösten, ei fyysinen ajo |
+| C1 | Alusta ei sovellu (anturit/ohjelmointi) tai on varattu: **simulaatio** tai pahvirover, jota liikutetaan käsin ja jonka "päätökset" kirjataan sääntötaulukkoon | Suunnittelee havaintosäännön, vertaa toistoja | Osin: mittaus on simulaation/päätösten, ei fyysinen ajo |
 | C2 | Ei puutu (simulaatio) | – | Kyllä |
-| C3 | Ei vaunua: simulaatio tai käsin ajettu "vaunu", reitti ja kuorman pysyvyys ajastetaan | Reittivalinta, toistot | Osin |
+| C3 | Alusta ei sovellu tai on varattu: simulaatio tai käsin ajettu "vaunu", reitti ja kuorman pysyvyys ajastetaan | Reittivalinta, toistot | Osin |
 | D1–D3 | Ei puutu | – | Kyllä |
 
 **Yhteinen sääntö:** kortin tutkimuskysymys säilyy, ja tulos pysyy vertailukelpoisena toisen tiimin kanssa vain, jos vertailtavat tiimit käyttävät samaa mittaustapaa; muuten tulosvertailu rajataan (esim. vertaillaan suunnittelusääntöä, ei nopeutta).
 
 ## 5. Noin 30 opiskelijaa: ryhmät ja laitemäärä
 
-Annettua tietoa ryhmäkoosta, ryhmämäärästä, laitemääristä tai mallien määristä **ei ole**. Auditointi (osio 6) olettaa 6–10 ryhmää; tämä on **oletus, ei tieto** — oikea luku on opettajalta (kysymys 1–3).
-Laskusääntö, kun luvut selviävät: tarvittava määrä = ryhmien määrä × laitetta per ryhmä (alla), jos kaikki ryhmät tekevät samaa laitetta vaativaa projektia yhtä aikaa.
+Opettajan vastaus (B 467): **laitemäärät eivät ole rajoite, välineitä on riittävästi.** Tarkkoja määriä, ryhmämäärää tai malleja ei ole annettu, eikä niitä arvata; auditoinnin 6–10 ryhmää on oletus, ei tieto. Alla minimilaite per ryhmä näyttää, mitä yksi ryhmä tarvitsee, mutta määrä ei rajoita projektien valintaa. Laite, jonka mallia ei tiedetä (ilmanpaineanturi, robottialustan anturit), pysyy kysymyksenä.
 
 | Projekti | Minimilaite per ryhmä (sivuista tai kortista) | Lukumäärä jos kaikki valitsevat tämän |
 |---|---|---|
@@ -111,9 +111,9 @@ Laskusääntö, kun luvut selviävät: tarvittava määrä = ryhmien määrä ×
 | B1 | 1 ilmanpaineanturi (kortti) | 1 per ryhmä |
 | B2, C2, D1–D3 | Tietokone | 1 per ryhmä tai 1 per pari |
 | B3 | Ei laitetta; materiaali | – |
-| C1, C3 | 1 robotti/vaunu, jos fyysinen | 1 per ryhmä |
+| C1, C3 | 1 robottialusta (tyyppi ei tiedossa) | 1 per ryhmä |
 
-Laitemäärän ratkaisu, jos laite ei riitä: **jaa projektit** (sama laite vain 2–3 ryhmälle), käytä **vuorotteluaikataulua** (osa ryhmistä mittaa L8:n alussa, osa lopussa; muilla ryhmillä "data/analyysi"-työ) ja ota käyttöön luvun 4 varaversio. Näin yhden laitteen rajallinen saatavuus ei pysäytä koko ryhmää (osio 6).
+Varmuuden vuoksi (osio 6): jos jokin laite joskus loppuu kesken, käytä vuorottelua (osa ryhmistä mittaa L8:n alussa, osa lopussa, muut tekevät data-analyysiä) ja luvun 4 varaversiota, jotta yksi laite ei pysäytä ryhmää.
 Ryhmäkoko on kurssin sivuilla "team"; yksittäisiä rooleja (mission lead jne.) on jo kortteissa, joten kolmen–viiden hengen ryhmä sopii kaikkiin projekteihin, mutta tämä on luku sivuilta, ei vahvistettu ryhmäjako.
 
 ## 6. Mitä projekteja ei voi tehdä vain vahvistetuilla laitteilla
@@ -122,24 +122,20 @@ Vahvistetut: micro:bit, Raspberry Pi, Vernier-anturit, 3D-tulostin + tavalliset 
 
 - **Täysin tehtävissä jo nyt (mitään ei puutu):** A1, B2, C2, D1, D2, D3 (tavalliset välineet ja tietokone; A1 myös lämpömittarilla).
 - **Tehtävissä, mutta yksi osa on vahvistamaton:** A2 (tuuletin; LED korvaa, paperiaineisto toimii), A3 (kenno ja mittari; laskennallinen versio toimii).
-- **Ei tehtävissä fyysisesti pelkillä vahvistetuilla laitteilla:**
-  - **B1** (ilmanpaine): micro:bitissä ei ole ilmanpaineanturia; Vernierillä sellainen voi olla, mutta mallia ei tiedetä. Kysytään.
-  - **C1** ja **C3** (rover/linjaa seuraava vaunu): robottialustaa, moottoreita ja etäisyys- tai linjaanturia ei ole vahvistettu. 3D-tulostin voi tulostaa rungon, mutta ei tuota moottoreita eikä antureita. Ilman näitä projektit tehdään simulaationa tai pahvimallina (luku 4).
-  - **B3**: voima-anturi voi olla Vernier-anturi; punnukset riittävät, jos ei.
+- **Tehtävissä robottialustalla (B 467: alusta on olemassa, tyyppi ei tiedossa):** C1 (rover, esteiden väistö) ja C3 (linjaa seuraava vaunu). Oletus, ei tieto: alusta liikkuu ja on ohjelmoitavissa; esteen tunnistus (C1) ja linjan seuranta (C3) vaativat anturit, joiden olemassaolo on kysymys. Jos anturia ei ole, projekti tehdään yksinkertaisemmalla mittauksella (esim. ajoaika ja toistettavuus) tai luvun 4 varaversiolla.
+- **Ei tehtävissä micro:bitin omilla antureilla:** **B1** (ilmanpaine): micro:bitissä ei ole ilmanpaineanturia; Vernierillä sellainen voi olla, mutta ilmanpaineanturia ei ole mainittu. B1 pysyy tällaisena, kunnes anturi on mainittu.
+- **B3**: voima-anturi voi olla Vernier-anturi; punnukset riittävät, jos ei.
 - Tämä rajaus on voimassa vain, kunnes opettaja vahvistaa lisälaitteita; mitään tästä ei saa kirjoittaa projektisivuille lupauksena.
 
 ## 7. Kysymykset opettajalle
 
-(Lyhyt lista, ei oletuksia.)
+(Lyhyt lista. Vastatut poistettu B 467:n jälkeen: laitemäärät ja ryhmät eivät rajoita, robottialusta on olemassa, oppitunti on 75 min.)
 
-1. **Ryhmät:** montako ryhmää ja kuinka monta oppilasta per ryhmä (~30 oppilasta)? Tekevätkö kaikki ryhmät eri projektin vai valitseeko moni saman?
-2. **micro:bit:** montako, versio (V1/V2), ja onko liitäntäkortteja tai anturikortteja (valo, lämpötila, etäisyys, moottori)? Onko Arduinoa (blueprint hyväksyi "micro:bit tai Arduino", vain micro:bit on vahvistettu)?
-3. **Raspberry Pi:** montako, malli (esim. 4 vai 5), onko näyttöjä, näppäimistöjä ja virtalähteitä?
-4. **Vernier:** mitä anturimalleja ja mikä liitäntälaite? Erityisesti: lämpötila, ilmanpaine tai korkeus, jännite, voima?
-5. **3D-tulostin:** montako, materiaali, tulostusaika käytännössä, kuka saa käyttää ja kuka valvoo? Onko koulun vastuuhenkilöiden lupa jo olemassa tulostimen käytölle oppitunnilla?
-6. **Robotit:** onko ryhmille yhtään robottialustaa tai moottorilla ajettavaa vaunua (C1/C3)? Jos ei, hyväksytäänkö simulaatio/pahvimalli varaversioksi (luku 4)?
-7. **Aurinkokenno, volttimittari, tuuletin ja muut A2/A3-osat:** onko, vai hankitaanko; riittääkö laskennallinen A3-versio?
-8. **Ilmanpaine (B1):** onko ilmanpaineanturia; muuten saako B1 käyttää julkaistua dataa tai jättää B1:n mittauksen simulaation varaan?
-9. **Kellonajat:** pysyykö 16 × 75 min (blueprintin oletus A4) vai onko oppitunnin pituus eri? Onko valmistelu- ja rakennusaikaa oppituntien ulkopuolella (esim. A2:n päivän mittaus)?
-10. **Esivalmistelu:** tekeekö opettaja tai Ahjon henkilökunta etukäteen kannet, tulosteet, ohjelmapohjat?
-11. **Turvallisuus:** pitääkö 3D-tulostuksen, akkujen ja Pi:n käytölle odottaa koulun vastuuhenkilöiden hyväksyntää ennen kuin projektisivut mainitsevat niitä?
+1. **micro:bit:** versio (V1/V2) ja onko anturi- tai liitäntäkortteja? Onko Arduinoa (blueprint hyväksyi "micro:bit tai Arduino", vain micro:bit on vahvistettu)?
+2. **Raspberry Pi:** malli (esim. 4 vai 5), näytöt, näppäimistöt, virtalähteet?
+3. **Vernier:** mitkä anturimallit ja mikä liitäntälaite? Erityisesti lämpötila, ilmanpaine tai korkeus, jännite ja voima.
+4. **Ilmanpaineanturi (B1):** onko; jos ei, saako B1 käyttää julkaistua dataa?
+5. **Robottialusta (C1, C3):** mikä tyyppi, miten ohjelmoidaan, ja onko siinä tai sen kanssa etäisyysanturi (C1) ja linjasensori (C3)? Jos ei, riittääkö yksinkertaisempi mittaus tai simulaatio?
+6. **A2 ja A3:** onko aurinkokenno, vastuksia, volttimittari ja tuuletin, vai riittääkö laskennallinen A3 ja LED A2:ssa?
+7. **Turvallisuus ja 3D-tulostin:** kuka saa käyttää ja valvoa tulostinta, ja onko koulun vastuuhenkilöiden lupa jo olemassa sen käytölle oppitunnilla? Pitääkö akkujen ja Pi:n käytölle odottaa vastuuhenkilöiden hyväksyntää, ennen kuin projektisivut mainitsevat niitä?
+8. **Esivalmistelu:** tekeekö opettaja tai Ahjon henkilökunta etukäteen kannet, tulosteet ja ohjelmapohjat? Onko rakennus- ja mittausaikaa oppituntien ulkopuolella (esim. A2:n päivän mittaus)?
