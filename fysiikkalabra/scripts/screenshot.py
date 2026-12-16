@@ -1,4 +1,4 @@
-"""Readable screenshots of a built page for the reviewers. Usage: python scripts/screenshot.py <id> [--lang en|fi-easy] [--if-stale] [--no-build]
+"""Readable screenshots of a built page for the reviewers. Usage: python scripts/screenshot.py <id> [--lang en|fi-easy] [--if-stale] [--no-build] [--no-motion]
 
 <id> is a lesson, an investigation (fy10-jousivakio), a TVT guide (tvt-kuvaaja), a Sovella set (FY3-sovella) or a course
 unit (fy14-photoelectric, captured in its own language with every box open, its stages and its components). The
@@ -24,6 +24,8 @@ captures its questions need:
   open-exit-1280              the exit ticket with its answers open
   open-exercises[-Ln]-1280[-k]  every exercise level with every solution open
 (the open-* captures are what check_layout.py measures in its "open" state; look at them after a layout change)
+  sim-t25-390/-1280, -t50, -t100   the simulation running, at 25 %, 50 % and 100 % of one run (work queue 93; t0 is sim-<w>;
+                              scripts/sim_motion.py; --no-motion leaves them out; shots.md has a "Motion" line per width)
   stage-<id>-390[-k]          every inquiry stage, in tiles
   exp-<id>-390                every experiment after "Aseta alkutila": the sim beside its buttons and table
 
@@ -32,8 +34,9 @@ the browser; scripts/test_inquiry.py and scripts/test_sims.py already prove the 
 import hashlib, pathlib, shutil, subprocess, sys
 from playwright.sync_api import sync_playwright
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); from _browser import launch
-import courses
+import courses, sim_motion
 TILE = 1400
+MOTION = "--no-motion" not in sys.argv        # the simulation's running frames (work queue 93): extra captures, the initial state stays sim-<w>
 
 LANG = sys.argv[sys.argv.index("--lang") + 1] if "--lang" in sys.argv else courses.SOURCE_LANG   # a translation's page (preview/<lang>/)
 args = [a for i, a in enumerate(sys.argv[1:], 1) if not a.startswith("--") and sys.argv[i - 1] != "--lang"]
@@ -76,7 +79,7 @@ def stamp():
     h = hashlib.sha256(page_file.read_bytes())
     for f in sorted((courses.ROOT / "templates").rglob("*")):
         if f.is_file(): h.update(f.name.encode() + f.read_bytes())
-    return f"{hashes} page {h.hexdigest()[:16]}"
+    return f"{hashes} page {h.hexdigest()[:16]} motion {sim_motion.VERSION if MOTION else 0}"   # motion frames asked for or not, and how they are taken (work queue 93)
 
 
 OUT = review / "shots"
@@ -87,6 +90,7 @@ if OUT.exists(): shutil.rmtree(OUT)
 OUT.mkdir(parents=True)
 for old in review.glob(f"{lid}-*.png"): old.unlink()          # the full-page captures of the earlier script
 rows = []
+motion_notes, motion_cache = [], {}
 
 
 def save(pg, name, what, box=None, locator=None):
@@ -110,6 +114,27 @@ def save(pg, name, what, box=None, locator=None):
         rows.append((fname, what + (f" (part {k + 1}/{parts})" if parts > 1 else ""), w, hh))
 
 
+def motion(b, w, hgt):
+    """sim-t25-<w>, sim-t50-<w>, sim-t100-<w>: the sim running (scripts/sim_motion.py), on a page of its own so that the
+    captures that follow start from the page as it was. Only added captures: a failure here never stops the others."""
+    if not MOTION or not page_file.exists(): return
+    mp = b.new_page(viewport={"width": w, "height": TILE + 16})
+    try:
+        def reload():
+            mp.goto(page_file.resolve().as_uri()); mp.evaluate("try { localStorage.clear() } catch (e) {}"); mp.reload(); mp.wait_for_timeout(700)
+            mp.add_style_tag(content="header.top, nav.toc, nav.crumbs { visibility: hidden !important; }")
+            mp.locator("#sim").first.scroll_into_view_if_needed(); mp.wait_for_timeout(300)
+        n0 = len(rows)
+        frames, note = sim_motion.capture(mp, reload, lambda sfx, what: save(mp, f"sim-{sfx}-{w}", f"{what} (at {w} px)", locator=mp.locator("#sim").first), motion_cache)
+        saved = [r[0] for r in rows[n0:]]                         # what was really written: save() returns quietly when #sim is not visible
+        if saved: motion_notes.append(f"Motion, {w} px: {note}; frames saved: {len(saved)}")
+        else: motion_notes.append(f"No motion frames, {w} px: " + (note if not frames else "the captures were not saved (the sim was not visible)") + "; only the initial state is captured")
+    except Exception as e:
+        motion_notes.append(f"No motion frames, {w} px: failed ({type(e).__name__}: {str(e)[:120]}); only the initial state is captured")
+    finally:
+        mp.close()
+
+
 with sync_playwright() as pw:
     b = launch(pw)
     for w, hgt in ((390, 844), (1280, 900)):
@@ -125,7 +150,7 @@ with sync_playwright() as pw:
             if pg.locator(".intro").count(): save(pg, f"intro-{w}", f"the opening at {w} px", locator=pg.locator(".intro").first)
             for st in pg.locator("section.stage").all():
                 sid = st.get_attribute("id"); save(pg, f"stage-{sid}-{w}", f"stage {sid} at {w} px, every box open", locator=st)
-            if pg.locator("#sim").count(): save(pg, f"sim-{w}", f"simulation with controls and readout at {w} px", locator=pg.locator("#sim"))
+            if pg.locator("#sim").count(): save(pg, f"sim-{w}", f"simulation with controls and readout at {w} px", locator=pg.locator("#sim")); motion(b, w, hgt)
             for k, fx in enumerate(pg.locator(".fx").all()):
                 save(pg, f"fx-{k + 1}-{w}", f"component {k + 1} ({fx.get_attribute('data-fx')}) at {w} px", locator=fx)
             for sel, nm in ((".unit-credits", "credits"), (".unit-sources", "sources"), (".unit-teacher", "teacher")):
@@ -135,7 +160,7 @@ with sync_playwright() as pw:
             pg.evaluate("document.querySelectorAll('main details').forEach((d) => { d.open = true; })"); pg.wait_for_timeout(300)
             art = pg.locator("main article").first if pg.locator("main article").count() else pg.locator("main").first
             save(pg, f"page-{w}", f"the whole page at {w} px, every box open (teacher's notes included)", locator=art)
-        if pg.locator("#sim").count(): save(pg, f"sim-{w}", f"simulation with controls and readout at {w} px", locator=pg.locator("#sim"))
+        if pg.locator("#sim").count(): save(pg, f"sim-{w}", f"simulation with controls and readout at {w} px", locator=pg.locator("#sim")); motion(b, w, hgt)
         if w != 390:
             if pg.locator(".lab").count(): save(pg, f"lab-{w}", f"Tutki at {w} px: the simulation beside the experiments", locator=pg.locator(".lab").first)
             if pg.locator(".fig-row").count(): save(pg, f"fig-row-{w}", f"the first theory figure beside its paragraph at {w} px", locator=pg.locator(".fig-row").first)
@@ -205,6 +230,7 @@ lines = [f"# Screenshots of {lid} ({page_file.parent.name}/{page_file.name})", "
          "| file | shows | px | ≈ tokens |", "|---|---|---|---|"]
 lines += [f"| review/shots/{f} | {what} | {w}×{h} | {w * h // 750} |" for f, what, w, h in sheets]
 lines += [f"| review/shots/{f} | #{i + 1} {what} | {w}×{h} | {w * h // 750} |" for i, (f, what, w, h) in enumerate(rows)]
+if motion_notes: lines += [""] + motion_notes
 (review / "shots.md").write_text("\n".join(lines) + "\n")
 STAMP.write_text(stamp() + "\n")
 print(f"wrote {len(rows)} captures and {len(sheets)} contact sheet(s) to {OUT.relative_to(courses.ROOT)}/ and the list to {(review / 'shots.md').relative_to(courses.ROOT)}")
