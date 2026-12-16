@@ -43,7 +43,10 @@ for d in cat:
     check(f"card text:{d['id']}", all(d["title"][l].replace("&", "&amp;") in page and d["kysymys"][l] in page for l in ("fi", "en")))
     unit = ("scenes", "kohtausta") if d["kind"] == "scenes" else ("slides", "diaa")
     check(f"card count:{d['id']}", f'{d["slides"]} {unit[1]}</l-t>' in page.split(f'<li class="card" id="{d["id"]}"')[1].split('<li class="card"')[0])
-check("no Lue button before the reading mode", esitykset.LUE or "#lue" not in page)
+for d in cat:
+    card = page.split(f'<li class="card" id="{d["id"]}"')[1].split('<li class="card"')[0]
+    check(f"Lue button:{d['id']}", (f'href="{d["file"]}?tila=lue"' in card) == d["read"], "the Lue button is on the card of a presentation of kalvot.js and on no other")
+check("the Lue button is on every card of kalvot.js", sum(d["read"] for d in cat) >= 5)
 check("a group is written only when it has a presentation", all(page.count(f'id="g{g}"') == (1 if any(d["group"] == g for d in cat) else 0) for g in esitykset.GROUPS))
 check("no <img> without a preview", "<img" not in page)
 check("the page is one-language-per-<l-t>", len(re.findall(r'<l-t lang="fi"', page)) == len(re.findall(r'<l-t lang="en"', page)))

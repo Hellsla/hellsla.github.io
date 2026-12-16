@@ -7,6 +7,10 @@
    not the slide, and the keyboard reaches it (tabindex, a name from the slide's heading).
    Two languages: a deck that has <l-t lang> (or .L[lang]) pairs gets a language button. The page opens in its own
    language (<html lang>) unless the address says ?lang=fi or ?lang=en; kalvot.css hides the other language.
+   Addresses (work queue 87.4): #agentti is a slide by its id, #agentti/3 the slide with three steps shown, #7 and #7.3 (the old number form) still work; the address is
+   replaced, never pushed, so Back leaves the deck. Reading mode (button, L, ?tila=lue or #lue): every slide one under another, every step shown, a list of
+   the slides on top; the slide you were on stays in view when the mode is changed. Keys: shift+arrows a slide at a time, A all steps of the slide, R the steps
+   of the slide again from the first, L reading mode, Esc leaves reading mode. Nothing is stored; the language comes from the address or the page, never from memory.
    data-fi-alt / data-en-alt (also aria-label, title; on <html> data-fi-title, data-fi-description) carry the attributes. */
 (function () {
   'use strict';
@@ -16,8 +20,9 @@
   var own = (root.lang || 'fi').slice(0, 2) === 'en' ? 'en' : 'fi', lang = own;
   var two = !!document.querySelector('l-t,.L[lang]');
   var q = /[?&]lang=(fi|en)(&|$)/.exec(location.search); if (two && q) lang = q[1];
-  var TT = { en: { prev: 'Previous', next: 'Next', fs: 'Full screen', slide: 'Slide', of: 'of', role: 'slide', other: 'Suomeksi' },
-             fi: { prev: 'Edellinen', next: 'Seuraava', fs: 'Koko näyttö', slide: 'Dia', of: '/', role: 'dia', other: 'In English' } };
+  q = !!q;
+  var TT = { en: { prev: 'Previous', next: 'Next', fs: 'Full screen', slide: 'Slide', of: 'of', role: 'slide', other: 'Suomeksi', read: 'Read', present: 'Present', toc: 'Contents' },
+             fi: { prev: 'Edellinen', next: 'Seuraava', fs: 'Koko näyttö', slide: 'Dia', of: '/', role: 'dia', other: 'In English', read: 'Lue', present: 'Esitä', toc: 'Sisällys' } };
   var T = TT[lang];
 
   // the steps of a slide, in order; elements with the same data-f form one step
@@ -40,15 +45,31 @@
   // the control row
   var bar = document.createElement('div'); bar.className = 'bar';
   function btn(label, text, cls) { var b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-label', label); b.title = label; b.textContent = text; if (cls) b.className = cls; return b; }
-  var bPrev = btn(T.prev, '‹'), bNext = btn(T.next, '›', 'pri'), bFs = btn(T.fs, '⛶'), bLang = btn('', '', 'lng');
+  var bPrev = btn(T.prev, '‹'), bNext = btn(T.next, '›', 'pri'), bFs = btn(T.fs, '⛶'), bLang = btn('', '', 'lng'), bMode = btn('', '', 'kv-mode');
   var num = document.createElement('span'); num.className = 'num2'; num.setAttribute('aria-live', 'polite');
   var prog = document.createElement('div'); prog.className = 'prog'; prog.setAttribute('aria-hidden', 'true'); var progI = document.createElement('i'); prog.appendChild(progI);
   var ttl = document.createElement('span'); ttl.className = 'ttl';
   [bPrev, num, bNext, prog, ttl].forEach(function (e) { bar.appendChild(e); });
   if (two) bar.appendChild(bLang);
+  bar.appendChild(bMode);
   if (wrap.requestFullscreen) bar.appendChild(bFs);
   wrap.appendChild(bar);
 
+  // the address: ?lang (when the page was opened with one) and ?tila=lue are kept, the slide is its id (or its number when it has none), a step after a slash
+  function slideKey(j) { return S[j].id || String(j + 1); }
+  var booting = !location.hash;      // a page opened without a slide in the address stays without one until the reader moves (a fragment would scroll the page to the slide in reading mode)
+  function addr() {
+    if (booting) return;
+    var p = []; if (two && q) p.push('lang=' + lang); if (reading) p.push('tila=lue');
+    try { history.replaceState(null, '', (p.length ? '?' + p.join('&') : location.pathname.replace(/^.*\//, '') || location.pathname) + '#' + slideKey(i) + (!reading && shown[i] > 0 ? '/' + shown[i] : '')); } catch (e) {}
+  }
+  var reading = false, ids = {}; S.forEach(function (s, j) { if (s.id) ids[s.id] = j; });
+  // #id, #id/3, #7, #7.3 -> {j: slide index, k: steps} or null
+  function parseHash() {
+    var m = /^#([A-Za-z][\w-]*|\d+)(?:[\/.](\d+))?$/.exec(location.hash); if (!m) return null;
+    var j = /^\d+$/.test(m[1]) ? parseInt(m[1], 10) - 1 : (m[1] in ids ? ids[m[1]] : -1);
+    return j >= 0 && j < n ? { j: j, k: m[2] ? parseInt(m[2], 10) : 0 } : null;
+  }
   function show(k, dir) {
     var old = i; i = Math.max(0, Math.min(n - 1, k));
     S.forEach(function (s, j) {
@@ -65,7 +86,7 @@
     progI.style.width = (n > 1 ? (i / (n - 1)) * 100 : 100) + '%';
     bPrev.disabled = i === 0 && shown[i] === 0;
     bNext.disabled = i === n - 1 && shown[i] === ST[i].length;
-    try { history.replaceState(null, '', '#' + (i + 1)); } catch (e) {}
+    addr();
     if (phone.matches && i !== old) window.scrollTo(0, 0);
     fit();
   }
@@ -123,7 +144,7 @@
     var t = root.getAttribute('data-' + lang + '-title'); if (t) document.title = 'Ruukkilabra | ' + t;
     var d = root.getAttribute('data-' + lang + '-description'), m = document.querySelector('meta[name="description"]'); if (d && m) m.content = d;
     ttl.textContent = document.title.replace(/^Ruukkilabra \| /, '');
-    label(bPrev, T.prev); label(bNext, T.next); label(bFs, T.fs);
+    label(bPrev, T.prev); label(bNext, T.next); label(bFs, T.fs); modeLabel(); tocTitle();
     bLang.textContent = T.other; bLang.setAttribute('lang', lang === 'fi' ? 'en' : 'fi');
     S.forEach(function (s, j) { s.setAttribute('aria-roledescription', T.role); if (!s.hasAttribute('aria-label') || s.kalvotLabel) { s.kalvotLabel = true; s.setAttribute('aria-label', T.slide + ' ' + (j + 1)); } });
     // links to the list of presentations and to other decks keep the language
@@ -135,8 +156,48 @@
       var u = f.getAttribute('data-src').replace(/[?&]lang=(fi|en)/, ''); u += (u.indexOf('?') < 0 ? '?' : '&') + 'lang=' + lang;
       f.setAttribute('data-src', u); if (push && f.getAttribute('src')) f.src = u;
     });
-    if (push) { try { history.replaceState(null, '', '?lang=' + lang + '#' + (i + 1)); } catch (e) {} show(i, 1); }
+    if (push) { q = true; show(i, 1); }
   }
+  // reading mode: the same slides as a page (kalvot.css without the .js class: every slide under the last, every step shown), with a list of the slides on top
+  var toc = document.createElement('nav'), tocH = document.createElement('p'), tocL = document.createElement('ol');
+  toc.className = 'kv-toc'; tocH.className = 'kv-toc-h'; toc.hidden = true; toc.appendChild(tocH); toc.appendChild(tocL);
+  S.forEach(function (s, j) {
+    if (!s.id) s.id = 'kv-s' + (j + 1);
+    ids[s.id] = j;
+    var h = s.querySelector('h1,h2'), a = document.createElement('a'); a.href = '#' + s.id;
+    if (h) [].forEach.call(h.childNodes, function (c) { var d = c.cloneNode(true); if (d.removeAttribute) d.removeAttribute('id'); a.appendChild(d); });
+    else a.textContent = String(j + 1);
+    a.addEventListener('click', function (ev) { ev.preventDefault(); here(j); });
+    var li = document.createElement('li'); li.appendChild(a); tocL.appendChild(li);
+  });
+  stage.parentNode.insertBefore(toc, stage);
+  function tocTitle() { tocH.textContent = T.toc; toc.setAttribute('aria-label', T.toc); }
+  function modeLabel() { var t = reading ? T.present : T.read; bMode.textContent = t; label(bMode, t); bMode.setAttribute('aria-pressed', reading ? 'true' : 'false'); }
+  function here(j) { i = j; addr(); var e = S[j]; if (e.scrollIntoView) e.scrollIntoView({ block: 'start' }); }
+  // the slide at the top of the window: where the reader is when reading mode is left
+  function topSlide() {
+    var best = 0; S.forEach(function (s, j) { if (s.getBoundingClientRect().top <= window.innerHeight * 0.4) best = j; });
+    if (!canScroll(1) && S[n - 1].getBoundingClientRect().top < window.innerHeight * 0.9) best = n - 1;   // the end of the page: the last slide, however short
+    return best;
+  }
+  function setReading(on, to, top) {
+    if (on === reading) return;
+    var at = on ? i : topSlide();
+    reading = on; root.classList.toggle('kv-read', on); toc.hidden = !on;
+    if (on) {
+      root.classList.remove('js');
+      S.forEach(function (s) { s.setAttribute('aria-hidden', 'false'); if ('inert' in s) s.inert = false; s.classList.remove('cur', 'back'); });
+      S.forEach(function (s, j) { ST[j].forEach(function (g) { g.forEach(function (e) { e.classList.add('on'); }); }); shown[j] = ST[j].length; });
+      modeLabel(); i = to === undefined ? at : to; addr();
+      S.forEach(function (s) { [].forEach.call(s.querySelectorAll('svg[viewBox]'), fitSvg); markScrollers(s); });
+      if (top) window.scrollTo(0, 0); else S[i].scrollIntoView({ block: 'start' });
+    } else {
+      root.classList.add('js'); window.scrollTo(0, 0);
+      S.forEach(function (s, j) { shown[j] = 0; ST[j].forEach(function (g) { g.forEach(function (e) { e.classList.remove('on'); }); }); });
+      modeLabel(); i = -1; show(to === undefined ? at : to, 0);
+    }
+  }
+  bMode.onclick = function () { setReading(!reading); };
   bPrev.onclick = prev; bNext.onclick = next; bFs.onclick = fs;
   bLang.onclick = function () { setLang(lang === 'fi' ? 'en' : 'fi', true); };
   // can the card (or a focused box) still scroll in this direction? then the browser does it and the slide stays
@@ -153,8 +214,15 @@
     var t = e.target, tag = t && t.tagName, k = e.key;
     if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (t && t.isContentEditable)) return;
     if ((tag === 'BUTTON' || tag === 'A') && (k === ' ' || k === 'Enter')) return;
-    // shift is the browser's (a selection, shift+arrow) except shift+space, which goes back, and the F of caps lock
+    // shift is the browser's (a selection) except shift+space (back), shift+left and right (a whole slide) and the letters of caps lock
+    if (e.shiftKey && !/^(?: |ArrowLeft|ArrowRight|[A-Za-z])$/.test(k)) return;
+    if (k === 'l' || k === 'L') { setReading(!reading); e.preventDefault(); return; }
+    if (k === 'Escape') { if (reading) { setReading(false); e.preventDefault(); } return; }
+    if (reading) return;                                       // reading: the page scrolls like any page
+    if (e.shiftKey && (k === 'ArrowRight' || k === 'ArrowLeft')) { show(i + (k === 'ArrowRight' ? 1 : -1), 0); e.preventDefault(); return; }
     if (e.shiftKey && k !== ' ' && k !== 'F') return;
+    if (k === 'a' || k === 'A') { setSteps(i, ST[i].length); show(i, 1); e.preventDefault(); return; }
+    if (k === 'r' || k === 'R') { setSteps(i, 0); show(i, 1); e.preventDefault(); return; }
     var back = k === 'ArrowLeft' || k === 'PageUp' || k === 'ArrowUp' || (k === ' ' && e.shiftKey);
     var fwd = !back && (k === 'ArrowRight' || k === 'PageDown' || k === ' ' || k === 'ArrowDown');
     if (!back && !fwd) {
@@ -188,10 +256,17 @@
     if (Math.abs(dx) > 60 && Math.abs(dx) > 2 * Math.abs(dy)) { if (dx < 0) next(); else prev(); }
   }, { passive: true });
   stage.addEventListener('touchcancel', function () { x0 = null; }, { passive: true });
-  window.addEventListener('hashchange', function () { var h = parseInt(location.hash.slice(1), 10); if (h > 0 && h - 1 !== i) show(h - 1, 0); });
+  window.addEventListener('hashchange', function () {
+    if (location.hash === '#lue') { setReading(true); return; }
+    var a = parseHash(); if (!a) return;
+    if (reading) { here(a.j); return; }
+    if (a.j !== i) show(a.j, 0); if (a.k) { setSteps(i, a.k); show(i, 1); }
+  });
 
   setLang(lang, false);
-  var h = parseInt(location.hash.slice(1), 10);
-  i = -1; show(h > 0 ? h - 1 : 0, 0);
+  var h0 = parseHash(), want = /[?&]tila=lue(&|$)/.test(location.search) || location.hash === '#lue';
+  i = -1; show(h0 ? h0.j : 0, 0); if (h0 && h0.k) { setSteps(i, h0.k); show(i, 1); }
+  if (want) setReading(true, h0 ? h0.j : 0, !h0);
+  booting = false;
   window.kalvot = { show: function (k, all) { show(k, 0); if (all) setSteps(i, ST[i].length); }, count: n, next: next, prev: prev };
 })();

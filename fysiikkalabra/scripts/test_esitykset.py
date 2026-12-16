@@ -270,7 +270,9 @@ def browser(names, base, widths, update=False, update_known=False):
             check(f"backlink:{n}", back == "index.html?lang=en", str(back))
             p.click("#lang, .lng"); p.wait_for_timeout(500)
             url = p.evaluate("() => location.search + location.hash"); cur = p.evaluate(STATE).split("|")[0]
-            check(f"langkeeps:{n}", cur == "5" and p.evaluate("document.documentElement.lang") == "fi" and url.endswith("#5"), f"slide {cur}, address {url!r}")
+            sid5 = p.evaluate("() => document.querySelectorAll('.slide')[4].id")
+            check(f"langkeeps:{n}", cur == "5" and p.evaluate("document.documentElement.lang") == "fi" and url.endswith("#" + (sid5 or "5")), f"slide {cur}, address {url!r}")
+            if k == "kalvot": check_routes(b, base, n)
             if k == "kalvot":
                 p.emulate_media(media="print"); pdf = p.pdf(width="1280px", height="720px", print_background=True)
                 pages = len(re.findall(rb"/Type\s*/Page[^s]", pdf))
@@ -303,6 +305,69 @@ def check_swipes(ctx, page, base, n, lang, ms):
         swipe(ctx, page, pos[0], pos[1], -200)
         now = page.evaluate(STATE)
         check(f"swipe:{n}#{s}", now == before, f"the state changed from {before} to {now} (slide|reveal steps shown)")
+
+
+def check_routes(b, base, n):
+    """87.4: addresses by id and by number, steps in the address, reading mode (every slide, every step, the contents, the place kept), the keys."""
+    ctx = b.new_context(viewport={"width": 1280, "height": 720}, reduced_motion="reduce"); p = ctx.new_page(); p.goto(f"{base}{n}.html"); p.wait_for_timeout(300)
+    ids = p.evaluate("() => [...document.querySelectorAll('.slide')].map(s => s.id)"); N = len(ids)
+    check(f"ids:{n}", all(ids) and len(set(ids)) == N and all(not re.fullmatch(r"\d+", x) for x in ids), "every slide has its own id")
+    for i in (1, N // 2, N):                             # old number form, id form, both languages
+        for lang in ("fi", "en"):
+            for h in (f"#{i}", f"#{ids[i - 1]}"):
+                p.goto(f"{base}{n}.html?lang={lang}{h}"); p.wait_for_timeout(150)
+                check(f"route:{n}:{lang}{h}", p.evaluate(STATE).split("|")[0] == str(i) and p.evaluate("document.documentElement.lang") == lang, p.evaluate(STATE))
+    st = p.evaluate("() => [...document.querySelectorAll('.slide')].map(s => new Set([...s.querySelectorAll('.f')].map((e, j) => e.getAttribute('data-f') ?? 'x' + j)).size)")
+    j = next((x for x, c in enumerate(st) if c >= 2), None)
+    if j is not None:
+        p.goto(f"{base}{n}.html#{ids[j]}/2"); p.wait_for_timeout(150)
+        check(f"route-step:{n}", p.evaluate(STATE).split("|")[0] == str(j + 1) and p.evaluate("document.querySelector('.slide.cur').querySelectorAll('.f.on').length") >= 2, p.evaluate(STATE))
+        p.goto(f"{base}{n}.html#{j + 1}.2"); p.wait_for_timeout(150)
+        check(f"route-old-step:{n}", p.evaluate(STATE).split("|")[0] == str(j + 1), p.evaluate(STATE))
+    p.goto("about:blank"); p.goto(f"{base}{n}.html#nothing-like-this"); p.wait_for_timeout(150)
+    check(f"route-unknown:{n}", p.evaluate(STATE).split("|")[0] == "1", "an address that names no slide opens the first")
+    p.goto(f"{base}{n}.html?lang=en#{ids[2]}"); p.wait_for_timeout(150); p.keyboard.press("Shift+ArrowRight"); p.wait_for_timeout(100)
+    check(f"key-shift-arrow:{n}", p.evaluate(STATE).split("|")[0] == "4", p.evaluate(STATE))
+    p.keyboard.press("a"); p.wait_for_timeout(100)
+    check(f"key-A:{n}", p.evaluate("() => { const c = document.querySelector('.slide.cur'); return c.querySelectorAll('.f').length === c.querySelectorAll('.f.on').length; }"))
+    p.keyboard.press("r"); p.wait_for_timeout(100)
+    check(f"key-R:{n}", p.evaluate("document.querySelector('.slide.cur').querySelectorAll('.f.on').length") == 0)
+    p.keyboard.press("Control+l"); p.wait_for_timeout(100)
+    check(f"key-modifier:{n}", p.evaluate("!document.documentElement.classList.contains('kv-read')"), "ctrl+L is the browser's")
+    # reading mode
+    p.goto(f"{base}{n}.html?lang=en#{ids[3]}"); p.wait_for_timeout(200); p.keyboard.press("l"); p.wait_for_timeout(300)
+    r = p.evaluate("""() => { const S = [...document.querySelectorAll('.slide')], d = document.documentElement;
+      const vis = S.every(s => getComputedStyle(s).display !== 'none' && getComputedStyle(s).visibility !== 'hidden' && s.getAttribute('aria-hidden') === 'false' && !s.inert);
+      const steps = [...document.querySelectorAll('.f')].every(e => getComputedStyle(e).visibility !== 'hidden' && getComputedStyle(e).opacity === '1');
+      const toc = document.querySelector('.kv-toc'), vt = [...toc.querySelectorAll('li')].filter(li => li.offsetParent && li.getBoundingClientRect().width > 0).length;
+      const top = S[3].getBoundingClientRect().top;
+      return {read: d.classList.contains('kv-read'), js: d.classList.contains('js'), vis, steps, toc: !toc.hidden, tocN: toc.querySelectorAll('li').length, vt, top, addr: location.search + location.hash, x: d.scrollWidth - d.clientWidth}; }""")
+    check(f"read-on:{n}", r["read"] and not r["js"] and r["vis"] and r["steps"] and r["toc"], str(r))
+    check(f"read-toc:{n}", r["tocN"] == N, f"{r['tocN']} entries for {N} slides")
+    check(f"read-keeps-place:{n}", abs(r["top"]) < 40, f"the slide is {r['top']:.0f} px from the top")
+    check(f"read-address:{n}", "tila=lue" in r["addr"] and "lang=en" in r["addr"] and r["addr"].endswith("#" + ids[3]), r["addr"])
+    check(f"read-no-sideways-scroll:{n}", r["x"] <= 1, f"{r['x']} px")
+    p.click(f".kv-toc li:nth-child({N}) a"); p.wait_for_timeout(300)
+    check(f"read-toc-link:{n}", p.evaluate(f"() => Math.abs(document.getElementById({ids[-1]!r}).getBoundingClientRect().top) < 60 || document.documentElement.scrollTop + innerHeight >= document.documentElement.scrollHeight - 2"))
+    p.keyboard.press("l"); p.wait_for_timeout(400)
+    cur = p.evaluate(STATE).split("|")[0]; back = p.evaluate("() => [document.documentElement.classList.contains('js'), document.documentElement.classList.contains('kv-read'), location.search]")
+    check(f"read-off:{n}", back[0] and not back[1] and cur == str(N) and "tila" not in back[2], f"{cur} of {N}, {back}")
+    p.goto(f"{base}{n}.html?tila=lue#{ids[1]}"); p.wait_for_timeout(300)
+    check(f"read-from-address:{n}", p.evaluate("document.documentElement.classList.contains('kv-read')") and abs(p.evaluate(f"document.getElementById({ids[1]!r}).getBoundingClientRect().top")) < 40)
+    p.goto(f"{base}{n}.html#lue"); p.wait_for_timeout(300)
+    check(f"read-hash-lue:{n}", p.evaluate("document.documentElement.classList.contains('kv-read')"))
+    p.keyboard.press("Escape"); p.wait_for_timeout(300)
+    check(f"read-escape:{n}", p.evaluate("!document.documentElement.classList.contains('kv-read')"))
+    ctx.close()
+    for w, h in ((390, 844), (1920, 1080)):
+        ctx = b.new_context(viewport={"width": w, "height": h}, reduced_motion="reduce", has_touch=w < 760, is_mobile=w < 760); p = ctx.new_page(); errs = []
+        p.on("pageerror", lambda e: errs.append(str(e)))
+        p.goto(f"{base}{n}.html?tila=lue"); p.wait_for_timeout(400)
+        o = p.evaluate("""() => { const d = document.documentElement; const bad = [];
+          document.querySelectorAll('.slide').forEach((s, j) => { const r = s.getBoundingClientRect(); if (r.right > d.clientWidth + 1) bad.push(j + 1); });
+          return {x: d.scrollWidth - d.clientWidth, bad}; }""")
+        check(f"read-fit:{n}:{w}", o["x"] <= 1 and not o["bad"] and not errs, f"{o} {errs[:2]}", measure=len(o["bad"]))
+        ctx.close()
 
 
 def selftest():
