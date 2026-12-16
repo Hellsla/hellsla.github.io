@@ -666,6 +666,22 @@
   },
   {
    "type": "lista",
+   "id": "eight-shows",
+   "title": "The big question: what you can now show",
+   "lead": "Use your Mission Log, your before-and-after table, your article and your story. Choose one example from your own work for each point.",
+   "items": [
+    "Which physics I learned, and where I used it.",
+    "Which problem I worked on.",
+    "What I designed and built.",
+    "What I measured.",
+    "How my measurements changed my solution.",
+    "Who could benefit from my solution.",
+    "What I learned about working with a team in another place, or with another team in my own school if there was no partner school.",
+    "How I can explain my results in English."
+   ]
+  },
+  {
+   "type": "lista",
    "id": "exit",
    "title": "Check yourself",
    "items": [
@@ -852,6 +868,7 @@
    "blocks": [
     "wrapup",
     "selfcheck",
+    "eight-shows",
     "exit",
     "sol-check",
     "homework",
