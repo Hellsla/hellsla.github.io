@@ -1,12 +1,14 @@
-VERDICT: FAIL
-CONTENT-HASH: 8d21cf926a279f1e
+VERDICT: PASS
+CONTENT-HASH: 93871b9616c903f2
 
 ## Blocking
-- [Major] unit.md line 13 (Essential background, under "The proton–proton chain") — both inline formulas are written with doubled backslashes: `${\\Delta m = E_\\text{b}/c^2}$` and `${Q = \\Delta m \\cdot c^2}$`. Every other inline formula in the unit uses single backslashes (`$\frac{3}{2}kT$`); in LaTeX `\\` is a line break, so this renders as broken maths (a break plus the word "Delta", `\text` lost) at the very point the paragraph introduces the notation — fix: write `$\Delta m = E_\text{b}/c^2$` and `$Q = \Delta m \cdot c^2$` (single backslashes; the `${...}$` brace form is for figure labels). I could not render the page to confirm, so rebuild and look at it after the fix.
+None.
 
 ## Polish
-- [Minor] unit.md line 13 — the sibling chapter (fy14-binding-energy) calls the binding energy $B$, here it is $E_\text{b}$; the paragraph is otherwise clear and reads well as a short lead before the figure, but the symbol should match or be named once ("also written $B$").
-- [Minor] the paragraph is one dense block of about 110 words before the figure; splitting it after "$E_\text{b}/c^2$" would help a phone reader.
+- No browser was available, so rendering was not viewed; judged from source only.
 
 ## Checked
-- No captures could be made (scripts/screenshot.py needs playwright, not installed). Judged from git diff origin/main and the source files only. The new paragraph and the inquiry.json changes were read; I compared its formula syntax with the rest of unit.md.
+- Source check: the formulas are written ${\Delta m = B/c^2}$ and ${Q = \Delta m \cdot c^2}$, the same display-brace style other unit.md files use (e.g. ${q_1 = 2e}$, ${E = hf}$).
+- No doubled backslashes in unit.md (grep for two consecutive backslashes: 0 hits).
+- Inline $B$ and $Q$ are normal inline math; bold and italics are balanced.
+- Layout: three short paragraphs before the pp-chain figure; no lists or tables added, so no layout risk from source.
