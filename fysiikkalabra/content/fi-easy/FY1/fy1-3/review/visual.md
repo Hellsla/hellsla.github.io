@@ -1,20 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 2c086dd0b6d113ad
+CONTENT-HASH: 72050bcdae1493f7
 
 ## Blocking
 (none)
 
 ## Polish
 - [Minor] sim control "Nopeus" — still plain text beside LaTeX labels (carried); write $\text{Nopeus}$ on the next edit.
-- [Minor] sim canvas, 40 readings — the mean line passes over the dots of the central stack; harmless, pre-existing, the highlight on the latest dot keeps it readable.
+- [Minor] sim canvas, 40 readings — the mean line passes over the dots of the central stack (carried, harmless).
 
 ## Checked
-- Delta: only sim.js drawing (lab table, wall, shadows, shaded ball, stopwatch, white plot card, halo and highlight on dots, speed streaks and ring while running).
-- fy1-3-sim-390.png and fy1-3-sim-1280.png: scene, readout and controls intact, labels still LaTeX, nothing clipped or overflowing.
-- fi-easy-fy1-3-extra-390-run.png: the speed streaks sit behind the ball, the stopwatch counts, the T and mean labels are clear, and the latest dot stands out in orange with its ring.
-- fi-easy-fy1-3-extra-390-sys40.png: the dense stack is legible, with distinct dots and a clear true-value line T and mean line.
-- fi-easy-fy1-3-extra-1280-n20.png: clean at the wide width, and the plot card and axis ticks are crisp. The corner button cut off in the capture is a crop edge, not a defect.
-- The new decoration is restrained and does not obscure data or labels. Positions and colours are unchanged: blue dots, orange latest reading, green T.
+- Delta: sim.js only; the decimal sign in canvas LaTeX now follows the page language. In fi-easy it stays the decimal comma.
+- fy1-3-sim-390.png: scene, plot card, readout and controls intact. Decimal commas are unchanged and nothing is clipped.
+- fy1-3-sim-t100-1280.png: the run is intact at the wide width. Dots, mean line and T are legible, the latest dot is highlighted, and the readout and sliders are not clipped.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 4 · accessibility 4

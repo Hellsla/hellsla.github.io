@@ -1,20 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 9aae0151da4954bd
+CONTENT-HASH: 2c0d171856777383
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] simulation canvas, 390 px — the stopwatch caption (t_11, t_40) and the wall's faint horizontal line are small, but they are decoration and the main readings (stopwatch time, mean, T) stay legible — no action needed.
+- none
 
 ## Checked
-Delta: sim.js drawing only (laboratory scene, speed streaks, plot card, dot highlights).
-- fy1-3-sim-390.png and fy1-3-sim-1280.png: scene, plot card, controls and readout are intact, with nothing clipped and no overflow.
-- en-fy1-3-extra-390-run.png: the running state has a ball with streaks, an orange latest dot with a halo and the stopwatch reading. The green T line and the mean line stay readable.
-- en-fy1-3-extra-1280-sys40.png: 40 readings are stacked without overlapping labels. The dots stay distinct from the T and mean markers, and the orange latest dot is clear.
-- en-fy1-3-extra-360-n20.png: the layout holds at 360 px, and the axis labels and the $t$ (s) title are intact.
-- Colours: the ball is blue, the latest reading orange and T green, so they stay distinct. The mean line is ink, and nothing carries meaning by colour alone.
-- Page text, figures and formulas were not changed by the diff, so I did not reopen them.
+Delta: sim.js now takes the decimal sign from the page language, so I looked at what that changes in the English page.
+- fy1-3-sim-1280.png (initial state): the readout, stopwatch, axis ticks and $T$ and $\bar t$ labels all use a decimal point (`2.18 s`, `-0.220 s`, `0.000 s`). Nothing is clipped.
+- fy1-3-sim-t100-1280.png (10 readings): the same decimal point throughout. The dots, the orange latest dot, the green $T$ line and the mean line stay distinct and the labels do not overlap.
+- fy1-3-sim-t100-390.png: the layout holds at phone width. The readout wraps cleanly, the controls are intact, and the decimal point is consistent in the canvas and the readout.
+- The sim's figures, page text and formulas were not changed by the diff, so I did not reopen them.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish (English prose) 4 · accessibility 5

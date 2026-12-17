@@ -1,22 +1,24 @@
 VERDICT: PASS
-CONTENT-HASH: 54175025d00f903d
+CONTENT-HASH: 7a3ea44cfb0dfaf5
 
 ## Blocking
+None.
 
 ## Polish
-- inquiry.json check-3 criteria[3] — the fourth criterion ("mistä systemaattisen virheen voi huomata") is not asked by the prompt, so the student is graded on something the question did not request — add "ja mistä systemaattisen virheen voi huomata" to the prompt, or drop the criterion.
-- lesson.md "Kaava: Keskiarvo ja virhearvio" — one section carries five formulas (mean, range half, d/2, relative uncertainty, systematic correction). It fits an hour, but the part from "Lukeman epävarmuus" onward is dense and sits after the investigation, which does not practise it. Optional: a short pysähdy item on d/2 or on the correction.
-- inquiry.json exp-3 (optional) — the numeric answer 6,2 with tolerance 0,03 requires the student to divide two table values to three digits, and the hint spells out the numbers. A tolerance of about 0,3 would be fairer, since the point is "about six times".
-- lesson.md "Karkea virhe" — the topic gets no investigation, only one choice task (`karkea`) in Esimerkit and no check. That is enough for the goal, but a one-line mention in the exit ticket or a check would reinforce it.
-- lesson.md Ydinajatus — the paragraph on mittausvirhe/epävarmuus is about 110 words with six sentences on one idea; it could be split in two ("virhe" and "epävarmuus") for a phone reader.
+1. exp-1 intro asks for rows n = 1, 5 and 40, but pred-1 feedback already quotes "alle 0,01 s" and "-0,22 s". That is fine after commitment. The correct-option text of the exp-1 question gives away the pattern in the same sentence as the observation ("asettuu noin 0,25 s:iin"). The distractors are good, but a student can pick it without reading the table. Consider the plain wording "vaihteluvälin puolikas ei pienene".
+2. The sim shows the true time T (green dashed line) from the first frame. The model text says so. A student can still read the systematic error straight off the figure in exp-2, so the later "compare with a known reference" point is weaker. An optional "hide T" toggle would help.
+3. The thermometer data task ("data") is the only evidence of how a systematic error is noticed. It stands in Tutki without an `after` link from the conclusion's prerequisites. This works as it is; the conclusion could name it in `after`.
+4. check-2 (numeric): the answer is 2,08 %, but the solution rounds to "2 %" with tolerance 0,1. This is consistent with the rounding rule, but a student who types 2 is accepted only by tolerance. Say "yhden merkitsevän numeron tarkkuudella" in the prompt.
 
 ## Checked
-- Learning path: the hook (ten stopwatch times, one true time) leads to two predictions (the mean averages out random error; it does not average out systematic error). The theory comes after the evidence and answers the opening question: repeat and average, then compare with a reference value.
-- Retrieval of significant figures ties into the phenomenon (2,40 s); each distractor feedback repairs a real misconception.
-- Both experiments can refute their predictions: n is varied, sat and sys are locked, and min 3 rows are logged. Exp-1 separates "the mean settles" from "the range does not shrink". Exp-2 gives a numeric check of 0,30 s with mistake feedback.
-- The sim captures at 390 and 1280 px show picture, key readouts and sliders. Usage, assumptions and calculation sit behind closed boxes; the T line and mean line are labelled and not colour-only (the legend is in Käyttöohje).
-- Figures (error-types, range-half, zero-scale, example-plot) are legible, sit beside their paragraphs and are not answer-giving before the student acts. The error-types figure appears only in Teoria.
-- Worked example: seven stages with one step each. The numbers check (sum 19,09 s; ε = 3,8 %; 5 of 6 results inside the interval). Solutions of the transfer task and the checks follow the 7-step form; I recomputed the karkea and siirto numbers.
-- Data task (thermometer in ice water) and Etsi virhe test the repeatability/correctness distinction; the exit ticket tests the core idea (systematic vs random, correction, ε).
-- Finnish is correct and in glossary terms; the sim values are called model values; case after number+unit is fine.
-- Workload: 2 predictions, 2 core experiments, 1 data task, Esimerkit and 2 checks fit about an hour; the rest is optional.
+- Path: hook with the classroom phenomenon, retrieval of significant figures through the same situation, then two predictions that experiments 1 and 2 can refute, each with the pre-committed `min` 3.
+- Variable control: sat and sys are locked while n varies in exp-1 and exp-2. exp-3 (optional) varies sat with n and sys locked.
+- Each distractor is a real misconception: errors accumulate, the mean converges to the true value, repeats remove everything. Feedback repairs it with the model's own numbers. Option wording does not reveal the answer before the student commits.
+- The conclusion explain criteria are observable and match the prompt. check-3 has a model answer and criteria that match what it asks. The three checks cover concept, calculation and explanation. The resolution-versus-uncertainty check (check-c2) tests a documented misconception.
+- Slot goals are covered: gross, random and systematic error; repeatability; correction of a systematic error; reading uncertainty; relative uncertainty. Workload is about one lesson (optional exp-3, "Etsi virhe" skippable).
+- Staged worked example with seven stages, symbolic before numeric. The "Järkevyys" stage notes the outlier at 3,31 s and that repeats reveal only random error.
+- Figures seen at 390 px: hero (classroom, ten stopwatches), error-types (scale-true, two rows), range-half, zero-scale, example-plot. They are legible and uncluttered, and the label text is LaTeX. Colour is paired with position and labels.
+- Sim at 390 px: picture, controls and key values show. Usage, assumptions and calculation sit in closed boxes and the visible lead is under 30 words. Values are named model values.
+- Finnish reads well. Terms match the glossary: mittausvirhe, karkea virhe, toistettavuus, oikeellisuus.
+- The exit ticket's three questions are consistent with the lesson (0,5 g correction, 19,9 g; 2 %).
+- Hash unchanged at the end.
