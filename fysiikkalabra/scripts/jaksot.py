@@ -335,7 +335,7 @@ SIM_LEAD_WORDS = 30   # a simulation card's visible lead (inquiry.LEAD_WORDS)
 SIM_NAME = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 SIMS = ROOT / "assets" / "sims"   # a unit's simulations: assets/sims/<unit id>/<name>/
 PICS = "kuvat"
-PAIR_SIZES = "(min-width: 44rem) 50vw, 100vw"   # a pair's pictures: half the page on a wide screen
+PAIR_SIZES = "(min-width: 44rem) 60vw, 100vw"   # a pair's pictures: the wider one takes about 55 % of the page on a wide screen (CI check_tsc_audit: shown width must not pass the file's)
 PIC_SIZES = ("small", "medium", "default")   # kuva "size" (71.7a): small ~22 rem, medium ~32 rem, default = as before
 RASTER = (".jpg", ".jpeg", ".png", ".webp")
 PIC_DIR = "pics/jaksot"        # where build.py puts a unit's raster pictures: pics/jaksot/<unit id>/<file>
