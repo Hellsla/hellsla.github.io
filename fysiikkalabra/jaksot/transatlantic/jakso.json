@@ -488,7 +488,8 @@
               "image": {
                 "file": "proj-b1.svg",
                 "alt": "A hillside rising to the right with a small sensor box on a post near the bottom and another near the top, and a round pressure gauge in the upper left corner."
-              }
+              },
+              "href": "transatlantic-project-b1.html"
             },
             {
               "title": "B2 · Finland and Florida from space",
@@ -496,7 +497,8 @@
               "image": {
                 "file": "proj-b2.svg",
                 "alt": "A satellite with two solar panels above a curved planet. Two dashed lines run down to a snowflake on the left, standing for Finland, and a hurricane spiral on the right, standing for Florida."
-              }
+              },
+              "href": "transatlantic-project-b2.html"
             },
             {
               "title": "B3 · The strongest satellite frame",
@@ -504,7 +506,8 @@
               "image": {
                 "file": "proj-b3.svg",
                 "alt": "A cube-shaped frame made of bars with crossbraces on its front face and a dot at each joint. A downward arrow presses on the top, and a thick line below stands for the base."
-              }
+              },
+              "href": "transatlantic-project-b3.html"
             }
           ]
         },
@@ -1792,6 +1795,917 @@
             {
               "title": "Mission Projects: all twelve projects",
               "href": "transatlantic-mission-projects.html#mission-a"
+            },
+            {
+              "title": "Lesson 6 · Mission Design",
+              "href": "transatlantic-lesson-6.html"
+            },
+            {
+              "title": "Flight Plan: all 16 lessons",
+              "href": "transatlantic-flight-plan.html"
+            },
+            {
+              "title": "Lesson 7 · Engineering Lab I: Build",
+              "href": "transatlantic-lesson-7.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "transatlantic-project-b1.html",
+      "nav": "B1 · Send a sensor up the hill",
+      "menu": false,
+      "title": "B1 · Send a sensor up the hill",
+      "lead": "Measure how air pressure changes with height in a building or on a hill, find out how small a change your sensor can detect and design what a payload needs to record it.",
+      "blocks": [
+        {
+          "type": "teksti",
+          "id": "briefing",
+          "title": "Mission briefing",
+          "text": [
+            "You are the payload team of a small satellite company. A payload is the part of a satellite or a rocket that does the measuring, and your customer wants one that records air pressure while it rises. Before anything flies, you test the idea on a staircase or a hill: if your sensor cannot see the pressure change over a few metres, it will not do the job.",
+            "The same problem is on Earth. Weather stations and phones use air pressure to follow the weather and to estimate height. A sensor that detects a small change tells you more, and knowing how small a change it can detect tells you how far to trust it."
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "question",
+          "title": "Research question",
+          "lead": "How does air pressure change with height in a building or on a hill, and how small a change can your sensor detect?",
+          "items": [
+            "You measure: the air pressure $p$ in $\\text{hPa}$ at known heights, and the spread of repeated readings at one height. Why: The change per metre is the answer to the first part, and the spread of repeated readings shows how small a change you can trust.",
+            "You change: the height $h$ above the lowest point, in $\\text{m}$. Why: Height is the one thing the question asks about.",
+            "You keep the same: the sensor, its warm-up time, its temperature as far as you can, the way you read it and the time between readings. Why: A different sensor or a rushed reading would look like a change of pressure.",
+            "You cannot control: the weather: the pressure also changes with time. Why: Go up and down quickly and read the bottom again at the end. If the bottom reading has changed, the weather moved during your test, and you must say so."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "background",
+          "summary": "Scientific background",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Air has weight. At any height, the air pressure comes from the weight of the air above. Higher up there is less air above, so the pressure is lower. Near the ground the air is nearly the same density over a few metres, so the pressure falls by about the same amount for each metre.",
+                "Rockets, weather balloons and CanSats (model satellites the size of a drink can) use sensors of this kind: a barometer measures air pressure, and the pressure tells how high the vehicle is in the lower atmosphere. Lesson 3 looks at how satellites measure from a distance."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "need",
+          "title": "What you need",
+          "lead": "Your teacher tells you what your group has.",
+          "items": [
+            "An air-pressure sensor, for example a Vernier sensor, or another pressure sensor connected to a board such as a micro:bit, with a display or a way to log the readings. Check that its resolution is $0.1\\,\\text{hPa}$ or finer.",
+            "A computer or a board to read and log the values, and a way to power the sensor.",
+            "A tape measure or a ruler, and a notebook for heights and readings.",
+            "A stairwell or a hill, and a teacher or an adult with your group.",
+            "A timer."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "constraints",
+          "summary": "Design constraints",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Safety: use stairs in a building, or a hill path in daylight with your teacher. Walk, never run. Stay away from roads, edges and water.",
+                "Weather and temperature: pressure drifts with the weather, and a sensor that moves between warm and cold places also drifts. Do the test in a short time, let the sensor settle at each height and repeat the lowest point at the end. Ventilation in a building can also cause small pressure differences.",
+                "Height: you must know each height. Measure one stair and count them, or use a map or a trusted source for a hill, and write down how you got it.",
+                "Size of the effect: for $10\\,\\text{m}$ the change is only about $1\\,\\text{hPa}$ out of about $1000\\,\\text{hPa}$, so a sensor needs a resolution of $0.1\\,\\text{hPa}$ or finer.",
+                "Payload: a payload has limits on mass, power and size. Write down what your sensor and its board would weigh and how long a battery lasts."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "build",
+          "title": "Build it",
+          "lead": "The payload is a sensor, a way to log the readings and a way to power them.",
+          "ordered": true,
+          "items": [
+            "Connect the sensor and check that it gives a steady reading when it is left still for a minute.",
+            "Set up the logging: one reading every few seconds, with a time stamp, or one reading when you press a button.",
+            "Mark the heights: the bottom, the top and, if you can, one or two heights in between. Write each height in $\\text{m}$.",
+            "Draw a labelled diagram of the payload: sensor, board, power and where the readings go.",
+            "Test the whole chain on the table: look for a reading that stays steady and a log that saves."
+          ]
+        },
+        {
+          "type": "kuva",
+          "id": "fig-build",
+          "file": "b1-hill-sensor.svg",
+          "size": "small",
+          "alt": "A hillside rising to the right. A small sensor box on a post stands near the bottom and another near the top. A vertical double arrow beside the hill marks the height between them. Below the hill a small table with two rows shows a reading at each height and a dotted line leads out from each sensor toward it.",
+          "caption": "The test (schematic): the same sensor is read at a low and at a high point. The double arrow marks the height between them, which you measure."
+        },
+        {
+          "type": "avattava",
+          "id": "physics",
+          "summary": "Physics and mathematics",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "In still air the pressure falls with height by $\\Delta p = \\rho g \\Delta h$, where $\\rho$ is the density of the air and $g=9.81\\,\\text{m/s}^2$. For small heights near the ground, $\\rho\\approx 1.2\\,\\text{kg/m}^3$ is a fair value; look up the value for the day and cite it. For $\\Delta h=10\\,\\text{m}$:"
+              ]
+            },
+            {
+              "type": "kappale",
+              "text": "$$\\begin{aligned}\\Delta p&=\\rho g\\Delta h\\\\&=1.2\\,\\tfrac{\\text{kg}}{\\text{m}^3}\\cdot 9.81\\,\\tfrac{\\text{m}}{\\text{s}^2}\\cdot 10\\,\\text{m}\\\\&=118\\,\\text{Pa}\\approx 1.2\\,\\text{hPa}\\end{aligned}$$"
+            },
+            {
+              "type": "teksti",
+              "text": [
+                "Example with made-up readings: $1010.2\\,\\text{hPa}$ at the bottom and $1009.0\\,\\text{hPa}$ at $10\\,\\text{m}$ higher give $\\Delta p=1.2\\,\\text{hPa}=120\\,\\text{Pa}$. Solving for the density gives"
+              ]
+            },
+            {
+              "type": "kappale",
+              "text": "$$\\begin{aligned}\\rho&=\\frac{\\Delta p}{g\\Delta h}\\\\&=\\frac{120\\,\\text{Pa}}{9.81\\,\\tfrac{\\text{m}}{\\text{s}^2}\\cdot 10\\,\\text{m}}\\\\&\\approx 1.2\\,\\tfrac{\\text{kg}}{\\text{m}^3}\\end{aligned}$$"
+            },
+            {
+              "type": "teksti",
+              "text": [
+                "The formula is for a small height, because the density of air falls with height, so it is only an approximation on a high hill. The smallest change you can trust is about the spread of repeated readings at one height. If readings at one height differ by $\\pm 0.1\\,\\text{hPa}$, a change smaller than about $0.2\\,\\text{hPa}$ is not a result."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "test",
+          "title": "Test and measure",
+          "lead": "Predict first: how much lower will the pressure be at the top, in $\\text{hPa}$?",
+          "ordered": true,
+          "items": [
+            "At the bottom, wait for the reading to settle and write down five readings in a row and put their mean in the table. Their spread shows the noise of the sensor.",
+            "Carry the sensor to the next height, wait for it to settle and write down the reading. Do the same at every height.",
+            "At the end, go back to the bottom, write down five readings again and compare their mean with the first mean.",
+            "Repeat the whole walk once more."
+          ]
+        },
+        {
+          "type": "taulukko",
+          "id": "readings",
+          "title": "Table of readings",
+          "open": false,
+          "caption": "Empty table for the pressure at each height",
+          "head": [
+            "Height $h$ ($\\text{m}$)",
+            "Run",
+            "Pressure $p$ ($\\text{hPa}$)",
+            "Change $\\Delta p$ ($\\text{hPa}$)"
+          ],
+          "rows": [
+            [
+              "0 (mean of 5)",
+              "1",
+              "",
+              ""
+            ],
+            [
+              "Height 1",
+              "1",
+              "",
+              ""
+            ],
+            [
+              "Height 2",
+              "1",
+              "",
+              ""
+            ],
+            [
+              "Top",
+              "1",
+              "",
+              ""
+            ],
+            [
+              "0 (end)",
+              "1",
+              "",
+              ""
+            ],
+            [
+              "0 (mean of 5)",
+              "2",
+              "",
+              ""
+            ],
+            [
+              "Height 1",
+              "2",
+              "",
+              ""
+            ],
+            [
+              "Height 2",
+              "2",
+              "",
+              ""
+            ],
+            [
+              "Top",
+              "2",
+              "",
+              ""
+            ],
+            [
+              "0 (end)",
+              "2",
+              "",
+              ""
+            ]
+          ],
+          "note": "The change $\\Delta p$ is measured from the bottom reading of the same run."
+        },
+        {
+          "type": "avattava",
+          "id": "criteria",
+          "summary": "Criteria for success",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "The first and the last reading at the bottom agree within the spread of your repeated readings, so the weather did not move much.",
+                "Pressure falls as height rises, in both runs, and you give the change in $\\text{hPa}$ for each metre.",
+                "You state the smallest change your sensor can detect, with the evidence for it.",
+                "You compare your change with $\\rho g\\Delta h$ and say where and why they differ."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "improve",
+          "title": "Analyse and improve",
+          "lead": "Your data should change what you do next.",
+          "ordered": true,
+          "items": [
+            "Plot $p$ against $h$ for both runs. Draw the line and give its slope in $\\text{hPa/m}$.",
+            "Compare the size of the slope with $\\rho g\\approx 0.12\\,\\text{hPa/m}$. If they differ, list what could cause it: the density, the heights, the drift or the sensor.",
+            "Find the smallest change you can trust from the spread of readings at one height.",
+            "Improve one thing: take a longer height difference, average more readings or repeat the bottom reading more often. Predict the effect and test again.",
+            "Write one sentence about what a payload needs: “To record this we need … because …”."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "compare",
+          "summary": "Compare with another team",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Agree with another group, or with a partner team if one is arranged (to be confirmed), on the same table headings and compare the slope in $\\text{hPa/m}$, not the pressure itself, because the weather and the place differ. If a team used a different building or hill, whose slope is closer to $\\rho g$, and why?"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "connections",
+          "summary": "Entrepreneurship, magazine and pitch",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Entrepreneurship: your customer wants a small payload that records pressure. Say in one sentence what it can detect and how you know. Lesson 11 is about space entrepreneurship.",
+                "Magazine: your graph of pressure against height, with a caption that says what it shows and what it does not, is the figure of your article.",
+                "Pitch: one slide with the graph, the smallest change you can detect and what the payload needs."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "beginner",
+          "summary": "Beginner version",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Two heights only: the bottom and the top of one stairwell, one sensor carried between them.",
+                "One table: the two pressures and the difference in $\\text{hPa}$.",
+                "One sentence: was the change larger than the spread of your readings at one height?"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "advanced",
+          "summary": "Advanced extension",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Log pressure and time continuously while you walk, and plot the log. Find the steps where you changed floors.",
+                "Add a temperature reading and say whether the temperature of the sensor changed during the walk.",
+                "Use your slope to estimate the air density $\\rho$, and compare it with a cited value."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "linkit",
+          "id": "more",
+          "title": "Related pages",
+          "links": [
+            {
+              "title": "Mission Projects: all twelve projects",
+              "href": "transatlantic-mission-projects.html#mission-b"
+            },
+            {
+              "title": "Lesson 6 · Mission Design",
+              "href": "transatlantic-lesson-6.html"
+            },
+            {
+              "title": "Flight Plan: all 16 lessons",
+              "href": "transatlantic-flight-plan.html"
+            },
+            {
+              "title": "Lesson 3 · Satellites: Eyes in the Sky",
+              "href": "transatlantic-lesson-3.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "transatlantic-project-b2.html",
+      "nav": "B2 · Finland and Florida from space",
+      "menu": false,
+      "title": "B2 · Finland and Florida from space",
+      "lead": "Use open satellite data to follow one measurable quantity in Finland and one in Florida, and say how reliable your graph is.",
+      "blocks": [
+        {
+          "type": "teksti",
+          "id": "briefing",
+          "title": "Mission briefing",
+          "text": [
+            "You are the data-analysis team of a company that sells information from satellites. Your customer wants to know how a place changes over time: snow in Finland, a hurricane coast in Florida. Satellites look at the whole Earth, but a picture is not yet an answer. You decide what to measure, collect the data, make a graph and say how far it can be trusted.",
+            "The same problem is on Earth. Weather services, farmers, ports and rescue teams all use satellite data, and each has to know when the data has gaps or is unclear."
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "question",
+          "title": "Research question",
+          "lead": "What does open satellite data show about one measurable quantity in Finland and one in Florida, and how reliable is your graph?",
+          "items": [
+            "You measure: one quantity for each place from a series of dated data: for example snow cover on each day in Finland (yes or no, or the share of a chosen area that is covered) and, for Florida, the sea-surface temperature near the coast of Florida on each day, with the share of days that have usable data. Why: A single number or image is not enough: you need a series and a way to say how complete it is.",
+            "You change: the place (Finland or Florida). Why: The comparison is the question.",
+            "You keep the same: the way you count: the same period, the same rule for a usable day and the same way of counting for each place. Why: Snow cover and sea temperature are different data, so compare what each shows and how complete it is, not the numbers. If the counting rule changes between places, a difference could come from the rule and not from the place.",
+            "You cannot control: clouds and gaps in the data. Why: Count the days with no usable data and say so: they limit what the graph can show."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "background",
+          "summary": "Scientific background",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "An Earth-observation satellite carries a sensor that measures light or other radiation that comes from the ground. Snow reflects much visible light, so it looks bright. Different instruments measure different things, and an instrument that measures visible light cannot see through clouds. A satellite passes over a place only now and then, so the data has gaps.",
+                "Every data point is a pixel, a square of the ground. Its side, the pixel size, tells how small a feature you can see. Lesson 3 explains how satellites measure from a distance. In winter the Sun is low, or below the horizon in the far north, in Finland, so images of visible light may be dark or missing, and snow and cloud both look white. Hurricanes of the Atlantic mostly come between June and November, which matters for the time you choose in Florida."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "need",
+          "title": "What you need",
+          "lead": "Your teacher tells you what your group has. You work on a screen, with no building.",
+          "items": [
+            "A computer with a browser and a spreadsheet.",
+            "Open satellite data. Your teacher may give you a data set (see the B2 row of the table in Lesson 7). If you find your own, use a source such as NASA Worldview, the Copernicus Browser or an open data service of a weather institute, and check what it offers and what its terms of use are.",
+            "A notebook for the source, the date you read it and the quantity.",
+            "A way to count: a tally of days with a value, with no value and with cloud."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "constraints",
+          "summary": "Design constraints",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Data: write down the source, the date you read it and how the data was processed. Do not take a number from a page without its source.",
+                "Gaps: clouds hide the ground. Count the days with no usable data. Some data products fill the gaps by estimating, so choose data that still shows its gaps.",
+                "Pixel size: a pixel of $250\\,\\text{m}$ covers $(0.25\\,\\text{km})^2=0.0625\\,\\text{km}^2$, so a feature smaller than one pixel cannot be seen as a separate shape.",
+                "People: use no images in which a person can be recognised. Satellite images at this scale show none, but do not follow people.",
+                "Scale: you take one quantity and a short period. A good graph of one thing is better than a poor graph of many."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "build",
+          "title": "Build it",
+          "lead": "The build is a data table, a graph and a short note about the data.",
+          "ordered": true,
+          "items": [
+            "Choose one quantity for each place and write down why. Check that your source has it for the period you want.",
+            "Choose a period, for example one month, and the same period for both places.",
+            "Make a table with one row for each day or each image: date, place, usable (yes or no), value and source.",
+            "Fill the table by reading the values, or by using the data your teacher gives you.",
+            "Make a graph of value against date for each place, with gaps shown as gaps, not as zeros."
+          ]
+        },
+        {
+          "type": "kuva",
+          "id": "fig-build",
+          "file": "b2-data-chain.svg",
+          "size": "small",
+          "alt": "A row of five steps joined by arrows. A satellite above the ground sends data down to a ground antenna. The data goes to a computer screen, then to a table with rows, then to a line graph with a gap in the line.",
+          "caption": "The data chain (schematic): the satellite measures, the ground station receives, and you turn the data into a table and a graph. The gap in the line stands for days without usable data."
+        },
+        {
+          "type": "avattava",
+          "id": "physics",
+          "summary": "Physics and mathematics",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Satellite sensors measure the radiation that arrives from the ground, and the measured value depends on the surface, the Sun, the atmosphere and the sensor. This is why data is processed before it is shown, and why you should write down how.",
+                "Useful numbers are simple. Share of usable days $=n_\\text{usable}/N$. Example with made-up numbers: if $12$ of $30$ days have a usable image, the share is $12/30=0.40$, or $40\\,\\%$. The mean of the usable values is the sum divided by their number. If the quantity does not change much during the period, the spread of the values tells how far to trust the mean."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "test",
+          "title": "Test and measure",
+          "lead": "Predict first: which place will have more usable days, and why?",
+          "ordered": true,
+          "items": [
+            "Read or collect your values for the first place. Mark a day as usable only if the quantity can be read.",
+            "Do the same for the second place with exactly the same method.",
+            "Count the usable days for each place and work out the share.",
+            "Check one value against a second source, for example a weather station or, for the sea, a buoy, if you can find one, and note how close the two are."
+          ]
+        },
+        {
+          "type": "taulukko",
+          "id": "readings",
+          "title": "Table of data",
+          "open": false,
+          "caption": "Empty table for the dated values of the two places",
+          "head": [
+            "Date",
+            "Place",
+            "Usable?",
+            "Value",
+            "Source"
+          ],
+          "rows": [
+            [
+              "",
+              "Finland",
+              "",
+              "",
+              ""
+            ],
+            [
+              "",
+              "Finland",
+              "",
+              "",
+              ""
+            ],
+            [
+              "",
+              "Florida",
+              "",
+              "",
+              ""
+            ],
+            [
+              "",
+              "Florida",
+              "",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "criteria",
+          "summary": "Criteria for success",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Every number has its source, and your notebook has the date you read it.",
+                "The same method is used for both places.",
+                "The graph shows the gaps and says what caused them.",
+                "You state one claim with the evidence for it, and one thing the data cannot show."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "improve",
+          "title": "Analyse and improve",
+          "lead": "Your data should change what you do next.",
+          "ordered": true,
+          "items": [
+            "Compare the two graphs. What is different, and could it come from the method and not from the place?",
+            "Work out the share of usable days for each place. How does it limit your conclusion?",
+            "Compare with your prediction. What did you assume?",
+            "Improve one thing: a longer period, a second source for checking, or a better rule for a usable day. Predict the effect and redo the part you changed.",
+            "Write one sentence: “From this data we can say …, but not …”."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "compare",
+          "summary": "Compare with another team",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Agree with another group, or with a partner team if one is arranged (to be confirmed), on the same quantity and period, and swap tables, with no names in them. A partner team may choose the other place. Compare the share of usable days and the shape of the graphs. Do your two methods agree?"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "connections",
+          "summary": "Entrepreneurship, magazine and pitch",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Entrepreneurship: your customer is someone who needs to know about a place and cannot visit it. Say in one sentence what your data tells them and how reliable it is. Lesson 11 is about space entrepreneurship.",
+                "Magazine: your graph, with its gaps shown, and a caption that says what it shows and what it does not, is the figure of your article.",
+                "Pitch: one slide with the graph, one claim and the share of usable days."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "beginner",
+          "summary": "Beginner version",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "One quantity, one place and a short period, with data your teacher gives you.",
+                "Describe one pair of images and one graph, with their source and date.",
+                "One sentence: what can this data tell you, and what can it not?"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "advanced",
+          "summary": "Advanced extension",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Process the data with a spreadsheet formula or a short program, and keep the steps in your notes so that another team can repeat them.",
+                "Add a second quantity for one place, for example temperature next to snow cover, and say whether they change together.",
+                "Estimate the uncertainty of your result from the gaps and the spread."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "linkit",
+          "id": "more",
+          "title": "Related pages",
+          "links": [
+            {
+              "title": "Mission Projects: all twelve projects",
+              "href": "transatlantic-mission-projects.html#mission-b"
+            },
+            {
+              "title": "Lesson 6 · Mission Design",
+              "href": "transatlantic-lesson-6.html"
+            },
+            {
+              "title": "Flight Plan: all 16 lessons",
+              "href": "transatlantic-flight-plan.html"
+            },
+            {
+              "title": "Lesson 3 · Satellites: Eyes in the Sky",
+              "href": "transatlantic-lesson-3.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "transatlantic-project-b3.html",
+      "nav": "B3 · The strongest satellite frame",
+      "menu": false,
+      "title": "B3 · The strongest satellite frame",
+      "lead": "Build small frames of the same size and material with different bracing, load them until they give way and find which design carries most for its mass.",
+      "blocks": [
+        {
+          "type": "teksti",
+          "id": "briefing",
+          "title": "Mission briefing",
+          "text": [
+            "You are the structures team of a small satellite company. The satellite frame must hold the instruments and survive a rocket launch, and every gram of frame is a gram that the satellite cannot use for instruments. Your job is to find which frame design carries the most load for its mass, within a size limit.",
+            "The same problem is on Earth. Bridges, cranes and towers must carry loads with as little material as possible, and engineers use the same ideas: where to put the bars and how to join them."
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "question",
+          "title": "Research question",
+          "lead": "Which frame design is strongest for its mass within a size limit?",
+          "items": [
+            "You measure: the mass $m$ of each frame in $\\text{g}$, and the mass $M$ it carries before it gives way in $\\text{kg}$, so that you can work out the ratio $M/m$. $M$ includes the mass of the plate. Why: The ratio is strength for mass, which is what the question asks about.",
+            "You change: the bracing: for example no bracing, one diagonal on each side and diagonals in a triangle pattern. Why: Bracing is the design choice you are testing.",
+            "You keep the same: the material, the length and cross-section of the edge bars, the size of the frame, the joints, the place of the load and how fast you add it. Why: If any of these changes with the design, you would not know what made the frame stronger.",
+            "Same for every test: the way you decide that a frame has given way: for example when the top has moved down $10\\,\\text{mm}$, or when it breaks. Why: Without a fixed rule two people would stop at different loads."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "background",
+          "summary": "Scientific background",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "A rectangle of bars can lean sideways, because its joints can turn. A triangle cannot change its shape unless a bar bends or breaks, so a diagonal bar makes a frame much stiffer. A bar that is pushed along its length is in compression, and a long thin bar under compression can suddenly bend sideways, which is called buckling. A bar that is pulled is in tension.",
+                "A rocket shakes and accelerates strongly, so a satellite is built to survive it. A frame that is too weak fails, and one that is too heavy wastes mass. Lesson 7 is about working within limits such as mass."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "need",
+          "title": "What you need",
+          "lead": "Your teacher tells you what your group has.",
+          "items": [
+            "Bars and joints for the frames: for example drinking straws, wooden sticks or card strips with tape, or parts printed on a 3D printer. Use one material for all.",
+            "A scale for the mass of each frame.",
+            "Known masses to load the frame, a flat plate that rests on the top, and a tray or box under the frame.",
+            "A ruler to measure how much the frame bends.",
+            "Safety glasses."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "constraints",
+          "summary": "Design constraints",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Safety: wear safety glasses and add each mass from the side, then step back and keep faces away from the frame while you read the ruler. Keep the loads small, for example a few $\\text{kg}$ at most, and add them gently. Keep the tray under the frame to catch it and the masses, and keep your feet clear.",
+                "Size: every frame fits the same size limit, for example a cube of a fixed edge length. Your teacher sets it.",
+                "Mass: the frame must be as light as you can make it. Weigh every frame before you load it.",
+                "Fairness: build every frame with the same care. A frame with weak joints fails at the joint and tells you about the glue, not the bracing.",
+                "Limit of the model: a satellite frame is loaded in many directions and by vibration. Your test loads one direction slowly."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "build",
+          "title": "Build it",
+          "lead": "Build at least two designs, and more than one frame of each so that you can see the spread.",
+          "ordered": true,
+          "items": [
+            "Sketch each design from the side and mark the bars. Count them and write down how many.",
+            "Cut the edge bars to the same length, cut each diagonal to fit and build the frames with the same joints.",
+            "Weigh each frame and the plate, and write the mass of each frame in $\\text{g}$.",
+            "Label each frame with its design and number.",
+            "Plan the test: where the plate sits, how much load you add each time and what counts as giving way."
+          ]
+        },
+        {
+          "type": "kuva",
+          "id": "fig-build",
+          "file": "b3-frame-test.svg",
+          "size": "small",
+          "alt": "A cube-shaped frame of bars with diagonal braces on its front face stands in a tray. A flat plate rests on top of the frame and three small blocks stand on the plate. A ruler stands beside the frame to measure how far the top moves down.",
+          "caption": "The test (schematic): a braced frame in a tray, loaded through a plate on top with known masses. The ruler shows how far the top moves down as you add load."
+        },
+        {
+          "type": "avattava",
+          "id": "physics",
+          "summary": "Physics and mathematics",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "The load on the frame is a force $F=Mg$, with $g=9.81\\,\\text{m/s}^2$. Example with made-up numbers: a frame of mass $m=25\\,\\text{g}$ carries $M=2.0\\,\\text{kg}$ before it gives way. Then"
+              ]
+            },
+            {
+              "type": "kappale",
+              "text": "$$\\begin{aligned}F&=Mg\\\\&=2.0\\,\\text{kg}\\cdot 9.81\\,\\tfrac{\\text{m}}{\\text{s}^2}\\\\&=20\\,\\text{N}\\end{aligned}$$"
+            },
+            {
+              "type": "kappale",
+              "text": "$$\\begin{aligned}\\frac{M}{m}&=\\frac{2.0\\,\\text{kg}}{0.025\\,\\text{kg}}\\\\&=80\\end{aligned}$$"
+            },
+            {
+              "type": "teksti",
+              "text": [
+                "The ratio $M/m$ has no unit and tells how many times its own mass the frame carries. The load at which it gives way is not exact: it depends on the joints and on the order in which things fail, so compare designs by the mean of several frames and look at the spread."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "test",
+          "title": "Test and measure",
+          "lead": "Predict first: which design will carry most for its mass, and where will it fail?",
+          "ordered": true,
+          "items": [
+            "Place the first frame in the tray with the plate on top. Check that the plate sits level.",
+            "Add the load in small equal steps. After each step wait a few seconds and measure how far the top has moved down. Write the load and the movement in a separate table for each frame.",
+            "Stop when the frame has given way by your rule. Write down the load $M$ in $\\text{kg}$, with the plate, and where it failed: a bar, a joint or a buckled bar. If a frame carries the largest load your teacher allows without giving way, stop and record $M$ as more than that load.",
+            "Do the same for every frame. Do not reuse a frame that has been bent."
+          ]
+        },
+        {
+          "type": "taulukko",
+          "id": "readings",
+          "title": "Table of results",
+          "open": false,
+          "caption": "Empty table for the mass and the failure load of each frame",
+          "head": [
+            "Design",
+            "Frame",
+            "Mass $m$ ($\\text{g}$)",
+            "Load $M$ ($\\text{kg}$)",
+            "Ratio $M/m$ (both in $\\text{kg}$)"
+          ],
+          "rows": [
+            [
+              "Design 1",
+              "1",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Design 1",
+              "2",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Design 1",
+              "3",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Design 2",
+              "1",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Design 2",
+              "2",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Design 2",
+              "3",
+              "",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "criteria",
+          "summary": "Criteria for success",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Every frame fits the size limit and is weighed before it is loaded.",
+                "The frames of one design give similar results, so that the comparison between designs is reliable.",
+                "You find which design has the largest mean $M/m$, and show that the difference is larger than the spread.",
+                "You say where each design failed and what that tells you."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "improve",
+          "title": "Analyse and improve",
+          "lead": "Your data should change what you do next.",
+          "ordered": true,
+          "items": [
+            "Work out $M/m$ for every frame and the mean for each design. If $M$ was recorded as more than the largest load, its $M/m$ is only a lower limit: mark it, leave it out of the mean and say in your comparison that this design carried at least that much. Draw a bar chart with the spread.",
+            "Look at where the frames failed. Did a bar buckle, did a joint open or did the frame lean?",
+            "Compare with your prediction. What did you assume?",
+            "Improve one thing: strengthen the joint that failed, add a bar where the frame leaned or remove a bar that did no work. Predict the new ratio and test three new frames.",
+            "Write one sentence: “We chose … because … This means … but it costs …”."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "compare",
+          "summary": "Compare with another team",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Agree with another group, or with a partner team if one is arranged (to be confirmed), on the same size limit, the same rule for giving way and the same table headings. Swap tables, with no names in them. Compare the ratio $M/m$ and the way each design failed. The materials may differ, so compare the ideas, such as bracing, and not only the numbers."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "connections",
+          "summary": "Entrepreneurship, magazine and pitch",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Entrepreneurship: your customer is a satellite builder who pays for every gram that is launched. Say in one sentence what your frame saves and how you know. Lesson 11 is about space entrepreneurship.",
+                "Magazine: your bar chart, with a caption that says what it shows and what it does not, is the figure of your article.",
+                "Pitch: one slide with the best frame, its ratio and the improvement you made."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "beginner",
+          "summary": "Beginner version",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Two designs only: a frame with no diagonals and one with a diagonal on each side. One frame of each.",
+                "Weigh them, load them in steps and write down the load at which they give way.",
+                "One sentence: which design carried more, and how much more for its mass?"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "advanced",
+          "summary": "Advanced extension",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Plot the force $F=Mg$ in $\\text{N}$ against how far the top moved down, $x$ in $\\text{m}$, and find the part of the graph that is a straight line. Its slope $\\Delta F/\\Delta x$, in $\\text{N/m}$, is the stiffness of the frame.",
+                "Design a third frame with the same mass as the best one and fewer bars (a new comparison, because the bars then differ), and test it.",
+                "Print or build a frame in a second material and compare the ratio $M/m$."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "linkit",
+          "id": "more",
+          "title": "Related pages",
+          "links": [
+            {
+              "title": "Mission Projects: all twelve projects",
+              "href": "transatlantic-mission-projects.html#mission-b"
             },
             {
               "title": "Lesson 6 · Mission Design",
