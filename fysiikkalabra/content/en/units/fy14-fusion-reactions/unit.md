@@ -10,7 +10,11 @@
 
 ## The proton–proton chain {Chain}
 
-**Essential background.** The strong force holds a nucleus together. The **binding energy** of a nucleus is the energy needed to take it apart into separate protons and neutrons, so a tightly bound nucleus has less mass than its parts: ${\\Delta m = E_\\text{b}/c^2}$. Per nucleon, the binding energy grows with the mass number up to the region of iron and nickel. When light nuclei fuse, the products are more tightly bound than the fuel, so their total mass is smaller, and the difference leaves as energy: ${Q = \\Delta m \\cdot c^2}$. Here $Q$ is the energy of *one reaction*. Later the same letter also names the gain of a whole plasma (chapter *Inside ITER: the machine and fusion gain*); do not mix the two.
+**Essential background.** The strong force holds a nucleus together. The **binding energy** $B$ of a nucleus is the energy needed to take it apart into separate protons and neutrons, so a tightly bound nucleus has less mass than its parts: ${\Delta m = B/c^2}$. Per nucleon, the binding energy grows with the mass number up to the region of iron and nickel.
+
+When light nuclei fuse, the products are more tightly bound than the fuel, so their total mass is smaller. The difference leaves as energy: ${Q = \Delta m \cdot c^2}$, where $Q$ is the energy of *one reaction*.
+
+Later the letter $Q$ also names the fusion gain of a whole plasma (chapter *Inside ITER: the machine and fusion gain*). The two are different quantities.
 
 The Sun turns hydrogen into helium in three steps, called the **proton–proton chain**. Hans Bethe and Charles Critchfield worked out its first step in 1938. Energies are from the AME2020 masses:
 
