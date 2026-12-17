@@ -99,7 +99,7 @@ Tehty: 83.1 (#1352), 83.3 (#1422), 83.4 (#1424; 83.3 ja 83.4 mainin git login mu
 ## 89–98. Viimeisimmät kohdat (loki §89–§98)
 - 89 **ODOTTAA** (opettaja 2026-12-14 "no ehkei nyt, ehkä tehdään kun työjono lyhyempi"): mekaanisten muutosten katselmointisääntö (`reviews.py` `carry-item` `pisteet`/`reflow` pankeille; jaettu, yksin); toistaiseksi B 312 (3 A) delta-katselmointi. Ei B-hyväksyntää.
 - 91 (B 429; malli Fable opettajan sanalla) Simulaatioiden grafiikan parannus: oppitunti ja kurssi kerrallaan (saman kurssin työt peräkkäin), vain simulaation piirtämä grafiikka, ei uusia tekstejä; täydet katselmoinnit ja kuvakooste opettajalle. fy1-1…fy1-6 tehty (mainissa); fy1-7 ja muut kurssit odottavat. Rajapinta riveihin 53 ja 58.
-- 92 **ODOTTAA** (B 443): TSC:n visuaalisuus (valokuvat, satelliittikuvat; brief `docs/briefs/tsc-visuaalisuus-2026-12-14.md`). OK-kuvat B 451; verkkopalvelimet ympäristöön puuttuvat opettajalta; kuvaparikomponentti (jaettu, yksin) ensin.
+- 92 **Varattu: claude/92-1-kuvapari** (vaihe 1: kuvaparikomponentti, jaettu, yksin; opettaja 2026-12-17 "Aloita kaikki", B 480) (B 443): TSC:n visuaalisuus (valokuvat, satelliittikuvat; brief `docs/briefs/tsc-visuaalisuus-2026-12-14.md`). OK-kuvat B 451; verkkopalvelimet ympäristöön puuttuvat opettajalta; kuvaparikomponentti (jaettu, yksin) ensin.
 - 93 tehty (#1467): `scripts/screenshot.py` kaappaa simulaation liiketilat.
 - 94 **ODOTTAA** (B 446; #1430 ja #1406 ensin): Luokkanäyttö/Ruukkitaulu: (1) avaa viimeksi auki ollut taulu, (2) "Lisää merkkejä" ja KAAVA-rivit taitettuna oletuksena, (3) LaTeX-koodi kaavan oikealle, (4) visuaalinen minimalismi; ei oppilastietoja; tallennetut taulut avautuvat; kuva opettajalle.
 - 95 FY9 käsitekartat (#1459): pidetään.
