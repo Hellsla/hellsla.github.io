@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: f99681c7f858e5ae
+CONTENT-HASH: fd97737f09616895
 
 ## Blocking
 
 ## Polish
+- [Minor] sim at 390 px — the label $V = 100\,\%$ under the cylinder sits close to the bottom steel wall at small canvas scale; a few px more room would help. Already so before this delta.
 
 ## Checked
-- Delta: only the check-1 feedback wording in inquiry.json changed (two choices); read from the diff. Figures and pictures unchanged (teacher-approved).
-- Opened fy3-10-open-ennusta-1280 and (fi) fy3-10-stage-ennusta-390 to confirm the surrounding inquiry card layout survived (no clipping, options as whole rows). The feedback text itself only appears after answering and is not in a capture, so it was judged from source: no numbers or symbols, fluent, ends on the cause (more particles hit each unit of wall area per second), one voice, terms consistent with the glossary.
+- Delta: only sim.js drawing code (shading, shadows, sprites, gauge bevel, bar card). Opened fy3-10-sim-1280 and fy3-10-sim-t50-390 (running state).
+- Particles, flashes, gauge needle, bar, 1,0 dashed reference line and all LaTeX labels remain legible and unclipped; the new backdrop and shadows are subtle and add no misleading elements. Speed colours (blue to orange) unchanged; layout under and around the canvas survived. Text and figures unchanged.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4
