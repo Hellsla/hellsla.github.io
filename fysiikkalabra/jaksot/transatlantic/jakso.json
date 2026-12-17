@@ -135,6 +135,54 @@
           ]
         },
         {
+          "type": "kuvapari",
+          "id": "shared-problem",
+          "title": "One planet, shared challenges",
+          "lead": "The same natural event, an algal bloom, seen from space in Finland and in Florida in the summer of 2023.",
+          "images": [
+            {
+              "file": "gulf-of-finland-bloom.webp",
+              "width": 1200,
+              "height": 1055,
+              "variants": [
+                {
+                  "file": "gulf-of-finland-bloom-640.webp",
+                  "width": 640
+                }
+              ],
+              "label": "Finland · Gulf of Finland",
+              "alt": "Satellite image of dark sea with swirling, thread-like bright green streaks and eddies of algae. Helsinki and green land are at the top left, a patch of white cloud at the bottom left and the brown and green Estonian coast along the bottom.",
+              "caption": "Green swirls of algae in the Gulf of Finland, seen by the Copernicus Sentinel-2 satellite on 13 July 2023. Helsinki is the pale area at the top left. The satellite's 13 spectral channels let scientists measure the chlorophyll that tints the water.",
+              "credit": {
+                "short": "ESA, Copernicus Sentinel data (2023)",
+                "text": "Earth from Space: Blooms in the Gulf of Finland, image of 13 July 2023, published by ESA on 15 September 2023. Credit: contains modified Copernicus Sentinel data (2023), processed by ESA. Licence: CC BY-SA 3.0 IGO or ESA Standard Licence; used here under the ESA Standard Licence (educational use, ©ESA). Changes: resized and converted to WebP, full frame, colours unchanged. Checked 17 December 2026.",
+                "url": "https://www.esa.int/ESA_Multimedia/Images/2023/09/Earth_from_Space_Blooms_in_the_Gulf_of_Finland"
+              }
+            },
+            {
+              "file": "lake-okeechobee-bloom.webp",
+              "width": 960,
+              "height": 1200,
+              "variants": [
+                {
+                  "file": "lake-okeechobee-bloom-520.webp",
+                  "width": 520
+                }
+              ],
+              "label": "Florida · Lake Okeechobee",
+              "alt": "Satellite image of a large, dark, rounded lake. Thin bright green streaks and tendrils of algae curl across its southern and central parts. White clouds, green farm fields and a straight dike line the shore.",
+              "caption": "Blue-green algae covered about half of Lake Okeechobee, Florida's largest freshwater lake, when Landsat 9 took this image on 12 June 2023. Parts of a marina were closed and health warnings were issued nearby.",
+              "credit": {
+                "short": "NASA Earth Observatory, USGS",
+                "text": "Algae Bloom in Lake Okeechobee, NASA Earth Observatory Image of the Day for 15 July 2023; image acquired 12 June 2023 by the Operational Land Imager-2 on Landsat 9. NASA Earth Observatory image by Wanmei Liang, using Landsat data from the U.S. Geological Survey. Story by Emily Cassidy. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States; NASA is acknowledged as the source. Changes: resized and converted to WebP. Checked 17 December 2026.",
+                "url": "https://science.nasa.gov/earth/earth-observatory/algae-bloom-in-lake-okeechobee-151581/"
+              }
+            }
+          ],
+          "note": "The scales differ: the Florida picture shows a whole lake, the Finnish one only the western part of the Gulf of Finland.",
+          "question": "How could two teams, thousands of kilometres apart, use space technology to solve the same problem?"
+        },
+        {
           "type": "kortit",
           "id": "create",
           "title": "What you do and what you will make",
@@ -159,18 +207,44 @@
           ]
         },
         {
-          "type": "kuva",
+          "type": "kuvapari",
           "id": "rover-photo",
-          "file": "perseverance-selfie.webp",
-          "width": 1400,
-          "height": 1189,
-          "alt": "A six-wheeled Mars rover seen from above and the side, standing on pale, rocky orange ground. In front of it a rock outcrop has a circular patch where the surface has been ground away. The sky is a hazy salmon colour and the sun is low on the horizon.",
-          "caption": "A rover is a robot that does fieldwork where people cannot go yet. NASA's Perseverance took this self-portrait on Mars by combining 61 pictures.",
-          "credit": {
-            "text": "NASA's Perseverance Mars rover self-portrait at \"Lac de Charmes\", 11 March 2026. Image credit: NASA/JPL-Caltech/MSSS. Source: NASA, \"Perseverance Stuns in New Selfie\" (12 May 2026). Resized. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States; NASA is acknowledged as the source.",
-            "url": "https://www.nasa.gov/image-article/perseverance-stuns-in-new-selfie/"
-          },
-          "size": "small"
+          "title": "Before Mars, there was a test track",
+          "images": [
+            {
+              "file": "optimism-mars-yard.webp",
+              "width": 1200,
+              "height": 800,
+              "variants": [
+                {
+                  "file": "optimism-mars-yard-640.webp",
+                  "width": 640
+                }
+              ],
+              "label": "Earth · Mars Yard",
+              "alt": "A white six-wheeled rover with a tall camera mast stands on sandy orange ground in front of a tan metal garage. A person in a white coat and face mask bends over cables beside the left wheels. The sky is overcast.",
+              "caption": "OPTIMISM, a full-scale engineering twin of Perseverance, in September 2020, when it first drove onto the Mars Yard: a dirt field with rocks and other obstacles at NASA's Jet Propulsion Laboratory in California.",
+              "credit": {
+                "short": "NASA/JPL-Caltech",
+                "text": "Perseverance Twin Drives Into the Mars Yard (PIA23966), image added to the NASA Photojournal on 14 September 2020. Credit: NASA/JPL-Caltech. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States; NASA is acknowledged as the source. Changes: resized and converted to WebP. Checked 17 December 2026.",
+                "url": "https://science.nasa.gov/photojournal/perseverance-twin-drives-into-the-mars-yard/"
+              }
+            },
+            {
+              "file": "perseverance-selfie.webp",
+              "width": 1400,
+              "height": 1189,
+              "alt": "A six-wheeled Mars rover seen from above and the side, standing on pale, rocky orange ground. In front of it a rock outcrop has a circular patch where the surface has been ground away. The sky is a hazy salmon colour and the sun is low on the horizon.",
+              "credit": {
+                "text": "NASA's Perseverance Mars rover self-portrait at \"Lac de Charmes\", 11 March 2026. Image credit: NASA/JPL-Caltech/MSSS. Source: NASA, \"Perseverance Stuns in New Selfie\" (12 May 2026). Resized. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States; NASA is acknowledged as the source.",
+                "url": "https://www.nasa.gov/image-article/perseverance-stuns-in-new-selfie/",
+                "short": "NASA/JPL-Caltech/MSSS"
+              },
+              "label": "Mars · Perseverance",
+              "caption": "The real Perseverance took this self-portrait on Mars by combining 61 pictures. A rover is a robot that does fieldwork where people cannot go yet."
+            }
+          ],
+          "question": "How would you test a robot before sending it to another planet?"
         },
         {
           "type": "kortit",

@@ -550,3 +550,6 @@ Kurssisivulle lohko "How we investigate" (Ask → Communicate, kahdeksan vaihett
 
 ## 87.5 Muistiinpanot samassa ikkunassa (2026-12-17, PR #1530, B 482 aloitus, B 484 tekstit)
 `kalvot.js`/`kalvot.css`: `notes`-moduuli, päällä vain `<html data-kalvot="notes">`. Esitystilassa `N` ja painike näyttävät dian muistiinpanon dian alla; lukutilassa `<aside class="notes">` näkyy dian "Selitys"-tekstinä; painike piilossa alle 760 px; tulostus ennallaan. `tekoalyagentit` otettu käyttöön (18/18). Uudet tekstit: Muistiinpanot / Notes, Selitys / Explanation. `test_esitykset.py` sai notes-tarkistukset (jokaisella diaalla muistiinpano, N, kieli, ylivuoto, lukutila). Kuvat `docs/audits/2026-12-17-esitykset-muistiinpanot/`.
+
+## 92.1 TSC:n visuaalisuus, vaihe 1: kuvaparikomponentti (2026-12-17, PR #1534, B 480 alku, B 486 kuvat ja tekstit)
+Jaettu `kuvapari`-lohko (`scripts/jaksot.py`, `templates/site.css`): kaksi rasterikuvaa samalla korkeudella omissa mittasuhteissaan vierekkäin ≥ 44 rem, allekkain puhelimessa, `srcset`, lazy, kuvakohtainen krediitti ja "Source and licence". Etusivulla kaksi paria: Suomenlahti (ESA) / Lake Okeechobee (NASA EO) ja OPTIMISM / Perseverance-selfie. Kuvat, tekstit ja lisenssit `docs/audits/2026-12-17-tsc-kuvaparit/README.md`. Seuraavat: 92.2 Voyager 1 + Pale Blue Dot, 92.3 Orlando (ESA-lisenssi) + Orientale Lesson 2:een, 92.4+ oppitunnit.
