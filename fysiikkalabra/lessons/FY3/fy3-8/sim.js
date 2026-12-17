@@ -85,7 +85,7 @@ new p5((p) => {
 
     const k = Math.max(1, 600 / (document.getElementById('sim-root').clientWidth || 600));   // keep canvas text legible when scaled
     const ts = (n) => Math.round(n * k);
-    p.background(250);
+    backdrop();
     const col = tempColor(T);
     p.noStroke(); p.fill(40); p.textAlign(p.CENTER); p.textSize(ts(13));
     p.text(__(`pituuden_muutokset_liioiteltu`, {e: E}), 300, 4 + ts(13));
@@ -95,12 +95,12 @@ new p5((p) => {
     p.textSize(ts(14)); p.text(__('mikromalli'), LAT.cx, 46 + ts(14));
     p.noFill(); p.stroke(150); p.strokeWeight(1.5); p.drawingContext.setLineDash([5, 4]);
     p.rect(LAT.cx - ref / 2, LAT.cy - ref / 2, ref, ref); p.drawingContext.setLineDash([]);
-    p.stroke(255); p.strokeWeight(1.5); p.fill(col);
+    const rgbT = [p.red(col), p.green(col), p.blue(col)];
     for (let r = 0; r < LAT.n; r++) for (let c = 0; c < LAT.n; c++) {
       const i = r * LAT.n + c;                                   // phases from the index: golden-angle spread, no randomness
       const x = LAT.cx + (c - half) * d + amp * Math.sin(2 * Math.PI * 1.3 * tAnim + i * 2.39996);
       const y = LAT.cy + (r - half) * d + amp * Math.sin(2 * Math.PI * 1.1 * tAnim + i * 1.7 + 0.5);
-      p.circle(x, y, 2 * LAT.r);
+      ball(x, y, LAT.r, rgbT);
     }
     p.noStroke(); p.fill(60); p.textSize(ts(12));
     p.text(__('katkoviiva'), LAT.cx, 308 + ts(12));
@@ -110,8 +110,13 @@ new p5((p) => {
     // rod with its left end fixed; dashed outline = length at 20 °C, solid = length now (change ×E)
     const wNow = ROD.w * spacing, xRef = ROD.x + ROD.w, xNow = ROD.x + wNow;
     p.fill(40); p.textAlign(p.LEFT); p.textSize(ts(14)); p.text(__(`sauva`, {l0: L0}), ROD.x - 10, 46 + ts(14));
-    p.fill(110); p.rect(ROD.x - 10, ROD.y - 10, 10, ROD.h + 20);
-    p.fill(col); p.stroke(60); p.strokeWeight(1.5); p.rect(ROD.x, ROD.y, wNow, ROD.h);
+    shade(ROD.x, ROD.y + ROD.h + 1, wNow, 8, 'rgba(31,41,51,0.2)', 'rgba(31,41,51,0)', false);   // the rod's soft shadow
+    shade(ROD.x - 10, ROD.y - 10, 10, ROD.h + 20, 'rgb(142,146,152)', 'rgb(92,96,102)', true);    // the fixed support
+    p.stroke(70); p.strokeWeight(1); p.line(ROD.x, ROD.y - 10, ROD.x, ROD.y + ROD.h + 10);
+    p.noStroke(); p.fill(col); p.rect(ROD.x, ROD.y, wNow, ROD.h);
+    shade(ROD.x, ROD.y, wNow, ROD.h * 0.45, 'rgba(255,255,255,0.42)', 'rgba(255,255,255,0)', false);   // light from above
+    shade(ROD.x, ROD.y + ROD.h * 0.5, wNow, ROD.h * 0.5, 'rgba(0,0,0,0)', 'rgba(0,0,0,0.24)', false);
+    p.noFill(); p.stroke(60); p.strokeWeight(1.5); p.rect(ROD.x, ROD.y, wNow, ROD.h);
     p.noFill(); p.stroke(60); p.drawingContext.setLineDash([5, 4]); p.rect(ROD.x, ROD.y, ROD.w, ROD.h); p.drawingContext.setLineDash([]);
     if (Math.abs(xNow - xRef) > 1) {                             // ΔL marker between the two ends
       const yA = ROD.y + ROD.h + 12, s = Math.sign(xNow - xRef);
@@ -124,7 +129,10 @@ new p5((p) => {
     // (T, ΔL) chart: thin lines for every material, thick for the chosen one, the current point
     const X = (TT) => CH.x0 + (CH.x1 - CH.x0) * (TT - T_MIN) / (T_MAX - T_MIN);
     const Y = (v) => CH.y0 - (CH.y0 - CH.y1) * (v - yMin) / (yMax - yMin);
-    p.stroke(225); p.strokeWeight(1);
+    // the plot lies on a white card; its soft shadow is three pale outlines (no canvas blur: light on a phone)
+    p.noFill(); for (const [w, a] of [[7, 7], [4, 10], [1.5, 16]]) { p.stroke(31, 41, 51, a); p.strokeWeight(w); p.rect(CH.x0, CH.y1 - 4, CH.x1 - CH.x0, CH.y0 - CH.y1 + 4, 3); }
+    p.noStroke(); p.fill(255); p.rect(CH.x0, CH.y1 - 5, CH.x1 - CH.x0, CH.y0 - CH.y1 + 5, 3);
+    p.stroke(228); p.strokeWeight(1);
     for (let TT = T_MIN; TT <= T_MAX; TT += 20) p.line(X(TT), CH.y0, X(TT), CH.y1);
     for (let j = -nDown; j <= nUp; j++) p.line(CH.x0, Y(j * yStep), CH.x1, Y(j * yStep));
     p.stroke(60); p.strokeWeight(2); p.line(CH.x0, CH.y0, CH.x1, CH.y0); p.line(CH.x0, CH.y0, CH.x0, CH.y1 - 5);
@@ -140,9 +148,39 @@ new p5((p) => {
       p.stroke(...c, 150); p.strokeWeight(1.5); p.line(X(T_MIN), Y(a * L0 * (T_MIN - T_REF) * 1000), X(T_MAX), Y(a * L0 * (T_MAX - T_REF) * 1000));
     }
     const cs = MATERIALS.find((m) => m[0] === material)[2];
+    const c = p.drawingContext; c.save(); c.beginPath(); c.rect(CH.x0, CH.y1 - 5, CH.x1 - CH.x0, CH.y0 - CH.y1 + 5); c.clip();   // soft glow under the chosen line
+    p.stroke(...cs, 46); p.strokeWeight(11); p.line(X(T_MIN), Y(alpha * L0 * (T_MIN - T_REF) * 1000), X(T_MAX), Y(alpha * L0 * (T_MAX - T_REF) * 1000)); c.restore();
     p.stroke(...cs); p.strokeWeight(4); p.line(X(T_MIN), Y(alpha * L0 * (T_MIN - T_REF) * 1000), X(T_MAX), Y(alpha * L0 * (T_MAX - T_REF) * 1000));
+    p.noStroke(); p.fill(200, 50, 40, 46); p.circle(X(T), Y(dL * 1000), 24);                    // halo of the present point
     p.stroke(255); p.strokeWeight(2); p.fill(200, 50, 40); p.circle(X(T), Y(dL * 1000), 12);
+    p.noStroke(); p.fill(255, 255, 255, 150); p.circle(X(T) - 1.6, Y(dL * 1000) - 1.8, 3.4);
   };
+
+  // --- drawing only (work queue 91): raw canvas gradients inside save/restore, so p5's own state is untouched ---
+  // pale backdrop: light from the top left, a shade darker towards the bottom
+  function backdrop() {
+    const c = p.drawingContext; c.save();
+    const g = c.createLinearGradient(0, 0, 0, 400); g.addColorStop(0, 'rgb(253,253,254)'); g.addColorStop(1, 'rgb(240,243,247)');
+    c.fillStyle = g; c.fillRect(0, 0, 600, 400);
+    const l = c.createRadialGradient(90, 40, 10, 90, 40, 380); l.addColorStop(0, 'rgba(255,255,255,0.9)'); l.addColorStop(1, 'rgba(255,255,255,0)');
+    c.fillStyle = l; c.fillRect(0, 0, 600, 400); c.restore();
+  }
+  // a particle as a small lit sphere in the temperature colour, with a soft shadow and the old white rim
+  function ball(x, y, r, col) {
+    const c = p.drawingContext, k = (f, add) => `rgb(${col.map((q) => Math.max(0, Math.min(255, Math.round(q * f + add)))).join(',')})`;
+    c.save();
+    const sh = c.createRadialGradient(x + 1.5, y + 3, r * 0.3, x + 1.5, y + 3, r + 4); sh.addColorStop(0, 'rgba(31,41,51,0.28)'); sh.addColorStop(1, 'rgba(31,41,51,0)');
+    c.fillStyle = sh; c.beginPath(); c.arc(x + 1.5, y + 3, r + 4, 0, 2 * Math.PI); c.fill();
+    const g = c.createRadialGradient(x - r * 0.38, y - r * 0.42, r * 0.1, x, y, r);
+    g.addColorStop(0, k(1, 105)); g.addColorStop(0.45, k(1, 0)); g.addColorStop(1, k(0.68, 0));
+    c.fillStyle = g; c.strokeStyle = 'rgba(255,255,255,0.95)'; c.lineWidth = 1.5; c.beginPath(); c.arc(x, y, r, 0, 2 * Math.PI); c.fill(); c.stroke();
+    c.restore();
+  }
+  // a rectangle filled with a two-stop gradient (top to bottom, or left to right)
+  function shade(x, y, w, h, a, b, horiz) {
+    const c = p.drawingContext; c.save(); const g = c.createLinearGradient(x, y, horiz ? x + w : x, horiz ? y : y + h);
+    g.addColorStop(0, a); g.addColorStop(1, b); c.fillStyle = g; c.fillRect(x, y, w, h); c.restore();
+  }
 
   // −40 °C blue, 120 °C red
   function tempColor(T) { return p.lerpColor(p.color(40, 100, 210), p.color(215, 50, 40), (T - T_MIN) / (T_MAX - T_MIN)); }
