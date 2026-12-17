@@ -419,7 +419,8 @@
    "text": [
     "Write two or three sentences. Start with the answer to your question, then the evidence from your table, then what you will improve. A frame: “Our prototype [passed / did not pass] the test. The mean was [value with unit] and the range was [value with unit]. The biggest problem was [failure]. Next we will [change].”",
     "If your range is as large as the difference you wanted to see, say so. You cannot yet tell whether the change helped. Lesson 9 is about this kind of question.",
-    "Add one line that every report in this course has: “What we cannot conclude: [a claim the test does not support], because [reason].” For example: “What we cannot conclude: that design 1 is faster than design 2, because both means were $8.30\\,\\text{s}$.”"
+    "Add one line that every report in this course has: “What we cannot conclude: [a claim the test does not support], because [reason].” For example: “What we cannot conclude: that design 1 is faster than design 2, because both means were $8.30\\,\\text{s}$.”",
+    "Add the mean and the range of your repeated test, with units, and your main problem (the biggest failure) to your Prototype 1 card from Lesson 7, under your first-check result. The Feedback part of the card is for Lessons 8 and 9."
    ]
   },
   {
@@ -427,7 +428,7 @@
    "id": "update",
    "title": "Step 4 · Project update for your partner team",
    "text": [
-    "Write four to six sentences and add one picture of your prototype. Say what you built, what you tested, what you found and what failed. End with one question for your partner team, for example how they measured or what they kept the same. A frame: “We built [prototype]. We tested [question] by changing [variable]. The mean was [value] and the range was [value]. One problem was [failure]. What we cannot conclude: [claim], because [reason]. How do you [question]?”",
+    "Write four to six sentences and add one picture of your prototype. Say what you built, what you tested, what you found and what failed. End with one question for your partner team, for example how they measured or what they kept the same. A frame: “We built [prototype]. We tested [question] by changing [variable]. The mean was [value] and the range was [value]. One problem was [failure]. What we cannot conclude: [claim], because [reason]. How do you [question]?” Also ask: “What did you notice about our test?” The answer goes into the Feedback part of your Prototype 1 card.",
     "If your teacher has a call with the partner team in this lesson, give the update there. If not, your teacher sends it through the school's channel. This page does not send or save anything; the update stays in your notebook until your teacher shares it."
    ]
   },
