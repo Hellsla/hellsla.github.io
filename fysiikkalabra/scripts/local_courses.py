@@ -28,6 +28,13 @@ A course's fields (all texts in the language of the file):
   sessions                               optional: about how many lessons the course is taught in; the front page
                                          says "about N lessons" instead of counting the units (FY14: 16)
   overview                               optional: one paragraph after the chapters' lead (FY14: sessions, ★, Fotoni)
+  road                                   optional: {title, question, labels{goals,core,task,further,link}, sessions[8-ish], extras}: the
+                                         start of a course page, "Your Road to Fusion" (FY14, work queue 97.3): the course's
+                                         sessions in teaching order, each {title, question, goals (2-3), core [unit ids],
+                                         task {unit, title}, further [unit ids], link (to the course's main question)};
+                                         extras [{title, units}] are the other parts (French, Fotoni). Every text is in the
+                                         course's own language, so the pages of every language say the same; every unit is a
+                                         unit of the course's chapters and stands once (road_html, validate)
   mixer                                  optional: true links the YO-sekoitin page (scripts/mixer.py) from the course
                                          page and has build.py build it in every language that publishes the course
   quotes                                 optional: [{author, paragraphs, lang?, highlight?}], students' own words about the course
@@ -144,6 +151,8 @@ def validate(curriculum):
         for i, ph in enumerate(c.get("photos", [])):
             if not (ph.get("src") and ph.get("alt") and ph.get("width") and ph.get("height")): errs.append(f"{REGISTRY} {code}: photos[{i}] needs src, alt, width and height")
             elif not (ROOT / "assets" / ph["src"]).is_file(): errs.append(f"{REGISTRY} {code}: photos[{i}] {ph['src']} is not in assets/")
+        if c.get("road"):
+            errs += road_errors(code, c)
         if c.get("theme") not in (None, "kiviruukki"): errs.append(f"{REGISTRY} {code}: theme {c['theme']!r} is not 'kiviruukki'")
         for f in ("modes", "report"):
             errs += [f"{REGISTRY} {code}: {f}[{i}] needs title and text" for i, x in enumerate(c.get(f, [])) if not (x.get("title") and x.get("text"))]
@@ -152,6 +161,38 @@ def validate(curriculum):
         for i, x in enumerate(planned(lang)):
             if not (x.get("title") and x.get("text")): errs.append(f"{REGISTRY} _planned[{i}] ({lang}): needs title and text")
             if x.get("icon") not in ICONS: errs.append(f"{REGISTRY} _planned[{i}] ({lang}): icon {x.get('icon')!r} is not in module_icons.ICONS")
+    return errs
+
+
+ROAD_LABELS = ("goals", "core", "task", "further", "link")
+
+
+def road_errors(code, c):
+    """Error lines for a course's "road" (97.3): texts present, 2-3 goals, every unit one of the course's own units and
+    placed once, the task a unit of its own session, no field outside the list."""
+    r = c["road"]; errs = []; where = f"{REGISTRY} {code}: road"
+    units = {u["id"] for ch in c.get("chapters", []) for u in ch["units"]}
+    if not (r.get("title") and r.get("question")): errs.append(f"{where} needs title and question")
+    labels = r.get("labels", {})
+    errs += [f"{where}: label {k!r} is missing" for k in ROAD_LABELS if not str(labels.get(k, "")).strip()]
+    seen = set()
+    def place(ids, what):
+        for i in ids:
+            if i not in units: errs.append(f"{where}: {what} {i!r} is not a unit of the course")
+            elif i in seen: errs.append(f"{where}: {what} {i!r} is placed twice")
+            seen.add(i)
+    for n, s in enumerate(r.get("sessions", []), 1):
+        w = f"{where}.sessions[{n}]"
+        errs += [f"{w}: no {f}" for f in ("title", "question", "link") if not str(s.get(f, "")).strip()]
+        if not 2 <= len(s.get("goals", [])) <= 3: errs.append(f"{w}: 2-3 goals, not {len(s.get('goals', []))}")
+        if not s.get("core"): errs.append(f"{w}: no core unit")
+        place(s.get("core", []) + s.get("further", []), f"session {n} unit")
+        t = s.get("task") or {}
+        if not (t.get("unit") in s.get("core", []) and str(t.get("title", "")).strip()): errs.append(f"{w}: task needs a title and a unit of its core")
+    for x in r.get("extras", []):
+        if not (x.get("title") and x.get("units")): errs.append(f"{where}: an extra needs title and units")
+        place(x.get("units", []), "extra unit")
+    if r.get("sessions") and seen != units: errs.append(f"{where}: units not placed: {sorted(units - seen)}")
     return errs
 
 
@@ -297,6 +338,32 @@ def topics_html(c, T, hrefs, lang_attr):
     return f'<div class="fy9-topics" id="unit-cards">{donut_html(T)}{out}</div>'
 
 
+def road_html(c, T, hrefs):
+    """"Your Road to Fusion" (97.3): the sessions in order, each a closed box (the first open) with its question, goals, core
+    unit(s), task and further reading, and the course's other parts. All text is the course's own language (the page of
+    another language marks it lang=…), so every language shows the same; links go to the unit's version in the page's
+    language (hrefs). The unit cards stay below as the directory."""
+    r = c["road"]; L = r["labels"]
+    titles = {u["id"]: u["title"] for ch in c["chapters"] for u in ch["units"]}
+    lang = c.get("language"); la = f' lang="{lang}"' if lang and lang != T.lang and T.lang not in c.get("translations", []) else ""
+    def unit(i):
+        return f'<a href="{hrefs[i][1]}">{esc(titles[i])}</a>' if i in hrefs else f'<span>{esc(titles[i])}</span> <span class="tag">{T("site.lesson_coming")}</span>'
+    def units(ids): return "<ul>" + "".join(f"<li>{unit(i)}</li>" for i in ids) + "</ul>"
+    out = ""
+    for n, s in enumerate(r["sessions"], 1):
+        t = s["task"]
+        body = (f'<h4>{esc(L["goals"])}</h4><ul>' + "".join(f"<li>{esc(g)}</li>" for g in s["goals"]) + "</ul>"
+                + f'<h4>{esc(L["core"])}</h4>{units(s["core"])}'
+                + f'<h4>{esc(L["task"])}</h4><p>{unit(t["unit"]).replace(esc(titles[t["unit"]]), esc(t["title"]), 1)}</p>'
+                + (f'<h4>{esc(L["further"])}</h4>{units(s["further"])}' if s.get("further") else "")
+                + f'<h4>{esc(L["link"])}</h4><p>{esc(s["link"])}</p>')
+        out += (f'<li><details class="road-session"{" open" if n == 1 else ""}><summary><span class="road-n">{n}</span><span class="road-t"><strong>{esc(s["title"])}</strong>'
+                f'<span class="road-q">{esc(s["question"])}</span></span></summary><div class="road-body">{body}</div></details></li>')
+    extras = "".join(f'<li><strong>{esc(x["title"])}</strong>' + units(x["units"]) + "</li>" for x in r.get("extras", []))
+    return (f'<section class="road" id="road"{la}><h2>{esc(r["title"])}</h2><p class="road-question">{esc(r["question"])}</p>'
+            f'<ol class="road-list">{out}</ol>' + (f'<ul class="road-extras">{extras}</ul>' if extras else "") + "</section>")
+
+
 def about_html(c, T, chapters, published):
     """The page's closing box (68.1: Tietoa opintojaksosta, Opintojaksolla opit and Valmistaudu jo nyt in one closed part): the description and notes, the goals in two columns, the chapters to prepare as chips."""
     body = head_rest(c, T)
@@ -331,6 +398,7 @@ def page_body(code, c, T, chapters, published, investigations=(), guides_html=""
         lang_attr = f' lang="{c["language"]}"' if c.get("language") and c["language"] != T.lang and T.lang not in c.get("translations", []) else ""
         css = ROOT / "assets" / "units" / code.lower() / "units.css"
         if css.is_file(): out += f'<link rel="stylesheet" href="units/{code.lower()}/units.css">'
+        if c.get("road"): out += road_html(c, T, hrefs)
         out += (f'<h2 id="chapters">{T("units.chapters")}</h2>'
                 + ("" if c.get("coach") else f'<p class="section-lead">{T("units.chapters_lead")}</p>'      # FY9 (work queue 40.3): no lead paragraphs under the heading
                    + (f'<p class="section-lead local-overview">{esc(c["overview"])}</p>' if c.get("overview") else "")))
