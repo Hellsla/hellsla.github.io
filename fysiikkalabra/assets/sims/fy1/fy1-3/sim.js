@@ -19,7 +19,8 @@ new p5((p) => {
 
   const reading = (i, sat, sys) => Math.round((T + sys + sat * G[i]) * 100) / 100;      // reading i (0-based), stopwatch resolution 0,01 s
   const X = (t) => PX.x0 + (t - TMIN) / (TMAX - TMIN) * (PX.x1 - PX.x0);
-  const tx = (x, d) => x.toFixed(d).replace('.', '{,}');                          // Finnish decimal comma inside LaTeX
+  const DEC = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent).format.decimal === '.' ? '.' : '{,}'; } catch (err) { return '{,}'; } })();
+  const tx = (x, d) => x.toFixed(d).replace('.', DEC);   // page language's decimal sign inside LaTeX
   const sg = (x, d) => (x < -1e-9 ? '-' : '+') + tx(Math.abs(x), d);              // signed value for LaTeX
 
   const restart = () => { n = 1; u = 0; running = false; sN.value(1); };
