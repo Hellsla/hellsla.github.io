@@ -201,6 +201,23 @@
           ]
         },
         {
+          "type": "lista",
+          "id": "method",
+          "title": "How we investigate",
+          "lead": "Every test in this course, from a cup of water to a prototype, follows the same eight steps.",
+          "items": [
+            "Ask · Say the question you want to answer.",
+            "Predict · Say what you expect to happen and why, before you measure.",
+            "Design · Plan a fair test: what you change, what you keep the same and what you measure.",
+            "Build · Make the prototype or set up the equipment.",
+            "Measure · Take the readings and write down every one, with its unit.",
+            "Analyse · Make a table and a graph, and give the mean, the range and the uncertainty.",
+            "Improve · Change one thing and test again.",
+            "Communicate · Say what you found, how sure you are and what you cannot conclude."
+          ],
+          "ordered": true
+        },
+        {
           "type": "kuva",
           "id": "route",
           "file": "mission-control.svg",
