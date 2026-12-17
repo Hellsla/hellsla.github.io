@@ -75,6 +75,204 @@
       "keskustelemaan ja kirjoittamaan tieteestä englanniksi ja selviytymään arkitilanteista ranskaksi"
     ],
     "overview": "Opintojaksossa on noin 16 opetuskertaa: 8 fysiikan, 5 ranskan ja 3 projektikertaa. Fotoni-laboratoriovierailu on näiden kertojen lisäksi. ★ merkitsee valinnaista lisämateriaalia, jota ei tarvita opintojakson suorittamiseen.",
+    "road": {
+      "title": "Your Road to Fusion",
+      "question": "If scientists have understood nuclear fusion for almost a century, why is producing electricity from fusion still so difficult?",
+      "labels": {
+        "goals": "You will learn to",
+        "core": "Core",
+        "task": "Task",
+        "further": "Go further",
+        "link": "The question of the course"
+      },
+      "sessions": [
+        {
+          "title": "The quantum revolution",
+          "question": "Why did classical physics fail?",
+          "goals": [
+            "explain the photoelectric effect with photons and the work function",
+            "calculate the energy of a photon and the largest kinetic energy of the freed electrons",
+            "determine Planck's constant from the slope of a stopping-voltage graph"
+          ],
+          "core": [
+            "fy14-photoelectric"
+          ],
+          "task": {
+            "unit": "fy14-photoelectric",
+            "title": "Planck's constant from example data"
+          },
+          "further": [
+            "fy14-classical-limits",
+            "fy14-atom-models"
+          ],
+          "link": "Fusion cannot be explained without quantum physics."
+        },
+        {
+          "title": "Inside the nucleus",
+          "question": "Where does nuclear energy come from?",
+          "goals": [
+            "describe a nucleus with Z, N and A and write it in nuclear notation",
+            "explain what isotopes are and name the isotopes of hydrogen",
+            "compare the strong nuclear force with the electric repulsion of protons"
+          ],
+          "core": [
+            "fy14-nucleus"
+          ],
+          "task": {
+            "unit": "fy14-nucleus",
+            "title": "Investigation 1: the Isotope Builder"
+          },
+          "further": [
+            "fy14-binding-energy"
+          ],
+          "link": "The energy of fusion comes from the nucleus; the numbers of the whole course start here."
+        },
+        {
+          "title": "The energy of the Sun",
+          "question": "How can stars shine for billions of years?",
+          "goals": [
+            "compare chemical, gravitational and nuclear explanations of the Sun's energy",
+            "explain the proton–proton chain and the role of the Coulomb barrier and tunnelling",
+            "calculate how the energy of D–T fusion is shared between the neutron and the alpha particle"
+          ],
+          "core": [
+            "fy14-sun-puzzle",
+            "fy14-fusion-reactions"
+          ],
+          "task": {
+            "unit": "fy14-fusion-reactions",
+            "title": "Compare: the Sun and a fusion reactor"
+          },
+          "further": [
+            "fy14-quantum-tunnelling"
+          ],
+          "link": "The Sun has gravity and time; a reactor has neither."
+        },
+        {
+          "title": "Plasma and magnetic fields",
+          "question": "How can we contain a star on Earth?",
+          "goals": [
+            "explain what ionisation and plasma are, with examples from nature such as the northern lights",
+            "compare the temperature, density and pressure of the Sun's core and a fusion plasma",
+            "use the triple product to estimate the confinement time a fusion plasma needs"
+          ],
+          "core": [
+            "fy14-plasma"
+          ],
+          "task": {
+            "unit": "fy14-plasma",
+            "title": "Compare: the Sun's core and ITER's plasma"
+          },
+          "further": [
+            "fy14-magnetic-confinement"
+          ],
+          "link": "A fusion plasma must be hot, dense and held for long enough; this is the first big difficulty."
+        },
+        {
+          "title": "The Cold War and the race for fusion",
+          "question": "Can we trust our rivals' results?",
+          "goals": [
+            "explain why governments made controlled fusion research secret around 1950 and why they opened it in 1958",
+            "distinguish scientific evidence from political circumstances in historical sources",
+            "evaluate how the T-3 result of 1968 came to be accepted"
+          ],
+          "core": [
+            "fy14-secret-fusion",
+            "fy14-iron-curtain"
+          ],
+          "task": {
+            "unit": "fy14-iron-curtain",
+            "title": "Evidence or circumstance?"
+          },
+          "further": [
+            "fy14-big-machines",
+            "fy14-fusion-timeline"
+          ],
+          "link": "A claim about fusion is worth something only when others can check it."
+        },
+        {
+          "title": "Building a fusion reactor",
+          "question": "How does a tokamak work?",
+          "goals": [
+            "explain how a tokamak and a stellarator confine a plasma in a ring",
+            "calculate the toroidal field from the coil current and explain why it falls as 1/R",
+            "compare the advantages and limitations of tokamaks and stellarators"
+          ],
+          "core": [
+            "fy14-tokamak-stellarator"
+          ],
+          "task": {
+            "unit": "fy14-tokamak-stellarator",
+            "title": "Investigation 1: two machines in 3D"
+          },
+          "further": [
+            "fy14-confinement-concepts"
+          ],
+          "link": "A magnetic ring holds a plasma, but keeping it steady for long is a large part of the difficulty."
+        },
+        {
+          "title": "Inside ITER",
+          "question": "What does Q = 10 actually mean?",
+          "goals": [
+            "explain why ITER is built by seven Members together and how they share the work",
+            "calculate the fusion gain Q and the power carried by the helium nuclei",
+            "compare the fusion gain Q with the electricity a power plant would produce"
+          ],
+          "core": [
+            "fy14-iter-project",
+            "fy14-inside-iter"
+          ],
+          "task": {
+            "unit": "fy14-inside-iter",
+            "title": "Investigate: explore the machine"
+          },
+          "further": [
+            "fy14-iter-video",
+            "fy14-iter-media"
+          ],
+          "link": "Q = 10 is a goal for the plasma, not electricity for the grid."
+        },
+        {
+          "title": "The future of fusion",
+          "question": "Will fusion change our energy system?",
+          "goals": [
+            "compare fusion with fission and with renewable energy as parts of an energy system",
+            "calculate the energy per kilogram of fusion fuel and the tritium a power plant burns",
+            "distinguish established results from institutional plans and corporate claims"
+          ],
+          "core": [
+            "fy14-fusion-society"
+          ],
+          "task": {
+            "unit": "fy14-fusion-society",
+            "title": "Evaluate: result, plan or claim?"
+          },
+          "further": [
+            "fy14-fusion-debate",
+            "fy14-global-fusion-explorer"
+          ],
+          "link": "What is established, what is planned and what is only claimed?"
+        }
+      ],
+      "extras": [
+        {
+          "title": "French lessons",
+          "units": [
+            "fy14-fr-bonjour",
+            "fy14-fr-nombres",
+            "fy14-fr-cafe",
+            "fy14-fr-cadarache",
+            "fy14-fr-lire"
+          ]
+        },
+        {
+          "title": "Fotoni visit",
+          "units": [
+            "fy14-fotoni"
+          ]
+        }
+      ]
+    },
     "chapters": [
       {
         "title": "The Birth of Modern Physics",
@@ -180,8 +378,7 @@
           },
           {
             "id": "fy14-tokamak-stellarator",
-            "title": "Tokamak or stellarator?",
-            "optional": true
+            "title": "Tokamak or stellarator?"
           }
         ]
       },
