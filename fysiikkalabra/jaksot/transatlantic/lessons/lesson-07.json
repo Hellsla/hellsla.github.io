@@ -550,7 +550,7 @@
     "Prediction: what you expected the first check to show, and why.",
     "Test results: what the first check showed, with its unit.",
     "Main problem: the one thing that most needs to change, for example your biggest failure.",
-    "Feedback: what another team noticed, what your data suggests and which assumption was wrong. You fill this in during Lessons 8 and 9."
+    "Feedback: what another team noticed, what your data suggests and which assumption, if any, was wrong. You fill this in during Lessons 8 and 9."
    ],
    "ordered": true,
    "lead": "Make this card in your notebook. In this course the first version of your prototype is called Prototype 1, and the card is the start of your own story of how it improved. You use it in Lessons 8, 9 and 12. A first version that fails is a good start: a failed test that you write down well can teach you more than a lucky pass."
