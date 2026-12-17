@@ -524,7 +524,8 @@
               "image": {
                 "file": "proj-c1.svg",
                 "alt": "A small rover with three wheels sends dashed sensor beams toward a tall block and a low block. A dotted curved arrow arches over the blocks, standing for a route that avoids them."
-              }
+              },
+              "href": "transatlantic-project-c1.html"
             },
             {
               "title": "C2 · Map a disaster area",
@@ -532,7 +533,8 @@
               "image": {
                 "file": "proj-c2.svg",
                 "alt": "A square map divided into grid cells. A thick route zigzags through the grid from a pink start dot, and one pink cell in the middle marks an obstacle."
-              }
+              },
+              "href": "transatlantic-project-c2.html"
             },
             {
               "title": "C3 · Deliver the load",
@@ -540,7 +542,8 @@
               "image": {
                 "file": "proj-c3.svg",
                 "alt": "A small cart carrying a box follows a wavy dotted line on the ground toward a larger box on the right, with a downward arrow showing where the load is set down."
-              }
+              },
+              "href": "transatlantic-project-c3.html"
             }
           ]
         },
@@ -2706,6 +2709,902 @@
             {
               "title": "Mission Projects: all twelve projects",
               "href": "transatlantic-mission-projects.html#mission-b"
+            },
+            {
+              "title": "Lesson 6 · Mission Design",
+              "href": "transatlantic-lesson-6.html"
+            },
+            {
+              "title": "Flight Plan: all 16 lessons",
+              "href": "transatlantic-flight-plan.html"
+            },
+            {
+              "title": "Lesson 7 · Engineering Lab I: Build",
+              "href": "transatlantic-lesson-7.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "transatlantic-project-c1.html",
+      "nav": "C1 · A rover that dodges obstacles",
+      "menu": false,
+      "title": "C1 · A rover that dodges obstacles",
+      "lead": "Test how reliably a slow rover with a distance sensor stops or steers round obstacles in a model disaster area, and improve it from your data.",
+      "blocks": [
+        {
+          "type": "teksti",
+          "id": "briefing",
+          "title": "Mission briefing",
+          "text": [
+            "You are the navigation team of a company that builds small rovers for disaster areas. After an earthquake or a landslide the ground is covered with rubble, and a rescue team wants a robot that can go in first. A rover cannot see the way like a person. It has a distance sensor, and its program must decide in a fraction of a second whether to stop or turn.",
+            "The same problem is on Earth, and in space. Robot vacuum cleaners, warehouse robots and Mars rovers all have to avoid things they do not know in advance, and the Mars rovers must do it far from any human help."
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "question",
+          "title": "Research question",
+          "lead": "How reliably can a slow rover detect and avoid obstacles in a model disaster area?",
+          "items": [
+            "You measure: the share of runs in which the rover avoids the obstacle without touching it: $n$ avoided out of $N$ runs. Why: A share over many runs shows how reliable the rover is. One good run could be luck.",
+            "You change: the distance threshold: the distance at which the program reacts, for example $10$, $15$ and $20\\,\\text{cm}$. Why: The threshold is a design choice that your data can decide.",
+            "You keep the same: the course, the obstacle, the start point, the speed of the rover and the floor. Why: A different course or speed would look like an effect of the threshold.",
+            "You cannot fully control: the battery: a rover slows down as its battery runs down. Why: Check the speed at the start and the end of a session, or change the battery between sessions, and say what you did."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "background",
+          "summary": "Scientific background",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "A distance sensor sends out a signal and measures what comes back. An ultrasonic sensor sends a pulse of sound and times the echo. An infrared sensor measures reflected light. Each works only within a range, and each can fail: soft surfaces absorb sound, and an obstacle seen at a slant can send the echo away from the sensor.",
+                "The rover reads the sensor again and again, and moves between two readings. So there is always a delay between the obstacle appearing and the rover reacting, and it then still needs some distance to stop. A threshold that is too small gives a crash, and one that is too large makes the rover stop for obstacles that are far away."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "need",
+          "title": "What you need",
+          "lead": "Your teacher tells you what your group has.",
+          "items": [
+            "A small ground robot: a robot platform or a base with motors, controlled by a board such as a micro:bit or a Raspberry Pi.",
+            "A distance sensor on the front of the rover, and a way to read it and to log the readings.",
+            "Obstacles for the course, for example boxes or books, and tape to mark the start and the course.",
+            "A tape measure, a timer and a floor area that is flat and clear.",
+            "A notebook for the result of each run."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "constraints",
+          "summary": "Design constraints",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Safety: a slow, small rover on the floor or a large table with an edge barrier. Keep cables out of the way and fingers away from the wheels. Never run it on a table edge or on stairs.",
+                "Speed: keep the speed low and the same in all runs of one comparison, so that the stopping distance is short and you can see what happens.",
+                "Range: the sensor works only within a range. Find it in the data sheet and check it on the table.",
+                "Runs: do at least $10$ runs for each threshold. Even with $10$ runs, a difference of one to three runs can be chance.",
+                "Model: a course of boxes is a model. A real disaster area has uneven ground, dust and moving things."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "build",
+          "title": "Build it",
+          "lead": "Start with the minimum viable rover: one threshold and one obstacle course.",
+          "ordered": true,
+          "items": [
+            "Mount the sensor on the front of the rover, pointing forward and level with the floor.",
+            "Check the sensor: put a box at known distances, for example $10$, $20$ and $30\\,\\text{cm}$, and compare the readings with the tape measure.",
+            "Write the program: drive forward; if the distance is below the threshold, stop (later: turn).",
+            "Set up the course with a start line and one obstacle, and measure the distance from the start to the obstacle.",
+            "Draw a labelled diagram of the rover and the course."
+          ]
+        },
+        {
+          "type": "kuva",
+          "id": "fig-build",
+          "file": "c1-rover-test.svg",
+          "size": "small",
+          "alt": "A small rover with three wheels at the left. Dashed beams spread from a sensor on its front towards a tall block at the right. A measuring line with end ticks under the floor line marks the distance from the rover to the block, and a short pink marker on the line shows the threshold where the rover should react.",
+          "caption": "The test (schematic): the rover's distance sensor looks at an obstacle. The measuring line shows the distance, and the pink marker shows the threshold at which the program reacts."
+        },
+        {
+          "type": "avattava",
+          "id": "physics",
+          "summary": "Physics and mathematics",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "An ultrasonic sensor measures the time $t$ for a pulse to go to the obstacle and back, so the distance is half of the path. With the speed of sound $v=343\\,\\text{m/s}$ (in air at $20\\,{}^\\circ\\text{C}$):"
+              ]
+            },
+            {
+              "type": "kappale",
+              "text": "$$\\begin{aligned}d&=\\frac{vt}{2}\\\\&=\\frac{343\\,\\tfrac{\\text{m}}{\\text{s}}\\cdot 2.9\\,\\text{ms}}{2}\\\\&=0.50\\,\\text{m}\\end{aligned}$$"
+            },
+            {
+              "type": "teksti",
+              "text": [
+                "The time $2.9\\,\\text{ms}$ is a made-up example. The rover moves while it waits for the next reading, so the threshold must be larger than the distance it covers in the reaction time $t_\\text{r}$ and the stopping time $t_\\text{s}$. Example with made-up numbers: $v_\\text{rover}=0.20\\,\\text{m/s}$, $t_\\text{r}=0.10\\,\\text{s}$ and $t_\\text{s}=0.20\\,\\text{s}$:"
+              ]
+            },
+            {
+              "type": "kappale",
+              "text": "$$\\begin{aligned}d_\\text{min}&=v_\\text{rover}(t_\\text{r}+t_\\text{s})\\\\&=0.20\\,\\tfrac{\\text{m}}{\\text{s}}\\cdot 0.30\\,\\text{s}\\\\&=0.060\\,\\text{m}\\end{aligned}$$"
+            },
+            {
+              "type": "teksti",
+              "text": [
+                "A threshold below $6.0\\,\\text{cm}$ would then give a crash even if the sensor were perfect. This is an upper estimate, because it assumes full speed until the rover stops. In practice, add a margin for the error of the sensor, which you found when you checked it."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "test",
+          "title": "Test and measure",
+          "lead": "Predict first: below which threshold will the rover start to hit the obstacle?",
+          "ordered": true,
+          "items": [
+            "Before the first run, measure the speed of the rover with the timer over a measured distance, and its stopping distance: the distance from the moment it reacts to standstill.",
+            "Choose a threshold. Put the rover on the start line, start the program and watch the run.",
+            "Write down whether the rover avoided the obstacle or touched it, and if it touched it, how: too late, did not see it or turned the wrong way (if your program turns).",
+            "Repeat for at least $10$ runs. Then change the threshold and repeat.",
+            "After the last run, check the speed again with the timer over a measured distance."
+          ]
+        },
+        {
+          "type": "taulukko",
+          "id": "readings",
+          "title": "Table of runs",
+          "open": false,
+          "caption": "Empty table for the result of each run at each threshold",
+          "head": [
+            "Threshold ($\\text{cm}$)",
+            "Run",
+            "Avoided?",
+            "Failure kind"
+          ],
+          "rows": [
+            [
+              "",
+              "1",
+              "",
+              ""
+            ],
+            [
+              "",
+              "2",
+              "",
+              ""
+            ],
+            [
+              "",
+              "3",
+              "",
+              ""
+            ]
+          ],
+          "note": "Add a row for every run. Count the avoided runs $n$ out of $N$ for each threshold and work out the share $n/N$."
+        },
+        {
+          "type": "avattava",
+          "id": "criteria",
+          "summary": "Criteria for success",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "At least $10$ runs for each threshold, with the result of every run written down.",
+                "You find the smallest threshold with which the rover avoids the obstacle in nearly all runs, and you say what \"nearly all\" means.",
+                "You say how the rover failed in the runs that went wrong, not only how often.",
+                "You state one claim with the evidence for it, and one thing the test cannot show."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "improve",
+          "title": "Analyse and improve",
+          "lead": "Your data should change what you do next.",
+          "ordered": true,
+          "items": [
+            "Work out the share avoided at each threshold and draw a bar chart. Remember that with $10$ runs one run changes the share by $10\\,\\%$.",
+            "Compare with your prediction and with the stopping distance you measured. Was the threshold you expected too small or too large?",
+            "Group the failures: too late, not seen or wrong turn. Which kind is the most common?",
+            "Improve one thing: change the threshold, slow the rover down or add a turn to the program. Predict the effect and test again with at least $10$ runs.",
+            "Write one sentence: “We chose … because … This means … but it costs …”."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "compare",
+          "summary": "Compare with another team",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Agree with another group, or with a partner team if one is arranged (to be confirmed), on the same obstacle size and the same number of runs, and swap tables, with no names in them. The rovers differ, so compare the shapes of the results and the kinds of failure. Did both teams find a threshold below which the rover fails?"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "connections",
+          "summary": "Entrepreneurship, magazine and pitch",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Entrepreneurship: your customer is a rescue team that needs a robot to go into a place first. Say in one sentence how often your rover avoids an obstacle and how you know. Lesson 11 is about space entrepreneurship.",
+                "Magazine: your bar chart, with a caption that says what it shows and what it does not, is the figure of your article.",
+                "Pitch: one slide with the chart, your claim and the failure you fixed."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "beginner",
+          "summary": "Beginner version",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "One threshold and one obstacle. Ten runs, with the result of each written in a table.",
+                "Count how many runs avoided the obstacle.",
+                "One sentence: how did the rover fail when it failed?"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "advanced",
+          "summary": "Advanced extension",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Add a rule that turns the rover to the side when it sees an obstacle, and test it on a course with two obstacles.",
+                "Log the sensor readings during a run and plot the distance against time. Find where the rover reacted.",
+                "Measure the stopping distance at two speeds and plot it against the speed."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "linkit",
+          "id": "more",
+          "title": "Related pages",
+          "links": [
+            {
+              "title": "Mission Projects: all twelve projects",
+              "href": "transatlantic-mission-projects.html#mission-c"
+            },
+            {
+              "title": "Lesson 6 · Mission Design",
+              "href": "transatlantic-lesson-6.html"
+            },
+            {
+              "title": "Flight Plan: all 16 lessons",
+              "href": "transatlantic-flight-plan.html"
+            },
+            {
+              "title": "Lesson 7 · Engineering Lab I: Build",
+              "href": "transatlantic-lesson-7.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "transatlantic-project-c2.html",
+      "nav": "C2 · Map a disaster area",
+      "menu": false,
+      "title": "C2 · Map a disaster area",
+      "lead": "Compare search routes on a grid map in a simulation and find which route covers an area in the fewest steps.",
+      "blocks": [
+        {
+          "type": "teksti",
+          "id": "briefing",
+          "title": "Mission briefing",
+          "text": [
+            "You are the mission-planning team of a company that maps disaster areas. After a flood or an earthquake, a robot or a drone must look at every part of the area, and the time and battery it has are limited. The route it follows decides how fast the map is done. In this project you study routes in a simulation: a grid map, a set of rules and a count of steps. Drone-style problems are studied in simulation only.",
+            "The same problem is on Earth and in space. A rescue team that searches a field, a rover that maps a crater and a satellite that scans the ground in strips all follow a route, and a better route saves time and energy."
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "question",
+          "title": "Research question",
+          "lead": "Which search route maps an area in the fewest steps?",
+          "items": [
+            "You measure: the number of steps a route needs to visit every free cell of the grid, and the number of cells it misses. Why: Steps stand for time and energy, and missed cells show how complete the map is.",
+            "You change: the route: for example row by row, a spiral and a random walk. Why: The route is the one thing the question asks about.",
+            "You keep the same: the grid size, the start cell, the places of the obstacles, the rule for a step (one cell at a time) and the rule for stopping. Why: Any other change would be an effect of the map, not of the route.",
+            "You cannot fully control: chance: a random route gives a different count every time. Why: Run a random route many times and use the mean and the spread."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "background",
+          "summary": "Scientific background",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "A search route is a rule that says where to go next. A route can be fixed, such as row by row, or it can depend on what the robot finds. A good route visits each cell once; a poor route goes back over cells it has already seen.",
+                "The simplest map is a grid: the area is divided into square cells, and each step moves to a neighbouring cell. A grid is a model. Real ground is not square, and a real robot must also turn, accelerate and avoid things."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "need",
+          "title": "What you need",
+          "lead": "Your teacher tells you what your group has. You can do the project on paper, with dice, or on a computer.",
+          "items": [
+            "A grid map on paper, for example $6\\times 6$ cells, with a few cells marked as obstacles.",
+            "Counters or a pencil to follow a route, and dice or a random number for a random route.",
+            "For a computer version: a spreadsheet or a short program, on a computer or a Raspberry Pi.",
+            "A table to count the steps and the missed cells."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "constraints",
+          "summary": "Design constraints",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Safety: there is nothing to build, so keep to the usual classroom rules. If you later test a route with a real rover, follow the safety rules of project C1.",
+                "Fair comparison: every route starts in the same cell, uses the same obstacles and stops by the same rule.",
+                "Chance: a random route must be run many times on a computer, for example $20$, because one run tells almost nothing. On paper, use a step limit.",
+                "Model: a step is one cell. Turning, speed and the energy of each step are left out, and you say so.",
+                "Simulation only: a drone is not flown in this project."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "build",
+          "title": "Build it",
+          "lead": "The build is the map, the route rules and the way you count.",
+          "ordered": true,
+          "items": [
+            "Draw the grid and mark the start cell and the obstacle cells. Write down their places so that another team can repeat it.",
+            "Write each route as a rule. For example row by row: go along the row, step down at the end, go back along the next row.",
+            "Write what the robot does when the next cell is an obstacle, and use the same rule for every route. For the random route, roll a die: 1 or 2 is up, 3 or 4 is down, 5 is left and 6 is right. A move into an obstacle or off the map counts as a step with no move.",
+            "Decide when a route stops: when every free cell has been visited, or after a step limit that you set.",
+            "Make a table for the steps and the missed cells of each run."
+          ]
+        },
+        {
+          "type": "kuva",
+          "id": "fig-build",
+          "file": "c2-grid-routes.svg",
+          "size": "small",
+          "alt": "Two small square grids side by side. In the left grid a thick line goes along each row in turn, zigzagging from a pink start dot at the top left. In the right grid a thick line spirals inwards from the same start. In each grid one cell is filled pink to mark an obstacle.",
+          "caption": "Two routes on the same map (schematic): row by row on the left and a spiral on the right. A pink cell is an obstacle and the dot is the start."
+        },
+        {
+          "type": "avattava",
+          "id": "physics",
+          "summary": "Physics and mathematics",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Each step enters a new cell at best, so a route cannot visit $n$ free cells in fewer than $n-1$ steps after the start. Compare the steps you count with this limit: the extra steps are wasted. Example with made-up numbers: a $6\\times 6$ grid with no obstacles has $36$ cells, so at least"
+              ]
+            },
+            {
+              "type": "kappale",
+              "text": "$$\\begin{aligned}s_\\text{min}&=36-1\\\\&=35\\end{aligned}$$"
+            },
+            {
+              "type": "teksti",
+              "text": [
+                "steps are needed, and a route row by row reaches this limit. If a cell has side $a=2.0\\,\\text{m}$ and the robot moves at $v=1.0\\,\\text{m/s}$, the time of $35$ steps is"
+              ]
+            },
+            {
+              "type": "kappale",
+              "text": "$$\\begin{aligned}t&=\\frac{sa}{v}\\\\&=\\frac{35\\cdot 2.0\\,\\text{m}}{1.0\\,\\tfrac{\\text{m}}{\\text{s}}}\\\\&=70\\,\\text{s}\\end{aligned}$$"
+            },
+            {
+              "type": "teksti",
+              "text": [
+                "if you leave out the time of turning. If the energy of a step is $E_1$, the energy of the whole route is $sE_1$, so fewer steps mean less energy. For a random route, use the mean number of steps over many runs and the spread."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "test",
+          "title": "Test and measure",
+          "lead": "Predict first: which route will need the fewest steps, and which the most?",
+          "ordered": true,
+          "items": [
+            "Follow the first route on the map, step by step, and count the steps until it stops.",
+            "Count the free cells that were never visited.",
+            "Write the result in the table.",
+            "Do the same for every route. On paper, run the random route with a step limit, for example $70$ steps, and count the missed cells. The full random route, run at least $20$ times, is for the computer version."
+          ]
+        },
+        {
+          "type": "taulukko",
+          "id": "readings",
+          "title": "Table of routes",
+          "open": false,
+          "caption": "Empty table for the steps and missed cells of each run of each route",
+          "head": [
+            "Route",
+            "Run",
+            "Steps",
+            "Missed cells"
+          ],
+          "rows": [
+            [
+              "Row by row",
+              "1",
+              "",
+              ""
+            ],
+            [
+              "Spiral",
+              "1",
+              "",
+              ""
+            ],
+            [
+              "Random",
+              "1",
+              "",
+              ""
+            ],
+            [
+              "Random",
+              "2",
+              "",
+              ""
+            ],
+            [
+              "Random",
+              "3",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "criteria",
+          "summary": "Criteria for success",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Every route is written as a rule that another team could follow, and was run on the same map.",
+                "You count steps and missed cells for every run, and for the random route you give the mean and the spread over its runs.",
+                "You compare each route that visited every free cell with $s_\\text{min}$.",
+                "You state one claim with the evidence for it, and one thing the simulation cannot show."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "improve",
+          "title": "Analyse and improve",
+          "lead": "Your data should change what you do next.",
+          "ordered": true,
+          "items": [
+            "Draw a bar chart of the steps for each route, with the spread for the random route.",
+            "Compare with your prediction. Compare steps with $s_\\text{min}$ only for routes that visited every free cell; for a route stopped by the limit, compare the missed cells. Which route wastes the most steps, and where?",
+            "Look at the map: where did a route go back over cells, or miss cells behind an obstacle?",
+            "Improve one thing: change the rule for an obstacle, change the order of the rows or add a new route. Predict the effect and test again on the same map.",
+            "Try a second map with other obstacles. Is the best route still the best?"
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "compare",
+          "summary": "Compare with another team",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Agree with another group, or with a partner team if one is arranged (to be confirmed), on the same grid size and the same rule for a step, and swap your maps and tables, with no names in them. Run each other's routes on your own map. Is a route that is best on one map best on the other?"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "connections",
+          "summary": "Entrepreneurship, magazine and pitch",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Entrepreneurship: your customer is a rescue organisation that pays for every hour a robot is in the field. Say in one sentence how many steps your best route saves and how you know. Lesson 11 is about space entrepreneurship.",
+                "Magazine: your bar chart, with a caption that says what it shows and what it does not, is the figure of your article.",
+                "Pitch: one slide with the map, the best route and the number of steps."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "beginner",
+          "summary": "Beginner version",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "A $4\\times 4$ grid with no obstacles and two routes: row by row and a route that you invent.",
+                "Count the steps for each by hand.",
+                "One sentence: which route needed fewer steps, and why?"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "advanced",
+          "summary": "Advanced extension",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Write a short program that follows a route and counts the steps, and run a random route $1000$ times to find the mean and the spread.",
+                "Add random obstacles and see how the best route changes.",
+                "Add a cost for each turn and see whether the best route is still the same."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "linkit",
+          "id": "more",
+          "title": "Related pages",
+          "links": [
+            {
+              "title": "Mission Projects: all twelve projects",
+              "href": "transatlantic-mission-projects.html#mission-c"
+            },
+            {
+              "title": "Lesson 6 · Mission Design",
+              "href": "transatlantic-lesson-6.html"
+            },
+            {
+              "title": "Flight Plan: all 16 lessons",
+              "href": "transatlantic-flight-plan.html"
+            },
+            {
+              "title": "Lesson 7 · Engineering Lab I: Build",
+              "href": "transatlantic-lesson-7.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "transatlantic-project-c3.html",
+      "nav": "C3 · Deliver the load",
+      "menu": false,
+      "title": "C3 · Deliver the load",
+      "lead": "Test whether a line-following cart can deliver a small load reliably on a model route, and how the load changes the result.",
+      "blocks": [
+        {
+          "type": "teksti",
+          "id": "briefing",
+          "title": "Mission briefing",
+          "text": [
+            "You are the logistics team of a company that wants to move supplies in a disaster area. A road may be blocked, and a small robot cart that follows a marked path can carry water, medicine or a spare part to a place that people cannot reach quickly. Your job is to find out whether a cart can follow a line and deliver its load, and what makes it fail.",
+            "The same problem is on Earth. Factories and warehouses use carts that follow a line or a wire to move goods, and the same kind of robot could carry samples on a Moon or Mars base."
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "question",
+          "title": "Research question",
+          "lead": "Can a line-following cart deliver a small load reliably on a model route?",
+          "items": [
+            "You measure: the share of runs in which the cart reaches the end with the load still on it: $n$ deliveries out of $N$ runs, and the time of each run. Why: A share over many runs shows how reliable the cart is, and the time shows how fast.",
+            "You change: the load mass $m$, for example $0$, $50$ and $100\\,\\text{g}$. Why: The load is what the cart must deliver, and it changes how the cart behaves.",
+            "You keep the same: the route, the floor, the speed setting, the sensor height, the start point and the place of the load on the cart. Why: Any other change would look like an effect of the load.",
+            "You cannot fully control: the battery, which gets weaker during a session. Why: Change the battery or check the speed between sessions, and say what you did."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "background",
+          "summary": "Scientific background",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "A line-following cart has light sensors under its front that look at the floor. A dark line reflects less light than a light floor, so the sensor gives a different reading over the line. The program steers the cart to keep the line between the sensors.",
+                "A load changes how the cart moves. A heavier cart needs more force to speed up and to stop, and on a curve a load that is high or not fixed can slide or tip. The cart also needs the sensors at the right height above the floor to read the line."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "need",
+          "title": "What you need",
+          "lead": "Your teacher tells you what your group has.",
+          "items": [
+            "A small cart or robot platform with two driven wheels, controlled by a board such as a micro:bit or a Raspberry Pi. You can make parts such as a load tray on a 3D printer, with your teacher's help.",
+            "Two light sensors or a line sensor under the front of the cart.",
+            "Dark tape on a light floor or sheet for the route, and tape to fix the track.",
+            "Loads of known mass, for example small bags of sand or coins, and a scale.",
+            "A timer, and a tape measure for the length of the route."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "constraints",
+          "summary": "Design constraints",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Safety: a small, slow cart on the floor or a large table with an edge barrier. Keep the load small, secure it and never run the cart where it can fall.",
+                "Route: start with a straight line, and add a gentle curve later. The curve must be wide enough for the cart to turn.",
+                "Sensors: the reading depends on the light in the room and on the height of the sensor, so check it on the line and off the line before every session.",
+                "Runs: do at least $10$ runs for each load. Even with $10$ runs, a difference of one to three runs can be chance.",
+                "Model: a taped route on a floor is a model. A real route has dirt, bumps and slopes."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "build",
+          "title": "Build it",
+          "lead": "Start with the minimum viable cart: a straight line.",
+          "ordered": true,
+          "items": [
+            "Fix the sensors under the front of the cart, at the same height above the floor. Write down the height in $\\text{mm}$.",
+            "Check the readings: put the cart on the line and then beside it, and write down both numbers. Choose a threshold between them.",
+            "Write the program: if the sensor sees the line on the left, turn left a little; if on the right, turn right a little; otherwise drive on.",
+            "Fix a place for the load, and secure the load so it cannot slide.",
+            "Mark the route and the start and end, and measure its length."
+          ]
+        },
+        {
+          "type": "kuva",
+          "id": "fig-build",
+          "file": "c3-cart-line.svg",
+          "size": "small",
+          "alt": "A small cart with two wheels and a box on top seen from above, on a thick dark line that curves from the lower left to the upper right. Two small pink squares at the front of the cart mark light sensors that look down at the line, and a dotted arrow shows the direction of travel.",
+          "caption": "The cart (schematic): two light sensors at the front look at the line, and the program turns the cart to keep it between them. The box on top is the load."
+        },
+        {
+          "type": "avattava",
+          "id": "physics",
+          "summary": "Physics and mathematics",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "The speed on a straight route of length $s$ run in time $t$ is $v=s/t$. Example with made-up numbers: a route of $3.0\\,\\text{m}$ run in $10\\,\\text{s}$ gives"
+              ]
+            },
+            {
+              "type": "kappale",
+              "text": "$$\\begin{aligned}v&=\\frac{s}{t}\\\\&=\\frac{3.0\\,\\text{m}}{10\\,\\text{s}}\\\\&=0.30\\,\\text{m/s}\\end{aligned}$$"
+            },
+            {
+              "type": "teksti",
+              "text": [
+                "On a curve of radius $r$ the cart has an acceleration towards the centre of the curve, $a=v^2/r$. With $v=0.30\\,\\text{m/s}$ and $r=0.40\\,\\text{m}$:"
+              ]
+            },
+            {
+              "type": "kappale",
+              "text": "$$\\begin{aligned}a&=\\frac{v^2}{r}\\\\&=\\frac{(0.30\\,\\tfrac{\\text{m}}{\\text{s}})^2}{0.40\\,\\text{m}}\\\\&=0.23\\,\\tfrac{\\text{m}}{\\text{s}^2}\\end{aligned}$$"
+            },
+            {
+              "type": "teksti",
+              "text": [
+                "The force that gives this acceleration comes from the friction between the wheels and the floor. A larger $v$ or a smaller $r$ makes $a$ larger. A load that is not fixed stays in place only if the friction on it is large enough. The greatest friction force grows with the mass of the load, so whether it slides depends on $v^2/r$ and the surfaces, not on its mass. Mass matters through the motors: a heavier cart needs a larger force for the same acceleration, $F=ma$, so it starts and stops more slowly. A high load also raises the centre of mass, and the cart tips more easily."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "test",
+          "title": "Test and measure",
+          "lead": "Predict first: with which load will the cart start to fail, and how?",
+          "ordered": true,
+          "items": [
+            "Put the cart at the start with the first load. Start the program and watch the run.",
+            "Write down whether the load was delivered, and the time. If it failed, write how: it left the line, it stopped or it tipped (the load is secured, so it should not fall off).",
+            "Repeat for at least $10$ runs. Then change the load and repeat.",
+            "Check the speed with the timer over a measured distance at the start and at the end of the session."
+          ]
+        },
+        {
+          "type": "taulukko",
+          "id": "readings",
+          "title": "Table of runs",
+          "open": false,
+          "caption": "Empty table for the load, the result and the time of each run",
+          "head": [
+            "Load ($\\text{g}$)",
+            "Run",
+            "Delivered?",
+            "Time ($\\text{s}$)",
+            "Failure"
+          ],
+          "rows": [
+            [
+              "0",
+              "1",
+              "",
+              "",
+              ""
+            ],
+            [
+              "0",
+              "2",
+              "",
+              "",
+              ""
+            ],
+            [
+              "50",
+              "1",
+              "",
+              "",
+              ""
+            ],
+            [
+              "50",
+              "2",
+              "",
+              "",
+              ""
+            ],
+            [
+              "100",
+              "1",
+              "",
+              "",
+              ""
+            ],
+            [
+              "100",
+              "2",
+              "",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "criteria",
+          "summary": "Criteria for success",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "At least $10$ runs for each load, with the result and time of every run written down.",
+                "You give the share delivered for each load, and say how the load changed the result.",
+                "You say how the cart failed in the runs that went wrong, not only how often.",
+                "You state one claim with the evidence for it, and one thing the test cannot show."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "improve",
+          "title": "Analyse and improve",
+          "lead": "Your data should change what you do next.",
+          "ordered": true,
+          "items": [
+            "Work out the share delivered and the mean time of the delivered runs for each load. Draw a bar chart. Remember that with $10$ runs one run changes the share by $10\\,\\%$.",
+            "Compare with your prediction. Which load first caused a failure?",
+            "Group the failures: left the line, stopped or tipped. Which is the most common?",
+            "Improve one thing: lower the speed, move the load lower or closer to the wheels, change the steering or the threshold. Predict the effect and test again with at least $10$ runs.",
+            "Write one sentence: “We chose … because … This means … but it costs …”."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "compare",
+          "summary": "Compare with another team",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Agree with another group, or with a partner team if one is arranged (to be confirmed), on the same load masses, the same route length and the same number of runs, and swap tables, with no names in them. The carts differ, so compare how the share delivered changes with the load. Do both carts fail in the same way?"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "connections",
+          "summary": "Entrepreneurship, magazine and pitch",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Entrepreneurship: your customer is a team that needs supplies delivered where roads are blocked. Say in one sentence how reliably your cart delivers and with what load. Lesson 11 is about space entrepreneurship.",
+                "Magazine: your bar chart, with a caption that says what it shows and what it does not, is the figure of your article.",
+                "Pitch: one slide with the chart, your claim and the fix you made."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "beginner",
+          "summary": "Beginner version",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "A straight line only, with no load and then one load. Ten runs for each.",
+                "Count how many runs reached the end.",
+                "One sentence: did the load make a difference?"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "advanced",
+          "summary": "Advanced extension",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Add a gentle curve and find the highest speed at which the cart still follows it.",
+                "Use steering that turns more when the line is farther from the middle, and compare it with the simple left-right rule.",
+                "Measure the current of the motors and the time of a run at the same voltage, with and without the load, and use $E=UIt$ to say how the load changes the energy used."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "linkit",
+          "id": "more",
+          "title": "Related pages",
+          "links": [
+            {
+              "title": "Mission Projects: all twelve projects",
+              "href": "transatlantic-mission-projects.html#mission-c"
             },
             {
               "title": "Lesson 6 · Mission Design",
