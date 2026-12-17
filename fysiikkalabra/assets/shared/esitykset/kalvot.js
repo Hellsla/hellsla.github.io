@@ -5,6 +5,8 @@
    On a phone-width card (under 760 px, also a zoomed desktop window) space, page down and the up and down arrows scroll the card first and
    change the slide only at its end; shift+space goes back. A box that scrolls sideways is its own: a swipe over it moves the box,
    not the slide, and the keyboard reaches it (tabindex, a name from the slide's heading).
+   Notes (work queue 87.5): a deck with data-kalvot="notes" on <html> and an <aside class="notes"> in its slides gets a Notes button and the key N: the note of the
+   slide under the slide (a panel; presenting mode); in reading mode the note is shown in the slide as its explanation. A deck without the attribute is as before.
    Two languages: a deck that has <l-t lang> (or .L[lang]) pairs gets a language button. The page opens in its own
    language (<html lang>) unless the address says ?lang=fi or ?lang=en; kalvot.css hides the other language.
    Addresses (work queue 87.4): #agentti is a slide by its id, #agentti/3 the slide with three steps shown, #7 and #7.3 (the old number form) still work; the address is
@@ -21,8 +23,8 @@
   var two = !!document.querySelector('l-t,.L[lang]');
   var q = /[?&]lang=(fi|en)(&|$)/.exec(location.search); if (two && q) lang = q[1];
   q = !!q;
-  var TT = { en: { prev: 'Previous', next: 'Next', fs: 'Full screen', slide: 'Slide', of: 'of', role: 'slide', other: 'Suomeksi', read: 'Read', present: 'Present', toc: 'Contents' },
-             fi: { prev: 'Edellinen', next: 'Seuraava', fs: 'Koko näyttö', slide: 'Dia', of: '/', role: 'dia', other: 'In English', read: 'Lue', present: 'Esitä', toc: 'Sisällys' } };
+  var TT = { en: { prev: 'Previous', next: 'Next', fs: 'Full screen', slide: 'Slide', of: 'of', role: 'slide', other: 'Suomeksi', read: 'Read', present: 'Present', toc: 'Contents', notes: 'Notes', expl: 'Explanation' },
+             fi: { prev: 'Edellinen', next: 'Seuraava', fs: 'Koko näyttö', slide: 'Dia', of: '/', role: 'dia', other: 'In English', read: 'Lue', present: 'Esitä', toc: 'Sisällys', notes: 'Muistiinpanot', expl: 'Selitys' } };
   var T = TT[lang];
 
   // the steps of a slide, in order; elements with the same data-f form one step
@@ -49,11 +51,30 @@
   var num = document.createElement('span'); num.className = 'num2'; num.setAttribute('aria-live', 'polite');
   var prog = document.createElement('div'); prog.className = 'prog'; prog.setAttribute('aria-hidden', 'true'); var progI = document.createElement('i'); prog.appendChild(progI);
   var ttl = document.createElement('span'); ttl.className = 'ttl';
+  var useNotes = /(^|\s)notes(\s|$)/.test(root.getAttribute('data-kalvot') || '') && !!stage.querySelector('.slide aside.notes');
+  var bNotes = btn('', 'N', 'kv-nbtn'), panel = document.createElement('div'), notesOn = false;
+  panel.className = 'kv-notes'; panel.hidden = true; panel.setAttribute('role', 'region'); panel.tabIndex = 0;
+  if (useNotes) root.classList.add('kv-notes-on');
   [bPrev, num, bNext, prog, ttl].forEach(function (e) { bar.appendChild(e); });
+  if (useNotes) bar.appendChild(bNotes);
   if (two) bar.appendChild(bLang);
   bar.appendChild(bMode);
   if (wrap.requestFullscreen) bar.appendChild(bFs);
+  if (useNotes) wrap.appendChild(panel);
   wrap.appendChild(bar);
+  // the note of the slide on show goes into the panel (a copy: the language pairs inside it follow <html lang>)
+  function fillNotes() {
+    if (!useNotes) return;
+    var a = S[i] && S[i].querySelector('aside.notes'); panel.textContent = '';
+    if (a) [].forEach.call(a.childNodes, function (c) { panel.appendChild(c.cloneNode(true)); });
+    panel.setAttribute('aria-label', T.notes + ' ' + (i + 1));
+  }
+  function setNotes(on) {
+    if (!useNotes) return;
+    notesOn = on && !reading; panel.hidden = !notesOn; root.classList.toggle('kv-np', notesOn);
+    bNotes.setAttribute('aria-pressed', notesOn ? 'true' : 'false'); fillNotes(); fitSoon();
+  }
+  bNotes.onclick = function () { setNotes(!notesOn); };
 
   // the address: ?lang (when the page was opened with one) and ?tila=lue are kept, the slide is its id (or its number when it has none), a step after a slash
   function slideKey(j) { return S[j].id || String(j + 1); }
@@ -81,6 +102,7 @@
     if (i !== old || dir === 0) setSteps(i, dir < 0 ? ST[i].length : 0);
     // a background page of a slide (an animation) starts when its slide is shown
     if (i !== old) [].forEach.call(S[i].querySelectorAll('iframe[data-src]'), function (f) { if (!f.getAttribute('src')) f.src = f.getAttribute('data-src'); });
+    if (notesOn) fillNotes();
     num.textContent = (i + 1) + ' / ' + n;
     num.setAttribute('aria-label', T.slide + ' ' + (i + 1) + ' ' + T.of + ' ' + n);
     progI.style.width = (n > 1 ? (i / (n - 1)) * 100 : 100) + '%';
@@ -144,7 +166,9 @@
     var t = root.getAttribute('data-' + lang + '-title'); if (t) document.title = 'Ruukkilabra | ' + t;
     var d = root.getAttribute('data-' + lang + '-description'), m = document.querySelector('meta[name="description"]'); if (d && m) m.content = d;
     ttl.textContent = document.title.replace(/^Ruukkilabra \| /, '');
-    label(bPrev, T.prev); label(bNext, T.next); label(bFs, T.fs); modeLabel(); tocTitle();
+    label(bPrev, T.prev); label(bNext, T.next); label(bFs, T.fs); label(bNotes, T.notes); modeLabel(); tocTitle();
+    [].forEach.call(document.querySelectorAll('aside.notes'), function (a) { a.setAttribute('data-kv-label', T.expl); });
+    if (notesOn) fillNotes();
     bLang.textContent = T.other; bLang.setAttribute('lang', lang === 'fi' ? 'en' : 'fi');
     S.forEach(function (s, j) { s.setAttribute('aria-roledescription', T.role); if (!s.hasAttribute('aria-label') || s.kalvotLabel) { s.kalvotLabel = true; s.setAttribute('aria-label', T.slide + ' ' + (j + 1)); } });
     // links to the list of presentations and to other decks keep the language
@@ -183,7 +207,7 @@
   function setReading(on, to, top) {
     if (on === reading) return;
     var at = on ? i : topSlide();
-    reading = on; root.classList.toggle('kv-read', on); toc.hidden = !on;
+    reading = on; root.classList.toggle('kv-read', on); toc.hidden = !on; if (on && notesOn) setNotes(false);
     if (on) {
       root.classList.remove('js');
       S.forEach(function (s) { s.setAttribute('aria-hidden', 'false'); if ('inert' in s) s.inert = false; s.classList.remove('cur', 'back'); });
@@ -216,6 +240,7 @@
     if ((tag === 'BUTTON' || tag === 'A') && (k === ' ' || k === 'Enter')) return;
     // shift is the browser's (a selection) except shift+space (back), shift+left and right (a whole slide) and the letters of caps lock
     if (e.shiftKey && !/^(?: |ArrowLeft|ArrowRight|[A-Za-z])$/.test(k)) return;
+    if (useNotes && !reading && (k === 'n' || k === 'N')) { setNotes(!notesOn); e.preventDefault(); return; }
     if (k === 'l' || k === 'L') { setReading(!reading); e.preventDefault(); return; }
     if (k === 'Escape') { if (reading) { setReading(false); e.preventDefault(); } return; }
     if (reading) return;                                       // reading: the page scrolls like any page
