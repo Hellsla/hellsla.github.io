@@ -1,23 +1,24 @@
 VERDICT: PASS
-CONTENT-HASH: dfb4bd846524b8a1
+CONTENT-HASH: 6c34ae2626a317cb
 
 ## Blocking
+(none)
 
 ## Polish
-- inquiry.json hook/pred-1 — the opening question has three parts (matter, address, powers of ten); fine as a Pohdinta, but the reflect prompt answers only the last. Consider one closing sentence on matter and address.
-- inquiry.json exp-3 (optional) — the answer is hinted by "is the human in the middle?"; acceptable since optional, but the prompt could ask the student to guess the object first, before computing.
-- lesson.md "Common misconception" — the second sentence (objects of very different sizes cannot be drawn in one picture) is not a misconception; could move to the simulation's model box.
-- Sim captures (extra-*-Lm10/L21) — at the extreme zooms several name labels sit close together; the leader lines keep them readable, so only a note for later.
-- Sim readout shows both "Width of the view" and the slider label; the duplicate is harmless but is interface text that could go.
+- lesson.md Key idea / Summary — the opening Why question (how one science covers a proton and the universe) is never answered in one sentence. Add to Key idea or Summary: the same method (model, prediction, measurement) and the same four interactions work at every scale.
+- inquiry.json `menetelmat` (optional) — it is the only activity where the student acts on the "experiment-based science / information-gathering methods" goals, and it is optional. Make it part of the core path, or fold its proton-scattering question into reflect.
+- inquiry.json `exp-2` question — its multiple choice (nesting of Earth, Sun, Milky Way) can be answered without the table, and it does not check prediction 2 (8 orders). Ask for the Neptune-to-Milky-Way difference as a number, as exp-1 does.
+- inquiry.json `hook` — three questions in one (matter, structures, how many powers of ten); keep one, or number them. The sim's visible lead is about 50 words, over the 30-word limit of CLAUDE.md "Lesson page" 4; move the rest into Käyttöohje.
+- Workload — two predictions, three experiments, three Sovella choices, exercises and checks, on top of four theory blocks (matter, cosmos, object types, interactions): about 1.5 h. The optional items (exp-3, siirto, virhe, menetelmat) help, so keep them optional.
 
 ## Checked
-- Path: no prerequisites; atom–nucleus, then Solar System–Milky Way; both LOPS goals (science as a model–test cycle, scales of matter and universe) covered, and the opening question is answered only after the two predictions are committed.
-- Predictions (pred-1, pred-2) have misconception-based distractors, and each feedback repairs it. The sim readings (exponent n) can refute them, so the experiments are not mere confirmation of arithmetic.
-- The sim serves the topic: one zoom, objects in true proportion, scale bar and map. The only change since the passed version is graphics, with no change to controls, labels, numbers or model. The new drawings in the 360, 390 and 1280 px captures (human and whale, atom cloud, galaxy) are recognisable and uncluttered, and the labels, sizes and scale bar are legible. Colour carries no meaning alone.
-- The simulation text is behind the three boxes (Käyttöohje, Mallin oletukset, Laskennan selitys), and only a short lead is visible.
-- Workload: 2 key experiments; 3 optional (exp-3, menetelmät, siirto), a fair hour.
-- Worked example: seven staged steps, symbolic before numeric, with a reasonableness check.
-- Common-mistake values in numeric tasks are real slips: ratio instead of steps, sign, added exponents.
-- Checks: the concept and calculation items test the order-of-magnitude and difference-vs-ratio misconceptions; the explain criteria are observable and match the prompt.
-- Exit ticket: strong interaction and why models are tested; it tests the core ideas.
-- Interaction and phone use: the 390 px captures show nothing clipped, and the controls and readout are understandable.
+- Path: prerequisites (powers, mm) are enough; the order is Pohdinta, Ennusta, Tutki, Teoria, Esimerkit, Tehtävät, Testaa ja arvioi. The slot's "scales" goal is met well.
+- Predictions: pred-1 and pred-2 each have a misconception-based wrong option (nucleus fills the atom, ten orders = atom to person, "difference 5 means 5 times"). The wrong-option feedback repairs the misconception rather than just stating the answer.
+- Experiments: the sim shows n for each object, so a student who predicted one order sees n=-10 and n=-15 and can refute it. The values are rounded table values, so the result does not emerge from the simulation; the model box says so.
+- No disclosure before action: the figures and theory come after the predictions; the hero's aria-label gives no answer.
+- Worked example: 7 stages, one step each, the atom/proton ratio is not repeated in the checks, and a millimetre-proton reasonableness check is included.
+- Common misconception box, the Veera error item (ratio read as exponent difference) and the check feedback name the real mistakes (adding exponents, dividing exponents, dropping the factor).
+- Tunnista (pulsar): solvable from the 20 km size and mass given in the lesson; feedback gives the reason for each wrong object.
+- check-3 criteria are observable and match the prompt; the exit ticket asks about the strong interaction and model testing.
+- Figures (matter ladder capture checked): legible at 390 px, labels in LaTeX, "not to scale" marked; the sim at 390 px and 1280 px (sim beside the experiments) is usable.
+- Exercises are out of scope here (reviewed apart). Finnish not judged (English lesson).
