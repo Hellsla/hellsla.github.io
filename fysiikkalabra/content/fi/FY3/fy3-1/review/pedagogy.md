@@ -1,22 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 8e7998dcffddb28f
+CONTENT-HASH: aa80cdc6b5a12202
 
 ## Blocking
+(none)
 
 ## Polish
-- inquiry.json (exit ticket) — exit ticket tests only spring proportionality (3,0 cm → 7,5 cm); the chapter's core idea (massa vs paino, G = mg) is not tested — add a mass/weight item (e.g. 2,0 kg kappale Kuussa: massa ja paino).
-- sim stage (simulaatio, 390 px capture) — the readout "Massa on sama kaikkialla. Vain paino muuttuu…" and the four-body bar chart show the answer to pred-2 as soon as the sim is opened; keep the sentence behind "Mallin oletukset" or show it only after the experiment.
-- lesson.md ISS photo caption — a floating astronaut invites "no gravity there"; the caption's "putoavat yhdessä Maan ympäri" is FY4-level free fall; one plain sentence ("paino on silti olemassa") would be enough.
-- exp-1/exp-2 — the sim only computes G = mg, so the experiments confirm arithmetic rather than being able to refute a prediction in a physical sense; the model text says so honestly, fine, but the calibration table (kalibrointi) is the only data task; fine for slot size.
-- pred-1 is optional while pred-2 is core; both reveal after 2 rows, workable.
+- inquiry.json simulaatio / sim readout (fy3-1-sim-390.png) — the visible lines "Massa on sama kaikkialla. Vain paino muuttuu, koska vuorovaikutus taivaankappaleen kanssa on erilainen" and the bar-scale sentence state the lesson's conclusion in plain view while the student is still testing pred-2 and writing the johtopäätös; the house rule also wants explanations behind the named boxes — move both lines into Laskennan selitys / Mallin oletukset and keep only "m (sama kaikkialla)", g and G on the canvas text.
+- inquiry.json exp-1 — the sim only computes G = mg, so "paino kolminkertaistuu" is confirmed by arithmetic; this is declared honestly in the model answer, but the optional kalibrointi table (real spring behaviour, proportionality) is where the physics shows. Consider marking exp-1 as the quick one and keeping the weight on exp-2 and kalibrointi.
+- inquiry.json check-2 — titled "Kuvaaja ja laskeminen" but the student sees no graph, only one described point; either use the weight-mass figure (`"figure"`, a variant without the answer) or rename "Laskutehtävä".
+- lesson.md:153 — the ISS caption ("asema ja astronautti putoavat yhdessä Maan ympäri") touches weightlessness, outside the slot's G = mg and force-as-interaction scope; shorten to "Maa vetää häntä puoleensa myös siellä".
+- lesson.md:233 — Yleinen virhekäsitys: the bathroom-scale sentence is a good point but long; split it into its own paragraph.
 
 ## Checked
-- Path: spring proportionality (FY1 retrieval) → weight/mass → table of g; opening Kuu question answered in text after commitment.
-- Slot goals only: no motion, Newton or vectors.
-- Predictions have misconception-based distractors, feedback repairs, answers revealed after experiments.
-- Experiments lock the right variable (body / m), vary one, measure G, m, g.
-- Worked example has seven stages, one step each, symbolic first.
-- Figures present at Ydinajatus, Kaava, opening and scene; legible at 390 px.
-- Check tasks: concept, representation (graph slope) and explain with observable criteria.
-- Finnish: terms from glossary, case after number+unit correct.
-- Phone: sim and experiment card readable at 390 px, nothing clipped.
+- Path: spring proportionality (FY1 retrieval) → weight as interaction measure → mass vs weight → G = mg; hook question answered in the Kaava section and check-3, nothing beyond the slot (no motion, no Newton).
+- Predictions 1 and 2 are arguable before evidence; every wrong option names a real misconception (difference not ratio, mass changes, weight depends on place only, atmosphere); each experiment locks the other variable and can refute them.
+- Feedback repairs the misconception rather than restating the answer (pr-verrannollisuus, virhe, siirto mistakes).
+- Staged example: seven stages, one step each, symbols before numbers, reasonableness check present.
+- Figures: weight-mass graph legible at 390 px with the lines labelled directly (colour not alone); sim at 390 px readable, nothing clipped.
+- Workload fits one lesson: core path two predictions, two experiments, one example, three checks; extras are optional.
+- Exit ticket tests the core idea (direct proportionality of extension and force) with a worked answer.
+- Finnish: glossary terms correct (paino, massa, voimamittari, putoamiskiihtyvyys), case endings after number+unit correct.
+- Exercises were not judged (reviewed apart).
