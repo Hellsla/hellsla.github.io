@@ -135,7 +135,7 @@
    "id": "loop",
    "title": "The improvement loop",
    "text": [
-    "Figure 1 shows how engineers improve a design. You test it, read the evidence, change one thing and test again in the same way. One turn of the loop is an iteration. Each stage of the prototype is a version: version 1 is the one you built in Lesson 7, and today you make version 2."
+    "Figure 1 shows how engineers improve a design. You test it, read the evidence, change one thing and test again in the same way. One turn of the loop is an iteration. Each stage of the prototype is a version: version 1 is the one you built in Lesson 7, and today you make version 2. Your Prototype 1 card is the start: it says what version 1 was, what you predicted, what the test showed, what the main problem was and what feedback you got. Today you add a Prototype 2 card."
    ]
   },
   {
@@ -182,7 +182,8 @@
    "id": "rule",
    "title": "How to decide",
    "text": [
-    "If the change in the mean is larger than both ranges, as in panel A, the change probably helped. If it is smaller than either range, as in panel B, the readings of the two versions usually overlap and you cannot say. Then make the change bigger or find out why the readings spread. This is a rule of thumb for this course. Think about the spread of your readings and the sources of error."
+    "If the change in the mean is larger than both ranges, as in panel A, the change probably helped. If it is smaller than either range, as in panel B, the readings of the two versions usually overlap and you cannot say. Then make the change bigger or find out why the readings spread. This is a rule of thumb for this course. Think about the spread of your readings and the sources of error.",
+    "Your team is not judged on which prototype is the fastest, strongest or best looking. Your teacher looks at whether it does its job in a stated check, and at how you worked: a clear test, evidence in your tables and graphs, and a change that you can explain."
    ]
   },
   {
@@ -424,6 +425,11 @@
      "Who benefits, and how?",
      "",
      "One sentence about the user"
+    ],
+    [
+     "Both versions on one graph",
+     "Plot the readings of version 1 as dots in one column",
+     "Plot the readings of version 2 as dots in a second column, with the same axes and the same unit, the mean marked and a bracket for the range"
     ]
    ],
    "caption": "One table for the whole comparison. Fill the first column of numbers from Lesson 8 before you test.",
@@ -432,10 +438,23 @@
   {
    "type": "teksti",
    "id": "step5",
-   "title": "Step 5 · Fill in the table and decide",
+   "title": "Step 5 · Fill in the table, draw the graph and decide",
    "text": [
-    "Fill in the before-and-after table. Find the change in the mean and the change in per cent. Compare the change with both ranges. Then write two or three sentences with the frames: did version 2 help, what is the evidence and what will you do next? A change that did not help is a result too. Write it down."
+    "Fill in the before-and-after table. Draw the readings of both versions on one graph, as dots in two columns with the mean marked and a bracket for each range, like Figure 2 in Lesson 9. Find the change in the mean and the change in per cent. Compare the change with both ranges. Then write two or three sentences with the frames: did version 2 help, what is the evidence and what will you do next? A change that did not help is a result too. Write it down: a test that failed and was written down well is still a result you can learn from."
    ]
+  },
+  {
+   "type": "lista",
+   "id": "p2-card",
+   "title": "Your Prototype 2 card",
+   "items": [
+    "What did we change?",
+    "Why did we change it? Point to the evidence on your Prototype 1 card.",
+    "How did we test it again?",
+    "Did the result improve? Use the before-and-after table and compare the change in the mean with both ranges."
+   ],
+   "ordered": true,
+   "lead": "Write the card in your notebook next to your Prototype 1 card. The two cards and the table tell the story of your design."
   },
   {
    "type": "teksti",
@@ -493,6 +512,10 @@
     [
      "The user",
      "Who benefits, and what the trade-off is"
+    ],
+    [
+     "The story",
+     "The two cards and the table show what version 1 was, what the evidence said, what changed and whether it helped, also when it did not"
     ]
    ],
    "caption": "Criteria for the report",
@@ -725,7 +748,8 @@
     "Both versions were tested in the same way.",
     "I give the mean, the range and the change with units.",
     "My conclusion matches the data, also when the change did not help.",
-    "I can say who the change helps and what it costs."
+    "I can say who the change helps and what it costs.",
+    "My Prototype 1 and Prototype 2 cards tell the story of my design, also the parts that did not work."
    ],
    "lead": "Answer “yes” or “not yet” for each statement in your notebook. “Not yet” shows your next step. It is not a mark or a grade, and nothing is saved or sent."
   },
@@ -846,6 +870,7 @@
     "step4",
     "template",
     "step5",
+    "p2-card",
     "step6",
     "further"
    ]
