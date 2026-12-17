@@ -2749,7 +2749,7 @@
           "lead": "How reliably can a slow rover detect and avoid obstacles in a model disaster area?",
           "items": [
             "You measure: the share of runs in which the rover avoids the obstacle without touching it: $n$ avoided out of $N$ runs. Why: A share over many runs shows how reliable the rover is. One good run could be luck.",
-            "You change: the distance threshold: the distance at which the program reacts, for example $10$, $15$ and $20\\,\\text{cm}$. Why: The threshold is a design choice that your data can decide.",
+            "You change: the distance threshold: the distance at which the program reacts, for example $5$, $10$, $15$ and $20\\,\\text{cm}$, above the minimum range of the sensor. Why: The threshold is a design choice that your data can decide.",
             "You keep the same: the course, the obstacle, the start point, the speed of the rover and the floor. Why: A different course or speed would look like an effect of the threshold.",
             "You cannot fully control: the battery: a rover slows down as its battery runs down. Why: Check the speed at the start and the end of a session, or change the battery between sessions, and say what you did."
           ]
@@ -2776,7 +2776,7 @@
           "items": [
             "A small ground robot: a robot platform or a base with motors, controlled by a board such as a micro:bit or a Raspberry Pi.",
             "A distance sensor on the front of the rover, and a way to read it and to log the readings.",
-            "Obstacles for the course, for example boxes or books, and tape to mark the start and the course.",
+            "Obstacles for the course that are taller than the sensor, for example boxes or books, and tape to mark the start and the course.",
             "A tape measure, a timer and a floor area that is flat and clear.",
             "A notebook for the result of each run."
           ]
@@ -2860,7 +2860,7 @@
           "lead": "Predict first: below which threshold will the rover start to hit the obstacle?",
           "ordered": true,
           "items": [
-            "Before the first run, measure the speed of the rover with the timer over a measured distance, and its stopping distance: the distance from the moment it reacts to standstill.",
+            "Before the first run, measure the speed of the rover with the timer over a measured distance, and the distance it covers after the reading first falls below the threshold: drive it towards a box at a known threshold and measure the gap left at standstill, from the sensor. The threshold minus the gap is that distance, which includes the reaction and the braking. It is the quantity that $d_\\text{min}$ estimates.",
             "Choose a threshold. Put the rover on the start line, start the program and watch the run.",
             "Write down whether the rover avoided the obstacle or touched it, and if it touched it, how: too late, did not see it or turned the wrong way (if your program turns).",
             "Repeat for at least $10$ runs. Then change the threshold and repeat.",
@@ -2925,7 +2925,7 @@
           "ordered": true,
           "items": [
             "Work out the share avoided at each threshold and draw a bar chart. Remember that with $10$ runs one run changes the share by $10\\,\\%$.",
-            "Compare with your prediction and with the stopping distance you measured. Was the threshold you expected too small or too large?",
+            "Compare with your prediction and with the distance you measured in the first test step. Was the threshold you expected too small or too large?",
             "Group the failures: too late, not seen or wrong turn. Which kind is the most common?",
             "Improve one thing: change the threshold, slow the rover down or add a turn to the program. Predict the effect and test again with at least $10$ runs.",
             "Write one sentence: “We chose … because … This means … but it costs …”."
@@ -3078,7 +3078,7 @@
               "items": [
                 "Safety: there is nothing to build, so keep to the usual classroom rules. If you later test a route with a real rover, follow the safety rules of project C1.",
                 "Fair comparison: every route starts in the same cell, uses the same obstacles and stops by the same rule.",
-                "Chance: a random route must be run many times on a computer, for example $20$, because one run tells almost nothing. On paper, use a step limit.",
+                "Chance: a random route must be run many times, for example $20$ times on a computer or at least $5$ times on paper, because one run tells almost nothing.",
                 "Model: a step is one cell. Turning, speed and the energy of each step are left out, and you say so.",
                 "Simulation only: a drone is not flown in this project."
               ]
@@ -3094,8 +3094,8 @@
           "items": [
             "Draw the grid and mark the start cell and the obstacle cells. Write down their places so that another team can repeat it.",
             "Write each route as a rule. For example row by row: go along the row, step down at the end, go back along the next row.",
-            "Write what the robot does when the next cell is an obstacle, and use the same rule for every route. For the random route, roll a die: 1 or 2 is up, 3 or 4 is down, 5 is left and 6 is right. A move into an obstacle or off the map counts as a step with no move.",
-            "Decide when a route stops: when every free cell has been visited, or after a step limit that you set.",
+            "Write what the robot does when the next cell is an obstacle, and use the same rule for every route. For the random route, roll a die: 1 is up, 2 is down, 3 is left and 4 is right; on 5 or 6 roll again. A move into an obstacle or off the map counts as a step with no move, and it still takes the time of one step.",
+            "A route stops when every free cell has been visited or at a step limit, for example $70$ steps on paper and $2000$ on a computer, whichever comes first. Use the same limit for every route in one version.",
             "Make a table for the steps and the missed cells of each run."
           ]
         },
@@ -3115,7 +3115,7 @@
             {
               "type": "teksti",
               "text": [
-                "Each step enters a new cell at best, so a route cannot visit $n$ free cells in fewer than $n-1$ steps after the start. Compare the steps you count with this limit: the extra steps are wasted. Example with made-up numbers: a $6\\times 6$ grid with no obstacles has $36$ cells, so at least"
+                "Each step enters a new cell at best, so a route cannot visit $n$ free cells in fewer than $n-1$ steps after the start. Compare the steps you count with this limit: the extra steps above this limit are wasted; on a map with obstacles some of them may be unavoidable. Example with made-up numbers: a $6\\times 6$ grid with no obstacles has $36$ cells, so at least"
               ]
             },
             {
@@ -3150,7 +3150,7 @@
             "Follow the first route on the map, step by step, and count the steps until it stops.",
             "Count the free cells that were never visited.",
             "Write the result in the table.",
-            "Do the same for every route. On paper, run the random route with a step limit, for example $70$ steps, and count the missed cells. The full random route, run at least $20$ times, is for the computer version."
+            "Do the same for every route. On paper, run the random route at least $5$ times with the step limit and count the missed cells. The full random route, run at least $20$ times, is for the computer version."
           ]
         },
         {
@@ -3207,7 +3207,7 @@
               "type": "lista",
               "items": [
                 "Every route is written as a rule that another team could follow, and was run on the same map.",
-                "You count steps and missed cells for every run, and for the random route you give the mean and the spread over its runs.",
+                "You count steps and missed cells for every run, and for the random route you give the mean and the spread of the steps (computer) or of the missed cells (paper, with the step limit).",
                 "You compare each route that visited every free cell with $s_\\text{min}$.",
                 "You state one claim with the evidence for it, and one thing the simulation cannot show."
               ]
@@ -3221,7 +3221,7 @@
           "lead": "Your data should change what you do next.",
           "ordered": true,
           "items": [
-            "Draw a bar chart of the steps for each route, with the spread for the random route.",
+            "Draw a bar chart of the steps for each route, with the spread for the random route, or of the missed cells for routes stopped by the limit.",
             "Compare with your prediction. Compare steps with $s_\\text{min}$ only for routes that visited every free cell; for a route stopped by the limit, compare the missed cells. Which route wastes the most steps, and where?",
             "Look at the map: where did a route go back over cells, or miss cells behind an obstacle?",
             "Improve one thing: change the rule for an obstacle, change the order of the rows or add a new route. Predict the effect and test again on the same map.",
@@ -3446,7 +3446,7 @@
           "ordered": true,
           "items": [
             "Put the cart at the start with the first load. Start the program and watch the run.",
-            "Write down whether the load was delivered, and the time. If it failed, write how: it left the line, it stopped or it tipped (the load is secured, so it should not fall off).",
+            "Write down whether the load was delivered, and the time. If it failed, write how: it left the line, it stopped, it tipped or something else (describe it). The load is secured, so it should not fall off.",
             "Repeat for at least $10$ runs. Then change the load and repeat.",
             "Check the speed with the timer over a measured distance at the start and at the end of the session."
           ]
@@ -3534,7 +3534,7 @@
           "items": [
             "Work out the share delivered and the mean time of the delivered runs for each load. Draw a bar chart. Remember that with $10$ runs one run changes the share by $10\\,\\%$.",
             "Compare with your prediction. Which load first caused a failure?",
-            "Group the failures: left the line, stopped or tipped. Which is the most common?",
+            "Group the failures: left the line, stopped, tipped or something else. Which is the most common?",
             "Improve one thing: lower the speed, move the load lower or closer to the wheels, change the steering or the threshold. Predict the effect and test again with at least $10$ runs.",
             "Write one sentence: “We chose … because … This means … but it costs …”."
           ]
@@ -3592,7 +3592,7 @@
               "items": [
                 "Add a gentle curve and find the highest speed at which the cart still follows it.",
                 "Use steering that turns more when the line is farther from the middle, and compare it with the simple left-right rule.",
-                "Measure the current of the motors and the time of a run at the same voltage, with and without the load, and use $E=UIt$ to say how the load changes the energy used."
+                "Measure the mean current of the motors over a run and the time of the run at the same voltage, with and without the load, and use $E=UIt$ to say how the load changes the energy used."
               ]
             }
           ]
