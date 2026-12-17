@@ -1,6 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: ddbc6bddec2bb0d0
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: 53fe96268455fad8
 
-1. Blocking: none
-2. Checked: Reasons for international construction and 'in kind' payment are answerable from the paragraph; short; answers explain. Polish: box 1 accepts several reasons, so the open question is fine as a self-check. Reading level, length, question-last order and position (not inside a derivation or list) judged from the diff only.
+## Blocking
+None.
+
+## Polish
+- Source has two blank lines after the Essential background paragraph; harmless, tidy when convenient.
+- The paragraph is about 110 words and carries five ideas (ring field, particles follow field lines, field alone is not enough, plasma current as transformer secondary, twist; stellarator contrast). It is dense but one chain of reasoning; a small figure could help later, not required.
+
+## Checked
+- Essential background: self-contained for a student with FY1-FY2 only (tokamak defined in bold, magnetic field guiding charges, transformer analogy, why current is needed, stellarator in one sentence). Short enough for the Why section; placed before the 1985 story, so it does not interrupt it. Plain CLIL English, no unexplained term.
+- Reworded prior line points to the Essential background, chapter only "go further": the unit no longer depends on the optional chapter.
