@@ -384,6 +384,18 @@
    ]
   },
   {
+   "type": "lista",
+   "id": "feedback-card",
+   "title": "Feedback for your Prototype 1 card",
+   "items": [
+    "What did another team notice? Write down what they asked or saw, as they said it.",
+    "What does our data suggest? One sentence from your graph, with the mean, the range and the unit.",
+    "Which assumption was wrong? Look at your prediction from Lesson 7 or 8 and say what the data showed instead."
+   ],
+   "ordered": true,
+   "lead": "Add these three lines to your Prototype 1 card. If no other team has looked at your data yet, write the second and third lines now and add the first line after you have talked with another team. An assumption that turned out wrong is a result, not a mistake: it tells you what to change in Lesson 12."
+  },
+  {
    "type": "taulukko",
    "id": "language",
    "title": "English for results",
@@ -909,7 +921,7 @@
    "id": "project",
    "title": "How this lesson feeds your project",
    "text": [
-    "The table, the graph and the results paragraph are evidence for your Mission Project. The graph and the paragraph can go into your project documents. In Lesson 13 they become the figure and the results section of your team's article. The sources of error and the limits tell you what to improve in Lesson 12."
+    "The table, the graph and the results paragraph are evidence for your Mission Project. The graph and the paragraph can go into your project documents. In Lesson 13 they become the figure and the results section of your team's article. The sources of error and the limits tell you what to improve in Lesson 12, and your feedback lines go on your Prototype 1 card."
    ]
   },
   {
@@ -976,6 +988,7 @@
     "error-table",
     "systematic",
     "partner",
+    "feedback-card",
     "language",
     "example-par"
    ]
