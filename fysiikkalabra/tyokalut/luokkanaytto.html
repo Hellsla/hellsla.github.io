@@ -1894,6 +1894,8 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
   const cardEls = {clock:$('#widget-clock'), timer:$('#widget-timer'), wheel:$('#wheel'), calc:$('#calc'), poll:$('#poll')};
   // Kysely (Ruukkikysely): oma palvelu; esittäjän sivu ladataan vasta, kun kortti avataan
   const POLL_URL = 'https://ruukkikysely.lauri-k-hellsten.workers.dev';
+  // osallistujat liittyvät Ruukkitaulun omalla sivulla (tyokalut/kysely/), joten QR-koodissa näkyy Ruukkitaulun osoite
+  const POLL_JOIN = 'https://ruukkilab.fi/tyokalut/kysely/';
   const pollFrame = $('#pollFrame');
   const CARD_DEFAULTS = {
     clock:{x:73, y:11, w:25, h:26, open:true},
@@ -1927,7 +1929,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     const y = Math.min(Math.max(0, st.y / 100 * H), H - h);
     Object.assign(el.style, {left: x + 'px', top: y + 'px', width: w + 'px', height: h + 'px'});
     if (k === 'calc' && !calcFrame.src) calcFrame.src = calcFrame.dataset.src; // load Abicus on first open
-    if (k === 'poll' && !pollFrame.src) pollFrame.src = POLL_URL + '/host';
+    if (k === 'poll' && !pollFrame.src) pollFrame.src = POLL_URL + '/host?join=' + encodeURIComponent(POLL_JOIN);
   }
   function storeCard(k){
     const el = cardEls[k], W = workspace.clientWidth, H = workspace.clientHeight;
