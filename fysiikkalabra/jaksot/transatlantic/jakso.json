@@ -385,7 +385,7 @@
           "text": [
             "You work on one project, not all four. You choose it in lesson 6, after you have seen the four missions, met your partner team and tried the engineering toolkit.",
             "Every project has an easy way in. If you have little equipment, you can start with the beginner version: fewer settings, one table of results and a clear question. If you want more, each project also has an advanced extension.",
-            "The project pages open here as they are finished. Until then, this page gives you the research question of each project."
+            "Open a project card to read its page. Each page has the same parts, so you can compare projects before you choose."
           ]
         },
         {
@@ -560,7 +560,8 @@
               "image": {
                 "file": "proj-d1.svg",
                 "alt": "A graph of a wobbly signal with one tall spike marked by a pink dot. A dashed horizontal line shows the threshold, and only the spike crosses it."
-              }
+              },
+              "href": "transatlantic-project-d1.html"
             },
             {
               "title": "D2 · The screen mission control needs",
@@ -568,7 +569,8 @@
               "image": {
                 "file": "proj-d2.svg",
                 "alt": "A computer screen divided into a line chart, a status light, a button row and a strip of bars. A stopwatch beside the screen stands for the time limit."
-              }
+              },
+              "href": "transatlantic-project-d2.html"
             },
             {
               "title": "D3 · Rules or AI?",
@@ -576,7 +578,8 @@
               "image": {
                 "file": "proj-d3.svg",
                 "alt": "On the left a flowchart with a start box, a decision diamond and three outcome boxes. On the right a small network of connected dots. A dashed line separates the two methods."
-              }
+              },
+              "href": "transatlantic-project-d3.html"
             }
           ]
         },
@@ -818,21 +821,19 @@
         {
           "type": "lista",
           "id": "every",
-          "title": "What every project page will include",
-          "lead": "Each project has the same twelve parts, so you can compare projects before you choose.",
+          "title": "What every project page includes",
+          "lead": "Each project page has the same six headings, and the rest opens when you tap it, so you can compare projects before you choose.",
           "items": [
-            "Research question",
-            "Scientific background",
-            "Materials",
-            "Illustrated construction guidance",
-            "Equations and concepts",
-            "Suggested experiments",
-            "Data collection instructions",
-            "Testing criteria",
-            "Beginner version",
-            "Optional advanced extension",
-            "Entrepreneurship connection",
-            "Science magazine connection"
+            "Mission briefing: the mission and the problem on Earth",
+            "Research question: what you measure, what you change and what you keep the same",
+            "What you need",
+            "Build it",
+            "Test and measure",
+            "Analyse and improve",
+            "Opens when you tap it: scientific background and design constraints",
+            "Opens when you tap it: physics and mathematics, and criteria for success",
+            "Opens when you tap it: comparing with another team, and the links to entrepreneurship, the magazine and the pitch",
+            "Opens when you tap it: a beginner version and an advanced extension"
           ]
         },
         {
@@ -3617,6 +3618,864 @@
             {
               "title": "Lesson 7 · Engineering Lab I: Build",
               "href": "transatlantic-lesson-7.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "transatlantic-project-d1.html",
+      "nav": "D1 · Catch the faulty sensor",
+      "menu": false,
+      "title": "D1 · Catch the faulty sensor",
+      "lead": "Test when a simple rule detects a faulty sensor reading and when it raises false alarms, and count both kinds of error.",
+      "blocks": [
+        {
+          "type": "teksti",
+          "id": "briefing",
+          "title": "Mission briefing",
+          "text": [
+            "You are the monitoring team of a company that operates small satellites. A satellite sends back readings of temperature, voltage and many other quantities, and the ground team cannot watch every number all day. A program must raise an alarm when a reading looks wrong, without crying wolf. Your job is to build a rule that catches faulty readings and to count how often it is right and how often it is wrong.",
+            "The same problem is on Earth. Factories, hospitals, power stations and smoke alarms all check readings against a rule. A rule that is too sensitive raises false alarms until people stop listening, and one that is too lax misses the real fault."
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "question",
+          "title": "Research question",
+          "lead": "When does a simple rule detect a sensor problem, and when does it raise false alarms?",
+          "items": [
+            "You measure: for each rule, the number of faults it catches out of the faults in the data, and the number of false alarms on normal readings. Why: Two counts show both kinds of mistake (the misses are the faults that were not caught). One number alone could hide one of them.",
+            "You change: the alarm threshold, for example three or four values on the same data. Why: The threshold is the design choice the question asks about.",
+            "You keep the same: the data set, which readings are the faults, and the way you count a catch and a false alarm. Why: If the data or the counting changes, the results cannot be compared.",
+            "You cannot fully control: noise: the normal readings also vary a little. Why: Normal noise and a small fault can look alike. That overlap is what you study."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "background",
+          "summary": "Scientific background",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Every sensor has noise: even with nothing wrong, repeated readings differ a little. A fault is a reading that is wrong for a different reason, such as a jump, a stuck value or a drift. A simple rule says: raise an alarm if the reading is above a limit.",
+                "When the noise and the faults overlap, no limit is perfect. A low upper limit catches nearly every fault and also raises false alarms. A high upper limit raises few false alarms and misses small faults. Spacecraft are monitored in this way, by checking readings against limits."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "need",
+          "title": "What you need",
+          "lead": "Your teacher tells you what your group has.",
+          "items": [
+            "A data set of readings with some faults marked. Your teacher may give you one, or you can make your own in a spreadsheet and mark it as made up.",
+            "A spreadsheet or a short program on a computer or a Raspberry Pi.",
+            "Optional: a micro:bit or a Raspberry Pi with a sensor, to log your own data. You can make a fault by covering the sensor for a moment, or by disconnecting it only as your teacher shows. Such a fault usually lowers the reading.",
+            "A table to count catches, misses and false alarms."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "constraints",
+          "summary": "Design constraints",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Made-up data: if you make the data yourself, say so and write down how you made it, for example normal readings with small random noise and a few added jumps.",
+                "Counting: write the rule for a catch (an alarm on a fault) and for a false alarm (an alarm on a normal reading) before you look at the results.",
+                "Small data: with few faults, one more or less changes the result a lot. Use enough faults, for example $10$ or more.",
+                "Honesty: do not choose the threshold after looking at the answer and then claim it as a prediction. Say which threshold you tried first.",
+                "AI use: if you use an AI tool, follow your school's guidance, say which tool you used and what for, and check what it tells you against your own data. An answer from an AI tool is a claim to test, not a result."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "build",
+          "title": "Build it",
+          "lead": "The build is the data, the rule and the count.",
+          "ordered": true,
+          "items": [
+            "Get the data set, or make it: a few hundred normal readings and at least $10$ faults at known places.",
+            "Mark which readings are faults in a separate column.",
+            "Write the rule: alarm if the reading is above the threshold. If your faults lower the reading, add a lower limit as well. In a spreadsheet, use a formula that gives alarm or no alarm.",
+            "Add formulas that count catches, misses and false alarms.",
+            "Draw a labelled diagram: data, rule, alarm and count."
+          ]
+        },
+        {
+          "type": "kuva",
+          "id": "fig-build",
+          "file": "d1-fault-threshold.svg",
+          "size": "small",
+          "alt": "A wavy line of readings across the picture with small dots on it. A dashed horizontal line marks the alarm threshold. Two peaks rise above the dashed line and are marked with pink dots, and a sharp spike on the right rises far above it and is marked with a pink ring.",
+          "caption": "The rule (schematic): a reading above the dashed threshold raises an alarm. A small bump of normal noise may cross the line, so the rule can raise an alarm on a normal reading."
+        },
+        {
+          "type": "avattava",
+          "id": "physics",
+          "summary": "Physics and mathematics",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Count four things: faults caught (true alarms) $\\text{TP}$, faults missed $\\text{FN}$, false alarms $\\text{FP}$ and normal readings with no alarm $\\text{TN}$. Two ratios describe the rule: the share of faults caught and the share of normal readings that raised a false alarm."
+              ]
+            },
+            {
+              "type": "kappale",
+              "text": "$$\\begin{aligned}\\text{share caught}&=\\frac{\\text{TP}}{\\text{TP}+\\text{FN}}\\\\\\text{false-alarm share}&=\\frac{\\text{FP}}{\\text{FP}+\\text{TN}}\\end{aligned}$$"
+            },
+            {
+              "type": "teksti",
+              "text": [
+                "Example with made-up numbers: $200$ readings, of which $10$ are faults. A threshold catches $8$ faults and raises $6$ false alarms. Then $\\text{TP}=8$, $\\text{FN}=2$, $\\text{FP}=6$ and $\\text{TN}=184$:"
+              ]
+            },
+            {
+              "type": "kappale",
+              "text": "$$\\begin{aligned}\\frac{\\text{TP}}{\\text{TP}+\\text{FN}}&=\\frac{8}{10}=0.80\\\\\\frac{\\text{FP}}{\\text{FP}+\\text{TN}}&=\\frac{6}{190}=0.032\\end{aligned}$$"
+            },
+            {
+              "type": "teksti",
+              "text": [
+                "The rule catches $80\\,\\%$ of the faults and $3.2\\,\\%$ of the normal readings raise an alarm. For an upper limit, lowering the threshold raises each number or leaves it the same, and raising it lowers each number or leaves it the same (for a lower limit it is the other way round). A good threshold is a compromise, and what is best depends on which mistake costs more."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "test",
+          "title": "Test and measure",
+          "lead": "Predict first: with which threshold will the rule catch most faults, and what will it cost in false alarms?",
+          "ordered": true,
+          "items": [
+            "Choose the first threshold and run the rule on the whole data set.",
+            "Count the catches, the misses and the false alarms.",
+            "Write the counts in the table.",
+            "Change the threshold and count again. Try at least three values."
+          ]
+        },
+        {
+          "type": "taulukko",
+          "id": "readings",
+          "title": "Table of counts",
+          "open": false,
+          "caption": "Empty table for the counts at each threshold",
+          "head": [
+            "Threshold",
+            "Caught",
+            "Missed",
+            "False alarms"
+          ],
+          "rows": [
+            [
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          "note": "Also write the number of normal readings, which you need for the false-alarm share."
+        },
+        {
+          "type": "avattava",
+          "id": "criteria",
+          "summary": "Criteria for success",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "You count catches, misses and false alarms for at least three thresholds on the same data.",
+                "You give both ratios for every threshold and say which one you would choose, and why.",
+                "You say what kind of fault the rule cannot catch.",
+                "You state one claim with the evidence for it, and one thing the test cannot show."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "improve",
+          "title": "Analyse and improve",
+          "lead": "Your data should change what you do next.",
+          "ordered": true,
+          "items": [
+            "Work out the two ratios for every threshold. Plot the share caught against the false-alarm share, one point for each threshold.",
+            "Compare with your prediction. What did you assume?",
+            "Look at the faults that were missed. Were they small, or a kind of fault that a limit cannot see, such as a stuck value?",
+            "Improve one thing: change the rule so that it also looks at the change between two readings, or choose a new threshold. Predict the effect and count again.",
+            "Write one sentence: “We chose … because … This means … but it costs …”."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "compare",
+          "summary": "Compare with another team",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Agree with another group, or with a partner team if one is arranged (to be confirmed), on the same data set or on the same way of making one, and swap tables, with no names in them. Do you choose the same threshold? If not, what does each team think is the worse mistake: a missed fault or a false alarm?"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "connections",
+          "summary": "Entrepreneurship, magazine and pitch",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Entrepreneurship: your customer is a team that operates machines and cannot watch every reading. Say in one sentence what share of faults your rule catches and how many false alarms it costs. Lesson 11 is about space entrepreneurship.",
+                "Magazine: your plot of the share caught against false alarms, with a caption that says what it shows and what it does not, is the figure of your article.",
+                "Pitch: one slide with the plot, your chosen threshold and the reason."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "beginner",
+          "summary": "Beginner version",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "One data set given by your teacher, with the faults marked, and one threshold.",
+                "Count the catches, the misses and the false alarms.",
+                "One sentence: which mistake was more common?"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "advanced",
+          "summary": "Advanced extension",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Find a threshold from the normal readings only: the mean plus $k$ times the standard deviation (or minus, for a lower limit), for a few values of $k$. This is a very simple learned threshold, because the data decides it. Compute it from the first half of the data and count catches and false alarms on the second half.",
+                "Use a moving average and raise an alarm when a reading differs much from the average of the last few readings.",
+                "If your school allows an AI tool, ask it to suggest a rule for the same data, and test its suggestion on your data as you would test your own. Say what it got right and wrong."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "linkit",
+          "id": "more",
+          "title": "Related pages",
+          "links": [
+            {
+              "title": "Mission Projects: all twelve projects",
+              "href": "transatlantic-mission-projects.html#mission-d"
+            },
+            {
+              "title": "Lesson 6 · Mission Design",
+              "href": "transatlantic-lesson-6.html"
+            },
+            {
+              "title": "Flight Plan: all 16 lessons",
+              "href": "transatlantic-flight-plan.html"
+            },
+            {
+              "title": "Lesson 9 · Data Lab",
+              "href": "transatlantic-lesson-9.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "transatlantic-project-d2.html",
+      "nav": "D2 · The screen mission control needs",
+      "menu": false,
+      "title": "D2 · The screen mission control needs",
+      "lead": "Design one screen for a mission-control operator, test it with classmates against a time limit and count errors and seconds.",
+      "blocks": [
+        {
+          "type": "teksti",
+          "id": "briefing",
+          "title": "Mission briefing",
+          "text": [
+            "You are the interface team of a company that runs a satellite. An operator in mission control watches many numbers and must decide quickly when something goes wrong: send a command, wait or call a colleague. The screen decides whether the operator sees the problem in time. Your job is to design a screen with three displays and to find out which design helps people decide right within a time limit.",
+            "The same problem is on Earth. Control rooms for power grids, hospitals, trains and airports all show many numbers on a few screens, and a bad screen leads to slow or wrong decisions."
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "question",
+          "title": "Research question",
+          "lead": "What does an operator need on one screen to make the right decision within a time limit?",
+          "items": [
+            "You measure: the time $t$ in $\\text{s}$ that a tester needs, on average, to make a decision with a layout, and the number of wrong decisions. Why: Seconds and errors are two sides of a good screen: fast and right.",
+            "You change: the screen design: layout A against layout B. Why: The design is the one thing the question asks about.",
+            "You keep the same: the two scenario sets, the instructions, the time limit, the screen or paper size and the way you time. Why: If the scenarios or the timing differ, a difference could come from them and not from the design.",
+            "You cannot fully control: learning: a tester who sees the second screen has already practised. Why: Practice makes the second test easier whatever the design. Letting half of the testers see layout A first and half layout B first balances this, so use an even number of testers."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "background",
+          "summary": "Scientific background",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "A person can look at only a small part of a screen at a time, and finding the right number takes time. A good design puts the most important number where the eye goes first, uses colour only for meaning, such as red for an alarm, and leaves out what is not needed. Too much on a screen slows people down.",
+                "Speed and accuracy pull against each other: a person who rushes makes more mistakes. A time limit makes this visible, and you measure both."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "need",
+          "title": "What you need",
+          "lead": "Your teacher tells you what your group has. You can build the screen on paper, in slides or as a simple web page.",
+          "items": [
+            "Three quantities to show, for example temperature, battery level and an alarm state. The values are made up for the test.",
+            "A way to make the two layouts: paper, slides or a web page on a computer.",
+            "A timer, and a sheet of scenarios, each with one correct decision.",
+            "A table for the results. You record only a tester number, the time and the errors, never a name.",
+            "Classmates who agree to be testers."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "constraints",
+          "summary": "Design constraints",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "People: you test the screen, not the person. Ask each tester if they agree, tell them they can stop at any time and do not record names, ages or anything else personal, and keep no list that links tester numbers to names.",
+                "Fair test: use two sets of scenarios of equal difficulty. Each tester sees one set on layout A and the other set on layout B, so that nobody answers from memory.",
+                "Order: half of the testers see layout A first and half see B first, so that learning does not favour one layout.",
+                "Number: with few testers, one person can change the mean a lot. Use at least $10$ testers if you can.",
+                "Time limit: choose a limit that makes the task a little hard, for example $10\\,\\text{s}$ per scenario, and keep it the same for all testers.",
+                "AI use: if you use an AI tool, follow your school's guidance, say which tool you used and what for, and check what it tells you against your own data. An answer from an AI tool is a claim to test, not a result."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "build",
+          "title": "Build it",
+          "lead": "Start with the minimum viable screen: three displays on one page.",
+          "ordered": true,
+          "items": [
+            "List the decisions the operator must make, for example send a command, wait or call a colleague.",
+            "Sketch two layouts of three displays. Layout A is your first idea, and layout B changes one thing, such as the place of the alarm or the use of colour.",
+            "Make both layouts, on paper, in slides or as a page.",
+            "Write two sets of scenarios of equal difficulty: each scenario is a set of values and the one correct decision.",
+            "Test your test with one friend first, to see that the instructions are clear."
+          ]
+        },
+        {
+          "type": "kuva",
+          "id": "fig-build",
+          "file": "d2-screen-layout.svg",
+          "size": "small",
+          "alt": "A computer screen with three panels. The left panel shows a round gauge with a needle, the middle panel shows a line graph that rises and falls, and the right panel shows a large pink alarm light. Under the panels a wide strip holds lines of text. A small round clock and a sheet of paper stand beside the screen.",
+          "caption": "The screen (schematic): three displays on one page, a clock for the time limit and a sheet to write the result."
+        },
+        {
+          "type": "avattava",
+          "id": "physics",
+          "summary": "Physics and mathematics",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "For each layout, the mean time is the sum of the times divided by the number of testers, $\\bar{t}=\\sum t/n$. The spread tells how far to trust the mean: if the two means differ by less than the spread, the difference may be chance. Example with made-up times of five testers on one layout, in $\\text{s}$: $4.2$, $5.1$, $3.8$, $6.0$ and $4.9$:"
+              ]
+            },
+            {
+              "type": "kappale",
+              "text": "$$\\begin{aligned}\\bar{t}&=\\frac{4.2+5.1+3.8+6.0+4.9}{5}\\,\\text{s}\\\\&=4.8\\,\\text{s}\\end{aligned}$$"
+            },
+            {
+              "type": "teksti",
+              "text": [
+                "The times range from $3.8$ to $6.0\\,\\text{s}$, so the spread is about $2\\,\\text{s}$. A layout whose mean is $4.5\\,\\text{s}$ would not be clearly better. Also count for how many testers layout B was faster than layout A. Count errors for each layout as well: if layout B is faster but gives more wrong decisions, it is not better. A reading also takes time because the eye and the brain take time, and a person takes a fraction of a second to react to a simple signal, so the time limit should be much longer than that."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "test",
+          "title": "Test and measure",
+          "lead": "Predict first: which layout will be faster, and which will give fewer errors?",
+          "ordered": true,
+          "items": [
+            "Tell the tester what to do and that they can stop at any time. Do not say which layout you expect to be better.",
+            "Show the first scenario on the first layout. Start the timer when it appears and stop it at the decision.",
+            "Write the time and whether the decision was right. A tester's time for a layout is the mean of their times over the scenarios in the set. If the time limit passes, write the limit as the time and count an error. Errors are the number of wrong or timed-out decisions in the set.",
+            "Do the first set of scenarios on the first layout and the second set on the second layout. Change the order of the layouts for the next tester."
+          ]
+        },
+        {
+          "type": "taulukko",
+          "id": "readings",
+          "title": "Table of results",
+          "open": false,
+          "caption": "Empty table for the time and errors of each tester",
+          "head": [
+            "Layout",
+            "Tester",
+            "Time ($\\text{s}$)",
+            "Errors"
+          ],
+          "rows": [
+            [
+              "A",
+              "1",
+              "",
+              ""
+            ],
+            [
+              "B",
+              "1",
+              "",
+              ""
+            ],
+            [
+              "A",
+              "2",
+              "",
+              ""
+            ],
+            [
+              "B",
+              "2",
+              "",
+              ""
+            ]
+          ],
+          "note": "Time is the mean time per scenario for this tester on this layout. A scenario that runs out of time counts as an error, and its time is the time limit. Errors are the number of wrong or timed-out decisions."
+        },
+        {
+          "type": "avattava",
+          "id": "criteria",
+          "summary": "Criteria for success",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Both layouts are tested on the two scenario sets by the same testers, in a balanced order.",
+                "You give the mean time and the number of errors for each layout, and the spread of the times.",
+                "You say whether the difference is larger than the spread.",
+                "No names or personal details are recorded, and you state one claim with the evidence for it, and one thing the test cannot show."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "improve",
+          "title": "Analyse and improve",
+          "lead": "Your data should change what you do next.",
+          "ordered": true,
+          "items": [
+            "Work out the mean time and the errors for each layout. Draw a bar chart with the spread.",
+            "Look at the errors: on which scenario did most testers go wrong, and why? Ask two testers what they looked at first.",
+            "Compare with your prediction. What did you assume?",
+            "Improve one thing: move or enlarge the display that caused the errors, or take away something that was not needed. Predict the effect and test again with new testers.",
+            "Write one sentence: “We chose … because … This means … but it costs …”."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "compare",
+          "summary": "Compare with another team",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Agree with another group, or with a partner team if one is arranged (to be confirmed), on the same decisions and the same time limit, and swap tables, with no names in them. Try the other team's layout on your own testers. Is a layout that is best for one team best for the other?"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "connections",
+          "summary": "Entrepreneurship, magazine and pitch",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Entrepreneurship: your customer is a control room that cannot afford a slow or wrong decision. Say in one sentence how much faster or more accurate your layout is, and how you know. Lesson 11 is about space entrepreneurship.",
+                "Magazine: your bar chart, with a caption that says what it shows and what it does not, and a picture of the layouts, is the figure of your article.",
+                "Pitch: one slide with the two layouts, the result and the change you made."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "beginner",
+          "summary": "Beginner version",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "One layout on paper and one change to it. Six testers.",
+                "Write the time and the errors for each tester and each layout.",
+                "One sentence: which layout was faster, and was it also right more often?"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "advanced",
+          "summary": "Advanced extension",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Make the screen a web page that shows made-up values and times the decision automatically.",
+                "Add a second time limit and see how the number of errors changes with the time allowed.",
+                "Add a fourth quantity to the screen and test whether it slows the decision."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "linkit",
+          "id": "more",
+          "title": "Related pages",
+          "links": [
+            {
+              "title": "Mission Projects: all twelve projects",
+              "href": "transatlantic-mission-projects.html#mission-d"
+            },
+            {
+              "title": "Lesson 6 · Mission Design",
+              "href": "transatlantic-lesson-6.html"
+            },
+            {
+              "title": "Flight Plan: all 16 lessons",
+              "href": "transatlantic-flight-plan.html"
+            },
+            {
+              "title": "Lesson 9 · Data Lab",
+              "href": "transatlantic-lesson-9.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "transatlantic-project-d3.html",
+      "nav": "D3 · Rules or AI?",
+      "menu": false,
+      "title": "D3 · Rules or AI?",
+      "lead": "Compare simple rules and a search method for sharing a scarce resource in a scenario, and choose a measure of waste.",
+      "blocks": [
+        {
+          "type": "teksti",
+          "id": "briefing",
+          "title": "Mission briefing",
+          "text": [
+            "You are the planning team of a company that supplies a small Moon base. The base has a fixed supply of power, water or oxygen each day, and the habitats and workshops all want more than there is. Someone, or something, must decide who gets how much. Your job is to compare ways of deciding: simple rules that a person wrote, and a search method that tries many options and keeps the best.",
+            "The same problem is on Earth. Food banks, water systems, hospital beds and power grids all share scarce resources. A good method wastes little and treats everyone fairly, and you decide what those words mean in numbers."
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "question",
+          "title": "Research question",
+          "lead": "Does a simple rule or a search method (an idea used in AI) allocate scarce resources with less waste in a scenario?",
+          "items": [
+            "You measure: for each method, the amount of the resource left unused, the demand that is not met and the smallest share of its demand that any user gets. Why: In one scenario, unused supply and unmet demand rank the methods the same, because unmet demand is always the unused supply plus (total demand minus supply). The smallest share of demand is a different, fairness measure. You choose which matters most and say why.",
+            "You change: the method: for example equal shares, the largest demand first and a search method that tries many allocations. Why: The method is the one thing the question asks about.",
+            "You keep the same: the scenarios, the supply and the demands of each user. Why: A different scenario would look like an effect of the method.",
+            "You cannot fully control: chance in a search method: a random search gives a different answer each time. Why: Run it several times and report how much the answers differ."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "background",
+          "summary": "Scientific background",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "A rule is a fixed instruction, such as “give everyone the same amount”. It is simple, and you can see why it gave its answer. A search method tries many allocations, scores each by a measure and keeps the best. It can find a good answer that a simple rule misses, but it only looks for what you tell it to, it may not find the best one, and it can look good on one measure and poor on another. A search that scores options is one idea used in AI; here it is a method you write yourself, not an AI tool.",
+                "No method is best on every measure. Giving each user its demand in order, or what is left if that is less, wastes nothing, but the last users may get nothing. Equal shares are fair but can leave some of the resource unused, because a user cannot use more than it needs."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "need",
+          "title": "What you need",
+          "lead": "Your teacher tells you what your group has. You can do the project on paper or in a spreadsheet or program.",
+          "items": [
+            "Two or three scenarios: a supply and the demands of four or five users. The numbers are made up. Choose a supply that divides evenly, or allow fractions for equal shares.",
+            "Paper, or a spreadsheet, or a short program on a computer or a Raspberry Pi.",
+            "Dice or a random number for the search method.",
+            "A table to record the result of each method on each scenario."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "constraints",
+          "summary": "Design constraints",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Made-up scenarios: all numbers are made up, and you say so.",
+                "A fixed rule for use: a user cannot use more than its demand, so anything given above the demand counts as unused.",
+                "Same budget: a search method gets the same number of tries in every scenario, for example $10$ by hand or $100$ in a spreadsheet or program.",
+                "Measures first: write down your measures before you run the methods, so that you do not pick the measure that favours your favourite method.",
+                "AI use: if you use an AI tool, follow your school's guidance, say which tool you used and what for, and check what it tells you against your own data. An answer from an AI tool is a claim to test, not a result."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "build",
+          "title": "Build it",
+          "lead": "Start with the minimum viable comparison: two simple rules on the same scenarios.",
+          "ordered": true,
+          "items": [
+            "Write the scenarios as a table: the supply and the demand of each user.",
+            "Write each rule so that another team could follow it: equal shares, and the largest demand first (each user gets its demand, or what is left if that is less).",
+            "Write the measures: unused supply, unmet demand and the smallest share of demand.",
+            "For the search method, write the steps: make a random allocation (whole units that add up to the supply), score it by the one measure you chose first and keep the best of your tries ($10$ by hand, $100$ in a spreadsheet or program).",
+            "Make a table for the results."
+          ]
+        },
+        {
+          "type": "kuva",
+          "id": "fig-build",
+          "file": "d3-allocation.svg",
+          "size": "small",
+          "alt": "A tank on the left with a pipe that splits into four branches. Each branch leads to a small dome-shaped habitat. Beside each habitat is a long horizontal bar that shows its demand, filled with pink as far as the amount it gets. The four bars have different lengths.",
+          "caption": "The sharing problem (schematic): one supply is split between four users. Each bar shows a demand, and the pink part shows how much that user gets."
+        },
+        {
+          "type": "avattava",
+          "id": "physics",
+          "summary": "Physics and mathematics",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "A user can use at most its demand. Example with made-up numbers: a supply of $12$ units and four users with demands $5$, $4$, $3$ and $2$ units, in total $14$. With equal shares each gets $3$ units. The amount used is $3+3+3+2=11$, because the last user needs only $2$, so one unit is unused and the unmet demand is $14-11=3$. Counting what each user can use, the user with demand $5$ gets $3/5=0.60$ of its demand and the others get $0.75$ or all of it, so the smallest share of demand is $0.60$.",
+                "With the largest demand first the shares are $5$, $4$ and $3$ units, and the last user gets $0$. The amount used is $12$, so nothing is unused, and the unmet demand is $14-12=2$. But the smallest share of demand is $0$."
+              ]
+            },
+            {
+              "type": "kappale",
+              "text": "$$\\begin{aligned}\\text{unused}&=\\text{supply}-\\text{used}\\\\\\text{unmet}&=\\text{total demand}-\\text{used}\\end{aligned}$$"
+            },
+            {
+              "type": "teksti",
+              "text": [
+                "Neither rule is best on all three measures. Equal shares give a better smallest share, and largest-first leaves less unused. A search method scores each allocation with the measure you choose, so it looks for the best allocation for that measure, but it may not find it, and it does not look after the other measures."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "test",
+          "title": "Test and measure",
+          "lead": "Predict first: which method will leave least unused, and which will give the best smallest share?",
+          "ordered": true,
+          "items": [
+            "Run the first rule on the first scenario. Write the shares, then the unused supply, the unmet demand and the smallest share.",
+            "Do the same for every rule and every scenario.",
+            "Run the search method on every scenario. Run it at least $5$ times on each, because it is random.",
+            "Write the results in the table."
+          ]
+        },
+        {
+          "type": "taulukko",
+          "id": "readings",
+          "title": "Table of results",
+          "open": false,
+          "caption": "Empty table for the unused supply, unmet demand and smallest share",
+          "head": [
+            "Scenario",
+            "Method",
+            "Unused",
+            "Unmet",
+            "Smallest"
+          ],
+          "rows": [
+            [
+              "1",
+              "Equal",
+              "",
+              "",
+              ""
+            ],
+            [
+              "1",
+              "Largest first",
+              "",
+              "",
+              ""
+            ],
+            [
+              "1",
+              "Search 1",
+              "",
+              "",
+              ""
+            ],
+            [
+              "1",
+              "Search 2",
+              "",
+              "",
+              ""
+            ]
+          ],
+          "note": "Smallest is the smallest share of demand. Add a row for every search run and every scenario."
+        },
+        {
+          "type": "avattava",
+          "id": "criteria",
+          "summary": "Criteria for success",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Every method is run on the same scenarios with the same measures, written down before the test.",
+                "You give the three measures for every method, and for the search method the spread over several runs.",
+                "You say which method you would choose and which measure decided it.",
+                "You state one claim with the evidence for it, and one thing the comparison cannot show."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "improve",
+          "title": "Analyse and improve",
+          "lead": "Your data should change what you do next.",
+          "ordered": true,
+          "items": [
+            "Draw a table or a bar chart of the three measures for each method.",
+            "Compare with your prediction. Which measure surprised you?",
+            "Look at how the search method found its answer. Did it find the same allocation each time? Did it find something the rules did not?",
+            "Improve one thing: change a rule, change the measure the search method uses or give it more tries. Predict the effect and test again.",
+            "Write one sentence: “We chose … because … This means … but it costs …”."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "compare",
+          "summary": "Compare with another team",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Agree with another group, or with a partner team if one is arranged (to be confirmed), on the same scenarios, and swap tables, with no names in them. Did the other team choose a different measure? Does the best method change when the measure changes?"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "connections",
+          "summary": "Entrepreneurship, magazine and pitch",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Entrepreneurship: your customer is an operator who shares a scarce supply and must explain the choice. Say in one sentence which method you would use and what it wastes. Lesson 11 is about space entrepreneurship.",
+                "Magazine: your table of measures, with a caption that says what it shows and what it does not, is the figure of your article. Say in the text who decides what is fair.",
+                "Pitch: one slide with the scenario, the methods, the measures and your choice."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "beginner",
+          "summary": "Beginner version",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "One scenario with four users and two rules: equal shares and the largest demand first.",
+                "Work out the unused supply, the unmet demand and the smallest share of demand for each rule by hand.",
+                "One sentence: which rule wasted less, and what was the smallest share of demand that anyone got?"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "advanced",
+          "summary": "Advanced extension",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Give the search method $1000$ tries and keep the best by a measure you choose. Compare it with the rules.",
+                "Score allocations by a mix of two measures, for example unused supply plus a penalty for a user that gets nothing, and see how the best allocation changes.",
+                "If your school allows an AI tool, ask it to suggest a method for one scenario, and test its suggestion with your measures. Say what it got right and wrong."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "linkit",
+          "id": "more",
+          "title": "Related pages",
+          "links": [
+            {
+              "title": "Mission Projects: all twelve projects",
+              "href": "transatlantic-mission-projects.html#mission-d"
+            },
+            {
+              "title": "Lesson 6 · Mission Design",
+              "href": "transatlantic-lesson-6.html"
+            },
+            {
+              "title": "Flight Plan: all 16 lessons",
+              "href": "transatlantic-flight-plan.html"
+            },
+            {
+              "title": "Lesson 9 · Data Lab",
+              "href": "transatlantic-lesson-9.html"
             }
           ]
         }
