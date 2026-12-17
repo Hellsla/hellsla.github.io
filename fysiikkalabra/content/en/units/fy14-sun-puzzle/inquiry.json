@@ -7,7 +7,7 @@
   "evaluate a lifetime estimate by its simplifying assumptions."
  ],
  "prior": [
-  "A nucleus has less mass than its free nucleons, and $E = \\Delta m \\cdot c^2$ gives the energy (chapter *Mass defect and binding energy*)",
+  "Mass and energy are linked by $E = \\Delta m \\cdot c^2$, so a small loss of mass means a large release of energy (go further: chapter *Mass defect and binding energy*)",
   "Power is energy per time, $P = E/t$ (earlier physics courses)"
  ],
  "activities": [
@@ -23,7 +23,7 @@
    "stage": "herata",
    "type": "choice",
    "title": "Review: mass and energy",
-   "prompt": "In the chapter *Mass defect and binding energy*, a helium-4 nucleus turned out to have less mass than its free nucleons. What does this mean?",
+   "prompt": "A helium-4 nucleus has less mass than its four free nucleons put together. What does this mean?",
    "choices": [
     {
      "text": "Energy was released when the nucleus formed.",

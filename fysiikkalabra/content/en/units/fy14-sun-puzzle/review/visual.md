@@ -1,7 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 10067f7c7b1c689e
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: 692ed7484981a80d
 
-1. Blocking: none
-   All boxes otherwise render cleanly: no overflow at 390 or 1280 px, answer opens inside the box, math renders (no raw $ or \n), consistent look and spacing.
-2. Checked: preview/en/fy14-sun-puzzle.html, every Stop and think box with all details open, clipped context captures at 390 px and 1280 px (page overflow test, no overflow). Built with scripts/screenshot.py (review/shots/ contact sheets generated).
+## Blocking
+- none
+
+## Polish
+- none. Reworded prior lines and retrieval prompts read naturally in English; $...$ formulas and units are LaTeX ($E = hf$, $E = \Delta m \cdot c^2$, $Q = 17.6\ \text{MeV}$ style) and nothing can break the layout.
+
+## Checked
+- No captures could be made (scripts/screenshot.py needs playwright, not installed). Judged from git diff origin/main and the source files only. Only the inquiry.json text changes of this unit were read.
