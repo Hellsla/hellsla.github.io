@@ -12,6 +12,9 @@
 // absorbed grows with the level (0; 0,80; 0,84; 0,88) to make the change visible; the real atmosphere absorbs most of the
 // ground's heat radiation at every level with greenhouse gases. The speed select changes the pace of the picture and of
 // the warming, never the settled temperature. Every canvas text goes through lab(). p5.js 1.9 instance mode.
+// Drawing (work queue 91, 2026-12-17): shaded atoms (sprites drawn once), soft glows, waves that fade towards their tail,
+// stars in space, low hazy hills, shaded ground and a glass thermometer. Picture only: every position, size, colour
+// meaning and label is as before, nothing moves by itself that did not move before, and step() is untouched.
 new p5((p) => {
   const LEV = {
     0:   { T: -18, a: 0,    co2: 0, h2o: 0, ch4: 0, name: 'ei' },
@@ -25,6 +28,7 @@ new p5((p) => {
   const SUN = { x: 50, y: 42 };
   const COL = { sun: [245, 159, 0], ir: [201, 42, 42], ink: [31, 41, 51], N: [116, 143, 252], O: [224, 49, 49], C: [73, 80, 87], H: [248, 249, 250] };
   let sel, selSp, readout, labels = [], T = 15, mols = [], ph = [], rings = [], sunAcc = 0, irAcc = 0;
+  const stars = [], specks = [], SPR = {};                                // fixed decoration (seeded) and the atom sprites
 
   // --- fixed molecule positions (seeded), so the picture is the same on every load ---
   function seeded(seed) { return () => { seed |= 0; seed = (seed + 0x6D2B79F5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
@@ -44,6 +48,22 @@ new p5((p) => {
       }
     }
   }
+  // decoration with its own seeds (place() keeps seed 7 and so its molecule positions): stars only in the dark of space
+  // and clear of the words "Aurinko" and "avaruus"; specks in the soil clear of the word "maanpinta"
+  function decorate() {
+    const r = seeded(11);
+    for (let i = 0; i < 400 && stars.length < 40; i++) {
+      const x = 6 + r() * 588, y = 4 + r() * 76, d = 0.8 + r() * 1.3, a = (0.3 + 0.5 * r()) * (1 - y / (ATM0 + 6));
+      if (Math.hypot(x - SUN.x, y - SUN.y) < 70 || (x > 78 && x < 216 && y > 20 && y < 66) || (x > 226 && x < 374 && y > 10 && y < 58)) continue;
+      stars.push({ x, y, d, a });
+    }
+    const q = seeded(23);
+    for (let i = 0; i < 300 && specks.length < 34; i++) {
+      const x = 4 + q() * 592, y = GROUND + 23 + q() * 33, w = 3 + q() * 7, dark = q() < 0.6;
+      if (x < 160 && y > GROUND + 28) continue;
+      specks.push({ x, y, w, dark });
+    }
+  }
   const shown = (m, L) => (m.kind === 'CO2' ? m.i < L.co2 : m.kind === 'H2O' ? m.i < L.h2o : m.kind === 'CH4' ? m.i < L.ch4 : true);
   const gh = (m) => m.kind === 'CO2' || m.kind === 'H2O' || m.kind === 'CH4';
 
@@ -58,6 +78,7 @@ new p5((p) => {
     p.createP(__('selite')).parent('sim-root').class('note');
     p.textFont('Arial');
     place();
+    decorate();
     reset();
     // adapter for guided investigations (sim-embed.js): the page may set, lock and reset the level
     if (window.defineSimAdapter) window.defineSimAdapter({
@@ -132,19 +153,37 @@ new p5((p) => {
     let g = c.createLinearGradient(0, 0, 0, GROUND);
     g.addColorStop(0, '#0b1d3a'); g.addColorStop(ATM0 / GROUND, '#1c3d6e'); g.addColorStop((ATM0 + 30) / GROUND, '#a5d8ff'); g.addColorStop(1, '#e7f5ff');
     c.fillStyle = g; c.fillRect(0, 0, 600, GROUND);
+    p.noStroke();
+    for (const s of stars) { if (s.d > 1.6) { p.fill(255, 255, 255, 255 * s.a * 0.16); p.circle(s.x, s.y, s.d * 2.4); } p.fill(255, 255, 255, 255 * s.a); p.circle(s.x, s.y, s.d); }
+    // low hills in the haze at the horizon, behind everything else
+    const hills = (col, base, a1, f1, a2, f2, ph0) => { p.fill(...col); p.beginShape(); p.vertex(0, GROUND);
+      for (let x = 0; x <= 600; x += 8) p.vertex(x, base - a1 * Math.sin(x * f1 + ph0) - a2 * Math.sin(x * f2 + 2 * ph0)); p.vertex(600, GROUND); p.endShape(p.CLOSE); };
+    hills([186, 214, 240, 150], GROUND - 7, 5, 0.019, 2.5, 0.047, 0.6); hills([164, 198, 228, 150], GROUND - 3, 3, 0.027, 1.5, 0.063, 2.2);
     // the ground: snow and ice when cold, grass when warm; soil under it
     const w = Math.min(1, Math.max(0, (T + 10) / 20));
-    p.noStroke(); p.fill(p.lerpColor(p.color(233, 240, 246), p.color(116, 184, 22), w)); p.rect(0, GROUND, 600, 18);
-    p.fill(156, 112, 70); p.rect(0, GROUND + 18, 600, 42);
-    p.fill(250); p.rect(0, 360, 600, 40);                                   // the key's strip
+    const gc = p.lerpColor(p.color(233, 240, 246), p.color(116, 184, 22), w), gr = [p.red(gc), p.green(gc), p.blue(gc)];
+    vgrad(0, GROUND, 600, 18, [gr.map((v) => v + 16), gr, gr.map((v) => v * 0.84)]);
+    vgrad(0, GROUND + 18, 600, 42, [[122, 86, 52], [160, 115, 72], [150, 106, 66], [132, 92, 58]]);
+    p.noStroke();
+    for (const s of specks) { p.fill(...(s.dark ? [96, 66, 40, 70] : [206, 164, 118, 80])); p.ellipse(s.x, s.y, s.w, s.w * 0.42); }
+    vgrad(0, 360, 600, 40, [[253, 253, 254], [243, 245, 247]]);            // the key's strip
+    p.stroke(255, 255, 255, 120); p.strokeWeight(1); p.line(0, GROUND + 1.5, 600, GROUND + 1.5);
     p.stroke(...COL.ink); p.strokeWeight(1.5); p.line(0, GROUND, 600, GROUND); p.line(0, 360, 600, 360);
-    // the Sun
-    p.noStroke(); p.fill(255, 212, 59, 90); p.circle(SUN.x, SUN.y, 84); p.fill(255, 212, 59); p.stroke(245, 159, 0); p.strokeWeight(2); p.circle(SUN.x, SUN.y, 52);
+    // the Sun: a glow that fades out, a shaded disc with the same rim
+    c.save();
+    g = c.createRadialGradient(SUN.x, SUN.y, 22, SUN.x, SUN.y, 66);
+    g.addColorStop(0, 'rgba(255,212,59,0.6)'); g.addColorStop(0.42, 'rgba(255,212,59,0.3)'); g.addColorStop(1, 'rgba(255,212,59,0)');
+    c.fillStyle = g; c.beginPath(); c.arc(SUN.x, SUN.y, 66, 0, 2 * Math.PI); c.fill();
+    g = c.createRadialGradient(SUN.x - 8, SUN.y - 9, 3, SUN.x, SUN.y, 26);
+    g.addColorStop(0, '#fff6cf'); g.addColorStop(0.5, '#ffd43b'); g.addColorStop(1, '#fab005');
+    c.fillStyle = g; c.strokeStyle = 'rgb(245,159,0)'; c.lineWidth = 2; c.beginPath(); c.arc(SUN.x, SUN.y, 26, 0, 2 * Math.PI); c.fill(); c.stroke();
+    c.restore();
     // molecules
     for (const m of mols) if (shown(m, L)) molecule(m.kind, m.x, m.y, m.ang, m.glow);
     // photons as short waves along their path
     for (const q of ph) wave(q);
-    for (const r of rings) { p.noFill(); p.stroke(...(r.sun ? COL.sun : COL.ir), 200 * (1 - r.r / 16)); p.strokeWeight(2); p.circle(r.x, r.y, 2 * r.r); }
+    for (const r of rings) { p.noStroke(); p.fill(...(r.sun ? COL.sun : COL.ir), 60 * (1 - r.r / 16)); p.circle(r.x, r.y, 2 * r.r);
+      p.noFill(); p.stroke(...(r.sun ? COL.sun : COL.ir), 200 * (1 - r.r / 16)); p.strokeWeight(2); p.circle(r.x, r.y, 2 * r.r); }
     thermometer(fh);
     // labels
     lab(`$\\text{${__('aurinko')}}$`, 92, 50, 'l', fh, [255, 212, 59]);
@@ -158,18 +197,44 @@ new p5((p) => {
     }
   }
 
+  // one photon: a short wave along its path, brightest at the head and fading towards the tail, on a soft halo
   function wave(q) {
     const len = q.sun ? 26 : 34, lam = q.sun ? 7 : 15, amp = q.sun ? 3 : 4.5, nx = -q.dy, ny = q.dx;
-    p.noFill(); p.stroke(...(q.sun ? COL.sun : COL.ir)); p.strokeWeight(q.sun ? 2 : 2.5);
-    p.beginShape();
-    for (let s = 0; s <= len; s += 1.5) { const o = amp * Math.sin((s / lam) * p.TWO_PI); p.vertex(q.x - q.dx * s + nx * o, q.y - q.dy * s + ny * o); }
-    p.endShape();
-    p.noStroke(); p.fill(...(q.sun ? COL.sun : COL.ir)); p.circle(q.x, q.y, 5);
+    const c = p.drawingContext, rgb = (q.sun ? COL.sun : COL.ir).join(','), lw = q.sun ? 2 : 2.5;
+    c.save(); c.lineCap = 'round'; c.lineJoin = 'round';
+    c.beginPath();
+    for (let s = 0; s <= len; s += 1.5) { const o = amp * Math.sin((s / lam) * p.TWO_PI), x = q.x - q.dx * s + nx * o, y = q.y - q.dy * s + ny * o; if (s) c.lineTo(x, y); else c.moveTo(x, y); }
+    c.strokeStyle = `rgba(${rgb},0.2)`; c.lineWidth = lw + 4; c.stroke();
+    const g = c.createLinearGradient(q.x, q.y, q.x - q.dx * len, q.y - q.dy * len);
+    g.addColorStop(0, `rgba(${rgb},1)`); g.addColorStop(0.55, `rgba(${rgb},1)`); g.addColorStop(1, `rgba(${rgb},0.45)`);
+    c.strokeStyle = g; c.lineWidth = lw; c.stroke();
+    c.fillStyle = `rgba(${rgb},0.3)`; c.beginPath(); c.arc(q.x, q.y, 5, 0, 2 * Math.PI); c.fill();
+    c.fillStyle = `rgb(${rgb})`; c.beginPath(); c.arc(q.x, q.y, 2.5, 0, 2 * Math.PI); c.fill();
+    c.fillStyle = 'rgba(255,255,255,0.7)'; c.beginPath(); c.arc(q.x - 0.6, q.y - 0.6, 0.9, 0, 2 * Math.PI); c.fill();
+    c.restore();
   }
 
-  function atom(x, y, d, col) { p.stroke(...COL.ink); p.strokeWeight(1); p.fill(...col); p.circle(x, y, d); }
+  // an atom as a small shaded ball with the same colour, size and outline as before; each (colour, size) is drawn once
+  // into a sprite at four times the size and then only copied
+  function atom(x, y, d, col) {
+    const key = col.join() + '|' + d, n = d + 4;
+    let s = SPR[key];
+    if (!s) {
+      s = SPR[key] = document.createElement('canvas'); s.width = s.height = n * 4;
+      const c = s.getContext('2d'), r = d / 2, m = n / 2, pale = col[0] + col[1] + col[2] > 660;
+      c.scale(4, 4);
+      const g = c.createRadialGradient(m - r * 0.36, m - r * 0.42, r * 0.08, m, m, r);
+      g.addColorStop(0, `rgb(${col.map((v) => Math.min(255, v + (pale ? 8 : 95))).join(',')})`); g.addColorStop(0.5, `rgb(${col.join(',')})`);
+      g.addColorStop(1, `rgb(${col.map((v) => Math.round(v * (pale ? 0.8 : 0.64))).join(',')})`);
+      c.fillStyle = g; c.strokeStyle = `rgb(${COL.ink.join(',')})`; c.lineWidth = 1; c.beginPath(); c.arc(m, m, r, 0, 2 * Math.PI); c.fill(); c.stroke();
+      c.fillStyle = 'rgba(255,255,255,0.75)'; c.beginPath(); c.ellipse(m - r * 0.36, m - r * 0.44, r * 0.26, r * 0.17, -0.6, 0, 2 * Math.PI); c.fill();
+    }
+    p.drawingContext.drawImage(s, x - n / 2, y - n / 2, n, n);
+  }
   function molecule(kind, x, y, ang, glow) {
-    if (glow > 0) { p.noStroke(); p.fill(255, 146, 43, 160 * glow); p.circle(x, y, 34 + 10 * glow); }
+    if (glow > 0) { const c = p.drawingContext, R = (34 + 10 * glow) / 2 + 6, g = c.createRadialGradient(x, y, 2, x, y, R);   // the absorbing molecule glows
+      g.addColorStop(0, `rgba(255,146,43,${0.85 * glow})`); g.addColorStop(0.62, `rgba(255,146,43,${0.6 * glow})`); g.addColorStop(1, 'rgba(255,146,43,0)');
+      c.save(); c.fillStyle = g; c.beginPath(); c.arc(x, y, R, 0, 2 * Math.PI); c.fill(); c.restore(); }
     const ca = Math.cos(ang), sa = Math.sin(ang);
     if (kind === 'N2' || kind === 'O2') { const col = kind === 'N2' ? COL.N : COL.O; atom(x - 4.5 * ca, y - 4.5 * sa, 11, col); atom(x + 4.5 * ca, y + 4.5 * sa, 11, col); }
     else if (kind === 'CO2') { atom(x - 9 * ca, y - 9 * sa, 10, COL.O); atom(x + 9 * ca, y + 9 * sa, 10, COL.O); atom(x, y, 11, COL.C); }
@@ -180,9 +245,22 @@ new p5((p) => {
   // --- a thermometer from −30 °C to +30 °C with the reference values −18 °C, 0 °C and +15 °C ---
   function thermometer(fh) {
     const Y = (t) => TB - (TB - TT) * (t - TMIN) / (TMAX - TMIN);
-    p.stroke(...COL.ink); p.strokeWeight(1.5); p.fill(255, 255, 255, 235); p.rect(XR + 4, 74, 600 - XR - 8, 282, 10);
-    p.fill(255); p.strokeWeight(2); p.rect(TX - 8, TT - 12, 16, TB - TT + 20, 8); p.circle(TX, TB + 20, 26);
-    p.noStroke(); p.fill(224, 49, 49); p.circle(TX, TB + 20, 18); p.rect(TX - 4, Y(T), 8, TB + 14 - Y(T));
+    const c = p.drawingContext;
+    p.noStroke(); for (let i = 1; i <= 3; i++) { p.fill(0, 0, 0, 14); p.rect(XR + 4 + i * 0.7, 74 + i * 1.4, 600 - XR - 8, 282, 10); }   // the card's soft shadow
+    c.save();
+    let g = c.createLinearGradient(0, 74, 0, 356); g.addColorStop(0, 'rgba(255,255,255,0.94)'); g.addColorStop(1, 'rgba(240,244,248,0.94)');
+    c.fillStyle = g; c.strokeStyle = `rgb(${COL.ink.join(',')})`; c.lineWidth = 1.5; c.beginPath(); c.roundRect(XR + 4, 74, 600 - XR - 8, 282, 10); c.fill(); c.stroke();
+    // the glass: tube and bulb shaded at the edges, the liquid with a lighter side, a reflection on the left
+    g = c.createLinearGradient(TX - 8, 0, TX + 8, 0); g.addColorStop(0, '#d5dde5'); g.addColorStop(0.3, '#ffffff'); g.addColorStop(0.7, '#ffffff'); g.addColorStop(1, '#cbd4dd');
+    c.fillStyle = g; c.lineWidth = 2; c.beginPath(); c.roundRect(TX - 8, TT - 12, 16, TB - TT + 20, 8); c.fill(); c.stroke();
+    g = c.createRadialGradient(TX - 4, TB + 15, 2, TX, TB + 20, 13); g.addColorStop(0, '#ffffff'); g.addColorStop(1, '#d5dde5');
+    c.fillStyle = g; c.beginPath(); c.arc(TX, TB + 20, 13, 0, 2 * Math.PI); c.fill(); c.stroke();
+    g = c.createRadialGradient(TX - 3, TB + 17, 1, TX, TB + 20, 9); g.addColorStop(0, '#ff8787'); g.addColorStop(0.45, '#e03131'); g.addColorStop(1, '#b42525');
+    c.fillStyle = g; c.beginPath(); c.arc(TX, TB + 20, 9, 0, 2 * Math.PI); c.fill();
+    g = c.createLinearGradient(TX - 4, 0, TX + 4, 0); g.addColorStop(0, '#f25c5c'); g.addColorStop(0.4, '#e03131'); g.addColorStop(1, '#b42525');
+    c.fillStyle = g; c.fillRect(TX - 4, Y(T), 8, TB + 14 - Y(T));
+    c.strokeStyle = 'rgba(255,255,255,0.85)'; c.lineWidth = 1.5; c.lineCap = 'round'; c.beginPath(); c.moveTo(TX - 5.5, TT - 6); c.lineTo(TX - 5.5, TB + 2); c.stroke();
+    c.restore();
     p.stroke(...COL.ink); p.strokeWeight(1.5);
     for (let t = TMIN; t <= TMAX; t += 10) p.line(TX + 8, Y(t), TX + 16, Y(t));
     for (const t of [-18, 0, 15]) { p.strokeWeight(2); p.line(TX - 16, Y(t), TX - 8, Y(t)); lab(`$${fT(t)}$`, TX - 20, Y(t) + 0.35 * fh, 'r', fh); }
@@ -196,6 +274,13 @@ new p5((p) => {
     p.noStroke(); p.fill(...(col || [35, 35, 35])); p.text(s, x0, y);
     labels.push({ s, x0, y0: y - 0.75 * size, x1: x0 + w, y1: y + 0.25 * size });
     return x0 + w;
+  }
+
+  // a vertical gradient fill (raw canvas inside save/restore, so p5's own fill state is untouched)
+  function vgrad(x, y, w, h, stops) {
+    const c = p.drawingContext, g = c.createLinearGradient(0, y, 0, y + h);
+    stops.forEach((s, i) => g.addColorStop(i / (stops.length - 1), `rgb(${s.map((v) => Math.max(0, Math.min(255, Math.round(v)))).join(',')})`));
+    c.save(); c.fillStyle = g; c.fillRect(x, y, w, h); c.restore();
   }
 
   // a temperature in LaTeX with its sign: +15 °C, −18 °C, 0 °C

@@ -1,20 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: c3652eb95de5c701
+CONTENT-HASH: 5218d1d40f22f48b
 
 ## Blocking
 
 ## Polish
-- inquiry.json siirto (hint 3, solution) and perustele model — the chain `490 g/kWh · 100 \\ · 10^6 kWh` is split by hand inside the product `100 · 10^6`; layout only, science unaffected.
-- lesson.md Esimerkki, Tulos — "kahden merkitsevän numeron tarkkuudella kuten päästökertoimessa 490 g/kWh" relies on the rounding zero that the aineisto solution states explicitly; a half-sentence ("pyöristetty mediaani") here too would match it.
+- inquiry.json:59 (ennuste-1, "Se nousisi" feedback) — "ei lisäisi Auringosta maanpinnalle tulevaa energiaa" is too absolute, since water vapour and clouds also absorb or reflect some sunlight — write "ei juuri lisäisi".
+- inquiry.json:383 (perustele model) — "päästöjä syntyy vain valmistuksessa ja rakentamisessa" leaves out transport and dismantling, which the theory and `alkupera` list — add them.
+- inquiry.json:357–361 (siirto hint 3 and solution) — the aligned chain breaks inside one product (`· 100 \\ · 10^6 kWh`) — keep the product on one row, as in the perustele model answer.
+- lesson.md Esimerkki, Tulos — the two significant figures rest on 490 being a rounded median — add "(pyöristetty mediaani)", as the `aineisto` solution does.
 
 ## Checked
-- Greenhouse mechanism (absorb and re-emit outgoing thermal radiation, part back down), the −18 °C described as the effective radiating temperature of a simple model, not a prediction (clouds, ice stated); same wording in theory, summary, checks, glossary and sim boxes.
-- CO2 424 ppm (WMO 2025) = 0,42 ‰ < ½ ‰; climate defined against weather (30 years).
-- IPCC AR5 WGIII Annex III medians (820, 490, 230, 41–48, 24, 12, 11–12) and the biomass accounting convention (combustion CO2 counted as zero, stated as a convention); ennuste-2's claim that wood releases as much or more CO2 per unit energy than coal holds (IPCC defaults ~112 vs ~95 t/TJ).
-- Emissions bar chart is to scale (0,44 px per g/kWh; every bar within 0,5 px).
-- One script recomputed every lesson-answers.py value with my own formulas: example 2,352 t → 2,4 t, wind 57,6 kg, ratios 68 and 41, aineisto 820 kg, virhe 43 200 g and the student's 300, siirto 49 000 t, wind 1200 t, trip 15,9 kg → 16 kg; all agree.
-- Simulation: levels −18/+14/+16/+17 °C as stated source values; 14 + 3·log2(420/280) = 15,75 ≈ +16 °C; start at +15 °C and warming towards +16 °C consistent with koe-1 feedback; τ = 3 s gives half-life 2,08 s ("noin kahdessa sekunnissa"); exaggerated absorption and missing albedo and water-vapour feedback are stated.
-- koe-1: one varied parameter (co2), nothing else to lock; simState gives Teq at every value; 0 ppm also removes water vapour, stated in intro, values and readout.
-- Every choice item has exactly one correct option and each distractor's feedback is right (kertaus, ennusteet, koe-1, alkuperä, muut perusteet, virhe, kuljetus, checks 1–3).
-- Exit ticket 120 g and ratio ~70; perustele model and criteria agree with theory and do not call wind emission-free.
-- Scope: no radiative balance model or FY3 formulas; m = eE is FY2 level.
+- I recomputed all 22 numbers of lesson-answers.py in one script with my own formulas, and all match.
+- The table values match IPCC AR5 WG III Annex III medians. The note that combustion CO₂ of biomass is counted as zero is consistent across the theory, summary, ennuste-2, check-c2 and kuljetus.
+- The bar chart is to scale (0,44 px per g/kWh, every bar within 0,5 px).
+- Sim levels: 14 + 3·log₂(420/280) ≈ 15,8, shown as +16 °C settled. It starts from the measured +15 °C, and 560 ppm gives +17 °C (ECS 3 °C). The halving time of 2,1 s matches "noin kahdessa sekunnissa". The model box says the temperatures are source values, that −18 °C is the effective radiating temperature, and that the absorbed share is exaggerated.
+- The sim.js change is drawing only. step(), LEV and simState are unchanged. The 1280 px capture shows the thermometer ticks at the right values and a readout that matches Teq.
+- koe-1: Teq equals the source value at each select value, speed does not affect Teq, and at 0 ppm water vapour is removed too, as the intro says.
+- Every choice item has exactly one correct option, and the distractor feedback is right. Wood does emit at least as much CO₂ per unit of energy as coal.
+- The greenhouse mechanism is described the same way throughout the lesson.
+- Scope: no radiative-balance calculation (that is FY3), and "lämpöenergia" is allowed in FY2.
