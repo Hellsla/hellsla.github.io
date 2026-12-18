@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 8c261bd04112f214
+CONTENT-HASH: b501361005d1dd83
 
 ## Blocking
 None.
 
 ## Polish
-- check-explain asks "Does the plant make electricity for the grid?", and the model answer now concludes this (420 MW before other plant loads). The four criteria do not include the conclusion, although teacher.md says the answer should reach one. Add a criterion such as "It answers the question: yes, about 420 MW is left before other systems."
-- The Key idea sentence "if they alone could replace all the heat that leaks away, the outside heating could be switched off" describes ignition without naming it. check-1 uses the word "ignition" in feedback. Consider naming it once in the text so the check's distractor is not met for the first time in feedback.
-- The worked-example reasonableness line ("a plasma as large as ITER's is needed to reach it") ties back to the size claim in the Key idea. The link is correct but quick; a short "(see Key idea)" is optional.
+- The new Q sentence is clear and guards against a real confusion (Q = 17.6 MeV per reaction versus Q = ratio of powers). It names the chapter as the earlier use, which a student who skipped it cannot check; the sentence explains itself, so this is fine. Could say "an earlier chapter" if wanted.
+- Prior lines 1 and 3 (D-T energy split; why seven Members) still cite chapters without "go further". The 17.6 and 3.5 MeV are restated in the unit text, so independence holds; line 3 depends on the chapter only if the unit does not explain it, which was not part of this diff.
 
 ## Checked
-- Delta (hash 8ca24ca52b4f3550 to now): four edits: Key idea (helium share and self-heating), worked-example reasonableness, check-explain model answer, teacher.md assessment note. All are consistent with each other and with the worked example (99 MW helium, about two thirds of the heating from fusion) and with the checks.
-- Explain task: numbers are traceable (20 x 100 = 2000 MW, /3 = 670 MW, 100/0.40 = 250 MW, 420 MW left). The model now answers the question asked rather than leaving it open. It names one further requirement, uses a word bank and sentence starters, and its workload fits the 75-minute plan.
-- Predictions are committed before their evidence, and each option has its own repairing feedback (pred-heat, pred-gain). The worked example is staged in seven steps with the solution symbolic first. Exercises gain-alpha and tritium have mistake feedback tied to real errors. The checks use misconception-based distractors (breakeven versus ignition versus electricity). The optional parts quiz and French corner do not add load.
-- The unit has no Sovella task set; I judged its own activities. Figures were not reopened, because the diff touches none.
+- Diff: Q sentence (ratio of two powers of the whole plasma versus energy of one reaction) is accurate and understandable at FY1-FY2 level.
+- Reworded magnetic prior line is self-contained (force on moving charges, hence a field can hold a plasma); chapter is optional.

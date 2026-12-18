@@ -1,23 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 8d8ea29fb9d79912
+CONTENT-HASH: f808d1be778b4b3d
 
 ## Blocking
+None.
 
 ## Polish
-- inquiry.json koe-1 / sim — at 420 ppm the readout says "T nyt +15" and "asettuu +16", while the table column "asettuva T" shows +16 and the lesson text says "keskilämpötila +15". The model box explains it, but a first-timer may read +16 as a contradiction; add one clause to the experiment intro ("nykyinen +15 on vielä matkalla kohti +16").
-- sim capture 1280 px — the label "ilmakehä" is overprinted by a photon wave and partly by the thermometer panel; nudge the label or panel (cosmetic).
-- Workload: non-optional core is 2 predictions, sim experiment, 2 data tasks, example, "Mistä hake", "Perustele", 3 checks, numeric check, exercises; at the upper edge of one lesson. Consider making "Mistä hake kannattaa hakea?" or check 2 optional.
-- lesson.md "Ydinajatus" — "FY3-kurssilla kasvihuoneilmiötä käsitellään myös laskuilla" names a course code to students; "myöhemmällä fysiikan kurssilla" reads easier.
-- Known and left to the teacher: land-use (maankäyttö) goal needs a named source; only bullet-level treatment now.
+- Ennuste 1: the correct option is the only one with a concrete, physical claim ("kymmeniä asteita", "lähes esteettä"). The distractors are shorter and vaguer, so a student can pick it by style. Give the distractors comparable specificity.
+- fi-easy: some terms are not explained at first use: "mediaani" (lesson text and data table), "ilmastoherkkyys" (sim Mallin oletukset), "efektiivinen säteilylämpötila" (explained only in the sim box). "Mallin oletukset" is long. Split it, or move the climate-sensitivity part to its own sentence.
+- Koe-1: the sim's temperatures are given source values by level, not computed (stated honestly in "Mallin oletukset"). The experiment can refute ennuste-1, but it mostly shows the table values. The wave picture (yellow passes through, red is absorbed and re-emitted) carries the evidence. Keep the experiment's question tied to that picture, as it is now.
+- Ennuste-2 feedback quotes the table numbers. This is fine because it opens only after Tutki and Teoria. The `aineisto` task already gives the numbers, so the prediction is nearly a table lookup. That is acceptable for a first-time student.
+- The europe-at-night photo has no tie to the text (decorative). Either connect it to the electricity or land-use question, or drop it.
+- The exit ticket's second item asks two questions. The model answer is clear.
 
 ## Checked
-- Opening question (why production method matters) is committed to by hook and answered by emission-factor data, example and Perustele.
-- Prerequisite retrieval (burning, kWh) is optional and aligned with fy2-6; prior list correct.
-- Ennuste 1 is refutable by the experiment (0 ppm gives -18 C); each wrong option's feedback repairs a specific misconception; model values are named as such.
-- Ennuste 2 reveals only after table and theory; table appears in Tutki, so the answer is not disclosed before commitment.
-- Figures (greenhouse, emissions bar chart) legible at 390 px, colour never alone, to scale; hero described in aria-label.
-- Worked example staged in seven steps with unit conversion and sanity check; not repeated in tasks.
-- Simulation honestly declared an illustration with rounded source values; text sits behind Käyttöohje/Mallin oletukset/Laskennan selitys; 1280 px lab layout side by side.
-- Perustele has observable criteria and a model answer that avoids calling any option emission-free; check 3 tests per-kWh reasoning with misconception distractors.
-- Numeric solutions are complete (7 steps); common-mistake values are realistic (g vs kg, GWh).
-- Selkeä suomi: shorter sentences, terms (säteilytasapainomalli, efektiivinen säteilylämpötila) bolded and explained at first use; same activities, ids, stages and answer positions as the standard Finnish version (checked structurally).
+- Path and slot goals: greenhouse effect (qualitative) -> fuels and CO2 -> life-cycle emission factors -> m = e*E -> multi-criteria weighing (land use, transport, waste, safety). The slot's "maankäyttö, kuljetukset, CO2" is covered by the "Päästöt eivät ole ainoa peruste" section and the hake task. No FY3 content appears (no radiative balance calculation).
+- Prerequisites: the retrieval item is optional. The hook asks a question without disclosing the answer. Predictions are committed, and their feedback is gated and reveals after the experiment or theory.
+- Wrong-option feedback repairs the misconception each time (e.g. "greenhouse gases block sunlight", "wind is zero-emission", "renewable = emission-free").
+- Sim at 390 px: the picture, mug controls and thermometer are legible. Text sits behind Käyttöohje, Mallin oletukset and Laskennan selitys, and the lead is short. The speed control is present.
+- Figures: the emissions bar chart is legible at 390 px (dark = fossil, labelled, colour not alone). The worked example has 7 stages, symbolic first, with a reasonableness check. The solutions are complete.
+- Checks: the concept and calculation checks have misconception-based distractors. The explain criteria are observable. The workload fits an hour (the extras are optional).
+- Finnish is understandable for S2 (short sentences). Not opened: the 768 and 1280 px captures, and the exercises (not in this packet).
