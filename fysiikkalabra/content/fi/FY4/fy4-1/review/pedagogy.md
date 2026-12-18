@@ -1,21 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 416d8926325c10d3
+CONTENT-HASH: 50351e834e1caa41
 
 ## Blocking
+None.
 
 ## Polish
-- inquiry.json `edestakainen` text — "Kärry päätyy lopuksi lähtöpaikkaansa" before the keskinopeus question gives away Δx = 0 — drop that clause (the figure shows it) or move it to the model answer.
-- lesson.md Kaava — keskinopeus is written $v_\text{k}$, the glossary term has $v_\text{ka}$ — use one symbol (check MAFY) in text, formula and solutions.
-- inquiry.json workload — three predictions, three experiments, two interpret tasks, retrieval, Etsi virhe, siirto and three checks plus exercises is more than an hour for a first lesson; mark pred-3/exp-3, virhe and siirto `optional` if the core path should stay lean.
-- lesson.md photo "highway-light-trails" sits in the nopeus paragraph but nothing in the text uses it (no question of speed or direction from the streaks); either ask one observation about it or drop it.
-- `data` task: hint 3 gives Δx ≈ 15 m, so the graph reading is already done; keep hint 3 for the last step only (the second hint has the endpoint).
+- At 360 px the car labels A and E sit half over the track's left edge. This was already so before the change, and the labels stay readable.
+- The soft glow under the graph lines slightly blurs the overlap of A and E at t = 4...5 s (case 4). Colour is not alone: the marker shapes (circle and square) and the legend tell the lines apart too.
 
 ## Checked
-- Prerequisites (v = s/t, axes) match; the opening cyclist question is answered in reflect and check-3.
-- Predictions 1–3 each have four distinct misconceptions (slope vs. height, position vs. displacement, sign of v), feedback repairs rather than restates.
-- Experiments can refute: tables of x_A, x_B give the velocities; exp-1 capture shows locked tapaus and a clear table.
-- Simulation at 1280 px: track, graph, readout and closed Käyttöohje/Mallin oletukset/Laskennan selitys boxes; model values named as such.
-- Worked example staged in seven steps, symbolic first, check included; figure id jogger-graph legible.
-- Check-1 concept distractors misconception-based; check-3 criteria observable and match the prompt.
-- Exit ticket tests displacement sign, slopes, path vs. displacement.
-- Finnish and glossary terms (paikka, siirtymä, nopeus, (t,x)-kuvaaja) correct; units in LaTeX.
+- I read the whole packet: the course goals, the lesson text, all of `inquiry.json` (hook, retrieval, predictions 1-3, simulation boxes, experiments 1-3, the robot data task, the round-trip task, reflection, worked example, error-spotting, transfer task, the three checks), the exit ticket, the sim-spec and the capture list.
+- Experiment 1 (case 1, B's velocity from two table rows): the track dots, the arrows and the graph points give the data. The sim shows no velocity numbers, so the answer of 4,0 m/s is not disclosed and prediction 1 stays refutable.
+- Experiment 2 (case 2, the same velocity from different start positions): the data comes from the table, and the graph shows parallel lines. I saw no separate case-2 capture, but the drawing code is shared with the cases I did see.
+- Experiment 3 (case 3, opposite directions): in the 390 px capture at t = 6 s, A and D meet at 12 m, and the intersection is plain. D's arrow points left and its line falls, so the negative velocity can be seen and read. The "meet" point can be found by the student, so prediction 3 can be refuted.
+- The back-and-forth task (case 4, E): in the 1280 px capture at t = 10 s the flat part from 4 to 6 s and the return to 0 are legible. The final marker sits at x = 0 while the path is 16 m, which supports the distance versus displacement point. In the 360 px capture at t = 5 s, E stands still and has no arrow, so standing still and moving look different.
+- The new scenery, glow and speed streaks are decorative, quiet and under the data. They do not hide the dots, the arrows or the graph markers. The graph card gives a clear frame. The visible text in the simulation is labels and values only, and the usage, assumptions and calculation text stays behind the three boxes. The lead is under 30 words.
+- The later tasks (robot fit, transfer task, checks and exit ticket) do not use the simulation, so the drawing change cannot touch them. Their pedagogy is unchanged: the hints are staged, each common mistake has its own feedback, and the explain criteria are observable. The solutions follow the symbolic-first rule.
+- The Finnish, the use of vectors (overline, signed components) and the staged example are unchanged. The hash was the same at the start and at the end.

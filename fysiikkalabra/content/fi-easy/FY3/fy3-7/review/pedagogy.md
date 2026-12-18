@@ -1,24 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: eac1446d4d9eb51c
+CONTENT-HASH: 5ba9c840c98e91de
 
 ## Blocking
-(none)
 
 ## Polish
-- lesson.md "Kylläinen höyry" — "osapaine" (ja suhteellinen kosteus sen suhteena) is used but never explained, in a Selkeä suomi lesson that explains hard words at first use; also "dynaaminen tasapaino" only half. Fix: add one sentence, e.g. "Osapaine on paine, jonka vesihöyry aiheuttaisi yksin, jos muuta kaasua ei olisi."
-- inquiry.json `learn` / activities — the scope addition (saturated vapour, relative humidity, dew point) has a theory section and one pysahdy but no goal line, prediction or check; the student never acts on it. Add a learn line or one optional choice on the dew point/relative humidity; otherwise the slot's goal is met by theory alone.
-- inquiry.json exp-1/exp-2 — the sim shows the durations sm/P and rm/P before Lämmitä is pressed, and the plateau is built in, so the experiment can only confirm the formula (the model answer admits this honestly). Pred-3 cannot be refuted by Koe 2 at all (feedback says so). Consider hiding the computed durations until the run ends so the student reads them off the graph.
-- lesson.md Ydinajatus — "koska ne sitovat toisensa" is awkward; write "koska ne ovat sitoutuneet toisiinsa". Workload: three predictions, two experiments, a long vapour-pressure section and the example is near the upper limit of an hour; keep pred-2, pred-3 and retrieval optional as they are.
-- Slot goal "ominaishöyrystymislämpö uppokuumentimella vaa'an päällä" is covered only by the worked example (and one exercise by the packet's claim); the student does no such analysis in the inquiry. Acceptable, but a data-reading exercise with a scale series would close it.
+- inquiry.json:411 (exp-1/exp-2 intro, `johtopaatos` criteria, `model`) — "tasanne" and "vakio-osa" are used but the lesson text only says "vaakasuora osa" — use one term, "vaakasuora osa", everywhere (e.g. "Kerroin, että vaakasuora osa pysyi $100\,{}^\circ\text{C}$:ssa tehosta riippumatta.").
+- inquiry.json:287 (hook) — "Mutta nouseeko se tasaisesti koko ajan, kunnes kattila on tyhjä?" already hints at the answer. Neutral wording: "Miten lämpömittarin lukema muuttuu, kunnes kattila on tyhjä?"
+- sim readout (sim.js, captures #2, #5) — the durations "sm/P = 167 s" and "rm/P = 1130 s" and the graph labels show on the first screen of Tutki, before any run. This is not premature (the predictions are already committed), but the experiments mainly read back $Q=sm$, $Q=rm$ (the durations are table values divided by P). Only the plateau temperature emerges from the run. Consider hiding the labels until *Lämmitä* has been pressed, or say it in `exp-1` intro: "Tämä koe tarkistaa vain, että malli laskee johdonmukaisesti; mittaus on esimerkissä."
+- inquiry.json:386 (pred-3) — the key explanation prediction cannot be refuted by exp-2 (feedback admits this, which is honest). Say in `exp-2` intro that the experiment cannot choose between the explanations and that the exercises and the example give the evidence, so that the student does not expect it.
+- lesson.md:263 (scene figure, lake freezing) — it sits after Tiivistelmä and teaches nothing; place it with the freezing text or drop it.
 
 ## Checked
-- Path: prior (Q=cmΔT, Q=Pt) → hook → predictions → sim → explain → theory → example; opening question answered only after commitment (gated).
-- Prediction options each carry a distinct misconception with repairing feedback; speakers vary (Bea right once, Aino/Cem wrong).
-- pred-1 figures (390 px capture) are legible, do not name the answer; descriptions equal the data.
-- Sim at 390 and 1280 px: controls, readout and graph understandable; assumptions behind Mallin oletukset; lead short.
-- Phase diagram and heating-curve figures sit beside their paragraphs; legible, colour with labels.
-- Worked example staged in seven stages, symbolic first, units converted, reasonableness check with the table value; numbers verified (2,34 MJ/kg, 133 g).
-- Etsi virhe, siirto (188 W) and check-2 (0,597 kg) solutions and distractor feedback are correct and name the slip.
-- Explain criteria observable and match the prompts; exit ticket tests the core (energy to interaction energy; two curve parts).
-- Finnish: glossary terms right, number+unit cases right; no wrong terms.
+- Learning path: hook, retrieval (fy3-6, Q = Pt), three predictions, sim, two single-variable experiments, theory, example, exercises, checks, exit; opening question answered in `johtopaatos`, `reflect` and Bea's explanation; goals "olomuodon muutokset, mikromalli, r-määritys" covered. Saturated vapour, dew point stay qualitative (scope addition).
+- Predictions: pred-1 and pred-2 are refutable by the experiments (temperature emerges from the run, durations from the model); each wrong option's feedback names its misconception; model values are called model values.
+- Variable control: exp-1 locks m, varies P; exp-2 locks P, varies m; `min` 2.
+- Misconceptions: "energy leaks", "thermometer lag", "molecules split or grow" are real and repaired by feedback with the particle model.
+- Example: seven stages, units, significance, sanity check with the table value, invented data labelled as such.
+- Numbers verified: 334/419 about 0.8 (80 °C), r/s = 6.8, 264 J and 2.5 kJ per gram, 188 W, 0.597 kg.
+- Figures: hero, micro-model, phase diagram, heating curve legible at 390 px; the option graphs are simple and unlabelled by colour alone; sim fits at 390 px with readout under it.
+- Workload: pred-2, pred-3 reflection, error spotting, transfer and check 4 are optional; core path fits one lesson.
+- Finnish: no blocking errors; reading level fits; case endings after number+unit correct.
 - Exercises not judged (reviewed apart).

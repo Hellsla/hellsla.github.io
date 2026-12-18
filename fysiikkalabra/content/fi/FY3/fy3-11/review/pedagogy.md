@@ -1,13 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 49dbef33123b18fa
+CONTENT-HASH: 426aa14d2712a860
 
 ## Blocking
 
 ## Polish
-- lesson.md:23 — "lämpötilaero suhteessa kuuman lähteen lämpötilaan" is accurate, but a 17-year-old may read it as a rule they should compute. The next sentence says cycles are not calculated, so it works as a qualitative statement. Optional: "(esim. 600 K ja 300 K)" or leave out the parenthesis if the Kelvin scale is already secure from fy3-9.
+- sim.js (jäähdytysvaihe, capture extra-6-B-jaahdytys) — energiapalkin otsikko on yhä "lämmitys" ja palkit näyttävät lämmityksen $Q$ ja $\Delta U + p\,\Delta V$, vaikka kaasua jäähdytetään kylmällä vedellä; opiskelija voi lukea palkit väärin — vaihda otsikko vaiheen mukaan tai tyhjennä palkit jäähdytyksen ajaksi.
+- inquiry.json pred-1 — oikean vastauksen palaute sanoo "Mallin arvot tukevat tätä" ennen kuin koe on tehty, kun vaihtoehto avataan uudelleen kokeen jälkeen; sanamuoto on kunnossa, mutta lyhennä palautetta.
+- inquiry.json exp-2 intro — Tavan B neljä vaihetta ovat pitkä lista ennen taulukkoa; hyöty olisi kuvasta, mutta simulaatio näyttää vaiheet jo, joten ei estä.
 
 ## Checked
-- Diff only: one sentence in the paragraph under the locomotive figure. "suhteessa" and "(lämpötilat kelvineinä)" repair the earlier loose "nähden". The statement is now physically right: the ratio of the temperature difference to the hot-source temperature, in kelvins.
-- It adds no number, symbol or task. It does not touch inquiry.json, the exercises or the figure, and it gives away no answer to a prediction or check.
-- Finnish: the sentence is grammatical, and "kelvineinä" is the correct essive plural.
-- The earlier report's Polish items are unchanged and still apply.
+- Learning path: kertaus (ΔU = Q + W) → ennuste → koe → teoria → esimerkki; alun Miksi-kysymykseen vastataan (hyötysuhde, yhteistuotanto), ei yli tavoitteiden.
+- Ennusteet voi kumota kokeella: koe 1 ($W = p\,\Delta V$ taulukosta), koe 2 (paluutapa A: $W = 0$, B: $W = 100\,\text{J}$, $Q_2 \neq 0$); muuttuja ja vakiot lukittu.
+- Ennusteen 2 väärien vaihtoehtojen palaute korjaa virhekäsityksen (kitka, "energia kuluu loppuun") eikä vain toista vastausta.
+- Sim-muutos on pelkkää piirtämistä: väri tarkoittaa samaa energiaa kuvaajassa ja palkeissa (oranssi työ, sininen $W + Q_2$, punainen $Q_1$), viivoitus erottaa kaasuun tehdyn työn, väri ei ole ainoa tieto.
+- Captures extra-1…9 at 390 ja 1280 px: ei leikkautumista, kuvaajan akselit ja pinta-alat luettavissa, punnusten siirto hyllylle näkyy.
+- Esimerkki porrastettu seitsemään vaiheeseen, symbolit ennen lukuja; Tarkista-tehtävien harhavaihtoehdot ovat virhekäsityspohjaisia.
+- Suomi: termit sanaston mukaiset (lämpökerroin, hukkalämpö, yhteistuotanto); ei korjattavaa.
+- Työmäärä sopii yhteen tuntiin: kaksi koetta, valinnaiset kertaus, Etsi virhe ja siirto.
