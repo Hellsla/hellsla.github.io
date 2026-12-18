@@ -465,6 +465,35 @@
    ]
   },
   {
+   "type": "taulukko",
+   "id": "modes",
+   "title": "Three ways to get a design review",
+   "lead": "A review is useful only if it is specific. Ask “What would you change first, and why?” and not only “Is it good?”.",
+   "caption": "On your Prototype 2 card, write which feedback you used and how it changed the design. If you did not use a suggestion, say why not.",
+   "head": [
+    "Way of working",
+    "What you do",
+    "What you get that you could not get alone"
+   ],
+   "rows": [
+    [
+     "A · Live",
+     "Show version 1, version 2 and your table in a call. Partners ask questions and suggest one improvement.",
+     "Different ideas at once. Another team may solve the same problem in a way you did not think of."
+    ],
+    [
+     "B · Asynchronous",
+     "Send a picture or a short video with your table. Partners reply in writing: one good point, one question and one suggestion.",
+     "A written review that you can reread when you decide what to improve."
+    ],
+    [
+     "C · Local, no partner school",
+     "Another team in your class reviews your prototype using the same three points, and you review theirs. Compare the two alternative solutions.",
+     "Alternative solutions to compare. You still choose one improvement and say which evidence made you choose it."
+    ]
+   ]
+  },
+  {
    "type": "lista",
    "id": "further",
    "title": "Go further (optional)",
@@ -872,6 +901,7 @@
     "step5",
     "p2-card",
     "step6",
+    "modes",
     "further"
    ]
   },

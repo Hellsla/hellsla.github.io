@@ -411,6 +411,35 @@
    ]
   },
   {
+   "type": "taulukko",
+   "id": "modes",
+   "title": "Three ways to peer-review an article",
+   "lead": "The reader from another team shows you what is clear and what is not. Ask your reviewer to explain your main idea back to you in one sentence. If they cannot, the text needs work.",
+   "caption": "All three end the same way: the team agrees on the final text, and the figures and captions have been improved.",
+   "head": [
+    "Way of working",
+    "What you do",
+    "What you get that you could not get alone"
+   ],
+   "rows": [
+    [
+     "A · Live",
+     "Read your headline, caption and one paragraph in a call. Partners say what they understood and what they would improve.",
+     "You hear at once which sentence was hard to follow."
+    ],
+    [
+     "B · Asynchronous",
+     "Put the text in the shared document. Partners add comments for two days. Agree in writing which changes you make.",
+     "Careful comments on figures and captions, and time to agree on the final version."
+    ],
+    [
+     "C · Local, no partner school",
+     "Swap articles with another team in your class and review them with the same frames. Then agree on the final text with your reviewer.",
+     "A reader who has not seen your work. Their different view of the science is what you came for."
+    ]
+   ]
+  },
+  {
    "type": "lista",
    "id": "further",
    "title": "Go further (optional)",
@@ -778,6 +807,7 @@
     "step3",
     "step4",
     "exchange",
+    "modes",
     "further"
    ]
   },
