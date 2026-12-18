@@ -134,9 +134,10 @@ new p5((p) => {
     p.strokeCap(p.ROUND);
     for (let m = Math.ceil(cs.xmin / cs.tick) * cs.tick; m <= cs.xmax; m += cs.tick) lab(`$${m}$`, X(m), RULER_Y + 10 + fh, 'c', fh);
     lab('$x\\ (\\text{m})$', 598, RULER_Y + 10 + fh, 'r', fh);
-    p.strokeJoin(p.ROUND); p.stroke(255); p.strokeWeight(1.5);
-    p.fill(...COL.A); p.triangle(X(pos(A, tau)) - 6, RULER_Y - 12, X(pos(A, tau)) + 6, RULER_Y - 12, X(pos(A, tau)), RULER_Y - 1);
-    p.fill(...COL.B); p.triangle(X(pos(B, tau)) - 6, RULER_Y + 12, X(pos(B, tau)) + 6, RULER_Y + 12, X(pos(B, tau)), RULER_Y + 1);
+    for (const [cart, col, d] of [[A, COL.A, -1], [B, COL.B, 1]]) {      // the same triangles as before, on a white edge
+      const mx = X(pos(cart, tau)), tri = () => p.triangle(mx - 6, RULER_Y + d * 12, mx + 6, RULER_Y + d * 12, mx, RULER_Y + d);
+      p.strokeJoin(p.ROUND); p.stroke(255, 255, 255, 230); p.strokeWeight(3); p.fill(255); tri(); p.noStroke(); p.fill(...col); tri();
+    }
   }
   const shadow = (cx, cy, r) => { const c = p.drawingContext; c.save(); c.translate(cx, cy); c.scale(1, 0.2); const sh = c.createRadialGradient(0, 0, 2, 0, 0, r);
     sh.addColorStop(0, 'rgba(0,0,0,0.5)'); sh.addColorStop(1, 'rgba(0,0,0,0)'); c.fillStyle = sh; c.beginPath(); c.arc(0, 0, r, 0, 2 * Math.PI); c.fill(); c.restore(); };
