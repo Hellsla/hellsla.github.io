@@ -6,6 +6,31 @@
   <image href="pics/fy14/fy14-fotoni-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 
+## Your visit in three steps {Visit}
+
+The visit has three parts. Each has its own place on this page, so you always know what to open.
+
+| Step | What you do | Where on this page |
+| --- | --- | --- |
+| **Before the visit** | Learn what each station measures, predict, plan and check the safety rules | *Predict* and *Investigate*, down to *Safety at the stations* |
+| **At the laboratory** | Measure and fill in the worksheet, with units and uncertainties | *Investigate*, the section *At the laboratory: lab worksheet* |
+| **After the visit** | Fit the line, find the uncertainty, compare with the accepted value and write the report | *Theory summary*, *Apply* and *Check your understanding* |
+
+### Choose your stations
+
+You do not do every station: your teacher agrees the stations with Fotoni, and in about an hour a group does two. Write yours on the group sheet of the worksheet. Then read and fill in only your own rows. The other stations stay open if you want to read them.
+
+| Your station | Before the visit | At the laboratory | After the visit |
+| --- | --- | --- | --- |
+| Photoelectric effect | Prediction 1 and the section on the photoelectric effect | Station: photoelectric effect | The fit and the worked example |
+| Charge-to-mass ratio | Prediction 2 and the section on the electron beam | Station: charge-to-mass ratio | The $e/m$ task (optional) |
+| Double slit | Prediction 3, the section on the double slit and Fotoni's double-slit video, about $7\ \text{min}$ | Station: double slit and single photons | The task on the spacing of the bands |
+| Hot filament | Prediction 4 and the section on the hot filament | Station: hot filament | *What the stations show* |
+| Spectra | The section on the hot filament and spectra | Station: spectra | *What the stations show* |
+| Oil drops | The section on Millikan's oil drops | Station: oil drops | *What the stations show* |
+
+At the laboratory the instructor's instructions always come first. Use the printed worksheet, or type the tables on a laptop or phone, and photograph the finished tables before you leave.
+
 ## Before the visit: the physics of each station {Stations}
 
 Fotoni is the open physics teaching laboratory of the University of Helsinki. Its material bank describes the stations below. Your teacher chooses with Fotoni which ones your group does, and the equipment on the day can differ a little from the instructions: always check with the instructor.
@@ -82,9 +107,9 @@ About half of the smallest step, $0.005\,\text{V}$, so the result is written ${(
 - The alpha source of the oil-drop station stays inside the apparatus. Only the instructor handles it.
 - Do not run the filament lamp at $10\ \text{V}$ for long: it shortens the lamp's life.
 
-## During the visit: lab worksheet {Worksheet}
+## At the laboratory: lab worksheet {Worksheet}
 
-Print this section, or copy the tables into your notebook. Fill in the empty cells at the station. Write every number with its unit and its uncertainty.
+Print this section, or copy the tables into your notebook. Fill in the empty cells at the station, and only for the stations your group does. Write every number with its unit and its uncertainty.
 
 ### Group
 
