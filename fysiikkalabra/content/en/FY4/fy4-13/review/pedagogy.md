@@ -1,14 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: cbdc136203eb985d
+CONTENT-HASH: 83b3326dfe3c6071
 
 ## Blocking
 (none)
 
 ## Polish
-- lesson.md, first Pysähdy: the paragraph just before it already states that T1 and T2 are not force and reaction and that the cart pulls the string back, so the question repeats the preceding text. Consider placing it before that last paragraph, or asking for the reaction of T1 only.
-- inquiry.json pred-1: the correct-option feedback gives the model values (3,27 N, 4,9 N), which is fine after the gated experiment; keep the reveal after exp-1 so the numbers never appear before the table.
-- Exit-ticket question 3 (T grows when m1 doubles) rests on a non-trivial limit argument; the model answer explains it, but a one-line numeric example would help weaker students.
+- sim.js two-body view (extra-fy4-13-jalkeen-kaksi-m1-raskas-1280.png) — the $\overline{G}_2$ label of the lighter body sits partly over the rectangle's corner and the arrow is very short; this is the untouched force diagram, so only a note for a later figure pass — nudge the label right of the arrow.
+- Experiment 2 (optional) and the interpret task could be dropped from the core path if the lesson runs long; the core path is already one lesson of work, so this is a time hint, not a defect.
 
 ## Checked
-Round 2 (en). The first Pysähdy (stop-and-think) answer now leads with "two different interactions: string and cart, and string and hanging mass"; the round-1 blocker is fixed. Path matches the Finnish version: prerequisites suffice, the Miksi question is answered after commitment, pred-1 and exp-1 can refute the wrong options.
-Captures read: fig 5 (tilannekuva plus separate force diagrams, legible at 390 px, T1 and T2 equal, T2 shorter than G2) and the simulation at 390 px (two diagrams, readouts, boxes behind Käyttöohje, Mallin oletukset, Laskennan selitys, lead text under 30 words). Worked example staged in seven steps with the diagram before equations; Etsi virhe has one error with feedback that names it; check-3 is the draw-alone task with observable criteria; exit ticket tests the core idea. Workload is one lesson (one core experiment, the second optional). Exercises not judged.
+- Read the whole packet: lesson text, all inquiry activities (hook, retrieval, both predictions, both experiments, conclusion, interpret, find-the-error, transfer, three checks, draw task), exit ticket, fbd checklist.
+- Opening question is answered only after the predictions and Experiment 1 (reveal gated, min 3 records); the prediction wrong options carry feedback that repairs the misconception, and Experiment 1 can refute "T = G2".
+- Experiment 1 varies only m1 (tapa and m2 locked), and its numeric question forces a read of the table and a free-body diagram first; hints rise in steps.
+- Force-diagram plan (error, draw, equations): all three are present, with a draw task (check-3, with model figure) and solutions that put the diagram before the equations; the error figure's title and description do not reveal the error.
+- Worked example is staged one step per stage, with a figure at the diagram step, and does not repeat the exercises' numbers.
+- The new sim drawing (jalkeen captures, 390, 1280, 360 px): table, pulley with spokes, string, cart with wheels and weights, and masses are recognisable and uncluttered, and the model is unchanged.
+- v (blue) and a (orange) arrows have open heads, a white edge and labels, stay beside the bodies and are never confused with the red forces; colour is not the only cue (labels and head style).
+- The simulation at 360 px: the controls, readout and the three named boxes (How to use, Assumptions, How the calculation works) fit without clipping; the 1280 px capture uses the wide layout, with the situation beside the diagrams.
+- Compared before/after captures: no label overlaps the new drawing, and the heavier weights are visibly more numerous on the cart (the karry-raskas state) and larger for the heavier hanging body, which supports reading the masses.
+- English: terms (tension, free-body diagram, equation of motion) are consistent; decimal point is used on the page.

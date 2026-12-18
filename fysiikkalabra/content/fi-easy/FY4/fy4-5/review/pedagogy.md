@@ -1,22 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 9941e20a32cd430c
+CONTENT-HASH: a102e18532ecd6fe
 
 ## Blocking
 (none)
 
 ## Polish
-- inquiry.json exp-1 — `min` is 2 but pred-2 (revealed after exp-1) cites the 60° value, and the intro asks for 0°, 30° and 60° — set `min` 3 so the student has the data the prediction feedback refers to.
-- inquiry.json pred-1 / pred-2 / exp-1 — the sim only evaluates N = G − F sin α and a = F cos α, so the experiment confirms the formula more than the physics; the force-diagram arrows do carry the idea, so keep, but let the optional exp-2 (push) carry the contrast and drop one prediction from the core path.
-- lesson.md "Voimakuvion piirtäminen" and the paragraph "Ylioppilaskokeiden arviointiohjeissa …" — the eight-step list is dense for S2 readers (step 3 has five sub-bullets), and the grading paragraph is study advice a chapter page need not carry — shorten step 3, move the grading note to a closed box or remove it.
-- inquiry.json exp-1 solution, "Vastaus" — "Erotuksessa ratkaisee desimaalien määrä, ei merkitsevien numeroiden määrä" is opaque — say "Lukemat on annettu kokonaisina newtoneina, joten vastaus $50\,\text{N}$ on kokonaisluku."
-- inquiry.json check-2 — "Kauppaa varten tehty kyltti" is clumsy — "Kaupan kyltti roikkuu …".
+- inquiry.json simulaatio "model" — "Voima on niin pieni, ettei pulkka nouse jäästä" is true only for the sim's range and is not a model assumption the student can check; consider "Pulkka pysyy aina jäällä." (minor wording).
+- Sim at 360 px (fy4-5-koko-360.png) — the situation picture is a narrow column (about 120 px wide), so the new trees, cloud and snow shadow are tiny. They do not hide the sled or the rope, but they add little there. No action needed.
+- Voimakuvio in the sim — N and G cross the rectangle from its bottom edge and its centre, side by side. The forces are legible and unchanged by this edit. A later pass could start N at the contact surface only, as the theory figures do.
 
 ## Checked
-- Path: prior Newton 2 is retrieved through the sliding sled (optional); hook question is answered only by the experiment, reflect and theory; slot goals (voimakuvio, komponentit, liikeyhtälö) covered, examples A, B/I, C, E, H present.
-- fbd plan: identify (kertaus, pred-1, check-1, exit), select (hissi), error (virhe), draw (check-3, `draw: true`), equations (exp-1, siirto, check-2, exit); the draw task has observable criteria.
-- Distractor diagrams each carry one error (N = G, velocity as force, N < G) and feedback names it; option-figure descriptions list arrows without verdict.
-- Solutions draw the diagram (voimakuvio block) before equations; seven-step form held; figure for the Etsi virhe task is needed to answer.
-- Pred-1 and pred-2 are refutable with locked F, m, tilanne and only α varied; wrong-option feedback repairs the misconception (N = G, F fixed so a fixed).
-- Sim text is behind the three boxes; model values named; velocity/component colours explained.
-- Worked example (pulkka) staged in seven steps; check-2 distractors are real mistakes (cos for sin, half the weight).
-- Finnish and terms (tukivoima, jännitysvoima, kokonaisvoima) correct; exercises not judged.
+- Read the whole packet: course goals, lesson.md, inquiry.json (hook, kertaus, both predictions, sim texts, exp-1, exp-2, conclusion, interpret, reflect, example, error, select, transfer, tehtävät, the three checks, exit), exit-ticket.json, sim-spec.md and the fbd standard. The exercise set is outside this review.
+- Context: only sim.js drawing changed. The before/after pictures (360/390/1280 px, five states) and the captures fy4-5-sim-t25-390 and fy4-5-koko-360 were opened.
+- The scenery (sky, trees, ice gloss, sled shadow) sits only in the situation picture. The force diagram is unchanged: white background, rectangle, red force arrows with overlined symbols, dashed components, same layout and scale.
+- Velocity stays a thin blue arrow in the situation picture and is not a force. The readout and the legend agree with the picture.
+- The new scenery does not hide the rope, the velocity arrow or the readout. The sled and the rope have more contrast than before. Colour is never alone: the symbols and the dashes carry the meaning.
+- Texts, controls, readout and task logic are unchanged. The experiments still refute the predictions (N < G and a falling with alpha), and the sim model values are the ones the feedback quotes: N=146, Fx=87, a=4,33.
+- Phone: 390 and 360 px captures show nothing clipped. The controls and the readout are understandable.
+- Learning path, force-diagram plan (identify, select, error, draw, equations), staged example and exit ticket were not touched by the change and still fit the slot.
