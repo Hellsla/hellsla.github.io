@@ -321,7 +321,11 @@ for lang in i18n.languages():
     expect(f"{lang}: every page links to {booklets.PAGE} in its header", not no_bk, no_bk[:10])
     bp = (out / booklets.PAGE).read_text() if (out / booklets.PAGE).is_file() else ""
     want_bk = booklets.books(lang)
-    got_bk = re.findall(r'<a class="booklet-get" href="(?:\.\./)?vihkot/([^"]+)" download', bp)   # one copy of the PDFs, site/vihkot/
+    rv = booklets.review(lang)
+    got_all = re.findall(r'<a class="booklet-get" href="(?:\.\./)?vihkot/([^"]+)" download', bp)   # one copy of the PDFs, site/vihkot/
+    # Kertausvihko (work queue 100, teacher 2026-12-17): the finished A4 file, Finnish page only, listed after the course books
+    expect(f"{lang} {booklets.PAGE}: the Kertausvihko {'is' if rv else 'is not'} listed", (got_all[-1:] == [rv["file"]]) if rv else ("booklet-review" not in bp), got_all[-1:])
+    got_bk = [n for n in got_all if not rv or n != rv["file"]]
     want_names = [booklets.name(e["course"], e["lang"], e["part"]) for _, e, _ in want_bk]
     expect(f"{lang} {booklets.PAGE}: the parts {want_names} in course and part order, each with its A5 file (no stapling-file button, B 313)", got_bk == want_names, got_bk)
     missing = [n for n in got_bk if not (SITE / booklets.PUBLISHED / n).is_file()]

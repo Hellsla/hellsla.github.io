@@ -8,7 +8,7 @@ booklets/booklets.json records each part's chapters, pages, sheets, size and dat
 Finnish ones where it has none of its own.
   python scripts/booklets.py        check that booklets.json and the PDFs agree
 """
-import json, sys, pathlib, shutil, html as _h
+import json, hashlib, sys, pathlib, shutil, html as _h
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from courses import ROOT
 import korjaukset
@@ -16,6 +16,7 @@ import korjaukset
 PAGE = "vihkot.html"
 DIR = ROOT / "booklets"
 INDEX = DIR / "booklets.json"
+REVIEW_INDEX = DIR / "kertaus.json"   # the review booklet (Kertausvihko, teacher 2026-12-17): a finished A4 PDF, published as it is, Finnish only
 PUBLISHED = "vihkot"          # site/vihkot/<COURSE>-<lang>.pdf
 FALLBACK = {"fi-easy": "fi"}  # a language without books of its own shows these
 
@@ -65,9 +66,29 @@ def record(course, lang, part, parts, first, last, a5, pages, max_sheets, date):
     return d5
 
 
+def review(lang):
+    """The Kertausvihko entry shown on the page in `lang` (Finnish only), or None."""
+    if lang != "fi" or not REVIEW_INDEX.is_file():
+        return None
+    return next(iter(json.loads(REVIEW_INDEX.read_text()).values()), None)
+
+
+def review_html(T, lang):
+    e = review(lang)
+    if not e:
+        return ""
+    meta = T("booklets.review_meta", pages=e["pages"], size=size_text(e["bytes"], lang))
+    return (f'<h2 class="booklets-h">{esc(T("booklets.review_h"))}</h2><p>{esc(T("booklets.review_lead"))}</p>'
+            f'<ul class="booklets"><li class="booklet booklet-review"><div class="booklet-text"><span class="booklet-part-name">{esc(T("booklets.review_name"))}</span>'
+            f'<span class="booklet-meta">{esc(meta)}</span></div><span class="booklet-gets"><a class="booklet-get" href="{PUBLISHED}/{e["file"]}" download type="application/pdf">'
+            f'{esc(T("booklets.review_download"))}</a></span></li></ul>')
+
+
 def build_site(dest, keys=None):
     """Copies the A5 files to `dest` (site/vihkot/); `keys`: only these parts (the test)."""
     dest.mkdir(parents=True, exist_ok=True)
+    if keys is None and (e := review("fi")):
+        shutil.copy2(DIR / e["file"], dest / e["file"])
     for key, e in load().items():
         if keys is not None and key not in keys:
             continue
@@ -110,7 +131,7 @@ def body(T, lang, titles, icon):
     if course:
         rows += '</ul></li>'
     lst = f'<ul class="booklets">{rows}</ul>' if rows else f'<p class="booklets-none">{esc(T("booklets.none"))}</p>'
-    return (f'<h1>{esc(T("site.booklets"))}</h1><p class="lead">{esc(T("booklets.lead"))}</p>' + lst
+    return (f'<h1>{esc(T("site.booklets"))}</h1><p class="lead">{esc(T("booklets.lead"))}</p>' + lst + review_html(T, lang)
             + f'<h2 class="booklets-h">{esc(T("booklets.print_h"))}</h2>'
             + "".join(f'<p>{esc(p)}</p>' for p in (T("booklets.print_2"),)) + korjaukset.link(T))
 
@@ -127,6 +148,13 @@ def check():
         elif f.stat().st_size != e["bytes"]: errs.append(f"{key}: {f.name} size {f.stat().st_size} but booklets.json says {e['bytes']}")
         if e["pages"] % 4 or e["sheets"] * 4 != e["pages"] or e["sheets"] > e["max_sheets"]:
             errs.append(f"{key}: {e['pages']} pages, {e['sheets']} sheets (limit {e['max_sheets']}) is not a stapleable booklet")
+    if REVIEW_INDEX.is_file():
+        for key, e in json.loads(REVIEW_INDEX.read_text()).items():
+            f = DIR / e["file"]
+            files.add(f.name)
+            if not f.is_file(): errs.append(f"{key}: {f.name} missing")
+            elif f.stat().st_size != e["bytes"] or hashlib.sha256(f.read_bytes()).hexdigest() != e["sha256"]:
+                errs.append(f"{key}: {f.name} differs from kertaus.json (size {e['bytes']}, sha256); the file is published as the teacher made it, never edited")
     for f in DIR.glob("*.pdf") if DIR.is_dir() else []:
         if f.name not in files: errs.append(f"{f.name}: not in booklets.json (the stapling files are made in the build, never stored here)")
     return errs

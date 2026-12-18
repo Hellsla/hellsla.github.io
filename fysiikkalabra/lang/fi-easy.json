@@ -3483,6 +3483,11 @@
     "part_meta": "{{pages}} sivua · {{sheets}} arkkia · {{size}}",
     "download_a5": "Lataa A5-sivut (PDF)",
     "none": "Vihkoja ei ole vielä.",
+    "review_h": "Kertausvihko",
+    "review_lead": "FY9-teoriatiivistelmä: kuvakartat moduuleista FY1–FY8 ja YO-vastaustekniikasta kertausta varten.",
+    "review_name": "FY9-teoriatiivistelmä",
+    "review_meta": "{{pages}} sivua · A4 · {{size}}",
+    "review_download": "Lataa FY9-teoriatiivistelmä (PDF)",
     "print_h": "Näin tulostat",
     "print_2": "Tulosta A5-sivut vihkotulostuksena tai kaksi sivua arkille. Taita ja nido käsin. Tulosta väreillä, koska kuvissa on värejä."
   },
