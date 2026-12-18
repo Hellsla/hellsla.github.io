@@ -1,18 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: b95a8b5440b9bc8e
+CONTENT-HASH: 963273a6027383af
 
 ## Blocking
 
 ## Polish
-- [Minor] sim canvas, early run — the drag track and shadow under the crate are very faint at 390 px; harmless, optional.
-- [Minor] sim readout — the "Work done so far" line is set in a smaller, plain-text size than the formulas above it; consistent with before.
-- [Minor] Pysähdy (power), carried from the earlier report — a division is written with a slash; house notation is a colon.
+- [Minor] Pysähdy (power), carried from the earlier report: a division is written with a slash; house notation is a colon.
+- [Minor] sim canvas, early run: the drag track and shadow under the crate are faint at 390 px. Optional.
 
 ## Checked
-- Simulation, delta: extra-fy3-2-390-alku-koko (start), -puolivali (halfway), -loppu-koko (end), and extra-fy3-2-fi-390-f100-s20-75 (Finnish, F = 100 N, s = 20 m, 75 %). I judged the drawing only.
-- The wall, floor strip and crate sit behind the unchanged scale, labels and values. The $F = 60\,\text{N}$ label stays red and readable on the lighter wall. The force arrow keeps its tip left of the graph even at s = 20 m. The progress bar is still readable. The graph card, shaded area and current-point marker work, and the area under the force is clearly the work. The metre scale stays legible on the floor gradient.
-- English decimal point (10.0) and Finnish decimal comma (20,0) show correctly in the graph tick label. Controls and readout are unchanged and not clipped at 390 px.
-- Figure pictures (webp) are teacher-approved, so I did not re-judge them.
+- Delta, round 2. The only change is one wording edit in the optional model answer of the lift task in inquiry.json ("When the lift rises at a constant speed, its lifting force is equal to the weight…"). No number, symbol, formula or figure changed.
+- The new sentence reads naturally. Units and formulas in the model answer are still LaTeX.
+- Opened fy3-2-stage-tarkista-390-2.png (Test and assess, 390 px). The layout survived: the optional task cards, the self-assessment rows and the numeric units render correctly, with no clipping.
+- The model answer sits behind a closed solution and was not captured open. I judged the diff text itself.
+- Figures and the simulation are unchanged since the earlier PASS, so I did not re-judge them.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 5 · accessibility 4
