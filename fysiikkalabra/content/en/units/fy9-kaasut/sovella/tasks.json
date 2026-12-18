@@ -971,7 +971,7 @@
         {
           "id": "a",
           "kind": "calc",
-          "points": 4,
+          "points": 5,
           "text": "What percentage of the amount of substance of gas A is the amount of substance of gas B? Justify the comparison.",
           "hints": [
             "The vessels are identical. Which quantity of the gases differs if the amounts of substance are different at the same temperature?",
@@ -998,13 +998,18 @@
               "key": "units_precision",
               "points": 1,
               "detail": "The comparison is made at the same temperature from two readings of the graph; the result as a percentage."
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "Checks the ratio at another temperature: $\\dfrac{30\\,\\text{kPa}}{50\\,\\text{kPa}} = 0.60$ at $200\\,\\text{K}$, so the ratio does not depend on temperature."
             }
           ]
         },
         {
           "id": "b",
           "kind": "calc",
-          "points": 4,
+          "points": 6,
           "text": "Extend the line of gas A in the graph towards lower temperatures until the pressure is zero. At what temperature, in degrees Celsius, does this happen? Explain why the line of gas B ends at the same point.",
           "hints": [
             "What does the shape of the line in the graph tell you about the dependence of the pressure on the kelvin temperature? What is assumed when the line is extended?",
@@ -1036,13 +1041,23 @@
               "text": "Explains that the line of gas B ends at the same point: the volume is constant, so $p = \\dfrac{nR}{V}\\,T$ passes through the origin, and the amount of substance changes only the slope of the line; the extension is a prediction of the model, not a measurement.",
               "tag": "concept",
               "points": 1
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$T_0 = 0\\,\\text{K}$ is converted to degrees Celsius: $\\theta_0 \\approx -273\\,{}^\\circ\\text{C}$."
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "States that the extension reaches as far beyond the measurements as the whole measured range, so the result is a prediction, not a measurement."
             }
           ]
         },
         {
           "id": "c",
           "kind": "calc",
-          "points": 3,
+          "points": 4,
           "text": "Vessel A cools in frosty weather to a temperature of $-20\\,{}^\\circ\\text{C}$. What is the pressure of gas A then?",
           "hints": [
             "What stays the same when the vessel cools? How does the pressure of the gas then depend on the temperature?",
@@ -1069,6 +1084,11 @@
               "key": "reasonableness",
               "points": 1,
               "detail": "The pressure is smaller than $100\\,\\text{kPa}$ because the temperature is lower; the value is between the graph points $50\\,\\text{kPa}$ and $100\\,\\text{kPa}$, as is the temperature."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$p_2 \\approx 63\\,\\text{kPa}$ to two significant figures; the temperature is converted to kelvin, $253\\,\\text{K}$."
             }
           ]
         }
@@ -1095,7 +1115,7 @@
         {
           "id": "a",
           "kind": "calc",
-          "points": 3,
+          "points": 4,
           "text": "During the expansion the gas receives heat $2.60\\,\\text{kJ}$ from the surroundings. By how much does the internal energy of the gas change?",
           "hints": [
             "What is the heat received by the gas used for? What does the area under the p–V graph tell you?",
@@ -1122,6 +1142,11 @@
               "key": "calculation",
               "points": 1,
               "detail": "$W_\\text{k} = 250\\,\\text{kPa} \\cdot 3.0\\,\\textsf{l} = 750\\,\\text{J}$ and $\\Delta U = 2600\\,\\text{J} - 750\\,\\text{J} = 1850\\,\\text{J}$, about $1.85\\,\\text{kJ}$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$\\Delta U \\approx 1.85\\,\\text{kJ}$ with the decimals of the given values; the unit of work is $\\text{Pa} \\cdot \\text{m}^3 = \\text{J}$."
             }
           ]
         },

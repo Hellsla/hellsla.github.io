@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: b709c76828de12ec
+CONTENT-HASH: a708aa8842e7514b
+
+Delta review of the changed tasks under B 312; the rest not re-judged.
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- [Minor] Packet screenshot list is stale (screenshot.py has no Sovella page); judged from the unit page's stage-exercises and stage-sovella captures. Gap noted, not a ground for FAIL.
+- [Minor] s8 b calculation: the exponent `-0,1386 \cdot 18` has no units (1/cm and cm), unlike the model solution; add them if the criterion is shown to students.
+- [Minor] unit written both as `\dfrac{1}{\text{cm}}` and `1/\text{cm}` within one criterion (s8 a, s9 a `km/s/Mpc`); acceptable, optionally unify.
 
 ## Checked
-- Diff: md-paragraphs only (69/13 lines in solutions.md, one inquiry.json line), cut like the Finnish.
-- fi-easy stage-exercises-390-39.png at readable size: split paragraphs render as separate blocks, maths intact, no clipping or overflow at 390 px.
-- Figures unchanged, not re-opened.
-
-## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+- Changed criteria texts of s8 a, b and s9 a, c (fi-easy packet): all numbers with units in LaTeX, aligned blocks well formed, no clipped formulas.
+- Wording and numbers consistent across the three language versions.

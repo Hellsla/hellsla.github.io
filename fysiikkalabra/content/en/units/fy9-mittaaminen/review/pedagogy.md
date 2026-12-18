@@ -1,18 +1,24 @@
 VERDICT: PASS
-CONTENT-HASH: a7223b85e5df2a79
+CONTENT-HASH: 663e22e3e4480b3f
+
+Delta review of the changed tasks under B 312; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-Carried from round 5, none Blocking:
-- s10 b still names the method ("area of the (t, v) graph") and s10 a names the rows; s7 a, s8 a, s9 a signal the method. "How far does the car travel ... Justify your method" would match the intro's "decide yourself".
-- The intro does not say the ten tasks are a pool to choose from; teacher.md already sequences them across the 90 minutes, so one short sentence would match.
-- unit.md "The big picture": "where needed to fitting a model" is ungrammatical; write "where needed, fitting a model and interpreting it".
-- Variety: s3, s6, s7, s8, s9 are all slope-from-linearised-graph; a different target in s9 would widen it.
-- The recognition chart is very tall (viewBox 380 x 1868); the visual reviewer owns the phone check.
+- s4 b: units_precision (750 ± 2 g) repeats the conclusion criterion's result; the point is earned by the same sentence. Phrase it as the number of digits only.
+- s10 c: the uncertainty criterion (1 s log interval) is a stretch for the question asked; it is fine as a bonus point.
+
 
 ## Checked
-- Round 7, full mode, hash a7223b85e5df2a79 matches the packet (units.py hash). git diff HEAD -- content/en/units/fy9-mittaaminen touches only unit.md, one line.
-- Change since the round 6 PASS (63bbcdac556a018a): tangent example, Substitution, the unit is now \dfrac{\text{m}}{\text{s}} (stacked, as in the Finnish source) instead of \text{m/s}. Value 1.0, numbers, signs and the Answer line (v approx 1.0 m/s, two significant figures) unchanged; 2.00 m / 2.0 s = 1.0 m/s still correct. No effect on wording, criteria, task demands or the Sovella task set.
-- Nothing else changed: tasks.json, solutions.md, inquiry.json, teacher.md and unit.json have no diff. The round 6 judgement of s1 to s10 stands. practice.py check is OK.
+Point weights: 4-6 p parts get 4-6 one-point criteria; the rescaled totals read sensibly (merged s3 a, s6 b; added reasonableness/units criteria each tied to an observable statement).
+The new criteria are observable (a number, an axis label, a stated assumption), and a 16-19-year-old can see what earns each point. No new mandatory tasks.
+
+## Layout re-review (B 312, formulas moved into aligned blocks, no change to numbers or physics)
+## Blocking
+None.
+## Polish
+The display block sits mid-sentence and the comma or full stop follows it on its own line. This is acceptable and the same in all three languages.
+## Checked
+Steps remain in the same order: T = formula, then substitution, then result; and m, then the product with the result. Numbers and units are unchanged. One row per step is easier to follow on a phone.

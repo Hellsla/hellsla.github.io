@@ -84,63 +84,119 @@ new p5((p) => {
     window.simState.labels = labels;
   };
 
-  // --- the track: sky, two lanes, ruler, stroboscopic marks, carts with velocity arrows ---
+  // --- the track: sky with clouds and far hills, the ground, two lanes in depth (kerb face, far edge, near dashes), ruler,
+  // stroboscopic marks, carts with shadow and velocity arrows. Drawing only: every position is X(x) as before. ---
   function track(A, B, name, ts, fh) {
-    grect(0, 0, 600, RULER_Y - 4, [[196, 224, 250], [238, 247, 255]], false, 0);
-    for (const [i, c, cart, letter] of [[0, COL.A, A, 'A'], [1, COL.B, B, name]]) {
-      const ly = LANE.y[i];
-      grect(LANE.x0 - 6, ly, LANE.x1 - LANE.x0 + 12, LANE.h, [[96, 100, 108], [72, 76, 84]], false, 4);
-      p.stroke(255, 255, 255, 120); p.strokeWeight(1.5); p.drawingContext.setLineDash([8, 8]); p.line(LANE.x0, ly + LANE.h - 4, LANE.x1, ly + LANE.h - 4); p.drawingContext.setLineDash([]);
-      // stroboscopic marks: where the cart was at every whole second visited so far
-      p.strokeWeight(2); p.stroke(...c, 190);
-      for (let s = 0; s <= Math.min(T, Math.floor(tmax + 1e-9)); s++) { const px = X(pos(cart, s)); p.line(px, ly + 3, px, ly + 11); }
+    const c = p.drawingContext, HZ = LANE.y[0] - 8;                       // the horizon
+    grect(0, 0, 600, HZ, [[150, 200, 245], [206, 230, 251], [240, 248, 255]], false, 0);
+    p.noStroke();
+    for (const [x, y, q] of [[96, 13, 0.5], [318, 12, 0.6], [486, 14, 0.45]]) {   // clouds: a flat base and three lobes each
+      p.fill(255, 255, 255, 215);
+      p.ellipse(x, y, 54 * q, 13 * q); p.ellipse(x - 12 * q, y - 5 * q, 24 * q, 15 * q); p.ellipse(x + 5 * q, y - 8 * q, 30 * q, 19 * q); p.ellipse(x + 20 * q, y - 3 * q, 22 * q, 12 * q);
+    }
+    // two ranges of hills, paler far away
+    const hills = (col, base, a1, f1, a2, f2, ph) => { p.fill(...col); p.beginShape(); p.vertex(0, HZ + 1);
+      for (let x = 0; x <= 600; x += 12) p.vertex(x, base - a1 * Math.sin(x * f1 + ph) - a2 * Math.sin(x * f2 + 2 * ph)); p.vertex(600, HZ + 1); p.endShape(p.CLOSE); };
+    hills([168, 196, 226], HZ - 7, 4, 0.012, 2, 0.031, 0.5); hills([136, 176, 168], HZ - 3, 3, 0.017, 1.5, 0.043, 2.1);
+    // the ground from the horizon down, fading into the page below; the lanes lie on it
+    grect(0, HZ, 600, RULER_Y - 4 - HZ, [[176, 196, 150], [206, 210, 172], [226, 224, 198], [250, 250, 250]], false, 0);
+    for (const [i, col, cart, letter] of [[0, COL.A, A, 'A'], [1, COL.B, B, name]]) {
+      const ly = LANE.y[i], rx = LANE.x0 - 6, rw = LANE.x1 - LANE.x0 + 12;
+      // the lane: a kerb face under the near edge gives it thickness; the surface is lighter far away
+      grect(rx, ly + 3, rw, LANE.h, [[52, 56, 64], [36, 39, 46]], false, 4);
+      grect(rx, ly, rw, LANE.h, [[118, 122, 130], [86, 90, 98], [70, 74, 82]], false, 4);
+      p.strokeCap(p.SQUARE);
+      p.stroke(255, 255, 255, 70); p.strokeWeight(1); p.line(LANE.x0 - 3, ly + 1.5, LANE.x1 + 3, ly + 1.5);   // far edge line
+      p.stroke(255, 255, 255, 135); p.strokeWeight(1.5); c.setLineDash([8, 8]); p.line(LANE.x0, ly + LANE.h - 4, LANE.x1, ly + LANE.h - 4); c.setLineDash([]);
+      // stroboscopic marks: where the cart was at every whole second visited so far (a soft glow under each)
+      p.strokeCap(p.ROUND);
+      for (let s = 0; s <= Math.min(T, Math.floor(tmax + 1e-9)); s++) { const px = X(pos(cart, s));
+        p.stroke(...col, 70); p.strokeWeight(6); p.line(px, ly + 4, px, ly + 10); p.stroke(...col.map((q) => Math.min(255, q + 40))); p.strokeWeight(2); p.line(px, ly + 3, px, ly + 11); }
       const cx = X(pos(cart, tau)), v = vel(cart, tau);
-      cartShape(cx, ly + 28, c, pos(cart, tau) * 0.9);
-      if (v !== 0) arrow(cx, ly + 14, cx + v * 14, ly + 14, c);
-      // lane badge on the left: the cart's letter in its colour
-      p.noStroke(); p.fill(...c); p.circle(14, ly + LANE.h / 2, 24);
+      if (running && v !== 0) {                                           // speed streaks behind a moving cart: the longer, the faster
+        const d = Math.sign(v); p.strokeWeight(1.5);
+        for (const [dy, f] of [[-7, 0.75], [-3, 1], [1, 0.6]]) { p.stroke(255, 255, 255, 150 * f); p.line(cx - d * 21, ly + 28 + dy, cx - d * (21 + Math.abs(v) * 5 * f), ly + 28 + dy); }
+      }
+      cartShape(cx, ly + 28, col, pos(cart, tau) * (LANE.x1 - LANE.x0) / (XMAX - XMIN) / 5.5);   // the wheels roll without slipping (radius 5,5 px)
+      if (v !== 0) arrow(cx, ly + 14, cx + v * 14, ly + 14, col);
+      // lane badge on the left: the cart's letter in its colour (a lit disc with a thin dark rim)
+      c.save(); const bg = c.createRadialGradient(14 - 4, ly + LANE.h / 2 - 5, 1, 14, ly + LANE.h / 2, 13);
+      bg.addColorStop(0, rgb(col.map((q) => q + 38))); bg.addColorStop(0.7, rgb(col)); bg.addColorStop(1, rgb(col.map((q) => q * 0.82)));
+      c.fillStyle = bg; c.strokeStyle = 'rgba(0,0,0,0.28)'; c.lineWidth = 1; c.beginPath(); c.arc(14, ly + LANE.h / 2, 12, 0, 2 * Math.PI); c.fill(); c.stroke(); c.restore();
       lab(`$\\text{${letter}}$`, 14, ly + LANE.h / 2 + fh * 0.36, 'c', fh, [255, 255, 255], true);
     }
     // ruler
+    p.strokeCap(p.SQUARE);
     p.stroke(60); p.strokeWeight(1.5); p.line(X(XMIN), RULER_Y, X(XMAX), RULER_Y);
     for (let m = XMIN; m <= XMAX; m += 5) { p.strokeWeight(m % 10 === 0 ? 1.5 : 1); p.line(X(m), RULER_Y, X(m), RULER_Y + (m % 10 === 0 ? 7 : 4)); }
+    p.strokeCap(p.ROUND);
     for (let m = 0; m <= 40; m += 10) lab(`$${m}$`, X(m), RULER_Y + 8 + fh, 'c', fh);
     lab('$x\\ (\\text{m})$', 598, RULER_Y + 8 + fh, 'r', fh);   // right-aligned at the edge: room for the larger phone label
   }
 
-  // a cart: gradient body and cabin, two wheels with spokes that turn with the distance driven
-  function cartShape(cx, cy, c, rot) {
-    grect(cx - 17, cy - 10, 34, 12, [c.map((q) => Math.min(255, q + 45)), c], false, 3);
-    grect(cx - 8, cy - 17, 16, 8, [[235, 245, 255], [170, 200, 230]], false, 2);
-    for (const wx of [cx - 10, cx + 10]) {
-      p.fill(35); p.stroke(20); p.strokeWeight(1); p.circle(wx, cy + 4, 11);
-      p.stroke(190); p.strokeWeight(1.2); p.line(wx - 4 * Math.cos(rot), cy + 4 - 4 * Math.sin(rot), wx + 4 * Math.cos(rot), cy + 4 + 4 * Math.sin(rot));
+  // a cart (the same from both sides: it also drives towards −x): a soft shadow on the lane, a glossy body with a dark
+  // outline in its own hue, a glass cabin, and two wheels whose hub marks turn with the distance driven
+  function cartShape(cx, cy, col, rot) {
+    const c = p.drawingContext, dark = rgb(col.map((q) => q * 0.48));
+    c.save(); c.translate(cx, cy + 9); c.scale(1, 0.2); const sh = c.createRadialGradient(0, 0, 2, 0, 0, 24); sh.addColorStop(0, 'rgba(0,0,0,0.5)'); sh.addColorStop(1, 'rgba(0,0,0,0)');
+    c.fillStyle = sh; c.beginPath(); c.arc(0, 0, 24, 0, 2 * Math.PI); c.fill(); c.restore();
+    c.save(); c.translate(cx, cy); c.lineJoin = 'round'; c.lineCap = 'round';
+    // cabin: glass with a pale sky reflection
+    const gg = c.createLinearGradient(0, -17, 0, -9); gg.addColorStop(0, 'rgb(244,250,255)'); gg.addColorStop(1, 'rgb(160,198,232)');
+    c.fillStyle = gg; c.strokeStyle = dark; c.lineWidth = 1.2; c.beginPath(); c.roundRect(-8, -17, 16, 9, [4, 4, 0, 0]); c.fill(); c.stroke();
+    c.strokeStyle = 'rgba(255,255,255,0.9)'; c.lineWidth = 1.2; c.beginPath(); c.moveTo(-4, -11.5); c.lineTo(-1, -15); c.stroke();
+    // body: lit from above, darker towards the lane, a gloss line along the shoulder
+    const bg = c.createLinearGradient(0, -10, 0, 2); bg.addColorStop(0, rgb(col.map((q) => q + 70))); bg.addColorStop(0.45, rgb(col)); bg.addColorStop(1, rgb(col.map((q) => q * 0.72)));
+    c.fillStyle = bg; c.strokeStyle = dark; c.lineWidth = 1.4; c.beginPath(); c.roundRect(-17, -10, 34, 12, 3.5); c.fill(); c.stroke();
+    c.strokeStyle = 'rgba(255,255,255,0.6)'; c.lineWidth = 1.6; c.beginPath(); c.moveTo(-13, -7); c.lineTo(13, -7); c.stroke();
+    // wheels: black tyre, bright hub, two marks that show the turning
+    for (const wx of [-10, 10]) {
+      c.fillStyle = 'rgb(34,36,40)'; c.strokeStyle = 'rgb(10,10,12)'; c.lineWidth = 1; c.beginPath(); c.arc(wx, 4, 5.5, 0, 2 * Math.PI); c.fill(); c.stroke();
+      const rg = c.createRadialGradient(wx - 1, 3, 0.3, wx, 4, 3.4); rg.addColorStop(0, 'rgb(255,255,255)'); rg.addColorStop(1, 'rgb(206,212,220)');
+      c.fillStyle = rg; c.beginPath(); c.arc(wx, 4, 3.3, 0, 2 * Math.PI); c.fill();
+      c.strokeStyle = 'rgb(70,78,88)'; c.lineWidth = 1.3; c.beginPath(); c.moveTo(wx - 2.6 * Math.cos(rot), 4 - 2.6 * Math.sin(rot)); c.lineTo(wx + 2.6 * Math.cos(rot), 4 + 2.6 * Math.sin(rot)); c.stroke();
     }
+    c.restore();
   }
-  function arrow(x1, y1, x2, y2, c) {
-    p.stroke(255, 255, 255, 220); p.strokeWeight(6); p.line(x1, y1, x2, y2);
-    p.stroke(...c); p.strokeWeight(3.5); p.line(x1, y1, x2, y2);
-    const a = Math.atan2(y2 - y1, x2 - x1), L = 8;
-    p.fill(...c); p.stroke(255, 255, 255, 220); p.strokeWeight(1.5);
-    p.triangle(x2 + 3 * Math.cos(a), y2 + 3 * Math.sin(a), x2 - L * Math.cos(a - 0.5), y2 - L * Math.sin(a - 0.5), x2 - L * Math.cos(a + 0.5), y2 - L * Math.sin(a + 0.5));
+  // the velocity vector: a straight shaft and a sharp filled head in the cart's colour on a white edge; its length is
+  // |v| · 14 px (the head shrinks with a short vector so that the tip always marks the length)
+  function arrow(x1, y1, x2, y2, col) {
+    const c = p.drawingContext, d = Math.sign(x2 - x1), L = Math.abs(x2 - x1), hl = Math.min(11, L * 0.7), hw = hl * 0.42, ink = rgb(col);
+    c.save(); c.translate(x1, y1); c.scale(d, 1); c.lineCap = 'butt'; c.lineJoin = 'miter';
+    const head = () => { c.beginPath(); c.moveTo(L, 0); c.lineTo(L - hl, -hw); c.lineTo(L - hl * 0.8, 0); c.lineTo(L - hl, hw); c.closePath(); };
+    c.strokeStyle = 'rgba(255,255,255,0.95)'; c.lineWidth = 6.5; c.beginPath(); c.moveTo(-1.5, 0); c.lineTo(L - hl * 0.8, 0); c.stroke();
+    head(); c.lineWidth = 3.5; c.lineJoin = 'round'; c.stroke();
+    c.strokeStyle = ink; c.lineWidth = 3.5; c.beginPath(); c.moveTo(0, 0); c.lineTo(L - hl * 0.8, 0); c.stroke();
+    head(); c.fillStyle = ink; c.fill();
+    c.restore();
   }
 
-  // --- the (t,x) graph: gridlines, the lines drawn so far, whole-second dots, the present moment ---
+  // --- the (t,x) graph: a white card, gridlines, the lines drawn so far, whole-second dots, the present moment ---
   function graph(A, B, name, ts, fh) {
-    p.noStroke(); p.fill(255); p.rect(G.x0, G.y1, G.x1 - G.x0, G.y0 - G.y1);
+    // the plot lies on a white card; its soft shadow is three pale outlines (no canvas blur: light on a phone)
+    p.noFill(); for (const [w, a] of [[7, 7], [4, 10], [1.5, 16]]) { p.stroke(31, 41, 51, a); p.strokeWeight(w); p.rect(8, 162, 584, 234, 10); }
+    p.noStroke(); p.fill(255); p.rect(8, 161, 584, 234, 10);
     p.stroke(228); p.strokeWeight(1);
     for (let s = 1; s <= T; s++) p.line(GX(s), G.y0, GX(s), G.y1);
     for (let m = 0; m <= 40; m += 10) p.line(G.x0, GY(m), G.x1, GY(m));
     p.stroke(150); p.strokeWeight(1.5); p.line(G.x0, GY(0), G.x1, GY(0));            // x = 0
-    for (const [c, cart] of [[COL.A, A], [COL.B, B]]) {
-      p.noFill(); p.stroke(...c); p.strokeWeight(3.2); p.strokeJoin(p.ROUND);
-      if (tmax > 0) { p.beginShape(); for (let s = 0; s < tmax - 1e-9; s += 0.1) p.vertex(GX(s), GY(pos(cart, s))); p.vertex(GX(tmax), GY(pos(cart, tmax))); p.endShape(); }
-      p.stroke(255); p.strokeWeight(1.5); p.fill(...c);
+    const curve = (cart) => { p.beginShape(); for (let s = 0; s < tmax - 1e-9; s += 0.1) p.vertex(GX(s), GY(pos(cart, s))); p.vertex(GX(tmax), GY(pos(cart, tmax))); p.endShape(); };
+    p.noFill(); p.strokeJoin(p.ROUND);
+    if (tmax > 0) for (const [col, cart] of [[COL.A, A], [COL.B, B]]) { p.stroke(...col, 34); p.strokeWeight(9); curve(cart); }   // soft glow under each line
+    for (const [col, cart] of [[COL.A, A], [COL.B, B]]) {
+      p.noFill(); p.stroke(...col); p.strokeWeight(3.2);
+      if (tmax > 0) curve(cart);
+      p.stroke(255); p.strokeWeight(1.5); p.fill(...col);
       for (let s = 0; s <= Math.min(T, Math.floor(tmax + 1e-9)); s++) { if (cart === A) p.circle(GX(s), GY(pos(cart, s)), 8); else p.rect(GX(s) - 4, GY(pos(cart, s)) - 4, 8, 8, 1.5); }
     }
-    // the present moment: a dashed vertical line and a ring on each line
+    // the present moment: a dashed vertical line and, on each line, a halo and a ring (a ring spreads from it while the clock runs)
     p.stroke(90); p.strokeWeight(1.2); p.drawingContext.setLineDash([5, 5]); p.line(GX(tau), G.y0, GX(tau), G.y1); p.drawingContext.setLineDash([]);
-    for (const [c, cart] of [[COL.A, A], [COL.B, B]]) { p.fill(255); p.stroke(...c); p.strokeWeight(3); p.circle(GX(tau), GY(pos(cart, tau)), 12); }
+    for (const [col, cart] of [[COL.A, A], [COL.B, B]]) {
+      const px = GX(tau), py = GY(pos(cart, tau));
+      p.noStroke(); p.fill(...col, 46); p.circle(px, py, 24);
+      if (running) { const q = (p.millis() % 900) / 900; p.noFill(); p.stroke(...col, 150 * (1 - q)); p.strokeWeight(2); p.circle(px, py, 14 + 22 * q); }
+    }
+    for (const [col, cart] of [[COL.A, A], [COL.B, B]]) { p.fill(255); p.stroke(...col); p.strokeWeight(3); p.circle(GX(tau), GY(pos(cart, tau)), 12); }
     // axes
     p.stroke(60); p.strokeWeight(1.5); p.noFill(); p.line(G.x0, G.y0, G.x1 + 8, G.y0); p.line(G.x0, G.y0 + 0, G.x0, G.y1 - 8);
     p.noStroke(); p.fill(60);
@@ -163,11 +219,14 @@ new p5((p) => {
     p.noStroke(); p.fill(...(col || [35, 35, 35])); p.text(s, x0, y);
     labels.push({ s, x0, y0: y - 0.75 * size, x1: x0 + w, y1: y + 0.25 * size });
   }
+  const rgb = (q) => `rgb(${q.map((u) => Math.max(0, Math.min(255, Math.round(u)))).join(',')})`;
   // gradient fill (raw canvas, inside save/restore so p5's own fill state is untouched) with a thin outline
   function grect(x, y, w, h, stops, horiz, r = 4) {
     const c = p.drawingContext; c.save(); const g = c.createLinearGradient(x, y, horiz ? x + w : x, horiz ? y : y + h);
     stops.forEach((s, i) => g.addColorStop(i / (stops.length - 1), `rgb(${s.map((v) => Math.min(255, Math.round(v))).join(',')})`));
     c.fillStyle = g; c.strokeStyle = r ? 'rgba(0,0,0,0.35)' : 'rgba(0,0,0,0)'; c.lineWidth = 1; c.beginPath(); c.roundRect(x, y, w, h, r); c.fill(); c.stroke(); c.restore();
   }
-  const tx = (x, d) => x.toFixed(d).replace('.', '{,}');                         // Finnish decimal comma inside LaTeX
+  // a number in LaTeX with the page language's decimal sign (lang "format.decimal"): a comma in Finnish, a point in English
+  const DEC = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent).format.decimal === '.' ? '.' : '{,}'; } catch (err) { return '{,}'; } })();
+  const tx = (x, d) => x.toFixed(d).replace('.', DEC);
 });

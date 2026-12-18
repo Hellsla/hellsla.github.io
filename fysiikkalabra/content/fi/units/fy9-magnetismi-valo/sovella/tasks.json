@@ -1314,7 +1314,7 @@
     {
      "id": "a",
      "kind": "calc",
-     "points": 4,
+     "points": 5,
      "text": "Kuinka suuri on käämiin indusoituva jännite aikavälillä $0$–$0{,}40\\,\\text{s}$ ja kuinka suuri aikavälillä $0{,}60$–$0{,}80\\,\\text{s}$?",
      "hints": [
        "Mistä induktiojännite riippuu? Mitä sinun pitää lukea kuvaajasta?",
@@ -1348,7 +1348,7 @@
       },
       {
        "key": "calculation",
-       "points": 1,
+       "points": 2,
        "detail": "$$\\begin{aligned}\\lvert e_1 \\rvert &= 120 \\cdot \\dfrac{8{,}0 \\cdot 10^{-3}\\,\\text{Wb}}{0{,}40\\,\\text{s}} \\\\&= 2{,}4\\,\\text{V}\\end{aligned}$$ ja $$\n\\begin{aligned}\n\\lvert e_3 \\rvert &= 120 \\cdot \\dfrac{3{,}0 \\cdot 10^{-3}\\,\\text{Wb}}{0{,}20\\,\\text{s}} \\\\\n&= 1{,}8\\,\\text{V}\n\\end{aligned}\n$$"
       },
       {
@@ -1361,7 +1361,7 @@
     {
      "id": "b",
      "kind": "calc",
-     "points": 4,
+     "points": 5,
      "text": "Kuinka paljon sähköenergiaa muuttuu käämipiirissä sisäenergiaksi koko $0{,}80\\,\\text{s}$:n aikana?",
      "hints": [
        "Millä aikaväleillä virtapiirissä kulkee virta ja millä ei?",
@@ -1386,7 +1386,7 @@
       },
       {
        "key": "calculation",
-       "points": 1,
+       "points": 2,
        "detail": "$$\\begin{aligned}W &= \\dfrac{(2{,}4\\,\\text{V})^2}{8{,}0\\,\\Omega} \\cdot 0{,}40\\,\\text{s} \\\\&+ \\dfrac{(1{,}8\\,\\text{V})^2}{8{,}0\\,\\Omega} \\cdot 0{,}20\\,\\text{s} \\\\&= 0{,}72\\,\\text{W} \\cdot 0{,}40\\,\\text{s} \\\\&+ 0{,}41\\,\\text{W} \\cdot 0{,}20\\,\\text{s} \\\\&= 0{,}29\\,\\text{J} + 0{,}082\\,\\text{J} \\\\&\\approx 0{,}37\\,\\text{J}\\end{aligned}$$"
       },
       {
@@ -1399,7 +1399,7 @@
     {
      "id": "c",
      "kind": "word",
-     "points": 4,
+     "points": 5,
      "text": "Selitä, millainen on induktiovirran suunta eri aikaväleillä. Kuinka vuon arvo nolla hetkellä, jolloin vuo vaihtaa etumerkkiä, vaikuttaa virtaan?",
      "hints": [
        "Mitä Lenzin laki sanoo induktiovirran vaikutuksesta vuon muutokseen? Millä aikavälillä virtaa ei ole lainkaan?",
@@ -1425,7 +1425,7 @@
       {
        "text": "Päättelee, että hetkellä $0{,}25\\,\\text{s}$ vuo on nolla mutta sen muutosnopeus on sama kuin ennen ja jälkeen ($-20\\,\\text{mWb/s}$). Induktiojännite riippuu vuon muutosnopeudesta eikä vuon arvosta, joten jännite on $2{,}4\\,\\text{V}$ ja virran suunta ei muutu.",
        "tag": "communication",
-       "points": 1
+       "points": 2
       }
      ]
     }

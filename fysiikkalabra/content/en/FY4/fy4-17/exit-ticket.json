@@ -1,0 +1,15 @@
+[
+  {
+    "q": "Why does a ship made of steel float, although steel is denser than water?",
+    "a": "The hull of the ship is hollow and full of air, so the ship displaces such a large volume of water that the weight of the displaced water equals the weight of the ship. Then the buoyant force equals the weight. The mean density of the ship, that is, its mass divided by the whole volume of the hull including the air spaces, is smaller than the density of water, although the density of steel itself is greater."
+  },
+  {
+    "q": "A balloon hovers in place in a room, neither rising nor sinking. What can you say about the weight of the balloon and the buoyant force, and what causes the buoyant force?",
+    "fbd": "identify",
+    "a": "The balloon is at rest, so the net force is zero and the buoyant force equals the weight of the balloon. The buoyant force is caused by the air around the balloon: it is the weight of the air displaced by the balloon, $\\rho_\\text{air} V g$. In the free-body diagram the weight points down and the buoyant force up."
+  },
+  {
+    "q": "Only about $10\\,\\%$ of an iceberg can be seen above the surface of the water. Why?",
+    "a": "The density of ice, $917\\,\\text{kg/m}^3$, is only slightly smaller than the density of sea water, $1020\\,\\text{kg/m}^3$. For a floating body the fraction under water is the ratio of the densities, $\\dfrac{917}{1020} \\approx 0.90$, so about $90\\,\\%$ of the iceberg is under water and about $10\\,\\%$ above it."
+  }
+]

@@ -16,7 +16,7 @@
         {
           "id": "a",
           "kind": "calc",
-          "points": 4,
+          "points": 5,
           "text": "How much electrical energy do the cottage's devices use in a day?",
           "hints": [
             "Each device has a power and a running time. Which quantity tells you how much energy a device uses in that time, and what do you do with the devices' energies at the end?",
@@ -43,13 +43,18 @@
               "key": "units_precision",
               "points": 1,
               "detail": "$1.5\\,\\text{kWh}$ (about $5.5\\,\\text{MJ}$) to two significant figures."
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "The fridge uses about $70\\,\\%$ of the energy because it is on all day; $1.5\\,\\text{kWh}$ is reasonable for a small cottage."
             }
           ]
         },
         {
           "id": "b",
           "kind": "calc",
-          "points": 5,
+          "points": 6,
           "text": "How much electricity must the panels produce in a day so that the need in part a is covered through the battery and the inverter? Is the production of a cloudy day enough?",
           "hints": [
             "The energy flows from the panels through the battery and the inverter to the devices. Must the panels produce more or less energy than the devices use?",
@@ -81,6 +86,11 @@
               "key": "conclusion",
               "points": 2,
               "detail": "The $1.5\\,\\text{kWh}$ of a cloudy day is not enough: only about $1.3\\,\\text{kWh}$ of it reaches the devices, so the battery runs down unless the surplus of a sunny day is in storage."
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "The chain efficiency $0.84$ is lower than that of either stage, so the panels must produce more than the devices need: $1.8\\,\\text{kWh} > 1.5\\,\\text{kWh}$."
             }
           ]
         },
@@ -312,7 +322,7 @@
         {
           "id": "b",
           "kind": "calc",
-          "points": 5,
+          "points": 6,
           "text": "Determine the slope of the line from the graph. By how much does the heating power increase for each kelvin the outdoor temperature falls? Answer in watts per kelvin.",
           "hints": [
             "What does the slope of the line tell about the change of energy as the temperature changes? From which points of the graph should you read the slope?",
@@ -344,13 +354,18 @@
               "key": "units_precision",
               "points": 2,
               "detail": "$4.9\\,\\text{kWh} : 24\\,\\text{h} \\approx 0.20\\,\\text{kW}$, that is, about $200\\,\\text{W}$ per kelvin; a result of $192$–$216\\,\\text{W/K}$ is accepted."
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "Checks the order of magnitude: the heating power at $-20\\,{}^\\circ\\text{C}$ is about $7.5\\,\\text{kW}$, the same as $(191 - 12)\\,\\text{kWh} : 24\\,\\text{h}$, which suits electric heating of a detached house."
             }
           ]
         },
         {
           "id": "c",
           "kind": "calc",
-          "points": 4,
+          "points": 5,
           "text": "Use the graph to estimate the house's electricity consumption on a day whose average temperature is $-28\\,{}^\\circ\\text{C}$. Assess how reliable the estimate is.",
           "hints": [
             "The measurements cover only a certain temperature range. What does it mean to extend the line beyond the measured range, and how certain is that?",
@@ -377,6 +392,11 @@
               "key": "assumptions",
               "points": 2,
               "detail": "The estimate is an extrapolation $9\\,\\text{K}$ outside the measured range, so it holds only if the model stays a straight line; a strong wind or the maximum power of the heaters can change the result."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$230\\,\\text{kWh}$ to two significant figures like the slope; the unit is the kilowatt-hour."
             }
           ]
         },
@@ -432,7 +452,7 @@
         {
           "id": "a",
           "kind": "word",
-          "points": 4,
+          "points": 5,
           "text": "Evaluate the first claim. Justify your answer with a calculation.",
           "hints": [
             "The claim contains two separate things: the wind produces enough energy in a year, and that is enough to remove the diesel. Is the energy of a year enough for the consumption? And is it enough at every moment?",
@@ -459,6 +479,11 @@
               "key": "conclusion",
               "points": 1,
               "detail": "The claim does not hold: the year's energy is enough, but for calm periods dispatchable power or a connection to the grid is needed."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "Energies in the same unit, $5.3\\,\\text{GWh}$ and $3.0\\,\\text{GWh}$, two significant figures like the given values."
             }
           ]
         },
@@ -493,7 +518,7 @@
         {
           "id": "c",
           "kind": "word",
-          "points": 4,
+          "points": 5,
           "text": "Evaluate the second claim. How large are the annual carbon dioxide emissions of the diesel power plant, and how are they compared with the emissions of wind power?",
           "hints": [
             "Emissions depend on the energy produced and the emission factor. Does a wind turbine cause emissions only in use, or also before that?",
@@ -515,6 +540,11 @@
               "key": "conclusion",
               "points": 1,
               "detail": "The claim is inaccurate: wind power is low-emission, not emission-free."
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "The emission of $2100\\,\\text{t}$ is about $5\\,\\text{t}$ per resident per year ($400$ residents), which is a reasonable order of magnitude."
             }
           ]
         }
@@ -542,7 +572,7 @@
         {
           "id": "a",
           "kind": "calc",
-          "points": 4,
+          "points": 5,
           "text": "Show how the group got $83\\,\\%$ as the efficiency.",
           "hints": [
             "Efficiency compares the useful energy with the energy used. Which energy is the useful one here, and which one is the energy used?",
@@ -569,6 +599,11 @@
               "key": "units_precision",
               "points": 1,
               "detail": "$\\eta \\approx 0.83 = 83\\,\\%$ to two significant figures"
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "The efficiency is below $100\\,\\%$ and of a typical size for a kettle; the losses are $407\\,\\text{kJ} - 339\\,\\text{kJ} \\approx 68\\,\\text{kJ}$."
             }
           ]
         },
@@ -690,7 +725,7 @@
         {
           "id": "b",
           "kind": "calc",
-          "points": 4,
+          "points": 3,
           "text": "How large is the electrical power of the plant when the reservoir is emptied?",
           "hints": [
             "Not all of the potential energy comes out as electricity. Which factor tells what fraction becomes electricity, and over what time is the energy released?",
@@ -717,18 +752,13 @@
               "key": "units_precision",
               "points": 1,
               "detail": "$P \\approx 36\\,\\text{MW}$ to two significant figures like the time $6.0\\,\\text{h}$"
-            },
-            {
-              "key": "reasonableness",
-              "points": 1,
-              "detail": "For example, compared with the rated power of a wind turbine, the plant corresponds to about ten large wind turbines."
             }
           ]
         },
         {
           "id": "c",
           "kind": "calc",
-          "points": 5,
+          "points": 4,
           "text": "How much electrical energy must be taken from the grid when the empty upper reservoir is pumped full? What is the overall efficiency of the storage when the reservoir is first filled and then emptied?",
           "hints": [
             "In pumping, the energy flows the other way: from the grid to the motor and pump and on to the water. Must more or less energy be taken from the grid than ends up in the water?",
@@ -767,7 +797,7 @@
             },
             {
               "key": "units_precision",
-              "points": 2,
+              "points": 1,
               "detail": "$\\eta \\approx 0.75 = 75\\,\\%$; check $216\\,\\text{MWh} : 289\\,\\text{MWh} \\approx 0.75$"
             }
           ]
@@ -1115,7 +1145,7 @@
         {
           "id": "d",
           "kind": "calc",
-          "points": 4,
+          "points": 5,
           "text": "What would the skateboarder's speed at C be if there were no friction? Why is the real speed smaller?",
           "hints": [
             "What energy does the skater have at the start and at the end if nothing were lost?",
@@ -1142,6 +1172,11 @@
               "text": "Explains that friction turns part of the original $700\\,\\text{J}$ of energy, about $29\\,\\%$ or $200\\,\\text{J}$, into internal energy of the track and the wheels, which is transferred to the surroundings as heat. Only $500\\,\\text{J}$ of kinetic energy remains, so the speed is smaller ($4.7\\,\\text{m/s} < 5.6\\,\\text{m/s}$). No energy is lost.",
               "tag": "concept",
               "points": 2
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "Without friction the speed $5.6\\,\\text{m/s}$ is greater than the speed with friction, $4.7\\,\\text{m/s}$, as it should be."
             }
           ]
         }

@@ -311,6 +311,8 @@ Harjoituskoe noudattaa fysiikan ylioppilaskokeen yleistä rakennetta. Aikaa on k
 | Osa II | $4$ tehtävää kahdeksasta | $4 \cdot 15$ p |
 | Osa III | $2$ aineistotehtävää kolmesta | $2 \cdot 20$ p |
 
+Oikeassa kokeessa Osassa II on seitsemän tehtävää, joista valitaan neljä. Tässä harjoituskokeessa tehtäviä on kahdeksan, jotta valinnanvaraa on enemmän.
+
 Kokeen enimmäispistemäärä on $120$ p. Jos vastaat Osassa II tai III useampaan tehtävään kuin ohje sanoo, oikeassa kokeessa arvioitavaksi lasketaan ne vastaukset, joiden pistesumma on pienin. Harjoitusta arvioidessasi toimi samoin: laske mukaan vain niin monta vastausta kuin ohje sallii, ne joiden pistesumma on pienin. Sivu ei laske pisteitä puolestasi.
 
 ### Osan I pisteet
@@ -332,7 +334,7 @@ Käytä samoja apuvälineitä kuin oikeassa kokeessa: tietokoneen laskinohjelmaa
 
 Kuudessa tunnissa on $360\,\text{min}$. Jaa aika suunnilleen pisteiden mukaan ja varaa aikaa lopuksi tarkistukseen:
 
-<svg data-fig="plan" viewBox="0 0 600 270" role="img" aria-label="Kaavio mittakaavassa: kuuden tunnin eli 360 minuutin aikasuunnitelma yhtenä palkkina. Lukeminen ja valinta 15 min, Osa I 50 min, Osa II 160 min eli neljä tehtävää noin 40 min kukin, Osa III 110 min eli kaksi tehtävää noin 55 min kukin ja tarkistus 25 min. Palkin yläpuolella ovat tuntimerkit 0–6 h." style="max-width:100%;font-size:26px">
+<svg data-fig="plan" viewBox="0 0 600 270" role="img" aria-label="Kaavio mittakaavassa: kuuden tunnin eli 360 minuutin aikasuunnitelma yhtenä palkkina. Lukeminen ja valinta 25 min, Osa I 60 min, Osa II 140 min eli neljä tehtävää noin 35 min kukin, Osa III 110 min eli kaksi tehtävää noin 55 min kukin ja tarkistus 25 min. Palkin yläpuolella ovat tuntimerkit 0–6 h." style="max-width:100%;font-size:26px">
   <line x1="20" y1="60" x2="20" y2="70" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
   <foreignObject x="20" y="24.5" width="49" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:26px;color:#6b7480">$0\,\text{h}$</div></foreignObject>
   <line x1="113.5" y1="60" x2="113.5" y2="70" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
@@ -347,32 +349,32 @@ Kuudessa tunnissa on $360\,\text{min}$. Jaa aika suunnilleen pisteiden mukaan ja
   <foreignObject x="462" y="24.5" width="49" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#6b7480">$5\,\text{h}$</div></foreignObject>
   <line x1="580" y1="60" x2="580" y2="70" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
   <foreignObject x="531" y="24.5" width="49" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:26px;color:#6b7480">$6\,\text{h}$</div></foreignObject>
-  <rect x="20" y="70" width="23.5" height="70" fill="#eef5f9" stroke="#1f2933" stroke-width="2"/>
-  <rect x="43.5" y="70" width="78" height="70" fill="#d0e6fb" stroke="#1f2933" stroke-width="2"/>
-  <foreignObject x="51" y="89.5" width="62" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px">$\text{Osa I}$</div></foreignObject>
-  <rect x="121" y="70" width="249" height="70" fill="#f1dfb5" stroke="#1f2933" stroke-width="2"/>
-  <line x1="183.5" y1="78" x2="183.5" y2="132" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="5 4"/>
-  <line x1="308" y1="78" x2="308" y2="132" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="5 4"/>
-  <line x1="245.5" y1="74" x2="245.5" y2="86" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="5 4"/>
-  <line x1="245.5" y1="124" x2="245.5" y2="136" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="5 4"/>
-  <foreignObject x="207.5" y="89.5" width="76" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px">$\text{Osa II}$</div></foreignObject>
+  <rect x="20" y="70" width="39" height="70" fill="#eef5f9" stroke="#1f2933" stroke-width="2"/>
+  <rect x="59" y="70" width="93.5" height="70" fill="#d0e6fb" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="74.5" y="89.5" width="62" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px">$\text{Osa I}$</div></foreignObject>
+  <rect x="152" y="70" width="218" height="70" fill="#f1dfb5" stroke="#1f2933" stroke-width="2"/>
+  <line x1="206.5" y1="78" x2="206.5" y2="132" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="5 4"/>
+  <line x1="315.5" y1="78" x2="315.5" y2="132" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="5 4"/>
+  <line x1="261" y1="74" x2="261" y2="86" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="5 4"/>
+  <line x1="261" y1="124" x2="261" y2="136" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="5 4"/>
+  <foreignObject x="223" y="89.5" width="76" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px">$\text{Osa II}$</div></foreignObject>
   <rect x="370" y="70" width="171" height="70" fill="#b2f2bb" stroke="#1f2933" stroke-width="2"/>
   <line x1="455.5" y1="74" x2="455.5" y2="86" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="5 4"/>
   <line x1="455.5" y1="124" x2="455.5" y2="136" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="5 4"/>
   <foreignObject x="411" y="89.5" width="89" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px">$\text{Osa III}$</div></foreignObject>
   <rect x="541" y="70" width="39" height="70" fill="#eef5f9" stroke="#1f2933" stroke-width="2"/>
-  <foreignObject x="20" y="198.5" width="255" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:26px;color:#6b7480">$\text{Lue ja valitse}\ 15\,\text{min}$</div></foreignObject>
-  <foreignObject x="37.5" y="154.5" width="89" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#6b7480">$50\,\text{min}$</div></foreignObject>
-  <foreignObject x="194" y="154.5" width="103" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#6b7480">$160\,\text{min}$</div></foreignObject>
+  <foreignObject x="20" y="198.5" width="255" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:26px;color:#6b7480">$\text{Lue ja valitse}\ 25\,\text{min}$</div></foreignObject>
+  <foreignObject x="61" y="154.5" width="89" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#6b7480">$60\,\text{min}$</div></foreignObject>
+  <foreignObject x="209.5" y="154.5" width="103" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#6b7480">$140\,\text{min}$</div></foreignObject>
   <foreignObject x="404" y="154.5" width="103" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#6b7480">$110\,\text{min}$</div></foreignObject>
   <foreignObject x="379" y="198.5" width="201" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:26px;color:#6b7480">$\text{Tarkista}\ 25\,\text{min}$</div></foreignObject>
-  <line x1="31.5" y1="140" x2="31.5" y2="196" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="39.5" y1="140" x2="39.5" y2="196" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="560.5" y1="140" x2="560.5" y2="196" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
 </svg>
 
-- **Lue ja valitse, $15\,\text{min}$.** Lue kaikki tehtävät. Valitse Osasta II ne neljä ja Osasta III ne kaksi, joiden ilmiön tunnistat ja joiden kaikkiin kohtiin osaat aloittaa vastauksen.
-- **Osa I, $50\,\text{min}$.** Noin viisi minuuttia kohtaa kohti. Jos kohta ei aukea, siirry seuraavaan ja palaa siihen lopuksi.
-- **Osa II, $160\,\text{min}$.** Noin $40\,\text{min}$ tehtävää kohti.
+- **Lue ja valitse, $25\,\text{min}$.** Lue kaikki tehtävät. Valitse Osasta II ne neljä ja Osasta III ne kaksi, joiden ilmiön tunnistat ja joiden kaikkiin kohtiin osaat aloittaa vastauksen.
+- **Osa I, $60\,\text{min}$.** Noin kuusi minuuttia kohtaa kohti. Jos kohta ei aukea, siirry seuraavaan ja palaa siihen lopuksi.
+- **Osa II, $140\,\text{min}$.** Noin $35\,\text{min}$ tehtävää kohti.
 - **Osa III, $110\,\text{min}$.** Noin $55\,\text{min}$ tehtävää kohti. Aineistotehtävässä kuvaajan teko vie aikaa, joten aloita siitä.
 - **Tarkista, $25\,\text{min}$.** Käy läpi yksiköt, merkitsevät numerot ja se, että jokainen kysymys on vastattu.
 

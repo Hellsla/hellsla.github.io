@@ -43,8 +43,8 @@
    "id": "activities",
    "title": "Today's activities",
    "items": [
-    "Read how a pitch of about $4\\,\\text{min}$ is built, how to show a demo and how to answer questions. Time: $6\\,\\text{min}$.",
-    "Read how to give feedback and which route your team takes, live or recorded. Time: $4\\,\\text{min}$."
+    "Essential · Read how a pitch of about $4\\,\\text{min}$ is built, how to show a demo and how to answer questions. Time: $6\\,\\text{min}$.",
+    "Essential · Read how to give feedback and which route your team takes, live or recorded. Time: $4\\,\\text{min}$."
    ],
    "lead": "Input · $10\\,\\text{min}$. Your task for this part: decide the one thing that you want your audience to remember and write it in your notebook.",
    "ordered": true,
@@ -233,11 +233,11 @@
    "id": "work-activities",
    "title": "Today's activities, part 2: work",
    "items": [
-    "Set up and run your demo once. Time: $5\\,\\text{min}$.",
-    "Summit round: pitch and questions in your room. Time: $28\\,\\text{min}$.",
-    "Write your feedback for a partner team. Time: $8\\,\\text{min}$.",
-    "Browse the magazine and write one question. Time: $6\\,\\text{min}$.",
-    "Answer the careers questions. Time: $8\\,\\text{min}$."
+    "Essential · Set up and run your demo once. Time: $5\\,\\text{min}$.",
+    "Essential · Summit round: pitch and questions in your room. Time: $28\\,\\text{min}$.",
+    "Essential · Write your feedback for a partner team. Time: $8\\,\\text{min}$.",
+    "Recommended · Browse the magazine and write one question. Time: $6\\,\\text{min}$.",
+    "Recommended · Answer the careers questions. Time: $8\\,\\text{min}$."
    ],
    "lead": "Work · $55\\,\\text{min}$. Your task for this part: show what your team made, with evidence, and learn from the other teams.",
    "ordered": true,
@@ -666,6 +666,22 @@
   },
   {
    "type": "lista",
+   "id": "eight-shows",
+   "title": "The big question: what you can now show",
+   "lead": "Use your Mission Log, your before-and-after table, your article and your story. Choose one example from your own work for each point.",
+   "items": [
+    "Which physics I learned, and where I used it.",
+    "Which problem I worked on.",
+    "What I designed and built.",
+    "What I measured.",
+    "How my measurements changed my solution.",
+    "Who could benefit from my solution.",
+    "What I learned about working with a team in another place, or with another team in my own school if there was no partner school.",
+    "How I can explain my results in English."
+   ]
+  },
+  {
+   "type": "lista",
    "id": "exit",
    "title": "Check yourself",
    "items": [
@@ -852,6 +868,7 @@
    "blocks": [
     "wrapup",
     "selfcheck",
+    "eight-shows",
     "exit",
     "sol-check",
     "homework",

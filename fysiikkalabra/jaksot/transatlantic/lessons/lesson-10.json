@@ -43,10 +43,10 @@
    "id": "activities",
    "title": "Today's activities",
    "items": [
-    "$7\\,\\text{min}$: read what happened on Apollo 13 and how a story differs from the record.",
-    "$6\\,\\text{min}$: read how a crew breathes and how electrical power and energy are shared.",
-    "$12\\,\\text{min}$: Book Club III, first in your reading group and then in a mixed group.",
-    "$4\\,\\text{min}$: read the five questions of a failure analysis and the energy budget table."
+    "Essential · $7\\,\\text{min}$: read what happened on Apollo 13 and how a story differs from the record.",
+    "Essential · $6\\,\\text{min}$: read how a crew breathes and how electrical power and energy are shared.",
+    "Essential · $12\\,\\text{min}$: Book Club III, first in your reading group and then in a mixed group.",
+    "Essential · $4\\,\\text{min}$: read the five questions of a failure analysis and the energy budget table."
    ],
    "lead": "Input · $29\\,\\text{min}$. Your task for this part: in Figure 1, find one step where a check could have stopped the chain, and say which check.",
    "ordered": true,
@@ -423,8 +423,8 @@
    "id": "work-activities",
    "title": "Today's activities, part 2: work",
    "items": [
-    "$11\\,\\text{min}$: energy budget. Fill the table so that the systems fit the battery.",
-    "$20\\,\\text{min}$, no longer: adapter model. Sketch, build, test and improve."
+    "Essential · $11\\,\\text{min}$: energy budget. Fill the table so that the systems fit the battery.",
+    "Essential · $20\\,\\text{min}$, no longer: adapter model. Sketch, build, test and improve."
    ],
    "lead": "Work · $31\\,\\text{min}$. Your task for this part: keep the air, the navigation, the radio and the cooling running to the end of the trip, and join a square part to a round part with a few materials.",
    "ordered": true,

@@ -1,24 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 3086061e517b7a1a
+CONTENT-HASH: 41c3567558316fb3
 
 ## Blocking
-(none)
 
 ## Polish
-- inquiry.json exp-1 / exp-2 / pred-2 — in vacuum the sim only evaluates v = gt, and mass is not in it, so "massa ei vaikuta" is assumed, not found (the model answer and exp-2 feedback admit this honestly). The slot goal "kokeellisesti: eri massaisten kappaleiden putoaminen" gets its real evidence only from the Apollo story. Add one sentence to the Pohdinta or Teoria naming the Apollo 15 recording (or a real vacuum-tube experiment) as that evidence, and reword "koetulos, jonka tutkit itse" in lesson.md "Massa ei vaikuta putoamiseen" to "mallin tulos".
-- inquiry.json pred-1 — the prompt already gives "noin 10 m/s 1,0 s:n kuluttua" and the correct option states the rule in words ("kasvaa joka sekunti saman verran"); the choice is easy to pick by phrase. Rephrase options as numbers only (10 / 20 / 30 / 90 m/s) and leave the reasons to the justification box.
-- inquiry.json exp-3 — the best experiment (emergent drag result) is not marked as the key one while exp-1 and exp-2 repeat the formula; consider letting exp-1/exp-2 share one table so exp-3 gets the student's time.
-- inquiry.json check-c2, option 4 feedback — "Siksi ... Siksi" repeats; write "Siksi nopeus kasvaa joka sekunti yhtä paljon ja kuvaaja on suora."
-- lesson.md Esimerkki, Yksikkömuunnokset — the stage mixes "no conversion needed" with the m/s to km/h derivation; split the km/h part into the next stage or shorten.
+- inquiry.json pred-2 prompt — "Miten pallojen nopeudet vertautuvat toisiinsa" is hard for S2 readers — "Kumpi pallo on nopeampi, vai ovatko nopeudet samat, kun pudotuksen alusta on kulunut $3{,}0\,\text{s}$?"
+- inquiry.json simulaatio `calc` — "rajanopeus" is explained in one sentence, but "keskimäärin" and "lähestyy" are not — add a short example, e.g. "ilma ei anna pallon nopeuden kasvaa tämän yli".
+- inquiry.json pred-1 — the prompt already gives $10\,\text{m/s}$ at $1{,}0\,\text{s}$, so the options differ only in how the speed grows; this works as a model prediction. Ask the student to give a reason ("justify" is on), not only to pick.
+- inquiry.json exp-1 — in a vacuum the sim only computes $v = g\,t$, so it cannot refute the prediction. The conclusion's model answer says this honestly. Optionally add one line to the exp-1 intro saying the real evidence is the Moon experiment.
+- lesson.md Yleinen virhekäsitys — "samankokoisista kappaleista kevyttä" is heavy. Split it: "Ilmanvastus hidastaa kevyttä kappaletta enemmän. Tämä pätee, kun kappaleet ovat yhtä isoja."
 
 ## Checked
-- Opening Apollo question is answered (reflect, check-3); prerequisite retrieval (s : t, Kuun vasara) fits; goals v = gt, slope g, mass in vacuum vs air covered, no forces or energy.
-- Predictions can be argued before evidence; each wrong option's feedback repairs a specific misconception (constant speed, slowing, growing increments, heavier faster).
-- Exp-3 (air) gives a result that emerges from the drag model (0,1 kg about 10,5 m/s vs 10 kg about 37,5 m/s) and can contradict the "massa ei vaikuta ilmassakaan" belief.
-- Model values are labelled as model values throughout; model assumptions stated.
-- Worked example: seven stages, km/h conversion derived by substitution, 2 s.f. reasoning; reasonableness check uses the graph.
-- Etsi virhe (g taken as speed), planet-g transfer and km/h to s check have real mistake feedback and complete solutions.
-- Exit ticket tests v = gt with a new g and proportionality.
-- Figures: free-fall figure at 390 px legible, s-scale and arrows to scale; option figures in the checks need the graph to answer.
-- 390 px sim capture: controls, graph and readout understandable.
-- Finnish clear; units LaTeX. Hash matched packet.
+- Path: hook, then retrieval ($s : t$), then predictions, then three experiments, then theory, then example, then checks. It follows from fy1-5 and reaches both slot goals: the linear model $v = g\,t$ and mass in free fall.
+- The opening question is answered only after the commitment (pred-1 and pred-2 are revealed after at least 3 rows). The hero shows the Moon result but not the reason, and the hook already states the fact.
+- Variable control is right: exp-1 varies only $t$, exp-2 only $m_\text{B}$ with air off, exp-3 only $m_\text{B}$ with air on and equal sizes. The 390 and 1280 px captures show locked controls marked "(vakio)".
+- Exp-3 can refute: air and mass give real differences. I checked the model answer ($10{,}5$ and $37{,}5\,\text{m/s}$ at $4\,\text{s}$) against the quadratic-drag spec and it holds.
+- Each option's feedback repairs its own misconception, and the numeric mistakes (19,6, 29,4, 22,2, 11,0) are real slips. The error-spotting task targets "g is a speed".
+- The worked example has seven stages, one step each, symbols first, unit conversion explained, significant figures and a reasonableness check. It does not repeat the exercises' contexts.
+- Figures: the free-fall figure at 390 px is legible and to scale. Colour is paired with labels. The check-1 figures duplicate their option text, which is fine. The lab at 1280 px puts the sim beside the experiments, with usage, model and calculation behind closed boxes.
+- Phone: the sim, controls and table fit at 390 px, and nothing is clipped in the captures I opened.
+- Finnish: case after number and unit is correct ($3{,}0\,\text{s}$:n), and glossary terms are used consistently. The level is mostly suitable for S2, apart from the items above.
+- Workload: one lesson. The optional items (data, reflect, error-spotting, transfer) can be skipped. Exit ticket: $g$ on the Moon with a ratio to Earth tests the core idea.

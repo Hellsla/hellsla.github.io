@@ -1,16 +1,27 @@
 VERDICT: PASS
-CONTENT-HASH: fdd3de0dad45591b
+CONTENT-HASH: 21b8f80214c3e906
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md, second-law paragraph — "(both in kelvins)" is correct but a little loose; "(both as temperatures in kelvins)" or "with both temperatures in kelvins" would read more cleanly.
-- [Minor] fig-5 (V,p graph) — the description could say "schematic, not to scale" (carried over from the previous report).
+- [Minor] sim state B-jaahdytys (extra-6, 1280 px) — The status line says "heating" while the gas is cooling in cold water (blue arrows, blue p-V segment). It is existing text and a graphics-only change cannot cause it, so it is not a regression. Use a neutral or state-specific word ("cooling") later.
+- [Minor] sim state A-paluu (extra-4, 390 px) — The red and blue segments meet at the marker with overlapping halos, so the transition is slightly busy. It stays legible and needs no fix.
+- [Minor] fig-5 (V,p graph) — The description could say "schematic, not to scale" (carried over from the previous report).
 
 ## Checked
-- Delta: the one added phrase "(both in kelvins)" in the second-law paragraph, read in theory-1280-1. The paragraph sits beside the heat-engine figure and the layout is intact (no gap, no clipping, no overlap).
-- heat-engine figure in theory-1280-1 (labels $T_1$, $T_2$, $Q_1$, $Q_2$, $W$ legible, arrows distinct) and fig-5-390 (graph readable, axes carry quantity and unit); both unchanged, teacher-approved.
-- The change is wording only and has no numbers, units or symbols in plain text.
+- Delta: only sim.js drawing changed (backdrop, cylinder, graph), with no text, label or position changes. I judged it from the captures under content/en/FY3/fy3-11/review/shots/.
+- Opened at readable size:
+  - extra-1-alku-390
+  - extra-2-lammitys-1280
+  - extra-3-ylhaalla-390
+  - extra-4-A-paluu-390
+  - extra-5-A-valmis-1280
+  - extra-6-B-jaahdytys-1280
+  - extra-8-B-lisays-390
+  - extra-9-B-valmis-1280
+- Every state is cleanly drawn: the piston, rod and weights are intact and nothing is clipped or overlapping. The p-V graph keeps quantities and units on its axes (p (kPa), V (l)), its ticks and the shaded work area. Heat flow reads correctly: red arrows and hot plate for Q in, blue arrows and cold water for Q out.
+- Project colours are intact: red Q, purple ΔU, amber work, blue Q₂. Hatched and solid areas are distinguishable. The readout bars and their LaTeX labels are unchanged.
+- I did not open the earlier text and figure captures; the diff touches none of them.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 5 · accessibility 4
