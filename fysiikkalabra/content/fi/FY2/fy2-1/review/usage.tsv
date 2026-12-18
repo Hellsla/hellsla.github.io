@@ -34,3 +34,13 @@ date	lesson	course	agent	stage	model	effort	mode	round	tokens	input	output	cache
 2026-12-09T17:41Z	fy2-1	FY2	science-reviewer	review	claude-opus-5-5	medium	batch/6	1	114826	3	2032	95803	16988	17188	9	103	18		0.1447	transcript	145e2f703e09
 2026-12-09T17:41Z	fy2-1	FY2	pedagogy-reviewer	review	claude-sonnet-5-5	medium	batch/6	1	32878	2	1240	23594	8042	8144	6	61	6		0.0372	transcript	60db27af54de
 2026-12-09T17:41Z	fy2-1	FY2	orchestrator	orchestrate	claude-sonnet-5-5		session	2	21319990	269	43807	21021158	254756	279618	110	9126	105		5.6619	transcript	eb25f239ac98
+2026-12-17T21:18Z	fy2-1	FY2	pedagogy-reviewer	review	claude-sonnet-5-5	medium	full	1	335756	12	4921	269795	61028	67823	6	3060	12		0.2558	transcript	c5d2312eb80c
+2026-12-17T21:18Z	fy2-1	FY2	science-reviewer	review	claude-opus-5-5	medium	full	1	727127	18	6700	632526	87883	95033	9	3088	11		0.7000	transcript	d4b4bfc974f0
+2026-12-17T21:18Z	fy2-1	FY2	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	248117	10	1852	192763	53492	61052	5	2954	9		0.1908	transcript	3ee65be32d4e
+2026-12-17T21:18Z	fy2-1	FY2	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	245411	10	1960	190674	52767	60296	5	3072	8		0.1897	transcript	f57a0e09bad1
+2026-12-17T21:18Z	fy2-1	FY2	pedagogy-reviewer	review	claude-sonnet-5-5	medium	full	1	300989	10	6400	227667	66912	74035	5	2992	8		0.2768	transcript	6868ac640ab6
+2026-12-17T21:18Z	fy2-1	FY2	science-reviewer	review	claude-opus-5-5	medium	full	1	573598	14	9049	470728	93807	100942	7	3019	9		0.7442	transcript	78a8ffcdd074
+2026-12-17T21:18Z	fy2-1	FY2	science-reviewer	review	claude-opus-5-5	medium	full	1	721760	20	10914	614736	96090	103367	9	3191	9		0.8218	transcript	25ac2eeeddbb
+2026-12-17T21:18Z	fy2-1	FY2	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	302688	20	2662	259819	40187	47902	9	3047	12		0.1791	transcript	4a5183e18852
+2026-12-17T21:18Z	fy2-1	FY2	pedagogy-reviewer	review	claude-sonnet-5-5	medium	full	1	231068	12	2976	164442	63638	70579	5	3096	7		0.2218	transcript	b1ec35380e2c
+2026-12-17T21:18Z	fy2-1	FY2	orchestrator	orchestrate	claude-fable-5-2		session	1	8429640	95	31043	8242318	156184	223505	46	3723	50		6.7374	transcript	585b1d610458

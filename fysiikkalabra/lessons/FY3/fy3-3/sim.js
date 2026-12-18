@@ -91,20 +91,72 @@ new p5((p) => {
 
     const k = Math.max(1, 600 / (document.getElementById('sim-root').clientWidth || 600));
     const ts = (n) => Math.round(n * k);
-    p.background(250);
-    // box with the right wall as a piston
-    p.stroke(60); p.strokeWeight(3); p.noFill(); p.line(BOX.x, top, BOX.x, bottom); p.line(BOX.x, top, right, top); p.line(BOX.x, bottom, right, bottom);
-    p.strokeWeight(8); p.line(right, top - 6, right, bottom + 6);
-    p.noStroke(); p.fill(26, 77, 46);
-    for (const q of parts) p.circle(q.x, q.y, 2 * R);
-    p.fill(90); p.textAlign(p.CENTER); p.textSize(ts(12)); p.text(`$V = ${tx(V, 1)}\\,\\text{dm}^3$`, BOX.x + W / 2, bottom + ts(20));
-    // thermometer on the right
+    scene(T, V, v, W, right, top, bottom, ts);
+  };
+
+  // --- the picture: lab wall, a glass cylinder with a metal end and a piston on a rod, glossy particles with
+  // short speed streaks (length proportional to the speed), a glass thermometer. Only drawing: no state is changed. ---
+  const END = BOX.x + PX * 2 + 2 * R + 14;                     // open end of the glass tube (just past the piston at 2,00 dm³)
+  let dot = null;                                             // one glossy particle, drawn once and stamped 80 times
+  function scene(T, V, v, W, right, top, bottom, ts) {
+    const c = p.drawingContext, hot = (T - 100) / 500;        // 0 at 100 K … 1 at 600 K, only for the faint tint of the gas
+    // wall with a window's light falling across it
+    grect(0, 0, 600, 400, [[226, 234, 244], [240, 245, 250], [249, 250, 252]], false, 0);
+    c.save(); const wl = c.createLinearGradient(120, 0, 520, 400); wl.addColorStop(0, 'rgba(255,255,255,0)'); wl.addColorStop(0.5, 'rgba(255,255,255,0.6)'); wl.addColorStop(1, 'rgba(255,255,255,0)');
+    c.fillStyle = wl; c.beginPath(); c.moveTo(300, 0); c.lineTo(470, 0); c.lineTo(250, 400); c.lineTo(80, 400); c.closePath(); c.fill(); c.restore();
+    // shadows on the wall: the cylinder with its end block, the thermometer
+    p.noStroke(); p.fill(60, 80, 110, 24); p.rect(BOX.x - 8, top - 2, END - BOX.x + 18, BOX.h + 12, 8);
+    p.fill(60, 80, 110, 22); p.rect(538, 76, 16, 220, 8); p.circle(546, 310, 30);
+    // the gas space behind the glass: a faint tint from cool to warm with the temperature, the empty part of the tube paler
+    p.fill(232 + 20 * hot, 240 - 2 * hot, 250 - 26 * hot); p.rect(BOX.x, top, W, BOX.h);
+    p.fill(244, 247, 250, 210); p.rect(right, top, END - right, BOX.h);
+    // glare on the glass along the top of the tube (under the particles, so that none is washed out)
+    c.save(); const gl = c.createLinearGradient(0, top, 0, top + 34); gl.addColorStop(0, 'rgba(255,255,255,0.75)'); gl.addColorStop(1, 'rgba(255,255,255,0)');
+    c.fillStyle = gl; c.fillRect(BOX.x, top + 4, END - BOX.x, 30); c.restore();
+    // particles: a speed streak behind each (clipped to the gas space), then the glossy ball
+    if (!dot) {
+      dot = document.createElement('canvas'); dot.width = dot.height = 40; const d = dot.getContext('2d');
+      const gr = d.createRadialGradient(15, 13, 1.5, 20, 20, 17); gr.addColorStop(0, 'rgb(150,214,170)'); gr.addColorStop(0.5, 'rgb(26,77,46)'); gr.addColorStop(1, 'rgb(14,46,27)');
+      d.fillStyle = gr; d.beginPath(); d.arc(20, 20, 17, 0, 2 * Math.PI); d.fill();
+      d.fillStyle = 'rgba(255,255,255,0.8)'; d.beginPath(); d.ellipse(14, 12.5, 4.4, 2.8, -0.6, 0, 2 * Math.PI); d.fill();
+    }
+    c.save(); c.beginPath(); c.rect(BOX.x, top, W, BOX.h); c.clip();
+    c.strokeStyle = 'rgba(26,77,46,0.28)'; c.lineWidth = 3.2; c.lineCap = 'round'; c.beginPath();
+    for (const q of parts) { c.moveTo(q.x - q.vx * v * 0.085, q.y - q.vy * v * 0.085); c.lineTo(q.x, q.y); }
+    c.stroke(); c.restore();
+    for (const q of parts) c.drawImage(dot, q.x - R - 0.7, q.y - R - 0.7, 2 * R + 1.4, 2 * R + 1.4);
+    // piston (its left face is the moving wall at x = right), seal grooves, rod and handle
+    grect(right + 10, (top + bottom) / 2 - 6, 40, 12, [[196, 202, 210], [236, 240, 244], [128, 136, 146]], false, 2);
+    grect(right + 48, (top + bottom) / 2 - 30, 11, 60, [[96, 104, 114], [60, 66, 74], [38, 42, 48]], true, 4);
+    grect(right, top, 11, BOX.h, [[112, 120, 130], [214, 220, 228], [150, 158, 168], [84, 92, 102]], true, 1.5);
+    p.stroke(60, 66, 74, 150); p.strokeWeight(1); p.line(right + 3.5, top + 1, right + 3.5, bottom - 1); p.line(right + 7.5, top + 1, right + 7.5, bottom - 1);
+    p.stroke(60); p.strokeWeight(3); p.line(right, top, right, bottom);
+    // glass walls of the tube (above and below), their rim at the open end, the metal block that closes the left end
+    for (const y of [top - 7, bottom]) { grect(BOX.x - 2, y, END - BOX.x + 2, 7, [[236, 244, 250], [196, 214, 230], [222, 234, 244]], false, 0); }
+    p.stroke(60); p.strokeWeight(3); p.line(BOX.x, top, END, top); p.line(BOX.x, bottom, END, bottom);
+    p.strokeWeight(1.2); p.stroke(60, 60, 60, 150); p.line(BOX.x, top - 7, END, top - 7); p.line(BOX.x, bottom + 7, END, bottom + 7);
+    grect(END - 1, top - 9, 5, 11, [[170, 180, 192], [110, 120, 132]], false, 1.5); grect(END - 1, bottom - 2, 5, 11, [[170, 180, 192], [110, 120, 132]], false, 1.5);
+    grect(BOX.x - 14, top - 11, 14, BOX.h + 22, [[104, 112, 122], [206, 212, 220], [140, 148, 158], [78, 86, 96]], true, 3);
+    p.stroke(60); p.strokeWeight(3); p.line(BOX.x, top, BOX.x, bottom);
+    p.noStroke(); p.fill(90); p.textAlign(p.CENTER); p.textSize(ts(12)); p.text(`$V = ${tx(V, 1)}\\,\\text{dm}^3$`, BOX.x + W / 2, bottom + ts(20));
+    // thermometer on the right: glass tube with a glare, scale marks every 100 K, red liquid, glossy bulb
     const thx = 540, ty = 70, th = 220, level = th * (T - 100) / 500;
     p.stroke(60); p.strokeWeight(2); p.fill(255); p.rect(thx - 8, ty, 16, th, 8);
-    p.noStroke(); p.fill(200, 60, 40); p.rect(thx - 6, ty + th - level - 2, 12, level + 2, 6); p.circle(thx, ty + th + 12, 30);
-    p.fill(90); p.textAlign(p.RIGHT); p.textSize(ts(11)); p.text('$600\\,\\text{K}$', thx - 14, ty + ts(8)); p.text('$100\\,\\text{K}$', thx - 14, ty + th);   // scale labels left of the tube, so they are not clipped
+    grect(thx - 6, ty + th - level - 2, 12, level + 2, [[226, 96, 70], [200, 60, 40], [150, 38, 26]], true, 0);
+    p.noStroke(); p.fill(255, 255, 255, 150); p.rect(thx - 4.5, ty + 6, 2.5, th - 12, 2);
+    p.stroke(60); p.strokeWeight(1.2); for (let i = 0; i <= 5; i++) p.line(thx + 9, ty + th - th * i / 5, thx + (i % 5 ? 14 : 17), ty + th - th * i / 5);
+    c.save(); const bg = c.createRadialGradient(thx - 5, ty + th + 7, 2, thx, ty + th + 12, 15); bg.addColorStop(0, 'rgb(255,150,120)'); bg.addColorStop(0.5, 'rgb(200,60,40)'); bg.addColorStop(1, 'rgb(138,34,22)');
+    c.fillStyle = bg; c.strokeStyle = 'rgb(60,60,60)'; c.lineWidth = 2; c.beginPath(); c.arc(thx, ty + th + 12, 15, 0, 2 * Math.PI); c.fill(); c.stroke();
+    c.fillStyle = 'rgba(255,255,255,0.8)'; c.beginPath(); c.ellipse(thx - 6, ty + th + 6, 3.6, 2.2, -0.6, 0, 2 * Math.PI); c.fill(); c.restore();
+    p.noStroke(); p.fill(90); p.textAlign(p.RIGHT); p.textSize(ts(11)); p.text('$600\\,\\text{K}$', thx - 14, ty + ts(8)); p.text('$100\\,\\text{K}$', thx - 14, ty + th);   // scale labels left of the tube, so they are not clipped
     p.textAlign(p.CENTER); p.text(`$${T}\\,\\text{K}$`, thx, ty + th + ts(46));
-  };
+  }
+  // gradient fill (raw canvas, inside save/restore so p5's own fill state is untouched) with a thin outline
+  function grect(x, y, w, h, stops, horiz, r = 4) {
+    const c = p.drawingContext; c.save(); const gr = c.createLinearGradient(x, y, horiz ? x + w : x, horiz ? y : y + h);
+    stops.forEach((s, i) => gr.addColorStop(i / (stops.length - 1), `rgb(${s.map((q) => Math.min(255, Math.round(q))).join(',')})`));
+    c.fillStyle = gr; c.strokeStyle = r ? 'rgba(0,0,0,0.35)' : 'rgba(0,0,0,0)'; c.lineWidth = 1; c.beginPath(); c.roundRect(x, y, w, h, r); c.fill(); c.stroke(); c.restore();
+  }
 
   const tx = (x, d) => x.toFixed(d).replace('.', '{,}');
   const fi = (x, d) => x.toFixed(d).replace('.', ',').replace('-', '−');   // Finnish decimal comma and minus sign
