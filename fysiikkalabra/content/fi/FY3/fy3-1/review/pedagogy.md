@@ -1,23 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: aa80cdc6b5a12202
+CONTENT-HASH: d0adac9f9c5840c1
 
 ## Blocking
 (none)
 
 ## Polish
-- inquiry.json simulaatio / sim readout (fy3-1-sim-390.png) — the visible lines "Massa on sama kaikkialla. Vain paino muuttuu, koska vuorovaikutus taivaankappaleen kanssa on erilainen" and the bar-scale sentence state the lesson's conclusion in plain view while the student is still testing pred-2 and writing the johtopäätös; the house rule also wants explanations behind the named boxes — move both lines into Laskennan selitys / Mallin oletukset and keep only "m (sama kaikkialla)", g and G on the canvas text.
-- inquiry.json exp-1 — the sim only computes G = mg, so "paino kolminkertaistuu" is confirmed by arithmetic; this is declared honestly in the model answer, but the optional kalibrointi table (real spring behaviour, proportionality) is where the physics shows. Consider marking exp-1 as the quick one and keeping the weight on exp-2 and kalibrointi.
-- inquiry.json check-2 — titled "Kuvaaja ja laskeminen" but the student sees no graph, only one described point; either use the weight-mass figure (`"figure"`, a variant without the answer) or rename "Laskutehtävä".
-- lesson.md:153 — the ISS caption ("asema ja astronautti putoavat yhdessä Maan ympäri") touches weightlessness, outside the slot's G = mg and force-as-interaction scope; shorten to "Maa vetää häntä puoleensa myös siellä".
-- lesson.md:233 — Yleinen virhekäsitys: the bathroom-scale sentence is a good point but long; split it into its own paragraph.
+- inquiry.json (explain-kriteerit, johtopäätös) — the removed criterion "Erotin simulaation laskemat arvot mittauksista" leaves the model-value versus measurement distinction unassessed; fine for the slot, but if the course wants it kept, assess it in the optional kalibrointi task instead.
+- The earlier Polish items (sim readout lines that state the conclusion, check-2 title without a graph, ISS caption, long virhekäsitys sentence) are not touched by this diff and still stand as optional.
 
 ## Checked
-- Path: spring proportionality (FY1 retrieval) → weight as interaction measure → mass vs weight → G = mg; hook question answered in the Kaava section and check-3, nothing beyond the slot (no motion, no Newton).
-- Predictions 1 and 2 are arguable before evidence; every wrong option names a real misconception (difference not ratio, mass changes, weight depends on place only, atmosphere); each experiment locks the other variable and can refute them.
-- Feedback repairs the misconception rather than restating the answer (pr-verrannollisuus, virhe, siirto mistakes).
-- Staged example: seven stages, one step each, symbols before numbers, reasonableness check present.
-- Figures: weight-mass graph legible at 390 px with the lines labelled directly (colour not alone); sim at 390 px readable, nothing clipped.
-- Workload fits one lesson: core path two predictions, two experiments, one example, three checks; extras are optional.
-- Exit ticket tests the core idea (direct proportionality of extension and force) with a worked answer.
-- Finnish: glossary terms correct (paino, massa, voimamittari, putoamiskiihtyvyys), case endings after number+unit correct.
-- Exercises were not judged (reviewed apart).
+- Diff is two removed self-assessment criteria; no question, option, feedback, figure or number changed.
+- Remaining criteria in both explain tasks are observable (mass vs weight, unit, G = mg, Kuun g about one sixth) and match what the questions ask.
+- The model answers still state the removed ideas (spring stretches one sixth; sim values are model values), so no criterion is left without support and nothing is disclosed earlier.
+- Removing a criterion that the question did not ask for ("voimamittari mittaa painoa") makes the rubric fairer to the astronaut-comparison question.
+- Workload and learning path unchanged from the version I passed.

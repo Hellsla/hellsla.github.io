@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 809ac7964f2339ff
+CONTENT-HASH: bb3c144358af50f0
 
 ## Blocking
 
 ## Polish
-- [Minor] sim readout, 390 px — the line "Palkkikaavion asteikko 0–248 N on tämän massan paino Jupiterissa" is read on Kuu, Mars and Maa as well; it is correct but heavy for S2 readers — consider "Palkkikaavion suurin arvo on tämän massan paino Jupiterissa." (optional)
+- [Minor] sim readout, 390 px — the line "Palkkikaavion asteikko 0–248 N on tämän massan paino Jupiterissa" is heavy for S2 readers on other bodies; consider "Palkkikaavion suurin arvo on tämän massan paino Jupiterissa." (optional, carried from the previous report)
 
 ## Checked
-- Delta (sim.js depth drawing; images are teacher-approved, lesson.md only approved figures): extra-fy3-1-390-jup100-koko, -390-maa10-koko, -fi-390-mars60, -fi-390-kuu10, fy3-1-sim-1280 (Maa 10 kg, Mars 60 kg, Kuu 10 kg, Jupiter 100 kg).
-- Horizon, surface details, shadows, white card behind the bars, shading of spring and weight: legible, no overlap; weight label, G arrow, pointer, bar values and legend unchanged and readable; colour meaning kept (force red); LaTeX labels and units intact; readout under the canvas does not overflow at 390 px.
+- Delta (inquiry.json: two self-check items removed from the Testaa ja arvioi lists, wording only; no figure, formula or number changed).
+- Opened fy3-1-stage-tarkista-390-3 and fy3-1-open-tarkista-1280-3 and -4: the remaining self-assessment items (numbered 1-3) render in order, the five coloured level buttons sit on one row at 1280 px and wrap cleanly at 390 px, nothing clipped, no gap left by the removed items; worked solution above renders correctly (KaTeX, aligned chain, units upright).
 - Hash recomputed with --lang fi-easy: matches the packet.
 
 ## Scores
