@@ -110,28 +110,48 @@ new p5((p) => {
 
   // --- the situation picture: the lab wall, the track on the bench with its scale, the winches, the cart, v and a beside it ---
   function situation(M, x, v, fh) {
-    grect(0, 0, W, TOP, [[240, 244, 248], [225, 232, 240]], 0);
-    grect(0, TOP, W, 46, [[233, 201, 138], [217, 178, 106]], 0);
-    p.noStroke(); p.fill(196, 204, 212); p.rect(X0, TOP, 2 * PX, 7);       // the aluminium track
+    const c = p.drawingContext;
+    grect(0, 0, W, TOP, [[244, 247, 250], [232, 238, 245], [218, 227, 237]], 0);
+    p.stroke(255, 255, 255, 150); p.strokeWeight(1); for (let xx = 58; xx < W; xx += 116) p.line(xx, 0, xx, TOP - 14);      // wall panels
+    grect(0, TOP - 14, W, 14, [[226, 232, 240], [204, 213, 224]], 0);                                                    // the splashback behind the bench
+    grect(0, TOP, W, 46, [[240, 212, 152], [226, 190, 120], [204, 164, 94]], 0);                                         // the bench: wood, lit from above
+    p.stroke(169, 122, 53, 70); p.strokeWeight(1); for (let i = 0; i < 9; i++) { const xx = (i * 97 + 30) % W, yy = TOP + 24 + (i * 7) % 18; p.line(xx, yy, Math.min(W, xx + 52), yy); }   // grain
+    p.stroke(255, 255, 255, 150); p.line(0, TOP + 1, W, TOP + 1);
+    c.save(); const ts = c.createLinearGradient(0, TOP + 7, 0, TOP + 11); ts.addColorStop(0, 'rgba(31,41,51,0.25)'); ts.addColorStop(1, 'rgba(31,41,51,0)'); c.fillStyle = ts; c.fillRect(X0, TOP + 7, 2 * PX, 4); c.restore();   // the track's shadow on the bench
+    grect(X0, TOP, 2 * PX, 7, [[236, 240, 244], [196, 204, 212], [150, 160, 172]], 0);                                    // the aluminium track
     p.stroke(138, 150, 163); p.strokeWeight(1.5); p.line(X0, TOP + 3.5, X0 + 2 * PX, TOP + 3.5);
+    p.stroke(255, 255, 255, 200); p.strokeWeight(1); p.line(X0, TOP + 1, X0 + 2 * PX, TOP + 1);
     p.stroke(...INKC); p.strokeWeight(1);                                  // the scale on the bench edge: 0,1 m ticks
     for (let i = 0; i <= 20; i++) { const xx = X0 + i * PX / 10; p.line(xx, TOP + 9, xx, TOP + (i % 5 ? 14 : 20)); }
-    for (const [s, xm] of [['$0$', 0], ['$1{,}0\\,\\text{m}$', 1], ['$2{,}0$', 2]]) lab(s, X0 + xm * PX, TOP + 34, 'c', fh, INKC);
+    for (const [s, xm] of [['$0$', 0], [`$1${DEC}0\\,\\text{m}$`, 1], [`$2${DEC}0$`, 2]]) lab(s, X0 + xm * PX, TOP + 34, 'c', fh, INKC);
     for (const [wx, on] of [[3, M.dir < 0], [X0 + 2 * PX + 4, M.dir > 0]]) {           // the winches; the pulling one has a lit lamp
-      grect(wx, TOP - 30, 15, 34, [[134, 142, 150], [96, 104, 112]], 3);
-      p.noStroke(); p.fill(on && M.F > 0 ? 43 : 160, on && M.F > 0 ? 138 : 160, on && M.F > 0 ? 62 : 160); p.circle(wx + 7.5, TOP - 22, 6);
-      p.fill(70); p.circle(wx + 7.5, TOP - 9, 9);
+      const lit = on && M.F > 0;
+      c.save(); const hg = c.createLinearGradient(wx, 0, wx + 15, 0); hg.addColorStop(0, 'rgb(104,112,122)'); hg.addColorStop(0.35, 'rgb(170,178,188)'); hg.addColorStop(1, 'rgb(84,92,102)');
+      c.fillStyle = hg; c.strokeStyle = 'rgba(0,0,0,0.45)'; c.lineWidth = 1; c.beginPath(); c.roundRect(wx, TOP - 30, 15, 34, 3); c.fill(); c.stroke(); c.restore();
+      p.noStroke();
+      if (lit) { p.fill(43, 138, 62, 60); p.circle(wx + 7.5, TOP - 22, 13); }
+      p.fill(lit ? 43 : 160, lit ? 138 : 160, lit ? 62 : 160); p.circle(wx + 7.5, TOP - 22, 6);
+      p.fill(255, 255, 255, lit ? 200 : 110); p.circle(wx + 6.6, TOP - 22.9, 2);
+      p.fill(52, 56, 62); p.circle(wx + 7.5, TOP - 9, 9); p.fill(150, 158, 168); p.circle(wx + 7.5, TOP - 9, 4.5); p.fill(60, 64, 70); p.circle(wx + 7.5, TOP - 9, 1.8);   // the drum
     }
     const cx = X0 + PX * x, top = TOP - 26;
     if (M.F > 0) {                                                          // the string from the cart to the pulling winch
       p.stroke(120, 90, 50); p.strokeWeight(1.5 * U);
       if (M.dir > 0) p.line(cx + 18, top + 8, X0 + 2 * PX + 11, top + 8); else p.line(cx - 18, top + 8, 10, top + 8);
     }
-    grect(cx - 18, top, 36, 17, [[120, 160, 200], [60, 100, 150]], 3);
-    p.noStroke(); p.fill(31, 41, 51); p.circle(cx - 10, TOP - 5, 10); p.circle(cx + 10, TOP - 5, 10);
-    p.fill(196, 204, 212); p.circle(cx - 10, TOP - 5, 4); p.circle(cx + 10, TOP - 5, 4);
+    c.save(); c.translate(cx, TOP + 0.5); c.scale(1, 0.14); const sh = c.createRadialGradient(0, 0, 2, 0, 0, 25); sh.addColorStop(0, 'rgba(0,0,0,0.45)'); sh.addColorStop(1, 'rgba(0,0,0,0)');
+    c.fillStyle = sh; c.beginPath(); c.arc(0, 0, 25, 0, 2 * Math.PI); c.fill(); c.restore();                              // the cart's shadow on the track
+    grect(cx - 18, top, 36, 17, [[150, 190, 228], [96, 140, 190], [52, 92, 142]], 3);                                     // the cart: glossy blue body
+    p.stroke(255, 255, 255, 170); p.strokeWeight(1.4); p.line(cx - 14, top + 3, cx + 14, top + 3);
+    const rot = x * PX / 5;                                                 // the wheels roll without slipping (radius 5 px)
+    for (const wx of [cx - 10, cx + 10]) {
+      p.noStroke(); p.fill(31, 41, 51); p.circle(wx, TOP - 5, 10);
+      c.save(); const rg = c.createRadialGradient(wx - 0.8, TOP - 5.8, 0.3, wx, TOP - 5, 3); rg.addColorStop(0, 'rgb(250,252,254)'); rg.addColorStop(1, 'rgb(176,186,198)'); c.fillStyle = rg; c.beginPath(); c.arc(wx, TOP - 5, 2.6, 0, 2 * Math.PI); c.fill(); c.restore();
+      p.stroke(70, 78, 88); p.strokeWeight(1.1); p.line(wx - 2.2 * Math.cos(rot), TOP - 5 - 2.2 * Math.sin(rot), wx + 2.2 * Math.cos(rot), TOP - 5 + 2.2 * Math.sin(rot));
+    }
     const nb = Math.round((M.m - 0.5) / 0.25);                              // mass blocks of 0,25 kg on a 0,50 kg cart
-    for (let i = 0; i < nb; i++) grect(cx - 15 + (i % 2) * 16, top - 10 - Math.floor(i / 2) * 10, 14, 9, [[160, 166, 172], [100, 106, 112]], 1);
+    for (let i = 0; i < nb; i++) { const bx = cx - 15 + (i % 2) * 16, by = top - 10 - Math.floor(i / 2) * 10;
+      grect(bx, by, 14, 9, [[206, 212, 218], [150, 157, 164], [98, 104, 110]], 1); p.stroke(255, 255, 255, 170); p.strokeWeight(1); p.line(bx + 2, by + 2, bx + 12, by + 2); }
     motion(cx, 86, v, 18, BLUE, '$\\overline{v}$', fh);
     if (t > 0) motion(cx, 58, M.a, 12, ORANGE, '$\\overline{a}$', fh);
     const ty = narrow ? fh + 2 : 22;
@@ -142,8 +162,8 @@ new p5((p) => {
     if (Math.abs(val) < 0.02) return;
     const dir = Math.sign(val), room = dir > 0 ? W - 8 - x0 : x0 - 6;
     const L = dir * Math.max(10, Math.min(Math.abs(val) * scale, room)), x2 = x0 + L;
-    p.stroke(...col); p.strokeWeight(2.5 * U); p.line(x0, y, x2, y);
-    p.line(x2, y, x2 - dir * 8 * U, y - 5 * U); p.line(x2, y, x2 - dir * 8 * U, y + 5 * U);
+    const shaft = () => { p.line(x0, y, x2, y); p.line(x2, y, x2 - dir * 8 * U, y - 5 * U); p.line(x2, y, x2 - dir * 8 * U, y + 5 * U); };
+    p.stroke(255, 255, 255, 215); p.strokeWeight(5.5 * U); shaft(); p.stroke(...col); p.strokeWeight(2.5 * U); shaft();   // on a white edge
     p.textSize(fh); const w = p.textWidth(name);
     if (dir > 0 ? x2 + 6 + w < W - 6 : x2 - 6 - w > 0) lab(name, x2 + dir * 6, y + fh * 0.36, dir > 0 ? 'l' : 'r', fh, col);
     else lab(name, x0 - dir * 6, y + fh * 0.36, dir > 0 ? 'r' : 'l', fh, col);
@@ -152,9 +172,10 @@ new p5((p) => {
   // --- the force diagram: the cart as a plain rectangle; G from the centre, N from the bottom face beside it, the pull from the side ---
   function diagram(M, fh) {
     p.noStroke(); p.fill(255);
-    if (narrow) { p.rect(0, 0, 600, HN.dia); p.stroke(220); p.strokeWeight(1); p.line(0, 0, 600, 0); lab(__('voimakuvio'), 10, fh + 2, 'l', fh, INKC); }
-    else { p.rect(406, 0, 194, 400); p.stroke(220); p.strokeWeight(1); p.line(406, 0, 406, 400); lab(__('voimakuvio'), 414, 22, 'l', fh, INKC); }
-    p.fill(246, 241, 230); p.stroke(...INKC); p.strokeWeight(2); p.rect(D.x - D.w / 2, D.y - D.h / 2, D.w, D.h);
+    if (narrow) { p.rect(0, 0, 600, HN.dia); shade(0, 0, 600, 7, false); p.stroke(220); p.strokeWeight(1); p.line(0, 0, 600, 0); lab(__('voimakuvio'), 10, fh + 2, 'l', fh, INKC); }
+    else { p.rect(406, 0, 194, 400); shade(406, 0, 7, 400, true); p.stroke(220); p.strokeWeight(1); p.line(406, 0, 406, 400); lab(__('voimakuvio'), 414, 22, 'l', fh, INKC); }
+    grect(D.x - D.w / 2, D.y - D.h / 2, D.w, D.h, [[251, 248, 240], [240, 234, 220]], 0);
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(2); p.rect(D.x - D.w / 2, D.y - D.h / 2, D.w, D.h);
     arrow([D.x, D.y], [0, -M.G], '$\\overline{G}$', fh, [fh * 0.9, -fh * 0.6]);
     arrow([D.x - 14, D.y + D.h / 2], [0, M.G], '$\\overline{N}$', fh, [0, -14]);
     if (M.F > 0) arrow([D.x + M.dir * D.w / 2, D.y - 4], [M.Fx, 0], '$\\overline{F}$', fh, [M.dir * 16, 0]);
@@ -163,9 +184,14 @@ new p5((p) => {
     const x2 = at[0] + vec[0] * S, y2 = at[1] - vec[1] * S, L = Math.hypot(x2 - at[0], y2 - at[1]);
     if (L < 1) return;
     const a = Math.atan2(y2 - at[1], x2 - at[0]), H = Math.min(11 * U, L * 0.7);
-    p.stroke(...RED); p.strokeWeight(3.5 * U); p.line(at[0], at[1], x2 - H * 0.8 * Math.cos(a), y2 - H * 0.8 * Math.sin(a));
-    p.noStroke(); p.fill(...RED);
-    p.triangle(x2, y2, x2 - H * Math.cos(a - 0.4), y2 - H * Math.sin(a - 0.4), x2 - H * Math.cos(a + 0.4), y2 - H * Math.sin(a + 0.4));
+    // a straight shaft and a sharp filled head on a white edge; the tip marks the length
+    const c = p.drawingContext, hw = H * 0.43, red = `rgb(${RED.join(',')})`;
+    c.save(); c.translate(at[0], at[1]); c.rotate(a); c.lineCap = 'butt';
+    const head = () => { c.beginPath(); c.moveTo(L, 0); c.lineTo(L - H, -hw); c.lineTo(L - H * 0.8, 0); c.lineTo(L - H, hw); c.closePath(); };
+    c.strokeStyle = 'rgba(255,255,255,0.95)'; c.lineWidth = 6.5 * U; c.beginPath(); c.moveTo(0, 0); c.lineTo(L - H * 0.8, 0); c.stroke();
+    head(); c.lineWidth = 3 * U; c.lineJoin = 'round'; c.stroke();
+    c.strokeStyle = red; c.lineWidth = 3.5 * U; c.beginPath(); c.moveTo(0, 0); c.lineTo(L - H * 0.8, 0); c.stroke();
+    head(); c.fillStyle = red; c.fill(); c.restore();
     lab(name, x2 + off[0], y2 + off[1] + fh * 0.36, 'c', fh, RED);
   }
 
@@ -173,7 +199,7 @@ new p5((p) => {
   function graph(M, fh, k) {
     const X = (tt) => GR.x0 + tt * (GR.x1 - GR.x0), Y = (vv) => GR.y0 - vv * GR.k, yb = narrow ? GR.y0 + 5 * GR.k + fh + 2 : 398 - fh * 0.3 - 196, yt = narrow ? fh + 2 : 2 + fh * 0.6;   // panel-local
     if (narrow) { p.stroke(220); p.strokeWeight(1); p.line(0, 0, W, 0); }
-    p.noStroke(); p.fill(255); p.rect(0, 0, W, narrow ? HN.gra : 204);
+    p.noStroke(); p.fill(255); p.rect(0, 0, W, narrow ? HN.gra : 204); shade(0, 0, W, 7, false);
     p.stroke(227, 220, 203); p.strokeWeight(1);
     for (let i = 1; i <= 10; i++) p.line(X(i / 10), Y(5), X(i / 10), Y(-5));
     for (let j = -5; j <= 5; j++) if (j) p.line(X(0), Y(j), X(1), Y(j));
@@ -189,11 +215,20 @@ new p5((p) => {
     lab('$t\\ (\\text{s})$', W - 8, Y(0) - 10, 'r', fh, INKC);
     if (done && samples.length > 1) {
       const t1 = samples[samples.length - 1][0], v0 = samples.reduce((s, q) => s + q[1], 0) / samples.length - aMeas * samples.reduce((s, q) => s + q[0], 0) / samples.length;
+      p.stroke(...ORANGE, 40); p.strokeWeight(8 * U); p.line(X(0), Y(v0), X(t1), Y(v0 + aMeas * t1));                    // a soft glow under the fitted line
       p.stroke(...ORANGE); p.strokeWeight(2.5 * U); p.line(X(0), Y(v0), X(t1), Y(v0 + aMeas * t1));
       lab(`$a_x = ${tx(aMeas, 2)}\\,\\text{m/s}^2$`, W - 8, narrow ? yt : 18, 'r', fh, ORANGE);
     }
-    p.noStroke(); p.fill(...BLUE);
-    for (const [a, b] of samples) if (a <= t + 1e-9) p.circle(X(a), Y(b), 7 * U);
+    // the samples: blue points on a white edge; a ring spreads from the newest one while the clock runs
+    const shown = samples.filter((q) => q[0] <= t + 1e-9);
+    if (running && shown.length) { const [a, b] = shown[shown.length - 1], u = (p.millis() % 900) / 900; p.noFill(); p.stroke(...BLUE, 150 * (1 - u)); p.strokeWeight(2 * U); p.circle(X(a), Y(b), (9 + 18 * u) * U); }
+    p.stroke(255); p.strokeWeight(1.2 * U); p.fill(...BLUE);
+    for (const [a, b] of shown) p.circle(X(a), Y(b), 7.5 * U);
+  }
+  // a soft shadow along a panel's edge (the situation picture stands in front of the white panels)
+  function shade(x, y, w, h, horiz) {
+    const c = p.drawingContext; c.save(); const sg = c.createLinearGradient(x, y, horiz ? x + w : x, horiz ? y : y + h);
+    sg.addColorStop(0, 'rgba(31,41,51,0.13)'); sg.addColorStop(1, 'rgba(31,41,51,0)'); c.fillStyle = sg; c.fillRect(x, y, w, h); c.restore();
   }
 
   // every canvas text: its ink box pushed to simState.labels (canvas coordinates)
