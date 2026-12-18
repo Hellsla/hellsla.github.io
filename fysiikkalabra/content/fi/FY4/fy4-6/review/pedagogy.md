@@ -1,22 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 6a3b05a3cc8087c5
+CONTENT-HASH: b25010d8bbad135d
 
 ## Blocking
+- none
 
 ## Polish
-- lesson.md "Kalteva taso" para 2 and Yleinen virhekäsitys — "Kun pintaa vastaan kohtisuorassa vaikuttavat vain paino ja tukivoima eikä kappale kiihdy siinä suunnassa, tukivoima pienenee…" is a long conditional that reads badly; write "Kohtisuorassa suunnassa kappale ei kiihdy, joten $N = mg\cos\alpha$, ja $N$ ja lepokitkan yläraja pienenevät rinteen jyrkentyessä." (and drop "pienenee kohtisuoran komponentin mukana").
-- lesson.md photo snow-sledding sits after the incline formulas and teaches nothing; use it beside the hook/incline start with an observation caption or drop it.
-- lesson.md "μ = F : mg" — colon as division beside fractions elsewhere; write $\mu = \dfrac{F}{mg}$.
-- inquiry.json workload — weight, rest and sliding friction, incline, friction along the motion, noste/vastus and coefficient measurement plus two predictions, two experiments, data task, virhe, valitse, siirto and three checks exceed an hour; mark `siirto` and `valitse` optional (check-3 already covers the diagram).
-- inquiry.json pred-2 / exp-2 — mass independence of the starting angle (the opening question: empty vs. full crate) is only derived in reflect; add one row of exp-1 for a second mass (or a hint) so the student sees α₀ unchanged.
+- Sim readout and figure labels use plain "G_x (N)" in the experiment table headers (exp-1, exp-2 "measure" labels) while the rest uses math notation; cosmetic.
+- At low angles (10 deg) the N arrow runs through the box and the weight arrow starts at the centre, so the two cross over the rectangle; legible, but N could start visibly at the lower face. Same in the old drawing, not a regression.
+- Friction arrow at 10 deg is short and nearly horizontal, which a student may read as "horizontal friction"; the slope line in the situation picture (above) makes the direction clear, so only a note.
 
 ## Checked
-- Prerequisites (Newton 2 equations, trigonometric components) retrieved through the support-force kertaus with four direction figures.
-- Opening question answered in reflect (tan α₀ = μ₀, mass cancels).
-- Pred-1 (friction grows with angle) is refutable in exp-1 (min 3); exp-1 numeric makes the student find α₀ and μ₀ from the table, a real experimental method; μ₀ tolerance fits reading either neighbouring degree.
-- Pred-2 repairs "heavier accelerates more/less" with the cancelling mass; exp-2 locks angle and surface.
-- Sim model names the model values (μ₀, μ per surface) and the simplifications; howto/model/calc are behind boxes.
-- fbd plan D and J: error (virhe), select (valitse, one error each, feedback names it), draw (check-3, rope up the slope, criteria), equations; friction-along-motion in text, pysahdy and exit ticket.
-- Worked example: seven stages, diagram before equations, check shows μ lowers a.
-- Exit ticket covers tan α₀, friction direction in walking, mass vs weight.
-- Finnish and terms (liukukitka, lepokitka, lähtökitka) correct.
+Read the whole packet: course goals, slot, glossary, full lesson.md (all stages and the staged example), the whole inquiry.json (hook, retrieval, both predictions with feedback, sim text, exp-1 and exp-2 with the numeric question, hints and mistakes, conclusion, interpret task, reflect, Etsi virhe, Valitse, siirto, three checks including the draw task, exit), exit-ticket.json, sim-spec.md, the force-diagram standard. Pictures opened: before/after sheet (360, 390, 1280 px), the sim at 390 px and the lab at 1280 px.
+Learning path fits the slot (rest and sliding friction, weight, slope components dashed, mu0 = tan alpha0 from the experiment, friction along motion). Predictions are arguable and exp-1 can refute pred-1 (table shows friction rising). Variables are locked; the conclusion uses measured model values. Feedback repairs the misconception. Force diagrams: select, error, draw and equations all present; diagrams precede the equations in every solution; the figure titles do not give away answers. Exercises were reviewed separately.
+Simulation change: after the redraw the situation picture shows the plank resting on a post, the box, the angle arc and the velocity arrow; the force diagram is unchanged in content (N perpendicular, friction up the slope from the corner, dashed components, G vertical), and the graph keeps its filled point/ring distinction (not colour alone). Text, controls and tasks are unchanged and still consistent with the picture. The 1280 px layout is wide with sim beside the experiments; the 390 px view stacks cleanly.
