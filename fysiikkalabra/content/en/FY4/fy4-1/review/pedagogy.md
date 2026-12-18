@@ -1,26 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 0e0ed5e1c4d5d225
+CONTENT-HASH: a2046d1eed3fb05f
 
 ## Blocking
 None.
 
 ## Polish
-- The speed lines behind the cars are very faint at 360 px. The arrow carries the direction, so this is harmless.
-- At 360 px (t = 5 s, case 4) the A and E markers overlap. That is the physics (the carts are together), and the ring and halo still show both.
-- The scenery cloud at the right edge of the 1280 px capture is close to the corner badge. Look again if the scenery gets busier.
+- pred-1: the last option ("equally steep, but B reaches higher") contradicts itself, so a student can discard it without any physics. Make it a real misconception, e.g. "the lines end at the same height, because both carts run the same time".
+- check-3, criterion 4 ("distance and displacement in kilometres") assesses nothing the question asks. Replace it with one on the sign: a falling line means a negative velocity.
+- The hero shows a lake loop, but the hook and the retrieval item use a ride to the shop and back. Both give distance 4 km and displacement 0, so the link is easy to follow. Say "around the lake" in the hook, or caption the hero, so the picture matches the text.
+- Workload: three experiments, two interpret tasks, a Find-the-error item, a transfer task and three checks come to well over an hour for a bridge lesson. Consider making `data` or `edestakainen` optional, since the lesson text and the exit ticket cover the back-and-forth case.
+- exp-1 and exp-2 show a table, but the student must work out the velocity of cart A from the table. Say once in the prompt that "x_B" is the second cart, so cart C or D is not confused with it.
 
 ## Checked
-- I read the whole packet: lesson text, all of inquiry.json (hook, retrieval, three predictions, the sim, three experiments, the robot data task, the back-and-forth task, theory, reflect, error-spotting, transfer task, three checks), the exit ticket and the screenshot list. I did not re-judge exercises.json, which was not changed and is outside the packet's lesson text.
-- Captures opened: before and after at 390, 360 and 1280 px (c3 t6, c4 t5, c4 t10), `fy4-1-sim-390.png` and `fy4-1-lab-1280.png`.
-- **The new drawing still supports every sim-based activity.**
-  - Experiment 1: the track ticks and the graph run to 40 m, so B's 40 m at 10 s fits. The arrows are of different lengths, so B reads as faster. The readout gives x_A and x_B beside the slider.
-  - Experiment 2: C's range of 20 to 40 m fits the same axes.
-  - Experiment 3: D falls from 30 m to 0 and crosses A at about 12 m at 6 s. The "after" capture shows this and matches the prediction 3 feedback.
-  - Case 4 (E): the graph shows the rise to 8 m, the plateau at 4 to 6 s and the fall back to 0 at 10 s, as the task text says.
-  - In each case the experiment can refute its prediction, because the evidence appears in the table and in the graph.
-- **The sim's own text matches the lesson.** The decimal point in the English sim ("t = 5.0 s", "x = 0.0 m") agrees with the lesson's own numbers ("4.0 m/s", "2.5 m/s", "t = 4.0 s"), so the point is now consistent. The sim's English page should not mix a comma with it.
-- The sim readout still carries both position x and distance s, which serves the case 4 task (Δx = 0, s ≠ 0).
-- Only labels and values are on the canvas. The usage, assumptions and calculation are behind closed boxes, and the lead is under 30 words.
-- Colour never carries meaning alone: letter badges, circle and square markers, and the velocity arrow.
-- Layout at 1280 px: the sim sits beside the experiments, with no empty column and no clutter.
-- The hash was 0e0ed5e1c4d5d225 at the start and the end (`reviews.py hash fy4-1 --lang en`).
+- Learning path: the goals (uniform motion, graphs from data, vector notation) are all met. The robot data task has a fitted line and a slope read from far-apart points. Case 4 separates displacement from distance, so the lesson bridges FY1 without re-teaching it.
+- Predictions: three, each with four options whose feedback repairs a named misconception only after the student commits. Each experiment can refute its prediction: the table and graph show the carts' positions, and the student calculates the velocities from them. The option figures in pred-1 show graphs without disclosing the answer.
+- Variable control: case locked, only t varied. Model values are called model values, and the model box states the simplifications.
+- Retrieval (pr-nopeus): its distractors are the real errors (leg only, the app's 0, km per min).
+- Staged worked example: seven steps. The Reasonableness step checks the result independently. The opening graph, the fitted-line figure and the sim capture at 390 and 1280 px are legible. The sim keeps its text behind the closed boxes and sits beside the experiment on a wide screen.
+- Exit ticket and checks: concept, calculation and explain, with observable criteria and a model answer. Finnish glossary terms are used consistently. Phone use is fine in the captures I opened (hero, fig-2, lab at 1280).
+- Opened: the packet, fig-1, fig-2 and the lab-1280 captures. The hash matched at the start and at the end.
