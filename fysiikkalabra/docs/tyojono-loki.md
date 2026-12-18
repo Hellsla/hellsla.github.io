@@ -549,6 +549,9 @@ Auditointi ensin (82.0); toteutus vain todennetuille kohteille ja vasta päätö
 ## 98.5 TSC: kokeellinen fysiikka (2026-12-17, PR #1525, B 480 alku, B 483 tekstit A–E)
 Kurssisivulle lohko "How we investigate" (Ask → Communicate, kahdeksan vaihetta); L8:aan ja L9:ään kappale, joka kertoo tunnin vaiheen; vakioitu "What we cannot conclude" -rivi L8:ssa (tulos, projektipäivitys, wrap-up) ja L9:ssä (lausekehykset, esimerkkikappale, vaihe 5, haasteen kriteerit, wrap-up); L9:n suljettu taulukko "Three tools for your data" (Vernier Graphical Analysis, GeoGebra, taulukkolaskenta; "simulated" tiedoston nimeen). J1-selvitys: `scripts/jaksot.py`:ssä ei CSV-vientiä, #1397 (52.1) lukee oppituntikokeen taulukkoa eikä kata TSC:n `taulukko`-lohkoja; CSV-painike olisi erillinen jaettu muutos, eikä se kuulu 98.5:een (B 483).
 
+## 87.21 Painotuskartan polkuotsikot ja YRLD8 (2026-12-18, PR #1560)
+Opettajan sanat 2026-12-18: polkuotsikot isommiksi ja Yrittäjyyden lukiodiplomi Teknologia- ja Yrittäjyys-polkujen väliin kuten TTLD7. Esityksen 9. luokkalaisille kalvo 3: `.rlab` noin 1,7-kertainen, YRLD8 `dpz dtt dyr`; ei uusia tekstejä. Kuvat `docs/audits/2026-12-18-esitys-9lk-painotuskartta/`; opettaja hyväksyi kuvat ja muutoksen ("Kyllä", B 493).
+
 ## 87.5 Muistiinpanot samassa ikkunassa (2026-12-17, PR #1530, B 482 aloitus, B 484 tekstit)
 `kalvot.js`/`kalvot.css`: `notes`-moduuli, päällä vain `<html data-kalvot="notes">`. Esitystilassa `N` ja painike näyttävät dian muistiinpanon dian alla; lukutilassa `<aside class="notes">` näkyy dian "Selitys"-tekstinä; painike piilossa alle 760 px; tulostus ennallaan. `tekoalyagentit` otettu käyttöön (18/18). Uudet tekstit: Muistiinpanot / Notes, Selitys / Explanation. `test_esitykset.py` sai notes-tarkistukset (jokaisella diaalla muistiinpano, N, kieli, ylivuoto, lukutila). Kuvat `docs/audits/2026-12-17-esitykset-muistiinpanot/`.
 
