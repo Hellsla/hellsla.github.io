@@ -1,19 +1,26 @@
 VERDICT: PASS
-CONTENT-HASH: a5891d1023b923fd
+CONTENT-HASH: def3cd965b352b50
 
 ## Blocking
 
+(none)
+
 ## Polish
-- sim.js (water colour, extra-8-kuuma-vesi-390.png) — at 36,9 °C the water is drawn greenish-grey, which reads as "dirty" rather than "warm"; the scale from blue (cold) to a warm hue is not intuitive in the middle. Temperature is also printed as text, so nothing is lost. Fix: keep the hue between blue and orange without passing through green.
-- inquiry.json "howto" — "Palkin osa, joka ylittää oranssin palkin korkeuden, on piirretty himmeänä" is long for an S2 reader; the sim picture (dashed light part above the dashed line) shows it better than the text. Fix: shorten to "Himmeä osa on se, mitä veden lämpö ei riitä tekemään."
-- lesson.md "Tapauksessa 4 ... tason 3 tehtävässä" — "tason" is jargon for an S2 student. Fix: "vaikeustason 3 tehtävässä".
+
+- inquiry.json "kertaus" feedback, "ennuste-1" and "esimerkki" (fi-easy) — "hiukkasten välinen vuorovaikutusenergia", "kalorimetri" and "ominaislämpökapasiteetti" are used without a first-use explanation, which NOTES.md §12 asks of the Selkeä suomi version. Fix: add a short gloss at first use, for example "kalorimetri (eristetty astia lämpömäärien mittaamiseen)" and "ominaislämpökapasiteetti (kuinka paljon energiaa yksi kilogramma tarvitsee lämmetäkseen yhden kelvinin)".
+- lesson.md "Lopputilanteita on neljä" — cases 3 and 4 (water freezes) go beyond the slot's goal (does all the ice melt). They are covered by the sim and the level-3 exercises, so they are not wrong. They add load to a one-hour lesson. Fix: keep them, but mark them as an extension ("Kaksi harvinaisempaa tapausta").
+- simulaatio readout — "Lopputila: T = 0,0 °C, jäätä jäljellä 24,7 g" is visible before *Sekoita* is pressed. The student has already committed to the prediction, so this is no premature disclosure. The readout does, however, answer ennuste-1 at once and the mixing animation adds nothing to the evidence. Fix: show the readout only after the mixing starts, or accept it.
+- lesson.md "Järkevyys" (example) — one paragraph holds four ideas and two inline aligned blocks. Fix: split into the reasonableness check, the "without melting heat" comparison, and the energy-balance check.
+- lesson.md "Yleinen virhekäsitys" — the closing paragraph is long, with three separate pitfalls. Fix: use a short list.
 
 ## Checked
-- Read the whole packet (lesson text, inquiry.json, exit ticket, sim-spec, goals). Only the sim's drawing code changed, so I judged the sim states and the lesson path they sit in.
-- Opened all eight 390 px captures (extra-1 to extra-8): start, melting, all melted, ice left, cold ice at start, water freezing, all frozen, hot water.
-- Sim states match the lesson's four end cases. The bars show heat given by the water (orange), warming the ice (dark blue) and melting (light blue) to scale. The dashed dim part and the dashed line tell the student at once whether the water's heat is enough.
-- Colour is never alone: bar names (vesi, jää), the legend (luovuttaa, lämmitys, sulatus), values over the bars and temperature text all carry the meaning.
-- Labels are legible at 390 px and nothing is clipped. "jäätyi" and the ice mass in grams are shown when the state needs them.
-- The bar scale switches (0–50, 0–250 kJ) and the axis shows it. The reader can check 25,1 / 33,4 kJ against the prediction without the answer being given in advance.
-- Learning path and activities unchanged: prediction, then koe-1 (varies only the water temperature, three locked parameters), conclusion, optional koe-2; staged example; exit ticket tests the core idea. Predictions can be refuted by the model values. Workload fits one lesson.
-- Content hash at start and end: a5891d1023b923fd (unchanged).
+
+- Learning path: the hook question is answered in Ydinajatus after the predictions and experiments. The prerequisites (Q = cm ΔT and Q = sm) are retrieved. The slot goals (energy conservation, whether all the ice melts) are all covered.
+- Ennuste 1 has an option for each misconception (the mean 15 °C, "almost all melts", below 0 °C). Each feedback repairs it with numbers (25,1 kJ against 33,4 kJ). I checked the figures: 24,7 g, 75,3 g, 26,6 °C, 12,6 g.
+- Koe 1 and Koe 2 each vary one quantity with the rest locked, and they can refute their predictions (Koe 1 finds the 26,6 °C threshold, Koe 2 the 12,6 g difference). The numeric questions have hints and complete solutions.
+- Etsi virhe (negative T means the assumption fails) and the transfer task (hints, mistakes 43,9 and 438 are real slips) check out. I verified their numbers.
+- The worked example has seven stages, symbols before numbers, a reasonableness check and a conservation check. It does not repeat the exercises' situation.
+- Tarkista: the concept checks have misconception distractors (the "−18 °C pala" item is well made). The explain task has observable criteria that match its question.
+- Exit ticket: both questions test the core idea (Q = sm, and comparing Q_v with sm), and the answers are complete.
+- Phone: in the sim and figure 3 captures at 390 px nothing is clipped, the legend and bars are legible, and colour is paired with labels (luovuttaa, lämmitys, sulatus).
+- The lesson fits one hour, since retrieval, ennuste 2, Koe 2, reflect, Etsi virhe, transfer and check 3 are optional.

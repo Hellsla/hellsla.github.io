@@ -1,24 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 443e0741c3643cad
+CONTENT-HASH: 2af6e5d69798dec7
 
 ## Blocking
-(none)
 
 ## Polish
-- lesson.md:176 — the paragraph on displacement versus distance, the ball thrown up, and the sign and size of resistive work is about 130 words and holds three ideas — split it after "Esimerkki on ylös heitetty pallo." and make the friction sentence its own paragraph (the one at :167 is also close to the limit).
-- lesson.md:167–174 — the work-energy derivation is a steep step for S2 readers (a·Δx from two kinematic equations) — keep it, but add one plain sentence before it, such as "Johdetaan, miksi kokonaistyö on liike-energian muutos."
-- inquiry.json pred-2 — the prompt says "Vaunu ei nouse vastakkaisella rinteellä lähtökorkeudelle", which hints at the loss before the student commits — reword to "Vaunu pysähtyy vastarinteellä" and let exp-2 show the height.
-- inquiry.json workload — three predictions, three experiments, three checks and 20+ exercises are heavy for one hour; pred-3 and exp-3 are optional, so keep them optional and leave Etsi virhe optional too.
-- fig "laakso" at 390 px — the energy bars and numbers 1–4 are small but legible; a slightly taller bar panel would help phone readers.
+- inquiry.json (virhe, kertaus) — the "Etsi virhe" and retrieval items are optional and fine; the worked example's "Järkevyys" stage adds a 24 m slope length that is not in the task text, which may confuse a weaker student — either state the length in the task or drop the drag-force estimate.
+- lesson.md "Kaava" section — the derivation of W = ΔE_k (a·Δx with signed velocities) is dense for FY4 fi-easy; a one-line "in words" before the algebra would help.
+- Simulation drawing (after) — the new background hills and pylon bases are decorative and low-contrast, so they do not clutter; keep them this pale.
 
 ## Checked
-- Path: prior lesson (Ek, Ep, Emek) is retrieved; work, then work-energy, then the energy principle, then the conservation law; the opening question is answered only after the student has committed.
-- Slot goals met: conservation, energy principle, and Wkok = ΔEk with Emek change = non-conservative work; nothing beyond.
-- Predictions can be refuted: exp-1 (mass, 2+ rows), exp-2 (F varied, ΔE_mek = −F·s computed from rows), exp-3 (track shape); variables locked correctly; the 200 N h2 estimate is a real commitment.
-- Wrong-option feedback repairs the misconception (weight vs mass, F·h vs F·s, "energy always conserved") rather than restating the answer.
-- Sim at 390 px: picture, bars, readout and controls are clear, and the explanations sit behind the three boxes; the model's assumptions are stated.
-- Worked example: seven stages, symbolic first, units, reasonableness check (41 %, about 27 N) with the numbers consistent.
-- Figures: the hero and the theory figures come right after their paragraphs, with descriptions that give a screen-reader user the same data; "tyo" has colour plus text labels.
-- Etsi virhe, transfer task (swing) with 3 hints and mistake values, check-1 (three balls) and check-2 test concepts with real misconceptions; check-3 criteria are observable.
-- Exit ticket matches the core ideas (which forces do work, where the energy goes).
-- Finnish and glossary terms: energiaperiaate, ei-konservatiivinen voima and sisäenergia are used correctly; difficult words are explained at first use; no case errors seen.
+- Read the whole packet: course goals, slot goals, glossary, full lesson.md text (figure bodies omitted), the whole inquiry.json (hook, retrieval, three predictions, sim text, three experiments, conclusion, reflect, example, error item, transfer task, three checks), the exit ticket and sim-spec. Exercises not judged (separate review).
+- Learning path: prerequisites (fy4-7, work) recalled, the opening question (why later hills are lower) is answered at "Vastaus alun kysymykseen" and by check-3; scope matches the slot goals.
+- Activities: predictions justify-gated and revealed after 2 measurements; exp-2 lets the student test ΔE_mek = -F s from own table rows (can refute a wrong prediction); exp-1 and exp-3 hold the other variables fixed; workload about one lesson (exp-3, pred-3 optional).
+- Feedback of each wrong option names and repairs the misconception; model values are called model values.
+- Worked example is staged (known, principle, formula, units, substitution, result, sanity), one step per stage; the example (energy principle) is not repeated by the transfer task (conservation).
+- Simulation before/after pictures (docs/audits/2026-12-18-sim-grafiikka-fy4a: pari-390 and koko-360): only the drawing changed. The cart, the 5 m scale, the dashed h1 level, the velocity arrow and the E_mek0 line stay legible; bars keep letter labels under them (colour never alone); the controls, readout and note text are unchanged and unclipped at 360 px.
+- Did not open the 1280 px capture or run the preview; I judged the 1280 layout from the packet only.
+- Finnish: no errors that block; case endings after number+unit are correct in the texts read.
+- Exit ticket tests the core idea (which forces do work; where the kinetic energy went).

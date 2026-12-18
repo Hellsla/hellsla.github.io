@@ -1,20 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: e196fb1f00536ae4
+CONTENT-HASH: f4adde8cf3dd2c24
 
 ## Blocking
 
 ## Polish
-- [Minor] fig-3 (strobe, kärryt) — the dashed divider runs through the label "hidastuva liike, kuvat 1 s välein", and the $\overline{a}$ label touches the arrow tip at the bottom left — move the divider below the label or the label up; give the arrow tip a few px of room.
-- [Minor] simulation (sim-390, sim-1280) — a closed box "Mallin oletukset ja selitys" and, below it, the separate boxes "Käyttöohje · Mallin oletukset · Laskennan selitys" repeat the same name — keep one set (shared component; refer to the developer).
-- [Minor] fig-4/fig-5/fig-6 — labels of $v_0$, $P$ and $\Delta$ are small (about 11 px at 390 px) but legible — optional: enlarge the labels slightly in a later figure pass.
+- [Minor] sim-t100-390 — at the end of the run (v = 12 m/s) the blue velocity arrow runs to the right edge of the canvas and its label $\overline{v}$ sits at the tail, not at the tip; the arrow looks cut off — shorten the maximum length or keep the label inside the tip as in the other states.
+- [Minor] sim-390 — the closed box "Mallin oletukset ja selitys" and the boxes "Käyttöohje · Mallin oletukset · Laskennan selitys" repeat the same names (shared component, as in the previous report).
+- [Minor] sim-390 — the glow ring at the present point on the (t,x) graph overlaps the "0" tick label at t = 0 (the same overlap was there before); optional.
 
 ## Checked
-- Contact sheet 1; fig-1 to fig-7 and fig-10 at 390 px (opening illustration, fall points, strobe, (t,v) pair, tangent, area, two task graphs).
-- top/intro-1280 and theory-1280-1, -2 (text beside figures, formula boxes, "Pysähdy ja mieti").
-- example-390-1 and -2 (seven stages, aligned chains, display formulas).
-- sim-390, sim-1280, lab-1280 (simulation, experiments, tables).
-- open-exercises-1280-1 (level 1 solution) and L3-3 (long chain, justified rounding), open-tarkista-1280-2 (hints, task with graph).
-- Not opened separately: other exercise parts, theory-1280-3, exit ticket; the layout checks cover them.
+- sim-390 (initial), sim-t50-390 and sim-t100-390 (running states paused), sim-t50-1280.
+- docs/audits/2026-12-18-sim-grafiikka-fy4a/fy4-2-koko-360.png (before/after at 360 px, initial state).
+- Delta: only the drawing (scenery, cart, arrows, graph cards, glows) changed; the positions, labels and texts are the same as before. The canvas labels stay LaTeX and readable; v blue, a orange, colours unchanged; the graph cards and glows do not hide data; the ghost carts, the speed streaks and the cart are legible at 360 and 390 px; no clipping or overflow at 360, 390 or 1280 px. The rest of the page is unchanged (the diff does not touch the lesson text; figures.json is only noted as teacher-approved).
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4

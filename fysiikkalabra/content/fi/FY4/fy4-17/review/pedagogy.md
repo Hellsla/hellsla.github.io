@@ -1,20 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 3cad84f80b87dae3
+CONTENT-HASH: 9cb0de34f923201f
 
 ## Blocking
 None.
 
 ## Polish
-- The hook's question ends "mikä voima pitää kelluvan kappaleen pinnalla?" and so names that a force is involved before the student commits. It is mild, since the lesson is about that force; the question could drop "voima".
-- pred-3 and exp-3 are optional, so the key claim "noste ei riipu syvyydestä" is tested only in an optional experiment, while the theory and the common-misconceptions box state it. Fine for the one-hour core, but consider mentioning it in the conclusion if the student did exp-3.
-- The conclusion's criterion 4 (alumiini) depends on exp-2 data, which is good; criterion 1 requires exp-1 numbers (9,81 N), also fine.
+- Teräs uppoaa, 1280 px: sininen nopeusnuoli kulkee astian pohjan ja työpöydän läpi ja jatkuu kuvan reunan yli, ja nuolen kärki ja tunnus jäävät pois kuvasta. Nuolen pituus voisi rajautua astian sisään. Tämä on piirtotapa, ei fysiikkaa, ja nuolen suuruus on lukemissa.
+- Jää, pidetty, 390 px: jääkuutio on vaaleansininen sinisessä vedessä ja erottuu vain reunaviivasta ja kiillosta. Se riittää, koska kuutio on tangon päässä, mutta hieman voimakkaampi reuna auttaisi pienellä näytöllä.
+- Elohopea: harmaa neste ja tumma teräskuutio erottuvat toisistaan, ja pinnan yläpuolinen osa näkyy selvästi. Materiaalin sävy ei kerro mitään yksin, koska aine näkyy myös valikossa ja lukemissa.
 
 ## Checked
-- Path: hook, optional retrieval, three predictions (two core), simulation and four experiments (two core), explain conclusion, theory, example, exercises, three checks, exit ticket. The workload fits one hour.
-- Every prediction is refutable by its experiment: exp-1 (a rod holds a pine and a steel cube, same V; the table shows G, F_noste and F_p), exp-2 (released cubes settle, with the fraction in the table), exp-3 (depth varied, V_syrj and F_noste measured). Variable control is correct: only one quantity varies and the rest are locked, with min 2 or 3 records.
-- Wrong options are real misconceptions (heavy means more buoyancy, floating bodies are always half submerged, pressure grows so buoyancy grows, the 55 % complement). Their feedback repairs the idea with model values and does not just restate the answer. Model values are called model values.
-- The simulation's text sits behind Käyttöohje, Mallin oletukset and Laskennan selitys. The model states its simplifications (drag, no added mass, no air buoyancy).
-- Theory is in staged, short paragraphs. The ydin figure (uppoaa, kelluu, nousee with forces to scale, a and v separate from the forces) teaches and is legible at 390 px. The opening illustration is recognisable (ship, iceberg, steel ball). The worked example has seven stages and a force diagram before the equation. The reasonableness check is physical.
-- Force-diagram plan: identify (check-1, four diagrams each with one named error, feedback names it), draw (check-3, draw:true, model figure, criteria observable), equations (check-2, siirto). Solutions put the diagram before any equation. No figure gives away the answer: the check-1 figures are the answer choices and have no numbers.
-- Exercise set already reviewed PASS. Exit ticket: ship, balloon at rest (the cause of buoyancy), iceberg (a quantitative reasoning). Finnish terms match the glossary (noste, Arkhimedeen laki, kelluminen). The layout checks at 360 to 1280 px pass.
-- Hash at the start and the end: 3cad84f80b87dae3.
+Luin koko paketin: kurssin tavoitteet ja luvun paikan, lesson.md:n kokonaan (Ydinajatus, Kaava, esimerkin seitsemän vaihetta, virhekäsitys, tiivistelmä), koko inquiry.json:n (koukku, kertaus, kolme ennustetta, simulaatio ja neljä koetta, johtopäätös, reflektio, siirtotehtävä, kolme Tarkista-tehtävää ja piirtotehtävä), poistumislipun ja sim-specin. Kuvat: koivu kelluu 1280, jää pidetty 390 (ennen ja jälkeen), teräs elohopeassa 390, teräs uppoaa 1280 ja koko simulaatio 360 px:llä.
+- Muutos koskee vain simulaation piirtämistä. Malli, tekstit ja voimakuvio ovat ennallaan, joten aiemmat havainnot ennusteiden kumottavuudesta, lukitusten toimivuudesta ja palautteen laadusta pätevät. Muutos ei paljasta vastauksia: kuution upotussyvyys näkyy kuvassa vasta kokeen jälkeen. Sama pätee ennustetilanteisiin, koska niissä kuutio on tangolla.
+- Uusi kuva opettaa paremmin. Veden alla oleva osa on sävytetty ja pinta erottuu, joten osuus V_syrj/V on luettavissa suoraan kuvasta ja siitä voi päätellä kuution kelluessa ja kokeessa 2. Elohopean kovan metallin ilme erottaa nesteen vedestä. Värit eivät kanna merkitystä yksin: aine, neste ja lukemat on nimetty tekstillä. Voimakuvio on selkeä ja ennallaan, ja nuolten pituudet ovat edelleen vertailukelpoisia.
+- 360 px: tilannekuva, voimakuvio, painikkeet, valinnat, lukemat ja suljetut Käyttöohje, Mallin oletukset ja Laskennan selitys -laatikot mahtuvat yhteen sarakkeeseen. Näkyvä teksti on lyhyt (alle 30 sanaa), ja selitykset ovat suljettujen laatikoiden takana.
+- Muu pedagogiikka on pysynyt ennallaan, ja sen tarkistivat deterministiset testit (172 läpi) ja aiempi PASS. Luvun polku, työmäärä ja piirtotehtävä ovat tarkoituksenmukaiset. Se sisältää sekä kelluvan että upoksissa olevan kappaleen sekä langallisen kuvion ja liikeyhtälön.

@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 0e0ed5e1c4d5d225
+CONTENT-HASH: a2046d1eed3fb05f
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] sim canvas, 1280 px, car E at x = 0 m — the blue arrow and car body sit over the first blue position ticks (same before and after the change) — optionally lift the ticks a few px above the car roof.
-- [Minor] sim canvas at 360/390 px — the speed lines behind the cars are very faint — optional: slightly stronger stroke.
+- [Minor] fy4-1 prediction 1, option 2 figure (opt-b-longer) — the label "A" sits on the orange line at its end — nudge the label a few px off the line.
+- [Minor] inquiry.json checklist item "I use the units correctly: distance and displacement in kilometres." — reads as a rule that applies to all cases, though the cyclist example is the only place where kilometres are used — optional: "... in kilometres, as in the cyclist's example".
 
 ## Checked
-- Delta (sim.js drawing code only). Opened extra-fy4-1-ennen-/jalkeen-390-run, jalkeen-360-c4-t5, jalkeen-390-c3-t6, jalkeen-1280-c4-t10, ennen-1280-c4-t10.
-- After the change: sky, hills and clouds, lane edges, glossy cars with speed lines, halo on the live graph point, rounded graph panel. Axis labels, ticks, legend (A/D/E), the open end marker and the dashed time line are all legible and unclipped at 360, 390 and 1280 px.
-- Velocity arrows are still on top of the cars and show direction. Data points are still distinct markers on lines. Colours are unchanged (A orange, second car blue), and no text or label was lost.
-- The simulation's LaTeX labels are unchanged, and the 1280 px canvas fills its panel without a large empty area.
-- Decimal point in the readout and slider label: opened fy4-1-sim-390, fy4-1-sim-1280 and fy4-1-sim-t50-390. "$t = 0.0\,$s", "$x = 8.3\,$m", "$s = 16.6\,$m" and the slider's "Moment $t = 4.2\,$s" all use a point, are set in KaTeX with an upright unit and thin space, and match the English text. The canvas axes carry integers only. No clipping at 390 or 1280 px.
+- Delta (four prediction-1 option figures: line colours changed to A orange and B blue dashed, as in the simulation; one checklist wording).
+- Opened fy4-1-open-ennusta-1280-1 (all four option figures in place in the cards), fy4-1-open-ennusta-1280-2 (more predictions; layout survived) and fy4-1-fig-2-390 (B blue dashed above A orange solid, axes with quantities and units, labels legible and unclipped).
+- The A and B colours are now consistent with the simulation legend, and the two lines stay distinct by dash style as well as colour. In the "A, B" figure the lines overlap, as they should for equal velocities. Axis labels are LaTeX, and the figures are readable in the card at 1280 px.
+- The figure descriptions are unchanged; no text or label was lost.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4
