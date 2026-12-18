@@ -1,14 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 3cad84f80b87dae3
+CONTENT-HASH: 9cb0de34f923201f
 
 ## Blocking
 
 ## Polish
-- [Minor] fig-2 (ydin, right panel) — carried: the blue upward velocity arrow with "nousee" right after release; say in the description that the arrow shows the coming direction.
+- [Minor] sim, teräs uppoaa (extra-...-jalkeen-teras-uppoaa-390) — carried from before the change: the blue velocity arrow's head is not visible on the canvas because the arrow runs down past the tank floor and the bench, and its start is beside the cube, not at it. The new bench makes this more noticeable. Draw the arrow from the cube's centre and keep its head inside the tank.
+- [Minor] sim, force diagram (carried) — the labels $\overline{G}$ and $\overline{F}_\text{v}$ touch when sinking. The force diagram was not changed, so this was already there.
+- [Minor] fig-2 (carried) — the description could say that the arrow shows the coming direction.
 
 ## Checked
-- Delta (figure check-a..d, the only change: the position of the label of the buoyancy force is moved right when the decimal mark is not a comma; the Finnish layout keeps lab=(-12, 24), so the Finnish figures are unchanged in practice). Opened fig-24, fig-25, fig-26, fig-27 at 390 px: the labels F_noste and G are legible, not clipped or overlapping, vectors in red with overlines, the extra force F in fig-26 is clear; the arrow lengths match the cases.
-- Not opened: other captures; the diff touches nothing else, the layout and accessibility checks are clean.
+- Delta: only the drawing code of the simulation changed. Opened the "after" captures at 1280 px (koivu-kelluu, teras-elohopea) and at 390 px (jaa-pidetty, teras-uppoaa, teras-elohopea), the "before" capture teras-uppoaa-390 for comparison, koko-360 (the whole simulation with its controls) and sim-t50-390 (motion frame).
+- The tank, cube, rod, labels, force diagram and readout are where they were. The tint over the submerged part of the cube, the water bands and the mercury sheen all read clearly and show the water level and the submerged part better than before. The mercury looks metallic and clearly different from water. The labels stay readable (contrast is fine) and nothing is clipped at 360, 390 or 1280 px.
+- Not opened: the other captures. The diff touches no text, formula or figure, and the layout and accessibility checks are clean.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4

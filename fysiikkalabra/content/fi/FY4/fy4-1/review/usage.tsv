@@ -54,3 +54,13 @@ date	lesson	course	agent	stage	model	effort	mode	round	tokens	input	output	cache
 2026-12-17T21:34Z	fy4-1	FY4	pedagogy-reviewer	review	claude-sonnet-5-5	medium	full	1	519953	24	5151	434253	80525	87558	10	110	17		0.3397	transcript	df7bd65e173e
 2026-12-17T21:34Z	fy4-1	FY4	science-reviewer	review	claude-opus-5-5	medium	full	1	649862	20	5928	539999	103915	110903	9	55	14		0.7462	transcript	77c7598e6b61
 2026-12-17T21:34Z	fy4-1	FY4	orchestrator	orchestrate	claude-fable-5-2		session	1	8411193	91	32064	8223553	155485	229384	46	4541	54		6.7697	transcript	475adc8840e8
+2026-12-18T13:51Z	fy4-1	FY4	pedagogy-reviewer	review	claude-sonnet-5-5			1	271887	12	3882	183660	84333	84983	5	3155	6		0.2864	transcript	4846f1faea2c
+2026-12-18T13:51Z	fy4-1	FY4	pedagogy-reviewer	review	claude-sonnet-5-5			1	360510	16	3469	282108	74917	75465	7	3152	9		0.2784	transcript	5376b38ab081
+2026-12-18T13:51Z	fy4-1	FY4	science-reviewer	review	claude-opus-5-5			1	475713	12	5304	371813	98584	99491	6	3176	10		0.6734	transcript	83bee556aea8
+2026-12-18T13:51Z	fy4-1	FY4	science-reviewer	review	claude-opus-5-5			1	621356	14	7430	505863	108049	108907	7	3195	11		0.7901	transcript	8030c7e18220
+2026-12-18T13:51Z	fy4-1	FY4	visual-editorial-reviewer	review	claude-sonnet-5-5			1	376041	22	3925	319531	52563	53240	10	3162	14		0.2346	transcript	d4d46e801eea
+2026-12-18T13:51Z	fy4-1	FY4	pedagogy-reviewer	review	claude-sonnet-5-5			1	260823	8	4766	170757	85292	85842	4	3162	6		0.2951	transcript	ea50f0c103f3
+2026-12-18T13:51Z	fy4-1	FY4	science-reviewer	review	claude-opus-5-5			1	755691	16	7324	633426	114925	115754	8	3199	14		0.8479	transcript	6afd41eff447
+2026-12-18T13:51Z	fy4-1	FY4	visual-editorial-reviewer	review	claude-sonnet-5-5			1	232704	18	3035	179373	50278	50837	8	3147	15		0.1920	transcript	bd150cd784f0
+2026-12-18T13:51Z	fy4-1	FY4	visual-editorial-reviewer	review	claude-sonnet-5-5			1	337871	22	3255	287999	46595	47229	10	3155	13		0.2067	transcript	81a51aee5f5d
+2026-12-18T13:51Z	fy4-1	FY4	orchestrator	orchestrate	claude-fable-5-2		session	1	18831078	229	56760	18479112	294977	216798	107	13884	122		13.3596	transcript	d50db2555cc9

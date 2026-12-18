@@ -109,28 +109,48 @@ new p5((p) => {
   // --- the situation picture: a wall, the floor, the plank on a post, the box on the plank, the velocity beside it ---
   function situation(M, s, fh) {
     const H = narrow ? HN.sit : 236, FLOOR = H - 30, X0 = narrow ? 40 : 24, PL = plankLen(), px = PL / LEN;
-    grect(0, 0, W, FLOOR, [[236, 242, 247], [222, 230, 238]], 0);
-    grect(0, FLOOR, W, H - FLOOR, [[217, 178, 106], [190, 150, 85]], 0);
+    const cv = p.drawingContext;
+    grect(0, 0, W, FLOOR, [[242, 246, 250], [230, 237, 244], [214, 224, 234]], 0);
+    p.stroke(255, 255, 255, 150); p.strokeWeight(1); for (let x = 70; x < W; x += 120) p.line(x, 0, x, FLOOR - 9);            // wall panels
+    grect(0, FLOOR - 9, W, 9, [[250, 250, 250], [226, 228, 230]], 0);                                                        // the skirting board
+    grect(0, FLOOR, W, H - FLOOR, [[232, 198, 130], [212, 174, 102], [184, 144, 80]], 0);                                     // the floor: wood, lit from above
     p.stroke(169, 122, 53); p.strokeWeight(1.5 * U); for (let x = 12; x < W; x += 46) p.line(x, FLOOR + 6, x + 22, FLOOR + 6);
+    p.stroke(169, 122, 53, 80); p.strokeWeight(1 * U); for (let x = 30; x < W; x += 46) p.line(x, FLOOR + 17, x + 18, FLOOR + 17);
+    p.stroke(255, 255, 255, 140); p.strokeWeight(1); p.line(0, FLOOR + 1, W, FLOOR + 1);
     const c = Math.cos(M.r), sn = Math.sin(M.r), ex = X0 + PL * c, ey = FLOOR - PL * sn;
-    // the post under the plank's upper end and the hinge at its foot
-    if (ey < FLOOR - 4) grect(ex - 8, ey + 4, 16, FLOOR - ey - 4, [[233, 201, 138], [200, 160, 95]], 2);
+    // the plank's soft shadow on the floor
+    cv.save(); cv.translate(X0 + PL * c / 2, FLOOR + 5); cv.scale(1, 0.07); const fs = cv.createRadialGradient(0, 0, 4, 0, 0, PL * c / 2 + 16); fs.addColorStop(0, 'rgba(0,0,0,0.15)'); fs.addColorStop(1, 'rgba(0,0,0,0)');
+    cv.fillStyle = fs; cv.beginPath(); cv.arc(0, 0, PL * c / 2 + 16, 0, 2 * Math.PI); cv.fill(); cv.restore();
+    // the post under the plank's upper end (lit from the left) on its foot
+    if (ey < FLOOR - 4) {
+      cv.save(); const pg = cv.createLinearGradient(ex - 8, 0, ex + 8, 0); pg.addColorStop(0, 'rgb(240,212,152)'); pg.addColorStop(0.4, 'rgb(226,192,126)'); pg.addColorStop(1, 'rgb(186,146,84)');
+      cv.fillStyle = pg; cv.strokeStyle = 'rgba(0,0,0,0.3)'; cv.lineWidth = 1; cv.beginPath(); cv.roundRect(ex - 8, ey + 4, 16, FLOOR - ey - 4, 2); cv.fill(); cv.stroke(); cv.restore();
+      grect(ex - 12, FLOOR - 4, 24, 4, [[214, 178, 112], [176, 136, 76]], 1);
+    }
     // the plank: a wooden board with its top surface on the line from (X0, FLOOR) at the angle α
     p.push(); p.translate(X0, FLOOR); p.rotate(-M.r);
-    p.noStroke(); p.fill(233, 201, 138); p.rect(0, 0, PL, 10 * U);
+    grect(0, 0, PL, 10 * U, [[244, 218, 160], [228, 194, 128], [204, 166, 98]], 0);
     p.stroke(169, 122, 53); p.strokeWeight(2 * U); p.noFill(); p.rect(0, 0, PL, 10 * U);
     p.strokeWeight(1 * U); for (let x = 30; x < PL - 10; x += 52) p.line(x, 3 * U, x + 26, 3 * U);
-    // the box: its bottom centre s metres up the plank
+    p.stroke(169, 122, 53, 90); for (let x = 54; x < PL - 30; x += 52) p.line(x, 6.5 * U, x + 18, 6.5 * U);
+    // the box: its bottom centre s metres up the plank; a parcel with tape and a label, a thin shadow under it
     const [bw, bh] = boxSize(M.m), bx = s * px;
-    p.fill(241, 223, 181); p.stroke(169, 122, 53); p.strokeWeight(2 * U); p.rect(bx - bw / 2, -bh, bw, bh, 2);
-    p.strokeWeight(1.5 * U); p.line(bx, -bh, bx, -bh * 0.55);
+    cv.save(); const bs = cv.createLinearGradient(0, 0, 0, 4 * U); bs.addColorStop(0, 'rgba(60,40,10,0.4)'); bs.addColorStop(1, 'rgba(60,40,10,0)'); cv.fillStyle = bs; cv.fillRect(bx - bw / 2 - 3, 0, bw + 6, 4 * U); cv.restore();
+    grect(bx - bw / 2, -bh, bw, bh, [[250, 236, 204], [241, 223, 181], [220, 196, 148]], 0);
+    p.noFill(); p.stroke(169, 122, 53); p.strokeWeight(2 * U); p.rect(bx - bw / 2, -bh, bw, bh, 2);
+    p.stroke(255, 255, 255, 170); p.strokeWeight(1.2 * U); p.line(bx - bw / 2 + 4, -bh + 3 * U, bx + bw / 2 - 4, -bh + 3 * U);
+    p.stroke(169, 122, 53); p.strokeWeight(1.5 * U); p.line(bx, -bh, bx, -bh * 0.55);
     p.noStroke(); p.fill(169, 122, 53); p.rect(bx - bw * 0.3, -bh * 0.45, bw * 0.6, 3 * U);
     // the velocity: beside the box, parallel to the plank, thin and blue; not a force
     if (v > 0.01) {
       const L = Math.min(70, 16 + v * 26), y = -bh - 18 * U, x1 = bx + 4, x2 = x1 - L;
-      p.stroke(...BLUE); p.strokeWeight(2.5 * U); p.line(x1, y, x2, y); p.line(x2, y, x2 + 9 * U, y - 5 * U); p.line(x2, y, x2 + 9 * U, y + 5 * U);
+      const shaft = () => { p.line(x1, y, x2, y); p.line(x2, y, x2 + 9 * U, y - 5 * U); p.line(x2, y, x2 + 9 * U, y + 5 * U); };
+      p.stroke(255, 255, 255, 215); p.strokeWeight(5.5 * U); shaft(); p.stroke(...BLUE); p.strokeWeight(2.5 * U); shaft();   // on a white edge
     }
     p.pop();
+    // the hinge at the plank's foot
+    cv.save(); const hg = cv.createRadialGradient(X0 - 1, FLOOR - 1, 0.5, X0, FLOOR, 4.5 * U); hg.addColorStop(0, 'rgb(236,240,244)'); hg.addColorStop(1, 'rgb(128,138,150)');
+    cv.fillStyle = hg; cv.strokeStyle = 'rgb(31,41,51)'; cv.lineWidth = 1 * U; cv.beginPath(); cv.arc(X0, FLOOR, 4 * U, 0, 2 * Math.PI); cv.fill(); cv.stroke(); cv.restore();
     // the angle at the foot of the plank
     p.noFill(); p.stroke(...INKC); p.strokeWeight(1.5 * U);
     if (M.al > 0) p.arc(X0, FLOOR, 90, 90, -M.r, 0);
@@ -144,12 +164,12 @@ new p5((p) => {
   // --- the force diagram: the box a rectangle tilted with the slope; one scale for every setting ---
   function diagram(M, fh) {
     p.noStroke(); p.fill(255);
-    if (narrow) { p.rect(0, 0, 600, HN.dia); p.stroke(220); p.strokeWeight(1); p.line(0, 0, 600, 0); lab(__('voimakuvio'), 8, fh + 4, 'l', fh, INKC); }
-    else { p.rect(360, 0, 240, 400); p.stroke(220); p.strokeWeight(1); p.line(360, 0, 360, 400); lab(__('voimakuvio'), 368, 18, 'l', fh, INKC); }
+    if (narrow) { p.rect(0, 0, 600, HN.dia); shade(0, 0, 600, 7, false); p.stroke(220); p.strokeWeight(1); p.line(0, 0, 600, 0); lab(__('voimakuvio'), 8, fh + 4, 'l', fh, INKC); }
+    else { p.rect(360, 0, 240, 400); shade(360, 0, 7, 400, true); p.stroke(220); p.strokeWeight(1); p.line(360, 0, 360, 400); lab(__('voimakuvio'), 368, 18, 'l', fh, INKC); }
     S = S0 * 4 / M.m;                                                      // one scale per mass: the arrows fill the panel
     const c = Math.cos(M.r), sn = Math.sin(M.r), t = [c, sn], nr = [-sn, c];        // up the slope and out of it (y up)
     const P = (u, w) => [D.x + u * c - w * sn, D.y - (u * sn + w * c)];              // body frame (u along, w across) to canvas
-    p.push(); p.translate(D.x, D.y); p.rotate(-M.r); p.fill(246, 241, 230); p.stroke(...INKC); p.strokeWeight(2 * U); p.rect(-D.w / 2, -D.h / 2, D.w, D.h); p.pop();
+    p.push(); p.translate(D.x, D.y); p.rotate(-M.r); grect(-D.w / 2, -D.h / 2, D.w, D.h, [[251, 248, 240], [240, 234, 220]], 0); p.noFill(); p.stroke(...INKC); p.strokeWeight(2 * U); p.rect(-D.w / 2, -D.h / 2, D.w, D.h); p.pop();
     const ctr = [D.x, D.y], pN = P(14, -D.h / 2), pF = P(D.w / 2, -D.h / 2);
     arrow(ctr, [0, -M.G], '$\\overline{G}$', fh, [-1, 0.2]);
     arrow(pN, [M.N * nr[0], M.N * nr[1]], '$\\overline{N}$', fh, null);
@@ -164,9 +184,14 @@ new p5((p) => {
     const x2 = at[0] + vec[0] * S, y2 = at[1] - vec[1] * S, L = Math.hypot(x2 - at[0], y2 - at[1]);
     if (L < 1) return;
     const a = Math.atan2(y2 - at[1], x2 - at[0]), H = Math.min(11 * U, L * 0.7);
-    p.stroke(...RED); p.strokeWeight(3.2 * U); p.line(at[0], at[1], x2 - H * 0.8 * Math.cos(a), y2 - H * 0.8 * Math.sin(a));
-    p.noStroke(); p.fill(...RED);
-    p.triangle(x2, y2, x2 - H * Math.cos(a - 0.4), y2 - H * Math.sin(a - 0.4), x2 - H * Math.cos(a + 0.4), y2 - H * Math.sin(a + 0.4));
+    // a straight shaft and a sharp filled head on a white edge; the tip marks the length
+    const c = p.drawingContext, hw = H * 0.43, red = `rgb(${RED.join(',')})`;
+    c.save(); c.translate(at[0], at[1]); c.rotate(a); c.lineCap = 'butt';
+    const head = () => { c.beginPath(); c.moveTo(L, 0); c.lineTo(L - H, -hw); c.lineTo(L - H * 0.8, 0); c.lineTo(L - H, hw); c.closePath(); };
+    c.strokeStyle = 'rgba(255,255,255,0.95)'; c.lineWidth = 6 * U; c.beginPath(); c.moveTo(0, 0); c.lineTo(L - H * 0.8, 0); c.stroke();
+    head(); c.lineWidth = 2.8 * U; c.lineJoin = 'round'; c.stroke();
+    c.strokeStyle = red; c.lineWidth = 3.2 * U; c.beginPath(); c.moveTo(0, 0); c.lineTo(L - H * 0.8, 0); c.stroke();
+    head(); c.fillStyle = red; c.fill(); c.restore();
     tipLabel(name, x2, y2, a, fh, side, RED);
   }
   function dashed(at, vec, name, fh, side) {
@@ -189,7 +214,7 @@ new p5((p) => {
   function graph(M, fh, k) {
     const H = narrow ? HN.gra : 164, [ymax, ystep] = YR[M.m];
     const X = (al) => GR.x0 + al / 45 * (GR.x1 - GR.x0), Y = (F) => GR.y0 - F / ymax * GR.h;
-    p.noStroke(); p.fill(255); p.rect(0, 0, W, H);
+    p.noStroke(); p.fill(255); p.rect(0, 0, W, H); shade(0, 0, W, 7, false);
     p.stroke(220); p.strokeWeight(1); p.line(0, 0, W, 0);
     p.stroke(...GRID); p.strokeWeight(1);
     for (let al = 5; al <= 45; al += 5) p.line(X(al), Y(0), X(al), Y(ymax));
@@ -207,9 +232,15 @@ new p5((p) => {
     for (const key of Object.keys(trail)) {
       const [F, sl] = trail[key], x = X(Number(key)), y = Y(Math.min(F, ymax));
       if (sl) { p.noFill(); p.stroke(...RED); p.strokeWeight(2 * U); p.circle(x, y, 7 * U); }
-      else { p.noStroke(); p.fill(...RED); p.circle(x, y, 7 * U); }
+      else { p.stroke(255); p.strokeWeight(1 * U); p.fill(...RED); p.circle(x, y, 8 * U); }
     }
-    p.noFill(); p.stroke(...INKC); p.strokeWeight(1.5 * U); p.circle(X(M.al), Y(Math.min(M.Fmu, ymax)), 13 * U);   // the current angle
+    p.noStroke(); p.fill(...INKC, 22); p.circle(X(M.al), Y(Math.min(M.Fmu, ymax)), 22 * U);                          // the current angle: a halo and a ring
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(1.5 * U); p.circle(X(M.al), Y(Math.min(M.Fmu, ymax)), 13 * U);
+  }
+  // a soft shadow along a panel's edge (the situation picture stands in front of the white panels)
+  function shade(x, y, w, h, horiz) {
+    const c = p.drawingContext; c.save(); const sg = c.createLinearGradient(x, y, horiz ? x + w : x, horiz ? y : y + h);
+    sg.addColorStop(0, 'rgba(31,41,51,0.13)'); sg.addColorStop(1, 'rgba(31,41,51,0)'); c.fillStyle = sg; c.fillRect(x, y, w, h); c.restore();
   }
 
   // every canvas text: its ink box pushed to simState.labels (canvas coordinates)

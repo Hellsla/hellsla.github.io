@@ -1,22 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: a1971e8760d9ba93
+CONTENT-HASH: cc9767f41f9e549c
 
 ## Blocking
 
 ## Polish
-- lesson.md:287 — "Kappale, joka on kevyempi kuin neste, nousee": "kevyempi" sounds like the weight idea that Yleinen virhekäsitys (line 386) rejects. Fix: "Kappale, jonka tiheys on pienempi kuin nesteen tiheys, nousee" (and "tiheämpi" in the sentence before it is already right).
-- lesson.md:244 — density is described as "kuinka paljon nesteen tietty tilavuus painaa ($\text{kg/m}^3$)". This mixes up weight and mass in a chapter about weight. Fix: "kuinka suuri massa nesteen tai kaasun tietyllä tilavuudella on".
-- inquiry.json exp-4, correct option — "kun kuutio on vain osittain veden alla" is about mercury. Fix: "osittain elohopean pinnan alla".
-- lesson.md:160 (figure "ydin", left and right panels) — a velocity arrow is drawn but there is no resistance arrow. In the rising panel (described as "heti vapautuksen jälkeen", so $v = 0$) this goes against line 287. Fix: either drop $\overline{v}$ from the rising panel or say in the caption that the moment shown is just after release, when the resistance is still negligible. This is a C-level simplification, so it is not blocking.
+- assets/sims/fy4/fy4-17/sim.js:1324 — in mercury the submerged part of the cube shows through a semi-transparent grey tint, so mercury looks see-through. This is a drawing convention and does not mislead about the forces — optionally make the mercury tint almost opaque, or keep the outline only.
+- content/fi-easy/FY4/fy4-17/lesson.md:290 — "Kappale, joka on kevyempi kuin neste, nousee" sits right next to the misconception box, which warns against "kevyt kelluu" — say "jonka tiheys on pienempi kuin nesteen" (C, wording only).
+- content/fi-easy/FY4/fy4-17/inquiry.json:865 (exp-4, correct option) — "kun kuutio on vain osittain veden alla" refers to mercury — "osittain elohopean pinnan alla".
+- assets/sims/fy4/fy4-17/sim.js:1260 — before release the readout shows "levossa" with ΣF ≠ 0 and only G in the diagram. That is right for the instant of release (v = 0, a ≠ 0), but a student may read it as equilibrium. Optional: a state word such as "vapautushetki".
 
 ## Checked
-- Recomputed every number in one script with my own formulas, and they agree with lesson-answers.py: the weights 4,41 / 9,00 / 26,5 / 76,5 N; noste 9,81 N; $F_\text{p}$ for pine −5,40 N; $N$ for steel 66,7 N; steel in mercury 57,6 % (133 N fully under); aluminium half under 4,91 N; worked example 0,640 and 6,40 cm; check-2 0,320 dm³; check-3 2,65 / 0,981 / 1,67 N; siirto 288 kg; a person in air 0,886 N vs 687 N; iceberg 917/1020 ≈ 0,90; ρg = 9,81 kPa/m.
-- Figures are to scale: in "ydin", $F_\text{noste}/G$ is 0,369 for aluminium (1000/2700 = 0,370) and 0,60 for the rising wood; the floating cube is 60 % under. In "kaava" 60 %, in "esimerkki-tulos" 64 %, and the equal arrows in "esimerkki" are equal.
-- check-1 option figures: one correct diagram, and each distractor has exactly one error (noste missing, noste longer than G, an invented upward $\overline{F}$). Each feedback is right.
-- check-3 model: $G$, $F_\text{noste}$ and $T$ act at the right points, $T + F_\text{noste} - G = 0$, and the magnitude criterion fits $T > F_\text{noste}$.
-- The predictions each have exactly one correct option, and the distractors' feedback is right. pred-3's pressure-difference feedback is correct.
-- Experiments: exp-1 holds the cube fully under at 15 cm with a 10 cm side, varying only the material. exp-2 and exp-4 read the settled keys `FnS`, `VsS`, `fracS`, `NS`, which simState sets only once the cube has settled. exp-3 varies only depth with aluminium held, so the measured `Vs` and `Fn` are as claimed.
-- sim.js implements $F_\text{noste} = \rho_\text{neste} A h_u g$ from the submerged height, never from the cube's density. The free cube follows $m a = G - F_\text{noste} - c v$ and settles at $\rho_k L/\rho_n$; on the bottom $N = G - F_\text{noste}$. Its limits (wide tank, model resistance, no added water mass, no air noste) are stated in `model`.
-- Archimedes' derivation (the fluid-block argument), the helium balloon at the ceiling ($F_\text{noste} = G + N$), the ship's average density, and the floating condition $\rho_k < \rho_n$ are all correct. The conditions for the fourth misconception are stated.
-- Exit ticket and johtopäätös model answer agree with the theory and the model values.
-- Scope: FY4 noste slot (B 321). No later-course physics.
+- The diff since origin/main changes only drawing (wall, bench, liquid shading, tint, cube shading, rod, open-headed velocity arrow). update/buoy/advance/settle, simState and the force diagram are unchanged. The tint area ends at the surface and at the tank bottom (H = 0,32 m matches surf→bot at both layouts).
+- One script recomputed every number of the lesson, inquiry and exit ticket with my own formulas (G 4,41/6,38/9,00/26,5/76,5 N, F_noste 9,81 and 133 N, F_p ±, 45,0/91,7/57,6/89,9 %, exp-3 4,91 N, example 0,640 and 6,40 cm, siirto 288 kg and 2943 N, check-2 0,320 dm³, check-3 2,65/0,981/1,67 N, person 0,886 N). All agree with lesson-answers.py and the texts.
+- A replica of the sim's ODE was run for all 135 settings (3 liquids × 5 materials × 3 volumes × 3 start depths). Every run settles (floating or on the bottom) before 8 s. In mercury a wooden cube hops at most 4 mm out of the liquid while settling, which is covered by the "vain havainnollistus" statement.
+- Experiments: exp-1 at 15 cm is fully submerged and gives Fn and Fp. exp-2/4 give FnS/VsS/fracS/NS only once settled. exp-3 depths 0–20 cm isolate the depth. Each experiment's locked variables isolate the one it varies.
+- Predictions, checks and distractors: exactly one correct option in each, and every distractor's feedback gives the right physics.
+- The figures ydin, kaava, esimerkki, esimerkki-tulos and check-a…d are to scale (Al 0,37 G; wood 600 → 1,67 G and 60 %; 64 %). Each check-b/c/d carries exactly the one error its feedback names. malli-lanka is drawn with fbd.py from m = 0,270 kg.
+- Force diagrams follow the checklist: rectangle body, G from the centre, F_noste/N pushing from below, rod and thread forces from the top face, velocity in blue off the body.
+- The model's limits are stated in the sim boxes (wide tank, linear drag, no added mass, no air buoyancy). Archimedes' law, the floating condition and buoyancy in air are within the scope note (B 321).
+- The worked example and the siirto/check-2 solutions are symbolic first and have all seven stages.
+- The hash was the same at the start and at the end.

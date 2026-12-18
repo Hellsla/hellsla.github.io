@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 19899757ed4fd062
+CONTENT-HASH: c1813096f85915f1
 
 ## Blocking
 
 ## Polish
-- [Minor] sim 390 px, "ΔU + pΔV" row label — it runs close to the left edge of the canvas and to the cylinder column. It is not clipped; optionally give it a little more margin.
-- [Minor] sim 1280 px, graph card — the top-right corner of the card is partly covered by the green fullscreen/status icon (seen in the extra-3 and extra-6 captures). This is probably the embed's overlay and was not changed by this diff. Check that it is not hiding anything.
+- [Minor] sim, cooling phase — no capture shows the piston returning, the only state the diff changes (the caption under the bars is hidden then). Judged from the code: the removed label leaves the bars unlabelled while the piston returns, which is intended and harmless. A capture of that state would confirm it.
+- [Minor] sim 390 px — the graph, bars and cylinder are small on the canvas. The labels are legible and nothing is clipped; this is not new.
 
 ## Checked
-- This delta changes only the drawing code of sim.js (backdrop, glass cylinder, hot plate, water tray and foam pad, glinting particles, piston rings and rod, metal weights, wooden shelves, white graph card, glow under the path lines, halo on the current point, glossy bars). Captures stamped for hash 19899757ed4fd062.
-- extra-1-alku-390 (start), extra-2-lammitys-390 (hot plate with arrows), extra-3-ylhaalla-1280 (piston up, p·ΔV area), extra-6-B-jaahdytys-1280 (cold water, latch pins, blue arrows down), extra-8-B-lisays-390 (cycle B heating, shelves with weights), extra-9-B-valmis-390 (cycle done, W area and hatched Q2 area).
-- All labels are still LaTeX and readable. Nothing is clipped or overlapping, and the layout is intact at 390 and 1280 px. The graph, the p·ΔV area, the Q and ΔU+pΔV bars and the Q1 and W+Q2 bars keep their colours and meaning.
-- The added gloss and shadows are restrained. They do not hide the data: the glow under the path lines and the halo on the current point stay subordinate to the 3 px line and the marker. The latch pins and the weight on or off the shelves are still easy to see.
-- I did not open extra-4, 5, 7 or the other 1280 captures, because they show the same drawing code in neighbouring states.
+- Delta: only `lessons/FY3/fy3-11/sim.js` changed (`bars()` gets a `returning` argument and hides the "lämmitys" or "kierros" caption while the piston returns). The captures are current for this hash.
+- Opened sim-1280 (start), sim-t50-1280 (heating, p·ΔV area, Q bar and ΔU+pΔV bar), sim-t100-390 (end of the run, 390 px) and lab-1280 (simulation beside the experiments).
+- The caption "lämmitys" shows under the bars in the heating states. All labels are LaTeX, readable and not clipped. The graph, the area and the Q and ΔU+pΔV bars keep their colours and meaning. The layout is intact at 390 and 1280 px.
+- I did not open the figures, theory or exercise captures: the diff does not touch them and the hash otherwise matches the version I passed.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

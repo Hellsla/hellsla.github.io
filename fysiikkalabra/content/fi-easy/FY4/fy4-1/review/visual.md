@@ -1,20 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 581e6c008269213b
+CONTENT-HASH: 2ebb112280ea05d7
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] sim canvas, all captures — The velocity arrow is drawn at lane height `ly+14`, so it overlaps the cart's glass cabin. It is a white-edged arrow and the colour code stays legible, but the cabin is partly hidden. Raise the arrow 3–4 px, or leave it as it is.
-- [Minor] sim-1280 and the 360 px and 390 px captures — At t=0 the two start-line ticks sit directly over the carts' arrow and cabin. Draw the ticks first or make them paler.
-- [Minor] sim-1280 — The ring and the halo on the graph's present-moment point give a dark grey halo where the two lines overlap, for example at t=0. The coincident points are still readable, so this is cosmetic.
+- [Minor] inquiry.json check-3 criterion 4 — "Käytän yksiköitä oikein: matka ja siirtymä kilometreinä." is correct for the cyclist task. Since the displacement is zero, "matka kilometreinä ja siirtymä yksikön kanssa (0 km)" would be clearer. Optional.
+- [Minor] fig 2-5 (Ennusta options) — Line A is orange and line B blue dashed, as in the simulation. At 390 px the labels A and B are small, but they are readable and set beside the line ends. No change needed.
 
 ## Checked
-- Opened the after captures extra-fy4-1-jalkeen-390-run, -1280-c4-t10, -360-c4-t5 and -390-c3-t6.
-- Opened the before capture extra-fy4-1-ennen-390-c3-t6 and compared it with the matching after capture.
-- Opened fy4-1-sim-390, fy4-1-sim-1280 and fy4-1-sim-t50-390.
-- Did not open the other before captures (ennen-1280, -360, -390-run), jalkeen-1280-run, or sim-t25/sim-t100; the opened 360, 390 and 1280 px after captures cover the same code paths.
-- The change is the sim.js drawing code only. Carts read clearly at 360 px; velocity arrows keep the lane colour and point correctly both ways, length proportional to speed; the graph card keeps data dots distinct from the lines; axes carry LaTeX labels with units; nothing clipped or overlapping.
+- Opened fy4-1-stage-ennusta-390-1 (the four option figures opt-b-steeper, opt-same, opt-b-gentler and the "A, B" figure), fy4-1-fig-3-390, fy4-1-sim-390, fy4-1-exp-exp-2-390-1 and fy4-1-stage-tarkista-390-2.
+- Figures: A is now orange and B blue, the same as the simulation's carts and graph legend. Dashes still separate coincident lines, and the "A, B" label on the identical lines is clear. Axes carry LaTeX labels with units, and nothing is clipped. The colours cannot be confused with the force/velocity/acceleration convention, because they are cart identities.
+- Koe 2 intro: "lähtee edempää kuin kärry A, eli suuremmasta paikan $x$ arvosta" reads fluently, and the sim shows C at 20 m, so text and picture agree. The math is LaTeX.
+- The check-3 criterion renders fine in the tarkista stage. I did not open the other captures. They are unaffected by this diff.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4
