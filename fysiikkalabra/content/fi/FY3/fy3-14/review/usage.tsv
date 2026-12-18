@@ -50,3 +50,13 @@ date	lesson	course	agent	stage	model	effort	mode	round	tokens	input	output	cache
 2026-12-18T04:37Z	fy3-14	FY3	science-reviewer	review	claude-opus-5-5	medium	full	1	813417	18	6562	705042	101795	108839	9	2694	12		0.7813	transcript	6b6261a237ff
 2026-12-18T04:37Z	fy3-14	FY3	pedagogy-reviewer	review	claude-sonnet-5-5	medium	full	1	232547	8	2721	161062	68756	75693	4	2578	13		0.2313	transcript	6e4e80f0e41a
 2026-12-18T04:37Z	fy3-14	FY3	orchestrator	orchestrate	claude-fable-5-2		session	1	25358638	223	71418	24830738	456259	318765	105	29796	100		18.9060	transcript	b53daa4b07a4
+2026-12-18T12:20Z	fy3-14	FY3	science-reviewer	review	claude-opus-5-5			1	405837	12	9039	294127	102659	103531	6	92	9		0.7529	transcript	cd21ba5e410e
+2026-12-18T12:20Z	fy3-14	FY3	science-reviewer	review	claude-opus-5-5			1	609119	16	9821	495999	103283	104029	8	101	10		0.8121	transcript	4680d4b58eba
+2026-12-18T12:20Z	fy3-14	FY3	pedagogy-reviewer	review	claude-sonnet-5-5			1	250558	8	5579	164474	80497	80985	4	47	7		0.2899	transcript	3109b454671e
+2026-12-18T12:20Z	fy3-14	FY3	visual-editorial-reviewer	review	claude-sonnet-5-5			1	288393	18	3280	236574	48521	49195	8	36	12		0.2015	transcript	913e074d2a96
+2026-12-18T12:20Z	fy3-14	FY3	visual-editorial-reviewer	review	claude-sonnet-5-5			1	216292	16	2604	166656	47016	47619	7	29	11		0.1769	transcript	47a3e6101a0d
+2026-12-18T12:20Z	fy3-14	FY3	visual-editorial-reviewer	review	claude-sonnet-5-5			1	214715	10	1825	160349	52531	53032	5	26	8		0.1817	transcript	8cf9f94542d5
+2026-12-18T12:20Z	fy3-14	FY3	pedagogy-reviewer	review	claude-sonnet-5-5			1	233584	12	2494	160452	70626	71153	5	29	6		0.2336	transcript	4f5686c9a4b5
+2026-12-18T12:20Z	fy3-14	FY3	science-reviewer	review	claude-opus-5-5			1	753376	18	9702	646368	97288	98083	9	101	10		0.8098	transcript	ac82d0e17b7e
+2026-12-18T12:20Z	fy3-14	FY3	pedagogy-reviewer	review	claude-sonnet-5-5			1	382925	16	6962	293348	82599	83123	7	63	9		0.3348	transcript	9cb921b48e20
+2026-12-18T12:20Z	fy3-14	FY3	orchestrator	orchestrate	claude-fable-5-2		session	1	12707513	153	44323	12420430	242607	164170	74	8400	88		10.1749	transcript	0166a590842a

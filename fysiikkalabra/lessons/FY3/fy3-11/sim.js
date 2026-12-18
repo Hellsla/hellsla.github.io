@@ -117,7 +117,7 @@ new p5((p) => {
     cylinder(P, phase, u, V, pr, speed, ts);
     graph(P, phase, u, V, pr, done, ts, fh);
     const area = areas(P, phase, u);
-    bars(done, Q1, Q2, W, Qh, dU, Wk, ts);
+    bars(done, returning, Q1, Q2, W, Qh, dU, Wk, ts);
 
     // readout: at most four short lines
     const J = (x) => `${Math.round(x)}\\,\\text{J}`;
@@ -307,7 +307,7 @@ new p5((p) => {
   }
 
   // energy bars: heating Q against ΔU + Wₖ; when the cycle is done Q₁ against W + Q₂
-  function bars(done, Q1, Q2, W, Q, dU, Wk, ts) {
+  function bars(done, returning, Q1, Q2, W, Q, dU, Wk, ts) {
     const sc = (BAR.x1 - BAR.x0) / BAR.jmax, fz = ts(12), [y1, y2] = BAR.y, h = BAR.h;
     const row = (y, segs) => {                                          // a white track; the segments are glossy and clipped to it
       const c = p.drawingContext, bw = BAR.x1 - BAR.x0; let x = BAR.x0;
@@ -328,7 +328,7 @@ new p5((p) => {
       lab(`$${tc('Q', COL.Q)}$`, BAR.x0 - 8, y1 + h / 2 + fz * 0.36, 'r', fz);
       lab(`$${tc('\\Delta U', COL.dU)} + ${tc(__('wk'), COL.Wk)}$`, BAR.x0 - 8, y2 + h / 2 + fz * 0.36, 'r', fz);
     }
-    lab(done ? __('kierros_2') : __('lammitys_2'), BAR.x0, y2 + h + fz + 8, 'l', fz);
+    if (done || !returning) lab(done ? __('kierros_2') : __('lammitys_2'), BAR.x0, y2 + h + fz + 8, 'l', fz);   // no caption while the piston returns: the gas is cooled then, and the bars still hold the heating's split
   }
 
   // every canvas text is one $…$ string drawn by KaTeX at p.text's place; its box (measured by p.textWidth) goes to simState.labels
