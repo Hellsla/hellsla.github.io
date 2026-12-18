@@ -33,10 +33,10 @@
       "lead": "Input · $20\\,\\text{min}$. Your task for this part: answer one question in three sentences.",
       "ordered": true,
       "items": [
-        "Explore the comparison table below and press the buttons to compare worlds ($8\\,\\text{min}$).",
-        "Read what a human needs and why a habitat must be strong ($5\\,\\text{min}$).",
-        "Read how heat moves and why insulation matters ($4\\,\\text{min}$).",
-        "Choose one question from “Choose a question” at the end of this part. Answer it in your notebook in three sentences with the sentence frames: one that compares, one that describes and one that justifies ($3\\,\\text{min}$)."
+        "Essential · Explore the comparison table below and press the buttons to compare worlds ($8\\,\\text{min}$).",
+        "Essential · Read what a human needs and why a habitat must be strong ($5\\,\\text{min}$).",
+        "Essential · Read how heat moves and why insulation matters ($4\\,\\text{min}$).",
+        "Essential · Choose one question from “Choose a question” at the end of this part. Answer it in your notebook in three sentences with the sentence frames: one that compares, one that describes and one that justifies ($3\\,\\text{min}$)."
       ],
       "class": "jk-phases",
       "list_class": "jk-strip"
@@ -436,10 +436,10 @@
       "lead": "Work · $40\\,\\text{min}$. Your task for this part: find out which of three materials keeps warm water warm for longest, and use the result in a habitat concept.",
       "ordered": true,
       "items": [
-        "Predict which material keeps water warm best, and write down why. Time: $3\\,\\text{min}$.",
-        "Read the safety rules, set up four cups and take the first reading. Time: $7\\,\\text{min}$.",
-        "Take a reading every $2\\,\\text{min}$ for $20\\,\\text{min}$. Between readings, start your habitat sketch. Time: $20\\,\\text{min}$.",
-        "Draw the graph, answer the two reading questions and write your claim. Time: $10\\,\\text{min}$."
+        "Essential · Predict which material keeps water warm best, and write down why. Time: $3\\,\\text{min}$.",
+        "Essential · Read the safety rules, set up four cups and take the first reading. Time: $7\\,\\text{min}$.",
+        "Essential · Take a reading every $2\\,\\text{min}$ for $20\\,\\text{min}$. Between readings, start your habitat sketch. Time: $20\\,\\text{min}$.",
+        "Essential · Draw the graph, answer the two reading questions and write your claim. Time: $10\\,\\text{min}$."
       ],
       "class": "jk-phases",
       "list_class": "jk-strip"

@@ -202,8 +202,7 @@
       "criteria": [
         "Laskin suhteen $G/m$ ja huomasin sen pysyvän samana samassa paikassa.",
         "Erotin massan (ei muutu) ja painon (muuttuu paikan mukana).",
-        "Kerroin, että voimamittari mittaa vuorovaikutusta eli voimaa.",
-        "Erotin simulaation laskemat arvot mittauksista."
+        "Kerroin, että voimamittari mittaa vuorovaikutusta eli voimaa."
       ]
     },
     {
@@ -418,8 +417,7 @@
       "criteria": [
         "Sanon, että massa kertoo ainemäärän, on kilogrammoina ja pysyy samana Kuussa ja Maassa.",
         "Sanon, että paino on voima, newtoneina, ja kertoo astronautin ja taivaankappaleen välisen vuorovaikutuksen voimakkuuden.",
-        "Käytän kaavaa $G = mg$ ja sanon, että Kuun $g$ on noin kuudesosa Maan arvosta.",
-        "Erotan, että voimamittari mittaa painoa, ei massaa."
+        "Käytän kaavaa $G = mg$ ja sanon, että Kuun $g$ on noin kuudesosa Maan arvosta."
       ],
       "model": "Astronautin massa, esimerkiksi $80\\,\\text{kg}$, kertoo, kuinka paljon ainetta hänessä on, ja se pysyy samana kaikkialla. Paino on voima, jonka yksikkö on newton: se kertoo, kuinka voimakkaasti astronautti ja taivaankappale vuorovaikuttavat. Paino lasketaan kaavasta $G = mg$. Kuun ja astronautin välinen vuorovaikutus on heikompi kuin Maan ja astronautin, ja Kuun $g = 1{,}62\\,\\text{m/s}^2$ on noin kuudesosa Maan arvosta $9{,}81\\,\\text{m/s}^2$. Siksi sama massa painaa Kuussa noin kuudesosan Maan painosta, ja voimamittarin jousi venyy kuudesosan.",
       "optional": true

@@ -1,14 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 0a99b07a1f90f5ed
+CONTENT-HASH: d2479cdbe674ad19
 
 ## Blocking
 
 ## Polish
+- inquiry.json `data` text — "Pallo ja lattia muodostavat eristetyn systeemin", while check-3's model answer (rightly) uses ball, floor and air; the air also takes energy (drag, sound). Fix: "Pallo, lattia ja ilma muodostavat eristetyn systeemin" so the two say the same (C-level, not blocking).
+- inquiry.json `virhe`, correct option's feedback — "Lämpöenergia on yhtä suuri kuin auton alkuperäinen liike-energia". Fix: "Lämpöenergian kasvu on yhtä suuri kuin …" (the system had thermal energy before the braking too).
+- lesson.md:118 (hydropower caption) — "potentiaalienergia muuttuu turbiinissa liike-energiaksi": the water's potential energy becomes kinetic energy on its way down, and the turbine turns the water's energy into its own rotation. Fix: "veden potentiaalienergia muuttuu liike-energiaksi, turbiini pyörii ja generaattori tuottaa sähköenergiaa".
+- glossary `lämpöenergia` ("hiukkasten satunnaiseen liikkeeseen") vs lesson.md:125 ("liikkeeseen ja niiden välisiin vuorovaikutuksiin"): the lesson's wording is the better one. Align the glossary when it is next edited.
 
 ## Checked
-- Delta only: in Ennuste 1 the choice now uses `layout: figures`, and each of the four options shows one figure (opt-ek-all, -zero, -more, -less). The option texts, the feedback and the correct flag are unchanged, and the one correct option is still "E_p = 0, E_k = 981 J".
-- Recomputed from the task text: m = 981 J / (9,81 m/s² · 2,0 m) = 50 kg. With the bottom as the zero level and no friction, E_p = 0 and E_k = 981 J at the bottom.
-- figures.py `_bottom_option` draws on a linear axis, 0–1200 J (0,2 px/J), and the same dashed line at 981 J appears in every option, so the "mittakaavassa" claim holds. The bars are 981, 0, 1150 and 650 J, as the alt texts say. Checked against the 390 px captures fig-2…fig-5.
-- Each figure matches its option's claim. all: the E_k bar reaches the 981 J line exactly. zero: both energies are drawn as zero lines. more: the bar is above the line (1150 J). less: the bar is below the line (650 J). In every figure E_p = 0, which is right at the task's zero level.
-- No figure shows the verdict: no option is marked right or wrong, and none adds thermal energy or any other quantity. The figures introduce no physics beyond FY2 scope.
-- Hash checked at the start and at the end: unchanged.
+- I recomputed the simulation with my own midpoint integrator (tangential equation dv/dt = −g sin θ − μg·sgn v, step 0,1 ms), independent of sim.js and lesson-answers.py. Exp-1 at t = 1, 2, 3 s: E_p/E_k = 63/918, 862/119, 424/557 J. Exp-2 at t = 8 and 16 s: mechanical 469 and 143 J, thermal 512 and 838 J. The total is 981 J = m·g·h₀ throughout. This matches the model answer, the feedback and lesson-answers.py to the joule.
+- sim.js equation of motion for a bead on y = (A/2)x² with constant friction μmg: I derived it from energy and it is correct. The thermal energy is the friction work along the path, and the stuck/turning rule is sound. The largest-remainder rounding makes the parts add up to the total. simState gives Ep, Ek, Eth, Ekok. The experiments lock kitka and h₀ and vary only t.
+- The model's limits are stated in the model box: constant friction per metre, no air resistance, values are model values.
+- Inquiry numbers: data 0,29 J; siirto 335 kJ; check-2 2380 J (2,4·10³ J lies inside the 2 % tolerance); example 120 J; exit ticket 3,8 kJ. Every mistake value and hint is consistent.
+- Every choice item has exactly one correct option, and every distractor's feedback is physically right (pred-1, pred-2, exp-1, exp-2, kertaus, virhe, check-1, check-kitka).
+- Figure *sailyminen* is to scale, as it claims: 0,16 px/J. The bars are 800, 300+450+50 and 700+100 J, and the middle skater sits at about 0,39 of the rim height, which matches 300 J.
+- The worked example is solved symbolically first. The kJ→J conversion is right, the rounding reason holds and the reasonableness check works (120/840 is about 1/7).
+- Heat and thermal energy follow the guardrails: net transfer from warmer to colder; friction creates no energy; FY2 keeps "lämpöenergia".
+- Scope: no E_k or E_p expressions and no W = Fs, Q = cmΔT or first law. The formula section is named after its law.
+- Hash was d2479cdbe674ad19 at the start and at the end.

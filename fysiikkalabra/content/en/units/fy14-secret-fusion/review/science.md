@@ -1,6 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 67d3e49f7accf8f4
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: 75d985d8944cf205
 
-1. Blocking: none
-2. Checked: Box (after the pinch figure): Z-pinch current along the column makes an azimuthal field circling it; the force qv x B on the moving charges points to the axis. Correct (current parallel to axis, B azimuthal, I x B radially inward), matches the pinch paragraph and the figure (B out of page above, into page below, F inward). One answer, fence well formed. Polish: none.
+## Blocking
+None.
+
+## Polish
+None.
+
+## Checked
+- I read the diff against main (`git diff -- content`). The only change is one `prior` line in inquiry.json, which now says "go further:". The physics is unchanged.
+- "A magnetic field pushes moving charges sideways and can guide them along field lines" is right: the Lorentz force is perpendicular to the velocity, and charges gyrate about the field lines while they stream along them.
+- It agrees with the unit's pinch section (the force on moving charges) and with its stellarator drift sentence.
+- The previous full review is unaffected.

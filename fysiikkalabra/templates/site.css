@@ -522,6 +522,7 @@ p.sol-answer{display:inline-block;margin:.1rem 0 .5rem;padding:.35rem .9rem;back
 @media (max-width:600px){details.solution .steps{padding:.7rem .75rem}details.solution .steps .katex-display{padding:.6rem .5rem}details.opt{padding:0 .8rem}details.opt>.activity{margin:.8rem 0 1rem}}
 @media (max-width:600px){.sol-step .eq-chain{margin-inline:-.45rem;max-width:calc(100% + .9rem);padding-inline:.35rem}}   /* a phone: a calculation in rows may use the padding of the box around the solution, so a fraction row (fy9-moderni, the minikoe pages: Sijoitus in rontgen) is not clipped 19 px short (2026-11-28) */
 @media (max-width:389px){.eq-chain .katex,.katex.kx-wide{font-size:.95em}}   /* the narrowest phones: a calculation row or a wide inline formula in a solution, hint or feedback 16 px like the display formulas around it (above), so a row 4-9 px too long fits (fy9 pankki pages, fy1-rutiinit en, main run 49205202980) */
+@media (max-width:389px){.rutiini-kortti .steps .katex{font-size:1.1em}}   /* a routine's model solution on the narrowest phone: KaTeX's 1.21em is 1.1em (18.7 px, over the 17 px text) because this page has no lesson.js to give a too-wide inline formula its own scrolling line; the cm²→m² chain was 14 px too wide (fy1-rutiinit, main run 49294380967; the page draws its tasks at random, so only some runs met it) */
 @media (max-width:30rem){.kr-open>.kr-open-body{padding-left:.5rem}.kr-open-body .katex-display>.katex{font-size:.95em}}   /* a phone: an opened solution's text and display formulas use the width the indent took (transatlantic-lesson-8/9, 390 px) */
 p.kt-abitti{max-width:44rem}   /* the link line under a lesson or a bank page is a line of text, not wider than a reading column (1024-1920 px) */
 .ml-entry{max-width:44rem}
@@ -2071,6 +2072,14 @@ main.kr-team{max-width:68rem}
 .kr-fig-pic svg{display:block;width:100%;height:auto}
 .kr-fig-pic img{display:block;width:100%;height:auto;border-radius:6px}
 .kr-fig-wide{max-width:none}
+/* 92.1: a picture pair (jaksot.py "kuvapari"): two pictures of one idea, the same height in their own proportions side by side on a wide screen, one under the other on a phone */
+.kr-pair .kr-pair-grid{display:grid;gap:1.5rem 1.25rem;margin-top:.75rem}
+.kr-pair .kr-pair-fig{margin:0;max-width:none;min-width:0}
+.kr-pair .kr-pair-label{margin:0 0 .4rem;font:700 var(--fs-ui) var(--sans);letter-spacing:.04em;text-transform:uppercase;color:var(--ink-2)}
+.kr-pair .kr-pair-note{margin:.9rem 0 0;font:var(--fs-small) var(--sans);color:var(--ink-2)}
+.kr-pair .kr-pair-q{margin:1rem 0 0;padding:.75rem 1rem;border-left:5px solid var(--kr-pink,#fca5c7);border-radius:0 12px 12px 0;background:var(--kr-pink-soft,#fff0f6);font:700 1.125rem/1.45 var(--ahjo-head,var(--sans));max-width:44rem}
+@media (min-width:44rem){.kr-pair .kr-pair-grid{grid-template-columns:var(--cols)}}
+@media print{.kr-pair .kr-pair-grid{grid-template-columns:var(--cols)}.kr-pair .kr-pair-fig{break-inside:avoid}}
 .kr-fig-small{max-width:22.5rem}
 .kr-fig-medium{max-width:32rem}
 .kr-fig .kr-credit{margin:.2rem 0 0;font:var(--fs-small) var(--sans);color:var(--ink-2)}
