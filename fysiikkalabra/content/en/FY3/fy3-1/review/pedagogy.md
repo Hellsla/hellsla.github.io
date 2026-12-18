@@ -1,17 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 3e391cca246b9c8f
+CONTENT-HASH: 2977bcbdb1f67183
 
 ## Blocking
+(none)
 
 ## Polish
-- inquiry.json (exit ticket) — tests only spring proportionality, not mass vs weight; add a mass/weight item.
-- sim stage — the readout "Mass is the same everywhere. Only weight changes…" and the four-body bar chart disclose the answer to prediction 2 as soon as the sim opens; move the sentence behind "Model assumptions".
-- lesson.md ISS caption — "fall around the Earth together" is FY4-level and may confuse; say plainly that weight still exists there.
+(none new; the polish items of round 1 stand)
 
 ## Checked
-- Faithful translation of the Finnish structure: same stages, seven-stage example, figures, predictions, locks.
-- Prerequisite (direct proportionality, FY1) used and retrieved; Moon question answered after commitment.
-- Slot scope kept: no motion, no Newton's laws.
-- Misconception-based distractors with repairing feedback; checks cover concept, graph slope, explanation with criteria.
-- Terms: weight / mass / force meter used consistently; reading level suits 16–19.
-- Phone: sim and experiment card legible at 390 px.
+- johtopaatos (explain): the removed criterion "I distinguished the values calculated by the simulation from measurements" is not asked by the prompt (ratio, weight versus mass, what a force meter measures). The three remaining criteria are observable and match the prompt. The model answer still names the simulation as a model (G = mg), so the model-value rule is kept.
+- check-3 (explain): the removed criterion "a force meter measures weight, not mass" is not asked by the prompt (why the astronaut weighs a sixth; mass, weight, interaction, units). The three remaining criteria cover exactly the concepts the prompt names.
+- Removing both criteria makes the self-assessment fairer and shorter; no answer is disclosed and no experiment, option or feedback was touched.
