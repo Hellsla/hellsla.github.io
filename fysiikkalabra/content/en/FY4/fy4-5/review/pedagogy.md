@@ -1,21 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 1b78e7ca18d92a7a
+CONTENT-HASH: deae64720f3f90de
 
 ## Blocking
 (none)
 
 ## Polish
-- lesson.md Key idea — "In the chapter *Newton's second law* you learn that the net force determines the acceleration"; that chapter is the prerequisite (prior list), so write "you learned".
-- lesson.md hero and capture #3 — the Miksi is how hard the sled presses on the ground, but the picture shows two red sleds on ice and the sunk-in versus shallow track in the description is not visible at 390 px. Draw the track depth so the question is visible.
-- inquiry.json kertaus and virhe (both optional) — both ask "no forward force on a sliding object"; the diagram-error item repeats the retrieval choice. Vary one (e.g. error on a slope normal force) so the lesson covers more skills.
-- Simulation at 390 px (capture #2): the situation picture and free-body diagram are thumbnail-sized, so arrow lengths (the point of the experiment) are hard to compare; give the diagram more of the width on a phone.
-- lesson.md "marking instructions of the matriculation examinations" paragraph — exam-board advice in a theory text, with year-specific scoring detail that will age; shorten to the principle (all forces, none invented, names) or move it out.
+- inquiry.json exp-1 intro — "Record at least at 0°, 30° and 60°" while the unreset sim shows 30° by default (fy4-5-lab-1280.png); the student must press Set up first. A short "Press Set up first" would save confusion. Low priority.
+- sim drawing (fy4-5-sim-t50-390.png) — at 390 px the free-body diagram is small: the symbols N, G, F are tiny and the sled rectangle occupies only a fifth of the panel. Enlarge the rectangle and labels in the narrow layout. The situation panel gets more room than the force diagram, which is the thing being taught.
+- sim drawing — the new scenery (hills, trees, clouds, ice shine) is decorative and quiet, and it never carries meaning; keep it that way (no colour for meaning other than red force and blue velocity). No change needed.
 
 ## Checked
-- Path from fy4-4 to the 8-step method, components and the equation of motion; the hook (normal force in pull versus push) is answered by pred-1, exp-1 and exp-2.
-- pred-1 and pred-2 refutable in exp-1 (angle varied, F, m and mode locked); wrong options each name a misconception (N = G, "rope carries half", unchanged acceleration).
-- exp-1 numeric (F_y from G - N) makes the student act on the table; conclusion has observable criteria including a measurement.
-- Force-diagram plan: identify (kertaus, check-1), select (hissi, distractors with one error each, feedback names it), error (virhe), draw (check-3, `draw: true`), equations (siirto, check-2, exit). Option figure #4-7 and #12 show arrows without verdicts.
-- Worked example is staged, diagram stage precedes the equations; siirto (accelerating fish) and check-2 are not repeats of it.
-- Exit ticket tests identification, components-not-forces and the vertical equation.
-- Workload high (8-step guide plus components plus two experiments) but optional items keep the core path to about an hour; exercises and 1280 px captures not opened.
+- Read the whole packet: the course goals, the slot, the lesson text, all of inquiry.json (hook, retrieval, two predictions, sim, both experiments, conclusion, interpret, find-the-error, select, transfer, three checks including the draw task), the exit ticket (3 questions), the sim-spec, the force-diagram standard and the capture list.
+- Opened: the before/after picture fy4-5-pari-390.png, the sim at 390 px with the run paused (fy4-5-sim-t50-390.png) and Tutki at 1280 px (fy4-5-lab-1280.png). I did not open the other captures, the English picture or the exercises (not mine).
+- Learning path: hook, predictions, experiment with a locked force and mass and a varied angle, a numeric question from the table, a conclusion, the theory, a staged example, tasks, checks. It fits one lesson and meets the slot goals, with a draw task (check-3) and all five fbd skills tagged.
+- The experiment can refute the predictions: N and a are measured at several angles, and the options' feedback names the vertical component.
+- The sim's drawing change does not change the pedagogy: the arrows are red, the velocity is blue and in the situation picture only, the components are dashed, and the force diagram is a rectangle with each force from its own point. Colour is not the only carrier (symbols and line style). Texts, controls and tasks are as before.
+- The sim's text sits behind the named boxes (How to use / Assumptions / How the calculation works); the wide layout puts the sim beside the experiment.
+- Hash at start and end equal.

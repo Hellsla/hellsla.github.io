@@ -1,22 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: c255eb8f221c3b21
+CONTENT-HASH: a52fb290348bd74c
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] fig-3 (strobe, lesson.md:16–24) — the heading "decelerating motion, frames 1 s apart" sits on the dashed divider, and the $\overline{a}$ label touches its arrowhead at the lower left — move the label below the divider and nudge the $\overline{a}$ label clear of the arrow.
-- [Minor] example step 4 — the plain units "(m, m/s, m/s²)" in prose — write them as LaTeX, $\text{m}$, $\text{m/s}$, $\text{m/s}^2$.
-- [Minor] inquiry "Prior knowledge", second item — the source line "chapter Acceleration of free fall: v = gt" puts a formula into the chapter title and reads oddly — give the chapter name only.
-- [Minor] fig-5 (tangent) — the word "tangent" is blue like the velocity, so the label and the velocity share a colour; this is acceptable, but the word could be dark to keep blue for $v$ only.
-- [Minor] hero — the falling stones are small and the blue marker pole in the middle competes with them; the picture still reads as a drop from a bridge.
+- [Minor] sim canvas, 390 px — at about t = 2 s the ghost carts, the live cart and the two arrows crowd the left end of the road, so the lower arrow label sits close to the cart roof. It stays readable; no change needed unless the layout is revisited.
+- [Minor] process — the packet named hash a52fb290348bd74c, but the hash at review time was a93411d4035748e5 (the only working-tree change is review/checks.txt). I judged the captures as they were; the developer should confirm they were made from the current sim.js.
 
 ## Checked
-- contact-1 (captures #1–#12), top-390, sim-390 and sim-1280 via the lab capture, fig-1…fig-6 and fig-10 at 390 px.
-- example-390 parts 1 and 2 (the staged calculation, aligned rows, the Reasonableness block).
-- theory-1280-1 (three figures beside their paragraphs), intro-1280, lab-1280 (experiments beside the simulation).
-- open-exercises-L2-1280-3 (an opened solution, the Answer box, the Check field).
-- Not opened one by one: the remaining stage captures, the open-ennusta/tarkista captures, and exercise levels 1 and 3. These are covered by the contact sheet and by layout and accessibility checks that were not available in the packet (check_lesson not run).
+- sim-390 (start) and sim-t25-390 and sim-t50-390 (mid-run, with the ghost carts and the speed streaks), the road, cart, clouds, hills, arrows and graph cards.
+- sim-1280 (start) and sim-t100-1280 (end of run): the graphs, the filled v-area, the cart at x = 36 m.
+- docs/audits/2026-12-18-sim-grafiikka-fy4a/fy4-2-en-390.png (fi and en side by side). Readout and slider labels in English use a decimal point: "2.0 m/s²", "0.0 m", "t = 3.4 s", all as KaTeX with upright units and a thin space. The Finnish side keeps the comma.
+- Colours kept: velocity blue, acceleration orange. The arrow heads are sharp and the arrows read clearly. Label positions and text are unchanged. There is no clipping or overflow in the captures.
+- Not opened: the figure captures and the exercises, because only the sim drawing and figures.json changed. The earlier PASS covers them.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish (English text) 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

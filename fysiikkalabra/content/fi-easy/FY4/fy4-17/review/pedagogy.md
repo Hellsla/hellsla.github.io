@@ -1,21 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: a1971e8760d9ba93
+CONTENT-HASH: cc9767f41f9e549c
 
 ## Blocking
 (none)
 
 ## Polish
-- inquiry.json pred-1 (correct option feedback) — gives the model numbers ($9{,}81\,\text{N}$, $4{,}41\,\text{N}$, $76{,}5\,\text{N}$) as soon as the student commits, so Koe 1 confirms what is already shown. Gating on commitment is respected, but keep the numbers for the experiment's own feedback and say only "yhtä suuri, koska tilavuus on sama".
-- lesson.md figure `ydin` (aria-label) — the label names a velocity arrow only in the left panel, yet the right panel ("nousee", just released) also draws a blue velocity arrow up, while the text says the body is at rest at release. Describe every drawn arrow in the label, or leave out the velocity arrow in the right panel.
-- Simulation readout (capture #2) — before *Käynnistä* it shows "$\Sigma F = -6{,}38\,\text{N}$ … levossa" and "$F_\text{p} = \ldots$". A student can read this as a body at rest with an unbalanced force. Show "ei vielä vapautettu" until the release.
-- inquiry.json check-2 — the cube is the worked example's cube at half size (density $640\,\text{kg/m}^3$), and hint 3 gives the solving formula. Use another density and drop the formula from hint 3.
-- lesson.md Ydinajatus — "alapintaan kohdistuva voima eli alapintaan osuva voima" explains nothing more; cut the second half. The model box says a floating cube is "asetetaan tarkasti tasapainosyvyyteen", so the end state of Koe 2 is partly set by the program. It is stated openly and the motion is computed, so this is acceptable.
+- assets/sims/fy4/fy4-17/sim.js (velocity arrow) — in the steel-sinking state at 1280 px the blue velocity arrow runs through the bench and out of the canvas, so its open head and the label $\overline{v}$ are cut off at the bottom edge. The same happened before the change, so it is not new. Fix: cap the arrow length so its head stays inside the canvas.
+- assets/sims/fy4/fy4-17/sim.js (ice cube) — the ice cube held at depth is pale blue on blue water. Its outline separates it from the water, but only just. The tint over the submerged part could be a little weaker for light materials. It is still legible.
+- assets/sims/fy4/fy4-17/sim.js (held cube) — the rod force $\overline{F}_\text{p}$ is drawn as a dot when it is almost zero (ice, $0{,}81\,\text{N}$). This is correct and unchanged. A student may not read it as "a very small force". The readout beside it gives the value, so this is only a note.
 
 ## Checked
-- Path: prerequisites (pressure, $m=\rho V$, rest) are retrieved; the hook, the three predictions and Koe 1–2 lead to Arkhimedes, floating and the ship; the slot's goals are covered and no more.
-- Predictions can be argued from pressure and balance before the evidence. Each wrong option's feedback repairs its misconception (weight, "wants to rise", 50 %, depth).
-- Koe 1 and 2 control one variable with the others locked; Koe 2 includes aluminium, so the "floats" rule can be refuted. Koe 3 and 4 are optional. The workload fits one lesson.
-- Worked example: seven stages, diagram before the equations, a check of reasonableness.
-- Force diagrams: check-1 has four figure options, each with one named error; check-3 is a `draw` task with a model figure and criteria; solutions draw the diagram first. The exit ticket tests the core idea.
-- Captures at 390 px: figures legible, the simulation controls clear, no clipping. The hero and theory figures do not give away the opening answer.
-- Finnish: terms from the glossary, number + unit in LaTeX, plain sentences for S2 readers.
+- Read the whole packet: course goals, slot, lesson text, all four experiments, the explain item, the siirto task, the three checks, the exit ticket, the sim-spec and the force-diagram section.
+- Learning path and activities are unchanged by this diff. They fit the topic: three predictions with misconception-based distractors, and experiments that can refute them (different material at the same volume, floating, depth). Experiment 4 (mercury) is optional and sensible. The workload is one lesson.
+- Force-diagram plan: identify (check 1, one error per distractor figure, feedback names it), draw (check 3, `draw: true`, model figure) and equations (check 2, siirto). Solutions have the diagram before any equation.
+- Looked at the before and after captures of the simulation: floating birch, sinking steel, ice held by the rod, steel on mercury, and the whole simulation at 360 px.
+- The drawing change helps learning. The submerged part of the cube is tinted, which shows $V_\text{syrj}$ in the picture. The water and the mercury look different, and the glass tank and the rod are recognisable.
+- The force diagram, labels, positions and readout are unchanged. The force arrows and the velocity arrow keep different colours, and the line styles still differ (solid red force, blue velocity), so colour is not the only cue.
+- At 360 px the situation picture, the force diagram, the controls and the readout all fit. The usage, assumptions and calculation texts are behind their closed boxes, and the visible lead is under 30 words.
+- The decoration (wall, bench, highlights) is quiet and does not cover any teaching element. The lesson's Finnish was not changed, so no new language findings.
+- The hash was `cc9767f41f9e549c` at the start and at the end.

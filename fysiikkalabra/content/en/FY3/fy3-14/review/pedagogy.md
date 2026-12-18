@@ -1,18 +1,24 @@
 VERDICT: PASS
-CONTENT-HASH: f8ba304aa91721e9
+CONTENT-HASH: 764f55af5cabb8ef
 
 ## Blocking
+(none)
 
 ## Polish
-- inquiry.json (koe-1 `question`) — the numeric answer 26.6 is asked as "calculate", while the model answer to ennuste-1 already names 26.6 °C in its feedback. This is shown only after the student has committed and run the experiment, so it is not disclosure before action; still, consider dropping the number from that feedback so the experiment's question stays open.
-- Simulation (extra-8, hot water) — the water is tinted greenish-olive at 39 °C. The colour carries the temperature, but the temperature is also written in text, so it is not colour alone. A plainer warm tint would read more naturally.
-- Simulation (extra-4/5) — when the bars are rescaled to 0–250 kJ the water bar is very small (16.8 and 2.1 kJ). The value labels keep it readable.
+- inquiry.json ennuste-2 / koe-2 — the correct option already says "About 13 g more", and the experiment's numeric question then asks for the same number (12.6 g), so the experiment can only confirm a number the student read. Fix: give the options as ranges or ratios ("a small fraction of the melted mass") and keep the number for the experiment.
+- inquiry.json ennuste-2 prompt — "In both experiments some ice is left" tells the student the outcome of the main uncertainty; ask it as part of the prediction, or accept it as scaffolding.
+- inquiry.json simulaatio `howto` — long (about 220 words) and dense, although it sits in a closed box; split the four end states into a short list.
+- Phone capture #3-5 — the Mix button sits level with the first slider label and looks cramped; shared component, not a lesson fix.
+- lesson.md case 2 vs 1 — at Q_w = Q_i both cases apply; case 1 could say ">=" explicitly so the borderline is not stated twice.
 
 ## Checked
-- Read the whole packet: lesson text, inquiry.json, exit ticket, sim-spec. The change is drawing code only, so the learning path, activities and exercises are unchanged from the previously passed form.
-- Hash at start and end: f8ba304aa91721e9 (unchanged).
-- Opened all eight 390 px extra captures (start, melting, all melted, ice left, cold ice at start, water freezing, all frozen, hot water) and the 1280 px final-state capture.
-- The picture and bars agree with the readouts in every state: cubes shrink as ice melts, arrows show heat flow, and the faded bar part and dashed line show what the water cannot supply.
-- The legend (releases, warming, melting) is by colour and by position and is labelled. Only labels and values are on the canvas; the explanations sit behind the closed boxes.
-- At 390 px nothing is clipped and the bars and thermometers are legible. At 1280 px the sim and its readout are clear.
-- The four end states (all melts, ice left, water partly freezes, all water freezes) are each visibly distinct in the pictures.
+- Learning path: opening question (ice cooling a drink, ice left over) is answered in Ydinajatus, the graph, and the conclusion; goals of the slot are covered, nothing beyond FY3.
+- Prediction 1 has misconception-based distractors (15 °C mean, slightly above 0, below 0) with repairing feedback; the experiment (vary T_w only, others locked) can refute it.
+- koe-1 control: water mass, ice mass and ice temperature locked; the numeric question needs both the slider and the energy balance.
+- Staged worked example (7 stages) with a reasonableness check; not repeated in the exercises or checks; the "find the error" item targets the real misconception (a negative result from a false assumption).
+- Figures: before/after, energy bars, graph and photo each sit by the paragraph they explain; the descriptions give a reader the data. Hero matches the Miksi question.
+- Sim capture 390 px: bars, legend and readout legible, the text behind closed boxes; model values are named as such.
+- Checks 1-4 test concepts (including the freezing-water case); the explain criteria are observable.
+- Exit ticket tests the core (latent heat and the all-ice-melts test) with full answers.
+- Workload: two predictions and two experiments, with the secondary ones optional; fits one lesson.
+- Not judged: the Finnish text, since only the English version is in the packet.

@@ -20,6 +20,7 @@
 // Every canvas text goes through lab(), which pushes its ink box to simState.labels (test_sims.py sweeps them).
 new p5((p) => {
   const CV = 4190, CJ = 2100, S = 334000;                       // c water, c ice (J/(kg·K)), specific heat of fusion (J/kg)
+  const FLOAT = 0.08;                                           // the part of a floating ice cube above the surface: 1 − ρ_ice/ρ_water = 1 − 917/1000
   const TAU = 1.8, T_END = 8, SCALES = [50, 100, 250];          // time constant (s), animation length (s), chart axis maxima (kJ)
   const VES = { x: 34, w: 210, top: 150, bottom: 358, wall: 14 };   // insulated vessel (outer box)
   const CH = { ax: 352, y0: 318, y1: 62, bw: 52, bx: [380, 478] };   // chart: axis x, bottom y, top y (axis max), bar width, bar x
@@ -147,9 +148,10 @@ new p5((p) => {
     } else {
       if (iceNow > 0.0005 && running && u < 0.97) {             // heat flows from the water up into the ice: arrows, orange
         const t = p.millis() / 1000;
-        for (const dx of [-44, 0, 44]) { const ph = (t * 0.9 + (dx + 44) / 132) % 1, ya = wTop + 46 - 34 * ph; arrow(bx + dx, ya + 14, ya, [232, 89, 12]); }
+        const cb = wTop + side * (1 - FLOAT), run = Math.max(8, Math.min(34, inB - cb - 12));   // the arrows end at the cubes' undersides and stay inside the water
+        for (const dx of [-44, 0, 44]) { const ph = (t * 0.9 + (dx + 44) / 132) % 1, ya = cb - 4 + run * (1 - ph); arrow(bx + dx, ya + 14, ya, [232, 89, 12]); }
       }
-      if (iceNow > 0.0005 && waterNow > 0.0005) for (const dx of offs) cube(bx + dx - side / 2, wTop - side * 0.6, side, wTop, tempColor(TW, 105));
+      if (iceNow > 0.0005 && waterNow > 0.0005) for (const dx of offs) cube(bx + dx - side / 2, wTop - side * FLOAT, side, wTop, tempColor(TW, 105));
     }
     // labels: temperatures top left, ice mass under the vessel
     p.noStroke();
@@ -197,8 +199,8 @@ new p5((p) => {
     window.simState.labels = labels;
   };
 
-  function tempColor(T, a) {                                   // cold blue at 0 °C, light cyan 25 °C, amber 50 °C, red 80 °C
-    const stops = [[0, [45, 110, 215]], [25, [125, 200, 238]], [50, [250, 205, 105]], [80, [220, 60, 40]]];
+  function tempColor(T, a) {                                   // cold blue at 0 °C, light cyan 25 °C, amber 50 °C, red 80 °C; pale cream between cyan and amber (a straight blend is grey-green near 37 °C)
+    const stops = [[0, [45, 110, 215]], [25, [125, 200, 238]], [37.5, [240, 232, 204]], [50, [250, 205, 105]], [80, [220, 60, 40]]];
     const x = Math.min(80, Math.max(0, T));
     let i = 0; while (i < stops.length - 2 && x > stops[i + 1][0]) i++;
     const [t0, c0] = stops[i], [t1, c1] = stops[i + 1], f = (x - t0) / (t1 - t0);

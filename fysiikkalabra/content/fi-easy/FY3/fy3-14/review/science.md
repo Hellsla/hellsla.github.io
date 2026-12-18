@@ -1,19 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: a5891d1023b923fd
+CONTENT-HASH: def3cd965b352b50
 
 ## Blocking
 
 ## Polish
-- inquiry.json simulaatio.howto — "Jos himmeänä on osa lämmityksestä, sen lämmön antaa jäätyvä vesi" holds in case 3 only. In case 4 the pale part of the heating is never supplied: the ice stays below 0 °C. The text was already there before this change. — add "tai jää lämpenemättä, jos kaikki vesi jäätyy".
-- lesson.md Esimerkki, Järkevyys — "noin 19 °C" without the latent heat depends on how the ice is warmed: 18,7 °C if it is treated as water, 19,3 °C if $c_\text{j}$ is used. Either way it rounds to 19 °C, so nothing has to change; one clause naming the assumption would make the figure checkable.
+- inquiry.json tarkistus-1 prompt: "Eristetyssä astiassa … Astiaan siirtyy lämpöä": an insulated vessel that heat flows into contradicts itself. Drop "Eristetyssä", or say the heat comes from a heater inside.
+- sim-spec.md vs sim.js readout: the spec asks for a one-line text saying which of the four cases happens. The readout shows T, ice left and the heats only. The howto lists the cases, so the physics is not wrong. Match the spec to the sim or add the line.
+- lesson.md Ydinajatus "Jää lämpenee ensin 0 °C:seen ja sulaa sitten": this does not cover cases 3–4. The Kaava section and the summary give the exception, so this is a fair simplification (C). It could say "yleensä".
 
 ## Checked
-- sim.js diff against origin/main (work queue 91): only drawing changed (backdrop, foam walls, shadows, gloss, gradient cubes with a waterline tint, new arrow and card). `solve`, `stateAt`, the animation clock, `simState` keys, labels and readout text are unchanged. The tint is tied to the water's temperature (`TW`), so it shows no new quantity.
-- Sim physics re-checked by hand: all four cases, the case-4 balance $T_f = (Q_v + s m_v + c_j m_j T_j)/(c_j(m_j+m_v))$, $Q_\text{end}$ for each case, and the ≥ boundary in case 1 (guardrail boundary cases).
-- Captures extra-2, -6 and -7 (390/1280 px): the bars are to scale, the pale part sits above $Q_v$, the frozen block shows as ice with "vesi: jäätyi", and liquid water is never shown below 0 °C.
-- One script (scratchpad sci14/recalc14.py) recomputed every number: 24,7 g / 0,375 kg; 25,1, 2,1, 33,4 and 35,5 kJ; boundary 26,57 °C; graph endpoint 40,07 °C, which matches the pixel positions 252,8 and 69,6; 62,4 g; 10,1 °C; 5,9 g, 18,5 g and the 12,6 g difference.
-- Worked example: 25 140 J, 17 540 J, 6,05 °C, the 18,8 kJ balance on both sides, the 2/3 share. The siirto task gives 39,9 g, with mistake values 43,9 and 438 g. The virhe task gives −25,6 °C and 0,225 kg of ice left.
-- tarkistus-2: 40,06 °C, with mistake values 56 and 35 checked. Exit ticket: 66,8 kJ, 4,2 kJ, 12,5 g. "Lähes 80 K" is 79,7 K.
-- Predictions: each has exactly one correct option, and every distractor's feedback is physically right. Both experiments lock all but the varied parameter, and `Tf`/`iceLeftG` exist in `simState`.
-- The definitions of melting energy (interaction energy), freezing releasing energy, 0 °C only when ice and water coexist, and normal pressure in the summary all follow the guardrails.
-- Scope stays inside FY3 (changes of state, conservation of energy).
+- Recomputed every number in one script with my own model (cases 1–4): figure 2 (24.7 g left, 0.375 kg water), figure 3 (25.1 / 2.1 + 33.4 = 35.5 kJ), graph (threshold 26.57 °C, 40.07 °C at 80 °C; pixel positions match the axes), worked example (25 140 J, 17 540 J, 6.05 °C, about 19 °C without fusion, 2/3, balance 18.8 kJ both sides), the misconception (15 °C, 24.7 g).
+- ennuste-1 and ennuste-2: exactly one correct option each. Every feedback number checks: 75.3 g / 24.7 g; 5.9 g, 18.5 g, difference 12.6 g, 4.2 kJ, 31.4 kJ, 81.5 g.
+- koe-1: the slider steps bracket the threshold (0.27 g left at 26.5 °C, 0 g at 27.0 °C). Answer 26.6 is right, and 27 is inside the 5 % tolerance. koe-2: 12.6 g. Both experiments lock the right parameters, and simState gives Tf and iceLeftG.
+- johtopaatos model answer: 62.4 g at 10 °C, 10.1 °C at 40 °C, condition ≥ 26.6 °C, boundary stated with ≥.
+- virhe: −25.6 → −26 °C, 0.225 kg left. Distractor feedback is correct. siirto: 39.9 g; the mistakes 43.9 g and 437.5 g come from the misconceptions they name. tarkistus-2: 40.06 °C; mistakes 56 °C and 35 °C.
+- check-c2: freezing at 0 °C releases energy that warms the −18 °C ice. The distractor feedback is right (the supercooling hedge is fine).
+- Exit ticket: 66.8 kJ; 4.2 kJ vs 33.4 kJ, 12.5 g melts, 0 °C.
+- sim.js solve(): the case 4 formula follows from the energy balance (checked numerically). Qend agrees with both sides in every case. stateAt runs each side in sequence (no liquid water below 0 °C, no ice above 0 °C). The chart scale fits the slider maxima (≤ 209 kJ < 250 kJ). The model box says the timing is illustration only.
+- Boundary cases match the guardrails (≥ in the summary, calc and howto; the all-water-freezes case kept). Normal pressure is stated for 0 °C coexistence. Melting energy is described as interaction energy.
+- Scope: inside FY3 "olomuodon muutokset" and "energian säilyminen". MAFY values 4190, 2100 and 334 kJ/kg are used throughout.

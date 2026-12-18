@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 50351e834e1caa41
+CONTENT-HASH: 60d4488eb57e5c83
 
 ## Blocking
 
 ## Polish
-- [Minor] sim canvas, fullscreen button — the round button sits over the sky's top-right corner and covers a little of the hills at 390 px; unchanged by this diff, optional to move it.
-- [Minor] sim canvas, speed lines behind the carts — the three short motion lines are faint and barely readable at 360 px; fine to leave, they carry no information.
+- [Minor] inquiry.json check-3 criterion 4 — "Käytän yksiköitä oikein: matka ja siirtymä kilometreinä." is now correct for the cyclist task, but it reads as a general rule. Optional: "Käytän yksiköitä oikein: matka ja siirtymä kilometreinä (km)." or name the cyclist.
+- [Minor] fig 3 (opt-b-longer) — A and B overlap up to 6 s, so the dashed blue shows only as a thin edge over the orange line. This is intended and labelled, so it is fine to leave.
 
 ## Checked
-- Delta: sim.js drawing only (sky, clouds, hills, ground, lane depth, cart shadow, glow marks). Opened extra-fy4-1-ennen/jalkeen 390-run, jalkeen 1280-c4-t10, 360-c4-t5, 390-c3-t6, ennen 1280-c4-t10, and fy4-1-sim-1280.
-- Positions, scales, axis labels (LaTeX, units), legend, colours (A orange, B/D/E blue) and velocity arrows are unchanged; ruler ticks and tick labels stay legible on the paler ground; data markers, lines and the open "now" marker remain distinct, and the glow is subtle and does not hide data.
-- Sky, hills and ground fade into the page below with no seam or clipping; nothing overlaps the ruler or the graph at 360, 390 and 1280 px.
+- Delta: the colour swap in the four prediction graphs (opt-same, opt-b-steeper, opt-b-gentler, opt-b-longer). I opened fy4-1-fig-2, fig-3, fig-4 and fig-5 at 390 px. A is solid orange, B is dashed blue, matching the simulation's colours. Axes, LaTeX labels, ticks and the A/B end labels are legible and unclipped.
+- Also opened stage-ennusta-390-2 and -3 and open-ennusta-1280-2, to see the prediction options and layout around the figures. Nothing is clipped and the radio cards read well.
+- Also opened stage-tarkista-390-2, which holds the changed criterion's task (selitystehtävä 4). The layout survived.
+- The previous PASS items (sim canvas, theory figures) are unchanged by this diff and were not re-opened.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

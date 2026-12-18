@@ -1,19 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 0e0ed5e1c4d5d225
+CONTENT-HASH: a2046d1eed3fb05f
 
 ## Blocking
 
 ## Polish
-- assets/sims/fy4/fy4-1/sim.js:984 — at exactly $t = 10\,\text{s}$ (the end of the run) the velocity arrows still show the last velocity (E: −2 m/s to the left in case 4), although the motion has ended there. This was already so before this change and no task depends on it; if wanted, draw no arrow when `tau >= T`.
-- assets/sims/fy4/fy4-1/sim.js:1119 — the arrow is scaled at 14 px per m/s while the track is 10.8 px per m, so the arrow is not a displacement per second on the ruler. No text says it is, so this is fine; keep it that way, or say "length ∝ speed" in the howto.
+- lesson.md:338 (Common misconception) — "an object can be ahead and still move more slowly" uses "ahead" without a direction (guardrail "Motion graphs": say "ahead" only for motion in the positive $x$ direction, and say so) — e.g. "an object can be at a larger position and still move more slowly".
+- inquiry.json pr-nopeus prompt — "takes 16 min in all" could be read as including the shop stop; the average speed is still s/t either way, but lesson-answers.py says "16 min of riding": the same words in both would remove the doubt.
 
 ## Checked
-- The commit caf8e49 diff: `pos`, `vel`, `path`, `CASES`, `CART_A`, the time stepping, the adapter and `window.simState` keys and values are unchanged. Only drawing changed, plus the decimal sign taken from the page language (point on the en page).
-- The new drawing is consistent with the model: wheel turn = x·(px/m)/5.5 px, so the wheels roll without slipping and turn backwards for D and for E on the way back. The speed streaks are behind the cart, proportional to |v|, and absent when v = 0 (E for 4–6 s). Arrow direction is the sign of v.
-- Captures before and after (390 c3 t6, 1280 c4 t10): D and A meet at (6 s; 12 m). E's graph goes 0 → 8 m → 8 m → 0 with whole-second marks at the model positions. The ruler and the graph scales are unchanged.
-- I recomputed every inquiry and lesson number in one script, and all agree: v_B 4.0, x_B(4 s) 16, Δx_C 20, v_D −3.0 and the meeting at (6 s; 12 m), E with s = 16 m and Δx = 0, retrieval 15 / 7.5 / 0.25, sled 5.0 m/s, 39 m, x₀ −11 m, mistakes 50 and 74, check-2 13 m (origin at 4.8 s), example 2.5 m/s and 170 m, virhe −3.0 m/s, exit Δx −8 m.
-- Robot data: least squares gives 1.494 ± 0.029 m/s and intercept 4.10 m. The figure's fitted line runs from 4.10 m to 19.10 m at the pixel scale, and the points match the table. The mistakes 1.9, 1.3 and 0.67 are the errors they describe.
-- Predictions 1–3: exactly one option is correct in each, and every feedback's model values match the sim's cases. Experiments lock `tapaus`, vary `t`, and measure `xA` and `x2`, which `simState` provides.
-- The jogger figure (to scale) and the displacement figure (Δx +6 m and −5 m) are correct.
-- Definitions (position, displacement, distance, velocity, speed, average velocity) agree with the glossary and the guardrails. The higher-line wording in the misconception ("ahead") is about the velocity and position confusion and causes no error.
-- The scope is FY4 uniform motion.
+- Definitions of position, displacement (vector, sign = direction), distance (route length, non-negative), velocity, speed $|v|$ and average velocity agree with the glossary; vectors $\overline{v}$, $\Delta\overline{x}$ with components on a line.
+- One script recomputed every number: example 2.5 m/s and 170 m (≈ 9 km/h); exp-1 4.0 (mistakes 2.0, 40); exp-3 −3.0 (3.0, 30); robot least-squares slope 1.494 ± 0.029 m/s, intercept 4.10 m, line at 10 s 19.04 m, mistakes 1.91 / 1.3 / 0.67; sled 5.0 m/s, 39 m, x₀ = −11 m, mistakes 50 / 74 / 5.0; check-2 13 m, origin at 4.8 s, mistakes 25 / 37; retrieval 15 / 7.5 / 0.25 km/h; Find-the-error −3.0 m/s; cart E path 16 m, Δx = 0.
+- Predictions: exactly one correct option in each; values quoted in the feedback (A 20 m and B 40 m at 10 s; C stays 20 m ahead; A and D meet at 6 s at 12 m) match sim.js CASES.
+- Experiments: `tapaus` locked, `t` varied, measured keys `xA` and `x2` are in `simState`; initial values "1"/"2"/"3" match the select options; the suggested moments 4.0, 6.0 and 10 s fall on the 0.5 s slider steps.
+- sim.js implements x = x₀ + vt, case 4 piecewise (out 4 s, rest 2 s, back 4 s), path s correct for negative v; the model box states instant full speed, no friction, and the case 4 exception; velocities shown only as arrows, as the text says.
+- Figures: the displacement axis is to scale (40 px/m; +6 m, −5 m); the jogger graph has 170 m at 60 s exactly; the robot points and fitted line are placed to scale; the cart E graph is right; the slope schematic is labelled schematic; the option figures show the misconception each option names.
+- The worked example solves symbolically first, justifies using x₁ as x₀ (t₁ = 0) and its exactness, and the reasonableness check is independent.
+- Robot solution: the reading accuracy and the least-squares uncertainty justify two figures; the slope is taken from the fitted line, not from neighbouring points (guardrail).
+- Exit ticket, check-1 distractors and the check-3 model answer agree with the theory.
+- Scope: FY4 uniform rectilinear motion and graphs; nothing beyond it.

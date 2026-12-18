@@ -1,23 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: fe1331a18e7deccd
+CONTENT-HASH: 39a5eaecbe2e04d5
 
 ## Blocking
 
 ## Polish
-- inquiry.json pred-2 prompt — "kunnes hän pysähtyy pohjalle", but exp-2 (pieni kitka), which reveals it, still has about 143 J of mechanical energy at 16 s; only suuri kitka stops the skater (0,5 J left). Add "lopulta" or "(suuri kitka)".
-- inquiry.json exp-2 correct feedback — "981 → 143 J, 0 → 838 J" holds only for t = 0 s and 16 s. Add "esimerkiksi hetkillä 0 s ja 16 s".
-- inquiry.json virhe — the prompt does not say friction brakes, and regenerative braking stores energy chemically. Write "kitkajarruilla" (C as written).
-- check-2 / "Energia muuttaa muotoa" — a bulb's infrared output counted as lämpöenergia is a fair FY2 simplification (C). Keep it.
-- sim.js note "joulina" → "jouleina" (language).
+- inquiry.json `data` text — "Pallo ja lattia muodostavat eristetyn systeemin" leaves out the air the ball moves through, while `check-3` uses pallo, lattia and ilma — write "Pallo, lattia ja ilma" here too.
+- inquiry.json `virhe` correct-option feedback — "Lämpöenergia on yhtä suuri kuin auton alkuperäinen liike-energia" — write "Lämpöenergian kasvu on yhtä suuri …".
+- lesson.md hydropower figcaption — "potentiaalienergia muuttuu turbiinissa liike-energiaksi" — the water's potential energy becomes the water's kinetic energy, which turns the turbine. Optional (C-level).
 
 ## Checked
-- Own RK4 (dt 0,5 ms, Eth as an integrated state) reproduces the model answers: exp-1 63/918, 862/119, 424/557 J; exp-2 mech 981→469→143 J, Eth 0→512→838 J (after largest-remainder rounding). The sum is 981,0 J for every μ.
-- sim.js: the equation of motion for a bead on y = Hx²/L² with friction μmg is correct. Eth is integrated independently, so the constant sum is emergent. The limits are stated in `model`.
-- Experiments: kitka and h0 locked, t varied. The keys Ep/Ek/Eth/Ekok exist in simState, and the slider's 0,5 s step reaches every suggested time.
-- Figure "sailyminen" is to scale (0,16 px/J for every segment). The middle skater's height ratio is 0,375 = 300/800.
-- Worked example 120 J: solved symbolically first, rounding justified, the check true (0,14 < 1/5).
-- Data task 0,29 J: per-bounce losses ≈ 1/5 of the energy left. The mistakes are right.
-- Siirto 335 kJ (ratio 3,9); check-2 2380 J → 2,4·10³ J; exit ticket 3,8 kJ.
-- Each choice item has exactly one correct option, and the distractors' feedback is right. The heat wording follows the guardrails.
-- Scope is FY2: no E_k/E_p formulas, work or Q = cmΔT.
-- Hash fe1331a18e7deccd at the start and the end.
+- Definitions: the energy forms (they match the teacher's worksheet), heat as energy in transfer with net flow from warmer to colder, thermal energy kept apart from temperature; "isolated system" stated wherever E_alussa = E_lopussa is used.
+- Scope: no E_k/E_p expressions, W = Fs or Q = cmΔT; "lämpöenergia" used as the guardrails allow for FY2.
+- Worked example: 840 J − 720 J = 120 J, solved in symbols first, rounding justified, the reasonableness check real (14 %).
+- Recomputed in one script: data task 0,29 J, siirto 335 kJ, check-2 2380 J → 2,4·10³ J (two significant figures justified), exit ticket 3,8 kJ.
+- Simulation: equation of motion for a point on a parabola with a constant friction force μmg along the track is correct; E_lämpö is the friction work, accumulated separately. My own midpoint integrator reproduces every value quoted (exp-1 63/918, 862/119, 424/557 J; exp-2 mechanical 981 → 469 → 143 J, thermal 0 → 512 → 838 J; sum 981 J).
+- The model box states the constant friction per metre and that air resistance is ignored; values are called model values.
+- Experiments: kitka and h0 locked, t varied; the adapter and simState provide every measured key; slider steps reach the suggested times.
+- Figure `sailyminen` is to scale (0,16 px/J; the middle skater is at h/h0 ≈ 0,38 against 0,375). Option figures in pred-1 match their options.
+- Exactly one correct option in every choice item, distractor feedback is right, and the explain model answers agree with the theory.
