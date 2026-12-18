@@ -8,6 +8,9 @@
 
 ## Why one machine for the world {Why}
 
+**Essential background.** ITER is a **tokamak**, a ring-shaped vacuum chamber in which a hot plasma floats inside a magnetic field. Coils around the ring make a field that runs round the ring, and charged particles circle along its field lines instead of flying into the wall. A field of this kind alone cannot hold the plasma, so the plasma itself carries a current: a changing current in a central coil drives it, as in a transformer, and the plasma acts as the secondary coil. The current's own magnetic field twists the field lines into spirals, and the twisted field keeps the plasma together. A **stellarator** gets the twist from the shape of its outside coils and needs no current in the plasma. ITER is a tokamak.
+
+
 In November 1985, at their first summit in Geneva, the Soviet leader Mikhail Gorbachev proposed to the US President Ronald Reagan that their countries should build a fusion experiment together. In 1987 four partners agreed to design it together: the European Community, Japan, the Soviet Union and the United States. The conceptual design began in 1988. The machine was called **ITER**; *iter* is also Latin for "the way".
 
 Why share one machine? The next step after JET and JT-60 had to be a machine that makes **far more fusion power than it receives**. Such a machine is very large, it needs new technology from many industries, and it costs tens of billions of euros. No single country wanted to carry the whole cost and the whole risk. Sharing also brings together the knowledge of many fusion laboratories. And cooperation had a political value: rivals of the Cold War could work on a peaceful energy project. In return, every Member receives all the scientific results and the intellectual property that ITER produces.
