@@ -40,3 +40,13 @@ date	lesson	course	agent	stage	model	effort	mode	round	tokens	input	output	cache
 2026-11-30T14:16Z	fy3-14	FY3	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	938114	36	7659	850234	80185	80907	17	63	29		0.4472	transcript	0405fe09d9f7
 2026-11-30T14:16Z	fy3-14	FY3	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	audit	1	965064	32	14338	842854	107840	115171	15	111	37		0.5816	transcript	c39b202c4a05
 2026-11-30T14:16Z	fy3-14	FY3	orchestrator	orchestrate	claude-sonnet-5-5		session	1	15363014	223	42088	15115242	205461	231287	91	6879	77		4.2662	transcript	5030d2a5367f
+2026-12-18T04:37Z	fy3-14	FY3	science-reviewer	review	claude-opus-5-5	medium	full	1	803118	18	5927	689788	107385	108021	9	2582	12		0.7935	transcript	789d7a6f9b7e
+2026-12-18T04:37Z	fy3-14	FY3	pedagogy-reviewer	review	claude-sonnet-5-5	medium	full	1	251201	8	3061	173333	74799	81839	4	2614	12		0.2523	transcript	ef467afd58cc
+2026-12-18T04:37Z	fy3-14	FY3	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	187317	14	2630	144862	39811	47386	6	2568	12		0.1548	transcript	c6cf19be2592
+2026-12-18T04:37Z	fy3-14	FY3	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	169939	12	2485	127670	39772	47835	5	2596	13		0.1498	transcript	81190508405d
+2026-12-18T04:37Z	fy3-14	FY3	science-reviewer	review	claude-opus-5-5	medium	full	1	549440	14	4848	455290	89288	96298	7	2648	10		0.6345	transcript	b093e95e14b7
+2026-12-18T04:37Z	fy3-14	FY3	pedagogy-reviewer	review	claude-sonnet-5-5	medium	full	1	384920	16	3842	298599	82463	83233	7	2549	15		0.3043	transcript	d2d1bb68e9dc
+2026-12-18T04:37Z	fy3-14	FY3	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	203512	8	2552	133575	67377	67839	4	2537	13		0.2207	transcript	537375b777e3
+2026-12-18T04:37Z	fy3-14	FY3	science-reviewer	review	claude-opus-5-5	medium	full	1	813417	18	6562	705042	101795	108839	9	2694	12		0.7813	transcript	6b6261a237ff
+2026-12-18T04:37Z	fy3-14	FY3	pedagogy-reviewer	review	claude-sonnet-5-5	medium	full	1	232547	8	2721	161062	68756	75693	4	2578	13		0.2313	transcript	6e4e80f0e41a
+2026-12-18T04:37Z	fy3-14	FY3	orchestrator	orchestrate	claude-fable-5-2		session	1	25358638	223	71418	24830738	456259	318765	105	29796	100		18.9060	transcript	b53daa4b07a4

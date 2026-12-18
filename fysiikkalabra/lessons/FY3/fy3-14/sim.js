@@ -108,28 +108,48 @@ new p5((p) => {
     k = Math.max(1, 600 / (document.getElementById('sim-root').clientWidth || 600));   // keep canvas text legible when scaled
     const ts = (n) => Math.round(n * k);
     labels = [];
-    p.background(250);
+    backdrop();
 
-    // insulated vessel: grey walls, water coloured by its temperature, one constant level (floating ice displaces its own weight)
+    // insulated vessel: foam walls with a liner, water coloured by its temperature, one constant level (floating ice displaces its own weight)
     const inX = VES.x + VES.wall, inW = VES.w - 2 * VES.wall, inB = VES.bottom - VES.wall;
-    const wH = 70 + 90 * (M - 0.15) / 0.85, wTop = inB - wH, bx = VES.x + VES.w / 2;
-    p.noStroke(); p.fill(200); p.rect(VES.x, VES.top, VES.w, VES.bottom - VES.top, 6);
-    p.fill(250); p.rect(inX, VES.top, inW, inB - VES.top);
+    const wH = 70 + 90 * (M - 0.15) / 0.85, wTop = inB - wH, bx = VES.x + VES.w / 2, c = p.drawingContext;
+    shadow(bx, VES.bottom + 0.5, VES.w * 0.6, 5, 0.26);                 // the vessel stands on the bench
+    c.save(); const vg = c.createLinearGradient(0, VES.top, 0, VES.bottom); vg.addColorStop(0, 'rgb(216,218,222)'); vg.addColorStop(1, 'rgb(186,189,195)');
+    c.fillStyle = vg; c.strokeStyle = 'rgba(0,0,0,0.28)'; c.lineWidth = 1; c.beginPath(); c.roundRect(VES.x, VES.top, VES.w, VES.bottom - VES.top, 6); c.fill(); c.stroke(); c.restore();
+    p.noStroke();                                               // foam pores in the walls and the bottom: a fixed pattern
+    const h01 = (n) => { const v = Math.sin(n * 127.1) * 43758.5453; return v - Math.floor(v); };
+    for (let i = 0; i < 54; i++) { const d = 1.2 + h01(i + 0.5) * 1.3, fy = VES.top + 6 + h01(i) * (VES.bottom - VES.top - 12); p.fill(i % 2 ? 255 : 120, i % 2 ? 125 : 55);
+      p.circle(VES.x + 3 + h01(i + 100) * 8, fy, d); p.circle(VES.x + VES.w - 11 + h01(i + 200) * 8, VES.top + 6 + h01(i + 300) * (VES.bottom - VES.top - 12), d);
+      p.circle(inX + h01(i + 400) * inW, inB + 3 + h01(i + 500) * 8, d); }
+    c.save(); const ag = c.createLinearGradient(0, VES.top, 0, inB); ag.addColorStop(0, 'rgb(247,249,251)'); ag.addColorStop(1, 'rgb(232,237,243)');   // the inside of the vessel
+    c.fillStyle = ag; c.fillRect(inX, VES.top - 1, inW, inB - VES.top + 1); c.restore();
     if (waterNow > 0.0005) p.fill(tempColor(TW, 175)); else p.fill(190, 225, 250, 235);   // all frozen: the block is ice
     p.rect(inX, wTop, inW, wH);
+    c.save(); const dg = c.createLinearGradient(0, wTop, 0, inB);       // light near the surface, depth below (over the temperature colour)
+    dg.addColorStop(0, 'rgba(255,255,255,0.22)'); dg.addColorStop(0.35, 'rgba(255,255,255,0)'); dg.addColorStop(1, 'rgba(0,24,70,0.13)');
+    c.fillStyle = dg; c.fillRect(inX, wTop, inW, wH);
+    if (waterNow <= 0.0005) {                                   // the frozen block: pale facets
+      c.beginPath(); c.rect(inX, wTop, inW, wH); c.clip(); c.strokeStyle = 'rgba(255,255,255,0.5)'; c.lineWidth = 1.5;
+      for (const [fx, fl] of [[18, 46], [64, 30], [104, 58], [150, 36]]) { c.beginPath(); c.moveTo(inX + fx, wTop + 12 + fx % 23); c.lineTo(inX + fx + fl * 0.5, wTop + 12 + fx % 23 + fl); c.stroke(); }
+    }
+    c.restore();
+    p.noFill(); p.stroke(122, 128, 138); p.strokeWeight(1.5); p.strokeJoin(p.ROUND);                    // the liner
+    p.beginShape(); p.vertex(inX, VES.top); p.vertex(inX, inB); p.vertex(inX + inW, inB); p.vertex(inX + inW, VES.top); p.endShape();
+    p.stroke(255, 255, 255, 120); p.strokeWeight(1); p.line(inX + 2, wTop + 2.5, inX + inW - 2, wTop + 2.5);
     p.stroke(30, 80, 160); p.strokeWeight(2); p.line(inX, wTop, inX + inW, wTop);
     // ice cubes: four, total area ∝ ice mass; on a plate above the vessel before Sekoita, floating after it
     const side = Math.min(40, 36 * Math.sqrt(Math.max(iceNow, 0) / 0.5)), offs = [-66, -22, 22, 66];
     if (!immersed) {
       const plateY = VES.top - 22;
-      p.noStroke(); p.fill(215); p.rect(bx - 96, plateY, 192, 7, 3);
+      shadow(bx, plateY + 9, 100, 4, 0.2);
+      grect(bx - 96, plateY, 192, 7, [[236, 238, 242], [190, 194, 200]], 3);
       for (const dx of offs) cube(bx + dx - side / 2, plateY - side, side);
     } else {
       if (iceNow > 0.0005 && running && u < 0.97) {             // heat flows from the water up into the ice: arrows, orange
         const t = p.millis() / 1000;
-        for (const dx of [-44, 0, 44]) { const ph = (t * 0.9 + (dx + 44) / 132) % 1, ya = wTop + 46 - 34 * ph; arrow(bx + dx, ya + 14, bx + dx, ya, p.color(232, 89, 12)); }
+        for (const dx of [-44, 0, 44]) { const ph = (t * 0.9 + (dx + 44) / 132) % 1, ya = wTop + 46 - 34 * ph; arrow(bx + dx, ya + 14, ya, [232, 89, 12]); }
       }
-      if (iceNow > 0.0005 && waterNow > 0.0005) for (const dx of offs) cube(bx + dx - side / 2, wTop - side * 0.6, side);
+      if (iceNow > 0.0005 && waterNow > 0.0005) for (const dx of offs) cube(bx + dx - side / 2, wTop - side * 0.6, side, wTop, tempColor(TW, 105));
     }
     // labels: temperatures top left, ice mass under the vessel
     p.noStroke();
@@ -139,7 +159,11 @@ new p5((p) => {
 
     // energy budget chart: bars to scale, gridlines, axis in kJ
     const Y = (J) => CH.y0 - (CH.y0 - CH.y1) * (J / 1000) / JMAX;
-    p.stroke(225); p.strokeWeight(1);
+    // the chart lies on a white card; its soft shadow is three pale outlines (no canvas blur: light on a phone)
+    const cy0 = Math.max(2, CH.y1 - ts(18) - ts(16) - 8), cy1 = CH.y0 + ts(16) + ts(6);
+    p.noFill(); for (const [w, a] of [[6, 7], [3.5, 10], [1.5, 16]]) { p.stroke(31, 41, 51, a); p.strokeWeight(w); p.rect(306, cy0 + 1, 291, cy1 - cy0, 10); }
+    p.noStroke(); p.fill(255); p.rect(306, cy0, 291, cy1 - cy0, 10);
+    p.stroke(228); p.strokeWeight(1);
     const tick = JMAX / 5;                                      // five gridline steps on every scale
     for (let v = tick; v <= JMAX; v += tick) p.line(CH.ax, Y(v * 1000), 590, Y(v * 1000));
     const [xv, xj] = CH.bx, Qj = Qwarm + Qmelt;
@@ -147,10 +171,10 @@ new p5((p) => {
     const part = (x, a, b, fill, edge) => {                    // segment from a to b (J), solid up to Qv, pale above it
       const lo = Math.min(b, Math.max(a, Qv));
       p.stroke(edge); p.strokeWeight(1.5);
-      if (lo > a) { p.fill(...fill, 255); p.rect(x, Y(lo), CH.bw, Y(a) - Y(lo)); }
+      if (lo > a) { p.fill(...fill, 255); p.rect(x, Y(lo), CH.bw, Y(a) - Y(lo)); gloss(x, Y(lo), CH.bw, Y(a) - Y(lo)); }
       if (b > lo) { p.fill(...fill, 70); p.drawingContext.setLineDash([5, 4]); p.rect(x, Y(b), CH.bw, Y(lo) - Y(b)); p.drawingContext.setLineDash([]); }
     };
-    p.stroke(150, 70, 10); p.strokeWeight(1.5); grad(xv, Y(Qv), CH.bw, Y(0) - Y(Qv), [255, 192, 120], [232, 89, 12]);
+    p.stroke(150, 70, 10); p.strokeWeight(1.5); grad(xv, Y(Qv), CH.bw, Y(0) - Y(Qv), [255, 192, 120], [232, 89, 12]); gloss(xv, Y(Qv), CH.bw, Y(0) - Y(Qv));
     part(xj, 0, Qwarm, [25, 113, 194], [20, 80, 150]);
     part(xj, Qwarm, Qj, [165, 216, 255], [79, 143, 191]);
     p.stroke(110); p.strokeWeight(1.5); p.drawingContext.setLineDash([6, 5]); p.line(xv + CH.bw, Y(Qv), xj + CH.bw + 6, Y(Qv)); p.drawingContext.setLineDash([]);
@@ -181,16 +205,53 @@ new p5((p) => {
     const c = p.lerpColor(p.color(...c0), p.color(...c1), f);
     c.setAlpha(a); return c;
   }
-  function cube(x, y, s) {                                     // an ice cube: pale blue, edge, a bright corner
+  // an ice cube: pale blue with light from the upper left, edge, a bright corner; the part under the waterline wl is
+  // seen through the water (tint)
+  function cube(x, y, s, wl, tint) {
     if (s < 1) return;
-    p.stroke(79, 143, 191); p.strokeWeight(2); p.fill(165, 216, 255, 235); p.rect(x, y, s, s, Math.min(4, s / 4));
+    const c = p.drawingContext; c.save(); const g = c.createLinearGradient(x, y, x + s, y + s);
+    g.addColorStop(0, 'rgba(228,244,255,0.95)'); g.addColorStop(0.5, 'rgba(165,216,255,0.92)'); g.addColorStop(1, 'rgba(126,190,242,0.92)');
+    c.fillStyle = g; c.beginPath(); c.roundRect(x, y, s, s, Math.min(4, s / 4)); c.fill();
+    if (wl !== undefined && wl < y + s) { c.clip(); p.noStroke(); p.fill(tint); p.rect(x, wl, s, y + s - wl); }
+    c.restore();
+    p.stroke(79, 143, 191); p.strokeWeight(2); p.noFill(); p.rect(x, y, s, s, Math.min(4, s / 4));
+    if (s >= 12) { p.stroke(255, 255, 255, 120); p.strokeWeight(1.2); p.line(x + s * 0.58, y + s * 0.82, x + s * 0.82, y + s * 0.58); }
     p.stroke(255, 255, 255, 220); p.strokeWeight(2); p.line(x + s * 0.2, y + s * 0.3, x + s * 0.2, y + s * 0.18); p.line(x + s * 0.2, y + s * 0.18, x + s * 0.32, y + s * 0.18);
   }
-  function arrow(x1, y1, x2, y2, col) {
-    p.stroke(col); p.strokeWeight(2.5); p.line(x1, y1, x2, y2);
-    const a = Math.atan2(y2 - y1, x2 - x1), L = 7;
-    p.fill(col); p.noStroke();
-    p.triangle(x2, y2, x2 - L * Math.cos(a - 0.45), y2 - L * Math.sin(a - 0.45), x2 - L * Math.cos(a + 0.45), y2 - L * Math.sin(a + 0.45));
+  // a heat arrow from (x, y1) to its tip (x, y2): a straight shaft and a sharp filled head on a white edge
+  function arrow(x, y1, y2, col) {
+    const c = p.drawingContext, L = Math.abs(y2 - y1), hl = 7, hw = 4.4, ink = `rgb(${col.join(',')})`;
+    c.save(); c.translate(x, y1); c.rotate(y2 > y1 ? Math.PI / 2 : -Math.PI / 2); c.lineCap = 'butt'; c.lineJoin = 'round';
+    const head = () => { c.beginPath(); c.moveTo(L, 0); c.lineTo(L - hl, -hw); c.lineTo(L - hl * 0.8, 0); c.lineTo(L - hl, hw); c.closePath(); };
+    c.strokeStyle = 'rgba(255,255,255,0.9)'; c.lineWidth = 5.5; c.beginPath(); c.moveTo(-1, 0); c.lineTo(L - hl * 0.8, 0); c.stroke();
+    head(); c.lineWidth = 2.5; c.stroke();
+    c.strokeStyle = ink; c.lineWidth = 3; c.beginPath(); c.moveTo(0, 0); c.lineTo(L - hl * 0.8, 0); c.stroke();
+    head(); c.fillStyle = ink; c.fill(); c.restore();
+  }
+  // the laboratory wall behind everything: a pale, cool gradient
+  function backdrop() {
+    const c = p.drawingContext; c.save(); const g = c.createLinearGradient(0, 0, 0, 400);
+    g.addColorStop(0, 'rgb(234,240,246)'); g.addColorStop(0.7, 'rgb(247,248,250)'); g.addColorStop(1, 'rgb(250,250,250)');
+    c.fillStyle = g; c.fillRect(0, 0, 600, 400); c.restore();
+  }
+  // a soft elliptic shadow: a radial gradient, no canvas blur
+  function shadow(x, y, rx, ry, a) {
+    const c = p.drawingContext; c.save(); c.translate(x, y); c.scale(1, ry / rx);
+    const gr = c.createRadialGradient(0, 0, rx * 0.15, 0, 0, rx); gr.addColorStop(0, `rgba(20,28,40,${a})`); gr.addColorStop(1, 'rgba(20,28,40,0)');
+    c.fillStyle = gr; c.beginPath(); c.arc(0, 0, rx, 0, 2 * Math.PI); c.fill(); c.restore();
+  }
+  // a sheen across a bar (light from the left), inside its outline
+  function gloss(x, y, w, h) {
+    if (h < 2) return;
+    const c = p.drawingContext; c.save(); const g = c.createLinearGradient(x, 0, x + w, 0);
+    g.addColorStop(0, 'rgba(255,255,255,0)'); g.addColorStop(0.2, 'rgba(255,255,255,0.24)'); g.addColorStop(0.5, 'rgba(255,255,255,0)'); g.addColorStop(1, 'rgba(0,0,0,0.1)');
+    c.fillStyle = g; c.fillRect(x + 1, y + 1, w - 2, h - 2); c.restore();
+  }
+  // a rounded plate with a vertical gradient and a thin outline
+  function grect(x, y, w, h, stops, r) {
+    const c = p.drawingContext; c.save(); const g = c.createLinearGradient(x, y, x, y + h);
+    stops.forEach((q, i) => g.addColorStop(i / (stops.length - 1), `rgb(${q.join(',')})`));
+    c.fillStyle = g; c.strokeStyle = 'rgba(0,0,0,0.3)'; c.lineWidth = 1; c.beginPath(); c.roundRect(x, y, w, h, r); c.fill(); c.stroke(); c.restore();
   }
   function grad(x, y, w, h, c1, c2) {                          // vertical gradient bar with the current stroke
     if (h < 0.5) return;

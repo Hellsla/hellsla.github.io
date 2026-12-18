@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 0a99b07a1f90f5ed
+CONTENT-HASH: d2479cdbe674ad19
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] pred-1 option figures (Ennusta, 390 px) — the axis numbers, $E_\text{p}$/$E_\text{k}$ and $981\,\text{J}$ labels in the four bar charts are small (about 8 px) on a phone — the meaning is carried by the option text and the bar, so it is usable; optional: a slightly larger label size when the figures are next redrawn.
-- [Minor] pred-1 at 1280 px — in the two-column grid the figure of option 2 sits lower than that of option 1 because its text is longer; cosmetic only.
+- [Minor] sim canvas at 390 px — the new sky, hills and skater details are fine at 1280 px but the skater and legend labels are small on a phone; unchanged size, optional.
 
 ## Checked
-- fy2-1-stage-ennusta-390-1 (pred-1 with the four option figures: all four charts render in full, no clipping or overlap, radio rows stay whole, feedback/Vastaa below intact).
-- fy2-1-open-ennusta-1280-1 and -2 (pred-1 in the 2×2 grid, Lisää ennusteita box and Ennuste 2 below: layout survived, no empty column).
-- Diff covered: layout "figures" and four approved option figures (B 360, not judged for taste); option texts unchanged and quantities are LaTeX with units.
-- Layout checks at 360–1280 px green in the packet.
+- Delta: sim.js drawing only (scene, skater, shadows, bar gloss, chart edges). Opened fy2-1-sim-1280 (t0), sim-t50-1280, sim-t100-1280 (speed streaks), sim-t50-390, exp-exp-2-390-1 (embedded sim with kitka).
+- Scene, bar chart and energy-time chart render in full; all labels (LaTeX), colours (blue Ep, orange Ek, red Elämpö) and bar totals unchanged and consistent with the readout; the bars' gloss does not hide the colour meaning.
+- Nothing clipped or overlapping; readout, controls and layout around the sim survived at both widths. Layout checks 360-1280 px green in the packet.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 4
