@@ -100,82 +100,135 @@ new p5((p) => {
     window.simState.labels = labels;
   };
 
-  // --- the road: two lanes above and below one shared ruler, vehicles with velocity (blue) and acceleration (orange) arrows ---
+  // --- the road: two lanes above and below one shared ruler, vehicles with velocity (blue) and acceleration (orange) arrows.
+  // Drawing only: every position is X(x) as before. The lanes lie on open ground that fades into the page; each has a
+  // kerb face (thickness), a lighter far edge and the near dashes. ---
   function track(A, B, ts, fh) {
-    grect(0, 0, 600, 192, [[196, 224, 250], [238, 247, 255]], false, 0);
-    for (const [y, c, cart, who] of [[LANE.yA, COL.A, A, 'A'], [LANE.yB, COL.B, B, 'B']]) {
-      grect(LANE.x0 - 6, y, LANE.x1 - LANE.x0 + 12, LANE.h, [[96, 100, 108], [72, 76, 84]], false, 4);
-      p.stroke(255, 255, 255, 120); p.strokeWeight(1.5); p.drawingContext.setLineDash([8, 8]); p.line(LANE.x0, y + LANE.h - 3, LANE.x1, y + LANE.h - 3); p.drawingContext.setLineDash([]);
+    const c = p.drawingContext;
+    grect(0, 0, 600, 192, [[206, 228, 196], [222, 236, 208], [236, 242, 226], [250, 250, 250]], false, 0);
+    p.noStroke();
+    p.fill(255, 255, 255, 150); p.rect(LANE.x0 - 10, RULER_Y - 15, 600 - LANE.x0 + 10, 30 + fh, 6);   // a pale band under the ruler keeps its numbers clear
+    for (const [y, col, cart, who] of [[LANE.yA, COL.A, A, 'A'], [LANE.yB, COL.B, B, 'B']]) {
+      const rx = LANE.x0 - 6, rw = LANE.x1 - LANE.x0 + 12;
+      grect(rx, y + 3, rw, LANE.h, [[52, 56, 64], [36, 39, 46]], false, 4);
+      grect(rx, y, rw, LANE.h, [[118, 122, 130], [86, 90, 98], [70, 74, 82]], false, 4);
+      p.strokeCap(p.SQUARE);
+      p.stroke(255, 255, 255, 70); p.strokeWeight(1); p.line(LANE.x0 - 3, y + 1.5, LANE.x1 + 3, y + 1.5);
+      p.stroke(255, 255, 255, 135); p.strokeWeight(1.5); c.setLineDash([8, 8]); p.line(LANE.x0, y + LANE.h - 3, LANE.x1, y + LANE.h - 3); c.setLineDash([]);
+      p.strokeCap(p.ROUND);
       const x = pos(cart, tau), v = vel(cart, tau), cx = X(x), dir = v < 0 || (v === 0 && cart.v0 < 0) ? -1 : 1;
-      if (who === 'A') carShape(cx, y + LANE.h - 6, dir, c, x); else cycleShape(cx, y + LANE.h - 6, dir, c, x);
+      const roll = (r) => (X(x) - X(0)) / r;                              // rolling without slipping on the picture's scale
+      if (who === 'A') carShape(cx, y + LANE.h - 6, dir, col, roll(5.5)); else cycleShape(cx, y + LANE.h - 6, dir, col, roll(8));
       if (Math.abs(v) > 0.05) arrow(cx, y + 11, cx + Math.sign(v) * (Math.abs(v) * 2.8 + 6), y + 11, BLUE);
       if (Math.abs(cart.a) > 0.05) arrow(cx, y + 25, cx + Math.sign(cart.a) * (Math.abs(cart.a) * 16 + 6), y + 25, ORANGE);
-      // lane badge: the body's letter in its colour
-      p.noStroke(); p.fill(...c); p.circle(11 * K, y + 14, 18 * K);
+      // lane badge: the body's letter in its colour (a lit disc with a thin dark rim)
+      c.save(); const bx = 11 * K, byy = y + 14, bg = c.createRadialGradient(bx - 3 * K, byy - 4 * K, 1, bx, byy, 9.5 * K);
+      bg.addColorStop(0, rgb(col.map((q) => q + 38))); bg.addColorStop(0.7, rgb(col)); bg.addColorStop(1, rgb(col.map((q) => q * 0.82)));
+      c.fillStyle = bg; c.strokeStyle = 'rgba(0,0,0,0.28)'; c.lineWidth = 1; c.beginPath(); c.arc(bx, byy, 9 * K, 0, 2 * Math.PI); c.fill(); c.stroke(); c.restore();
       lab(`$\\text{${who}}$`, 11 * K, y + 14 + fh * 0.36, 'c', fh, [255, 255, 255], true);
     }
     // the shared ruler (the x axis) with a marker for each body: A points down at it from above, B up at it from below
+    p.strokeCap(p.SQUARE);
     p.stroke(60); p.strokeWeight(1.5); p.line(X(cs.xmin), RULER_Y, X(cs.xmax), RULER_Y);
     for (let m = 0; m <= cs.xmax; m += cs.tick / 2) { p.strokeWeight(m % cs.tick === 0 ? 1.5 : 1); p.line(X(m), RULER_Y, X(m), RULER_Y + (m % cs.tick === 0 ? 7 : 4)); }
+    p.strokeCap(p.ROUND);
     for (let m = Math.ceil(cs.xmin / cs.tick) * cs.tick; m <= cs.xmax; m += cs.tick) lab(`$${m}$`, X(m), RULER_Y + 10 + fh, 'c', fh);
     lab('$x\\ (\\text{m})$', 598, RULER_Y + 10 + fh, 'r', fh);
-    p.noStroke(); p.fill(...COL.A); p.triangle(X(pos(A, tau)) - 6, RULER_Y - 12, X(pos(A, tau)) + 6, RULER_Y - 12, X(pos(A, tau)), RULER_Y - 1);
+    p.strokeJoin(p.ROUND); p.stroke(255); p.strokeWeight(1.5);
+    p.fill(...COL.A); p.triangle(X(pos(A, tau)) - 6, RULER_Y - 12, X(pos(A, tau)) + 6, RULER_Y - 12, X(pos(A, tau)), RULER_Y - 1);
     p.fill(...COL.B); p.triangle(X(pos(B, tau)) - 6, RULER_Y + 12, X(pos(B, tau)) + 6, RULER_Y + 12, X(pos(B, tau)), RULER_Y + 1);
   }
+  const shadow = (cx, cy, r) => { const c = p.drawingContext; c.save(); c.translate(cx, cy); c.scale(1, 0.2); const sh = c.createRadialGradient(0, 0, 2, 0, 0, r);
+    sh.addColorStop(0, 'rgba(0,0,0,0.5)'); sh.addColorStop(1, 'rgba(0,0,0,0)'); c.fillStyle = sh; c.beginPath(); c.arc(0, 0, r, 0, 2 * Math.PI); c.fill(); c.restore(); };
 
-  // a car: gradient body and cabin, two wheels with spokes that turn with the distance driven; dir mirrors it
-  function carShape(cx, base, dir, c, x) {
-    p.push(); p.translate(cx, base); p.scale(dir, 1);
-    grect(-19, -18, 38, 12, [c.map((q) => Math.min(255, q + 45)), c], false, 3);
-    grect(-9, -26, 18, 9, [[235, 245, 255], [170, 200, 230]], false, 2);
+  // a car: a soft shadow on the lane, a glossy body with a dark outline in its own hue, a glass cabin, a lamp at its front,
+  // two wheels whose hub marks turn with the distance driven; dir mirrors it
+  function carShape(cx, base, dir, col, rot) {
+    const c = p.drawingContext, dark = rgb(col.map((q) => q * 0.48));
+    shadow(cx, base + 1, 25);
+    c.save(); c.translate(cx, base); c.scale(dir, 1); c.lineJoin = 'round'; c.lineCap = 'round';
+    const gg = c.createLinearGradient(0, -26, 0, -17); gg.addColorStop(0, 'rgb(244,250,255)'); gg.addColorStop(1, 'rgb(160,198,232)');
+    c.fillStyle = gg; c.strokeStyle = dark; c.lineWidth = 1.2; c.beginPath(); c.roundRect(-9, -26, 18, 9, [4, 4, 0, 0]); c.fill(); c.stroke();
+    c.strokeStyle = 'rgba(255,255,255,0.9)'; c.lineWidth = 1.2; c.beginPath(); c.moveTo(-5, -20); c.lineTo(-2, -24); c.stroke();
+    const bg = c.createLinearGradient(0, -18, 0, -6); bg.addColorStop(0, rgb(col.map((q) => q + 70))); bg.addColorStop(0.45, rgb(col)); bg.addColorStop(1, rgb(col.map((q) => q * 0.72)));
+    c.fillStyle = bg; c.strokeStyle = dark; c.lineWidth = 1.4; c.beginPath(); c.roundRect(-19, -18, 38, 12, 3.5); c.fill(); c.stroke();
+    c.strokeStyle = 'rgba(255,255,255,0.6)'; c.lineWidth = 1.6; c.beginPath(); c.moveTo(-15, -15); c.lineTo(13, -15); c.stroke();
+    c.fillStyle = 'rgb(255,226,150)'; c.strokeStyle = dark; c.lineWidth = 0.8; c.beginPath(); c.roundRect(15.5, -15.5, 3, 4, 1); c.fill(); c.stroke();   // the front lamp
     for (const wx of [-11, 11]) {
-      p.fill(35); p.stroke(20); p.strokeWeight(1); p.circle(wx, -5, 11);
-      p.stroke(190); p.strokeWeight(1.2); p.line(wx - 4 * Math.cos(x * 0.9), -5 - 4 * Math.sin(x * 0.9), wx + 4 * Math.cos(x * 0.9), -5 + 4 * Math.sin(x * 0.9));
+      c.fillStyle = 'rgb(34,36,40)'; c.strokeStyle = 'rgb(10,10,12)'; c.lineWidth = 1; c.beginPath(); c.arc(wx, -5, 5.5, 0, 2 * Math.PI); c.fill(); c.stroke();
+      const rg = c.createRadialGradient(wx - 1, -6, 0.3, wx, -5, 3.4); rg.addColorStop(0, 'rgb(255,255,255)'); rg.addColorStop(1, 'rgb(206,212,220)');
+      c.fillStyle = rg; c.beginPath(); c.arc(wx, -5, 3.3, 0, 2 * Math.PI); c.fill();
+      const a = rot * dir; c.strokeStyle = 'rgb(70,78,88)'; c.lineWidth = 1.3; c.beginPath(); c.moveTo(wx - 2.6 * Math.cos(a), -5 - 2.6 * Math.sin(a)); c.lineTo(wx + 2.6 * Math.cos(a), -5 + 2.6 * Math.sin(a)); c.stroke();
     }
-    p.pop();
+    c.restore();
   }
-  // a cyclist: two wheels, a frame in the body's colour, a rider with a helmet
-  function cycleShape(cx, base, dir, c, x) {
-    p.push(); p.translate(cx, base); p.scale(dir, 1);
+  // a cyclist: a soft shadow, two spoked wheels that turn with the distance, a frame in the body's colour, a rider with a
+  // helmet whose leg follows the pedal
+  function cycleShape(cx, base, dir, col, rot) {
+    const c = p.drawingContext, a = rot * dir;
+    shadow(cx, base + 1, 22);
+    c.save(); c.translate(cx, base); c.scale(dir, 1); c.lineJoin = 'round'; c.lineCap = 'round';
     for (const wx of [-11, 11]) {
-      p.noFill(); p.stroke(30); p.strokeWeight(2); p.circle(wx, -8, 16);
-      p.stroke(150); p.strokeWeight(1); p.line(wx - 7 * Math.cos(x * 0.8), -8 - 7 * Math.sin(x * 0.8), wx + 7 * Math.cos(x * 0.8), -8 + 7 * Math.sin(x * 0.8));
+      c.strokeStyle = 'rgb(24,26,30)'; c.lineWidth = 2.2; c.beginPath(); c.arc(wx, -8, 8, 0, 2 * Math.PI); c.stroke();
+      c.strokeStyle = 'rgba(214,220,228,0.9)'; c.lineWidth = 0.9;
+      for (const q of [0, Math.PI / 3, 2 * Math.PI / 3]) { c.beginPath(); c.moveTo(wx - 6.8 * Math.cos(a + q), -8 - 6.8 * Math.sin(a + q)); c.lineTo(wx + 6.8 * Math.cos(a + q), -8 + 6.8 * Math.sin(a + q)); c.stroke(); }
+      c.fillStyle = 'rgb(206,212,220)'; c.beginPath(); c.arc(wx, -8, 1.5, 0, 2 * Math.PI); c.fill();
     }
-    p.stroke(...c); p.strokeWeight(2.5); p.line(-11, -8, -2, -18); p.line(-2, -18, 8, -18); p.line(8, -18, 11, -8); p.line(-2, -18, 0, -8); p.line(0, -8, -11, -8); p.line(8, -18, 7, -23);
-    p.stroke(60); p.strokeWeight(4); p.line(-3, -20, 4, -30);                                     // the rider's body
-    p.noStroke(); p.fill(242, 214, 170); p.circle(6, -34, 8); p.fill(201, 42, 42); p.arc(6, -35, 9, 9, Math.PI, 2 * Math.PI);
-    p.pop();
+    const frame = () => { c.beginPath(); c.moveTo(-11, -8); c.lineTo(-2, -18); c.lineTo(8, -18); c.lineTo(11, -8); c.moveTo(-2, -18); c.lineTo(0, -8); c.lineTo(-11, -8); c.moveTo(8, -18); c.lineTo(7, -23); c.stroke(); };
+    c.strokeStyle = rgb(col.map((q) => q * 0.5)); c.lineWidth = 3.6; frame(); c.strokeStyle = rgb(col.map((q) => q + 30)); c.lineWidth = 2.2; frame();
+    const px = 3.2 * Math.cos(a), py = -8 + 3.2 * Math.sin(a);            // the pedal, and the leg from the hip to it
+    c.strokeStyle = 'rgb(52,60,72)'; c.lineWidth = 3; c.beginPath(); c.moveTo(-3, -20); c.lineTo(1.5 + px * 0.4, -13 + (py + 8) * 0.4); c.lineTo(px, py); c.stroke();
+    c.strokeStyle = 'rgb(44,52,64)'; c.lineWidth = 4.4; c.beginPath(); c.moveTo(-3, -20); c.lineTo(4, -30); c.stroke();          // the rider's body
+    c.strokeStyle = 'rgb(70,80,94)'; c.lineWidth = 2.2; c.beginPath(); c.moveTo(3.4, -28.5); c.lineTo(7, -23); c.stroke();         // the arm to the handlebar
+    c.fillStyle = 'rgb(242,214,170)'; c.strokeStyle = 'rgba(0,0,0,0.35)'; c.lineWidth = 0.8; c.beginPath(); c.arc(6, -34, 4, 0, 2 * Math.PI); c.fill(); c.stroke();
+    c.fillStyle = 'rgb(201,42,42)'; c.beginPath(); c.arc(6, -35, 4.6, Math.PI, 2 * Math.PI); c.closePath(); c.fill();
+    c.strokeStyle = 'rgba(255,255,255,0.7)'; c.lineWidth = 1; c.beginPath(); c.arc(6, -35, 3, 1.15 * Math.PI, 1.5 * Math.PI); c.stroke();
+    c.restore();
   }
-  function arrow(x1, y1, x2, y2, c) {
-    p.stroke(255, 255, 255, 220); p.strokeWeight(6 * K); p.line(x1, y1, x2, y2);
-    p.stroke(...c); p.strokeWeight(3.5 * K); p.line(x1, y1, x2, y2);
-    const a = Math.atan2(y2 - y1, x2 - x1), L = 8 * K;
-    p.fill(...c); p.stroke(255, 255, 255, 220); p.strokeWeight(1.5);
-    p.triangle(x2 + 3 * Math.cos(a), y2 + 3 * Math.sin(a), x2 - L * Math.cos(a - 0.5), y2 - L * Math.sin(a - 0.5), x2 - L * Math.cos(a + 0.5), y2 - L * Math.sin(a + 0.5));
+  // a vector: a straight shaft and a sharp filled head on a white edge; the tip marks the length (the head shrinks with a short vector)
+  function arrow(x1, y1, x2, y2, col) {
+    const c = p.drawingContext, d = Math.sign(x2 - x1) || 1, L = Math.abs(x2 - x1), hl = Math.min(11 * K, L * 0.7), hw = hl * 0.42, ink = rgb(col);
+    c.save(); c.translate(x1, y1); c.scale(d, 1); c.lineCap = 'butt'; c.lineJoin = 'miter';
+    const head = () => { c.beginPath(); c.moveTo(L, 0); c.lineTo(L - hl, -hw); c.lineTo(L - hl * 0.8, 0); c.lineTo(L - hl, hw); c.closePath(); };
+    c.strokeStyle = 'rgba(255,255,255,0.95)'; c.lineWidth = 6.5 * K; c.beginPath(); c.moveTo(-1.5, 0); c.lineTo(L - hl * 0.8, 0); c.stroke();
+    head(); c.lineWidth = 3.5; c.lineJoin = 'round'; c.stroke();
+    c.strokeStyle = ink; c.lineWidth = 3.5 * K; c.beginPath(); c.moveTo(0, 0); c.lineTo(L - hl * 0.8, 0); c.stroke();
+    head(); c.fillStyle = ink; c.fill();
+    c.restore();
   }
 
   // --- the (t,x) graph: gridlines, the lines drawn so far, whole-second dots, the present moment, a ring at each meeting ---
   function graph(A, B, mt, ts, fh) {
-    p.noStroke(); p.fill(255); p.rect(G.x0, G.y1, G.x1 - G.x0, G.y0 - G.y1);
+    // on a phone the plot and its legend lie on a white card; its soft shadow is three pale outlines (no canvas blur)
+    if (narrow) { p.noFill(); for (const [w, a] of [[7, 7], [4, 10], [1.5, 16]]) { p.stroke(31, 41, 51, a); p.strokeWeight(w); p.rect(6, 198, 588, CH - 203, 10); } }
+    p.noStroke(); p.fill(255); if (narrow) p.rect(6, 197, 588, CH - 203, 10); else p.rect(G.x0, G.y1, G.x1 - G.x0, G.y0 - G.y1);
     p.stroke(228); p.strokeWeight(1);
     for (let s = 2; s <= T; s += 2) p.line(GX(s), G.y0, GX(s), G.y1);
     for (let m = Math.ceil(cs.xmin / cs.tick) * cs.tick; m <= cs.xmax; m += cs.tick) p.line(G.x0, GY(m), G.x1, GY(m));
     p.stroke(150); p.strokeWeight(1.5 * K); p.line(G.x0, GY(0), G.x1, GY(0));            // x = 0
+    const curve = (cart) => { p.beginShape(); for (let s = 0; s < tmax - 1e-9; s += 0.1) p.vertex(GX(s), GY(pos(cart, s))); p.vertex(GX(tmax), GY(pos(cart, tmax))); p.endShape(); };
+    p.noFill(); p.strokeJoin(p.ROUND);
+    if (tmax > 0) for (const [c, cart] of [[COL.A, A], [COL.B, B]]) { p.stroke(...c, 34); p.strokeWeight(9 * K); curve(cart); }   // a soft glow under each line
     for (const [c, cart] of [[COL.A, A], [COL.B, B]]) {
-      p.noFill(); p.stroke(...c); p.strokeWeight(3.2 * K); p.strokeJoin(p.ROUND);
-      if (tmax > 0) { p.beginShape(); for (let s = 0; s < tmax - 1e-9; s += 0.1) p.vertex(GX(s), GY(pos(cart, s))); p.vertex(GX(tmax), GY(pos(cart, tmax))); p.endShape(); }
+      p.noFill(); p.stroke(...c); p.strokeWeight(3.2 * K);
+      if (tmax > 0) curve(cart);
       p.stroke(255); p.strokeWeight(1.5); p.fill(...c);
       for (let s = 0; s <= Math.min(T, Math.floor(tmax + 1e-9)); s++) { if (cart === A) p.circle(GX(s), GY(pos(cart, s)), 8 * K); else p.rect(GX(s) - 4 * K, GY(pos(cart, s)) - 4 * K, 8 * K, 8 * K, 1.5); }
     }
-    // the present moment: a dashed vertical line and a ring on each line
+    // the present moment: a dashed vertical line and, on each line, a halo and a ring (a ring spreads from it while the clock runs)
     p.stroke(90); p.strokeWeight(1.2); p.drawingContext.setLineDash([5, 5]); p.line(GX(tau), G.y0, GX(tau), G.y1); p.drawingContext.setLineDash([]);
+    for (const [c, cart] of [[COL.A, A], [COL.B, B]]) {
+      const px = GX(tau), py = GY(pos(cart, tau));
+      p.noStroke(); p.fill(...c, 46); p.circle(px, py, 24 * K);
+      if (running) { const q = (p.millis() % 900) / 900; p.noFill(); p.stroke(...c, 150 * (1 - q)); p.strokeWeight(2 * K); p.circle(px, py, (14 + 22 * q) * K); }
+    }
     for (const [c, cart] of [[COL.A, A], [COL.B, B]]) { p.fill(255); p.stroke(...c); p.strokeWeight(3 * K); p.circle(GX(tau), GY(pos(cart, tau)), 12 * K); }
     // each meeting reached so far: a black ring where the two lines cross
-    for (const m of mt) if (m <= tmax + 1e-9) { p.noFill(); p.stroke(...INKC); p.strokeWeight(2.5 * K); p.circle(GX(m), GY(pos(A, m)), 20 * K); }
-    // axes
-    p.stroke(60); p.strokeWeight(1.5 * K); p.noFill(); p.line(G.x0, G.y0, G.x1 + 8, G.y0); p.line(G.x0, G.y0, G.x0, G.y1 - 8);
+    for (const m of mt) if (m <= tmax + 1e-9) { p.noFill(); p.stroke(255, 255, 255, 200); p.strokeWeight(5.5 * K); p.circle(GX(m), GY(pos(A, m)), 20 * K); p.stroke(...INKC); p.strokeWeight(2.5 * K); p.circle(GX(m), GY(pos(A, m)), 20 * K); }
+    // axes (sharp heads, the tips where they were)
+    p.strokeCap(p.SQUARE); p.stroke(60); p.strokeWeight(1.5 * K); p.noFill(); p.line(G.x0, G.y0, G.x1 + 8, G.y0); p.line(G.x0, G.y0, G.x0, G.y1 - 8); p.strokeCap(p.ROUND);
     p.noStroke(); p.fill(60);
-    p.triangle(G.x1 + 14, G.y0, G.x1 + 6, G.y0 - 4, G.x1 + 6, G.y0 + 4); p.triangle(G.x0, G.y1 - 14, G.x0 - 4, G.y1 - 6, G.x0 + 4, G.y1 - 6);
+    p.quad(G.x1 + 14, G.y0, G.x1 + 5, G.y0 - 4, G.x1 + 7, G.y0, G.x1 + 5, G.y0 + 4); p.quad(G.x0, G.y1 - 14, G.x0 - 4, G.y1 - 5, G.x0, G.y1 - 7, G.x0 + 4, G.y1 - 5);
     for (let s = 0; s <= T; s += 2) lab(`$${s}$`, GX(s), G.y0 + (narrow ? 10 : 4) + fh, 'c', fh);
     const ystep = Math.max(1, Math.ceil(1.3 * fh / ((G.y0 - G.y1) * cs.tick / (cs.xmax - cs.xmin))));   // thin the x ticks when 14 px labels would touch
     for (let m = Math.ceil(cs.xmin / cs.tick) * cs.tick, i = 0; m <= cs.xmax; m += cs.tick, i++) if (i % ystep === 0) lab(`$${m}$`, G.x0 - 8, GY(m) + fh * 0.36, 'r', fh);
@@ -206,5 +259,8 @@ new p5((p) => {
     stops.forEach((s, i) => g.addColorStop(i / (stops.length - 1), `rgb(${s.map((v) => Math.min(255, Math.round(v))).join(',')})`));
     c.fillStyle = g; c.strokeStyle = r ? 'rgba(0,0,0,0.35)' : 'rgba(0,0,0,0)'; c.lineWidth = 1; c.beginPath(); c.roundRect(x, y, w, h, r); c.fill(); c.stroke(); c.restore();
   }
-  const tx = (x, d) => x.toFixed(d).replace('.', '{,}');            // Finnish decimal comma inside LaTeX
+  const rgb = (q) => `rgb(${q.map((u) => Math.max(0, Math.min(255, Math.round(u)))).join(',')})`;
+  // a number in LaTeX with the page language's decimal sign (lang "format.decimal"): a comma in Finnish, a point in English
+  const DEC = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent).format.decimal === '.' ? '.' : '{,}'; } catch (err) { return '{,}'; } })();
+  const tx = (x, d) => x.toFixed(d).replace('.', DEC);
 });
