@@ -553,3 +553,7 @@ Kurssisivulle lohko "How we investigate" (Ask → Communicate, kahdeksan vaihett
 
 ## 92.1 TSC:n visuaalisuus, vaihe 1: kuvaparikomponentti (2026-12-17, PR #1534, B 480 alku, B 486 kuvat ja tekstit)
 Jaettu `kuvapari`-lohko (`scripts/jaksot.py`, `templates/site.css`): kaksi rasterikuvaa samalla korkeudella omissa mittasuhteissaan vierekkäin ≥ 44 rem, allekkain puhelimessa, `srcset`, lazy, kuvakohtainen krediitti ja "Source and licence". Etusivulla kaksi paria: Suomenlahti (ESA) / Lake Okeechobee (NASA EO) ja OPTIMISM / Perseverance-selfie. Kuvat, tekstit ja lisenssit `docs/audits/2026-12-17-tsc-kuvaparit/README.md`. Seuraavat: 92.2 Voyager 1 + Pale Blue Dot, 92.3 Orlando (ESA-lisenssi) + Orientale Lesson 2:een, 92.4+ oppitunnit.
+
+## 100. FY9 Teoriatiivistelmä vihkoihin (2026-12-18, PR #1556, opettaja 2026-12-17 "sopii, julkaistaan a4, vain suomeksi"; B 490 tekstit)
+Vihkot-sivulla oma Kertausvihko-osio: opettajan valmis A4-PDF (`booklets/FY9-kertaus-fi.pdf`, 28 sivua) julkaistaan sellaisenaan `site/vihkot/`-kansioon, vain suomenkielisellä sivulla (en ja fi-easy eivät näytä). Kirjaus `booklets/kertaus.json` (koko ja sha256); `scripts/booklets.py` `check()` hyväksyy tiedoston ja hylkää muutetun; `test_home.py` odottaa osion vain fi-sivulle. Ei nidontatiedostoja (B 315). Ohje `docs/briefs/fy9-teoriatiivistelma/`.
+
