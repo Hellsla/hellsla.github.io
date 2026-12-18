@@ -73,26 +73,54 @@ new p5((p) => {
 
   // --- the situation picture: sky, ice with moving marks, the sled, the rope or handle, the velocity beside the sled ---
   function situation(f, fh) {
-    grect(0, 0, 330, GROUND, [[206, 230, 250], [242, 248, 255]], false, 0);
-    grect(0, GROUND, 330, 400 - GROUND, [[228, 240, 250], [200, 222, 240]], false, 0);
+    const c = p.drawingContext;
+    grect(0, 0, 330, GROUND, [[168, 206, 242], [212, 232, 250], [242, 248, 255]], false, 0);
+    p.noStroke();
+    for (const [x, y, u] of [[226, 60, 0.8], [96, 92, 0.6]]) {              // clouds: a flat base and three lobes each
+      p.fill(255, 255, 255, 210); p.ellipse(x, y, 54 * u, 13 * u); p.ellipse(x - 12 * u, y - 5 * u, 24 * u, 15 * u); p.ellipse(x + 5 * u, y - 8 * u, 30 * u, 19 * u); p.ellipse(x + 20 * u, y - 3 * u, 22 * u, 12 * u);
+    }
+    // the far shore: two ranges of snowy hills, paler far away, and a row of spruces
+    const hills = (col, base, a1, f1, a2, f2, ph) => { p.fill(...col); p.beginShape(); p.vertex(0, GROUND);
+      for (let x = 0; x <= 330; x += 10) p.vertex(x, GROUND - base - a1 * Math.sin(x * f1 + ph) - a2 * Math.sin(x * f2 + 2 * ph)); p.vertex(330, GROUND); p.endShape(p.CLOSE); };
+    hills([196, 214, 236], 30, 9, 0.014, 4, 0.037, 0.5); hills([226, 236, 247], 15, 6, 0.019, 3, 0.047, 2.1);
+    for (const [x, hh] of [[18, 20], [34, 15], [262, 22], [280, 16], [300, 19], [318, 13]]) {
+      p.fill(92, 78, 62); p.rect(x - 1, GROUND - 14, 2, 6);
+      for (const [q, col] of [[0, [58, 110, 92]], [1, [72, 128, 106]]]) { p.fill(...col); p.triangle(x, GROUND - 12 - hh + q * hh * 0.34, x - hh * (0.22 + q * 0.12), GROUND - 12 - (1 - q) * hh * 0.42, x + hh * (0.22 + q * 0.12), GROUND - 12 - (1 - q) * hh * 0.42); }
+      p.fill(255, 255, 255, 200); p.triangle(x, GROUND - 12 - hh, x - hh * 0.09, GROUND - 12 - hh * 0.72, x + hh * 0.09, GROUND - 12 - hh * 0.72);
+    }
+    p.fill(236, 243, 250); p.rect(0, GROUND - 9, 330, 9);                   // the snowy shore line
+    grect(0, GROUND, 330, 400 - GROUND, [[238, 246, 252], [214, 231, 246], [186, 212, 236]], false, 0);   // the ice
+    c.save(); c.beginPath(); c.rect(0, GROUND, 330, 400 - GROUND); c.clip();                                // pale reflections of the sky on the ice
+    p.fill(255, 255, 255, 70); p.quad(40, GROUND, 86, GROUND, 26, 400, -40, 400); p.quad(210, GROUND, 236, GROUND, 196, 400, 150, 400); c.restore();
     p.stroke(120, 150, 180); p.strokeWeight(2); p.line(0, GROUND, 330, GROUND);
     p.stroke(160, 185, 210); p.strokeWeight(1.5);
     for (let x = -scroll; x < 330; x += 60) p.line(x, GROUND + 14, x + 26, GROUND + 14);
+    p.stroke(255, 255, 255, 170); p.strokeWeight(1);
+    for (let x = -scroll; x < 330; x += 60) p.line(x + 34, GROUND + 30, x + 50, GROUND + 30);              // finer marks nearer the viewer, moving with the others
     const x0 = SLED.x - SLED.w / 2, y0 = GROUND - SLED.h;
-    // runners and box
+    c.save(); c.translate(SLED.x + 2, GROUND + 3); c.scale(1, 0.12); const sh = c.createRadialGradient(0, 0, 4, 0, 0, 62); sh.addColorStop(0, 'rgba(30,60,90,0.42)'); sh.addColorStop(1, 'rgba(30,60,90,0)');
+    c.fillStyle = sh; c.beginPath(); c.arc(0, 0, 62, 0, 2 * Math.PI); c.fill(); c.restore();               // the sled's shadow on the ice
+    // runners (steel, with a highlight), their posts, and the box of boards
     p.noFill(); p.stroke(70, 80, 95); p.strokeWeight(3); p.line(x0 - 4, GROUND - 2, x0 + SLED.w, GROUND - 2);
     p.arc(x0 + SLED.w, GROUND - 12, 20, 20, -p.HALF_PI, p.HALF_PI);
-    grect(x0 + 4, y0, SLED.w - 8, SLED.h - 6, [[214, 120, 60], [176, 86, 40]], false, 4);
+    p.stroke(206, 216, 228); p.strokeWeight(1); p.line(x0 - 3, GROUND - 2.8, x0 + SLED.w, GROUND - 2.8);
+    p.stroke(70, 80, 95); p.strokeWeight(2.5); p.line(x0 + 14, GROUND - 6, x0 + 14, GROUND - 2); p.line(x0 + SLED.w - 16, GROUND - 6, x0 + SLED.w - 16, GROUND - 2);
+    grect(x0 + 4, y0, SLED.w - 8, SLED.h - 6, [[236, 150, 84], [208, 112, 54], [164, 78, 34]], false, 4);
+    p.stroke(128, 58, 24, 150); p.strokeWeight(1); p.line(x0 + 7, y0 + 8, x0 + SLED.w - 7, y0 + 8); p.line(x0 + 7, y0 + 16, x0 + SLED.w - 7, y0 + 16);   // boards
+    p.stroke(255, 255, 255, 150); p.strokeWeight(1.4); p.line(x0 + 9, y0 + 2.5, x0 + SLED.w - 9, y0 + 2.5);
+    p.noStroke(); p.fill(108, 48, 20); for (const nx of [x0 + 9, x0 + SLED.w - 9]) for (const ny of [y0 + 4.5, y0 + 12, y0 + 20]) p.circle(nx, ny, 1.8);
     // rope (pull: from the front, up at α) or handle (push: from behind, down at α into the sled)
     const L = 120, ax = f.push ? x0 + 4 : x0 + SLED.w - 4, ay = y0 + 6;
     const ex = f.push ? ax - L * Math.cos(f.al) : ax + L * Math.cos(f.al), ey = ay - L * Math.sin(f.al);
-    p.stroke(f.push ? 90 : 150, f.push ? 90 : 110, f.push ? 100 : 60); p.strokeWeight(f.push ? 5 : 2.5); p.line(ax, ay, ex, ey);
-    p.noStroke(); p.fill(70); p.circle(ex, ey, 10);                       // the hand
+    if (f.push) { p.stroke(62, 64, 74); p.strokeWeight(5); p.line(ax, ay, ex, ey); const nx = Math.sin(f.al) * 1.2, ny = Math.cos(f.al) * 1.2; p.stroke(176, 182, 194); p.strokeWeight(1.2); p.line(ax + nx, ay - ny, ex + nx, ey - ny); }   // a steel handle
+    else { p.stroke(150, 110, 60); p.strokeWeight(2.5); p.line(ax, ay, ex, ey); p.stroke(214, 180, 126); p.strokeWeight(1); c.setLineDash([3, 3]); p.line(ax, ay, ex, ey); c.setLineDash([]); }   // a twisted rope
+    c.save(); const mg = c.createRadialGradient(ex - 1.5, ey - 1.5, 0.5, ex, ey, 6); mg.addColorStop(0, 'rgb(132,138,148)'); mg.addColorStop(1, 'rgb(58,62,70)');
+    c.fillStyle = mg; c.strokeStyle = 'rgb(31,41,51)'; c.lineWidth = 1; c.beginPath(); c.arc(ex, ey, 5.5, 0, 2 * Math.PI); c.fill(); c.stroke(); c.restore();   // the hand (a mitten)
     // the velocity: beside the sled, thin, blue, open head; not a force
     if (v > 0.02) {
       const len = Math.min(80, 14 + v * 12), yv = y0 - 40;
-      p.stroke(...BLUE); p.strokeWeight(2.5); p.line(SLED.x - len / 2, yv, SLED.x + len / 2, yv);
-      p.line(SLED.x + len / 2, yv, SLED.x + len / 2 - 9, yv - 5); p.line(SLED.x + len / 2, yv, SLED.x + len / 2 - 9, yv + 5);
+      const shaft = () => { p.line(SLED.x - len / 2, yv, SLED.x + len / 2, yv); p.line(SLED.x + len / 2, yv, SLED.x + len / 2 - 9, yv - 5); p.line(SLED.x + len / 2, yv, SLED.x + len / 2 - 9, yv + 5); };
+      p.stroke(255, 255, 255, 215); p.strokeWeight(5.5); shaft(); p.stroke(...BLUE); p.strokeWeight(2.5); shaft();   // on a white edge
       lab('$\\overline{v}$', SLED.x + len / 2 + 8, yv + fh * 0.36, 'l', fh, BLUE);
     }
     lab(__('tilannekuva'), 10, 22, 'l', fh, INKC);
@@ -102,10 +130,12 @@ new p5((p) => {
   // --- the force diagram: one scale for every setting; the sled a plain rectangle with the points of application ---
   function diagram(f, fh, k) {
     p.noStroke(); p.fill(255); p.rect(338, 0, 262, 400);
+    { const c = p.drawingContext; c.save(); const sg = c.createLinearGradient(338, 0, 346, 0); sg.addColorStop(0, 'rgba(31,41,51,0.12)'); sg.addColorStop(1, 'rgba(31,41,51,0)'); c.fillStyle = sg; c.fillRect(338, 0, 8, 400); c.restore(); }   // the panel's edge
     p.stroke(220); p.strokeWeight(1); p.line(338, 0, 338, 400);
     lab(__('voimakuvio'), 350, 22, 'l', fh, INKC);
     const w = D.w, h = D.h;
-    p.fill(246, 241, 230); p.stroke(...INKC); p.strokeWeight(2); p.rect(D.x - w / 2, D.y - h / 2, w, h);
+    grect(D.x - w / 2, D.y - h / 2, w, h, [[251, 248, 240], [240, 234, 220]], false, 0);
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(2); p.rect(D.x - w / 2, D.y - h / 2, w, h);
     const pG = [D.x, D.y], pN = [D.x - 14, D.y + h / 2];   // N left of G, clear of the F_y label
     const pF = f.push ? [D.x - w / 2, D.y - h / 2] : [D.x + w / 2, D.y - h / 2];   // the handle's or the rope's corner
     const F = [f.Fx, f.Fy];
@@ -124,9 +154,14 @@ new p5((p) => {
     const x2 = at[0] + vec[0] * S, y2 = at[1] - vec[1] * S, L = Math.hypot(x2 - at[0], y2 - at[1]);
     if (L < 1) return;
     const a = Math.atan2(y2 - at[1], x2 - at[0]), H = 12;
-    p.stroke(...RED); p.strokeWeight(3.5); p.line(at[0], at[1], x2 - H * 0.8 * Math.cos(a), y2 - H * 0.8 * Math.sin(a));
-    p.noStroke(); p.fill(...RED);
-    p.triangle(x2, y2, x2 - H * Math.cos(a - 0.4), y2 - H * Math.sin(a - 0.4), x2 - H * Math.cos(a + 0.4), y2 - H * Math.sin(a + 0.4));
+    // a straight shaft and a sharp filled head on a white edge; the tip marks the length (the head shrinks with a short force)
+    const c = p.drawingContext, hl = Math.min(H, L * 0.7), hw = hl * 0.43, red = `rgb(${RED.join(',')})`;
+    c.save(); c.translate(at[0], at[1]); c.rotate(a); c.lineCap = 'butt';
+    const head = () => { c.beginPath(); c.moveTo(L, 0); c.lineTo(L - hl, -hw); c.lineTo(L - hl * 0.8, 0); c.lineTo(L - hl, hw); c.closePath(); };
+    c.strokeStyle = 'rgba(255,255,255,0.95)'; c.lineWidth = 6.5; c.beginPath(); c.moveTo(0, 0); c.lineTo(L - hl * 0.8, 0); c.stroke();
+    head(); c.lineWidth = 3; c.lineJoin = 'round'; c.stroke();
+    c.strokeStyle = red; c.lineWidth = 3.5; c.beginPath(); c.moveTo(0, 0); c.lineTo(L - hl * 0.8, 0); c.stroke();
+    head(); c.fillStyle = red; c.fill(); c.restore();
     if (atTail) lab(name, at[0] - 16 * Math.cos(a), at[1] - 16 * Math.sin(a) + fh * 0.36, 'c', fh, RED);
     else lab(name, x2 + 16 * Math.cos(a), y2 + 16 * Math.sin(a) + fh * 0.36, 'c', fh, RED);
   }
