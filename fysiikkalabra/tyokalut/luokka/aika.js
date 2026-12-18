@@ -1,5 +1,6 @@
-/* Time tools: timer, stopwatch and lesson pacing (work queue 79.2, teacher 2026-12-12, BRIEF.md item 3 A–C).
-   One file for the three pages (ajastin, sekuntikello, rytmitys; fi in tyokalut/luokka/, en in tyokalut/luokka/en/); the page
+/* Time tools: stopwatch and lesson pacing (work queue 79.2, teacher 2026-12-12, BRIEF.md item 3 B–C; the timer (A) is the ring timer
+   tyokalut/kehaajastin.html?tool=1 since work queue 79.4, B 422, shown by ajastin.html in an iframe).
+   One file for the two pages (sekuntikello, rytmitys; fi in tyokalut/luokka/, en in tyokalut/luokka/en/); the page
    says which with <body data-tool>. Static and local: no request, no CDN, no analytics.
    Time is the real clock, never a counter of ticks: the timer keeps its end time (Date.now), the stopwatch and the pacing
    keep a start time, so a hidden tab, a slow computer or a sleeping screen cannot make them wrong; every tick and every
@@ -17,9 +18,6 @@
     fi: {
       start: 'Käynnistä', pause: 'Pysäytä', resume: 'Jatka', reset: 'Nollaa', fs: 'Koko näyttö', fsExit: 'Poistu koko näytöstä',
       sound: 'Äänimerkki', min: 'min', hint: 'Näppäimet: Välilyönti käynnistää ja pysäyttää, F koko näyttö.',
-      tPick: 'Valitse aika', tFree: 'Vapaa aika', tMin: 'Minuutit', tSec: 'Sekunnit', tSet: 'Aseta', tNeed: 'Anna aika, esimerkiksi 3 min.',
-      tAdd1: 'Lisää 1 minuutti', tAdd5: 'Lisää 5 minuuttia', tDone: 'Aika loppui', tDoneSay: 'Aika loppui.', tRun: 'Ajastin käynnissä.',
-      tPaused: 'Ajastin pysäytetty.', tReset: 'Ajastin nollattu.', tName: 'Ajastin', tLeft: 'Jäljellä',
       swLap: 'Väliaika', swExport: 'Vie CSV', swExp: 'Koenäkymä', swName: 'Sekuntikello', swLaps: 'Väliajat', swN: 'Nro', swGap: 'Väli', swAll: 'Aika',
       swCount: 'Mittauksia', swMean: 'Keskiarvo', swMinMax: 'Pienin – suurin', swSay: 'Pysäytetty:', swNone: 'Ei väliaikoja vielä.',
       swTip: 'Käsin mitattu aika on epätarkka (reaktioaika noin 0,2 s). Mittaa monta jaksoa ja laske keskiarvo.',
@@ -35,9 +33,6 @@
     en: {
       start: 'Start', pause: 'Pause', resume: 'Resume', reset: 'Reset', fs: 'Full screen', fsExit: 'Exit full screen',
       sound: 'Sound signal', min: 'min', hint: 'Keys: Space starts and stops, F full screen.',
-      tPick: 'Pick a time', tFree: 'Any time', tMin: 'Minutes', tSec: 'Seconds', tSet: 'Set', tNeed: 'Enter a time, for example 3 min.',
-      tAdd1: 'Add 1 minute', tAdd5: 'Add 5 minutes', tDone: 'Time is up', tDoneSay: 'Time is up.', tRun: 'Timer running.',
-      tPaused: 'Timer paused.', tReset: 'Timer reset.', tName: 'Timer', tLeft: 'Left',
       swLap: 'Lap', swExport: 'Export CSV', swExp: 'Experiment view', swName: 'Stopwatch', swLaps: 'Laps', swN: 'No.', swGap: 'Lap time', swAll: 'Time',
       swCount: 'Measurements', swMean: 'Mean', swMinMax: 'Smallest – largest', swSay: 'Stopped:', swNone: 'No laps yet.',
       swTip: 'A time measured by hand is not exact (reaction time about 0.2 s). Measure many periods and take the mean.',
@@ -70,7 +65,7 @@
   const fmtUp = (ms) => { const c = Math.floor(Math.max(0, ms) / 10), s = Math.floor(c / 100), h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60); return (h ? `${h}:${pad(m)}:` : `${m}:`) + `${pad(s % 60)}${LANG === 'fi' ? ',' : '.'}${pad(c % 100)}`; };
   const num = (x, d = 2) => x.toFixed(d).replace('.', LANG === 'fi' ? ',' : '.');
   const live = (t) => { const e = $('[data-r="live"]'); if (e) { e.textContent = ''; setTimeout(() => { e.textContent = t; }, 30); } };
-  const setTitle = (t) => { document.title = t ? `${t} – ${S[{ ajastin: 'tName', sekuntikello: 'swName', rytmitys: 'pName' }[TOOL]]} – ${(window.Luokka && window.Luokka.title) || ''}` : TITLE0; };
+  const setTitle = (t) => { document.title = t ? `${t} – ${S[{ sekuntikello: 'swName', rytmitys: 'pName' }[TOOL]]} – ${(window.Luokka && window.Luokka.title) || ''}` : TITLE0; };
   const TITLE0 = document.title;
 
   // ---- the sound signal: Web Audio, made only after a click (browsers refuse earlier), three short beeps ----
@@ -114,79 +109,6 @@
     });
   }
   const onVisible = (f) => { document.addEventListener('visibilitychange', f); window.addEventListener('focus', f); window.addEventListener('pageshow', f); };
-
-  // =====================================================================================================
-  // A. timer
-  // =====================================================================================================
-  function timer() {
-    const PRESETS = [1, 2, 5, 10, 15, 20, 30, 45];
-    host.innerHTML =
-      `<section class="box" id="box" aria-label="${esc(S.tName)}"><div class="stage">
-        <div class="dial" data-r="dial"><svg viewBox="0 0 100 100" aria-hidden="true"><circle class="trk" cx="50" cy="50" r="45"/><circle class="arc" data-r="arc" cx="50" cy="50" r="45"/></svg>
-          <div class="read"><div class="time" role="timer" aria-live="off" data-r="time">5:00</div><div class="flag" data-r="flag"></div></div></div>
-        <p class="sr" role="status" data-r="live"></p>
-        <div class="controls"><button type="button" class="btn primary big" data-r="go"></button><button type="button" class="btn big" data-r="reset">${I.reset}<span>${S.reset}</span></button>
-          <button type="button" class="btn big" data-r="add1" aria-label="${esc(S.tAdd1)}">+1 ${S.min}</button><button type="button" class="btn big" data-r="add5" aria-label="${esc(S.tAdd5)}">+5 ${S.min}</button>
-          ${fsButton()}${soundBox()}</div></div>
-        <div class="setup"><div><h2>${S.tPick}</h2><div class="chips" role="group" aria-label="${esc(S.tPick)}">${PRESETS.map((m) => `<button type="button" class="btn" data-min="${m}" aria-pressed="false">${m} ${S.min}</button>`).join('')}</div></div>
-          <form class="free" data-r="free" novalidate><h2 class="sr">${S.tFree}</h2>
-            <label>${S.tMin}<input type="number" inputmode="numeric" min="0" max="999" value="0" data-r="fm"></label><label>${S.tSec}<input type="number" inputmode="numeric" min="0" max="59" value="0" data-r="fs2"></label>
-            <button type="submit" class="btn">${S.tSet}</button><p class="msg err" data-r="err" role="alert"></p></form></div>
-        <p class="hint">${S.hint}</p></section>`;
-    const box = $('#box'), time = $('[data-r="time"]'), arc = $('[data-r="arc"]'), dial = $('[data-r="dial"]'), flag = $('[data-r="flag"]'), go = $('[data-r="go"]');
-    const C = 2 * Math.PI * 45; arc.style.strokeDasharray = C;
-    let total = 5 * 60000, base = total, left = total, endAt = null, state = 'idle', endTimer = null;   // base = the chosen time, total = with the added time   // state: idle | running | paused | done
-    const now = () => Date.now();
-    const toggleFs = fullscreen(box, $('[data-r="fs"]'));
-
-    function render() {
-      if (state === 'running') left = Math.max(0, endAt - now());
-      time.textContent = fmtDown(left);
-      arc.style.strokeDashoffset = C * (1 - (total ? left / total : 0));
-      dial.classList.toggle('done', state === 'done');
-      flag.textContent = state === 'done' ? S.tDone : '';
-      go.innerHTML = state === 'running' ? `${I.pause}<span>${S.pause}</span>` : `${I.play}<span>${state === 'paused' ? S.resume : S.start}</span>`;
-      $('[data-r="reset"]').disabled = state === 'idle' && left === total;
-      $$('[data-min]').forEach((b) => b.setAttribute('aria-pressed', String(+b.dataset.min * 60000 === total)));
-      setTitle(state === 'running' || state === 'paused' ? fmtDown(left) : '');
-    }
-    function finish() {
-      if (state !== 'running') return;
-      state = 'done'; left = 0; clearTimeout(endTimer); render(); live(S.tDoneSay);
-      if ($('[data-r="sound"]').checked) beep(3);
-    }
-    function arm() { clearTimeout(endTimer); endTimer = setTimeout(tick, Math.max(0, endAt - now()) + 20); }
-    function tick() { if (state === 'running') { if (endAt - now() <= 0) finish(); else render(); } }
-    function setTotal(ms) { base = total = left = ms; state = 'idle'; endAt = null; clearTimeout(endTimer); render(); }
-    function start() {
-      if ($('[data-r="sound"]').checked) audio();
-      if (state === 'running') { left = Math.max(0, endAt - now()); state = 'paused'; clearTimeout(endTimer); live(S.tPaused); }
-      else { if (state === 'done' || left <= 0) left = total = base; endAt = now() + left; state = 'running'; arm(); live(S.tRun); }
-      render();
-    }
-    function add(min) {
-      const ms = min * 60000;
-      if (state === 'running') { endAt += ms; total += ms; arm(); }
-      else if (state === 'done') { total = ms; left = ms; endAt = now() + ms; state = 'running'; arm(); }
-      else { total += ms; left += ms; }
-      render();
-    }
-    go.addEventListener('click', start);
-    $('[data-r="reset"]').addEventListener('click', () => { setTotal(base); live(S.tReset); });
-    $('[data-r="add1"]').addEventListener('click', () => add(1));
-    $('[data-r="add5"]').addEventListener('click', () => add(5));
-    $$('[data-min]').forEach((b) => b.addEventListener('click', () => { setTotal(+b.dataset.min * 60000); }));
-    $('[data-r="sound"]').addEventListener('change', (e) => { if (e.target.checked) { audio(); beep(1); } });
-    $('[data-r="free"]').addEventListener('submit', (e) => {
-      e.preventDefault();
-      const m = parseInt($('[data-r="fm"]').value, 10) || 0, s = parseInt($('[data-r="fs2"]').value, 10) || 0, ms = (Math.min(999, Math.max(0, m)) * 60 + Math.min(59, Math.max(0, s))) * 1000;
-      $('[data-r="err"]').textContent = ms > 0 ? '' : S.tNeed;
-      if (ms > 0) setTotal(ms);
-    });
-    keys({ ' ': start, f: toggleFs });
-    setInterval(tick, 250); onVisible(tick);
-    render();
-  }
 
   // =====================================================================================================
   // B. stopwatch
@@ -396,5 +318,5 @@
     renderEdit();
   }
 
-  ({ ajastin: timer, sekuntikello: stopwatch, rytmitys: pacing }[TOOL] || (() => {}))();
+  ({ sekuntikello: stopwatch, rytmitys: pacing }[TOOL] || (() => {}))();
 })();
