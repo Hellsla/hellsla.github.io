@@ -1,0 +1,23 @@
+/* Ajastin (work queue 79.4, B 422): the page of the classroom tools that holds the ring timer, tyokalut/kehaajastin.html?tool=1,
+   in a frame. The frame's page tells its height (so the page has no scroll bar of its own) and asks for full screen; this file
+   makes the frame full screen and tells the frame when it is no longer. Static and local: no request, no storage. */
+(() => {
+  'use strict';
+  const frame = document.querySelector('iframe.ajastin-kehys');
+  if (!frame) return;
+  const full = () => document.fullscreenElement === frame;
+  let want = false;
+  const settle = () => { if (!want && full() && document.exitFullscreen) document.exitFullscreen().catch(() => {}); };
+  addEventListener('message', (e) => {
+    if (e.source !== frame.contentWindow || !e.data) return;
+    if (e.data.kehaajastin === 'h' && !full() && e.data.h > 0) frame.style.height = e.data.h + 'px';
+    if (e.data.kehaajastin === 'fs') {
+      want = !!e.data.on;   // the last word counts: a second click before the browser has gone full screen turns it off again
+      if (want && !full() && frame.requestFullscreen) frame.requestFullscreen().then(settle).catch(() => {});
+      else settle();
+    }
+  });
+  document.addEventListener('fullscreenchange', () => {
+    if (!full()) frame.contentWindow.postMessage({ kehaajastin: 'full', on: false }, '*');
+  });
+})();

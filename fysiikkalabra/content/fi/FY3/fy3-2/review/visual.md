@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 1600528fa2521d70
+CONTENT-HASH: ddcdf20a0e7b4612
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md Pysähdy (teho) — the answer writes the division with a slash ($P = W/t = 600\,\text{J}/20\,\text{s}$); the house notation is a colon in a chain ($600\,\text{J} : 20\,\text{s}$).
+- [Minor] sim canvas, F label at s = 10 m and "20,0" tick vs "s (m)" — the two earlier polish notes (dashed line through the F label; axis title nearly touching the tick label) are unchanged and not re-judged in this delta — as before.
 
 ## Checked
-batch delta review: three new Pysähdy ja mieti blocks (kannattelu, Joulen koe, teho) read from the source; the box layout verified in the shared captures of the batch (fy3-1 390/1280, fy3-12, fy3-15); figures and surrounding page unchanged by the diff; no plain quantities.
+- Delta is one sentence in inquiry.json (check-3 "Selitä ja siirrä", optional model answer): "Kun hissi nousee tasaisella nopeudella, …". The sentence is Finnish, fluent and adds the missing condition; the LaTeX ($W = Fs = Gh$, $P = W/t$, $1\,\text{W} = 1\,\text{J/s}$) is untouched.
+- Opened fy3-2-stage-herata-390 and fy3-2-open-tarkista-1280-2 to see the surrounding page: layout intact, the check-3 card is a closed optional box, no clipping.
+- The model answer itself is not shown open in any capture; judged from its source text only. Nothing else changed since the earlier PASS.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 5 · accessibility 4
