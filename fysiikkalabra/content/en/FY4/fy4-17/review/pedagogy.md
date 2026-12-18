@@ -1,22 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 9f0540c615249e39
+CONTENT-HASH: 0a5de7e2a45b7e24
 
 ## Blocking
-(none)
+None. The drawing change leaves the model, positions, labels and texts alone, and the free-body diagram is untouched.
 
 ## Polish
-- inquiry.json `johtopaatos` model — the model answer quotes 9.81 N, 4.41 N, 45.0 % as if measured; CLAUDE.md wants a sim's numbers called model values in the conclusion's model answer too. Add "in the model" to the first sentence of the answer and to criteria 1 and 3.
-- inquiry.json `hook` question — "which force keeps a floating body at the surface?" names the force the lesson is about, so the opening question is part-answered before the student commits. Ask "what keeps a floating body at the surface?".
-- inquiry.json exit ticket Q1 — the answer is the lesson's own "Why does a steel ship float?" paragraph and the hook, so it tests recall only. Replace it with a transfer item (for example, a hollow steel box that sinks when it is flooded).
-- inquiry.json `check-2` — near-copy of the worked example (cube mass, V_disp = m/ρ). Change the context or ask for the depth of a body whose shape is not a cube.
+1. The velocity arrow of the sinking steel cube has no visible head. At 390 px and 1280 px it runs off the canvas bottom, so the head and part of the v label are clipped. The new open head on a white edge cannot be seen in this state. The "before" capture has the same fault, so it is not a regression. Clamp the length to the canvas.
+2. On the English page the diagram labels read F_noste and F_p, while the readout and the text say F_buoyancy and F_rod. Take the labels from the page language.
+3. The Volume dropdown shows "1,0 dm³" (decimal comma) on the English page, while the readout shows "1.00 dm³". Also check the `G 3,139` lines in the voimakuvio fences of check-2 and siirto.
+4. The held ice cube is pale blue on blue water. Its outline and glints carry it, but a darker edge would help.
+5. check-1 is a select task but carries the `identify` tag.
 
 ## Checked
-- Path: hook, optional retrieval, three predictions with justification, sim and four experiments (two optional, locked variables stated), Theory, Example, Exercises, three checks, exit ticket. One lesson's work.
-- Each prediction can be contradicted by its experiment; each wrong option's feedback repairs its own misconception.
-- Exp-1/3 confirm a model with Archimedes' principle built in, which the model box says openly; exp-2 gives an emergent equilibrium. Acceptable.
-- No answer is shown before commitment; theory follows the investigation.
-- Archimedes, floating, submerged body and air match the slot's goals, no more.
-- Force-diagram plan: check-1 (one error per distractor, feedback names it, figure needed), check-3 draw with model figure, equations in check-2 and siirto.
-- The worked example is staged, with a figure and a reasonableness check. The hero and sim captures are legible; the 390 px options fit.
-- The hash changed during the review: only the $F_\text{buoyancy}$ label placement in figures (figures.py, lesson.md) was edited. Nothing pedagogical changed; not re-viewed (visual reviewer).
-- The exercise set is reviewed in its own report.
+- I read the whole packet: course goals and slot, lesson text, figure descriptions, the full inquiry sequence (hook, retrieval, three predictions, four experiments, conclusion, reflection, transfer task), checks 1–3, the exit ticket and the force-diagram standard.
+- I viewed the after captures at 1280 px (birch floating, steel sinking, ice held, steel in mercury), the 390 px steel-sinking capture, the 360 px whole-simulation capture and the before steel-sinking capture.
+- The learning path fits the slot. The predictions are arguable before the evidence. Experiments 1 and 2 control one variable and can refute their predictions. The feedback repairs the misconceptions. The optional parts keep the workload to about an hour. The worked example has seven stages, and the diagram comes before the equations in every solution. A draw task is present.
+- The redrawn simulation reads better. Water and mercury differ by shading and texture, the submerged tint shows V_disp, and the rod is clear. At 360 px the controls fit and the text sits behind the closed boxes.
