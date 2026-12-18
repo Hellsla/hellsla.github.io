@@ -117,13 +117,13 @@ new p5((p) => {
       const y = cy * fh; p.fill(255, 255, 255, snow ? 150 : 215);
       p.ellipse(cx, y, 54 * q * U, 13 * q * U); p.ellipse(cx - 12 * q * U, y - 5 * q * U, 24 * q * U, 15 * q * U); p.ellipse(cx + 5 * q * U, y - 8 * q * U, 30 * q * U, 19 * q * U); p.ellipse(cx + 20 * q * U, y - 3 * q * U, 22 * q * U, 12 * q * U);
     }
-    // far hills, then the row of spruces on the horizon (two tiers each; snow on them on a snowy day)
+    // far hills, then the row of spruces on the horizon (two tiers each, pale in the haze so that the labels over them stay clear; snow on them on a snowy day)
     p.fill(...(snow ? [206, 216, 228] : [170, 200, 222])); p.beginShape(); p.vertex(0, L.sky);
     for (let xx = 0; xx <= 600; xx += 12) p.vertex(xx, L.sky - 0.55 * fh - 0.28 * fh * Math.sin(xx * 0.013 + 0.6) - 0.14 * fh * Math.sin(xx * 0.034 + 2)); p.vertex(600, L.sky); p.endShape(p.CLOSE);
     for (let i = 0; i < 16; i++) {
       const tx0 = i * 40 + 10, h = (0.9 + 0.5 * ((i * 37) % 7) / 7) * fh;
-      p.fill(34, 110, 58); p.triangle(tx0 - 0.45 * h, L.sky, tx0 + 0.45 * h, L.sky, tx0, L.sky - h * 0.72);
-      p.fill(43, 138, 62); p.triangle(tx0 - 0.32 * h, L.sky - h * 0.38, tx0 + 0.32 * h, L.sky - h * 0.38, tx0, L.sky - h);
+      p.fill(126, 188, 148); p.triangle(tx0 - 0.45 * h, L.sky, tx0 + 0.45 * h, L.sky, tx0, L.sky - h * 0.72);
+      p.fill(148, 204, 166); p.triangle(tx0 - 0.32 * h, L.sky - h * 0.38, tx0 + 0.32 * h, L.sky - h * 0.38, tx0, L.sky - h);
       p.fill(255, 255, 255, snow ? 220 : 40); p.triangle(tx0 - 0.13 * h, L.sky - h * 0.74, tx0 + 0.02 * h, L.sky - h * 0.74, tx0, L.sky - h);
     }
     // the verge (snow on a snowy day, frost on an icy one) and the road, lighter far away
