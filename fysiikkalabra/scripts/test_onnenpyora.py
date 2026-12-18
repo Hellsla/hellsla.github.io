@@ -791,8 +791,6 @@ with sync_playwright() as pw:
     check("frac" not in st and "Laske" not in st and "mv^2" not in st, "formulas: no formula or question in storage")
     # (the timer card's own frame, a separate page, is not the wheel; the formula code makes no request in the page itself)
     check(not errs and not page.evaluate("performance.getEntriesByType('resource').filter(e => !/^(file|data|blob):/.test(e.name) && e.initiatorType !== 'iframe').map(e => e.name)"), f"formulas: no network request from the page, no page error ({errs[:2]})")
-    # English
-    page.click("#langBtn") if page.query_selector("#langBtn") else None
     ctx.close()
     # 360 px: the panel fits
     ctx, page, reqs, errs = open_page(br, width=360, height=780, touch=True)
