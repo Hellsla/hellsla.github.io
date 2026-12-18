@@ -1,18 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: d2479cdbe674ad19
+CONTENT-HASH: 36f446a73fff082e
 
 ## Blocking
 
 ## Polish
-- inquiry.json exp-1 question, correct option — "$E_\text{p}$ pienenee ja $E_\text{k}$ kasvaa yhtä paljon" does not match the suggested rows: $t = 1{,}0$, $2{,}0$ and $3{,}0\,\text{s}$ give $E_\text{p}$ = 63, 862 and 424 J, so $E_\text{p}$ first rises and then falls. A careful student may reject the right option. Fix: "Kun $E_\text{p}$ pienenee, $E_\text{k}$ kasvaa yhtä paljon, ja summa pysyy samana." The conclusion's model answer ("kun potentiaalienergia pieneni...") then matches too.
-- inquiry.json pred-1 / exp-1 — the prediction says "Ep on nolla pohjalla", but the suggested row $t = 1{,}0\,\text{s}$ shows $E_\text{p}$ = 63 J and $E_\text{k}$ = 918 J. Add one line: "lähellä pohjaa, ei aivan pohjalla", or suggest a time nearer 1,1 s, so the student does not read 918 ≠ 981 as a refutation.
-- lesson.md example stage "Tunnetut ja kysytty" — "Kysytään sitä mekaanista energiaa $E_\text{lämpö}$, jonka kitka muuttaa..." calls the thermal energy "mekaaninen". Better: "Kysytään lämpöenergiaa $E_\text{lämpö}$, joksi kitka muuttaa osan mekaanisesta energiasta laskun aikana."
+- lesson.md:176 — "energia muuttuu lämmöksi" contradicts the definition of *lämpö* two sections earlier (energy transferred because of a temperature difference). It is marked as colloquial, but FY2 uses lämpöenergia — fix: "Lyhyesti sanotaan usein, että energia \"muuttuu lämmöksi\"; tarkemmin se muuttuu lämpöenergiaksi, joka siirtyy lämpönä ympäristöön."
+- lesson.md:193 — "Kysytään sitä mekaanista energiaa E_lämpö, jonka kitka muuttaa…" mixes quantities (E_lämpö is thermal, not mechanical) — fix: "Kysytään lämpöenergiaa E_lämpö, joksi kitka muuttaa mekaanista energiaa laskun aikana."
+- lesson.md:146, inquiry.json check-2 — the text says "valoksi", the table says "säteilyenergia"; students are not told they are the same — fix: "valoksi eli säteilyenergiaksi" at first use in the flashlight paragraph.
+- inquiry.json exp-2 intro — samples t = 0, 8 and 16 s of an oscillation with period about 4–5 s. The trend is clear, but one row (8 s, E_p + E_k = 469 J) depends on the phase — fix: add "mekaaninen energia vaihtelee nousun ja laskun mukaan, vertaa ensin summaa E" or choose t values that fall near the turning points.
+- lesson.md:123 — the sähköenergia example "Sähköverkko" is weak for a student's first meeting with the form — fix: "Pistorasiasta tuleva sähkö".
 
 ## Checked
-- The opening question (where the ball's energy went) is committed to in the hook. It is answered in the conclusion, in reflect and in check-3.
-- The path from hook through predictions, experiment, theory, example, tasks and checks keeps the stage order and is about one hour.
-- pred-1 and pred-2 are argued before the evidence, and every option has feedback that repairs its misconception. The experiments can refute the wrong options. The lock on friction and h0 and the varied $t$ are clear in the exp-1 capture.
-- The simulation (390 px capture) is legible: bar, graph, readout, colours matching the legend, hatching on the thermal energy. The text sits behind Käyttöohje and Mallin oletukset.
-- The worked example has seven stages with one step each. Symbols come first, then units, then substitution, rounding and a check. It differs from the siirto, check-2 and exit-ticket tasks.
-- Finnish and the glossary terms are correct (lämpö versus lämpöenergia is separated, the FY2 phrase "muuttuu lämmöksi" is allowed). Case after number and unit is correct. No FY3 content (heat Q = cm\u0394T, internal energy) appears.
-- Checks 1 and 2 have distractors built on real misconceptions. The explain criteria for check-3 and the conclusion are observable and match their questions. The exit ticket tests the core idea.
+- Learning path: the hook, prerequisite (kilo), predictions, experiments, theory, example and checks follow one line; the opening question is answered in the conclusion and the reflection; the scope (no E_k or E_p formulas, no heat-engine content) matches the FY2 slot.
+- The seven forms table covers the slot's required forms (mechanical, radiant, chemical, nuclear) and the glossary terms.
+- pred-1 and pred-2 can be refuted by exp-1 and exp-2; the variables kitka and h0 are locked and t varies; each wrong option's feedback repairs its misconception; no answer is shown before commitment.
+- The model answer's numbers agree with the capture states (t, h, E_p and E_k at several moments).
+- The worked example has seven stages with one step each, the unit conversion and the reasonableness check; it differs from the exercises and the transfer task.
+- Figures at 390 px (sim, sailyminen) are legible, colour is paired with hatching and labels, and the sim text sits behind boxes (the short lead stays visible).
+- The data task (bouncing ball), the Etsi virhe item and the siirto task have hints, mistake feedback and full solutions.
+- The checks (concept, calculation, explanation) and the exit ticket test the core idea; the Finnish reads correctly, with the case after number and unit right.
+- Workload is about one lesson: the extras (kertaus, virhe) are optional.
+- Not judged: exercises (reviewed separately); not opened: the 1280 px captures beyond the pass of the checks.

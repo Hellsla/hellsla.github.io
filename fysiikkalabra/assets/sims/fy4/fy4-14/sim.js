@@ -100,15 +100,28 @@ new p5((p) => {
     else { W = 406; SH = 196; S = 0.12; D.x = 503; D.y = 240; D.w = 56; D.h = 40; D.top = 46; GR.x0 = 56; GR.x1 = 380; GR.y0 = 172; GR.y1 = 34; p.resizeCanvas(600, 400); }
   }
 
-  // --- the situation picture: the sky scrolling past the jumper, the canopy when it opens, v and a beside the jumper ---
+  // --- the situation picture: the sky scrolling past the jumper, the canopy when it opens, v and a beside the jumper.
+  // Drawing only: the jumper, the arrows and the labels are where they were. ---
+  const rgb = (q) => `rgb(${q.map((u) => Math.max(0, Math.min(255, Math.round(u)))).join(',')})`;
+  // the next shape is filled with a linear gradient (p5 keeps the context's fill until its next fill())
+  const gfill = (x0, y0, x1, y1, stops) => { const c = p.drawingContext, gr = c.createLinearGradient(x0, y0, x1, y1);
+    stops.forEach((q, i) => gr.addColorStop(i / (stops.length - 1), rgb(q))); p.fill(0); c.fillStyle = gr; };
+  const SUITG = [[104, 190, 118], SUIT, [28, 100, 44]], RIGG = [[120, 128, 136], RIG, [48, 54, 60]], SKING = [[252, 238, 208], SKIN, [214, 190, 142]];
   function situation(P, fh) {
     const c = p.drawingContext; c.save();
-    const gr = c.createLinearGradient(0, 0, 0, SH); gr.addColorStop(0, 'rgb(165,216,255)'); gr.addColorStop(1, 'rgb(238,245,249)');
+    const gr = c.createLinearGradient(0, 0, 0, SH); gr.addColorStop(0, 'rgb(132,196,250)'); gr.addColorStop(0.6, 'rgb(196,228,252)'); gr.addColorStop(1, 'rgb(238,245,249)');
     c.fillStyle = gr; c.fillRect(0, 0, W, SH); c.restore();
-    p.noStroke();                                                          // clouds drift up as the jumper falls past them (0,5 px per metre)
-    for (let i = 0; i < 5; i++) {
-      const span = SH + 120, cy = ((i * 97 + 40 - y * 0.5) % span + span) % span - 60, cx = (i * 151 + 30) % (W - 40) + 20;
-      p.fill(255, 255, 255, 215); p.ellipse(cx, cy, 70 * U, 26 * U); p.ellipse(cx + 22 * U, cy - 8 * U, 44 * U, 24 * U); p.ellipse(cx - 20 * U, cy - 5 * U, 36 * U, 20 * U);
+    p.noStroke();
+    const span = SH + 120;
+    for (let i = 0; i < 4; i++) {                                          // far, small clouds pass slowly (0,2 px per metre): depth
+      const cy = ((i * 131 + 90 - y * 0.2) % span + span) % span - 60, cx = (i * 113 + 95) % (W - 40) + 20;
+      p.fill(255, 255, 255, 120); p.ellipse(cx, cy, 34 * U, 11 * U); p.ellipse(cx + 9 * U, cy - 4 * U, 20 * U, 11 * U);
+    }
+    for (let i = 0; i < 5; i++) {                                          // clouds drift up as the jumper falls past them (0,5 px per metre)
+      const cy = ((i * 97 + 40 - y * 0.5) % span + span) % span - 60, cx = (i * 151 + 30) % (W - 40) + 20;
+      p.fill(196, 214, 232, 150); p.ellipse(cx + 1 * U, cy + 4 * U, 66 * U, 20 * U);                       // the shaded underside
+      p.fill(255, 255, 255, 228); p.ellipse(cx, cy, 70 * U, 26 * U); p.ellipse(cx + 22 * U, cy - 8 * U, 44 * U, 24 * U); p.ellipse(cx - 20 * U, cy - 5 * U, 36 * U, 20 * U);
+      p.fill(255, 255, 255, 255); p.ellipse(cx + 16 * U, cy - 11 * U, 26 * U, 12 * U);
     }
     const jx = narrow ? 210 : 170, jy = narrow ? 170 : 112;
     jumper(P, jx, jy);
@@ -121,39 +134,45 @@ new p5((p) => {
   }
   function jumper(P, x, yy) {                                              // a skydiver in a green suit, the rig on the back
     const s = narrow ? 1.35 : 1.2;
-    p.push(); p.translate(x, yy); p.scale(s);
+    p.push(); p.translate(x, yy); p.scale(s); p.strokeJoin(p.ROUND);
     if (open > 0) {                                                        // the canopy: grows from a bag to a full wing
       const w = 24 + 116 * open, hgt = 8 + 16 * open, ch = -40 - 12 * open;   // width, rise above the chord, the chord's height
       p.stroke(...MUTEDC); p.strokeWeight(1);
       for (const fx of [-0.5, -0.2, 0.2, 0.5]) p.line(fx * 14, -16, fx * w * 0.9, ch);
-      p.stroke(...INKC); p.strokeWeight(1.5); p.fill(...CANOPY); p.arc(0, ch, w, hgt * 2, p.PI, p.TWO_PI, p.CHORD);
+      p.stroke(...INKC); p.strokeWeight(1.5); gfill(0, ch - hgt, 0, ch, [[250, 226, 170], CANOPY, [206, 166, 96]]); p.arc(0, ch, w, hgt * 2, p.PI, p.TWO_PI, p.CHORD);
       p.stroke(...CANOPY2); for (let i = 1; i < 6; i++) { const xx = -w / 2 + i * w / 6; p.line(xx, ch, xx, ch - hgt * Math.sin(Math.PI * i / 6) * 0.95); }
+      p.noFill(); p.stroke(255, 255, 255, 150); p.strokeWeight(1.2); p.arc(0, ch, w * 0.86, hgt * 1.66, p.PI * 1.2, p.PI * 1.62);   // light on the canopy's shoulder
     }
     p.stroke(...INKC); p.strokeWeight(1.5);
     if (open > 0) {                                                        // hanging upright under the canopy
-      p.fill(...SUIT); p.rect(-8, -18, 16, 28, 5); p.rect(-7, 8, 6, 20, 3); p.rect(1, 8, 6, 20, 3);
-      p.fill(...RIG); p.rect(-6, -16, 12, 12, 2); p.fill(...SKIN); p.circle(0, -25, 13);
+      gfill(-8, 0, 8, 0, SUITG); p.rect(-8, -18, 16, 28, 5); p.rect(-7, 8, 6, 20, 3); p.rect(1, 8, 6, 20, 3);
+      gfill(-6, 0, 6, 0, RIGG); p.rect(-6, -16, 12, 12, 2); gfill(-6, -31, 6, -19, SKING); p.circle(0, -25, 13);
       p.fill(...INKC); p.arc(0, -26, 13, 12, p.PI, p.TWO_PI);
+      p.noFill(); p.stroke(255, 255, 255, 170); p.strokeWeight(1); p.arc(0, -26, 9, 8, p.PI * 1.15, p.PI * 1.5);
     } else if (P.asento === 'paa') {                                       // head down, arms along the body
-      p.fill(...SUIT); p.rect(-8, -24, 16, 34, 5); p.rect(-7, -44, 6, 22, 3); p.rect(1, -44, 6, 22, 3);
-      p.fill(...RIG); p.rect(6, -20, 6, 16, 2); p.fill(...SKIN); p.circle(0, 17, 13); p.fill(...INKC); p.arc(0, 18, 13, 12, 0, p.PI);
+      gfill(-8, 0, 8, 0, SUITG); p.rect(-8, -24, 16, 34, 5); p.rect(-7, -44, 6, 22, 3); p.rect(1, -44, 6, 22, 3);
+      gfill(6, 0, 12, 0, RIGG); p.rect(6, -20, 6, 16, 2); gfill(-6, 11, 6, 23, SKING); p.circle(0, 17, 13); p.fill(...INKC); p.arc(0, 18, 13, 12, 0, p.PI);
+      p.noFill(); p.stroke(255, 255, 255, 170); p.strokeWeight(1); p.arc(0, 18, 9, 8, p.PI * 0.55, p.PI * 0.9);
     } else {                                                               // belly down, arms and legs spread and bent up
-      p.fill(...SUIT);
-      p.push(); p.translate(-16, -3); p.rotate(-0.6); p.rect(-4, -18, 7, 18, 3); p.pop();
-      p.push(); p.translate(18, -3); p.rotate(0.5); p.rect(-3, -18, 7, 18, 3); p.pop();
-      p.rect(-20, -6, 40, 14, 6);
-      p.push(); p.translate(-20, 0); p.rotate(0.9); p.rect(-24, -3, 22, 7, 3); p.pop();
-      p.fill(...RIG); p.rect(-10, -11, 20, 7, 2);
-      p.fill(...SKIN); p.circle(26, 1, 13); p.fill(...INKC); p.arc(27, 1, 13, 13, -p.HALF_PI, p.HALF_PI);
+      p.push(); p.translate(-16, -3); p.rotate(-0.6); gfill(-4, 0, 3, 0, SUITG); p.rect(-4, -18, 7, 18, 3); p.pop();
+      p.push(); p.translate(18, -3); p.rotate(0.5); gfill(-3, 0, 4, 0, SUITG); p.rect(-3, -18, 7, 18, 3); p.pop();
+      gfill(0, -6, 0, 8, SUITG); p.rect(-20, -6, 40, 14, 6);
+      p.push(); p.translate(-20, 0); p.rotate(0.9); gfill(0, -3, 0, 4, SUITG); p.rect(-24, -3, 22, 7, 3); p.pop();
+      gfill(0, -11, 0, -4, RIGG); p.rect(-10, -11, 20, 7, 2);
+      gfill(20, -5, 32, 7, SKING); p.circle(26, 1, 13); p.fill(...INKC); p.arc(27, 1, 13, 13, -p.HALF_PI, p.HALF_PI);
+      p.noFill(); p.stroke(255, 255, 255, 170); p.strokeWeight(1); p.arc(27, 1, 9, 9, -p.PI * 0.42, -p.PI * 0.08);
     }
     p.pop();
   }
-  function vArrow(x, y0, val, scale, col, name, fh, eps) {                // a thin vertical arrow with an open head: positive = down
+  function vArrow(x, y0, val, scale, col, name, fh, eps) {                // a thin vertical arrow with an open head: positive = down (on a white edge over the sky)
     if (Math.abs(val) < eps) return;
     const dir = Math.sign(val), room = dir > 0 ? SH - 10 - y0 : y0 - fh * 2.2;
     const L = Math.max(14, Math.min(Math.abs(val) * scale, room)), y2 = y0 + dir * L;
-    p.stroke(...col); p.strokeWeight(2.5 * U); p.line(x, y0, x, y2);
-    p.line(x, y2, x - 5 * U, y2 - dir * 8 * U); p.line(x, y2, x + 5 * U, y2 - dir * 8 * U);
+    p.noFill(); p.strokeJoin(p.ROUND);
+    for (const [cc, w] of [[[255, 255, 255, 225], 5.2 * U], [col, 2.5 * U]]) {
+      p.stroke(...cc); p.strokeWeight(w); p.line(x, y0, x, y2);
+      p.beginShape(); p.vertex(x - 5 * U, y2 - dir * 8 * U); p.vertex(x, y2); p.vertex(x + 5 * U, y2 - dir * 8 * U); p.endShape();
+    }
     lab(name, x + 8 * U, y0 + dir * L * 0.5 + fh * 0.36, 'l', fh, col);
   }
 
@@ -193,10 +212,11 @@ new p5((p) => {
     p.stroke(227, 220, 203); p.strokeWeight(1);
     for (let i = 1; i <= 8; i++) p.line(X(i * 5), Y(0), X(i * 5), Y(100));
     for (let j = 1; j <= 5; j++) p.line(X(0), Y(j * 20), X(TEND), Y(j * 20));
-    p.stroke(...INKC); p.strokeWeight(2 * U);
+    p.stroke(...INKC); p.strokeWeight(2 * U); p.strokeCap(p.SQUARE);
     p.line(X(0), Y(0), X(TEND) + 12, Y(0)); p.line(X(0), Y(0), X(0), Y(100) - 12);
-    p.noStroke(); p.fill(...INKC);
-    p.triangle(X(TEND) + 18, Y(0), X(TEND) + 9, Y(0) - 4, X(TEND) + 9, Y(0) + 4); p.triangle(X(0), Y(100) - 18, X(0) - 4, Y(100) - 9, X(0) + 4, Y(100) - 9);
+    p.strokeCap(p.ROUND); p.noStroke(); p.fill(...INKC);                  // sharp axis heads, the tips where they were
+    p.quad(X(TEND) + 18, Y(0), X(TEND) + 8, Y(0) - 4.2, X(TEND) + 10.2, Y(0), X(TEND) + 8, Y(0) + 4.2);
+    p.quad(X(0), Y(100) - 18, X(0) - 4.2, Y(100) - 8, X(0), Y(100) - 10.2, X(0) + 4.2, Y(100) - 8);
     const vt = kk > 1.5 ? [50, 100] : [20, 40, 60, 80, 100];
     for (const j of vt) lab(`$${j}$`, X(0) - 6, Y(j) + fh * 0.36, 'r', fh, MUTEDC);
     const tt = kk > 1.5 && !narrow ? [20, 40] : [10, 20, 30, 40];
@@ -204,11 +224,17 @@ new p5((p) => {
     lab('$0$', X(0) - 6, Y(0) + fh * 1.25, 'r', fh, MUTEDC);
     lab('$v\\ (\\text{m/s})$', X(0) + 8, Y(100) - 12 - fh * 0.2, 'l', fh, INKC);
     lab('$t\\ (\\text{s})$', W - 6, Y(0) - fh * 0.6, 'r', fh, INKC);
-    p.noFill(); p.stroke(...BLUE); p.strokeWeight(2.5 * U); p.beginShape();
-    for (const [a1, b1] of samples) if (a1 <= t + 1e-9) p.vertex(X(a1), Y(b1));
-    if (t > samples[samples.length - 1][0]) p.vertex(X(t), Y(v));
-    p.endShape();
-    p.noStroke(); p.fill(...BLUE); p.circle(X(t), Y(v), 8 * U); p.fill(255); p.circle(X(t), Y(v), 3 * U);
+    p.noFill(); p.strokeJoin(p.ROUND);
+    for (const [cc, w] of [[[...BLUE, 34], 8 * U], [BLUE, 2.8 * U]]) {    // a soft glow under the line
+      p.stroke(...cc); p.strokeWeight(w); p.beginShape();
+      for (const [a1, b1] of samples) if (a1 <= t + 1e-9) p.vertex(X(a1), Y(b1));
+      if (t > samples[samples.length - 1][0]) p.vertex(X(t), Y(v));
+      p.endShape();
+    }
+    // the present moment: a halo and a ring (a ring spreads from it while the clock runs)
+    p.noStroke(); p.fill(...BLUE, 46); p.circle(X(t), Y(v), 20 * U);
+    if (running) { const q = (p.millis() % 900) / 900; p.noFill(); p.stroke(...BLUE, 150 * (1 - q)); p.strokeWeight(2 * U); p.circle(X(t), Y(v), (11 + 18 * q) * U); }
+    p.fill(255); p.stroke(...BLUE); p.strokeWeight(2.6 * U); p.circle(X(t), Y(v), 9 * U);
   }
 
   // every canvas text: its ink box pushed to simState.labels (canvas coordinates)

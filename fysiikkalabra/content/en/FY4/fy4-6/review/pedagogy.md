@@ -1,21 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 839b43e2ac79ee6f
+CONTENT-HASH: f48adac10687c616
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- lesson.md figures `kalteva-ydin` and `kalteva` (captures #5, #7) — the same diagram twice, with identical descriptions, one in Key idea and one in the Formula section. Keep one, or make the second add something new (the numbers for the worked example, or the dashed components with angle construction).
-- lesson.md "Determining the coefficient of friction" — `\mu = F : mg` uses a colon for division; write a fraction. The sliding-friction measurement (the slot's second experimental goal) is only in the optional `aineisto`; keep it non-optional or give the table a place in the core path.
-- inquiry.json exp-1 numeric (answer 0.4986) — the answer is the tangent of the midpoint of two neighbouring angles; a student who reads the last angle that holds (26°) or the first that slides (27°) gets 0.488 or 0.510, just outside a 2 % tolerance. Say in the question that the midpoint is wanted, or widen the tolerance to about 3 %.
-- lesson.md snow-sledding photo — placed after the formula paragraph with no link to the text; use it to ask a question (what holds the sled on a gentle slope?) or drop it.
-- Exit ticket question 3 (mass and weight on the Moon) tests the weight paragraph, not the chapter's core (friction on a slope); swap it for a static-versus-sliding item.
+- At 10 degrees the friction arrow in the free-body diagram is short and nearly horizontal, so "up the slope" is hard to see at 360 px. The numeric readout under the diagram gives the same data, so this is not blocking.
+- The task text does not say that the diagram is drawn to scale, apart from the sim caption. This is fine and need not change.
 
 ## Checked
-- Path from fy4-5 (diagram, components) to friction and the slope; the hook (box stays, then slides) is answered by pred-1, exp-1 and the reflect (tan α0 = μ0, empty versus full box).
-- pred-1 ("friction decreases because N decreases") is a real misconception and the experiment (friction graph in the sim) can refute it; pred-2 needs the mass-locked exp-2.
-- exp-1 locks surface and mass, varies the angle with min 3; the numeric task needs the table.
-- Force-diagram plan: error (virhe), select (valitse; four distractors each with one error and feedback that names it; option figures show arrows without a verdict), equations (siirto, check-2), draw (check-3, `draw: true`). The truck-bed friction covers example J.
-- Worked example staged, diagram before equations; siirto (suitcase on a walkway) is a fresh situation.
-- Sim at 390 px readable; figures legible (#4 graph labels on lines).
-- Workload at the upper end for an hour (weight, two frictions, slope, direction, coefficient), kept in check by optional items. Exercises and 1280 px captures not opened.
+- I read the whole packet. That covers the lesson text, the course goals, the slot, the whole of inquiry.json and exit-ticket.json, and the sim-spec. In inquiry.json that means the hook, the recall item, both predictions, the sim description, experiments 1 and 2, the conclusion, the spring-balance interpret task, the reflect item, the example, find-the-error, choose-the-diagram, the transfer task, check-1 to check-3 and the exit item.
+- I viewed the 390 px simulation capture and the before/after picture at 360, 390 and 1280 px. The change is only to the drawing. The ground and the post have more depth, the box is more recognisable, and there is a marked pivot and angle arc. The diagram arrows, labels, dashed components and the friction graph are unchanged and still legible. The wide layout still puts the snapshot, graph and diagram side by side at 1280 px.
+- Pedagogy is unchanged from the earlier text. Predictions can be refuted by experiments that lock the surface and the mass. Experiment 1 gets mu0 = tan(alpha0) from the table. Experiment 2 shows the same acceleration for all masses. No answer is disclosed before the student acts. Distractor feedback repairs the misconception it reveals. The draw task has criteria that can be observed. Workload fits an hour.
+- Not opened: the other captures, because the drawing change does not touch them.

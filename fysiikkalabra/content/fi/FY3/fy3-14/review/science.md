@@ -1,19 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 2342bb2baf92f0e1
+CONTENT-HASH: 55b979e0492a8589
 
 ## Blocking
 
 ## Polish
-- lessons/FY3/fy3-14/sim.js:942 — the floating cubes sit 60 % above the waterline (`wTop - side * 0.6`); real ice floats about 90 % submerged. This is pre-existing and not touched by this diff (C: an icon, not a model), but the new waterline tint draws attention to it — lower the cubes to about `wTop - side * 0.1` next time the drawing changes.
-- inquiry.json `simulaatio.howto` — "Lopputila kertoo neljästä tapauksesta yhden" says the readout names the case, but the readout shows only T, the ice left and the three heats (sim-spec.md also asks for a one-line case explanation). Either add the line or reword howto to say that the student reads the case from those values. This is not new in this round.
+- inquiry.json simulaatio.howto — the text says "Lopputila kertoo neljästä tapauksesta yhden: …", and sim-spec.md asks for a one-line case explanation under the canvas, but the readout in sim.js (lines ~892–894) shows only T, ice left and the three heats. The physics is right, because the case can be inferred from T and the ice mass, but the box and the spec promise a line that is not there — either add the case line to the readout (through lang `sims.<name>`) or reword the howto as "Lopputilan lämpötilasta ja jään massasta näet, mikä neljästä tapauksesta toteutuu".
+- sim.js cube size — `side = min(40, 36·sqrt(iceNow/0.5))` caps at 40 px, so in case 3 with more than about 0.62 kg of ice the cube area is no longer proportional to the mass. Nothing claims it is to scale, so this is cosmetic only.
+- inquiry.json siirto hint 3 — "J/kg" is plain text after a number. Write it in LaTeX.
 
 ## Checked
-- Diff against origin/main: only drawing helpers changed (backdrop, shadow, foam vessel, liner, cube gradient and waterline tint, arrow, gloss, chart card). `solve`, `stateAt`, `Qend`, `simState`, constants, τ, T_END, SCALES and every `lab()` text are unchanged.
-- I recomputed with my own formulas, in one script: lesson.md figures (25,1 / 2,1 / 33,4 / 35,5 kJ; 75,3 g melted, 24,7 g ice left; Tv limit 26,57 °C; T(80 °C) = 40,07 °C, plotted at y = 69,6), worked example (Q_v = 25 140 J, Q_j = 17 540 J, T = 6,05 °C, energy balance 18,8 kJ, about 19 °C without fusion, 2/3), misconception box (15 °C, 24,7 g).
-- inquiry.json: ennuste-1 (24,7 g, 0 °C), ennuste-2 (5,9 g / 18,5 g, a difference of 12,6 g, 31,4 kJ, 81,5 g melted), koe-1 answer 26,6 and model answer (62,4 g, 10,1 °C), koe-2 answer 12,6 g, virhe (−25,6 °C, 2933 J/K, 0,225 kg), siirto 39,9 g with mistakes 43,9 and 438 (437,5), tarkistus-2 40 °C with mistakes 56 and 35, exit ticket 66,8 kJ, 4,19 kJ and 12,5 g. All correct.
-- Boundary cases follow the guardrails: ≥ for all ice melting with T = 0 °C at equality; case 3 (part of the water freezes) and case 4 (everything freezes, T < 0 °C) are both kept.
-- Sim physics: Qend is right for all four cases. At the end of case 1 the mixed thermometer reading (mW·TW + mI·Tmelt)/M equals Tf exactly. Case 4 ends with the ice at Tf. Each side's state follows its sequence, so liquid water is never shown below 0 °C.
-- Captures extra-2, -6 and -7: the "sulaa" capture (8,4 °C, 56 g) matches q = 14,6 kJ. The heat arrows point from the water into the ice. A frozen block is drawn as ice when no water is left. The pale dashed bar parts mark the heat the water does not give off.
-- Experiments isolate their varied parameter (koe-1: TW0; koe-2: TI0), and simState gives Tf and iceLeftG.
-- Model box: insulated vessel, constants, illustrative τ = 1,8 s. Its limits are stated.
-- Content hash was the same at the start and the end.
+- Recomputed in one script, with my own model, every number in lesson.md, the figures, inquiry.json and exit-ticket.json: 79,7 K/kg; 24,7 g/0,375 kg; 25,1/2,1/35,5 kJ; threshold 26,57 °C; 40,07 °C at 80 °C; example 6,05 °C (19,3 °C without fusion, energy check 18,8 kJ on both sides); 15 °C misconception; ennuste-2 5,9/18,5/12,6 g, 31,4 kJ, 81,5 g; koe-1 62,4 g and 10,1 °C; virhe −25,6 °C and 0,225 kg; siirto 39,9 g with mistakes 43,9 and 438; tarkistus-2 40,06 °C with mistakes 56 and 35; exit ticket 66,8 kJ and 12,5 g. All agree.
+- The graph's pixels are to scale: threshold at x = 252,8, the line's end at y = 69,6, the black dot at 20 °C. The energy-bar and before-after captures match their numbers.
+- Boundary cases follow the guardrails: Q_v ≥ Q_j means all the ice melts, and at equality T = 0 °C exactly. Q_j,läm ≤ Q_v < Q_j means ice remains at 0 °C. Partial freezing and complete freezing (T < 0 °C) are both kept, and the theory, summary, pysähdy items, feedback and sim boxes are consistent.
+- sim.js solve(): all four cases are correct, including the case-4 balance (verified numerically) and the Q_end of each case. stateAt() reproduces Tf on both sides, and the mixed thermometer conserves energy.
+- The model box states the assumptions (insulated vessel, the constants, illustrative time constant 1,8 s, model values rather than measurements). The bar scales of 50/100/250 kJ cover the slider range (at most 209 kJ).
+- koe-1 and koe-2 isolate their varied parameter. Their locked keys and the measured keys Tf and iceLeftG are in simState, and the slider step of 0,5 °C brackets 26,5–27,0 °C.
+- Exactly one correct option in each choice item, and every distractor's feedback is right. The check-c2 freezing mechanism and the "tässä tilanteessa" caveat about supercooling are fair.
+- Mechanism wording follows the guardrails (vuorovaikutusenergia during melting, energy released on freezing), and the summary states normaalipaine.
+- Solutions are symbolic first, with significant figures justified by the limiting datum (0,050 kg in the example, the three-figure data in siirto).
+- Scope: Q = cmΔT, Q = sm and energy conservation, all inside FY3's central contents.
