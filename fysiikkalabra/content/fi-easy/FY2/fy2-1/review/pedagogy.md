@@ -1,24 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: fe1331a18e7deccd
+CONTENT-HASH: 39a5eaecbe2e04d5
 
 ## Blocking
 (none)
 
 ## Polish
-- inquiry.json exp-1 intro — "Sarake $E$ on kolmen energian summa. Katso, mitä se kertoo." tells the student which column to look at before the table question asks what it shows; drop the second sentence so the observation is the student's own.
-- inquiry.json pred-1/pred-2 feedback — the option feedback names "taulukossa" and "kuvaajassa" results; fine after reveal, but a student who reopens the box (closed Ennusta) meets "Mallin arvot tukevat tätä" with the same wording for all predictions. Vary it with one concrete number from the run (e.g. "$E_\text{k} = 977\,\text{J}$ pohjalla").
-- lesson.md:221 — "uskottava määrä sileässä half-pipessä": the example has friction, so "sileässä" confuses. Fix: "Se on uskottava määrä half-pipessä, jossa kitka on pientä."
-- inquiry.json siirto solution — "Ihmisen lihakset ovat tunnetusti tehottomia: pyöräilijä hikoilee." is an unsupported aside; replace with "Lihakset muuttavat suurimman osan kemiallisesta energiasta lämpöenergiaksi, siksi pyöräilijä lämpenee."
-- lesson.md:164 — the "muuttuu lämmöksi" shorthand is allowed in FY2, but the sentence after it ("sitä ei voi hävittää") is better with "lämpöenergiaksi" to keep the glossary term consistent.
+- inquiry.json (siirto, solution "Järkevyys") — "Ihmisen lihakset ovat tunnetusti tehottomia: pyöräilijä hikoilee" is a loose claim for a student who has not met efficiency — fix: "Lihasten energiasta suurin osa muuttuu lämpöenergiaksi, siksi pyöräilijä lämpiää ja hikoilee."
+- inquiry.json (exp-1 intro) — "Katso, mitä se kertoo" about column E nudges the conclusion before the student looks — fix: "Vertaa saraketta E riveittäin."
+- inquiry.json (check-kitka) — only three options, and the wrong ones are the same two misconceptions as in exp-2 — fix: add a distractor such as "Lämpöenergia, koska se kasvaa".
+- lesson.md (Esimerkki, Tulos) — the rounding remark ("pyöristetään kymmeniin jouleihin") is heavy for a result that needs no rounding at this level — fix: shorten to one sentence.
+- inquiry.json (kertaus) — optional retrieval is well placed; consider linking it to the "0,080 kg" ball only if the ball mass is used later (it is not).
 
 ## Checked
-- Path: opening question (where did the ball's energy go) is committed to before any answer; reflect and check-3 return to it; slot goals (energy forms incl. mechanical, radiant, chemical, nuclear; conservation) are covered, nothing beyond FY2 scope (no formulas for E_p, E_k).
-- Prerequisite (kilo prefix) retrieval is optional and tied to the phenomenon.
-- Two predictions, each refutable by its own 3-row experiment with locked friction and h0; the table (E column) can contradict wrong options; wrong-option feedback repairs the misconception (energy "consumed", vanishes, stored in the pipe).
-- Pred-1 option figures (390 px capture) are legible, show the bars to scale and do not mark the right one; descriptions carry the data.
-- Sim is a computed model with independent E_p, E_k, E_lämpö, stated as model values; text behind named boxes (Käyttöohje, Mallin oletukset, Laskennan selitys); controls and readout fit at 390 px.
-- Worked example has seven stages, one step each, symbolic before numeric, unit conversion and reasonableness check explicit; it does not repeat an exercise.
-- Transfer task, error-spotting item and checks use misconception-based distractors with specific feedback; explain criteria are observable and match the questions.
-- Workload is about one lesson (core path plus optional retrieval and error item).
-- Finnish reads at S2 level; terms match the glossary; numbers with units in LaTeX.
-- Exercises not judged (separate review).
+- Read the whole packet: course goals, slot, glossary, lesson.md, inquiry.json, exit ticket, sim-spec.
+- Learning path: hook ("Minne pallon energia meni?") is answered by exp-2, the data task, reflect and check-3. Scope stays at energy forms and conservation; no E_k or E_p formulas, no FY3 content.
+- Predictions: both can be refuted by the sim tables (frictionless: Ep+Ek stays 981 J; friction: Ep+Ek falls, E_lämpö rises). Each wrong option names a real misconception ("energia kuluu", "ei energiaa levossa") and its feedback repairs it.
+- Variable control: only t varies, kitka and h0 locked, min 3 rows; the sim computes its three energies independently, so the sum is a result (calc box says so). Model values and measurements are kept apart.
+- Worked example: seven stages, one step each, unit conversion kJ to J shown; solutions in the packet follow the seven-part form.
+- Captures opened: Ennusta at 390 px (option figures legible, do not pre-answer beyond the option's own claim) and exp-2 at 390 px (Alkutila/Vakiona/Muutetaan compact, readout clear, nothing clipped).
+- Finnish: terms match glossary (lämpöenergia, eristetty systeemi); number+unit in LaTeX; reading level fits fi-easy.
+- Exit ticket tests the core idea (energy balance with a lost share; "kuluttaa" misconception).
+- Hash at start and end equal.
