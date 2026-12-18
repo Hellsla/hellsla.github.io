@@ -63,29 +63,32 @@ new p5((p) => {
     k = Math.max(1, 600 / (document.getElementById('sim-root').clientWidth || 600));   // keep canvas text legible when scaled
     const ts = (n) => Math.round(n * k);
     const boxes = {};                                          // ink box [left, right, top, bottom] of every canvas text
-    p.background(250);
+    backdrop();
 
     // pool: air above, liquid below (darker for denser liquid), depth scale on the left
     const PXM = (TANK.bottom - TANK.top) / H_MAX, gy = TANK.top + h * PXM, gx = TANK.x + TANK.w / 2;
-    p.noStroke(); p.fill(60 - (rho - 700) / 20, 140 - (rho - 700) / 12, 210, 150); p.rect(TANK.x, TANK.top, TANK.w, TANK.bottom - TANK.top);
+    water(rho);
     p.fill(255, 255, 255, 90); p.rect(gx - 18, TANK.top, 36, gy - TANK.top);           // liquid column above the gauge
     p.stroke(255); p.strokeWeight(1.5); p.drawingContext.setLineDash([5, 4]); p.noFill(); p.rect(gx - 18, TANK.top, 36, gy - TANK.top); p.drawingContext.setLineDash([]);
-    p.stroke(60); p.strokeWeight(3); p.line(TANK.x, TANK.top - 30, TANK.x, TANK.bottom); p.line(TANK.x, TANK.bottom, TANK.x + TANK.w, TANK.bottom); p.line(TANK.x + TANK.w, TANK.bottom, TANK.x + TANK.w, TANK.top - 30);
-    p.stroke(30, 80, 160); p.strokeWeight(2); p.line(TANK.x, TANK.top, TANK.x + TANK.w, TANK.top);   // surface
+    tank();
     say(boxes, 'air', __('ilma_p_101'), ts(12), 60, 12, TANK.top - 40);
     for (let d = 0; d <= H_MAX; d += 5) { const y = TANK.top + d * PXM; p.stroke(60); p.strokeWeight(1.5); p.line(TANK.x - 6, y, TANK.x, y); say(boxes, `depth${d}`, `$${d}\\,\\text{m}$`, ts(11), 60, TANK.x - 9, y + ts(4), 'r'); }
 
     // gauge on a cable; arrows from four sides, length grows with the total pressure (pressure acts in every direction)
+    p.stroke(255, 255, 255, 110); p.strokeWeight(3.5); p.line(gx, TANK.top, gx, gy - 10);
     p.stroke(80); p.strokeWeight(1.5); p.line(gx, TANK.top - 30, gx, gy - 10);
     const L = 8 + 20 * pTotal / 360;
     p.stroke(200, 40, 40); p.strokeWeight(2.5); p.fill(200, 40, 40);
     for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) {
       const ex = gx + dx * 12, ey = gy + dy * 12, sx = ex + dx * L, sy = ey + dy * L;
       if (sy > TANK.bottom) continue;                          // no arrow through the floor when the gauge rests on it
+      p.stroke(255, 255, 255, 235); p.strokeWeight(5.5); p.fill(255); p.strokeJoin(p.ROUND);          // white edge under the arrow
+      p.line(sx, sy, ex + dx * 5, ey + dy * 5); p.triangle(ex, ey, ex + dx * 6 - dy * 4, ey + dy * 6 - dx * 4, ex + dx * 6 + dy * 4, ey + dy * 6 + dx * 4);
+      p.stroke(200, 40, 40); p.strokeWeight(2.5); p.fill(200, 40, 40);
       p.line(sx, sy, ex + dx * 5, ey + dy * 5);
       p.triangle(ex, ey, ex + dx * 6 - dy * 4, ey + dy * 6 - dx * 4, ex + dx * 6 + dy * 4, ey + dy * 6 + dx * 4);
     }
-    p.stroke(40); p.strokeWeight(2); p.fill(240); p.circle(gx, gy, 20);
+    gauge(gx, gy);
     // depth bracket on the right of the pool; its "h" only when the bracket is long enough to carry it
     const bx = TANK.x + TANK.w + 12;
     p.stroke(60); p.strokeWeight(1.5); p.line(bx, TANK.top, bx, gy); p.line(bx - 4, TANK.top, bx + 4, TANK.top); p.line(bx - 4, gy, bx + 4, gy);
@@ -96,13 +99,16 @@ new p5((p) => {
     const px = X(h), py = Y(base + pOver), y0 = Y(P0);
     const line = [X(0), Y(base), X(H_MAX), Y(base + slope * H_MAX)];
     const rise = (Y(base) - Y(base + slope)) / (X(1) - X(0));  // canvas units the line rises per unit to the right
-    p.stroke(225); p.strokeWeight(1);
+    p.stroke(228); p.strokeWeight(1);
     for (let v = step; v <= pMax; v += step) p.line(CH.x0, Y(v), CH.x1, Y(v));
     p.stroke(60); p.strokeWeight(2); p.line(CH.x0, CH.y0, CH.x1, CH.y0); p.line(CH.x0, CH.y0, CH.x0, CH.y1 - 5);
     if (!overOnly) { p.stroke(110); p.strokeWeight(1.5); p.drawingContext.setLineDash([6, 5]); p.line(CH.x0, y0, CH.x1, y0); p.drawingContext.setLineDash([]); }
+    p.stroke(30, 80, 160, 46); p.strokeWeight(9); p.line(...line);                       // a soft glow under the line, then the line
     p.stroke(30, 80, 160); p.strokeWeight(3); p.line(...line);
     p.stroke(200, 40, 40); p.strokeWeight(1.5); p.drawingContext.setLineDash([4, 4]); p.line(px, py, px, CH.y0); p.line(CH.x0, py, px, py); p.drawingContext.setLineDash([]);
-    p.noStroke(); p.fill(200, 40, 40); p.circle(px, py, 12);
+    p.noStroke(); p.fill(200, 40, 40, 40); p.circle(px, py, 22);                          // the gauge's point: a halo, a white edge, a small highlight
+    p.stroke(255); p.strokeWeight(1.5); p.fill(200, 40, 40); p.circle(px, py, 12);
+    p.noStroke(); p.fill(255, 255, 255, 170); p.circle(px - 1.8, py - 1.8, 3.2);
 
     // axis text; the h-axis title sits under the tick labels, so the vertical guide (it ends at the axis) never reaches it
     for (let v = 0; v <= pMax; v += step) say(boxes, `p${v}`, `$${v}$`, ts(11), 60, CH.x0 - 8, Y(v) + ts(4), 'r');
@@ -149,6 +155,56 @@ new p5((p) => {
     const used = { p0: p0 ? p0.i : -1, reading: rd ? rd.i : -1 }, placed = !!rd;    // which candidate each label took (for tests)
     window.simDebug = { boxes, obstacles, line, area: AREA, used, readingPlaced: placed, k };
   };
+
+  // --- the picture (only drawing; no state is read or changed beyond the arguments) ---
+  // lab wall with a window's light on the left, the chart's white card on the right (it runs out of the picture at the
+  // top, right and bottom, where the axis titles reach the edge); the card's soft shadow is three pale outlines
+  function backdrop() {
+    const c = p.drawingContext;
+    grect(0, 0, 600, 400, [[226, 234, 244], [240, 245, 250], [249, 250, 252]], false, 0);
+    c.save(); const wl = c.createLinearGradient(0, 0, 260, 400); wl.addColorStop(0, 'rgba(255,255,255,0)'); wl.addColorStop(0.5, 'rgba(255,255,255,0.6)'); wl.addColorStop(1, 'rgba(255,255,255,0)');
+    c.fillStyle = wl; c.beginPath(); c.moveTo(150, 0); c.lineTo(262, 0); c.lineTo(110, 400); c.lineTo(0, 400); c.closePath(); c.fill(); c.restore();
+    p.noFill(); for (const [w, a] of [[7, 7], [4, 10], [1.5, 16]]) { p.stroke(31, 41, 51, a); p.strokeWeight(w); p.rect(267, -12, 360, 424, 10); }
+    p.noStroke(); p.fill(255); p.rect(267, -12, 360, 424, 10);
+  }
+  // the liquid: the same colour as before (darker for a denser liquid), now lighter towards the surface and darker
+  // towards the bottom, with faint shafts of light from the surface
+  function water(rho) {
+    const c = p.drawingContext, a = 150 / 255, base = [60 - (rho - 700) / 20, 140 - (rho - 700) / 12, 210].map((q) => q * a + 250 * (1 - a));
+    const tone = (f) => `rgb(${base.map((q) => Math.round(Math.max(0, Math.min(255, f > 1 ? q + (255 - q) * (f - 1) : q * f)))).join(',')})`;
+    c.save(); const gr = c.createLinearGradient(0, TANK.top, 0, TANK.bottom); gr.addColorStop(0, tone(1.3)); gr.addColorStop(0.45, tone(1)); gr.addColorStop(1, tone(0.74));
+    c.fillStyle = gr; c.fillRect(TANK.x, TANK.top, TANK.w, TANK.bottom - TANK.top);
+    c.beginPath(); c.rect(TANK.x, TANK.top, TANK.w, TANK.bottom - TANK.top); c.clip();
+    const sh = c.createLinearGradient(0, TANK.top, 0, TANK.top + 190); sh.addColorStop(0, 'rgba(255,255,255,0.2)'); sh.addColorStop(1, 'rgba(255,255,255,0)'); c.fillStyle = sh;
+    for (const [x, w] of [[TANK.x + 14, 16], [TANK.x + 104, 12], [TANK.x + 132, 22]]) { c.beginPath(); c.moveTo(x, TANK.top); c.lineTo(x + w, TANK.top); c.lineTo(x + w - 34, TANK.top + 190); c.lineTo(x - 44, TANK.top + 190); c.closePath(); c.fill(); }
+    c.restore();
+  }
+  // the pool's walls and floor (a floor slab under it, its shadow, a light edge inside the walls), then the surface
+  function tank() {
+    const x0 = TANK.x, x1 = TANK.x + TANK.w, yb = TANK.bottom, yt = TANK.top - 30;
+    p.noStroke(); p.fill(60, 80, 110, 28); p.rect(x0 - 3, yb + 8, TANK.w + 12, 6, 3);
+    grect(x0 - 5, yb, TANK.w + 10, 9, [[176, 184, 194], [128, 136, 148]], false, 2);
+    p.stroke(255, 255, 255, 120); p.strokeWeight(1.5); p.line(x0 + 3, yt + 2, x0 + 3, yb - 2); p.line(x1 - 3, yt + 2, x1 - 3, yb - 2);
+    p.stroke(60); p.strokeWeight(3); p.line(x0, yt, x0, yb); p.line(x0, yb, x1, yb); p.line(x1, yb, x1, yt);
+    p.stroke(255, 255, 255, 150); p.strokeWeight(2); p.line(x0 + 2, TANK.top + 2.5, x1 - 2, TANK.top + 2.5);
+    p.stroke(30, 80, 160); p.strokeWeight(2); p.line(x0, TANK.top, x1, TANK.top);   // surface
+  }
+  // the pressure gauge: a metal rim, a light dial with a highlight (same place and size as before)
+  function gauge(gx, gy) {
+    const c = p.drawingContext; c.save();
+    c.fillStyle = 'rgba(0,0,0,0.16)'; c.beginPath(); c.arc(gx + 1.5, gy + 2, 11, 0, 2 * Math.PI); c.fill();
+    const rim = c.createLinearGradient(gx - 10, gy - 10, gx + 10, gy + 10); rim.addColorStop(0, 'rgb(232,236,240)'); rim.addColorStop(0.5, 'rgb(150,158,168)'); rim.addColorStop(1, 'rgb(84,92,102)');
+    c.fillStyle = rim; c.strokeStyle = 'rgb(40,40,40)'; c.lineWidth = 2; c.beginPath(); c.arc(gx, gy, 10, 0, 2 * Math.PI); c.fill(); c.stroke();
+    const face = c.createRadialGradient(gx - 2.5, gy - 3, 1, gx, gy, 7); face.addColorStop(0, 'rgb(255,255,255)'); face.addColorStop(1, 'rgb(226,230,236)');
+    c.fillStyle = face; c.strokeStyle = 'rgba(40,40,40,0.55)'; c.lineWidth = 1; c.beginPath(); c.arc(gx, gy, 6.5, 0, 2 * Math.PI); c.fill(); c.stroke();
+    c.fillStyle = 'rgb(60,60,60)'; c.beginPath(); c.arc(gx, gy, 1.6, 0, 2 * Math.PI); c.fill(); c.restore();
+  }
+  // gradient fill (raw canvas, inside save/restore so p5's own fill state is untouched) with a thin outline
+  function grect(x, y, w, h, stops, horiz, r = 4) {
+    const c = p.drawingContext; c.save(); const gr = c.createLinearGradient(x, y, horiz ? x + w : x, horiz ? y : y + h);
+    stops.forEach((s, i) => gr.addColorStop(i / (stops.length - 1), `rgb(${s.map((q) => Math.min(255, Math.round(q))).join(',')})`));
+    c.fillStyle = gr; c.strokeStyle = r ? 'rgba(0,0,0,0.35)' : 'rgba(0,0,0,0)'; c.lineWidth = 1; c.beginPath(); c.roundRect(x, y, w, h, r); c.fill(); c.stroke(); c.restore();
+  }
 
   // text with a 3-px halo in the background colour (drawn under the fill) and its ink box recorded in boxes[name]
   // ink box of a $…$ label as KaTeX draws it: width from p.textWidth, height estimated from the font size
