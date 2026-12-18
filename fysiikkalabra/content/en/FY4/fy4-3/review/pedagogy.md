@@ -1,22 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 52473d1e74c05c0d
+CONTENT-HASH: ed13143d368b650b
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- inquiry.json check-3 and lesson.md figures (skaters, car, aircraft, systeemit) — the slot says "no complete force diagrams yet", yet the lesson draws full diagrams and asks the student to draw one alone. Acceptable as preparation, but check against the fy4-4/fy4-5 plan so the draw skill is not taught twice; at least keep the "Optional extension" truly optional.
-- lesson.md "Two ways to choose the system" — internal/external forces and the summed diagram are beyond the slot goal and add load to a lesson already carrying two laws; move to a closed box or a later chapter. Its paragraph and the Common misconception paragraph both exceed about 120 words; split into one idea each.
-- lesson.md tug-of-war photo sits in the first-law section, but its caption ("lean back, press feet against the ground") illustrates action and reaction; place it in "Action and reaction" or drop it.
-- Simulation at 390 px (capture #2): situation picture, v(t) graph and force diagram are very small; the box "Assumptions of the model and explanation" duplicates "Assumptions of the model" and "How the calculation works". Merge into the three named boxes.
-- inquiry.json pred-1 — the frictionless surface exists only in the model, so exp-1 confirms the program's rule; the numeric question (halve friction, double distance, extrapolate to 5 N) carries the real inference. Keep it non-optional.
+- Simulation force diagram (390 and 1280 px): the normal-force arrow N starts at the bottom edge and runs up through the box, beside the weight G. It is readable and follows the side-by-side rule, but at 390 px the N arrowhead and label sit close to the box corner, and the arrow looks like it crosses the body. A slightly shorter or more offset N would be cleaner.
+- The "Force diagram" and "Situation" captions are small serif text on the canvas (about 9 px at 1280). They are legible, but larger labels would help a phone reader.
+- After a run the readout shows t = 1.00 s for the wooden-floor run at v0 = 2.0 m/s. The graph shows the push (0.5 s) and the slide together, while the manual says t counts from the release. This is the same as before the redraw and the text did not change, so I record it only as a note for the next text revision.
 
 ## Checked
-- Path from fy4-1 (constant velocity as straight (t,x) line) to Newton 1 and 3; hook and its two questions answered by exp-1 and the cart-sensor graph.
-- pred-1 and pred-2 are refutable; each wrong option's feedback names the misconception (force "used up", heavier pushes harder, one-sided force); option figures differ only in arrow lengths.
-- exp-1 locks v0, varies surface, min 4; the numeric task needs the table.
-- Sensor graph (#8) legible, colour backed by labels; force diagrams in captures show one recognisable error each (fbd).
-- Horse-cart find-the-error, trailer task (needs third law as second step), conveyor and book-on-table checks target real misconceptions.
-- Worked example staged, seven stages, figure at the principle stage.
-- Draw task has observable criteria; exit ticket tests first law and mosquito/car.
-- Workload slightly over an hour because of the system section; 1280 px captures and exercises not opened.
+Read the whole packet: course goals and slot; lesson.md (Key idea, formula, worked example in 6 stages, misconception, summary); all of inquiry.json (hook, retrieval, both predictions with option feedback, sim text, exp-1 with its numeric question, hints and mistakes, conclusion, cart-collision interpret task, reflect, find-the-error, transfer task with solution, three checks, exit); the exit ticket; the sim-spec; and the force-diagram standard. I did not judge the exercise set (reviewed apart).
+Pictures: sim at 1280 px (lab layout and end-of-run), 390 px mid-run (wooden floor), and the English-beside-Finnish 390 px comparison.
+Judgement: only the drawing changed. The situation picture is now pictorial (room, windows, scale, hand and crate, blue v arrow during motion). The graph is clear and labelled with units. The force diagram uses a rectangle with red arrows from their points of application, and G and N are side by side. This matches the drawing rules, and nothing but force is drawn red. The texts, controls and tasks are unchanged and still match what the sim shows (the model note says velocity is blue and not in the force diagram, and the picture agrees). Experiment 1 can still refute prediction 1, because the frictionless run shows v constant. Readout and controls are not clipped at 390 px. The English labels fit.
+Hash at start and end: ed13143d368b650b.
