@@ -1,23 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: bcb24263354b3e3b
+CONTENT-HASH: 10526e62df0ad89a
 
 ## Blocking
 (none)
 
 ## Polish
-- lesson.md "Work and kinetic energy" / "The work–energy principle" — W means the total work in `E_k0 + W = E_k` and only the work of forces other than the weight in the next formula, with no symbol change. A student can miss the shift. Fix: write W_kok (or W_total) in the first and keep W for the second.
-- inquiry.json `simulaatio` text — says "On the left a snapshot, on the right the energies", but at 390 px the bars sit under the snapshot. Also the sim shows both a box "Assumptions of the model and explanation" and the three boxes How to use / Assumptions / How the calculation works, which repeats content. Fix: say "above/below" or drop the position, and remove the duplicate box.
-- lesson.md "Key idea" figure `laakso` — the velocity arrow at point 2 overlaps the car and its label in the 390 px capture; move the arrow so the car reads cleanly.
-- lesson.md work–energy principle — the zero level is "chosen freely", but the chain-lift "positive work" case (W>0) has no figure or task. Optional: one line on the energy bars for W>0.
-- inquiry.json `reflect` and `virhe` are optional. Fine for the core path; keep `pred-3` and `exp-3` optional so the lesson stays within an hour.
+- inquiry.json simulaatio `text` — "On the left is a snapshot ... on the right the energies" is false at 390 px, where the bars sit below the snapshot — "above/beside" wording: "The snapshot with measuring posts is shown with the energies of the car as bars on the same scale beside or below it."
+- Phone sim capture (fy4-8-sim-t50-390.png) — a blank band of about 60 px between the bars and the E_p/E_k/E_mech/W labels makes the labels float away from their bars — shorten the bar area on narrow screens.
+- The dashed E_mech0 line and the W bar rely on colour plus a letter label under the bar. The label is enough, but a short caption "orange = work of the resistive force" in the howto would help.
 
 ## Checked
-- Path: prior kinetic and potential energy retrieved (`kertaus`), the opening question answered only after the student commits, then in "Answer to the opening question" and `check-3`. Slot goals met, including the net-force work and conservative vs non-conservative forces.
-- Predictions 1 and 2 are arguable before the evidence (`justify`, revealed after at least 2 runs). Option feedback repairs each misconception and gives numbers only as model values.
-- Experiments can refute their predictions: motion is integrated from Newton's second law, so the equal speeds, the unchanged height and ΔE = −F·s come out of the run. exp-2 also has a numeric estimate (h2 at 200 N). Variable control is clean: one varied parameter, the others locked.
-- Workload is about one lesson: two core predictions and two experiments, with the third pair and the review items optional.
-- The worked example has seven stages and one step each. It does not repeat the transfer task or the exercises. Its reasonableness step compares with the frictionless 9.9 m/s.
-- Transfer (swing) has three progressive hints and mistakes whose values match real slips. check-1 uses misconception distractors (direction of throw). check-3 has observable criteria that match the model answer.
-- Exit ticket tests normal force and weight doing no work, and where the energy goes.
-- Figures `laakso`, `tyo` and `palkit` sit beside the paragraphs they explain, are legible at 390 px, and colour is backed by labels. The simulation's text sits behind the named boxes. The 390 px sim layout works.
-- English reads well, units are in LaTeX, and no ids are shown to the student. The exercises and the Finnish version were not judged here.
+- Read the whole packet: course goals, slot, lesson.md, hook, retrieval, three predictions, sim text, three experiments, conclusion, reflect, worked example (6 stages), error item, transfer task with hints and mistakes, three checks, exit ticket, sim-spec.
+- Learning path follows the prerequisite (fy4-7) through to the opening question, which is answered after the student has committed to predictions. Slot goals are covered and no more.
+- Predictions 1 and 2 can be refuted by exp-1 and exp-2 (14.0 m/s for any mass; ΔE_mech = -F·s, with 9.19 kJ in the model). Variables are locked correctly. Each wrong option's feedback repairs its own misconception.
+- Workload is one lesson: pred-3/exp-3, reflect, the error item and the third check are optional.
+- Before/after pictures (360, 390, 1280 px, docs/audits/2026-12-18-sim-grafiikka-fy4a/fy4-8-ennen-jalkeen.png): the drawing changes are only visual (gradient bars, scenery, car, support columns). The same data is shown, and the measuring posts, h1 line, h2 line and velocity arrow are still legible and uncluttered. Colour is never alone (letter labels under the bars).
+- Captured sim at 390 px (t50): readout, buttons and the boxes "Assumptions of the model", "How to use" and "How the calculation works" are intact and not clipped. No text, control or task was changed.
+- Exercises and the exit ticket were not judged. Their set is reviewed apart (the packet lists only the captures).
+- Finnish was not judged (English lesson). The hash was the same at the start and the end.
