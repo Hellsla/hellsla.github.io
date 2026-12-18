@@ -1,20 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 21b8f80214c3e906
+CONTENT-HASH: 1878c6c10ac43a38
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- The city-design task (three options, two simultaneous conditions for option 3) is not optional and is heavy for FY3 beside the experiments. Consider marking it optional. Its hints and mistake feedback are good.
-- The 390 px capture labels the base "cold water" and the 1280 px "ylhaalla" state "insulation". Both are right for their states.
+1. Pred-1 is a calculation more than an argument, and the experiment does not test it. The sim shows only ΔV, and the student applies W = pΔV. The ΔU + pΔV = Q bar is the only independent check, and exp-1's question never points to it. Add a line asking the student to compare ΔU + pΔV with Q on the row, so the bar confirms W = pΔV. The howto also names the orange area "pΔV" and the graph labels it, so the formula is visible before the student uses it.
+2. Generalisation. Exp-2 shows two return methods. The conclusion model answer ("so a machine that works repeatedly cannot turn all the heat into work") and the Common misconception ("the frictionless piston of the simulation shows the reason") overclaim. Say "in these two cycles", and that the general limit is the second law, stated in the theory.
+3. "Design the energy production of a city" is core, not optional. It has two connected conditions, a two-unknown system, and a numeric field that checks only option 3, although the prompt says "first calculate options 1 and 2". This is heavy for a one-hour lesson. Either mark it optional or add a short numeric or choice step for options 1 and 2 (2000 and 1250 MW). The hints scaffold it well, and the check-1 and check-c2 feedback and the mistake values are good.
+4. The sim's visible `text` is within the 30-word lead limit. Exp-2's Q and p₂ show as "(fixed)" with a greyed slider, which is clear.
+5. Refrigerator and heat pump are covered only by text, one figure and the check. This fits a thematic lesson, but no activity makes the student act on COP apart from the transfer task (optional) and the design task.
 
 ## Checked
-- Full lesson text, whole inquiry, exit ticket and sim-spec read; exercises, figure bodies and 360 px layout not judged.
-- Path against the slot: hook, optional retrieval (first law), predictions, experiments, conclusion, theory, reflection, staged worked example, find-the-mistake, transfer, three checks, exit ticket.
-- Prediction 1 is refuted by experiment 1 (W = pΔV on each row; Q varied, pressure and return locked, min 2). Wrong options (pressure alone, final volume, unit slip) get feedback that repairs each.
-- Prediction 2: four students, no speaker always right. Feedback cites the experiment's numbers against each misconception (same-pressure return, friction only, energy used up). Experiment 2 locks Q and p2, varies only the return, min 2. The area question has real distractors.
-- The conclusion's criteria are observable and match the prompt; the model answer says the numbers are model values.
-- Checks cover a concept (no volume change, no work), a heat-pump misconception set, a graph calculation and an explanation with four criteria and a model answer. The exit ticket matches the goals.
-- Simulation captures opened: all nine 390 px states (extra-1 to extra-9) and the 1280 px state extra-3. I did not open the other eight 1280 px captures, so the wide layout is judged from that one only.
-- In those captures the picture is clear: piston, gas particles, hot plate, cold water and insulation, the weights and the shelves. The weight visibly moves from the low shelf to the high one in way B. The orange work area and the blue hatched compression area are legible where they overlap. Bars use the same colours as the graph, and the labels p ΔV, W, Q, Q1 and W + Q2 carry the meaning, so colour is never alone. The canvas holds labels and values only. The 390 px layout shows the picture and graph together without clipping.
-- Hash at start and end: 21b8f80214c3e906.
+- Learning path: Pohdinta (hook, optional retrieval) → pred-1 and pred-2 → sim → exp-1 and exp-2 → conclusion `after` both → theory → reflect → worked example, error-spotting, design task, transfer → exercises → three checks → exit ticket. This matches the slot goal (heat engines and energy production) and the prerequisites.
+- Prediction 2 can be refuted. Return method A gives W = 0 and refutes Aino. The frictionless sim refutes Cem. Daniel's "energy used up" is repaired with the energy balance. Each option's feedback is specific and names the evidence. Variable control is correct: exp-1 varies Q and locks the return; exp-2 varies the return and locks Q and p₂.
+- Figures (captures at 390 px and 1280 px): the hero, piston-work, heat-engine and heat-pump figures are recognisable, uncluttered, to scale, and colour carries meaning. Their alt texts give the data without giving away an answer.
+- The sim at 390 and 1280 px is usable. Its texts sit behind the Käyttöohje, Mallin oletukset and Laskennan selitys boxes. The sim sits beside the experiment at 1280 px.
+- Worked example: seven stages, in the order given → principle → rearranged → conversions → substitution → result → reasonableness. It is symbolic first and contrasts condensing production with CHP.
+- Check-1 (concept) has misconception-based distractors. Check-3 (explain) has observable criteria that match the question, plus a model answer. The exit ticket has two apt questions.
+- Sign convention of the first law is consistent throughout (W done on the gas). The glossary terms are not yet added; this is the developer's task, not mine.
+- Workload is acceptable. The exam-style depth is mostly in optional items.

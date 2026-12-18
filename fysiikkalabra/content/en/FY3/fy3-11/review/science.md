@@ -1,18 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 21b8f80214c3e906
+CONTENT-HASH: 1878c6c10ac43a38
 
 ## Blocking
 
 ## Polish
+- lesson.md:127 (heat-engine figure, `fy3-11-heat-engine.webp`): the caption says the arrows are to scale, Q1 : W : Q2 = 60 : 24 : 36. Measured outer widths are 156 : 56 : 97 px, which is 60 : 21.5 : 37.3. W comes out about 10 % too narrow (36 % of Q1 where the caption says 40 %). W + Q2 still matches Q1 to within 2 %, so the energy balance reads correctly. Fix: widen the W arrow to about 62 px in the 1600 px source. The heat-pump figure is to scale (50 : 107 : 156 ≈ 20 : 41 : 60).
+- sim.js:1206 `tx()`: the readout always uses a decimal comma, so the English page shows "ΔV = 0,00 l" (seen in the 1280 px capture). This is presentation, not physics. Fix: choose the decimal separator by page language.
+- lesson.md:302 (Summary): "A piston machine can repeat its work only if the gas is cooled" would read more exactly as "can do net work in a cycle only if…". Returning at the same pressure also repeats the motion, with W = 0.
 
 ## Checked
-- sim.js diff against origin/main: drawing code only (backdrop, shadows, glass, piston rings, polished rod, block sheen, shelf brackets, graph card, line glow, state halo and ring, glossy bar tracks, arrow helper). `phaseAt`, `advance`, `geometry`, `areas`, the energy accounting, the readout and `simState` are unchanged; no position, label or text changed.
-- Heat arrows still point the right way: up from the hot plate into the gas while heating (`lammitys`, `lisays`) and down from the gas into the cold water while cooling (`paluuA`, `jaahdytys`, `paluuB`). The slab shows hot plate, cold water or insulation in the right phases.
-- Captures `extra-1…9` (390 and 1280 px): the (V, p) path, the orange rectangle p₁ΔV and the blue hatched rectangle p₂ΔV are to scale. After cycle B, W = 100 J lies between 100 and 200 kPa. The bars Q₁ = 650 J and W + Q₂ = 100 + 550 J are equally long. The weights match p₂ and p₁ − p₂, and the upper weight ends on the high shelf.
-- Latch pins show only in the isochoric phases, and the glass gradient fills only the space above the piston. The new drawing hides no quantity and adds no physical claim.
-- Recomputed with my own model (monatomic ideal gas, ΔV = 2Q/(5p₁)) in one script: exp-1 ΔV = 1.00/1.50/2.00 l, ΔU = 300/450/600 J, W = 400 J. Cycle A: W = 0, Q₂ = Q. Cycle B (Q = 500 J, p₂ = 100 kPa): Q₁ = 650 J, Q₂ = 550 J, W = 100 J, η ≈ 15 %. The mistake values 400 000, 600 and 1000 are right.
-- Inquiry numbers match the recomputation: kertaus 250 J; pred-1 300 J (distractors 200, 500 and 300 000); virhe 360 J; suunnittele 2000/1250/800 MW (mistakes 941 and 667); siirto 22.5 MW (31.5 and 2.57); check-2 450 J (750); check-c2 2.0 kWh with ε = 3.0. lesson-answers.py agrees.
-- Worked example: η = 0.380 and 0.880, waste heat 310 MW and 60 MW, solved symbolically before substituting. Exit ticket: 100 J; 18 kW with 42 kW as waste.
-- Experiments: exp-1 locks the return method and varies Q. exp-2 locks Q and p₂ and varies only the return method. The keys dV, dU, Q1, Q2, W and eta exist in `simState`, and eta is given only for a finished cycle.
-- Physics: the sign convention ΔU = Q + W (W done on the gas) is the same in the theory, summary, kertaus, virhe and the sim `calc`. The heat pump's coefficient of performance is kept apart from efficiency. Electrical and total efficiency of combined production are kept apart. The second law is stated qualitatively, within the FY3 scope note (B 321).
-- Heat-engine and heat-pump figures: arrow widths 60 = 24 + 36 (η = 40 %) and 60 = 20 + 40 (ε = 3) match their captions.
+- Recomputed every number in one script (scratchpad fy311.py), all from my own model: sim cycles A and B (Q1 = 500 and 650 J, Q2 = 500 and 550 J, W = 0 and 100 J, η = 15.4 % ≈ 15 %); experiment 1 (ΔV = 2.00 l, W = 400 J, ΔU = 600 J, and the 600 J mistake equals p·V_final); prediction 1 (300 J, plus the 200/500/300 000 J distractors); the retrieval item 250 J; find-the-mistake 240 and 360 J; the city design 2000, 1250 and 800 MW, with 941 and 667 as mistake values; transfer 22.5 MW (mistakes 31.5 and 2.57); check-2 450 J (mistake 750 J); exit ticket 100 J, 18 kW and 42 kW; worked example 38.0 %, 310 MW, 88.0 %, 60 MW. All agree.
+- The sim implements the model it states. Monatomic gas with ΔU = 3/2 Δ(pV) and ΔV = 2Q/(5p1). Heat in each phase of B: cooling 3/2 V2(p1−p2) out, isobaric return 5/2 p2ΔV out, reheating 3/2 V1(p1−p2) in. Q1 − Q2 = (p1−p2)ΔV, and η is published only when the cycle is done.
+- Experiments: exp-1 varies Qin with the return method locked; exp-2 varies the return method with Qin and p2 locked. Every measured key (dV, dU, Q1, Q2, W, eta) is in simState.
+- Exactly one correct option in each of kertaus, pred-1, pred-2, the exp-2 question, virhe, check-1 and check-c2. Every distractor's feedback is physically right and quotes the model's own numbers.
+- Sign convention: in the first law W is work done on the gas, and this is applied the same way in the theory, summary, prior, kertaus, virhe and the calc box.
+- Guardrails: COP is not called an efficiency; electrical and overall efficiency are kept apart in CHP; the heater sends practically 100 % of its energy to internal energy; no wording of energy turning "into heat". The Carnot dependence is given qualitatively as "can" (C, a fair simplification).
+- The worked example solves symbolically first, and its significant figures and energy-balance check are right. The reason given for lower CHP electrical efficiency (condensing at a higher temperature) is correct.
+- Scope: the slot explicitly allows cyclic processes as a qualitative topic, with no calculated cycles beyond pΔV.
+- The pv-work figure is marked schematic and the piston figure "not to scale"; both match the formulas.
+- Hash checked at start and end: 1878c6c10ac43a38 both times.
