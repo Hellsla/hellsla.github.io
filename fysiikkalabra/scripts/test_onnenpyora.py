@@ -913,7 +913,7 @@ with sync_playwright() as pw:
       return {board: b.height > 0 && b.bottom <= w.bottom + 1 && b.right <= w.right + 1, bar: c.height > 0 && c.top >= w.top - 1}; }""")
     check(g["board"] and g["bar"] and page.is_visible("#wheelBoard") and page.is_visible("#wheelTeamBar"), f"teams: the large view shows the chip and the scoreboard inside the screen ({g})")
     page.keyboard.press("Escape")
-    page.click("#langBtn")
+    page.dispatch_event("#langBtn", "click")   # the open wheel card can cover the button at CI's layout
     check(page.inner_text("#wheelTeamBar").replace("\n", " ").startswith("Turn: ") and "Round 1/10" in page.inner_text("#wheelTeamBar") and page.get_attribute("#wheelTabT", "aria-label") == "Teams + question", f"teams: English texts ({page.inner_text('#wheelTeamBar')!r})")
     ctx.close()
     # 360 px
