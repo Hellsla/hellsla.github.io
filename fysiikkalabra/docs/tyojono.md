@@ -14,6 +14,7 @@ Vanha täysi teksti 16.12.2026 siivouksesta on lokin osiossa "Siirretty 2026-12-
 - 17.12. yhdistetty mm. TSC 98.3b–d (kaikki 12 projektisivua + Mission), FY14 97.1 ja 97.2, esityksen korjaukset (#1526, B 481); `main` vihreä, julkaisu ok. Avoimia PR:iä 39 (noin 33 luonnosta).
 - Valmiina katselmointiin: #1524 (97.3 FY14 rekisteri, jaettu, yksin); opettaja hyväksyi #1524:n ja #1519:n (B 482). #1525 (98.5, B 483) odottaa vain CI:tä ja koordinaattorin yhdistämistä. #1519 (en-desimaali) odottaa fy1-3/5/6:n katselmointeja.
 - Odottaa opettajaa: 98.4 Ahjon laitelista; 98.6→ ehdotus; verkkopalvelimet ympäristöön (rivi 92, OK-kuvat B 451); FY14 97.5→ aloitussana.
+- 83.10 **Varattu: claude/reviews-history-ikkuna** (jaettu, yksin, ensin; koordinaattori 2026-12-19): `reviews.py _history` -ikkuna 300 → 3000, koska fy4-13:n tehtäväsarjan katselmoitu versio (f7eea6401d) liukui sijalle 301 ja `verify` kaatuu koko sivuston ajossa ("no commit holds that version"); vartijatesti `test_reviews.py`.
 - Seuraavat koordinaattorin rivit: jaetut yksi kerrallaan (97.3 nyt; sitten 92 kuvaparikomponentti, 94, K7, CSI, 76.5-koonti); 98.6–98.17 ehdotetaan ennen aloitusta, 98.18 viimeisenä ilman turvallisuustarkistusta (B 478); 91 jatko (fy1-1…fy1-6 tehty, fy1-7 ja muut kurssit odottavat); 87.8, 87.9, 87.11–87.16 (esitykset); 83.9-luonnos #1455 ei yhdistetä; punaisen `main`in tarkistus ensin (CLAUDE.md sääntö 1).
 
 ## 0. Päivitystyön tehostaminen (loki §0, §0g, §0h)
