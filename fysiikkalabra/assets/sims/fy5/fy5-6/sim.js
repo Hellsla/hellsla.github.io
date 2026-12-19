@@ -132,28 +132,50 @@ new p5((p) => {
 
   function picture(U, fh) {
     const { cx, cy, R, w: W } = OV, sc = R / S.viewR, P = (x, y) => [cx + x * sc, cy - y * sc];
-    grect(0, 0, W, 400, [[247, 249, 252], [233, 240, 247]], 0);
-    for (let i = 0; i < 60; i++) {                                      // faint fixed stars
+    const c = p.drawingContext;
+    grect(0, 0, W, 400, [[244, 247, 252], [226, 235, 246]], 0);
+    c.save(); const lg = c.createRadialGradient(cx, cy, 20, cx, cy, 260);   // a soft light round the Earth
+    lg.addColorStop(0, 'rgba(255,255,255,0.75)'); lg.addColorStop(1, 'rgba(255,255,255,0)'); c.fillStyle = lg; c.fillRect(0, 0, W, 400); c.restore();
+    for (let i = 0; i < 60; i++) {                                      // faint fixed stars, every fifth a four-point glint
       const a = (Math.sin(i * 12.9898) * 43758.5453) % 1, b = (Math.sin(i * 78.233) * 12543.21) % 1;
-      p.noStroke(); p.fill(196, 204, 214); p.circle(Math.abs(a) * W, Math.abs(b) * 400, 1.6 + (i % 3) * 0.6);
+      const x = Math.abs(a) * W, y = Math.abs(b) * 400, d = 1.6 + (i % 3) * 0.6;
+      p.noStroke(); p.fill(186, 196, 210); p.circle(x, y, d);
+      if (i % 5 === 0) { p.stroke(186, 196, 210, 170); p.strokeWeight(0.8); p.line(x - 2.6 * d, y, x + 2.6 * d, y); p.line(x, y - 2.6 * d, x, y + 2.6 * d); }
     }
-    // the Earth: oceans, land, a thin atmosphere
+    // the Earth: oceans, land, clouds, a thin atmosphere, the night side in soft shade
     const re = Math.max(7, RE * sc);
-    p.noStroke(); p.fill(165, 216, 255, 110); p.circle(cx, cy, 2 * re * 1.08);
-    radial(cx, cy, re, [169, 209, 240], [47, 116, 181]);
+    c.save(); const gl = c.createRadialGradient(cx, cy, re * 0.96, cx, cy, re * 1.16);
+    gl.addColorStop(0, 'rgba(120,190,255,0.6)'); gl.addColorStop(1, 'rgba(120,190,255,0)'); c.fillStyle = gl;
+    c.beginPath(); c.arc(cx, cy, re * 1.16, 0, 2 * Math.PI); c.fill(); c.restore();
+    radial(cx, cy, re, [178, 220, 248], [58, 130, 198]);
     if (re > 14) {
-      p.fill(233, 201, 138); p.noStroke();
+      c.save(); c.beginPath(); c.arc(cx, cy, re, 0, 2 * Math.PI); c.clip();
+      p.noStroke(); p.fill(226, 204, 146);
       p.ellipse(cx - re * 0.3, cy - re * 0.25, re * 0.75, re * 0.55); p.ellipse(cx + re * 0.35, cy + re * 0.3, re * 0.5, re * 0.6);
-      p.fill(255, 255, 255, 200); p.ellipse(cx, cy - re * 0.82, re * 0.7, re * 0.22);
+      p.fill(128, 184, 122);
+      p.ellipse(cx - re * 0.36, cy - re * 0.2, re * 0.5, re * 0.34); p.ellipse(cx - re * 0.12, cy - re * 0.38, re * 0.3, re * 0.2);
+      p.ellipse(cx + re * 0.38, cy + re * 0.22, re * 0.32, re * 0.36); p.ellipse(cx + re * 0.28, cy + re * 0.5, re * 0.2, re * 0.18);
+      p.ellipse(cx - re * 0.62, cy + re * 0.42, re * 0.3, re * 0.2);
+      p.fill(255, 255, 255, 215); p.ellipse(cx, cy - re * 0.82, re * 0.7, re * 0.22); p.ellipse(cx + re * 0.05, cy + re * 0.9, re * 0.5, re * 0.16);
+      p.fill(255, 255, 255, 120);                                       // cloud bands
+      p.ellipse(cx + re * 0.1, cy - re * 0.5, re * 0.9, re * 0.1); p.ellipse(cx - re * 0.25, cy + re * 0.12, re * 0.8, re * 0.09);
+      p.ellipse(cx + re * 0.45, cy - re * 0.08, re * 0.45, re * 0.08); p.ellipse(cx - re * 0.1, cy + re * 0.6, re * 0.7, re * 0.08);
+      const sh = c.createRadialGradient(cx - re * 0.45, cy - re * 0.45, re * 0.45, cx, cy, re * 1.05);
+      sh.addColorStop(0, 'rgba(8,30,70,0)'); sh.addColorStop(1, 'rgba(8,30,70,0.2)'); c.fillStyle = sh; c.fillRect(cx - re, cy - re, 2 * re, 2 * re);
+      const hl = c.createRadialGradient(cx - re * 0.45, cy - re * 0.5, 0, cx - re * 0.45, cy - re * 0.5, re * 0.6);
+      hl.addColorStop(0, 'rgba(255,255,255,0.4)'); hl.addColorStop(1, 'rgba(255,255,255,0)'); c.fillStyle = hl; c.fillRect(cx - re, cy - re, 2 * re, 2 * re);
+      c.restore();
     }
     p.noFill(); p.stroke(...INKC); p.strokeWeight(1.5); p.circle(cx, cy, 2 * re);
     // the circle of the launch radius
     p.noFill(); p.stroke(...MUTEDC); p.strokeWeight(1.5 * U); p.drawingContext.setLineDash([6 * U, 6 * U]); p.circle(cx, cy, 2 * S.r0 * sc); p.drawingContext.setLineDash([]);
     // the path so far
-    p.stroke(...INKC); p.strokeWeight(2.4 * U); p.noFill(); p.beginShape();
-    for (const [x, y] of S.trail) { const [a, b] = P(x, y); p.vertex(a, b); }
-    if (!S.lap) { const [a, b] = P(S.x, S.y); p.vertex(a, b); }
-    p.endShape();
+    for (const [col, wgt] of [[[255, 255, 255, 170], 5.6 * U], [INKC, 2.4 * U]]) {   // a pale rim under the ink line
+      p.stroke(...col); p.strokeWeight(wgt); p.noFill(); p.beginShape();
+      for (const [x, y] of S.trail) { const [a, b] = P(x, y); p.vertex(a, b); }
+      if (!S.lap) { const [a, b] = P(S.x, S.y); p.vertex(a, b); }
+      p.endShape();
+    }
     // the satellite, its velocity and the gravitational force on it
     const [sx, sy] = P(S.x, S.y), r = Math.hypot(S.x, S.y), ux = -S.x / r, uy = S.y / r;   // screen unit vector to the centre
     const vlen = Math.hypot(S.vx, S.vy), Lv = 8 * U * vlen / 1000, tvx = S.vx / (vlen || 1), tvy = -S.vy / (vlen || 1);
@@ -174,7 +196,11 @@ new p5((p) => {
   }
   // the height above the surface against the angle turned round the Earth: a circle is a level line
   function graph(U, fh, X0, W, H) {
-    p.noStroke(); p.fill(255); p.rect(X0, 0, W, H);
+    grect(X0, 0, W, H, [[255, 255, 255], [246, 248, 251]], 0);
+    const c = p.drawingContext, sh = narrow ? c.createLinearGradient(0, 0, 0, 9 * U) : c.createLinearGradient(X0, 0, X0 + 9 * U, 0);   // the panel's edge: a soft shadow
+    sh.addColorStop(0, 'rgba(31,41,51,0.13)'); sh.addColorStop(1, 'rgba(31,41,51,0)'); c.save(); c.fillStyle = sh;
+    if (narrow) c.fillRect(0, 0, 600, 9 * U); else c.fillRect(X0, 0, 9 * U, H);
+    c.restore();                                                       // p5 caches its fill colour: leave the context's own as it was
     p.stroke(220); p.strokeWeight(1); if (narrow) p.line(0, 0, 600, 0); else p.line(X0, 0, X0, H);
     const ym = S.yMax, yt = [0, ym / 2, ym], tl = yt.map((v) => `$${big(v)}$`);
     p.textSize(fh); const tw = Math.max(...tl.map((s) => p.textWidth(s)));
@@ -191,7 +217,7 @@ new p5((p) => {
     p.endShape();
     if (!S.lap) {
       const r = Math.hypot(S.x, S.y), d = Math.min(360, S.swept * 180 / Math.PI);
-      p.noStroke(); p.fill(...INKC); p.circle(GX(d), GY((r - RE) / 1e3), 8 * U);
+      p.stroke(255); p.strokeWeight(1.6 * U); p.fill(...INKC); p.circle(GX(d), GY((r - RE) / 1e3), 8 * U);
     }
     yt.forEach((v, i) => lab(tl[i], x0 - 6, GY(v) + fh * 0.35, 'r', fh, INKC));
     for (const d of [90, 180, 270, 360]) lab(`$${d}$`, GX(d), y0 + fh * 1.3, 'c', fh, INKC);
@@ -202,22 +228,31 @@ new p5((p) => {
 
   function sat(x, y, a, U) {                                           // a small satellite: body and two solar panels
     p.push(); p.translate(x, y); p.rotate(a);
-    p.stroke(...INKC); p.strokeWeight(1.2 * U); p.fill(25, 113, 194, 60);
-    p.rect(-3 * U, -15 * U, 6 * U, 9 * U); p.rect(-3 * U, 6 * U, 6 * U, 9 * U);
-    p.fill(196, 204, 212); p.rect(-5 * U, -5 * U, 10 * U, 10 * U, 2);
+    for (const y0 of [-15 * U, 6 * U]) {                               // solar panels: cells and a light rim
+      p.stroke(...INKC); p.strokeWeight(1.2 * U); p.fill(66, 122, 192); p.rect(-3 * U, y0, 6 * U, 9 * U);
+      p.stroke(214, 232, 250, 210); p.strokeWeight(0.6 * U);
+      p.line(-2.4 * U, y0 + 3 * U, 2.4 * U, y0 + 3 * U); p.line(-2.4 * U, y0 + 6 * U, 2.4 * U, y0 + 6 * U); p.line(0, y0 + 0.6 * U, 0, y0 + 8.4 * U);
+    }
+    p.stroke(...INKC); p.strokeWeight(1.2 * U); p.fill(224, 188, 100); p.rect(-5 * U, -5 * U, 10 * U, 10 * U, 2);   // the body in gold foil
+    p.noStroke(); p.fill(255, 236, 176); p.rect(-3.6 * U, -3.6 * U, 7.2 * U, 2.6 * U, 1);
+    p.fill(176, 138, 62); p.rect(-3.6 * U, 2 * U, 7.2 * U, 1.6 * U, 1);
     p.pop();
   }
   function thin(x1, y1, x2, y2, col, U) {                              // velocity: thin, open head
     const a = Math.atan2(y2 - y1, x2 - x1), H = 9 * U;
-    p.stroke(...col); p.strokeWeight(2.6 * U); p.noFill(); p.line(x1, y1, x2, y2);
-    p.line(x2, y2, x2 - H * Math.cos(a - 0.5), y2 - H * Math.sin(a - 0.5)); p.line(x2, y2, x2 - H * Math.cos(a + 0.5), y2 - H * Math.sin(a + 0.5));
+    for (const [c, wgt] of [[[255, 255, 255, 215], 5.2 * U], [col, 2.6 * U]]) {   // a white rim keeps it clear over the Earth and the path
+      p.stroke(...c); p.strokeWeight(wgt); p.noFill(); p.line(x1, y1, x2, y2);
+      p.line(x2, y2, x2 - H * Math.cos(a - 0.5), y2 - H * Math.sin(a - 0.5)); p.line(x2, y2, x2 - H * Math.cos(a + 0.5), y2 - H * Math.sin(a + 0.5));
+    }
   }
   function force(x, y, dx, dy) {                                       // a force: a solid red arrow with a filled head
     const L = Math.hypot(dx, dy); if (L < 1) return;
     const a = Math.atan2(dy, dx), H = Math.min(12, L * 0.7), x2 = x + dx, y2 = y + dy;
-    p.stroke(...RED); p.strokeWeight(3.2); p.line(x, y, x2 - H * 0.8 * Math.cos(a), y2 - H * 0.8 * Math.sin(a));
-    p.noStroke(); p.fill(...RED);
+    p.strokeCap(p.SQUARE); p.stroke(255, 255, 255, 215); p.strokeWeight(5.6); p.line(x, y, x2 - H * 0.8 * Math.cos(a), y2 - H * 0.8 * Math.sin(a));
+    p.stroke(...RED); p.strokeWeight(3.2); p.line(x, y, x2 - H * 0.8 * Math.cos(a), y2 - H * 0.8 * Math.sin(a)); p.strokeCap(p.ROUND);
+    p.stroke(255, 255, 255, 215); p.strokeWeight(1.2); p.strokeJoin(p.MITER); p.fill(...RED);        // a sharp filled head with a white rim, its tip at the force's end
     p.triangle(x2, y2, x2 - H * Math.cos(a - 0.4), y2 - H * Math.sin(a - 0.4), x2 - H * Math.cos(a + 0.4), y2 - H * Math.sin(a + 0.4));
+    p.strokeJoin(p.ROUND); p.noStroke();
   }
   function radial(x, y, r, c1, c2) {
     const c = p.drawingContext; c.save(); const gr = c.createRadialGradient(x - r * 0.35, y - r * 0.35, r * 0.1, x, y, r);

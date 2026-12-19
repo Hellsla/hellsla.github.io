@@ -1,20 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: a9f8e4826f7e4d70
+CONTENT-HASH: f347023c5c14d367
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] lesson.md Youngin kaksoiskoe — "samasta aaltorintamasta eli samasta aallon etenevästä harjasta" — a wavefront is not one crest; for science: check the gloss; simpler: "samasta aaltorintamasta eli samalta aallon harjalta".
-- [Minor] lesson.md Koherentti valo — "vaihe-ero eli ero siinä, missä kohdassa värähtelyä aallot ovat" is heavy; try "vaihe-ero eli aaltojen värähtelyn ajoitusero".
-- [Minor] lesson.md Hila — "tunnin alun läpinäkyvä kalvo": the lesson is a chapter, so "luvun alun" fits the house wording.
-- [Minor] theory 1280 part 1 — the laser photo beside "Näkyvän valon aallonpituus…" leaves a tall gap above the heading "Koherentti valo". Layout is intact; a shared-component matter.
+- [Minor] sim.js, faint out-of-screen rays — on a phone the lower rays now run to the canvas edge and cross the L dimension line and brush the "m" of the L label, and an upper ray crosses the word for the screen label (as before); they are faint (alpha 70) and every label stays readable — optionally stop the rays' glow near labels; no action needed.
 
 ## Checked
-- Delta: opened intro-1280, theory-1280-1 and -2 (paragraph splits, new glosses, Hila paragraph, both Pysähdy ja mieti blocks, figures beside text), example-390-1 (changed problem text with "säteeseen nähden kohtisuorassa $2{,}00\,\text{m}$"), open-exit-1280 (4,00 values).
-- Images (hero, scene, setup, slit, young, geometry, white) are teacher-approved. Hero, slit, young and white seen in captures with no clipping or overlap.
-- inquiry.json feedback wording change read from the diff. It is not captured, but it is a one-phrase change with no layout effect.
-- No red KaTeX, no overflow. Maths typography is consistent: {,}, units upright, \cdot, colon division.
+- Opened sim-390 (zoomed), sim-1280, extra-jalkeen-N100-vihrea-390, N1000-L2-390, N600-sininen-L05-390 and jalkeen-koko-fi-1280 (this language's own sim-390 and sim-1280 as well). Delta covers only the drawing code: dark gradient room, shaded screen, laser tube, grating, beam glow. Labels (laser, grating, screen, x (cm), theta_1, L, scale numbers) stay legible and unclipped; spots, scale and rays remain distinct; no physics or text changed. Rays beyond the screen no longer stop short on the lower side.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

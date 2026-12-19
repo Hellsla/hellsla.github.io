@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: b839d5d9c1fda86f
+CONTENT-HASH: 0361693443bfaaba
 
 ## Blocking
 (ei mitään)
 
 ## Polish
-- [Minor] fy6-8-fig-2…5 (Ennuste 1 -vaihtoehtokuvat) — akselien numerot ovat 390 px:ssä pieniä (noin 8 px) — jos kuvia joskus piirretään uudelleen, suurenna tikkien tekstiä; opettaja on hyväksynyt kuvat, ei muutosta nyt.
+- [Minor] sim 390 px — jännitemittarin teksti $U = 1{,}455\,\text{V}$ osuu pariston katkoviivakehyksen oikeaan reunaan (valkoinen taustalaatta pitää sen luettavana) — siirrä tekstiä hieman oikealle, jos koodia muutetaan uudelleen.
 
 ## Checked
-- stage-ennusta-390-1, open-ennusta-1280-1 (vaihtoehtokuvien asettelu 390 px: yksi sarake; 1280 px: 2x2, ei leikkautumista tai päällekkäisyyttä).
-- fig-2, fig-3, fig-4, fig-5 (nouseva, laskeva suora, vakio, kaareutuva käyrä): akseleiden suureet ja yksiköt U (V), I (A) LaTeXina, pisteet erottuvat viivasta, saman asteikon kaikissa neljässä, vaihtoehdon teksti ja kuva vastaavat.
-- fig-1 (hero, uusi webp): selkeä, rajaus ja kontrasti kunnossa.
-- inquiry.json-diff: vain figure-kentät ja layout "figures"; palautetekstit ennallaan.
+- sim-390, sim-1280 (alkutila), ennen-jälkeen-kuva 360/390/1280 px, kolme tilaa (uusi paristo, rinnan, sarjaan kytkin auki).
+- Delta: vain sim.js (tausta, varjot, pallot, hehku). Asettelu säilyi: ei leikkautumista, kuvaaja ja piiri luettavia, akselit, yksiköt ja LaTeX-tunnisteet ennallaan, violetti virta ja sininen jännite erottuvat.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

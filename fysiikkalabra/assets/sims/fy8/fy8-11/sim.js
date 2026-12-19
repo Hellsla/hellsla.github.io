@@ -99,20 +99,35 @@ new p5((p) => {
   function core(S, C, g, phase) {
     const { cx, cy, cw, ch } = G;
     // pressure vessel and water
-    p.noStroke();
-    for (let i = 0; i <= 20; i++) { const u = i / 20; p.fill(p.lerpColor(p.color(...WATERL), p.color(...WATERC), u * 0.55)); p.rect(cx, cy + u * ch * 0.95, cw, ch / 20 + 1); }
+    const cv = p.drawingContext, rgb = (c0, a) => `rgba(${c0.map(Math.round).join(',')},${a === undefined ? 1 : a})`;
+    const lite = (c0, k) => c0.map((v) => v + (255 - v) * k), dark = (c0, k) => c0.map((v) => v * (1 - k)), mix = (a, b, u) => a.map((v, i) => v + (b[i] - v) * u);
+    cv.save();
+    const vs = cv.createLinearGradient(0, cy + ch, 0, cy + ch + 8 * sk); vs.addColorStop(0, 'rgba(31,41,51,0.2)'); vs.addColorStop(1, 'rgba(31,41,51,0)');
+    cv.fillStyle = vs; cv.fillRect(cx + 8 * sk, cy + ch, cw - 16 * sk, 8 * sk);                                     // the vessel's shadow
+    const wg = cv.createLinearGradient(0, cy, 0, cy + ch); wg.addColorStop(0, rgb(lite(WATERL, 0.25))); wg.addColorStop(0.12, rgb(WATERL)); wg.addColorStop(1, rgb(mix(WATERL, WATERC, 0.55)));
+    cv.fillStyle = wg; cv.beginPath(); cv.roundRect(cx, cy, cw, ch, 10 * sk); cv.fill();                           // water, smoothly deeper towards the bottom
+    cv.strokeStyle = 'rgba(255,255,255,0.55)'; cv.lineWidth = 2.5 * sk; cv.lineCap = 'round'; cv.beginPath(); cv.moveTo(cx + 14 * sk, cy + 7 * sk); cv.lineTo(cx + cw - 14 * sk, cy + 7 * sk); cv.stroke();
+    cv.restore();
     p.noFill(); p.stroke(...INKC); p.strokeWeight(3 * sk); p.rect(cx, cy, cw, ch, 10 * sk);
     // fuel rods (6) and control rods (5) between them
     const nf = 6, gap = cw / nf, top = cy + 16 * sk, bot = cy + ch - 16 * sk, rodW = 12 * sk;
     for (let i = 0; i < nf; i++) {
       const x = cx + gap * (i + 0.5);
-      p.stroke(...INKC); p.strokeWeight(1.5 * sk); p.fill(...ALU); p.rect(x - rodW / 2, top, rodW, bot - top, 4 * sk);
-      p.noStroke(); p.fill(...HEATL); p.rect(x - rodW / 2 + 3 * sk, top + 4 * sk, rodW - 6 * sk, bot - top - 8 * sk, 2 * sk);
+      cv.save();
+      const hg = cv.createLinearGradient(x - rodW * 1.6, 0, x + rodW * 1.6, 0); hg.addColorStop(0, rgb(HEATL, 0)); hg.addColorStop(0.5, rgb(HEATL, 0.34)); hg.addColorStop(1, rgb(HEATL, 0));
+      cv.fillStyle = hg; cv.fillRect(x - rodW * 1.6, top + 2 * sk, rodW * 3.2, bot - top - 4 * sk);                 // the warm water round a fuel rod
+      const cg = cv.createLinearGradient(x - rodW / 2, 0, x + rodW / 2, 0); cg.addColorStop(0, rgb(dark(ALU, 0.12))); cg.addColorStop(0.3, rgb(lite(ALU, 0.6))); cg.addColorStop(1, rgb(dark(ALU, 0.18)));
+      cv.fillStyle = cg; cv.beginPath(); cv.roundRect(x - rodW / 2, top, rodW, bot - top, 4 * sk); cv.fill();
+      const fg = cv.createLinearGradient(x - rodW / 2 + 3 * sk, 0, x + rodW / 2 - 3 * sk, 0); fg.addColorStop(0, rgb(HEATL)); fg.addColorStop(0.4, rgb(lite(HEATL, 0.45))); fg.addColorStop(1, rgb(mix(HEATL, HEATC, 0.35)));
+      cv.fillStyle = fg; cv.beginPath(); cv.roundRect(x - rodW / 2 + 3 * sk, top + 4 * sk, rodW - 6 * sk, bot - top - 8 * sk, 2 * sk); cv.fill(); cv.restore();
+      p.noFill(); p.stroke(...INKC); p.strokeWeight(1.5 * sk); p.rect(x - rodW / 2, top, rodW, bot - top, 4 * sk);
     }
     const depth = (bot - top) * S.s / 100;
     for (let i = 1; i < nf; i++) {
       const x = cx + gap * i;
-      p.stroke(...INKC); p.strokeWeight(1.5 * sk); p.fill(...IRONC);
+      cv.save(); const rg = cv.createLinearGradient(x - 4 * sk, 0, x + 4 * sk, 0); rg.addColorStop(0, rgb(dark(IRONC, 0.1))); rg.addColorStop(0.35, rgb(lite(IRONC, 0.45))); rg.addColorStop(1, rgb(dark(IRONC, 0.25)));
+      cv.fillStyle = rg; cv.beginPath(); cv.roundRect(x - 4 * sk, cy - 22 * sk, 8 * sk, 22 * sk + depth + 6 * sk, 2 * sk); cv.fill(); cv.restore();
+      p.noFill(); p.stroke(...INKC); p.strokeWeight(1.5 * sk);
       p.rect(x - 4 * sk, cy - 22 * sk, 8 * sk, 22 * sk + depth + 6 * sk, 2 * sk);
     }
     // neutrons of this generation: the first SHOW of them (or all, if fewer)
@@ -126,13 +141,17 @@ new p5((p) => {
       x = Math.min(Math.max(x, cx + 6 * sk), cx + cw - 6 * sk); y = Math.min(Math.max(y, cy + 6 * sk), cy + ch - 6 * sk);
       if (phase > 0.7 && fate === 1) {                    // a fission: an orange flash
         const e = (phase - 0.7) / 0.3;
+        { const R0 = (16 + 22 * e) * sk, gl = cv.createRadialGradient(x, y, R0 * 0.15, x, y, R0);                // a soft glow round the flash
+          gl.addColorStop(0, rgb(HEATL, 0.7 * (1 - e))); gl.addColorStop(1, rgb(HEATL, 0)); cv.save(); cv.fillStyle = gl; cv.beginPath(); cv.arc(x, y, R0, 0, 2 * Math.PI); cv.fill(); cv.restore(); }
         p.noStroke(); p.fill(HEATC[0], HEATC[1], HEATC[2], 255 * (1 - 0.6 * e)); p.circle(x, y, (8 + 14 * e) * sk);
         p.fill(HEATL[0], HEATL[1], HEATL[2], 255 * (1 - e)); p.circle(x, y, (4 + 6 * e) * sk);
         continue;
       }
       if (phase > 0.7 && fate === 2) continue;           // absorbed in a control rod: gone
       const alpha = fate === 3 && phase > 0.7 ? 255 * (1 - (phase - 0.7) / 0.3) : 255;
-      p.stroke(INKC[0], INKC[1], INKC[2], alpha); p.strokeWeight(1.2 * sk); p.fill(ALU[0], ALU[1], ALU[2], alpha); p.circle(x, y, 6.5 * sk);
+      { const r = 3.25 * sk, ng = cv.createRadialGradient(x - 0.35 * r, y - 0.35 * r, 0.1 * r, x, y, r), a = alpha / 255;   // a neutron: a small sphere
+        ng.addColorStop(0, rgb([255, 255, 255], a)); ng.addColorStop(0.6, rgb(ALU, a)); ng.addColorStop(1, rgb(dark(ALU, 0.18), a));
+        p.stroke(INKC[0], INKC[1], INKC[2], alpha); p.strokeWeight(1.2 * sk); p.fill(255); cv.fillStyle = ng; p.circle(x, y, 6.5 * sk); }
     }
     lab(__('sydan_otsikko'), cx, G.title, 'l', INKC);
     lab(__('neutroneja', { N: big(C.N[g]) }), cx + cw / 2, G.cap, 'c', INKC);
@@ -158,6 +177,7 @@ new p5((p) => {
     for (let i = 0; i <= 120; i++) { const v = GMAX * i / 120; p.vertex(GX(v), GY(N0 * Math.pow(C.k, v))); }
     p.endShape(); p.drawingContext.setLineDash([]);
     // the series' generations up to the current one
+    p.noStroke(); p.fill(...HEATC, 42); p.circle(GX(g), GY(C.N[g]), 24 * sk);                                      // a halo round the current generation
     for (let j = 0; j <= g; j++) {
       p.stroke(255); p.strokeWeight(1.5 * sk); p.fill(...HEATC);
       p.circle(GX(j), GY(C.N[j]), (j === g ? 13 : 8) * sk);

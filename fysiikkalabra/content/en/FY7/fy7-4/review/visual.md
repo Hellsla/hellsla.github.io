@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 0ea0e18f925c92b3
+CONTENT-HASH: 0e582a1017bfbb11
 
 ## Blocking
 (none)
@@ -8,8 +8,7 @@ CONTENT-HASH: 0ea0e18f925c92b3
 (none)
 
 ## Checked
-- Delta (new illustrations as pictures, sim note under the canvas removed): fy7-4-intro-1280, contact-1 (top, figures 1-6, example and stages at 390 px), fig-3-390, fig-5-390, fig-6-390, sim-390, sim-1280.
-- Opening illustration reads clearly (speaker and fan, no text); figures keep labels in KaTeX, vector colours consistent (force red, current violet, field green). Removal of the sim note leaves the readout and the closed boxes with the visible lead intact; no clipping or overflow seen.
+- Delta (English page; only sim.js drawing code changed: gradients, shaded poles, round copper wire, white-edged arrows and field lines, table shadow). Opened this language's sim-390 and sim-1280 and, from the shared extra captures, jalkeen-alku-1280, jalkeen-I4-a90-1280, jalkeen-I-neg-a45-390, jalkeen-a0-390; the Finnish lab-1280 (sim beside the experiment) for layout. Labels, S/N, $\overline{B}$, $\alpha$, $\overline{F}$ (red) and $I$ (violet) keep their positions and read clearly; force red, current violet, field green stay distinct; readout and the scale display are legible (white on dark glass); no clipping, overlap or overflow at 390 or 1280. The simulation text is unchanged, so the language's wording is untouched. The graphics are richer but stay restrained, with no physics, control or label change.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4
