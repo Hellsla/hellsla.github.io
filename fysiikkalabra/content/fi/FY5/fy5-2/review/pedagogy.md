@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 72f28b6c9923a9cd
+CONTENT-HASH: b59aae31de987181
 
 ## Blocking
 
 ## Polish
-- inquiry.json ennuste-1 — option pictures draw each claim (arrows by the claim's own lengths) and add no data the option text lacks; fine. Optionally check the four figure descriptions read the same way to a screen-reader user (they begin "Vaihtoehto: lankku ...").
+- Sim backdrop (390 px): the sand floor gradient runs into the "Voimakuvio" panel with little separation; harmless, the label stays legible.
 
 ## Checked
-- Path: retrieval, two predictions each refutable by koe-1 and koe-2 (min 2), conclusion explain, worked example staged in 7 steps, error-spotting, own free-body drawing, transfer with 3 hints and mistake feedback, 3 checks, exit ticket; one lesson's workload.
-- Picture options (ennuste-1): each figure illustrates only its option's claim; the correct option is not marked by style or extra detail; feedback is gated on commitment and cites model values, repairing each misconception (equal halves, longer arm, both grow).
-- Figure helps the student argue before evidence; 390 px capture legible, options in one column.
-- Slot goals met (both equilibrium conditions, moment point, support forces, tipping, components in the lever figure); nothing beyond FY5 scope.
-- Opening question answered in conclusion and reflection; misconceptions section matches the predictions.
-- Language and terms checked from the packet (glossary terms, case after number+unit).
+- Full review because sim.js changed; the change is graphics only. The 390 and 1280 px captures show the same texts, numbers, sliders, readout and boxes (Käyttöohje, Mallin oletukset, Laskennan selitys) as the lesson describes.
+- Tilannekuva: wood-grain plank, crate and wooden supports are recognisable and uncluttered; the xpp dashed line and the floor scale are legible; the green or red ball is not the only carrier (the readout says "lankku on tasapainossa"); the force diagram keeps red arrows with labels, drawn to one scale, and the shading adds no clutter and no answer.
+- The learning path is intact: hook, optional retrieval, two predictions refutable by koe-1 and koe-2 (min 2, locked parameters), sim, conclusion explain, worked example in 7 stages, error-spotting, own drawing, transfer, checks, exit ticket; one lesson's workload.
+- Slot goals met (both equilibrium conditions, moment point, support forces, tipping, components); feedback is gated on commitment and repairs the misconceptions (equal halves, longer arm, both grow, tips as soon as past the support).
+- The sim is meaningful to move: the support forces and the xpp change with the sliders; the model says its simplifications; values are called model values.
+- Finnish and terms (tasapaino, momenttiehto, painopiste, tukivoima) match the glossary.
