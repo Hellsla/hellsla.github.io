@@ -433,6 +433,61 @@
    ]
   },
   {
+   "type": "teksti",
+   "id": "joint",
+   "title": "Compare one test with another team: the cooling test",
+   "text": [
+    "If your class and a partner team (or another group in your class) ran the cooling test of Lesson 2 in the same way, you now have two tables for the same question: how much does each wrapping slow the cooling? Nothing new is measured today.",
+    "First check the conditions, before you look at who is “better”. Write down, for both tables, the real starting temperature, the room temperature, the thickness of each layer and the kind of cup. Then compare the temperature drop (start minus end, in $\\text{K}$) of each cup, not only the end temperature, because the starting temperatures may differ.",
+    "Then ask of every difference: could the method cause it, or is it the phenomenon? A difference can come from the method if the room temperature, the water amount, the thickness, the thermometer or the reading time was not the same. A difference points to the phenomenon if all of these match and the wrappings still rank in the same order or differ by more than your repeat ranges. Warmer rooms make every cup cool less, and the gap between a wrapped cup and the bare cup then shrinks. That is physics, but it is the room, not the material."
+   ]
+  },
+  {
+   "type": "taulukko",
+   "id": "joint-check",
+   "title": "Method or phenomenon?",
+   "lead": "Invented example for practice: these numbers are made up. Two teams ran the cooling test with felt, and compared the temperature after $20\\,\\text{min}$.",
+   "caption": "Made-up data for two teams, labelled T3 and T7. Use the same table with your own teams' codes.",
+   "head": [
+    "",
+    "Team T3",
+    "Team T7",
+    "What to ask"
+   ],
+   "rows": [
+    [
+     "Starting temperature (°C)",
+     "45.0",
+     "45.0",
+     "Same: good."
+    ],
+    [
+     "Room temperature (°C)",
+     "20.5",
+     "25.0",
+     "Different: warmer room means slower cooling for every cup."
+    ],
+    [
+     "Bare cup after 20 min (°C)",
+     "33.0",
+     "36.5",
+     "Is the difference of $3.5\\,\\text{K}$ due to the room?"
+    ],
+    [
+     "Felt after 20 min (°C)",
+     "38.5",
+     "40.0",
+     "Felt is warmer than bare in both teams."
+    ],
+    [
+     "Felt minus bare (K)",
+     "5.5",
+     "3.5",
+     "Smaller in T7. Method (room) or phenomenon (felt)? The ranking is the same, so the felt works in both; the size of the gap changed with the room."
+    ]
+   ]
+  },
+  {
    "type": "taulukko",
    "id": "modes",
    "title": "Three ways to exchange data",
@@ -861,6 +916,8 @@
     "failures",
     "read-result",
     "update",
+    "joint",
+    "joint-check",
     "modes",
     "further"
    ]
