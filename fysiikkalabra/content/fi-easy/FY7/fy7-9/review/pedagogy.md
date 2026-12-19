@@ -1,16 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 9993913aa3bc10eb
+CONTENT-HASH: 8706ca2ad5d93f2d
 
 ## Blocking
-
 (none)
 
 ## Polish
-
-- inquiry.json ennuste-huippu prompt — "lämpötila (kelvineinä)" is clear for S2 readers; the Wien paragraph's added kelvin-zero explanation is good, but "kaikkein kylmin mahdollinen" could say "kylmempää ei voi olla".
+(none)
 
 ## Checked
-
-- Hook (inquiry.json herata) now ends at "colour changes" and no longer shows the colour sequence or the thermal-camera claim. The Miksi question still names both, so the opening question is committed before any answer is shown. Less disclosure, not more.
-- Lava caption: the grey surface is said to reflect daylight and its own radiation to be infrared the eye cannot see. This fixes the earlier misreading and supports the slot's source and effects goals.
-- Rest of the lesson unchanged from the approved version; previous Polish items stand.
+- Read the whole packet (fi-easy) line by line: lesson text, every inquiry.json title, prompt, option, feedback, hint, model answer and criterion, exit ticket, sim-spec; no mistranslation, term slip or answer disclosed before commitment.
+- Learning path: hook (forge iron, thermal camera) is answered by Wien's law, the room-temperature infrared experiment and the Sun/skin comparison; goals of the slot (source, spectrum, black body) covered, nothing extra.
+- Predictions can be refuted: koe-1 (3 rows, lambda_max T) and koe-2 (300 K plus 600-900 K, visible share) test them; each wrong option's feedback repairs its misconception.
+- Simulation drawing change (sim.js graphics only): after captures at 300, 1000, 3000, 5800, 10000 K (390 and 1280 px) show readable axes, units, peak marker, visible band and glow colour with a text label, so colour is not the only carrier; no change to controls, text or values.
+- fi-easy sim capture at 1280 px: wide layout, readout beneath the graph, nothing clipped.
+- Worked example staged one step per stage; Find-the-error and transfer task have progressive hints and mistake feedback; workload fits one lesson (two optional items marked).
+- Exit ticket tests the two core ideas (ordering by wavelength, 1/T scaling).
+- Language: reading level, case after number+unit, glossary terms consistent.
+- Exercise set not judged here (reviewed apart).

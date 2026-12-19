@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 9993913aa3bc10eb
+CONTENT-HASH: 8706ca2ad5d93f2d
 
 ## Blocking
 
 ## Polish
-- [Minor] fy7-9-fig-3-390 — (carried) the "antenni" label and the "E" arrow sit close to the dashed wavefront — optional: nudge the label.
+- [Minor] sim canvas at 300 K — the visible-light strip becomes a thin sliver at the axis start (unchanged by this diff) — optional: none needed.
 
 ## Checked
-- Delta: opened stage-herata-390 (shortened hook, clear short sentences, layout intact), theory-1280-1 (the "kohtisuorassa eli suorassa kulmassa toisiinsa nähden" gloss and the "kiihtyvässä liikkeessä eli sen nopeus tai suunta muuttuu" gloss: both explain the term where it appears, S2-friendly, no layout damage) and theory-1280-2 (antenna, spectrum, table, lava photo start).
-- Did not open the lava caption's full crop, the Ennusta 1 prompt capture ("lämpötila (kelvineinä)": a short wording change, the maths is unchanged) or the untouched exercises.
+- Delta (sim.js drawing only): opened extra-fy7-9-jalkeen 300K-pitka-1280, 1000K-1280, 3000K-1280, 10000K-390, alku-5800K-390, and this language's own fy7-9-sim-390 and fy7-9-sim-1280.
+- Ball reads as a sphere, halo and glow stay in the body's colour, cold ball grey with glint, stand and shadow clean; IR arrows have a white edge and stay legible on the halo.
+- Curve (3 px ink with a faint warm glow), gradient area, peak dot with glow and the lambda_max label stay clear; axes, ticks, units, gridlines and the spectrum strip unchanged and readable at 390 and 1280 px; nothing clipped; page layout around the sim survived.
+- Labels, readout and controls are unchanged and in this language.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4
