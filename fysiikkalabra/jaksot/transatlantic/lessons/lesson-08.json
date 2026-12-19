@@ -433,6 +433,35 @@
    ]
   },
   {
+   "type": "taulukko",
+   "id": "modes",
+   "title": "Three ways to exchange data",
+   "lead": "Check what is the same in the two tests before you compare any numbers: the units, the conditions and the method. Then look for where the readings differ.",
+   "caption": "In every way of working you do the same four things: check units, check conditions, find sources of variation and ask about the surprise.",
+   "head": [
+    "Way of working",
+    "What you do",
+    "What you get that you could not get alone"
+   ],
+   "rows": [
+    [
+     "A · Live",
+     "Show your table in a call. Partners ask how you measured and what you kept the same. Ask about any result that surprised you.",
+     "A quick answer to a question such as “Did you start the timer when it was released or when it landed?”"
+    ],
+    [
+     "B · Asynchronous",
+     "Send your table and your update. Partners reply in writing within two days. Do the same for their table.",
+     "Time to check units and conditions line by line, and a written record of the answers."
+    ],
+    [
+     "C · Local, no partner school",
+     "Swap tables with a team in your class that used a different method or tool. Write down every difference in conditions and units.",
+     "The same checking skill: you find out that two honest tests of the same thing can differ because of the method, not the physics."
+    ]
+   ]
+  },
+  {
    "type": "lista",
    "id": "further",
    "title": "Go further (optional)",
@@ -832,6 +861,7 @@
     "failures",
     "read-result",
     "update",
+    "modes",
     "further"
    ]
   },
