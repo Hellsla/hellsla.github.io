@@ -104,6 +104,8 @@ new p5((p) => {
     labels = [];
     p.background(255);
     grect(0, 0, 600, G.H, [[246, 241, 230], [255, 255, 255]]);
+    { const c = p.drawingContext; c.save(); const vg = c.createRadialGradient(300, G.H * 0.42, 60, 300, G.H * 0.5, Math.max(420, G.H * 0.8));   // darker towards the edges
+      vg.addColorStop(0, 'rgba(255,255,255,0)'); vg.addColorStop(1, 'rgba(126,104,66,0.13)'); c.fillStyle = vg; c.fillRect(0, 0, 600, G.H); c.restore(); }
     circuit(st);
     meter(st);
     leads(st);
@@ -113,16 +115,23 @@ new p5((p) => {
   // --- the circuit: battery on the bottom wire, lamp on the top wire, resistor on the right side ---
   function circuit(st) {
     const series = st.pos === 'sarja1' || st.pos === 'sarja2', gap = series ? (st.pos === 'sarja1' ? GAP1 : GAP2) : null;
-    p.stroke(...INKC); p.strokeWeight(3 * sk); p.noFill();
     const bw = 18 * st.N, bx0 = BATX - bw / 2, bx1 = BATX + bw / 2;
-    // wires: the loop, broken at the gap the meter is in and at the components
-    const seg = (x1, y1, x2, y2) => p.line(X(x1), Y(y1), X(x2), Y(y2));
-    seg(LEFT, BOT, bx0, BOT); seg(bx1, BOT, RIGHT, BOT); seg(LEFT, TOP, LEFT, BOT); seg(RIGHT, TOP, RIGHT, RES[0]); seg(RIGHT, RES[1], RIGHT, BOT);
+    // wires: the loop, broken at the gap the meter is in and at the components; a soft shadow lies under them
+    const segs = [[LEFT, BOT, bx0, BOT], [bx1, BOT, RIGHT, BOT], [LEFT, TOP, LEFT, BOT], [RIGHT, TOP, RIGHT, RES[0]], [RIGHT, RES[1], RIGHT, BOT]];
     const topCuts = [[LAMPX - LAMPR, LAMPX + LAMPR]].concat(gap ? [gap] : []).sort((a, b) => a[0] - b[0]);
     let x = LEFT;
-    for (const [a, b] of topCuts) { seg(x, TOP, a, TOP); x = b; }
-    seg(x, TOP, RIGHT, TOP);
-    if (gap) for (const gx of gap) { p.fill(...WHITE); p.stroke(...INKC); p.strokeWeight(2.5 * sk); p.circle(X(gx), Y(TOP), S(9)); }
+    for (const [a, b] of topCuts) { segs.push([x, TOP, a, TOP]); x = b; }
+    segs.push([x, TOP, RIGHT, TOP]);
+    p.noFill();
+    for (const [w, al, d] of [[8, 9, 3], [5, 16, 2.2]]) { p.stroke(31, 41, 51, al); p.strokeWeight(w * sk); for (const [x1, y1, x2, y2] of segs) p.line(X(x1) + d * sk, Y(y1) + d * sk, X(x2) + d * sk, Y(y2) + d * sk); }
+    p.stroke(...INKC); p.strokeWeight(3 * sk);
+    for (const [x1, y1, x2, y2] of segs) p.line(X(x1), Y(y1), X(x2), Y(y2));
+    for (const [cx, cy] of [[LEFT, TOP], [LEFT, BOT], [RIGHT, TOP], [RIGHT, BOT]]) { p.noStroke(); p.fill(...INKC); p.circle(X(cx), Y(cy), 3 * sk); p.noFill(); p.stroke(...INKC); }   // clean corners
+    if (gap) for (const gx of gap) {
+      const c = p.drawingContext, tg = c.createRadialGradient(X(gx) - S(1.2), Y(TOP) - S(1.2), S(0.5), X(gx), Y(TOP), S(4.5));
+      tg.addColorStop(0, 'rgb(255,255,255)'); tg.addColorStop(1, 'rgb(222,226,231)');
+      c.save(); c.fillStyle = tg; c.strokeStyle = `rgb(${INKC.join(',')})`; c.lineWidth = 2.5 * sk; c.beginPath(); c.arc(X(gx), Y(TOP), S(4.5), 0, 2 * Math.PI); c.fill(); c.stroke(); c.restore();
+    }
     // battery: N cells, long thin plate +, short thick plate −; the + side on the left
     for (let i = 0; i < st.N; i++) {
       const cx = bx0 + 18 * i;
@@ -136,23 +145,32 @@ new p5((p) => {
     // lamp: a circle with a cross, its glow follows its power
     if (st.bright > 0.02) {
       const c = p.drawingContext, gr = c.createRadialGradient(X(LAMPX), Y(TOP), 0, X(LAMPX), Y(TOP), S(20 + 34 * st.bright));
-      gr.addColorStop(0, `rgba(${GLOW.join(',')},${0.95 * st.bright})`); gr.addColorStop(1, `rgba(${GLOW.join(',')},0)`);
+      gr.addColorStop(0, `rgba(255,214,140,${0.95 * st.bright})`); gr.addColorStop(0.5, `rgba(${GLOW.join(',')},${0.5 * st.bright})`); gr.addColorStop(1, `rgba(${GLOW.join(',')},0)`);
       c.save(); c.fillStyle = gr; c.beginPath(); c.arc(X(LAMPX), Y(TOP), S(20 + 34 * st.bright), 0, 2 * Math.PI); c.fill(); c.restore();
     }
-    p.fill(st.on ? [255, 236, 200] : WHITE); p.stroke(...INKC); p.strokeWeight(3 * sk); p.circle(X(LAMPX), Y(TOP), S(2 * LAMPR));
+    { const c = p.drawingContext, bg = c.createRadialGradient(X(LAMPX) - S(6), Y(TOP) - S(7), S(1), X(LAMPX), Y(TOP), S(LAMPR));   // the glass: lit from the upper left, warm when the lamp is on
+      bg.addColorStop(0, 'rgb(255,255,255)'); bg.addColorStop(0.55, st.on ? 'rgb(255,238,204)' : 'rgb(250,251,252)'); bg.addColorStop(1, st.on ? 'rgb(255,214,150)' : 'rgb(224,229,234)');
+      c.save(); c.fillStyle = bg; c.beginPath(); c.arc(X(LAMPX), Y(TOP), S(LAMPR), 0, 2 * Math.PI); c.fill(); c.restore(); }
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(3 * sk); p.circle(X(LAMPX), Y(TOP), S(2 * LAMPR));
     const d = LAMPR * 0.7;
-    p.stroke(...(st.on ? GLOWD : INKC)); p.strokeWeight(2.5 * sk);
-    p.line(X(LAMPX - d), Y(TOP - d), X(LAMPX + d), Y(TOP + d)); p.line(X(LAMPX - d), Y(TOP + d), X(LAMPX + d), Y(TOP - d));
+    p.stroke(...(st.on ? GLOWD : INKC)); p.strokeWeight(2.5 * sk); p.strokeCap(p.ROUND);
+    p.line(X(LAMPX - d), Y(TOP - d), X(LAMPX + d), Y(TOP + d)); p.line(X(LAMPX - d), Y(TOP + d), X(LAMPX + d), Y(TOP - d)); p.strokeCap(p.ROUND);
     lab(__('lamppu'), X(LAMPX), Y(TOP + 46), 'c', INKC);
     // resistor: a rectangle
-    p.fill(...RESC); p.stroke(...INKC); p.strokeWeight(3 * sk); p.rect(X(RIGHT - 12), Y(RES[0]), S(24), S(RES[1] - RES[0]));
+    { const c = p.drawingContext, rg = c.createLinearGradient(X(RIGHT - 12), 0, X(RIGHT + 12), 0);     // a ceramic body lit from the left
+      rg.addColorStop(0, 'rgb(250,238,206)'); rg.addColorStop(0.35, `rgb(${RESC.join(',')})`); rg.addColorStop(1, 'rgb(214,190,138)');
+      c.save(); c.fillStyle = 'rgba(31,41,51,0.12)'; c.fillRect(X(RIGHT - 12) + 3 * sk, Y(RES[0]) + 3 * sk, S(24), S(RES[1] - RES[0]));
+      c.fillStyle = rg; c.fillRect(X(RIGHT - 12), Y(RES[0]), S(24), S(RES[1] - RES[0])); c.restore(); }
+    p.stroke(255, 255, 255, 150); p.strokeWeight(1.5 * sk); p.line(X(RIGHT - 7), Y(RES[0] + 6), X(RIGHT - 7), Y(RES[1] - 6));
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(3 * sk); p.rect(X(RIGHT - 12), Y(RES[0]), S(24), S(RES[1] - RES[0]));
     lab(__('vastus'), X(RIGHT - 24), Y((RES[0] + RES[1]) / 2 + 5), 'r', INKC);
     // conventional current arrows from + to −, in their own colour, where a current flows
     const arrowUp = (ax, ay, dx, dy) => {
-      const L = 16, w = 7;
-      p.noStroke(); p.fill(...CURR);
-      p.triangle(X(ax + dx * L), Y(ay + dy * L), X(ax - dy * w), Y(ay + dx * w), X(ax + dy * w), Y(ay - dx * w));
-      p.stroke(...CURR); p.strokeWeight(3 * sk); p.line(X(ax - dx * 14), Y(ay - dy * 14), X(ax), Y(ay));
+      const L = 16, w = 7;                                              // a sharp filled head on a white edge; tip and tail as before
+      const head = () => p.quad(X(ax + dx * L), Y(ay + dy * L), X(ax - dy * w - dx * 3), Y(ay + dx * w - dy * 3), X(ax + dx * 1), Y(ay + dy * 1), X(ax + dy * w - dx * 3), Y(ay - dx * w - dy * 3));
+      const shaft = () => p.line(X(ax - dx * 14), Y(ay - dy * 14), X(ax + dx * 1), Y(ay + dy * 1));
+      p.strokeJoin(p.ROUND); p.stroke(255, 255, 255, 240); p.strokeWeight(6 * sk); shaft(); p.strokeWeight(3 * sk); p.fill(255); head();
+      p.stroke(...CURR); p.strokeWeight(3 * sk); shaft(); p.noStroke(); p.fill(...CURR); head(); p.strokeJoin(p.MITER);
     };
     if (st.IR > 1e-3) {
       arrowUp(LEFT, 210, 0, -1);
@@ -164,9 +182,21 @@ new p5((p) => {
   // --- the multimeter: display, selector dial, jacks ---
   function meter(st) {
     const [bx, by, bw, bh] = G.body, [lx, ly, lw, lh] = G.lcd, [dx, dy, dr, drl] = G.dial, R = st.R;
-    p.fill(...BODY); p.stroke(...INKC); p.strokeWeight(3 * sk); p.rect(bx, by, bw, bh, 18 * sk);
-    p.fill(...FACE); p.noStroke(); p.rect(bx + 8 * sk, by + 8 * sk, bw - 16 * sk, bh - 16 * sk, 12 * sk);
-    p.fill(...LCDC); p.stroke(...INKC); p.strokeWeight(2 * sk); p.rect(lx, ly, lw, lh, 6 * sk);
+    const c = p.drawingContext, rr = (x, y, w, h, r) => { c.beginPath(); c.roundRect(x, y, w, h, r); };
+    c.save();
+    for (const [d, al] of [[9, 0.05], [6, 0.07], [3, 0.1]]) { c.fillStyle = `rgba(31,41,51,${al})`; rr(bx + d * 0.6 * sk, by + d * sk, bw, bh, 18 * sk); c.fill(); }   // the meter's shadow on the bench
+    const hg = c.createLinearGradient(bx, by, bx + bw, by + bh); hg.addColorStop(0, 'rgb(226,232,238)'); hg.addColorStop(0.5, `rgb(${BODY.join(',')})`); hg.addColorStop(1, 'rgb(150,162,175)');
+    c.fillStyle = hg; c.strokeStyle = `rgb(${INKC.join(',')})`; c.lineWidth = 3 * sk; rr(bx, by, bw, bh, 18 * sk); c.fill(); c.stroke();      // the holster
+    const fg = c.createLinearGradient(0, by, 0, by + bh); fg.addColorStop(0, 'rgb(124,133,141)'); fg.addColorStop(0.5, `rgb(${FACE.join(',')})`); fg.addColorStop(1, 'rgb(90,99,107)');
+    c.fillStyle = fg; rr(bx + 8 * sk, by + 8 * sk, bw - 16 * sk, bh - 16 * sk, 12 * sk); c.fill();                                           // the face
+    c.strokeStyle = 'rgba(31,41,51,0.45)'; c.lineWidth = 1.2 * sk; c.stroke();
+    c.strokeStyle = 'rgba(255,255,255,0.28)'; c.lineWidth = 1.2 * sk; c.beginPath(); c.moveTo(bx + 22 * sk, by + 9.8 * sk); c.lineTo(bx + bw - 22 * sk, by + 9.8 * sk); c.stroke();
+    c.fillStyle = 'rgba(31,41,51,0.5)'; rr(lx - 3 * sk, ly - 3 * sk, lw + 6 * sk, lh + 6 * sk, 8 * sk); c.fill();                            // the display's bezel
+    const dg = c.createLinearGradient(0, ly, 0, ly + lh); dg.addColorStop(0, 'rgb(216,209,190)'); dg.addColorStop(0.16, `rgb(${LCDC.join(',')})`); dg.addColorStop(1, 'rgb(234,228,213)');
+    c.fillStyle = dg; c.lineWidth = 2 * sk; c.strokeStyle = `rgb(${INKC.join(',')})`; rr(lx, ly, lw, lh, 6 * sk); c.fill(); c.stroke();
+    c.save(); rr(lx, ly, lw, lh, 6 * sk); c.clip(); c.fillStyle = 'rgba(255,255,255,0.16)';                                                   // a faint reflection on the glass
+    c.beginPath(); c.moveTo(lx + lw * 0.62, ly); c.lineTo(lx + lw * 0.78, ly); c.lineTo(lx + lw * 0.6, ly + lh); c.lineTo(lx + lw * 0.44, ly + lh); c.closePath(); c.fill(); c.restore();
+    c.restore();
     const big = Math.round(fh * 2.1), digits = st.fuse ? tx(0, R.dec) : st.ol ? '' : tx(st.reading, R.dec);
     if (st.ol) lab(__('ol'), lx + lw * 0.5, ly + lh * 0.52, 'c', INKC, big);
     else {
@@ -175,20 +205,31 @@ new p5((p) => {
     }
     if (st.fuse) lab(__('sulake'), lx + lw / 2, ly + lh - 0.5 * fh, 'c', LEADR);
     // the selector: a knob whose pointer shows the chosen range, the ranges round its top
-    p.fill(...EDGE); p.stroke(...INKC); p.strokeWeight(2.5 * sk); p.circle(dx, dy, 2 * dr);
-    p.fill(...INKC); p.noStroke(); p.circle(dx, dy, dr * 0.9);
+    c.save();
+    c.fillStyle = 'rgba(31,41,51,0.28)'; c.beginPath(); c.arc(dx + 2 * sk, dy + 3.5 * sk, dr + 1.5 * sk, 0, 2 * Math.PI); c.fill();          // the knob's shadow on the face
+    const kg = c.createRadialGradient(dx - dr * 0.35, dy - dr * 0.4, dr * 0.1, dx, dy, dr); kg.addColorStop(0, 'rgb(206,214,222)'); kg.addColorStop(0.6, `rgb(${EDGE.join(',')})`); kg.addColorStop(1, 'rgb(104,116,130)');
+    c.fillStyle = kg; c.strokeStyle = `rgb(${INKC.join(',')})`; c.lineWidth = 2.5 * sk; c.beginPath(); c.arc(dx, dy, dr, 0, 2 * Math.PI); c.fill(); c.stroke();
+    c.strokeStyle = 'rgba(31,41,51,0.3)'; c.lineWidth = 1.4 * sk;                                                                           // the grip
+    for (let i = 0; i < 24; i++) { const a = i * Math.PI / 12; c.beginPath(); c.moveTo(dx + dr * 0.78 * Math.cos(a), dy + dr * 0.78 * Math.sin(a)); c.lineTo(dx + dr * 0.93 * Math.cos(a), dy + dr * 0.93 * Math.sin(a)); c.stroke(); }
+    const cg = c.createRadialGradient(dx - dr * 0.12, dy - dr * 0.14, dr * 0.04, dx, dy, dr * 0.45); cg.addColorStop(0, 'rgb(84,96,108)'); cg.addColorStop(1, `rgb(${INKC.join(',')})`);
+    c.fillStyle = cg; c.beginPath(); c.arc(dx, dy, dr * 0.45, 0, 2 * Math.PI); c.fill(); c.restore();
     DIAL.forEach((key, i) => {
       const a = G.ang[i] * Math.PI / 180, on = key === st.key;
       p.stroke(...WHITE); p.strokeWeight(2 * sk);
       p.line(dx + (dr + 3 * sk) * Math.sin(a), dy - (dr + 3 * sk) * Math.cos(a), dx + (dr + 10 * sk) * Math.sin(a), dy - (dr + 10 * sk) * Math.cos(a));
       const rl = Math.abs(G.ang[i]) > 50 ? drl * 1.08 : drl;
       lab('$' + RANGE[key].name + '$', dx + rl * Math.sin(a), dy - rl * Math.cos(a) + 0.35 * fh, 'c', on ? HILITE : WHITE);
-      if (on) { p.stroke(...WHITE); p.strokeWeight(5 * sk); p.line(dx, dy, dx + (dr - 4 * sk) * Math.sin(a), dy - (dr - 4 * sk) * Math.cos(a)); }
+      if (on) {
+        p.strokeCap(p.ROUND); p.stroke(31, 41, 51, 90); p.strokeWeight(5 * sk); p.line(dx + 1.2 * sk, dy + 1.8 * sk, dx + (dr - 4 * sk) * Math.sin(a) + 1.2 * sk, dy - (dr - 4 * sk) * Math.cos(a) + 1.8 * sk);
+        p.stroke(...WHITE); p.line(dx, dy, dx + (dr - 4 * sk) * Math.sin(a), dy - (dr - 4 * sk) * Math.cos(a)); p.strokeCap(p.ROUND);
+      }
     });
     // jacks: COM (black lead), V mA and 10 A (red lead)
     const names = [__('com'), __('vma'), __('a10')];
     G.jacks.forEach(([jx, jy], i) => {
+      p.noStroke(); p.fill(31, 41, 51, 70); p.circle(jx + 1 * sk, jy + 2 * sk, 23 * sk);
       p.fill(...INKC); p.stroke(i === 0 ? WHITE : LEADR); p.strokeWeight(3 * sk); p.circle(jx, jy, 18 * sk);
+      p.noFill(); p.stroke(255, 255, 255, 70); p.strokeWeight(1.4 * sk); p.arc(jx, jy, 10 * sk, 10 * sk, Math.PI * 0.1, Math.PI * 0.75);   // light on the socket's inner rim
       lab(names[i], jx, G.jackLab + 0.35 * fh, 'c', WHITE);
     });
   }
@@ -202,8 +243,15 @@ new p5((p) => {
       if (pt[1] === BOT) pts = [[j[0], j[1]], [j[0], yb], [px, yb], [px, py]];
       else if (pt[0] === RIGHT) pts = [[j[0], j[1]], [j[0], yb], [xr, yb], [xr, py], [px, py]];
       else pts = [[j[0], j[1]], [j[0], yb], [xr, yb], [xr, Y(LANE_T[k])], [px, Y(LANE_T[k])], [px, py]];
-      p.noFill(); p.stroke(...col); p.strokeWeight(3.5 * sk); rounded(pts, 12 * sk);
-      p.noStroke(); p.fill(...col); p.circle(px, py, 11 * sk);
+      // the lead: a soft shadow on the bench, the cable, light along its upper side; a plug in the jack, a metal tip at the probe point
+      const sh = (d) => pts.map(([u, v]) => [u + d * sk, v + d * sk]);
+      p.noFill(); p.strokeJoin(p.ROUND);
+      p.stroke(31, 41, 51, 12); p.strokeWeight(8 * sk); rounded(sh(3), 12 * sk); p.stroke(31, 41, 51, 22); p.strokeWeight(5 * sk); rounded(sh(2.2), 12 * sk);
+      p.stroke(...col); p.strokeWeight(3.5 * sk); rounded(pts, 12 * sk);
+      p.stroke(255, 255, 255, col === INKC ? 70 : 105); p.strokeWeight(1 * sk); rounded(pts.map(([u, v]) => [u - 0.8 * sk, v - 0.8 * sk]), 12 * sk);
+      p.noStroke(); p.fill(...col); p.circle(j[0], j[1], 11 * sk); p.fill(255, 255, 255, col === INKC ? 60 : 95); p.circle(j[0] - 1.6 * sk, j[1] - 1.8 * sk, 3.6 * sk);
+      p.fill(31, 41, 51, 40); p.circle(px + 1.2 * sk, py + 1.8 * sk, 12 * sk);
+      p.fill(...col); p.circle(px, py, 11 * sk);
       p.fill(...WHITE); p.circle(px, py, 4 * sk);
     };
     lead(black, pb, 0, INKC);
