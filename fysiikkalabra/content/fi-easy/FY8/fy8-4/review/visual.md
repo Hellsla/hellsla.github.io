@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 45ae575a22616f33
+CONTENT-HASH: e593275471730a17
 
 ## Blocking
 
 ## Polish
-- [Minor] Simulation canvas: the new soft glow round the wavefronts and the source is subtle at 390 px; fine as is.
+- [Minor] Simulation canvas: the glow and shading are subtle at 390 px; fine as is.
 
 ## Checked
-- Delta (sim.js: shading, glow, shadows). Opened sim-1280, sim-t50-390 and sim-t100-1280 at full size. The wavefronts, the source and the slit plate with its sheen and shadow, the screen, the hit flash and the lamps read clearly. Labels are LaTeX and do not overlap. The screen, the histogram and the controls are unchanged and not clipped.
+- Delta (photo caption in lesson.md; sim.js drawing). Opened theory-1280-2 (photo with the new caption and credit line), sim-1280 and sim-t100-390 at full size. The caption is fluent Finnish, the claim "erottaa paljon pienempiä yksityiskohtia kuin valomikroskooppi" is neutral, and the figure and credit sit beside the text without clipping. The alt text describes the picture. The canvas labels are LaTeX, nothing overlaps, and the controls and readout are not clipped.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
