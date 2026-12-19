@@ -1,14 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: df1cda444d7fbafe
+CONTENT-HASH: c7e623970704024a
 
 ## Blocking
 
 ## Polish
-- lesson.md:150 — "the ratio $N_0/N$ must be greater than $1$" reads like an extra requirement, but it follows from $N \le N_0$, and at $t = 0$ the ratio is exactly $1$. — Optional: "the ratio $N_0/N$ is always at least $1$, because nuclei only decrease".
+- assets/sims/fy8/fy8-9/sim.js:67 — In koe-2 and koe-3 the time $t$ is locked, but Start still runs it (the click handler ignores the lock), so $N$ can be recorded at $t \ne T_{1/2}$ while the box says "time t (fixed)". — Ignore Start while `t` is locked.
+- inquiry.json tarkistus-2 — $720$ and $360\,\text{kBq}$ fall between gridlines. Reading 700 gives about $5.2\,\text{h}$, still inside the tolerance. — Optional: put $A_0$ on a gridline.
+- inquiry.json sovitus, Reasonableness — the net half (188) is compared with gross counts (about 193 gross), which still gives about $70\,\text{s}$. — Optional: compare $188 + 5$.
 
 ## Checked
-- New subsection "Time from the decay law" (lesson.md:141–150). The derivation is correct: divide by $N_0$, then take ln with $\ln(a^b) = b\ln a$, which gives $\ln(N/N_0) = -(t/T_{1/2})\ln 2$ and so $t = T_{1/2}\ln(N_0/N)/\ln 2$. The sign handling is right.
-- Python round trip: with $T_{1/2} = 8.02\,\text{d}$ and $t = 20.0\,\text{d}$, the formula gives back $20.0\,\text{d}$ in both sign forms.
-- Replacing the ratio with $A_0/A$ (because $A = \lambda N$ with constant $\lambda$) or with $m_0/m$ (because $m \propto N$) is valid. The same-unit condition for $T_{1/2}$ and $t$ is stated.
-- Within FY8 scope: the scope notes already include ln and $e^{-\lambda t}$, and so does the lesson. Solved symbolically. Agrees with the Finnish version and the rest of the lesson.
-- Hash checked at the start and at the end: unchanged.
+- One script recomputed: worked example $0.17754$ → $97.6\,\text{MBq}$; Tc-99m $\lambda = 3.20\cdot10^{-5}\,\tfrac{1}{\text{s}}$; Find the error $4.33$ vs $6.24\cdot10^{10}$ (31 %); tarkistus-3 ratio ≈ 43 900, about 1460 half-lives, 97.7 % of the Cs left; exit ticket $\tfrac18$.
+- My own least-squares fit to the Pa table: $A = 376.6$, $C = 0.010127$, $B = 5.54$, $T_{1/2} = 68.45\,\text{s}$; mistake values: $1/C = 98.7$, 71.8 without $B$. The table equals the generator's output. Ba fit: $C = 0.004564$, $B = 4.77$, $T_{1/2} = 151.9\,\text{s}$.
+- The sim's mulberry32 in Node and the Python copy match for series 1–5. Koe-1: 1600/792/399/208; koe-2: 7, 12, 13, 7, 10; koe-3: 783–815 (0.489–0.509). Every feedback and model answer agrees, and `simState` gives `N` and `frac`.
+- Sim model: memoryless, independent lifetimes; the model box says there is no background, no detector and the daughter is stable. The setups isolate $t$ or the series.
+- Figures to scale: kuvaaja (1/2, 1/4, 1/8), sovitus (points, curve, $B$), aktiivisuus ($5.0\,\text{h}$; 180 kBq at 10 h).
+- Half-life table agrees with NuDat.
+- Exactly one correct option in every choice item, and each distractor's feedback is correct.
+- Guardrail wording for the fit, the environment and the GM background: fine.
+- Hash unchanged from start to end.

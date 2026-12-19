@@ -1,18 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: df1cda444d7fbafe
+CONTENT-HASH: c7e623970704024a
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] theory at 1280 px (theory-1280-2) — the subheading "The decay constant and activity" sits after a ~70 px empty gap beside the graph; the figure is taller than its paragraph. Shorten the gap by placing the figure after the following paragraph or leave to the shared figure-pairing rule.
-- [Minor] lesson.md "$1\,\tfrac{1}{\text{s}}$" in running text renders small; consider "$1\,\text{s}^{-1}$" only if the project allows (convention, not a defect).
+- [Minor] sim canvas, 390 px — the nuclei are about 8 px across with the new shading; the lit-sphere effect is barely visible at this size but harmless. No change needed.
 
 ## Checked
-- Figures 2–5 and 12 (fig-N-390): nuclei grids, decay-law graph, fit graph (data orange points, model blue curve, background line B dashed), Pa-234m points-only graph, activity graph with 1 h / 50 kBq grid: axes, units, ticks, labels legible, nothing clipped; simulated data labelled in alt text.
-- intro-1280 (hero, learning goals), sim-390 and sim-1280 (canvas, graph, controls, readout), example-390-1, theory-1280-2 and -3 (formulas, aligned ln derivation, table, photo captions), stage-selita-390-6 (fit steps), open-exercises-L2-1280-8 (table, solution), open-tarkista-1280-2 (graph task, hints, locked solution).
-- Not individually opened: exercise levels 1 and 3 captures, experiments koe-1..3 (contact sheets only).
-- English text: fluent, decimal point, units in LaTeX, glossary terms consistent; no plain-text quantities found.
+- Delta (only sim.js: shaded tray, sphere-shaded nuclei, decay glow, white-edged step curve, halo on current point).
+- fy8-9-sim-390 (initial state: tray with soft shadow, 400 shaded nuclei, graph with halo on the current point at N=400, axes, labels, controls, readout).
+- fy8-9-sim-t100-390 (running state: decayed nuclei as grey rings, faint glows, solid curve over the dashed law, halo point).
+- fy8-9-sim-t50-1280 (grid and graph side by side: curve clearly readable over the dashed model, T_1/2 guide lines intact, readout and controls laid out correctly).
+- Layout around the simulation survived; no clipping, colours consistent with the palette, text unchanged.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5

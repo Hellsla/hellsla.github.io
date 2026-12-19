@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 49adfb324299c93d
+CONTENT-HASH: 07f105b11ca5333c
 
 ## Blocking
 (none)
@@ -8,9 +8,9 @@ CONTENT-HASH: 49adfb324299c93d
 (none)
 
 ## Checked
-- Delta: one word in "Puoliintumisaika" ("eikä mitään" -> "eikä nolla").
-- Opened fy8-9-stage-selita-390-2 (the changed paragraph, the figure above it, the Pysähdy ja mieti box and the table below) and selita-390-1 for the surrounding Ydinajatus.
-- The paragraph reads fluently, the term use is consistent, the layout is intact at 390 px with no clipping, and the figure and table sit where they did. The wording is clearer than before.
+- Delta: sim.js drawing only (tray gradient and shadow, shaded nuclei, decay glow, white-edged step curve with halo on the current point).
+- Opened fy8-9-sim-t50-390 (grid and graph mid-run) and fy8-9-lab-1280 (sim in the lab at 1280 px).
+- Nuclei read as lit spheres, decayed rings stay distinct, the step curve is clear over the dashed law, and the current point is visible. Labels, axes and controls are unchanged and unclipped. The layout is intact at both widths.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
