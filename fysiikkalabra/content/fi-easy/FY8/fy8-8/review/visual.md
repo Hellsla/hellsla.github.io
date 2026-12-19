@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 60a9d9c37abcf3aa
+CONTENT-HASH: 4297972e4cafbcda
 
 ## Blocking
 
 ## Polish
-- [Minor] Theory page, the paragraph "Beetahajoamisessa..." (capture theory-1280-2) — the glossed word "neutriino" wraps to the line end and the full stop falls on the next line (". Beetahajoamisen..."). Cosmetic, from the gloss component; no text change needed.
+- [Minor] fy8-8-sim-t25-1280.png — the emitted particle and its trail run off the right edge of the nucleus panel at the start of the run, so the particle is clipped for a moment. It is brief and was probably like this before, so no change is needed. If it is easy, shorten the particle's travel distance a little.
 
 ## Checked
-- Delta: inquiry.json and lesson.md (shortened ennuste-1 prompt, "metastabiiliin", koe-1 intro, johtopäätös, gammaspektri text and solution, "tytärydin" spelling, new sentence naming emoydin and tytärydin, "elektroninsieppaus").
-- Opened fy8-8-open-ennusta-1280-1.png: ennuste-1 and the closed-or-open "Lisää ennusteita" box are intact, with no overflow.
-- Opened fy8-8-theory-1280-2.png: the new sentence "Hajoamisessa ydin, joka hajoaa, on emoydin. Ydin, joka syntyy, on tytärydin." is its own short paragraph, the glossed terms are marked, the pysähdy box and the figures are unchanged, and nothing is clipped.
-- Opened fy8-8-fig-2-390.png: unchanged; the new description matches the figure.
-- Selkeä suomi: sentences are short, one idea each; terms explained at first use; "tytärydin" is now consistent.
+- Delta: only sim.js changed (gradient shading, shadows, particle trails, a glow on the current cell, white edges on arrows). No text or figure changed.
+- Opened fy8-8-sim-t25-1280.png, fy8-8-sim-t100-1280.png and fy8-8-sim-t50-390.png.
+- The chart and the nucleus render cleanly. Visited cells are lit tiles and the current cell has an orange glow, so it still reads clearly. The nucleus has a soft shadow and the proton and neutron spheres stay distinct (red and grey).
+- The alpha particle's trail is faint and does not hide the labels. The violet arrow keeps its white edge and stays legible.
+- Labels, readout and controls are unchanged and not clipped. There is no horizontal overflow at 390 px or 1280 px.
+- The shading is decoration only. The colour meanings are unchanged (green for a stable nucleus, violet for alpha, blue for beta).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
