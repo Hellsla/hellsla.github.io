@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 642f6f433248a238
+CONTENT-HASH: 46da9858d8204a2b
 
 ## Blocking
 
 ## Polish
-- inquiry.json ennuste-1 — option pictures draw each claim (arrows by the claim's own lengths) and add no data the option text lacks; fine. Optionally check the four figure descriptions read the same way to a screen-reader user (they begin "Vaihtoehto: lankku ...").
+- inquiry.json ennuste-1 — the four option pictures should read the same to a screen-reader user (descriptions begin "Option: a plank ..."); optional check.
 
 ## Checked
-- Path: retrieval, two predictions each refutable by koe-1 and koe-2 (min 2), conclusion explain, worked example staged in 7 steps, error-spotting, own free-body drawing, transfer with 3 hints and mistake feedback, 3 checks, exit ticket; one lesson's workload.
-- Picture options (ennuste-1): each figure illustrates only its option's claim; the correct option is not marked by style or extra detail; feedback is gated on commitment and cites model values, repairing each misconception (equal halves, longer arm, both grow).
-- Figure helps the student argue before evidence; 390 px capture legible, options in one column.
-- Slot goals met (both equilibrium conditions, moment point, support forces, tipping, components in the lever figure); nothing beyond FY5 scope.
-- Opening question answered in conclusion and reflection; misconceptions section matches the predictions.
-- Language and terms checked from the packet (glossary terms, case after number+unit).
+- Full review reason is the simulation's graphics only; sim captures at 390 and 1280 px (sim-390, sim-1280, lab-1280) inspected.
+- Situation picture: shaded plank, trestles, box, ground scale and dashed x_cm line are recognisable and uncluttered; supports 1 and 2 are labelled with numbers, so colour is not the only cue.
+- Free-body diagram: weight, box force and support forces stay red as force arrows, labels with overlines are legible at both widths; no new colours compete.
+- Texts, readouts (N1, N2, G, F_b, x_cm, moments), sliders, Reset and the mass menu are unchanged and unclipped at 390 px.
+- Backdrop and gradients do not hide the scale or the centre-of-mass marker; the decorative graphics teach nothing false.
+- Learning path, activities (two refutable predictions, koe-1 and koe-2), staged example, transfer, checks and exit ticket unchanged from the passed review; one lesson's workload.
+- Slot goals met (both equilibrium conditions, reference point, support forces, toppling, components); opening question answered.
+- Page form at 1280 px: simulation beside the experiments, readable layout.
