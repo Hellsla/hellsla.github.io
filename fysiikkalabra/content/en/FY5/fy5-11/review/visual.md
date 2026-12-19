@@ -1,18 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 8f14ff1a4ce02b27
+CONTENT-HASH: 5eaaa7b1d9de5db9
 
 ## Blocking
 
 ## Polish
-- [Minor] sim-t50-1280 — at t = 2.7 s the reflected pulse is already drawn on the rope, but the readout still says "The reflected pulse has not returned yet" (and "outgoing pulse" y = +3.0 cm). Not new in this diff. For science: check that the readout text matches the moment the pulse has turned.
-- [Minor] sim-390 — the Situation label sits above the select, level with neither the select nor the Start button (carried from the previous report, not new).
+- [Minor] sim-390 — the Situation label sits above the select, level with neither the select nor the Start button (carried, not new).
+- [Minor] sim-t50-1280 — at t = 2.0 s the readout may lag the drawn reflected pulse (carried; for science: check the readout text matches the moment the pulse has turned).
 
 ## Checked
-- Delta: only sim.js drawing (rope scene, handle, wall, free-end pole, rope shading, water gradient, wall shadow in the basin).
-- Opened docs/audits/2026-12-19-sim-grafiikka-fy5/fy5-11-ennen-jalkeen.png: all six situations (fixed end, reflected fixed, reflected free, wall with Huygens, gap, obstacle) before and after at 360, 390 and 1280 px.
-- Opened fy5-11-sim-390 (controls and readout) and fy5-11-sim-t50-1280 (rope, reflected inverted pulse at the fixed end).
-- Findings: the new shading is subtle and clean. Labels ($v$, $b$, $\theta$, $P$, $\alpha$, $\beta$, "fixed end", "free end") are unchanged and unobscured. The pulse stays clear on the rope. Wavefronts, wavelets and normal lines are untouched. Velocity blue and angles green stay as before. The controls and the readout were not changed.
-- Not opened: the page's figures and theory (not changed by this diff).
+- Delta: koe-3 intro sentence ("...strong far from the slit.") and the ripple-tank caption ("In reality the wave behind the slit is weaker and fades towards the sides; ...").
+- Opened fy5-11-exp-koe-3-390-1 (intro wraps cleanly, $\theta$ and units in KaTeX, no overflow), fy5-11-theory-1280-2 (photo, caption and credit beside the text; layout intact), fy5-11-theory-1280-1 (figures beside paragraphs), fy5-11-fig-4-390 (diffraction figure) and fy5-11-sim-1280 (rope scene, shading, labels unchanged).
+- Decimal points: all English numbers use a point inside maths; no decimal comma in prose or captions.
+- Both new sentences read as natural English; the caption keeps observation (in reality weaker) apart from the picture's simplification.
+- Not reopened: the rest of the page, unchanged since round 1.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

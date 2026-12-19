@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d1663ae394451b6a
+CONTENT-HASH: 4002b072615a7fce
 
 ## Blocking
 
@@ -7,10 +7,9 @@ CONTENT-HASH: d1663ae394451b6a
 - [Minor] sim canvas, rope situations — the shading (rope shadow, dark edge, light strand) is subtle at 360 px; the rope stays clearly legible, so no change.
 
 ## Checked
-- Delta (sim.js, drawing only: backgrounds, shading of handle, wall, pole, rope): docs/audits/2026-12-19-sim-grafiikka-fy5/fy5-11-ennen-jalkeen.png, all six situations (fixed end, reflected fixed end, free end, wall with Huygens, gap, obstacle) at 360, 390 and 1280 px, before and after.
-- fy5-11-sim-390 (controls, readout, legend, closed boxes) is unchanged in layout.
-- Labels (v, kiinteä pää, vapaa pää, normaali, P, b, theta) are in the same places and read as before; the velocity arrow keeps its blue; no clipping or overlap; the rope shadow and the wall shadow stay inside the canvas.
-- Wave-field situations (wall, gap, obstacle) show no visible change; no text, number or unit changed.
+- Delta: two changed sentences. fy5-11-exp-koe-3-390-1: koe 3 intro now ends "…jonka sisällä aalto on voimakas kaukana raosta."; reads fluently, KaTeX numbers and units intact, no clipping, the sim and its dashed angle lines sit right below.
+- fy5-11-theory-1280-2: the ripple-tank photo caption "Todellisuudessa aalto on raon takana heikompi ja heikkenee sivuille päin; …" wraps cleanly beside the photo; the photo, caption and source line are intact, nothing overlaps; the surrounding paragraphs, the figure pair and the Heijastuslaki figure kept their layout.
+- Earlier round (sim.js drawing only, carried from the previous PASS): six situations in the before/after audit image; labels, colours and controls unchanged.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

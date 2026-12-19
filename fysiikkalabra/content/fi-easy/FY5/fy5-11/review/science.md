@@ -1,22 +1,22 @@
-VERDICT: FAIL
-CONTENT-HASH: 8da539731ae6b9cb
+VERDICT: PASS
+CONTENT-HASH: e1b46c2fca213721
 
 ## Blocking
-- lesson.md:64 (ripple-model caption) — B: the caption says the gap is one wavelength wide (b = λ), the wave "leviää puoliympyröinä joka suuntaan", and the wave is drawn "yhtä voimakkaana". The image does show an equally bright half circle in every direction. That is only true when b is much smaller than λ. At b = λ the lesson's own model gives a half-amplitude angle θ ≈ 37° (koe-3 at b = 2,0 cm, λ = 2,0 cm; continuous slit 37,1°), and the amplitude falls towards 0 near 90° (15 % of the forward value at 60°). So the caption contradicts the simulation and the experiment table the student has just filled in. — Fix: either say the gap is clearly narrower than the wavelength (b < λ, matching figure 4's right panel), or keep b = λ and add that the wave is weaker towards the sides and the picture evens the brightness out.
 
 ## Polish
-- lesson.md:30 — "eikä mikään vedä sitä alas" is loose wording. The rope's tension does pull the ring back down after it overshoots to 2A. Better: "mikään ei pidä sitä paikallaan", so the ring overshoots and then pulls the rope back up.
-- inquiry.json ennuste-3 / johtopaatos / ennuste-1 feedback quotes θ = 8,7° and 17,6°, but the sim's readout rounds to whole degrees (9°, 18°; seen in shot exp-koe-3). Quote the angles as the readout shows them.
-- lesson.md Diffraktio — "selvästi aallonpituutta kapeampi, eli b < λ" treats b < λ as "clearly narrower". In the model θ only reaches 90° when b ≲ 0,6 λ (b/λ = 0,75 gives about 54°). This is a fair simplification (C), but "esim. b ≤ λ/2" would match the sim better.
+- assets/sims/fy5/fy5-11/sim.js drawField — the white Huygens wavelets in the gap view have the radius r = φλ + mλ. The field's crests come from the Kirchhoff phase e^{i(kr − π/4)}, so they sit at r = (φ + m + 1/8)λ. The circles therefore trail the bright crests by λ/8 (5 px at λ = 2,0 cm). This is barely visible. If you want them to match, use r0 = (phase + 0.125)·lam.
+- lesson.md:30 — "eikä mikään vedä sitä alas" (carried from round 1): the rope's tension does pull the ring back. Better: "mikään ei pidä sitä paikallaan".
+- inquiry.json ennuste-3 / johtopaatos — the feedback quotes θ = 8,7° and 17,6°, but the readout shows whole degrees (9°, 18°; shot exp-koe-3). Quote the angles as the readout shows them.
+- lesson.md Diffraktio — the text says "selvästi kapeampi, b < λ", but in the model θ reaches 90° only when b ≲ 0,6λ. This is a fair simplification (C), so it is not a finding.
 
 ## Checked
-- One script recomputed every number with my own formulas: kertaus 20 m and its distractors 1,25 / 0,050; ennuste-1 60°; siirto 55° (and the total turn of 180°); tarkistus-2 b/λ = 1,5 and its mistakes 150 and 0,00135; exit ticket 65°; worked example 50°/50°/40°. All agree with lesson-answers.py.
-- The half-amplitude angles of a continuous slit (sinc = ½: 8,68°; 17,56°; 37,1°; 90°; koe-4 11,6°; 23,7°; 37,1°; tarkistus-2 23,7°) match the sim's discrete sum within 0,3°.
-- sim.js rope: the image-pulse model gives y_h = ∓3,0 cm at t ≥ 3 s, a fixed end at 0 and a free end swinging to 6,0 cm. The readout and simState yh are correct.
-- sim.js wall: β = α. Incident and reflected crests meet on the wall, the wavelet radii are tangent to the reflected crests, and the directions are correct.
-- sim.js gap and obstacle: the 2D Kirchhoff kernel e^{i(kr−π/4)}/√(λr)·Δy is normalised so that a wide gap gives the plane wave. Babinet is used for the obstacle. Reflection from the barrier is left out, and the model box says so.
-- Experiments 1–4: the setups isolate the varied parameter, the measured keys exist in simState, and the slider ranges and steps reach the quoted values.
-- Huygens derivation of the law of reflection: the triangles ABC and CDA are congruent by the hypotenuse-leg rule, which is correct, and figure 6 agrees.
-- Every prediction and check has exactly one correct option, and each distractor's feedback says correctly why it is wrong.
-- The pier pause (0,50 m against λ = 20 m) and the door-and-speech comparison (λ ≈ 1 m) are fine.
-- Scope: reflection, Huygens and diffraction are inside FY5's central contents.
+- Round-1 Blocking item is fixed. The caption (lesson.md:64) now says the wave behind the gap is weaker and weakens towards the sides, and that the picture shows it equally strong for clarity. This agrees with the model: at b = λ, θ ≈ 37°.
+- koe-3 intro: "kulman θ, jonka sisällä aalto on voimakas kaukana raosta" fairly describes the far-field half-amplitude angle in calc (C).
+- One script recomputed every number with my own formulas and printed them next to lesson-answers.py. All agree: kertaus 20 m and its distractors 1,25 / 0,050; ennuste-1 60°; siirto 55°; tarkistus-2 1,5 and its mistakes 150 and 0,00135; exit ticket 65°; worked example 50° / 50° / 40°; continuous-slit θ 90 / 37,1 / 17,6 / 8,7°, koe-4 11,6 / 23,7 / 37,1°. The sim's discrete sum is within 0,3° of these.
+- sim.js wall view (redrawn): the incident crests are perpendicular to dIn and the reflected crests to dR. Each wall point's wavelet radius ((sft − sin α·Δx) mod λ) is tangent to the reflected crests, because β = α. The α and β arcs open from the normal on the correct sides.
+- sim.js rope (redrawn): the image-pulse model is unchanged. y_h = ∓3,0 cm, the fixed end stays at 0, the free ring swings to 6,0 cm, and the v arrow flips direction after the reflection.
+- sim.js gap and obstacle: the field, θ and AP physics are unchanged. The ±θ dashed lines start at the gap. The barrier reflection is left out, and the model box says so.
+- koe-1…4: each setup isolates the varied parameter, and the measured keys (beta, pinta, yh, suhde, theta) are in simState.
+- Every choice item has exactly one correct option, and each distractor's feedback is correct.
+- Huygens derivation of the law of reflection (congruent triangles) is correct, and figure 6 agrees.
+- Scope: everything is inside FY5's central contents (reflection, Huygens, diffraction).
