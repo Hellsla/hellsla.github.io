@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: a3efa08c7bd22c4d
-SCOPE: delta comments,numbers from 3fe0b0b7148d9f04 base 9c2e72b
+CONTENT-HASH: a428fc6abaefe6a4
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] fy8-13-sim-390 — the "Distance r" slider sits beside the Start time button, so the sliders do not line up with the others — a shared sim-layout matter; leave it for the shared component.
+- [Minor] fy8-13-sim-390 — the "Distance r" slider sits beside the Start/Pause button, so the sliders do not line up with the others. This was noted before; it is a shared sim-layout matter, so leave it for the shared component.
 
 ## Checked
-- Delta: opened fy8-13-stage-sovella-390-2 and -3 (Example 3 as rendered).
-- The task prompt now reads $1.00\,\text{m}$, $3.00\,\text{m}$, $12.0\,\text{mm}$ and $6.00\,\text{mm}$. All the numbers and units are LaTeX with thin spaces, and the situation-then-question order is kept. The page has no overflow or clipping at 390 px.
-- Not opened as captures: the hint, feedback and solution texts. I read the diff: the numbers are consistent in the hint, the feedback and the substitution, the aligned rows are unchanged, and the sig-fig sentence names all five given values.
-- The figures were not touched by the diff and were not reopened.
+- Delta (only sim.js changed, a graphics restyle): opened fy8-13-sim-1280, fy8-13-sim-t50-390 and the before/after sheet docs/audits/2026-12-19-sim-grafiikka-fy8/fy8-13-ennen-jalkeen.png. The sheet covers the lead-plate states d = 12 mm and 30 mm at 360, 390 and 1280 px.
+- Shading, gradients, glow and photon tails stay inside the figure palette. The source pot, the lead plate and the dosimeter keep their outlines. The source, the dosimeter and the labels (\dot{H}, r, d, the metre scale) stay legible, and the orange photons stay distinct from the grey lead.
+- Nothing is clipped or overlapping, and the layout around the sim (readout, sliders, details) survived. The source, text and figures were not touched.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4
