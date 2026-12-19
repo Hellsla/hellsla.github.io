@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: f4f0fbce270d5b61
+CONTENT-HASH: 8da539731ae6b9cb
 
 ## Blocking
 
 ## Polish
-- [Minor] sim readout — on a phone the "Tilanne" label sits above the select as a floating label beside the Käynnistä button; slightly crowded but readable. No change needed.
-- [Minor] sim-390 — the basin state with the button text "Tauko" was not in a capture (only the rope state "Käynnistä"); judged from source: the howto text "*Tauko* pysäyttää kuvan" matches the new label.
+- [Minor] sim wall state at 360 px — the pale glint under each crest and the hatched wall make the small canvas a little busy; labels $\alpha$, $\beta$ still read. No change needed.
+- [Minor] sim rope, free end at 360 px — the ring on the pole is small next to the shaded pole; still clear.
 
 ## Checked
-- fy5-11-sim-390, sim-1280: controls, readout, LaTeX labels, closed boxes Käyttöohje / Mallin oletukset / Laskennan selitys; layout survived.
-- fy5-11-top-390 (hero picture), contact-1 (all figures #3–#8, theory, example, ennusta, Pohdinta block).
-- fy5-11-fig-3-390 (rope), fig-6-390 (Huygens reflection), fig-row-1280 (plane/circular wave): legible, labels LaTeX, nothing clipped.
-- Delta source: sim.js button label "Pysäytä" -> "Tauko" and the matching inquiry.json howto sentence read; no numbers or symbols changed; Finnish wording correct.
-- Figure webp changes (teacher-approved pictures) viewed in the captures above: consistent style, no defects.
+- docs/audits/2026-12-19-sim-grafiikka-fy5/fy5-11-ennen-jalkeen.png: all five states before and after at 360, 390 and 1280 px (rope fixed end, reflected, free end, wall 30° with Huygens, slit, obstacle).
+- fy5-11-sim-t50-390 (rope state, controls and readout at 390 px) and fy5-11-lab-1280 (sim beside the experiments).
+- Delta: only drawing code changed (shading, shadows, white rim on arrows, crest glints, gradients). Labels, colours with meaning (velocity blue, reflected green), numbers and text are unchanged. Layout around the sim survived, with nothing clipped.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

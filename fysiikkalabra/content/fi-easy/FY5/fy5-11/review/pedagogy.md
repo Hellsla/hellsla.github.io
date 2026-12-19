@@ -1,24 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: f4f0fbce270d5b61
+CONTENT-HASH: 8da539731ae6b9cb
 
 ## Blocking
-(none)
 
 ## Polish
-- lesson.md (pysahdy, Diffraktio) — "tyven alue", "aaltoallas", "aallonmurtaja" are not explained for S2 readers — add a short gloss at first use ("tyven eli tyyni, aaltoton alue"; "aaltoallas eli vesiallas, jossa aaltoja tutkitaan").
-- lesson.md Huygens proof (Kaava) — the congruent-triangle argument ("ABC ja CDA yhtenevät") is the densest step for fi-easy; one sentence on which sides are equal and why AD = BC (same speed, same time) would help.
-- lesson.md Diffraktio paragraph — about 120 words and holds three ideas (wide slit, b < λ, b ≈ λ); split in two.
-- simulation (sim-390, lab-1280) — in the rope situation the sliders for α, b and λ stay visible though they do nothing; the Käyttöohje says so, but hiding or greying them would spare novices a guess.
-- inquiry.json ennuste-1 — the "120°, koska aalto kääntyy takaisin" distractor is weak next to the others; a better one is the sum 30° + 30° read as the angle between the rays.
+- lesson.md "Diffraktio" (esteen kappale) — "tyven alue" on S2-lukijalle outo sana — "Jääkö paalun taakse selvä tyven alue?" -> "Jääkö paalun taakse selvä suojaisa alue, jossa vesi on tyyni?"
+- inquiry.json koe-1/koe-2 (simulaatio) — kaikki liukusäätimet näkyvät myös köysitilanteessa, vaikka eivät vaikuta (Käyttöohje sanoo sen) — piilota tai himmennä tilanteeseen kuulumattomat säätimet.
+- lesson.md "huygens"-kuva — 390 px:n kuvassa alkeisaallot ja pisteet A–D ovat pieniä, ja rintamat AB ja CD ovat lähellä toisiaan — suurenna kuvan kirjaimia tai erota rintamat selvemmin; todistus on muuten seurattavissa.
+- inquiry.json kokonaisuus — kolme ennustetta, kolme koetta ja valinnainen neljäs (heijastus, köysi, diffraktio) ovat tunnin ylärajalla — pidä koe 4 ja pohdi valinnaisina; harkitse köysikokeen siirtoa kevyemmäksi.
+- inquiry.json ennuste-3 — vaihtoehto "Rako ei vaikuta suuntaan, vain määrään" on hyvä, mutta kysymys paljastaa luvut ({,}0$ ja {,}0\,\text{cm}$) ennen kuin opiskelija on päättänyt — hyväksyttävää, mutta pyydä perustelu myös aallonpituudesta (justify ohjaa jo).
 
 ## Checked
-- Path: retrieval (λ = v/f) feeds the b/λ comparison; the opening question is answered by the diffraction theory and revisited in the reflect item; goals are exactly reflection, Huygens and diffraction.
-- Predictions are committed first, in a closed box with predictions 2 and 3; each wrong option's feedback repairs its misconception (surface angle, "wall damps", "slit confines the beam") and names the model value.
-- Experiments can refute their predictions: koe-1 (α = 60° gives β = 60°), koe-2 (y_h −3,0 vs +3,0 cm), koe-3 (θ 8,7° to 90°); locked and varied parameters are named, min 2 rows.
-- Simulation text is behind Käyttöohje, Mallin oletukset and Laskennan selitys; model values are named as model values; 1280 px lab layout puts the sim beside the experiments.
-- Figures (rintamat, köysi, diffraktio, heijastuslaki, Huygens) sit after their paragraphs, are legible at 390 px; the colour pairs are labelled, so colour is not alone.
-- Worked example has seven stages, one step each, derives symbolically first, and includes a sanity check; it differs from the siirto task (corner mirror).
-- Etsi virhe, siirto (3 hints, both common errors with their own feedback), the checks (concept, calculation, explain with observable criteria) and the exit ticket test the core ideas (normal, fixed end).
-- Finnish is clear and plain; the glossary terms agree; case endings after number + unit are right ("30°:n kulman").
-- Workload is one lesson with three topics; the fourth experiment and the third check are optional.
-- Exercises were not judged (separate packet).
+- Polku: pohjatiedot (λ, v = fλ) kerrataan, Miksi-kysymys (satama) palaa pohdi-tehtävässä ja teoriassa; tavoitteet kattuvat, ei ylimääräistä.
+- Ennusteet ovat kiistettävissä ennen näyttöä; väärien vaihtoehtojen palaute korjaa virhekäsityksen (pinnasta mitattu kulma, vaimennus, "rako rajaa kuin valokeila").
+- Kokeet voivat kumota ennusteet (koe-1 α=60 vs 30, koe-2 kiinteä/vapaa, koe-3 θ vs b); lukitut suureet ja muutettava suure oikein.
+- Esimerkki on seitsemänä vaiheena, periaate perusteltu, eroaa harjoituksista; siirtotehtävä (kaksi muuria) on aito soveltaminen kolmella vihjeellä.
+- Etsi virhe ja Tarkista 1 testaavat käsitettä (/\lambda$, leveys vs. taipuminen) oikeilla harhoilla; selitystehtävän kriteerit ovat havaittavia.
+- Kuvat (hero, rintamat, köysi, diffraktio, heijastuslaki, Huygens) ovat tekstin vieressä ja niillä on kuvaukset; diffraktiokuva 390 px:ssä selkeä.
+- Simulaatio 390 px: ei leikkautumista, tekstit laatikoiden takana, lukemat selkeät.
+- Suomi: termit sanastosta, yksiköt LaTeXissa, lukutaso sopii selkosuomeksi.
+- Lähtölippu testaa ydinideat (kiinteä pää, normaalista mitattu kulma).
+- Harjoituksia ei arvioitu (oma katselmus).
