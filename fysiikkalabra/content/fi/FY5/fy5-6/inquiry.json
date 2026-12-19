@@ -213,7 +213,7 @@
             "feedback": "Nopeudella $7{,}60\\,\\text{km/s}$ alin korkeus on noin $155\\,\\text{km}$, joten rata ei ole ympyrä. Kasvata nopeutta pienin askelin, kunnes alin ja ylin korkeus ovat lähes samat."
           },
           {
-            "value": 30.8,
+            "value": 31.6,
             "feedback": "Sijoitit laskussa korkeuden $h = 400\\,\\text{km}$ etäisyyden $r$ paikalle. Radan säde mitataan Maan keskipisteestä: $r = 6371\\,\\text{km} + 400\\,\\text{km} = 6771\\,\\text{km}$."
           }
         ],
