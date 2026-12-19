@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 59cff686a71c9d34
+CONTENT-HASH: 86654cab0d0ebaf1
 
 ## Blocking
 (none)
@@ -8,10 +8,10 @@ CONTENT-HASH: 59cff686a71c9d34
 (none)
 
 ## Checked
-- Delta review. The diff is a visual-only change to the simulation canvas: a vignette, soft wire shadows and a polished multimeter.
-- Opened docs/audits/2026-12-19-sim-grafiikka-fy6/fy6-2-ennen-jalkeen.png (before and after at 360, 390 and 1280 px, four states). Labels, readouts, wires and arrows stay readable and unclipped; red and black leads distinct; sulake palo and OL messages unchanged.
-- Opened review/shots/fy6-2-sim-390.png and fy6-2-sim-1280.png (initial state). Controls and readout fine, nothing overflows or is clipped.
-- Did not open the four changed webp figures (teacher-approved pictures) or any lesson page captures; the diff shows no lesson.md text hunks.
+- Delta review. The diff changes only how the sim passes the readings (ImA, UV) to the experiment tables: the display's own decimals and the page's decimal sign. It changes no drawing and no lesson text.
+- Opened fy6-2-sim-390.png and fy6-2-sim-1280.png (the former only as part of fy6-2-lab-1280.png). Canvas, multimeter, readout and controls are unchanged, readable and unclipped.
+- Opened fy6-2-lab-1280.png and fy6-2-exp-koe-1-390-2.png. The experiment cards, buttons and the empty "Simulaation lukemat" tables lay out correctly. The captures show no recorded table rows, so I could not see the new cell formatting rendered. It is plain text with a decimal comma, which matches the readout (97,8 mA), and I found no risk to the layout.
+- Did not open the lesson figures or the stage captures. The diff touches no lesson.md text or figure.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

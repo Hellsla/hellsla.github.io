@@ -1,23 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: bdd5b71771634c6b
+CONTENT-HASH: 9077b8a3fdc44e8a
 
 ## Blocking
 
 ## Polish
-- lesson.md:192 (photo caption) — "mittari kytkeytyy rinnan … ja mittaa sen jännitettä" holds only with the selector on a voltage range; on a current range the same probe placement is the short circuit the chapter warns about — add "jännitealueella" (or "kun valitsin on jännitealueella").
-- lesson.md:314 (Tulos) — 0,0095 V rounded "to one significant figure, or two if the first digit is 1" gives 0,01 V; writing 0,010 V applies the two-digit rule to the rounded value, not the raw one. Defensible (rounding an error limit up, matching the 1,500 V reading's decimals), but one clause saying so would stop students copying the step blindly.
-- inquiry.json koe-3 — `kytkenta` is not locked or recorded, but the intro asks the student to move the meter to the resistor; the table row "alue 2 V → OL" then cannot be told apart from the lamp rows. Add `kytkenta` to the recorded columns, or make the resistor step a separate question.
-- inquiry.json koe-1 intro — "mitä mittarille tapahtuu?" with the ammeter across the lamp: in the model nothing happens to the meter (136,4 mA < 199,9 mA, so no fuse blows, and the reading only rises from 97,8 mA). Students may expect the blown fuse that the theory mentions. Consider "mitä mittari näyttää verrattuna sarjakytkentään?"
-- sim.js:972 — the fuse blows as soon as the current goes past the display's maximum (0,1999 A), so a current range never shows OL. A real meter shows OL first, and its fuse takes more current before it blows. The model box states this, so it is level C; noted only for the record.
+- assets/sims/fy6/fy6-2/sim.js:1013 — on the 10 A range `ImA` turns the display's 0,10 A into "100" (mA). That reads as 1 mA resolution, but the range resolves only 10 mA. No experiment unlocks this range, so nothing is wrong today — keep the range's own resolution in the table cell (e.g. "0,10 A") or show what the display shows.
+- lesson.md:318 — "Pienempi alue ei voi olla epätarkempi, kun … alueiden prosenttiosa on sama" also needs the same digit count n (stated correctly at :230) — add "ja numeroiden määrä".
+- lesson.md:192 (photo caption) — "mittaa sen jännitettä" is true only with the selector on a voltage range. On a current range the same probes make the short circuit the chapter warns about (carried over from round 1) — add "jännitealueella".
+- inquiry.json koe-1 intro — "mitä mittarille tapahtuu?" with the ammeter across the lamp: in the model nothing happens to the meter (136,4 mA < 199,9 mA, so no fuse blows). Carried over — ask "mitä mittari näyttää verrattuna sarjakytkentään?" instead.
 
 ## Checked
-- Recomputed every lesson number in one script with my own formulas: sim currents and voltages (97,8 mA; 0,10 A; 1,500 V; 3,000 V; 4,50 V series; lamp short 136,4 mA, lamp at 1,24 mW so it is dark; resistor short 272,7 mA, so the fuse blows), worked example 0,0275 V / 0,0095 V, siirto 152 % (mistakes 2 % and 17 %), 200 mA alternative 2,1 %, tarkistus-2 6,23 mV (mistakes 4,23 and 24,23), virhe 0,050 V, exit ticket 0,035 V. All agree.
-- sim.js solve(): series, parallel and battery-across cases are right, the ideal battery is stated, the fuse opens the meter, the 4 mW lamp threshold works with 1–3 cells, and the polarity (red probe on the + side) gives positive readings in every position. The battery symbol has its long plate on the + side.
-- Experiments: initial conditions isolate the varied `kytkenta` (koe-1, koe-2). simState gives ImA, UV and lamppu at those values; the 1280 px screenshot shows 97,8 mA.
-- Predictions: exactly one correct option each, and every distractor's feedback is right and quotes the model values.
-- Kertaus, virhe and tarkistus-1 options and feedback are correct, with one correct option in each.
-- The error-limit formula and its range table are consistent. The manufacturer's limit is kept apart from the total uncertainty (guardrails).
-- error-bands figure is to scale (6000 px/V; 1,47–1,53 and 1,490–1,510).
-- The connections and wrong-connection figures, and the multimeter figure's ranges and jacks, match the text.
-- The model answers (johtopaatos, tarkistus-3: 2 % reduction) and the exit ticket agree with the theory.
-- Scope is inside the FY6 contents. Resistance is introduced qualitatively, ahead of fy6-3.
+- One script recomputed every number from the task text with my own formulas (a series solve with the meter's own resistance; Δx = p·x + n·r). Sim: 97,83 mA, 1,500 V, 3,000 V, 4,49998 V. Ammeter across the lamp: 136,4 mA, lamp 9,09 mA at 1,24 mW < 4 mW, so dark with no fuse. Across the resistor: 272,7 mA, so the fuse blows. Worked example 0,0275 / 0,0095 V; siirto 152 % (mistakes 2 %, 17 %); tark2 6,23 mV (mistakes 4,23 and 24,23); virhe 0,050 V; exit 0,035 V; 4,50 ± 0,04 V. All agree with lesson-answers.py and the text.
+- The changed sim.js: solve() is right for series, parallel and battery-across. A blown fuse leaves the meter open (in series I = 0 and Um = U0; across the lamp the lamp lights again, as the theory says). Rounding and OL are right. The red probe is always on the upstream node, so readings are positive, matching the sign rule and the pysähdy.
+- The model box states ideal cells, the constant lamp resistance (a real filament's resistance rises), the meter resistances, the fuse behaviour and the 4 mW threshold. The readings are called model values.
+- koe-1 and koe-2 lock range and N and vary only the connection; simState gives ImA/UV/lamppu at those values (screenshot 97,8 mA). koe-3 varies the range with N locked.
+- ennuste-1/-2, kertaus, virhe, tarkistus-1: exactly one correct option each; every distractor's feedback is right and its numbers match the model.
+- error-bands is to scale (6000 px/V; ±0,03 V and ±0,010 V bands, ratio 1:3). The connections, wrong-connection and multimeter figures match the text.
+- Rounding: one significant figure, two when the first is 1, the same everywhere. "Noin 150 %" is justified by the reading having one significant figure.
+- Definitions follow the guardrails: virheraja is kept apart from total uncertainty; "sisäenergiaksi" is used, never "lämmöksi"; the current is the same everywhere in an unbranched circuit, explained by charge conservation.
+- Scope is inside FY6. Resistance is only introduced ahead of fy6-3. The low-voltage safety sentence is there.
+- The model answers (johtopäätös; tarkistus-3 about 2 %) and the exit ticket agree with the theory.
