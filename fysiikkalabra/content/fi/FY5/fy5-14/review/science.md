@@ -1,16 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 9565066f8405cb0d
+CONTENT-HASH: 01c53ad511310d23
 
 ## Blocking
 
 ## Polish
-- content/fi/FY5/fy5-14/lesson.md:378 — (carried over from earlier rounds) "mikä sen äänenkorkeus?" asks for a value, but the answer only says what pitch depends on. Fix: ask "mikä määrää sen äänenkorkeuden?" or answer "sama kuin $250\,\text{Hz}$:n äänen".
+- inquiry.json:231 — the spectrum item asks for the "soitetun sävelen" fundamental, but the text says the student sang a vowel. — Write "lauletun sävelen".
+- inquiry.json:258 (fft, step 2) — "vähintään kaksi kertaa" states Nyquist as ≥. Strictly it is more than twice (C). — Optionally "yli kaksi kertaa".
+- glossary.json (huojunta, Doppler-ilmiö) — the glossary has f_h, v_s, v_h where the lesson has f_H, v_L, v_H. — Align the symbols (shared file).
 
 ## Checked
-- Scope: only the diff, inquiry.json activity "Tee itse FFT-kuvaaja": step text "kolmen seuraavan piikin" became "muiden näkyvien piikkien taajuudet (enintään kolme)", and the first self-assessment criterion changed the same way. No numbers, symbols or formulas changed.
-- Physics: the new wording fixes a real contradiction. A tuning fork's spectrum has essentially one peak (the model answer says so), so the old criterion "ainakin kolmen muun piikin" could not be met for one of the two required sounds. "Enintään kolme" fits both the fork (0 further peaks) and the sung vowel (880, 1320, 1760 Hz = 2f, 3f, 4f of 440 Hz, recomputed).
-- Assessment (item 7): the criterion now asks only for what the prompt asks and what the model answer shows; the second criterion ("ovatko piikit perustaajuuden monikertoja") still applies to the sung vowel's peaks.
-- Unchanged context still consistent: Nyquist statement (20 000 samples/s shows up to 10 kHz, well above 1760 Hz), resolution 1/0,1 s = 10 Hz in the model answer.
-- Language versions: fi-easy and en carry the same criterion ("up to three"), so they agree with the Finnish text.
-- Earlier Polish on the "harvennus" figure label: no longer present in lesson.md or figures.py; resolved.
-- Hash run at the start and at the end: 9565066f8405cb0d, unchanged.
+- One script recomputed every number beside lesson-answers.py, and all agree. Example: 30,0 m/s, 341,10 / 285,78 / 55,3 Hz, rise 30 vs fall 25 Hz. Error-spotting: 586/659 Hz. Transfer: 2076,8 Hz, mistakes 1929/2012 Hz. Check 2: 342,9 m/s, mistakes 0,343/686. Beats: 4,0 Hz. Exit ticket: 3 / 438,5 Hz. Retrieval: 0,486 m.
+- sim.js ported to Python: the arrival-time solution for A and B, the front spacing and the glow timing are right. At u = 0/34/102 m/s it gives 444,4/571,4 Hz (source moving) and 440/520 Hz (listener moving), λ_A 0,765/0,595 m. These match every feedback and model answer.
+- Experiments: tila and f0 locked, only u varied (step 2, 34 and 102 reachable). simState holds fA, fB, lamA. u ≤ 150 < v. Model box: still air, one line, constant speed, model values.
+- Doppler: derived from front spacing (source) and meeting rate (listener). Conditions stated: no wind, motion along the line, one mover, v_L < v. Constant pitch at constant speed and the gradual drop at the roadside are said the same way in the misconception text, ennuste-1, the example and the reflection.
+- Every choice item has exactly one correct option, and each distractor's feedback is right.
+- Figures: pressure peaks sit at the compressions; the log-band edges are at 20 Hz and 20 kHz; spectrum peaks at 200–1000 Hz with the largest at 400 Hz; 4 beats per second; Doppler λ_B/λ_A ≈ 1,4/0,6.
+- Timbre, harmonic series, octave and FFT resolution (10 Hz) are right; the fundamental is the peak spacing, not always the tallest peak.
+- The speed-of-sound table and its reasoning, frequency unchanged at a boundary, and the infrasound and ultrasound examples are right.
+- Scope is within FY5 sound; the Doppler formulas are marked Lisätiedoksi.
