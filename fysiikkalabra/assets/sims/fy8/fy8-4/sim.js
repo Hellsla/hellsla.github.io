@@ -133,6 +133,7 @@ new p5((p) => {
         ctx.save(); ctx.beginPath(); ctx.rect(0, y0, 600, y1 - y0); ctx.clip();
         for (let j = 0; j < 4; j++) {
           const rr = r - j * 11 * sk; if (rr <= 2) continue;
+          p.stroke(c[0], c[1], c[2], 34 - j * 7); p.strokeWeight(6 * sk); p.circle(cx, cy, 2 * rr);      // a soft edge round each wavefront
           p.stroke(c[0], c[1], c[2], 150 - j * 32); p.strokeWeight(2 * sk); p.circle(cx, cy, 2 * rr);
         }
         ctx.restore();
@@ -147,20 +148,25 @@ new p5((p) => {
     }
     // the source
     if (selP.value() === 'fotoni') {
-      p.fill(...STEEL); p.stroke(...INKC); p.strokeWeight(2 * sk); p.rect(xc - 34 * sk, ySrc - 22 * sk, 68 * sk, 26 * sk, 4 * sk);
+      metal(xc - 34 * sk, ySrc - 22 * sk, 68 * sk, 26 * sk, 4 * sk, STEEL);
+      p.noFill(); p.stroke(...INKC); p.strokeWeight(2 * sk); p.rect(xc - 34 * sk, ySrc - 22 * sk, 68 * sk, 26 * sk, 4 * sk);
       p.noStroke(); p.fill(...HOTC); p.rect(xc - 6 * sk, ySrc + 2 * sk, 12 * sk, 5 * sk, 2);
+      p.fill(255, 255, 255, 130); p.rect(xc - 4 * sk, ySrc + 3 * sk, 8 * sk, 1.5 * sk, 1);
     } else {
-      p.fill(...STEEL2); p.stroke(...INKC); p.strokeWeight(2 * sk); p.rect(xc - 22 * sk, ySrc - 24 * sk, 44 * sk, 24 * sk, 3 * sk);
+      metal(xc - 22 * sk, ySrc - 24 * sk, 44 * sk, 24 * sk, 3 * sk, STEEL2);
+      p.noFill(); p.stroke(...INKC); p.strokeWeight(2 * sk); p.rect(xc - 22 * sk, ySrc - 24 * sk, 44 * sk, 24 * sk, 3 * sk);
       p.fill(...STEEL); p.triangle(xc - 14 * sk, ySrc, xc + 14 * sk, ySrc, xc, ySrc + 9 * sk);
     }
-    if (q && q.ph < 0.08) { p.noStroke(); p.fill(c[0], c[1], c[2], 200 * (1 - q.ph / 0.08)); p.circle(xc, ySrc + 8 * sk, 14 * sk); }
+    if (q && q.ph < 0.08) glow(xc, ySrc + 8 * sk, 12 * sk, c, 0.9 * (1 - q.ph / 0.08));
     lab(__(selP.value() === 'fotoni' ? 'lbl_lahde_f' : 'lbl_lahde_e'), xc + 44 * sk, ySrc - 2 * sk, 'l', INKC);
     // the slit plate: two gaps; a closed slit is covered by a shutter
     const pl = xc - 150, pr = xc + 150, gw = 9 * sk, th = 8 * sk;
+    grectA(pl + 3 * sk, yPlate + th / 2, pr - pl - 6 * sk, 5 * sk, [[31, 41, 51, 0.16], [31, 41, 51, 0]]);        // the plate's shadow
     p.noStroke(); p.fill(...STEEL2);
     p.rect(pl, yPlate - th / 2, xc - slitDx - gw / 2 - pl, th);
     p.rect(xc - slitDx + gw / 2, yPlate - th / 2, 2 * slitDx - gw, th);
     p.rect(xc + slitDx + gw / 2, yPlate - th / 2, pr - xc - slitDx - gw / 2, th);
+    grectA(pl, yPlate - th / 2, pr - pl, th * 0.45, [[255, 255, 255, 0.42], [255, 255, 255, 0]]);                   // a sheen along the plate
     p.stroke(...INKC); p.strokeWeight(1.5 * sk); p.noFill();
     p.rect(pl, yPlate - th / 2, pr - pl, th);
     for (const s of [-1, 1]) {
@@ -170,15 +176,17 @@ new p5((p) => {
       else { p.fill(255); p.noStroke(); p.rect(gx - gw / 2, yPlate - th / 2, gw, th); }
       if (selR.value() === 'kylla') {                                    // the path lamps beside the slits
         const lit = q && q.ph >= 0.42 && q.h.slit === s;
-        p.fill(...(lit ? LAMP : [255, 255, 255])); p.stroke(...INKC); p.strokeWeight(1.5 * sk);
-        p.circle(gx + s * 16 * sk, yPlate - 14 * sk, 11 * sk);
+        if (lit) glow(gx + s * 16 * sk, yPlate - 14 * sk, 15 * sk, LAMP, 0.75);
+        bulb(gx + s * 16 * sk, yPlate - 14 * sk, 5.5 * sk, lit ? LAMP : [255, 255, 255]);
       }
     }
     lab(__('lbl_raot'), pr + 8 * sk, yPlate + fh * 0.36, 'l', INKC);
     // the screen edge-on
+    grectA(G.gx0, yScreen + 2 * sk, G.gx1 - G.gx0, 5 * sk, [[31, 41, 51, 0.14], [31, 41, 51, 0]]);
     p.stroke(...INKC); p.strokeWeight(4 * sk); p.line(G.gx0, yScreen, G.gx1, yScreen);
     lab(__('lbl_varjostin'), G.gx1, yScreen - 8 * sk, 'r', INKC);
-    if (flash) { p.noStroke(); p.fill(c[0], c[1], c[2], 255 * flash.a); p.circle(X(flash.x), yScreen, 16 * sk); }
+    if (flash) { glow(X(flash.x), yScreen, 15 * sk, c, 0.5 * flash.a); p.noStroke(); p.fill(c[0], c[1], c[2], 255 * flash.a); p.circle(X(flash.x), yScreen, 16 * sk);
+      p.fill(255, 255, 255, 200 * flash.a); p.circle(X(flash.x), yScreen, 6 * sk); }
   }
 
   // --- the screen from the front: every hit as a dot, kept in an off-screen buffer ---
@@ -198,6 +206,8 @@ new p5((p) => {
     p.fill(255); p.stroke(...RULEC); p.strokeWeight(1.5); p.rect(G.gx0, s0, G.gx1 - G.gx0, s1 - s0);
     band(x0, s0, s1);
     p.image(pg, 0, 0, 600, G.H);
+    grectA(G.gx0, s0, G.gx1 - G.gx0, 6 * sk, [[31, 41, 51, 0.09], [31, 41, 51, 0]]);                               // the frame's shadow on the screen
+    grectA(G.gx0 + 3 * sk, s1, G.gx1 - G.gx0 - 6 * sk, 5 * sk, [[31, 41, 51, 0.15], [31, 41, 51, 0]]);
     p.noFill(); p.stroke(...INKC); p.strokeWeight(2 * sk); p.rect(G.gx0, s0, G.gx1 - G.gx0, s1 - s0);
   }
   function band(x0, y0, y1) {                                            // the counting interval x0 ± 0,2 mm
@@ -217,8 +227,11 @@ new p5((p) => {
     for (let v = step; v <= ymax + 1e-9; v += step) p.line(gx0, Y(v), gx1, Y(v));
     band(x0, h0, h1);
     const bw = (gx1 - gx0) / 48;
-    p.fill(...colL()); p.stroke(...col()); p.strokeWeight(1);
-    for (let b = 0; b < 48; b++) if (bins[b] > 0) p.rect(gx0 + b * bw + 1, Y(bins[b]), bw - 2, h1 - Y(bins[b]));
+    const cl = colL(), ct = cl.map((v) => Math.round(v + (255 - v) * 0.45)), cb = cl.map((v, i) => Math.round(v * 0.88 + col()[i] * 0.12));
+    for (let b = 0; b < 48; b++) if (bins[b] > 0) {
+      grectA(gx0 + b * bw + 1, Y(bins[b]), bw - 2, h1 - Y(bins[b]), [[...ct, 1], [...cl, 1], [...cb, 1]]);
+      p.noFill(); p.stroke(...col()); p.strokeWeight(1); p.rect(gx0 + b * bw + 1, Y(bins[b]), bw - 2, h1 - Y(bins[b]));
+    }
     if (N > 0) {                                                          // the model's expectation, dashed
       p.noFill(); p.stroke(...MUTEDC); p.strokeWeight(2 * sk); p.drawingContext.setLineDash([6 * sk, 4 * sk]); p.beginShape();
       for (let b = 0; b < 48; b++) { p.vertex(gx0 + b * bw, Y(exp[b])); p.vertex(gx0 + (b + 1) * bw, Y(exp[b])); }
@@ -244,6 +257,27 @@ new p5((p) => {
     y = Math.min(Math.max(y, 0.8 * fh), G.H - 0.3 * fh);
     p.noStroke(); p.fill(...(colr || INKC)); p.text(s, x0, y);
     labels.push({ s, x0, y0: y - 0.75 * fh, x1: x0 + w, y1: y + 0.25 * fh });
+  }
+  // --- drawing helpers (graphics only) ---
+  function grectA(x, y, w, h, stops) {   // top-to-bottom gradient with alpha
+    if (h <= 0) return;
+    const c = p.drawingContext; c.save(); const gr = c.createLinearGradient(x, y, x, y + h);
+    stops.forEach((s, i) => gr.addColorStop(i / (stops.length - 1), `rgba(${s.join(',')})`));
+    c.fillStyle = gr; c.fillRect(x, y, w, h); c.restore();
+  }
+  function metal(x, y, w, h, r, col0) {   // a housing lit from above
+    const c = p.drawingContext, up = col0.map((v) => Math.round(v + (255 - v) * 0.5)), dn = col0.map((v) => Math.round(v * 0.8));
+    c.save(); const gr = c.createLinearGradient(0, y, 0, y + h); gr.addColorStop(0, `rgb(${up.join(',')})`); gr.addColorStop(0.35, `rgb(${col0.join(',')})`); gr.addColorStop(1, `rgb(${dn.join(',')})`);
+    c.fillStyle = gr; c.beginPath(); c.roundRect(x, y, w, h, r); c.fill(); c.restore();
+  }
+  function glow(x, y, r, col0, a) {
+    const c = p.drawingContext; c.save(); const g = c.createRadialGradient(x, y, r * 0.15, x, y, r);
+    g.addColorStop(0, `rgba(${col0.join(',')},${a})`); g.addColorStop(1, `rgba(${col0.join(',')},0)`); c.fillStyle = g; c.beginPath(); c.arc(x, y, r, 0, 2 * Math.PI); c.fill(); c.restore();
+  }
+  function bulb(x, y, r, col0) {   // a round lamp: glass lit from the upper left, the same outline as before
+    const c = p.drawingContext; c.save(); const g = c.createRadialGradient(x - 0.35 * r, y - 0.35 * r, 0.1 * r, x, y, r);
+    g.addColorStop(0, 'rgb(255,255,255)'); g.addColorStop(0.6, `rgb(${col0.join(',')})`); g.addColorStop(1, `rgb(${col0.map((v) => Math.round(v * 0.86)).join(',')})`);
+    c.fillStyle = g; c.strokeStyle = `rgb(${INKC.join(',')})`; c.lineWidth = 1.5 * sk; c.beginPath(); c.arc(x, y, r, 0, 2 * Math.PI); c.fill(); c.stroke(); c.restore();
   }
   function grect(x, y, w, h, stops) {
     const c = p.drawingContext; c.save(); const gr = c.createLinearGradient(x, y, x, y + h);
