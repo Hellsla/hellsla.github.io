@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: ccb94ba943074959
+CONTENT-HASH: 2c42dfb495b62892
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] fig-2..5 at 390 px — the option figures are drawn at about 274 px wide, so their labels ($3{,}0\,\text{cm}$, $\overline{F}_0$) are about 10 px; legible but small. The figures are teacher-approved, so only a note; a wider box in the shared option layout would help.
-- [Minor] hero (fig-1) — the balloon floats beside the table and is not on the wall, although the Miksi question is about sticking to a wall; teacher-approved, note only (carried over from round 1).
+- [Minor] sim-390 — the lower edge of the new room-gradient strip ends in a faint shadow right above the graph; subtle but it makes the canvas look slightly split in two. Optional: weaken the shadow.
+- [Minor] fig-2..5 at 390 px — option-figure labels are small (carried over, teacher-approved).
 
 ## Checked
-- Delta: inquiry.json, Ennuste 1's four options each got a figure (opt-half, opt-quarter, opt-same, opt-slight) and "layout": "figures"; also check-graph, approved by the teacher.
-- Opened stage-ennusta-390-1/-2/-3, open-ennusta-1280-1/-2, fig-2-390 and fig-4-390.
-- 390 px: the options are whole rows in one column, each with its figure under the text, no clipping or overflow. 1280 px: a 2×2 grid of equal-height cards, readable; Ennuste 2 and 3 are unchanged and intact.
-- The figures show the dashed starting situation with $\overline{F}_0$ in grey and the new situation with $\overline{F}$ in red (force colour kept). The arrow lengths match each option's claim (about equal, 1/2, equal, 1/4) and the distance is labelled $6{,}0\,\text{cm}$. Each figure depicts its own option, so none reveals the answer beyond the option text.
+- Delta (sim.js, canvas drawing only): opened docs/audits/2026-12-19-sim-grafiikka-fy6/fy6-10-ennen-jalkeen.png (before/after at 360, 390, 1280 px, three states), review/shots/fy6-10-sim-390.png and fy6-10-lab-1280.png.
+- Same layout, labels, axes, ticks, units and data points before and after; no clipping or overflow. Force arrows stay red with the white edge and a sharp head; the length is still readable, and the break mark on long arrows is intact.
+- The present-reading point is now a shaded ball with a halo and is clearly distinct from the black recorded points. Spheres (shaded tint, dark rim, plus/minus signs) are still legible, the field lines and the +/- colours are unchanged, and the bench and glass stands are fine. The warm background does not reduce contrast of the labels.
 - Hash was the same at the start and at the end.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4
