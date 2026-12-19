@@ -1,18 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: ef6cfe4752737c5c
+CONTENT-HASH: 33e1b59b3ec92686
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] sim-1280 — the "F" label sits against the ground symbol at the lower left and the grey meter lead runs close to the node labels. Add a small offset to the F label.
-- [Minor] sim-1280 — the red and grey meter leads cross the R3 branch and the I3 label area. They stay readable. A shorter route would be tidier.
-- [Minor] sim-390, EN — the readout wraps "I3 = 0.133 A" onto a second line. It is acceptable; a slightly smaller gap would keep it on one line.
+- [Minor] lesson.md line 102 — "is equal to the drops of the resistors, $3.0\,\text{V}$ and $6.0\,\text{V}$, together" reads slightly stiff. Suggested: "is equal to the sum of the drops across the resistors, $3.0\,\text{V}$ and $6.0\,\text{V}$".
+- [Minor] sim-390 (round 1, unchanged) — the readout still wraps "I3 = 0.133 A" onto a second line. Acceptable.
 
 ## Checked
-- Delta (simulation code changed): sim-390 and sim-1280 (initial state, English).
-- docs/audits/2026-12-19-sim-grafiikka-fy6/fy6-5-ennen-jalkeen.png: before and after at 360, 390 and 1280 px, in the initial, zero-point-B and point-E states. The after circuit is the same drawing. Labels, potential graph and highlighted loop survive.
-- fy6-5-en-390.png: Finnish and English pages side by side. Decimal comma in fi and decimal point in en are both correct. Nothing is clipped, and the controls and readout are legible.
-- Figures and exercises were not re-opened, because the diff does not touch them.
+- Delta. fy6-5-en-390.png (audit composite, fi and en side by side): decimal comma in fi and decimal point in en are both correct. Circuit, potential graph, controls and readout are legible and nothing is clipped.
+- review/shots: sim-390, fig-5-390 and fig-6-390. Fig 6 matches the reworded line 102, with +9.0 V, −3.0 V and −6.0 V, units, and the same colours as the circuit figure.
+- Line 70, "two loops through the source": clear, and it fixes the loop count. Math is LaTeX with units and thin spaces, and the numbers use decimal points.
+- I did not open the exercises or the other stages, because the diff does not touch them.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish (English text) 4 · accessibility 5

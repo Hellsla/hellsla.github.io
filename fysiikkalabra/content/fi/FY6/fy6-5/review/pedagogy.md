@@ -1,23 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: f1df014e8dfbce81
+CONTENT-HASH: 43181d39726aa6af
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- lesson.md "Yleinen virhekäsitys" — three misconceptions in one paragraph, a dense block on a phone — split into a short list, one item each.
-- inquiry.json ennuste-1 — the prompt gives no source voltage, so the student cannot reason from "same voltage across branches" before the experiment; add "haarojen yli on sama jännite" as a hint or leave it for the feedback (it is in the feedback now; acceptable, but the wording of the correct option already carries the answer's two halves).
-- inquiry.json hook question "Mikä ratkaisee, kulkeeko ... virtaa" is abstract; "Miksi lintu ei saa sähköiskua?" would invite a first guess more easily.
-- inquiry.json koe-1 intro — "Kumpaan haaraan kulkee suurempi virta?" repeats the prediction's own wording; fine, but a column to compute I₂+I₃ would save the student a step (the sim shows the loop sum only for voltages).
-- lesson.md "Lintu johdolla" — "ei ole vertailukelpoinen" is stiff; e.g. "Ihmiseen tämä ei päde: ..."
+- None required. The potential graph's own labels may still show signed values (-3,0 V, -6,0 V). The text now uses unsigned magnitudes ("laskut 3,0 V ja 6,0 V yhteensä"), which is correct and matches the graph's description.
 
 ## Checked
-- Path: virtalaki, potentiaali, jännitelaki, potentiaalikuvaaja cover the slot's goals including the täsmennykset; hook (bird) is closed by the bird section, reflect and the transfer task (1,9 mV).
-- Predictions are refutable: ennuste-1 by koe-1 (R3 varied, 3 values, I2+I3 vs I1), ennuste-2 by koe-2 (probe varied, nollakohta locked); wrong options each carry a repairing feedback.
-- Figures junction-q and circuit-q (captures 360-390 px) show the set-up and give no values of the answer; junction-q has "?" labels, circuit-q no potentials.
-- Simulation at 390 px: circuit, blue potential numbers, loop graph with red dashed probe level and readout are legible and fit; controls clear; model assumptions behind named boxes.
-- Worked example is staged one step per stage, with sanity check using both laws; differs from the lesson figure values (12 V, 20/60/30 Ω).
-- Etsi virhe targets the real misconception (using source voltage for a branch); the transfer task has three hints and unit-slip feedback.
-- Checks: concept check tests "resistor consumes current" with misconception distractors; nollakohta numeric tests invariance of U; explain criteria are observable.
-- Exit ticket tests both laws; workload fits one lesson (koe-3, reflect, check 3 optional).
-- Finnish reads correctly; case after number+unit correct; glossary terms used.
+- Delta only: the two reworded sentences (line 70, line 102) and what they touch.
+- Line 70: "kaksi lähteen kautta kulkevaa silmukkaa" removes the ambiguity about the third loop (R2-R3). It stays consistent with the figure and the following sentence (9,0 V = 3,0 V + 6,0 V in both loops). No answer is disclosed early and no jump is added.
+- Line 102: the source's rise 9,0 V equals the resistors' drops 3,0 V and 6,0 V together. This is clearer for a student reading the graph, and the wording is correct Finnish. It stays in step with the graph's aria-label.
+- Hash identical at start and end.

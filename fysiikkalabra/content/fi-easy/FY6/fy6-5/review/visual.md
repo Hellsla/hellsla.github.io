@@ -1,20 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 1486e60c2f055208
+CONTENT-HASH: be064ec846c26a0c
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] Simulation at 1280 px, point F — the earth symbol and the label F sit close together at the lower left. This was the same before the change, so it is not new. Move the label a few pixels right.
-- [Minor] Simulation canvas, shadows and glow — the new shading is subtle and stays within the figure palette. The bench shading is faint on the graph paper. No action is needed.
+- [Minor] fy6-5-sim-390 — the voltmeter's probe wire runs along the canvas's right edge and over the top, so at 390 px it sits against the border and the circuit is small — leave the probe wire a few px of margin, or route it nearer the circuit.
+- [Minor] fy6-5-sim-390 — the controls (R3 slider with the Mittauskohta menu beside it) wrap unevenly; the same row is tidy at 1280 px — optional.
 
 ## Checked
-- Delta (sim.js, canvas drawing only): I opened docs/audits/2026-12-19-sim-grafiikka-fy6/fy6-5-ennen-jalkeen.png. It shows before and after at 360, 390 and 1280 px, for the default state, a different zero point and a different probe point.
-- I opened fy6-5-sim-390 and fy6-5-sim-1280, the packet's captures of the initial state.
-- The labels in the new canvas stay legible. They are KaTeX labels such as $V_A = 9{,}0\,\text{V}$, and no label is clipped or overlapping.
-- The resistors have a soft gradient and a shadow, and their outlines are as before. The probe point, meter and leads are shaded and still distinct. The red probe lead is still red and the black one is still dark, so the probe lead remains identifiable.
-- The current arrowheads now have a white edge and are crisper. The potential graph has a soft glow and a halo round the probe. The data points, the dashed reference line and the axes are unchanged and stay clear.
-- No text, formula, control or readout changed, so the typography and Finnish are as in the passed version. I did not open the other captures, because the diff does not touch them.
+- Delta: sim-1280 and sim-390 (new graphics: circuit, potentials, graph, readout, controls), fig-6-390 (potential graph), theory-1280-2 (reworded sentences on lines 70 and 102 as rendered).
+- The "jotka kulkevat lähteen kautta" and "laskut ... yhteensä" wording is fluent, and the KaTeX values with units (9,0 V, 3,0 V, 6,0 V) render correctly. The graph labels (+9,0 V, −3,0 V, −6,0 V) agree with the text.
+- Current vs previous colours: current blue, potentials blue, no clipping in the 1280 px view.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 5 · accessibility 4

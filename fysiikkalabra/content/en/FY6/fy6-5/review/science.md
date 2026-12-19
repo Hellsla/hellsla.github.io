@@ -1,20 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: ef6cfe4752737c5c
+CONTENT-HASH: 33e1b59b3ec92686
 
 ## Blocking
 
 ## Polish
-- inquiry.json:kertaus — the distractor $500\,\text{A}$ comes from $R : U$, whose unit is Ω/V, not A. Its feedback could add that the unit does not even come out as amperes. This is a teaching point, not an error.
-- lesson.md "A bird on a wire" — "danger would arise only if it touched another wire or a pylon" is a fair simplification (C) for small birds. A large bird can also cause a flashover across the gap without touching. Leaving it out is fine at this level.
 
 ## Checked
-- Recomputed in one script with my own formulas: sim defaults (R23 = 20 Ω, I1 = 0.30 A, U1 = 3.0 V, V_B = 6.0 V, I2/I3 = 0.20/0.10 A), the experiment 1 rows (R3 = 30/60/120 Ω), experiment 3 (V_A = 3.0 V, V_F = −6.0 V), the worked example (0.30 A, 6.0 V, 0.20 A), prediction 1, Find the error (sum 0.45 A), siirto 1.92 mV and its mistakes 192 and 1920 mV, check 2 (3.0 V; mistakes 15 and 9), kertaus 2.0 mA and its distractors, and the exit ticket (0.15 A, 3.5 V). Every value agrees with lesson-answers.py and the text.
-- Definitions of potential, voltage as a potential difference, junction, loop and both Kirchhoff laws match the glossary. Every sign convention for ΔV (source +U, resistor ∓RI, wire 0) is correct.
-- Conditions are stated where they are used: ideal source, wires with no resistance, steady currents for the current law, one source in the "source voltage = sum of resistor voltages" statement, and a voltmeter that draws no current (sim model box).
-- Causality: the current law comes from conservation of charge. A resistor changes electrical energy into internal energy that leaves as heat (the guardrail wording), and current is not used up in it.
-- Potential graph: the vertical axis really is to scale (20 px/V). The rise falls in the U band, the 3.0 V and 6.0 V drops fall in the R1 and R2 bands, and the wire segments are horizontal.
-- Figures: the junction arrow widths are proportional to 0.30/0.20/0.10 A. The circuit figure's potentials at A–F are correct, and R2 sits in the B–E branch, which matches the graph's loop.
-- sim.js implements the stated model exactly: phi, the zero-point shift, sumLoop = 0, and the graph path F→U→A→R1→B→R2→E→F. simState provides I1, I2, I3, Vp, VA, VB, VF and U1 for all three experiments.
-- Experiments: experiment 1 varies only R3 (U, R1, R2 locked), experiment 2 only the probe, experiment 3 only the zero point. Each setup isolates its variable.
-- Predictions, Find the error and check 1 each have exactly one correct option. Every distractor's feedback names the actual misconception with correct numbers.
-- Model answers (conclusion, check 3) and the bird-on-a-wire reasoning (millivolts between the feet, current law) agree with the theory and the summary. Everything is within the FY6 contents (Kirchhoff's laws, potential, branching circuits).
+- Delta only: lesson.md, the two sentences reworded since 0976e57589 ("two loops through the source"; the rise of the source equals the two drops together, without signs).
+- "Two loops through the source" is exact. The figure's circuit (source, R1, then R2 parallel with R3) has three loops: source–R1–R2, source–R1–R3, and R2–R3. Only the first two contain the source. The added qualifier fixes the old wording, which miscounted the loops (the round 1 fi-easy finding).
+- The rest of that paragraph still holds for both loops through the source: 9.0 V = 3.0 V (R1) + 6.0 V (branch). That is why the parallel branches have the same voltage.
+- Recomputed with my own formulas: R23 = 20 Ω, I1 = 0.30 A, U1 = 3.0 V, U23 = 6.0 V, 3.0 + 6.0 = 9.0 V. These agree with the sentence, the figure's potentials (9.0, 6.0 and 0 V) and the potential graph.
+- The unsigned wording ("rise … equals the drops … together") is physically equivalent to the signed loop sum +9.0 − 3.0 − 6.0 = 0 V. It agrees with the voltage-law statement two paragraphs earlier and with the graph's aria-label ("the sum of the rises and drops is zero"). No sign or magnitude is wrong.
+- The traversal direction in the sentence (F → source → R1 → R2 → F) still matches the graph path. Nothing else in the lesson depends on the changed words.
+- Content hash 33e1b59b3ec92686 was the same at the start and the end of the review.
