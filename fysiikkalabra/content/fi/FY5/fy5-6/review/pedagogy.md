@@ -1,22 +1,24 @@
 VERDICT: PASS
-CONTENT-HASH: 68a65b634bef8e58
+CONTENT-HASH: 4c081d3d12c30a93
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- Ennuste 1 and 2: the wrong-option feedback quotes model values (155 km, 7,67 km/s) and is gated behind the experiment. This is right. The word "hieman" in Ennuste 1 ("hieman pienempi") sits beside a 7,00 km/s test, which is a bigger gap. Consider "pienempi".
-- Koe 2 has no numeric question of its own. The conclusion `explain` (after koe-1 and koe-2) covers it, so this is acceptable. A short "kumpi tulos yllätti?" line would make the table matter more.
-- Koe 1 intro lists 7,60/8,00/7,70 km/s. This gives the search a start, and the hints leave the final bisection to the student. Fine; the 3rd hint hands over the formula only after two attempts.
-- Ennuste 3 "Keskipakoisvoima" option is a real misconception. Its feedback repairs it through the net force, not by restating the answer.
+- inquiry.json (ennuste-1, ennuste-2) — the feedback of the wrong options quotes numbers (155 km, 7,67 km/s, 3,65 MN) that the student has only if they ran the experiment. The reveal is gated by `min` 2, so this is fine, but ennuste-2's wrong-option feedback restates the answer rather than leading the student back to the table. Fix: open with "Katso koe 2:n taulukosta, muuttuiko kiertoaika" before the numbers.
+- lesson.md:172 — "Astronauttiin ... vaikuttaa siis noin $605\,\text{N}$:n paino eli Maan gravitaatiovoima $F$" — "paino" and "gravitaatiovoima" are given as the same thing without saying so beforehand. Fix: "(paino) eli Maan gravitaatiovoima".
+- lesson.md:213 — the Moon/Earth centre-of-mass remark (0,5 %) is beyond the slot; the sentence could be cut or marked as optional.
+- inquiry.json (koe-1) — the numeric answer has a tolerance of 0,001, which also allows 7,671; the student cannot enter 7,67 by experiment more precisely than 0,01 km/s. Not a fault in practice, but the hint should say "kahdella desimaalilla" in the first hint.
+- Workload is at the upper end (3 predictions, 2 experiments, data, 3 checks, exit ticket). The optional items (kertaus, virhe, pohdi) keep the core path at one lesson.
 
 ## Checked
-- Learning path: hook, optional retrieval, three predictions (two refuted by koe-1/koe-2, the third by the theory reveal), sim, two experiments, conclusion, theory, example, error-spotting, transfer (Hubble), exercises, three checks, exit ticket. It fits one hour. It covers the slot's goals (circular-orbit model, weightlessness, when the model holds).
-- Experiments can refute the predictions: koe-1 locks h and m, varies v, and measures hmin/hmax; the result emerges from Verlet integration, not from the formula. koe-2 locks h and v, varies m, and shows F changing while the orbit stays the same.
-- Sim at 390 px (capture) and 1280 px (lab capture): graph of h against angle, uncluttered, readouts in plain text, named boxes (Käyttöohje, Mallin oletukset, Laskennan selitys) in place. Wide layout puts the experiments beside the sim.
-- Figures: the paino figure has a force diagram with F and N and a in a different colour (orange), and the description gives the data without the answer. The prediction option figures are legible at 390 px.
-- Example is staged (<!-- vaihe -->), with a reasonableness check. Common mistakes (h instead of r, mass, "keskipakoisvoima") are real. The Etsi virhe distractors each have their own feedback.
-- Tarkista: concept check with misconception distractors (1/4, 2x, equal); numeric check (Phobos); a drawn force diagram with observable criteria (check 3).
-- Force diagrams: `draw: true` task present. The solution puts the diagram before the equation.
-- Finnish terms are correct (kiertorata, satelliitti, painottomuus); no angular quantities used, in line with the scope.
-- Exit ticket matches the goals (weightlessness; limit of the circular model).
+- Learning path: the hook question (what keeps ISS up, why astronauts float) is answered in Ydinajatus and Painottomuus, and the exit ticket tests it again. It stays inside the slot: no Kepler, no potential energy, no ω.
+- Predictions are separate from their evidence. Each experiment can refute its prediction: koe-1 refutes "straight down" and "smaller circle", koe-2 refutes the mass dependence, and ennuste-3 reveals after the theory section.
+- Variable control is clean: koe-1 locks h and m and varies v; koe-2 locks h and v and varies m. The sim emerges from a numerical integration and is not drawn from a formula.
+- Wrong-option feedback names the misconception (the "keskipakoisvoima" and "no gravity in space" options are repaired with evidence).
+- Figures: the paino capture is legible (F, N and a in separate colours, labelled); the sim at 390 px has its readout and a collapsed model box, and nothing is clipped. The theory figures do not give away the predictions.
+- Worked example has seven stages with one step each, including units and a sanity check. It differs from the koe-1 and siirto tasks.
+- Transfer task (Hubble altitude) has three hints, the r versus h mistake feedback and a full solution.
+- Tarkista: the concept check (v scaling) has misconception distractors; the drawing task has observable criteria and a model answer.
+- Finnish: the case after number+unit is correct ($420\,\text{km}$:n, $2\,\text{h}$:ssa), and the glossary terms are used consistently.
+- Exercises were not judged (reviewed apart).
