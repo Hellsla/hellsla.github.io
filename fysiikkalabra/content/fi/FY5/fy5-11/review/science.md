@@ -1,21 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 3b91e736d1ed8efb
+CONTENT-HASH: 4002b072615a7fce
 
 ## Blocking
 
 ## Polish
-- inquiry.json ennuste-3, johtopaatos — the feedback and model answer quote the spreading angle as $8{,}7^\circ$, $17{,}6^\circ$ (and lesson-answers $37{,}4^\circ$), but the sim's readout rounds θ to whole degrees (`tx(theta, 0)`: the student records $9^\circ$, $18^\circ$, $37^\circ$) — quote the values as the readout shows them, or show θ to one decimal in the readout.
-- lesson.md:174 (caption of ripple-model-single-slit) — says the gap is "aallonpituuden levyinen" and the wave spreads "koko alueelle", while the text (lesson.md:166) and the sim reserve whole-area spreading for $b < \lambda$ (at $b = \lambda$ the model gives θ ≈ 37°, far-field amplitude zero at 90°) — say "suunnilleen aallonpituuden levyinen" and "leviää laajalle" or note the decreasing amplitude to the sides (the caption already half-says it).
-- lesson-answers.py:797 — comment says the obstacle amplitude for $b = 8{,}0\,\text{cm}$ is 30 %, the code gives 32,6 % (my continuous Kirchhoff integral 32,5 %) — fix the comment (not shown to students).
+- assets/sims/fy5/fy5-11/sim.js:106 — the rako readout still shows θ in whole degrees (`tx(theta, 0)`: 9°, 18°), while ennuste-3 feedback and the johtopaatos model answer quote 8,7° and 17,6° (carried from round 1). Fix: show one decimal, or quote 9° and 18°.
 
 ## Checked
-- One script recomputed every inquiry, example, exit-ticket and lesson-answers number with own formulas: kertaus 20 m and both distractor values with their unit arguments; ennuste-1/koe-1 60°; siirto 55° with the corner-reflector 180° check; tarkistus-2 λ = 3,0 cm, b/λ = 1,5, mistakes 150 and 0,00135; esimerkki 50°/50°/40°; exit ticket 65°.
-- Sim diffraction angles against the continuous single-slit result |sinc| = ½ (8,7; 17,6; 37,1; 90; 11,6; 23,7°): the λ/8 discrete sum agrees within 0,3°; Babinet obstacle amplitudes agree with a fine continuous integral (84, 71, 32 %).
-- sim.js: 2D Kirchhoff kernel $e^{i(kr-\pi/4)}/\sqrt{\lambda r}$ correctly normalised (plane wave recovered for an open aperture); reflected crests meet incident crests on the wall; wavelet radii from wall points are the right phase delay; image-pulse rope model gives −3,0/+3,0 cm and the free end's 2A.
-- Limits stated in `model`: no reflection from the barrier drawn, uniform depth, magnified rope amplitude, model values.
-- Experiments: koe-1, koe-3, koe-4 lock tila and the other parameter; simState carries beta, pinta, yh, suhde, theta at those values (yh null until t ≥ 3 s, as the howto says).
-- Each choice has exactly one correct option; distractor feedback physics right (rigid wall does no work, amplitude does not change direction, b/λ governs spreading).
-- Huygens derivation of β = α (RHS congruence of ABC and CDA) and the angle-transfer argument in the example are sound.
-- Rope reflection mechanism (third law at the fixed end, frictionless ring at the free end) is the right level (C).
-- Speech wavelength ~1 m for the doorway claim: f 100–1000 Hz gives 0,3–3 m, fine.
-- Scope: reflection, Huygens, diffraction within FY5 central contents and the slot's täsmennys; no interference formulas.
+- inquiry.json koe-3 intro "jonka sisällä aalto on voimakas kaukana raosta": correct and more exact than before. The sim's dashed lines (sim.js:244) are drawn at `theta = thetaHalf(b, λ)`, the far-field half-amplitude angle (sim.js:11, 31). Near the slit the field does not yet have that angular shape, so the added "kaukana raosta" states the condition the angle needs.
+- lesson.md:64 ripple-model caption "heikompi ja heikkenee sivuille päin": recomputed the single-slit far-field amplitude sin(π b sinθ/λ)/(π b sinθ/λ) for b = λ. It falls steadily from 1 at 0° to 0 at 90° (0,95 / 0,64 / 0,28 / 0,06 at 10/30/50/70°), and the half-amplitude angle is ≈ 37°, matching the sim's 37,4° at b = λ. The claim is right and agrees with the theory and the sim. The contrast caveat and the "no reflected wave" note remain.
+- The two changed sentences contain no numbers or symbols. Nothing else in the lesson depends on them; predictions, feedback and experiment setups are unchanged from the version I passed.
+- Content hash 4002b072615a7fce at the start and at the end.
