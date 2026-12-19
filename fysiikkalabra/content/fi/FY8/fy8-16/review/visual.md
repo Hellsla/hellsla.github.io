@@ -1,12 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: d32b93f2ff835e04
+CONTENT-HASH: 86d1f9a6940cf4e2
 
 ## Blocking
 
-
 ## Polish
-- [Minor] Ennusta figure cards — the graphs of neighbouring cards start at different heights because the option texts differ in length, so the two columns do not line up — align the figures to the card bottom in the shared component.
-- [Minor] Ennusta figure cards (all widths) — the sketches are qualitative and say so only in the alt text — acceptable; no change needed unless the teacher wants a visible 'suuntaa-antava' note.
+- [Minor] sim-390 — at 390 px the H₀ slider label and track sit beside the galaxy select, leaving the control order slightly uneven; no action needed.
 
 ## Checked
-batch delta review: opened open-ennusta-1280 and the four option figures (fig-2..5-390) or stage-ennusta-390; labels are LaTeX, axes and arrows consistent, nothing clipped; no 360 px capture exists in the shots, so 360 px was not inspected separately (390 px is the nearest capture).
+- Delta: only sim.js drawing code changed. Opened docs/audits/2026-12-19-sim-grafiikka-fy8/fy8-16-ennen-jalkeen.png (before/after at 360, 390, 1280 px, four states), review/shots/fy8-16-sim-390.png and fy8-16-sim-1280.png.
+- After: galaxy field, spectra with the Hα line and dashed link, and the v–d graph are crisp and not clipped. Axes carry quantity and unit, labels are LaTeX, data points (orange) are distinct from the fitted line (dark), and the selected galaxy is circled. The red wave path is consistent across states.
+- Readout, controls and the surrounding layout survived. No 360 px page capture beyond the audit image.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4
