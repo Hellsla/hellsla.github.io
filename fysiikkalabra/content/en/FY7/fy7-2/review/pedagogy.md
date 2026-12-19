@@ -1,24 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 3c64f8e7836feef7
+CONTENT-HASH: c66a512ca3491c7f
 
 ## Blocking
-(none)
 
 ## Polish
-- inquiry.json (simulaatio howto; sim 390/1280 captures) — the unlabelled "normal" pace dropdown sits beside the "Speed v" slider, and the howto calls the pace control "Speed", so a student may confuse it with the particle speed v — name it "Animation pace" or "Slow motion" in the howto and label.
-- lesson.md "Particle accelerator" — the text says the radius is kept constant by raising B (synchrotron), but the photo is a cyclotron, where the radius grows each turn; one sentence in the caption saying so avoids a muddle.
-- inquiry.json virhe, second option feedback — display math ($$...$$) in the middle of a sentence; put the conversion after the sentence or inline.
-- inquiry.json tarkistus-3 hint 3 — substitutes every number, so the last hint is almost the solution; stop at "remember q = 2e".
-- Worked example has no figure of the semicircle with selector and slit; the stages would be easier to follow with the spectrometer figure beside stage 2.
+- inquiry.json (simulation `howto`) — the sim has a control called "Speed" (animation pace) next to the particle's speed $v$, and experiment 1 varies speed $v$; a student may touch the wrong one. The howto does say so, but a name such as "Animation speed" would remove the risk — rename the control label.
+- inquiry.json ennuste-1 — the prediction's wrong-option feedback quotes the semicircle and "returned to the detector", which only fits a run in which the particle comes back; it is fine after the commitment, but "after the experiment" is clearer than "the values of the model contradict this" for a student who has not yet launched — optional rewording.
+- inquiry.json ennuste-2 — the first wrong option ("the radius halves, because a greater force acts") has a feedback that says "the force does double" and then argues from mv²/r; one more sentence connecting it to the fixed force and the larger turning needed would help weaker students.
+- inquiry.json siirto/virhe — both rest on the same ½mv² slip as the refresher; the second use adds little. Consider a different error (for example using $d$ as $r$).
 
 ## Checked
-- Path: prior (FY6 field, W = qU; fy7-1 B; circular motion) is enough; the slot's goals covered (F = qvB, circle, selector, spectrometer, accelerator), nothing extra; the hook question is answered in the mass spectrometer text and the reflect item.
-- Predictions 1-3 are arguable before evidence; each wrong option's feedback repairs its misconception; experiments 1 and 2 lock the right parameters and can refute every option (values 10.4 and 20.9 cm, deflection 0, F_m 24 and 48 fN recomputed and correct).
-- Experiment 2 lets the student see charge and mass cancel (alpha, proton, H-minus) before the selector theory.
-- Right-hand rule, field direction and sign of charge are consistent across figure, sim and the tarkistus-2 figure; that figure is needed to answer and legible at 332 px.
-- Worked example: seven stages, symbolic before numeric, numbers recomputed (24.9 cm, 3.32e-26 kg, 20.0 u, neon-22 at 27.4 cm).
-- Transfer task (0.225 T), Find the error and the mistake values (0.159, 0.00712) recomputed and real.
-- Checks test concepts with misconception distractors; explain criteria are observable and match the prompt; exit ticket tests selector and sign/mass of the radius.
-- Sim at 390 px: controls and readout clear, text behind the three boxes; 1280 px lab layout good.
-- Workload fits one lesson (core path 3 predictions, 2 experiments; extras optional).
-- The exercise set is out of scope for this packet.
+- Round 1 Blocking (experiment 1 title "only the direction changes") is fixed: the title now matches the intro, the Initial/Kept constant/Varied box and the capture (speed varied, rest locked).
+- Learning path: hook (carbon-14 vs carbon-12) is answered by r = mv/(|q|B), the example and the reflect item; slot goals met, nothing beyond.
+- Predictions 1–3 can be refuted by the experiments (speed unchanged, d doubles 10.4 to 20.9 cm, deflection 0 for the alpha particle); each option has its own repairing feedback.
+- Variable control: locked parameters match the varied one in both experiments; min 2 records fit the predictions' reveal.
+- Theory figures and photos sit beside their paragraphs; descriptions give the data; the r-graph states radius, not diameter.
+- Worked example is staged one step per stage (given, principle, formula, units, substitution, result, reasonableness).
+- Checks: concept distractors are real misconceptions; the figure task (track-sign) needs the figure; explain criteria are observable.
+- Exit ticket tests v = E/B and the sign/mass dependence of the path.
+- Phone capture of experiment 1 at 390 px: nothing clipped, controls and readout legible.
+- Workload fits one lesson (retrieval, reflect, and fourth check are optional).

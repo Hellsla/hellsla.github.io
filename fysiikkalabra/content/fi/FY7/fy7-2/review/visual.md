@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 32dcebf9bf6b5d61
+CONTENT-HASH: 07b337aa5130495a
 
 ## Blocking
 
 ## Polish
-- [Minor] fy7-2-fig-5 / fig-11 — earlier polish still open: label $B_2$ touches the detector box's edge, and "B paperiin" sits on the frame edge. Move both a few px inward.
-- [Minor] sim.js speed select — "Nopeus" can be confused with the velocity arrow; "Animaation vauhti" would be unambiguous.
+- [Minor] simulation canvas at 390 px — the $\overline{v}$ and $\overline{F}_\text{m}$ labels sit on the dense mark grid, partly over marks (unchanged by this diff) — optional: shrink or offset the label further from the marks.
 
 ## Checked
-Delta review. The diff is one recaptioned photo. Opened fy7-2-theory-1280-3 and fy7-2-theory-1280-4. The photo (Berkeley cyclotron) sits beside the accelerator paragraph at about 280 px wide. The new caption wraps cleanly, is clear of the source line and is legible. The surrounding layout is intact: the paragraph, the figure above it and the closed boxes below. The alt text is unchanged and still describes the picture. The caption is fluent Finnish: "kierreradalle, jonka säde kasvaa vauhdin mukana; kenttä pysyy samana; kahdesti kierroksella" reads naturally. For science: the caption says the radius grows and the field stays constant, whereas the paragraph above describes a ring accelerator with a constant radius and a growing field. The caption is about the cyclotron, so the two are consistent, but the science reviewer may want to confirm.
+- Delta (only sim.js drawing code changed): extra-fy7-2-jalkeen-osuma-1280, -matkalla-390, -nopeusvalitsin-1280, -vetyioni-E-390, -sisaan-alfa-1280, -alku-390; this language's own fy7-2-sim-390 and fy7-2-sim-1280 (page layout, controls, readouts intact).
+- Not re-judged: text, formulas and exercises (unchanged; only the canvas drawing changed).
+- Colours kept: force red, velocity blue, field marks green, electric field lines brown; arrows gain a white edge and stay legible over the grid and marks. Wake, particle glow, detector hit glow, plates and glass shading are subtle and hide no information; the particle sign, path, ticks and axis numbers stay readable.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4
