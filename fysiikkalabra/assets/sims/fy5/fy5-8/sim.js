@@ -118,7 +118,7 @@ new p5((p) => {
     grect(rf + 8, cy - 4, 40, 22, [[246, 222, 170], HANDC, [208, 172, 108]], 9); grect(rf + 44, cy - 1, 34, 16, [[246, 222, 170], HANDC, [208, 172, 108]], 5);
     p.noFill(); p.rect(rf + 8, cy - 4, 40, 22, 9); p.rect(rf + 44, cy - 1, 34, 16, 5);
     p.noStroke(); p.fill(...HANDC); p.rect(rf + 42, cy + 0.5, 8, 13);                                    // the wrist joins the hand
-    p.strokeWeight(1.2); for (let i = 1; i < 4; i++) p.line(rf + 8 + i * 9, cy - 1, rf + 8 + i * 9, cy + 6);
+    p.stroke(...INKC); p.strokeWeight(1.2); for (let i = 1; i < 4; i++) p.line(rf + 8 + i * 9, cy - 1, rf + 8 + i * 9, cy + 6);
     // the position x: a thin ink dimension arrow from the equilibrium position to the cart's centre (not a force)
     if (Math.abs(M.x) >= 0.005) {
       p.stroke(...INKC); p.strokeWeight(1.5 * S); p.line(X0, dimY - 6, X0, dimY + 6);
