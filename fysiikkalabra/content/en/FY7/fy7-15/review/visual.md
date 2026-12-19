@@ -1,10 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 9ace94216814e81f
+CONTENT-HASH: 44af3dc214be056a
+
 ## Blocking
-(none)
+
 ## Polish
-(none)
-## Vanhan sisällön löydökset
-(none found in the captures; old content is untouched by this change)
+
 ## Checked
-batch delta review: the new "Stop and think" blocks (```pysahdy) rendered at 390 px with the answer open (aside, question, Answer summary, answer text and aligned calculation rows): no clipping or horizontal overflow (page scrollWidth 390), maths in KaTeX with units upright and a thin space, decimal point and \cdot/colon notation as the English text uses, fluent wording, block placed right after the paragraph it tests; listed figure captures and fig-row unchanged in layout. The third block sits inside the closed optional box on the Malus's law measurement, so it is not visible until that box is opened; that is by design. Hash identical at start and end.
+- Delta: only the sim's drawing code changed (gradients, glow, shadows). Opened this language's fy7-15-sim-390 and fy7-15-sim-1280, plus the Finnish extra captures jalkeen-koko-fi-1280, jalkeen-alku-390, jalkeen-kolme-30-60-120-390, jalkeen-kolme-0-45-90-390 and ennen-kolme-30-60-120-390 for comparison.
+- Labels, percentages, readout and controls are unchanged and legible; the glow, shadows and gradients stay faint and do not hide the field wave, the transmission-axis hatching or the polarisation circles; brown field / pink beam / hatching read as before. No clipping or overflow. Text in this language read in the sim captures (labels, readout, hints) is natural and consistent with the glossary.
+- Updated webp figures were not re-judged beyond the sim (approved by the teacher).
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
