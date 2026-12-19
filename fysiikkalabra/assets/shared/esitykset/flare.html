@@ -30,6 +30,11 @@
 .key i{display:inline-block;width:1em;height:1em;border-radius:.2em;vertical-align:-.15em;margin-right:.35em}
 .yr{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.2em 1em;align-items:baseline}
 .yr b{font:600 1.9em/1 var(--serif);color:var(--hot)}
+.ket{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.4em .5em;margin:.3em 0}
+.ket>.card{padding:.45em .65em;margin:0;font-size:.74em;line-height:1.28}
+.ket>.card p{margin:0}
+.ket .lbl{margin-bottom:.15em}
+@media (max-width:759px){.ket{grid-template-columns:minmax(0,1fr)}.ket>.card{font-size:.9em}}
 .flow{display:grid;gap:.4em;margin:.5em 0}
 .flow>div{border:1px solid var(--line);border-radius:.5em;background:var(--surface);padding:.45em .7em;font-size:.86em;line-height:1.3}
 .flow>div small{display:block;font:700 .66em/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--hot-text);margin-bottom:.15em}
@@ -66,8 +71,8 @@
   <div class="stack">
    <h2 style="font-size:2.1em"><l-t lang="en">What if assessment helped learning while it happened?</l-t><l-t lang="fi">Mitä jos arviointi auttaisi oppimista jo silloin, kun oppiminen tapahtuu?</l-t></h2>
    <div class="card warm">
-    <p class="q s" style="font-size:1.12em"><l-t lang="en">“Assessment guides studying and learning more than any other factor in a learning situation.”</l-t><l-t lang="fi">”Tutkimus on osoittanut, että arviointi ohjaa opiskelua ja oppimista enemmän kuin mikään muu tekijä oppimistilanteessa.”</l-t></p>
-    <p class="cite"><l-t lang="en"><a href="https://lehti.yliopistopedagogiikka.fi/2015/03/27/millainen-arviointi-tukee-elinikaista-oppimista/">Virtanen, Postareff &amp; Hailikari 2015</a> (translated), based on Entwistle &amp; Entwistle 1992; Hodgson &amp; Pang 2012; Segers &amp; Dochy 2006; Struyven, Dochy &amp; Janssens 2005</l-t><l-t lang="fi"><a href="https://lehti.yliopistopedagogiikka.fi/2015/03/27/millainen-arviointi-tukee-elinikaista-oppimista/">Virtanen, Postareff &amp; Hailikari 2015</a>; taustalla Entwistle &amp; Entwistle 1992; Hodgson &amp; Pang 2012; Segers &amp; Dochy 2006; Struyven, Dochy &amp; Janssens 2005</l-t></p>
+    <p class="q s" style="font-size:1.12em"><l-t lang="en">Assessment strongly guides what students study and how they study it.</l-t><l-t lang="fi">Arviointi ohjaa vahvasti sitä, mitä ja miten opiskelijat opiskelevat.</l-t></p>
+    <p class="cite"><l-t lang="en">After <a href="https://lehti.yliopistopedagogiikka.fi/2015/03/27/millainen-arviointi-tukee-elinikaista-oppimista/">Virtanen, Postareff &amp; Hailikari 2015</a>, who build on Entwistle &amp; Entwistle 1992; Hodgson &amp; Pang 2012; Segers &amp; Dochy 2006; Struyven, Dochy &amp; Janssens 2005</l-t><l-t lang="fi">Mukaillen: <a href="https://lehti.yliopistopedagogiikka.fi/2015/03/27/millainen-arviointi-tukee-elinikaista-oppimista/">Virtanen, Postareff &amp; Hailikari 2015</a>; taustalla Entwistle &amp; Entwistle 1992; Hodgson &amp; Pang 2012; Segers &amp; Dochy 2006; Struyven, Dochy &amp; Janssens 2005</l-t></p>
    </div>
   </div>
   <figure class="fig"><img class="cover" src="kuvat/lampokamera.webp" width="710" height="947" alt="A student measures a wooden block with a thermal camera attached to a phone." data-en-alt="A student measures a wooden block with a thermal camera attached to a phone." data-fi-alt="Opiskelija mittaa puupalaa puhelimeen liitetyllä lämpökameralla."><figcaption><l-t lang="en">Students investigating</l-t><l-t lang="fi">Opiskelijat tutkivat</l-t></figcaption></figure>
@@ -75,7 +80,7 @@
 </section>
 
 <section class="slide" id="ei-pelkkia-videoita">
- <p class="eyebrow"><l-t lang="en">Flipped learning since 2016</l-t><l-t lang="fi">Käänteistä oppimista vuodesta 2016</l-t></p>
+ <p class="eyebrow"><l-t lang="en">Flipped learning in my own teaching since 2016</l-t><l-t lang="fi">Käänteistä oppimista omassa opetuksessani vuodesta 2016</l-t></p>
  <h2><l-t lang="en">Not just videos before class.</l-t><l-t lang="fi">Ei pelkkiä videoita ennen tuntia.</l-t></h2>
  <div class="row step3">
   <div class="card">
@@ -98,14 +103,14 @@
    <p class="tagline"><l-t lang="en">Changes how and by whom</l-t><l-t lang="fi">Muuttaa sitä, miten ja kuka</l-t></p>
   </div>
  </div>
- <p class="reg"><l-t lang="en">Student's self-regulation increases</l-t><l-t lang="fi">Opiskelijan itseohjautuvuus kasvaa</l-t></p>
+ <p class="reg"><l-t lang="en">Student's self-regulation can grow</l-t><l-t lang="fi">Opiskelijan itseohjautuvuus voi kasvaa</l-t></p>
  <p class="claim" style="margin-top:.5em"><l-t lang="en">Reorganising learning, not just relocating instruction. <span class="hl">And it flips assessment too.</span></l-t><l-t lang="fi">Oppiminen järjestetään uudelleen, opetusta ei vain siirretä toiseen paikkaan. <span class="hl">Samalla kääntyy myös arviointi.</span></l-t></p>
  <p class="src"><l-t lang="en">After Toivola &amp; Silfverberg (2015)</l-t><l-t lang="fi">Mukaillen: Toivola &amp; Silfverberg (2015)</l-t></p>
 </section>
 
 <section class="slide" id="itsearviointi-supertaito">
  <p class="eyebrow"><l-t lang="en">A classroom practice shared through FLARE</l-t><l-t lang="fi">FLAREn kautta jaettu luokkahuonekäytänne</l-t></p>
- <h2><l-t lang="en">Self-assessment: a super skill!</l-t><l-t lang="fi">Itsearviointi: supertaito!</l-t></h2>
+ <h2><l-t lang="en">Self-assessment: a skill that can be practised</l-t><l-t lang="fi">Itsearviointi: taito, jota voi harjoitella</l-t></h2>
  <div class="cols">
   <div>
    <p class="lbl"><l-t lang="en">The scale</l-t><l-t lang="fi">Asteikko</l-t></p>
@@ -128,6 +133,7 @@
   </div>
  </div>
  <p class="claim" style="text-align:center"><l-t lang="en">Know where you are. <span class="hl">Choose what comes next.</span></l-t><l-t lang="fi">Tiedä, missä olet. <span class="hl">Valitse, mitä teet seuraavaksi.</span></l-t></p>
+ <p class="small" style="text-align:center;margin:.2em 0 0"><l-t lang="en">A self-rating is the student's own view, not objective evidence of competence. A human checks it against the task and feedback.</l-t><l-t lang="fi">Itsearvio on opiskelijan oma käsitys, ei objektiivinen osaamistodiste. Ihminen tarkistaa sen tehtävästä ja palautteesta.</l-t></p>
 </section>
 
 <section class="slide" id="yhdesta-opiskelijasta-koko">
@@ -146,7 +152,7 @@
  <div class="cols">
   <div class="stack">
    <div class="card yr"><b>2025</b><span><l-t lang="en">New colleagues. Different perspectives.</l-t><l-t lang="fi">Uusia kollegoita. Erilaisia näkökulmia.</l-t></span><b>2026</b><span><l-t lang="en">New designs. More exchange.</l-t><l-t lang="fi">Uusia toteutuksia. Enemmän vuoropuhelua.</l-t></span></div>
-   <p class="tagline" style="align-self:start"><l-t lang="en">70+ educators · 20+ countries · shared questions</l-t><l-t lang="fi">yli 70 opettajaa · yli 20 maata · yhteiset kysymykset</l-t></p>
+   <p class="tagline" style="align-self:start"><l-t lang="en">An estimated 70+ educators · 20+ countries · shared questions</l-t><l-t lang="fi">arviolta yli 70 opettajaa · yli 20 maata · yhteiset kysymykset</l-t></p>
    <p class="callout hotc"><l-t lang="en"><b>Two tasks for everyone:</b><br>design one flipped lesson cycle for your own students, and a self-assessment tool for that lesson.</l-t><l-t lang="fi"><b>Kaksi tehtävää kaikille:</b><br>suunnittele omille opiskelijoillesi yksi käänteisen oppimisen sykli ja siihen itsearvioinnin väline.</l-t></p>
   </div>
   <figure class="fig">
@@ -183,27 +189,18 @@
 </section>
 
 <section class="slide" id="tekoaly-luonnostelee-opettaja">
- <p class="eyebrow"><l-t lang="en">Pedagogy first · How we use AI</l-t><l-t lang="fi">Pedagogiikka ensin · Näin käytämme tekoälyä</l-t></p>
+ <p class="eyebrow"><l-t lang="en">Pedagogy first · How AI can be used</l-t><l-t lang="fi">Pedagogiikka ensin · Näin tekoälyä voi käyttää</l-t></p>
  <h2><l-t lang="en">AI drafts. The teacher decides.</l-t><l-t lang="fi">Tekoäly luonnostelee. Opettaja päättää.</l-t></h2>
- <div class="stack" style="flex:1;justify-content:center;font-size:1.18em">
- <div class="row step3">
-  <div class="card">
-   <p class="lbl"><l-t lang="en">1 · Assessment shows the need</l-t><l-t lang="fi">1 · Arviointi näyttää tarpeen</l-t></p>
-   <p class="big"><l-t lang="en">What does this student need right now?</l-t><l-t lang="fi">Mitä tämä opiskelija tarvitsee juuri nyt?</l-t></p>
-  </div>
-  <span class="arrow" aria-hidden="true">›</span>
-  <div class="card">
-   <p class="lbl"><l-t lang="en">2 · AI drafts support</l-t><l-t lang="fi">2 · Tekoäly luonnostelee tukea</l-t></p>
-   <ul style="font-size:.86em;margin:0"><li><l-t lang="en">Self-assessment statements</l-t><l-t lang="fi">Itsearviointiväittämät</l-t></li><li><l-t lang="en">Scaffolded questions</l-t><l-t lang="fi">Tuetut, portaittain etenevät kysymykset</l-t></li><li><l-t lang="en">Language support</l-t><l-t lang="fi">Kielellinen tuki</l-t></li><li><l-t lang="en">Materials at different levels</l-t><l-t lang="fi">Eritasoiset materiaalit</l-t></li></ul>
-  </div>
-  <span class="arrow" aria-hidden="true">›</span>
-  <div class="card last">
-   <p class="lbl"><l-t lang="en">3 · The teacher decides</l-t><l-t lang="fi">3 · Opettaja päättää</l-t></p>
-   <p class="big"><b><l-t lang="en">Checks the content, the language and the level.</l-t><l-t lang="fi">Tarkistaa sisällön, kielen ja tason.</l-t></b></p>
-  </div>
+ <p class="small" style="margin:0"><l-t lang="en">An illustrative example, not a documented lesson: the kettle from slide 4, step by step.</l-t><l-t lang="fi">Havainnollinen esimerkki, ei dokumentoitu oppitunti: dian 4 vedenkeitin askel askeleelta.</l-t></p>
+ <div class="ket">
+ <div class="card f" data-f="1"><p class="lbl"><l-t lang="en">1 · The student's difficulty</l-t><l-t lang="fi">1 · Oppilaan vaikeus</l-t></p><p><l-t lang="en">Goal: recognise energy transfer chains. Self-rating c. The student asks: “Where does the energy go when water heats up?”</l-t><l-t lang="fi">Tavoite: tunnistaa energian siirtymisketjuja. Itsearvio c. Oppilas kysyy: ”Mihin energia menee, kun vesi kuumenee?”</l-t></p></div>
+ <div class="card f" data-f="2"><p class="lbl"><l-t lang="en">2 · The need</l-t><l-t lang="fi">2 · Tarve</l-t></p><p><l-t lang="en">The teacher sees on the group map that several students need support with this goal.</l-t><l-t lang="fi">Opettaja näkee ryhmäkartasta, että usea opiskelija tarvitsee tukea tähän tavoitteeseen.</l-t></p></div>
+ <div class="card f" data-f="3"><p class="lbl"><l-t lang="en">3 · AI drafts</l-t><l-t lang="fi">3 · Tekoäly luonnostelee</l-t></p><p><l-t lang="en">Prompt: “Explain energy transfer in an electric kettle.” Draft: “Where does the electrical energy go when water is heated? What warms up besides the water?”</l-t><l-t lang="fi">Kehote: ”Selitä energian siirtyminen sähkökeittimessä.” Luonnos: ”Minne sähköenergia menee, kun vettä lämmitetään? Mikä muu kuin vesi lämpenee?”</l-t></p></div>
+ <div class="card f" data-f="4"><p class="lbl"><l-t lang="en">4 · A human reviews and improves</l-t><l-t lang="fi">4 · Ihminen arvioi ja parantaa</l-t></p><p><l-t lang="en">The teacher checks the physics and the language, adds “draw the energy transfer chain” and asks: “Why is the efficiency less than 100 per cent?”</l-t><l-t lang="fi">Opettaja tarkistaa fysiikan ja kielen, lisää ”piirrä energiansiirtoketju” ja kysyy: ”Miksi hyötysuhde on alle 100 prosenttia?”</l-t></p></div>
+ <div class="card f" data-f="5"><p class="lbl"><l-t lang="en">5 · The student tries</l-t><l-t lang="fi">5 · Oppilas yrittää</l-t></p><p><l-t lang="en">The student draws the chain: electrical energy → internal energy of the heating element → (as heat) internal energy of the water; part goes to the kettle body and the surroundings.</l-t><l-t lang="fi">Oppilas piirtää ketjun: sähköenergia → vastuksen sisäenergia → (lämpönä) veden sisäenergia; osa siirtyy keittimen runkoon ja ympäristöön.</l-t></p></div>
+ <div class="card last f" data-f="6"><p class="lbl"><l-t lang="en">6 · Understanding is checked in a new situation</l-t><l-t lang="fi">6 · Ymmärrys tarkistetaan uudessa tilanteessa</l-t></p><p><l-t lang="en">A new situation, e.g. a hob and a pan: “Draw the energy transfer chain and explain why the efficiency is less than 100 per cent.” The answer is compared with the model-answer criteria, not only with the student's own rating.</l-t><l-t lang="fi">Uusi tilanne, esim. liesi ja kattila: ”Piirrä energiansiirtoketju ja selitä, miksi hyötysuhde on alle 100 prosenttia.” Vastausta verrataan mallivastauksen kriteereihin, ei vain omaan arvioon.</l-t></p></div>
  </div>
- <p class="callout hotc" style="margin:.3em 0 0"><l-t lang="en"><b>For students:</b> question AI, and assess yourself. AI cannot do that for you.</l-t><l-t lang="fi"><b>Opiskelijalle:</b> kyseenalaista tekoäly ja arvioi itseäsi. Sitä tekoäly ei voi tehdä puolestasi.</l-t></p>
- </div>
+ <p class="callout hotc" style="margin:.2em 0 0;font-size:.78em"><l-t lang="en"><b>In Ruukkilabra</b> the student does not talk to AI, and no student data is stored centrally. Other uses (supported questions, language support, materials at different levels) are ideas, not features of the site.</l-t><l-t lang="fi"><b>Ruukkilabrassa</b> oppilas ei keskustele tekoälyn kanssa, eikä oppilastietoja tallenneta keskitetysti. Muut käyttötavat (tuetut kysymykset, kielituki, eritasoiset materiaalit) ovat ideoita, eivät sivuston ominaisuuksia.</l-t></p>
 </section>
 
 <section class="slide" id="yksi-idea-monta">
@@ -218,7 +215,7 @@
    <div><h4>Session 2 [31 Aug]</h4><div class="post"><b>Task #1 Flipped learning cycle</b>Design a mini flipped learning cycle for one topic you teach.</div></div>
   </div>
  </figure>
- <p class="claim" style="text-align:center"><l-t lang="en">About 40 classroom designs. <span class="hl">Shared professional learning.</span></l-t><l-t lang="fi">Noin 40 luokkahuonetoteutusta. <span class="hl">Yhteistä ammatillista oppimista.</span></l-t></p>
+ <p class="claim" style="text-align:center"><l-t lang="en">Roughly 40 classroom designs (an estimate). <span class="hl">Shared professional learning.</span></l-t><l-t lang="fi">Arviolta noin 40 luokkahuonetoteutusta. <span class="hl">Yhteistä ammatillista oppimista.</span></l-t></p>
 </section>
 
 <section class="slide" id="sama-periaate-rakentaa">
@@ -228,16 +225,17 @@
   <div class="stack" style="gap:.65em">
    <p class="rl" style="margin:0"><img src="../brand/ruukkilabra-symboli.svg" width="64" height="64" alt="">Ruukkilabra</p>
    <p style="margin:0;font-size:.94em"><l-t lang="en">My own physics learning material project. It grew out of the need for material for the English-language programme of Kiviruukki upper secondary school, which opens in 2027.</l-t><l-t lang="fi">Oma fysiikan oppimateriaalihankkeeni. Se syntyi tarpeesta kehittää oppimateriaalia vuonna 2027 avautuvan Kiviruukin lukion englanninkielistä lukiolinjaa varten.</l-t></p>
-   <p class="lbl" style="margin:0"><l-t lang="en">One learning material, three language forms</l-t><l-t lang="fi">Yksi oppimateriaali, kolme kielimuotoa</l-t></p>
+   <p class="lbl" style="margin:0"><l-t lang="en">The same physics in three language versions</l-t><l-t lang="fi">Sama fysiikka kolmena kieliversiona</l-t></p>
    <ul class="chips"><li><l-t lang="en">Finnish</l-t><l-t lang="fi">suomi</l-t></li><li><l-t lang="en">supported Finnish</l-t><l-t lang="fi">tuettu suomi</l-t></li><li><l-t lang="en">English</l-t><l-t lang="fi">englanti</l-t></li></ul>
    <p class="q s" style="font-size:1.1em;margin:0"><l-t lang="en">“Language should not become an unnecessary barrier to understanding physics.”</l-t><l-t lang="fi">”Kieli ei saisi muodostua tarpeettomaksi esteeksi fysiikan ymmärtämiselle.”</l-t></p>
   </div>
   <div class="stack">
    <div class="card">
     <p class="lbl"><l-t lang="en">AI as a development tool</l-t><l-t lang="fi">Tekoäly kehitystyön apuna</l-t></p>
-    <p style="margin:0"><l-t lang="en">Agent-based AI production drafts raw versions of the content and produces the language versions, illustrations, simulations and programming.</l-t><l-t lang="fi">Agenttipohjaista tekoälytuotantoa hyödynnetään sisältöjen raakaversioiden laatimisessa sekä kieliversioiden, kuvituksen, simulaatioiden ja ohjelmoinnin toteuttamisessa.</l-t></p>
+    <p style="margin:0;font-size:.8em"><l-t lang="en">Agent-based AI production drafts raw versions of the content and produces the language versions, illustrations, simulations and programming.</l-t><l-t lang="fi">Agenttipohjaista tekoälytuotantoa hyödynnetään sisältöjen raakaversioiden laatimisessa sekä kieliversioiden, kuvituksen, simulaatioiden ja ohjelmoinnin toteuttamisessa.</l-t></p>
    </div>
    <p class="callout"><l-t lang="en">The pedagogical decisions and the responsibility for the content are mine.</l-t><l-t lang="fi">Pedagogiset ratkaisut ja vastuu sisällöistä ovat minulla.</l-t></p>
+   <p class="small" style="margin:0"><l-t lang="en"><b>Limits:</b> no AI answers the student; no central storage of student data; the effect has not been evaluated empirically.</l-t><l-t lang="fi"><b>Rajaukset:</b> ei tekoälyä, joka vastaa oppilaalle; ei keskitettyä oppilastietojen tallennusta; vaikutusta ei ole arvioitu empiirisesti.</l-t></p>
    <p class="small"><l-t lang="en"><a href="../en/index.html">ruukkilab.fi</a> · <a href="../en/tietoa.html">About Ruukkilabra</a></l-t><l-t lang="fi"><a href="../index.html">ruukkilab.fi</a> · <a href="../tietoa.html">Tietoa Ruukkilabrasta</a></l-t></p>
   </div>
  </div>
