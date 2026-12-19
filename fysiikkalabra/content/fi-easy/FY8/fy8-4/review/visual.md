@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: fa5d9dd3b388780a
+CONTENT-HASH: 45ae575a22616f33
 
 ## Blocking
 
 ## Polish
-- [Minor] Ennusta figure options are qualitative sketches; the axes carry symbols and ticks only where the task needs them, which is consistent within the stage.
+- [Minor] Simulation canvas: the new soft glow round the wavefronts and the source is subtle at 390 px; fine as is.
 
 ## Checked
-- batch delta review: opened the four Ennusta option figures (fig-2..5, 390 px montage) and, for fy8-16, the stage-ennusta-390 capture: axes with LaTeX labels, no clipping, options distinguishable, figure sits under its option text.
+- Delta (sim.js: shading, glow, shadows). Opened sim-1280, sim-t50-390 and sim-t100-1280 at full size. The wavefronts, the source and the slit plate with its sheen and shadow, the screen, the hit flash and the lamps read clearly. Labels are LaTeX and do not overlap. The screen, the histogram and the controls are unchanged and not clipped.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
