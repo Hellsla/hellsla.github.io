@@ -102,11 +102,21 @@ new p5((p) => {
     const c = p.drawingContext, gr = c.createLinearGradient(0, 0, 0, H);
     gr.addColorStop(0, 'rgb(31,41,51)'); gr.addColorStop(1, 'rgb(48,58,70)');
     c.fillStyle = gr; c.fillRect(0, 0, 600, H);
+    c.save(); const vg = c.createRadialGradient(300, 190, 120, 300, 200, 420);                    // the room darker towards its corners
+    vg.addColorStop(0, 'rgba(10,14,20,0)'); vg.addColorStop(1, 'rgba(10,14,20,0.5)'); c.fillStyle = vg; c.fillRect(0, 0, 600, H); c.restore();
     const xs = 584;
-    p.noStroke(); p.fill(...PAPERC); p.rect(xs, 16, 10, H - 32, 2);
-    // the prism
-    p.stroke(196, 204, 212); p.strokeWeight(2.5); p.fill(208, 230, 251, 55);
-    p.triangle(T[0], T[1], s.B2[0], s.B2[1], s.B1[0], s.B1[1]);
+    c.save(); const sg = c.createLinearGradient(xs, 0, xs + 10, 0); sg.addColorStop(0, 'rgb(252,249,242)'); sg.addColorStop(1, 'rgb(214,206,188)');   // the screen: lit on the side the light comes from
+    c.fillStyle = 'rgba(0,0,0,0.3)'; c.beginPath(); c.roundRect(xs + 2, 19, 10, H - 32, 2); c.fill();
+    c.fillStyle = sg; c.beginPath(); c.roundRect(xs, 16, 10, H - 32, 2); c.fill(); c.restore();
+    // the prism: glass that is a little brighter towards the lit face, a bright edge and a fine inner line of light
+    c.save(); const pg = c.createLinearGradient(s.B1[0], 0, s.B2[0], 0);
+    pg.addColorStop(0, 'rgba(226,240,253,0.34)'); pg.addColorStop(0.5, 'rgba(208,230,251,0.2)'); pg.addColorStop(1, 'rgba(190,214,240,0.26)');
+    c.fillStyle = pg; c.strokeStyle = 'rgb(206,214,222)'; c.lineWidth = 2.5; c.lineJoin = 'round';
+    c.beginPath(); c.moveTo(T[0], T[1]); c.lineTo(s.B2[0], s.B2[1]); c.lineTo(s.B1[0], s.B1[1]); c.closePath(); c.fill(); c.stroke();
+    const gcx = (T[0] + s.B1[0] + s.B2[0]) / 3, gcy = (T[1] + s.B1[1] + s.B2[1]) / 3, inn = (q) => [q[0] + (gcx - q[0]) * 0.1, q[1] + (gcy - q[1]) * 0.1];
+    const i0 = inn(T), i1 = inn(s.B1), i2 = inn(s.B2);
+    c.strokeStyle = 'rgba(255,255,255,0.34)'; c.lineWidth = 1.2; c.beginPath(); c.moveTo(i1[0], i1[1]); c.lineTo(i0[0], i0[1]); c.stroke();
+    c.strokeStyle = 'rgba(255,255,255,0.14)'; c.beginPath(); c.moveTo(i0[0], i0[1]); c.lineTo(i2[0], i2[1]); c.lineTo(i1[0], i1[1]); c.stroke(); c.restore();
     // dashed: the normal at the entry point, the normal at the violet (or red) exit point, the continued incident ray
     dashed(() => {
       p.stroke(...MUTEDC); p.strokeWeight(1.5);
@@ -118,6 +128,8 @@ new p5((p) => {
     });
     // the white beam from the left edge to the entry point
     const back = [-s.d0[0], -s.d0[1]], tb = toEdge(s.P, back, H), S = [s.P[0] + back[0] * tb, s.P[1] + back[1] * tb];
+    p.stroke(255, 255, 255, 30); p.strokeWeight(15); p.line(S[0], S[1], s.P[0], s.P[1]);        // the beam's glow in the room's dust
+    p.stroke(255, 255, 255, 60); p.strokeWeight(9); p.line(S[0], S[1], s.P[0], s.P[1]);
     p.stroke(255); p.strokeWeight(5); p.line(S[0], S[1], s.P[0], s.P[1]);
     // the coloured rays, added together
     p.blendMode(p.ADD);
@@ -128,8 +140,9 @@ new p5((p) => {
         const t = toEdge(r.Q, r.d2, H), E = [r.Q[0] + r.d2[0] * t, r.Q[1] + r.d2[1] * t];
         const tsc = r.d2[0] > 1e-9 ? (xs - r.Q[0]) / r.d2[0] : Infinity;
         const end = tsc < t ? [r.Q[0] + r.d2[0] * tsc, r.Q[1] + r.d2[1] * tsc] : E;
-        p.strokeWeight(3); p.line(r.Q[0], r.Q[1], end[0], end[1]);
-        if (tsc < t && end[1] > 16 && end[1] < H - 16) { p.noStroke(); p.fill(...col); p.rect(xs, end[1] - 3, 10, 6); }
+        p.stroke(...col, 34); p.strokeWeight(9); p.line(r.Q[0], r.Q[1], end[0], end[1]);         // each ray's glow, then the ray
+        p.stroke(...col, 230); p.strokeWeight(3); p.line(r.Q[0], r.Q[1], end[0], end[1]);
+        if (tsc < t && end[1] > 16 && end[1] < H - 16) { p.noStroke(); p.fill(...col, 60); p.rect(xs - 3, end[1] - 7, 13, 14, 3); p.fill(...col); p.rect(xs, end[1] - 3, 10, 6); }
       } else if (r.refl) {
         p.stroke(...col, 120); p.strokeWeight(2); p.line(r.Q[0], r.Q[1], r.Q[0] + r.refl[0] * 60, r.Q[1] + r.refl[1] * 60);
       }
@@ -146,7 +159,9 @@ new p5((p) => {
     const bw = Math.max(160, Math.round(fh * 8.5)), g2 = c.createLinearGradient(16, 0, 16 + bw, 0);
     [[0, '#8c32ff'], [0.25, '#285aff'], [0.45, '#00bed2'], [0.6, '#28d73c'], [0.75, '#ebdc00'], [0.87, '#ff7800'], [1, '#ff281e']]
       .forEach(([o, col]) => g2.addColorStop(o, col));
-    c.fillStyle = g2; c.fillRect(16, H - 16 - fh * 1.3 - 12, bw, 10);
+    c.save(); c.fillStyle = g2; c.beginPath(); c.roundRect(16, H - 16 - fh * 1.3 - 12, bw, 10, 3); c.fill();
+    c.fillStyle = 'rgba(255,255,255,0.28)'; c.fillRect(18, H - 16 - fh * 1.3 - 11, bw - 4, 2.4);
+    c.strokeStyle = 'rgba(230,236,242,0.6)'; c.lineWidth = 1; c.beginPath(); c.roundRect(16, H - 16 - fh * 1.3 - 12, bw, 10, 3); c.stroke(); c.restore();
     lab('$400\\,\\text{nm}$', 16, H - 16, 'l', fh, [230, 236, 242]);
     lab('$700\\,\\text{nm}$', 16 + bw, H - 16, 'r', fh, [230, 236, 242]);
     window.simState.labels = labels;
