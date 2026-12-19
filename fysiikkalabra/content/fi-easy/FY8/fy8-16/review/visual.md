@@ -1,10 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 714294d8ed502d9e
+CONTENT-HASH: 98d3638ed8800ce0
 
 ## Blocking
 
 ## Polish
-- [Minor] Ennusta figure options are qualitative sketches; the axes carry symbols and ticks only where the task needs them, which is consistent within the stage.
+- [Minor] sim graph — the galaxy label "1" next to the ring sits close to the axis at 390 px — nudge it right a few px.
 
 ## Checked
-- batch delta review: opened the four Ennusta option figures (fig-2..5, 390 px montage) and, for fy8-16, the stage-ennusta-390 capture: axes with LaTeX labels, no clipping, options distinguishable, figure sits under its option text.
+- Delta (sim.js drawing only): fy8-16-sim-390, fy8-16-sim-t50-1280 and the before/after sheet (360/390/1280 px, four states: start, galaxy 5, all eight with H0=70, galaxy 3 with H0=90).
+- Canvas labels are LaTeX and legible, no clipping, spectra, graph, ring and dashed line to the Halpha line are clear, data points are distinct from the line, colours are consistent, and the page layout around the sim survived.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
