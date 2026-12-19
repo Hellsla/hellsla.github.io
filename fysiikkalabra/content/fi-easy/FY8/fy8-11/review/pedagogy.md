@@ -1,22 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: d6ec680820d7fe53
+CONTENT-HASH: 8513f35e18e13a9c
 
 ## Blocking
 
 ## Polish
-- lesson.md Esimerkki, stage "Järkevyys" — says the binding-energy-graph estimate (about 210 MeV) is "lähellä" the result 173 MeV; the gap is about 20 % and a student will ask why — fix: "Kuvaajasta saatu arvio on karkea ja samaa kokoluokkaa; lukemisen epätarkkuus 0,1 MeV nukleonia kohti riittää selittämään eron."
-- lesson.md fuusio figure aria-label — "Siinä on myös tritiumydin" (wrong pronoun) and "17{,}6" and "236{,}0526" in aria-labels read out the braces — fix: "Siellä on myös tritiumydin", "17,6", "236,0526".
-- inquiry.json `keskustelu` (not optional) plus `siirto`, error-spotting and the Finnish-nuclear-power theory make the Sovella stage long for one hour; the Teoria stage is nine phone screens — fix: consider making `keskustelu` or `virhe` optional.
-- inquiry.json tarkistus-2 — the answer 210 MeV differs from the lesson's own 173 MeV and 200 MeV, which can confuse; the solution's remark helps but could say plainly that the graph gives a rough estimate.
-- exit-ticket.json — neither question tests the lesson's core idea (k = 1, control of the chain); fix: swap one for "Mitä k = 1 tarkoittaa ja miten säätösauvat vaikuttavat siihen?"
+- inquiry.json `keskustelu` (not optional), `siirto`, the error item and the Finnish-nuclear-power theory make Sovella long for one hour, and Teoria is nine phone screens; consider making `keskustelu` or `virhe` optional.
+- inquiry.json tarkistus-2: the answer 210 MeV differs from the lesson's 173 and 200 MeV; the solution should say plainly that the graph gives only a rough estimate (read-off uncertainty 0,1 MeV per nucleon is about 24 MeV). The Esimerkki "Järkevyys" stage calls 210 "lähellä" 173; say "samaa kokoluokkaa".
+- exit-ticket.json: neither question tests the core idea (k = 1 and control by rods); swap one for "Mitä k = 1 tarkoittaa ja miten säätösauvat vaikuttavat siihen?".
+- fuusio and massat figure aria-labels contain raw braces ("17{,}6", "236{,}0526"), which a screen reader reads out; "Siinä on myös tritiumydin" should be "Siellä".
+- koe-1 asks only s = 0, 25 and 50 %; k = 1 at 25 % is given away by the round value, so suggest also trying 20 or 30 % to see that the neighbours are not "tasainen".
 
 ## Checked
-- Learning path: prior (massavaje, 931,5 MeV) in `prior`; opening question answered with figures (2,8 t hiiltä) and the energy source via binding energy; slot goals met (fissio, fuusio, ydinvoima, Suomen voimalat, Onkalo, keskustelu).
-- Predictions can be refuted: k = 1 and the 1,04 growth show up in the model values; the wrong options' feedback cites the specific numbers and repairs the misconception, and nothing is disclosed before commitment (reveal after 3 rows).
-- Experiments vary one parameter (s or g), lock the others, with the model values named as such; the simulation (390 capture) shows picture, controls, readout and lead of at most 30 words, with the long text behind closed boxes.
-- Figures: the binding-energy graph is legible at 390 px and the arrows for fuusio and fissio are clear; the aria-label gives data without the answer; the theory figure does not show the point A = 118 or the result.
-- Worked example staged in seven stages, symbols before numbers, with unit conversion and reasonableness.
-- Error-spotting item: the distractors are real misconceptions (forgotten neutron, electrons, c²).
-- The Finnish is clear and the terms follow the glossary (fissio, fuusio, ketjureaktio, ydinreaktori); the difficult words (nukleoni, plasma, lämpöarvo) are explained at first use.
-- Tarkistus-1 concept check with misconception distractors; the explain criteria are observable and match the prompts.
-- Exercises are not judged here (reviewed apart).
+- Path: prior (massavaje, 931,5 MeV) in `prior`; the hook asks the energy-source and control questions; the slot goals (fissio, fuusio, ydinvoima, Suomen voimalat, Onkalo, keskustelu) are all met; the opening 2,8 t answer comes after the student commits.
+- Predictions: two arguable ones with `justify`, reveal after 3 rows; wrong-option feedback repairs the misconception with the model's specific values; both can be refuted by the sim (k = 1, 1,04^30 growth).
+- Experiments vary one parameter, lock the rest (390 and 1280 captures), model values named as such; the simulation shows picture, graph, controls and readout, with long text behind closed boxes; the wide layout puts sim beside the experiments.
+- Figures: the sidosenergia graph (tarkistus-2) is legible at 360 px and needed to answer; its aria-label gives the data without the 210 answer.
+- Example: seven stages, symbols before numbers, unit conversion, sanity check. Error item distractors are real misconceptions (forgotten neutron, electrons, c²).
+- Tarkistus-1 distractors are misconceptions; explain criteria are observable and match the prompts; the transfer task has three hints and real mistake values.
+- Finnish is clear; terms follow the glossary; hard words explained at first use.
+- Exercises not judged here.
