@@ -1,9 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: bcc465e70eb033bf
+CONTENT-HASH: 575b9c99184d6d8f
+
 ## Blocking
 
 ## Polish
-
+- [Minor] sim canvas, soap-film state — the film's top line sits very close to the $d$ arrows at 390 px (pre-existing, not from this change) — optional.
 
 ## Checked
-batch delta review, round 2: rendered the lesson at 390 px, opened every Pysähdy ja mieti answer and looked at the captures (label, question, answer, chain rows inside the aside, no katex-error, no horizontal overflow, aside width 358 px); ran check_layout.py at 360 px (fi, en, fi-easy) and fy7-1 also at 390 px: OK; read the diff for notation (decimal comma, units upright, `\cdot`, colon division) and Finnish wording. Old content not judged (scope note 2026-11-20); no Vanhan sisällön löydökset.
+- fi sim-390, sim-1280 (delta: gradients, glow, halos, shadows, decimal sign on canvas decimal comma kept in fi)
+- extra jalkeen/ennen pinnoite-d900-l650-1280 and jalkeen pinnoite-d100-390: halos and glow clean, labels, curve and marker intact, no clipping
+- code line 217: tx() uses page DEC; coating-state n = 1.52 follows it (not captured on the en page, verified from code)
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
