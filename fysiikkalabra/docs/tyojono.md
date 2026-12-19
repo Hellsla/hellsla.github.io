@@ -89,6 +89,7 @@ Feature freeze: vain virhe-, pedagogiikka- ja saavutettavuuskorjauksia, ei uusia
 
 ## 83. CI:n nopeutus (opettaja 2026-12-12 "Tee 1-4"; loki §83)
 Tehty: 83.1 (#1352), 83.3 (#1422), 83.4 (#1424; 83.3 ja 83.4 mainin git login mukaan), 83.4b (#1458), `--shard` (#1460), 83.8a reuse-ajo (#1461), 83.7 ja 83.6 (#1436/#1457); 83.9 (#1455) luonnoksena, ei yhdistetä. 83.5 (rakennuksen välimuisti) EI tehdä (opettaja: "ei tehdä vielä"). Mainin täysi ajo vain yöllä 01:30 UTC (B 432); CLAUDE.md sääntö 6 kuvaa nykytilan. Tarkka PR-numeroiden vastaavuus ja loput tilat loki §83 (EPÄVARMA: 83.2:n tila, tiedostossa Varattu; 83.9 vain luonnos).
+83.12 **Varattu: claude/83-12-inquiry-lukitus** (jaettu `templates/inquiry.js`): koe vapauttaa edellisen kokeen lukitsemat parametrit (fy5-7 koe-3: A jäi lukkoon); regressiotesti `test_inquiry.py`.
 
 ## 84–88. Etusivu, Luokkanäyttö, Löydettävyys, Esitykset, Itsenäinen opiskelu (loki §84–§88)
 - 85.2 **Varattu: claude/85-2-etusivu-evoluutio** (brief `docs/briefs/etusivu-evoluutio-2026-12-13.md`; suunnitelma `docs/briefs/etusivu-evoluutio-2026-12-13-suunnitelma.md`): vain docs, ei koodia ennen opettajan hyväksyntää; 85.1 = #1394.
