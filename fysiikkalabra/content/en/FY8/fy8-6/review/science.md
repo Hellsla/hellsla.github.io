@@ -1,20 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 94ca2c8387d11934
+CONTENT-HASH: 565f5925b05dbbe2
 
 ## Blocking
 
 ## Polish
-- inquiry.json:306 (virhe, correct feedback) — "about 0.1 V lower for every LED ... the slope h/e remains": the data's differences run from 0.06 V to 0.12 V, the fit gives h 2.0 % low, and the theory says a varying difference changes the slope — "0.06–0.12 V lower", "the slope stays close to h/e".
-- lessons/FY8/fy8-6/lesson-answers.py:79 — `exit-1` computes 470 nm (2.64 V), but the exit ticket asks about 405 nm (3.06 V) — compute 405 nm.
-- exit-ticket.json:3 — for a laser diode, "threshold" usually means the lasing threshold current — say "the voltage at which it starts to conduct", or use a violet LED.
-- inquiry.json simulaatio `model` — "as in real LEDs" is unconditional, although the theory hedges it (some InGaN LEDs reach hc/(eλ)) — "as in many real LEDs".
+- exit-ticket.json:3 — for a laser diode, "threshold" usually means the lasing threshold current — say "the voltage at which it starts to conduct", or use a violet LED (carried over from round 1, not part of this delta).
+- inquiry.json:306 (virhe, correct feedback) — "about 0.1 V lower for every LED": the data's differences are 0.06–0.12 V — "0.06–0.12 V lower", "the slope stays close to h/e" (carried over).
+- inquiry.json simulaatio `model` — "as in real LEDs" is unconditional — "as in many real LEDs" (carried over).
 
 ## Checked
-- One script recomputed every number from the task data, beside lesson-answers.py, and all matched: pysahdy items; 1.97 V; worked example 6.52e-34 (−1.7 %); koe-1 currents 17.8/13.9/11.1/0.11/0 mA; koe-2 U_k 1.880 V; fit k 4.054e-15 V s, b −0.050 V, h 6.49e-34 (−2.0 %); mistakes; siirto 954 nm; tarkistus-2 6.675e-34; exit 3.06 V.
-- The solutions and the worked example are symbolic first, their units are right, and the rounding is justified. The direction of the siirto check (real λ shorter) is correct.
-- Model: eU_k ≈ E_g ≈ hf with its conditions stated. Extra voltage gives brightness, not colour, and the surplus becomes internal energy (guardrail wording). The intercept is explained. Within FY8's scope.
-- Each prediction has exactly one correct option, and every distractor's feedback has correct numbers and physics.
-- koe-1 locks U and varies λ; koe-2 locks λ and varies U. The adapter keys exist and simState gives I.
-- sim.js implements the stated model (s, R and the six U_k values). The circuit polarity and the voltmeter placement are right, and the 30 mA limit is stated.
-- Figure coordinates checked: iu intercepts 1.88/2.30/2.52 V, sovitus points, line and slope triangle, spektrit 630 nm with FWHM ≈ 20 nm, ryhma line through (4.6; 1.80) and (7.0; 2.80).
-- The explain models, the criteria and the exit ticket agree with the theory.
+- Delta: lesson-answers.py `exit-1` now computes hc/(e·405 nm), so it matches the exit ticket question (violet 405 nm), not 470 nm as before. This fixes my round-1 polish item.
+- Recomputed with CODATA constants: 3.0613 V. lesson-answers.py prints 3.0617 V because it uses the rounded constants (h = 6.626e-34, e = 1.602e-19). Both round to 3.06 V, which is the exit-ticket answer, and the gap is far below the rounding.
+- The comment on the changed line is right ("hc/(e λ) ≈ 3,06 V"). The exit-ticket solution is symbolic first and uses the right units (J·m divided by C·m gives V). Its claim that a measured threshold is a little lower agrees with the theory.
+- Nothing else changed, and the delta touches no other answer key or task. The content hash was 565f5925b05dbbe2 at the start and at the end.
