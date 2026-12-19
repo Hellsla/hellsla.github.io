@@ -31,7 +31,9 @@ new p5((p) => {
     const dm = Math.round((msum - m) * 1e6) / 1e6, EB = dm * U_MEV;
     return { i, key, sym, Z, N, A, m, msum, dm, EB, EBA: EB / A };
   };
-  const fmt = (v, d) => v.toFixed(d).replace('.', '{,}');
+  // the page language's decimal sign (lang "format.decimal": {,} in Finnish, . in English)
+  const DEC = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent).format.decimal === '.' ? '.' : '{,}'; } catch (e) { return '{,}'; } })();
+  const fmt = (v, d) => v.toFixed(d).replace('.', DEC);
   const nuc = (S) => '{}^{' + S.A + '}_{' + S.Z + '}\\text{' + S.sym + '}';
 
   p.setup = () => {
@@ -77,21 +79,31 @@ new p5((p) => {
     const s = G.s, c = Math.cos(tilt), sn = Math.sin(tilt);
     const L = { x: G.cx - G.half * c, y: G.cy + G.half * sn }, R = { x: G.cx + G.half * c, y: G.cy - G.half * sn };
     // foot and post
-    p.stroke(...INKC); p.strokeWeight(2 * s); p.fill(...METAL);
+    const cv = p.drawingContext, rgb = (c0) => `rgb(${c0.map(Math.round).join(',')})`, lite = (c0, k) => c0.map((v) => v + (255 - v) * k), dark = (c0, k) => c0.map((v) => v * (1 - k));
+    const lin = (x0, y0, x1, y1, stops) => { const g = cv.createLinearGradient(x0, y0, x1, y1); stops.forEach(([t, c0]) => g.addColorStop(t, rgb(c0))); return g; };
+    // the foot's soft shadow on the table
+    cv.save(); cv.translate(G.cx, G.base + 2 * s); cv.scale(1, 0.1); const fs = cv.createRadialGradient(0, 0, 8 * s, 0, 0, 78 * s); fs.addColorStop(0, 'rgba(31,41,51,0.22)'); fs.addColorStop(1, 'rgba(31,41,51,0)');
+    cv.fillStyle = fs; cv.beginPath(); cv.arc(0, 0, 78 * s, 0, 2 * Math.PI); cv.fill(); cv.restore();
+    p.fill(255); p.stroke(...INKC); p.strokeWeight(2 * s);                                          // fill on; the gradients below replace its colour
+    cv.fillStyle = lin(0, G.base - 18 * s, 0, G.base, [[0, lite(METAL, 0.4)], [0.4, METAL], [1, dark(METAL, 0.2)]]);
     p.quad(G.cx - 46 * s, G.base, G.cx + 46 * s, G.base, G.cx + 30 * s, G.base - 18 * s, G.cx - 30 * s, G.base - 18 * s);
-    p.fill(...ALU); p.rect(G.cx - 7 * s, G.cy, 14 * s, G.base - 18 * s - G.cy, 3 * s);
+    cv.fillStyle = lin(G.cx - 7 * s, 0, G.cx + 7 * s, 0, [[0, dark(ALU, 0.1)], [0.35, lite(ALU, 0.6)], [1, dark(ALU, 0.16)]]);
+    p.rect(G.cx - 7 * s, G.cy, 14 * s, G.base - 18 * s - G.cy, 3 * s);
     // beam and pivot
-    p.stroke(...INKC); p.strokeWeight(2 * s); p.fill(...IRONC);
+    p.stroke(...INKC); p.strokeWeight(2 * s);
     const dx = 5 * s * sn, dy = 5 * s * c;
+    cv.fillStyle = lin(G.cx - dx, G.cy - dy, G.cx + dx, G.cy + dy, [[0, lite(IRONC, 0.45)], [0.45, IRONC], [1, dark(IRONC, 0.2)]]);
     p.quad(L.x - dx, L.y - dy, R.x - dx, R.y - dy, R.x + dx, R.y + dy, L.x + dx, L.y + dy);
-    p.fill(...METAL); p.circle(G.cx, G.cy, 16 * s);
+    { const g = cv.createRadialGradient(G.cx - 2.5 * s, G.cy - 2.5 * s, 0.5 * s, G.cx, G.cy, 8 * s); g.addColorStop(0, rgb(lite(METAL, 0.65))); g.addColorStop(1, rgb(dark(METAL, 0.12))); cv.fillStyle = g; }
+    p.circle(G.cx, G.cy, 16 * s);
     // the pointer swings with the beam
     p.stroke(...PROT); p.strokeWeight(3 * s); p.line(G.cx, G.cy + 8 * s, G.cx - 70 * s * Math.sin(tilt), G.cy + 70 * s * Math.cos(tilt));
     for (const E of [L, R]) {
       const py = E.y + G.drop;
       p.stroke(...INKC); p.strokeWeight(1.5 * s);
       p.line(E.x, E.y + 4 * s, E.x - G.panW, py); p.line(E.x, E.y + 4 * s, E.x + G.panW, py);
-      p.fill(...ALU); p.strokeWeight(2 * s); p.arc(E.x, py, 2 * G.panW + 10 * s, 26 * s, 0, Math.PI, p.CHORD);
+      cv.fillStyle = lin(0, py, 0, py + 13 * s, [[0, lite(ALU, 0.55)], [0.5, ALU], [1, dark(ALU, 0.2)]]);
+      p.strokeWeight(2 * s); p.arc(E.x, py, 2 * G.panW + 10 * s, 26 * s, 0, Math.PI, p.CHORD);
       p.fill(...INKC); p.noStroke(); p.circle(E.x, E.y + 4 * s, 6 * s);
     }
     pile(S, L.x, L.y + G.drop - 1 * s);
@@ -115,8 +127,7 @@ new p5((p) => {
       const n = Math.min(cols, A - row * cols), w = (n - 1) * 2 * r * gap;
       for (let j = 0; j < n; j++, k++) {
         const isP = Math.floor((k + 1) * S.Z / A) > pr; if (isP) pr++;
-        p.fill(...(isP ? PROT : NEUT));
-        p.circle(x - w / 2 + j * 2 * r * gap, ybot - r - row * 2 * r * gap, 2 * r);
+        ball(x - w / 2 + j * 2 * r * gap, ybot - r - row * 2 * r * gap, r, isP ? PROT : NEUT);
       }
     }
   }
@@ -128,13 +139,20 @@ new p5((p) => {
     const R = 1.05 * r * Math.sqrt(A) + r, cy = ybot - R;
     const isP = new Array(A).fill(false); let pr = 0;
     for (let k = 0; k < A; k++) { if (Math.floor((k + 1) * S.Z / A) > pr) { isP[k] = true; pr++; } }
+    { const cv = p.drawingContext, r1 = R + 5 * G.s, r2 = R + 11 * G.s, g = cv.createRadialGradient(x, cy, r1, x, cy, r2);   // the ring's soft outer glow
+      g.addColorStop(0, `rgba(${HEATL.join(',')},0.55)`); g.addColorStop(1, `rgba(${HEATL.join(',')},0)`); cv.save(); cv.fillStyle = g; cv.beginPath(); cv.arc(x, cy, r2, 0, 2 * Math.PI); cv.fill(); cv.restore(); }
     p.noStroke(); p.fill(...HEATL); p.circle(x, cy, 2 * R + 10 * G.s);
     p.fill(255); p.circle(x, cy, 2 * R + 2 * G.s);
     p.stroke(...INKC); p.strokeWeight(Math.max(0.6, 0.12 * r));
     for (let i = A - 1; i >= 0; i--) {
       const rr = 1.05 * r * Math.sqrt(i + 0.5);
-      p.fill(...(isP[i] ? PROT : NEUT)); p.circle(x + rr * Math.cos(i * gold), cy + rr * Math.sin(i * gold), 2 * r);
+      ball(x + rr * Math.cos(i * gold), cy + rr * Math.sin(i * gold), r, isP[i] ? PROT : NEUT);
     }
+  }
+  function ball(x, y, r, col) {   // a nucleon: a sphere lit from the upper left, with the outline set by the caller
+    const cv = p.drawingContext, g = cv.createRadialGradient(x - 0.35 * r, y - 0.35 * r, 0.1 * r, x, y, r);
+    g.addColorStop(0, `rgb(${col.map((v) => Math.round(v + (255 - v) * 0.6)).join(',')})`); g.addColorStop(0.6, `rgb(${col.join(',')})`); g.addColorStop(1, `rgb(${col.map((v) => Math.round(v * 0.8)).join(',')})`);
+    cv.fillStyle = g; p.circle(x, y, 2 * r);
   }
 
   // --- the graph: E_B / A against A, the visited nuclides, the current one ringed ---
@@ -160,6 +178,8 @@ new p5((p) => {
       else if (showAll) { p.noFill(); p.stroke(...MUTEDC); p.strokeWeight(1.5 * sk); p.circle(x, y, 8 * sk); }
     }
     const x = GX(S.A), y = GY(S.EBA);
+    p.noStroke(); p.fill(...HEATC, 40); p.circle(x, y, 18 * sk);                                                  // a halo inside the ring
+    p.fill(...HEATC); p.stroke(255); p.strokeWeight(1.5 * sk); p.circle(x, y, 9 * sk);
     p.noFill(); p.stroke(...INKC); p.strokeWeight(2.5 * sk); p.circle(x, y, 18 * sk);
     const right = S.A < 200;
     lab('$' + nuc(S) + '$', right ? x + 12 * sk : x - 12 * sk, y + (S.EBA < 4 ? -14 * sk : 1.25 * fh + 8 * sk), right ? 'l' : 'r', INKC);
