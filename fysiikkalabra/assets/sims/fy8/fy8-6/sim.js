@@ -87,7 +87,12 @@ new p5((p) => {
   }
 
   function meter(x, y, letter) {
-    p.fill(255); p.stroke(...INKC); p.strokeWeight(2.5 * sk); p.circle(X(x), Y(y), 36 * G.PS);
+    const c = p.drawingContext, r = 18 * G.PS;
+    c.save(); const sh = c.createRadialGradient(X(x) + 1.5 * G.PS, Y(y) + 3 * G.PS, r * 0.7, X(x) + 1.5 * G.PS, Y(y) + 3 * G.PS, r * 1.3);   // the meter's soft shadow
+    sh.addColorStop(0, 'rgba(31,41,51,0.22)'); sh.addColorStop(1, 'rgba(31,41,51,0)'); c.fillStyle = sh; c.beginPath(); c.arc(X(x) + 1.5 * G.PS, Y(y) + 3 * G.PS, r * 1.3, 0, 2 * Math.PI); c.fill();
+    const fg = c.createRadialGradient(X(x) - 0.3 * r, Y(y) - 0.35 * r, 0.1 * r, X(x), Y(y), r); fg.addColorStop(0, 'rgb(255,255,255)'); fg.addColorStop(0.7, 'rgb(255,255,255)'); fg.addColorStop(1, 'rgb(236,240,244)');
+    c.fillStyle = fg; c.beginPath(); c.arc(X(x), Y(y), r, 0, 2 * Math.PI); c.fill(); c.restore();
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(2.5 * sk); p.circle(X(x), Y(y), 36 * G.PS);
     lab('$\\text{' + letter + '}$', X(x), Y(y) + 0.36 * fh, 'c', INKC);
   }
 
@@ -100,16 +105,30 @@ new p5((p) => {
     wire([[140, 208], [140, 250], [200, 250]]);
     p.noStroke(); p.fill(...INKC); p.circle(X(200), Y(130), 7 * s); p.circle(X(200), Y(250), 7 * s);
     // adjustable supply: a case with a knob, its + terminal at the top
-    p.fill(...CASE); p.stroke(...INKC); p.strokeWeight(2.5 * sk); p.rect(X(24), Y(150), 60 * s, 100 * s, 6 * s);
-    p.fill(...EDGE); p.circle(X(54), Y(214), 26 * s); p.stroke(...INKC); p.line(X(54), Y(214), X(54 + 8), Y(214 - 10));
-    p.noStroke(); p.fill(...HOTC); p.circle(X(54), Y(166), 9 * s);
+    const cv = p.drawingContext, rgb = (c, a) => `rgba(${c.map(Math.round).join(',')},${a === undefined ? 1 : a})`;
+    const lite = (c, k) => c.map((v) => v + (255 - v) * k), dark = (c, k) => c.map((v) => v * (1 - k));
+    cv.save(); const ss = cv.createLinearGradient(0, Y(250), 0, Y(258)); ss.addColorStop(0, 'rgba(31,41,51,0.2)'); ss.addColorStop(1, 'rgba(31,41,51,0)');
+    cv.fillStyle = ss; cv.fillRect(X(28), Y(250), 56 * s, 8 * s);                                               // the case's shadow
+    const cg = cv.createLinearGradient(X(24), 0, X(84), 0); cg.addColorStop(0, rgb(lite(CASE, 0.45))); cg.addColorStop(0.5, rgb(CASE)); cg.addColorStop(1, rgb(dark(CASE, 0.14)));
+    cv.fillStyle = cg; cv.beginPath(); cv.roundRect(X(24), Y(150), 60 * s, 100 * s, 6 * s); cv.fill(); cv.restore();
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(2.5 * sk); p.rect(X(24), Y(150), 60 * s, 100 * s, 6 * s);
+    cv.save(); const kg = cv.createRadialGradient(X(50), Y(209), 1 * s, X(54), Y(214), 13 * s); kg.addColorStop(0, rgb(lite(EDGE, 0.55))); kg.addColorStop(1, rgb(dark(EDGE, 0.15)));
+    cv.fillStyle = kg; cv.beginPath(); cv.arc(X(54), Y(214), 13 * s, 0, 2 * Math.PI); cv.fill(); cv.restore();
+    p.noFill(); p.stroke(...INKC); p.circle(X(54), Y(214), 26 * s); p.line(X(54), Y(214), X(54 + 8), Y(214 - 10));
+    cv.save(); const tg = cv.createRadialGradient(X(52.5), Y(164.5), 0.5 * s, X(54), Y(166), 4.5 * s); tg.addColorStop(0, rgb(lite(HOTC, 0.55))); tg.addColorStop(1, rgb(HOTC));
+    cv.fillStyle = tg; cv.beginPath(); cv.arc(X(54), Y(166), 4.5 * s, 0, 2 * Math.PI); cv.fill(); cv.restore();
     // protective resistor on the top wire
-    p.fill(...PAPER); p.stroke(...INKC); p.strokeWeight(2.5 * sk); p.rect(X(84), Y(62), 44 * s, 16 * s, 2 * s);
+    cv.save(); const rg = cv.createLinearGradient(0, Y(62), 0, Y(78)); rg.addColorStop(0, 'rgb(255,254,250)'); rg.addColorStop(0.5, rgb(PAPER)); rg.addColorStop(1, 'rgb(226,218,200)');
+    cv.fillStyle = rg; cv.beginPath(); cv.roundRect(X(84), Y(62), 44 * s, 16 * s, 2 * s); cv.fill(); cv.restore();
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(2.5 * sk); p.rect(X(84), Y(62), 44 * s, 16 * s, 2 * s);
     meter(165, 70, 'A');
     meter(140, 190, 'V');
     // the LED: a glow in its colour, the diode symbol (triangle pointing with the current, a bar), photons out
     if (glow > 0.01) {
-      for (let r = 1; r >= 0.2; r -= 0.2) { p.noStroke(); p.fill(...col, 60 * glow * (1.2 - r)); p.circle(X(200), Y(190), (40 + 110 * glow) * r * s); }
+      const R0 = (40 + 110 * glow) * s / 2;                                                                  // a smooth glow, brighter and wider with the current
+      cv.save(); const gg = cv.createRadialGradient(X(200), Y(190), R0 * 0.08, X(200), Y(190), R0);
+      gg.addColorStop(0, rgb(lite(col, 0.35), 0.75 * glow + 0.1)); gg.addColorStop(0.35, rgb(col, 0.42 * glow + 0.05)); gg.addColorStop(1, rgb(col, 0));
+      cv.fillStyle = gg; cv.beginPath(); cv.arc(X(200), Y(190), R0, 0, 2 * Math.PI); cv.fill(); cv.restore();
     }
     p.fill(...(glow > 0.01 ? col : [235, 235, 235])); p.stroke(...INKC); p.strokeWeight(2.5 * sk);
     p.triangle(X(184), Y(172), X(216), Y(172), X(200), Y(204));
@@ -118,11 +137,11 @@ new p5((p) => {
     const nPh = glow > 0.6 ? 3 : glow > 0.15 ? 2 : glow > 0.01 ? 1 : 0;
     for (let q = 0; q < nPh; q++) {
       const y0 = 172 + 20 * q - 2 * (nPh - 1) * 5, x0 = 226, x1 = 282, per = P.lam / 50;
-      p.noFill(); p.stroke(...col); p.strokeWeight(2.2 * sk); p.beginShape();
-      for (let xx = x0; xx <= x1 - 8; xx += 1) p.vertex(X(xx), Y(y0 - 0.35 * (xx - x0) + 4 * Math.sin(2 * Math.PI * (xx - x0) / per)));
-      p.endShape();
+      const curve = () => { p.beginShape(); for (let xx = x0; xx <= x1 - 8; xx += 1) p.vertex(X(xx), Y(y0 - 0.35 * (xx - x0) + 4 * Math.sin(2 * Math.PI * (xx - x0) / per))); p.endShape(); };
+      p.noFill(); p.strokeJoin(p.ROUND); p.stroke(255, 255, 255, 200); p.strokeWeight(4.8 * sk); curve();           // on a white edge over the glow
+      p.stroke(...col); p.strokeWeight(2.2 * sk); curve();
       const tx0 = x1, ty0 = y0 - 0.35 * (x1 - x0);
-      p.noStroke(); p.fill(...col); p.triangle(X(tx0), Y(ty0), X(tx0 - 10), Y(ty0 - 1.5), X(tx0 - 7), Y(ty0 + 6));
+      p.stroke(255, 255, 255, 200); p.strokeWeight(1.2 * sk); p.fill(...col); p.triangle(X(tx0), Y(ty0), X(tx0 - 10), Y(ty0 - 1.5), X(tx0 - 7), Y(ty0 + 6));
     }
     if (nPh > 0) lab('$hf$', X(262), Y(196) + 0.36 * fh, 'l', col);
     // meter readings and the LED's wavelength
@@ -157,10 +176,13 @@ new p5((p) => {
       const col = ledColour(Number(lam));
       for (const [u, i] of Object.entries(visited[lam])) {
         if (i > 30) continue;
-        p.noStroke(); p.fill(...col); p.circle(gX(u / 100), gY(i), 6 * sk);
+        p.stroke(255, 255, 255, 200); p.strokeWeight(0.8 * sk); p.fill(...col); p.circle(gX(u / 100), gY(i), 6.6 * sk);
       }
     }
-    if (I <= 30) { p.fill(...ledColour(P.lam)); p.stroke(255); p.strokeWeight(2 * sk); p.circle(gX(P.U), gY(I), 13 * sk); }
+    if (I <= 30) {
+      p.noStroke(); p.fill(...ledColour(P.lam), 46); p.circle(gX(P.U), gY(I), 24 * sk);                             // a halo round the present point
+      p.fill(...ledColour(P.lam)); p.stroke(255); p.strokeWeight(2 * sk); p.circle(gX(P.U), gY(I), 13 * sk);
+    }
   }
 
   // every canvas text: its ink box pushed to simState.labels (canvas coordinates)
