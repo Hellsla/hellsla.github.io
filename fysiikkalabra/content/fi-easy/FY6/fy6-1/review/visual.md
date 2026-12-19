@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 9292ab93382994b3
+CONTENT-HASH: 00a1db0759d36c47
 
 ## Blocking
 (none)
@@ -8,4 +8,8 @@ CONTENT-HASH: 9292ab93382994b3
 (none)
 
 ## Checked
-batch delta review (round 2, scope: Pysähdy ja mieti -laatikot): pakettikaappaukset eivät sisällä laatikoita, joten renderöin sivun (build.py → preview/fi-easy/fy6-1.html) Chromiumilla 360 px:llä, avasin kaikki aside.stop-think-vastaukset ja mittasin: 3 laatikkoa, ei leikkautumista, ei vaakavieritystä, ei KaTeX-virheitä; avasin kuvakaappaukset laatikoista (yksiköt, desimaalipilkku {,}, \cdot, kaksoispisteet kunnossa). Sisältö hash-vaihto vain fy6-10 ja fy6-13 (yksi vastauslause muutettu kesken, ulkoasuun vaikuttamaton).
+- Delta (sim.js drawing restyle, nine teacher-approved figure pictures, lesson.md): contact sheet 1 (opening, sim at 390 px in t0/t25/t50/t100, figures 1-7), sim-t50-1280, lab-1280 (sim beside experiments), fig-2-390.
+- Sim: A/B rings, cells, lamp glow, switch, electrons and violet current arrows are readable on the new shading; LaTeX labels intact (U, t, Q_A, Q_B); no clipping at 390 or 1280 px. Layout survived.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4
