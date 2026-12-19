@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 8706ca2ad5d93f2d
+CONTENT-HASH: c0698240f43bd38f
 
 ## Blocking
 
 ## Polish
-- [Minor] sim canvas at 300 K — the visible-light strip becomes a thin sliver at the axis start (unchanged by this diff) — optional: none needed.
+- [Minor] sim canvas at 300 K — the visible-light strip is a thin sliver at the axis start (unchanged, as in round 1) — none needed.
 
 ## Checked
-- Delta (sim.js drawing only): opened extra-fy7-9-jalkeen 300K-pitka-1280, 1000K-1280, 3000K-1280, 10000K-390, alku-5800K-390, and this language's own fy7-9-sim-390 and fy7-9-sim-1280.
-- Ball reads as a sphere, halo and glow stay in the body's colour, cold ball grey with glint, stand and shadow clean; IR arrows have a white edge and stay legible on the halo.
-- Curve (3 px ink with a faint warm glow), gradient area, peak dot with glow and the lambda_max label stay clear; axes, ticks, units, gridlines and the spectrum strip unchanged and readable at 390 and 1280 px; nothing clipped; page layout around the sim survived.
-- Labels, readout and controls are unchanged and in this language.
+- Delta round 2: only one sentence of inquiry.json changed (feedback of "Kivi ei säteile lainkaan", ennuste-huone). Opened fy7-9-open-ennusta-1280 (layout of the prediction cards, options, 300 K in KaTeX) and extra-fy7-9-jalkeen-300K-pitka-390 (sim drawing unchanged since round 1).
+- The new ending "Kivi säteilee pääosin infrapunaa." is fluent selkosuomi, matches the wording of the correct option ("säteilee pääosin infrapunaa, jota silmä ei näe") and keeps the math in LaTeX; no new numbers or symbols, so typography is unaffected. The feedback is not open in the capture, but the card layout around it is intact; no clipping or overflow.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

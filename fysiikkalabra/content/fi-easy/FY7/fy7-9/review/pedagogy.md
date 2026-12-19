@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8706ca2ad5d93f2d
+CONTENT-HASH: c0698240f43bd38f
 
 ## Blocking
 (none)
@@ -8,12 +8,7 @@ CONTENT-HASH: 8706ca2ad5d93f2d
 (none)
 
 ## Checked
-- Read the whole packet (fi-easy) line by line: lesson text, every inquiry.json title, prompt, option, feedback, hint, model answer and criterion, exit ticket, sim-spec; no mistranslation, term slip or answer disclosed before commitment.
-- Learning path: hook (forge iron, thermal camera) is answered by Wien's law, the room-temperature infrared experiment and the Sun/skin comparison; goals of the slot (source, spectrum, black body) covered, nothing extra.
-- Predictions can be refuted: koe-1 (3 rows, lambda_max T) and koe-2 (300 K plus 600-900 K, visible share) test them; each wrong option's feedback repairs its misconception.
-- Simulation drawing change (sim.js graphics only): after captures at 300, 1000, 3000, 5800, 10000 K (390 and 1280 px) show readable axes, units, peak marker, visible band and glow colour with a text label, so colour is not the only carrier; no change to controls, text or values.
-- fi-easy sim capture at 1280 px: wide layout, readout beneath the graph, nothing clipped.
-- Worked example staged one step per stage; Find-the-error and transfer task have progressive hints and mistake feedback; workload fits one lesson (two optional items marked).
-- Exit ticket tests the two core ideas (ordering by wavelength, 1/T scaling).
-- Language: reading level, case after number+unit, glossary terms consistent.
-- Exercise set not judged here (reviewed apart).
+- Delta judged in context: the feedback of "Kivi ei säteile lainkaan" now ends "Kivi säteilee pääosin infrapunaa." It still repairs the misconception (every body radiates because its particles move thermally) and names the model value (huippu 9659 nm).
+- The wording is plain Finnish. "pääosin" is a familiar word and fits the selkosuomi level, and the sentence is correct. The option text, the prediction and the experiment that tests it are unchanged, so the prediction can still be refuted by the 300 K run.
+- The change adds no new disclosure. The feedback shows only after the student commits, as before.
+- The rest of the lesson is as passed in round 1 (the diff does not touch it). The simulation graphics captures from round 1 stand.
