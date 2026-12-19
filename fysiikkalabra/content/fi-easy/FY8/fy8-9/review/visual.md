@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 0528abaab5f1facc
+CONTENT-HASH: f2a9c4e680e2ecd6
 
 ## Blocking
 (none)
@@ -8,8 +8,9 @@ CONTENT-HASH: 0528abaab5f1facc
 (none)
 
 ## Checked
-- Delta: one word in the Puoliintumisaika paragraph ("eikä mitään" -> "eikä nolla"). Opened theory-1280-1 (paragraph in context, with the figure above and the table below) and fig-row-1280: the sentence reads naturally and unambiguously ("neljäsosa eikä nolla"), KaTeX renders as before, layout intact, nothing clipped.
-- Figures unchanged and teacher-approved: not re-judged.
+- Delta round 2: the diff is one sentence in inquiry.json simulaatio.calc. Read the new text: fluent Finnish, all symbols and the interval in inline LaTeX ($\Delta t$, $\lambda \Delta t$), no plain quantities, the glossary's terms kept. "oli se säilynyt kuinka kauan tahansa" is clear and says what the memorylessness means.
+- Opened sim-t50-390 and sim-1280: the simulation layout, the drawing and the KaTeX readout survived the change, nothing clipped. The calc box (Laskennan selitys) is collapsed in the captures; I judged it from source.
+- Everything else was passed in round 1 and is unchanged.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
