@@ -1,16 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 7a8b914c5108415b
+CONTENT-HASH: 94ca2c8387d11934
 
 ## Blocking
 (none)
 
 ## Polish
-- Each option now has a small graph beside its text. The graph shows the shape of the claim, so a student can choose by picking the matching picture; the `justify` step keeps the reasoning, so no change is needed. Keep the figure descriptions free of the answer's justification, as they are now.
+- inquiry.json (siirto, tarkistus-3 model) — the remote-control task answer (954 nm) is only an estimate while the model values run about 0.1 V below hc/(e lambda); the solution says so, but the prompt could say "estimate within a few per cent" so a student reading 940 nm is not puzzled.
+- lesson.md "Threshold voltage" — "conservation of energy" is used in the ennuste-2 feedback for the sudden onset; one added clause that the electron must gain about E_g before one photon can form would tie it to the energy gap.
+- inquiry.json ennuste-1 — the hook, the first prediction and the "Common misconception" box give a related sequence quickly; consider that the hook's question about the Planck constant is only answered at the end (fine, but the reflect item is optional, so the opening question may go unanswered on the core path).
+- lesson.md Formula section — the slope paragraph and the two uncertainty paragraphs after fig "sovitus" are dense; a short bullet list of the three sources of deviation would read easier on a phone.
 
 ## Checked
-- Only the Ennusta activity changed; the figures are options of the same single prediction, which is still committed before the experiment reveals it (`reveal` unchanged).
-- Each option graph is legible in its 390 px capture, uses the same axes for every option and gives a reader without sight the same data through its description, without the answer.
-- Wrong options are plausible misconceptions; each figure matches its option text and each feedback repairs the misconception.
-- The correct option is not always in the same place across the lesson's options and is not visibly distinguished.
-- The new fourth option is a real misconception distractor with its own graph and feedback that repairs it (not just restates the answer).
-- The experiment can still refute the prediction; the lesson path, workload and goals are unchanged.
+- Path: prerequisite review (optional), two predictions with misconception-based distractors, then experiments in which the model values can refute them (same V different LEDs; one LED across V).
+- Variable control: koe-1 locks U, koe-2 locks lambda; min 5 points before reveal; consistent with the hook.
+- Feedback repairs misconceptions (resistor, plateau, slowing curve, "bluer with voltage") with model numbers and no letter references.
+- The sim is meaningful: current emerges from U and U_k, graph of tried points, readouts and assumptions boxes are legible at 390 px.
+- The slot goals are covered: photon from an LED, threshold voltage vs wavelength, h from the slope, spectra of LED, laser diode and filament lamp.
+- Interpret task states source "simulated" and names the Graphical Analysis steps; slope and intercept discussion is honest about the model.
+- Worked example is staged, one step each, with reasonableness; the Find-the-error item targets the real misconception (line not through origin).
+- Task figure (ryhma) is needed, legible at 332 px and gives no answer in the text; the grid readings are given only in hint 3.
+- Exit ticket tests the core idea (U_k from lambda) and the lambda uncertainty; criteria in explain items are observable.
+- Workload about one lesson; the checks and exercises were not judged here.
