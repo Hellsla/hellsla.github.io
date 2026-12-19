@@ -1,17 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 1d5463d4eb394318
+CONTENT-HASH: dd2cd9568ecf251c
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- The sim's note line always reads "Orange rectangle: power of the solar cell", even in the LED circuit, where no such rectangle exists. It could appear only in the solar mode. This was already the case before the graphics change.
-- At 1280 px the circuit panel ends in a hard edge and a faint vertical shadow next to the graph. This is cosmetic.
+- assets/sims/fy6/fy6-14 legend (sim-390 capture) — the line "Orange rectangle: power of the solar cell" is shown while the LED circuit is selected, where no rectangle exists — show each legend line only for its circuit.
+- inquiry.json tarkistus-3 model — "$(4.5 - 2.0) : 1\,\Omega$" with the 1 ohm for battery plus wires is an assumed value; add "for example" or "assume" so a student does not read it as a measured fact (the lesson text itself is fine).
+- inquiry.json tarkistus-3 criterion 2 — says "only the internal resistance ... limited the current", while the model answer now adds that the extra voltage is across them; consider one phrase in the criterion ("the extra voltage was across them") so the rewording is also assessed.
+- lesson.md hook — "does not deliver $1.2\,\text{W}$ at any load" half-discloses the maximum-power idea before prediction 2; harmless, since the student still has to find where the maximum lies.
 
 ## Checked
-- This round changes only the drawing code, so I judged the learning path from the packet and the graphics from the captures (sim at 390 and 1280 px, and the before/after composite).
-- The new graphics fit the circuit diagrams better than the old ones. The LED glow is stronger for a larger current, and the "current over 20 mA" warning is still red text. Colour never carries meaning alone: the current arrows and the "I" label, the "reverse direction: no current" text and the "P" label on the orange rectangle are all still there.
-- The graphs are clean: a faint grid, an operating point with a halo, red and blue curves matching the LED colours, and the faint 1000 W/m² reference curve for the solar cell. Axes and units are legible at 390 px and 1280 px.
-- The simulation's texts (readout, how to use, model, calculation) are unchanged and sit behind their named boxes. The layout stays in one column at 390 px and in two panes at 1280 px.
-- The inquiry sequence from the packet stands: a hook, an optional retrieval item and two predictions with a revealing experiment each. Wrong options repair their misconception with model values. The experiments lock the controlled parameters and vary one quantity. The worked example is staged and the figures are in place.
-- I did not re-review the exercises or the Finnish text. Nothing in them changed this round.
+- Round-2 changes: the line 107 rewording (no resistor to take the extra voltage; the battery's internal resistance and the wires limit the current) is more accurate than "almost the whole 4.5 V across the LED", and it matches the tarkistus-3 model and the fi/fi-easy versions. No new jump for the student.
+- Sim arrowheads (before/after composite, sim-390 and sim-1280 captures): now full colour size with a white edge outside; current direction is readable at 360 and 1280 px. Drawing only, with no change to the pedagogy.
+- Learning path: the hook, a prediction with a justification before each experiment, five experiments with locked variables, a conclusion tied to the tables, then theory, a staged example, find-the-error, a transfer task, exercises, checks and the exit ticket. The opening question is answered by experiments 1 and 2 and the theory. The scope matches the slot (semiconductors as components, solar cell as thematic study) and no more.
+- The predictions can be refuted: the wrong options (Ohm-like doubling, constant current, maximum at short circuit) are refuted by the tables. Each option's feedback names the misconception and the model value.
+- The worked example has six stages, one step each, and the reasonableness check includes a 220 ohm resistor. The common-misconception section matches the find-the-error distractors.
+- Figures: the legible 390 px captures of the circuit, characteristic and power graphs have descriptions that give the data without the answer. tarkistus-2 uses a figure that is needed to answer.
+- Tarkista: the concept check has real misconception distractors. The exit ticket tests the core ideas (the reverse direction, why Isc·Uoc is not the power).
+- Workload is about one lesson: experiment 5 and the third check are optional.
+- Wide layout (1280 px captures): the simulation sits beside the experiments, with no clipping.
+- Exercises are not judged here (separate review).

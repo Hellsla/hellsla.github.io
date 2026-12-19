@@ -1,19 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: e7bc91f0ac40b6d2
+CONTENT-HASH: c641fe89404db8e9
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] sim canvas, current arrows (360/390/1280) — the new white-edged arrowheads are clearly smaller and thinner than before, so the violet current direction is weaker, most at 360 px on the bottom and right wires — NEW. Restore the earlier arrowhead size, or keep the new style and make the head about 20 % larger.
-- [Minor] sim canvas at 1280 px, right edge of circuit canvas — the bench gradient ends in a grey vertical band/shadow strip against the graph panel — NEW (before: flat edge). Fade or clip the shadow so it does not read as a stray line.
-- [Minor] graph halo under the red curve (360) — the pink halo along the zero-current baseline (U_D < 0) makes the line look thicker than the axis; the plotted point is still distinct — NEW; acceptable, optionally weaken the halo.
-- [Minor] "Violetti nuoli: ..." caption / text at 390 — the 390 capture still shows older wording ("virran suunta", "kennon teho") than the 360/1280 captures: only a stale-capture difference, not a drawing change; no action.
+- [Minor, new] sim canvas, LED circuit — the arrowhead beside the resistor (left of R) touches the resistor body; the new background shading is slightly darker at the edge. Legible; optional gap of 2-3 px.
+- [Minor, new] sim graph — red glow on the flat part of the curve (reverse/zero region) makes the curve slightly blurry at 360 px; acceptable.
+- [Minor, old] fig/sim — plain-text decimal comma stays in the canvas by teacher's rule; no finding.
 
 ## Checked
-- docs/audits/2026-12-19-sim-grafiikka-fy6/fy6-14-ennen-jalkeen.png (all states: red LED, blue LED over-current, reverse diode, solar cell, at 360/390/1280), fy6-14-koko-360.png, fy6-14-koko-1280.png.
-- review/shots/fy6-14-sim-390.png (the current page, as is).
-- Delta covers only the canvas drawing: labels, texts and positions are unchanged, with no new overlaps or clipping at 360/390/1280. Axis labels, ticks, the operating point (now with a halo) and the orange P rectangle stay legible. Contrast of dark wires and axes on the warm gradient is good. I did not open the other lesson captures.
+- Before/after composite, fy6-14-koko-360.png, fy6-14-sim-390.png, fy6-14-sim-1280.png opened.
+- (a) Current arrowheads: now full colour size in LED circuit at 360/390/1280 and in the solar circuit; clearly visible, fixed.
+- (b) lesson.md line 107 and the tarkistus-3 model answer read: sentences fluent, LaTeX units with thin space, "Se on yli sata kertaa ... 20 mA" fine, display equation aligned with a colon for division; no issue.
+- Contrast, overlaps, clipping: none at 360/390/1280; no horizontal overflow. Figures 1-9 and other captures not reopened (unchanged by the delta).
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4
