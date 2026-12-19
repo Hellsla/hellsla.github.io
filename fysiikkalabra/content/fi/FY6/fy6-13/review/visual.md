@@ -1,17 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 2daeaec13777f0ad
+CONTENT-HASH: 064757156ef45165
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] option figures opt-decay/rise/plateau/zero (fig-8..11, tarkista task 3) — axis letters $I$, $t$ and the label $I = 0$ render at about 7 px on a phone (the thumbnails are about 274 px wide), so they barely read; the curve shapes carry the message and each option's text says the same — enlarge the labels or the thumbnails a little (a shared option-figure size, not per lesson).
-- [Minor] tarkista task 3 at 1280 px — in the two-column grid the cards of the second row stretch to the tallest neighbour (feedback open) and leave an empty band under the thumbnail in the right card — let the grid align cards to the top or keep one column.
-- [Minor] the four thumbnails have no axis scale or origin tick; fine for a qualitative choice, but $I = 0$ appears only on one, so the options are not drawn quite alike.
+- [Minor] sim canvas, battery symbol — the battery keeps a hard white rectangle behind it, which now shows against the warmer gradient at 360/390/1280 px (it did so before too). Fill it with the bench colour or leave it out.
+- [Minor] sim canvas, circuit wires — the soft shadow looks like a grey rectangular band on the left and bottom wires at 390 px. Lower its alpha a little.
+- [Minor] sim graph, current-point marker — the halo behind the red ring slightly blurs the blue dot and the ring where they overlap the line (390 px). The dot stays clear; lower the halo alpha if the teacher wants it crisper.
+- [Minor] sim canvas, breakdown state — the spark ("läpilyönti") is paler than before. It is still easy to see at 360, 390 and 1280 px. Keep its saturation, or raise it a bit.
 
 ## Checked
-- Delta round 1, changed files inquiry.json (layout "figures" and four option figures, teacher-approved).
-- Opened fig-8, fig-9, fig-10, fig-11 at 390 px: red curve on ink axes, one meaning each, no clipping; shapes (flat then drop, slow rise, zero, exponential decay) match their option texts.
-- Opened stage-tarkista-390-1 and -2 (options stack one per row, figure under the text, nothing overflows) and open-tarkista-1280-1 and -2 (two-column option grid, feedback opens inside the card, hint and self-assessment rows intact).
+- Delta review. The change is drawing code only, so I judged it from the teacher-approved before/after composites. I did not open the per-figure captures, because the diff changes only the simulation canvas.
+- Opened fy6-13-ennen-jalkeen.png (air, glass and breakdown states at 360, 390 and 1280 px), fy6-13-koko-360.png, fy6-13-koko-1280.png and fy6-13-pari-390.png.
+- Labels $+Q$, $-Q$, $\overline{E}$, $d$, $U_0$, $W$ and the axis units are in the same places and stay readable. Nothing is clipped or overlapping.
+- Colour roles are kept: field green, charges red and blue, graph line blue, energy area orange. Contrast is the same or better.
+- Controls, readout and layout below the canvas are unchanged. check_layout is clean in the packet.
+- Not checked: other languages (en/fi-easy) beyond the pari/en-390 file, which I did not open. The captures are marked stale for the other reviewers, not for this delta.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 (no text changed) · accessibility 4

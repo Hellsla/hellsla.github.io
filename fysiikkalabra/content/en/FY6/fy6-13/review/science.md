@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 0ce459d39a665a09
+CONTENT-HASH: 549432ae271d1799
 
 ## Blocking
 
 ## Polish
-- lesson.md:237: "about 2 W" has one significant figure, but the reasonableness check gives "≈ 3.4 s". The diff does not touch this line, and I raised it in earlier reports. Fix: write "≈ 3 s".
+- Kaava: the `kaavat` label "capacitor law" for C = Q/U is not a law. "definition of capacitance" would be more accurate.
+- koe-5: the sim breaks down only when E > E_max, so at d = 1.0 mm with 0.1 kV steps the first spark appears at 3.1 kV. lesson-answers.py gives 3.0 kV. Say "just above 3 kV" or note the step.
+- Worked example, reasonableness: "about 2 W" has one significant figure, but the text gives "≈ 3.4 s". Write "≈ 3 s" (carried over from my earlier reports).
 
 ## Checked
-- inquiry.json tarkistus-2: the diff adds `layout: figures` and one figure per option. The four option texts, the feedback and which option is correct are all unchanged.
-- opt-decay (figures.py:263): I = 1.1·e^(−t/1.6). It is greatest at t = 0 and falls more and more slowly towards zero. This matches the correct option and the qualitative charging model in the lesson. It also matches the lesson's own charging figure, where the current falls as U_C rises. The figure shows no exponential formula and no numbers, so it stays inside the scope (charging only qualitatively).
-- opt-rise: I is 0 at t = 0 and rises along a straight line. This matches "zero at first and grows steadily", and the option's feedback still explains correctly why it is wrong (at the start only the resistor limits the current).
-- opt-plateau: the current is constant up to t = 9.5 and then drops vertically to zero. This matches "stays constant … then stops", and the feedback still explains correctly why it is wrong (U_C grows the whole time, so U_R and I fall).
-- opt-zero: the line runs along the time axis, labelled I = 0. This matches "no current passes at all", and the feedback still correctly separates charge passing through the dielectric from current in the wires.
-- Each figure shows only its own option's claim: no figure adds an extra error or a second correct reading. The four share the same axes and scale (t 0–10, I 0–1.25), so they can be compared fairly, and exactly one option is still correct.
-- The teacher approved the drawings (figure:fy6-13/opt-*). I judged only their physics against the option texts. I compared the 390 px captures fig-8 to fig-11 with the figures.py code.
-- The diff changes no formula, model condition or answer value. The rest of the lesson is as I passed it.
-- The content hash (--lang en) is 0ce459d39a665a09 at the start and at the end.
+- sim.js diff against HEAD~1: drawing changes only (gradients, shadows, glow, spark layers, lit charges). `model()`, `cap()`, `onSource`, the adapter, `reset`, simState and the charge and field-line spacing are unchanged.
+- One script, my own formulas: C = 88.5 pF. koe-1: Q 44.3/88.5/132.8/177.1 nC, W 11.1/44.3/99.6/177.1 µJ. koe-2: C 177.1/88.5/44.3/22.1 pF, E 1.0/0.50/0.25/0.125 MV/m. koe-3: U 1.00/0.476/0.270/0.179 kV, W 44.3/21.1/12.0/7.9 µJ. koe-4: glass Q 495.8 nC. Worked example: 6.75 J, 6750 W, Q 0.045 C. Kertaus: 4.0 J (distractors 4 kJ and 4 mJ). Virhe: 33 840, 67 680, 2820 and 0.034 J. Siirto: 190.35 µJ (mistakes 380.7 and 42.3). TV: 11.98 J. Exit: 1.2 mC. Paper: 160 V. 10 µF at 20 V: 2.0 mJ. All match the text, feedback, model answers and lesson-answers.py.
+- Predictions and checks: each has exactly one correct option (ennuste-1 ×4 energy, ennuste-2 voltage drops, tarkistus-1 closer plates, tarkistus-2 decaying current). Every distractor is wrong, and its feedback repairs the right misconception.
+- Experiments: each one locks everything except the varied parameter. In koe-3, `set()` applies `lahde` last and fires change, so `onSource` holds Q = C·U0 = 88.5 nC. The capture shows the open switch and 88.5 nC. Every measured key is in simState.
+- Physics checked and correct: plate charges +Q and −Q (total zero), electrons leaving the + plate, polarisation direction (figure and sim molecules), E = U/d, the conditions of the parallel-plate formula, the connected/disconnected table and its mechanisms, and the field doing work on the slab. The half-energy loss is stated as a result of this charging model only. Charging is treated only qualitatively, which is within scope. In the sim, the battery polarity matches +Q on the left plate.
+- Hash 549432ae271d1799 at start and end.
