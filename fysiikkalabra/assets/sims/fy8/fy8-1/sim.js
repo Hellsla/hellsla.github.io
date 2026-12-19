@@ -125,7 +125,7 @@ new p5((p) => {
     }
     // the glass: a highlight along the top, a faint reflection along the bottom, the outline
     cv.save(); cv.lineCap = 'round';
-    cv.strokeStyle = 'rgba(255,255,255,0.85)'; cv.lineWidth = 5 * s; cv.beginPath(); cv.moveTo(X(72), Y(80)); cv.lineTo(X(140), Y(80)); cv.stroke();
+    cv.strokeStyle = 'rgba(255,255,255,0.85)'; cv.lineWidth = 5 * s; cv.beginPath(); cv.moveTo(X(66), Y(79)); cv.lineTo(X(92), Y(79)); cv.stroke();
     cv.lineWidth = 3 * s; cv.beginPath(); cv.moveTo(X(240), Y(80)); cv.lineTo(X(350), Y(80)); cv.stroke();
     cv.strokeStyle = 'rgba(255,255,255,0.5)'; cv.lineWidth = 2.5 * s; cv.beginPath(); cv.moveTo(X(130), Y(292)); cv.lineTo(X(330), Y(292)); cv.stroke(); cv.restore();
     p.noFill(); p.stroke(...INKC); p.strokeWeight(2 * sk); p.rect(X(40), Y(70), 350 * s, 230 * s, 30 * s);
