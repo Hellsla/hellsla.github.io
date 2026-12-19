@@ -94,7 +94,9 @@ new p5((p) => {
     readout.html(__('lukemat', { alue: R.name, lukema: val, lamppu: st.on ? __('palaa') : __('ei_pala') }));
     window.simState = { N: st.N, U0: st.U0, kytkenta: st.pos, alue: st.key, mode: R.mode, IL: st.IL, IR: st.IR, Im: st.Im, Um: st.Um,
       UL: st.IL * RL, UR: st.IR * RR, fuse: st.fuse, ol: st.ol, reading: st.reading, PL: st.PL, lamppu: st.on ? 'palaa' : 'ei',
-      ImA: R.mode === 'A' ? (typeof st.reading === 'number' ? Number((st.reading * (R.unit === 'A' ? 1000 : 1)).toFixed(1)) : st.reading) : '–', UV: R.mode === 'V' ? st.reading : '–', labels: null };
+      // ImA and UV go into the experiment tables: as the display shows them (the range's own decimals, the page's decimal sign), so a table row keeps the digits the range gives
+      ImA: R.mode === 'A' ? (typeof st.reading === 'number' ? shownAs(st.reading * (R.unit === 'A' ? 1000 : 1), R.unit === 'A' ? 0 : 1) : st.reading) : '–',
+      UV: R.mode === 'V' ? (typeof st.reading === 'number' ? shownAs(st.reading, R.dec) : st.reading) : '–', labels: null };
     const cw = document.getElementById('sim-root').clientWidth || 600;
     const narrow = cw < 500, k = Math.max(1, 600 / cw);
     G = narrow ? NARROW : WIDE;
@@ -287,4 +289,5 @@ new p5((p) => {
   // a number in LaTeX with the page language's decimal sign (lang "format.decimal": {,} in Finnish, . in English)
   const DEC = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent).format.decimal === '.' ? '.' : '{,}'; } catch (e) { return '{,}'; } })();
   const tx = (x, d) => x.toFixed(d).replace(/^-(0(\.0+)?)$/, '$1').replace('.', DEC);
+  const shownAs = (x, d) => x.toFixed(d).replace(/^-(0(\.0+)?)$/, '$1').replace('.', DEC === '.' ? '.' : ',');   // plain text for a table cell
 });
