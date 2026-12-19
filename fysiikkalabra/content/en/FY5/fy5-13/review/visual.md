@@ -1,10 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: ea57d374673cf602
+CONTENT-HASH: 4a4ce5577d9fa5d3
 
 ## Blocking
 
 ## Polish
-- [Minor] Tarkista with per-option feedback: the feedback sits in the left grid cell and the right card stretches empty at 1280 px; existing shared pattern, consider letting the feedback span the row.
+- [Minor] sim canvas, 390 px — the string picture is cropped at the left by the canvas edge (vibrator case touches the edge); existing layout, consider a few px margin.
 
 ## Checked
-- batch delta review: opened the Ennusta/Tarkista captures at 1280 and 390 px (option figures, choice grid, opened feedback); figures legible, palette and notation consistent, nothing clipped.
+- delta (sim.js render only): opened fy5-13-sim-1280.png, fy5-13-sim-t50-390.png and docs/audits/2026-12-19-sim-grafiikka-fy5/fy5-13-ennen-jalkeen.png (string, open pipe, closed pipe, before/after at 360, 390 and 1280 px).
+- Gradients, shadows and the pale rim on the string add depth without hiding the string, nodes (N/A labels), dimension line or graph; the blue string and its envelope stay distinct; the labels and graph are unchanged and legible; no clipping or overflow.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
