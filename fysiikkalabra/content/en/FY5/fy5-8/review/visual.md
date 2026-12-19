@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 3b2f0c6e70723114
+CONTENT-HASH: 8a4c3750100c2142
 
 ## Blocking
 - none
@@ -8,11 +8,10 @@ CONTENT-HASH: 3b2f0c6e70723114
 - none
 
 ## Checked
-- Delta: only the simulation's drawing code changed (gradients, shadows, steel-wire spring, lit cart and hand, graph-paper plot area).
-- docs/audits/2026-12-19-sim-grafiikka-fy5/fy5-8-ennen-jalkeen.png: all five states (start, spring B with points, spring C compressed, spring A) at 360, 390 and 1280 px, before and after. Geometry, labels and values are identical.
-- The force arrows stay red and the dimension arrow for x stays ink. The compressed spring C still reads as a coil.
-- The LaTeX labels are unchanged and not covered by the new shading. The triangle, the points and the gridlines stay distinct on the paper-like plot area.
-- fy5-8-sim-390 and fy5-8-sim-1280: the layout survived, the readout, slider, spring selector and button are intact, and nothing is clipped.
+- Delta round 2: the one changed line of sim.js (the hand's finger lines drawn again in ink).
+- fy5-8-sim-1280: the three finger lines show on the hand, the coil, cart, graph, readout, slider and selector are intact, and nothing is clipped.
+- fy5-8-sim-390: the layout survived, and the finger lines are small but visible. The decimal point is used consistently in the readout and axes on the en page (0.0 N, 0.00 m, 0.000 J).
+- Round 1 covered the rest of the sim drawing and the figures. The diff changes no text or figure, and the rest of the page is untouched.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
