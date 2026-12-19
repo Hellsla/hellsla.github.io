@@ -99,8 +99,15 @@ new p5((p) => {
   function film(st, bx, by, bw, bh, fh) {
     const ytop = by + bh * 0.42, th = 4 + st.d / 1000 * bh * 0.2, ybot = ytop + th;
     const below = st.tilanne === 'saippua' ? AIRC : GLASSC;
-    p.noStroke(); p.fill(...below); p.rect(bx, ybot, bw, by + bh - ybot);
-    p.fill(...FILM[st.tilanne]); p.rect(bx, ytop, bw, th);
+    const c = p.drawingContext, tone = (col, k2) => `rgb(${col.map((q) => Math.min(255, Math.round(q * k2))).join(',')})`;
+    c.save();
+    if (st.tilanne !== 'saippua') { const gg = c.createLinearGradient(0, ybot, 0, by + bh); gg.addColorStop(0, tone(GLASSC, 1.03)); gg.addColorStop(1, tone(GLASSC, 0.92)); c.fillStyle = gg; }   // the glass deepens downwards
+    else c.fillStyle = tone(below, 1);
+    c.fillRect(bx, ybot, bw, by + bh - ybot);
+    const fg = c.createLinearGradient(0, ytop, 0, ybot); fg.addColorStop(0, tone(FILM[st.tilanne], 1.04)); fg.addColorStop(1, tone(FILM[st.tilanne], 0.94));   // the film: lighter under its top surface
+    c.fillStyle = fg; c.fillRect(bx, ytop, bw, th);
+    if (th > 7) { c.fillStyle = 'rgba(255,255,255,0.5)'; c.fillRect(bx, ytop + 1.6, bw, 1.4); }
+    c.restore();
     p.stroke(...INKC); p.strokeWeight(2); p.line(bx, ytop, bx + bw, ytop); p.line(bx, ybot, bx + bw, ybot);
     // rays: in at 20° from the normal (drawn slanted only so that they separate), out as rays 1 and 2
     const a = 20 * Math.PI / 180, b = Math.asin(Math.sin(a) / st.n), yr = by + fh * 2.4;
@@ -121,9 +128,9 @@ new p5((p) => {
     lab('$d$', xd - 8, ytop + th / 2 + fh * 0.35, 'r', fh, INKC);
     // media
     const nf = tx(st.n, 2);
-    lab(`$\\text{${__('ilma')}},\\ n = 1{,}00$`, bx + bw - 4, by + fh * 1.2, 'r', fh, INKC);
+    lab(`$\\text{${__('ilma')}},\\ n = ${tx(1, 2)}$`, bx + bw - 4, by + fh * 1.2, 'r', fh, INKC);
     lab(`$\\text{${__(st.tilanne === 'saippua' ? 'kalvo_s' : 'kalvo_p')}},\\ n = ${nf}$`, bx + bw - 4, ybot + fh * 1.4, 'r', fh, INKC);
-    lab(st.tilanne === 'saippua' ? `$\\text{${__('ilma')}},\\ n = 1{,}00$` : `$\\text{${__('lasi')}},\\ n = 1{,}52$`, bx + bw - 4, by + bh - fh * 0.4, 'r', fh, INKC);
+    lab(st.tilanne === 'saippua' ? `$\\text{${__('ilma')}},\\ n = ${tx(1, 2)}$` : `$\\text{${__('lasi')}},\\ n = ${tx(1.52, 2)}$`, bx + bw - 4, by + bh - fh * 0.4, 'r', fh, INKC);
   }
 
   // --- waves 1 and 2 and their sum, for the chosen wavelength ---
@@ -137,8 +144,10 @@ new p5((p) => {
     dashed(xc, rows[0] - amp - 6, xc, rows[2] + 2 * amp + 4);
     for (let i = 0; i < 3; i++) {
       p.stroke(...MUTEDC); p.strokeWeight(1); p.line(x0, rows[i], x1, rows[i]);
-      p.noFill(); p.stroke(...(i < 2 ? RAYC : INKC)); p.strokeWeight(i < 2 ? 2.5 : 3);
-      p.beginShape(); for (let x = x0; x <= x1 + 0.1; x += 2) p.vertex(x, rows[i] - wv(x, i)); p.endShape();
+      for (const [al, extra] of [[36, 5.5], [255, 0]]) {                                         // a soft glow under each wave
+        p.noFill(); p.stroke(...(i < 2 ? RAYC : INKC), al); p.strokeWeight((i < 2 ? 2.5 : 3) + extra); p.strokeJoin(p.ROUND);
+        p.beginShape(); for (let x = x0; x <= x1 + 0.1; x += 2) p.vertex(x, rows[i] - wv(x, i)); p.endShape();
+      }
       lab(i === 0 ? '$1$' : i === 1 ? '$2$' : '$1 + 2$', bx + 4, rows[i] + fh * 0.35, 'l', fh, INKC);
     }
   }
@@ -150,11 +159,16 @@ new p5((p) => {
     for (let v = 2; v <= 8; v += 2) p.line(x0, Y(v), x1, Y(v));
     for (let l = 450; l <= 700; l += 50) p.line(X(l), y0, X(l), y1);
     for (let l = 400; l < 700; l += 2) { p.noStroke(); p.fill(...lamColour(l + 1)); p.rect(X(l), y0 - 8, X(l + 2) - X(l) + 0.5, 8); }
-    p.noFill(); p.stroke(...INKC); p.strokeWeight(3); p.beginShape();
-    for (let l = 400; l <= 700; l += 2) p.vertex(X(l), Y(R(st.d, l, S.n, S.ns) * 100)); p.endShape();
+    p.noStroke(); p.fill(255, 255, 255, 70); p.rect(x0, y0 - 8, x1 - x0, 2.6);                   // a line of light along the colour strip
+    for (const [al, w] of [[30, 8.5], [255, 3]]) {                                              // a soft glow under the curve
+      p.noFill(); p.stroke(...INKC, al); p.strokeWeight(w); p.strokeJoin(p.ROUND); p.beginShape();
+      for (let l = 400; l <= 700; l += 2) p.vertex(X(l), Y(R(st.d, l, S.n, S.ns) * 100)); p.endShape();
+    }
     const xm = X(st.lam), ym = Y(st.R);
     dashed(xm, ym, xm, y0);
+    p.noStroke(); p.fill(...RAYC, 46); p.circle(xm, ym, 30);
     p.fill(...RAYC); p.stroke(255); p.strokeWeight(2); p.circle(xm, ym, 13);
+    p.noStroke(); p.fill(255, 255, 255, 180); p.circle(xm - 1.8, ym - 1.8, 3.6);
     p.stroke(...INKC); p.strokeWeight(2.5); p.line(x0, y0, x1 + 4, y0); p.line(x0, y0, x0, y1 - 14);
     p.noStroke(); p.fill(...INKC);
     p.triangle(x1 + 14, y0, x1 + 2, y0 - 6, x1 + 2, y0 + 6); p.triangle(x0, y1 - 24, x0 - 6, y1 - 12, x0 + 6, y1 - 12);
@@ -171,11 +185,19 @@ new p5((p) => {
   // --- the colour of the reflected white light ---
   function swatch(st, cx, cy, w, fh, wide) {
     const h = wide ? fh * 1.6 : w * 0.6, x = cx - w / 2, y = wide ? cy - h : cy - h / 2;
+    p.noStroke(); for (const [d, al] of [[5, 14], [3, 22], [1.5, 30]]) { p.fill(31, 41, 51, al); p.rect(x + 0.5 * d, y + d, w, h, 5); }   // the sample's soft shadow
     p.stroke(...INKC); p.strokeWeight(2); p.fill(...st.rgb); p.rect(x, y, w, h, 4);
     lab(`$\\text{${__('vari')}}$`, wide ? x - 8 : cx, wide ? y + h / 2 + fh * 0.35 : y - fh * 0.6, wide ? 'r' : 'c', fh, INKC);
   }
 
-  function rayLine(x1, y1, x2, y2, w) { p.stroke(...RAYC); p.strokeWeight(w); p.line(x1, y1, x2, y2); }
+  // a ray: a halo, the ray and a bright core
+  function rayLine(x1, y1, x2, y2, w) {
+    p.strokeCap(p.ROUND);
+    p.stroke(...RAYC, 44); p.strokeWeight(w + 5.5); p.line(x1, y1, x2, y2);
+    p.stroke(...RAYC); p.strokeWeight(w); p.line(x1, y1, x2, y2);
+    p.stroke(255, 255, 255, 150); p.strokeWeight(w * 0.28); p.line(x1, y1, x2, y2);
+    p.strokeCap(p.SQUARE);
+  }
   function arrowHead(x1, y1, x2, y2) {
     const L = Math.hypot(x2 - x1, y2 - y1), ux = (x2 - x1) / L, uy = (y2 - y1) / L, mx = (x1 + x2) / 2 + ux * 6, my = (y1 + y2) / 2 + uy * 6;
     p.noStroke(); p.fill(...RAYC); p.triangle(mx, my, mx - ux * 12 - uy * 5, my - uy * 12 + ux * 5, mx - ux * 12 + uy * 5, my - uy * 12 - ux * 5);

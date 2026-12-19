@@ -49,6 +49,7 @@ new p5((p) => {
     if (p.__H !== H) { p.__H = H; p.resizeCanvas(600, H); setTimeout(() => p.redraw(), 0); return; }
     labels = [];
     p.background(...PAPERC);
+    { const c = p.drawingContext; c.save(); const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, 'rgb(253,253,254)'); g.addColorStop(1, 'rgb(242,244,247)'); c.fillStyle = g; c.fillRect(0, 0, 600, H); c.restore(); }
     scene(s, fh);
     views(s, fh, H);
     window.simState = { n: s.n, theta1: s.theta1, theta2: s.theta2, theta3: s.theta3, i1: s.i1, i2: s.i2, i3: s.i3, d: s.d, cos2: s.cos2, labels };
@@ -68,12 +69,20 @@ new p5((p) => {
   function scene(s, fh) {
     const { out, ps, th } = stages(s);
     // the lamp: a glowing bulb on a dark base
-    p.noStroke(); p.fill(...LAMPC, 90); p.circle(XL, YB, 64);
-    p.stroke(...INKC); p.strokeWeight(2); p.fill(...LAMPC); p.circle(XL, YB, 36);
-    p.fill(108, 117, 125); p.rect(XL - 10, YB + 18, 20, 16, 3);
+    const c = p.drawingContext; c.save();
+    const hg = c.createRadialGradient(XL, YB, 12, XL, YB, 40); hg.addColorStop(0, `rgba(${LAMPC.join(',')},0.75)`); hg.addColorStop(1, `rgba(${LAMPC.join(',')},0)`);   // the bulb's light fades outwards
+    c.fillStyle = hg; c.beginPath(); c.arc(XL, YB, 40, 0, 2 * Math.PI); c.fill();
+    const bg = c.createLinearGradient(XL - 10, 0, XL + 10, 0); bg.addColorStop(0, 'rgb(84,92,100)'); bg.addColorStop(0.35, 'rgb(160,168,176)'); bg.addColorStop(1, 'rgb(72,80,88)');   // the base: turned metal
+    c.fillStyle = bg; c.strokeStyle = `rgb(${INKC.join(',')})`; c.lineWidth = 2; c.beginPath(); c.roundRect(XL - 10, YB + 18, 20, 16, 3); c.fill(); c.stroke();
+    const lg = c.createRadialGradient(XL - 5, YB - 6, 1, XL, YB, 18); lg.addColorStop(0, 'rgb(255,250,236)'); lg.addColorStop(0.55, `rgb(${LAMPC.join(',')})`); lg.addColorStop(1, 'rgb(240,160,80)');
+    c.fillStyle = lg; c.beginPath(); c.arc(XL, YB, 18, 0, 2 * Math.PI); c.fill(); c.stroke(); c.restore();
     lab(`$\\text{${__('lamppu')}}$`, 14, 55, 'l', fh, INKC);
     // the beam axis, fainter where the light is weaker
-    for (const [xa, xb, I] of out) { p.stroke(...RAYC, 60 + 195 * Math.min(1, I / 50)); p.strokeWeight(2); p.line(xa, YB, xb, YB); }
+    for (const [xa, xb, I] of out) {
+      const al = 60 + 195 * Math.min(1, I / 50);
+      p.stroke(...RAYC, al * 0.18); p.strokeWeight(8); p.line(xa, YB, xb, YB);                    // the beam's glow, as bright as the beam
+      p.stroke(...RAYC, al); p.strokeWeight(2); p.line(xa, YB, xb, YB);
+    }
     // the electric field in each stage
     for (const [xa, xb, I, a] of out) {
       if (a === null) { for (const x of [xa + 14, (xa + xb) / 2, xb - 14]) star(x, YB, E0 * 0.8); continue; }
@@ -83,14 +92,21 @@ new p5((p) => {
     ps.forEach((k, j) => disc(XP[k], YB, th[j]));
     ps.forEach((k) => lab(`$\\text{P}_${k + 1}$`, XP[k], 55, 'c', fh, INKC));
     // the screen and its bright spot
-    p.stroke(...INKC); p.strokeWeight(2); p.fill(...GLASSC);
-    p.quad(XS - 8, YB - 52, XS + 8, YB - 64, XS + 8, YB + 52, XS - 8, YB + 64);
-    p.noStroke(); p.fill(...RAYC, 255 * Math.min(1, s.i3 / 50)); p.ellipse(XS, YB, 12, 34);
+    c.save(); const sg = c.createLinearGradient(XS - 8, 0, XS + 8, 0); sg.addColorStop(0, 'rgb(250,252,253)'); sg.addColorStop(1, 'rgb(214,224,231)');
+    c.fillStyle = 'rgba(31,41,51,0.12)'; c.beginPath(); c.moveTo(XS - 5, YB - 48); c.lineTo(XS + 11, YB - 60); c.lineTo(XS + 11, YB + 56); c.lineTo(XS - 5, YB + 68); c.closePath(); c.fill();
+    c.fillStyle = sg; c.strokeStyle = `rgb(${INKC.join(',')})`; c.lineWidth = 2; c.lineJoin = 'round';
+    c.beginPath(); c.moveTo(XS - 8, YB - 52); c.lineTo(XS + 8, YB - 64); c.lineTo(XS + 8, YB + 52); c.lineTo(XS - 8, YB + 64); c.closePath(); c.fill(); c.stroke(); c.restore();
+    const sa = Math.min(1, s.i3 / 50);
+    p.noStroke(); p.fill(...RAYC, 60 * sa); p.ellipse(XS, YB, 15, 50); p.fill(...RAYC, 255 * sa); p.ellipse(XS, YB, 12, 34);   // the spot and its spill, as bright as the light
+    p.fill(255, 255, 255, 150 * sa); p.ellipse(XS, YB, 4.5, 15);
     lab(`$\\text{${__('varjostin')}}$`, 592, 55, 'r', fh, INKC);
   }
 
   function disc(x, y, a) {
-    p.stroke(...INKC); p.strokeWeight(2.5); p.fill(...FILM, 150); p.ellipse(x, y, 2 * R * SQ, 2 * R);
+    const c = p.drawingContext; c.save();
+    const dg = c.createLinearGradient(x - R * SQ, y - R, x + R * SQ, y + R); dg.addColorStop(0, `rgba(${FILM.map((q) => Math.min(255, q + 30)).join(',')},0.66)`); dg.addColorStop(1, `rgba(${FILM.map((q) => Math.round(q * 0.86)).join(',')},0.6)`);   // tinted film: lit from the upper left
+    c.fillStyle = dg; c.strokeStyle = `rgb(${INKC.join(',')})`; c.lineWidth = 2.5; c.beginPath(); c.ellipse(x, y, R * SQ, R, 0, 0, 2 * Math.PI); c.fill(); c.stroke();
+    c.strokeStyle = 'rgba(255,255,255,0.7)'; c.lineWidth = 1.6; c.lineCap = 'round'; c.beginPath(); c.ellipse(x, y, R * SQ - 3.4, R - 3.4, 0, 1.08 * Math.PI, 1.42 * Math.PI); c.stroke(); c.restore();
     const ux = Math.sin(rad(a)), uy = Math.cos(rad(a)), vx = Math.cos(rad(a)), vy = -Math.sin(rad(a));
     p.stroke(...MUTEDC); p.strokeWeight(1.5);
     for (let d = -R + 9; d <= R - 9; d += 9) {
@@ -108,9 +124,11 @@ new p5((p) => {
     for (let x = xa; x <= xb + 0.01; x += 2) pts.push([x, Math.sin(2 * Math.PI * (x - xa) / L)]);
     p.stroke(...EC, 110); p.strokeWeight(1.5);
     for (let j = 0; j < pts.length; j += 3) { const [x, v] = pts[j]; p.line(x, YB, x + A * v * ux, YB + A * v * uy); }
-    p.noFill(); p.stroke(...EC); p.strokeWeight(2.5); p.beginShape();
-    for (const [x, v] of pts) p.vertex(x + A * v * ux, YB + A * v * uy);
-    p.endShape();
+    for (const [al, w] of [[40, 7.5], [255, 2.5]]) {                                             // a soft glow under the wave
+      p.noFill(); p.stroke(...EC, al); p.strokeWeight(w); p.strokeJoin(p.ROUND); p.beginShape();
+      for (const [x, v] of pts) p.vertex(x + A * v * ux, YB + A * v * uy);
+      p.endShape();
+    }
   }
 
   function star(x, y, L) {
@@ -138,7 +156,9 @@ new p5((p) => {
     p.drawingContext.setLineDash([]);
     for (const [xa, xb, I, a] of out) {
       const x = (xa + xb) / 2;
-      p.stroke(...INKC); p.strokeWeight(2); p.fill(...GLASSC); p.circle(x, yc, 2 * r);
+      { const c = p.drawingContext; c.save(); c.fillStyle = 'rgba(31,41,51,0.12)'; c.beginPath(); c.arc(x + 1.5, yc + 3, r + 1, 0, 2 * Math.PI); c.fill();   // each view: a pale disc on its soft shadow
+        const vg = c.createRadialGradient(x - 10, yc - 12, 4, x, yc, r); vg.addColorStop(0, 'rgb(255,255,255)'); vg.addColorStop(1, `rgb(${GLASSC.map((q) => Math.round(q * 0.97)).join(',')})`);
+        c.fillStyle = vg; c.strokeStyle = `rgb(${INKC.join(',')})`; c.lineWidth = 2; c.beginPath(); c.arc(x, yc, r, 0, 2 * Math.PI); c.fill(); c.stroke(); c.restore(); }
       if (a === null) { for (const b of [0, 45, 90, 135]) dbl(x, yc, Math.sin(rad(b)), -Math.cos(rad(b)), 26, 2.5, 8); }
       else {
         p.stroke(...MUTEDC); p.strokeWeight(1.5); p.drawingContext.setLineDash([4, 4]);

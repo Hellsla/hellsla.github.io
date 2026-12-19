@@ -1,18 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: bb6171d249f8f4a6
+CONTENT-HASH: 481fdfaaae3ca241
 
 ## Blocking
 
-
 ## Polish
-- content/fi/FY7/fy7-8/lesson.md:161 — "noin $1{,}73$-kertaisen tehon kaksijohtimiseen malliin verrattuna" compares with $P = UI$, which has no $\cos\varphi$; the comparison holds when the two-conductor power is taken as $UI\cos\varphi$ (or with $\cos\varphi = 1$). This is a fair simplification (C) and leaves no wrong picture. Optional: "kaksijohtimiseen malliin $P = UI\cos\varphi$ verrattuna".
+- assets/sims/fy7/fy7-8/sim.js:851 — one heat-shimmer wave already shows at 0,5–2 % loss (0,75 % at the default 400 kV), so the line looks visibly "hot" at a negligible loss; existing behaviour, unchanged by this diff — consider starting the shimmer at a larger share (e.g. 2 %).
 
 ## Checked
-- $P = \sqrt{3}\,UI\cos\varphi$ is the right active power of a balanced three-phase system, with $U$ the line-to-line voltage (pääjännite) and $I$ the phase-conductor current. The symbols and units are named, and the condition "tasaisesti kuormitettu" is stated (B satisfied).
-- "Tehokerroin on yksi, kun virta ja jännite ovat samanvaiheiset" is correct. $\sqrt{3} \approx 1{,}73$ was recomputed (one example: $400\,\text{kV} \cdot 1\,\text{kA} \cdot \sqrt{3} \approx 693\,\text{MW}$).
-- Causality is unchanged: a high transmission voltage means a smaller current and smaller losses for the same power. The two-conductor model $P = UI$ is still declared as the model for the chapter's calculations.
-- Summary line 220 agrees with lines 157–161 (pääjännite, the same formula).
-- Consistency with inquiry.json: the sim model box (line 108) still calls the real grid three-phase with the same dependence of the loss on current. Every √2 in inquiry.json is the effective value from the previous chapter and is unrelated to this change. The grid figure's alt text (single-line drawing of three-phase lines) is consistent.
-- Scope: transmission belongs to the FY7 central content "muuntaja ja energian siirto sähkövirran avulla". The formula is given as context, with no calculation required, and no later-course physics is added.
-- This change resolves my previous Polish item: the exercise set's three-phase task and its "pääjännite" are now supported by the theory.
-- Hash bb6171d249f8f4a6 at start and end.
+- Diff against origin/main: only drawing code changed (background and sky gradients, clouds, hills, shadows, box/trafo shading, line glow and pale edge, shimmer strokes, window glow, bar gradients); `state()`, simState, adapter, sliders, ranges and labels unchanged.
+- New glow alpha `70·f` uses the same loss-share factor f as the line colour (skipped at f = 0); window glow scales with P_perille : P and is 0 in the impossible state: the picture still encodes the model, nothing new can mislead.
+- Captures before/after (400 kV default, 50 kV/50 MW/100 km, 110 kV/500 MW/300 km, 20 kV impossible, 390 and 1280 px): readouts and bar lengths identical; 110 kV case I = 4545 A, P_h = 247,9 MW, P_perille = 252,1 MW recomputed; bars to one scale.
+- Impossibility condition R I ≥ U ⇔ P_h ≥ P; threshold 34,6 kV at 200 MW/150 km, so the optional 50 kV row (96 MW, 48 %) is valid.
+- One script recomputed all 37 numbers of lesson-answers.py with my own formulas: all agree (1980 turns, 81,82 A, 9,0 MW; 4000/2000/1000/500 A, 96/24/6,0/1,5 MW, 48/12/3,0/0,75 %; 720 kW and mistakes 1 512 500 / 2,4 / 0,72; 0,2609 A, 95,8 A; 11,5 V; 1 : 9; 229,8 V).
+- Loss graph: plotted points (100 kV → y 179,6; 200 → 262,4; 400 → 283,1; curve top 24,5 % at 70 kV) match R P : U² to scale.
+- Ideal transformer (U₁ : U₂ = N₁ : N₂ = I₂ : I₁, rms values), DC gives no induced voltage except at switching, P_h = R I² with U not across the line, two-wire model and three-phase √3 U I cos φ stated: correct and within FY7.
+- Predictions: exactly one correct option each; distractor feedback (halving, U²/R, unchanged power; 24 V, 12 V) correct with model numbers.
+- koe-1 isolates U (P, l locked); slider step 10 kV reaches 50/100/200/400; simState gives I, Ph, osuus.
+- Energy wording "sisäenergiaksi, joka siirtyy lämpönä ympäristöön" follows the guardrail; explain models and exit ticket agree with the theory.

@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: fab3dbae3a3ca3ca
+CONTENT-HASH: 36b735bd4dae210c
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- [Minor] simulation canvas, weak reflected ray (a75/sim-390) — the halo around the faint reflected ray makes it slightly diffuse at small R; acceptable, optional: keep halo alpha proportional to R (already is).
 
 ## Checked
-- Delta round 2, en. The diff removes the simulation's note line about the normal and rewords the broken-straw prompt in inquiry.json.
-- Opened review/shots/fy7-10-sim-390.png and fy7-10-sim-1280.png. Both show the simulation without the note: the dashed normal and the labels α1, β and α2 are still clear. The readout is in KaTeX with units, the controls are intact, and nothing is clipped or overflowing.
-- I did not open the contact sheets or the picture captures (webp files). They are marked as figures the teacher approved, and the diff shows no change to them beyond that.
-- I read the reworded straw prompt in the diff. It is fluent and unambiguous, with no maths or unit issues.
+- Delta (sim.js drawing only): after-captures extra-fy7-10-jalkeen-a75-1280, -a0-390, -lasi-ilma-kokonaisheijastus-390 (fi), before a75-1280 for comparison; this language's own fy7-10-sim-390 and fy7-10-sim-1280.
+- Gradients, light line under surface, lit point, beam halo and laser body: no clipping, labels (LaTeX) and angle arcs unobscured, ray colour unchanged, normal and protractor legible, TIR and normal-incidence states intact; page layout around the sim intact at 390 and 1280 px.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5 (the Finnish score is for the English text, which is what this review covers)
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

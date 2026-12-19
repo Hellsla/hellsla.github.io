@@ -61,7 +61,13 @@ new p5((p) => {
 
   function picture(s, fh) {
     const cx = 300, cy = 200, Rp = 132;
-    p.noStroke(); p.fill(...FILL[s.m1]); p.rect(0, 0, 600, cy); p.fill(...FILL[s.m2]); p.rect(0, cy, 600, 400 - cy);
+    // the two materials: glass, water and the like a little lighter towards the top, with a line of light just under the surface of the lower one
+    const c = p.drawingContext, shade = (col, y0, y1) => { const g = c.createLinearGradient(0, y0, 0, y1);
+      g.addColorStop(0, `rgb(${col.map((q) => Math.min(255, Math.round(q + 7))).join(',')})`); g.addColorStop(1, `rgb(${col.map((q) => Math.round(q * 0.955)).join(',')})`); c.fillStyle = g; c.fillRect(0, y0, 600, y1 - y0); };
+    const flat = (col, y0, y1) => { c.fillStyle = `rgb(${col.join(',')})`; c.fillRect(0, y0, 600, y1 - y0); };   // air stays plain
+    c.save(); (s.m1 === 'ilma' ? flat : shade)(FILL[s.m1], 0, cy); (s.m2 === 'ilma' ? flat : shade)(FILL[s.m2], cy, 400);
+    if (s.m2 !== 'ilma') { c.fillStyle = 'rgba(255,255,255,0.45)'; c.fillRect(0, cy + 1.5, 600, 1.6); }
+    c.restore();
     // protractor ring with ticks every 10°, longer every 30°
     p.noFill(); p.stroke(...RULEC); p.strokeWeight(2); p.circle(cx, cy, 2 * Rp);
     p.stroke(...MUTEDC); p.strokeWeight(1.5);
@@ -83,6 +89,9 @@ new p5((p) => {
     beam(inc[0], inc[1], cx, cy, 4.5, 255, 0.4);
     beam(cx, cy, cx + Lr * Math.sin(a1), cy - Lr * Math.cos(a1), 1.5 + 3 * s.R / 100, 70 + 185 * s.R / 100, 0.8);
     if (!s.tir) beam(cx, cy, cx + Lr * Math.sin(s.alpha2 * RAD), cy + Lr * Math.cos(s.alpha2 * RAD), 1.5 + 3 * s.T / 100, 70 + 185 * s.T / 100, 0.8);
+    c.save(); const hg = c.createRadialGradient(cx, cy, 0.5, cx, cy, 15);                         // the lit point where the ray meets the surface
+    hg.addColorStop(0, 'rgba(255,255,255,0.9)'); hg.addColorStop(0.3, `rgba(${RAY.join(',')},0.5)`); hg.addColorStop(1, `rgba(${RAY.join(',')},0)`);
+    c.fillStyle = hg; c.beginPath(); c.arc(cx, cy, 15, 0, 2 * Math.PI); c.fill(); c.restore();
     laser(inc[0], inc[1], a1);
     // labels: the upper material in the upper right corner (the laser is on the left), the lower one in the lower
     // left corner (the refracted ray goes right), the angles beside their arcs
@@ -103,7 +112,9 @@ new p5((p) => {
   }
 
   function beam(x1, y1, x2, y2, w, alpha, at) {
+    p.stroke(...RAY, alpha * 0.2); p.strokeWeight(w + 7); p.line(x1, y1, x2, y2);                 // the beam: a halo, the ray, a bright core (all as bright as the ray)
     p.stroke(...RAY, alpha); p.strokeWeight(w); p.line(x1, y1, x2, y2);
+    p.stroke(255, 255, 255, alpha * 0.62); p.strokeWeight(w * 0.3); p.line(x1, y1, x2, y2);
     // an arrowhead at the fraction `at` of the way, clear of the angle labels
     const L = Math.hypot(x2 - x1, y2 - y1), ux = (x2 - x1) / L, uy = (y2 - y1) / L, hx = x1 + ux * L * at, hy = y1 + uy * L * at, h = 9 + w;
     p.noStroke(); p.fill(...RAY, alpha);
@@ -113,8 +124,13 @@ new p5((p) => {
   function laser(x, y, a1) {
     // the laser body behind the ray's start, pointing at the centre
     p.push(); p.translate(x, y); p.rotate(Math.PI - a1);
-    p.stroke(...INKC); p.strokeWeight(2); p.fill(...IRONC); p.rect(-8, -2, 16, 40, 3);
-    p.fill(...RAY); p.noStroke(); p.rect(-4, -4, 8, 4, 1);
+    const c = p.drawingContext; c.save();
+    c.fillStyle = 'rgba(31,41,51,0.16)'; c.beginPath(); c.roundRect(-6, 1, 16, 40, 3); c.fill();   // the body's shadow, then a turned metal tube
+    const g = c.createLinearGradient(-8, 0, 8, 0); g.addColorStop(0, 'rgb(84,92,100)'); g.addColorStop(0.3, 'rgb(182,190,198)'); g.addColorStop(0.55, `rgb(${IRONC.join(',')})`); g.addColorStop(1, 'rgb(62,70,78)');
+    c.fillStyle = g; c.strokeStyle = `rgb(${INKC.join(',')})`; c.lineWidth = 2; c.beginPath(); c.roundRect(-8, -2, 16, 40, 3); c.fill(); c.stroke();
+    c.strokeStyle = 'rgba(31,41,51,0.5)'; c.lineWidth = 1; for (const yy of [8, 30]) { c.beginPath(); c.moveTo(-7, yy); c.lineTo(7, yy); c.stroke(); }
+    c.restore();
+    p.fill(...RAY); p.noStroke(); p.rect(-4, -4, 8, 4, 1); p.fill(255, 255, 255, 170); p.rect(-1.5, -4, 3, 4);
     p.pop();
   }
 

@@ -144,7 +144,7 @@
       "id": "koe-1",
       "stage": "tutki",
       "type": "experiment",
-      "title": "Experiment 1: only the direction changes",
+      "title": "Experiment 1: only the speed changes",
       "intro": "Test predictions 1 and 2. The particle is a proton, the magnetic field $0.20\\,\\text{T}$ points out of the page, and there is no electric field. Change only the speed. Press *Launch*, watch the path and record the point of impact $d$ and the speed at the end at least for speeds of $1.0 \\cdot 10^{6}\\,\\text{m/s}$ and $2.0 \\cdot 10^{6}\\,\\text{m/s}$, and for others too if you like. In the table the speed is in the unit $\\text{Mm/s}$, $1\\,\\text{Mm/s} = 10^{6}\\,\\text{m/s}$. The radius of the path is half the distance of the point of impact.",
       "initial": {
         "hiukkanen": "protoni",

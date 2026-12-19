@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 49f1b8ceeb0498a2
+CONTENT-HASH: 29c2687434d447ca
 
 ## Blocking
 
-
 ## Polish
-- [Minor] Ennusta figure cards — the graphs of neighbouring cards start at different heights because the option texts differ in length, so the two columns do not line up — align the figures to the card bottom in the shared component.
-- [Minor] Ennusta figure cards (all widths) — the sketches are qualitative and say so only in the alt text — acceptable; no change needed unless the teacher wants a visible 'suuntaa-antava' note.
+- [Minor] Ennusta figure cards — neighbouring graphs start at different heights (carried from the previous report) — align to the card bottom in the shared component.
 
 ## Checked
-batch delta review: opened open-ennusta-1280 and the four option figures (fig-2..5-390) or stage-ennusta-390; labels are LaTeX, axes and arrows consistent, nothing clipped; no 360 px capture exists in the shots, so 360 px was not inspected separately (390 px is the nearest capture). (stage-ennusta-390 opened too: figures stack one per card, readable.)
+- delta (sim.js drawing polish, four option figures): opened sim-390, sim-t25-1280, sim-t50-390, sim-t100-1280, fig-2-390. Orbit and level highlights, shaded spheres, the photon on a white edge, the strip glow and the decimal comma in the level labels are all clear. Nothing is clipped, labels are LaTeX, and the colours are unchanged.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

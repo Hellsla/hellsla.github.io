@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 4de4c7ddcd601053
+CONTENT-HASH: c66a512ca3491c7f
 
 ## Blocking
 
 ## Polish
-- [Minor] theory-1280-4 (Particle accelerator photo) — the photo with its longer caption is taller than the paragraph beside it, so there is an empty area of about 150 px under the paragraph, in the left column — shorten the credit line or move the photo after the following LHC paragraph if it bothers the teacher.
+- [Minor] simulation canvas at 390 px — the $\overline{v}$ and $\overline{F}_\text{m}$ labels sit partly over the dense mark grid (unchanged since round 1) — optional: offset the labels further from the marks.
 
 ## Checked
-- Delta: only the Berkeley cyclotron caption changed. Opened fy7-2-theory-1280-4 (photo, new caption, credit line, surrounding paragraphs).
-- The caption reads fluently, the photo and credit are intact, and nothing is clipped or overflowing. The layout survived.
+- Delta (only the title of experiment 1 changed): fy7-2-exp-koe-1-390-1 (title "Experiment 1: only the speed changes" wraps cleanly; the same title shows in the simulation's "In use:" link, consistent with the intro, the table and the "Varied: speed v" line).
+- fy7-2-sim-390 and fy7-2-sim-1280: layout, controls and readouts intact.
+- Not re-judged: the canvas drawing (judged in round 1) and unchanged text, formulas and exercises.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish n/a (en) · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

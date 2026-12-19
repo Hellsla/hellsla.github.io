@@ -1158,6 +1158,47 @@ with sync_playwright() as pw:
         if SHOTS:
             os.makedirs(SHOTS, exist_ok=True)
         ctx.close()
+
+    # ---- work queue 94 (B 446): last board, folded toolbar rows, LaTeX beside the formula --------------------
+    for w in (1280, 390):
+        ctx, page, reqs, errs = open_page(br, width=w, height=720 if w == 1280 else 800, reduced=True)
+        page.wait_for_selector(".board-tab")
+        page.click("#editor"); page.keyboard.type("Ensimmäinen"); page.wait_for_timeout(500)
+        page.click(".board-add"); page.fill("#uiInput", "Toinen"); page.click("#uiOk"); page.wait_for_timeout(300)
+        page.click("#editor"); page.keyboard.type("Sisältö B"); page.wait_for_timeout(600)
+        page.reload(); page.wait_for_selector(".board-tab"); page.wait_for_timeout(500)
+        check("Sisältö B" in page.inner_text("#editor") and page.locator(".board-tab.on button").first.inner_text() == "Toinen",
+              f"94 ({w}): a reload opens the board that was open last")
+        page.click(".board-tab button:text('Taulu 1')"); page.wait_for_timeout(300)
+        page.reload(); page.wait_for_selector(".board-tab"); page.wait_for_timeout(500)
+        check("Ensimmäinen" in page.inner_text("#editor"), f"94 ({w}): the last board is the one switched to")
+        page.evaluate("localStorage.setItem('kiviruukki.board', 'poistettu')"); page.reload(); page.wait_for_selector(".board-tab")
+        check(page.locator(".board-tab.on").count() == 1, f"94 ({w}): an unknown remembered board falls back to a board that opens")
+        # folded by default; remembered
+        page.click("#toolbarBtn")
+        check(not page.evaluate("document.getElementById('mathToolbar').classList.contains('more')"), f"94 ({w}): Lisää merkkejä is folded by default")
+        page.click("#addMathBtn"); page.wait_for_selector(".math-editor")
+        vis = lambda sel: page.evaluate(f"[...document.querySelectorAll({sel!r})].filter(e => e.offsetParent !== null).length")
+        check(vis(".tb-extra button") == 0 and vis(".tb-eq button:not(.tb-label)") == 0 and vis(".tb-eq .tb-label") == 1,
+              f"94 ({w}): the extra symbols and the KAAVA buttons are folded, only their label shows")
+        page.click(".tb-eq .tb-label"); check(vis(".tb-eq button:not(.tb-label)") > 5, f"94 ({w}): the KAAVA label opens the formula buttons")
+        page.click(".tb-more"); check(vis(".tb-extra button") > 5, f"94 ({w}): Lisää merkkejä opens the extra symbols")
+        page.keyboard.press("Escape"); page.reload(); page.wait_for_selector(".board-tab")
+        page.click("#addMathBtn"); page.wait_for_selector(".math-editor")
+        check(vis(".tb-extra button") > 5 and vis(".tb-eq button:not(.tb-label)") > 5, f"94 ({w}): both open states are remembered")
+        page.click(".tb-more"); page.click(".tb-eq .tb-label")
+        # LaTeX to the right of the formula (wide) / fits (phone)
+        page.keyboard.type("x^2")
+        g = page.evaluate("""(() => { const f = document.querySelector('.math-editor .mq-editable-field').getBoundingClientRect(), t = document.querySelector('.math-editor textarea.latex-src').getBoundingClientRect(), e = document.querySelector('.math-editor').getBoundingClientRect();
+          return {right: t.left >= f.right - 1 && Math.abs((t.top + t.bottom) / 2 - (f.top + f.bottom) / 2) < 60, fits: e.right <= innerWidth + 1 && e.left >= -1}; })()""")
+        if w == 1280:
+            check(g["right"], f"94 ({w}): the LaTeX code is to the right of the formula")
+        check(g["fits"] and page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), f"94 ({w}): the equation editor fits the width")
+        check(page.input_value(".math-editor textarea.latex-src") == "x^2", f"94 ({w}): the LaTeX box still follows the formula")
+        check(not errs, f"94 ({w}): no page errors ({errs})")
+        if SHOTS:
+            os.makedirs(SHOTS, exist_ok=True); page.screenshot(path=os.path.join(SHOTS, f"ruukkitaulu-94-{w}.png"))
+        ctx.close()
     br.close()
 
 print("FAILED" if fails else "all ok")
