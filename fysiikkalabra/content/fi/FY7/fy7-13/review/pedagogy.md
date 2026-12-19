@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 8d53a41bd96fe493
-
+CONTENT-HASH: dbc56a9d19de4a12
 ## Blocking
 (none)
-
 ## Polish
-(none)
-
+- content/fi/FY7/fy7-13/lesson.md (Diffraktio raossa) — the pysahdy question is answered by the sentence just above it (keskialue levenee eikä kapene) — optionally ask it before that sentence.
 ## Checked
-- lesson.md:48 lisätty virke "Myös tunnin alun läpinäkyvä kalvo on hila" yhdistää avauksen (Miksi-kysymys, hero, Pohdinta) hilaan: sulkee alun kysymyksen oikeassa kohdassa teoriaa, ei paljasta vastausta ennen sitoutumista (Pohdinta/ennuste ovat jo takana). Suomi kunnossa.
-- lesson.md:160 esimerkin tehtävänanto "säteeseen nähden kohtisuoralla varjostimella" tarkentaa geometrian (d sin θ = kλ ja tan θ = a : L pätevät vain silloin); selkeä ja lukijalle seurattava.
-- exit-ticket.json: 4,00 µm (kolme merkitsevää numeroa, data 250 viivaa) sopii merkitsevien numeroiden sääntöön; laskenta 1 mm : 250 = 4,00 µm oikein.
-- Muut diff-rivit ovat opettajan hyväksymiä kuvia; ei pedagogista muutosta.
+- Whole packet and every inquiry.json title, option, feedback and hint line read in this language; the text matches the Finnish structure and carries no mistranslated experiment title.
+- Predictions (denser grating, colour) are arguable before evidence; each experiment locks two parameters and can refute the prediction (model angles 11,24/22,95/40,54 deg and 15,66/18,61/22,95 deg).
+- Wrong options repair the prism-versus-grating and number-of-slits misconceptions; no answer disclosed before commitment.
+- Simulation after the redraw (extra-*-ennen/jalkeen captures, 390 and 1280 px): rays, spots, scale, arc, L and labels stay legible; the glow and gradients do not hide the spots; faint rays of orders past the screen now reach the canvas edge on both sides, also at 390 px (N1000 L2).
+- Colour carries no meaning alone: the wavelength colour is also given as a number in the readout.
+- Worked example is staged one step per stage; solutions follow given-asked-principle-formula-substitution.
+- Workload fits one lesson (core: 2 predictions, 2 experiments, 1 conclusion; the rest optional).
+- Lab layout at 1280 px (sim beside the experiments) and 390 px (sim, locked sliders marked vakio) fine.
