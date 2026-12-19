@@ -93,6 +93,9 @@ new p5((p) => {
     p.background(255);
     const picH = narrow ? G.sepy : G.H;
     grect(0, 0, narrow ? 600 : G.sep, picH, [[246, 241, 230], [255, 255, 255]]);
+    { const c = p.drawingContext, pw = narrow ? 600 : G.sep; c.save(); c.beginPath(); c.rect(0, 0, pw, picH); c.clip();        // the laboratory: darker towards the edges
+      const vg = c.createRadialGradient(pw / 2, picH * 0.42, 60, pw / 2, picH * 0.5, Math.max(420, picH * 0.8));
+      vg.addColorStop(0, 'rgba(255,255,255,0)'); vg.addColorStop(1, 'rgba(126,104,66,0.13)'); c.fillStyle = vg; c.fillRect(0, 0, pw, picH); c.restore(); }
     plates(M, xneg);
     if (narrow) { p.stroke(...RULEC); p.strokeWeight(1.5); p.line(0, G.sepy, 600, G.sepy); }
     else { p.stroke(...RULEC); p.strokeWeight(1.5); p.line(G.sep, 12, G.sep, G.H - 12); }
@@ -114,11 +117,17 @@ new p5((p) => {
     lab('$' + String(M.U) + '\\,\\text{V}$', G.lblx, top + 0.36 * fh, 'r', INKC);
     lab('$0\\,\\text{V}$', G.lblx, bot + 0.36 * fh, 'r', INKC);
     // field lines: green arrows from the + plate to the - plate
+    p.stroke(...FIELDC, 26); p.strokeWeight(7 * sk); for (const x of G.arrows) p.line(x, top + 9 * sk, x, bot - 14 * sk);     // a soft glow under every field line
     for (const x of G.arrows) arrow(x, top + 9 * sk, x, bot - 9 * sk, FIELDC, 2.5 * sk, 12 * sk);
     lab('$\\overline{E}$', G.arrows[0] + 8 * sk, top + gap * 0.5 / (n + 1) + 0.36 * fh, 'l', FIELDC, true);
     // the plates
     for (const [y, plus] of [[top, true], [bot, false]]) {
-      p.fill(...ALU); p.stroke(...INKC); p.strokeWeight(2.5 * sk); p.rect(px0, y - 6 * sk, px1 - px0, 12 * sk, 2);
+      const c = p.drawingContext, mg = c.createLinearGradient(0, y - 6 * sk, 0, y + 6 * sk);                             // brushed metal lit from above, a soft shadow under the plate
+      mg.addColorStop(0, `rgb(${ALU.map((u) => Math.round(u + (255 - u) * 0.65)).join(',')})`); mg.addColorStop(0.45, `rgb(${ALU.join(',')})`); mg.addColorStop(1, `rgb(${ALU.map((u) => Math.round(u * 0.78)).join(',')})`);
+      c.save(); c.fillStyle = 'rgba(31,41,51,0.07)'; c.beginPath(); c.roundRect(px0 + 2.5 * sk, y - 6 * sk + 6 * sk, px1 - px0, 12 * sk, 2); c.fill(); c.fillStyle = 'rgba(31,41,51,0.10)'; c.beginPath(); c.roundRect(px0 + 1.5 * sk, y - 6 * sk + 3.5 * sk, px1 - px0, 12 * sk, 2); c.fill();
+      c.fillStyle = mg; c.beginPath(); c.roundRect(px0, y - 6 * sk, px1 - px0, 12 * sk, 2); c.fill(); c.restore();
+      p.stroke(255, 255, 255, 180); p.strokeWeight(1.1 * sk); p.line(px0 + 4 * sk, y - 4 * sk, px1 - 4 * sk, y - 4 * sk);
+      p.noFill(); p.stroke(...INKC); p.strokeWeight(2.5 * sk); p.rect(px0, y - 6 * sk, px1 - px0, 12 * sk, 2);
       p.strokeWeight(2 * sk);
       for (let x = px0 + 20 * sk; x < px1 - 10 * sk; x += 40 * sk) { p.line(x - 4 * sk, y, x + 4 * sk, y); if (plus) p.line(x, y - 4 * sk, x, y + 4 * sk); }
     }
@@ -128,10 +137,14 @@ new p5((p) => {
     lab('$d$', bx + 10 * sk, G.cy + 0.36 * fh, 'l');
     // the particle: its strobe trail, then itself
     const r = (M.key === 'a' ? 12 : M.key === 'p' ? 10 : 7) * sk, ypx = (xn) => bot - 6 * sk - r - xn / M.d * (gap - 12 * sk - 2 * r);   // the particle's surface touches the plates
-    p.noStroke(); p.fill(...MUTEDC, 110);
-    for (const y of st.trail) p.circle(pxc, ypx(M.q > 0 ? M.d - y : y), 6 * sk);
+    p.noStroke();
+    for (const y of st.trail) { const ty = ypx(M.q > 0 ? M.d - y : y); p.fill(255, 255, 255, 150); p.circle(pxc, ty, 8.4 * sk); p.fill(...MUTEDC, 110); p.circle(pxc, ty, 6 * sk); }
     const py = ypx(xneg);
-    p.fill(...(M.q > 0 ? POSL : VELC)); p.stroke(...INKC); p.strokeWeight(2 * sk); p.circle(pxc, py, 2 * r);
+    { const c = p.drawingContext, tint = M.q > 0 ? POSL : VELC, g = c.createRadialGradient(pxc - r * 0.35, py - r * 0.4, r * 0.1, pxc, py, r);   // the particle: the same colour, lit from the upper left
+      g.addColorStop(0, `rgb(${tint.map((u) => Math.round(u + (255 - u) * 0.75)).join(',')})`); g.addColorStop(0.6, `rgb(${tint.join(',')})`); g.addColorStop(1, `rgb(${tint.map((u) => Math.round(u * 0.82)).join(',')})`);
+      c.save(); c.fillStyle = 'rgba(31,41,51,0.14)'; c.beginPath(); c.arc(pxc + 1.5 * sk, py + 2.5 * sk, r + 1 * sk, 0, 2 * Math.PI); c.fill();
+      c.fillStyle = g; c.beginPath(); c.arc(pxc, py, r, 0, 2 * Math.PI); c.fill(); c.restore(); }
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(2 * sk); p.circle(pxc, py, 2 * r);
     p.stroke(...(M.q > 0 ? INKC : [255, 255, 255])); p.strokeWeight(2 * sk); p.line(pxc - r * 0.5, py, pxc + r * 0.5, py); if (M.q > 0) p.line(pxc, py - r * 0.5, pxc, py + r * 0.5);
     const dir = M.q > 0 ? 1 : -1;                            // down for a positive particle, up for the electron
     const picH = narrow ? G.sepy : G.H, clampY = (y) => Math.min(Math.max(y, 10), picH - 10);
@@ -154,8 +167,13 @@ new p5((p) => {
     for (const [cx, val, col, name] of [[G.bars[0], EpeV, INKC, '$E_\\text{p}$'], [G.bars[1], EkeV, KINC, '$E_\\text{k}$']]) {
       lab(name, cx, G.names + 0.36 * fh, 'c', INKC);
       const h = val * s;
-      p.fill(...col); p.stroke(...INKC); p.strokeWeight(2 * sk);
-      if (Math.abs(h) >= 1) p.rect(cx - bw / 2, Math.min(zero, zero - h), bw, Math.abs(h));
+      if (Math.abs(h) >= 1) {                                           // the bar: the same colour, lit from the left, a soft shadow beside it
+        const c = p.drawingContext, by = Math.min(zero, zero - h), g = c.createLinearGradient(cx - bw / 2, 0, cx + bw / 2, 0);
+        g.addColorStop(0, `rgb(${col.map((u) => Math.round(u + (255 - u) * 0.15)).join(',')})`); g.addColorStop(0.4, `rgb(${col.join(',')})`); g.addColorStop(1, `rgb(${col.map((u) => Math.round(u * 0.82)).join(',')})`);
+        c.save(); c.fillStyle = 'rgba(31,41,51,0.12)'; c.fillRect(cx - bw / 2 + 3 * sk, by + (h >= 0 ? 3 * sk : 0), bw, Math.abs(h) - 3 * sk > 0 ? Math.abs(h) - 3 * sk : 0);
+        c.fillStyle = g; c.fillRect(cx - bw / 2, by, bw, Math.abs(h)); c.restore();
+        p.noFill(); p.stroke(...INKC); p.strokeWeight(2 * sk); p.rect(cx - bw / 2, by, bw, Math.abs(h));
+      }
       const yl = h >= 0 ? zero - h - 0.55 * fh : zero - h + 1.15 * fh;
       lab('$' + tx(val, 0) + '\\,\\text{eV}$', cx, yl, 'c', INKC);
     }
@@ -164,8 +182,13 @@ new p5((p) => {
   function arrow(x1, y1, x2, y2, col, w, head) {
     const L = Math.hypot(x2 - x1, y2 - y1); if (L < 1) return;
     const ux = (x2 - x1) / L, uy = (y2 - y1) / L, hh = Math.min(head, L * 0.6), bx = x2 - ux * hh, by = y2 - uy * hh, hw = hh * 0.5;
-    p.stroke(...col); p.strokeWeight(w); p.line(x1, y1, bx, by);
-    p.noStroke(); p.fill(...col); p.triangle(x2, y2, bx - uy * hw, by + ux * hw, bx + uy * hw, by - ux * hw);
+    // a straight shaft and a sharp filled head on a white edge; the tip marks the end
+    const hd = () => p.quad(x2, y2, bx - uy * hw, by + ux * hw, x2 - ux * hh * 0.8, y2 - uy * hh * 0.8, bx + uy * hw, by - ux * hw);
+    const sx = x2 - ux * hh * 0.85, sy = y2 - uy * hh * 0.85;
+    p.strokeJoin(p.ROUND); p.strokeCap(p.SQUARE);
+    p.stroke(255, 255, 255, 235); p.strokeWeight(w + 3 * sk); p.line(x1, y1, sx, sy); p.strokeWeight(2.6 * sk); p.fill(255); hd();
+    p.stroke(...col); p.strokeWeight(w); p.line(x1, y1, sx, sy);
+    p.noStroke(); p.fill(...col); hd(); p.strokeJoin(p.MITER); p.strokeCap(p.ROUND);
   }
 
   // every canvas text: its ink box pushed to simState.labels (canvas coordinates)
