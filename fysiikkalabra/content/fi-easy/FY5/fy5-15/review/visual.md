@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: e95f93d0d1df3752
+CONTENT-HASH: bd18c63cd35a864b
 
 ## Blocking
 - none
@@ -8,10 +8,10 @@ CONTENT-HASH: e95f93d0d1df3752
 - none
 
 ## Checked
-- Delta: only inquiry.json changed (Käsitetehtävä: Kuulokynnys, correct option now ends "kun taajuus on noin $1000\,\text{Hz}$").
-- open-tarkista-1280-1: the changed option renders cleanly, the number with its unit is LaTeX (thin space, upright Hz), the option row wraps within its card, nothing clipped; the layout around it is intact.
-- open-ennusta-1280-1: surrounding inquiry layout unchanged.
-- Finnish: the sentence is fluent and consistent with the feedback ("$1000\,\text{Hz}$:n taajuudella"); the glossary term kuulokynnys is used correctly.
+- Delta: only assets/sims/fy5/fy5-15/sim.js changed (canvas shading: panel gradient and edge shadow, floor boards, wavefront glow, speaker cabinets and cones, meter body, graph-paper plot area, curve rim).
+- docs/audits/2026-12-19-sim-grafiikka-fy5/fy5-15-ennen-jalkeen.png: all five states (initial, 4 speakers r=8 m, 10 speakers r=16 m, 2 speakers r=1 m) at 360, 390 and 1280 px, before and after.
+- fy5-15-sim-390 and fy5-15-sim-1280: canvas, readout, controls.
+- The new shading is restrained and stays in the palette. Labels, the r bracket, the graph axes, ticks, curve, marker and dashed guides read as before. The curve stays clearly distinct on the paper tint. Nothing is clipped or overlapped. Wavefront brightness still follows the level, and the meter bar and L label are intact. The LaTeX labels keep the same typeface.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4
