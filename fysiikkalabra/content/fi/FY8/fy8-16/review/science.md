@@ -1,17 +1,20 @@
-VERDICT: FAIL
-CONTENT-HASH: 86d1f9a6940cf4e2
+VERDICT: PASS
+CONTENT-HASH: a26eb48f21758c0e
 
 ## Blocking
-- lesson.md:125, exit-ticket.json:4 — (B) The text says helium-4's binding energy per nucleon is "kevyistä ytimistä suurin" (exit ticket: "kevyistä ytimistä tiiviimmin sidottu"). That holds only for the lightest nuclei, from hydrogen to lithium/beryllium. C-12 (7,68 MeV) and O-16 (7,98 MeV) are more tightly bound, and the lesson's own figure `alkuaineet` puts those points above He-4 (He-4 at y=139 is 7,07 MeV; C-12 at y=122,5 is 7,69 MeV). So the reason given does not explain why the neutrons stopped at helium. — Fix: add the condition in a few words, e.g. "on kevyimmistä ytimistä (vedystä litiumiin) selvästi suurin", and the same in the exit ticket. Optionally add that no stable nuclei exist with mass number 5 or 8, so heavier nuclei had no time to form.
 
 ## Polish
-- lesson.md:440 (summary) and the arrow in figure `alkuaineet` — "raskaammat syntyvät neutronisieppauksessa supernovissa ja neutronitähtien törmäyksissä" leaves out the slow neutron capture in giant stars, which makes about half of the heavier nuclei. The body text (says "pääosin" and "nopeaa") is correct. Something like "muun muassa supernovissa…" would match it.
-- lesson-answers.py comment on `fit-H0` — the comment says "69,7", but the least-squares fit through the origin gives 69,83. That matches 69,8 in sim-spec.md and in the koe-1 solution. The comment is the only wrong copy.
-- exit-ticket.json:4 — "noin minuuteista 3 minuuttiin 20" reads garbled ("noin 3 minuutista 20 minuuttiin").
+- lesson-answers.py:964 — the `fit-H0` comment says "69,7", but the least-squares fit through the origin gives 69,83 (sim-spec.md and the koe-1 solution say 69,8). — Write 69,8.
+- lesson.md:552 (summary) and the arrow in figure `alkuaineet` — they leave out the slow neutron capture in giant stars. The body text at line 336 is correct. — Write "muun muassa supernovissa…".
+- sim.js:1153 — the whole wave is drawn in the observed Hα colour, though it stretches along the path. Cosmetic only.
 
 ## Checked
-- I recomputed all numbers in one script: hook, `spektri` figure, pysähdy boxes, Wien 966 nm / 1,28 eV and 1,06 mm, 1100-fold stretch, 1/H0 = 1,40·10¹⁰ a, worked example (70,0), siirto 86 Mpc and its mistakes, tarkistus-2 72, virhe, helium 25 %, Planck 4,9/26,2/68,9 %. All agree.
-- Sim: v = 70·d + own motion, z = v/c, λ = λ0(1+z). The `hubble` figure points match to ±20 km/s, and so do the Ennuste-1 feedback values. The least-squares fit gives 69,8. koe-1 changes only the galaxy. simState gives d, dlam, z and v. The model's limits are stated.
-- Exactly one correct option, with sound feedback, in kertaus, ennuste-1, ennuste-2, virhe and tarkistus-1.
-- Figures: `laajeneminen` (1,5×), `alkuaineet`, `koostumus` and `aikajana` match their numbers. The tarkistus-2 line passes through (250, 18 000).
-- Explanations: CMB decoupling, v = cz with its z < 0,1 condition, 1/H0 as an order of magnitude only, and expansion without a centre.
+- The round-1 blocking item is fixed. lesson.md:237 and exit-ticket.json:4 now say "kevyimmistä ytimistä (vedystä litiumiin)", and the exit-ticket time span is fixed.
+- I recomputed every number in one script: the hook, the `spektri` figure, the pysähdy boxes, 1/H0 = 1,40·10¹⁰ a, the worked example (70,0), siirto (86,0 Mpc; mistakes 84,3, 86 006 and 6020), tarkistus-2 (72), the virhe item (1,4·10¹³ a), the 1100-fold CMB stretch, helium 25 % and Planck 4,9 / 26,2 / 68,9 %. All agree.
+- The sim implements the model: v = 70·d + own motion, z = v/c, λ = λ0(1+z). The readout rounds v to 10 km/s, which gives the values the feedback and solutions quote. The above/below pattern of the galaxies matches the koe-1 solution.
+- In the light-wave phase, the local wavelength grows linearly by 1 + 8z. The eightfold exaggeration is stated in the note and in the `model` text, and the speed control changes only the phase.
+- koe-1 varies only the galaxy, and simState gives d, dlam, z and v. The slider (40–100) contains 70. The fit's slope is 69,8, a ±7 % tolerance accepts a fit by eye, and the mistakes 50 and 0,0143 are the slider's start value and d/v.
+- Exactly one correct option, with correct feedback, in kertaus, ennuste-1, ennuste-2, virhe and tarkistus-1.
+- Conditions are stated: v = cz for z < 0,1, 1/H0 as an order of magnitude only, scatter from own motion, no centre, and gravity binding galaxies.
+- The CMB decoupling mechanism is right: the photons above 13,6 eV run out and Thomson scattering ends.
+- The figures agree with their numbers. The 1280 px and koe-1 390 px captures show the sim working.

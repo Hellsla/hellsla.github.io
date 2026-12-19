@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 86d1f9a6940cf4e2
+CONTENT-HASH: a26eb48f21758c0e
 
 ## Blocking
 
 ## Polish
-- [Minor] sim-390 — at 390 px the H₀ slider label and track sit beside the galaxy select, leaving the control order slightly uneven; no action needed.
+- [Minor] theory-1280-2 — beside "Ensimmäiset ytimet" the timeline figure sits with a tall empty gap above the heading on a wide screen; existing layout, no action needed.
 
 ## Checked
-- Delta: only sim.js drawing code changed. Opened docs/audits/2026-12-19-sim-grafiikka-fy8/fy8-16-ennen-jalkeen.png (before/after at 360, 390, 1280 px, four states), review/shots/fy8-16-sim-390.png and fy8-16-sim-1280.png.
-- After: galaxy field, spectra with the Hα line and dashed link, and the v–d graph are crisp and not clipped. Axes carry quantity and unit, labels are LaTeX, data points (orange) are distinct from the fitted line (dark), and the selected galaxy is circled. The red wave path is consistent across states.
-- Readout, controls and the surrounding layout survived. No 360 px page capture beyond the audit image.
+- Delta: the changed clause in "Ensimmäiset ytimet" and the two phrases in the first exit-ticket answer, read in review/shots/fy8-16-theory-1280-2.png and fy8-16-open-exit-1280.png (the opened answer).
+- Fig 9 (binding energy per nucleon, fy8-16-fig-9-390.png) agrees with "kevyimmistä ytimistä (vedystä litiumiin) selvästi suurin"; the timeline figure's "3–20 min" agrees with the corrected "noin 3 minuutista 20 minuuttiin".
+- Finnish: "kevyimmistä ytimistä (vedystä litiumiin)" and "noin $3$ minuutista $20$ minuuttiin" are correct case forms. The numbers are LaTeX, and the parenthesis reads fluently.
+- Earlier round-1 sim drawing delta (before/after audit image) was already passed; the packet shows no change to it.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4
