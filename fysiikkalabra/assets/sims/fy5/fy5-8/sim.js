@@ -82,10 +82,16 @@ new p5((p) => {
   function situation(M, k) {
     const yTop = fh + 4, dimLab = yTop + fh * 1.5, dimY = dimLab + 10, arY = dimY + 18 + fh, cy = arY + 15;
     const rail = cy + CH / 2 + 14, axY = rail + 16, tickLab = axY + 8 + fh;
-    grect(0, 0, 600, Hs, [[246, 241, 230], [238, 232, 218]], 0);
+    grect(0, 0, 600, Hs, [[246, 241, 230], [250, 247, 240], [236, 229, 214]], 0);
+    const c = p.drawingContext;
+    c.save(); const lg = c.createRadialGradient(X0, cy - 20, 20, X0, cy - 20, 340);                       // a soft light on the wall behind the track
+    lg.addColorStop(0, 'rgba(255,255,255,0.6)'); lg.addColorStop(1, 'rgba(255,255,255,0)'); c.fillStyle = lg; c.fillRect(0, 0, 600, Hs); c.restore();
     // track and wall
+    grect(30, rail, 555, 6 * S, [[226, 232, 238], [176, 186, 198]], 0);                                  // the track's polished body under its surface line
+    p.noStroke(); p.fill(31, 41, 51, 20); p.rect(34, rail + 6 * S, 551, 3 * S);
     p.stroke(...INKC); p.strokeWeight(2.5 * S); p.line(30, rail, 585, rail);
-    p.noStroke(); p.fill(...GRID); p.rect(14, cy - 44, 16, rail - cy + 44);
+    grect(14, cy - 44, 16, rail - cy + 44, [[238, 232, 218], GRID, [206, 198, 180]], 0);
+    p.noStroke(); p.fill(31, 41, 51, 22); p.rect(30, cy - 40, 5 * S, rail - cy + 40);                    // the wall's shadow
     p.stroke(...INKC); p.strokeWeight(3 * S); p.line(30, cy - 44, 30, rail);
     p.stroke(...MUTEDC); p.strokeWeight(1.5); for (let y = cy - 38; y < rail - 4; y += 12) p.line(29, y, 16, y + 10);
     // the position axis under the track: ticks every 0,05 m, numbers every 0,1 m (every 0,2 m on a phone)
@@ -101,11 +107,17 @@ new p5((p) => {
     // spring from the wall to the cart's left face, the cart, its knob and the hand
     const cx = X0 + M.x * PPM, lf = cx - CW / 2, rf = cx + CW / 2;
     coil(30, lf, cy + 6, 12, 8);
-    p.fill(...CARTC); p.stroke(...INKC); p.strokeWeight(2 * S); p.rect(lf, cy - CH / 2, CW, CH, 6);
+    p.noStroke(); p.fill(31, 41, 51, 30); p.ellipse(cx, rail + 2, CW + 10, 5);                           // the cart's shadow on the track
+    grect(lf, cy - CH / 2, CW, CH, [[250, 238, 208], CARTC, [220, 196, 146]], 6);                        // the cart, lit from above
+    p.stroke(255, 250, 232, 210); p.strokeWeight(1.4 * S); p.line(lf + 6, cy - CH / 2 + 3.5, rf - 6, cy - CH / 2 + 3.5);
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(2 * S); p.rect(lf, cy - CH / 2, CW, CH, 6);
     p.fill(...INKC); p.noStroke(); for (const d of [-22, 22]) p.circle(cx + d, cy + CH / 2 + 7, 14);
+    p.fill(120, 130, 142); for (const d of [-22, 22]) p.circle(cx + d, cy + CH / 2 + 7, 9);              // rims
     p.fill(255); for (const d of [-22, 22]) p.circle(cx + d, cy + CH / 2 + 7, 5);
     p.stroke(...INKC); p.strokeWeight(2 * S); p.line(rf, cy + 6, rf + 8, cy + 6);
-    p.fill(...HANDC); p.rect(rf + 8, cy - 4, 40, 22, 9); p.rect(rf + 44, cy - 1, 34, 16, 5);
+    grect(rf + 8, cy - 4, 40, 22, [[246, 222, 170], HANDC, [208, 172, 108]], 9); grect(rf + 44, cy - 1, 34, 16, [[246, 222, 170], HANDC, [208, 172, 108]], 5);
+    p.noFill(); p.rect(rf + 8, cy - 4, 40, 22, 9); p.rect(rf + 44, cy - 1, 34, 16, 5);
+    p.noStroke(); p.fill(...HANDC); p.rect(rf + 42, cy + 0.5, 8, 13);                                    // the wrist joins the hand
     p.strokeWeight(1.2); for (let i = 1; i < 4; i++) p.line(rf + 8 + i * 9, cy - 1, rf + 8 + i * 9, cy + 6);
     // the position x: a thin ink dimension arrow from the equilibrium position to the cart's centre (not a force)
     if (Math.abs(M.x) >= 0.005) {
@@ -126,10 +138,12 @@ new p5((p) => {
   }
   function coil(x1, x2, y, n, amp) {                                    // the spring: straight leads, then a zigzag
     const lead = 8, a = x1 + lead, b = x2 - lead;
-    p.noFill(); p.stroke(...INKC); p.strokeWeight(2.2 * S);
-    p.beginShape(); p.vertex(x1, y); p.vertex(a, y);
-    for (let i = 0; i < 2 * n; i++) p.vertex(a + (b - a) * (i + 0.5) / (2 * n), y + (i % 2 ? amp : -amp));
-    p.vertex(b, y); p.vertex(x2, y); p.endShape();
+    for (const [col, wgt] of [[INKC, 3.6 * S], [[150, 160, 172], 1.6 * S]]) {   // steel wire: a dark edge and the lit wire inside it
+      p.noFill(); p.stroke(...col); p.strokeWeight(wgt); p.strokeJoin(p.ROUND);
+      p.beginShape(); p.vertex(x1, y); p.vertex(a, y);
+      for (let i = 0; i < 2 * n; i++) p.vertex(a + (b - a) * (i + 0.5) / (2 * n), y + (i % 2 ? amp : -amp));
+      p.vertex(b, y); p.vertex(x2, y); p.endShape();
+    }
   }
   function force(x1, y1, x2, y2) {                                      // a force: a solid red arrow with a filled head
     const L = Math.hypot(x2 - x1, y2 - y1); if (L < 1) return;
@@ -146,9 +160,12 @@ new p5((p) => {
 
   // --- the (x, F_v) graph: gridlines, axes through the origin, the student's points, the triangle under the current one ---
   function graph(M, k) {
-    p.noStroke(); p.fill(255); p.rect(0, 0, 600, Hg);
+    grect(0, 0, 600, Hg, [[255, 255, 255], [246, 248, 251]], 0);
+    const c = p.drawingContext; c.save(); const sh = c.createLinearGradient(0, 0, 0, 9 * S);              // the panel's edge: a soft shadow
+    sh.addColorStop(0, 'rgba(31,41,51,0.12)'); sh.addColorStop(1, 'rgba(31,41,51,0)'); c.fillStyle = sh; c.fillRect(0, 0, 600, 9 * S); c.restore();
     p.stroke(220); p.strokeWeight(1); p.line(0, 0, 600, 0);
     const gx0 = 92, gx1 = 500, gt = fh + 16, gb = Hg - fh - 14, XR = 0.22, YR = 17;
+    grect(gx0, gt, gx1 - gx0, gb - gt, [[253, 252, 248], [248, 246, 239]], 0);                           // the plot area, like graph paper
     const X = (v) => (gx0 + gx1) / 2 + v / XR * (gx1 - gx0) / 2, Y = (v) => (gt + gb) / 2 - v / YR * (gb - gt) / 2;
     p.stroke(...GRID); p.strokeWeight(1.5);
     for (const v of [-0.2, -0.1, 0.1, 0.2]) p.line(X(v), gt, X(v), gb);
