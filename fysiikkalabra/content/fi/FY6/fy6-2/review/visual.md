@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: c0eadba9a6a5f557
+CONTENT-HASH: 9077b8a3fdc44e8a
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] Opened "Vastaus" state of the Pysähdy ja mieti boxes is not in any capture and no browser was available to render it; the layout checks (360–1920 px, answers open) were clean in checks.txt, and the widest inline answer formula fits a 360 px box by estimate.
+- [Minor] sim.js diff — the change only affects the plain-text values written to the experiment tables (decimal sign and digits as the display shows them); I did not open the table captures at full size.
 
 ## Checked
-batch delta review (round 2, scope: Pysähdy ja mieti boxes only): the new/changed boxes' wording, units, decimal comma and LaTeX read from the diff and source; box rendering confirmed in captures fy6-5-stage-selita-390-1, fy6-5-theory-1280-1, fy6-2-stage-selita-390-5, fy6-10-stage-selita-390-7 (label, question, closed Vastaus, no clipping at 390 px or 1280 px, no red KaTeX); the same shared component renders every lesson's boxes.
+- Delta (sim.js table values, test assertions): fy6-2-sim-390 (wires, lamp, meter, readout, selectors, no clipping; decimal comma and units in LaTeX).
+## Scores
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

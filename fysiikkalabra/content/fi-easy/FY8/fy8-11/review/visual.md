@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d6ec680820d7fe53
-SCOPE: delta simulation,teacher-figure,tests-weakened,wording from 2b5320dbc89de477 base b3ee786
+CONTENT-HASH: 8513f35e18e13a9c
 
 ## Blocking
 - none
@@ -8,12 +7,11 @@ SCOPE: delta simulation,teacher-figure,tests-weakened,wording from 2b5320dbc89de
 ## Polish
 - none
 
-## Vanhan sisällön löydökset
-- none
-
 ## Checked
-- contact-1 (opening, sim, all seven figures: unchanged layout, legible), fy8-11-sim-390 (button reads *Tauko* when running state label; the removed legend line leaves no gap, closed boxes Käyttöohje, Mallin oletukset, Laskennan selitys intact, controls and readout readable), fy8-11-lab-1280 (sim beside experiments, no clipping or empty column).
-- Source: inquiry.json howto now says *Tauko*, matching the button. Teacher-approved figures not re-judged.
+- Delta (sim.js: gradient rendering of reactor vessel, rods, neutrons, flash glow, graph halo). Captures current for this hash.
+- fy8-11-sim-390: water gradient, rods and neutron spheres read clearly; labels, graph, controls, readout and closed boxes intact, no clipping.
+- fy8-11-sim-1280: canvas and graph side by side, halo marks the current generation without hiding the point; readout and controls legible.
+- Colours stay in the palette (orange heat, grey rods); canvas labels remain LaTeX.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

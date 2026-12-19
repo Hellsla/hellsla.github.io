@@ -1,11 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 843f965dfdd7ad68
+CONTENT-HASH: 8c2927e6197ecf05
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- [Minor] sim canvas, soap-film state — the film's top line sits very close to the $d$ arrows at 390 px (pre-existing, not from this change) — optional.
 
 ## Checked
-- batch delta review (round 2): fy7-14 (fi-easy) built page, every "Pysähdy ja mieti" block rendered with the answer open and photographed at 360 px (examined for the long chains) and measured at 360 and 1280 px: label, question, Vastaus summary, KaTeX (no red source, no clipped formula, no overflow), decimal comma, units, answer chains laid out as rows; check_layout.py clean at 360/390/1280. The round 1 clip in fy7-1 block 3 is fixed by the shared component. Listed older captures not reopened (unchanged old content). Vanhan sisällön löydökset: none.
+- fi-easy sim-390, sim-1280 (delta: gradients, glow, halos, shadows, decimal sign on canvas decimal comma kept)
+- extra jalkeen/ennen pinnoite-d900-l650-1280 and jalkeen pinnoite-d100-390: halos and glow clean, labels, curve and marker intact, no clipping
+- code line 217: tx() uses page DEC; coating-state n = 1.52 follows it (not captured on the en page, verified from code)
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

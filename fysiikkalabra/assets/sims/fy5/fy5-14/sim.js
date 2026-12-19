@@ -81,6 +81,8 @@ new p5((p) => {
     labels = [];
     p.background(255);
     scene(P, M, fA, fB);
+    { const c = p.drawingContext; c.save(); const sh = c.createLinearGradient(0, G.picH, 0, G.picH + 9 * sk);   // the panel's edge: a soft shadow
+      sh.addColorStop(0, 'rgba(31,41,51,0.12)'); sh.addColorStop(1, 'rgba(31,41,51,0)'); c.fillStyle = sh; c.fillRect(0, G.picH, 600, 9 * sk); c.restore(); }
     p.stroke(220); p.strokeWeight(1); p.line(0, G.picH, 600, G.picH);
     freqLine(P.f0, fA, fB);
     window.simState.labels = labels;
@@ -90,8 +92,8 @@ new p5((p) => {
 
   function scene(P, M, fA, fB) {
     const { yg, picH, rows } = G, ysp = yg - 40 * sk;
-    grect(0, 0, 600, yg, [[246, 241, 230], [255, 255, 255]]);
-    p.noStroke(); p.fill(...GRID); p.rect(0, yg, 600, picH - yg);
+    grect(0, 0, 600, yg, [[240, 236, 226], [250, 248, 243], [255, 255, 255]]);
+    grect(0, yg, 600, picH - yg, [[214, 206, 188], GRID, [236, 230, 216]]);                             // the floor, darker under the wall
     p.stroke(...RULEC); p.strokeWeight(2); p.line(0, yg, 600, yg);
     // wavefronts: every front emitted within the last 800 px of travel, centred where the source was
     const c = p.drawingContext; c.save(); c.beginPath(); c.rect(0, 0, 600, picH); c.clip();
@@ -99,7 +101,9 @@ new p5((p) => {
     p.noFill();
     for (let kk = kMin; kk <= kMax; kk++) {
       const te = kk / P.f0, r = PX(V * (ts - te)), xe = PX(M.xs + M.vs * te);
-      p.stroke(...MUTEDC, 200 * Math.max(0.15, 1 - r / 900)); p.strokeWeight(2 * sk);
+      const al = 200 * Math.max(0.15, 1 - r / 900);
+      p.stroke(...MUTEDC, al * 0.22); p.strokeWeight(6 * sk); p.circle(xe, ysp, 2 * r);              // a soft band of denser air round each front
+      p.stroke(...MUTEDC, al); p.strokeWeight(2 * sk);
       p.circle(xe, ysp, 2 * r);
     }
     c.restore();
@@ -123,26 +127,48 @@ new p5((p) => {
 
   function source(x, ysp, still) {   // a loudspeaker on a wheeled cart
     const { yg } = G, s = sk;
-    p.stroke(...INKC); p.strokeWeight(2 * s); p.fill(...IRONC); p.rect(x - 22 * s, yg - 28 * s, 44 * s, 18 * s, 3 * s);
-    p.fill(...ALU); p.circle(x - 13 * s, yg - 7 * s, 13 * s); p.circle(x + 13 * s, yg - 7 * s, 13 * s);
+    const c = p.drawingContext;
+    p.noStroke(); p.fill(31, 41, 51, 34); p.ellipse(x, yg + 1.5 * s, 56 * s, 6 * s);                    // its shadow on the floor
+    rgrect(x - 22 * s, yg - 28 * s, 44 * s, 18 * s, [[160, 170, 180], IRONC, [82, 92, 102]], 3 * s);   // the cart, lit from above
+    p.stroke(255, 255, 255, 100); p.strokeWeight(1.2 * s); p.line(x - 18 * s, yg - 24.5 * s, x + 18 * s, yg - 24.5 * s);
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(2 * s); p.rect(x - 22 * s, yg - 28 * s, 44 * s, 18 * s, 3 * s);
+    for (const wx of [x - 13 * s, x + 13 * s]) wheel(wx, yg - 7 * s, 13 * s);
     p.fill(...INKC); p.noStroke(); p.rect(x - 9 * s, ysp - 10 * s, 10 * s, 20 * s, 2);
-    p.fill(...EDGE); p.stroke(...INKC); p.strokeWeight(2 * s);
+    c.save(); const gr = c.createLinearGradient(0, ysp - 20 * s, 0, ysp + 20 * s);                      // the cone, lit from above
+    gr.addColorStop(0, 'rgb(190,198,206)'); gr.addColorStop(0.5, 'rgb(138,150,163)'); gr.addColorStop(1, 'rgb(98,110,124)'); c.fillStyle = gr;
+    c.beginPath(); c.moveTo(x + 1 * s, ysp - 10 * s); c.lineTo(x + 13 * s, ysp - 20 * s); c.lineTo(x + 13 * s, ysp + 20 * s); c.lineTo(x + 1 * s, ysp + 10 * s); c.closePath(); c.fill(); c.restore();
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(2 * s);
     p.quad(x + 1 * s, ysp - 10 * s, x + 13 * s, ysp - 20 * s, x + 13 * s, ysp + 20 * s, x + 1 * s, ysp + 10 * s);
     p.stroke(...INKC); p.strokeWeight(2.5 * s); p.line(x - 4 * s, ysp + 10 * s, x - 4 * s, yg - 28 * s);
     if (still) { p.noStroke(); p.fill(...SAND); p.rect(x - 26 * s, yg - 3 * s, 52 * s, 5 * s, 2); }
+  }
+  function wheel(x, y, d) {                                            // a cart wheel: tyre, rim, hub
+    const s = sk;
+    p.stroke(...INKC); p.strokeWeight(2 * s); p.fill(...ALU); p.circle(x, y, d);
+    p.noStroke(); p.fill(236, 240, 244); p.circle(x - 0.12 * d, y - 0.12 * d, 0.5 * d);
+    p.fill(...INKC); p.circle(x, y, 0.24 * d);
+  }
+  function rgrect(x, y, w, h, stops, r) {                              // a rounded rectangle shaded from top to bottom
+    const c = p.drawingContext; c.save(); const gr = c.createLinearGradient(x, y, x, y + h);
+    stops.forEach((q, i) => gr.addColorStop(i / (stops.length - 1), `rgb(${q.join(',')})`));
+    c.fillStyle = gr; c.beginPath(); c.roundRect(x, y, w, h, r); c.fill(); c.restore();
   }
 
   function listener(x, t, M, side, onCart) {   // a person; the ear ring glows when a wavefront arrives
     const { yg } = G, s = sk;
     const foot = onCart ? yg - 16 * s : yg;
+    p.noStroke(); p.fill(31, 41, 51, 34); p.ellipse(x, yg + 1.5 * s, (onCart ? 48 : 26) * s, 5 * s);    // the shadow on the floor
     if (onCart) {
-      p.stroke(...INKC); p.strokeWeight(2 * s); p.fill(...SAND); p.rect(x - 20 * s, yg - 16 * s, 40 * s, 9 * s, 2);
-      p.fill(...ALU); p.circle(x - 11 * s, yg - 5 * s, 10 * s); p.circle(x + 11 * s, yg - 5 * s, 10 * s);
+      rgrect(x - 20 * s, yg - 16 * s, 40 * s, 9 * s, [[236, 204, 140], SAND, [186, 146, 78]], 2);
+      p.noFill(); p.stroke(...INKC); p.strokeWeight(2 * s); p.rect(x - 20 * s, yg - 16 * s, 40 * s, 9 * s, 2);
+      for (const wx of [x - 11 * s, x + 11 * s]) wheel(wx, yg - 5 * s, 10 * s);
     }
     p.stroke(...INKC); p.strokeWeight(3 * s);
     p.line(x, foot - 22 * s, x - 7 * s, foot); p.line(x, foot - 22 * s, x + 7 * s, foot);
-    p.fill(...IRONC); p.strokeWeight(2 * s); p.rect(x - 8 * s, foot - 46 * s, 16 * s, 26 * s, 5 * s);
+    rgrect(x - 8 * s, foot - 46 * s, 16 * s, 26 * s, [[150, 160, 170], IRONC, [84, 94, 104]], 5 * s);
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(2 * s); p.rect(x - 8 * s, foot - 46 * s, 16 * s, 26 * s, 5 * s);
     p.fill(...SANDL); p.circle(x, foot - 55 * s, 16 * s);
+    p.noStroke(); p.fill(255, 248, 226, 200); p.circle(x - 2.4 * s, foot - 57.4 * s, 6 * s);
     // the most recent arrival: te of the last front that has reached the listener
     const f0 = Number(slF.value());
     let te = side > 0 ? ((V - M.vo) * t - (M.xA - M.xs)) / (V - M.vs) : ((V + M.vo) * t - (M.xs - M.xB)) / (V + M.vs);
@@ -157,13 +183,16 @@ new p5((p) => {
   function arrow(x0, y, x1) {
     const d = Math.sign(x1 - x0), h = 10 * sk;
     if (Math.abs(x1 - x0) < h + 2) return;
-    p.stroke(...VEL); p.strokeWeight(3 * sk); p.line(x0, y, x1 - d * h, y);
-    p.noStroke(); p.fill(...VEL); p.triangle(x1, y, x1 - d * h, y - 0.5 * h, x1 - d * h, y + 0.5 * h);
+    p.strokeCap(p.SQUARE); p.stroke(255, 255, 255, 215); p.strokeWeight(5.4 * sk); p.line(x0 - d * 1.2 * sk, y, x1 - d * h, y);   // a white rim
+    p.stroke(...VEL); p.strokeWeight(3 * sk); p.line(x0, y, x1 - d * h, y); p.strokeCap(p.ROUND);
+    p.stroke(255, 255, 255, 215); p.strokeWeight(1.2 * sk); p.strokeJoin(p.MITER); p.fill(...VEL); p.triangle(x1, y, x1 - d * h, y - 0.5 * h, x1 - d * h, y + 0.5 * h);
+    p.strokeJoin(p.ROUND); p.noStroke();
   }
 
   // the frequency line: f_A, f_0 and f_B as points on one axis
   function freqLine(f0, fA, fB) {
     const { ax0, ax1, ay, tky, fy } = G, X = (f) => ax0 + Math.min(f, 1500) / 1500 * (ax1 - ax0);
+    grect(ax0, fy[0] - 12 * sk, ax1 - ax0, ay - fy[0] + 12 * sk, [[253, 252, 248], [248, 246, 239]]);   // the plot area, like graph paper
     p.stroke(...GRID); p.strokeWeight(1.5);
     for (let f = 250; f <= 1500; f += 250) p.line(X(f), ay, X(f), fy[0] - 12 * sk);
     p.stroke(...MUTEDC); p.strokeWeight(1.5 * sk); p.drawingContext.setLineDash([5 * sk, 5 * sk]);

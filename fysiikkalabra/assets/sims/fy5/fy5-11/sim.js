@@ -117,25 +117,38 @@ new p5((p) => {
 
   // --- the rope seen from the side ---
   function drawRope(S, sgn) {
-    grect(0, 0, 600, 400, [[246, 241, 230], [255, 255, 255]]);
+    grect(0, 0, 600, 400, [[243, 237, 224], [252, 250, 245], [255, 255, 255]]);
+    const c = p.drawingContext;
+    c.save(); const lg = c.createRadialGradient(300, RY - 40, 20, 300, RY - 40, 380);   // a soft light on the wall behind the rope
+    lg.addColorStop(0, 'rgba(255,255,255,0.65)'); lg.addColorStop(1, 'rgba(255,255,255,0)'); c.fillStyle = lg; c.fillRect(0, 0, 600, 400); c.restore();
     const X = (s) => RX0 + RPX * s, Yy = (y) => RY - RCM * y, xe = X(L);
     dashed(RX0, RY, xe, RY, MUTEDC, 1.5);
-    // the left end: a handle
-    p.fill(108, 117, 125); p.stroke(...INKC); p.strokeWeight(2); p.rect(RX0 - 34, RY - 14, 30, 28, 6);
+    // the left end: a handle, lit from above
+    p.noStroke(); p.fill(31, 41, 51, 26); p.rect(RX0 - 30, RY - 9, 30, 28, 6);
+    rgrect(RX0 - 34, RY - 14, 30, 28, [[170, 180, 190], [108, 117, 125], [84, 94, 104]], 6);
+    p.stroke(255, 255, 255, 110); p.strokeWeight(1.5); p.line(RX0 - 28, RY - 9.5, RX0 - 10, RY - 9.5);
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(2); p.rect(RX0 - 34, RY - 14, 30, 28, 6);
     // the far end
     if (S.tila === 'kiintea') {
-      p.fill(108, 117, 125); p.stroke(...INKC); p.strokeWeight(2.5); p.rect(xe + 6, RY - 120, 34, 240, 3);
+      p.noStroke(); p.fill(31, 41, 51, 22); p.rect(xe, RY - 114, 8, 240);                              // the wall's shadow
+      hgrect(xe + 6, RY - 120, 34, 240, [[150, 160, 170], [116, 126, 136], [96, 106, 116]]);
+      p.noFill(); p.stroke(...INKC); p.strokeWeight(2.5); p.rect(xe + 6, RY - 120, 34, 240, 3);
       p.stroke(...INKC); p.strokeWeight(1.5); for (let y = RY - 112; y < RY + 120; y += 16) p.line(xe + 12, y + 10, xe + 34, y - 6);
       p.fill(196, 204, 212); p.stroke(...INKC); p.strokeWeight(2); p.circle(xe + 2, RY, 12);
+      p.noStroke(); p.fill(255, 255, 255, 200); p.circle(xe + 0.5, RY - 1.5, 4);
     } else {
-      p.noStroke(); p.fill(138, 150, 163); p.rect(xe - 4, 70, 8, 300, 4);
-      p.fill(108, 117, 125); p.rect(xe - 26, 366, 52, 12, 3);
+      p.noStroke(); p.fill(31, 41, 51, 22); p.rect(xe + 2, 74, 8, 296, 4);                             // the pole's shadow
+      hgrect(xe - 4, 70, 8, 300, [[120, 132, 146], [206, 214, 222], [150, 162, 175], [104, 116, 130]]);
+      rgrect(xe - 26, 366, 52, 12, [[150, 160, 170], [96, 106, 116]], 3);
       p.noFill(); p.stroke(...INKC); p.strokeWeight(3); p.ellipse(xe, Yy(ropeY(L, t, sgn)), 26, 12);
+      p.stroke(255, 255, 255, 150); p.strokeWeight(1); p.arc(xe, Yy(ropeY(L, t, sgn)), 26, 12, Math.PI * 1.1, Math.PI * 1.6);
     }
-    // the rope
-    p.noFill(); p.stroke(...ROPE); p.strokeWeight(5); p.beginShape();
-    for (let i = 0; i <= 250; i++) { const s = L * i / 250; p.vertex(X(s), Yy(ropeY(s, t, sgn))); }
-    p.endShape();
+    // the rope: a soft shadow, a dark edge, the rope, a light strand along its upper side
+    for (const [col, wgt, dy] of [[[31, 41, 51, 22], 5, 5], [[92, 62, 20], 6.6, 0], [ROPE, 5, 0], [[206, 164, 96], 1.5, -1.3]]) {
+      p.noFill(); p.stroke(...col); p.strokeWeight(wgt); p.beginShape();
+      for (let i = 0; i <= 250; i++) { const s = L * i / 250; p.vertex(X(s), Yy(ropeY(s, t, sgn)) + dy); }
+      p.endShape();
+    }
     lab(__(S.tila === 'kiintea' ? 'lbl_kiintea' : 'lbl_vapaa'), 594, 392, 'r', INKC);
     // the direction of travel (velocity colour) over the pulse
     const inc = t < (L - S0) / V, sc = inc ? S0 + V * t : 2 * L - S0 - V * t;
@@ -149,7 +162,7 @@ new p5((p) => {
   // --- the wall seen from above: incident (blue) and reflected (green) crests, rays, the normal, the angles ---
   function drawWall(S, beta) {
     const yw = 44, O = [300, yw], lam = S.lam * PX, al = S.alpha * Math.PI / 180, be = beta * Math.PI / 180;
-    grect(0, yw, 600, 400 - yw, [[208, 230, 251], [238, 245, 249]]);
+    grect(0, yw, 600, 400 - yw, [[196, 224, 250], [222, 238, 250], [238, 245, 249]]);
     const dIn = [Math.sin(al), -Math.cos(al)], dR = [Math.sin(be), Math.cos(be)], sft = phase * lam;
     const c = p.drawingContext; c.save(); c.beginPath(); c.rect(0, yw, 600, 400 - yw); c.clip();
     crests(dIn, O, sft, lam, BLUE);
@@ -164,7 +177,10 @@ new p5((p) => {
     }
     c.restore();
     // the wall
-    p.fill(196, 204, 212); p.stroke(...INKC); p.strokeWeight(2.5); p.rect(-4, 14, 608, yw - 14);
+    c.save(); const ws = c.createLinearGradient(0, yw, 0, yw + 10);       // the wall's shadow on the water
+    ws.addColorStop(0, 'rgba(31,41,51,0.2)'); ws.addColorStop(1, 'rgba(31,41,51,0)'); c.fillStyle = ws; c.fillRect(0, yw, 600, 10); c.restore();
+    grect(-4, 14, 608, yw - 14, [[214, 220, 227], [176, 185, 195]]);
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(2.5); p.rect(-4, 14, 608, yw - 14);
     p.stroke(...MUTEDC); p.strokeWeight(1.5); for (let x = 8; x < 600; x += 18) p.line(x, yw - 4, x + 12, 18);
     // the normal and the rays to and from O
     dashed(O[0], yw, O[0], 392, INKC, 2);
@@ -182,10 +198,13 @@ new p5((p) => {
   }
   function crests(dir, O, sft, lam, col) {
     const perp = [-dir[1], dir[0]];
-    p.stroke(...col, 210); p.strokeWeight(2.5); p.noFill();
+    p.noFill();
     for (let n = -40; n <= 40; n++) {
       const cc = sft + n * lam; if (Math.abs(cc) > 760) continue;
       const cx = O[0] + cc * dir[0], cy = O[1] + cc * dir[1];
+      p.stroke(255, 255, 255, 120); p.strokeWeight(5.5);                // a crest: a pale glint on the water under its line
+      p.line(cx - 900 * perp[0], cy - 900 * perp[1], cx + 900 * perp[0], cy + 900 * perp[1]);
+      p.stroke(...col, 210); p.strokeWeight(2.5);
       p.line(cx - 900 * perp[0], cy - 900 * perp[1], cx + 900 * perp[0], cy + 900 * perp[1]);
     }
   }
@@ -210,9 +229,12 @@ new p5((p) => {
         p.noStroke(); p.fill(255); p.circle(XB, y, 6); p.noFill(); p.stroke(255);
       }
     }
-    p.fill(196, 204, 212); p.stroke(...INKC); p.strokeWeight(2.5);
-    if (S.tila === 'rako') { p.rect(XB - 6, -4, 12, YC - half + 4); p.rect(XB - 6, YC + half, 12, 404 - YC - half); }
-    else p.rect(XB - 6, YC - half, 12, 2 * half);
+    const bars = S.tila === 'rako' ? [[-4, YC - half + 4], [YC + half, 404 - YC - half]] : [[YC - half, 2 * half]];
+    for (const [by, bh] of bars) {                                   // the barrier: its shadow on the water, a lit face
+      p.noStroke(); p.fill(20, 40, 70, 60); p.rect(XB - 2, by + 3, 12, bh);
+      hgrect(XB - 6, by, 12, bh, [[226, 231, 236], [186, 195, 204], [160, 170, 181]]);
+      p.noFill(); p.stroke(...INKC); p.strokeWeight(2.5); p.rect(XB - 6, by, 12, bh);
+    }
     // the wave arrives from the left (velocity colour)
     p.noStroke(); p.fill(255, 255, 255, 225); p.rect(12, 358, 118, 30, 5);
     arrow(22, 373, 92, 373, BLUE, 3);
@@ -234,9 +256,21 @@ new p5((p) => {
   function dashed(x1, y1, x2, y2, col, w) { p.stroke(...col); p.strokeWeight(w); p.drawingContext.setLineDash([7, 6]); p.line(x1, y1, x2, y2); p.drawingContext.setLineDash([]); }
   function arrow(x1, y1, x2, y2, col, w) {
     const a = Math.atan2(y2 - y1, x2 - x1), hl = 14, hw = 6;
-    p.stroke(...col); p.strokeWeight(w); p.line(x1, y1, x2 - hl * 0.8 * Math.cos(a), y2 - hl * 0.8 * Math.sin(a));
-    p.noStroke(); p.fill(...col);
+    p.strokeCap(p.SQUARE); p.stroke(255, 255, 255, 215); p.strokeWeight(w + 2.4); p.line(x1, y1, x2 - hl * 0.8 * Math.cos(a), y2 - hl * 0.8 * Math.sin(a));   // a white rim
+    p.stroke(...col); p.strokeWeight(w); p.line(x1, y1, x2 - hl * 0.8 * Math.cos(a), y2 - hl * 0.8 * Math.sin(a)); p.strokeCap(p.ROUND);
+    p.stroke(255, 255, 255, 215); p.strokeWeight(1.2); p.strokeJoin(p.MITER); p.fill(...col);
     p.triangle(x2, y2, x2 - hl * Math.cos(a) + hw * Math.sin(a), y2 - hl * Math.sin(a) - hw * Math.cos(a), x2 - hl * Math.cos(a) - hw * Math.sin(a), y2 - hl * Math.sin(a) + hw * Math.cos(a));
+    p.strokeJoin(p.ROUND); p.noStroke();
+  }
+  function rgrect(x, y, w, h, stops, r) {                           // a rounded rectangle shaded from top to bottom
+    const c = p.drawingContext; c.save(); const gr = c.createLinearGradient(x, y, x, y + h);
+    stops.forEach((s, i) => gr.addColorStop(i / (stops.length - 1), `rgb(${s.join(',')})`));
+    c.fillStyle = gr; c.beginPath(); c.roundRect(x, y, w, h, r); c.fill(); c.restore();
+  }
+  function hgrect(x, y, w, h, stops) {                              // a rectangle shaded from left to right
+    const c = p.drawingContext; c.save(); const gr = c.createLinearGradient(x, y, x + w, y);
+    stops.forEach((s, i) => gr.addColorStop(i / (stops.length - 1), `rgb(${s.join(',')})`));
+    c.fillStyle = gr; c.fillRect(x, y, w, h); c.restore();
   }
   // every canvas text: its ink box pushed to simState.labels (canvas coordinates)
   function lab(s, x, y, align, col, bg) {

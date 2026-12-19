@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: df1cda444d7fbafe
+CONTENT-HASH: c6571058d8294089
 
 ## Blocking
 
 ## Polish
-- lesson.md:150 — "the ratio $N_0/N$ must be greater than $1$" reads like an extra requirement, but it follows from $N \le N_0$, and at $t = 0$ the ratio is exactly $1$. — Optional: "the ratio $N_0/N$ is always at least $1$, because nuclei only decrease".
+- assets/sims/fy8/fy8-9/sim.js:40 — Still open from round 1: in koe-2 and koe-3 the time $t$ is locked, but Start still runs it (the click handler ignores the lock), so $N$ can be recorded at $t \ne T_{1/2}$ while the box says "time t (fixed)". — Ignore Start while `t` is locked.
+- inquiry.json tarkistus-2 — $720$ and $360\,\text{kBq}$ fall between gridlines. Reading 700 gives about $5.2\,\text{h}$, still inside the tolerance. — Optional: put $A_0$ on a gridline.
+- inquiry.json sovitus, Reasonableness — the net half (188) is compared with gross counts (about 193 gross), which still gives about $70\,\text{s}$. — Optional: compare $188 + 5$.
 
 ## Checked
-- New subsection "Time from the decay law" (lesson.md:141–150). The derivation is correct: divide by $N_0$, then take ln with $\ln(a^b) = b\ln a$, which gives $\ln(N/N_0) = -(t/T_{1/2})\ln 2$ and so $t = T_{1/2}\ln(N_0/N)/\ln 2$. The sign handling is right.
-- Python round trip: with $T_{1/2} = 8.02\,\text{d}$ and $t = 20.0\,\text{d}$, the formula gives back $20.0\,\text{d}$ in both sign forms.
-- Replacing the ratio with $A_0/A$ (because $A = \lambda N$ with constant $\lambda$) or with $m_0/m$ (because $m \propto N$) is valid. The same-unit condition for $T_{1/2}$ and $t$ is stated.
-- Within FY8 scope: the scope notes already include ln and $e^{-\lambda t}$, and so does the lesson. Solved symbolically. Agrees with the Finnish version and the rest of the lesson.
-- Hash checked at the start and at the end: unchanged.
+- Delta (inquiry.json, the sim's `calc` box): the new wording "every nucleus that has not yet decayed decays in the next short interval $\Delta t$ with the probability $\lambda \Delta t$, however long it has survived" is correct. For $\tau = -\tfrac{T_{1/2}}{\ln 2}\ln u$ the lifetime is exponential, so $P(\tau \le t+\Delta t \mid \tau > t) = 1 - e^{-\lambda\Delta t} \approx \lambda\Delta t$ for short $\Delta t$, whatever $t$ is. This conditional form fixes the old unconditional wording, which was loose.
+- It agrees with the `model` box (same probability per unit time regardless of age), with the glossary's hajoamisvakio ("does not depend on the age of the nucleus") and with sim.js line 70 (the inverse-CDF draw, $N$ = count of $\tau > t$).
+- The rest is unchanged since the round-1 full review (all numbers recomputed then; see the previous report).
+- Hash `c6571058d8294089` unchanged from start to end.

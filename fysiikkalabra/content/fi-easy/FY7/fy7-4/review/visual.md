@@ -1,20 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 027593ed88728c4a
+CONTENT-HASH: dab4dc6e74528987
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] fig 2 (fy7-4-fig-2-390) — In the right-hand-rule panel the label "sormet" sits close to the \overline{B} label and its arrow. It is still readable. — Move "sormet" a few px lower or left.
-- [Minor] Tutki, koe-1 box (lab-1280) — The Alkutila row shows "kulma = 90°" and "magneetti: magneetti A" in plain text while the other values are LaTeX. This is old, untouched text. — Set the angle as LaTeX, e.g. $\alpha = 90^\circ$.
+(none)
 
 ## Checked
-- Delta scope: the sim.js change removes the note paragraph under the simulation. The seven teacher-approved pictures and the lesson.md figure approval are covered by looking at the captures.
-- Opened sim-390, sim-1280, lab-1280, intro-1280, fig-2-390 and contact-1 (top, figures 1–6).
-- The simulation is clean at 390 and 1280 px: LaTeX canvas labels, decimal comma, nothing clipped. Käyttöohje, Mallin oletukset and Laskennan selitys are still there.
-- At I = 0 the force arrow is not shown, so the removed colour note is not needed there. Arrow colours follow the project convention.
-- The opening illustration, the "Tällä tunnilla opit" box and the Pohjatiedot are intact. Figures 1–6 show the project colours and LaTeX labels at 390 px.
-- Worked-example and exercise captures not reopened: the lesson text has no diff beyond the figure approval.
+- Delta (Selkeä suomi page; only sim.js drawing code changed: gradients, shaded poles, round copper wire, white-edged arrows and field lines, table shadow). Opened this language's sim-390 and sim-1280 and, from the shared extra captures, jalkeen-alku-1280, jalkeen-I4-a90-1280, jalkeen-I-neg-a45-390, jalkeen-a0-390; the Finnish lab-1280 (sim beside the experiment) for layout. Labels, S/N, $\overline{B}$, $\alpha$, $\overline{F}$ (red) and $I$ (violet) keep their positions and read clearly; force red, current violet, field green stay distinct; readout and the scale display are legible (white on dark glass); no clipping, overlap or overflow at 390 or 1280. The simulation text is unchanged, so the language's wording is untouched. The graphics are richer but stay restrained, with no physics, control or label change.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

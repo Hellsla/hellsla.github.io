@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: cb88a832c037b5d1
+CONTENT-HASH: 72ba3647b504f52b
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] sim legend: the removed note "Violetit renkaat ovat pyörrevirtoja. Punaiset nuolet ovat voimia" is gone. The start-state canvas shows no rings or arrows, so nothing is lost there; fig 3 labels its own vectors. Check that the running canvas still labels the rings and forces (not seen running).
-- [Minor] fig-3-390: the leader line from \overline{B}_ind passes close to the magnet; legible, a shorter leader would be tidier.
+- [Minor] sim canvas alumiini-matkalla-390 — the $\overline{G}$ arrow at the bottom overlaps the cushion — shorten or shift it a little near the bottom (a transient, nothing hidden).
 
 ## Checked
-- Delta: sim label "Animaation nopeus" -> "Nopeus", removed note, five teacher-approved pictures.
-- Opened sim-390, sim-1280, lab-1280, top-390 (hero), fig-1-390 to fig-5-390. No clipping or overflow; labels LaTeX; project colours kept.
-- Not reopened: exercise and stage captures (#8-#33, #39-#74), untouched by the diff.
+- Delta (sim.js drawing only). Opened: fi-easy: sim-t50-390, sim-1280 (decimal comma on canvas); shared extra after-captures (opened from fi folder).
+- Gradients, tube highlights, cushion shadow, ring glow, bar tracks and white-edged force arrows are legible at 390 and 1280 px; force red, energy colours unchanged; labels, units and graph unchanged.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

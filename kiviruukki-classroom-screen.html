@@ -175,10 +175,10 @@ button:hover{filter:brightness(.975)}
 .fmt-group select{border:1px solid var(--line);border-radius:999px;padding:5px 8px;font:700 13px "Work Sans",Arial,sans-serif;color:var(--navy);background:#eef1f7;cursor:pointer}
 
 /* --- Abitti-style math toolbar ------------------------------------------ */
-.math-toolbar{display:none;flex-direction:column;gap:8px;padding:10px 18px;border-bottom:1px solid var(--line);background:#f8f9fc;max-height:42%;overflow:auto}
+.math-toolbar{display:none;flex-direction:column;gap:4px;padding:6px 18px;border-bottom:1px solid var(--line);background:#fff;max-height:42%;overflow:auto}
 .math-toolbar.open,.note-widget.math-active .math-toolbar{display:flex}
-.tb-row{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
-.tb-row button{min-width:36px;height:36px;padding:0 8px;border-radius:10px;background:#fff;border:1px solid var(--line);font-family:"Times New Roman",Symbola,serif;font-size:19px;font-weight:400;line-height:1}
+.tb-row{display:flex;flex-wrap:wrap;gap:4px;align-items:center;flex-shrink:0}
+.tb-row button{min-width:36px;height:36px;padding:0 8px;border-radius:10px;background:transparent;border:1px solid transparent;font-family:"Times New Roman",Symbola,serif;font-size:19px;font-weight:400;line-height:1}
 .tb-row button:hover{background:var(--pink-track);filter:none}
 .tb-row .tb-more{font-family:"Work Sans",Arial,sans-serif;font-size:12px;font-weight:750}
 .tb-extra{display:none}
@@ -188,6 +188,11 @@ button:hover{filter:brightness(.975)}
 .tb-eq{display:none}
 .note-widget.math-active .tb-eq{display:flex}
 .tb-eq button{height:42px;min-width:42px;padding:0 7px}
+.tb-eq>button:not(.tb-label){display:none}
+.tb-eq.open>button:not(.tb-label){display:inline-flex}
+.tb-eq button.tb-label{height:auto;min-width:0;padding:4px 6px;border:0;background:none;color:var(--muted);cursor:pointer;font:800 11px "Work Sans",Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.tb-eq button.tb-label::after{content:" ▾"}
+.tb-eq.open button.tb-label::after{content:" ▴"}
 .tb-eq img{display:block;height:24px;width:auto;max-width:78px}
 .tb-label{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-right:4px}
 .tb-sep{width:1px;height:24px;background:var(--line);margin:0 4px}
@@ -197,12 +202,12 @@ button:hover{filter:brightness(.975)}
 .editor .math:hover{background:var(--pink-track)}
 .editor .math.raw{font-family:ui-monospace,Consolas,monospace;font-size:.5em}
 .editor .math .mq-math-mode,.math-editor .mq-math-mode{font-size:1em}
-.editor .math-editor{display:inline-flex;flex-direction:column;gap:.12em;vertical-align:middle;max-width:100%;padding:.08em .16em .16em;margin:0 .05em;border:3px solid var(--pink-strong);border-radius:16px;background:#fff;letter-spacing:0;font-weight:400;white-space:normal}
+.editor .math-editor{display:inline-flex;flex-direction:row;flex-wrap:wrap;align-items:center;gap:.12em .6em;vertical-align:middle;max-width:100%;padding:.08em .16em .16em;margin:0 .05em;border:3px solid var(--pink-strong);border-radius:16px;background:#fff;letter-spacing:0;font-weight:400;white-space:normal}
 .math-editor .mq-editable-field{min-width:1.2em;border:0!important;box-shadow:none!important;padding:.05em .1em}
 .math-editor .mq-editable-field.mq-focused{box-shadow:none}
-.math-editor textarea.latex-src{display:block;width:min(100%,40rem);min-width:16rem;min-height:2.6em;resize:vertical;border:1px solid var(--line);border-radius:10px;padding:6px 9px;font:15px/1.35 ui-monospace,Consolas,monospace;color:var(--navy);background:#f8f9fc}
+.math-editor textarea.latex-src{display:block;flex:1 1 14rem;width:auto;max-width:34rem;min-width:min(14rem,100%);min-height:2.6em;resize:vertical;border:1px solid var(--line);border-radius:10px;padding:6px 9px;font:15px/1.35 ui-monospace,Consolas,monospace;color:var(--navy);background:#f8f9fc}
 .math-editor textarea.latex-src.error{border-color:#d11d5a;background:#fff0f5}
-.math-editor .me-hint{font:600 11px/1.2 "Work Sans",Arial,sans-serif;color:var(--muted);letter-spacing:.02em}
+.math-editor .me-hint{flex:0 0 100%;font:600 11px/1.2 "Work Sans",Arial,sans-serif;color:var(--muted);letter-spacing:.02em}
 
 /* pasted images */
 .editor img{max-width:100%;height:auto;vertical-align:middle;border-radius:10px}
@@ -1417,10 +1422,14 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
   function buildToolbar(){
     const basic = document.createElement('div');
     basic.className = 'tb-row tb-basic';
+    const remember = (k, on) => { try{ localStorage.setItem(k, on ? '1' : '0'); }catch(_){} };
+    const recall = k => { try{ return localStorage.getItem(k) === '1'; }catch(_){ return false; } };
     const more = tbButton(t('Lisää merkkejä ▾'), t('Näytä lisää erikoismerkkejä'), () => {
-      toolbar.classList.toggle('more');
-      more.textContent = toolbar.classList.contains('more') ? t('Vähemmän ▴') : t('Lisää merkkejä ▾');
+      const on = toolbar.classList.toggle('more');
+      more.textContent = on ? t('Vähemmän ▴') : t('Lisää merkkejä ▾');
+      remember('kiviruukki.tbMore', on);
     });
+    if (recall('kiviruukki.tbMore')){ toolbar.classList.add('more'); more.textContent = t('Vähemmän ▴'); }
     more.classList.add('tb-more');
     basic.append(more);
     MATH.chars.BASIC.forEach(ch => basic.append(tbButton(ch.label, ch.latex || ch.label, () => insertChar(ch))));
@@ -1432,7 +1441,15 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     });
     const eq = document.createElement('div');
     eq.className = 'tb-row tb-eq';
-    const lbl = document.createElement('span'); lbl.className = 'tb-label'; lbl.textContent = t('Kaava');
+    const lbl = document.createElement('button'); lbl.type = 'button'; lbl.className = 'tb-label'; lbl.textContent = t('Kaava');
+    lbl.setAttribute('aria-expanded', 'false');
+    lbl.addEventListener('mousedown', e => e.preventDefault());
+    lbl.addEventListener('click', () => {
+      const on = eq.classList.toggle('open');
+      lbl.setAttribute('aria-expanded', String(on));
+      remember('kiviruukki.tbEq', on);
+    });
+    if (recall('kiviruukki.tbEq')){ eq.classList.add('open'); lbl.setAttribute('aria-expanded', 'true'); }
     eq.append(lbl);
     MATH.shortcuts.forEach(sc => {
       const img = document.createElement('img');
@@ -2998,8 +3015,9 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
           if (!isEmpty(old)){ list.push(old); await put(old); }
         }
         localStorage.removeItem('kiviruukki.note'); localStorage.removeItem('kiviruukki.drawing');
-        // the page opens on a clean board: reuse an empty one, or start a new one
-        let b = list.find(isEmpty);
+        // the page opens on the board that was open last; with none remembered (or it was deleted) on a clean one
+        let lastId = ''; try{ lastId = localStorage.getItem('kiviruukki.board') || ''; }catch(_){}
+        let b = list.find(x => x.id === lastId) || list.find(isEmpty);
         if (!b){ b = {id: uid(), name: nextName(), html: '', strokes: [], created: Date.now()}; list.push(b); await put(b); }
         show(b); current = b;
         localStorage.setItem('kiviruukki.board', b.id);

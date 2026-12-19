@@ -1,17 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 8658315659e9a1d8
+CONTENT-HASH: 986c68730c7b7abc
 
 ## Blocking
-None.
 
 ## Polish
-- content/en/FY7/fy7-8/lesson.md:163 — "about 1.73 times the power of the two-wire model" is correct under the stated condition (same U, I and cos φ), but it compares three conductors with two. A reader could take it as "three-phase is more efficient per conductor". Optional fix: add "with three conductors instead of two" (C-level, not an error).
+- lesson.md, figure "grid" — the label `\text{transformer}` stands for the Finnish *muuntamo*, a local (distribution) substation; "local substation", as the aria-label says, would match the text.
+- assets/sims/fy7/fy7-8/sim.js:851 — one heat-shimmer wave already shows at 0.5–2 % loss (0.75 % at the default 400 kV); existing behaviour, unchanged by this diff — consider starting the shimmer at a larger share.
 
 ## Checked
-- lesson.md:159–163: $P = \sqrt{3}\,UI\cos\varphi$ is the right active-power formula for a balanced three-phase load. $U$ is the line (phase-to-phase) voltage and $I$ the phase-conductor current, both named correctly with units. "Power factor one when current and voltage are in phase" is correct. The condition "evenly loaded" is stated.
-- Recomputed: √3 ≈ 1.732, so the "about 1.73" is right. 400 kV, 800 A, cos φ = 1 gives 554 MW three-phase against 320 MW in the two-wire model.
-- Scope: the formula sits in a ### subsection under the Formula section. It is described as the real grid's power, while the chapter's calculations keep the two-wire model $P = UI$ "unless the task says otherwise". It stays within the FY7 content on transmission and conflicts with no scope note.
-- lesson.md:220: the summary bullet matches the theory subsection word for word in its physics (line voltage, √3, cos φ).
-- Consistency: the grid figure caption (line 46) and the transmission text (line 61) agree with the three-phase statement. The exercise text (exercises.json:39) uses the same terms "line voltage" and "power factor". The polish item in my previous report (the lesson did not give the formula that the exercises use) is now resolved.
-- The rest of the lesson, inquiry.json and the numbers I checked before are unchanged by this diff. The two-wire loss values (12 %, 3.0 %, 0.75 %; transfer 300 A, 720 kW) still hold.
-- The hash (--lang en) is the same at the start and at the end.
+- Diff against origin/main: only drawing code changed (gradients, clouds, hills, shadows, shading, line glow, shimmer strokes, window glow, bar gradients); `state()`, simState, adapter, sliders and labels unchanged.
+- Glow alpha follows the same loss-share factor as the line colour; window glow scales with P_arriving : P and is 0 when transmission is impossible; nothing new can mislead.
+- English sim capture at 1280 px: decimal points, readout "Loss P_h = 1.50 MW or 0.75 %", I = 500 A, R = 6.0 Ω, P_arriving = 198.5 MW, N₂ : N₁ = 20 — matches my recomputation.
+- One script recomputed all 37 lesson numbers: all agree (1980 turns, 81.82 A, 9.0 MW; 2000/1000/500 A, 24/6.0/1.5 MW, 12/3.0/0.75 %; 720 kW and mistakes 1 512 500 / 2.4 / 0.72; 0.2609 A, 95.8 A; 11.5 V; 1 : 9; 230 V rms from 325 V).
+- English text states the same models and conditions as the Finnish: ideal transformer with rms values, DC only a switching pulse, P_h = R I² with U not across the line, simplified two-wire model, three-phase √3 U I cos φ.
+- Loss graph labels (6.0 Ω, 200 MW, 12 %, 3.0 %, 0.75 %) match the plotted curve to scale.
+- Predictions, Find the error, check 1: exactly one correct option each; every distractor's feedback correct and with the model's numbers.
+- koe-1 isolates U (P, l locked; 50/100/200/400 kV reachable); simState gives I, Ph, osuus; 50 kV row valid (threshold 34.6 kV).
+- Transfer task, check 2 solutions complete, symbolic first, rounding justified; conclusion and explain models agree with the theory; exit ticket correct.

@@ -1,10 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 51ee79e19a031f55
+CONTENT-HASH: f691a47c1f2aae70
+
 ## Blocking
-(none)
+
 ## Polish
-(none)
-## Vanhan sisällön löydökset
-(none found in the captures; old content is untouched by this change)
+- [Minor] sim canvas, soap-film state — the film's top line sits very close to the $d$ arrows at 390 px (pre-existing, not from this change) — optional.
+
 ## Checked
-batch delta review: the new "Stop and think" blocks (```pysahdy) rendered at 390 px with the answer open (aside, question, Answer summary, answer text and aligned calculation rows): no clipping or horizontal overflow (page scrollWidth 390), maths in KaTeX with units upright and a thin space, decimal point and \cdot/colon notation as the English text uses, fluent wording, block placed right after the paragraph it tests; listed figure captures and fig-row unchanged in layout. Hash identical at start and end.
+- en sim-390, sim-1280 (delta: gradients, glow, halos, shadows, decimal sign on canvas en: n = 1.00, 1.33 shown with a decimal point in sim-1280/390)
+- extra jalkeen/ennen pinnoite-d900-l650-1280 and jalkeen pinnoite-d100-390: halos and glow clean, labels, curve and marker intact, no clipping
+- code line 217: tx() uses page DEC; coating-state n = 1.52 follows it (not captured on the en page, verified from code)
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

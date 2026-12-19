@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: fa5d9dd3b388780a
+CONTENT-HASH: e593275471730a17
 
 ## Blocking
 
 ## Polish
-- [Minor] Ennusta figure options are qualitative sketches; the axes carry symbols and ticks only where the task needs them, which is consistent within the stage.
+- [Minor] Simulation canvas: the glow and shading are subtle at 390 px; fine as is.
 
 ## Checked
-- batch delta review: opened the four Ennusta option figures (fig-2..5, 390 px montage) and, for fy8-16, the stage-ennusta-390 capture: axes with LaTeX labels, no clipping, options distinguishable, figure sits under its option text.
+- Delta (photo caption in lesson.md; sim.js drawing). Opened theory-1280-2 (photo with the new caption and credit line), sim-1280 and sim-t100-390 at full size. The caption is fluent Finnish, the claim "erottaa paljon pienempiä yksityiskohtia kuin valomikroskooppi" is neutral, and the figure and credit sit beside the text without clipping. The alt text describes the picture. The canvas labels are LaTeX, nothing overlaps, and the controls and readout are not clipped.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 51f04ef63f391426
+CONTENT-HASH: 9fbee3a784b443dd
 
 ## Blocking
 
@@ -7,14 +7,19 @@ CONTENT-HASH: 51f04ef63f391426
 
 ## Polish
 
-- johtopaatos prompt, last question (gamma photon) — koe-1 data has no gamma; the student answers by analogy with atomic levels (the hook and the optional kertaus prepare it, and the theory follows). Fine as a reasoning step; if students stall, a one-line cue (\"kuten atomissa\") would help.
-- ennuste-1 — the answer is no longer given, and the options' feedback still repairs each misconception (kept 2p+2n, all-protons, Z unchanged, A wrong). Student must recall helium-4 = 2p+2n; reasonable at this point.
+- inquiry.json johtopaatos prompt, last question (gamma photon) — koe-1 data has no gamma; the student must reason by analogy with atomic levels. Acceptable (hook, kertaus and theory prepare it); if students stall, add a cue such as "kuten atomissa".
+- inquiry.json simulaatio/koe-1 — the sim readout "Hajoa seuraavaksi: alfahajoaminen" shows the mode in advance, but only after the predictions are committed (Ennusta stage precedes Tutki); fine, but the experiment verifies Z/A shifts the student has already computed rather than discovering them. Acceptable because the series (8 alfa, 6 beta, end at Pb-206) is new information.
+- lesson.md Esimerkki, "Kaava ratkaistuna" — `Z = Z' - 1` is a compressed step for a weaker student; one sentence ("varaus ennen = varaus jälkeen: Z = Z' + (-1)") would help.
 
 ## Checked
 
-- ennuste-1: prompt now says only \"alfahiukkanen eli heliumydin\"; the choices make the student apply 2p+2n, so the prediction can be refuted by koe-1 (Z 92->90, A 238->234).
-- koe-1: runs to k = 14 (the slider range 0-14); the student now sees the end of the series, Pb-206, which johtopaatos asks about.
-- johtopaatos: criteria now cover N, matching the question and the model answer; the gamma criterion is observable (excited daughter, lower level, Z and A unchanged) and ties to the hook.
-- gammaspektri: text and solution say schematic figure, energies measured, no other strong peaks; the figure is needed (peak positions) and the description does not give the sum.
-- Sim model text: \"metastabiili viritystila\" for Pa-234 is more accurate wording.
-- Exercises (own packet): reviewed separately.
+- Path: prerequisites (E = hf, level differences) are recalled in kertaus and used; the hook question (Am-241 alpha + gamma) is answered by koe-1, johtopaatos and the reflect item; slot goals covered, no extras (elektroninsieppaus is a short side paragraph).
+- Predictions: ennuste-1/2 are refutable by koe-1 (Z 92->90, A 238->234; Z+1, A same); each wrong option's feedback repairs a named misconception (all-protons, electron in nucleus, A changes).
+- koe-1: runs k = 0..14, min 6 rows, measured quantities Z, N, A, mode; the sim shows model values from NNDC data, with the simplifications stated in the model box.
+- Sim at 390 px (capture #2): map, nucleus, controls and readout fit, legend with colour plus words, boxes Käyttöohje, Mallin oletukset and Laskennan selitys present; nothing clipped.
+- Gamma spectrum figure: needed to read the two peak energies, legible at 390 px, labelled, description does not give the sum; the 2505,7 keV task has hints and mistake feedback.
+- Lesson form: seven figures beside their paragraphs, no wall of text, the example staged in seven steps with sanity check.
+- Checks: concept item has misconception distractors; the explain item has observable criteria matching its question; the exit ticket tests the core ideas (decay equation, Z/N/isotope).
+- Siirto task (U-235, 7 alpha): three progressive hints, mistake values real; workload fits one lesson.
+- Finnish: terms (nukleoni, isotooppi, järjestysluku, massaluku) match the glossary; no errors found.
+- Exercises: reviewed separately (PASS), not judged.
