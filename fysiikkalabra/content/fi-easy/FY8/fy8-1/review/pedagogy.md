@@ -1,23 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: d7acdebb55f4ac42
+CONTENT-HASH: f2ebc501cb688934
 
 ## Blocking
-(none)
 
 ## Polish
-- inquiry.json (ennuste-1, ennuste-2, koe-3) — both committed predictions are about intensity. The frequency dependence (Ek,max grows with f), which is the lesson's key quantitative idea, has only an uncommitted "Arvaa ensin" in koe-3's intro, so nothing is gated there. Fix: turn ennuste-2 into a prediction about shortening the wavelength, or add one. The intensity result is already tested by koe-1.
-- lesson.md "Valo irrottaa elektroneja metallista" and the energia figure — eV values appear before the unit is explained ("selitetään tämän luvun lopussa"). The sim's howto defines it, but the theory page is meant to stand alone. Fix: one clause at the first eV ("elektronivoltti, energian yksikkö; 1 eV = 1,602·10^-19 J").
-- lesson.md "Sinkki tarvitsee lyhytaaltoista ultraviolettia" — "vain, jos fotonin energia on suurempi kuin irrotustyö" disagrees with hf ≥ W elsewhere. Fix: "vähintään yhtä suuri kuin".
-- Workload — three experiments, a numeric question in koe-3, an explain task, two or three optional items, 20+ exercises and three checks. This is at the upper limit of one lesson; the optional flags help. Consider making koe-3's "Etsi sitten aallonpituus…" part optional.
-- exit-ticket.json Q2 answer — the last sentence repeats the previous ones. Fix: cut it to one line on the key idea.
+- lesson.md "Sinkki tarvitsee lyhytaaltoista ultraviolettia", "Pinnan oksidikerros ja lika" — fi-easy: "oksidikerros" is not explained. Fix: "Pinnan oksidikerros eli metallin ja ilman reaktiosta syntynyt ohut kerros sekä lika heikentävät ilmiötä."
+- lesson.md same section — "vain, jos fotonin energia on suurempi kuin sinkin irrotustyö" contradicts the rule "hf ≥ W" used elsewhere. Fix: "vähintään yhtä suuri kuin".
+- inquiry.json "siirto" — the transfer task is the same one-step calculation as koe-3's question and the example (λ0 = hc/W) with new numbers. The context (photomultiplier) is new, but little is transferred. Fix: ask for something to reason about, for example whether the tube detects 700 nm light, or change the quantity asked.
+- inquiry.json "tarkistus-3" criterion 4 ("nopeampia elektroneja saadaan lyhyemmällä aallonpituudella") — the question asks what intensity changes and what it does not, so this criterion goes beyond it. Fix: mark it as an extra or drop it.
+- exit-ticket.json Q2 answer, last sentence — "kun elektroneja irtoaa" is clumsy. Fix: "Saman värin kirkastaminen lisää irtoavien elektronien määrää vain silloin, kun elektroneja ylipäätään irtoaa."
 
 ## Checked
-- Path: no prerequisites needed. Classical-model failure (four observations, the wave-model time estimate in a pysahdy box) comes before the photon, so the hook question is answered only after the student commits.
-- Slot goals (energy quantisation, photon, hf, work function, Einstein's equation) are covered. De Broglie wavelength and double-slit are not taught, only referred to.
-- Predictions can be refuted. Koe-1 gives n = 0 at every intensity, and koe-2 gives double n with Ek,max unchanged. Parameters are locked, and the options' feedback names the misconception and the evidence.
-- Simulation (390 and 1280 px captures): picture, energy bars and readout are legible, the text sits behind the three boxes, and values are called model values. A real limitation (tiny emission fraction) is stated.
-- Figures: the energia figure is legible at 390 px and shows the photon-versus-W idea without the answer; descriptions are complete.
-- Example: seven stages, symbolic first, units converted, reasonableness check with the 1240 eV·nm shortcut.
-- Misconception feedback (checks, error-spotting, siirto mistakes) repairs the idea rather than restating the answer. Distractors are real (f0 instead of λ0, wrong power of 10, eV not converted).
-- Finnish is clear for an S2 reader (intensiteetti and kvantti explained at first use).
-- Exercises themselves are out of scope (separate packet).
+- Learning path: the opening question (UV-C versus red) is answered by photon energy against W. The slot's goals (quantisation, the photon, E = hf, the photoelectric effect) are covered and nothing is added. Prerequisites (v = fλ, energy conservation) are enough.
+- Prediction 1 can be refuted: at 650 nm, n is 0 at every intensity (koe-1). Prediction 2 is refuted or confirmed by n 8 → 16 and a constant Ek,max (koe-2). Wrong options' feedback repairs the misconception (wave model, accumulation delay, "brighter means faster").
+- Variable control: koe-1 and koe-2 lock λ and the metal and vary I; koe-3 locks I and the metal and varies λ, with a numeric limit read from the table and then checked by calculation. Nothing is disclosed before the student commits. The theory comes after the experiments, and the hero figure only shows the phenomenon.
+- The sim (capture #3, #43) is a model, not an arithmetic readout: photons and electrons are drawn, and the bar chart to scale shows hf = W + Ek,max. The labels are LaTeX. The text sits behind Käyttöohje, Mallin oletukset and Laskennan selitys. The model's simplifications are named (a probability of 1, no energy loss at the surface).
+- Layout: 390 px captures show nothing clipped. At 1280 px the sim sits beside the experiments. The workload is one lesson (2 predictions, 2 core experiments, koe-3 in the optional box).
+- The worked example has seven stages and shows conversions, the result and a reasonableness check. The "pysähdy" items stop the student at the right points (the wave-model time of 1.9 h, Ek not doubling).
+- Tarkista: tarkistus-1 has misconception-based distractors (power versus photon energy, accumulation). tarkistus-2 is a calculation with a J versus eV mistake. tarkistus-3 has observable criteria. The exit ticket tests the core idea (frequency decides, brightness does not).
+- Finnish and reading level are mostly clear; "kvantittunut", "irrotustyö" and "interferenssi" are explained on first use. Glossary terms are used consistently.
+- Not judged: the exercises (their own review). The hash was unchanged at the end.
