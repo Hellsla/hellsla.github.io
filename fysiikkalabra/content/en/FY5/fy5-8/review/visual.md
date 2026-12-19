@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: cb6dadec45be8cc4
+CONTENT-HASH: 3b2f0c6e70723114
 
 ## Blocking
 - none
@@ -8,11 +8,11 @@ CONTENT-HASH: cb6dadec45be8cc4
 - none
 
 ## Checked
-- Delta (teacher-approved figures hero, pari, virhe; one wording change in the Example 3 feedback).
-- fy5-8-top-390 and fy5-8-intro-1280: the pinball hero fits both widths, ball above the compressed spring, hand at the plunger, and it sits cleanly beside "In this lesson, you will learn to" at 1280 px.
-- fy5-8-fig-3-390: the pari figure, "hand pulls spring" and "spring pulls hand", is clear. The forces are red, the labels are LaTeX, nothing is clipped.
-- fy5-8-fig-8-390: the virhe figure, with F1 up, F2 down and G down, is legible and has no overlap. The labels are LaTeX and the arrows are red as the force convention requires.
-- The changed feedback sentence ("the position where the spring has its rest length") reads naturally and uses the glossary's term; the maths is unchanged.
+- Delta: only the simulation's drawing code changed (gradients, shadows, steel-wire spring, lit cart and hand, graph-paper plot area).
+- docs/audits/2026-12-19-sim-grafiikka-fy5/fy5-8-ennen-jalkeen.png: all five states (start, spring B with points, spring C compressed, spring A) at 360, 390 and 1280 px, before and after. Geometry, labels and values are identical.
+- The force arrows stay red and the dimension arrow for x stays ink. The compressed spring C still reads as a coil.
+- The LaTeX labels are unchanged and not covered by the new shading. The triangle, the points and the gridlines stay distinct on the paper-like plot area.
+- fy5-8-sim-390 and fy5-8-sim-1280: the layout survived, the readout, slider, spring selector and button are intact, and nothing is clipped.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

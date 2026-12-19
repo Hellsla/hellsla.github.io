@@ -1,15 +1,19 @@
-VERDICT: PASS
-CONTENT-HASH: e4543fab13d1c6f0
+VERDICT: FAIL
+CONTENT-HASH: 06067f5cad338e38
 
 ## Blocking
-- None.
+- inquiry.json:356 (mittaus, solution, Järkevyys) — A (definition, guardrails "Keep the terms apart"): "sen mittausvirhe on suhteessa suurin" uses mittausvirhe (the unknown signed error) for the relative uncertainty. Nobody can know that this point's error is the largest. — Write "sen suhteellinen mittausepävarmuus on suurin".
 
 ## Polish
-- None.
+- lesson.md:110 — "Voimamittari näyttää ...": the cart-and-hand setup has no force meter in it. Say where it would sit.
+- lesson.md (Kaava, k sentence) — "kun jousta venytetään yhden metrin": "venymän metriä kohti" (as the glossary has it) avoids suggesting a real 1 m stretch.
 
 ## Checked
-- Delta review (fi-easy, round 1): two wording changes plus the teacher-approved figures (hero, pari, virhe) that carry over.
-- inquiry.json:375 (Etsi virhe, the wrong option "F1 should point down"): the new feedback says the stretched spring pulls the body towards the position where the spring is at its rest length, that is up, against the stretch. This is correct. It is also more exact than the old "kohti tasapainoasemaansa": for a hanging body at rest the equilibrium position already has the spring stretched, so "towards equilibrium" was ambiguous there. The option stays wrong, and the feedback names the real error (F2 acts on the spring). It agrees with the correct option's third-law explanation at line 371.
-- lesson.md:107 (Kaava paragraph): "k is how many newtons are needed when the spring is stretched one metre" is the usual definition of N/m and is consistent with the glossary (force per metre of stretch). Read literally it assumes the linear range holds up to 1 m, but the same paragraph limits the law to stretches that are not too large and uses a toy spring of a few N/m. This is a fair C simplification and not a finding.
-- Virhe figure (shot fig-8): the body has G down, F1 up and F2 down, drawn on it. This matches the prompt's description and the intended single error (F2 is the force on the spring). F1 and G are drawn about equally long, which fits a body at rest, so the "twice the weight" distractor stays wrong.
-- Rest of the lesson unchanged since my previous PASS. Hash checked with --lang fi-easy at start and end: e4543fab13d1c6f0 both times.
+- One script recomputed every number in lesson-answers.py with my own formulas: springs 20/50/80 N/m, the 40 N/m slope, the fish's 392,4 N/m and 0,1766 J, the fit 29,95 N/m, the pinball's 3,354 m/s and its mistakes, check-2's +10 N, check-3's 0,15 m and the exit's 1,0 J. All agree, and so do the sig-fig reasons.
+- Kulmakerroin figure converted from px to data: slope 40,1 N/m and the triangle's corners right. Mittaus figure points match the table.
+- F = −kx: sign, origin at rest length, the elastic limit and the horizontal-spring condition are all stated. E_p = ½kx² is derived as the triangle area under a slow stretch.
+- The Newton III pair is consistent across the pari, virhe and esimerkki figures and the exit ticket. The virhe figure has only the intended error (F₂).
+- sim.js implements F, F_k, F_v and E_p, draws the push/pull arrows correctly at one scale, and states its limits in the model box.
+- Experiments isolate x (exp-1/2) and the spring (exp-3), and simState gives F, Fk, Fv and Ep.
+- Every choice item has exactly one correct option, and each distractor's feedback is right.
+- Transfer task: the energy-conservation assumptions are stated.
