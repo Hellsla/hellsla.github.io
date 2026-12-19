@@ -333,6 +333,26 @@
           "size": "small"
         },
         {
+          "type": "kuva",
+          "id": "voyager-photo",
+          "file": "voyager-1-interstellar.webp",
+          "width": 1600,
+          "height": 900,
+          "variants": [
+            {
+              "file": "voyager-1-interstellar-800.webp",
+              "width": 800
+            }
+          ],
+          "alt": "Artist's illustration, not a photograph: the Voyager 1 spacecraft seen from the side, with a large white dish antenna, a long boom and a thin wire antenna, against black space with small stars. On the left a faint orange glow shows the plasma of interstellar space.",
+          "caption": "Artist's concept: Voyager 1 entering interstellar space. Built by engineers on Earth and launched in 1977, Voyager 1 became the first spacecraft to enter interstellar space. Every extraordinary mission begins with people asking questions.",
+          "credit": {
+            "short": "NASA/JPL-Caltech",
+            "text": "Voyager 1 Entering Interstellar Space (Artist Concept), PIA17462, image added to the NASA Photojournal on 12 September 2013. This is an artist's concept, not a photograph. Credit: NASA/JPL-Caltech. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States; NASA is acknowledged as the source. Changes: resized and converted to WebP. Checked 18 December 2026.",
+            "url": "https://science.nasa.gov/photojournal/voyager-1-entering-interstellar-space-artist-concept/"
+          }
+        },
+        {
           "type": "lista",
           "id": "future",
           "title": "Where this can take you",
@@ -342,6 +362,51 @@
             "interviews with students about their further-study plans, as features for the magazine",
             "a meeting with experts from Aalto University's satellite laboratory"
           ]
+        },
+        {
+          "type": "kuvapiste",
+          "id": "pale-blue-dot",
+          "title": "A Pale Blue Dot",
+          "text": [
+            "On 14 February 1990, Voyager 1 turned its camera towards Earth from about six billion kilometres away.",
+            "Our entire planet appeared as a tiny point of light.",
+            "Every person you know, every city, every discovery and every challenge we face belongs to that tiny world."
+          ],
+          "image": {
+            "file": "pale-blue-dot.webp",
+            "width": 1600,
+            "height": 1583,
+            "variants": [
+              {
+                "file": "pale-blue-dot-960.webp",
+                "width": 960
+              },
+              {
+                "file": "pale-blue-dot-640.webp",
+                "width": 640
+              }
+            ],
+            "alt": "A pale, almost empty picture of space shaded from dark navy at the top to pale lilac at the bottom. A faint, wide streak of light runs down from the top right to the bottom centre. On this streak, just right of the middle, is a single tiny bluish-white speck: planet Earth. A ring marks it.",
+            "caption": "Earth, the Pale Blue Dot, photographed by Voyager 1 on 14 February 1990 and reprocessed by NASA in 2020. Earth is the speck inside the ring, in a streak of sunlight scattered inside the camera. It fills less than one pixel of the original image, so it is not fully resolved. The small picture shows the speck enlarged.",
+            "credit": {
+              "short": "NASA/JPL-Caltech",
+              "text": "Pale Blue Dot Revisited (2020), PIA23645, image added to the NASA Photojournal on 12 February 2020: a colour composite of Voyager 1 Narrow-Angle Camera images taken through green, blue and violet filters at 04:48 GMT on 14 February 1990 (false colour, as the original of 1990, PIA00452). Credit: NASA/JPL-Caltech. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States; NASA is acknowledged as the source. Changes: resized and converted to WebP, ring and label added, an enlarged crop shown in the corner. Checked 18 December 2026.",
+              "url": "https://science.nasa.gov/photojournal/pale-blue-dot-revisited/"
+            }
+          },
+          "marker": {
+            "x": 0.5946,
+            "y": 0.5196,
+            "label": "Earth"
+          },
+          "zoom": {
+            "file": "pale-blue-dot-zoom.webp",
+            "width": 480,
+            "height": 480,
+            "alt": "Enlarged crop of the same picture: Earth is a small bluish-white blob of a few pixels on a pale streak of light.",
+            "label": "Zoomed in"
+          },
+          "question": "What would you build to make life on that tiny planet better?"
         },
         {
           "type": "kortit",

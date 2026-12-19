@@ -2077,9 +2077,20 @@ main.kr-team{max-width:68rem}
 .kr-pair .kr-pair-fig{margin:0;max-width:none;min-width:0}
 .kr-pair .kr-pair-label{margin:0 0 .4rem;font:700 var(--fs-ui) var(--sans);letter-spacing:.04em;text-transform:uppercase;color:var(--ink-2)}
 .kr-pair .kr-pair-note{margin:.9rem 0 0;font:var(--fs-small) var(--sans);color:var(--ink-2)}
-.kr-pair .kr-pair-q{margin:1rem 0 0;padding:.75rem 1rem;border-left:5px solid var(--kr-pink,#fca5c7);border-radius:0 12px 12px 0;background:var(--kr-pink-soft,#fff0f6);font:700 1.125rem/1.45 var(--ahjo-head,var(--sans));max-width:44rem}
+.kr-pair .kr-pair-q,.kr-dot .kr-pair-q{margin:1rem 0 0;padding:.75rem 1rem;border-left:5px solid var(--kr-pink,#fca5c7);border-radius:0 12px 12px 0;background:var(--kr-pink-soft,#fff0f6);font:700 1.125rem/1.45 var(--ahjo-head,var(--sans));max-width:44rem}
 @media (min-width:44rem){.kr-pair .kr-pair-grid{grid-template-columns:var(--cols)}}
 @media print{.kr-pair .kr-pair-grid{grid-template-columns:var(--cols)}.kr-pair .kr-pair-fig{break-inside:avoid}}
+.kr-dot{padding-block:2.5rem}
+.kr-dot .kr-dot-fig{max-width:40rem;margin:1.5rem auto}
+.kr-dot-frame{position:relative}
+.kr-dot-mark{position:absolute;left:var(--x);top:var(--y);width:0;height:0;pointer-events:none}
+.kr-dot-ring{position:absolute;left:-1.1rem;top:-1.1rem;width:2.2rem;height:2.2rem;border:2px solid #fff;border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.6)}
+.kr-dot-label{position:absolute;left:1.4rem;top:-.8rem;padding:.1rem .5rem;border-radius:4px;background:rgba(0,0,0,.6);color:#fff;font:700 var(--fs-ui) var(--sans);white-space:nowrap}
+.kr-dot-zoom{position:absolute;left:.75rem;top:.75rem;width:clamp(5.5rem,24%,9rem);border:1px solid rgba(255,255,255,.7);border-radius:4px;overflow:hidden;background:#000}
+.kr-dot-zoom img{display:block;width:100%;height:auto}
+.kr-dot-zoom span{position:absolute;left:0;bottom:0;padding:.05rem .4rem;background:rgba(0,0,0,.65);color:#fff;font:700 var(--fs-small) var(--sans)}
+.kr-dot .kr-dot-text{max-width:40rem;margin:.9rem auto 0;font-size:1.125rem;line-height:1.6}
+.kr-dot .kr-pair-q{margin-inline:auto;max-width:40rem}
 .kr-fig-small{max-width:22.5rem}
 .kr-fig-medium{max-width:32rem}
 .kr-fig .kr-credit{margin:.2rem 0 0;font:var(--fs-small) var(--sans);color:var(--ink-2)}
