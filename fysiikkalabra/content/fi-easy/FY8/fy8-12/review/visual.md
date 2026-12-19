@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 9ce014184e06c008
+CONTENT-HASH: 8f55126b61de61e8
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md, "Pysähdy ja mieti" answer — the answer rounds 4761 down to $4{,}7 \cdot 10^{3}$ (safe-side rule for an "at most" value); the sentence "enintään-arvo pyöristetään alas" is clumsy. Suggest "enimmäismäärä pyöristetään alas".
-- [Minor] Ionisation paragraph — the new text is 6 sentences and about 85 words, within the limit. "mutta hitaimmat elektronit eivät enää pysty ionisoimaan" reads fluently, so no change is needed. A later check could look at the term "sisäenergia", which is used without an explanation at its first appearance for S2 readers (for pedagogy).
+- [Minor] sim canvas, 390 px — the soft shadow under the bench and the highlight on the tube are subtle at phone size. They do no harm, so no change is needed.
+- [Minor] carried over from the previous report (not new) — "enintään-arvo pyöristetään alas" is clumsy. Suggest "enimmäismäärä pyöristetään alas".
 
 ## Checked
-- fy8-12-stage-selita-390-1: Teoria opening, ionisation-energy figure, the "Pysähdy ja mieti" box (the changed answer is closed in the capture, so I read it in the diff) and the start of the changed ionisation paragraph. Units upright, no clipping.
-- fy8-12-stage-selita-390-2: the rest of the changed paragraph (the new sentence about the slowest electrons), the display formula $n_\text{i} = E/W$ and the numbers with their units render correctly. The alpha/beta/gamma figure is unchanged and intact.
-- fy8-12-example-390-1: the worked example is unchanged and its layout survived.
-- The diff touches only two text passages, with no figure changes.
-- The hash was run at the start and is unchanged at the end.
+- fy8-12-sim-390: the sim at rest. The gradients on the holder, bench, tube and counter work. The labels, the N and t readout and the controls are legible, with no clipping or overflow.
+- fy8-12-sim-t50-1280: the sim running with gamma. The wavy photons have a white edge and stay legible, and the avalanche glow reads clearly. The counter display is intact.
+- docs/audits/2026-12-19-sim-grafiikka-fy8/fy8-12-ennen-jalkeen.png: the before/after states at 360, 390 and 1280 px for gamma, beta, alpha and background. The alpha balls (purple) and beta balls (blue) with a short fading trail are clearly distinct from each other and from the gamma (orange), so colour coding is unchanged. They are readable against the plates, and the heat glow in the plate does not hide the labels. Beta and alpha look as intended at all three widths.
+- The diff touches only sim drawing (graphics helpers) and no text, formulas or labels, so the theory pages were not re-read.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 4
