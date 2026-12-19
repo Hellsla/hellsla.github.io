@@ -134,8 +134,9 @@ new p5((p) => {
   function head(x, y, dir, col) {                                   // a filled arrowhead on a wire, pointing r l u d
     const s = 9, P = { r: [[s, 0], [-s, -0.8 * s], [-s, 0.8 * s]], l: [[-s, 0], [s, -0.8 * s], [s, 0.8 * s]],
                        d: [[0, s], [-0.8 * s, -s], [0.8 * s, -s]], u: [[0, -s], [-0.8 * s, s], [0.8 * s, s]] }[dir];
-    const N = { r: [-0.6 * s, 0], l: [0.6 * s, 0], d: [0, -0.6 * s], u: [0, 0.6 * s] }[dir], Q = [P[0], P[1], N, P[2]];     // a sharp head on a white edge; tip and base as before
-    p.strokeJoin(p.ROUND); p.stroke(255, 255, 255, 240); p.strokeWeight(w(2.6)); p.fill(...(col || CUR)); p.quad(...Q.flatMap(([a, b]) => [X(x + a), Y(y + b)])); p.noStroke();
+    const N = { r: [-0.8 * s, 0], l: [0.8 * s, 0], d: [0, -0.8 * s], u: [0, 0.8 * s] }[dir], Q = [P[0], P[1], N, P[2]];     // a sharp head on a white edge; tip and base as before
+    const q = Q.flatMap(([a, b]) => [X(x + a), Y(y + b)]);
+    p.strokeJoin(p.ROUND); p.stroke(255, 255, 255, 240); p.strokeWeight(w(3)); p.fill(255); p.quad(...q); p.noStroke(); p.fill(...(col || CUR)); p.quad(...q);   // the white edge lies outside the head, so the colour keeps its full size
   }
   function resistorH(x, y) { ceramic(x - 30, y - 12, 60, 24, false); }
   function resistorV(x, y) { ceramic(x - 12, y - 30, 24, 60, true); }
