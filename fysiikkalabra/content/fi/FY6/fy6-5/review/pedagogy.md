@@ -1,17 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 149d2bc361455f32
+CONTENT-HASH: f1df014e8dfbce81
 
 ## Blocking
 (none)
 
 ## Polish
-- lesson.md Kirchhoffin lait, the "Siksi rinnakkaisten haarojen yli on sama jännite" sentence is now better grounded, but "Kummassakin lähteen 9,0 V jakautuu ... 3,0 V ja 6,0 V" still gives the values before the figure is read; fine as theory after the prediction, no change needed.
-- The earlier polish items on koe-2, tarkistus-3 optional and the example's closeness to the sim still stand and are not blocking.
+- lesson.md "Yleinen virhekäsitys" — three misconceptions in one paragraph, a dense block on a phone — split into a short list, one item each.
+- inquiry.json ennuste-1 — the prompt gives no source voltage, so the student cannot reason from "same voltage across branches" before the experiment; add "haarojen yli on sama jännite" as a hint or leave it for the feedback (it is in the feedback now; acceptable, but the wording of the correct option already carries the answer's two halves).
+- inquiry.json hook question "Mikä ratkaisee, kulkeeko ... virtaa" is abstract; "Miksi lintu ei saa sähköiskua?" would invite a first guess more easily.
+- inquiry.json koe-1 intro — "Kumpaan haaraan kulkee suurempi virta?" repeats the prediction's own wording; fine, but a column to compute I₂+I₃ would save the student a step (the sim shows the loop sum only for voltages).
+- lesson.md "Lintu johdolla" — "ei ole vertailukelpoinen" is stiff; e.g. "Ihmiseen tämä ei päde: ..."
 
 ## Checked
-- "Yleinen virhekäsitys" no longer repeats the 0,30 A / 0,20 A / 0,10 A numbers of the "Etsi virhe" item; it states the principle (branch current from the branch's own voltage) and sends the student to the current law as a check. The earlier polish is resolved.
-- The added "Molemmat haarat kytkeytyvät samojen kahden pisteen välille, joten ..." gives the reason for equal branch voltage instead of "siksi" from the loop sum alone; the step is now followable.
-- The added "virtaa vastaan ΔV = +RI" completes the sign rule for the loop law and fits the potential graph and the slot's täsmennys.
-- The summary now says "Yhden lähteen silmukassa", consistent with the theory text; no new unexplained claim.
-- Finnish of all changed sentences is correct; terms (silmukka, haarautumispiste, Kirchhoffin jännitelaki) match the glossary.
-- No answer disclosed before the student acts: the changes sit in theory and the closed misconception box, and no inquiry.json text changed.
+- Path: virtalaki, potentiaali, jännitelaki, potentiaalikuvaaja cover the slot's goals including the täsmennykset; hook (bird) is closed by the bird section, reflect and the transfer task (1,9 mV).
+- Predictions are refutable: ennuste-1 by koe-1 (R3 varied, 3 values, I2+I3 vs I1), ennuste-2 by koe-2 (probe varied, nollakohta locked); wrong options each carry a repairing feedback.
+- Figures junction-q and circuit-q (captures 360-390 px) show the set-up and give no values of the answer; junction-q has "?" labels, circuit-q no potentials.
+- Simulation at 390 px: circuit, blue potential numbers, loop graph with red dashed probe level and readout are legible and fit; controls clear; model assumptions behind named boxes.
+- Worked example is staged one step per stage, with sanity check using both laws; differs from the lesson figure values (12 V, 20/60/30 Ω).
+- Etsi virhe targets the real misconception (using source voltage for a branch); the transfer task has three hints and unit-slip feedback.
+- Checks: concept check tests "resistor consumes current" with misconception distractors; nollakohta numeric tests invariance of U; explain criteria are observable.
+- Exit ticket tests both laws; workload fits one lesson (koe-3, reflect, check 3 optional).
+- Finnish reads correctly; case after number+unit correct; glossary terms used.

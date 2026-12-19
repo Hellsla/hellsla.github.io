@@ -1,16 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: f51b5fbd6c32e740
+CONTENT-HASH: ef6cfe4752737c5c
 
 ## Blocking
-(none)
 
 ## Polish
-- lesson.md "Common misconception" — the earlier version showed the wrong value (0.30 A) beside the right one (0.20 A), which made the error concrete. Now it is only stated in words. Consider one short number pair (for example "9.0 V : 30 Ω = 0.30 A instead of 6.0 V : 30 Ω = 0.20 A") so the student sees how large the error is.
-- The Polish items of the previous report that the diff does not touch still apply: the worked example's numbers match the inquiry circuit, tarkistus-1 tests the series current rule, the ennuste-1 prompt, the crossing leads at 1280 px, and the opening question's answer in the core path.
+- inquiry.json (ennuste-1) — option 3 and option 4 differ only in "smaller/larger"; both say "together 0.30 A", so the sum is given away in the stem and the choice tests only the direction. Fix: leave the sum out of the options and let the student predict the amounts (for example 0.20 A and 0.10 A against 0.15 A and 0.15 A).
+- inquiry.json (tarkistus-1) — the series-circuit concept check has weak distractors (the "more than" option is unlikely to attract anyone) and does not test the junction. Fix: replace it with a junction check, such as "an ammeter after the junction in one branch" with a "the current is used up in the first resistor" distractor.
+- inquiry.json (hook, pohdi) — the hook asks "what decides whether current flows through an object touching a circuit at two points?", but the investigation never touches the bird, and the reflection that answers it is optional. The bird section and siirto do answer it, so this is not blocking. Fix: put one line in the conclusion's model answer ("the voltage between the touching points decides") or make the bird part of the reflection required.
+- lesson.md:166 — the sign convention (rise +U, drop −RI) comes in one dense paragraph, and the worked example solves with U − R1·I1 and does not use the ΣΔV = 0 form at all. Fix: write one line of ΣΔV in the reasonableness step (+12 − 6.0 − 6.0 = 0).
+- inquiry.json (koe-1) — locked lists U, R1 and R2 but not the probe and zero point; harmless here, but it would be tidier to lock them too.
 
 ## Checked
-- The added rule "against the current ΔV = +RI" completes the sign convention the student needs for a loop. It is consistent with the "in the direction of the current ΔV = -RI" rule beside it and with the potential graph, and it fills a gap for loops that run against the current.
-- The reworded misconception paragraph names the cause (part of the source voltage stays across R1) and gives a check with the current law. It is correct and readable, and its numbers now sit only in the worked example and inquiry.
-- The summary now says "in a loop with one source", a correct narrowing that fits the slot's loop-sum goal. The branch voltage statement is unchanged.
-- The changes add no new concept, no new text beyond one clause, and no workload.
-- Hash identical at the start and at the end (content hash with --lang en).
+- Learning path: current law, then potential, then voltage law, then bird. Prerequisites fy6-4 and Ohm's law are enough, and the opening question is answered.
+- Goals covered: connections, branching circuit, potential at points, potential graph, loop voltage sum. No extra content.
+- Predictions: both can be refuted by their experiments (R3 varied, probe moved); the wrong options' feedback repairs the misconception and appears only after commitment.
+- Figures: the junction-q and circuit-q captures show the question without the answer (I2 = ?, no potentials), legible at 390 px.
+- Simulation at 390 px: the circuit, the blue potentials, the graph with its dashed probe level and the readouts are legible and nothing is clipped. The model assumptions are stated in the named boxes.
+- Worked example: six stages, one step each, with a reasonableness check using both laws.
+- Common misconception section names the real errors (current used up, whole U for a branch, voltage as a point property).
+- Find-the-error item: the distractors match real mistakes and the feedback shows how the current law catches the error.
+- Siirto: three hints, and the mistake values 192 and 1920 are real unit slips. The answer 1.92 mV is correct.
+- Exit ticket tests both laws; workload is about one lesson with the optional items. Language is clear English and the terms match the glossary.

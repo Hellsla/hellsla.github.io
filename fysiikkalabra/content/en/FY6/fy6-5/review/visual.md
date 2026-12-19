@@ -1,16 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: f51b5fbd6c32e740
+CONTENT-HASH: ef6cfe4752737c5c
 
 ## Blocking
 
 ## Polish
-- [Minor] Common misconception box (not opened in a capture) — the new wording is plain prose with no numbers, so nothing can break; the sentence "The actual voltage of the branch is smaller, because …" is fluent and unambiguous. No change needed.
+- [Minor] sim-1280 — the "F" label sits against the ground symbol at the lower left and the grey meter lead runs close to the node labels. Add a small offset to the F label.
+- [Minor] sim-1280 — the red and grey meter leads cross the R3 branch and the I3 label area. They stay readable. A shorter route would be tidier.
+- [Minor] sim-390, EN — the readout wraps "I3 = 0.133 A" onto a second line. It is acceptable; a slightly smaller gap would keep it on one line.
 
 ## Checked
-- fy6-5-theory-1280-2 and -3: the added "against the current ΔV = +RI" renders in KaTeX with correct spacing, and the paragraph and the display formulas are aligned.
-- fy6-5-fig-6-390: the potential graph is unchanged and legible. Its labels are LaTeX with upright units.
-- The common misconception and summary boxes are closed in the captures. The diff there is text only, with no new symbols beyond `$R_1$`, which is typeset the same way as elsewhere.
-- Other captures not opened: the diff does not touch them.
+- Delta (simulation code changed): sim-390 and sim-1280 (initial state, English).
+- docs/audits/2026-12-19-sim-grafiikka-fy6/fy6-5-ennen-jalkeen.png: before and after at 360, 390 and 1280 px, in the initial, zero-point-B and point-E states. The after circuit is the same drawing. Labels, potential graph and highlighted loop survive.
+- fy6-5-en-390.png: Finnish and English pages side by side. Decimal comma in fi and decimal point in en are both correct. Nothing is clipped, and the controls and readout are legible.
+- Figures and exercises were not re-opened, because the diff does not touch them.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4
