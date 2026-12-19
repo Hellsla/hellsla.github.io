@@ -1,16 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 0ba2a10bd5c39ac9
+CONTENT-HASH: be064ec846c26a0c
 
 ## Blocking
 
 ## Polish
-- lesson.md:205 — "Haaran oikea jännite on pienempi, koska osa lähteen jännitteestä jää vastukselle $R_1$" now reads as a general rule, but it holds only for a circuit like the lesson's, with a resistor in series before the branches. Now that the numbers are gone, $R_1$ has no figure to point to. Fix: add "kuvan piirissä" or "kun ennen haarautumista on vastus".
-- Previous polish items (the stray "." in exit-ticket.json:7, the siirto tolerance, the wire-resistance clause) are outside this diff and are not re-judged.
+- lesson.md:192 — "Yhden silmukan piirissä on kaksi vastusta. Laki antaa silloin …" reads as if every one-loop circuit had two resistors — "Kun yhden silmukan piirissä on kaksi vastusta, laki antaa …".
+- inquiry.json johtopaatos model — "Virtaa ei katoa eikä synny" (left from round 1) — "Varausta ei katoa eikä synny", as at lesson.md:110.
 
 ## Checked
-- Hash at start and end with `--lang fi-easy`: 0ba2a10bd5c39ac9, the same as the packet.
-- lesson.md:70: "Molemmat haarat kytkeytyvät samojen kahden pisteen välille, joten rinnakkaisten haarojen yli on sama jännite" gives the right reason (same two end points, so the same potential difference). The numbers 9,0 = 3,0 + 6,0 V still agree with fig. 5 and the sim state.
-- lesson.md:94: the added sign rule "virtaa vastaan $\Delta V = +RI$" is correct and agrees with $\sum \Delta V = 0$ and with the worked example. The single-loop equation $U - R_1 I - R_2 I = 0$ is unchanged.
-- lesson.md:205: removing the 0,30 / 0,20 / 0,10 A numbers removes no claim that other parts depend on. The remaining statements are correct: the branch current comes from the branch's own voltage, and the sum of the branch currents equals the source current (the current law). These values are still in the theory and the figures.
-- Summary (Tiivistelmä): "Yhden lähteen silmukassa lähteen jännite jakautuu silmukan vastuksille" now states the condition the earlier wording left out (B-type risk removed). It agrees with the glossary entry for Kirchhoffin jännitelaki and with lesson.md:94.
-- Internal consistency: the theory, the summary and the glossary give the same sign convention and the same law. No number in the diff conflicts with lesson-answers.py; the diff adds no new number.
+- Round 1 findings fixed. Line 168 "kaksi silmukkaa, jotka kulkevat lähteen kautta" is right: the third loop, R2–R3, has no source in it. Line 200 now compares magnitudes, which is right and agrees with the figure's signed +9,0/−3,0/−6,0 V and with ΣΔV = 0.
+- My own script recomputed the sim start state (I1 0,30 A, U1 3,0 V, V_B 6,0 V, I2 0,20 A, I3 0,10 A), koe-1 at R3 30/60/120 Ω (I2 + I3 = I1), koe-3 (V_A 3,0 V, V_F −6,0 V), and the worked example (V_B 6,0 V, I3 0,20 A). All agree with lesson-answers.py.
+- siirto 1,92 mV, given as 1,9 mV; its mistakes 192 and 1920 mV; the 48 V/25 000 check. tarkistus-2 3,0 V with mistakes 15 and 9. Kertaus 2,0 mA and its distractors. Exit ticket 0,15 A and 3,5 V.
+- Each choice item has exactly one correct option; the distractor feedback is right, including the 0,45 A > 0,30 A argument in Etsi virhe.
+- Each experiment isolates its varied parameter, its values are within the slider ranges, and the measured keys are in simState.
+- sim.js implements the stated model: potentials relative to the minus pole, a reference shift moves them all equally, the graph path is F→A→R1→B→R2→E→F. The model box states its limits.
+- The potential graph's vertical axis is to scale (20 px/V).
+- Definitions and causality (charge conservation, energy to internal energy that leaves as heat) match the glossary and the guardrails. The bird section is consistent with siirto. Within FY6 scope.
+- Hash checked at the start and the end: unchanged.

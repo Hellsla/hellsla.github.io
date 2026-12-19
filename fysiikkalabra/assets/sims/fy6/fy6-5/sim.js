@@ -74,8 +74,13 @@ new p5((p) => {
     labels = []; leads = [];
     p.background(255);
     grect(0, 0, 600, G.picH, [[246, 241, 230], [255, 255, 255]]);
+    { const c = p.drawingContext; c.save(); c.beginPath(); c.rect(0, 0, 600, G.picH); c.clip();                         // the bench: darker towards the edges
+      const vg = c.createRadialGradient(300, G.picH * 0.42, 60, 300, G.picH * 0.5, Math.max(420, G.picH * 0.8));
+      vg.addColorStop(0, 'rgba(255,255,255,0)'); vg.addColorStop(1, 'rgba(126,104,66,0.13)'); c.fillStyle = vg; c.fillRect(0, 0, 600, G.picH); c.restore(); }
     circuit(S);
     p.stroke(220); p.strokeWeight(1); p.line(0, G.picH, 600, G.picH);
+    { const c = p.drawingContext; c.save(); const sg = c.createLinearGradient(0, G.picH, 0, G.picH + 7 * sk); sg.addColorStop(0, 'rgba(31,41,51,0.10)'); sg.addColorStop(1, 'rgba(31,41,51,0)');   // the bench's edge casts a soft shadow on the graph paper
+      c.fillStyle = sg; c.fillRect(0, G.picH, 600, 7 * sk); c.restore(); }
     graph(S);
     window.simState.labels = labels; window.simState.leads = leads;
   };
@@ -87,9 +92,19 @@ new p5((p) => {
     return POTL.map((c, i) => c + (POTC[i] - c) * t);
   }
   function seg(pts, col) {
+    const run = (d) => { p.beginShape(); for (const [x, y] of pts) p.vertex(x + d * sk, y + d * sk); p.endShape(); };
     p.noFill(); p.strokeJoin(p.ROUND);
-    p.stroke(...INKC); p.strokeWeight(6 * sk); p.beginShape(); for (const [x, y] of pts) p.vertex(x, y); p.endShape();
-    p.stroke(...col); p.strokeWeight(3.5 * sk); p.beginShape(); for (const [x, y] of pts) p.vertex(x, y); p.endShape();
+    p.stroke(31, 41, 51, 9); p.strokeWeight(11 * sk); run(3); p.stroke(31, 41, 51, 16); p.strokeWeight(8 * sk); run(2.2);   // a soft shadow on the bench
+    p.stroke(...INKC); p.strokeWeight(6 * sk); run(0);
+    p.stroke(...col); p.strokeWeight(3.5 * sk); run(0);
+    p.stroke(255, 255, 255, 95); p.strokeWeight(1 * sk); run(-0.9);                                                        // light along the insulation
+  }
+  // a disc lit from the upper left (a meter's dial, a measuring point), with a soft shadow under it
+  function disc(x, y, r, col) {
+    const c = p.drawingContext, g = c.createRadialGradient(x - r * 0.35, y - r * 0.4, r * 0.1, x, y, r);
+    g.addColorStop(0, `rgb(${col.map((u) => Math.round(u + (255 - u) * 0.6)).join(',')})`); g.addColorStop(0.7, `rgb(${col.join(',')})`); g.addColorStop(1, `rgb(${col.map((u) => Math.round(u * 0.87)).join(',')})`);
+    c.save(); c.fillStyle = 'rgba(31,41,51,0.12)'; c.beginPath(); c.arc(x + 1.2 * sk, y + 2.2 * sk, r + 1.2 * sk, 0, 2 * Math.PI); c.fill();
+    c.fillStyle = g; c.beginPath(); c.arc(x, y, r, 0, 2 * Math.PI); c.fill(); c.restore();
   }
   function circuit(S) {
     const { top, bot } = G, mid = (top + bot) / 2, V = S.V;
@@ -116,9 +131,13 @@ new p5((p) => {
     lab('$U = ' + tx(S.U, 1) + '\\,\\text{V}$', X.S + 20 * sk, mid + 0.36 * fh + (narrow ? 40 : 14), 'l');
     // resistors
     const rw = 56, rh = 20;
-    p.fill(255); p.stroke(...INKC); p.strokeWeight(3 * sk);
-    p.rect(X.R1 - rw / 2, top - rh / 2 * sk, rw, rh * sk);
-    for (const x of [X.J, X.C]) p.rect(x - rh / 2 * sk, mid - rw / 2, rh * sk, rw);
+    const rects = [[X.R1 - rw / 2, top - rh / 2 * sk, rw, rh * sk, false], [X.J - rh / 2 * sk, mid - rw / 2, rh * sk, rw, true], [X.C - rh / 2 * sk, mid - rw / 2, rh * sk, rw, true]];
+    for (const [rx, ry, w, h, vert] of rects) {                        // ceramic bodies lit from the upper left, their shadows on the bench
+      const c = p.drawingContext, rg = vert ? c.createLinearGradient(rx, 0, rx + w, 0) : c.createLinearGradient(0, ry, 0, ry + h);
+      rg.addColorStop(0, 'rgb(255,255,255)'); rg.addColorStop(0.45, 'rgb(246,243,236)'); rg.addColorStop(1, 'rgb(214,208,194)');
+      c.save(); c.fillStyle = 'rgba(31,41,51,0.13)'; c.fillRect(rx + 2.5 * sk, ry + 3 * sk, w, h); c.fillStyle = rg; c.fillRect(rx, ry, w, h); c.restore();
+      p.noFill(); p.stroke(...INKC); p.strokeWeight(3 * sk); p.rect(rx, ry, w, h);
+    }
     lab('$R_1$', X.R1, top + (narrow ? 12 * sk + 4 + 0.95 * fh : 26), 'c');
     lab('$R_2$', X.J + 16 * sk, mid + 0.36 * fh, 'l', INKC, true);
     lab('$R_3$', X.C + 16 * sk, mid + 0.36 * fh, 'l', INKC, true);
@@ -137,7 +156,7 @@ new p5((p) => {
     // points with their letters and potentials
     for (const k of POINTS) {
       const [x, y] = pos[k], up = y === top, on = k === S.probe;
-      p.fill(on ? [...HOTC] : 255); p.stroke(...INKC); p.strokeWeight(2 * sk); p.circle(x, y, (on ? 13 : 10) * sk);
+      disc(x, y, (on ? 6.5 : 5) * sk, on ? HOTC : [255, 255, 255]); p.noFill(); p.stroke(...INKC); p.strokeWeight(2 * sk); p.circle(x, y, (on ? 13 : 10) * sk);
       const lx = narrow ? x + 10 * sk : x, al = narrow ? 'l' : 'c';             // phone: beside the point, clear of the leads
       lab('$' + k + '$', lx, up ? G.letTop : G.letBot, al);
       lab('$' + tx(S.V[k], 1) + '\\,\\text{V}$', lx, up ? G.potTop : G.potBot, al, POTC);
@@ -146,7 +165,7 @@ new p5((p) => {
     const [gx, gy] = pos[S.ground];
     earth(gx, gy);
     // the voltmeter: black lead on the reference point, red lead on the probe
-    p.fill(255); p.stroke(...INKC); p.strokeWeight(2.5 * sk); p.circle(mx, my, 2 * r);
+    disc(mx, my, r, [250, 250, 249]); p.noFill(); p.stroke(...INKC); p.strokeWeight(2.5 * sk); p.circle(mx, my, 2 * r);
     lab('$\\text{V}$', mx, my + 0.36 * fh, 'c');
     lab('$V_' + S.probe + ' = ' + tx(S.Vp, 1) + '\\,\\text{V}$', mx, narrow ? my + r + 6 + 0.95 * fh : my - r - 12, 'c');
   }
@@ -157,8 +176,9 @@ new p5((p) => {
     for (let i = 0; i < 3; i++) { const w = (11 - 4 * i) * sk, yy = s0 + d * 4 * i * sk; p.line(ex - w, yy, ex + w, yy); }
   }
   function lead(x0, y0, [x1, y1], col) {
-    p.noFill(); p.stroke(...col, 150); p.strokeWeight(2.5 * sk);
-    p.bezier(x0, y0, x0 - 40 * sk, y0, x1 + 40 * sk, y1 + (y1 < y0 ? -30 : 30) * sk, x1, y1);
+    const bz = (d) => p.bezier(x0 + d, y0 + d, x0 - 40 * sk + d, y0 + d, x1 + 40 * sk + d, y1 + (y1 < y0 ? -30 : 30) * sk + d, x1 + d, y1 + d);
+    p.noFill(); p.stroke(31, 41, 51, 14); p.strokeWeight(5.5 * sk); bz(2.4 * sk);                                           // the lead's shadow on the bench
+    p.stroke(...col, 150); p.strokeWeight(2.5 * sk); bz(0);
   }
   // phone: a lead as a right-angled wire from the meter's side; a top point is reached round the right edge and from above
   function wireLead(mx, my, r, k, pos, red, outer) {
@@ -168,14 +188,16 @@ new p5((p) => {
     if (py === G.bot) pts = Math.abs(x - mx) < r ? [[x, my - Math.sqrt(r * r - (x - mx) ** 2)], [x, py]]
                                                  : [[side(Math.sign(x - mx)), y0], [x, y0], [x, py]];
     else { const xr = outer ? 590 : 574, yl = outer ? 16 : 30; pts = [[side(1), y0], [xr, y0], [xr, yl], [x, yl], [x, py]]; }
-    p.noFill(); p.stroke(...(red ? HOTC : INKC), red ? 190 : 170); p.strokeWeight(2.5 * sk); p.strokeJoin(p.ROUND);
+    p.noFill(); p.strokeJoin(p.ROUND);
+    p.stroke(31, 41, 51, 14); p.strokeWeight(5.5 * sk); p.beginShape(); for (const [a, b] of pts) p.vertex(a + 2.4 * sk, b + 2.4 * sk); p.endShape();   // the lead's shadow on the bench
+    p.stroke(...(red ? HOTC : INKC), red ? 190 : 170); p.strokeWeight(2.5 * sk);
     p.beginShape(); for (const [a, b] of pts) p.vertex(a, b); p.endShape();
     leads.push(pts);
   }
   function head(x, y, d) {
-    const s = 8 * sk; p.noStroke(); p.fill(...CURC);
-    if (d === 'r') p.triangle(x + s, y, x - s, y - 0.8 * s, x - s, y + 0.8 * s);
-    else p.triangle(x, y + s, x - 0.8 * s, y - s, x + 0.8 * s, y - s);
+    const s = 8 * sk; p.strokeJoin(p.ROUND); p.stroke(255, 255, 255, 240); p.strokeWeight(2.6 * sk); p.fill(...CURC);     // a sharp head on a white edge; tip and base as before
+    if (d === 'r') p.quad(x + s, y, x - s, y - 0.8 * s, x - 0.6 * s, y, x - s, y + 0.8 * s);
+    else p.quad(x, y + s, x - 0.8 * s, y - s, x, y - 0.6 * s, x + 0.8 * s, y - s);
   }
 
   // --- the potential graph of the loop F -> A -> R1 -> B -> R2 -> E -> F ------------------------------------------
@@ -199,8 +221,9 @@ new p5((p) => {
     lab('$V\\,(\\text{V})$', ox + 12 * sk, gy1 - 14 * sk, 'l');
     lab(__('kohta_akseli'), 598, oy - 10 * sk, 'r');
     const V = S.V, path = [[0, V.F], [1, V.F], [1, V.A], [3, V.A], [4, V.B], [6, V.B], [7, V.E], [9, V.F]];
-    p.noFill(); p.stroke(...POTC); p.strokeWeight(3 * sk); p.beginShape();
-    for (const [s, v] of path) p.vertex(GX(s), GY(v)); p.endShape();
+    const line = () => { p.beginShape(); for (const [s, v] of path) p.vertex(GX(s), GY(v)); p.endShape(); };
+    p.noFill(); p.strokeJoin(p.ROUND); p.stroke(...POTC, 34); p.strokeWeight(9 * sk); line();                               // a soft glow under the line
+    p.stroke(...POTC); p.strokeWeight(3 * sk); line();
     const at = { F: 0, A: 2, B: 5, C: 5, D: 8, E: 8 };
     for (const [s, k] of [[0, 'F'], [2, 'A'], [5, 'B'], [8, 'E'], [9, 'F']]) {
       p.fill(...POTC); p.stroke(255); p.strokeWeight(2 * sk); p.circle(GX(s), GY(V[k]), 10 * sk);
@@ -211,7 +234,9 @@ new p5((p) => {
     const y = GY(S.Vp), x = GX(at[S.probe]);
     p.stroke(...HOTC); p.strokeWeight(1.5 * sk); p.drawingContext.setLineDash([5 * sk, 5 * sk]);
     p.line(ox, y, gx1, y); p.drawingContext.setLineDash([]);
-    p.noFill(); p.stroke(...HOTC); p.strokeWeight(2.5 * sk); p.circle(x, y, 22 * sk);
+    p.noStroke(); p.fill(...HOTC, 30); p.circle(x, y, 30 * sk);                                                             // a halo round the probe's point
+    p.noFill(); p.stroke(255, 255, 255, 230); p.strokeWeight(5 * sk); p.circle(x, y, 22 * sk);
+    p.stroke(...HOTC); p.strokeWeight(2.5 * sk); p.circle(x, y, 22 * sk);
   }
 
   // every canvas text: its ink box pushed to simState.labels (canvas coordinates)
