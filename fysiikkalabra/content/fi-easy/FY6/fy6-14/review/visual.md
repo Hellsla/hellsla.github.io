@@ -1,16 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: b48295537ade458b
+CONTENT-HASH: e7bc91f0ac40b6d2
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] sim canvas, current arrows (360/390/1280) — the new white-edged arrowheads are clearly smaller and thinner than before, so the violet current direction is weaker, most at 360 px on the bottom and right wires — NEW. Restore the earlier arrowhead size, or keep the new style and make the head about 20 % larger.
+- [Minor] sim canvas at 1280 px, right edge of circuit canvas — the bench gradient ends in a grey vertical band/shadow strip against the graph panel — NEW (before: flat edge). Fade or clip the shadow so it does not read as a stray line.
+- [Minor] graph halo under the red curve (360) — the pink halo along the zero-current baseline (U_D < 0) makes the line look thicker than the axis; the plotted point is still distinct — NEW; acceptable, optionally weaken the halo.
+- [Minor] "Violetti nuoli: ..." caption / text at 390 — the 390 capture still shows older wording ("virran suunta", "kennon teho") than the 360/1280 captures: only a stale-capture difference, not a drawing change; no action.
 
 ## Checked
-- Delta (teacher-figure, wording): opened fy6-14-top-390, fy6-14-intro-1280 (new hero picture, beside the learning goals), fy6-14-fig-1-390 (hero), fy6-14-fig-2-390 and fy6-14-fig-row-1280 (new suunnat picture beside its paragraph), fy6-14-stage-tutki-390-3 (Koe 3 and Koe 4, "optional" removed).
-- Pictures are teacher-approved, legible at 390 px, not clipped; labels (U, R, I, anodi, katodi, I = 0) are readable; the current arrows are violet, which is consistent with the existing figure.
-- Layout survived: the figure sits beside its paragraph at 1280 px, no overflow or clipping, Koe 4 renders like the other experiments.
+- docs/audits/2026-12-19-sim-grafiikka-fy6/fy6-14-ennen-jalkeen.png (all states: red LED, blue LED over-current, reverse diode, solar cell, at 360/390/1280), fy6-14-koko-360.png, fy6-14-koko-1280.png.
+- review/shots/fy6-14-sim-390.png (the current page, as is).
+- Delta covers only the canvas drawing: labels, texts and positions are unchanged, with no new overlaps or clipping at 360/390/1280. Axis labels, ticks, the operating point (now with a halo) and the orange P rectangle stay legible. Contrast of dark wires and axes on the warm gradient is good. I did not open the other lesson captures.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

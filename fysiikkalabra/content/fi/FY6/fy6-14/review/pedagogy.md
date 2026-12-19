@@ -1,17 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 2ca799a6a83cadb6
+CONTENT-HASH: a152043ee29ee2a6
+
 ## Blocking
 (none)
 
 ## Polish
-1. koe-4 now core: the sequence has four required experiments plus one optional; if a class runs long, koe-3 and koe-4 could share a table. Optional.
-2. No prediction precedes koe-4 (piidiodi, punainen, sininen); a one-line "which needs the highest voltage?" in the intro would give the data something to refute. Optional.
+- simulation readout note ("Oranssi suorakulmio: aurinkokennon teho") is shown also in LED mode, where no rectangle exists; show it only in solar mode, or say "aurinkokennopiirissä".
+- sim, solar mode at 390 px: the faint grey reference curve (other irradiance) is lighter than before; confirm the legend or Selitys names it, so the student does not read it as a second operating curve.
 
 ## Checked
-- Diff is only `"optional": true` removed from koe-4; no wording or numbers changed.
-- koe-4 is the only experiment that varies the component with U, R and direction locked (vary = komponentti), so it is a controlled comparison.
-- It carries the slot goal that the threshold voltage depends on the component (about 0,6-0,7 V vs 1,8-3,3 V); making it core fits the goal, not just taste.
-- min 3 matches the three components, so the student must try each one before the result is revealed.
-- Workload stays within one lesson: four short sim runs of 3 readings each, with koe-5 still optional.
-- The conclusion (johtopaatos) and the Tarkista items rely on thresholds per component, so the experiment is needed on the core path.
-- Hash unchanged at start and end.
+- Round's change is graphics only: before/after composite shows same texts, positions and behaviour in LED, blue LED, reverse diode and solar views at 360, 390 and 1280 px.
+- New style is more legible: shaded background, thicker component symbols, glow on lit LED, current arrows in violet with meaning beyond colour (arrowheads, labels I, U_R, U_D).
+- Sim at 390 px: circuit, characteristic with moving operating point, controls and readout fit; readout gives I, U_D, U_R, P_D in model values.
+- Opening question (why LED lights one way and needs a series resistor) answered by Ydinajatus in order: semiconductor, diode direction, threshold, LED, series resistor, solar cell.
+- Slot goals met (diode, LED as circuit components, solar cell as DC source); semiconductor materials kept minimal as the täsmennys requires.
+- Worked example staged one step per stage (known, principle, formula, units, substitution, result, sanity check); no repeat in exercises.
+- Common misconceptions (R = U : I, diode as constant resistor) addressed; pysahdy checks test concepts.
+- Prerequisite fy6-3 referenced for the swapped axes of the characteristic.
+- Finnish reads correctly; glossary terms used.
+- Exercises not judged (reviewed apart).

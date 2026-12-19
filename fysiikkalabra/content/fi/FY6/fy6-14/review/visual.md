@@ -1,18 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 2ca799a6a83cadb6
+CONTENT-HASH: a152043ee29ee2a6
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] sim 360/390/1280, current arrows — new: the white-edged arrowheads are smaller and thinner than before, so the circuit arrow (the lower-left one and the one beside the LED) is a little less prominent; at 1280 px it is still readable. Fix: make arrowheads about 15 % larger if the teacher wants the old weight.
+- [Minor] sim 1280, canvas right edge — new: the bench gradient and soft shadow leave a faint grey vertical band at the circuit canvas edge beside the graph. Fix: fade the shadow or clip it inside the canvas.
+- [Minor] graph halos — new: the halo under the red LED curve and the point's glow lightly blur the steep curve; the data point stays distinct. No fix needed.
 
 ## Checked
-- Delta review (teacher-figure and wording: new hero and suunnat pictures, Koe 4 no longer optional). Opened fy6-14-intro-1280, fy6-14-top-390, fy6-14-fig-2-390 and fy6-14-exp-koe-4-390-1.
-- The hero picture shows the breadboard, red LED, resistor and solar panel, and is clean at both widths. It is a restrained phenomenon illustration with no needless labels.
-- Fig 2 (suunnat picture as the background of the circuit diagrams) has its LaTeX labels (U, R, I, anodi, katodi) and the direction arrows legible. Nothing is clipped, and the I = 0 and "päästösuunta/estosuunta" captions read well.
-- Koe 4 renders normally. The "optional" flag is gone and no label is left over. The intro, Alkutila block, circuit and graph show no clipping, and the units and decimal comma are LaTeX.
-- The layout and a11y checks in the packet are clean. The wording diff has no numbers or symbols.
+- docs/audits/2026-12-19-sim-grafiikka-fy6/fy6-14-ennen-jalkeen.png (before/after at 360, 390 and 1280, red LED, blue LED, reverse silicon diode, solar cell), review/shots/fy6-14-sim-390.png, fy6-14-koko-1280.png.
+- Delta covers only the sim drawing. Texts, labels, positions and the readout are unchanged and no clipping or overlap was seen. Labels (I, R, U_R, U_D, U, axes) keep their contrast on the warm background. Colours still separate: current violet, LED glow red and blue, power orange.
+- Not opened: the other figures and the rest of the page (unchanged in this delta).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4
