@@ -402,7 +402,7 @@
       if (missing.length) { say(msg('exp_unsupported', { params: missing.join(', ') })); return; }
       start.disabled = false;
       start.addEventListener('click', () => {
-        A.set(initial); if (P && P.at) A.set(P.at); locked.forEach((k) => A.lock(k, true)); A.lock(vary, false);
+        A.set(initial); if (P && P.at) A.set(P.at); Object.keys(A.params || {}).forEach((k) => A.lock(k, locked.includes(k))); A.lock(vary, false);   // a lock of an earlier koe (koe-2's A) is released: only this koe's own locked list stays locked
         armed = true; rec.disabled = !predicted();
         if (!predicted()) say(msg('predict_first'));
         else say(msg('exp_started', { locked: lockedNames.length ? msg('exp_started_locked', { names: lockedNames.join(', ') }) : '', vary: varyName }));

@@ -681,6 +681,23 @@ with sync_playwright() as pw:
     ex1.locator(".exp-reset").click(); pg.wait_for_timeout(120)
     st = pg.evaluate("window.simState"); locked = pg.evaluate("[...document.querySelectorAll('#sim-root input[type=range]')].map(r => r.disabled)")
     check("reset restores defaults, unlocks, clears the table", st["s"] == 10 and st["u"] == 0 and locked == [False, False, False] and ex1.locator(".exp-table tbody tr").count() == 0, f"{st} {locked}")
+    # two koes in a row (fy5-7 koe-2 -> koe-3, work queue 83.12): exp-1 locks F and t; a copy of the page whose exp-2 locks only F and varies s
+    # must leave t free: a lock of the earlier koe is released, only the koe's own locked list stays locked
+    two = ROOT / "preview/fy3-2-two-koes.html"
+    try:
+        src2 = (ROOT / "preview/fy3-2.html").read_text()
+        old2 = "data-locked='[&quot;F&quot;, &quot;s&quot;]' data-vary=\"t\""
+        check("two koes: the copy's exp-2 is rewritten", old2 in src2)
+        two.write_text(src2.replace(old2, "data-locked='[&quot;F&quot;]' data-vary=\"s\""))
+        pg2 = b.new_page(viewport={"width": 1280, "height": 900}); pg2.goto(two.as_uri()); pg2.evaluate("try { localStorage.clear() } catch (e) {}"); pg2.goto(two.as_uri())
+        pg2.wait_for_function("window.simState && window.simAdapter", timeout=3000)
+        pg2.locator("#exp-1 .exp-start").click(); pg2.wait_for_timeout(100)
+        pg2.locator("#exp-2 .exp-start").dispatch_event("click"); pg2.wait_for_timeout(150)
+        locked = pg2.evaluate("[...document.querySelectorAll('#sim-root input[type=range]')].map(r => r.disabled)")
+        check("a later koe releases the earlier koe's lock (only its own locked list stays locked)", locked == [True, False, False], str(locked))
+        pg2.close()
+    finally:
+        two.unlink(missing_ok=True)
 
     # reflection shows the stored prediction and its outcome
     refl = pg.locator("#reflect .my-predictions li")
