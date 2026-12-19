@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 3b15fbf4e9204ed0
+CONTENT-HASH: cb1fabf04cba5d81
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] Ennusta 1 option graphs (fig-2…5) — the I axis has no tick numbers, so the 1,4-fold ratio cannot be read off; fine for a qualitative prediction, but a note "kuvaajat ovat suuntaa antavia" in the aria-label would make it explicit.
-- [Minor] fy6-3-fig-7 (micro picture) — the labels "huoneenlämpöinen" and "kuuma lanka" are small at 390 px; acceptable.
+- [Minor] simulation, lamp and wire states — the delta restyles the lamp glow and the wire, but the packet's captures show only the resistor; I judged those two from the code, not from a capture. Check them once by eye.
 
 ## Checked
-- stage-ennusta-390-1 (option figures in each choice card), open-ennusta-1280-1 (two-column option grid, feedback area), fig-2 at full size, fig-1 (hero), intro-1280, fig-7 (new micro picture).
-- Option graphs: same axes and scale in all four; U(V) and I(A) LaTeX labels, dashed guides at 1,5 V and 3 V; the shapes match the option texts (concave curve for over-double, vertical line for the same, straight line for proportional, convex curve for under-double).
-- Layout survives: figure sits under each option text inside the clickable card; no clipping or overflow seen.
+- fy6-3-sim-390 (restyled simulation at 390 px: warm bench, white graph card, dial meters, lit charge balls, current arrow with white edge, graph marker with halo). Labels are still LaTeX and legible, and nothing is clipped.
+- fy6-3-lab-1280 (simulation beside experiment cards, two-column layout). Circuit and graph are clear, and the layout survived.
+- The delta is the simulation's backdrop and shading; figures.json and the approved opt-less/opt-more drawings were not reopened.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 5 · accessibility 4

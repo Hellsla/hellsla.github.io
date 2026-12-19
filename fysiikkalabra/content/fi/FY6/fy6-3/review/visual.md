@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 78ba87730377cd93
+CONTENT-HASH: 1f57fd80772eabf8
 
 ## Blocking
 (ei mitään)
 
 ## Polish
-- [Minor] fy6-3-fig-2…5 (valintojen kuvaajat) — I-akselilla ei ole lukuarvoja, vain U-akselilla 1,5 V ja 3 V; kuvat ovat muodoltaan vertailtavia, mutta kuvatekstissä/alt-tekstissä voisi sanoa "mittakaavassa, I-akselin asteikko sama kaikissa" (alt-teksti kertoo jo 0–0,30 A).
-
-## Vanhan sisällön löydökset
-(ei tutkittu; rajattu laajuus)
+- [Minor] fy6-3-sim-390 — piirin ja kuvaajakortin välissä on melko suuri tyhjä alue (piirin alla); kortin voisi nostaa lähemmäs piirin nimikettä "vastus".
+- [Minor] fy6-3-lab-1280 — kuvaajakortin oikea reuna on lähes kankaan reunassa ja varjo leikkautuu hieman; 8 px:n marginaali riittäisi.
 
 ## Checked
-Delta: neljä uutta vaihtoehtokuvaa (opt-double, opt-less, opt-more, opt-same) kuvina fig-2…5-390 ja Ennusta-vaiheen sivu stage-ennusta-390-1 (kuvat vaihtoehtojen alla, 390 px: ei leikkautumista, ei vaakavieritystä, tyyli ja akselit yhteneviä, U ja I LaTeX-merkittyinä, pisteet ja katkoviivat luettavia). Kuvaajien muodot vastaavat vaihtoehtojen väitteitä (suora, ylöspäin taipuva, alaspäin taipuva, pystysuora). Hero (top-390) ja fig-1 (leivänpaahdin) avattu: uusi kuva selkeä, ei kuvatekstiä rikkovaa. Kielimuutoksia ei ollut.
+- Delta (sim.js: uusi tausta, langan varjo, kuulamaiset varaukset, kuvaajakortti). Avattu: fy6-3-sim-390, fy6-3-sim-1280, fy6-3-lab-1280.
+- Luettavuus, LaTeX-nimiöt (I, U, A, V, yksiköt), ominaiskäyrä, piste ja varausten suuntamerkintä säilyivät; ei leikkautumista eikä vaakavieritystä; kontrasti riittää taustan kanssa. Muu sivu ennallaan (tekstiä ei muutettu).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

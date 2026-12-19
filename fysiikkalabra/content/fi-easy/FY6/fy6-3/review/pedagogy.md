@@ -1,24 +1,24 @@
 VERDICT: PASS
-CONTENT-HASH: 3b15fbf4e9204ed0
+CONTENT-HASH: cb1fabf04cba5d81
 
 ## Blocking
 (none)
 
 ## Polish
-- lesson.md "Mistä resistanssi tulee" — one paragraph of about 130 words holds lattice, collisions, length, thickness and temperature — split after "Tämä on resistanssin syy." (CLAUDE.md: about 120 words at most).
-- lesson.md "Ominaiskäyrä" — "Vastuksen pitää noudattaa Ohmin lakia" is circular (a resistor is defined as one that does) — write "Ohmin lakia noudattavan komponentin ominaiskäyrä on suora, joka kulkee origon kautta."
-- inquiry.json `virhe` (optional) — "tangentti", "toimintapiste" and "kulmakerroin" are used without an explanation, which is hard for an S2 reader — add one short clause ("tangentti eli käyrää kyseisessä pisteessä sivuava suora").
-- sim at koe-1 and koe-2 — the length and cross-section sliders stay visible although they affect only the wire — grey them out for the resistor and the lamp, or say "vain langalle" at the sliders, so a student does not try them there.
-- Koe 4 (cross-section) is optional, so the 1/A dependence is only read from the theory and tested only in the exit ticket — acceptable for the hour's workload, but mention koe 4 in the Pohdi prompt.
+- inquiry.json simulaatio / koe-1, koe-2 — langan pituus- ja poikkipinta-alasäätimet ovat näkyvissä ja liikuteltavissa, kun komponentti on vastus tai lamppu (captures #2, #43), vaikka ne eivät silloin vaikuta mihinkään; opiskelija voi etsiä vaikutusta turhaan — himmennä tai piilota säätimet muulla kuin langalla (howto kertoo asian, mutta vasta avattuna).
+- inquiry.json johtopäätös, kriteeri 4 ("Sanoin, että luvut ovat mallin arvoja") — ei vastaa kysymykseen, jonka prompt esittää; itsearvioinnissa se palkitsee sivuseikkaa — siirrä promptiin ("Mainitse myös, ovatko luvut mittauksia vai mallin arvoja") tai poista.
+- lesson.md:233 (Järkevyys) — näyttökaava `$$…$$` kesken virkkeen ja perässä piste ("$$. Siksi…") katkoo lukemista, vaikka capture #14 näyttää sen kelvollisena — jaa kaava omaksi lauseekseen tai kirjoita yksi rivi.
+- inquiry.json koe-1 vihje 3 — antaa laskun valmiiksi sijoitettuna ($1{,}50\,\text{V} : 0{,}150\,\text{A}$); kolmas vihje saa paljastaa, mutta lukemat tulevat opiskelijan omasta taulukosta, joten vihjeen voisi lyhentää muotoon "Sijoita taulukkosi rivi kaavaan".
+- inquiry.json siirto — 36 m:n johdinmatkan idea (meno ja paluu) on hyvä, mutta tehtävä on `optional`; ydinpolulla ei ole yhtään arkielämän $R=\rho l:A$ -siirtoa ennen harjoituksia — harkitse sen jättämistä pakolliseksi.
 
 ## Checked
-- Path: hook, optional retrieval (Q = It), two predictions, sim, three core experiments, theory, example, tasks, checks; slot goals met (R = U : I, Ohm's law, characteristic curve, resistivity); no extra topics.
-- Predictions have four argued options. Each wrong one's feedback repairs the misconception (ratio treated as a law, current "consumed", more electrons means less resistance). Feedback quotes model values only after reveal (after the experiments, min 2).
-- Prediction option figures (ennusta capture) show the shape of each option's U–I curve without giving the answer away. The correct curve is distinguished only by its shape.
-- Experiments can refute their predictions: the lamp's U : I rises from 8,3 to 12,0 Ω, and wire length doubles R. Controls are locked correctly, one variable at a time.
-- The conclusion explain has observable criteria that match the question, and it names model values versus measurements.
-- The example has seven stages, one step each; the symbolic form comes before substitution; there is a reasonableness check.
-- `siirto` task (36 m of conductor) has progressive hints and real mistake feedback (18 m only, mm² conversion). The exit ticket tests the core idea (R = U : I; l halved and A doubled gives R/4).
-- Checks: the concept item has misconception distractors; the graph-fit item reads the slope through the origin; the explain item's criteria are observable.
-- Phone captures: the figures and option graphs are legible at 390 px; the 1280 px lab has the sim beside the experiments, with its text behind Käyttöohje, Mallin oletukset and Laskennan selitys.
-- Finnish: glossary terms and number+unit cases ($1{,}5\,\text{V}$:sta) correct. key_concepts has five entries. Exercises were not judged (they are reviewed apart).
+- Polku: Pohdinta → Ennusta → Tutki → Teoria → Sovella → Tarkista; kertaus fy6-2:sta ja virrasta, avauskysymys (paksu kupari vs. ohut kromnikkeli) palaa pohdinnassa eikä vastausta kerrota ennen sitoutumista.
+- Tavoitteet: resistanssi, Ohmin laki, ominaiskäyrä ja resistiivisyys katettu; ei ylimääräistä sisältöä.
+- Ennusteet 1 ja 2 ovat kiistettävissä ennen todistetta; koe-2 ja koe-3 voivat kumota väärät vaihtoehdot (virta 0,182 → 0,250 A; 2,50 → 5,00 Ω); väärien vaihtoehtojen palautteet korjaavat virhekäsityksen ("virta kuluu", "kuuma johtaa paremmin").
+- Muuttujien hallinta: koe-1/2 lukitsevat komponentin, koe-3 U:n ja A:n, koe-4 U:n ja L:n; yksi muuttuja kerrallaan.
+- Etsi virhe (tangentti vs. U : I) on aito virhekäsitys, ja jokaisella vaihtoehdolla on oma palaute.
+- Tarkista: käsitetesti, mittapisteisiin sovitettu suora (kuva tarpeellinen) ja selitys, jonka kriteerit ovat havaittavia.
+- Esimerkki: 7 vaihetta, yksi askel per vaihe, yksikkömuunnos ja järkevyys erillään.
+- Puhelin (390 px): sim, kuvaaja ja mittarit mahtuvat, mitään ei leikkaudu; 1280 px: koe ja sim rinnakkain, leveä asettelu toimii.
+- Suomi: termit vastaavat sanastoa; ei havaittu kielioppivirheitä.
+- Lähtölippu testaa ydinideaa (U : I) ja mittasuhteita (l puolitettu, A kaksinkertaistettu).

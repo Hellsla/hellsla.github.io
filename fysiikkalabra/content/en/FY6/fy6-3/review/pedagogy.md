@@ -1,23 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 37d3d7f74b229757
+CONTENT-HASH: 89cef1ea23e7b8ad
 
 ## Blocking
-(none)
 
 ## Polish
-- inquiry.json simulaatio `calc`/`model` — the filament-lamp curve is a fitted formula (exponent 0.6), so experiment 2 shows the model's arithmetic more than emergent physics. It is honestly labelled "model values", and prediction 1 can still be refuted by it; keep the label, and consider one line saying that a real lamp is measured the same way.
-- sim at 390 px (capture #2) — two closed boxes read "Assumptions of the model and explanation" and "Assumptions of the model", which looks duplicated. Fix in the shared component, not in this lesson.
-- sim at 390 px — the wire length and area sliders stay visible when the component is the resistor or the lamp, where they do nothing; the howto says so, but greying them out would help a phone user.
-- inquiry.json ennuste-1 — the options' figures are U–I sketches that give a shape, not the answer, but they use the characteristic-curve idea before the theory section. Fine as a hint; the wording of the prompt could say "the lamp warms up as the voltage rises" only after the experiment (it does not now, which is right).
-- tarkistus-1 — the last distractor (the resistance stays the same, the current stays the same) is easy to rule out; a distractor with "the current rises more than the voltage" would test proportionality more.
+- inquiry.json "simulaatio" — the sim shows two near-identical folds ("Assumptions of the model and explanation" and "Assumptions of the model") plus "How the calculation works" (390 px capture #2); the student has three collapsibles to open for what is one idea — merge or hide the duplicate.
+- sim (390/1280 px captures) — "Wire length" and "Wire area" sliders stay active when the resistor or lamp is chosen, though they do nothing there; grey them out or hide them so a student does not hunt for an effect.
+- inquiry.json "pohdi" and "virhe" are optional, so the opening question (toaster wire vs extension cord) is answered only in the lesson text and in the optional reflection; consider keeping "pohdi" on the core path, since it is the only place the student has to say "resistivity + thin" back.
+- inquiry.json "ennuste-1" — the option figures differ in shape (the correct option is the only curve bending toward the I axis with a plausible look), so a student can pick by graph shape without reasoning; acceptable as a representation, but the "justify" text is optional — consider making the justification part of the commit.
+- lesson.md "Where resistance comes from" is a single dense paragraph (7 sentences) beside the micro figure; split in two (length/thickness; temperature) for phone reading.
 
 ## Checked
-- Path: hook, optional retrieval, two predictions with justification, simulation, experiments 1–3 (4 optional), explain conclusion with an observable model answer; the opening question is answered in the reflection and the Teoria text.
-- Predictions: each wrong option names a real misconception (R depends on U, current is used up, hot metal conducts better, 4x) and its feedback repairs it with model values; the lamp and wire experiments can refute them.
-- Variable control: locked and varied parameters are correct in koe-1 to koe-4 (one variable each, other values fixed).
-- Slot goals: resistance, Ohm's law, characteristic curve, resistivity, measurement; nothing beyond them. Workload about one lesson.
-- Worked example: seven stages, symbolic first, units converted, reasonableness; no repeat of the transfer task.
-- Find-the-error (tangent vs U : I) and the transfer task (two conductors, mm² conversion) have mistakes that are real.
-- Checks: concept, graph-fit calculation with a figure and a description, and an explain with 4 observable criteria. The exit ticket tests the core idea.
-- Captures: the sim at 390 px, the prediction stage with option figures; nothing clipped. Wide-layout captures not opened beyond that.
-- Hash unchanged at start and end.
+- Learning path: fy6-3 follows from fy6-2 (series ammeter, parallel voltmeter); R = U : I, Ohm's law, characteristic curve, resistivity all in slot; nothing extra.
+- Predictions (lamp current, wire length) are arguable beforehand and refutable by koe-2 and koe-3 (model values 0.182 to 0.250 A; 2.50 to 5.00 ohm); each wrong option's feedback repairs its misconception (current used up, hot metal conducts better, two factors).
+- Experiments lock the right parameters, vary one, and the lamp experiment shows a curve that emerges from the model, not a restated formula; model-vs-measurement wording is stated at the point of use.
+- Workload fits one lesson: core path is 2 predictions, 3 experiments, one conclusion; koe-4, virhe, siirto, tarkistus-3 optional.
+- Worked example is staged one step per stage with unit conversion, rounding and a reasonableness check.
+- "Find the error" (tangent vs U : I) targets the real misconception for the characteristic curve and its distractors have specific feedback.
+- tarkistus-1 distractors are misconception-based; tarkistus-2 has the figure needed (fitted line, slope), numeric, hints progressive; tarkistus-3 criteria are observable.
+- Exit ticket tests the core ideas (R = U : I, R = rho l : A scaling).
+- Phone captures: figures and the sim (390 px) unclipped and legible; 1280 px lab places the sim beside experiments in a wide layout.
+- Exercises and Finnish text not judged (exercise set reviewed apart; English lesson).
