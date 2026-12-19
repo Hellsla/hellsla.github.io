@@ -467,6 +467,19 @@
     },
     {
       "type": "lista",
+      "id": "shared",
+      "title": "Optional: run the same test as a team in another place",
+      "lead": "This is the one test that two groups can run in the same way and then compare in Lesson 8. It adds nothing to the work you do today. If your teacher names a partner team or another group in your class, agree these points before you start. Then your two tables can be compared.",
+      "items": [
+        "Use the same four set-ups: bare cup, felt, bubble wrap and foil.",
+        "Use the same amount of water ($200\\,\\text{mL}$), a lid on every cup and readings every $2\\,\\text{min}$ for $20\\,\\text{min}$.",
+        "Write down what you could not keep the same: the real starting temperature, the room temperature at the start and the end, the thickness of each layer in $\\text{mm}$, the kind of cup and where the probe sat.",
+        "Label your table with the team code that your teacher gives, for example T3. Do not write names on a table that leaves your notebook. Your teacher collects the tables; this page does not send or save anything."
+      ],
+      "open": false
+    },
+    {
+      "type": "lista",
       "id": "equipment",
       "title": "What you need",
       "items": [
@@ -1106,6 +1119,7 @@
         "work-activities",
         "predict",
         "fair",
+        "shared",
         [
           "equipment",
           "safety"
