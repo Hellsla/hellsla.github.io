@@ -1,21 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 8002279b2f8d7cc7
+CONTENT-HASH: 6a18abcd9e48b83e
 
 ## Blocking
+(none)
 
 ## Polish
-- lesson.md (kertaus-kentta, inquiry.json) — feedback ends "$$…$$. Tänään tällä kentällä selitetään…": a stray full stop after the display maths and "Tänään" is not the lesson's voice — "Tällä tiedolla selitetään tässä luvussa, miksi kaksi virtajohdinta vetää tai hylkii toisiaan."
-- lesson.md "Kaiutin" paragraph is about 125 words and holds three ideas (radial field, drive, energy loss) — split off "Suurin osa … sisäenergiaksi" and the radial-field reason into their own paragraphs.
-- lesson.md "Sähkömoottori" — "kun silmukka on kääntynyt kohtisuoraan kenttää vastaan" is ambiguous (loop plane or sides?) — "kun silmukan taso on kohtisuorassa kenttää vastaan"; same in the check-1 feedback.
-- The closing `scene` figure (headphones) comes after the Tiivistelmä and explains nothing there — move it beside the speaker paragraph as a second example or drop it.
-- The 30° sine calculation appears four times (pysähdy, Etsi virhe, Laske: vino johdin, exercises): keep one, vary angle or data in the check so it tests transfer rather than recall.
+- lesson.md (figcaption of electric-motor-cutaway) — "kuin tunnin tasavirtamoottori" is unclear (reads as "the hour's") — "tämän luvun tasavirtamoottori".
+- inquiry.json kertaus-kentta feedback — "Tänään tällä kentällä selitetään, miksi…" is clumsy — "Tämän kentän avulla selitetään tässä luvussa, miksi kaksi virtajohdinta vetää tai hylkii toisiaan."
+- sim.js top view at α = 0° — the wire hides the arrowhead of the field line it lies on (extra-…-jalkeen-a0-1280.png) — optional: draw that line's arrow beside the wire.
 
 ## Checked
-- Path: the retrieval (field of a straight wire) feeds the two-wire section; the goals (F = IlB sin α, the force between two wires, motor, speaker) are all covered and nothing beyond them. Direction checks of all figure descriptions (swing, speaker, wires) agree with the right-hand rule.
-- Opening question: answered in the Voiman suunta/Kaiutin sections and revisited in the reflect task; the hook does not reveal the answer.
-- Predictions: ennuste 1 (no touch means no change) and 2 (1/3 or 1/2 or same) are arguable; each can be refuted by koe-1 and koe-2. The varied quantity is the only one changed (locked parameters). The zero reading and at least one positive and one negative current are required.
-- Simulation (sivukuva + yläkuva at 390 and 1280 px): readable, big controls, usage, assumptions and calculation in closed boxes. The current balance makes the Newton's third law idea concrete; model values are named as such. The model answer (0,080 T, 1,22 g, 2,45 g) matches the numbers.
-- The worked example has seven stages with one step each, symbols first, and a reasonableness check. It is not repeated in the exercises or checks, and I recomputed its numbers.
-- The starting cable task: hints are progressive and the mistakes are real (cm, missing 2π, 1 m). The check's choice distractors rest on real misconceptions. The exit ticket tests F = IlB and the direction rule.
-- Workload fits one lesson, with the optional items marked.
-- Finnish and the glossary terms are correct apart from the polish items.
+- Path: prior chapters (charge in B-field, field of a wire) lead to F = IlB sin(alpha), wires, motor, speaker; hook answered in reflect/model answer.
+- Predictions 1 and 2 are refutable in the current balance; experiments lock the other variables, min 4 / min 2 before reveal; feedback cites model values only after commitment.
+- Simulation, all extra after captures (alku, a0, I4 a90, I-neg a45 at 390 and 1280): force arrow, current symbol and F dot/cross match the right-hand rule (B left, I into page, F up, scale up); text only labels and values.
+- Redraw (gradients, shadows, white edges) adds no clutter, colours keep meaning (red F, violet I, green B) and every arrow is labelled; no physics, controls or positions changed.
+- Worked example has 7 stages; solutions in LaTeX symbolic first; exit ticket tests the core formula and the direction rule.
+- Math tokens identical across fi, en and fi-easy.
+- Finnish: glossary terms (sähkömoottori, kaiutin, virtasilmukka, kommutaattori) used correctly; units in LaTeX.
