@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 4de4c7ddcd601053
+CONTENT-HASH: 7ea0ab4d82ba1569
 
 ## Blocking
 
 ## Polish
-- [Minor] theory-1280-4 (Particle accelerator photo) — the photo with its longer caption is taller than the paragraph beside it, so there is an empty area of about 150 px under the paragraph, in the left column — shorten the credit line or move the photo after the following LHC paragraph if it bothers the teacher.
+- [Minor] simulation canvas at 390 px — the $\overline{v}$ and $\overline{F}_\text{m}$ labels sit on the dense mark grid, partly over marks (unchanged by this diff) — optional: shrink or offset the label further from the marks.
 
 ## Checked
-- Delta: only the Berkeley cyclotron caption changed. Opened fy7-2-theory-1280-4 (photo, new caption, credit line, surrounding paragraphs).
-- The caption reads fluently, the photo and credit are intact, and nothing is clipped or overflowing. The layout survived.
+- Delta (only sim.js drawing code changed): extra-fy7-2-jalkeen-osuma-1280, -matkalla-390, -nopeusvalitsin-1280, -vetyioni-E-390, -sisaan-alfa-1280, -alku-390; this language's own fy7-2-sim-390 and fy7-2-sim-1280 (page layout, controls, readouts intact).
+- Not re-judged: text, formulas and exercises (unchanged; only the canvas drawing changed).
+- Colours kept: force red, velocity blue, field marks green, electric field lines brown; arrows gain a white edge and stay legible over the grid and marks. Wake, particle glow, detector hit glow, plates and glass shading are subtle and hide no information; the particle sign, path, ticks and axis numbers stay readable.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish n/a (en) · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

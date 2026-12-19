@@ -1,24 +1,16 @@
-VERDICT: PASS
-CONTENT-HASH: 3c64f8e7836feef7
+VERDICT: FAIL
+CONTENT-HASH: 7ea0ab4d82ba1569
 
 ## Blocking
-(none)
+- content/en/FY7/fy7-2/inquiry.json (koe-1 title) — "Experiment 1: only the direction changes" is wrong: the student varies only the speed (the intro says so, the Finnish is "vain vauhti muuttuu"), and the title contradicts Prediction 1 (direction does change, speed does not) — change to "Experiment 1: only the speed changes".
 
 ## Polish
-- inquiry.json (simulaatio howto; sim 390/1280 captures) — the unlabelled "normal" pace dropdown sits beside the "Speed v" slider, and the howto calls the pace control "Speed", so a student may confuse it with the particle speed v — name it "Animation pace" or "Slow motion" in the howto and label.
-- lesson.md "Particle accelerator" — the text says the radius is kept constant by raising B (synchrotron), but the photo is a cyclotron, where the radius grows each turn; one sentence in the caption saying so avoids a muddle.
-- inquiry.json virhe, second option feedback — display math ($$...$$) in the middle of a sentence; put the conversion after the sentence or inline.
-- inquiry.json tarkistus-3 hint 3 — substitutes every number, so the last hint is almost the solution; stop at "remember q = 2e".
-- Worked example has no figure of the semicircle with selector and slit; the stages would be easier to follow with the spectrometer figure beside stage 2.
+- assets/sims/fy7/fy7-2/sim.js (velocity-selector picture, 390 px) — the F_m label sits over a field-line arrowhead with its white edge; slightly cluttered but readable — nudge the label sideways.
 
 ## Checked
-- Path: prior (FY6 field, W = qU; fy7-1 B; circular motion) is enough; the slot's goals covered (F = qvB, circle, selector, spectrometer, accelerator), nothing extra; the hook question is answered in the mass spectrometer text and the reflect item.
-- Predictions 1-3 are arguable before evidence; each wrong option's feedback repairs its misconception; experiments 1 and 2 lock the right parameters and can refute every option (values 10.4 and 20.9 cm, deflection 0, F_m 24 and 48 fN recomputed and correct).
-- Experiment 2 lets the student see charge and mass cancel (alpha, proton, H-minus) before the selector theory.
-- Right-hand rule, field direction and sign of charge are consistent across figure, sim and the tarkistus-2 figure; that figure is needed to answer and legible at 332 px.
-- Worked example: seven stages, symbolic before numeric, numbers recomputed (24.9 cm, 3.32e-26 kg, 20.0 u, neon-22 at 27.4 cm).
-- Transfer task (0.225 T), Find the error and the mistake values (0.159, 0.00712) recomputed and real.
-- Checks test concepts with misconception distractors; explain criteria are observable and match the prompt; exit ticket tests selector and sign/mass of the radius.
-- Sim at 390 px: controls and readout clear, text behind the three boxes; 1280 px lab layout good.
-- Workload fits one lesson (core path 3 predictions, 2 experiments; extras optional).
-- The exercise set is out of scope for this packet.
+- Learning path: prerequisites (fy7-1, FY6 field and W = qU), hook answered by the spectrometer, slot goals only.
+- Predictions 1-3 are refutable by the sim (v end, d doubling, deflection 0); experiments lock the other parameters.
+- Sim after the drawing change at 390 and 1280 px: ennen/jalkeen captures (start, en route, hit, velocity selector, field into the page, H- ion with E); arrows, marks and labels legible, colour never alone (signs in the particle, arrows labelled).
+- Detector glow, wake and plate shading add no clutter and hide no reading; readout and controls unchanged.
+- Worked example staged one step per stage; exit ticket tests the core idea.
+- Phone captures: nothing clipped; 1280 px lab layout reads well.
