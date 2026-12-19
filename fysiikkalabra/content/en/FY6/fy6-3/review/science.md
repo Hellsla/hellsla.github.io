@@ -1,18 +1,20 @@
-VERDICT: FAIL
-CONTENT-HASH: 89cef1ea23e7b8ad
+VERDICT: PASS
+CONTENT-HASH: d29b62a71b4cdbe7
 
 ## Blocking
-- inquiry.json:471–482 (tarkistus-3, criterion 3 and model answer) — A (causality). The task asks why a *long* cord needs thicker conductors than a short one carrying the same appliance current. The model answer and criterion 3 give "so the conductor does not heat up dangerously" as a reason, and the criterion's "or" lets heating alone earn the point. Heating does not depend on length here: the power released per metre of conductor is $I^2\rho : A$, the same in a long cord and a short one, so the conductor's temperature is the same. What grows with length is the total resistance, and with it the voltage drop $IR$ in the cord, which takes voltage away from the appliance. — Fix: make the voltage drop (the voltage left for the appliance) the reason the long cord is thicker, and require it in criterion 3. If heating stays, say it only as a general reason why every conductor's resistance must be small, not as the effect of length. Make the same change in fi and fi-easy.
 
 ## Polish
-- inquiry.json:63/69/323 — the meter shows $I = 0.182\,\text{A}$, so a student gets $1.50\,\text{V} : 0.182\,\text{A} = 8.2\,\Omega$, but the feedback and the model answer say $8.3\,\Omega$ (the unrounded model value is 8.26). Write "about $8.2\,\Omega$", or note that it comes from the unrounded current.
-- inquiry.json:120 (sim howto) — "the wire is drawn to scale" is true of the length only. The drawn thickness is $3 + 12A$, linear in the area, not in $\sqrt{A}$. Say "its length is drawn to scale".
+- lesson.md:291 — "Heating wires are made of nichrome because of its high resistivity": the reason is also that nichrome withstands a glowing temperature without oxidising (a high resistivity alone would not do). Polish only (C): if you want, add "and it does not oxidise when hot".
+- assets/sims/fy6/fy6-3/sim.js:1006,1123 — the dots move at a speed set by I, also inside the wire. In koe-4 the thicker wire therefore shows faster dots, while the real drift speed I : (nqA) stays the same when l and U are fixed. The howto says the dots show the current and that their speed follows I, so this is acceptable (C). If you want, add "(not the speed of the electrons)" to the howto.
 
 ## Checked
-- Recomputed every number in one script and compared them side by side: koe-1 10 Ω (0.1 mistake); lamp 8.26 Ω / 0.1817 A at 1.5 V and 12.0 Ω / 0.250 A at 3.0 V, current ratio 1.38; tangent 26.7 Ω and U : I 12 Ω for virhe; koe-3 and koe-4 values; worked example 4.8 m (2.5 Ω per m); siirto 0.408 Ω, its mistakes 0.204 and 4.08·10⁻⁴, and the 4.1 V drop; tarkistus-2 least-squares slope through the origin 22.0 Ω (single-point ratios 21.5–23.5); kertaus 40 C; exit ticket 150 Ω and a quarter; nichrome : copper = 65 (the text says "more than 60").
-- The curves figure's pixels match the model: the resistor passes (0.30 A; 3.0 V), the lamp curve passes (0.150 A; 1.0 V) and (0.25 A; 3.0 V).
-- Option figures in Prediction 1: double 0.10→0.20 A, less 0.11→0.17 A (steepening), more 0.06→0.17 A (flattening), same at 0.12 A. Exactly one is consistent with the correct option.
-- sim.js implements the stated models. simState carries comp, U, I, L and A. The slider steps reach every value the experiments ask for, and each experiment locks every parameter except the one it varies. The graph range covers the largest current (4.8 A in wire mode).
-- Ohm's law is stated with its constant-temperature condition. The filament lamp and the diode are named as exceptions. Resistance is U : I at the operating point, not the slope of the tangent, and theory, virhe and the summary agree on this.
-- The resistivity table matches standard values. The microscopic mechanism, the direction of electron drift against the current, and "current is not used up" are correct.
-- The exit ticket and the tarkistus-1 and tarkistus-2 feedback agree with the theory.
+- Recomputed every number in one script with my own formulas, and all of them match. Lamp at 0.5/1.5/3.0 V: 4.75/8.26/12.0 Ω and 0.105/0.182/0.250 A, ratio 1.38. Tangent at 3.0 V: 26.7 Ω (the wrong 27 Ω in the find-the-error item). Wire: 2.50/5.00 Ω and 0.600/0.300 A (koe-3), 5.00/2.50/1.25 Ω (koe-4). Worked example: 4.8 m (1 m = 2.5 Ω). Transfer task: 0.408 Ω, with the 0.204 and 4.08·10⁻⁴ mistakes. Exit ticket: 150 Ω. Review item: 40 C. Nichrome/copper ≈ 65.
+- tarkistus-2: a least-squares line through the origin over the five points in figures.py has slope 22.0 Ω. The single points give 21.5–23.5 Ω. The solution gives a physical reason for the line through the origin and reads the slope off the line, not off the raw points.
+- The curves figure is to scale: the lamp point sits at (0.250 A; 3.00 V), the resistor line follows 10 Ω, and a sample point on the lamp curve matches the model (0.105 A at 0.50 V). The wire figure is to scale: the 2l length is right, and doubling A makes the drawn thickness √2 times larger.
+- The current direction (+ to −) in the measuring-circuit figure and in the sim (dots, arrow, dots inside the wire) is the same everywhere. The ammeter is in series and the voltmeter in parallel.
+- sim.js uses the same models as lesson-answers.py, the `calc` box and the `model` box. Its limits are stated: ideal meters, constant temperature for the resistor and the wire, and the lamp formula marked as a model, not a law of physics. simState gives I.
+- Experiment setups: each one locks everything except the varied parameter. The slider steps reach the asked values (L 1.00/2.00 m, A 0.10/0.20/0.40 mm²), and the largest wire current, 4.8 A, stays on the graph.
+- Predictions: each has exactly one correct option. Every distractor's feedback uses the model's numbers and names the right mechanism (a hot wire has more collisions, current is not used up, collisions grow in proportion to length). The option figures match their wording (current ratios 2, 1.55, 2.83, constant).
+- Ohm's law is stated with its condition (metal, constant temperature) everywhere: theory, summary, glossary, tarkistus-1. Resistance is defined as U : I at every operating point, including for the lamp.
+- Resistivity values in the table are correct at 20 °C. The scope is inside FY6 (resistance, Ohm's law, characteristic curve, resistivity).
+- Significant figures and their reasons are correct in the worked example, the transfer task, koe-1 and tarkistus-2.
