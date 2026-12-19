@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 2280729114af4138
+CONTENT-HASH: bfd2b75276935490
 
 ## Blocking
 
 ## Polish
-- [Minor] sim picture, 390 px — the label of the force vector \overline{F} sits on the continents and is a little less contrasty than the velocity label; give the labels the same pale rim as the arrows.
-- [Minor] sim picture — the Earth's land and cloud shapes are decorative but not wrong; keep them restrained so they never compete with the vectors.
 
 ## Checked
-- delta (sim.js drawing only): opened sim-390, sim-1280, sim-t25-1280 and sim-t50-390.
-- Earth, clouds, atmosphere glow, satellite, graph panel shadow and the white-rimmed arrows all render; the force arrow is red, velocity blue; the vectors stay clear of the path and the Earth; the graph point and axes are legible; nothing clipped; layout of the controls and readout is unchanged.
+- Delta: only inquiry.json changed (the value of one wrong-answer feedback in the numeric question, 30.8 to 31.6). It changes no displayed text, figure or formula layout; the feedback text and its LaTeX are unchanged.
+- Opened fy5-6-stage-ennusta-390-2.png to confirm the inquiry stage layout, the maths rendering and the orbit figure survived at 390 px: no clipping, units upright, figure legible, velocity blue.
+- Source diff read: the new value is consistent with the feedback text (the altitude used in place of r), no presentation issue.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
