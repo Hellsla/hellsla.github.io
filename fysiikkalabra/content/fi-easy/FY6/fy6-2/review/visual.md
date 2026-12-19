@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 1d96309eca3bb35b
+CONTENT-HASH: 59cff686a71c9d34
 
 ## Blocking
 (none)
@@ -8,4 +8,10 @@ CONTENT-HASH: 1d96309eca3bb35b
 (none)
 
 ## Checked
-batch delta review (round 2, scope: Pysähdy ja mieti -laatikot): pakettikaappaukset eivät sisällä laatikoita, joten renderöin sivun (build.py → preview/fi-easy/fy6-2.html) Chromiumilla 360 px:llä, avasin kaikki aside.stop-think-vastaukset ja mittasin: 3 laatikkoa, ei leikkautumista, ei vaakavieritystä, ei KaTeX-virheitä; avasin kuvakaappaukset laatikoista (yksiköt, desimaalipilkku {,}, \cdot, kaksoispisteet kunnossa). Sisältö hash-vaihto vain fy6-10 ja fy6-13 (yksi vastauslause muutettu kesken, ulkoasuun vaikuttamaton).
+- Delta review. The diff is a visual-only change to the simulation canvas: a vignette, soft wire shadows and a polished multimeter.
+- Opened docs/audits/2026-12-19-sim-grafiikka-fy6/fy6-2-ennen-jalkeen.png (before and after at 360, 390 and 1280 px, four states). Labels, readouts, wires and arrows stay readable and unclipped; red and black leads distinct; sulake palo and OL messages unchanged.
+- Opened review/shots/fy6-2-sim-390.png and fy6-2-sim-1280.png (initial state). Controls and readout fine, nothing overflows or is clipped.
+- Did not open the four changed webp figures (teacher-approved pictures) or any lesson page captures; the diff shows no lesson.md text hunks.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

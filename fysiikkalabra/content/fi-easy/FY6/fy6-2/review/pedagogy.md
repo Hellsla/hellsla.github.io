@@ -1,19 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 1d96309eca3bb35b
+CONTENT-HASH: 59cff686a71c9d34
 
 ## Blocking
-- None. The three new "Pysähdy ja mieti" boxes (fi-easy) are scoped correctly and work as questions before the answer.
 
 ## Polish
-- Box 1 (voltmeter polarity) sits right after the connections figure; the rule is stated in the paragraph above, so it is a short retrieval and application check, not a trap. Good place.
-- Box 2 (ammeter across the lamp) follows the "wrong connections" paragraph and figure, which already state the outcome, so the box tests recall and the reason (short circuit) rather than discovery. Acceptable for a stop-and-think box; the answer names the cause, not just the effect.
-- Box 3 (error limit parts) comes after the formula and gives all data, so the student can act on it at once; the answer shows the symbolic parts with units and compares them. It prepares the "why the smallest range" section well.
-- Each box asks one thing, in the lesson's voice, with a model answer behind "Vastaus" that is short and observable; none repeats the worked example (different numbers, a single comparison).
-- OLD: the worked example rounds 0,0275 V to 0,03 V in the result while the substitution shows the unrounded value; the explanation is given, but a student may stumble. Not for this PR.
-- OLD: "Digitaalisen" polarity text says red lead near plus gives a positive reading; fine, but the simulation does not let the student swap leads, so the box is the only place this is practised.
+- lesson.md "Mittari vaikuttaa piiriin", toinen kappale — noin 12 lausetta yhdessä lohkossa (oikosulku, sulake, jännitemittari sarjassa) — jaa kahteen kappaleeseen tai alaotsikoihin ("Virtamittari rinnalle", "Jännitemittari sarjaan"); easy-version lukijalle raskas.
+- inquiry.json ennuste-2 prompt — kehote kertoo jo, että jännitemittarin resistanssi on suuri ja virtamittarin pieni; se ohjaa vastausta, mutta on tarpeen pohjatietona. Harkitse virtamittarin resistanssin poistoa kehotteesta (ei tarvita tässä kysymyksessä).
+- Tehtäväkuva fig-6 (Tehtävät) — lamppu hehkuu kuvassa, vaikka virtamittari on lampun rinnalla (lampun pitäisi sammua). Jos kuva on tarkoituksella neutraali, tehtävän on sanottava se; muuten kuva antaa väärän vihjeen.
+- lesson.md "Mittausalueen valinta" — "Liian suuri virta polttaa mittarin sulakkeen" mainitaan ennen kuin sulake on selitetty; lisää puolilause: "mittarin sisällä oleva sulake".
+- Esimerkin Tulos-vaiheessa kaksi pyöristyssääntöä (yksi merkitsevä, ykkösellä kaksi) samassa vaiheessa kuin tulos; harkitse omaa vaihetta tai viittausta virhearvion lukuun.
 
 ## Checked
-- Packet read in full for the lesson text and the start of inquiry.json (hook, retrieval, predictions, sim, experiment 1); boxes read in fi-easy against the Finnish original: same three questions, same answers, same numbers; decimal marks correct for the language.
-- Boxes' placement relative to the surrounding text and figures; no box discloses an answer before the student acts (answer is in a closed details block).
-- Deterministic checks in the packet are all ok (layout at 360/390/768/1280 px, inquiry 138 passed); I did not re-run them.
-- Hash taken at start: 1d96309eca3bb35b.
+- Oppimispolku: virtamittari sarjaan, jännitemittari rinnalle, yleismittarin liittimet, mittausalue, mittarin vaikutus ja virheraja kattavat slotin tavoitteet, eivät enempää; avauskysymykseen vastataan vasta kokeiden ja teorian jälkeen.
+- Ennusteet (virta ennen/jälkeen lampun, jännitemittari sarjassa) voidaan kumota mallin lukemilla (97,8 mA molemmissa; 4,50 V vs 1,50 V); väärien vaihtoehtojen palaute korjaa virhekäsityksen (varaus ei kulu, mittari ei ole lähde).
+- Luvut tarkistettu: 4,5/(15+30+1)=97,8 mA, lampun osuus 1,50 V; esimerkin virherajat 0,0275/0,0095 V ja tulokset; siirto 152 %; tarkistus-2 6,23 mV; lähtölippu 0,035 V.
+- Simulaatio 390 px: kytkentä, valitsin, paristot, lukema ja lamppu luettavissa; mallin oletukset ja laskennan selitys omissa laatikoissaan; punainen/musta johto ja violetit nuolet eivät nojaa pelkkään väriin.
+- Kuvat 390 px: kytkentäkuva, väärät kytkennät (teksti "suuri I", "I ≈ 0") luettavia; kuvaukset antavat saman tiedon ilman vastausta.
+- Esimerkki porrastettu (tunnetut, periaate, kaava, muunnos, sijoitus, tulos, järkevyys); ei toista harjoituksia.
+- Etsi virhe -vaihtoehdot perustuvat todellisiin virheisiin (2 V vs 0,02 V); siirtotehtävän vihjeet ja virhepalaute toimivat.
+- Tarkistus-3 (selitys) kriteerit havaittavissa ja vastaavat kysymystä; työmäärä noin yksi oppitunti (koe-3 ja kertaus valinnaisia).
+- Suomi: termit vastaavat sanastoa; ei oikeinkirjoitusvirheitä; lauseet lyhyitä. Harjoituksia ei arvioitu (arvioidaan erikseen).

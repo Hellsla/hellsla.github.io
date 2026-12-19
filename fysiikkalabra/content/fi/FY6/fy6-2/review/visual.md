@@ -1,11 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c0eadba9a6a5f557
+CONTENT-HASH: bdd5b71771634c6b
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] Opened "Vastaus" state of the Pysähdy ja mieti boxes is not in any capture and no browser was available to render it; the layout checks (360–1920 px, answers open) were clean in checks.txt, and the widest inline answer formula fits a 360 px box by estimate.
+- [Minor] lesson.md diff — the packet did not itemise the lesson.md diff (only the file name); I judged the page as captured and found no red KaTeX or layout damage.
 
 ## Checked
-batch delta review (round 2, scope: Pysähdy ja mieti boxes only): the new/changed boxes' wording, units, decimal comma and LaTeX read from the diff and source; box rendering confirmed in captures fy6-5-stage-selita-390-1, fy6-5-theory-1280-1, fy6-2-stage-selita-390-5, fy6-10-stage-selita-390-7 (label, question, closed Vastaus, no clipping at 390 px or 1280 px, no red KaTeX); the same shared component renders every lesson's boxes.
+- Delta (sim.js graphics, teacher-figure webp pictures): docs/audits/2026-12-19-sim-grafiikka-fy6/fy6-2-ennen-jalkeen.png (four states at 360, 390 and 1280 px, before and after), fy6-2-sim-390, fy6-2-sim-1280, fy6-2-top-390 (hero picture).
+- After the change the wires, lamp glass and glow, terminals and meter housing read clearly. The vignette and shadows do not hide the labels, readings or the current arrow. Red, black and violet keep their meanings. Nothing is clipped at 360, 390 or 1280 px.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4
