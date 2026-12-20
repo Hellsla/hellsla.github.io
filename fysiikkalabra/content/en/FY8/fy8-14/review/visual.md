@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 82c40953dd0e2435
+CONTENT-HASH: 868a48c752966a77
 
 ## Blocking
 (none)
@@ -8,10 +8,10 @@ CONTENT-HASH: 82c40953dd0e2435
 (none)
 
 ## Checked
-- Delta (inquiry.json: Think about it hook text and the shortened fourth Prior knowledge item). Opened stage-herata-390 and intro-1280.
-- Hook: the new sentence on positron annihilation and the two $511\,\text{keV}$ photons in "nearly opposite directions" is fluent, the quantity renders as one KaTeX formula, paragraph length fine, question stays last.
-- Prior knowledge at 1280 px: the shortened beta plus item and its chapter link render cleanly; three-column layout intact, nothing clipped.
-- Figures unchanged: not re-judged.
+- Delta (sim.js: gradient shading, shadows and halos on the PET canvas; no text, label or number changed).
+- Opened docs/audits/2026-12-20-sim-grafiikka-fy8/fy8-14-ennen-jalkeen.png (360, 390 and 1280 px, five states), fy8-14-koko-360.png, review/shots/fy8-14-sim-t25-1280.png and fy8-14-sim-t100-390.png.
+- The detector ring, bore, bed, body, lungs, bone, glowing fired detectors and photon trails read clearly. Colour meanings are unchanged (orange for photons and heat, grey for detectors). Axes, ticks, $N$ and $\gamma$ labels are unchanged and not covered.
+- The brightest-spot image and the "ei kuvaa" panel are unchanged and legible. Nothing is clipped at 360, 390 or 1280 px. Controls and readout layout survived.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

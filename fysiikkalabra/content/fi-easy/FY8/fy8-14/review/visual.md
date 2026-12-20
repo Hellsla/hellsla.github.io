@@ -1,17 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: e39a5e3782d36d0a
+CONTENT-HASH: 868a48c752966a77
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] inquiry.json Pohjatiedot — the new item says "antihiukkanen" while other chapters of the Selkeä suomi set also use "vastahiukkanen" (fy8-8); pick one term across the set (the lesson.md of this chapter uses "antihiukkanen", so this item is consistent locally).
+- [Minor] sim canvas, detector halo — at 390 px the glow of a fired detector is faint on the paper background; it still reads through the orange crystal colour, so no change is needed unless the teacher wants it stronger.
 
 ## Checked
-- Delta (inquiry.json: Pohdinta hook text and the shortened fourth Pohjatiedot item). Opened stage-herata-390 and intro-1280.
-- Pohdinta: the new short sentences ("Sokerin radioaktiivinen aine lähettää positroneja. Kun positroni kohtaa elektronin, ne tuhoutuvat ja syntyy kaksi fotonia, joiden energia on $511\,\text{keV}$ ja jotka lähtevät lähes vastakkaisiin suuntiin.") are clear for S2 readers, KaTeX quantity upright, paragraph length fine, questions stay last.
-- Pohjatiedot at 1280 px: the shortened beta plus item and its chapter link render cleanly; three-column layout intact, no clipping.
-- Figures unchanged: not re-judged.
+- Delta: only sim.js changed (gradients, shadows, halos, photon trails; no label, layout or text change).
+- Opened the before/after contact sheet fy8-14-ennen-jalkeen.png (360, 390 and 1280 px; all five states: start, running, N=200, N=2000, single photons).
+- Opened fy8-14-sim-t50-390 and fy8-14-sim-t50-1280 for the simulation with its controls and readout.
+- Places, sizes, outlines and colours of the gantry, bed, body, lungs, spine and detector ring are unchanged. The shading adds depth only.
+- The detector colour scale (iron to heat) still reads, and the hit detectors stay distinct from the rest.
+- The image panel, the axis labels in LaTeX, the $N$ readout and the $\gamma$: $511\,\text{keV}$ label are unchanged and legible. The new shadow under the screen does not clip. Controls and readout below are intact.
+- Colour conventions are kept: the photon orange stays the one meaning (energy), with no clash with the force, velocity or acceleration colours.
+- Figures 1–6 and the text are unchanged and were not re-judged.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
