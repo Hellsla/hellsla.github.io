@@ -209,7 +209,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 3: raon leveys",
-      "intro": "Testaa ennuste 3. Tilanne on aallot ja rako, ja aallonpituus pysyy arvossa $2{,}0\\,\\text{cm}$. Kavenna rakoa ja kirjaa leviämiskulma ainakin kahdella leveydellä, esimerkiksi $8{,}0\\,\\text{cm}$, $4{,}0\\,\\text{cm}$, $2{,}0\\,\\text{cm}$ ja $1{,}0\\,\\text{cm}$. Katkoviivat näyttävät kulman $\\theta$, jonka sisällä aalto on voimakas.",
+      "intro": "Testaa ennuste 3. Tilanne on aallot ja rako, ja aallonpituus pysyy arvossa $2{,}0\\,\\text{cm}$. Kavenna rakoa ja kirjaa leviämiskulma ainakin kahdella leveydellä, esimerkiksi $8{,}0\\,\\text{cm}$, $4{,}0\\,\\text{cm}$, $2{,}0\\,\\text{cm}$ ja $1{,}0\\,\\text{cm}$. Katkoviivat näyttävät kulman $\\theta$, jonka sisällä aalto on voimakas kaukana raosta.",
       "initial": {
         "tila": "rako",
         "lam": 2,

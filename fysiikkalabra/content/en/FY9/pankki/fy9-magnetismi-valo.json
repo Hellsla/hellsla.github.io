@@ -329,22 +329,22 @@
     },
     {
      "text": "$0.5$, because the angle is half of a right angle.",
-     "feedback": "The fraction $0.5$ is obtained when $\\cos^2\\theta = 0.5$, that is $\\theta = 45^\\circ$. At $90^\\circ$ the fraction is smaller."
+     "feedback": "According to the graph, the fraction $0.5$ is reached at about $\\theta = 45^\\circ$. At $90^\\circ$ the fraction is smaller."
     },
     {
      "text": "$0$, because the polarisation of the light is perpendicular to the axis.",
      "correct": true,
-     "feedback": "Correct. The curve in the graph drops to zero at $90^\\circ$, because $\\cos^2 90^\\circ = 0$."
+     "feedback": "Correct. The curve in the graph drops to zero at $90^\\circ$."
     },
     {
-     "text": "$0.25$, because $\\cos 90^\\circ = 0.25$.",
-     "feedback": "$\\cos 90^\\circ = 0$. Not even squaring changes this: $\\cos^2 90^\\circ = 0$."
+     "text": "$0.25$, because $90^\\circ$ is a quarter of a full turn.",
+     "feedback": "The fraction is not the share of a full turn. The value is read from the curve at $90^\\circ$, and it is $0$."
     }
    ],
    "ratkaisu": [
     "**From the figure:** The curve drops from $1$ to $0$ at the angle $90^\\circ$.",
-    "**Principle:** The fraction of polarised light that passes through is $\\dfrac{I}{I_0} = \\cos^2\\theta$ (Malus's law).",
-    "**Conclusion:** $\\cos^2 90^\\circ = 0$, so the polariser blocks light that is perpendicular to it completely."
+    "**Principle:** The fraction $\\dfrac{I}{I_0}$ is read from the curve at the angle $90^\\circ$.",
+    "**Conclusion:** The value of the curve at $90^\\circ$ is $0$, so the polariser blocks light that is perpendicular to it completely."
    ]
   },
   {
@@ -912,8 +912,8 @@
     "fy7-15"
    ],
    "figure": "fy7-15/fit",
-   "nimi": "Measuring Malus's law",
-   "kysymys": "The light from a phone screen passes through a polarising film. A light sensor measures the illuminance $E$ at different rotation angles $\\theta$ of the film. The figure shows $E$ as a function of $\\cos^2\\theta$, with a straight line fitted to the points. What can be concluded from the figure?",
+   "nimi": "Light sensor measurement through a polariser",
+   "kysymys": "The light from a phone screen passes through a polarising film. The intensity of the polarised light passing through the film follows the law $I = I_0\\cos^2\\theta$, where $\\theta$ is the angle between the direction of polarisation of the light and the transmission axis of the film. A light sensor measures the illuminance $E$ at different rotation angles $\\theta$ of the film. The figure shows $E$ as a function of $\\cos^2\\theta$, with a straight line fitted to the points. What can be concluded from the figure?",
    "choices": [
     {
      "text": "The points are almost on a straight line, so $E$ is roughly proportional to $\\cos^2\\theta$. The line does not pass exactly through the origin, because the sensor also sees background light from the room.",
@@ -921,8 +921,8 @@
      "feedback": "Correct. The line rises from about $15\\,\\text{lx}$ to about $375\\,\\text{lx}$. The small constant term is the background light, and the slope describes the part of the light that is polarised."
     },
     {
-     "text": "The points are not on a straight line, so Malus's law does not hold.",
-     "feedback": "The points are clearly on a straight line, and the deviations are small. The line describes the measurement well, and Malus's law $I = I_0\\cos^2\\theta$ holds."
+     "text": "The points are not on a straight line, so the given law does not hold.",
+     "feedback": "The points are clearly on a straight line, and the deviations are small. The line describes the measurement well, and the measurement supports the given law $I = I_0\\cos^2\\theta$."
     },
     {
      "text": "$E$ is directly proportional to the angle $\\theta$, because the points are on a straight line.",
@@ -935,7 +935,7 @@
    ],
    "ratkaisu": [
     "**From the figure:** The measured points are close to a rising straight line. The line starts at about $15\\,\\text{lx}$ when $\\cos^2\\theta = 0$ and ends at about $375\\,\\text{lx}$ when $\\cos^2\\theta = 1$.",
-    "**Principle:** By Malus's law the intensity of polarised light is $I = I_0\\cos^2\\theta$. If $E$ is proportional to the intensity, $E(\\cos^2\\theta)$ is a straight line.",
+    "**Principle:** By the law given in the task, the intensity of polarised light is $I = I_0\\cos^2\\theta$. If $E$ is proportional to the intensity, $E(\\cos^2\\theta)$ is a straight line.",
     "**Conclusion:** The points are on a line, so the proportionality holds. The small constant is due to background light, which the film does not attenuate according to the angle."
    ]
   },

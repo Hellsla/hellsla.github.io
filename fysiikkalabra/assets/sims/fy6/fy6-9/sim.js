@@ -69,17 +69,37 @@ new p5((p) => {
     labels = [];
     p.background(255);
     grect(0, 0, 600, G.picH, [[246, 241, 230], [255, 255, 255]]);
+    { const c = p.drawingContext; c.save(); c.beginPath(); c.rect(0, 0, 600, G.picH); c.clip();                         // the bench: darker towards the edges
+      const vg = c.createRadialGradient(300, G.picH * 0.42, 60, 300, G.picH * 0.5, Math.max(420, G.picH * 0.8));
+      vg.addColorStop(0, 'rgba(255,255,255,0)'); vg.addColorStop(1, 'rgba(126,104,66,0.13)'); c.fillStyle = vg; c.fillRect(0, 0, 600, G.picH); c.restore(); }
     circuit(S);
     gauge(S);
     p.stroke(220); p.strokeWeight(1); p.line(0, G.picH, 600, G.picH);
+    { const c = p.drawingContext; c.save(); const sg = c.createLinearGradient(0, G.picH, 0, G.picH + 7 * sk); sg.addColorStop(0, 'rgba(31,41,51,0.10)'); sg.addColorStop(1, 'rgba(31,41,51,0)');   // the bench's edge casts a soft shadow on the graph paper
+      c.fillStyle = sg; c.fillRect(0, G.picH, 600, 7 * sk); c.restore(); }
     graph(S);
     window.simState.labels = labels;
   };
 
   // --- the charging circuit ---------------------------------------------------------------------------------------
   function wire(pts, w) {
-    p.noFill(); p.stroke(...INKC); p.strokeWeight((w || 3) * sk); p.strokeJoin(p.ROUND);
-    p.beginShape(); for (const [x, y] of pts) p.vertex(x, y); p.endShape();
+    const run = (d) => { p.beginShape(); for (const [x, y] of pts) p.vertex(x + d * sk, y + d * sk); p.endShape(); };
+    p.noFill(); p.strokeJoin(p.ROUND);
+    p.stroke(31, 41, 51, 9); p.strokeWeight(((w || 3) + 5) * sk); run(3); p.stroke(31, 41, 51, 16); p.strokeWeight(((w || 3) + 2) * sk); run(2.2);   // a soft shadow on the bench
+    p.stroke(...INKC); p.strokeWeight((w || 3) * sk); run(0);
+  }
+  // a rounded body filled with a gradient (stops along x when across, else along y), with a soft shadow under it
+  function body(x, y, w, h, r, stops, across) {
+    const c = p.drawingContext, g = across ? c.createLinearGradient(x, 0, x + w, 0) : c.createLinearGradient(0, y, 0, y + h);
+    stops.forEach((q, i) => g.addColorStop(i / (stops.length - 1), `rgb(${q.join(',')})`));
+    c.save(); c.fillStyle = 'rgba(31,41,51,0.13)'; c.beginPath(); c.roundRect(x + 2.5 * sk, y + 3 * sk, w, h, r); c.fill();
+    c.fillStyle = g; c.beginPath(); c.roundRect(x, y, w, h, r); c.fill(); c.restore();
+  }
+  function disc(x, y, r) {             // a white disc lit from the upper left (a dial, a terminal), a soft shadow under it
+    const c = p.drawingContext, g = c.createRadialGradient(x - r * 0.35, y - r * 0.4, r * 0.1, x, y, r);
+    g.addColorStop(0, 'rgb(255,255,255)'); g.addColorStop(0.7, 'rgb(250,250,249)'); g.addColorStop(1, 'rgb(222,226,231)');
+    c.save(); c.fillStyle = 'rgba(31,41,51,0.12)'; c.beginPath(); c.arc(x + 1.2 * sk, y + 2.2 * sk, r + 1.2 * sk, 0, 2 * Math.PI); c.fill();
+    c.fillStyle = g; c.beginPath(); c.arc(x, y, r, 0, 2 * Math.PI); c.fill(); c.restore();
   }
   function plates(x, y) {
     p.stroke(...INKC); p.strokeWeight(3 * sk); p.line(x - 20 * sk, y - 6 * sk, x + 20 * sk, y - 6 * sk);
@@ -92,21 +112,29 @@ new p5((p) => {
     wire([[xb, yrs + 17 * sk], [xb, ye - 6 * sk]]);
     wire([[xb, ye + 6 * sk], [xb, bot], [xc, bot], [xc, ym + bh]]);
     // the charger: a box round its source
-    p.fill(...SANDL); p.stroke(...INKC); p.strokeWeight(2.5 * sk); p.rect(xc - 32 * sk, ym - bh, 64 * sk, 2 * bh, 8);
+    body(xc - 32 * sk, ym - bh, 64 * sk, 2 * bh, 8, [[252, 242, 214], SANDL, [220, 196, 146]], false);                   // the charger's case, lit from above
+    p.stroke(255, 255, 255, 150); p.strokeWeight(1.4 * sk); p.line(xc - 24 * sk, ym - bh + 3.5 * sk, xc + 24 * sk, ym - bh + 3.5 * sk);
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(2.5 * sk); p.rect(xc - 32 * sk, ym - bh, 64 * sk, 2 * bh, 8);
     wire([[xc, ym - bh], [xc, ym - 6 * sk]]); wire([[xc, ym + 6 * sk], [xc, ym + bh]]);
     plates(xc, ym);
     // R on the top wire, the ammeter
-    p.fill(255); p.stroke(...INKC); p.strokeWeight(3 * sk); p.rect(xr - 26 * sk, top - 10 * sk, 52 * sk, 20 * sk);
+    body(xr - 26 * sk, top - 10 * sk, 52 * sk, 20 * sk, 0, [[255, 255, 255], [246, 243, 236], [214, 208, 194]], false); disc(xa, top, 17 * sk);
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(3 * sk); p.rect(xr - 26 * sk, top - 10 * sk, 52 * sk, 20 * sk);
     p.circle(xa, top, 34 * sk);
     lab('$\\text{A}$', xa, top + 0.36 * fh, 'c');
     // the cell: R_s and E in a dashed box, the terminals on its edge; it glows when it warms
     const glow = Math.min(1, S.Ps / 0.5);
-    if (glow > 0.01) { p.noStroke(); for (let i = 3; i >= 1; i--) { p.fill(...HEATL, 40 * glow); p.rect(xb - hw - 4 * i * sk, boxT - 4 * i * sk, 2 * hw + 8 * i * sk, boxB - boxT + 8 * i * sk, 8 * sk); } }
+    if (glow > 0.01) {                                                  // the glow reaches as far as before; it now fades smoothly outwards
+      const c = p.drawingContext; c.save();
+      for (let i = 12; i >= 1; i--) { c.fillStyle = `rgba(${HEATL.join(',')},${0.07 * glow})`; c.beginPath(); c.roundRect(xb - hw - i * sk, boxT - i * sk, 2 * hw + 2 * i * sk, boxB - boxT + 2 * i * sk, (6 + i) * sk); c.fill(); }
+      c.restore();
+    }
     p.noFill(); p.stroke(...MUTEDC); p.strokeWeight(2 * sk); p.drawingContext.setLineDash([7 * sk, 6 * sk]);
     p.rect(xb - hw, boxT, 2 * hw, boxB - boxT, 6); p.drawingContext.setLineDash([]);
-    p.fill(255); p.stroke(...INKC); p.strokeWeight(3 * sk); p.rect(xb - 9 * sk, yrs - 17 * sk, 18 * sk, 34 * sk);
+    body(xb - 9 * sk, yrs - 17 * sk, 18 * sk, 34 * sk, 0, [[255, 255, 255], [246, 243, 236], [214, 208, 194]], true);
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(3 * sk); p.rect(xb - 9 * sk, yrs - 17 * sk, 18 * sk, 34 * sk);
     plates(xb, ye);
-    for (const y of [boxT, boxB]) { p.fill(255); p.stroke(...INKC); p.strokeWeight(2.5 * sk); p.circle(xb, y, 10 * sk); }
+    for (const y of [boxT, boxB]) { disc(xb, y, 5 * sk); p.noFill(); p.stroke(...INKC); p.strokeWeight(2.5 * sk); p.circle(xb, y, 10 * sk); }
     // currents: violet heads in the direction of the current, none when it is zero
     const d = S.I > 1e-6 ? 1 : S.I < -1e-6 ? -1 : 0;
     if (d) { head((xc + xr) / 2 + 4, top, d > 0 ? 'r' : 'l'); head((xc + xb) / 2, bot, d > 0 ? 'l' : 'r'); head(xb, (yrs + ye) / 2 + 2 * sk, d > 0 ? 'd' : 'u'); }
@@ -127,11 +155,11 @@ new p5((p) => {
     }
   }
   function head(x, y, d) {
-    const s = 8 * sk; p.noStroke(); p.fill(...CURC);
-    if (d === 'r') p.triangle(x + s, y, x - s, y - 0.8 * s, x - s, y + 0.8 * s);
-    else if (d === 'l') p.triangle(x - s, y, x + s, y - 0.8 * s, x + s, y + 0.8 * s);
-    else if (d === 'd') p.triangle(x, y + s, x - 0.8 * s, y - s, x + 0.8 * s, y - s);
-    else p.triangle(x, y - s, x - 0.8 * s, y + s, x + 0.8 * s, y + s);
+    const s = 8 * sk; p.strokeJoin(p.ROUND); p.stroke(255, 255, 255, 240); p.strokeWeight(2.6 * sk); p.fill(...CURC);     // a sharp head on a white edge; tip and base as before
+    if (d === 'r') p.quad(x + s, y, x - s, y - 0.8 * s, x - 0.6 * s, y, x - s, y + 0.8 * s);
+    else if (d === 'l') p.quad(x - s, y, x + s, y - 0.8 * s, x + 0.6 * s, y, x + s, y + 0.8 * s);
+    else if (d === 'd') p.quad(x, y + s, x - 0.8 * s, y - s, x, y - 0.6 * s, x + 0.8 * s, y - s);
+    else p.quad(x, y - s, x - 0.8 * s, y + s, x, y + 0.6 * s, x + 0.8 * s, y + s);
   }
 
   // --- the cell's level: a battery drawn upright (wide) or lying (phone), filled green to its level -------------------
@@ -139,18 +167,26 @@ new p5((p) => {
     const lvl = Math.max(0, Math.min(1, S.soc / 100)), st = state(S);
     if (!narrow) {
       const [x, y, w, h] = G.cell;
-      p.fill(...INKC); p.noStroke(); p.rect(x + w / 2 - 14, y - 10, 28, 12, 3);
-      p.fill(255); p.stroke(...INKC); p.strokeWeight(3); p.rect(x, y, w, h, 10);
-      p.noStroke(); p.fill(...GOODL); p.rect(x + 6, y + 6 + (h - 12) * (1 - lvl), w - 12, (h - 12) * lvl, 6);
-      p.fill(...GOODC); p.rect(x + 6, y + 6 + (h - 12) * (1 - lvl), w - 12, Math.min(4, (h - 12) * lvl), 2);
+      const c = p.drawingContext;
+      body(x + w / 2 - 14, y - 10, 28, 12, 3, [[92, 104, 116], INKC, [20, 28, 36]], true);                                  // the + cap
+      body(x, y, w, h, 10, [[255, 255, 255], [250, 251, 252], [226, 232, 237]], true);                                   // the can: pale, lit from the left
+      p.noFill(); p.stroke(...INKC); p.strokeWeight(3); p.rect(x, y, w, h, 10);
+      if (lvl > 0) { c.save(); const fg = c.createLinearGradient(x + 6, 0, x + w - 6, 0); fg.addColorStop(0, 'rgb(206,248,212)'); fg.addColorStop(0.45, `rgb(${GOODL.join(',')})`); fg.addColorStop(1, 'rgb(140,214,152)');
+        c.fillStyle = fg; c.beginPath(); c.roundRect(x + 6, y + 6 + (h - 12) * (1 - lvl), w - 12, (h - 12) * lvl, 6); c.fill(); c.restore(); }
+      p.noStroke(); p.fill(...GOODC); p.rect(x + 6, y + 6 + (h - 12) * (1 - lvl), w - 12, Math.min(4, (h - 12) * lvl), 2);
+      p.fill(255, 255, 255, 120); p.rect(x + 9, y + 12, 4, h - 24, 2);                                                      // light on the can
       lab('$+$', x + w + 12, y + 12, 'c');
       lab('$' + tx(S.soc, 0) + '\\,\\%$', x + w / 2, y + h + 22, 'c');
       lab(__(st), x + w / 2, y + h + 40, 'c', st === 'latautuu' ? GOODC : st === 'purkautuu' ? HOTC : MUTEDC);
     } else {
       const x = 120, y = 500, w = 330, h = 100;
-      p.fill(...INKC); p.noStroke(); p.rect(x + w - 2, y + h / 2 - 22, 22, 44, 4);
-      p.fill(255); p.stroke(...INKC); p.strokeWeight(3 * sk); p.rect(x, y, w, h, 14);
-      p.noStroke(); p.fill(...GOODL); p.rect(x + 8, y + 8, (w - 16) * lvl, h - 16, 8);
+      const c = p.drawingContext;
+      body(x + w - 2, y + h / 2 - 22, 22, 44, 4, [[92, 104, 116], INKC, [20, 28, 36]], false);                              // the + cap
+      body(x, y, w, h, 14, [[255, 255, 255], [250, 251, 252], [226, 232, 237]], false);                                  // the can: pale, lit from above
+      p.noFill(); p.stroke(...INKC); p.strokeWeight(3 * sk); p.rect(x, y, w, h, 14);
+      if (lvl > 0) { c.save(); const fg = c.createLinearGradient(0, y + 8, 0, y + h - 8); fg.addColorStop(0, 'rgb(206,248,212)'); fg.addColorStop(0.45, `rgb(${GOODL.join(',')})`); fg.addColorStop(1, 'rgb(140,214,152)');
+        c.fillStyle = fg; c.beginPath(); c.roundRect(x + 8, y + 8, (w - 16) * lvl, h - 16, 8); c.fill(); c.restore(); }
+      p.noStroke(); p.fill(255, 255, 255, 120); p.rect(x + 18, y + 12, w - 36, 6, 3);                                       // light on the can
       lab('$+$', x + w + 40, y + h / 2 + 0.36 * fh, 'c');
       lab('$' + tx(S.soc, 0) + '\\,\\%$', x + 20, y + h + 30 + 0.36 * fh, 'l');
       lab(__(st), x + w, y + h + 30 + 0.36 * fh, 'r', st === 'latautuu' ? GOODC : st === 'purkautuu' ? HOTC : MUTEDC);
@@ -188,11 +224,13 @@ new p5((p) => {
     // the whole charge, faint; up to t, strong
     p.noFill(); p.stroke(...CURC, 70); p.strokeWeight(3 * sk); p.beginShape();
     for (const [t, i] of traj) p.vertex(GX(t), GY(i)); p.endShape();
-    p.stroke(...CURC); p.beginShape();
-    for (const [t, i] of traj) if (t <= S.t + 1e-9) p.vertex(GX(t), GY(i));
-    p.vertex(GX(S.t), GY(S.I)); p.endShape();
+    const done = () => { p.beginShape(); for (const [t, i] of traj) if (t <= S.t + 1e-9) p.vertex(GX(t), GY(i)); p.vertex(GX(S.t), GY(S.I)); p.endShape(); };
+    p.strokeJoin(p.ROUND); p.stroke(...CURC, 34); p.strokeWeight(9 * sk); done();                                           // a soft glow under the part already charged
+    p.stroke(...CURC); p.strokeWeight(3 * sk); done();
+    p.noStroke(); p.fill(...HOTC, 30); p.circle(GX(S.t), GY(S.I), 30 * sk);                                                 // a halo round the present point
     p.fill(...CURC); p.stroke(255); p.strokeWeight(2 * sk); p.circle(GX(S.t), GY(S.I), 11 * sk);
-    p.noFill(); p.stroke(...HOTC); p.strokeWeight(2.5 * sk); p.circle(GX(S.t), GY(S.I), 22 * sk);
+    p.noFill(); p.stroke(255, 255, 255, 230); p.strokeWeight(5 * sk); p.circle(GX(S.t), GY(S.I), 22 * sk);
+    p.stroke(...HOTC); p.strokeWeight(2.5 * sk); p.circle(GX(S.t), GY(S.I), 22 * sk);
   }
 
   // every canvas text: its ink box pushed to simState.labels (canvas coordinates)

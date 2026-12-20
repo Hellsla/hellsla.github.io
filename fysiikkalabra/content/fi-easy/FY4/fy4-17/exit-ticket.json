@@ -1,0 +1,15 @@
+[
+  {
+    "q": "Miksi teräksestä tehty laiva kelluu, vaikka teräs on tiheämpää kuin vesi?",
+    "a": "Laivan runko on ontto ja täynnä ilmaa. Laiva syrjäyttää niin suuren vesitilavuuden, että syrjäytetyn veden paino on yhtä suuri kuin laivan paino. Silloin noste on yhtä suuri kuin paino. Laivan keskitiheys on pienempi kuin veden tiheys, vaikka teräksen oma tiheys on suurempi. Keskitiheys on massa jaettuna rungon koko tilavuudella, ja ilmatilat lasketaan mukaan."
+  },
+  {
+    "q": "Ilmapallo leijuu huoneessa paikallaan. Se ei nouse eikä laskeudu. Mitä voit sanoa pallon painosta ja nosteesta? Mikä aiheuttaa nosteen?",
+    "fbd": "identify",
+    "a": "Pallo on levossa, joten kokonaisvoima on nolla ja noste on yhtä suuri kuin pallon paino. Nosteen aiheuttaa pallon ympärillä oleva ilma. Noste on pallon syrjäyttämän ilman paino, $\\rho_\\text{ilma} V g$. Voimakuviossa paino osoittaa alas ja noste ylös."
+  },
+  {
+    "q": "Jäävuoresta näkyy veden pinnan yläpuolella vain noin $10\\,\\%$. Miksi?",
+    "a": "Jään tiheys $917\\,\\text{kg/m}^3$ on vain vähän pienempi kuin meriveden tiheys $1020\\,\\text{kg/m}^3$. Kelluvalla kappaleella veden alla oleva osuus on tiheyksien suhde, $\\dfrac{917}{1020} \\approx 0{,}90$. Siksi noin $90\\,\\%$ jäävuoresta on veden alla ja noin $10\\,\\%$ sen yläpuolella."
+  }
+]

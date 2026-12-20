@@ -1,12 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: b28daa1208b3028b
+CONTENT-HASH: e6a3428cb97fd555
 ## Blocking
 (none)
 ## Polish
-- exit-ticket.json — "4.00 µm" from "250 lines per millimetre" implies three significant figures, while the worked example also gives 300 lines/mm as 3.33 µm. This is consistent, so only check that the solution wording does not mix 4.0 and 4.00 elsewhere.
+- content/en/FY7/fy7-13/lesson.md (Diffraction at a slit) — the pause question is answered by the sentence just above it (the central region widens instead of narrowing) — optionally move that sentence after the question.
+- content/en/FY7/fy7-13/review: sim-spec.md is still in Finnish; it is not shown to students, so only tidy.
 ## Checked
-- lesson.md:50 — the new sentence ties the opening film to the grating. The opening question's phenomenon is now explicitly a grating, and it comes after the student has committed in the inquiry, so nothing is disclosed early. Level and wording suit a 17-year-old.
-- Worked example — "screen perpendicular to the beam" removes a real ambiguity. It matches the geometry the solution assumes (tan θ = 0.396 m : 2.00 m), and the stages are unchanged.
-- exit-ticket.json — 1 mm : 250 = 4.00 µm is arithmetically correct, and the exit ticket still tests the core idea.
-- Figure picture files — changed, but approved by the teacher. They are not re-judged here.
-- Content hash was b28daa1208b3028b at the start and at the end.
+- Whole packet and every inquiry.json title, option, feedback and hint line read in this language; the text matches the Finnish structure and carries no mistranslated experiment title.
+- Predictions (denser grating, colour) are arguable before evidence; each experiment locks two parameters and can refute the prediction (model angles 11,24/22,95/40,54 deg and 15,66/18,61/22,95 deg).
+- Wrong options repair the prism-versus-grating and number-of-slits misconceptions; no answer disclosed before commitment.
+- Simulation after the redraw (extra-*-ennen/jalkeen captures, 390 and 1280 px): rays, spots, scale, arc, L and labels stay legible; the glow and gradients do not hide the spots; faint rays of orders past the screen now reach the canvas edge on both sides, also at 390 px (N1000 L2).
+- Colour carries no meaning alone: the wavelength colour is also given as a number in the readout.
+- Worked example is staged one step per stage; solutions follow given-asked-principle-formula-substitution.
+- Workload fits one lesson (core: 2 predictions, 2 experiments, 1 conclusion; the rest optional).
+- Lab layout at 1280 px (sim beside the experiments) and 390 px (sim, locked sliders marked vakio) fine.

@@ -1,3 +1,13 @@
 date	lesson	course	agent	stage	model	effort	mode	round	tokens	input	output	cache_read	cache_write	context	turns	seconds	calls	verdict	cost_usd	source	ref
 2026-11-16T06:54Z	fy5-5	FY5	developer	develop	claude-fable-5-2	medium		1	699567	16	9887	580560	109104	110496	8	254	10		2.0034	transcript	3e32c4574d71
 2026-11-16T06:54Z	fy5-5	FY5	orchestrator	orchestrate	claude-fable-5-2		session/12	2	6843235	44	13023	6769240	60928	45378	224	29849	212		3.5625	transcript	89f1db5a978c
+2026-12-19T10:23Z	fy5-5	FY5	pedagogy-reviewer	review	claude-sonnet-5-5	medium		1	167773	10	1670	117724	48369	48810	5	20	6		0.1612	transcript	9bc9b68ae4cd
+2026-12-19T10:23Z	fy5-5	FY5	pedagogy-reviewer	review	claude-sonnet-5-5	medium		1	161001	14	2466	127123	31398	31868	7	29	9		0.1286	transcript	a588a8f21ac3
+2026-12-19T10:23Z	fy5-5	FY5	pedagogy-reviewer	review	claude-sonnet-5-5	medium		1	136825	14	1814	110213	24784	25170	7	25	8		0.1022	transcript	3213deb2c852
+2026-12-19T10:23Z	fy5-5	FY5	visual-editorial-reviewer	review	claude-sonnet-5-5	medium		1	130639	10	1889	92742	35998	36452	5	21	7		0.1275	transcript	4b3b02ece0a6
+2026-12-19T10:23Z	fy5-5	FY5	visual-editorial-reviewer	review	claude-sonnet-5-5	medium		1	189524	14	2305	151220	35985	36543	7	29	10		0.1433	transcript	e5fffc7319a9
+2026-12-19T10:23Z	fy5-5	FY5	visual-editorial-reviewer	review	claude-sonnet-5-5	medium		1	221103	16	2698	177122	41267	41863	8	29	12		0.1656	transcript	878453403988
+2026-12-19T10:23Z	fy5-5	FY5	science-reviewer	review	claude-opus-5-5	medium		1	1252517	36	8624	1159210	84647	85540	18	136	20		0.8277	transcript	6afe05abacc8
+2026-12-19T10:23Z	fy5-5	FY5	science-reviewer	review	claude-opus-5-5	medium		1	1121953	30	8729	1025306	87888	88720	15	100	20		0.8192	transcript	d84924bf2e6f
+2026-12-19T10:23Z	fy5-5	FY5	science-reviewer	review	claude-opus-5-5	medium		1	849313	24	9645	750068	89576	90367	12	101	16		0.7909	transcript	50cc8ac9ba6e
+2026-12-19T10:23Z	fy5-5	FY5	orchestrator	orchestrate	claude-fable-5-2		session	1	139746311	613	223052	138708073	814573	171448	305	20975	357		62.1272	transcript	c2f3446ba0d8

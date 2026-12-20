@@ -1,18 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 832da0c99239477e
+CONTENT-HASH: d5c5a49b83609eaf
 
 ## Blocking
 
 ## Polish
-- [Minor] Ennuste 1, 1280 px: four figure options in a two-column grid; options 3 and 4 have unequal text heights so the figures start at different heights across the row (shared component).
-- [Minor] Option figures are 274 px wide at 390 px, so tick numbers are about 8-9 px; axes remain readable (carried).
+- [Minor] Simulation lead text (sim-390, sim-1280): "Kärry ajaa suoralla radalla" but the picture now shows a toy car (auto) on a road; align the word (e.g. "Auto ajaa suoralla tiellä") or keep, as the sim is drawn like a cart in the other figures (fig-6 "sama kärry"). Optional.
+- [Minor] Ennuste 1 option figures are 274 px wide at 390 px, so tick numbers are small (carried).
+- [Minor] Ennuste 1 at 1280 px: options 3 and 4 start their figures at different heights (shared component, carried).
 
 ## Checked
-- Delta: the new option opt-curve and its place in Ennuste 1.
-- Opened fy1-5-stage-ennusta-390-1 and -2 (390 px): the new option's figure sits under its text inside the clickable row, nothing clipped, no horizontal overflow, Perustelu/Vastaa (Justification/Answer) intact, Ennuste 2 unchanged.
-- Opened fy1-5-open-ennusta-1280-1 (1280 px): the grid layout and surrounding page survived.
-- The figure drawing is teacher-approved and not judged; it matches its option text; axes carry quantity and unit, points distinct from the line/curve.
-- Option text and feedback: units and numbers in LaTeX, decimal comma/point right for the language.
+- Delta: the sim.js redraw only (scenery, road in depth, marker posts, car). Opened fy1-5-sim-390 and fy1-5-sim-1280.
+- Track, ruler, graph box, axes with units, readout (LaTeX), sliders, buttons and speed select all legible, nothing clipped or overlapping; marker posts line up with the ruler ticks; the flag and the blue velocity arrow are visible; the orange car matches the orange graph point and the colour convention.
+- Closed boxes Käyttöohje, Mallin oletukset, Laskennan selitys intact at 390 px; no horizontal overflow.
+- Figures and the rest of the page were not changed by the diff and were not re-opened.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 5 · accessibility 4

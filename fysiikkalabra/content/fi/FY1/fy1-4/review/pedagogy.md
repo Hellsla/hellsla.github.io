@@ -1,20 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 9881b643abb4db50
+CONTENT-HASH: 68c17b52afd1e4c5
 
 ## Blocking
 (none)
 
 ## Polish
-- inquiry.json ennuste-1 — the correct option is the only one that describes a line by its property (near all points, points on both sides) while the others name a construction, and the prompt already says the motion was uniform from the origin; the choice is partly guessable from wording. Fix: describe each wrong line by what it claims about the motion (e.g. 'vauhti vaihtelee') too, or drop 'liikkui tasaisesti'.
-- inquiry.json koe-1 — the sim's 'Näytä laskettu paras suora' checkbox is available in koe-1 and koe-2, where it hands over the answer the prediction is being tested against; only koe-3 asks for it. Fix: tell the student in koe-1/2 intro to leave it off until the table has three rows.
+- inquiry.json ennuste-2 prompt — "mittalasin ja nesteen yhteismassa" already gives away the tyhjän lasin massa; the wrong options need only the first-point and m = 0 ideas. Fix: say "mittalasin ja nesteen massa" and let the student decide what the intercept stands for.
+- inquiry.json ennuste-1 / virhe — the correct option is the longest and echoes the lesson's own definition ("molemmin puolin on pisteitä"), so a test-wise student can pick it without reading the figures. Fix: shorten it, lengthen the distractors to a similar length.
+- inquiry.json esimerkki, siirto, tarkistus-2 — the kettle example, the plant task and the hiking task all solve t = (y - b)/k from two line points; the transfer step adds little. Fix: make siirto or tarkistus-2 read b or a unit from a graph, or keep siirto optional (it already is).
+- lesson.md pysahdy 2 — "kuormituksen x arvoilla" is vague (what load?) and the question cannot be argued before the answer. Fix: use a concrete context such as a spring's extension.
+- inquiry.json koe-3 — b is locked at 80 °C, so the student cannot reach the real best fit; the pattern still shows, but the model answer's "pienin d 5,8" is the d for b = 80 only. Fix: add "kun b = 80" to the choice prompt.
 
 ## Checked
-- Path: hook (two pupils, two lines) -> random-error retrieval -> two predictions -> sim -> three experiments -> theory -> reflect -> worked example -> error-spotting -> graph reading -> transfer -> checks -> exit ticket; matches the slot's goals (graph, linear model, slope, fitting) and no more.
-- Both predictions can be refuted by their experiments: d is minimal at k about 0,5 m/s and b about 61 g; wrong options each get a number-based refutation and the right one names the evidence.
-- Variable control: koe-1 varies k only (b locked), koe-2 b only (k locked), koe-3 k only with the curved data set; reveal after 3 rows.
-- koe-3 makes misfit visible as a pattern in residuals, the key idea beyond 'small d'; its question's distractors are real misconceptions (small d means good fit, no line passes all points).
-- Sim at 390 px: graph, residual segments, sliders and d readout clear; usage, assumptions, calculation behind closed boxes.
-- Worked example (kettle) has seven stages, one step each, figure beside data; reads from the fitted line, not data points.
-- Transfer and checks: common-mistake values (s/t through origin, swapped k and b) have repairing feedback; explain criteria observable and match the prompt.
-- Exit ticket tests the core idea (equation from two points, meaning of b and proportionality).
-- Phone and wide layout: relied on passing layout checks and the 390 px captures I opened; no prose over about 120 words.
+- Path: hook, retrieval, two committed predictions, sim with three experiments, theory, staged 7-step example, error-spotting, graph reading, exit ticket; covers all three slot goals and no more.
+- Predictions are refutable: koe-1 varies only k, koe-2 only b, with d as the measurement; wrong-option feedback cites example data and repairs the misconception (polyline, single-point fit, b = 0).
+- Koe 3 shows that a small d does not prove a fit; the pattern in the residuals does. This is a good conclusion for a model-limits goal.
+- Sim at 390 and 1280 px (captures): controls legible, text behind Käyttöohje/Mallin oletukset/Laskennan selitys, sim beside experiments on wide screen; the locked controls are labelled "(vakio)".
+- Ennuste-1 figures are legible at 390 px and each shows one error; the correct option is not coloured differently.
+- Kettle example data and the 1 °C scatter claim agree (max residual 0,8 °C); every step has one idea.
+- Worked solutions follow the seven steps with symbols first; the mistakes (origin division, swapped k and b) are real.
+- Exit ticket tests the equation from two points and the meaning of b (proportionality); it is the core of the lesson.
+- Finnish and number+unit LaTeX read correctly; no wrong term. Workload is about one lesson (extras are optional).

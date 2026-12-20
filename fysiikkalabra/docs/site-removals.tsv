@@ -1,3 +1,12 @@
 # Intended removals of published pages from site/ (scripts/check_site_removals.py, work queue 20).
 # One row per page: <path relative to fysiikkalabra/> <TAB> <reason>. Add it in the pull request that removes the page;
 # delete the row after that pull request is merged. Without a row a pull request that deletes a site/ page fails CI.
+site/tyokalut/ahjo-kehaajastin.html	työkalut nimetty uudelleen Luokkahuonetyökaluiksi (tyokalut/luokka/, kehaajastin.html), B 400/B 404
+site/tyokalut/ahjo/ajastin.html	työkalut nimetty uudelleen Luokkahuonetyökaluiksi (tyokalut/luokka/, kehaajastin.html), B 400/B 404
+site/tyokalut/ahjo/en/ajastin.html	työkalut nimetty uudelleen Luokkahuonetyökaluiksi (tyokalut/luokka/, kehaajastin.html), B 400/B 404
+site/tyokalut/ahjo/en/index.html	työkalut nimetty uudelleen Luokkahuonetyökaluiksi (tyokalut/luokka/, kehaajastin.html), B 400/B 404
+site/tyokalut/ahjo/en/rytmitys.html	työkalut nimetty uudelleen Luokkahuonetyökaluiksi (tyokalut/luokka/, kehaajastin.html), B 400/B 404
+site/tyokalut/ahjo/en/sekuntikello.html	työkalut nimetty uudelleen Luokkahuonetyökaluiksi (tyokalut/luokka/, kehaajastin.html), B 400/B 404
+site/tyokalut/ahjo/index.html	työkalut nimetty uudelleen Luokkahuonetyökaluiksi (tyokalut/luokka/, kehaajastin.html), B 400/B 404
+site/tyokalut/ahjo/rytmitys.html	työkalut nimetty uudelleen Luokkahuonetyökaluiksi (tyokalut/luokka/, kehaajastin.html), B 400/B 404
+site/tyokalut/ahjo/sekuntikello.html	työkalut nimetty uudelleen Luokkahuonetyökaluiksi (tyokalut/luokka/, kehaajastin.html), B 400/B 404

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: e4543fab13d1c6f0
+CONTENT-HASH: ebb6f29dc41c825b
 
 ## Blocking
 - none
@@ -8,8 +8,8 @@ CONTENT-HASH: e4543fab13d1c6f0
 - none
 
 ## Checked
-- Delta: opened fy5-8-intro-1280 (new hero, no text, subject in the middle, reads clearly), fy5-8-fig-8-390 (virhe picture, teacher-approved: F1, F2, G labels in LaTeX, legible), fy5-8-fig-3-390 (pari picture, teacher-approved: labels readable, nothing clipped).
-- Changed wording (jousivakio sentence, inquiry feedback "lepopituudessaan") read in source: fluent, plain Finnish, glossary terms kept, units/maths in LaTeX, no layout effect.
+- Delta (sim.js: hand finger lines drawn again in ink; inquiry.json task "mittaus" solution, Järkevyys sentence): opened fy5-8-sim-1280 and fy5-8-sim-390. The finger lines now show on the hand; the shading, gradients and graph panel from round 1 are intact; labels, ticks, readout and controls are legible; nothing clipped.
+- The changed sentence "…sen suhteellinen mittausepävarmuus on suurin." is fluent Finnish, and its maths is unchanged. Formula typography in the solution is untouched.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

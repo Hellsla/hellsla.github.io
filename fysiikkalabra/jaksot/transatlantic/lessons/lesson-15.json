@@ -44,9 +44,9 @@
    "id": "activities",
    "title": "Today's activities",
    "items": [
-    "Read what each editorial role does today, and how to fact-check. Time: $6\\,\\text{min}$.",
-    "Read how to write a headline, a caption and a credit line. Time: $5\\,\\text{min}$.",
-    "Read the permission checklist and the plan for the partner school (or for the reader your teacher names). Time: $4\\,\\text{min}$."
+    "Essential · Read what each editorial role does today, and how to fact-check. Time: $6\\,\\text{min}$.",
+    "Essential · Read how to write a headline, a caption and a credit line. Time: $5\\,\\text{min}$.",
+    "Essential · Read the permission checklist and the plan for the partner school (or for the reader your teacher names). Time: $4\\,\\text{min}$."
    ],
    "ordered": true,
    "class": "jk-phases",
@@ -277,7 +277,8 @@
     "Is every picture and every table your own, or does it have a credit line and a link?",
     "Is every sentence in your own words, with a quotation mark and a source where you quote?",
     "Has each author agreed that this text may go forward, and do guardians' permissions exist where the school needs them? Ask your teacher.",
-    "Can the author still change or withdraw the text before publication?"
+    "Can the author still change or withdraw the text before publication?",
+    "If an AI tool helped with the article, does it carry an AI use statement (which tool, what for, how you checked it), as your teacher instructed? Did any name, photo or other personal data go into an AI tool? It must not."
    ],
    "ordered": true,
    "lead": "Answer each with yes or not yet. (Not yet is not a failure: it shows what to change.)"
@@ -325,12 +326,12 @@
    "id": "work-activities",
    "title": "Today's activities, part 2: work",
    "items": [
-    "Roles, plan and prediction: share the roles, write the plan on the first line of the document and write your prediction. Time: $3\\,\\text{min}$.",
-    "Fact-check: go through the fact-check list for the whole article. Time: $12\\,\\text{min}$.",
-    "Edit: improve the headline, one caption and the credit lines, and read your partner's text with the peer review comment. Time: $13\\,\\text{min}$.",
-    "Permissions: go through the permission checklist and fix what is not yet. Time: $5\\,\\text{min}$.",
-    "Partner exchange: a joint session with the partner school, or the asynchronous route. Time: $10\\,\\text{min}$.",
-    "Challenge: draft the final pitch from your Innovation Canvas. Time: $7\\,\\text{min}$."
+    "Essential · Roles, plan and prediction: share the roles, write the plan on the first line of the document and write your prediction. Time: $3\\,\\text{min}$.",
+    "Essential · Fact-check: go through the fact-check list for the whole article. Time: $12\\,\\text{min}$.",
+    "Essential · Edit: improve the headline, one caption and the credit lines, and read your partner's text with the peer review comment. Time: $13\\,\\text{min}$.",
+    "Essential · Permissions: go through the permission checklist and fix what is not yet. Time: $5\\,\\text{min}$.",
+    "Essential · Partner exchange: a joint session with the partner school, or the asynchronous route. Time: $10\\,\\text{min}$.",
+    "Essential · Challenge: draft the final pitch from your Innovation Canvas. Time: $7\\,\\text{min}$."
    ],
    "lead": "Work · $50\\,\\text{min}$. Your task for this part: bring the article to a publication-ready draft and start the pitch.",
    "ordered": true,
@@ -408,6 +409,35 @@
    "text": [
     "If your teacher has arranged a joint session with the partner school, it is a live segment of about $10\\,\\text{min}$ (the time is to be confirmed by the schools and your teacher tells you). Show your headline and one caption on a screen. The partner team gives one good point and one point to improve, and you ask one question about their text.",
     "The asynchronous route is always available. Put the headline and the caption in the shared document, and add to your partner's text a comment with the frames of the English table. Ask your partner team to reply within two days. Use it if the call fails, if the time does not fit, or if no joint session was arranged. If no partner reply arrives, ask a team in your class."
+   ]
+  },
+  {
+   "type": "taulukko",
+   "id": "modes",
+   "title": "Three ways to peer-review an article",
+   "lead": "The reader from another team shows you what is clear and what is not. Ask your reviewer to explain your main idea back to you in one sentence. If they cannot, the text needs work.",
+   "caption": "All three end the same way: the team agrees on the final text, and the figures and captions have been improved.",
+   "head": [
+    "Way of working",
+    "What you do",
+    "What you get that you could not get alone"
+   ],
+   "rows": [
+    [
+     "A · Live",
+     "Read your headline, caption and one paragraph in a call. Partners say what they understood and what they would improve.",
+     "You hear at once which sentence was hard to follow."
+    ],
+    [
+     "B · Asynchronous",
+     "Put the text in the shared document. Partners add comments for two days. Agree in writing which changes you make.",
+     "Careful comments on figures and captions, and time to agree on the final version."
+    ],
+    [
+     "C · Local, no partner school",
+     "Swap articles with another team in your class and review them with the same frames. Then agree on the final text with your reviewer.",
+     "A reader who has not seen your work. Their different view of the science is what you came for."
+    ]
    ]
   },
   {
@@ -778,6 +808,7 @@
     "step3",
     "step4",
     "exchange",
+    "modes",
     "further"
    ]
   },

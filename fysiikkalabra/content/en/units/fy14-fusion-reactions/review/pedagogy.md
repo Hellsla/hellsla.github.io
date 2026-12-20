@@ -1,6 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 475172eedc084237
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: 93871b9616c903f2
 
-1. Blocking: none
-2. Checked: Three boxes: slow pp step (weak interaction), tunnelling (2 keV vs 0.5 MeV) and the 14.1/3.5 MeV split via momentum. Each is one idea with a causal answer. Polish: keep the momentum box outside the worked calculation if one follows directly. Reading level, length, question-last order and position (not inside a derivation or list) judged from the diff only.
+## Blocking
+None.
+
+## Polish
+- "plasma" is first used here without a gloss; "hot ionised gas" would help CLIL readers (the third paragraph is only a warning, so this is minor).
+- "Later the letter Q also names..." could add one clause: the ratio of fusion power to heating power.
+
+## Checked
+- Three short paragraphs, one idea each: (1) binding energy and mass defect, (2) fusion releases Q per reaction, (3) Q has a second meaning later.
+- CLIL load: short sentences, key term binding energy in bold, symbols introduced once (B, Δm, Q); acceptable for the course level.
+- Review question "Why is Q released in D-T fusion?" is answerable from paragraph 2 (products more tightly bound, mass smaller).
+- No dependency on the optional chapter other than the "go further" pointer.

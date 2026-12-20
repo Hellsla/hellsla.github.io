@@ -1133,6 +1133,14 @@ with _tf.TemporaryDirectory() as _d8:
         expect("8l: ... and the figure counts as approved", _r8.approved("fy4-koe/fy4-k1-fbd"))
     finally: _r8.TEACHER_FIGURES = _real_tf; _r8.teacher_figures.cache_clear(); _r8.approved.cache_clear()
 
+# 2026-12-19: the window of `_history` (where `verify` looks for the commit that held a carried version) must not fill up:
+# at 300 commits fy4-13's exercises of 2026-11-21 slid out and `verify` failed on every whole-site run ("no commit holds that version")
+import courses as _co
+expect("history window: HISTORY_LIMIT is at least 3000", rv.HISTORY_LIMIT >= 3000, str(rv.HISTORY_LIMIT))
+_fold = _co.find_lesson("fy4-13")
+_n = len(rv._history(_fold))
+expect("history window: fy4-13 history fills under 80 % of it (else raise HISTORY_LIMIT)", _n < rv.HISTORY_LIMIT * 0.8, f"{_n} of {rv.HISTORY_LIMIT}")
+
 expect("real project untouched", snapshot() == REAL)
 print("\n" + ("all review tests passed" if not failures else f"{len(failures)} FAILED: " + ", ".join(failures)))
 sys.exit(1 if failures else 0)

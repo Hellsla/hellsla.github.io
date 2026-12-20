@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fi" data-fi-title="Kiviruukin lukio: tiede, teknologia ja yrittäjyys" data-en-title="Kiviruukki upper secondary school: science, technology and entrepreneurship" data-fi-description="Esitys: Kiviruukin lukion tiede-, teknologia- ja yrittäjyyspainotus. Kaksi polkua, Ahjo-makerspace, opintojaksot ja kumppanit." data-en-description="Presentation: the science, technology and entrepreneurship emphasis of Kiviruukki upper secondary school. Two paths, the Ahjo makerspace, study units and partners."><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="fi" data-fi-title="Kiviruukin lukio: tiede, teknologia ja yrittäjyys" data-en-title="Kiviruukki upper secondary school: science, technology and entrepreneurship" data-fi-description="Esitys: Kiviruukin lukion tiede-, teknologia- ja yrittäjyyspainotus. Kaksi polkua, Ahjo-makerspace, opintojaksot ja kumppanit." data-en-description="Presentation: the science, technology and entrepreneurship emphasis of Kiviruukki upper secondary school. Two paths, the Ahjo makerspace, study units and partners." data-fi-kortti="Tiede, teknologia ja yrittäjyys: kaksi polkua, Ahjo-makerspace ja kumppanit." data-en-kortti="Science, technology and entrepreneurship: two paths, the Ahjo makerspace and partners." data-fi-kysymys="Mitä tiede-, teknologia- ja yrittäjyyspainotus tarkoittaa opiskelijalle?" data-en-kysymys="What does the science, technology and entrepreneurship emphasis mean for a student?" data-fi-yleisö="Opinto-ohjaajat" data-en-yleisö="Guidance counsellors" data-kesto="15" data-ryhma="4"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#012169"><meta name="robots" content="noindex">
 <meta name="description" content="Esitys: Kiviruukin lukion tiede-, teknologia- ja yrittäjyyspainotus. Kaksi polkua, Ahjo-makerspace, opintojaksot ja kumppanit.">
 <title>Ruukkilabra | Kiviruukin lukio: tiede, teknologia ja yrittäjyys</title>
@@ -44,7 +44,7 @@
 .village ul{font-size:.86em}
 .rib{justify-content:center}
 .rib li{background:var(--surface);border:0;border-bottom:.22em solid var(--c);border-radius:0;padding:.1em .3em}
-.bgframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.bgframe{position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none}
 .ask{position:absolute;left:5%;bottom:9%;font-size:1.15em;margin:0}
 .ask li::before{background:#fff!important;width:.28em;height:.28em;top:.62em}
 @media (min-width:760px){
@@ -52,7 +52,7 @@
  .cl.c3{columns:3}
  .village{grid-template-columns:repeat(4,minmax(0,1fr))}
 }
-@media (max-width:759px){.icons{flex-wrap:wrap}.icons img{width:3.4em;height:3.4em}.gl{min-width:52em}.glcols{font-size:.8em}.rays{width:70%;opacity:.5}.ask{position:static}.bgframe{position:relative;height:60vh}}
+@media (max-width:759px){.icons{flex-wrap:wrap}.icons img{width:3.4em;height:3.4em}.gl{min-width:52em}.slide .glcols{font-size:.8em}.rays{width:70%;opacity:.5}.ask{position:static}.bgframe{position:relative;height:60vh}}
 .gl{aspect-ratio:1080/262;flex:none}
 .gl text{font-size:12.5px}
 .gl .nm{font-weight:800}
@@ -74,7 +74,7 @@
 <p class="top"><a href="index.html"><l-t lang="fi">‹ Esitykset</l-t><l-t lang="en">‹ Presentations</l-t></a><span><l-t lang="fi">Lauri Hellsten ja Tero Mattila</l-t><l-t lang="en">Lauri Hellsten and Tero Mattila</l-t></span></p>
 <div class="stagebox"><div class="stage" id="stage">
 
-<section class="slide dark">
+<section class="slide dark" id="tiede-teknologia-ja">
  <img class="logo" src="kiviruukki/logo.svg" width="1456" height="959" alt="Kiviruukin lukio" data-fi-alt="Kiviruukin lukio" data-en-alt="Kiviruukki upper secondary school">
  <div class="main" style="max-width:60%">
   <h1><l-t lang="fi">Tiede, teknologia ja yrittäjyys</l-t><l-t lang="en">Science, technology and entrepreneurship</l-t></h1>
@@ -84,7 +84,7 @@
  <img class="rays" src="kiviruukki/sateet.svg" width="1203" height="857" alt="">
 </section>
 
-<section class="slide">
+<section class="slide" id="kiviruukin-lukion-painotus">
  <h2><l-t lang="fi">Kiviruukin lukion painotus</l-t><l-t lang="en">The emphasis of Kiviruukki upper secondary school</l-t></h2>
  <div class="cols c64">
   <div class="stack">
@@ -103,7 +103,7 @@
  </div>
 </section>
 
-<section class="slide">
+<section class="slide" id="kaksi-polkua">
  <h2><l-t lang="fi">Kaksi polkua</l-t><l-t lang="en">Two paths</l-t></h2>
  <div class="main">
   <div class="cols c3" style="flex:none;align-items:stretch">
@@ -124,7 +124,7 @@
  </div>
 </section>
 
-<section class="slide">
+<section class="slide" id="ideasta-kaytantoon">
  <h2><l-t lang="fi">Ideasta käytäntöön</l-t><l-t lang="en">From idea to practice</l-t></h2>
  <div class="main">
   <div class="trio" style="font-size:1.25em">
@@ -135,7 +135,7 @@
  </div>
 </section>
 
-<section class="slide">
+<section class="slide" id="mita-opiskelija-voisi">
  <h2><l-t lang="fi">Mitä opiskelija voisi tehdä?</l-t><l-t lang="en">What could a student do?</l-t></h2>
  <div class="main">
   <div class="trio">
@@ -149,7 +149,7 @@
  </div>
 </section>
 
-<section class="slide">
+<section class="slide" id="ahjo-kiviruukin-lukion">
  <h2><l-t lang="fi">Ahjo: Kiviruukin lukion makerspace</l-t><l-t lang="en">Ahjo: the makerspace of Kiviruukki upper secondary school</l-t></h2>
  <div class="cols c37">
   <figure class="fig"><img src="kiviruukki/ahjo-logo.webp" width="1254" height="1254" alt="Ahjo, Kiviruukin makerspace: alasin, jonka takaa nousevat säteet." data-fi-alt="Ahjo, Kiviruukin makerspace: alasin, jonka takaa nousevat säteet." data-en-alt="Ahjo, the makerspace of Kiviruukki: an anvil with rays rising behind it."></figure>
@@ -161,7 +161,7 @@
  </div>
 </section>
 
-<section class="slide">
+<section class="slide" id="kiviruukin-lukion-kivijalka">
  <h2><l-t lang="fi">Kiviruukin lukion kivijalka</l-t><l-t lang="en">The foundation of Kiviruukki upper secondary school</l-t></h2>
  <div class="cols c46">
   <div class="stack">
@@ -179,7 +179,7 @@
  </div>
 </section>
 
-<section class="slide">
+<section class="slide" id="kiviruukin-lukiossa-kipinat">
  <h2><l-t lang="fi">Kiviruukin lukiossa kipinät kohtaavat</l-t><l-t lang="en">At Kiviruukki upper secondary school the sparks meet</l-t></h2>
  <div class="cols c46">
   <div class="stack">
@@ -197,7 +197,7 @@
  </div>
 </section>
 
-<section class="slide">
+<section class="slide" id="lahialueen-innovaatioekosysteemi">
  <h2><l-t lang="fi">Lähialueen innovaatioekosysteemi</l-t><l-t lang="en">The local innovation ecosystem</l-t></h2>
  <div class="main" style="justify-content:flex-start;gap:.6em">
   <div class="scroll">
@@ -232,7 +232,7 @@
  <p class="src"><l-t lang="fi">Lähde: <a href="https://admin.espoo.fi/sites/default/files/2025-02/Green%20Line%20Forum%20161224%20presentation_final.pdf">Green Line Espoo</a></l-t><l-t lang="en">Source: <a href="https://admin.espoo.fi/sites/default/files/2025-02/Green%20Line%20Forum%20161224%20presentation_final.pdf">Green Line Espoo</a></l-t></p>
 </section>
 
-<section class="slide">
+<section class="slide" id="kiviruukin-kyla">
  <h2><l-t lang="fi">Kiviruukin kylä</l-t><l-t lang="en">The Kiviruukki village</l-t></h2>
  <div class="main">
   <div class="village">

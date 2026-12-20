@@ -1,0 +1,2 @@
+command	min_ok_lines	note
+python scripts/test_oikotiet.py	400	16 units x 3 languages x 2 widths: 480+ ok lines today; work queue 83.7

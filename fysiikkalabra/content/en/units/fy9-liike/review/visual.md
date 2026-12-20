@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 88d0b27454005691
+CONTENT-HASH: 3161fbad21f12504
+
+Delta review of the changed tasks under B 312; the rest not re-judged.
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-1. [Minor] CSS ol.parts>li>.hints, 390 px: the three closed hints stack in one column at 390 px (three 40 px rows per part) instead of one row; readable, no overflow. Acceptable; optional shorter summaries would fit one row.
-2. [Minor] Open hint, 390 px: the box is narrow beside the part indent, so lines are short but formulas (including display $a=\frac{2x}{t^2}$ chains) are not clipped.
+None.
 
 ## Checked
-- Built fy9-liike; English page, cards s1, s3, s5, s8 (others by the same template; all eight measured) at 390 and 1280 px, hints closed and all 90 hints open. No page-level horizontal overflow (scrollWidth = viewport) in any state.
-- Row of closed hints, open hint box, formulas, reading order, language and typography of new texts: no defects.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+- Changed criterion text of fy9-liike (en): every number carries its unit in LaTeX with a thin space, decimal separator matches the language, formulas well formed, no clipped display blocks.
+- Wording of the changed criterion matches the other language versions and the model solution.
