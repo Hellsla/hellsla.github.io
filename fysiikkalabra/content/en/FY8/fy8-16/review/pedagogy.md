@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 3173073e37e807e5
+CONTENT-HASH: 929dbb3d4531f855
 
 ## Blocking
 (none)
 
 ## Polish
-- Each option now has a small graph beside its text. The graph shows the shape of the claim, so a student can choose by picking the matching picture; the `justify` step keeps the reasoning, so no change is needed. Keep the figure descriptions free of the answer's justification, as they are now.
+- The earlier Polish items (duplicate simulation box, dense paragraphs, balance of activities) are unchanged and not blocking. This delta did not touch them.
 
 ## Checked
-- Only the Ennusta activity changed; the figures are options of the same single prediction, which is still committed before the experiment reveals it (`reveal` unchanged).
-- Each option graph is legible in its 390 px capture, uses the same axes for every option and gives a reader without sight the same data through its description, without the answer.
-- Wrong options are plausible misconceptions; each figure matches its option text and each feedback repairs the misconception.
-- The correct option is not always in the same place across the lesson's options and is not visibly distinguished.
-
-- The experiment can still refute the prediction; the lesson path, workload and goals are unchanged.
+- Delta judged: two wording changes only, in lesson.md "The first nuclei" and in the exit ticket answer for the helium question. "The lightest nuclei (hydrogen to lithium)" replaces "the light nuclei".
+- The change is a repair. The old wording could lead a student to ask why helium-4 is not the most tightly bound of all, since iron is. The new wording names the range in which helium-4 wins and shows why the question stays inside Big Bang nucleosynthesis.
+- The lesson text and the exit-ticket model answer now agree. The exit ticket keeps its two core ideas (helium fraction, evidence for dark matter). Its model answer is still followable and gives nothing away before the student acts.
+- No numbers, figures, inquiry activities or simulation changed, so the earlier judgements of prediction, experiment, worked example and Tarkista stand.
+- The added parenthesis makes the sentence slightly longer in an already dense paragraph. This is acceptable, and the earlier split suggestion still applies.
