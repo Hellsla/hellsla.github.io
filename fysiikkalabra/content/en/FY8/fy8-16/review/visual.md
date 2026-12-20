@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 929dbb3d4531f855
+CONTENT-HASH: 981e0559e723dc36
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md, "The first nuclei": two parentheses in a row, "(hydrogen to lithium) (chapter ...)". Fix: "...the greatest of the lightest nuclei, hydrogen to lithium (chapter ...)".
-- [Minor] Experiment panel (outside this delta): the variable name "galaksi" is Finnish in the English page. Translate it to "galaxy".
+- [Minor] experiment koe-1 panel — the "Initial state" row reads "galaxy: galaxy 1" and the sim's "Assumptions of the model and explanation" link sits above "Assumptions of the model", which looks like a duplicate. This is not part of the delta, so it can wait.
 
 ## Checked
-- Delta (one clause in lesson.md, one phrase in the exit-ticket answer; the sim drawing change was passed in round 1). Opened fy8-16-theory-1280-2.png (the changed sentence in its paragraph, timeline figure above it), fy8-16-theory-1280-3.png (layout after it, figure 9 beside its text) and fy8-16-open-exit-1280.png (exit ticket, answers open).
-- The new wording is fluent. The exit-ticket answer matches the lesson text. Layout, maths and figures are intact, with no clipping.
+- Delta round 3: names.galaksi "galaksi" → "galaxy". I opened fy8-16-exp-koe-1-390-1 and -390-2 (Initial state, Varied, the readings table header and the galaxy selector label) and fy8-16-lab-1280 (the same panel on a laptop).
+- "galaxy" now shows in the Initial state line, the Varied line and the table header ("galaxy d (Mpc) Δλ (nm) z v (km/s)") in English. No Finnish word is left and nothing is clipped or overflowing.
+- The layout of the rest of the panel and the simulation survived the change.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
