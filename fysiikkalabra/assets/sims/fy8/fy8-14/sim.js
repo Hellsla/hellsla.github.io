@@ -118,6 +118,7 @@ new p5((p) => {
     sk = cw < 500 ? kk : 1; fh = cw < 500 ? Math.round(14 * kk) : 15;
     labels = [];
     p.background(...PAPER);
+    vfill(0, 0, 600, 400, [mix(PAPER, [255, 255, 255], 0.5), PAPER, PAPER.map((v) => v * 0.975)]);
     scanner(coin);
     lines(coin);
     photons(dt, coin);
@@ -129,25 +130,60 @@ new p5((p) => {
 
   // --- the gantry: the detector ring, the bed and the patient's cross-section (the tumour is not drawn) ---
   function scanner(coin) {
-    p.noStroke(); p.fill(...ALU); p.circle(CX, CY, 2 * (RR * K + 16));
-    p.fill(...GLASSC); p.circle(CX, CY, 2 * (RR * K - 4));
+    const cx = p.drawingContext, R0 = RR * K;
+    // the gantry: its soft shadow on the page, a brushed-metal housing lit from the upper left, the bore darkening towards its wall
+    shadow(CX, CY + R0 + 17, R0 - 14, 6, 0.15);
+    cx.save(); let g = cx.createLinearGradient(CX - R0, CY - R0, CX + R0, CY + R0);
+    g.addColorStop(0, rgba(mix(ALU, [255, 255, 255], 0.55), 1)); g.addColorStop(0.5, rgba(ALU, 1)); g.addColorStop(1, rgba(ALU.map((v) => v * 0.8), 1));
+    cx.fillStyle = g; cx.beginPath(); cx.arc(CX, CY, R0 + 16, 0, 2 * Math.PI); cx.fill();
+    g = cx.createRadialGradient(CX, CY, R0 * 0.55, CX, CY, R0 - 4);
+    g.addColorStop(0, rgba(mix(GLASSC, [255, 255, 255], 0.45), 1)); g.addColorStop(0.8, rgba(GLASSC, 1)); g.addColorStop(1, rgba(GLASSC.map((v) => v * 0.87), 1));
+    cx.fillStyle = g; cx.beginPath(); cx.arc(CX, CY, R0 - 4, 0, 2 * Math.PI); cx.fill(); cx.restore();
     const hmax = Math.max(1, ...hits);
     for (let d = 0; d < ND; d++) {
       const a0 = (d / ND) * 2 * Math.PI, a1 = ((d + 1) / ND) * 2 * Math.PI;
       const fl = flights.some((f) => f.age >= 0.32 && f.age < 0.6 && (coin ? (ev[f.k].d1 === d || ev[f.k].d2 === d) : ev[f.k].one === d));
       const lvl = coin ? 0 : hits[d] / hmax;
       const col = fl ? HEATC : [IRONC[0] + (HEATC[0] - IRONC[0]) * lvl, IRONC[1] + (HEATC[1] - IRONC[1]) * lvl, IRONC[2] + (HEATC[2] - IRONC[2]) * lvl];
-      p.fill(...col); p.stroke(...INKC); p.strokeWeight(1.5);
-      p.beginShape();
-      for (const [a, r] of [[a0 + 0.01, RR * K], [a1 - 0.01, RR * K], [a1 - 0.01, RR * K + 12], [a0 + 0.01, RR * K + 12]]) p.vertex(CX + r * Math.cos(a), CY + r * Math.sin(a));
-      p.endShape(p.CLOSE);
+      if (fl) halo(CX + (R0 + 6) * Math.cos((a0 + a1) / 2), CY + (R0 + 6) * Math.sin((a0 + a1) / 2), 17, HEATL, 0.9);   // a detector that has just fired glows
+      cx.save(); const dg = cx.createRadialGradient(CX, CY, R0, CX, CY, R0 + 12);                                    // a crystal block: its face towards the patient lighter
+      dg.addColorStop(0, rgba(mix(col, [255, 255, 255], 0.35), 1)); dg.addColorStop(0.45, rgba(col, 1)); dg.addColorStop(1, rgba(col.map((v) => v * 0.78), 1));
+      cx.fillStyle = dg; cx.strokeStyle = rgba(INKC, 1); cx.lineWidth = 1.5; cx.lineJoin = 'miter'; cx.beginPath();
+      [[a0 + 0.01, R0], [a1 - 0.01, R0], [a1 - 0.01, R0 + 12], [a0 + 0.01, R0 + 12]].forEach(([a, r], i) => (i ? cx.lineTo(CX + r * Math.cos(a), CY + r * Math.sin(a)) : cx.moveTo(CX + r * Math.cos(a), CY + r * Math.sin(a))));
+      cx.closePath(); cx.fill(); cx.stroke(); cx.restore();
     }
-    // bed and body
-    p.stroke(...INKC); p.strokeWeight(2); p.fill(...RULEC); p.rect(PX(-19), PY(11), 38 * K, 3 * K, 4);
-    p.strokeWeight(2.5); p.fill(...SKIN); p.ellipse(CX, CY, 2 * AB * K, 2 * BB * K);
-    p.strokeWeight(1.5); p.fill(...LUNG); p.ellipse(PX(-6.5), PY(-1.5), 9 * K, 12 * K); p.ellipse(PX(6.5), PY(-1.5), 9 * K, 12 * K);
-    p.fill(...BONE); p.circle(PX(0), PY(6.8), 4.4 * K); p.fill(...SKIN); p.circle(PX(0), PY(6.8), 1.6 * K);
-    p.fill(...BONE); p.ellipse(PX(0), PY(-7.5), 4 * K, 2.4 * K);
+    // bed and body: soft shadows, the body's tissues shaded as rounded forms; outlines and places as before
+    shadow(CX, PY(14) + 5, 19 * K, 5, 0.22);
+    cx.save(); cx.beginPath(); cx.roundRect(PX(-19), PY(11), 38 * K, 3 * K, 4); cx.clip();
+    vfill(PX(-19), PY(11), 38 * K, 3 * K, [mix(RULEC, [255, 255, 255], 0.45), RULEC, RULEC.map((v) => v * 0.82)]); cx.restore();
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(2); p.rect(PX(-19), PY(11), 38 * K, 3 * K, 4);
+    organ(CX, CY, AB * K, BB * K, SKIN, 2.5, 0.3, 0.86);
+    organ(PX(-6.5), PY(-1.5), 4.5 * K, 6 * K, LUNG, 1.5, 0.6, 0.9); organ(PX(6.5), PY(-1.5), 4.5 * K, 6 * K, LUNG, 1.5, 0.6, 0.9);
+    organ(PX(0), PY(6.8), 2.2 * K, 2.2 * K, BONE, 1.5, 0.55, 0.84); organ(PX(0), PY(6.8), 0.8 * K, 0.8 * K, SKIN, 1.5, 0.1, 0.9);
+    organ(PX(0), PY(-7.5), 2 * K, 1.2 * K, BONE, 1.5, 0.55, 0.84);
+  }
+  // an ellipse shaded from a highlight at the upper left to a darker rim, with the ink outline
+  function organ(x, y, rx, ry, col, sw, hi, lo) {
+    const cx = p.drawingContext; cx.save(); cx.translate(x, y); cx.scale(1, ry / rx);
+    const g = cx.createRadialGradient(-0.3 * rx, -0.35 * rx, 0.05 * rx, 0, 0, rx);
+    g.addColorStop(0, rgba(mix(col, [255, 255, 255], hi), 1)); g.addColorStop(0.6, rgba(col, 1)); g.addColorStop(1, rgba(col.map((v) => v * lo), 1));
+    cx.fillStyle = g; cx.beginPath(); cx.arc(0, 0, rx, 0, 2 * Math.PI); cx.fill(); cx.restore();
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(sw); p.ellipse(x, y, 2 * rx, 2 * ry);
+  }
+  const mix = (a, b, t) => a.map((v, i) => v + (b[i] - v) * t), rgba = (c, a) => `rgba(${c.map(Math.round).join(',')},${a})`;
+  function halo(x, y, r, col, a) {          // a soft glow that fades outwards
+    const c = p.drawingContext, g = c.createRadialGradient(x, y, 0, x, y, r);
+    g.addColorStop(0, rgba(col, a)); g.addColorStop(0.5, rgba(col, 0.6 * a)); g.addColorStop(1, rgba(col, 0));
+    c.save(); c.fillStyle = g; c.beginPath(); c.arc(x, y, r, 0, 2 * Math.PI); c.fill(); c.restore();
+  }
+  function shadow(x, y, rx, ry, a) {        // a soft shadow on the page
+    const c = p.drawingContext; c.save(); c.translate(x, y); c.scale(1, ry / rx);
+    const g = c.createRadialGradient(0, 0, rx * 0.1, 0, 0, rx); g.addColorStop(0, rgba(INKC, a)); g.addColorStop(1, rgba(INKC, 0));
+    c.fillStyle = g; c.beginPath(); c.arc(0, 0, rx, 0, 2 * Math.PI); c.fill(); c.restore();
+  }
+  function vfill(x, y, w, hh, stops) {      // a rectangle shaded from top to bottom
+    const c = p.drawingContext, g = c.createLinearGradient(x, y, x, y + hh);
+    stops.forEach((s, i) => g.addColorStop(i / (stops.length - 1), rgba(s, 1))); c.fillStyle = g; c.fillRect(x, y, w, hh);
   }
 
   // --- lines of response: the last 120 recorded pairs, the newest brightest ---
@@ -172,14 +208,18 @@ new p5((p) => {
       if (f.age > 0.6) continue;
       keep.push(f);
       const e = ev[f.k];
-      if (f.age < 0.08) { p.fill(255, 255, 255, 230); p.circle(PX(e.x), PY(e.y), 14 * (1 - f.age / 0.08) + 4); }
+      if (f.age < 0.08) { const r = 7 * (1 - f.age / 0.08) + 2; halo(PX(e.x), PY(e.y), 2.2 * r, HEATL, 0.7); p.noStroke(); p.fill(255, 255, 255, 230); p.circle(PX(e.x), PY(e.y), 2 * r); }   // the annihilation flash
       if (f.age < 0.32) {
         const q = f.age / 0.32;
         for (const [s, d] of [[e.s1, e.d1], [e.s2, e.d2]]) {
           if (!coin && d !== e.one && q > 0.9) continue;
           const x = e.x + s * q * e.ux, y = e.y + s * q * e.uy;
-          p.fill(HEATL[0], HEATL[1], HEATL[2], 170); p.circle(PX(x - 1.2 * Math.sign(s) * e.ux), PY(y - 1.2 * Math.sign(s) * e.uy), 8);
-          p.fill(...HEATC); p.circle(PX(x), PY(y), 7);
+          const c = p.drawingContext, bk = Math.min(3.2, Math.abs(s) * q), xt = PX(x - bk * Math.sign(s) * e.ux), yt = PY(y - bk * Math.sign(s) * e.uy);
+          if (bk > 0.05) { c.save(); const tg = c.createLinearGradient(PX(x), PY(y), xt, yt); tg.addColorStop(0, rgba(HEATL, 0.9)); tg.addColorStop(1, rgba(HEATL, 0));   // a fading trail behind the photon
+            c.strokeStyle = tg; c.lineWidth = 6; c.lineCap = 'round'; c.beginPath(); c.moveTo(PX(x), PY(y)); c.lineTo(xt, yt); c.stroke(); c.restore(); }
+          halo(PX(x), PY(y), 8, HEATL, 0.8);
+          c.save(); const bg = c.createRadialGradient(PX(x) - 1.2, PY(y) - 1.2, 0.3, PX(x), PY(y), 3.5); bg.addColorStop(0, rgba(mix(HEATC, [255, 255, 255], 0.6), 1)); bg.addColorStop(0.6, rgba(HEATC, 1)); bg.addColorStop(1, rgba(HEATC.map((v) => v * 0.85), 1));
+          c.fillStyle = bg; c.beginPath(); c.arc(PX(x), PY(y), 3.5, 0, 2 * Math.PI); c.fill(); c.restore();
         }
       }
     }
@@ -197,6 +237,8 @@ new p5((p) => {
       }
       pg.updatePixels(); pgDirty = false;
     }
+    const sc = p.drawingContext; sc.save(); const sg = sc.createLinearGradient(0, IY + G * IC, 0, IY + G * IC + 7);                // the screen's soft shadow on the page
+    sg.addColorStop(0, rgba(INKC, 0.22)); sg.addColorStop(1, rgba(INKC, 0)); sc.fillStyle = sg; sc.fillRect(IX + 4, IY + G * IC, G * IC - 8, 7); sc.restore();
     p.noSmooth(); p.image(pg, IX, IY, G * IC, G * IC); p.smooth();
     p.noFill(); p.stroke(...INKC); p.strokeWeight(2); p.rect(IX, IY, G * IC, G * IC);
     const XI = (x) => IX + (x + 20.5) * IC, YI = (y) => IY + (20.5 - y) * IC;      // y up in the image
