@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 478dee97f769a3a0
+CONTENT-HASH: 641e3722fe15f3af
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] first Pysähdy block — the paragraph and figure directly above already state that an oblique force has a lever arm shorter than $d$, so the answer is nearly a repeat; works as an immediate recall check, but a question on the $\alpha=0$ case would add more.
-
-## Vanhan sisällön löydökset
-- none
+- [Minor] sim at 1280 px (sim-1280, sim-t100-1280) — the chart title "Yritykset" sits at the top right edge of the canvas and touches the fullscreen button's lower rim — move the title a few px down or left.
+- [Minor] sim at 1280 px — the lever-arm label $r$ lies on the wrench handle's lower edge and, with the white rim, reads slightly cramped — nudge the label about 6 px below the handle.
 
 ## Checked
-- selita-390-2 and selita-390-3 (all three Pysähdy blocks, closed state, 390 px) and theory-1280-2 (fi); selita-390-2 for fi. Blocks render as a distinct tinted card with green bar, label, question and a Vastaus/Answer summary; maths (units, decimal comma, case endings, minus sign) set correctly; no clipping. Opened answers are not in the captures; check_layout (360 px, opened) is ok. Placement after the explaining paragraph/figure is sensible; the numeric block does not repeat the worked example (0,35 m, 240 N, 65 degrees).
+- fy5-1-sim-390 (t0), sim-t50-390, sim-1280, sim-t100-1280, intro-1280 (new hero picture).
+- Delta: the new lighting (steel gradients, shadows, white rims under the arrow, arm and arc, plot-area paper, soft shadow at the picture edge) leaves the force arrow, $\overline{F}$, $M$, $d$, $r$ and $\alpha$ readable at both widths. Force stays red, the point on the chart stays a green marker and the current setting a red cross. The readout is LaTeX with units. No clipping and no overflow. The four webp pictures are teacher-approved; I saw the hero only. Text unchanged.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4
