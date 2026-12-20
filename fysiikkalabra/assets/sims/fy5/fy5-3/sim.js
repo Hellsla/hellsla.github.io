@@ -111,12 +111,20 @@ new p5((p) => {
     const { cx, cy, z } = G, X = (xm) => cx + xm * z, Y = (ym) => cy - ym * z;
     const pw = G.pw, ph = narrow ? 584 : 400;
     grect(0, 0, pw, ph, [[208, 230, 251], [238, 245, 249]]);
-    const c = p.drawingContext; c.save();                               // the ice inside the boards
+    const c = p.drawingContext; c.save();                               // the boards' shadow on the ground outside
+    const Ro = FENCE * z + 24 * sk, og = c.createRadialGradient(cx + 2 * sk, cy + 4 * sk, FENCE * z + 6 * sk, cx + 2 * sk, cy + 4 * sk, Ro);
+    og.addColorStop(0, 'rgba(31,41,51,0.2)'); og.addColorStop(1, 'rgba(31,41,51,0)'); c.fillStyle = og;
+    c.beginPath(); c.arc(cx + 2 * sk, cy + 4 * sk, Ro, 0, 2 * Math.PI); c.fill();   // the ice inside the boards
     const gr = c.createRadialGradient(cx - 40 * sk, cy - 50 * sk, 10, cx, cy, FENCE * z);
     gr.addColorStop(0, '#ffffff'); gr.addColorStop(1, '#eef5f9'); c.fillStyle = gr;
     c.beginPath(); c.arc(cx, cy, FENCE * z, 0, 2 * Math.PI); c.fill(); c.restore();
     p.stroke(165, 216, 255); p.strokeWeight(1.5 * sk);
     for (const [a, b, l] of [[-0.9, 1.4, 1.1], [0.6, -1.7, 0.9], [-2.0, -0.6, 0.7], [1.9, 1.2, 0.8]]) p.line(X(a), Y(b), X(a + l), Y(b - 0.15));
+    p.stroke(165, 216, 255, 120); p.strokeWeight(1 * sk);                // fainter skate marks
+    for (const [a, b, l, h] of [[-2.6, 1.9, 0.8, 0.3], [0.9, 2.6, 0.9, -0.2], [-1.2, -2.5, 1.0, 0.25], [1.4, -0.4, 0.7, -0.3], [-0.2, 0.5, 0.6, 0.2]]) p.line(X(a), Y(b), X(a + l), Y(b - h));
+    c.save(); const ig = c.createRadialGradient(cx, cy, FENCE * z - 16 * sk, cx, cy, FENCE * z);   // the boards' shadow on the ice
+    ig.addColorStop(0, 'rgba(31,41,51,0)'); ig.addColorStop(1, 'rgba(31,41,51,0.1)'); c.fillStyle = ig;
+    c.beginPath(); c.arc(cx, cy, FENCE * z, 0, 2 * Math.PI); c.fill(); c.restore();
     p.noFill(); p.stroke(255); p.strokeWeight(10 * sk); p.circle(cx, cy, 2 * FENCE * z + 8 * sk);   // the boards
     p.stroke(...INKC); p.strokeWeight(2 * sk); p.circle(cx, cy, 2 * FENCE * z); p.circle(cx, cy, 2 * FENCE * z + 16 * sk);
     // the path
@@ -133,20 +141,27 @@ new p5((p) => {
     if (rel) {
       p.stroke(...MUTEDC); p.strokeWeight(1.5 * sk); p.drawingContext.setLineDash([5 * sk, 5 * sk]);
       p.line(X(rel.x), Y(rel.y), X(now.x), Y(now.y)); p.drawingContext.setLineDash([]);
-      p.stroke(...MUTEDC); p.strokeWeight(2.5 * sk); p.line(cx, cy, X(rel.x * 0.35), Y(rel.y * 0.35));
+      string(cx, cy, X(rel.x * 0.35), Y(rel.y * 0.35));
     } else {
-      p.stroke(...MUTEDC); p.strokeWeight(2.5 * sk); p.line(cx, cy, X(now.x), Y(now.y));
+      string(cx, cy, X(now.x), Y(now.y));
       const mx = (cx + X(now.x)) / 2, my = (cy + Y(now.y)) / 2, sp = Math.hypot(now.vx, now.vy);
       lab('$r$', mx - now.vx / sp * fh * 0.9, my + now.vy / sp * fh * 0.9 + fh * 0.36, 'c', MUTEDC);
     }
+    p.noStroke(); p.fill(31, 41, 51, 45); p.circle(cx + 1.5 * sk, cy + 2.5 * sk, 14 * sk);     // the stake: its shadow, a glint
     p.fill(108, 117, 125); p.stroke(...INKC); p.strokeWeight(2 * sk); p.circle(cx, cy, 12 * sk);
+    p.noStroke(); p.fill(255, 255, 255, 130); p.circle(cx - 1.6 * sk, cy - 1.8 * sk, 3.5 * sk);
     // the puck and its velocity
-    p.fill(...INKC); p.noStroke(); p.circle(X(now.x), Y(now.y), 20 * sk);
+    const qx = X(now.x), qy = Y(now.y);
+    p.noStroke(); p.fill(31, 41, 51, 45); p.circle(qx + 2 * sk, qy + 3.5 * sk, 21 * sk);       // its shadow on the ice
+    p.fill(...INKC); c.save(); const pg = c.createRadialGradient(qx - 4 * sk, qy - 5 * sk, 1, qx, qy, 10 * sk);   // rubber lit from the upper left
+    pg.addColorStop(0, 'rgb(96,106,118)'); pg.addColorStop(0.55, 'rgb(31,41,51)'); pg.addColorStop(1, 'rgb(22,30,38)'); c.fillStyle = pg;
+    p.circle(qx, qy, 20 * sk); c.restore();
     p.noFill(); p.stroke(138, 150, 163); p.strokeWeight(2 * sk); p.circle(X(now.x), Y(now.y), 12 * sk);
+    p.stroke(255, 255, 255, 140); p.strokeWeight(1.2 * sk); p.arc(qx, qy, 16 * sk, 16 * sk, Math.PI * 1.1, Math.PI * 1.45);
     if (phase !== 'loppu') {
       const sp = Math.hypot(now.vx, now.vy), len = Math.max(14 * sk, sp * A), ux = now.vx / sp, uy = -now.vy / sp;
       const x0 = X(now.x) + ux * 11 * sk, y0 = Y(now.y) + uy * 11 * sk;
-      vArrow(x0, y0, ux * len, uy * len, BLUE, 3.5 * sk);
+      vArrow(x0, y0, ux * len, uy * len, BLUE, 3.5 * sk, false, true);
       const lx = Math.min(pw - fh, Math.max(fh, x0 + ux * (len + fh * 0.9))), ly = Math.min(ph - 4, Math.max(fh * 1.2, y0 + uy * (len + fh * 0.9) + fh * 0.36));
       lab('$\\overline{v}$', lx, ly, 'c', BLUE);
     }
@@ -167,6 +182,12 @@ new p5((p) => {
     const fV = Math.round(fh * (narrow ? 1.25 : 1.15));       // the vector labels; the title and Δt keep the base size
     const { L } = G;
     const tx0 = narrow ? 14 : 392, ty0 = narrow ? 584 + fh * 1.4 : 14 + fh;
+    const c = p.drawingContext, eg = 9 * sk;                             // the panel: paper, and the rink's soft shadow on its edge
+    if (narrow) grect(0, 584, 600, G.H - 584, [[255, 255, 255], [250, 248, 242]]); else grect(G.pw, 0, 600 - G.pw, 400, [[255, 255, 255], [250, 248, 242]]);
+    c.save(); const sh = narrow ? c.createLinearGradient(0, 584, 0, 584 + eg) : c.createLinearGradient(G.pw, 0, G.pw + eg, 0);
+    sh.addColorStop(0, 'rgba(31,41,51,0.12)'); sh.addColorStop(1, 'rgba(31,41,51,0)'); c.fillStyle = sh;
+    if (narrow) c.fillRect(0, 584, 600, eg); else c.fillRect(G.pw, 0, eg, 400);
+    c.restore();
     lab(__('muutos'), tx0, ty0, 'l', INKC);
     lab('$\\Delta t = \\tfrac{T}{12}$', tx0, ty0 + fh * 2, 'l', MUTEDC);
     fh = fV;
@@ -177,16 +198,15 @@ new p5((p) => {
     const bx = [0, L * u1[0], L * u2[0]], by = [0, L * u1[1], L * u2[1]];
     const ox = G.ox - (Math.min(...bx) + Math.max(...bx)) / 2, oy = G.oy - (Math.min(...by) + Math.max(...by)) / 2;
     const a1 = [ox + L * u1[0], oy + L * u1[1]], a2 = [ox + L * u2[0], oy + L * u2[1]];
-    p.noStroke(); p.fill(...INKC); p.circle(ox, oy, 7 * sk);
     if (dv / v < 1e-6) {
-      vArrow(ox, oy, L * u2[0], L * u2[1], BLUE, 3.5 * sk);
+      vArrow(ox, oy, L * u2[0], L * u2[1], BLUE, 3.5 * sk, false, true); dot(ox, oy);
       lab('$\\overline{v}_1 = \\overline{v}_2$', a2[0] + u2[0] * fh * 1.2, a2[1] + u2[1] * fh * 1.2 + fh * 0.36, 'c', BLUE);
       lab('$\\Delta\\overline{v} = 0$', tx0, ty0 + fh * 4, 'l', INKC);
       return;
     }
-    vArrow(ox, oy, L * u1[0], L * u1[1], BLUE, 3.5 * sk);
-    vArrow(ox, oy, L * u2[0], L * u2[1], BLUE, 3.5 * sk);
-    vArrow(a1[0], a1[1], a2[0] - a1[0], a2[1] - a1[1], INKC, 3 * sk, true);
+    vArrow(ox, oy, L * u1[0], L * u1[1], BLUE, 3.5 * sk, false, true);
+    vArrow(ox, oy, L * u2[0], L * u2[1], BLUE, 3.5 * sk, false, true);
+    vArrow(a1[0], a1[1], a2[0] - a1[0], a2[1] - a1[1], INKC, 3 * sk, true, true); dot(ox, oy);
     lab('$\\overline{v}_1$', a1[0] + u1[0] * fh * 0.9, a1[1] + u1[1] * fh * 0.9 + fh * 0.36, 'c', BLUE);
     lab('$\\overline{v}_2$', a2[0] + u2[0] * fh * 0.9, a2[1] + u2[1] * fh * 0.9 + fh * 0.36, 'c', BLUE);
     const mx = (a1[0] + a2[0]) / 2, my = (a1[1] + a2[1]) / 2, md = Math.hypot(mx - ox, my - oy);
@@ -194,12 +214,20 @@ new p5((p) => {
   }
 
   // an arrow from (x, y) along (dx, dy) px with a filled head
-  function vArrow(x, y, dx, dy, col, w, small) {
+  const dot = (x, y) => { p.stroke(255, 255, 255, 215); p.strokeWeight(1.5 * sk); p.fill(...INKC); p.circle(x, y, 7 * sk); p.noStroke(); };   // the vectors' common starting point
+  // the string: a dark edge, the cord, a light strand
+  function string(x0, y0, x1, y1) {
+    for (const [col, wgt] of [[[74, 82, 92], 3.6 * sk], [MUTEDC, 2.5 * sk], [[206, 212, 220], 0.9 * sk]]) { p.stroke(...col); p.strokeWeight(wgt); p.line(x0, y0, x1, y1); }
+  }
+  function vArrow(x, y, dx, dy, col, w, small, rim) {
     const L = Math.hypot(dx, dy); if (L < 0.5) return;
     const ux = dx / L, uy = dy / L, H = Math.min((small ? 10 : 12) * sk, L * 0.6), x2 = x + dx, y2 = y + dy, a = Math.atan2(uy, ux);
+    if (rim) { p.stroke(255, 255, 255, 215); p.strokeWeight(w + 2.4 * sk); p.line(x, y, x2 - H * 0.8 * ux, y2 - H * 0.8 * uy); }   // a white rim
     p.stroke(...col); p.strokeWeight(w); p.line(x, y, x2 - H * 0.8 * ux, y2 - H * 0.8 * uy);
-    p.noStroke(); p.fill(...col);
+    if (rim) { p.stroke(255, 255, 255, 215); p.strokeWeight(1.2 * sk); p.strokeJoin(p.MITER); } else p.noStroke();
+    p.fill(...col);
     p.triangle(x2, y2, x2 - H * Math.cos(a - 0.42), y2 - H * Math.sin(a - 0.42), x2 - H * Math.cos(a + 0.42), y2 - H * Math.sin(a + 0.42));
+    p.strokeJoin(p.ROUND); p.noStroke();
   }
   // every canvas text: its ink box pushed to simState.labels (canvas coordinates)
   function lab(s, x, y, align, col) {
