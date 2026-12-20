@@ -760,8 +760,77 @@
           "id": "cases",
           "title": "Space industry cases",
           "text": [
-            "Real companies work on the same physics as your project. Each case has facts from a public source, one physics question (a) and one question about your own project (b). Facts are checked on the date shown; news about a company can change after that date. Mentioning a company is not a recommendation. Your teacher tells you whether to answer the questions in your Mission Log."
+            "Real companies work on the same physics as your project. Each case has facts from a public source, one physics question (a) and one question about your own project (b). Facts are checked on the date shown; news about a company can change after that date. Mentioning a company is not a recommendation. A statement from a company's own page is the company's claim: the table below sorts the main statements by who says them. Your teacher tells you whether to answer the questions in your Mission Log."
           ]
+        },
+        {
+          "type": "taulukko",
+          "id": "case-claims",
+          "title": "Who says it?",
+          "caption": "The main statements of the cases, by who says them. Status checked 2026-12-12. “No” means only that these sources do not check it; it does not mean the statement is wrong.",
+          "head": [
+            "Company",
+            "Statement",
+            "Said by",
+            "Independent check in this page's sources?"
+          ],
+          "rows": [
+            [
+              "ICEYE",
+              "First SAR microsatellite; first SAR satellite under $100\\,\\text{kg}$; data by day, by night and through cloud",
+              "ICEYE (press release)",
+              "Not checked independently here. The ESA page explains how SAR works; it does not confirm these statements."
+            ],
+            [
+              "SpaceX",
+              "First soft landing of a stage from an orbital launch (21 Dec 2015); a stage flown again (30 Mar 2017)",
+              "Space.com (news reports)",
+              "Yes: reported by a news site, not by SpaceX's own pages."
+            ],
+            [
+              "Rocket Lab",
+              "Electric-pump-fed engine; $37\\,\\text{kW}$ in two small motors; payload of $200$ to $300\\,\\text{kg}$",
+              "Wikipedia",
+              "No: a secondary source, not read on Rocket Lab's own pages."
+            ],
+            [
+              "SpinLaunch",
+              "Ten suborbital flight tests; kinetic acceleration without a rocket engine",
+              "SpinLaunch (company website)",
+              "No: the company alone."
+            ],
+            [
+              "Isar Aerospace",
+              "Second Spectrum flight reached orbit (5 Sep 2026) with six CubeSats",
+              "ESA",
+              "Yes: a space agency says it."
+            ],
+            [
+              "Astroscale",
+              "Distance of about $50\\,\\text{m}$ from the debris on 23 May 2024",
+              "JAXA (press release)",
+              "Yes: an agency page, not the company's."
+            ],
+            [
+              "Astroscale",
+              "Approach to $15\\,\\text{m}$ and a fly-around",
+              "Wikipedia",
+              "No: not read on Astroscale's page, and the Wikipedia page has a conflict-of-interest notice."
+            ],
+            [
+              "Kuva Space",
+              "Hyperfield satellites launched on 16 Aug 2024 and 23 Jun 2025",
+              "Wikipedia",
+              "No: a secondary source; its own references were not read."
+            ],
+            [
+              "Varda Space",
+              "W-5 capsule: launch, return, entry at about $8\\,\\text{km/s}$, ablative heat shield, a Navy payload",
+              "Varda (company pages)",
+              "No: the company alone."
+            ]
+          ],
+          "open": false
         },
         {
           "type": "teksti",
