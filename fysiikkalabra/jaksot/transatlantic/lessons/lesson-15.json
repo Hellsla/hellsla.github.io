@@ -277,7 +277,8 @@
     "Is every picture and every table your own, or does it have a credit line and a link?",
     "Is every sentence in your own words, with a quotation mark and a source where you quote?",
     "Has each author agreed that this text may go forward, and do guardians' permissions exist where the school needs them? Ask your teacher.",
-    "Can the author still change or withdraw the text before publication?"
+    "Can the author still change or withdraw the text before publication?",
+    "If an AI tool helped with the article, does it carry an AI use statement (which tool, what for, how you checked it), as your teacher instructed? Did any name, photo or other personal data go into an AI tool? It must not."
    ],
    "ordered": true,
    "lead": "Answer each with yes or not yet. (Not yet is not a failure: it shows what to change.)"
