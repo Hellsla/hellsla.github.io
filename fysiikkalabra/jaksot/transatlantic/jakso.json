@@ -320,17 +320,23 @@
         },
         {
           "type": "kuva",
-          "id": "moon-photo",
-          "file": "orientale-basin.webp",
-          "width": 1100,
-          "height": 1100,
-          "alt": "Grey photograph of the Moon's surface covered in craters of all sizes. In the middle, a bullseye pattern of rings surrounds a small dark plain. At the top right the surface fades into shadow.",
-          "caption": "Orientale basin on the Moon, a ring of mountains about 900 kilometres across, seen by an orbiting spacecraft. Lesson 2 compares such places with Earth.",
+          "id": "orlando-night",
+          "file": "florida-at-night.webp",
+          "width": 1400,
+          "height": 933,
+          "variants": [
+            {
+              "file": "florida-at-night-700.webp",
+              "width": 700
+            }
+          ],
+          "alt": "Night photograph of the Florida peninsula taken from space, with the curved edge of Earth and a thin green glow of the atmosphere at the top. Bright orange clusters of city lights are labelled Orlando in the middle, Tampa on the left coast, Miami at the south-east tip and Jacksonville in the north. A line of lights runs along the east coast past Cocoa Beach.",
+          "caption": "Florida at night, photographed from the International Space Station. Orlando is the bright patch in the middle of the peninsula, and Cocoa Beach lies on the coast beside Cape Canaveral and the Kennedy Space Center. A partner school in Orlando is hoped for but not yet confirmed.",
           "credit": {
-            "text": "Orientale Basin, mosaic of images from NASA's Lunar Reconnaissance Orbiter, 20 October 2017. Credit: NASA/GSFC/Arizona State University. Source: NASA Science. Resized, shown in greyscale. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States; NASA is acknowledged as the source.",
-            "url": "https://science.nasa.gov/resource/orientale-basin/"
-          },
-          "size": "small"
+            "short": "NASA Earth Observatory",
+            "text": "Florida at Night, astronaut photograph ISS041-E-74232, taken on 13 October 2014 by the Expedition 41 crew on the International Space Station. Provided by the ISS Crew Earth Observations Facility and the Earth Science and Remote Sensing Unit, NASA Johnson Space Center; published by NASA Earth Observatory on 17 November 2014. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States and may be used for educational purposes; NASA is acknowledged as the source. Changes: resized and converted to WebP; the city labels are part of the original. Checked 20 December 2026.",
+            "url": "https://science.nasa.gov/earth/earth-observatory/florida-at-night-84737/"
+          }
         },
         {
           "type": "kuva",
