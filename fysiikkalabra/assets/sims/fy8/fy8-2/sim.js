@@ -74,7 +74,9 @@ new p5((p) => {
     if (p.__H !== G.H) { p.__H = G.H; p.resizeCanvas(600, G.H); setTimeout(() => p.redraw(), 0); return; }
     labels = [];
     p.background(255);
-    p.noStroke(); p.fill(...PAPERC); p.rect(0, 0, 600, G.rl - 22 * (narrow ? 1.4 : 1));
+    const pb = G.rl - 22 * (narrow ? 1.4 : 1);
+    vgrad(0, 0, 600, pb, [[0, [250, 247, 239]], [0.6, PAPERC], [1, [238, 232, 218]]]);
+    vgrad(0, pb, 600, 7 * sk, [[0, [31, 41, 51, 0.10]], [1, [31, 41, 51, 0]]]);
     diagram(S);
     apparatus(S);
     spectrum(S);
@@ -91,13 +93,14 @@ new p5((p) => {
     p.stroke(...MUTEDC); p.strokeWeight(1.5 * sk); p.drawingContext.setLineDash([6 * sk, 5 * sk]); p.line(xl, Y(0), xr, Y(0)); p.drawingContext.setLineDash([]);
     for (let k = 1; k <= 6; k++) {
       const sel = S.valid && (k === S.ny || k === S.na);
+      if (sel) { p.stroke(255, 255, 255, 200); p.strokeWeight(7.5 * sk); p.line(xl, Y(En(k)), xr, Y(En(k))); }
       p.stroke(...(sel ? INKC : MUTEDC)); p.strokeWeight((sel ? 3.5 : 2) * sk); p.line(xl, Y(En(k)), xr, Y(En(k)));
     }
     const yc = (E) => Y(E) + 0.36 * fh;
     lab('$0$', G.elab, yc(0), 'r');
-    if (G === WIDE) lab('$-1{,}51$', G.elab, yc(En(3)), 'r');   // on a phone the readout gives it: no room beside 0
-    lab('$-3{,}40$', G.elab, yc(En(2)), 'r');
-    lab('$-13{,}6$', G.elab, yc(En(1)), 'r');
+    if (G === WIDE) lab('$-1' + DEC + '51$', G.elab, yc(En(3)), 'r');   // on a phone the readout gives it: no room beside 0
+    lab('$-3' + DEC + '40$', G.elab, yc(En(2)), 'r');
+    lab('$-13' + DEC + '6$', G.elab, yc(En(1)), 'r');
     lab('$n = 1$', G.nlab, yc(En(1)), 'l');
     lab('$n = 2$', G.nlab, yc(En(2)), 'l');
     lab('$n = 3$', G.nlab, yc(En(3)) + 2 * sk, 'l');
@@ -107,14 +110,18 @@ new p5((p) => {
     const down = S.mode === 'emissio';
     // the transition arrow: down for emission, up for absorption, drawn once the jump has happened
     const a0 = down ? yU : yL, a1 = down ? yL : yU;
+    const d = down ? 1 : -1;
+    if (jumped()) {   // a white edge under the finished arrow
+      p.stroke(255, 255, 255, 220); p.strokeWeight(7 * sk); p.line(xa, a0, xa, a1 + (down ? -10 : 10) * sk);
+      p.strokeWeight(3 * sk); p.strokeJoin(p.ROUND); p.fill(255); p.triangle(xa, a1, xa - 7 * sk, a1 - d * 14 * sk, xa + 7 * sk, a1 - d * 14 * sk);
+    }
     p.stroke(...col, jumped() ? 255 : 90); p.strokeWeight(4 * sk);
     p.line(xa, a0, xa, a1 + (down ? -10 : 10) * sk);
     p.noStroke(); p.fill(...col, jumped() ? 255 : 90);
-    const d = down ? 1 : -1;
     p.triangle(xa, a1, xa - 7 * sk, a1 - d * 14 * sk, xa + 7 * sk, a1 - d * 14 * sk);
     // the electron: on the start level before the jump, on the end level after it
     const yE = down ? (jumped() ? yL : yU) : (jumped() ? yU : yL);
-    p.fill(...COLDC); p.stroke(255); p.strokeWeight(2 * sk); p.circle(xa + 26 * sk, yE, 12 * sk);
+    ball(xa + 26 * sk, yE, 6 * sk, COLDC, 2 * sk);
   }
 
   // the apparatus in local coordinates (u 0–300, v 0–190), scaled by bs
@@ -122,22 +129,35 @@ new p5((p) => {
   function apparatus(S) {
     const s = G.bs, em = S.mode === 'emissio', col = S.valid ? lineColour(S.lam) : MUTEDC;
     // spectroscope: a box with a slit
-    p.fill(...IRONC); p.stroke(...INKC); p.strokeWeight(2 * sk); p.rect(U(210), V(60), 76 * s, 50 * s, 5 * s);
+    ground(U(248), V(116), 50 * s);
+    vgrad(U(210), V(60), 76 * s, 50 * s, [[0, [150, 158, 166]], [0.25, IRONC], [1, [78, 86, 94]]], 5 * s);
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(2 * sk); p.rect(U(210), V(60), 76 * s, 50 * s, 5 * s);
+    p.stroke(255, 255, 255, 90); p.strokeWeight(1.5 * s); p.line(U(216), V(64), U(280), V(64));
     p.fill(...INKC); p.noStroke(); p.rect(U(210) - 3 * s, V(78), 6 * s, 14 * s);
-    p.fill(...ALU); p.rect(U(262), V(68), 16 * s, 34 * s, 3 * s);
+    vgrad(U(262), V(68), 16 * s, 34 * s, [[0, [228, 233, 238]], [0.5, ALU], [1, [160, 170, 180]]], 3 * s);
     lab('$\\text{' + __('spektroskooppi') + '}$', U(248), V(140), 'c');
     if (em) {
       // a glowing hydrogen tube
-      p.fill(...HOTL); p.stroke(...INKC); p.strokeWeight(2 * sk); p.rect(U(20), V(70), 120 * s, 30 * s, 15 * s);
-      p.fill(...IRONC); p.rect(U(8), V(76), 14 * s, 18 * s, 2 * s); p.rect(U(138), V(76), 14 * s, 18 * s, 2 * s);
+      ground(U(80), V(116), 78 * s);
+      halo(U(80), V(85), 86 * s, 0.36, HOTL, 0.5);
+      vgrad(U(20), V(70), 120 * s, 30 * s, [[0, [250, 214, 206]], [0.45, [255, 236, 230]], [0.55, HOTL], [1, [226, 140, 130]]], 15 * s);
+      p.noFill(); p.stroke(...INKC); p.strokeWeight(2 * sk); p.rect(U(20), V(70), 120 * s, 30 * s, 15 * s);
+      p.stroke(255, 255, 255, 190); p.strokeWeight(2.5 * s); p.line(U(36), V(75.5), U(124), V(75.5));
+      for (const u0 of [8, 138]) {
+        vgrad(U(u0), V(76), 14 * s, 18 * s, [[0, [150, 158, 166]], [0.3, IRONC], [1, [78, 86, 94]]], 2 * s);
+        p.noFill(); p.stroke(...INKC); p.strokeWeight(2 * sk); p.rect(U(u0), V(76), 14 * s, 18 * s, 2 * s);
+      }
       lab('$\\text{' + __('kaasu_kuuma') + '}$', U(80), V(140), 'c');
     } else {
       // a lamp, a white beam, a cell of gas: cold when the atoms start in the ground state, hot otherwise
-      p.noStroke(); p.fill(255, 255, 255, 230); p.rect(U(40), V(78), 170 * s, 14 * s);
-      p.fill(...HEATL); p.stroke(...INKC); p.strokeWeight(2 * sk); p.circle(U(30), V(85), 30 * s);
-      p.fill(...GLASSC); p.stroke(...INKC); p.rect(U(90), V(58), 70 * s, 54 * s, 6 * s);
-      p.noStroke(); p.fill(...COLDC);
-      for (const [a, b] of [[102, 70], [120, 96], [138, 74], [148, 100], [110, 88], [132, 64]]) p.circle(U(a), V(b), 5 * s);
+      ground(U(125), V(118), 46 * s); ground(U(30), V(104), 20 * s);
+      halo(U(30), V(85), 30 * s, 1, HEATL, 0.55);
+      vgrad(U(40), V(78), 170 * s, 14 * s, [[0, [255, 255, 255, 0.55]], [0.5, [255, 255, 255, 0.96]], [1, [255, 255, 255, 0.55]]]);
+      ball(U(30), V(85), 15 * s, HEATL, 0); p.noFill(); p.stroke(...INKC); p.strokeWeight(2 * sk); p.circle(U(30), V(85), 30 * s);
+      vgrad(U(90), V(58), 70 * s, 54 * s, [[0, [248, 252, 254, 0.9]], [0.4, [238, 245, 249, 0.82]], [1, [216, 229, 238, 0.9]]], 6 * s);
+      p.noFill(); p.stroke(...INKC); p.strokeWeight(2 * sk); p.rect(U(90), V(58), 70 * s, 54 * s, 6 * s);
+      p.stroke(255, 255, 255, 210); p.strokeWeight(2.5 * s); p.line(U(98), V(63), U(126), V(63));
+      for (const [a, b] of [[102, 70], [120, 96], [138, 74], [148, 100], [110, 88], [132, 64]]) ball(U(a), V(b), 2.5 * s, COLDC, 0);
       lab('$\\text{' + __('lamppu') + '}$', U(30), V(140), 'c');
       lab('$\\text{' + __(S.na === 1 ? 'kaasu_kylma' : 'kaasu_kuuma') + '}$', U(125), V(140) + (G === WIDE ? 0 : 1.5 * fh), 'c');   // a row lower on a phone
     }
@@ -149,10 +169,10 @@ new p5((p) => {
     if (!em && !jumped()) u = 46 + phase / 0.45 * 70;
     if (u !== null) {
       const v = 85, Lw = 34;
-      p.noFill(); p.stroke(...col); p.strokeWeight(3 * sk); p.beginShape();
-      for (let i = 0; i <= 30; i++) { const t = i / 30; p.vertex(U(u + t * Lw), V(v + 6 * Math.sin(t * 2 * Math.PI * 2.5))); }
-      p.endShape();
-      p.noStroke(); p.fill(...col);
+      const wave = () => { p.beginShape(); for (let i = 0; i <= 30; i++) { const t = i / 30; p.vertex(U(u + t * Lw), V(v + 6 * Math.sin(t * 2 * Math.PI * 2.5))); } p.endShape(); };
+      p.noFill(); p.strokeJoin(p.ROUND); p.stroke(...INKC, 60); p.strokeWeight(5.5 * sk); wave();   // a thin dark edge: the packet shows on the white beam too
+      p.stroke(...col); p.strokeWeight(3 * sk); wave();
+      p.stroke(...INKC, 60); p.strokeWeight(1.2 * sk); p.fill(...col);
       p.triangle(U(u + Lw + 10), V(v), U(u + Lw), V(v - 6), U(u + Lw), V(v + 6));
     }
     lab('$hf$', U(em ? 180 : 70), V(48), 'c');
@@ -165,7 +185,8 @@ new p5((p) => {
     lab('$\\text{' + __('nakyva') + '}$', X(565), G.rl, 'c');
     lab('$\\text{IR}$', X(830), G.rl, 'c');
     const c = p.drawingContext;
-    if (em) { p.noStroke(); p.fill(...INKC); p.rect(sx0, st, sx1 - sx0, sh); }
+    vgrad(sx0 + 3 * sk, st + sh, sx1 - sx0 - 6 * sk, 6 * sk, [[0, [31, 41, 51, 0.16]], [1, [31, 41, 51, 0]]]);   // the strip's shadow on the page
+    if (em) vgrad(sx0, st, sx1 - sx0, sh, [[0, [44, 56, 68]], [0.35, INKC], [1, [20, 27, 34]]]);
     else {
       c.save(); const gr = c.createLinearGradient(sx0, 0, sx1, 0);
       for (let l = lo; l <= hi; l += 10) { const [r, g, b] = continuum(l); gr.addColorStop((l - lo) / (hi - lo), `rgb(${r},${g},${b})`); }
@@ -177,10 +198,13 @@ new p5((p) => {
     // the lines of the transitions tried in this mode; beyond 900 nm an arrow at the edge
     for (const lam of seen[S.mode].values()) {
       const x = X(Math.min(lam, hi)), w = 4 * sk;
+      if (em && lam <= hi) { const lc = lineColour(lam); c.save(); const gg = c.createLinearGradient(x - 3 * w, 0, x + 3 * w, 0);   // a glow round a bright line
+        gg.addColorStop(0, `rgba(${lc.join(',')},0)`); gg.addColorStop(0.5, `rgba(${lc.join(',')},0.38)`); gg.addColorStop(1, `rgba(${lc.join(',')},0)`); c.fillStyle = gg; c.fillRect(x - 3 * w, st, 6 * w, sh); c.restore(); }
       if (em) { p.noStroke(); p.fill(...lineColour(lam)); } else { p.noStroke(); p.fill(...INKC); }
       if (lam <= hi) p.rect(x - w / 2, st, w, sh);
       else { p.triangle(sx1 + 12 * sk, st + sh / 2, sx1 + 2 * sk, st + sh / 2 - 8 * sk, sx1 + 2 * sk, st + sh / 2 + 8 * sk); }
     }
+    vgrad(sx0, st, sx1 - sx0, sh * 0.3, [[0, [255, 255, 255, em ? 0.10 : 0.22]], [1, [255, 255, 255, 0]]]);   // a sheen along the top
     p.noFill(); p.stroke(...INKC); p.strokeWeight(2 * sk); p.rect(sx0, st, sx1 - sx0, sh);
     // the current transition's marker under the strip
     if (S.valid) {
@@ -205,6 +229,25 @@ new p5((p) => {
   }
   const lineColour = (lam) => (lam >= 380 && lam <= 750 ? wl(lam) : ALU);
   const continuum = (lam) => (lam < 380 ? [150, 156, 168] : lam > 750 ? [96, 100, 108] : wl(lam));
+
+  // --- drawing helpers (graphics only) ---
+  const rgba = (c) => (c.length > 3 ? `rgba(${c[0]},${c[1]},${c[2]},${c[3]})` : `rgb(${c[0]},${c[1]},${c[2]})`);
+  function vgrad(x, y, w, h, stops, r) {   // a rectangle filled top to bottom
+    const c = p.drawingContext; c.save(); const g = c.createLinearGradient(0, y, 0, y + h);
+    for (const [t, col] of stops) g.addColorStop(t, rgba(col));
+    c.fillStyle = g; c.beginPath(); if (r) c.roundRect(x, y, w, h, r); else c.rect(x, y, w, h); c.fill(); c.restore();
+  }
+  function halo(x, y, r, squash, col, a) {   // a soft glow
+    const c = p.drawingContext; c.save(); c.translate(x, y); c.scale(1, squash); const g = c.createRadialGradient(0, 0, r * 0.15, 0, 0, r);
+    g.addColorStop(0, rgba([...col, a])); g.addColorStop(1, rgba([...col, 0])); c.fillStyle = g; c.beginPath(); c.arc(0, 0, r, 0, 2 * Math.PI); c.fill(); c.restore();
+  }
+  const ground = (x, y, r) => halo(x, y, r, 0.12, INKC, 0.2);   // a device's shadow on the table
+  function ball(x, y, r, col, edge) {   // a sphere lit from the upper left, on a white edge when edge > 0
+    const c = p.drawingContext; c.save(); const g = c.createRadialGradient(x - 0.35 * r, y - 0.35 * r, 0.1 * r, x, y, r);
+    g.addColorStop(0, rgba(col.map((v) => Math.round(v + (255 - v) * 0.65)))); g.addColorStop(0.55, rgba(col)); g.addColorStop(1, rgba(col.map((v) => Math.round(v * 0.78))));
+    c.fillStyle = g; c.beginPath(); c.arc(x, y, r, 0, 2 * Math.PI); c.fill();
+    if (edge) { c.strokeStyle = 'rgb(255,255,255)'; c.lineWidth = edge; c.stroke(); } c.restore();
+  }
 
   function lab(s, x, y, align, col) {
     p.textStyle(p.NORMAL); p.textAlign(p.LEFT, p.BASELINE); p.textSize(fh);
