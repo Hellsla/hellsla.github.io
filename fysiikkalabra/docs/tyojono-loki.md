@@ -568,3 +568,9 @@ Uusi jaettu lohko `kuvapiste` (`scripts/jaksot.py`, `templates/site.css`, `test_
 ## 100. FY9 Teoriatiivistelmä vihkoihin (2026-12-18, PR #1556, opettaja 2026-12-17 "sopii, julkaistaan a4, vain suomeksi"; B 490 tekstit)
 Vihkot-sivulla oma Kertausvihko-osio: opettajan valmis A4-PDF (`booklets/FY9-kertaus-fi.pdf`, 28 sivua) julkaistaan sellaisenaan `site/vihkot/`-kansioon, vain suomenkielisellä sivulla (en ja fi-easy eivät näytä). Kirjaus `booklets/kertaus.json` (koko ja sha256); `scripts/booklets.py` `check()` hyväksyy tiedoston ja hylkää muutetun; `test_home.py` odottaa osion vain fi-sivulle. Ei nidontatiedostoja (B 315). Ohje `docs/briefs/fy9-teoriatiivistelma/`.
 
+
+## 98.9 TSC: yrittäjyyskasvatus (2026-12-20, PR #1656)
+L11: canvas seitsemään laatikkoon (Limitations, Next step Benefitsin ja Impactin tilalle), kahdeksan kysymystä taulukkona, "ei tarvitse olla yritys", osa "Company claim or confirmed fact?", tarkistuskysymys 4; sivulle Mission Projects taulukko "Who says it?" (väitteet ja kuka ne sanoo). Tekstit `docs/audits/2026-12-20-tsc-yrittajyys/README.md`. Tapausten nykytilatarkistus verkosta jää 98.18:lle.
+
+## 98.10 TSC: tekoälyn pedagoginen käyttö (2026-12-20, PR #1664)
+Mission D: sanataulukko "Six words that are not the same", osa "Using an AI tool in Mission D" (apuväline opettajan ohjeiden mukaan, paikallinen toteutus, vertailu ja viisi arviointiperustetta, AI use statement); D1–D3 rajoite- ja tarvikerivit, D1 ja D3 arviointiaskel ja kriteeri; L15 lupalistan rivi. Tekstit `docs/audits/2026-12-20-tsc-tekoaly/README.md`. Ei jaettuja tiedostoja.
