@@ -113,7 +113,7 @@ new p5((p) => {
     grect(0, 0, pw, ph, [[208, 230, 251], [238, 245, 249]]);
     const c = p.drawingContext; c.save();                               // the boards' shadow on the ground outside
     const Ro = FENCE * z + 24 * sk, og = c.createRadialGradient(cx + 2 * sk, cy + 4 * sk, FENCE * z + 6 * sk, cx + 2 * sk, cy + 4 * sk, Ro);
-    og.addColorStop(0, 'rgba(31,41,51,0.2)'); og.addColorStop(1, 'rgba(31,41,51,0)'); c.fillStyle = og;
+    og.addColorStop(0, 'rgba(31,41,51,0.14)'); og.addColorStop(1, 'rgba(31,41,51,0)'); c.fillStyle = og;
     c.beginPath(); c.arc(cx + 2 * sk, cy + 4 * sk, Ro, 0, 2 * Math.PI); c.fill();   // the ice inside the boards
     const gr = c.createRadialGradient(cx - 40 * sk, cy - 50 * sk, 10, cx, cy, FENCE * z);
     gr.addColorStop(0, '#ffffff'); gr.addColorStop(1, '#eef5f9'); c.fillStyle = gr;
