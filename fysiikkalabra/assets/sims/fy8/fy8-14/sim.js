@@ -95,13 +95,19 @@ new p5((p) => {
     sync(N);
     const c = selCase.value(), T = TUM[c];
     // the brightest pixel, its distance from the nearest tumour, the share of lines within 1 cm of the first tumour
-    // pixels equally bright share the maximum: the reading is their centre of gravity, not the first in scan order
-    let m = 0, sx = 0, sy = 0, cnt = 0;
+    // pixels equally bright share the maximum: the reading is the one nearest to their centre of gravity (a real pixel
+    // with the most hits), not the first in scan order
+    let m = 0, ks = [];
     for (let k = 0; k < G * G; k++) {
-      if (img[k] > m) { m = img[k]; sx = 0; sy = 0; cnt = 0; }
-      if (img[k] === m) { sx += -20 + (k % G); sy += -20 + Math.floor(k / G); cnt++; }
+      if (img[k] > m) { m = img[k]; ks = []; }
+      if (img[k] === m) ks.push(k);
     }
-    const xs = cnt ? sx / cnt : -20, ys = cnt ? sy / cnt : -20;
+    let cgx = 0, cgy = 0;
+    for (const k of ks) { cgx += k % G; cgy += Math.floor(k / G); }
+    cgx /= ks.length; cgy /= ks.length;
+    let km = ks[0], kd = Infinity;
+    for (const k of ks) { const d = (k % G - cgx) ** 2 + (Math.floor(k / G) - cgy) ** 2; if (d < kd) { kd = d; km = k; } }
+    const xs = -20 + (km % G), ys = -20 + Math.floor(km / G);
     const ok = coin && N > 0;
     let err = -1, share = 0;
     if (ok && T.length) {

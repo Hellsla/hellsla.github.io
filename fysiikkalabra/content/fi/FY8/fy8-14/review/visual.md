@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f42b8f406c0d91fc
+CONTENT-HASH: 7aa55bc252ee4052
 
 ## Blocking
 (none)
@@ -8,10 +8,8 @@ CONTENT-HASH: f42b8f406c0d91fc
 (none)
 
 ## Checked
-- Delta (inquiry.json: Pohdinta hook text and the shortened fourth Pohjatiedot item). Opened stage-herata-390 and intro-1280.
-- Pohdinta: the new sentence "Sokerin radioaktiivinen aine lähettää positroneja, ja kun positroni kohtaa elektronin, ne tuhoutuvat ja syntyy kaksi lähes vastakkaisiin suuntiin lähtevää $511\,\text{keV}$:n fotonia" reads fluently, the quantity renders as one KaTeX formula with the case ending, the paragraph stays a readable length, question remains last.
-- Pohjatiedot at 1280 px: the shortened item "Beeta plus -hajoamisessa ytimestä lähtee positroni, elektronin vastahiukkanen" and its chapter link render cleanly; three-column layout intact, no clipping.
-- Figures unchanged: not re-judged.
+- Delta (sim.js graphics: gradient gantry, page shading, centre-of-gravity readout; seed change). Opened the before/after sheet fy8-14-ennen-jalkeen.png (360, 390, 1280 px, five states), fy8-14-lab-1280, fy8-14-sim-390, fy8-14-sim-t100-1280.
+- Ring, detectors, patient, bed, lines, hot detector pairs and the image stay clear; the new shading adds depth without hiding lines or labels. Axis labels, N readout and the gamma label stay LaTeX and unclipped. The readout "(5, 4) cm" renders in KaTeX. Controls and closed boxes intact. Figures and text unchanged: not re-judged.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

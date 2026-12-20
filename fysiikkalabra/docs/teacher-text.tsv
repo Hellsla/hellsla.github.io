@@ -64,3 +64,7 @@ date	lang	id	file	before	after	source
 2026-11-28	en	fy7-10	content/en/FY7/fy7-10/inquiry.json	f915b8d87a8e2dc2	6a7ccf658806c1e1	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
 2026-11-28	en	fy8-1	content/en/FY8/fy8-1/inquiry.json	07f2d55eca128af5	96b624499e36ccd4	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
 2026-11-28	en	fy5-2	content/en/FY5/fy5-2/exercises/exercises.json	05c14c53733cb691	9fa063c41e20c656	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-20	fi	fy8-14	content/fi/FY8/fy8-14/inquiry.json	8c32930193396022	326f50e30782c229	opettaja 2026-12-20 "Hyväksyn kaikki", B 510 hyvaksynnat.md (kohdat 1-4 ja sim-spec 5)
+2026-12-20	fi	fy8-14	lessons/FY8/fy8-14/sim-spec.md	bc6612e91113bc43	ecf67525d6f4cbee	opettaja 2026-12-20 "Hyväksyn kaikki", B 510 hyvaksynnat.md (kohdat 1-4 ja sim-spec 5)
+2026-12-20	en	fy8-14	content/en/FY8/fy8-14/inquiry.json	f6e9edf6f5299721	e005915b19b333e0	opettaja 2026-12-20 "Hyväksyn kaikki", B 510 hyvaksynnat.md (kohdat 1-4 ja sim-spec 5)
+2026-12-20	fi-easy	fy8-14	content/fi-easy/FY8/fy8-14/inquiry.json	6712b216f78e3ff1	939e08a8f284369e	opettaja 2026-12-20 "Hyväksyn kaikki", B 510 hyvaksynnat.md (kohdat 1-4 ja sim-spec 5)

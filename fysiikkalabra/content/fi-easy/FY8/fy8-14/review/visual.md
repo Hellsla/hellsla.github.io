@@ -1,21 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 868a48c752966a77
+CONTENT-HASH: 1f423e4edd6a13ac
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] sim canvas, detector halo — at 390 px the glow of a fired detector is faint on the paper background; it still reads through the orange crystal colour, so no change is needed unless the teacher wants it stronger.
+- [Minor] theory-1280-2 — the photo of the PET-CT scanner floats beside the table's source line and the next heading, leaving a tall empty gap around "Isotooppikuvaus" — place the photo after the paragraph on PET (shared build behaviour, fix in the component if at all).
+- [Minor] fig-2 (röntgen) — the "luu" leader line is short and the two bone circles are small at 390 px — a slightly larger label gap would help.
+- [Minor] fig-6 — the label "luu" sits close to the y-axis; the curve labels are otherwise clear — optional nudge to the right.
 
 ## Checked
-- Delta: only sim.js changed (gradients, shadows, halos, photon trails; no label, layout or text change).
-- Opened the before/after contact sheet fy8-14-ennen-jalkeen.png (360, 390 and 1280 px; all five states: start, running, N=200, N=2000, single photons).
-- Opened fy8-14-sim-t50-390 and fy8-14-sim-t50-1280 for the simulation with its controls and readout.
-- Places, sizes, outlines and colours of the gantry, bed, body, lungs, spine and detector ring are unchanged. The shading adds depth only.
-- The detector colour scale (iron to heat) still reads, and the hit detectors stay distinct from the rest.
-- The image panel, the axis labels in LaTeX, the $N$ readout and the $\gamma$: $511\,\text{keV}$ label are unchanged and legible. The new shadow under the screen does not clip. Controls and readout below are intact.
-- Colour conventions are kept: the photon orange stays the one meaning (energy), with no clash with the force, velocity or acceleration colours.
-- Figures 1–6 and the text are unchanged and were not re-judged.
+- contact-1; the before/after sheet of the simulation graphics (360/390/1280 px, all five states).
+- fig-1…fig-6 at 390 px (hero, x-ray, PET, radiotherapy, thickness gauge, attenuation graph).
+- top-390, intro-1280, theory-1280-2, example-390-1.
+- sim-1280, sim-t100-390 (running state, controls, readout, closed boxes).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4

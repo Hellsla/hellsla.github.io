@@ -148,20 +148,21 @@ def pet_stats(case, n):
         for j in range(G):
             for i in range(G):
                 if abs((-20 + i - x) * uy - (-20 + j - y) * ux) < HALF: img[j * G + i] += 1
-    mx = max(img); ks = [k for k in range(G * G) if img[k] == mx]       # equally bright pixels: their centre of gravity
-    xs = sum(-20 + k % G for k in ks) / len(ks); ys = sum(-20 + k // G for k in ks) / len(ks)
+    mx = max(img); ks = [k for k in range(G * G) if img[k] == mx]       # equally bright pixels: the one nearest to their centre of gravity
+    cx = sum(k % G for k in ks) / len(ks); cy = sum(k // G for k in ks) / len(ks)
+    k = min(ks, key=lambda k: ((k % G - cx) ** 2 + (k // G - cy) ** 2, k)); xs, ys = -20 + k % G, -20 + k // G
     T = TUM[case]
     err = min(math.hypot(xs - p, ys - q) for p, q in T) if T else -1
     nk = sum(1 for (x, y, ux, uy) in ev if T and abs((T[0][0] - x) * uy - (T[0][1] - y) * ux) < 1.0)
     return xs, -ys, err, 100 * nk / n
 
 
-# Seed 13 was chosen as a typical run (brightest spot = centre of gravity of equally bright pixels): over seeds 1-100 the
+# Seed 13 was chosen as a typical run (brightest spot = the equally bright pixel nearest to their centre of gravity): over seeds 1-100 the
 # median distance is 3,8 cm at N = 10, 1,8 cm at 20 and 1,0 cm at 50, 80 % of runs are within 1,5 cm at N = 50 and 99 % at N = 150 ("kymmeniä koinsidensseja").
 for N in (10, 20, 50, 200, 1000):                            # koe-1: one tumour at (5, 3) cm
     xs, ys, err, share = pet_stats(1, N)
     a[f"koe1-N{N}-x"], a[f"koe1-N{N}-y"], a[f"koe1-N{N}-virhe"], a[f"koe1-N{N}-osuus"] = xs, ys, err, share
-# 10: (6, 1) 4,1 cm, 30 %; 20: (5,5; 1,5) 1,6 cm, 20 %; 50: (5, 4) 1,0 cm, 30 %; 200: (5, 3) 0 cm, 32 %; 1000: (5, 3) 0 cm, 28,4 %
+# 10: (6, 1) 4,1 cm, 30 %; 20: (5, 4) 1,0 cm, 20 %; 50: (5, 4) 1,0 cm, 30 %; 200: (5, 3) 0 cm, 32 %; 1000: (5, 3) 0 cm, 28,4 %
 xs, ys, err, share = pet_stats(2, 1000)
 a["koe-2tum-N1000-x"], a["koe-2tum-N1000-y"] = xs, ys        # (5, 3): the first tumour is the brighter one
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))
