@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 0e582a1017bfbb11
+CONTENT-HASH: bf4fde7dad987c82
 
 ## Blocking
 (none)
@@ -8,7 +8,7 @@ CONTENT-HASH: 0e582a1017bfbb11
 (none)
 
 ## Checked
-- Delta (English page; only sim.js drawing code changed: gradients, shaded poles, round copper wire, white-edged arrows and field lines, table shadow). Opened this language's sim-390 and sim-1280 and, from the shared extra captures, jalkeen-alku-1280, jalkeen-I4-a90-1280, jalkeen-I-neg-a45-390, jalkeen-a0-390; the Finnish lab-1280 (sim beside the experiment) for layout. Labels, S/N, $\overline{B}$, $\alpha$, $\overline{F}$ (red) and $I$ (violet) keep their positions and read clearly; force red, current violet, field green stay distinct; readout and the scale display are legible (white on dark glass); no clipping, overlap or overflow at 390 or 1280. The simulation text is unchanged, so the language's wording is untouched. The graphics are richer but stay restrained, with no physics, control or label change.
+- Delta (English page; only the two options of the "Wire in the field" select changed). Opened sim-390 and sim-1280: the select shows "5.0 cm" with a decimal point, matching the readout line "l = 5.0 cm" and the balance display; no clipping, overlap or overflow at 390 or 1280; labels, S/N, B, alpha, controls and layout unchanged from the passed version.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 5 · accessibility 4

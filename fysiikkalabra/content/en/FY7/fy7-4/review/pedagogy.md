@@ -1,19 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 0e582a1017bfbb11
+CONTENT-HASH: bf4fde7dad987c82
 
 ## Blocking
 (none)
 
 ## Polish
-- inquiry.json kertaus-kentta feedback — "Today this field is used to explain…" reads as a literal translation — "This field also explains, later in this chapter, why two current-carrying wires attract or repel each other."
-- sim.js top view at α = 0° — the wire hides the arrowhead of the field line it lies on (extra-…-jalkeen-a0-1280.png) — optional: draw that arrow beside the wire.
+- inquiry.json `koe-1` / `koe-2` "locked" lists `l` while the sim select offers "2.5 cm" and "5.0 cm"; fine, but the conclusion only uses 5.0 cm, so magnet B and 2.5 cm are unused. Optional: one line inviting a comparison (B and l proportionality) would use the controls.
+- lesson.md "Common misconception" is one paragraph of about 115 words with three misconceptions; splitting into three short items would read better on a phone.
 
 ## Checked
-- Path: prior chapters (charge in B-field, field of a wire) lead to F = IlB sin(alpha), wires, motor, speaker; hook answered in reflect/model answer.
-- Predictions 1 and 2 are refutable in the current balance; experiments lock the other variables, min 4 / min 2 before reveal; feedback cites model values only after commitment.
-- Simulation, all extra after captures (alku, a0, I4 a90, I-neg a45 at 390 and 1280): force arrow, current symbol and F dot/cross match the right-hand rule (B left, I into page, F up, scale up); text only labels and values.
-- Redraw (gradients, shadows, white edges) adds no clutter, colours keep meaning (red F, violet I, green B) and every arrow is labelled; no physics, controls or positions changed.
-- Worked example has 7 stages; solutions in LaTeX symbolic first; exit ticket tests the core formula and the direction rule.
-- Math tokens identical across fi, en and fi-easy.
-- English: terms (commutator, voice coil, current loop, radial field) consistent; reading level suits the audience; same staging as Finnish.
-- Read line by line in English: hook, recall item, both predictions (titles, prompts, every option and its feedback), sim howto/model/calc, Experiment 1 and 2 (titles match what varies and what is locked), conclusion model and criteria, reflect, Find the error, jump-lead task (hints, mistakes, solution), checks 1-3, exit ticket; no mistranslation, term slip or answer disclosed before commitment found; east x north = up checked.
+- Full review, round 2; only change is the select options in lang/en.json. fy7-4-sim-390.png shows "5.0 cm" and fy7-4-sim-1280.png "5.0 cm" with a decimal point; the readout line "l = 5.0 cm" agrees; no decimal comma on the English sim.
+- Learning path: hook, optional recall of the wire field, two predictions that the current-balance experiments can refute (each option's feedback cites model values and repairs its misconception), conclusion with the force and B calculation.
+- Experiments vary one quantity with the others locked; the zero reading is recorded first, so the prediction can be refuted.
+- Simulation has few controls with usage, model and calculation text behind closed boxes; the lead text is short.
+- Theory has six figures placed after their paragraphs; the worked example has seven stages, each with one step; the solutions follow the seven-part model.
+- Find-the-error, transfer task (jump leads) with three hints and mistake feedback, three checks and a two-question exit ticket test the core ideas.
+- Workload fits one lesson; optional items keep the core path short.
+- Exercises are not judged here (reviewed apart).
