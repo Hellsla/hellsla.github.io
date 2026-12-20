@@ -18,13 +18,15 @@ date	lesson	course	agent	stage	model	effort	mode	round	tokens	input	output	cache
 2026-12-07T20:24Z	fy4-10	FY4	science-reviewer	review	claude-opus-5-5		batch/7	1	45119	3	695	36684	7737	7900	8	50	8		0.0599	transcript	4839c2ecdae8
 2026-12-07T20:24Z	fy4-10	FY4	science-reviewer	review	claude-opus-5-5		batch/7	1	35237	2	534	26043	8658	8798	6	38	6		0.0592	transcript	abeb4e14ecc3
 2026-12-07T20:24Z	fy4-10	FY4	orchestrator	orchestrate	claude-sonnet-5-5		session/7	1	8003296	77	9102	7802627	191490	54178	214	34415	158		2.4177	transcript	22f1403c099e
-2026-12-20T19:03Z	fy4-10	FY4	science-reviewer	review	claude-opus-5-5	medium	full	1	125113	8	4181	29682	91242	101440	3	44	3		0.5458	transcript	69d57cd48126
-2026-12-20T19:03Z	fy4-10	FY4	pedagogy-reviewer	review	claude-sonnet-5-5	medium	full	1	324973	16	4288	258014	62655	69795	7	42	8		0.2512	transcript	c3d973faf5a7
-2026-12-20T19:03Z	fy4-10	FY4	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	306984	18	2917	248646	55403	63159	7	34	11		0.2174	transcript	5d6eba3595c5
-2026-12-20T19:03Z	fy4-10	FY4	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	259601	16	2897	211793	44895	52818	7	31	11		0.1836	transcript	e33f8e7a0f3a
-2026-12-20T19:03Z	fy4-10	FY4	pedagogy-reviewer	review	claude-sonnet-5-5	medium	full	1	367784	16	4397	287315	76056	76644	7	44	9		0.2916	transcript	d1b23dd82852
-2026-12-20T19:03Z	fy4-10	FY4	science-reviewer	review	claude-opus-5-5	medium	full	1	306887	12	4830	211623	90422	97256	5	53	7		0.5911	transcript	184fb8b5c09e
-2026-12-20T19:03Z	fy4-10	FY4	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	151195	14	1824	98951	50406	51047	5	21	10		0.1641	transcript	107df2f9199c
-2026-12-20T19:03Z	fy4-10	FY4	science-reviewer	review	claude-opus-5-5	medium	full	1	730731	20	9950	618512	102249	109348	9	106	14		0.8340	transcript	98cb5e9da8c6
-2026-12-20T19:03Z	fy4-10	FY4	pedagogy-reviewer	review	claude-sonnet-5-5	medium	full	1	372194	16	4647	292160	75371	82344	7	44	10		0.2934	transcript	c362c7c98e80
-2026-12-20T19:03Z	fy4-10	FY4	orchestrator	orchestrate	claude-sonnet-5-5		session	1	3227484	53	6779	3155775	64877	136725	28	3996	32		0.9586	transcript	39bd555ae982
+2026-12-20T20:50Z	fy4-10	FY4	science-reviewer	review	claude-opus-5-5	medium	full	1	550823	16	9289	439408	102110	109167	7	96	9		0.7843	transcript	69d57cd48126
+2026-12-20T20:50Z	fy4-10	FY4	pedagogy-reviewer	review	claude-sonnet-5-5	medium	full	1	324973	16	4288	258014	62655	69795	7	42	8		0.2512	transcript	c3d973faf5a7
+2026-12-20T20:50Z	fy4-10	FY4	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	306984	18	2917	248646	55403	63159	7	34	11		0.2174	transcript	5d6eba3595c5
+2026-12-20T20:50Z	fy4-10	FY4	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	259601	16	2897	211793	44895	52818	7	31	11		0.1836	transcript	e33f8e7a0f3a
+2026-12-20T20:50Z	fy4-10	FY4	pedagogy-reviewer	review	claude-sonnet-5-5	medium	full	1	367784	16	4397	287315	76056	76644	7	44	9		0.2916	transcript	d1b23dd82852
+2026-12-20T20:50Z	fy4-10	FY4	science-reviewer	review	claude-opus-5-5	medium	full	1	706217	20	8088	603730	94379	101532	9	90	11		0.7545	transcript	184fb8b5c09e
+2026-12-20T20:50Z	fy4-10	FY4	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	151195	14	1824	98951	50406	51047	5	21	10		0.1641	transcript	107df2f9199c
+2026-12-20T20:50Z	fy4-10	FY4	science-reviewer	review	claude-opus-5-5	medium	full	1	730731	20	9950	618512	102249	109348	9	106	14		0.8340	transcript	98cb5e9da8c6
+2026-12-20T20:50Z	fy4-10	FY4	pedagogy-reviewer	review	claude-sonnet-5-5	medium	full	1	372194	16	4647	292160	75371	82344	7	44	10		0.2934	transcript	c362c7c98e80
+2026-12-20T20:50Z	fy4-10	FY4	orchestrator	orchestrate	claude-sonnet-5-5		session	1	7139828	102	14464	7030436	94826	166744	54	10412	59		1.9302	transcript	39bd555ae982
+2026-12-20T20:50Z	fy4-10	FY4	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	157718	12	1880	104387	51439	52148	5	21	10		0.1683	transcript	b14249e3bd78
+2026-12-20T20:50Z	fy4-10	FY4	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	150721	12	1792	99027	49890	50562	5	21	10		0.1625	transcript	14a54819689d
