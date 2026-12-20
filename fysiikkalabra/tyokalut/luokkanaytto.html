@@ -282,6 +282,9 @@ button:hover{filter:brightness(.975)}
 .calc-body{flex:1;min-height:0;position:relative;overflow:hidden;background:#f5f5f5}
 /* Abicus has a fixed layout (416 × 616): shown at that size and scaled to fit the card */
 .calc-frame{position:absolute;left:50%;top:0;width:416px;height:616px;border:0;background:#f5f5f5;transform-origin:top center}
+/* Kysely: Ruukkikyselyn esittäjän sivu kehyksessä (oma palvelu, ks. POLL_URL) */
+.poll-body{flex:1;min-height:0;position:relative;overflow:hidden;background:#f4f1ea}
+.poll-frame{position:absolute;inset:0;width:100%;height:100%;border:0;background:#f4f1ea}
 
 .clock-widget{container-type:size}
 .clock-body{flex:1;display:grid;place-items:center;text-align:center;padding:4cqh 3cqw}
@@ -472,6 +475,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
         <button class="bg-btn" data-bg="pink" title="Marjapuuro-tausta">◉</button>
       </div>
       <button class="widget-toggle" data-widget="calc" title="Laskin (L)">Laskin</button>
+      <button class="widget-toggle" data-widget="poll" title="Kysely (K)">Kysely</button>
       <button id="langBtn" title="In English">EN</button>
       <button class="pink" id="fullscreenBtn">Koko näyttö</button>
     </div>
@@ -671,6 +675,11 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       <div class="calc-body" id="calcBody"><iframe class="calc-frame" id="calcFrame" title="Abicus-laskin" data-src="lib/abicus/index.html"></iframe></div>
       <div class="card-resize" title="Muuta kokoa vetämällä"></div>
     </section>
+    <section class="card calc poll" id="poll" data-card="poll" aria-label="Kysely">
+      <div class="card-bar"><span class="card-grip">⠿ Kysely</span><button class="card-close" title="Sulje kysely" aria-label="Sulje kysely">×</button></div>
+      <div class="poll-body"><iframe class="poll-frame" id="pollFrame" title="Kysely" allow="clipboard-write" referrerpolicy="no-referrer"></iframe></div>
+      <div class="card-resize" title="Muuta kokoa vetämällä"></div>
+    </section>
   </main>
   <dialog class="ui-dialog" id="uiDialog">
     <form method="dialog">
@@ -717,6 +726,8 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     "Yönsininen tausta": "Navy background",
     "Marjapuuro-tausta": "Pink background",
     "Laskin (L)": "Calculator (L)",
+    "Kysely (K)": "Poll (K)",
+    "Kysely": "Poll",
     "Laskin": "Calculator",
     "Koko näyttö": "Full screen",
     "Nimeä taulu uudelleen": "Rename board",
@@ -877,6 +888,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     "Etunimi": "First name",
     "⠿ Laskin · Abicus": "⠿ Calculator · Abicus",
     "Sulje laskin": "Close calculator",
+    "Sulje kysely": "Close poll",
     "Peruuta": "Cancel",
     "Tyhjennetäänkö taulu?": "Clear the board?",
     "Teksti, kaavat, kuvat ja piirrokset poistetaan.": "Text, equations, images and drawings will be deleted.",
@@ -1959,14 +1971,20 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     calcFrame.style.transform = `translateX(-50%) scale(${k})`;
   }
   new ResizeObserver(fitCalc).observe(calcBody);
-  const cardEls = {clock:$('#widget-clock'), timer:$('#widget-timer'), wheel:$('#wheel'), calc:$('#calc')};
+  const cardEls = {clock:$('#widget-clock'), timer:$('#widget-timer'), wheel:$('#wheel'), calc:$('#calc'), poll:$('#poll')};
+  // Kysely (Ruukkikysely): oma palvelu; esittäjän sivu ladataan vasta, kun kortti avataan
+  const POLL_URL = 'https://ruukkikysely.lauri-k-hellsten.workers.dev';
+  // osallistujat liittyvät Ruukkitaulun omalla sivulla (tyokalut/kysely/), joten QR-koodissa näkyy Ruukkitaulun osoite
+  const POLL_JOIN = 'https://ruukkilab.fi/tyokalut/kysely/';
+  const pollFrame = $('#pollFrame');
   const CARD_DEFAULTS = {
     clock:{x:73, y:11, w:25, h:26, open:true},
     timer:{x:70, y:40, w:28, h:48, open:true},
     calc:{x:52, y:11, w:21, h:66, open:false},
+    poll:{x:3, y:4, w:70, h:90, open:false},
     wheel:{x:38, y:4, w:60, h:92, open:false}
   };
-  const CARD_MIN = {clock:[170,100], timer:[330,360], calc:[180,260], wheel:[300,380]};
+  const CARD_MIN = {clock:[170,100], timer:[330,360], calc:[180,260], wheel:[300,380], poll:[340,360]};
   let cardState = {};
   try{ cardState = JSON.parse(localStorage.getItem('kiviruukki.cards') || '{}'); }catch(_){ cardState = {}; }
   // the page opens clean: every card starts hidden (position and size are remembered)
@@ -1991,6 +2009,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     const y = Math.min(Math.max(0, st.y / 100 * H), H - h);
     Object.assign(el.style, {left: x + 'px', top: y + 'px', width: w + 'px', height: h + 'px'});
     if (k === 'calc' && !calcFrame.src) calcFrame.src = calcFrame.dataset.src; // load Abicus on first open
+    if (k === 'poll' && !pollFrame.src) pollFrame.src = POLL_URL + '/host?join=' + encodeURIComponent(POLL_JOIN);
   }
   function storeCard(k){
     const el = cardEls[k], W = workspace.clientWidth, H = workspace.clientHeight;
@@ -2015,6 +2034,21 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     }
   }
   function toggleCard(k){ setCard(k, !cardState[k].open); }
+  // Kyselyn onnenpyöränappi lähettää nimet tai vastaukset: ne tulevat Onnenpyörän nimilistaan.
+  // Vain kyselypalvelun omasta kehyksestä tulevat viestit hyväksytään.
+  window.addEventListener('message', e => {
+    if (e.origin !== POLL_URL || e.source !== pollFrame.contentWindow) return;
+    const d = e.data;
+    if (!d || d.type !== 'ruukkikysely:wheel-items' || !Array.isArray(d.items)) return;
+    const items = d.items.map(x => String(x).replace(/[\r\n]+/g, ' ').trim().slice(0, 80)).filter(Boolean).slice(0, 200);
+    if (!items.length) return;
+    const tab = $('#wheelTabNames');
+    if (tab.getAttribute('aria-pressed') !== 'true') tab.click();
+    const names = $('#wheelNames');
+    names.value = items.join('\n');
+    names.dispatchEvent(new Event('input', {bubbles: true}));
+    setCard('wheel', true);
+  });
   $$('.widget-toggle').forEach(b => b.addEventListener('click', () => toggleCard(b.dataset.widget)));
   Object.entries(cardEls).forEach(([k, el]) => {
     el.querySelector('.card-close').addEventListener('click', () => setCard(k, false));
@@ -2635,6 +2669,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     else if(e.key.toLowerCase()==='r') resetTimer();
     else if(e.key.toLowerCase()==='f') toggleFullscreen();
     else if(e.key.toLowerCase()==='l') toggleCard('calc');
+    else if(e.key.toLowerCase()==='k') toggleCard('poll');
     else if(e.key.toLowerCase()==='o') toggleCard('wheel');
     else if(e.key==='+') adjustTime(60000);
     else if(e.key==='-') adjustTime(-60000);
