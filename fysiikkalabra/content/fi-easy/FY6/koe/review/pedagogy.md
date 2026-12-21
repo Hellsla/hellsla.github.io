@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ef373dd34d9993c8
+CONTENT-HASH: 90022d3c133db139
 
 ## Blocking
 None. The exam is usable for S2 readers: statements are mostly one idea per sentence, situation first and question last, most hard words glossed with "eli" at first use, and the tasks keep the approved structure (Osa 1/2/3, rubric, solutions).
@@ -13,4 +13,4 @@ None. The exam is usable for S2 readers: statements are mostly one idea per sent
 6. Solutions: some Periaate sentences are long (k3-a, k5-a "varaukset siirtyivät keskimäärin puolen loppujännitteen yli", k7-d). Split at "ja"/"koska".
 
 ## Checked
-All of tasks.json (intro, 10 choices, k2–k7 statements and rubrics) and solutions.md including the k7 solutions; figure descriptions and answers.py. S2 readability: sentence length, glosses at first use, option parallelism, symbol naming. Task demand, rubric fairness, workload and variety match the approved Finnish exam (same structure). Hash re-run at the end: ef373dd34d9993c8, same as at the start.
+Delta re-review. The three changed sentences read well for S2 learners: k7-c "muuttuu sisäenergiaksi" is simpler and still correct (the earlier "eli lämmöksi" is gone and "sisäenergia" is already used in the course); the k7-d suojajänniteraja gloss is one clear sentence with a plain qualifier ("ei yleensä aiheuta vaarallista sähköiskua kuivissa oloissa"); the k6-e definition of pallosymmetrinen ("joka suunnassa samalla tavalla keskipisteestä katsottuna") is concrete and understandable. The packet was regenerated; the earlier full-review judgements (structure, rubric, solutions, workload, variety) are unchanged, and I found no other change in the packet. Hash at the end: 90022d3c133db139.

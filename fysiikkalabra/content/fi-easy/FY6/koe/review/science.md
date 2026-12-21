@@ -1,21 +1,19 @@
-VERDICT: FAIL
-CONTENT-HASH: ef373dd34d9993c8
+VERDICT: PASS
+CONTENT-HASH: 90022d3c133db139
 
 ## Blocking
-1. **A**, `tasks.json`, fy6-k7 c, text: "sisäenergiaksi eli lämmöksi". The Finnish text has only "sisäenergiaksi"; the added gloss says internal energy and heat are the same thing. `docs/physics-guardrails.md` forbids this exact phrase, and the solution of the same part correctly says the energy "siirtyy lämpönä ympäristöön". Fix: delete "eli lämmöksi", or add the sentence "Sisäenergia siirtyy lämpönä ympäristöön."
-2. **B**, `tasks.json`, fy6-k7 d, text: "Suojajänniteraja on jännite, jota pienempi jännite on yleensä vaaraton." This added safety statement is not in the Finnish text. It is true only for the electric shock risk in ordinary dry conditions, and neither condition is stated. As written it calls the $51\,\text{V}$ battery generally harmless, against the part's own solution and rubric (short circuit, arc, burns; bare terminals are not safe to touch). Fix, for example: "Suojajänniteraja on jännite, jota pienempi jännite ei yleensä aiheuta vaarallista sähköiskua kuivissa oloissa."
+None.
 
 ## Polish
-- fy6-k6 e, last criterion: "varaus on jakautunut pallon ympärillä joka suunnassa samalla tavalla". The charge is on the ball, not around it. Better: "varaus on jakautunut pallossa samalla tavalla joka suuntaan keskipisteestä katsottuna".
 - fy6-k7 d, solution (same in the Finnish): "voi vapauttaa sen" overstates that one tool releases all $10\,\text{kWh}$; "suuren osan siitä" is accurate.
 
 ## Checked
-- Compared with `content/fi/FY6/koe` by script: every number, answer, unit, tolerance, point value, correct-option index and option text in `tasks.json` is identical. In `solutions.md` the numbers, units, operators and exponents are identical part by part.
-- Read every reworded sentence against the Finnish: no ratio, proportionality, comparison or causal direction is reversed (k1 c, d, g, h; k4 b; k5 c, d; k6 b, d, e; k7 c, e).
-- Recomputed the calculated answers of k1–k7 from the task data with my own formulas; all agree with the solutions and answers.py, including the exact solution of $P = (E - RI)\,I$ ($467\,\text{A}$, $874\,\text{W}$, $109\,\text{W}$).
-- Osa 1: each item has exactly one correct option, and every explanation is right.
-- Other added glosses are acceptable at this level.
-- Safety content in the k7 d and e solutions and rubrics is complete.
-- `figures.json`: the alternative texts keep all values, directions and positions. Rendered figures were not viewed.
-- Rubrics sum to the parts' points; tasks total 20, 4 × 15 and 2 × 20 p. Scope unchanged.
+Delta re-review of the version `ef373dd34d9993c8`, which failed on two blockers.
+- fy6-k7 c, task text: "eli lämmöksi" is gone. The text now says only "sisäenergiaksi" and is identical to the Finnish. It agrees with the solution, where the energy then "siirtyy lämpönä ympäristöön". Blocker 1 is fixed.
+- fy6-k7 d, task text: "Suojajänniteraja on jännite, jota pienempi jännite ei yleensä aiheuta vaarallista sähköiskua kuivissa oloissa." The gloss now names the risk (electric shock) and the condition (dry). It no longer calls the battery harmless, and it agrees with the solution and the rubric (skin moisture, current path, stored energy, short circuit). Blocker 2 is fixed.
+- fy6-k6 e, last criterion: the charge is now "jakautunut pallossa joka suunnassa samalla tavalla keskipisteestä katsottuna", which is a correct description of spherical symmetry.
+- Nothing else changed: putting the three old lines back into `tasks.json` in memory gives exactly the hash `ef373dd34d9993c8`. `solutions.md`, `figures.json`, `figures.py` and `answers.py` are therefore the versions already reviewed.
+- Compared `tasks.json` with `content/fi/FY6/koe` again by script: same structure, and every number, answer, tolerance, point value and correct-option index is identical.
+- Recomputed the parts touched: $5000/51{,}2 = 97{,}7\,\text{A}$, $0{,}012 \cdot 97{,}7^2 = 114\,\text{W}$, $51{,}2/0{,}0080 = 6400\,\text{A}$; all agree with the solutions.
+- The earlier full check (all calculated answers, options, rubrics, scope) still holds for the unchanged content. Rendered figures were not viewed.
 - Hash the same at the start and the end.
