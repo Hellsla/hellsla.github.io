@@ -1,19 +1,27 @@
 VERDICT: PASS
-CONTENT-HASH: 618cac8c7a115cbe
+CONTENT-HASH: 6205727bd15bf943
 
 ## Blocking
-None.
+None. I read the whole packet, solutions included. The science fixes (k6 e, k4 c and d, k1 h, k2 c) hold up on the pedagogy side.
+- k6 e now gives the wavelength numbers and a two-sided explanation: diffraction for long waves, a narrow round pillar scattering the echo for short ones.
+- k4 c reads the slope from the line. k4 d states the length convention and the intercept argument.
+- k2 c now says the bolt force is still non-zero when the diver is at the support, which repairs a real misconception.
 
 ## Polish
-- Unglossed words at first use for S2 learners: "tasapaksu" (k2, k1-b), "tukivoima" (k1-b; "pukki on tukijalka" is glossed, the force is not), "solmu" and "kupu" (k5-a asks the student to mark them), "painopiste" (k1-d), "melutaso" / "A-painotettu äänenpainetaso" (k7), "kiertotaso" (k1-a). A short gloss each, like the good ones already there (momentti, amplitudi, ominaistaajuus, kuulokynnys, kupusuojain).
-- k1-h: only option 4 carries a name in brackets, "(huojunta)", with no gloss. Options 1-4 are otherwise parallel (claim + "koska"); drop the bracket or gloss it ("äänen voimakkuus vaihtelee tasaisesti").
-- Overlong task texts: k6-d (about eight sentences, three questions and two "Oleta" sentences in one paragraph) and k7 intro (six paragraphs with 85/2006 and A-weighting detail). Split k6-d into two short paragraphs, question last. Keep the k7 A-weighting paragraph shorter: "Tasoja käsitellään intensiteettitasoina" is enough.
-- k1-c and k1-h options still use long subordinate clauses ("koska matkustaja pyrkii menemään suoraan"). Shorter sentences would help; the content stays.
-- Reference in k4-d "Heilurin pituus on kiinnityskohdan ja pallon keskipisteen välinen etäisyys" contradicts the lowercase $ vs capital $ unless the student notices; add "Tätä pituutta merkitään $".
+None of these is needed for PASS. In priority order:
+1. k1-h, option 4: "(huojunta)" is bare, and a student may take it for an interference term. Glossing it ("huojunta eli voimakkuuden vaihtelu") would sharpen the distractor. The solution explains it.
+2. Terms still unglossed in the statements: tasapaksu (k1-b, k2), tukivoima (k1-b), solmu/kupu (k5 a; the parts are labelled S and K in the model figure), painopiste (k1-d), melutaso and A-painotettu (k7), kiertotaso (k1-a). Each is understandable from context or from the model solution, so they are not blocking in an exam that is also practice.
+3. k4 d: the statement defines the pendulum length but does not name L. The criterion uses $L = l + r$. One clause "(merkitään L)" would help.
+4. The k6 d statement and the k7 intro are long. Both are structured: situation first, then the parts. Splitting k6 d's dB sub-question into its own sentence group would help weaker readers. The k7 intro could go in two blocks.
+5. k4 c Järkevyys uses "pienimmän neliösumman suora" with a gloss after it. That is acceptable.
 
 ## Checked
-- Same tasks, points, parts and structure as the approved Finnish exam (parts, 20 + 60 + 40 offered, 70 maximum); checks OK.
-- Levels: Osa 1 concept and graph items with misconception distractors; Osa 2 rising 3-5 p parts; Osa 3 connected, ends in evaluation; first parts accessible.
-- Selkeä suomi: glosses present for the main new terms (momentti, suuruusluokka, pistemäinen, amplitudi, vaihe, epävarmuus, ominaistaajuus, perustaajuus, kuulokynnys, intensiteettitaso, väliaine, varsi). Instructions are explicit ("Valitse yksi", points per answer). Numbers and units in LaTeX, decimal comma.
-- Option glosses: parallel in structure; only k1-h breaks it (see Polish).
-- Rubric detail and solutions read to k1-b; not a ground for FAIL. Packet reviewed from the packet alone.
+- Osa 1: ten concept items with misconception-based distractors, and two graph items with figures. Each solution names why the tempting wrong option fails. Item level is right for S2 FY5.
+- Osa 2: the four tasks cover a force diagram and moments, a satellite, a measurement with a graph and uncertainty, and standing waves with decibels. Any two chosen still meet the core.
+- Osa 3: the two tasks differ in kind, data-driven (echo) and societal with numbers (noise dose). The first parts are accessible. The model is not named. Both end with evaluation.
+- Rubrics: points sum per part. Each criterion is observable, and no points go to irrelevant work.
+- Solutions: the seven-step form is followed, each has a Järkevyys check, and the force diagrams are drawn before any equation.
+- Common mistakes are real, and the accepted alternatives are sensible.
+- Workload fits 120 min and 70 max points.
+- Language is clear Finnish with short sentences. Terms are glossed on first use in most places.
+- practice.py check: OK.

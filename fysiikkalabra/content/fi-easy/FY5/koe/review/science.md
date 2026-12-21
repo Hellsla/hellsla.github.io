@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 829b3e4227dd843e
+CONTENT-HASH: 6205727bd15bf943
 
 ## Blocking
-None. The previous blocking item (fy5-k6 e, criterion 1) is fixed: "Korkeimmillakin äänillä pylväs on vain noin kolmen aallonpituuden levyinen." This agrees with $0{,}30\,\text{m} : 0{,}11\,\text{m} \approx 2{,}7$, with the Finnish criterion and with this version's model answer.
+None.
 
 ## Polish
-- fy5-k2 c, criterion 1: "Varsi on voiman etäisyys kiertopisteestä" omits the perpendicular distance that solution k1 a states. Harmless here (vertical forces, horizontal board).
-- fy5-k4 c, Järkevyys: the least-squares line minimises the squares of the points' vertical distances; add "pystysuorien".
+None. Both polish items of the previous report are fixed.
 
 ## Checked
-- Delta review from hash 618cac8c7a115cbe. tasks.json was compared line by line with the version in my previous packet: only four lines are new, namely k1 h text, k4 text, k6 e criterion 1 and k7 a text. The text of solutions.md is unchanged. The packet does not carry figure markup or figures.json, so I could not diff those; their file times are older than the packet.
-- k6 e: recomputed with 336 m/s: $336/300 \approx 1{,}1\,\text{m}$ and $336/3000 \approx 0{,}11\,\text{m}$. The pole is narrower than the longest wavelength and about 2.7 of the shortest.
-- k1 h: "aallonharjat lähtevät kaiuttimista yhtä aikaa" is a correct explanation of equal phase. The path difference $0{,}6\,\text{m} = 1{,}5\lambda$ still gives destructive interference, so the correct option is unchanged.
-- k4: uncertainty is now an estimate, not a guaranteed limit. "Poikkeutti heiluria" matches the Finnish.
-- k7 a: "moninkertainen" matches the Finnish; the question is the same.
-- tasks.json against the Finnish original by script: same structure, and no number, `correct` index, point value, answer or tolerance differs. `practice.py check` passes (7 tasks, 120 points).
-- The rest was judged in the previous review and is not re-judged here. Rendered figures were not inspected in either review.
+- Delta review from hash 829b3e4227dd843e. Undoing exactly the two edits in memory gives that hash again, so nothing else in the hashed files (tasks.json, solutions.md, answers.py, figures.py) has changed.
+- fy5-k2 c, criterion 1: "Varsi on voiman etäisyys kiertopisteestä, mitattuna kohtisuoraan voiman suuntaa vastaan" is the correct definition of the lever arm and agrees with the solution of k1 a. The Finnish criterion has no definition; the added sentence explains the term and asks nothing more of the student. The claim itself (the bolt force decreases because the arm about B shortens, and the board's weight still needs a bolt force at the support) matches the Finnish.
+- fy5-k4 c, Järkevyys: the least-squares line minimises the sum of the squares of the points' vertical distances from the line, as the text now says. The Finnish names the method without explaining it; the explanation contradicts nothing there.
+- k4 c recomputed from the task's table: the least-squares slope is $4{,}02\,\text{s}^2/\text{m}$ and the intercept $0{,}09\,\text{s}^2$, both as stated. The slope between the points read from the line gives $g \approx 9{,}83\,\text{m/s}^2$, the stated answer.
+- tasks.json against the Finnish original by script: same structure, and no point value, `correct` index, answer value or tolerance differs. `practice.py check` passes (7 tasks, 120 points).
+- The rest was judged in the earlier reviews and is not re-judged here. Rendered figures were not inspected.
