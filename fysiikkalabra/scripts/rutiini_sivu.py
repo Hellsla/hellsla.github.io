@@ -163,6 +163,7 @@ def pictures(code, root=None):
     return sorted({v["kuva"] for tpl, _ in templates(code, root) for v in tpl["varianttia"] if v.get("kuva")})
 
 
+SHORT_MAX = 34   # a formula of fewer characters (with each {{value}} as five) stays in the sentence: the formula of a step, `E_\\text{p}=\\tfrac12kx^2`
 _FORMULA = re.compile(r"(\$[^$\n]+?\$)")
 
 
@@ -198,7 +199,7 @@ def step_parts(step):
     for part in _FORMULA.split(step):
         if part.startswith("$") and part.endswith("$") and len(part) > 2:
             tex = part[1:-1]
-            rows = mathlayout.chain_rows(tex) if mathlayout.is_long(re.sub(r"\{\{\w+\}\}", "00000", tex)) else None
+            rows = mathlayout.chain_rows(tex) if len(re.sub(r"\{\{\w+\}\}", "00000", tex)) >= SHORT_MAX else None   # any calculation with a left side, not only mathlayout.is_long's: the values drawn later are longer than the placeholders
             if rows and rows[0][0]:
                 wide = mathlayout.chain_html(rows)
                 stacked = [(a, _stack_sums(b)) for a, b in rows]
