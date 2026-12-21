@@ -166,6 +166,30 @@ def pictures(code, root=None):
 _FORMULA = re.compile(r"(\$[^$\n]+?\$)")
 
 
+def _stack_sums(tex):
+    """`\\dfrac{a+b+c+d}{n}` with a sum of four terms or more -> the numerator on two lines (`\\substack`); a fraction cannot wrap, so a long mean
+    would run off a phone's screen. Returns tex unchanged when no numerator needs it."""
+    out, i = "", 0
+    while True:
+        j = tex.find("\\dfrac{", i)
+        if j < 0: return out + tex[i:]
+        k = j + len("\\dfrac{"); depth, terms, last = 1, [], k
+        while k < len(tex) and depth:
+            c = tex[k]
+            if c == "\\": k += 2; continue
+            if c == "{": depth += 1
+            elif c == "}": depth -= 1
+            elif c == "+" and depth == 1: terms.append(tex[last:k]); last = k + 1
+            k += 1
+        terms.append(tex[last:k - 1])
+        if len(terms) >= 4 and "\\left" not in tex[j:k]:
+            h = (len(terms) + 1) // 2
+            body = "+".join(t.strip() for t in terms[:h]) + "\\\\ {}+" + "+".join(t.strip() for t in terms[h:])
+            out += tex[i:j] + "\\dfrac{\\substack{" + body + "}}"
+        else: out += tex[i:k]
+        i = k
+
+
 def step_parts(step):
     """A model-solution step as the parts the page draws: a text, or {"h": html} for a long calculation as the rows of scripts/mathlayout.py
     (the same `eq-chain` the lesson pages use, so a long chain wraps on a phone instead of overflowing; 46.9, FY9's chains at 390 px). The formula
@@ -176,7 +200,11 @@ def step_parts(step):
             tex = part[1:-1]
             rows = mathlayout.chain_rows(tex) if mathlayout.is_long(re.sub(r"\{\{\w+\}\}", "00000", tex)) else None
             if rows and rows[0][0]:
-                out.append({"h": mathlayout.chain_html(rows)}); long_ = True; continue
+                wide = mathlayout.chain_html(rows)
+                stacked = [(a, _stack_sums(b)) for a, b in rows]
+                html = wide if stacked == rows else (wide.replace('class="eq-chain', 'class="eq-chain mj-wide', 1)
+                                                     + mathlayout.chain_html(stacked).replace('class="eq-chain', 'class="eq-chain mj-narrow', 1))
+                out.append({"h": html}); long_ = True; continue
         if out and isinstance(out[-1], str): out[-1] += part
         else: out.append(part)
     if not long_: return step
