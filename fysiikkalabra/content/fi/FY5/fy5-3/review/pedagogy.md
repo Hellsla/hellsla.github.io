@@ -1,23 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: eb9ef072c678baf2
+CONTENT-HASH: a4582a0dbd5f5f81
 
 ## Blocking
+(none)
 
 ## Polish
-- inquiry.json ennuste-2 / koe-2 — the experiment only evaluates v = 2πr/T, so it confirms arithmetic more than physics; koe-1 (the displacement gives α) is the one whose result emerges. Acceptable here, but koe-3 (optional) could carry the same weight by asking the student to predict first.
-- inquiry.json tarkistus-3 and exit-ticket.json — the exit ticket tests only f, T and the radius ratio. The chapter's main idea (a change of direction is a change of velocity) is tested only in tarkistus-1. Consider one exit question on it.
-- lesson.md Esimerkki, Sijoitus — `28,90 m/s` carries four figures in an intermediate step, while the Tulos step gives two. Write `28{,}9` and let Tulos round it.
-- lesson.md "Suunnan muutos" — "kun aikaväli on lyhyempi kuin yksi kierros" is too loose (a half lap gives |Δv| = 2v). Write "kun aikaväli ei ole kokonaisia kierroksia".
-- inquiry.json hook — "putoaa hiekalle" and "otteensa menettänyt lähtee" suggest that a person leaves tangentially. Fine for the question, but the real motion off a carousel includes the fall; the reflect task can say the horizontal motion is meant.
+- lesson.md:156-158 — the formula block is named `kierrostaajuus` while the text and glossary say pyörimistaajuus — use one term (the MAFY name only if it is a tables name; otherwise "pyörimistaajuus").
+- inquiry.json (ennuste-1 feedback) — "reitti muodostaa narun suunnan kanssa kulman $90{,}0^\circ$" is the model's reading and is shown before the student has handled α; fine as evidence, but the first right-option feedback could say what α is ("kulma reitin ja narun suunnan välillä") so the figure-only reader sees where it came from.
+- inquiry.json koe-1 — a student sees a 90,0° repeat in every row, so the table can only confirm; ask for one cut at a clearly different phase (the intro does) and have the conclusion criterion require naming both cut places.
+- lesson.md:142 — the section "Suunnan muutos on nopeuden muutos" already states that the net force points to the centre; this is the next chapter's content (normaalikiihtyvyys). Keep as a one-line pointer or move it.
+- lesson.md:225 — the example's reasonableness stage holds three ideas in one paragraph (about 90 words); split the km/h comparison into its own sentence block.
 
 ## Checked
-- Path: prior knowledge (velocity vector, Newton's 1st law, acceleration) → predictions → experiments → theory → example → exercises; the goals (tangential velocity, direction change, v = 2πr/T, T and f) are covered, with no angular quantities.
-- Ennuste 1 has four distractors with figures that each carry a single error. The figures in the 390 px capture are legible and match the options (tangent, radial, curve, between). Feedback appears only after commitment.
-- Koe 1 can refute the prediction: α is measured from the puck's own displacement at several cut points and two radii.
-- Koe 2 locks T and varies r; the ratio 2.0 is readable from the table.
-- The simulation (1280 px capture) has a clear picture, a velocity-change panel, a speed control, and Käyttöohje, Mallin oletukset and Laskennan selitys behind closed boxes; lab layout is simulation beside experiment.
-- The worked example (washing machine) has seven stages with one step each and a reasonableness check. The unit conversions (cm to m, 1/min to 1/s) are explicit and it does not repeat the exit ticket.
-- Etsi virhe and the Earth task have misconception-based distractors and mistake values (diameter for radius, rpm not converted, hours not seconds).
-- Finnish is correct and glossary terms are used; the number-plus-unit forms are LaTeX.
-- Workload fits one lesson: retrieval, the third experiment, the reflection, the transfer task and the third check are optional.
-- Opening Miksi question is answered in the Kaava section, and the hero figure illustrates it.
+- Path: hook, retrieval (2πr), two refutable predictions each revealed by its own experiment, then theory, staged example (7 stages), Etsi virhe, transfer (Earth), checks, exit ticket. Goals of slot covered, no angular quantities.
+- Ennuste 1: four figure options each with one recognisable error; α = 90° can refute "radial", "curve" and "between"; the figure is needed to answer.
+- Ennuste 2/koe-2: r varied, T locked; 1,57 vs 3,14 m/s can refute equal and fourfold options.
+- Distractor feedback names the misconception (outward push, speedometer, area vs circumference, diameter for radius).
+- Sim at 390 px: picture, controls, readout; text behind Käyttöohje / Mallin oletukset / Laskennan selitys; speed control present.
+- Hero and theory figures (tangent, release, dv) legible at 390 px; hero shows the 2:1 arrows and does not give away the formula.
+- Finnish reads well; units in LaTeX; case after number+unit correct.
+- Workload one lesson (koe-3, reflect, Etsi virhe, siirto, check 3 optional).
+- Exit ticket tests the unit conversion and the proportionality in r.

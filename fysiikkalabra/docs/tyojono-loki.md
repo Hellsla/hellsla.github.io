@@ -571,3 +571,6 @@ Vihkot-sivulla oma Kertausvihko-osio: opettajan valmis A4-PDF (`booklets/FY9-ker
 
 ## 98.9 TSC: yrittäjyyskasvatus (2026-12-20, PR #1656)
 L11: canvas seitsemään laatikkoon (Limitations, Next step Benefitsin ja Impactin tilalle), kahdeksan kysymystä taulukkona, "ei tarvitse olla yritys", osa "Company claim or confirmed fact?", tarkistuskysymys 4; sivulle Mission Projects taulukko "Who says it?" (väitteet ja kuka ne sanoo). Tekstit `docs/audits/2026-12-20-tsc-yrittajyys/README.md`. Tapausten nykytilatarkistus verkosta jää 98.18:lle.
+
+## 98.10 TSC: tekoälyn pedagoginen käyttö (2026-12-20, PR #1664)
+Mission D: sanataulukko "Six words that are not the same", osa "Using an AI tool in Mission D" (apuväline opettajan ohjeiden mukaan, paikallinen toteutus, vertailu ja viisi arviointiperustetta, AI use statement); D1–D3 rajoite- ja tarvikerivit, D1 ja D3 arviointiaskel ja kriteeri; L15 lupalistan rivi. Tekstit `docs/audits/2026-12-20-tsc-tekoaly/README.md`. Ei jaettuja tiedostoja.

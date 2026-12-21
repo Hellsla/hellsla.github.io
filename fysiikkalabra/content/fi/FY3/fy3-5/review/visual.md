@@ -1,13 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 48c7a0e81f9dcfea
+CONTENT-HASH: 96abc4dbab75b678
 
 ## Blocking
 
 ## Polish
+- [Minor] sim canvas, captures #2/#28 (390 px) — the energy-axis numbers (+50 … −50) are small and sit close to the card's left edge; they are legible and not clipped, but there is little margin — optionally move the numbers 2–3 px further left.
+- [Minor] captures — no capture shows the Q, W, ΔU bars with non-zero values (all captures are at rest), so the new bar shadows, outlines and highlights were judged from the diff only — a later full review may check one frame with bars.
 
 ## Checked
-- fy3-5-stage-ennusta-390-2.png (fi): the shortened correct option "Tehty työ: kaasu lämpenee enemmän sillä kerralla, jolla työtä tehdään enemmän" reads cleanly, its card is intact, no clipping, no horizontal overflow, the Vastaa button and the justification field are unchanged.
-- Delta covers one changed option text and no figure, formula or number was touched. The feedback text is unchanged. The option now contains no maths, so there is no plain-quantity issue.
+- contact-3.png (sim frames at 390 and 1280 px, experiment pages).
+- fy3-5-sim-390.png, fy3-5-exp-koe-1-390-1.png (360 and 390 px class widths: canvas scaled, text readable, no clipping, no overflow, controls unchanged).
+- fy3-5-sim-1280.png, fy3-5-lab-1280.png: the lab-wall background, the white card starting at the energy axis, the numbers on the wall to the left of the card, the "energia (J)" title on the wall, the labels Q, W, ΔU under the card, the jacket, rivets, piston and shaded particles are all clean.
+- Delta: sim.js drawing only. Hint: the card, tick numbers and labels keep their places, so layout survived.
+- The 360 px width was judged from the 366 px captures plus the passing check_layout at 360.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
