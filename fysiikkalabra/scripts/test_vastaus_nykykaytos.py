@@ -1,14 +1,17 @@
-"""Regression tests of the answer check as it is today (work queue 88.1a, 2026-12-13). Nothing here changes the check.
+"""Regression tests of the answer check (work queue 88.1a, 2026-12-13; updated by 88.1b, the unit check). 
 Usage: python scripts/test_vastaus_nykykaytos.py           run the checks
-       python scripts/test_vastaus_nykykaytos.py --write   rewrite the observed columns of the table (only 88.1b may do this, with a reason)
+       python scripts/test_vastaus_nykykaytos.py --write   rewrite the observed columns of the table (a change of the check's behaviour only, with a reason)
 
 The golden table `scripts/vastaus_nykykaytos.tsv` holds one row per typed answer: the typed text (JSON, so thin and no-break spaces
 stay visible), the model answer, tolerance, unit, step and `exact` of the task, and what templates/virhe.js `flParse` and `flJudge`
-do with it today: the number read (or null), the state ok | close | no | null (not a number) and the common mistake named.
-Rows where the typed unit disagrees with the task's unit, judged by the proposed unit table of scripts/yksikot.py, are marked in the
-`flag` column: `vaara-hyvaksynta` (the check accepts a wrong unit: 22,5 kg for 22,5 m) or `vaara-hylkays` (the check rejects a
-correct answer written in another unit: 2250 cm for 22,5 m). Both are the CURRENT behaviour and change in 88.1b; this test fixes
-them as they are so that 88.1b's change is a visible, reviewed diff of the table.
+do with it: the number read (or null), the state ok | close | no | hint | null (not a number) and the mistake named (sign, magnitude, time,
+kelvin; since 88.1b also unit and dim). Nothing that was accepted as a bare number changed in 88.1b: every row without a unit after the
+number is identical to the 88.1a table (`git diff` of the TSV shows exactly the rows with a unit).
+The `flag` column is the unit case the row belongs to, worked out independently of virhe.js by this file from scripts/yksikot.py:
+'' (no unit typed, or the task's unit is not read: judged as the bare number, the safety valve), same (the typed unit is the task's),
+conv (the same quantity in another prefix or unit: the value is converted, then judged), dim (another quantity: wrong, mistake dim),
+unknown (a unit the table does not read: no attempt, state hint) and kelvin (Celsius against kelvin). The test fails when virhe.js
+disagrees with that reading: a wrong unit that is accepted (22,5 kg for 22,5 m) or a right answer in another unit that is rejected (2250 cm).
 
 Three layers: (1) the table, run through flParse/flJudge in Node (no browser); (2) the same rows through a lesson page's answer
 form in a browser (templates/lesson.js on a small page, so the page's own wiring and output state are covered); (3) a page built by
@@ -62,25 +65,55 @@ def run_node(rows):
 
 def split_unit(typed):
     """number and the unit written after it, by the same reading as flParse; None when no unit follows (python mirror, only for the flag)."""
-    m = re.match(r"^\s*(?:[^\d+\-−–.,=≈]*[=≈]\s*)?[+\-−–]?\s*[\d.,]+(?:\s*(?:[eE]\s*[+\-−]?\d+|[·⋅×xX*]\s*10\s*\^\s*\{?\s*[+\-−]?\d+\s*\}?))?\s*(.*)$", typed.replace(" ", " ").replace(" ", " "))
-    return (m.group(1).strip() or None) if m else None
+    m = re.match(r"^\s*(?:[^\d+\-−–.,=≈]*[=≈]\s*)?[+\-−–]?\s*[\d.,]+(?:\s*(?:[eE]\s*[+\-−]?\d+|(?:[·⋅×xX*]|\\cdot|\\times)\s*10\s*\^\s*\{?\s*[+\-−]?\d+\s*\}?))?\s*(.*)$", re.sub(r"(\d)[ \u00a0\u2009\u202f]+(?=\d)", r"\1", typed.replace("\u00a0", " ").replace("\u2009", " ").replace("\u202f", " ")))
+    return (m.group(1).strip().rstrip(".").strip() or None) if m else None
 
 
-def flag_of(x, state):
-    """vaara-hyvaksynta / vaara-hylkays by the proposed unit table; '' when the typed unit agrees, is missing, or either side is not read."""
+def flag_of(x):
+    """the unit case of a row, from the proposed unit table of yksikot.py and not from virhe.js (see the docstring)."""
     tu = split_unit(x["typed"])
-    if not tu or not x["unit"] or x["exact"]:
+    if not tu or not x["unit"] or re.match(r"[\d.,/:*·⋅×^+\-=⁺⁻⁰¹²³⁴⁵⁶⁷⁸⁹]", tu):   # no unit, or what follows is not a unit (2/3, 2,5,3): not one number
         return ""
-    k1, d1, f1 = yksikot.parse_unit(tu)
     k2, d2, f2 = yksikot.parse_unit(x["unit"])
-    if k1 not in ("si", "power10") or k2 not in ("si", "power10"):
+    if k2 not in ("si", "offset"):
         return ""
+    k1, d1, f1 = yksikot.parse_unit(tu) if not (k2 == "offset" and tu in ("C", "oC", "ºC")) else ("offset", d2, 1.0)
+    if k1 not in ("si", "offset"):
+        return "unknown"
     if d1 != d2:
-        return "vaara-hyvaksynta" if state in ("ok", "close") else ""
-    if abs(f1 / f2 - 1) > 1e-9:
-        # the same quantity in another prefix or unit: a bare-number match is a wrong accept (22,5 km), a converted value a wrong reject (2250 cm)
-        return "vaara-hyvaksynta" if state in ("ok", "close") else "vaara-hylkays"
-    return ""
+        return "dim"
+    if (k1 == "offset") != (k2 == "offset"):
+        return "kelvin"
+    return "same" if abs(f1 / f2 - 1) <= 1e-9 else "conv"
+
+
+def expect_row(x, p, st, m):
+    """what flag_of says the judge must do, against what virhe.js did: the independent check of 88.1b."""
+    flag, what = flag_of(x), f"{x['typed']!r} for {x['answer']:g} {x['unit']}"
+    if flag == "dim":
+        expect(f"dim {what}", (st, m) == ("no", "dim"), f"{(st, m)}")
+    elif flag == "kelvin":
+        expect(f"kelvin {what}", (st, m) == ("no", "kelvin"), f"{(st, m)}")
+    elif flag == "unknown":
+        expect(f"unknown unit {what}", st == "hint", f"{(st, m)}")
+    elif flag in ("same", "conv"):
+        k2, d2, f2 = yksikot.parse_unit(x["unit"])
+        tu = split_unit(x["typed"])
+        k1, d1, f1 = ("offset", d2, 1.0) if k2 == "offset" and tu in ("C", "oC", "ºC") else yksikot.parse_unit(tu)
+        if f1 is None or f2 is None or p is None:
+            expect(f"mirror reads {what}", False, f"typed unit {split_unit(x['typed'])!r} -> {k1}; task unit {x['unit']!r} -> {k2}")
+            return
+        conv = p * f1 / f2
+        ans = x["answer"]
+        accept = max(0.02 * abs(ans), x["tol"] * abs(ans), x["step"] / 2) if ans != 0 else max(x["tol"], x["step"] / 2)
+        if x["exact"]:
+            accept = 1e-9 * max(1, abs(ans))
+        right = abs(conv - ans) <= accept * (1 + 1e-9)
+        expect(f"converted {what}", (st == "ok") == right, f"{(st, m)}, converted {conv:g}")
+        if flag == "conv" and st == "no" and abs(p - ans) <= accept * (1 + 1e-9):
+            expect(f"wrong unit {what}", m == "unit", f"{(st, m)}")
+    else:
+        expect(f"bare {what}", st != "hint" or p is None, f"{(st, m)}")
 
 
 def table_layer():
@@ -90,12 +123,13 @@ def table_layer():
         want = (x["parse"], x["state"], x["mistake"])
         same = (p is None and want[0] is None or p is not None and want[0] is not None and abs(p - want[0]) <= 1e-12 * max(1, abs(p))) and (s, m) == want[1:]
         expect(f"table {x['typed']!r} for {x['answer']:g} {x['unit']}", same, f"today {(p, s, m)}, table {want}")
-        expect(f"flag {x['typed']!r} for {x['answer']:g} {x['unit']}", flag_of(x, x["state"]) == x["flag"], f"{flag_of(x, x['state'])!r} vs {x['flag']!r}")
+        expect(f"flag {x['typed']!r} for {x['answer']:g} {x['unit']}", flag_of(x) == x["flag"], f"{flag_of(x)!r} vs {x['flag']!r}")
+        expect_row(x, p, s, m)
     flags = [x["flag"] for x in rows]
-    expect("the table has the documented wrong accepts", flags.count("vaara-hyvaksynta") >= 10, str(flags.count("vaara-hyvaksynta")))
-    expect("the table has the documented wrong rejects", flags.count("vaara-hylkays") >= 10, str(flags.count("vaara-hylkays")))
+    for f in ("same", "conv", "dim", "unknown", "kelvin"):
+        expect(f"the table has unit rows of the case {f}", flags.count(f) >= 5, str(flags.count(f)))
     states = {x["state"] for x in rows}
-    expect("the table covers ok, close, no and not-a-number", states >= {"ok", "close", "no", None}, str(states))
+    expect("the table covers ok, close, no, hint and not-a-number", states >= {"ok", "close", "no", "hint", None}, str(states))
     return rows
 
 
@@ -108,6 +142,23 @@ def table_of_units():
         expect(f"unit table does not read {u!r}", yksikot.parse_unit(u)[0] in ("unparsed", "empty"))
     ex, _ = yksikot.collect()
     expect("217 distinct unit strings in the numeric tasks", len(ex) == 217, str(len(ex)))
+    # the JS table (virhe.js flUnit) and the Python table (yksikot.py) read every unit string of the tasks alike, and the spellings a student types
+    ex, inq = yksikot.collect()
+    typed = ["m/s", "m s^-1", "m·s⁻¹", "m s⁻¹", "m*s^-1", "m s-1", "m/s^2", "m/s2", "m s^-2", "km/h", "kW h", "kW·h", "N/kg", "J/(kg K)", "J/(kg·°C)",
+             "J kg^-1 K^-1", "Ω", "ohm", "Ohm", "°C", "℃", "µm", "μm", "kΩ", "MeV", "m.", "metriä", "banaania", "kmh", "M", "Km", "kw", "1/s", "s^-1", "1/K"]
+    strings = sorted(set(ex) | set(inq) | set(typed))
+    r = subprocess.run(["node", "-e", """const vm=require('vm'),fs=require('fs');const c={window:{}};vm.createContext(c);vm.runInContext(fs.readFileSync(process.argv[1],'utf8'),c);
+      console.log(JSON.stringify(JSON.parse(fs.readFileSync(0,'utf8')).map((u)=>c.window.flUnit(u))));""", str(ROOT / "templates" / "virhe.js")],
+                       input=json.dumps(strings), capture_output=True, text=True)
+    if r.returncode:
+        sys.exit("node failed: " + r.stderr[-400:])
+    for u, js in zip(strings, json.loads(r.stdout)):
+        k, d, f = yksikot.parse_unit(u)
+        if k in ("unparsed", "empty"):
+            expect(f"flUnit and yksikot agree: {u!r} is not read", js is None, str(js))
+        else:
+            ok = js is not None and js["kind"] == k and tuple(js["dim"]) == tuple(d) and abs(js["f"] / f - 1) < 1e-9
+            expect(f"flUnit and yksikot agree: {u!r}", ok, f"js {js}, python {(k, d, f)}")
 
 
 def write():
@@ -118,11 +169,12 @@ def write():
             c = line.split("\t")
             rows.append({"typed": json.loads(c[0]), "answer": float(c[1]), "tol": float(c[2]), "unit": json.loads(c[3]), "step": float(c[4]), "exact": int(c[5])})
     got = run_node(rows)
-    lines = ["# " + "\t".join(HEAD), "# 88.1a: today's behaviour of flParse/flJudge (templates/virhe.js); a `flag` row is current behaviour that changes in 88.1b"]
+    lines = ["# " + "\t".join(HEAD), "# 88.1a, 88.1b: the behaviour of flParse/flJudge (templates/virhe.js); `flag` is the unit case of the row, see test_vastaus_nykykaytos.py"]
     for x, (p, s, m) in zip(rows, got):
         x["state"] = s
+        x["parse"] = p
         lines.append("\t".join([json.dumps(x["typed"], ensure_ascii=False), f"{x['answer']:g}", f"{x['tol']:g}", json.dumps(x["unit"], ensure_ascii=False), f"{x['step']:g}",
-                                str(x["exact"]), json.dumps(p), json.dumps(s), json.dumps(m, ensure_ascii=False), flag_of(x, s)]))
+                                str(x["exact"]), json.dumps(p), json.dumps(s), json.dumps(m, ensure_ascii=False), flag_of(x)]))
     TABLE.write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(f"wrote {len(rows)} rows")
 
@@ -137,7 +189,7 @@ def browser_layer(rows):
                     f'{" data-exact=1" if x["exact"] else ""} novalidate><input type="text"><button>Tarkista</button><output></output></form>' for i, x in enumerate(sample))
     page = ('<!doctype html><html lang="fi"><head><meta charset="utf-8"></head><body><main><script type="application/json" id="fl-strings">'
             + json.dumps({"js": {k: k for k in ("correct", "check_near", "check_number", "check_retry", "check_give_up", "check_magnitude", "check_mistake_sign",
-                                                 "check_mistake_magnitude", "check_mistake_time", "check_mistake_kelvin")}}) + "</script>" + forms + "</main></body></html>")
+                                                 "check_mistake_magnitude", "check_mistake_time", "check_mistake_kelvin", "check_mistake_unit", "check_mistake_dim", "check_unit_unknown")}}) + "</script>" + forms + "</main></body></html>")
     with sync_playwright() as pw:
         b = launch(pw); pg = b.new_page(); errors = []
         pg.on("pageerror", lambda e: errors.append(str(e)))
@@ -166,8 +218,8 @@ def built_page_layer():
         return
     src = html.read_text(encoding="utf-8")
     expect("the built page has the task fy4-2-L1-07", "fy4-2-L1-07" in src)
-    # (typed, state today): the documented current behaviour; the rows marked 88.1b change there
-    cases = [("22,5", "ok"), ("22.5", "ok"), ("22,5 m", "ok"), ("22.5 kg", "ok"), ("22.5 km", "ok"), ("22.5 s", "ok"), ("2250 cm", "no"), ("22,5 banaania", "ok"), ("23", "close"), ("20", "no")]
+    # (typed, state): the bare number as before; the unit cases of 88.1b (the plan's seven examples)
+    cases = [("22,5", "ok"), ("22.5", "ok"), ("22,5 m", "ok"), ("22.5 kg", "no"), ("22.5 km", "no"), ("22.5 s", "no"), ("2250 cm", "ok"), ("22,5 banaania", "hint"), ("23", "close"), ("20", "no")]
     with sync_playwright() as pw:
         b = launch(pw); pg = b.new_page(); errors = []
         pg.on("pageerror", lambda e: errors.append(str(e)))
@@ -180,7 +232,7 @@ def built_page_layer():
             for typed, want in cases:
                 pg.fill(f"{sel} input[type=text]", typed); pg.click(f"{sel} button")
                 got = pg.eval_on_selector(f"{sel} output", "(o) => o.dataset.state || null")
-                expect(f"built page: {typed!r} is {want} today (88.1b changes the unit rows)", got == want, f"got {got}")
+                expect(f"built page: {typed!r} is {want}", got == want, f"got {got}")
         b.close()
 
 

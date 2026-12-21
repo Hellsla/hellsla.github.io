@@ -57,6 +57,8 @@ SUPER = str.maketrans("⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺", "0123456789-+")
 
 def _atom(a):
     """symbol, optionally with a prefix -> (dim, factor), or None."""
+    if a in OFFSET:
+        return SYMBOLS["K"]          # inside a product (J/(kg·°C)): a temperature difference, as large as a kelvin
     if a in EXACT:
         return EXACT[a]
     if a in SYMBOLS:
@@ -114,6 +116,7 @@ def _product(s):
 def parse_unit(u):
     """-> ('si', dim, factor) | ('offset', dim, 1) | ('power10', dim, factor) | ('none', None, None) with a reason string last."""
     u0 = (u or "").replace(" ", " ").replace(" ", " ").strip()
+    u0 = re.sub(r"(?<![A-Za-z])ohm(?![A-Za-z])", "Ω", u0.replace("\u2126", "Ω"), flags=re.I).rstrip(".").strip()   # ohm for Ω, a full stop after the unit (88.1b: the typed unit)
     if not u0:
         return "empty", None, None
     if u0 in OFFSET:
