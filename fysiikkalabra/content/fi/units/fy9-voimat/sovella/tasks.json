@@ -902,7 +902,7 @@
     {
      "id": "a",
      "kind": "calc",
-     "points": 4,
+     "points": 3,
      "text": "Laske hyppääjän keskikiihtyvyys aikaväleillä $0\\ldots 2\\,\\text{s}$ ja $6\\ldots 10\\,\\text{s}$.",
      "hints": [
       "Kuvaajasta voit lukea nopeuden kahdella ajanhetkellä. Mikä suure kertoo, kuinka nopeasti nopeus muuttuu?",
@@ -937,19 +937,14 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "$$\n\\begin{aligned}\na_1 &= \\dfrac{18{,}6\\,\\text{m/s} - 0}{2\\,\\text{s}} \\\\\n&= 9{,}3\\,\\text{m/s}^2\n\\end{aligned}\n$$ ja $$\n\\begin{aligned}\na_2 &= \\dfrac{46{,}4\\,\\text{m/s} - 40{,}4\\,\\text{m/s}}{4\\,\\text{s}} \\\\\n&= 1{,}5\\,\\text{m/s}^2\n\\end{aligned}\n$$"
-      },
-      {
-       "key": "units_precision",
-       "points": 1,
-       "detail": "$a_1 \\approx 9{,}3\\,\\text{m/s}^2$ ja $a_2 \\approx 1{,}5\\,\\text{m/s}^2$, kaksi merkitsevää numeroa kuten luetuissa nopeuksissa; kiihtyvyys pienenee, koska ilmanvastus kasvaa."
+       "detail": "$$\n\\begin{aligned}\na_1 &= \\dfrac{18{,}6\\,\\text{m/s} - 0}{2\\,\\text{s}} \\\\\n&= 9{,}3\\,\\text{m/s}^2\n\\end{aligned}\n$$ ja $$\n\\begin{aligned}\na_2 &= \\dfrac{46{,}4\\,\\text{m/s} - 40{,}4\\,\\text{m/s}}{4\\,\\text{s}} \\\\\n&= 1{,}5\\,\\text{m/s}^2\n\\end{aligned}\n$$; kaksi merkitsevää numeroa kuten luetuissa arvoissa."
       }
      ]
     },
     {
      "id": "b",
      "kind": "calc",
-     "points": 5,
+     "points": 4,
      "text": "Arvioi ilmanvastuksen suuruus hetkellä $8\\,\\text{s}$ a-kohdan keskikiihtyvyyden $a_2$ avulla.",
      "hints": [
       "Mitkä voimat vaikuttavat hyppääjään, ja mikä on kokonaisvoima, kun kiihtyvyys on pieni?",
@@ -975,12 +970,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "$$\n\\begin{aligned}\nF_\\text{v} &= 75{,}0\\,\\text{kg} \\\\\n&\\quad \\cdot (9{,}81\\,\\text{m/s}^2 \\\\\n&\\qquad - 1{,}5\\,\\text{m/s}^2) \\\\\n&\\approx 623\\,\\text{N}\n\\end{aligned}\n$$"
-      },
-      {
-       "key": "units_precision",
-       "points": 1,
-       "detail": "$$\n\\begin{aligned}\nF_\\text{v} &\\approx 6{,}2 \\cdot 10^2\\,\\text{N}\n\\end{aligned}\n$$, kaksi merkitsevää numeroa kuten kiihtyvyydessä"
+       "detail": "$$\n\\begin{aligned}\nF_\\text{v} &= 75{,}0\\,\\text{kg} \\\\\n&\\quad \\cdot (9{,}81\\,\\text{m/s}^2 \\\\\n&\\qquad - 1{,}5\\,\\text{m/s}^2) \\\\\n&\\approx 623\\,\\text{N}\n\\end{aligned}\n$$; $F_\\text{v} \\approx 6{,}2 \\cdot 10^2\\,\\text{N}$ kahdella merkitsevällä numerolla."
       },
       {
        "key": "reasonableness",
@@ -1193,7 +1183,7 @@
     {
      "id": "d",
      "kind": "calc",
-     "points": 4,
+     "points": 5,
      "text": "Kuinka pitkän matkan hissi kulkee alaspäin aikavälillä $1{,}0\\ldots 8{,}7\\,\\text{s}$?",
      "hints": [
       "Hissin nopeus eri jaksoissa tunnetaan a–c-kohdista. Millainen $(t,v)$-kuvaaja niistä tulee?",
@@ -1225,6 +1215,11 @@
        "key": "units_precision",
        "points": 1,
        "detail": "$s \\approx 12\\,\\text{m}$, kaksi merkitsevää numeroa kuten kiihtyvyydessä"
+      },
+      {
+       "key": "reasonableness",
+       "points": 1,
+       "detail": "Matka $12\\,\\text{m}$ on pienempi kuin jos nopeus olisi koko ajan $2{,}29\\,\\text{m/s}$ ($2{,}29\\,\\text{m/s} \\cdot 7{,}7\\,\\text{s} \\approx 17{,}6\\,\\text{m}$), koska nopeus on osan ajasta pienempi."
       }
      ]
     },

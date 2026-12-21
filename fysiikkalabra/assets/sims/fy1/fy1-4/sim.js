@@ -77,26 +77,65 @@ new p5((p) => {
     window.simState.labels = labels;
   };
 
+  // --- the picture: a sheet of graph paper lying on the page, lines with a soft glow, data points as small lit beads ---
+  // Everything keeps its place and its colour: only shading is added (gradients and translucent strokes, no canvas blur).
+  const rgba = (col, al) => `rgba(${col[0]},${col[1]},${col[2]},${al})`;
+  function paper(c) {
+    const x = G.x0, y = G.y1, w = G.x1 - G.x0, h = G.y0 - G.y1;
+    for (let i = 5; i >= 1; i--) { c.fillStyle = `rgba(40,52,74,${(0.05 / i).toFixed(3)})`; c.fillRect(x + 1 - i * 0.6, y + 2 - i * 0.3, w + i * 1.2, h + i * 1.3); }   // soft shadow under the sheet
+    const g = c.createLinearGradient(x, y, x + w * 0.35, y + h);
+    g.addColorStop(0, 'rgb(255,255,255)'); g.addColorStop(1, 'rgb(249,250,252)');
+    c.fillStyle = g; c.fillRect(x, y, w, h);
+  }
+  function minorGrid(ds) {                                                // faint half steps between the numbered grid lines
+    const half = (t) => (t[1] - t[0]) / 2;
+    p.stroke(241); p.strokeWeight(1);
+    for (let v = ds.xr[0] + half(ds.xt); v < ds.xr[1] - 1e-9; v += 2 * half(ds.xt)) p.line(GX(ds, v), G.y0, GX(ds, v), G.y1);
+    for (let v = ds.yr[0] + half(ds.yt); v < ds.yr[1] - 1e-9; v += 2 * half(ds.yt)) p.line(G.x0, GY(ds, v), G.x1, GY(ds, v));
+  }
+  function seg(c, x0, y0, x1, y1, col, al, w, dash) {
+    c.strokeStyle = rgba(col, al); c.lineWidth = w; c.lineCap = dash ? 'butt' : 'round'; c.setLineDash(dash || []);
+    c.beginPath(); c.moveTo(x0, y0); c.lineTo(x1, y1); c.stroke(); c.setLineDash([]);
+  }
+  function bead(c, x, y) {                                                 // a data point: the same blue disc with its white ring, lit from the upper left
+    let g = c.createRadialGradient(x + 0.8, y + 2.2, 2, x + 0.8, y + 2.2, 10.5);
+    g.addColorStop(0, 'rgba(20,40,80,0.3)'); g.addColorStop(1, 'rgba(20,40,80,0)');
+    c.fillStyle = g; c.beginPath(); c.arc(x + 0.8, y + 2.2, 10.5, 0, 6.2832); c.fill();
+    c.fillStyle = '#fff'; c.beginPath(); c.arc(x, y, 7, 0, 6.2832); c.fill();
+    g = c.createRadialGradient(x - 1.8, y - 2, 0.5, x, y, 5);
+    g.addColorStop(0, 'rgb(86,160,228)'); g.addColorStop(0.45, rgba(COL.pt, 1)); g.addColorStop(1, 'rgb(15,84,152)');
+    c.fillStyle = g; c.beginPath(); c.arc(x, y, 5, 0, 6.2832); c.fill();
+    c.fillStyle = 'rgba(255,255,255,0.6)'; c.beginPath(); c.arc(x - 1.7, y - 1.9, 1.1, 0, 6.2832); c.fill();
+  }
+
   function plot(ds, kk, bb, best, showBest, fh) {
     const c = p.drawingContext;
-    p.noStroke(); p.fill(255); p.rect(G.x0, G.y1, G.x1 - G.x0, G.y0 - G.y1);
+    c.save(); paper(c); c.restore();
+    minorGrid(ds);
     p.stroke(228); p.strokeWeight(1);
     for (const t of ds.xt) p.line(GX(ds, t), G.y0, GX(ds, t), G.y1);
     for (const t of ds.yt) p.line(G.x0, GY(ds, t), G.x1, GY(ds, t));
     // the lines are clipped to the plot box
     c.save(); c.beginPath(); c.rect(G.x0, G.y1, G.x1 - G.x0, G.y0 - G.y1); c.clip();
+    const xa = GX(ds, ds.xr[0]), xb = GX(ds, ds.xr[1]);
     if (showBest) {
-      p.stroke(...COL.best); p.strokeWeight(3); c.setLineDash([9, 6]);
-      p.line(GX(ds, ds.xr[0]), GY(ds, best.k * ds.xr[0] + best.b), GX(ds, ds.xr[1]), GY(ds, best.k * ds.xr[1] + best.b)); c.setLineDash([]);
+      const ya = GY(ds, best.k * ds.xr[0] + best.b), yb = GY(ds, best.k * ds.xr[1] + best.b);
+      seg(c, xa, ya, xb, yb, COL.best, 0.13, 9);
+      seg(c, xa, ya, xb, yb, COL.best, 1, 3, [9, 6]);
     }
-    p.stroke(...COL.line); p.strokeWeight(3.5);
-    p.line(GX(ds, ds.xr[0]), GY(ds, kk * ds.xr[0] + bb), GX(ds, ds.xr[1]), GY(ds, kk * ds.xr[1] + bb));
+    const ya = GY(ds, kk * ds.xr[0] + bb), yb = GY(ds, kk * ds.xr[1] + bb);
+    seg(c, xa, ya, xb, yb, COL.line, 0.1, 13); seg(c, xa, ya, xb, yb, COL.line, 0.16, 8);
+    seg(c, xa, ya, xb, yb, COL.line, 1, 3.5);
+    seg(c, xa, ya - 0.9, xb, yb - 0.9, [255, 196, 138], 0.75, 0.9);           // a thin light edge along the line
     // the deviations: a vertical segment from each point to the student's line
-    p.stroke(...COL.dev, 200); p.strokeWeight(2);
-    ds.xs.forEach((x, i) => p.line(GX(ds, x), GY(ds, ds.ys[i]), GX(ds, x), GY(ds, kk * x + bb)));
+    ds.xs.forEach((x, i) => {
+      const px = GX(ds, x), y0 = GY(ds, ds.ys[i]), y1 = GY(ds, kk * x + bb);
+      seg(c, px, y0, px, y1, COL.dev, 0.13, 7);
+      seg(c, px, y0, px, y1, COL.dev, 0.78, 2, []);
+      c.fillStyle = rgba(COL.dev, 1); c.beginPath(); c.arc(px, y1, 2.5, 0, 6.2832); c.fill();   // the foot of the deviation on the line
+    });
     c.restore();
-    p.fill(...COL.pt); p.stroke(255); p.strokeWeight(2);
-    ds.xs.forEach((x, i) => p.circle(GX(ds, x), GY(ds, ds.ys[i]), 12));
+    c.save(); ds.xs.forEach((x, i) => bead(c, GX(ds, x), GY(ds, ds.ys[i]))); c.restore();
     // axes with arrowheads
     p.stroke(60); p.strokeWeight(1.8); p.noFill(); p.line(G.x0, G.y0, G.x1 + 10, G.y0); p.line(G.x0, G.y0, G.x0, G.y1 - 10);
     p.noStroke(); p.fill(60);
@@ -115,5 +154,7 @@ new p5((p) => {
     p.fill(...(col || [35, 35, 35])); p.text(s, x0, y);
     labels.push({ s, x0, y0: y - 0.75 * size, x1: x0 + w, y1: y + 0.25 * size });
   }
-  const tx = (x, d) => x.toFixed(d).replace('.', '{,}');         // Finnish decimal comma inside LaTeX
+  // a number in LaTeX with the page language's decimal sign (lang "format.decimal")
+  const DEC = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent).format.decimal === '.' ? '.' : '{,}'; } catch (err) { return '{,}'; } })();
+  const tx = (x, d) => x.toFixed(d).replace('.', DEC);
 });

@@ -175,10 +175,10 @@ button:hover{filter:brightness(.975)}
 .fmt-group select{border:1px solid var(--line);border-radius:999px;padding:5px 8px;font:700 13px "Work Sans",Arial,sans-serif;color:var(--navy);background:#eef1f7;cursor:pointer}
 
 /* --- Abitti-style math toolbar ------------------------------------------ */
-.math-toolbar{display:none;flex-direction:column;gap:8px;padding:10px 18px;border-bottom:1px solid var(--line);background:#f8f9fc;max-height:42%;overflow:auto}
+.math-toolbar{display:none;flex-direction:column;gap:4px;padding:6px 18px;border-bottom:1px solid var(--line);background:#fff;max-height:42%;overflow:auto}
 .math-toolbar.open,.note-widget.math-active .math-toolbar{display:flex}
-.tb-row{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
-.tb-row button{min-width:36px;height:36px;padding:0 8px;border-radius:10px;background:#fff;border:1px solid var(--line);font-family:"Times New Roman",Symbola,serif;font-size:19px;font-weight:400;line-height:1}
+.tb-row{display:flex;flex-wrap:wrap;gap:4px;align-items:center;flex-shrink:0}
+.tb-row button{min-width:36px;height:36px;padding:0 8px;border-radius:10px;background:transparent;border:1px solid transparent;font-family:"Times New Roman",Symbola,serif;font-size:19px;font-weight:400;line-height:1}
 .tb-row button:hover{background:var(--pink-track);filter:none}
 .tb-row .tb-more{font-family:"Work Sans",Arial,sans-serif;font-size:12px;font-weight:750}
 .tb-extra{display:none}
@@ -188,6 +188,11 @@ button:hover{filter:brightness(.975)}
 .tb-eq{display:none}
 .note-widget.math-active .tb-eq{display:flex}
 .tb-eq button{height:42px;min-width:42px;padding:0 7px}
+.tb-eq>button:not(.tb-label){display:none}
+.tb-eq.open>button:not(.tb-label){display:inline-flex}
+.tb-eq button.tb-label{height:auto;min-width:0;padding:4px 6px;border:0;background:none;color:var(--muted);cursor:pointer;font:800 11px "Work Sans",Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.tb-eq button.tb-label::after{content:" ▾"}
+.tb-eq.open button.tb-label::after{content:" ▴"}
 .tb-eq img{display:block;height:24px;width:auto;max-width:78px}
 .tb-label{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-right:4px}
 .tb-sep{width:1px;height:24px;background:var(--line);margin:0 4px}
@@ -197,12 +202,12 @@ button:hover{filter:brightness(.975)}
 .editor .math:hover{background:var(--pink-track)}
 .editor .math.raw{font-family:ui-monospace,Consolas,monospace;font-size:.5em}
 .editor .math .mq-math-mode,.math-editor .mq-math-mode{font-size:1em}
-.editor .math-editor{display:inline-flex;flex-direction:column;gap:.12em;vertical-align:middle;max-width:100%;padding:.08em .16em .16em;margin:0 .05em;border:3px solid var(--pink-strong);border-radius:16px;background:#fff;letter-spacing:0;font-weight:400;white-space:normal}
+.editor .math-editor{display:inline-flex;flex-direction:row;flex-wrap:wrap;align-items:center;gap:.12em .6em;vertical-align:middle;max-width:100%;padding:.08em .16em .16em;margin:0 .05em;border:3px solid var(--pink-strong);border-radius:16px;background:#fff;letter-spacing:0;font-weight:400;white-space:normal}
 .math-editor .mq-editable-field{min-width:1.2em;border:0!important;box-shadow:none!important;padding:.05em .1em}
 .math-editor .mq-editable-field.mq-focused{box-shadow:none}
-.math-editor textarea.latex-src{display:block;width:min(100%,40rem);min-width:16rem;min-height:2.6em;resize:vertical;border:1px solid var(--line);border-radius:10px;padding:6px 9px;font:15px/1.35 ui-monospace,Consolas,monospace;color:var(--navy);background:#f8f9fc}
+.math-editor textarea.latex-src{display:block;flex:1 1 14rem;width:auto;max-width:34rem;min-width:min(14rem,100%);min-height:2.6em;resize:vertical;border:1px solid var(--line);border-radius:10px;padding:6px 9px;font:15px/1.35 ui-monospace,Consolas,monospace;color:var(--navy);background:#f8f9fc}
 .math-editor textarea.latex-src.error{border-color:#d11d5a;background:#fff0f5}
-.math-editor .me-hint{font:600 11px/1.2 "Work Sans",Arial,sans-serif;color:var(--muted);letter-spacing:.02em}
+.math-editor .me-hint{flex:0 0 100%;font:600 11px/1.2 "Work Sans",Arial,sans-serif;color:var(--muted);letter-spacing:.02em}
 
 /* pasted images */
 .editor img{max-width:100%;height:auto;vertical-align:middle;border-radius:10px}
@@ -235,6 +240,9 @@ button:hover{filter:brightness(.975)}
 .note-widget.drawing.erasing .draw-canvas{cursor:cell}
 .pen-bar{display:none;flex-wrap:wrap;align-items:center;gap:6px;padding:8px 18px;border-bottom:1px solid var(--line);background:#f8f9fc}
 .note-widget.drawing .pen-bar{display:flex}
+/* drawing mode (work queue 76.12): the text bar is hidden and one pen bar stays; Peruuta / Tee uudelleen move into it (setPen) */
+.note-widget.drawing .widget-head{display:none}
+.undo-grp,.undo-slot{display:contents}
 .pen-bar button{padding:6px 11px;font-size:13px;background:#fff;border:1px solid var(--line)}
 .pen-bar button.on{background:var(--pink);border-color:var(--pink-strong)}
 .pen-bar .swatch{width:30px;height:30px;padding:0;border:3px solid #fff;box-shadow:0 0 0 1px var(--line)}
@@ -274,6 +282,9 @@ button:hover{filter:brightness(.975)}
 .calc-body{flex:1;min-height:0;position:relative;overflow:hidden;background:#f5f5f5}
 /* Abicus has a fixed layout (416 × 616): shown at that size and scaled to fit the card */
 .calc-frame{position:absolute;left:50%;top:0;width:416px;height:616px;border:0;background:#f5f5f5;transform-origin:top center}
+/* Kysely: Ruukkikyselyn esittäjän sivu kehyksessä (oma palvelu, ks. POLL_URL) */
+.poll-body{flex:1;min-height:0;position:relative;overflow:hidden;background:#f4f1ea}
+.poll-frame{position:absolute;inset:0;width:100%;height:100%;border:0;background:#f4f1ea}
 
 .clock-widget{container-type:size}
 .clock-body{flex:1;display:grid;place-items:center;text-align:center;padding:4cqh 3cqw}
@@ -382,6 +393,43 @@ button:disabled{opacity:.5;cursor:default;filter:none}
   .wheel-big .wheel-close{top:8px;right:10px;min-height:44px;padding:6px 16px;font-size:17px}
 }
 .wheel-hidden{display:none!important}
+/* Tiimit + kysymys (76.10): turn chip, round, scoreboard, settings; own classes only */
+.wheel-tabs button#wheelTabT{grid-column:1/-1}
+.wheel-teambar{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;align-items:center;width:100%}
+.wheel-turn{display:inline-block;padding:6px 14px;border-radius:999px;font:900 18px Lato,Arial,sans-serif;color:#fff;max-width:100%;overflow-wrap:anywhere}
+.wheel-roundno{font:900 18px Lato,Arial,sans-serif;color:var(--navy)}
+.wheel-board{display:flex;flex-direction:column;gap:6px;width:min(460px,100%)}
+.wheel-brow{display:grid;grid-template-columns:minmax(0,9.5em) minmax(40px,1fr) 2.2em;gap:8px;align-items:center;font:800 18px Lato,Arial,sans-serif;color:var(--navy);padding:2px 6px;border-radius:10px}
+.wheel-brow.cur{outline:3px solid #fca5c7}
+.wheel-bname{display:flex;align-items:center;gap:6px;min-width:0}.wheel-bname span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wheel-bdot{width:20px;height:20px;border-radius:50%;flex:none;border:2px solid var(--navy)}
+.wheel-bbar{display:block;height:14px;border-radius:7px;background:#e6ebf7;overflow:hidden}.wheel-bbar i{display:block;height:100%;transition:width .3s}
+.wheel-bpts{text-align:right;font-variant-numeric:tabular-nums}
+.wheel-end{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:center;margin-top:6px;font:900 22px Lato,Arial,sans-serif;color:var(--navy);text-align:center}
+.wheel-teamset{display:flex;flex-direction:column;gap:8px}
+.wheel-teamset .wheel-row input[type=text]{flex:1;min-width:0;border:2px solid var(--navy);border-radius:12px;padding:8px 10px;font:700 17px Lato,Arial,sans-serif;color:var(--navy)}
+.wheel-teamset .wheel-seg2{display:grid;grid-template-columns:1fr 1fr;gap:6px;flex:1 1 100%;min-width:0}
+.wheel-teamset .wheel-seg2 button{min-height:44px;font-size:16px;border:2px solid var(--navy);background:#fff}
+.wheel-teamset .wheel-seg2 button[aria-pressed="true"]{background:var(--navy);color:#fff}
+@media(prefers-reduced-motion:reduce){.wheel-bbar i{transition:none}}
+@media(min-width:900px) and (min-aspect-ratio:1/1){
+  .wheel-big .wheel-teambar{grid-column:2;grid-row:1;align-self:end}
+  .wheel-big .wheel-board{grid-column:2;grid-row:5;align-self:start}
+}
+/* formulas in questions: $…$ in the list, rendered with the local MathQuill (static, never HTML) */
+.wr-math{display:inline-block;vertical-align:middle;font-weight:400;letter-spacing:0;white-space:nowrap;max-width:100%;overflow-x:auto;overflow-y:hidden}
+.wr-math .mq-math-mode,.wheel-formula .mq-math-mode{font-size:1em}
+.wr-math.raw{font-family:ui-monospace,Consolas,monospace;font-size:.7em;white-space:normal;overflow-wrap:anywhere}
+.wheel-qrow{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 0}
+.wheel-formula{margin-top:10px;padding:10px;border:2px solid var(--navy);border-radius:14px;background:#fff;display:flex;flex-direction:column;gap:8px}
+.wheel-fkeys{display:flex;flex-wrap:wrap;gap:6px}
+.wheel-fkeys button{min-width:42px;min-height:42px;padding:4px 8px;font-size:18px;font-weight:800;border:2px solid var(--navy);border-radius:10px;background:#fff;color:var(--navy)}
+.wheel-ffield{min-height:46px;padding:6px 10px;border:2px solid var(--navy);border-radius:12px;font-size:24px;background:#fff;overflow-x:auto}
+.wheel-ffield .mq-editable-field{border:0!important;box-shadow:none!important;min-width:2em;display:block}
+.wheel-ffield:focus-within{outline:3px solid #fca5c7;outline-offset:1px}
+.wheel-fbtns{display:flex;gap:8px;flex-wrap:wrap}
+.wheel-fbtns .primary{background:var(--navy);color:#fff}
+.wheel-fbtns button{min-width:96px}
 @media(prefers-reduced-motion:reduce){.wheel-widget *{transition:none!important}}
 @media(forced-colors:active){.wheel-seg{stroke:CanvasText}}
 
@@ -404,6 +452,7 @@ body:fullscreen .topbar,body:-webkit-full-screen .topbar{opacity:.06;transition:
 body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-full-screen .topbar:hover,body:-webkit-full-screen .topbar:focus-within{opacity:1}
 
 @media(max-width:700px){
+  #undoBtn,#redoBtn{min-height:40px}
   .topbar{align-items:flex-start}
   .toolbar-group.bg-group{display:none}
   .editor{--fs:clamp(32px,10vw,58px)}
@@ -426,6 +475,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
         <button class="bg-btn" data-bg="pink" title="Marjapuuro-tausta">◉</button>
       </div>
       <button class="widget-toggle" data-widget="calc" title="Laskin (L)">Laskin</button>
+      <button class="widget-toggle" data-widget="poll" title="Kysely (K)">Kysely</button>
       <button id="langBtn" title="In English">EN</button>
       <button class="pink" id="fullscreenBtn">Koko näyttö</button>
     </div>
@@ -446,6 +496,8 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
             <button class="fmt-swatch" data-color="#2563eb" style="background:#2563eb" title="Sininen" aria-label="Sininen"></button>
             <button class="fmt-swatch" data-color="#f59e0b" style="background:#f59e0b" title="Oranssi" aria-label="Oranssi"></button>
             <button class="fmt-swatch" data-color="#111111" style="background:#111111" title="Musta" aria-label="Musta"></button>
+            <button class="fmt-swatch" data-color="#a030e0" style="background:#a030e0" title="Liila" aria-label="Liila"></button>
+            <button class="fmt-swatch" data-color="#b34a00" style="background:#b34a00" title="Ruskea" aria-label="Ruskea"></button>
             <button data-cmd="insertUnorderedList" title="Luettelo">• Lista</button>
             <button data-cmd="insertOrderedList" title="Numeroitu luettelo">1. Lista</button>
             <select id="fmtSize" title="Valitun tekstin koko" aria-label="Valitun tekstin koko">
@@ -464,6 +516,10 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
           <input id="imageInput" aria-label="Lisää kuva" type="file" accept="image/*" multiple hidden>
           <button id="textSmaller" title="Pienennä tekstiä">A−</button>
           <button id="textLarger" title="Suurenna tekstiä">A+</button>
+          <span class="undo-grp" id="undoGrp">
+            <button id="undoBtn" title="Peruuta viimeisin muutos (Ctrl+Z)" aria-label="Peruuta viimeisin muutos" disabled>Peruuta</button>
+            <button id="redoBtn" title="Tee uudelleen peruttu muutos (Ctrl+Y)" aria-label="Tee uudelleen peruttu muutos" disabled>Tee uudelleen</button>
+          </span>
           <button id="clearText">Tyhjennä</button>
         </div>
       </div>
@@ -481,13 +537,16 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
         <button class="swatch" data-color="#16a34a" style="background:#16a34a" title="Vihreä" aria-label="Vihreä"></button>
         <button class="swatch" data-color="#2563eb" style="background:#2563eb" title="Sininen" aria-label="Sininen"></button>
         <button class="swatch" data-color="#f59e0b" style="background:#f59e0b" title="Oranssi" aria-label="Oranssi"></button>
+        <button class="swatch" data-color="#111111" style="background:#111111" title="Musta" aria-label="Musta"></button>
+        <button class="swatch" data-color="#a030e0" style="background:#a030e0" title="Liila" aria-label="Liila"></button>
+        <button class="swatch" data-color="#b34a00" style="background:#b34a00" title="Ruskea" aria-label="Ruskea"></button>
         <span class="tb-sep"></span>
         <button class="size" data-size="3" title="Ohut" aria-label="Ohut"><i style="width:4px;height:4px"></i></button>
         <button class="size on" data-size="6" title="Keskikokoinen" aria-label="Keskikokoinen"><i style="width:8px;height:8px"></i></button>
         <button class="size" data-size="14" title="Paksu" aria-label="Paksu"><i style="width:14px;height:14px"></i></button>
         <span class="tb-sep"></span>
         <button id="eraserBtn" title="Pyyhekumi: pyyhi viivoja">Pyyhekumi</button>
-        <button id="undoDrawBtn" title="Kumoa viimeisin viiva (Ctrl+Z)">Kumoa</button>
+        <span id="undoSlot" class="undo-slot"></span>
         <button id="clearDrawBtn" title="Poista kaikki piirrokset">Tyhjennä piirros</button>
         <button id="penDoneBtn" title="Lopeta piirtäminen (Esc)">Valmis</button>
       </div>
@@ -549,6 +608,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       <div class="card-bar"><span class="card-grip">⠿ Onnenpyörä</span><button class="card-close" title="Piilota onnenpyörä" aria-label="Piilota onnenpyörä">×</button></div>
       <div class="wheel-body">
         <div class="wheel-main">
+          <div class="wheel-teambar wheel-hidden" id="wheelTeamBar" role="status" aria-live="polite" data-noi18n></div>
           <svg class="wheel-svg" id="wheelSvg" viewBox="-110 -110 220 220" role="img" aria-label="Onnenpyörä" data-noi18n>
             <g id="wheelRot"></g>
             <circle r="7" fill="#fff" stroke="#012169" stroke-width="2"></circle>
@@ -565,6 +625,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
             <button id="wheelBig" class="wheel-sec" aria-pressed="false" title="Näytä isona" aria-label="Näytä isona"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-big"/></svg></button>
           </div>
           <p class="wheel-sr" id="wheelScoreSr" role="status" aria-live="polite" data-noi18n></p>
+          <div class="wheel-board wheel-hidden" id="wheelBoard" role="group" aria-label="Tulostaulu" data-noi18n></div>
         </div>
         <div class="wheel-set">
           <div class="wheel-tabs" role="group" aria-label="Arvonnan tyyppi">
@@ -572,6 +633,13 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
             <button type="button" id="wheelTabNums" data-wmode="numbers" aria-pressed="true" title="Numerot" aria-label="Numerot"><span aria-hidden="true">#</span></button>
             <button type="button" id="wheelTabQ" data-wmode="questions" aria-pressed="false" title="Kysymykset" aria-label="Kysymykset"><span aria-hidden="true">?</span></button>
             <button type="button" id="wheelTabB" data-wmode="both" aria-pressed="false" title="Nimi + kysymys" aria-label="Nimi + kysymys"><span aria-hidden="true">Aa?</span></button>
+            <button type="button" id="wheelTabT" data-wmode="teams" aria-pressed="false" title="Tiimit + kysymys" aria-label="Tiimit + kysymys"><span aria-hidden="true">◎?</span></button>
+          </div>
+          <div id="wheelTeamsPane" class="wheel-teamset wheel-hidden">
+            <label class="wheel-row" for="wheelTeamN"><span>Tiimien määrä</span> <input id="wheelTeamN" type="number" min="2" max="8" step="1" inputmode="numeric" value="4"></label>
+            <div id="wheelTeamNames" class="wheel-teamset" role="group" aria-label="Tiimien nimet"></div>
+            <label class="wheel-row" for="wheelTeamRounds"><span>Kierroksia</span> <input id="wheelTeamRounds" type="number" min="1" max="50" step="1" inputmode="numeric" value="10"></label>
+            <div class="wheel-row"><span>Vuorojärjestys</span> <span class="wheel-seg2" role="group" aria-label="Vuorojärjestys"><button type="button" id="wheelOrdCyc" aria-pressed="true">Kiertävä</button><button type="button" id="wheelOrdRnd" aria-pressed="false">Satunnainen</button></span></div>
           </div>
           <div id="wheelNamesPane">
             <textarea class="wheel-names" id="wheelNames" aria-label="Nimilista, yksi nimi per rivi" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-noi18n></textarea>
@@ -581,7 +649,13 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
           </div>
           <div id="wheelQPane" class="wheel-hidden">
             <textarea class="wheel-names" id="wheelQuestions" aria-label="Kysymyslista, yksi kysymys per rivi" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-noi18n></textarea>
-            <p style="margin:8px 0 0"><button type="button" class="wheel-small" id="wheelClearQ" title="Tyhjennä lista" aria-label="Tyhjennä lista"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-trash"/></svg></button></p>
+            <p class="wheel-qrow"><button type="button" class="wheel-small" id="wheelClearQ" title="Tyhjennä lista" aria-label="Tyhjennä lista"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-trash"/></svg></button><button type="button" class="wheel-small" id="wheelAddF" aria-expanded="false" aria-controls="wheelFormula" title="Lisää kaava" aria-label="Lisää kaava"><span aria-hidden="true">∑</span></button></p>
+            <div class="wheel-formula wheel-hidden" id="wheelFormula" role="group" aria-label="Kaavan lisäys">
+              <div class="wheel-fkeys" id="wheelFKeys" role="group" aria-label="Kaavan merkit"></div>
+              <div class="wheel-ffield" id="wheelFField"></div>
+              <div class="wheel-fbtns"><button type="button" class="wheel-small primary" id="wheelFOk" title="Lisää" aria-label="Lisää"><span aria-hidden="true">✓</span></button><button type="button" class="wheel-small" id="wheelFCancel" title="Peruuta" aria-label="Peruuta"><span aria-hidden="true">✕</span></button></div>
+              <p class="wheel-hint">Kaava tallentuu listaan merkkien $…$ väliin.</p>
+            </div>
           </div>
           <div id="wheelNumsPane">
             <label class="wheel-row" for="wheelMax" title="Suurin numero"><span aria-hidden="true">1 –</span> <input id="wheelMax" aria-label="Suurin numero" type="number" inputmode="numeric" min="2" max="100" value="30"></label>
@@ -599,6 +673,11 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     <section class="card calc" id="calc" data-card="calc" aria-label="Laskin">
       <div class="card-bar"><span class="card-grip">⠿ Laskin · Abicus</span><button class="card-close" title="Sulje laskin" aria-label="Sulje laskin">×</button></div>
       <div class="calc-body" id="calcBody"><iframe class="calc-frame" id="calcFrame" title="Abicus-laskin" data-src="lib/abicus/index.html"></iframe></div>
+      <div class="card-resize" title="Muuta kokoa vetämällä"></div>
+    </section>
+    <section class="card calc poll" id="poll" data-card="poll" aria-label="Kysely">
+      <div class="card-bar"><span class="card-grip">⠿ Kysely</span><button class="card-close" title="Sulje kysely" aria-label="Sulje kysely">×</button></div>
+      <div class="poll-body"><iframe class="poll-frame" id="pollFrame" title="Kysely" allow="clipboard-write" referrerpolicy="no-referrer"></iframe></div>
       <div class="card-resize" title="Muuta kokoa vetämällä"></div>
     </section>
   </main>
@@ -647,6 +726,8 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     "Yönsininen tausta": "Navy background",
     "Marjapuuro-tausta": "Pink background",
     "Laskin (L)": "Calculator (L)",
+    "Kysely (K)": "Poll (K)",
+    "Kysely": "Poll",
     "Laskin": "Calculator",
     "Koko näyttö": "Full screen",
     "Nimeä taulu uudelleen": "Rename board",
@@ -715,8 +796,11 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     "Paksu": "Thick",
     "Pyyhekumi: pyyhi viivoja": "Eraser: erase lines",
     "Pyyhekumi": "Eraser",
-    "Kumoa viimeisin viiva (Ctrl+Z)": "Undo the last line (Ctrl+Z)",
-    "Kumoa": "Undo",
+    "Peruuta viimeisin muutos (Ctrl+Z)": "Undo the last change (Ctrl+Z)",
+    "Peruuta viimeisin muutos": "Undo the last change",
+    "Tee uudelleen": "Redo",
+    "Tee uudelleen peruttu muutos (Ctrl+Y)": "Redo the undone change (Ctrl+Y)",
+    "Tee uudelleen peruttu muutos": "Redo the undone change",
     "Poista kaikki piirrokset": "Delete all drawings",
     "Tyhjennä piirros": "Clear drawing",
     "Lopeta piirtäminen (Esc)": "Stop drawing (Esc)",
@@ -770,6 +854,17 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     "Numerot": "Numbers",
     "Nimilista, yksi nimi per rivi": "Name list, one name per line",
     "Tyhjennä lista": "Clear list",
+    "Tiimit + kysymys": "Teams + question", "Tiimien määrä": "Number of teams", "Tiimien nimet": "Team names", "Tiimi": "Team", "Kierroksia": "Rounds",
+    "Vuorojärjestys": "Turn order", "Kiertävä": "In order", "Satunnainen": "Random", "Vuorossa": "Turn", "Kierros": "Round", "Tulostaulu": "Scoreboard",
+    "Voittaja": "Winner", "Tasapeli": "Tie", "Aloita alusta": "Start over", "p": "pts",
+    "Lisää kaava": "Add formula",
+    "Kaavan lisäys": "Add a formula",
+    "Kaavan merkit": "Formula symbols",
+    "Kaavan syöttökenttä": "Formula input",
+    "Lisää": "Add",
+    "Peruuta": "Cancel",
+    "Kaava tallentuu listaan merkkien $…$ väliin.": "The formula is saved in the list between $…$ signs.",
+    "Potenssi": "Power", "Vektori": "Vector", "Indeksi": "Subscript", "Murtoluku": "Fraction", "Neliöjuuri": "Square root", "Yksikkö": "Unit",
     "Suurin numero": "Largest number",
     "Käytössä olevat numerot": "Numbers in use",
     "Kaikki numerot": "All numbers",
@@ -793,6 +888,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     "Etunimi": "First name",
     "⠿ Laskin · Abicus": "⠿ Calculator · Abicus",
     "Sulje laskin": "Close calculator",
+    "Sulje kysely": "Close poll",
     "Peruuta": "Cancel",
     "Tyhjennetäänkö taulu?": "Clear the board?",
     "Teksti, kaavat, kuvat ja piirrokset poistetaan.": "Text, equations, images and drawings will be deleted.",
@@ -866,8 +962,8 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     if (editor.textContent.trim() || editor.querySelector('img,.math') || strokes.length) {
       if (!await askConfirm(t('Tyhjennetäänkö taulu?'), t('Teksti, kaavat, kuvat ja piirrokset poistetaan.'), t('Tyhjennä'))) return;
     }
-    closeMath(false); hideImgBar(); clearDrawing();
-    editor.innerHTML=''; saveNow(); editor.focus();
+    closeMath(false); hideImgBar();
+    editor.innerHTML = ''; clearDrawing(); saveNow(); editor.focus();
   });
   if (editorSize) applyEditorSize();
 
@@ -1057,6 +1153,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
   let boardStore = null; // set once the board database (IndexedDB) is open
   function saveNow(){
     clearTimeout(saveTimer);
+    histRecord();
     if (boardStore){ boardStore.save({html: serialize()}); return; }
     try{
       localStorage.setItem('kiviruukki.note', serialize());
@@ -1069,6 +1166,75 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
   function save(){ clearTimeout(saveTimer); saveTimer = setTimeout(saveNow, 300); }
   editor.addEventListener('input', save);
   window.addEventListener('beforeunload', saveNow);
+
+  // --- Undo / redo (Peruuta / Tee uudelleen) ------------------------------------
+  // One history per board (Taulu 1, Taulu 2, …), kept in memory only: a snapshot of the text, equations,
+  // images and pen strokes is taken whenever the board is saved, so every kind of change is one step.
+  // At most HIST_MAX steps per board and about HIST_CHARS characters of snapshots; only the HIST_BOARDS
+  // most recently used boards keep their history. The saved board format is unchanged.
+  const HIST_MAX = 50, HIST_CHARS = 12e6, HIST_BOARDS = 6;
+  const histories = new Map();   // board id -> {stack: [{html, strokes, n}], i: index of the snapshot on screen}
+  let histKey = '_', restoring = false;
+  const undoBtn = $('#undoBtn'), redoBtn = $('#redoBtn');
+  function histSnap(){
+    const html = serialize(), st = strokes.slice();
+    return {html, strokes: st, n: html.length + st.reduce((a, s) => a + s.p.length * 12 + 40, 0)};
+  }
+  function histSame(a, b){ return a.html === b.html && a.strokes.length === b.strokes.length && a.strokes.every((x, k) => x === b.strokes[k]); }
+  function histUpdate(){
+    const h = histories.get(histKey);
+    undoBtn.disabled = !(h && h.i > 0);
+    redoBtn.disabled = !(h && h.stack && h.i < h.stack.length - 1);
+  }
+  function histOpen(id){          // a board is shown: switch to its history, or start one from what is on screen
+    histKey = id;
+    let h = histories.get(id);
+    if (h) histories.delete(id); else h = {stack: [histSnap()], i: 0};
+    histories.set(id, h);
+    while (histories.size > HIST_BOARDS) histories.delete(histories.keys().next().value);
+    histUpdate();
+  }
+  function histForget(id){ histories.delete(id); }
+  function histRecord(){
+    if (restoring) return;
+    let h = histories.get(histKey);
+    if (!h){ histOpen(histKey); return; }
+    const s = histSnap();
+    if (histSame(h.stack[h.i], s)) return;
+    h.stack.length = h.i + 1;     // a new change ends the redo line
+    h.stack.push(s);
+    let total = h.stack.reduce((a, x) => a + x.n, 0);
+    while (h.stack.length > HIST_MAX + 1 || (total > HIST_CHARS && h.stack.length > 2)){ total -= h.stack.shift().n; }
+    h.i = h.stack.length - 1;
+    histUpdate();
+  }
+  function histApply(s){
+    restoring = true;
+    try{
+      closeMath(false); hideImgBar();
+      editor.innerHTML = s.html;
+      editor.querySelectorAll('.math').forEach(m => { m.contentEditable = 'false'; renderMath(m); });
+      normalizeImages();
+      strokes = s.strokes.slice(); current = null;
+      sizeCanvas(); saveDrawing(); saveNow();
+    } finally { restoring = false; }
+  }
+  function histStep(d){
+    if (active) closeMath(false);
+    histRecord();                 // typing still waiting for its debounced save becomes a step first
+    const h = histories.get(histKey);
+    if (h && h.i + d >= 0 && h.i + d < h.stack.length){ h.i += d; histApply(h.stack[h.i]); }
+    histUpdate();
+  }
+  const undoBoard = () => histStep(-1), redoBoard = () => histStep(1);
+  undoBtn.addEventListener('click', undoBoard);
+  redoBtn.addEventListener('click', redoBoard);
+  editor.addEventListener('input', () => { if (!restoring) undoBtn.disabled = false; });
+  // the browser's own undo (Edit menu, a phone's shake or keyboard) would fight the board's history
+  editor.addEventListener('beforeinput', e => {
+    if (e.inputType === 'historyUndo'){ e.preventDefault(); undoBoard(); }
+    else if (e.inputType === 'historyRedo'){ e.preventDefault(); redoBoard(); }
+  });
 
   // --- Equations (Abitti-style: MathQuill + LaTeX source side by side) ----
   const MQ = window.MathQuill ? window.MathQuill.getInterface(2) : null;
@@ -1268,10 +1434,14 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
   function buildToolbar(){
     const basic = document.createElement('div');
     basic.className = 'tb-row tb-basic';
+    const remember = (k, on) => { try{ localStorage.setItem(k, on ? '1' : '0'); }catch(_){} };
+    const recall = k => { try{ return localStorage.getItem(k) === '1'; }catch(_){ return false; } };
     const more = tbButton(t('Lisää merkkejä ▾'), t('Näytä lisää erikoismerkkejä'), () => {
-      toolbar.classList.toggle('more');
-      more.textContent = toolbar.classList.contains('more') ? t('Vähemmän ▴') : t('Lisää merkkejä ▾');
+      const on = toolbar.classList.toggle('more');
+      more.textContent = on ? t('Vähemmän ▴') : t('Lisää merkkejä ▾');
+      remember('kiviruukki.tbMore', on);
     });
+    if (recall('kiviruukki.tbMore')){ toolbar.classList.add('more'); more.textContent = t('Vähemmän ▴'); }
     more.classList.add('tb-more');
     basic.append(more);
     MATH.chars.BASIC.forEach(ch => basic.append(tbButton(ch.label, ch.latex || ch.label, () => insertChar(ch))));
@@ -1283,7 +1453,15 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     });
     const eq = document.createElement('div');
     eq.className = 'tb-row tb-eq';
-    const lbl = document.createElement('span'); lbl.className = 'tb-label'; lbl.textContent = t('Kaava');
+    const lbl = document.createElement('button'); lbl.type = 'button'; lbl.className = 'tb-label'; lbl.textContent = t('Kaava');
+    lbl.setAttribute('aria-expanded', 'false');
+    lbl.addEventListener('mousedown', e => e.preventDefault());
+    lbl.addEventListener('click', () => {
+      const on = eq.classList.toggle('open');
+      lbl.setAttribute('aria-expanded', String(on));
+      remember('kiviruukki.tbEq', on);
+    });
+    if (recall('kiviruukki.tbEq')){ eq.classList.add('open'); lbl.setAttribute('aria-expanded', 'true'); }
     eq.append(lbl);
     MATH.shortcuts.forEach(sc => {
       const img = document.createElement('img');
@@ -1648,8 +1826,8 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
   // --- Ctrl+A on the board: select everything; Delete / Backspace / typing then
   // clears the whole board (text, equations, images, drawings). The browser's own
   // select-all selects nothing once a board has an image, so it is done here.
-  // Ctrl+Z right after brings it all back.
-  let allSelected = false, clearedBoard = null;
+  // Peruuta (Ctrl+Z) right after brings it all back.
+  let allSelected = false;
   function selectWholeBoard(){
     const r = document.createRange(); r.selectNodeContents(editor);
     const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r);
@@ -1658,22 +1836,12 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
   function setAllSelected(on){ allSelected = on; editor.classList.toggle('all-selected', on); }
   function boardIsEmpty(){ return !editor.textContent.replace(/[\s\u200B]/g, '') && !editor.querySelector('img,.math') && !strokes.length; }
   function clearWholeBoard(){
-    if (!boardIsEmpty()) clearedBoard = {html: serialize(), strokes: strokes.slice()};
     closeMath(false); hideImgBar();
     editor.innerHTML = '';
     strokes = []; current = null; redraw(); saveDrawing();
     saveNow();
     editor.focus();
     setAllSelected(false);
-  }
-  function restoreClearedBoard(){
-    if (!clearedBoard || !boardIsEmpty()) return false;
-    editor.innerHTML = clearedBoard.html;
-    editor.querySelectorAll('.math').forEach(m => { m.contentEditable = 'false'; renderMath(m); });
-    normalizeImages();
-    strokes = clearedBoard.strokes; clearedBoard = null;
-    sizeCanvas(); saveDrawing(); saveNow();
-    return true;
   }
   editor.addEventListener('mousedown', () => setAllSelected(false));
   editor.addEventListener('blur', () => setAllSelected(false));
@@ -1682,7 +1850,6 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     const mod = e.ctrlKey || e.metaKey;
     if (!e.target.closest('.math-editor')){
       if (mod && !e.altKey && e.key.toLowerCase() === 'a'){ e.preventDefault(); selectWholeBoard(); return; }
-      if (mod && !e.altKey && !e.shiftKey && e.key.toLowerCase() === 'z' && restoreClearedBoard()){ e.preventDefault(); return; }
       if (allSelected && !getSelection().isCollapsed){
         if (e.key === 'Delete' || e.key === 'Backspace'){ e.preventDefault(); clearWholeBoard(); return; }
         if (e.key.length === 1 && !mod && !e.altKey) clearWholeBoard(); // the typed letter replaces everything
@@ -1804,14 +1971,20 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     calcFrame.style.transform = `translateX(-50%) scale(${k})`;
   }
   new ResizeObserver(fitCalc).observe(calcBody);
-  const cardEls = {clock:$('#widget-clock'), timer:$('#widget-timer'), wheel:$('#wheel'), calc:$('#calc')};
+  const cardEls = {clock:$('#widget-clock'), timer:$('#widget-timer'), wheel:$('#wheel'), calc:$('#calc'), poll:$('#poll')};
+  // Kysely (Ruukkikysely): oma palvelu; esittäjän sivu ladataan vasta, kun kortti avataan
+  const POLL_URL = 'https://ruukkikysely.lauri-k-hellsten.workers.dev';
+  // osallistujat liittyvät Ruukkitaulun omalla sivulla (tyokalut/kysely/), joten QR-koodissa näkyy Ruukkitaulun osoite
+  const POLL_JOIN = 'https://ruukkilab.fi/tyokalut/kysely/';
+  const pollFrame = $('#pollFrame');
   const CARD_DEFAULTS = {
     clock:{x:73, y:11, w:25, h:26, open:true},
     timer:{x:70, y:40, w:28, h:48, open:true},
     calc:{x:52, y:11, w:21, h:66, open:false},
+    poll:{x:3, y:4, w:70, h:90, open:false},
     wheel:{x:38, y:4, w:60, h:92, open:false}
   };
-  const CARD_MIN = {clock:[170,100], timer:[330,360], calc:[180,260], wheel:[300,380]};
+  const CARD_MIN = {clock:[170,100], timer:[330,360], calc:[180,260], wheel:[300,380], poll:[340,360]};
   let cardState = {};
   try{ cardState = JSON.parse(localStorage.getItem('kiviruukki.cards') || '{}'); }catch(_){ cardState = {}; }
   // the page opens clean: every card starts hidden (position and size are remembered)
@@ -1836,6 +2009,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     const y = Math.min(Math.max(0, st.y / 100 * H), H - h);
     Object.assign(el.style, {left: x + 'px', top: y + 'px', width: w + 'px', height: h + 'px'});
     if (k === 'calc' && !calcFrame.src) calcFrame.src = calcFrame.dataset.src; // load Abicus on first open
+    if (k === 'poll' && !pollFrame.src) pollFrame.src = POLL_URL + '/host?join=' + encodeURIComponent(POLL_JOIN);
   }
   function storeCard(k){
     const el = cardEls[k], W = workspace.clientWidth, H = workspace.clientHeight;
@@ -1860,6 +2034,21 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     }
   }
   function toggleCard(k){ setCard(k, !cardState[k].open); }
+  // Kyselyn onnenpyöränappi lähettää nimet tai vastaukset: ne tulevat Onnenpyörän nimilistaan.
+  // Vain kyselypalvelun omasta kehyksestä tulevat viestit hyväksytään.
+  window.addEventListener('message', e => {
+    if (e.origin !== POLL_URL || e.source !== pollFrame.contentWindow) return;
+    const d = e.data;
+    if (!d || d.type !== 'ruukkikysely:wheel-items' || !Array.isArray(d.items)) return;
+    const items = d.items.map(x => String(x).replace(/[\r\n]+/g, ' ').trim().slice(0, 80)).filter(Boolean).slice(0, 200);
+    if (!items.length) return;
+    const tab = $('#wheelTabNames');
+    if (tab.getAttribute('aria-pressed') !== 'true') tab.click();
+    const names = $('#wheelNames');
+    names.value = items.join('\n');
+    names.dispatchEvent(new Event('input', {bubbles: true}));
+    setCard('wheel', true);
+  });
   $$('.widget-toggle').forEach(b => b.addEventListener('click', () => toggleCard(b.dataset.widget)));
   Object.entries(cardEls).forEach(([k, el]) => {
     el.querySelector('.card-close').addEventListener('click', () => setCard(k, false));
@@ -1916,6 +2105,34 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       return x % n;
     }
     const randUnit = () => randU32() / TWO32; // [0, 1)
+    // Formulas in a question: $…$ is LaTeX, \$ a plain dollar sign. Text goes in as text nodes. A formula goes through MathQuill's static
+    // renderer, but MathQuill builds HTML from \text{…}, so the source never reaches it with < > & " ' (they become LaTeX symbols), and the
+    // result is checked: only the plain tags MathQuill itself uses, no attribute but class / id / style / mathquill-*; else the source is shown as text.
+    const WMQ = window.MathQuill ? window.MathQuill.getInterface(2) : null;
+    const SAFE_TAGS = new Set(['SPAN', 'VAR', 'BIG', 'SUP', 'SUB']);
+    function mathIsSafe(root){
+      return [...root.querySelectorAll('*')].every(n => SAFE_TAGS.has(n.tagName) && [...n.attributes].every(a => /^(class|style|mathquill-(block|command)-id|aria-hidden)$/.test(a.name) && !/url\(|expression|javascript/i.test(a.value)));
+    }
+    function fillRich(node, text){
+      node.textContent = '';
+      const src = String(text), re = /\\[\s\S]|\$(?![\s$])((?:\\[\s\S]|[^$\\])*?[^\s$\\])\$(?!\d)/g;   // an escaped pair (\$ …) is skipped; as in TeX/pandoc no space after the opening $ or before the closing $ and no digit after it, so old texts like "5 $ ja 6 $" or "$5–$10" stay plain text
+      const plain = s => { if (s) node.append(document.createTextNode(s.replace(/\\\$/g, '$'))); };
+      let last = 0, m;
+      while ((m = re.exec(src))){
+        if (m[1] === undefined) continue;
+        plain(src.slice(last, m.index)); last = re.lastIndex;
+        const latex = m[1].trim().slice(0, 300);
+        // a stray pair of dollar signs in an old text ("10 tai 3$ ja 4$") is not a formula: three plain letters in a row outside a command or braces is a word
+        if (!latex || /[A-Za-z]{3,}/.test(latex.replace(/\\[A-Za-z]+/g, '').replace(/\{[^{}]*\}/g, ''))){ plain(m[0]); continue; }
+        const shown = latex.replace(/\\[,;:]/g, '\\ ').replace(/\\!/g, '').replace(/</g, '\\lt ').replace(/>/g, '\\gt ').replace(/'/g, '^{\\prime}').replace(/&/g, '＆').replace(/"/g, '');   // MathQuill has no \, \; \: \!
+        const sp = document.createElement('span'); sp.className = 'wr-math'; sp.setAttribute('role', 'img'); sp.setAttribute('aria-label', latex);
+        let ok = false;
+        if (WMQ){ try { const inner = document.createElement('span'); sp.append(inner); WMQ.StaticMath(inner).latex(shown); ok = !!inner.querySelector('.mq-root-block') && mathIsSafe(inner); } catch (e) { ok = false; } }
+        if (!ok){ sp.textContent = latex; sp.classList.add('raw'); }
+        node.append(sp);
+      }
+      plain(src.slice(last));
+    }
     function parseLines(text){
       const out = [];
       String(text).split(/\r?\n/).forEach((l, i) => { const s = l.replace(/\s+/g, ' ').trim(); if (s) out.push({label: s, line: i}); });
@@ -1969,19 +2186,40 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
 
     const el = {
       main: $('#wheelSvg'), svg: $('#wheelSvg'), rot: $('#wheelRot'), result: $('#wheelResult'), note: $('#wheelNote'),
-      spin: $('#wheelSpin'), reset: $('#wheelReset'), tabN: $('#wheelTabNames'), tabM: $('#wheelTabNums'), tabQ: $('#wheelTabQ'), tabB: $('#wheelTabB'),
+      spin: $('#wheelSpin'), reset: $('#wheelReset'), tabN: $('#wheelTabNames'), tabM: $('#wheelTabNums'), tabQ: $('#wheelTabQ'), tabB: $('#wheelTabB'), tabT: $('#wheelTabT'), teamPane: $('#wheelTeamsPane'), teamBar: $('#wheelTeamBar'), board: $('#wheelBoard'), teamN: $('#wheelTeamN'), teamNames: $('#wheelTeamNames'), teamRounds: $('#wheelTeamRounds'), ordC: $('#wheelOrdCyc'), ordR: $('#wheelOrdRnd'),
       qPane: $('#wheelQPane'), questions: $('#wheelQuestions'), clearQ: $('#wheelClearQ'), big: $('#wheelBig'), snd: $('#wheelSound'), ok: $('#wheelOk'), no: $('#wheelNo'), okN: $('#wheelOkN'), noN: $('#wheelNoN'), roundBtn: $('#wheelRound'), scoreSr: $('#wheelScoreSr'), waves: $('#wheelWaves'), mute: $('#wheelMute'), bigClose: $('#wheelBigClose'), card: $('#wheel'),
       namesPane: $('#wheelNamesPane'), numsPane: $('#wheelNumsPane'), names: $('#wheelNames'), clearNames: $('#wheelClearNames'),
       pasteNote: $('#wheelPasteNote'), max: $('#wheelMax'), nums: $('#wheelNums'), allNums: $('#wheelAllNums'), remove: $('#wheelRemove'), hist: $('#wheelHist')
     };
     const COLORS = [['#012169', '#ffffff'], ['#fca5c7', '#012169'], ['#cfd9f3', '#012169']];
     const NS = 'http://www.w3.org/2000/svg';
+    // --- Tiimit + kysymys (76.10): the wheel draws questions as in the Kysymykset mode; the teams answer in turn (Kiertävä or
+    //     Satunnainen order inside every round), ✓ gives the team on turn a point, ✗ none. Names, rounds and points live in this
+    //     object only: never stored, never sent. ---
+    const T = {n: 4, names: ['', '', '', '', '', '', '', ''], rounds: 10, order: 'cyc', seq: [], round: 1, idx: 0, cur: 0, drawn: false, pts: [0, 0, 0, 0, 0, 0, 0, 0]};
+    const TEAM_COLORS = ['#012169', '#d41f5f', '#0b6b3a', '#b36b00', '#6a2c91', '#0a6c8f', '#8a3b12', '#4a5675'];
+    const qMode = () => W.mode === 'questions' || W.mode === 'teams';
+    const teamName = i => (T.names[i] || '').replace(/\s+/g, ' ').trim() || `${t('Tiimi')} ${i + 1}`;
+    function teamSeq(){
+      const a = Array.from({length: T.n}, (_, i) => i);
+      if (T.order === 'rnd') for (let i = a.length - 1; i > 0; i--){ const j = randInt(i + 1); [a[i], a[j]] = [a[j], a[i]]; }
+      return a;
+    }
+    function teamsRestart(){ T.round = 1; T.idx = 0; T.drawn = false; T.pts = [0, 0, 0, 0, 0, 0, 0, 0]; T.seq = teamSeq(); T.cur = T.seq[0]; }
+    const teamsLast = () => T.round === T.rounds && T.idx === T.n - 1;
+    const teamsFinished = () => W.mode === 'teams' && T.drawn && teamsLast() && !W.busy && !!W.result && W.mark !== null;
+    function teamsAdvance(){          // called when the next draw starts: the team that answered has had its turn
+      if (!T.drawn || teamsLast()) return;   // on the very last turn a new draw only asks again
+      T.idx++;
+      if (T.idx >= T.n){ T.idx = 0; T.round++; T.seq = teamSeq(); }
+      T.cur = T.seq[T.idx];
+    }
     // questions: the wheel shows the question numbers (1, 2, 3 …, as in the list), the text appears as the result; a drawn
     // question is left out by its number, so the numbers on the wheel stay the ones in the list
     const questionPool = () => parseLines(el.questions.value).map((x, i) => ({label: String(i + 1), n: i + 1, text: x.label.replace(/^\d+\s*[.)]\s+/, '') || x.label})).filter(q => !W.usedQ.has(q.n) && !W.roundQ.has(q.n));
     const pool = () => W.mode === 'numbers'
       ? Array.from({length: W.max}, (_, i) => i + 1).filter(n => !W.off.has(n) && !W.usedNums.has(n)).map(n => ({label: String(n), n}))
-      : W.mode === 'questions'
+      : qMode()
         ? questionPool()   // a list that is already numbered ("1. …", "2) …") is not numbered twice
         : parseLines(el.names.value).filter(x => !W.roundUsed.has(x.line));
 
@@ -2075,6 +2313,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       const undo = m => { if (m === 'ok'){ W.okN--; if (tl) tl.ok--; } else if (m === 'no'){ W.noN--; if (tl) tl.no--; } };
       const was = W.mark; undo(was);
       W.mark = was === kind ? null : kind;                  // the same button again takes the mark back; the other one changes it
+      if (W.mode === 'teams'){ if (was === 'ok') T.pts[T.cur]--; if (W.mark === 'ok') T.pts[T.cur]++; }   // ✓ is a point for the team on turn, ✗ none
       if (W.mark === 'ok'){ W.okN++; if (tl) tl.ok++; } else if (W.mark === 'no'){ W.noN++; if (tl) tl.no++; }
       if (tl) W.tally.set(key, tl);
       render();
@@ -2087,32 +2326,92 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       el.okN.textContent = W.okN; el.noN.textContent = W.noN;
       el.scoreSr.textContent = (W.okN || W.noN) ? `${t('Oikein')} ${W.okN}, ${t('väärin')} ${W.noN}` : '';
     }
+    // --- Tiimit + kysymys: settings, turn chip, round and scoreboard (filled from T on every render) ---
+    function teamsRender(){
+      const on = W.mode === 'teams';
+      el.teamPane.classList.toggle('wheel-hidden', !on); el.teamBar.classList.toggle('wheel-hidden', !on); el.board.classList.toggle('wheel-hidden', !on);
+      if (!on) return;
+      if (!T.seq.length) teamsRestart();
+      const locked = W.busy || T.drawn;                      // after the first draw the number, rounds and order stay until Aloita alusta
+      if (!el.teamNames.children.length){
+        for (let i = 0; i < 8; i++){
+          const row = document.createElement('label'); row.className = 'wheel-row';
+          const dot = document.createElement('span'); dot.className = 'wheel-bdot'; dot.style.background = TEAM_COLORS[i]; dot.setAttribute('aria-hidden', 'true');
+          const inp = document.createElement('input'); inp.type = 'text'; inp.maxLength = 24; inp.autocomplete = 'off'; inp.spellcheck = false; inp.dataset.i = i;
+          inp.addEventListener('input', () => { T.names[i] = inp.value; teamsRender(); });
+          row.append(dot, inp); el.teamNames.append(row);
+        }
+      }
+      [...el.teamNames.children].forEach((row, i) => {
+        row.classList.toggle('wheel-hidden', i >= T.n);
+        const inp = row.querySelector('input'); inp.placeholder = `${t('Tiimi')} ${i + 1}`; inp.setAttribute('aria-label', `${t('Tiimi')} ${i + 1}`); inp.readOnly = W.busy;
+      });
+      if (document.activeElement !== el.teamN) el.teamN.value = T.n;
+      if (document.activeElement !== el.teamRounds) el.teamRounds.value = T.rounds;
+      el.teamN.disabled = el.teamRounds.disabled = el.ordC.disabled = el.ordR.disabled = locked;
+      el.ordC.setAttribute('aria-pressed', String(T.order === 'cyc')); el.ordR.setAttribute('aria-pressed', String(T.order === 'rnd'));
+      const fin = teamsFinished(), max = Math.max(1, ...T.pts.slice(0, T.n));
+      // turn chip and round number
+      el.teamBar.textContent = '';
+      if (!fin){ const c = document.createElement('span'); c.className = 'wheel-turn'; c.style.background = TEAM_COLORS[T.cur]; c.textContent = `${t('Vuorossa')}: ${teamName(T.cur)}`; el.teamBar.append(c); }
+      const rn = document.createElement('span'); rn.className = 'wheel-roundno'; rn.textContent = `${t('Kierros')} ${T.round}/${T.rounds}`; el.teamBar.append(rn);
+      // scoreboard
+      el.board.textContent = '';
+      for (let i = 0; i < T.n; i++){
+        const row = document.createElement('div'); row.className = 'wheel-brow' + (i === T.cur && !fin ? ' cur' : ''); row.setAttribute('role', 'text');
+        const nm = document.createElement('span'); nm.className = 'wheel-bname';
+        const dot = document.createElement('span'); dot.className = 'wheel-bdot'; dot.style.background = TEAM_COLORS[i]; dot.setAttribute('aria-hidden', 'true');
+        const lab = document.createElement('span'); lab.textContent = teamName(i); nm.append(dot, lab);
+        const bar = document.createElement('span'); bar.className = 'wheel-bbar'; bar.setAttribute('aria-hidden', 'true');
+        const fill = document.createElement('i'); fill.style.width = (T.pts[i] / max * 100) + '%'; fill.style.background = TEAM_COLORS[i]; bar.append(fill);
+        const pt = document.createElement('span'); pt.className = 'wheel-bpts'; pt.textContent = T.pts[i];
+        row.setAttribute('aria-label', `${teamName(i)}: ${T.pts[i]} ${t('p')}`);
+        row.append(nm, bar, pt); el.board.append(row);
+      }
+      if (fin){
+        const best = Math.max(...T.pts.slice(0, T.n)), win = [];
+        for (let i = 0; i < T.n; i++) if (T.pts[i] === best) win.push(teamName(i));
+        const end = document.createElement('div'); end.className = 'wheel-end'; end.setAttribute('role', 'status');
+        const tx = document.createElement('span');
+        tx.textContent = win.length === 1 ? `${t('Voittaja')}: ${win[0]} (${best} ${t('p')})` : `${t('Tasapeli')}: ${win.join(', ')} (${best} ${t('p')})`;
+        const again = document.createElement('button'); again.type = 'button'; again.className = 'wheel-small'; const al = t('Aloita alusta'); again.title = al; again.setAttribute('aria-label', al);
+        again.innerHTML = '<svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-reset"/></svg>';
+        again.addEventListener('click', teamsAgain);
+        end.append(tx, again); el.board.append(end);
+      }
+    }
+    function teamsAgain(){ if (W.busy) return; flush(); teamsRestart(); W.okN = W.noN = 0; W.mark = null; W.history = []; W.result = null; W.winIdx = -1; W.rot = 0; W.roundQ.clear(); W.roundMsg = false; refresh(); el.spin.focus(); }
+    el.teamN.addEventListener('change', () => { if (W.busy || T.drawn) return; const v = Math.max(2, Math.min(8, Math.round(+el.teamN.value) || 4)); T.n = v; teamsRestart(); refresh(); });
+    el.teamRounds.addEventListener('change', () => { if (W.busy || T.drawn) return; T.rounds = Math.max(1, Math.min(50, Math.round(+el.teamRounds.value) || 10)); refresh(); });
+    el.ordC.addEventListener('click', () => { if (W.busy || T.drawn) return; T.order = 'cyc'; teamsRestart(); refresh(); });
+    el.ordR.addEventListener('click', () => { if (W.busy || T.drawn) return; T.order = 'rnd'; teamsRestart(); refresh(); });
     function render(){
       const items = pool();
-      const bm = W.mode === 'both', nm = W.mode === 'names' || bm, qm = W.mode === 'questions' || bm;   // Nimi + kysymys: both lists at once
-      el.tabN.setAttribute('aria-pressed', String(W.mode === 'names')); el.tabM.setAttribute('aria-pressed', String(W.mode === 'numbers')); el.tabQ.setAttribute('aria-pressed', String(W.mode === 'questions')); el.tabB.setAttribute('aria-pressed', String(bm));
+      const bm = W.mode === 'both', nm = W.mode === 'names' || bm, qm = qMode() || bm;   // Nimi + kysymys: both lists at once
+      el.tabN.setAttribute('aria-pressed', String(W.mode === 'names')); el.tabM.setAttribute('aria-pressed', String(W.mode === 'numbers')); el.tabQ.setAttribute('aria-pressed', String(W.mode === 'questions')); el.tabB.setAttribute('aria-pressed', String(bm)); el.tabT.setAttribute('aria-pressed', String(W.mode === 'teams'));
       el.namesPane.classList.toggle('wheel-hidden', !nm); el.numsPane.classList.toggle('wheel-hidden', W.mode !== 'numbers'); el.qPane.classList.toggle('wheel-hidden', !qm);
       el.card.classList.toggle('wheel-both', bm);
-      el.remove.checked = W.remove; el.remove.disabled = W.busy || W.round;   // the round does the leaving-out itself
-      el.roundBtn.classList.toggle('wheel-hidden', W.mode === 'numbers'); el.roundBtn.setAttribute('aria-pressed', String(W.round)); el.roundBtn.disabled = W.busy;
-      el.spin.disabled = W.busy || items.length === 0;
+      el.remove.checked = W.remove; el.remove.disabled = W.busy || W.round || W.mode === 'teams';   // the round does the leaving-out itself
+      el.roundBtn.classList.toggle('wheel-hidden', W.mode === 'numbers' || W.mode === 'teams'); el.roundBtn.setAttribute('aria-pressed', String(W.round)); el.roundBtn.disabled = W.busy;
+      el.spin.disabled = W.busy || items.length === 0 || teamsFinished();
       el.reset.disabled = W.busy;
       el.names.readOnly = W.busy; el.clearNames.disabled = W.busy; el.questions.readOnly = W.busy; el.clearQ.disabled = W.busy;
-      el.max.disabled = W.busy; el.allNums.disabled = W.busy; el.tabN.disabled = el.tabM.disabled = el.tabQ.disabled = el.tabB.disabled = W.busy;
+      el.max.disabled = W.busy; el.allNums.disabled = W.busy; el.tabN.disabled = el.tabM.disabled = el.tabQ.disabled = el.tabB.disabled = el.tabT.disabled = W.busy;
       el.result.textContent = '';
       if (!W.busy && W.result && W.result.q){   // name + question: the name large, the question under it
         const a = document.createElement('span'), b = document.createElement('span'); a.className = 'wr-name'; b.className = 'wr-q';
-        a.textContent = W.result.label; b.textContent = W.result.q.text; el.result.append(a, b);
-      } else el.result.textContent = (!W.busy && W.result) ? (W.result.text !== undefined ? `${W.result.n}. ${W.result.text}` : W.result.label) : '?';
+        a.textContent = W.result.label; fillRich(b, W.result.q.text); el.result.append(a, b);
+      } else if (!W.busy && W.result && W.result.text !== undefined) fillRich(el.result, `${W.result.n}. ${W.result.text}`);
+      else el.result.textContent = (!W.busy && W.result) ? W.result.label : '?';
       { const key = !W.busy ? nameKey(W.result) : null, tl = key && W.tally.get(key);   // a small ✓/✗ tally beside a name that has marks
         if (tl && (tl.ok || tl.no)){
           const sp = document.createElement('span'); sp.className = 'wheel-tally';
           sp.setAttribute('aria-label', `${t('Oikein')} ${tl.ok}, ${t('väärin')} ${tl.no}`); sp.textContent = `✓${tl.ok} ✗${tl.no}`;
           (el.result.querySelector('.wr-name') || el.result).append(sp);
         } }
-      renderScore();
-      el.result.classList.toggle('long', W.mode !== 'questions' && !(W.result && W.result.q) && !!(W.result && W.result.label.length > 16));
-      el.result.classList.toggle('fit', W.mode === 'questions' || !!(W.result && W.result.q));
+      renderScore(); teamsRender();
+      el.result.classList.toggle('long', !qMode() && !(W.result && W.result.q) && !!(W.result && W.result.label.length > 16));
+      el.result.classList.toggle('fit', qMode() || !!(W.result && W.result.q));
       fitResult();
       { const rnd = W.round && W.mode !== 'numbers', total = rnd ? (W.mode === 'questions' ? parseLines(el.questions.value).length : parseLines(el.names.value).length) : 0;
         const used = W.mode === 'questions' ? W.roundQ.size : W.roundUsed.size;
@@ -2142,11 +2441,11 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     function finishSpin(winner, poolIdx){
       W.busy = false; W.result = winner; W.winIdx = poolIdx; W.history.push(winner.q ? `${winner.label} (${winner.q.n})` : winner.label);
       redraw(); render();
-      const rnd = W.round && W.mode !== 'numbers';
+      const rnd = (W.round || W.mode === 'teams') && W.mode !== 'numbers';   // teams: a question is left out until all have been asked, then the list starts again
       if (W.remove || rnd){
         W.pending = {fn: () => {
           if (rnd){
-            if (W.mode === 'questions'){ W.roundQ.add(winner.n); if (!questionPool().length){ W.roundQ.clear(); W.roundMsg = true; } }
+            if (qMode()){ W.roundQ.add(winner.n); if (!questionPool().length){ W.roundQ.clear(); W.roundMsg = true; } }
             else {
               W.roundUsed.add(winner.line);
               if (winner.q){ W.roundQ.add(winner.q.n); if (!questionPool().length) W.roundQ.clear(); }
@@ -2154,7 +2453,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
             }
           }
           else if (W.mode === 'numbers') W.usedNums.add(winner.n);
-          else if (W.mode === 'questions') W.usedQ.add(winner.n);
+          else if (qMode()) W.usedQ.add(winner.n);
           else {
             if (winner.q) W.usedQ.add(winner.q.n);
             const lines = el.names.value.split(/\r?\n/); lines.splice(winner.line, 1); el.names.value = lines.join('\n');
@@ -2168,6 +2467,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       if (W.busy) return;
       flush();
       const items = pool(); if (!items.length){ render(); return; }
+      if (W.mode === 'teams'){ if (teamsFinished()) return; teamsAdvance(); T.drawn = true; }
       const i = randInt(items.length), winner = items[i];
       if (W.mode === 'both'){ const qp = questionPool(); winner.q = qp.length ? qp[randInt(qp.length)] : null; } // one more independent draw for the question
       const seg = 360 / items.length;
@@ -2198,7 +2498,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       flush();
       if (W.removed.length){ el.names.value = [el.names.value.replace(/\s+$/, ''), ...W.removed].filter(x => x !== '').join('\n'); }
       W.removed = []; W.history = []; W.usedNums.clear(); W.usedQ.clear(); W.result = null; W.winIdx = -1; W.rot = 0;
-      W.okN = W.noN = 0; W.mark = null; W.tally.clear(); W.roundUsed.clear(); W.roundQ.clear(); W.roundMsg = false;   // Nollaa also zeroes the score
+      teamsRestart(); W.okN = W.noN = 0; W.mark = null; W.tally.clear(); W.roundUsed.clear(); W.roundQ.clear(); W.roundMsg = false;   // Nollaa also zeroes the score
       refresh();
     }
 
@@ -2207,10 +2507,10 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     el.roundBtn.addEventListener('click', () => { if (W.busy) return; flush(); W.round = !W.round; W.roundUsed.clear(); W.roundQ.clear(); W.roundMsg = false; W.result = null; W.winIdx = -1; W.rot = 0; refresh(); });
     el.ok.addEventListener('click', () => setMark('ok'));
     el.no.addEventListener('click', () => setMark('no'));
-    [el.tabN, el.tabM, el.tabQ, el.tabB].forEach(b => b.addEventListener('click', () => {
+    [el.tabN, el.tabM, el.tabQ, el.tabB, el.tabT].forEach(b => b.addEventListener('click', () => {
       if (W.busy || W.mode === b.dataset.wmode) return;
       flush(); W.mode = b.dataset.wmode; W.roundUsed.clear(); W.roundQ.clear(); W.roundMsg = false; W.history = []; W.result = null; W.winIdx = -1; W.rot = 0; save(); refresh();
-      (W.mode === 'names' || W.mode === 'both' ? el.names : W.mode === 'questions' ? el.questions : el.max).focus();
+      (W.mode === 'names' || W.mode === 'both' ? el.names : qMode() ? el.questions : el.max).focus();
     }));
     let pasted = 0; // how many names the last paste added (the count only, never a name)
     function showPasteNote(){ el.pasteNote.textContent = pasted ? `${pasted} ${t(pasted === 1 ? 'nimi lisätty' : 'nimeä lisätty')}, ${t('muodossa')} ${t('Etunimi')} S` : ''; }
@@ -2232,6 +2532,48 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     el.clearNames.addEventListener('click', () => { flush(); pasted = 0; showPasteNote(); el.names.value = ''; W.removed = []; W.tally.clear(); W.roundUsed.clear(); W.history = []; W.result = null; W.winIdx = -1; W.rot = 0; refresh(); el.names.focus(); });
     el.questions.addEventListener('input', () => { flush(); W.roundQ.clear(); W.roundMsg = false; W.usedQ.clear(); W.history = []; W.result = null; W.winIdx = -1; W.rot = 0; refresh(); }); // plain text: never converted
     el.clearQ.addEventListener('click', () => { flush(); el.questions.value = ''; W.usedQ.clear(); W.roundQ.clear(); W.history = []; W.result = null; W.winIdx = -1; W.rot = 0; refresh(); el.questions.focus(); });
+    // --- Formula input for the question list: Lisää kaava opens a MathQuill field; Lisää writes $latex$ at the caret of the list,
+    //     Peruuta (or Esc) closes it and changes nothing. Old lists have no $…$ and work as before. Nothing is stored or sent. ---
+    { const panel = $('#wheelFormula'), fieldBox = $('#wheelFField'), keys = $('#wheelFKeys'), openB = $('#wheelAddF'), okB = $('#wheelFOk'), noB = $('#wheelFCancel');
+      let mf = null;
+      const KEYS = [['x²', 'Potenssi', 'cmd', '^'], ['x₁', 'Indeksi', 'cmd', '_'], ['a/b', 'Murtoluku', 'cmd', '/'], ['√', 'Neliöjuuri', 'cmd', '\\sqrt'], ['m/s', 'Yksikkö', 'unit', ''], ['F̄', 'Vektori', 'cmd', '\\overline'], ['≈', '≈', 'write', '\\approx'], ['±', '±', 'write', '\\pm'],
+        ['°', '°', 'write', '^{\\circ}'], ['Δ', 'Δ', 'write', '\\Delta'], ['δ', 'δ', 'write', '\\delta'], ['φ', 'φ', 'write', '\\phi'], ['η', 'η', 'write', '\\eta'], ['α', 'α', 'write', '\\alpha'], ['β', 'β', 'write', '\\beta'], ['λ', 'λ', 'write', '\\lambda'], ['μ', 'μ', 'write', '\\mu'],
+        ['π', 'π', 'write', '\\pi'], ['ρ', 'ρ', 'write', '\\rho'], ['ω', 'ω', 'write', '\\omega'], ['θ', 'θ', 'write', '\\theta'], ['Ω', 'Ω', 'write', '\\Omega']];
+      function close(focusBack){
+        panel.classList.add('wheel-hidden'); openB.setAttribute('aria-expanded', 'false');
+        if (mf) mf.latex('');
+        if (focusBack) openB.focus();
+      }
+      function insert(){
+        const latex = mf ? mf.latex().replace(/\s+/g, ' ').trim() : '';
+        if (!latex || W.busy){ close(true); return; }
+        const ta = el.questions, a = ta.selectionStart, b = ta.selectionEnd;
+        ta.setRangeText('$' + latex + '$', a, b, 'end');
+        close(false); ta.focus();
+        ta.dispatchEvent(new Event('input', {bubbles: true}));
+      }
+      function open(){
+        if (!WMQ) return;
+        if (!mf){
+          KEYS.forEach(([lab, name, how, arg]) => {
+            const b = document.createElement('button'); b.type = 'button'; b.textContent = lab; b.title = t(name); b.setAttribute('aria-label', t(name));
+            b.addEventListener('mousedown', e => e.preventDefault());   // keep the caret in the formula field
+            b.addEventListener('click', () => { if (how === 'unit'){ mf.write('\\ '); mf.cmd('\\text'); } else if (how === 'cmd') mf.cmd(arg); else mf.write(arg); mf.focus(); });
+            keys.append(b);
+          });
+          const inner = document.createElement('span'); fieldBox.append(inner);
+          mf = WMQ.MathField(inner, {spaceBehavesLikeTab: false, autoCommands: 'pi sqrt theta alpha beta lambda mu rho omega Delta Omega delta phi eta', handlers: {enter: insert}});
+          const ta = fieldBox.querySelector('textarea'); if (ta) ta.setAttribute('aria-label', t('Kaavan syöttökenttä'));
+        }
+        panel.classList.remove('wheel-hidden'); openB.setAttribute('aria-expanded', 'true');
+        mf.focus();
+      }
+      openB.addEventListener('click', () => panel.classList.contains('wheel-hidden') ? open() : close(true));
+      okB.addEventListener('click', insert);
+      noB.addEventListener('click', () => close(true));
+      panel.addEventListener('keydown', e => { e.stopPropagation(); if (e.key === 'Escape'){ e.preventDefault(); close(true); } });
+      if (!WMQ) openB.classList.add('wheel-hidden');   // no equation library: the list stays plain text
+    }
 
     // --- Show large: the wheel and the result fill the screen (Fullscreen API where it works, else the CSS alone) ---
     const isBig = () => el.card.classList.contains('wheel-big');
@@ -2312,9 +2654,13 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       e.preventDefault(); active ? closeMath(true) : openMath('');
       return;
     }
+    if((e.ctrlKey||e.metaKey) && !e.altKey && !uiDialog.open && !e.target.closest('input,textarea,select,.math-editor,.lbl-text')){
+      const k=e.key.toLowerCase();
+      if(k==='z' && !e.shiftKey){ e.preventDefault(); undoBoard(); return; }
+      if(k==='y' || (k==='z' && e.shiftKey)){ e.preventDefault(); redoBoard(); return; }
+    }
     if(noteWidget.classList.contains('drawing') && !e.target.closest('input,textarea')){
       if(e.key==='Escape'){ e.preventDefault(); setPen(false); return; }
-      if((e.ctrlKey||e.metaKey) && e.key.toLowerCase()==='z'){ e.preventDefault(); undoDrawing(); return; }
     }
     const typing=e.target.isContentEditable || e.target.closest('input,textarea,select,[contenteditable="true"],.math-editor');
     if(typing || e.ctrlKey || e.metaKey || e.altKey) return;
@@ -2323,6 +2669,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     else if(e.key.toLowerCase()==='r') resetTimer();
     else if(e.key.toLowerCase()==='f') toggleFullscreen();
     else if(e.key.toLowerCase()==='l') toggleCard('calc');
+    else if(e.key.toLowerCase()==='k') toggleCard('poll');
     else if(e.key.toLowerCase()==='o') toggleCard('wheel');
     else if(e.key==='+') adjustTime(60000);
     else if(e.key==='-') adjustTime(-60000);
@@ -2347,6 +2694,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
   let penTool = TOOLS.includes(localStorage.getItem('kiviruukki.penTool')) ? localStorage.getItem('kiviruukki.penTool') : 'pen';
 
   function saveDrawing(){
+    histRecord();
     if (boardStore){ boardStore.save({strokes}); return; }
     try{ localStorage.setItem('kiviruukki.drawing', JSON.stringify(strokes)); }
     catch(_){ noteFooter.textContent = t('Piirroksen tallennus ei onnistunut: selaimen muisti on täynnä.'); noteFooter.classList.add('warn'); }
@@ -2479,8 +2827,10 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
   canvas.addEventListener('pointerup', endStroke);
   canvas.addEventListener('pointercancel', endStroke);
 
+  const undoGrp = $('#undoGrp'), undoHome = undoGrp.parentNode, undoSlot = $('#undoSlot');
   function setPen(on){
     noteWidget.classList.toggle('drawing', on);
+    if (on) undoSlot.append(undoGrp); else undoHome.insertBefore(undoGrp, $('#clearText'));
     penBtn.classList.toggle('on', on);
     if (on){ closeMath(false); hideImgBar(); editor.blur(); sizeCanvas(); }
     else setEraser(false);
@@ -2491,11 +2841,9 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     $$('#penBar .tool').forEach(x => x.classList.toggle('on', !on && x.dataset.tool === penTool));
     noteWidget.classList.toggle('erasing', on);
   }
-  function undoDrawing(){ if (strokes.length){ strokes.pop(); redraw(); saveDrawing(); } }
   penBtn.addEventListener('click', () => setPen(!noteWidget.classList.contains('drawing')));
   $('#penDoneBtn').addEventListener('click', () => setPen(false));
   eraserBtn.addEventListener('click', () => setEraser(!erasing));
-  $('#undoDrawBtn').addEventListener('click', undoDrawing);
   $('#clearDrawBtn').addEventListener('click', async () => { if (strokes.length && await askConfirm(t('Poistetaanko kaikki piirrokset?'), '', t('Poista'))) clearDrawing(); });
   function setTool(t){
     penTool = t; localStorage.setItem('kiviruukki.penTool', t);
@@ -2543,6 +2891,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       // capture what is on screen right now (typing may still be waiting for its debounced save)
       clearTimeout(saveTimer);
       if (!current) return Promise.resolve();
+      histRecord();
       if (active) closeMath(false);
       current.html = serialize(); current.strokes = strokes.slice(); current.updated = Date.now();
       return put(current);
@@ -2599,6 +2948,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       strokes = Array.isArray(b.strokes) ? b.strokes : [];
       current = null; sizeCanvas();
       noteBody.scrollTop = 0;
+      histOpen(b.id);
     }
     async function open(id){
       if (current && current.id === id) return;
@@ -2627,7 +2977,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       const b = list.find(x => x.id === id); if (!b) return;
       if (!await askConfirm(t('Poistetaanko taulu') + ' "' + b.name + '"?', t('Sen sisältö häviää pysyvästi.'))) return;
       await req(tx('readwrite').delete(id)).catch(() => {});
-      list = list.filter(x => x.id !== id);
+      list = list.filter(x => x.id !== id); histForget(id);
       if (current && current.id === id){
         current = null;
         if (!list.length){ const nb = {id: uid(), name: t('Taulu') + ' 1', html: '', strokes: [], created: Date.now()}; list.push(nb); await put(nb); }
@@ -2700,8 +3050,9 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
           if (!isEmpty(old)){ list.push(old); await put(old); }
         }
         localStorage.removeItem('kiviruukki.note'); localStorage.removeItem('kiviruukki.drawing');
-        // the page opens on a clean board: reuse an empty one, or start a new one
-        let b = list.find(isEmpty);
+        // the page opens on the board that was open last; with none remembered (or it was deleted) on a clean one
+        let lastId = ''; try{ lastId = localStorage.getItem('kiviruukki.board') || ''; }catch(_){}
+        let b = list.find(x => x.id === lastId) || list.find(isEmpty);
         if (!b){ b = {id: uid(), name: nextName(), html: '', strokes: [], created: Date.now()}; list.push(b); await put(b); }
         show(b); current = b;
         localStorage.setItem('kiviruukki.board', b.id);
@@ -2738,6 +3089,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
   function applyLang(){
     document.documentElement.lang = lang;
     translateTree(document.body);
+    undoBtn.textContent = lang === 'en' ? 'Undo' : 'Peruuta'; // "Peruuta" is also the dialogs' Cancel (one Finnish word, two English ones)
     editor.dataset.placeholder = t('Kirjoita tähän…');
     editor.setAttribute('aria-label', t('Luokan näytölle kirjoitettava teksti'));
     document.body.style.setProperty('--ph-label', JSON.stringify(t('Kirjoita…')));

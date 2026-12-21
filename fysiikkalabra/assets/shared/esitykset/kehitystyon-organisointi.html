@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="fi" data-fi-title="Kehitystyön organisointi" data-en-title="How the development work is organised" data-fi-kortti="Zoomattava animaatio: opettaja, tekoälyagentit, työjono, tarkistukset ja julkaisu." data-en-kortti="A zooming animation: the teacher, AI agents, the queue, checks and publishing." data-fi-kysymys="Miten tekoälyagentit ja ihminen tekevät Ruukkilabraa yhdessä?" data-en-kysymys="How do AI agents and a person build Ruukkilabra together?" data-fi-yleisö="Opettajat ja Ruukkilabran kehittäjät" data-en-yleisö="Teachers and developers of Ruukkilabra" data-kesto="15" data-ryhma="3"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#f7f3ec"><meta name="robots" content="noindex">
 <meta name="description" content="Animoitu esitys siitä, miten Ruukkilabran kehitystyö on organisoitu: opettaja, tekoälyagentit, työjono, tarkistukset ja julkaisu.">
 <title>Ruukkilabra | Kehitystyön organisointi</title>
@@ -40,9 +40,8 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17p
 .brand svg{width:44px;height:44px;flex:none}
 .brand b{font-family:var(--serif);font-size:22px;font-weight:600;color:var(--accent)}
 .brand span{color:var(--ink2);font-size:14px}
-.stage{background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--accent);border-radius:18px;overflow-x:auto;box-shadow:0 10px 28px -14px var(--sh)}
-.stage:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-.stage svg{display:block;width:100%;min-width:680px;height:auto;max-height:max(320px,58vh)}
+.stage{background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--accent);border-radius:18px;overflow:hidden;box-shadow:0 10px 28px -14px var(--sh)}
+.stage svg{display:block;width:100%;height:auto;max-height:max(320px,58vh)}
 .cap{min-height:7.2em;display:flex;flex-direction:column;gap:4px}
 .cap h1::before{content:"";display:block;width:56px;height:5px;border-radius:3px;background:linear-gradient(90deg,#1a4b2e 0 34%,#44af4d 34% 56%,#b5d92d 56% 74%,#ffc914 74% 88%,#d76a10 88%);margin-bottom:10px}
 .cap h1{font-family:var(--serif);font-weight:600;font-size:clamp(24px,3.4vw,34px);line-height:1.15;margin:0;color:var(--accent);text-wrap:balance}
@@ -57,17 +56,12 @@ button.wait{animation:nudge 1.5s ease-in-out infinite}
 button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 .ico{width:44px;padding:0;display:inline-grid;place-items:center}
 .wrap:fullscreen,.wrap:-webkit-full-screen{--fh:clamp(26px,3.6vw,46px);--fp:clamp(18px,2.2vw,28px);max-width:none;width:100%;height:100%;box-sizing:border-box;background:var(--bg);padding:14px max(20px,env(safe-area-inset-left,0px));gap:10px;overflow:hidden;display:grid;grid-template-rows:minmax(0,1fr) calc(var(--fh)*1.25 + var(--fp)*3.1 + 30px) auto;align-content:stretch}
-.wrap:fullscreen>.back,.wrap:fullscreen>.brand,.wrap:fullscreen>.crumb,.wrap:fullscreen>.hint,.wrap:fullscreen>.srcs{display:none}
+.wrap:fullscreen>.back,.wrap:fullscreen>.brand,.wrap:fullscreen>.crumb,.wrap:fullscreen>.hint,.wrap:fullscreen>.srcs,.wrap:fullscreen>.scn,.wrap:fullscreen>.gl,.wrap:fullscreen>.arch,.wrap:fullscreen .log{display:none}
 .wrap:fullscreen .stage{min-height:0;display:flex;overflow:hidden;border-radius:14px}
 .wrap:fullscreen .stage svg{width:100%;height:100%;min-width:0;max-height:none}
 .wrap:fullscreen .cap{min-height:0;height:100%;overflow:hidden;justify-content:flex-start}
 .wrap:fullscreen .cap h1{font-size:var(--fh)}
 .wrap:fullscreen .cap p{font-size:var(--fp);max-width:none}
-.dots{display:flex;gap:6px;margin-left:auto}
-.dots button{min-height:44px;width:30px;padding:0;border:0;background:none;display:grid;place-items:center}
-.dots i{display:block;width:12px;height:12px;border-radius:50%;border:2px solid var(--accent)}
-.dots button[aria-current="true"] i{background:var(--accent)}
-@media (max-width:420px){.dots{gap:0;margin-left:0}.dots button{width:28px}}
 .hint{color:var(--ink2);font-size:13px;margin:0}
 .srcs{border-top:1px solid var(--line);padding-top:12px;color:var(--ink2);font-size:14px}
 .srcs h2{font:600 15px var(--sans);color:var(--ink);margin:0 0 6px}
@@ -96,7 +90,6 @@ rect.shd{fill:var(--sh);stroke:none;pointer-events:none}
 .ringc{stroke:var(--accent);stroke-width:2.5}
 .f1{fill:var(--soft)} .f2{fill:var(--surface)}
 .core{fill:var(--accent)}
-@media (max-width:700px){.stage{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 12px,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(90deg,transparent 0,#000 12px,#000 calc(100% - 36px),transparent)}}
 .scene{display:none}
 .scene.cur{display:block}
 .scbg{fill:var(--surface)}
@@ -138,6 +131,42 @@ rect.shd{fill:var(--sh);stroke:none;pointer-events:none}
 .tile{fill:var(--surface);stroke:var(--line);stroke-width:2;transition:stroke .3s,fill .3s}
 .tile.on{stroke:var(--accent);fill:var(--soft)}
 .bub rect{fill:var(--sage)} .bub path{fill:var(--sage)}
+.scn{display:flex;flex-wrap:wrap;gap:6px}
+.scn a{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border:1.5px solid var(--line);border-radius:999px;color:var(--ink2);font-size:14px;text-decoration:none;background:var(--surface)}
+.scn a:hover{border-color:var(--accent);color:var(--ink)}
+.scn a[aria-current="true"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent);font-weight:600}
+.scn a:focus-visible,details summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+details.gl,details.arch{border:1px solid var(--line);border-radius:14px;background:var(--surface);padding:0 16px}
+details summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:600;color:var(--accent)}
+details[open] summary{border-bottom:1px solid var(--line);margin-bottom:12px}
+.gl dl{margin:0 0 14px;display:grid;grid-template-columns:max-content 1fr;gap:8px 18px;font-size:15px}
+.gl dt{font-weight:700;color:var(--accent)}
+.gl dd{margin:0;max-width:62ch}
+.arch svg{display:block;width:100%;max-width:440px;height:auto;margin:0 auto 14px}
+.arch .note{font-size:15px;fill:var(--ink2)}
+.arch .box{fill:url(#gBoxA)}
+.arch .prog{fill:url(#gProgA)}
+.arch .person{fill:url(#gPerA)}
+.log{display:none;list-style:none;margin:0;padding:0}
+.log li{margin:0 0 8px}
+.log li.cap{font-size:17px;padding:10px 12px;border-left:4px solid var(--accent);background:var(--soft);border-radius:0 10px 10px 0}
+.log li.it{font-size:15px;color:var(--ink2);padding:0 0 0 16px}
+svg a.lnk{cursor:pointer;text-decoration:none}
+svg a.lnk:focus-visible{outline:none}
+svg a.lnk:focus-visible .tile{stroke:var(--accent);stroke-width:5}
+.col{font-size:15px;font-weight:700;fill:var(--accent)}
+.tt{font-size:17px;font-weight:700}
+.sn{font-size:15px;font-weight:700;fill:var(--on-accent);text-anchor:middle}
+.nb{fill:var(--accent)}
+@media (max-width:760px){
+  .stage{display:none}
+  .log{display:block}
+  .cap{min-height:0}
+  .cap p{display:none}
+  #all{display:none}
+  .gl dl{grid-template-columns:1fr;gap:2px 0}
+  .gl dd{margin-bottom:8px}
+}
 @media (prefers-reduced-motion: reduce){
   .a,.tok,.glow,.tile{transition:none}
   .shake .in,.busy .spin,.mk.ok,.mk.bad,.cap p.in{animation:none}
@@ -177,7 +206,7 @@ rect.shd{fill:var(--sh);stroke:none;pointer-events:none}
 </svg><div><b>Ruukkilabra</b><br><span class="L" lang="en">How the development work is organised: roles, the queue, agents and checks</span><span class="L" lang="fi" hidden>Kehitystyön organisointi: roolit, työjono, agentit ja tarkistukset</span></div></div>
 
   <p class="crumb" id="crumb"></p>
-  <div class="stage" tabindex="0" role="region" aria-label="Animaatio / Animation">
+  <div class="stage" role="region" aria-label="Animaatio / Animation">
   <svg id="sv" viewBox="0 0 960 540" role="img" aria-label="Animaatio: Ruukkilabran kehitystyön organisointi. Sisältö on luettavissa kuvan alla olevasta tekstistä.">
     <defs>
       <linearGradient id="gBox" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--surface)"/><stop offset="1" style="stop-color:var(--soft)"/></linearGradient>
@@ -196,8 +225,30 @@ rect.shd{fill:var(--sh);stroke:none;pointer-events:none}
         <path class="wire" d="M465 262L365 288M465 262V288M465 262L565 288"/>
         <rect class="chip" x="420" y="228" width="90" height="34" rx="8"/><rect class="chip" x="325" y="290" width="80" height="34" rx="8"/><rect class="chip" x="425" y="290" width="80" height="34" rx="8"/><rect class="chip" x="525" y="290" width="80" height="34" rx="8"/></g>
       <g class="a rise" data-k="2"><rect class="prog" x="720" y="150" width="210" height="84" rx="4"/><text class="t" x="825" y="188" text-anchor="middle">main</text><text class="s" x="825" y="211" text-anchor="middle">the one shared version</text></g>
-      <g class="a rise" data-k="4"><text class="t" x="480" y="452" text-anchor="middle">113 chapters (FY1–FY8) · 16 FY9 units · 27 FY10 investigations</text><text class="s" x="480" y="478" text-anchor="middle">in 3 language versions · measured: median 2 rounds per chapter (records of 97 chapters)</text></g>
+      <g class="a rise" data-k="4"><text class="t" x="480" y="452" text-anchor="middle">114 chapters (FY1–FY8) · 16 FY9 units · 27 FY10 investigations</text><text class="s" x="480" y="478" text-anchor="middle">in 3 language versions · measured: median 2 rounds per chapter (records of 114 chapters)</text></g>
       <g class="a rise" data-k="3"><rect class="prog" x="720" y="300" width="210" height="84" rx="4"/><text class="t" x="825" y="338" text-anchor="middle">ruukkilab.fi</text><text class="s" x="825" y="361" text-anchor="middle">students</text></g>
+    </g>
+
+    <!-- 10 one task through the system -->
+    <g class="scene" data-i="10">
+      <text class="col a" data-h="0" x="20" y="34">Before the work</text>
+      <text class="col a" data-h="1" x="336" y="34">Work and checks</text>
+      <text class="col a" data-h="2" x="652" y="34">To the site</text>
+      <a class="lnk a rise" data-st="1" href="#skene-5" tabindex="-1"><rect class="tile" x="16" y="52" width="296" height="62" rx="10"/><circle class="nb" cx="44" cy="83" r="15"/><text class="sn" x="44" y="88">1</text><text class="tt" x="70" y="79">A slot in the queue</text><text class="s" x="70" y="101">teacher · tyojono.md</text><text class="mk" x="302" y="92" text-anchor="end"></text></a>
+      <a class="lnk a rise" data-st="2" href="#skene-4" tabindex="-1"><rect class="tile" x="16" y="124" width="296" height="62" rx="10"/><circle class="nb" cx="44" cy="155" r="15"/><text class="sn" x="44" y="160">2</text><text class="tt" x="70" y="151">A worker is started</text><text class="s" x="70" y="173">coordinator</text><text class="mk" x="302" y="164" text-anchor="end"></text></a>
+      <a class="lnk a rise" data-st="3" href="#skene-6" tabindex="-1"><rect class="tile" x="16" y="196" width="296" height="62" rx="10"/><circle class="nb" cx="44" cy="227" r="15"/><text class="sn" x="44" y="232">3</text><text class="tt" x="70" y="223">Meta from the slot</text><text class="s" x="70" y="245">worker · /lesson fy4-N</text><text class="mk" x="302" y="236" text-anchor="end"></text></a>
+      <a class="lnk a rise" data-st="4" href="#skene-7" tabindex="-1"><rect class="tile" x="332" y="52" width="296" height="62" rx="10"/><circle class="nb" cx="360" cy="83" r="15"/><text class="sn" x="360" y="88">4</text><text class="tt" x="386" y="79">Draft from a packet</text><text class="s" x="386" y="101">developer agent</text><text class="mk" x="618" y="92" text-anchor="end"></text></a>
+      <a class="lnk a rise" data-st="5" href="#skene-6" tabindex="-1"><rect class="tile" x="332" y="124" width="296" height="62" rx="10"/><circle class="nb" cx="360" cy="155" r="15"/><text class="sn" x="360" y="160">5</text><text class="tt" x="386" y="151">One automatic round</text><text class="s" x="386" y="173">program · layout 360–1280 px</text><text class="mk" x="618" y="164" text-anchor="end"></text></a>
+      <a class="lnk a rise" data-st="6" href="#skene-6" tabindex="-1"><rect class="tile" x="332" y="196" width="296" height="62" rx="10"/><circle class="nb" cx="360" cy="227" r="15"/><text class="sn" x="360" y="232">6</text><text class="tt" x="386" y="223">Fix, at most twice</text><text class="s" x="386" y="245">developer agent</text><text class="mk" x="618" y="236" text-anchor="end"></text></a>
+      <a class="lnk a rise" data-st="7" href="#skene-6" tabindex="-1"><rect class="tile" x="332" y="268" width="296" height="62" rx="10"/><circle class="nb" cx="360" cy="299" r="15"/><text class="sn" x="360" y="304">7</text><text class="tt" x="386" y="295">Three reviewers</text><text class="s" x="386" y="317">science · pedagogy · visual</text><text class="mk" x="618" y="308" text-anchor="end"></text></a>
+      <a class="lnk a rise" data-st="8" href="#skene-6" tabindex="-1"><rect class="tile" x="332" y="340" width="296" height="62" rx="10"/><circle class="nb" cx="360" cy="371" r="15"/><text class="sn" x="360" y="376">8</text><text class="tt" x="386" y="367">A reviewer rejects</text><text class="s" x="386" y="389">findings A · B · C</text><text class="mk" x="618" y="380" text-anchor="end"></text></a>
+      <a class="lnk a rise" data-st="9" href="#skene-6" tabindex="-1"><rect class="tile" x="332" y="412" width="296" height="62" rx="10"/><circle class="nb" cx="360" cy="443" r="15"/><text class="sn" x="360" y="448">9</text><text class="tt" x="386" y="439">Fix, read again</text><text class="s" x="386" y="461">what changed · max 3 rounds</text><text class="mk" x="618" y="452" text-anchor="end"></text></a>
+      <a class="lnk a rise" data-st="10" href="#skene-5" tabindex="-1"><rect class="tile" x="648" y="52" width="296" height="62" rx="10"/><circle class="nb" cx="676" cy="83" r="15"/><text class="sn" x="676" y="88">10</text><text class="tt" x="702" y="79">Draft pull request</text><text class="s" x="702" y="101">worker · its branch</text><text class="mk" x="934" y="92" text-anchor="end"></text></a>
+      <a class="lnk a rise" data-st="11" href="#skene-10" tabindex="-1"><rect class="tile" x="648" y="124" width="296" height="62" rx="10"/><circle class="nb" cx="676" cy="155" r="15"/><text class="sn" x="676" y="160">11</text><text class="tt" x="702" y="151">Test run and preview</text><text class="s" x="702" y="173">program · changed pages</text><text class="mk" x="934" y="164" text-anchor="end"></text></a>
+      <a class="lnk a rise" data-st="12" href="#skene-3" tabindex="-1"><rect class="tile" x="648" y="196" width="296" height="62" rx="10"/><circle class="nb" cx="676" cy="227" r="15"/><text class="sn" x="676" y="232">12</text><text class="tt" x="702" y="223">Teacher approves</text><text class="s" x="702" y="245">hyvaksynnat.md</text><text class="mk" x="934" y="236" text-anchor="end"></text></a>
+      <a class="lnk a rise" data-st="13" href="#skene-10" tabindex="-1"><rect class="tile" x="648" y="268" width="296" height="62" rx="10"/><circle class="nb" cx="676" cy="299" r="15"/><text class="sn" x="676" y="304">13</text><text class="tt" x="702" y="295">Merge and publish</text><text class="s" x="702" y="317">coordinator · test run</text><text class="mk" x="934" y="308" text-anchor="end"></text></a>
+      <text class="s" x="20" y="506">Steps: as written in the project’s instructions today.</text>
+      <text class="s" x="20" y="528">Example: the chapter fy4-N. A real case from another chapter: step 8.</text>
     </g>
 
     <!-- 1 queue -->
@@ -227,7 +278,7 @@ rect.shd{fill:var(--sh);stroke:none;pointer-events:none}
       <circle class="a cd" id="md" cx="740" cy="190" r="10"/><text class="mk" id="m-main" x="740" y="168" text-anchor="middle"></text>
       <circle class="a cd" id="fx" cx="840" cy="190" r="10"/><text class="mk" id="m-fx" x="840" y="168" text-anchor="middle"></text>
       <rect class="prog" x="60" y="290" width="250" height="84" rx="4"/><text class="t" x="185" y="328" text-anchor="middle">Run on main</text><text class="s" x="185" y="351" text-anchor="middle">after every merge</text>
-      <rect class="prog" x="355" y="290" width="250" height="84" rx="4"/><text class="t" x="480" y="328" text-anchor="middle">Weekly run</text><text class="s" x="480" y="351" text-anchor="middle">the whole site</text>
+      <rect class="prog" x="355" y="290" width="250" height="84" rx="4"/><text class="t" x="480" y="328" text-anchor="middle">Nightly run</text><text class="s" x="480" y="351" text-anchor="middle">the whole site</text>
       <rect class="prog" x="650" y="290" width="250" height="84" rx="4"/><text class="t" x="775" y="328" text-anchor="middle">Site build</text><text class="s" x="775" y="351" text-anchor="middle">out: to ruukkilab.fi</text>
       <rect class="glow" id="g-main" x="644" y="284" width="262" height="96" rx="8"/>
       <text class="big a rise" id="ban" x="480" y="448" text-anchor="middle">A red main comes first</text>
@@ -330,7 +381,7 @@ rect.shd{fill:var(--sh);stroke:none;pointer-events:none}
       <g class="a rise"><rect class="box" x="30" y="90" width="280" height="200" rx="14"/><text class="t" x="54" y="130">Shared blind spots</text>
         <text class="s" x="54" y="160">The three reviewers are the same</text><text class="s" x="54" y="182">family of language model. They</text><text class="s" x="54" y="204">read independently, but they</text><text class="s" x="54" y="226">can miss the same thing.</text></g>
       <g class="a rise"><rect class="box" x="340" y="90" width="280" height="200" rx="14"/><text class="t" x="364" y="130">Scoped browser tests</text>
-        <text class="s" x="364" y="160">A pull request tests only the</text><text class="s" x="364" y="182">pages it can change. A page can</text><text class="s" x="364" y="204">stay broken until the weekly</text><text class="s" x="364" y="226">run tests the whole site.</text></g>
+        <text class="s" x="364" y="160">A pull request tests only the</text><text class="s" x="364" y="182">pages it can change. A page can</text><text class="s" x="364" y="204">stay broken until the nightly</text><text class="s" x="364" y="226">run tests the whole site.</text></g>
       <g class="a rise"><rect class="box" x="650" y="90" width="280" height="200" rx="14"/><text class="t" x="674" y="130">The backlog grows</text>
         <text class="s" x="674" y="160">New exercises are written faster</text><text class="s" x="674" y="182">than they are reviewed. Nothing</text><text class="s" x="674" y="204">unreviewed is shown, but the</text><text class="s" x="674" y="226">queue of reviews gets longer.</text></g>
       <text class="big a rise" x="480" y="390" text-anchor="middle">The harness makes the agents’ work checkable.</text>
@@ -339,7 +390,7 @@ rect.shd{fill:var(--sh);stroke:none;pointer-events:none}
   </svg>
   </div>
 
-  <div class="cap"><h1 id="capT"></h1><p id="capP" aria-live="polite"></p></div>
+  <div class="cap"><h1 id="capT"></h1><p id="capP" aria-live="polite"></p><ol class="log" id="log" aria-live="polite"></ol></div>
 
   <div class="ctl">
     <button id="prev" type="button">Back</button>
@@ -348,10 +399,12 @@ rect.shd{fill:var(--sh);stroke:none;pointer-events:none}
     <button id="all" type="button" aria-pressed="false">Play all</button>
     <button id="lang" type="button">Suomeksi</button>
     <button id="fs" class="ico" type="button" aria-label="Koko näyttö / Full screen" title="F"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-    <div class="dots" id="dots"></div>
   </div>
-  <p class="hint L" lang="en">Next, the right arrow or space moves one step; each scene zooms into one box of the picture before it. The run in scene 5 is an example. The queue items (November 2026), the numbers and the red test run are real.</p>
-  <p class="hint L" lang="fi" hidden>Seuraava, oikea nuoli tai välilyönti vie yhden askeleen eteenpäin; jokainen kohtaus zoomaa edellisen kuvan yhteen laatikkoon. Kohtauksen 5 kulku on esimerkki. Jonon työt (marraskuu 2026), luvut ja punainen testiajo ovat todellisia.</p>
+  <nav class="scn" id="scn"></nav>
+  <details class="arch" id="arch"><summary><span class="L" lang="en">The whole architecture in one picture</span><span class="L" lang="fi" hidden>Koko arkkitehtuuri yhdessä kuvassa</span></summary><svg id="arch-svg" viewBox="0 0 360 780" role="img" aria-label="Koko arkkitehtuuri yhdessä kuvassa / The whole architecture in one picture"><defs><linearGradient id="gBoxA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--surface)"/><stop offset="1" style="stop-color:var(--soft)"/></linearGradient><linearGradient id="gProgA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--surface)"/><stop offset="1" style="stop-color:var(--tint)"/></linearGradient><linearGradient id="gPerA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--p1)"/><stop offset="1" style="stop-color:var(--p2)"/></linearGradient><marker id="ah2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--ink2)"/></marker></defs><rect class="person" x="20" y="6" width="320" height="58" rx="12"/><text class="t pt" x="180" y="32" text-anchor="middle">Teacher</text><text class="s ps" x="180" y="52" text-anchor="middle">plans · approves · permits</text><path class="wire" d="M180 66V88" marker-end="url(#ah2)"/><rect class="prog" x="20" y="92" width="320" height="52" rx="12"/><text class="t" x="180" y="115" text-anchor="middle">Queue</text><text class="s" x="180" y="135" text-anchor="middle">tyojono.md · all open work</text><path class="wire" d="M180 146V168" marker-end="url(#ah2)"/><rect class="box" x="20" y="172" width="320" height="58" rx="12"/><text class="t" x="180" y="198" text-anchor="middle">Coordinator</text><text class="s" x="180" y="218" text-anchor="middle">starts workers · merges</text><path class="wire" d="M180 232V254" marker-end="url(#ah2)"/><text class="note" x="192" y="248">one per item</text><rect x="20" y="260" width="320" height="300" rx="14" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-dasharray="9 7"/><text class="t" x="34" y="286">Worker</text><text class="s" x="34" y="305">up to ten at a time</text><rect class="box" x="20" y="318" width="320" height="50" rx="12"/><text class="t" x="180" y="340" text-anchor="middle">Developer agent</text><text class="s" x="180" y="360" text-anchor="middle">drafts from a packet</text><path class="wire" d="M180 370V392" marker-end="url(#ah2)"/><rect class="prog" x="20" y="394" width="320" height="50" rx="12"/><text class="t" x="180" y="416" text-anchor="middle">Automatic checks</text><text class="s" x="180" y="436" text-anchor="middle">a program</text><path class="wire" d="M180 446V468" marker-end="url(#ah2)"/><rect class="box" x="20" y="470" width="320" height="50" rx="12"/><text class="t" x="180" y="492" text-anchor="middle">Three reviewers</text><text class="s" x="180" y="512" text-anchor="middle">science · pedagogy · visual</text><text class="s" x="34" y="548">ends as a draft change proposal</text><path class="wire" d="M180 562V584" marker-end="url(#ah2)"/><text class="note" x="192" y="578">proposal</text><rect class="prog" x="20" y="588" width="320" height="52" rx="12"/><text class="t" x="180" y="611" text-anchor="middle">Test run and preview</text><text class="s" x="180" y="631" text-anchor="middle">tests the changed pages</text><path class="wire" d="M180 642V664" marker-end="url(#ah2)"/><text class="note" x="192" y="658">approved by the teacher</text><rect class="prog" x="20" y="668" width="320" height="56" rx="12"/><text class="t" x="180" y="693" text-anchor="middle">Shared version</text><text class="s" x="180" y="713" text-anchor="middle">main · the site is built from it</text><path class="wire" d="M180 726V748" marker-end="url(#ah2)"/><text class="t" x="180" y="768" text-anchor="middle">ruukkilab.fi</text></svg></details>
+  <details class="gl" id="gl"><summary><span class="L" lang="en">Glossary</span><span class="L" lang="fi" hidden>Sanasto</span></summary><dl><dt><span class="L" lang="en">Agent</span><span class="L" lang="fi" hidden>Agentti</span></dt><dd><span class="L" lang="en">A language model that works inside a harness and can use tools.</span><span class="L" lang="fi" hidden>Kielimalli, joka toimii valjaiden (harness) sisällä ja voi käyttää työkaluja.</span></dd><dt><span class="L" lang="en">Harness</span><span class="L" lang="fi" hidden>Valjaat (harness)</span></dt><dd><span class="L" lang="en">What surrounds the model: tools, memory, limits, checks and a record. An agent inside it cannot publish.</span><span class="L" lang="fi" hidden>Kielimallia ympäröivä kokonaisuus: työkalut, muisti, rajat, tarkistukset ja kirjanpito. Sen sisällä oleva agentti ei voi julkaista.</span></dd><dt><span class="L" lang="en">Coordinator</span><span class="L" lang="fi" hidden>Koordinaattori</span></dt><dd><span class="L" lang="en">The session that keeps the queue, starts workers and merges with the teacher’s permission. It writes no content.</span><span class="L" lang="fi" hidden>Istunto, joka pitää jonoa, käynnistää työagentit ja yhdistää opettajan luvalla. Se ei kirjoita sisältöä.</span></dd><dt><span class="L" lang="en">Worker</span><span class="L" lang="fi" hidden>Työagentti</span></dt><dd><span class="L" lang="en">One session for one queue item: one branch, one change proposal.</span><span class="L" lang="fi" hidden>Yksi istunto yhtä jonon tehtävää varten: yksi haara, yksi muutosehdotus.</span></dd><dt><span class="L" lang="en">Reviewer</span><span class="L" lang="fi" hidden>Katselmoija</span></dt><dd><span class="L" lang="en">An agent that reads the work independently and judges one thing: physics, pedagogy, or visual and editorial quality.</span><span class="L" lang="fi" hidden>Agentti, joka lukee työn itsenäisesti ja arvioi yhtä asiaa: fysiikkaa, pedagogiikkaa tai ulkoasua ja toimitusta.</span></dd><dt><span class="L" lang="en">Skill</span><span class="L" lang="fi" hidden>Taito (skill)</span></dt><dd><span class="L" lang="en">A package of instructions that an agent loads only when its task needs it.</span><span class="L" lang="fi" hidden>Ohjepaketti, jonka agentti lataa vain silloin, kun tehtävä sitä tarvitsee.</span></dd><dt><span class="L" lang="en">Change proposal (pull request, PR)</span><span class="L" lang="fi" hidden>Muutosehdotus (pull request, PR)</span></dt><dd><span class="L" lang="en">A proposal to add the changes of a branch to the shared version. It is tested before it is merged.</span><span class="L" lang="fi" hidden>Ehdotus haaran muutosten lisäämisestä yhteiseen versioon. Se testataan ennen yhdistämistä.</span></dd><dt><span class="L" lang="en">Test run (CI)</span><span class="L" lang="fi" hidden>Testiajo (CI)</span></dt><dd><span class="L" lang="en">The automatic run of the checks on a change proposal and on the shared version.</span><span class="L" lang="fi" hidden>Tarkistusten automaattinen ajo muutosehdotukselle ja yhteiselle versiolle.</span></dd><dt><span class="L" lang="en">Shared version (main)</span><span class="L" lang="fi" hidden>Yhteinen versio (main)</span></dt><dd><span class="L" lang="en">The one version of everything. The site students use is built from it.</span><span class="L" lang="fi" hidden>Kaiken yksi yhteinen versio. Opiskelijoiden sivusto kootaan siitä.</span></dd><dt><span class="L" lang="en">Queue</span><span class="L" lang="fi" hidden>Työjono</span></dt><dd><span class="L" lang="en">tyojono.md, the one file that lists the open work.</span><span class="L" lang="fi" hidden>tyojono.md, ainoa tiedosto, joka luettelee avoimen työn.</span></dd></dl></details>
+  <p class="hint L" lang="en">Next, the right arrow or space moves one step; each scene zooms into one box of the picture before it. The run in scene 6 is an example. The queue items (November 2026), the numbers and the red test run are real.</p>
+  <p class="hint L" lang="fi" hidden>Seuraava, oikea nuoli tai välilyönti vie yhden askeleen eteenpäin; jokainen kohtaus zoomaa edellisen kuvan yhteen laatikkoon. Kohtauksen 6 kulku on esimerkki. Jonon työt (marraskuu 2026), luvut ja punainen testiajo ovat todellisia.</p>
   <div class="srcs">
     <h2 class="L" lang="en">Sources</h2><h2 class="L" lang="fi" hidden>Lähteet</h2>
     <ul>
@@ -384,7 +437,10 @@ rect.shd{fill:var(--sh);stroke:none;pointer-events:none}
   var sv=document.getElementById('sv'), capT=document.getElementById('capT'), capP=document.getElementById('capP');
   var $=function(s){return sv.querySelector(s)};
   function el(tag,attrs,text){var e=document.createElementNS(NS,tag);for(var k in attrs)e.setAttribute(k,attrs[k]);if(text!=null)e.textContent=text;return e}
-  var fast=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var mqR=window.matchMedia('(prefers-reduced-motion: reduce)'),mqP=window.matchMedia('(max-width:760px)');
+  var fast=mqR.matches||mqP.matches;   // a phone steps through the text; the picture is not shown there (87.12)
+  function setFast(){fast=mqR.matches||mqP.matches}
+  if(mqR.addEventListener){mqR.addEventListener('change',setFast);mqP.addEventListener('change',setFast)}
 
   // scene 0: stage chips
   var stages=[['Pohdinta','phenomenon'],['Ennusta','predict'],['Tutki','explore'],['Teoria','the law'],['Esimerkit','examples'],['Tehtävät','three levels'],['Testaa ja','exit task']];
@@ -442,9 +498,9 @@ rect.shd{fill:var(--sh);stroke:none;pointer-events:none}
   'Back to the writer, which fixes it. No person is needed for this.':'Takaisin kirjoittajalle, joka korjaa sen. Tähän ei tarvita ihmistä.',
   'The checks pass.':'Tarkistukset menevät läpi.',
   'Three reviewer agents read it independently. None sees another’s notes.':'Kolme katselmoija-agenttia lukee luvun toisistaan riippumatta. Kukaan ei näe toisen muistiinpanoja.',
-  'Physics passes. Presentation passes. The pedagogy reviewer finds a step a first-time learner cannot follow.':'Fysiikka hyväksytään. Ulkoasu hyväksytään. Pedagogiikan katselmoija löytää vaiheen, jota ensikertalainen ei pysty seuraamaan.',
-  'The writer fixes that step.':'Kirjoittaja korjaa sen vaiheen.',
-  'Checked again. Only the pedagogy reviewer re-reads; the other two passes still hold.':'Tarkistetaan uudelleen. Vain pedagogiikan katselmoija lukee uudestaan; kaksi muuta hyväksyntää pätevät yhä.',
+  
+  
+  
   'All three pass. The teacher reads a preview of the finished pages.':'Kaikki kolme hyväksyvät. Opettaja lukee valmiiden sivujen esikatselun.',
   'The teacher allows the merge.':'Opettaja antaa luvan yhdistää.',
   'Only now is the chapter built into ruukkilab.fi.':'Vasta nyt luku kootaan osaksi ruukkilab.fi-sivustoa.',
@@ -453,7 +509,7 @@ rect.shd{fill:var(--sh);stroke:none;pointer-events:none}
   'Where a program can test it, the rule becomes a check.':'Kun ohjelma pystyy testaamaan säännön, siitä tehdään tarkistus.',
   'From then on the check runs on every chapter.':'Siitä lähtien tarkistus ajetaan jokaiselle luvulle.',
   'A correction made once holds for every later chapter. The teacher decides how pages must be written.':'Kerran tehty korjaus pätee jokaisessa myöhemmässä luvussa. Opettaja päättää, miten sivut kirjoitetaan.',
-  'The queue is one shared file. A coordinator agent starts workers from it, up to five at a time; three are shown.':'Työjono on yksi yhteinen tiedosto. Koordinaattoriagentti käynnistää siitä työagentteja, enintään viisi kerrallaan; kuvassa on kolme.',
+  'The queue is one shared file. A coordinator agent starts workers from it, up to ten at a time; three are shown.':'Työjono on yksi yhteinen tiedosto. Koordinaattoriagentti käynnistää siitä työagentteja, enintään kymmenen kerrallaan; kuvassa on kolme.',
   'It starts one worker per item, each on a different course so they never edit the same files.':'Se käynnistää yhden työagentin työtä kohti, jokaisen eri moduuliin, jotta ne eivät muokkaa samoja tiedostoja.',
   'Each worker runs the whole write, review, improve loop on its own.':'Jokainen työagentti ajaa koko kirjoita, katselmoi, paranna -kierroksen itse.',
   'Finished chapters come back as previews. A message from another agent is information, never approval.':'Valmiit luvut palaavat esikatseluina. Toisen agentin viesti on tietoa, ei koskaan hyväksyntä.',
@@ -465,8 +521,8 @@ rect.shd{fill:var(--sh);stroke:none;pointer-events:none}
   'approves and decides':'hyväksyy ja päättää','one long session':'yksi pitkä istunto','Worker':'Työagentti','1 item · 1 branch · 1 PR':'1 työ · 1 haara · 1 PR','Developer':'Kehittäjä','writes and fixes':'kirjoittaa ja korjaa','Science':'Fysiikka','Pedagogy':'Pedagogiikka','Visual and language':'Ulkoasu ja kieli','reviewer':'katselmoija',
   'the only list of open work':'ainoa lista avoimesta työstä','FY4 · chapter':'FY4 · luku','FY6 · chapter':'FY6 · luku','FY8 · exercises':'FY8 · tehtävät','Shared script':'Yhteinen skripti','Reserved: claude/lesson-…':'Varattu: claude/lesson-…','Draft pull request':'Muutosehdotus (luonnos)',
   'First commit marks the item reserved':'Ensimmäinen tallennus varaa työn','Work done, three reviews pass':'Työ tehty, kolme katselmointia läpi','CI is green':'Automaattinen testiajo on vihreä','Teacher’s approval recorded in hyvaksynnat.md':'Opettajan hyväksyntä kirjattu: hyvaksynnat.md','Coordinator merges; the item leaves the queue':'Koordinaattori yhdistää; työ poistuu jonosta',
-  'CI: changed pages':'testiajo: muuttuneet sivut','Run on main':'Uusi testiajo','after every merge':'jokaisen yhdistämisen jälkeen','Weekly run':'Viikkoajo','the whole site':'koko sivusto','built from the run on main':'kootaan mainin ajosta','A red main comes first':'Punainen yhteinen versio ensin','Nothing else is merged before the fix':'Muuta ei yhdistetä ennen korjausta',
-  'Scoped browser tests':'Rajattu selaintestaus','A pull request tests only the':'Muutosehdotus testaa vain sivut,','pages it can change. A page can':'joita se voi muuttaa. Sivu voi','stay broken until the weekly':'olla rikki, kunnes viikkoajo','run tests the whole site.':'testaa koko sivuston.',
+  'CI: changed pages':'testiajo: muuttuneet sivut','Run on main':'Uusi testiajo','after every merge':'jokaisen yhdistämisen jälkeen','Nightly run':'Yöajo','the whole site':'koko sivusto','built from the run on main':'kootaan mainin ajosta','A red main comes first':'Punainen yhteinen versio ensin','Nothing else is merged before the fix':'Muuta ei yhdistetä ennen korjausta',
+  'Scoped browser tests':'Rajattu selaintestaus','A pull request tests only the':'Muutosehdotus testaa vain sivut,','pages it can change. A page can':'joita se voi muuttaa. Sivu voi','stay broken until the nightly':'olla rikki, kunnes yöajo','run tests the whole site.':'testaa koko sivuston.',
   'The backlog grows':'Jono kasvaa','New exercises are written faster':'Uusia tehtäviä syntyy nopeammin','than they are reviewed. Nothing':'kuin niitä katselmoidaan.','unreviewed is shown, but the':'Katselmoimatonta ei näytetä,','queue of reviews gets longer.':'mutta jono pitenee.',
   'What is published is always the teacher’s decision.':'Julkaisusta päättää aina opettaja.',
   'The teacher approves content and figures and decides what is published.':'Opettaja hyväksyy sisällön ja kuvat ja päättää, mitä julkaistaan.',
@@ -482,8 +538,8 @@ rect.shd{fill:var(--sh);stroke:none;pointer-events:none}
   'The green pull request is merged.':'Vihreä muutosehdotus yhdistetään.',
   'After the merge, main is tested again against a different base. It can test pages the pull request’s run did not.':'Yhdistämisen jälkeen yhteinen versio testataan uudelleen eri vertailukohtaa vasten. Ajo voi testata sivuja, joita muutosehdotuksen ajo ei testannut.',
   'If main is red, fixing it is the next job. Nothing else is merged before the fix.':'Jos yhteinen versio on punainen, sen korjaus on seuraava työ. Mitään muuta ei yhdistetä ennen sitä.',
-  'After the fix the site is built from the run on main. The whole site is tested in the weekly run.':'Korjauksen jälkeen sivusto kootaan tästä ajosta. Koko sivusto testataan viikkoajossa.',
-  'At most five workers run at a time, each on a different course; work on one course goes one item after another. A change to shared files runs alone and is merged first.':'Enintään viisi työagenttia kerrallaan, kukin eri kurssilla; saman kurssin työt tehdään peräkkäin. Yhteisiin tiedostoihin koskeva muutos ajetaan yksin ja yhdistetään ensin.',
+  'After the fix the site is built from the run on main. The whole site is tested in the nightly run.':'Korjauksen jälkeen sivusto kootaan tästä ajosta. Koko sivusto testataan yöajossa.',
+  'At most ten workers run at a time, each on a different course; work on one course goes one item after another. A change to shared files runs alone and is merged first.':'Enintään kymmenen työagenttia kerrallaan, kukin eri kurssilla; saman kurssin työt tehdään peräkkäin. Yhteisiin tiedostoihin koskeva muutos ajetaan yksin ja yhdistetään ensin.',
   'A course’s own change may be merged even when it is behind the shared version, if its own test run is green and nothing conflicts. A shared change goes alone and first.':'Kurssin oma muutos saa olla yhteisen version jäljessä, jos sen oma testiajo on vihreä eikä konfliktia ole. Yhteinen muutos tehdään yksin ja ensin.',
   'Since 3 December the test run also generates the figure list, the assessment and coverage reports and the submission files. Nobody writes or commits them.':'3. joulukuuta alkaen testiajo tekee myös kuvaluettelon, arviointi- ja kattavuusraportit ja palautustiedostot. Kukaan ei kirjoita tai tallenna niitä käsin.',
   'The test run also generates: figure list, assessment and coverage reports, submission files':'Testiajo tekee myös: kuvaluettelon, arviointi- ja kattavuusraportit, palautustiedostot',
@@ -508,29 +564,35 @@ rect.shd{fill:var(--sh);stroke:none;pointer-events:none}
   'The outer boundary: an agent cannot publish. Together, the rings are the harness, and every agent works inside the same one.':'Uloin raja: agentti ei voi julkaista. Yhdessä nämä kehät ovat valjaat (harness), ja jokainen agentti toimii samoissa valjaissa.',
   'All three pass. The worker updates its draft pull request with the results.':'Kaikki kolme hyväksyvät. Työagentti päivittää muutosehdotuksensa tuloksilla.',
   'The pull request goes out to the coordinator. What happens to it is one level up.':'Muutosehdotus lähtee koordinaattorille. Sen jatko on yhtä tasoa ylempänä.',
-  'The teacher’s work':'Opettajan työ','Plans':'Suunnittelee','what is done and in which order':'mitä tehdään ja missä järjestyksessä','to the queue':'työjonoon','Approves figures and content':'Hyväksyy kuvat ja sisällön','before anything new is published':'ennen kuin uutta julkaistaan','to the agents':'agenteille','Reads the preview':'Lukee esikatselun','the finished pages of a change':'muutoksen valmiit sivut','from the agents':'agenteilta','Gives permission':'Antaa luvan','“You may merge”, recorded in hyvaksynnat.md':'”Saat yhdistää”, kirjataan: hyvaksynnat.md','to the coordinator':'koordinaattorille','Remarks':'Huomauttaa','a remark becomes a rule for every agent':'huomiosta tulee sääntö kaikille agenteille','to the rules':'sääntöihin','Agents write the pages, run the checks and do the rounds in between.':'Sivujen kirjoitus, tarkistukset ja välikierrokset ovat agenttien työtä.','The teacher decides what is worked on. The decisions are written into the queue with their date.':'Opettaja päättää, mitä tehdään. Päätökset kirjataan työjonoon päivämäärineen.','Figures and material content changes need the teacher’s approval. Automatic review never replaces it.':'Kuvat ja olennaiset sisältömuutokset tarvitsevat opettajan hyväksynnän. Automaattinen katselmointi ei korvaa sitä.','Every change comes back as a preview of the pages it alters.':'Jokainen muutos palaa esikatseluna sivuista, joita se muuttaa.','Merging is the publication decision. Nothing is merged without the approval recorded in hyvaksynnat.md.':'Yhdistäminen on julkaisupäätös. Mitään ei yhdistetä ilman tiedostoon hyvaksynnat.md kirjattua hyväksyntää.','A remark made once is turned into a rule or a check, so it holds for every later chapter.':'Kerran annettu huomio muutetaan säännöksi tai tarkistukseksi, joten se pätee kaikissa myöhemmissä luvuissa.','Everything else is done by the agents. That is the next box.':'Kaiken muun tekevät agentit. Se on seuraava laatikko.','113 chapters (FY1–FY8) · 16 FY9 units · 27 FY10 investigations':'113 lukua (FY1–FY8) · 16 FY9-yksikköä · 27 FY10-tutkimusta','in 3 language versions · measured: median 2 rounds per chapter (records of 97 chapters)':'kolmena kieliversiona · mitattu: mediaani 2 kierrosta lukua kohti (97 luvun kirjanpito)','In numbers, from the project’s own records. Next we zoom into each box.':'Lukuina, projektin omasta kirjanpidosta. Seuraavaksi zoomataan laatikko kerrallaan.','The site students use is built from main.':'Opiskelijoiden sivusto kootaan yhteisestä versiosta.','All open work is in one file. These four are real items from the queue in November 2026.':'Kaikki avoin työ on yhdessä tiedostossa. Nämä neljä ovat todellisia töitä jonosta marraskuulta 2026.','A program checks it. A real case: in the chapter Teho the check found 13 formulas cut off on a 360 px phone screen.':'Ohjelma tarkistaa sen. Todellinen tapaus: luvussa Teho tarkistus löysi 13 kaavaa, jotka leikkautuivat 360 px:n puhelinnäytöllä.','This is normal: of the 97 chapters with records, 77 needed more than one round.':'Tämä on tavallista: kirjanpidon 97 luvusta 77 on tarvinnut useamman kuin yhden kierroksen.','This happened on 13 November 2026: change #528 was green, but the run after the merge failed on the English version of chapter 1 at phone width. Change #534 fixed it.':'Näin kävi 13.11.2026: muutos #528 oli vihreä, mutta yhdistämisen jälkeinen ajo kaatui luvun 1 englanninkieliseen versioon puhelimen leveydellä. Muutos #534 korjasi sen.','main':'Yhteinen versio','Pull request':'Muutosehdotus',
+  'The teacher’s work':'Opettajan työ','Plans':'Suunnittelee','what is done and in which order':'mitä tehdään ja missä järjestyksessä','to the queue':'työjonoon','Approves figures and content':'Hyväksyy kuvat ja sisällön','before anything new is published':'ennen kuin uutta julkaistaan','to the agents':'agenteille','Reads the preview':'Lukee esikatselun','the finished pages of a change':'muutoksen valmiit sivut','from the agents':'agenteilta','Gives permission':'Antaa luvan','“You may merge”, recorded in hyvaksynnat.md':'”Saat yhdistää”, kirjataan: hyvaksynnat.md','to the coordinator':'koordinaattorille','Remarks':'Huomauttaa','a remark becomes a rule for every agent':'huomiosta tulee sääntö kaikille agenteille','to the rules':'sääntöihin','Agents write the pages, run the checks and do the rounds in between.':'Sivujen kirjoitus, tarkistukset ja välikierrokset ovat agenttien työtä.','The teacher decides what is worked on. The decisions are written into the queue with their date.':'Opettaja päättää, mitä tehdään. Päätökset kirjataan työjonoon päivämäärineen.','Figures and material content changes need the teacher’s approval. Automatic review never replaces it.':'Kuvat ja olennaiset sisältömuutokset tarvitsevat opettajan hyväksynnän. Automaattinen katselmointi ei korvaa sitä.','Every change comes back as a preview of the pages it alters.':'Jokainen muutos palaa esikatseluna sivuista, joita se muuttaa.','Merging is the publication decision. Nothing is merged without the approval recorded in hyvaksynnat.md.':'Yhdistäminen on julkaisupäätös. Mitään ei yhdistetä ilman tiedostoon hyvaksynnat.md kirjattua hyväksyntää.','A remark made once is turned into a rule or a check, so it holds for every later chapter.':'Kerran annettu huomio muutetaan säännöksi tai tarkistukseksi, joten se pätee kaikissa myöhemmissä luvuissa.','Everything else is done by the agents. That is the next box.':'Kaiken muun tekevät agentit. Se on seuraava laatikko.','114 chapters (FY1–FY8) · 16 FY9 units · 27 FY10 investigations':'114 lukua (FY1–FY8) · 16 FY9-yksikköä · 27 FY10-tutkimusta','in 3 language versions · measured: median 2 rounds per chapter (records of 114 chapters)':'kolmena kieliversiona · mitattu: mediaani 2 kierrosta lukua kohti (114 luvun kirjanpito)','In numbers, from the project’s own records. Next we zoom into each box.':'Lukuina, projektin omasta kirjanpidosta. Seuraavaksi zoomataan laatikko kerrallaan.','The site students use is built from main.':'Opiskelijoiden sivusto kootaan yhteisestä versiosta.','All open work is in one file. These four are real items from the queue in November 2026.':'Kaikki avoin työ on yhdessä tiedostossa. Nämä neljä ovat todellisia töitä jonosta marraskuulta 2026.','This happened on 13 November 2026: change #528 was green, but the run after the merge failed on the English version of chapter 1 at phone width. Change #534 fixed it.':'Näin kävi 13.11.2026: muutos #528 oli vihreä, mutta yhdistämisen jälkeinen ajo kaatui luvun 1 englanninkieliseen versioon puhelimen leveydellä. Muutos #534 korjasi sen.','main':'Yhteinen versio','Pull request':'Muutosehdotus',
   'Back':'Takaisin','Replay':'Toista uudelleen','Next':'Seuraava','Play all':'Toista kaikki','Stop':'Pysäytä','Scene ':'Kohtaus '};
-  var EN={'The site students use is built from main.':'The site students use is built from the shared version.','pull requests':'proposals','CI builds the site':'the test run builds the site','main':'Shared version','the one shared version':'git: main','Finished work goes as pull requests into main, the one shared version of everything.':'Finished work goes as change proposals (pull requests) into the shared version (main).','merged into main: ':'merged: ','The coordinator merges the work into main.':'The coordinator merges the work into the shared version.','Draft pull request':'Change proposal (draft)','First commit marks the item reserved':'The first save marks the item reserved','CI is green':'The automatic test run is green','A branch is invisible to other sessions, so an item is taken by opening a draft pull request.':'An agent’s working copy (branch) is invisible to the others, so an item is taken by opening a draft change proposal.','The work happens on the branch. Reviews and checks are recorded in the pull request.':'The work happens in the working copy. Reviews and checks are recorded in the change proposal.','The coordinator merges. The same pull request removes the item from the queue.':'The coordinator merges. The same change proposal removes the item from the queue.','CI: changed pages':'test run: changed pages','Pull request':'Proposal','Run on main':'New test run','A red main comes first':'A red shared version comes first','Merging and main':'Merging into the shared version','A pull request’s CI tests in a browser only the pages the change can alter.':'A change proposal’s automatic test run (CI) tests in a browser only the pages the change can alter.','The green pull request is merged.':'The green change proposal is merged.','After the merge, main is tested again against a different base. It can test pages the pull request’s run did not.':'After the merge, the shared version is tested again against a different base. That run can test pages the proposal’s run did not.','If main is red, fixing it is the next job. Nothing else is merged before the fix.':'If the shared version is red, fixing it is the next job. Nothing else is merged before the fix.','After the fix the site is built from the run on main. The whole site is tested in the weekly run.':'After the fix the site is built from that run. The whole site is tested in the weekly run.','Never push to main':'Never past review','Task: main is red':'Task: the test run is red','when main is red':'when a test run is red','CI triage':'Test-failure triage','A red main loads the CI triage skill instead.':'A red test run loads the test-failure triage skill instead.','A pull request tests only the':'A change proposal tests only the','All three pass. The worker updates its draft pull request with the results.':'All three pass. The worker updates its draft change proposal with the results.','The pull request goes out to the coordinator. What happens to it is one level up.':'The change proposal goes out to the coordinator. What happens to it is one level up.'};
+  var EN={'The site students use is built from main.':'The site students use is built from the shared version.','pull requests':'proposals','CI builds the site':'the test run builds the site','main':'Shared version','the one shared version':'git: main','Finished work goes as pull requests into main, the one shared version of everything.':'Finished work goes as change proposals (pull requests) into the shared version (main).','merged into main: ':'merged: ','The coordinator merges the work into main.':'The coordinator merges the work into the shared version.','Draft pull request':'Change proposal (draft)','First commit marks the item reserved':'The first save marks the item reserved','CI is green':'The automatic test run is green','A branch is invisible to other sessions, so an item is taken by opening a draft pull request.':'An agent’s working copy (branch) is invisible to the others, so an item is taken by opening a draft change proposal.','The work happens on the branch. Reviews and checks are recorded in the pull request.':'The work happens in the working copy. Reviews and checks are recorded in the change proposal.','The coordinator merges. The same pull request removes the item from the queue.':'The coordinator merges. The same change proposal removes the item from the queue.','CI: changed pages':'test run: changed pages','Pull request':'Proposal','Run on main':'New test run','A red main comes first':'A red shared version comes first','Merging and main':'Merging into the shared version','A pull request’s CI tests in a browser only the pages the change can alter.':'A change proposal’s automatic test run (CI) tests in a browser only the pages the change can alter.','The green pull request is merged.':'The green change proposal is merged.','After the merge, main is tested again against a different base. It can test pages the pull request’s run did not.':'After the merge, the shared version is tested again against a different base. That run can test pages the proposal’s run did not.','If main is red, fixing it is the next job. Nothing else is merged before the fix.':'If the shared version is red, fixing it is the next job. Nothing else is merged before the fix.','After the fix the site is built from the run on main. The whole site is tested in the nightly run.':'After the fix the site is built from that run. The whole site is tested in the nightly run.','Never push to main':'Never past review','Task: main is red':'Task: the test run is red','when main is red':'when a test run is red','CI triage':'Test-failure triage','A red main loads the CI triage skill instead.':'A red test run loads the test-failure triage skill instead.','A pull request tests only the':'A change proposal tests only the','All three pass. The worker updates its draft pull request with the results.':'All three pass. The worker updates its draft change proposal with the results.','The pull request goes out to the coordinator. What happens to it is one level up.':'The change proposal goes out to the coordinator. What happens to it is one level up.'};
+  (function(){var add={"One task": "Yksi tehtävä", "One task through the whole system: making a chapter of FY4": "Yksi tehtävä läpi järjestelmän: FY4-luvun tekeminen", "Before the work": "Ennen työtä", "Work and checks": "Työ ja tarkistukset", "To the site": "Sivustolle", "A slot in the queue": "Paikka työjonossa", "teacher · tyojono.md": "opettaja · tyojono.md", "A worker is started": "Työagentti käynnistetään", "coordinator": "koordinaattori", "Meta from the slot": "Luvun tiedot paikasta", "worker · /lesson fy4-N": "työagentti · /lesson fy4-N", "Draft from a packet": "Luonnos paketista", "developer agent": "kehittäjäagentti", "One automatic round": "Yksi automaattikierros", "program · layout 360–1280 px": "ohjelma · asettelu 360–1280 px", "Fix, at most twice": "Korjaus, enintään 2 ×", "Three reviewers": "Kolme katselmoijaa", "science · pedagogy · visual": "tiede · pedagogiikka · ulkoasu", "A reviewer rejects": "Katselmoija hylkää", "findings A · B · C": "havainnot A · B · C", "Fix, read again": "Korjaus ja uusi luku", "what changed · max 3 rounds": "vain muuttunut · enint. 3 kierr.", "worker · its branch": "työagentti · oma haara", "Test run and preview": "Testiajo ja esikatselu", "program · changed pages": "ohjelma · muuttuneet sivut", "Teacher approves": "Opettaja hyväksyy", "hyvaksynnat.md": "hyvaksynnat.md", "Merge and publish": "Yhdistäminen ja julkaisu", "coordinator · test run": "koordinaattori · testiajo", "Steps: as written in the project’s instructions today.": "Vaiheet: sellaisina kuin projektin ohjeet ne nykyään kuvaavat.", "Example: the chapter fy4-N. A real case from another chapter: step 8.": "Esimerkki: luku fy4-N. Todellinen tapaus toisesta luvusta: vaihe 8.", "One task through the whole system: making a chapter of the course FY4. The chapter fy4-N is an example. The 13 steps are how the project works today.": "Yksi tehtävä koko järjestelmän läpi: FY4-kurssin luvun tekeminen. Luku fy4-N on esimerkki. 13 vaihetta ovat sitä, miten projekti toimii nykyään.", "Step 1. The slot is in the course plan, and the teacher’s decision puts the item in the queue file tyojono.md. No other list holds open work.": "Vaihe 1. Paikka on kurssisuunnitelmassa, ja opettajan päätös vie tehtävän työjonotiedostoon tyojono.md. Mikään muu lista ei sisällä avointa työtä.", "Step 2. The coordinator starts one worker session for the item. The coordinator writes no content itself.": "Vaihe 2. Koordinaattori käynnistää tehtävälle yhden työistunnon. Koordinaattori ei itse kirjoita sisältöä.", "Step 3. The worker reserves the item with a draft change proposal and runs /lesson fy4-N. Its first step makes the chapter’s meta file from the slot in the course plan.": "Vaihe 3. Työagentti varaa tehtävän luonnos-muutosehdotuksella ja ajaa komennon /lesson fy4-N. Sen ensimmäinen askel tekee luvun metatiedoston kurssisuunnitelman paikasta.", "Step 4. A developer agent drafts the chapter from a packet: text, figures, a simulation and exercises with full solutions. The worker itself opens no lesson file.": "Vaihe 4. Kehittäjäagentti luonnostelee luvun paketista: tekstin, kuvat, simulaation ja tehtävät täysine ratkaisuineen. Työagentti itse ei avaa luvun tiedostoja.", "Step 5. One command runs the whole automatic round: text checks, solutions, formulas, translations, the build, the simulation and the layout at 360 to 1280 px.": "Vaihe 5. Yksi komento ajaa koko automaattikierroksen: tekstitarkistukset, ratkaisut, kaavat, käännökset, koonnin, simulaation ja asettelun 360–1280 px:llä.", "Step 6. If a check fails, the developer agent fixes it from the failing lines, at most twice. No person is needed.": "Vaihe 6. Jos tarkistus epäonnistuu, kehittäjäagentti korjaa sen epäonnistuneiden rivien perusteella, enintään kahdesti. Ihmistä ei tarvita.", "Step 7. Three reviewer agents read the chapter independently, each from its own packet: physics, pedagogy, and visual and editorial.": "Vaihe 7. Kolme katselmoijaagenttia lukee luvun toisistaan riippumatta, kukin omasta paketistaan: fysiikka, pedagogiikka sekä ulkoasu ja toimitus.", "Step 8. A real case, from chapter fy1-2: the science reviewer rejected the English version. The simulation showed 15,341 km/s with a decimal comma, which in English reads as fifteen thousand.": "Vaihe 8. Todellinen tapaus luvusta fy1-2: tiedekatselmoija hylkäsi englanninkielisen version. Simulaatio näytti nopeuden desimaalipilkulla (15,341 km/s), ja englanniksi se luetaan viidentoista tuhannen km/s:n arvoksi.", "Step 9. The findings are sorted: A scientific or pedagogical, B usability or presentation, C cosmetic. The developer agent fixes A and B. Only the reviewers whose scope changed read again, at most three rounds.": "Vaihe 9. Havainnot lajitellaan: A tieteellinen tai pedagoginen, B käytettävyys tai esitystapa, C kosmeettinen. Kehittäjäagentti korjaa A- ja B-havainnot. Vain ne katselmoijat lukevat uudelleen, joiden alue muuttui, enintään kolme kierrosta.", "Step 10. The worker records usage, runs the finishing check, pushes the branch and updates the draft change proposal with the reviews, the rounds and the cost.": "Vaihe 10. Työagentti kirjaa kulutuksen, ajaa päätöstarkistuksen, työntää haaran ja päivittää luonnos-muutosehdotuksen katselmoinneilla, kierroksilla ja kustannuksilla.", "Step 11. The automatic test run builds the site and tests in a browser only the pages the change can alter. The proposal’s preview shows the finished pages.": "Vaihe 11. Automaattinen testiajo kokoaa sivuston ja testaa selaimessa vain ne sivut, joihin muutos voi vaikuttaa. Muutosehdotuksen esikatselu näyttää valmiit sivut.", "Step 12. The teacher reads the preview and approves new text and figures. The approval counts only when it is recorded in hyvaksynnat.md in the shared version.": "Vaihe 12. Opettaja lukee esikatselun ja hyväksyy uudet tekstit ja kuvat. Hyväksyntä lasketaan vain, kun se on kirjattu yhteisen version tiedostoon hyvaksynnat.md.", "Step 13. The coordinator merges, with the teacher’s permission, and checks the test run on the shared version. The proposal removes the item from the queue, and the site is published at ruukkilab.fi.": "Vaihe 13. Koordinaattori yhdistää opettajan luvalla ja tarkistaa yhteisen version testiajon. Muutosehdotus poistaa tehtävän jonosta, ja sivusto julkaistaan osoitteessa ruukkilab.fi.", "Each box below zooms into one of these steps. The step boxes here link to them.": "Seuraavat laatikot zoomaavat näihin vaiheisiin. Tämän kuvan vaihelaatikot linkittävät niihin.", "A program checks it. A real kind of finding: a formula cut off on a 360 px phone screen.": "Ohjelma tarkistaa sen. Todellinen löydöstyyppi: kaava, joka leikkautuu 360 px:n puhelinnäytöllä.", "The pedagogy and presentation reviews pass. The science reviewer rejects. A real case, chapter fy1-2: the English simulation showed 15,341 km/s with a decimal comma, which reads as fifteen thousand.": "Pedagogiikka- ja ulkoasukatselmointi hyväksyvät. Tiedekatselmoija hylkää. Todellinen tapaus, luku fy1-2: englanninkielinen simulaatio näytti 15,341 km/s desimaalipilkulla, ja se luetaan viidentoista tuhannen arvoksi.", "This is normal: of the 114 chapters with records, 96 needed more than one round.": "Tämä on tavallista: kirjanpidon 114 luvusta 96 on tarvinnut useamman kuin yhden kierroksen.", "The writer fixes the number format.": "Kirjoittaja korjaa lukujen muodon.", "Checked again. Only the science reviewer re-reads; the other two passes still hold.": "Tarkistetaan uudelleen. Vain tiedekatselmoija lukee uudelleen; kaksi muuta hyväksyntää pätevät yhä.", "Teacher": "Opettaja", "plans · approves · permits": "suunnittelee · hyväksyy · antaa luvan", "tyojono.md · all open work": "tyojono.md · kaikki avoin työ", "starts workers · merges": "käynnistää työagentit · yhdistää", "one per item": "yksi per tehtävä", "Worker": "Työagentti", "up to ten at a time": "enintään kymmenen kerrallaan", "drafts from a packet": "luonnostelee paketista", "Developer agent": "Kehittäjäagentti", "Automatic checks": "Automaattiset tarkistukset", "a program": "ohjelma", "ends as a draft change proposal": "päättyy luonnos-muutosehdotukseen", "proposal": "muutosehdotus", "tests the changed pages": "testaa muuttuneet sivut", "approved by the teacher": "opettajan hyväksymä", "Shared version": "Yhteinen versio", "main · the site is built from it": "main · sivusto kootaan siitä", "The whole architecture in one picture": "Koko arkkitehtuuri yhdessä kuvassa"};for(var k in add)if(FI[k]==null)FI[k]=add[k]})();
   var lang='fi';   // the site's language; English only when chosen or when the browser asks for it
   try{var sv0=localStorage.getItem('rl-lang');if(sv0==='fi'||sv0==='en')lang=sv0;else if((navigator.language||'').slice(0,2)==='en')lang='en'}catch(e){if((navigator.language||'').slice(0,2)==='en')lang='en'}
   var q0=/[?&]lang=(fi|en)(&|$)/.exec(location.search);if(q0)lang=q0[1];   // a link from the list of presentations names the language
   function T(s){return lang==='fi'?(FI[s]!=null?FI[s]:s):(EN[s]!=null?EN[s]:s)}
-  var titles=['The whole picture','The queue steers the work','An agent is a language model inside a harness','One job: write, review, improve','The development work: a coordinator and workers','Merging and main','A teacher’s remark becomes a rule','Skills: instructions only when needed','What this does not solve','The teacher’s work'];
+  var titles=['The whole picture','The queue steers the work','An agent is a language model inside a harness','One job: write, review, improve','The development work: a coordinator and workers','Merging and main','A teacher’s remark becomes a rule','Skills: instructions only when needed','What this does not solve','The teacher’s work','One task through the whole system: making a chapter of FY4'];
   var run=0, cur=0, auto=false, CANCEL={};
   // zoom tree: narrative order, each scene's parent, and the box in the parent it zooms into
-  var order=[0,9,4,1,3,2,6,7,5,8];
-  var parent={0:null,9:0,4:0,1:4,3:4,2:3,6:2,7:2,5:0,8:0};
-  var anchor={9:[30,200,170,100],4:[320,150,290,200],1:[310,80,140,70],3:[600,234,200,72],2:[40,220,150,90],6:[585,326,300,48],7:[585,202,300,48],5:[720,150,210,84],8:[0,0,960,540]};
-  var short=['Whole','Queue','One agent','One job','Development work','main','Checks','Instructions','Limits','Teacher'];
+  var order=[0,10,9,4,1,3,2,6,7,5,8];
+  var parent={0:null,10:0,9:0,4:0,1:4,3:4,2:3,6:2,7:2,5:0,8:0};
+  var anchor={10:[0,0,960,540],9:[30,200,170,100],4:[320,150,290,200],1:[310,80,140,70],3:[600,234,200,72],2:[40,220,150,90],6:[585,326,300,48],7:[585,202,300,48],5:[720,150,210,84],8:[0,0,960,540]};
+  var short=['Whole','Queue','One agent','One job','Development work','main','Checks','Instructions','Limits','Teacher','One task'];
   sv.querySelectorAll('.wire').forEach(function(w){w.setAttribute('pathLength','1')});
   var shown=null, zooming=false;
   sv.querySelectorAll('.scene').forEach(function(g){g.insertBefore(el('rect',{'class':'scbg',x:0,y:0,width:960,height:540}),g.firstChild)});
 
+  var logEl=document.getElementById('log');
+  function logAdd(txt,cap){var last=logEl.lastElementChild;if(last&&last.textContent===txt)return;if(last)last.classList.remove('now');var li=document.createElement('li');li.className=cap?'cap now':'it';li.textContent=txt;logEl.appendChild(li)}
+  function logNode(e){var sc=e.closest&&e.closest('.scene');if(sc&&sc.getAttribute('data-i')==='10')return;var ts=e.tagName==='text'?[e]:Array.prototype.slice.call(e.querySelectorAll('text'));
+    var tx=ts.filter(function(t){return !t.classList.contains('mk')&&t.id!=='pub'&&t.textContent.trim()}).map(function(t){return t.textContent.trim()});
+    if(tx.length)logAdd(tx.length>1?tx[0]+' — '+tx.slice(1).join(' '):tx[0],false)}
   function api(my,quiet){
     var a={
       w:function(ms){if(quiet)return Promise.resolve();if(!auto&&ms>=1700)return hold(my);return new Promise(function(res,rej){setTimeout(function(){my===run?res():rej(CANCEL)},fast?0:ms)})},
-      quiet:quiet,say:function(t){if(quiet)return;said=true;capP.textContent=T(t);capP.classList.remove('in');capP.getBoundingClientRect();capP.classList.add('in')},
-      on:function(e){e.classList.add('on')}, off:function(e){e.classList.remove('on')},
+      quiet:quiet,say:function(t){if(quiet)return;said=true;if(mqP.matches)logAdd(T(t),true);capP.textContent=T(t);capP.classList.remove('in');capP.getBoundingClientRect();capP.classList.add('in')},
+      on:function(e){e.classList.add('on');if(!quiet&&mqP.matches)logNode(e)}, off:function(e){e.classList.remove('on')},
       place:function(e,p){e.style.transition='none';e.style.transform='translate('+p[0]+'px,'+p[1]+'px)';e.getBoundingClientRect();e.style.transition=''},
       move:function(e,p){e.style.transform='translate('+p[0]+'px,'+p[1]+'px)'},
       mark:function(e,k){e.textContent=k==='ok'?'✓':k==='bad'?'✗':'';e.setAttribute('class','mk'+(k?' '+k:''))},
@@ -540,6 +602,7 @@ rect.shd{fill:var(--sh);stroke:none;pointer-events:none}
   function reset(i){
     var g=sv.querySelector('.scene[data-i="'+i+'"]');
     g.querySelectorAll('.on').forEach(function(e){e.classList.remove('on')});
+    g.querySelectorAll('a.lnk').forEach(function(e){e.setAttribute('tabindex','-1')});
     g.querySelectorAll('.mk').forEach(function(e){e.textContent='';e.setAttribute('class','mk')});
     g.querySelectorAll('.busy').forEach(function(e){e.classList.remove('busy')});
     g.querySelectorAll('.shake').forEach(function(e){e.classList.remove('shake')});
@@ -577,21 +640,21 @@ rect.shd{fill:var(--sh);stroke:none;pointer-events:none}
       a.place(d1,P.w);a.place(d2,P.c);a.place(d3,P.c);a.on(d1);
       a.say('A writer agent drafts the chapter: text, figures, a simulation, exercises with full solutions.');await a.w(2200);
       a.move(d1,P.c);await a.w(1000);a.mark(mc,'bad');a.shake(d1);
-      a.say('A program checks it. A real case: in the chapter Teho the check found 13 formulas cut off on a 360 px phone screen.');await a.w(2200);
+      a.say('A program checks it. A real kind of finding: a formula cut off on a 360 px phone screen.');await a.w(2200);
       a.move(d1,P.w);a.mark(mc,'');
       a.say('Back to the writer, which fixes it. No person is needed for this.');await a.w(2100);
       a.move(d1,P.c);await a.w(1000);a.mark(mc,'ok');a.say('The checks pass.');await a.w(1200);
       a.on(d2);a.on(d3);a.move(d1,P.r1);a.move(d2,P.r2);a.move(d3,P.r3);
       a.say('Three reviewer agents read it independently. None sees another’s notes.');await a.w(2300);
-      a.mark(m1,'ok');await a.w(500);a.mark(m2,'bad');a.shake(d2);await a.w(500);a.mark(m3,'ok');
-      a.say('Physics passes. Presentation passes. The pedagogy reviewer finds a step a first-time learner cannot follow.');await a.w(3200);
-      a.say('This is normal: of the 97 chapters with records, 77 needed more than one round.');await a.w(2800);
-      a.off(d1);a.off(d3);a.move(d2,P.w);a.mark(m2,'');
-      a.say('The writer fixes that step.');await a.w(1900);
-      a.move(d2,P.c);await a.w(1000);
-      a.say('Checked again. Only the pedagogy reviewer re-reads; the other two passes still hold.');
-      a.move(d2,P.r2);await a.w(1500);a.mark(m2,'ok');await a.w(1700);
-      a.move(d2,P.t);a.say('All three pass. The worker updates its draft pull request with the results.');await a.w(2300);
+      a.mark(m1,'bad');a.shake(d1);await a.w(500);a.mark(m2,'ok');await a.w(500);a.mark(m3,'ok');
+      a.say('The pedagogy and presentation reviews pass. The science reviewer rejects. A real case, chapter fy1-2: the English simulation showed 15,341 km/s with a decimal comma, which reads as fifteen thousand.');await a.w(3600);
+      a.say('This is normal: of the 114 chapters with records, 96 needed more than one round.');await a.w(2800);
+      a.off(d2);a.off(d3);a.move(d1,P.w);a.mark(m1,'');
+      a.say('The writer fixes the number format.');await a.w(1900);
+      a.move(d1,P.c);await a.w(1000);
+      a.say('Checked again. Only the science reviewer re-reads; the other two passes still hold.');
+      a.move(d1,P.r1);await a.w(1500);a.mark(m1,'ok');await a.w(1700);
+      a.move(d1,P.t);a.say('All three pass. The worker updates its draft pull request with the results.');await a.w(2300);
       a.mark(mt,'ok');a.say('The pull request goes out to the coordinator. What happens to it is one level up.');await a.w(1200);
     },
     async function(a){
@@ -611,13 +674,13 @@ rect.shd{fill:var(--sh);stroke:none;pointer-events:none}
       var Q=[[350,128],[380,128],[410,128]],C=[380,214],W=[[584,128],[584,270],[584,412]];
       var q=[$('#q0'),$('#q1'),$('#q2')],e=[$('#e0'),$('#e1'),$('#e2')],wk=[$('#wk0'),$('#wk1'),$('#wk2')];
       for(var i=0;i<3;i++){a.place(q[i],Q[i]);a.on(q[i]);a.place(e[i],[560,W[i][1]-17])}
-      a.say('The queue is one shared file. A coordinator agent starts workers from it, up to five at a time; three are shown.');await a.w(2200);
+      a.say('The queue is one shared file. A coordinator agent starts workers from it, up to ten at a time; three are shown.');await a.w(2200);
       for(i=0;i<3;i++)a.move(q[i],C);await a.w(1000);
       for(i=0;i<3;i++)a.move(q[i],W[i]);
       a.say('It starts one worker per item, each on a different course so they never edit the same files.');await a.w(1200);
       for(i=0;i<3;i++){a.off(q[i]);wk[i].classList.add('busy')}
       await a.w(1600);a.say('Each worker runs the whole write, review, improve loop on its own.');await a.w(2600);
-      a.say('At most five workers run at a time, each on a different course; work on one course goes one item after another. A change to shared files runs alone and is merged first.');await a.w(3200);
+      a.say('At most ten workers run at a time, each on a different course; work on one course goes one item after another. A change to shared files runs alone and is merged first.');await a.w(3200);
       for(i=0;i<3;i++){wk[i].classList.remove('busy');a.mark(wk[i].querySelector('.mk'),'ok');a.on(e[i]);await a.w(350)}
       for(i=0;i<3;i++)a.move(e[i],[480+i*6,238+i*8]);
       a.say('Finished chapters come back as previews. A message from another agent is information, never approval.');await a.w(3000);
@@ -668,7 +731,7 @@ rect.shd{fill:var(--sh);stroke:none;pointer-events:none}
     a.say('This happened on 13 November 2026: change #528 was green, but the run after the merge failed on the English version of chapter 1 at phone width. Change #534 fixed it.');await a.w(3400);
     a.say('If main is red, fixing it is the next job. Nothing else is merged before the fix.');a.on($('#ban'));a.on($('#ban2'));await a.w(3000);
     a.on($('#fx'));a.mark($('#m-fx'),'ok');
-    a.say('After the fix the site is built from the run on main. The whole site is tested in the weekly run.');a.on($('#g-main'));await a.w(2600);
+    a.say('After the fix the site is built from the run on main. The whole site is tested in the nightly run.');a.on($('#g-main'));await a.w(2600);
     a.say('Since 3 December the test run also generates the figure list, the assessment and coverage reports and the submission files. Nobody writes or commits them.');a.on($('#gen'));
   }
 
@@ -700,11 +763,45 @@ rect.shd{fill:var(--sh);stroke:none;pointer-events:none}
     for(var k=0;k<5;k++){sv.querySelectorAll('.scene[data-i="9"] [data-k="'+k+'"]').forEach(a.on);a.say(say[k]);await a.w(2600)}
     a.on($('#te-foot'));a.say('Everything else is done by the agents. That is the next box.');
   }
-  var scenes=[sRoles,sQueue,old[1],old[2],old[4],sMain,old[3],sSkills,old[5],sTeacher];
 
-  var dots=document.getElementById('dots'),prev=document.getElementById('prev'),next=document.getElementById('next'),allB=document.getElementById('all');
-  titles.forEach(function(t,i){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Scene '+(i+1)+': '+t);b.appendChild(document.createElement('i'));
-    b.addEventListener('click',function(){setAuto(false);go(i)});dots.appendChild(b)});
+  async function sTask(a){
+    var S=sv.querySelectorAll('.scene[data-i="10"] [data-st]'),H=sv.querySelectorAll('.scene[data-i="10"] [data-h]');
+    var say=['Step 1. The slot is in the course plan, and the teacher’s decision puts the item in the queue file tyojono.md. No other list holds open work.',
+      'Step 2. The coordinator starts one worker session for the item. The coordinator writes no content itself.',
+      'Step 3. The worker reserves the item with a draft change proposal and runs /lesson fy4-N. Its first step makes the chapter’s meta file from the slot in the course plan.',
+      'Step 4. A developer agent drafts the chapter from a packet: text, figures, a simulation and exercises with full solutions. The worker itself opens no lesson file.',
+      'Step 5. One command runs the whole automatic round: text checks, solutions, formulas, translations, the build, the simulation and the layout at 360 to 1280 px.',
+      'Step 6. If a check fails, the developer agent fixes it from the failing lines, at most twice. No person is needed.',
+      'Step 7. Three reviewer agents read the chapter independently, each from its own packet: physics, pedagogy, and visual and editorial.',
+      'Step 8. A real case, from chapter fy1-2: the science reviewer rejected the English version. The simulation showed 15,341 km/s with a decimal comma, which in English reads as fifteen thousand.',
+      'Step 9. The findings are sorted: A scientific or pedagogical, B usability or presentation, C cosmetic. The developer agent fixes A and B. Only the reviewers whose scope changed read again, at most three rounds.',
+      'Step 10. The worker records usage, runs the finishing check, pushes the branch and updates the draft change proposal with the reviews, the rounds and the cost.',
+      'Step 11. The automatic test run builds the site and tests in a browser only the pages the change can alter. The proposal’s preview shows the finished pages.',
+      'Step 12. The teacher reads the preview and approves new text and figures. The approval counts only when it is recorded in hyvaksynnat.md in the shared version.',
+      'Step 13. The coordinator merges, with the teacher’s permission, and checks the test run on the shared version. The proposal removes the item from the queue, and the site is published at ruukkilab.fi.'];
+    a.say('One task through the whole system: making a chapter of the course FY4. The chapter fy4-N is an example. The 13 steps are how the project works today.');
+    for(var h=0;h<H.length;h++)a.on(H[h]);
+    await a.w(1900);
+    for(var k=0;k<13;k++){
+      S.forEach(function(g){g.querySelector('.tile').classList.remove('on')});
+      S[k].querySelector('.tile').classList.add('on');a.on(S[k]);S[k].removeAttribute('tabindex');
+      if(k===7)a.mark(S[k].querySelector('.mk'),'bad');
+      if(k===8)a.mark(S[k].querySelector('.mk'),'ok');
+      a.say(say[k]);
+      await a.w(2400);
+    }
+    a.say('Each box below zooms into one of these steps. The step boxes here link to them.');
+  }
+  var scenes=[sRoles,sQueue,old[1],old[2],old[4],sMain,old[3],sSkills,old[5],sTeacher,sTask];
+
+  var prev=document.getElementById('prev'),next=document.getElementById('next'),allB=document.getElementById('all');
+  var scn=document.getElementById('scn');
+  order.forEach(function(id,k){var a=document.createElement('a');a.href='#skene-'+(k+1);a.addEventListener('click',function(ev){ev.preventDefault();setAuto(false);go(k)});scn.appendChild(a)});
+  function navLabels(){scn.querySelectorAll('a').forEach(function(a,k){a.textContent=(k+1)+' '+T(short[order[k]]);a.setAttribute('aria-label',T('Scene ')+(k+1)+': '+T(titles[order[k]]))})}
+  function sceneFromHash(){var m=/^#(?:skene-|scene-)?(\d+)$/.exec(location.hash);var n=m?+m[1]:1;return n>=1&&n<=order.length?n-1:0}
+  function syncUrl(){try{history.replaceState(null,'',location.pathname+'?lang='+lang+'#skene-'+(cur+1))}catch(e){}}
+  // a link inside the picture opens the scene that shows its step
+  sv.addEventListener('click',function(ev){var l=ev.target.closest&&ev.target.closest('a.lnk');if(!l)return;ev.preventDefault();var m=/#skene-(\d+)$/.exec(l.getAttribute('href'));if(m){setAuto(false);go(+m[1]-1)}});
 
   function setAuto(v){auto=v;allB.setAttribute('aria-pressed',String(v));allB.textContent=T(v?'Stop':'Play all')}
   function G(id){return sv.querySelector('.scene[data-i="'+id+'"]')}
@@ -747,7 +844,8 @@ rect.shd{fill:var(--sh);stroke:none;pointer-events:none}
   }
   function crumbs(id){var c=[],x=id;while(x!==null){c.unshift(x);x=parent[x]}
     var el2=document.getElementById('crumb');el2.textContent='';
-    c.forEach(function(s,k){if(k)el2.appendChild(document.createTextNode('  ›  '));var n=document.createElement(k===c.length-1?'b':'span');n.textContent=T(short[s]);el2.appendChild(n)})}
+    c.forEach(function(s,k){if(k)el2.appendChild(document.createTextNode('  ›  '));var n=document.createElement(k===c.length-1?'b':'span');n.textContent=T(short[s]);el2.appendChild(n)});
+    el2.appendChild(document.createTextNode('  ·  '+(cur+1)+' / '+order.length))}
   var stage=document.querySelector('.stage'),holdRes=null,pendingPress=false,said=true;
   function setState(s){stage.setAttribute('data-state',s);next.classList.toggle('wait',s==='hold');next.disabled=s==='done'&&cur===order.length-1}
   function hold(my){return new Promise(function(res,rej){
@@ -765,7 +863,8 @@ rect.shd{fill:var(--sh);stroke:none;pointer-events:none}
     if(holdRes)holdRes(false);
     pendingPress=false;said=true;
     cur=Math.max(0,Math.min(order.length-1,i));var my=++run,id=order[cur];
-    dots.querySelectorAll('button').forEach(function(b,k){b.setAttribute('aria-current',String(k===cur))});
+    scn.querySelectorAll('a').forEach(function(b,k){if(k===cur)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current')});
+    logEl.textContent='';syncUrl();
     prev.disabled=cur===0;setState('run');
     capT.textContent=T(titles[id]);capP.textContent='';crumbs(id);
     zooming=true;
@@ -785,7 +884,7 @@ rect.shd{fill:var(--sh);stroke:none;pointer-events:none}
   document.addEventListener('keydown',function(ev){
     if(ev.target&&ev.target.tagName==='BUTTON'&&(ev.key===' '||ev.key==='Enter'))return;
     if(ev.key==='ArrowRight'||ev.key===' '){ev.preventDefault();advance()}else if(ev.key==='ArrowLeft'){ev.preventDefault();setAuto(false);go(cur-1)}});
-  sv.querySelectorAll('text').forEach(function(t){if(!t.classList.contains('mk')&&t.id!=='pub'&&t.id!=='sk-task')t.setAttribute('data-en',t.textContent)});
+  document.querySelectorAll('#sv text,#arch-svg text').forEach(function(t){if(!t.classList.contains('mk')&&t.id!=='pub'&&t.id!=='sk-task')t.setAttribute('data-en',t.textContent)});
   var fsB=document.getElementById('fs'),fsEl=document.querySelector('.wrap');
   var canFs=!!(fsEl.requestFullscreen||fsEl.webkitRequestFullscreen);
   function inFs(){return !!(document.fullscreenElement||document.webkitFullscreenElement)}
@@ -796,16 +895,20 @@ rect.shd{fill:var(--sh);stroke:none;pointer-events:none}
   var langB=document.getElementById('lang'),replayB=document.getElementById('replay');
   function applyLang(){
     document.documentElement.lang=lang;
-    sv.querySelectorAll('[data-en]').forEach(function(t){t.textContent=T(t.getAttribute('data-en'))});
+    document.querySelectorAll('#sv [data-en],#arch-svg [data-en]').forEach(function(t){t.textContent=T(t.getAttribute('data-en'))});
     document.querySelectorAll('.L').forEach(function(e){e.hidden=e.getAttribute('lang')!==lang});
     prev.textContent=T('Back');next.textContent=T('Next');replayB.textContent=T('Replay');allB.textContent=T(auto?'Stop':'Play all');
     langB.textContent=lang==='fi'?'In English':'Suomeksi';
     var bk=document.querySelector('.back a');if(bk)bk.setAttribute('href','index.html?lang='+lang);
-    dots.querySelectorAll('button').forEach(function(b,k){b.setAttribute('aria-label',T('Scene ')+(k+1)+': '+T(titles[order[k]]))});
+    navLabels();
+    sv.setAttribute('aria-label',lang==='fi'?'Animaatio: Ruukkilabran kehitystyön organisointi. Sisältö on luettavissa kuvan alla olevasta tekstistä.':'Animation: how the development work of Ruukkilabra is organised. The content can be read in the text below the picture.');
+    var as=document.getElementById('arch-svg');as.setAttribute('aria-label',T('The whole architecture in one picture'));
   }
   langB.addEventListener('click',function(){lang=lang==='fi'?'en':'fi';try{localStorage.setItem('rl-lang',lang)}catch(e){}applyLang();go(cur)});
   applyLang();
-  go(0);
+  if(mqP.matches)document.getElementById('arch').open=true;
+  window.addEventListener('hashchange',function(){var k=sceneFromHash();if(k!==cur){setAuto(false);go(k)}});
+  go(sceneFromHash());
 })();
 </script>
 <script>

@@ -1,17 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 81bfa5835752fa5e
+CONTENT-HASH: 2f3683a8c7c15c51
 
 ## Blocking
+None.
 
 ## Polish
-1. lesson.md (Pysähdy ja mieti, nopeus kolminkertaistuu) — wording is fine; the question is a good transfer from the 50 to 70 km/h example.
-2. lesson.md (Pysähdy ja mieti, laatikko liukuu kitkalla; kärry 30 J) — both boxes ask for what the paragraph just above states in so many words, so a student can answer by looking back; they check reading, not thinking. Make one of them predictive, e.g. after "Mekaaninen energia": the cart now rolls up a ramp with friction and kinetic energy drops 30 J; does potential energy rise by 30 J, more or less? (less; the rest became internal energy).
-3. lesson.md (Kaava section, Nollataso valitaan) — no box where the lesson's trickiest idea sits (the value of E_p depends on the zero level, only the change does not). Add one after the book example: "Mikä on kirjan E_p pöydän suhteen, kun kirja on pöydällä? Entä lattian suhteen?" (0 J and 3.9 J). Keep the total at three or four boxes.
-4. Placement is otherwise right: each box follows the single paragraph it checks, is closed with the answer behind "Vastaus", sits in the reading column and renders legibly at 390 px; the first box is a real transfer (50 to 70 km/h shown, 3x asked).
+- The sim's "h (m)" axis title and the "h_max = ..." label collide at the top of the ramp when h_max is high (v0 = 4 m/s, gentle ramp, 360/390 px). Move the label or shorten it.
+- With the cart near its highest point on the gentle ramp, the "h_max = 0.459 m" label sits on or beside the cart and its arrow (360 px, 0.50 kg run). It is still legible, but it is the cluttered spot.
+- At 1280 px the energy bars sit above the ramp. The text says "on the right (on a phone, below)". Make the text or the layout agree; the Finnish sim-spec says the same.
 
 ## Checked
-- Learning path from fy4-4 and the FY4 slot goals (E_k, E_p, E_mek, conservative force); opening question answered in check 3.
-- Predictions refutable (1:4:9 and ramp independence emerge from the sim); options have own repairing feedback; no early disclosure.
-- Pysähdy boxes: 3 questions, short, one idea each, answer closed; not an extra assessment load; workload about one lesson.
-- Staged example, figures next to their paragraphs (captures #3-#8), exit ticket tests sign of E_p, m and v, zero level.
-- Finnish and English terms consistent with glossary; units in LaTeX.
+Read the whole packet. That covers the lesson text and its figure descriptions, every inquiry activity (hook, review item, both predictions, sim, experiments 1-4, conclusion, reflect, example, find-the-error, transfer, the three checks and the exit item) and the exit ticket. It also covers the sim spec and the course goals.
+- Learning path and goals: the order is hook, retrieval, predictions, experiments, theory, reflection, example and checks. It covers kinetic, potential and mechanical energy and the conservative-force clarification (spring, friction).
+- Predictions: both can be refuted by the experiments. Each wrong option's feedback repairs its misconception, and the right ones cite the model's values.
+- Variable control: each experiment locks the right parameters.
+- Premature disclosure: none. The numbers in the feedback follow the student's commitment.
+- Experiments: the sim's motion is stepped, so the result emerges from the run.
+- Explain criteria: observable and matched to the prompts.
+- Workload: experiment 4 is optional, so the lesson fits an hour.
+- Exercise levels: not in this packet, so not judged.
+- Sim drawing change: looked at the before/after captures (360, 390 and 1280 px) and the en/fi 390 px pair. The new graphics are clearer than the old ones. Energy colours are tied to labels and value text, so colour is never alone. The English labels and decimal points are correct, and the texts, controls and tasks are unchanged.
+- Not opened: the simulation in the browser, the 60 page captures, the figure bodies.

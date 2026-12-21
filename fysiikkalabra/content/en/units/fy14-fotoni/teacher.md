@@ -4,6 +4,8 @@ The unit has three parts: a 75-minute lesson before the visit, the visit to Foto
 
 What Fotoni offers was checked in its material bank and its work instructions on 2026-11-01 (sources at the end of the page). The page describes only what those instructions confirm. Agree the stations, the group sizes and the timetable with Fotoni when you book, and check on the day that the equipment matches the worksheet (for example the LED colours, the coil data and the slit data).
 
+The page opens with *Your visit in three steps*: a map of before, at the laboratory and after, and a table that tells each group which parts to read and fill in for the stations it does. Fill in the stations with the group sheet at the start of lesson 1.
+
 ## Lesson 1, before the visit (75 minutes)
 
 - **0–10 min, Think about it.** Read the hook together; the review question on the stopping voltage; pairs discuss what makes a measured number trustworthy (sentence starters on the page).
@@ -21,7 +23,7 @@ What Fotoni offers was checked in its material bank and its work instructions on
 
 ## Printing the worksheet
 
-Print the worksheet from the separate file `docs/fy14/fotoni-worksheet.md` in the repository (also `fy14/fotoni-worksheet.md` in the project files): open it in a Markdown editor or viewer, export it as PDF and print one copy per student, leaving out the stations a group will not do. Check the print preview: the empty cells should be large enough to write in by hand. The section *During the visit: lab worksheet* on the page has the same tables and is meant for reading on screen or for typing results on a laptop; printing the page itself also prints the tasks around it, and its tables keep their narrow screen width.
+Print the worksheet from the separate file `docs/fy14/fotoni-worksheet.md` in the repository (also `fy14/fotoni-worksheet.md` in the project files): open it in a Markdown editor or viewer, export it as PDF and print one copy per student, leaving out the stations a group will not do. Check the print preview: the empty cells should be large enough to write in by hand. The section *At the laboratory: lab worksheet* on the page has the same tables and is meant for reading on screen or for typing results on a laptop; printing the page itself also prints the tasks around it, and its tables keep their narrow screen width.
 
 ## Lesson 2, after the visit (75 minutes)
 

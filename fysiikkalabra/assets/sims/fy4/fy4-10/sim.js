@@ -144,20 +144,41 @@ new p5((p) => {
     }
   }
 
-  // --- the track: the air track, the gliders with their bumpers, velocity and momentum arrows, contact forces ---
+  // --- the track: the air track, the gliders with their bumpers, velocity and momentum arrows, contact forces. Drawing
+  // only: every position is X(x) and the sizes, rows and labels are where the layout (TR) puts them. ---
   function trackPanel(S) {
-    grect(0, 0, TR.w, TR.h, [[238, 245, 249], [250, 250, 250]], 0);
-    const by = TR.beam, bh = 12 * U;
-    grect(20, by, TR.w - 40, bh, [[214, 220, 226], [160, 170, 180]], 2 * U);
-    p.noStroke(); p.fill(138, 150, 163); for (let x = 32; x < TR.w - 24; x += 16 * U) p.circle(x, by + bh / 2, 2.6 * U);
-    p.fill(...INKC); p.rect(14, by - 18 * U, 6, 18 * U + bh); p.rect(TR.w - 20, by - 18 * U, 6, 18 * U + bh);   // end stops
+    const c = p.drawingContext, by = TR.beam, bh = 12 * U, ty = by + bh + 7 * U;       // ty: the table top the track's feet stand on
+    // the lab wall, lit from above, with a soft pool of light behind the track; a pale table under it
+    grect(0, 0, TR.w, ty, [[226, 236, 244], [240, 243, 242], [248, 246, 240]], 0);
+    c.save(); const lg = c.createRadialGradient(300, by - 30 * U, 10, 300, by - 30 * U, 330);
+    lg.addColorStop(0, 'rgba(255,255,255,0.6)'); lg.addColorStop(1, 'rgba(255,255,255,0)'); c.fillStyle = lg; c.fillRect(0, 0, TR.w, ty); c.restore();
+    grect(0, ty, TR.w, TR.h - ty, [[240, 236, 226], [246, 243, 236], [250, 249, 246]], 0);
+    p.stroke(255, 255, 255, 200); p.strokeWeight(1); p.line(0, ty + 0.5, TR.w, ty + 0.5);
+    c.save(); const sg = c.createLinearGradient(0, ty, 0, ty + 6 * U); sg.addColorStop(0, 'rgba(70,60,40,0.22)'); sg.addColorStop(1, 'rgba(70,60,40,0)');
+    c.fillStyle = sg; c.fillRect(16, ty, TR.w - 32, 6 * U); c.restore();                 // the track's soft shadow on the table
+    // the feet and the aluminium beam: a bright top face, a groove with the air holes and a darker foot
+    for (const fx of [44, TR.w - 44]) {
+      grect(fx - 9 * U, by + bh - 1, 18 * U, 5 * U + 1, [[150, 160, 172], [108, 118, 130]], 0);
+      grect(fx - 13 * U, by + bh + 4 * U, 26 * U, 3 * U, [[92, 100, 112], [52, 60, 70]], 1.5 * U);
+    }
+    grect(20, by, TR.w - 40, bh, [[236, 240, 245], [198, 206, 215], [148, 158, 170]], 2 * U);
+    p.strokeCap(p.SQUARE);
+    p.stroke(255, 255, 255, 200); p.strokeWeight(1.2 * U); p.line(23, by + 1.8 * U, TR.w - 23, by + 1.8 * U);
+    p.stroke(31, 41, 51, 55); p.strokeWeight(1 * U); p.line(22, by + bh - 2.4 * U, TR.w - 22, by + bh - 2.4 * U);
+    p.strokeCap(p.ROUND);
+    p.noStroke();
+    for (let x = 32; x < TR.w - 24; x += 16 * U) { p.fill(255, 255, 255, 150); p.circle(x, by + bh / 2 + 0.7 * U, 2.6 * U); p.fill(96, 108, 122); p.circle(x, by + bh / 2, 2.6 * U); }
+    for (const ex of [14, TR.w - 20]) {                                                 // end stops: dark posts with a glint
+      grect(ex, by - 18 * U, 6, 18 * U + bh, [[74, 84, 96], [31, 41, 51]], 1);
+      p.noStroke(); p.fill(255, 255, 255, 80); p.rect(ex + 1, by - 17 * U, 1.4, 18 * U + bh - 2 * U);
+    }
     const d = MD.overlap(S);
     glider(S.x1, S.m1, [241, 223, 181], 1, S, d);
     glider(S.x2, S.m2, [196, 204, 212], 2, S, d);
     // the bumper forces, from the contact surface: F_1 on glider 1 (left), F_2 on glider 2 (right), equal lengths
     if (S.F > 0.05) {
       const cx = X((S.x1 + S.x2) / 2), cy = by - 2 * U - 0.25 * TR.gh, Lf = Math.max(14 * U, S.F * FS()), gap = 4 * U;
-      arrow(cx, cy, cx - Lf, cy, RED, 4 * U); arrow(cx, cy, cx + Lf, cy, RED, 4 * U);
+      arrow(cx, cy, -Lf, RED, 4 * U); arrow(cx, cy, Lf, RED, 4 * U);
       lab('$\\overline{F}_1$', cx - Lf - gap, cy - 8 * U, 'r', RED);
       lab('$\\overline{F}_2$', cx + Lf + gap, cy - 8 * U, 'l', RED);
     }
@@ -168,47 +189,70 @@ new p5((p) => {
     vec(X(S.x2), TR.p2, S.m2 * S.w2 * PS(), PURPLE, '\\overline{p}_2');
     lab(`$t = ${tx(S.t, 2)}\\,\\text{s}$`, 10, TR.t + fh * 0.35, 'l', INKC);
   }
+  const tone = (col, k) => col.map((v) => Math.max(0, Math.min(255, v * k)));
   function glider(x, m, col, num, S, d) {
-    const s = SX(), by = TR.beam, h = TR.gh * (0.55 + 0.75 * m), bump = MD.BUMP, bodyL = (L - 2 * bump) * s;
-    const cx = X(x);
-    grect(cx - bodyL / 2, by - h - 2 * U, bodyL, h, [col, col.map((c) => c * 0.82)], 3 * U);
-    p.noStroke(); p.fill(138, 150, 163); p.rect(cx - bodyL / 2 + 3, by - 4 * U, bodyL - 6, 4 * U);
+    const c = p.drawingContext, s = SX(), by = TR.beam, h = TR.gh * (0.55 + 0.75 * m), bump = MD.BUMP, bodyL = (L - 2 * bump) * s;
+    const cx = X(x), top = by - h - 2 * U;
+    // the glider's soft shadow on the beam's top face
+    c.save(); c.translate(cx, by + 1.2 * U); c.scale(1, 0.1); const sh = c.createRadialGradient(0, 0, 2, 0, 0, bodyL * 0.62);
+    sh.addColorStop(0, 'rgba(0,0,0,0.5)'); sh.addColorStop(1, 'rgba(0,0,0,0)'); c.fillStyle = sh; c.beginPath(); c.arc(0, 0, bodyL * 0.62, 0, 2 * Math.PI); c.fill(); c.restore();
+    // the facing bumper: compressed by half the overlap each (drawn first, so the body's edge covers its root)
+    const len = Math.max(0.004, bump - d / 2) * s, cy = by - 2 * U - 0.25 * TR.gh, x0 = num === 1 ? cx + bodyL / 2 : cx - bodyL / 2, dir = num === 1 ? 1 : -1;
+    const bx = Math.min(x0, x0 + dir * len);
+    if (S.typ === 'kimmoisa' || S.typ === 'rajahdys') {                                 // a steel spring: dark edge, metal, a glint on its upper side
+      const coil = (dy) => { p.beginShape(); for (let i = 0; i <= 8; i++) p.vertex(x0 + dir * len * i / 8, cy + dy + (i % 2 ? 6 : -6) * U * (i === 0 || i === 8 ? 0 : 1)); p.endShape(); };
+      p.noFill(); p.strokeJoin(p.ROUND);
+      p.stroke(62, 70, 80); p.strokeWeight(3 * U); coil(0);
+      p.stroke(150, 158, 168); p.strokeWeight(1.8 * U); coil(0);
+      p.stroke(255, 255, 255, 170); p.strokeWeight(0.6 * U); coil(-0.4 * U);
+      p.strokeJoin(p.MITER);
+    } else if (S.typ === 'kimmoton') {                                                  // a soft pad, lit from above
+      grect(bx, cy - 8 * U, len, 16 * U, [[204, 160, 90], [169, 122, 53], [134, 94, 36]], Math.min(4 * U, len / 2), 'rgba(90,60,20,0.7)');
+    } else {                                                                            // velcro: a dark pad with rows of hooks
+      grect(bx, cy - 10 * U, len, 20 * U, [[84, 94, 106], [55, 65, 75], [38, 46, 54]], 0, 'rgba(20,26,32,0.8)');
+      p.noStroke(); p.fill(150, 160, 172, 150);
+      if (len > 4 * U) for (let yy = cy - 7.5 * U; yy < cy + 9 * U; yy += 3 * U) for (let xx = bx + 1.6 * U; xx < bx + len - 1 * U; xx += 2.6 * U) p.circle(xx, yy, 1 * U);
+    }
+    // the body: glossy, in its own colour (glider 1 sand, glider 2 grey), on a steel skirt that rides the air cushion
+    grect(cx - bodyL / 2, top, bodyL, h, [tone(col, 1.07), col, tone(col, 0.76)], 3 * U, `rgb(${tone(col, 0.5).map(Math.round).join(',')})`, 1.3 * U);
+    p.strokeCap(p.ROUND);
+    p.stroke(255, 255, 255, 190); p.strokeWeight(1.3 * U); p.line(cx - bodyL / 2 + 4 * U, top + 2.6 * U, cx + bodyL / 2 - 4 * U, top + 2.6 * U);
+    p.stroke(...tone(col, 0.5), 90); p.strokeWeight(1 * U); p.line(cx - bodyL / 2 + 3 * U, by - 7.5 * U, cx + bodyL / 2 - 3 * U, by - 7.5 * U);
+    grect(cx - bodyL / 2 + 3, by - 4 * U, bodyL - 6, 4 * U, [[176, 186, 198], [112, 124, 138]], 0);
     // mass discs: one per 0,20 kg on top of the glider
     const nd = Math.round(m / 0.2);
-    for (let i = 0; i < nd; i++) { p.fill(108, 117, 125); p.stroke(...INKC); p.strokeWeight(1); p.rect(cx - bodyL * 0.3, by - h - 2 * U - (i + 1) * 5 * U, bodyL * 0.6, 4 * U, 1); }
-    lab(`$${num}$`, cx, by - 2 * U - h + fh * 1.1, 'c', INKC);
-    // the facing bumper: compressed by half the overlap each
-    const len = Math.max(0.004, bump - d / 2) * s, cy = by - 2 * U - 0.25 * TR.gh, x0 = num === 1 ? cx + bodyL / 2 : cx - bodyL / 2, dir = num === 1 ? 1 : -1;
-    if (S.typ === 'kimmoisa' || S.typ === 'rajahdys') {
-      p.noFill(); p.stroke(108, 117, 125); p.strokeWeight(1.8 * U); p.beginShape();
-      for (let i = 0; i <= 8; i++) p.vertex(x0 + dir * len * i / 8, cy + (i % 2 ? 6 : -6) * U * (i === 0 || i === 8 ? 0 : 1));
-      p.endShape();
-    } else if (S.typ === 'kimmoton') {
-      p.noStroke(); p.fill(169, 122, 53); p.rect(Math.min(x0, x0 + dir * len), cy - 8 * U, len, 16 * U, 4 * U);
-    } else {
-      p.noStroke(); p.fill(55, 65, 75); p.rect(Math.min(x0, x0 + dir * len), cy - 10 * U, len, 20 * U);
+    for (let i = 0; i < nd; i++) {
+      const dy = top - (i + 1) * 5 * U;
+      grect(cx - bodyL * 0.3, dy, bodyL * 0.6, 4 * U, [[170, 178, 188], [108, 117, 125], [72, 80, 90]], 1, 'rgb(31,41,51)');
+      p.stroke(255, 255, 255, 130); p.strokeWeight(0.8 * U); p.line(cx - bodyL * 0.3 + 2.5 * U, dy + 1.1 * U, cx + bodyL * 0.3 - 2.5 * U, dy + 1.1 * U);
     }
+    lab(`$${num}$`, cx, by - 2 * U - h + fh * 1.1, 'c', INKC);
   }
   function vec(x, y, len, col, name) {           // an arrow of signed length len from its glider on the row y, its label at the tip
     if (Math.abs(len) < 4 * U) return;
     const xt = x + len;
-    arrow(x, y, xt, y, col, 3 * U);
+    arrow(x, y, len, col, 3 * U);
     p.textSize(fh); const tw = p.textWidth(`$${name}$`), gap = 6 * U;
     let lx = len > 0 ? xt + gap : xt - gap - tw;
     if (lx < 4 || lx + tw > TR.w - 4) lx = len > 0 ? x - gap - tw : x + gap;   // no room beyond the tip: the label behind the tail
     lab(`$${name}$`, lx, y + fh * 0.35, 'l', col);
   }
-  function arrow(x1_, y1_, x2_, y2_, col, sw) {
-    const a = Math.atan2(y2_ - y1_, x2_ - x1_), hd = 10 * U;
-    p.stroke(...col); p.strokeWeight(sw); p.line(x1_, y1_, x2_ - hd * 0.8 * Math.cos(a), y2_ - hd * 0.8 * Math.sin(a));
-    p.noStroke(); p.fill(...col);
-    p.triangle(x2_, y2_, x2_ - hd * Math.cos(a - 0.42), y2_ - hd * Math.sin(a - 0.42), x2_ - hd * Math.cos(a + 0.42), y2_ - hd * Math.sin(a + 0.42));
+  // a horizontal vector from (x0, y) of signed length len: a straight shaft and a sharp filled head whose tip marks the
+  // length (a short vector is mostly head), on a white edge so that it reads over the picture
+  function arrow(x0, y, len, col, w) {
+    const c = p.drawingContext, A = Math.abs(len), hl = Math.min(2.4 * w + 4 * U, Math.max(A * 0.7, Math.min(A, 8 * U))), hw = hl * 0.45, ink = `rgb(${col.join(',')})`;
+    c.save(); c.translate(x0, y); c.scale(Math.sign(len), 1); c.lineCap = 'butt'; c.lineJoin = 'miter';
+    const head = () => { c.beginPath(); c.moveTo(A, 0); c.lineTo(A - hl, -hw); c.lineTo(A - hl * 0.8, 0); c.lineTo(A - hl, hw); c.closePath(); };
+    c.strokeStyle = 'rgba(255,255,255,0.92)'; c.lineWidth = w + 2.6 * U; c.beginPath(); c.moveTo(-1.3 * U, 0); c.lineTo(A - hl * 0.8, 0); c.stroke();
+    head(); c.lineWidth = 2.6 * U; c.lineJoin = 'round'; c.stroke();
+    c.strokeStyle = ink; c.lineWidth = w; c.lineJoin = 'miter'; c.beginPath(); c.moveTo(0, 0); c.lineTo(A - hl * 0.8, 0); c.stroke();
+    head(); c.fillStyle = ink; c.fill();
+    c.restore();
   }
 
   // --- momentum: signed bars (zero line in the middle) of glider 1, glider 2 and the total, before and now, one scale ---
   function pChart(S, a1, a2) {
-    p.noStroke(); p.fill(255); p.rect(0, 0, CH.w, CH.h);
-    p.stroke(220); p.strokeWeight(1); p.line(0, 0, CH.w, 0);
+    card(false);
     lab(`$p\\ (\\text{kg}\\cdot\\text{m/s})$`, 10, CH.title, 'l', PURPLE);
     const zero = (CH.top + CH.bot) / 2, span = (CH.bot - CH.top) / 2, sc = span / (1.1 * B.P);
     const groups = [[Pb.p1, Pb.p2, Pb.p1 + Pb.p2], [a1, a2, a1 + a2]], cols = [PURPLE_L, PURPLE_M, PURPLE];
@@ -218,7 +262,7 @@ new p5((p) => {
       const xs = [0.2, 0.5, 0.8].map((f) => g * gw + f * gw);
       vals.forEach((v, i) => {
         const hgt = Math.max(-span, Math.min(span, v * sc));
-        p.noStroke(); p.fill(...cols[i]); p.rect(xs[i] - bw / 2, Math.min(zero, zero - hgt), bw, Math.abs(hgt));
+        bar(xs[i] - bw / 2, Math.min(zero, zero - hgt), bw, Math.abs(hgt), cols[i]);
         lab(`$${names[i]}$`, xs[i], CH.name, 'c', INKC);
       });
       lab(g === 0 ? `$\\text{${__('ennen')}}$` : `$\\text{${__('nyt')}}$`, g * gw + gw / 2, CH.glab, 'c', MUTEDC);
@@ -230,15 +274,14 @@ new p5((p) => {
 
   // --- energy: one stacked column before and one now, E_k + E_p + E_sis, one scale; the starting total dashed ---
   function eChart(S, E) {
-    p.noStroke(); p.fill(255); p.rect(0, 0, CH.w, CH.h);
-    p.stroke(220); p.strokeWeight(1); p.line(0, 0, CH.w, 0); if (!narrow) p.line(0, 0, 0, CH.h);
+    card(!narrow);
     lab(`$E\\ (\\text{J})$`, 10, CH.title, 'l', EK);
     const span = CH.bot - CH.top, sc = span / (1.1 * B.E), bw = Math.min(46 * U, CH.w * 0.15);
     const Ek0 = 0.5 * S.m1 * S.v1 ** 2 + 0.5 * S.m2 * S.v2 ** 2;
     const cols = [[Ek0, S.E0 - Ek0, 0], [E.Ek, E.Ep, E.Esis]], xs = [CH.w * 0.2, CH.w * 0.45];
     cols.forEach((vals, g) => {
       let y = CH.bot;
-      vals.forEach((v, i) => { const hgt = Math.max(0, v) * sc; if (hgt > 0.2) { p.noStroke(); p.fill(...[EK, EP, ESIS][i]); p.rect(xs[g] - bw / 2, y - hgt, bw, hgt); } y -= hgt; });
+      vals.forEach((v, i) => { const hgt = Math.max(0, v) * sc; if (hgt > 0.2) bar(xs[g] - bw / 2, y - hgt, bw, hgt, [EK, EP, ESIS][i]); y -= hgt; });
       lab(g === 0 ? `$\\text{${__('ennen')}}$` : `$\\text{${__('nyt')}}$`, xs[g], CH.name, 'c', MUTEDC);
     });
     const yT = CH.bot - S.E0 * sc;                                       // the starting total: the "now" column reaches it
@@ -247,9 +290,26 @@ new p5((p) => {
     p.stroke(...INKC); p.strokeWeight(1.5 * U); p.line(8, CH.bot, CH.w * 0.6, CH.bot);
     // the legend: one swatch and symbol per form of energy
     const lx = CH.w * 0.66, rows = [[EK, '$E_\\text{k}$'], [EP, '$E_\\text{p}$'], [ESIS, `$E_\\text{${__('sis')}}$`]];
-    rows.forEach(([c, t], i) => { const y = CH.top + 10 * U + i * fh * 2; p.noStroke(); p.fill(...c); p.rect(lx, y - fh * 0.7, fh, fh); lab(t, lx + fh * 1.5, y + fh * 0.1, 'l', INKC); });
+    rows.forEach(([c, t], i) => { const y = CH.top + 10 * U + i * fh * 2; bar(lx, y - fh * 0.7, fh, fh, c); lab(t, lx + fh * 1.5, y + fh * 0.1, 'l', INKC); });
   }
 
+  // a chart's white ground: the track panel's soft shadow falls on its top edge (no canvas blur: light on a phone)
+  function card(divider) {
+    const c = p.drawingContext;
+    p.noStroke(); p.fill(255); p.rect(0, 0, CH.w, CH.h);
+    c.save(); const g = c.createLinearGradient(0, 0, 0, 7 * U); g.addColorStop(0, 'rgba(31,41,51,0.13)'); g.addColorStop(1, 'rgba(31,41,51,0)');
+    c.fillStyle = g; c.fillRect(0, 0, CH.w, 7 * U); c.restore();
+    p.stroke(205, 210, 216); p.strokeWeight(1); p.line(0, 0, CH.w, 0); if (divider) { p.stroke(226); p.line(0, 7 * U, 0, CH.h); }
+  }
+  // a bar or a part of a column in its colour, lit from the left, with a thin darker edge; its rectangle is exactly (x, y, w, h)
+  function bar(x, y, w_, h, col) {
+    if (h <= 0) return;
+    const c = p.drawingContext; c.save(); const g = c.createLinearGradient(x, 0, x + w_, 0);
+    [[0, 1.16], [0.45, 1], [1, 0.84]].forEach(([t, k]) => g.addColorStop(t, `rgb(${tone(col, k).map(Math.round).join(',')})`));
+    c.fillStyle = g; c.fillRect(x, y, w_, h);
+    if (h > 2 && w_ > 2) { c.strokeStyle = `rgba(${tone(col, 0.6).map(Math.round).join(',')},0.75)`; c.lineWidth = 1; c.strokeRect(x + 0.5, y + 0.5, w_ - 1, h - 1); }
+    c.restore();
+  }
   // every canvas text: its ink box pushed to simState.labels (canvas coordinates)
   function lab(s, x, y, align, col) {
     p.textStyle(p.NORMAL); p.textAlign(p.LEFT, p.BASELINE); p.textSize(fh);
@@ -257,10 +317,10 @@ new p5((p) => {
     p.noStroke(); p.fill(...(col || INKC)); p.text(s, x0, y);
     labels.push({ s, x0: OX + x0, y0: OY + y - 0.75 * fh, x1: OX + x0 + tw, y1: OY + y + 0.25 * fh });
   }
-  function grect(x, y, w_, h, stops, r = 4) {
+  function grect(x, y, w_, h, stops, r = 4, edge, lw = 1) {
     const c = p.drawingContext; c.save(); const gr = c.createLinearGradient(x, y, x, y + h);
     stops.forEach((s, i) => gr.addColorStop(i / (stops.length - 1), `rgb(${s.map(Math.round).join(',')})`));
-    c.fillStyle = gr; c.strokeStyle = r ? 'rgba(0,0,0,0.35)' : 'rgba(0,0,0,0)'; c.lineWidth = 1; c.beginPath(); c.roundRect(x, y, w_, h, r); c.fill(); c.stroke(); c.restore();
+    c.fillStyle = gr; c.strokeStyle = edge || (r ? 'rgba(0,0,0,0.35)' : 'rgba(0,0,0,0)'); c.lineWidth = lw; c.beginPath(); c.roundRect(x, y, w_, h, r); c.fill(); c.stroke(); c.restore();
   }
   // a number in LaTeX with the page language's decimal sign (lang "format.decimal": {,} in Finnish, . in English)
   const DEC = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent).format.decimal === '.' ? '.' : '{,}'; } catch (e) { return '{,}'; } })();

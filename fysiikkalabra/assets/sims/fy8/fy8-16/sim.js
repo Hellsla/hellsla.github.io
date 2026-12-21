@@ -75,10 +75,19 @@ new p5((p) => {
   // --- the sky map: the Milky Way at the lower left, the galaxies in their directions, the light wave of the picked one ---
   function sky(S) {
     const M = G.map, s = sk;
-    p.noStroke(); p.fill(...INKC); p.rect(M.x, M.y, M.w, M.h, 8 * s);
-    for (let i = 0; i < 46; i++) {                     // faint stars, fixed
-      const a = Math.sin(i * 12.9898) * 43758.5453, b = Math.sin(i * 78.233) * 12345.678;
-      p.fill(255, 255, 255, 110); p.circle(M.x + 6 * s + (a - Math.floor(a)) * (M.w - 12 * s), M.y + 6 * s + (b - Math.floor(b)) * (M.h - 12 * s), 1.6 * s);
+    const cv = p.drawingContext;
+    // deep space: the ink background a little lighter towards the middle, a soft shadow under the map
+    cv.save(); const ms = cv.createLinearGradient(0, M.y + M.h, 0, M.y + M.h + 7 * s); ms.addColorStop(0, 'rgba(31,41,51,0.22)'); ms.addColorStop(1, 'rgba(31,41,51,0)');
+    cv.fillStyle = ms; cv.fillRect(M.x + 6 * s, M.y + M.h, M.w - 12 * s, 7 * s);
+    const sg = cv.createRadialGradient(M.x + M.w * 0.55, M.y + M.h * 0.45, M.h * 0.1, M.x + M.w * 0.5, M.y + M.h * 0.5, Math.max(M.w, M.h) * 0.75);
+    sg.addColorStop(0, 'rgb(40,52,68)'); sg.addColorStop(0.6, `rgb(${INKC.join(',')})`); sg.addColorStop(1, 'rgb(20,27,36)');
+    cv.fillStyle = sg; cv.beginPath(); cv.roundRect(M.x, M.y, M.w, M.h, 8 * s); cv.fill(); cv.restore();
+    p.noStroke();
+    for (let i = 0; i < 90; i++) {                     // faint stars of three sizes, fixed
+      const a = Math.sin(i * 12.9898) * 43758.5453, b = Math.sin(i * 78.233) * 12345.678, c3 = Math.sin(i * 39.425) * 24634.6345, u = c3 - Math.floor(c3);
+      const x = M.x + 6 * s + (a - Math.floor(a)) * (M.w - 12 * s), y = M.y + 6 * s + (b - Math.floor(b)) * (M.h - 12 * s);
+      if (i >= 46) { p.fill(255, 255, 255, 40 + 50 * u); p.circle(x, y, 1 * s); }
+      else { p.fill(255, 255, 255, 80 + 70 * u); p.circle(x, y, (1.2 + 0.9 * u) * s); }
     }
     const mw = { x: M.x + 30 * s, y: M.y + M.h - 40 * s };
     const ppm = (M.w - 70 * s) / 300;
@@ -86,29 +95,34 @@ new p5((p) => {
     // the light wave from the picked galaxy to us: its wavelength grows on the way (exaggerated eightfold)
     const P0 = pos(S), L = Math.hypot(mw.x - P0.x, mw.y - P0.y), ux = (mw.x - P0.x) / L, uy = (mw.y - P0.y) / L;
     const lam0 = 9 * s, aex = 8 * S.z;
-    p.noFill(); p.stroke(...colour(HA * (1 + S.z))); p.strokeWeight(2 * s); p.beginShape();
-    const start = 12 * s, end = L - 12 * s;
-    for (let q = start; q <= end; q += 1.5 * s) {
-      const u = q / L, ph = (aex > 0 ? Math.log(1 + aex * u) / aex : u) * L / lam0 * 2 * Math.PI - phase * 2 * Math.PI * 1.2;
-      const amp = 3.5 * s * Math.min(1, (q - start) / (8 * s), (end - q) / (8 * s));
-      p.vertex(P0.x + ux * q - uy * amp * Math.sin(ph), P0.y + uy * q + ux * amp * Math.sin(ph));
+    const start = 12 * s, end = L - 12 * s, wc = colour(HA * (1 + S.z));
+    for (const [alpha, wgt] of [[60, 6], [255, 2]]) {   // the wave on its own soft glow
+      p.noFill(); p.stroke(...wc, alpha); p.strokeWeight(wgt * s); p.strokeJoin(p.ROUND); p.beginShape();
+      for (let q = start; q <= end; q += 1.5 * s) {
+        const u = q / L, ph = (aex > 0 ? Math.log(1 + aex * u) / aex : u) * L / lam0 * 2 * Math.PI - phase * 2 * Math.PI * 1.2;
+        const amp = 3.5 * s * Math.min(1, (q - start) / (8 * s), (end - q) / (8 * s));
+        p.vertex(P0.x + ux * q - uy * amp * Math.sin(ph), P0.y + uy * q + ux * amp * Math.sin(ph));
+      }
+      p.endShape();
     }
-    p.endShape();
     // the Milky Way and the galaxies
     disc(mw.x, mw.y, 12 * s, 5 * s, -20);
     lab('$\\text{' + __('linnunrata') + '}$', M.x + 8 * s, M.y + M.h - 10 * s, 'l', WHITE);
     for (let k = 1; k <= 8; k++) {
       const g = galaxy(k), P = pos(g), r = 10 * s * Math.max(0.45, 1 - g.d / 380);
       disc(P.x, P.y, r, r * 0.45, 25 - 9 * k);
-      if (k === S.num) { p.noFill(); p.stroke(...WHITE); p.strokeWeight(2 * s); p.circle(P.x, P.y, 2 * r + 12 * s); }
+      if (k === S.num) { p.noFill(); p.stroke(255, 255, 255, 50); p.strokeWeight(6 * s); p.circle(P.x, P.y, 2 * r + 12 * s); p.stroke(...WHITE); p.strokeWeight(2 * s); p.circle(P.x, P.y, 2 * r + 12 * s); }
       lab('$' + k + '$', P.x + r + 8 * s, P.y + 0.36 * fh, 'l', k === S.num ? WHITE : RULEC);
     }
   }
 
   function disc(x, y, rx, ry, deg) {
     p.push(); p.translate(x, y); p.rotate(deg * Math.PI / 180); p.noStroke();
-    for (let i = 4; i >= 1; i--) { p.fill(...HEATL, 50 + 40 * (4 - i)); p.ellipse(0, 0, 2 * rx * i / 4, 2 * ry * i / 4); }
-    p.fill(255); p.circle(0, 0, Math.max(2.5 * sk, ry * 0.8));
+    const c = p.drawingContext; c.save(); c.scale(1, ry / rx);                                                // a smooth disc: bright core, light fading outwards
+    const g = c.createRadialGradient(0, 0, 0, 0, 0, rx * 1.25); g.addColorStop(0, `rgba(${HEATL.join(',')},0.95)`); g.addColorStop(0.3, `rgba(${HEATL.join(',')},0.62)`); g.addColorStop(0.72, `rgba(${HEATL.join(',')},0.28)`); g.addColorStop(1, `rgba(${HEATL.join(',')},0)`);
+    c.fillStyle = g; c.beginPath(); c.arc(0, 0, rx * 1.25, 0, 2 * Math.PI); c.fill(); c.restore();
+    const r0 = Math.max(2.5 * sk, ry * 0.8) / 2; c.save(); const cg = c.createRadialGradient(0, 0, 0, 0, 0, r0 * 2); cg.addColorStop(0, 'rgba(255,255,255,1)'); cg.addColorStop(0.5, 'rgba(255,255,255,0.9)'); cg.addColorStop(1, 'rgba(255,255,255,0)');
+    c.fillStyle = cg; c.beginPath(); c.arc(0, 0, r0 * 2, 0, 2 * Math.PI); c.fill(); c.restore();
     p.pop();
   }
 
@@ -126,6 +140,8 @@ new p5((p) => {
       c.fillStyle = gr; c.fillRect(B.x, y, B.w, sh); c.restore();
       p.noStroke(); p.fill(...INKC);
       for (const l0 of LINES) p.rect(X(l0 * (1 + z)) - 1.5 * s, y, 3 * s, sh);
+      c.save(); const sn = c.createLinearGradient(0, y, 0, y + sh * 0.35); sn.addColorStop(0, 'rgba(255,255,255,0.24)'); sn.addColorStop(1, 'rgba(255,255,255,0)'); c.fillStyle = sn; c.fillRect(B.x, y, B.w, sh * 0.35);   // a sheen along the top
+      const sd = c.createLinearGradient(0, y + sh, 0, y + sh + 5 * s); sd.addColorStop(0, 'rgba(31,41,51,0.16)'); sd.addColorStop(1, 'rgba(31,41,51,0)'); c.fillStyle = sd; c.fillRect(B.x + 3 * s, y + sh, B.w - 6 * s, 5 * s); c.restore();
       p.noFill(); p.stroke(...INKC); p.strokeWeight(1.5 * s); p.rect(B.x, y, B.w, sh);
     }
     // the Hα line's shift between the strips
@@ -170,6 +186,7 @@ new p5((p) => {
       p.fill(...HEATC); p.stroke(255); p.strokeWeight(1.5 * s); p.circle(GX(g.d), GY(g.v), 10 * s);
     }
     const x = GX(S.d), y = GY(S.v);
+    p.noStroke(); p.fill(...HEATC, 40); p.circle(x, y, 20 * s);                                                  // a halo inside the ring
     p.noFill(); p.stroke(...INKC); p.strokeWeight(2.5 * s); p.circle(x, y, 20 * s);
     lab('$' + S.num + '$', x + 12 * s, y + 1.25 * fh, 'l');
   }

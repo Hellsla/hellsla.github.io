@@ -1,22 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: b19e65e1df4f95a9
+CONTENT-HASH: bf932acb319f5fe7
 
 ## Blocking
 
 ## Polish
-- lesson.md:200 — the `kaavat` name "work done by an electric field" is attached to the stored energy of a battery, W = UQ; the student may read it as the battery storing field work. It is MAFY's name for the formula, so it can stay, but the line under it could say that here U is the nominal voltage (the line already does) and that W is the energy delivered as Q passes through U.
-- lesson.md:336 / inquiry.json koe-3 — "only the part given by the source voltage is stored" leaves out entropic and side-reaction heat. This is a fair simplification (C), and the sim's "Assumptions of the model" box already calls the model simplified.
-- inquiry.json virhe, third option feedback — leaving out R_s changes the current by 14 %; "about 15 %" is fine. "About 14 %" would match lesson-answers (4.57 A against 4.0 A).
+- lesson.md:200 — the `kaavat` name "work done by an electric field" is attached to the battery's stored energy, $W = UQ$. It is the catalogue's name for the formula, so it can stay, but "energy converted by a voltage" would fit the battery better.
+- sim.js readout — in free play with $U_\text{ch} < E$ and $t > 0$, the readout shows a negative "From the charger $W_\text{ch}$" and $\eta = 0\,\%$. That is physically consistent (energy flows into the charger), but nothing explains it. One clause in the howto would: "a negative energy means the energy flows from the cell into the charger".
+- inquiry.json ennuste-2, the correct option's feedback — "and the charge level falls" cannot be seen in koe-2, because $t$ is locked at 0. It is true in the model (from 80 % at 3.6 V the level falls to 27 % in 4 h). Add "as time goes on", or leave it as is.
 
 ## Checked
-- I recomputed every number in one script. The sim cell (E from 3.40 V to 4.20 V linear, 2.0 Ah, R_s = 0.10 Ω) was integrated numerically, independently of the closed form, and agrees: koe-1 gives 2.2 / 1.475 / 0.988 / 0.663 A and 0 / 45 / 76 / 96 %; koe-2 gives −0.88 / −0.08 / 0.32 / 1.12 A; koe-3 gives t_full 2.01 / 1.37 / 0.866 h, W_ch 8.8 / 9.2 / 10 Wh and η 86 / 83 / 76 % with 7.6 Wh stored each time.
-- Energy-flow figure: 9.0 Wh in, 7.6 Wh stored, 1.12 Wh in the charger and wires and 0.28 Wh in the battery (R : R_s = 4 : 1), η ≈ 84 %. The arrow widths are roughly proportional.
-- Potential graph: I = 2.2 A, drops 0.88 / 0.22 / 3.40 V, terminal voltage 3.62 V. The vertical scale is correct (41 px per V). The capacity graph is to scale: 0.50 A for 4.0 h = 2.0 Ah.
-- Worked example (2.0 A, 3.90 V, check from the charger side, 16.8 A = 8.4×), virhe (4.0 A against 35 A), siirto (1.68; mistakes 2.5, 2.4 and 1.75 are distinct and outside the tolerance), tarkistus-2 (6.0 A; mistakes 48 and 7.2), kertaus, exit ticket (9000 C), phone 19.3 Wh, cell 222 Wh, 37 Wh against 45.6 Wh, 12 : 3.7 = 3.24.
-- Every prediction has exactly one correct option, and each distractor's feedback cites the right model values and names the actual mechanism (E grows; R_s stays constant in the model).
-- Experiments: each one locks all non-varied parameters, and simState gives I, E, soc, tFull, Wlat and eta at the stated setups.
-- sim.js implements I = (U_ch − E)/(R + R_s) with E = E0 + kq, the exponential x(t), a full-charge cut-off, empty-cell protection, W_batt = ∫E dq and the losses split in proportion to the resistances. The model box states its limits: linear E, no diode, real chargers are CC-CV.
-- Current directions: in the purku-lataus figure, the charging-circuit figure and the sim, the current runs inside the battery from + to − while charging and from − to + while discharging.
-- The theory, summary, glossary, model answers and tarkistus-1/-3 agree. The battery is neutral and stores chemical energy, not charge; losses are worded as internal energy transferred as heat.
-- Scope is within the FY6 contents "akut ja akun latauspiiri" (batteries and the battery charging circuit). The exponential is only in the sim's code, not taught.
-- Hash at start and end: b19e65e1df4f95a9.
+- I recomputed every number in one script, integrating $dq/dt = (U_\text{ch} - 3.40 - 0.40q)/(R + R_\text{s})$ numerically, independently of the closed form. Koe-1 gives 2.2 / 1.47 / 0.99 / 0.66 A, $E$ 3.40 / 3.76 / 4.01 / 4.17 V and 0 / 45 / 76 / 96 %. Koe-2 gives −0.88 / −0.08 / 0.32 / 1.12 A. Koe-3 gives $t_\text{full}$ 2.01 / 1.37 / 0.87 h and $\eta$ 86 / 83 / 76 %, with 7.6 Wh stored each time. Hook: 10 % rises to 52 % in 0.5 h.
+- Full charge: 9.0 Wh in and 7.6 Wh stored; the losses split 1.12 Wh in $R$ and 0.28 Wh in $R_\text{s}$, so $\eta$ = 84 %. I measured the energy-flow image's band widths in pixels: they are proportional to the energies.
+- Figures: on the potential graph's vertical axis, 4.5, 3.62 and 3.40 V each sit within 1 px of their true heights. The capacity graph is to scale (0.50 A × 4 h). The current directions in the discharge/charge diagram are right.
+- Worked example: 2.0 A and 3.90 V. The solution is written symbolically first, the significant figures are justified, and the check from the charger side is a real check. Leaving out $E$ would give 16.8 A.
+- Find the error: 4.0 A against the student's 35 A; leaving out $R_\text{s}$ gives +14 %. Check 2: 6.0 A, mistakes 48 and 7.2 A. Transfer task: 1.68, mistakes 2.5, 2.40 and 1.75. All review options are right.
+- Battery energies: 19.25 Wh, 12 : 3.7 = 3.24, 37 against 45.6 Wh, 14 Wh, 222 Wh per cell. Exit ticket: 9000 C.
+- Every choice item has exactly one correct option, and each distractor's feedback is right and based on the model (constant $R_\text{s}$, a neutral battery).
+- sim.js implements the stated model: charging stops when full and the protection stops discharge when empty. simState gives every measured key, and each experiment locks every parameter except the varied one.
+- Limits are stated: linear $E(q)$, no diode, model values, and real CC/CV charging control described in the theory, the model box and the conclusion.
+- Scope fits FY6's batteries and charging circuit, and no exponential function is taught. Guardrails hold: internal energy transferred as heat, the efficiency wording, and a neutral battery. The hash is the same at start and end.

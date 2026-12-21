@@ -18,3 +18,13 @@ date	lesson	course	agent	stage	model	effort	mode	round	tokens	input	output	cache
 2026-11-30T06:59Z	fy6-12	FY6	science-reviewer	review	claude-opus-5-5	medium	full	1	448408	16	5548	361002	81842	88642	7	66	8		0.5924	transcript	9bbc2bb5884c
 2026-11-30T06:59Z	fy6-12	FY6	science-reviewer	review	claude-opus-5-5	medium	full	1	580888	20	7680	489109	84079	90947	9	93	12		0.6719	transcript	9639a22cc87a
 2026-11-30T06:59Z	fy6-12	FY6	orchestrator	orchestrate	claude-sonnet-5-5		session	1	61918947	678	74194	61554179	289896	359823	255	12394	191		14.2137	transcript	ca57a90ec2e1
+2026-12-19T09:31Z	fy6-12	FY6	visual-editorial-reviewer	review	claude-sonnet-5-5			1	80176	10	1794	60713	17659	25157	4	18	7		0.0743	transcript	5c761375391e
+2026-12-19T09:31Z	fy6-12	FY6	pedagogy-reviewer	review	claude-sonnet-5-5			1	220385	12	2419	169770	48184	55286	6	24	7		0.1786	transcript	5fd5fb3aa11e
+2026-12-19T09:31Z	fy6-12	FY6	visual-editorial-reviewer	review	claude-sonnet-5-5			1	211345	20	3329	187121	20875	28404	9	36	14		0.1229	transcript	b406000f06a1
+2026-12-19T09:31Z	fy6-12	FY6	science-reviewer	review	claude-opus-5-5			1	851150	26	12455	762612	76057	83266	13	126	17		0.7820	transcript	79a2629927ff
+2026-12-19T09:31Z	fy6-12	FY6	science-reviewer	review	claude-opus-5-5			1	982556	30	5925	898438	78163	85444	15	74	17		0.6891	transcript	a5eaa9004b1c
+2026-12-19T09:31Z	fy6-12	FY6	pedagogy-reviewer	review	claude-sonnet-5-5			1	208721	12	2267	161852	44590	51535	6	25	7		0.1665	transcript	b01651c40888
+2026-12-19T09:31Z	fy6-12	FY6	pedagogy-reviewer	review	claude-sonnet-5-5			1	120944	10	2059	92306	26569	33493	5	22	6		0.1055	transcript	5c855ebe89ea
+2026-12-19T09:31Z	fy6-12	FY6	visual-editorial-reviewer	review	claude-sonnet-5-5			1	112464	12	2178	89461	20813	28349	5	21	9		0.0917	transcript	a8a6bfe3df8d
+2026-12-19T09:31Z	fy6-12	FY6	science-reviewer	review	claude-opus-5-5			1	687394	22	8301	605172	73899	81138	11	94	13		0.6566	transcript	e2e54d6b0bb7
+2026-12-19T09:31Z	fy6-12	FY6	orchestrator	orchestrate	claude-fable-5-2		session	1	131431780	587	242802	130402604	785787	145573	288	17891	334		60.4624	transcript	6e24fbd99496

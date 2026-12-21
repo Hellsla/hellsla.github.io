@@ -1,16 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: b48295537ade458b
+CONTENT-HASH: c641fe89404db8e9
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor, new] sim canvas, LED circuit — the arrowhead beside the resistor (left of R) touches the resistor body; the new background shading is slightly darker at the edge. Legible; optional gap of 2-3 px.
+- [Minor, new] sim graph — red glow on the flat part of the curve (reverse/zero region) makes the curve slightly blurry at 360 px; acceptable.
+- [Minor, old] fig/sim — plain-text decimal comma stays in the canvas by teacher's rule; no finding.
 
 ## Checked
-- Delta (teacher-figure, wording): opened fy6-14-top-390, fy6-14-intro-1280 (new hero picture, beside the learning goals), fy6-14-fig-1-390 (hero), fy6-14-fig-2-390 and fy6-14-fig-row-1280 (new suunnat picture beside its paragraph), fy6-14-stage-tutki-390-3 (Koe 3 and Koe 4, "optional" removed).
-- Pictures are teacher-approved, legible at 390 px, not clipped; labels (U, R, I, anodi, katodi, I = 0) are readable; the current arrows are violet, which is consistent with the existing figure.
-- Layout survived: the figure sits beside its paragraph at 1280 px, no overflow or clipping, Koe 4 renders like the other experiments.
+- Before/after composite, fy6-14-koko-360.png, fy6-14-sim-390.png, fy6-14-sim-1280.png opened.
+- (a) Current arrowheads: now full colour size in LED circuit at 360/390/1280 and in the solar circuit; clearly visible, fixed.
+- (b) lesson.md line 107 and the tarkistus-3 model answer read: sentences fluent, LaTeX units with thin space, "Se on yli sata kertaa ... 20 mA" fine, display equation aligned with a colon for division; no issue.
+- Contrast, overlaps, clipping: none at 360/390/1280; no horizontal overflow. Figures 1-9 and other captures not reopened (unchanged by the delta).
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

@@ -1,18 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: a22167b01512b184
+CONTENT-HASH: 6dd5cfbeeca7fc22
+
+Delta review of the changed text and figure under B 312; the rest not re-judged.
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] unit.md line 314 (fi-easy) — "Ehkä vastaat Osassa II tai III useampaan tehtävään kuin ohje sanoo." reads as a guess, not a condition — "Jos vastaat Osassa II tai III useampaan tehtävään kuin ohje sanoo, oikeassa kokeessa lasketaan ne vastaukset, joiden pistesumma on pienin."
-- [Minor] fy9-harjoituskoe-s11-graph (fi-easy, exercises-1280-47) — the dashed guide lines run through the tick labels 10 and 30 (same as the Finnish original) — optional: give the tick labels a white background.
+- [Minor] plan figure at 390 px — the labels (about 11 px rendered) are small but legible; the same size as before the redraw, so it is unchanged. Nothing to do.
+- [Minor] Rakenne — the new sentence "Oikeassa kokeessa Osassa II on seitsemän tehtävää…" stands after the table; "kahdeksasta" is in the table first. Optionally put the sentence before the table.
 
 ## Checked
-- Scope only: task s11 and its graph, and the counts in unit.md (12 tehtävää, seitsemään vastaat, Osa II 4/8).
-- exercises-1280-47 and -49 (fi-easy): s11 a) and b) in selkeä suomi; the graph at readable size: B (mT), e (V), −19, 19, −0,75, 0,75 and t (ms) as LaTeX with the decimal comma, the minus sign correct, colours and dashed lines consistent with the Finnish original; the Kuvaaja paragraph is in short sentences.
-- The aria-label (fi-easy) is plain Finnish, uses the decimal comma, and describes both graphs and the dashed lines.
-- The 390 px captures were not matched to s11 one by one; the layout is the same as the Finnish original, and the rows around the graph do not overflow in -49.
+- stage-sovella-1280-1 and 390-1: the new Rakenne sentence, the table, the text; no clipping.
+- stage-sovella-1280-2, 390-2 and 390-3: the redrawn plan figure and the updated bullets (25/60/140/110/25 min).
+- The figure's bar order and proportions match the bullets. The hour marks, leader lines and labels do not overlap. The Osa II dividers are even.
+- intro-390 and intro-1280: the layout survived.
+- The captures predate the aria-label-only fix, which is not visible.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

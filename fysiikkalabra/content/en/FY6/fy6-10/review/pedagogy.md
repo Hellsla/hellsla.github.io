@@ -1,24 +1,24 @@
 VERDICT: PASS
-CONTENT-HASH: 05d32ea9d59a0d69
+CONTENT-HASH: 03c4a69146d2df7f
 
 ## Blocking
 (none)
 
 ## Polish
-- inquiry.json `ennuste-3` — the explanation prediction (balloon on a wall) is answered only by the theory, not by the simulation, which has no induction. The prediction is honest about this (reveal after Theory) and the model text says so. Optional: one sentence in the `pohdi` prompt asking which part of the wall explanation the simulation could not test.
-- inquiry.json `koe-2` intro asks for three things at once (forces on both spheres, a negative charge, the field lines). Splitting the field-line look into the conclusion's hint would lighten the experiment for a phone.
-- lesson.md "Key idea" is dense: six subsections (charging, induction, polarisation, current, field, point charge) before the formula. All sit in the slot's goals, but the current and field subsections are short and have no worked check; fine as is for one hour, watch the workload.
-- inquiry.json `kertaus` and `tarkistus-3` are optional; keep them so (core path stays one hour).
-- `tarkistus-2` hint 2 gives the reading $F = 9.0\,\text{mN}$ at $3.0\,\text{cm}$; the student then only inserts it. Acceptable as a third-level support, but hint 2 could ask the student to read the point first.
+- inquiry.json simulaatio (howto/model/calc) — the simulation shows three help boxes ("Assumptions of the model and explanation", "How to use", "Assumptions of the model") and the model text appears twice; one box should hold the model — merge the duplicate.
+- inquiry.json ennuste-1/ennuste-2 — option feedback quotes "the model's readings" (.99$ and /bin/bash.999\,\text{mN}$) although the student has not yet run the experiment when answering; it is gated on commitment, but "the readings you will get in the experiment" would be clearer on reopening.
+- inquiry.json ennuste-2 — the wrong options ("only sphere 2") never get tested by an observation that distinguishes them beyond reading both F columns; ask in koe-2 intro to compare F₂₁ and F₁₂ at  = 10$ and 0\,\text{nC}$ explicitly.
+- sim capture #2 — the graph's y ticks (0.4, 1.2, 2.0) are odd values; ticks at 0.5 steps would be easier to read.
+- lesson.md "Electric current is moving charge" — covers the  = Q : t$ goal as text only, with no student action; one short Tarkista or exercise item with a spark's $ and $ would anchor it (exercise set is judged elsewhere).
 
 ## Checked
-- Learning path: charge, conservation, charging, induction and polarisation, current as moving charge, point-charge field (qualitative), Coulomb's law, force and reaction force, superposition; matches the slot's goals and nothing more. Opening question is answered only after commitment (ennuste-3 gated on Theory).
-- Predictions 1 and 2 can be refuted by experiments 1 and 2 (locked parameters, one varied, min 3); each wrong option's feedback repairs its misconception (halving, only-larger-charge, square on the charge); distractors misconception-based.
-- Experiment 1 numeric question (ratio 16) makes the student compute from their own table; the 1/r² axis gives a straight-line test. Model values called model values; simplifications (point charges, no induction) stated.
-- Simulation 390 px capture: picture, graph and readout legible, text behind named boxes (how to use, model, calculation); the lead is short.
-- Check graph (tarkistus-2): the figure is needed, the 3.0 cm, 9.0 mN point sits on grid lines, legible at 360 px.
-- Worked example staged in seven stages, one step each, symbolic first, reasonableness check.
-- Find-the-error (unit conversion) and transfer task (n electrons) have misconception feedback and three hints.
-- Exit ticket tests the elementary charge and the scaling idea (both charges and distance doubled).
-- Checks: concept (hair charging, distractors from creation, spreading, protons), graph calculation, optional explain with observable criteria.
-- Exercises not judged (reviewed apart). Hash unchanged at end.
+- Path: hook (balloon on wall) is answered by prediction 3, revealed only after Theory; prior I = Q : t and Newton 3 are retrieved or prerequisites; goals in the slot covered, nothing beyond (field only qualitative).
+- Predictions are refutable: koe-1 gives 3.99/0.999/0.250 mN, koe-2 gives equal F21 and F12; locked variables match the varied one.
+- The simulation states its limits (point charges, no induction) at the point of use and calls its numbers model values.
+- Prediction 3 is a competing-explanations task with misconception-repairing feedback; speakers are not mostly right.
+- Worked example is staged one step per stage, with a reasonableness check; Etsi virhe (unit slip) is a real common error.
+- Figures (hankaus, influenssi, kentta, coulomb, kuvaaja) are legible at 390 px; red force and green field lines carry labels, not colour alone.
+- The sim at 390 px is usable: sliders, readout and graph all fit; the wide layout holds at 1280 px.
+- Tarkista: concept check with misconception distractors, graph-reading numeric with figure, explain with observable criteria; exit ticket tests Q = ne and the product/square scaling.
+- Workload fits one lesson (two experiments, one conclusion; retrieval, reflect, check 3 optional).
+- English register and terms match the glossary (point charge, induction, elementary charge).

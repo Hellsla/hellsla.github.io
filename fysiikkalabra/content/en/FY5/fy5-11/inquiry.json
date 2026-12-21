@@ -209,7 +209,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 3: width of the slit",
-      "intro": "Test prediction 3. The situation is waves and a slit, and the wavelength stays at $2.0\\,\\text{cm}$. Narrow the slit and record the spreading angle at at least two widths, for example $8.0\\,\\text{cm}$, $4.0\\,\\text{cm}$, $2.0\\,\\text{cm}$ and $1.0\\,\\text{cm}$. The dashed lines show the angle $\\theta$ within which the wave is strong.",
+      "intro": "Test prediction 3. The situation is waves and a slit, and the wavelength stays at $2.0\\,\\text{cm}$. Narrow the slit and record the spreading angle at at least two widths, for example $8.0\\,\\text{cm}$, $4.0\\,\\text{cm}$, $2.0\\,\\text{cm}$ and $1.0\\,\\text{cm}$. The dashed lines show the angle $\\theta$ within which the wave is strong far from the slit.",
       "initial": {
         "tila": "rako",
         "lam": 2,

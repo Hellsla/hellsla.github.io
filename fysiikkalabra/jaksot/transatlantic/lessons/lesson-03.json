@@ -32,10 +32,10 @@
       "title": "Today's activities",
       "lead": "Input · $25\\,\\text{min}$. Your task for this part: summarise one short article in three sentences.",
       "items": [
-        "Read why a satellite does not fall down, and what the orbit table shows ($8\\,\\text{min}$).",
-        "Read what different satellites do and how a sensor makes a picture ($8\\,\\text{min}$).",
-        "Read the short article “Eyes in the Sky” ($5\\,\\text{min}$).",
-        "Write a summary of the article in three sentences, with the frames at the end of this part ($4\\,\\text{min}$)."
+        "Essential · Read why a satellite does not fall down, and what the orbit table shows ($8\\,\\text{min}$).",
+        "Recommended · Read what different satellites do and how a sensor makes a picture ($8\\,\\text{min}$).",
+        "Essential · Read the short article “Eyes in the Sky” ($5\\,\\text{min}$).",
+        "Essential · Write a summary of the article in three sentences, with the frames at the end of this part ($4\\,\\text{min}$)."
       ],
       "ordered": true,
       "class": "jk-phases",
@@ -327,11 +327,11 @@
       "title": "Today's activities, part 2: work",
       "lead": "Work · $35\\,\\text{min}$. Your task for this part: find out how orbit height changes speed and period, then measure a change on a pair of images.",
       "items": [
-        "Predict how height changes speed and period, and write down why ($3\\,\\text{min}$).",
-        "Calculate the speed and the period for four orbits and fill in the table ($12\\,\\text{min}$).",
-        "Read the pattern in your results and check the geostationary orbit ($5\\,\\text{min}$).",
-        "Read the image pair, count the pixels and find the change ($12\\,\\text{min}$).",
-        "Write your claim about the image pair ($3\\,\\text{min}$)."
+        "Essential · Predict how height changes speed and period, and write down why ($3\\,\\text{min}$).",
+        "Essential · Calculate the speed and the period for four orbits and fill in the table ($12\\,\\text{min}$).",
+        "Essential · Read the pattern in your results and check the geostationary orbit ($5\\,\\text{min}$).",
+        "Essential · Read the image pair, count the pixels and find the change ($12\\,\\text{min}$).",
+        "Essential · Write your claim about the image pair ($3\\,\\text{min}$)."
       ],
       "ordered": true,
       "class": "jk-phases",

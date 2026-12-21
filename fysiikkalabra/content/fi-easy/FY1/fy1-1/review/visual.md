@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: abf8c465cf1a9132
+CONTENT-HASH: 4229b64097f24935
 
 ## Blocking
 
 ## Polish
-- [Minor] inquiry.json ennusta, Ennuste 2: the changed feedback is not in the captures (the open state shows no feedback); read from the diff only. The wording is fluent and the dropped sentence leaves no gap.
+- [Minor] sim-t50-390 (view width 10^5 m): the four labels sit close together at 390 px and the text is small ("Mount Everest", "neutronitähti", "sovittu avaruuden raja"); they do not overlap. A later graphics pass could stagger them; no change to the label rules is asked.
 
 ## Checked
-- Delta (wording only, no numbers, symbols or figures changed): fy1-1-example-390-1 (stage 2 "Periaate", the Finnish quotation marks ” ” now render evenly and the line wraps cleanly at 390 px, with the layout intact around it), fy1-1-open-ennusta-1280-1 (the Ennusta card and the closed "Lisää ennusteita" box intact, no clipping or overflow).
-- The shortened feedback text of the Linnunrata prediction was read from the diff: natural Finnish, no repetition left, and the claim is still carried by the table reference.
-- No figure was changed; the earlier figure approval stands.
+- Delta (sim.js drawing only): fy1-1-sim-390, fy1-1-sim-1280, fy1-1-sim-t50-390, extra-fy1-1-Lm10-390, -L4-1280, -L9-390, -L21-1280, -run-390.
+- The new depth (floor, light, drifting specks) stays behind the content. Atoms on the dark backdrop, Everest in daylight, Sun and planets, Milky Way and Andromeda, and the whale and person scene all read clearly.
+- Labels, values, scale bar and map are unchanged and legible, with no clipping, overlap or overflow of canvas or controls.
+- The surrounding page layout is intact (controls, readout, closed boxes).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
