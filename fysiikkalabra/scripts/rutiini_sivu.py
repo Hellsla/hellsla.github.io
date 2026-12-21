@@ -143,9 +143,18 @@ def problems(tpl, txt):
     return out
 
 
+_TABLES = {}   # template content -> its table: generating one takes seconds (rutiini.make_instance) and the table is the same in every language (46.9: FY9 and three languages)
+
+
 def table_json(tpl):
     """The instance table of a template in the compact form the script reads: per variant its answer unit, check and rows
-    [context, {variable: value}, answer, sn, [[error id, value], ...]]."""
+    [context, {variable: value}, answer, sn, [[error id, value], ...]]. Memoised by the template's content."""
+    key = json.dumps(tpl, sort_keys=True, ensure_ascii=False, default=str)
+    if key not in _TABLES: _TABLES[key] = _table_json(tpl)
+    return _TABLES[key]
+
+
+def _table_json(tpl):
     units = rutiini.Units(rutiini.UNITS_FILE)
     table, _ = rutiini.build(tpl, units)
     out = []
