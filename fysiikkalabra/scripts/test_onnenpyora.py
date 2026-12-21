@@ -48,6 +48,9 @@ In a browser:
   - Nimilista (work queue 100.2, teacher 2026-12-21): off by default (nothing stored); Muista lista tällä laitteella keeps the list in localStorage key kiviruukki.roster only, a reload
     brings it back, a drawn name stays in the saved list, Unohda lista deletes it and clears the list, unticking deletes it; import of a .txt / .csv file (header row, quotes, ; and tab,
     first non-number column) in the browser; an empty list says so and cannot spin; fi/en; no network
+  - Tuntirunko (work queue 100.1): phases (title, goal, minutes) in a card; starting a phase sets and starts the Ajastin and shows title and goal large above the board text;
+    next / previous / Lopeta, the plan is in localStorage only (no phase running after a reload), its own Peruuta muutos / Tee uudelleen (also Ctrl+Z / Ctrl+Y in the card),
+    typed HTML shown as text, fi/en, 390 px, no network (this part runs over a local http server: the timer is an iframe)
   - 390 px wide: the card fits the screen, the buttons are at least 40 px high, nothing sticks out
 Exit status 1 on any failure."""
 import os, pathlib, sys
@@ -1247,8 +1250,102 @@ with sync_playwright() as pw:
       return r.left >= w.left - 1 && r.right <= w.right + 1 && document.documentElement.scrollWidth <= innerWidth + 1; })()""")
     check(ok, "100.2 (360): the roster controls fit the card")
     ctx.close()
-    if True:
-        pass
+    # ---- Tuntirunko (work queue 100.1): the lesson in phases; the Ajastin starts with a phase, the goal shows large --------------
+    # the timer card is an iframe: scripts may press its buttons only on the same origin, so this part runs over http from a local server
+    import functools, http.server, threading
+    class Quiet(http.server.SimpleHTTPRequestHandler):
+        def log_message(self, *a): pass
+    srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Quiet, directory=str(ROOT / "tyokalut")))
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    URL = f"http://127.0.0.1:{srv.server_address[1]}/luokkanaytto.html"
+    ctx = br.new_context(viewport={"width": 1280, "height": 720}, reduced_motion="reduce")
+    page = ctx.new_page(); errs = []; reqs = []
+    page.on("pageerror", lambda e: errs.append(str(e)))
+    page.on("request", lambda r: reqs.append(r.url) if not r.url.startswith(("http://127.0.0.1", "data:", "blob:", "about:")) else None)
+    page.goto(URL); page.wait_for_selector("#lesson", state="attached")
+    page.click('.widget-toggle[data-widget="lesson"]'); page.wait_for_selector("#lesson", state="visible")
+    check(page.locator(".lesson-row").count() == 0 and "Ei vaiheita" in page.inner_text("#lessonStatus") and page.is_disabled("#lessonStart"),
+          "100.1: an empty plan says so and cannot be started")
+    for _ in range(3): page.click("#lessonAdd")
+    rows = page.locator(".lesson-row")
+    for i, (t_, g_, m_) in enumerate([("Aloitus", "Muistele edellistä", "5"), ("Ohjattu työ", "Laske keskinopeus", "2:30"), ("<img src=x onerror=window.__x=1>", "Perustele", "10")]):
+        rows.nth(i).locator(".lr-t").fill(t_); rows.nth(i).locator(".lr-g").fill(g_); rows.nth(i).locator(".lr-m").fill(m_); rows.nth(i).locator(".lr-m").blur()
+    check(page.locator(".lr-m").nth(1).input_value() == "2,5", "100.1: 2:30 is read as 2,5 minutes")
+    page.fill(".lr-m >> nth=0", "abc"); page.locator(".lr-m").nth(0).blur()
+    check(page.locator(".lr-m").nth(0).input_value() == "5", "100.1: a bad minute value is put back")
+    check("Yhteensä 17,5 min · 3 vaihetta" in page.inner_text("#lessonStatus"), "100.1: the total time and the phase count show")
+    page.click("#lessonStart"); page.wait_for_timeout(1200)
+    ban = page.locator("#lessonBanner")
+    check(ban.is_visible() and "Aloitus" in ban.inner_text() and "Muistele edellistä" in ban.inner_text() and "1/3" in ban.inner_text(), "100.1: the phase title and goal show in the big banner")
+    fs = page.evaluate("parseFloat(getComputedStyle(document.querySelector('.lb-goal')).fontSize)")
+    check(fs >= 20, f"100.1: the goal text is large ({fs:.0f} px)")
+    tf = page.frame_locator("#timerFrame")
+    check(page.is_visible("#widget-timer") and tf.locator("#startBtn").inner_text().strip().endswith("Tauko") and tf.locator("#time").inner_text().startswith("4:5"),
+          "100.1: starting a phase opens the Ajastin and starts it with the phase's minutes (5)")
+    page.click("#lessonNext"); page.wait_for_timeout(1200)
+    check("Ohjattu työ" in ban.inner_text() and tf.locator("#time").inner_text().startswith("2:2") and tf.locator("#startBtn").inner_text().strip().endswith("Tauko"),
+          "100.1: the next phase starts the timer again with its own minutes (2:30)")
+    page.click("#lessonPrev"); page.wait_for_timeout(1000)
+    check("Aloitus" in ban.inner_text() and page.is_disabled("#lessonPrev"), "100.1: the previous phase comes back; there is none before the first")
+    page.click("#lessonNext"); page.click("#lessonNext"); page.wait_for_timeout(800)
+    check(page.evaluate("window.__x") is None and "<img" in ban.inner_text(), "100.1: HTML typed in a title is shown as text and never runs")
+    page.click("#lessonNext")
+    check(ban.is_hidden() and "Tunti päättyi" in page.inner_text("#lessonStatus"), "100.1: after the last phase the lesson ends and the banner goes")
+    page.click("#lessonStart"); page.wait_for_timeout(600); page.click("#lessonStop")
+    check(ban.is_hidden() and not page.is_hidden("#lessonStart"), "100.1: Lopeta hides the banner")
+    # saved on this device only
+    stored = page.evaluate("localStorage.getItem('kiviruukki.lesson')")
+    check(stored and "Aloitus" in stored and "Muistele" in stored, "100.1: the plan is in localStorage on this device")
+    page.reload(); page.wait_for_selector("#lesson", state="attached"); page.click('.widget-toggle[data-widget="lesson"]')
+    check(page.locator(".lesson-row").count() == 3 and page.locator(".lr-t").nth(1).input_value() == "Ohjattu työ" and ban.is_hidden(),
+          "100.1: a reload brings the plan back, with no phase running")
+    # Peruuta / Tee uudelleen for the plan
+    check(page.is_disabled("#lessonUndo") and page.is_disabled("#lessonRedo"), "100.1: nothing to undo or redo at the start")
+    page.click("#lessonAdd"); check(page.locator(".lesson-row").count() == 4 and not page.is_disabled("#lessonUndo"), "100.1: a new phase can be undone")
+    page.click("#lessonUndo"); check(page.locator(".lesson-row").count() == 3 and not page.is_disabled("#lessonRedo"), "100.1: Peruuta muutos removes it, Tee uudelleen is enabled")
+    page.click("#lessonRedo"); check(page.locator(".lesson-row").count() == 4, "100.1: Tee uudelleen brings it back")
+    page.click("#lessonUndo")
+    page.locator(".lr-t").nth(0).fill("Uusi otsikko"); page.locator(".lr-t").nth(0).blur()
+    check(page.is_disabled("#lessonRedo"), "100.1: a new change ends the redo line")
+    page.locator(".lesson-row").nth(2).locator("button[aria-label^='Poista vaihe']").click()
+    check(page.locator(".lesson-row").count() == 2, "100.1: a phase can be deleted")
+    page.focus("#lessonUndo"); page.keyboard.press("Control+z")
+    check(page.locator(".lesson-row").count() == 3, "100.1: Ctrl+Z inside the card undoes the plan (a deleted phase returns)")
+    page.keyboard.press("Control+y"); check(page.locator(".lesson-row").count() == 2, "100.1: Ctrl+Y inside the card redoes it")
+    page.locator(".lesson-row").nth(1).locator("button[aria-label^='Siirrä vaihetta ylös']").click()
+    check(page.locator(".lr-t").nth(0).input_value() == "Ohjattu työ", "100.1: a phase can be moved up")
+    # the board's own undo is not touched, and the page text is not changed by the plan
+    page.click("#editor"); page.keyboard.type("Taulun teksti"); page.wait_for_timeout(400)
+    page.click("#lessonAdd"); page.click("#lessonUndo")
+    check("Taulun teksti" in page.inner_text("#editor"), "100.1: undoing the plan leaves the board text alone")
+    # English
+    page.click("#langBtn"); page.wait_for_timeout(300)
+    check(page.inner_text("#lessonStart") == "Start the lesson" and page.get_attribute("#lessonAdd", "class") is None and "+ Add a phase" in page.inner_text("#lessonAdd")
+          and page.get_attribute(".lr-t >> nth=0", "placeholder") == "Title" and page.inner_text("#lessonUndo") == "Undo", "100.1: the card is in English")
+    page.click("#lessonStart"); page.wait_for_timeout(900)
+    check("PHASE 1/2" in ban.inner_text().upper() and "MIN" in ban.inner_text().upper(), "100.1: the banner label is in English")
+    check(page.evaluate("!!document.getElementById('lessonBanner').closest('#workspace, #noteBody, .note-widget')"), "100.1: the banner is part of the board, so full screen carries it")
+    page.click("#langBtn")
+    # no network, nothing but the plan is stored
+    keys = page.evaluate("Object.keys(localStorage)")
+    check(not reqs and "kiviruukki.lesson" in keys, f"100.1: no network request beyond the local server ({reqs})")
+    check(not errs, f"100.1: no page errors ({errs})")
+    if SHOTS:
+        os.makedirs(SHOTS, exist_ok=True); page.screenshot(path=os.path.join(SHOTS, "ruukkitaulu-100-1-1280.png"))
+    ctx.close()
+    # 390 px wide: the card and the banner fit
+    ctx = br.new_context(viewport={"width": 390, "height": 800}, reduced_motion="reduce", has_touch=True, is_mobile=True)
+    page = ctx.new_page(); page.goto(URL); page.wait_for_selector("#lesson", state="attached")
+    page.click('.widget-toggle[data-widget="lesson"]')
+    for _ in range(2): page.click("#lessonAdd")
+    page.locator(".lr-t").nth(0).fill("Aloitus"); page.locator(".lr-g").nth(0).fill("Muistele edellistä tunnin asiaa ja kerro pariluoksesi"); page.locator(".lr-t").nth(0).blur()
+    page.click("#lessonStart"); page.wait_for_timeout(600)
+    g = page.evaluate("""(() => { const c = document.getElementById('lesson').getBoundingClientRect(), b = document.getElementById('lessonBanner').getBoundingClientRect();
+      return {card: c.left >= -1 && c.right <= innerWidth + 1, banner: b.left >= -1 && b.right <= innerWidth + 1 && b.height > 0, noscroll: document.documentElement.scrollWidth <= innerWidth + 1}; })()""")
+    check(g["card"] and g["banner"] and g["noscroll"], f"100.1 (390): the lesson card and the banner fit the screen ({g})")
+    if SHOTS:
+        page.screenshot(path=os.path.join(SHOTS, "ruukkitaulu-100-1-390.png"))
+    ctx.close(); srv.shutdown()
     br.close()
 
 print("FAILED" if fails else "all ok")
