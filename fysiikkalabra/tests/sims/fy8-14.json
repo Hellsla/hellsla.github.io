@@ -51,23 +51,23 @@
  {
   "setup": "document.getElementById('sim-root').scrollIntoView({block:'center'}); const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S[0],'1'); I(S[1],'1'); I(R[0],10);",
   "expr": "window.simState.virhe",
-  "expected": 18.35756,
+  "expected": 4.123106,
   "tol": 0.001,
-  "note": "koe 1: N = 10: the brightest point 18,4 cm from the tumour (lesson-answers koe1-N10-virhe, seed 73)"
+  "note": "koe 1: N = 10: the brightest point (the equally bright pixel nearest to their centre of gravity) 4,1 cm from the tumour (lesson-answers koe1-N10-virhe, seed 13)"
  },
  {
   "setup": "document.getElementById('sim-root').scrollIntoView({block:'center'}); const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S[0],'1'); I(S[1],'1'); I(R[0],20);",
   "expr": "window.simState.virhe",
-  "expected": 4.0,
+  "expected": 1.0,
   "tol": 0.001,
-  "note": "koe 1: N = 20: 4,0 cm"
+  "note": "koe 1: N = 20: 1,0 cm"
  },
  {
   "setup": "document.getElementById('sim-root').scrollIntoView({block:'center'}); const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S[0],'1'); I(S[1],'1'); I(R[0],50);",
   "expr": "window.simState.virhe",
-  "expected": 1.414214,
+  "expected": 1.0,
   "tol": 0.001,
-  "note": "koe 1: N = 50: 1,4 cm"
+  "note": "koe 1: N = 50: 1,0 cm"
  },
  {
   "setup": "document.getElementById('sim-root').scrollIntoView({block:'center'}); const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S[0],'1'); I(S[1],'1'); I(R[0],200);",
@@ -79,9 +79,9 @@
  {
   "setup": "document.getElementById('sim-root').scrollIntoView({block:'center'}); const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S[0],'1'); I(S[1],'1'); I(R[0],200);",
   "expr": "window.simState.osuus",
-  "expected": 25.5,
+  "expected": 32.0,
   "tol": 0.001,
-  "note": "koe 1: N = 200: 25,5 % of the lines within 1 cm of the tumour"
+  "note": "koe 1: N = 200: 32 % of the lines within 1 cm of the tumour"
  },
  {
   "setup": "document.getElementById('sim-root').scrollIntoView({block:'center'}); const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S[0],'1'); I(S[1],'1'); I(R[0],1000);",
@@ -100,9 +100,9 @@
  {
   "setup": "document.getElementById('sim-root').scrollIntoView({block:'center'}); const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S[0],'1'); I(S[1],'1'); I(R[0],1000);",
   "expr": "window.simState.osuus",
-  "expected": 27.8,
+  "expected": 28.4,
   "tol": 0.001,
-  "note": "N = 1000: 27,8 % of the lines through the tumour"
+  "note": "N = 1000: 28,4 % of the lines through the tumour"
  },
  {
   "setup": "document.getElementById('sim-root').scrollIntoView({block:'center'}); const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S[0],'2'); I(S[1],'1'); I(R[0],1000);",

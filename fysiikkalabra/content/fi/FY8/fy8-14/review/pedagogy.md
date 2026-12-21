@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: f42b8f406c0d91fc
+CONTENT-HASH: b48d8b6e59446d85
 
 ## Blocking
+
 (none)
 
 ## Polish
-- inquiry.json johtopaatos criterion 2 — "kuva muuttuu tarkemmaksi" is still less observable than a model-value statement; consider "kuva tarkentuu: kirkkain kohta lähestyi kasvainta, kun N kasvoi".
+
+(none new; the Polish items of the earlier report stand)
 
 ## Checked
-- prior now holds only the positron (fy8-8 teaches beta plus) with its chapter citation; annihilation is not claimed as prior knowledge.
-- Annihilation and the two nearly opposite 511 keV photons are given as context in the hook, with no citation: the student can now argue ennuste-1 from stated facts.
-- No disclosure: the hook question asks how the device finds the place; that one coincidence gives a segment but not a point, and that the position emerges from many segments, stays for the prediction and koe-1. Option feedback is unchanged and still repairs each misconception.
-- Hook paragraph stays short; 511 keV is in LaTeX.
-- Hash at start and end: f42b8f406c0d91fc.
+
+- Diff: one feedback sentence in inquiry.json (ennuste-2, the option "Kymmeniä"): "kun N oli 10 ja 20, 30 % ja 20 %" became "kun N oli 200, 32 %".
+- The new figure matches the "noin kolmasosa" claim beside it and the sim's own readout (osuus about 33 % at N = 82), so the sentence is consistent with what the student sees.
+- The change tightens the argument: the earlier 20 % and 30 % at small N did not support "about a third", and the 200 value is one the experiment asks the student to record.
+- The feedback still names the evidence and repairs the misconception, and it does not disclose anything before the student commits.
+- Nothing else in the lesson was touched.
