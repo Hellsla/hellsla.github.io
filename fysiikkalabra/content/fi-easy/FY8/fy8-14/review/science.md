@@ -1,21 +1,21 @@
-VERDICT: FAIL
-CONTENT-HASH: fb7bad5fb1395bb6
+VERDICT: PASS
+CONTENT-HASH: 34d525bb41d97b98
 
 ## Blocking
-- inquiry.json:88 (ennuste-2, the correct option's feedback): **A**. The sentence says "Suurillakin $N$:n arvoilla kasvaimen kautta kulki vain noin kolmasosa janoista" and then cites "(kun $N$ oli $10$ ja $20$, $30\,\%$ ja $20\,\%$)". Those are the smallest values of N, and $20\,\%$ is not a third, so the evidence contradicts the claim it is given for. The model values at large N are $32\,\%$ ($N = 200$) and $28\,\%$ ($N = 1000$), checked in the running sim and in lesson-answers.py. In the same feedback, "Kun niitä oli $50$, etäisyys oli enää $1{,}0\,\text{cm}$" implies a further decrease, but $N = 20$ already gave $1{,}0\,\text{cm}$. Both look left over from the numbers before the tie-break change. — Fix: change the parenthesis to "(kun $N$ oli $200$, $32\,\%$)". Write the 50 case as "Kun niitä oli $50$, etäisyys oli yhä $1{,}0\,\text{cm}$".
 
 ## Polish
-- inquiry.json:191 (johtopäätös model answer): the same "etäisyys oli enää $1{,}0\,\text{cm}$" for $N = 50$. Use "yhä" or "edelleen".
-- lesson.md:256: "noin $150\,000$-kertainen näkyvän valon fotoniin verrattuna" holds only for violet light (about $3{,}3\,\text{eV}$). tarkistus-2 uses $2\,\text{eV}$ and gets $2{,}6 \cdot 10^5$. Name the photon ("violetin valon") or write "yli $150\,000$-kertainen".
-- inquiry.json simulaatio `calc`: with two tumours, the reading *kasvaimen kautta kulkevia viivoja* counts lines near the first tumour only. That is harmless for koe-1 (one tumour), but the box could say so.
-- inquiry.json tarkistus-3 model: "Jokaisessa fluori-18:n hajoamisessa syntyy kaksi fotonia". About 3 % of decays are electron capture, so "lähes jokaisessa" would be exact. This is level C, not required.
+- lesson.md:256: "noin $150\,000$-kertainen näkyvän valon fotoniin verrattuna" holds only for the most energetic visible photon (3,3 eV; lesson-answers `visible-max-ratio`). tarkistus-2's check uses a 2 eV photon and gets $2{,}6 \cdot 10^{5}$. Fix: say "violetin valon fotoniin", or use "noin $200\,000$-kertainen" for a typical visible photon, so the two places agree.
+- lesson.md:19 (aria-label of rontgen): "Luihin osuvat fotonit pysähtyvät" says bone stops every photon. The picture itself, and the text's $d_{1/2}^\text{luu} = 1{,}1\,\text{cm}$, show that some get through. Fix: "Luu pysäyttää suuren osan fotoneista."
+- inquiry.json:371/374 (tarkistus-3 model answer and criterion): "annosnopeus pienenee etäisyyden neliön mukaan" is exact only for a point-like source. Close to the patient's body this is an approximation. Fix: add "likimain" (classed C, not blocking).
 
 ## Checked
-- One Python script recomputed the numbers from the data with my own formulas: HVLs from the NIST μ/ρ values (30, 60 and 100 keV: tissue 1,85 / 3,37 / 4,06 cm, bone 0,271 / 1,15 / 1,95 cm), transmission through 20 cm (0,05 / 1,6 / 3,3 %) and the HVL ratios (about 7 and about 2).
-- Worked example: ratio $3{,}59$, solved symbolically as $2^{n_B-n_A}$. Pysähdy answers 80×, 6,0 cm (Δx = cΔt/2) and 1/8. The contrast figure's curves and markers are to scale.
-- $E_\gamma = m_ec^2 = 8{,}187\cdot10^{-14}\,\text{J} = 511\,\text{keV}$. tarkistus-2 gives $1{,}2355\cdot10^{20}\,\text{Hz}$; its distractors ($1{,}24\cdot10^{17}$, $7{,}71\cdot10^{38}$) match their stated errors.
-- siirto gives $772\,\text{MBq}$; its mistakes 116,6, 600 and 304,8 match their stated errors. Tc-99m 6,3 % after 24 h, Am-241 −1,6 % in 10 years, sterilisation 6,0 K, five beams 2,0 Gy, lead HVLs 0,26 / 3,9 mm (×15), time-of-flight 4,5 cm.
-- Sim run in Playwright (fi-easy preview): `simState` virhe/osuus at N = 10, 20, 50, 200 and 1000 equal lesson-answers.py (4,1/30, 1,0/20, 1,0/30, 0/32, 0/28,4). koe-1's initial state and locked parameters isolate N.
-- The new tie-break rule (pixel nearest the centre of gravity) is the same in sim.js and lesson-answers.py, and the event order is identical. The model box's limits are stated, including "monikymmenkertainen" (computed about 30–44×).
-- Every prediction, the kertaus, interpret, virhe and tarkistus-1 have exactly one correct option, and the distractors' feedback is right.
-- Dose table and STUK/ICRP magnitudes (FDG 5,7 mSv, bone scan 2,9 mSv), the 20 mSv/a dose limit, the three principles and the exit ticket agree with the theory.
+- Recomputed in one script with my own formulas, all matching: $E_\gamma = m_e c^2 = 8{,}187 \cdot 10^{-14}\,\text{J} = 511\,\text{keV}$; tarkistus-2 $1{,}2355 \cdot 10^{20}\,\text{Hz}$, mistakes $1{,}24 \cdot 10^{17}$ and $7{,}71 \cdot 10^{38}$; siirto $772{,}0\,\text{MBq}$, mistakes 116,6 / 304,8 / 600; worked example $n_\text{A} = 2{,}353$, $n_\text{B} = 4{,}198$, ratio 3,59 (symbolic first, 2 sig. figs justified, real cross-check); pysähdy items 80×, $x = c\Delta t/2 = 6{,}0\,\text{cm}$ (correct side), 1/8; Etsi virhe 0,36·0,15 = 0,054.
+- The interpret table against NIST μ/ρ, all matching: $d_{1/2}$ water 1,85/3,37/4,06 cm, cortical bone 0,271/1,147/1,946 cm, 20 cm transmission 0,055/1,6/3,3 %; HVL ratios ≈7 and ≈2; exactly one correct option, distractor feedback right.
+- Text magnitudes: Tc-99m 6,3 % left after 24 h; Am-241 loses 1,6 % in 10 a; 25 kGy → 6,0 K in water; TOF 0,3 ns → 4,5 cm; Pb $d_{1/2}$ 0,26 / 3,9 mm (ratio 15); W K-lines ≈59 keV; FDG ≈5,7 mSv; 5 × 0,40 Gy = 2,0 Gy.
+- sim.js core (seeded generator, back-projection, centroid tie-break, share within 1 cm) ported to Node. It gives exactly the Python model's koe-1 values: N = 10/20/50/200 → 4,1/1,0/1,0/0 cm, 30/20/30/32 %. ennuste-2 feedback and the johtopäätös model answer quote these correctly.
+- koe-1: N is varied while kohde and ilmaisu are locked; adapter params and simState keys virhe and osuus are present; virhe = −1 in singles mode.
+- The sim's model box states its limits (no attenuation, scatter, randoms, positron range or TOF; 2D; model values). "Monikymmenkertainen" pitoisuus checks out (peak ≈44×).
+- Kontrasti figure is to scale: points at 1,1 / 2,2 / 3,4 cm and the curve end values match $I_0 (1/2)^{d/d_{1/2}}$.
+- Predictions 1–3, kertaus and tarkistus-1: exactly one correct option each, and every distractor's feedback names the right mechanism.
+- Causality: X-ray production, Z-dependence of photoabsorption, annihilation momentum argument, fractionation rationale, sterilisation by ionisation, the smoke-detector current drop. Säteilylaki principles and the 20 mSv worker limit are right.
+- Scope: within FY8 "soveltaminen lääketieteessä ja teknologiassa". Decay law and $E = hf$ are used as the scope notes allow.

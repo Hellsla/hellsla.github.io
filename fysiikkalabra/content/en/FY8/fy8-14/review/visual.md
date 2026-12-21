@@ -1,22 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: e9d415c629478094
+CONTENT-HASH: 1df8e8ce2166a8e6
 
 ## Blocking
 
 ## Polish
-- [Minor] fig rontgen (fig-2-390) — the detector strip is dark under the bones ("shadow of the bones"), while the text says bone appears light in the image; two brightness conventions meet — add "(negative: bone light)" in the aria-label/figcaption or say "less radiation" in the label.
-- [Minor] sim readout (sim-390, sim-1280) — "Coincidences N = …" appears both as the slider label and as the first readout line, so the value is shown twice — drop one of them.
-- [Minor] fig rontgen — the photon arrows run into the bone circles and one arrow ends inside the tissue; end the arrows at the tissue edge for a cleaner shadow geometry.
-- [Minor] fig kontrasti (fig-6-390) — the label "bone" and the point at 0.50 are close to the dashed guides; spacing is acceptable but tight at 390 px.
+- [Minor] sim readout (sim-390, sim-1280) — "Coincidences N = …" still appears both as the slider label and as the first readout line; drop one.
+- [Minor] sim canvas (sim-390) — the "y (cm)" tick label "-15" is partly cut at the left edge of the image panel at 390 px in the "after" version; check the left margin of the axis label.
+- [Minor] fig rontgen — carried over from the earlier round: the bone shadow in the detector strip is dark while the text calls bone light; add "(negative)" to the caption or aria-label.
 
 ## Checked
-- fy8-14-ennen-jalkeen.png (360/390/1280 px, all five sim states, before and after): the new graphics keep every label, the ring, the body, the tumour hit and the image panel legible; "after" has a clearer ring and the colours stay in the palette.
-- contact-1.png (opening, sim at t0 and while running, figs 1–6, start of the example).
-- fy8-14-sim-390.png and fy8-14-sim-t100-1280.png (controls, readout, closed boxes).
-- fy8-14-fig-2-390, fig-3-390 (PET), fig-6-390 (graph, units on axes, two curves with labelled d_1/2 points).
-- fy8-14-example-390-1.png (staged worked example, aligned display chain).
-- fy8-14-theory-1280-1.png (text and figure at 1280 px).
-- Not opened one by one: the exercise captures at 1280 px and the later 390 px stage captures; I judged them from the contact sheets and the packet's layout checks, which are clean.
+- Delta: the only text change is the feedback in inquiry.json (the "about a third of the segments" sentence). It now reads "when $N$ was $200$, $32\,\%$". The number and unit are LaTeX, the grammar is fine and the 32 % matches the readout of 33 % in sim-t100-1280. I read it from the diff and did not open its open-state capture.
+- fy8-14-ennen-jalkeen.png (360/390/1280 px, all five sim states, before and after): the new rendering (glass-like ring, shadow, soft background) keeps the ring, body, tumour, lines, heat-map and axis labels legible. The colours stay in the palette and the "before" and "after" labels are identical.
+- fy8-14-sim-t100-390.png and fy8-14-sim-t100-1280.png (running sim with controls and readout): nothing clipped or overlapping, and controls and readout unchanged.
+- I did not open the other captures (figures, example, exercises). The delta does not touch them, and the layout checks in the packet are clean.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish (English text) 4 · accessibility 4

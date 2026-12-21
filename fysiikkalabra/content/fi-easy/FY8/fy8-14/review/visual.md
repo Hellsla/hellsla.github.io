@@ -1,20 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: fb7bad5fb1395bb6
+CONTENT-HASH: 34d525bb41d97b98
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] sim-390 (simulation canvas) — the y-axis tick "−15" of the image panel touches the right edge of the detector ring at 360–390 px — nudge the image panel or tick labels a few px right.
-- [Minor] fig-6 (graph) — the label "pehmytkudos" sits close to the curve and to the $d_{1/2}$ label — move it slightly up/right.
-- [Minor] sim 390 px — the slider label "Koinsidensseja N" floats right of the Tauko button and is not aligned with the other labels — align left under the button row.
-- [Minor] fig-4 (sädehoito) — the leader of "keila" ends on the edge of a single beam; make clear it names all five beams (e.g. one extra leader).
+- [Minor] sim-390 — the slider label "Koinsidensseja N" floats right of the Tauko button, not aligned with the other labels — align it left under the button row.
+- [Minor] sim 360–390 px — the image panel's y tick "−15" is close to the detector ring edge — nudge the panel or ticks a few px.
+- [Minor] inquiry Ennusta feedback — "kun $N$ oli $200$, $32\,\%$" could say "kasvaimen kautta kulki $32\,\%$ janoista" for fluency.
 
 ## Checked
-- Before/after contact sheet of the simulation graphics (360, 390, 1280 px, five states): the new picture is clean, consistent, with the same data and labels; the scale and axes remain readable.
-- contact-1; fig-2, fig-3, fig-4, fig-6 (390 px); intro-1280; sim-390; sim-t100-1280 (motion); example-390-2 (aligned chains, colons, decimal commas, units in LaTeX); open-exercises-L3-1280-5 (open solution, table, answer field).
-- Source text read in the packet (Finnish natural, glossary terms consistent, units in LaTeX).
-- Not opened one by one: the other exercise and stage captures (covered by contact sheets only).
+- Before/after contact sheet of the simulation graphics (360, 390, 1280 px, five states): the new picture is clean and consistent, with the same data, labels, ticks and scale.
+- sim-t100-390 (running state, readout, controls, units in LaTeX); stage-ennusta-390-2 (the edited prediction cards, layout intact).
+- Delta text (inquiry.json feedback and model answer: "enää" to "yhä", the 32 % figure): units in LaTeX, decimal commas, Finnish natural and consistent with the model data shown in the sim readout.
+- Not opened: other captures, which the diff does not touch.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4
