@@ -18,9 +18,9 @@ a number is written in the language's own way, so the author puts the dollar sig
 
   python scripts/rutiini_sivu.py check     the text files against their templates (every variant, context and error has its text)
 """
-import json, pathlib, sys
+import json, pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-import rutiini
+import rutiini, mathlayout
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 TEXT_KEYS = ("title", "new", "counter", "sn_note", "clear")      # lang/<lang>.json "rutiini" (T1-T3, T6, T7; the others are existing texts)
@@ -163,6 +163,26 @@ def pictures(code, root=None):
     return sorted({v["kuva"] for tpl, _ in templates(code, root) for v in tpl["varianttia"] if v.get("kuva")})
 
 
+_FORMULA = re.compile(r"(\$[^$\n]+?\$)")
+
+
+def step_parts(step):
+    """A model-solution step as the parts the page draws: a text, or {"h": html} for a long calculation as the rows of scripts/mathlayout.py
+    (the same `eq-chain` the lesson pages use, so a long chain wraps on a phone instead of overflowing; 46.9, FY9's chains at 390 px). The formula
+    is judged with its {{placeholders}} as five characters, since the values are drawn in the browser. A step with no long formula stays a string."""
+    out, long_ = [], False
+    for part in _FORMULA.split(step):
+        if part.startswith("$") and part.endswith("$") and len(part) > 2:
+            tex = part[1:-1]
+            rows = mathlayout.chain_rows(tex) if mathlayout.is_long(re.sub(r"\{\{\w+\}\}", "00000", tex)) else None
+            if rows and rows[0][0]:
+                out.append({"h": mathlayout.chain_html(rows)}); long_ = True; continue
+        if out and isinstance(out[-1], str): out[-1] += part
+        else: out.append(part)
+    if not long_: return step
+    return [x for x in out if x != ""]
+
+
 def data(code, lang, T, tpls=None, root=None, text_root=None, gate=False, up=""):
     """The JSON the page carries, or None when this language has no text for any template of the course. With gate (build.py) only the templates
     whose three reviews pass for the current fingerprint are on the page (46.3); a page with none is not built."""
@@ -172,7 +192,7 @@ def data(code, lang, T, tpls=None, root=None, text_root=None, gate=False, up="")
         if ok is not None and tpl["id"] not in ok: continue
         txt = load_texts(code, lang, tpl["id"], text_root)
         if txt is None: continue
-        cards.append({"id": tpl["id"], "nimi": txt["nimi"], "varianttia": table_json(tpl), "tekstit": txt["variantit"], "virheet": txt.get("virheet", {})})
+        cards.append({"id": tpl["id"], "nimi": txt["nimi"], "varianttia": table_json(tpl), "tekstit": {k: dict(v, ratkaisu=[step_parts(x) for x in v["ratkaisu"]]) if "ratkaisu" in v else v for k, v in txt["variantit"].items()}, "virheet": txt.get("virheet", {})})
     if not cards: return None
     js = {k: T("js." + k) for k in JS_KEYS}
     ui = {k: T("rutiini." + k) for k in TEXT_KEYS}

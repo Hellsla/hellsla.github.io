@@ -42,6 +42,13 @@
   const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
   const fitMath = (el) => { if (window.flFitMath) window.flFitMath(el); };   // lesson.js: a formula wider than its box gets its own scrolling line (FY9's long chains at 390 px, 46.9)
   const rich = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+  // a solution step: a text, or a list of texts and {h: html} calculation rows (rutiini_sivu.step_parts); the values are filled in the browser
+  const stepHtml = (p, fill) => {
+    if (!Array.isArray(p)) return '<p>' + rich(fill(p)) + '</p>';
+    let out = '', cur = '';
+    p.forEach((x) => { if (typeof x === 'string') cur += x; else { if (cur) out += '<p>' + rich(fill(cur)) + '</p>'; cur = ''; out += fill(x.h); } });
+    return out + (cur.trim() ? '<p>' + rich(fill(cur)) + '</p>' : '');
+  };
   const OPEN = /(?:^|[?&])ratkaisut=1(?:&|$)/.test(location.search);
 
   // ---- the counters (decision 6) ----
@@ -102,7 +109,7 @@
       if (!choice) form.querySelector('input').setAttribute('aria-label', say(T.check));
       const input = form.querySelector('input'), out = form.querySelector('output');
       const sol = document.createElement('details'); sol.className = 'solution'; sol.hidden = !OPEN;
-      sol.innerHTML = '<summary>' + esc(T.solution) + '</summary><div class="steps">' + (tx.ratkaisu || []).map((p) => '<p>' + rich(fill(p)) + '</p>').join('') + '</div>';
+      sol.innerHTML = '<summary>' + esc(T.solution) + '</summary><div class="steps">' + (tx.ratkaisu || []).map((p) => stepHtml(p, fill)).join('') + '</div>';
       const again = document.createElement('button'); again.type = 'button'; again.className = 'rutiini-uusi'; again.textContent = T.new;
       host.append(q, form, sol, again, counter);
       typeset(host);
