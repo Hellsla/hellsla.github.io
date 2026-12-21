@@ -1,14 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 6dcdf4f6e8ce055f
+CONTENT-HASH: 26f1402948dd94df
 
 ## Blocking
 
 ## Polish
-- My earlier Polish items still stand, and none is blocking.
+- inquiry.json check-c2 (option "siirtyy lämpötilaa") — the feedback says temperature "mittaa keskimääräistä liike-energiaa" for a stone and water; the lesson says this only for a gas — fix: "kuvaa hiukkasten lämpöliikkeen voimakkuutta", as in Ydinajatus.
+- lesson.md Kaava ("voima kertaa matka") — the gas's force grows during a compression — fix: "(keskimääräinen) voima kertaa matka", as in siirto.
+- inquiry.json kokeile `model` ("työ vaihtelisi noin 11–15 J") — not shown; for an almost quasi-static push the spread should be smaller — fix: check it with other seeds or drop the range.
+- inquiry.json check-2 solution ("kaksi merkitsevää numeroa") — the data are whole joules — fix: "kokonaisina jouleina".
 
 ## Checked
-- Diff: the only change is pred-2's correct option (inquiry.json:100). It now reads "Tehty työ: kaasu lämpenee enemmän sillä kerralla, jolla työtä tehdään enemmän.". It drops the clause that says in an insulated cylinder ΔU = W. No number, symbol or unit was added.
-- It is still right. The prompt says the walls are insulated (Q = 0), so ΔU = W, and the same amount of gas heats more when more work is done. The option's feedback still gives ΔU = W with the model values.
-- It is still the only correct option. The "piston speed itself, even at equal work" distractor stays wrong: ΔT/W is about 2.8 K/J for both pushes, recomputed as 37/13.1 = 2.82 and 53/19.1 = 2.77, and 1/C = 1/(0.50 g · 718 J/(kg·K)) = 2.79 K/J. The other three distractors and their feedback did not change and are still right.
-- The prediction no longer gives away the model (ΔU = W) before the experiment. ΔU = W still appears in the feedback, the "neither" option's feedback and the theory, so the lesson stays consistent.
-- The content hash was 6dcdf4f6e8ce055f at the start and at the end.
+- One script recomputed: kertaus 9,0 J; siirto 5,4 J (mistakes 6,6 and 599,4); check-2 30 J (230, 10); virhe 160 J; exit 180 J; example 110 J; adiabatic 329 K; C = 0,359 J/K.
+- Playwright run of the sim. Slow, insulated: W = ΔU = 13,14 J, T = 329,7 K. Fast: 19,06 J, 346,2 K. ΔT/W = 1/C. Conducting: W = 12,37 J, Q → −12,37 J, then 293,15 K and p = 1,333 p₀. All of these match the inquiry and sim-spec.
+- The sim.js diff since 014a595 only draws and switches the decimal sign; step(), the laws and simState are unchanged.
+- Wall re-emission (cosine law, translational share drawn from Beta(3/2, 3/2)) and the seeding keep a gas with 5 degrees of freedom in equilibrium.
+- Each experiment isolates its parameter: koe-1 locks the walls, koe-2 locks push. Every measured key is in get().
+- ΔU = Q + W is stated with its condition (kinetic and potential energy unchanged), and the sign convention is the same everywhere, sim bars included.
+- Exactly one correct option in each choice task, and every distractor's feedback is right.
+- The isothermal limit in the example (ΔU = 0, T unchanged) holds for air as an ideal gas.
+- The model box limits the effect of piston speed to the model; check-3 agrees.
+- No "lämmöksi" phrasing, terms as in the glossary, everything inside FY3 scope.

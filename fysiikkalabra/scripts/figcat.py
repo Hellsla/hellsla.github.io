@@ -66,8 +66,17 @@ def owners():
     return [o for o in out if (o[1] / "figures.py").is_file()]
 
 
+OWNER_CACHE = None   # a dict while `reviews.py verify` runs (work queue 83.13: owner() globbed every lesson folder per call); the tree does not change then
+
+
 def owner(oid):
     """(code folder, text folder) of an owner id, or None."""
+    if OWNER_CACHE is None: return _owner(oid)
+    if oid not in OWNER_CACHE: OWNER_CACHE[oid] = _owner(oid)
+    return OWNER_CACHE[oid]
+
+
+def _owner(oid):
     if oid.endswith("-sovella") and (ROOT / "lessons" / "units" / oid[:-8] / "sovella").is_dir():
         return ROOT / "lessons" / "units" / oid[:-8] / "sovella", ROOT / "content" / i18n.SOURCE / "units" / oid[:-8] / "sovella"
     m = re.match(r"^([a-z]+\d+)-(sovella|koe)$", oid)
@@ -159,6 +168,7 @@ def restore(html_text, figs, lang=i18n.SOURCE, read=None):
 
 
 # --- the source slice of one figure (what a review of a task that uses it judges) ------------------------------------
+@functools.lru_cache(maxsize=4096)   # a pure function of its arguments, and `verify` reads the same figures.py from many commits (work queue 83.13)
 def source_slice(text, name):
     """The code of figures.py that draws figure `name`: its FIGURES entry and, transitively, every top-level function,
     class and constant of the file it uses, in file order. None when the file or the name is missing."""
