@@ -1118,14 +1118,14 @@ def end_img(name):
     return svg.replace("<svg", '<svg aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMid slice"', 1)
 
 
-def coach_parts(code, c, lang, unit_pub, T):
+def coach_parts(code, c, lang, unit_pub, T, rutiini=""):
     """(row, tile) of the FY9 coach on the course page (scripts/valmentaja.py; work queue 11b PR 4): empty where the course has no coach or
     this language has published none of its units."""
     if not c.get("coach"): return "", ""
     index = valmentaja.build(lang, unit_pub)
     if not index["units"]: return "", ""
     tile = plan = ""   # 68.1 (mockup C9): the coach and the plan are links in the start block, no tile
-    return valmentaja.row_html(T, index), tile + plan
+    return valmentaja.row_html(T, index, rutiini), tile + plan
 
 
 def end_tiles(code, mod, T, lang, built_ids, exam_built, practice_built, rutiini_built=()):
@@ -1134,8 +1134,8 @@ def end_tiles(code, mod, T, lang, built_ids, exam_built, practice_built, rutiini
         items += cardgrid.card(exam_built[code], T("exam.title"), practice.page_name(code + practice.EXAM), svg=end_img("exam"), cls=" me-tile")
     if code in practice_built:
         items += cardgrid.card(practice_built[code], T("practice.title"), practice.page_name(code), svg=end_img("challenge"), cls=" me-tile")
-    if code in rutiini_built:   # Rutiiniharjoitukset (work queue 46.2, plan 7: a tile on the course page; no new picture)
-        items += cardgrid.card("", T("rutiini.title"), rutiini_sivu.page_name(code), cls=" me-tile")
+    if code in rutiini_built:   # Rutiiniharjoitukset (work queue 46.2, plan 7: a tile on the course page; its own shared picture, 46.9)
+        items += cardgrid.card("", T("rutiini.title"), rutiini_sivu.page_name(code), svg=end_img("rutiini"), cls=" me-tile")
     goals = mod.get("tavoitteet", [])
     if goals:
         img = end_img("goals")
@@ -1547,7 +1547,7 @@ def build_language(lang):
     # Rutiiniharjoitukset (work queue 46.2): a course's page of randomised routine tasks, only where the course has templates (rutiinit/<COURSE>/)
     # and this language has their texts; the instance table is generated here from the templates and never committed (decision 14).
     rutiini_built = set(); rutiini_links = {}
-    for code in curriculum:
+    for code in [*curriculum, *local_courses.load()]:   # the local review course FY9 too (46.9; its link is in the start block, valmentaja.row_html)
         if code.startswith("_"): continue
         for tid, why in rutiini_sivu.published(code)[1]: print(f"WARNING {code} routine template {tid} left out ({why})")   # the three-review gate (46.3, plan part 9)
         rd = rutiini_sivu.data(code, lang, T, gate=True, up=UP)
@@ -1708,7 +1708,7 @@ def build_language(lang):
             body = jaksot.page_body(ju, jd, f"{code}.html", lang, dict(zip(("head", "notes"), local_courses.head_split(code, c, T))))
         else:
             body = local_courses.page_body(code, c, T, chapters, {f"{i}.html" for i in built_ids}, [(i, d) for i, d in inv_built.items() if code in d["courses"]],
-                                           guides.course_section(T, published, lang) if code == "FY10" else "", cu, coach_parts(code, c, lang, unit_pub, T))
+                                           guides.course_section(T, published, lang) if code == "FY10" else "", cu, coach_parts(code, c, lang, unit_pub, T, rutiini_sivu.page_name(code) if code in rutiini_built else ""))
         prog = local_progress(code, c, lang)                 # Näytä edistyminen before the course's first section (FY9)
         if "<!--fy9-progress-->" in body: body = body.replace("<!--fy9-progress-->", prog)   # FY9 (68.1): after the topics
         elif prog and "<h2" in body: body = body.replace("<h2", prog + "<h2", 1)
