@@ -40,10 +40,10 @@
      "points": 2,
      "text": "Atomin halkaisija on monta kertaa niin suuri kuin sen ytimen halkaisija. Suuruusluokka kertoo luvun koon suunnilleen: se on lähin kymmenpotenssi. Mikä on näiden halkaisijoiden suhteen suuruusluokka?",
      "options": [
-      "noin $10$ kertaa",
-      "noin $10^{2}$ kertaa",
-      "noin $10^{5}$ kertaa",
-      "noin $10^{10}$ kertaa"
+      "noin $10$ kertaa suurempi",
+      "noin $10^{2}$ kertaa suurempi",
+      "noin $10^{5}$ kertaa suurempi",
+      "noin $10^{10}$ kertaa suurempi"
      ],
      "correct": 2,
      "tag": "concept"
@@ -54,10 +54,10 @@
      "points": 2,
      "text": "Mikä perusvuorovaikutus eli luonnon perusvoima pitää elektronit atomissa ytimen lähellä?",
      "options": [
-      "gravitaatio",
-      "sähkömagneettinen vuorovaikutus",
-      "vahva vuorovaikutus",
-      "heikko vuorovaikutus"
+      "gravitaatio eli massojen välinen vetovoima",
+      "sähkömagneettinen vuorovaikutus eli sähkövarausten välinen voima",
+      "vahva vuorovaikutus eli ytimen osia yhdessä pitävä voima",
+      "heikko vuorovaikutus eli esimerkiksi beetahajoamisessa vaikuttava voima"
      ],
      "correct": 1,
      "tag": "concept"
@@ -124,10 +124,10 @@
      "points": 2,
      "text": "Kaksi ryhmää mittasi saman pallon putoamisajan samalta korkeudelta. Ryhmä A sai tulokseksi $(1{,}42 \\pm 0{,}03)\\,\\text{s}$ ja ryhmä B $(1{,}47 \\pm 0{,}04)\\,\\text{s}$. Epävarmuusväli on väli, jolle tulos todennäköisesti osuu. Mikä päätelmä on perusteltu?",
      "options": [
-      "Tulokset sopivat yhteen, koska niiden epävarmuusvälit ovat osittain päällekkäin.",
-      "Tulokset ovat ristiriidassa, koska ne eivät ole yhtä suuret.",
+      "Tulokset sopivat yhteen, koska niiden epävarmuusvälit menevät osittain päällekkäin.",
+      "Tulokset ovat ristiriidassa, koska ne ovat eri suuret.",
       "Ryhmän A tulos on oikea, koska sen epävarmuus on pienempi.",
-      "Tuloksista ei voi päätellä mitään, koska kaikissa mittauksissa on virheitä."
+      "Tuloksista ei voi päätellä mitään, koska jokaisessa mittauksessa on virheitä."
      ],
      "correct": 0,
      "tag": "experiment"
@@ -138,9 +138,9 @@
      "points": 2,
      "text": "Kuvaajassa on suoraa käytävää kulkevan kävelijän paikka $s$ ajan $t$ funktiona. Mikä väite pitää paikkansa eli on totta?",
      "options": [
-      "Kävelijä on levossa aikavälillä $0$–$4\\,\\text{s}$.",
-      "Kävelijän vauhti on suurin aikavälillä $7$–$9\\,\\text{s}$.",
-      "Kävelijä on lopuksi palannut lähtöpaikkaansa.",
+      "Kävelijä on levossa (ei liiku) aikavälillä $0$–$4\\,\\text{s}$.",
+      "Kävelijä liikkuu nopeimmin aikavälillä $7$–$9\\,\\text{s}$.",
+      "Kävelijä on lopuksi takaisin lähtöpaikassaan.",
       "Aikavälillä $4$–$7\\,\\text{s}$ kävelijän nopeus on $6\\,\\text{m/s}$."
      ],
      "correct": 1,
@@ -153,10 +153,10 @@
      "points": 2,
      "text": "Kaksi samankokoista kuulaa, joiden massat ovat $0{,}2\\,\\text{kg}$ ja $2\\,\\text{kg}$, pudotetaan levosta yhtä aikaa. Ilmanvastus on merkityksetön eli niin pieni, ettei se vaikuta. Mikä pitää paikkansa $0{,}5\\,\\text{s}$ kuluttua?",
      "options": [
-      "Raskaamman kuulan nopeus on $10$ kertaa kevyemmän nopeus.",
-      "Raskaamman kuulan nopeus on vähän suurempi.",
+      "Raskaamman kuulan nopeus on $10$ kertaa kevyemmän kuulan nopeus.",
+      "Raskaamman kuulan nopeus on hieman suurempi.",
       "Kuulien nopeudet ovat yhtä suuret.",
-      "Kevyemmän kuulan nopeus on suurempi."
+      "Kevyemmän kuulan nopeus on suurempi kuin raskaamman."
      ],
      "correct": 2,
      "tag": "concept"
