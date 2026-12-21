@@ -40,6 +40,7 @@
   const say = (s, v) => String(s).replace(/\{\{(\w+)\}\}/g, (m, n) => (v && n in v ? String(v[n]) : m));
   const typeset = (el) => { if (window.renderMathInElement) window.renderMathInElement(el, { delimiters: [{ left: '$', right: '$', display: false }], throwOnError: false }); };
   const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  const fitMath = (el) => { if (window.flFitMath) window.flFitMath(el); };   // lesson.js: a formula wider than its box gets its own scrolling line (FY9's long chains at 390 px, 46.9)
   const rich = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
   const OPEN = /(?:^|[?&])ratkaisut=1(?:&|$)/.test(location.search);
 
@@ -147,6 +148,7 @@
         if (text.includes('$')) typeset(out);
         if (tries === 1) { record(C.id, j.state === 'ok'); drawCounter(); showClear(); }
         sol.hidden = false;   // Yritä ensin: the model solution after one check
+        fitMath(sol);
       });
       again.addEventListener('click', () => { task(); const t = host.querySelector('.rutiini-teksti'); if (t) t.focus(); });
     };
