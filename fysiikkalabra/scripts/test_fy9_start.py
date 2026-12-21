@@ -43,9 +43,9 @@ with sync_playwright() as pw:
                    and main.bounding_box()["y"] + main.bounding_box()["height"] <= h, (main.inner_text(), main.bounding_box()))
             TC = json.loads((ROOT / "lang" / f"{lang}.json").read_text())
             links = p.locator(".fy9-links a")
-            expect(f"{tag}: one quiet row of four links (78.2): the coach, the task mixer, the minikokeet, the concept cards; no separate plan, topic or second yo route",
-                   links.all_inner_texts() == [T["title"], TC["mixer"]["title"], T["route_mini"], TC["cards"]["app_title"]]
-                   and [x.get_attribute("href") for x in links.all()][:3] == ["FY9-valmentaja.html", "yo-sekoitin.html", "FY9-valmentaja.html#coach-mini"]
+            expect(f"{tag}: one quiet row of five links (78.2; the routines B 514, 46.9): the coach, the task mixer, the minikokeet, the concept cards, the routine exercises; no separate plan, topic or second yo route",
+                   links.all_inner_texts() == [T["title"], TC["mixer"]["title"], T["route_mini"], TC["cards"]["app_title"], TC["rutiini"]["title"]]
+                   and [x.get_attribute("href") for x in links.all()][:3] == ["FY9-valmentaja.html", "yo-sekoitin.html", "FY9-valmentaja.html#coach-mini"] and links.all()[4].get_attribute("href") == "FY9-rutiinit.html"
                    and p.locator("#fy9-start").inner_text().count(T["title"]) == 1 and p.locator("#fy9-start .fy9-routes, #fy9-start .fy9-buttons").count() == 0, links.all_inner_texts())
             expect(f"{tag}: the course description is behind a closed '{T['about']}' and after the button", p.locator("details.fy9-about > summary").inner_text().strip() == T["about"]
                    and not p.evaluate("document.querySelector('.fy9-about').open") and not p.locator(".local-desc").is_visible()
