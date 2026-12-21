@@ -1,22 +1,32 @@
-VERDICT: FAIL
-CONTENT-HASH: c45d0a50e7994863
+VERDICT: PASS
+CONTENT-HASH: 96ab941842444297
 
 ## Blocking
-- inquiry.json:408 (siirto prompt), and the solution's Kysytty/Periaate/Järkevyys lines — **B (also definition 1)**. The task says the energy difference "jää kuituun sisäenergiaksi" and then asks "Kuinka paljon lämpöä kuituun syntyy sekunnissa". Under the guardrail, a body has internal energy, not heat. And 96 W leaves as heat (lämpöteho) only when the fibre's temperature stays constant, which the task never states. If the energy "stays" as internal energy, no heat leaves at all. — Fix: state steady operation and ask for the heat transfer rate, e.g. "Kuidun lämpötila pysyy vakiona, koska sitä jäähdytetään. Kuinka suuri lämpöteho kuidusta on vähintään siirrettävä jäähdytykseen?" In the solution, write "kuidun sisäenergiaksi muuttuva teho, joka siirtyy lämpönä jäähdytykseen" instead of "kuituun syntyvä lämpö". The answer 97 W and the mistakes are unchanged.
 
 ## Polish
-- inquiry.json:76 (ennuste-1, "tasaantuu" feedback) — "Ylätilassa on koko ajan vain 55 %": below threshold N₂ is lower (33 % at 0,5 W). Write "Kynnyksen jälkeen ylätilassa on vain 55 %".
-- lesson.md:109 and exit-ticket.json (2nd answer) — "kaivon paksuus valitsee aallonpituuden": the composition sets the range and the thickness tunes it inside that range. "säätää" is more accurate.
-- Option figures fy8-7/opt-* label the output $P_\text{L}$, but the sim and the sim boxes use $P_\text{ulos}$. Use one symbol.
+- inquiry.json (ennuste-1, feedback on the "tasaantuu" option): "Ylätilassa on koko ajan vain $55\,\%$" is not true below the threshold, where N₂ is 33 % at 0,5 W. Fix: "Kynnyksen jälkeen ylätilassa on vain …". Carried over from round 1.
+- lesson.md (Kvanttirakenteiden sovelluksia) and exit-ticket.json (2nd answer): "kaivon paksuus valitsee aallonpituuden". The material sets the range and the thickness tunes the wavelength within it, so "säätää" is more accurate. Carried over.
+- lessons/FY8/fy8-7/figures.py:298: the option figures label the output $P_\text{L}$, but the sim and its boxes use $P_\text{ulos}$. Use one symbol. Carried over.
 
 ## Checked
-- One script recomputed every number of lesson-answers.py with my own formulas: rate graph (2,04 / 2,68 / 3,27·10¹⁵ s⁻¹), worked example (3,18·10¹⁵ → 3,2·10¹⁵, 633 nm), 1,96 / 1,91 / 3,06 eV, CdSe 713 nm, quantum-dot energies, siirto 96,3 → 97 W (rounded up because the task asks for a minimum) with its mistakes 87,9 W and 1096 W, virhe 1,34·10¹⁶ (wrong 1,3·10²⁵ → 5 MW), tarkistus-2 532 nm (mistakes 397 nm and 228 nm), both pysähdy tasks. All agree.
-- Sim rate equations: three levels n₂ = Wτ/(1+Wτ), clamped at 55 % above the threshold 1,22 W, P_out = 100 mW·(0,45w−0,55); two levels Wτ/(1+2Wτ) < ½. sim.js, sim-spec.md and the howto/model/calc boxes are consistent, and the 1280 px capture shows 33,3 % at 0,5 W.
-- koe-1/2/3: the varied parameter is isolated (levels and mirrors locked) and simState gives n2, inv and Pout. Every model value quoted in the predictions, feedback and johtopäätös matches.
-- ennuste-1 and -2, kertaus, kvanttipisteet, virhe, tarkistus-1: exactly one correct option each, and every distractor's feedback is right.
-- Option figures: the correct figure has a threshold and then a linear rise, and the distractors match their texts.
-- Physics of stimulated emission, inversion (no thermal inversion, the two-level limit stated with its condition), ruby lifetimes (ms vs 10⁻⁸ s), the cavity and threshold, and laser diodes as bands.
-- Rate-graph and qdots figures are to scale (positions checked), and the inversion figure shows 7 > 4.
-- Tunnelling text and figure, STM, flash, Josephson qubits, the 2025 physics and 2023 chemistry Nobels, alpha decay: correct at this level (C).
-- Scope matches the slot's LOPS and täsmennys, and quantum-dot sizes are kept qualitative as the slot says.
-- Exit ticket, tarkistus-3 model answer and the summary agree with the theory.
+- The round-1 blocking item is fixed. In siirto, the energy difference now "muuttuu kuidun sisäenergiaksi", the task states that the temperature stays constant under cooling, and it asks for the heat output to the cooling (lämpöteho). The hints, the mistake feedback and the solution say the same. My answer is 96,3 W, rounded up to 97 W because the task asks for a minimum. The mistake values are 87,9 W and 1096 W.
+- I recomputed every number of lesson-answers.py in one script with my own formulas, and every one agrees:
+  - photons per second on the rate graph: 2,04, 2,68 and 3,27·10¹⁵ s⁻¹
+  - the worked example: 3,18·10¹⁵ s⁻¹ → 3,2·10¹⁵ s⁻¹, at 633 nm
+  - photon energies 1,96, 1,91, 3,06 and 1,79 eV
+  - CdSe band gap 1,74 eV ↔ 713 nm, and the five quantum-dot energies
+  - virhe: the right answer is 1,34·10¹⁶ s⁻¹; the wrong 1,3·10²⁵ s⁻¹ would mean 5 MW
+  - tarkistus-2: 532 nm, with mistake values 397 nm and 228 nm
+  - both pysähdy tasks: 1,9 keV, and 2,76 eV giving a 1,0 eV excess.
+- The sim's code changed since round 1, but only in drawing (commit 9814a1d: glow, beam gradient, point marker). model(), state() and simState are unchanged.
+- The sim's model matches the rate equations I derived myself:
+  - three levels: N₂ = Wτ/(1+Wτ), held at 55 % above the 1,22 W threshold, with P_out = 100 mW·(Wτ N₁ − N₂)
+  - two levels: N₂ = Wτ/(1+2Wτ), always under 50 %
+  - no mirrors: inversion but no beam.
+  - The howto, model and calc boxes and sim-spec.md say the same.
+- koe-1/2/3: levels and mirrors are locked and only P varies. simState gives n2, inv and Pout. At 1,0 W, N₂ is exactly 50 % and the sim shows no inversion, which matches "N₂ ≤ 50 %" in the johtopäätös.
+- ennuste-1 and -2, kertaus, kvanttipisteet, virhe and tarkistus-1 each have exactly one correct option. Each distractor is really wrong and its feedback gives the right reason and model values.
+- The physics of spontaneous and stimulated emission, inversion is right: no inversion by heating, and the two-level limit is stated with its condition (same resonant pump light). So are the ruby's metastable level (ms against 10⁻⁸ s), the threshold of the cavity, and the laser diode's bands.
+- The rate graph and the qdots figure are to scale, and the inversion figure shows 7 > 4.
+- Tunnelling, the STM, flash memory, superconducting qubits, the 2025 and 2023 Nobel prizes and alpha decay are correct at this level (C). The scope fits the slot's LOPS and täsmennys, and quantum-dot sizes stay qualitative.
+- The exit ticket, the tarkistus-3 model answer, the summary and the learn goals agree with the theory.
