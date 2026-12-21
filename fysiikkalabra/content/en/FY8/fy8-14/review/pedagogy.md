@@ -1,27 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 030915364de6b90f
+CONTENT-HASH: e9d415c629478094
 
 ## Blocking
-
 (none)
 
 ## Polish
-
-- inquiry.json `ennuste-1`, wrong option 2 feedback — it gives the whole time-of-flight account (0.3 ns, a few centimetres) to a student who only needs "the model does not use arrival-time differences, so a single detection leaves the point on the segment open". Shorten it; the theory covers time-of-flight.
-- inquiry.json `ennuste-2` — the correct option's feedback quotes four numbers at once (4.1, 1.6, 1.0, 0 cm) and repeats the conclusion model answer. Keep two numbers in the feedback and let the student find the rest in their own table.
-- inquiry.json `johtopaatos` criteria — five criteria for one conclusion is a lot to self-assess. Merge the criterion about the dose with the one about activity, and the "values of the model" criterion with the numbers criterion.
-- lesson.md "Key idea", X-radiation paragraph — about 150 words, with four production routes (bremsstrahlung, characteristic, nuclear, annihilation) in one sentence. Split it after "turns into internal energy in the anode" so the tube comes first and the naming of photons second.
-- `rontgen` interpret task — the correct option gives away its "why" in its own text. This is acceptable, since the data table carries the evidence, but the wrong options could be less obviously wrong ("the same at all energies" is easy to rule out).
+- inquiry.json hook — the hook already says that the photons leave "in nearly opposite directions", which gives most of prediction 1's answer (a segment) before the student commits. Keep the annihilation in the hook but leave out the opposite directions, or let prediction 1 ask what the two detectors can and cannot tell.
+- inquiry.json ennuste-2 — both wrong options ("one", "two") are implausible extremes, and the model values then show only "tens". Add a "thousands" option so that the experiment can also refute an overestimate. The correct option in the interpret task `rontgen` and in `tarkistus-1` is also the longest, which hints at the answer.
+- inquiry.json ennuste-3 — radiotherapy has a prediction but no investigation. The student acts on it only through the theory figure, and the weak option ("faster treatment") is a strawman. This is acceptable for one slot goal, but the sim could later cover radiotherapy as well.
+- inquiry.json siirto, hints and solution — times in Finnish style "8.30" and "11.00" in English text. Write "8:30" and "11:00" or "08:30" and "11:00".
+- Workload — seven topic areas (X-ray, CT, tracer, PET, radiotherapy, industry, safety), 3 predictions, the sim, 2 investigations, the example, the transfer task and 3 checks. This is one hour only if the optional items (retrieval, reflect, find the mistake) are skipped. Mark the industry paragraph as extra reading, or accept it, since the slot names "technology".
 
 ## Checked
-
-- Learning path: the opening question (how a device outside the body locates a source; how a tumour is spared) is answered by the simulation, the PET and radiotherapy sections, and prediction 3. Prerequisites are retrieved in `kertaus`, which is optional.
-- Predictions 1 and 2 are refutable by the experiment: the table shows N = 10 → 4.1 cm, not a hit. They are revealed only after at least 3 recordings. Prediction 3 is revealed after the theory section, honestly labelled "pending".
-- The simulation (captures #43–#47) shows an emergent result: random segments build an image from counted coincidences. It is not just the formula. The controls are clear at 390 px, the text sits behind the three named boxes, and the lab at 1280 px puts the sim beside the experiment.
-- Variable control: only N varies; patient and detection are locked. The model assumptions (no attenuation, no scatter, no positron range) and the fixed random order are stated, and the numbers are called model values.
-- The worked example has seven stages, one step each, with symbolic work before numbers and a reasonableness check. It differs from the exercise-type tasks, and the `siirto` numeric task (decay law) has three hints and common-mistake feedback.
-- The `virhe` item (adding the shares) targets a real misconception and its feedback repairs it. Checks 1–3 test a concept, a calculation and an explanation with observable criteria.
-- Figures: the figure captures are present and each follows its paragraph. The PET figure has a text description that does not give away the answer. The page is readable with no wall of text; the pictures have alt text.
-- Exit ticket: its two questions test the core ideas (coincidence, justification and optimisation), and the optimisation answer separates imaging from radiotherapy.
-- Workload fits one lesson: three predictions, one experiment, one interpret task and one transfer task, with retrieval and reflection optional.
-- Scope: nothing beyond the slot's goals (X-ray, tracer, PET, radiotherapy, technical uses, safety). The wellbeing link sits in the safety section.
+- Learning path: the prerequisites (half-value thickness, decay law, dose) are retrieved by `kertaus`. The opening PET question is answered by koe-1 and the theory, and the radiotherapy half by prediction 3 and the figure.
+- Predictions 1 and 2 are tested by koe-1: N varied with patient and detection locked, and a table of distance and through-tumour share. The values refute the "one or two are enough" claims, and the feedback names the evidence.
+- Prediction 1 is observed through the drawn segments and annihilation points (the slider has no N = 1), which is enough to refute the "midpoint" claim.
+- The sim at 390 px (capture #4) and in the 1280 px lab (#47) is legible: picture and image, key readouts, and text behind the three named boxes. The model values are called model values, and the random-order caveat is honest.
+- The `rontgen` interpret task is a real data decision (contrast against penetration), and the distractors are misconception-based.
+- The worked example has 7 stages with one step each and a reasonableness check by a second route. The ratio is defined without disclosing the answer, and the example is not repeated in the exercises or the checks.
+- The transfer task's mistake values (116.6, 600, 304.8) match real errors, and its three hints are progressive.
+- Checks: concept (misconception distractors), calculation (hints, mistakes), explain (observable criteria that fit the question). The exit ticket tests the core idea (single coincidence, justification and optimisation).
+- Figures are in the right places with descriptions that do not give away answers. Not judged here: the exercise set and Finnish (English packet).

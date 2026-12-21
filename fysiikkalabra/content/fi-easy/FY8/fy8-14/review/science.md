@@ -1,21 +1,21 @@
 VERDICT: FAIL
-CONTENT-HASH: 1f423e4edd6a13ac
+CONTENT-HASH: fb7bad5fb1395bb6
 
 ## Blocking
-- inquiry.json:578 (simulaatio `calc`) with sim.js:1124–1129, inquiry.json:532, 635 — **A**. The calc box says "Kirkkain kohta on se piste, jossa osumia on eniten". The new tie rule instead reports the centroid of all equally bright pixels, and that centroid can be a dim pixel. At koe-1's own N = 20 (one tumour), the pixels (5, 4) and (6, −1) tie at 5 hits. The readout gives (5,5; 1,5) cm, shown as "(6, 2)", where the image has only 2 hits. So the "kirkkain kohta" and the "1,6 cm" in ennuste-2's feedback and in the model answer are not the bright spot the student sees: the real bright spots are 1,0 cm and 4,1 cm from the tumour. With two tumours it gets worse. At N = 20 the centroid has 0 hits, and at N = 50 it is (−0,5; −0,5), midway between the tumours. Fix: report an actual pixel. One way is to take the tied pixel nearest the centroid, then update the N = 20 value in sim-spec, lesson-answers.py, ennuste-2 and johtopaatos. The other way is to keep the centroid, but then say in `calc` that equally bright pixels give their centre point, which can lie between two bright spots, and label the readout to match.
+- inquiry.json:88 (ennuste-2, the correct option's feedback): **A**. The sentence says "Suurillakin $N$:n arvoilla kasvaimen kautta kulki vain noin kolmasosa janoista" and then cites "(kun $N$ oli $10$ ja $20$, $30\,\%$ ja $20\,\%$)". Those are the smallest values of N, and $20\,\%$ is not a third, so the evidence contradicts the claim it is given for. The model values at large N are $32\,\%$ ($N = 200$) and $28\,\%$ ($N = 1000$), checked in the running sim and in lesson-answers.py. In the same feedback, "Kun niitä oli $50$, etäisyys oli enää $1{,}0\,\text{cm}$" implies a further decrease, but $N = 20$ already gave $1{,}0\,\text{cm}$. Both look left over from the numbers before the tie-break change. — Fix: change the parenthesis to "(kun $N$ oli $200$, $32\,\%$)". Write the 50 case as "Kun niitä oli $50$, etäisyys oli yhä $1{,}0\,\text{cm}$".
 
 ## Polish
-- lesson.md:355: "noin 150 000-kertainen näkyvän valon fotoniin" holds only for violet light (3,3 eV). Tarkistus 2 uses 2 eV, which gives 2,6·10^5. Write "violetin valon".
-- inquiry.json:532: "Suurillakin N:n arvoilla … noin kolmasosa (kun N oli 10 ja 20, 30 % ja 20 %)". The bracket gives small N values for a claim about large N. Give the values at N = 200 and 1000 instead (32 % and 28 %).
-- sim.js:1141: with no tumour, the tie centroid can fall in a dark area (N = 10: (−4,4; −12,8) cm, 1 hit against a maximum of 3). The fix in Blocking covers this too.
-- lesson-answers.py:997: the comment says "10: (6, 1)", but the computed value is (6, −1). Only the comment is wrong.
+- inquiry.json:191 (johtopäätös model answer): the same "etäisyys oli enää $1{,}0\,\text{cm}$" for $N = 50$. Use "yhä" or "edelleen".
+- lesson.md:256: "noin $150\,000$-kertainen näkyvän valon fotoniin verrattuna" holds only for violet light (about $3{,}3\,\text{eV}$). tarkistus-2 uses $2\,\text{eV}$ and gets $2{,}6 \cdot 10^5$. Name the photon ("violetin valon") or write "yli $150\,000$-kertainen".
+- inquiry.json simulaatio `calc`: with two tumours, the reading *kasvaimen kautta kulkevia viivoja* counts lines near the first tumour only. That is harmless for koe-1 (one tumour), but the box could say so.
+- inquiry.json tarkistus-3 model: "Jokaisessa fluori-18:n hajoamisessa syntyy kaksi fotonia". About 3 % of decays are electron capture, so "lähes jokaisessa" would be exact. This is level C, not required.
 
 ## Checked
-- I recomputed everything in one script: the worked example (n_A 2,353, n_B 4,198, 3,59 → 3,6), siirto 772 MBq with its mistakes 116,6, 600 and 304,8, tarkistus 2 1,235·10^20 Hz with its mistakes 1,24·10^17 and 7,71·10^38, E_γ 511,06 keV, the pysähdy values 80× and 6,0 cm and 1/8, Etsi virhe 0,054, Tc 6,3 %, Am 1,6 %, ΔT 6,0 K, C-14 0,23 % and TOF 4,5 cm.
-- Interpret table from NIST μ/ρ: 1,85/0,271, 3,37/1,15 and 4,06/1,95 cm, ratios about 7 and about 2, transmissions 0,05/1,6/3,3 %. Exactly one correct option.
-- Sim in Playwright against lesson-answers.py, all three cases at N = 10, 20, 50, 200 and 1000: identical xmax, ymax, virhe and osuus (case 1: 4,12/1,58/1,0/0/0 cm and 30/20/30/32/28,4 %).
-- koe-1: kohde and ilmaisu are locked, the slider step of 10 reaches every N asked for, and simState has virhe and osuus.
-- The model box's limits are stated (no time of flight, attenuation, scatter, randoms or positron range; 2D ring).
-- Kontrasti graph (to scale), sädehoito 5 × 0,40 = 2,0 Gy, lead half-value thickness 3,9 mm against 0,26 mm, ratio 15.
-- Every distractor's feedback, both explain model answers and the exit ticket agree with the theory. The dose principles (worker 20 mSv per year, no dose limit for patients) are right.
-- Scope is within the FY8 content "soveltaminen lääketieteessä ja teknologiassa".
+- One Python script recomputed the numbers from the data with my own formulas: HVLs from the NIST μ/ρ values (30, 60 and 100 keV: tissue 1,85 / 3,37 / 4,06 cm, bone 0,271 / 1,15 / 1,95 cm), transmission through 20 cm (0,05 / 1,6 / 3,3 %) and the HVL ratios (about 7 and about 2).
+- Worked example: ratio $3{,}59$, solved symbolically as $2^{n_B-n_A}$. Pysähdy answers 80×, 6,0 cm (Δx = cΔt/2) and 1/8. The contrast figure's curves and markers are to scale.
+- $E_\gamma = m_ec^2 = 8{,}187\cdot10^{-14}\,\text{J} = 511\,\text{keV}$. tarkistus-2 gives $1{,}2355\cdot10^{20}\,\text{Hz}$; its distractors ($1{,}24\cdot10^{17}$, $7{,}71\cdot10^{38}$) match their stated errors.
+- siirto gives $772\,\text{MBq}$; its mistakes 116,6, 600 and 304,8 match their stated errors. Tc-99m 6,3 % after 24 h, Am-241 −1,6 % in 10 years, sterilisation 6,0 K, five beams 2,0 Gy, lead HVLs 0,26 / 3,9 mm (×15), time-of-flight 4,5 cm.
+- Sim run in Playwright (fi-easy preview): `simState` virhe/osuus at N = 10, 20, 50, 200 and 1000 equal lesson-answers.py (4,1/30, 1,0/20, 1,0/30, 0/32, 0/28,4). koe-1's initial state and locked parameters isolate N.
+- The new tie-break rule (pixel nearest the centre of gravity) is the same in sim.js and lesson-answers.py, and the event order is identical. The model box's limits are stated, including "monikymmenkertainen" (computed about 30–44×).
+- Every prediction, the kertaus, interpret, virhe and tarkistus-1 have exactly one correct option, and the distractors' feedback is right.
+- Dose table and STUK/ICRP magnitudes (FDG 5,7 mSv, bone scan 2,9 mSv), the 20 mSv/a dose limit, the three principles and the exit ticket agree with the theory.

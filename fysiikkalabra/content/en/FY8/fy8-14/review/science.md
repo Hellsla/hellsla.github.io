@@ -1,18 +1,21 @@
-VERDICT: FAIL
-CONTENT-HASH: ef747c2263dfb89b
+VERDICT: PASS
+CONTENT-HASH: e9d415c629478094
 
 ## Blocking
-- inquiry.json `ennuste-2` feedbacks, `johtopaatos` model; sim.js `p.draw` brightest-pixel loop (`img[k] > m`) — **B**: "brightest spot" is undefined when pixels tie, and at the N values cited they do. Rebuilt model (matches live `simState`): 5 equal maxima at N = 10, 8 at N = 20, 3 at N = 50. The first in scan order (topmost) is reported: "18 cm at N = 10" is (14, 19) cm, outside the body. At N = 50 the tumour pixel (5, 3) is itself among the brightest (9 hits), yet the text says "only 1.4 cm" away. The evidence depends on pixel order, not physics. Fix: resolve ties physically (e.g. smooth before the maximum, or the tie nearest the brightness centroid) and update cited values in ennuste-2, johtopaatos, sim-spec; at minimum state the tie rule in `calc` and rephrase the N = 50 claim.
 
 ## Polish
-- lesson.md Kaava: "about 150 000 times a visible photon" (3.3 eV) vs `tarkistus-2` 2.6·10^5 (2 eV); use one reference or "150 000–300 000".
-- inquiry.json `simulaatio.calc`: "Lines through the tumour" counts only the first tumour in the two-tumour case; say so.
-- inquiry.json `tarkistus-3` model and criterion 2: inverse-square holds at distances large compared with the patient; add "at a distance".
+- inquiry.json `ennuste-2` and `johtopaatos` "after 20 it was 1.0 cm": in the model, (5, 4) and (6, −1) cm tie at N = 20 (5 hits each), and both are equally far from their centroid. Scan order picks the 1.0 cm pixel, so this one value is not decided by the centroid rule. The conclusion ("tens") still holds because N = 50 has a single maximum at 1.0 cm. Fix: give the N = 20 value as "a tie between the tumour and a spot 4 cm away", or leave it out.
+- inquiry.json `simulaatio.calc`: the tie rule (of the equally bright points, the one nearest their centre) is stated in sim-spec but not in the box the student reads. Add one clause. In the two-tumour case, "Lines through the tumour" counts only the first tumour: say so.
+- sim-spec.md and the lesson-answers.py comment give medians of 3.8 cm (N = 10) and 1.8 cm (N = 20) over seeds 1–100. With the current tie rule they come out at 3.2 and 1.4 cm (1.0 cm at N = 50, as stated). Update the numbers; students do not see them.
+- lesson.md Kaava says "about 150 000 times" a visible photon (3.3 eV), while `tarkistus-2` uses 2.6·10^5 (2 eV). Use one reference.
+- inquiry.json `tarkistus-3` model and criterion 2: the inverse-square law holds at distances large compared with the patient; add "at a distance".
 
 ## Checked
-- All lesson numbers recomputed: example 3.59 → 3.6; 511 keV; 1.24·10^20 Hz and mistakes; 772 MBq and mistakes 116.6/600/304.8; Tc 6.3 %/day; Am 1.6 %/10 a; 6.0 K; TOF 4.5 cm; 80×, 6.0 cm, 1/8.
-- Interpret table vs NIST XCOM (water, ICRU-44 bone): d½ and 20 cm transmissions right; lead d½ 3.8–3.9 mm / 0.25 mm.
-- Kontrasti graph is to scale (markers and end values).
-- Sim JS generator = lesson-answers.py; Playwright values at N = 10/20/50/200 equal Python's; koe-1 isolates N; `virhe`, `osuus` in `simState`; model limits stated.
-- Exactly one correct option in every choice; distractor feedback right.
-- Theory (X-ray production, contrast, FDG non-specificity, coincidence/TOF, fractionation, Radiation Act principles, sterilisation) correct and in FY8 scope; exit ticket and summary consistent.
+- One script recomputes every lesson number: the example 3.59 → 3.6, 511 keV, 1.24·10^20 Hz and its mistakes, 772 MBq and its mistakes (116.6, 600, 304.8), Tc 6 %/day, Am 1.6 %/10 a, 6.0 K, TOF 6.0 cm and 4.5 cm, 80×, 1/8, 15× lead.
+- Interpret table and lead half-value thicknesses agree with NIST XCOM. The kontrasti graph is to scale.
+- sim.js generator and tie rule (centroid-nearest, strict `<`, equal to Python's `(d, k)` key) match lesson-answers.py. Playwright `simState` at N = 10/20/50/200/1000 (one and two tumours) equals the Python values.
+- Previous blocking finding resolved: N = 10 and N = 50 now each have a single maximum. (14, 19) cm outside the body is gone, and the tumour pixel at N = 50 has 8 hits against the maximum of 12, so the cited 1.0 cm is right.
+- The tumour's tracer concentration comes out about 30–45× the background, matching "tens of times". The model box names its limits (no attenuation, scatter, positron range, randoms or TOF).
+- koe-1 isolates N (kohde and ilmaisu locked). `virhe` and `osuus` are in `simState`.
+- Every choice has exactly one correct option, and the distractor feedback is right.
+- Theory, summary, exit ticket and model answers agree with each other and stay within FY8 scope.

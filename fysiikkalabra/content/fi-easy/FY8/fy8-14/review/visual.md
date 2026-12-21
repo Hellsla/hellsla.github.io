@@ -1,18 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 1f423e4edd6a13ac
+CONTENT-HASH: fb7bad5fb1395bb6
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] theory-1280-2 — the photo of the PET-CT scanner floats beside the table's source line and the next heading, leaving a tall empty gap around "Isotooppikuvaus" — place the photo after the paragraph on PET (shared build behaviour, fix in the component if at all).
-- [Minor] fig-2 (röntgen) — the "luu" leader line is short and the two bone circles are small at 390 px — a slightly larger label gap would help.
-- [Minor] fig-6 — the label "luu" sits close to the y-axis; the curve labels are otherwise clear — optional nudge to the right.
+- [Minor] sim-390 (simulation canvas) — the y-axis tick "−15" of the image panel touches the right edge of the detector ring at 360–390 px — nudge the image panel or tick labels a few px right.
+- [Minor] fig-6 (graph) — the label "pehmytkudos" sits close to the curve and to the $d_{1/2}$ label — move it slightly up/right.
+- [Minor] sim 390 px — the slider label "Koinsidensseja N" floats right of the Tauko button and is not aligned with the other labels — align left under the button row.
+- [Minor] fig-4 (sädehoito) — the leader of "keila" ends on the edge of a single beam; make clear it names all five beams (e.g. one extra leader).
 
 ## Checked
-- contact-1; the before/after sheet of the simulation graphics (360/390/1280 px, all five states).
-- fig-1…fig-6 at 390 px (hero, x-ray, PET, radiotherapy, thickness gauge, attenuation graph).
-- top-390, intro-1280, theory-1280-2, example-390-1.
-- sim-1280, sim-t100-390 (running state, controls, readout, closed boxes).
+- Before/after contact sheet of the simulation graphics (360, 390, 1280 px, five states): the new picture is clean, consistent, with the same data and labels; the scale and axes remain readable.
+- contact-1; fig-2, fig-3, fig-4, fig-6 (390 px); intro-1280; sim-390; sim-t100-1280 (motion); example-390-2 (aligned chains, colons, decimal commas, units in LaTeX); open-exercises-L3-1280-5 (open solution, table, answer field).
+- Source text read in the packet (Finnish natural, glossary terms consistent, units in LaTeX).
+- Not opened one by one: the other exercise and stage captures (covered by contact sheets only).
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4
