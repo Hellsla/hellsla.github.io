@@ -216,6 +216,20 @@
       "note": "Values from NASA's planetary fact sheets, rounded (gravity of Mars: the course value). The dose rates are indicative only: they come from different instruments in different years, and the Earth figure is a person's dose in Finland from all sources, mostly radon and medical examinations, so it does not measure radiation from space. Sources are listed at the end of the page."
     },
     {
+      "type": "kuva",
+      "id": "moon-photo",
+      "file": "orientale-basin.webp",
+      "width": 1100,
+      "height": 1100,
+      "alt": "Grey photograph of the Moon's surface covered in craters of all sizes. In the middle, a bullseye pattern of rings surrounds a small dark plain. At the top right the surface fades into shadow.",
+      "caption": "Orientale basin on the Moon, a ring of mountains about 900 kilometres across, seen by an orbiting spacecraft. With no air or weather, the surface wears away only very slowly.",
+      "credit": {
+        "text": "Orientale Basin, mosaic of images from NASA's Lunar Reconnaissance Orbiter, 20 October 2017. Credit: NASA/GSFC/Arizona State University. Source: NASA Science. Resized, shown in greyscale. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States; NASA is acknowledged as the source.",
+        "url": "https://science.nasa.gov/resource/orientale-basin/"
+      },
+      "size": "small"
+    },
+    {
       "type": "teksti",
       "id": "weight",
       "title": "Weight changes, mass does not",
@@ -1097,6 +1111,7 @@
       "blocks": [
         "vocabulary",
         "compare",
+        "moon-photo",
         "weight",
         "fig-weight",
         "needs",

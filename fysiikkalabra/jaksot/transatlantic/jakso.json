@@ -320,17 +320,23 @@
         },
         {
           "type": "kuva",
-          "id": "moon-photo",
-          "file": "orientale-basin.webp",
-          "width": 1100,
-          "height": 1100,
-          "alt": "Grey photograph of the Moon's surface covered in craters of all sizes. In the middle, a bullseye pattern of rings surrounds a small dark plain. At the top right the surface fades into shadow.",
-          "caption": "Orientale basin on the Moon, a ring of mountains about 900 kilometres across, seen by an orbiting spacecraft. Lesson 2 compares such places with Earth.",
+          "id": "orlando-night",
+          "file": "florida-at-night.webp",
+          "width": 1400,
+          "height": 933,
+          "variants": [
+            {
+              "file": "florida-at-night-700.webp",
+              "width": 700
+            }
+          ],
+          "alt": "Night photograph of the Florida peninsula taken from space, with the curved edge of Earth and a thin green glow of the atmosphere at the top. Bright orange clusters of city lights are labelled Orlando in the middle, Tampa on the left coast, Miami at the south-east tip and Jacksonville in the north. A line of lights runs along the east coast past Cocoa Beach.",
+          "caption": "Florida at night, photographed from the International Space Station. Orlando is the bright patch in the middle of the peninsula, and Cocoa Beach lies on the coast beside Cape Canaveral and the Kennedy Space Center. A partner school in Orlando is hoped for but not yet confirmed.",
           "credit": {
-            "text": "Orientale Basin, mosaic of images from NASA's Lunar Reconnaissance Orbiter, 20 October 2017. Credit: NASA/GSFC/Arizona State University. Source: NASA Science. Resized, shown in greyscale. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States; NASA is acknowledged as the source.",
-            "url": "https://science.nasa.gov/resource/orientale-basin/"
-          },
-          "size": "small"
+            "short": "NASA Earth Observatory",
+            "text": "Florida at Night, astronaut photograph ISS041-E-74232, taken on 13 October 2014 by the Expedition 41 crew on the International Space Station. Provided by the ISS Crew Earth Observations Facility and the Earth Science and Remote Sensing Unit, NASA Johnson Space Center; published by NASA Earth Observatory on 17 November 2014. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States and may be used for educational purposes; NASA is acknowledged as the source. Changes: resized and converted to WebP; the city labels are part of the original. Checked 20 December 2026.",
+            "url": "https://science.nasa.gov/earth/earth-observatory/florida-at-night-84737/"
+          }
         },
         {
           "type": "kuva",
@@ -708,7 +714,7 @@
           "id": "mission-d",
           "mission": "d",
           "title": "Mission D · AI-Assisted Mission Control",
-          "lead": "Mission D is about checking what automation and artificial intelligence decide and claim. Automation follows fixed rules a person wrote; an AI-assisted method learns or searches from data. When faults and normal noise overlap, a threshold low enough to catch every fault also raises false alarms, so you count both kinds of error and compare the methods on a measure you choose.",
+          "lead": "Mission D is about checking what automation and artificial intelligence decide and claim. Automation follows fixed rules a person wrote; an AI-assisted method learns or searches from data. An if-then rule, even a clever one, is not AI. When faults and normal noise overlap, a threshold low enough to catch every fault also raises false alarms, so you count both kinds of error and compare the methods on a measure you choose. The words and the rules for using an AI tool are below the cards.",
           "cards": [
             {
               "title": "D1 · Catch the faulty sensor",
@@ -737,6 +743,61 @@
               },
               "href": "transatlantic-project-d3.html"
             }
+          ]
+        },
+        {
+          "type": "taulukko",
+          "id": "d-words",
+          "title": "Six words that are not the same",
+          "caption": "Words used in Mission D. A project does not need an AI tool: it needs you to say which of these your method is.",
+          "head": [
+            "Word",
+            "What it means",
+            "In Mission D"
+          ],
+          "rows": [
+            [
+              "Rule",
+              "A fixed instruction that a person wrote: if this, then that. A rule is not AI, however many rules there are.",
+              "Raise an alarm if the reading is above the limit (D1)."
+            ],
+            [
+              "Automation",
+              "A machine does a task by following rules, so that no person does each step.",
+              "A program raises the alarm every time a reading crosses the limit."
+            ],
+            [
+              "Algorithm",
+              "An exact list of steps that solves a problem. Rules, searches and learning methods are all algorithms, so “it uses an algorithm” does not make something AI.",
+              "The steps of the search in D3: make an allocation, score it, keep the best."
+            ],
+            [
+              "Statistical model",
+              "A calculation fitted to data that describes it or predicts from it.",
+              "A threshold set at the mean plus $k$ standard deviations of the normal readings (D1, advanced)."
+            ],
+            [
+              "Machine learning",
+              "A method whose settings come from example data and not from numbers a person chose. It is tested on data it has not seen.",
+              "A threshold found from the first half of the readings and counted on the second half is a very small example (D1, advanced)."
+            ],
+            [
+              "Generative AI",
+              "A model trained on very large amounts of text, pictures or other data that makes new text, pictures or code. It can sound sure and be wrong.",
+              "An AI tool asked to suggest a rule (D1, D3, advanced). Its answer is a claim to test."
+            ]
+          ],
+          "open": false
+        },
+        {
+          "type": "teksti",
+          "id": "d-ai-use",
+          "title": "Using an AI tool in Mission D",
+          "text": [
+            "An AI tool is an aid, never the project. Every Mission D project can be done without one, and you use one only if your teacher allows it and only as your teacher instructs. Use it to suggest, never to decide: you test what it says on your own data.",
+            "Everything runs on paper, in a spreadsheet or in a short program on your own computer, with data or scenarios from your teacher or made up by you. No paid service, account or login is needed, and you never type or upload names, photos, other personal data or a classmate's answer.",
+            "Compare a simple method with an AI-assisted or learned one on the same data and the same measures, where you can. Judge them on five things: how accurate it is (the share of faults caught), which wrong results it gives (misses and false alarms), how good the data are (made up or real, how the faults were marked, how many), what the method cannot do, and what a person who checks its answers would still catch.",
+            "AI use statement. If an AI tool helped with any part of what you hand in, add three lines: “Tool: …  Used for: …  Checked by: …”. Write “No AI tool used” if you did not use one."
           ]
         },
         {
@@ -3899,7 +3960,8 @@
             "A data set of readings with some faults marked. Your teacher may give you one, or you can make your own in a spreadsheet and mark it as made up.",
             "A spreadsheet or a short program on a computer or a Raspberry Pi.",
             "Optional: a micro:bit or a Raspberry Pi with a sensor, to log your own data. You can make a fault by covering the sensor for a moment, or by disconnecting it only as your teacher shows. Such a fault usually lowers the reading.",
-            "A table to count catches, misses and false alarms."
+            "A table to count catches, misses and false alarms.",
+            "No paid service, account or login is needed: the whole project runs on paper, in a spreadsheet or in a short program on your own computer, with data or scenarios from your teacher or made up by you."
           ]
         },
         {
@@ -3914,7 +3976,7 @@
                 "Counting: write the rule for a catch (an alarm on a fault) and for a false alarm (an alarm on a normal reading) before you look at the results.",
                 "Small data: with few faults, one more or less changes the result a lot. Use enough faults, for example $10$ or more.",
                 "Honesty: do not choose the threshold after looking at the answer and then claim it as a prediction. Say which threshold you tried first.",
-                "AI use: if you use an AI tool, follow your school's guidance, say which tool you used and what for, and check what it tells you against your own data. An answer from an AI tool is a claim to test, not a result."
+                "AI use: no AI tool is needed in this project. If your teacher allows one, use it only as your teacher instructs, never type or upload names, photos, other personal data or a classmate's answers, and write an AI use statement (see Mission D on the Mission Projects page): which tool, what for, and how you checked it against your own data. An answer from an AI tool is a claim to test, not a result."
               ]
             }
           ]
@@ -4032,7 +4094,8 @@
                 "You count catches, misses and false alarms for at least three thresholds on the same data.",
                 "You give both ratios for every threshold and say which one you would choose, and why.",
                 "You say what kind of fault the rule cannot catch.",
-                "You state one claim with the evidence for it, and one thing the test cannot show."
+                "You state one claim with the evidence for it, and one thing the test cannot show.",
+                "You say how good your data are, what the rule cannot do and what a person checking the alarms would add. If you compared a simple rule with a learned or AI-suggested one, you use the same data and the same counts for both."
               ]
             }
           ]
@@ -4048,6 +4111,7 @@
             "Compare with your prediction. What did you assume?",
             "Look at the faults that were missed. Were they small, or a kind of fault that a limit cannot see, such as a stuck value?",
             "Improve one thing: change the rule so that it also looks at the change between two readings, or choose a new threshold. Predict the effect and count again.",
+            "Judge the rule: how accurate it is (the share caught), which wrong results it gives (the misses and the false alarms), how good your data are (made up, how the faults were marked, how many faults), what the rule cannot do, and what a person who looks at every alarm would still catch. If you did the advanced extension, do this for each method.",
             "Write one sentence: “We chose … because … This means … but it costs …”."
           ]
         },
@@ -4104,7 +4168,7 @@
               "items": [
                 "Find a threshold from the normal readings only: the mean plus $k$ times the standard deviation (or minus, for a lower limit), for a few values of $k$. This is a very simple learned threshold, because the data decides it. Compute it from the first half of the data and count catches and false alarms on the second half.",
                 "Use a moving average and raise an alarm when a reading differs much from the average of the last few readings.",
-                "If your school allows an AI tool, ask it to suggest a rule for the same data, and test its suggestion on your data as you would test your own. Say what it got right and wrong."
+                "If your teacher allows an AI tool, ask it to suggest a rule for the same data, and test its suggestion on your data as you would test your own. Say what it got right and wrong, and add the AI use statement."
               ]
             }
           ]
@@ -4186,7 +4250,8 @@
             "A way to make the two layouts: paper, slides or a web page on a computer.",
             "A timer, and a sheet of scenarios, each with one correct decision.",
             "A table for the results. You record only a tester number, the time and the errors, never a name.",
-            "Classmates who agree to be testers."
+            "Classmates who agree to be testers.",
+            "No paid service, account or login is needed: the whole project runs on paper, in a spreadsheet or in a short program on your own computer, with data or scenarios from your teacher or made up by you."
           ]
         },
         {
@@ -4202,7 +4267,7 @@
                 "Order: half of the testers see layout A first and half see B first, so that learning does not favour one layout.",
                 "Number: with few testers, one person can change the mean a lot. Use at least $10$ testers if you can.",
                 "Time limit: choose a limit that makes the task a little hard, for example $10\\,\\text{s}$ per scenario, and keep it the same for all testers.",
-                "AI use: if you use an AI tool, follow your school's guidance, say which tool you used and what for, and check what it tells you against your own data. An answer from an AI tool is a claim to test, not a result."
+                "AI use: no AI tool is needed in this project. If your teacher allows one, use it only as your teacher instructs, never type or upload names, photos, other personal data or a classmate's answers, and write an AI use statement (see Mission D on the Mission Projects page): which tool, what for, and how you checked it against your own data. An answer from an AI tool is a claim to test, not a result."
               ]
             }
           ]
@@ -4469,7 +4534,8 @@
             "Two or three scenarios: a supply and the demands of four or five users. The numbers are made up. Choose a supply that divides evenly, or allow fractions for equal shares.",
             "Paper, or a spreadsheet, or a short program on a computer or a Raspberry Pi.",
             "Dice or a random number for the search method.",
-            "A table to record the result of each method on each scenario."
+            "A table to record the result of each method on each scenario.",
+            "No paid service, account or login is needed: the whole project runs on paper, in a spreadsheet or in a short program on your own computer, with data or scenarios from your teacher or made up by you."
           ]
         },
         {
@@ -4484,7 +4550,7 @@
                 "A fixed rule for use: a user cannot use more than its demand, so anything given above the demand counts as unused.",
                 "Same budget: a search method gets the same number of tries in every scenario, for example $10$ by hand or $100$ in a spreadsheet or program.",
                 "Measures first: write down your measures before you run the methods, so that you do not pick the measure that favours your favourite method.",
-                "AI use: if you use an AI tool, follow your school's guidance, say which tool you used and what for, and check what it tells you against your own data. An answer from an AI tool is a claim to test, not a result."
+                "AI use: no AI tool is needed in this project. If your teacher allows one, use it only as your teacher instructs, never type or upload names, photos, other personal data or a classmate's answers, and write an AI use statement (see Mission D on the Mission Projects page): which tool, what for, and how you checked it against your own data. An answer from an AI tool is a claim to test, not a result."
               ]
             }
           ]
@@ -4604,7 +4670,8 @@
                 "Every method is run on the same scenarios with the same measures, written down before the test.",
                 "You give the three measures for every method, and for the search method the spread over several runs.",
                 "You say which method you would choose and which measure decided it.",
-                "You state one claim with the evidence for it, and one thing the comparison cannot show."
+                "You state one claim with the evidence for it, and one thing the comparison cannot show.",
+                "You say how realistic your scenarios are, what each method cannot do and what a person checking the allocation would add."
               ]
             }
           ]
@@ -4620,6 +4687,7 @@
             "Compare with your prediction. Which measure surprised you?",
             "Look at how the search method found its answer. Did it find the same allocation each time? Did it find something the rules did not?",
             "Improve one thing: change a rule, change the measure the search method uses or give it more tries. Predict the effect and test again.",
+            "Judge the methods: how good each is on your measures, which wrong results it gives (what it leaves unused or unmet), how realistic your made-up scenarios are, what each method cannot do, and what a person who checks the allocation would still notice. If you tried an AI tool, judge its suggestion in the same way.",
             "Write one sentence: “We chose … because … This means … but it costs …”."
           ]
         },
@@ -4676,7 +4744,7 @@
               "items": [
                 "Give the search method $1000$ tries and keep the best by a measure you choose. Compare it with the rules.",
                 "Score allocations by a mix of two measures, for example unused supply plus a penalty for a user that gets nothing, and see how the best allocation changes.",
-                "If your school allows an AI tool, ask it to suggest a method for one scenario, and test its suggestion with your measures. Say what it got right and wrong."
+                "If your teacher allows an AI tool, ask it to suggest a method for one scenario, and test its suggestion with your measures. Say what it got right and wrong, and add the AI use statement."
               ]
             }
           ]
