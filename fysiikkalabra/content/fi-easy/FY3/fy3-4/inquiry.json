@@ -230,7 +230,7 @@
       "type": "experiment",
       "optional": true,
       "title": "Lisätutkimus: saatko tiheyden mittauksista?",
-      "intro": "Neste on Kuolleenmeren vettä. Simulaatio näyttää sen tiheyden. Tutki, saatko saman arvon, kun käytät vain painemittauksia. Aseta alkutila: mittari on $4\\,\\text{m}$:n syvyydessä. Kirjaa paine syvyyksillä $4\\,\\text{m}$, $8\\,\\text{m}$, $12\\,\\text{m}$, $16\\,\\text{m}$ ja $20\\,\\text{m}$. Lataa sitten tiedosto ja avaa se Graphical Analysis Prossa. Tiedot tulevat simulaatiosta, ja tietokone on lisännyt paineisiin mittausvirheen. Sovita pisteisiin suora valinnoilla **Käyrän sovitus** ja **Lineaarinen**.",
+      "intro": "Liukusäädin kertoo nesteen tiheyden. Neste on Kuolleenmeren vettä. Paineissa on mittausvirhettä. Tutki, saatko mittauksista silti saman tiheyden. Aseta alkutila: mittari on $4\\,\\text{m}$:n syvyydessä. Kirjaa paine syvyyksillä $4\\,\\text{m}$, $8\\,\\text{m}$, $12\\,\\text{m}$, $16\\,\\text{m}$ ja $20\\,\\text{m}$. Lataa sitten tiedosto ja avaa se Graphical Analysis Prossa. Tiedot tulevat simulaatiosta, ja tietokone on lisännyt paineisiin mittausvirheen. Tiedoston jokaisen paineen epävarmuus on $\\pm 2\\,\\text{kPa}$. Sovita pisteisiin suora valinnoilla **Käyrän sovitus** ja **Lineaarinen**.",
       "initial": {
         "h": 4,
         "rho": 1240
@@ -273,16 +273,17 @@
       },
       "question": {
         "type": "explain",
-        "prompt": "Laske nesteen tiheys sovitetun suoran kulmakertoimesta. Arvioi, kuinka suuri sen virhe on. Vertaa tulosta simulaation arvoon $1240\\,\\text{kg/m}^3$ ja selitä ero. Sopiiko suoran vakiotermi ilmanpaineeseen $101\\,\\text{kPa}$?",
+        "prompt": "Minkä tiheyden saat sovitetun suoran kulmakertoimesta? Arvioi tiheyden epävarmuus jyrkimmän ja loivimman suoran avulla. Saatko saman tiheyden kuin liukusäädin näyttää? Sopiiko vakiotermi ilmanpaineeseen $101\\,\\text{kPa}$?",
         "hints": [
           "Kulmakerroin kertoo, kuinka monta kilopascalia paine kasvaa yhtä metriä kohti: $\\Delta p / \\Delta h = \\rho g$.",
-          "Muuta kilopascalit pascaleiksi ennen jakamista: $1\\,\\text{kPa} = 1000\\,\\text{Pa}$."
+          "Muuta kilopascalit pascaleiksi ennen jakamista: $1\\,\\text{kPa} = 1000\\,\\text{Pa}$.",
+          "Jyrkin ja loivin suora kulkevat vielä jokaisen $\\pm 2\\,\\text{kPa}$:n epävarmuusjanan kautta. Tiheyden epävarmuus on puolet näiden kahden tiheyden erotuksesta."
         ],
-        "model": "Kun käytät ohjeen viittä syvyyttä, sovitus antaa kulmakertoimen $m = 12{,}165\\,\\text{kPa/m}$ ja vakiotermin $101{,}3\\,\\text{kPa}$. Koska $p = p_0 + \\rho g h$, kulmakerroin on $m = \\rho g$.\n\nTiheys on $\\rho = \\dfrac{m}{g}$. Muunnetaan ensin $m = 12\\,165\\,\\text{N/m}^3$. Silloin $\\rho = \\dfrac{12\\,165\\,\\text{N/m}^3}{9{,}81\\,\\text{m/s}^2}$ eli noin $1240\\,\\text{kg/m}^3$.\n\nSuurin poikkeama suorasta on $1{,}86\\,\\text{kPa}$. Syvyyksien poikkeamien neliöiden summan neliöjuuri on $12{,}65\\,\\text{m}$. Kulmakertoimen virhe on noin $0{,}15\\,\\text{kPa/m}$. Tiheyden virhe on noin $15\\,\\text{kg/m}^3$.\n\nTulos $(1{,}24 \\pm 0{,}02)\\cdot 10^{3}\\,\\text{kg/m}^3$ sopii simulaation arvoon. Pisteet eivät ole tarkasti suoralla, koska paineissa on mittausvirhe. Siksi sovitettu arvo voi olla eri kuin simulaation arvo. Näissä mittauksissa ero on paljon virherajaa pienempi. Muilla syvyyksillä ero voi olla suurempi.\n\nVakiotermin virhe on noin $2\\,\\text{kPa}$. Siksi $101 \\pm 2\\,\\text{kPa}$ sopii ilmanpaineeseen.",
+        "model": "Kun käytät ohjeen viittä syvyyttä, parhaan suoran kulmakerroin on $m = 12{,}165\\,\\text{kPa/m}$ ja vakiotermi $101{,}3\\,\\text{kPa}$. Koska $p = p_0 + \\rho g h$, kulmakerroin on $m = \\rho g$. Tiheys on $\\rho = \\dfrac{m}{g}$ eli noin $1240\\,\\text{kg/m}^3$.\n\nJyrkin suora kulkee vielä jokaisen epävarmuusjanan kautta. Se koskettaa janojen päitä syvyyksillä $4\\,\\text{m}$ ja $8\\,\\text{m}$. Sen kulmakerroin on $12{,}275\\,\\text{kPa/m}$. Loivin suora koskettaa janojen päitä syvyyksillä $8\\,\\text{m}$ ja $20\\,\\text{m}$. Sen kulmakerroin on $12{,}042\\,\\text{kPa/m}$.\n\nNäistä saadaan tiheydet $1251\\,\\text{kg/m}^3$ ja $1227\\,\\text{kg/m}^3$. Epävarmuus on puolet välistä:\n\n$$\\Delta\\rho = \\frac{1251 - 1227}{2}\\,\\text{kg/m}^3 = 12\\,\\text{kg/m}^3$$\n\nTulos on $(1{,}24 \\pm 0{,}01)\\cdot 10^{3}\\,\\text{kg/m}^3$. Liukusäätimen arvo $1240\\,\\text{kg/m}^3$ on tällä välillä. Siis mittaukset antavat saman tiheyden. Pisteet eivät ole tarkasti suoralla, koska paineissa on mittausvirhe. Muilla syvyyksillä ero liukusäätimen arvoon voi olla suurempi.\n\nJyrkimmän suoran vakiotermi on $100{,}6\\,\\text{kPa}$ ja loivimman $102{,}5\\,\\text{kPa}$. Ilmanpaine $101\\,\\text{kPa}$ on niiden välissä.",
         "criteria": [
           "Laskin tiheyden kulmakertoimesta ja muunsin yksiköt.",
-          "Arvioin virheen pisteiden poikkeamista.",
-          "Vertasin tiheyttä simulaation arvoon virherajan avulla ja selitin eron.",
+          "Arvioin epävarmuuden jyrkimmän ja loivimman suoran avulla.",
+          "Vertasin tiheyttä liukusäätimen arvoon epävarmuuden avulla.",
           "Vertasin vakiotermiä ilmanpaineeseen."
         ]
       }

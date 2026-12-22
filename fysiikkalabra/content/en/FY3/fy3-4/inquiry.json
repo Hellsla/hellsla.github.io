@@ -230,7 +230,7 @@
       "type": "experiment",
       "optional": true,
       "title": "Extra investigation: can you get the density from measurement data?",
-      "intro": "The liquid is Dead Sea water, and the simulation shows its density. Find out whether you get the same value from pressure measurements alone. Set the initial state: the gauge is at a depth of $4\\,\\text{m}$. Record the pressure at depths of $4\\,\\text{m}$, $8\\,\\text{m}$, $12\\,\\text{m}$, $16\\,\\text{m}$ and $20\\,\\text{m}$. Then download the file and open it in Graphical Analysis Pro. The data come from the simulation, and the computer has added a measurement error to the pressures. Fit a straight line to the points with **Curve Fit** and **Linear**.",
+      "intro": "The slider tells you the density of the liquid. The liquid is Dead Sea water. Find out whether measurement data give the same density when the pressures contain measurement error. Set the initial state: the gauge is at a depth of $4\\,\\text{m}$. Record the pressure at depths of $4\\,\\text{m}$, $8\\,\\text{m}$, $12\\,\\text{m}$, $16\\,\\text{m}$ and $20\\,\\text{m}$. Then download the file and open it in Graphical Analysis Pro. The data come from the simulation, and the computer has added a measurement error to the pressures. Each pressure in the file has an uncertainty of $\\pm 2\\,\\text{kPa}$. Fit a straight line to the points with **Curve Fit** and **Linear**.",
       "initial": {
         "h": 4,
         "rho": 1240
@@ -273,16 +273,17 @@
       },
       "question": {
         "type": "explain",
-        "prompt": "Calculate the density of the liquid from the slope of the fitted line and estimate its error. Compare the result with the value in the simulation, $1240\\,\\text{kg/m}^3$, and explain the difference. Does the intercept of the line agree with the air pressure of $101\\,\\text{kPa}$?",
+        "prompt": "What density does the slope of the fitted line give? Estimate the uncertainty of the density with the steepest and shallowest lines. Do the data give the same density as the slider? Does the intercept agree with the air pressure of $101\\,\\text{kPa}$?",
         "hints": [
           "The slope tells how many kilopascals the pressure grows per metre: $\\Delta p / \\Delta h = \\rho g$.",
-          "Change kilopascals to pascals before dividing: $1\\,\\text{kPa} = 1000\\,\\text{Pa}$."
+          "Change kilopascals to pascals before dividing: $1\\,\\text{kPa} = 1000\\,\\text{Pa}$.",
+          "The steepest and shallowest lines still pass through every $\\pm 2\\,\\text{kPa}$ uncertainty bar. The uncertainty of the density is half the difference of the densities they give."
         ],
-        "model": "With the five depths of the instructions, the fit gives the slope $m = 12.165\\,\\text{kPa/m}$ and the intercept $101.3\\,\\text{kPa}$. Because $p = p_0 + \\rho g h$, the slope is $m = \\rho g$.\n\nThe density is $\\rho = \\dfrac{m}{g}$. With $m = 12\\,165\\,\\text{N/m}^3$ we get $\\rho = \\dfrac{12\\,165\\,\\text{N/m}^3}{9.81\\,\\text{m/s}^2}$, about $1240\\,\\text{kg/m}^3$.\n\nThe largest deviation from the fitted line is $1.86\\,\\text{kPa}$, and the square root of the sum of the squared depth deviations is $12.65\\,\\text{m}$. The error of the slope is about $0.15\\,\\text{kPa/m}$ and the error of the density about $15\\,\\text{kg/m}^3$.\n\nThe result $(1.24 \\pm 0.02)\\cdot 10^{3}\\,\\text{kg/m}^3$ agrees with the value in the simulation. The points are not exactly on a line because the pressures contain a measurement error. So the fitted value can differ from the value in the simulation. In this series the difference is much smaller than the error limit, but with other depths it can be larger.\n\nThe error of the intercept is about $2\\,\\text{kPa}$, so $101 \\pm 2\\,\\text{kPa}$ agrees with the air pressure.",
+        "model": "With the five depths of the instructions, the best line has the slope $m = 12.165\\,\\text{kPa/m}$ and the intercept $101.3\\,\\text{kPa}$. Because $p = p_0 + \\rho g h$, the slope is $m = \\rho g$. The density is $\\rho = \\dfrac{m}{g}$, about $1240\\,\\text{kg/m}^3$.\n\nThe steepest line that still passes through every uncertainty bar touches the ends of the bars at depths of $4\\,\\text{m}$ and $8\\,\\text{m}$. Its slope is $12.275\\,\\text{kPa/m}$. The shallowest one touches them at depths of $8\\,\\text{m}$ and $20\\,\\text{m}$, and its slope is $12.042\\,\\text{kPa/m}$.\n\nThe corresponding densities are $1251\\,\\text{kg/m}^3$ and $1227\\,\\text{kg/m}^3$. The uncertainty is half of the interval:\n\n$$\\Delta\\rho = \\frac{1251 - 1227}{2}\\,\\text{kg/m}^3 = 12\\,\\text{kg/m}^3$$\n\nThe result is $(1.24 \\pm 0.01)\\cdot 10^{3}\\,\\text{kg/m}^3$. The slider value $1240\\,\\text{kg/m}^3$ is inside this interval, so the data give the same density. The points are not exactly on a line because the pressures contain a measurement error. With other depths the difference from the slider value can be larger.\n\nThe intercept of the steepest line is $100.6\\,\\text{kPa}$ and that of the shallowest one $102.5\\,\\text{kPa}$. The air pressure $101\\,\\text{kPa}$ lies between them.",
         "criteria": [
-          "I calculated the density from the slope of the fit and converted the units.",
-          "I estimated the error from the deviations of the points.",
-          "I compared the density with the value in the simulation using the error limit and explained the difference.",
+          "I calculated the density from the slope of the fitted line and converted the units.",
+          "I estimated the uncertainty with the steepest and shallowest lines.",
+          "I compared the density with the slider value using the uncertainty.",
           "I compared the intercept with the air pressure."
         ]
       }

@@ -20,29 +20,29 @@ Lisätutkimus: saatko tiheyden mittauksista?
 
 ### fi
 
-Neste on Kuolleenmeren vettä, ja simulaatio näyttää sen tiheyden. Tutki, saatko saman arvon pelkistä painemittauksista. Aseta alkutila: mittari on $4\,\text{m}$:n syvyydessä. Kirjaa paine syvyyksillä $4\,\text{m}$, $8\,\text{m}$, $12\,\text{m}$, $16\,\text{m}$ ja $20\,\text{m}$. Lataa sitten tiedosto ja avaa se Graphical Analysis Prossa. Aineisto on simulaation tuottamaa, ja tietokone on lisännyt paineisiin mittausvirheen. Sovita pisteisiin suora valinnoilla **Käyrän sovitus** ja **Lineaarinen**.
+Liukusäädin kertoo nesteen tiheyden. Neste on Kuolleenmeren vettä. Tutki, antaako mittausaineisto saman tiheyden, kun paineissa on mittausvirhettä. Aseta alkutila: mittari on $4\,\text{m}$:n syvyydessä. Kirjaa paine syvyyksillä $4\,\text{m}$, $8\,\text{m}$, $12\,\text{m}$, $16\,\text{m}$ ja $20\,\text{m}$. Lataa sitten tiedosto ja avaa se Graphical Analysis Prossa. Aineisto on simulaation tuottamaa, ja tietokone on lisännyt paineisiin mittausvirheen. Jokaisen tiedoston paineen epävarmuus on $\pm 2\,\text{kPa}$. Sovita pisteisiin suora valinnoilla **Käyrän sovitus** ja **Lineaarinen**.
 
 ### en
 
-The liquid is Dead Sea water, and the simulation shows its density. Find out whether you get the same value from pressure measurements alone. Set the initial state: the gauge is at a depth of $4\,\text{m}$. Record the pressure at depths of $4\,\text{m}$, $8\,\text{m}$, $12\,\text{m}$, $16\,\text{m}$ and $20\,\text{m}$. Then download the file and open it in Graphical Analysis Pro. The data come from the simulation, and the computer has added a measurement error to the pressures. Fit a straight line to the points with **Curve Fit** and **Linear**.
+The slider tells you the density of the liquid. The liquid is Dead Sea water. Find out whether measurement data give the same density when the pressures contain measurement error. Set the initial state: the gauge is at a depth of $4\,\text{m}$. Record the pressure at depths of $4\,\text{m}$, $8\,\text{m}$, $12\,\text{m}$, $16\,\text{m}$ and $20\,\text{m}$. Then download the file and open it in Graphical Analysis Pro. The data come from the simulation, and the computer has added a measurement error to the pressures. Each pressure in the file has an uncertainty of $\pm 2\,\text{kPa}$. Fit a straight line to the points with **Curve Fit** and **Linear**.
 
 ### fi-easy
 
-Neste on Kuolleenmeren vettä. Simulaatio näyttää sen tiheyden. Tutki, saatko saman arvon, kun käytät vain painemittauksia. Aseta alkutila: mittari on $4\,\text{m}$:n syvyydessä. Kirjaa paine syvyyksillä $4\,\text{m}$, $8\,\text{m}$, $12\,\text{m}$, $16\,\text{m}$ ja $20\,\text{m}$. Lataa sitten tiedosto ja avaa se Graphical Analysis Prossa. Tiedot tulevat simulaatiosta, ja tietokone on lisännyt paineisiin mittausvirheen. Sovita pisteisiin suora valinnoilla **Käyrän sovitus** ja **Lineaarinen**.
+Liukusäädin kertoo nesteen tiheyden. Neste on Kuolleenmeren vettä. Paineissa on mittausvirhettä. Tutki, saatko mittauksista silti saman tiheyden. Aseta alkutila: mittari on $4\,\text{m}$:n syvyydessä. Kirjaa paine syvyyksillä $4\,\text{m}$, $8\,\text{m}$, $12\,\text{m}$, $16\,\text{m}$ ja $20\,\text{m}$. Lataa sitten tiedosto ja avaa se Graphical Analysis Prossa. Tiedot tulevat simulaatiosta, ja tietokone on lisännyt paineisiin mittausvirheen. Tiedoston jokaisen paineen epävarmuus on $\pm 2\,\text{kPa}$. Sovita pisteisiin suora valinnoilla **Käyrän sovitus** ja **Lineaarinen**.
 
 ## exp-3.question.prompt
 
 ### fi
 
-Laske nesteen tiheys sovitetun suoran kulmakertoimesta ja arvioi sen virhe. Vertaa tulosta simulaation arvoon $1240\,\text{kg/m}^3$ ja selitä ero. Sopiiko suoran vakiotermi ilmanpaineeseen $101\,\text{kPa}$?
+Minkä tiheyden sovitetun suoran kulmakerroin antaa? Arvioi tiheyden epävarmuus jyrkimmän ja loivimman suoran avulla. Antaako aineisto saman tiheyden kuin liukusäädin? Sopiiko vakiotermi ilmanpaineeseen $101\,\text{kPa}$?
 
 ### en
 
-Calculate the density of the liquid from the slope of the fitted line and estimate its error. Compare the result with the value in the simulation, $1240\,\text{kg/m}^3$, and explain the difference. Does the intercept of the line agree with the air pressure of $101\,\text{kPa}$?
+What density does the slope of the fitted line give? Estimate the uncertainty of the density with the steepest and shallowest lines. Do the data give the same density as the slider? Does the intercept agree with the air pressure of $101\,\text{kPa}$?
 
 ### fi-easy
 
-Laske nesteen tiheys sovitetun suoran kulmakertoimesta. Arvioi, kuinka suuri sen virhe on. Vertaa tulosta simulaation arvoon $1240\,\text{kg/m}^3$ ja selitä ero. Sopiiko suoran vakiotermi ilmanpaineeseen $101\,\text{kPa}$?
+Minkä tiheyden saat sovitetun suoran kulmakertoimesta? Arvioi tiheyden epävarmuus jyrkimmän ja loivimman suoran avulla. Saatko saman tiheyden kuin liukusäädin näyttää? Sopiiko vakiotermi ilmanpaineeseen $101\,\text{kPa}$?
 
 ## exp-3.question.hints[0]
 
@@ -72,63 +72,83 @@ Change kilopascals to pascals before dividing: $1\,\text{kPa} = 1000\,\text{Pa}$
 
 Muuta kilopascalit pascaleiksi ennen jakamista: $1\,\text{kPa} = 1000\,\text{Pa}$.
 
+## exp-3.question.hints[2]
+
+### fi
+
+Jyrkin ja loivin suora kulkevat vielä jokaisen $\pm 2\,\text{kPa}$:n epävarmuusjanan kautta. Tiheyden epävarmuus on puolet niiden antamien tiheyksien erotuksesta.
+
+### en
+
+The steepest and shallowest lines still pass through every $\pm 2\,\text{kPa}$ uncertainty bar. The uncertainty of the density is half the difference of the densities they give.
+
+### fi-easy
+
+Jyrkin ja loivin suora kulkevat vielä jokaisen $\pm 2\,\text{kPa}$:n epävarmuusjanan kautta. Tiheyden epävarmuus on puolet näiden kahden tiheyden erotuksesta.
+
 ## exp-3.question.model
 
 ### fi
 
-Ohjeen viidellä syvyydellä sovitus antaa kulmakertoimen $m = 12{,}165\,\text{kPa/m}$ ja vakiotermin $101{,}3\,\text{kPa}$. Koska $p = p_0 + \rho g h$, kulmakerroin on $m = \rho g$.
+Ohjeen viidellä syvyydellä parhaan suoran kulmakerroin on $m = 12{,}165\,\text{kPa/m}$ ja vakiotermi $101{,}3\,\text{kPa}$. Koska $p = p_0 + \rho g h$, kulmakerroin on $m = \rho g$. Tiheys on $\rho = \dfrac{m}{g}$ eli noin $1240\,\text{kg/m}^3$.
 
-Tiheys on $\rho = \dfrac{m}{g}$. Muunnetaan $m = 12\,165\,\text{N/m}^3$, jolloin $\rho = \dfrac{12\,165\,\text{N/m}^3}{9{,}81\,\text{m/s}^2}$ eli noin $1240\,\text{kg/m}^3$.
+Jyrkin suora, joka vielä kulkee jokaisen epävarmuusjanan kautta, koskettaa janojen päitä syvyyksillä $4\,\text{m}$ ja $8\,\text{m}$. Sen kulmakerroin on $12{,}275\,\text{kPa/m}$. Loivin koskettaa niitä syvyyksillä $8\,\text{m}$ ja $20\,\text{m}$, ja sen kulmakerroin on $12{,}042\,\text{kPa/m}$.
 
-Suurin poikkeama sovitussuorasta on $1{,}86\,\text{kPa}$, ja syvyyksien poikkeamien neliöiden summan neliöjuuri on $12{,}65\,\text{m}$. Kulmakertoimen virhe on noin $0{,}15\,\text{kPa/m}$ ja tiheyden virhe noin $15\,\text{kg/m}^3$.
+Näitä vastaavat tiheydet ovat $1251\,\text{kg/m}^3$ ja $1227\,\text{kg/m}^3$. Epävarmuus on puolet välistä:
 
-Tulos $(1{,}24 \pm 0{,}02)\cdot 10^{3}\,\text{kg/m}^3$ sopii simulaation arvoon. Pisteet eivät ole täsmälleen suoralla, koska paineissa on mittausvirhe. Siksi sovitettu arvo voi poiketa simulaation arvosta. Tällä mittaussarjalla ero on paljon virherajaa pienempi, mutta toisilla syvyyksillä se voi olla suurempi.
+$$\Delta\rho = \frac{1251 - 1227}{2}\,\text{kg/m}^3 = 12\,\text{kg/m}^3$$
 
-Vakiotermin virhe on noin $2\,\text{kPa}$, joten $101 \pm 2\,\text{kPa}$ sopii ilmanpaineeseen.
+Tulos on $(1{,}24 \pm 0{,}01)\cdot 10^{3}\,\text{kg/m}^3$. Liukusäätimen $1240\,\text{kg/m}^3$ on tällä välillä, joten aineisto antaa saman tiheyden. Pisteet eivät ole täsmälleen suoralla, koska paineissa on mittausvirhe. Toisilla syvyyksillä ero liukusäätimen arvoon voi olla suurempi.
+
+Jyrkimmän suoran vakiotermi on $100{,}6\,\text{kPa}$ ja loivimman $102{,}5\,\text{kPa}$. Ilmanpaine $101\,\text{kPa}$ on niiden välissä.
 
 ### en
 
-With the five depths of the instructions, the fit gives the slope $m = 12.165\,\text{kPa/m}$ and the intercept $101.3\,\text{kPa}$. Because $p = p_0 + \rho g h$, the slope is $m = \rho g$.
+With the five depths of the instructions, the best line has the slope $m = 12.165\,\text{kPa/m}$ and the intercept $101.3\,\text{kPa}$. Because $p = p_0 + \rho g h$, the slope is $m = \rho g$. The density is $\rho = \dfrac{m}{g}$, about $1240\,\text{kg/m}^3$.
 
-The density is $\rho = \dfrac{m}{g}$. With $m = 12\,165\,\text{N/m}^3$ we get $\rho = \dfrac{12\,165\,\text{N/m}^3}{9.81\,\text{m/s}^2}$, about $1240\,\text{kg/m}^3$.
+The steepest line that still passes through every uncertainty bar touches the ends of the bars at depths of $4\,\text{m}$ and $8\,\text{m}$. Its slope is $12.275\,\text{kPa/m}$. The shallowest one touches them at depths of $8\,\text{m}$ and $20\,\text{m}$, and its slope is $12.042\,\text{kPa/m}$.
 
-The largest deviation from the fitted line is $1.86\,\text{kPa}$, and the square root of the sum of the squared depth deviations is $12.65\,\text{m}$. The error of the slope is about $0.15\,\text{kPa/m}$ and the error of the density about $15\,\text{kg/m}^3$.
+The corresponding densities are $1251\,\text{kg/m}^3$ and $1227\,\text{kg/m}^3$. The uncertainty is half of the interval:
 
-The result $(1.24 \pm 0.02)\cdot 10^{3}\,\text{kg/m}^3$ agrees with the value in the simulation. The points are not exactly on a line because the pressures contain a measurement error. So the fitted value can differ from the value in the simulation. In this series the difference is much smaller than the error limit, but with other depths it can be larger.
+$$\Delta\rho = \frac{1251 - 1227}{2}\,\text{kg/m}^3 = 12\,\text{kg/m}^3$$
 
-The error of the intercept is about $2\,\text{kPa}$, so $101 \pm 2\,\text{kPa}$ agrees with the air pressure.
+The result is $(1.24 \pm 0.01)\cdot 10^{3}\,\text{kg/m}^3$. The slider value $1240\,\text{kg/m}^3$ is inside this interval, so the data give the same density. The points are not exactly on a line because the pressures contain a measurement error. With other depths the difference from the slider value can be larger.
+
+The intercept of the steepest line is $100.6\,\text{kPa}$ and that of the shallowest one $102.5\,\text{kPa}$. The air pressure $101\,\text{kPa}$ lies between them.
 
 ### fi-easy
 
-Kun käytät ohjeen viittä syvyyttä, sovitus antaa kulmakertoimen $m = 12{,}165\,\text{kPa/m}$ ja vakiotermin $101{,}3\,\text{kPa}$. Koska $p = p_0 + \rho g h$, kulmakerroin on $m = \rho g$.
+Kun käytät ohjeen viittä syvyyttä, parhaan suoran kulmakerroin on $m = 12{,}165\,\text{kPa/m}$ ja vakiotermi $101{,}3\,\text{kPa}$. Koska $p = p_0 + \rho g h$, kulmakerroin on $m = \rho g$. Tiheys on $\rho = \dfrac{m}{g}$ eli noin $1240\,\text{kg/m}^3$.
 
-Tiheys on $\rho = \dfrac{m}{g}$. Muunnetaan ensin $m = 12\,165\,\text{N/m}^3$. Silloin $\rho = \dfrac{12\,165\,\text{N/m}^3}{9{,}81\,\text{m/s}^2}$ eli noin $1240\,\text{kg/m}^3$.
+Jyrkin suora kulkee vielä jokaisen epävarmuusjanan kautta. Se koskettaa janojen päitä syvyyksillä $4\,\text{m}$ ja $8\,\text{m}$. Sen kulmakerroin on $12{,}275\,\text{kPa/m}$. Loivin suora koskettaa janojen päitä syvyyksillä $8\,\text{m}$ ja $20\,\text{m}$. Sen kulmakerroin on $12{,}042\,\text{kPa/m}$.
 
-Suurin poikkeama suorasta on $1{,}86\,\text{kPa}$. Syvyyksien poikkeamien neliöiden summan neliöjuuri on $12{,}65\,\text{m}$. Kulmakertoimen virhe on noin $0{,}15\,\text{kPa/m}$. Tiheyden virhe on noin $15\,\text{kg/m}^3$.
+Näistä saadaan tiheydet $1251\,\text{kg/m}^3$ ja $1227\,\text{kg/m}^3$. Epävarmuus on puolet välistä:
 
-Tulos $(1{,}24 \pm 0{,}02)\cdot 10^{3}\,\text{kg/m}^3$ sopii simulaation arvoon. Pisteet eivät ole tarkasti suoralla, koska paineissa on mittausvirhe. Siksi sovitettu arvo voi olla eri kuin simulaation arvo. Näissä mittauksissa ero on paljon virherajaa pienempi. Muilla syvyyksillä ero voi olla suurempi.
+$$\Delta\rho = \frac{1251 - 1227}{2}\,\text{kg/m}^3 = 12\,\text{kg/m}^3$$
 
-Vakiotermin virhe on noin $2\,\text{kPa}$. Siksi $101 \pm 2\,\text{kPa}$ sopii ilmanpaineeseen.
+Tulos on $(1{,}24 \pm 0{,}01)\cdot 10^{3}\,\text{kg/m}^3$. Liukusäätimen arvo $1240\,\text{kg/m}^3$ on tällä välillä. Siis mittaukset antavat saman tiheyden. Pisteet eivät ole tarkasti suoralla, koska paineissa on mittausvirhe. Muilla syvyyksillä ero liukusäätimen arvoon voi olla suurempi.
+
+Jyrkimmän suoran vakiotermi on $100{,}6\,\text{kPa}$ ja loivimman $102{,}5\,\text{kPa}$. Ilmanpaine $101\,\text{kPa}$ on niiden välissä.
 
 ## exp-3.question.criteria
 
 ### fi
 
-- Laskin tiheyden sovituksen kulmakertoimesta ja muunsin yksiköt.
-- Arvioin virheen pisteiden poikkeamista.
-- Vertasin tiheyttä simulaation arvoon virherajan avulla ja selitin eron.
+- Laskin tiheyden sovitetun suoran kulmakertoimesta ja muunsin yksiköt.
+- Arvioin epävarmuuden jyrkimmän ja loivimman suoran avulla.
+- Vertasin tiheyttä liukusäätimen arvoon epävarmuuden avulla.
 - Vertasin vakiotermiä ilmanpaineeseen.
 
 ### en
 
-- I calculated the density from the slope of the fit and converted the units.
-- I estimated the error from the deviations of the points.
-- I compared the density with the value in the simulation using the error limit and explained the difference.
+- I calculated the density from the slope of the fitted line and converted the units.
+- I estimated the uncertainty with the steepest and shallowest lines.
+- I compared the density with the slider value using the uncertainty.
 - I compared the intercept with the air pressure.
 
 ### fi-easy
 
 - Laskin tiheyden kulmakertoimesta ja muunsin yksiköt.
-- Arvioin virheen pisteiden poikkeamista.
-- Vertasin tiheyttä simulaation arvoon virherajan avulla ja selitin eron.
+- Arvioin epävarmuuden jyrkimmän ja loivimman suoran avulla.
+- Vertasin tiheyttä liukusäätimen arvoon epävarmuuden avulla.
 - Vertasin vakiotermiä ilmanpaineeseen.
