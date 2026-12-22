@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 82f7f6163b473242
+CONTENT-HASH: c8106a833079be40
+
+Delta review of the changed tasks under B 312; the rest not re-judged.
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- [Minor] sovella/solutions.md, "Pumppuvoimala"/"Vastaus" blocks — the diff leaves a stray extra blank line after one split paragraph (before the next block); harmless in rendering, tidy if edited again.
+- None. Numbers carry units in LaTeX with thin spaces, colon division, decimal comma/point as per language, no malformed formulas.
 
 ## Checked
-- Full diff vs origin/main (solutions.md only: 8 paragraph splits, words, maths and the s3-graph figure unchanged; each split falls at a sentence boundary, paragraphs now about 60-90 words, display maths stays with its sentence).
-- Contact sheets contact-14.png and contact-16.png (unit page Tehtävät stage, opened solutions): the split Mallivastaus paragraphs render as separate blocks inside the solution cards, no clipping or overflow visible, spacing consistent with other solutions.
-- Gap: no full-size capture of the individual Sovella tasks opened (screenshot.py has no Sovella page; judged at contact-sheet resolution). The figure s3-graph is unchanged and was not opened.
-- Packet hash at start and end identical (82f7f6163b473242).
-
-## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+- All [NEW/CHANGED] criteria texts in packet-fi.md (s1 a-b, s3 b-c, s4 a/c, s5 a, s6 c, s8 d).
+- LaTeX units, spacing, operators, wording parity with the other language versions.

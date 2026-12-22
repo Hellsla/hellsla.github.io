@@ -1,34 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: e0518edd92ad5453
+CONTENT-HASH: 9cb0de34f923201f
 
 ## Blocking
 
 ## Polish
-- lesson.md:172 (`ydin`, the *uppoaa* column; figures.py:121): the moving aluminium cube has a long v arrow, but only G and F_noste are drawn and the caption gives no condition. Line 299 and the *nousee* caption state the release-moment condition, so this is not an error. Shorten v or add "heti vapautuksen jälkeen".
-- lesson.md:150 (hero iceberg): 78 % of the drawn area is below the surface, but the exit ticket says about 90 %. Draw about 90 % below if the proportion is meant.
+- lesson.md:175 (`ydin`, *uppoaa* column): the moving aluminium cube has a long v arrow, but no drag is drawn and the caption states no condition. Add "heti vapautuksen jälkeen" or shorten v (carried over).
+- lesson.md:153 (hero iceberg): about 78 % of the iceberg is drawn below the surface, but the exit ticket says about 90 %. Draw about 90 % below if the proportion matters (carried over).
+- sim.js:1317 (mercury): the three horizontal sheen bands span the whole tank. The top one lies near the floating steel cube's lower face. A student could read a band as a second level line. Fainter, shorter or slanted bands, like those in the water, would avoid that.
+- sim.js:1266: before *Käynnistä*, a free cube shows a nonzero ΣF together with *levossa*. A word such as "ennen vapautusta" would remove the doubt (carried over).
 
 ## Checked
-- The round-2 items are fixed:
-  - the mean density is defined with the hull's whole volume, air spaces included;
-  - the `kertaus` cause is depth;
-  - line 299 adds the release-moment condition;
-  - the *kelluu* column is drawn 60 % submerged.
-- My own script recomputed every number:
-  - G 4,41 / 9,00 / 26,5 / 76,5 N, F_noste 9,81 N (133 N in mercury), F_p −5,40 N, 57,6 %, 89,9 %;
-  - the worked example 0,640 and 6,40 cm, siirto 288 kg, check-2 0,320 dm³, check-3 2,65 / 0,981 / 1,67 N, the person 0,886 N.
-  
-  All agree with lesson-answers.py and the text.
-- The sim's own rounding gives 4,91 N at a depth of 5 cm and 9,81 N at 10 and 20 cm (run in node).
-- The figures are to scale: `ydin` (0,369 and 1,667), `kaava` (60 %) and `esimerkki-tulos` (64 %).
-- check-1: in options a–d, each wrong figure has one error, as its `wrong=` says. In `malli-lanka`, T + F_noste = G, with F_noste the shortest arrow. The check-3 criteria match the task.
-- Predictions and experiments 1–4: each has exactly one correct option, and the distractor feedback is right. Each setup locks everything but the varied parameter. simState gives every measured key at those values.
-- sim.js:
-  - the buoyancy comes from the submerged height only;
-  - a floating cube is snapped to equilibrium at the end of a run;
-  - on the bottom, N = G − F_noste;
-  - the drag acts against v;
-  - the model box states the model's limits.
-- Theory:
-  - the mechanism is the pressure difference, stated for a liquid at rest;
-  - the helium balloon under the ceiling has the ceiling's N pointing down;
-  - the scope is FY4 (B 321).
+- `git diff origin/main` of sim.js: only drawing changed (wall, bench, glass, liquid shading, light bands or mercury sheen, submerged tint, cube shading, rod, open-headed v arrow). The physics (buoy, update, advance, settle), simState, the adapter and diagram() are unchanged.
+- In Playwright (1280 px), settled values: pine in water 45,0 % with Fn = G = 4,41 N; steel in mercury 57,6 % with Fn = G = 76,5 N; aluminium in water on the bottom with N = 16,7 N and ΣF = 0. In the captures the drawn waterline cuts the cube at 44 % and 57 %, and the submerged tint covers only the part below the surface.
+- One script recomputed all 41 lesson-answers.py values with my own formulas, and all agree. The inquiry's numbers are also right: 4,91 N at 5 cm, 133 N for a cube fully in mercury, 9,81 kPa/m, 10,0 N in sea water, 89,9 %.
+- Worked example (0,640; 6,40 cm), siirto (288 kg; mistakes 300 and 12), check-2 (0,320 dm³; mistakes 0,500 and 0,180) and check-3 (2,65, 0,981 and 1,67 N): each is solved symbolically first, rounded to the data's figures and given a real reasonableness check.
+- Figures to scale: in `ydin` the ratio Fn/G is 0,369, 1 and 1,67, and the floating cube is 60 % under; `kaava` is 60 %, `esimerkki-tulos` 0,640.
+- check-1: exactly one option is correct; each distractor has one error, and its feedback names it. malli-lanka gives T + Fn = G.
+- Experiments: each locks everything but its varied parameter. Every measured key is in simState, and the exp-1 cube is fully submerged at 15 cm.
+- The sim's limits are stated in its boxes: model drag, a wide tank, no co-moving water, no air buoyancy.
+- Air buoyancy on a person (0,886 N against 687 N) and the ceiling balloon (Fn = G + N, N down) are right.
+- `reviews.py hash fy4-17` gave 9cb0de34f923201f at the start and at the end.

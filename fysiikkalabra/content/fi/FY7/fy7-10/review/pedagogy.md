@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: d848741bf171d6aa
+CONTENT-HASH: bb3547187c2daaf1
 
 ## Blocking
 (none)
 
 ## Polish
-- Earlier polish items (mittaus slope stated in text, ennuste-1 feedback quoting 40°, "Lukemista näet" slip, A = n2 : n1 before mittaus) are not touched by this diff; decide separately.
+1. content/fi/FY7/fy7-10/inquiry.json ennuste-1/koe-1 — prediction 1 is about 40° and its feedback quotes 28,9°, but koe-1 requires only 0°, 30°, 60° (40° optional) — require 40° among the rows.
 
 ## Checked
-- Diff: only the prompt of explain check 3 changed: "sivulta vinosti ylhäältä" became "vinosti ylhäältä veden pinnan läpi". The view through the surface is now stated, which is what the refraction explanation needs. It is more precise and no clearer than before for a student, and it gives away nothing.
-- The model answer and criteria still match the prompt (rays from water to air, bent away from the normal, backward extension of the rays, apparent rise, break at the surface).
-- The wording is correct Finnish and keeps the glossary terms.
+- Whole packet and every inquiry.json title, option, feedback and hint read in this language; the sim diff is drawing code only.
+- Before/after sim captures (a0, a75, alku, glass-to-air total reflection; 390 and 1280): angles, arcs, labels, R readout, ray brightness unchanged in meaning; new glow and laser body make rays easier to see; colour never alone (labels, arrows).
+- Path: hook, retrieval, two refutable predictions (koe-1 min 3 rows), koe-2 controls alpha, conclusion compares sine ratio with angle ratio; LOPS experiment covered by the acrylic slope task.
+- Example staged in 7 steps; misconception and exit ticket test the core idea; figures (interface, wavefronts, depth, graph, fit) legible and needed.

@@ -101,23 +101,35 @@ new p5((p) => {
   function picture(S, x) {
     const { rTop, rBot } = G;
     // the field region: tinted, with crosses on an even grid (the field points into the page)
-    p.noStroke(); p.fill(...FIELDL, 110); p.rect(CX(0), rTop, D * PXM, rBot - rTop);
+    const c = p.drawingContext;
+    c.save(); const fg = c.createLinearGradient(0, rTop, 0, rBot), fc = (al) => `rgba(${FIELDL.join(',')},${al})`;
+    fg.addColorStop(0, fc(0.34)); fg.addColorStop(0.5, fc(0.5)); fg.addColorStop(1, fc(0.34)); c.fillStyle = fg; c.fillRect(CX(0), rTop, D * PXM, rBot - rTop);
+    const eg = c.createLinearGradient(CX(0), 0, CX(D), 0);                                      // a little deeper towards the region's edges
+    eg.addColorStop(0, 'rgba(43,138,62,0.13)'); eg.addColorStop(0.12, 'rgba(43,138,62,0)'); eg.addColorStop(0.88, 'rgba(43,138,62,0)'); eg.addColorStop(1, 'rgba(43,138,62,0.13)');
+    c.fillStyle = eg; c.fillRect(CX(0), rTop, D * PXM, rBot - rTop); c.restore();
     p.noFill(); p.stroke(...FIELD); p.strokeWeight(1.5 * sk); p.drawingContext.setLineDash([6, 4]);
     p.rect(CX(0), rTop, D * PXM, rBot - rTop); p.drawingContext.setLineDash([]);
     const rows = 4, dy = (rBot - rTop) / rows;
-    p.stroke(...FIELD); p.strokeWeight(2);
-    for (let i = 0; i < rows; i++) for (let j = 0; j < 8; j++) {
-      const cx = CX(0) + 12.5 + 25 * j, cy = rTop + dy * (i + 0.5), d = 4.5;
-      p.line(cx - d, cy - d, cx + d, cy + d); p.line(cx + d, cy - d, cx - d, cy + d);
+    for (const [col, w] of [[[255, 255, 255, 170], 4.4], [FIELD, 2]]) {                         // each cross on a pale edge
+      p.stroke(...col); p.strokeWeight(w);
+      for (let i = 0; i < rows; i++) for (let j = 0; j < 8; j++) {
+        const cx = CX(0) + 12.5 + 25 * j, cy = rTop + dy * (i + 0.5), d = 4.5;
+        p.line(cx - d, cy - d, cx + d, cy + d); p.line(cx + d, cy - d, cx - d, cy + d);
+      }
     }
     lab('$\\overline{B}$', CX(D / 2), G.bLab, 'c', FIELD);
     // the coil: its part inside the field shaded, its turns as nested squares
     const x1 = CX(x), x0 = CX(x - L), yc = (rTop + rBot) / 2, h = L * PXM / 2;
     const a = Math.max(x0, CX(0)), b = Math.min(x1, CX(D));
+    p.noFill(); p.stroke(31, 41, 51, 26); p.strokeWeight(4 * sk); p.rect(x0 + 2.5 * sk, yc - h + 4 * sk, 2 * h, 2 * h, 2);   // the coil's shadow on the table
     if (b > a) { p.noStroke(); p.fill(...FIELD, 70); p.rect(a, yc - h, b - a, 2 * h); }
-    p.noFill(); p.stroke(...COPPER);
+    p.noFill();
     const turns = Math.min(S.N, 4);
-    for (let i = 0; i < turns; i++) { p.strokeWeight(3 * sk); p.rect(x0 + 3 * i, yc - h + 3 * i, 2 * h - 6 * i, 2 * h - 6 * i, 2); }
+    for (let i = 0; i < turns; i++) {                                                           // each turn: round copper wire, lit from the upper left
+      for (const [col, w, o] of [[COPPER.map((q) => q * 0.6), 3 * sk + 1.5, 0], [COPPER, 3 * sk, 0], [[255, 220, 180, 200], 0.8 * sk, -0.8 * sk]]) {
+        p.stroke(...col); p.strokeWeight(w); p.rect(x0 + 3 * i + o, yc - h + 3 * i + o, 2 * h - 6 * i, 2 * h - 6 * i, 2);
+      }
+    }
     // the velocity arrow inside the coil
     const ay = yc + 14 * sk;
     arrow(x1 - h - 26, ay, x1 - h + 26, ay, VEL, 3 * sk, 11 * sk);
@@ -167,21 +179,29 @@ new p5((p) => {
 
   function curve(pts, tc, GX, Y, col) {
     if (tc <= 0 && !done) return;
-    p.noFill(); p.stroke(...col); p.strokeWeight(3 * sk); p.strokeJoin(p.ROUND); p.beginShape();
-    for (let i = 0; i < pts.length; i++) {
-      const [a, b] = pts[i];
-      if (a <= tc) { p.vertex(GX(a), Y(b)); continue; }
-      const [a0, b0] = pts[i - 1];
-      p.vertex(GX(tc), Y(b0 + (b - b0) * (tc - a0) / (a - a0))); break;
+    for (const [cc, w] of [[[...col, 36], 8 * sk], [col, 3 * sk]]) {                             // a soft glow under the curve
+      p.noFill(); p.stroke(...cc); p.strokeWeight(w); p.strokeJoin(p.ROUND); p.beginShape();
+      for (let i = 0; i < pts.length; i++) {
+        const [a, b] = pts[i];
+        if (a <= tc) { p.vertex(GX(a), Y(b)); continue; }
+        const [a0, b0] = pts[i - 1];
+        p.vertex(GX(tc), Y(b0 + (b - b0) * (tc - a0) / (a - a0))); break;
+      }
+      p.endShape();
     }
-    p.endShape();
   }
-  function dot(x, y, col) { p.fill(...col); p.stroke(255); p.strokeWeight(2 * sk); p.circle(x, y, 11 * sk); }
+  function dot(x, y, col) {
+    p.noStroke(); p.fill(...col, 44); p.circle(x, y, 26 * sk);
+    p.fill(...col); p.stroke(255); p.strokeWeight(2 * sk); p.circle(x, y, 11 * sk);
+    p.noStroke(); p.fill(255, 255, 255, 170); p.circle(x - 1.5 * sk, y - 1.5 * sk, 3 * sk);
+  }
   function arrow(x1, y1, x2, y2, col, w, H) {
     const a = Math.atan2(y2 - y1, x2 - x1);
+    const head = () => p.triangle(x2, y2, x2 - H * Math.cos(a - 0.42), y2 - H * Math.sin(a - 0.42), x2 - H * Math.cos(a + 0.42), y2 - H * Math.sin(a + 0.42));
+    p.stroke(255, 255, 255, 220); p.strokeWeight(w + 2.6 * sk); p.line(x1, y1, x2 - H * 0.8 * Math.cos(a), y2 - H * 0.8 * Math.sin(a));   // a white edge under the arrow
+    p.strokeWeight(2.6 * sk); p.strokeJoin(p.ROUND); p.fill(255); head();
     p.stroke(...col); p.strokeWeight(w); p.line(x1, y1, x2 - H * 0.8 * Math.cos(a), y2 - H * 0.8 * Math.sin(a));
-    p.noStroke(); p.fill(...col);
-    p.triangle(x2, y2, x2 - H * Math.cos(a - 0.42), y2 - H * Math.sin(a - 0.42), x2 - H * Math.cos(a + 0.42), y2 - H * Math.sin(a + 0.42));
+    p.noStroke(); p.fill(...col); head();
   }
 
   // every canvas text: its box pushed to simState.labels (canvas coordinates), kept inside the canvas

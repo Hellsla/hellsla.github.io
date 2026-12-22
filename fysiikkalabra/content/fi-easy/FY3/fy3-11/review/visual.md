@@ -1,14 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: faa29c956088cf6f
+CONTENT-HASH: c1813096f85915f1
 
 ## Blocking
 
 ## Polish
-- [Minor] Teoria, second law paragraph — "Verrataan kuuman lähteen ja kylmän ympäristön lämpötilaeroa kuuman lähteen lämpötilaan" is a heavy sentence for S2 readers; the next sentence could say the temperatures are $ and $ (as in the figure), which would tie the new "kelvineinä" sentence to the picture.
+- [Minor] sim, cooling phase — no capture shows the piston returning, the only state the diff changes (the caption under the bars is hidden then). Judged from the code: the removed label leaves the bars unlabelled while the piston returns, which is intended and harmless. A capture of that state would confirm it.
+- [Minor] sim 390 px — the graph, bars and cylinder are small on the canvas. The labels are legible and nothing is clipped; this is not new.
 
 ## Checked
-- Delta (one added sentence "Lämpötilat lasketaan kelvineinä." in the second-law paragraph): theory-1280-1 (paragraph and heat-engine figure side by side, layout intact), stage-selita-390-1 (theory at 390 px), fig-3-390 (heat engine figure: labels in LaTeX, unclipped, arrow widths unchanged).
-- The figure is unchanged (teacher-approved); the sentence fits the paragraph (under 120 words) and adds no plain number or unit.
+- Delta: only `lessons/FY3/fy3-11/sim.js` changed (`bars()` gets a `returning` argument and hides the "lämmitys" or "kierros" caption while the piston returns). The captures are current for this hash.
+- Opened sim-1280 (start), sim-t50-1280 (heating, p·ΔV area, Q bar and ΔU+pΔV bar), sim-t100-390 (end of the run, 390 px) and lab-1280 (simulation beside the experiments).
+- The caption "lämmitys" shows under the bars in the heating states. All labels are LaTeX, readable and not clipped. The graph, the area and the Q and ΔU+pΔV bars keep their colours and meaning. The layout is intact at 390 and 1280 px.
+- I did not open the figures, theory or exercise captures: the diff does not touch them and the hash otherwise matches the version I passed.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

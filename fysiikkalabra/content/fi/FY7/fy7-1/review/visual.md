@@ -1,19 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 13accd741d1267f9
+CONTENT-HASH: 0e043c98e021d77a
+
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] Pysähdy ja mieti, kolmas lohko: the changed wording ("Sen vaakasuora kenttä ... kohtisuorassa Maan kentän vaakakomponenttia vastaan. Kuinka suuri on vaakasuora kokonaiskenttä?") is unambiguous and consistent with the section's use of "vaakakomponentti"; situation first, question last. No change needed.
+- [Minor] sim, "Maa pois, φ=90°" (extra-fy7-1-jalkeen-maa-pois-phi90-390.png): with the compass grid on, the "pohjoinen" label in the top-right corner overlaps the top needle in that column. Fix: leave out the grid needle under the label, or give the label a paper-coloured halo.
+- [Minor] sim, grid view with field lines on (n-lansi-ruudukko-390): field lines and needles are both dense near the magnet; legible, taste only.
 
 ## Checked
-- Round 4 delta (scope: only the changed compass ```pysahdy block, teacher 2026-11-20). Hash at start and end: 13accd741d1267f9.
-- Read the block in lesson.md: question and Vastaus both say "vaakasuora" consistently; quantities remain inline LaTeX with upright units and thin space.
-- Opened review/shots/fy7-1-stage-selita-390-6.png (390 px): the block renders inside the reading column, label, question and Vastaus summary intact, no katex-error, no overflow; the surrounding formula display, the compass paragraph and the figure after it survived.
-- Vastaus chain is unchanged apart from the added lead-in words; it was seen set as rows in earlier rounds.
-- Deterministic checks in the packet (layout 360/390/768/1280, latex, lint) all ok.
-
-## Vanhan sisällön löydökset
-- [Minor] glossary.json "kenttäviiva" defines the term via electric field and charges only; for a magnetic chapter it does not fit (magnetic field lines are closed loops). Old content, not blocking.
+- Opened at readable size: extra-fy7-1-ennen-r16-phi60-390, jalkeen-r16-phi60-390, jalkeen-alku-390, jalkeen-maa-pois-phi90-390, jalkeen-n-lansi-ruudukko-390, jalkeen-koko-fi-1280.
+- Before capture: the lower half of the canvas was white (paper texture stopped halfway); after captures fill the whole canvas with the paper texture.
+- Magnet, compass, Earth-field arrow (green) and north arrow (dark) unchanged in position, colour and labelling; labels (\overline{B}_\text{h}, "pohjoinen", S/N) readable at 390 and 1280 px.
+- 1280 px full view: readout, sliders and controls undamaged; no clipping on phone captures.
+- Delta covers the drawing change only (no text or physics changes); other captures not opened.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

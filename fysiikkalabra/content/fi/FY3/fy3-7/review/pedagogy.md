@@ -1,22 +1,24 @@
 VERDICT: PASS
-CONTENT-HASH: 5a60e76e84f7a625
+CONTENT-HASH: 6f344b963464a77e
 
 ## Blocking
 (none)
 
 ## Polish
-- inquiry.json exp-1/exp-2 + sim readout — the readout and graph label show "sulaa 167 s / kiehuu 1130 s" and the formulas sm/P, rm/P as soon as the sim opens, so the experiments only display the arithmetic of the model the predictions are about (pred-1 durations, pred-2 ratio, pred-3 is admitted in its own feedback to be model-built). The model labelling is honest and the plateau at 100 °C stays refutable by watching the graph, so not blocking; better: hide the "kestää" lines until Lämmitä has finished, so the student reads the durations off the graph first, and have the conclusion ask for one number read from the graph (t at the end of the plateau).
-- inquiry.json pred-1 option figures — the "yhtä kauan" and "puolessa ajassa" sketches differ only by the position of a dot at the end of the plateau (captures #22–#23); a student cannot tell them apart without reading the text. Add a marked time on the t axis (t₀, t₀/2) so the figure carries the comparison.
-- lesson.md Kylläinen höyry — the saturated vapour, humidity and dew point block (about 400 words, table, four new terms) is theory with no activity of its own besides one pysahdy; with the heating curve, micro model and phase diagram the Teoria stage is long for an hour. Keep it qualitative (as scoped) and consider moving "Suhteellinen kosteus … kastepiste" into one closed box.
-- inquiry.json check-2 solution, Järkevyys — the 0,54 kg heating estimate (20 °C start assumed, not given in the task) confuses more than it checks; replace with "kuumennin antaa 1,35 MJ, noin 0,6 kg höyrystyy, alle kilogramman".
-- lesson.md "Kuvitus: järvi jäätyy" (scene) sits after the Tiivistelmä text in the source; check it appears with Jähmettyminen/Ydinajatus where it teaches, not as an orphan.
+- inquiry.json exp-1/exp-2 — the sim readout shows "sm/P = 167 s" and "rm/P = 1130 s" at all times, so the two experiments hand over the durations as formula output (the intro admits "mallin laskemia"); only the 100 °C plateau emerges from the run. Fix: hide the duration lines until the student has pressed Lämmitä once, or let students read tMelt/tBoil off the graph.
+- inquiry.json pred-2 — the "7 times" ratio is readable straight from the readout without any experiment. Pred-2 is optional, so this is tolerable; consider asking for the ratio before the readout is visible.
+- lesson.md "Yleinen virhekäsitys" — three misconceptions in one dense paragraph; split into a short list for phone reading.
+- lesson.md "Kylläinen höyry" — about six consecutive paragraphs and one table with no figure (the vapour-pressure curve is only named). A small vapour-pressure graph or the equilibrium picture would help, since it is the densest part of the lesson.
+- inquiry.json pred-3 — the correct option (Bea) is clearly the longest and most "textbook"; shorten it or lengthen the other two so length does not give it away.
 
 ## Checked
-- Learning path: phenomenon (kiehuva vesi/jääpalat), optional retrieval of Q = cmΔT and P, then predictions, experiments, theory, example, exercises; goals of the slot met (micro model, state changes, r measured with a scale).
-- Opening question answered in conclusion and reflect only after commitment; feedback repairs each misconception (heat losses, thermometer lag, bond breaking).
-- Variable control: exp-1 locks m, exp-2 locks P, min 2 records; predictions revealed by experiment.
-- Worked example is seven stages, one step each, symbolic first, invented value labelled, sensible check with loss direction.
-- Pysähdy tasks, Etsi virhe (ΔT = 0 trap), transfer task with three hints and real mistake values, solutions complete.
-- Check tasks: misconception distractors, explain criteria observable and matching the prompt; exit ticket tests the core idea.
-- Finnish and terms (ominaishöyrystymislämpö, kylläisen höyryn paine, kastepiste) correct; 360/390 px captures show no clipping; 1280 px lab layout has sim beside experiments.
-- Figures (hero, micro-model, phase diagram, heating curve) next to their paragraphs and legible.
+- Path: hook (disc energy at a constant temperature), retrieval of Q=cmΔT and P (optional), predictions, sim, two controlled experiments (m locked / P locked), conclusion, theory, example: a student with fy3-6 can follow it and the opening question is answered in "Mihin energia menee?" only after the student has committed.
+- Slot goals met: micro-model of phases, r measured with an immersion heater on a scale (worked example), saturated vapour only qualitatively per the scope addition.
+- Pred-1 options carry distinct graphs; each wrong option's feedback repairs its misconception (above 100 °C, same duration, double duration).
+- Sim at 390 px: vessel, graph, controls and readout legible; model assumptions (piston, constant p, no losses) stated in "Mallin oletukset"; model values are not called measurements.
+- Worked example staged, one step per stage, units converted, sanity check against the table value (3.7 %), invented number labelled.
+- Heating-curve figure legible at 390 px; colour is labelled with text (jää, vesi, höyry).
+- Tarkista: concept, graph-reading calculation and explanation with observable criteria; distractor feedback names the error (using s instead of r, whole time instead of plateau).
+- Exit ticket tests the core idea (micro-model of the plateau, heating curve formulas).
+- Finnish: no errors found in the quoted text; cases after number+unit are correct.
+- Workload is one lesson: pred-2, pred-3, reflect, Etsi virhe, siirto and check-3 are optional.

@@ -85,15 +85,15 @@
         {
           "text": "Kymmeniä, koska vain osa janoista kulkee kasvaimen kautta ja muut janat leikkaavat toisiaan satunnaisissa kohdissa.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: $10$ koinsidenssin jälkeen kirkkain kohta oli noin $18\\,\\text{cm}$:n ja $20$:n jälkeen $4{,}0\\,\\text{cm}$:n päässä kasvaimesta, $50$:n jälkeen enää $1{,}4\\,\\text{cm}$:n ja $200$:n jälkeen $0\\,\\text{cm}$:n päässä. Suurillakin $N$:n arvoilla kasvaimen kautta kulki vain noin neljäsosa janoista (kun $N$ oli $10$ ja $20$, vain $10\\,\\%$ ja $5\\,\\%$). Pienillä $N$:n arvoilla tulos vaihtelee sattumalta: toisessa arvontajärjestyksessä kirkkain kohta voisi osua kasvaimeen jo $20$:llä tai vasta noin $100$:lla koinsidenssilla."
+          "feedback": "Mallin arvot tukevat tätä: $10$ koinsidenssin jälkeen kirkkain kohta oli noin $4{,}1\\,\\text{cm}$:n ja $20$:n jälkeen $1{,}0\\,\\text{cm}$:n päässä kasvaimesta, $50$:n jälkeen $1{,}0\\,\\text{cm}$:n ja $200$:n jälkeen $0\\,\\text{cm}$:n päässä. Suurillakin $N$:n arvoilla kasvaimen kautta kulki vain noin kolmasosa janoista (kun $N$ oli $200$, $32\\,\\%$). Pienillä $N$:n arvoilla tulos vaihtelee sattumalta: toisessa arvontajärjestyksessä kirkkain kohta voisi osua kasvaimeen jo $20$:llä tai vasta noin $100$:lla koinsidenssilla."
         },
         {
           "text": "Kaksi riittää, koska kaksi janaa leikkaa toisensa yhdessä pisteessä.",
-          "feedback": "Mallin arvot kumoavat tämän: vielä $20$ koinsidenssin jälkeen kirkkain kohta oli $4{,}0\\,\\text{cm}$:n päässä kasvaimesta. Merkkiainetta on koko kehossa, joten suurin osa janoista ei kulje kasvaimen kautta, ja niiden satunnaiset leikkauskohdat hukuttavat kasvaimen, kunnes janoja on kymmeniä."
+          "feedback": "Mallin arvot kumoavat tämän: vielä $10$ koinsidenssin jälkeen kirkkain kohta oli $4{,}1\\,\\text{cm}$:n päässä kasvaimesta. Merkkiainetta on koko kehossa, joten suurin osa janoista ei kulje kasvaimen kautta, ja niiden satunnaiset leikkauskohdat hukuttavat kasvaimen, kunnes janoja on kymmeniä."
         },
         {
           "text": "Yksi riittää, koska jana kulkee aina sen kohdan kautta, johon merkkiainetta on kertynyt eniten.",
-          "feedback": "Mallin arvot kumoavat tämän: kasvaimen kautta kulki suurillakin $N$:n arvoilla vain noin neljäsosa janoista, ja $10$ koinsidenssin jälkeen kirkkain kohta oli noin $18\\,\\text{cm}$:n päässä kasvaimesta. Yksi jana alkaa siitä kohdasta, jossa yksittäinen ydin sattui hajoamaan, ja se voi olla missä tahansa kehossa."
+          "feedback": "Mallin arvot kumoavat tämän: kasvaimen kautta kulki suurillakin $N$:n arvoilla vain noin kolmasosa janoista, ja $10$ koinsidenssin jälkeen kirkkain kohta oli noin $4{,}1\\,\\text{cm}$:n päässä kasvaimesta. Yksi jana alkaa siitä kohdasta, jossa yksittäinen ydin sattui hajoamaan, ja se voi olla missä tahansa kehossa."
         }
       ]
     },
@@ -188,7 +188,7 @@
         "koe-1"
       ],
       "prompt": "Kirjoita taulukkosi perusteella: Mitä yksi koinsidenssi kertoo lähteen paikasta? Miten kirkkaimman kohdan etäisyys kasvaimesta muuttui, kun koinsidensseja kertyi lisää, ja miksi? Mitä tämä merkitsee potilaan annokselle?",
-      "model": "Yksi koinsidenssi kertoo, että annihilaatio tapahtui jossain kahden ilmaisimen välisellä janalla, koska fotonit lähtevät vastakkaisiin suuntiin; malli ei käytä saapumisaikojen eroa. Mallin arvoilla kuvan kirkkain kohta oli $10$ koinsidenssin jälkeen noin $18\\,\\text{cm}$:n ja $20$:n jälkeen $4{,}0\\,\\text{cm}$:n päässä kasvaimesta, mutta $50$:n jälkeen enää $1{,}4\\,\\text{cm}$:n ja $200$:n jälkeen $0\\,\\text{cm}$:n päässä. Suurilla $N$:n arvoilla kasvaimen kautta kulki noin neljäsosa janoista, koska merkkiainetta on koko kehossa. Vähillä janoilla satunnaiset leikkauskohdat ovat yhtä kirkkaita kuin kasvain, ja vasta kymmenien janojen jälkeen kasvaimen kautta kulkevat janat erottuvat. Pienillä $N$:n arvoilla tulos vaihtelee sattumalta. Hyvä kuva vaatii siis paljon hajoamisia eli riittävän aktiivisuuden. Se on optimointia: aktiivisuus valitaan niin suureksi, että kuva vastaa kysymykseen, mutta ei suuremmaksi.",
+      "model": "Yksi koinsidenssi kertoo, että annihilaatio tapahtui jossain kahden ilmaisimen välisellä janalla, koska fotonit lähtevät vastakkaisiin suuntiin; malli ei käytä saapumisaikojen eroa. Mallin arvoilla kuvan kirkkain kohta oli $10$ koinsidenssin jälkeen noin $4{,}1\\,\\text{cm}$:n ja $20$:n jälkeen $1{,}0\\,\\text{cm}$:n päässä kasvaimesta, $50$:n jälkeen $1{,}0\\,\\text{cm}$:n ja $200$:n jälkeen $0\\,\\text{cm}$:n päässä. Suurilla $N$:n arvoilla kasvaimen kautta kulki noin kolmasosa janoista, koska merkkiainetta on koko kehossa. Vähillä janoilla satunnaiset leikkauskohdat ovat yhtä kirkkaita kuin kasvain, ja vasta kymmenien janojen jälkeen kasvaimen kautta kulkevat janat erottuvat. Pienillä $N$:n arvoilla tulos vaihtelee sattumalta. Hyvä kuva vaatii siis paljon hajoamisia eli riittävän aktiivisuuden. Se on optimointia: aktiivisuus valitaan niin suureksi, että kuva vastaa kysymykseen, mutta ei suuremmaksi.",
       "criteria": [
         "Kerron, että yksi koinsidenssi rajaa lähteen kahden ilmaisimen väliselle janalle, ja perustelen sen vastakkaisiin suuntiin lähtevillä fotoneilla.",
         "Kerron mallin arvoilla, että kirkkain kohta osui kasvaimeen vasta, kun koinsidensseja oli kymmeniä, ja että kuva muuttuu tarkemmaksi koinsidenssien määrän kasvaessa.",

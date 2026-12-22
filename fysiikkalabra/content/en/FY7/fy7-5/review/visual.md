@@ -1,19 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 6f06a00f3e849f28
+CONTENT-HASH: fcecf26982cf7a2b
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] lesson.md "A change produces a voltage" — the paragraph is now about 170 words (guide: about 120, lint warns over 130) after the added flux sentences — split before "The change can come about in many ways" or before "In the hub dynamo…".
-- [Minor] lesson.md Formula section — units are now set as $(\text{T})$ and $(\text{m}^2)$ but the rod paragraph still has plain "(m/s)" and "(m)" beside $(\text{T})$ — set them all alike, e.g. $(\text{m/s})$.
+- [Minor] sim-390 (en, fi-easy captures) — the control block shows both "Assumptions of the model and explanation" and the three separate disclosures, and the Start button shares a row with the speed slider label; not caused by this change — check at the next edit.
 
 ## Checked
-- Delta round 1 (changed: flux wording, $|q|$ in the rod derivation, unit brackets in maths, summary bullet, inquiry.json texts).
-- theory-1280-1 and theory-1280-3: the changed paragraphs, the flux formula row and the rod derivation. $|q|vB$ and $|q|E = |q|vB$ render cleanly, equation and figure are placed correctly, nothing clipped.
-- fig-3-390 (flux, unchanged): legible, labels in LaTeX.
-- The inquiry.json changes are text only (one choice, the rod solution with $|q|$). The aligned rows were judged in the previous round and only symbols changed.
-- Hash identical at start and end.
+- en: sim-1280, sim-390, sim-t25/t50/t100 as listed below; extra-fy7-5-jalkeen-sisalla-1280, jalkeen-valmis-390 and ennen-sisalla-1280 (before/after).
+- Delta (drawing code only): field region gradient, crosses with pale edge, coil shadow and round-wire turns, curve glow, glow and highlight on dots, white-edged arrow. Compared before and after: labels, axes, units, colours (B green, v blue) and positions unchanged; the crosses, arrow and axis labels are still crisp; the glow does not hide the curves; the coil's shadow does not clash with the field.
+- Opening, theory, figures and exercises are untouched in the delta (exercises reviewed earlier).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

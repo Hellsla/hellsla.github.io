@@ -1,23 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 50198d3c27fde7f4
-
+CONTENT-HASH: 095bb0e4d639e4d3
 ## Blocking
-
+(none)
 ## Polish
-- inquiry.json `pohdi` / `hook` — the opening and the reflection ask why a steel nut is not braked, but koe-1 and koe-2 lock `kappale` to the magnet, so no experiment lets the student see the steel result. Add an optional drop of the steel object (a third row in koe-1 or a line in the sim's howto), or drop the steel claim from the reflection prompt.
-- lesson.md (end of Summary) — the `scene` figure (induction hob) comes after the Summary list, apart from the paragraph on the hob in "The eddy-current brake, the induction hob and the metal detector". Move it right after that paragraph. A stray closing code fence follows the figure.
-- inquiry.json `johtopaatos` — five criteria in one conclusion (times, mechanism, slit, energy, steady speed) is heavy for a 17-year-old. Consider splitting the steady-speed point into the Teoria stage, or mark it optional.
-- inquiry.json `ennuste-putket` — the justification field is requested, but the wrong options' feedback only restates the model's numbers. Add the one-line reason that repairs each misconception ("the tube's mass does not matter, the loop does") before the numbers.
-- lesson.md worked example, Reasonableness — the 0.30 kg tube mass is invented without saying so. Write "a tube of mass, say, 0.30 kg".
-
+- inquiry.json prediction 1 prompt — "Copper conducts electricity better than aluminium" nearly gives away the ordering of the copper and aluminium times before the student commits — consider moving it to the feedback.
+- The extra captures are of the Finnish page only, so the decimal point on the English canvas was not seen; check once on the English page.
 ## Checked
-- Learning path: starts from the prior chapter (the flux changes, so there is an induced current), goes from ring to tube to energy. The opening question is answered in the conclusion and the reflection. Goals stay within Lenz's law and eddy currents.
-- Predictions: both can be refuted by the sim's values, and the reveal is gated on `min` runs. Each wrong option names one misconception (no attraction, aluminium lighter, amount of copper).
-- Experiments: a single parameter varied, object locked. The sim's numbers are called model values throughout, and its simplifications (F = kv, no friction) are stated.
-- The Lenz and eddy-current figures (ring, tube, core, energy) are consistent with the right-hand rule. Colour is paired with labels and symbols, and they are legible at 390 px. The simulation is uncluttered, with text behind its named boxes.
-- The worked example has seven stages, one step each, and the steps run under the problem. It does not repeat the exercises.
-- The transfer task has three progressive hints and distractors that match real mistakes (v1−v2 squared, a missing ½, full stop).
-- The Find-the-error and concept checks use misconception distractors. Check 3 has observable criteria that match its question.
-- The exit ticket tests direction (attracts while moving away) and the lamination/eddy-current idea.
-- Workload: 2 predictions, 2 short experiments, 1 transfer task and checks fit one lesson. The core path stays short, with the extras optional.
-- Exercises are not judged here (a separate packet). The Finnish text was not in this packet, so Finnish language was not checked.
+- Path: prior induction chapter, hook, Ennusta (2 predictions with refuting model values), sim, two controlled experiments (kappale locked, only putki varied, min 3 and 2), explain, theory, example, transfer, checks, exit ticket; the opening question (what brakes, where energy goes) is answered by the Q bars and the conclusion model answer.
+- Predictions: each wrong option names a real misconception (magnet sticks to metal, lighter tube brakes more, copper amount matters); feedback cites the model values and repairs the idea.
+- Experiments can refute their predictions (0.45 / 4.24 / 6.68 s; 6.68 vs 0.82 s); model values are called model values, simplifications stated.
+- Sim after-change captures (390 and 1280): eddy rings, red G and F_j arrows, graph traces labelled by name (colour never alone), energy bars labelled; readable, nothing clipped; rest, running and finished states consistent with the before captures.
+- Example staged one step per stage; transfer task has three progressive hints and misconception feedback; exit ticket tests Lenz direction and laminated core.
+- Language read line by line in inquiry.json: titles, options, feedback, hints, criteria all consistent with the physics; no mistranslated experiment title.
+- Exercises not judged here (separate review).

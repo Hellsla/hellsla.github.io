@@ -28,7 +28,7 @@ stay in their lesson folders and keep their <id>-sim.js URLs.
 """
 import needs, fnmatch, hashlib, json, os, sys, re, shutil, pathlib, atexit, html as _h, markdown
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); from reviews import status as review_status, published_exercises, WorkTree
-import rutiini_sivu, koetila, kaavahakemisto, simulaatiogalleria, media_tips, ahjo, answers_shown, figsize, jaksot, kaavat, kilparobo, lumatutor, assigned, booklets, korjaukset, cardgrid, concept_cards, courses, fbdspec, figcat, guides, i18n, inquiry, investigations, local_courses, mathlayout, mixer, module_icons, practice, luvut, reading_tips, stopthink, subpart, svgids, units, tablefit, valmentaja
+import esitykset, rutiini_sivu, koetila, kaavahakemisto, simulaatiogalleria, media_tips, ahjo, answers_shown, figsize, jaksot, kaavat, kilparobo, lumatutor, assigned, booklets, korjaukset, cardgrid, concept_cards, courses, fbdspec, figcat, guides, i18n, inquiry, investigations, local_courses, mathlayout, mixer, module_icons, practice, luvut, reading_tips, stopthink, subpart, svgids, units, tablefit, valmentaja
 from i18n import t as T
 
 ROOT = pathlib.Path(os.environ.get("FYSIIKKALABRA_ROOT") or pathlib.Path(__file__).resolve().parents[1])   # tests build a copy
@@ -65,6 +65,8 @@ if (ROOT / "assets/shared/prosessi").is_dir():                # the process page
     shutil.copytree(ROOT / "assets/shared/prosessi", SITE / "prosessi", dirs_exist_ok=True)
 if (ROOT / "assets/shared/esitykset").is_dir():               # the presentations, ruukkilab.fi/esitykset (teacher 2026-11-27, work queue 31); standalone like prosessi, no link from other pages
     shutil.copytree(ROOT / "assets/shared/esitykset", SITE / "esitykset", dirs_exist_ok=True)
+    _es_errs = esitykset.build(SITE / "esitykset")            # the catalogue of the presentations: esitykset.json and the cards of index.html, made from the presentations (work queue 87.3; scripts/esitykset.py); the previews come in the `site` job of CI (scripts/esitykset_esikatselut.py)
+    if _es_errs: sys.exit("ERROR: the presentations (scripts/esitykset.py):\n" + "\n".join(_es_errs))
 if (ROOT / "assets/shared/theme-icons").is_dir():             # the chapter icons over the self-assessment map's columns (templates/omaarvio.js)
     shutil.copytree(ROOT / "assets/shared/theme-icons", SITE / "theme-icons", dirs_exist_ok=True)
 if (ROOT / "assets/shared/brand").is_dir():                   # the Ruukkilabra logos and favicon (scripts/brand_logos.py); test copies may leave them out
@@ -276,15 +278,12 @@ def teacher_page_body(name):
     screen and the newest grading tool to download and the steps in short, texts in lang/<lang>.json "teacher". No
     student data: the tool reads the Drive zip on the teacher's own computer and keeps the points in that browser."""
     pal = f'<a href="{FORMS_PAGE}">{esc(forms_title())}</a>' if FORMS else esc(T("teacher.returns_page"))
-    screen = (TOOLS / "luokkanaytto.html").is_file()
     return (f'<h1>{esc(T("teacher.title"))}</h1>'
             f'<p class="lead">{esc(T("teacher.lead"))}</p>'
             + teacher_video()
             + teacher_pedagogy()
-            + (f'<section class="teacher-tool"><h2>{esc(T("teacher.screen_h"))}</h2>'
-               f'<p><a class="pad-btn" href="tyokalut/luokkanaytto.html">{esc(T("teacher.screen_open"))}</a></p></section>' if screen else '')
             + f'<section class="teacher-tool"><h2>{esc(T("teacher.luokka_h"))}</h2><p>{esc(T("teacher.luokka_p"))}</p>'
-            f'<p><a class="pad-btn" href="tyokalut/luokka/{"en/" if URL.endswith("/en/") else ""}index.html">{esc(T("teacher.luokka_open"))}</a></p></section>'   # Luokkahuonetyökalut (work queue 79.1b, named B 400); the English page links the English start page
+            f'<p><a class="pad-btn" href="tyokalut/luokka/{"en/" if URL.endswith("/en/") else ""}index.html">{esc(T("teacher.luokka_open"))}</a></p></section>'   # Luokkahuonetyökalut (work queue 79.1b, named B 400; the separate classroom-screen card was removed in 79.4, B 422: Ruukkitaulu is one of the tools); the English page links the English start page
             + f'<section class="teacher-tool"><h2>{esc(T("teacher.grading_h"))}</h2>'
             f'<p>{esc(T("teacher.grading_p"))}</p>'
             f'<p><a class="pad-btn teacher-download" href="tyokalut/{esc(name)}" download="{esc(name)}">{esc(T("teacher.download", name=name))}</a></p>'
@@ -985,7 +984,7 @@ def copy_pics(who, texts):
         (SITE / ref).parent.mkdir(parents=True, exist_ok=True); shutil.copy(courses.pic_source(ref), SITE / ref); assets.append(ref)
 for _jid in jaksot.ids():   # the unit's own pictures (kuva blocks, scripts/jaksot.py): local files shared by every language
     for _f in jaksot.raster_files(_jid):
-        _ref = f"{jaksot.PIC_DIR}/{_jid}/{_f.name}"
+        _ref = f"{jaksot.PIC_DIR}/{_jid}/{_f.relative_to(jaksot.DIR / _jid / jaksot.PICS).as_posix()}"
         (SITE / _ref).parent.mkdir(parents=True, exist_ok=True); shutil.copy(_f, SITE / _ref); assets.append(_ref)
 for _jid, _sims in jaksot.sim_uses().items():   # the simulations a unit's simulaatio blocks use (assets/sims/<unit id>/<name>/): published whole, like a lesson's
     for _name in _sims:
@@ -1121,14 +1120,14 @@ def end_img(name):
     return svg.replace("<svg", '<svg aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMid slice"', 1)
 
 
-def coach_parts(code, c, lang, unit_pub, T):
+def coach_parts(code, c, lang, unit_pub, T, rutiini=""):
     """(row, tile) of the FY9 coach on the course page (scripts/valmentaja.py; work queue 11b PR 4): empty where the course has no coach or
     this language has published none of its units."""
     if not c.get("coach"): return "", ""
     index = valmentaja.build(lang, unit_pub)
     if not index["units"]: return "", ""
     tile = plan = ""   # 68.1 (mockup C9): the coach and the plan are links in the start block, no tile
-    return valmentaja.row_html(T, index), tile + plan
+    return valmentaja.row_html(T, index, rutiini), tile + plan
 
 
 def end_tiles(code, mod, T, lang, built_ids, exam_built, practice_built, rutiini_built=()):
@@ -1137,8 +1136,8 @@ def end_tiles(code, mod, T, lang, built_ids, exam_built, practice_built, rutiini
         items += cardgrid.card(exam_built[code], T("exam.title"), practice.page_name(code + practice.EXAM), svg=end_img("exam"), cls=" me-tile")
     if code in practice_built:
         items += cardgrid.card(practice_built[code], T("practice.title"), practice.page_name(code), svg=end_img("challenge"), cls=" me-tile")
-    if code in rutiini_built:   # Rutiiniharjoitukset (work queue 46.2, plan 7: a tile on the course page; no new picture)
-        items += cardgrid.card("", T("rutiini.title"), rutiini_sivu.page_name(code), cls=" me-tile")
+    if code in rutiini_built:   # Rutiiniharjoitukset (work queue 46.2, plan 7: a tile on the course page; its own shared picture, 46.9)
+        items += cardgrid.card("", T("rutiini.title"), rutiini_sivu.page_name(code), svg=end_img("rutiini"), cls=" me-tile")
     goals = mod.get("tavoitteet", [])
     if goals:
         img = end_img("goals")
@@ -1550,11 +1549,14 @@ def build_language(lang):
     # Rutiiniharjoitukset (work queue 46.2): a course's page of randomised routine tasks, only where the course has templates (rutiinit/<COURSE>/)
     # and this language has their texts; the instance table is generated here from the templates and never committed (decision 14).
     rutiini_built = set(); rutiini_links = {}
-    for code in curriculum:
+    for code in [*curriculum, *local_courses.load()]:   # the local review course FY9 too (46.9; its link is in the start block, valmentaja.row_html)
         if code.startswith("_"): continue
         for tid, why in rutiini_sivu.published(code)[1]: print(f"WARNING {code} routine template {tid} left out ({why})")   # the three-review gate (46.3, plan part 9)
-        rd = rutiini_sivu.data(code, lang, T, gate=True)
+        rd = rutiini_sivu.data(code, lang, T, gate=True, up=UP)
         if not rd: continue
+        for ref in rutiini_sivu.pictures(code):   # a variant's static picture (46.8): the same file for every language
+            if not courses.pic_source(ref).is_file(): sys.exit(f"{code}: routine picture {ref} not found (expected assets/{ref})")
+            (SITE / ref).parent.mkdir(parents=True, exist_ok=True); shutil.copy(courses.pic_source(ref), SITE / ref); assets.append(ref)
         rname = rutiini_sivu.page_name(code)
         (out / rname).write_text(rutiini_sivu.add_scripts(page(T("rutiini.title"), rutiini_sivu.page_body(code, rd),
                                  f'<a href="index.html">{T("site.name")}</a> › <a href="{code}.html">{code}</a> › {T("rutiini.title")}', rname, T("rutiini.title"),
@@ -1708,7 +1710,7 @@ def build_language(lang):
             body = jaksot.page_body(ju, jd, f"{code}.html", lang, dict(zip(("head", "notes"), local_courses.head_split(code, c, T))))
         else:
             body = local_courses.page_body(code, c, T, chapters, {f"{i}.html" for i in built_ids}, [(i, d) for i, d in inv_built.items() if code in d["courses"]],
-                                           guides.course_section(T, published, lang) if code == "FY10" else "", cu, coach_parts(code, c, lang, unit_pub, T))
+                                           guides.course_section(T, published, lang) if code == "FY10" else "", cu, coach_parts(code, c, lang, unit_pub, T, rutiini_sivu.page_name(code) if code in rutiini_built else ""))
         prog = local_progress(code, c, lang)                 # Näytä edistyminen before the course's first section (FY9)
         if "<!--fy9-progress-->" in body: body = body.replace("<!--fy9-progress-->", prog)   # FY9 (68.1): after the topics
         elif prog and "<h2" in body: body = body.replace("<h2", prog + "<h2", 1)

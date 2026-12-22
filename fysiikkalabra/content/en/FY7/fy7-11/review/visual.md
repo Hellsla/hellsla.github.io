@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 89ecbe627862e284
+CONTENT-HASH: 3671cd233f266635
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] sim-390 / sim-1280 — the sim's note "Dashed lines: the surface normals and the extended incident ray" was removed (UI line: less text). The dashed lines are now unexplained in the sim. Figure 6 (prism-angles) shows the same convention and the sim's "How to use" box could name it. Optional.
+- [Minor] sim canvas, case A=70°, α1=25° at 390 px (extra-...-jalkeen-flint-A70-a25-kokonaisheijastus-390) — the label α1 touches the incoming beam and its new glow; it did so before, the glow only adds a little — no change needed, optionally nudge the label away from the beam.
 
 ## Checked
-- Delta review (sim.js note removed; webp pictures and lesson.md changed under teacher-figure approval).
-- Opened: contact-1 (top, sim, figs 1-6, fig 7, example, Think about it), sim-390, sim-1280, fig-4-390, fig-6-390.
-- Sim at 390 and 1280 px: canvas, LaTeX labels, readout, sliders, closed boxes all intact; no clipping or overflow; spacing fine after the note's removal.
-- Figures 1-7 in the contact sheet: legible, consistent palette (red/violet rays, orange sunlight), labels not clipped.
-- Hash identical at start and end.
+- Delta: only the drawing code of sim.js changed (vignette, screen gradient, prism glass and inner line, beam and ray glow, rounded spectrum bar); no text, controls or positions.
+- Opened this language's fy7-11-sim-390 and fy7-11-sim-1280: canvas labels (A, α1, 400 nm, 700 nm), readout, sliders, select intact; no clipping or overflow.
+- Opened after captures: alku-390, flint-A60-a40-1280, flint-A70-a25-kokonaisheijastus-1280 and -390, vesi-A30-a70-1280; before captures flint-A60-a40-1280 and the TIR 390 for comparison.
+- Rays and normals stay clearly readable; the glow is faint and does not hide the coloured rays or the dashed lines; the screen and spectrum bar look cleaner. Contrast of white labels on the darker corners is good. Geometry is unchanged.
+- Did not reopen the unchanged figures, theory or exercise captures.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

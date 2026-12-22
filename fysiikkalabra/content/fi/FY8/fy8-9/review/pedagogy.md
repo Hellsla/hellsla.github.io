@@ -1,15 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 49adfb324299c93d
+CONTENT-HASH: 9225593630da67d3
 
 ## Blocking
 (none)
 
 ## Polish
-- lesson.md "Puoliintumisaika" (line 26) — "jäljellä on neljäsosa eikä nolla" reads slightly stiff: a quantity of nuclei is "ei nolla" only in a mathematical sense. A smoother form: "jäljellä on neljäsosa, ei siis ei mitään" is clumsy, so the simplest is "jäljellä on neljäsosa eikä yhtään ydintä ole hävinnyt kokonaan" or keep the earlier "eikä mitään" (the previous wording was the more natural Finnish and said the same). Not blocking.
-- The earlier polish items (a short stop-and-think item after the derivation of t, one clause saying ln undoes the power, a sharper linear-halving distractor in ennuste-1) still stand as optional.
+(none)
 
 ## Checked
-- The diff is one word ("mitään" to "nolla") in the Puoliintumisaika paragraph; it changes no number, symbol, figure or activity, so the previous PASS holds.
-- The sentence still states the key point (the second half-life removes half of what remains, a quarter is left), so the misconception that all is gone after two half-lives stays repaired.
-- The word "nolla" is grammatical and understandable at reading level; the glossary terms (puoliintumisaika, hajoamislaki) are unchanged.
-- Hash unchanged at start and end (49adfb324299c93d).
+Delta review, round 2. The only change is one sentence in the simulation's "calc" box. It now says each still-undecayed nucleus decays in the next short interval with probability lambda*dt, "no matter how long it has survived". This is pedagogically an improvement. It states the memorylessness of decay directly, which is the misconception the lesson's prediction work targets (that an old nucleus is "due"). It adds no number or symbol. The text is plain Finnish and uses the lesson's existing terms. The "calc" box stays short and sits behind its named box, so the page form and the 360 px fit are unaffected. The prediction and experiment mechanics, the exercises and the exit ticket are untouched, and my earlier approval of them stands.

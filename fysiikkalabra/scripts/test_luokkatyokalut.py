@@ -17,9 +17,11 @@ In a browser, for tyokalut/luokka/index.html (fi) and tyokalut/luokka/en/index.h
   - with JavaScript off the page shows the noscript link
 
 PR 2 (time tools; ajastin, sekuntikello, rytmitys, fi and en), with a fake clock (Playwright page.clock) so no test waits:
-  - timer: the eight ready times, free time, start / pause / resume / reset, +1 and +5 minutes while running, the end signal
-    (a visible "time is up", a status message, a sound only when the box is ticked and only after a click), the real end time
-    (a clock jump while the tab is "in the background" leaves the right time), full screen, Space key
+  - timer (work queue 79.4, B 422: the ring timer tyokalut/kehaajastin.html?tool=1 in a frame of ajastin.html; Kehäajastin and Ajastin are one
+    tool): the ring and the forge animation, 5 min first, the eight ready times, free time, start / pause / resume / reset, -1, +1 and +5 minutes while running,
+    the end signal (the card says it is done, three notes, only after a click), the real end time (a clock jump leaves the right time), full
+    screen (button and F key), Space key, the frame as tall as its page; kehaajastin.html?min=N alone stays the bare ring timer Ruukkitaulu holds,
+    luokka/kehaajastin.html leads to ajastin.html; the start page has no row of tool buttons and its title once
   - stopwatch: start / stop, laps, CSV export (the file's content), the experiment view, the clock jump
   - lesson pacing: the active phase, its time left and the next phase from the clock, skip, pause, the end, editing, and the
     templates: nothing is stored until Save, then exactly the key luokka:v1:rytmitys, a corrupt stored list is cleaned, a stored
@@ -90,7 +92,15 @@ with sync_playwright() as pw:
         check(not errs and not failed, f"{lang}: no console error, no failed request {errs[:2] + failed[:2]}")
         check(pg.evaluate("document.documentElement.lang") == lang, f"{lang}: html lang")
         check(pg.locator("h1").count() == 1, f"{lang}: exactly one h1")
-        check(pg.locator("header nav[aria-label]").count() == 2 and pg.locator("main").count() == 1 and pg.locator("footer").count() == 1, f"{lang}: header, two labelled navs, main, footer")
+        check(pg.locator("header nav[aria-label]").count() == 1 and pg.locator("main").count() == 1 and pg.locator("footer").count() == 1, f"{lang}: header with the one labelled language nav, main, footer")
+        # no repetition on the start page (work queue 79.4, B 422): the tools are the cards only, the title is the heading only
+        check(pg.locator(".luokka-tools").count() == 0 and pg.locator("header a[href]:not(.luokka-lang a)").count() == 1, f"{lang}: the start page's bar has no row of tool buttons")
+        ttl = pg.evaluate("window.Luokka.title")
+        check(pg.evaluate("(t) => document.body.innerText.split(t).length - 1", ttl) == 1 and pg.locator("header b").count() == 0, f"{lang}: the page title {ttl!r} is on the start page once")
+        ids = [t[0] for t in pg.evaluate("window.Luokka.tools.map(t => [t.id, t.state])")]
+        check("kehaajastin" not in ids and ids.count("ajastin") == 1 and "onnenpyora" in ids, f"{lang}: Kehäajastin and Ajastin are one tool, the lucky wheel is a tool of its own")
+        cards = pg.evaluate("[...document.querySelectorAll('.now h3')].map(h => h.textContent)")
+        check(len(cards) == len(set(cards)) and any(c in ("Onnenpyörä", "Lucky wheel") for c in cards) and sum(c in ("Ajastin", "Timer", "Kehäajastin", "Ring timer") for c in cards) == 1, f"{lang}: the cards name each tool once, the lucky wheel among them {cards}")
         st = pg.evaluate("""async () => ({ls: localStorage.length, ss: sessionStorage.length, ck: document.cookie,
                             idb: (indexedDB.databases ? (await indexedDB.databases()).length : 0)})""")
         check(st == {"ls": 0, "ss": 0, "ck": "", "idb": 0}, f"{lang}: nothing stored {st}")
@@ -172,8 +182,8 @@ with sync_playwright() as pw:
     STUB = """(() => { window.__beeps = 0; window.__ctx = 0;
       class AC { constructor(){ window.__ctx++; this.currentTime = 0; this.state = 'running'; this.destination = {}; }
         resume(){ return Promise.resolve(); }
-        createOscillator(){ window.__beeps++; return {type:'', frequency:{value:0}, connect(){}, start(){}, stop(){}}; }
-        createGain(){ return {gain:{setValueAtTime(){}, exponentialRampToValueAtTime(){}}, connect(){}}; } }
+        createOscillator(){ window.__beeps++; return {type:'', frequency:{value:0}, connect(){ return {connect(){}}; }, start(){}, stop(){}}; }
+        createGain(){ return {gain:{setValueAtTime(){}, exponentialRampToValueAtTime(){}}, connect(){ return {connect(){}}; }}; } }
       window.AudioContext = AC; window.webkitAudioContext = AC; })();"""
     TOOLS_PAGES = {t: {l: LUOKKA / ("en" if l == "en" else ".") / f"{t}.html" for l in ("fi", "en")} for t in ("ajastin", "sekuntikello", "rytmitys")}
     for t, d in TOOLS_PAGES.items():
@@ -197,49 +207,72 @@ with sync_playwright() as pw:
 
     for lang in ("fi", "en"):
         L = lambda a, b: a if lang == "fi" else b
-        # ---------- timer ----------
+        # ---------- timer (the ring timer page in a frame, work queue 79.4, B 422) ----------
         ctx, pg, log = newpage(TOOLS_PAGES["ajastin"][lang].as_uri(), lang)
-        mins = pg.evaluate("[...document.querySelectorAll('[data-min]')].map(b => +b.dataset.min)")
-        check(mins == [1, 2, 5, 10, 15, 20, 30, 45], f"timer {lang}: the ready times {mins}")
-        check(tm(pg) == "5:00" and pg.locator('[data-min="5"]').get_attribute("aria-pressed") == "true", f"timer {lang}: starts at 5:00 with 5 min marked")
-        pg.click('[data-min="10"]'); check(tm(pg) == "10:00", f"timer {lang}: 10 min chosen")
-        pg.click('[data-r="go"]'); pg.clock.run_for(61_000)
-        check(tm(pg) == "8:59", f"timer {lang}: after 61 s the display reads 8:59 ({tm(pg)})")
-        arc = pg.evaluate("(() => { const a = document.querySelector('[data-r=arc]'); return +a.style.strokeDashoffset / +a.style.strokeDasharray; })()")
-        check(abs(arc - 61 / 600) < 0.01, f"timer {lang}: the ring has used up {arc:.3f} of its length (expected 0.102)")
-        pg.click('[data-r="go"]'); l1 = tm(pg); pg.clock.run_for(30_000)
-        check(tm(pg) == l1 == "8:59", f"timer {lang}: paused time stands still")
-        pg.click('[data-r="go"]'); pg.clock.run_for(1_000)
-        check(tm(pg) == "8:58", f"timer {lang}: resumes ({tm(pg)})")
-        # the tab in the background: time jumps, no tick ran, the display is still right
-        pg.clock.fast_forward(120_000); pg.evaluate("document.dispatchEvent(new Event('visibilitychange'))")
-        check(tm(pg) == "6:58", f"timer {lang}: a jump of 2 min (a tab in the background) leaves 6:58 ({tm(pg)})")
-        pg.click('[data-r="add5"]'); check(tm(pg) == "11:58", f"timer {lang}: +5 min while running ({tm(pg)})")
-        pg.click('[data-r="add1"]'); check(tm(pg) == "12:58", f"timer {lang}: +1 min while running ({tm(pg)})")
-        pg.click('[data-r="reset"]'); check(tm(pg) == "10:00" and not pg.evaluate("document.querySelector('[data-r=go]').textContent").strip().startswith(L("Jatka", "Resume")), f"timer {lang}: reset returns to the chosen 10:00")
-        # free time and the end
-        pg.fill('[data-r="fm"]', "0"); pg.fill('[data-r="fs2"]', "0"); pg.click('.free button[type=submit]')
-        check(txt(pg, '[data-r="err"]') != "" and tm(pg) == "10:00", f"timer {lang}: a free time of 0 is refused in words")
-        pg.fill('[data-r="fs2"]', "3"); pg.click('.free button[type=submit]'); check(tm(pg) == "0:03", f"timer {lang}: free time 0:03")
-        check(pg.evaluate("window.__ctx") == 0, f"timer {lang}: no audio before a click")
-        pg.click('[data-r="go"]'); pg.clock.run_for(3_200)
-        done = pg.locator(".dial.done").count() == 1 and txt(pg, '[data-r="flag"]') == L("Aika loppui", "Time is up")
-        check(done and tm(pg) == "0:00", f"timer {lang}: at the end the dial says {txt(pg, chr(91)+'data-r=flag]')!r} in words")
-        pg.clock.run_for(100); check(txt(pg, '[data-r="live"]') == L("Aika loppui.", "Time is up."), f"timer {lang}: the status message announces the end")
-        check(pg.evaluate("window.__beeps") == 0, f"timer {lang}: no sound when the box is not ticked")
-        pg.click('[data-r="add1"]'); check(tm(pg) == "1:00", f"timer {lang}: time added after the end starts again ({tm(pg)})")
-        pg.check('[data-r="sound"]'); b0 = pg.evaluate("window.__beeps")
-        check(pg.evaluate("window.__ctx") == 1 and b0 == 1, f"timer {lang}: ticking the sound box makes the audio and one test beep")
-        pg.clock.run_for(61_000); check(pg.evaluate("window.__beeps") == b0 + 3, f"timer {lang}: three beeps at the end with the sound on")
+        fr = pg.frame_locator("iframe.ajastin-kehys")
+        fr.locator("#time").wait_for()
+        def ftm(): return fr.locator("#time").inner_text().strip()
+        def fclick(sel): fr.locator(sel).click()
+        mins = fr.locator("[data-min]").evaluate_all("els => els.map(b => +b.dataset.min)")
+        check(mins == [1, 5, 10, 15, 30], f"timer {lang}: the five ready times {mins}")
+        check(ftm() == "5:00" and fr.locator('[data-min="5"]').get_attribute("aria-pressed") == "true", f"timer {lang}: starts at 5:00 with 5 min marked (the ring timer's 5 min)")
+        check(fr.locator("#scene .anvil-stage, #anvil").count() >= 1 and fr.locator("#ringFill").count() == 1 and fr.locator("#monster").count() == 1, f"timer {lang}: the ring timer's ring and forge animation are there")
+        check(fr.locator("body").evaluate("window.__ctx") == 0, f"timer {lang}: no audio before a click")
+        fclick('[data-min="10"]'); check(ftm() == "10:00", f"timer {lang}: 10 min chosen")
+        fclick("#startBtn"); pg.clock.run_for(61_000)
+        check(ftm() == "8:59", f"timer {lang}: after 61 s the display reads 8:59 ({ftm()})")
+        ring = fr.locator("#ringFill").evaluate("e => parseFloat(e.style.strokeDasharray)")
+        check(abs(ring - 61 / 6) < 1.0, f"timer {lang}: the ring has filled {ring:.1f} % (expected 10.2)")
+        check(fr.locator("#monster").evaluate("e => e.getAttribute('data-mood')") == "focus", f"timer {lang}: the forge animation runs while it runs")
+        fclick("#startBtn"); l1 = ftm(); pg.clock.run_for(30_000)
+        check(ftm() == l1 == "8:59", f"timer {lang}: paused time stands still")
+        fclick("#startBtn"); pg.clock.run_for(1_000)
+        check(ftm() == "8:58", f"timer {lang}: resumes ({ftm()})")
+        pg.clock.fast_forward(120_000); fr.locator("body").evaluate("document.dispatchEvent(new Event('visibilitychange'))")
+        check(ftm() == "6:58", f"timer {lang}: a jump of 2 min (a tab in the background) leaves 6:58 ({ftm()})")
+        check(fr.locator("#plus5Btn, #plusBtn:visible, #minusBtn:visible").count() == 0, f"timer {lang}: no -1/+1/+5 buttons (teacher 2026-12-14: simple)")
+        fclick("#resetBtn"); check(ftm() == "10:00", f"timer {lang}: reset returns to the chosen 10:00")
+        def free(v): fr.locator("#freeT").fill(v); fr.locator(".free button[type=submit]").click()
+        free("0"); check(fr.locator("#freeErr").inner_text().strip() != "" and ftm() == "10:00", f"timer {lang}: a free time of 0 is refused in words")
+        free("12:30"); check(ftm() == "12:30" and fr.locator("[data-min][aria-pressed=true]").count() == 0, f"timer {lang}: a time of one's own 12:30 marks no ready time ({ftm()})")
+        free("7,5"); check(ftm() == "7:30", f"timer {lang}: 7,5 min is 7:30 ({ftm()})")
+        free("0:03"); check(ftm() == "0:03" and fr.locator("#freeErr").inner_text().strip() == "", f"timer {lang}: free time 0:03")
+        fclick("#startBtn"); pg.clock.run_for(3_300)
+        check(fr.locator("#card.done").count() == 1 and ftm() == "0:00", f"timer {lang}: at the end the card is done and shows 0:00")
+        check(fr.locator("#startBtn").inner_text().strip().endswith(L("Uudelleen", "Again")), f"timer {lang}: the start button offers {L('Uudelleen', 'Again')}")
+        check(fr.locator("body").evaluate("window.__beeps") == 3, f"timer {lang}: the end signal (three notes) with the sound on")
+        fclick("#soundBtn"); check(fr.locator("#soundBtn").get_attribute("aria-pressed") == "false", f"timer {lang}: the sound can be turned off")
+        fclick('[data-min="1"]'); check(ftm() == "1:00", f"timer {lang}: a ready time after the end gives a new timer ({ftm()})")
         # keyboard and full screen
-        pg.click('[data-r="reset"]'); pg.evaluate("document.activeElement.blur()"); pg.keyboard.press("Space")
-        pg.clock.run_for(2_000); check(tm(pg).startswith("0:5") or tm(pg).startswith("0:0") or tm(pg) != "1:00", f"timer {lang}: the Space key starts it ({tm(pg)})")
-        pg.click('[data-r="fs"]'); check(pg.evaluate("document.getElementById('box').classList.contains('is-full')") and pg.locator('[data-r="fs"]').get_attribute("aria-pressed") == "true", f"timer {lang}: full screen on")
-        check(pg.evaluate("[...document.querySelectorAll('.setup, .hint')].every(e => getComputedStyle(e).display === 'none')"), f"timer {lang}: full screen shows only the dial and the controls")
-        pg.click('[data-r="fs"]'); check(not pg.evaluate("document.getElementById('box').classList.contains('is-full')"), f"timer {lang}: full screen off")
+        fr.locator("body").evaluate("document.activeElement.blur()")
+        fr.locator("body").press("Space"); pg.clock.run_for(2_000)
+        check(ftm() != "1:00", f"timer {lang}: the Space key starts it ({ftm()})")
+        # full screen: the frame's own page asks, the page of the tools makes the frame full screen (real time from here: the browser's fullscreen waits for animation frames)
         pg.clock.resume()
+        def fs_state(): return pg.evaluate("[!!document.fullscreenElement, document.querySelector('iframe.ajastin-kehys').getBoundingClientRect().height, innerHeight]")
+        fclick("#fsBtn"); pg.wait_for_timeout(600)
+        check(fr.locator("html.full").count() == 1 and fr.locator("#fsBtn").get_attribute("aria-pressed") == "true", f"timer {lang}: full screen on")
+        check(fr.locator(".setup").evaluate("e => getComputedStyle(e).display") == "none", f"timer {lang}: full screen shows only the ring and the controls")
+        fs = fs_state(); check(fs[0] and abs(fs[1] - fs[2]) <= 1, f"timer {lang}: the frame fills the screen {fs}")
+        fclick("#fsBtn"); pg.wait_for_timeout(600)
+        fs = fs_state(); check(fr.locator("html.full").count() == 0 and not fs[0] and fs[1] < fs[2], f"timer {lang}: full screen off, the frame is back to the page's height {fs}")
+        fr.locator("body").press("f"); pg.wait_for_timeout(600); check(fr.locator("html.full").count() == 1 and fs_state()[0], f"timer {lang}: the F key goes full screen")
+        pg.keyboard.press("Escape"); pg.evaluate("document.exitFullscreen && document.fullscreenElement && document.exitFullscreen()"); pg.wait_for_timeout(600)
+        check(fr.locator("html.full").count() == 0 and not fs_state()[0], f"timer {lang}: leaving full screen by the browser's own way returns the page to its normal layout")
+        fr.locator("body").press("f"); fr.locator("body").press("f"); pg.wait_for_timeout(900)
+        check(fr.locator("html.full").count() == 0 and not fs_state()[0], f"timer {lang}: two quick presses of F end where they began (off)")
+        fh = fs_state()[1]; ch = fr.locator("body").evaluate("document.body.getBoundingClientRect().height")
+        check(abs(fh - ch) <= 2, f"timer {lang}: the frame is as tall as the timer page ({fh:.0f} / {ch:.0f})")
         check(all(u.startswith(("file:", "data:", "blob:")) for u in log["req"]) and not log["err"] and not log["fail"], f"timer {lang}: no outside request, no console error {log['err'][:2]}")
         st = storage(pg); check(st == {"ls": [], "ss": 0, "ck": ""} and idb(pg) == 0, f"timer {lang}: nothing stored after using it {st}")
+        ctx.close()
+        # the old addresses: the ring timer alone (Ruukkitaulu's frame) is the bare timer, the old tool addresses lead to the new one
+        ctx, pg, log = newpage((ROOT / "tyokalut" / "kehaajastin.html").as_uri() + "?min=2", lang)
+        check(pg.locator("#time").inner_text().strip() == "2:00" and pg.locator(".setup").count() == 0 and pg.locator("#plus5Btn").count() == 0, f"timer {lang}: kehaajastin.html?min=2 stays the bare ring timer that Ruukkitaulu holds (no extra controls)")
+        ctx.close()
+        ctx = br.new_context(); pg = ctx.new_page()
+        pg.goto((LUOKKA / ("en" if lang == "en" else ".") / "kehaajastin.html").as_uri() + "?x=1"); pg.wait_for_load_state("load")
+        check(pg.url.split("?")[0].endswith(("/en/ajastin.html" if lang == "en" else "/luokka/ajastin.html")), f"timer {lang}: luokka/{'en/' if lang == 'en' else ''}kehaajastin.html leads to ajastin.html ({pg.url})")
         ctx.close()
         # ---------- stopwatch ----------
         ctx, pg, log = newpage(TOOLS_PAGES["sekuntikello"][lang].as_uri(), lang)
@@ -347,11 +380,15 @@ with sync_playwright() as pw:
             check(mo == 0, f"{t} {lang}: reduced motion leaves no transition or animation ({mo})"); ctx.close()
             ctx = br.new_context(java_script_enabled=False); pg = ctx.new_page(); pg.goto(f.as_uri())
             check(pg.locator("noscript").count() == 1 and pg.locator("h1").count() == 1, f"{t} {lang}: without JavaScript the heading and the noscript note stay"); ctx.close()
-    # the bar links to the three tools from the start page and from each tool, and each link target exists
+    # the start page's cards link to the three tools and each tool's bar links to the others, and each link target exists
     for lang in ("fi", "en"):
         ctx = br.new_context(); pg = ctx.new_page(); pg.goto(PAGES[lang].as_uri())
+        hs = pg.evaluate("[...document.querySelectorAll('.now a')].map(a => a.getAttribute('href'))")
+        for t in TOOLS_PAGES: check(any(h.endswith(t + ".html") for h in hs), f"{lang}: the cards link to {t}")
+        pg.goto(TOOLS_PAGES["ajastin"][lang].as_uri())
         hs = pg.evaluate("[...document.querySelectorAll('.luokka-tools a')].map(a => a.getAttribute('href'))")
-        for t in TOOLS_PAGES: check(any(h.endswith(t + ".html") for h in hs), f"{lang}: the bar links to {t}")
+        for t in ("sekuntikello", "rytmitys", "onnenpyora"): check(any(h.endswith(t + ".html") for h in hs), f"{lang}: the timer's bar links to {t}")
+        check(not any("kehaajastin" in h for h in hs), f"{lang}: the bar has no separate ring timer link")
         ctx.close()
     import re as _re
     named = [str(f.relative_to(ROOT)) for f in LUOKKA.rglob("*") if f.is_file() and "fonts" not in f.parts

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 19ac10836fb8b7b2
+CONTENT-HASH: 9e4118c2f1fd4424
 
 ## Blocking
 - none
@@ -8,8 +8,11 @@ CONTENT-HASH: 19ac10836fb8b7b2
 - none
 
 ## Checked
-- Delta (inquiry.json, one feedback sentence in activity 7: "15. helmikuuta 2026 ... $142{,}6\,\text{AU}$" replaces "noin $142{,}5\,\text{AU}$"): the text is plain prose with LaTeX number+unit, same form as the neighbouring $143{,}05\,\text{AU}$ and $1\,\text{AU}$; the Finnish date and the thin-space unit are correct.
-- Opened fy1-2-open-ennusta-1280, fy1-2-open-tarkista-1280-1, -2, -3, -4 to see that the layout around the opened stages survived (KaTeX, cards, hint boxes, self-assessment row all intact, no clipping). The changed feedback only shows after the answer is chosen and is not in a capture; judged from source and the neighbouring rendering. No figures changed.
+- Delta (assets/sims/fy1/fy1-2/sim.js only: page-language decimal sign via DEC, the Moon tag's number through tx(), stars near the strip kept dim within 30 px instead of 20 px). No lesson text or figure changed.
+- Opened contact-1 (top, sim 390 px, figures 1-5, worked example).
+- Opened the extra captures at 1280 px: Sun, Sun's edge, Mercury, Saturn, Voyager 2, light pulse (Earth and Moon). Opened at 360 px: Jupiter, Neptune.
+- Labels (scale bar, body name with px size, Gm ruler, the d (km) panel) read clearly on the starfield. The Jupiter bands, Saturn's ring and its shadow, and the Voyager pin with its gold ring read as intended. The Moon tag shows "Kuu, 1,0 px" with the decimal comma in Finnish. The stars near the dashed strip are dim and plain, so nothing there passes for a body.
+- Not opened: Uranus, and the 360 px Sun, Saturn and Voyager captures. They share the layout of the ones opened.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

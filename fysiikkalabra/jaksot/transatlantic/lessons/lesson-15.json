@@ -44,9 +44,9 @@
    "id": "activities",
    "title": "Today's activities",
    "items": [
-    "Read what each editorial role does today, and how to fact-check. Time: $6\\,\\text{min}$.",
-    "Read how to write a headline, a caption and a credit line. Time: $5\\,\\text{min}$.",
-    "Read the permission checklist and the plan for the partner school (or for the reader your teacher names). Time: $4\\,\\text{min}$."
+    "Essential · Read what each editorial role does today, the editorial checklist and how to fact-check. Time: $6\\,\\text{min}$.",
+    "Essential · Read how to write a headline, a caption and a credit line. Time: $5\\,\\text{min}$.",
+    "Essential · Read the permission checklist and the plan for the partner school (or for the reader your teacher names). Time: $4\\,\\text{min}$."
    ],
    "ordered": true,
    "class": "jk-phases",
@@ -82,16 +82,16 @@
      "keeps the time, decides what is changed if two people disagree, and writes the plan on the first line of the document"
     ],
     [
-     "Section editor",
-     "reads the whole section for one category and checks that it answers its question"
+     "Section editor (technical editor)",
+     "reads the whole section for one category, checks that it answers its question and that the method and the units are clear"
     ],
     [
      "Fact-checker",
      "goes through the fact-check list and marks each line yes or not yet"
     ],
     [
-     "Illustrator",
-     "checks pictures and captions, and writes the credit lines"
+     "Illustrator (data visualisation editor)",
+     "checks graphs, pictures and captions, and writes the credit lines"
     ],
     [
      "Copy editor",
@@ -100,9 +100,13 @@
     [
      "Peer reviewer",
      "reads a text from another student and gives one good point and one point to improve"
+    ],
+    [
+     "Interviewer (optional)",
+     "asks a partner or a classmate two or three questions for Across the Atlantic, only with their consent"
     ]
    ],
-   "lead": "These are the roles from Lesson 4. Your team may change the names. A student may have two roles, and the roles may change during the lesson. Everyone also remains the writer of their own section."
+   "lead": "These are the roles from Lesson 4, plus an optional interviewer. Your team may change the names. A student may have two roles, and the roles may change during the lesson. Everyone is also the science writer of their own labelled section."
   },
   {
    "type": "taulukko",
@@ -157,6 +161,60 @@
     ]
    ],
    "open": false
+  },
+  {
+   "type": "taulukko",
+   "id": "editorial-checklist",
+   "title": "Editorial checklist",
+   "caption": "Eight checks before a text is publication-ready",
+   "head": [
+    "Check",
+    "Question",
+    "How to check"
+   ],
+   "rows": [
+    [
+     "Scientific accuracy",
+     "Are the numbers, calculations, units and claims right?",
+     "Fact-check list"
+    ],
+    [
+     "Evidence and sources",
+     "Can every statement be traced to the test record or to a source that you opened?",
+     "Fact-check list"
+    ],
+    [
+     "Readability",
+     "Are the sentences short, and is each technical word explained once?",
+     "Copy editor"
+    ],
+    [
+     "Figures and captions",
+     "Does every figure show its units and have a caption with four parts?",
+     "The four parts in Figure 2 (below)"
+    ],
+    [
+     "Image permissions",
+     "Is every picture your own, or used with permission and a credit line?",
+     "Permission checklist"
+    ],
+    [
+     "Privacy",
+     "Are the text and the pictures free of faces, family names, addresses and other personal details?",
+     "Permission checklist"
+    ],
+    [
+     "AI use",
+     "If an AI tool helped, is there an AI use statement, and did no personal data go into the tool?",
+     "Permission checklist"
+    ],
+    [
+     "Final proofreading",
+     "Has someone read the whole text once more after the last change?",
+     "Read it aloud"
+    ]
+   ],
+   "lead": "Use it on your team's article and on any other piece for the magazine."
   },
   {
    "type": "teksti",
@@ -264,7 +322,7 @@
    "title": "Permissions and ethics",
    "text": [
     "Publishing is a decision about other people, and a student may not be able to give all permissions alone. Check each line of the list below. If an answer is not yet, change the text or leave the item out. The permission itself is held by your teacher and your school; this page does not collect or send anything.",
-    "The place of publication is planned and to be confirmed by the two schools. The course ends with a publication-ready draft, and a student can withdraw their work before it is published."
+    "The place of publication is planned and to be confirmed by the two schools. The course ends with a publication-ready draft, and a student can withdraw their work before it is published. Publishing is a later, planned step that needs your teacher's approval: nothing is published in this lesson."
    ]
   },
   {
@@ -277,7 +335,8 @@
     "Is every picture and every table your own, or does it have a credit line and a link?",
     "Is every sentence in your own words, with a quotation mark and a source where you quote?",
     "Has each author agreed that this text may go forward, and do guardians' permissions exist where the school needs them? Ask your teacher.",
-    "Can the author still change or withdraw the text before publication?"
+    "Can the author still change or withdraw the text before publication?",
+    "If an AI tool helped with the article, does it carry an AI use statement (which tool, what for, how you checked it), as your teacher instructed? Did any name, photo or other personal data go into an AI tool? It must not."
    ],
    "ordered": true,
    "lead": "Answer each with yes or not yet. (Not yet is not a failure: it shows what to change.)"
@@ -325,12 +384,12 @@
    "id": "work-activities",
    "title": "Today's activities, part 2: work",
    "items": [
-    "Roles, plan and prediction: share the roles, write the plan on the first line of the document and write your prediction. Time: $3\\,\\text{min}$.",
-    "Fact-check: go through the fact-check list for the whole article. Time: $12\\,\\text{min}$.",
-    "Edit: improve the headline, one caption and the credit lines, and read your partner's text with the peer review comment. Time: $13\\,\\text{min}$.",
-    "Permissions: go through the permission checklist and fix what is not yet. Time: $5\\,\\text{min}$.",
-    "Partner exchange: a joint session with the partner school, or the asynchronous route. Time: $10\\,\\text{min}$.",
-    "Challenge: draft the final pitch from your Innovation Canvas. Time: $7\\,\\text{min}$."
+    "Essential · Roles, plan and prediction: share the roles, write the plan on the first line of the document and write your prediction. Time: $3\\,\\text{min}$.",
+    "Essential · Fact-check: go through the fact-check list for the whole article. Time: $11\\,\\text{min}$.",
+    "Essential · Edit: improve the headline, one caption and the credit lines, and read your partner's text with the peer review comment. Time: $12\\,\\text{min}$.",
+    "Essential · Permissions and proofreading: go through the permission checklist, fix what is not yet, proofread the text and tick the editorial checklist. Time: $7\\,\\text{min}$.",
+    "Essential · Partner exchange: a joint session with the partner school, or the asynchronous route. Time: $10\\,\\text{min}$.",
+    "Essential · Challenge: draft the final pitch from your Innovation Canvas. Time: $7\\,\\text{min}$."
    ],
    "lead": "Work · $50\\,\\text{min}$. Your task for this part: bring the article to a publication-ready draft and start the pitch.",
    "ordered": true,
@@ -351,7 +410,7 @@
    "title": "What you need",
    "items": [
     "The article from Lesson 13 and your test record, graph and results paragraph (Lessons 8, 9). If your team has a story from Lesson 14, the story too.",
-    "The fact-check list, the permission checklist and the editorial roles of this page.",
+    "The editorial checklist, the fact-check list, the permission checklist and the editorial roles of this page.",
     "Your Innovation Canvas from Lesson 11 and your first $60$-second pitch.",
     "The document your teacher names for the team's text. This page does not save or send anything.",
     "A phone or camera for one picture of the prototype or the screen, with no people in it."
@@ -396,9 +455,10 @@
   {
    "type": "teksti",
    "id": "step4",
-   "title": "Step 4 · Permissions",
+   "title": "Step 4 · Permissions and proofreading",
    "text": [
-    "Go through the permission checklist as a team. The editor-in-chief reads each line, and the team says yes or not yet. Change the text, the picture or the credit for every not yet. If you need a decision that only the teacher can make, write the question for the teacher. Do not ask for permission through this page."
+    "Go through the permission checklist as a team. The editor-in-chief reads each line, and the team says yes or not yet. Change the text, the picture or the credit for every not yet. If you need a decision that only the teacher can make, write the question for the teacher. Do not ask for permission through this page.",
+    "Then the copy editor proofreads the whole text once, and the editor-in-chief goes through the editorial checklist. If you change the text after the partner exchange, proofread the changed part again."
    ]
   },
   {
@@ -408,6 +468,35 @@
    "text": [
     "If your teacher has arranged a joint session with the partner school, it is a live segment of about $10\\,\\text{min}$ (the time is to be confirmed by the schools and your teacher tells you). Show your headline and one caption on a screen. The partner team gives one good point and one point to improve, and you ask one question about their text.",
     "The asynchronous route is always available. Put the headline and the caption in the shared document, and add to your partner's text a comment with the frames of the English table. Ask your partner team to reply within two days. Use it if the call fails, if the time does not fit, or if no joint session was arranged. If no partner reply arrives, ask a team in your class."
+   ]
+  },
+  {
+   "type": "taulukko",
+   "id": "modes",
+   "title": "Three ways to peer-review an article",
+   "lead": "The reader from another team shows you what is clear and what is not. Ask your reviewer to explain your main idea back to you in one sentence. If they cannot, the text needs work.",
+   "caption": "All three end the same way: the team agrees on the final text, and the figures and captions have been improved.",
+   "head": [
+    "Way of working",
+    "What you do",
+    "What you get that you could not get alone"
+   ],
+   "rows": [
+    [
+     "A · Live",
+     "Read your headline, caption and one paragraph in a call. Partners say what they understood and what they would improve.",
+     "You hear at once which sentence was hard to follow."
+    ],
+    [
+     "B · Asynchronous",
+     "Put the text in the shared document. Partners add comments for two days. Agree in writing which changes you make.",
+     "Careful comments on figures and captions, and time to agree on the final version."
+    ],
+    [
+     "C · Local, no partner school",
+     "Swap articles with another team in your class and review them with the same frames. Then agree on the final text with your reviewer.",
+     "A reader who has not seen your work. Their different view of the science is what you came for."
+    ]
    ]
   },
   {
@@ -701,7 +790,7 @@
    "id": "project",
    "title": "How this lesson feeds your project",
    "text": [
-    "The checked article is the team's part of the magazine, and your labelled section and your peer review show what you did. The pitch draft is built from your canvas, and it is the base of the talk you give in Lesson 16. There is no Book Club meeting today; keep reading your book at home."
+    "The checked article is the team's Mission Report in the magazine, and your labelled section and your peer review show what you did. The pitch draft is built from your canvas, and it is the base of the talk you give in Lesson 16. There is no Book Club meeting today; keep reading your book at home."
    ]
   },
   {
@@ -753,6 +842,7 @@
    "blocks": [
     "roles",
     "vocabulary",
+    "editorial-checklist",
     "factcheck",
     "factlist",
     "headlines",
@@ -778,6 +868,7 @@
     "step3",
     "step4",
     "exchange",
+    "modes",
     "further"
    ]
   },

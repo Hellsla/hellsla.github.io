@@ -1,6 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b4c3d625aba2aa9c
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: 36ff3a926783f09d
 
-1. Blocking: none
-2. Checked: Box 1 (after the energy figure): hf < W, electron cannot escape and the energy becomes heat in the metal; exactly as stated in the Key idea paragraph before the figure, one answer, correct physics. Box 2 (after the electronvolt paragraph): 2.0 V gives 2.0 eV; follows directly from the definition of 1 eV just above it (|q| = e, 1 eV = 1.602e-19 J); significant figures consistent. Fences well formed (question, ---, answer), LaTeX valid. Polish: none.
+## Blocking
+None.
+
+## Polish
+- The `prior` line says Planck had hot objects "give off light in energy packets". Planck (1900) quantised the energy exchanged by the emitters, and the review prompt says "energy is exchanged in packets". This is a C-level simplification and leaves no wrong picture, because the unit itself goes on to the photon idea. Matching the prompt's wording would make the two the same.
+
+## Checked
+- I read the diff against origin/main: the `prior` line and the review prompt in inquiry.json. Neither depends on the ★ chapter *When classical physics ran out of answers* any more; it is now only a "go further" pointer.
+- The date (1900) and $E = hf$ are right.
+- The prompt's correct option (a higher $f$ gives a larger packet) is unchanged and still right, and so are the distractors.
+- Nothing else in the unit cites the optional chapter as needed knowledge.

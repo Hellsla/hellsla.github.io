@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 96f159da1b1c4df9
+CONTENT-HASH: c439c9ef5780f5c4
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] sim-390 — the canvas leaves a tall empty gap between the plates and the energy bars at 390 px — tighten the stage height on a phone (shared sim-embed, not a blocker).
+- [Minor] sim canvas, 360/390 px — the white halo under the green field-line shafts reads as a pale streak next to the arrow at small sizes — thin the halo or lower its alpha.
+- [Minor] sim canvas, 390 px — the label \(E\) sits on the first field line just under the plate (the same as before the change) — move it a few px right if the code is touched again.
+- [Minor] sim canvas — the bench gradient is a little darker at the corners; contrast of the labels is still high, so this is only a preference.
 
 ## Checked
-- Delta: the simulation button "Alkuun" -> "Alusta" and the matching howto text in inquiry.json agree; the changed pictures (hero, kentta, tasapotentiaali) were checked in their captures.
-- Opened fy6-12-sim-390 and sim-1280: the buttons, readout, legend and closed boxes are intact, with no clipping. The word is the same in the sim and the Käyttöohje.
-- Opened intro-1280 and fig-1 to fig-5 at 390 px. The opening picture, the gravity and field comparison, the equipotential figure, the energy bars and the V(x) graph are all legible. Force is red, field green and energy orange, and the labels are LaTeX with units.
-- Layout around the changes survived.
+- docs/audits/2026-12-19-sim-grafiikka-fy6/fy6-12-ennen-jalkeen.png (360/390/1280 px, proton at rest, proton on its way, electron with 1000 V and 8 cm), fy6-12-pari-390.png at readable size, fy6-12-koko-360.png, fy6-12-koko-1280.png, review/shots/fy6-12-sim-390.png (current for this hash).
+- Delta: only the drawing style changed. Texts, labels and positions are identical to before. Nothing is clipped or overlapping beyond what was there before, and the F, v and E colours are unchanged (force red, velocity blue, field green, energy orange). The lit balls, soft shadows and bars with gradients keep the contrast. Labels in LaTeX are unchanged. No horizontal overflow at 360 px.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

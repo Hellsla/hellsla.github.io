@@ -91,9 +91,14 @@ new p5((p) => {
   function picture(xTrue, xModel) {
     const { wx, py0, ps, ceil } = G;
     const pw = narrow ? 600 : G.sx, ph = narrow ? G.sy : 400;
-    grect(0, 0, pw, ph, [[246, 241, 230], [255, 255, 255]]);
-    // the ceiling bracket
-    p.noStroke(); p.fill(138, 150, 163); p.rect(wx - 44 * sk, ceil, 88 * sk, 10 * sk, 2);
+    grect(0, 0, pw, ph, [[243, 237, 224], [252, 250, 245], [255, 255, 255]]);
+    const c = p.drawingContext;
+    c.save(); const lg = c.createRadialGradient(wx, py0, 10, wx, py0, 0.75 * ph);   // a soft light on the wall behind the weight
+    lg.addColorStop(0, 'rgba(255,255,255,0.7)'); lg.addColorStop(1, 'rgba(255,255,255,0)'); c.fillStyle = lg; c.fillRect(0, 0, pw, ph); c.restore();
+    // the ceiling bracket: a steel bar, lit from above
+    grect(wx - 44 * sk, ceil, 88 * sk, 10 * sk, [[186, 196, 207], [138, 150, 163], [104, 116, 130]]);
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(1.2 * sk); p.rect(wx - 44 * sk, ceil, 88 * sk, 10 * sk, 2);
+    p.noStroke(); p.fill(31, 41, 51, 26); p.rect(wx - 40 * sk, ceil + 10 * sk, 84 * sk, 3 * sk);          // its shadow on the wall
     p.stroke(...INKC); p.strokeWeight(1.5 * sk);
     for (let j = 0; j < 7; j++) p.line(wx - 40 * sk + j * 13 * sk, ceil, wx - 46 * sk + j * 13 * sk, ceil - 6 * sk);
     // the equilibrium line through the picture
@@ -102,18 +107,36 @@ new p5((p) => {
     p.line(8, yEq, pw - 8, yEq); p.drawingContext.setLineDash([]);
     // the spring from the bracket to the weight's hook
     const hw = 30 * sk, hh = 20 * sk, yc = yEq - xTrue * ps, top = ceil + 10 * sk, bot = yc - hh - 6 * sk;
-    p.noFill(); p.stroke(108, 117, 125); p.strokeWeight(3 * sk); p.beginShape(); p.vertex(wx, top); p.vertex(wx, top + 6 * sk);
     const turns = 18, L = bot - top - 12 * sk;
-    for (let j = 0; j < turns; j++) p.vertex(wx + (j % 2 ? -1 : 1) * 12 * sk, top + 6 * sk + L * (j + 0.5) / turns);
-    p.vertex(wx, bot - 6 * sk); p.vertex(wx, bot); p.endShape();
+    // steel wire: a shadow on the wall, a dark edge, the wire, a glint on the turns that face the light
+    for (const [col, wgt, dx, dy] of [[[31, 41, 51, 26], 3.4 * sk, 4 * sk, 4 * sk], [[66, 76, 88], 4.4 * sk, 0, 0], [[150, 160, 172], 2.4 * sk, 0, 0]]) {
+      p.noFill(); p.stroke(...col); p.strokeWeight(wgt); p.strokeJoin(p.ROUND); p.beginShape(); p.vertex(wx + dx, top + dy); p.vertex(wx + dx, top + 6 * sk + dy);
+      for (let j = 0; j < turns; j++) p.vertex(wx + dx + (j % 2 ? -1 : 1) * 12 * sk, top + 6 * sk + L * (j + 0.5) / turns + dy);
+      p.vertex(wx + dx, bot - 6 * sk + dy); p.vertex(wx + dx, bot + dy); p.endShape();
+    }
+    p.stroke(236, 241, 246, 220); p.strokeWeight(1 * sk);
+    for (let j = 1; j < turns; j += 2) {
+      const ya = top + 6 * sk + L * (j - 0.5) / turns, yb = top + 6 * sk + L * (j + 0.5) / turns;
+      p.line(wx + 7 * sk, ya + (yb - ya) * 0.2 - 0.5 * sk, wx - 7 * sk, ya + (yb - ya) * 0.8 - 0.5 * sk);
+    }
     p.stroke(...INKC); p.strokeWeight(2 * sk); p.line(wx, bot, wx, yc - hh);
-    // the weight
-    p.fill(108, 117, 125); p.stroke(...INKC); p.strokeWeight(2.5 * sk); p.rect(wx - hw, yc - hh, 2 * hw, 2 * hh, 5 * sk);
-    p.noStroke(); p.fill(138, 150, 163); p.rect(wx - hw + 6 * sk, yc - hh + 6 * sk, 2 * hw - 12 * sk, 6 * sk, 3);
+    // the weight: a steel cylinder seen from the side, its shadow on the wall
+    p.noStroke(); p.fill(31, 41, 51, 30); p.rect(wx - hw + 5 * sk, yc - hh + 6 * sk, 2 * hw, 2 * hh, 5 * sk);
+    c.save(); const wg = c.createLinearGradient(wx - hw, 0, wx + hw, 0);
+    [[0, '86,96,108'], [0.3, '176,186,197'], [0.45, '148,159,171'], [0.8, '98,108,120'], [1, '70,80,92']].forEach(([o, q]) => wg.addColorStop(o, `rgb(${q})`));
+    c.fillStyle = wg; c.beginPath(); c.roundRect(wx - hw, yc - hh, 2 * hw, 2 * hh, 5 * sk); c.fill(); c.restore();
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(2.5 * sk); p.rect(wx - hw, yc - hh, 2 * hw, 2 * hh, 5 * sk);
+    p.noStroke(); p.fill(255, 255, 255, 70); p.rect(wx - hw + 6 * sk, yc - hh + 6 * sk, 2 * hw - 12 * sk, 6 * sk, 3);
+    p.fill(31, 41, 51, 40); p.rect(wx - hw + 4 * sk, yc + hh - 7 * sk, 2 * hw - 8 * sk, 4 * sk, 2);
     // the model's marker: a blue triangle pointing at the height the model gives
     const ym = yEq - xModel * ps, tip = wx - hw - 6 * sk;
-    p.fill(...BLUE); p.noStroke(); p.triangle(tip, ym, tip - 16 * sk, ym - 9 * sk, tip - 16 * sk, ym + 9 * sk);
+    p.fill(...BLUE); p.stroke(255); p.strokeWeight(1.5 * sk); p.strokeJoin(p.MITER); p.triangle(tip, ym, tip - 16 * sk, ym - 9 * sk, tip - 16 * sk, ym + 9 * sk);
+    p.strokeJoin(p.ROUND); p.noStroke();
     lab(__('lbl_malli'), tip - 4 * sk, ym - 12 * sk, 'r', BLUE);
+    c.save(); const sh = narrow ? c.createLinearGradient(0, ph, 0, ph + 9 * sk) : c.createLinearGradient(pw, 0, pw + 9, 0);   // the panel's edge: a soft shadow
+    sh.addColorStop(0, 'rgba(31,41,51,0.12)'); sh.addColorStop(1, 'rgba(31,41,51,0)'); c.fillStyle = sh;
+    if (narrow) c.fillRect(0, ph, 600, 9 * sk); else c.fillRect(pw, 0, 9, 400);
+    c.restore();
     p.stroke(220); p.strokeWeight(1);
     if (narrow) p.line(0, ph, 600, ph); else p.line(pw, 0, pw, 400);
   }
@@ -123,6 +146,7 @@ new p5((p) => {
     const { gx0, gx1, gy0, gs, bottom } = G;
     const X = (tt) => gx0 + tt / TMAX * (gx1 - gx0), Y = (x) => gy0 - x * gs;
     const yTop = Y(12), yBot = Y(-12);
+    grect(gx0, yTop, gx1 - gx0, yBot - yTop, [[253, 252, 248], [248, 246, 239]]);                      // the plot area, like graph paper
     p.stroke(...GRID); p.strokeWeight(1.5);
     for (let s = 1; s <= 5; s++) p.line(X(s), yTop, X(s), yBot);
     for (const v of [-10, -5, 5, 10]) p.line(gx0, Y(v), gx1, Y(v));
@@ -139,15 +163,18 @@ new p5((p) => {
     // the time cursor
     p.stroke(...MUTEDC); p.strokeWeight(1.5 * sk); p.drawingContext.setLineDash([5 * sk, 5 * sk]); p.line(X(t), yTop, X(t), yBot); p.drawingContext.setLineDash([]);
     // the model curve
-    p.noFill(); p.stroke(...BLUE); p.strokeWeight(3 * sk); p.beginShape();
-    for (let j = 0; j <= 400; j++) { const tt = TMAX * j / 400; p.vertex(X(tt), Y(Math.max(-12.5, Math.min(12.5, model(P, tt))))); }
-    p.endShape();
+    for (const [col, wgt] of [[[255, 255, 255, 190], 6 * sk], [BLUE, 3 * sk]]) {                       // a pale rim under the curve
+      p.noFill(); p.stroke(...col); p.strokeWeight(wgt); p.beginShape();
+      for (let j = 0; j <= 400; j++) { const tt = TMAX * j / 400; p.vertex(X(tt), Y(Math.max(-12.5, Math.min(12.5, model(P, tt))))); }
+      p.endShape();
+    }
     // the simulated measurement points
     const r = (narrow ? 4.5 : 3.6) * sk;
     for (const [ti, xi] of pts) { p.fill(...INKC); p.stroke(255); p.strokeWeight(1.5 * sk); p.circle(X(ti), Y(xi), 2 * r); }
     // where the weight and the model are now
-    p.noFill(); p.stroke(...INKC); p.strokeWeight(2 * sk); p.circle(X(t), Y(xTrue), 14 * sk);
-    p.noStroke(); p.fill(...BLUE); p.circle(X(t), Y(Math.max(-12.5, Math.min(12.5, xModel))), 9 * sk);
+    p.noFill(); p.stroke(255, 255, 255, 200); p.strokeWeight(4.4 * sk); p.circle(X(t), Y(xTrue), 14 * sk);
+    p.stroke(...INKC); p.strokeWeight(2 * sk); p.circle(X(t), Y(xTrue), 14 * sk);
+    p.stroke(255); p.strokeWeight(1.5 * sk); p.fill(...BLUE); p.circle(X(t), Y(Math.max(-12.5, Math.min(12.5, xModel))), 9 * sk);
   }
 
   // every canvas text: its ink box pushed to simState.labels (canvas coordinates)

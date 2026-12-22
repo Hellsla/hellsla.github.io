@@ -89,26 +89,37 @@ new p5((p) => {
   function scene(s, fh) {
     const X = (r) => CX + r * SC, Y = (z) => Y0 - z * SC, yr = Y(s.z);
     // table, pad and phone (behind the field lines)
+    const c = p.drawingContext, rgb = (q) => `rgb(${q.map((v) => Math.max(0, Math.min(255, Math.round(v)))).join(',')})`;
     p.noStroke(); p.fill(...GRIDC); p.rect(0, Y0 + 34, 372, 400 - Y0 - 34);
-    p.stroke(...INKC); p.strokeWeight(2);
-    p.fill(...ALU); p.rect(X(-46), Y0 - 6, 92 * SC, 34, 8);
-    p.fill(...IRONC); p.rect(X(-40), yr - 30, 80 * SC, 26, 6);
+    c.save();
+    c.fillStyle = 'rgba(120,100,70,0.45)'; c.fillRect(0, Y0 + 34, 372, 1.2);                     // the table's edge and the pad's soft shadow on it
+    c.save(); c.translate(CX, Y0 + 35); c.scale(1, 0.04); const sh = c.createRadialGradient(0, 0, 4, 0, 0, 56 * SC);
+    sh.addColorStop(0, 'rgba(40,30,15,0.34)'); sh.addColorStop(1, 'rgba(40,30,15,0)'); c.fillStyle = sh; c.beginPath(); c.arc(0, 0, 56 * SC, 0, 2 * Math.PI); c.fill(); c.restore();
+    c.strokeStyle = rgb(INKC); c.lineWidth = 2;
+    const pg = c.createLinearGradient(0, Y0 - 6, 0, Y0 + 28); pg.addColorStop(0, rgb(ALU.map((q) => q + 30))); pg.addColorStop(0.5, rgb(ALU)); pg.addColorStop(1, rgb(ALU.map((q) => q * 0.8)));   // the pad: satin aluminium
+    c.fillStyle = pg; c.beginPath(); c.roundRect(X(-46), Y0 - 6, 92 * SC, 34, 8); c.fill(); c.stroke();
+    const hg = c.createLinearGradient(0, yr - 30, 0, yr - 4); hg.addColorStop(0, rgb(IRONC.map((q) => q + 26))); hg.addColorStop(0.5, rgb(IRONC)); hg.addColorStop(1, rgb(IRONC.map((q) => q * 0.82)));   // the phone: its body in section
+    c.fillStyle = hg; c.beginPath(); c.roundRect(X(-40), yr - 30, 80 * SC, 26, 6); c.fill(); c.stroke();
+    c.strokeStyle = 'rgba(255,255,255,0.55)'; c.lineWidth = 1.3; c.lineCap = 'round';
+    c.beginPath(); c.moveTo(X(-46) + 9, Y0 - 2.6); c.lineTo(X(46) - 9, Y0 - 2.6); c.moveTo(X(-40) + 7, yr - 26.6); c.lineTo(X(40) - 7, yr - 26.6); c.stroke();
+    c.restore();
     // field lines, clipped to the scene
     p.drawingContext.save(); p.drawingContext.beginPath(); p.drawingContext.rect(6, 40, 360, 300); p.drawingContext.clip();
     const phiRx = s.phi0 / 1e6 / (N1 * I0);
     p.noFill();
     for (const L of lines) {
       const through = L.lv < phiRx;
-      p.stroke(...FIELDC, through ? 255 : 85); p.strokeWeight(through ? 2.5 : 1.5);
-      for (const sg of [1, -1]) { p.beginShape(); for (const [r, z] of L.pts) p.vertex(CX + sg * r * SC, Y(z)); p.endShape(); }
+      for (const [al, w] of through ? [[44, 7], [255, 2.5]] : [[85, 1.5]]) {                      // the lines through the receiver glow
+        p.stroke(...FIELDC, al); p.strokeWeight(w);
+        for (const sg of [1, -1]) { p.beginShape(); for (const [r, z] of L.pts) p.vertex(CX + sg * r * SC, Y(z)); p.endShape(); }
+      }
     }
     p.drawingContext.restore();
     // upward arrowhead on the axis line: the field points up through the middle at this instant
     p.noStroke(); p.fill(...FIELDC); p.triangle(CX, Y0 - 46, CX - 7, Y0 - 33, CX + 7, Y0 - 33);
     // transmitter coil: current into the page on the right (×), out of it on the left (•)
     wire(X(s.R1), Y0, true); wire(X(-s.R1), Y0, false);
-    p.stroke(...INKC); p.strokeWeight(1.5); p.fill(...COPPERC);
-    p.circle(X(R2), yr, 11); p.circle(X(-R2), yr, 11);
+    for (const wx of [X(R2), X(-R2)]) copper(wx, yr, 5.5);
     // the distance z beside the phone
     const xd = X(48);
     p.stroke(...INKC); p.strokeWeight(1.5);
@@ -121,11 +132,18 @@ new p5((p) => {
   }
 
   function wire(x, y, into) {
-    p.stroke(...INKC); p.strokeWeight(1.5); p.fill(...COPPERC); p.circle(x, y, 15);
+    copper(x, y, 7.5);
     p.stroke(255); p.strokeWeight(2.5);
     if (into) { p.line(x - 4, y - 4, x + 4, y + 4); p.line(x - 4, y + 4, x + 4, y - 4); }
     else { p.noStroke(); p.fill(255); p.circle(x, y, 5); }
     p.noFill(); p.stroke(...CURC); p.strokeWeight(2); p.circle(x, y, 19);
+  }
+
+  // a wire in cross-section: round copper, lit from the upper left
+  function copper(x, y, r) {
+    const c = p.drawingContext; c.save(); const g = c.createRadialGradient(x - 0.35 * r, y - 0.4 * r, 0.1 * r, x, y, r);
+    g.addColorStop(0, 'rgb(246,190,140)'); g.addColorStop(0.5, `rgb(${COPPERC.join(',')})`); g.addColorStop(1, `rgb(${COPPERC.map((q) => Math.round(q * 0.72)).join(',')})`);
+    c.fillStyle = g; c.strokeStyle = `rgb(${INKC.join(',')})`; c.lineWidth = 1.5; c.beginPath(); c.arc(x, y, r, 0, 2 * Math.PI); c.fill(); c.stroke(); c.restore();
   }
 
   // --- e0 against z for the chosen transmitter coil, the current distance marked ---
@@ -145,10 +163,15 @@ new p5((p) => {
     lab('$0$', GX0 - 9, GY0 + 8 + fh, 'r', fh, MUTEDC);
     lab('$e_0\\ (\\text{V})$', GX0 - 8, GY1 - 30, 'l', fh, INKC);
     lab('$z\\ (\\text{mm})$', 596, GY0 + 22 + 1.9 * fh, 'r', fh, INKC);
-    p.noFill(); p.stroke(...INKC); p.strokeWeight(3); p.beginShape();
-    for (let z = 3; z <= 40; z += 0.5) p.vertex(GX(z), GY(Math.min(5, e0Of(s.R1, z))));
-    p.endShape();
-    p.stroke(255); p.strokeWeight(2); p.fill(...INKC); p.circle(GX(s.z), GY(Math.min(5, s.e0)), 13);
+    for (const [al, w] of [[30, 8.5], [255, 3]]) {                                              // a soft glow under the curve
+      p.noFill(); p.stroke(...INKC, al); p.strokeWeight(w); p.strokeJoin(p.ROUND); p.beginShape();
+      for (let z = 3; z <= 40; z += 0.5) p.vertex(GX(z), GY(Math.min(5, e0Of(s.R1, z))));
+      p.endShape();
+    }
+    const dx = GX(s.z), dy = GY(Math.min(5, s.e0));
+    p.noStroke(); p.fill(...INKC, 36); p.circle(dx, dy, 30);
+    p.stroke(255); p.strokeWeight(2); p.fill(...INKC); p.circle(dx, dy, 13);
+    p.noStroke(); p.fill(255, 255, 255, 150); p.circle(dx - 1.8, dy - 1.8, 3.6);
   }
 
   // every canvas text: drawn and its ink box pushed to simState.labels (canvas coordinates)
