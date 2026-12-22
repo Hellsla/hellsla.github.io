@@ -142,7 +142,7 @@ new p5((p) => {
     // eddy-current rings in the wall below and above the magnet, their width the braking force (Lenz: below the
     // current is anticlockwise seen from above, above it clockwise)
     if (running && st.Fj > 1e-4) {
-      const wgt = 1 + 3.5 * Math.min(1, st.Fj / (M * g));
+      const wgt = 1 + (m.putki === 'rako' ? 1.5 : 3.5) * Math.min(1, st.Fj / (M * g));
       const draw = m.putki === 'rako' ? slitRings : ring;
       draw(yc + hh / 2 + 10, wgt, 1); draw(yc - hh / 2 - 10, wgt, -1);
     }
@@ -157,7 +157,7 @@ new p5((p) => {
   }
   function slitRings(yr, wgt) {            // the slit breaks the loop: only small loops inside each wall
     if (yr < TOP + 4 || yr > BOT - 4) return;
-    p.noFill(); p.stroke(...VIOLET); p.strokeWeight(Math.min(wgt, 2.5));
+    p.noFill(); p.stroke(...VIOLET); p.strokeWeight(wgt);
     for (const dx of [-13, 13]) p.ellipse(CX + dx, yr, 14, 10);
   }
   function ring(yr, wgt, dir) {
