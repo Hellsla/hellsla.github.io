@@ -2,7 +2,7 @@
 
 Suunnitelma: `../2026-12-04-esitietokartta-suunnitelma.md`. Hyväksyntätaulukko (vanhat ja uudet rivit sanatarkasti,
 fi, en, fi-easy): [`rivit.md`](rivit.md). Lyhyt taulukko pelkistä uusista
-riveistä: [`opettajalle.md`](opettajalle.md). Uudet rivit eivät ole hyväksyttyjä ennen B-riviä mainissa.
+riveistä: [`opettajalle.md`](opettajalle.md). Hyväksytty: B 567.
 
 ## Mitä muuttui
 
@@ -31,14 +31,14 @@ Otsikko *Pohjatiedot* ja merkki "Matematiikka" ovat jo hyväksyttyjä (B 235). P
   `test_physics_phrases.py` ja `reviews.py verify` läpi.
 - Kuvat (fy4-5, avattu lohko): [390 px](fy4-5-pohjatiedot-390.png) · [1280 px](fy4-5-pohjatiedot-1280.png).
   Paikallista `check_layout.py`-ajoa ei tehty, CI ajaa sen.
-- **en ja fi-easy eivät ole katselmoituja** (`stale`), ks. avoin päätös 3.
+- en ja fi-easy: hyväksytty teksti (B 567), siirrot kirjattu; `reviews.py verify` läpi.
 
 Aiemmin listatut pienet huomiot (fy4-4, 5, 7, 12, 13, 14) korjattiin kolmella kielellä. Kierros 3 (tiede,
 pedagogia) ja korjattujen lukujen visuaalinen katselmointi: PASS.
 
-**Opettajan hyväksyntä (B 567, koordinaattorin välittämä; kirjaus mainiin PR:ssä #1759):** 66 riviä kolmella
-kielellä kahdella tarkennuksella, jotka on tehty: fy4-5:n trigonometriarivi (fi, en) ja fy4-13:n liikeyhtälörivi
-(en). fy4-13:n valinnaista huomiota ei muuteta. `approve-text` en ja fi-easy tehdään, kun B 567 on mainissa.
+**Opettajan hyväksyntä: B 567** (`docs/hyvaksynnat.md`): 66 riviä kolmella kielellä kahdella tarkennuksella, jotka on
+tehty (fy4-5:n trigonometriarivi fi ja en, fy4-13:n liikeyhtälörivi en). `approve-text` en ja fi-easy tehty kaikille
+17 luvulle (`docs/teacher-text.tsv`), siirrot `review/carry.tsv`:ssä; kaikki kolme kieltä ovat katselmoituja.
 
 Korjaamatta jääneet pienet huomiot: fy4-7:n liike-energiarivi kertoo tuloksen (pedagogia); "Matematiikka"-merkki
 rivittyy pitkän otsikon alle (jaettu CSS).
@@ -47,8 +47,8 @@ rivittyy pitkän otsikon alle (jaettu CSS).
 
 1. fy4-16: tehty (ks. yllä).
 2. Vanhat `inquiry.json`-rivit jäävät paikalleen (`test_needs.py` vaatii ne; poisto PR 11:ssä).
-3. Kaikki kolme kieltä opettajalle; B-rivin jälkeen `reviews.py approve-text <id> --lang en|fi-easy`. Siihen asti
-   en- ja fi-easy-sivut ovat `stale` ja jäisivät pois sivustolta, joten PR:ää ei yhdistetä ennen sitä.
+3. Kaikki kolme kieltä opettajalle: hyväksytty (B 567), `approve-text` tehty. Yhdistämisjärjestys FY4:ssä:
+   #1725, #1750, #1755.
 
 ## Pilotti opetti (PR 4–10)
 
