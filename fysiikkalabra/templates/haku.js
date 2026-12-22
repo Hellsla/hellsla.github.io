@@ -88,7 +88,7 @@
   /* ---- ranking (haku.py _word_score, _score, search) ---- */
   function wordScore(raw, st, row, weight) {
     var a = (row.a || "").split(" ").filter(Boolean), b = (row.b || "").split(" ").filter(Boolean), y = row.y || [];
-    if (len(raw) === 1) return y.indexOf(raw) !== -1 ? 60 : 0;
+    if (len(raw) === 1) return y.indexOf(raw) !== -1 ? 60 : (row.z || []).indexOf(raw) !== -1 ? 40 : 0;
     if (a.indexOf(st) !== -1) return 100 * weight;
     var starts = function (x) { return x.startsWith(st); };
     if (a.some(starts) || words(plain(row.n || "")).some(function (w) { return w.startsWith(raw); })) return 60 * weight;
@@ -103,12 +103,11 @@
     for (var i = 0; i < terms.length; i++) {
       var raw = terms[i][0], st = terms[i][1];
       var best = wordScore(raw, st, row, 1);
-      var key = len(raw) === 1 ? raw : st;
-      if (Object.prototype.hasOwnProperty.call(syn, key)) syn[key].forEach(function (alt) { best = Math.max(best, wordScore(alt, alt, row, 0.8)); });
+      if (len(raw) > 1 && Object.prototype.hasOwnProperty.call(syn, st)) syn[st].forEach(function (alt) { best = Math.max(best, wordScore(alt, alt, row, 0.8)); });
       if (Object.prototype.hasOwnProperty.call(fuzzy, st)) fuzzy[st].forEach(function (alt) { best = Math.max(best, wordScore(alt, alt, row, 0.5)); });
       if (!best) return 0;
       total += best;
-      if (a.indexOf(st) !== -1 || (len(raw) === 1 && (row.y || []).indexOf(raw) !== -1)) inTitle++;
+      if (a.indexOf(st) !== -1 || (len(raw) === 1 && ((row.y || []).indexOf(raw) !== -1 || (row.z || []).indexOf(raw) !== -1))) inTitle++;
     }
     var n = terms.length;
     if (inTitle === n) total += 40;

@@ -157,6 +157,112 @@
    "q": "paine",
    "first": "fy3-4.html",
    "k": 10
+  },
+  {
+   "lang": "fi",
+   "q": "ρ",
+   "first": "fy1-7.html"
+  },
+  {
+   "lang": "fi",
+   "q": "rho",
+   "first": "fy1-7.html"
+  },
+  {
+   "lang": "fi",
+   "q": "λ",
+   "in_top": [
+    "fy5-10.html"
+   ],
+   "k": 6
+  },
+  {
+   "lang": "fi",
+   "q": "lambda",
+   "in_top": [
+    "fy5-10.html"
+   ],
+   "k": 6
+  },
+  {
+   "lang": "fi",
+   "q": "μ",
+   "in_top": [
+    "fy4-6.html"
+   ],
+   "k": 3
+  },
+  {
+   "lang": "fi",
+   "q": "Φ",
+   "first": "fy7-5.html"
+  },
+  {
+   "lang": "fi",
+   "q": "η",
+   "first": "fy2-4.html"
+  },
+  {
+   "lang": "fi",
+   "q": "ε",
+   "in_top": [
+    "fy3-11.html"
+   ],
+   "k": 6
+  },
+  {
+   "lang": "fi",
+   "q": "Δ",
+   "in_top": [
+    "fy2-3.html"
+   ],
+   "k": 6
+  },
+  {
+   "lang": "fi",
+   "q": "E",
+   "in_top": [
+    "fy2-3.html"
+   ],
+   "k": 6
+  },
+  {
+   "lang": "fi",
+   "q": "B",
+   "in_top": [
+    "fy7-3.html"
+   ],
+   "k": 6
+  },
+  {
+   "lang": "fi",
+   "q": "p",
+   "in_top": [
+    "fy3-4.html",
+    "fy4-9.html"
+   ],
+   "k": 8
+  },
+  {
+   "lang": "fi",
+   "q": "Q",
+   "in_top": [
+    "fy3-7.html"
+   ],
+   "k": 8
+  },
+  {
+   "lang": "fi",
+   "q": "resistiivisyys",
+   "in_top": [
+    "fy6-3.html#selita"
+   ],
+   "k": 3
+  },
+  {
+   "lang": "fi",
+   "q": "tiheys",
+   "first": "fy1-7.html"
   }
  ]
 }

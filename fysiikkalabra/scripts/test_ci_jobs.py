@@ -48,6 +48,28 @@ def jobs_of(text):
     return out
 
 
+def workflow_errors(text):
+    """Why a workflow file would not parse (GitHub then runs no job at all). With PyYAML the file is parsed; CI's Python has none,
+    so an unquoted `name:` holding ': ' (the mistake that happened) is also looked for by line, outside `run: |` blocks."""
+    out, block = [], None
+    for n, l in enumerate(text.split("\n"), 1):
+        indent = len(l) - len(l.lstrip())
+        if block is not None:
+            if not l.strip() or indent > block: continue
+            block = None
+        m = re.match(r"^(\s*(?:- )?)[\w-]+:\s+[|>][+-]?\s*$", l)
+        if m: block = len(m.group(1)); continue
+        m = re.match(r"^\s*(?:- )?name:\s+([^\"'{|>\[].*)$", l)
+        if m and re.search(r": |:$", m.group(1).split(" #")[0]): out.append(f"line {n}: unquoted ': ' in a name")
+    try:
+        import yaml
+    except ImportError:
+        return out
+    try: yaml.safe_load(text)
+    except yaml.YAMLError as e: out.append(str(e).replace("\n", " "))
+    return out
+
+
 def commands(job_lines):
     """The commands of a job's `run:` steps, in order (see the docstring)."""
     out, i = [], 0
@@ -301,6 +323,13 @@ check("deploy: the deploy's `site` is uploaded by the site job on every push run
 D = (HERE.parents[1] / ".github/workflows/ruukkilabra-deploy.yml").read_text()
 check("deploy: publishes the `site` artifact of the run's own head_sha after a passed run (a scoped run's site is whole)", "workflow_run.head_sha" in D and "name: site" in D and "conclusion == 'success'" in D and "event != 'pull_request'" in D)
 check("the deploy workflow never cancels a deploy that is running", "cancel-in-progress: false" in (HERE.parents[1] / ".github/workflows/ruukkilabra-deploy.yml").read_text())
+
+# an invalid workflow file never runs, so this test cannot save it in CI: run it before pushing a workflow change (work queue 102.3)
+BAD = "jobs:\n  a:\n    steps:\n      - name: the index (work queue 86.1): cases\n        run: x\n"
+check("yaml: a step name with an unquoted ': ' is found", workflow_errors(BAD) != [], "not found")
+check("yaml: a quoted name and a run block with ': ' pass", workflow_errors('jobs:\n  a:\n    steps:\n      - name: "x: y"\n        run: |\n          echo name: a: b\n') == [], str(workflow_errors('jobs:\n  a:\n    steps:\n      - name: "x: y"\n        run: |\n          echo name: a: b\n')))
+for f in sorted(WF.parent.glob("*.yml")):
+    check(f"yaml: {f.name} parses", workflow_errors(f.read_text(encoding="utf-8")) == [], str(workflow_errors(f.read_text(encoding="utf-8"))))
 
 print(f"\n{passed} passed, {failed} failed")
 sys.exit(1 if failed else 0)

@@ -12,7 +12,7 @@ focus of the search field (the mixer's `write_shards` pattern). Format version 1
    "r": [row, ...]}                          rows in curriculum order: modules, chapters, then concepts, formulas, simulations, pages
 
   row = {"t": type, "n": title, "c": module code, "h": href, "v": [stage ids], "a": primary stems, "b": secondary stems,
-         "y": symbols, "u": [chapter ids], "x": first formula in LaTeX}      (only the keys that apply)
+         "y": symbols, "z": symbols of a chapter's formulas, "u": [chapter ids], "x": first formula in LaTeX}      (only the keys that apply)
   type  m module or course page · l chapter or FY9 unit · k concept · f formula · s simulation · p other page
 
 A chapter row's actions are its `v` stages, each an anchor of the chapter's own page (`<h>#<stage id>`); a concept's
@@ -27,7 +27,8 @@ solutions, YTL material, YO tasks.
 
 Relevance (`search`, the reference the interface of 86.2 copies; `scripts/haku_golden.json` holds the cases both run):
 a query word matches a row when its stem equals a stem of the row's title (100), starts the title's stem or word (60),
-equals a stem of the secondary words (30), starts one (15); the prefix is the query's whole stem, so paino does not find paine and pain finds both, or, for one character, is one of the row's symbols (60).
+equals a stem of the secondary words (30), starts one (15); the prefix is the query's whole stem, so paino does not find paine and pain finds both, or, for one character, is one of the row's symbols (60) or of its formulas' symbols (40),
+never a word through a synonym.
 All words must match. Every query word in the title +40, the title exactly the query +25, the query starting the title +15; a
 type adds a bonus (chapter 60, module 50, concept 15, formula 10, simulation 8, page 5), so a chapter with the word in its
 title is above the concept of that name, which is above a chapter that only mentions it. Synonyms count 0,8 times. With no result at
@@ -210,6 +211,14 @@ def build_index(lang, src):
     def anchored(cid, stage):
         return f"{cid}.html#{stage}" if stage in stg.get(cid, ()) else f"{cid}.html"
 
+    def formula_symbols(forms):
+        return list(dict.fromkeys(s for f in forms for s in symbols(f)))
+    of_chapter = {}                                             # chapter or unit id -> the symbols of the formulas that link it
+    for m in src.get("formulas", ()):
+        for e in m["entries"]:
+            for _, h in e["links"]:
+                if h.endswith(".html"):
+                    of_chapter[h[:-5]] = list(dict.fromkeys(of_chapter.get(h[:-5], []) + formula_symbols(e["forms"])))
     for code, title, chapters in src["modules"]:
         add(rows, {"t": "m", "n": title, "c": code, "h": f"{code}.html", "a": " ".join(stems(code + " " + title, lang))})
     for code, title, h in src.get("local", ()):
@@ -221,11 +230,11 @@ def build_index(lang, src):
             for part in (src["learn"].get(cid, ()), src["acts"].get(cid, ()), [src["example"].get(cid, "")], src["gloss"].get(cid, ())):
                 sec += stems(" ".join(part), lang)
             prim = stems(title, lang)
-            add(rows, {"t": "l", "n": title, "c": code, "h": f"{cid}.html", "v": acts_of(cid), "a": " ".join(prim), "y": [x for m in MATH.findall(title) for x in symbols(m.strip("$"))],
+            add(rows, {"t": "l", "n": title, "c": code, "h": f"{cid}.html", "v": acts_of(cid), "a": " ".join(prim), "y": [x for m in MATH.findall(title) for x in symbols(m.strip("$"))], "z": of_chapter.get(cid),
                        "b": " ".join(dict.fromkeys(s for s in sec if s not in prim))})
     for uid, title, h in src.get("units", ()):
         code = uid.split("-")[0].upper()
-        add(rows, {"t": "l", "n": title, "c": code, "h": h, "v": [s for s in ACTIONS if s in stg.get(uid, ())], "a": " ".join(stems(title, lang))})
+        add(rows, {"t": "l", "n": title, "c": code, "h": h, "v": [s for s in ACTIONS if s in stg.get(uid, ())], "a": " ".join(stems(title, lang)), "z": of_chapter.get(uid)})
     chapter_title = {cid: t for _, _, cs in src["modules"] for cid, t in cs}
     seen = set()
     for c in src.get("cards", ()):
@@ -249,10 +258,7 @@ def build_index(lang, src):
             links = [h for _, h in e["links"] if h.endswith(".html") and h[:-5] in chapter_title or h.endswith(".html") and h[:-5] in stg]
             if not links: continue
             cids = [h[:-5] for h in links]
-            sy = []
-            for f in e["forms"]:
-                for s in symbols(f):
-                    if s not in sy: sy.append(s)
+            sy = formula_symbols(e["forms"])
             add(rows, {"t": "f", "n": cap(e["name"]), "c": m["code"], "h": anchored(cids[0], THEORY), "u": cids, "y": sy, "x": e["forms"][0] if e["forms"] else "",
                        "a": " ".join(stems(e["name"], lang)), "b": " ".join(stems(tw.get("f", ""), lang))})
     for m in src.get("sims", ()):
@@ -379,8 +385,8 @@ def query_terms(q, lang):
 def _word_score(raw, st, row, syn_weight=1.0):
     """The best score of one query word against a row, or 0."""
     a, b, y = row.get("a", "").split(), row.get("b", "").split(), row.get("y", ())
-    if len(raw) == 1:
-        return 60 if raw in y else 0
+    if len(raw) == 1:                                        # a symbol: the row's own symbols only, its formulas' after its title's
+        return 60 if raw in y else 40 if raw in row.get("z", ()) else 0
     if st in a: return 100 * syn_weight
     lo = st
     if any(x.startswith(lo) for x in a) or any(w.startswith(raw) for w in words(plain(row.get("n", "")))): return 60 * syn_weight
@@ -394,13 +400,13 @@ def _score(row, terms, syn, fuzzy):
     a = row.get("a", "").split()
     for raw, st in terms:
         best = _word_score(raw, st, row)
-        for alt in syn.get(raw if len(raw) == 1 else st, ()):
+        for alt in syn.get(st, ()) if len(raw) > 1 else ():   # a symbol is never widened to words that name it
             best = max(best, _word_score(alt, alt, row, 0.8))
         for alt in fuzzy.get(st, ()):
             best = max(best, _word_score(alt, alt, row, 0.5))
         if not best: return 0
         total += best
-        in_title += st in a or (len(raw) == 1 and raw in row.get("y", ()))
+        in_title += st in a or (len(raw) == 1 and (raw in row.get("y", ()) or raw in row.get("z", ())))   # a chapter's formulas count: chapter before formula
     n = len(terms)
     if in_title == n: total += 40
     if a and len(a) == n and in_title == n: total += 25          # the title is exactly the query
