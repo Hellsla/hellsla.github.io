@@ -16,20 +16,25 @@
 // the ready-made diagram is one choice away. While an experiment has locked a control the diagram is the ready-made one.
 // Every canvas text goes through lab(), which pushes its ink box to simState.labels. p5.js 1.9 instance mode.
 new p5((p) => {
-  const g = 9.81, S = 0.34;                                              // m/s², px per newton in the force diagram
-  const GROUND = 262, SLED = { x: 150, w: 92, h: 30 };                   // situation: ice level, sled position and size
-  const D = { x: 468, y: 228, w: 90, h: 34 };                            // force diagram: the sled's rectangle (centre, size)
+  const g = 9.81, GROUND = 262, SLED = { x: 150, w: 92, h: 30 };         // m/s²; situation: ice level, sled position and size
+  // two layouts in sketch coordinates (canvas 600 wide): side by side, and on a narrow screen the situation above the force
+  // diagram, which then has the full width and longer arrows, so the labels and the five grips stay apart.
+  // sw, sh: the situation picture; panel: the diagram's sheet; d: the sled's rectangle in it (centre, size); s: px per newton
+  const WIDE = { h: 400, sw: 330, sh: 400, sled: 150, s: 0.34, panel: { x: 338, y: 0, w: 262, h: 400 }, d: { x: 468, y: 228, w: 90, h: 34 }, nx: 14, fx: 26, ly: 0 };
+  const STACK = { h: 830, sw: 600, sh: 330, sled: 300, s: 0.5, panel: { x: 0, y: 330, w: 600, h: 500 }, d: { x: 300, y: 630, w: 130, h: 48 }, nx: 28, fx: 36, ly: 14 };
+  let G_ = WIDE, S = G_.s, D = G_.d;
   const RED = [201, 42, 42], BLUE = [25, 113, 194], INKC = [31, 41, 51];
   let btn, slF, slA, lF, lA, selTapa, selM, cbKomp, selSpeed, readout;
   let selKuvio, btnCheck, result, built = [], verdict = null, shown = null;
   // the palette of the build mode: where each arrow starts on the sled, and the direction it has when it is added (never the right one)
-  const PANEL = { x0: 350, x1: 592, y0: 40, y1: 392 }, STEP_A = 15, STEP_F = 10, MIN_F = 30, NEW_F = 150;
+  const free = () => ({ x0: G_.panel.x + 12, x1: G_.panel.x + G_.panel.w - 8, y0: G_.panel.y + 40, y1: G_.panel.y + G_.panel.h - 8 });   // where a grip may be
+  const STEP_A = 15, STEP_F = 10, MIN_F = 30, NEW_F = 150;
   const PALETTE = [
     { id: 'G', key: 'p_paino', sym: '$\\overline{G}$', at: () => [D.x, D.y], a0: () => 180 },
-    { id: 'N', key: 'p_tuki', sym: '$\\overline{N}$', at: () => [D.x - 14, D.y + D.h / 2], a0: () => 240 },
+    { id: 'N', key: 'p_tuki', sym: '$\\overline{N}$', at: () => [D.x - G_.nx, D.y + D.h / 2], a0: () => 240 },
     { id: 'F', key: 'p_naru', sym: '$\\overline{F}$', at: (push) => [D.x + (push ? -1 : 1) * D.w / 2, D.y - D.h / 2], a0: (push) => (push ? 270 : 90) },
-    { id: 'Fmu', key: 'p_kitka', sym: '$\\overline{F}_\\mu$', at: () => [D.x + 26, D.y + D.h / 2], a0: () => 300 },
-    { id: 'L', key: 'p_liike', sym: null, at: () => [D.x + D.w / 2, D.y], a0: () => 0 },
+    { id: 'Fmu', key: 'p_kitka', sym: '$\\overline{F}_\\mu$', at: () => [D.x + G_.fx, D.y + D.h / 2], a0: () => 300 },
+    { id: 'L', key: 'p_liike', sym: null, at: () => [D.x + D.w / 2, D.y + G_.ly], a0: () => 0 },
   ];
   const plain = (t) => t.replace(/\$[^$]*\$/g, '').replace(/\s+/g, ' ').trim();   // a palette text without its symbol: a handle's name for a screen reader
   const building = () => selKuvio && selKuvio.value() === 'itse';
@@ -37,7 +42,7 @@ new p5((p) => {
   const vecOf = (b) => [b.F * Math.cos(b.ang * Math.PI / 180), b.F * Math.sin(b.ang * Math.PI / 180)];   // newtons, x right, y up
   // the free end of a built arrow on the canvas: its tip, or its tail when the arrow ends at its point of application (a push)
   const freeEnd = (b) => { const [x, y] = b.def.at(pushing()), v = vecOf(b), s = b.id === 'F' && pushing() ? -S : S; return [x + v[0] * s, y - v[1] * s]; };
-  const inPanel = (b) => { const [x, y] = freeEnd(b); return x >= PANEL.x0 && x <= PANEL.x1 && y >= PANEL.y0 && y <= PANEL.y1; };
+  const inPanel = (b) => { const [x, y] = freeEnd(b); const P = free(); return x >= P.x0 && x <= P.x1 && y >= P.y0 && y <= P.y1; };
   const setArrow = (b, ang, F) => {
     b.ang = ((Math.round(ang / STEP_A) * STEP_A) % 360 + 360) % 360;
     b.F = Math.max(MIN_F, Math.round(F / STEP_F) * STEP_F);
@@ -125,6 +130,8 @@ new p5((p) => {
   };
 
   p.draw = () => {   // the speed select scales simulated time, so it changes only the pace
+    const want = (document.getElementById('sim-root').clientWidth || 600) < 520 ? STACK : WIDE;
+    if (want !== G_) { G_ = want; S = G_.s; D = G_.d; SLED.x = G_.sled; p.resizeCanvas(600, G_.h); }
     const f = forces();
     if (running) { const dt = Math.min(p.deltaTime, 100) / 1000 * Number(selSpeed.value()); v = Math.min(v + f.a * dt, 12); scroll = (scroll + v * dt * 40) % 60; }
     lF.html(__('voima', { F: tx(f.F, 0) })); lA.html(__('kulma', { a: tx(f.al * 180 / Math.PI, 0) }));
@@ -157,29 +164,34 @@ new p5((p) => {
   // --- the situation picture: sky, ice with moving marks, the sled, the rope or handle, the velocity beside the sled ---
   function situation(f, fh) {
     const c = p.drawingContext;
-    grect(0, 0, 330, GROUND, [[168, 206, 242], [212, 232, 250], [242, 248, 255]], false, 0);
+    const sw = G_.sw, fx = sw / 330;
+    grect(0, 0, sw, GROUND, [[168, 206, 242], [212, 232, 250], [242, 248, 255]], false, 0);
     p.noStroke();
     for (const [x, y, u] of [[226, 60, 0.8], [96, 92, 0.6]]) {              // clouds: a flat base and three lobes each
+      p.push(); p.translate(x * (fx - 1), 0);
       p.fill(255, 255, 255, 210); p.ellipse(x, y, 54 * u, 13 * u); p.ellipse(x - 12 * u, y - 5 * u, 24 * u, 15 * u); p.ellipse(x + 5 * u, y - 8 * u, 30 * u, 19 * u); p.ellipse(x + 20 * u, y - 3 * u, 22 * u, 12 * u);
+      p.pop();
     }
     // the far shore: two ranges of snowy hills, paler far away, and a row of spruces
     const hills = (col, base, a1, f1, a2, f2, ph) => { p.fill(...col); p.beginShape(); p.vertex(0, GROUND);
-      for (let x = 0; x <= 330; x += 10) p.vertex(x, GROUND - base - a1 * Math.sin(x * f1 + ph) - a2 * Math.sin(x * f2 + 2 * ph)); p.vertex(330, GROUND); p.endShape(p.CLOSE); };
+      for (let x = 0; x <= sw; x += 10) p.vertex(x, GROUND - base - a1 * Math.sin(x * f1 + ph) - a2 * Math.sin(x * f2 + 2 * ph)); p.vertex(sw, GROUND); p.endShape(p.CLOSE); };
     hills([196, 214, 236], 30, 9, 0.014, 4, 0.037, 0.5); hills([226, 236, 247], 15, 6, 0.019, 3, 0.047, 2.1);
     for (const [x, hh] of [[18, 20], [34, 15], [262, 22], [280, 16], [300, 19], [318, 13]]) {
+      p.push(); p.translate(x * (fx - 1), 0);
       p.fill(92, 78, 62); p.rect(x - 1, GROUND - 14, 2, 6);
       for (const [q, col] of [[0, [58, 110, 92]], [1, [72, 128, 106]]]) { p.fill(...col); p.triangle(x, GROUND - 12 - hh + q * hh * 0.34, x - hh * (0.22 + q * 0.12), GROUND - 12 - (1 - q) * hh * 0.42, x + hh * (0.22 + q * 0.12), GROUND - 12 - (1 - q) * hh * 0.42); }
       p.fill(255, 255, 255, 200); p.triangle(x, GROUND - 12 - hh, x - hh * 0.09, GROUND - 12 - hh * 0.72, x + hh * 0.09, GROUND - 12 - hh * 0.72);
+      p.pop();
     }
-    p.fill(236, 243, 250); p.rect(0, GROUND - 9, 330, 9);                   // the snowy shore line
-    grect(0, GROUND, 330, 400 - GROUND, [[238, 246, 252], [214, 231, 246], [186, 212, 236]], false, 0);   // the ice
-    c.save(); c.beginPath(); c.rect(0, GROUND, 330, 400 - GROUND); c.clip();                                // pale reflections of the sky on the ice
+    p.fill(236, 243, 250); p.rect(0, GROUND - 9, sw, 9);                   // the snowy shore line
+    grect(0, GROUND, sw, G_.sh - GROUND, [[238, 246, 252], [214, 231, 246], [186, 212, 236]], false, 0);   // the ice
+    c.save(); c.beginPath(); c.rect(0, GROUND, sw, G_.sh - GROUND); c.clip();                                // pale reflections of the sky on the ice
     p.fill(255, 255, 255, 70); p.quad(40, GROUND, 86, GROUND, 26, 400, -40, 400); p.quad(210, GROUND, 236, GROUND, 196, 400, 150, 400); c.restore();
-    p.stroke(120, 150, 180); p.strokeWeight(2); p.line(0, GROUND, 330, GROUND);
+    p.stroke(120, 150, 180); p.strokeWeight(2); p.line(0, GROUND, sw, GROUND);
     p.stroke(160, 185, 210); p.strokeWeight(1.5);
-    for (let x = -scroll; x < 330; x += 60) p.line(x, GROUND + 14, x + 26, GROUND + 14);
+    for (let x = -scroll; x < sw; x += 60) p.line(x, GROUND + 14, x + 26, GROUND + 14);
     p.stroke(255, 255, 255, 170); p.strokeWeight(1);
-    for (let x = -scroll; x < 330; x += 60) p.line(x + 34, GROUND + 30, x + 50, GROUND + 30);              // finer marks nearer the viewer, moving with the others
+    for (let x = -scroll; x < sw; x += 60) p.line(x + 34, GROUND + 30, x + 50, GROUND + 30);              // finer marks nearer the viewer, moving with the others
     const x0 = SLED.x - SLED.w / 2, y0 = GROUND - SLED.h;
     c.save(); c.translate(SLED.x + 2, GROUND + 3); c.scale(1, 0.12); const sh = c.createRadialGradient(0, 0, 4, 0, 0, 62); sh.addColorStop(0, 'rgba(30,60,90,0.42)'); sh.addColorStop(1, 'rgba(30,60,90,0)');
     c.fillStyle = sh; c.beginPath(); c.arc(0, 0, 62, 0, 2 * Math.PI); c.fill(); c.restore();               // the sled's shadow on the ice
@@ -212,10 +224,12 @@ new p5((p) => {
 
   // --- the force diagram: one scale for every setting; the sled a plain rectangle with the points of application ---
   function diagram(f, fh, k) {
-    p.noStroke(); p.fill(255); p.rect(338, 0, 262, 400);
-    { const c = p.drawingContext; c.save(); const sg = c.createLinearGradient(338, 0, 346, 0); sg.addColorStop(0, 'rgba(31,41,51,0.12)'); sg.addColorStop(1, 'rgba(31,41,51,0)'); c.fillStyle = sg; c.fillRect(338, 0, 8, 400); c.restore(); }   // the panel's edge
-    p.stroke(220); p.strokeWeight(1); p.line(338, 0, 338, 400);
-    lab(__('voimakuvio'), 350, 22, 'l', fh, INKC);
+    const P = G_.panel, side = G_ === WIDE;
+    p.noStroke(); p.fill(255); p.rect(P.x, P.y, P.w, P.h);
+    { const c = p.drawingContext; c.save(); const sg = side ? c.createLinearGradient(P.x, 0, P.x + 8, 0) : c.createLinearGradient(0, P.y, 0, P.y + 8);
+      sg.addColorStop(0, 'rgba(31,41,51,0.12)'); sg.addColorStop(1, 'rgba(31,41,51,0)'); c.fillStyle = sg; c.fillRect(P.x, P.y, side ? 8 : P.w, side ? P.h : 8); c.restore(); }   // the panel's edge
+    p.stroke(220); p.strokeWeight(1); p.line(P.x, P.y, side ? P.x : P.x + P.w, side ? P.y + P.h : P.y);
+    lab(__('voimakuvio'), P.x + 12, P.y + 22, 'l', fh, INKC);
     const w = D.w, h = D.h;
     grect(D.x - w / 2, D.y - h / 2, w, h, [[251, 248, 240], [240, 234, 220]], false, 0);
     p.noFill(); p.stroke(...INKC); p.strokeWeight(2); p.rect(D.x - w / 2, D.y - h / 2, w, h);
@@ -259,10 +273,10 @@ new p5((p) => {
     const [lx, ly] = atTail ? [at[0] - 16 * Math.cos(a), at[1] - 16 * Math.sin(a)] : [x2 + 16 * Math.cos(a), y2 + 16 * Math.sin(a)];
     if (inside) {                                           // a built arrow: its name (a word for the force of motion) clears the grip and stays on the panel
       p.textSize(fh); const w = p.textWidth(name), q = atTail ? -1 : 1, far = 4 + Math.abs(Math.cos(a)) * w / 2 + Math.abs(Math.sin(a)) * fh / 2;
-      const wx = lx + q * far * Math.cos(a), cx = Math.max(344 + w / 2, Math.min(596 - w / 2, wx));
+      const P = G_.panel, wx = lx + q * far * Math.cos(a), cx = Math.max(P.x + 6 + w / 2, Math.min(P.x + P.w - 4 - w / 2, wx));
       let cy = ly + q * far * Math.sin(a);
       if (Math.abs(cx - wx) > 2) cy -= fh * 1.2;            // no room beyond the free end: above the arrow
-      lab(name, cx, Math.max(fh, Math.min(394, cy + fh * 0.36)), 'c', fh, RED);
+      lab(name, cx, Math.max(P.y + fh, Math.min(P.y + P.h - 6, cy + fh * 0.36)), 'c', fh, RED);
     } else lab(name, lx, ly + fh * 0.36, 'c', fh, RED);
   }
   function dashed(at, vec, name, fh, k) {
