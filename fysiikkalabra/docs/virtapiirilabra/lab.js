@@ -166,14 +166,15 @@
     return el;
   };
   mount.classList.add('vl');
-  const palette = h('div', { class: 'vl-palette', role: 'toolbar', 'aria-label': __('palette') });
+  const palette = h('div', { class: 'vl-palette', role: 'group', 'aria-label': __('palette') });
   const bar = h('div', { class: 'vl-bar' });
-  const board = h('div', { class: 'vl-board', tabindex: '0', role: 'application', 'aria-label': __('board') });
+  const board = h('div', { class: 'vl-board', tabindex: '0', role: 'application', 'aria-label': __('board'), 'aria-keyshortcuts': 'S J B R F P Delete Escape Control+Z' });
   const wrap = h('div', { class: 'vl-boardwrap' }, board);
   const panel = h('div', { class: 'vl-panel' });
   const status = h('p', { class: 'vl-status', role: 'status' });
+  const say = h('p', { class: 'vl-say', role: 'status' });   // for a screen reader: what the keys just did
   const meas = h('div', { class: 'vl-meas' });
-  mount.append(palette, bar, h('div', { class: 'vl-stage' }, h('div', { class: 'vl-main' }, wrap, status), panel, meas));
+  mount.append(palette, bar, h('div', { class: 'vl-stage' }, h('div', { class: 'vl-main' }, wrap, status), panel, meas), say);
   const SVGNS = 'http://www.w3.org/2000/svg';
   const svg = document.createElementNS(SVGNS, 'svg');
   svg.setAttribute('aria-hidden', 'true');
@@ -203,7 +204,7 @@
   let PAD = 44, NX = 0, NY = 0, C = 80, view = 'kuva';   // PAD: the margin round the grid, room for a label above the top row
   const els = new Map();           // edge key "h,x,y" / "v,x,y" -> element; cell key "m,cx,cy" -> a voltmeter with its probes pa, pb
   const bridges = new Set();       // points "x,y" where the level wire crosses the upright one without joining it
-  let nextId = 1, sol = { els: {}, shorted: [], ok: true }, sel = null, drag = null, hover = null, ghost = null;
+  let nextId = 1, sol = { els: {}, shorted: [], ok: true }, sel = null, drag = null, hover = null, ghost = null, pen = null;   // pen: the keyboard's wire drawing, {head, path, steps, down, before}
   const hist = [], phase = new Map();
   let flows = [], labelBoxes = [];
   const table = { cols: [], rows: [], x: null, y: null };   // cols: {id: 'a1' | 'v2' …, type, n}; rows: {column id: reading}
@@ -307,7 +308,7 @@
         : `<path d="${wires}" stroke="${STEEL}" stroke-width="6" stroke-linecap="round" fill="none"/><path d="${wires}" stroke="#c9d1da" stroke-width="2.6" stroke-linecap="round" fill="none"/>`;
     }
     const letter = isMeter(el) ? `<span class="vl-icon-sym">${tex(__(type === 'ammeter' ? 'sym_A' : 'sym_V'))}</span>` : '';
-    return `<span class="vl-icon"><svg viewBox="4 -24 92 48" width="69" height="36" aria-hidden="true">${wire}${body(el, {}, kaavio, 0, true)}</svg>${letter}</span>`;
+    return `<span class="vl-icon" aria-hidden="true"><svg viewBox="4 -24 92 48" width="69" height="36" aria-hidden="true">${wire}${body(el, {}, kaavio, 0, true)}</svg>${letter}</span>`;
   }
 
   function buildPalette() {
@@ -456,6 +457,7 @@
       else top += `<g opacity="0.6">${drawPart(ghost.key, ghost.el, {})[5]}</g>`;
     }
     if (hover) top += `<circle cx="${px(hover[0])}" cy="${py(hover[1])}" r="8" fill="none" stroke="${ACCENT}" stroke-width="2"/>`;
+    if (pen) top += `<circle class="vl-pen" cx="${px(pen.head[0])}" cy="${py(pen.head[1])}" r="11" fill="${pen.down ? ACCENT : 'none'}" fill-opacity="0.35" stroke="${ACCENT}" stroke-width="3"/>`;
     svg.innerHTML = `<defs><linearGradient id="vl-batt"><stop offset="0.36" stop-color="#e0b35a"/><stop offset="0.36" stop-color="#2f3a47"/></linearGradient></defs>`
       + `<g>${grid}</g><g>${wires}</g><g class="vl-hops">${hops}</g><g class="vl-flow" stroke="${CURR}" stroke-width="${Math.max(5, ww - 1)}" stroke-linecap="round" stroke-dasharray="0.01 ${C / 4 - 0.01}" fill="none">${flow}</g>`
       + `<g>${arrows}</g><g>${bodies}</g><g class="vl-leads">${cables}</g><g>${meters}</g><g>${top}</g>`;
@@ -529,7 +531,6 @@
     else if (bats.length) text = __('short', { I: eng(Math.max(...bats.map((e) => sol.els[e.id].Iout)), 'A') });
     const html = rich(text);
     if (status.innerHTML !== html) status.innerHTML = html;
-    status.hidden = !text;
   }
 
   function publish() {
@@ -539,6 +540,7 @@
       bridges: [...bridges],
       selected: sel ? (sel.kind === 'el' ? sel.key : sel.keys.join(' ')) : null,
       part: sel && sel.part ? sel.part : null,
+      pen: pen ? { at: pen.head, down: pen.down } : null,
       labels: labelBoxes,
       table: { cols: table.cols.map((c) => ({ ...c })), rows: table.rows.map((r) => table.cols.map((c) => (c.id in r ? r[c.id] : null))), x: table.x, y: table.y },
       fit,
@@ -566,6 +568,7 @@
     table.cols.sort((a, b) => (a.type === b.type ? a.n - b.n : a.type === 'ammeter' ? -1 : 1));
     table.rows.push(row);
     update(true);
+    announce([`${table.rows.length}`].concat(table.cols.map((c) => `${plainStep(quantityTex(c.type, c.n)).replace(/[_{}]/g, ' ')} ${Number.isFinite(row[c.id]) ? plainStep(`${sig(row[c.id])}\\,\\text{${unitOf(c)}}`) : ''}`)).join(', '));
   }
   const unitOf = (c) => (c.type === 'ammeter' ? 'A' : 'V');
   const headTex = (c) => `${quantityTex(c.type, c.n)}\\ (\\text{${unitOf(c)}})`;
@@ -612,7 +615,7 @@
     if (fit) g += `<path class="vl-fitline" d="M${f1(fx(X.lo))} ${f1(fy(fit.k * X.lo + fit.b))}L${f1(fx(X.hi))} ${f1(fy(fit.k * X.hi + fit.b))}" stroke="${DATA}" stroke-width="3" clip-path="url(#vl-plot)"/>`;
     g += pts.map(([x, y]) => `<circle class="vl-pt" cx="${f1(fx(x))}" cy="${f1(fy(y))}" r="6" fill="${DATA}" stroke="#fff" stroke-width="2"/>`).join('');
     const spans = lab.map((l) => `<span class="vl-gl vl-gl--${l.a}" style="left:${(l.x / W * 100).toFixed(2)}%;top:${(l.y / H * 100).toFixed(2)}%">${tex(l.t)}</span>`).join('');
-    return `<div class="vl-graph"><svg viewBox="0 0 ${W} ${H}" aria-hidden="true">${g}</svg>${spans}</div>`;
+    return `<div class="vl-graph" aria-hidden="true"><svg viewBox="0 0 ${W} ${H}" aria-hidden="true">${g}</svg>${spans}</div>`;
   }
   function fitTex(xc, yc) {
     const ux = unitOf(xc), uy = unitOf(yc), slope = ux === uy ? '' : `\\,\\text{${uy}/${ux}}`;
@@ -622,13 +625,25 @@
   function seg(name, options, current, set) {
     const row = h('div', { class: 'vl-seg', role: 'group', 'aria-label': __(name) }, h('span', { class: 'vl-seg-name' }, __(name)));
     for (const o of options) {
-      const b = h('button', { type: 'button', class: 'vl-btn vl-toggle', 'aria-pressed': String(o.id === current), html: tex(o.tex) });
+      const b = h('button', { type: 'button', class: 'vl-btn vl-toggle', 'aria-pressed': String(o.id === current), html: tex(o.tex), 'data-focus': `${name}-${o.id}` });
       b.addEventListener('click', () => set(o.id));
       row.append(b);
     }
     return row;
   }
-  function renderMeas() {
+  // a redraw replaces the buttons: the keyboard's place is found again by what the button does
+  function keepFocus(box, redraw) {
+    const a = document.activeElement;
+    if (!a || !box.contains(a)) { redraw(); return; }
+    const id = a.getAttribute('data-focus'), row = a.getAttribute('data-row');
+    redraw();
+    if (a.isConnected) return;
+    const xs = box.querySelectorAll('.vl-x');
+    const to = (id && box.querySelector(`[data-focus="${id}"]`)) || (row !== null && xs[Math.min(+row, xs.length - 1)]) || box.querySelector('button:not(:disabled), input, select');
+    (to || board).focus({ preventScroll: true });
+  }
+  function renderMeas() { keepFocus(meas, drawMeas); }
+  function drawMeas() {
     countMeters();
     btnRecord.disabled = !metersNow().length;
     btnWipe.hidden = labFit.hidden = !table.rows.length;
@@ -665,14 +680,15 @@
 
   // ---------- the panel of the chosen part ----------
   function slider(name, min, max, step, value, show, set) {
-    const inp = h('input', { type: 'range', min, max, step, value }), out = h('output', { html: tex(show(value)) });
+    const inp = h('input', { type: 'range', min, max, step, value, 'aria-label': plainName(__(name)) }), out = h('output', { html: tex(show(value)), 'aria-live': 'off' });
+    inp.setAttribute('aria-valuetext', plainStep(show(value)));
     const start = () => pushHistory();
     inp.addEventListener('pointerdown', start); inp.addEventListener('keydown', start);
-    inp.addEventListener('input', () => { const v = Number(inp.value); set(v); out.innerHTML = tex(show(v)); update(false); });
+    inp.addEventListener('input', () => { const v = Number(inp.value); set(v); out.innerHTML = tex(show(v)); inp.setAttribute('aria-valuetext', plainStep(show(v))); update(false); });
     return h('label', { class: 'vl-field' }, h('span', { class: 'vl-field-name', html: rich(__(name)) }), inp, out);
   }
   function choice(name, steps, value, set) {
-    const s = h('select', {});
+    const s = h('select', { 'data-focus': name, 'aria-label': plainName(__(name)) });
     steps.forEach((step, i) => s.append(h('option', { value: String(i) }, plainStep(step[1]))));
     s.value = String(Math.max(0, steps.findIndex(([v]) => v === value)));
     s.addEventListener('change', () => { pushHistory(); set(steps[+s.value][0]); update(false); });
@@ -680,6 +696,19 @@
   }
   // an option of a select cannot hold KaTeX: the same value in plain characters
   const plainStep = (t) => t.replace(/\{,\}/g, ',').replace(/\\,/g, ' ').replace(/\\text\{([^}]*)\}/g, '$1').replace(/\\Omega/g, 'Ω');
+  const plainName = (t) => t.replace(/\$/g, '').replace(/_\\text\{(\w+)\}/g, ' $1');
+  // what is chosen, in words: its name, its values or its reading, and a switch's state
+  function describe(key, el, part) {
+    if (part) return `${__(el.type)}, ${__(part === 'pa' ? 'probe_plus' : 'probe_minus')} ${el[part][0] + 1}, ${el[part][1] + 1}`;
+    const out = [__(el.hidden ? `unknown_${el.type}` : el.type)];
+    if (isMeter(el)) { const t = eng((sol.els[el.id] || {}).reading, el.type === 'ammeter' ? 'A' : 'V'); if (t) out.push(plainStep(t)); }
+    else if (!el.hidden) for (const l of labelOf(el) || []) out.push(plainName(plainStep(l)));
+    if (el.type === 'switch' && el.closed) out.push(__('closed'));
+    return out.join(', ');
+  }
+  function announce(t) { if (say.textContent !== t) say.textContent = t; }
+  function announceSel() { if (sel && sel.kind === 'el' && els.has(sel.key)) announce(describe(sel.key, els.get(sel.key), sel.part)); else announce(sel ? __('wire') : ''); }
+
   // an unknown part: its values are drawn by lot and hidden, to be found by measuring
   function hide(el) {
     if (el.type === 'battery') { el.E = Math.round((3 + 9 * Math.random()) * 10) / 10; el.Rs = Math.round((0.3 + 2.7 * Math.random()) * 20) / 20; }
@@ -687,13 +716,14 @@
     el.hidden = true;
   }
 
-  function buildPanel() {
+  function buildPanel() { keepFocus(panel, drawPanel); }
+  function drawPanel() {
     panel.textContent = '';
     const key = sel && sel.kind === 'el' ? sel.key : null, el = key ? els.get(key) : null;
     if (!sel || (key && !el)) { panel.append(h('p', { class: 'vl-hint' }, __('hint'))); return; }   // the column keeps its place, so the board never jumps
     panel.append(h('p', { class: 'vl-panel-title' }, __(el ? (el.hidden ? `unknown_${el.type}` : el.type) : 'wire')));
     const row = h('div', { class: 'vl-panel-row' });
-    const button = (name, act, cls = '') => { const b = h('button', { type: 'button', class: `vl-btn ${cls}` }, __(name)); b.addEventListener('click', act); row.append(b); };
+    const button = (name, act, cls = '') => { const b = h('button', { type: 'button', class: `vl-btn ${cls}`, 'data-focus': name === 'reveal' || name === 'to_unknown' ? 'unknown' : name }, __(name)); b.addEventListener('click', act); row.append(b); };
     if (el) {
       if (el.hidden) button('reveal', () => { pushHistory(); el.hidden = false; buildPanel(); update(false); });
       else if (el.type === 'battery') {
@@ -864,7 +894,7 @@
     if (ed.dist < 0.36 * C && els.has(ed.key)) return { kind: 'edge', key: ed.key };
     return null;
   }
-  function extendWire(target) {              // one grid step at a time from the wire's head towards the point under the pointer
+  function extendWire(drag, target) {        // one grid step at a time from the wire's head (a drag's or the pen's) towards the target
     let guard = 0;
     while ((drag.head[0] !== target[0] || drag.head[1] !== target[1]) && guard++ < 40) {
       const dx = target[0] - drag.head[0], dy = target[1] - drag.head[1];
@@ -889,6 +919,7 @@
   }, { passive: false });
   board.addEventListener('pointerdown', (e) => {
     if (e.button) return;
+    if (pen) penEnd();
     const [x, y] = local(e), hit = hitAt(x, y);
     hover = null;
     if (!hit) { drag = { mode: 'empty' }; return; }
@@ -915,7 +946,7 @@
     }
     if (drag.mode === 'wire') {
       const n = nearNode(x, y);
-      if (n.dist < 0.45 * C && (n.n[0] !== drag.head[0] || n.n[1] !== drag.head[1])) { extendWire(n.n); update(true); }
+      if (n.dist < 0.45 * C && (n.n[0] !== drag.head[0] || n.n[1] !== drag.head[1])) { extendWire(drag, n.n); update(true); }
     } else if (drag.mode === 'probe') {
       const n = nearNode(x, y), el = els.get(drag.key);
       if (n.dist < 0.6 * C && !same(n.n, el[drag.which]) && !bridges.has(nkey(n.n))) { el[drag.which] = n.n; drag.moved = true; update(true); }
@@ -991,9 +1022,55 @@
   });
 
   // ---------- keyboard ----------
+  // every part, voltmeter and whole wire on the board, row by row, for stepping through them
+  function things() {
+    const seen = new Set(), out = [];
+    const at = (k) => { const [d, x, y] = k.split(','); return +y * 100 + +x + (d === 'h' ? 0 : d === 'v' ? 0.5 : 0.75); };
+    for (const k of [...els.keys()].sort((p, q) => at(p) - at(q))) {
+      if (seen.has(k)) continue;
+      if (els.get(k).type !== 'wire') out.push({ kind: 'el', key: k });
+      else { const keys = runOf(k); for (const w of keys) seen.add(w); out.push({ kind: 'run', keys }); }
+    }
+    return out;
+  }
+  function step(dir) {
+    const list = things();
+    if (!list.length) return;
+    const i = sel ? list.findIndex((t) => (sel.kind === 'el' ? t.key === sel.key : t.kind === 'run' && t.keys.includes(sel.keys[0]))) : -1;
+    select(list[i < 0 ? (dir > 0 ? 0 : list.length - 1) : (i + dir + list.length) % list.length]); update(false); announceSel();
+  }
+  function penSay() { announce(`${__('wire')} ${pen.head[0] + 1}, ${pen.head[1] + 1}${pen.down ? `, ${__('pen_down')}` : ''}`); }
+  function penUp() {
+    if (pen.down && pen.steps.some((s) => s.added) && hist[hist.length - 1] !== pen.before) hist.push(pen.before);
+    pen.down = false; pen.steps = []; pen.path = [pen.head];
+  }
+  function penStart() {                      // from the chosen part's plus end, or the middle of the board
+    const from = sel && sel.kind === 'el' && !isCell(sel.key) ? terminals(sel.key, els.get(sel.key))[0] : [Math.floor((NX - 1) / 2), Math.floor((NY - 1) / 2)];
+    pen = { head: from, path: [from], steps: [], down: false, before: null };
+    select(null); update(false); penSay();
+  }
+  function penEnd() { penUp(); pen = null; update(true); }
+  function penKey(k) {
+    const move = { arrowleft: [-1, 0], arrowright: [1, 0], arrowup: [0, -1], arrowdown: [0, 1] }[k];
+    if (move) {
+      const n = [pen.head[0] + move[0], pen.head[1] + move[1]];
+      if (n[0] >= 0 && n[1] >= 0 && n[0] < NX && n[1] < NY) { if (pen.down) { extendWire(pen, n); update(true); } else { pen.head = n; pen.path = [n]; update(false); } }
+      penSay();
+    } else if (k === 'enter' || k === ' ') {
+      if (pen.down) { penUp(); update(true); } else { pen.down = true; pen.before = snapshot(); pen.path = [pen.head]; pen.steps = []; update(false); }
+      penSay();
+    } else if (k === 'b') { penUp(); toggleBridge(pen.head); update(true); penSay(); }
+    else if (k === 'escape' || k === 'j') { penEnd(); announce(''); }
+    else return false;
+    return true;
+  }
   board.addEventListener('keydown', (e) => {
     const k = e.key;
-    if ((e.ctrlKey || e.metaKey) && k.toLowerCase() === 'z') { undo(); e.preventDefault(); return; }
+    if ((e.ctrlKey || e.metaKey) && k.toLowerCase() === 'z') { if (pen) penEnd(); undo(); e.preventDefault(); return; }
+    if (e.ctrlKey || e.metaKey || e.altKey) return;   // the browser's own shortcuts (reload, find, print)
+    if (pen) { if (penKey(k.toLowerCase())) e.preventDefault(); return; }
+    if (k.toLowerCase() === 's') { step(e.shiftKey ? -1 : 1); e.preventDefault(); return; }
+    if (k.toLowerCase() === 'j') { penStart(); e.preventDefault(); return; }
     if (!sel) return;
     const el = sel.kind === 'el' ? els.get(sel.key) : null;
     if (k === 'Delete' || k === 'Backspace') removeSelected();
@@ -1008,7 +1085,9 @@
     else if (el && el.type === 'switch' && (k === ' ' || k === 'Enter')) { pushHistory(); el.closed = !el.closed; buildPanel(); update(true); }
     else return;
     e.preventDefault();
+    announceSel();
   });
+  board.addEventListener('blur', () => { if (pen) penEnd(); });
 
   // ---------- the bar ----------
   btnView.addEventListener('click', () => {
@@ -1022,7 +1101,9 @@
   selSpeed.addEventListener('change', run);
   btnUndo.addEventListener('click', undo);
   btnClear.addEventListener('click', () => { if (!els.size) return; pushHistory(); els.clear(); bridges.clear(); select(null); update(true); });
-  selPreset.addEventListener('change', () => { const k = selPreset.value; selPreset.value = ''; if (k) { pushHistory(); preset(k); select(null); update(true); } });
+  selPreset.addEventListener('change', () => { const k = selPreset.value; if (k) { pushHistory(); preset(k); select(null); update(true); } });
+
+  selPreset.addEventListener('blur', () => { selPreset.value = ''; });
 
   // ---------- ready-made circuits ----------
   // each is drawn in a block of three cells by two (the smallest board is four by six), from the same corner as the

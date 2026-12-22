@@ -306,6 +306,49 @@ const near = (name, got, want, tol = 1e-6) => check(name, Math.abs(got - want) <
     if (shots) await page.screenshot({ path: `${shots}/4-tiheä-${width}.png`, fullPage: true });
     await page.locator('.vl-toggle').click(); await labelsOk('crowded board, diagram', true);
     if (shots) await page.screenshot({ path: `${shots}/5-tiheä-kaavio-${width}.png`, fullPage: true });
+    // the keyboard alone: step through the parts, draw a wire, make a bridge; the browser keeps its own shortcuts
+    {
+      await page.evaluate(() => window.virtapiirilabra.preset('p_lamp'));
+      await page.locator('.vl-board').focus();
+      const said = () => page.locator('.vl-say').textContent(), press = async (...keys) => { for (const k of keys) await page.keyboard.press(k); };
+      const seen = [];
+      for (let i = 0; i < 6; i++) { await press('s'); const c = await S(); seen.push(c.selected.includes(' ') ? 'wire' : c.els.find((e) => e.key === c.selected).type); }
+      check(T('S steps through the parts of a ready-made circuit'), ['battery', 'switch', 'lamp', 'wire'].every((t) => seen.includes(t)), seen.join());
+      while (!(await said()).startsWith('Kytkin')) await press('s');
+      await press('Enter');
+      check(T('Enter closes the switch and says so'), (await said()).includes('Suljettu') && (await S()).els.some((e) => e.type === 'switch' && e.closed), await said());
+      const free = await page.evaluate(() => ['r', 'f', 'p', 's', 'j'].every((key) => document.querySelector('.vl-board').dispatchEvent(new KeyboardEvent('keydown', { key, ctrlKey: true, bubbles: true, cancelable: true }))));
+      check(T('Ctrl + a letter is left to the browser'), free && !(await S()).pen);
+      await page.evaluate(() => window.virtapiirilabra.clear());
+      await page.locator('.vl-board').focus();
+      await press('j', 'Enter', 'ArrowRight', 'ArrowDown', 'ArrowDown', 'ArrowUp', 'Enter');
+      check(T('J and the arrows draw a wire; going back takes it away'), (await S()).els.length === 2, String((await S()).els.map((e) => e.key)));
+      const at = (await S()).pen.at;
+      await press('ArrowDown', 'ArrowDown', 'Enter', 'ArrowLeft', 'ArrowRight', 'ArrowRight', 'Enter');
+      check(T('a second stretch starts where the cursor was moved'), (await S()).els.length === 3, JSON.stringify([at, (await S()).els.map((e) => e.key)]));
+      await press('Escape', 'Control+z');
+      check(T('Esc leaves the wire cursor and undo takes the last stretch back'), !(await S()).pen && (await S()).els.length === 2);
+      await page.evaluate(() => { const L = window.virtapiirilabra; L.clear(); const c = [Math.floor((window.simState.nx - 1) / 2), Math.floor((window.simState.ny - 1) / 2)]; L.wire([[c[0] - 1, c[1]], c, [c[0] + 1, c[1]]]); L.wire([[c[0], c[1] - 1], c, [c[0], c[1] + 1]]); });
+      await press('j', 'b');
+      check(T('B makes a bridge at the cursor'), (await S()).bridges.length === 1);
+      await press('b', 'Escape');
+      check(T('… and joins the wires again'), (await S()).bridges.length === 0);
+      await page.evaluate(() => { document.querySelector('.vl-preset').value = ''; });   // picked earlier by script, which never leaves the list
+      await page.locator('.vl-preset').focus();
+      await press('ArrowDown', 'ArrowDown');
+      check(T('arrows walk the list of ready-made circuits'), await page.locator('.vl-preset').inputValue() === 'p_series', await page.evaluate(() => document.querySelector('.vl-preset').value + ' / ' + document.activeElement.className));
+      await page.evaluate(() => { const L = window.virtapiirilabra; L.preset('p_load'); });
+      await page.locator('.vl-board').focus(); await press('s');
+      while (!(await said()).startsWith('Tuntematon')) await press('s');
+      await page.locator('.vl-panel button', { hasText: 'Näytä arvot' }).focus(); await press('Enter');
+      check(T('focus stays in the panel after Näytä arvot'), await page.evaluate(() => document.activeElement.textContent) === 'Muuta tuntemattomaksi');
+      const range = page.locator('.vl-panel input[type=range]').first();
+      check(T('a slider has a name and a spoken value'), await range.getAttribute('aria-label') === 'Lähdejännite E' && /^\d+,\d V$/.test(await range.getAttribute('aria-valuetext')), await range.getAttribute('aria-valuetext'));
+      await page.locator('.vl-meas button', { hasText: 'Tallenna mittaus' }).click();
+      check(T('a saved measurement is read out'), /^1, I \S+ \S?A, U \S+ \S?V$/.test(await said()), await said());
+      await page.locator('.vl-x').focus(); await press('Enter');
+      check(T('focus is not lost when the last row is removed'), await page.evaluate(() => document.activeElement !== document.body));
+    }
     check(T('no page wider than the window'), await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth));
     check(T('no console errors'), !errors.length, errors.join(' | '));
     await page.close();

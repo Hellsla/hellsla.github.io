@@ -61,7 +61,9 @@
 .vl-panel-row{display:flex;gap:8px;flex-wrap:wrap}
 .vl-hint{margin:0;color:var(--vl-ink2);font-size:.875rem}
 .vl-status{margin:8px 0 0;color:var(--vl-hot);font-weight:600}
+.vl-status:empty{margin:0}
 .vl-status .katex{font-size:1.05em}
+.vl-say{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 
 .vl-meas{min-width:0;border:1px solid var(--vl-line);border-radius:16px;background:var(--vl-surface);padding:12px 16px}
 .vl-meas-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;margin-bottom:10px}

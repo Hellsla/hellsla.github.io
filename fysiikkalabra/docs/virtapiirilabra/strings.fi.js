@@ -59,5 +59,8 @@ window.flLabStrings = {
   sym_V: '\\text{V}',
   q_I: 'I',
   q_U: 'U',
+  probe_plus: 'plusmittapää',
+  probe_minus: 'miinusmittapää',
+  pen_down: 'piirtää',
   none: '$\\text{–}$',
 };

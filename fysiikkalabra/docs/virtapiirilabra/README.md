@@ -43,6 +43,12 @@ cd fysiikkalabra/docs/virtapiirilabra && node ui.test.js
 - A finger that starts on a part, a point or a probe works the board; a finger that starts on empty board scrolls the
   page (`touchstart` in `lab.js`).
 
+## Keyboard and screen reader
+- With the board focused: S / Shift+S steps through the parts and wires; arrows, R, F, P, Delete act on the chosen one;
+  J starts the wire cursor (arrows move, Enter starts and ends drawing, B bridge, Esc leaves).
+- A hidden live region (`.vl-say`) says what the keys did: the part, its value or reading, the cursor's point; a saved
+  measurement is read out. It is not a full description of the circuit.
+
 ## The model
 - Wires, closed switches and batteries with $R_\text{s} = 0$ have no resistance. The solver joins what they connect into
   rigid groups (a union-find with potential offsets), so no small made-up resistance is needed. A loop of such parts whose
@@ -59,8 +65,8 @@ cd fysiikkalabra/docs/virtapiirilabra && node ui.test.js
 
 ## Known limits
 - A part takes one edge of the grid.
+- A screen reader user hears one part at a time, not how the parts are joined.
 - A probe cannot sit on a bridge (it could not say which of the two wires it touches); a bridge under a probe is joined.
-- Wires cannot be drawn with the keyboard; parts can be placed, moved and set with it.
 - A lamp does not burn out and a battery does not run down.
 - On a board packed full, value labels can overlap.
 
