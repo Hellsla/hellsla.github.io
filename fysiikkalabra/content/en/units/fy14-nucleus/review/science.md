@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 19e123140c32d90d
+CONTENT-HASH: 569a9c00e37c2682
 
 ## Blocking
 None.
@@ -8,8 +8,7 @@ None.
 None.
 
 ## Checked
-- I read the diff against origin/main: one `prior` line in inquiry.json.
-- "A tiny positive nucleus with electrons around it, as Rutherford found in 1911" is right: the 1911 paper interpreted the Geiger–Marsden scattering.
-- The ★ chapter *From Rutherford's nucleus to Bohr's atom* is now only a "go further" pointer.
-- No other text in the unit depends on it.
-- The previous full review (Coulomb 57.7 N, Fe-56 density, N/Z table and the others) is unaffected by this change.
+- Read the diff (one added prompt) and the theory text.
+- "Two nuclei must come very close to fuse" is right.
+- The two forces are both taught here: electric repulsion of protons, and the strong force that fades out by about 2.5 fm. The expected answer (repulsion acts before the short-range attraction can) follows from the section *The force that holds the nucleus*.
+- Nothing from a later session is needed.

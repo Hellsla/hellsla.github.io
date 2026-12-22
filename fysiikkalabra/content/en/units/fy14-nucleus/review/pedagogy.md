@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 19e123140c32d90d
+CONTENT-HASH: 569a9c00e37c2682
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 - None.
 
 ## Checked
-- Diff (one prior line). "tiny positive nucleus with electrons around it, as Rutherford found in 1911" is self-contained, one idea, plain English; the chapter is only "go further". No new term; no other change.
+- Diff against origin/main. Reflection line in check-explain. Answerable from the chapter's strong force and electric repulsion. Clear, natural English; separate from the isotope task.
