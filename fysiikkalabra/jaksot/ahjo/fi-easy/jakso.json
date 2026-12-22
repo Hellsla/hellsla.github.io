@@ -820,7 +820,10 @@
             "tyokalut"
           ],
           "peer": "Lisää luokan ideapankkiin yksi idea, jota et itse valinnut. Joku muu voi tarvita sitä.",
-          "goal": "Opit suunnittelemaan pienen laitteen."
+          "goal": "Opit suunnittelemaan pienen laitteen.",
+          "predict": "Arvaa: mikä kohta suunnitelmassasi on vaikein rakentaa?",
+          "decide": "Valitse ongelma ja onnistumisen mittari. Päätä, mitä jätät pois. Kirjoita perustelut päiväkirjaan.",
+          "teacher": {"time": "Aloita heti 10 min. Ennuste ja päätös 5 min. Kokeile 20 min. Muokkaa tai Haasta itsesi 25 min. Koonti 10 min. Siivous 5 min.", "prep": "Laita näkyville miniprojektin vaihtoehdot ja opiskelijoiden aiemmat työt. Varaa aikaa suunnitelmien hyväksymiseen."}
         },
         {
           "title": "Miniprojekti",
@@ -851,7 +854,10 @@
           ],
           "peer": "Tunnin puolivälissä on lyhyt näyttö. Näytä keskeneräinen laitteesi. Kysy yksi asia, jossa tarvitset apua.",
           "goal": "Opit rakentamaan, testaamaan ja parantamaan omaa laitetta.",
-          "wait": "Jos tulostin on varattu, tee osa ensin pahvista tai teipistä. Testaa muu laite sen kanssa."
+          "wait": "Jos tulostin on varattu, tee osa ensin pahvista tai teipistä. Testaa muu laite sen kanssa.",
+          "predict": "Arvaa ennen testiä: mitä mittarisi näyttää?",
+          "decide": "Valitse testin avulla yksi muutos. Kirjoita, miksi valitsit sen.",
+          "teacher": {"time": "Aloita heti 10 min. Ennuste ja päätös 5 min. Kokeile 20 min. Muokkaa tai Haasta itsesi 25 min. Koonti 10 min. Siivous 5 min.", "prep": "Kerää tarvikkeet ryhmittäin suunnitelmien mukaan. Sovi tulostusjärjestys."}
         },
         {
           "title": "Esittely ja itsearviointi",
@@ -883,7 +889,10 @@
           "starters": [
             "itsearviointi",
             "vertaispalaute"
-          ]
+          ],
+          "predict": "Arvaa: mitä yleisö kysyy laitteestasi ensimmäiseksi?",
+          "decide": "Valitse esitystapa ja yksi tulos, jonka näytät. Perustele valintasi.",
+          "teacher": {"time": "Aloita heti 10 min. Ennuste ja päätös 5 min. Kokeile 20 min. Muokkaa tai Haasta itsesi 25 min. Koonti 10 min. Siivous 5 min.", "prep": "Sovi esittelyjärjestys ja esittelypaikat. Tulosta itsearviointi- ja vertaispalautepohjat tai jaa ne tiedostoina."}
         }
       ],
       "final": {
@@ -943,7 +952,7 @@
           "kokeiletko ja kehitätkö ratkaisuja",
           "kirjaatko työsi ja arvioitko omaa oppimistasi"
         ],
-        "note": "Hieno laite ei yksin ratkaise arviota. Myös kokeilu, joka ei onnistunut, voi saada hyvän arvion, kun perustelet, mitä teit. Arviointi on luonnos. Opettaja päättää painotukset."
+        "note": "Hieno laite ei yksin ratkaise arviota. Myös kokeilu, joka ei onnistunut, voi saada hyvän arvion, kun perustelet, mitä teit. Arviointi on luonnos. Opettaja päättää painotukset.", "criteria": {"caption": "Mitä hyvä osaaminen näyttää", "head": ["Kriteeri", "Taso hyvä", "Näyttö"], "rows": [["Turvallinen työskentely", "Irrotat virran ennen kuin muutat kytkentää. Testaat robotin ensin pyörät ilmassa. Palautat paristot.", "Opettajan havainto, ajokortin kohdat 1–5"], ["Tarkka valmistus", "Mittaat työntömitalla. Kerrot mitan ja yksikön. Vertaat mittaa malliin.", "Tuntien 4 ja 6 taulukot"], ["Sähkö ja mittaaminen", "Kytket mittarin oikein ilman apua. Selität, miten sarjaankytkentä ja rinnankytkentä eroavat.", "Tunnin 8 mittaukset, suullinen kysymys"], ["Ohjelmointi", "Muutat valmista ohjelmaa. Kerrot, mitä muutos teki.", "Tuntien 9–11 ohjelmat"], ["Kokeilu ja kehittäminen", "Ennustat ja testaat. Teet yhden muutoksen, jonka perustelet. Testaat uudelleen.", "Miniprojektin kehityskierros"], ["Dokumentointi", "Kirjoitat joka tunnilta päivätyn merkinnän: tavoite, päätös ja seuraava askel.", "Projektipäiväkirja"]]}
       }
     },
     {

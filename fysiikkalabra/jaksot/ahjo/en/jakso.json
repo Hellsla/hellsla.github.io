@@ -819,7 +819,10 @@
             "tyokalut"
           ],
           "peer": "Add one idea you did not choose to the class's shared idea bank. Someone else may need it.",
-          "goal": "You plan a small device: the problem, the measure of success and the supplies."
+          "goal": "You plan a small device: the problem, the measure of success and the supplies.",
+          "predict": "Predict which part of your plan will turn out hardest to build.",
+          "decide": "Choose the problem and the measure of success, and decide what you leave out. Write your reasons in the journal.",
+          "teacher": {"time": "Start now 10 min, prediction and decision 5 min, Try 20 min, Modify or Challenge yourself 25 min, wrap-up 10 min, tidying up 5 min.", "prep": "Put the mini project options and the students' earlier work on show. Set aside time for approving the plans."}
         },
         {
           "title": "Mini project",
@@ -850,7 +853,10 @@
           ],
           "peer": "A short show and tell halfway through the lesson: show your unfinished device and ask one question you need help with.",
           "goal": "You build, test and improve your own device for one development round.",
-          "wait": "If the printer is busy, make a cardboard or tape version of the part and test the rest of the device with it. Record what the printed part has to withstand or fit."
+          "wait": "If the printer is busy, make a cardboard or tape version of the part and test the rest of the device with it. Record what the printed part has to withstand or fit.",
+          "predict": "Before the test, predict what your measure will show.",
+          "decide": "From the test, choose one change and write down why that one.",
+          "teacher": {"time": "Start now 10 min, prediction and decision 5 min, Try 20 min, Modify or Challenge yourself 25 min, wrap-up 10 min, tidying up 5 min.", "prep": "Gather the supplies for each group according to their plans and agree the printing order."}
         },
         {
           "title": "Presentation and self-assessment",
@@ -882,7 +888,10 @@
           "starters": [
             "itsearviointi",
             "vertaispalaute"
-          ]
+          ],
+          "predict": "Predict what the audience will ask about your device first.",
+          "decide": "Choose how you present and one result you will show, and give your reason.",
+          "teacher": {"time": "Start now 10 min, prediction and decision 5 min, Try 20 min, Modify or Challenge yourself 25 min, wrap-up 10 min, tidying up 5 min.", "prep": "Agree the order of presentations and the presentation spots. Print the self-assessment and peer feedback templates or share them as files."}
         }
       ],
       "final": {
@@ -942,7 +951,7 @@
           "trying out and developing solutions",
           "documenting the work and assessing your own learning"
         ],
-        "note": "Technical flair or a working device alone does not decide the assessment. A failed attempt can also show excellent skills when the design, the testing and the decisions are justified. The assessment is a draft, and the teacher decides on the weighting."
+        "note": "Technical flair or a working device alone does not decide the assessment. A failed attempt can also show excellent skills when the design, the testing and the decisions are justified. The assessment is a draft, and the teacher decides on the weighting.", "criteria": {"caption": "What good skills look like", "head": ["Criterion", "Level good", "Evidence"], "rows": [["Working safely", "You disconnect the power before changing the wiring, test a robot first with the wheels in the air and return the batteries.", "The teacher's observation, licence points 1–5"], ["Accurate making", "You measure with a calliper, give the size with its unit and compare it with the model.", "The tables of lessons 4 and 6"], ["Electricity and measuring", "You connect the meter correctly without help and explain the difference between series and parallel connections.", "The measurements of lesson 8, an oral question"], ["Programming", "You change a ready program and tell what the change did.", "The programs of lessons 9–11"], ["Trying and developing", "You predict, test, make one reasoned change and test again.", "The development round of the mini project"], ["Documenting", "You make a dated entry for every lesson: goal, decision and next step.", "Project journal"]]}
       }
     },
     {
