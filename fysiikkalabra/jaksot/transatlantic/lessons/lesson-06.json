@@ -670,6 +670,11 @@
       "lead": "$10\\,\\text{min}$. If your teacher has set up a shared document with your partner team, you can use it instead of a swap in the room."
     },
     {
+      "type": "lokirivi",
+      "id": "log-row",
+      "text": "Your first plan: keep your proposal, the feedback you got and a note of what you changed."
+    },
+    {
       "type": "teksti",
       "id": "ex1",
       "title": "Exercise 1 · Level 1",
@@ -974,7 +979,8 @@
       "blocks": [
         "challenge",
         "challenge-criteria",
-        "challenge-steps"
+        "challenge-steps",
+        "log-row"
       ]
     },
     {

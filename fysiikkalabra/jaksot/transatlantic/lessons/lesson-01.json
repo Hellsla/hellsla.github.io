@@ -378,6 +378,11 @@
       ]
     },
     {
+      "type": "lokirivi",
+      "id": "log-row",
+      "text": "Keep your introduction sentences and your research question. You need both in this lesson's entry."
+    },
+    {
       "type": "lista",
       "id": "intro-safe",
       "title": "Keep it safe",
@@ -775,6 +780,7 @@
         "work-activities",
         "discuss",
         "intro",
+        "log-row",
         "intro-safe",
         "survey"
       ]

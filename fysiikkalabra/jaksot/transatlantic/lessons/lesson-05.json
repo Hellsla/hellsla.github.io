@@ -580,6 +580,11 @@
    "lead": "Copy the table into your notebook. One row for each time you test."
   },
   {
+   "type": "lokirivi",
+   "id": "log-row",
+   "text": "Evidence for your entry: your test log, with the hardest fault and how you found it."
+  },
+  {
    "type": "teksti",
    "id": "read-result",
    "title": "What does the result show?",
@@ -1001,6 +1006,7 @@
     "c-steps",
     "troubleshoot",
     "testlog",
+    "log-row",
     "read-result",
     "further"
    ]

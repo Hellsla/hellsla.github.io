@@ -557,6 +557,11 @@
    "lead": "Make this card in your notebook. In this course the first version of your prototype is called Prototype 1, and the card is the start of your own story of how it improved. You use it in Lessons 8, 9 and 12. A first version that fails is a good start: a failed test that you write down well can teach you more than a lucky pass."
   },
   {
+   "type": "lokirivi",
+   "id": "log-row",
+   "text": "Your first prototype: a photo or sketch of what you built and your first result with its unit."
+  },
+  {
    "type": "lista",
    "id": "further",
    "title": "Go further (optional)",
@@ -1012,6 +1017,7 @@
     "documentation",
     "read-result",
     "p1-card",
+    "log-row",
     "further"
    ]
   },

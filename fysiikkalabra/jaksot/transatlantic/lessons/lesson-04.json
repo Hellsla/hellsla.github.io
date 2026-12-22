@@ -372,6 +372,11 @@
       "ordered": true
     },
     {
+      "type": "lokirivi",
+      "id": "log-row",
+      "text": "International contact: note the two questions you asked your partners and what they answered."
+    },
+    {
       "type": "teksti",
       "id": "brainstorm",
       "text": [
@@ -883,6 +888,7 @@
         "modes",
         "safety",
         "introduce",
+        "log-row",
         "brainstorm",
         "brainstorm-table",
         "editorial",

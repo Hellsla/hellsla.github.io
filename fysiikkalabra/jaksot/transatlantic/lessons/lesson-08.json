@@ -433,6 +433,11 @@
    ]
   },
   {
+   "type": "lokirivi",
+   "id": "log-row",
+   "text": "Measurements and partner contact: your test record and the question you sent to your partner team."
+  },
+  {
    "type": "teksti",
    "id": "joint",
    "title": "Compare one test with another team: the cooling test",
@@ -791,7 +796,7 @@
    "title": "Wrap-up: Mission Log entry",
    "items": [
     "What did we test and did the prototype pass? Two sentences, with the mean, the range and units. Then one line that starts “What we cannot conclude”.",
-    "What was the biggest failure, and what did we change? One sentence with “because”.",
+    "What was the biggest failure, what did we change, and what was my part? One sentence with “because”.",
     "What did we ask our partner team, and what do we test next? One sentence."
    ],
    "lead": "$7\\,\\text{min}$, then the check yourself ($3\\,\\text{min}$). Write your entry in your notebook. Keep your test plan, the test record and the failure notes with it. Nothing on this page saves or sends what you write. If there is time, show your result to a partner and ask one question.",
@@ -916,6 +921,7 @@
     "failures",
     "read-result",
     "update",
+    "log-row",
     "joint",
     "joint-check",
     "modes",

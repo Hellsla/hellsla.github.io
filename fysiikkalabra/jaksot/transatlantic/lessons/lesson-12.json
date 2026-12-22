@@ -457,6 +457,11 @@
    "lead": "Write the card in your notebook next to your Prototype 1 card. The two cards and the table tell the story of your design."
   },
   {
+   "type": "lokirivi",
+   "id": "log-row",
+   "text": "Prototype changes: your before-and-after table and a picture of each version, objects only."
+  },
+  {
    "type": "teksti",
    "id": "step6",
    "title": "Step 6 · Share and ask",
@@ -763,7 +768,7 @@
    "items": [
     "What was the weakness of version 1, what did we change, and what was the evidence? One sentence with “because”.",
     "What are the mean and the range of version 1 and version 2, and what is the change? Two sentences, with units.",
-    "Did the change help the user, what did it cost and what do we do next? One or two sentences."
+    "Did the change help the user, what did it cost, and what would I do differently next time? One or two sentences."
    ],
    "lead": "$5\\,\\text{min}$, then the self-check ($2\\,\\text{min}$) and the check yourself ($3\\,\\text{min}$). Write your entry in your notebook. Keep your before-and-after table, both test records and the pictures with it. Nothing on this page saves or sends what you write.",
    "ordered": true
@@ -900,6 +905,7 @@
     "template",
     "step5",
     "p2-card",
+    "log-row",
     "step6",
     "modes",
     "further"
