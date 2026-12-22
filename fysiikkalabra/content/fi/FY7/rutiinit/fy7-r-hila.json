@@ -4,7 +4,7 @@
  "variantit": {
   "ensimmainen": {
    "tilanne": {
-    "labra": "Laservalo kulkee hilan läpi. Hilavakio on ${{d}}\\,\\mu\\text{m}$, ja varjostin on ${{L}}\\,\\text{m}$:n päässä hilasta."
+    "labra": "Laservalo kulkee kohtisuorasti hilan läpi. Hilavakio on ${{d}}\\,\\mu\\text{m}$, ja varjostin on ${{L}}\\,\\text{m}$:n päässä hilasta."
    },
    "kysymys": "Ensimmäinen maksimi näkyy ${{x}}\\,\\text{m}$:n päässä keskimaksimista. Mikä on valon aallonpituus? Vastaa yksikössä $\\text{nm}$.",
    "ratkaisu": [
@@ -20,7 +20,7 @@
   },
   "toinen": {
    "tilanne": {
-    "labra": "Laservalo kulkee hilan läpi. Hilavakio on ${{d}}\\,\\mu\\text{m}$, ja varjostin on ${{L}}\\,\\text{m}$:n päässä hilasta."
+    "labra": "Laservalo kulkee kohtisuorasti hilan läpi. Hilavakio on ${{d}}\\,\\mu\\text{m}$, ja varjostin on ${{L}}\\,\\text{m}$:n päässä hilasta."
    },
    "kysymys": "Toisen kertaluvun maksimi näkyy ${{x}}\\,\\text{m}$:n päässä keskimaksimista. Mikä on valon aallonpituus? Vastaa yksikössä $\\text{nm}$.",
    "ratkaisu": [

@@ -1,12 +1,14 @@
-VERDICT: FAIL
-CONTENT-HASH: fedb7749f51f486b
+VERDICT: PASS
+CONTENT-HASH: 9f7b864816866c9b
 
 ## Blocking
-- suunta-sama and suunta-vasta: 'Päättely' only asserts the answer (the force points toward / away from the other wire). 'Sääntö' names the right-hand rule but never applies it, so a student who chose wrong cannot follow why. Write the two steps: direction of wire 1's field at wire 2 (first rule), then with I2 and that field the force direction (second rule), in fi, fi-easy and en.
+- none
 
 ## Polish
-- Choice options have no 'virhe' ids, so a wrong choice gets only the generic retry text.
-- The figure on the numeric cards shows both direction answers that the choice cards later ask.
+- Both direction cards share one generic 'Päättely'; naming the directions (e.g. current up, field into the page) would let the student check each step.
+- Choice options have no 'virhe' ids.
+- The numeric cards' figure shows both direction answers.
+- fi-easy 'Päättely' has long sentences, identical to fi.
 
 ## Checked
-Checked: packet (template, rows, fi and fi-easy texts), fi capture at 360 px (all four variants) and fi-easy capture.
+Checked: delta diff (template, fi, fi-easy, en), previous report, fi capture at 360 px. Blocker resolved: both right-hand-rule steps are now applied.

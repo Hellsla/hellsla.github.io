@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 947231106308e1c9
+CONTENT-HASH: b4bf379fa7c7d378
 
 ## Blocking
 - none
 
 ## Polish
-- virta: the substitution formula is cut at the right edge at 360 px (it scrolls); break it or use the reduced form.
-- kentta 'Järkevyys' talks of a field stronger than Earth's even when the card's result is weaker (e.g. 10 µT).
 - virta and etaisyys have no unit-conversion feedback.
+- 'Järkevyys' lines give general trends rather than check the result.
 
 ## Checked
-Checked: packet (template, rows, fi and fi-easy texts), fi capture at 360 px and fi-easy capture; error formulas, ranges.
+Checked: delta diff (template, fi, fi-easy, en), previous report, fi capture at 360 px; the cut-off substitution is fixed.

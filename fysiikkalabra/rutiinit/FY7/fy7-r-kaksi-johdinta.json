@@ -84,7 +84,7 @@
     }
    ],
    "vastaus": {
-    "kaava": "mu * i1 * i2 * l / (2 * 3.14159265358979 * d)",
+    "kaava": "mu * i1 * i2 * l / (2 * 3.1416 * d)",
     "yksikko": "mN",
     "sn": [
      "i1",
@@ -100,11 +100,11 @@
    "virheet": [
     {
      "id": "voima-l-puuttuu",
-     "kaava": "mu * i1 * i2 / (2 * 3.14159265358979 * d) * 100000"
+     "kaava": "mu * i1 * i2 / (2 * 3.1416 * d) * 100000"
     },
     {
      "id": "voima-cm",
-     "kaava": "mu * i1 * i2 * l / (2 * 3.14159265358979 * d) * 1000"
+     "kaava": "mu * i1 * i2 * l / (2 * 3.1416 * d) * 1000"
     }
    ],
    "kuva": "pics/fy7/fy7-4-wires.webp"
@@ -163,7 +163,7 @@
     }
    ],
    "vastaus": {
-    "kaava": "mu * i1 * i2 * l / (2 * 3.14159265358979 * F)",
+    "kaava": "mu * i1 * i2 * l / (2 * 3.1416 * F)",
     "yksikko": "cm",
     "sn": [
      "i1",
@@ -180,7 +180,7 @@
    "virheet": [
     {
      "id": "etaisyys-kaanteinen",
-     "kaava": "2 * 3.14159265358979 * F / (mu * i1 * i2 * l) / 10"
+     "kaava": "2 * 3.1416 * F / (mu * i1 * i2 * l) / 10"
     }
    ],
    "kuva": "pics/fy7/fy7-4-wires.webp"
@@ -275,7 +275,7 @@
     "d": "4.22",
     "mu": "0.00000125664"
    },
-   "vastaus": "9.74"
+   "vastaus": "9.73"
   },
   {
    "variantti": "etaisyys",

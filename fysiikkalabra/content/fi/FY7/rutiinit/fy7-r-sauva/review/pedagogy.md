@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 81ea88dd75df0ccf
+CONTENT-HASH: 44ba5415a5eeb06b
 
 ## Blocking
 - none
 
 ## Polish
-- fi-easy 'Periaate' drops the reason (the magnetic force moves the charges in the rod); NOTES.md §12 rule 1 asks to keep every step.
-- fi-easy situations are verbatim fi; split the long 'nopeus' and 'jannite' sentences.
+- nopeus 'Järkevyys' states a proportionality, not a check of the result; fi-easy also drops 'same field and rod'.
+- fi-easy 'Periaate' drops the reason (force on the charges in the rod).
 
 ## Checked
-Checked: packet (template, rows, fi and fi-easy texts), fi capture at 360 px; error formulas, ranges, fi-easy texts.
+Checked: delta diff (template, fi, fi-easy, en), previous report.

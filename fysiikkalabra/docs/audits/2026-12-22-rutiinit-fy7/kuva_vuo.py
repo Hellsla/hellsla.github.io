@@ -25,5 +25,5 @@ for f in range(4, 17, 4):
     d.text((X(0) - 10 * S, Y(f)), str(f), font=font(22), fill=INK, anchor="rm")
 d.line([(X(t), Y(f)) for t, f in ((0, 0), (400, 12), (600, 12), (800, 0))], fill=LINE, width=4 * S, joint="curve")
 d.text((x0 * S + 14 * S, 10 * S), "Φ (mWb)", font=font(24), fill=INK, anchor="la")
-d.text((416 * S, (y0 + 32) * S), "t (ms)", font=font(24), fill=INK, anchor="ra")
+d.text((416 * S, (y0 + 28) * S), "t (ms)", font=font(24), fill=INK, anchor="ra")
 im.resize((W, H), Image.LANCZOS).convert("P", palette=Image.ADAPTIVE, colors=64).save("assets/pics/fy7/fy7-rutiini-vuo.png", optimize=True)

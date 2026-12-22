@@ -47,7 +47,7 @@
     }
    ],
    "vastaus": {
-    "kaava": "mu * i / (2 * 3.14159265358979 * r)",
+    "kaava": "mu * i / (2 * 3.1416 * r)",
     "yksikko": "µT",
     "sn": [
      "i",
@@ -65,7 +65,7 @@
     },
     {
      "id": "kentta-cm",
-     "kaava": "mu * i / (2 * 3.14159265358979 * r) * 1000000"
+     "kaava": "mu * i / (2 * 3.1416 * r) * 1000000"
     }
    ],
    "kuva": "pics/fy7/fy7-3-wire-field.webp"
@@ -108,7 +108,7 @@
     }
    ],
    "vastaus": {
-    "kaava": "2 * 3.14159265358979 * r * B / mu",
+    "kaava": "2 * 3.1416 * r * B / mu",
     "yksikko": "A",
     "sn": [
      "B",
@@ -165,7 +165,7 @@
     }
    ],
    "vastaus": {
-    "kaava": "mu * i / (2 * 3.14159265358979 * B)",
+    "kaava": "mu * i / (2 * 3.1416 * B)",
     "yksikko": "cm",
     "sn": [
      "i",
@@ -252,11 +252,11 @@
   {
    "variantti": "virta",
    "syote": {
-    "B": "86.7",
+    "B": "86.8",
     "r": "1.00",
     "mu": "0.00000125664"
    },
-   "vastaus": "4.33"
+   "vastaus": "4.34"
   },
   {
    "variantti": "etaisyys",

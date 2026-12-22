@@ -1,15 +1,13 @@
-VERDICT: FAIL
-CONTENT-HASH: 81ea88dd75df0ccf
+VERDICT: PASS
+CONTENT-HASH: 44ba5415a5eeb06b
 
 ## Blocking
-1. **A** nopeus, Järkevyys (all languages): "Nopeus on metrejä sekunnissa, mikä sopii kiskolla liu'utettavalle sauvalle". Range 0.30–29.8 m/s: 30 of 300 rows are above 10 m/s, up to about 107 km/h, which does not suit a rod slid along rails; 54 rows are below 1 m/s. Tighten the range (e.g. answer < 5 m/s) or replace the sentence with one true for every row.
+None.
 
 ## Polish
-- jannite: speeds up to 15 m/s are also high for a rod on rails; a limit of about 5 m/s is more natural.
-- jannite: "Jännite on pieni" covers 0.05–9.5 V; "enintään muutamia voltteja" would be more exact.
-- jannite does not say that the rod is perpendicular to the field and to its motion; the picture shows it. In nopeus the rod being perpendicular to its motion likewise comes only from the picture.
+- fi-easy Järkevyys omits "same field and same rod", which fi and en state.
+- Speeds up to 29.8 m/s are still high for a rod on rails; a limit of about 5 m/s is more natural.
 
 ## Checked
-- All 8 hand tests and all 600 rows recomputed: agree.
-- Both error values are exactly the unconverted cm; feedback correct.
-- Mechanism (magnetic force moves charges in the rod) correct. Picture: v right, B into the page, upper end positive: correct.
+- Earlier blocking 1 fixed: the claim that the speed suits a rod on rails is gone. The new sentence (larger voltage, larger speed in the same field with the same rod) follows from v = e/(Bl) and is true in every row.
+- All 600 rows recomputed again: agree.

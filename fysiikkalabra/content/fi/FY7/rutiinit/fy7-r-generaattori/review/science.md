@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 40ffc17fb4c05973
+CONTENT-HASH: 4155715b4805c22f
 
 ## Blocking
 None.
 
 ## Polish
-- The text does not say that the field is uniform and the axis is perpendicular to it (the condition for the sinusoidal voltage and e0 = NBA·2πf). The picture shown with the task gives this geometry, so not blocking. Adding "tasaisessa magneettikentässä, joka on kohtisuorassa pyörimisakselia vastaan" would state it.
+None.
 
 ## Checked
-- All 8 hand tests and all 600 rows recomputed (SI, own formula): agree.
-- All error values equal the named slip: 2π missing, cm² not converted, peak instead of rms, ×√2. Feedback describes the same slips.
-- Range 2–400 V. "Noin 71 %" correct (1/√2). Reasonableness true for every row. Picture: axis perpendicular to the field, slip rings (AC): correct.
+- Delta: the uniform field perpendicular to the axis is now stated in both variants and all languages, which is the condition for e₀ = NBA·2πf. Earlier polish item fixed.
+- The other change is notation (71 % in LaTeX).
+- All 600 rows recomputed again: agree.

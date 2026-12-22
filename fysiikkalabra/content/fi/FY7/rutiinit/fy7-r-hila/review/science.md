@@ -1,14 +1,13 @@
-VERDICT: PASS
-CONTENT-HASH: a9f545b22255a035
+VERDICT: FAIL
+CONTENT-HASH: 0a5d7b6e15f8a672
 
 ## Blocking
-None.
+1. **B** Variant toinen (fi, en, fi-easy): the picture was removed, and it was the only place that showed the light meeting the grating perpendicularly. d·sin θ = 2λ and tan θ = x/L hold only then, and now neither text nor picture says it. Add one word to the situation: "Laservalo kulkee kohtisuorasti hilan läpi" / "Laser light passes perpendicularly through a grating", preferably in both variants.
 
 ## Polish
-- Variant toinen: the picture shows only one maximum on each side, and its vertical arrow marks the first-order distance, while the task's x is the second-order distance. A picture with second-order spots, or no picture, would be safer.
-- Perpendicular incidence is only shown in the picture, not said.
+- Variant ensimmainen: the same condition is still only in the picture.
 
 ## Checked
-- All 8 hand tests and all 600 rows recomputed with sin(arctan(x/L)): agree.
-- Error values: tan used for sin, and the order 2 forgotten, both exactly the described slip.
-- Wavelengths 510–749 nm and 401–749 nm: visible in every row, so the reasonableness sentence holds. d = 1.67–5.00 µm (600–200 lines/mm) is realistic. Second order exists in every row (sin θ < 1).
+- Delta: removing the first-order picture from the second-order variant solves the earlier polish item (the arrow marked another distance) but causes the item above.
+- Visible range 380–750 nm in LaTeX: unchanged and correct.
+- All 600 rows recomputed again: agree.

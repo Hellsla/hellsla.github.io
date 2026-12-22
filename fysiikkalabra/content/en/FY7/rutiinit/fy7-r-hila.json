@@ -4,7 +4,7 @@
  "variantit": {
   "ensimmainen": {
    "tilanne": {
-    "labra": "Laser light passes through a grating. The grating constant is ${{d}}\\,\\mu\\text{m}$ and the screen is ${{L}}\\,\\text{m}$ from the grating."
+    "labra": "Laser light passes through a grating perpendicularly. The grating constant is ${{d}}\\,\\mu\\text{m}$ and the screen is ${{L}}\\,\\text{m}$ from the grating."
    },
    "kysymys": "The first-order maximum appears ${{x}}\\,\\text{m}$ from the central maximum. What is the wavelength of the light? Answer in $\\text{nm}$.",
    "ratkaisu": [
@@ -20,7 +20,7 @@
   },
   "toinen": {
    "tilanne": {
-    "labra": "Laser light passes through a grating. The grating constant is ${{d}}\\,\\mu\\text{m}$ and the screen is ${{L}}\\,\\text{m}$ from the grating."
+    "labra": "Laser light passes through a grating perpendicularly. The grating constant is ${{d}}\\,\\mu\\text{m}$ and the screen is ${{L}}\\,\\text{m}$ from the grating."
    },
    "kysymys": "The second-order maximum appears ${{x}}\\,\\text{m}$ from the central maximum. What is the wavelength of the light? Answer in $\\text{nm}$.",
    "ratkaisu": [
