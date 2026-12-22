@@ -31,10 +31,9 @@ Radan keskipisteeseen, koska kiihtyvyys osoittaa sinne ja kokonaisvoima on saman
   <path d="M52,29 L52,40" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
   <path d="M54.6,35.2 L52,40 L49.4,35.2" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="43" y="10.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{G}_2$</div></foreignObject>
-  <path d="M16,32 V58 M13,32 h6 M13,58 h6" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M32,52 V58 M29,52 h6 M29,58 h6" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-  <foreignObject x="18" y="45.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$r_1$</div></foreignObject>
-  <foreignObject x="36" y="45.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$r_2$</div></foreignObject>
+  <path d="M16,51 H52 M16,48 v6 M32,48 v6 M52,48 v6" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="18" y="52.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$r_1$</div></foreignObject>
+  <foreignObject x="36" y="52.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$r_2$</div></foreignObject>
   </g>
   <foreignObject x="78" y="64" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{tanko pysyy paikallaan}$</div></foreignObject>
   <foreignObject x="78" y="89" width="143" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{myös momentit}$</div></foreignObject>
@@ -62,7 +61,7 @@ Radan keskipisteeseen, koska kiihtyvyys osoittaa sinne ja kokonaisvoima on saman
   <path d="M26,36 L43.5,26" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <circle cx="26" cy="36" r="1.8" fill="#1a4b2e"/>
   <path d="M35,36 A9,9 0 0 0 34,31.5" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <foreignObject x="38" y="33.5" width="10" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\omega$</div></foreignObject>
+  <foreignObject x="33" y="35.5" width="10" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\omega$</div></foreignObject>
   <foreignObject x="27" y="15.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$r$</div></foreignObject>
   <path d="M43.5,26 L50.5,38" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round"/>
   <path d="M50.2,32.6 L50.5,38 L45.6,35.3" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -128,7 +127,7 @@ Radan keskipisteeseen, koska kiihtyvyys osoittaa sinne ja kokonaisvoima on saman
   <path d="M4,531.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,542)">
   <circle cx="32" cy="49" r="14" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
-  <foreignObject x="17" y="46.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$M$</div></foreignObject>
+  <foreignObject x="20" y="47.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$M$</div></foreignObject>
   <rect x="26" y="10" width="12" height="8" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
   <foreignObject x="27" y="-2.5" width="10" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$m$</div></foreignObject>
   <path d="M32,19 L32,36" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
@@ -149,7 +148,7 @@ Radan keskipisteeseen, koska kiihtyvyys osoittaa sinne ja kokonaisvoima on saman
   <rect x="42" y="30" width="8" height="8" rx="1" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
   <path d="M42,34 L36,34" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
   <path d="M39.9,36.2 L36,34 L39.9,31.8" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <foreignObject x="29" y="40.5" width="22" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{F}_\text{g}$</div></foreignObject>
+  <foreignObject x="46" y="43.5" width="16" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{F}_\text{g}$</div></foreignObject>
   <path d="M46,28 L46,10" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round"/>
   <path d="M43.4,14.8 L46,10 L48.6,14.8" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="49" y="5.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{v}$</div></foreignObject>
@@ -175,10 +174,9 @@ Radan keskipisteeseen, koska kiihtyvyys osoittaa sinne ja kokonaisvoima on saman
   <path d="M52,29 L52,40" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
   <path d="M54.6,35.2 L52,40 L49.4,35.2" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="43" y="10.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{G}_2$</div></foreignObject>
-  <path d="M16,32 V58 M13,32 h6 M13,58 h6" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M32,52 V58 M29,52 h6 M29,58 h6" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-  <foreignObject x="18" y="45.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$r_1$</div></foreignObject>
-  <foreignObject x="36" y="45.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$r_2$</div></foreignObject>
+  <path d="M16,51 H52 M16,48 v6 M32,48 v6 M52,48 v6" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="18" y="52.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$r_1$</div></foreignObject>
+  <foreignObject x="36" y="52.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$r_2$</div></foreignObject>
   </g>
   <foreignObject x="78" y="48" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{tanko pysyy paikallaan}$</div></foreignObject>
   <foreignObject x="78" y="73" width="143" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{myös momentit}$</div></foreignObject>
@@ -206,7 +204,7 @@ Radan keskipisteeseen, koska kiihtyvyys osoittaa sinne ja kokonaisvoima on saman
   <path d="M26,36 L43.5,26" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <circle cx="26" cy="36" r="1.8" fill="#1a4b2e"/>
   <path d="M35,36 A9,9 0 0 0 34,31.5" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <foreignObject x="38" y="33.5" width="10" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\omega$</div></foreignObject>
+  <foreignObject x="33" y="35.5" width="10" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\omega$</div></foreignObject>
   <foreignObject x="27" y="15.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$r$</div></foreignObject>
   <path d="M43.5,26 L50.5,38" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round"/>
   <path d="M50.2,32.6 L50.5,38 L45.6,35.3" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -272,7 +270,7 @@ Radan keskipisteeseen, koska kiihtyvyys osoittaa sinne ja kokonaisvoima on saman
   <path d="M362,281.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,292)">
   <circle cx="32" cy="49" r="14" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
-  <foreignObject x="17" y="46.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$M$</div></foreignObject>
+  <foreignObject x="20" y="47.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$M$</div></foreignObject>
   <rect x="26" y="10" width="12" height="8" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
   <foreignObject x="27" y="-2.5" width="10" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$m$</div></foreignObject>
   <path d="M32,19 L32,36" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
@@ -293,7 +291,7 @@ Radan keskipisteeseen, koska kiihtyvyys osoittaa sinne ja kokonaisvoima on saman
   <rect x="42" y="30" width="8" height="8" rx="1" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
   <path d="M42,34 L36,34" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
   <path d="M39.9,36.2 L36,34 L39.9,31.8" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <foreignObject x="29" y="40.5" width="22" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{F}_\text{g}$</div></foreignObject>
+  <foreignObject x="46" y="43.5" width="16" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{F}_\text{g}$</div></foreignObject>
   <path d="M46,28 L46,10" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round"/>
   <path d="M43.4,14.8 L46,10 L48.6,14.8" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="49" y="5.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{v}$</div></foreignObject>
@@ -319,10 +317,9 @@ Radan keskipisteeseen, koska kiihtyvyys osoittaa sinne ja kokonaisvoima on saman
   <path d="M52,29 L52,40" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
   <path d="M54.6,35.2 L52,40 L49.4,35.2" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="43" y="10.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{G}_2$</div></foreignObject>
-  <path d="M16,32 V58 M13,32 h6 M13,58 h6" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M32,52 V58 M29,52 h6 M29,58 h6" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-  <foreignObject x="18" y="45.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$r_1$</div></foreignObject>
-  <foreignObject x="36" y="45.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$r_2$</div></foreignObject>
+  <path d="M16,51 H52 M16,48 v6 M32,48 v6 M52,48 v6" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="18" y="52.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$r_1$</div></foreignObject>
+  <foreignObject x="36" y="52.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$r_2$</div></foreignObject>
   </g>
   <foreignObject x="78" y="48" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{tanko pysyy paikallaan}$</div></foreignObject>
   <foreignObject x="78" y="73" width="143" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{myös momentit}$</div></foreignObject>
@@ -350,7 +347,7 @@ Radan keskipisteeseen, koska kiihtyvyys osoittaa sinne ja kokonaisvoima on saman
   <path d="M26,36 L43.5,26" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <circle cx="26" cy="36" r="1.8" fill="#1a4b2e"/>
   <path d="M35,36 A9,9 0 0 0 34,31.5" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <foreignObject x="38" y="33.5" width="10" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\omega$</div></foreignObject>
+  <foreignObject x="33" y="35.5" width="10" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\omega$</div></foreignObject>
   <foreignObject x="27" y="15.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$r$</div></foreignObject>
   <path d="M43.5,26 L50.5,38" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round"/>
   <path d="M50.2,32.6 L50.5,38 L45.6,35.3" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -416,7 +413,7 @@ Radan keskipisteeseen, koska kiihtyvyys osoittaa sinne ja kokonaisvoima on saman
   <path d="M720,197.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,208)">
   <circle cx="32" cy="49" r="14" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
-  <foreignObject x="17" y="46.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$M$</div></foreignObject>
+  <foreignObject x="20" y="47.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$M$</div></foreignObject>
   <rect x="26" y="10" width="12" height="8" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
   <foreignObject x="27" y="-2.5" width="10" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$m$</div></foreignObject>
   <path d="M32,19 L32,36" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
@@ -437,7 +434,7 @@ Radan keskipisteeseen, koska kiihtyvyys osoittaa sinne ja kokonaisvoima on saman
   <rect x="42" y="30" width="8" height="8" rx="1" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
   <path d="M42,34 L36,34" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
   <path d="M39.9,36.2 L36,34 L39.9,31.8" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <foreignObject x="29" y="40.5" width="22" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{F}_\text{g}$</div></foreignObject>
+  <foreignObject x="46" y="43.5" width="16" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{F}_\text{g}$</div></foreignObject>
   <path d="M46,28 L46,10" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round"/>
   <path d="M43.4,14.8 L46,10 L48.6,14.8" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="49" y="5.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{v}$</div></foreignObject>

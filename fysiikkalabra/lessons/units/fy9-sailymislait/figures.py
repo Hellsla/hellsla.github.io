@@ -123,7 +123,7 @@ def _sl_tyo(f):
     iline(f, "M3,44 H61")
     f.rect(14, 28, 16, 16, L, G, 1.5, 1.5)
     iarr(f, 30, 34, 48, 34); it(f, 40, 23, r"\overline{F}", "middle", 11, 12)
-    iarr(f, 14, 39, 3, 39); it(f, 14, 52, r"\overline{F}_{\mu}", "middle", 11, 22)
+    iarr(f, 14, 39, 3, 39); it(f, 6, 29, r"\overline{F}_{\mu}", "middle", 11, 14)
     iline(f, "M14,58 H56 M14,54 v8 M56,54 v8", G, 1.2); it(f, 37, 51, r"s", "middle", 11, 8)
 
 
@@ -159,7 +159,7 @@ def _sl_impulssi(f):
     f.circle(45, 33, 6, L, G, 1.5)
     iarr(f, 4, 18, 36, 18, Q); it(f, 20, 8, r"\overline{v}", "middle", 11, 14)
     iarr(f, 36, 50, 4, 50, Q); it(f, 20, 59, r"\overline{v}'", "middle", 11, 14)
-    iarr(f, 39, 33, 24, 33); it(f, 31, 25, r"\overline{F}", "middle", 11, 12)
+    iarr(f, 39, 33, 24, 33); it(f, 31, 42, r"\overline{F}", "middle", 11, 12)
 
 
 def _sl_hyoty(f):
