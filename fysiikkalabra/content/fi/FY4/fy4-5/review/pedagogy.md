@@ -1,15 +1,22 @@
-VERDICT: PASS
-CONTENT-HASH: b2aa45f8769ad080
+VERDICT: FAIL
+CONTENT-HASH: 602d7bd4791ee2ec
 
 ## Blocking
-None.
+- `lesson.md:5` — The hero answers Ennuste 1 before the student commits: the pulled sled leaves a shallower mark than the resting one, and the aria-label says so ("painunut syvälle … matalampi"). — Draw both sleds with the same depth, or with nothing that shows depth, and drop the depth wording from the description. If the picture is teacher-approved, the change needs the teacher.
+- `inquiry.json:179` (exp-1 question) — The answer F_y = 50 N is on screen: the sim readout under the picture shows "|F_y| = 50 N" at 30°, so the student need not use N and G. — Hide F_y in the readout (at least during exp-1), or ask something the readout does not print, e.g. predict N at an unrecorded angle before setting it.
 
 ## Polish
-- Koe 1 intro asks for a record at 0, 30 and 60 degrees while the measure table has N, F_x and a; the F_y answer is derived from N. This works, but the table could include F_y to save a step (optional).
-- Pred-1 option "N on noin puolet G:stä" is a weak distractor; a "N = G cos α" distractor would reveal a real misconception.
-- The new scenery (trees, clouds, ice shine, shadow) is in the situation picture only; the force diagram stays clean (white background, red arrows, dashed components, blue v only in the situation picture). Keep scenery out of the force-diagram panel in later changes.
+- Sim "rakenna itse": after a wrong diagram, Tarkista prints the generic criteria sentences with ✗ and does not name the error (e.g. "liikevoima" has no cause). G, N and F_y also stay visible while building. — Name the faulty force in the feedback.
+- `inquiry.json:74` — The correct option is the only one without a "koska …" reason, which gives it away. — "$N$ on pienempi kuin $G$, koska naru kannattelee osan painosta."
+- Ennuste 1 option figures show a hatched floor, although the lesson's force diagrams are only a rectangle and forces. — Remove the floor.
+- `inquiry.json:473` — Clumsy Finnish. — "Kaupan kyltti, jonka massa on …".
+- `inquiry.json:18` — The hook ends "painavat jäätä vasten eri tavalla", which leans towards the answer to its own question; the hero also shows snow, while the lesson uses ice. — "…Jäällä kitka on pieni."
 
 ## Checked
-Read the whole packet: course goals, slot, glossary, check results, lesson.md (hook, eight steps, formulas, staged worked example with eight stages, misconception, summary), the whole inquiry.json (hook, retrieval, both predictions with their feedback, sim text with model values and simplifications, Koe 1 with locked parameters and min 2, optional Koe 2, conclusion explain, interpret task, reflect, Etsi virhe, hissi select, siirto, checks 1-3 including the draw-yourself task with criteria and model answer), exit-ticket.json and sim-spec.md. Opened the before/after picture sets at 360, 390 and 1280 px (the five states: start, moving with components, push 50 deg 40 kg, push with components, steep pull) and the whole-simulation captures at 360 and 1280 px. Did not open the lesson page captures (shots); the figure bodies were omitted from the packet.
-
-Judgement: texts, controls and tasks are as before and the learning path (predict N and a, vary only the angle, read components, then theory, example, draw alone) stands. The redrawn simulation does not change what a student must work out. The arrows stay in one scale, the labels (N, G, F, F_x, F_y) are legible at 360 px, the blue velocity arrow sits only in the situation picture, colour never carries meaning alone (every arrow is named). The ice and sled drawings are recognisable and make the state (pull versus push, angle) easier to read. The readings below the figure agree with the diagram (G 196 N, N 146 N, F_x 87 N, |F_y| 50 N). The wide layout at 1280 px places the readings and controls compactly under the figures; nothing is cut off. An experiment can refute its prediction (N falls with angle, a falls with angle). Workload fits an hour (optional items marked).
+- Path from fy4-4: eight-step guide, components, staged eight-step example.
+- Push case of the opening question is covered on the required path (check 3).
+- fbd plan practised (identify, select, error, draw, equations); each distractor diagram has one error that its feedback names.
+- Hero aside, theory figures sit beside their text and are legible at 390 and 1280 px.
+- Hissi option lengths are distinguishable.
+- Experiment controls and locking are understandable at 390 px; build mode opened and tried.
+- Workload fits one lesson; exit ticket tests the core ideas.

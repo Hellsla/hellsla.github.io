@@ -1,16 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: b2aa45f8769ad080
+CONTENT-HASH: 602d7bd4791ee2ec
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] sim 360/390 px, Tilannekuva — at 360 px the trees on both sides and the sled's shadow are very small and the rope/handle dot nearly merges with the sky; decorative only, nothing needed for understanding. Optional: slightly larger handle dot at narrow widths.
+- [Minor] sim 1280 px, build mode — the six palette checkboxes and *Tarkista* appear above the *Voimakuvio* select that opens them, mixed with *Nopeus* and the components checkbox, and *Tarkista* seems to belong to *liikevoima* (also at 390 px) — put select, palette and *Tarkista* together, in that order, each on full-width rows.
+- [Minor] sim canvas, build mode, arrows at maximum length (390 px) — a downward $\overline{F}$ label is clamped onto its own arrow and grip and reads as struck through; $\overline{F}_\mu$ and $\overline{N}$ crowd their grips — place a clamped label beside the arrow.
+- [Minor] inquiry.json howto — "raahaamalla nuolen kärkeä tai nuolinäppäimillä": in pushing, the rope/handle force is dragged from its tail, and the keys are not specified — "raahaamalla nuolen vapaata päätä tai nuolinäppäimillä (vasen ja oikea kääntävät, ylös ja alas muuttavat pituutta)".
+- [Minor] sim, build mode — the components checkbox stays visible but draws nothing in the reader's diagram — hide or disable it there.
 
 ## Checked
-- Delta (simulation drawing only): fy4-5-sim-t50-390.png, fy4-5-lab-1280.png (sim in page, 1280 px).
-- Before/after sheets: docs/audits/2026-12-18-sim-grafiikka-fy4a/fy4-5-ennen-jalkeen.png (360, 390, 1280 px; pull, push, moving, components, 80 degrees) and fy4-5-koko-360.png.
-- Result: no label, arrow, readout or control moved; force diagram panel keeps labels and arrows (red force, blue velocity, dashed components) legible, the new panel edge is a thin quiet line; sled, ice, rope and handle read clearly; scenery stays behind the phenomenon and does not crowd the middle third; no overflow or clipping in the full sim at 360 px.
+- Packet captures: fy4-5-sim-390.png, fy4-5-lab-1280.png. These predate the current inquiry text, so I took my own captures from preview/ (temporary, outside the project).
+- Build mode, all five forces: 390, 1280 and 360 px; maximum lengths (390, 1280); push (1280, 390 at 2x); crossed criteria (390); correct diagram with all ticks (390 canvas).
+- New intro text, stacked and side-by-side layouts: no clipping or horizontal overflow, no page errors; five grips, 40 px targets.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

@@ -1,18 +1,19 @@
-VERDICT: PASS
-CONTENT-HASH: b2aa45f8769ad080
+VERDICT: FAIL
+CONTENT-HASH: 602d7bd4791ee2ec
 
 ## Blocking
+- **A** assets/sims/fy4/fy4-5/sim.js:136 — `v = Math.min(v + f.a * dt, 12)` freezes the velocity while the forces go on. Seen in the browser (pull, F = 100 N, α = 0°, 20 kg): about 2,4 s after Käynnistä the readout stays at v = 12,0 m/s with ΣF_x = 100 N and a = 5,00 m/s², and the sled moves at constant velocity. The capture sim-t100-1280 shows the same with a = 4,33 m/s². This contradicts ΣF = ma and the lesson's own rule that constant velocity means zero net force, and no box mentions a limit. The line is older than this change; earlier reviews missed it. — Fix: stop the run at the limit (pause, keep the last v, and say in the model box that the run ends there), or let v grow and cap only the drawing (arrow length, scroll speed). Add an assertion that v never stays constant while running with a > 0.
 
 ## Polish
+- lessons/FY4/fy4-5/figures.py:463 and 504 — the option diagrams of kertaus and pred-1 draw the ice surface, but the lesson says a voimakuvio holds only the object and its forces — leave out `ground()`.
 
 ## Checked
-- Read the whole packet: course goals, scope and the slot, glossary, check results, lesson.md, inquiry.json, lesson-answers.py, exit-ticket.json, sim-spec.md, sim.js, the guardrails and docs/force-diagrams.md.
-- `git diff origin/main...HEAD -- assets/sims/fy4/fy4-5/sim.js`: only drawing code changed (sky, clouds, hills, spruces, ice reflections, shadow, runners, boards, rope and handle look, a mitten, a white edge on the velocity arrow, the panel edge, the gradient on the rectangle, the force arrows redrawn on the canvas context). `forces()`, `simState`, the adapter, the controls, the readout and the label texts did not change.
-- The new `arrow()` still puts the tip at `at + vec·S` (the head ends at L, which is the scaled length), so the arrows stay to scale and a push still ends at the handle's corner. The head shrinks only when an arrow is shorter than 17 px, and the tip stays where it was.
-- The situation picture stays pictorial. The rope's lighter dashes are brown, in the situation picture and not red, so nobody can take them for components. The velocity is still thin and blue with an open head, beside the sled and never in the force diagram.
-- Model: N = G ∓ F sin α, a = F cos α / m, no friction, F ≤ 150 N < 196 N = G at the smallest mass (F sin α/G ≤ 0,76). The sim's model box and calc box state these conditions.
-- I recomputed every number in one script: worked example a = 2,96 m/s², N = 71,8 N, T_y = 45,9 N, 5,5 m/s² without friction; exp-1 G = 196 N, N(30°) = 146 N, F_y = 50 N, F_x = 87 N, a = 5,0 and 2,5 m/s²; exp-2 N > G; interpret 4,9 N, mistakes 5,9 and 6,9 N, friction 1,7 N; siirto 22,6 N, mistakes 19,6, 16,6 and 3,0 N; check-2 51,2 N, mistakes 39,2, 61,0 and 102 N; check-3 52 N and 148 N. All agree with lesson-answers.py and the texts.
-- The predictions, the Etsi virhe item, the lift item, check-1 and the exit ticket each have exactly one correct option, and the feedback on every distractor is right.
-- Force diagrams against the reviewer checklist: the example figure (components dashed, friction from the rear corner, N shorter than G), the exp-1, interpret and check-2 solution diagrams, and the check-3 model answer (N > G when pushing).
-- Captures fy4-5-sim-1280.png and fy4-5-exp-exp-2-390-1.png (timestamped after the sim commit): the pull and push diagrams match the readout (N 146 N and 196 N, F at the right corner).
-- Hash b2aa45f8769ad080 at the start and at the end.
+- Recomputed in one script: the example (2,96 m/s², 71,8 N, 45,9 N, 5,5 m/s²), exp-1, aineisto, siirto, check-2 and check-3, with every mistake value; all agree.
+- Sim in the browser: at 0°, 30° and 60°, pull gives N = 196, 146, 110 N and push 196, 246, 283 N; a = 5,0, 4,33, 2,5 m/s²; ΣF_y = 0.
+- exp-1 and exp-2 lock tapa, F and m, so only α varies; the measured keys exist.
+- Build mode, read and run: right pull and push diagrams pass all three criteria; N = G at 30° fails only the lengths; F at 45° instead of 30° fails only the directions.
+- Build-mode tolerance: 15° steps against 5° slider steps leave at most 5°, inside the 10° limit.
+- F sin α ≤ 148 N < 196 N, so the sled never leaves the ice, as the model box says.
+- Force diagrams in the captures and figures.py: causes, directions, lengths and names are right; each wrong option has its one intended error.
+- Predictions, Etsi virhe, hissi and check-1 have exactly one right option; feedback and exit ticket are right.
+- Hash the same at the start and the end.

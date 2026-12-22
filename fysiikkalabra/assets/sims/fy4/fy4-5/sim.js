@@ -129,14 +129,22 @@ new p5((p) => {
     });
   };
 
+  // an experiment's numeric question asks for F_y: while the experiment locks the controls the readout keeps |F_y| back, until a number is checked (B 685)
+  let answered = false;
+  document.addEventListener('submit', (e) => {
+    const form = e.target.closest && e.target.closest('.exp-question form.check');
+    const input = form && form.querySelector('input');
+    if (input && window.flParse && Number.isFinite(window.flParse(input.value))) { answered = true; p.redraw(); }
+  }, true);
+
   p.draw = () => {   // the speed select scales simulated time, so it changes only the pace
     const want = (document.getElementById('sim-root').clientWidth || 600) < 520 ? STACK : WIDE;
     if (want !== G_) { G_ = want; S = G_.s; D = G_.d; SLED.x = G_.sled; p.resizeCanvas(600, G_.h); }
     const f = forces();
-    if (running) { const dt = Math.min(p.deltaTime, 100) / 1000 * Number(selSpeed.value()); v = Math.min(v + f.a * dt, 12); scroll = (scroll + v * dt * 40) % 60; }
+    if (running) { const dt = Math.min(p.deltaTime, 100) / 1000 * Number(selSpeed.value()); v += f.a * dt; scroll = (scroll + Math.min(v, 12) * dt * 40) % 60; }   // only the drawn ground has a top speed: the readout keeps ΣF = ma
     lF.html(__('voima', { F: tx(f.F, 0) })); lA.html(__('kulma', { a: tx(f.al * 180 / Math.PI, 0) }));
     const bt = running ? __('tauko') : __('kaynnista'); if (btn.elt.textContent !== bt) btn.elt.textContent = bt;
-    readout.html(__('lukemat', { G: tx(f.G, 0), N: tx(f.N, 0), Fx: tx(f.Fx, 0), Fy: tx(Math.abs(f.Fy), 0), sx: tx(f.sumFx, 0), a: tx(f.a, 2), v: tx(v, 1) }));
+    readout.html(__('lukemat', { G: tx(f.G, 0), N: tx(f.N, 0), Fx: tx(f.Fx, 0), Fy: !answered && [slF, slA, selM, selTapa].some((e) => e.elt.disabled) ? '?' : tx(Math.abs(f.Fy), 0), sx: tx(f.sumFx, 0), a: tx(f.a, 2), v: tx(v, 1) }));
     // an experiment that has locked a control reads the ready-made diagram: build mode waits until it ends
     const locked = [slF, slA, selM, selTapa].some((e) => e.elt.disabled);
     if (locked && building()) { selKuvio.selected('valmis'); verdict = null; }
