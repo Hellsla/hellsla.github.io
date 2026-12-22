@@ -18,7 +18,8 @@ Drag handles (work queue 58.1, templates/sim-embed.js flSimDrag): a sim that has
 screen and at 1280 px with a mouse: every handle is at least 40 px across, lies on the canvas, can be focused and has a name
 for a screen reader; an arrow key on a focused handle changes the sim and does not scroll the page; a drag with the mouse and
 with a finger changes the sim (and leaves no stale picture); a finger that swipes the canvas beside the handles scrolls the page;
-and a handle that writes sliders writes none that an experiment has locked.
+and a handle that writes sliders writes none that an experiment has locked. A sim whose handles show only in one of its
+modes names the way there in tests/sims/<id>.json: an entry {"handles": "<JS run before the handle checks>"} with no "expr".
 One line per sim; details only on failure.
 A slow machine (2026-11-10, after main's CI failed on a slow runner): every sim advances by Math.min(p.deltaTime, 100)
 a frame, so when a frame takes over 100 ms simulated time falls behind the wall clock, and an assertion that waits
@@ -171,13 +172,14 @@ SIG_JS = "(() => { const S = Object.assign({}, window.simState); delete S.labels
 INPUTS_JS = "JSON.stringify([...document.querySelectorAll('#sim-root input[type=range], #sim-root select')].map((e) => e.value))"
 
 
-def handles(b, page_file, static):
+def handles(b, page_file, static, prep=None):
     """Returns (ok, note, bad) for the drag handles of flSimDrag (docstring above); a sim without handles passes with no note."""
     bad, n = [], 0
     for w, touch in ((390, True), (1280, False)):
         ctx = b.new_context(viewport={"width": w, "height": 844 if touch else 900}, has_touch=touch)
         page = ctx.new_page(); page.goto(page_file.as_uri())
         page.evaluate("document.getElementById('sim') && document.getElementById('sim').scrollIntoView()"); ready(page); page.wait_for_timeout(300)
+        if prep: page.evaluate(prep); page.wait_for_timeout(300)
         H = page.evaluate(HANDLES_JS)
         if not H: ctx.close(); continue
         n = len(H)
@@ -313,6 +315,8 @@ with sync_playwright() as pw:
         state = page.evaluate("window.simState")
         tests = ROOT / "tests/sims" / f"{lid}.json"
         checks = json.loads(tests.read_text()) if tests.exists() else []
+        prep = next((c["handles"] for c in checks if "handles" in c), None)   # the way to a mode that has drag handles (language-neutral JS)
+        checks = [c for c in checks if "expr" in c]
         translated = page_file.parent != OUT
         if translated: checks = []   # the assertions name controls, options and readouts in Finnish words and build on each
                                      # other's state: they run on the Finnish page; the same sim code is loaded and swept here
@@ -329,7 +333,7 @@ with sync_playwright() as pw:
         sweep_ok, sweep_note, sweep_bad = sweep(b, page_file) if state is not None else (True, "", [])
         dem_ok, dem_note, dem_bad = on_demand(b, page_file, lid, translated) if state is not None else (True, "", [])
         sweep_note += f", {dem_note}" if dem_note else ""; sweep_bad += dem_bad
-        han_ok, han_note, han_bad = handles(b, page_file, "on demand" in dem_note) if state is not None else (True, "", [])
+        han_ok, han_note, han_bad = handles(b, page_file, "on demand" in dem_note, prep) if state is not None else (True, "", [])
         sweep_note += f", {han_note}" if han_note else ""; sweep_bad += han_bad
         ok = not errors and state is not None and not bad and sweep_ok and dem_ok and han_ok
         fails += not ok
