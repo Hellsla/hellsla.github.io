@@ -1837,7 +1837,7 @@ def build_language(lang):
     global SIM_PAGE
     SIM_PAGE = simulaatiogalleria.PAGE if sim_mods else None
     if sim_mods:
-        (out / simulaatiogalleria.PAGE).write_text(page(T("simulaatiot.title"), simulaatiogalleria.body(T, sim_mods), f'<a href="index.html">{T("site.name")}</a> › {esc(T("simulaatiot.title"))}',
+        (out / simulaatiogalleria.PAGE).write_text(page(T("simulaatiot.title"), simulaatiogalleria.body(T, sim_mods, UP), f'<a href="index.html">{T("site.name")}</a> › {esc(T("simulaatiot.title"))}',
                                                         simulaatiogalleria.PAGE, T("simulaatiot.lead"), main_class="reading kaava-page sim-page"))
     # Käsitetakomo (teacher 2026-11-03, scripts/concept_cards.py): every module's cards, topics and the student's own deck
     if concept_cards.modules(concept_cards.data_lang(lang)):
