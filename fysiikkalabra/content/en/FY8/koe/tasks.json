@@ -790,7 +790,7 @@
      "id": "c",
      "kind": "calc",
      "points": 4,
-     "text": "Use the graph to determine the attenuation coefficient $\\mu$ and the half-value thickness of lead. The attenuation coefficient is the constant of the attenuation law $R = R_0 e^{-\\mu d}$, where $R$ is the net pulse rate (chapter *Ionising radiation and the body*).",
+     "text": "Use the graph to determine the attenuation coefficient $\\mu$ and the half-value thickness of lead. The attenuation coefficient $\\mu$ is the constant of the attenuation law written for the net pulse rate (chapter *Ionising radiation and the body*).",
      "answer": [
       {
        "name": "mu",
