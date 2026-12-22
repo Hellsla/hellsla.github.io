@@ -183,6 +183,8 @@ def road_errors(code, c):
             seen.add(i)
     for n, s in enumerate(r.get("sessions", []), 1):
         w = f"{where}.sessions[{n}]"
+        ch = c.get("chapters", [])
+        if n <= len(ch) and ch[n - 1]["title"] != s.get("title"): errs.append(f"{w}: title {s.get('title')!r} must equal chapter {n}'s title {ch[n - 1]['title']!r}")
         errs += [f"{w}: no {f}" for f in ("title", "question", "link") if not str(s.get(f, "")).strip()]
         if not 2 <= len(s.get("goals", [])) <= 3: errs.append(f"{w}: 2-3 goals, not {len(s.get('goals', []))}")
         if not s.get("core"): errs.append(f"{w}: no core unit")
@@ -338,30 +340,17 @@ def topics_html(c, T, hrefs, lang_attr):
     return f'<div class="fy9-topics" id="unit-cards">{donut_html(T)}{out}</div>'
 
 
-def road_html(c, T, hrefs):
-    """"Your Road to Fusion" (97.3): the sessions in order, each a closed box (the first open) with its question, goals, core
-    unit(s), task and further reading, and the course's other parts. All text is the course's own language (the page of
-    another language marks it lang=…), so every language shows the same; links go to the unit's version in the page's
-    language (hrefs). The unit cards stay below as the directory."""
-    r = c["road"]; L = r["labels"]
+def road_intro(c, T, i, hrefs, lang_attr=""):
+    """Chapter i's opening on the course page (97.20, teacher 2026-12-20): the chapter's question, "You will learn to" with
+    its goals and its task, from road.sessions[i-1] (session i is chapter i, same title: road_errors), under the chapter's
+    row over its cards. The cards below are the one list of the lessons; the optional ones carry the star."""
+    r = c.get("road") or {}; ss = r.get("sessions", [])
+    if i > len(ss): return ""
+    s = ss[i - 1]; L = r["labels"]; t = s["task"]
     titles = {u["id"]: u["title"] for ch in c["chapters"] for u in ch["units"]}
-    lang = c.get("language"); la = f' lang="{lang}"' if lang and lang != T.lang and T.lang not in c.get("translations", []) else ""
-    def unit(i):
-        return f'<a href="{hrefs[i][1]}">{esc(titles[i])}</a>' if i in hrefs else f'<span>{esc(titles[i])}</span> <span class="tag">{T("site.lesson_coming")}</span>'
-    def units(ids): return "<ul>" + "".join(f"<li>{unit(i)}</li>" for i in ids) + "</ul>"
-    out = ""
-    for n, s in enumerate(r["sessions"], 1):
-        t = s["task"]
-        body = (f'<h4>{esc(L["goals"])}</h4><ul>' + "".join(f"<li>{esc(g)}</li>" for g in s["goals"]) + "</ul>"
-                + f'<h4>{esc(L["core"])}</h4>{units(s["core"])}'
-                + f'<h4>{esc(L["task"])}</h4><p>{unit(t["unit"]).replace(esc(titles[t["unit"]]), esc(t["title"]), 1)}</p>'
-                + (f'<h4>{esc(L["further"])}</h4>{units(s["further"])}' if s.get("further") else "")
-                + f'<h4>{esc(L["link"])}</h4><p>{esc(s["link"])}</p>')
-        out += (f'<li><details class="road-session"{" open" if n == 1 else ""}><summary><span class="road-n">{n}</span><span class="road-t"><strong>{esc(s["title"])}</strong>'
-                f'<span class="road-q">{esc(s["question"])}</span></span></summary><div class="road-body">{body}</div></details></li>')
-    extras = "".join(f'<li><strong>{esc(x["title"])}</strong>' + units(x["units"]) + "</li>" for x in r.get("extras", []))
-    return (f'<section class="road" id="road"{la}><h2>{esc(r["title"])}</h2><p class="road-question">{esc(r["question"])}</p>'
-            f'<ol class="road-list">{out}</ol>' + (f'<ul class="road-extras">{extras}</ul>' if extras else "") + "</section>")
+    task = (f'<a href="{hrefs[t["unit"]][1]}">{esc(t["title"])}</a>' if t["unit"] in hrefs else f'<span>{esc(t["title"])}</span> <span class="tag">{T("site.lesson_coming")}</span>')
+    return (f'<div class="ch-intro"{lang_attr}><p class="ch-q">{esc(s["question"])}</p><h4>{esc(L["goals"])}</h4><ul>'
+            + "".join(f"<li>{esc(g)}</li>" for g in s["goals"]) + f'</ul><p class="ch-task"><strong>{esc(L["task"])}:</strong> {task}</p></div>')
 
 
 def about_html(c, T, chapters, published):
@@ -398,7 +387,6 @@ def page_body(code, c, T, chapters, published, investigations=(), guides_html=""
         lang_attr = f' lang="{c["language"]}"' if c.get("language") and c["language"] != T.lang and T.lang not in c.get("translations", []) else ""
         css = ROOT / "assets" / "units" / code.lower() / "units.css"
         if css.is_file(): out += f'<link rel="stylesheet" href="units/{code.lower()}/units.css">'
-        if c.get("road"): out += road_html(c, T, hrefs)
         out += (f'<h2 id="chapters">{T("units.chapters")}</h2>'
                 + ("" if c.get("coach") else f'<p class="section-lead">{T("units.chapters_lead")}</p>'      # FY9 (work queue 40.3): no lead paragraphs under the heading
                    + (f'<p class="section-lead local-overview">{esc(c["overview"])}</p>' if c.get("overview") else "")))
@@ -406,7 +394,8 @@ def page_body(code, c, T, chapters, published, investigations=(), guides_html=""
         for i, ch in enumerate(c["chapters"], 1):
             # the course's chapter on a row of its own over its units, with their count (teacher 2026-11-10; the heading
             # only, no question under it, teacher 2026-11-08)
-            items += cardgrid.theme_row(f'{i} · {esc(ch["title"])}', T.count("units.row_units", len(ch["units"])), h_attrs=lang_attr)
+            items += cardgrid.theme_row(f'{i} · {esc(ch["title"])}', T.count("units.row_units", len(ch["units"])), h_attrs=lang_attr,
+                                        intro=road_intro(c, T, i, hrefs, lang_attr))
             for j, u in enumerate(ch["units"], 1):
                 lab = ""
                 num = T("site.chapter_n", n=f"{i}.{j}"); title = f'<span{lang_attr}>{esc(u["title"])}</span>' if lang_attr else esc(u["title"])
