@@ -389,7 +389,7 @@
       "mistakes": [
         {
           "value": 10.8,
-          "feedback": "You calculated $T_{1/2}\\ln(A_0/A)$. Divide by $\\ln 2$ as well: that gives the number of half-lives that the ratio $6.00$ corresponds to."
+          "feedback": "You calculated $T_{1/2}\\ln(A_0/A)$. Divide by $\\ln 2$ as well: the number of half-lives is $\\tfrac{\\ln 6.00}{\\ln 2} \\approx 2.58$, not $\\ln 6.00 \\approx 1.79$."
         },
         {
           "value": 36.1,

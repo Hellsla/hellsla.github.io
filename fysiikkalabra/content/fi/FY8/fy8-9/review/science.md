@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 711b4f11cf87ef06
+CONTENT-HASH: 9fad561987b74e60
 
 ## Blocking
 
@@ -8,7 +8,7 @@ CONTENT-HASH: 711b4f11cf87ef06
 - lesson-answers.py `ex-factor` comment says 0,17750; the value is 0,17754.
 
 ## Checked
-- Rechecked after the last edit (only the `siirto` solution changed): the rounding reason is right; both activities and the half-life have three significant figures.
+- Rechecked the last edits only: mistake values 10,77, 36,06 and 10,02 h are right, and so are the feedbacks for 36,1 and 10,0 and the corrected one for 10,8 (ln 6 / ln 2 = 2,58 half-lives, ln 6 = 1,79); the new lines of lesson-answers.py compute them; the rounding reason is right.
 - `siirto` recomputed: ln 6 / ln 2 = 2,585, t = 15,536 h, answer 15,5 h right; at 15,5 h the activity is still 201 MBq, so the limit is kept. Tolerance accepts 15,2–15,8 h. Hints, law, conversion and the 12–18 h check are right.
 - Iodine-131 stop box: 2,459 half-lives, 19,72 d, 18,2 % left; right.
 - Symbols paragraph: A, N and λ were the mass number, neutron number and wavelength in fy8-8, as said.

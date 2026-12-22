@@ -389,7 +389,7 @@
       "mistakes": [
         {
           "value": 10.8,
-          "feedback": "Laskit $T_{1/2}\\ln(A_0/A)$. Jaa tulos vielä luvulla $\\ln 2$. Silloin saat, montako puoliintumisaikaa suhde $6{,}00$ vastaa."
+          "feedback": "Laskit $T_{1/2}\\ln(A_0/A)$. Jaa tulos vielä luvulla $\\ln 2$. Puoliintumisaikojen määrä on $\\tfrac{\\ln 6{,}00}{\\ln 2} \\approx 2{,}58$. Se ei ole $\\ln 6{,}00 \\approx 1{,}79$."
         },
         {
           "value": 36.1,
