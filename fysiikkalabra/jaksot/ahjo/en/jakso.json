@@ -566,7 +566,7 @@
           "goal": "You recognise print defects and check by measuring whether a fix improved the print.",
           "wait": "If the printer is busy, measure the class's earlier test cubes at the same points and compare them with the model. Work out from the measurements which setting is worth changing, and record a prediction before your own print.",
           "safety_note": "Remove a print as the teacher shows only once the bed has cooled. Do not reach into the printer while it moves.",
-          "predict": "Predict before you measure how much a size of your print differs from the model.",
+          "predict": "Before you measure, predict how much one dimension of your print differs from the model.",
           "decide": "Choose one setting you would change and the spot you will measure, and write down why.",
           "teacher": {"time": "Start now 10 min, prediction and decision 5 min, Try 20 min, Modify or Challenge yourself 25 min, wrap-up 10 min, tidying up 5 min.", "prep": "Collect failed prints in the box of mistakes. Have callipers ready and make sure there is printing time for the test piece."}
         },
@@ -696,7 +696,7 @@
             "sarjaplotteri"
           ],
           "goal": "You read a sensor with an analogue input and interpret the readings in the serial plotter.",
-          "predict": "Predict before you cover the sensor what reading you get in the room's light and what when it is covered.",
+          "predict": "Before you cover the sensor, predict the reading in room light and when it is covered.",
           "decide": "From your own measurements, choose a threshold below which a reading means dark, and give your reason.",
           "teacher": {"time": "Start now 10 min, prediction and decision 5 min, Try 20 min, Modify or Challenge yourself 25 min, wrap-up 10 min, tidying up 5 min.", "prep": "Upload the serial plotter sketch and try the circuit yourself beforehand."}
         },

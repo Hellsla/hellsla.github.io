@@ -296,14 +296,14 @@ def _extras():
     for x in (y for k in d["courses"] for y in k["lessons"]): x.pop("predict", None); x.pop("decide", None)
     for k in d["courses"]: k.get("assessment", {}).pop("criteria", None)
     plain = (lohkot_ahjo.about_section(d, c, "x"), ahjo.compose({"type": "ahjo-tasot", "u": d["ui"], "l": l}))
-    expect("extras: a plan without them shows neither", "kr-table" not in plain[0] and "ahjo-own" not in plain[1] and not ahjo.check_extras("x", d))
+    expect("extras: a plan without them shows neither", "kr-table" not in plain[0] and "ahjo-own-" not in plain[1] and not ahjo.check_extras("x", d))
     d["ui"].update(lesson_predict="P-label", lesson_decide="D-label")
     l.update(predict="P <text>", decide="D text")
     c["assessment"]["criteria"] = {"caption": "C", "head": ["K", "O", "N"], "rows": [["k1", "o1", "n1"]]}
     steps = ahjo.compose({"type": "ahjo-tasot", "u": d["ui"], "l": l})
     first = steps[:steps.find('ahjo-step-2')]
     expect("extras: the prediction before the first level's text and the decision after it, escaped",
-           0 <= first.find("P-label") < first.find(ahjo.esc(l["levels"]["try"])) < first.find("D-label") and "P &lt;text&gt;" in first and steps.count("ahjo-own") == 2, first)
+           0 <= first.find("P-label") < first.find(ahjo.esc(l["levels"]["try"])) < first.find("D-label") and "P &lt;text&gt;" in first and steps.count("ahjo-own-") == 2, first)
     about = lohkot_ahjo.about_section(d, c, "x")
     expect("extras: the criteria table is in the assessment section", 'class="kr-table"' in about[about.find('id="arviointi"'):] and "n1" in about)
     expect("extras: complete data passes", not ahjo.check_extras("x", d), ahjo.check_extras("x", d))

@@ -48,8 +48,8 @@ def kytkenta():
     wire(f, (205, yb), (205, 305), (169, 305))
     f.circle(85, yb, 5, INK); f.circle(205, yb, 5, INK)
     meter(f, 145, 305, "V")
-    f.tex(80, 330, r"\text{punainen}", "middle", HOT, size=18)
-    f.tex(212, 330, r"\text{musta}", "middle", size=18)
+    f.tex(80, 330, r"\text{punainen}", "middle", HOT, size=22)
+    f.tex(212, 330, r"\text{musta}", "middle", size=22)
     f.tex(145, 378, r"\text{jännite: rinnan}", "middle")
     # right: current, the meter in the loop between the battery's + pole and the resistor
     x0, x1 = 360, 540
@@ -57,8 +57,8 @@ def kytkenta():
     wire(f, (x0, 131), (x0, yt), (x1, yt), (x1, yb), (457, yb))
     resistor(f, 450, yt); led(f, x1, 155); battery(f, 450, yb)
     meter(f, x0, 155, "mA")
-    f.tex(x0 + 8, 250, r"\text{punainen}", "middle", HOT, size=18)
-    f.tex(x0 + 34, 120, r"\text{musta}", "start", size=18)
+    f.tex(x0 + 8, 250, r"\text{punainen}", "middle", HOT, size=22)
+    f.tex(x0 + 8, 112, r"\text{musta}", "start", size=22)
     f.tex(450, 378, r"\text{virta: sarjaan}", "middle")
     return f.svg()
 

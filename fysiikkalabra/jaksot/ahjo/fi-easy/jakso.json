@@ -531,7 +531,7 @@
           "wait": "Jos tulostin on varattu, testaa opettajan valmiiksi tulostamaa palkkia. Katso sillä aikaa PrusaSlicerista, kuinka kauan oma palkkisi tulostuu. Arvaa, kestääkö se enemmän vai vähemmän. Testaa oma palkki, kun se on valmis.",
           "predict": "Arvaa ennen koetta: kuinka paljon palkki kantaa?",
           "decide": "Päätä, millä täytöllä ja tulostussuunnalla tekisit palkin. Kirjoita perustelu. Voit kokeilla valintaasi Muokkaa-tasolla.",
-          "teacher": {"time": "Aloita heti 10 min. Ennuste ja päätös 5 min. Kokeile 20 min. Muokkaa tai Haasta itsesi 25 min. Koonti 10 min. Siivous 5 min.", "prep": "Tulosta vertailupalkki ennen tuntia ja kokeile kuormituskoe itse. Varaa kirjapinot, pussit ja painot."}
+          "teacher": {"time": "Aloita heti 10 min. Ennuste ja päätös 5 min. Kokeile 20 min. Muokkaa tai Haasta itsesi 25 min. Koonti 10 min. Siivous 5 min.", "prep": "Tulosta vertailupalkki ennen tuntia ja kokeile kuormituskoe itse. Varaa kirjapinot, pussit ja kuormat."}
         },
         {
           "title": "Tulosteen arviointi ja korjaaminen",
@@ -600,7 +600,7 @@
           "goal": "Opit kytkemään LEDin ja vastuksen. Opit, mikä ero on sarjaan- ja rinnankytkennällä.",
           "predict": "Arvaa ennen kytkemistä: miten LEDin kirkkaus muuttuu, jos vastus on suurempi?",
           "decide": "Valitse, millä vastuksella tekisit oman merkkivalon. Perustele: miten suurempi vastus muuttaa virtaa ja kirkkautta?",
-          "teacher": {"time": "Aloita heti 10 min. Ennuste ja päätös 5 min. Kokeile 20 min. Muokkaa tai Haasta itsesi 25 min. Koonti 10 min. Siivous 5 min.", "prep": "Rakenna yksi malliksi kytketty piiri. Laita tarvikkeet valmiiksi pareittain."}
+          "teacher": {"time": "Aloita heti 10 min. Ennuste ja päätös 5 min. Kokeile 20 min. Muokkaa tai Haasta itsesi 25 min. Koonti 10 min. Siivous 5 min.", "prep": "Rakenna malliksi yksi piiri. Laita tarvikkeet valmiiksi pareittain."}
         },
         {
           "title": "Mittaaminen yleismittarilla",

@@ -463,7 +463,7 @@ def _now(b):
 def _levels(b):
     u, l = b["u"], b["l"]
     def line(key):    # the lesson's own prediction and decision, in the first level (B 611)
-        return f'<p class="ahjo-own"><span class="ahjo-meta-l">{esc(u["lesson_" + key])}:</span> {esc(l[key])}</p>' if l.get(key) else ""
+        return f'<p class="ahjo-own-{key}"><span class="ahjo-meta-l">{esc(u["lesson_" + key])}:</span> {esc(l[key])}</p>' if l.get(key) else ""
     return ('<section class="ahjo-lsec" aria-labelledby="h-levels"><h2 id="h-levels" class="visually-hidden">' + esc(" · ".join(u["lesson_levels"])) + '</h2><ol class="ahjo-steps">'
             + "".join(f'<li class="ahjo-step ahjo-step-{n}"><h3><span class="ahjo-step-l">{esc(lab)}</span> <span class="ahjo-level-n">{esc(note)}</span></h3>{line("predict") if n == 1 else ""}<p>{esc(l["levels"][key])}</p>{line("decide") if n == 1 else ""}</li>'
                       for n, (key, lab, note) in enumerate(zip(("try", "modify", "challenge"), u["lesson_levels"], u["lesson_level_notes"]), 1)) + '</ol></section>')
