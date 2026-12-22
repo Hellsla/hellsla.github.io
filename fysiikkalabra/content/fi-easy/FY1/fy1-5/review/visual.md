@@ -1,18 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: f0005311183d9597
+CONTENT-HASH: fb8ec02bffd93f91
 
 ## Blocking
 
 ## Polish
-- [Minor] sim lead text (sim-390, sim-1280, lab-1280) — "Kärry ajaa suoralla radalla" but the sim now draws a toy car, and Ydinajatus figure 6 still draws a cart — write "Auto ajaa suoralla tiellä" (lang `sims.fy1-5`) or accept the mixed wording.
-- [Minor] sim-1280 at s0 = 0 — the car's rear (wind-up key) and left wheel stick out past the road's left end; harmless, but the key sits close to the flag's arrow.
-- [Minor] sim-390 — the marker posts, tick numbers and graph labels are small (about 8–9 px); readable, carried from before.
+- [Minor] Teoria, "Nopeus kuvaajasta" (theory-1280-2, stage-selita-390-2/3) — "Tasaisessa liikkeessä" opens two sentences close together that both say what keskivauhti is — drop the lead sentence's repeat, e.g. "Keskivauhti on $|\Delta s| : \Delta t$" after the formula.
+- [Minor] for science: same place — the box titled "Keskivauhti" shows $v = \dfrac{\Delta s}{\Delta t}$, while the text beside it gives keskivauhti as $|\Delta s| : \Delta t$ and says the sign of $\Delta s : \Delta t$ shows direction; check the box's title or form.
+- [Minor] Esimerkki 1, vaihe 2 (example-390-1) — "vajaat" is a hard word for S2 readers — write "hieman alle $0{,}1\,\text{AU}$".
+- [Minor] sim lead (sim-390) — "Kärry ajaa suoralla radalla", but the sim draws a car (carried from the previous review) — "Auto ajaa suoralla tiellä".
+- [Minor] Pysähdy ja mieti (stage-selita-390-3) — "$(t, s)$-suorat" breaks before the hyphen at 390 px — keep formula and suffix together in the shared styles.
 
 ## Checked
-- Delta (sim.js drawing only): opened fy1-5-sim-390, fy1-5-sim-1280, fy1-5-lab-1280 (sim beside the experiments) and fy1-5-exp-koe-1-390-1.
-- New scenery (sky, hills, trees, posts), road, flag, car and the blue velocity arrow: the car and arrow are distinct from the background, the blue arrow keeps the velocity colour and the car the orange; nothing clipped, no overflow at 390 or 1280.
-- Graph card: axes, ticks, units (s (m), t (s)), origin ring and the s0 marker are legible; the card does not crowd the readout or controls; the controls and readout below are intact in LaTeX.
-- Not seen: the moving state (speed streaks, spreading ring), only judged from the code (drawn as decoration, not information).
+- Delta: theory-1280-1/2, stage-selita-390-1/2/3, example-390-1/2 (the changed Periaate step), contact-1 and contact-4.
+- Summary (changed bullet): closed box, so I captured it opened at 390 px myself (scratchpad); LaTeX renders, nothing clipped.
+- sim.js (decimal sign): sim-390, sim-t50-390, sim-t50-1280; decimal comma correct in readout and sliders.
+- Graph beside the longer paragraph keeps its placement at 1280 and sits under it at 390; no overflow or broken layout seen.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4

@@ -1,19 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: f0005311183d9597
+CONTENT-HASH: fb8ec02bffd93f91
 
 ## Blocking
 
 ## Polish
-- lesson.md:211, inquiry.json hook — the course brief gives the heliopause crossing as 119,7 AU (NASA/JPL); the lesson uses 119,0 AU from Burlaga et al. 2019. That source is published and the lesson cites it, so it is not an error. If fy1-2 or the exercises use 119,7 AU, add one sentence on the difference (the guardrail "numbers agree between chapters").
-- lesson.md:211 — "nopeus … oli silloin 15,341 km/s": 15,341 km/s is JPL's present (2026) value. In 2018 the probe was about 0,1 km/s faster (the lesson works this out itself at :227). Saying "noin" or "nykyinen nopeus" would be more exact. This changes nothing material (under 1 %).
-- inquiry.json aineisto feedback — the list "0,63, 0,63" shows 0,625 rounded up, while lesson-answers.py's comment says 0,62. This is cosmetic.
+- lesson.md:52 — "Tämän luvun esimerkeissä kappale liikkuu positiiviseen suuntaan. Siksi nopeus on positiivinen" is not true of the whole chapter: the stop-and-think at lesson.md:42 has a walker with v = −2,0 m/s — limit the sentence to the simulation and the worked example.
+- lesson.md:30 — "paikka s on sama kuin kuljettu matka" also needs motion in the positive direction (stated at line 52) — add "ja kappale liikkuu positiiviseen suuntaan".
+- inquiry.json:258 — the task says to read the speed from the fitted line, but the feedback uses the raw points at 1,0 s and 5,0 s (guardrails: slope from two points on the line). The result is unaffected — read the line: about 0,9 m and 2,9 m.
+- inquiry.json:266 — s : t "pienenee tasaisesti" is inexact: the drops are unequal (0,15, 0,12, 0,01, 0,07 m/s) — write "pienenee".
+- lesson.md:121 — 15,341 km/s is said to be the speed at the crossing; the packet's source gives no date for it, and I did not verify it. The slowing over 8 years is only 0,09 km/s, so the answer changes by at most about 0,15 AU — confirm the date or write "noin".
 
 ## Checked
-- I recomputed every number of the lesson and the inquiry in one script with my own formulas. All agree: worked example (2922 d, 0,0088602 AU/vrk, 144,89 → 144,9 AU, 2,17·10¹⁰ km, check 3,2 AU/a), the Feb 2026 model value 142,6 AU, the gravitational slowing of about 0,10 km/s over 8 a, the three pysähdy items, the transfer task 390 m (its mistakes 1092 and 270 are right), the second graph task 4,0 m, Etsi virhe 23 m against 33 m, koe-2 ratios 5,0 and 3,5, aineisto ratios and fit (v ≈ 0,49 m/s, s₀ ≈ 0,44 m), exit ticket 30 km and 10 m.
-- The model s = s0 + vt states its conditions (straight line, constant v, positive direction) wherever it is used. The sign of v and |v| as speed are right. Distance is proportional to time; position is proportional only when s0 = 0. Theory, summary, checks and feedback all say the same.
-- The Voyager comparison treats JPL's value correctly as distance from Earth. It gives the ±1 AU annual variation and does not claim the comparison tests the model more finely than that.
-- The graph figure is to scale: both lines have v = 3 m/s, s0 = 5 m, and the slope triangle has Δt = 2 s, Δs = 6 m. The motion figure has equal spacing. The offset option figure (s0 = 4 m, 2 m/s) matches its text.
-- Every choice item has exactly one correct option, and each distractor's feedback says correctly why it is wrong. The ennuste-1 prompt says the points are model values, so the scatter option is wrong.
-- koe-1 and koe-2 lock s0 and v and vary only t. The simulation's simState reports s and ds at those values (checked in the koe-2 capture).
-- sim.js implements s = s0 + vt. The slope readout is (pos(6) − pos(2))/4 s = v. The ranges stay inside the 60 m track. The velocity arrow is proportional to v. The model box states its limits.
-- Scope: FY1 linear model only. Vectors appear only as the sign of v.
+- One script recomputed the lesson's and inquiry's calculated results; all agree: 2922 d, 0,0088602 AU/vrk, 144,89 AU, 2,17·10¹⁰ km, 142,6 AU (15.2.2026), 390 m (mistakes 1092, 270), 4,0 m, 23 m, exit ticket 30 km and 10 m, aineisto fit 0,49 m/s and 0,44 m.
+- Solar gravity integrated numerically over 8 years: speed −0,087 km/s, distance −0,078 AU; the text's "noin 0,1 km/s" and "vajaat 0,1 AU" are right.
+- Simulation code changed only in the decimal sign. Run at eight settings, koe-1 and koe-2 values included: s, Δs and the slope readout match s₀ + vt, with a decimal comma.
+- koe-1 and koe-2 lock s₀ and v and vary only t.
+- Graph figure to scale (v = 3 m/s, s₀ = 5 m, Δt = 2 s, Δs = 6 m); the four option figures match their texts.
+- Every choice has exactly one correct option; distractor feedback is right apart from the wording above.
+- Sign of v, speed |v| and Δs against distance agree in the formula section, summary and checks.
+- Voyager comparison keeps distance from Earth and from the Sun apart and claims only about 1 AU accuracy.
