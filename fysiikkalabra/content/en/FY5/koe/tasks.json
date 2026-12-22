@@ -198,6 +198,7 @@
   {
    "id": "fy5-k2",
    "title": "Diving board",
+   "rasti": true,
    "source": "example",
    "source_note": "The values for the board and the diver have been made up as an example.",
    "figure": "fy5-koe/fy5-k2-board",
@@ -225,7 +226,7 @@
        "detail": "The support force points up, the weight of the board and the diver's force down."
       },
       {
-       "text": "Explains that the force from the bolt points down: about the support B the weight of the board and the diver's force turn the board in the same direction, the tip downwards, so the force from the bolt must turn it in the opposite direction.",
+       "text": "I wrote that about the support B the weight of the board and the diver's force turn the tip downwards, so the force from the bolt points down.",
        "tag": "concept",
        "points": 1
       }
@@ -252,9 +253,15 @@
      ],
      "criteria": [
       {
-       "key": "equation",
-       "points": 2,
-       "detail": "Moment condition about the support B: $F_\\text{A} \\cdot 1.2\\,\\text{m} = G \\cdot 0.8\\,\\text{m}$ $+ F_\\text{h} \\cdot 2.8\\,\\text{m}$, where the weight of the board acts at its middle."
+       "text": "I wrote the moment condition about the support B with the force from the bolt, the weight of the board and the diver's force.",
+       "tag": "math",
+       "points": 1,
+       "detail": "$F_\\text{A} \\cdot 1.2\\,\\text{m} = G \\cdot 0.8\\,\\text{m}$ $+ F_\\text{h} \\cdot 2.8\\,\\text{m}$, where the weight of the board acts at its middle."
+      },
+      {
+       "text": "I solved the moment condition for the force from the bolt in symbols before substituting any numbers.",
+       "tag": "math",
+       "points": 1
       },
       {
        "key": "fbd_equations",
@@ -263,7 +270,8 @@
       },
       {
        "key": "calculation",
-       "points": 1
+       "points": 1,
+       "detail": "$F_\\text{A} \\approx 1635\\,\\text{N}$ and $N \\approx 2616\\,\\text{N}$."
       },
       {
        "key": "units_precision",
@@ -284,7 +292,7 @@
      },
      "criteria": [
       {
-       "text": "States that the force from the bolt decreases, because the lever arm of the diver's force about the support B becomes shorter; even above the support the weight of the board still requires a force from the bolt.",
+       "text": "I wrote that the force from the bolt decreases because the lever arm of the diver's force about B gets shorter, and that above the support the board's weight still requires it.",
        "tag": "concept",
        "points": 1
       },
@@ -327,7 +335,8 @@
       },
       {
        "key": "calculation",
-       "points": 1
+       "points": 1,
+       "detail": "$k \\approx 6540\\,\\text{N/m}$ and $T \\approx 0.60\\,\\text{s}$."
       },
       {
        "key": "units_precision",
@@ -352,6 +361,7 @@
   {
    "id": "fy5-k3",
    "title": "CubeSat",
+   "rasti": true,
    "source": "example",
    "source_note": "The satellite and its orbit have been made up as an example; CubeSats built by students have been launched into orbits like this.",
    "text": "A CubeSat built by students orbits the Earth in a nearly circular orbit at an altitude of $520\\,\\text{km}$ above the surface. The mass of the satellite is $4.0\\,\\text{kg}$. The mass of the Earth is $5.97 \\cdot 10^{24}\\,\\text{kg}$ and its radius $6371\\,\\text{km}$.",
@@ -382,7 +392,7 @@
        "detail": "The law of gravitation $F = \\gamma\\tfrac{Mm}{r^2}$."
       },
       {
-       "text": "Takes the radius of the orbit from the centre of the Earth as the distance, $r = R + h = 6891\\,\\text{km}$, not the altitude above the surface.",
+       "text": "I used the radius of the orbit from the centre of the Earth as the distance, $r = R + h = 6891\\,\\text{km}$, not the altitude above the surface.",
        "tag": "transfer",
        "points": 1
       },
@@ -419,9 +429,15 @@
      ],
      "criteria": [
       {
-       "key": "equation",
-       "points": 2,
+       "text": "I wrote that the gravitational force gives the satellite its normal acceleration: $\\gamma\\tfrac{Mm}{r^2} = m\\tfrac{v^2}{r}$.",
+       "tag": "math",
+       "points": 1,
        "detail": "The gravitational force is the only force on the satellite, and it gives the normal acceleration: $\\gamma\\tfrac{Mm}{r^2} = m\\tfrac{v^2}{r}$, from which $v = \\sqrt{\\tfrac{\\gamma M}{r}}$."
+      },
+      {
+       "text": "I solved for the orbital speed in symbols, $v = \\sqrt{\\tfrac{\\gamma M}{r}}$, before substituting any numbers.",
+       "tag": "math",
+       "points": 1
       },
       {
        "key": "calculation",
@@ -447,17 +463,17 @@
        "detail": "The only force is the gravitational force of the Earth; no centrifugal force and no support force."
       },
       {
-       "text": "The gravitational force and the acceleration point towards the centre of the Earth and the velocity along the tangent of the orbit, each as an arrow of its own.",
+       "text": "I drew the gravitational force and the acceleration towards the centre of the Earth and the velocity along the tangent, each as its own arrow.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "The camera and the satellite get the same acceleration towards the Earth from gravity: they are in free fall.",
+       "text": "I wrote that gravity gives the camera and the satellite the same acceleration towards the Earth, that is, they are in free fall.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Explains that therefore the satellite exerts no support force on the camera and the camera stays at rest relative to the satellite; weightlessness does not mean that gravity has disappeared.",
+       "text": "I wrote that in free fall the satellite does not support the camera, so the camera stays at rest relative to it, and weightlessness does not mean gravity has disappeared.",
        "tag": "communication",
        "points": 1
       }
@@ -485,7 +501,8 @@
        "detail": "In the lower orbit the orbital speed is greater even though air resistance brakes the satellite, because $v = \\sqrt{\\tfrac{\\gamma M}{r}}$ increases as the radius decreases."
       },
       {
-       "key": "assumptions",
+       "text": "I wrote that the circular orbit model holds while air resistance changes the orbit only a little during one revolution, and that lower down it no longer holds.",
+       "tag": "transfer",
        "points": 1,
        "detail": "The model holds when air resistance changes the orbit only a little during one revolution; lower down the air is denser, the braking grows and the orbit sinks quickly, and then the motion is no longer uniform circular motion."
       }
@@ -508,6 +525,7 @@
   {
    "id": "fy5-k4",
    "title": "Pendulum measurement",
+   "rasti": true,
    "source": "example",
    "source_note": "The measurement results have been made up as an example and are not the results of a real measurement.",
    "text": "A student investigated how the period of a pendulum depends on the length of the string. They hung a metal ball on a light string and measured the string length $l$ from the point of suspension to the top of the ball.\n\nAt each length they displaced the pendulum by about $5^\\circ$ and measured with a stopwatch the time $t_{10}$ in which the pendulum made ten complete periods. The uncertainty of timing by hand is about $0.2\\,\\text{s}$.\n\n| $l\\ (\\text{m})$ | $t_{10}\\ (\\text{s})$ |\n|---|---|\n| $0.300$ | $11.40$ |\n| $0.500$ | $14.43$ |\n| $0.700$ | $17.05$ |\n| $0.900$ | $19.22$ |\n| $1.100$ | $21.27$ |\n| $1.300$ | $23.02$ |",
@@ -533,7 +551,7 @@
      ],
      "criteria": [
       {
-       "text": "$T = \\tfrac{t_{10}}{10} \\approx 1.14\\,\\text{s}$.",
+       "text": "I calculated the period $T = \\tfrac{t_{10}}{10} \\approx 1.14\\,\\text{s}$.",
        "tag": "math",
        "points": 1
       },
@@ -543,7 +561,7 @@
        "detail": "The timing uncertainty is shared among ten periods: $\\Delta T = 0.2\\,\\text{s} : 10 = 0.02\\,\\text{s}$."
       },
       {
-       "text": "Explains that reaction time causes the same uncertainty in starting and stopping the clock whether one or ten periods are measured, so the uncertainty of the period becomes one tenth.",
+       "text": "I wrote that the uncertainty from reaction time is the same whether one or ten periods are timed, so the uncertainty of the period becomes one tenth.",
        "tag": "experiment",
        "points": 1
       }
@@ -556,7 +574,7 @@
      "text": "Calculate $T^2$ for each measurement and draw the $(l, T^2)$ graph. Fit a line to the points.",
      "criteria": [
       {
-       "text": "Calculates the periods and their squares, for example $T^2 \\approx 1.30\\,\\text{s}^2$ for the shortest and $5.30\\,\\text{s}^2$ for the longest pendulum.",
+       "text": "I calculated the period and its square $T^2$ for every measurement.",
        "tag": "math",
        "points": 1
       },
@@ -570,8 +588,14 @@
       },
       {
        "key": "graph_fit",
-       "points": 2,
-       "detail": "The line passes through the middle of the set of points, and the points have not been joined into a broken line."
+       "points": 1,
+       "detail": "The points have not been joined into a broken line."
+      },
+      {
+       "text": "I drew the line so that it passes through the middle of the set of points.",
+       "tag": "graph",
+       "points": 1,
+       "detail": "The line passes through the middle of the set of points."
       }
      ]
     },
@@ -598,7 +622,8 @@
       },
       {
        "key": "calculation",
-       "points": 1
+       "points": 1,
+       "detail": "Slope about $4.02\\,\\text{s}^2/\\text{m}$ and $g \\approx 9.83\\,\\text{m/s}^2$."
       },
       {
        "key": "units_precision",
@@ -614,17 +639,17 @@
      "text": "The length of a pendulum is the distance between the point of suspension and the centre of the ball. Explain why the line of the graph does not pass through the origin. Use the graph to estimate the radius of the ball. Does this affect the result of part c?",
      "criteria": [
       {
-       "text": "The length of the pendulum is $L = l + r$, where $r$ is the radius of the ball, so $T^2 = \\tfrac{4\\pi^2}{g}\\,(l + r)$: the line has shifted upwards.",
+       "text": "I wrote that the length of the pendulum is $L = l + r$, so $T^2 = \\tfrac{4\\pi^2}{g}\\,(l + r)$ and the line has shifted upwards.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Estimates the radius as $1$–$3\\,\\text{cm}$, about $2\\,\\text{cm}$: the line crosses the $T^2$ axis at about $0.09\\,\\text{s}^2$, and $0.09\\,\\text{s}^2 : 4.0\\,\\tfrac{\\text{s}^2}{\\text{m}} \\approx 0.02\\,\\text{m}$.",
+       "text": "I read from the graph where the line crosses the $T^2$ axis and calculated a ball radius of $1$–$3\\,\\text{cm}$.",
        "tag": "graph",
        "points": 1
       },
       {
-       "text": "States that a constant error in the length shifts the line but does not change its slope, so $g$ determined from the slope does not change.",
+       "text": "I wrote that a constant error in the length shifts the line but does not change its slope, so $g$ does not change.",
        "tag": "experiment",
        "points": 1
       }
@@ -647,6 +672,7 @@
   {
    "id": "fy5-k5",
    "title": "Kantele",
+   "rasti": true,
    "source": "example",
    "source_note": "The length and frequency of the string have been made up as an example; they are typical of a kantele.",
    "text": "The strings of a kantele are fixed at both ends. The vibrating part of one string is $0.550\\,\\text{m}$ long, and the string sounds at the fundamental frequency $196\\,\\text{Hz}$. The speed of sound in air is $343\\,\\text{m/s}$.",
@@ -658,22 +684,22 @@
      "text": "Draw how the string vibrates at the fundamental frequency and at the next natural frequency. Mark the nodes and antinodes in the figures. Use the reflection of waves to explain why the string vibrates only at certain frequencies.",
      "criteria": [
       {
-       "text": "At the fundamental frequency the string has nodes at its ends and one antinode in the middle; at the next natural frequency two antinodes and a node also in the middle.",
+       "text": "I drew nodes at the ends and one antinode in the middle for the fundamental, and two antinodes with a node also in the middle for the next natural frequency.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "The nodes and antinodes have been marked and named in both figures.",
+       "text": "I labelled the nodes and antinodes in both figures.",
        "tag": "communication",
        "points": 1
       },
       {
-       "text": "A wave travelling along the string is reflected at the fixed ends, and waves travelling in opposite directions form a standing wave.",
+       "text": "I wrote that the wave is reflected at the fixed ends and that waves travelling in opposite directions form a standing wave.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "A standing wave forms only when there are nodes at the ends of the string, that is when the length of the string is a multiple of half a wavelength, $L = n \\cdot \\tfrac{\\lambda}{2}$; only the frequencies corresponding to these wavelengths survive.",
+       "text": "I wrote that there must be nodes at the ends, that is $L = n \\cdot \\tfrac{\\lambda}{2}$, so only the frequencies of these wavelengths survive.",
        "tag": "communication",
        "points": 1
       }
@@ -716,7 +742,7 @@
        "detail": "$v \\approx 216\\,\\text{m/s}$."
       },
       {
-       "text": "The natural frequencies are multiples of the fundamental frequency, $f_n = n f_1$: $392\\,\\text{Hz}$ and $588\\,\\text{Hz}$.",
+       "text": "I calculated the natural frequencies as multiples of the fundamental, $f_n = n f_1$, and got $392\\,\\text{Hz}$ and $588\\,\\text{Hz}$.",
        "tag": "math",
        "points": 1
       },
@@ -743,12 +769,12 @@
        "detail": "$\\lambda = \\tfrac{v}{f} \\approx 1.75\\,\\text{m}$."
       },
       {
-       "text": "The sound gets its frequency from the string, so the frequency in air is the same as on the string.",
+       "text": "I wrote that the sound gets its frequency from the string, so the frequency in air is the same as on the string.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "The wavelength is different because the speed of a wave depends on the medium: $343\\,\\text{m/s}$ in air, about $216\\,\\text{m/s}$ on the string.",
+       "text": "I wrote that the wavelength is different because the speed of a wave depends on the medium.",
        "tag": "communication",
        "points": 1
       }
@@ -766,7 +792,7 @@
      },
      "criteria": [
       {
-       "text": "Intensity is inversely proportional to the square of the distance: $\\tfrac{I_2}{I_1} = \\left(\\tfrac{1.0}{8.0}\\right)^2 = \\tfrac{1}{64}$.",
+       "text": "I used the fact that intensity is inversely proportional to the square of the distance: $\\tfrac{I_2}{I_1} = \\tfrac{1}{64}$.",
        "tag": "transfer",
        "points": 1
       },
@@ -804,6 +830,7 @@
   {
    "id": "fy5-k6",
    "title": "An echo from the school wall",
+   "rasti": true,
    "source": "example",
    "source_note": "The measurement results have been made up as an example of this kind of echo measurement and are not the results of a real measurement.",
    "text": "A physics group measured the speed of sound in the school yard. A student stood at a distance $d$ from a wide, flat wall of the school and struck two wooden sticks together. A phone beside them recorded the sound, and from the graph of the recording the time $t$ between the sound of the sticks and the echo returning from the wall was read. The distance was measured with a tape measure. The air temperature was $8.0\\,{}^\\circ\\text{C}$ and there was no wind.\n\nThe speed of sound in air is $331\\,\\text{m/s}$ at $0\\,{}^\\circ\\text{C}$, and it increases by about $0.6\\,\\text{m/s}$ for each degree Celsius.\n\n| $d\\ (\\text{m})$ | $t\\ (\\text{s})$ |\n|---|---|\n| $15.0$ | $0.090$ |\n| $25.0$ | $0.148$ |\n| $35.0$ | $0.209$ |\n| $45.0$ | $0.267$ |\n| $55.0$ | $0.328$ |\n| $65.0$ | $0.386$ |",
@@ -820,7 +847,7 @@
      },
      "criteria": [
       {
-       "text": "The sound travels to the wall and back, that is the distance $2d$.",
+       "text": "I used $2d$ as the distance, because the sound travels to the wall and back.",
        "tag": "concept",
        "points": 1
       },
@@ -843,7 +870,7 @@
      "text": "Draw a graph of the measurement results whose slope is the speed of sound, and fit a suitable model to the points.",
      "criteria": [
       {
-       "text": "Chooses the axes so that the slope is the speed: time $t$ on the horizontal axis and the distance travelled by the sound, $2d$, on the vertical axis.",
+       "text": "I put time $t$ on the horizontal axis and the distance travelled, $2d$, on the vertical axis, so that the slope is the speed.",
        "tag": "transfer",
        "points": 1
       },
@@ -857,7 +884,12 @@
       },
       {
        "key": "graph_fit",
-       "points": 2,
+       "points": 1
+      },
+      {
+       "text": "I drew the line through the origin.",
+       "tag": "graph",
+       "points": 1,
        "detail": "A line through the origin, because travelling zero distance takes zero time."
       }
      ]
@@ -884,7 +916,7 @@
        "detail": "$v \\approx 336\\,\\text{m/s}$."
       },
       {
-       "text": "Calculates the speed at the temperature $8.0\\,{}^\\circ\\text{C}$: $$\\begin{aligned} &331\\,\\text{m/s} + 8.0 \\cdot 0.6\\,\\text{m/s} \\\\ &\\approx 336\\,\\text{m/s} \\end{aligned}$$.",
+       "text": "I calculated the speed of sound at $8.0\\,{}^\\circ\\text{C}$ and got about $336\\,\\text{m/s}$.",
        "tag": "math",
        "points": 1
       },
@@ -922,17 +954,24 @@
      ],
      "criteria": [
       {
-       "key": "uncertainty",
-       "points": 2,
-       "detail": "The relative uncertainties are added: at the shortest distance about $3\\,\\%$, at the longest about $0.7\\,\\%$; the uncertainty of the time has the greatest share."
+       "text": "I calculated the relative uncertainty of the speed at the shortest distance by adding the relative uncertainties of distance and time.",
+       "tag": "experiment",
+       "points": 1,
+       "detail": "About $3\\,\\%$; the uncertainty of the time has the greatest share."
       },
       {
-       "text": "Intensity is inversely proportional to the square of the distance: $10\\,\\text{dB} \\cdot \\lg\\left(\\tfrac{130\\,\\text{m}}{30\\,\\text{m}}\\right)^2 \\approx 13\\,\\text{dB}$.",
+       "text": "I calculated the relative uncertainty of the speed at the longest distance in the same way.",
+       "tag": "experiment",
+       "points": 1,
+       "detail": "About $0.7\\,\\%$."
+      },
+      {
+       "text": "I calculated the change in the level of the echo, $10\\,\\text{dB} \\cdot \\lg\\left(\\tfrac{130\\,\\text{m}}{30\\,\\text{m}}\\right)^2 \\approx 13\\,\\text{dB}$.",
        "tag": "math",
        "points": 1
       },
       {
-       "text": "Concludes that a long distance reduces the relative uncertainty, but a weakening echo stands out less well from the background noise, which limits how far the distance can be increased.",
+       "text": "I wrote that a long distance reduces the relative uncertainty, but a weak echo stands out less from the noise, which limits the distance.",
        "tag": "experiment",
        "points": 1
       }
@@ -945,14 +984,19 @@
      "text": "Another group tried the measurement in front of a $0.30\\,\\text{m}$ wide lamp post, but no echo could be distinguished in the recording. The sound of the sticks contains frequencies of about $300$–$3000\\,\\text{Hz}$. Use wave motion to explain why the post gave no echo. Finally, estimate how reliable the result of the first group is and what would improve it.",
      "criteria": [
       {
-       "text": "Calculates the wavelengths $\\lambda = \\tfrac{v}{f}$: about $0.11$–$1.1\\,\\text{m}$, so the post is narrower than the wavelength of the lowest sounds and even for the highest it is only about three wavelengths wide.",
+       "text": "I calculated the wavelengths, about $0.11$–$1.1\\,\\text{m}$, and compared them with the width of the post, $0.30\\,\\text{m}$.",
        "tag": "math",
        "points": 1
       },
       {
-       "text": "Explains both situations: at long wavelengths the sound bends around the post (diffraction); at short wavelengths a narrow, round post reflects only a small part of the sound back and scatters it sideways. A wide wall is many wavelengths wide and reflects the sound back according to the law of reflection.",
+       "text": "I wrote that at long wavelengths the sound bends around the post (diffraction).",
        "tag": "concept",
-       "points": 2
+       "points": 1
+      },
+      {
+       "text": "I wrote that at short wavelengths a narrow, round post scatters sound sideways, whereas a wall many wavelengths wide reflects it back.",
+       "tag": "concept",
+       "points": 1
       },
       {
        "key": "error_sources",
@@ -981,6 +1025,7 @@
   {
    "id": "fy5-k7",
    "title": "A steward at a concert",
+   "rasti": true,
    "source": "example",
    "source_note": "The situation and the measurement results have been made up as an example.\n\nThe action values come from the Government Decree on noise at work (85/2006): the lower action value is $80\\,\\text{dB(A)}$ and the upper $85\\,\\text{dB(A)}$, and the exposure limit value $87\\,\\text{dB(A)}$ applies to the noise reaching the ear with the attenuation of hearing protectors taken into account.\n\nThe action values are not safe exposure limits but levels at which the employer's obligations begin.\n\nThe $10\\,\\text{dB}$ reduction in the attenuation of the earplugs is an assumption of the task; the attenuation measured in use is generally smaller than the manufacturer's value.",
    "text": "A steward at a summer festival works in front of the stage, $10\\,\\text{m}$ from a loudspeaker tower. The average noise level measured at their position is $103\\,\\text{dB}$, and their shift in front of the stage lasts $4.0\\,\\text{h}$. For the rest of the working day they are in a quiet place whose noise need not be considered.\n\nThe noise levels are A-weighted sound pressure levels measured with a sound level meter. The task assumes that the sound propagates freely and that A-weighting hardly changes the reading, so the levels are treated as sound intensity levels.\n\nThe upper action value of noise at work is $85\\,\\text{dB}$. In this task the reference time means the calculated time in which the ear receives the same energy dose as in eight hours at the level $85\\,\\text{dB}$. The reference time halves for each $3\\,\\text{dB}$ increase. The halving holds continuously also for parts of a step, and in the task the same rule is used for the level reaching the ear under hearing protectors.\n\nThe dose of the day's noise exposure is $100\\,\\%$ when it corresponds to the level $85\\,\\text{dB}$ for eight hours. Even a dose smaller than this reference dose does not guarantee the safety of hearing.\n\nThe steward has foam earplugs whose attenuation is, according to the manufacturer, $22\\,\\text{dB}$. Assume that the real attenuation of the earplugs in use is $10\\,\\text{dB}$ smaller, because the earplugs are often not inserted properly into the ear canal.",
@@ -1016,7 +1061,7 @@
        "detail": "$I \\approx 2.0 \\cdot 10^{-2}\\,\\text{W/m}^2$."
       },
       {
-       "text": "A level difference of $18\\,\\text{dB}$ corresponds to an intensity ratio of $10^{1.8} \\approx 63$.",
+       "text": "I calculated that a level difference of $18\\,\\text{dB}$ corresponds to an intensity ratio of $10^{1.8} \\approx 63$.",
        "tag": "math",
        "points": 1
       }
@@ -1043,7 +1088,7 @@
      ],
      "criteria": [
       {
-       "text": "Calculates the number of $3\\,\\text{dB}$ steps: $103\\,\\text{dB}$ is six steps above the action value, so the reference time halves six times.",
+       "text": "I calculated that $103\\,\\text{dB}$ is six $3\\,\\text{dB}$ steps above the action value, and halved the reference time six times.",
        "tag": "transfer",
        "points": 1
       },
@@ -1053,7 +1098,7 @@
        "detail": "$$\\begin{aligned} t &= 8\\,\\text{h} : 2^6 \\\\ &= 0.125\\,\\text{h} \\\\ &= 7.5\\,\\text{min} \\end{aligned}$$."
       },
       {
-       "text": "The real attenuation $12\\,\\text{dB}$ gives the ear the level $91\\,\\text{dB}$, at which the reference time is $2.0\\,\\text{h}$.",
+       "text": "I calculated the level at the ear with the real attenuation of the earplugs, $91\\,\\text{dB}$, and the matching reference time, $2.0\\,\\text{h}$.",
        "tag": "math",
        "points": 1
       },
@@ -1076,7 +1121,7 @@
      },
      "criteria": [
       {
-       "text": "Intensity is inversely proportional to the square of the distance: the level decreases by $10\\,\\text{dB} \\cdot \\lg\\left(\\tfrac{25\\,\\text{m}}{10\\,\\text{m}}\\right)^2 \\approx 8\\,\\text{dB}$.",
+       "text": "I calculated the decrease in level, $10\\,\\text{dB} \\cdot \\lg\\left(\\tfrac{25\\,\\text{m}}{10\\,\\text{m}}\\right)^2 \\approx 8\\,\\text{dB}$, using the inverse square law of intensity.",
        "tag": "transfer",
        "points": 1
       },
@@ -1086,7 +1131,7 @@
        "detail": "$L \\approx 95\\,\\text{dB}$."
       },
       {
-       "text": "With earplugs the ear receives $83\\,\\text{dB}$, at which the reference time is about $13\\,\\text{h}$; or: the reference level for four hours is $88\\,\\text{dB}$.",
+       "text": "I calculated that $83\\,\\text{dB}$ reaches the ear with earplugs, and found either the reference time (about $13\\,\\text{h}$) or the four-hour reference level ($88\\,\\text{dB}$).",
        "tag": "math",
        "points": 1
       },
@@ -1109,7 +1154,7 @@
      },
      "criteria": [
       {
-       "text": "Calculates the dose as the sum of the ratios of the exposure time of each period to the reference time of its level.",
+       "text": "I calculated the dose as a sum in which the exposure time of each period is divided by the reference time of its level.",
        "tag": "transfer",
        "points": 1
       },
@@ -1119,7 +1164,7 @@
        "detail": "At the level $95\\,\\text{dB}$ the reference time is about $48\\,\\text{min}$, so one hour without earplugs gives about $126\\,\\%$."
       },
       {
-       "text": "Three hours with earplugs give $3.0\\,\\text{h} : 12.7\\,\\text{h} \\approx 24\\,\\%$.",
+       "text": "I calculated that three hours with earplugs give about $24\\,\\%$ of the reference dose.",
        "tag": "math",
        "points": 1
       },
@@ -1148,13 +1193,24 @@
       },
       {
        "key": "conclusion",
-       "points": 2,
-       "detail": "The recommendation is based on the calculations: protectors that need not be taken off give the smallest dose, because according to part d even a short break without protectors multiplies the dose; distance reduces the dose further."
+       "points": 1,
+       "detail": "The recommendation is based on the calculations: protectors that need not be taken off give the smallest dose; distance reduces the dose further."
       },
       {
-       "key": "assumptions",
-       "points": 2,
-       "detail": "At least two limitations with reasons: the loudspeaker tower is not a point source, so the level decreases more slowly with distance than in the model; the audience and reflections add noise; the level varies with the songs; the real attenuation of the protectors and the sensitivity of people's hearing vary."
+       "text": "In my recommendation I took into account that even a short break without protectors multiplies the dose.",
+       "tag": "communication",
+       "points": 1
+      },
+      {
+       "text": "I wrote one limitation of the model and said how it affects the result.",
+       "tag": "transfer",
+       "points": 1,
+       "detail": "For example: the loudspeaker tower is not a point source, so the level decreases more slowly with distance than in the model; the audience and reflections add noise; the level varies with the songs; the real attenuation of the protectors and the sensitivity of people's hearing vary."
+      },
+      {
+       "text": "I wrote a second, different limitation and said how it affects the result.",
+       "tag": "transfer",
+       "points": 1
       }
      ]
     }

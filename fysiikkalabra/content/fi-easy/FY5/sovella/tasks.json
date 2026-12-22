@@ -4,6 +4,7 @@
     {
       "id": "fy5-s1",
       "title": "Torninosturi",
+      "rasti": true,
       "source": "example",
       "source_note": "Nosturin mitat ja massat on keksitty. Ne ovat kuitenkin samaa kokoluokkaa kuin pienessä rakennustyömaan torninosturissa.",
       "text": "Rakennustyömaan torninosturin vaakasuora puomi on tornin huipulla. Puomi voi kääntyä tornin pystysuoran akselin ympäri. Kuorma roikkuu vaijerissa vaunusta, jota voi ajaa puomia pitkin. Tornin toisella puolella puomi jatkuu vastapuomina. Vastapuomin päässä on betoninen vastapaino.\n\nNosturin tiedot:\n\n- puomin massa vastapuomeineen on $4{,}0\\,\\text{t}$, ja sen painopiste on $12\\,\\text{m}$ tornin akselista kuorman puolella\n- vastapainon massa on $9{,}0\\,\\text{t}$, ja sen painopiste on $10\\,\\text{m}$ tornin akselista toisella puolella\n- vaunun suurin etäisyys tornin akselista on $40\\,\\text{m}$\n- tehtävän nosturimallissa painojen kokonaismomentti momenttiakselin A suhteen saa olla kumpaan suuntaan tahansa enintään $600\\,\\text{kNm}$.\n\nPuomi kääntyy tornin pystysuoran akselin ympäri. Painojen momentit lasketaan kuitenkin vaakasuoran momenttiakselin A suhteen. Akseli A kulkee tornin kohdalla puomin korkeudella. Se on kohtisuorassa puomin pystytasoa vastaan, joten kuvassa se näkyy pisteenä. Vaunun ja vaijerin massoja ei tarvitse ottaa huomioon.\n\nMomenttiraja on tätä tehtävää varten keksitty ideaalinen malli. Ideaalinen malli on yksinkertaistettu kuvaus todellisuudesta. Oikean torninosturin turvallinen kuormitus luetaan valmistajan kuormakaaviosta. Sen mitoituksessa otetaan huomioon myös esimerkiksi tuuli, kuorman heilunta, rakenteiden lujuus ja tornin perustus.",
@@ -21,7 +22,7 @@
           },
           "criteria": [
             {
-              "text": "Laskee momentit vaakasuoran momenttiakselin A suhteen. Silloin painojen varret ovat vaakasuoria etäisyyksiä tornin akselista. Ottaa huomioon kaikki kolme painoa: kuorman, puomin painon sen painopisteessä ja vastapainon. Jokaisen momentti on oikeaan kiertosuuntaan.",
+              "text": "Laskin kuorman, puomin ja vastapainon momentit akselin A suhteen. Käytin varsina vaakasuoria etäisyyksiä tornin akselista. Merkitsin kiertosuunnat etumerkeillä.",
               "tag": "transfer",
               "points": 1
             },
@@ -72,17 +73,17 @@
           "text": "Työmaan mestari ehdottaa: ”Lisätään vastapainoon pari tonnia, niin puomin kärjestä voi nostaa raskaampia kuormia.” Arvioi ehdotusta.",
           "criteria": [
             {
-              "text": "Toteaa, että suurempi vastapaino kasvattaa puomin kärjen suurinta kuormaa. Se pienentää kuorman puolelle jäävää kokonaismomenttia.",
+              "text": "Kirjoitin, että suurempi vastapaino kasvattaa puomin kärjen suurinta kuormaa. Se pienentää kuorman puolelle jäävää kokonaismomenttia.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Huomaa, että ilman kuormaa kokonaismomentti osoittaa vastapainon suuntaan. Se kasvaa vastapainon mukana: nyt se on $412\\,\\text{kNm}$, ja kahden tonnin lisäyksellä $608\\,\\text{kNm}$. Se ylittää rajan.",
+              "text": "Laskin kokonaismomentin ilman kuormaa: $412\\,\\text{kNm}$, ja kahden tonnin lisäyksellä $608\\,\\text{kNm}$. Kirjoitin, että lisäyksen jälkeen raja $600\\,\\text{kNm}$ ylittyy.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Laskee, että vastapainoa voi lisätä enintään noin $1{,}9\\,\\text{t}$. Silloin kärjen suurin kuorma olisi noin $3{,}0\\,\\text{t}$.",
+              "text": "Laskin, että vastapainoa voi lisätä enintään noin $1{,}9\\,\\text{t}$. Silloin kärjen suurin kuorma olisi noin $3{,}0\\,\\text{t}$.",
               "tag": "math",
               "points": 1
             },
@@ -115,7 +116,7 @@
               "detail": "Voimien summa osoittaa vaakasuoraan kohti tornin akselia. Normaalikiihtyvyys on piirretty erikseen eikä voimana."
             },
             {
-              "text": "Arvioi selitystä: ulospäin vaikuttavaa voimaa ei ole. Kuorma pyrkii hitautensa vuoksi jatkamaan suoraan, joten se jää ulommas. Vaijeri kallistuu niin paljon, että jännitysvoiman vaakakomponentti pitää kuorman ympyräradalla.",
+              "text": "Kirjoitin, että ulospäin vaikuttavaa voimaa ei ole. Kuorma pyrkii hitautensa vuoksi jatkamaan suoraan. Vaijeri kallistuu, kunnes jännitysvoiman vaakakomponentti pitää kuorman ympyräradalla.",
               "tag": "communication",
               "points": 1
             }
@@ -148,7 +149,8 @@
               "detail": "$\\theta \\approx 0{,}60^\\circ$"
             },
             {
-              "key": "reasonableness",
+              "text": "Kirjoitin, onko kallistumisella merkitystä. Käytin syynä esimerkiksi kuorman pientä siirtymää ulospäin, noin $16\\,\\text{cm}$.",
+              "tag": "math",
               "points": 1,
               "detail": "Kuorma siirtyy ulospäin vain noin $15\\,\\text{m} \\cdot \\tan 0{,}60^\\circ \\approx 16\\,\\text{cm}$. Tasainen kääntäminen ei siis juuri muuta tilannetta. Äkillinen liikkeelle lähtö tai pysähdys sen sijaan heiluttaa kuormaa."
             }
@@ -165,6 +167,7 @@
     {
       "id": "fy5-s2",
       "title": "Jupiterin kuut",
+      "rasti": true,
       "source": "statistics",
       "source_note": "NASA JPL Solar System Dynamics: kuiden ratojen keskimääräiset säteet ja kiertoajat (tarkistettu 2026). Luvut on pyöristetty.",
       "text": "Galileo Galilei löysi Jupiterin neljä suurta kuuta vuonna 1610. Taulukossa ovat näiden kuiden ja pienen Amalthea-kuun tiedot. Amalthea kiertää Jupiteria lähempää kuin muut. Taulukossa on kuiden ratojen keskimääräiset säteet $r$ Jupiterin keskipisteestä mitattuina ja kiertoajat $T$. Kuiden radat ovat lähes ympyröitä.\n\n| kuu | $r\\ (10^3\\,\\text{km})$ | $T\\ (\\text{d})$ |\n|---|---|---|\n| Amalthea | $181{,}4$ | $0{,}4982$ |\n| Io | $421{,}8$ | $1{,}769$ |\n| Europa | $671{,}1$ | $3{,}551$ |\n| Ganymedes | $1070$ | $7{,}155$ |\n| Kallisto | $1883$ | $16{,}69$ |\n\nGravitaatiovakio on $\\gamma = 6{,}674 \\cdot 10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2}$.",
@@ -176,7 +179,7 @@
           "text": "Mallinna kuiden liikettä tasaisena ympyräliikkeenä, jota Jupiterin gravitaatio ylläpitää. Tee aineistosta kuvaaja. Mallin mukaan kuvaajan pisteisiin pitää sopia suora, joka kulkee origon kautta.",
           "criteria": [
             {
-              "text": "Johtaa mallista yhteyden $v^2 = \\dfrac{\\gamma M}{r}$ ehdosta $\\gamma\\dfrac{Mm}{r^2} = m\\dfrac{v^2}{r}$. Valitsee sen mukaan kuvaajan suureet, esimerkiksi $\\tfrac{1}{r}$ ja $v^2$.",
+              "text": "Kirjoitin ehdon $\\gamma\\dfrac{Mm}{r^2} = m\\dfrac{v^2}{r}$. Johdin siitä yhteyden $v^2 = \\dfrac{\\gamma M}{r}$. Valitsin kuvaajan suureet sen mukaan.",
               "tag": "transfer",
               "points": 1
             },
@@ -240,7 +243,7 @@
           },
           "criteria": [
             {
-              "text": "Perustelee, että luotaimen kiertoajan pitää olla sama kuin Jupiterin pyörähdysaika. Yhdistää yhtälöt $v = \\dfrac{2\\pi r}{T}$ ja $v^2 = \\dfrac{\\gamma M}{r}$.",
+              "text": "Kirjoitin, että luotaimen kiertoajan pitää olla sama kuin Jupiterin pyörähdysaika. Yhdistin yhtälöt $v = \\dfrac{2\\pi r}{T}$ ja $v^2 = \\dfrac{\\gamma M}{r}$.",
               "tag": "transfer",
               "points": 1
             },
@@ -263,7 +266,7 @@
           "text": "Opiskelija väittää: ”Ganymedes on Jupiterin massiivisin kuu. Jos se siirrettäisiin Ion radalle, se kiertäisi Jupiterin Iota nopeammin, koska siihen kohdistuisi suurempi gravitaatiovoima.” Arvioi väitettä. Mitä oletuksia b-kohdan tulos vaatii?",
           "criteria": [
             {
-              "text": "Selittää, että suurempi massa saa suuremman gravitaatiovoiman, mutta se tarvitsee myös samassa suhteessa suuremman keskeisvoiman. Kuun massa supistuu yhtälöstä, joten ratanopeus riippuu vain Jupiterin massasta ja radan säteestä.",
+              "text": "Kirjoitin, että kuun massa supistuu yhtälöstä. Siksi ratanopeus riippuu vain Jupiterin massasta ja radan säteestä.",
               "tag": "concept",
               "points": 1
             },
@@ -273,12 +276,14 @@
               "detail": "Väite ei pidä paikkaansa. Ion radalla Ganymedes kiertäisi samalla nopeudella ja samassa ajassa kuin Io."
             },
             {
-              "key": "assumptions",
+              "text": "Kirjoitin oletuksen: kuu kiertää ympyrärataa Jupiterin keskipisteen ympäri. Tämä vaatii, että kuun massa on hyvin pieni Jupiterin massaan verrattuna.",
+              "tag": "transfer",
               "points": 1,
               "detail": "Kuu kiertää ympyrärataa Jupiterin keskipisteen ympäri. Tämä vaatii, että kuun massa on hyvin pieni Jupiterin massaan verrattuna."
             },
             {
-              "key": "assumptions",
+              "text": "Kirjoitin oletuksen: muiden kuiden ja Auringon vetovoima on pieni Jupiterin vetovoimaan verrattuna.",
+              "tag": "transfer",
               "points": 1,
               "detail": "Kuuhun vaikuttaa vain Jupiterin gravitaatio. Muiden kuiden ja Auringon vetovoima on siihen verrattuna pieni."
             }
@@ -296,6 +301,7 @@
     {
       "id": "fy5-s3",
       "title": "Jousi ja punnukset",
+      "rasti": true,
       "source": "simulated",
       "source_note": "Aineisto on laskettu mallista. Mallissa jousen jousivakio on $20\\,\\text{N/m}$. Ajanottoon on lisätty pientä satunnaista vaihtelua, kuten oikeassa mittauksessa.",
       "text": "Opiskelijaryhmä tutki pystysuoraan roikkuvan teräsjousen värähtelyä. Jousen alapäähän ripustettiin punnus. Punnus vedettiin muutama senttimetri tasapainoasemansa alapuolelle ja päästettiin irti. Ryhmä mittasi sekuntikellolla kymmenen jakson ajan $t_{10}$. Jousen oma massa on $45\\,\\text{g}$.\n\n| $m\\ (\\text{g})$ | $t_{10}\\ (\\text{s})$ |\n|---|---|\n| $100$ | $4{,}74$ |\n| $150$ | $5{,}73$ |\n| $200$ | $6{,}50$ |\n| $250$ | $7{,}25$ |\n| $300$ | $7{,}86$ |\n| $350$ | $8{,}51$ |\n\nLisäksi ryhmä ripusti jouseen levossa $200\\,\\text{g}$:n punnuksen. Jousi venyi $9{,}8\\,\\text{cm}$.",
@@ -307,7 +313,7 @@
           "text": "Piirrä värähtelymittauksista kuvaaja, jonka pisteisiin sopii suora. Sovita kuvaajaan malli.",
           "criteria": [
             {
-              "text": "Valitsee $(m, T^2)$-kuvaajan, koska jaksonajan yhtälöstä seuraa $T^2 = \\dfrac{4\\pi^2}{k}\\,m$. Laskee jaksonajat $T = t_{10} : 10$.",
+              "text": "Valitsin kuvaajan suureiksi $m$ ja $T^2$. Kirjoitin yhteyden $T^2 = \\dfrac{4\\pi^2}{k}\\,m$. Laskin jaksonajat $T = t_{10} : 10$.",
               "tag": "transfer",
               "points": 1
             },
@@ -371,7 +377,7 @@
               "detail": "Jousen oma massa liikkuu mukana, joten värähtelevä massa on punnuksen massaa suurempi. Lisämassa siirtää suoraa ylöspäin mutta ei muuta kulmakerrointa. Leikkauskohdasta saadaan noin $14\\,\\text{g}$, eli noin kolmasosa jousen massasta."
             },
             {
-              "text": "Vertaa lepomittaukseen: $k = \\dfrac{mg}{x} \\approx 20{,}0\\,\\text{N/m}$. Tämä eroaa b-kohdan tuloksesta alle prosentin, joten kaksi eri menetelmää tukevat toisiaan.",
+              "text": "Vertasin tulosta lepomittauksen arvoon $k = \\dfrac{mg}{x} \\approx 20{,}0\\,\\text{N/m}$. Kirjoitin, että kaksi menetelmää tukevat toisiaan.",
               "tag": "experiment",
               "points": 1
             },
@@ -394,7 +400,7 @@
           },
           "criteria": [
             {
-              "text": "Käyttää värähtelyn energiaa. Ääriasennossa energia $\\tfrac{1}{2}kA^2$ on kokonaan jousen potentiaalienergiaa. Tasapainoasemassa se on kokonaan liike-energiaa. Värähtelevä massa on punnuksen massa ja c-kohdan lisämassa. Mallissa $m_\\text{eff} = m + \\tfrac{1}{3}m_\\text{j}$.",
+              "text": "Käytin energian säilymistä: $\\tfrac{1}{2}kA^2$ on yhtä suuri kuin suurin liike-energia. Otin värähteleväksi massaksi punnuksen massan ja c-kohdan lisämassan.",
               "tag": "transfer",
               "points": 1
             },
@@ -422,6 +428,7 @@
     {
       "id": "fy5-s4",
       "title": "Urkupilli",
+      "rasti": true,
       "source": "example",
       "source_note": "Pilli, signaali ja mittaustulos on keksitty esimerkiksi.",
       "text": "Urkujen rakentaja tarkistaa kirkon urkujen uutta pilliä. Pilli on putki, joka on avoin molemmista päistä. Mikrofoni muuttaa pillin äänen sähköiseksi signaaliksi. Signaalin kuvaaja on alla.\n\nUrut viritettiin, kun kirkon lämpötila oli $20{,}0\\,{}^\\circ\\text{C}$ ja äänen nopeus ilmassa $343\\,\\text{m/s}$. Äänen nopeus ilmassa pienenee noin $0{,}6\\,\\text{m/s}$, kun lämpötila laskee yhden asteen.",
@@ -439,7 +446,7 @@
           },
           "criteria": [
             {
-              "text": "Tunnistaa jaksonajaksi koko toistuvan aaltomuodon keston, ei kahden vierekkäisen huipun väliä. Yhden jakson aikana signaalissa on kaksi erikorkuista huippua.",
+              "text": "Otin jaksonajaksi koko toistuvan aaltomuodon keston. En käyttänyt kahden vierekkäisen huipun väliä.",
               "tag": "concept",
               "points": 1
             },
@@ -467,7 +474,7 @@
           },
           "criteria": [
             {
-              "text": "Perustelee seisovalla aallolla: avoimen putken molemmissa päissä on kupu. Siksi perusvärähtelyssä putken pituus on puolet aallonpituudesta.",
+              "text": "Kirjoitin, että avoimen putken molemmissa päissä on kupu. Siksi perusvärähtelyssä putken pituus on puolet aallonpituudesta.",
               "tag": "transfer",
               "points": 1
             },
@@ -495,7 +502,7 @@
           },
           "criteria": [
             {
-              "text": "Perustelee, että aallonpituus pysyy samana, koska sen määrää pillin pituus. Äänen nopeus kuitenkin pienenee, joten taajuus pienenee.",
+              "text": "Kirjoitin, että aallonpituus pysyy samana, koska pillin pituus määrää sen. Äänen nopeus pienenee, joten myös taajuus pienenee.",
               "tag": "concept",
               "points": 1
             },
@@ -528,7 +535,7 @@
           },
           "criteria": [
             {
-              "text": "Perustelee tason kasvun: kun etäisyys puolittuu, intensiteetti $I = \\dfrac{P}{4\\pi r^2}$ nelinkertaistuu. Taso kasvaa siis $10\\,\\text{dB} \\cdot \\lg 4 \\approx 6\\,\\text{dB}$ arvoon $94\\,\\text{dB}$.",
+              "text": "Kirjoitin, että kun etäisyys puolittuu, intensiteetti nelinkertaistuu. Laskin, että taso kasvaa $10\\,\\text{dB} \\cdot \\lg 4 \\approx 6\\,\\text{dB}$ arvoon $94\\,\\text{dB}$.",
               "tag": "transfer",
               "points": 1
             },
@@ -556,17 +563,19 @@
           "text": "Arvioi d-kohdan mallin oletuksia kirkossa. Onko urkurin todellinen altistus todennäköisesti arviota suurempi vai pienempi? Miten sen voisi selvittää luotettavasti?",
           "criteria": [
             {
-              "key": "assumptions",
+              "text": "Kirjoitin, että urut eivät ole pistelähde. Siksi taso ei kasva $6\\,\\text{dB}$, kun etäisyys pilleihin puolittuu.",
+              "tag": "transfer",
               "points": 1,
               "detail": "Urut eivät ole pistelähde. Pillit ovat usean metrin levyisellä alueella, joten taso ei kasva $6\\,\\text{dB}$, kun etäisyys pilleihin puolittuu."
             },
             {
-              "key": "assumptions",
+              "text": "Kirjoitin, että kaiku tai soiton tauot ja hiljaisemmat kohdat tekevät arviosta todennäköisesti liian suuren.",
+              "tag": "transfer",
               "points": 1,
               "detail": "Kirkon seinät ja holvit heijastavat ääntä. Siksi osa $4{,}0\\,\\text{m}$:n tasosta on kaikua, joka ei voimistu lähemmäs mentäessä. Harjoituksessa soitetaan myös harvoin koko ajan täysillä. Kumpikin tekee arviosta todennäköisesti liian suuren."
             },
             {
-              "text": "Ehdottaa mittausta: melumittarilla mitataan A-painotettu taso urkurin korvan kohdalta koko harjoituksen ajalta. Mittauksesta lasketaan päivän melualtistus, ja sitä verrataan toiminta-arvoihin.",
+              "text": "Ehdotin mittausta. Melumittari mittaa A-painotetun tason urkurin korvan kohdalta koko harjoituksen ajan. Päivän melualtistusta verrataan toiminta-arvoihin.",
               "tag": "experiment",
               "points": 1
             }
