@@ -88,7 +88,7 @@ Sama syy saa saman tekstin eri tehtävissä, joten tekstin voi hyväksyä kerran
 | fy6-7-L3-03 | 4,991 kWh | 1,996 kWh | teho energian sijaan | T53 |
 | fy6-8-L1-01 | 1,38 V | 0,2 V | vain Ir | T54 |
 | fy6-8-L1-01 | 1,38 V | 1,78 V | lisätty | T55 |
-| fy6-8-L1-04 | 0,15 Ω | 1,35 Ω | sarjaan | T18 |
+| fy6-8-L1-04 | 0,15 Ω | 1,35 Ω | sarjaan | T124 |
 | fy6-8-L1-08 | 0,38 Ω | 2,62 Ω | U : I | T56 |
 | fy6-8-L1-08 | 0,38 Ω | 3 Ω | E : I | T57 |
 | fy6-8-L2-01 | 1 Ω | 21,5 Ω | U : I, 1. mittaus | T56 |
@@ -157,23 +157,23 @@ Sama syy saa saman tekstin eri tehtävissä, joten tekstin voi hyväksyä kerran
 | fy6-12-L3-02 | 42,86  | 1837  | neliöjuuri puuttuu | T96 |
 | fy6-12-L3-03 | 4,335 mm | 15,66 mm | kuljettu matka | T97 |
 | fy6-12-L3-04 | 2,78 mm | 5,56 mm | ½ puuttuu | T91 |
-| fy6-13-L1-03 | 0,2816 J | 0,5632 J | ½ puuttuu | T98 |
+| fy6-13-L1-03 | 0,2816 J | 0,5632 J | ½ puuttuu | T125 |
 | fy6-13-L1-03 | 0,2816 J | 0,0176 J | neliö puuttuu | T99 |
 | fy6-13-L1-05 | 360 µJ | 720 µJ | QU | T98 |
 | fy6-13-L1-08 | 144 mJ | 72 mJ | ½C(ΔU)² | T100 |
 | fy6-13-L1-08 | 144 mJ | 162 mJ | loppuenergia | T101 |
-| fy6-13-L2-03 | 100 µF | 50 µF | kerroin 2 puuttuu | T98 |
+| fy6-13-L2-03 | 100 µF | 50 µF | kerroin 2 puuttuu | T125 |
 | fy6-13-L2-03 | 100 µF | 2 · 10^5 µF | neliö puuttuu | T99 |
-| fy6-13-L2-04 | 72,9 s | 145,8 s | ½ puuttuu | T98 |
+| fy6-13-L2-04 | 72,9 s | 145,8 s | ½ puuttuu | T125 |
 | fy6-13-L2-04 | 72,9 s | 27 s | neliö puuttuu | T99 |
 | fy6-13-L2-07 | 63,4 mJ | 127 mJ | opiskelijan väite | T69 |
 | fy6-13-L2-08 | 367,5 µJ | 735 µJ | ½ puuttuu | T98 |
 | fy6-13-L2-08 | 367,5 µJ | 420 µJ | Q suoran päästä | T102 |
-| fy6-13-L2-09 | 72 mJ | 144 mJ | ½ puuttuu | T98 |
+| fy6-13-L2-09 | 72 mJ | 144 mJ | ½ puuttuu | T125 |
 | fy6-13-L3-01 | 15 µJ | 30 µJ | loppuenergia | T101 |
 | fy6-13-L3-01 | 15 µJ | -7,5 µJ | U vakiona | T103 |
 | fy6-13-L3-02 | 1,518 µC | 1,848 µC | loppuvaraus | T104 |
-| fy6-13-L3-04 | 48,6 kW | 97,2 kW | ½ puuttuu | T98 |
+| fy6-13-L3-04 | 48,6 kW | 97,2 kW | ½ puuttuu | T125 |
 | fy6-14-L1-02 | 95 Ω | 250 Ω | koko jännite vastukselle | T22 |
 | fy6-14-L1-03 | 8,3 mA | 9 mA | diodin jännite puuttuu | T22 |
 | fy6-14-L2-01 | 9 V | 0 V | ei virtaa → ei jännitettä | T105 |
@@ -194,7 +194,7 @@ Sama syy saa saman tekstin eri tehtävissä, joten tekstin voi hyväksyä kerran
 | fy6-15-L2-01 | 480 W | 3680 W | koko ryhmän teho | T110 |
 | fy6-15-L2-02 | 22,68 W | 1,763 · 10^5 W | verkkojännite johdon yli | T111 |
 | fy6-15-L2-02 | 22,68 W | 2,609 W | RI ilman neliötä | T38 |
-| fy6-15-L3-01 | 4,84 kertaa | 2,2 kertaa | neliö puuttuu | T38 |
+| fy6-15-L3-01 | 4,84 kertaa | 2,2 kertaa | neliö puuttuu | T121 |
 | fy6-15-L3-02 | 2,266 mA | 153,3 mA | vain keho | T112 |
 | fy6-15-L3-05 | 6,167 kΩ | 7,667 kΩ | kehoa ei vähennetty | T66 |
 | fy6-16-L1-01 | 41,6 kWh | 51,2 kWh | 80 % koko akusta | T113 |
@@ -234,7 +234,7 @@ Sama syy saa saman tekstin eri tehtävissä, joten tekstin voi hyväksyä kerran
 | T11 | Mitä resistanssille tapahtuu, kun lanka pitenee? Mitä se merkitsee virralle samalla jännitteellä? | What happens to the resistance when the wire gets longer? What does that mean for the current at the same voltage? | Mitä resistanssille tapahtuu, kun lanka on pidempi? Mitä virralle tapahtuu? |
 | T12 | Virta ei pysy ennallaan, kun lanka vaihtuu. Mikä langan ominaisuus muuttui? | The current does not stay the same when the wire is changed. Which property of the wire changed? | Virta ei pysy samana. Mikä langassa muuttui? |
 | T13 | Kun jännite kasvaa ja resistanssi pysyy samana, kasvaako vai pieneneekö virta? | When the voltage rises and the resistance stays the same, does the current rise or fall? | Jännite kasvaa ja resistanssi pysyy samana. Kasvaako vai pieneneekö virta? |
-| T14 | Mieti, kumpi jaetaan kummalla. Mikä on resistanssin yksikkö voltin ja ampeerin avulla? | Think about which is divided by which. What is the unit of resistance in volts and amperes? | Mieti, kumpi jaetaan kummalla. Mikä on resistanssin yksikkö? |
+| T14 | Mieti, kumpi jaetaan kummalla. Mikä on resistanssin yksikkö voltin ja ampeerin avulla? | Think about which is divided by which. What is the unit of resistance in volts and amperes? | Mieti, kumpi jaetaan kummalla. Miten ohmi saadaan voltista ja ampeerista? |
 | T15 | Katso, onko annettu halkaisija vai säde. Kumpaa ympyrän pinta-alan kaava käyttää? | Check whether you were given the diameter or the radius. Which one does the area formula of a circle use? | Onko annettu halkaisija vai säde? Kumpaa ympyrän pinta-ala tarvitsee? |
 | T16 | Langan poikkileikkaus on ympyrä. Miten ympyrän pinta-ala lasketaan? | The cross-section of the wire is a circle. How is the area of a circle calculated? | Langan poikkileikkaus on ympyrä. Miten ympyrän pinta-ala lasketaan? |
 | T17 | Pidensit lankaa, mutta tilavuus pysyy samana. Mitä silloin tapahtuu poikkipinta-alalle? | You lengthened the wire, but its volume stays the same. What happens to the cross-sectional area then? | Lanka pitenee, mutta tilavuus pysyy samana. Mitä poikkipinta-alalle tapahtuu? |
@@ -253,8 +253,8 @@ Sama syy saa saman tekstin eri tehtävissä, joten tekstin voi hyväksyä kerran
 | T30 | Mihin suuntaan potentiaali muuttuu vastuksessa, kun kuljetaan virran suuntaan? | Which way does the potential change across a resistor when you go in the direction of the current? | Kasvaako vai pieneneekö potentiaali vastuksessa virran suuntaan? |
 | T31 | Tämä on potentiaalin muutos. Mistä potentiaalista lähdettiin? | This is the change in potential. What potential did you start from? | Tämä on potentiaalin muutos. Mikä oli potentiaali alussa? |
 | T32 | Tämä on toisen vastuksen jännite. Katso, kumman vastuksen yli johdon potentiaali nollakohdasta mitataan. | This is the voltage of the other resistor. Check across which resistor the wire's potential is measured from the zero point. | Tämä on toisen vastuksen jännite. Kumman vastuksen yli potentiaali lasketaan nollakohdasta? |
-| T33 | Nollakohta on nyt lähteen plusnavassa. Minkä vastuksen yli kuljet, kun siirryt nollakohdasta kysyttyyn johtoon? | The zero point is now at the plus terminal. Which resistor do you cross when you go from the zero point to the wire asked about? | Nollakohta on plusnavassa. Minkä vastuksen ohi kuljet nollakohdasta johtoon? |
-| T34 | Koko lähteen jännite ei ole nollakohdan ja miinusnavan välissä. Kulje nollakohdasta miinusnavalle: mitkä vastukset ohitat? | The whole source voltage is not between the zero point and the minus terminal. Walk from the zero point to the minus terminal: which resistors do you pass? | Kulje nollakohdasta miinusnavalle. Mitkä vastukset ohitat? |
+| T33 | Nollakohta on nyt lähteen plusnavassa. Minkä vastuksen yli kuljet, kun siirryt nollakohdasta kysyttyyn johtoon? | The zero point is now at the plus terminal. Which resistor do you cross when you go from the zero point to the wire asked about? | Nollakohta on plusnavassa. Minkä vastuksen läpi kuljet nollakohdasta johtoon? |
+| T34 | Koko lähteen jännite ei ole nollakohdan ja miinusnavan välissä. Kulje nollakohdasta miinusnavalle: minkä vastusten läpi kuljet? | The whole source voltage is not between the zero point and the minus terminal. Walk from the zero point to the minus terminal: which resistors do you pass? | Kulje nollakohdasta miinusnavalle. Minkä vastusten läpi kuljet? |
 | T35 | Tämä on vain yhden vastuksen jännite. Kulje nollakohdasta miinusnavalle: mitkä vastukset ovat välissä? | This is the voltage of one resistor only. Walk from the zero point to the minus terminal: which resistors are in between? | Tämä on vain yhden vastuksen jännite. Mitkä vastukset ovat välissä? |
 | T36 | Tämä on uusi potentiaali. Kysyttiin, kuinka paljon se muuttuu. | This is the new potential. The question asks how much it changes. | Tämä on uusi potentiaali. Kysytään muutosta. |
 | T37 | Tämä on rinnankytkennän yhteinen resistanssi. Mikä on kuorman resistanssi, jos R₂ on sen rinnalla? | This is the combined resistance of the parallel part. What is the load resistance if R₂ is in parallel with it? | Tämä on rinnankytkennän yhteinen resistanssi. Kysytään kuormaa, joka on R₂:n rinnalla. |
@@ -267,9 +267,9 @@ Sama syy saa saman tekstin eri tehtävissä, joten tekstin voi hyväksyä kerran
 | T44 | Tämä on koko kytkennän teho. Kysyttiin yhden osan tehoa. | This is the power of the whole circuit. The question asks for the power of one part. | Tämä on koko piirin teho. Kysytään yhden osan tehoa. |
 | T45 | Ratkaisit suureen neliön. Mitä laskutoimitusta vielä tarvitaan? | You solved for the square of the quantity. Which operation is still needed? | Sait suureen toiseen potenssiin. Mitä pitää vielä tehdä? |
 | T46 | Aika on sijoitettu minuutteina. Joule on wattisekunti. | The time went in as minutes. A joule is a watt-second. | Laitoit ajan minuutteina. Joule on wattisekunti. |
-| T47 | Käytit kuvaajan kellonaikoja vaiheiden kestoina. Kuinka kauan kukin vaihe kestää? | You used the time readings on the axis as the durations of the stages. How long does each stage last? | Käytit akselin lukemia vaiheiden kestoina. Kuinka kauan kukin vaihe kestää? |
+| T47 | Käytit kuvaajan aika-akselin lukemia vaiheiden kestoina. Kuinka kauan kukin vaihe kestää? | You used the time readings on the axis as the durations of the stages. How long does each stage last? | Käytit akselin lukemia vaiheiden kestoina. Kuinka kauan kukin vaihe kestää? |
 | T48 | Lampun nimellisteho pätee nimellisjännitteellä. Saako lamppu tässä koko verkkojännitteen? | The rated power applies at the rated voltage. Does the lamp get the whole mains voltage here? | Nimellisteho pätee nimellisjännitteellä. Saako lamppu tässä koko jännitteen? |
-| T49 | Tarkista opiskelijan kaava yksiköillä: antaako energia kertaa teho ajan? | Check the student's formula with units: does energy times power give a time? | Tarkista kaava yksiköillä. Saadaanko energia kertaa teho ajaksi? |
+| T49 | Tarkista opiskelijan kaava yksiköillä: antaako energia kertaa teho ajan? | Check the student's formula with units: does energy times power give a time? | Tarkista yksiköt. Saadaanko aika, kun energia kerrotaan teholla? |
 | T50 | Säästö on kahden lampun energioiden ero. Laskit vain yhden lampun energian. | The saving is the difference between the energies of the two lamps. You worked out only one. | Säästö on kahden lampun ero. Laskit vain yhden lampun. |
 | T51 | Tämä on energia kilowattitunteina. Kysyttiin hintaa. | This is the energy in kilowatt-hours. The question asks for the cost. | Tämä on energia. Kysytään hintaa. |
 | T52 | Kaikki laskun rahat eivät ole kulutetusta energiasta. Mitä summaan kuuluu, joka ei riipu kulutuksesta? | Not all of the bill pays for energy used. What in the total does not depend on consumption? | Koko lasku ei ole energian hintaa. Mikä osa ei riipu kulutuksesta? |
@@ -280,7 +280,7 @@ Sama syy saa saman tekstin eri tehtävissä, joten tekstin voi hyväksyä kerran
 | T57 | Lähdejännite jaettuna virralla antaa koko piirin resistanssin. Mikä osa siitä on pariston sisällä? | Source voltage divided by current gives the resistance of the whole circuit. Which part of it is inside the battery? | Tämä on koko piirin resistanssi. Mikä osa on pariston sisällä? |
 | T58 | Paristolla on sisäinen resistanssi. Mitä se tekee virralle? | The battery has internal resistance. What does it do to the current? | Paristolla on sisäinen resistanssi. Mitä se tekee virralle? |
 | T59 | Tämä on pariston kehittämä teho. Kaikki siitä ei päädy lamppuun. | This is the power produced by the battery. Not all of it ends up in the lamp. | Tämä on pariston koko teho. Kaikki ei mene lamppuun. |
-| T60 | Sarjassa on kaksi paristoa. Montako sisäistä resistanssia virta kulkee läpi? | There are two batteries in series. How many internal resistances does the current pass through? | Sarjassa on kaksi paristoa. Kuinka monta sisäistä resistanssia on? |
+| T60 | Sarjassa on kaksi paristoa. Kuinka monen sisäisen resistanssin läpi virta kulkee? | There are two batteries in series. How many internal resistances does the current pass through? | Sarjassa on kaksi paristoa. Kuinka monta sisäistä resistanssia on? |
 | T61 | Tämä on lampun virta. Miten virta jakautuu rinnakkaisille paristoille? | This is the current of the lamp. How is the current shared between the batteries in parallel? | Tämä on lampun virta. Miten se jakautuu kahdelle paristolle? |
 | T62 | Yksi paristo on väärin päin. Vaikuttaako sen lähdejännite samaan suuntaan kuin muiden? | One battery is the wrong way round. Does its source voltage act in the same direction as the others? | Yksi paristo on väärin päin. Vaikuttaako se samaan suuntaan kuin muut? |
 | T63 | Akun merkintä on varaus muussa yksikössä. Kuinka monta coulombia on yksi ampeeritunti? | The battery rating is a charge in another unit. How many coulombs is one ampere-hour? | Akun luku on varaus. Kuinka monta coulombia on yksi ampeeritunti? |
@@ -301,10 +301,10 @@ Sama syy saa saman tekstin eri tehtävissä, joten tekstin voi hyväksyä kerran
 | T78 | Paino on voima. Missä yksikössä se on, ja miten se saadaan massasta? | Weight is a force. What is its unit, and how do you get it from the mass? | Paino on voima. Miten se saadaan massasta? |
 | T79 | Laskit yhden varauksen aiheuttaman voiman. Mihin suuntiin kumpikin varaus työntää tai vetää? | You worked out the force from one charge. In which directions do the two charges push or pull? | Laskit vain yhden voiman. Mihin suuntaan toinen varaus vaikuttaa? |
 | T80 | Voimat eivät kumoa toisiaan automaattisesti. Piirrä kummankin voiman suunta. | The forces do not cancel automatically. Draw the direction of each force. | Voimat eivät aina kumoa toisiaan. Piirrä niiden suunnat. |
-| T81 | Katso, mistä kohdasta etäisyys pyydettiin mittaamaan. | Check from which point the question asks you to measure. | Katso, mistä kohdasta mitataan. |
+| T81 | Tarkista, kumpaa varausta lähempänä kohta on ja kummasta varauksesta etäisyys mitataan. | Check which charge the point is closer to, and from which charge the distance is measured. | Kumpaa varausta lähempänä kohta on? Mistä etäisyys mitataan? |
 | T82 | Tässä kohdassa voimat ovat samaan suuntaan. Tarkista suunnat kolmella alueella. | At this point the forces act in the same direction. Check the directions in the three regions. | Tässä voimat ovat samaan suuntaan. Tarkista suunnat kolmella alueella. |
-| T83 | Tarkista pallojen välinen etäisyys kuvasta: kumpikin lanka on poikkeutettu. | Check the distance between the spheres in a sketch: both threads are deflected. | Piirrä kuva. Molemmat langat ovat vinossa. Kuinka kaukana pallot ovat? |
-| T84 | Kentänvoimakkuus ei ole sama asia kuin jännite. Mikä osuus levyjen etäisyydellä on? | The field strength is not the same as the voltage. What role does the plate separation play? | Kentänvoimakkuus ei ole sama kuin jännite. Mihin levyjen etäisyyttä tarvitaan? |
+| T83 | Piirrä kuva ja tarkista pallojen välinen etäisyys: kumpikin lanka on poikkeutettu. | Check the distance between the spheres in a sketch: both threads are deflected. | Piirrä kuva. Molemmat langat ovat vinossa. Kuinka kaukana pallot ovat? |
+| T84 | Kentänvoimakkuus ei ole sama asia kuin jännite. Mikä merkitys levyjen etäisyydellä on? | The field strength is not the same as the voltage. What role does the plate separation play? | Kentänvoimakkuus ei ole sama kuin jännite. Mihin levyjen etäisyyttä tarvitaan? |
 | T85 | Paino on voima, massa ei. Mitä massalle pitää tehdä? | Weight is a force, mass is not. What has to be done with the mass? | Paino on voima. Massa ei ole voima. Mitä massalle pitää tehdä? |
 | T86 | Levyt siirtyvät lähemmäs ja jännite pysyy. Mitä kentälle tapahtuu? | The plates move closer and the voltage stays. What happens to the field? | Levyt ovat lähempänä. Mitä kentälle tapahtuu? |
 | T87 | Tämä on tasainen kenttä, ei pistevaraus. Miten E riippuu levyjen etäisyydestä? | This is a uniform field, not a point charge. How does E depend on the plate separation? | Kenttä on tasainen. Miten E riippuu levyjen etäisyydestä? |
@@ -327,7 +327,7 @@ Sama syy saa saman tekstin eri tehtävissä, joten tekstin voi hyväksyä kerran
 | T104 | Tämä on kondensaattorin koko varaus lopussa. Kuinka paljon oli jo ennen lasia? | This is the capacitor's total charge at the end. How much was there already before the glass? | Tämä on koko varaus lopussa. Kuinka paljon varausta oli jo ennen? |
 | T105 | LEDin läpi ei kulje virtaa. Mitä siitä seuraa vastuksen jännitteelle, ja minne pariston jännite jää? | No current flows through the LED. What does that mean for the resistor's voltage, and where does the battery voltage go? | Virtaa ei kulje. Mikä on vastuksen jännite? Missä pariston jännite on? |
 | T106 | Sarjassa on kaksi LEDiä. Kuinka suuri jännite vastukselle jää? | There are two LEDs in series. How much voltage is left for the resistor? | Sarjassa on kaksi LEDiä. Kuinka paljon jännitettä vastukselle jää? |
-| T107 | Kysyttiin vastuksen osuutta. Kenen jännite on suurin osa nauhan jännitteestä? | The question asks for the resistor's share. Whose voltage did you take? | Kysytään vastuksen osuutta. Kenen jännitteen laskit? |
+| T107 | Kysyttiin vastuksen osuutta. Minkä komponenttien jännitettä käytit? | The question asks for the resistor's share. Which components' voltage did you use? | Kysytään vastuksen osuutta. Minkä osien jännitettä käytit? |
 | T108 | Virherajassa on kaksi osaa. Huomioitko kummankin? | The error limit has two parts. Did you include both? | Virherajassa on kaksi osaa. Laskitko molemmat? |
 | T109 | Virta on hyvin pieni, koska mittarin resistanssi on suuri. Minne pariston jännite jakautuu? | The current is very small because the meter's resistance is large. Where does the battery voltage go? | Virta on hyvin pieni. Mihin pariston jännite jakautuu? |
 | T110 | Tämä on koko ryhmän suurin teho. Mitä ryhmässä on jo päällä? | This is the maximum power of the whole circuit. What is already switched on? | Tämä on koko ryhmän suurin teho. Mitä on jo päällä? |
@@ -344,6 +344,8 @@ Sama syy saa saman tekstin eri tehtävissä, joten tekstin voi hyväksyä kerran
 | T121 | Lämpenemisteho riippuu virran neliöstä. Kasvaako se samassa suhteessa kuin virta? | The heating power depends on the square of the current. Does it grow in the same ratio as the current? | Lämpöteho riippuu virran neliöstä. Kasvaako se yhtä paljon kuin virta? |
 | T122 | Tämä kertoo, kuinka suuri uusi teho on vanhaan verrattuna. Kysyttiin kasvua. | This compares the new power with the old one. The question asks for the increase. | Tämä on uusi teho verrattuna vanhaan. Kysytään kasvua. |
 | T123 | Tämä on talon muiden laitteiden virta. Kuinka paljon pääsulakkeelle jää? | This is the current of the other appliances. How much is left for the main fuse? | Tämä on muiden laitteiden virta. Kuinka paljon jää latausasemalle? |
+| T124 | Laskit sisäiset resistanssit kuin paristot olisivat sarjassa. Miten paristot on tässä kytketty? | You added the internal resistances as if the batteries were in series. How are the batteries connected here? | Laskit kuin paristot olisivat sarjassa. Miten ne on kytketty? |
+| T125 | Kondensaattorin jännite kasvaa latauksen aikana nollasta loppuarvoon. Minkä muotoinen alue jää jännitteen ja varauksen kuvaajan alle? | The capacitor voltage rises from zero to its final value while charging. What shape is the area under a graph of voltage against charge? | Jännite kasvaa latauksessa nollasta. Minkä muotoinen alue on jännitteen ja varauksen kuvaajan alla? |
 
 ## Avoimet kysymykset
 
