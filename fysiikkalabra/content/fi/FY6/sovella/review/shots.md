@@ -1,6 +1,6 @@
 # Screenshots of FY6-sovella (preview/FY6-sovella.html)
 
-Captured for: 4f0f5a8758406bf2 page bc41092b085058fd motion 0 (review/shots/stamp.txt). Open the contact sheets first, then only the captures your questions need (Read tool). Cost ≈ width·height/750 tokens each.
+Captured for: df92efd4c0819d1f page 63a696c6c5fc8d26 motion 0 (review/shots/stamp.txt). Open the contact sheets first, then only the captures your questions need (Read tool). Cost ≈ width·height/750 tokens each.
 
 | file | shows | px | ≈ tokens |
 |---|---|---|---|
@@ -58,7 +58,7 @@ Captured for: 4f0f5a8758406bf2 page bc41092b085058fd motion 0 (review/shots/stam
 | review/shots/FY6-sovella-page-390-40.png | #41 the whole page at 390 px, every box open (teacher's notes included) (part 40/43) | 366×1408 | 687 |
 | review/shots/FY6-sovella-page-390-41.png | #42 the whole page at 390 px, every box open (teacher's notes included) (part 41/43) | 366×1408 | 687 |
 | review/shots/FY6-sovella-page-390-42.png | #43 the whole page at 390 px, every box open (teacher's notes included) (part 42/43) | 366×1408 | 687 |
-| review/shots/FY6-sovella-page-390-43.png | #44 the whole page at 390 px, every box open (teacher's notes included) (part 43/43) | 366×1304 | 636 |
+| review/shots/FY6-sovella-page-390-43.png | #44 the whole page at 390 px, every box open (teacher's notes included) (part 43/43) | 366×708 | 345 |
 | review/shots/FY6-sovella-fig-1-390.png | #45 figure 1 in “1Taskulampun paristo 15 p”: Kytkentäkaavio, ei mittakaavassa: pariston mittaus. Vasemmalla on tutkittava paristo, plus | 332×182 | 80 |
 | review/shots/FY6-sovella-fig-2-390.png | #46 figure 2 in “Mallivastaus”: Kuvaaja: pariston napajännite U voltteina virran I funktiona ampeereina. Kuusi mustaa pist | 306×202 | 82 |
 | review/shots/FY6-sovella-fig-3-390.png | #47 figure 3 in “2Mökin pihavalot 15 p”: Kytkentäkaavio, ei mittakaavassa: mökin valaistus. Vasemmalla on 12 voltin akku, plusnapa  | 332×176 | 77 |
@@ -74,7 +74,7 @@ Captured for: 4f0f5a8758406bf2 page bc41092b085058fd motion 0 (review/shots/stam
 | review/shots/FY6-sovella-stage-fy6-s1-390-9.png | #57 inquiry stage Taskulampun paristo 15 p (part 9/12) | 366×1408 | 687 |
 | review/shots/FY6-sovella-stage-fy6-s1-390-10.png | #58 inquiry stage Taskulampun paristo 15 p (part 10/12) | 366×1408 | 687 |
 | review/shots/FY6-sovella-stage-fy6-s1-390-11.png | #59 inquiry stage Taskulampun paristo 15 p (part 11/12) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s1-390-12.png | #60 inquiry stage Taskulampun paristo 15 p (part 12/12) | 366×1054 | 514 |
+| review/shots/FY6-sovella-stage-fy6-s1-390-12.png | #60 inquiry stage Taskulampun paristo 15 p (part 12/12) | 366×943 | 460 |
 | review/shots/FY6-sovella-stage-fy6-s2-390-1.png | #61 inquiry stage Mökin pihavalot 15 p (part 1/11) | 366×1408 | 687 |
 | review/shots/FY6-sovella-stage-fy6-s2-390-2.png | #62 inquiry stage Mökin pihavalot 15 p (part 2/11) | 366×1408 | 687 |
 | review/shots/FY6-sovella-stage-fy6-s2-390-3.png | #63 inquiry stage Mökin pihavalot 15 p (part 3/11) | 366×1408 | 687 |
@@ -85,7 +85,7 @@ Captured for: 4f0f5a8758406bf2 page bc41092b085058fd motion 0 (review/shots/stam
 | review/shots/FY6-sovella-stage-fy6-s2-390-8.png | #68 inquiry stage Mökin pihavalot 15 p (part 8/11) | 366×1408 | 687 |
 | review/shots/FY6-sovella-stage-fy6-s2-390-9.png | #69 inquiry stage Mökin pihavalot 15 p (part 9/11) | 366×1408 | 687 |
 | review/shots/FY6-sovella-stage-fy6-s2-390-10.png | #70 inquiry stage Mökin pihavalot 15 p (part 10/11) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s2-390-11.png | #71 inquiry stage Mökin pihavalot 15 p (part 11/11) | 366×1374 | 670 |
+| review/shots/FY6-sovella-stage-fy6-s2-390-11.png | #71 inquiry stage Mökin pihavalot 15 p (part 11/11) | 366×1146 | 559 |
 | review/shots/FY6-sovella-stage-fy6-s3-390-1.png | #72 inquiry stage Ruiskumaalaus 16 p (part 1/11) | 366×1408 | 687 |
 | review/shots/FY6-sovella-stage-fy6-s3-390-2.png | #73 inquiry stage Ruiskumaalaus 16 p (part 2/11) | 366×1408 | 687 |
 | review/shots/FY6-sovella-stage-fy6-s3-390-3.png | #74 inquiry stage Ruiskumaalaus 16 p (part 3/11) | 366×1408 | 687 |
@@ -96,7 +96,7 @@ Captured for: 4f0f5a8758406bf2 page bc41092b085058fd motion 0 (review/shots/stam
 | review/shots/FY6-sovella-stage-fy6-s3-390-8.png | #79 inquiry stage Ruiskumaalaus 16 p (part 8/11) | 366×1408 | 687 |
 | review/shots/FY6-sovella-stage-fy6-s3-390-9.png | #80 inquiry stage Ruiskumaalaus 16 p (part 9/11) | 366×1408 | 687 |
 | review/shots/FY6-sovella-stage-fy6-s3-390-10.png | #81 inquiry stage Ruiskumaalaus 16 p (part 10/11) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s3-390-11.png | #82 inquiry stage Ruiskumaalaus 16 p (part 11/11) | 366×197 | 96 |
+| review/shots/FY6-sovella-stage-fy6-s3-390-11.png | #82 inquiry stage Ruiskumaalaus 16 p (part 11/11) | 366×92 | 44 |
 | review/shots/FY6-sovella-stage-fy6-s4-390-1.png | #83 inquiry stage Kameran salama 14 p (part 1/10) | 366×1408 | 687 |
 | review/shots/FY6-sovella-stage-fy6-s4-390-2.png | #84 inquiry stage Kameran salama 14 p (part 2/10) | 366×1408 | 687 |
 | review/shots/FY6-sovella-stage-fy6-s4-390-3.png | #85 inquiry stage Kameran salama 14 p (part 3/10) | 366×1408 | 687 |
@@ -106,7 +106,7 @@ Captured for: 4f0f5a8758406bf2 page bc41092b085058fd motion 0 (review/shots/stam
 | review/shots/FY6-sovella-stage-fy6-s4-390-7.png | #89 inquiry stage Kameran salama 14 p (part 7/10) | 366×1408 | 687 |
 | review/shots/FY6-sovella-stage-fy6-s4-390-8.png | #90 inquiry stage Kameran salama 14 p (part 8/10) | 366×1408 | 687 |
 | review/shots/FY6-sovella-stage-fy6-s4-390-9.png | #91 inquiry stage Kameran salama 14 p (part 9/10) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s4-390-10.png | #92 inquiry stage Kameran salama 14 p (part 10/10) | 366×876 | 427 |
+| review/shots/FY6-sovella-stage-fy6-s4-390-10.png | #92 inquiry stage Kameran salama 14 p (part 10/10) | 366×724 | 353 |
 | review/shots/FY6-sovella-top-1280.png | #93 first screen at 1280 px | 1280×900 | 1536 |
 | review/shots/FY6-sovella-page-1280-1.png | #94 the whole page at 1280 px, every box open (teacher's notes included) (part 1/33) | 1160×1408 | 2177 |
 | review/shots/FY6-sovella-page-1280-2.png | #95 the whole page at 1280 px, every box open (teacher's notes included) (part 2/33) | 1160×1408 | 2177 |
@@ -140,4 +140,4 @@ Captured for: 4f0f5a8758406bf2 page bc41092b085058fd motion 0 (review/shots/stam
 | review/shots/FY6-sovella-page-1280-30.png | #123 the whole page at 1280 px, every box open (teacher's notes included) (part 30/33) | 1160×1408 | 2177 |
 | review/shots/FY6-sovella-page-1280-31.png | #124 the whole page at 1280 px, every box open (teacher's notes included) (part 31/33) | 1160×1408 | 2177 |
 | review/shots/FY6-sovella-page-1280-32.png | #125 the whole page at 1280 px, every box open (teacher's notes included) (part 32/33) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-33.png | #126 the whole page at 1280 px, every box open (teacher's notes included) (part 33/33) | 1160×1128 | 1744 |
+| review/shots/FY6-sovella-page-1280-33.png | #126 the whole page at 1280 px, every box open (teacher's notes included) (part 33/33) | 1160×550 | 850 |

@@ -1,18 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 4f0f5a8758406bf2
+CONTENT-HASH: df92efd4c0819d1f
 
 ## Blocking
 None.
 
 ## Polish
-- fy6-s2 d: "Jos sulaketta ei olisi" (Järkevyys) reads as if the fuse removed the 15 W at once, though the answer now says it may not blow for a long time; write "Niin kauan kuin sulake ei ole palanut".
-- fy6-s2 d: the task asks whether the protection works, but neither the solution nor the rubric says it outright; add that the fuse does not reliably protect the cable against this overload. The conclusion point also bundles three claims into 1 point.
-- fy6-s3 a: the pointer to part c in the solution and rubric tells a student who opens a before doing c what c is about; drop the pointer and keep the sentence.
-- fy6-s1: the aside on drift velocity of charge carriers (task and d solution) does not serve any part; shorten or remove.
+- fy6-s2 d (Järkevyys): "Jos sulaketta ei olisi" suggests the fuse removes the 15 W at once, although the answer says it may not blow for a long time. Write "Niin kauan kuin sulake ei ole palanut".
+- fy6-s2 d: the task asks whether the protection works, but neither solution nor rubric says outright that the fuse does not reliably protect the cable against this overload. The conclusion criterion also bundles three claims into 1 point.
+- fy6-s3 a: the pointer "(c-kohta)" in solution and rubric tells a student what c is about before doing it. Drop the pointer, keep the sentence.
+- fy6-s1: the drift-velocity aside (task text and d solution) serves no part and lengthens an already long stem. Shorten or remove.
 
 ## Checked
-- Changes since the round 4 PASS: s2 d fuse verdict (now physically careful), s3 a air-resistance sentence, s4 d opening sentence (removes the 300 V / 220 V ambiguity), s1 c and d wording. None discloses an answer before the student acts in the same part.
-- Independent application: four unfamiliar situations, four connected parts each of rising demand; no heading or prompt names the model or formula. s1 requires reading raw data and graphing.
+- Changes since the previous PASS (4f0f5a8758406bf2): inline fractions \dfrac to \tfrac, capacitor energy symbol E to W throughout s4 (solutions, rubric, answer name, answers.py), and the ΔI label moved in the s1 graph. None changes a prompt's demand or discloses an answer. W no longer clashes with emf or field strength E.
+- Captures: the four figures at 390 px are legible and the three task figures carry no result; s3 and s4 solutions and rubric read correctly on a phone.
+- Independent application: four unfamiliar situations, four connected parts each with rising demand; no heading or prompt names the model or formula. s1 requires choosing a model from raw data and graphing.
 - Rubrics are specific and observable, solutions symbolic before numbers, common mistakes real.
-- Workload fits a module-end set of a 2 op course; contexts and competencies vary.
-- `docs/coverage/FY6.md` does not exist in this tree, so coverage was judged only against the packet's course goals and contents.
+- Workload suits a module-end set of a 2 op course; contexts and competencies vary.
+- `docs/coverage/FY6.md` does not exist, so coverage was judged only against the packet's course goals and contents.
