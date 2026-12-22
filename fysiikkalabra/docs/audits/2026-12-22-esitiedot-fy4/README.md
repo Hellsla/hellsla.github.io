@@ -18,6 +18,24 @@ fi, en, fi-easy): [`rivit.md`](rivit.md). Uudet rivit eivät ole hyväksyttyjä 
 Otsikko *Pohjatiedot* ja merkki "Matematiikka" ovat jo hyväksyttyjä (B 235). Pisin suomenkielinen rivi on alle
 90 merkkiä (tarkistus `needs.py check`).
 
+## Katselmoinnit ja tarkistukset
+
+- Suomi, delta-erä kaikille 17 luvulle: tiede, pedagogia ja visuaalinen **PASS**. Kierros 1: tiede 1 FAIL (fy4-11:n
+  $a = \mu g$ ilman ehtoa), pedagogia 8 FAIL (rivi paljasti luvun oman tuloksen ennen ennustusta); korjattu,
+  kierros 2 PASS.
+- `needs.py check` 0 virhettä (15 varoitusta: sulkeumassa jo olevat kohteet ja tukematta jäävät `prerequisites`),
+  `check_i18n.py` 0 virhettä, `lint_lesson.py` 0 virhettä, `test_needs.py`, `test_notation.py`,
+  `test_physics_phrases.py` ja `reviews.py verify` läpi.
+- Kuvat (fy4-5, avattu lohko): [390 px](fy4-5-pohjatiedot-390.png) · [1280 px](fy4-5-pohjatiedot-1280.png).
+  Paikallista `check_layout.py`-ajoa ei tehty, CI ajaa sen.
+- **en ja fi-easy eivät ole katselmoituja** (`stale`), ks. avoin päätös 3.
+
+Korjaamatta jääneet pienet huomiot (Polish; opettaja voi pyytää samalla kertaa): fy4-4 "saadaan muutos" →
+"saadaan nopeuden muutos"; fy4-5 irrallinen ", kulma α"; fy4-7 "lasketaan tästä liikkeestä" on väljä; fy4-12
+"kiihtyvän paikka" ilman pääsanaa; fy4-13 "Kummankin", "lähtevän" ja "Langan vetävät voimat"; fy4-14
+"merkitään suunta: alaspäin positiiviseksi" (ehdotus: "Liikeyhtälössä suunta alaspäin valitaan positiiviseksi.");
+pitkän otsikon "Matematiikka"-merkki rivittyy otsikon alle (jaettu CSS).
+
 ## Avoimet päätökset (koordinaattorille)
 
 1. **fy4-16:n esitiedot.** Luku tarvitsee fy4-5:n (voimakuvio), fy4-6:n (kalteva taso ja kitka) ja fy4-14:n
