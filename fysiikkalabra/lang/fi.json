@@ -3407,6 +3407,7 @@
     "donut_title": "Yo-kokeen tehtävät aiheittain",
     "donut_n": "tehtävää",
     "donut_src": "Lähde: yo-fysiikan kokeet K2019–S2026, tehtävä luokiteltu päämoduulin mukaan.",
+    "donut_note": "Alustava luokittelu",
     "donut_alt": "Yo-kokeen {{n}} tehtävää aiheittain, osuus moduuleittain",
     "path_len": "Kesto",
     "path_14": "14 vrk",

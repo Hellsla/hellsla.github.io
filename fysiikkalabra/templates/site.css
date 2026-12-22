@@ -3234,3 +3234,4 @@ body.has-daybar{padding-bottom:4.5rem}
 .csi-theme h2{display:flex;align-items:center;gap:.6rem}
 .csi-theme h2::before{content:"";flex:none;width:22px;height:4px;border-radius:2px;background:var(--csi-teal)}
 .csi-theme .notice{border-color:var(--csi-teal);background:var(--accent-soft)}
+.bank-page .task-card>h2.bank-h{margin:0 0 .5rem;font:700 var(--fs-h3)/var(--lh-head) var(--sans)}   /* the bank cards are h2 under the page's h1 (76.5-G); they look as the h3 did */
