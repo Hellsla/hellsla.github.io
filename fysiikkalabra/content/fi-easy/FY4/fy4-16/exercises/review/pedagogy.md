@@ -1,11 +1,8 @@
 VERDICT: PASS
-CONTENT-HASH: 9271fec62217a95b
-
+CONTENT-HASH: 6370d19b2c91da23
 ## Blocking
-
 ## Polish
-
 ## Checked
-- Capitalisation and sentence grammar after the change are correct in every edited task (e.g. fy8-5 mid-text removal reads "Kielen pituus on ...").
-- Diff only removes the prefix "Esimerkkiaineisto: " and capitalises the next word; no numbers, data, criteria or answers changed.
-- The tasks still open with the situation and end with the question; the data is plainly given, so the prefix label was redundant.
+- L2-09: Vastaus now 0,64 m/s² with 'tulos on voimien erotus'; within the 2 % tolerance of the key 0,6433, so a student giving 0,64 or 0,643 is accepted.
+- Sijoitus and Järkevyys keep 0,643 as the intermediate value; readable.
+- Hash unchanged start to end.

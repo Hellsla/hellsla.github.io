@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 9b8a703eee5722e7
+CONTENT-HASH: 0a36c9043842e157
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+- exercises/solutions.md:482: "because the result is a difference of forces" is terse. Fix: "the net force 550 N - 588.6 N = -39 N has two significant figures".
 
 ## Checked
-Delta round 1. The diff only removes the prefix "Example data: " from the task texts and capitalises the first letter. Numbers, symbols, figures, answers and feedback are unchanged. Each sentence still reads naturally and states its situation. The tasks still give the data the student needs, and no answer is disclosed. The change removes a label that interrupted the problem statement, so it helps the exercise levels and keeps the workload unchanged. Nothing outside the changed text is touched.
+- The answer 0.64 m/s^2 is within tolerance of the stored 0.6433 (0.02); the unrounded 0.643 stays in the substitution and check, which a student can follow.
