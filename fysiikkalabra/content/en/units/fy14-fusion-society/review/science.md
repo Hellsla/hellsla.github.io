@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f902faab27f2435f
+CONTENT-HASH: 221c50d4f3afe932
 
 ## Blocking
 None.
@@ -13,3 +13,4 @@ None.
 - "In December 2026 the tokamak WEST held a plasma for more than 38 minutes": 2322 s = 38.7 min, right, and it claims no record. The option is still wrong for the reason given (a ratio of powers, not of times).
 - The sorting item with 1337 s (12 February 2025) is dated, and its feedback already says that a record stays a result "even if a later machine beats it". Its answer holds.
 - Fix review (working tree after commit 2206b2a3): `unit.json` source title now ties the world record to the 4.6 GJ, not to the duration, as CEA's release does (page opened again). The earlier Polish item on it is resolved.
+- Merge delta (3f43e997) against the version passed above (f902faab27f2435f): only "your notes" became "your notebook" in the reflection line of one inquiry.json prompt; no physics, number, option or answer changes.

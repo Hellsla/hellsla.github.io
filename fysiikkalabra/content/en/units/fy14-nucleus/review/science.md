@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 4733e9ad29352460
+CONTENT-HASH: 424a3e4ec47c7b06
 
 ## Blocking
 None.
@@ -17,3 +17,4 @@ Delta f811d9ee..HEAD.
 - Diameter ratio: hydrogen 1/60 000 (105.8 pm / 1.72 fm = 61 700), uranium 156 pm / 7.44 fm = 21 000 with R = 1.2 fm·A^(1/3). "About 1/60 000 to 1/20 000" is right and agrees with gold in the atom unit.
 - Builder run in node, not in a browser.
 - Outside the delta, still open from the audit: A5 ("This is why light stable nuclei have N ≈ Z").
+- Merge delta (3f43e997) against the version passed above (4733e9ad29352460): only "your notes" became "your notebook" in the reflection line of one inquiry.json prompt; no physics, number, option or answer changes.

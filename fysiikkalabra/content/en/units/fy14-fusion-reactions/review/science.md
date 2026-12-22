@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b32661c1b1cb74aa
+CONTENT-HASH: 75e2971a50c0b7bf
 
 ## Blocking
 None. Both items of the previous report are resolved.
@@ -15,3 +15,4 @@ None. Both items of the previous report are resolved.
 - Recomputed: Q from the masses 17.589 MeV; share 14.048 and 3.541 MeV without relativity, 14.028 and 3.561 MeV with it; barrier 0.48 MeV at 3 fm.
 - "Some of these nuclei tunnel" to about 3 fm, then the strong force wins: agrees with the theory text and the figure.
 - The rendered page was not opened.
+- Merge delta (3f43e997) against the version passed above (b32661c1b1cb74aa): only "your notes" became "your notebook" in the reflection line of one inquiry.json prompt; no physics, number, option or answer changes.

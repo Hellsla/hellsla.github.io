@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f0c5453b8e943236
+CONTENT-HASH: 8a40c16d69a40b5e
 
 ## Blocking
 None.
@@ -13,3 +13,4 @@ None.
 - Reflected sunlight keeps the Sun's continuous spectrum (its absorption lines are a fair omission), whereas the aurora has emission lines (557.7 nm and red, oxygen). The wrong "day side" reason is gone; this agrees with unit.md, the other feedback and teacher.md.
 - `check-3`: "they do not make it happen" is right, and the unsupported claim about observing sites is gone. The correct option is unchanged and still the only one.
 - "It shines so brightly because it is enormous": right with about 280 W per cubic metre. ITER: 500 MW / 830 m^3 = 0.60 MW per cubic metre.
+- Merge delta (3f43e997) against the version passed above (f0c5453b8e943236): only "your notes" became "your notebook" in the reflection line of one inquiry.json prompt; no physics, number, option or answer changes.

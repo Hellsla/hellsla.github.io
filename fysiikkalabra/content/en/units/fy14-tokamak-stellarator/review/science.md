@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: fa3f3af3260422af
+CONTENT-HASH: 910d1a99719b05ca
 
 ## Blocking
 None.
@@ -15,3 +15,4 @@ None.
 - The remaining 1337 s and "22-minute record of 2025" are all dated and stay true.
 - ITER 400-600 s and deuterium-tritium operation in 2039: agree with en.wikipedia.org (ITER) and fy14-plasma. The earlier Polish items B9 and B10 are resolved. iter.org was not opened.
 - Fix review (working tree after commit 2206b2a3): `pulse-data` now says "mainly inductive", which fits the solenoid's 300-500 s and the planned 400-600 s; no answer changes. `unit.json` source title now ties the world record to the 4.6 GJ, not to the duration, as CEA's release does (page opened again). The earlier Polish items on both are resolved.
+- Merge delta (3f43e997) against the version passed above (fa3f3af3260422af): only "your notes" became "your notebook" in the reflection line of one inquiry.json prompt; no physics, number, option or answer changes.
