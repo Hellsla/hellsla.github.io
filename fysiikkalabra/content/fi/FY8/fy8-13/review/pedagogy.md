@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: 748e72c7a792cd77
+CONTENT-HASH: c4d812a0d2a8daea
+SCOPE: delta numbers,teacher-figure from 748e72c7a792cd77 base 9a71a93
 
 ## Blocking
 (none)
@@ -21,3 +22,4 @@ CONTENT-HASH: 748e72c7a792cd77
 - Tarkistus-2 figure: the graph is legible at 360 px, the half-value reading (80 to 40 at 5 cm) needs the figure, and the hint does not hand over the answer.
 - Tarkistus-1 distractors are misconception-based; tarkistus-3 criteria are observable and match the question (radon products, w_R, uranium, winter underpressure).
 - Finnish reads correctly, the glossary terms are used consistently, and the cases after number+unit are right.
+- Delta (B 536) from 748e72c7a792cd77; earlier checks stand. Dose-limit source now Government Decree 1034/2018, sections 13 and 14: one inline citation, no layout effect.
