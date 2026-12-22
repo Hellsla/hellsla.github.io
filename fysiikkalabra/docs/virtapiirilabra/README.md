@@ -4,30 +4,19 @@ A free-building DC circuit lab for Ruukkilabra (work queue 72, teacher 2026-12-0
 lamps, switches, ammeters and voltmeters on a grid board, with a button that shows the same circuit as a circuit
 diagram, ready-made circuits, and a table and a graph of the meters' readings with a fitted line.
 
-It lives here, outside the site, until the teacher decides where it goes (work queue 72.2). No lesson or page uses it.
+It has its own page, `virtapiirilabra.html` (fi, en, fi-easy), with a tile on the FY6 course page (teacher 2026-12-22, B 561;
+`SIJOITUS.md` holds the options that were offered). The page is published only when its three reviews are current.
 
 ## Files
-- `model.js`: the circuit solver, pure physics with no page code (`window.CircuitModel` / `module.exports`).
-  Tested by `tests/models/virtapiirilabra.test.js`, which CI runs through `scripts/test_models.py`.
-- `lab.js`, `lab.css`: the board, the palette, the two views, the property panel and the measurements (SVG, KaTeX
-  labels, no library).
-- `strings.fi.js`: every text of the lab. At placement these move to `lang/fi.json` (`sims.virtapiirilabra`).
-- `index.html`: a page for trying the lab on its own. It loads KaTeX and the fonts from `templates/vendor`.
-- `ui.test.js`: the browser test (Playwright for Node). It is not in CI yet; run it by hand.
-
-## Try it and test it
-```bash
-cd fysiikkalabra && python3 -m http.server 8765
-```
-Then open `http://localhost:8765/docs/virtapiirilabra/index.html`.
-
-```bash
-cd fysiikkalabra && python3 scripts/test_models.py virtapiirilabra
-```
-```bash
-cd fysiikkalabra/docs/virtapiirilabra && node ui.test.js
-```
-`node ui.test.js --shots <folder>` also writes screenshots at 1280, 768 and 360 px.
+- `templates/virtapiirilabra/model.js`: the circuit solver, pure physics (`window.CircuitModel` / `module.exports`); tested by
+  `tests/models/virtapiirilabra.test.js`, which CI runs through `scripts/test_models.py`.
+- `templates/virtapiirilabra/lab.js`, `lab.css`: the board, the palette, the two views, the property panel and the
+  measurements (SVG, KaTeX labels, no library).
+- `lang/<lang>.json`: `sims.virtapiirilabra` (the lab's texts) and `virtapiirilabra` (the page's).
+- `scripts/virtapiirilabra.py`: the page, its fingerprint and the review gate (`reviews.py labra-hash|labra-status`);
+  reports in `templates/virtapiirilabra/review/`.
+- `tests/virtapiirilabra/ui.test.js`: the browser test (Playwright for Node), its own CI step; it makes its page from the
+  sources. `node tests/virtapiirilabra/ui.test.js [--shots <folder>]`.
 
 ## How the board works
 - A part sits on the edge between two neighbouring points; a wire runs along the edges. An ammeter dropped on a wire
@@ -69,6 +58,3 @@ cd fysiikkalabra/docs/virtapiirilabra && node ui.test.js
 - A probe cannot sit on a bridge (it could not say which of the two wires it touches); a bridge under a probe is joined.
 - A lamp does not burn out and a battery does not run down.
 - On a board packed full, value labels can overlap.
-
-## Open for placement (72.2)
-Where the lab goes on the site (`SIJOITUS.md`: the options, with pictures; the teacher decides); translations; the browser test in CI; the three reviews.

@@ -17,9 +17,11 @@
   if (!M || !mount) return;
 
   // ---------- texts and numbers ----------
-  const STR = window.flLabStrings;
+  let page = {};
+  try { page = JSON.parse(document.getElementById('fl-strings').textContent); } catch (e) { page = {}; }
+  const STR = page.sim || {}, DEC = ((page.format || {}).decimal || ',') === ',' ? '{,}' : '.';
   const fillStr = (s, v) => s.replace(/\{\{(\w+)\}\}/g, (m, n) => (v && Object.prototype.hasOwnProperty.call(v, n) ? String(v[n]) : m));
-  const __ = STR ? (k, v) => (typeof STR[k] === 'string' ? fillStr(STR[k], v) : k) : window.__;
+  const __ = (k, v) => (typeof STR[k] === 'string' ? fillStr(STR[k], v) : k);
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const texCache = new Map();
   function tex(src) {
@@ -33,13 +35,13 @@
   }
   const rich = (s) => s.split(/(\$[^$]*\$)/).map((part) => (part.length > 1 && part[0] === '$' ? tex(part.slice(1, -1)) : esc(part))).join('');
   const plain = (s) => s.replace(/\$[^$]*\$/g, '').replace(/\s+/g, ' ').trim();
-  const num = (x, d) => x.toFixed(d).replace('.', '{,}');
+  const num = (x, d) => x.toFixed(d).replace('.', DEC);
   const unitTex = (prefix, unit) => (unit === 'Ω' ? (prefix ? `\\text{${prefix}}\\Omega` : '\\Omega') : `\\text{${prefix}${unit}}`);
   // three significant figures with an SI prefix: 0,375 A is 375 mA, 4,5 V is 4,50 V
   function eng(x, unit) {
     if (!Number.isFinite(x)) return null;
     const ax = Math.abs(x);
-    if (ax < 5e-10) return `0{,}00\\,${unitTex('', unit)}`;
+    if (ax < 5e-10) return `0${DEC}00\\,${unitTex('', unit)}`;
     const P = [[1e6, 'M'], [1e3, 'k'], [1, ''], [1e-3, 'm'], [1e-6, 'µ'], [1e-9, 'n']];
     let i = P.findIndex(([f]) => ax >= f * 0.9995);
     if (i < 0) i = P.length - 1;
@@ -56,12 +58,12 @@
     if (e < -3 || e >= 6) {
       let m = (x / 10 ** e).toFixed(n - 1);
       if (Math.abs(+m) >= 10) { e++; m = (x / 10 ** e).toFixed(n - 1); }
-      return `${m.replace('.', '{,}')} \\cdot 10^{${e}}`;
+      return `${m.replace('.', DEC)} \\cdot 10^{${e}}`;
     }
     let t = x.toFixed(Math.max(0, n - 1 - e));
     const e2 = Math.floor(Math.log10(Math.abs(+t)));
     if (e2 > e) t = x.toFixed(Math.max(0, n - 1 - e2));
-    return t.replace('.', '{,}');
+    return t.replace('.', DEC);
   }
 
   // ---------- the parts ----------
@@ -72,7 +74,7 @@
   for (let r = 1; r <= 20; r++) R_STEPS.push(r);
   for (let r = 25; r <= 100; r += 5) R_STEPS.push(r);
   R_STEPS.push(120, 150, 180, 200, 250, 300, 400, 500, 600, 800, 1000);
-  const RA_STEPS = [[0.001, '0{,}001\\,\\Omega'], [0.01, '0{,}01\\,\\Omega'], [0.1, '0{,}1\\,\\Omega'], [1, '1\\,\\Omega']];
+  const RA_STEPS = [0.001, 0.01, 0.1, 1].map((r) => [r, `${String(r).replace('.', DEC)}\\,\\Omega`]);
   const RMAX_STEPS = [[10, '10\\,\\Omega'], [100, '100\\,\\Omega'], [1000, '1\\,\\text{k}\\Omega']];
   const RV_STEPS = [[1e4, '10\\,\\text{k}\\Omega'], [1e5, '100\\,\\text{k}\\Omega'], [1e6, '1\\,\\text{M}\\Omega'], [1e7, '10\\,\\text{M}\\Omega']];
   // figure palette (templates/site.css): one meaning per colour
@@ -1010,7 +1012,7 @@
       const g = ghost; ghost = null;
       if (moved && g && g.key && ev.type === 'pointerup') { pushHistory(); commit(g.key, g.el); select({ kind: 'el', key: g.key }); update(true); }
       else if (moved) render();
-      b.dataset.dragged = moved ? '1' : '';
+      b.dataset.dragged = moved && ev.type === 'pointerup' ? '1' : '';
     };
     b.addEventListener('pointermove', move); b.addEventListener('pointerup', up); b.addEventListener('pointercancel', up);
   });

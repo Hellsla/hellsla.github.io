@@ -1,6 +1,6 @@
 # Virtapiirilabran paikka sivustolla (työjono 72.2)
 
-Päätös on opettajan. Labraa ei ole sijoitettu millekään sivulle. Kuvissa vaihtoehto on lisätty nykyiseen sivuun vain
+Opettaja valitsi 2026-12-22 vaihtoehdon A (B 561); tämä on päätöstä edeltänyt vertailu. Kuvissa vaihtoehto on lisätty nykyiseen sivuun vain
 selaimessa (punainen katkoviiva, LUONNOS). Kuvien tekstejä ei ole hyväksytty.
 
 ## Labra sellaisenaan

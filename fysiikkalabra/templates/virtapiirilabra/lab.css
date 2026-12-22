@@ -93,5 +93,19 @@
 
 @media (min-width:68rem){.vl-stage{grid-template-columns:minmax(0,1fr) 17rem;align-items:start}.vl-main,.vl-meas{grid-column:1}.vl-panel{grid-column:2;grid-row:1 / span 2}}
 @media (max-width:56rem){.vl-palette{grid-template-columns:repeat(4,minmax(0,1fr))}}
-@media (max-width:40rem){.vl-palette{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.vl-part{min-height:3.75rem;padding:4px}.vl-bar{gap:6px 12px}.vl-toggle{order:-2}.vl-bar-end{order:-1;margin-left:0}}
+/* a phone: the parts and the tools each on one row that is swiped sideways, so that the circuit shows on the first screen
+   (teacher 2026-12-22, B 561); a finger going up or down from a part still drags it to the board */
+@media (max-width:40rem){
+  .vl-palette{display:flex;overflow-x:auto;gap:6px;padding-bottom:4px}
+  .vl-part{flex:0 0 auto;min-width:5.25rem;min-height:3.5rem;padding:4px 6px;touch-action:pan-x}
+  .vl-bar{flex-wrap:nowrap;overflow-x:auto;gap:8px;margin:6px 0;padding-bottom:4px}
+  .vl-bar>*{flex:0 0 auto}
+  .vl-toggle{order:-3}.vl-preset{order:-2;max-width:11.5rem}.vl-bar-end{order:-1;margin-left:0}
+}
+/* the page's own column is wide: the board needs it (site.css keeps reading pages narrow) */
+main.reading.labra-page{max-width:80rem}
+main.labra-page>.lead{max-width:var(--measure)}
+.labra-more{margin-top:12px;border:1px solid var(--line,#e3dccb);border-radius:12px;background:var(--surface,#fff);padding:0 16px}
+.labra-more summary{min-height:2.75rem;display:flex;align-items:center;font-weight:600;cursor:pointer}
+.labra-more ul{margin:0 0 14px;padding-left:1.2em}
 @media print{.vl-palette,.vl-bar,.vl-panel,.vl-meas-bar,.vl-x{display:none}}

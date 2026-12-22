@@ -1,9 +1,10 @@
-// Browser test of Virtapiirilabra with real pointer and keyboard actions. Usage: node docs/virtapiirilabra/ui.test.js [--shots <dir>]
-// It serves the repository folder itself, opens index.html in Chromium (Playwright) at 1280, 768 and 360 px and checks
+// Browser test of Virtapiirilabra with real pointer and keyboard actions. Usage: node tests/virtapiirilabra/ui.test.js [--shots <dir>]
+// It serves fysiikkalabra/ with a page made here from the lab's sources and lang/<lang>.json (so it needs no built site and no
+// review), opens it in Chromium (Playwright for Node) at 1280, 768 and 360 px and checks
 // that building, wiring, measuring (the voltmeter's probes, the table, the graph and its fitted line), editing, bridges,
 // the ready-made circuits, the circuit diagram view and the short-circuit warning work and that no label leaves the
-// board or covers another. Not in CI yet: it joins the browser checks when the lab gets its place on
-// the site (work queue 72.2). The physics itself is tests/models/virtapiirilabra.test.js, which CI runs.
+// board or covers another; also that on a phone the circuit is on the first screen and that English shows decimal points.
+// CI runs it as its own step. The physics itself is tests/models/virtapiirilabra.test.js; the page's layout is check_layout.py's.
 const http = require('http'), fs = require('fs'), path = require('path');
 const { chromium } = require('playwright');
 const ROOT = path.resolve(__dirname, '..', '..');
@@ -14,12 +15,21 @@ const check = (name, ok, detail = '') => { n++; if (!ok) { bad.push(name); conso
 const near = (name, got, want, tol = 1e-6) => check(name, Math.abs(got - want) <= tol * Math.max(1, Math.abs(want)), `got ${got}, expected ${want}`);
 
 (async () => {
+  // the page as build.py makes it, without the site's header: the same strings block, styles and script order
+  const lang = (l) => JSON.parse(fs.readFileSync(path.join(ROOT, 'lang', `${l}.json`), 'utf8'));
+  const harness = (l) => { const j = lang(l); return `<!doctype html><html lang="${l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="/templates/vendor/katex/katex.min.css"><link rel="stylesheet" href="/templates/site.css"><link rel="stylesheet" href="/templates/virtapiirilabra/lab.css"></head>
+<body><main class="reading labra-page"><div id="virtapiirilabra"></div></main>
+<script id="fl-strings" type="application/json">${JSON.stringify({ format: { decimal: j.format.decimal }, sim: j.sims.virtapiirilabra })}</script>
+<script src="/templates/vendor/katex/katex.min.js"></script><script src="/templates/virtapiirilabra/model.js"></script><script src="/templates/virtapiirilabra/lab.js"></script></body></html>`; };
   const server = http.createServer((req, res) => {
+    const m = req.url.match(/^\/lab-([\w-]+)\.html/);
+    if (m) { res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' }); res.end(harness(m[1])); return; }
     const f = path.join(ROOT, decodeURIComponent(req.url.split('?')[0]));
     if (!f.startsWith(ROOT) || !fs.existsSync(f) || fs.statSync(f).isDirectory()) { res.writeHead(404); res.end(); return; }
     res.writeHead(200, { 'Content-Type': MIME[path.extname(f)] || 'application/octet-stream' }); fs.createReadStream(f).pipe(res);
   }).listen(0);
-  const url = `http://localhost:${server.address().port}/docs/virtapiirilabra/index.html`;
+  const base = `http://localhost:${server.address().port}`, url = `${base}/lab-fi.html`;
   const browser = await chromium.launch();
   for (const width of [1280, 768, 360]) {
     const page = await browser.newPage({ viewport: { width, height: 900 }, hasTouch: width === 360 });
@@ -38,7 +48,7 @@ const near = (name, got, want, tol = 1e-6) => check(name, Math.abs(got - want) <
     const probePt = (key, which) => { const [, cx, cy] = key.split(','); return page.evaluate(([a, b, w]) => { window.scrollTo(0, 0); return window.virtapiirilabra.probe(a, b, w); }, [+cx, +cy, which]); };
     const setRange = (nth, value, first = true) => page.locator('.vl-panel input[type=range]').nth(nth).evaluate((i, [v, f]) => { if (f) i.dispatchEvent(new Event('pointerdown')); i.value = String(v); i.dispatchEvent(new Event('input', { bubbles: true })); }, [value, first]);
     const dragPath = async (points) => { await page.mouse.move(...points[0]); await page.mouse.down(); for (const p of points.slice(1)) await page.mouse.move(...p, { steps: 6 }); await page.mouse.up(); };
-    const fromPalette = async (type, key) => { await page.evaluate(() => window.scrollTo(0, 0)); const b = await page.locator(`.vl-part[data-type=${type}]`).boundingBox(); await dragPath([[b.x + b.width / 2, b.y + b.height / 2], await mid(key)]); };
+    const fromPalette = async (type, key) => { await page.evaluate(() => window.scrollTo(0, 0)); const part = page.locator(`.vl-part[data-type=${type}]`); await part.scrollIntoViewIfNeeded(); await page.evaluate(() => window.scrollTo(0, 0)); const b = await part.boundingBox(); await dragPath([[b.x + b.width / 2, b.y + b.height / 2], await mid(key)]); };
     const labelsOk = async (name, inside = false) => {
       const s = await S(), L = s.labels, B = await page.locator('.vl-board').boundingBox(), out = [];
       L.forEach((a, i) => { if (a.x0 < 0 || a.y0 < 0 || a.x1 > B.width || a.y1 > B.height) out.push(`${a.s} leaves the board`); if (!inside) L.slice(i + 1).forEach((b) => { if (a.x0 < b.x1 && b.x0 < a.x1 && a.y0 < b.y1 && b.y0 < a.y1) out.push(`${a.s} over ${b.s}`); }); });
@@ -280,6 +290,7 @@ const near = (name, got, want, tol = 1e-6) => check(name, Math.abs(got - want) <
       const y = await page.evaluate(() => window.scrollY);
       await finger([await pt(0, 0), await pt(2, 0), await pt(2, 2)]);
       check(T('a finger draws a wire and the page does not scroll'), (await S()).els.filter((e) => e.type === 'wire').length === 4 && await page.evaluate(() => window.scrollY) === y);
+      await page.evaluate(() => { document.querySelector('.vl-palette').scrollLeft = 0; });
       const b = await page.locator('.vl-part[data-type=battery]').boundingBox();
       await finger([[b.x + b.width / 2, b.y + b.height / 2], await mid('v,0,0')]);
       check(T('a finger drags a battery from the palette'), ((await el('v,0,0')) || {}).type === 'battery');
@@ -366,6 +377,19 @@ const near = (name, got, want, tol = 1e-6) => check(name, Math.abs(got - want) <
     check('a milliampere reading has its prefix', r.lcd.includes('5,99') && r.lcd.includes('mA'), r.lcd);
     if (shots) await page.screenshot({ path: `${shots}/8-rauhallinen-1280.png`, fullPage: true });
     await ctx.close();
+  }
+  // a phone: the circuit the lab starts with is on the first screen; English writes decimal points
+  for (const l of ['fi', 'en', 'fi-easy']) {
+    const page = await browser.newPage({ viewport: { width: 390, height: 844 }, hasTouch: true });
+    await page.goto(`${base}/lab-${l}.html`); await page.waitForFunction(() => window.simState);
+    const top = await page.evaluate(() => Math.max(...[...document.querySelectorAll('.vl-board svg path, .vl-lab')].map((e) => e.getBoundingClientRect().bottom)));
+    const rows = await page.evaluate(() => [document.querySelector('.vl-palette').offsetHeight, document.querySelector('.vl-bar').offsetHeight]);
+    check(`390 px ${l}: the parts and the tools are one row each`, rows[0] <= 90 && rows[1] <= 60, String(rows));
+    check(`390 px ${l}: the starting circuit is on the first screen with room for the page's heading`, top < 844 - 250, String(top));
+    check(`390 px ${l}: no page wider than the window`, await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth));
+    const t = await page.evaluate(() => [...document.querySelectorAll('.vl-lab')].map((e) => e.textContent).join(' '));
+    check(`390 px ${l}: the decimal mark of the language`, l === 'en' ? /6\.0/.test(t) && !/6,0/.test(t) : /6,0/.test(t), t.slice(0, 80));
+    await page.close();
   }
   await browser.close(); server.close();
   console.log(bad.length ? `${bad.length} of ${n} checks failed` : `ok   ${n} checks`);
