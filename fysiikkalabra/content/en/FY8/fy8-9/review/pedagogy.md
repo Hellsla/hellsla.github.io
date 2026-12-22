@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 47d30a1f74669deb
+CONTENT-HASH: 94df3e2274d99526
 
 ## Blocking
 (none)
@@ -13,4 +13,5 @@ CONTENT-HASH: 47d30a1f74669deb
 - Recheck of the fix only: `siirto` now has three `mistakes` (10,8 missing ln 2; 36,1 ratio taken as number of half-lives; 10,0 linear decay).
 - Each value is distinct from the others and from 15,5 h; each feedback names the error and repairs it without stating the answer.
 - The rest of the lesson stands as judged in the previous round (path, predictions and experiments, figures, core tasks, captures).
+- 10,8 feedback now states ln 6,00 / ln 2 ≈ 2,58 against ln 6,00 ≈ 1,79: names the error, repairs it, leaves the last multiplication to the student.
 - Hash the same at the start and the end.
