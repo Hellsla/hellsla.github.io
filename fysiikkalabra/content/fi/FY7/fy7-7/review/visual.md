@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 8aca5685568d836d
+CONTENT-HASH: fa7bf94fa8db4228
 
 ## Blocking
+(none)
 
 ## Polish
-
+- [Minor] curriculum.json prior `card:fy7-lenzin-laki`: the chapters' term is 'induktiovirta'. Old: `Indusoitunut virta vastustaa muutosta, joka sen aiheuttaa.` New: `Induktiovirta vastustaa muutosta, joka sen synnyttää.`
+- [Minor] curriculum.json prior: the chapter derives the peak voltage from $e = vBl$, which no row names. Old: (no row) New: `fy7-5: Kentässä kohtisuoraan liikkuvaan johtimeen indusoituu jännite $e = vBl$.`
 
 ## Checked
-- fi: fy7-7-sim-390, fy7-7-sim-1280 (initial state, own language folder); extra-fy7-7-jalkeen-N1000-B03-f5-390/-1280 against ennen-N1000-B03-f5-1280, jalkeen-N250-B005-f1-1280, jalkeen-alku-390 (shared captures; phase differences ignored).
-- Diff of sim.js read: only graphics (gradient background, shaded pole pieces, shaded copper coil with shadow, glow under traces, white edges on arrows and field lines).
+- batch delta review: Pohjatiedot rows; opened review/shots/pohjatiedot-390.png and pohjatiedot-1280.png.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

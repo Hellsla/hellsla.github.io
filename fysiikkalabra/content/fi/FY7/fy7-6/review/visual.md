@@ -1,14 +1,14 @@
-VERDICT: PASS
-CONTENT-HASH: fe63f1e9ba3a7eb0
+VERDICT: FAIL
+CONTENT-HASH: cfbf78220f02f74b
 
 ## Blocking
+- [Major] curriculum.json prior `card:fy4-painon-potentiaalienergia`: condition missing (free fall); in this chapter a magnet falls in a copper tube and much of the energy does not become kinetic, so the line misleads before the prediction. Old: `Painon potentiaalienergia on $mgh$; pudotessa se muuntuu liike-energiaksi.` New: `Painon potentiaalienergia on $mgh$; vapaassa putoamisessa se muuntuu liike-energiaksi.`
 
 ## Polish
-- [Minor] sim canvas alumiini-matkalla-390 — the $\overline{G}$ arrow at the bottom overlaps the cushion — shorten or shift it a little near the bottom (a transient, nothing hidden).
+- [Minor] curriculum.json prior `card:fy7-faradayn-induktiolaki`: bare 'Jännite' does not say it is the induced one. Old: `Jännite $e = -N\tfrac{\Delta\Phi}{\Delta t}$ saa suljetussa piirissä aikaan virran.` New: `Induktiojännite $e = -N\tfrac{\Delta\Phi}{\Delta t}$ tuottaa suljettuun piiriin virran.`
 
 ## Checked
-- Delta (sim.js drawing only). Opened: fi: extra-jalkeen kolme-ajoa-1280, kupari-matkalla-1280, teras-kupari-390, alumiini-matkalla-390, alku-390; ennen-kolme-ajoa-1280 for comparison; sim-t50-390, sim-1280.
-- Gradients, tube highlights, cushion shadow, ring glow, bar tracks and white-edged force arrows are legible at 390 and 1280 px; force red, energy colours unchanged; labels, units and graph unchanged.
+- batch delta review: Pohjatiedot rows; opened review/shots/pohjatiedot-390.png and pohjatiedot-1280.png.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5
