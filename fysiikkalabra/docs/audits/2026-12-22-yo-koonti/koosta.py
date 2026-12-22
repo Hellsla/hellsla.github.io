@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Tuottaa OPETTAJALLE.md:n yo/tehtavat.json:sta. Ajo fysiikkalabra/-kansiosta: python docs/audits/2026-12-22-yo-koonti/koosta.py"""
+"""Tuotti OPETTAJALLE.md:n yo/tehtavat.json:sta ennen B 541:n viemistä riveihin (älä aja uudelleen: tiedosto on opettajan hyväksymä näkymä). Ajo fysiikkalabra/-kansiosta: python docs/audits/2026-12-22-yo-koonti/koosta.py"""
 import collections, json, pathlib, sys
 ROOT = pathlib.Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "scripts"))

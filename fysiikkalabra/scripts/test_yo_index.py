@@ -25,7 +25,11 @@ expect("every exam task (2-11) has a row", all(any(r["kerta"] == k["id"] and r["
 expect("rows exist for the audit tasks (2019 spring - 2026 autumn)", sum(1 for r in ROWS if r["kerta"] >= "2019") >= 160)
 expect("a draft row has no verified mark and a verified row has a topic and chapters", all((r["tarkistus"]["tila"] != "tarkistettu") or (r["aihe"] and r["luvut"]) for r in ROWS))
 expect("a proposed module is never a classification", not any(r.get("ehdotus") and r["luvut"] for r in ROWS))
-expect("verified rows are only the FY6 pilot rows decided in B 394: each has a topic and chapters, a second reader and a date; 67 rows", sum(1 for r in ROWS if r["tarkistus"]["tila"] == "tarkistettu") == 67 and all(r["aihe"] and r["luvut"] and all(l.startswith("fy6-") for l in r["luvut"]) and r["tarkistus"].get("toinen") and r["tarkistus"].get("pvm") for r in ROWS if r["tarkistus"]["tila"] == "tarkistettu"))
+VER = [r for r in ROWS if r["tarkistus"]["tila"] == "tarkistettu"]
+B394 = [r for r in VER if "B 394" in r["tarkistus"].get("toinen", "")]
+B541 = [r for r in VER if "B 541" in r["tarkistus"].get("toinen", "")]
+expect("verified rows are only those decided in B 394 (the 67 FY6 pilot rows) or B 541: each has a topic and chapters, a second reader and a date", len(B394) == 67 and all(all(l.startswith("fy6-") for l in r["luvut"]) for r in B394) and len(B394) + len(B541) == len(VER) and all(r["aihe"] and r["luvut"] and r["tarkistus"].get("pvm") for r in VER))
+expect("rows B 541 names as left out stay drafts: spring 2025 task 7 and spring 2020 task 4 parts 4.2-4.6", all(r["tarkistus"]["tila"] == "luonnos" for r in ROWS if r["id"].startswith("2025-03-21-t7-") or r["id"] in {f"2020-03-26-t4-4.{i}" for i in range(2, 7)}))
 expect("rows the teacher kept out stay drafts: the two fy6-12 candidates, the open second-reader differences and the A4 row", all(r["tarkistus"]["tila"] == "luonnos" for r in ROWS if r["id"] in ("2018-09-28-t8", "2020-03-26-t9", "2019-03-15-t9-9.2", "2020-09-29-t3-3.2", "2024-03-27-t6-6.2", "2020-03-26-t11-11.3", "2026-09-22-t6-6.2", "2021-03-26-t11-11.5")))
 expect("FY6 pilot: drafts carry a topic and chapters as proposals, 25 tasks split into sub-rows", sum(1 for r in ROWS if r["osa"] != "-") >= 74 and sum(1 for r in ROWS if r["aihe"] and r["luvut"]) >= 68)
 expect("no task has both a task-level row and sub-rows", all(not (any(x["osa"] == "-" for x in g) and len(g) > 1) for g in [[x for x in ROWS if x["kerta"] == r["kerta"] and x["tehtava"] == r["tehtava"]] for r in ROWS]))
