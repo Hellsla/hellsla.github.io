@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 79d5ec3f18be64e4
+CONTENT-HASH: ea3a0d1b18152fb5
 
 ## Blocking
 None.
@@ -22,3 +22,4 @@ None.
 - Figure descriptions (figures.json) carry the same data as the originals without revealing answers; shortened sentences only.
 - Common mistakes remain real and match the original; solutions keep Annettu-to-Järkevyys structure.
 - practice.py check: OK.
+- Delta (88.4b): fy4-k6 b model answer "0{,}33\,\text{s}" -> "0{,}34\,\text{s}" applied exactly (git diff: only that word in solutions.md; LaTeX, comma and unit intact). Matches the line 1100 N at 0.30 s to 600 N at 0.35 s crossing 687 N at 0.341 s. No other mention, answer, rubric or figure text contradicts it. practice.py check FY4/koe OK.

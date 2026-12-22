@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 17a087b5bcb5663a
+CONTENT-HASH: 968b3b4deebcf585
 
 ## Blocking
 (none)
@@ -17,6 +17,7 @@ CONTENT-HASH: 17a087b5bcb5663a
 - English maths has the decimal point, \cdot and a colon for division; there is no ×, ÷ or plain-text quantity outside alt text. All 8 figure descriptions are translated and accurate, and figure colours follow the convention.
 - practice.py check FY4/koe and check_i18n.py: 0 errors.
 - Not opened: screenshots (the tool captures only Finnish). I judged the figures from the Finnish preview/FY4-koe.html labels (all LaTeX, no Finnish words) and from the English SVG source in solutions.md.
+- Delta (88.4b): solutions.md k6 b "0.33" -> "0.34" with $\,\text{s}$ unchanged; diff is that one line only. Consistent with the table (1100 N at 0.30 s, 600 N at 0.35 s; 687 N crossed at 0.341 s); no other mention or figure contradicts it. practice.py check FY4/koe: OK.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish (English) 4 · accessibility 4

@@ -1,10 +1,8 @@
 VERDICT: PASS
-CONTENT-HASH: 79d5ec3f18be64e4
+CONTENT-HASH: ea3a0d1b18152fb5
 
 ## Blocking
-None. Both earlier blocking items are corrected:
-- fy4-k1 j: "Impulssi on keskimääräisen voiman ja vaikutusajan tulo" is true for a varying force, and no longer supports the distractor 28 m/s in item h.
-- fy4-k1 f: "Lepokitka on kitka, joka vaikuttaa, kun kappale ei liu'u pintaa pitkin" also fits the crate of fy4-k3 that moves with the truck. It does not give the answer away.
+None.
 
 ## Polish
 - fy4-k3 c and d solutions: the original's "lähtökitka" is written as "jonka lepokitka voi enintään antaa" and "lepokitkan suurin arvo". The physics is right, but the term named in fy4-k1 f is not used again. Prefer "lähtökitka".
@@ -15,11 +13,10 @@ None. Both earlier blocking items are corrected:
 - fy4-k7 c: "vaikuttaa päämalliin kypärästä" is unclear; "Kuinka suurella keskimääräisellä voimalla kypärä vaikuttaa päämalliin" keeps the meaning.
 
 ## Checked
-- The packet holds the previous version, so I compared its text with the current files: only the three announced sentences changed in tasks.json and solutions.md.
-- fy4-k1 f solution: "täysin kehittynyt lepokitka eli lähtökitka" is restored and agrees with the approved Finnish text; 196 N is still said not to be the friction in this situation.
-- Compared every field of tasks.json with the Finnish exam: structure, points, answers, tolerances, correct options and criteria keys are identical.
-- Every LaTeX span is identical in tasks.json and in each section of solutions.md. The `\text{}` subscripts are consistent between the two files.
-- Recomputed the main numbers of all seven tasks with my own formulas; they agree with the solutions and answers.py.
-- Exactly one option is right in each item of fy4-k1. No "liikekitka" or "lämmöksi".
-- Force diagrams: the descriptions keep the forces, directions and starting points. The three solution SVGs differ from the Finnish ones only in aria-label. I did not render the figures.
-- practice.py check: OK. Hash the same at the start and the end.
+- Delta review of one approved correction (B 535), fy4-k6 b model answer: "noin hetkestä 0,33 s alkaen" is now "0,34 s". The version at HEAD hashes to 79d5ec3f18be64e4, the version passed earlier, and the diff shows only this number changed.
+- Recomputed: the straight line from 1100 N (0,30 s) to 600 N (0,35 s) crosses 687 N at 0,341 s. The smooth curve drawn in the solution figure crosses the weight line at about 0,342 s. Both round to 0,34 s.
+- The notation `$0{,}34\,\text{s}$` is right, and the Finnish and English versions have the same value.
+- No other mention of the crossing time in tasks.json, the criteria, answers.py, the figure or the common mistakes, so nothing contradicts it. The other 0,34 values in fy4-k6 are heights in metres.
+- Recomputed fy4-k6 c and d from the table: area 447 N·s, v = 2,46 m/s, h = 0,31 m; they do not use the crossing time.
+- The findings of the earlier full review of the other tasks stand; they were not reviewed again.
+- practice.py check FY4/koe: OK in all three languages. Hash the same at the start and the end.

@@ -379,7 +379,7 @@ The same impulse changes the speed of the heavier wagon less, because $\Delta v 
 
 **Model answer:** At the start of the push-off the force of the plate rises quickly to about $1500\,\text{N}$, more than twice the weight, and then decreases to zero when the feet leave the plate. The points are joined with a smooth curve because the force changes continuously.
 
-Where the curve is above the line of the weight, the net force points up and the speed of the student increases. At the end, from about $0.33\,\text{s}$ on, the curve is below the line: the net force points down, and the increase in speed stops already before the feet leave the plate.
+Where the curve is above the line of the weight, the net force points up and the speed of the student increases. At the end, from about $0.34\,\text{s}$ on, the curve is below the line: the net force points down, and the increase in speed stops already before the feet leave the plate.
 
 ### c)
 **Given:** the graph of part b, $G = 687\,\text{N}$, $m = 70.0\,\text{kg}$, duration of the push-off $0.40\,\text{s}$

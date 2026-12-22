@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 79d5ec3f18be64e4
+CONTENT-HASH: ea3a0d1b18152fb5
 
 ## Blocking
 (none)
@@ -16,6 +16,7 @@ CONTENT-HASH: 79d5ec3f18be64e4
 - No screenshots of fi-easy exist (the tool captures Finnish only); judged from source and the Finnish page preview/FY4-koe.html, as instructed. Hash unchanged at the end.
 
 - Round 2: re-read the three changes (k1 j "Impulssi on keskimääräisen voiman ja vaikutusajan tulo"; k1 f lepokitka definition "kun kappale ei liu'u pintaa pitkin"; solutions k1 f "täysin kehittynyt lepokitka eli lähtökitka" restored). All read naturally, match the glossary and the solution text; "lähtökitka" is explained where first used; no maths, figure or layout touched. practice.py check OK.
+- Delta (task 88.4b): git diff shows only solutions.md k6 b "0,33 s" -> "0,34 s" (LaTeX and unit unchanged); no other mention of 0,33 s in tasks, rubric or figures contradicts it; practice.py check FY4/koe OK.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 17a087b5bcb5663a
+CONTENT-HASH: 968b3b4deebcf585
 
 ## Blocking
 None.
@@ -19,3 +19,4 @@ None.
 - solutions.md follows the calc/word/graph form (Given, Find, Principle, Formula, Conversions, Substitution, Answer, Reasonableness). The diagram comes before any equation in k3. Common mistakes are real.
 - figures.json: every alt text (figure description) is translated and gives the same data as the Finnish one without disclosing the answer. Figure ids and the answer-free variants are unchanged.
 - practice.py check: OK. Round 2: the fy4-k5 c substitution line now reads "and" (no untranslated "ja" remains in solutions.md); the numbers are unchanged. The hash is current (17a087b5bcb5663a).
+- Delta (88.4b, B 535): fy4-k6 b model answer "0.33 s" -> "0.34 s" applied with LaTeX and unit intact; it is the only line changed in en. The line from 1100 N at 0.30 s to 600 N at 0.35 s crosses 687 N at 0.341 s. No other mention, answer, rubric or figure contradicts it. practice.py check: OK. Hash 968b3b4deebcf585.
