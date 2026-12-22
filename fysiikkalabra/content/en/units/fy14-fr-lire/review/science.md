@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 5e49b2ba3fb59755
+CONTENT-HASH: 45ed9edf756240ae
 
 ## Blocking
 None.
 
 ## Polish
-- `Step 1`: the line "facts were checked ... in November 2026" now follows a sentence about December 2026; it is true of the French text only.
+None.
 
 ## Checked
 - Delta review of commit 902f2b15 (WEST record, ITER figures). Changed: only the teacher's note on changing facts, "surpassed by 2,322 seconds on 10 December 2026". Right.
@@ -14,3 +14,4 @@ None.
 - Delta 42feddc1..HEAD (WEST December 2026). One English sentence after the French text, and a source.
 - CEA release of 11 December 2026 opened again: 2,322 s ("nearly 39 minutes", 38.7 min) on 10 December 2026, 4.6 GJ, nearly 75 % longer than February 2025.
 - The sentence is outside the French text and claims no record; every question, the true/false items and the model summary still hold.
+- Delta cd2200dd: the December 2026 sentence moved from step 1 to the end of step 2, and the note in step 1 now says "The French text". 2322 s = 38.7 min, "nearly 39 min": right; no record is claimed and no answer changes. The earlier Polish item is resolved.

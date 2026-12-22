@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 627a6dab3abc3bbb
+CONTENT-HASH: 11cc0c56f088af0f
 
 ## Blocking
 None.
@@ -14,3 +14,4 @@ None.
 - Delta 42feddc1..HEAD (C6, C2). "About 60 km north-east of Marseille": from coordinates 56.5 km, bearing 36 degrees, so right as a rounded straight-line distance; it agrees with the map in fy14-fr-cadarache (25 km + 35 km).
 - The source note in unit.json says why this differs from the source's 75 km. iter.org was not opened.
 - The changed timeline card (1909) is not among the eight events shown here.
+- Delta cd2200dd: "60 km" is now set as a formula, $60\ \text{km}$; the value and the unit are unchanged and right.
