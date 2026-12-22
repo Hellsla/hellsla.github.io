@@ -39,23 +39,26 @@ muunnos, käyrän leikkauskohta, yksi virhelähde monikon sijaan). Ehdotus: avai
 eivät muutu). Tagi on avaimen oma osaamisalue (`competencies.json`), joten kattavuus ei muutu, ja sama koskee
 jaettujen kahden pisteen kohtien omia tekstejä. Kurssi-PR:ssä tämä muuttaa `tasks.json`:ssa avaimen kentiksi `text` ja `tag`. **Suositus: hyväksy.**
 Kohdat: fy3-s1 b2, c2, d3; fy3-k2 b1; fy3-k4 b4; fy3-k5 c4; fy3-k7 b4; fy4-s1 c5, d2, e4, e5; fy4-s2 d3; fy4-k3 c1; fy4-k4 a4,
-d3; fy4-k7 b1. Lisäksi jaetuissa 2 p -kohdissa fy3-k6 e, fy4-k3 a, fy4-k4 a ja b ja fy4-k7 c avain jää pois yhdeltä tai molemmilta
+d3; fy4-k7 b1. Lisäksi jaetuissa 2 p -kohdissa fy3-k6 e, fy4-k3 a, fy4-k4 a ja b, fy4-k7 c sekä fy3-k7 d ja e avain jää pois yhdeltä tai molemmilta
 rasteilta.
+
+## Poikkeamat suunnitelman kohdasta 3.1 (odottavat opettajaa)
+
+- `assumptions`: ehdotus säilyttää nykyisen ohjeen vaatiman perustelun (”miten ja miksi”).
+- `error_sources`: sama teksti kuin FY1–FY2:n ehdotuksessa (#1789); satunnaisella virheellä ei ole suuntaa.
+- `graph_read`: loppuosa on ”kirjoitin tai merkitsin pisteet näkyviin”, koska nykyinen ohje ei vaadi merkintää kuvaajaan.
 
 ## Avoimet kysymykset
 
-1. **`graph_read`-avaimen lisävaatimus.** Ehdotettu yleisteksti vaatii myös, että pisteet on merkitty kuvaajaan; nykyinen ohje
-   vaatii vain näkyvän lukemisen. Suositus: 50.2 poistaa lauseen "ja merkitsin pisteet kuvaajaan" (kolmella kielellä); muuten
-   opiskelija, joka kirjoitti vain lukemansa arvot, menettää pisteen.
-2. **Lukuarvot rastin tekstissä** näkyvät ennen mallivastausta (B 253 (5)), kuten nykyisessä ohjeessa. Suositus: pidä, koska
+1. **Lukuarvot rastin tekstissä** näkyvät ennen mallivastausta (B 253 (5)), kuten nykyisessä ohjeessa. Suositus: pidä, koska
    ilman lukuja opiskelija ei voi todeta tulostaan.
-3. **Verbilista.** Omien tekstien alkuverbit: annoin, erottelin, jaoin, jatkoin, kirjoitin, käytin, laskin, luin, lisäsin,
+2. **Verbilista.** Omien tekstien alkuverbit: annoin, erottelin, jaoin, jatkoin, kirjoitin, käytin, laskin, luin, lisäsin,
    muunsin, määritin, nimesin, näytin, otin, piirsin, ratkaisin, sain, sovitin, vertasin, vähensin, ehdotin. Suositus: 50.2:n
    rastitarkistuksen listaan nämä FY1–FY2:n verbien lisäksi.
 
-## Jaetut avaimet (nykyinen → ehdotus, suunnitelman kohta 3.1)
+## Jaetut avaimet (nykyinen → ehdotus, suunnitelman kohta 3.1 poikkeuksin)
 
-Sanamuoto on sama kuin FY1–FY2:n ehdotuksessa; sen tekee 50.2. Luku kertoo, montako FY3:n ja FY4:n kohtaa käyttää avainta tämän ehdotuksen jälkeen (yhteensä 156).
+Jaetut avaimet tekee 50.2; poikkeamat suunnitelmasta on lueteltu yllä. Luku kertoo, montako FY3:n ja FY4:n kohtaa käyttää avainta tämän ehdotuksen jälkeen (yhteensä 154).
 
 | avain (kohtia FY3+FY4) | kieli | nykyinen | ehdotus |
 |---|---|---|---|
@@ -80,18 +83,18 @@ Sanamuoto on sama kuin FY1–FY2:n ehdotuksessa; sen tekee 50.2. Luku kertoo, mo
 | `reasonableness` (4) | fi | Tuloksen järkevyys on arvioitu. | Tarkistin tuloksen järkevyyden vertaamalla sitä tuttuun arvoon tai arvioon ja kirjoitin, mitä huomasin. |
 | `reasonableness` (4) | en | The reasonableness of the result has been assessed. | I checked that the result is reasonable by comparing it with a familiar value or estimate, and wrote what I noticed. |
 | `reasonableness` (4) | fi-easy | Tuloksen järkevyys on arvioitu. | Tarkistin, onko tulos järkevä. Vertasin sitä tuttuun arvoon tai arvioon ja kirjoitin, mitä huomasin. |
-| `assumptions` (7) | fi | Oletus on nimetty, ja sen vaikutus tulokseen on perusteltu. | Kirjoitin ylös oletuksen ja sanoin, miten se vaikuttaa tulokseen. |
-| `assumptions` (7) | en | The assumption is named, and its effect on the result is justified. | I wrote down the assumption and said how it affects the result. |
-| `assumptions` (7) | fi-easy | Oletus on nimetty. On myös perusteltu, miten se vaikuttaa tulokseen. | Kirjoitin ylös oletuksen. Sanoin myös, miten se vaikuttaa tulokseen. |
-| `conclusion` (10) | fi | Johtopäätös vastaa kysymykseen ja perustuu aineistoon. | Kirjoitin johtopäätöksen, joka vastaa kysymykseen ja jossa mainitaan aineisto tai lasku, johon se perustuu. |
-| `conclusion` (10) | en | The conclusion answers the question and is based on the data. | I wrote a conclusion that answers the question and names the data or calculation it rests on. |
-| `conclusion` (10) | fi-easy | Johtopäätös vastaa kysymykseen ja perustuu aineistoon. | Kirjoitin johtopäätöksen, joka vastaa kysymykseen. Mainitsin aineiston tai laskun, johon se perustuu. |
+| `assumptions` (7) | fi | Oletus on nimetty, ja sen vaikutus tulokseen on perusteltu. | Kirjoitin oletuksen sekä sen, miten ja miksi se vaikuttaa tulokseen. |
+| `assumptions` (7) | en | The assumption is named, and its effect on the result is justified. | I wrote down the assumption and how and why it affects the result. |
+| `assumptions` (7) | fi-easy | Oletus on nimetty. On myös perusteltu, miten se vaikuttaa tulokseen. | Kirjoitin oletuksen. Kirjoitin myös, miten ja miksi se vaikuttaa tulokseen. |
+| `conclusion` (8) | fi | Johtopäätös vastaa kysymykseen ja perustuu aineistoon. | Kirjoitin johtopäätöksen, joka vastaa kysymykseen ja jossa mainitaan aineisto tai lasku, johon se perustuu. |
+| `conclusion` (8) | en | The conclusion answers the question and is based on the data. | I wrote a conclusion that answers the question and names the data or calculation it rests on. |
+| `conclusion` (8) | fi-easy | Johtopäätös vastaa kysymykseen ja perustuu aineistoon. | Kirjoitin johtopäätöksen, joka vastaa kysymykseen. Mainitsin aineiston tai laskun, johon se perustuu. |
 | `uncertainty` (3) | fi | Mittauksen epävarmuus on arvioitu. | Kirjoitin mittauksen epävarmuudelle suuruuden (esimerkiksi ± tai prosentteina) ja sanoin, mistä se tulee. |
 | `uncertainty` (3) | en | The uncertainty of the measurement has been estimated. | I wrote a size for the uncertainty of the measurement (for example ± or a percentage) and said where it comes from. |
 | `uncertainty` (3) | fi-easy | Mittauksen epävarmuus on arvioitu. | Kirjoitin mittauksen epävarmuudelle suuruuden (esimerkiksi ± tai prosentteina). Sanoin myös, mistä se tulee. |
-| `graph_read` (3) | fi | Kulmakerroin tai muu suure on luettu kuvaajalta näkyvästi, kahdesta kaukana toisistaan olevasta suoran pisteestä. | Luin kulmakertoimen tai muun suureen kuvaajalta kahdesta kaukana toisistaan olevasta suoran pisteestä ja merkitsin pisteet kuvaajaan. |
-| `graph_read` (3) | en | The slope or other quantity is read visibly from the graph, using two points on the line that are far apart. | I read the slope or other quantity from the graph using two points on the line far apart, and marked those points on the graph. |
-| `graph_read` (3) | fi-easy | Kulmakerroin tai muu suure on luettu kuvaajalta näkyvästi. Luku on tehty kahdesta pisteestä, jotka ovat suoralla kaukana toisistaan. | Luin kulmakertoimen tai muun suureen kuvaajasta. Käytin kahta pistettä, jotka ovat suoralla kaukana toisistaan, ja merkitsin ne kuvaajaan. |
+| `graph_read` (3) | fi | Kulmakerroin tai muu suure on luettu kuvaajalta näkyvästi, kahdesta kaukana toisistaan olevasta suoran pisteestä. | Luin kulmakertoimen tai muun suureen kuvaajalta kahdesta kaukana toisistaan olevasta suoran pisteestä ja kirjoitin tai merkitsin pisteet näkyviin. |
+| `graph_read` (3) | en | The slope or other quantity is read visibly from the graph, using two points on the line that are far apart. | I read the slope or other quantity from the graph using two points on the line far apart, and wrote down or marked those points. |
+| `graph_read` (3) | fi-easy | Kulmakerroin tai muu suure on luettu kuvaajalta näkyvästi. Luku on tehty kahdesta pisteestä, jotka ovat suoralla kaukana toisistaan. | Luin kulmakertoimen tai muun suureen kuvaajasta. Käytin kahta pistettä, jotka ovat suoralla kaukana toisistaan. Kirjoitin tai merkitsin pisteet näkyviin. |
 | `fbd_forces` (2) | fi | Kaikki kappaleeseen vaikuttavat voimat ovat mukana, eikä kuviossa ole keksittyjä voimia. | Piirsin jokaisen kappaleeseen kohdistuvan voiman enkä piirtänyt voimia, joita ei ole. |
 | `fbd_forces` (2) | en | Every force acting on the object is included, and there are no invented forces. | I drew every force acting on the object and did not draw forces that are not there. |
 | `fbd_forces` (2) | fi-easy | Kaikki kappaleeseen vaikuttavat voimat ovat mukana. Kuviossa ei ole keksittyjä voimia. | Piirsin jokaisen kappaleeseen vaikuttavan voiman. En piirtänyt voimia, joita ei ole. |
@@ -107,9 +110,9 @@ Sanamuoto on sama kuin FY1–FY2:n ehdotuksessa; sen tekee 50.2. Luku kertoo, mo
 | `fbd_magnitudes` (1) | fi | Nuolten pituudet ovat oikeassa suhteessa, kun suuruudet tiedetään, eikä voimia ole sekoitettu komponentteihin, nopeuteen tai kiihtyvyyteen. | Piirsin nuolten pituudet suhteessa voimien suuruuksiin, kun suuruudet tiedetään, enkä piirtänyt komponentteja, nopeutta tai kiihtyvyyttä voimina. |
 | `fbd_magnitudes` (1) | en | The arrow lengths are in the right proportion where the sizes are known, and forces are not mixed up with components, velocity or acceleration. | I drew the arrow lengths in proportion to the sizes of the forces where the sizes are known, and did not draw components, velocity or acceleration as forces. |
 | `fbd_magnitudes` (1) | fi-easy | Nuolten pituudet ovat oikeassa suhteessa, kun suuruudet tiedetään. Voimia ei ole sekoitettu komponentteihin, nopeuteen tai kiihtyvyyteen. | Piirsin nuolten pituudet voimien suuruuksien suhteessa, kun suuruudet tiedetään. En piirtänyt komponentteja, nopeutta tai kiihtyvyyttä voimiksi. |
-| `error_sources` (1) | fi | Tärkeimmät virhelähteet on nimetty ja kerrottu, miten ne vaikuttavat tulokseen. | Nimesin tärkeimmät virhelähteet ja kirjoitin jokaisesta, kumpaan suuntaan se muuttaa tulosta. |
-| `error_sources` (1) | en | The main sources of error are named, and it is explained how they affect the result. | I named the main sources of error and wrote for each which way it shifts the result. |
-| `error_sources` (1) | fi-easy | Tärkeimmät virhelähteet on nimetty. On myös kerrottu, miten ne vaikuttavat tulokseen. | Nimesin tärkeimmät virhelähteet. Kirjoitin jokaisesta, suurentaako vai pienentääkö se tulosta. |
+| `error_sources` (1) | fi | Tärkeimmät virhelähteet on nimetty ja kerrottu, miten ne vaikuttavat tulokseen. | Nimesin tärkeimmät virhelähteet ja kirjoitin jokaisesta, suurentaako tai pienentääkö se tulosta vai lisääkö se hajontaa. |
+| `error_sources` (1) | en | The main sources of error are named, and it is explained how they affect the result. | I named the main sources of error and wrote for each whether it raises or lowers the result or adds scatter. |
+| `error_sources` (1) | fi-easy | Tärkeimmät virhelähteet on nimetty. On myös kerrottu, miten ne vaikuttavat tulokseen. | Nimesin tärkeimmät virhelähteet. Kirjoitin jokaisesta, suurentaako tai pienentääkö se tulosta vai lisääkö se hajontaa. |
 
 ## Summat (koneellinen tarkistus)
 
@@ -172,9 +175,9 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `graph`)
-  - fi: Luin mittauksen alun kulmakertoimen tangentista tai ensimmäisistä pisteistä.
-  - en: I read the slope at the start of the measurement from a tangent or from the first points.
-  - fi-easy: Luin mittauksen alun kulmakertoimen tangentista tai ensimmäisistä pisteistä.
+  - fi: Luin mittauksen alun kulmakertoimen näkyvästi kuvaajalta, tangentista tai ensimmäisistä pisteistä.
+  - en: I read the slope at the start visibly from the graph, using a tangent or the first points.
+  - fi-easy: Luin mittauksen alun kulmakertoimen kuvaajasta niin, että lukeminen näkyy. Käytin tangenttia tai ensimmäisiä pisteitä.
   - detail ennallaan: Alun kulmakerroin tangentista tai ensimmäisistä pisteistä, noin $0{,}8\text{–}0{,}9\,\text{K/min}$.
 
 **b3** · 1 p · avain `equation`: uusi teksti on jaettujen avainten taulukossa. Esimerkki (detail) ennallaan: $Q = cm\Delta T$ ja $P = Q : t$ eli $P = cm \cdot \dfrac{\Delta T}{\Delta t}$
@@ -247,9 +250,9 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `graph`)
-  - fi: Luin kulmakertoimen hetkellä $50\,\text{min}$ kuvaajalta.
-  - en: I read the slope at $50\,\text{min}$ from the graph.
-  - fi-easy: Luin kuvaajasta kulmakertoimen hetkellä $50\,\text{min}$.
+  - fi: Luin kulmakertoimen hetkellä $50\,\text{min}$ näkyvästi kuvaajalta, tangentin tai apusuoran kahdesta kaukana toisistaan olevasta pisteestä.
+  - en: I read the slope at $50\,\text{min}$ visibly from the graph, from two points far apart on a tangent or helper line.
+  - fi-easy: Luin kuvaajasta kulmakertoimen hetkellä $50\,\text{min}$ niin, että lukeminen näkyy. Käytin kahta kaukana toisistaan olevaa tangentin tai apusuoran pistettä.
   - detail ennallaan: Kulmakerroin hetkellä $50\,\text{min}$, noin $0{,}42\,\text{K/min}$.
 
 **d4** · nyt 1 p, oma teksti (math) → 1 rasti 1 p
@@ -276,9 +279,9 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `experiment`)
-  - fi: Nimesin mittauksen tai mallin oletuksen ja kirjoitin, kumpaan suuntaan se muuttaa tulosta.
-  - en: I named one assumption of the measurement or the model and wrote which way it shifts the result.
-  - fi-easy: Nimesin yhden mittauksen tai mallin oletuksen. Kirjoitin, suurentaako vai pienentääkö se tulosta.
+  - fi: Nimesin mittauksen tai mallin oletuksen ja kirjoitin, kumpaan suuntaan se muuttaa tulosta ja miksi.
+  - en: I named one assumption of the measurement or the model and wrote which way it shifts the result and why.
+  - fi-easy: Nimesin yhden mittauksen tai mallin oletuksen. Kirjoitin, suurentaako vai pienentääkö se tulosta ja miksi.
 
 **e2** · nyt 1 p, oma teksti (experiment) → 1 rasti 1 p
 
@@ -289,9 +292,9 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `experiment`)
-  - fi: Nimesin toisen oletuksen ja kirjoitin, kumpaan suuntaan se muuttaa tulosta.
-  - en: I named a second assumption and wrote which way it shifts the result.
-  - fi-easy: Nimesin toisen oletuksen. Kirjoitin, suurentaako vai pienentääkö se tulosta.
+  - fi: Nimesin toisen oletuksen ja kirjoitin, kumpaan suuntaan se muuttaa tulosta ja miksi.
+  - en: I named a second assumption and wrote which way it shifts the result and why.
+  - fi-easy: Nimesin toisen oletuksen. Kirjoitin, suurentaako vai pienentääkö se tulosta ja miksi.
 
 
 ## fy3-s2 · Painekattila (FY3 Sovella itsenäisesti)
@@ -690,9 +693,9 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `experiment`)
-  - fi: Kirjoitin, että virhe on systemaattinen ja että jo $2\,\text{mm}$:n siirtymä muuttaa tulosta noin $10\,{}^\circ\text{C}$, koska suora jatketaan kauas.
-  - en: I wrote that the error is systematic and that a shift of just $2\,\text{mm}$ changes the result by about $10\,{}^\circ\text{C}$ because the line is extended far.
-  - fi-easy: Kirjoitin, että virhe on systemaattinen. Jo $2\,\text{mm}$:n siirtymä muuttaa tulosta noin $10\,{}^\circ\text{C}$, koska suora jatketaan kauas.
+  - fi: Kirjoitin, että virhe on systemaattinen ja että jo $2\,\text{mm}$:n siirtymä muuttaa tulosta noin $10\,{}^\circ\text{C}$, koska suora jatketaan kauas mittausalueen ulkopuolelle.
+  - en: I wrote that the error is systematic and that a shift of just $2\,\text{mm}$ changes the result by about $10\,{}^\circ\text{C}$ because the line is extended far beyond the measuring range.
+  - fi-easy: Kirjoitin, että virhe on systemaattinen. Jo $2\,\text{mm}$:n siirtymä muuttaa tulosta noin $10\,{}^\circ\text{C}$, koska suora jatketaan kauas mittausalueen ulkopuolelle.
 
 
 ## fy3-k3 · Mäntä ja punnus (FY3 esimerkkikoe)
@@ -781,7 +784,7 @@ Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `communication`)
   - fi: Kirjoitin, että osa lämmöstä siirtyi työnä ympäristöön (mäntä, punnus ja ulkoilma), ja vain loput kasvatti ilman sisäenergiaa ja lämpötilaa.
   - en: I wrote that part of the heat was transferred to the surroundings as work (piston, weight, outside air), and only the rest increased the air's internal energy and temperature.
-  - fi-easy: Kirjoitin, että osa lämmöstä siirtyi työnä ympäristöön: ilma nosti mäntää ja punnusta. Vain loput kasvatti ilman sisäenergiaa ja lämpötilaa.
+  - fi-easy: Kirjoitin, että osa lämmöstä siirtyi työnä ympäristöön: ilma nosti mäntää ja punnusta ja työnsi ulkoilmaa. Vain loput kasvatti ilman sisäenergiaa ja lämpötilaa.
 
 
 ## fy3-k4 · Lumesta juomavettä (FY3 esimerkkikoe)
@@ -844,9 +847,9 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (avain `uncertainty`, teksti jaettujen avainten taulukossa; uusi detail)
-  - fi: *(detail: Palaneen kaasun massan epävarmuus on $2\,\text{g}$, joten massa on $40$–$44\,\text{g}$.)*
-  - en: *(detail: The uncertainty of the burnt gas's mass is $2\,\text{g}$, so the mass is $40$–$44\,\text{g}$.)*
-  - fi-easy: *(detail: Palaneen kaasun massan epävarmuus on $2\,\text{g}$, joten massa on $40$–$44\,\text{g}$.)*
+  - fi: *(detail: Palaneen kaasun massan epävarmuus on kahden lukeman epävarmuuksien summa $2\,\text{g}$, joten massa on $40$–$44\,\text{g}$.)*
+  - en: *(detail: The uncertainty of the burnt gas's mass is the sum of the two reading uncertainties, $2\,\text{g}$, so the mass is $40$–$44\,\text{g}$.)*
+  - fi-easy: *(detail: Palaneen kaasun massan epävarmuus on kahden lukeman epävarmuuksien summa $2\,\text{g}$, joten massa on $40$–$44\,\text{g}$.)*
 - ☐ rasti 2 (oma teksti, tag `experiment`)
   - fi: Laskin hyötysuhteen pienimmällä ja suurimmalla massalla ja sain noin $46$–$50\,\%$.
   - en: I calculated the efficiency with the smallest and largest mass and got about $46$–$50\,\%$.
@@ -958,7 +961,7 @@ Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `communication`)
   - fi: Kirjoitin, että jäykästi suorana kiinnitetyssä putkessa lämpölaajeneminen synnyttäisi suuret voimat, jotka voisivat taivuttaa putken tai rikkoa kiinnitykset tai liitokset.
   - en: I wrote that in a rigidly fixed straight pipe, thermal expansion would create large forces that could bend the pipe or break its supports or joints.
-  - fi-easy: Kirjoitin, että jos putki olisi kiinni suorana, lämpölaajeneminen aiheuttaisi suuria voimia. Ne voisivat taivuttaa putken tai rikkoa kiinnitykset.
+  - fi-easy: Kirjoitin, että jos putki olisi kiinni suorana, lämpölaajeneminen aiheuttaisi suuria voimia. Ne voisivat taivuttaa putken tai rikkoa kiinnitykset tai liitokset.
 
 ### Osa c (4 p; kohtia 4 → 4)
 
@@ -1237,9 +1240,9 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `math`)
-  - fi: Muunsin energiat megawattitunneiksi.
-  - en: I converted the energies to megawatt-hours.
-  - fi-easy: Muunsin energiat megawattitunneiksi.
+  - fi: Muunsin energiat megawattitunneiksi ja pyöristin tulokset lähtötietojen tarkkuuden mukaan.
+  - en: I converted the energies to megawatt-hours and rounded the results to the precision of the data.
+  - fi-easy: Muunsin energiat megawattitunneiksi ja pyöristin tulokset lähtötietojen tarkkuuden mukaan.
   - detail ennallaan: Yksiköt $\text{W} \cdot \text{h}$ muunnetaan megawattitunneiksi.
 
 ### Osa c (3 p; kohtia 3 → 3)
@@ -1323,10 +1326,10 @@ Ehdotus:
   - fi: Laskin takaisinmaksuajaksi noin $80$ vuotta ja vertasin sitä ikkunoiden käyttöikään.
   - en: I calculated a payback time of about $80$ years and compared it with the lifetime of windows.
   - fi-easy: Laskin takaisinmaksuajaksi noin $80$ vuotta. Vertasin sitä ikkunoiden käyttöikään.
-- ☐ rasti 2 (avain `conclusion`, teksti jaettujen avainten taulukossa; uusi detail)
-  - fi: *(detail: Pelkkä energiansäästö ei riitä perusteeksi lämpöpumpputalossa; vaihto voi silti kannattaa vedon, kosteuden tai kunnon vuoksi tai suoralla sähkölämmityksellä.)*
-  - en: *(detail: Energy savings alone do not justify it in a heat-pump house; replacement may still pay off because of draught, damp or condition, or with direct electric heating.)*
-  - fi-easy: *(detail: Lämpöpumpputalossa pelkkä energiansäästö ei riitä syyksi. Vaihto voi silti kannattaa vedon, kosteuden tai kunnon takia tai suorassa sähkölämmityksessä.)*
+- ☐ rasti 2 (oma teksti, tag `communication`)
+  - fi: Kirjoitin johtopäätöksen, että pelkkä energiansäästö ei riitä perusteeksi vaihtaa ikkunoita tässä lämpöpumpputalossa.
+  - en: I concluded that energy savings alone do not justify replacing the windows in this heat-pump house.
+  - fi-easy: Kirjoitin, että tässä lämpöpumpputalossa pelkkä energiansäästö ei riitä syyksi vaihtaa ikkunoita.
 
 ### Osa e (4 p; kohtia 3 → 4)
 
@@ -1357,10 +1360,10 @@ Ehdotus:
   - fi: Vertasin päästöjä (noin $284\,\text{kg}$ ja $296\,\text{kg}$) ja kirjoitin, että väite ei pidä, koska pahimmassakin tapauksessa päästöt ovat suunnilleen samat.
   - en: I compared the emissions (about $284\,\text{kg}$ and $296\,\text{kg}$) and wrote that the claim does not hold: even in the worst case they are about equal.
   - fi-easy: Vertasin päästöjä (noin $284\,\text{kg}$ ja $296\,\text{kg}$). Kirjoitin, että väite ei pidä, koska pahimmassakin tapauksessa päästöt ovat suunnilleen samat.
-- ☐ rasti 2 (avain `conclusion`, teksti jaettujen avainten taulukossa; uusi detail)
-  - fi: *(detail: Suomessa suurin osa sähköstä tuotetaan ydin-, vesi- ja tuulivoimalla, joten lämpöpumpun todelliset päästöt ovat paljon pienemmät.)*
-  - en: *(detail: In Finland most electricity comes from nuclear, hydro and wind power, so the heat pump's real emissions are much lower.)*
-  - fi-easy: *(detail: Suomessa suurin osa sähköstä tulee ydin-, vesi- ja tuulivoimasta. Lämpöpumpun päästöt ovat siksi paljon pienemmät.)*
+- ☐ rasti 2 (oma teksti, tag `communication`)
+  - fi: Kirjoitin lisäksi, että Suomessa suurin osa sähköstä tuotetaan ydin-, vesi- ja tuulivoimalla, joten lämpöpumpun todelliset päästöt ovat paljon pienemmät.
+  - en: I also wrote that most electricity in Finland comes from nuclear, hydro and wind power, so the heat pump's real emissions are much lower.
+  - fi-easy: Kirjoitin myös, että Suomessa suurin osa sähköstä tulee ydin-, vesi- ja tuulivoimasta. Siksi lämpöpumpun päästöt ovat paljon pienemmät.
 
 
 ## fy4-s1 · Suksivoiteiden vertailu (FY4 Sovella itsenäisesti)
@@ -1456,9 +1459,9 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `experiment`)
-  - fi: Kirjoitin, että ilmanvastus on systemaattinen virhe, jota toistaminen ei poista, ja vertasin sen suuruutta lukemisen epävarmuuteen tai voiteiden eroon.
-  - en: I wrote that air resistance is a systematic error that repeating does not remove, and compared its size with the reading uncertainty or the difference between the waxes.
-  - fi-easy: Kirjoitin, että ilmanvastus on systemaattinen virhe, eikä toistaminen poista sitä. Vertasin sitä lukemisen epävarmuuteen tai voiteiden eroon.
+  - fi: Laskin $a_0$:n avulla, että $\mu_\text{A} \approx 0{,}024$, eli ilmanvastus suurensi c-kohdan arvoa noin $0{,}006$:lla, eikä toistaminen poista tätä virhettä.
+  - en: Using $a_0$ I calculated $\mu_\text{A} \approx 0.024$, so air resistance made the part c value about $0.006$ too large, and repeating the runs does not remove this error.
+  - fi-easy: Laskin $a_0$:n avulla, että $\mu_\text{A} \approx 0{,}024$. Ilmanvastus suurensi c-kohdan arvoa noin $0{,}006$:lla. Toistaminen ei poista virhettä.
   - detail ennallaan: $\mu_\text{A} \approx 0{,}024$. Ilmanvastus on systemaattinen virhe: se suurensi c-kohdan arvoa noin $0{,}006$:lla, mikä on enemmän kuin lukemisen epävarmuus $0{,}002$ mutta vähemmän kuin voiteiden ero $0{,}015$, eikä toistaminen poista sitä.
 
 
@@ -1591,9 +1594,9 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `transfer`)
-  - fi: Kirjoitin, että törmäys on lyhyt ja autojen väliset voimat ovat paljon kitkaa suuremmat, joten liikemäärä säilyy lähes.
-  - en: I wrote that the collision is short and the forces between the cars are much larger than friction, so momentum is nearly conserved.
-  - fi-easy: Kirjoitin, että törmäys on lyhyt ja autojen väliset voimat ovat paljon suurempia kuin kitka. Siksi liikemäärä säilyy lähes.
+  - fi: Kirjoitin, että törmäys on lyhyt ja autojen väliset voimat ovat paljon kitkaa suuremmat, joten kitkan impulssi on pieni ja liikemäärä säilyy lähes.
+  - en: I wrote that the collision is short and the forces between the cars are much larger than friction, so the impulse of friction is small and momentum is nearly conserved.
+  - fi-easy: Kirjoitin, että törmäys on lyhyt ja autojen väliset voimat ovat paljon suurempia kuin kitka. Siksi kitkan impulssi on pieni ja liikemäärä säilyy lähes.
 
 **b2** · 1 p · avain `equation`: uusi teksti on jaettujen avainten taulukossa. Esimerkki (detail) ennallaan: $m_\text{B}v_\text{B} = (m_\text{A} + m_\text{B})v'$ ratkaistuna $v_\text{B}$:n suhteen
 
@@ -1620,9 +1623,9 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `concept`)
-  - fi: Kirjoitin, että selkänoja työntää vartaloa eteenpäin, mutta pää jatkaa hitautensa vuoksi entisellä nopeudellaan, kunnes niska vetää sen mukaan ja taipuu taaksepäin.
-  - en: I wrote that the seat back pushes the torso forward, but inertia keeps the head at its old speed until the neck pulls it along and bends backwards.
-  - fi-easy: Kirjoitin, että selkänoja työntää vartaloa. Pää jatkaa hitautensa takia entisellä nopeudella, kunnes niska vetää sen mukaan. Silloin niska taipuu taaksepäin.
+  - fi: Kirjoitin, että selkänoja työntää vartaloa eteenpäin, mutta pää jatkaa hitautensa vuoksi entisellä nopeudellaan, joten niska taipuu taaksepäin, kunnes se vetää pään mukaan.
+  - en: I wrote that the seat back pushes the torso forward, but inertia keeps the head at its old speed, so the neck bends backwards until it pulls the head along.
+  - fi-easy: Kirjoitin, että selkänoja työntää vartaloa. Pää jatkaa hitautensa takia entisellä nopeudella. Siksi niska taipuu taaksepäin, kunnes se vetää pään mukaan.
 
 **d2** · nyt 1 p, oma teksti (concept) → 1 rasti 1 p
 
@@ -1794,9 +1797,9 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `math`)
-  - fi: Muunsin nopeuden yksikköön $\text{m/s}$: $54\,\text{km/h} = 15\,\text{m/s}$.
-  - en: I converted the speed to $\text{m/s}$: $54\,\text{km/h} = 15\,\text{m/s}$.
-  - fi-easy: Muunsin nopeuden yksikköön $\text{m/s}$: $54\,\text{km/h} = 15\,\text{m/s}$.
+  - fi: Muunsin nopeuden yksikköön $\text{m/s}$ ($54\,\text{km/h} = 15\,\text{m/s}$) ja annoin hidastuvuuden yksikössä $\text{m/s}^2$ lähtötietojen tarkkuudella.
+  - en: I converted the speed to $\text{m/s}$ ($54\,\text{km/h} = 15\,\text{m/s}$) and gave the deceleration in $\text{m/s}^2$ to the precision of the data.
+  - fi-easy: Muunsin nopeuden yksikköön $\text{m/s}$ ($54\,\text{km/h} = 15\,\text{m/s}$) ja annoin hidastuvuuden yksikössä $\text{m/s}^2$ lähtötietojen tarkkuudella.
   - detail ennallaan: $54\,\text{km/h} = 15\,\text{m/s}$.
 
 **c2** · 1 p · avain `calculation`: uusi teksti on jaettujen avainten taulukossa. Esimerkki (detail) ennallaan: Auton hidastuvuus on $5{,}0\,\text{m/s}^2$.
@@ -1981,7 +1984,7 @@ Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `experiment`)
   - fi: Ehdotin tavan mitata nopeus tarkemmin, esimerkiksi valoportin katkaisijan tarkemman pituusmittauksen, toistot tai videoanalyysin.
   - en: I suggested a way to measure the speed more precisely, for example measuring the light-gate flag more accurately, repeats or video analysis.
-  - fi-easy: Ehdotin, miten nopeuden voisi mitata tarkemmin. Esimerkiksi valoportin katkaisijan tarkempi pituusmittaus, toistot tai videoanalyysi.
+  - fi-easy: Ehdotin, miten nopeuden voisi mitata tarkemmin, esimerkiksi mittaamalla valoportin katkaisijan pituuden tarkemmin, toistamalla mittauksen tai videoanalyysillä.
 
 ### Osa d (3 p; kohtia 3 → 3)
 
@@ -2020,9 +2023,9 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `transfer`)
-  - fi: Kirjoitin oletukseksi, että kitkakerroin ei riipu tukivoimasta ja pinnat pysyvät samoina.
-  - en: I wrote as my assumption that the friction coefficient does not depend on the normal force and the surfaces stay the same.
-  - fi-easy: Kirjoitin oletuksen: kitkakerroin ei riipu tukivoimasta ja pinnat pysyvät samoina.
+  - fi: Kirjoitin oletukseksi, että kitkakerroin ei riipu tukivoimasta ja pinnat pysyvät samoina, ja että muuten matka voisi poiketa ennusteesta.
+  - en: I wrote as my assumption that the friction coefficient does not depend on the normal force and the surfaces stay the same, and that otherwise the distance could differ from the prediction.
+  - fi-easy: Kirjoitin oletuksen: kitkakerroin ei riipu tukivoimasta ja pinnat pysyvät samoina. Muuten matka voisi olla eri kuin ennuste.
   - detail ennallaan: Kitkakerroin ei riipu tukivoimasta, ja pinnat pysyvät samoina.
 
 
@@ -2132,9 +2135,9 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `communication`)
-  - fi: Kirjoitin, että sama impulssi muuttaa raskaamman vaunun nopeutta vähemmän ($\Delta v = \tfrac{I}{m}$), joten nopeuden muutokset ovat kääntäen verrannolliset massoihin.
-  - en: I wrote that the same impulse changes the heavier wagon's speed less ($\Delta v = \tfrac{I}{m}$), so the speed changes are inversely proportional to the masses.
-  - fi-easy: Kirjoitin, että sama impulssi muuttaa raskaamman vaunun nopeutta vähemmän ($\Delta v = \tfrac{I}{m}$). Nopeuden muutokset ovat kääntäen verrannolliset massoihin.
+  - fi: Kirjoitin, että sama impulssi muuttaa raskaamman vaunun nopeutta vähemmän (Newtonin II laki, $\Delta v = \tfrac{I}{m}$), joten nopeuden muutokset ovat kääntäen verrannolliset massoihin.
+  - en: I wrote that the same impulse changes the heavier wagon's speed less (Newton's second law, $\Delta v = \tfrac{I}{m}$), so the speed changes are inversely proportional to the masses.
+  - fi-easy: Kirjoitin, että sama impulssi muuttaa raskaamman vaunun nopeutta vähemmän (Newtonin II laki, $\Delta v = \tfrac{I}{m}$). Nopeuden muutokset ovat kääntäen verrannolliset massoihin.
 
 
 ## fy4-k6 · Pystyhyppy voimalevyltä (FY4 esimerkkikoe)
