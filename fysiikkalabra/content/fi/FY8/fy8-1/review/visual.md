@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 5917c15ffaa7284e
+CONTENT-HASH: 56f5359c28ab0c29
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] sim 390 px — energy-bar tick numbers and the "natrium" label stay small on a phone, but legible. Optional: larger tick numbers.
-- [Minor] sim — the soft shadows and gradients add depth; keep them subtle so the colour semantics (photon purple, electron blue, metal grey) stay primary, as they are now.
+- [Minor] lesson.md, "Liike-energian mittaaminen" — the example "jos E_k,max = 0,78 eV, niin U_s = 0,78 V" keeps the old value while the worked example now gives 0,70 eV — use 0,70 in both places (teacher-approved text, needs approval).
+- [Minor] same subsection — the photocell circuit has no figure — a simple set-up diagram (cathode, anode, retarding voltage, ammeter) would help; for the teacher.
+- [Minor] sim-390 — energy-bar tick numbers and the E_k,max label are small but legible — enlarge only with a later sim edit.
 
 ## Checked
-- Delta: sim.js restyle of the tube, plates, lamp, photons (white edge), electrons (spheres with trail) and energy bars (sheen, shadow); no text, label or formula changed.
-- Opened fy8-1-sim-1280 (initial state), fy8-1-sim-t100-1280 (running) and fy8-1-sim-t50-390 (running, phone): tube, plates, lamp and bars render without clipping; wavy photons stay legible on the light beam and the glass; electrons distinct from the background; bar outlines and LaTeX labels (hf, W, E_k,max, axis E (eV)) intact and upright units; readout, sliders, selects and closed boxes Käyttöohje, Mallin oletukset, Laskennan selitys unchanged; no overflow at 390 px.
-- Other figures, stages and exercise captures not opened (outside the diff).
+- Delta: energy picture, graph coordinates, work functions 2,36/4,34 eV, teacher-approved text, new stopping-voltage subsection.
+- Opened contact-1, contact-2, contact-5, fig-3-390, fig-4-390, sim-390, sim-t50-1280, lab-1280, example-390-1/-2, theory-1280-3.
+- Arrow heights in fig 3 match 650/525/405 nm; f0 points in fig 4 sit at about 5,7 and 10,5; sim readout, example and exit answers show the new values; nothing clipped.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

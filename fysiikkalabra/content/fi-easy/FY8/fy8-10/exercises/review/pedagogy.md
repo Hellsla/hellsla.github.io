@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 29cdb0b8577df7b1
+CONTENT-HASH: fbdc7f2abea8419f
 
 ## Blocking
+(none)
 
 ## Polish
-- fy8-10-L2-10 task: the rule that a factor under 3 rounds down to the nearest power of ten is used in the feedback but never stated to the student; one short hint in the task would help.
+- fy8-10-L2-10 task — carried over: the order-of-magnitude rounding rule used in the feedback is not stated to the student; add one short hint.
 
 ## Checked
-- Diff only: the feedback value for 10^-11 now uses 3,15·10^7 s, matching the solution (earlier Polish fixed).
-- Järkevyys now compares 20 µg with "pienen hiekanjyvän massa", which is a fair, looser comparison than the dust particle.
-- Neither change alters a number the student computes or the answer 2·10^-8 kg.
-- Level 2 stays two steps (E = Pt, m = E/c²) plus a year-to-seconds conversion; no repeat of the He-4 example or L2-04.
-- Finnish correct; units in LaTeX.
+- Judged the delta: L3-04 fragment masses 140.914403 u and 91.926173 u (exercises.json table, solution, answers.py).
+- The solution is consistent: Δm = 0.186024 u, Q = 173.28 MeV, used again in part c; no old value is left in the diff's context.
+- "Less than 0.01 MeV" between methods a) and b) is correct and keeps the reasonableness argument.
+- The stored answer, tolerance, level and the data the student needs are unchanged.

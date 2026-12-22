@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 55c4330c3abe0bbd
+CONTENT-HASH: 02899164b01db6b3
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- L2-10 distractor $10^{-11}$ feedback: "energiaksi lasketaan $P t$ yksiköllä $\text{W h}$ jouleina" is still hard to follow (carried over from the earlier report). Better: "Tämä syntyy, kun aika sijoitetaan tunteina ($8760\,\text{h}$) ja tulosta käytetään jouleina. Jouleihin tarvitaan aika sekunteina."
+- fy8-10-L2-10, feedback of the 10^-11 choice — carried over: hard to follow; say that the time was used in hours (8760 h) and the result read as joules.
 
 ## Checked
-- The change is two small edits: the year in the distractor feedback becomes $3{,}15\cdot10^{7}\,\text{s}$ (365 d gives $3{,}1536\cdot10^{7}\,\text{s}$, so the rounding is right), and the Järkevyys comparison becomes "pienen hiekanjyvän massa" for $20\,\mu\text{g}$, which is plausible and better than the dust particle.
-- The change does not touch the level, the options, the answer or the solution steps, and the earlier PASS findings still hold.
-- The result keeps the earlier reasoning: the same distractor orders of magnitude and the order-of-magnitude rule remain consistent.
+- Judged the delta: L3-04 fragment masses 140.914403 u and 91.926173 u (exercises.json table, solution, answers.py).
+- The solution is consistent: Δm = 0.186024 u, Q = 173.28 MeV, used again in part c; no old value is left in the diff's context.
+- "Less than 0.01 MeV" between methods a) and b) is correct and keeps the reasonableness argument.
+- The stored answer, tolerance, level and the data the student needs are unchanged.
