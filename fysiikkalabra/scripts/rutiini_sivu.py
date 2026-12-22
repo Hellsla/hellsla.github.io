@@ -167,9 +167,25 @@ def _table_json(tpl):
     return out
 
 
+def english_ref(ref):
+    stem, ext = ref.rsplit(".", 1)
+    return f"{stem}.en.{ext}"
+
+
+def lang_picture(pic, lang):
+    """The picture a language's page shows: a picture with words has an English version <name>.en.<ext> beside it (101.1a)."""
+    if lang != "en": return pic
+    ref = english_ref(pic["src"])
+    f = rutiini.PICS / ref[len("pics/"):]
+    if not f.is_file(): return pic
+    w, h = rutiini.image_info(f)
+    return {"src": ref, "w": w, "h": h}
+
+
 def pictures(code, root=None):
-    """The picture files (pics/<course>/<file>) the course's templates use, for build.py to copy."""
-    return sorted({v["kuva"] for tpl, _ in templates(code, root) for v in tpl["varianttia"] if v.get("kuva")})
+    """The picture files (pics/<course>/<file>) the course's templates use, with their English versions, for build.py to copy."""
+    refs = {v["kuva"] for tpl, _ in templates(code, root) for v in tpl["varianttia"] if v.get("kuva")}
+    return sorted(refs | {english_ref(r) for r in refs if (rutiini.PICS / english_ref(r)[len("pics/"):]).is_file()})
 
 
 SHORT_MAX = 34   # a formula of fewer characters (with each {{value}} as five) stays in the sentence: the formula of a step, `E_\\text{p}=\\tfrac12kx^2`
@@ -230,7 +246,10 @@ def data(code, lang, T, tpls=None, root=None, text_root=None, gate=False, up="")
         if ok is not None and tpl["id"] not in ok: continue
         txt = load_texts(code, lang, tpl["id"], text_root)
         if txt is None: continue
-        cards.append({"id": tpl["id"], "nimi": txt["nimi"], "varianttia": table_json(tpl), "tekstit": {k: dict(v, ratkaisu=[step_parts(x) for x in v["ratkaisu"]]) if "ratkaisu" in v else v for k, v in txt["variantit"].items()}, "virheet": txt.get("virheet", {})})
+        table = table_json(tpl)
+        if lang == "en":
+            table = [dict(v, kuva=list(lang_picture(dict(zip(("src", "w", "h"), v["kuva"])), lang).values())) if v.get("kuva") else v for v in table]
+        cards.append({"id": tpl["id"], "nimi": txt["nimi"], "varianttia": table, "tekstit": {k: dict(v, ratkaisu=[step_parts(x) for x in v["ratkaisu"]]) if "ratkaisu" in v else v for k, v in txt["variantit"].items()}, "virheet": txt.get("virheet", {})})
     if not cards: return None
     js = {k: T("js." + k) for k in JS_KEYS}
     ui = {k: T("rutiini." + k) for k in TEXT_KEYS}
