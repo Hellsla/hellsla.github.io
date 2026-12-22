@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: b583a41b64c07a4b
+CONTENT-HASH: 9715f410a508d76f
 
 ## Blocking
 None.
 
 ## Polish
-- "Massa on muutaman kilogramman suuruusluokkaa" is not a real check; compare E with one kilogram's H instead.
+- massa variant, reasonableness: "Massa on muutaman kilogramman suuruusluokkaa" (fi-easy "alle 10 kg") gives no independent check; compare E with one kilogram's H instead.
 
 ## Checked
-Packet (template, fi/en/fi-easy texts, sample rows) and the 360 px capture in three languages: one skill, situation then question, feedback names the slip without giving the answer, seven-step solution, en matches fi; the bar chart is needed and legible.
+Delta re-review from the compact packet: changed massa texts in fi, en, fi-easy are physically correct, consistent with the value ranges (1.1–6.6 kg) and match each other; feedback names the slip.

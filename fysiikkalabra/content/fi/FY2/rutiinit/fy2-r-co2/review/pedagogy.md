@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 903a921294f04f85
+CONTENT-HASH: 7d99415db72e9397
 
 ## Blocking
 None.
 
 ## Polish
-- fi-easy paasto: "hiilidioksidiekvivalentti" is explained only in the energia variant; add the same gloss to the paasto situation or question.
+- fi-easy paasto: "hiilidioksidiekvivalentti" is explained only in the solution; add the gloss to the situation, as in energia.
 - fi: "Talous käyttää sitä" reads better as "Kotitalous käyttää sitä".
 
 ## Checked
-Packet (template, fi/en/fi-easy texts, sample rows) and the 360 px capture in three languages: one skill, situation then question, feedback names the slip without giving the answer, seven-step solution, en matches fi; the emission-factor chart is needed and legible.
+Delta re-review from the compact packet: energia texts in fi, en, fi-easy (two significant figures justified by the rounded emission factors, product check eE) are physically correct and consistent; feedback names the slip.

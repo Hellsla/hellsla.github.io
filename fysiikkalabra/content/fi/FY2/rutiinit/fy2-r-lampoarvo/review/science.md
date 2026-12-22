@@ -1,12 +1,11 @@
-VERDICT: FAIL
-CONTENT-HASH: b583a41b64c07a4b
+VERDICT: PASS
+CONTENT-HASH: 9715f410a508d76f
 
 ## Blocking
-- **B, `massa`, contexts takka, pelletti, ahjo (fi, en, fi-easy).** "Takasta / Pellettikattilasta halutaan E MJ energiaa", "Sepän ahjoon halutaan", en "is to give" describe the heat obtained from the device. m = E/H gives the fuel whose burning *releases* E; with the device's losses more fuel is needed, and FY2 teaches this in the efficiency chapter. The condition is not stated. Fix: ask about released energy, as `auto` does, e.g. "Takassa vapautuu E MJ energiaa, kun poltetaan ilmakuivaa polttopuuta. Kuinka paljon polttoainetta palaa?" This also removes the "at least" reading, under which rounding down (17 MJ : 15 MJ/kg = 1.13 → 1.1 kg) would give too little fuel.
-- **A, `massa`, fi-easy reasonableness.** "Massa on vain muutama kilogramma" is false for the rows near 1.1 kg (e.g. #0000). Fix: drop the sentence or write "Massa on alle 10 kg".
+None. Both earlier items are fixed: `massa` now gives the energy released in burning and asks how much fuel burns (fi, en, fi-easy, all four contexts), so m = E/H holds without a hidden efficiency; the fi-easy check now says "alle 10 kg", true for every row (at most 6.6 kg).
 
 ## Polish
-- fi and en "of the order of a few kilograms" is loose for the same 1.1 kg rows; the same replacement would suit them.
+- fi and en "of the order of a few kilograms" is still loose for the rows near 1.1 kg; "alle 10 kg" / "less than 10 kg" would suit them too.
 
 ## Checked
-Recomputed with own formulas: all 387 rows (answers and all error values) and 9 hand tests, no difference. Bars in both pictures match the numbers and H in the template (15, 17, 26, 43 MJ/kg). Two significant figures are right. `energia`: situations and reasonableness are true for every row (m at least 1.1 kg). Feedback matches the formulas. No scope break.
+Delta review. All 387 rows of the current build recomputed with own formulas (answers and error values): no difference. The new wording asks for no limit value, so rounding to nearest is right. Template and texts in the packet equal the files. Formula, substitution, significant figures and feedback agree with the new question in the three versions. No scope break.

@@ -22,7 +22,7 @@ Kaikki pysyy FY2:n rajauksissa: ei W = Fs, ei Q = cmΔT, ei liike- tai potentiaa
 
 1. **Prosentti (vain tyyppi 5).** Generaattori ei nyt tue yksikötöntä vastausta eikä %-merkkiä: tarvitaan muutos `scripts/rutiini.py`:hyn, ja selaimen vastauskenttä pitää testata. Ehdotan, että % lisätään generaattoriin eikä `rutiinit/yksikot.json`:iin. Taulukko on jokaisen pohjan sormenjäljessä, joten sen muuttaminen vanhentaisi kaikkien nykyisten pohjien (FY1 ja FY9) katselmoinnit.
 2. **Linkit luvuista.** `scripts/rutiini_sivu.py`:n `LINK_LUVUT` sallii linkin vain FY1:n luvuista. Luontevat FY2-linkit: fy2-3, fy2-4, fy2-5 ja fy2-7, lisäksi fy2-8 (päästöt). Teksti on jo olemassa ("Harjoittele lisää").
-3. Muuta ei tarvita: `templates/`, `build.py`, `lang/` ja `yksikot.json` pysyvät ennallaan, ja kurssisivun laatta syntyy itsestään.
+3. Toteutuksessa tarvittiin lisäksi (101.1a): yksikkö `kWh`/`MWh` generaattoriin, englanninkielinen kuvaversio ja kaksi riviä `templates/rutiini.js`:ään (%-merkki, murtolukurivien väli). `build.py`, `lang/` ja `yksikot.json` pysyvät ennallaan.
 
 ## Päätettävät
 
