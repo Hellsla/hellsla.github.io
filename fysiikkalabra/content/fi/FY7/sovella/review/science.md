@@ -1,24 +1,24 @@
-VERDICT: PASS
-CONTENT-HASH: b1adef22b9b88866
+VERDICT: FAIL
+CONTENT-HASH: b51c92698466f399
+
+Delta review of the rubric change (criteria to ticks, tick sentences in "Hyväksytään myös").
 
 ## Blocking
-None.
+1. **A, fy7-s5 d, tick 3 "Ehdotin toista kertalukua …". MEANING.** The task asks how to improve the measurement so that He and Na separate. The tick accepts only the second order plus a better goniometer or finer grating. A 0,01° goniometer alone (first-order difference 0,05°) or a finer grating alone (1500 lines/mm: 0,26°) is also correct but cannot be ticked. The old "justified improvement" is lost. Fix without touching the tick: a "Hyväksytään myös" bullet accepting either with a numerical reason.
+2. **A, fy7-s5 a, tick 1 "Valitsin vaaka-akselille $k\lambda$:n …". MEANING.** The task leaves the axes open. Swapped axes also give one line through the origin (slope d) but cannot be ticked. Fix: a bullet accepting them.
 
 ## Polish
-- fy7-s4 c (carried from round 2, still open): "kolme merkitsevää numeroa kuten taitekertoimissa" does not hold for θ. θ depends on n₁² − n₂², so n₂ = 1,42 ± 0,005 gives 12,0–15,5°. Either give θ ≈ 14° or justify three figures.
-- fy7-s2 c Kaava: N, B and A appear only to cancel in κ. A clause saying they stay constant would help, and the Periaate already says so. Not an error.
+- MEANING: fy7-s3 b tick 1 lost "the same power". The task fixes 6,0 MW, so not blocking.
+- MEANING: fy7-s3 d: the accepted "about 30 times" estimate gives neither 4500 mm² nor 20 t to 610 t, which ticks 1 and 2 "Laskin, että johtimien massa kasvaisi …" state as calculated.
+- MEANING: fy7-s4 b tick 3 also requires the room-temperature object, which the task does not ask for (unchanged from the old criterion).
+- fy7-s1 e: the 27,3 kV bullet omits the comparison with the 10 % variation that its tick requires.
+- fy7-s2 c: the peak-value bullet shows numbers only; its tick requires symbols first.
+- fy7-s5 c: the graph-reading bullet does not say whether the equation tick is earned.
+- fy7-s5 b: the detail names one point, the tick two. Add the origin as the second.
+- fy7-s2 a: the one-cycle bullet names its tick as "… useamman jakson …", which reads as the opposite method. Quote more or fewer words of the tick.
 
 ## Checked
-- Work queue 8g rewrote the Kaava steps. I checked each one symbolically: it starts from the basic law, the derivation is valid, and its last symbolic form is the one the Sijoitus step uses.
-  - s1 b: W = eU → ½mv² → v. s1 c: F_s = F_m → E = vB_s → U_s = vB_s d. s1 d: F_m = ma_r → B = m₁₁v/(er), r₁₀ = (m₁₀/m₁₁) r, Δx = 2(r − r₁₀).
-  - s2 b: f_p = f/14, v = πD f_p. s2 c: U = NBA·2πf/√2 and f = 14v/(πD) give U = κv with κ = 28NBA/(√2 D), which is correct; κ cancels in the ratio. s2 e: η = P_valo/P_otto with P_otto = Fv gives F = P_valo/(ηv).
-  - s3 a and b: R = ρl/A, I = P/U, P_h = RI² = ρ(l/A)(P/U)². s3 c: U = U_R + U_k. s3 e: F/l = IB = μ₀I²/(2πr) and G/l = ρ_Al A g.
-  - s4 c: n₁ sin α_r = n₂ sin 90°, β = 90° − α_r, θ = arcsin(n₁ sin β). s4 e: Δs = 2nd = λ/2 → d = λ/(4n); the Periaate states the k = 0 condition. s5 b: slope = 1/d, N = 1 mm/d.
-- I recomputed every number from the task data in my own script, side by side with tasks.json and answers.py. All agree:
-  - s1: 7,251·10⁵ m/s; 2900 V; 0,2069 T; 7,24 cm; v₁₀ 7,60·10⁵ m/s; mass ratio 0,910.
-  - s2: 33,3 Hz; 9,90 V; 18,85 km/h; 11,42 km/h; 0,955 N.
-  - s3: 9,40 Ω; 846 kW; 27,97 kW; 17,18 kV; 513 V; 4538 mm²; 7,60 cm; 20 t and 613 t; 0,012 and 8,53 N/m; 3,97 N/m (2,15× the weight; 0,30 %).
-  - s4: 1449 K (1176 °C); ±36 K; 80,44°; 13,84°; 362 nm; 2nd = 1000 nm.
-  - s5: slope 6,003·10⁻⁴ /nm (600 /mm); 589,1 nm; 586,4 and 591,8 nm; first order 20,64° and 20,70°; second order 44,84° and 44,97°.
-- No number, answer, task or rubric changed. The physics, scope, rubrics, point sums and Hyväksytään myös methods are as judged in round 2.
-- The content hash is b1adef22b9b88866 at both the start and the end of the review.
+- Tasks, answers and part sums unchanged (83 p); solutions differ only by the 17 added sentences.
+- Every number in the ticks, details and bullets recomputed from the task data; all agree.
+- Other ticks: physics right, not stricter than before, same content in all languages. Other bullets satisfy their ticks.
+- Hash same at start and end.

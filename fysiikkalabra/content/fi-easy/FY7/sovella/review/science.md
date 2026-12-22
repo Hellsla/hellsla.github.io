@@ -1,17 +1,24 @@
-VERDICT: PASS
-CONTENT-HASH: 97c516b0e2108e09
+VERDICT: FAIL
+CONTENT-HASH: 19a42a50e6f10221
+
+Delta review of the rubric change (criteria to ticks, tick sentences in "Hyväksytään myös").
 
 ## Blocking
-None.
+1. **A, fy7-s5 d, tick 3 "Ehdotin toista kertalukua …". MEANING.** The task asks how to improve the measurement so that He and Na separate. The tick accepts only the second order plus a better goniometer or finer grating. A 0,01° goniometer alone (first-order difference 0,05°) or a finer grating alone (1500 lines/mm: 0,26°) is also correct but cannot be ticked. The old "justified improvement" is lost. Fix without touching the tick: a "Hyväksytään myös" bullet accepting either with a numerical reason.
+2. **A, fy7-s5 a, tick 1 "Valitsin vaaka-akselille $k\lambda$:n …". MEANING.** The task leaves the axes open. Swapped axes also give one line through the origin (slope d) but cannot be ticked. Fix: a bullet accepting them.
 
 ## Polish
-- fy7-s2 c, Periaate and Kaava: $e_0 = NBA \cdot 2\pi f$ is the rotating-coil formula. The claw-pole hub dynamo needs only $e_0 \propto f$ (Faraday: the flux changes faster), and the solution uses only that. The constant $\kappa = 28NBA : (\sqrt{2}D)$ gives $N$, $B$ and $A$ a meaning they do not have in this geometry. A sentence saying only the proportionality is used would avoid that (C, not a finding).
-- fy7-s4 a: the solution claims three significant figures because the peak is "on a gridline", but $\lambda_\text{max} = 2{,}0\,\mu\text{m}$ is read to about $\pm 0{,}05\,\mu\text{m}$ (2,5 %). Two figures ($1{,}4 \cdot 10^3\,\text{K}$) or "three, with the uncertainty judged in d" is more honest. The tolerance accepts either.
-- fy7-s4 c: "kolme merkitsevää numeroa, kuten taitekertoimissa". $\theta$ depends on $n_1^2 - n_2^2$, so its real precision is lower. This does not affect the answer check.
+- MEANING: fy7-s3 b tick 1 lost "the same power". The task fixes 6,0 MW, so not blocking.
+- MEANING: fy7-s3 d: the accepted "about 30 times" estimate gives neither 4500 mm² nor 20 t to 610 t, which ticks 1 and 2 "Laskin, että johtimien massa kasvaisi …" state as calculated.
+- MEANING: fy7-s4 b tick 3 also requires the room-temperature object, which the task does not ask for (unchanged from the old criterion).
+- fy7-s1 e: the 27,3 kV bullet omits the comparison with the 10 % variation that its tick requires.
+- fy7-s2 c: the peak-value bullet shows numbers only; its tick requires symbols first.
+- fy7-s5 c: the graph-reading bullet does not say whether the equation tick is earned.
+- fy7-s5 b: the detail names one point, the tick two. Add the origin as the second.
+- fy7-s5 d tick 3: "Lisäksi tarvitaan …" is a statement, not an act. fi and en say the student wrote it ("Kirjoitin, että lisäksi tarvitaan …").
 
 ## Checked
-- Kaava steps (work queue 8g) in all 25 parts: each starts from its basic law (energy principle, $F_\text{s} = F_\text{m}$, $F_\text{m} = ma_\text{r}$, $v = s/\Delta t$, $\eta = P_\text{valo}/P_\text{otto}$, $R = \rho l/A$ with $P = UI$, Kirchhoff's voltage sum, $B = \mu_0 I/(2\pi r)$ with $F = IlB$, $m = \rho V$, Snell at $90^\circ$, $\Delta s = 2nd$, slope $= 1/d$). Each simplifies symbolically to the form the numbers are put into. The derived forms are algebraically correct, and $\kappa$ is correct.
-- One script recomputed every number from the task text with my own formulas: $v$, $U_\text{s}$, $B$, $\Delta x$, $v_{10}$, the 0,91 ratio; $f$, $U$, 18,8 and 11,4 km/h, 0,95 N, the >250 km/h error case, the 9 N hill; $R$, 846 kW, 28,0 kW, 17,18 kV, 4540 mm², 7,6 cm, 20 t and 613 t, 0,012 and 8,53 N/m, 3,97 N/m; 1449 K / 1176 °C, ±36 K, $\alpha_\text{r} = 80{,}44^\circ$, $\theta = 13{,}84^\circ$ (also from $\sqrt{n_1^2-n_2^2}$), 362 nm, 1000 nm with strong 500 nm and weak 667/400 nm; the six hydrogen angles match $d = 1666{,}7\,\text{nm}$ to 0,1°, fitted slope 6,003·10⁻⁴ 1/nm, 589,1 nm, ±3 nm, He–Na 0,053° and 0,140°, ±1,0 nm. All agree with the text, the answers and answers.py.
-- Physics: force directions and plate polarity, the analyser bending up, and the Lenz and eddy-current reasoning in s2 d. Repulsion between opposite AC currents, and the grey-body claim (peak not shifted). Both reflections inverting at 1,00→1,38→1,50, and grating against prisma dispersion. All correct, and the stated model assumptions are in the task texts.
-- Scope: within FY7. There is no self-induction (s2 c's "jää käämiin itseensä" names no mechanism), and no photon.
-- Rubrics: every criterion matches its task and solution. Points add up (16 + 16 + 17 + 17 + 17). Other methods are listed under Hyväksytään myös. Invented data is declared in source_note. Figures: the Planck peak is at 1,9998 µm, and the implanter arc and force figure are correct.
+- Tasks, answers and part sums unchanged (83 p); solutions differ only by the 17 added sentences.
+- Every number in the ticks, details and bullets recomputed from the task data; all agree.
+- Other ticks: physics right, not stricter than before, same content in all languages. Other bullets satisfy their ticks.
+- Hash same at start and end.
