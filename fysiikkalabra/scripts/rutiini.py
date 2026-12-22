@@ -17,7 +17,7 @@ rounding is a tie (or nearer than 1e-6 of one), whose sn would be ambiguous (120
 the page could not tell apart from the right one is dropped and counted (4.2-4.4).
 No student data is collected here: this is a build-time tool and writes nothing a browser sends anywhere."""
 import math
-import argparse, functools, itertools, json, pathlib, re, struct, sys
+import argparse, concurrent.futures, functools, itertools, json, multiprocessing, os, pathlib, re, struct, sys
 from decimal import Decimal, ROUND_HALF_UP, localcontext
 from fractions import Fraction
 
@@ -167,6 +167,7 @@ class Parser:
 
 
 @functools.lru_cache(maxsize=None)   # the tree is an immutable tuple and the same expression is evaluated for every instance of a variant (46.9: build time)
+@functools.lru_cache(maxsize=None)   # the nodes are tuples; a template parses the same formulas for every row
 def parse_expr(text):
     p = Parser(text)
     node = p.expr()
@@ -178,6 +179,7 @@ COMPARE = {">=": lambda a, b: a >= b, "<=": lambda a, b: a <= b, ">": lambda a, 
            "==": lambda a, b: a == b, "!=": lambda a, b: a != b}
 
 
+@functools.lru_cache(maxsize=None)
 @functools.lru_cache(maxsize=None)
 def parse_constraint(text):
     p = Parser(text)
@@ -385,6 +387,11 @@ class Units:
         return f
 
     def dim(self, unit):
+        c = self.__dict__.setdefault("_dims", {})
+        if unit not in c: c[unit] = self._dim(unit)
+        return c[unit]
+
+    def _dim(self, unit):
         d = Dim([0] * len(self.names))
         for _, _, dm, p in self.parts(unit):
             d = d * (Dim(dm) ** p)
@@ -673,9 +680,10 @@ def make_instance(units, variant, values, ctx_id=None):
     if Fraction(rs) != rf: raise Fail(f"laskentatavat eroavat: Decimal {rs}, Fraction {to_decimal(rf)} ({p})")
     if ulp_exp > 0 and not (variant.get("kymmenpotenssit") and abs(rf) >= LARGE): return None, "monitulkintainen-vastaus"
     if any(Fraction(v) == rf for v in p.values()): return None, "sama-kuin-lahtoarvo"
+    given = {n: Fraction(v) for n, v in p.items()}
     for r in variant.get("rajoitteet") or []:
         op, a, b = parse_constraint(r)
-        env = {**{n: Fraction(v) for n, v in p.items()}, "vastaus": rf}
+        env = {**given, "vastaus": rf}
         if not COMPARE[op](evaluate(a, env, Fraction), evaluate(b, env, Fraction)): return None, "rajoite"
     # dimension round trip: the rounded answer in its own unit is the SI quantity divided by the unit's factor
     if evaluate(formula, env_f, Fraction) != x * units.factor(ans["yksikko"], Fraction): raise Fail("paluumuunnos ei täsmää")
@@ -683,7 +691,7 @@ def make_instance(units, variant, values, ctx_id=None):
     mist = []
     for e in variant.get("virheet") or []:
         try:
-            ev = evaluate(parse_expr(e["kaava"]), {n: Fraction(v) for n, v in p.items()}, Fraction)
+            ev = evaluate(parse_expr(e["kaava"]), given, Fraction)
         except Fail:
             return None, "virhe-maarittelematon"
         if ev <= 0: return None, "virhe-maarittelematon"
@@ -834,24 +842,33 @@ def shard_files(files, shard):
     return [by[k] for k in ci_shard.pick("rutiini", list(by), shard)]
 
 
+def _check_file(path):
+    """(line, failed) of one template file: built twice (determinism)."""
+    f = pathlib.Path(path)
+    try:
+        units, tpl = Units(), load(f)
+        a, reports = build(tpl, units)
+        b, _ = build(tpl, units)
+        if dumps(a) != dumps(b): raise Fail("kaksi rakennusta antoi eri taulukon (determinismi)")
+        rows = sum(len(v["ilmentymat"]) for v in a["variantit"])
+        return f"ok   {f.name}: {len(tpl['varianttia'])} varianttia, {rows} ilmentymää, pudotettu " + ", ".join(f"{r['variantti']} {sum(r['pudotettu'].values())}" for r in reports), 0
+    except (Fail, KeyError, ValueError, OSError) as ex:
+        return f"FAIL {f.name}: {ex}", 1
+
+
 def check(names=(), shard=None):
-    units = Units()
-    bad = 0
+    Units()   # the unit table itself is checked even when there is no template
     files = template_files(names)
     if shard: files = shard_files(files, shard)
-    for f in files:
-        try:
-            tpl = load(f)
-            a, reports = build(tpl, units)
-            b, _ = build(tpl, units)
-            if dumps(a) != dumps(b): raise Fail("kaksi rakennusta antoi eri taulukon (determinismi)")
-            rows = sum(len(v["ilmentymat"]) for v in a["variantit"])
-            print(f"ok   {f.name}: {len(tpl['varianttia'])} varianttia, {rows} ilmentymää, pudotettu " + ", ".join(f"{r['variantti']} {sum(r['pudotettu'].values())}" for r in reports))
-        except (Fail, KeyError, ValueError, OSError) as ex:
-            bad += 1
-            print(f"FAIL {f.name}: {ex}")
+    workers = min(len(files), os.cpu_count() or 1)
+    if workers > 1 and "fork" in multiprocessing.get_all_start_methods():   # one file per process; a row order and a report do not depend on it
+        with concurrent.futures.ProcessPoolExecutor(workers, mp_context=multiprocessing.get_context("fork")) as pool:
+            results = list(pool.map(_check_file, [str(f) for f in files]))
+    else:
+        results = [_check_file(f) for f in files]
+    for line, _ in results: print(line)
     if not files: print("ei pohjia (rutiinit/): yksikkötaulukko tarkistettu")
-    return 1 if bad else 0
+    return 1 if any(bad for _, bad in results) else 0
 
 
 def review(path):
