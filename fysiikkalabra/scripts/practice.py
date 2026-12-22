@@ -60,13 +60,14 @@ EXTRA = ("Yleisiä virheitä", "Hyväksytään myös")
 MAX_CRITERION = 4                       # points: a criterion worth more is several criteria
 # The tick check (work queue 50.2, B 247, B 253; NOTES.md §9): a rasti criterion is one observable act in the first person
 # past, so that another person can look at the answer paper and say whether it is there. Finnish only (the source text).
-RASTI_VERBS = frozenset("""aloitin annoin esitin ilmoitin jaoin jatkoin jätin kerroin keräsin kirjoitin kirjasin korjasin
-    käsittelin käytin laadin laskin lisäsin luettelin luin mainitsin merkitsin mittasin muodostin muunsin määritin nimesin
+RASTI_VERBS = frozenset("""aloitin annoin ehdotin erotin esitin ilmoitin jaoin jatkoin jätin kerroin keräsin kirjoitin kirjasin korjasin
+    käsittelin käytin laadin laskin lisäsin luettelin luin mainitsin merkitsin mittasin muodostin muunsin määritin nimesin näytin
     otin perustin piirsin poistin pyöristin rajasin ratkaisin sijoitin sovitin suunnittelin taulukoin tein tarkastin
     tarkistin toistin täydensin valitsin vaihdoin vastasin vertasin yhdistin""".split())
 # A judgement of the student's understanding is not an act (stems); "oikea/oikein" needs a detail that says what is right
 # ("oikealle/-lla/-lta" is the direction).
-RASTI_JUDGEMENT = re.compile(r"(?<!\w)(ymmärtä|ymmärs|ymmärry|osaa|osasi|tunnist|perustel|selittä|päättel|arvioi|hallits)|(?<!\w)hallitsi", re.I)
+RASTI_JUDGEMENT = re.compile(r"(?<![\w-])(?:ymmärtä|ymmärs|ymmärry|osaami|osasin|tunnist|perustel|selittä|päättel|arvioi|hallits)"
+                             r"|(?<![\w-])osaan?(?=\s+\w+(?:maan|mään)(?!\w))", re.I)
 RASTI_RIGHT = re.compile(r"(?<!\w)oike(?:in|a(?!ll[ea]|lta)|i)", re.I)
 RASTI_MAX_WORDS = 30
 TEXT_KEYS = {"intro", "title", "text", "detail", "source_note", "hints", "options"}   # what a translation translates in tasks.json
@@ -87,8 +88,9 @@ def is_choice(task): return bool(task.get("parts")) and all(p.get("kind") == "ch
 def framework(): return json.loads((ROOT / "competencies.json").read_text())
 
 
-def rasti_problems(text, detail=""):
-    """What stops a Finnish criterion text from being a tick (see RASTI_VERBS); empty: it is one."""
+def rasti_problems(text, detail="", shared=False):
+    """What stops a Finnish criterion text from being a tick (see RASTI_VERBS); empty: it is one. `shared`: a shared
+    key's text, approved as written, so its "oikea" needs no `detail`."""
     from lint_lesson import PLAIN_QTY, strip_math_and_svg
     out = []
     words = re.sub(r"\$[^$]*\$", "X", text).split()                # a formula counts as one word
@@ -96,7 +98,7 @@ def rasti_problems(text, detail=""):
     if first.lower() not in RASTI_VERBS: out.append(f'starts with "{first}", not a first-person past act (RASTI_VERBS)')
     m = RASTI_JUDGEMENT.search(text)
     if m: out.append(f'"{m.group(0)}…" judges understanding: name what is written, drawn or calculated')
-    if RASTI_RIGHT.search(text) and not str(detail).strip(): out.append('"oikea/oikein" without a `detail` that says what is right')
+    if not shared and RASTI_RIGHT.search(text) and not str(detail).strip(): out.append('"oikea/oikein" without a `detail` that says what is right')
     if len(words) > RASTI_MAX_WORDS: out.append(f"{len(words)} words (at most {RASTI_MAX_WORDS})")
     if sum(w.lower() == "ja" for w in words) >= 3: out.append('three or more "ja": one act per tick')
     q = PLAIN_QTY.search(strip_math_and_svg(text))
@@ -311,7 +313,7 @@ def check(code, lang=i18n.SOURCE, seen=None, warns=None):
                 used.add(tag)
                 if lang == source(code) == "fi":
                     said = (T(f"criteria.{c['key']}") if T.has(f"criteria.{c['key']}") else "") if c.get("key") in shared else str(c.get("text", ""))
-                    found = rasti_problems(said, c.get("detail", "")) if said.strip() else []
+                    found = rasti_problems(said, c.get("detail", ""), shared="key" in c) if said.strip() else []
                     if task.get("rasti") is True:
                         for msg in found: P(f"criterion {i + 1}: {msg}")
                     elif found and warns is not None: warns.append(f"{where}: {pid} criterion {i + 1}: " + "; ".join(found))

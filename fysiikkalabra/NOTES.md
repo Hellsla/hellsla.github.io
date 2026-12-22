@@ -387,7 +387,7 @@ Exam questions are studied for patterns only (§7); every task is original, with
   another person look at the answer paper and say whether this is there?" If not, rewrite or split it. Write it in the
   first person past, one act, at most about 30 words, starting with what was done ("Piirsin voimakuvion, jossa on
   kolme voimaa"; en "I drew …"): never a judgement (ymmärrän, osaa, perustelee, selittää, arvioi: write the claim that
-  was written or the comparison that was made), and "oikea/oikein" only with a `detail` that says what is right. The
+  was written or the comparison that was made), and in a criterion's own text "oikea/oikein" only with a `detail` that says what is right. The
   numbers and conditions that make the act checkable stay in the criterion, not in `detail`; the act fits every
   accepted method (`### Hyväksytään myös` names the tick it earns). `practice.py check` enforces this on rasti tasks
   and counts the rest (`--warnings` lists them). Use a shared key

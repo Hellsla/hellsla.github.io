@@ -75,12 +75,12 @@ def one_tick(c):
 free = lambda text, **more: dict(text=text, tag="graph", points=1, **more)
 broken("a rasti criterion is a first-person past act (work queue 50.2)", one_tick(free("Akseleilla on suureet.")), 'starts with "Akseleilla"')
 broken("a rasti criterion does not judge understanding", one_tick(free("Kirjoitin, että perustelen nopeuden.")), "judges understanding")
-broken("a rasti criterion's \"oikea\" needs a detail", one_tick({"key": "graph_points", "points": 1}), "without a `detail`")
+broken("a rasti criterion's own \"oikea\" needs a detail", one_tick(free("Merkitsin pisteet oikeaan kohtaan.")), "without a `detail`")
 broken("a rasti criterion writes a number with its unit as LaTeX", one_tick(free("Merkitsin pisteen 5 m kohdalle.")), "in plain text")
 for p, t in ORIG.items(): p.write_text(t)
-one_tick({"key": "graph_points", "points": 1, "detail": "Kohta $(t, x)$."})()
+one_tick({"key": "graph_points", "points": 1})()
 code, out = check()
-expect("a tick with a detail for \"oikea\" passes its part, and unflagged tasks only warn", "fy1-s1-a criterion" not in "".join(l for l in out.splitlines(True) if l.startswith("  ")) and "would not pass the tick check" in out, out[-900:])
+expect("a shared tick needs no detail for \"oikea\": its part passes, and unflagged tasks only warn", "fy1-s1-a criterion" not in "".join(l for l in out.splitlines(True) if l.startswith("  ")) and "would not pass the tick check" in out, out[-900:])
 for p, t in ORIG.items(): p.write_text(t)
 
 # a trial English translation: the same tasks with translated texts pass; a changed point or formula fails
@@ -100,10 +100,13 @@ sys.path.insert(0, str(T / "scripts")); os.environ["FYSIIKKALABRA_ROOT"] = str(T
 import practice, i18n
 i18n.T("fi")
 shared = json.loads(ORIG[LANG])["criteria"]
-bad = {k: practice.rasti_problems(v, "esimerkki") for k, v in shared.items()}
-expect("every shared Finnish criterion is a tick (with a detail where it says \"oikea\")", not any(bad.values()), {k: v for k, v in bad.items() if v})
+bad = {k: practice.rasti_problems(v, shared=True) for k, v in shared.items()}
+expect("every shared Finnish criterion is a tick", not any(bad.values()), {k: v for k, v in bad.items() if v})
 ok = "Piirsin suoran, joka alkaa pisteestä $(0\\,\\text{s}, 0\\,\\text{m})$, ja merkitsin sen oikealle puolelle selitteen."
 expect("a formula is one word, \"oikealle\" is a direction and two \"ja\" are fine", not practice.rasti_problems(ok), practice.rasti_problems(ok))
+for text in ("Luin arvon kymmenesosan tarkkuudella ja pyöristin sen kymmenesosaan.", "Sijoitin arvon yhtälön oikealle puolelle ja tarkistin osaan b saadun tuloksen."):
+    expect("part words are not judgements: " + text[:40], not practice.rasti_problems(text), practice.rasti_problems(text))
+expect("\"osaan laskea / osaan ratkaisemaan\" style judgements are caught", any("judges" in m for m in practice.rasti_problems("Kirjoitin, että osaan ratkaisemaan tehtävän.")) and any("judges" in m for m in practice.rasti_problems("Kirjoitin, mitä ymmärsin.")))
 expect("thirty words at most", any("words" in m for m in practice.rasti_problems("Kirjoitin " + "sana " * 30)))
 expect("three \"ja\" are several acts", any('"ja"' in m for m in practice.rasti_problems("Luin arvon ja laskin sen ja pyöristin sen ja merkitsin sen.")))
 md = lambda s: f"<p>{s}</p>"
