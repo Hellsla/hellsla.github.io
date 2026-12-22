@@ -52,7 +52,7 @@ Early stellarators confined plasma worse than tokamaks. Modern ones are **optimi
 
 ## Pulsed or steady? {Operation}
 
-A transformer works only while the current in its primary coil keeps *changing*, and that cannot go on for ever. So **inductive** current drive alone gives **pulses**: ITER's solenoid can drive $15\ \text{MA}$ for about $300$ to $500\ \text{s}$.
+A transformer works only while the current in its primary coil keeps *changing*, and that cannot go on for ever. So **inductive** current drive alone gives **pulses**: ITER's solenoid can drive $15\ \text{MA}$ for some hundreds of seconds; ITER plans pulses of $400$ to $600\ \text{s}$.
 
 ```pysahdy
 Why does inductive current drive alone give only pulses?

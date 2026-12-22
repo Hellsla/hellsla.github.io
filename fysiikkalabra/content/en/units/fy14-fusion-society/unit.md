@@ -143,8 +143,8 @@ e_\text{DT} &= \frac{E_1}{m_\text{D} + m_\text{T}} \\[6pt]
 ```latex
 \begin{aligned}
 e_\text{DT} &= \frac{2.820 \cdot 10^{-12}\ \text{J}}{8.355 \cdot 10^{-27}\ \text{kg}} \\
-&= 3.3747 \cdot 10^{14}\ \text{J/kg} \\[6pt]
-\text{ratio} &= \frac{3.3747 \cdot 10^{14}\ \text{J/kg}}{4.64 \cdot 10^{7}\ \text{J/kg}} \\
+&= 3.375 \cdot 10^{14}\ \text{J/kg} \\[6pt]
+\text{ratio} &= \frac{3.375 \cdot 10^{14}\ \text{J/kg}}{4.64 \cdot 10^{7}\ \text{J/kg}} \\
 &= 7.27 \cdot 10^{6}
 \end{aligned}
 ```

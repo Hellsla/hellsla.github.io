@@ -376,7 +376,7 @@
    "stage": "tarkista",
    "type": "choice",
    "title": "1. Concept: what the bounces showed",
-   "prompt": "About one alpha particle in 8000 bounced back from a thin metal foil. What did Rutherford conclude?",
+   "prompt": "About one alpha particle in 8000 bounced back from a platinum reflector. What did Rutherford conclude?",
    "choices": [
     {
      "text": "The positive charge and mass sit in a tiny nucleus.",
