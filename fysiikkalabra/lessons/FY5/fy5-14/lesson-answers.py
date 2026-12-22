@@ -72,6 +72,10 @@ a["esim-f2"] = 311 * V / (V + vs_ex)                        # 285,8 Hz
 a["esim-df"] = a["esim-f1"] - a["esim-f2"]                  # 55,3 Hz
 a["esim-estimate"] = 2 * 311 * vs_ex / V                    # 54,9 Hz
 
+# Core worked example: violin A string against a 440 Hz tuning fork, 3 loud moments per second; tightening slows the beats
+a["viulu-low"], a["viulu-high"] = 440 - 3, 440 + 3           # 437 Hz (the answer: tightening raises it towards 440) or 443 Hz
+assert abs(440 - (a["viulu-low"] + 1)) < 3 < abs(440 - (a["viulu-high"] + 1))
+
 # Error spotting: whistle 620 Hz on a scooter approaching at 20,0 m/s; written with v + v_s
 a["virhe-wrong"] = 620 * V / (V + 20)                       # 585,6 Hz
 a["virhe-right"] = 620 * V / (V - 20)                       # 658,8 Hz

@@ -235,7 +235,10 @@ D &= 2.0 + 1.0 + 0.375 \\
 \end{aligned}$$
 Part b:
 $$\begin{aligned}
-2^{\,\Delta L / (3\,\text{dB})} &\ge 3.375 \\
+2^{\,\Delta L / (3\,\text{dB})} &\ge 3.375
+\end{aligned}$$
+The unknown is in the exponent, so we take $\lg$ of both sides. Since $\lg(2^x) = x \cdot \lg 2$, we get $\dfrac{\Delta L}{3\,\text{dB}} \cdot \lg 2 \ge \lg 3.375$.
+$$\begin{aligned}
 \Delta L &\ge 3\,\text{dB} \cdot \frac{\lg 3.375}{\lg 2} \\
 &= 3\,\text{dB} \cdot 1.755 \\
 &= 5.26\,\text{dB}

@@ -215,7 +215,10 @@ D &= 2{,}0 + 1{,}0 + 0{,}375 \\
 \end{aligned}$$
 Kohta b:
 $$\begin{aligned}
-2^{\,\Delta L / (3\,\text{dB})} &\ge 3{,}375 \\
+2^{\,\Delta L / (3\,\text{dB})} &\ge 3{,}375
+\end{aligned}$$
+Tuntematon on eksponentissa, joten otetaan molemmista puolista $\lg$. Koska $\lg(2^x) = x \cdot \lg 2$, saadaan $\dfrac{\Delta L}{3\,\text{dB}} \cdot \lg 2 \ge \lg 3{,}375$.
+$$\begin{aligned}
 \Delta L &\ge 3\,\text{dB} \cdot \frac{\lg 3{,}375}{\lg 2} \\
 &= 3\,\text{dB} \cdot 1{,}755 \\
 &= 5{,}26\,\text{dB}

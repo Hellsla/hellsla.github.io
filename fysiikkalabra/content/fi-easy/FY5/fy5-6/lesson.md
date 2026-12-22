@@ -124,6 +124,16 @@ T = \frac{2\pi r}{v}
 ```
 Tässä $T$ on kiertoaika ($\text{s}$). Kaukana kiertävän satelliitin rata on pidempi ja sen vauhti pienempi. Siksi kiertoaika kasvaa nopeasti, kun etäisyys kasvaa. ISS kiertää Maan noin puolessatoista tunnissa. Kuu kiertää Maan noin $27\,\text{d}$:ssä. Samasta yhtälöstä voi ratkaista myös keskuskappaleen massan $M$, kun mitataan radan säde ja kiertoaika. Näin on saatu esimerkiksi Maan, Auringon ja Marsin massat.
 
+### Kiertoaika ja radan säde
+Usein kiertoaika tunnetaan, mutta nopeutta ei. Silloin nopeus poistetaan yhtälöistä. Sijoita $v = \tfrac{2\pi r}{T}$ yhtälöön $v^2 = \tfrac{\gamma M}{r}$.
+```latex
+\begin{aligned}
+\frac{4\pi^2 r^2}{T^2} &= \frac{\gamma M}{r} \\
+r^3 &= \frac{\gamma M T^2}{4\pi^2}
+\end{aligned}
+```
+Tässä $r$ on radan säde ($\text{m}$), $T$ kiertoaika ($\text{s}$), $M$ keskuskappaleen massa ($\text{kg}$) ja $\gamma$ gravitaatiovakio. Säde saadaan kuutiojuurella. Samasta yhtälöstä voi ratkaista myös keskuskappaleen massan: $M = \tfrac{4\pi^2 r^3}{\gamma T^2}$. Kiertoaika siis määrää radan säteen. Kun $T = 23\,\text{h}\;56\,\text{min} = 86\,160\,\text{s}$, saadaan $r \approx 4{,}22 \cdot 10^{7}\,\text{m}$. Rata on silloin noin $35\,800\,\text{km}$ maanpinnan yläpuolella.
+
 ```pysahdy
 Satelliitti kiertää ympyrärataa vauhdilla $3{,}0\,\text{km/s}$. Yksi kierros kestää $4{,}0\,\text{h}$. Kuinka pitkä rata on?
 ---

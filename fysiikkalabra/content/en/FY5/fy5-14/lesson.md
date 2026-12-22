@@ -316,7 +316,7 @@ A flute, a violin and a singer can produce the same note, and yet they sound dif
 ```latex
 f_n = n f_1, \quad n = 1, 2, 3, \ldots
 ```
-where $f_n$ is the $n$th frequency of the series (Hz) and $f_1$ is the fundamental frequency (Hz). We hear the pitch from the fundamental frequency. The timbre depends on how strong the overtones are compared with the fundamental frequency. A tuning fork produces an almost pure sine wave that contains only the fundamental frequency.
+where $f_n$ is the $n$th frequency of the series (Hz) and $f_1$ is the fundamental frequency (Hz). The members of the series are called partials or harmonics: the first partial is the fundamental frequency $f_1$, and the second partial $2f_1$ is the first overtone. We hear the pitch from the fundamental frequency. The timbre depends on how strong the overtones are compared with the fundamental frequency. A tuning fork produces an almost pure sine wave that contains only the fundamental frequency.
 
 <svg data-fig="sointi" viewBox="0 0 600 372" role="img" aria-label="Schematic figure of two sounds with the same fundamental frequency of 220 hertz. At the top a tuning fork, at the bottom a guitar. On the left is pressure as a function of time: the curve of the tuning fork is a sine wave, the curve of the guitar is more complicated, but the period T of both curves is the same. On the right is the spectrum, that is, the FFT graph, of each sound: the tuning fork has one peak at 220 hertz, the guitar has peaks at 220, 440, 660, 880 and 1100 hertz, that is, at multiples of the fundamental frequency, and the peaks get smaller as the frequency increases." style="max-width:100%;font-size:24px">
   <foreignObject x="171" y="7.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$p(t)$</div></foreignObject>
@@ -468,6 +468,39 @@ where $v_\text{H}$ is the speed of the listener, or observer (m/s), and the othe
 The right formula can be checked with a rule: approaching raises the frequency heard and moving away lowers it. So choose the formula that gives $f > f_0$ when approaching and $f < f_0$ when moving away. The speeds are measured relative to the air, which is at rest, that is, there is no wind. The formulas apply to motion along the straight line between the source and the listener, and they hold when only one of them moves and the speed of the source is less than the speed of sound. When the speed is much smaller than the speed of sound, both formulas give almost the same change, about $f_0 \cdot \tfrac{v_\text{L}}{v}$ or $f_0 \cdot \tfrac{v_\text{H}}{v}$.
 
 ## Worked example
+The A string of a violin is tuned with a tuning fork whose frequency is $440\,\text{Hz}$. When the string and the tuning fork sound at the same time, $3$ loud moments are heard every second. When the string is tightened slightly, the beating slows down. What was the frequency of the string before it was tightened?
+
+<!-- vaihe -->
+
+**Given and asked.** The frequency of the tuning fork is $f_\text{fork} = 440\,\text{Hz}$ and the beat frequency is $f_\text{H} = 3\,\text{Hz}$. Tightening slows the beating.
+
+We are asked for the frequency of the string $f_\text{string}$ before it was tightened.
+
+<!-- vaihe -->
+
+**Principle.** The beat frequency is the magnitude of the difference of the frequencies, $f_\text{H} = |f_1 - f_2|$. It does not tell which frequency is higher, so a second observation is needed.
+
+<!-- vaihe -->
+
+**Formula solved.** $f_\text{string} = f_\text{fork} - f_\text{H}$ or $f_\text{string} = f_\text{fork} + f_\text{H}$.
+
+<!-- vaihe -->
+
+**Unit conversions.** Both frequencies are in hertz, so no conversions are needed.
+
+<!-- vaihe -->
+
+**Substitution.** $440\,\text{Hz} - 3\,\text{Hz} = 437\,\text{Hz}$ or $440\,\text{Hz} + 3\,\text{Hz} = 443\,\text{Hz}$.
+
+<!-- vaihe -->
+
+**Answer.** Tightening increases the speed of the wave in the string and raises the frequency (chapter *Standing waves: nodes, antinodes and natural frequencies*). The beating slowed down, so the difference became smaller, which means that the string was below the tuning fork: $437\,\text{Hz}$.
+
+<!-- vaihe -->
+
+**Reasonableness.** If the string had been at $443\,\text{Hz}$, tightening would have increased the difference and the beating would have sped up.
+
+## Extension example {Syventävä esimerkki}
 A train runs along a straight track at a steady speed of $108\,\text{km/h}$ and sounds a horn whose frequency is $311\,\text{Hz}$. A passenger stands on the platform right next to the track, so the train comes straight towards them and then moves straight away from them. What frequency does the passenger hear as the train approaches and what frequency as it moves away, and by how much does the frequency drop at the moment the train passes? The air is calm, and the speed of sound is $340\,\text{m/s}$.
 
 <!-- vaihe -->
