@@ -17,7 +17,7 @@ def expect(name, cond, detail=""):
 
 T = pathlib.Path(tempfile.mkdtemp(prefix="fysiikkalabra-figcat-"))
 for f in ("curriculum.json", "competencies.json", "glossary.json"): shutil.copy(SRC / f, T / f)
-for d in ("scripts", "templates", "content", "lessons", "lang", "assets", "docs"):
+for d in ("scripts", "templates", "content", "lessons", "lang", "assets", "docs", "yo"):
     shutil.copytree(SRC / d, T / d, ignore=shutil.ignore_patterns("__pycache__", "packet-*", "shots*", "lops2019"))
 (T / "docs/figures/catalog.json").unlink(missing_ok=True)   # a developer's cache is not part of the test: every build here starts from the sources
 ENV = {**os.environ, "FYSIIKKALABRA_ROOT": str(T)}
