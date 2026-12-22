@@ -181,7 +181,7 @@ Ratkaisu:
 2. **Periaate.** Notkossa ympyräradan keskipiste on auton yläpuolella, joten kiihtyvyys osoittaa ylös ja $N-mg=m\dfrac{v^2}{r}$.
 3. **Kaava.** $N=m\left(g+\dfrac{v^2}{r}\right)$
 4. **Muunnokset.** $1\,\text{t}=1000\,\text{kg}$, joten voima saadaan suoraan kilonewtoneina.
-5. **Sijoitus.** $N={{m}}\cdot10^3\,\text{kg}\left(9{,}81\,\text{m/s}^2+\dfrac{({{v}}\,\text{m/s})^2}{ {{r}}\,\text{m} }\right)$
+5. **Sijoitus.** $\begin{aligned}&N={{m}}\cdot10^3\,\text{kg}\cdot\bigg(9{,}81\,\text{m/s}^2\\&\qquad+\dfrac{({{v}}\,\text{m/s})^2}{ {{r}}\,\text{m} }\bigg)\end{aligned}$
 6. **Vastaus.** $N={{a}}\,\text{kN}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
 7. **Järkevyys.** Notkossa tukivoima on suurempi kuin paino $mg$.
 
@@ -201,7 +201,7 @@ Ratkaisu:
 2. **Periaate.** Huipulla ympyräradan keskipiste on auton alapuolella, joten kiihtyvyys osoittaa alas ja $mg-N=m\dfrac{v^2}{r}$.
 3. **Kaava.** $N=m\left(g-\dfrac{v^2}{r}\right)$
 4. **Muunnokset.** $1\,\text{t}=1000\,\text{kg}$, joten voima saadaan suoraan kilonewtoneina.
-5. **Sijoitus.** $N={{m}}\cdot10^3\,\text{kg}\left(9{,}81\,\text{m/s}^2-\dfrac{({{v}}\,\text{m/s})^2}{ {{r}}\,\text{m} }\right)$
+5. **Sijoitus.** $\begin{aligned}&N={{m}}\cdot10^3\,\text{kg}\cdot\bigg(9{,}81\,\text{m/s}^2\\&\qquad-\dfrac{({{v}}\,\text{m/s})^2}{ {{r}}\,\text{m} }\bigg)\end{aligned}$
 6. **Vastaus.** $N={{a}}\,\text{kN}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
 7. **Järkevyys.** Huipulla tukivoima on pienempi kuin paino $mg$.
 
