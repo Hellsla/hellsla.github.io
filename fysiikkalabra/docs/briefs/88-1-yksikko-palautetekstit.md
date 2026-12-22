@@ -1,7 +1,7 @@
 # 88.1b Yksikön tarkistus: uudet palauteviestit (opettajan hyväksyttäväksi koordinaattorin kautta)
 
 Kolme uutta tekstiä, `lang/<kieli>.json` lohko `js`, kolmella kielellä. Vanhoja tekstejä ei muutettu. Tekstit ovat nyt koodissa
-sellaisina kuin alla; opettajan sana ennen yhdistämistä (sääntö 5: B-hyväksyntä kirjataan `docs/hyvaksynnat.md`:ään sanatarkasti).
+sellaisina kuin alla. **Hyväksytty: opettaja 2026-12-22 "Hyväksyn, kyllä", B 525 (`docs/hyvaksynnat.md` mainissa); tekstit hyväksytty sellaisenaan kaikilla kolmella kielellä.**
 
 | Avain | Milloin | fi | en | fi-easy |
 |---|---|---|---|---|
