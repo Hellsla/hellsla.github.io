@@ -864,11 +864,11 @@
         "prior": [
           {
             "to": "card:fy4-tasainen-liike",
-            "use": "Tasainen liike kirjoitetaan muodossa $x = x_0 + vt$ yhteiselle akselille."
+            "use": "Tasaisessa liikkeessä paikka on $x = x_0 + vt$ yhteisellä akselilla."
           },
           {
             "to": "card:fy4-tasaisesti-kiihtyvan-liikkeen-paikka",
-            "use": "Ohituksessa kiihtyvän paikka on $x = x_0 + v_0 t + \\tfrac12 a t^2$."
+            "use": "Ohituksessa kiihtyvän kappaleen paikka on $x = x_0 + v_0 t + \\tfrac12 a t^2$."
           },
           {
             "to": "math:toisen-asteen-yhtalo",
@@ -929,7 +929,7 @@
         "prior": [
           {
             "to": "card:fy4-kiihtyvyys",
-            "use": "Toinen laki antaa kiihtyvyyden, ja siitä saadaan muutos $\\Delta v = a\\,\\Delta t$."
+            "use": "Toinen laki antaa kiihtyvyyden, josta saadaan nopeuden muutos $\\Delta v = a\\,\\Delta t$."
           },
           {
             "to": "card:fy4-newtonin-ensimmainen-laki",
@@ -972,7 +972,7 @@
           },
           {
             "to": "math:trigonometria-suorakulmainen",
-            "use": "Vinon voiman $F$ komponentit ovat $F\\cos\\alpha$ ja $F\\sin\\alpha$, kulma $\\alpha$."
+            "use": "Vaakatasoon kulmassa $\\alpha$: komponentit $F\\cos\\alpha$ ja $F\\sin\\alpha$."
           },
           {
             "to": "card:fy4-vuorovaikutus",
@@ -1022,15 +1022,15 @@
           },
           {
             "to": "card:fy4-newtonin-toinen-laki",
-            "use": "Kummankin liikeyhtälöt lasketaan puolittain yhteen."
+            "use": "Kummankin kappaleen liikeyhtälöt lasketaan puolittain yhteen."
           },
           {
             "to": "card:fy4-voima-ja-vastavoima",
-            "use": "Langan vetävät voimat kahteen kappaleeseen eivät ole voima ja vastavoima."
+            "use": "Langan kahteen kappaleeseen kohdistamat voimat eivät ole voima ja vastavoima."
           },
           {
             "to": "card:fy4-tasaisesti-kiihtyvan-liikkeen-paikka",
-            "use": "Levosta lähtevän kiihtyvyys saadaan yhtälöstä $s = \\tfrac12 a t^2$."
+            "use": "Levosta lähtevän kappaleen kiihtyvyys saadaan yhtälöstä $s = \\tfrac12 a t^2$."
           }
         ],
         "sim": true,
@@ -1150,7 +1150,7 @@
         "prior": [
           {
             "to": "card:fy4-newtonin-toinen-laki",
-            "use": "Liikeyhtälöön merkitään suunta: alaspäin positiiviseksi."
+            "use": "Liikeyhtälössä suunta alaspäin valitaan positiiviseksi."
           },
           {
             "to": "card:fy4-newtonin-ensimmainen-laki",
@@ -1189,7 +1189,7 @@
         "prior": [
           {
             "to": "card:fy4-tasaisesti-kiihtyvan-liikkeen-paikka",
-            "use": "Ylös heitetyn kappaleen nousukorkeus lasketaan tästä liikkeestä."
+            "use": "Ylös heitetyn kappaleen nousukorkeus lasketaan tällä yhtälöllä."
           },
           {
             "to": "card:fy2-energia",
@@ -1415,7 +1415,9 @@
         ],
         "prerequisites": [
           "fy4-4",
-          "fy4-8"
+          "fy4-6",
+          "fy4-8",
+          "fy4-14"
         ],
         "prior": [
           {
@@ -1429,6 +1431,14 @@
           {
             "to": "math:trigonometria-suorakulmainen",
             "use": "Rinteen korkeus on $L\\sin\\alpha$ ja tukivoima $mg\\cos\\alpha$."
+          },
+          {
+            "to": "card:fy4-kitka",
+            "use": "Rinteessä pulkkaan vaikuttaa liukukitka $F_\\mu = \\mu N$."
+          },
+          {
+            "to": "card:fy4-rajanopeus",
+            "use": "Rajanopeudella ilmanvastus kumoaa painon."
           }
         ],
         "sim": false,

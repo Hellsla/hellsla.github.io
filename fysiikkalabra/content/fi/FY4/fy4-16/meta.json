@@ -10,7 +10,9 @@
   ],
   "prerequisites": [
     "fy4-4",
-    "fy4-8"
+    "fy4-6",
+    "fy4-8",
+    "fy4-14"
   ],
   "glossary": [],
   "sim": false,
