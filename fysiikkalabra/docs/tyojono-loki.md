@@ -574,3 +574,6 @@ L11: canvas seitsemään laatikkoon (Limitations, Next step Benefitsin ja Impact
 
 ## 98.10 TSC: tekoälyn pedagoginen käyttö (2026-12-20, PR #1664)
 Mission D: sanataulukko "Six words that are not the same", osa "Using an AI tool in Mission D" (apuväline opettajan ohjeiden mukaan, paikallinen toteutus, vertailu ja viisi arviointiperustetta, AI use statement); D1–D3 rajoite- ja tarvikerivit, D1 ja D3 arviointiaskel ja kriteeri; L15 lupalistan rivi. Tekstit `docs/audits/2026-12-20-tsc-tekoaly/README.md`. Ei jaettuja tiedostoja.
+
+## 98.11 TSC: Book Club ja projekti (2026-12-21, PR #1679)
+Book Club -sivu: kirjanvalintataulukko ja ohje, tasapuolisuuskappale, osa "Book Club and your Mission Project" (neljä korttia), osa "Fiction, history or science?" ja kolmivärilukutehtävä, sekaryhmien yhteiset kysymykset, viisi englannin lukemisen kysymystä; L4, L7, L10, L13: rivi "Project link". Tekstit `docs/audits/2026-12-21-tsc-bookclub/README.md`. Ei jaettuja tiedostoja; sivumäärät ja lukuajat odottavat Q1:tä.
