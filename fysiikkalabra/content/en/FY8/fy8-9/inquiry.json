@@ -373,6 +373,22 @@
       }
     },
     {
+      "id": "siirto",
+      "stage": "sovella",
+      "type": "numeric",
+      "title": "Apply to a new situation",
+      "prompt": "The activity of a technetium-$99\\text{m}$ preparation brought to a hospital is $1.20\\,\\text{GBq}$. The preparation can be used for imaging until its activity has fallen to $200\\,\\text{MBq}$. The half-life of technetium-$99\\text{m}$ is $6.01\\,\\text{h}$. How long can the preparation be used? Answer in hours.",
+      "answer": 15.5,
+      "unit": "h",
+      "tolerance": 0.02,
+      "hints": [
+        "Now the initial and final activities are known and the time is asked. Where in the decay law is the time?",
+        "The time is in the exponent, so first divide by $A_0$ and then take the natural logarithm: $t = T_{1/2}\\,\\tfrac{\\ln(A_0/A)}{\\ln 2}$.",
+        "$\\tfrac{A_0}{A} = \\tfrac{1200\\,\\text{MBq}}{200\\,\\text{MBq}} = 6.00$. Check the order of magnitude: $4 < 6 < 8$, so the time is between two and three half-lives."
+      ],
+      "solution": "**Given:** initial activity $A_0 = 1.20\\,\\text{GBq}$, final activity $A = 200\\,\\text{MBq}$ and half-life $T_{1/2} = 6.01\\,\\text{h}$\n\n**Asked:** the time $t$ in hours\n\n**Principle:** The activity decreases according to the decay law, $A = A_0 \\left(\\tfrac{1}{2}\\right)^{t/T_{1/2}}$. The time is in the exponent, so it is solved with a logarithm.\n\n**Formula:** $t = T_{1/2}\\,\\dfrac{\\ln(A_0/A)}{\\ln 2}$\n\n**Conversions:** $A_0 = 1.20\\,\\text{GBq} = 1200\\,\\text{MBq}$\n\n**Substitution:** $t = 6.01\\,\\text{h} \\cdot \\dfrac{\\ln 6.00}{\\ln 2} = 6.01\\,\\text{h} \\cdot 2.585 = 15.54\\,\\text{h}$\n\n**Answer:** $15.5\\,\\text{h}$\n\n**Check:** Since $4 < 6 < 8$, the time is between two and three half-lives, that is, $12$–$18\\,\\text{h}$. The result is in this range."
+    },
+    {
       "id": "harjoitukset",
       "stage": "sovella",
       "type": "exercises",

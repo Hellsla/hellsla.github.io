@@ -62,6 +62,8 @@ The **activity** $A$ of a sample is the number of decays in it per unit of time.
 
 ## Formula: The decay law
 
+In this chapter three symbols mean something different from the chapter *The atomic nucleus and radioactive decay*. There $A$ was the mass number, $N$ the neutron number and $\lambda$ the wavelength. In the decay law $A$ is the activity, $N$ the number of undecayed nuclei and $\lambda$ the decay constant. The unit tells which is meant: activity is in becquerels and the decay constant in $\tfrac{1}{\text{s}}$, a wavelength in metres.
+
 ### The half-life in the form of a law
 If a sample initially contains $N_0$ undecayed nuclei, every half-life multiplies the number by $\tfrac{1}{2}$. After a time $t$ the number of undecayed nuclei is
 ```latex
@@ -125,6 +127,8 @@ where $A$ is the activity ($\text{Bq}$), $\lambda$ the decay constant ($\tfrac{1
 ```kaavat
 law of radioactive decay :: N = N_0 e^{-\lambda t}
 ```
+The number $e \approx 2.718$ is the base of the natural logarithm ($e^x$ on a calculator); here it is not the elementary charge. Both forms are the same law: since $\tfrac{1}{2} = e^{-\ln 2}$, we have $\left(\tfrac{1}{2}\right)^{t/T_{1/2}} = e^{-\ln 2 \cdot t/T_{1/2}}$, and this is $e^{-\lambda t}$ when $\lambda = \tfrac{\ln 2}{T_{1/2}}$.
+
 At the half-life $N = \tfrac{1}{2}N_0$, so $e^{-\lambda T_{1/2}} = \tfrac{1}{2}$, that is, $\lambda T_{1/2} = \ln 2$. The decay constant and the half-life are therefore related by the equation
 ```kaavat
 decay constant :: \lambda = \frac{\ln 2}{T_{1/2}}
@@ -134,6 +138,8 @@ where $\ln 2 \approx 0.693$. For example, for technetium-$99\text{m}$ $\lambda =
 A = A_0 \left(\frac{1}{2}\right)^{t/T_{1/2}}
 ```
 where $A_0$ is the activity at the time $t = 0$. The mass of the undecayed substance decreases in the same way, because it is proportional to the number of nuclei.
+
+If the mass of a sample is known but not the number of nuclei, $N$ is calculated through the amount of substance: $N = \tfrac{m}{M} N_\text{A}$, where $m$ is the mass of the isotope, $M$ its molar mass and $N_\text{A} = 6.022 \cdot 10^{23}\,\tfrac{1}{\text{mol}}$ the Avogadro constant. For example, $1.0\,\text{g}$ of cobalt-60 contains $\tfrac{1.0\,\text{g}}{60\,\text{g/mol}} \cdot 6.022 \cdot 10^{23}\,\tfrac{1}{\text{mol}} \approx 1.0 \cdot 10^{22}$ nuclei.
 
 ### Time from the decay law
 If the fraction of nuclei that remains is known and the elapsed time is wanted, the exponent $t/T_{1/2}$ has to be brought out of the power. This is done by taking the natural logarithm $\ln$ of both sides, because $\ln(a^b) = b\ln a$. The starting point is $N = N_0 \left(\tfrac{1}{2}\right)^{t/T_{1/2}}$, which is first divided by $N_0$:
@@ -150,6 +156,12 @@ The same formula works for activity when $N_0/N$ is replaced by the ratio $A_0/A
 The half-life of substance B is twice the half-life of substance A. Which has the larger decay constant, and by what factor?
 ---
 Substance A has twice the decay constant, because $\lambda = \tfrac{\ln 2}{T_{1/2}}$ is inversely proportional to the half-life.
+```
+
+```pysahdy
+The activity of an iodine-131 capsule is initially $550\,\text{MBq}$, and the half-life is $8.02\,\text{d}$. How soon is the activity $100\,\text{MBq}$?
+---
+$t = T_{1/2}\,\tfrac{\ln(A_0/A)}{\ln 2} = 8.02\,\text{d} \cdot \tfrac{\ln 5.50}{\ln 2} \approx 8.02\,\text{d} \cdot 2.46 \approx 19.7\,\text{d}$. The time is about two and a half half-lives, which fits with a little under a fifth being left.
 ```
 
 ### Fitting an exponential function to measurement data

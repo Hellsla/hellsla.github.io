@@ -398,7 +398,7 @@
     {
       "id": "fy8-9-L2-11",
       "level": 2,
-      "text": "An adult body contains about $140\\,\\text{g}$ of potassium. Of natural potassium, $0.0117\\,\\%$ is the radioactive isotope K-40, whose half-life is $1.25\\cdot10^{9}\\,\\text{a}$. The molar mass of potassium is $39.1\\,\\text{g/mol}$. Estimate in your head the order of magnitude of the activity of K-40 in the body in becquerels.",
+      "text": "An adult body contains about $140\\,\\text{g}$ of potassium. Of natural potassium, $0.0117\\,\\%$ is the radioactive isotope K-40, whose half-life is $1.25\\cdot10^{9}\\,\\text{a}$. The molar mass of potassium is $39.1\\,\\text{g/mol}$. The number of atoms is obtained from the mass as in chemistry: $N = \\tfrac{m}{M} N_\\text{A}$, where $M$ is the molar mass and $N_\\text{A} = 6.022 \\cdot 10^{23}\\,\\tfrac{1}{\\text{mol}}$ the Avogadro constant. Estimate in your head the order of magnitude of the activity of K-40 in the body in becquerels.",
       "kind": [
         "model",
         "reasoning"
