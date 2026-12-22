@@ -96,7 +96,7 @@ def birth():
             "neljäsosa jaksonajasta, puolet, kolme neljäsosaa ja koko jaksonaika. Katkoviiva näyttää, mihin asti aalto on "
             "kunakin hetkenä edennyt: neljäsosan aallonpituudesta, puolet, kolme neljäsosaa ja koko aallonpituuden. "
             "Alimman kuvan alla mittajana näyttää, että yhden jaksonajan aikana aalto on edennyt yhden aallonpituuden. "
-            "Rintaman takana naru on levossa.", anim=True)
+            "Rintaman edellä naru on levossa.", anim=True)
     xs, lam, A = 120, 320, 24
     P = WAVE_PERIOD
     rows = [(r"t = \tfrac{1}{4}T", 0.25, 58), (r"t = \tfrac{1}{2}T", 0.5, 140), (r"t = \tfrac{3}{4}T", 0.75, 222), (r"t = T", 1.0, 304)]

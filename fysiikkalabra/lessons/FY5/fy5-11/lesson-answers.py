@@ -47,7 +47,7 @@ for lam in (1.0, 2.0, 3.0):
 a["koe4-sama-suhde"] = theta_half(6.0, 2.0)                     # b/λ = 3 again: 11,7° as with b = 3,0 cm, λ = 1,0 cm
 # the obstacle (free exploration, model text): amplitude at P 8,0 cm behind it, λ = 2,0 cm
 for b in (1.0, 2.0, 8.0):
-    a[f"este-AP-b{b:g}"] = obstacle_AP(b, 2.0)                  # 84 %, 71 %, 30 %
+    a[f"este-AP-b{b:g}"] = obstacle_AP(b, 2.0)                  # 84 %, 71 %, 33 %
 # Esimerkki: wavefronts at 50° to the breakwater: α = 50°, β = 50°, reflected ray at 90° − 50° = 40° to the surface
 a["esim-alpha"] = 50
 a["esim-beta"] = 50

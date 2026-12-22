@@ -36,7 +36,7 @@
         },
         {
           "text": "$170\\,000\\,\\text{m}$, because $\\lambda = v \\cdot f$.",
-          "feedback": "The product $v \\cdot f$ has the unit $\\tfrac{\\text{m}}{\\text{s}^2}$, not a metre. The wavelength is the speed divided by the frequency: $\\lambda = \\tfrac{v}{f} = 0.68\\,\\text{m}$. In the audible range the wavelength of sound is from centimetres to tens of metres."
+          "feedback": "The product $v \\cdot f$ has the unit $\\tfrac{\\text{m}}{\\text{s}^2}$, not a metre. The wavelength is the speed divided by the frequency: $\\lambda = \\tfrac{v}{f} = 0.68\\,\\text{m}$. In the audible range the wavelength of sound is from a couple of centimetres to about $17\\,\\text{m}$."
         }
       ],
       "optional": true

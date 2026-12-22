@@ -36,7 +36,7 @@
     },
     {
      "text": "$170\\,000\\,\\text{m}$, koska $\\lambda = v \\cdot f$.",
-     "feedback": "Tulo $v \\cdot f$ antaa yksikön $\\tfrac{\\text{m}}{\\text{s}^2}$, ei metriä. Aallonpituus on nopeus jaettuna taajuudella: $\\lambda = \\tfrac{v}{f} = 0{,}68\\,\\text{m}$. Ääniaallon aallonpituus on kuuloalueella senttimetreistä kymmeniin metreihin."
+     "feedback": "Tulo $v \\cdot f$ antaa yksikön $\\tfrac{\\text{m}}{\\text{s}^2}$, ei metriä. Aallonpituus on nopeus jaettuna taajuudella: $\\lambda = \\tfrac{v}{f} = 0{,}68\\,\\text{m}$. Ääniaallon aallonpituus on kuuloalueella parista senttimetristä noin $17\\,\\text{m}$:iin."
     }
    ],
    "optional": true

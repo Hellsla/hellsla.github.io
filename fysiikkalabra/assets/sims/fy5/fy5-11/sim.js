@@ -103,7 +103,7 @@ new p5((p) => {
     const suhde = S.b / S.lam;
     if (rope) readout.html(__(yh === null ? 'lukemat_koysi_odota' : 'lukemat_koysi', { t: tx(t, 1), y0: tx(A, 1), yh: yh === null ? '' : sgnTx(yh, 1), ye: sgnTx(yEnd, 1) }));
     else if (S.tila === 'seina') readout.html(__('lukemat_seina', { a: String(S.alpha), be: tx(beta, 0), pi: tx(90 - beta, 0) }));
-    else if (S.tila === 'rako') readout.html(__(theta >= 90 ? 'lukemat_rako_koko' : 'lukemat_rako', { l: tx(S.lam, 1), b: tx(S.b, 1), s: tx(suhde, 2), th: tx(theta, 0) }));
+    else if (S.tila === 'rako') readout.html(__(theta >= 90 ? 'lukemat_rako_koko' : 'lukemat_rako', { l: tx(S.lam, 1), b: tx(S.b, 1), s: tx(suhde, 2), th: tx(theta, 1) }));
     else readout.html(__('lukemat_este', { l: tx(S.lam, 1), b: tx(S.b, 1), s: tx(suhde, 2), ap: tx(AP, 0) }));
     window.simState = { tila: S.tila, lam: S.lam, alpha: S.alpha, b: S.b, huygens: S.h, t, running, yh, yEnd, beta, pinta: 90 - beta,
       suhde, theta, AP, labels: null };
