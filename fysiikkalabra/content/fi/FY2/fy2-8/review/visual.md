@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 5218d1d40f22f48b
+CONTENT-HASH: 8894eebadb2dc5f0
 
 ## Blocking
+- (none)
 
 ## Polish
-- [Minor] simulation canvas — moving waves can pass over the words "Aurinko" and "ilmakehä" for a moment (as before, the redraw adds a soft glow around waves); no change needed.
+- (none)
 
 ## Checked
-- Delta (sim.js drawing only): extra-fy2-8-c-0-390, c-560-390, c-280-1280, c-420-1280, c-560-1280, koko-360. Shaded atoms, Sun glow, stars, hills, ground and thermometer are all legible. Labels, legend and thermometer ticks read clearly, and the stars avoid the words. The 360 px whole simulation and the controls below it are intact.
+- Delta: "energia megajoulina" corrected to "megajouleina" in the päästökerroin paragraph.
+- Own render of the paragraph at 360 px (preview/ build): correct Finnish, units upright, no overflow.
+- Captures opened: review/shots/fy2-8-theory-1280-2.png and fy2-8-theory-1280-3.png (surrounding theory layout; -3 ends just before the changed sentence).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

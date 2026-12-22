@@ -77,7 +77,7 @@ deliverables are those of brief § 7 and are not repeated; this table adds what 
 | 13 | Writing Science (IV) | Writes the team science article from the scaffold (every student writes one labelled section); Book Club IV; peer review inside the team | MAG article; BC IV | 15/50/10 | The article is shared; no student writes a full report alone |
 | 14 | Science Fiction 2040 (IV) | Uses the Story Planner; writes a short story set in 2040 alone or in a pair; illustrates it simply | MAG story | 15/50/10 | One short story per pair or student, not two per student; illustration may be a sketch |
 | 15 | The Editorial Room (IV) | Fact-checks and peer-reviews with the two checklists; edits headlines, captions and credits; confirms permissions; drafts the final pitch from the Canvas | MAG; MP | 15/50/10 | Final pitch is built from the Canvas; no new slides required beyond one visual |
-| 16 | Transatlantic Space Summit (IV) | Demonstrates the prototype or simulation, pitches (3–5 min), answers questions, gives partner feedback, completes the final survey, self-assessment and reflection; sees how the course links to STEM studies and careers | all | 10/55/10 | Teams pitch in parallel rooms or recorded; careers material is one page of questions |
+| 16 | Transatlantic Space Summit (IV) | Demonstrates the prototype or simulation, pitches (3–5 min), answers questions, gives partner feedback, completes the self-assessment and reflection; sees how the course links to STEM studies and careers; the final survey is homework after the lesson | all | 10/55/10 | Teams pitch in parallel rooms or recorded; careers material is one page of questions |
 
 Lessons 2–3 carry the heaviest scaffolding; independence rises from lesson 6 (brief § 5). Lessons 13–15 are the tightest
 (Section 10).
@@ -124,7 +124,7 @@ Parked: water recycling model (needs verified chemistry and a safe design; not d
 | Suggested experiments | Stairwell or floors series; indoors only | Compare two time points of one area; check against a second source | Static load test with limited safe weights |
 | Data collection | Log at stops of known height; repeat | Download tables or screenshots with source and date | Record load, deflection, mass |
 | Testing criteria | Readings repeatable; heights recorded | Source, date, limitation and one cross-check stated | Frame holds the stated load without breaking; mass within budget |
-| Beginner version | Read two sensors at two heights | Describe one image pair and one graph | Compare two frames by mass and load |
+| Beginner version | Read one sensor at two heights | Describe one image pair and one graph | Compare two frames by mass and load |
 | Advanced | Add radio link or SD logging | Script a simple processing step | Optimise with a design table |
 | Entrepreneurship | A low-cost sensor kit for schools | Who uses the data (farmers, cities) | Cost per kilogram of a small satellite part |
 | Magazine | Science and Research | Technology and Innovation | Technology and Innovation |
@@ -328,7 +328,7 @@ The tightest lessons are 1, 10 and 15; a student who falls behind skips the opti
 
 No grading weights, grade scales or rubric levels are set; this section only gives criteria and where evidence appears **[Q8]**.
 Format: "What good evidence looks like" statements, answered by the student as *yes / not yet* in a short self-assessment after
-lessons 5, 9 and 12 and at the end.
+lessons 12, 14 and 16.
 
 | Dimension (application) | What the student can point to | Evidence and where |
 |---|---|---|
