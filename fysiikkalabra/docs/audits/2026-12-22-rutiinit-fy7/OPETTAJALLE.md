@@ -8,7 +8,7 @@
 2. **Yhdistämisjärjestys.** Haara sisältää generaattorin jaetut muutokset (101.1b ja 103.1). Ne pitää yhdistää mainiin ennen näitä pohjia. *Suositus:* jaetut ensin.
 3. **Protonin nopeus ja tähden lämpötila** vastataan nyt yksiköissä m/s (kymmenpotenssimuoto) ja K, ei Mm/s ja kK. *Suositus:* hyväksy.
 4. **Kaksi virhepalautetta jäi pois** (käämi: kierrosluku puuttuu; nopeusvalitsin: B/E), koska generaattori ei erota niitä toisesta virhearvosta. *Suositus:* hyväksy.
-5. **Hehkuvan kappaleen lämpötila** arvotaan 501 °C:sta alkaen, ja alle 525 °C:ssa "hehkuu näkyvästi" on rajatapaus. *Suositus:* nosta alaraja 550 °C:seen (pieni muutos, vaatii uuden katselmoinnin).
+5. **Hehkuvan kappaleen lämpötila** arvotaan 551 °C:sta alkaen (alaraja nostettu).
 6. **Induktiokuvaaja on sama joka kortilla**, vain kierrosluku vaihtuu. *Suositus:* riittää nyt; lisää kuvaajia myöhemmin, jos oppilaat oppivat arvot ulkoa.
 
 
