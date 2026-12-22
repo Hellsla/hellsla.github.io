@@ -6,10 +6,11 @@ CONTENT-HASH: 1cc7e760b813d144
 
 ## Polish
 - no-f ja no-v: järkevyys vertaa veteen myös etanolitehtävissä.
-- Sama kuva (naru, G) näkyy no-f- ja no-v-tehtävissä, joissa narua ei ole tilanteessa.
+- Sama kuva (naru) näkyy no-f- ja no-v-tehtävissä, joissa narua ei ole tilanteessa.
+- Kuvan G-nuolen kärki leikkautuu alareunassa.
 - Sijoitus on ilman yksiköitä (sääntö 7).
 
 ## Checked
-- Yksi taito (Fn = ρVg), kolmas variantti lisää yhden voimatasapainon.
+- Ei aiempia Blocking-kohtia; muutosten jälkeen ei uusia esteitä.
 - Palautteet kohdistuvat yksikkö-, g- ja voimavirheisiin, vastausta ei anneta.
-- Kolme kieltä yhtäpitävät; noste selitetty fi-easyssä.
+- Kolme kieltä yhtäpitävät.

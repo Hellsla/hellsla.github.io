@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 9906fca414d3693c
+CONTENT-HASH: af896caa0602c395
 
 ## Blocking
 (none)
 
 ## Polish
-- tv-k: tilanne ei sano, että hissi tai lava kiihtyy; sen näkee vain kuvasta. Lisää "Hissi kiihtyy."
-- tv-k: periaatteessa "tukivoima on painoa suurempi" kannattaa perustella vertaamalla N:ää lukuun mg.
-- tv-k: "Hissien kiihtyvyydet" näkyy myös nostolavatehtävissä.
+- tv-k: tilanne ei sano, että hissi tai lava kiihtyy; sen näkee vain kuvasta.
+- tv-k: periaatteen ”tukivoima on painoa suurempi” voisi perustella vertaamalla N:ää lukuun mg.
+- tv-k: ”Hissien kiihtyvyydet” näkyy myös nostolavatehtävissä.
 
 ## Checked
-- Yksi taito (Newtonin II laki pystysuunnassa), suunta ylös/alas ja ratkaisu a:n suhteen.
-- Merkkivirheen ja painon palautteet korjaavat käsitystä antamatta lukua.
-- Kuvien suunnat vastaavat variantteja; kolme kieltä yhtäpitävät.
+- Ei aiempia Blocking-kohtia.
+- Kuvien N-, G- ja a-nuolet vastaavat suuntaa (ylös/alas).
+- Palautteet eivät anna vastausta; kolme kieltä yhtäpitävät.

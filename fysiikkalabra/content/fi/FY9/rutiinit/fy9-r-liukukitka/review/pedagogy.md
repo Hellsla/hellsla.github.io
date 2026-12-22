@@ -1,14 +1,14 @@
-VERDICT: FAIL
-CONTENT-HASH: d6ec9509ba8b6df9
+VERDICT: PASS
+CONTENT-HASH: 12416fd955230898
 
 ## Blocking
-1. lk-f, lk-m ja lk-veto, ratkaisun Vastaus-askel (fi, en, fi-easy): "Annetuissa arvoissa on {{sn}} merkitsevää numeroa" on epätosi: μ:ssa on 2, mutta m:ssä, F:ssä ja g:ssä 3 (esim. μ = 0,20 ja m = 5,00 kg). Opiskelija näkee kolme numeroa ja saa väärän pyöristysperusteen. Käytä muotoa "Epätarkimmassa annetussa luvussa on …" (en: "The least precise given value has …").
+(none)
 
 ## Polish
-- lk-veto: sijoituksessa lukuarvot ovat ilman yksiköitä (sääntö 7: sijoitus yksiköin).
-- lk-f: tilanteen "tasaisella nopeudella" ei vaikuta kitkaan; hyväksyttävä häiriötieto.
+- lk-veto: sijoituksessa lukuarvot ovat ilman yksiköitä (sääntö 7).
+- lk-veto: kuvan tekstivastine ei mainitse kiihtyvyyttä a.
 
 ## Checked
-- Yksi taito (Fμ = μN vaakatasossa), variantit kasvattavat vaativuutta maltillisesti.
-- Palautteet nimeävät virheen eivätkä anna vastausta; voimakuvio ei paljasta lukuja.
-- Kolme kieltä yhtäpitävät, fi-easy lyhyt.
+- Aiempi Blocking korjattu: numeroperustelu on kaikissa varianteissa ja kielissä tosi.
+- Uusi vetokuva: F pidempi kuin Fμ ja a näkyvissä; vakionopeuden kuvassa voimat yhtä pitkät.
+- Palautteet eivät anna vastausta.

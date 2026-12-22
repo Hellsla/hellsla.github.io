@@ -1,21 +1,17 @@
-VERDICT: FAIL
-CONTENT-HASH: 661caf39235e5885
+VERDICT: PASS
+CONTENT-HASH: 14be9aa510d81e87
 
 ## Blocking
-
-1. **A. fi-easy defines uncertainty as error.** se-pros (both contexts) and the se-abs question gloss "absoluuttinen epävarmuus (virheen suuruus)". The solutions repeat it: "kuinka suuri virhe on verrattuna mitattuun pituuteen" (se-pros), "Virhe on pieni" (se-abs), "virheen osuus pituudesta" (se-x). The guardrails keep the terms apart: mittausvirhe is the unknown difference from the true value; mittausepävarmuus is an estimate of how large the error may be. Fix: e.g. "(arvio siitä, kuinka suuri virhe voi olla)", and "epävarmuus" instead of "virhe" in the solutions. fi and en are right.
-2. **A. Impossible table tops in se-x** (plan part 9, science point 3). Context `poyta` gives lengths of 5.0–98 cm: 18 of 150 rows are under 20 cm, 70 under 40 cm (row 0020: 8.7 cm). Fix: add a lower limit to the answer or limit Δx and ε, or change the object.
+- None. Both round 1 items are fixed: fi-easy now explains uncertainty as "arvio siitä, kuinka suuri virhe voi olla" and no longer calls it an error in the solutions; se-x asks for the length of a metal rod (5.0–98 cm), which is possible.
 
 ## Polish
-
-- se-abs `poyta` also starts at 20.0 cm (39 rows under 40 cm).
-- se-abs-ei-prosentteja: the value ε·x lacks both the per cent and the cm → mm conversion. The feedback names only the per cent; following it gives the next error value (cm).
-- se-x-ei-muunnosta: both conversions are missing, so "ja" / "and" fits better than "tai" / "or".
-- se-x reasonableness: the back-calculation gives the stated ε only approximately, because x is rounded to two figures.
+- se-abs `poyta` still starts at 20.0 cm, short for a table top; 60.0 cm as in se-pros would suit.
+- se-abs-ei-prosentteja: the value also lacks cm → mm; the feedback names only the per cent.
+- se-x step 7: the back-calculation gives the stated ε only approximately ("suunnilleen"), because x is rounded.
 
 ## Checked
-
-- All 12 tests recomputed: all match. All 900 rows recomputed with Decimal, round-half-up: answers and error values match. The nearest error value is 22 % from its answer.
-- Formulas, mm/cm conversions and two significant figures for ε are right.
-- se-pros: ε is 0.056–2.9 %, so "a few per cent or less" holds in every row. se-abs: Δx is at most 2 % of x.
-- Figure: x, the ruler and x ± Δx agree with the text and the alt text.
+- All 12 tests and all 900 rows (answer and both error values) recomputed with my own formulas in Decimal: 0 mismatches.
+- `rutiini-hash` the same at the start and the end.
+- Ranges: se-pros 0.056–2.9 %, se-abs 0.40–30 mm, se-x 2.5–98 cm. Step 7 of se-pros ("a few per cent or less") and se-abs holds in every row.
+- Conversions mm/cm and per cent, and two significant figures, are right. se-x-ei-muunnosta now names both conversions.
+- Figure: x, the ruler and x ± Δx agree with the texts.
