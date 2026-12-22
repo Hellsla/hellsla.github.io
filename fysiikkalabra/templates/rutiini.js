@@ -40,7 +40,7 @@
   const say = (s, v) => String(s).replace(/\{\{(\w+)\}\}/g, (m, n) => (v && n in v ? String(v[n]) : m));
   // inline maths is never parted from the punctuation beside it, as on a lesson page (lesson.html flGlueMath, 101.1a): an unbreakable formula goes into one nowrap span with it, a longer one gets word joiners
   const glue = (el) => el.querySelectorAll('.katex').forEach((k) => {
-    if (k.dataset.glued) return; k.dataset.glued = '1';
+    if (k.dataset.glued || k.closest('.eq-chain')) return; k.dataset.glued = '1';   // a calculation row must stay free to wrap
     const bs = k.querySelectorAll(':scope>.katex-html>.base');   // a short formula is not broken after "=" or a multiplication dot
     for (let i = bs.length - 2; i >= 0; i--) {
       let last = bs[i].lastElementChild; while (last && last.classList.contains('mspace')) last = last.previousElementSibling;
