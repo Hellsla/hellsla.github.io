@@ -4,30 +4,94 @@
  "variantit": {
   "voima": {
    "tilanne": {
-    "*": "Kuvaaja esittää jousen varassa värähtelevän punnuksen poikkeamaa. Jousivakio on ${{k}}\\,\\text{N/m}$."
+    "*": "Punnus värähtelee jousen päässä vaakasuoralla, kitkattomalla pinnalla. Kuvaaja esittää punnuksen poikkeamaa. Jousivakio on ${{k}}\\,\\text{N/m}$."
    },
    "kysymys": "Kuinka suuri on jousivoima suurimmillaan?",
    "ratkaisu": [
-    "**Annettu ja kysytty.** Annettu: $k={{k}}\\,\\text{N/m}$, $A={{A}}\\,\\text{cm}$. Kysytty: suurin jousivoima $F$.",
+    "**Annettu ja kysytty.** Annettu: $k={{k}}\\,\\text{N/m}$, $A={{A}}\\,\\text{cm}$. Kysytty: suurin jousivoima $F$",
     "**Periaate.** Jousivoima on suurin, kun poikkeama on suurin eli amplitudi $A$. Se luetaan kuvasta: suurin poikkeama tasapainoasemasta.",
     "**Kaava.** $F=kA$",
-    "**Muunnokset.** Amplitudi metreiksi: $A={{A}}\\,\\text{cm}={{A}}\\cdot10^{-2}\\,\\text{m}$.",
+    "**Muunnokset.** Amplitudi metreiksi: $A={{A}}\\,\\text{cm}={{A}}\\cdot10^{-2}\\,\\text{m}$",
     "**Sijoitus.** $F={{k}}\\,\\text{N/m}\\cdot{{A}}\\cdot10^{-2}\\,\\text{m}$",
     "**Vastaus.** $F={{a}}\\,\\text{N}$. Kuvasta luettu arvo on kahden merkitsevän numeron tarkkuinen, joten vastauksessa on {{sn}} merkitsevää numeroa.",
-    "**Järkevyys.** Muutaman senttimetrin venymä antaa jäykkyyteen nähden pienen voiman."
+    "**Järkevyys.** Jos jousi venyisi metrin, voima olisi newtoneina jousivakion lukuarvo. Amplitudi on vain muutama senttimetri, joten voima on paljon pienempi."
+   ],
+   "kuva_alt": "Poikkeaman x kuvaaja ajan t funktiona: sinikäyrä nollasta kahteen sekuntiin."
+  },
+  "voima-b": {
+   "tilanne": {
+    "*": "Punnus värähtelee jousen päässä vaakasuoralla, kitkattomalla pinnalla. Kuvaaja esittää punnuksen poikkeamaa. Jousivakio on ${{k}}\\,\\text{N/m}$."
+   },
+   "kysymys": "Kuinka suuri on jousivoima suurimmillaan?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $k={{k}}\\,\\text{N/m}$, $A={{A}}\\,\\text{cm}$. Kysytty: suurin jousivoima $F$",
+    "**Periaate.** Jousivoima on suurin, kun poikkeama on suurin eli amplitudi $A$. Se luetaan kuvasta: suurin poikkeama tasapainoasemasta.",
+    "**Kaava.** $F=kA$",
+    "**Muunnokset.** Amplitudi metreiksi: $A={{A}}\\,\\text{cm}={{A}}\\cdot10^{-2}\\,\\text{m}$",
+    "**Sijoitus.** $F={{k}}\\,\\text{N/m}\\cdot{{A}}\\cdot10^{-2}\\,\\text{m}$",
+    "**Vastaus.** $F={{a}}\\,\\text{N}$. Kuvasta luettu arvo on kahden merkitsevän numeron tarkkuinen, joten vastauksessa on {{sn}} merkitsevää numeroa.",
+    "**Järkevyys.** Jos jousi venyisi metrin, voima olisi newtoneina jousivakion lukuarvo. Amplitudi on vain muutama senttimetri, joten voima on paljon pienempi."
+   ],
+   "kuva_alt": "Poikkeaman x kuvaaja ajan t funktiona: sinikäyrä nollasta kahteen sekuntiin."
+  },
+  "voima-c": {
+   "tilanne": {
+    "*": "Punnus värähtelee jousen päässä vaakasuoralla, kitkattomalla pinnalla. Kuvaaja esittää punnuksen poikkeamaa. Jousivakio on ${{k}}\\,\\text{N/m}$."
+   },
+   "kysymys": "Kuinka suuri on jousivoima suurimmillaan?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $k={{k}}\\,\\text{N/m}$, $A={{A}}\\,\\text{cm}$. Kysytty: suurin jousivoima $F$",
+    "**Periaate.** Jousivoima on suurin, kun poikkeama on suurin eli amplitudi $A$. Se luetaan kuvasta: suurin poikkeama tasapainoasemasta.",
+    "**Kaava.** $F=kA$",
+    "**Muunnokset.** Amplitudi metreiksi: $A={{A}}\\,\\text{cm}={{A}}\\cdot10^{-2}\\,\\text{m}$",
+    "**Sijoitus.** $F={{k}}\\,\\text{N/m}\\cdot{{A}}\\cdot10^{-2}\\,\\text{m}$",
+    "**Vastaus.** $F={{a}}\\,\\text{N}$. Kuvasta luettu arvo on kahden merkitsevän numeron tarkkuinen, joten vastauksessa on {{sn}} merkitsevää numeroa.",
+    "**Järkevyys.** Jos jousi venyisi metrin, voima olisi newtoneina jousivakion lukuarvo. Amplitudi on vain muutama senttimetri, joten voima on paljon pienempi."
    ],
    "kuva_alt": "Poikkeaman x kuvaaja ajan t funktiona: sinikäyrä nollasta kahteen sekuntiin."
   },
   "massa": {
    "tilanne": {
-    "*": "Kuvaaja esittää jousen varassa värähtelevän punnuksen poikkeamaa. Jousivakio on ${{k}}\\,\\text{N/m}$."
+    "*": "Punnus värähtelee jousen päässä vaakasuoralla, kitkattomalla pinnalla. Kuvaaja esittää punnuksen poikkeamaa. Jousivakio on ${{k}}\\,\\text{N/m}$."
    },
    "kysymys": "Mikä on punnuksen massa?",
    "ratkaisu": [
-    "**Annettu ja kysytty.** Annettu: $k={{k}}\\,\\text{N/m}$, $T={{T}}\\,\\text{s}$. Kysytty: massa $m$.",
+    "**Annettu ja kysytty.** Annettu: $k={{k}}\\,\\text{N/m}$, $T={{T}}\\,\\text{s}$. Kysytty: massa $m$",
     "**Periaate.** Jaksonaika $T$ on yhden värähdyksen kesto, esimerkiksi huipusta seuraavaan huippuun. Se luetaan kuvasta ja yhdistetään jousivärähtelijän jaksonaikaan.",
-    "**Kaava.** $T=2\\pi\\sqrt{\\dfrac{m}{k}}\\ \\Rightarrow\\ m=\\dfrac{kT^2}{4\\pi^2}$",
-    "**Muunnokset.** Ei tarvita: yksiköt sopivat yhteen.",
+    "**Kaava.** $T=2\\pi\\sqrt{\\dfrac{m}{k}}$, $m=\\dfrac{kT^2}{4\\pi^2}$",
+    "**Muunnokset.** $T=800\\,\\text{ms}={{T}}\\,\\text{s}$",
+    "**Sijoitus.** $m=\\dfrac{ {{k}}\\,\\text{N/m}\\cdot({{T}}\\,\\text{s})^2}{4\\pi^2}$",
+    "**Vastaus.** $m={{a}}\\,\\text{kg}$. Kuvasta luettu arvo on kahden merkitsevän numeron tarkkuinen, joten vastauksessa on {{sn}} merkitsevää numeroa.",
+    "**Järkevyys.** Jäykempi jousi tarvitsee suuremman massan samaan jaksonaikaan."
+   ],
+   "kuva_alt": "Poikkeaman x kuvaaja ajan t funktiona: sinikäyrä nollasta kahteen sekuntiin."
+  },
+  "massa-b": {
+   "tilanne": {
+    "*": "Punnus värähtelee jousen päässä vaakasuoralla, kitkattomalla pinnalla. Kuvaaja esittää punnuksen poikkeamaa. Jousivakio on ${{k}}\\,\\text{N/m}$."
+   },
+   "kysymys": "Mikä on punnuksen massa?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $k={{k}}\\,\\text{N/m}$, $T={{T}}\\,\\text{s}$. Kysytty: massa $m$",
+    "**Periaate.** Jaksonaika $T$ on yhden värähdyksen kesto, esimerkiksi huipusta seuraavaan huippuun. Se luetaan kuvasta ja yhdistetään jousivärähtelijän jaksonaikaan.",
+    "**Kaava.** $T=2\\pi\\sqrt{\\dfrac{m}{k}}$, $m=\\dfrac{kT^2}{4\\pi^2}$",
+    "**Muunnokset.** $T=1200\\,\\text{ms}={{T}}\\,\\text{s}$",
+    "**Sijoitus.** $m=\\dfrac{ {{k}}\\,\\text{N/m}\\cdot({{T}}\\,\\text{s})^2}{4\\pi^2}$",
+    "**Vastaus.** $m={{a}}\\,\\text{kg}$. Kuvasta luettu arvo on kahden merkitsevän numeron tarkkuinen, joten vastauksessa on {{sn}} merkitsevää numeroa.",
+    "**Järkevyys.** Jäykempi jousi tarvitsee suuremman massan samaan jaksonaikaan."
+   ],
+   "kuva_alt": "Poikkeaman x kuvaaja ajan t funktiona: sinikäyrä nollasta kahteen sekuntiin."
+  },
+  "massa-c": {
+   "tilanne": {
+    "*": "Punnus värähtelee jousen päässä vaakasuoralla, kitkattomalla pinnalla. Kuvaaja esittää punnuksen poikkeamaa. Jousivakio on ${{k}}\\,\\text{N/m}$."
+   },
+   "kysymys": "Mikä on punnuksen massa?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $k={{k}}\\,\\text{N/m}$, $T={{T}}\\,\\text{s}$. Kysytty: massa $m$",
+    "**Periaate.** Jaksonaika $T$ on yhden värähdyksen kesto, esimerkiksi huipusta seuraavaan huippuun. Se luetaan kuvasta ja yhdistetään jousivärähtelijän jaksonaikaan.",
+    "**Kaava.** $T=2\\pi\\sqrt{\\dfrac{m}{k}}$, $m=\\dfrac{kT^2}{4\\pi^2}$",
+    "**Muunnokset.** $T=1600\\,\\text{ms}={{T}}\\,\\text{s}$",
     "**Sijoitus.** $m=\\dfrac{ {{k}}\\,\\text{N/m}\\cdot({{T}}\\,\\text{s})^2}{4\\pi^2}$",
     "**Vastaus.** $m={{a}}\\,\\text{kg}$. Kuvasta luettu arvo on kahden merkitsevän numeron tarkkuinen, joten vastauksessa on {{sn}} merkitsevää numeroa.",
     "**Järkevyys.** Jäykempi jousi tarvitsee suuremman massan samaan jaksonaikaan."

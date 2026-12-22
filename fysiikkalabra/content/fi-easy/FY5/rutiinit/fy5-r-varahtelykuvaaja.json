@@ -4,30 +4,94 @@
  "variantit": {
   "voima": {
    "tilanne": {
-    "*": "Kuvassa näkyy, miten punnus värähtelee jousen päässä. Jousivakio (jousen jäykkyys) on ${{k}}\\,\\text{N/m}$."
+    "*": "Punnus värähtelee jousen päässä. Pinta on vaakasuora eikä siinä ole kitkaa. Kuvassa näkyy punnuksen liike. Jousivakio (jousen jäykkyys) on ${{k}}\\,\\text{N/m}$."
    },
    "kysymys": "Kuinka suuri jousivoima on enimmillään?",
    "ratkaisu": [
-    "**Annettu ja kysytty.** Annettu: $k={{k}}\\,\\text{N/m}$, $A={{A}}\\,\\text{cm}$. Kysytty: suurin jousivoima $F$.",
+    "**Annettu ja kysytty.** Annettu: $k={{k}}\\,\\text{N/m}$, $A={{A}}\\,\\text{cm}$. Kysytty: suurin jousivoima $F$",
     "**Periaate.** Jousivoima on suurin, kun punnus on kauimpana keskikohdasta. Tätä etäisyyttä sanotaan amplitudiksi $A$. Lue se kuvasta.",
     "**Kaava.** $F=kA$",
-    "**Muunnokset.** Muunna amplitudi metreiksi: $A={{A}}\\,\\text{cm}={{A}}\\cdot10^{-2}\\,\\text{m}$.",
+    "**Muunnokset.** Muunna amplitudi metreiksi: $A={{A}}\\,\\text{cm}={{A}}\\cdot10^{-2}\\,\\text{m}$",
     "**Laskeminen.** $F={{k}}\\,\\text{N/m}\\cdot{{A}}\\cdot10^{-2}\\,\\text{m}$",
     "**Vastaus.** $F={{a}}\\,\\text{N}$. Kuvasta luetussa arvossa on kaksi merkitsevää numeroa (tarkkuutta kertovaa numeroa). Siksi vastauksessa on {{sn}}.",
-    "**Onko järkevä?** Venymä on vain muutama senttimetri, joten voima on pieni."
+    "**Onko järkevä?** Jos venymä olisi metri, voima olisi $k$ newtonia. Nyt venymä on vain muutama senttimetri, joten voima on paljon pienempi."
+   ],
+   "kuva_alt": "Kuvaaja näyttää punnuksen paikan x eri aikoina t. Käyrä on aaltomainen."
+  },
+  "voima-b": {
+   "tilanne": {
+    "*": "Punnus värähtelee jousen päässä. Pinta on vaakasuora eikä siinä ole kitkaa. Kuvassa näkyy punnuksen liike. Jousivakio (jousen jäykkyys) on ${{k}}\\,\\text{N/m}$."
+   },
+   "kysymys": "Kuinka suuri jousivoima on enimmillään?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $k={{k}}\\,\\text{N/m}$, $A={{A}}\\,\\text{cm}$. Kysytty: suurin jousivoima $F$",
+    "**Periaate.** Jousivoima on suurin, kun punnus on kauimpana keskikohdasta. Tätä etäisyyttä sanotaan amplitudiksi $A$. Lue se kuvasta.",
+    "**Kaava.** $F=kA$",
+    "**Muunnokset.** Muunna amplitudi metreiksi: $A={{A}}\\,\\text{cm}={{A}}\\cdot10^{-2}\\,\\text{m}$",
+    "**Laskeminen.** $F={{k}}\\,\\text{N/m}\\cdot{{A}}\\cdot10^{-2}\\,\\text{m}$",
+    "**Vastaus.** $F={{a}}\\,\\text{N}$. Kuvasta luetussa arvossa on kaksi merkitsevää numeroa (tarkkuutta kertovaa numeroa). Siksi vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Jos venymä olisi metri, voima olisi $k$ newtonia. Nyt venymä on vain muutama senttimetri, joten voima on paljon pienempi."
+   ],
+   "kuva_alt": "Kuvaaja näyttää punnuksen paikan x eri aikoina t. Käyrä on aaltomainen."
+  },
+  "voima-c": {
+   "tilanne": {
+    "*": "Punnus värähtelee jousen päässä. Pinta on vaakasuora eikä siinä ole kitkaa. Kuvassa näkyy punnuksen liike. Jousivakio (jousen jäykkyys) on ${{k}}\\,\\text{N/m}$."
+   },
+   "kysymys": "Kuinka suuri jousivoima on enimmillään?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $k={{k}}\\,\\text{N/m}$, $A={{A}}\\,\\text{cm}$. Kysytty: suurin jousivoima $F$",
+    "**Periaate.** Jousivoima on suurin, kun punnus on kauimpana keskikohdasta. Tätä etäisyyttä sanotaan amplitudiksi $A$. Lue se kuvasta.",
+    "**Kaava.** $F=kA$",
+    "**Muunnokset.** Muunna amplitudi metreiksi: $A={{A}}\\,\\text{cm}={{A}}\\cdot10^{-2}\\,\\text{m}$",
+    "**Laskeminen.** $F={{k}}\\,\\text{N/m}\\cdot{{A}}\\cdot10^{-2}\\,\\text{m}$",
+    "**Vastaus.** $F={{a}}\\,\\text{N}$. Kuvasta luetussa arvossa on kaksi merkitsevää numeroa (tarkkuutta kertovaa numeroa). Siksi vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Jos venymä olisi metri, voima olisi $k$ newtonia. Nyt venymä on vain muutama senttimetri, joten voima on paljon pienempi."
    ],
    "kuva_alt": "Kuvaaja näyttää punnuksen paikan x eri aikoina t. Käyrä on aaltomainen."
   },
   "massa": {
    "tilanne": {
-    "*": "Kuvassa näkyy, miten punnus värähtelee jousen päässä. Jousivakio (jousen jäykkyys) on ${{k}}\\,\\text{N/m}$."
+    "*": "Punnus värähtelee jousen päässä. Pinta on vaakasuora eikä siinä ole kitkaa. Kuvassa näkyy punnuksen liike. Jousivakio (jousen jäykkyys) on ${{k}}\\,\\text{N/m}$."
    },
    "kysymys": "Mikä on punnuksen massa?",
    "ratkaisu": [
-    "**Annettu ja kysytty.** Annettu: $k={{k}}\\,\\text{N/m}$, $T={{T}}\\,\\text{s}$. Kysytty: massa $m$.",
+    "**Annettu ja kysytty.** Annettu: $k={{k}}\\,\\text{N/m}$, $T={{T}}\\,\\text{s}$. Kysytty: massa $m$",
     "**Periaate.** Jaksonaika $T$ on yhden värähdyksen kesto, huipusta seuraavaan huippuun. Lue se kuvasta.",
-    "**Kaava.** $T=2\\pi\\sqrt{\\dfrac{m}{k}}\\ \\Rightarrow\\ m=\\dfrac{kT^2}{4\\pi^2}$",
-    "**Muunnokset.** Muunnoksia ei tarvita. Yksiköt sopivat jo yhteen.",
+    "**Kaava.** $T=2\\pi\\sqrt{\\dfrac{m}{k}}$, $m=\\dfrac{kT^2}{4\\pi^2}$",
+    "**Muunnokset.** $T=800\\,\\text{ms}={{T}}\\,\\text{s}$",
+    "**Laskeminen.** $m=\\dfrac{ {{k}}\\,\\text{N/m}\\cdot({{T}}\\,\\text{s})^2}{4\\pi^2}$",
+    "**Vastaus.** $m={{a}}\\,\\text{kg}$. Kuvasta luetussa arvossa on kaksi merkitsevää numeroa (tarkkuutta kertovaa numeroa). Siksi vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Jäykempi jousi tarvitsee isomman massan, jotta jaksonaika pysyy samana."
+   ],
+   "kuva_alt": "Kuvaaja näyttää punnuksen paikan x eri aikoina t. Käyrä on aaltomainen."
+  },
+  "massa-b": {
+   "tilanne": {
+    "*": "Punnus värähtelee jousen päässä. Pinta on vaakasuora eikä siinä ole kitkaa. Kuvassa näkyy punnuksen liike. Jousivakio (jousen jäykkyys) on ${{k}}\\,\\text{N/m}$."
+   },
+   "kysymys": "Mikä on punnuksen massa?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $k={{k}}\\,\\text{N/m}$, $T={{T}}\\,\\text{s}$. Kysytty: massa $m$",
+    "**Periaate.** Jaksonaika $T$ on yhden värähdyksen kesto, huipusta seuraavaan huippuun. Lue se kuvasta.",
+    "**Kaava.** $T=2\\pi\\sqrt{\\dfrac{m}{k}}$, $m=\\dfrac{kT^2}{4\\pi^2}$",
+    "**Muunnokset.** $T=1200\\,\\text{ms}={{T}}\\,\\text{s}$",
+    "**Laskeminen.** $m=\\dfrac{ {{k}}\\,\\text{N/m}\\cdot({{T}}\\,\\text{s})^2}{4\\pi^2}$",
+    "**Vastaus.** $m={{a}}\\,\\text{kg}$. Kuvasta luetussa arvossa on kaksi merkitsevää numeroa (tarkkuutta kertovaa numeroa). Siksi vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Jäykempi jousi tarvitsee isomman massan, jotta jaksonaika pysyy samana."
+   ],
+   "kuva_alt": "Kuvaaja näyttää punnuksen paikan x eri aikoina t. Käyrä on aaltomainen."
+  },
+  "massa-c": {
+   "tilanne": {
+    "*": "Punnus värähtelee jousen päässä. Pinta on vaakasuora eikä siinä ole kitkaa. Kuvassa näkyy punnuksen liike. Jousivakio (jousen jäykkyys) on ${{k}}\\,\\text{N/m}$."
+   },
+   "kysymys": "Mikä on punnuksen massa?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $k={{k}}\\,\\text{N/m}$, $T={{T}}\\,\\text{s}$. Kysytty: massa $m$",
+    "**Periaate.** Jaksonaika $T$ on yhden värähdyksen kesto, huipusta seuraavaan huippuun. Lue se kuvasta.",
+    "**Kaava.** $T=2\\pi\\sqrt{\\dfrac{m}{k}}$, $m=\\dfrac{kT^2}{4\\pi^2}$",
+    "**Muunnokset.** $T=1600\\,\\text{ms}={{T}}\\,\\text{s}$",
     "**Laskeminen.** $m=\\dfrac{ {{k}}\\,\\text{N/m}\\cdot({{T}}\\,\\text{s})^2}{4\\pi^2}$",
     "**Vastaus.** $m={{a}}\\,\\text{kg}$. Kuvasta luetussa arvossa on kaksi merkitsevää numeroa (tarkkuutta kertovaa numeroa). Siksi vastauksessa on {{sn}}.",
     "**Onko järkevä?** Jäykempi jousi tarvitsee isomman massan, jotta jaksonaika pysyy samana."

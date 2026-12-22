@@ -2,7 +2,7 @@
 
 Tekstit on poimittu sanasta sanaan tiedostoista `content/fi/FY5/rutiinit/`. `{{m}}`, `{{a}}` jne. ovat paikkoja, joihin sivu arpoo luvun (`{{a}}` on vastaus, `{{sn}}` merkitsevien numeroiden määrä). Englanninkieliset ja selkosuomen tekstit noudattavat näitä. Kunkin variantin lopussa on yksi esimerkkirivi vastauksineen; luvut ovat pohjan käsin laskettujen testien ensimmäinen rivi.
 
-Pohjia ei ole vielä katselmoitu (ei katselmointiagentteja ennen 23.12. klo 17), joten ne eivät näy sivulla.
+Ensimmäinen katselmointikierros on tehty ja sen estävät löydökset korjattu; katso [OPETTAJALLE.md](OPETTAJALLE.md).
 
 Tyypit 5 (satelliitti), 7 (jaksonaika) ja 8 (suurin nopeus) sekä tyyppien 4 ja 11 lisävariantit puuttuvat: ne odottavat generaattorin muutoksia.
 
@@ -18,15 +18,55 @@ Tyypit 5 (satelliitti), 7 (jaksonaika) ja 8 (suurin nopeus) sekä tyyppien 4 ja 
 
 Ratkaisu:
 
-1. **Annettu ja kysytty.** Annettu: $\lambda={{lam}}\,\text{m}$, $f={{f}}\,\text{Hz}$. Kysytty: nopeus $v$.
+1. **Annettu ja kysytty.** Annettu: $\lambda={{lam}}\,\text{m}$, $f={{f}}\,\text{Hz}$. Kysytty: nopeus $v$
 2. **Periaate.** Aallonpituus $\lambda$ on kahden peräkkäisen huipun väli. Se luetaan kuvasta ja liitetään taajuuteen aaltoliikkeen perusyhtälöllä.
 3. **Kaava.** $v=f\lambda$
 4. **Muunnokset.** Ei tarvita: yksiköt sopivat yhteen.
 5. **Sijoitus.** $v={{f}}\,\text{Hz}\cdot{{lam}}\,\text{m}$
 6. **Vastaus.** $v={{a}}\,\text{m/s}$. Kuvasta luettu arvo on kahden merkitsevän numeron tarkkuinen, joten vastauksessa on {{sn}} merkitsevää numeroa.
-7. **Järkevyys.** Yksiköt sopivat: $1\,\text{Hz}\cdot1\,\text{m}=1\,\text{m/s}$.
+7. **Järkevyys.** Yksiköt sopivat: $1\,\text{Hz}\cdot1\,\text{m}=1\,\text{m/s}$
 
 **Esimerkki:** f = 3,40 Hz, lam = 1,5 m. **Vastaus: 5,1 m/s.** Virhearvot: puolikas → 2,6, jaettu → 2,3.
+
+### nopeus-b
+
+- Tilanne: Kuvaaja on valokuva narusta, jossa etenee aalto. Aallon taajuus on ${{f}}\,\text{Hz}$.
+- Kysymys: Mikä on aallon nopeus?
+- Kuvan vaihtoehtoinen teksti: Narun poikkeama y paikan x funktiona nollasta neljään metriin: sinikäyrä.
+
+![Narun poikkeama y paikan x funktiona nollasta neljään metriin: sinikäyrä.](../../../assets/pics/fy5/rutiini-valokuva-b.png)
+
+Ratkaisu:
+
+1. **Annettu ja kysytty.** Annettu: $\lambda={{lam}}\,\text{m}$, $f={{f}}\,\text{Hz}$. Kysytty: nopeus $v$
+2. **Periaate.** Aallonpituus $\lambda$ on kahden peräkkäisen huipun väli. Se luetaan kuvasta ja liitetään taajuuteen aaltoliikkeen perusyhtälöllä.
+3. **Kaava.** $v=f\lambda$
+4. **Muunnokset.** Ei tarvita: yksiköt sopivat yhteen.
+5. **Sijoitus.** $v={{f}}\,\text{Hz}\cdot{{lam}}\,\text{m}$
+6. **Vastaus.** $v={{a}}\,\text{m/s}$. Kuvasta luettu arvo on kahden merkitsevän numeron tarkkuinen, joten vastauksessa on {{sn}} merkitsevää numeroa.
+7. **Järkevyys.** Yksiköt sopivat: $1\,\text{Hz}\cdot1\,\text{m}=1\,\text{m/s}$
+
+**Esimerkki:** f = 3,40 Hz, lam = 2,0 m. **Vastaus: 6,8 m/s.** Virhearvot: puolikas → 3,4, jaettu → 1,7.
+
+### nopeus-c
+
+- Tilanne: Kuvaaja on valokuva narusta, jossa etenee aalto. Aallon taajuus on ${{f}}\,\text{Hz}$.
+- Kysymys: Mikä on aallon nopeus?
+- Kuvan vaihtoehtoinen teksti: Narun poikkeama y paikan x funktiona nollasta neljään metriin: sinikäyrä.
+
+![Narun poikkeama y paikan x funktiona nollasta neljään metriin: sinikäyrä.](../../../assets/pics/fy5/rutiini-valokuva-c.png)
+
+Ratkaisu:
+
+1. **Annettu ja kysytty.** Annettu: $\lambda={{lam}}\,\text{m}$, $f={{f}}\,\text{Hz}$. Kysytty: nopeus $v$
+2. **Periaate.** Aallonpituus $\lambda$ on kahden peräkkäisen huipun väli. Se luetaan kuvasta ja liitetään taajuuteen aaltoliikkeen perusyhtälöllä.
+3. **Kaava.** $v=f\lambda$
+4. **Muunnokset.** Ei tarvita: yksiköt sopivat yhteen.
+5. **Sijoitus.** $v={{f}}\,\text{Hz}\cdot{{lam}}\,\text{m}$
+6. **Vastaus.** $v={{a}}\,\text{m/s}$. Kuvasta luettu arvo on kahden merkitsevän numeron tarkkuinen, joten vastauksessa on {{sn}} merkitsevää numeroa.
+7. **Järkevyys.** Yksiköt sopivat: $1\,\text{Hz}\cdot1\,\text{m}=1\,\text{m/s}$
+
+**Esimerkki:** f = 3,40 Hz, lam = 2,5 m. **Vastaus: 8,5 m/s.** Virhearvot: puolikas → 4,3, jaettu → 1,4.
 
 ### taajuus
 
@@ -38,15 +78,55 @@ Ratkaisu:
 
 Ratkaisu:
 
-1. **Annettu ja kysytty.** Annettu: $\lambda={{lam}}\,\text{m}$, $v={{v}}\,\text{m/s}$. Kysytty: taajuus $f$.
+1. **Annettu ja kysytty.** Annettu: $\lambda={{lam}}\,\text{m}$, $v={{v}}\,\text{m/s}$. Kysytty: taajuus $f$
 2. **Periaate.** Aallonpituus $\lambda$ on kahden peräkkäisen huipun väli. Se luetaan kuvasta ja liitetään taajuuteen aaltoliikkeen perusyhtälöllä.
-3. **Kaava.** $v=f\lambda\ \Rightarrow\ f=\dfrac{v}{\lambda}$
+3. **Kaava.** $v=f\lambda$, $f=\dfrac{v}{\lambda}$
 4. **Muunnokset.** Ei tarvita: yksiköt sopivat yhteen.
 5. **Sijoitus.** $f=\dfrac{ {{v}}\,\text{m/s} }{ {{lam}}\,\text{m} }$
 6. **Vastaus.** $f={{a}}\,\text{Hz}$. Kuvasta luettu arvo on kahden merkitsevän numeron tarkkuinen, joten vastauksessa on {{sn}} merkitsevää numeroa.
-7. **Järkevyys.** Yksiköt sopivat: $1\,\text{Hz}\cdot1\,\text{m}=1\,\text{m/s}$.
+7. **Järkevyys.** Yksiköt sopivat: $(1\,\text{m/s}):(1\,\text{m})=1\,\text{Hz}$
 
 **Esimerkki:** v = 4,20 m/s, lam = 1,5 m. **Vastaus: 2,8 Hz.** Virhearvot: puolikas → 5,6, kerrottu → 6,3.
+
+### taajuus-b
+
+- Tilanne: Kuvaaja on valokuva narusta, jossa etenee aalto. Aallon nopeus on ${{v}}\,\text{m/s}$.
+- Kysymys: Mikä on aallon taajuus?
+- Kuvan vaihtoehtoinen teksti: Narun poikkeama y paikan x funktiona nollasta neljään metriin: sinikäyrä.
+
+![Narun poikkeama y paikan x funktiona nollasta neljään metriin: sinikäyrä.](../../../assets/pics/fy5/rutiini-valokuva-b.png)
+
+Ratkaisu:
+
+1. **Annettu ja kysytty.** Annettu: $\lambda={{lam}}\,\text{m}$, $v={{v}}\,\text{m/s}$. Kysytty: taajuus $f$
+2. **Periaate.** Aallonpituus $\lambda$ on kahden peräkkäisen huipun väli. Se luetaan kuvasta ja liitetään taajuuteen aaltoliikkeen perusyhtälöllä.
+3. **Kaava.** $v=f\lambda$, $f=\dfrac{v}{\lambda}$
+4. **Muunnokset.** Ei tarvita: yksiköt sopivat yhteen.
+5. **Sijoitus.** $f=\dfrac{ {{v}}\,\text{m/s} }{ {{lam}}\,\text{m} }$
+6. **Vastaus.** $f={{a}}\,\text{Hz}$. Kuvasta luettu arvo on kahden merkitsevän numeron tarkkuinen, joten vastauksessa on {{sn}} merkitsevää numeroa.
+7. **Järkevyys.** Yksiköt sopivat: $(1\,\text{m/s}):(1\,\text{m})=1\,\text{Hz}$
+
+**Esimerkki:** v = 4,20 m/s, lam = 2,0 m. **Vastaus: 2,1 Hz.** Virhearvot: puolikas → 4,2, kerrottu → 8,4.
+
+### taajuus-c
+
+- Tilanne: Kuvaaja on valokuva narusta, jossa etenee aalto. Aallon nopeus on ${{v}}\,\text{m/s}$.
+- Kysymys: Mikä on aallon taajuus?
+- Kuvan vaihtoehtoinen teksti: Narun poikkeama y paikan x funktiona nollasta neljään metriin: sinikäyrä.
+
+![Narun poikkeama y paikan x funktiona nollasta neljään metriin: sinikäyrä.](../../../assets/pics/fy5/rutiini-valokuva-c.png)
+
+Ratkaisu:
+
+1. **Annettu ja kysytty.** Annettu: $\lambda={{lam}}\,\text{m}$, $v={{v}}\,\text{m/s}$. Kysytty: taajuus $f$
+2. **Periaate.** Aallonpituus $\lambda$ on kahden peräkkäisen huipun väli. Se luetaan kuvasta ja liitetään taajuuteen aaltoliikkeen perusyhtälöllä.
+3. **Kaava.** $v=f\lambda$, $f=\dfrac{v}{\lambda}$
+4. **Muunnokset.** Ei tarvita: yksiköt sopivat yhteen.
+5. **Sijoitus.** $f=\dfrac{ {{v}}\,\text{m/s} }{ {{lam}}\,\text{m} }$
+6. **Vastaus.** $f={{a}}\,\text{Hz}$. Kuvasta luettu arvo on kahden merkitsevän numeron tarkkuinen, joten vastauksessa on {{sn}} merkitsevää numeroa.
+7. **Järkevyys.** Yksiköt sopivat: $(1\,\text{m/s}):(1\,\text{m})=1\,\text{Hz}$
+
+**Esimerkki:** v = 4,20 m/s, lam = 2,5 m. **Vastaus: 1,7 Hz.** Virhearvot: puolikas → 3,4, kerrottu → 11.
 
 ### Palautteet tyypillisiin virheisiin
 
@@ -63,12 +143,12 @@ Ratkaisu:
 
 Ratkaisu:
 
-1. **Annettu ja kysytty.** Annettu: $m_1={{m1}}\,\text{kg}$, $m_2={{m2}}\,\text{kg}$, $r={{r}}\,\text{cm}$, $\gamma=6{,}674\cdot10^{-11}\,\text{N}\cdot\text{m}^2/\text{kg}^2$. Kysytty: gravitaatiovoima $F$.
+1. **Annettu ja kysytty.** Annettu: $m_1={{m1}}\,\text{kg}$, $m_2={{m2}}\,\text{kg}$, $r={{r}}\,\text{cm}$. Kysytty: gravitaatiovoima $F$
 2. **Periaate.** Gravitaatiolaki: kaksi kappaletta vetää toisiaan voimalla, joka heikkenee etäisyyden neliössä. Pallon etäisyys mitataan keskipisteestä.
-3. **Kaava.** $F=\gamma\dfrac{m_1m_2}{r^2}$
-4. **Muunnokset.** Etäisyys metreiksi: $r={{r}}\,\text{cm}={{r}}\cdot10^{-2}\,\text{m}$.
+3. **Kaava.** $F=\gamma\dfrac{m_1m_2}{r^2}$, $\gamma=6{,}674\cdot10^{-11}\,\text{N}\cdot\text{m}^2/\text{kg}^2$
+4. **Muunnokset.** Lopussa $1\,\text{nN}=10^{-9}\,\text{N}$. Etäisyys metreiksi: $r={{r}}\,\text{cm}={{r}}\cdot10^{-2}\,\text{m}$
 5. **Sijoitus.** $F=6{,}674\cdot10^{-11}\,\dfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2}\cdot\dfrac{ {{m1}}\,\text{kg}\cdot{{m2}}\,\text{kg} }{({{r}}\cdot10^{-2}\,\text{m})^2}$
-6. **Vastaus.** $F={{a}}\,\text{nN}$ ($1\,\text{nN}=10^{-9}\,\text{N}$). Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
+6. **Vastaus.** $F={{a}}\,\text{nN}$. Epätarkimmassa annetussa arvossa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
 7. **Järkevyys.** Voima on hyvin pieni, kuten tavallisten kappaleiden välillä pitääkin.
 
 **Esimerkki:** G = 66,74 pN*m^2/kg^2, m1 = 158 kg, m2 = 0,730 kg, r = 23,0 cm. **Vastaus: 146 nN.** Virhearvot: ei-neliota → 33,5, cm → 0,0146.
@@ -90,12 +170,12 @@ Ratkaisu:
 
 Ratkaisu:
 
-1. **Annettu ja kysytty.** Annettu: $P={{P}}\,\text{W}$, $r={{r}}\,\text{m}$. Kysytty: intensiteetti $I$.
-2. **Periaate.** Teho jakautuu pallon pinnalle, jonka säde on $r$. Pallon pinta-ala on $4\pi r^2$.
-3. **Kaava.** $I=\dfrac{P}{A}=\dfrac{P}{4\pi r^2}$
-4. **Muunnokset.** Ei tarvita: yksiköt sopivat yhteen.
+1. **Annettu ja kysytty.** Annettu: $P={{P}}\,\text{W}$, $r={{r}}\,\text{m}$. Kysytty: intensiteetti $I$
+2. **Periaate.** Teho jakautuu pallon pinnalle, jonka säde on $r$. Pallon pinta-ala on $4\pi r^2$
+3. **Kaava.** $I=\dfrac{P}{4\pi r^2}$
+4. **Muunnokset.** Vastaus annetaan milliwatteina: $1\,\text{W}=1000\,\text{mW}$
 5. **Sijoitus.** $I=\dfrac{ {{P}}\,\text{W} }{4\pi\cdot({{r}}\,\text{m})^2}$
-6. **Vastaus.** $I={{a}}\,\text{mW/m}^2$ ($1\,\text{mW}=10^{-3}\,\text{W}$). Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
+6. **Vastaus.** $I={{a}}\,\text{mW/m}^2$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
 7. **Järkevyys.** Kun etäisyys kaksinkertaistuu, intensiteetti pienenee neljäsosaan.
 
 **Esimerkki:** P = 0,250 W, r = 8,00 m. **Vastaus: 0,311 mW/m^2.** Virhearvot: ympyra → 1,24, ei-neliota → 2,49.
@@ -109,38 +189,38 @@ Ratkaisu:
 
 ### ultraaani
 
-- Tilanne: Ultraäänipulssin kaiku palaa anturiin ${{t}}\,\mu\text{s}$ kuluttua lähettämisestä. Äänen nopeus on ${{v}}\,\text{km/s}$.
-- Kysymys: Kuinka syvällä rajapinta on?
+- Tilanne: Ultraäänipulssin kaiku palaa luun pinnasta anturiin ${{t}}\,\mu\text{s}$ kuluttua lähettämisestä. Äänen nopeus on ${{v}}\,\text{km/s}$.
+- Kysymys: Kuinka syvällä luun pinta on?
 - Kuvan vaihtoehtoinen teksti: Ultraäänianturi ihon päällä: pulssi etenee alas ja kaiku palaa kudosten rajapinnoilta.
 
 ![Ultraäänianturi ihon päällä: pulssi etenee alas ja kaiku palaa kudosten rajapinnoilta.](../../../assets/pics/fy5/rutiini-kaiku.png)
 
 Ratkaisu:
 
-1. **Annettu ja kysytty.** Annettu: $t={{t}}\,\mu\text{s}$, $v={{v}}\,\text{km/s}$. Kysytty: etäisyys $d$.
-2. **Periaate.** Ääni kulkee kohteeseen ja takaisin, joten ajassa $t$ se kulkee matkan $2d$.
-3. **Kaava.** $2d=vt\ \Rightarrow\ d=\dfrac{vt}{2}$
-4. **Muunnokset.** $1\,\mu\text{s}=10^{-6}\,\text{s}$ ja $1\,\text{km/s}=1000\,\text{m/s}$.
-5. **Sijoitus.** $d=\dfrac{ {{v}}\,\text{km/s}\cdot{{t}}\,\mu\text{s} }{2}$
-6. **Vastaus.** $d={{a}}\,\text{cm}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
-7. **Järkevyys.** Etäisyys on puolet matkasta, jonka ääni ehtii kulkea ajassa $t$.
+1. **Annettu ja kysytty.** Annettu: $t={{t}}\,\mu\text{s}$, $v={{v}}\,\text{km/s}$. Kysytty: etäisyys $d$
+2. **Periaate.** Ääni kulkee kohteeseen ja takaisin, joten ajassa $t$ se kulkee matkan $2d$
+3. **Kaava.** $2d=vt$, $d=\dfrac{vt}{2}$
+4. **Muunnokset.** $1\,\text{km/s}=1000\,\text{m/s}$, $1\,\mu\text{s}=10^{-6}\,\text{s}$, $1\,\text{m}=100\,\text{cm}$
+5. **Sijoitus.** $d=\dfrac{ {{v}}\cdot10^3\,\text{m/s}\cdot{{t}}\cdot10^{-6}\,\text{s} }{2}$
+6. **Vastaus.** $d={{a}}\,\text{cm}$. Epätarkimmassa annetussa arvossa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
+7. **Järkevyys.** Etäisyys on puolet matkasta, jonka ääni ehtii kulkea ajassa $t$
 
 **Esimerkki:** v = 1,540 km/s, t = 48,0 µs. **Vastaus: 3,70 cm.** Virhearvot: ei-puolitettu → 7,39.
 
 ### luotain
 
-- Tilanne: Kaikuluotaimen äänipulssin kaiku palaa merenpohjasta ${{t}}\,\text{ms}$ kuluttua lähettämisestä. Äänen nopeus on ${{v}}\,\text{km/s}$.
+- Tilanne: Veden pinnalla olevan kaikuluotaimen äänipulssin kaiku palaa merenpohjasta ${{t}}\,\text{ms}$ kuluttua lähettämisestä. Äänen nopeus on ${{v}}\,\text{km/s}$.
 - Kysymys: Kuinka syvä meri on siinä kohdassa?
 
 Ratkaisu:
 
-1. **Annettu ja kysytty.** Annettu: $t={{t}}\,\text{ms}$, $v={{v}}\,\text{km/s}$. Kysytty: etäisyys $d$.
-2. **Periaate.** Ääni kulkee kohteeseen ja takaisin, joten ajassa $t$ se kulkee matkan $2d$.
-3. **Kaava.** $2d=vt\ \Rightarrow\ d=\dfrac{vt}{2}$
-4. **Muunnokset.** $1\,\text{ms}=10^{-3}\,\text{s}$ ja $1\,\text{km/s}=1000\,\text{m/s}$.
-5. **Sijoitus.** $d=\dfrac{ {{v}}\,\text{km/s}\cdot{{t}}\,\text{ms} }{2}$
-6. **Vastaus.** $d={{a}}\,\text{m}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
-7. **Järkevyys.** Etäisyys on puolet matkasta, jonka ääni ehtii kulkea ajassa $t$.
+1. **Annettu ja kysytty.** Annettu: $t={{t}}\,\text{ms}$, $v={{v}}\,\text{km/s}$. Kysytty: etäisyys $d$
+2. **Periaate.** Ääni kulkee kohteeseen ja takaisin, joten ajassa $t$ se kulkee matkan $2d$
+3. **Kaava.** $2d=vt$, $d=\dfrac{vt}{2}$
+4. **Muunnokset.** $1\,\text{km/s}=1000\,\text{m/s}$, $1\,\text{ms}=10^{-3}\,\text{s}$
+5. **Sijoitus.** $d=\dfrac{ {{v}}\cdot10^3\,\text{m/s}\cdot{{t}}\cdot10^{-3}\,\text{s} }{2}$
+6. **Vastaus.** $d={{a}}\,\text{m}$. Epätarkimmassa annetussa arvossa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
+7. **Järkevyys.** Etäisyys on puolet matkasta, jonka ääni ehtii kulkea ajassa $t$
 
 **Esimerkki:** v = 1,480 km/s, t = 46,0 ms. **Vastaus: 34,0 m.** Virhearvot: ei-puolitettu → 68,1.
 
@@ -151,13 +231,13 @@ Ratkaisu:
 
 Ratkaisu:
 
-1. **Annettu ja kysytty.** Annettu: $t={{t}}\,\text{ms}$, $v={{v}}\,\text{m/s}$. Kysytty: etäisyys $d$.
-2. **Periaate.** Ääni kulkee kohteeseen ja takaisin, joten ajassa $t$ se kulkee matkan $2d$.
-3. **Kaava.** $2d=vt\ \Rightarrow\ d=\dfrac{vt}{2}$
-4. **Muunnokset.** $1\,\text{ms}=10^{-3}\,\text{s}$.
-5. **Sijoitus.** $d=\dfrac{ {{v}}\,\text{m/s}\cdot{{t}}\,\text{ms} }{2}$
+1. **Annettu ja kysytty.** Annettu: $t={{t}}\,\text{ms}$, $v={{v}}\,\text{m/s}$. Kysytty: etäisyys $d$
+2. **Periaate.** Ääni kulkee kohteeseen ja takaisin, joten ajassa $t$ se kulkee matkan $2d$
+3. **Kaava.** $2d=vt$, $d=\dfrac{vt}{2}$
+4. **Muunnokset.** $1\,\text{ms}=10^{-3}\,\text{s}$
+5. **Sijoitus.** $d=\dfrac{ {{v}}\,\text{m/s}\cdot{{t}}\cdot10^{-3}\,\text{s} }{2}$
 6. **Vastaus.** $d={{a}}\,\text{m}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
-7. **Järkevyys.** Etäisyys on puolet matkasta, jonka ääni ehtii kulkea ajassa $t$.
+7. **Järkevyys.** Etäisyys on puolet matkasta, jonka ääni ehtii kulkea ajassa $t$
 
 **Esimerkki:** v = 343 m/s, t = 18,0 ms. **Vastaus: 3,09 m.** Virhearvot: ei-puolitettu → 6,17.
 
@@ -170,40 +250,40 @@ Ratkaisu:
 ### notko
 
 - Tilanne: Auton massa on ${{m}}\,\text{t}$. Se ajaa nopeudella ${{v}}\,\text{m/s}$ notkon pohjan kautta. Tien kaarevuussäde siinä kohdassa on ${{r}}\,\text{m}$.
-- Kysymys: Kuinka suuri on tien auton kohdistama tukivoima?
+- Kysymys: Kuinka suuri on tien autoon kohdistama tukivoima?
 - Kuvan vaihtoehtoinen teksti: Auto notkon pohjalla.
 
 ![Auto notkon pohjalla.](../../../assets/pics/fy5/rutiini-nyppyla-notko.png)
 
 Ratkaisu:
 
-1. **Annettu ja kysytty.** Annettu: $m={{m}}\,\text{t}$, $v={{v}}\,\text{m/s}$, $r={{r}}\,\text{m}$. Kysytty: tukivoima $N$.
-2. **Periaate.** Notkossa ympyräradan keskipiste on auton yläpuolella, joten kiihtyvyys osoittaa ylös ja $N-mg=m\dfrac{v^2}{r}$.
+1. **Annettu ja kysytty.** Annettu: $m={{m}}\,\text{t}$, $v={{v}}\,\text{m/s}$, $r={{r}}\,\text{m}$. Kysytty: tukivoima $N$
+2. **Periaate.** Notkossa ympyräradan keskipiste on auton yläpuolella, joten kiihtyvyys osoittaa ylös ja $N-mg=m\dfrac{v^2}{r}$
 3. **Kaava.** $N=m\left(g+\dfrac{v^2}{r}\right)$
 4. **Muunnokset.** $1\,\text{t}=1000\,\text{kg}$, joten voima saadaan suoraan kilonewtoneina.
 5. **Sijoitus.** $\begin{aligned}&N={{m}}\cdot10^3\,\text{kg}\cdot\bigg(9{,}81\,\text{m/s}^2\\&\qquad+\dfrac{({{v}}\,\text{m/s})^2}{ {{r}}\,\text{m} }\bigg)\end{aligned}$
 6. **Vastaus.** $N={{a}}\,\text{kN}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
-7. **Järkevyys.** Notkossa tukivoima on suurempi kuin paino $mg$.
+7. **Järkevyys.** Notkossa tukivoima on suurempi kuin paino $mg$
 
 **Esimerkki:** m = 1,25 t, g = 9,81 m/s^2, v = 15,0 m/s, r = 45,0 m. **Vastaus: 18,5 kN.** Virhearvot: etumerkki → 6,01, vain-paino → 12,3.
 
 ### huippu
 
 - Tilanne: Auton massa on ${{m}}\,\text{t}$. Se ajaa nopeudella ${{v}}\,\text{m/s}$ nyppylän huipun kautta. Tien kaarevuussäde siinä kohdassa on ${{r}}\,\text{m}$.
-- Kysymys: Kuinka suuri on tien auton kohdistama tukivoima?
+- Kysymys: Kuinka suuri on tien autoon kohdistama tukivoima?
 - Kuvan vaihtoehtoinen teksti: Auto nyppylän huipulla.
 
 ![Auto nyppylän huipulla.](../../../assets/pics/fy5/rutiini-nyppyla-huippu.png)
 
 Ratkaisu:
 
-1. **Annettu ja kysytty.** Annettu: $m={{m}}\,\text{t}$, $v={{v}}\,\text{m/s}$, $r={{r}}\,\text{m}$. Kysytty: tukivoima $N$.
-2. **Periaate.** Huipulla ympyräradan keskipiste on auton alapuolella, joten kiihtyvyys osoittaa alas ja $mg-N=m\dfrac{v^2}{r}$.
+1. **Annettu ja kysytty.** Annettu: $m={{m}}\,\text{t}$, $v={{v}}\,\text{m/s}$, $r={{r}}\,\text{m}$. Kysytty: tukivoima $N$
+2. **Periaate.** Huipulla ympyräradan keskipiste on auton alapuolella, joten kiihtyvyys osoittaa alas ja $mg-N=m\dfrac{v^2}{r}$
 3. **Kaava.** $N=m\left(g-\dfrac{v^2}{r}\right)$
 4. **Muunnokset.** $1\,\text{t}=1000\,\text{kg}$, joten voima saadaan suoraan kilonewtoneina.
 5. **Sijoitus.** $\begin{aligned}&N={{m}}\cdot10^3\,\text{kg}\cdot\bigg(9{,}81\,\text{m/s}^2\\&\qquad-\dfrac{({{v}}\,\text{m/s})^2}{ {{r}}\,\text{m} }\bigg)\end{aligned}$
 6. **Vastaus.** $N={{a}}\,\text{kN}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
-7. **Järkevyys.** Huipulla tukivoima on pienempi kuin paino $mg$.
+7. **Järkevyys.** Huipulla tukivoima on pienempi kuin paino $mg$
 
 **Esimerkki:** m = 1,25 t, g = 9,81 m/s^2, v = 15,0 m/s, r = 45,0 m. **Vastaus: 6,01 kN.** Virhearvot: etumerkki → 18,5, vain-paino → 12,3.
 
@@ -267,13 +347,13 @@ Ratkaisu:
 
 Ratkaisu:
 
-1. **Annettu ja kysytty.** Annettu: $L={{L}}\,\text{m}$, $v={{v}}\,\text{m/s}$. Kysytty: taajuus $f$.
+1. **Annettu ja kysytty.** Annettu: $L={{L}}\,\text{m}$, $v={{v}}\,\text{m/s}$. Kysytty: taajuus $f$
 2. **Periaate.** Kuvassa on kaksi kupua, ja jokainen kupu on puoli aallonpituutta. Kielen päät ovat solmuja.
-3. **Kaava.** $L=2\cdot\dfrac{\lambda}{2},\quad f=\dfrac{v}{\lambda}\ \Rightarrow\ f=\dfrac{2v}{2L}$
+3. **Kaava.** $L=2\cdot\dfrac{\lambda}{2}$, $f=\dfrac{v}{\lambda}$, $f=\dfrac{v}{L}$
 4. **Muunnokset.** Ei tarvita: yksiköt sopivat yhteen.
-5. **Sijoitus.** $f=\dfrac{2\cdot{{v}}\,\text{m/s} }{2\cdot{{L}}\,\text{m} }$
+5. **Sijoitus.** $f=\dfrac{ {{v}}\,\text{m/s} }{ {{L}}\,\text{m} }$
 6. **Vastaus.** $f={{a}}\,\text{Hz}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
-7. **Järkevyys.** Taajuus on 2-kertainen perustaajuuteen $v/(2L)$ verrattuna.
+7. **Järkevyys.** Taajuus on kaksinkertainen perustaajuuteen $v/(2L)$ verrattuna.
 
 **Esimerkki:** L = 0,650 m, v = 285 m/s. **Vastaus: 438 Hz.** Virhearvot: perustaajuus → 219, lambda → 877.
 
@@ -287,15 +367,35 @@ Ratkaisu:
 
 Ratkaisu:
 
-1. **Annettu ja kysytty.** Annettu: $L={{L}}\,\text{m}$, $v={{v}}\,\text{m/s}$. Kysytty: taajuus $f$.
+1. **Annettu ja kysytty.** Annettu: $L={{L}}\,\text{m}$, $v={{v}}\,\text{m/s}$. Kysytty: taajuus $f$
 2. **Periaate.** Kuvassa on kolme kupua, ja jokainen kupu on puoli aallonpituutta. Kielen päät ovat solmuja.
-3. **Kaava.** $L=3\cdot\dfrac{\lambda}{2},\quad f=\dfrac{v}{\lambda}\ \Rightarrow\ f=\dfrac{3v}{2L}$
+3. **Kaava.** $L=3\cdot\dfrac{\lambda}{2}$, $f=\dfrac{v}{\lambda}$, $f=\dfrac{3v}{2L}$
 4. **Muunnokset.** Ei tarvita: yksiköt sopivat yhteen.
 5. **Sijoitus.** $f=\dfrac{3\cdot{{v}}\,\text{m/s} }{2\cdot{{L}}\,\text{m} }$
 6. **Vastaus.** $f={{a}}\,\text{Hz}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
-7. **Järkevyys.** Taajuus on 3-kertainen perustaajuuteen $v/(2L)$ verrattuna.
+7. **Järkevyys.** Taajuus on kolminkertainen perustaajuuteen $v/(2L)$ verrattuna.
 
 **Esimerkki:** L = 0,650 m, v = 285 m/s. **Vastaus: 658 Hz.** Virhearvot: perustaajuus → 219, lambda → 1320.
+
+### kupua4
+
+- Tilanne: Kahdesta päästä kiinnitetyn kielen pituus on ${{L}}\,\text{m}$. Aallon nopeus kielessä on ${{v}}\,\text{m/s}$, ja kieli värähtelee kuvan mukaisesti.
+- Kysymys: Mikä on värähtelyn taajuus?
+- Kuvan vaihtoehtoinen teksti: Seisova aalto kielessä, jonka pituus on L: neljä kupua.
+
+![Seisova aalto kielessä, jonka pituus on L: neljä kupua.](../../../assets/pics/fy5/rutiini-kieli4.png)
+
+Ratkaisu:
+
+1. **Annettu ja kysytty.** Annettu: $L={{L}}\,\text{m}$, $v={{v}}\,\text{m/s}$. Kysytty: taajuus $f$
+2. **Periaate.** Kuvassa on neljä kupua, ja jokainen kupu on puoli aallonpituutta. Kielen päät ovat solmuja.
+3. **Kaava.** $L=4\cdot\dfrac{\lambda}{2}$, $f=\dfrac{v}{\lambda}$, $f=\dfrac{2v}{L}$
+4. **Muunnokset.** Ei tarvita: yksiköt sopivat yhteen.
+5. **Sijoitus.** $f=\dfrac{2\cdot{{v}}\,\text{m/s} }{ {{L}}\,\text{m} }$
+6. **Vastaus.** $f={{a}}\,\text{Hz}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
+7. **Järkevyys.** Taajuus on nelinkertainen perustaajuuteen $v/(2L)$ verrattuna.
+
+**Esimerkki:** L = 0,650 m, v = 285 m/s. **Vastaus: 877 Hz.** Virhearvot: perustaajuus → 219, lambda → 1750.
 
 ### Palautteet tyypillisiin virheisiin
 
@@ -306,7 +406,7 @@ Ratkaisu:
 
 ### tuki1
 
-- Tilanne: Tasa-aineinen lankku, jonka massa on ${{m}}\,\text{kg}$, on kahden tuen varassa. Tuki 1 on ${{r1}}\,\text{m}$ ja tuki 2 ${{r2}}\,\text{m}$ päässä lankun painopisteestä.
+- Tilanne: Tasa-aineinen lankku, jonka massa on ${{m}}\,\text{kg}$, on kahden tuen varassa. Tuet ovat painopisteen eri puolilla. Tuki 1 on ${{r1}}\,\text{m}$ ja tuki 2 ${{r2}}\,\text{m}$ päässä lankun painopisteestä.
 - Kysymys: Kuinka suuri on tuen 1 tukivoima?
 - Kuvan vaihtoehtoinen teksti: Lankku kahden tuen varassa: paino painopisteessä, tukivoimat tukien kohdalla ja etäisyydet r1 ja r2.
 
@@ -314,9 +414,9 @@ Ratkaisu:
 
 Ratkaisu:
 
-1. **Annettu ja kysytty.** Annettu: $m={{m}}\,\text{kg}$, $r_1={{r1}}\,\text{m}$, $r_2={{r2}}\,\text{m}$. Kysytty: tukivoima $N_1$.
+1. **Annettu ja kysytty.** Annettu: $m={{m}}\,\text{kg}$, $r_1={{r1}}\,\text{m}$, $r_2={{r2}}\,\text{m}$. Kysytty: tukivoima $N_1$
 2. **Periaate.** Lankku on levossa, joten momenttien summa on nolla minkä tahansa pisteen suhteen. Kun momentit lasketaan tuen 2 suhteen, tuen 2 voima jää pois yhtälöstä.
-3. **Kaava.** $N_1(r_1+r_2)=mg\,r_2\ \Rightarrow\ N_1=\dfrac{mg\,r_2}{r_1+r_2}$
+3. **Kaava.** $N_1(r_1+r_2)=mg\,r_2$, $N_1=\dfrac{mg\,r_2}{r_1+r_2}$
 4. **Muunnokset.** Ei tarvita: yksiköt sopivat yhteen.
 5. **Sijoitus.** $N_1=\dfrac{ {{m}}\,\text{kg}\cdot9{,}81\,\text{m/s}^2\cdot{{r2}}\,\text{m} }{ {{r1}}\,\text{m}+{{r2}}\,\text{m} }$
 6. **Vastaus.** $N_1={{a}}\,\text{N}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
@@ -326,7 +426,7 @@ Ratkaisu:
 
 ### tuki2
 
-- Tilanne: Tasa-aineinen lankku, jonka massa on ${{m}}\,\text{kg}$, on kahden tuen varassa. Tuki 1 on ${{r1}}\,\text{m}$ ja tuki 2 ${{r2}}\,\text{m}$ päässä lankun painopisteestä.
+- Tilanne: Tasa-aineinen lankku, jonka massa on ${{m}}\,\text{kg}$, on kahden tuen varassa. Tuet ovat painopisteen eri puolilla. Tuki 1 on ${{r1}}\,\text{m}$ ja tuki 2 ${{r2}}\,\text{m}$ päässä lankun painopisteestä.
 - Kysymys: Kuinka suuri on tuen 2 tukivoima?
 - Kuvan vaihtoehtoinen teksti: Lankku kahden tuen varassa: paino painopisteessä, tukivoimat tukien kohdalla ja etäisyydet r1 ja r2.
 
@@ -334,9 +434,9 @@ Ratkaisu:
 
 Ratkaisu:
 
-1. **Annettu ja kysytty.** Annettu: $m={{m}}\,\text{kg}$, $r_1={{r1}}\,\text{m}$, $r_2={{r2}}\,\text{m}$. Kysytty: tukivoima $N_2$.
+1. **Annettu ja kysytty.** Annettu: $m={{m}}\,\text{kg}$, $r_1={{r1}}\,\text{m}$, $r_2={{r2}}\,\text{m}$. Kysytty: tukivoima $N_2$
 2. **Periaate.** Lankku on levossa, joten momenttien summa on nolla minkä tahansa pisteen suhteen. Kun momentit lasketaan tuen 1 suhteen, tuen 1 voima jää pois yhtälöstä.
-3. **Kaava.** $N_2(r_1+r_2)=mg\,r_1\ \Rightarrow\ N_2=\dfrac{mg\,r_1}{r_1+r_2}$
+3. **Kaava.** $N_2(r_1+r_2)=mg\,r_1$, $N_2=\dfrac{mg\,r_1}{r_1+r_2}$
 4. **Muunnokset.** Ei tarvita: yksiköt sopivat yhteen.
 5. **Sijoitus.** $N_2=\dfrac{ {{m}}\,\text{kg}\cdot9{,}81\,\text{m/s}^2\cdot{{r1}}\,\text{m} }{ {{r1}}\,\text{m}+{{r2}}\,\text{m} }$
 6. **Vastaus.** $N_2={{a}}\,\text{N}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
@@ -353,7 +453,7 @@ Ratkaisu:
 
 ### voima
 
-- Tilanne: Kuvaaja esittää jousen varassa värähtelevän punnuksen poikkeamaa. Jousivakio on ${{k}}\,\text{N/m}$.
+- Tilanne: Punnus värähtelee jousen päässä vaakasuoralla, kitkattomalla pinnalla. Kuvaaja esittää punnuksen poikkeamaa. Jousivakio on ${{k}}\,\text{N/m}$.
 - Kysymys: Kuinka suuri on jousivoima suurimmillaan?
 - Kuvan vaihtoehtoinen teksti: Poikkeaman x kuvaaja ajan t funktiona: sinikäyrä nollasta kahteen sekuntiin.
 
@@ -361,19 +461,59 @@ Ratkaisu:
 
 Ratkaisu:
 
-1. **Annettu ja kysytty.** Annettu: $k={{k}}\,\text{N/m}$, $A={{A}}\,\text{cm}$. Kysytty: suurin jousivoima $F$.
+1. **Annettu ja kysytty.** Annettu: $k={{k}}\,\text{N/m}$, $A={{A}}\,\text{cm}$. Kysytty: suurin jousivoima $F$
 2. **Periaate.** Jousivoima on suurin, kun poikkeama on suurin eli amplitudi $A$. Se luetaan kuvasta: suurin poikkeama tasapainoasemasta.
 3. **Kaava.** $F=kA$
-4. **Muunnokset.** Amplitudi metreiksi: $A={{A}}\,\text{cm}={{A}}\cdot10^{-2}\,\text{m}$.
+4. **Muunnokset.** Amplitudi metreiksi: $A={{A}}\,\text{cm}={{A}}\cdot10^{-2}\,\text{m}$
 5. **Sijoitus.** $F={{k}}\,\text{N/m}\cdot{{A}}\cdot10^{-2}\,\text{m}$
 6. **Vastaus.** $F={{a}}\,\text{N}$. Kuvasta luettu arvo on kahden merkitsevän numeron tarkkuinen, joten vastauksessa on {{sn}} merkitsevää numeroa.
-7. **Järkevyys.** Muutaman senttimetrin venymä antaa jäykkyyteen nähden pienen voiman.
+7. **Järkevyys.** Jos jousi venyisi metrin, voima olisi newtoneina jousivakion lukuarvo. Amplitudi on vain muutama senttimetri, joten voima on paljon pienempi.
 
-**Esimerkki:** k = 25,0 N/m, A = 4,0 cm. **Vastaus: 1,0 N.** Virhearvot: huipusta-huippuun → 2,0, cm → 100.
+**Esimerkki:** k = 26,0 N/m, A = 4,0 cm. **Vastaus: 1,0 N.** Virhearvot: huipusta-huippuun → 2,1, cm → 100.
+
+### voima-b
+
+- Tilanne: Punnus värähtelee jousen päässä vaakasuoralla, kitkattomalla pinnalla. Kuvaaja esittää punnuksen poikkeamaa. Jousivakio on ${{k}}\,\text{N/m}$.
+- Kysymys: Kuinka suuri on jousivoima suurimmillaan?
+- Kuvan vaihtoehtoinen teksti: Poikkeaman x kuvaaja ajan t funktiona: sinikäyrä nollasta kahteen sekuntiin.
+
+![Poikkeaman x kuvaaja ajan t funktiona: sinikäyrä nollasta kahteen sekuntiin.](../../../assets/pics/fy5/rutiini-kuvaaja-b.png)
+
+Ratkaisu:
+
+1. **Annettu ja kysytty.** Annettu: $k={{k}}\,\text{N/m}$, $A={{A}}\,\text{cm}$. Kysytty: suurin jousivoima $F$
+2. **Periaate.** Jousivoima on suurin, kun poikkeama on suurin eli amplitudi $A$. Se luetaan kuvasta: suurin poikkeama tasapainoasemasta.
+3. **Kaava.** $F=kA$
+4. **Muunnokset.** Amplitudi metreiksi: $A={{A}}\,\text{cm}={{A}}\cdot10^{-2}\,\text{m}$
+5. **Sijoitus.** $F={{k}}\,\text{N/m}\cdot{{A}}\cdot10^{-2}\,\text{m}$
+6. **Vastaus.** $F={{a}}\,\text{N}$. Kuvasta luettu arvo on kahden merkitsevän numeron tarkkuinen, joten vastauksessa on {{sn}} merkitsevää numeroa.
+7. **Järkevyys.** Jos jousi venyisi metrin, voima olisi newtoneina jousivakion lukuarvo. Amplitudi on vain muutama senttimetri, joten voima on paljon pienempi.
+
+**Esimerkki:** k = 26,0 N/m, A = 3,0 cm. **Vastaus: 0,78 N.** Virhearvot: huipusta-huippuun → 1,6, cm → 78.
+
+### voima-c
+
+- Tilanne: Punnus värähtelee jousen päässä vaakasuoralla, kitkattomalla pinnalla. Kuvaaja esittää punnuksen poikkeamaa. Jousivakio on ${{k}}\,\text{N/m}$.
+- Kysymys: Kuinka suuri on jousivoima suurimmillaan?
+- Kuvan vaihtoehtoinen teksti: Poikkeaman x kuvaaja ajan t funktiona: sinikäyrä nollasta kahteen sekuntiin.
+
+![Poikkeaman x kuvaaja ajan t funktiona: sinikäyrä nollasta kahteen sekuntiin.](../../../assets/pics/fy5/rutiini-kuvaaja-c.png)
+
+Ratkaisu:
+
+1. **Annettu ja kysytty.** Annettu: $k={{k}}\,\text{N/m}$, $A={{A}}\,\text{cm}$. Kysytty: suurin jousivoima $F$
+2. **Periaate.** Jousivoima on suurin, kun poikkeama on suurin eli amplitudi $A$. Se luetaan kuvasta: suurin poikkeama tasapainoasemasta.
+3. **Kaava.** $F=kA$
+4. **Muunnokset.** Amplitudi metreiksi: $A={{A}}\,\text{cm}={{A}}\cdot10^{-2}\,\text{m}$
+5. **Sijoitus.** $F={{k}}\,\text{N/m}\cdot{{A}}\cdot10^{-2}\,\text{m}$
+6. **Vastaus.** $F={{a}}\,\text{N}$. Kuvasta luettu arvo on kahden merkitsevän numeron tarkkuinen, joten vastauksessa on {{sn}} merkitsevää numeroa.
+7. **Järkevyys.** Jos jousi venyisi metrin, voima olisi newtoneina jousivakion lukuarvo. Amplitudi on vain muutama senttimetri, joten voima on paljon pienempi.
+
+**Esimerkki:** k = 26,0 N/m, A = 5,0 cm. **Vastaus: 1,3 N.** Virhearvot: huipusta-huippuun → 2,6, cm → 130.
 
 ### massa
 
-- Tilanne: Kuvaaja esittää jousen varassa värähtelevän punnuksen poikkeamaa. Jousivakio on ${{k}}\,\text{N/m}$.
+- Tilanne: Punnus värähtelee jousen päässä vaakasuoralla, kitkattomalla pinnalla. Kuvaaja esittää punnuksen poikkeamaa. Jousivakio on ${{k}}\,\text{N/m}$.
 - Kysymys: Mikä on punnuksen massa?
 - Kuvan vaihtoehtoinen teksti: Poikkeaman x kuvaaja ajan t funktiona: sinikäyrä nollasta kahteen sekuntiin.
 
@@ -381,15 +521,55 @@ Ratkaisu:
 
 Ratkaisu:
 
-1. **Annettu ja kysytty.** Annettu: $k={{k}}\,\text{N/m}$, $T={{T}}\,\text{s}$. Kysytty: massa $m$.
+1. **Annettu ja kysytty.** Annettu: $k={{k}}\,\text{N/m}$, $T={{T}}\,\text{s}$. Kysytty: massa $m$
 2. **Periaate.** Jaksonaika $T$ on yhden värähdyksen kesto, esimerkiksi huipusta seuraavaan huippuun. Se luetaan kuvasta ja yhdistetään jousivärähtelijän jaksonaikaan.
-3. **Kaava.** $T=2\pi\sqrt{\dfrac{m}{k}}\ \Rightarrow\ m=\dfrac{kT^2}{4\pi^2}$
-4. **Muunnokset.** Ei tarvita: yksiköt sopivat yhteen.
+3. **Kaava.** $T=2\pi\sqrt{\dfrac{m}{k}}$, $m=\dfrac{kT^2}{4\pi^2}$
+4. **Muunnokset.** $T=800\,\text{ms}={{T}}\,\text{s}$
 5. **Sijoitus.** $m=\dfrac{ {{k}}\,\text{N/m}\cdot({{T}}\,\text{s})^2}{4\pi^2}$
 6. **Vastaus.** $m={{a}}\,\text{kg}$. Kuvasta luettu arvo on kahden merkitsevän numeron tarkkuinen, joten vastauksessa on {{sn}} merkitsevää numeroa.
 7. **Järkevyys.** Jäykempi jousi tarvitsee suuremman massan samaan jaksonaikaan.
 
-**Esimerkki:** k = 25,0 N/m, T = 0,80 s. **Vastaus: 0,41 kg.** Virhearvot: puoli-jakso → 0,10, pii → 2,5.
+**Esimerkki:** k = 27,0 N/m, T = 0,80 s. **Vastaus: 0,44 kg.** Virhearvot: puoli-jakso → 0,11, pii → 2,8.
+
+### massa-b
+
+- Tilanne: Punnus värähtelee jousen päässä vaakasuoralla, kitkattomalla pinnalla. Kuvaaja esittää punnuksen poikkeamaa. Jousivakio on ${{k}}\,\text{N/m}$.
+- Kysymys: Mikä on punnuksen massa?
+- Kuvan vaihtoehtoinen teksti: Poikkeaman x kuvaaja ajan t funktiona: sinikäyrä nollasta kahteen sekuntiin.
+
+![Poikkeaman x kuvaaja ajan t funktiona: sinikäyrä nollasta kahteen sekuntiin.](../../../assets/pics/fy5/rutiini-kuvaaja-b.png)
+
+Ratkaisu:
+
+1. **Annettu ja kysytty.** Annettu: $k={{k}}\,\text{N/m}$, $T={{T}}\,\text{s}$. Kysytty: massa $m$
+2. **Periaate.** Jaksonaika $T$ on yhden värähdyksen kesto, esimerkiksi huipusta seuraavaan huippuun. Se luetaan kuvasta ja yhdistetään jousivärähtelijän jaksonaikaan.
+3. **Kaava.** $T=2\pi\sqrt{\dfrac{m}{k}}$, $m=\dfrac{kT^2}{4\pi^2}$
+4. **Muunnokset.** $T=1200\,\text{ms}={{T}}\,\text{s}$
+5. **Sijoitus.** $m=\dfrac{ {{k}}\,\text{N/m}\cdot({{T}}\,\text{s})^2}{4\pi^2}$
+6. **Vastaus.** $m={{a}}\,\text{kg}$. Kuvasta luettu arvo on kahden merkitsevän numeron tarkkuinen, joten vastauksessa on {{sn}} merkitsevää numeroa.
+7. **Järkevyys.** Jäykempi jousi tarvitsee suuremman massan samaan jaksonaikaan.
+
+**Esimerkki:** k = 27,0 N/m, T = 1,2 s. **Vastaus: 0,98 kg.** Virhearvot: puoli-jakso → 0,25, pii → 6,2.
+
+### massa-c
+
+- Tilanne: Punnus värähtelee jousen päässä vaakasuoralla, kitkattomalla pinnalla. Kuvaaja esittää punnuksen poikkeamaa. Jousivakio on ${{k}}\,\text{N/m}$.
+- Kysymys: Mikä on punnuksen massa?
+- Kuvan vaihtoehtoinen teksti: Poikkeaman x kuvaaja ajan t funktiona: sinikäyrä nollasta kahteen sekuntiin.
+
+![Poikkeaman x kuvaaja ajan t funktiona: sinikäyrä nollasta kahteen sekuntiin.](../../../assets/pics/fy5/rutiini-kuvaaja-c.png)
+
+Ratkaisu:
+
+1. **Annettu ja kysytty.** Annettu: $k={{k}}\,\text{N/m}$, $T={{T}}\,\text{s}$. Kysytty: massa $m$
+2. **Periaate.** Jaksonaika $T$ on yhden värähdyksen kesto, esimerkiksi huipusta seuraavaan huippuun. Se luetaan kuvasta ja yhdistetään jousivärähtelijän jaksonaikaan.
+3. **Kaava.** $T=2\pi\sqrt{\dfrac{m}{k}}$, $m=\dfrac{kT^2}{4\pi^2}$
+4. **Muunnokset.** $T=1600\,\text{ms}={{T}}\,\text{s}$
+5. **Sijoitus.** $m=\dfrac{ {{k}}\,\text{N/m}\cdot({{T}}\,\text{s})^2}{4\pi^2}$
+6. **Vastaus.** $m={{a}}\,\text{kg}$. Kuvasta luettu arvo on kahden merkitsevän numeron tarkkuinen, joten vastauksessa on {{sn}} merkitsevää numeroa.
+7. **Järkevyys.** Jäykempi jousi tarvitsee suuremman massan samaan jaksonaikaan.
+
+**Esimerkki:** k = 27,0 N/m, T = 1,6 s. **Vastaus: 1,8 kg.** Virhearvot: puoli-jakso → 0,44, pii → 11.
 
 ### Palautteet tyypillisiin virheisiin
 

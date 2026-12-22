@@ -8,12 +8,12 @@
    },
    "kysymys": "Mikä on äänen intensiteetti ${{r}}\\,\\text{m}$ päässä lähteestä?",
    "ratkaisu": [
-    "**Annettu ja kysytty.** Annettu: $P={{P}}\\,\\text{W}$, $r={{r}}\\,\\text{m}$. Kysytty: intensiteetti $I$.",
-    "**Periaate.** Teho jakautuu pallon pinnalle, jonka säde on $r$. Pallon pinta-ala on $4\\pi r^2$.",
-    "**Kaava.** $I=\\dfrac{P}{A}=\\dfrac{P}{4\\pi r^2}$",
-    "**Muunnokset.** Ei tarvita: yksiköt sopivat yhteen.",
+    "**Annettu ja kysytty.** Annettu: $P={{P}}\\,\\text{W}$, $r={{r}}\\,\\text{m}$. Kysytty: intensiteetti $I$",
+    "**Periaate.** Teho jakautuu pallon pinnalle, jonka säde on $r$. Pallon pinta-ala on $4\\pi r^2$",
+    "**Kaava.** $I=\\dfrac{P}{4\\pi r^2}$",
+    "**Muunnokset.** Vastaus annetaan milliwatteina: $1\\,\\text{W}=1000\\,\\text{mW}$",
     "**Sijoitus.** $I=\\dfrac{ {{P}}\\,\\text{W} }{4\\pi\\cdot({{r}}\\,\\text{m})^2}$",
-    "**Vastaus.** $I={{a}}\\,\\text{mW/m}^2$ ($1\\,\\text{mW}=10^{-3}\\,\\text{W}$). Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Vastaus.** $I={{a}}\\,\\text{mW/m}^2$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Kun etäisyys kaksinkertaistuu, intensiteetti pienenee neljäsosaan."
    ],
    "kuva_alt": "Pistemäisestä lähteestä leviävä kartio: etäisyyksillä r, 2r ja 3r ala on A, 4A ja 9A."

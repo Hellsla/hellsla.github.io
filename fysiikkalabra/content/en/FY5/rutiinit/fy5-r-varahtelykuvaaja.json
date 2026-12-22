@@ -4,30 +4,94 @@
  "variantit": {
   "voima": {
    "tilanne": {
-    "*": "The graph shows the displacement of a mass oscillating on a spring. The spring constant is ${{k}}\\,\\text{N/m}$."
+    "*": "A mass oscillates on a spring on a horizontal frictionless surface. The graph shows its displacement. The spring constant is ${{k}}\\,\\text{N/m}$."
    },
    "kysymys": "What is the greatest size of the spring force?",
    "ratkaisu": [
-    "**Given and asked.** Given: $k={{k}}\\,\\text{N/m}$, $A={{A}}\\,\\text{cm}$. Asked: the greatest spring force $F$.",
+    "**Given and asked.** Given: $k={{k}}\\,\\text{N/m}$, $A={{A}}\\,\\text{cm}$. Asked: the greatest spring force $F$",
     "**Principle.** The spring force is greatest when the displacement is greatest, the amplitude $A$. Read it from the graph: the largest distance from equilibrium.",
     "**Formula.** $F=kA$",
-    "**Conversions.** Amplitude to metres: $A={{A}}\\,\\text{cm}={{A}}\\cdot10^{-2}\\,\\text{m}$.",
+    "**Conversions.** Amplitude to metres: $A={{A}}\\,\\text{cm}={{A}}\\cdot10^{-2}\\,\\text{m}$",
     "**Substitution.** $F={{k}}\\,\\text{N/m}\\cdot{{A}}\\cdot10^{-2}\\,\\text{m}$",
     "**Answer.** $F={{a}}\\,\\text{N}$. The value read from the picture has two significant figures, so the answer has {{sn}}.",
-    "**Is it reasonable?** A stretch of a few centimetres gives a force that is small compared with the stiffness."
+    "**Is it reasonable?** Stretching by one metre would need $k$ newtons. The amplitude is only a few centimetres, so the force is much smaller."
+   ],
+   "kuva_alt": "Graph of the displacement x against time t: a sine curve from zero to two seconds."
+  },
+  "voima-b": {
+   "tilanne": {
+    "*": "A mass oscillates on a spring on a horizontal frictionless surface. The graph shows its displacement. The spring constant is ${{k}}\\,\\text{N/m}$."
+   },
+   "kysymys": "What is the greatest size of the spring force?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $k={{k}}\\,\\text{N/m}$, $A={{A}}\\,\\text{cm}$. Asked: the greatest spring force $F$",
+    "**Principle.** The spring force is greatest when the displacement is greatest, the amplitude $A$. Read it from the graph: the largest distance from equilibrium.",
+    "**Formula.** $F=kA$",
+    "**Conversions.** Amplitude to metres: $A={{A}}\\,\\text{cm}={{A}}\\cdot10^{-2}\\,\\text{m}$",
+    "**Substitution.** $F={{k}}\\,\\text{N/m}\\cdot{{A}}\\cdot10^{-2}\\,\\text{m}$",
+    "**Answer.** $F={{a}}\\,\\text{N}$. The value read from the picture has two significant figures, so the answer has {{sn}}.",
+    "**Is it reasonable?** Stretching by one metre would need $k$ newtons. The amplitude is only a few centimetres, so the force is much smaller."
+   ],
+   "kuva_alt": "Graph of the displacement x against time t: a sine curve from zero to two seconds."
+  },
+  "voima-c": {
+   "tilanne": {
+    "*": "A mass oscillates on a spring on a horizontal frictionless surface. The graph shows its displacement. The spring constant is ${{k}}\\,\\text{N/m}$."
+   },
+   "kysymys": "What is the greatest size of the spring force?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $k={{k}}\\,\\text{N/m}$, $A={{A}}\\,\\text{cm}$. Asked: the greatest spring force $F$",
+    "**Principle.** The spring force is greatest when the displacement is greatest, the amplitude $A$. Read it from the graph: the largest distance from equilibrium.",
+    "**Formula.** $F=kA$",
+    "**Conversions.** Amplitude to metres: $A={{A}}\\,\\text{cm}={{A}}\\cdot10^{-2}\\,\\text{m}$",
+    "**Substitution.** $F={{k}}\\,\\text{N/m}\\cdot{{A}}\\cdot10^{-2}\\,\\text{m}$",
+    "**Answer.** $F={{a}}\\,\\text{N}$. The value read from the picture has two significant figures, so the answer has {{sn}}.",
+    "**Is it reasonable?** Stretching by one metre would need $k$ newtons. The amplitude is only a few centimetres, so the force is much smaller."
    ],
    "kuva_alt": "Graph of the displacement x against time t: a sine curve from zero to two seconds."
   },
   "massa": {
    "tilanne": {
-    "*": "The graph shows the displacement of a mass oscillating on a spring. The spring constant is ${{k}}\\,\\text{N/m}$."
+    "*": "A mass oscillates on a spring on a horizontal frictionless surface. The graph shows its displacement. The spring constant is ${{k}}\\,\\text{N/m}$."
    },
    "kysymys": "What is the mass on the spring?",
    "ratkaisu": [
-    "**Given and asked.** Given: $k={{k}}\\,\\text{N/m}$, $T={{T}}\\,\\text{s}$. Asked: the mass $m$.",
+    "**Given and asked.** Given: $k={{k}}\\,\\text{N/m}$, $T={{T}}\\,\\text{s}$. Asked: the mass $m$",
     "**Principle.** The period $T$ is the time of one oscillation, for example from a crest to the next crest. Read it from the graph and use the period of a mass on a spring.",
-    "**Formula.** $T=2\\pi\\sqrt{\\dfrac{m}{k}}\\ \\Rightarrow\\ m=\\dfrac{kT^2}{4\\pi^2}$",
-    "**Conversions.** None needed: the units already match.",
+    "**Formula.** $T=2\\pi\\sqrt{\\dfrac{m}{k}}$, $m=\\dfrac{kT^2}{4\\pi^2}$",
+    "**Conversions.** $T=800\\,\\text{ms}={{T}}\\,\\text{s}$",
+    "**Substitution.** $m=\\dfrac{ {{k}}\\,\\text{N/m}\\cdot({{T}}\\,\\text{s})^2}{4\\pi^2}$",
+    "**Answer.** $m={{a}}\\,\\text{kg}$. The value read from the picture has two significant figures, so the answer has {{sn}}.",
+    "**Is it reasonable?** A stiffer spring needs a larger mass for the same period."
+   ],
+   "kuva_alt": "Graph of the displacement x against time t: a sine curve from zero to two seconds."
+  },
+  "massa-b": {
+   "tilanne": {
+    "*": "A mass oscillates on a spring on a horizontal frictionless surface. The graph shows its displacement. The spring constant is ${{k}}\\,\\text{N/m}$."
+   },
+   "kysymys": "What is the mass on the spring?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $k={{k}}\\,\\text{N/m}$, $T={{T}}\\,\\text{s}$. Asked: the mass $m$",
+    "**Principle.** The period $T$ is the time of one oscillation, for example from a crest to the next crest. Read it from the graph and use the period of a mass on a spring.",
+    "**Formula.** $T=2\\pi\\sqrt{\\dfrac{m}{k}}$, $m=\\dfrac{kT^2}{4\\pi^2}$",
+    "**Conversions.** $T=1200\\,\\text{ms}={{T}}\\,\\text{s}$",
+    "**Substitution.** $m=\\dfrac{ {{k}}\\,\\text{N/m}\\cdot({{T}}\\,\\text{s})^2}{4\\pi^2}$",
+    "**Answer.** $m={{a}}\\,\\text{kg}$. The value read from the picture has two significant figures, so the answer has {{sn}}.",
+    "**Is it reasonable?** A stiffer spring needs a larger mass for the same period."
+   ],
+   "kuva_alt": "Graph of the displacement x against time t: a sine curve from zero to two seconds."
+  },
+  "massa-c": {
+   "tilanne": {
+    "*": "A mass oscillates on a spring on a horizontal frictionless surface. The graph shows its displacement. The spring constant is ${{k}}\\,\\text{N/m}$."
+   },
+   "kysymys": "What is the mass on the spring?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $k={{k}}\\,\\text{N/m}$, $T={{T}}\\,\\text{s}$. Asked: the mass $m$",
+    "**Principle.** The period $T$ is the time of one oscillation, for example from a crest to the next crest. Read it from the graph and use the period of a mass on a spring.",
+    "**Formula.** $T=2\\pi\\sqrt{\\dfrac{m}{k}}$, $m=\\dfrac{kT^2}{4\\pi^2}$",
+    "**Conversions.** $T=1600\\,\\text{ms}={{T}}\\,\\text{s}$",
     "**Substitution.** $m=\\dfrac{ {{k}}\\,\\text{N/m}\\cdot({{T}}\\,\\text{s})^2}{4\\pi^2}$",
     "**Answer.** $m={{a}}\\,\\text{kg}$. The value read from the picture has two significant figures, so the answer has {{sn}}.",
     "**Is it reasonable?** A stiffer spring needs a larger mass for the same period."

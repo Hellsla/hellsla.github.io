@@ -2,7 +2,7 @@
 Usage: python docs/audits/2026-12-22-rutiinit-fy5/kuvat.py   (needs preview/vendor/katex, i.e. one build.py run)
 Writes assets/pics/fy5/rutiini-*.png (256 colours). No lesson file is changed. The answers or the method that the lesson figures
 print are left out: the graph has no T and A arrows, the string shows one mode without its condition."""
-import importlib.util, io, math, pathlib, sys
+import importlib.util, io, math, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -22,9 +22,22 @@ def figure(lesson, name):
     return module(lesson).FIGURES[name]()
 
 
-def graph():
+def graph(A, T):
     m = module("fy5-7")
-    return m.sine_graph("rutiini-fy57", "Kuvaaja", 4.0, 0.80, 2.0, 0.2, 0.4, 6.0, 1.0, 2.0, height=360, tend=1.98)
+    return m.sine_graph("rutiini-fy57", "Kuvaaja", A, T * 1000, 2000, 200, 400, 6.0, 1.0, 2.0, height=360, tend=1980).replace("t\\ (\\text{s})", "t\\ (\\text{ms})")
+
+
+def snapshot(lam):
+    """Like fy5-10's task snapshot (crests at 0,5 m and every λ after it, A = 4 cm), with the wavelength as a parameter; no λ marked."""
+    m = module("fy5-10")
+    f = m.Fig(f"rutiini-snap{int(lam * 10)}", 320, "Kuvaaja")
+    ax = m.Axes(f, (80, 270), (500, 64), x=(0, 4), y=(-6, 6), xticks=[0.5 * k for k in range(1, 9)], yticks=[-6, -4, -2, 0, 2, 4, 6],
+                xlabel=r"x\ (\text{m})", ylabel=r"y\ (\text{cm})", x_at=0, xfmt=lambda v: "", origin_label=False,
+                yfmt=lambda v: m.fi(v) if v in (-4, 0, 4) else "")
+    for t in (1, 2, 3, 4):
+        f.tex(ax.X(t), 292, m.fi(t), "middle", m.MUTED)
+    ax.curve(lambda x: 4 * math.cos(2 * math.pi * (x - 0.5) / lam), 0, 4, m.INK, 3)
+    return f.svg()
 
 
 def string_mode(nn):
@@ -41,16 +54,22 @@ def string_mode(nn):
     return f.svg()
 
 
-EN = {"nyppyla-huippu": {"nyppylän huippu": "top of a hump"}, "nyppyla-notko": {"notkon pohja": "bottom of a dip"},
-      "lankku": {"lankku": "plank"}, "kaiku": {"geeli": "gel", "rasva": "fat", "lihas": "muscle", "luu": "bone", "pulssi": "pulse", "kaiut": "echoes"}}
+# the words in these lesson figures are left out: the pictures are shared by all languages (the generator has one `kuva` per variant)
+NO_WORDS = {"nyppyla-huippu": ["nyppylän huippu"], "nyppyla-notko": ["notkon pohja"], "lankku": ["lankku"],
+            "kaiku": ["geeli", "rasva", "lihas", "luu", "pulssi", "kaiut"]}
 # name: (svg, crop box as shares of the drawing (left, top, right, bottom))
 PICS = {"lankku": (lambda: figure("fy5-2", "lankku"), (0, 0, 1, 1)),
         "nyppyla-huippu": (lambda: figure("fy5-4", "nyppyla"), (0, 0, 0.495, 0.37)),
         "nyppyla-notko": (lambda: figure("fy5-4", "nyppyla"), (0.505, 0, 1, 0.37)),
-        "kuvaaja": (graph, (0, 0, 1, 1)),
-        "valokuva": (lambda: figure("fy5-10", "valokuva"), (0, 0, 1, 1)),
+        "kuvaaja": (lambda: graph(4.0, 0.80), (0, 0, 1, 1)),
+        "kuvaaja-b": (lambda: graph(3.0, 1.2), (0, 0, 1, 1)),
+        "kuvaaja-c": (lambda: graph(5.0, 1.6), (0, 0, 1, 1)),
+        "valokuva": (lambda: snapshot(1.5), (0, 0, 1, 1)),
+        "valokuva-b": (lambda: snapshot(2.0), (0, 0, 1, 1)),
+        "valokuva-c": (lambda: snapshot(2.5), (0, 0, 1, 1)),
         "kieli2": (lambda: string_mode(2), (0, 0, 1, 1)),
         "kieli3": (lambda: string_mode(3), (0, 0, 1, 1)),
+        "kieli4": (lambda: string_mode(4), (0, 0, 1, 1)),
         "kartio": (lambda: figure("fy5-15", "kartio"), (0, 0, 1, 1)),
         "kaiku": (lambda: figure("fy5-17", "kaiku"), (0, 0, 1, 1))}
 
@@ -68,27 +87,28 @@ def main():
         page = browser.new_page(viewport={"width": 640, "height": 800}, device_scale_factor=1.5)
         tmp = ROOT / "preview" / "_rutiini_kuva.html"
         for name, (svg, box) in PICS.items():
-            for lang in ("fi", "en") if name in EN else ("fi",):
-                s = svg()
-                if lang == "en":
-                    for fi, en in EN[name].items():
-                        old = "\\text{" + fi + "}"
-                        assert old in s, (name, fi)
-                        s = s.replace(old, "\\text{" + en + "}")
-                tmp.write_text("<!doctype html><meta charset='utf-8'><link rel='stylesheet' href='vendor/katex/katex.min.css'>"
-                               f"<style>{css}</style><body style='margin:0;background:#fff'><div style='width:600px'>{s}</div>"
-                               "<script src='vendor/katex/katex.min.js'></script><script src='vendor/katex/contrib/auto-render.min.js'></script>"
-                               "<script>renderMathInElement(document.body,{delimiters:[{left:'$',right:'$',display:false}],throwOnError:true})</script>",
-                               encoding="utf-8")
-                page.goto(tmp.as_uri())
-                page.evaluate("document.fonts.ready")
-                page.wait_for_timeout(400)
-                img = Image.open(io.BytesIO(page.locator("body > div > svg").screenshot())).convert("RGB")
-                w, h = img.size
-                img = crop(img.crop((int(box[0] * w), int(box[1] * h), int(box[2] * w), int(box[3] * h))))
-                path = out_dir / f"rutiini-{name}{'.en' if lang == 'en' else ''}.png"
-                img.quantize(colors=256, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE).save(path, optimize=True)
-                print(path.name, img.size, path.stat().st_size)
+            s = svg()
+            for word in NO_WORDS.get(name, []):
+                old = "\\text{" + word + "}"
+                assert old in s, (name, word)
+                s = s.replace(old, "{}")
+            if name == "kaiku":                               # the leader line of the removed word "geeli"
+                s, n = re.subn(r'<line x1="312(?:\.0+)?" [^>]*/>', "", s)
+                assert n == 1
+            tmp.write_text("<!doctype html><meta charset='utf-8'><link rel='stylesheet' href='vendor/katex/katex.min.css'>"
+                           f"<style>{css}</style><body style='margin:0;background:#fff'><div style='width:600px'>{s}</div>"
+                           "<script src='vendor/katex/katex.min.js'></script><script src='vendor/katex/contrib/auto-render.min.js'></script>"
+                           "<script>renderMathInElement(document.body,{delimiters:[{left:'$',right:'$',display:false}],throwOnError:true})</script>",
+                           encoding="utf-8")
+            page.goto(tmp.as_uri())
+            page.evaluate("document.fonts.ready")
+            page.wait_for_timeout(400)
+            img = Image.open(io.BytesIO(page.locator("body > div > svg").screenshot())).convert("RGB")
+            w, h = img.size
+            img = crop(img.crop((int(box[0] * w), int(box[1] * h), int(box[2] * w), int(box[3] * h))))
+            path = out_dir / f"rutiini-{name}.png"
+            img.quantize(colors=256, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE).save(path, optimize=True)
+            print(path.name, img.size, path.stat().st_size)
         tmp.unlink()
         browser.close()
 
