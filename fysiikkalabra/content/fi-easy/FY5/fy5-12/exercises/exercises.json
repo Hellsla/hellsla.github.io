@@ -6,7 +6,10 @@
       "text": "Narussa kulkee kaksi pulssia toisiaan kohti. Kumpikin nostaa narun ylös. Toinen nostaa sen enimmillään $2{,}5\\,\\text{cm}$ ja toinen $1{,}5\\,\\text{cm}$. Kuinka suuri on narun suurin poikkeama sillä hetkellä, kun pulssien huiput ovat kohdakkain?",
       "answer": 4.0,
       "unit": "cm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1, "feedback": "Pulssit ovat narun samalla puolella. Miten niiden poikkeamat yhdistyvät?"}
+      ]
     },
     {
       "id": "fy5-12-L1-02",
@@ -15,7 +18,10 @@
       "text": "Narussa kohtaa kaksi pulssia. Toinen nostaa narun enimmillään $3{,}0\\,\\text{cm}$ ylöspäin. Toinen painaa sen $1{,}2\\,\\text{cm}$ alaspäin. Mikä on narun poikkeama siinä kohdassa, jossa pulssien keskikohdat ovat päällekkäin? Ylöspäin on positiivinen suunta. Anna vastaus etumerkkeineen senttimetreinä.",
       "answer": 1.8,
       "unit": "cm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 4.2, "feedback": "Pulssit ovat narun eri puolilla. Huomaa poikkeamien plus- ja miinusmerkit."}
+      ]
     },
     {
       "id": "fy5-12-L1-03",
@@ -31,7 +37,10 @@
       "text": "Kaksi kaiutinta on samassa vaiheessa. Ne soittavat ääntä, jonka aallonpituus on $0{,}68\\,\\text{m}$. Mikä on pienin matkaero, jolla ääni on kuuntelupisteessä heikko? Anna vastaus metreinä.",
       "answer": 0.34,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.68, "feedback": "Hiljaisessa kohdassa aallot ovat vastakkaisissa vaiheissa. Kuinka suuri matkaero silloin on aallonpituuteen verrattuna?"}
+      ]
     },
     {
       "id": "fy5-12-L1-05",
@@ -39,7 +48,10 @@
       "text": "Aaltoaltaan kaksi lähdettä värähtelee samassa vaiheessa. Aallonpituus on $1{,}5\\,\\text{cm}$. Keskinormaalilla on vahvistavan interferenssin viiva $n = 0$. Sen kummallakin puolella seuraavat viivat ovat $n = 1$ ja $n = 2$. Kuinka suuri on matkaero viivalla $n = 2$? Anna vastaus senttimetreinä.",
       "answer": 3.0,
       "unit": "cm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.5, "feedback": "Tarkista, monennella viivalla piste on."}
+      ]
     },
     {
       "id": "fy5-12-L1-06",
@@ -111,7 +123,10 @@
       ],
       "answer": 200,
       "unit": "Hz",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 400, "feedback": "Hiljaisessa kohdassa aallot ovat vastakkaisissa vaiheissa. Kuinka suuri matkaero silloin on aallonpituuteen verrattuna?"}
+      ]
     }
   ],
   "level2": [
@@ -122,7 +137,10 @@
       "text": "Kaksi samassa vaiheessa olevaa kaiutinta A ja B on $1{,}20\\,\\text{m}$:n päässä toisistaan.\n\nKuulija seisoo $1{,}60\\,\\text{m}$:n päässä kaiuttimesta B suoraan sen edessä. Kuulijan ja kaiuttimen B välinen suora on kohtisuorassa kaiuttimien väliseen suoraan nähden.\n\nMikä on suurin aallonpituus, jolla kuulijan kohdalla on hiljaista? Anna vastaus metreinä.",
       "answer": 0.8,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.4, "feedback": "Hiljaisessa kohdassa aallot ovat vastakkaisissa vaiheissa. Kuinka suuri matkaero silloin on aallonpituuteen verrattuna?"}
+      ]
     },
     {
       "id": "fy5-12-L2-02",
@@ -130,7 +148,11 @@
       "text": "Aaltoaltaan kaksi lähdettä värähtelee samassa vaiheessa taajuudella $15\\,\\text{Hz}$. Aallot etenevät nopeudella $0{,}30\\,\\text{m/s}$. Piste Q on keskinormaalia lähimmällä solmuviivalla. Se on $9{,}0\\,\\text{cm}$:n päässä lähteestä $S_2$, joka on lähempänä. Kuinka kaukana piste Q on lähteestä $S_1$? Anna vastaus senttimetreinä.",
       "answer": 10.0,
       "unit": "cm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 8, "feedback": "Kumpi lähde on lähempänä pistettä Q? Tarkista matkaeron suunta."},
+        {"value": 11, "feedback": "Solmuviivalla aallot kumoavat toisensa. Kuinka suuri matkaero silloin on?"}
+      ]
     },
     {
       "id": "fy5-12-L2-03",
@@ -138,7 +160,10 @@
       "text": "Aaltoaltaan kaksi lähdettä värähtelee samassa vaiheessa. Aallonpituus on $2{,}0\\,\\text{cm}$.\n\nPisteeseen R on lähteestä $S_1$ matkaa $14{,}0\\,\\text{cm}$ ja lähteestä $S_2$ matkaa $9{,}0\\,\\text{cm}$. Lähde $S_1$ värähtelee voimakkaammin. Sen aallon amplitudi pisteessä R on $3{,}0\\,\\text{mm}$, ja lähteen $S_2$ aallon amplitudi on $2{,}0\\,\\text{mm}$.\n\nMikä on veden värähtelyn amplitudi pisteessä R? Anna vastaus millimetreinä.",
       "answer": 1.0,
       "unit": "mm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5, "feedback": "Tarkista, ovatko aallot pisteessä R samassa vai vastakkaisessa vaiheessa."}
+      ]
     },
     {
       "id": "fy5-12-L2-04",
@@ -146,7 +171,10 @@
       "text": "Pitkässä jännitetyssä narussa kulkee kaksi pulssia toisiaan kohti. Pulssit ovat yhtä suuret ja samanmuotoiset. Toinen on narun yläpuolella ja toinen alapuolella. Pulssien keskikohtien välinen etäisyys on aluksi $1{,}20\\,\\text{m}$. Kumpikin pulssi etenee nopeudella $0{,}40\\,\\text{m/s}$. Kuinka kauan kestää, ennen kuin naru on hetken kokonaan suora? Anna vastaus sekunteina.",
       "answer": 1.5,
       "unit": "s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 3, "feedback": "Molemmat pulssit liikkuvat. Kuinka pitkän matkan kumpikin kulkee?"}
+      ]
     },
     {
       "id": "fy5-12-L2-05",
@@ -326,7 +354,10 @@
       "figure": "fy5-12/ruudukko-tehtava",
       "answer": 0.5,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1, "feedback": "Laskit ruutuina. Tarkista, mitä pituutta yksi ruutu tarkoittaa."}
+      ]
     },
     {
       "id": "fy5-12-L2-10",
@@ -339,7 +370,10 @@
       "text": "Aineisto: <a href=\"https://phet.colorado.edu/fi/simulations/wave-interference\" target=\"_blank\" rel=\"noopener\">PhET – Wave Interference (Aaltojen interferenssi)</a>\n\nMissä kaksi ääniaaltoa vahvistaa toisiaan? Tutki simulaatiolla interferenssiä eli aaltojen yhteisvaikutusta. Simulaatiossa on kaksi samanvaiheista aaltolähdettä. Samanvaiheinen tarkoittaa, että lähteet värähtelevät samassa tahdissa. Simulaatio toimii selaimessa, eikä sitä tarvitse asentaa. Avaa simulaation toinen näkymä (Interferenssi). Valitse aaltolajiksi ääni. Käynnistä molemmat lähteet lähteiden omista painikkeista.\n\na) Kuvaile, millaisiin kohtiin muodostuu vahvistavan interferenssin alueita. Kuvaile myös, millaisiin kohtiin muodostuu heikentävän interferenssin alueita.\n\nb) Muuta aaltolähteiden taajuutta. Tutki, miten interferenssikuvio muuttuu. Selitä muutos aallonpituuden avulla.\n\nc) Kahden samanvaiheisen äänilähteen aallonpituus on $0{,}80\\,\\text{m}$. Laske pienin positiivinen matkaero, jolla syntyy vahvistava interferenssi. Laske myös pienin positiivinen matkaero, jolla syntyy heikentävä interferenssi. Kirjoita vastaukseen myös seuraava heikentävän interferenssin matkaero.\n\nd) Selitä, miksi kahdesta kaiuttimesta kuuluva ääni voi olla eri kohdissa huonetta eri voimakkuinen. Miksi todellinen äänikenttä on monimutkaisempi kuin simulaation ideaalinen malli?\n\nVastaa laatikkoon kohdan c) pienin positiivinen matkaero, jolla interferenssi on heikentävä. Anna vastaus metreinä.",
       "answer": 0.4,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.8, "feedback": "Hiljaisessa kohdassa aallot ovat vastakkaisissa vaiheissa. Kuinka suuri matkaero silloin on aallonpituuteen verrattuna?"}
+      ]
     }
   ],
   "level3": [
@@ -365,7 +399,10 @@
       "text": "Sataman aallonmurtajassa on kaksi kapeaa aukkoa. Niiden välinen etäisyys on $16{,}0\\,\\text{m}$.\n\nMerellä aallot tulevat suoraan kohti aallonmurtajaa, joten aallonharjat ovat sen suuntaisia. Aukkojen läpi tulevat aallot leviävät satamaan.\n\nVene on ankkuroitu $30{,}0\\,\\text{m}$:n päähän toisesta aukosta, suoraan sen eteen kohtisuoraan aallonmurtajaa vastaan. Vene on aukkojen keskinormaalia lähimmällä solmuviivalla, jolla vesi on lähes tyyntä.\n\nPerustele, miksi aukot toimivat kuin kaksi samassa vaiheessa olevaa lähdettä. Laske aaltojen aallonpituus. Anna vastaus metreinä.",
       "answer": 8.0,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 4, "feedback": "Hiljaisessa kohdassa aallot ovat vastakkaisissa vaiheissa. Kuinka suuri matkaero silloin on aallonpituuteen verrattuna?"}
+      ]
     },
     {
       "id": "fy5-12-L3-04",
@@ -419,7 +456,10 @@
       "figure": "fy5-12/ruudukko-tehtava",
       "answer": 340,
       "unit": "Hz",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 680, "feedback": "Hiljaisessa kohdassa aallot ovat vastakkaisissa vaiheissa. Kuinka suuri matkaero silloin on aallonpituuteen verrattuna?"}
+      ]
     }
   ]
 }

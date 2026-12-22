@@ -6,7 +6,10 @@
       "text": "Ruohonleikkuri käy talon seinän vieressä. Avoimen ikkunan aukon pinta-ala on $1{,}5\\,\\text{m}^2$, ja aukon läpi kulkee huoneeseen ääniteho $3{,}0\\,\\text{mW}$. Kuinka suuri on äänen intensiteetti ikkuna-aukossa? Oletetaan, että teho jakautuu tasaisesti koko aukolle. Anna vastaus yksikössä $\\text{W/m}^2$.",
       "answer": 0.002,
       "unit": "W/m²",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.0045, "feedback": "Intensiteetti on teho pinta-alaa kohti. Tarkista laskutoimitus yksiköistä."}
+      ]
     },
     {
       "id": "fy5-15-L1-02",
@@ -15,7 +18,11 @@
       "text": "Pölynimurin äänen intensiteetti on imurin käyttäjän korvan kohdalla $3{,}2 \\cdot 10^{-5}\\,\\text{W/m}^2$. Mikä on intensiteettitaso? Anna vastaus desibeleinä.",
       "answer": 75,
       "unit": "dB",
-      "tolerance": 0.01
+      "tolerance": 0.01,
+      "mistakes": [
+        {"value": 150.1, "feedback": "Tarkista intensiteettitason kaava: mikä logaritmi ja mikä kerroin siinä on?"},
+        {"value": 172.8, "feedback": "Tarkista intensiteettitason kaava: mikä logaritmi ja mikä kerroin siinä on?"}
+      ]
     },
     {
       "id": "fy5-15-L1-03",
@@ -31,7 +38,11 @@
       "text": "Pelastuslaitoksen hälytyssireeni tuottaa äänitehon $2{,}0\\,\\text{W}$. Kuinka suuri on äänen intensiteetti $25\\,\\text{m}$:n päässä sireenistä, kun ääni leviää tasaisesti joka suuntaan eikä heijastu? Anna vastaus yksikössä $\\text{W/m}^2$.",
       "answer": 0.00025,
       "unit": "W/m²",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 0.0032, "feedback": "Ääni leviää joka suuntaan. Mikä on sen pinnan ala, jolle teho jakautuu?"},
+        {"value": 0.001019, "feedback": "Ääni leviää joka suuntaan. Mikä on sen pinnan ala, jolle teho jakautuu?"}
+      ]
     },
     {
       "id": "fy5-15-L1-05",
@@ -39,7 +50,10 @@
       "text": "Äänen intensiteetti kasvaa satakertaiseksi. Kuinka monta desibeliä intensiteettitaso kasvaa?",
       "answer": 20,
       "unit": "dB",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 100, "feedback": "Desibeliasteikko on logaritminen: taso ei kasva samassa suhteessa kuin intensiteetti."}
+      ]
     },
     {
       "id": "fy5-15-L1-06",
@@ -119,7 +133,10 @@
       "figure": "fy5-15/kuvaaja-tehtava",
       "answer": 2.5e-05,
       "unit": "W/m²",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 0.0001, "feedback": "Tarkista, minkä etäisyyden pisteen luit kuvasta."}
+      ]
     }
   ],
   "level2": [
@@ -130,7 +147,11 @@
       "text": "Kannettava kaiutin tuottaa äänitehon $0{,}050\\,\\text{W}$. Mikä on intensiteettitaso $3{,}0\\,\\text{m}$:n päässä kaiuttimesta, kun ääni leviää tasaisesti joka suuntaan eikä heijastu? Anna vastaus desibeleinä.",
       "answer": 86,
       "unit": "dB",
-      "tolerance": 0.01
+      "tolerance": 0.01,
+      "mistakes": [
+        {"value": 97.45, "feedback": "Ääni leviää joka suuntaan. Mikä on sen pinnan ala, jolle teho jakautuu?"},
+        {"value": 92.48, "feedback": "Ääni leviää joka suuntaan. Mikä on sen pinnan ala, jolle teho jakautuu?"}
+      ]
     },
     {
       "id": "fy5-15-L2-02",
@@ -138,7 +159,11 @@
       "text": "Pihalla käy samaan aikaan ruohonleikkuri ja lehtipuhallin. Mittarin kohdalla ruohonleikkuri tuottaa yksinään $85\\,\\text{dB}$ ja lehtipuhallin yksinään $88\\,\\text{dB}$. Kuinka monta desibeliä suurempi yhteistaso on kuin lehtipuhaltimen taso yksinään?",
       "answer": 1.8,
       "unit": "dB",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 85, "feedback": "Desibelejä ei lasketa yhteen suoraan. Laske yhteen intensiteetit."},
+        {"value": 3, "feedback": "Kolme desibeliä tulee vain, kun lähteet ovat yhtä voimakkaat. Nämä eivät ole."}
+      ]
     },
     {
       "id": "fy5-15-L2-03",
@@ -146,7 +171,11 @@
       "text": "Kaiuttimen edessä $3{,}0\\,\\text{m}$:n päässä mittari näyttää $85\\,\\text{dB}$. Mitä mittari näyttää $12\\,\\text{m}$:n päässä samasta kaiuttimesta, kun ääni leviää tasaisesti joka suuntaan eikä heijastu? Anna vastaus desibeleinä.",
       "answer": 73,
       "unit": "dB",
-      "tolerance": 0.01
+      "tolerance": 0.01,
+      "mistakes": [
+        {"value": 78.98, "feedback": "Miten intensiteetti riippuu etäisyydestä, kun ääni leviää pallon pinnalle?"},
+        {"value": 21.25, "feedback": "Desibeliarvo ei pienene samassa suhteessa kuin etäisyys kasvaa. Käytä intensiteettiä."}
+      ]
     },
     {
       "id": "fy5-15-L2-04",
@@ -154,7 +183,11 @@
       "text": "Rakennustyömaalla yksi betonisaha tuottaa mittarin kohdalle $85\\,\\text{dB}$. Kun työmaalle tuodaan lisää samanlaisia sahoja samalle etäisyydelle mittarista, taso nousee $91\\,\\text{dB}$:iin. Kuinka monta sahaa käy nyt yhtä aikaa?",
       "answer": 4,
       "unit": "",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 6, "feedback": "Tasojen ero ei ole sahojen määrä. Mitä ero kertoo intensiteettien suhteesta?"},
+        {"value": 2, "feedback": "Tasojen ero ei kerro suoraan sahojen määrää. Laske intensiteettien suhde tasoerosta ja tarkista kertoimet."}
+      ]
     },
     {
       "id": "fy5-15-L2-05",
@@ -315,7 +348,10 @@
       "figure": "fy5-15/kuvaaja-tehtava",
       "answer": 5.0,
       "unit": "mW",
-      "tolerance": 0.04
+      "tolerance": 0.04,
+      "mistakes": [
+        {"value": 1.257, "feedback": "Ääni leviää joka suuntaan. Mikä on sen pinnan ala, jolle teho jakautuu?"}
+      ]
     },
     {
       "id": "fy5-15-L2-10",
@@ -384,7 +420,10 @@
       "text": "Hyttysen ininä on $0{,}50\\,\\text{m}$:n päässä hyttysestä tasoltaan $30\\,\\text{dB}$. Kuinka kaukaa ininän voisi periaatteessa kuulla, eli millä etäisyydellä sen taso laskee kuulokynnykselle? Oletetaan, että hyttynen on pistemäinen lähde, ääni leviää tasaisesti joka suuntaan eikä heijastu tai vaimene ja ympärillä on täysin hiljaista. Anna vastaus metreinä.",
       "answer": 16,
       "unit": "m",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 500, "feedback": "Intensiteetti heikkenee etäisyyden neliössä. Tarkista, miten etäisyys ratkaistaan tasoerosta."}
+      ]
     },
     {
       "id": "fy5-15-L3-03",

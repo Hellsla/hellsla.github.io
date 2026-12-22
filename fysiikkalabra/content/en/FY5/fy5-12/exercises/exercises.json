@@ -6,7 +6,10 @@
       "text": "Two pulses travel towards each other on a string. Both displace the string upwards, one by at most $2.5\\,\\text{cm}$ and the other by $1.5\\,\\text{cm}$. How large is the greatest displacement of the string at the moment when the peaks of the pulses are on top of each other?",
       "answer": 4.0,
       "unit": "cm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1, "feedback": "The pulses are on the same side of the rope. How do their displacements combine?"}
+      ]
     },
     {
       "id": "fy5-12-L1-02",
@@ -15,7 +18,10 @@
       "text": "Two pulses meet on a string. One displaces the string by at most $3.0\\,\\text{cm}$ upwards, the other by $1.2\\,\\text{cm}$ downwards. What is the displacement of the string at the point where the centres of the pulses are on top of each other? Upwards is the positive direction. Give the answer with its sign in centimetres.",
       "answer": 1.8,
       "unit": "cm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 4.2, "feedback": "The pulses are on opposite sides of the rope. Take the signs of the displacements into account."}
+      ]
     },
     {
       "id": "fy5-12-L1-03",
@@ -31,7 +37,10 @@
       "text": "Two loudspeakers in phase play a sound with a wavelength of $0.68\\,\\text{m}$. What is the smallest path difference at which the sound is weak at the listening point? Give the answer in metres.",
       "answer": 0.34,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.68, "feedback": "At a quiet point the waves are in opposite phase. How large is the path difference then compared with the wavelength?"}
+      ]
     },
     {
       "id": "fy5-12-L1-05",
@@ -39,7 +48,10 @@
       "text": "Two sources in a ripple tank vibrate in phase, and the wavelength is $1.5\\,\\text{cm}$. On the perpendicular bisector there is the line of constructive interference $n = 0$, and on each side of it the next ones are $n = 1$ and $n = 2$. How large is the path difference on the line $n = 2$? Give the answer in centimetres.",
       "answer": 3.0,
       "unit": "cm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.5, "feedback": "Check which order of line the point is on."}
+      ]
     },
     {
       "id": "fy5-12-L1-06",
@@ -111,7 +123,10 @@
       ],
       "answer": 200,
       "unit": "Hz",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 400, "feedback": "At a quiet point the waves are in opposite phase. How large is the path difference then compared with the wavelength?"}
+      ]
     }
   ],
   "level2": [
@@ -122,7 +137,10 @@
       "text": "Two loudspeakers A and B in phase are $1.20\\,\\text{m}$ apart.\n\nA listener stands $1.60\\,\\text{m}$ from loudspeaker B directly in front of it, so that the line between the listener and loudspeaker B is perpendicular to the line between the loudspeakers.\n\nWhat is the greatest wavelength at which it is quiet at the listener's position? Give the answer in metres.",
       "answer": 0.8,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.4, "feedback": "At a quiet point the waves are in opposite phase. How large is the path difference then compared with the wavelength?"}
+      ]
     },
     {
       "id": "fy5-12-L2-02",
@@ -130,7 +148,11 @@
       "text": "Two sources in a ripple tank vibrate in phase at a frequency of $15\\,\\text{Hz}$, and the waves travel at a speed of $0.30\\,\\text{m/s}$. Point Q is on the nodal line nearest to the perpendicular bisector, and it is $9.0\\,\\text{cm}$ from source $S_2$, which is the nearer one. How far is point Q from source $S_1$? Give the answer in centimetres.",
       "answer": 10.0,
       "unit": "cm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 8, "feedback": "Which source is closer to Q? Check which way the path difference goes."},
+        {"value": 11, "feedback": "On a nodal line the waves cancel. How large is the path difference then?"}
+      ]
     },
     {
       "id": "fy5-12-L2-03",
@@ -138,7 +160,10 @@
       "text": "Two sources in a ripple tank vibrate in phase, and the wavelength is $2.0\\,\\text{cm}$.\n\nThe path from source $S_1$ to point R is $14.0\\,\\text{cm}$ and from source $S_2$ $9.0\\,\\text{cm}$. Source $S_1$ vibrates more strongly: the amplitude of its wave at point R is $3.0\\,\\text{mm}$ and that of the wave from $S_2$ is $2.0\\,\\text{mm}$.\n\nWhat is the amplitude of the vibration of the water at point R? Give the answer in millimetres.",
       "answer": 1.0,
       "unit": "mm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5, "feedback": "Check whether the waves are in phase or in opposite phase at R."}
+      ]
     },
     {
       "id": "fy5-12-L2-04",
@@ -146,7 +171,10 @@
       "text": "Two equally large pulses of the same shape travel towards each other on a long taut string, one above the string and the other below it. The distance between the centres of the pulses is at first $1.20\\,\\text{m}$, and each pulse travels at a speed of $0.40\\,\\text{m/s}$. How long does it take before the string is completely straight for a moment? Give the answer in seconds.",
       "answer": 1.5,
       "unit": "s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 3, "feedback": "Both pulses move. How far does each one get?"}
+      ]
     },
     {
       "id": "fy5-12-L2-05",
@@ -326,7 +354,10 @@
       "figure": "fy5-12/ruudukko-tehtava",
       "answer": 0.5,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1, "feedback": "You counted in squares. Check what length one square stands for."}
+      ]
     },
     {
       "id": "fy5-12-L2-10",
@@ -339,7 +370,10 @@
       "text": "Source material: <a href=\"https://phet.colorado.edu/en/simulations/wave-interference\" target=\"_blank\" rel=\"noopener\">PhET – Wave Interference</a>\n\nWhere do two sound waves reinforce each other? Use the simulation to study the interference produced by two wave sources in phase. The simulation runs in a browser with nothing to install. Open its second screen (Interference), choose sound as the wave type and start both sources from the sources’ own buttons.\n\na) Describe the kinds of places where regions of constructive and destructive interference form.\n\nb) Change the frequency of the wave sources and study how the interference pattern changes. Explain the change using the wavelength.\n\nc) The wavelength of two sound sources in phase is $0.80\\,\\text{m}$. Calculate the smallest positive path differences at which constructive and destructive interference occur. In your written answer also give the next path difference of destructive interference.\n\nd) Explain why the sound from two loudspeakers can differ in loudness at different places in a room. Why is a real sound field more complicated than the ideal model of the simulation?\n\nEnter in the answer box the smallest positive path difference of part c) at which the interference is destructive, in metres.",
       "answer": 0.4,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.8, "feedback": "At a quiet point the waves are in opposite phase. How large is the path difference then compared with the wavelength?"}
+      ]
     }
   ],
   "level3": [
@@ -365,7 +399,10 @@
       "text": "A harbour breakwater has two narrow gaps, $16.0\\,\\text{m}$ apart.\n\nAt sea the waves come straight towards the breakwater, so that the wave crests are parallel to it. The waves coming through the gaps spread into the harbour.\n\nA boat is anchored $30.0\\,\\text{m}$ from one gap, directly in front of it perpendicular to the breakwater, and the boat is on the nodal line nearest to the perpendicular bisector of the gaps, where the water is almost calm.\n\nJustify why the gaps act like two sources in phase, and calculate the wavelength of the waves. Give the answer in metres.",
       "answer": 8.0,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 4, "feedback": "At a quiet point the waves are in opposite phase. How large is the path difference then compared with the wavelength?"}
+      ]
     },
     {
       "id": "fy5-12-L3-04",
@@ -419,7 +456,10 @@
       "figure": "fy5-12/ruudukko-tehtava",
       "answer": 340,
       "unit": "Hz",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 680, "feedback": "At a quiet point the waves are in opposite phase. How large is the path difference then compared with the wavelength?"}
+      ]
     }
   ]
 }

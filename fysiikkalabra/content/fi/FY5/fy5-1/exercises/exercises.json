@@ -159,7 +159,11 @@
    "text": "Ovi avataan vetämällä kahvaan sidottua narua. Kahva on $0{,}75\\,\\text{m}$:n päässä saranoista, ja narun jännitysvoima on $40\\,\\text{N}$. Naru on $35^\\circ$:n kulmassa oven tasoon nähden. Kuinka suuri on narun voiman momentti saranoiden suhteen?",
    "answer": 17.2,
    "unit": "Nm",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 30, "feedback": "Voima ei ole kohtisuorassa vartta vastaan. Mieti, mikä osa voimasta kiertää."},
+    {"value": 24.57, "feedback": "Tarkista, mihin suuntaan nähden kulma on annettu. Piirrä varsi ja voiman kohtisuora komponentti."}
+   ]
   },
   {
    "id": "fy5-1-L2-02",
@@ -175,7 +179,11 @@
    "text": "Vaakasuora lauta kääntyy vasemmassa päässään olevan akselin ympäri. Laudan oikeaan päähän, $0{,}50\\,\\text{m}$:n päähän akselista, vaikuttaa $30\\,\\text{N}$:n voima suoraan ylöspäin. Lisäksi $0{,}20\\,\\text{m}$:n päähän akselista vaikuttaa $40\\,\\text{N}$:n voima suoraan alaspäin. Kuinka suuri on voimien kokonaismomentti akselin suhteen, kun vastapäivään kiertävä momentti on positiivinen?",
    "answer": 7.0,
    "unit": "Nm",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 23, "feedback": "Voimat kiertävät lautaa eri suuntiin. Ota momenttien etumerkit huomioon."},
+    {"value": 15, "feedback": "Lautaan vaikuttaa kaksi voimaa, joilla on momentti. Ota molemmat mukaan."}
+   ]
   },
   {
    "id": "fy5-1-L2-04",
@@ -183,7 +191,11 @@
    "text": "Vesijohdon sulkuventtiilin vipu on $0{,}25\\,\\text{m}$ pitkä, ja venttiili kääntyy vasta $50\\,\\text{Nm}$:n momentilla. Vipua vedetään sen päästä niin, että voima on $60^\\circ$:n kulmassa vivun jatkeeseen nähden. Kuinka suuri voima tarvitaan?",
    "answer": 231,
    "unit": "N",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 200, "feedback": "Voima ei ole kohtisuorassa vartta vastaan. Mieti, mikä osa voimasta kiertää."},
+    {"value": 400, "feedback": "Tarkista, mikä voiman komponentti on kohtisuorassa vipua vastaan. Piirrä kuva ja merkitse kulma."}
+   ]
   },
   {
    "id": "fy5-1-L2-05",
@@ -282,7 +294,11 @@
    ],
    "answer": 21.6,
    "unit": "Nm",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 27, "feedback": "Mittaus alkaa avaimen päästä, mutta akseli on muualla. Piirrä kuva: onko käden etäisyys akselista mitattua pidempi vai lyhyempi?"},
+    {"value": 24.3, "feedback": "Tämä on oppilaan tulos, jossa on virhe. Mistä kohdasta varsi pitää mitata?"}
+   ]
   }
  ],
  "level3": [
@@ -292,7 +308,10 @@
    "text": "Pyöräilijän jalka painaa poljinta suoraan alaspäin $500\\,\\text{N}$:n voimalla. Polkimen etäisyys kammen akselista on $0{,}175\\,\\text{m}$. Kampi osoittaa eteenpäin ja $45^\\circ$ vaakatason alapuolelle.\n\nMissä kammen asennossa sama voima antaisi suurimman momentin ja missä nollan? Kuinka suuri on jalan voiman momentti kammen akselin suhteen kammen ollessa tässä $45^\\circ$:n asennossa?",
    "answer": 61.9,
    "unit": "Nm",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 87.5, "feedback": "Voima on pystysuora, mutta kampi on vinossa. Mikä on voiman varsi, eli akselin kohtisuora etäisyys voiman vaikutussuorasta?"}
+   ]
   },
   {
    "id": "fy5-1-L3-02",
@@ -300,7 +319,10 @@
    "text": "Aikuinen työntää puutarhaporttia kahvasta, $0{,}40\\,\\text{m}$:n päästä saranoista, $50\\,\\text{N}$:n voimalla kohtisuoraan porttia vastaan. Lapsi jaksaa työntää vain $20\\,\\text{N}$:n voimalla. Lapsikin työntää kohtisuoraan porttia vastaan. Kuinka kaukana saranoista lapsen on työnnettävä, jotta hänen voimansa vääntövaikutus olisi yhtä suuri kuin aikuisen?",
    "answer": 1.0,
    "unit": "m",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 0.16, "feedback": "Jako on väärin päin. Mieti, pitäisikö tuloksen olla suurempi vai pienempi kuin lähtöarvo."}
+   ]
   },
   {
    "id": "fy5-1-L3-03",
@@ -308,7 +330,11 @@
    "text": "Ristiavaimen varret ulottuvat $0{,}20\\,\\text{m}$:n päähän mutterin keskeltä kummallekin puolelle. Asentaja painaa vasemman varren päätä $120\\,\\text{N}$:n voimalla suoraan alaspäin ja vetää oikean varren päätä $120\\,\\text{N}$:n voimalla suoraan ylöspäin. Varret ovat vaakasuorassa. Mikä on käsien voimien summa? Kuinka suuri on käsien voimien kokonaismomentti mutterin akselin suhteen?",
    "answer": 48,
    "unit": "Nm",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 24, "feedback": "Molemmat kädet kiertävät mutteria samaan suuntaan. Ota molemmat momentit mukaan."},
+    {"value": 0, "feedback": "Voimien summa ja momenttien summa ovat eri asioita. Mieti, mihin suuntaan kumpikin käsi kiertää."}
+   ]
   },
   {
    "id": "fy5-1-L3-04",
