@@ -36,6 +36,23 @@
     "**Vastaus.** $s={{a}}\\,\\text{m}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Matka on puolet siitä, minkä kappale kulkisi, jos sillä olisi koko ajan loppunopeus $at$."
    ]
+  },
+  "aika": {
+   "tilanne": {
+    "auto": "Auto lähtee levosta eli paikaltaan ja kiihdyttää tasaisesti. Kiihtyvyys on ${{acc}}\\,\\text{m/s}^2$. Auto kulkee matkan ${{s}}\\,\\text{m}$.",
+    "pyora": "Pyöräilijä lähtee levosta eli paikaltaan ja kiihdyttää tasaisesti. Kiihtyvyys on ${{acc}}\\,\\text{m/s}^2$. Pyöräilijä kulkee matkan ${{s}}\\,\\text{m}$.",
+    "kelkka": "Kelkka lähtee mäessä levosta eli paikaltaan ja kiihtyy tasaisesti. Kiihtyvyys on ${{acc}}\\,\\text{m/s}^2$. Kelkka kulkee matkan ${{s}}\\,\\text{m}$."
+   },
+   "kysymys": "Kuinka kauan tämä matka kestää?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: alkunopeus $v_0=0$, kiihtyvyys $a={{acc}}\\,\\text{m/s}^2$ ja matka $s={{s}}\\,\\text{m}$. Kysytty: aika $t$.",
+    "**Periaate.** Kappale lähtee levosta, joten matka on $(t, v)$-kuvaajan alle jäävän kolmion pinta-ala. Ratkaise aika tästä yhtälöstä.",
+    "**Kaava.** $s=\\dfrac{1}{2}at^2$. Siitä saadaan $t=\\sqrt{\\dfrac{2s}{a}}$.",
+    "**Muunnokset.** Ei tarvita: arvot ovat jo yksiköissä $\\text{m}$ ja $\\text{m/s}^2$.",
+    "**Laskeminen.** $t=\\sqrt{\\dfrac{2\\cdot {{s}}\\,\\text{m}}{ {{acc}}\\,\\text{m/s}^2 }}$",
+    "**Vastaus.** $t={{a}}\\,\\text{s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Kun sijoitat tuloksen kaavaan $\\dfrac12at^2$, saat annetun matkan. Pidempi matka kestää kauemmin."
+   ]
   }
  },
  "virheet": {
@@ -43,6 +60,8 @@
   "km-nelio": "Et korottanut aikaa toiseen potenssiin. Termi on $\\dfrac{1}{2}at^2$: nopeuden kasvu $at$ kerrotaan vielä ajalla.",
   "km-v0": "Alkunopeus puuttuu. Kappaleella on jo alussa nopeus, joten matkaan kuuluu myös suorakulmio $v_0t$.",
   "kl-puoli": "Puolikas puuttuu. Levosta lähtevän matka on kolmion pinta-ala, joten ota siitä puolet: $\\dfrac{1}{2}at^2$.",
-  "kl-nelio": "Et korottanut aikaa toiseen potenssiin. Matka on $\\dfrac{1}{2}at^2$."
+  "kl-nelio": "Et korottanut aikaa toiseen potenssiin. Matka on $\\dfrac{1}{2}at^2$.",
+  "ka-juuri": "Neliöjuuri puuttuu. Yhtälöstä saadaan $t^2$. Aika on sen neliöjuuri.",
+  "ka-kaksi": "Kerroin 2 puuttuu. Yhtälöstä $s=\\dfrac12at^2$ saadaan $t^2=\\dfrac{2s}{a}$."
  }
 }

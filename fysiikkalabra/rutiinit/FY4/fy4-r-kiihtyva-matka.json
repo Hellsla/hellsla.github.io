@@ -188,6 +188,85 @@
      "kaava": "acc * t / 2"
     }
    ]
+  },
+  {
+   "id": "aika",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "s": {
+     "yksikko": "m",
+     "sn": 3
+    },
+    "acc": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "auto",
+     "alue": {
+      "s": [
+       "20.0",
+       "150"
+      ],
+      "acc": [
+       "1.50",
+       "4.00"
+      ]
+     }
+    },
+    {
+     "id": "pyora",
+     "alue": {
+      "s": [
+       "10.0",
+       "60.0"
+      ],
+      "acc": [
+       "0.500",
+       "1.00"
+      ]
+     }
+    },
+    {
+     "id": "kelkka",
+     "alue": {
+      "s": [
+       "10.0",
+       "80.0"
+      ],
+      "acc": [
+       "1.00",
+       "3.00"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "sqrt(2 * s / acc)",
+    "yksikko": "s",
+    "sn": [
+     "s",
+     "acc"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus >= 2",
+    "vastaus <= 15"
+   ],
+   "virheet": [
+    {
+     "id": "ka-juuri",
+     "kaava": "2 * s / acc"
+    },
+    {
+     "id": "ka-kaksi",
+     "kaava": "sqrt(s / acc)"
+    }
+   ]
   }
  ],
  "testit": [
@@ -258,6 +337,38 @@
     "t": "6.70"
    },
    "vastaus": "30.3"
+  },
+  {
+   "variantti": "aika",
+   "syote": {
+    "s": "45.0",
+    "acc": "2.50"
+   },
+   "vastaus": "6.00"
+  },
+  {
+   "variantti": "aika",
+   "syote": {
+    "s": "10.0",
+    "acc": "1.00"
+   },
+   "vastaus": "4.47"
+  },
+  {
+   "variantti": "aika",
+   "syote": {
+    "s": "200",
+    "acc": "4.00"
+   },
+   "vastaus": "10.0"
+  },
+  {
+   "variantti": "aika",
+   "syote": {
+    "s": "22.3",
+    "acc": "1.44"
+   },
+   "vastaus": "5.57"
   }
  ]
 }

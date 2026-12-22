@@ -36,6 +36,23 @@
     "**Answer.** $s={{a}}\\,\\text{m}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
     "**Reasonableness.** The distance is half of what the body would travel if it moved all the time at its final velocity $at$."
    ]
+  },
+  "aika": {
+   "tilanne": {
+    "auto": "A car starts from rest and accelerates uniformly with acceleration ${{acc}}\\,\\text{m/s}^2$ over a distance of ${{s}}\\,\\text{m}$.",
+    "pyora": "A cyclist starts from rest and accelerates uniformly with acceleration ${{acc}}\\,\\text{m/s}^2$ over a distance of ${{s}}\\,\\text{m}$.",
+    "kelkka": "A sledge starts from rest on a hill and accelerates uniformly with acceleration ${{acc}}\\,\\text{m/s}^2$ over a distance of ${{s}}\\,\\text{m}$."
+   },
+   "kysymys": "How long does this distance take?",
+   "ratkaisu": [
+    "**Given and asked.** Given: the initial velocity $v_0=0$, the acceleration $a={{acc}}\\,\\text{m/s}^2$ and the distance $s={{s}}\\,\\text{m}$. Asked: the time $t$.",
+    "**Principle.** The body starts from rest, so the distance is the area of the triangle under the $(t, v)$ graph. The time is solved from this equation.",
+    "**Formula.** $s=\\dfrac{1}{2}at^2$, which gives $t=\\sqrt{\\dfrac{2s}{a}}$.",
+    "**Conversions.** None needed: the values are already in $\\text{m}$ and $\\text{m/s}^2$.",
+    "**Substitution.** $t=\\sqrt{\\dfrac{2\\cdot {{s}}\\,\\text{m}}{ {{acc}}\\,\\text{m/s}^2 }}$",
+    "**Answer.** $t={{a}}\\,\\text{s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Putting the result into $\\dfrac12at^2$ gives back the given distance. A longer distance takes longer."
+   ]
   }
  },
  "virheet": {
@@ -43,6 +60,8 @@
   "km-nelio": "The time was not squared. The accelerating term is $\\dfrac{1}{2}at^2$: the velocity increase $at$ is multiplied by the time once more.",
   "km-v0": "The initial velocity is missing. The body already has a velocity at the start, so the distance also includes the rectangle $v_0t$.",
   "kl-puoli": "The factor one half is missing. The distance from rest is the area of a triangle, so take half of it: $\\dfrac{1}{2}at^2$.",
-  "kl-nelio": "The time was not squared. The distance is $\\dfrac{1}{2}at^2$, where the time is to the second power."
+  "kl-nelio": "The time was not squared. The distance is $\\dfrac{1}{2}at^2$, where the time is to the second power.",
+  "ka-juuri": "The square root is missing. The equation gives $t^2$, and the time is its square root.",
+  "ka-kaksi": "The factor 2 is missing. From $s=\\dfrac12at^2$ you get $t^2=\\dfrac{2s}{a}$."
  }
 }
