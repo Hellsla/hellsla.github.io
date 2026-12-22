@@ -36,12 +36,12 @@ fy7-2	444	= 3{,}324 \cdot 10^{-26}\,\text{kg}	= 3.324 \cdot 10^{-26}\,\text{kg}
 fy7-3	258	B = \frac{\mu_0 I}{2\pi r}	B = \frac{\mu_0 I}{2\pi r}	suoran virtajohtimen magneettivuon tiheys	magnetic flux density of a straight current-carrying wire	MAFY	Sähkömagnetismin kaavoja	MAFY: B = μ₀I/(2πr)
 fy7-3	315	B = \mu_0 \frac{N I}{l}	B = \mu_0 \frac{N I}{l}	pitkän käämin magneettivuon tiheys	magnetic flux density of a long solenoid	MAFY	Sähkömagnetismin kaavoja	MAFY: B = Nμ₀I/ℓ; tunnin merkintä l, sama kaava
 fy7-3	382	B = \mu_0 \frac{N I}{l}	B = \mu_0 \frac{N I}{l}					
-fy7-3	382	k = \frac{B}{B_\text{Maa}}	k = \frac{B}{B_\text{Earth}}					
+fy7-3	382	\frac{B}{B_\text{Maa}}	\frac{B}{B_\text{Earth}}					
 fy7-3	396	B = \mu_0 \frac{N I}{l}	B = \mu_0 \frac{N I}{l}					
 fy7-3	396	= 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}	= 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}					
 fy7-3	396	\cdot \frac{600 \cdot 2{,}50\,\text{A}}{0{,}150\,\text{m}}	\cdot \frac{600 \cdot 2.50\,\text{A}}{0.150\,\text{m}}					
 fy7-3	396	= 0{,}012566\,\text{T}	= 0.012566\,\text{T}					
-fy7-3	396	k = \frac{0{,}012566\,\text{T}}{50 \cdot 10^{-6}\,\text{T}}	k = \frac{0.012566\,\text{T}}{50 \cdot 10^{-6}\,\text{T}}					
+fy7-3	396	\frac{B}{B_\text{Maa}} = \frac{0{,}012566\,\text{T}}{50 \cdot 10^{-6}\,\text{T}}	\frac{B}{B_\text{Earth}} = \frac{0.012566\,\text{T}}{50 \cdot 10^{-6}\,\text{T}}					
 fy7-3	396	= 251{,}3	= 251.3					
 fy7-4	177	F = I l B \sin\alpha	F = I l B \sin\alpha	suoraan johtimeen kohdistuva magneettinen voima	magnetic force on a straight conductor	MAFY	Sähkömagnetismin kaavoja	MAFY: F_M = IℓB_⊥; tunnin merkintä l ja B sin α (B_⊥ = B sin α)
 fy7-4	212	B_1 = \frac{\mu_0 I_1}{2\pi r}	B_1 = \frac{\mu_0 I_1}{2\pi r}					
