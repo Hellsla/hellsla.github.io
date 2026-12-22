@@ -41,7 +41,7 @@ Vain Python laskee vastauksen (päätös 1). Selain arpoo taulukosta rivin eikä
 | `virheet[]` | `id`, `kaava`: oppilaan näkemillä luvuilla ilman muunnosta laskettu vääräksi tarkoitettu arvo |
 | `testit[]` | `variantti`, `syote`, `vastaus`: **käsin lasketut**, vähintään 4 per variantti (tyypillinen, alaraja, yläraja, pyöristysraja) |
 
-Lausekkeissa: luvut (piste desimaalimerkkinä), nimet, `+ - * /`, `^` kokonaislukupotenssilla, sulut. Yksiköt: `m g t s min h d A K mol L Hz N Pa J W C V` ja etuliitteet `p n µ m c d h k M G T`; lisäksi `%` yksinään (dimensioton, kerroin 0,01; ei yksikkötaulukossa; tekstissä `{{a}}\,\%`) (`kg/m^3`, `cm^2`, `km/h`, `kg*m/s^2`; vasemmalta oikealle, ei sulkuja).
+Lausekkeissa: luvut (piste desimaalimerkkinä), nimet, `+ - * /`, `^` kokonaislukupotenssilla, sulut. Yksiköt: `m g t s min h d A K mol L Hz N Pa J W C V` ja etuliitteet `p n µ m c d h k M G T`; lisäksi wattitunti `Wh`, `kWh`, `MWh` ym. (3600 J kertaa etuliite) ja `%` yksinään (dimensioton, kerroin 0,01; ei yksikkötaulukossa; tekstissä `{{a}}\,\%`) (`kg/m^3`, `cm^2`, `km/h`, `kg*m/s^2`; vasemmalta oikealle, ei sulkuja).
 
 ## Mitä generaattori takaa
 
