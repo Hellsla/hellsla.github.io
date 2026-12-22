@@ -56,6 +56,7 @@ new p5((p) => {
     if (za === zb) return ['ei', 1];                                       // both on one wire: nothing between the probes
     return [lo === 0 && hi === 1 ? 'lamppu' : lo === 1 ? 'vastus' : 'paristo', za < zb ? 1 : -1];
   };
+  const sameWire = () => !!probes.red.node && !!probes.black.node && ZONE[probes.red.node] === ZONE[probes.black.node];   // both probes touch one wire: connected, but no voltage between them
   const place = (pos) => {                                                 // the select's choice puts the probes in their usual places, the right way round
     for (const [i, w] of ['red', 'black'].entries()) probes[w] = pos === 'ei' ? { node: null, at: PARK[w].slice() } : { node: CANON[pos][i], at: null };
     pol = 1;
@@ -115,11 +116,10 @@ new p5((p) => {
     p.createP(__('selite')).parent('sim-root').class('note');
     p.textFont('Arial');
     // the probes: dragged to a point of the circuit (they snap within SNAP units), or stepped from point to point with the arrow keys
-    const plain = (t) => t.replace(/\\[a-z]+|\\.|[${}]/g, ' ').replace(/\s+/g, ' ').trim();   // "$\text{V}\ \text{mA}$" -> "V mA": the jack a lead comes from names its probe
     const other = (w) => (w === 'red' ? 'black' : 'red');
     if (window.flSimDrag) window.flSimDrag(p.canvas, {
       handles: () => ['black', 'red'].map((w) => { const q = ptOf(w); return { id: w, x: X(q[0]), y: Y(q[1]), disabled: selPos.elt.disabled,
-        label: plain(w === 'black' ? __('com') : selRange.value() === 'A10' ? __('a10') : __('vma')), value: selPos.elt.options[selPos.elt.selectedIndex].text }; }),
+        label: __(w === 'black' ? 'musta_paa' : 'punainen_paa'), value: selPos.elt.options[selPos.elt.selectedIndex].text }; }),
       onDrag: (x, y, h, phase) => {
         const cx = Math.max(8, Math.min(392, (x - G.ox) / G.s)), cy = Math.max(34, Math.min(372, (y - G.oy) / G.s));
         probes[h.id] = { node: null, at: [cx, cy] };
@@ -147,7 +147,7 @@ new p5((p) => {
   p.draw = () => {
     const st = state(), R = st.R;
     const unitTex = '\\,\\text{' + R.unit + '}', q = R.mode === 'V' ? 'U' : 'I';
-    const val = st.off ? __('ei_kytketty_rivi') : st.fuse ? __('lukema_sulake') : st.ol ? __('lukema_ol')
+    const val = st.off ? __(sameWire() ? 'sama_johdin_rivi' : 'ei_kytketty_rivi') : st.fuse ? __('lukema_sulake') : st.ol ? __('lukema_ol')
       : __('lukema', { q: q, v: tx(typeof st.reading === 'number' ? st.reading : 0, R.dec) + unitTex });
     readout.html(__('lukemat', { alue: R.name, lukema: val, lamppu: st.on ? __('palaa') : __('ei_pala') }));
     window.simState = { N: st.N, U0: st.U0, kytkenta: st.pos, alue: st.key, mode: R.mode, IL: st.IL, IR: st.IR, Im: st.Im, Um: st.Um,

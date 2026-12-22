@@ -210,10 +210,10 @@
  },
  {
   "setup": "(() => { const key = (id, k, n) => { const h = document.querySelector('#sim-root .sim-handle[data-handle=' + id + ']'); for (let i = 0; i < n; i++) h.dispatchEvent(new KeyboardEvent('keydown', {key: k, bubbles: true})); }; window.simAdapter.reset(); key('red', 'ArrowRight', 1); })()",
-  "expr": "(() => { const S = window.simState; return S.kytkenta === 'ei' && S.mittapaat.punainen === 'lampA' && S.mittapaat.musta === 'g1b' && S.reading === 0 && S.Im === 0 && Math.abs(S.IL - 0.1) < 1e-12 && S.lamppu === 'palaa' && window.simText('#sim-root .readout').includes('Mittari ei ole kytketty piiriin') ? 1 : 0 })()",
+  "expr": "(() => { const S = window.simState; return S.kytkenta === 'ei' && S.mittapaat.punainen === 'lampA' && S.mittapaat.musta === 'g1b' && S.reading === 0 && S.Im === 0 && Math.abs(S.IL - 0.1) < 1e-12 && S.lamppu === 'palaa' && window.simText('#sim-root .readout').includes('Molemmat mittapäät ovat samassa johtimessa') ? 1 : 0 })()",
   "expected": 1,
   "tol": 0,
-  "note": "probes (work queue 58.3): the red probe stepped past the black one to the lamp's left end; both are on the same ideal wire, so the meter is not connected: it reads 0, the select shows 'ei kytketty' and the circuit runs without it (I = 4,5 V / 45 Ω = 0,100 A)"
+  "note": "probes (work queue 58.3): the red probe stepped past the black one to the lamp's left end; both are on the same ideal wire, so nothing is between them: it reads 0, the readout says they are on one wire (B 637), the select shows 'ei kytketty' and the circuit runs without it (I = 4,5 V / 45 Ω = 0,100 A)"
  },
  {
   "setup": "(() => { const key = (id, k, n) => { const h = document.querySelector('#sim-root .sim-handle[data-handle=' + id + ']'); for (let i = 0; i < n; i++) h.dispatchEvent(new KeyboardEvent('keydown', {key: k, bubbles: true})); }; window.simAdapter.reset(); key('black', 'ArrowLeft', 1); key('red', 'ArrowRight', 1); key('black', 'ArrowRight', 1); })()",
@@ -256,5 +256,7 @@
   "expected": 1,
   "tol": 0,
   "note": "reset: the ammeter in series before the lamp, the right way round"
- }
+ },
+ {"setup": "(() => { window.simAdapter.reset(); document.querySelector('#sim-root .sim-handle[data-handle=red]').dispatchEvent(new KeyboardEvent('keydown', {key: 'ArrowRight', bubbles: true})); })()", "expr": "(() => { const m = window.simState.mittapaat, t = document.querySelector('#sim-root .readout').textContent; return window.simState.kytkenta === 'ei' && m.punainen !== 'irti' && m.musta !== 'irti' && t.includes('samassa johtimessa') && !t.includes('ei ole kytketty') ? 1 : 0 })()", "expected": 1, "tol": 0, "note": "both probes on one wire: the readout says so (B 637), not that the meter is not connected"},
+ {"setup": "(() => { window.simAdapter.reset(); window.simAdapter.set({kytkenta: 'ei'}); })()", "expr": "(() => { const t = document.querySelector('#sim-root .readout').textContent; return t.includes('ei ole kytketty') && !t.includes('samassa johtimessa') && [...document.querySelectorAll('#sim-root .sim-handle')].every((h) => /mittapää$/.test(h.getAttribute('aria-label') || '')) ? 1 : 0 })()", "expected": 1, "tol": 0, "note": "detached probes: not connected; the handles are named punainen mittapää and musta mittapää"}
 ]
