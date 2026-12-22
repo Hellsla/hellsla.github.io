@@ -116,21 +116,25 @@
       "title": "Koe 1: punainen valo, vain intensiteetti muuttuu",
       "intro": "Testaa ennuste 1. Natriumlevyä valaistaan punaisella valolla, $\\lambda = 650\\,\\text{nm}$; muuta vain intensiteettiä. Kirjaa lukemat ainakin kahdella intensiteetillä, esimerkiksi $20\\,\\%$ ja $100\\,\\%$. Irtoaako elektroneja jollain intensiteetillä?",
       "initial": {
+        "U": 0,
         "lambda": 650,
         "I": 20,
         "metal": "Na"
       },
       "locked": [
+        "U",
         "lambda",
         "metal"
       ],
       "vary": "I",
       "names": {
+        "U": "jarrutusjännite U",
         "lambda": "aallonpituus",
         "I": "intensiteetti",
         "metal": "metalli"
       },
       "units": {
+        "U": "V",
         "lambda": "nm",
         "I": "%"
       },
@@ -164,21 +168,25 @@
       "title": "Koe 2: violetti valo, vain intensiteetti muuttuu",
       "intro": "Testaa ennuste 2. Natriumlevyä valaistaan violetilla valolla, $\\lambda = 405\\,\\text{nm}$; muuta vain intensiteettiä. Kirjaa lukemat ainakin intensiteeteillä $20\\,\\%$ ja $40\\,\\%$, mieluiten myös $100\\,\\%$. Miten elektronien määrä ja suurin liike-energia muuttuvat?",
       "initial": {
+        "U": 0,
         "lambda": 405,
         "I": 20,
         "metal": "Na"
       },
       "locked": [
+        "U",
         "lambda",
         "metal"
       ],
       "vary": "I",
       "names": {
+        "U": "jarrutusjännite U",
         "lambda": "aallonpituus",
         "I": "intensiteetti",
         "metal": "metalli"
       },
       "units": {
+        "U": "V",
         "lambda": "nm",
         "I": "%"
       },
@@ -212,21 +220,25 @@
       "title": "Koe 3: vain aallonpituus muuttuu",
       "intro": "Arvaa ensin: kasvaako vai pieneneekö suurin liike-energia, kun aallonpituus lyhenee eli taajuus kasvaa? Intensiteetti on nyt $50\\,\\%$, joten mallissa fotoneja tulee sekunnissa yhtä monta joka aallonpituudella; muuta vain aallonpituutta. Kirjaa lukemat ainakin aallonpituuksilla $300\\,\\text{nm}$, $400\\,\\text{nm}$ ja $500\\,\\text{nm}$. Etsi sitten aallonpituus, jolla elektronien irtoaminen loppuu, ja kirjaa lukemat sen molemmin puolin. Vertaa, kuinka paljon fotonin energia ja suurin liike-energia muuttuvat mittausten välillä.",
       "initial": {
+        "U": 0,
         "lambda": 300,
         "I": 50,
         "metal": "Na"
       },
       "locked": [
+        "U",
         "I",
         "metal"
       ],
       "vary": "lambda",
       "names": {
+        "U": "jarrutusjännite U",
         "lambda": "aallonpituus",
         "I": "intensiteetti",
         "metal": "metalli"
       },
       "units": {
+        "U": "V",
         "lambda": "nm",
         "I": "%"
       },

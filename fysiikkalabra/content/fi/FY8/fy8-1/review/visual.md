@@ -1,17 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 5917c15ffaa7284e
+CONTENT-HASH: a0058f56b15383aa
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] sim 390 px — energy-bar tick numbers and the "natrium" label stay small on a phone, but legible. Optional: larger tick numbers.
-- [Minor] sim — the soft shadows and gradients add depth; keep them subtle so the colour semantics (photon purple, electron blue, metal grey) stay primary, as they are now.
+- [Minor] inquiry.json sim `howto` — "Jarrutusjännite hidastaa elektroneja. Pysäytysjännitteellä virta on nolla." introduces the second term without tying it to the first, and the sentence listing the readouts omits the current and the stopping voltage. Fix: "Säädin *Jarrutusjännite* asettaa jännitteen $U$, joka hidastaa elektroneja. Kun $U$ on vähintään pysäytysjännite $U_\text{s}$, virta on nolla." and add "virta ja pysäytysjännite" to the readout list.
+- [Minor] sim 1280 px — with the third slider, "Nopeus" sits alone at the right above a full-width "Metalli" select, which looks unbalanced. Put the two selects side by side, as at 390 px.
 
 ## Checked
-- Delta: sim.js restyle of the tube, plates, lamp, photons (white edge), electrons (spheres with trail) and energy bars (sheen, shadow); no text, label or formula changed.
-- Opened fy8-1-sim-1280 (initial state), fy8-1-sim-t100-1280 (running) and fy8-1-sim-t50-390 (running, phone): tube, plates, lamp and bars render without clipping; wavy photons stay legible on the light beam and the glass; electrons distinct from the background; bar outlines and LaTeX labels (hf, W, E_k,max, axis E (eV)) intact and upright units; readout, sliders, selects and closed boxes Käyttöohje, Mallin oletukset, Laskennan selitys unchanged; no overflow at 390 px.
-- Other figures, stages and exercise captures not opened (outside the diff).
+- fig-3-390 (energia: 525 nm, labels and arrow ends align with the lines), fig-4-390 (graph: shifted lines, f0 points, slope triangle).
+- theory-1280-1 to -4 (changed values, 286 nm display), example-390-1/-2 (2,36 eV chain, 0,70 eV).
+- sim-390, sim-t50-1280, stage-tutki-390-1, lab-1280, exp-koe-3-390-2 (voltage slider, current and stopping-voltage readouts).
+- open-tarkista-1280-1 to -3, open-exit-1280.
+- Own captures of the simulation at U = 0,40 V, 390 and 1280 px (not in the packet): plate "+" and collector "−" legible and clear of other labels, I = 4,3 nA, no clipping.
+- Not opened: other figures and exercise captures (outside the diff), opened Ennusta and the numeric question's solution.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

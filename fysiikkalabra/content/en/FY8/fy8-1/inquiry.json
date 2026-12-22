@@ -116,21 +116,25 @@
       "title": "Experiment 1: red light, only the intensity changes",
       "intro": "Test prediction 1. A sodium plate is illuminated with red light, $\\lambda = 650\\,\\text{nm}$; change only the intensity. Record the readouts at at least two intensities, for example $20\\,\\%$ and $100\\,\\%$. Are electrons released at any intensity?",
       "initial": {
+        "U": 0,
         "lambda": 650,
         "I": 20,
         "metal": "Na"
       },
       "locked": [
+        "U",
         "lambda",
         "metal"
       ],
       "vary": "I",
       "names": {
+        "U": "retarding voltage U",
         "lambda": "wavelength",
         "I": "intensity",
         "metal": "metal"
       },
       "units": {
+        "U": "V",
         "lambda": "nm",
         "I": "%"
       },
@@ -164,21 +168,25 @@
       "title": "Experiment 2: violet light, only the intensity changes",
       "intro": "Test prediction 2. A sodium plate is illuminated with violet light, $\\lambda = 405\\,\\text{nm}$; change only the intensity. Record the readouts at least at the intensities $20\\,\\%$ and $40\\,\\%$, preferably also $100\\,\\%$. How do the number of electrons and the maximum kinetic energy change?",
       "initial": {
+        "U": 0,
         "lambda": 405,
         "I": 20,
         "metal": "Na"
       },
       "locked": [
+        "U",
         "lambda",
         "metal"
       ],
       "vary": "I",
       "names": {
+        "U": "retarding voltage U",
         "lambda": "wavelength",
         "I": "intensity",
         "metal": "metal"
       },
       "units": {
+        "U": "V",
         "lambda": "nm",
         "I": "%"
       },
@@ -212,21 +220,25 @@
       "title": "Experiment 3: only the wavelength changes",
       "intro": "First guess: does the maximum kinetic energy increase or decrease when the wavelength gets shorter, that is when the frequency increases? The intensity is now $50\\,\\%$, so in the model the same number of photons arrives each second at every wavelength; change only the wavelength. Record the readouts at at least the wavelengths $300\\,\\text{nm}$, $400\\,\\text{nm}$ and $500\\,\\text{nm}$. Then find the wavelength at which the release of electrons stops, and record the readouts on both sides of it. Compare how much the photon energy and the maximum kinetic energy change between the measurements.",
       "initial": {
+        "U": 0,
         "lambda": 300,
         "I": 50,
         "metal": "Na"
       },
       "locked": [
+        "U",
         "I",
         "metal"
       ],
       "vary": "lambda",
       "names": {
+        "U": "retarding voltage U",
         "lambda": "wavelength",
         "I": "intensity",
         "metal": "metal"
       },
       "units": {
+        "U": "V",
         "lambda": "nm",
         "I": "%"
       },
