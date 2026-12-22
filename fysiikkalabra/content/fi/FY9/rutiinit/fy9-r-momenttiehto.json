@@ -4,9 +4,9 @@
  "variantit": {
   "mt-voima": {
    "tilanne": {
-    "vipu": "Vaakasuora tanko on tuettu painopisteestään. Vasemmalle puolelle, etäisyydelle ${{r1}}\\,\\text{m}$, vaikuttaa voima ${{f1}}\\,\\text{N}$ alaspäin. Oikealla puolella etäisyydellä ${{r2}}\\,\\text{m}$ painetaan alaspäin.",
+    "vipu": "Vaakasuora tanko on tuettu painopisteestään. Vasemmalla puolella, etäisyydellä ${{r1}}\\,\\text{m}$ tuesta, vaikuttaa voima ${{f1}}\\,\\text{N}$ alaspäin. Oikealla puolella etäisyydellä ${{r2}}\\,\\text{m}$ tuesta painetaan alaspäin.",
     "keinu": "Vaakasuoralla keinulaudalla, joka on tuettu keskeltään, lapsi painaa lautaa voimalla ${{f1}}\\,\\text{N}$ etäisyydellä ${{r1}}\\,\\text{m}$ tuesta. Toisella puolella lautaa painetaan etäisyydellä ${{r2}}\\,\\text{m}$.",
-    "orsi": "Orsi on tuettu keskeltään. Vasemmassa päässä kohdassa ${{r1}}\\,\\text{m}$ riippuu esine, joka vetää orretta voimalla ${{f1}}\\,\\text{N}$. Oikealla puolella kohtaan ${{r2}}\\,\\text{m}$ ripustetaan toinen esine."
+    "orsi": "Orsi on tuettu keskeltään. Vasemmalla puolella etäisyydellä ${{r1}}\\,\\text{m}$ tuesta riippuu esine, joka vetää orretta voimalla ${{f1}}\\,\\text{N}$. Oikealle puolelle etäisyydelle ${{r2}}\\,\\text{m}$ tuesta ripustetaan toinen esine."
    },
    "kysymys": "Kuinka suuri voima tarvitaan toiselle puolelle, jotta tasapaino säilyy vaakasuorassa asennossa?",
    "ratkaisu": [
@@ -40,7 +40,7 @@
    "tilanne": {
     "keinu": "Tasapaksulla, keskeltä tuetulla keinulaudalla lapsi, jonka massa on ${{m1}}\\,\\text{kg}$, istuu etäisyydellä ${{r1}}\\,\\text{m}$ tuesta. Aikuinen, jonka massa on ${{m2}}\\,\\text{kg}$, istuu toiselle puolelle niin, että lauta on vaakasuorassa.",
     "orsi": "Tasapaksulla, keskeltä tuetulla orrella riippuu reppu, jonka massa on ${{m1}}\\,\\text{kg}$, etäisyydellä ${{r1}}\\,\\text{m}$ tuesta. Toiselle puolelle ripustetaan laukku, jonka massa on ${{m2}}\\,\\text{kg}$, niin että orsi on vaakasuorassa.",
-    "kanto": "Tasapaksu, keskeltä tuettu lankku pidetään vaakasuorassa. Toisella puolella on säkki, jonka massa on ${{m1}}\\,\\text{kg}$, etäisyydellä ${{r1}}\\,\\text{m}$ tuesta. Toiselle puolelle pannaan säkki, jonka massa on ${{m2}}\\,\\text{kg}$."
+    "kanto": "Tasapaksu lankku on tuettu keskeltä. Toisella puolella on säkki, jonka massa on ${{m1}}\\,\\text{kg}$, etäisyydellä ${{r1}}\\,\\text{m}$ tuesta. Toiselle puolelle pannaan säkki, jonka massa on ${{m2}}\\,\\text{kg}$, niin että lankku pysyy tasapainossa vaakasuorassa."
    },
    "kysymys": "Kuinka kaukana tuesta toisen kappaleen pitää olla?",
    "ratkaisu": [

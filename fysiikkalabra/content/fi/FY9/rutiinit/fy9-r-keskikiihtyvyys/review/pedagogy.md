@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 5a2092c9c76e4da2
+CONTENT-HASH: ec1240c9ba9c2709
 
 ## Blocking
 None.
 
 ## Polish
-- fi-easy kk-levosta: "noin 1 m/s²:n suuruusluokkaa" is not plain; write "usein noin 1 m/s²".
+None.
 
 ## Checked
-Situation, question, seven solution steps and error feedback in fi, en and fi-easy; ranges and sample rows of every variant. Values are realistic in each context; feedback matches its error formula; picture and alt text fine.
+Round 2, delta (fi, en, fi-easy): tighter cap, plainer fi-easy sentence and the other text changes; nothing new to report.

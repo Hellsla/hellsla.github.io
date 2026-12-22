@@ -4,9 +4,9 @@
  "variantit": {
   "mt-voima": {
    "tilanne": {
-    "vipu": "A horizontal bar is supported at its centre of gravity. On the left, at a distance of ${{r1}}\\,\\text{m}$, a force of ${{f1}}\\,\\text{N}$ acts downwards. On the right, at a distance of ${{r2}}\\,\\text{m}$, someone presses down.",
+    "vipu": "A horizontal bar is supported at its centre of gravity. On the left, at a distance of ${{r1}}\\,\\text{m}$ from the support, a force of ${{f1}}\\,\\text{N}$ acts downwards. On the right, at a distance of ${{r2}}\\,\\text{m}$ from the support, someone presses down.",
     "keinu": "On a horizontal seesaw supported at its middle, a child presses the board with ${{f1}}\\,\\text{N}$ at ${{r1}}\\,\\text{m}$ from the support. On the other side the board is pressed at ${{r2}}\\,\\text{m}$.",
-    "orsi": "A rod is supported at its middle. On the left, at ${{r1}}\\,\\text{m}$, hangs an object that pulls the rod with ${{f1}}\\,\\text{N}$. On the right, at ${{r2}}\\,\\text{m}$, another object is hung."
+    "orsi": "A rod is supported at its middle. On the left, ${{r1}}\\,\\text{m}$ from the support, hangs an object that pulls the rod with ${{f1}}\\,\\text{N}$. On the right, ${{r2}}\\,\\text{m}$ from the support, another object is hung."
    },
    "kysymys": "What force is needed on the other side to keep it horizontal?",
    "ratkaisu": [
@@ -40,7 +40,7 @@
    "tilanne": {
     "keinu": "On a uniform seesaw supported at its middle, a child of mass ${{m1}}\\,\\text{kg}$ sits at ${{r1}}\\,\\text{m}$ from the support. An adult of mass ${{m2}}\\,\\text{kg}$ sits on the other side so that the board is horizontal.",
     "orsi": "A backpack of mass ${{m1}}\\,\\text{kg}$ hangs on a uniform rod supported at its middle, ${{r1}}\\,\\text{m}$ from the support. A bag of mass ${{m2}}\\,\\text{kg}$ is hung on the other side so that the rod is horizontal.",
-    "kanto": "A uniform plank supported at its middle is kept horizontal. On one side is a sack of mass ${{m1}}\\,\\text{kg}$ at ${{r1}}\\,\\text{m}$ from the support. A sack of mass ${{m2}}\\,\\text{kg}$ is put on the other side."
+    "kanto": "A uniform plank is supported at its middle. On one side is a sack of mass ${{m1}}\\,\\text{kg}$ at ${{r1}}\\,\\text{m}$ from the support. A sack of mass ${{m2}}\\,\\text{kg}$ is put on the other side so that the plank stays balanced and horizontal."
    },
    "kysymys": "How far from the support must the other mass be?",
    "ratkaisu": [

@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 99dff14691746a25
+CONTENT-HASH: 394616ad744c0454
 
 ## Blocking
 None.
 
 ## Polish
-- fi-easy step 2: "Törmäys on lyhyt. Siksi … liikemäärä säilyy" leaves out the reason; add that outside forces have hardly any effect in that time.
+- fi-easy step 2: "Törmäys on lyhyt. Siksi … liikemäärä säilyy" could add that outside forces have hardly any effect in that time.
 
 ## Checked
-All 12 `testit` recomputed with own formulas (Decimal, half up, 3 s.f.): all match. Both error formulas of each variant recomputed for those inputs; answers and error values of the 21 sample rows match too. Units, conversions, seven steps and feedback read in fi, en and fi-easy. Momentum model and its condition are stated (fi, en). Wagon, skater, cart and sledge values are realistic. Feedback matches the error formulas (m1v1/m2; m2v1/(m1+m2)). Picture and alt text agree with the task.
+Round 2 (delta). All 12 `testit` and all 900 generated rows (answers and both error values) recomputed with own formulas (Decimal, half up, 3 s.f.): no differences. Changed texts read in fi, en and fi-easy. "Täysin kimmoton" is the right name, as the bodies stay together. fi-easy feedback now names the missing mass correctly for m1v1/m2.

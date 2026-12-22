@@ -4,9 +4,9 @@
  "variantit": {
   "mt-voima": {
    "tilanne": {
-    "vipu": "Vaakasuora tanko on tuettu painopisteestään. Vasemmalla, etäisyydellä ${{r1}}\\,\\text{m}$, vaikuttaa voima ${{f1}}\\,\\text{N}$ alaspäin. Oikealla, etäisyydellä ${{r2}}\\,\\text{m}$, painetaan tankoa alaspäin.",
+    "vipu": "Vaakasuora tanko on tuettu painopisteestään. Vasemmalla, etäisyydellä ${{r1}}\\,\\text{m}$ tuesta, vaikuttaa voima ${{f1}}\\,\\text{N}$ alaspäin. Oikealla, etäisyydellä ${{r2}}\\,\\text{m}$ tuesta, painetaan tankoa alaspäin.",
     "keinu": "Keinulauta on vaakasuorassa ja tuettu keskeltä. Lapsi painaa lautaa voimalla ${{f1}}\\,\\text{N}$ etäisyydellä ${{r1}}\\,\\text{m}$ tuesta. Toisella puolella lautaa painetaan etäisyydellä ${{r2}}\\,\\text{m}$.",
-    "orsi": "Tanko on tuettu keskeltä. Vasemmalla etäisyydellä ${{r1}}\\,\\text{m}$ riippuu esine, joka vetää tankoa voimalla ${{f1}}\\,\\text{N}$. Oikealle etäisyydelle ${{r2}}\\,\\text{m}$ ripustetaan toinen esine."
+    "orsi": "Tanko on tuettu keskeltä. Vasemmalla etäisyydellä ${{r1}}\\,\\text{m}$ tuesta riippuu esine, joka vetää tankoa voimalla ${{f1}}\\,\\text{N}$. Oikealle etäisyydelle ${{r2}}\\,\\text{m}$ tuesta ripustetaan toinen esine."
    },
    "kysymys": "Kuinka suuri voima tarvitaan toiselle puolelle, että asento pysyy vaakasuorassa?",
    "ratkaisu": [
