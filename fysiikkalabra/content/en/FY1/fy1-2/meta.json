@@ -19,5 +19,9 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "fy1-1": "In $a\\cdot10^{n}$ form, one step in the exponent means ten times the size.",
+    "math:potenssit": "When you convert a square unit, the power is squared too: $(10^{3})^{2} = 10^{6}$."
+  }
 }

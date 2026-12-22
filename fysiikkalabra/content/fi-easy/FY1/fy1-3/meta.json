@@ -42,5 +42,8 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy1-merkitsevat-numerot": "Tulos on lukuarvo ja yksikkö. Se pyöristetään merkitsevien numeroiden mukaan."
+  }
 }

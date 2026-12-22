@@ -18,5 +18,9 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy1-satunnaisvirhe": "Random error scatters repeated measurements in both directions.",
+    "fy1-2": "Graph axes need a quantity symbol and a unit, for example $t$ and $\\text{s}$."
+  }
 }

@@ -44,5 +44,8 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "math:potenssit": "Kokoja vertaat jakamalla kymmenpotenssit: $10^{n} : 10^{m} = 10^{n-m}$."
+  }
 }

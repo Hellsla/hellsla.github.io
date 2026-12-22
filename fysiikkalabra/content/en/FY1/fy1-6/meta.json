@@ -16,5 +16,10 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy1-tasainen-liike": "In uniform motion the speed stays the same. Compare falling with this.",
+    "card:fy1-kulmakerroin": "The slope is the change in the vertical quantity per unit of the horizontal one.",
+    "fy1-2": "Convert a unit by replacing the old unit with its value in the new unit."
+  }
 }

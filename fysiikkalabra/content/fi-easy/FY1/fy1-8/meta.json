@@ -42,5 +42,11 @@
   ],
   "sim": false,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy1-tasainen-liike": "Esimerkki ja hypoteesi käyttävät tasaisen liikkeen mallia $s = vt$.",
+    "card:fy1-mittausvirhe": "Suhteellinen epävarmuus vertaa mittausepävarmuutta itse tulokseen.",
+    "card:fy1-satunnaisvirhe": "Toistot näyttävät satunnaisvirheen hajonnan. Tulos on mittausten keskiarvo.",
+    "card:fy1-kulmakerroin": "Pisteisiin sovitetun suoran kulmakerroin lasketaan kahdesta suoran pisteestä."
+  }
 }

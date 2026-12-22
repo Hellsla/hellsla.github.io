@@ -41,5 +41,9 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "fy1-1": "Muodossa $a\\cdot10^{n}$ yksi askel eksponentissa tarkoittaa kymmenkertaista kokoa.",
+    "math:potenssit": "Neliöyksikön muunnoksessa potenssikin korotetaan: $(10^{3})^{2} = 10^{6}$."
+  }
 }
