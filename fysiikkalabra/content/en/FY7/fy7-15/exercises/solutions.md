@@ -128,7 +128,7 @@ The share of the light of the display is at most $E_\text{max} - E_\text{b}$, an
 
 ## fy7-15-L1-06
 **Find:** why polarised sunglasses reduce especially the glare reflected from the surface of water.
-**Principle:** Light reflected from the surface of a dielectric such as water is partially polarised along the surface, so the glare from the surface of the water is polarised in the horizontal direction.
+**Principle:** Light reflected from the surface of water is partially polarised along the surface, so the glare from the surface of the water is polarised in the horizontal direction.
 
 A polariser lets through only the component of the electric field along its transmission axis and absorbs the component perpendicular to it. The transmission axis means the direction of oscillation of the electric field, not the direction in which the light travels.
 **Model answer:** Light reflected from the surface of water is partially polarised in the horizontal direction. The transmission axis of the film in the glasses is vertical, so the film absorbs the horizontal oscillation and lets through only the vertical one. In this way the glare is dimmed much more than other light.

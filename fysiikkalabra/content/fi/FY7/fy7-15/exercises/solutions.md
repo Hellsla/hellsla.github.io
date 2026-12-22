@@ -120,7 +120,7 @@
 
 ## fy7-15-L1-06
 **Kysytty:** miksi polaroidut aurinkolasit vähentävät erityisesti vedenpinnasta heijastuvaa häikäisyä.
-**Periaate:** Eristeen, kuten veden, pinnasta heijastunut valo on osittain polarisoitunutta pinnan suuntaan, joten vedenpinnan häikäisy on vaakasuuntaan polarisoitunutta. Polarisaattori päästää läpi vain sähkökentän läpäisysuuntaisen komponentin ja absorboi siihen nähden kohtisuoran komponentin. Läpäisysuunta tarkoittaa sähkökentän värähtelysuuntaa, ei valon etenemissuuntaa.
+**Periaate:** Veden pinnasta heijastunut valo on osittain polarisoitunutta pinnan suuntaan, joten vedenpinnan häikäisy on vaakasuuntaan polarisoitunutta. Polarisaattori päästää läpi vain sähkökentän läpäisysuuntaisen komponentin ja absorboi siihen nähden kohtisuoran komponentin. Läpäisysuunta tarkoittaa sähkökentän värähtelysuuntaa, ei valon etenemissuuntaa.
 **Mallivastaus:** Vedenpinnasta heijastunut valo on osittain polarisoitunutta vaakasuuntaan. Lasien kalvon läpäisysuunta on pystysuora, joten kalvo absorboi vaakasuuntaisen värähtelyn ja päästää läpi vain pystysuuntaisen. Näin häikäisy vaimenee paljon enemmän kuin muu valo. Jos kalvo olisi kallistettu, se päästäisi vaakasuuntaista valoa läpi, joten lasien suuntaus on tärkeä. Pelkkä tummennus ei erottaisi häikäisyä muusta valosta, eikä läpäisysuunta rajoita valon etenemissuuntaa.
 
 ## fy7-15-L1-07
