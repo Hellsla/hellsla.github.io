@@ -186,3 +186,6 @@ date	lang	id	file	before	after	source
 2026-12-22	en	fy7-16	content/en/FY7/fy7-16/meta.json	71d6d3e46c5f285c	0303609acabeb247	B 590 (PR #1787) ja B 653 (haara claude/b639-kirjaus, yövaltuus B 635): rivit opettajan hyväksymät, korjaukset koordinaattorin hyväksymät
 2026-12-22	en	fy7-16	prior:fy7-16.json	e3b0c44298fc1c14	fa81a44205a33967	B 590 (PR #1787) ja B 653 (haara claude/b639-kirjaus, yövaltuus B 635): rivit opettajan hyväksymät, korjaukset koordinaattorin hyväksymät
 2026-12-22	fi-easy	fy7-16	content/fi-easy/FY7/fy7-16/meta.json	740ec2f3e7b8068f	8da23d4317a6d7e2	B 590 (PR #1787) ja B 653 (haara claude/b639-kirjaus, yövaltuus B 635): rivit opettajan hyväksymät, korjaukset koordinaattorin hyväksymät
+2026-12-22	en	fy7-13	content/en/FY7/fy7-13/meta.json	8703b5d213e8bf15	3aa0c66722bf9372	B 590 (PR #1787) sekä B 653 ja B 667 (koordinaattorin hyväksymät korjaukset, yövaltuus B 635)
+2026-12-22	en	fy7-13	prior:fy7-13.json	e3b0c44298fc1c14	6a3bf4f6d4c90412	B 590 (PR #1787) sekä B 653 ja B 667 (koordinaattorin hyväksymät korjaukset, yövaltuus B 635)
+2026-12-22	fi-easy	fy7-13	content/fi-easy/FY7/fy7-13/meta.json	b62845ac18c60600	b4642a02cc23a207	B 590 (PR #1787) sekä B 653 ja B 667 (koordinaattorin hyväksymät korjaukset, yövaltuus B 635)

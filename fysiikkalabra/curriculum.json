@@ -2398,7 +2398,7 @@
         "prior": [
           {
             "to": "card:fy5-vahvistava-interferenssi",
-            "use": "Samanvaiheisten lähteiden aallot vahvistuvat, kun matkaero on $k\\lambda$."
+            "use": "Samanvaiheisten lähteiden aallot vahvistuvat, kun matkaero on $k\\lambda$ ($k=0,1,\\ldots$)."
           },
           {
             "to": "card:fy5-diffraktio",
