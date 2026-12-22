@@ -1,0 +1,44 @@
+{
+ "v": 1,
+ "nimi": "Värähtelyn kuvaaja",
+ "variantit": {
+  "voima": {
+   "tilanne": {
+    "*": "Kuvaaja esittää jousen varassa värähtelevän punnuksen poikkeamaa. Jousivakio on ${{k}}\\,\\text{N/m}$."
+   },
+   "kysymys": "Kuinka suuri on jousivoima suurimmillaan?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $k={{k}}\\,\\text{N/m}$, $A={{A}}\\,\\text{cm}$. Kysytty: suurin jousivoima $F$.",
+    "**Periaate.** Jousivoima on suurin, kun poikkeama on suurin eli amplitudi $A$. Se luetaan kuvasta: suurin poikkeama tasapainoasemasta.",
+    "**Kaava.** $F=kA$",
+    "**Muunnokset.** Amplitudi metreiksi: $A={{A}}\\,\\text{cm}={{A}}\\cdot10^{-2}\\,\\text{m}$.",
+    "**Sijoitus.** $F={{k}}\\,\\text{N/m}\\cdot{{A}}\\cdot10^{-2}\\,\\text{m}$",
+    "**Vastaus.** $F={{a}}\\,\\text{N}$. Kuvasta luettu arvo on kahden merkitsevän numeron tarkkuinen, joten vastauksessa on {{sn}} merkitsevää numeroa.",
+    "**Järkevyys.** Muutaman senttimetrin venymä antaa jäykkyyteen nähden pienen voiman."
+   ],
+   "kuva_alt": "Poikkeaman x kuvaaja ajan t funktiona: sinikäyrä nollasta kahteen sekuntiin."
+  },
+  "massa": {
+   "tilanne": {
+    "*": "Kuvaaja esittää jousen varassa värähtelevän punnuksen poikkeamaa. Jousivakio on ${{k}}\\,\\text{N/m}$."
+   },
+   "kysymys": "Mikä on punnuksen massa?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $k={{k}}\\,\\text{N/m}$, $T={{T}}\\,\\text{s}$. Kysytty: massa $m$.",
+    "**Periaate.** Jaksonaika $T$ on yhden värähdyksen kesto, esimerkiksi huipusta seuraavaan huippuun. Se luetaan kuvasta ja yhdistetään jousivärähtelijän jaksonaikaan.",
+    "**Kaava.** $T=2\\pi\\sqrt{\\dfrac{m}{k}}\\ \\Rightarrow\\ m=\\dfrac{kT^2}{4\\pi^2}$",
+    "**Muunnokset.** Ei tarvita: yksiköt sopivat yhteen.",
+    "**Sijoitus.** $m=\\dfrac{ {{k}}\\,\\text{N/m}\\cdot({{T}}\\,\\text{s})^2}{4\\pi^2}$",
+    "**Vastaus.** $m={{a}}\\,\\text{kg}$. Kuvasta luettu arvo on kahden merkitsevän numeron tarkkuinen, joten vastauksessa on {{sn}} merkitsevää numeroa.",
+    "**Järkevyys.** Jäykempi jousi tarvitsee suuremman massan samaan jaksonaikaan."
+   ],
+   "kuva_alt": "Poikkeaman x kuvaaja ajan t funktiona: sinikäyrä nollasta kahteen sekuntiin."
+  }
+ },
+ "virheet": {
+  "huipusta-huippuun": "Amplitudi mitataan tasapainoasemasta huippuun, ei huipusta pohjaan.",
+  "cm": "Muunna amplitudi senttimetreistä metreiksi.",
+  "puoli-jakso": "Jaksonaika on koko värähdyksen kesto, esimerkiksi huipusta seuraavaan huippuun.",
+  "pii": "Kun $T=2\\pi\\sqrt{m/k}$ korotetaan neliöön, myös $2\\pi$ korotetaan toiseen."
+ }
+}

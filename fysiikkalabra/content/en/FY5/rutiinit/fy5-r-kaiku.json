@@ -1,0 +1,55 @@
+{
+ "v": 1,
+ "nimi": "Distance from an echo",
+ "variantit": {
+  "ultraaani": {
+   "tilanne": {
+    "*": "The echo of an ultrasound pulse returns to the probe ${{t}}\\,\\mu\\text{s}$ after it was sent. The speed of sound is ${{v}}\\,\\text{km/s}$."
+   },
+   "kysymys": "How deep is the boundary?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $t={{t}}\\,\\mu\\text{s}$, $v={{v}}\\,\\text{km/s}$. Asked: the distance $d$.",
+    "**Principle.** The sound goes to the target and back, so in the time $t$ it travels $2d$.",
+    "**Formula.** $2d=vt\\ \\Rightarrow\\ d=\\dfrac{vt}{2}$",
+    "**Conversions.** $1\\,\\mu\\text{s}=10^{-6}\\,\\text{s}$ and $1\\,\\text{km/s}=1000\\,\\text{m/s}$.",
+    "**Substitution.** $d=\\dfrac{ {{v}}\\,\\text{km/s}\\cdot{{t}}\\,\\mu\\text{s} }{2}$",
+    "**Answer.** $d={{a}}\\,\\text{cm}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Is it reasonable?** The distance is half of the path the sound covers in the time $t$."
+   ],
+   "kuva_alt": "An ultrasound probe on the skin: the pulse goes down and echoes return from the tissue boundaries."
+  },
+  "luotain": {
+   "tilanne": {
+    "*": "The echo of a sonar pulse returns from the sea floor ${{t}}\\,\\text{ms}$ after it was sent. The speed of sound is ${{v}}\\,\\text{km/s}$."
+   },
+   "kysymys": "How deep is the sea there?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $t={{t}}\\,\\text{ms}$, $v={{v}}\\,\\text{km/s}$. Asked: the distance $d$.",
+    "**Principle.** The sound goes to the target and back, so in the time $t$ it travels $2d$.",
+    "**Formula.** $2d=vt\\ \\Rightarrow\\ d=\\dfrac{vt}{2}$",
+    "**Conversions.** $1\\,\\text{ms}=10^{-3}\\,\\text{s}$ and $1\\,\\text{km/s}=1000\\,\\text{m/s}$.",
+    "**Substitution.** $d=\\dfrac{ {{v}}\\,\\text{km/s}\\cdot{{t}}\\,\\text{ms} }{2}$",
+    "**Answer.** $d={{a}}\\,\\text{m}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Is it reasonable?** The distance is half of the path the sound covers in the time $t$."
+   ]
+  },
+  "lepakko": {
+   "tilanne": {
+    "*": "The echo of a bat's call returns from an insect ${{t}}\\,\\text{ms}$ after it was sent. The speed of sound is ${{v}}\\,\\text{m/s}$."
+   },
+   "kysymys": "How far away is the insect?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $t={{t}}\\,\\text{ms}$, $v={{v}}\\,\\text{m/s}$. Asked: the distance $d$.",
+    "**Principle.** The sound goes to the target and back, so in the time $t$ it travels $2d$.",
+    "**Formula.** $2d=vt\\ \\Rightarrow\\ d=\\dfrac{vt}{2}$",
+    "**Conversions.** $1\\,\\text{ms}=10^{-3}\\,\\text{s}$.",
+    "**Substitution.** $d=\\dfrac{ {{v}}\\,\\text{m/s}\\cdot{{t}}\\,\\text{ms} }{2}$",
+    "**Answer.** $d={{a}}\\,\\text{m}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Is it reasonable?** The distance is half of the path the sound covers in the time $t$."
+   ]
+  }
+ },
+ "virheet": {
+  "ei-puolitettu": "The sound goes there and back, so the path $vt$ is twice the distance."
+ }
+}

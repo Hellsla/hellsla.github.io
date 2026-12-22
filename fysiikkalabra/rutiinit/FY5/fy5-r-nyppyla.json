@@ -1,0 +1,235 @@
+{
+ "v": 1,
+ "id": "fy5-r-nyppyla",
+ "kurssi": "FY5",
+ "luvut": [
+  "fy5-4"
+ ],
+ "taito": "tukivoima-ympyraradalla",
+ "siemen": 20261703,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "notko",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy5/rutiini-nyppyla-notko.png",
+   "muuttujat": {
+    "m": {
+     "yksikko": "t",
+     "sn": 3
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    },
+    "v": {
+     "yksikko": "m/s",
+     "sn": 3
+    },
+    "r": {
+     "yksikko": "m",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "tie",
+     "alue": {
+      "m": [
+       "1.05",
+       "1.95"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ],
+      "v": [
+       "8.00",
+       "18.0"
+      ],
+      "r": [
+       "30.0",
+       "90.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "m * (g + v^2 / r)",
+    "yksikko": "kN",
+    "sn": [
+     "m",
+     "v",
+     "r"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "v * v <= 7 * r"
+   ],
+   "virheet": [
+    {
+     "id": "etumerkki",
+     "kaava": "m * (g - v^2 / r)"
+    },
+    {
+     "id": "vain-paino",
+     "kaava": "m * g"
+    }
+   ]
+  },
+  {
+   "id": "huippu",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy5/rutiini-nyppyla-huippu.png",
+   "muuttujat": {
+    "m": {
+     "yksikko": "t",
+     "sn": 3
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    },
+    "v": {
+     "yksikko": "m/s",
+     "sn": 3
+    },
+    "r": {
+     "yksikko": "m",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "tie",
+     "alue": {
+      "m": [
+       "1.05",
+       "1.95"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ],
+      "v": [
+       "8.00",
+       "18.0"
+      ],
+      "r": [
+       "30.0",
+       "90.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "m * (g - v^2 / r)",
+    "yksikko": "kN",
+    "sn": [
+     "m",
+     "v",
+     "r"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "v * v <= 7 * r"
+   ],
+   "virheet": [
+    {
+     "id": "etumerkki",
+     "kaava": "m * (g + v^2 / r)"
+    },
+    {
+     "id": "vain-paino",
+     "kaava": "m * g"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "notko",
+   "syote": {
+    "m": "1.25",
+    "g": "9.81",
+    "v": "15.0",
+    "r": "45.0"
+   },
+   "vastaus": "18.5"
+  },
+  {
+   "variantti": "notko",
+   "syote": {
+    "m": "1.05",
+    "g": "9.81",
+    "v": "8.00",
+    "r": "90.0"
+   },
+   "vastaus": "11.0"
+  },
+  {
+   "variantti": "notko",
+   "syote": {
+    "m": "1.95",
+    "g": "9.81",
+    "v": "18.0",
+    "r": "65.0"
+   },
+   "vastaus": "28.8"
+  },
+  {
+   "variantti": "notko",
+   "syote": {
+    "m": "1.45",
+    "g": "9.81",
+    "v": "12.5",
+    "r": "32.0"
+   },
+   "vastaus": "21.3"
+  },
+  {
+   "variantti": "huippu",
+   "syote": {
+    "m": "1.25",
+    "g": "9.81",
+    "v": "15.0",
+    "r": "45.0"
+   },
+   "vastaus": "6.01"
+  },
+  {
+   "variantti": "huippu",
+   "syote": {
+    "m": "1.05",
+    "g": "9.81",
+    "v": "8.00",
+    "r": "90.0"
+   },
+   "vastaus": "9.55"
+  },
+  {
+   "variantti": "huippu",
+   "syote": {
+    "m": "1.95",
+    "g": "9.81",
+    "v": "18.0",
+    "r": "65.0"
+   },
+   "vastaus": "9.41"
+  },
+  {
+   "variantti": "huippu",
+   "syote": {
+    "m": "1.45",
+    "g": "9.81",
+    "v": "12.5",
+    "r": "32.0"
+   },
+   "vastaus": "7.14"
+  }
+ ]
+}

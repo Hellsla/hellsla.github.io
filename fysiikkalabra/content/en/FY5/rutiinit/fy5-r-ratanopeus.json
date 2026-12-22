@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "nimi": "Speed on a circular path",
+ "variantit": {
+  "karuselli": {
+   "tilanne": {
+    "*": "A seat of a merry-go-round moves in a circle of radius ${{r}}\\,\\text{m}$. One revolution takes ${{T}}\\,\\text{s}$."
+   },
+   "kysymys": "What is the speed of the seat along its path?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $r={{r}}\\,\\text{m}$, $T={{T}}\\,\\text{s}$. Asked: the speed $v$.",
+    "**Principle.** In uniform circular motion the seat travels one circumference $2\\pi r$ in one period.",
+    "**Formula.** $v=\\dfrac{2\\pi r}{T}$",
+    "**Conversions.** None needed: the units already match.",
+    "**Substitution.** $v=\\dfrac{2\\pi\\cdot{{r}}\\,\\text{m}}{ {{T}}\\,\\text{s} }$",
+    "**Answer.** $v={{a}}\\,\\text{m/s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Is it reasonable?** The circumference $2\\pi r$ is more than six times the radius, and $v\\,T$ gives it back."
+   ]
+  },
+  "rumpu": {
+   "tilanne": {
+    "*": "The drum of a washing machine has a diameter of ${{d}}\\,\\text{cm}$ and it turns with the frequency ${{f}}\\,\\tfrac{1}{\\text{s}}$."
+   },
+   "kysymys": "What is the speed of the wall of the drum?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $d={{d}}\\,\\text{cm}$, $f={{f}}\\,\\tfrac{1}{\\text{s}}$. Asked: the speed $v$.",
+    "**Principle.** A point of the wall travels $2\\pi r$ each revolution, and there are $f$ revolutions in a second.",
+    "**Formula.** $v=2\\pi r f,\\quad r=\\dfrac{d}{2}$",
+    "**Conversions.** The radius is half the diameter, converted to metres: $r=\\tfrac{ {{d}} }{2}\\,\\text{cm}$, $1\\,\\text{cm}=0.01\\,\\text{m}$.",
+    "**Substitution.** $v=2\\pi\\cdot\\dfrac{ {{d}} }{2}\\cdot0.01\\,\\text{m}\\cdot{{f}}\\,\\tfrac{1}{\\text{s}}$",
+    "**Answer.** $v={{a}}\\,\\text{m/s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Is it reasonable?** Since $2r=d$, the expression $\\pi d f$ gives the same result."
+   ]
+  }
+ },
+ "virheet": {
+  "ei-kaksipii": "The distance of one revolution is the circumference $2\\pi r$, not the radius.",
+  "kerrottu-ajalla": "Speed is distance divided by time: the period goes in the denominator.",
+  "halkaisija": "The formula $2\\pi r f$ needs the radius, which is half the diameter.",
+  "cm": "Convert centimetres to metres before giving the speed in $\\text{m/s}$."
+ }
+}

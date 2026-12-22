@@ -1,0 +1,44 @@
+{
+ "v": 1,
+ "nimi": "Värähtelyn kuvaaja",
+ "variantit": {
+  "voima": {
+   "tilanne": {
+    "*": "Kuvassa näkyy, miten punnus värähtelee jousen päässä. Jousivakio (jousen jäykkyys) on ${{k}}\\,\\text{N/m}$."
+   },
+   "kysymys": "Kuinka suuri jousivoima on enimmillään?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $k={{k}}\\,\\text{N/m}$, $A={{A}}\\,\\text{cm}$. Kysytty: suurin jousivoima $F$.",
+    "**Periaate.** Jousivoima on suurin, kun punnus on kauimpana keskikohdasta. Tätä etäisyyttä sanotaan amplitudiksi $A$. Lue se kuvasta.",
+    "**Kaava.** $F=kA$",
+    "**Muunnokset.** Muunna amplitudi metreiksi: $A={{A}}\\,\\text{cm}={{A}}\\cdot10^{-2}\\,\\text{m}$.",
+    "**Laskeminen.** $F={{k}}\\,\\text{N/m}\\cdot{{A}}\\cdot10^{-2}\\,\\text{m}$",
+    "**Vastaus.** $F={{a}}\\,\\text{N}$. Kuvasta luetussa arvossa on kaksi merkitsevää numeroa (tarkkuutta kertovaa numeroa). Siksi vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Venymä on vain muutama senttimetri, joten voima on pieni."
+   ],
+   "kuva_alt": "Kuvaaja näyttää punnuksen paikan x eri aikoina t. Käyrä on aaltomainen."
+  },
+  "massa": {
+   "tilanne": {
+    "*": "Kuvassa näkyy, miten punnus värähtelee jousen päässä. Jousivakio (jousen jäykkyys) on ${{k}}\\,\\text{N/m}$."
+   },
+   "kysymys": "Mikä on punnuksen massa?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $k={{k}}\\,\\text{N/m}$, $T={{T}}\\,\\text{s}$. Kysytty: massa $m$.",
+    "**Periaate.** Jaksonaika $T$ on yhden värähdyksen kesto, huipusta seuraavaan huippuun. Lue se kuvasta.",
+    "**Kaava.** $T=2\\pi\\sqrt{\\dfrac{m}{k}}\\ \\Rightarrow\\ m=\\dfrac{kT^2}{4\\pi^2}$",
+    "**Muunnokset.** Muunnoksia ei tarvita. Yksiköt sopivat jo yhteen.",
+    "**Laskeminen.** $m=\\dfrac{ {{k}}\\,\\text{N/m}\\cdot({{T}}\\,\\text{s})^2}{4\\pi^2}$",
+    "**Vastaus.** $m={{a}}\\,\\text{kg}$. Kuvasta luetussa arvossa on kaksi merkitsevää numeroa (tarkkuutta kertovaa numeroa). Siksi vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Jäykempi jousi tarvitsee isomman massan, jotta jaksonaika pysyy samana."
+   ],
+   "kuva_alt": "Kuvaaja näyttää punnuksen paikan x eri aikoina t. Käyrä on aaltomainen."
+  }
+ },
+ "virheet": {
+  "huipusta-huippuun": "Amplitudi on matka keskikohdasta huippuun, ei huipusta pohjaan.",
+  "cm": "Muunna senttimetrit metreiksi.",
+  "puoli-jakso": "Jaksonaika on koko värähdyksen aika, huipusta seuraavaan huippuun.",
+  "pii": "Kun $T=2\\pi\\sqrt{m/k}$ korotetaan toiseen, myös $2\\pi$ pitää korottaa toiseen."
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "nimi": "Ratanopeus",
+ "variantit": {
+  "karuselli": {
+   "tilanne": {
+    "*": "Karusellin istuin kiertää ympyrää. Ympyrän säde on ${{r}}\\,\\text{m}$. Yhteen kierrokseen kuluu ${{T}}\\,\\text{s}$."
+   },
+   "kysymys": "Mikä on istuimen ratanopeus (nopeus ympyrää pitkin)?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $r={{r}}\\,\\text{m}$, $T={{T}}\\,\\text{s}$. Kysytty: ratanopeus $v$.",
+    "**Periaate.** Yhden kierroksen aikana istuin kulkee koko ympyrän kehän. Kehän pituus on $2\\pi r$.",
+    "**Kaava.** $v=\\dfrac{2\\pi r}{T}$",
+    "**Muunnokset.** Muunnoksia ei tarvita. Yksiköt sopivat jo yhteen.",
+    "**Laskeminen.** $v=\\dfrac{2\\pi\\cdot{{r}}\\,\\text{m}}{ {{T}}\\,\\text{s} }$",
+    "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkista: $v\\,T$ on sama kuin kehän pituus $2\\pi r$."
+   ]
+  },
+  "rumpu": {
+   "tilanne": {
+    "*": "Pesukoneen rummun halkaisija (leveys keskipisteen kautta) on ${{d}}\\,\\text{cm}$. Rumpu pyörii taajuudella ${{f}}\\,\\tfrac{1}{\\text{s}}$ (kierroksia sekunnissa)."
+   },
+   "kysymys": "Mikä on rummun reunan ratanopeus?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $d={{d}}\\,\\text{cm}$, $f={{f}}\\,\\tfrac{1}{\\text{s}}$. Kysytty: ratanopeus $v$.",
+    "**Periaate.** Reunan piste kulkee yhdellä kierroksella matkan $2\\pi r$. Sekunnissa kierroksia on $f$.",
+    "**Kaava.** $v=2\\pi r f,\\quad r=\\dfrac{d}{2}$",
+    "**Muunnokset.** Säde on puolet halkaisijasta. Muunna metreiksi: $r=\\tfrac{ {{d}} }{2}\\,\\text{cm}$, $1\\,\\text{cm}=0{,}01\\,\\text{m}$.",
+    "**Laskeminen.** $v=2\\pi\\cdot\\dfrac{ {{d}} }{2}\\cdot0{,}01\\,\\text{m}\\cdot{{f}}\\,\\tfrac{1}{\\text{s}}$",
+    "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Koska $2r=d$, saman tuloksen saa myös laskemalla $\\pi d f$."
+   ]
+  }
+ },
+ "virheet": {
+  "ei-kaksipii": "Yhden kierroksen matka on kehän pituus $2\\pi r$, ei säde.",
+  "kerrottu-ajalla": "Nopeus on matka jaettuna ajalla. Jaa kierrosajalla.",
+  "halkaisija": "Kaavassa $2\\pi r f$ tarvitaan säde. Säde on puolet halkaisijasta.",
+  "cm": "Muunna senttimetrit metreiksi, koska vastaus on yksikössä $\\text{m/s}$."
+ }
+}

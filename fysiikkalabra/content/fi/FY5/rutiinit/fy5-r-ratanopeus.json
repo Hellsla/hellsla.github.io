@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "nimi": "Ratanopeus",
+ "variantit": {
+  "karuselli": {
+   "tilanne": {
+    "*": "Karusellin istuin kiertää ympyrää, jonka säde on ${{r}}\\,\\text{m}$. Yksi kierros kestää ${{T}}\\,\\text{s}$."
+   },
+   "kysymys": "Mikä on istuimen ratanopeus?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $r={{r}}\\,\\text{m}$, $T={{T}}\\,\\text{s}$. Kysytty: ratanopeus $v$.",
+    "**Periaate.** Tasaisessa ympyräliikkeessä istuin kulkee yhdessä kierrosajassa ympyrän kehän pituisen matkan $2\\pi r$.",
+    "**Kaava.** $v=\\dfrac{2\\pi r}{T}$",
+    "**Muunnokset.** Ei tarvita: yksiköt sopivat yhteen.",
+    "**Sijoitus.** $v=\\dfrac{2\\pi\\cdot{{r}}\\,\\text{m}}{ {{T}}\\,\\text{s} }$",
+    "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Kierroksen matka $2\\pi r$ on yli kuusinkertainen säteeseen nähden, ja $v\\,T$ antaa sen takaisin."
+   ]
+  },
+  "rumpu": {
+   "tilanne": {
+    "*": "Pesukoneen rummun halkaisija on ${{d}}\\,\\text{cm}$, ja rumpu pyörii taajuudella ${{f}}\\,\\tfrac{1}{\\text{s}}$."
+   },
+   "kysymys": "Mikä on rummun vaipan ratanopeus?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $d={{d}}\\,\\text{cm}$, $f={{f}}\\,\\tfrac{1}{\\text{s}}$. Kysytty: ratanopeus $v$.",
+    "**Periaate.** Vaipan piste kulkee joka kierroksella matkan $2\\pi r$, ja sekunnissa kierroksia on $f$.",
+    "**Kaava.** $v=2\\pi r f,\\quad r=\\dfrac{d}{2}$",
+    "**Muunnokset.** Säde on puolet halkaisijasta, ja se muunnetaan metreiksi: $r=\\tfrac{ {{d}} }{2}\\,\\text{cm}$, $1\\,\\text{cm}=0{,}01\\,\\text{m}$.",
+    "**Sijoitus.** $v=2\\pi\\cdot\\dfrac{ {{d}} }{2}\\cdot0{,}01\\,\\text{m}\\cdot{{f}}\\,\\tfrac{1}{\\text{s}}$",
+    "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Koska $2r=d$, sama tulos saadaan lausekkeesta $\\pi d f$."
+   ]
+  }
+ },
+ "virheet": {
+  "ei-kaksipii": "Kierroksella kuljettu matka on kehän pituus $2\\pi r$, ei säde.",
+  "kerrottu-ajalla": "Nopeus on matka jaettuna ajalla: kierrosaika tulee nimittäjään.",
+  "halkaisija": "Kaavassa $2\\pi r f$ tarvitaan säde, joka on puolet halkaisijasta.",
+  "cm": "Muunna senttimetrit metreiksi ennen kuin annat nopeuden yksikössä $\\text{m/s}$."
+ }
+}
