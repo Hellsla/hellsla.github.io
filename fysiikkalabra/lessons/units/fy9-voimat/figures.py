@@ -104,19 +104,19 @@ def _vo_momentit(f):
     f.path("M32,37 L24,48 L40,48 Z", Q, G, 1.5)                                  # the support point
     f.rect(8, 23, 16, 9, L, G, 1.5, 1.5); f.rect(48, 26, 8, 6, L, G, 1.5, 1.5)
     iarr(f, 16, 27, 16, 46); it(f, 16, 12, r"\overline{G}_1", "middle", 11, 18)
-    iarr(f, 52, 29, 52, 40); it(f, 52, 17, r"\overline{G}_2", "middle", 11, 18)
+    iarr(f, 52, 29, 52, 44); it(f, 52, 17, r"\overline{G}_2", "middle", 11, 18)
     iline(f, "M16,51 H52 M16,48 v6 M32,48 v6 M52,48 v6", G, 1.2)                 # the lever arms, from the support to each force
     it(f, 24, 59, r"r_1", "middle", 11, 12); it(f, 42, 59, r"r_2", "middle", 11, 12)
 
 
 def _vo_koysi(f):
-    iline(f, "M3,50 H61")
-    f.rect(1, 34, 15, 16, L, G, 1.5, 1.5); f.rect(42, 34, 15, 16, L, G, 1.5, 1.5)
-    it(f, 8.5, 43, r"m_1", "middle", 10.5, 13); it(f, 49.5, 43, r"m_2", "middle", 10.5, 13)
-    iline(f, "M16,43 H42", G, 1.2)
-    iarr(f, 16, 43, 26, 43); iarr(f, 42, 43, 32, 43)
-    it(f, 21, 27, r"\overline{T}_1", "middle", 10.5, 14); it(f, 36, 27, r"\overline{T}_2", "middle", 10.5, 14)
-    iarr(f, 57, 42, 64, 42); it(f, 61, 31, r"\overline{F}", "middle", 10.5, 12)
+    iline(f, "M1,50 H63")
+    f.rect(1, 34, 15, 16, L, G, 1.5, 1.5); f.rect(38, 34, 14, 16, L, G, 1.5, 1.5)
+    it(f, 8.5, 43, r"m_1", "middle", 10.5, 13); it(f, 45, 43, r"m_2", "middle", 10.5, 13)
+    iline(f, "M16,43 H38", G, 1.2)
+    iarr(f, 16, 43, 23, 43); iarr(f, 38, 43, 31, 43)                             # F on m2 is longer than T2: m2 speeds up
+    it(f, 20, 27, r"\overline{T}_1", "middle", 10.5, 13); it(f, 34, 27, r"\overline{T}_2", "middle", 10.5, 13)
+    iarr(f, 52, 42, 63, 42); it(f, 58, 27, r"\overline{F}", "middle", 10.5, 12)
     iarr(f, 16, 8, 40, 8, Q); it(f, 49, 8, r"\overline{a}", "middle", 11, 14)
 
 

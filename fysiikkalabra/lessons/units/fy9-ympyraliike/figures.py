@@ -121,7 +121,7 @@ def _yl_momentit(f):
     f.path("M32,37 L24,48 L40,48 Z", Q, G, 1.5)                                  # the support point
     f.rect(8, 23, 16, 9, L, G, 1.5, 1.5); f.rect(48, 26, 8, 6, L, G, 1.5, 1.5)
     iarr(f, 16, 27, 16, 46); it(f, 16, 12, r"\overline{G}_1", "middle", 11, 18)
-    iarr(f, 52, 29, 52, 40); it(f, 52, 17, r"\overline{G}_2", "middle", 11, 18)
+    iarr(f, 52, 29, 52, 44); it(f, 52, 17, r"\overline{G}_2", "middle", 11, 18)
     iline(f, "M16,51 H52 M16,48 v6 M32,48 v6 M52,48 v6", G, 1.2)                 # the lever arms, from the support to each force
     it(f, 24, 59, r"r_1", "middle", 11, 12); it(f, 42, 59, r"r_2", "middle", 11, 12)
 
@@ -152,9 +152,9 @@ def _yl_voima(f):
     _circle(f, cx, cy, r)
     iline(f, f"M{n(cx - r)},{n(cy)} H{n(cx)}", G, 1.2); f.circle(cx, cy, 1.8, G, None)
     iarr(f, 22, 30, 38, 30, O); it(f, 30, 41, r"\overline{T}", "middle", 11, 12)
-    iarr(f, 18, 25, 18, 7, Q); it(f, 28, 9, r"\overline{v}", "middle", 11, 14)
+    iarr(f, 18, 25, 18, 7, Q); it(f, 9, 12, r"\overline{v}", "middle", 11, 14)
     f.circle(18, 30, 3.8, L, G, 1.5)
-    it(f, 50, 58, r"\Sigma\overline{F}", "middle", 11, 24)
+    it(f, 44, 21, r"\Sigma\overline{F}", "middle", 11, 14)
 
 
 def _yl_kaarre(f):
@@ -177,7 +177,7 @@ def _yl_gravitaatio(f):
 
 
 def _yl_paino(f):
-    f.circle(32, 49, 14, L, G, 1.5); it(f, 26, 54, r"M", "middle", 11, 12)
+    f.circle(32, 49, 14, L, G, 1.5); it(f, 28, 53, r"M", "middle", 11, 12)
     f.rect(26, 10, 12, 8, L, G, 1.5, 1.5); it(f, 32, 4, r"m", "middle", 11, 10)
     iarr(f, 32, 19, 32, 36); it(f, 44, 26, r"\overline{G}", "middle", 11, 14)
     iline(f, "M32,49 H46", Q, 1.5, "3 2.5"); it(f, 40, 42, r"r", "middle", 11, 8)

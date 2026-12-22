@@ -58,8 +58,8 @@ Every task in this lesson is solved in the same way: **first the free-body diagr
   <path d="M16,27 L16,46" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
   <path d="M18.6,41.2 L16,46 L13.4,41.2" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="7" y="5.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{G}_1$</div></foreignObject>
-  <path d="M52,29 L52,40" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
-  <path d="M54.6,35.2 L52,40 L49.4,35.2" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M52,29 L52,44" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M54.6,39.2 L52,44 L49.4,39.2" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="43" y="10.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{G}_2$</div></foreignObject>
   <path d="M16,51 H52 M16,48 v6 M32,48 v6 M52,48 v6" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="18" y="52.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$r_1$</div></foreignObject>
@@ -71,21 +71,21 @@ Every task in this lesson is solved in the same way: **first the free-body diagr
   <foreignObject x="214" y="234" width="72" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Sigma M = 0$</div></foreignObject>
   <path d="M4,267.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,278)">
-  <path d="M3,50 H61" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M1,50 H63" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <rect x="1" y="34" width="15" height="16" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
-  <rect x="42" y="34" width="15" height="16" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <rect x="38" y="34" width="14" height="16" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
   <foreignObject x="2" y="36.5" width="13" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:10.5px;color:#1a4b2e">$m_1$</div></foreignObject>
-  <foreignObject x="43" y="36.5" width="13" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:10.5px;color:#1a4b2e">$m_2$</div></foreignObject>
-  <path d="M16,43 H42" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M16,43 L26,43" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
-  <path d="M21.2,40.4 L26,43 L21.2,45.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M42,43 L32,43" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
-  <path d="M36.8,45.6 L32,43 L36.8,40.4" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <foreignObject x="14" y="20.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:10.5px;color:#1a4b2e">$\overline{T}_1$</div></foreignObject>
-  <foreignObject x="29" y="20.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:10.5px;color:#1a4b2e">$\overline{T}_2$</div></foreignObject>
-  <path d="M57,42 L64,42" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
-  <path d="M59.2,39.4 L64,42 L59.2,44.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <foreignObject x="55" y="24.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:10.5px;color:#1a4b2e">$\overline{F}$</div></foreignObject>
+  <foreignObject x="38.5" y="36.5" width="13" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:10.5px;color:#1a4b2e">$m_2$</div></foreignObject>
+  <path d="M16,43 H38" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M16,43 L23,43" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M18.2,40.4 L23,43 L18.2,45.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M38,43 L31,43" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M35.8,45.6 L31,43 L35.8,40.4" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="13.5" y="20.5" width="13" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:10.5px;color:#1a4b2e">$\overline{T}_1$</div></foreignObject>
+  <foreignObject x="27.5" y="20.5" width="13" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:10.5px;color:#1a4b2e">$\overline{T}_2$</div></foreignObject>
+  <path d="M52,42 L63,42" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M58.2,39.4 L63,42 L58.2,44.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="52" y="20.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:10.5px;color:#1a4b2e">$\overline{F}$</div></foreignObject>
   <path d="M16,8 L40,8" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round"/>
   <path d="M35.2,5.4 L40,8 L35.2,10.6" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="42" y="1.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{a}$</div></foreignObject>
@@ -230,8 +230,8 @@ Every task in this lesson is solved in the same way: **first the free-body diagr
   <path d="M16,27 L16,46" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
   <path d="M18.6,41.2 L16,46 L13.4,41.2" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="7" y="5.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{G}_1$</div></foreignObject>
-  <path d="M52,29 L52,40" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
-  <path d="M54.6,35.2 L52,40 L49.4,35.2" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M52,29 L52,44" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M54.6,39.2 L52,44 L49.4,39.2" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="43" y="10.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{G}_2$</div></foreignObject>
   <path d="M16,51 H52 M16,48 v6 M32,48 v6 M52,48 v6" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="18" y="52.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$r_1$</div></foreignObject>
@@ -243,21 +243,21 @@ Every task in this lesson is solved in the same way: **first the free-body diagr
   <foreignObject x="214" y="146" width="72" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Sigma M = 0$</div></foreignObject>
   <path d="M4,185.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,112)">
-  <path d="M3,50 H61" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M1,50 H63" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <rect x="1" y="34" width="15" height="16" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
-  <rect x="42" y="34" width="15" height="16" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <rect x="38" y="34" width="14" height="16" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
   <foreignObject x="2" y="36.5" width="13" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:10.5px;color:#1a4b2e">$m_1$</div></foreignObject>
-  <foreignObject x="43" y="36.5" width="13" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:10.5px;color:#1a4b2e">$m_2$</div></foreignObject>
-  <path d="M16,43 H42" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M16,43 L26,43" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
-  <path d="M21.2,40.4 L26,43 L21.2,45.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M42,43 L32,43" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
-  <path d="M36.8,45.6 L32,43 L36.8,40.4" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <foreignObject x="14" y="20.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:10.5px;color:#1a4b2e">$\overline{T}_1$</div></foreignObject>
-  <foreignObject x="29" y="20.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:10.5px;color:#1a4b2e">$\overline{T}_2$</div></foreignObject>
-  <path d="M57,42 L64,42" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
-  <path d="M59.2,39.4 L64,42 L59.2,44.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <foreignObject x="55" y="24.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:10.5px;color:#1a4b2e">$\overline{F}$</div></foreignObject>
+  <foreignObject x="38.5" y="36.5" width="13" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:10.5px;color:#1a4b2e">$m_2$</div></foreignObject>
+  <path d="M16,43 H38" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M16,43 L23,43" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M18.2,40.4 L23,43 L18.2,45.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M38,43 L31,43" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M35.8,45.6 L31,43 L35.8,40.4" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="13.5" y="20.5" width="13" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:10.5px;color:#1a4b2e">$\overline{T}_1$</div></foreignObject>
+  <foreignObject x="27.5" y="20.5" width="13" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:10.5px;color:#1a4b2e">$\overline{T}_2$</div></foreignObject>
+  <path d="M52,42 L63,42" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M58.2,39.4 L63,42 L58.2,44.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="52" y="20.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:10.5px;color:#1a4b2e">$\overline{F}$</div></foreignObject>
   <path d="M16,8 L40,8" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round"/>
   <path d="M35.2,5.4 L40,8 L35.2,10.6" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="42" y="1.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{a}$</div></foreignObject>
@@ -402,8 +402,8 @@ Every task in this lesson is solved in the same way: **first the free-body diagr
   <path d="M16,27 L16,46" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
   <path d="M18.6,41.2 L16,46 L13.4,41.2" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="7" y="5.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{G}_1$</div></foreignObject>
-  <path d="M52,29 L52,40" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
-  <path d="M54.6,35.2 L52,40 L49.4,35.2" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M52,29 L52,44" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M54.6,39.2 L52,44 L49.4,39.2" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="43" y="10.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{G}_2$</div></foreignObject>
   <path d="M16,51 H52 M16,48 v6 M32,48 v6 M52,48 v6" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="18" y="52.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$r_1$</div></foreignObject>
@@ -415,21 +415,21 @@ Every task in this lesson is solved in the same way: **first the free-body diagr
   <foreignObject x="930" y="68" width="72" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Sigma M = 0$</div></foreignObject>
   <path d="M720,101.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,112)">
-  <path d="M3,50 H61" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M1,50 H63" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <rect x="1" y="34" width="15" height="16" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
-  <rect x="42" y="34" width="15" height="16" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <rect x="38" y="34" width="14" height="16" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
   <foreignObject x="2" y="36.5" width="13" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:10.5px;color:#1a4b2e">$m_1$</div></foreignObject>
-  <foreignObject x="43" y="36.5" width="13" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:10.5px;color:#1a4b2e">$m_2$</div></foreignObject>
-  <path d="M16,43 H42" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M16,43 L26,43" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
-  <path d="M21.2,40.4 L26,43 L21.2,45.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M42,43 L32,43" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
-  <path d="M36.8,45.6 L32,43 L36.8,40.4" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <foreignObject x="14" y="20.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:10.5px;color:#1a4b2e">$\overline{T}_1$</div></foreignObject>
-  <foreignObject x="29" y="20.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:10.5px;color:#1a4b2e">$\overline{T}_2$</div></foreignObject>
-  <path d="M57,42 L64,42" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
-  <path d="M59.2,39.4 L64,42 L59.2,44.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <foreignObject x="55" y="24.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:10.5px;color:#1a4b2e">$\overline{F}$</div></foreignObject>
+  <foreignObject x="38.5" y="36.5" width="13" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:10.5px;color:#1a4b2e">$m_2$</div></foreignObject>
+  <path d="M16,43 H38" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M16,43 L23,43" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M18.2,40.4 L23,43 L18.2,45.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M38,43 L31,43" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M35.8,45.6 L31,43 L35.8,40.4" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="13.5" y="20.5" width="13" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:10.5px;color:#1a4b2e">$\overline{T}_1$</div></foreignObject>
+  <foreignObject x="27.5" y="20.5" width="13" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:10.5px;color:#1a4b2e">$\overline{T}_2$</div></foreignObject>
+  <path d="M52,42 L63,42" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M58.2,39.4 L63,42 L58.2,44.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="52" y="20.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:10.5px;color:#1a4b2e">$\overline{F}$</div></foreignObject>
   <path d="M16,8 L40,8" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round"/>
   <path d="M35.2,5.4 L40,8 L35.2,10.6" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="42" y="1.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{a}$</div></foreignObject>
