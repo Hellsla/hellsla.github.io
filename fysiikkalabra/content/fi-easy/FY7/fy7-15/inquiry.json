@@ -380,6 +380,20 @@
       "optional": true
     },
     {
+      "id": "esimerkki-lasit",
+      "stage": "sovella",
+      "type": "explain",
+      "core": true,
+      "title": "Polaroidut lasit ja järven heijastus",
+      "prompt": "Kalastaja katsoo tyyntä järveä polaroiduilla aurinkolaseilla. Pinnan häikäisy himmenee selvästi. Sitten hän kallistaa päänsä olkapäätä vasten, ja häikäisy palaa. Selitä kumpikin havainto.",
+      "model": "Vaakasuorasta vedenpinnasta heijastunut valo on osittain polarisoitunutta. Sen sähkökenttä värähtelee enimmäkseen vaakasuunnassa. Lasien läpäisysuunta on pystysuora. Siksi lasit absorboivat vaakasuuntaisen värähtelyn, ja heijastus himmenee. Kun pää kallistuu $90^\\circ$, läpäisysuunta kääntyy vaakasuoraksi. Silloin se on sama kuin heijastuneen valon polarisaatiosuunta, ja heijastus pääsee läpi.",
+      "criteria": [
+        "Kerron, että vedenpinnasta heijastunut valo on osittain polarisoitunutta vaakasuunnassa.",
+        "Kerron, että polaroitujen lasien läpäisysuunta on pystysuora, joten ne absorboivat vaakasuuntaisen värähtelyn.",
+        "Selitän, että pään kallistaminen kääntää läpäisysuunnan vaakasuoraksi."
+      ]
+    },
+    {
       "id": "siirto-3d",
       "stage": "sovella",
       "type": "explain",
