@@ -19,3 +19,20 @@ None.
 - Next steps reads clearly. Lesson 15's content was not verified against its source.
 - The question, science and self-check sections are legible and uncluttered at 390 px.
 - Captures viewed: six-questions 390 and 1280; science-behind, work-activities, challenge-criteria, self-check and next at 390.
+
+## Delta 2
+VERDICT: PASS
+
+Only the four changed wordings (packet-delta2.md).
+
+Blocking: none.
+
+Polish:
+- Change 3: a student whose technology is speculation or fiction may be unsure what to write on the Forecast line, since the lead still asks for three lines. Possible addition: "and forecast something else here".
+
+Checked:
+1. The first work item now names the six questions (earlier Polish 1). The time stays 10 min, so the slack is still small.
+2. The new ending of the science-behind lead is clearer: the story need not explain the science.
+3. The Forecast clause answers earlier Polish 3 and matches the Imagination line (speculation or fiction).
+4. "check facts" is removed from Next steps; the fact-check list is still named. Lesson 15's source was not checked.
+- Captures viewed at 390 px: science-behind, work-activities.

@@ -2,7 +2,7 @@
 
 Opettajalle ennen yhdistämistä. **Mitään alla olevaa tekstiä ei ole hyväksytty**, ennen kuin hyväksyntä on B-rivinä mainissa.
 Muutos vain tiedostossa `jaksot/transatlantic/lessons/lesson-14.json`; ei uusia kuvia, ei jaettuja tiedostoja. Tunnin kesto ei muutu.
-Kaappaukset 390 ja 1280 px tässä kansiossa. Katselmoinnit (pedagogy.md, visual.md): PASS; niiden jälkeen tehtiin neljä pientä sanamuotokorjausta, joita ei katselmoitu uudelleen.
+Kaappaukset 390 ja 1280 px tässä kansiossa. Katselmoinnit (pedagogy.md, visual.md): PASS, myös neljän jälkikäteisen sanamuotokorjauksen delta-katselmointi (Delta 2). Fysiikan katselmointia ei ajettu: uudessa tekstissä ei ole fysiikkaväitteitä.
 
 ## Uudet ja muutetut opiskelijanäkyvät tekstit
 

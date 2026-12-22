@@ -22,3 +22,20 @@ None.
 
 ## Scores
 illustrations n/a (none changed) · typography 4 · English 4 (English-only page) · accessibility 5
+
+## Delta 2
+VERDICT: PASS
+CONTENT-HASH: 18d6afe2ed05538a
+
+Scope: the four changed wordings only (work-activities item 1, science-behind lead and Forecast item, next).
+
+### Blocking
+None.
+
+### Polish
+- [Minor] work-activities, 390 px (items 1 and 3; still open from the first review) — "(" ends a line, apart from "10 min)" or "20 min)" — keep bracket and time together, e.g. "... six questions · $10\,\text{min}$".
+
+### Checked
+- l14-work-activities, l14-science-behind and l14-next, each at 390 and 1280 px; new wording matches the lesson source.
+- All four changes read clearly; no clipping or overflow. They resolve the earlier notes on "check facts", "as free as you like" and activity 1 not naming the six questions.
+- Hash as in the first review: first 16 characters of the SHA-256 of lesson-14.json.
