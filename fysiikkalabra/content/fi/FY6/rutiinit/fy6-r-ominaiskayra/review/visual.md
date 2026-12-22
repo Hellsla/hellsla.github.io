@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 98fda70858f007f0
+CONTENT-HASH: b79151c8eb9e1b0b
 
 ## Blocking
-- None. (The "U (V)" title overlapping the tick "10" in the supplied captures is fixed in the picture saved 19:42 UTC.)
+- None.
 
 ## Polish
-- [Minor] content/fi and fi-easy, step Kaava: "piste 500 mA, 10 V" would read better as "piste (500 mA, 10 V)" (same for 200 mA).
+- [Minor] content/fi and fi-easy, step Kaava: "piste 500 mA, 10 V" reads better as "piste (500 mA, 10 V)".
 
 ## Checked
-- Opened fi, en and fi-easy 360 px captures (solution open) of fy6-r-ominaiskayra; template and fi/en/fi-easy texts.
-- Rendered page at 360, 768, 1280 px in all three languages: no horizontal overflow, pictures load (opened solutions at those widths not inspected).
-- Picture opened at full size and as a zoomed crop of the 360 px capture.
-- The new picture, saved during this review, opened at full size and rendered in the card at 360 px (fi; en and fi-easy load it at the same size): title clear of the ticks. The supplied card captures still show the old picture. The content hash did not change with the picture.
+- Picture opened at full size; all three cards load it with the axis title clear of the ticks.
+- Opened the fi, en and fi-easy 360 px card captures (solution open) of fy6-r-ominaiskayra; diff since ab16879b.
+- Rendered FY6-rutiinit pages (three languages; 360, 768, 1280 px, all details opened): no horizontal overflow, broken images or KaTeX errors (scripted, not viewed).
