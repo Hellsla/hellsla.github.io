@@ -198,3 +198,8 @@ Suomen tekstit; en ja fi-easy tehdään vastaavasti. Viittauslauseiden rastin al
 - B 631:ssä hyväksytty: … Täyttää rastit *Kirjoitin lähtöyhtälön ja ratkaisin kysytyn suureen …* ja *Sijoitin lukuarvot yksiköineen ja laskin tuloksen*.
 - #1841:ssä: … Täyttää rastin *Sijoitin lukuarvot yksiköineen ja laskin tuloksen*.
 - Syy: yhtälörasti koskee tässä kohdassa etäisyyttä $r = \sqrt{K/R_\text{t}} - d$, jota annosnopeuden arvio ei näytä (fysiikkakatselmointi, estävä).
+
+### 10. fy8-s3 b, rasti 4 (B 631:ssä hyväksytty teksti, viety jo #1841:een)
+- NYT: Määritin $d$:n suoran ja $r$-akselin leikkauskohdasta tai kahden kaukaisen mittauspisteen pulssitaajuuksien suhteesta ja jätin laskun tai suoran jatkeen näkyviin.
+- UUSI: Määritin $d$:n suoran ja $r$-akselin leikkauskohdasta tai kahden kaukaisen mittauspisteen nettopulssitaajuuksien suhteesta ja jätin laskun tai suoran jatkeen näkyviin.
+- Luvut: pisteillä $2{,}0$ ja $20\,\text{cm}$ nettotaajuuksista $d \approx 1{,}27\,\text{cm}$, taustaa vähentämättä $d \approx 1{,}8\,\text{cm}$ (hyväksytty väli $1{,}0$–$1{,}6\,\text{cm}$).
