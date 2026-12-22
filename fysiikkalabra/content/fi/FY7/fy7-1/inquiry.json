@@ -54,12 +54,12 @@
       "choices": [
         {
           "text": "Noin $15\\,\\mu\\text{T}$ eli puolet.",
-          "feedback": "Kenttä ei heikkene suoraan verrannollisesti etäisyyteen. Mallin arvoissa se putoaa $30{,}0\\,\\mu\\text{T}$:sta $2{,}9\\,\\mu\\text{T}$:iin eli noin kymmenesosaan, kun etäisyys kaksinkertaistuu."
+          "feedback": "Kenttä ei ole kääntäen verrannollinen etäisyyteen. Mallin arvoissa se putoaa $30{,}0\\,\\mu\\text{T}$:sta $2{,}9\\,\\mu\\text{T}$:iin eli noin kymmenesosaan, kun etäisyys kaksinkertaistuu."
         },
         {
           "text": "Noin $3\\,\\mu\\text{T}$ eli alle neljäsosa.",
           "correct": true,
-          "feedback": "Oikein. Mallin arvoissa kenttä on $10\\,\\text{cm}$:n päässä $30{,}0\\,\\mu\\text{T}$ ja $20\\,\\text{cm}$:n päässä vain $2{,}9\\,\\mu\\text{T}$, noin kymmenesosa. Magneetin kenttä heikkenee etäisyyden kasvaessa paljon nopeammin kuin suoraan tai neliöllisesti, koska kauempana kummankin navan vaikutukset lähes kumoavat toisensa."
+          "feedback": "Oikein. Mallin arvoissa kenttä on $10\\,\\text{cm}$:n päässä $30{,}0\\,\\mu\\text{T}$ ja $20\\,\\text{cm}$:n päässä vain $2{,}9\\,\\mu\\text{T}$, noin kymmenesosa. Magneetin kenttä heikkenee etäisyyden kasvaessa paljon nopeammin kuin kääntäen verrannollisesti etäisyyteen tai sen neliöön, koska kauempana kummankin navan vaikutukset lähes kumoavat toisensa."
         },
         {
           "text": "Noin $7{,}5\\,\\mu\\text{T}$ eli neljäsosa.",
@@ -184,7 +184,7 @@
             "feedback": "Neljä olisi etäisyyden neliön mukainen heikkeneminen. Laske suhde taulukon arvoista $B_\\text{m}$: magneetin kenttä heikkenee vielä nopeammin."
           }
         ],
-        "solution": "**Annettu:** taulukosta mallin arvot $B_\\text{m} = 30{,}0\\,\\mu\\text{T}$, kun $r = 10\\,\\text{cm}$, ja $B_\\text{m} = 2{,}9\\,\\mu\\text{T}$, kun $r = 20\\,\\text{cm}$\n\n**Kysytty:** kenttien suhde $B_\\text{m}(10\\,\\text{cm}) : B_\\text{m}(20\\,\\text{cm})$, paljas luku\n\n**Periaate:** Kysymys kuinka monta kertaa suurempi ratkaistaan jakamalla suurempi arvo pienemmällä. Molemmat kentät on mitattu samalla suoralla magneetin akselilla, joten ne ovat samansuuntaisia ja niiden suuruuksia voi verrata suoraan.\n\n**Kaava:** $k = \\dfrac{B_1}{B_2}$, missä $B_1$ on kenttä $10\\,\\text{cm}$:n ja $B_2$ kenttä $20\\,\\text{cm}$:n päässä\n\n**Muunnokset:** Ei tarvita: molemmat kentät ovat mikrotesloina, ja yksikkö supistuu.\n\n**Sijoitus:** $k = \\dfrac{30{,}0\\,\\mu\\text{T}}{2{,}9\\,\\mu\\text{T}} = 10{,}3$\n\n**Vastaus:** noin $10$, kahdella merkitsevällä numerolla kuten lukema $2{,}9\\,\\mu\\text{T}$; tarkemmilla mallin arvoilla suhde on $10{,}4$.\n\n**Järkevyys:** Jos kenttä heikkenisi etäisyyden neliön mukaan, suhde olisi $2^2 = 4$, ja suoraan verrannollisena $2$. Saatu $10$ on lähellä lukua $2^3 = 8$ mutta hieman suurempi, koska $10\\,\\text{cm}$:n päässä magneetin lähempi napa vaikuttaa vielä selvästi enemmän kuin kauempi. Neulakin kertoo saman: kulma pieneni $65^\\circ$:sta noin $12^\\circ$:een."
+        "solution": "**Annettu:** taulukosta mallin arvot $B_\\text{m} = 30{,}0\\,\\mu\\text{T}$, kun $r = 10\\,\\text{cm}$, ja $B_\\text{m} = 2{,}9\\,\\mu\\text{T}$, kun $r = 20\\,\\text{cm}$\n\n**Kysytty:** kenttien suhde $B_\\text{m}(10\\,\\text{cm}) : B_\\text{m}(20\\,\\text{cm})$, paljas luku\n\n**Periaate:** Kysymys kuinka monta kertaa suurempi ratkaistaan jakamalla suurempi arvo pienemmällä. Molemmat kentät on mitattu samalla suoralla magneetin akselilla, joten ne ovat samansuuntaisia ja niiden suuruuksia voi verrata suoraan.\n\n**Kaava:** $k = \\dfrac{B_1}{B_2}$, missä $B_1$ on kenttä $10\\,\\text{cm}$:n ja $B_2$ kenttä $20\\,\\text{cm}$:n päässä\n\n**Muunnokset:** Ei tarvita: molemmat kentät ovat mikrotesloina, ja yksikkö supistuu.\n\n**Sijoitus:** $k = \\dfrac{30{,}0\\,\\mu\\text{T}}{2{,}9\\,\\mu\\text{T}} = 10{,}3$\n\n**Vastaus:** noin $10$, kahdella merkitsevällä numerolla kuten lukema $2{,}9\\,\\mu\\text{T}$; tarkemmilla mallin arvoilla suhde on $10{,}4$.\n\n**Järkevyys:** Jos kenttä heikkenisi etäisyyden neliön mukaan, suhde olisi $2^2 = 4$, ja kääntäen verrannollisena etäisyyteen $2$. Saatu $10$ on lähellä lukua $2^3 = 8$ mutta hieman suurempi, koska $10\\,\\text{cm}$:n päässä magneetin lähempi napa vaikuttaa vielä selvästi enemmän kuin kauempi. Neulakin kertoo saman: kulma pieneni $65^\\circ$:sta noin $12^\\circ$:een."
       }
     },
     {

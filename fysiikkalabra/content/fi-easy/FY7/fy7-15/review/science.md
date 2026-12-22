@@ -1,8 +1,7 @@
-VERDICT: FAIL
-CONTENT-HASH: 174d04490bf8cc27
+VERDICT: PASS
+CONTENT-HASH: 23ca246c03c413e4
 
 ## Blocking
-- content/fi-easy/FY7/fy7-15/lesson.md:166 — **A (error)**: "Eriste on aine, joka ei johda sähköä. Esimerkkejä ovat vesi, lasi ja märkä asfaltti." Lake water and the water on a wet road contain ions and do conduct electricity, so two of the three examples contradict the definition, and the sentence teaches the unsafe idea that water does not conduct. The fi and en texts do not define the word this way. — Drop the definition and name the surfaces, e.g. "Kun polarisoimaton valo heijastuu veden, lasin tai märän asfaltin pinnasta, …".
 
 ## Polish
 - inquiry.json:7 — the goal "selittämään heijastuneen valon polarisaation avulla … miten näytöt ja 3D-lasit toimivat" ties displays and 3D glasses to reflected light; they work with polarising films (the theory says so) — attach "reflected light" to the sunglasses only (also in `contribution`).
@@ -16,6 +15,7 @@ CONTENT-HASH: 174d04490bf8cc27
 - Simulation run in the preview in this language, five settings: crossed 0,0 %, 0-45-90 12,5 %, 30-60-120 9,4 %, parallel 50,0 %, 70-100 37,5 %.
 - The crossed case now draws no beam, wave or spot after P3 (the earlier polish item is fixed).
 - Each choice task has exactly one correct option; the feedback is right.
-- Apart from the blocking item the simplified text keeps the physics.
+- Round 1 blocking item fixed (lesson.md:166): glass is now the example of an insulator, and water and wet asphalt are said to polarise reflected light the same way without being called non-conductors. It is the only change to the lesson since round 1, so the round 1 recomputation and simulation run still hold.
+- The simplified text keeps the physics.
 - Figures: Brewster angles and right angle to scale, dots and arrows correct, components at 35°, option graphs match their options.
 - Scope: qualitative core path; Malus and Brewster are marked as extension.
