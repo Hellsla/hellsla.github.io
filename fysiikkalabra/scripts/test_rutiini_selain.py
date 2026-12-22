@@ -54,6 +54,10 @@ _d = {"cards": [{"id": "fy1-r-yksikot", "nimi": "A"}, {"id": "fy1-r-sn", "nimi":
 _ll = rutiini_sivu.lesson_links("FY1", _d)
 expect("46.6: only fy1-2 and fy1-5...7 link, never fy1-1 or fy1-3", set(_ll) == {"fy1-2"} and "fy1-1" not in _ll and "fy1-3" not in _ll, _ll)
 expect("46.6: the link goes to the skill's card on the course page", 'href="FY1-rutiinit.html#r-fy1-r-sn"' in rutiini_sivu.lesson_link_html("FY1", _ll["fy1-2"], "X"))
+_d2 = {"cards": [{"id": "fy2-r-teho", "nimi": "A"}]}
+_tpl2 = [({"id": "fy2-r-teho", "luvut": ["fy2-%d" % i for i in range(1, 9)]}, None)]
+expect("101.1a: FY2 links from fy2-3, 2-4, 2-5, 2-7 and 2-8 only (B 531)", set(rutiini_sivu.lesson_links("FY2", _d2, _tpl2)) == {"fy2-3", "fy2-4", "fy2-5", "fy2-7", "fy2-8"})
+expect("101.1a: a template that is not on the page (not reviewed) gets no link", rutiini_sivu.lesson_links("FY2", {"cards": []}, _tpl2) == {} and rutiini_sivu.lesson_links("FY2", None, _tpl2) == {})
 key = rutiini_sivu.storage_key("FY1")
 expect("the storage key", key == "ruukkilabra:fy1-rutiinit", key)
 pad = (ROOT / "templates" / "padstore.js").read_text(encoding="utf-8")
@@ -146,9 +150,9 @@ try:
         expect("the model solution is shut until the first check", page.locator("details.solution").is_hidden())
         gold = page.evaluate("""() => { const F = window.flRutiini; return [F.format('1.39', 'fi'), F.format('1.39', 'en'), F.format('1.39', 'fi-easy'), F.format('0.00250', 'fi'), F.format('25000', 'fi'),
             F.format('1.5e4', 'fi'), F.format('1.50E+4', 'en'), F.format('120', 'fi'), F.step('1.39'), F.step('0.00250'), F.step('250'), F.digits('0,0025'), F.digits('0,00250'), F.digits('1200'), F.digits('12,0'),
-            F.digits('1,39e3'), F.unit('m/s'), F.unit('kg*m/s^2'), F.unit('cm^2')]; }""")
+            F.digits('1,39e3'), F.unit('m/s'), F.unit('kg*m/s^2'), F.unit('cm^2'), F.unit('%')]; }""")
         expect("number formats, last digit, significant digits, units", gold == ["1{,}39", "1.39", "1{,}39", "0{,}00250", "25\\,000", "1{,}5\\cdot10^{4}", "1.50\\cdot10^{4}", "120", 0.01, 0.00001, 1, 2, 3, 0, 3, 3,
-                                                                              "\\text{m/s}", "\\text{kg}\\cdot\\text{m/s}^{2}", "\\text{cm}^{2}"], gold)
+                                                                              "\\text{m/s}", "\\text{kg}\\cdot\\text{m/s}^{2}", "\\text{cm}^{2}", "\\%"], gold)
         i = info(page)
         for _ in range(200):  # draw until the task is a km/h one with a decimal comma (a whole-number draw has none)
             if "km/h" in i["text"] and "," in page.inner_text(".rutiini-teksti"): break

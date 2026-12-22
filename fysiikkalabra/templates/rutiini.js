@@ -21,7 +21,7 @@
     const m = /^-?\d+(?:\.(\d+))?(?:[eE]([+-]?\d+))?$/.exec(String(s).trim());
     return m ? Math.pow(10, (m[2] ? Number(m[2]) : 0) - (m[1] ? m[1].length : 0)) : 0;
   };
-  const unitTex = (u) => ('\\text{' + String(u).replace(/\^(-?\d+)/g, '}^{$1}\\text{').replace(/\*/g, '}\\cdot\\text{') + '}').replace(/\\text\{\}/g, '');
+  const unitTex = (u) => u === '%' ? '\\%' : ('\\text{' + String(u).replace(/\^(-?\d+)/g, '}^{$1}\\text{').replace(/\*/g, '}\\cdot\\text{') + '}').replace(/\\text\{\}/g, '');
   const digits = (text) => {   // the significant digits the student wrote, or 0 when the reading is ambiguous (a whole number ending in zeros)
     let t = String(text).trim().replace(/[   \s]/g, '').replace(/^[^\d+\-.,]*=/, '');
     t = t.replace(/(?:[eE]|[·⋅×x*]10\^?|\\cdot10\^?).*$/, '').replace(/^[+-]/, '').replace(',', '.');
