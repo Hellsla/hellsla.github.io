@@ -142,6 +142,8 @@ def content_hash(uid, lang, read=None):
     if sf and sf.is_dir():
         for f in sorted(x for x in sf.rglob("*") if x.is_file()):
             h.update(f.relative_to(ROOT).as_posix().encode() + b"\0" + f.read_bytes() + b"\0")
+        if not (sf / "strings.json").is_file():             # texts from lang/: a changed text needs a new review like a changed file
+            h.update(b"sim-strings\0" + json.dumps(sim_block(uid, lang), ensure_ascii=False, sort_keys=True).encode() + b"\0")
     for ref in asset_refs(uid, lang):
         f = asset_source(ref)
         if f.is_file(): h.update(ref.encode() + b"\0" + f.read_bytes() + b"\0")
@@ -278,10 +280,12 @@ def figures(uid, lang, write=True):
 
 
 def sim_block(uid, lang):
-    """(sim key, strings) for the page's #fl-strings block: the simulation folder's strings.json in this language."""
+    """The simulation's strings for the page's #fl-strings block in this language: the folder's strings.json (FY14), else
+    the block "sims.<folder name>" of lang/<lang>.json (the Kiviruukki CSI simulations, as a lesson's)."""
     sf = sim_folder(uid, lang)
-    if not sf or not (sf / "strings.json").is_file(): return None
-    return json.loads((sf / "strings.json").read_text()).get(lang, {})
+    if not sf: return None
+    if (sf / "strings.json").is_file(): return json.loads((sf / "strings.json").read_text()).get(lang, {})
+    return i18n.sim_strings(sf.name, lang) or i18n.sim_strings(sf.name) or None
 
 
 def tail_html(uid, lang, T, md, teacher=False):

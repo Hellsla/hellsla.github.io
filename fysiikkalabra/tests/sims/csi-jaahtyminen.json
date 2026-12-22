@@ -1,0 +1,59 @@
+[
+ {
+  "expr": "(() => { const S=window.simState; return S.T0===55 && S.Ta===20 && S.tau===25 && S.Tm===35 && S.u===1 && S.view==='T' ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "on load: water at 55 °C (under the 60 °C limit), surroundings 20 °C, time constant 25 min, reading 35 °C ± 1"
+ },
+ {
+  "expr": "(() => { const r=[...document.querySelectorAll('#sim-root input[type=range]')]; return r.length===4 && +r[0].max===60 ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "four sliders; the starting temperature goes to 60 °C at most"
+ },
+ {
+  "expr": "(() => { const S=window.simState; return Math.abs(S.T-(S.Ta+(S.T0-S.Ta)*Math.exp(-S.t/S.tau))) < 1e-9 ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "the temperature on screen is Newton's law at the time on screen"
+ },
+ {
+  "expr": "window.simState.tm",
+  "expected": 21.1824465,
+  "tol": 1e-06,
+  "note": "the reading 35 °C is reached at 25 ln(35/15) min"
+ },
+ {
+  "expr": "(() => { const S=window.simState; return Math.abs(S.lo-25*Math.log(36/16))<1e-9 && Math.abs(S.hi-25*Math.log(34/14))<1e-9 && S.open===0 ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "with the surroundings at 20 ± 1 °C the time is between the times of 19 and 21 °C"
+ },
+ {
+  "setup": "(() => { const b=[...document.querySelectorAll('#sim-root button')].find(e=>e.textContent==='Tauko'); b.click(); const r=document.querySelectorAll('#sim-root input[type=range]')[3]; r.value='21'; r.dispatchEvent(new Event('input')); r.dispatchEvent(new Event('change')); })()",
+  "expr": "(() => { const S=window.simState; return !S.running && S.open===1 && S.hi===null && S.tm!==null && /vähintään/.test(document.querySelector('#sim-root .readout').textContent) ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "a reading within the uncertainty of the surroundings has no upper time; the words say so"
+ },
+ {
+  "setup": "(() => { const r=document.querySelectorAll('#sim-root input[type=range]')[3]; r.value='10'; r.dispatchEvent(new Event('input')); })()",
+  "expr": "(() => { const S=window.simState; return S.tm===null && S.lo===null && /ei jäähdy/.test(document.querySelector('#sim-root .readout').textContent) ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "a reading below the surroundings is never reached"
+ },
+ {
+  "setup": "(() => { const r=document.querySelectorAll('#sim-root input[type=range]')[3]; r.value='35'; r.dispatchEvent(new Event('input')); const s=document.querySelectorAll('#sim-root select'); s[0].value='0'; s[0].dispatchEvent(new Event('change')); s[1].value='ln'; s[1].dispatchEvent(new Event('change')); })()",
+  "expr": "(() => { const S=window.simState; return S.u===0 && S.view==='ln' && S.lo===S.hi && S.lo===S.tm ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "no uncertainty: one time; the logarithm view"
+ },
+ {
+  "expr": "(() => Object.keys(localStorage).length===0 && Object.keys(sessionStorage).length===0 && !document.querySelector('script[src^=\"http\"]') ? 1 : 0)()",
+  "expected": 1,
+  "tol": 0,
+  "note": "nothing stored, no external script"
+ }
+]

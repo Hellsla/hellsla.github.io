@@ -602,6 +602,30 @@
     "palautus_open_failed": "The work could not be opened because this browser does not allow saving. Nothing was changed."
   },
   "sims": {
+    "jaahtyminen": {
+      "tauko": "Pause",
+      "jatka": "Resume",
+      "alusta": "Restart",
+      "nopeus": "Speed",
+      "hidas": "slow",
+      "normaali": "normal",
+      "nopea": "fast",
+      "alku": "Starting temperature {{v}}",
+      "ymp": "Temperature of the surroundings {{v}}",
+      "tau": "Time constant {{v}}",
+      "lukema": "Temperature reading {{v}}",
+      "epavarmuus": "Uncertainty of the surroundings' temperature",
+      "kuvaaja": "Graph",
+      "k_lampotila": "temperature",
+      "k_ln": "logarithm of the temperature difference",
+      "ymp_ala": "surr",
+      "lukemat": "{{t}} · {{T}}",
+      "luettu": "The temperature is {{Tm}} when {{t}}.",
+      "vali": "When {{Ta}}, the time is {{lo}}–{{hi}}.",
+      "vahintaan": "When {{Ta}}, the time is at least {{lo}}. There is no upper limit.",
+      "ei_koskaan": "The water never cools to {{Tm}}.",
+      "yli": "The reading is higher than the starting temperature."
+    },
     "kuvamittari": {
       "avaa": "Open picture",
       "tila": "Measure",
