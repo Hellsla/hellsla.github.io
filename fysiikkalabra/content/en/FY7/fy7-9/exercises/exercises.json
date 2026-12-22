@@ -7,7 +7,10 @@
       "text": "An FM radio channel transmits at the frequency $94.0\\,\\text{MHz}$. What is the wavelength of the radio wave? The speed of a radio wave in air is $c = 3.00 \\cdot 10^{8}\\,\\text{m/s}$.",
       "answer": 3.1915,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.3133, "feedback": "You divided the wrong way round. Write the wave equation and solve it for the wavelength."}
+      ]
     },
     {
       "id": "fy7-9-L1-02",
@@ -78,7 +81,10 @@
       "text": "A GPS satellite orbits the Earth at an altitude of about $20\\,200\\,\\text{km}$. How long does it take the radio signal to travel from the satellite to the receiver when the satellite is directly above the receiver? The speed of a radio wave is $c = 3.00 \\cdot 10^{8}\\,\\text{m/s}$. Give the answer in milliseconds.",
       "answer": 67.3333,
       "unit": "ms",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 134.7, "feedback": "You used the there-and-back distance. The signal travels one way only."}
+      ]
     },
     {
       "id": "fy7-9-L1-08",
@@ -140,7 +146,10 @@
       "text": "The temperature of the inner surface of the vault of a wood-fired pizza oven is $450\\,{}^\\circ\\text{C}$. At what wavelength is the peak of the spectrum of the radiation emitted by the vault, when the vault is assumed to be a black body? Give the answer in micrometres.",
       "answer": 4.0075,
       "unit": "µm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 6.44, "feedback": "You put the temperature in degrees Celsius. Wien's displacement law uses the absolute temperature."}
+      ]
     },
     {
       "id": "fy7-9-L2-02",
@@ -157,7 +166,11 @@
       "text": "An iron plate is heated from $27\\,{}^\\circ\\text{C}$ to $327\\,{}^\\circ\\text{C}$. By how many micrometres does the peak of the spectrum of the thermal radiation of the plate shift? The plate is assumed to be a black body.",
       "answer": 4.8264,
       "unit": "µm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 98.47, "feedback": "You put the temperature in degrees Celsius. Wien's displacement law uses the absolute temperature."},
+        {"value": 9.66, "feedback": "Find the peak wavelength at each temperature separately and compare them."}
+      ]
     },
     {
       "id": "fy7-9-L2-04",
@@ -209,7 +222,10 @@
       ],
       "answer": 1.6344,
       "unit": "µm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.932, "feedback": "This is the faulty solution given in the task. In which unit must the temperature be in Wien's law?"}
+      ]
     },
     {
       "id": "fy7-9-L2-07",
@@ -355,7 +371,10 @@
       "text": "A thermal camera detects infrared radiation at wavelengths $8.0\\,\\mu\\text{m}$–$14\\,\\mu\\text{m}$. The wavelength range of the camera has been chosen so that the peak of the spectrum of the radiation from ordinary bodies falls within it. What is the highest temperature at which the peak of a black-body spectrum is still within the wavelength range of the camera? Give the answer in degrees Celsius.",
       "answer": 89.1,
       "unit": "°C",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": -66.15, "feedback": "You used the wrong end of the range. Which wavelength corresponds to the highest temperature?"}
+      ]
     },
     {
       "id": "fy7-9-L3-03",
@@ -363,7 +382,10 @@
       "text": "The astronauts of the Apollo missions left reflectors on the surface of the Moon. A laser pulse sent from the Earth is reflected back from them, and the time between the departure and the return of the pulse is $2.56\\,\\text{s}$. How far from the Earth is the reflector? The speed of light is $c = 3.00 \\cdot 10^{8}\\,\\text{m/s}$. Give the answer in kilometres.",
       "answer": 384000.0,
       "unit": "km",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 768000, "feedback": "The time covers the whole trip there and back. The question asks for the one-way distance."}
+      ]
     },
     {
       "id": "fy7-9-L3-04",
