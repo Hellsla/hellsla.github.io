@@ -1,0 +1,38 @@
+{
+ "v": 1,
+ "nimi": "Reading a characteristic curve",
+ "variantit": {
+  "virta-a": {
+   "tilanne": "The graph shows the characteristic curves of resistors A and B. The voltage across resistor A is ${{U}}\\,\\text{V}$.",
+   "kysymys": "What is the current through resistor A in milliamperes?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $U={{U}}\\,\\text{V}$ and line A. Asked: the current $I$.",
+    "**Principle.** The line passes through the origin, so the resistor obeys Ohm's law.",
+    "**Formula.** Read the point $500\\,\\text{mA}$, $10\\,\\text{V}$ from the line: $R=U:I$. Then $I=\\dfrac{U}{R}$.",
+    "**Conversion.** $R=10\\,\\text{V}:0.5\\,\\text{A}=20\\,\\Omega$",
+    "**Substitution.** $I=\\dfrac{ {{U}}\\,\\text{V} }{ 20\\,\\Omega }$",
+    "**Answer.** $I={{a}}\\,\\text{mA}$. The data give the answer {{sn}} significant figures.",
+    "**Check.** A voltage below $10\\,\\text{V}$ gives a current below $500\\,\\text{mA}$."
+   ],
+   "kuva_alt": "A graph with current from 0 to 500 milliamperes on the horizontal axis and voltage from 0 to 10 volts on the vertical axis. Two straight lines start at the origin: A passes through 500 mA, 10 V and B through 200 mA, 10 V."
+  },
+  "virta-b": {
+   "tilanne": "The graph shows the characteristic curves of resistors A and B. The voltage across resistor B is ${{U}}\\,\\text{V}$.",
+   "kysymys": "What is the current through resistor B in milliamperes?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $U={{U}}\\,\\text{V}$ and line B. Asked: the current $I$.",
+    "**Principle.** The line passes through the origin, so the resistor obeys Ohm's law.",
+    "**Formula.** Read the point $200\\,\\text{mA}$, $10\\,\\text{V}$ from the line: $R=U:I$. Then $I=\\dfrac{U}{R}$.",
+    "**Conversion.** $R=10\\,\\text{V}:0.2\\,\\text{A}=50\\,\\Omega$",
+    "**Substitution.** $I=\\dfrac{ {{U}}\\,\\text{V} }{ 50\\,\\Omega }$",
+    "**Answer.** $I={{a}}\\,\\text{mA}$. The data give the answer {{sn}} significant figures.",
+    "**Check.** A voltage below $10\\,\\text{V}$ gives a current below $200\\,\\text{mA}$."
+   ],
+   "kuva_alt": "A graph with current from 0 to 500 milliamperes on the horizontal axis and voltage from 0 to 10 volts on the vertical axis. Two straight lines start at the origin: A passes through 500 mA, 10 V and B through 200 mA, 10 V."
+  }
+ },
+ "virheet": {
+  "virta-a-toinen": "You read the wrong line. Check the letter.",
+  "virta-b-toinen": "You read the wrong line. Check the letter."
+ }
+}

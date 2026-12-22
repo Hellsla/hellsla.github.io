@@ -1,0 +1,38 @@
+{
+ "v": 1,
+ "nimi": "Ominaiskäyrän lukeminen",
+ "variantit": {
+  "virta-a": {
+   "tilanne": "Kuvaaja näyttää vastusten A ja B ominaiskäyrät. Vastuksen A jännite on ${{U}}\\,\\text{V}$.",
+   "kysymys": "Kuinka suuri virta kulkee vastuksen A läpi milliampeereina?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $U={{U}}\\,\\text{V}$ ja suora A. Kysytty: virta $I$.",
+    "**Periaate.** Suora kulkee origon kautta, joten vastus noudattaa Ohmin lakia.",
+    "**Kaava.** Suoralta luetaan piste $500\\,\\text{mA}$, $10\\,\\text{V}$, joten $R=U:I$. Sitten $I=\\dfrac{U}{R}$.",
+    "**Muunnos.** $R=10\\,\\text{V}:0{,}5\\,\\text{A}=20\\,\\Omega$",
+    "**Sijoitus.** $I=\\dfrac{ {{U}}\\,\\text{V} }{ 20\\,\\Omega }$",
+    "**Vastaus.** $I={{a}}\\,\\text{mA}$. Lähtöarvojen mukaan vastauksessa on {{sn}} merkitsevää numeroa.",
+    "**Järkevyys.** Pienempi jännite kuin $10\\,\\text{V}$ antaa pienemmän virran kuin $500\\,\\text{mA}$."
+   ],
+   "kuva_alt": "Koordinaatisto, jossa vaaka-akselilla on virta 0–500 milliampeeria ja pystyakselilla jännite 0–10 volttia. Origosta lähtee kaksi suoraa: A kulkee pisteen 500 mA, 10 V kautta ja B pisteen 200 mA, 10 V kautta."
+  },
+  "virta-b": {
+   "tilanne": "Kuvaaja näyttää vastusten A ja B ominaiskäyrät. Vastuksen B jännite on ${{U}}\\,\\text{V}$.",
+   "kysymys": "Kuinka suuri virta kulkee vastuksen B läpi milliampeereina?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $U={{U}}\\,\\text{V}$ ja suora B. Kysytty: virta $I$.",
+    "**Periaate.** Suora kulkee origon kautta, joten vastus noudattaa Ohmin lakia.",
+    "**Kaava.** Suoralta luetaan piste $200\\,\\text{mA}$, $10\\,\\text{V}$, joten $R=U:I$. Sitten $I=\\dfrac{U}{R}$.",
+    "**Muunnos.** $R=10\\,\\text{V}:0{,}2\\,\\text{A}=50\\,\\Omega$",
+    "**Sijoitus.** $I=\\dfrac{ {{U}}\\,\\text{V} }{ 50\\,\\Omega }$",
+    "**Vastaus.** $I={{a}}\\,\\text{mA}$. Lähtöarvojen mukaan vastauksessa on {{sn}} merkitsevää numeroa.",
+    "**Järkevyys.** Pienempi jännite kuin $10\\,\\text{V}$ antaa pienemmän virran kuin $200\\,\\text{mA}$."
+   ],
+   "kuva_alt": "Koordinaatisto, jossa vaaka-akselilla on virta 0–500 milliampeeria ja pystyakselilla jännite 0–10 volttia. Origosta lähtee kaksi suoraa: A kulkee pisteen 500 mA, 10 V kautta ja B pisteen 200 mA, 10 V kautta."
+  }
+ },
+ "virheet": {
+  "virta-a-toinen": "Luit väärän suoran. Tarkista kirjain.",
+  "virta-b-toinen": "Luit väärän suoran. Tarkista kirjain."
+ }
+}

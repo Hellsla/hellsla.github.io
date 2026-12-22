@@ -1,0 +1,43 @@
+{
+ "v": 1,
+ "nimi": "Fuse and current of a branch circuit",
+ "variantit": {
+  "virta": {
+   "tilanne": "Behind one fuse there are devices with powers ${{p1}}\\,\\text{W}$, ${{p2}}\\,\\text{W}$ and ${{p3}}\\,\\text{W}$. The mains voltage is $230\\,\\text{V}$.",
+   "kysymys": "What current flows through the fuse?",
+   "ratkaisu": [
+    "**Given and asked.** Given: powers ${{p1}}\\,\\text{W}$, ${{p2}}\\,\\text{W}$ and ${{p3}}\\,\\text{W}$ and $U=230\\,\\text{V}$. Asked: the current of the branch circuit.",
+    "**Principle.** The devices are in parallel, so their currents add in the fuse.",
+    "**Formula.** $I=\\dfrac{P_1+P_2+P_3}{U}$",
+    "**Conversion.** The powers are already in watts.",
+    "**Substitution.** $I=\\dfrac{ {{p1}}\\,\\text{W}+{{p2}}\\,\\text{W}+{{p3}}\\,\\text{W} }{230\\,\\text{V}}$",
+    "**Answer.** $I={{a}}\\,\\text{A}$. The data give the answer {{sn}} significant figures.",
+    "**Check.** The more devices are on, the larger the current through the fuse."
+   ],
+   "kuva_alt": "Circuit diagram: an AC source, a fuse and three devices in parallel with powers P1, P2 and P3."
+  },
+  "laukeaako": {
+   "tilanne": "Behind one fuse there are devices with powers ${{p1}}\\,\\text{kW}$, ${{p2}}\\,\\text{kW}$ and ${{p3}}\\,\\text{kW}$. The mains voltage is $230\\,\\text{V}$. The fuse is rated $16\\,\\text{A}$.",
+   "kysymys": "What happens to the fuse when the devices stay on for a long time?",
+   "vaihtoehdot": {
+    "kestaa": "The fuse holds.",
+    "palaa": "The fuse blows."
+   },
+   "kuva_alt": "Circuit diagram: an AC source, a fuse and three devices in parallel with powers P1, P2 and P3.",
+   "ratkaisu": [
+    "**Given and asked.** Given: powers ${{p1}}\\,\\text{kW}$, ${{p2}}\\,\\text{kW}$ and ${{p3}}\\,\\text{kW}$ and $U=230\\,\\text{V}$. Asked: the current of the branch circuit.",
+    "**Principle.** The devices are in parallel, so their currents add in the fuse.",
+    "**Formula.** $I=\\dfrac{P_1+P_2+P_3}{U}$",
+    "**Conversion.** With the voltage in kilovolts, $U=0.230\\,\\text{kV}$, the powers can stay in kilowatts.",
+    "**Substitution.** $I=\\dfrac{ ({{p1}}+{{p2}}+{{p3}})\\,\\text{kW} }{0.230\\,\\text{kV}}$",
+    "**Answer.** {{a}} The current calculated above is compared with the $16\\,\\text{A}$ rating of the fuse.",
+    "**Check.** The fuse protects the wire: too large a current opens the circuit."
+   ]
+  }
+ },
+ "virheet": {
+  "virta-suurin": "You used only one device. All the currents pass through the fuse.",
+  "laukeaako-kestaa": "Add up the current of all the devices and compare it with the rating.",
+  "laukeaako-palaa": "Calculate $I=P:U$ and compare it with the rating. Do not compare watts with amperes."
+ }
+}

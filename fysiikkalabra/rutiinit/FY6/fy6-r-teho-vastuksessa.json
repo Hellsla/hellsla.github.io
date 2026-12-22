@@ -1,0 +1,282 @@
+{
+ "v": 1,
+ "id": "fy6-r-teho-vastuksessa",
+ "kurssi": "FY6",
+ "luvut": [
+  "fy6-6"
+ ],
+ "taito": "vastuksen-teho",
+ "siemen": 20262306,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "virrasta",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "R": {
+     "yksikko": "Ω",
+     "sn": 3
+    },
+    "I": {
+     "yksikko": "A",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "vastus",
+     "alue": {
+      "R": [
+       "10.0",
+       "99.0"
+      ],
+      "I": [
+       "0.100",
+       "0.999"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "R*I^2",
+    "yksikko": "W",
+    "sn": [
+     "R",
+     "I"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "virrasta-ei-nelio",
+     "kaava": "R*I"
+    }
+   ]
+  },
+  {
+   "id": "jannitteesta",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "U": {
+     "yksikko": "V",
+     "sn": 3
+    },
+    "R": {
+     "yksikko": "Ω",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "vastus",
+     "alue": {
+      "U": [
+       "1.50",
+       "24.0"
+      ],
+      "R": [
+       "10.0",
+       "99.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "U^2/R",
+    "yksikko": "W",
+    "sn": [
+     "U",
+     "R"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "jannitteesta-ei-nelio",
+     "kaava": "U/R"
+    }
+   ]
+  },
+  {
+   "id": "resistanssi",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "U": {
+     "yksikko": "V",
+     "sn": 3
+    },
+    "P": {
+     "yksikko": "W",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "lamppu",
+     "alue": {
+      "U": [
+       "6.00",
+       "24.0"
+      ],
+      "P": [
+       "1.00",
+       "25.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "U^2/P",
+    "yksikko": "Ω",
+    "sn": [
+     "U",
+     "P"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "resistanssi-ei-nelio",
+     "kaava": "U/P"
+    },
+    {
+     "id": "resistanssi-vaarin",
+     "kaava": "P/U^2"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "virrasta",
+   "syote": {
+    "R": "47.0",
+    "I": "0.250"
+   },
+   "vastaus": "2.94"
+  },
+  {
+   "variantti": "virrasta",
+   "syote": {
+    "R": "10.0",
+    "I": "0.110"
+   },
+   "vastaus": "0.121"
+  },
+  {
+   "variantti": "virrasta",
+   "syote": {
+    "R": "20.3",
+    "I": "0.421"
+   },
+   "vastaus": "3.60"
+  },
+  {
+   "variantti": "virrasta",
+   "syote": {
+    "R": "86.8",
+    "I": "0.242"
+   },
+   "vastaus": "5.08"
+  },
+  {
+   "variantti": "jannitteesta",
+   "syote": {
+    "U": "12.0",
+    "R": "33.0"
+   },
+   "vastaus": "4.36"
+  },
+  {
+   "variantti": "jannitteesta",
+   "syote": {
+    "U": "1.50",
+    "R": "99.0"
+   },
+   "vastaus": "0.0227"
+  },
+  {
+   "variantti": "jannitteesta",
+   "syote": {
+    "U": "24.0",
+    "R": "10.0"
+   },
+   "vastaus": "57.6"
+  },
+  {
+   "variantti": "jannitteesta",
+   "syote": {
+    "U": "9.00",
+    "R": "47.0"
+   },
+   "vastaus": "1.72"
+  },
+  {
+   "variantti": "jannitteesta",
+   "syote": {
+    "U": "1.50",
+    "R": "10.0"
+   },
+   "vastaus": "0.225"
+  },
+  {
+   "variantti": "jannitteesta",
+   "syote": {
+    "U": "24.0",
+    "R": "99.0"
+   },
+   "vastaus": "5.82"
+  },
+  {
+   "variantti": "resistanssi",
+   "syote": {
+    "U": "12.0",
+    "P": "6.00"
+   },
+   "vastaus": "24.0"
+  },
+  {
+   "variantti": "resistanssi",
+   "syote": {
+    "U": "6.00",
+    "P": "25.0"
+   },
+   "vastaus": "1.44"
+  },
+  {
+   "variantti": "resistanssi",
+   "syote": {
+    "U": "24.0",
+    "P": "1.00"
+   },
+   "vastaus": "576"
+  },
+  {
+   "variantti": "resistanssi",
+   "syote": {
+    "U": "9.00",
+    "P": "3.50"
+   },
+   "vastaus": "23.1"
+  },
+  {
+   "variantti": "resistanssi",
+   "syote": {
+    "U": "6.00",
+    "P": "1.00"
+   },
+   "vastaus": "36.0"
+  },
+  {
+   "variantti": "resistanssi",
+   "syote": {
+    "U": "24.0",
+    "P": "25.0"
+   },
+   "vastaus": "23.0"
+  }
+ ]
+}

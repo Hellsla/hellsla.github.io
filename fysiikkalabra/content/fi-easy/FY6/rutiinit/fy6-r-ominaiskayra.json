@@ -1,0 +1,38 @@
+{
+ "v": 1,
+ "nimi": "Vastuksen kuvaajan lukeminen",
+ "variantit": {
+  "virta-a": {
+   "tilanne": "Kuvassa ovat vastusten A ja B kuvaajat (ominaiskäyrät). Vastuksen A jännite on ${{U}}\\,\\text{V}$.",
+   "kysymys": "Kuinka suuri virta kulkee vastuksen A läpi? Vastaa milliampeereina.",
+   "ratkaisu": [
+    "**Mitä tiedät ja mitä kysytään.** Tiedät: $U={{U}}\\,\\text{V}$ ja suora A. Kysytään: virta $I$.",
+    "**Idea.** Suora alkaa nollasta. Siksi voit käyttää Ohmin lakia.",
+    "**Kaava.** Lue suoralta piste $500\\,\\text{mA}$, $10\\,\\text{V}$. Laske $R=U:I$ ja sitten $I=\\dfrac{U}{R}$.",
+    "**Yksiköt.** $R=10\\,\\text{V}:0{,}5\\,\\text{A}=20\\,\\Omega$",
+    "**Sijoita.** $I=\\dfrac{ {{U}}\\,\\text{V} }{ 20\\,\\Omega }$",
+    "**Vastaus.** $I={{a}}\\,\\text{mA}$. Vastauksessa on {{sn}} merkitsevää numeroa, kuten lähtöarvoissa.",
+    "**Tarkista.** Virta on alle $500\\,\\text{mA}$, koska jännite on alle $10\\,\\text{V}$."
+   ],
+   "kuva_alt": "Kuvaaja. Vaaka-akselilla on virta (mA) ja pystyakselilla jännite (V). Suora A menee pisteeseen 500 mA, 10 V. Suora B menee pisteeseen 200 mA, 10 V."
+  },
+  "virta-b": {
+   "tilanne": "Kuvassa ovat vastusten A ja B kuvaajat (ominaiskäyrät). Vastuksen B jännite on ${{U}}\\,\\text{V}$.",
+   "kysymys": "Kuinka suuri virta kulkee vastuksen B läpi? Vastaa milliampeereina.",
+   "ratkaisu": [
+    "**Mitä tiedät ja mitä kysytään.** Tiedät: $U={{U}}\\,\\text{V}$ ja suora B. Kysytään: virta $I$.",
+    "**Idea.** Suora alkaa nollasta. Siksi voit käyttää Ohmin lakia.",
+    "**Kaava.** Lue suoralta piste $200\\,\\text{mA}$, $10\\,\\text{V}$. Laske $R=U:I$ ja sitten $I=\\dfrac{U}{R}$.",
+    "**Yksiköt.** $R=10\\,\\text{V}:0{,}2\\,\\text{A}=50\\,\\Omega$",
+    "**Sijoita.** $I=\\dfrac{ {{U}}\\,\\text{V} }{ 50\\,\\Omega }$",
+    "**Vastaus.** $I={{a}}\\,\\text{mA}$. Vastauksessa on {{sn}} merkitsevää numeroa, kuten lähtöarvoissa.",
+    "**Tarkista.** Virta on alle $200\\,\\text{mA}$, koska jännite on alle $10\\,\\text{V}$."
+   ],
+   "kuva_alt": "Kuvaaja. Vaaka-akselilla on virta (mA) ja pystyakselilla jännite (V). Suora A menee pisteeseen 500 mA, 10 V. Suora B menee pisteeseen 200 mA, 10 V."
+  }
+ },
+ "virheet": {
+  "virta-a-toinen": "Katsoit väärää suoraa. Tarkista kirjain.",
+  "virta-b-toinen": "Katsoit väärää suoraa. Tarkista kirjain."
+ }
+}

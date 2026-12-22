@@ -1,0 +1,43 @@
+{
+ "v": 1,
+ "nimi": "Sulake ja virta",
+ "variantit": {
+  "virta": {
+   "tilanne": "Yhden sulakkeen takana on kolme laitetta. Niiden tehot ovat ${{p1}}\\,\\text{W}$, ${{p2}}\\,\\text{W}$ ja ${{p3}}\\,\\text{W}$. Jännite on $230\\,\\text{V}$.",
+   "kysymys": "Kuinka suuri virta kulkee sulakkeen läpi?",
+   "ratkaisu": [
+    "**Mitä tiedät ja mitä kysytään.** Tiedät: tehot ${{p1}}\\,\\text{W}$, ${{p2}}\\,\\text{W}$ ja ${{p3}}\\,\\text{W}$ ja $U=230\\,\\text{V}$. Kysytään: sulakkeen läpi kulkeva virta.",
+    "**Idea.** Laitteet ovat rinnan. Sulakkeessa niiden virrat lasketaan yhteen.",
+    "**Kaava.** $I=\\dfrac{P_1+P_2+P_3}{U}$",
+    "**Yksiköt.** Tehot ovat jo watteina.",
+    "**Sijoita.** $I=\\dfrac{ {{p1}}\\,\\text{W}+{{p2}}\\,\\text{W}+{{p3}}\\,\\text{W} }{230\\,\\text{V}}$",
+    "**Vastaus.** $I={{a}}\\,\\text{A}$. Vastauksessa on {{sn}} merkitsevää numeroa, kuten lähtöarvoissa.",
+    "**Tarkista.** Mitä useampi laite on päällä, sitä suurempi virta on."
+   ],
+   "kuva_alt": "Piirikaavio. Sulakkeen takana on kolme laitetta rinnan: P1, P2 ja P3."
+  },
+  "laukeaako": {
+   "tilanne": "Yhden sulakkeen takana on kolme laitetta. Niiden tehot ovat ${{p1}}\\,\\text{kW}$, ${{p2}}\\,\\text{kW}$ ja ${{p3}}\\,\\text{kW}$. Jännite on $230\\,\\text{V}$. Sulakkeen raja on $16\\,\\text{A}$.",
+   "kysymys": "Mitä sulakkeelle käy, kun laitteet ovat kauan päällä?",
+   "vaihtoehdot": {
+    "kestaa": "Sulake kestää.",
+    "palaa": "Sulake palaa."
+   },
+   "kuva_alt": "Piirikaavio. Sulakkeen takana on kolme laitetta rinnan: P1, P2 ja P3.",
+   "ratkaisu": [
+    "**Mitä tiedät ja mitä kysytään.** Tiedät: tehot ${{p1}}\\,\\text{kW}$, ${{p2}}\\,\\text{kW}$ ja ${{p3}}\\,\\text{kW}$ ja $U=230\\,\\text{V}$. Kysytään: sulakkeen läpi kulkeva virta.",
+    "**Idea.** Laitteet ovat rinnan. Sulakkeessa niiden virrat lasketaan yhteen.",
+    "**Kaava.** $I=\\dfrac{P_1+P_2+P_3}{U}$",
+    "**Yksiköt.** Muuta jännite kilovolteiksi: $U=0{,}230\\,\\text{kV}$. Tehot voivat olla kilowatteina.",
+    "**Sijoita.** $I=\\dfrac{ ({{p1}}+{{p2}}+{{p3}})\\,\\text{kW} }{0{,}230\\,\\text{kV}}$",
+    "**Vastaus.** {{a}} Vertaa virtaa sulakkeen rajaan $16\\,\\text{A}$.",
+    "**Tarkista.** Sulake katkaisee virran, jos virta on liian suuri."
+   ]
+  }
+ },
+ "virheet": {
+  "virta-suurin": "Laske kaikkien laitteiden virrat yhteen.",
+  "laukeaako-kestaa": "Laske kaikki virrat yhteen ja vertaa rajaan.",
+  "laukeaako-palaa": "Laske ensin virta $I=P:U$."
+ }
+}

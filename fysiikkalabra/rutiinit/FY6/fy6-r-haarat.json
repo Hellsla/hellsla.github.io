@@ -1,0 +1,205 @@
+{
+ "v": 1,
+ "id": "fy6-r-haarat",
+ "kurssi": "FY6",
+ "luvut": [
+  "fy6-5"
+ ],
+ "taito": "haarautumiskohta",
+ "siemen": 20262305,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "paavirta",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "i2": {
+     "yksikko": "A",
+     "sn": 3
+    },
+    "r2": {
+     "yksikko": "Ω",
+     "sn": 3
+    },
+    "r3": {
+     "yksikko": "Ω",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "piiri",
+     "alue": {
+      "i2": [
+       "0.100",
+       "0.999"
+      ],
+      "r2": [
+       "10.0",
+       "99.0"
+      ],
+      "r3": [
+       "10.0",
+       "99.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "i2 + i2*r2/r3",
+    "yksikko": "A",
+    "sn": [
+     "i2",
+     "r2",
+     "r3"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "paavirta-sama",
+     "kaava": "2*i2"
+    },
+    {
+     "id": "paavirta-suhde",
+     "kaava": "i2 + i2*r3/r2"
+    }
+   ],
+   "kuva": "pics/fy6/rutiini-haarat.png"
+  },
+  {
+   "id": "haaravirta",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "i2": {
+     "yksikko": "A",
+     "sn": 3
+    },
+    "r2": {
+     "yksikko": "Ω",
+     "sn": 3
+    },
+    "r3": {
+     "yksikko": "Ω",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "piiri",
+     "alue": {
+      "i2": [
+       "0.100",
+       "0.999"
+      ],
+      "r2": [
+       "10.0",
+       "99.0"
+      ],
+      "r3": [
+       "10.0",
+       "99.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "i2*r2/r3",
+    "yksikko": "A",
+    "sn": [
+     "i2",
+     "r2",
+     "r3"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "haaravirta-suhde",
+     "kaava": "i2*r3/r2"
+    },
+    {
+     "id": "haaravirta-jannite",
+     "kaava": "i2*r2"
+    }
+   ],
+   "kuva": "pics/fy6/rutiini-haarat.png"
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "paavirta",
+   "syote": {
+    "i2": "0.300",
+    "r2": "22.0",
+    "r3": "33.0"
+   },
+   "vastaus": "0.500"
+  },
+  {
+   "variantti": "paavirta",
+   "syote": {
+    "i2": "0.100",
+    "r2": "10.0",
+    "r3": "99.0"
+   },
+   "vastaus": "0.110"
+  },
+  {
+   "variantti": "paavirta",
+   "syote": {
+    "i2": "0.999",
+    "r2": "99.0",
+    "r3": "10.0"
+   },
+   "vastaus": "10.9"
+  },
+  {
+   "variantti": "paavirta",
+   "syote": {
+    "i2": "0.450",
+    "r2": "47.0",
+    "r3": "68.0"
+   },
+   "vastaus": "0.761"
+  },
+  {
+   "variantti": "haaravirta",
+   "syote": {
+    "i2": "0.300",
+    "r2": "22.0",
+    "r3": "33.0"
+   },
+   "vastaus": "0.200"
+  },
+  {
+   "variantti": "haaravirta",
+   "syote": {
+    "i2": "0.100",
+    "r2": "10.0",
+    "r3": "99.0"
+   },
+   "vastaus": "0.0101"
+  },
+  {
+   "variantti": "haaravirta",
+   "syote": {
+    "i2": "0.999",
+    "r2": "99.0",
+    "r3": "10.0"
+   },
+   "vastaus": "9.89"
+  },
+  {
+   "variantti": "haaravirta",
+   "syote": {
+    "i2": "0.450",
+    "r2": "47.0",
+    "r3": "68.0"
+   },
+   "vastaus": "0.311"
+  }
+ ]
+}
