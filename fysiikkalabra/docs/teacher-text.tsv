@@ -83,3 +83,14 @@ date	lang	id	file	before	after	source
 2026-12-22	fi	fy5-3	content/fi/FY5/fy5-3/exercises/solutions.md	13ec8fd59486b3cf	efc5446a09e5d9a0	B 557 (docs/hyvaksynnat.md, opettaja 2026-12-22 'Hyväksyn'): KORJAUKSET.md C25
 2026-12-22	fi	fy5-6	content/fi/FY5/fy5-6/exercises/solutions.md	15a7dd4b9a0e836a	dd745e0af6a86e93	B 557 (docs/hyvaksynnat.md, opettaja 2026-12-22 'Hyväksyn'): KORJAUKSET.md A5, C26
 2026-12-22	fi	fy5-16	content/fi/FY5/fy5-16/inquiry.json	e763aaf142c61099	09c0a1e94764035f	B 557 (docs/hyvaksynnat.md, opettaja 2026-12-22 'Hyväksyn'): KORJAUKSET.md C28
+2026-12-22	en	fy5-1	content/en/FY5/fy5-1/exercises/solutions.md	e33a92212e017636	fe69a0909bf34562	B 557, B 570, B 573 (docs/hyvaksynnat.md, opettaja 2026-12-22 'Hyväksyn'): B12
+2026-12-22	en	fy5-1	content/en/FY5/fy5-1/inquiry.json	87ce980949b324db	3385fb849ba8e184	B 557, B 570, B 573 (docs/hyvaksynnat.md, opettaja 2026-12-22 'Hyväksyn'): C24
+2026-12-22	en	fy5-6	content/en/FY5/fy5-6/exercises/exercises.json	486f2ee17d071900	fcc589848b3e947e	B 557, B 570, B 573 (docs/hyvaksynnat.md, opettaja 2026-12-22 'Hyväksyn'): A5, C26, V5
+2026-12-22	en	fy5-6	content/en/FY5/fy5-6/exercises/solutions.md	a612000891c2c74a	7e85cf254fdc9373	B 557, B 570, B 573 (docs/hyvaksynnat.md, opettaja 2026-12-22 'Hyväksyn'): A5, C26, V5
+2026-12-22	fi-easy	fy5-1	content/fi-easy/FY5/fy5-1/exercises/solutions.md	0b8269a70e3e3d3c	62e6fc507e8f7e83	B 557, B 570, B 573 (docs/hyvaksynnat.md, opettaja 2026-12-22 'Hyväksyn'): B12
+2026-12-22	fi-easy	fy5-1	content/fi-easy/FY5/fy5-1/inquiry.json	4399cfb07516fe7d	7bb91a277859bd61	B 557, B 570, B 573 (docs/hyvaksynnat.md, opettaja 2026-12-22 'Hyväksyn'): C24
+2026-12-22	fi-easy	fy5-6	content/fi-easy/FY5/fy5-6/exercises/solutions.md	dae38be6ee21caf9	9e287dcf09b0ca3b	B 557, B 570, B 573 (docs/hyvaksynnat.md, opettaja 2026-12-22 'Hyväksyn'): A5, C26, V5
+2026-12-22	en	fy5-3	content/en/FY5/fy5-3/exercises/exercises.json	cfedf9c8dd43bd37	c310d342abc5a590	B 557, B 570, B 573 (docs/hyvaksynnat.md, opettaja 2026-12-22 'Hyväksyn'): C25, V4
+2026-12-22	en	fy5-3	content/en/FY5/fy5-3/exercises/solutions.md	05a44031265f916f	9ea1fc6b6bfcbc2f	B 557, B 570, B 573 (docs/hyvaksynnat.md, opettaja 2026-12-22 'Hyväksyn'): C25, V4
+2026-12-22	fi	fy5-3	content/fi/FY5/fy5-3/exercises/exercises.json	64fc5843feb2a740	c2788dce2f4dd092	B 557, B 570, B 573 (docs/hyvaksynnat.md, opettaja 2026-12-22 'Hyväksyn'): C25, V4
+2026-12-22	fi	fy5-6	content/fi/FY5/fy5-6/exercises/exercises.json	5d310b5102d571e3	1a5da15d0eebec93	B 557, B 570, B 573 (docs/hyvaksynnat.md, opettaja 2026-12-22 'Hyväksyn'): A5, C26, V5
