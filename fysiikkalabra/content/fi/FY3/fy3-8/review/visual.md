@@ -1,19 +1,19 @@
-VERDICT: FAIL
-CONTENT-HASH: 82008afbd59c8a22
+VERDICT: PASS
+CONTENT-HASH: 9f857abfff9a5128
 
 ## Blocking
-- [Major] content/fi/FY3/fy3-8/inquiry.json, Ennuste 3 Bea feedback (line 123) — it still says "Simulaatio ei näytä tätä epäsymmetriaa, sillä se piirtää värähtelyn symmetrisenä", but the sim now draws an asymmetric potential energy graph with a growing mean distance — the text contradicts the figure and may make the student skip it — write e.g. "Mikromalli piirtää värähtelyn symmetrisenä, mutta sen alla oleva potentiaalienergian kuvaaja näyttää epäsymmetrian."
-- [Major] sim.js bond graph, label "keskietäisyys" (fy3-8-exp-exp-2-390-1, T = 70 °C) — the potential curve runs through the end of the word ("yys"); the key label of the new graph is struck through on a phone — raise the label and its dashed line (e.g. baseline about `yb - 50`) and check at −40, 70 and 120 °C.
-- [Major] inquiry.json, `model` text (Mallin oletukset) — "Kuvaaja on epäsymmetrinen … Kuvaaja on laadullinen" never says which graph; the sim has two, and `howto` uses "Kuvaajan" for the (T, Δl) graph — the new explanation's subject is unidentified — write "Potentiaalienergian kuvaaja on epäsymmetrinen, joten kun hiukkaset värähtelevät voimakkaammin, niiden keskimääräinen etäisyys kasvaa. Se on laadullinen."
 
 ## Polish
-- [Minor] sim canvas, phone — "välit +0,0600 %" nearly touches the title "potentiaalienergia Ep" below it — move the bond graph a little lower.
-- [Minor] sim canvas — the label "keskietäisyys" differs from the chapter's "keskimääräinen etäisyys" — use one form, or introduce the short form in the `model` text.
-- [Minor] sim canvas, 1280 px — the empty band between the chart and the bond graph is larger than needed — tighten it.
+- [Minor] sim canvas, phone (exp-2, T = 70 °C): "välit +0,0600 %" still almost touches the title "potentiaalienergia Ep". Move the bond graph a little lower.
+- [Minor] inquiry.json, `model`: "hiukkasten värähdellessä enemmän niiden keskietäisyys kasvaa" is stiff. Write "joten kun hiukkaset värähtelevät voimakkaammin, niiden keskimääräinen etäisyys kasvaa".
+- [Minor] sim label, `howto`, Bea feedback: "keskietäisyys" and "keskimääräinen etäisyys" alternate. Introduce the short form once in `howto`: "keskietäisyys eli keskimääräinen etäisyys".
+- [Minor] inquiry.json, Bea feedback: "Simulaation hiukkashila" introduces a new name for what the canvas and other texts call "mikromalli". Write "Simulaation mikromalli piirtää värähtelyn symmetrisenä".
+- [Minor] sim canvas, 1280 px: the empty band between the (T, Δl) chart and the bond graph is larger than needed. Tighten it.
 
 ## Checked
-- Opened: fy3-8-sim-390, sim-1280, sim-t50-1280, lab-1280, exp-exp-1-390-1, exp-exp-2-390-1 (also enlarged), open-ennusta-1280-1.
-- Delta: bond graph, canvas height, howto and model texts (from source; their disclosures are closed in the captures). Layout around the sim survived, no horizontal clipping.
+- Opened: fy3-8-sim-390, sim-1280, lab-1280, exp-exp-1-390-1, exp-exp-2-390-1 (also enlarged), open-ennusta-1280-1.
+- Previous three Major findings are resolved: Bea feedback agrees with the graph, "keskietäisyys" clears the curve at 20 and 70 °C (computed geometry also clear at −40 and 120 °C, not captured), and `model` names the potential energy graph.
+- Changed Koe 1 intro read as rendered. `howto`, `model` and Bea feedback judged from source (closed or unselected in the captures).
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 3 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4
