@@ -2,7 +2,8 @@
 
 Pelkkä ehdotus opettajalle. Mitään sisältöä, sivua tai jaettua tiedostoa ei ole muutettu. Perusta: suunnitelma
 [`../2026-12-05-itsearviointi-rastein-suunnitelma.md`](../2026-12-05-itsearviointi-rastein-suunnitelma.md) sekä B 247 ja B 253
-(`docs/hyvaksynnat.md`). Sama muoto kuin FY1–FY2:n ehdotuksessa (#1789).
+(`docs/hyvaksynnat.md`). Sama muoto kuin FY1–FY2:n ehdotuksessa (#1789). Erillisen tarkistuksen (2026-12-22) 25 korjausta ja
+lisäykset on viety tähän; jokainen korjaus on verrattu mallivastaukseen.
 
 Lähtötekstit: koe `main`ista (2026-12-22, commit 3af5b7bc); Sovella haaroista `claude/5d-fy5` (#1756, `8a0ab54a`) ja
 `claude/5d-fy6` (#1766, `3874e119`), joissa on uudempi teksti. Jos ne muuttuvat ennen yhdistämistä, kurssi-PR lukee tekstit
@@ -10,14 +11,16 @@ uudelleen.
 
 ## Luettava tästä
 
-- **Säännöt:** yksi rasti = yksi teko, jonka opiskelija voi todeta omasta ratkaisustaan; minä-muoto menneessä; jokainen rasti 1 p; pisin rasti on 23 sanaa (kaavat yhtenä sanana);
+- **Säännöt:** yksi rasti = yksi teko, jonka opiskelija voi todeta omasta ratkaisustaan; minä-muoto menneessä; jokainen rasti 1 p; pisin suomenkielinen rasti on 23 ja fi-easy-rasti 21 sanaa; englanniksi kaksi rastia on 31–32 sanaa (kaava yhtenä sanana);
   jokaisen osan ja tehtävän pistesumma on sama kuin nyt (tarkistettu koneellisesti, taulukko alla).
 - **Määrät:** FY5 156 kohtaa → 164 rastia (8 kahden pisteen kohtaa jaetaan), FY6 148 → 160 (12 jaetaan). Vapaan tekstin kohtia on
   50 + 50, kaikki kirjoitettu uudelleen. Monivalintatehtäviin (fy5-k1, fy6-k1) ei tule muutoksia.
-- **Jaetut avaimet** (17 käytössä FY5:ssä ja FY6:ssa) tekee 50.2 suunnitelman kohdan 3.1 sanamuodolla; taulukko alla. Kohdista,
-  joiden avain ja `detail` säilyvät sellaisinaan, näkyy vain yksi rivi.
-- **`detail`** säilyy. Poikkeukset: jaetuissa kohdissa se kulkee yhden rastin mukana tai jaetaan kahtia, ja arviointiverbi
-  (arvioi, päättele, totea, perusteltu) on poistettu seitsemästä `detail`-tekstistä.
+- **Jaetut avaimet** (17 käytössä FY5:ssä ja FY6:ssa) tekee 50.2; taulukko alla. Sanamuoto on suunnitelman kohdan 3.1, paitsi
+  `error_sources` (sama kuin #1789), `graph_read` ja `assumptions`: **nämä kolme poikkeavat kohdasta 3.1 ja odottavat opettajaa.**
+  Kohdista, joiden avain ja `detail` säilyvät sellaisinaan, näkyy vain yksi rivi.
+- **`detail`** säilyy. Poikkeukset: jaetuissa kohdissa se siirtyy yhden rastin mukaan, jaetaan tai jää pois, jos se vain toistaisi
+  rastin; arviointiverbit (arvioi, päättele, totea, perusteltu) on poistettu; viiteen `calculation`-kohtaan (fy5-k2 b3 ja d2,
+  fy5-k4 c3, fy6-k5 a2, fy6-k6 c3) on lisätty tulos mallivastauksesta.
 - **Ei tässä:** käyttöliittymätekstit (suunnitelman kohta 3.2) ja `### Hyväksytään myös` -rivien nimeäminen rasteihin (B 253 (11);
   tehdään kurssi-PR:ssä).
 
@@ -48,14 +51,15 @@ Jos ehdotettua rastia ei hyväksytä, sen jako ei onnistu ilman pisteytyksen muu
 | kohta | ongelma | suositus |
 |---|---|---|
 | fy5-k4 b, `graph_fit` 2 p; fy5-k6 b, `graph_fit` 2 p | Toinen rasti tarkentaa samaa suoraa (pisteiden keskeltä; origon kautta). | Hyväksy: ehto on jo nykyisessä `detail`-tekstissä. |
-| fy6-k2 b, `graph_read` 2 p | Toinen rasti (arvot näkyviin, resistanssi niiden suhteena) on lähellä saman osan yksikkökohtaa. | Hyväksy: rasti koskee lukemista ja laskua, `units_precision` muunnosta ja tarkkuutta. |
-| fy6-k5 b, `transfer` 2 p | Vähennys ($\tfrac{1}{2}CU_2^2$) ja sen sanominen ovat lähes sama teko, ja b2-kohta laskee käytettävissä olevan energian. | Hyväksy: ensimmäinen rasti on lasku, toinen kirjoitettu päätelmä. |
-| fy5-k7 e, `conclusion` 2 p | Nykyinen kohta on yksi suositus. | Hyväksy: toiseksi rastiksi syy, joka lukee jo `detail`-tekstissä (tauot ilman suojaimia). |
+| fy6-k2 b, `graph_read` 2 p | Toinen rasti (resistanssi suhteena $\Delta U : \Delta I$) on lähellä lukemista. | Hyväksy: rasti koskee laskutapaa, ensimmäinen lukemista. |
+| fy6-k5 b, `transfer` 2 p | Toinen rasti (energiat vähennetään, ei lasketa jännite-erosta) ei ole nykyisessä ohjeessa omana tekonaan. | Hyväksy: se on kohdan varsinainen oivallus. |
+| fy5-k7 e, `conclusion` 2 p | Toiseksi rastiksi huomio, että tauko ilman suojaimia moninkertaistaa annoksen; suositus saa olla muukin. | Hyväksy. |
 | fy6-k6 a, `concept` 2 p | Selitys on lyhyt: hylkiminen ja vaa'an tukivoima. | Hyväksy. |
 
-## Jaettu teksti vaihdettu omaksi tekstiksi (7 kohtaa)
+## Jaettu teksti vaihdettu omaksi tekstiksi (10 kohtaa)
 
-Näissä kohdissa jaettu avain antaisi samaan osaan kaksi sanasta sanaan samaa rastia tai kuvaisi väärää tekoa. Pisteet eivät muutu.
+Näissä kohdissa jaettu avain antaisi samaan osaan kaksi sanasta sanaan samaa rastia tai kuvaisi väärää tekoa. Pisteet eivät muutu,
+ja uuden rastin tag on sama osaamisalue kuin avaimella (`competencies.json`).
 
 | kohta | syy |
 |---|---|
@@ -63,10 +67,13 @@ Näissä kohdissa jaettu avain antaisi samaan osaan kaksi sanasta sanaan samaa r
 | fy5-s4 e1 ja e2, `assumptions` | kaksi samaa rastia samassa osassa |
 | fy6-s2 d2 ja d4, `calculation` | kaksi samaa rastia samassa osassa |
 | fy6-s4 b4, `reasonableness` | tehtävä vertaa kahta osuutta, ei tulosta tuttuun arvoon |
+| fy6-s3 a4, `reasonableness` | tehtävä kysyy muista voimista ja ilman läpilyönnistä |
+| fy5-s1 e4, `reasonableness` | tehtävä kysyy, onko kallistumisella merkitystä |
+| fy5-k3 d3, `assumptions` | tehtävä kysyy, milloin malli lakkaa pätemästä |
 
 ## Avoimet kysymykset
 
-1. **Jaetusta avaimesta omaksi tekstiksi (yllä).** Suositus: hyväksy.
+1. **Jaetusta avaimesta omaksi tekstiksi (yllä) ja kolme kohdasta 3.1 poikkeavaa jaettua tekstiä.** Suositus: hyväksy.
 2. **Vastaus näkyy rastissa** (luvut, esim. fy5-k7, fy6-k7): rasti näkyy ennen mallivastausta (B 253 (5)), kuten nykyisen ohjeen
    `detail`. Suositus: pidä luvut, koska ilman niitä opiskelija ei voi todeta tulostaan.
 3. **Oikeellisuus ja väite.** Rasti ”Kirjoitin, että …” kertoo väitteen sisällön, koska pelkkää perustelun laatua opiskelija ei voi
@@ -88,9 +95,9 @@ Näissä kohdissa jaettu avain antaisi samaan osaan kaksi sanasta sanaan samaa r
 | `graph_fit` (4 + 3) | fi | Malli on sovitettu niihin pisteisiin, joihin se sopii, eikä pisteitä ole yhdistetty murtoviivaksi. | Piirsin pisteisiin sopivan suoran tai käyrän enkä yhdistänyt pisteitä murtoviivaksi. |
 | `graph_fit` (4 + 3) | en | The model is fitted to the points it suits, and the points have not been joined into a broken line. | I drew a straight line or curve that fits the points and did not join the points into a broken line. |
 | `graph_fit` (4 + 3) | fi-easy | Malli on sovitettu niihin pisteisiin, joihin se sopii. Pisteitä ei ole yhdistetty murtoviivaksi. | Piirsin pisteisiin sopivan suoran tai käyrän. En yhdistänyt pisteitä murtoviivaksi. |
-| `graph_read` (5 + 3) | fi | Kulmakerroin tai muu suure on luettu kuvaajalta näkyvästi, kahdesta kaukana toisistaan olevasta suoran pisteestä. | Luin kulmakertoimen tai muun suureen kuvaajalta kahdesta kaukana toisistaan olevasta suoran pisteestä ja merkitsin pisteet kuvaajaan. |
-| `graph_read` (5 + 3) | en | The slope or other quantity is read visibly from the graph, using two points on the line that are far apart. | I read the slope or other quantity from the graph using two points on the line far apart, and marked those points on the graph. |
-| `graph_read` (5 + 3) | fi-easy | Kulmakerroin tai muu suure on luettu kuvaajalta näkyvästi. Luku on tehty kahdesta pisteestä, jotka ovat suoralla kaukana toisistaan. | Luin kulmakertoimen tai muun suureen kuvaajasta. Käytin kahta pistettä, jotka ovat suoralla kaukana toisistaan, ja merkitsin ne kuvaajaan. |
+| `graph_read` (5 + 3) | fi | Kulmakerroin tai muu suure on luettu kuvaajalta näkyvästi, kahdesta kaukana toisistaan olevasta suoran pisteestä. | Luin kulmakertoimen tai muun suureen kuvaajalta kahdesta kaukana toisistaan olevasta suoran pisteestä ja kirjoitin tai merkitsin pisteet näkyviin. |
+| `graph_read` (5 + 3) | en | The slope or other quantity is read visibly from the graph, using two points on the line that are far apart. | I read the slope or other quantity from the graph using two points on the line far apart, and wrote down or marked those points. |
+| `graph_read` (5 + 3) | fi-easy | Kulmakerroin tai muu suure on luettu kuvaajalta näkyvästi. Luku on tehty kahdesta pisteestä, jotka ovat suoralla kaukana toisistaan. | Luin kulmakertoimen tai muun suureen kuvaajasta. Käytin kahta pistettä, jotka ovat suoralla kaukana toisistaan. Kirjoitin tai merkitsin pisteet näkyviin. |
 | `equation` (19 + 21) | fi | Lähtöyhtälö on oikea, ja kysytty suure on ratkaistu siitä ennen lukuarvojen sijoittamista. | Kirjoitin lähtöyhtälön ja ratkaisin kysytyn suureen symbolein ennen lukuarvojen sijoittamista. |
 | `equation` (19 + 21) | en | The starting equation is correct, and the quantity asked for is solved from it before the numbers are substituted. | I wrote the starting equation and solved for the quantity asked in symbols before substituting any numbers. |
 | `equation` (19 + 21) | fi-easy | Lähtöyhtälö on oikea. Kysytty suure on ratkaistu siitä ennen kuin lukuarvot sijoitetaan. | Kirjoitin lähtöyhtälön. Ratkaisin kysytyn suureen kirjaimilla ennen kuin sijoitin lukuarvot. |
@@ -106,12 +113,12 @@ Näissä kohdissa jaettu avain antaisi samaan osaan kaksi sanasta sanaan samaa r
 | `uncertainty` (3 + 3) | fi | Mittauksen epävarmuus on arvioitu. | Kirjoitin mittauksen epävarmuudelle suuruuden (esimerkiksi ± tai prosentteina) ja sanoin, mistä se tulee. |
 | `uncertainty` (3 + 3) | en | The uncertainty of the measurement has been estimated. | I wrote a size for the uncertainty of the measurement (for example ± or a percentage) and said where it comes from. |
 | `uncertainty` (3 + 3) | fi-easy | Mittauksen epävarmuus on arvioitu. | Kirjoitin mittauksen epävarmuudelle suuruuden (esimerkiksi ± tai prosentteina). Sanoin myös, mistä se tulee. |
-| `error_sources` (2 + 1) | fi | Tärkeimmät virhelähteet on nimetty ja kerrottu, miten ne vaikuttavat tulokseen. | Nimesin tärkeimmät virhelähteet ja kirjoitin jokaisesta, kumpaan suuntaan se muuttaa tulosta. |
-| `error_sources` (2 + 1) | en | The main sources of error are named, and it is explained how they affect the result. | I named the main sources of error and wrote for each which way it shifts the result. |
-| `error_sources` (2 + 1) | fi-easy | Tärkeimmät virhelähteet on nimetty. On myös kerrottu, miten ne vaikuttavat tulokseen. | Nimesin tärkeimmät virhelähteet. Kirjoitin jokaisesta, suurentaako vai pienentääkö se tulosta. |
-| `assumptions` (6 + 1) | fi | Oletus on nimetty, ja sen vaikutus tulokseen on perusteltu. | Kirjoitin ylös oletuksen ja sanoin, miten se vaikuttaa tulokseen. |
-| `assumptions` (6 + 1) | en | The assumption is named, and its effect on the result is justified. | I wrote down the assumption and said how it affects the result. |
-| `assumptions` (6 + 1) | fi-easy | Oletus on nimetty. On myös perusteltu, miten se vaikuttaa tulokseen. | Kirjoitin ylös oletuksen. Sanoin myös, miten se vaikuttaa tulokseen. |
+| `error_sources` (2 + 1) | fi | Tärkeimmät virhelähteet on nimetty ja kerrottu, miten ne vaikuttavat tulokseen. | Nimesin tärkeimmät virhelähteet ja kirjoitin jokaisesta, suurentaako tai pienentääkö se tulosta vai lisääkö se hajontaa. |
+| `error_sources` (2 + 1) | en | The main sources of error are named, and it is explained how they affect the result. | I named the main sources of error and wrote for each whether it raises or lowers the result or adds scatter. |
+| `error_sources` (2 + 1) | fi-easy | Tärkeimmät virhelähteet on nimetty. On myös kerrottu, miten ne vaikuttavat tulokseen. | Nimesin tärkeimmät virhelähteet. Kirjoitin jokaisesta, suurentaako tai pienentääkö se tulosta vai lisääkö se hajontaa. |
+| `assumptions` (6 + 1) | fi | Oletus on nimetty, ja sen vaikutus tulokseen on perusteltu. | Kirjoitin oletuksen sekä sen, miten ja miksi se vaikuttaa tulokseen. |
+| `assumptions` (6 + 1) | en | The assumption is named, and its effect on the result is justified. | I wrote down the assumption and how and why it affects the result. |
+| `assumptions` (6 + 1) | fi-easy | Oletus on nimetty. On myös perusteltu, miten se vaikuttaa tulokseen. | Kirjoitin oletuksen. Kirjoitin myös, miten ja miksi se vaikuttaa tulokseen. |
 | `conclusion` (10 + 12) | fi | Johtopäätös vastaa kysymykseen ja perustuu aineistoon. | Kirjoitin johtopäätöksen, joka vastaa kysymykseen ja jossa mainitaan aineisto tai lasku, johon se perustuu. |
 | `conclusion` (10 + 12) | en | The conclusion answers the question and is based on the data. | I wrote a conclusion that answers the question and names the data or calculation it rests on. |
 | `conclusion` (10 + 12) | fi-easy | Johtopäätös vastaa kysymykseen ja perustuu aineistoon. | Kirjoitin johtopäätöksen, joka vastaa kysymykseen. Mainitsin aineiston tai laskun, johon se perustuu. |
@@ -186,9 +193,9 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `concept`)
-  - fi: Laskin kokonaismomentin ilman kuormaa ($412\,\text{kNm}$, kahden tonnin lisäyksellä $608\,\text{kNm}$) ja kirjoitin, että lisäys ylittää rajan.
-  - en: I calculated the total moment without a load ($412\,\text{kNm}$, with two tonnes added $608\,\text{kNm}$) and wrote that the addition exceeds the limit.
-  - fi-easy: Laskin kokonaismomentin ilman kuormaa: $412\,\text{kNm}$, ja kahden tonnin lisäyksellä $608\,\text{kNm}$. Kirjoitin, että lisäys ylittää rajan.
+  - fi: Laskin kokonaismomentin ilman kuormaa ($412\,\text{kNm}$, kahden tonnin lisäyksellä $608\,\text{kNm}$) ja kirjoitin, että lisäyksen jälkeen raja $600\,\text{kNm}$ ylittyy.
+  - en: I calculated the total moment without a load ($412\,\text{kNm}$, with two tonnes added $608\,\text{kNm}$) and wrote that with the addition the limit of $600\,\text{kNm}$ is exceeded.
+  - fi-easy: Laskin kokonaismomentin ilman kuormaa: $412\,\text{kNm}$, ja kahden tonnin lisäyksellä $608\,\text{kNm}$. Kirjoitin, että lisäyksen jälkeen raja $600\,\text{kNm}$ ylittyy.
 
 **c3** · nyt 1 p, oma teksti (math) → 1 rasti 1 p
 
@@ -222,9 +229,9 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `communication`)
-  - fi: Kirjoitin, että ulospäin vaikuttavaa voimaa ei ole: kuorma jää hitautensa vuoksi ulommas, kunnes vaijerin jännitysvoiman vaakakomponentti pitää sen ympyräradalla.
-  - en: I wrote that there is no outward force: because of its inertia the load stays farther out until the horizontal component of the tension keeps it on the circular path.
-  - fi-easy: Kirjoitin, että ulospäin vaikuttavaa voimaa ei ole. Kuorma jää hitautensa vuoksi ulommas. Lopulta jännitysvoiman vaakakomponentti pitää sen ympyräradalla.
+  - fi: Kirjoitin, että ulospäin vaikuttavaa voimaa ei ole: kuorma pyrkii hitautensa vuoksi jatkamaan suoraan, joten vaijeri kallistuu, kunnes jännitysvoiman vaakakomponentti pitää kuorman ympyräradalla.
+  - en: I wrote that there is no outward force: by inertia the load tends to go straight, so the cable tilts until the horizontal tension component keeps the load on the circle.
+  - fi-easy: Kirjoitin, että ulospäin vaikuttavaa voimaa ei ole. Kuorma pyrkii hitautensa vuoksi jatkamaan suoraan. Vaijeri kallistuu, kunnes jännitysvoiman vaakakomponentti pitää kuorman ympyräradalla.
 
 ### Osa e (4 p; kohtia 4 → 4)
 
@@ -234,7 +241,18 @@ Ehdotus:
 
 **e3** · 1 p · avain `units_precision`: uusi teksti on jaettujen avainten taulukossa. Esimerkki (detail) ennallaan: $\theta \approx 0{,}60^\circ$
 
-**e4** · 1 p · avain `reasonableness`: uusi teksti on jaettujen avainten taulukossa. Esimerkki (detail) ennallaan: Kuorma siirtyy ulospäin vain noin $15\,\text{m} \cdot \tan 0{,}60^\circ \approx 16\,\text{cm}$, joten tasainen kääntäminen ei juuri muuta tilannetta; äkillinen liikkeelle lähtö tai pysähdys sen sijaan heiluttaa kuormaa.
+**e4** · nyt 1 p, avain `reasonableness` → 1 rasti 1 p
+
+Nykyinen:
+- fi: Tuloksen järkevyys on arvioitu. *(detail: Kuorma siirtyy ulospäin vain noin $15\,\text{m} \cdot \tan 0{,}60^\circ \approx 16\,\text{cm}$, joten tasainen kääntäminen ei juuri muuta tilannetta; äkillinen liikkeelle lähtö tai pysähdys sen sijaan heiluttaa kuormaa.)*
+- en: The reasonableness of the result has been assessed. *(detail: The load moves outwards by only about $15\,\text{m} \cdot \tan 0.60^\circ \approx 16\,\text{cm}$, so steady turning hardly changes the situation; a sudden start or stop, on the other hand, makes the load swing.)*
+- fi-easy: Tuloksen järkevyys on arvioitu. *(detail: Kuorma siirtyy ulospäin vain noin $15\,\text{m} \cdot \tan 0{,}60^\circ \approx 16\,\text{cm}$. Tasainen kääntäminen ei siis juuri muuta tilannetta. Äkillinen liikkeelle lähtö tai pysähdys sen sijaan heiluttaa kuormaa.)*
+
+Ehdotus:
+- ☐ rasti 1 (oma teksti, tag `math`)
+  - fi: Kirjoitin, onko kallistumisella merkitystä, ja käytin syynä esimerkiksi kuorman pientä siirtymää ulospäin, noin $16\,\text{cm}$. *(detail: Kuorma siirtyy ulospäin vain noin $15\,\text{m} \cdot \tan 0{,}60^\circ \approx 16\,\text{cm}$, joten tasainen kääntäminen ei juuri muuta tilannetta; äkillinen liikkeelle lähtö tai pysähdys sen sijaan heiluttaa kuormaa.)*
+  - en: I wrote whether the tilt matters and used as the reason, for example, the small outward shift of the load, about $16\,\text{cm}$. *(detail: The load moves outwards by only about $15\,\text{m} \cdot \tan 0.60^\circ \approx 16\,\text{cm}$, so steady turning hardly changes the situation; a sudden start or stop, on the other hand, makes the load swing.)*
+  - fi-easy: Kirjoitin, onko kallistumisella merkitystä. Käytin syynä esimerkiksi kuorman pientä siirtymää ulospäin, noin $16\,\text{cm}$. *(detail: Kuorma siirtyy ulospäin vain noin $15\,\text{m} \cdot \tan 0{,}60^\circ \approx 16\,\text{cm}$. Tasainen kääntäminen ei siis juuri muuta tilannetta. Äkillinen liikkeelle lähtö tai pysähdys sen sijaan heiluttaa kuormaa.)*
 
 ## fy5-s2 · Jupiterin kuut (FY5 Sovella itsenäisesti)
 
@@ -313,10 +331,10 @@ Nykyinen:
 - fi-easy: Oletus on nimetty. On myös perusteltu, miten se vaikuttaa tulokseen. *(detail: Kuu kiertää ympyrärataa Jupiterin keskipisteen ympäri. Tämä vaatii, että kuun massa on hyvin pieni Jupiterin massaan verrattuna.)*
 
 Ehdotus:
-- ☐ rasti 1 (oma teksti, tag `concept`)
-  - fi: Kirjoitin oletuksen, että kuu kiertää Jupiterin keskipistettä ympyrärataa, koska kuun massa on hyvin pieni Jupiterin massaan verrattuna. *(detail: Kuu kiertää Jupiterin keskipistettä ympyrärataa; tämä edellyttää, että kuun massa on hyvin pieni Jupiterin massaan verrattuna.)*
-  - en: I wrote the assumption that the moon orbits the centre of Jupiter in a circle, because the mass of the moon is very small compared with that of Jupiter. *(detail: The moon moves in a circular orbit around the centre of Jupiter; this requires that the mass of the moon is very small compared with the mass of Jupiter.)*
-  - fi-easy: Kirjoitin oletuksen: kuu kiertää Jupiterin keskipistettä ympyrärataa. Kuun massa on hyvin pieni Jupiterin massaan verrattuna. *(detail: Kuu kiertää ympyrärataa Jupiterin keskipisteen ympäri. Tämä vaatii, että kuun massa on hyvin pieni Jupiterin massaan verrattuna.)*
+- ☐ rasti 1 (oma teksti, tag `transfer`)
+  - fi: Kirjoitin oletuksen, että kuu kiertää ympyrärataa Jupiterin keskipisteen ympäri, mikä edellyttää, että kuun massa on hyvin pieni Jupiterin massaan verrattuna. *(detail: Kuu kiertää Jupiterin keskipistettä ympyrärataa; tämä edellyttää, että kuun massa on hyvin pieni Jupiterin massaan verrattuna.)*
+  - en: I wrote the assumption that the moon moves in a circle about Jupiter's centre, which requires the moon's mass to be very small compared with Jupiter's. *(detail: The moon moves in a circular orbit around the centre of Jupiter; this requires that the mass of the moon is very small compared with the mass of Jupiter.)*
+  - fi-easy: Kirjoitin oletuksen: kuu kiertää ympyrärataa Jupiterin keskipisteen ympäri. Tämä vaatii, että kuun massa on hyvin pieni Jupiterin massaan verrattuna. *(detail: Kuu kiertää ympyrärataa Jupiterin keskipisteen ympäri. Tämä vaatii, että kuun massa on hyvin pieni Jupiterin massaan verrattuna.)*
 
 **d4** · nyt 1 p, avain `assumptions` → 1 rasti 1 p
 
@@ -326,7 +344,7 @@ Nykyinen:
 - fi-easy: Oletus on nimetty. On myös perusteltu, miten se vaikuttaa tulokseen. *(detail: Kuuhun vaikuttaa vain Jupiterin gravitaatio. Muiden kuiden ja Auringon vetovoima on siihen verrattuna pieni.)*
 
 Ehdotus:
-- ☐ rasti 1 (oma teksti, tag `concept`)
+- ☐ rasti 1 (oma teksti, tag `transfer`)
   - fi: Kirjoitin oletuksen, että muiden kuiden ja Auringon vetovoima on pieni Jupiterin vetovoimaan verrattuna. *(detail: Kuuhun vaikuttaa vain Jupiterin gravitaatio: muiden kuiden ja Auringon vetovoima on siihen verrattuna pieni.)*
   - en: I wrote the assumption that the pull of the other moons and the Sun is small compared with that of Jupiter. *(detail: Only the gravity of Jupiter acts on the moon: the attraction of the other moons and the Sun is small in comparison.)*
   - fi-easy: Kirjoitin oletuksen: muiden kuiden ja Auringon vetovoima on pieni Jupiterin vetovoimaan verrattuna. *(detail: Kuuhun vaikuttaa vain Jupiterin gravitaatio. Muiden kuiden ja Auringon vetovoima on siihen verrattuna pieni.)*
@@ -494,7 +512,7 @@ Nykyinen:
 - fi-easy: Oletus on nimetty. On myös perusteltu, miten se vaikuttaa tulokseen. *(detail: Urut eivät ole pistelähde. Pillit ovat usean metrin levyisellä alueella, joten taso ei kasva $6\,\text{dB}$, kun etäisyys pilleihin puolittuu.)*
 
 Ehdotus:
-- ☐ rasti 1 (oma teksti, tag `concept`)
+- ☐ rasti 1 (oma teksti, tag `transfer`)
   - fi: Kirjoitin, että urut eivät ole pistelähde, joten taso ei kasva $6\,\text{dB}$, kun etäisyys pilleihin puolittuu. *(detail: Urut eivät ole pistelähde: pillit ovat metrien levyisellä alueella, joten taso ei kasva $6\,\text{dB}$, kun etäisyys pilleihin puolittuu.)*
   - en: I wrote that the organ is not a point source, so the level does not rise by $6\,\text{dB}$ when the distance to the pipes is halved. *(detail: The organ is not a point source: the pipes are spread over an area several metres wide, so the level does not rise by $6\,\text{dB}$ when the distance to the pipes is halved.)*
   - fi-easy: Kirjoitin, että urut eivät ole pistelähde. Siksi taso ei kasva $6\,\text{dB}$, kun etäisyys pilleihin puolittuu. *(detail: Urut eivät ole pistelähde. Pillit ovat usean metrin levyisellä alueella, joten taso ei kasva $6\,\text{dB}$, kun etäisyys pilleihin puolittuu.)*
@@ -507,7 +525,7 @@ Nykyinen:
 - fi-easy: Oletus on nimetty. On myös perusteltu, miten se vaikuttaa tulokseen. *(detail: Kirkon seinät ja holvit heijastavat ääntä. Siksi osa $4{,}0\,\text{m}$:n tasosta on kaikua, joka ei voimistu lähemmäs mentäessä. Harjoituksessa soitetaan myös harvoin koko ajan täysillä. Kumpikin tekee arviosta todennäköisesti liian suuren.)*
 
 Ehdotus:
-- ☐ rasti 1 (oma teksti, tag `concept`)
+- ☐ rasti 1 (oma teksti, tag `transfer`)
   - fi: Kirjoitin, että heijastukset tai soiton tauot ja hiljaisemmat kohdat tekevät arviosta todennäköisesti liian suuren. *(detail: Kirkon seinät ja holvit heijastavat ääntä, joten osa $4{,}0\,\text{m}$:n tasosta on kaikua, joka ei voimistu lähemmäs mentäessä; myös harjoituksessa soitetaan harvoin koko ajan täysillä. Kumpikin tekee arviosta todennäköisesti liian suuren.)*
   - en: I wrote that reflections, or pauses and quieter passages in the playing, probably make the estimate too large. *(detail: The walls and vaults of the church reflect sound, so part of the level at $4.0\,\text{m}$ is reverberation, which does not get louder closer up; also, during practice the organ is seldom played at full power all the time. Both make the estimate probably too large.)*
   - fi-easy: Kirjoitin, että kaiku tai soiton tauot ja hiljaisemmat kohdat tekevät arviosta todennäköisesti liian suuren. *(detail: Kirkon seinät ja holvit heijastavat ääntä. Siksi osa $4{,}0\,\text{m}$:n tasosta on kaikua, joka ei voimistu lähemmäs mentäessä. Harjoituksessa soitetaan myös harvoin koko ajan täysillä. Kumpikin tekee arviosta todennäköisesti liian suuren.)*
@@ -569,7 +587,18 @@ Ehdotus:
 
 **b2** · 1 p · avain `fbd_equations`: uusi teksti on jaettujen avainten taulukossa. Esimerkki (detail) ennallaan: Pystysuunnassa $N - F_\text{A} - G - F_\text{h} = 0$.
 
-**b3** · 1 p · avain `calculation`: uusi teksti on jaettujen avainten taulukossa.
+**b3** · nyt 1 p, avain `calculation` → 1 rasti 1 p
+
+Nykyinen:
+- fi: Lukuarvot on sijoitettu yksiköineen, ja lasku on oikein.
+- en: The numerical values are substituted with their units, and the calculation is correct.
+- fi-easy: Lukuarvot on sijoitettu yksiköineen, ja lasku on oikein.
+
+Ehdotus:
+- ☐ rasti 1 (avain `calculation`)
+  - fi: Sijoitin lukuarvot yksiköineen ja laskin tuloksen. *(detail: $F_\text{A} \approx 1635\,\text{N}$ ja $N \approx 2616\,\text{N}$.)*
+  - en: I substituted the values with their units and calculated the result. *(detail: $F_\text{A} \approx 1635\,\text{N}$ and $N \approx 2616\,\text{N}$.)*
+  - fi-easy: Sijoitin lukuarvot yksiköineen ja laskin tuloksen. *(detail: $F_\text{A} \approx 1635\,\text{N}$ ja $N \approx 2616\,\text{N}$.)*
 
 **b4** · 1 p · avain `units_precision`: uusi teksti on jaettujen avainten taulukossa. Esimerkki (detail) ennallaan: $F_\text{A} \approx 1{,}6\,\text{kN}$ ja $N \approx 2{,}6\,\text{kN}$.
 
@@ -596,7 +625,18 @@ Ehdotus:
 
 **d1** · 1 p · avain `equation`: uusi teksti on jaettujen avainten taulukossa. Esimerkki (detail) ennallaan: Tasapainoasemassa jousivoima on hyppääjän painon suuruinen: $k = \tfrac{mg}{x}$; jaksonaika $T = 2\pi\sqrt{\tfrac{m}{k}}$.
 
-**d2** · 1 p · avain `calculation`: uusi teksti on jaettujen avainten taulukossa.
+**d2** · nyt 1 p, avain `calculation` → 1 rasti 1 p
+
+Nykyinen:
+- fi: Lukuarvot on sijoitettu yksiköineen, ja lasku on oikein.
+- en: The numerical values are substituted with their units, and the calculation is correct.
+- fi-easy: Lukuarvot on sijoitettu yksiköineen, ja lasku on oikein.
+
+Ehdotus:
+- ☐ rasti 1 (avain `calculation`)
+  - fi: Sijoitin lukuarvot yksiköineen ja laskin tuloksen. *(detail: $k \approx 6540\,\text{N/m}$ ja $T \approx 0{,}60\,\text{s}$.)*
+  - en: I substituted the values with their units and calculated the result. *(detail: $k \approx 6540\,\text{N/m}$ and $T \approx 0.60\,\text{s}$.)*
+  - fi-easy: Sijoitin lukuarvot yksiköineen ja laskin tuloksen. *(detail: $k \approx 6540\,\text{N/m}$ ja $T \approx 0{,}60\,\text{s}$.)*
 
 **d3** · 1 p · avain `units_precision`: uusi teksti on jaettujen avainten taulukossa. Esimerkki (detail) ennallaan: $k \approx 6{,}5 \cdot 10^3\,\text{N/m}$ ja $T \approx 0{,}60\,\text{s}$.
 
@@ -659,9 +699,9 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `concept`)
-  - fi: Piirsin gravitaatiovoiman ja merkitsin kiihtyvyyden kohti Maan keskipistettä sekä nopeuden radan tangentin suuntaan omina nuolinaan.
-  - en: I drew the gravitational force and marked the acceleration towards the centre of the Earth and the velocity along the tangent of the orbit as separate arrows.
-  - fi-easy: Piirsin gravitaatiovoiman ja merkitsin kiihtyvyyden kohti Maan keskipistettä. Merkitsin nopeuden radan tangentin suuntaan. Jokainen on oma nuolensa.
+  - fi: Piirsin gravitaatiovoiman ja kiihtyvyyden kohti Maan keskipistettä ja nopeuden radan tangentin suuntaan, jokaisen omana nuolenaan.
+  - en: I drew the gravitational force and the acceleration towards the centre of the Earth and the velocity along the tangent, each as its own arrow.
+  - fi-easy: Piirsin gravitaatiovoiman ja kiihtyvyyden kohti Maan keskipistettä. Piirsin nopeuden radan tangentin suuntaan. Jokainen on oma nuolensa.
 
 **c3** · nyt 1 p, oma teksti (concept) → 1 rasti 1 p
 
@@ -685,9 +725,9 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `communication`)
-  - fi: Kirjoitin, että siksi satelliitti ei kohdista kameraan tukivoimaa ja että painottomuus ei tarkoita gravitaation katoamista.
-  - en: I wrote that therefore the satellite exerts no support force on the camera, and that weightlessness does not mean gravity has disappeared.
-  - fi-easy: Kirjoitin, että siksi satelliitti ei kohdista kameraan tukivoimaa. Painottomuus ei tarkoita, että gravitaatio olisi kadonnut.
+  - fi: Kirjoitin, että vapaassa pudotuksessa satelliitti ei tue kameraa, joten kamera pysyy sen suhteen paikallaan, eikä painottomuus tarkoita gravitaation katoamista.
+  - en: I wrote that in free fall the satellite does not support the camera, so the camera stays at rest relative to it, and weightlessness does not mean gravity has disappeared.
+  - fi-easy: Kirjoitin, että vapaassa pudotuksessa satelliitti ei tue kameraa. Siksi kamera pysyy sen suhteen paikallaan. Painottomuus ei tarkoita, että gravitaatio olisi kadonnut.
 
 ### Osa d (3 p; kohtia 3 → 3)
 
@@ -695,7 +735,18 @@ Ehdotus:
 
 **d2** · 1 p · avain `conclusion`: uusi teksti on jaettujen avainten taulukossa. Esimerkki (detail) ennallaan: Alemmalla radalla ratanopeus on suurempi, vaikka ilmanvastus jarruttaa, koska $v = \sqrt{\tfrac{\gamma M}{r}}$ kasvaa säteen pienetessä.
 
-**d3** · 1 p · avain `assumptions`: uusi teksti on jaettujen avainten taulukossa. Esimerkki (detail) ennallaan: Malli pätee, kun ilmanvastus muuttaa rataa kierroksen aikana vain vähän; alempana ilma on tiheämpää, jarrutus kasvaa ja rata madaltuu nopeasti, jolloin liike ei ole enää tasaista ympyräliikettä.
+**d3** · nyt 1 p, avain `assumptions` → 1 rasti 1 p
+
+Nykyinen:
+- fi: Oletus on nimetty, ja sen vaikutus tulokseen on perusteltu. *(detail: Malli pätee, kun ilmanvastus muuttaa rataa kierroksen aikana vain vähän; alempana ilma on tiheämpää, jarrutus kasvaa ja rata madaltuu nopeasti, jolloin liike ei ole enää tasaista ympyräliikettä.)*
+- en: The assumption is named, and its effect on the result is justified. *(detail: The model holds when air resistance changes the orbit only a little during one revolution; lower down the air is denser, the braking grows and the orbit sinks quickly, and then the motion is no longer uniform circular motion.)*
+- fi-easy: Oletus on nimetty. On myös perusteltu, miten se vaikuttaa tulokseen. *(detail: Malli pätee, kun ilmanvastus muuttaa rataa yhden kierroksen aikana vain vähän. Alempana ilma on tiheämpää, jarrutus kasvaa ja rata madaltuu nopeasti. Silloin liike ei ole enää tasaista ympyräliikettä.)*
+
+Ehdotus:
+- ☐ rasti 1 (oma teksti, tag `transfer`)
+  - fi: Kirjoitin, että ympyräratamalli pätee, kun ilmanvastus muuttaa rataa kierroksen aikana vain vähän, ja että alempana malli ei enää päde. *(detail: Malli pätee, kun ilmanvastus muuttaa rataa kierroksen aikana vain vähän; alempana ilma on tiheämpää, jarrutus kasvaa ja rata madaltuu nopeasti, jolloin liike ei ole enää tasaista ympyräliikettä.)*
+  - en: I wrote that the circular orbit model holds while air resistance changes the orbit only a little during one revolution, and that lower down it no longer holds. *(detail: The model holds when air resistance changes the orbit only a little during one revolution; lower down the air is denser, the braking grows and the orbit sinks quickly, and then the motion is no longer uniform circular motion.)*
+  - fi-easy: Kirjoitin, että ympyräratamalli pätee, kun ilmanvastus muuttaa rataa kierroksen aikana vain vähän. Alempana malli ei enää päde. *(detail: Malli pätee, kun ilmanvastus muuttaa rataa yhden kierroksen aikana vain vähän. Alempana ilma on tiheämpää, jarrutus kasvaa ja rata madaltuu nopeasti. Silloin liike ei ole enää tasaista ympyräliikettä.)*
 
 ## fy5-k4 · Heilurimittaus (FY5 esimerkkikoe)
 
@@ -757,13 +808,13 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (avain `graph_fit`)
-  - fi: Piirsin pisteisiin sopivan suoran tai käyrän enkä yhdistänyt pisteitä murtoviivaksi. *(detail: Suora kulkee pisteiden joukon keskeltä, eikä pisteitä ole yhdistetty murtoviivaksi.)*
-  - en: I drew a straight line or curve that fits the points and did not join the points into a broken line. *(detail: The line passes through the middle of the set of points, and the points have not been joined into a broken line.)*
-  - fi-easy: Piirsin pisteisiin sopivan suoran tai käyrän. En yhdistänyt pisteitä murtoviivaksi. *(detail: Suora kulkee pisteiden joukon keskeltä. Pisteitä ei ole yhdistetty murtoviivaksi.)*
+  - fi: Piirsin pisteisiin sopivan suoran tai käyrän enkä yhdistänyt pisteitä murtoviivaksi. *(detail: Pisteitä ei ole yhdistetty murtoviivaksi.)*
+  - en: I drew a straight line or curve that fits the points and did not join the points into a broken line. *(detail: The points have not been joined into a broken line.)*
+  - fi-easy: Piirsin pisteisiin sopivan suoran tai käyrän. En yhdistänyt pisteitä murtoviivaksi. *(detail: Pisteitä ei ole yhdistetty murtoviivaksi.)*
 - ☐ rasti 2 (oma teksti, tag `graph`)
-  - fi: Piirsin suoran niin, että se kulkee pisteiden joukon keskeltä.
-  - en: I drew the line so that it passes through the middle of the set of points.
-  - fi-easy: Piirsin suoran niin, että se kulkee pisteiden joukon keskeltä.
+  - fi: Piirsin suoran niin, että se kulkee pisteiden joukon keskeltä. *(detail: Suora kulkee pisteiden joukon keskeltä.)*
+  - en: I drew the line so that it passes through the middle of the set of points. *(detail: The line passes through the middle of the set of points.)*
+  - fi-easy: Piirsin suoran niin, että se kulkee pisteiden joukon keskeltä. *(detail: Suora kulkee pisteiden joukon keskeltä.)*
 
 ### Osa c (4 p; kohtia 4 → 4)
 
@@ -771,7 +822,18 @@ Ehdotus:
 
 **c2** · 1 p · avain `graph_read`: uusi teksti on jaettujen avainten taulukossa. Esimerkki (detail) ennallaan: Esimerkiksi pisteistä $(0{,}10\,\text{m};\ 0{,}49\,\text{s}^2)$ ja $(1{,}30\,\text{m};\ 5{,}31\,\text{s}^2)$, kulmakerroin noin $4{,}0\,\text{s}^2/\text{m}$.
 
-**c3** · 1 p · avain `calculation`: uusi teksti on jaettujen avainten taulukossa.
+**c3** · nyt 1 p, avain `calculation` → 1 rasti 1 p
+
+Nykyinen:
+- fi: Lukuarvot on sijoitettu yksiköineen, ja lasku on oikein.
+- en: The numerical values are substituted with their units, and the calculation is correct.
+- fi-easy: Lukuarvot on sijoitettu yksiköineen, ja lasku on oikein.
+
+Ehdotus:
+- ☐ rasti 1 (avain `calculation`)
+  - fi: Sijoitin lukuarvot yksiköineen ja laskin tuloksen. *(detail: Kulmakerroin noin $4{,}02\,\text{s}^2/\text{m}$ ja $g \approx 9{,}83\,\text{m/s}^2$.)*
+  - en: I substituted the values with their units and calculated the result. *(detail: Slope about $4.02\,\text{s}^2/\text{m}$ and $g \approx 9.83\,\text{m/s}^2$.)*
+  - fi-easy: Sijoitin lukuarvot yksiköineen ja laskin tuloksen. *(detail: Kulmakerroin noin $4{,}02\,\text{s}^2/\text{m}$ ja $g \approx 9{,}83\,\text{m/s}^2$.)*
 
 **c4** · 1 p · avain `units_precision`: uusi teksti on jaettujen avainten taulukossa. Esimerkki (detail) ennallaan: $g \approx 9{,}8\,\text{m/s}^2$.
 
@@ -993,13 +1055,13 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (avain `graph_fit`)
-  - fi: Piirsin pisteisiin sopivan suoran tai käyrän enkä yhdistänyt pisteitä murtoviivaksi. *(detail: Origon kautta kulkeva suora, koska nollamatkan kulkemiseen kuluu nolla aikaa.)*
-  - en: I drew a straight line or curve that fits the points and did not join the points into a broken line. *(detail: A line through the origin, because travelling zero distance takes zero time.)*
-  - fi-easy: Piirsin pisteisiin sopivan suoran tai käyrän. En yhdistänyt pisteitä murtoviivaksi. *(detail: Suora kulkee origon kautta, koska nollamatkan kulkemiseen kuluu nolla aikaa.)*
+  - fi: Piirsin pisteisiin sopivan suoran tai käyrän enkä yhdistänyt pisteitä murtoviivaksi.
+  - en: I drew a straight line or curve that fits the points and did not join the points into a broken line.
+  - fi-easy: Piirsin pisteisiin sopivan suoran tai käyrän. En yhdistänyt pisteitä murtoviivaksi.
 - ☐ rasti 2 (oma teksti, tag `graph`)
-  - fi: Piirsin suoran, joka kulkee origon kautta.
-  - en: I drew the line through the origin.
-  - fi-easy: Piirsin suoran, joka kulkee origon kautta.
+  - fi: Piirsin suoran, joka kulkee origon kautta. *(detail: Origon kautta kulkeva suora, koska nollamatkan kulkemiseen kuluu nolla aikaa.)*
+  - en: I drew the line through the origin. *(detail: A line through the origin, because travelling zero distance takes zero time.)*
+  - fi-easy: Piirsin suoran, joka kulkee origon kautta. *(detail: Suora kulkee origon kautta, koska nollamatkan kulkemiseen kuluu nolla aikaa.)*
 
 ### Osa c (4 p; kohtia 4 → 4)
 
@@ -1032,14 +1094,14 @@ Nykyinen:
 - fi-easy: Mittauksen epävarmuus on arvioitu. *(detail: Suhteelliset epävarmuudet lasketaan yhteen. Lyhimmällä etäisyydellä ne ovat yhteensä noin $3\,\%$ ja pisimmällä noin $0{,}7\,\%$. Suurin osuus on ajan epävarmuudella.)*
 
 Ehdotus:
-- ☐ rasti 1 (oma teksti, tag `concept`)
-  - fi: Laskin lyhimmän etäisyyden suhteellisen epävarmuuden laskemalla etäisyyden ja ajan suhteelliset epävarmuudet yhteen. *(detail: Noin $3\,\%$; suurin osuus on ajan epävarmuudella.)*
-  - en: I calculated the relative uncertainty at the shortest distance by adding the relative uncertainties of distance and time. *(detail: About $3\,\%$; the uncertainty of the time has the greatest share.)*
-  - fi-easy: Laskin suhteellisen epävarmuuden lyhimmällä etäisyydellä. Laskin yhteen etäisyyden ja ajan suhteelliset epävarmuudet. *(detail: Noin $3\,\%$. Suurin osuus on ajan epävarmuudella.)*
-- ☐ rasti 2 (oma teksti, tag `concept`)
-  - fi: Laskin samalla tavalla pisimmän etäisyyden suhteellisen epävarmuuden. *(detail: Noin $0{,}7\,\%$.)*
-  - en: I calculated the relative uncertainty at the longest distance in the same way. *(detail: About $0.7\,\%$.)*
-  - fi-easy: Laskin samalla tavalla suhteellisen epävarmuuden pisimmällä etäisyydellä. *(detail: Noin $0{,}7\,\%$.)*
+- ☐ rasti 1 (oma teksti, tag `experiment`)
+  - fi: Laskin nopeuden suhteellisen epävarmuuden lyhimmällä etäisyydellä laskemalla etäisyyden ja ajan suhteelliset epävarmuudet yhteen. *(detail: Noin $3\,\%$; suurin osuus on ajan epävarmuudella.)*
+  - en: I calculated the relative uncertainty of the speed at the shortest distance by adding the relative uncertainties of distance and time. *(detail: About $3\,\%$; the uncertainty of the time has the greatest share.)*
+  - fi-easy: Laskin nopeuden suhteellisen epävarmuuden lyhimmällä etäisyydellä. Laskin yhteen etäisyyden ja ajan suhteelliset epävarmuudet. *(detail: Noin $3\,\%$. Suurin osuus on ajan epävarmuudella.)*
+- ☐ rasti 2 (oma teksti, tag `experiment`)
+  - fi: Laskin samalla tavalla nopeuden suhteellisen epävarmuuden pisimmällä etäisyydellä. *(detail: Noin $0{,}7\,\%$.)*
+  - en: I calculated the relative uncertainty of the speed at the longest distance in the same way. *(detail: About $0.7\,\%$.)*
+  - fi-easy: Laskin samalla tavalla nopeuden suhteellisen epävarmuuden pisimmällä etäisyydellä. *(detail: Noin $0{,}7\,\%$.)*
 
 **d2** · nyt 1 p, oma teksti (math) → 1 rasti 1 p
 
@@ -1063,9 +1125,9 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `experiment`)
-  - fi: Kirjoitin, että pitkä etäisyys pienentää suhteellista epävarmuutta, mutta heikko kaiku erottuu huonommin taustamelusta.
-  - en: I wrote that a long distance reduces the relative uncertainty, but a weak echo stands out less well from the background noise.
-  - fi-easy: Kirjoitin, että pitkä etäisyys pienentää suhteellista epävarmuutta. Heikko kaiku kuitenkin erottuu huonommin taustamelusta.
+  - fi: Kirjoitin, että pitkä etäisyys pienentää suhteellista epävarmuutta, mutta heikko kaiku erottuu huonommin taustamelusta, mikä rajoittaa etäisyyttä.
+  - en: I wrote that a long distance reduces the relative uncertainty, but a weak echo stands out less from the noise, which limits the distance.
+  - fi-easy: Kirjoitin, että pitkä etäisyys pienentää suhteellista epävarmuutta. Heikko kaiku kuitenkin erottuu huonommin taustamelusta, joten etäisyyttä ei voi kasvattaa rajattomasti.
 
 ### Osa e (4 p; kohtia 3 → 4)
 
@@ -1095,9 +1157,9 @@ Ehdotus:
   - en: I wrote that at long wavelengths the sound bends around the post (diffraction).
   - fi-easy: Kirjoitin, että pitkillä aallonpituuksilla ääni taipuu pylvään ympäri (diffraktio).
 - ☐ rasti 2 (oma teksti, tag `concept`)
-  - fi: Kirjoitin, että lyhyillä aallonpituuksilla kapea pylväs heijastaa takaisin vain pienen osan äänestä, mutta leveä seinä heijastaa äänen takaisin.
-  - en: I wrote that at short wavelengths a narrow post reflects only a small part of the sound back, whereas a wide wall reflects the sound back.
-  - fi-easy: Kirjoitin, että lyhyillä aallonpituuksilla kapea pylväs heijastaa takaisin vain pienen osan äänestä. Leveä seinä sen sijaan heijastaa äänen takaisin.
+  - fi: Kirjoitin, että lyhyillä aallonpituuksilla kapea, pyöreä pylväs hajottaa äänen sivuille, kun taas monta aallonpituutta leveä seinä heijastaa sen takaisin.
+  - en: I wrote that at short wavelengths a narrow, round post scatters sound sideways, whereas a wall many wavelengths wide reflects it back.
+  - fi-easy: Kirjoitin, että lyhyillä aallonpituuksilla kapea, pyöreä pylväs hajottaa äänen sivuille. Monta aallonpituutta leveä seinä heijastaa äänen takaisin.
 
 **e3** · 1 p · avain `error_sources`: uusi teksti on jaettujen avainten taulukossa. Esimerkki (detail) ennallaan: Tulos poikkeaa lämpötilan mukaisesta arvosta alle prosentin, mikä on epävarmuuden rajoissa; parannuksia ovat esimerkiksi toistot, pidemmät etäisyydet hiljaisessa paikassa, tuulen ja lämpötilan tarkistus tai kahden mikrofonin menetelmä.
 
@@ -1180,9 +1242,9 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `math`)
-  - fi: Laskin tason tulppien kanssa, $83\,\text{dB}$, ja vertasin sitä vertailuaikaan (noin $13\,\text{h}$) tai neljän tunnin vertailutasoon ($88\,\text{dB}$).
-  - en: I calculated the level with earplugs, $83\,\text{dB}$, and compared it using the reference time (about $13\,\text{h}$) or the four-hour reference level ($88\,\text{dB}$).
-  - fi-easy: Laskin tason tulppien kanssa: $83\,\text{dB}$. Vertasin sitä vertailuaikaan (noin $13\,\text{h}$) tai neljän tunnin vertailutasoon ($88\,\text{dB}$).
+  - fi: Laskin, että tulppien kanssa korvalle tulee $83\,\text{dB}$, ja laskin joko vertailuajan (noin $13\,\text{h}$) tai neljän tunnin vertailutason ($88\,\text{dB}$).
+  - en: I calculated that $83\,\text{dB}$ reaches the ear with earplugs, and found either the reference time (about $13\,\text{h}$) or the four-hour reference level ($88\,\text{dB}$).
+  - fi-easy: Laskin, että tulppien kanssa korvalle tulee $83\,\text{dB}$. Laskin myös joko vertailuajan (noin $13\,\text{h}$) tai neljän tunnin vertailutason ($88\,\text{dB}$).
 
 **c4** · 1 p · avain `conclusion`: uusi teksti on jaettujen avainten taulukossa. Esimerkki (detail) ennallaan: Annos jää vertailuannoksen alle, kun tulppia pidetään koko vuoron ajan.
 
@@ -1231,13 +1293,13 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (avain `conclusion`)
-  - fi: Kirjoitin johtopäätöksen, joka vastaa kysymykseen ja jossa mainitaan aineisto tai lasku, johon se perustuu. *(detail: Suositus perustuu laskuihin: suojaimet, joita ei tarvitse ottaa pois, antavat pienimmän annoksen, koska d-kohdan mukaan lyhytkin tauko ilman suojaimia moninkertaistaa annoksen; etäisyys pienentää annosta lisää.)*
-  - en: I wrote a conclusion that answers the question and names the data or calculation it rests on. *(detail: The recommendation is based on the calculations: protectors that need not be taken off give the smallest dose, because according to part d even a short break without protectors multiplies the dose; distance reduces the dose further.)*
-  - fi-easy: Kirjoitin johtopäätöksen, joka vastaa kysymykseen. Mainitsin aineiston tai laskun, johon se perustuu. *(detail: Suositus perustuu laskuihin. Suojaimet, joita ei tarvitse ottaa pois, antavat pienimmän annoksen, koska d-kohdan mukaan lyhytkin tauko ilman suojaimia moninkertaistaa annoksen. Suurempi etäisyys pienentää annosta lisää.)*
-- ☐ rasti 2 (oma teksti, tag `concept`)
-  - fi: Kirjoitin, että suojaimet, joita ei tarvitse ottaa pois, pienentävät annosta, koska lyhytkin tauko ilman suojaimia moninkertaistaa sen.
-  - en: I wrote that protectors that need not be taken off keep the dose small, because even a short break without protectors multiplies it.
-  - fi-easy: Kirjoitin, että annos pysyy pienenä, kun suojaimia ei tarvitse ottaa pois. Lyhytkin tauko ilman suojaimia moninkertaistaa annoksen.
+  - fi: Kirjoitin johtopäätöksen, joka vastaa kysymykseen ja jossa mainitaan aineisto tai lasku, johon se perustuu. *(detail: Suositus perustuu laskuihin: suojaimet, joita ei tarvitse ottaa pois, antavat pienimmän annoksen; etäisyys pienentää annosta lisää.)*
+  - en: I wrote a conclusion that answers the question and names the data or calculation it rests on. *(detail: The recommendation is based on the calculations: protectors that need not be taken off give the smallest dose; distance reduces the dose further.)*
+  - fi-easy: Kirjoitin johtopäätöksen, joka vastaa kysymykseen. Mainitsin aineiston tai laskun, johon se perustuu. *(detail: Suositus perustuu laskuihin. Suojaimet, joita ei tarvitse ottaa pois, antavat pienimmän annoksen. Suurempi etäisyys pienentää annosta lisää.)*
+- ☐ rasti 2 (oma teksti, tag `communication`)
+  - fi: Otin suosituksessani huomioon, että lyhytkin tauko ilman suojaimia moninkertaistaa annoksen.
+  - en: In my recommendation I took into account that even a short break without protectors multiplies the dose.
+  - fi-easy: Otin suosituksessa huomioon, että lyhytkin tauko ilman suojaimia moninkertaistaa annoksen.
 
 **e3** · nyt 2 p, avain `assumptions` → 2 rastia à 1 p
 
@@ -1247,11 +1309,11 @@ Nykyinen:
 - fi-easy: Oletus on nimetty. On myös perusteltu, miten se vaikuttaa tulokseen. *(detail: Ainakin kaksi rajoitusta perusteltuna. Kaiutintorni ei ole pistemäinen lähde, joten taso pienenee etäisyyden kasvaessa hitaammin kuin mallissa. Yleisö ja heijastukset lisäävät melua. Taso vaihtelee kappaleiden mukaan. Suojainten todellinen vaimennus ja ihmisten kuulon herkkyys vaihtelevat.)*
 
 Ehdotus:
-- ☐ rasti 1 (oma teksti, tag `concept`)
+- ☐ rasti 1 (oma teksti, tag `transfer`)
   - fi: Kirjoitin yhden mallin rajoituksen ja sanoin, miten se vaikuttaa tulokseen. *(detail: Esimerkiksi: kaiutintorni ei ole pistemäinen lähde, joten taso pienenee etäisyyden kasvaessa hitaammin kuin mallissa; yleisö ja heijastukset lisäävät melua; taso vaihtelee kappaleiden mukaan; suojainten todellinen vaimennus ja ihmisten kuulon herkkyys vaihtelevat.)*
   - en: I wrote one limitation of the model and said how it affects the result. *(detail: For example: the loudspeaker tower is not a point source, so the level decreases more slowly with distance than in the model; the audience and reflections add noise; the level varies with the songs; the real attenuation of the protectors and the sensitivity of people's hearing vary.)*
   - fi-easy: Kirjoitin yhden mallin rajoituksen. Sanoin myös, miten se vaikuttaa tulokseen. *(detail: Esimerkiksi: kaiutintorni ei ole pistemäinen lähde, joten taso pienenee etäisyyden kasvaessa hitaammin kuin mallissa. Yleisö ja heijastukset lisäävät melua. Taso vaihtelee kappaleiden mukaan. Suojainten todellinen vaimennus ja ihmisten kuulon herkkyys vaihtelevat.)*
-- ☐ rasti 2 (oma teksti, tag `concept`)
+- ☐ rasti 2 (oma teksti, tag `transfer`)
   - fi: Kirjoitin toisen, erilaisen rajoituksen ja sanoin, miten se vaikuttaa tulokseen.
   - en: I wrote a second, different limitation and said how it affects the result.
   - fi-easy: Kirjoitin toisen, erilaisen rajoituksen. Sanoin myös, miten se vaikuttaa tulokseen.
@@ -1312,9 +1374,9 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `experiment`)
-  - fi: Ehdotin parannuksen, joka vähentää pariston purkautumisen vaikutusta, esimerkiksi satunnaisen mittausjärjestyksen tai sarjan toistamisen käänteisessä järjestyksessä.
+  - fi: Ehdotin parannusta, joka vähentää pariston purkautumisen vaikutusta, esimerkiksi satunnaisen mittausjärjestyksen tai sarjan toistamisen käänteisessä järjestyksessä.
   - en: I suggested an improvement that reduces the effect of the battery discharging, for example a random order of measurements or repeating the series in reverse order.
-  - fi-easy: Ehdotin parannuksen, joka vähentää pariston purkautumisen vaikutusta. Esimerkiksi mittaukset satunnaisessa järjestyksessä tai sarja uudelleen käänteisessä järjestyksessä.
+  - fi-easy: Ehdotin parannusta, joka vähentää pariston purkautumisen vaikutusta. Virrat voi esimerkiksi mitata satunnaisessa järjestyksessä, tai sarjan voi toistaa käänteisessä järjestyksessä.
 
 **d4** · nyt 1 p, avain `conclusion` → 1 rasti 1 p
 
@@ -1384,9 +1446,9 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `concept`)
-  - fi: Kirjoitin, että pienempi virta pienentää kaapelin jännitehäviötä ja tehoa, joten lamppu A palaa kirkkaammin ja kaapeli lämpenee vähemmän.
-  - en: I wrote that the smaller current reduces the voltage drop and the power in the cable, so lamp A shines brighter and the cable warms up less.
-  - fi-easy: Kirjoitin, että pienempi virta pienentää kaapelin jännitehäviötä ja tehoa. Siksi lamppu A palaa kirkkaammin ja kaapeli lämpenee vähemmän.
+  - fi: Kirjoitin, että pienempi virta pienentää kaapelin jännitehäviötä, joten lamppu A saa suuremman jännitteen ja palaa kirkkaammin, ja että kaapeli lämpenee vähemmän.
+  - en: I wrote that the smaller current reduces the cable's voltage drop, so lamp A gets more voltage and shines brighter, and that the cable warms less.
+  - fi-easy: Kirjoitin, että pienempi virta pienentää kaapelin jännitehäviötä. Lamppu A saa suuremman jännitteen ja palaa kirkkaammin. Kaapeli lämpenee vähemmän.
 
 **c3** · nyt 1 p, oma teksti (math) → 1 rasti 1 p
 
@@ -1456,7 +1518,18 @@ Ehdotus:
 
 **a3** · 1 p · avain `units_precision`: uusi teksti on jaettujen avainten taulukossa. Esimerkki (detail) ennallaan: $F \approx 1{,}8 \cdot 10^{-7}\,\text{N}$
 
-**a4** · 1 p · avain `reasonableness`: uusi teksti on jaettujen avainten taulukossa. Esimerkki (detail) ennallaan: Paino $mg \approx 3{,}9 \cdot 10^{-9}\,\text{N}$ on vain noin $2\,\%$ sähkövoimasta, joten sen voi jättää huomiotta. Ilmanvastus on lähtöhetkellä nolla, mutta se kasvaa nopeuden kasvaessa ja voi tulla merkittäväksi (c-kohta). Kenttä on noin kymmenesosa ilman läpilyöntilujuudesta, joten kipinöintiä ei synny.
+**a4** · nyt 1 p, avain `reasonableness` → 1 rasti 1 p
+
+Nykyinen:
+- fi: Tuloksen järkevyys on arvioitu. *(detail: Paino $mg \approx 3{,}9 \cdot 10^{-9}\,\text{N}$ on vain noin $2\,\%$ sähkövoimasta, joten sen voi jättää huomiotta. Ilmanvastus on lähtöhetkellä nolla, mutta se kasvaa nopeuden kasvaessa ja voi tulla merkittäväksi (c-kohta). Kenttä on noin kymmenesosa ilman läpilyöntilujuudesta, joten kipinöintiä ei synny.)*
+- en: The reasonableness of the result has been assessed. *(detail: The weight $mg \approx 3.9 \cdot 10^{-9}\,\text{N}$ is only about $2\,\%$ of the electric force, so it can be ignored. Air resistance is zero at the start, but it grows with the speed and can become significant (part c). The field is about a tenth of the dielectric strength of air, so no sparking occurs.)*
+- fi-easy: Tuloksen järkevyys on arvioitu. *(detail: Paino $mg \approx 3{,}9 \cdot 10^{-9}\,\text{N}$ on vain noin $2\,\%$ sähkövoimasta, joten sen voi jättää huomiotta. Ilmanvastus on lähtöhetkellä nolla. Se kuitenkin kasvaa, kun nopeus kasvaa, ja voi tulla merkittäväksi (c-kohta). Kenttä on noin kymmenesosa ilman läpilyöntilujuudesta, joten kipinöintiä ei synny.)*
+
+Ehdotus:
+- ☐ rasti 1 (oma teksti, tag `math`)
+  - fi: Vertasin pisaran painoa sähkövoimaan, mainitsin ilmanvastuksen ja vertasin kentän voimakkuutta ilman läpilyöntilujuuteen. *(detail: Paino $mg \approx 3{,}9 \cdot 10^{-9}\,\text{N}$ on vain noin $2\,\%$ sähkövoimasta, joten sen voi jättää huomiotta. Ilmanvastus on lähtöhetkellä nolla, mutta se kasvaa nopeuden kasvaessa ja voi tulla merkittäväksi (c-kohta). Kenttä on noin kymmenesosa ilman läpilyöntilujuudesta, joten kipinöintiä ei synny.)*
+  - en: I compared the weight of the droplet with the electric force, mentioned air resistance and compared the field strength with the dielectric strength of air. *(detail: The weight $mg \approx 3.9 \cdot 10^{-9}\,\text{N}$ is only about $2\,\%$ of the electric force, so it can be ignored. Air resistance is zero at the start, but it grows with the speed and can become significant (part c). The field is about a tenth of the dielectric strength of air, so no sparking occurs.)*
+  - fi-easy: Vertasin pisaran painoa sähkövoimaan ja mainitsin ilmanvastuksen. Vertasin kentän voimakkuutta ilman läpilyöntilujuuteen. *(detail: Paino $mg \approx 3{,}9 \cdot 10^{-9}\,\text{N}$ on vain noin $2\,\%$ sähkövoimasta, joten sen voi jättää huomiotta. Ilmanvastus on lähtöhetkellä nolla. Se kuitenkin kasvaa, kun nopeus kasvaa, ja voi tulla merkittäväksi (c-kohta). Kenttä on noin kymmenesosa ilman läpilyöntilujuudesta, joten kipinöintiä ei synny.)*
 
 ### Osa b (4 p; kohtia 4 → 4)
 
@@ -1564,8 +1637,8 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `transfer`)
-  - fi: Laskin salamaan siirtyneen energian kondensaattorin energian muutoksena ennen ja jälkeen salaman, en pelkän jännitteen muutoksen $\Delta U$ avulla.
-  - en: I calculated the energy transferred to the flash as the change in the capacitor's energy before and after, not from the voltage change $\Delta U$ alone.
+  - fi: Laskin salamaan siirtyneen energian vähentämällä salaman jälkeisen energian salamaa edeltävästä, en pelkän jännitteen muutoksen $\Delta U$ avulla.
+  - en: I calculated the energy transferred to the flash by subtracting the energy after the flash from the energy before it, not from the voltage change $\Delta U$ alone.
   - fi-easy: Laskin salamaan siirtyneen energian kondensaattorin energian muutoksena ennen salamaa ja sen jälkeen. En käyttänyt pelkkää jännitteen muutosta $\Delta U$.
 
 **b2** · 1 p · avain `equation`: uusi teksti on jaettujen avainten taulukossa. Esimerkki (detail) ennallaan: $\Delta E = \dfrac{1}{2} C U_1^2 - \dfrac{1}{2} C U_2^2$
@@ -1580,7 +1653,7 @@ Nykyinen:
 - fi-easy: Tuloksen järkevyys on arvioitu. *(detail: Osuus on noin $46{,}2\,\%$, vaikka jännite pieneni vain noin $27\,\%$. Syy on se, että energia riippuu jännitteen neliöstä: $1 - \left(\dfrac{220}{300}\right)^2 \approx 0{,}46$.)*
 
 Ehdotus:
-- ☐ rasti 1 (oma teksti, tag `concept`)
+- ☐ rasti 1 (oma teksti, tag `math`)
   - fi: Vertasin energian osuutta (noin $46\,\%$) jännitteen pienenemiseen (noin $27\,\%$) ja kirjoitin, että energia riippuu jännitteen neliöstä. *(detail: Osuus on noin $46{,}2\,\%$, vaikka jännite pieneni vain noin $27\,\%$, koska energia riippuu jännitteen neliöstä: $1 - \left(\dfrac{220}{300}\right)^2 \approx 0{,}46$.)*
   - en: I compared the share of the energy (about $46\,\%$) with the drop in voltage (about $27\,\%$) and wrote that the energy depends on the square of the voltage. *(detail: The fraction is about $46.2\,\%$, although the voltage decreased by only about $27\,\%$, because energy depends on the square of the voltage: $1 - \left(\dfrac{220}{300}\right)^2 \approx 0.46$.)*
   - fi-easy: Vertasin energian osuutta (noin $46\,\%$) jännitteen pienenemiseen (noin $27\,\%$). Kirjoitin, että energia riippuu jännitteen neliöstä. *(detail: Osuus on noin $46{,}2\,\%$, vaikka jännite pieneni vain noin $27\,\%$. Syy on se, että energia riippuu jännitteen neliöstä: $1 - \left(\dfrac{220}{300}\right)^2 \approx 0{,}46$.)*
@@ -1606,7 +1679,7 @@ Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `concept`)
   - fi: Kirjoitin, että kondensaattori säilyttää varauksensa ja energiansa (noin $15\,\text{J}$, $300\,\text{V}$), vaikka paristo irrotetaan.
   - en: I wrote that the capacitor keeps its charge and energy (about $15\,\text{J}$, $300\,\text{V}$) even when the battery is removed.
-  - fi-easy: Kirjoitin, että kondensaattori säilyttää varauksensa ja energiansa, vaikka paristo irrotetaan. Siinä on noin $15\,\text{J}$ ja $300\,\text{V}$.
+  - fi-easy: Kirjoitin, että kondensaattori säilyttää varauksensa ja energiansa, vaikka paristo irrotetaan. Siinä on noin $15\,\text{J}$ energiaa, ja sen jännite on $300\,\text{V}$.
 
 **d2** · nyt 1 p, oma teksti (math) → 1 rasti 1 p
 
@@ -1664,13 +1737,13 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `graph`)
-  - fi: Sovitin vastuksen pisteisiin suoran, joka kulkee origon kautta. *(detail: Suora kulkee origon kautta.)*
-  - en: I fitted a straight line through the origin to the points of the resistor. *(detail: The line passes through the origin.)*
-  - fi-easy: Sovitin vastuksen pisteisiin suoran, joka kulkee origon kautta. *(detail: Suora kulkee origon kautta.)*
+  - fi: Sovitin vastuksen pisteisiin suoran, joka kulkee origon kautta.
+  - en: I fitted a straight line through the origin to the points of the resistor.
+  - fi-easy: Sovitin vastuksen pisteisiin suoran, joka kulkee origon kautta.
 - ☐ rasti 2 (oma teksti, tag `graph`)
-  - fi: Sovitin lampun pisteisiin origosta alkavan, ylöspäin kaartuvan sileän käyrän. *(detail: Sileä käyrä, ei murtoviiva.)*
-  - en: I fitted to the points of the lamp a smooth curve that starts at the origin and curves upwards. *(detail: A smooth curve, not a broken line.)*
-  - fi-easy: Sovitin lampun pisteisiin sileän käyrän. Se alkaa origosta ja kaartuu ylöspäin. *(detail: Sileä käyrä, ei murtoviiva.)*
+  - fi: Sovitin lampun pisteisiin origosta alkavan, ylöspäin kaartuvan sileän käyrän enkä yhdistänyt kummankaan komponentin pisteitä murtoviivaksi. *(detail: Sileä käyrä, ei murtoviiva.)*
+  - en: I fitted a smooth upward-curving curve from the origin to the lamp points and did not join either component's points into a broken line. *(detail: A smooth curve, not a broken line.)*
+  - fi-easy: Sovitin lampun pisteisiin sileän käyrän. Se alkaa origosta ja kaartuu ylöspäin. En yhdistänyt kummankaan komponentin pisteitä murtoviivaksi. *(detail: Sileä käyrä, ei murtoviiva.)*
 
 ### Osa b (3 p; kohtia 2 → 3)
 
@@ -1683,13 +1756,13 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (avain `graph_read`)
-  - fi: Luin kulmakertoimen tai muun suureen kuvaajalta kahdesta kaukana toisistaan olevasta suoran pisteestä ja merkitsin pisteet kuvaajaan. *(detail: Kulmakerroin luetaan suoralta, esimerkiksi pisteistä $(0;\ 0)$ ja $(300\,\text{mA};\ 5{,}4\,\text{V})$.)*
-  - en: I read the slope or other quantity from the graph using two points on the line far apart, and marked those points on the graph. *(detail: The slope is read from the line, for example from the points $(0;\ 0)$ and $(300\,\text{mA};\ 5.4\,\text{V})$.)*
-  - fi-easy: Luin kulmakertoimen tai muun suureen kuvaajasta. Käytin kahta pistettä, jotka ovat suoralla kaukana toisistaan, ja merkitsin ne kuvaajaan. *(detail: Kulmakerroin eli suoran jyrkkyys luetaan suoralta, esimerkiksi pisteistä $(0;\ 0)$ ja $(300\,\text{mA};\ 5{,}4\,\text{V})$.)*
+  - fi: Luin kulmakertoimen tai muun suureen kuvaajalta kahdesta kaukana toisistaan olevasta suoran pisteestä ja kirjoitin tai merkitsin pisteet näkyviin. *(detail: Kulmakerroin luetaan suoralta, esimerkiksi pisteistä $(0;\ 0)$ ja $(300\,\text{mA};\ 5{,}4\,\text{V})$.)*
+  - en: I read the slope or other quantity from the graph using two points on the line far apart, and wrote down or marked those points. *(detail: The slope is read from the line, for example from the points $(0;\ 0)$ and $(300\,\text{mA};\ 5.4\,\text{V})$.)*
+  - fi-easy: Luin kulmakertoimen tai muun suureen kuvaajasta. Käytin kahta pistettä, jotka ovat suoralla kaukana toisistaan. Kirjoitin tai merkitsin pisteet näkyviin. *(detail: Kulmakerroin eli suoran jyrkkyys luetaan suoralta, esimerkiksi pisteistä $(0;\ 0)$ ja $(300\,\text{mA};\ 5{,}4\,\text{V})$.)*
 - ☐ rasti 2 (oma teksti, tag `graph`)
-  - fi: Kirjoitin näkyviin jännitteen ja virran arvot, jotka luin suoralta, ja laskin resistanssin niiden suhteena. *(detail: Kulmakerroin luetaan suoralta, esimerkiksi pisteistä $(0;\ 0)$ ja $(300\,\text{mA};\ 5{,}4\,\text{V})$.)*
-  - en: I wrote out the voltage and current values that I read from the line and calculated the resistance as their ratio. *(detail: The slope is read from the line, for example from the points $(0;\ 0)$ and $(300\,\text{mA};\ 5.4\,\text{V})$.)*
-  - fi-easy: Kirjoitin näkyviin jännitteen ja virran arvot, jotka luin suoralta. Laskin resistanssin niiden suhteena. *(detail: Kulmakerroin eli suoran jyrkkyys luetaan suoralta, esimerkiksi pisteistä $(0;\ 0)$ ja $(300\,\text{mA};\ 5{,}4\,\text{V})$.)*
+  - fi: Laskin resistanssin suoralta luettujen jännite-eron ja virtaeron suhteena $R = \Delta U : \Delta I$.
+  - en: I calculated the resistance as the ratio $R = \Delta U : \Delta I$ of the voltage and current differences read from the line.
+  - fi-easy: Laskin resistanssin suoralta luettujen jännite-eron ja virtaeron suhteena $R = \Delta U : \Delta I$.
 
 **b2** · 1 p · avain `units_precision`: uusi teksti on jaettujen avainten taulukossa. Esimerkki (detail) ennallaan: Milliampeerit on muunnettu ampeereiksi; $R \approx 18\,\Omega$.
 
@@ -1986,9 +2059,9 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `communication`)
-  - fi: Laskin ionien liike-energian sekunnissa, noin $1{,}9\,\text{kJ}$, ja kirjoitin, että se on sama kuin sähköteho, koska jokainen ioni saa energian $eU$.
-  - en: I calculated the kinetic energy of the ions per second, about $1.9\,\text{kJ}$, and wrote that it matches the electric power, because each ion gains the energy $eU$.
-  - fi-easy: Laskin ionien liike-energian sekunnissa: noin $1{,}9\,\text{kJ}$. Kirjoitin, että se vastaa sähkötehoa, koska jokainen ioni saa energian $eU$.
+  - fi: Laskin ionien sekunnissa saaman liike-energian, noin $1{,}9\,\text{kJ}$, ja kirjoitin, että $1{,}9\,\text{kJ/s}$ on sama kuin sähköteho, koska jokainen ioni saa energian $eU$.
+  - en: I calculated the kinetic energy the ions gain in one second, about $1.9\,\text{kJ}$, and wrote that $1.9\,\text{kJ/s}$ equals the electric power, because each ion gains $eU$.
+  - fi-easy: Laskin ionien sekunnissa saaman liike-energian: noin $1{,}9\,\text{kJ}$. Kirjoitin, että $1{,}9\,\text{kJ/s}$ on sama kuin sähköteho, koska jokainen ioni saa energian $eU$.
 
 ## fy6-k5 · Polkupyörän seisontavalo (FY6 esimerkkikoe)
 
@@ -1996,7 +2069,18 @@ Ehdotus:
 
 **a1** · 1 p · avain `equation`: uusi teksti on jaettujen avainten taulukossa. Esimerkki (detail) ennallaan: $Q = CU$ ja $W = \tfrac{1}{2}CU^2$ tai $W = \tfrac{1}{2}QU$.
 
-**a2** · 1 p · avain `calculation`: uusi teksti on jaettujen avainten taulukossa.
+**a2** · nyt 1 p, avain `calculation` → 1 rasti 1 p
+
+Nykyinen:
+- fi: Lukuarvot on sijoitettu yksiköineen, ja lasku on oikein.
+- en: The numerical values are substituted with their units, and the calculation is correct.
+- fi-easy: Lukuarvot on sijoitettu yksiköineen, ja lasku on oikein.
+
+Ehdotus:
+- ☐ rasti 1 (avain `calculation`)
+  - fi: Sijoitin lukuarvot yksiköineen ja laskin tuloksen. *(detail: $Q \approx 2{,}1\,\text{C}$ ja $W \approx 4{,}8\,\text{J}$.)*
+  - en: I substituted the values with their units and calculated the result. *(detail: $Q \approx 2.1\,\text{C}$ and $W \approx 4.8\,\text{J}$.)*
+  - fi-easy: Sijoitin lukuarvot yksiköineen ja laskin tuloksen. *(detail: $Q \approx 2{,}1\,\text{C}$ ja $W \approx 4{,}8\,\text{J}$.)*
 
 **a3** · 1 p · avain `units_precision`: uusi teksti on jaettujen avainten taulukossa. Esimerkki (detail) ennallaan: $Q \approx 2{,}1\,\text{C}$ ja $W \approx 4{,}8\,\text{J}$.
 
@@ -2011,13 +2095,13 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `transfer`)
-  - fi: Vähensin alussa varastoidusta energiasta kondensaattoriin sammumishetkellä jäävän energian $\tfrac{1}{2}CU_2^2$.
-  - en: I subtracted from the initially stored energy the energy $\tfrac{1}{2}CU_2^2$ left in the capacitor when the light goes out.
-  - fi-easy: Vähensin alun energiasta sen energian $\tfrac{1}{2}CU_2^2$, joka jää kondensaattoriin, kun valo sammuu.
+  - fi: Kirjoitin, että valo sammuu $2{,}0\,\text{V}$:ssa, joten kondensaattoriin jää energiaa $\tfrac{1}{2}CU_2^2$.
+  - en: I wrote that the light goes out at $2.0\,\text{V}$, so the energy $\tfrac{1}{2}CU_2^2$ stays in the capacitor.
+  - fi-easy: Kirjoitin, että valo sammuu $2{,}0\,\text{V}$:ssa, joten kondensaattoriin jää energiaa $\tfrac{1}{2}CU_2^2$.
 - ☐ rasti 2 (oma teksti, tag `transfer`)
-  - fi: Kirjoitin, että valo käyttää vain jännitteiden $4{,}5\,\text{V}$ ja $2{,}0\,\text{V}$ välisen energian.
-  - en: I wrote that the light uses only the energy between the voltages $4.5\,\text{V}$ and $2.0\,\text{V}$.
-  - fi-easy: Kirjoitin, että valo käyttää vain jännitteiden $4{,}5\,\text{V}$ ja $2{,}0\,\text{V}$ välisen energian.
+  - fi: Vähensin energiat toisistaan enkä laskenut energiaa jännite-erosta $4{,}5\,\text{V} - 2{,}0\,\text{V}$.
+  - en: I subtracted the two energies and did not calculate the energy from the voltage difference $4.5\,\text{V} - 2.0\,\text{V}$.
+  - fi-easy: Vähensin energiat toisistaan enkä laskenut energiaa jännite-erosta $4{,}5\,\text{V} - 2{,}0\,\text{V}$.
 
 **b2** · nyt 1 p, oma teksti (math) → 1 rasti 1 p
 
@@ -2028,9 +2112,9 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `math`)
-  - fi: Laskin käytettävissä olevan energian, noin $3{,}8\,\text{J}$, ja ajan yhtälöstä $t = \tfrac{W}{P}$.
-  - en: I calculated the available energy, about $3.8\,\text{J}$, and the time from $t = \tfrac{W}{P}$.
-  - fi-easy: Laskin käytettävissä olevan energian, noin $3{,}8\,\text{J}$. Laskin ajan yhtälöstä $t = \tfrac{W}{P}$.
+  - fi: Laskin paloajan $t = \tfrac{W}{P}$ käytettävissä olevasta energiasta, noin $3{,}8\,\text{J}$.
+  - en: I calculated the time $t = \tfrac{W}{P}$ from the available energy, about $3.8\,\text{J}$.
+  - fi-easy: Laskin paloajan $t = \tfrac{W}{P}$ käytettävissä olevasta energiasta, noin $3{,}8\,\text{J}$.
 
 **b3** · 1 p · avain `units_precision`: uusi teksti on jaettujen avainten taulukossa. Esimerkki (detail) ennallaan: $t \approx 250\,\text{s}$ eli noin $4\,\text{min}$.
 
@@ -2154,7 +2238,18 @@ Ehdotus:
 
 **c2** · 1 p · avain `equation`: uusi teksti on jaettujen avainten taulukossa. Esimerkki (detail) ennallaan: Coulombin lain $F = \tfrac{kq^2}{r^2}$ mukaan kulmakerroin on $kq^2$.
 
-**c3** · 1 p · avain `calculation`: uusi teksti on jaettujen avainten taulukossa.
+**c3** · nyt 1 p, avain `calculation` → 1 rasti 1 p
+
+Nykyinen:
+- fi: Lukuarvot on sijoitettu yksiköineen, ja lasku on oikein.
+- en: The numerical values are substituted with their units, and the calculation is correct.
+- fi-easy: Lukuarvot on sijoitettu yksiköineen, ja lasku on oikein.
+
+Ehdotus:
+- ☐ rasti 1 (avain `calculation`)
+  - fi: Sijoitin lukuarvot yksiköineen ja laskin tuloksen. *(detail: $q \approx 2{,}5 \cdot 10^{-8}\,\text{C}$.)*
+  - en: I substituted the values with their units and calculated the result. *(detail: $q \approx 2.5 \cdot 10^{-8}\,\text{C}$.)*
+  - fi-easy: Sijoitin lukuarvot yksiköineen ja laskin tuloksen. *(detail: $q \approx 2{,}5 \cdot 10^{-8}\,\text{C}$.)*
 
 **c4** · 1 p · avain `units_precision`: uusi teksti on jaettujen avainten taulukossa. Esimerkki (detail) ennallaan: $q \approx 25\,\text{nC}$.
 
@@ -2212,9 +2307,9 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `math`)
-  - fi: Laskin eron suoran ennusteeseen (noin $12\,\%$ tai oman sovitukseni arvo) ja vertasin sitä etäisyyden epävarmuuden vaikutukseen, noin $7\,\%$.
-  - en: I calculated the difference from the prediction of the line (about $12\,\%$ or the value from my own fit) and compared it with the effect of the distance uncertainty, about $7\,\%$.
-  - fi-easy: Laskin eron suoran ennusteeseen (noin $12\,\%$ tai oman sovitukseni arvo). Vertasin sitä etäisyyden epävarmuuden vaikutukseen, noin $7\,\%$.
+  - fi: Laskin eron suoran ennusteeseen (noin $12\,\%$ tai oman sovitukseni arvo) ja kirjoitin, että se on suurempi kuin etäisyyden epävarmuuden vaikutus, noin $7\,\%$.
+  - en: I calculated the difference from the line (about $12\,\%$ or my own fit's value) and wrote that it exceeds the effect of the distance uncertainty, about $7\,\%$.
+  - fi-easy: Laskin eron suoran ennusteeseen (noin $12\,\%$ tai oman sovitukseni arvo). Kirjoitin, että ero on suurempi kuin etäisyyden epävarmuuden vaikutus, noin $7\,\%$.
 
 **e2** · nyt 2 p, oma teksti (concept) → 2 rastia à 1 p
 
@@ -2225,7 +2320,7 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `concept`)
-  - fi: Kirjoitin, että pallot ovat johteita, joten samanmerkkiset varaukset siirtyvät hylkien pallojen kauimmaisille puolille.
+  - fi: Kirjoitin, että pallot ovat johteita, joten samanmerkkiset varaukset hylkivät toisiaan pallojen kauimmaisille puolille.
   - en: I wrote that the spheres are conductors, so the like charges push each other to the far sides of the spheres.
   - fi-easy: Kirjoitin, että pallot ovat johteita. Samanmerkkiset varaukset hylkivät toisiaan pallojen kauimmaisille puolille.
 - ☐ rasti 2 (oma teksti, tag `concept`)
@@ -2335,9 +2430,9 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `concept`)
-  - fi: Kirjoitin, että oikosulkuvirta kuumentaa jakoavaimen ja navat ja aiheuttaa esimerkiksi valokaaren, palovammojen tai tulipalon vaaran.
-  - en: I wrote that the short-circuit current heats the spanner and the terminals and causes a danger of, for example, an arc, burns or fire.
-  - fi-easy: Kirjoitin, että oikosulkuvirta kuumentaa jakoavaimen ja navat. Vaarana ovat esimerkiksi valokaari, palovammat tai tulipalo.
+  - fi: Kirjoitin, että oikosulkuvirta kuumentaa jakoavaimen ja navat ja aiheuttaa valokaaren tai tulipalon vaaran, minkä vuoksi akuston lähellä käytetään eristettyjä työkaluja.
+  - en: I wrote that the short-circuit current heats the spanner and terminals and risks an arc or fire, so insulated tools are used near the pack.
+  - fi-easy: Kirjoitin, että oikosulkuvirta kuumentaa jakoavaimen ja navat. Vaarana on valokaari tai tulipalo. Siksi akuston lähellä käytetään eristettyjä työkaluja.
 
 **d4** · nyt 1 p, oma teksti (transfer) → 1 rasti 1 p
 
@@ -2348,9 +2443,9 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `transfer`)
-  - fi: Kirjoitin, että suojajänniteraja ei tee paljaiden napojen koskettamisesta turvallista, ja mainitsin syyn, esimerkiksi oikosulun vaaran suuren energiamäärän akustossa.
-  - en: I wrote that the protective voltage limit does not make touching bare terminals safe, and named a reason, for example the danger of a short circuit in a pack with much energy.
-  - fi-easy: Kirjoitin, että suojajänniteraja ei tee paljaiden napojen koskettamisesta turvallista. Mainitsin syyn, esimerkiksi oikosulun vaaran akustossa, jossa on paljon energiaa.
+  - fi: Kirjoitin, että suojajänniteraja ei tee paljaiden napojen koskettamisesta turvallista, koska sähköiskun riski riippuu myös kosketusolosuhteista ja virran reitistä.
+  - en: I wrote that the protective voltage limit does not make touching bare terminals safe, because the shock risk also depends on contact conditions and the current path.
+  - fi-easy: Kirjoitin, että suojajänniteraja ei tee paljaiden napojen koskettamisesta turvallista. Sähköiskun riski riippuu myös kosketusolosuhteista ja virran reitistä.
 
 ### Osa e (5 p; kohtia 5 → 5)
 
@@ -2363,9 +2458,9 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `math`)
-  - fi: Laskin virran $12{,}8\,\text{V}$:n akustossa, noin $390\,\text{A}$, ja vertasin sitä sulakkeen nimellisvirtaan $125\,\text{A}$.
-  - en: I calculated the current in the $12.8\,\text{V}$ pack, about $390\,\text{A}$, and compared it with the rated current of the fuse, $125\,\text{A}$.
-  - fi-easy: Laskin virran $12{,}8\,\text{V}$:n akustossa: noin $390\,\text{A}$. Vertasin sitä sulakkeen nimellisvirtaan $125\,\text{A}$.
+  - fi: Laskin virran $12{,}8\,\text{V}$:n akustossa, noin $390\,\text{A}$, ja kirjoitin, että se ylittää sulakkeen nimellisvirran $125\,\text{A}$.
+  - en: I calculated the current in the $12.8\,\text{V}$ pack, about $390\,\text{A}$, and wrote that it exceeds the fuse rating, $125\,\text{A}$.
+  - fi-easy: Laskin virran $12{,}8\,\text{V}$:n akustossa: noin $390\,\text{A}$. Kirjoitin, että se ylittää sulakkeen nimellisvirran $125\,\text{A}$.
 
 **e2** · nyt 1 p, oma teksti (math) → 1 rasti 1 p
 
@@ -2404,7 +2499,7 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `concept`)
-  - fi: Kirjoitin, että jos jännite ylittää $120\,\text{V}$:n suojajänniterajan, sähköiskun vaara kasvaa ja tarvitaan parempi eristys ja kosketussuojaus.
-  - en: I wrote that above the $120\,\text{V}$ protective limit the danger of electric shock increases and better insulation and contact protection are needed.
-  - fi-easy: Kirjoitin, että yli $120\,\text{V}$:n jännitteellä sähköiskun vaara kasvaa. Silloin tarvitaan parempi eristys ja kosketussuojaus.
+  - fi: Kirjoitin, että jos jännite ylittää tasajännitteen $120\,\text{V}$:n suojajänniterajan, sähköiskun vaara kasvaa ja tarvitaan parempi eristys ja kosketussuojaus.
+  - en: I wrote that above the $120\,\text{V}$ DC protective limit the danger of electric shock increases and better insulation and contact protection are needed.
+  - fi-easy: Kirjoitin, että yli $120\,\text{V}$:n tasajännitteellä sähköiskun vaara kasvaa. Silloin tarvitaan parempi eristys ja kosketussuojaus.
 
