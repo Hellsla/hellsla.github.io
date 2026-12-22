@@ -542,7 +542,7 @@
           "id": "d",
           "kind": "word",
           "points": 4,
-          "text": "Korjaaja irrottaa salamalaitteesta pariston ja avaa laitteen heti sen jälkeen. Arvioi, voiko laitteen avata turvallisesti heti pariston irrottamisen jälkeen. Perustele. Kuvitellaan tilanne, jossa ihminen koskettaa kondensaattoria. Ihmisen kehon resistanssi on noin $1{,}0\\,\\text{k}\\Omega$. Arvioi laskemalla, kuinka suuri virta kulkisi kehon läpi. Miksi laitteen turvallinen huolto kuuluu ammattilaiselle, joka on perehtynyt tehtävään? Miksi myös kondensaattorin jännitteettömyyden varmistaminen kuuluu ammattilaiselle?",
+          "text": "Salamalaitteen kondensaattori on ladattu jännitteeseen $300\\,\\text{V}$. Salamaa ei ole vielä käytetty. Korjaaja irrottaa salamalaitteesta pariston ja avaa laitteen heti sen jälkeen. Arvioi, voiko laitteen avata turvallisesti heti pariston irrottamisen jälkeen. Perustele. Kuvitellaan tilanne, jossa ihminen koskettaa kondensaattoria. Ihmisen kehon resistanssi on noin $1{,}0\\,\\text{k}\\Omega$. Arvioi laskemalla, kuinka suuri virta kulkisi kehon läpi. Miksi laitteen turvallinen huolto kuuluu ammattilaiselle, joka on perehtynyt tehtävään? Miksi myös kondensaattorin jännitteettömyyden varmistaminen kuuluu ammattilaiselle?",
           "criteria": [
             {
               "text": "Tietää, että kondensaattori säilyttää varauksensa ja energiansa, kun paristo irrotetaan. Se on edelleen $300\\,\\text{V}$:ssa ja siinä on noin $15\\,\\text{J}$, vaikka laitetta syöttää pieni paristo.",
