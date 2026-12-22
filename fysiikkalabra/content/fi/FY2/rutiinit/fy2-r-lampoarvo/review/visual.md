@@ -8,7 +8,7 @@ CONTENT-HASH: 9715f410a508d76f
 - none
 
 ## Checked
-- /tmp/claude-0/s/715967074895/scratchpad/shots/m-fy2-r-lampoarvo.png (360 px, fi | en | fi-easy, solutions open).
-- Stacked formula rows are now separated; fractions no longer touch (round 1 finding fixed).
-- Changed texts read in the captures (fi, en, fi-easy); figure labels legible.
-- 1280 px not opened in this re-review.
+- /tmp/claude-0/s/715967074895/scratchpad/vis/fy2-r-lampoarvo-360.png and fy2-r-lampoarvo-1280.png (fi | en | fi-easy, solutions open).
+- New layout: short formulas stay in the sentence, punctuation stays with its formula, no clipping or overflow seen.
+- Inline ⇒ chains fit one line and read clearly.
+- Figure and its labels legible at both widths.

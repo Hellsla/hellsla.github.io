@@ -5,11 +5,9 @@ CONTENT-HASH: cc18b7348f144565
 - none
 
 ## Polish
-- [Minor] Solution end — a lone full stop wraps below the boxed check formula — keep the punctuation with the formula or drop it (renderer).
-- [Minor] Kaava box — the line breaks after "⇒ t"/"⇒ E" — break before ⇒.
+- [Minor] 360 px, en, Reasonableness box — the check formula breaks after ≈ and "4.14 MW." sits alone, right of the first row — indent it as a continuation or let the box scale/break before ≈ (renderer).
 
 ## Checked
-- /tmp/claude-0/s/715967074895/scratchpad/shots/m-fy2-r-energia-teho-aika.png (360 px, fi | en | fi-easy, solutions open).
-- Stacked formula rows are now separated; fractions no longer touch (round 1 finding fixed).
-- Figure and texts legible in all three languages.
-- 1280 px not opened in this re-review.
+- /tmp/claude-0/s/715967074895/scratchpad/vis/fy2-r-energia-teho-aika-360.png and fy2-r-energia-teho-aika-1280.png (fi | en | fi-easy, solutions open).
+- New layout: short formulas stay in the sentence, punctuation stays with its formula, no clipping or overflow seen.
+- ⇒ steps in display boxes start their own row and stay legible.
