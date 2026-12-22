@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 9676e5e6f36ccd28
+CONTENT-HASH: fad1f90a236f36d5
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] tarkista task 4 — "Add one sentence to your notes" sits directly above the answer box of the main task, so a student may not know whether to write it there — e.g. "Write one more sentence in your own notes (not in the box below)".
+- none
 
 ## Checked
-- Delta against origin/main: reflection paragraph in task 4 only.
-- Captures opened (stamp matches the hash): all stage-tarkista 390 captures; stage-tarkista-1280-2 (changed task).
-- No clipping or overflow; bold, italics and maths render; placement and English are sound.
+- Delta review from the PASS at f811d9ee: only change is "your notes" to "your notebook" in the task 4 prompt.
+- Capture opened (stamp matches the hash): fy14-fusion-reactions-stage-tarkista-1280-2.
+- New wording renders; no clipping or overflow. Other content and scores carried over, not re-judged.
 
 ## Scores
 illustrations 4 (not re-judged) · typography 5 · English 4 · accessibility 4
