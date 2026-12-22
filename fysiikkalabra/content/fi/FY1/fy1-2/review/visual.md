@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 9e4118c2f1fd4424
+CONTENT-HASH: 500d8d9a6afc7245
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] inquiry.json `voyager-malli`, correct-choice feedback — the moved sentence ends an already long paragraph, and "niistä" reaches back to "Mallin lukuja" — "Lähtötiedot ja vakionopeusoletus rajoittavat mallin arvojen tarkkuutta, joten todellinen etäisyys voi poiketa niistä hieman."
 
 ## Checked
-- Delta (assets/sims/fy1/fy1-2/sim.js only: page-language decimal sign via DEC, the Moon tag's number through tx(), stars near the strip kept dim within 30 px instead of 20 px). No lesson text or figure changed.
-- Opened contact-1 (top, sim 390 px, figures 1-5, worked example).
-- Opened the extra captures at 1280 px: Sun, Sun's edge, Mercury, Saturn, Voyager 2, light pulse (Earth and Moon). Opened at 360 px: Jupiter, Neptune.
-- Labels (scale bar, body name with px size, Gm ruler, the d (km) panel) read clearly on the starfield. The Jupiter bands, Saturn's ring and its shadow, and the Voyager pin with its gold ring read as intended. The Moon tag shows "Kuu, 1,0 px" with the decimal comma in Finnish. The stars near the dashed strip are dim and plain, so nothing there passes for a body.
-- Not opened: Uranus, and the 360 px Sun, Saturn and Voyager captures. They share the layout of the ones opened.
+- Delta: sim.js (wheel acts only when the picture has focus; no visual change), Voyager choice and feedback, fig "quantity" aria-label (39 units matches the drawn ruler), sim test.
+- Opened contact-1, contact-2, stage-tutki-390-3, lab-1280, sim-1280, fig-2-390.
+- Own 390 px capture of the answered Voyager choice with its feedback open: it stays inside the card, maths renders, decimal commas correct.
+- The simulation's visible instruction names dragging and arrow keys, not the wheel, so it stays accurate.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5
