@@ -12,10 +12,10 @@
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $E_\\text{lähtö}={{e}}\\,\\text{MWh}$ ja kuva. Kysytty: perille tuleva energia $E_\\text{perille}$.",
     "**Periaate.** Energia ei katoa. Verkkoon lähtevä energia jakautuu kahteen osaan: perille tulevaan energiaan ja siirtohäviöön (matkalla hukkaan menevään energiaan). Kuva kertoo osuudet.",
-    "**Kaava.** $E_\\text{perille}=\\eta E_\\text{lähtö}$, missä $\\eta$ on perille tulevan osuus.",
+    "**Kaava.** Perille tulevan osuus on $\\eta$: $E_\\text{perille}=\\eta E_\\text{lähtö}$",
     "**Muunnokset.** Kuvasta $\\eta={{p}}\\,\\%$.",
     "**Laskeminen.** $E_\\text{perille}={{p}}\\,\\%\\cdot{{e}}\\,\\text{MWh}$",
-    "**Vastaus.** $E_\\text{perille}\\approx{{a}}\\,\\text{MWh}$. Luvuissa on kaksi numeroa, joten vastauksessa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa).",
+    "**Vastaus.** Luvuissa on kaksi numeroa, joten vastauksessa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa): $E_\\text{perille}\\approx{{a}}\\,\\text{MWh}$",
     "**Onko järkevä?** Suurin osa energiasta tulee perille. Siksi vastaus on vähän pienempi kuin ${{e}}\\,\\text{MWh}$: ${{a}}\\,\\text{MWh}$ on."
    ]
   },
@@ -32,7 +32,7 @@
     "**Kaava.** $E_\\text{häviö}=hE_\\text{lähtö}$, missä $h$ on häviöiden osuus.",
     "**Muunnokset.** Kuvasta $h={{h}}\\,\\%$.",
     "**Laskeminen.** $E_\\text{häviö}={{h}}\\,\\%\\cdot{{e}}\\,\\text{MWh}$",
-    "**Vastaus.** $E_\\text{häviö}\\approx{{a}}\\,\\text{MWh}$. Luvuissa on kaksi numeroa, joten vastauksessa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa).",
+    "**Vastaus.** Luvuissa on kaksi numeroa, joten vastauksessa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa): $E_\\text{häviö}\\approx{{a}}\\,\\text{MWh}$",
     "**Onko järkevä?** Häviö on pieni osa. Siksi vastaus on paljon pienempi kuin ${{e}}\\,\\text{MWh}$: ${{a}}\\,\\text{MWh}$ on."
    ]
   },
@@ -44,12 +44,12 @@
    "kysymys": "Kuinka paljon energiaa verkkoon pitää syöttää? Anna vastaus megawattitunteina.",
    "kuva_alt": "Energiavirtakuva. Sähköverkossa lähtevästä energiasta 96 % tulee perille ja 4 % häviää. Kaukolämpöverkossa 91 % tulee perille ja 9 % häviää.",
    "ratkaisu": [
-    "**Annettu ja kysytty.** Annettu: $E_\\text{perille}={{d}}\\,\\text{MWh}$ ja kuva. Kysytty: verkkoon syötetty energia $E_\\text{lähtö}$.",
+    "**Annettu ja kysytty.** Annettu: perille tuleva energia ${{d}}\\,\\text{MWh}$ ja kuva. Kysytty: verkkoon syötetty energia $E_\\text{lähtö}$.",
     "**Periaate.** Energia ei katoa. Verkkoon lähtevä energia jakautuu kahteen osaan: perille tulevaan energiaan ja siirtohäviöön (matkalla hukkaan menevään energiaan). Kuva kertoo osuudet.",
-    "**Kaava.** $E_\\text{perille}=\\eta E_\\text{lähtö}\\ \\Rightarrow\\ E_\\text{lähtö}=\\dfrac{E_\\text{perille}}{\\eta}$, missä $\\eta$ on perille tulevan osuus.",
+    "**Kaava.** Perille tulevan osuus on $\\eta$. Silloin $E_\\text{perille}=\\eta E_\\text{lähtö}\\ \\Rightarrow\\ E_\\text{lähtö}=\\dfrac{E_\\text{perille}}{\\eta}$",
     "**Muunnokset.** Kuvasta $\\eta={{p}}\\,\\%$.",
     "**Laskeminen.** $E_\\text{lähtö}=\\dfrac{ {{d}}\\,\\text{MWh} }{ {{p}}\\,\\% }$",
-    "**Vastaus.** $E_\\text{lähtö}\\approx{{a}}\\,\\text{MWh}$. Luvuissa on kaksi numeroa, joten vastauksessa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa).",
+    "**Vastaus.** Luvuissa on kaksi numeroa, joten vastauksessa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa): $E_\\text{lähtö}\\approx{{a}}\\,\\text{MWh}$",
     "**Onko järkevä?** Osa energiasta ei tule perille. Siksi verkkoon pitää syöttää enemmän kuin ${{d}}\\,\\text{MWh}$: ${{a}}\\,\\text{MWh}$ on enemmän."
    ]
   }
