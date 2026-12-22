@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 45ed9edf756240ae
+CONTENT-HASH: afcf804355617738
 
 ## Blocking
 None.
@@ -15,3 +15,4 @@ None.
 - CEA release of 11 December 2026 opened again: 2,322 s ("nearly 39 minutes", 38.7 min) on 10 December 2026, 4.6 GJ, nearly 75 % longer than February 2025.
 - The sentence is outside the French text and claims no record; every question, the true/false items and the model summary still hold.
 - Delta cd2200dd: the December 2026 sentence moved from step 1 to the end of step 2, and the note in step 1 now says "The French text". 2322 s = 38.7 min, "nearly 39 min": right; no record is claimed and no answer changes. The earlier Polish item is resolved.
+- Delta 622ebf2e ("Since then" → "Since February 2025"). The text's record is from 12 February 2025, so the date is right; 2322 s = 38.7 min, "nearly 39 min". No record is claimed and no answer changes.

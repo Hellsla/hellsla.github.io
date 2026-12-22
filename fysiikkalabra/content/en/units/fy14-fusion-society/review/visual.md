@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 221c50d4f3afe932
+CONTENT-HASH: 50a288e6ff425022
 
 ## Blocking
 - none
@@ -9,9 +9,8 @@ CONTENT-HASH: 221c50d4f3afe932
 - [Minor] tarkista task 4, "Put it together" — "all eight sessions": pages speak of chapters, and there are nine — "Read the sentences you have collected in the earlier chapters".
 
 ## Checked
-- Delta `HEAD~1..HEAD` (cd2200dd); hash from `units.py hash`. Own 390 px renders of the fresh preview (not the stored captures), outside requests blocked.
-- Viewed: worked-example formula block (3.3747 in both lines, aligned, fits) and the answer line (3.37). No KaTeX error or overflow.
-- Resolved: the 3.375 rounding item.
+- Delta `HEAD~1..HEAD` (622ebf2e); hash from `units.py hash`. Own 390 px renders of the fresh preview (not the stored captures), outside requests blocked.
+- Viewed: worked-example substitution step ("from unrounded values" note and formula block: wraps and fits). Polish items concern unchanged text and are carried over. No KaTeX error or horizontal overflow.
 
 ## Scores
 illustrations 4 · typography 5 · English 4 · accessibility 4

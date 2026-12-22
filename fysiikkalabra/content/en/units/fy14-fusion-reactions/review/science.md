@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 93fd302ab0250d47
+CONTENT-HASH: e3bdb9f52ca06fbd
 
 ## Blocking
 None. Both items of the previous report are resolved.
@@ -20,3 +20,4 @@ None. Both items of the previous report are resolved.
 - The earlier Polish item on "a million times thinner" (audit B8) is resolved: no student text has it any more.
 - Delta cd2200dd (model answer, check feedback, unit.md, a source title). Air at 20 °C has 2.50e25 molecules per cubic metre; the plasma has 1.0e20 nuclei: ratio 2.5e5, right. All three places now say nuclei against molecules, in each cubic metre, so the two earlier Polish items on this are resolved.
 - The source title no longer carries the "million times less dense" claim, which no text uses. iter.org was not opened.
+- Delta 622ebf2e (plasma comparison reworded in the model answer, one check feedback and unit.md). 2.50e25 molecules / 1.0e20 nuclei per cubic metre = 2.5e5; core / plasma = 3.6e11, "more than a hundred billion": right. All three places say the same; no option or answer changes. The Polish item on criterion 2 stays open.

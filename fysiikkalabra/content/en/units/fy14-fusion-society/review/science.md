@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 221c50d4f3afe932
+CONTENT-HASH: 50a288e6ff425022
 
 ## Blocking
 None.
 
 ## Polish
 - Outside the delta, still open: "fades within about 100 years" does not name low-activation materials as its condition (audit D7), and spent fuel's long-lived part is named only as fission products, not actinides (audit D8).
-- Worked example, substitution: the line now reads 2.820 · 10^-12 / 8.355 · 10^-27 = 3.3747 · 10^14, but the shown rounded values give 3.3752. The result is right from unrounded values and leads to the right 3.37; a short note "(from unrounded values)" would explain the difference. Replaces the earlier item on 3.375.
 
 ## Checked
 - Delta review of commit 902f2b15 (WEST record, ITER figures). Changed: one feedback on the meaning of $Q$, and a source.
@@ -18,3 +17,4 @@ None.
 - Delta 42feddc1..HEAD (C3). 2.820e-12 / 8.355e-27 = 3.3752e14, shown as 3.375e14: right. Ratio 3.375e14 / 4.64e7 = 7.27e6: right.
 - From the given data without rounding, 17.6 x 1.602e-13 / (5.030 x 1.661e-27) = 3.3747e14, so the final 3.37e14 is right.
 - Delta cd2200dd (3.375 → 3.3747 in two places). 17.6 x 1.602e-13 = 2.81952e-12 J; 5.030 x 1.661e-27 = 8.35483e-27 kg; quotient 3.37472e14 J/kg: right, and it now rounds to the answer 3.37e14. Ratio / 4.64e7 = 7.27e6: right.
+- Delta 622ebf2e (worked example, "from unrounded values"). Unrounded: 3.3747e14 J/kg and 7.27e6, as shown; the rounded numbers in the fraction give 3.3752e14, which the note now explains. That Polish item is resolved.
