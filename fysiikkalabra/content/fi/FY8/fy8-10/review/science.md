@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: f455f56a9e96a5ef
+CONTENT-HASH: e3dc3e559509b314
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review: every prior row read against its concept card, the target chapter where the claim was in doubt, the chapter order, the physics guardrails and this lesson's predictions.
+batch delta review: every prior row read against its concept card or chapter, the chapter order, the guardrails and the predictions; conservation of A and of the sum of charges is right; 1 eV and 1 MeV right; the predictions stay open.

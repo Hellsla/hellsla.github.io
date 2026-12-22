@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 29dc6bba24e2e53c
+CONTENT-HASH: 72d2f23b84ecbe33
 
 ## Blocking
 
 ## Polish
-- "viivat" is undefined. old: "Atomit absorboivat vain tietyt aallonpituudet, joten viivat paljastavat aineen." -> new: "Atomit absorboivat vain tietyt aallonpituudet; tummat viivat paljastavat aineen."
-- 13.6 eV is a minimum. old: "Perustilan vetyatomin ionisointi vaatii 13,6 eV:n energian." -> new: "Perustilan vetyatomin ionisointi vaatii vähintään 13,6 eV:n energian."
+- "viivat" is unspecified. old: "Kaasun atomit absorboivat vain tietyt aallonpituudet, joten viivat paljastavat aineen." -> new: "Kaasun atomit absorboivat vain tietyt aallonpituudet; tummat viivat paljastavat aineen."
 
 ## Checked
-batch delta review: new Pohjatiedot rows against their target cards, this chapter's predictions, conditions and Finnish.
+batch delta review: Pohjatiedot rows against their target cards, conditions and Finnish; earlier findings rechecked, no meaning defect in the current rows.

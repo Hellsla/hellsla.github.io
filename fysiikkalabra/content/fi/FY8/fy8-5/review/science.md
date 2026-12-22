@@ -1,12 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: e70c97e94dcdb799
+CONTENT-HASH: 507d3af0b5126da6
 
 ## Blocking
 
 ## Polish
-- the goal of calculating the photon energy of a transition has no row; the old line had it.
-  Old: `(new row) card:fy8-emissio`
-  New: `Siirtymässä syntyvän fotonin energia on kahden energiatason erotus.`
 
 ## Checked
-batch delta review: every prior row read against its concept card, the target chapter where the claim was in doubt, the chapter order, the physics guardrails and this lesson's predictions.
+batch delta review: every prior row read against its concept card or chapter, the chapter order, the guardrails and the predictions; emission row added (fy8-2) and right; double slit, standing wave and hydrogen energies match their cards; the predictions stay open.

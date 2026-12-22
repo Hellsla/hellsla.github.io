@@ -1,12 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: e9a819c7b13650de
+CONTENT-HASH: bae5c3979fca2bba
 
 ## Blocking
 
 ## Polish
-- no row carries the electronvolt, which the old prior line had and the lesson's energies use.
-  Old: `(new row) card:fy8-elektronivoltti`
-  New: `Elektronivoltti on energian yksikkö: 1 eV = $1{,}602\cdot10^{-19}$ J.`
 
 ## Checked
-batch delta review: every prior row read against its concept card, the target chapter where the claim was in doubt, the chapter order, the physics guardrails and this lesson's predictions.
+batch delta review: every prior row read against its concept card or chapter, the chapter order, the guardrails and the predictions; electronvolt row added and right; line spectrum matches fy8-2; the predictions stay open.

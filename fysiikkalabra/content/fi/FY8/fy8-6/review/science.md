@@ -1,15 +1,9 @@
-VERDICT: FAIL
-CONTENT-HASH: 02217d366d7b3610
+VERDICT: PASS
+CONTENT-HASH: 7176b4bf390d8d6c
 
 ## Blocking
-- gives away ennuste-2 ("Virta on lähes nolla tiettyyn jännitteeseen asti …") before the student predicts.
-  Old: `card:fy6-diodi: Diodi päästää virtaa vain yhteen suuntaan, kun jännite ylittää kynnyksen.`
-  New: `Diodi päästää virran kulkemaan vain yhteen suuntaan, päästösuuntaan.`
 
 ## Polish
-- the slope is the change per one unit of x (fy1-4: "kasvaa yhden yksikön").
-  Old: `card:fy1-kulmakerroin: Sovitetun suoran kulmakerroin $k$ kertoo, kuinka $y$ muuttuu, kun $x$ kasvaa.`
-  New: `Suoran kulmakerroin $k$ kertoo, kuinka paljon $y$ muuttuu, kun $x$ kasvaa yhdellä.`
 
 ## Checked
-batch delta review: every prior row read against its concept card, the target chapter where the claim was in doubt, the chapter order, the physics guardrails and this lesson's predictions.
+batch delta review: every prior row read against its concept card or chapter, the chapter order, the guardrails and the predictions; the diode row no longer gives away ennuste-2 and matches fy6-14; eU matches fy6-12; the slope is per one unit of x.

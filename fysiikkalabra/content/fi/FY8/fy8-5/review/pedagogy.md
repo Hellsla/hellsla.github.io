@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: e70c97e94dcdb799
+CONTENT-HASH: 507d3af0b5126da6
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review: new Pohjatiedot rows against their target cards, this chapter's predictions, conditions and Finnish.
+batch delta review: Pohjatiedot rows against their target cards, conditions and Finnish; earlier findings rechecked, no meaning defect in the current rows.

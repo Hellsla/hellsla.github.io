@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: e9a819c7b13650de
+CONTENT-HASH: bae5c3979fca2bba
 
 ## Blocking
 
 ## Polish
-- Missing prerequisite: the chapter computes in eV and the old eV line was dropped. Add `card:fy8-elektronivoltti`: "1 eV = $1{,}602\cdot10^{-19}$ J."
 
 ## Checked
-batch delta review: new Pohjatiedot rows against their target cards, this chapter's predictions, conditions and Finnish.
+batch delta review: Pohjatiedot rows against their target cards, conditions and Finnish; the eV row is added; no row discloses the three predictions.

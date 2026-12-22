@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 81d8237c04280733
+CONTENT-HASH: d628497f5caa1bd7
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review: every prior row read against its concept card, the target chapter where the claim was in doubt, the chapter order, the physics guardrails and this lesson's predictions.
+batch delta review: every prior row read against its concept card or chapter, the chapter order, the guardrails and the predictions; attenuation, activity law, Sv with time, distance and shield, positron and eU match their cards; the predictions stay open.
