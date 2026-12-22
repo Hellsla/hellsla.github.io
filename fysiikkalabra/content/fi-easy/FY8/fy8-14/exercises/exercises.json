@@ -256,7 +256,7 @@
       "unit": "mm",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 1.727, "feedback": "Tarkista, mille fotonienergialle kerros on annettu."}
+        {"value": 1.727, "feedback": "Tarkista, mille fotonienergialle puoliintumispaksuus on annettu."}
       ]
     },
     {

@@ -170,7 +170,7 @@
       "unit": "mm",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 192, "feedback": "This ratio tells you by what factor the dose rate must fall. How many halvings does that take?"}
+        {"value": 192, "feedback": "The ratio of the dose rates tells you by what factor the dose rate must fall. How many halvings does that take?"}
       ]
     },
     {

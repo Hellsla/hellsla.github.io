@@ -170,7 +170,7 @@
       "unit": "mm",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 192, "feedback": "Tämä suhde kertoo, monenteenko osaan annosnopeus pienenee. Montako puolittumista siihen tarvitaan?"}
+        {"value": 192, "feedback": "Annosnopeuksien suhde kertoo, monenteenko osaan annosnopeuden pitää pienentyä. Montako puolittumista siihen tarvitaan?"}
       ]
     },
     {

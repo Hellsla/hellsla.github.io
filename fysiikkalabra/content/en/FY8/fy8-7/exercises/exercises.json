@@ -361,7 +361,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 4.068e18, "feedback": "The second crystal combines two photons into one. How many green photons does that give?"},
-        {"value": 2.678e18, "feedback": "The pump power is not the power of the green light. Follow the number of photons step by step."}
+        {"value": 2.678e18, "feedback": "The power $1.0\\,\\text{W}$ is the power of the pump light, not of the laser light. Follow the number of photons step by step."}
       ]
     },
     {

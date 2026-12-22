@@ -143,7 +143,7 @@
       "unit": "MeV",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 492.3, "feedback": "Tämä on koko ytimen energia. Kysyttiin energiaa yhtä nukleonia kohti."},
+        {"value": 492.3, "feedback": "Tämä on koko ytimen sidosenergia. Kysyttiin sidosenergiaa yhtä nukleonia kohti."},
         {"value": 18.93, "feedback": "Neutronitkin ovat nukleoneja. Millä jaat?"}
       ]
     },

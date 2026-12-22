@@ -50,7 +50,7 @@
       "unit": "THz",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 2.852e21, "feedback": "The Planck constant is in joules. Which unit must the energy have before you divide?"}
+        {"value": 2.852e21, "feedback": "The unit of the Planck constant contains the joule. Which unit must the energy have before you divide?"}
       ]
     },
     {
@@ -138,7 +138,7 @@
       "unit": "nm",
       "tolerance": 0.03,
       "mistakes": [
-        {"value": 248, "feedback": "Check in the diagram which level the electron ends on."},
+        {"value": 248, "feedback": "Check in the diagram which level the electron ends on. Then find the difference between the energies of the starting and final levels."},
         {"value": 1240, "feedback": "Check in the diagram where the transition starts and where it ends."}
       ]
     },

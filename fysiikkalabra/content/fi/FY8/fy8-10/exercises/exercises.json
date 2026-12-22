@@ -381,7 +381,7 @@
       "mistakes": [
         {"value": 5.962, "feedback": "Vähensit energiat nukleonia kohti. Kuinka monta nukleonia reaktiossa on mukana?"},
         {"value": 26.07, "feedback": "Tarkista lähtöaineet: kuinka monta deuteriumydintä reaktiossa on?"},
-        {"value": 28.3, "feedback": "Deuteriumytimissäkin on sidosenergiaa. Mitä se tekee vapautuvalle energialle?"}
+        {"value": 28.3, "feedback": "Myös deuteriumytimillä on sidosenergia. Miten se vaikuttaa vapautuvaan energiaan?"}
       ]
     },
     {

@@ -361,7 +361,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 4.068e18, "feedback": "Toinen kide tekee kahdesta fotonista yhden. Paljonko vihreitä fotoneja syntyy?"},
-        {"value": 2.678e18, "feedback": "Pumppausteho ei ole vihreän valon teho. Laske fotonit vaihe vaiheelta."}
+        {"value": 2.678e18, "feedback": "Teho $1{,}0\\,\\text{W}$ on pumppausvalon teho, ei laservalon. Laske fotonit vaihe vaiheelta."}
       ]
     },
     {

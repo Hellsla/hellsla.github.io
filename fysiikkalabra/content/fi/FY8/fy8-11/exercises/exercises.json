@@ -361,7 +361,7 @@
    "unit": "10⁵ a",
    "tolerance": 0.02,
    "mistakes": [
-     {"value": 241, "feedback": "Aktiivisuus ei pienene tasaisesti. Montako puolittumista tarvitaan, että jäljellä on tuhannesosa?"}
+     {"value": 241, "feedback": "Tarkista kaksi asiaa. Montako puolittumista tarvitaan, että jäljellä on tuhannesosa? Onko vastauksesi yksikössä $10^{5}\\,\\text{a}$?"}
    ]
   },
   {

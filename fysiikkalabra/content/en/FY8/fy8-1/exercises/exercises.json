@@ -51,7 +51,7 @@
       "unit": "eV",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 9.31, "feedback": "You added the energies. The work function is the energy used to free the electron: what is left as kinetic energy?"},
+        {"value": 9.34, "feedback": "You added the energies. The work function is the energy used to free the electron: what is left as kinetic energy?"},
         {"value": 5, "feedback": "This is the whole energy of the photon. Where does part of it go before the electron can move away?"}
       ]
     },
@@ -96,7 +96,7 @@
       "unit": "Hz",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 3.471e33, "feedback": "The Planck constant is in joules and seconds, but the work function is in another unit here. Convert it first."}
+        {"value": 3.456e+33, "feedback": "The Planck constant is in joules and seconds, but the work function is in another unit here. Convert it first."}
       ]
     },
     {
@@ -197,7 +197,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 5.586, "feedback": "This is the photon energy. Not all of it becomes kinetic energy: what else must you take into account?"},
-        {"value": 9.266, "feedback": "The work function is spent on freeing the electron. Does it add to or subtract from the energy left for motion?"}
+        {"value": 9.246, "feedback": "The work function is spent on freeing the electron. Does it add to or subtract from the energy left for motion?"}
       ]
     },
     {
@@ -209,7 +209,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 4.133, "feedback": "This is the photon energy. The electrons also have kinetic energy: what does that tell you about the work function?"},
-        {"value": 5.983, "feedback": "You added the kinetic energy. Write the photoelectric equation and solve it for the work function."}
+        {"value": 5.903, "feedback": "You added the kinetic energy. Write the photoelectric equation and solve it for the work function."}
       ]
     },
     {
@@ -437,8 +437,8 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 1.116e6, "feedback": "You used the whole photon energy as kinetic energy. Which part of it is left for the motion?"},
-        {"value": 1.665e15, "feedback": "The mass in the kinetic energy formula is in kilograms. Which unit must the energy then have?"},
-        {"value": 4.442e11, "feedback": "This is the speed squared. Which step is missing?"}
+        {"value": 1.612e+15, "feedback": "The mass in the kinetic energy formula is in kilograms. Which unit must the energy then have?"},
+        {"value": 4.161e+11, "feedback": "This is the speed squared. Which step is missing?"}
       ]
     },
     {
@@ -449,8 +449,8 @@
       "unit": "days",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 3.653e7, "feedback": "This is the time in seconds. Which unit does the task ask for?"},
-        {"value": 10150, "feedback": "This is the time in hours. Which unit does the task ask for?"}
+        {"value": 3.781e+07, "feedback": "This is the time in seconds. Which unit does the task ask for?"},
+        {"value": 10500, "feedback": "This is the time in hours. Which unit does the task ask for?"}
       ]
     },
     {

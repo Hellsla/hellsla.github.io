@@ -50,7 +50,7 @@
       "unit": "THz",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 2.852e21, "feedback": "Planckin vakio on jouleina. Missä yksikössä energian pitää olla ennen jakolaskua?"}
+        {"value": 2.852e21, "feedback": "Planckin vakion yksikössä on joule. Missä yksikössä energian pitää olla ennen jakolaskua?"}
       ]
     },
     {
@@ -138,7 +138,7 @@
       "unit": "nm",
       "tolerance": 0.03,
       "mistakes": [
-        {"value": 248, "feedback": "Tarkista kuvasta, mille tasolle elektroni päätyy."},
+        {"value": 248, "feedback": "Tarkista kuvasta, mille tasolle elektroni päätyy. Laske sitten lähtö- ja lopputason energioiden ero."},
         {"value": 1240, "feedback": "Tarkista kuvasta, miltä tasolta siirtymä lähtee ja mille se päätyy."}
       ]
     },

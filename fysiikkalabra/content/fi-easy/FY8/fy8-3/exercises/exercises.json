@@ -92,7 +92,7 @@
       "unit": "nm",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 91.18, "feedback": "Tämä on sarjan lyhin aallonpituus. Pienin energiaero antaa pisimmän. Mikä siirtymä se on?"}
+        {"value": 91.18, "feedback": "Tämä on sarjan lyhin aallonpituus. Pienin energiaero antaa pisimmän aallonpituuden. Mikä siirtymä se on?"}
       ]
     },
     {
@@ -138,7 +138,7 @@
       "unit": "nm",
       "tolerance": 0.03,
       "mistakes": [
-        {"value": 248, "feedback": "Katso kuvasta, mille tasolle elektroni siirtyy."},
+        {"value": 248, "feedback": "Katso kuvasta, mille tasolle elektroni siirtyy. Laske sitten näiden kahden tason energioiden ero."},
         {"value": 1240, "feedback": "Katso kuvasta, mistä tasolta siirtymä alkaa ja mille se menee."}
       ]
     },

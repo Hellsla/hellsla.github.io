@@ -16,7 +16,7 @@
       "unit": "mSv",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.015, "feedback": "Onko alfasäteily kudokselle vaarallisempaa vai vähemmän vaarallista kuin gamma?"}
+        {"value": 0.015, "feedback": "Annos on sama. Onko alfasäteily kudokselle vaarallisempaa vai vähemmän vaarallista kuin gammasäteily?"}
       ]
     },
     {
@@ -170,7 +170,7 @@
       "unit": "mm",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 192, "feedback": "Suhde kertoo, kuinka monenteen osaan pitää päästä. Montako puolittumista se on?"}
+        {"value": 192, "feedback": "Annosnopeuksien suhde kertoo, kuinka monenteen osaan pitää päästä. Montako puolittumista se on?"}
       ]
     },
     {

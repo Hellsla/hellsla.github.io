@@ -90,7 +90,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 1620, "feedback": "Lukemassa on mukana myös tausta. Mitä sille pitää tehdä?"},
-        {"value": 1125, "feedback": "Mittaus kesti alle minuutin. Muunna pulssit ensin samalle aikavälille kuin tausta."}
+        {"value": 1125, "feedback": "Mittaus kesti alle minuutin, mutta tausta on annettu minuuttia kohti. Montako pulssia mittari laskee minuutissa?"}
       ]
     },
     {
