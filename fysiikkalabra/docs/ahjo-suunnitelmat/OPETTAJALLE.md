@@ -133,7 +133,7 @@ Kuvaus: Mittaat pariston jännitteen ja LED-piirin virran ja arvioit, kuinka kau
 > Olet rakentanut tunnin 7 LED-piirin. Mittaustavasta kerrotaan luvussa [Mittaukset virtapiirissä](fy6-2.html).
 >
 > ## Laitteet ja materiaalit
-> Ahjon laitteisto on vasta hankinnassa, joten tarvikkeiden mallit tarkentuvat myöhemmin. Tarvitset yleismittarin, uuden ja käytetyn AA-pariston, paristokotelon, LEDin, $330\,\Omega$:n vastuksen ja johtimia.
+> Ahjon laitteisto on vasta hankinnassa, joten tarvikkeiden mallit tarkentuvat myöhemmin. Tarvitset yleismittarin, uuden ja käytetyn AA-pariston, kaksi hyväkuntoista AA-paristoa ja niiden paristokotelon, LEDin, $330\,\Omega$:n vastuksen ja johtimia.
 >
 > ## Turvallisuus ja perehdytys
 > Ahjon turvallisuusohjeet ovat vielä valmisteilla. Katso aihe [Juottaminen ja elektroniikkatyöskentely](ahjo-turvallisuus.html#elektroniikka), ja noudata opettajan perehdytystä.
