@@ -1,19 +1,24 @@
-VERDICT: PASS
-CONTENT-HASH: dbc56a9d19de4a12
+VERDICT: FAIL
+CONTENT-HASH: 3254f37c5cafe90e
 
 ## Blocking
-
+- inquiry.json:105 (`model`) — **B.** The slit modes' intensity curve is normalised: its central peak is always 1, whatever the slit width b (sim.js, `intensity()`). The box says only that the graph shows the intensity the model computes. A student who narrows the slit sees the peak keep its height, although check-1's feedback says, rightly, that the pattern dims. — State the condition, e.g. "Intensiteetti on ilmoitettu suhteessa kuvion suurimpaan arvoon, joten kuvaaja ei näytä, että kapeampi rako himmentää kuviota."
 
 ## Polish
-- (none)
+- inquiry.json:105 — "Kuva on mittakaavassa", but the slits in the slide are drawn far larger than micrometres — say that the slits are not to scale.
+- inquiry.json:106 (`calc`) — covers only the grating — add one sentence on the slit modes: d is the slit separation, and the slit width sets the envelope.
+- sim.js:182 — the screen's light is drawn as I^0,6, so faint maxima look brighter than the curve says — mention it in `model`.
+- sim.js:93 and sim-spec.md — "an experiment cannot record them" is false: `inquiry.js` checks only that the key exists, so null rows are recorded. The lock now prevents this — correct the comment.
+- lesson-answers.py:46, 50 — comments say 42,34 and 28,05 cm; the values are 42,35 and 28,04.
 
 ## Checked
-- sim.js diff vs origin/main: only drawing changed (background and vignette gradients, screen, laser and grating shading, beam glow and core, spot halo); `state()`, the orders, `x = L tan θ`, the on-screen test `x ≤ 0,90 m`, the 160 px/m scale and `simState` are untouched. The inner `sg` (±1) in the ray loop shadows the new gradient `sg`, so the side choice still works.
-- Off-screen rays: lower edge now `(p.__H || 400) − 14`, same as the canvas height H (400/450); extra-…-jalkeen-N1000-L2-390 shows the ±1 rays of 1000/mm, 650 nm, L = 2,00 m (θ₁ = 40,5°, x₁ = 171 cm, off the screen) symmetric to the canvas edges, where the old capture stopped the lower ray short. Faint rays still end at the screen line, so no off-screen spot is suggested.
-- Captures after the change agree with the model: default 300/mm, 650 nm, 1,00 m gives spots at 0, ±19,9, ±42,4, ±72,1 cm and four faint rays (k = ±4, ±5); 600/mm, 450 nm, 0,50 m gives ±14,0, ±32,1, ±69,1 cm with no faint ray (k_max = 3). Halo and glow are faint; the spots still read as sharp.
-- Sim model box states the limits (perpendicular incidence, one wavelength, brightness illustrative, slit width left out, model values).
-- One script recomputed every number of lesson.md, inquiry.json, lesson-answers.py and the exit ticket: 14,5°; d/λ = 2,56; 18,6°/33,7 cm; 6,9°/12,1°; third-order violet 21,1° < second-order red 24,8° (overlap); example 11,20°, 647 nm, tan-version 660 nm; koe-1 11,24/22,95/40,54°, 19,9/42,4/85,5 cm, d sin θ₁ = 650 nm, tan mistake 705,9; koe-2 15,66/18,61/22,95°, mistake 17,70°; koe-3 x₂ stays on the screen (84,7 cm at 2,00 m); mittaus 532,7 nm, range 529,7–535,8, k = 1 526–536, mistakes 1065/932/562; virhe 3,9·10⁻⁴, 0,022°; DVD 61,45°, CD 23,97°, tan 41,3°, k = 2 sin 1,76; Na 36,09°/17,13°; exit 4,00 µm. All match.
-- Experiments: each locks the other two parameters and the measured keys (theta1, x1, x2) are in simState at the initial values.
-- Predictions: exactly one correct option each; distractor feedback names the right mechanism (spacing d, not number of slits; path difference vs prism dispersion).
-- Geometry figure: Δs on the upper ray's segment, as the alt text says.
-- Hash dbc56a9d19de4a12 at start and end.
+- The lesson was edited during the review (86c2ba6195a89f39 → 3254f37c5cafe90e). The diff touches only `raot` in the three experiments' `initial`, `locked` and `names`; judged and retested on a rebuilt preview.
+- Experiments: started from both slit modes, all three return to the grating, lock *Raot* and record real values. Before the edit they recorded null rows.
+- Lesson and inquiry numbers, `mistakes` included, recomputed with own formulas: all agree.
+- Worked example: 11,20°, 647 nm; symbolic first.
+- Mittaus: 533 nm (530–536 nm); first order 531 nm (526–536 nm).
+- Choices: one correct each, feedback physics right.
+- Sim: grating d, θ, x, kmax; slit modes sinc² and cos², first minimum 34,4 cm at b = 2 µm.
+- Figures: path-difference triangle, setup scale, white-light angles, 8-slit curve.
+- Conditions stated: perpendicular incidence, kλ < d, coherence.
+- Scope: within FY7.
