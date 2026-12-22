@@ -96,3 +96,26 @@ date	lang	id	file	before	after	source
 2026-12-22	fi	fy1-8	content/fi/FY1/fy1-8/lesson.md	14e65817fe40c9fa	d2718e9f46bba4b2	Koottu hyväksyntä B 612 (2026-12-22), docs/hyvaksynnat.md
 2026-12-22	en	fy1-8	content/en/FY1/fy1-8/lesson.md	eee1188fe2797d0a	ba7743e5b3473b01	Koottu hyväksyntä B 612 (2026-12-22), docs/hyvaksynnat.md
 2026-12-22	fi-easy	fy1-8	content/fi-easy/FY1/fy1-8/lesson.md	973dcf4268ddc8f8	2ea6c1363d963e0c	Koottu hyväksyntä B 612 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi	fy1-2	content/fi/FY1/fy1-2/inquiry.json	27ae7b7e6c3e5fd8	6e56b254d94fe0d3	Koottu hyväksyntä B 609, 624 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi	fy1-2	content/fi/FY1/fy1-2/lesson.md	cfbb533ee93b706f	de3fcdc7cd8030ad	Koottu hyväksyntä B 609, 624 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi	fy1-3	content/fi/FY1/fy1-3/inquiry.json	1f38a43a6622a149	d4c371c39456686b	Koottu hyväksyntä B 605, 624 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi	fy1-7	content/fi/FY1/fy1-7/lesson.md	bcff47fc1702a5ff	ce817590202193d5	Koottu hyväksyntä B 557, 582, 624 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi	fy1-2	content/fi/FY1/fy1-2/exercises/exercises.json	74e1ae2ca0a5c42a	10c29a4e25653a11	Koottu hyväksyntä B 624 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi	fy1-3	content/fi/FY1/fy1-3/exercises/exercises.json	b56773879809ad5b	233df461ae7fa046	Koottu hyväksyntä B 629 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi	fy1-7	content/fi/FY1/fy1-7/exercises/exercises.json	889c3aaed4fa40ee	e3cca1142af46ebc	Koottu hyväksyntä B 624 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	en	fy1-2	content/en/FY1/fy1-2/inquiry.json	f84bdf14f8df9ed4	9e237923cbaa10fd	Koottu hyväksyntä B 609, 624 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	en	fy1-2	content/en/FY1/fy1-2/lesson.md	74e77a44c79c6b30	ff113b53e78882e5	Koottu hyväksyntä B 609, 624 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	en	fy1-3	content/en/FY1/fy1-3/inquiry.json	707f0d0afa6d0d56	66586bcea8f77ee4	Koottu hyväksyntä B 605, 624 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	en	fy1-7	content/en/FY1/fy1-7/lesson.md	2f118238defd4894	326fdc655d4239c6	Koottu hyväksyntä B 557, 582, 624 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	en	fy1-2	content/en/FY1/fy1-2/exercises/exercises.json	151d49a18eceb5b4	5d0048e1dbd8cc1b	Koottu hyväksyntä B 624 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	en	fy1-2	content/en/FY1/fy1-2/figures.json	62c6d288a38012e9	a11ecfd9e2ad14ea	Koottu hyväksyntä B 624 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	en	fy1-3	content/en/FY1/fy1-3/exercises/exercises.json	505f2f8a27eb7884	1a262fd9ec9b4335	Koottu hyväksyntä B 629 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	en	fy1-7	content/en/FY1/fy1-7/exercises/exercises.json	e4834aeb22ec93ca	14da20dcc736e975	Koottu hyväksyntä B 624 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi-easy	fy1-2	content/fi-easy/FY1/fy1-2/inquiry.json	e2d01a6b9935ddaa	9ccb0054832ecbf3	Koottu hyväksyntä B 609, 624 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi-easy	fy1-2	content/fi-easy/FY1/fy1-2/lesson.md	46af6cbcc03dbcca	5d924e0b4ef0b089	Koottu hyväksyntä B 609, 624 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi-easy	fy1-3	content/fi-easy/FY1/fy1-3/inquiry.json	46c541a677e586e3	7190ad36756b9e6b	Koottu hyväksyntä B 605, 624 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi-easy	fy1-7	content/fi-easy/FY1/fy1-7/lesson.md	e8b3b846e552bf41	2a8b550b8730cca1	Koottu hyväksyntä B 557, 582, 624 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi-easy	fy1-2	content/fi-easy/FY1/fy1-2/exercises/exercises.json	e9cdaaa8f4a46737	3a4bc134a8c02d48	Koottu hyväksyntä B 624 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi-easy	fy1-2	content/fi-easy/FY1/fy1-2/figures.json	f68d2e1c547c767e	67af84c7b8fc9141	Koottu hyväksyntä B 624 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi-easy	fy1-3	content/fi-easy/FY1/fy1-3/exercises/exercises.json	d27cdf7f05d46de5	12445d5cf7931651	Koottu hyväksyntä B 629 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi-easy	fy1-7	content/fi-easy/FY1/fy1-7/exercises/exercises.json	6789d5cf3aff9eba	63694bdde8ccfdb3	Koottu hyväksyntä B 624 (2026-12-22), docs/hyvaksynnat.md
