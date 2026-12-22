@@ -1,19 +1,22 @@
-VERDICT: PASS
-CONTENT-HASH: 30715bc328c977a1
+VERDICT: FAIL
+CONTENT-HASH: b4e037d63ab7ed1a
 
 ## Blocking
-(none)
+- [Critical] solutions.md:211 (Amount of aluminium, 390 px, model answer open) — the mass chain `2700 kg/m3 · … · 150·10^-6 m2 ≈ 20 t` runs off the screen after `10^-`; `m²` and the result `≈ 20 t` are invisible — the argument loses its result on a common phone — write it as a chain from the quantity, `$m = \rho A l = …\approx 20\,\text{t}$`, so it lays out in rows, then re-check at 360 and 390 px (or fix the shared fitting).
+- [Critical] solutions.md:250 (Also accepted, 390 px) — `0.012 N/m·(8000:300)^2 ≈ 8.5 N/m` is cut after `8.5 N`: the unit is off-screen — unreadable unit in an accepted method — start the chain with `\dfrac{F}{l} =` so it breaks into rows, or fix the shared fitting.
 
 ## Polish
-- [Minor] fig-1 (implanter, 390 px) — labels $U$, $d$, $r$ are small at phone width — enlarge the type slightly if the figure is redrawn.
-- [Minor] fig-4 (spectrum) — the "visible" band label is tiny and grey — raise contrast.
-- [Minor] captures — the shots are the Finnish page (content/fi/.../shots; none for en) — the English page was judged from the packet text and the identical layout; a layout-only carry applies.
+- [Minor] tasks.json fy7-s1 part d — the tick for substituting comes after the unit-and-rounding tick — move it before (every language alike).
+- [Minor] fy7-s5 b tick detail (390 px) — `d = 1/gradient` and `1/nm` are tiny stacked fractions — use `\dfrac`.
+- [Minor] fy7-s2 c tick (390 px) — the two fraction lines nearly touch (`U` above `U_{lamp}`) — add row spacing in the shared tick detail.
+- [Minor] fy7-s4 spectrum figure — the "visible" band label is small grey on lilac — darken it.
+- [Minor] fy7-s3 e tick detail — "Compares with the weight…" has no subject — "Compare with the weight…".
 
 ## Checked
-- contact-1 (opening, task, aligned Formula/Substitution blocks of a-d)
-- fig-1-390 (implanter), fig-2-390 (selector forces), fig-4-390 (spectrum), fig-6-390 (sin θ graph)
-- page-390-8 (part e, reasonableness block)
-- Aligned blocks (Formula, Convert, Substitute, Answer boxed, Reasonableness) read cleanly at 390 px, no clipping seen. Figures 3 and 5 and the stage captures were not opened individually.
+- Ticks, shortened tick names and "Also accepted" lists, all five tasks, 390 px (element crops of the built page); at 1280 px the ticks of tasks 1–2.
+- All 40 shortened names match the start of a tick in their task; the italics set them apart well.
+- Figures 1–6 at 390 px: clear, unclipped.
+- No stock English captures (screenshot.py takes no --lang for Sovella); own captures of preview/en, plus the opening at 390 px.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 2 · Finnish 4 · accessibility 2

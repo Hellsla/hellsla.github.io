@@ -1,22 +1,21 @@
-VERDICT: PASS
-CONTENT-HASH: b1adef22b9b88866
+VERDICT: FAIL
+CONTENT-HASH: 8772db91317bab3d
 
 ## Blocking
-- none
+- [Critical] solutions.md:193 (Alumiinin määrä, 390 px, model answer open) — the mass chain `2700 kg/m3 · … · 150·10^-6 m2 ≈ 20 t` runs off the screen after `10^-`; `m²` and the result `≈ 20 t` are invisible — the argument loses its result on a common phone — write it as a chain from the quantity, `$m = \rho A l = …\approx 20\,\text{t}$`, so it lays out in rows, then re-check at 360 and 390 px (or fix the shared fitting).
+- [Critical] solutions.md:228 (Hyväksytään myös, 390 px) — `0,012 N/m·(8000:300)^2 ≈ 8,5 N/m` is cut after `8,5 N`: the unit is off-screen — unreadable unit in an accepted method — start the chain with `\dfrac{F}{l} =` so it breaks into rows, or fix the shared fitting.
 
 ## Polish
-- [Minor] Mallivastaus Järkevyys box, c-kohta (page-390-6) — the check `1\,\text{m/s}\cdot1\,\text{T}=1\,\text{V/m}` is set with tiny stacked fractions inside a narrow white box — write the units as `\text{m/s}` and `\text{V/m}` inline, as the Sijoitus row does.
-- [Minor] fig-4 (pyrometer graph) — the "näkyvä" label sits low-contrast on the lilac band — darken the label colour.
-- [Minor] fig-2 (velocity selector) — field $\overline{E}$ is drawn brown-orange, close to the acceleration orange; not a convention violation — consider a field-specific hue if the palette has one.
-- [Minor] Kaava block of the Ioni-istutin b-kohta (page-390-5) — the radicand fractions are small at 390 px; acceptable.
+- [Minor] tasks.json fy7-s1 part d — the tick for substituting comes after the unit-and-rounding tick — move it before (every language alike).
+- [Minor] fy7-s5 b tick detail (390 px) — `d = 1/kulmakerroin` and `1/nm` are tiny stacked fractions — use `\dfrac`.
+- [Minor] fy7-s2 c tick (390 px) — the two fraction lines nearly touch (`U` above `U_{valo}`) — add row spacing in the shared tick detail.
+- [Minor] fy7-s4 spectrum figure — the "näkyvä" band label is small grey on lilac — darken it.
 
 ## Checked
-- contact-1 and contact-6 (triage); top-390 (via contact-1 #1).
-- page-390-5, -6, -8 at full size: the rewritten Kaava blocks (aligned display blocks), Muunnokset, Sijoitus, Vastaus, Järkevyys.
-- fig-2 (selector forces), fig-3 (voltage graph), fig-5 (fibre), fig-6 (grating graph) at full size.
-- fig-1 and fig-4 only on contact-6 (#63, #66), not at full size.
-- Other Kaava blocks (s2–s5) judged from the packet source plus contact-1, not opened at full size.
-- Kaava blocks align at `=`, run principle → symbolic → substitution → result, no row clipped, units upright with thin spaces, decimal comma, `\cdot`, colon for division.
+- Ticks, shortened tick names and "Hyväksytään myös" lists, all five tasks, 390 px (element crops of the built page); at 1280 px the lists and the ticks of tasks 1–2.
+- All 40 shortened names match the start of a tick in their task; the italics set them apart well.
+- Figures 1–6 at 390 px: clear, unclipped.
+- Stock captures: contact-1, fig-1…6-390 (composite). Remaining stock captures not opened.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 2 · Finnish 4 · accessibility 2
