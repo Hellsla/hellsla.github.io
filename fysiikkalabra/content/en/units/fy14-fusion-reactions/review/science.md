@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 75e2971a50c0b7bf
+CONTENT-HASH: 0c41f4bc104c452f
 
 ## Blocking
 None. Both items of the previous report are resolved.
@@ -8,7 +8,8 @@ None. Both items of the previous report are resolved.
 
 ## Polish
 - `lab-vs-sun`, criterion 2 still says "magnetic fields for a short time", while the model speaks of the time the plasma keeps its *energy*.
-- "A million times thinner than air" does not say whether mass or number density is meant (audit B8, open).
+- `lab-vs-sun`, model answer: "250 000 times fewer particles than air" leaves out "in each cubic metre", which unit.md and the check feedback have.
+- The 250 000 counts ions only (as in fy14-plasma); with electrons included it is about 125 000. The text says "particles".
 
 ## Checked
 - Recheck of the uncommitted fixes in inquiry.json and teacher.md; the rest of the delta since f811d9ee was judged in the previous report and has not changed.
@@ -16,3 +17,6 @@ None. Both items of the previous report are resolved.
 - "Some of these nuclei tunnel" to about 3 fm, then the strong force wins: agrees with the theory text and the figure.
 - The rendered page was not opened.
 - Merge delta (3f43e997) against the version passed above (b32661c1b1cb74aa): only "your notes" became "your notebook" in the reflection line of one inquiry.json prompt; no physics, number, option or answer changes.
+- Delta 42feddc1..HEAD (C5). Air 2.5e25 molecules per cubic metre / 1.0e20 ions = 2.5e5: right, and it agrees with fy14-plasma.
+- D-T plasma, 1.0e20 x 2.5 u = 4.2e-7 kg/m3 = 4.2e-10 g/cm3: the table's 4e-10 is right. Sun's core / plasma = 3.6e11, "more than a hundred billion": right.
+- The earlier Polish item on "a million times thinner" (audit B8) is resolved: no student text has it any more.

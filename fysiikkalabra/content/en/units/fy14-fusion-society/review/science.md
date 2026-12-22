@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 221c50d4f3afe932
+CONTENT-HASH: 855182d4d2bf468c
 
 ## Blocking
 None.
 
 ## Polish
 - Outside the delta, still open: "fades within about 100 years" does not name low-activation materials as its condition (audit D7), and spent fuel's long-lived part is named only as fission products, not actinides (audit D8).
+- Worked example: the substitution now shows 3.375 · 10^14 J/kg, but the answer is 3.37 · 10^14. A student who rounds the shown value gets 3.38. The answer is right from unrounded values (3.3747); the example should say so, or keep more digits. New with C3.
 
 ## Checked
 - Delta review of commit 902f2b15 (WEST record, ITER figures). Changed: one feedback on the meaning of $Q$, and a source.
@@ -14,3 +15,5 @@ None.
 - The sorting item with 1337 s (12 February 2025) is dated, and its feedback already says that a record stays a result "even if a later machine beats it". Its answer holds.
 - Fix review (working tree after commit 2206b2a3): `unit.json` source title now ties the world record to the 4.6 GJ, not to the duration, as CEA's release does (page opened again). The earlier Polish item on it is resolved.
 - Merge delta (3f43e997) against the version passed above (f902faab27f2435f): only "your notes" became "your notebook" in the reflection line of one inquiry.json prompt; no physics, number, option or answer changes.
+- Delta 42feddc1..HEAD (C3). 2.820e-12 / 8.355e-27 = 3.3752e14, shown as 3.375e14: right. Ratio 3.375e14 / 4.64e7 = 7.27e6: right.
+- From the given data without rounding, 17.6 x 1.602e-13 / (5.030 x 1.661e-27) = 3.3747e14, so the final 3.37e14 is right.

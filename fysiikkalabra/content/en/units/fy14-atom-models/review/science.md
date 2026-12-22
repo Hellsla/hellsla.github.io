@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 831efd2b55b053fa
+CONTENT-HASH: 78a054c0ea3a0bab
 
 ## Blocking
 None.
@@ -14,3 +14,4 @@ Delta f811d9ee..HEAD.
 - Visible photon 1.7–3.3 eV (750 and 380 nm); 1240/656.3 = 1.889 eV is inside it, at the red end.
 - Gold ratio 144 pm / 7 fm ≈ 20 000 now agrees with the nucleus unit's range.
 - Outside the delta, still open from the audit: A7 (absorption "only if exactly the difference" leaves out ionisation).
+- Delta 42feddc1..HEAD (C2). `check` question 1 now says "from a platinum reflector", as unit.md, the feedbacks and teacher.md do. The correct option and the three distractors are unaffected.
