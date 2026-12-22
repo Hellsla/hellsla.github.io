@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 0cc5e8344a5571e0
+CONTENT-HASH: fe56295905fab97f
 
 ## Blocking
 None.
 
 ## Polish
-- Step 7 still checks only the units, not the size.
+- Carried from the previous report, not re-examined: step 7 checks only the units, not the size.
 
 ## Checked
-- Recomputed with own code from λ fixed per picture: all 24 hand tests, 1800 rows and every error value; no deviation. Smallest gap 5.9 %.
-- Pictures against the template: crests at 0.5, 2.0, 3.5 m (λ = 1.5 m); 0.5, 2.5 m (2.0 m); 0.5, 3.0 m (2.5 m). All crests lie on grid lines.
-- Speeds 1.7–20 m/s and frequencies 0.8–8 Hz are possible for a rope.
-- Split equations v = fλ, f = v/λ right in all three languages; `puolikas`, `jaettu`, `kerrottu` match their feedback.
+- Delta review on alt text only: commit d8086b3a3f changes `kuva_alt` in fi, en and fi-easy and nothing else. Formulas, answers and feedback were judged in the previous PASS and not recomputed here.
+- Alt text against the pictures, viewed: crests at 0.5, 2.0 and 3.5 m (`valokuva`); 0.5 and 2.5 m (`-b`); 0.5 and 3.0 m (`-c`); crest height 4 cm in each. All match, for all six variants (`nopeus*`, `taajuus*`), and every crest inside 0–4 m is listed.
+- Axes and units (y in cm, x in m) match the pictures.
+- Only crest positions and height are given: no wavelength is named.
+- fi, en and fi-easy give the same numbers in every variant.

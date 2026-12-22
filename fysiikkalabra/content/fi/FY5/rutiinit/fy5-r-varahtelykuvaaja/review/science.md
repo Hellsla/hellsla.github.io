@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 36db19e84447a3ce
+CONTENT-HASH: d04bc63d35cbd192
 
 ## Blocking
 None.
 
 ## Polish
-- `kuvaaja-c` (T = 1600 ms): the curve ends at 1980 ms, just before the second crest (2000 ms), so "huipusta seuraavaan huippuun" cannot quite be read there. The zero crossings at 0 and 1600 ms give T exactly. Extending the curve to 2000 ms, or naming the zero crossings, would help.
+- Carried from the previous report, not re-examined: in `kuvaaja-c` (T = 1600 ms) the curve ends at 1980 ms, just before the second crest (2000 ms), so "huipusta seuraavaan huippuun" cannot quite be read there; the zero crossings at 0 and 1600 ms give T.
+- The fi-easy alt text no longer says that the curve is wave-shaped; fi and en do ("siniaalto", "a sine wave").
 
 ## Checked
-- Round-1 Blocking 1 fixed: horizontal, frictionless surface stated in every variant and language, so the spring is unstretched at equilibrium and F = kA is the greatest spring force.
-- Round-1 Blocking 2 fixed: the check now compares the force with the force for a one-metre stretch.
-- Recomputed with own code from A and T fixed per picture: all 24 hand tests, 1800 rows and every error value; no deviation. Smallest gap 48 %.
-- Pictures against the template: A = 4.0, 3.0, 5.0 cm; T = 800, 1200, 1600 ms. Both can be read from the grid. The ms → s conversion in each `massa` variant matches its picture. No decimal separator is left in the pictures.
-- m = kT²/(4π²) and the feedback texts are right.
+- Delta review on alt text only: commit d8086b3a3f changes `kuva_alt` in fi, en and fi-easy and nothing else. Formulas, answers and feedback were judged in the previous PASS and not recomputed here.
+- Alt text against the pictures, viewed: `kuvaaja` 0, 4 cm at 200, 0 at 400, −4 cm at 600, 0 at 800 ms; `-b` 0, 3 cm at 300, 0 at 600, −3 cm at 900, 0 at 1200 ms; `-c` 0, 5 cm at 400, 0 at 800, −5 cm at 1200, 0 at 1600 ms. All match, for all six variants (`voima*`, `massa*`).
+- Axes and units (x in cm, t in ms) match the pictures.
+- Only points on the curve are given: no period or amplitude is named, and ms → s is left to the student.
+- fi, en and fi-easy give the same numbers in every variant.

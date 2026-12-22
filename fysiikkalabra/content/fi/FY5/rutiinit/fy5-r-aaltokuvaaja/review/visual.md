@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 0cc5e8344a5571e0
+CONTENT-HASH: fe56295905fab97f
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] content/fi kuva_alt — "Harjat, korkeudella 4 cm, ovat kohdissa …" is slightly stiff — "Harjat ovat 4 cm:n korkeudella kohdissa …".
 
 ## Checked
-- Delta review; 360 px captures with solution open (shots2): all 17 captures; zoom of the unit box. Old Blocking fixed: no lone period after the unit check, v = fλ and f = v/λ are separate.
+- Delta review of the invisible kuva_alt text only (d8086b3a3f; fi, en, fi-easy, all six variants): language, punctuation, decimal marks, units, minus signs. No captures opened: nothing visible changed.

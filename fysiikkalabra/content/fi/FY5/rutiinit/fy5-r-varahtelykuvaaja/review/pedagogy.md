@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 36db19e84447a3ce
+CONTENT-HASH: d04bc63d35cbd192
 
 ## Blocking
 - None.
 
 ## Polish
-- kuva_alt (fi, en, fi-easy) is the same for all three graphs and gives neither amplitude nor period, so a student who cannot see the graph cannot solve the task. State the crest values and times, without naming A or T.
 - massa check (stiffer spring, larger mass) does not test the obtained number.
 - 1,2 s graph: the solution's crest-to-crest reading falls between gridlines (300, 1500 ms); zero to zero is easier.
+- fi-easy kuva_alt does not say the curve is wave-shaped; "Käyrä on aaltomainen." would help.
 
 ## Checked
-Round 1 Blocking fixed: the time axis is in ms with no decimals, and the voima reasonableness step now compares force with force. Three graphs (amplitudes 3, 4, 5 cm; periods 1,2, 0,8, 1,6 s) are legible at 360 px, needed to answer and match their solutions; the ms to s conversion is shown; fi, en, fi-easy.
+Delta on kuva_alt (fi, en, fi-easy): each variant gives zeros, crest and trough with times, matching its graph (3, 4, 5 cm; 1,2, 0,8, 1,6 s), so the task is solvable without seeing it. Period and amplitude are not named; the student must still pick the full cycle. fi-easy wording is clear. Earlier Polish on kuva_alt is resolved.
