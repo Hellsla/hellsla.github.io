@@ -1,18 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: d5c5a49b83609eaf
+CONTENT-HASH: 307e67f5fe66db79
 
 ## Blocking
 
 ## Polish
-- [Minor] Simulation lead text (sim-390, sim-1280): "Kärry ajaa suoralla radalla" but the picture now shows a toy car (auto) on a road; align the word (e.g. "Auto ajaa suoralla tiellä") or keep, as the sim is drawn like a cart in the other figures (fig-6 "sama kärry"). Optional.
-- [Minor] Ennuste 1 option figures are 274 px wide at 390 px, so tick numbers are small (carried).
-- [Minor] Ennuste 1 at 1280 px: options 3 and 4 start their figures at different heights (shared component, carried).
+- [Minor] lesson.md, Esimerkki 1 vaihe 2 (example-390-1) — "vajaat $0{,}1\,\text{AU}$ pienempi" reads slightly oddly with a decimal below one — "Siksi todellinen etäisyys on hieman alle $0{,}1\,\text{AU}$ pienempi kuin mallin arvo."
+- [Minor] lesson.md, Nopeus kuvaajasta (stage-selita-390-2, theory-1280-2) — for science: the box "Keskivauhti" shows $v = \Delta s / \Delta t$, while the text below now gives keskivauhti as $|\Delta s| : \Delta t$; a student may see two definitions — if the science review agrees, say after the box that the two are equal when $v > 0$.
+- [Minor] Simulation lead (sim-390) — "Kärry ajaa suoralla radalla", but the picture shows a car on a road (carried) — "Auto ajaa suoralla tiellä vakionopeudella."
 
 ## Checked
-- Delta: the sim.js redraw only (scenery, road in depth, marker posts, car). Opened fy1-5-sim-390 and fy1-5-sim-1280.
-- Track, ruler, graph box, axes with units, readout (LaTeX), sliders, buttons and speed select all legible, nothing clipped or overlapping; marker posts line up with the ruler ticks; the flag and the blue velocity arrow are visible; the orange car matches the orange graph point and the colour convention.
-- Closed boxes Käyttöohje, Mallin oletukset, Laskennan selitys intact at 390 px; no horizontal overflow.
-- Figures and the rest of the page were not changed by the diff and were not re-opened.
+- stage-selita-390-1..3 and theory-1280-1..2: changed theory sentences, formula boxes, graph; layout intact, nothing clipped.
+- example-390-1..2: changed Periaate step, aligned calculation chains.
+- sim-390, sim-t50-390, sim-t100-1280: readouts and slope fraction with decimal comma in LaTeX; car, ruler, graph legible.
+- Tiivistelmä change: judged from the diff only (box closed in the captures opened); Finnish is correct.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4

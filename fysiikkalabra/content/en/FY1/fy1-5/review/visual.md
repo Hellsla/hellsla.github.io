@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 6cb35050ad218c45
+CONTENT-HASH: 60ea437d121ed4a8
 
 ## Blocking
 
 ## Polish
-- [Minor] sim lead text (sim-390 caption) — still says "A trolley moves along a straight track", but the sim now draws a toy car; call it "A toy car" for consistency with the picture.
-- [Minor] sim-390 — the wind-up key behind the car reads as two small circles at 366 px; decorative only, nothing to fix unless it distracts.
-- [Minor] sim captures show the start state only (t = 0); the speed streaks and the turning wheels while running were not seen in a capture.
+- [Minor] theory "Speed from a graph" and Summary bullet 3 — for science: the text now gives average speed as $|\Delta s| : \Delta t$, but the box labelled "Average speed" just above shows $v = \dfrac{\Delta s}{\Delta t}$, and the Summary calls the slope $\Delta s : \Delta t$ "the speed" — a reader may see two definitions — consider saying there that this holds when $\Delta s > 0$.
+- [Minor] sim lead text (sim-390) — "A trolley moves along a straight track", but the picture is a toy car on a road — "A toy car moves along a straight road".
 
 ## Checked
-- Delta: the simulation's redrawn scene (sky, hills, trees, road, marker posts, toy car, velocity arrow, graph box moved down).
-- Opened fy1-5-sim-390 and fy1-5-sim-1280. Captures were taken at 16:51, after the last sim.js change (16:26 / commit 16:28), so they show the new drawing; the English page's hash (6cb35050ad218c45) matches the packet and the screenshot stamp.
-- Ruler numbers, the s (m) and t (s) axis titles, graph ticks and the readout are intact and legible; no clipping or overlap; the graph box fits under the ruler; the velocity arrow is blue and the car orange (convention kept); the arrow sits above the car and does not collide with the flag at s0 = 0.
-- Labels and readout are LaTeX with units; the controls and closed boxes are unchanged. The rest of the page is untouched by the diff.
+- Delta. Opened sim-390, sim-t100-390, sim-t50-1280, exp-koe-1-390-1: decimal points now on readout and slider labels, no clipping.
+- Opened theory-1280-1/2, stage-selita-390-1/2/3, example-390-1, contact-3: changed sentences render cleanly; layout, graph and figure placement intact.
+- Summary (closed box, changed bullet): captured it open at 390 px from preview/en/fy1-5.html; renders correctly.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 5 · accessibility 4

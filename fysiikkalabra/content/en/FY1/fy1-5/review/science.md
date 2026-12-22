@@ -1,21 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 6cb35050ad218c45
+CONTENT-HASH: 60ea437d121ed4a8
 
 ## Blocking
 
 ## Polish
-- inquiry.json `aineisto` correct-option feedback — the speed is read from two raw points (1.0 s and 5.0 s, 0.475 m/s), while the task asks the student to fit a line and read it from the line (guardrail "Fits": read the slope from the fitted line). The least-squares line gives 0.49 m/s and 0.44 m, so "about 0.5 m/s" still holds — say "from two points on the fitted line, e.g. at 1.0 s and 5.0 s".
-- lesson.md Worked example / inquiry.json hook — s0 = 119.0 AU (Burlaga et al. 2019) differs from the 119.7 AU in the course scope note and possibly in fy1-2's model. 119.0 AU is the published crossing distance, so it is not an error here, but the difference between chapters should be explained or made the same (guardrail "Numbers agree between chapters").
-- inquiry.json `siirto` solution — "two significant figures as in the time 45 s": 120 m is the weaker datum. The answer 390 m is fine, but the reason given is shaky.
+- lesson.md:52 — "In the examples of this chapter the object moves in the positive direction" does not hold for the stop-and-think at lesson.md:42, where the walker moves with v = −2.0 m/s — write "In most examples of this chapter" or name the exception.
+- lesson.md:55 and 184 — "the slope is the speed" holds as such only when v > 0; the theory at line 39 gives the speed as |v| — add "when v > 0" in the summary, as its second bullet already does.
+- inquiry.json `aineisto` (feedback of the correct option) — the slope is taken from the raw points at 1.0 s and 5.0 s, although the task asks for the fitted line — read two points on the line, e.g. (0 s; 0.44 m) and (5.0 s; 2.9 m), which gives 0.49 m/s ≈ 0.5 m/s.
 
 ## Checked
-- Recomputed in one script: 2922 days, 1 325 462 km/day, 0.0088602 AU/day, 144.89 AU ≈ 2.17·10^10 km, 142.56 AU for 15 Feb 2026, and the reasonableness check (3.16 AU/yr).
-- The claim about the Sun's gravity: the energy method gives Δv ≈ −87 m/s over 119→145 AU, which matches "about 0.1 km/s".
-- The comparison between distance from Earth and distance from the Sun (±~1 AU over the year) is stated correctly, and the 0.5 AU difference is not over-interpreted.
-- Stop-and-think items (18 m; slope −2.0 m/s, |v| = 2.0 m/s; parallel lines), unit examples (72 km/h → 20 m/s, 90 km/h → 25 m/s), the misconception (10 m, 14 m) and the exit ticket (30 km; 10 m): all correct.
-- The (t, s) graph figure measured from its pixels: both lines have v = 3 m/s, s0 = 5 m, the triangle is Δt = 2 s and Δs = 6 m. It is to scale as its label says. The motion diagram has equal gaps.
-- Predictions 1–2, the Find-the-error item and checks 1–3: in each, exactly one option is correct, and every distractor's feedback is correct (14 m, 23 m against 33 m, horizontal line = at rest).
-- Numeric tasks: siirto 390 m (mistakes 1092, 270) and tarkistus-2 s0 = 4.0 m (mistakes 7, 3) check out.
-- Experiments koe-1 and koe-2: s0 and v are locked and only t varies. Values at 2/4/8 s stay inside the track (≤ 22 m of 60 m). simState gives `s` and `ds` = v·t. The quotients in the feedback and the model answer (5.0, 3.5, 2.0 m/s) are correct.
-- sim.js implements s = s0 + vt. The slope readout is (pos(6) − pos(2))/4 s = v. The model box states its limits (no acceleration, positive direction only). It shows no s/t ratio, so the pattern is the student's own to find.
-- Scope: s = s0 + vt and a linear model only. Negative slope and |v| are handled as a fair FY1 simplification (C).
+- All lesson, inquiry and exit-ticket numbers recomputed in one script with own formulas: all agree.
+- Worked example: 2922 days, 0.0088602 AU/day, 144.89 AU, 2.17·10^10 km; 15 February 2026 gives 142.56 AU, 0.49 AU below the JPL value.
+- Solar deceleration integrated from 119 AU over 8 years (radial): 0.087 km/s and 0.078 AU, as the text states.
+- Voyager source values were compared with the course scope notes only, not looked up; the 119.0 AU (Burlaga) differs from the notes' 119.7 AU (NASA/JPL) and is cited.
+- Example data: least squares 0.49 m/s and 0.44 m; the s : t ratios decrease as stated.
+- Simulation run in the built English page at eight settings, including both experiments' 2, 4 and 8 s and the extreme 10 m, 5 m/s, 10 s: s, Δs and the slope are right and stay in range.
+- Experiments 1 and 2 lock s0 and v, vary only t, and simState gives the measured keys.
+- Choices: exactly one correct option each, distractors wrong, feedback physics right; numeric mistakes 1092, 270, 7 and 3 reproduce.
+- Graph figure coordinates are to scale (3 m/s, s0 = 5 m, triangle 2 s and 6 m); motion diagram gaps equal; the four option figures match their texts.
+- Scope: only s = s0 + vt; no later-course physics needed.
