@@ -328,7 +328,7 @@ The tightest lessons are 1, 10 and 15; a student who falls behind skips the opti
 
 No grading weights, grade scales or rubric levels are set; this section only gives criteria and where evidence appears **[Q8]**.
 Format: "What good evidence looks like" statements, answered by the student as *yes / not yet* in a short self-assessment after
-lessons 5, 9 and 12 and at the end.
+lessons 12, 14 and 16.
 
 | Dimension (application) | What the student can point to | Evidence and where |
 |---|---|---|
