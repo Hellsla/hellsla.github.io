@@ -9,7 +9,7 @@
 ## Ydinajatus
 
 ### Valo irrottaa elektroneja metallista
-Kun negatiivisesti varattua sinkkilevyä valaistaan riittävän lyhytaaltoisella ultraviolettisäteilyllä, levy menettää varauksensa nopeasti: säteily irrottaa levyn pinnasta elektroneja. Ilmiötä sanotaan **valosähköiseksi ilmiöksi**. Metallissa on paljon elektroneja, jotka liikkuvat vapaasti metallin sisällä mutta eivät pääse itsestään sen pinnan läpi. Pienintä energiaa, jolla elektroni saadaan irti metallista, sanotaan **irrotustyöksi** $W$. Se riippuu metallista: natriumilla se on noin $2{,}3\,\text{eV}$ ja sinkillä noin $4{,}3\,\text{eV}$. Yksikkö elektronivoltti esitellään tämän luvun lopussa.
+Kun negatiivisesti varattua sinkkilevyä valaistaan riittävän lyhytaaltoisella ultraviolettisäteilyllä, levy menettää varauksensa nopeasti: säteily irrottaa levyn pinnasta elektroneja. Ilmiötä sanotaan **valosähköiseksi ilmiöksi**. Metallissa on paljon elektroneja, jotka liikkuvat vapaasti metallin sisällä mutta eivät pääse itsestään sen pinnan läpi. Pienintä energiaa, jolla elektroni saadaan irti metallista, sanotaan **irrotustyöksi** $W$. Se riippuu metallista: natriumilla se on noin $2{,}4\,\text{eV}$ ja sinkillä noin $4{,}3\,\text{eV}$. Yksikkö elektronivoltti esitellään tämän luvun lopussa.
 
 <svg data-fig="ilmio" viewBox="0 0 600 340" role="img" aria-label="Kaavakuva, ei mittakaavassa: vaakasuora sinkkilevy kuvan alareunassa. Vasemmalla levylle osuu neljä punaisen valon fotonia, aallonpituus 650 nanometriä, aaltoviivanuolina, joissa on merkintä hf. Levystä ei irtoa yhtään elektronia. Oikealla levylle osuu vain kaksi ultraviolettivalon fotonia, aallonpituus 254 nanometriä, ja kummankin osumakohdasta lähtee sininen elektroni e miinus, jolla on nopeusnuoli v viivalla ylhäällä ylös ja oikealle. Pystysuora katkoviiva erottaa tilanteet." style="max-width:100%;font-size:24px">
   <image href="pics/fy8/fy8-1-ilmio.webp" x="2.5" y="1.2" width="594.1" height="346.5" preserveAspectRatio="none"/>
@@ -183,9 +183,9 @@ missä $hf$ on fotonin energia, $W$ metallin irrotustyö ja $E_\text{k,max}$ irt
 Kun yhtälö kirjoitetaan muotoon $E_\text{k,max} = hf - W$, se on suoran yhtälö: suurin liike-energia kasvaa tasaisesti taajuuden mukana, ja suoran kulmakerroin on Planckin vakio $h$ kaikille metalleille. Eri metallien suorat ovat siksi yhdensuuntaiset, ja ne alkavat vaaka-akselilta kunkin metallin rajataajuudelta. Robert Millikan mittasi tällaisia suoria vuonna 1916 ja sai kulmakertoimesta Planckin vakion. Valon intensiteetti ei esiinny yhtälössä lainkaan.
 
 ```pysahdy
-Natriumin irrotustyö on $2{,}3\,\text{eV}$. Fotonin energia kasvaa $3{,}0\,\text{eV}$:sta $6{,}0\,\text{eV}$:iin. Kaksinkertaistuuko elektronien suurin liike-energia?
+Natriumin irrotustyö on $2{,}4\,\text{eV}$. Fotonin energia kasvaa $3{,}0\,\text{eV}$:sta $6{,}0\,\text{eV}$:iin. Kaksinkertaistuuko elektronien suurin liike-energia?
 ---
-Ei. Yhtälöstä $E_\text{k,max} = hf - W$ saadaan ensin $3{,}0\,\text{eV} - 2{,}3\,\text{eV} = 0{,}7\,\text{eV}$ ja sitten $6{,}0\,\text{eV} - 2{,}3\,\text{eV} = 3{,}7\,\text{eV}$. Irrotustyö vähennetään kummassakin, joten liike-energia kasvaa yli viisinkertaiseksi.
+Ei. Yhtälöstä $E_\text{k,max} = hf - W$ saadaan ensin $3{,}0\,\text{eV} - 2{,}4\,\text{eV} = 0{,}6\,\text{eV}$ ja sitten $6{,}0\,\text{eV} - 2{,}4\,\text{eV} = 3{,}6\,\text{eV}$. Irrotustyö vähennetään kummassakin, joten liike-energia kasvaa yli viisinkertaiseksi.
 ```
 
 ### Sinkki tarvitsee lyhytaaltoista ultraviolettia

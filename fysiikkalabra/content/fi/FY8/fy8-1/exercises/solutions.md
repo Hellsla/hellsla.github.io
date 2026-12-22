@@ -387,7 +387,7 @@ k &= 4{,}133 \cdot 10^{-15}\,\tfrac{\text{eV}}{\text{Hz}} \\
 &\cdot 1{,}602 \cdot 10^{-19}\,\text{J}\,\text{s} \\
 &= 6{,}62 \cdot 10^{-34}\,\text{J}\,\text{s}
 \end{aligned}
-$$, kuten on. Rajataajuus on pienempi kuin kumpikin mittaustaajuus, kuten pitää, koska kummallakin taajuudella elektroneja irtosi. Irrotustyö on $W = h f_0 \approx 2{,}3\,\text{eV}$, joten metalli voi olla natriumia.
+$$, kuten on. Rajataajuus on pienempi kuin kumpikin mittaustaajuus, kuten pitää, koska kummallakin taajuudella elektroneja irtosi. Irrotustyö on $W = h f_0 \approx 2{,}29\,\text{eV}$, joten metalli voi olla kaliumia.
 
 ## fy8-1-L3-04
 **Annettu:** $\lambda = 400\,\text{nm}$, $P_1 = 1{,}0\,\text{mW}$, $P_2 = 2{,}0\,\text{mW}$, kyllästysvirrat taulukosta $I_1 = 0{,}30\,\mu\text{A}$ ja $I_2 = 0{,}60\,\mu\text{A}$, virta on nolla jännitteellä $U = -0{,}80\,\text{V}$ ja sen alapuolella; $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^8\,\text{m/s}$, $e = 1{,}602 \cdot 10^{-19}\,\text{C}$

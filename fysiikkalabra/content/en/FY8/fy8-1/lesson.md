@@ -9,7 +9,7 @@
 ## Key idea
 
 ### Light releases electrons from a metal
-When a negatively charged zinc plate is illuminated with ultraviolet radiation of short enough wavelength, the plate quickly loses its charge: the radiation releases electrons from the surface of the plate. This phenomenon is called the **photoelectric effect**. A metal contains many electrons that move freely inside it but cannot leave through its surface on their own. The smallest energy needed to release an electron from a metal is called the **work function** $W$. It depends on the metal: for sodium it is about $2.3\,\text{eV}$ and for zinc about $4.3\,\text{eV}$. The unit electronvolt is introduced at the end of this chapter.
+When a negatively charged zinc plate is illuminated with ultraviolet radiation of short enough wavelength, the plate quickly loses its charge: the radiation releases electrons from the surface of the plate. This phenomenon is called the **photoelectric effect**. A metal contains many electrons that move freely inside it but cannot leave through its surface on their own. The smallest energy needed to release an electron from a metal is called the **work function** $W$. It depends on the metal: for sodium it is about $2.4\,\text{eV}$ and for zinc about $4.3\,\text{eV}$. The unit electronvolt is introduced at the end of this chapter.
 
 <svg data-fig="ilmio" viewBox="0 0 600 340" role="img" aria-label="Schematic figure, not to scale: a horizontal zinc plate at the bottom of the figure. On the left, four photons of red light, wavelength 650 nanometres, hit the plate, drawn as wavy arrows labelled hf. No electrons are released from the plate. On the right, only two photons of ultraviolet light, wavelength 254 nanometres, hit the plate, and from the point of impact of each one a blue electron, e minus, leaves with a velocity arrow, v with a bar above it, pointing up and to the right. A vertical dashed line separates the two situations." style="max-width:100%;font-size:24px">
   <image href="pics/fy8/fy8-1-ilmio.webp" x="2.5" y="1.2" width="594.1" height="346.5" preserveAspectRatio="none"/>
@@ -183,9 +183,9 @@ where $hf$ is the photon energy, $W$ is the work function of the metal and $E_\t
 When the equation is written in the form $E_\text{k,max} = hf - W$, it is the equation of a straight line: the maximum kinetic energy grows steadily with the frequency, and the slope of the line is the Planck constant $h$ for all metals. The lines of different metals are therefore parallel, and each starts on the horizontal axis at the threshold frequency of its metal. Robert Millikan measured such lines in 1916 and obtained the Planck constant from the slope. The intensity of the light does not appear in the equation at all.
 
 ```pysahdy
-The work function of sodium is $2.3\,\text{eV}$. The energy of a photon increases from $3.0\,\text{eV}$ to $6.0\,\text{eV}$. Does the maximum kinetic energy of the electrons double?
+The work function of sodium is $2.4\,\text{eV}$. The energy of a photon increases from $3.0\,\text{eV}$ to $6.0\,\text{eV}$. Does the maximum kinetic energy of the electrons double?
 ---
-No. From $E_\text{k,max} = hf - W$ we first get $3.0\,\text{eV} - 2.3\,\text{eV} = 0.7\,\text{eV}$ and then $6.0\,\text{eV} - 2.3\,\text{eV} = 3.7\,\text{eV}$. The work function is subtracted in both cases, so the kinetic energy grows to more than five times as large.
+No. From $E_\text{k,max} = hf - W$ we first get $3.0\,\text{eV} - 2.4\,\text{eV} = 0.6\,\text{eV}$ and then $6.0\,\text{eV} - 2.4\,\text{eV} = 3.6\,\text{eV}$. The work function is subtracted in both cases, so the kinetic energy grows to more than five times as large.
 ```
 
 ### Zinc needs short-wavelength ultraviolet

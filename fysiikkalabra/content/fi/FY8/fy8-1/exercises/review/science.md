@@ -1,19 +1,19 @@
-VERDICT: PASS
-CONTENT-HASH: 71e5a2e80bf99d92
-SCOPE: delta added-exercise from 30e34ca50690ea4b base 80871a5bf658
+VERDICT: FAIL
+CONTENT-HASH: 8e5d10611fde3e12
 
 ## Blocking
+- exercises/solutions.md:390 (fy8-1-L3-03, Järkevyys) — A: the text says "$W = hf_0 \approx 2{,}3\,\text{eV}$, joten metalli voi olla natriumia". The data give W = 2,29 eV. The set now gives sodium 2,36 eV (L1-08, L2-04, L3-01, L3-02) and potassium 2,29 eV (L1-07, L3-05), so the value points to potassium. — Write "$W = hf_0 \approx 2{,}29\,\text{eV}$, joten metalli voi olla kaliumia".
 
 ## Polish
-- exercises/solutions.md (L2-11, Järkevyys) — "Todellinen auringonvalo sisältää kaikkia aallonpituuksia" could add that most of the 700 W/m² is visible and near-infrared light with photons of 1–3 eV, so the one-wavelength model does not shift the order of magnitude. Optional.
-- Earlier polish items (L1-10 Kaava row, the L3-03 symbol, the ±10 nm reading in L2-10, the source of 544 nm, the answers.py comment) are still open. They were not part of this change.
+- exercises/solutions.md:534 (L2-10) — the simulation's sodium value 2,3 eV and limit 539 nm now stand beside the theory's 525 nm without an explanation. — Add "simulaation irrotustyö on hieman pienempi kuin taulukon $2{,}36\,\text{eV}$".
 
 ## Checked
-- Hash 71e5a2e80bf99d92 at the start and the end. The delta is only `fy8-1-L2-11`. The task uses E = hc/λ and P = NE, which the lesson teaches, so it is in scope.
-- Own recompute: E = 3,61·10⁻¹⁹ J (2,25 eV) and N = 1,94·10²¹ s⁻¹. The mantissa is 1,9 < 3, so the answer is 10²¹. The choice marked correct is right.
-- Defensible range: 600 W with 500 nm gives 1,51·10²¹ and 800 W with 600 nm gives 2,42·10²¹. Both round to 10²¹, the same as the reference estimate. The head estimate of 2·10²¹ also rounds to 10²¹.
-- Wrong choices: energy left in eV gives 700/2,25 = 3,1·10² (mantissa 3,1 ≥ 3, so 10³ ✓). Per cm² gives 1,94·10¹⁷ (10¹⁷ ✓). Using λ = 550·10⁻⁶ m gives 1,94·10²⁴ (10²⁴ ✓). Each feedback names its error correctly.
-- Reason feedbacks: the units argument (W·J against s⁻¹) is right, and so are the 3·10² and 1,9·10²¹ values.
-- The comparison "3 mmol fotoneja sekunnissa" is right: 1,94·10²¹/N_A = 3,2·10⁻³ mol.
-- The solution is complete: symbols first, conversions, substitution, rounding reason, and a range check.
-- The answers.py guard `_oom_fy8_1_L2_11` runs without an assertion error and matches my values.
+- Hash 8e5d10611fde3e12 at the start and the end. The changed tasks were recomputed in one script with my own formulas, beside answers.py and the stored answers; all agree.
+- L1-05: 5,00 − 4,34 = 0,66 eV. L1-07: f₀ = 5,537·10¹⁴ Hz, λ₀ = 541,5 nm (541 ✓).
+- L2-03: 5,586 − 3,66 = 1,926 eV (1,93 ✓). L2-04: 4,133 − 1,77 = 2,363 eV (2,36 ✓), which matches sodium.
+- L3-01: E_k = 1,895·10⁻¹⁹ J = 1,18 eV, v = 6,450·10⁵ m/s, 0,22 % of c. L3-02: 3,781·10⁷ s = 437,6 d (440 ✓).
+- L3-05: photons 2,64, 2,00 and 3,40 eV against W = 2,29 eV, so A and C release electrons; I = 1,810 µA, U_s = 1,107 V (1,11 ✓).
+- Comparisons: sodium λ₀ = 525 nm. Potassium has the smaller W and the longer limit, and caesium (579 nm) the longest; the reversed sentence in L1-07 is right.
+- L1-08: 3,40 > 2,36 > 1,91 eV, so the reasoning holds.
+- The visible range 1,7–3,3 eV agrees with the other chapters.
+- No old work function (2,28; 4,31; 3,68) or 544 nm is left in the set.

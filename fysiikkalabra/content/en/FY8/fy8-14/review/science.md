@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 1df8e8ce2166a8e6
+CONTENT-HASH: 75c7f25401f27e18
 
 ## Blocking
+- none
 
 ## Polish
-- inquiry.json:88 (and :191, `johtopaatos`), "after $20$ it was $1.0\,\text{cm}$": as reported last round, in the model (5, 4) and (6, −1) cm tie at N = 20, so the centroid rule alone does not decide this value. The conclusion still holds. Fix: call it a tie, or leave the N = 20 value out.
-- lessons/FY8/fy8-14/lesson-answers.py:160: the comment still gives medians of 3,8 cm (N = 10) and 1,8 cm (N = 20) over seeds 1–100. I found 3,2 and 1,4 cm last round. Students never see this comment.
+- none
 
 ## Checked
-- The diff is one feedback sentence (inquiry.json:88). It now backs "even with large values of $N$ only about a third" with N = 200, $32\,\%$, where before it cited N = 10 and 20 (30 % and 20 %), which are not large N. The example now supports the claim and no longer contradicts it.
-- I recomputed with lesson-answers.py `pet_stats` for koe-1, one tumour, seed as in the sim. N = 200 gives osuus 32,0 % and virhe 0 cm (N = 1000: 28,4 %, 0 cm), so the cited value is right and "about a third" holds.
-- The other numbers in the sentence (4,1 cm, 1,0 cm, 1,0 cm, 0 cm) did not change and match the model. Last round Playwright showed that `simState` matches these Python values.
-- The sentence matches the distractor feedback at :96 and the `johtopaatos` model answer at :191, which also say "about a third" for large N.
-- `ennuste-2` still has exactly one correct option.
-- The content hash was 1df8e8ce2166a8e6 at the start and at the end.
+- Half-value example (8.0 cm against 5.0 + 3.0 cm): ratio 3.59
+- Transfer 772.0 MBq and its mistake 116.6
+- Annihilation photon 511 keV, 1.2355e20 Hz; time-of-flight offset 6.0 cm
+- Tc-99m 6.3 % after 24 h; Am-241 loses about 2 % in 10 a (433 and 432 a agree at this precision)
+- Experiment values N = 10, 20, 50, 200: errors 4.1, 1.0, 1.0, 0 cm and 32 %, rerun with the lesson's own lesson-answers.py model, not an independent one
+- X-ray, PET, radiotherapy and thickness-gauge pictures viewed: mechanisms right
+- Options, feedback, model answers; sim.js read, not run in a browser

@@ -1,21 +1,19 @@
-VERDICT: PASS
-CONTENT-HASH: 5917c15ffaa7284e
+VERDICT: FAIL
+CONTENT-HASH: a7ab505ff06118f4
 
 ## Blocking
+- lesson.md:12 — A (consistency): "natriumilla se on noin $2{,}3\,\text{eV}$" contradicts the new value 2,36 eV used everywhere else in the lesson (2,36 rounds to 2,4, and 2,3 eV would give λ₀ = 539 nm, not 525 nm) — write $2{,}4\,\text{eV}$ or $2{,}36\,\text{eV}$. The glossary entry *irrotustyö* (glossary.json, "noin $2{,}3$") needs the same change.
+- lesson.md:186–188 — A (consistency): the pysähdy box gives sodium $W = 2{,}3\,\text{eV}$, the old value, while the example, simulation and exit ticket use 2,36 eV — use $2{,}4\,\text{eV}$: $3{,}0 - 2{,}4 = 0{,}6\,\text{eV}$ and $6{,}0 - 2{,}4 = 3{,}6\,\text{eV}$, "kuusinkertaiseksi" instead of "yli viisinkertaiseksi".
+- lesson.md:38 (figure "energia", pics/fy8/fy8-1-energia.webp) — A: the text alternative says "mittakaavassa" with W = 2,36 eV, 525 nm and 0,70 eV, but the picture was not redrawn. Measured from the violet arrow (469 px = 3,06 eV), the W line is at 348 px = 2,27 eV and the blue bracket 121 px = 0,79 eV; correct are 361 px and 108 px. The green arrow also keeps its 544 nm colour — move the dashed line, green arrow tip, W bracket top and blue bracket foot to image y ≈ 234 (now 247), and recolour the green arrow to #3fc600.
 
 ## Polish
-- lesson.md:150 — "Jos $hf > W$, elektroni irtoaa" sounds as if every energetic photon frees an electron, but the sim's Mallin oletukset says only a small share do. Fine at this level (C); "voi irrota" would match the model box.
-- assets/sims/fy8/fy8-1/sim.js:1024 — speed `40 + 150·√ek` px/s keeps electrons visibly fast when $E_\text{k,max} \approx 0$ (540 nm, Na). A smaller offset would show "nearly zero kinetic energy" better.
-- lesson.md:371 — "intensiteetti määrää irtoavien elektronien määrän" holds for one colour with $hf \geq W$. Line 176 states the condition (C); the summary could repeat it.
+- lesson.md:257 — "alle noin $286\,\text{nm}$" and "valon intensiteetti määrää irtoavien elektronien määrän" hold for one colour with $hf \geq W$; the condition stands in the theory (C).
 
 ## Checked
-- One script recomputed every number from the task data with my own formulas and compared it with lesson-answers.py: eV conversions, 500 nm (3,97·10⁻¹⁹ J, 2,48 eV), 1240 eV·nm, λ₀ Na 543,9 / Zn 287,7 nm, f₀, worked example 0,782 eV, siirto 652,6 nm and its mistakes, tarkistus-2 2,756 eV, exit ticket, retrieval, wave-model time 6,9·10³ s ≈ 1,9 h. All agree.
-- Figure "kuvaaja" (to scale): Na f₀ px 207,6, Zn px 307,0, endpoints 4,34 / 2,31 eV; the slope triangle lies on the Na line and gives 4,14·10⁻¹⁵ eV·s = h. Figure "energia": 1,91 / 2,28 / 3,06 eV and 0,78 eV are to scale.
-- Worked example: symbolic first, conversions shown, rounding justified, a real check.
-- The four wave-model failures are stated correctly. "One photon, one electron" carries its condition ("tavallisessa valossa"). The reason for "suurin" is a fair simplification (C).
-- Sim: emission iff hc/λ ≥ W, E_k,max = E − W, n = 0,4·I. This matches sim-spec, the calc box and lesson-answers. The energy panel is to scale. The model box states its limits (intensity = photon rate, low yield, surface-dependent W).
-- Experiments: each locks the right parameters and varies one; simState gives E, Ek and n. The 5 nm step reaches 540/545 nm, as the koe-3 solution uses.
-- Predictions, virhe, tarkistus-1: exactly one correct option each, and every distractor's feedback gives the right physics and numbers.
-- The johtopäätös and tarkistus-3 model answers agree with the theory.
-- Scope: within FY8's täsmennys; no de Broglie, no stopping voltage.
-- Work functions Na 2,28, Mg 3,68, Zn 4,31 eV are typical. The UV-C safety note is present.
+- One script recomputed every number of the text, inquiry.json, exit ticket and lesson-answers.py from Na 2,36, Mg 3,66, Zn 4,34 eV with my own formulas; apart from the items above all agree.
+- λ₀ Na 525,4 nm, Zn 285,7 nm; f₀ 5,71 and 10,49 · 10¹⁴ Hz; worked example 0,702 eV; siirto 652,6 nm; tarkistus-2 2,76 eV.
+- Figure "kuvaaja" is redrawn to scale: both f₀ points, both end points and the slope triangle.
+- Koe 1–3: controlled variables isolate the varied one; simState gives E, Ek, n; at 525 nm hc/λ = 2,362 eV, so electrons still leave, at 530 nm none.
+- Predictions, virhe, tarkistus-1: one correct option each; feedback numbers follow 2,36 and 4,34 eV.
+- sim.js: emission iff hc/λ ≥ W, E_k,max = hf − W, n = 0,4·I; model box states the limits.
+- Scope: within FY8; no de Broglie.

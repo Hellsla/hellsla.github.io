@@ -1,15 +1,13 @@
-VERDICT: PASS
-CONTENT-HASH: 82b8bc39f3d5254e
+VERDICT: FAIL
+CONTENT-HASH: 1f600ea7f4c566bd
 
 ## Blocking
-(none)
+- exercises/solutions.md:255 (L3-02, Answer) — A: "three significant figures, because the conversion factor 931.5 is a rounded value" is a wrong reason. A value rounded to four figures supports four, and the mass difference 0.007809 u has four too. fy8-10 gives four figures "like the conversion factor 931.5" — keep 7.27 and write "three significant figures are enough; the data would allow four", or restore 7.274 MeV with its old reason.
 
 ## Polish
-- exercises/solutions.md:535 (L3-06, carried over) — "$4.2 \cdot 10^{2}\,\text{Mpc}$, about $416\,\text{Mpc}$" gives two precisions side by side. Fix: keep 416 only as the unrounded intermediate result.
+- exercises/solutions.md:535 (L3-06) — "4.2 · 10² Mpc, about 416 Mpc" gives two precisions side by side — keep 416 only as the intermediate result (carried over).
 
 ## Checked
-- Hash 82b8bc39f3d5254e (`--exercises --lang en`) at the start (same as the packet's) and at the end.
-- Diff 1, solutions.md L2-05: the by-eye range changed from 65–72 to 65–71 km/s/Mpc. Recomputed from the task table: least-squares slope through the origin 68.45 km/s/Mpc; the answer tolerance 0.05 accepts 65.0–71.9, so the new range lies inside it (72 lay just outside). The per-point ratios v/d are 66.4–80.7, as the solution says.
-- answers.py L2-05 line not changed; its value 68.45 equals my recomputation.
-- Diff 2, figures.json: only the English translation of the binding-energy figure's description was added; it matches the figure (32 nuclei, peak about 8.8 MeV at iron/nickel, Fe-56 marked, fusion arrow to iron, neutron-capture arrow beyond) and the lesson's text. No task depends on it.
-- No other exercise, answer, tolerance or unit is in the diff; the earlier verification holds.
+- L3-02: Q = 0.007809 · 931.5 = 7.2741 MeV → 7.27 MeV; 7.27/12 = 0.61 MeV matches 7.68 − 7.07. The stored answer 7.27 is fine, and its tolerance still accepts 7.274; only the stated reason is wrong.
+- figures.json: the added description is right (peak about 8.8 MeV at iron and nickel; heavier nuclei by neutron capture).
+- Hash the same at start and end.

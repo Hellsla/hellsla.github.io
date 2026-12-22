@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 17b69b240046c296
-SCOPE: delta answers,comments,md-paragraphs,numbers,reflow,structure,typography,wording from b50804001a1eb839 base a5182aa
+CONTENT-HASH: 8d10cab9118e29ae
 
 ## Blocking
 
 ## Polish
-- content/fi-easy/FY8/fy8-4/exercises/solutions.md:384 (L1-10) — "Massa ja energia ovat sama asia eri muodossa" is looser than the Finnish source ("Massa-energia-ekvivalenssin mukaan elektronin lepoenergia on m_e c²") and can read as mass turning into energy — keep the equivalence wording: "Massan ja energian ekvivalenssin mukaan levossa olevan elektronin energia on m_e c²".
-- content/fi-easy/FY8/fy8-4/exercises/solutions.md:381 (L1-10) — a level-1 task needs the rest energy m_e c², which the chapter's theory does not teach; the hint and Periaate explain it, but consider level 2 (as in the Finnish set's placement decision).
 
 ## Checked
-- Recomputed in one script: L1-09 p = h/546 nm = 1,2136e-27 kg·m/s (1,21 ✓); L1-10 E = hc/0,0711 nm = 17,44 keV, /511 keV = 3,413 % (3,41 ✓); L2-09 E = 5,0 eV, p = E/c = 2,672e-27 (2,67 ✓; the two-figure 2,7 lies inside the 2 % tolerance).
-- Figure data: fy8-2/lamp-spectrum has the green line at 546 nm; fy8-3/levels-task has E1 = −8,0 eV, E3 = −3,0 eV on a 1 eV grid; neither gives the answer away.
-- L1-10 Järkevyys: Δλ/λ at 90° equals h/(m_e c λ) = E/(m_e c²) ≈ 3,4 %, so the 0,0711 → 0,0735 nm comparison is physically right.
-- p = h/λ = E/c, massless photon with momentum: consistent with the chapter; MAFY value 0,511 MeV/c² for the electron.
-- Changed Kaava steps: E_k = hf − hf′ with f = c/λ, f′ = c/λ′; P = (N/t)·hf; N/t = Pλ/(hc); λ′ = hc/(hc/λ − E_k); the detector chain r, t, d: all rearrangements correct.
-- Hash 17b69b240046c296 at the start and the end.
+- New L1-11: p = h/λ = 1,205e-27 kg m/s; 500–600 nm gives 1,10–1,33e-27, always 10^-27. Exactly one correct choice.
+- L1-11 distractors: λ as 550e-6 m → 1,2e-30; energy 3,6e-19 J → 10^-18; 2,25 eV / c = 7,5e-9 → 10^-8. Each feedback names the right error.
+- L1-11 comparison: mosquito 2e-6 kg m/s, ratio 6e-22, about 10^-21.
+- L2-05: each dark band has about 4 %, and the four together 820/5000 = 16,4 %. The correction is right.
+- L1-10: 17,4 keV against 1,7–3,3 eV is a factor of 5300–10 000, so "tuhansia kertoja pienempi" is right.
+- The opening words "Esimerkkiaineisto:" were removed from L2-05, L2-06, L3-04 and L3-05 (teacher decision 8l-b); numbers and questions are unchanged.
+- The figures.json description of fluorescence keeps the same numbers (365 nm, 3,40 eV; 520 nm, 2,38 eV).
+- Hash the same at the start and at the end.

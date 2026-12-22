@@ -399,7 +399,7 @@ k &= 4.133 \cdot 10^{-15}\,\tfrac{\text{eV}}{\text{Hz}} \\
 &\cdot 1.602 \cdot 10^{-19}\,\text{J}\,\text{s} \\
 &= 6.62 \cdot 10^{-34}\,\text{J}\,\text{s}
 \end{aligned}
-$$, and it is. The threshold frequency is smaller than both measurement frequencies, as it should be, because electrons were released at both frequencies. The work function is $W = h f_0 \approx 2.3\,\text{eV}$, so the metal may be sodium.
+$$, and it is. The threshold frequency is smaller than both measurement frequencies, as it should be, because electrons were released at both frequencies. The work function is $W = h f_0 \approx 2.29\,\text{eV}$, so the metal may be potassium.
 
 ## fy8-1-L3-04
 **Given:** $\lambda = 400\,\text{nm}$, $P_1 = 1.0\,\text{mW}$, $P_2 = 2.0\,\text{mW}$, saturation currents from the table $I_1 = 0.30\,\mu\text{A}$ and $I_2 = 0.60\,\mu\text{A}$, the current is zero at the voltage $U = -0.80\,\text{V}$ and below it; $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2.998 \cdot 10^8\,\text{m/s}$, $e = 1.602 \cdot 10^{-19}\,\text{C}$
