@@ -54,7 +54,7 @@ new p5((p) => {
     // drag the compass: the pointer sets r and φ (snapped to the sliders' steps)
     cv.elt.style.touchAction = 'pan-y'; cv.elt.style.cursor = 'grab';
     cv.elt.setAttribute('role', 'img'); cv.elt.setAttribute('aria-label', __('kuva_alt'));
-    const pt = (e) => { const b = cv.elt.getBoundingClientRect(); return [(e.clientX - b.left) / b.width * 600, (e.clientY - b.top) / b.height * p.height]; };
+    const pt = (e) => { const b = cv.elt.getBoundingClientRect(); return [(e.clientX - b.left) / b.width * 600, (e.clientY - b.top) / b.height * H]; };
     cv.elt.addEventListener('pointerdown', (e) => {
       const [x, y] = pt(e), c = compassPx(model());
       if (Math.hypot(x - c[0], y - c[1]) > 34) return;
@@ -66,7 +66,7 @@ new p5((p) => {
       const [x, y] = pt(e), dx = x - O[0], dy = O[1] - y;
       const r = Math.min(24, Math.max(10, Math.round(Math.hypot(dx, dy) / PX)));
       const phi = ((Math.round(Math.atan2(dy, dx) * 180 / Math.PI / 15) * 15) % 360 + 360) % 360;
-      slR.value(r); slP.value(phi === 360 ? 0 : phi);
+      if (!slR.elt.disabled) slR.value(r); if (!slP.elt.disabled) slP.value(phi === 360 ? 0 : phi);
     });
     const up = () => { drag = false; cv.elt.style.touchAction = 'pan-y'; };
     cv.elt.addEventListener('pointerup', up); cv.elt.addEventListener('pointercancel', up);
