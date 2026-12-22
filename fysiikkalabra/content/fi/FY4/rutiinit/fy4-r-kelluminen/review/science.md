@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: e53d70e3bdd3cc05
+CONTENT-HASH: 5294da1d13cef50d
 
 ## Blocking
 
@@ -12,6 +12,7 @@ None.
 
 ## Checked
 
+- Second delta (text only): the fi-easy answer line has only a grammar fix ("tarkkuutta kertovaa numeroa"); no physics changed.
 - Every hand-computed test (8) recomputed from my own formulas with exact fractions: all match.
 - All 600 rows recomputed the same way: answer, sn and every error value agree. No error value lies within the 2 % answer tolerance (closest 4.3 %).
 - Wood densities 401–749 kg/m³ and volumes 0.4–8 dm³ are sensible, and every object floats (ρ < 1000).

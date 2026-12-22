@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ccfbf8abe88db7a1
+CONTENT-HASH: f0037e4097578369
 
 ## Blocking
 - none
@@ -10,3 +10,4 @@ CONTENT-HASH: ccfbf8abe88db7a1
 
 ## Checked
 One skill with one conversion; four vehicles are surface variation and ranges are realistic. Feedback names conversion, missing part or factor 2 without the answer. Steps clear; fi-easy explains reaktioaika and hidastuvuus; en natural. Graph is correct and legible. Read the template JSON, fi/fi-easy/en texts and sampled rows; no rendered-page captures.
+Second delta (text diff from 1ffcfdb59f): fi-easy grammar fix only.

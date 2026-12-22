@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: e53d70e3bdd3cc05
+CONTENT-HASH: 5294da1d13cef50d
 
 ## Blocking
 - none
@@ -10,3 +10,4 @@ CONTENT-HASH: e53d70e3bdd3cc05
 
 ## Checked
 One skill in two directions. Feedback names the inverted ratio or above-water fraction without the answer. Steps clear; fi-easy explains syrjäytetty and upoksissa; en natural. Picture is correct (equal G and buoyancy) and helps. Read the template JSON, fi/fi-easy/en texts and sampled rows; no rendered-page captures.
+Second delta (text diff from 1ffcfdb59f): fi-easy grammar fix only.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ccfbf8abe88db7a1
+CONTENT-HASH: f0037e4097578369
 
 ## Blocking
 
@@ -11,6 +11,7 @@ None.
 
 ## Checked
 
+- Second delta (text only): the fi-easy answer line has only a grammar fix ("tarkkuutta kertovaa numeroa"); no physics changed.
 - Every hand-computed test (6) recomputed from my own formulas with exact fractions: all match.
 - All 300 rows recomputed the same way: answer, sn and every error value agree. No error value lies within the 2 % answer tolerance (closest 15.4 %).
 - Speeds 30–120 km/h, moped at most 45 km/h, reaction times 0.7–2.0 s, decelerations 3–9 m/s² (bus and moped at most 6): all sensible.

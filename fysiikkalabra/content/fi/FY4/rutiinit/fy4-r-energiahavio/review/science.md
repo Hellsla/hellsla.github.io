@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 25852bdd5f41d0a4
+CONTENT-HASH: 326c2524ea489fff
 
 ## Blocking
 
@@ -11,6 +11,7 @@ None.
 
 ## Checked
 
+- Second delta (text only): the Sijoitus line now gives E_p = mgh and E_k = ½mv² with numbers and units, then |W| = E_p − E_k. Correct in fi, en and fi-easy; in havio-kj this gives joules, and the Muunnokset line converts the result to kJ. Also, the fi-easy answer line has only a grammar fix ("tarkkuutta kertovaa numeroa").
 - Every hand-computed test (10) recomputed from my own formulas with exact fractions: all match.
 - All 600 rows recomputed the same way: answer, sn and every error value agree. No error value lies within the 2 % answer tolerance (closest 5.2 %).
 - Losses are 10–60 % of mgh, and masses, heights and speeds suit a child on a slide, a sled, a skateboarder, a skier and a cyclist.

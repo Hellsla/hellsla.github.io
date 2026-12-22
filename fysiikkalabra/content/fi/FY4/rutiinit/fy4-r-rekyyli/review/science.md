@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 08e7cc3a0cc6313e
+CONTENT-HASH: 9c1bf5cbf3156139
 
 ## Blocking
 
@@ -11,6 +11,7 @@ None.
 
 ## Checked
 
+- Second delta (text only): the fi-easy answer line has only a grammar fix ("tarkkuutta kertovaa numeroa"); no physics changed.
 - Delta: `magneetit` now says that the track is horizontal in fi, en and fi-easy.
 - Every hand-computed test (4) recomputed from my own formulas with exact fractions: all match.
 - All 300 rows recomputed the same way: answer, sn and every error value agree. No error value lies within the 2 % answer tolerance (closest 10.2 %).
