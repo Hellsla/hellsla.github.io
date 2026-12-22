@@ -872,6 +872,9 @@
       "pinta_ala": "$W = \\text{area}$"
     },
     "fy3-3": {
+      "akseli_v": "speed of a particle",
+      "akseli_n": "number",
+      "keskinopeus": "mean speed",
       "nopeus": "Speed",
       "hidas": "slow",
       "normaali": "normal",
