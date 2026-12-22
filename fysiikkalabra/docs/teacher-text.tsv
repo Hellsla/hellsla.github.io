@@ -78,3 +78,8 @@ date	lang	id	file	before	after	source
 2026-12-21	fi	fy8-7	content/fi/FY8/fy8-7/inquiry.json	40ef81a47ca01954	5078ec01eeee308b	opettaja 2026-12-20 "Hyväksyn kaikki", B 510 hyvaksynnat.md kohta (c)
 2026-12-21	en	fy8-7	content/en/FY8/fy8-7/inquiry.json	6dcab807f15810d5	2f1f4448da17b5f2	opettaja 2026-12-20 "Hyväksyn kaikki", B 510 hyvaksynnat.md kohta (c)
 2026-12-21	fi-easy	fy8-7	content/fi-easy/FY8/fy8-7/inquiry.json	3d115fa5560ff26e	e74e9a13442fb766	opettaja 2026-12-20 "Hyväksyn kaikki", B 510 hyvaksynnat.md kohta (c)
+2026-12-22	fi	fy5-1	content/fi/FY5/fy5-1/exercises/solutions.md	d264b817832b0761	4ea4fbb20bacee25	B 557 (docs/hyvaksynnat.md, opettaja 2026-12-22 'Hyväksyn'): KORJAUKSET.md B12
+2026-12-22	fi	fy5-1	content/fi/FY5/fy5-1/inquiry.json	1fca6b058b175603	3f8d40015e670aaf	B 557 (docs/hyvaksynnat.md, opettaja 2026-12-22 'Hyväksyn'): KORJAUKSET.md C24
+2026-12-22	fi	fy5-3	content/fi/FY5/fy5-3/exercises/solutions.md	13ec8fd59486b3cf	efc5446a09e5d9a0	B 557 (docs/hyvaksynnat.md, opettaja 2026-12-22 'Hyväksyn'): KORJAUKSET.md C25
+2026-12-22	fi	fy5-6	content/fi/FY5/fy5-6/exercises/solutions.md	15a7dd4b9a0e836a	dd745e0af6a86e93	B 557 (docs/hyvaksynnat.md, opettaja 2026-12-22 'Hyväksyn'): KORJAUKSET.md A5, C26
+2026-12-22	fi	fy5-16	content/fi/FY5/fy5-16/inquiry.json	e763aaf142c61099	09c0a1e94764035f	B 557 (docs/hyvaksynnat.md, opettaja 2026-12-22 'Hyväksyn'): KORJAUKSET.md C28
