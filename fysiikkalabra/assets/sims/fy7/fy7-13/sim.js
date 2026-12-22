@@ -90,7 +90,7 @@ new p5((p) => {
     { const c = p.drawingContext; c.save(); const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, 'rgb(31,41,51)'); g.addColorStop(1, 'rgb(44,54,66)'); c.fillStyle = g; c.fillRect(0, 0, 600, H);   // the darkened room, darker towards its corners
       const vg = c.createRadialGradient(300, H / 2, 130, 300, H / 2, 430); vg.addColorStop(0, 'rgba(10,14,20,0)'); vg.addColorStop(1, 'rgba(10,14,20,0.5)'); c.fillStyle = vg; c.fillRect(0, 0, 600, H); c.restore(); }
     scene(s, fh);
-    // in the slit modes the grating's readings are null, so an experiment cannot record them
+    // in the slit modes the grating's readings are null; the experiments lock the grating (inquiry.json)
     window.simState = grating ? {
       raot: s.raot, N: s.N, lambda: s.lambda, L: s.L, d: s.d, kmax: s.kmax, count: s.count, onScreen: s.onScreen,
       theta1: deg(o1.th), x1: o1.x * 100, sin1: Math.sin(o1.th),
