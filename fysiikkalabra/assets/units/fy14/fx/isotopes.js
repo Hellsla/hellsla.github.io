@@ -188,6 +188,6 @@ window.FX.isotopes.decayNote = (data, z, n, elementName) => {
   else if (z > 0 && stable.length && n < Math.min(...stable)) text = ` It has fewer neutrons than any stable isotope of ${elementName.toLowerCase()}.`;
   else if (!stable.length && z > 82) text = ' Every element after lead is radioactive: no isotope of it is stable.';
   const [first, ...rest] = code.replace('?', '').split(',').map((c) => HOW[c]);
-  if (code.endsWith('?')) return text + ` Its decay has not been observed; it is expected that ${first}.`;
+  if (code.endsWith('?')) return text + ` How it decays has not been confirmed; it is expected that ${first}.`;
   return text + (rest.length ? ` It decays in more than one way: mostly ${first}, but sometimes ${rest.join(' or ')}.` : ` When it decays, ${first}.`);
 };

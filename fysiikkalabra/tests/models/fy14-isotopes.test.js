@@ -13,7 +13,7 @@ const PHRASE = { 'B-': 'β-', 'B+': 'β+', EC: 'captures an electron', A: 'α de
   '2B-': 'two neutrons turn into protons', '2B+': 'two protons turn into neutrons' };
 const plain = (z, n) => window.FX.isotopes.decayNote(data, z, n, 'element').replaceAll('$\\beta^-$', 'β-').replaceAll('$\\beta^+$', 'β+').replaceAll('$\\alpha$', 'α');
 // the decay part of the sentence: what follows the remark about the number of neutrons
-const decayPart = (t) => t.slice(Math.max(t.indexOf(' When it decays'), t.indexOf(' It decays in'), t.indexOf(' Its decay has')));
+const decayPart = (t) => t.slice(Math.max(t.indexOf(' When it decays'), t.indexOf(' It decays in'), t.indexOf(' How it decays')));
 
 const radioactive = Object.keys(data.chart).filter((k) => data.chart[k] !== 'stable' && !/^unbound/.test(data.chart[k]));
 for (const k of radioactive) {
@@ -24,7 +24,7 @@ for (const k of radioactive) {
   const main = pool.reduce((a, b) => ((b[1] ?? -1) > (a[1] ?? -1) ? b : a))[0];
   const text = decayPart(plain(z, n));
   check(`${k}: names the main decay ${main}: ${text}`, text.indexOf(PHRASE[main]) >= 0);
-  check(`${k}: hedges an unobserved decay`, observed.length > 0 || text.includes('has not been observed'));
+  check(`${k}: hedges an unobserved decay`, observed.length > 0 || text.includes('has not been confirmed'));
   for (const [code, words] of Object.entries(PHRASE)) if (text.includes(words))
     check(`${k}: ${code} is named but is not a decay of it of 1 % or more`, code === main || pool.some((m) => m[0] === code && (m[1] ?? 0) >= 1));
 }

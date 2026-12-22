@@ -1,6 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 89245a96de8c6c60
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: d3e7f04d3b3233d2
 
-1. Blocking: none
-2. Checked: Three boxes. Wien box: recomputed peaks b/T = 500 nm (5800 K) and 9.7 um (300 K); Sun hotter, shorter peak wavelength, correct. Rayleigh-Jeans box: power grows without limit, infinite total energy, measured curve falls to zero at short wavelengths (stated in the figure and the next sentence of the text); correct. Planck box: hf >> k_B T for short waves, those modes almost never excited; correct mechanism, matches paragraph.
+## Blocking
+None.
+
+## Polish
+None. Both items of the previous report are fixed.
+
+## Checked
+- Recheck of the uncommitted fixes; the rest of the delta since f811d9ee was judged in the previous report (PASS) and has not changed.
+- unit.md: "At short wavelengths it fails: the predicted power grows without limit" is right for Rayleigh-Jeans, and agrees with the figure and with "the longer the wavelength, the closer".
+- teacher.md: "the infrared task" matches the task on infrared light from skin (2.898e-3/9.4e-6 = 308 K). The remaining mentions of thermal cameras (unit.md theory, teacher.md demonstration) are correct.
+- The rendered page was not opened.

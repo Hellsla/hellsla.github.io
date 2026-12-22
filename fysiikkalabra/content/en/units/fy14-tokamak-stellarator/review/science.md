@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: cb1d6dfd91395f67
+CONTENT-HASH: 43c93b2c8786216f
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- **Outside the delta, but a confirmed error that students see:** `assets/units/fy14/fx/reactors.js` line 266 (step 5) still gives W7-X's insulation faults as evidence that 3D coils are hard to build precisely (audit B1). en.wikipedia.org, Wendelstein 7-X: "The faults did not directly relate to manufacturing tolerances or to the fact that the coils were shaped in the toroidal as well as the poloidal direction." Delete the example, or call it an ordinary manufacturing fault.
+- Outside the delta: `check-explain` still puts ITER's long burning plasmas in "the 2030s" (audit B10), and the `pulse-data` table gives 300-500 s where fy14-plasma gives 400-600 s (audit B9).
 
 ## Checked
-- Delta: only the reflection line in "4. Argue: which design?", read against the guardrails and this unit's theory text.
-- The main task already asks for one drawback, so the line has what it refers to for either choice.
-- The drawbacks are taught here: disruptions and the need for non-inductive current drive (tokamak), coils that are very hard to make (stellarator). Each matters for a power plant, so the question has no false premise.
-- The original task, model answer and criteria are unchanged.
+- Delta since f811d9ee: one sentence of the hook in inquiry.json.
+- "Are both built to hold their plasma in a ring" is right: ITER has had no plasma yet, and Wendelstein 7-X has run since 2015. It agrees with unit.md, the question that follows and the table, where ITER is a plan.
