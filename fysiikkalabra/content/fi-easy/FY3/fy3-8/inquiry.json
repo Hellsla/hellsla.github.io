@@ -141,8 +141,8 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Valitse aine, sauvan alkupituus $l_0$ (mitattu $20\\,{}^\\circ\\text{C}$:ssa) ja lämpötila $T$.",
-      "howto": "Vasemmalla on mikromalli. Oikealla ovat sauva ja $(T, \\Delta l)$-kuvaaja. Muutokset on piirretty sata kertaa liioiteltuina. Todelliset muutokset ovat alle $0{,}3\\,\\%$. Hiukkaset eivät suurene, vaan niiden keskimääräinen etäisyys kasvaa. Kuvaajan ohuet suorat ovat muiden aineiden suorat. Jyrkin on alumiini ja loivin borosilikaattilasi. Katkoviiva on $20\\,{}^\\circ\\text{C}$:n tilanne. *Nopeus* muuttaa vain värähtelyn tahtia, ei pituuksia.",
-      "model": "Lukemat ovat mallin arvoja, joissa kerroin $\\alpha$ oletetaan vakioksi. Ne eivät ole mittauksia oikeasta sauvasta. Mikromallissa hiukkaset värähtelevät piirroksessa yhtä paljon kumpaankin suuntaan. Niiden keskimääräinen etäisyys asetetaan suoraan kaavasta $\\Delta l/l_0 = \\alpha \\Delta T$. Malli näyttää siis, *että* etäisyys kasvaa, mutta ei sitä, *miksi*. Syy on Teoriatiivistelmässä."
+      "howto": "Vasemmalla on mikromalli. Oikealla ovat sauva ja $(T, \\Delta l)$-kuvaaja. Alla on kahden hiukkasen sidoksen potentiaalienergia. Muutokset on piirretty sata kertaa liioiteltuina. Todelliset muutokset ovat alle $0{,}3\\,\\%$. Hiukkaset eivät suurene, vaan niiden keskimääräinen etäisyys kasvaa. Kuvaajan ohuet suorat ovat muiden aineiden suorat. Jyrkin on alumiini ja loivin borosilikaattilasi. Katkoviiva on $20\\,{}^\\circ\\text{C}$:n tilanne. *Nopeus* muuttaa vain värähtelyn tahtia, ei pituuksia.",
+      "model": "Lukemat ovat mallin arvoja, joissa kerroin $\\alpha$ oletetaan vakioksi. Ne eivät ole mittauksia oikeasta sauvasta. Mikromallissa hiukkaset värähtelevät piirroksessa yhtä paljon kumpaankin suuntaan. Niiden keskimääräinen etäisyys asetetaan suoraan kaavasta $\\Delta l/l_0 = \\alpha \\Delta T$. Kuvaaja ei ole symmetrinen. Kun hiukkaset värähtelevät enemmän, niiden keskietäisyys kasvaa. Kuvaaja ei anna tarkkoja lukuja."
     },
     {
       "id": "exp-1",

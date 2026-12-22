@@ -992,6 +992,9 @@
       "kiehuu": "$\\text{boils } {{tboil}}\\,\\text{s}$"
     },
     "fy3-8": {
+      "akseli_r": "$\\text{distance between particles }r$",
+      "akseli_ep": "$\\text{potential energy }E_\\text{p}$",
+      "keskietaisyys": "$\\text{mean distance}$",
       "aine": "Substance",
       "pysayta_varahtely": "Stop vibration",
       "jatka_varahtelya": "Resume vibration",
