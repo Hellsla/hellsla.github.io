@@ -83,3 +83,18 @@ date	lang	id	file	before	after	source
 2026-12-22	fi	fy6-15	content/fi/FY6/fy6-15/lesson.md	6671552883d79e3e	8b9156e4f6ab9da3	B 557 (docs/hyvaksynnat.md, opettaja 2026-12-22 'Hyväksyn'): KORJAUKSET.md B14
 2026-12-22	fi	fy6-1	content/fi/FY6/fy6-1/lesson.md	8418347ba4792cce	f0d66bd333ea42d7	B 557 (docs/hyvaksynnat.md, opettaja 2026-12-22 'Hyväksyn'): KORJAUKSET.md C29
 2026-12-22	fi	fy6-1	content/fi/FY6/fy6-1/exercises/solutions.md	e140f08fef861cea	c30be0ef6cf04927	B 557 (docs/hyvaksynnat.md, opettaja 2026-12-22 'Hyväksyn'): KORJAUKSET.md C29
+2026-12-22	fi	fy6-15	content/fi/FY6/fy6-15/inquiry.json	dfea537eb5d426ca	9e9d90fae7632bfc	B 557, B 570, B 573 (docs/hyvaksynnat.md, opettaja 2026-12-22 'Hyväksyn'): B14, V1, V2, U1
+2026-12-22	fi	fy6-15	content/fi/FY6/fy6-15/exercises/solutions.md	fd06e97fde1d9edb	d94a8f45bf402e8c	B 557, B 570, B 573 (docs/hyvaksynnat.md, opettaja 2026-12-22 'Hyväksyn'): C30
+2026-12-22	fi	fy6-1	content/fi/FY6/fy6-1/exercises/solutions.md	e140f08fef861cea	810f8eba9b19b3ad	B 557, B 570, B 573 (docs/hyvaksynnat.md, opettaja 2026-12-22 'Hyväksyn'): C29, U2
+2026-12-22	en	fy6-14	content/en/FY6/fy6-14/inquiry.json	741dd71a222f8617	d776f8d1069b1cdd	B 557, B 570, B 573 (docs/hyvaksynnat.md, opettaja 2026-12-22 'Hyväksyn'): A6
+2026-12-22	en	fy6-15	content/en/FY6/fy6-15/inquiry.json	e4bb5d1318d9deaa	f39a8154348d8a3f	B 557, B 570, B 573 (docs/hyvaksynnat.md, opettaja 2026-12-22 'Hyväksyn'): B14, V1, V2, U1
+2026-12-22	en	fy6-15	content/en/FY6/fy6-15/lesson.md	c6d1f061746f09a8	156cf1613a6d7ff3	B 557, B 570, B 573 (docs/hyvaksynnat.md, opettaja 2026-12-22 'Hyväksyn'): B14, V1, V2, U1
+2026-12-22	en	fy6-15	content/en/FY6/fy6-15/exercises/solutions.md	cd98192a8c0a596f	b7e85937af93f820	B 557, B 570, B 573 (docs/hyvaksynnat.md, opettaja 2026-12-22 'Hyväksyn'): C30
+2026-12-22	en	fy6-1	content/en/FY6/fy6-1/lesson.md	becd148373fd7f07	d02a98666d31577d	B 557, B 570, B 573 (docs/hyvaksynnat.md, opettaja 2026-12-22 'Hyväksyn'): C29
+2026-12-22	en	fy6-1	content/en/FY6/fy6-1/exercises/solutions.md	5c231c259c1c0335	2f7a770ca520b1d1	B 557, B 570, B 573 (docs/hyvaksynnat.md, opettaja 2026-12-22 'Hyväksyn'): C29, U2
+2026-12-22	fi-easy	fy6-14	content/fi-easy/FY6/fy6-14/inquiry.json	5b641875977b9b63	e3e446bfa6e57c37	B 557, B 570, B 573 (docs/hyvaksynnat.md, opettaja 2026-12-22 'Hyväksyn'): A6
+2026-12-22	fi-easy	fy6-15	content/fi-easy/FY6/fy6-15/inquiry.json	33034bd1ea666e09	66ed7566bcf00d7f	B 557, B 570, B 573 (docs/hyvaksynnat.md, opettaja 2026-12-22 'Hyväksyn'): B14, V1, V2, U1
+2026-12-22	fi-easy	fy6-15	content/fi-easy/FY6/fy6-15/lesson.md	3699a5bd9644e08c	ea8339d4e2774e69	B 557, B 570, B 573 (docs/hyvaksynnat.md, opettaja 2026-12-22 'Hyväksyn'): B14, V1, V2, U1
+2026-12-22	fi-easy	fy6-15	content/fi-easy/FY6/fy6-15/exercises/solutions.md	ea7dfefea16c77e3	344147aa184fe11f	B 557, B 570, B 573 (docs/hyvaksynnat.md, opettaja 2026-12-22 'Hyväksyn'): C30
+2026-12-22	fi-easy	fy6-1	content/fi-easy/FY6/fy6-1/lesson.md	a09b7bfd02642ef7	87c289d1d8a75d52	B 557, B 570, B 573 (docs/hyvaksynnat.md, opettaja 2026-12-22 'Hyväksyn'): C29
+2026-12-22	fi-easy	fy6-1	content/fi-easy/FY6/fy6-1/exercises/solutions.md	e9e4628d8acef506	42dc4c26d996e96c	B 557, B 570, B 573 (docs/hyvaksynnat.md, opettaja 2026-12-22 'Hyväksyn'): C29, U2
