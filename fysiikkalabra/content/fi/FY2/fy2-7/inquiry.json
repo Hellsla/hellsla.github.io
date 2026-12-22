@@ -344,7 +344,7 @@
     {
      "text": "Se muuttuu johtimissa lämmöksi, joka siirtyy ympäröivään ilmaan.",
      "correct": true,
-     "feedback": "Oikein. Sähkövirta lämmittää johtimia: osa sähköenergiasta muuttuu niiden lämmöksi, joka siirtyy ympäristöön. Energia ei katoa: syötetty energia on perille tulevan energian ja ympäristöön siirtyneen lämmön summa."
+     "feedback": "Oikein. Sähkövirta lämmittää johtimia: osa sähköenergiasta muuttuu niissä lämmöksi, joka siirtyy ympäristöön. Energia ei katoa: syötetty energia on perille tulevan energian ja ympäristöön siirtyneen lämmön summa."
     },
     {
      "text": "Se katoaa matkalla, koska sitä ei saada perille asti.",
