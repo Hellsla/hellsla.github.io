@@ -1,6 +1,6 @@
 # FY2 ja FY3: tarkat uudet sanamuodot opettajalle
 
-Koordinaattorin suositukset (B 557:n jatko), **ei vielä opettajan hyväksyntää**. Vanha teksti on `main`in, uusi luonnos-PR:ien #1767 (FY2) ja #1769 (FY3).
+Koordinaattorin suositukset (B 557:n jatko); opettaja hyväksyi kaikki lauseet (B 577). Vanha teksti on `main`in, uusi luonnos-PR:ien #1767 (FY2) ja #1769 (FY3).
 Mukana vain kohdat, joiden sanamuoto poikkeaa `KORJAUKSET.md`:stä tai puuttui siitä (D6, D7, D8, C7, C9, C10, C12). Polut: `content/<kieli>/…`.
 
 ## D6
