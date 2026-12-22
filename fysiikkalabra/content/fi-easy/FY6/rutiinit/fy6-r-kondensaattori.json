@@ -34,9 +34,9 @@
     "lasi": "Lasieristeen paksuus on ${{d}}\\,\\text{mm}$. Se kestää enintään kentän ${{E}}\\,\\text{MV/m}$ (läpilyöntilujuus).",
     "teflon": "Teflon-eristeen paksuus on ${{d}}\\,\\text{mm}$. Se kestää enintään kentän ${{E}}\\,\\text{MV/m}$ (läpilyöntilujuus)."
    },
-   "kysymys": "Kuinka suuri jännite voi enintään olla? Vastaa kilovoltteina.",
+   "kysymys": "Millä jännitteellä eriste pettää? Vastaa kilovoltteina.",
    "ratkaisu": [
-    "**Mitä tiedät ja mitä kysytään.** Tiedät: $E_\\text{max}={{E}}\\,\\text{MV/m}$ ja $d={{d}}\\,\\text{mm}$. Kysytään: suurin jännite $U_\\text{max}$.",
+    "**Mitä tiedät ja mitä kysytään.** Tiedät: $E_\\text{max}={{E}}\\,\\text{MV/m}$ ja $d={{d}}\\,\\text{mm}$. Kysytään: läpilyöntijännite $U_\\text{max}$ (jännite, jolla eriste pettää).",
     "**Idea.** Jos kenttä on liian suuri, eristeen läpi syntyy kipinä.",
     "**Kaava.** $U_\\text{max}=E_\\text{max}d$",
     "**Yksiköt.** $1\\,\\text{MV/m}\\cdot 1\\,\\text{mm}=10^{6}\\,\\tfrac{\\text{V}}{\\text{m}}\\cdot 10^{-3}\\,\\text{m}=1\\,\\text{kV}$",

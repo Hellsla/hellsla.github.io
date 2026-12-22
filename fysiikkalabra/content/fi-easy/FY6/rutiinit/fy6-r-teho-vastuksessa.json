@@ -25,7 +25,7 @@
     "**Yksiköt.** Yksiköitä ei tarvitse muuttaa.",
     "**Sijoita.** $P=\\dfrac{ ({{U}}\\,\\text{V})^2 }{ {{R}}\\,\\Omega }$",
     "**Vastaus.** $P={{a}}\\,\\text{W}$. Vastauksessa on {{sn}} merkitsevää numeroa, kuten lähtöarvoissa.",
-    "**Tarkista.** Pienempi resistanssi antaa suuremman tehon."
+    "**Tarkista.** Samalla jännitteellä pienempi resistanssi antaa suuremman tehon."
    ]
   },
   "resistanssi": {

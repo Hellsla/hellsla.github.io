@@ -4,9 +4,9 @@
  "variantit": {
   "resistanssi": {
    "tilanne": {
-    "kupari": "The length of a copper wire is ${{l}}\\,\\text{m}$ and its cross-sectional area ${{A}}\\,\\text{mm}^2$. The resistivity is $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$.",
-    "alumiini": "The length of an aluminium wire is ${{l}}\\,\\text{m}$ and its cross-sectional area ${{A}}\\,\\text{mm}^2$. The resistivity is $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$.",
-    "konstantaani": "The length of a constantan wire is ${{l}}\\,\\text{m}$ and its cross-sectional area ${{A}}\\,\\text{mm}^2$. The resistivity is $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$."
+    "kupari": "The length of a copper wire is ${{l}}\\,\\text{m}$ and its cross-sectional area ${{A}}\\,\\text{mm}^2$. The resistivity is $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$. Note that $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$.",
+    "alumiini": "The length of an aluminium wire is ${{l}}\\,\\text{m}$ and its cross-sectional area ${{A}}\\,\\text{mm}^2$. The resistivity is $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$. Note that $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$.",
+    "konstantaani": "The length of a constantan wire is ${{l}}\\,\\text{m}$ and its cross-sectional area ${{A}}\\,\\text{mm}^2$. The resistivity is $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$. Note that $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$."
    },
    "kysymys": "What is the resistance of the wire?",
    "ratkaisu": [
@@ -21,9 +21,9 @@
   },
   "pituus": {
    "tilanne": {
-    "kupari": "The cross-sectional area of a copper wire is ${{A}}\\,\\text{mm}^2$ and its resistance ${{R}}\\,\\Omega$. The resistivity is $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$.",
-    "alumiini": "The cross-sectional area of an aluminium wire is ${{A}}\\,\\text{mm}^2$ and its resistance ${{R}}\\,\\Omega$. The resistivity is $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$.",
-    "konstantaani": "The cross-sectional area of a constantan wire is ${{A}}\\,\\text{mm}^2$ and its resistance ${{R}}\\,\\Omega$. The resistivity is $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$."
+    "kupari": "The cross-sectional area of a copper wire is ${{A}}\\,\\text{mm}^2$ and its resistance ${{R}}\\,\\Omega$. The resistivity is $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$. Note that $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$.",
+    "alumiini": "The cross-sectional area of an aluminium wire is ${{A}}\\,\\text{mm}^2$ and its resistance ${{R}}\\,\\Omega$. The resistivity is $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$. Note that $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$.",
+    "konstantaani": "The cross-sectional area of a constantan wire is ${{A}}\\,\\text{mm}^2$ and its resistance ${{R}}\\,\\Omega$. The resistivity is $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$. Note that $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$."
    },
    "kysymys": "How long is the wire?",
    "ratkaisu": [

@@ -4,9 +4,9 @@
  "variantit": {
   "resistanssi": {
    "tilanne": {
-    "kupari": "Kuparijohtimen pituus on ${{l}}\\,\\text{m}$ ja poikkipinta-ala ${{A}}\\,\\text{mm}^2$. Aineen resistiivisyys on $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$.",
-    "alumiini": "Alumiinijohtimen pituus on ${{l}}\\,\\text{m}$ ja poikkipinta-ala ${{A}}\\,\\text{mm}^2$. Aineen resistiivisyys on $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$.",
-    "konstantaani": "Konstantaanilangan pituus on ${{l}}\\,\\text{m}$ ja poikkipinta-ala ${{A}}\\,\\text{mm}^2$. Aineen resistiivisyys on $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$."
+    "kupari": "Kuparijohtimen pituus on ${{l}}\\,\\text{m}$ ja poikkipinta-ala ${{A}}\\,\\text{mm}^2$. Aineen resistiivisyys on $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$. Huomaa, että $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$.",
+    "alumiini": "Alumiinijohtimen pituus on ${{l}}\\,\\text{m}$ ja poikkipinta-ala ${{A}}\\,\\text{mm}^2$. Aineen resistiivisyys on $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$. Huomaa, että $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$.",
+    "konstantaani": "Konstantaanilangan pituus on ${{l}}\\,\\text{m}$ ja poikkipinta-ala ${{A}}\\,\\text{mm}^2$. Aineen resistiivisyys on $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$. Huomaa, että $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$."
    },
    "kysymys": "Mikä on johtimen resistanssi?",
    "ratkaisu": [
@@ -21,9 +21,9 @@
   },
   "pituus": {
    "tilanne": {
-    "kupari": "Kuparijohtimen poikkipinta-ala on ${{A}}\\,\\text{mm}^2$ ja resistanssi ${{R}}\\,\\Omega$. Aineen resistiivisyys on $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$.",
-    "alumiini": "Alumiinijohtimen poikkipinta-ala on ${{A}}\\,\\text{mm}^2$ ja resistanssi ${{R}}\\,\\Omega$. Aineen resistiivisyys on $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$.",
-    "konstantaani": "Konstantaanilangan poikkipinta-ala on ${{A}}\\,\\text{mm}^2$ ja resistanssi ${{R}}\\,\\Omega$. Aineen resistiivisyys on $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$."
+    "kupari": "Kuparijohtimen poikkipinta-ala on ${{A}}\\,\\text{mm}^2$ ja resistanssi ${{R}}\\,\\Omega$. Aineen resistiivisyys on $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$. Huomaa, että $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$.",
+    "alumiini": "Alumiinijohtimen poikkipinta-ala on ${{A}}\\,\\text{mm}^2$ ja resistanssi ${{R}}\\,\\Omega$. Aineen resistiivisyys on $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$. Huomaa, että $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$.",
+    "konstantaani": "Konstantaanilangan poikkipinta-ala on ${{A}}\\,\\text{mm}^2$ ja resistanssi ${{R}}\\,\\Omega$. Aineen resistiivisyys on $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$. Huomaa, että $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$."
    },
    "kysymys": "Kuinka pitkä johdin on?",
    "ratkaisu": [

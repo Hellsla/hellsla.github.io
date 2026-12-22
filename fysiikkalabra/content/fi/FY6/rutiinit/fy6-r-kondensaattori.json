@@ -34,10 +34,10 @@
     "lasi": "Lasieristeen paksuus on ${{d}}\\,\\text{mm}$ ja läpilyöntilujuus ${{E}}\\,\\text{MV/m}$.",
     "teflon": "Teflon-eristeen paksuus on ${{d}}\\,\\text{mm}$ ja läpilyöntilujuus ${{E}}\\,\\text{MV/m}$."
    },
-   "kysymys": "Kuinka suuri jännite eristeen yli voi enintään olla? Vastaa kilovoltteina.",
+   "kysymys": "Millä jännitteellä eriste pettää? Vastaa kilovoltteina.",
    "ratkaisu": [
-    "**Annettu ja kysytty.** Annettu: $E_\\text{max}={{E}}\\,\\text{MV/m}$ ja $d={{d}}\\,\\text{mm}$. Kysytty: suurin jännite $U_\\text{max}$.",
-    "**Periaate.** Eriste kestää kentän, joka on enintään läpilyöntilujuus.",
+    "**Annettu ja kysytty.** Annettu: $E_\\text{max}={{E}}\\,\\text{MV/m}$ ja $d={{d}}\\,\\text{mm}$. Kysytty: läpilyöntijännite $U_\\text{max}$.",
+    "**Periaate.** Eriste pettää, kun kentänvoimakkuus ylittää läpilyöntilujuuden.",
     "**Kaava.** $U_\\text{max}=E_\\text{max}d$",
     "**Muunnos.** $1\\,\\text{MV/m}\\cdot 1\\,\\text{mm}=10^{6}\\,\\tfrac{\\text{V}}{\\text{m}}\\cdot 10^{-3}\\,\\text{m}=1\\,\\text{kV}$",
     "**Sijoitus.** $U_\\text{max}={{E}}\\,\\text{MV/m}\\cdot {{d}}\\,\\text{mm}$",
@@ -51,7 +51,7 @@
   "varaus-jako": "Kapasitanssi on jaettu jännitteellä. Varaus on $Q=CU$.",
   "kapasitanssi-kerto": "Varaus on kerrottu jännitteellä. Kapasitanssi on $C=Q:U$.",
   "kapasitanssi-milli": "Tulos on millifaradeina. Kysytään mikrofaradeja.",
-  "suurin-jannite-jako": "Lujuus on jaettu paksuudella. Suurin jännite on $U_\\text{max}=E_\\text{max}d$.",
+  "suurin-jannite-jako": "Lujuus on jaettu paksuudella. Läpilyöntijännite on $U_\\text{max}=E_\\text{max}d$.",
   "suurin-jannite-mm": "Millimetrit on käytetty metreinä: $1\\,\\text{mm}=10^{-3}\\,\\text{m}$."
  }
 }

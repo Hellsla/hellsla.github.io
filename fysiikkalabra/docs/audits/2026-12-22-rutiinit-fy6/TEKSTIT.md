@@ -3,14 +3,16 @@
 Kaikki opiskelijalle näkyvät uudet tekstit kolmella kielellä. `{{…}}` on paikka, johon sivu arpoo luvun (`{{a}}` vastaus, `{{sn}}` merkitsevien numeroiden määrä).
 Jokaisesta variantista on yksi esimerkki luvuin. Vastaus on laskettu pohjien testeissä erillään generaattorista.
 
-Korttien ulkoasu 360 px:n puhelimella (suomi, ratkaisu auki): [osa 1](kortit-1.png), [osa 2](kortit-2.png).
+Esimerkkitehtävät kuvina: [OPETTAJALLE.md](OPETTAJALLE.md).
 
 ## Poikkeamat hyväksytystä luettelosta (B 589)
 
-- **Tyyppi 10:** protonivariantti jäi pois, koska sen keV-vastaus on sama luku kuin annettu jännite. Tilalla ovat ionit (2e tai 3e) ja joulevariantin sijasta varattu pallo (µJ): protonin joulevastaus näkyisi pitkänä nollajonona.
-- **Tyyppi 2:** resistiivisyys kirjoitetaan muodossa µΩ·m (kupari 0,017), koska sivu ei näytä kymmenpotensseja arvotuissa luvuissa. Luvussa *Resistanssi ja Ohmin laki* yksikkö on Ω·m.
+- **Tyyppi 10:** protonivariantti jäi pois, koska sen keV-vastaus on sama luku kuin annettu jännite. Tilalla ovat ionit (2e tai 3e) ja joulevariantin sijasta varattu pallo (µJ).
+- **Tyyppi 2:** resistiivisyys kirjoitetaan muodossa µΩ·m, ja tehtävä selittää yksikön: 1 µΩ·m = 10⁻⁶ Ω·m.
 - **Tyyppi 7:** vain energiavariantit. Hintavariantti lisätään, kun generaattori tuntee yksiköt € ja snt.
-- **Tyyppi 8:** ”suurin lisäteho” jäi pois. Valintavariantissa tehot ovat kilowatteina.
+- **Tyyppi 8:** ”suurin lisäteho” jäi pois. Valintavariantti kysyy, ylikuormittuuko ryhmäjohto (yli 16 A), ei sitä, palaako sulake: 16 A:n sulake kestää vielä noin 18–20 A.
+- **Sisäinen resistanssi:** litiumioniakun rivit jäivät pois, koska arvot eivät olleet fysikaalisesti mahdollisia.
+- **Kondensaattori:** suurimman sallitun jännitteen sijasta kysytään läpilyöntijännitettä (raja-arvon pyöristys ylöspäin olisi antanut väärän vastauksen).
 - **Tyyppi 4:** ei erillistä ”pelkkä rinnankytkentä” -varianttia. **Tyyppi 5:** ei varianttia, jossa kysytään I₂.
 
 ## 1. Virta, varaus ja aika (fy6-1)
@@ -123,9 +125,9 @@ Suomi: Johtimen resistanssi · English: Resistance of a wire · Selkosuomi: Johd
 
 ### Variantti `resistanssi`
 
-**Suomi: esimerkki.** Kuparijohtimen pituus on $2{,}00\,\text{m}$ ja poikkipinta-ala $6{,}00\,\text{mm}^2$. Aineen resistiivisyys on $\rho=0{,}027\,\mu\Omega\cdot\text{m}$. Mikä on johtimen resistanssi? → **0{,}0090 Ω**
+**Suomi: esimerkki.** Kuparijohtimen pituus on $2{,}00\,\text{m}$ ja poikkipinta-ala $6{,}00\,\text{mm}^2$. Aineen resistiivisyys on $\rho=0{,}027\,\mu\Omega\cdot\text{m}$. Huomaa, että $1\,\mu\Omega\cdot\text{m}=10^{-6}\,\Omega\cdot\text{m}$. Mikä on johtimen resistanssi? → **0{,}0090 Ω**
 
-- Tilanne: (kupari) Kuparijohtimen pituus on ${{l}}\,\text{m}$ ja poikkipinta-ala ${{A}}\,\text{mm}^2$. Aineen resistiivisyys on $\rho={{rho}}\,\mu\Omega\cdot\text{m}$. / (alumiini) Alumiinijohtimen pituus on ${{l}}\,\text{m}$ ja poikkipinta-ala ${{A}}\,\text{mm}^2$. Aineen resistiivisyys on $\rho={{rho}}\,\mu\Omega\cdot\text{m}$. / (konstantaani) Konstantaanilangan pituus on ${{l}}\,\text{m}$ ja poikkipinta-ala ${{A}}\,\text{mm}^2$. Aineen resistiivisyys on $\rho={{rho}}\,\mu\Omega\cdot\text{m}$.
+- Tilanne: (kupari) Kuparijohtimen pituus on ${{l}}\,\text{m}$ ja poikkipinta-ala ${{A}}\,\text{mm}^2$. Aineen resistiivisyys on $\rho={{rho}}\,\mu\Omega\cdot\text{m}$. Huomaa, että $1\,\mu\Omega\cdot\text{m}=10^{-6}\,\Omega\cdot\text{m}$. / (alumiini) Alumiinijohtimen pituus on ${{l}}\,\text{m}$ ja poikkipinta-ala ${{A}}\,\text{mm}^2$. Aineen resistiivisyys on $\rho={{rho}}\,\mu\Omega\cdot\text{m}$. Huomaa, että $1\,\mu\Omega\cdot\text{m}=10^{-6}\,\Omega\cdot\text{m}$. / (konstantaani) Konstantaanilangan pituus on ${{l}}\,\text{m}$ ja poikkipinta-ala ${{A}}\,\text{mm}^2$. Aineen resistiivisyys on $\rho={{rho}}\,\mu\Omega\cdot\text{m}$. Huomaa, että $1\,\mu\Omega\cdot\text{m}=10^{-6}\,\Omega\cdot\text{m}$.
 - Kysymys: Mikä on johtimen resistanssi?
 - Ratkaisu:
   1. **Annettu ja kysytty.** Annettu: $l={{l}}\,\text{m}$, $A={{A}}\,\text{mm}^2$ ja $\rho={{rho}}\,\mu\Omega\cdot\text{m}$. Kysytty: resistanssi $R$.
@@ -139,9 +141,9 @@ Suomi: Johtimen resistanssi · English: Resistance of a wire · Selkosuomi: Johd
   - `resistanssi-ei-mm2`: Poikkipinta-alan yksikkö jäi muuntamatta. $1\,\text{mm}^2=10^{-6}\,\text{m}^2$.
   - `resistanssi-vaihto`: Pituus ja poikkipinta-ala ovat vaihtaneet paikkaa: $R=\rho l:A$.
 
-**English: esimerkki.** The length of a copper wire is $2.00\,\text{m}$ and its cross-sectional area $6.00\,\text{mm}^2$. The resistivity is $\rho=0.027\,\mu\Omega\cdot\text{m}$. What is the resistance of the wire? → **0.0090 Ω**
+**English: esimerkki.** The length of a copper wire is $2.00\,\text{m}$ and its cross-sectional area $6.00\,\text{mm}^2$. The resistivity is $\rho=0.027\,\mu\Omega\cdot\text{m}$. Note that $1\,\mu\Omega\cdot\text{m}=10^{-6}\,\Omega\cdot\text{m}$. What is the resistance of the wire? → **0.0090 Ω**
 
-- Tilanne: (kupari) The length of a copper wire is ${{l}}\,\text{m}$ and its cross-sectional area ${{A}}\,\text{mm}^2$. The resistivity is $\rho={{rho}}\,\mu\Omega\cdot\text{m}$. / (alumiini) The length of an aluminium wire is ${{l}}\,\text{m}$ and its cross-sectional area ${{A}}\,\text{mm}^2$. The resistivity is $\rho={{rho}}\,\mu\Omega\cdot\text{m}$. / (konstantaani) The length of a constantan wire is ${{l}}\,\text{m}$ and its cross-sectional area ${{A}}\,\text{mm}^2$. The resistivity is $\rho={{rho}}\,\mu\Omega\cdot\text{m}$.
+- Tilanne: (kupari) The length of a copper wire is ${{l}}\,\text{m}$ and its cross-sectional area ${{A}}\,\text{mm}^2$. The resistivity is $\rho={{rho}}\,\mu\Omega\cdot\text{m}$. Note that $1\,\mu\Omega\cdot\text{m}=10^{-6}\,\Omega\cdot\text{m}$. / (alumiini) The length of an aluminium wire is ${{l}}\,\text{m}$ and its cross-sectional area ${{A}}\,\text{mm}^2$. The resistivity is $\rho={{rho}}\,\mu\Omega\cdot\text{m}$. Note that $1\,\mu\Omega\cdot\text{m}=10^{-6}\,\Omega\cdot\text{m}$. / (konstantaani) The length of a constantan wire is ${{l}}\,\text{m}$ and its cross-sectional area ${{A}}\,\text{mm}^2$. The resistivity is $\rho={{rho}}\,\mu\Omega\cdot\text{m}$. Note that $1\,\mu\Omega\cdot\text{m}=10^{-6}\,\Omega\cdot\text{m}$.
 - Kysymys: What is the resistance of the wire?
 - Ratkaisu:
   1. **Given and asked.** Given: $l={{l}}\,\text{m}$, $A={{A}}\,\text{mm}^2$ and $\rho={{rho}}\,\mu\Omega\cdot\text{m}$. Asked: the resistance $R$.
@@ -155,9 +157,9 @@ Suomi: Johtimen resistanssi · English: Resistance of a wire · Selkosuomi: Johd
   - `resistanssi-ei-mm2`: The area was not converted. $1\,\text{mm}^2=10^{-6}\,\text{m}^2$.
   - `resistanssi-vaihto`: Length and area have changed places: $R=\rho l:A$.
 
-**Selkosuomi: esimerkki.** Kuparijohdon pituus on $2{,}00\,\text{m}$. Sen poikkipinta-ala (leikkauksen pinta-ala) on $6{,}00\,\text{mm}^2$. Aineen resistiivisyys on $\rho=0{,}027\,\mu\Omega\cdot\text{m}$. Mikä on johdon resistanssi? → **0{,}0090 Ω**
+**Selkosuomi: esimerkki.** Kuparijohdon pituus on $2{,}00\,\text{m}$. Sen poikkipinta-ala (leikkauksen pinta-ala) on $6{,}00\,\text{mm}^2$. Aineen resistiivisyys on $\rho=0{,}027\,\mu\Omega\cdot\text{m}$. Yksiköistä: $1\,\mu\Omega\cdot\text{m}=10^{-6}\,\Omega\cdot\text{m}$. Mikä on johdon resistanssi? → **0{,}0090 Ω**
 
-- Tilanne: (kupari) Kuparijohdon pituus on ${{l}}\,\text{m}$. Sen poikkipinta-ala (leikkauksen pinta-ala) on ${{A}}\,\text{mm}^2$. Aineen resistiivisyys on $\rho={{rho}}\,\mu\Omega\cdot\text{m}$. / (alumiini) Alumiinijohdon pituus on ${{l}}\,\text{m}$. Sen poikkipinta-ala (leikkauksen pinta-ala) on ${{A}}\,\text{mm}^2$. Aineen resistiivisyys on $\rho={{rho}}\,\mu\Omega\cdot\text{m}$. / (konstantaani) Konstantaanilangan pituus on ${{l}}\,\text{m}$. Sen poikkipinta-ala (leikkauksen pinta-ala) on ${{A}}\,\text{mm}^2$. Aineen resistiivisyys on $\rho={{rho}}\,\mu\Omega\cdot\text{m}$.
+- Tilanne: (kupari) Kuparijohdon pituus on ${{l}}\,\text{m}$. Sen poikkipinta-ala (leikkauksen pinta-ala) on ${{A}}\,\text{mm}^2$. Aineen resistiivisyys on $\rho={{rho}}\,\mu\Omega\cdot\text{m}$. Yksiköistä: $1\,\mu\Omega\cdot\text{m}=10^{-6}\,\Omega\cdot\text{m}$. / (alumiini) Alumiinijohdon pituus on ${{l}}\,\text{m}$. Sen poikkipinta-ala (leikkauksen pinta-ala) on ${{A}}\,\text{mm}^2$. Aineen resistiivisyys on $\rho={{rho}}\,\mu\Omega\cdot\text{m}$. Yksiköistä: $1\,\mu\Omega\cdot\text{m}=10^{-6}\,\Omega\cdot\text{m}$. / (konstantaani) Konstantaanilangan pituus on ${{l}}\,\text{m}$. Sen poikkipinta-ala (leikkauksen pinta-ala) on ${{A}}\,\text{mm}^2$. Aineen resistiivisyys on $\rho={{rho}}\,\mu\Omega\cdot\text{m}$. Yksiköistä: $1\,\mu\Omega\cdot\text{m}=10^{-6}\,\Omega\cdot\text{m}$.
 - Kysymys: Mikä on johdon resistanssi?
 - Ratkaisu:
   1. **Mitä tiedät ja mitä kysytään.** Tiedät: $l={{l}}\,\text{m}$, $A={{A}}\,\text{mm}^2$ ja $\rho={{rho}}\,\mu\Omega\cdot\text{m}$. Kysytään: resistanssi $R$.
@@ -173,9 +175,9 @@ Suomi: Johtimen resistanssi · English: Resistance of a wire · Selkosuomi: Johd
 
 ### Variantti `pituus`
 
-**Suomi: esimerkki.** Kuparijohtimen poikkipinta-ala on $1{,}50\,\text{mm}^2$ ja resistanssi $0{,}28\,\Omega$. Aineen resistiivisyys on $\rho=0{,}017\,\mu\Omega\cdot\text{m}$. Kuinka pitkä johdin on? → **25 m**
+**Suomi: esimerkki.** Kuparijohtimen poikkipinta-ala on $1{,}50\,\text{mm}^2$ ja resistanssi $0{,}28\,\Omega$. Aineen resistiivisyys on $\rho=0{,}017\,\mu\Omega\cdot\text{m}$. Huomaa, että $1\,\mu\Omega\cdot\text{m}=10^{-6}\,\Omega\cdot\text{m}$. Kuinka pitkä johdin on? → **25 m**
 
-- Tilanne: (kupari) Kuparijohtimen poikkipinta-ala on ${{A}}\,\text{mm}^2$ ja resistanssi ${{R}}\,\Omega$. Aineen resistiivisyys on $\rho={{rho}}\,\mu\Omega\cdot\text{m}$. / (alumiini) Alumiinijohtimen poikkipinta-ala on ${{A}}\,\text{mm}^2$ ja resistanssi ${{R}}\,\Omega$. Aineen resistiivisyys on $\rho={{rho}}\,\mu\Omega\cdot\text{m}$. / (konstantaani) Konstantaanilangan poikkipinta-ala on ${{A}}\,\text{mm}^2$ ja resistanssi ${{R}}\,\Omega$. Aineen resistiivisyys on $\rho={{rho}}\,\mu\Omega\cdot\text{m}$.
+- Tilanne: (kupari) Kuparijohtimen poikkipinta-ala on ${{A}}\,\text{mm}^2$ ja resistanssi ${{R}}\,\Omega$. Aineen resistiivisyys on $\rho={{rho}}\,\mu\Omega\cdot\text{m}$. Huomaa, että $1\,\mu\Omega\cdot\text{m}=10^{-6}\,\Omega\cdot\text{m}$. / (alumiini) Alumiinijohtimen poikkipinta-ala on ${{A}}\,\text{mm}^2$ ja resistanssi ${{R}}\,\Omega$. Aineen resistiivisyys on $\rho={{rho}}\,\mu\Omega\cdot\text{m}$. Huomaa, että $1\,\mu\Omega\cdot\text{m}=10^{-6}\,\Omega\cdot\text{m}$. / (konstantaani) Konstantaanilangan poikkipinta-ala on ${{A}}\,\text{mm}^2$ ja resistanssi ${{R}}\,\Omega$. Aineen resistiivisyys on $\rho={{rho}}\,\mu\Omega\cdot\text{m}$. Huomaa, että $1\,\mu\Omega\cdot\text{m}=10^{-6}\,\Omega\cdot\text{m}$.
 - Kysymys: Kuinka pitkä johdin on?
 - Ratkaisu:
   1. **Annettu ja kysytty.** Annettu: $R={{R}}\,\Omega$, $A={{A}}\,\text{mm}^2$ ja $\rho={{rho}}\,\mu\Omega\cdot\text{m}$. Kysytty: pituus $l$.
@@ -189,9 +191,9 @@ Suomi: Johtimen resistanssi · English: Resistance of a wire · Selkosuomi: Johd
   - `pituus-vaarin`: Kaava on ratkaistu väärin. Pituus on $l=RA:\rho$.
   - `pituus-kertoimet`: Tarkista muunnokset: molemmissa on kerroin $10^{-6}$, ja ne supistuvat.
 
-**English: esimerkki.** The cross-sectional area of a copper wire is $1.50\,\text{mm}^2$ and its resistance $0.28\,\Omega$. The resistivity is $\rho=0.017\,\mu\Omega\cdot\text{m}$. How long is the wire? → **25 m**
+**English: esimerkki.** The cross-sectional area of a copper wire is $1.50\,\text{mm}^2$ and its resistance $0.28\,\Omega$. The resistivity is $\rho=0.017\,\mu\Omega\cdot\text{m}$. Note that $1\,\mu\Omega\cdot\text{m}=10^{-6}\,\Omega\cdot\text{m}$. How long is the wire? → **25 m**
 
-- Tilanne: (kupari) The cross-sectional area of a copper wire is ${{A}}\,\text{mm}^2$ and its resistance ${{R}}\,\Omega$. The resistivity is $\rho={{rho}}\,\mu\Omega\cdot\text{m}$. / (alumiini) The cross-sectional area of an aluminium wire is ${{A}}\,\text{mm}^2$ and its resistance ${{R}}\,\Omega$. The resistivity is $\rho={{rho}}\,\mu\Omega\cdot\text{m}$. / (konstantaani) The cross-sectional area of a constantan wire is ${{A}}\,\text{mm}^2$ and its resistance ${{R}}\,\Omega$. The resistivity is $\rho={{rho}}\,\mu\Omega\cdot\text{m}$.
+- Tilanne: (kupari) The cross-sectional area of a copper wire is ${{A}}\,\text{mm}^2$ and its resistance ${{R}}\,\Omega$. The resistivity is $\rho={{rho}}\,\mu\Omega\cdot\text{m}$. Note that $1\,\mu\Omega\cdot\text{m}=10^{-6}\,\Omega\cdot\text{m}$. / (alumiini) The cross-sectional area of an aluminium wire is ${{A}}\,\text{mm}^2$ and its resistance ${{R}}\,\Omega$. The resistivity is $\rho={{rho}}\,\mu\Omega\cdot\text{m}$. Note that $1\,\mu\Omega\cdot\text{m}=10^{-6}\,\Omega\cdot\text{m}$. / (konstantaani) The cross-sectional area of a constantan wire is ${{A}}\,\text{mm}^2$ and its resistance ${{R}}\,\Omega$. The resistivity is $\rho={{rho}}\,\mu\Omega\cdot\text{m}$. Note that $1\,\mu\Omega\cdot\text{m}=10^{-6}\,\Omega\cdot\text{m}$.
 - Kysymys: How long is the wire?
 - Ratkaisu:
   1. **Given and asked.** Given: $R={{R}}\,\Omega$, $A={{A}}\,\text{mm}^2$ and $\rho={{rho}}\,\mu\Omega\cdot\text{m}$. Asked: the length $l$.
@@ -205,9 +207,9 @@ Suomi: Johtimen resistanssi · English: Resistance of a wire · Selkosuomi: Johd
   - `pituus-vaarin`: The formula was solved wrongly. The length is $l=RA:\rho$.
   - `pituus-kertoimet`: Check the conversions: both have the factor $10^{-6}$, and they cancel.
 
-**Selkosuomi: esimerkki.** Kuparijohdon poikkipinta-ala (leikkauksen pinta-ala) on $1{,}50\,\text{mm}^2$. Resistanssi on $0{,}28\,\Omega$ ja resistiivisyys $\rho=0{,}017\,\mu\Omega\cdot\text{m}$. Kuinka pitkä johto on? → **25 m**
+**Selkosuomi: esimerkki.** Kuparijohdon poikkipinta-ala (leikkauksen pinta-ala) on $1{,}50\,\text{mm}^2$. Resistanssi on $0{,}28\,\Omega$ ja resistiivisyys $\rho=0{,}017\,\mu\Omega\cdot\text{m}$. Yksiköistä: $1\,\mu\Omega\cdot\text{m}=10^{-6}\,\Omega\cdot\text{m}$. Kuinka pitkä johto on? → **25 m**
 
-- Tilanne: (kupari) Kuparijohdon poikkipinta-ala (leikkauksen pinta-ala) on ${{A}}\,\text{mm}^2$. Resistanssi on ${{R}}\,\Omega$ ja resistiivisyys $\rho={{rho}}\,\mu\Omega\cdot\text{m}$. / (alumiini) Alumiinijohdon poikkipinta-ala (leikkauksen pinta-ala) on ${{A}}\,\text{mm}^2$. Resistanssi on ${{R}}\,\Omega$ ja resistiivisyys $\rho={{rho}}\,\mu\Omega\cdot\text{m}$. / (konstantaani) Konstantaanilangan poikkipinta-ala (leikkauksen pinta-ala) on ${{A}}\,\text{mm}^2$. Resistanssi on ${{R}}\,\Omega$ ja resistiivisyys $\rho={{rho}}\,\mu\Omega\cdot\text{m}$.
+- Tilanne: (kupari) Kuparijohdon poikkipinta-ala (leikkauksen pinta-ala) on ${{A}}\,\text{mm}^2$. Resistanssi on ${{R}}\,\Omega$ ja resistiivisyys $\rho={{rho}}\,\mu\Omega\cdot\text{m}$. Yksiköistä: $1\,\mu\Omega\cdot\text{m}=10^{-6}\,\Omega\cdot\text{m}$. / (alumiini) Alumiinijohdon poikkipinta-ala (leikkauksen pinta-ala) on ${{A}}\,\text{mm}^2$. Resistanssi on ${{R}}\,\Omega$ ja resistiivisyys $\rho={{rho}}\,\mu\Omega\cdot\text{m}$. Yksiköistä: $1\,\mu\Omega\cdot\text{m}=10^{-6}\,\Omega\cdot\text{m}$. / (konstantaani) Konstantaanilangan poikkipinta-ala (leikkauksen pinta-ala) on ${{A}}\,\text{mm}^2$. Resistanssi on ${{R}}\,\Omega$ ja resistiivisyys $\rho={{rho}}\,\mu\Omega\cdot\text{m}$. Yksiköistä: $1\,\mu\Omega\cdot\text{m}=10^{-6}\,\Omega\cdot\text{m}$.
 - Kysymys: Kuinka pitkä johto on?
 - Ratkaisu:
   1. **Mitä tiedät ja mitä kysytään.** Tiedät: $R={{R}}\,\Omega$, $A={{A}}\,\text{mm}^2$ ja $\rho={{rho}}\,\mu\Omega\cdot\text{m}$. Kysytään: pituus $l$.
@@ -645,7 +647,7 @@ Suomi: Vastuksen teho · English: Power in a resistor · Selkosuomi: Vastuksen t
   4. **Yksiköt.** Yksiköitä ei tarvitse muuttaa.
   5. **Sijoita.** $P=\dfrac{ ({{U}}\,\text{V})^2 }{ {{R}}\,\Omega }$
   6. **Vastaus.** $P={{a}}\,\text{W}$. Vastauksessa on {{sn}} merkitsevää numeroa, kuten lähtöarvoissa.
-  7. **Tarkista.** Pienempi resistanssi antaa suuremman tehon.
+  7. **Tarkista.** Samalla jännitteellä pienempi resistanssi antaa suuremman tehon.
 - Virhepalautteet:
   - `jannitteesta-ei-nelio`: Neliöi jännite: $P=U^2:R$.
 
@@ -864,61 +866,111 @@ Suomi: Sulake ja ryhmäjohdon virta · English: Fuse and current of a branch cir
 - Virhepalautteet:
   - `virta-suurin`: Laske kaikkien laitteiden virrat yhteen.
 
-### Variantti `laukeaako`
+### Variantti `ylikuorma-ei`
 
-**Suomi: esimerkki.** Saman sulakkeen takana ovat laitteet, joiden tehot ovat $1{,}50\,\text{kW}$, $1{,}00\,\text{kW}$ ja $0{,}450\,\text{kW}$. Verkkojännite on $230\,\text{V}$. Sulake on $16\,\text{A}$. Mitä sulakkeelle käy, kun laitteet ovat päällä pitkään? → **Sulake kestää.**
+**Suomi: esimerkki.** Saman sulakkeen takana ovat laitteet, joiden tehot ovat $1{,}50\,\text{kW}$, $1{,}00\,\text{kW}$ ja $0{,}450\,\text{kW}$. Verkkojännite on $230\,\text{V}$. Sulake on $16\,\text{A}$. Ylikuormittuuko ryhmäjohto, eli onko virta suurempi kuin sulakkeen $16\,\text{A}$? → **Ei: virta on alle $16\,\text{A}$.**
 
 - Tilanne: Saman sulakkeen takana ovat laitteet, joiden tehot ovat ${{p1}}\,\text{kW}$, ${{p2}}\,\text{kW}$ ja ${{p3}}\,\text{kW}$. Verkkojännite on $230\,\text{V}$. Sulake on $16\,\text{A}$.
-- Kysymys: Mitä sulakkeelle käy, kun laitteet ovat päällä pitkään?
-- Vaihtoehdot: Sulake kestää. / Sulake palaa.
+- Kysymys: Ylikuormittuuko ryhmäjohto, eli onko virta suurempi kuin sulakkeen $16\,\text{A}$?
+- Vaihtoehdot: Ei: virta on alle $16\,\text{A}$. / Kyllä: virta on yli $16\,\text{A}$.
 - Kuvan vaihtoteksti: Kytkentäkaavio: vaihtojännitelähde, sulake ja kolme rinnankytkettyä laitetta, joiden tehot ovat P1, P2 ja P3.
 - Ratkaisu:
   1. **Annettu ja kysytty.** Annettu: tehot ${{p1}}\,\text{kW}$, ${{p2}}\,\text{kW}$ ja ${{p3}}\,\text{kW}$ sekä $U=230\,\text{V}$. Kysytty: ryhmäjohdon virta.
   2. **Periaate.** Laitteet ovat rinnan, joten niiden virrat lasketaan yhteen sulakkeessa.
   3. **Kaava.** $I=\dfrac{P_1+P_2+P_3}{U}$
   4. **Muunnos.** Kun jännite ilmoitetaan kilovoltteina, $U=0{,}230\,\text{kV}$, tehot voi pitää kilowatteina.
-  5. **Sijoitus.** $I=\dfrac{ ({{p1}}+{{p2}}+{{p3}})\,\text{kW} }{0{,}230\,\text{kV}}$
-  6. **Vastaus.** {{a}} Virta lasketaan yllä, ja sitä verrataan sulakkeen rajaan $16\,\text{A}$.
-  7. **Järkevyys.** Sulake suojaa johtoa: liian suuri virta katkaisee piirin.
+  5. **Sijoitus.** Laitteiden yhteisteho on $P=({{p1}}+{{p2}}+{{p3}})\,\text{kW}$. Sitä verrataan tehoon, jolla virta on $16\,\text{A}$: $P_\text{max}=UI=0{,}230\,\text{kV}\cdot16\,\text{A}=3{,}68\,\text{kW}$.
+  6. **Vastaus.** $P<3{,}68\,\text{kW}$, joten $I<16\,\text{A}$ eikä johto ylikuormitu.
+  7. **Järkevyys.** Ylikuormitettu sulake katkaisee virran ajan kuluessa ja suojaa johtoa.
 - Virhepalautteet:
-  - `laukeaako-kestaa`: Laske kaikkien laitteiden yhteinen virta ja vertaa sitä rajaan.
-  - `laukeaako-palaa`: Laske virta $I=P:U$ ja vertaa sitä rajaan. Tehoja ei verrata ampeereihin.
+  - `ylikuorma-kylla`: Laske virta $I=P:U$ ja vertaa sitä rajaan. Tehoja ei verrata ampeereihin.
 
-**English: esimerkki.** Behind one fuse there are devices with powers $1.50\,\text{kW}$, $1.00\,\text{kW}$ and $0.450\,\text{kW}$. The mains voltage is $230\,\text{V}$. The fuse is rated $16\,\text{A}$. What happens to the fuse when the devices stay on for a long time? → **The fuse holds.**
+**English: esimerkki.** Behind one fuse there are devices with powers $1.50\,\text{kW}$, $1.00\,\text{kW}$ and $0.450\,\text{kW}$. The mains voltage is $230\,\text{V}$. The fuse is rated $16\,\text{A}$. Is the branch circuit overloaded, that is, is the current larger than the $16\,\text{A}$ of the fuse? → **No: the current is below $16\,\text{A}$.**
 
 - Tilanne: Behind one fuse there are devices with powers ${{p1}}\,\text{kW}$, ${{p2}}\,\text{kW}$ and ${{p3}}\,\text{kW}$. The mains voltage is $230\,\text{V}$. The fuse is rated $16\,\text{A}$.
-- Kysymys: What happens to the fuse when the devices stay on for a long time?
-- Vaihtoehdot: The fuse holds. / The fuse blows.
+- Kysymys: Is the branch circuit overloaded, that is, is the current larger than the $16\,\text{A}$ of the fuse?
+- Vaihtoehdot: No: the current is below $16\,\text{A}$. / Yes: the current is above $16\,\text{A}$.
 - Kuvan vaihtoteksti: Circuit diagram: an AC source, a fuse and three devices in parallel with powers P1, P2 and P3.
 - Ratkaisu:
   1. **Given and asked.** Given: powers ${{p1}}\,\text{kW}$, ${{p2}}\,\text{kW}$ and ${{p3}}\,\text{kW}$ and $U=230\,\text{V}$. Asked: the current of the branch circuit.
   2. **Principle.** The devices are in parallel, so their currents add in the fuse.
   3. **Formula.** $I=\dfrac{P_1+P_2+P_3}{U}$
   4. **Conversion.** With the voltage in kilovolts, $U=0.230\,\text{kV}$, the powers can stay in kilowatts.
-  5. **Substitution.** $I=\dfrac{ ({{p1}}+{{p2}}+{{p3}})\,\text{kW} }{0.230\,\text{kV}}$
-  6. **Answer.** {{a}} The current calculated above is compared with the $16\,\text{A}$ rating of the fuse.
-  7. **Check.** The fuse protects the wire: too large a current opens the circuit.
+  5. **Substitution.** The total power of the devices is $P=({{p1}}+{{p2}}+{{p3}})\,\text{kW}$. Compare it with the power at which the current is $16\,\text{A}$: $P_\text{max}=UI=0.230\,\text{kV}\cdot16\,\text{A}=3.68\,\text{kW}$.
+  6. **Answer.** $P<3.68\,\text{kW}$, so $I<16\,\text{A}$ and the circuit is not overloaded.
+  7. **Check.** An overloaded fuse opens the circuit after a while and protects the wire.
 - Virhepalautteet:
-  - `laukeaako-kestaa`: Add up the current of all the devices and compare it with the rating.
-  - `laukeaako-palaa`: Calculate $I=P:U$ and compare it with the rating. Do not compare watts with amperes.
+  - `ylikuorma-kylla`: Calculate $I=P:U$ and compare it with the rating. Do not compare watts with amperes.
 
-**Selkosuomi: esimerkki.** Yhden sulakkeen takana on kolme laitetta. Niiden tehot ovat $1{,}50\,\text{kW}$, $1{,}00\,\text{kW}$ ja $0{,}450\,\text{kW}$. Jännite on $230\,\text{V}$. Sulakkeen raja on $16\,\text{A}$. Mitä sulakkeelle käy, kun laitteet ovat kauan päällä? → **Sulake kestää.**
+**Selkosuomi: esimerkki.** Yhden sulakkeen takana on kolme laitetta. Niiden tehot ovat $1{,}50\,\text{kW}$, $1{,}00\,\text{kW}$ ja $0{,}450\,\text{kW}$. Jännite on $230\,\text{V}$. Sulakkeen raja on $16\,\text{A}$. Ylikuormittuuko johto? Toisin sanoen: onko virta suurempi kuin $16\,\text{A}$? → **Ei. Virta on alle $16\,\text{A}$.**
 
 - Tilanne: Yhden sulakkeen takana on kolme laitetta. Niiden tehot ovat ${{p1}}\,\text{kW}$, ${{p2}}\,\text{kW}$ ja ${{p3}}\,\text{kW}$. Jännite on $230\,\text{V}$. Sulakkeen raja on $16\,\text{A}$.
-- Kysymys: Mitä sulakkeelle käy, kun laitteet ovat kauan päällä?
-- Vaihtoehdot: Sulake kestää. / Sulake palaa.
+- Kysymys: Ylikuormittuuko johto? Toisin sanoen: onko virta suurempi kuin $16\,\text{A}$?
+- Vaihtoehdot: Ei. Virta on alle $16\,\text{A}$. / Kyllä. Virta on yli $16\,\text{A}$.
 - Kuvan vaihtoteksti: Piirikaavio. Sulakkeen takana on kolme laitetta rinnan: P1, P2 ja P3.
 - Ratkaisu:
   1. **Mitä tiedät ja mitä kysytään.** Tiedät: tehot ${{p1}}\,\text{kW}$, ${{p2}}\,\text{kW}$ ja ${{p3}}\,\text{kW}$ ja $U=230\,\text{V}$. Kysytään: sulakkeen läpi kulkeva virta.
   2. **Idea.** Laitteet ovat rinnan. Sulakkeessa niiden virrat lasketaan yhteen.
   3. **Kaava.** $I=\dfrac{P_1+P_2+P_3}{U}$
   4. **Yksiköt.** Muuta jännite kilovolteiksi: $U=0{,}230\,\text{kV}$. Tehot voivat olla kilowatteina.
-  5. **Sijoita.** $I=\dfrac{ ({{p1}}+{{p2}}+{{p3}})\,\text{kW} }{0{,}230\,\text{kV}}$
-  6. **Vastaus.** {{a}} Vertaa virtaa sulakkeen rajaan $16\,\text{A}$.
-  7. **Tarkista.** Sulake katkaisee virran, jos virta on liian suuri.
+  5. **Sijoita.** Laitteiden teho yhteensä on $P=({{p1}}+{{p2}}+{{p3}})\,\text{kW}$. Vertaa sitä tehoon, jolla virta on $16\,\text{A}$: $P_\text{max}=UI=0{,}230\,\text{kV}\cdot16\,\text{A}=3{,}68\,\text{kW}$.
+  6. **Vastaus.** $P<3{,}68\,\text{kW}$, joten $I<16\,\text{A}$. Johto ei ylikuormitu.
+  7. **Tarkista.** Jos virta on liian suuri, sulake katkaisee sen jonkin ajan kuluttua.
 - Virhepalautteet:
-  - `laukeaako-kestaa`: Laske kaikki virrat yhteen ja vertaa rajaan.
-  - `laukeaako-palaa`: Laske ensin virta $I=P:U$.
+  - `ylikuorma-kylla`: Laske ensin virta $I=P:U$.
+
+### Variantti `ylikuorma-kylla`
+
+**Suomi: esimerkki.** Saman sulakkeen takana ovat laitteet, joiden tehot ovat $2{,}00\,\text{kW}$, $2{,}10\,\text{kW}$ ja $0{,}600\,\text{kW}$. Verkkojännite on $230\,\text{V}$. Sulake on $16\,\text{A}$. Ylikuormittuuko ryhmäjohto, eli onko virta suurempi kuin sulakkeen $16\,\text{A}$? → **Kyllä: virta on yli $16\,\text{A}$.**
+
+- Tilanne: Saman sulakkeen takana ovat laitteet, joiden tehot ovat ${{p1}}\,\text{kW}$, ${{p2}}\,\text{kW}$ ja ${{p3}}\,\text{kW}$. Verkkojännite on $230\,\text{V}$. Sulake on $16\,\text{A}$.
+- Kysymys: Ylikuormittuuko ryhmäjohto, eli onko virta suurempi kuin sulakkeen $16\,\text{A}$?
+- Vaihtoehdot: Ei: virta on alle $16\,\text{A}$. / Kyllä: virta on yli $16\,\text{A}$.
+- Kuvan vaihtoteksti: Kytkentäkaavio: vaihtojännitelähde, sulake ja kolme rinnankytkettyä laitetta, joiden tehot ovat P1, P2 ja P3.
+- Ratkaisu:
+  1. **Annettu ja kysytty.** Annettu: tehot ${{p1}}\,\text{kW}$, ${{p2}}\,\text{kW}$ ja ${{p3}}\,\text{kW}$ sekä $U=230\,\text{V}$. Kysytty: ryhmäjohdon virta.
+  2. **Periaate.** Laitteet ovat rinnan, joten niiden virrat lasketaan yhteen sulakkeessa.
+  3. **Kaava.** $I=\dfrac{P_1+P_2+P_3}{U}$
+  4. **Muunnos.** Kun jännite ilmoitetaan kilovoltteina, $U=0{,}230\,\text{kV}$, tehot voi pitää kilowatteina.
+  5. **Sijoitus.** Laitteiden yhteisteho on $P=({{p1}}+{{p2}}+{{p3}})\,\text{kW}$. Sitä verrataan tehoon, jolla virta on $16\,\text{A}$: $P_\text{max}=UI=0{,}230\,\text{kV}\cdot16\,\text{A}=3{,}68\,\text{kW}$.
+  6. **Vastaus.** $P>3{,}68\,\text{kW}$, joten $I>16\,\text{A}$ ja johto ylikuormittuu.
+  7. **Järkevyys.** Ylikuormitettu sulake katkaisee virran ajan kuluessa ja suojaa johtoa.
+- Virhepalautteet:
+  - `ylikuorma-ei`: Laske kaikkien laitteiden yhteinen virta ja vertaa sitä rajaan.
+
+**English: esimerkki.** Behind one fuse there are devices with powers $2.00\,\text{kW}$, $2.10\,\text{kW}$ and $0.600\,\text{kW}$. The mains voltage is $230\,\text{V}$. The fuse is rated $16\,\text{A}$. Is the branch circuit overloaded, that is, is the current larger than the $16\,\text{A}$ of the fuse? → **Yes: the current is above $16\,\text{A}$.**
+
+- Tilanne: Behind one fuse there are devices with powers ${{p1}}\,\text{kW}$, ${{p2}}\,\text{kW}$ and ${{p3}}\,\text{kW}$. The mains voltage is $230\,\text{V}$. The fuse is rated $16\,\text{A}$.
+- Kysymys: Is the branch circuit overloaded, that is, is the current larger than the $16\,\text{A}$ of the fuse?
+- Vaihtoehdot: No: the current is below $16\,\text{A}$. / Yes: the current is above $16\,\text{A}$.
+- Kuvan vaihtoteksti: Circuit diagram: an AC source, a fuse and three devices in parallel with powers P1, P2 and P3.
+- Ratkaisu:
+  1. **Given and asked.** Given: powers ${{p1}}\,\text{kW}$, ${{p2}}\,\text{kW}$ and ${{p3}}\,\text{kW}$ and $U=230\,\text{V}$. Asked: the current of the branch circuit.
+  2. **Principle.** The devices are in parallel, so their currents add in the fuse.
+  3. **Formula.** $I=\dfrac{P_1+P_2+P_3}{U}$
+  4. **Conversion.** With the voltage in kilovolts, $U=0.230\,\text{kV}$, the powers can stay in kilowatts.
+  5. **Substitution.** The total power of the devices is $P=({{p1}}+{{p2}}+{{p3}})\,\text{kW}$. Compare it with the power at which the current is $16\,\text{A}$: $P_\text{max}=UI=0.230\,\text{kV}\cdot16\,\text{A}=3.68\,\text{kW}$.
+  6. **Answer.** $P>3.68\,\text{kW}$, so $I>16\,\text{A}$ and the circuit is overloaded.
+  7. **Check.** An overloaded fuse opens the circuit after a while and protects the wire.
+- Virhepalautteet:
+  - `ylikuorma-ei`: Add up the current of all the devices and compare it with the rating.
+
+**Selkosuomi: esimerkki.** Yhden sulakkeen takana on kolme laitetta. Niiden tehot ovat $2{,}00\,\text{kW}$, $2{,}10\,\text{kW}$ ja $0{,}600\,\text{kW}$. Jännite on $230\,\text{V}$. Sulakkeen raja on $16\,\text{A}$. Ylikuormittuuko johto? Toisin sanoen: onko virta suurempi kuin $16\,\text{A}$? → **Kyllä. Virta on yli $16\,\text{A}$.**
+
+- Tilanne: Yhden sulakkeen takana on kolme laitetta. Niiden tehot ovat ${{p1}}\,\text{kW}$, ${{p2}}\,\text{kW}$ ja ${{p3}}\,\text{kW}$. Jännite on $230\,\text{V}$. Sulakkeen raja on $16\,\text{A}$.
+- Kysymys: Ylikuormittuuko johto? Toisin sanoen: onko virta suurempi kuin $16\,\text{A}$?
+- Vaihtoehdot: Ei. Virta on alle $16\,\text{A}$. / Kyllä. Virta on yli $16\,\text{A}$.
+- Kuvan vaihtoteksti: Piirikaavio. Sulakkeen takana on kolme laitetta rinnan: P1, P2 ja P3.
+- Ratkaisu:
+  1. **Mitä tiedät ja mitä kysytään.** Tiedät: tehot ${{p1}}\,\text{kW}$, ${{p2}}\,\text{kW}$ ja ${{p3}}\,\text{kW}$ ja $U=230\,\text{V}$. Kysytään: sulakkeen läpi kulkeva virta.
+  2. **Idea.** Laitteet ovat rinnan. Sulakkeessa niiden virrat lasketaan yhteen.
+  3. **Kaava.** $I=\dfrac{P_1+P_2+P_3}{U}$
+  4. **Yksiköt.** Muuta jännite kilovolteiksi: $U=0{,}230\,\text{kV}$. Tehot voivat olla kilowatteina.
+  5. **Sijoita.** Laitteiden teho yhteensä on $P=({{p1}}+{{p2}}+{{p3}})\,\text{kW}$. Vertaa sitä tehoon, jolla virta on $16\,\text{A}$: $P_\text{max}=UI=0{,}230\,\text{kV}\cdot16\,\text{A}=3{,}68\,\text{kW}$.
+  6. **Vastaus.** $P>3{,}68\,\text{kW}$, joten $I>16\,\text{A}$. Johto ylikuormittuu eli siinä on liikaa virtaa.
+  7. **Tarkista.** Jos virta on liian suuri, sulake katkaisee sen jonkin ajan kuluttua.
+- Virhepalautteet:
+  - `ylikuorma-ei`: Laske kaikki virrat yhteen ja vertaa rajaan.
 
 ## 9. Sisäinen resistanssi (fy6-8)
 
@@ -926,9 +978,9 @@ Suomi: Sisäinen resistanssi · English: Internal resistance · Selkosuomi: Pari
 
 ### Variantti `resistanssi`
 
-**Suomi: esimerkki.** AA-pariston napajännite on $1{,}50\,\text{V}$, kun virta on $0{,}200\,\text{A}$, ja $1{,}14\,\text{V}$, kun virta on $0{,}650\,\text{A}$. Mikä on sisäinen resistanssi? → **0{,}80 Ω**
+**Suomi: esimerkki.** AA-pariston napajännite on $1{,}48\,\text{V}$, kun virta on $0{,}200\,\text{A}$, ja $1{,}24\,\text{V}$, kun virta on $0{,}800\,\text{A}$. Mikä on sisäinen resistanssi? → **0{,}40 Ω**
 
-- Tilanne: (aa) AA-pariston napajännite on ${{u1}}\,\text{V}$, kun virta on ${{i1}}\,\text{A}$, ja ${{u2}}\,\text{V}$, kun virta on ${{i2}}\,\text{A}$. / (akku) Litiumioniakun napajännite on ${{u1}}\,\text{V}$, kun virta on ${{i1}}\,\text{A}$, ja ${{u2}}\,\text{V}$, kun virta on ${{i2}}\,\text{A}$. / (yhdeksan) Yhdeksän voltin pariston napajännite on ${{u1}}\,\text{V}$, kun virta on ${{i1}}\,\text{A}$, ja ${{u2}}\,\text{V}$, kun virta on ${{i2}}\,\text{A}$.
+- Tilanne: (aa) AA-pariston napajännite on ${{u1}}\,\text{V}$, kun virta on ${{i1}}\,\text{A}$, ja ${{u2}}\,\text{V}$, kun virta on ${{i2}}\,\text{A}$. / (yhdeksan) Yhdeksän voltin pariston napajännite on ${{u1}}\,\text{V}$, kun virta on ${{i1}}\,\text{A}$, ja ${{u2}}\,\text{V}$, kun virta on ${{i2}}\,\text{A}$.
 - Kysymys: Mikä on sisäinen resistanssi?
 - Ratkaisu:
   1. **Annettu ja kysytty.** Annettu: $U_1={{u1}}\,\text{V}$, $I_1={{i1}}\,\text{A}$, $U_2={{u2}}\,\text{V}$ ja $I_2={{i2}}\,\text{A}$. Kysytty: $R_\text{s}$.
@@ -942,9 +994,9 @@ Suomi: Sisäinen resistanssi · English: Internal resistance · Selkosuomi: Pari
   - `resistanssi-osamaara`: Yksittäisen mittauksen $U:I$ on kuorman resistanssi. Käytä jännitteen ja virran muutoksia.
   - `resistanssi-kaanteis`: Osamäärä on väärin päin: jännitteen muutos jaetaan virran muutoksella.
 
-**English: esimerkki.** The terminal voltage of an AA cell is $1.50\,\text{V}$ at a current of $0.200\,\text{A}$ and $1.14\,\text{V}$ at $0.650\,\text{A}$. What is the internal resistance? → **0.80 Ω**
+**English: esimerkki.** The terminal voltage of an AA cell is $1.48\,\text{V}$ at a current of $0.200\,\text{A}$ and $1.24\,\text{V}$ at $0.800\,\text{A}$. What is the internal resistance? → **0.40 Ω**
 
-- Tilanne: (aa) The terminal voltage of an AA cell is ${{u1}}\,\text{V}$ at a current of ${{i1}}\,\text{A}$ and ${{u2}}\,\text{V}$ at ${{i2}}\,\text{A}$. / (akku) The terminal voltage of a lithium-ion cell is ${{u1}}\,\text{V}$ at a current of ${{i1}}\,\text{A}$ and ${{u2}}\,\text{V}$ at ${{i2}}\,\text{A}$. / (yhdeksan) The terminal voltage of a nine-volt battery is ${{u1}}\,\text{V}$ at a current of ${{i1}}\,\text{A}$ and ${{u2}}\,\text{V}$ at ${{i2}}\,\text{A}$.
+- Tilanne: (aa) The terminal voltage of an AA cell is ${{u1}}\,\text{V}$ at a current of ${{i1}}\,\text{A}$ and ${{u2}}\,\text{V}$ at ${{i2}}\,\text{A}$. / (yhdeksan) The terminal voltage of a nine-volt battery is ${{u1}}\,\text{V}$ at a current of ${{i1}}\,\text{A}$ and ${{u2}}\,\text{V}$ at ${{i2}}\,\text{A}$.
 - Kysymys: What is the internal resistance?
 - Ratkaisu:
   1. **Given and asked.** Given: $U_1={{u1}}\,\text{V}$, $I_1={{i1}}\,\text{A}$, $U_2={{u2}}\,\text{V}$ and $I_2={{i2}}\,\text{A}$. Asked: $R_\text{s}$.
@@ -958,9 +1010,9 @@ Suomi: Sisäinen resistanssi · English: Internal resistance · Selkosuomi: Pari
   - `resistanssi-osamaara`: $U:I$ of one reading is the resistance of the load. Use the changes of voltage and current.
   - `resistanssi-kaanteis`: The fraction is upside down: divide the change of voltage by the change of current.
 
-**Selkosuomi: esimerkki.** AA-pariston napojen jännite on $1{,}50\,\text{V}$, kun virta on $0{,}200\,\text{A}$. Kun virta on $0{,}650\,\text{A}$, jännite on $1{,}14\,\text{V}$. Mikä on sisäinen resistanssi? → **0{,}80 Ω**
+**Selkosuomi: esimerkki.** AA-pariston napojen jännite on $1{,}48\,\text{V}$, kun virta on $0{,}200\,\text{A}$. Kun virta on $0{,}800\,\text{A}$, jännite on $1{,}24\,\text{V}$. Mikä on sisäinen resistanssi? → **0{,}40 Ω**
 
-- Tilanne: (aa) AA-pariston napojen jännite on ${{u1}}\,\text{V}$, kun virta on ${{i1}}\,\text{A}$. Kun virta on ${{i2}}\,\text{A}$, jännite on ${{u2}}\,\text{V}$. / (akku) Litiumakun napojen jännite on ${{u1}}\,\text{V}$, kun virta on ${{i1}}\,\text{A}$. Kun virta on ${{i2}}\,\text{A}$, jännite on ${{u2}}\,\text{V}$. / (yhdeksan) 9 voltin pariston napojen jännite on ${{u1}}\,\text{V}$, kun virta on ${{i1}}\,\text{A}$. Kun virta on ${{i2}}\,\text{A}$, jännite on ${{u2}}\,\text{V}$.
+- Tilanne: (aa) AA-pariston napojen jännite on ${{u1}}\,\text{V}$, kun virta on ${{i1}}\,\text{A}$. Kun virta on ${{i2}}\,\text{A}$, jännite on ${{u2}}\,\text{V}$. / (yhdeksan) 9 voltin pariston napojen jännite on ${{u1}}\,\text{V}$, kun virta on ${{i1}}\,\text{A}$. Kun virta on ${{i2}}\,\text{A}$, jännite on ${{u2}}\,\text{V}$.
 - Kysymys: Mikä on sisäinen resistanssi?
 - Ratkaisu:
   1. **Mitä tiedät ja mitä kysytään.** Tiedät: $U_1={{u1}}\,\text{V}$, $I_1={{i1}}\,\text{A}$, $U_2={{u2}}\,\text{V}$ ja $I_2={{i2}}\,\text{A}$. Kysytään: $R_\text{s}$.
@@ -976,46 +1028,46 @@ Suomi: Sisäinen resistanssi · English: Internal resistance · Selkosuomi: Pari
 
 ### Variantti `lahdejannite`
 
-**Suomi: esimerkki.** AA-pariston napajännite on $1{,}50\,\text{V}$, kun virta on $0{,}200\,\text{A}$, ja $1{,}14\,\text{V}$, kun virta on $0{,}650\,\text{A}$. Mikä on lähdejännite? → **1{,}66 V**
+**Suomi: esimerkki.** AA-pariston napajännite on $1{,}48\,\text{V}$, kun virta on $0{,}200\,\text{A}$, ja $1{,}24\,\text{V}$, kun virta on $0{,}800\,\text{A}$. Mikä on lähdejännite? → **1{,}56 V**
 
-- Tilanne: (aa) AA-pariston napajännite on ${{u1}}\,\text{V}$, kun virta on ${{i1}}\,\text{A}$, ja ${{u2}}\,\text{V}$, kun virta on ${{i2}}\,\text{A}$. / (akku) Litiumioniakun napajännite on ${{u1}}\,\text{V}$, kun virta on ${{i1}}\,\text{A}$, ja ${{u2}}\,\text{V}$, kun virta on ${{i2}}\,\text{A}$. / (yhdeksan) Yhdeksän voltin pariston napajännite on ${{u1}}\,\text{V}$, kun virta on ${{i1}}\,\text{A}$, ja ${{u2}}\,\text{V}$, kun virta on ${{i2}}\,\text{A}$.
+- Tilanne: (aa) AA-pariston napajännite on ${{u1}}\,\text{V}$, kun virta on ${{i1}}\,\text{A}$, ja ${{u2}}\,\text{V}$, kun virta on ${{i2}}\,\text{A}$. / (yhdeksan) Yhdeksän voltin pariston napajännite on ${{u1}}\,\text{V}$, kun virta on ${{i1}}\,\text{A}$, ja ${{u2}}\,\text{V}$, kun virta on ${{i2}}\,\text{A}$.
 - Kysymys: Mikä on lähdejännite?
 - Ratkaisu:
   1. **Annettu ja kysytty.** Annettu: $U_1={{u1}}\,\text{V}$, $I_1={{i1}}\,\text{A}$, $U_2={{u2}}\,\text{V}$ ja $I_2={{i2}}\,\text{A}$. Kysytty: $E$.
   2. **Periaate.** Napajännite pienenee virran kasvaessa, koska sisäisessä resistanssissa on jännitehäviö.
-  3. **Kaava.** $R_\text{s}=\dfrac{U_1-U_2}{I_2-I_1}$ ja $E=U_1+R_\text{s}I_1$
+  3. **Kaava.** $E=U_1+R_\text{s}I_1=U_1+\dfrac{U_1-U_2}{I_2-I_1}\,I_1$
   4. **Muunnos.** Muunnoksia ei tarvita.
-  5. **Sijoitus.** $R_\text{s}=\dfrac{ {{u1}}\,\text{V}-{{u2}}\,\text{V} }{ {{i2}}\,\text{A}-{{i1}}\,\text{A} }$, ja $E={{u1}}\,\text{V}+R_\text{s}\cdot {{i1}}\,\text{A}$
+  5. **Sijoitus.** $E={{u1}}\,\text{V}+\dfrac{({{u1}}-{{u2}})\,\text{V}}{({{i2}}-{{i1}})\,\text{A}}\cdot {{i1}}\,\text{A}$
   6. **Vastaus.** $E={{a}}\,\text{V}$.
   7. **Järkevyys.** Sisäinen resistanssi on paristoissa tyypillisesti murto-osia ohmista tai muutama ohmi, ja lähdejännite on hieman napajännitettä suurempi.
 - Virhepalautteet:
   - `lahdejannite-etumerkki`: Lähdejännite on suurempi kuin napajännite: $E=U+R_\text{s}I$.
 
-**English: esimerkki.** The terminal voltage of an AA cell is $1.50\,\text{V}$ at a current of $0.200\,\text{A}$ and $1.14\,\text{V}$ at $0.650\,\text{A}$. What is the source voltage (emf)? → **1.66 V**
+**English: esimerkki.** The terminal voltage of an AA cell is $1.48\,\text{V}$ at a current of $0.200\,\text{A}$ and $1.24\,\text{V}$ at $0.800\,\text{A}$. What is the source voltage (emf)? → **1.56 V**
 
-- Tilanne: (aa) The terminal voltage of an AA cell is ${{u1}}\,\text{V}$ at a current of ${{i1}}\,\text{A}$ and ${{u2}}\,\text{V}$ at ${{i2}}\,\text{A}$. / (akku) The terminal voltage of a lithium-ion cell is ${{u1}}\,\text{V}$ at a current of ${{i1}}\,\text{A}$ and ${{u2}}\,\text{V}$ at ${{i2}}\,\text{A}$. / (yhdeksan) The terminal voltage of a nine-volt battery is ${{u1}}\,\text{V}$ at a current of ${{i1}}\,\text{A}$ and ${{u2}}\,\text{V}$ at ${{i2}}\,\text{A}$.
+- Tilanne: (aa) The terminal voltage of an AA cell is ${{u1}}\,\text{V}$ at a current of ${{i1}}\,\text{A}$ and ${{u2}}\,\text{V}$ at ${{i2}}\,\text{A}$. / (yhdeksan) The terminal voltage of a nine-volt battery is ${{u1}}\,\text{V}$ at a current of ${{i1}}\,\text{A}$ and ${{u2}}\,\text{V}$ at ${{i2}}\,\text{A}$.
 - Kysymys: What is the source voltage (emf)?
 - Ratkaisu:
   1. **Given and asked.** Given: $U_1={{u1}}\,\text{V}$, $I_1={{i1}}\,\text{A}$, $U_2={{u2}}\,\text{V}$ and $I_2={{i2}}\,\text{A}$. Asked: $E$.
   2. **Principle.** The terminal voltage falls as the current grows, because of the voltage drop in the internal resistance.
-  3. **Formula.** $R_\text{s}=\dfrac{U_1-U_2}{I_2-I_1}$ and $E=U_1+R_\text{s}I_1$
+  3. **Formula.** $E=U_1+R_\text{s}I_1=U_1+\dfrac{U_1-U_2}{I_2-I_1}\,I_1$
   4. **Conversion.** No conversions are needed.
-  5. **Substitution.** $R_\text{s}=\dfrac{ {{u1}}\,\text{V}-{{u2}}\,\text{V} }{ {{i2}}\,\text{A}-{{i1}}\,\text{A} }$, and $E={{u1}}\,\text{V}+R_\text{s}\cdot {{i1}}\,\text{A}$
+  5. **Substitution.** $E={{u1}}\,\text{V}+\dfrac{({{u1}}-{{u2}})\,\text{V}}{({{i2}}-{{i1}})\,\text{A}}\cdot {{i1}}\,\text{A}$
   6. **Answer.** $E={{a}}\,\text{V}$.
   7. **Check.** A cell's internal resistance is typically a fraction of an ohm to a few ohms, and the emf is a little above the terminal voltage.
 - Virhepalautteet:
   - `lahdejannite-etumerkki`: The emf is larger than the terminal voltage: $E=U+R_\text{s}I$.
 
-**Selkosuomi: esimerkki.** AA-pariston napojen jännite on $1{,}50\,\text{V}$, kun virta on $0{,}200\,\text{A}$. Kun virta on $0{,}650\,\text{A}$, jännite on $1{,}14\,\text{V}$. Mikä on lähdejännite? → **1{,}66 V**
+**Selkosuomi: esimerkki.** AA-pariston napojen jännite on $1{,}48\,\text{V}$, kun virta on $0{,}200\,\text{A}$. Kun virta on $0{,}800\,\text{A}$, jännite on $1{,}24\,\text{V}$. Mikä on lähdejännite? → **1{,}56 V**
 
-- Tilanne: (aa) AA-pariston napojen jännite on ${{u1}}\,\text{V}$, kun virta on ${{i1}}\,\text{A}$. Kun virta on ${{i2}}\,\text{A}$, jännite on ${{u2}}\,\text{V}$. / (akku) Litiumakun napojen jännite on ${{u1}}\,\text{V}$, kun virta on ${{i1}}\,\text{A}$. Kun virta on ${{i2}}\,\text{A}$, jännite on ${{u2}}\,\text{V}$. / (yhdeksan) 9 voltin pariston napojen jännite on ${{u1}}\,\text{V}$, kun virta on ${{i1}}\,\text{A}$. Kun virta on ${{i2}}\,\text{A}$, jännite on ${{u2}}\,\text{V}$.
+- Tilanne: (aa) AA-pariston napojen jännite on ${{u1}}\,\text{V}$, kun virta on ${{i1}}\,\text{A}$. Kun virta on ${{i2}}\,\text{A}$, jännite on ${{u2}}\,\text{V}$. / (yhdeksan) 9 voltin pariston napojen jännite on ${{u1}}\,\text{V}$, kun virta on ${{i1}}\,\text{A}$. Kun virta on ${{i2}}\,\text{A}$, jännite on ${{u2}}\,\text{V}$.
 - Kysymys: Mikä on lähdejännite?
 - Ratkaisu:
   1. **Mitä tiedät ja mitä kysytään.** Tiedät: $U_1={{u1}}\,\text{V}$, $I_1={{i1}}\,\text{A}$, $U_2={{u2}}\,\text{V}$ ja $I_2={{i2}}\,\text{A}$. Kysytään: $E$.
   2. **Idea.** Kun virta kasvaa, pariston napojen jännite pienenee. Syy on pariston sisäinen resistanssi.
-  3. **Kaava.** $R_\text{s}=\dfrac{U_1-U_2}{I_2-I_1}$ ja $E=U_1+R_\text{s}I_1$
+  3. **Kaava.** $E=U_1+R_\text{s}I_1=U_1+\dfrac{U_1-U_2}{I_2-I_1}\,I_1$
   4. **Yksiköt.** Yksiköitä ei tarvitse muuttaa.
-  5. **Sijoita.** $R_\text{s}=\dfrac{ {{u1}}\,\text{V}-{{u2}}\,\text{V} }{ {{i2}}\,\text{A}-{{i1}}\,\text{A} }$, ja $E={{u1}}\,\text{V}+R_\text{s}\cdot {{i1}}\,\text{A}$
+  5. **Sijoita.** $E={{u1}}\,\text{V}+\dfrac{({{u1}}-{{u2}})\,\text{V}}{({{i2}}-{{i1}})\,\text{A}}\cdot {{i1}}\,\text{A}$
   6. **Vastaus.** $E={{a}}\,\text{V}$.
   7. **Tarkista.** Lähdejännite on vähän suurempi kuin napajännite.
 - Virhepalautteet:
@@ -1236,44 +1288,44 @@ Suomi: Kondensaattorin varaus ja jännite · English: Charge and voltage of a ca
 
 ### Variantti `suurin-jannite`
 
-**Suomi: esimerkki.** Paperieristeen paksuus on $0{,}050\,\text{mm}$ ja läpilyöntilujuus $16\,\text{MV/m}$. Kuinka suuri jännite eristeen yli voi enintään olla? Vastaa kilovoltteina. → **0{,}80 kV**
+**Suomi: esimerkki.** Paperieristeen paksuus on $0{,}050\,\text{mm}$ ja läpilyöntilujuus $16\,\text{MV/m}$. Millä jännitteellä eriste pettää? Vastaa kilovoltteina. → **0{,}80 kV**
 
 - Tilanne: (paperi) Paperieristeen paksuus on ${{d}}\,\text{mm}$ ja läpilyöntilujuus ${{E}}\,\text{MV/m}$. / (lasi) Lasieristeen paksuus on ${{d}}\,\text{mm}$ ja läpilyöntilujuus ${{E}}\,\text{MV/m}$. / (teflon) Teflon-eristeen paksuus on ${{d}}\,\text{mm}$ ja läpilyöntilujuus ${{E}}\,\text{MV/m}$.
-- Kysymys: Kuinka suuri jännite eristeen yli voi enintään olla? Vastaa kilovoltteina.
+- Kysymys: Millä jännitteellä eriste pettää? Vastaa kilovoltteina.
 - Ratkaisu:
-  1. **Annettu ja kysytty.** Annettu: $E_\text{max}={{E}}\,\text{MV/m}$ ja $d={{d}}\,\text{mm}$. Kysytty: suurin jännite $U_\text{max}$.
-  2. **Periaate.** Eriste kestää kentän, joka on enintään läpilyöntilujuus.
+  1. **Annettu ja kysytty.** Annettu: $E_\text{max}={{E}}\,\text{MV/m}$ ja $d={{d}}\,\text{mm}$. Kysytty: läpilyöntijännite $U_\text{max}$.
+  2. **Periaate.** Eriste pettää, kun kentänvoimakkuus ylittää läpilyöntilujuuden.
   3. **Kaava.** $U_\text{max}=E_\text{max}d$
   4. **Muunnos.** $1\,\text{MV/m}\cdot 1\,\text{mm}=10^{6}\,\tfrac{\text{V}}{\text{m}}\cdot 10^{-3}\,\text{m}=1\,\text{kV}$
   5. **Sijoitus.** $U_\text{max}={{E}}\,\text{MV/m}\cdot {{d}}\,\text{mm}$
   6. **Vastaus.** $U_\text{max}={{a}}\,\text{kV}$. Lähtöarvoissa on kaksi merkitsevää numeroa.
   7. **Järkevyys.** Paksumpi eriste kestää suuremman jännitteen.
 - Virhepalautteet:
-  - `suurin-jannite-jako`: Lujuus on jaettu paksuudella. Suurin jännite on $U_\text{max}=E_\text{max}d$.
+  - `suurin-jannite-jako`: Lujuus on jaettu paksuudella. Läpilyöntijännite on $U_\text{max}=E_\text{max}d$.
   - `suurin-jannite-mm`: Millimetrit on käytetty metreinä: $1\,\text{mm}=10^{-3}\,\text{m}$.
 
-**English: esimerkki.** A paper dielectric is $0.050\,\text{mm}$ thick and its dielectric strength is $16\,\text{MV/m}$. What is the largest voltage allowed across it? Answer in kilovolts. → **0.80 kV**
+**English: esimerkki.** A paper dielectric is $0.050\,\text{mm}$ thick and its dielectric strength is $16\,\text{MV/m}$. At what voltage does the dielectric break down? Answer in kilovolts. → **0.80 kV**
 
 - Tilanne: (paperi) A paper dielectric is ${{d}}\,\text{mm}$ thick and its dielectric strength is ${{E}}\,\text{MV/m}$. / (lasi) A glass dielectric is ${{d}}\,\text{mm}$ thick and its dielectric strength is ${{E}}\,\text{MV/m}$. / (teflon) A teflon dielectric is ${{d}}\,\text{mm}$ thick and its dielectric strength is ${{E}}\,\text{MV/m}$.
-- Kysymys: What is the largest voltage allowed across it? Answer in kilovolts.
+- Kysymys: At what voltage does the dielectric break down? Answer in kilovolts.
 - Ratkaisu:
-  1. **Given and asked.** Given: $E_\text{max}={{E}}\,\text{MV/m}$ and $d={{d}}\,\text{mm}$. Asked: the largest voltage $U_\text{max}$.
-  2. **Principle.** The dielectric withstands a field up to its dielectric strength.
+  1. **Given and asked.** Given: $E_\text{max}={{E}}\,\text{MV/m}$ and $d={{d}}\,\text{mm}$. Asked: the breakdown voltage $U_\text{max}$.
+  2. **Principle.** The dielectric breaks down when the field exceeds its dielectric strength.
   3. **Formula.** $U_\text{max}=E_\text{max}d$
   4. **Conversion.** $1\,\text{MV/m}\cdot 1\,\text{mm}=10^{6}\,\tfrac{\text{V}}{\text{m}}\cdot 10^{-3}\,\text{m}=1\,\text{kV}$
   5. **Substitution.** $U_\text{max}={{E}}\,\text{MV/m}\cdot {{d}}\,\text{mm}$
   6. **Answer.** $U_\text{max}={{a}}\,\text{kV}$. The data have two significant figures.
   7. **Check.** A thicker dielectric withstands a higher voltage.
 - Virhepalautteet:
-  - `suurin-jannite-jako`: The strength was divided by the thickness. The largest voltage is $U_\text{max}=E_\text{max}d$.
+  - `suurin-jannite-jako`: The strength was divided by the thickness. The breakdown voltage is $U_\text{max}=E_\text{max}d$.
   - `suurin-jannite-mm`: Millimetres were used as metres: $1\,\text{mm}=10^{-3}\,\text{m}$.
 
-**Selkosuomi: esimerkki.** Paperieristeen paksuus on $0{,}050\,\text{mm}$. Se kestää enintään kentän $16\,\text{MV/m}$ (läpilyöntilujuus). Kuinka suuri jännite voi enintään olla? Vastaa kilovoltteina. → **0{,}80 kV**
+**Selkosuomi: esimerkki.** Paperieristeen paksuus on $0{,}050\,\text{mm}$. Se kestää enintään kentän $16\,\text{MV/m}$ (läpilyöntilujuus). Millä jännitteellä eriste pettää? Vastaa kilovoltteina. → **0{,}80 kV**
 
 - Tilanne: (paperi) Paperieristeen paksuus on ${{d}}\,\text{mm}$. Se kestää enintään kentän ${{E}}\,\text{MV/m}$ (läpilyöntilujuus). / (lasi) Lasieristeen paksuus on ${{d}}\,\text{mm}$. Se kestää enintään kentän ${{E}}\,\text{MV/m}$ (läpilyöntilujuus). / (teflon) Teflon-eristeen paksuus on ${{d}}\,\text{mm}$. Se kestää enintään kentän ${{E}}\,\text{MV/m}$ (läpilyöntilujuus).
-- Kysymys: Kuinka suuri jännite voi enintään olla? Vastaa kilovoltteina.
+- Kysymys: Millä jännitteellä eriste pettää? Vastaa kilovoltteina.
 - Ratkaisu:
-  1. **Mitä tiedät ja mitä kysytään.** Tiedät: $E_\text{max}={{E}}\,\text{MV/m}$ ja $d={{d}}\,\text{mm}$. Kysytään: suurin jännite $U_\text{max}$.
+  1. **Mitä tiedät ja mitä kysytään.** Tiedät: $E_\text{max}={{E}}\,\text{MV/m}$ ja $d={{d}}\,\text{mm}$. Kysytään: läpilyöntijännite $U_\text{max}$ (jännite, jolla eriste pettää).
   2. **Idea.** Jos kenttä on liian suuri, eristeen läpi syntyy kipinä.
   3. **Kaava.** $U_\text{max}=E_\text{max}d$
   4. **Yksiköt.** $1\,\text{MV/m}\cdot 1\,\text{mm}=10^{6}\,\tfrac{\text{V}}{\text{m}}\cdot 10^{-3}\,\text{m}=1\,\text{kV}$

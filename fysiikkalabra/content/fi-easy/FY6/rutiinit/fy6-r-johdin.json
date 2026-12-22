@@ -4,9 +4,9 @@
  "variantit": {
   "resistanssi": {
    "tilanne": {
-    "kupari": "Kuparijohdon pituus on ${{l}}\\,\\text{m}$. Sen poikkipinta-ala (leikkauksen pinta-ala) on ${{A}}\\,\\text{mm}^2$. Aineen resistiivisyys on $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$.",
-    "alumiini": "Alumiinijohdon pituus on ${{l}}\\,\\text{m}$. Sen poikkipinta-ala (leikkauksen pinta-ala) on ${{A}}\\,\\text{mm}^2$. Aineen resistiivisyys on $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$.",
-    "konstantaani": "Konstantaanilangan pituus on ${{l}}\\,\\text{m}$. Sen poikkipinta-ala (leikkauksen pinta-ala) on ${{A}}\\,\\text{mm}^2$. Aineen resistiivisyys on $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$."
+    "kupari": "Kuparijohdon pituus on ${{l}}\\,\\text{m}$. Sen poikkipinta-ala (leikkauksen pinta-ala) on ${{A}}\\,\\text{mm}^2$. Aineen resistiivisyys on $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$. Yksiköistä: $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$.",
+    "alumiini": "Alumiinijohdon pituus on ${{l}}\\,\\text{m}$. Sen poikkipinta-ala (leikkauksen pinta-ala) on ${{A}}\\,\\text{mm}^2$. Aineen resistiivisyys on $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$. Yksiköistä: $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$.",
+    "konstantaani": "Konstantaanilangan pituus on ${{l}}\\,\\text{m}$. Sen poikkipinta-ala (leikkauksen pinta-ala) on ${{A}}\\,\\text{mm}^2$. Aineen resistiivisyys on $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$. Yksiköistä: $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$."
    },
    "kysymys": "Mikä on johdon resistanssi?",
    "ratkaisu": [
@@ -21,9 +21,9 @@
   },
   "pituus": {
    "tilanne": {
-    "kupari": "Kuparijohdon poikkipinta-ala (leikkauksen pinta-ala) on ${{A}}\\,\\text{mm}^2$. Resistanssi on ${{R}}\\,\\Omega$ ja resistiivisyys $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$.",
-    "alumiini": "Alumiinijohdon poikkipinta-ala (leikkauksen pinta-ala) on ${{A}}\\,\\text{mm}^2$. Resistanssi on ${{R}}\\,\\Omega$ ja resistiivisyys $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$.",
-    "konstantaani": "Konstantaanilangan poikkipinta-ala (leikkauksen pinta-ala) on ${{A}}\\,\\text{mm}^2$. Resistanssi on ${{R}}\\,\\Omega$ ja resistiivisyys $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$."
+    "kupari": "Kuparijohdon poikkipinta-ala (leikkauksen pinta-ala) on ${{A}}\\,\\text{mm}^2$. Resistanssi on ${{R}}\\,\\Omega$ ja resistiivisyys $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$. Yksiköistä: $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$.",
+    "alumiini": "Alumiinijohdon poikkipinta-ala (leikkauksen pinta-ala) on ${{A}}\\,\\text{mm}^2$. Resistanssi on ${{R}}\\,\\Omega$ ja resistiivisyys $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$. Yksiköistä: $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$.",
+    "konstantaani": "Konstantaanilangan poikkipinta-ala (leikkauksen pinta-ala) on ${{A}}\\,\\text{mm}^2$. Resistanssi on ${{R}}\\,\\Omega$ ja resistiivisyys $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$. Yksiköistä: $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$."
    },
    "kysymys": "Kuinka pitkä johto on?",
    "ratkaisu": [
