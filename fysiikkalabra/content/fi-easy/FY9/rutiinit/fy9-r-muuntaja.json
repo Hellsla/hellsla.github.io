@@ -22,9 +22,9 @@
   },
   "i2": {
    "tilanne": {
-    "halogeeni": "Halogeenilamppu saa sähkön muuntajasta. Muuntaja on ideaalinen (siinä ei ole häviöitä), ja virta on vaihtovirtaa. Ensiökäämissä on ${{n1}}$ kierrosta ja toisiokäämissä ${{n2}}$ kierrosta. Ensiökäämin virta on ${{i1}}\\,\\text{A}$.",
-    "pienoisrata": "Pienoisrautatie saa sähkön muuntajasta. Muuntaja on ideaalinen (siinä ei ole häviöitä), ja virta on vaihtovirtaa. Ensiökäämissä on ${{n1}}$ kierrosta ja toisiokäämissä ${{n2}}$ kierrosta. Ensiökäämin virta on ${{i1}}\\,\\text{A}$.",
-    "ovikello": "Ovikello saa sähkön muuntajasta. Muuntaja on ideaalinen (siinä ei ole häviöitä), ja virta on vaihtovirtaa. Ensiökäämissä on ${{n1}}$ kierrosta ja toisiokäämissä ${{n2}}$ kierrosta. Ensiökäämin virta on ${{i1}}\\,\\text{A}$."
+    "halogeeni": "Halogeenilamppu saa vaihtovirran muuntajasta. Muuntaja on ideaalinen (siinä ei ole häviöitä). Ensiökäämissä on ${{n1}}$ kierrosta ja toisiokäämissä ${{n2}}$ kierrosta. Ensiökäämin virta on ${{i1}}\\,\\text{A}$.",
+    "pienoisrata": "Pienoisrautatie saa vaihtovirran muuntajasta. Muuntaja on ideaalinen (siinä ei ole häviöitä). Ensiökäämissä on ${{n1}}$ kierrosta ja toisiokäämissä ${{n2}}$ kierrosta. Ensiökäämin virta on ${{i1}}\\,\\text{A}$.",
+    "ovikello": "Ovikello saa vaihtovirran muuntajasta. Muuntaja on ideaalinen (siinä ei ole häviöitä). Ensiökäämissä on ${{n1}}$ kierrosta ja toisiokäämissä ${{n2}}$ kierrosta. Ensiökäämin virta on ${{i1}}\\,\\text{A}$."
    },
    "kysymys": "Laske toisiokäämin virta yksikössä $\\text{A}$.",
    "ratkaisu": [

@@ -4,10 +4,10 @@
  "variantit": {
   "taajuus": {
    "tilanne": {
-    "laser": "Punainen laserosoitin lähettää valoa, jonka aallonpituus tyhjiössä on ${{lam}}\\,\\text{nm}$. Valon nopeus on $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$.",
-    "vihrea": "Vihreä ledi lähettää valoa, jonka aallonpituus tyhjiössä on ${{lam}}\\,\\text{nm}$. Valon nopeus on $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$.",
-    "sininen": "Sininen ledi lähettää valoa, jonka aallonpituus tyhjiössä on ${{lam}}\\,\\text{nm}$. Valon nopeus on $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$.",
-    "infrapuna": "Kaukosäätimen infrapunaledi lähettää valoa, jonka aallonpituus tyhjiössä on ${{lam}}\\,\\text{nm}$. Valon nopeus on $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$."
+    "laser": "Punainen laserosoitin lähettää valoa, jonka aallonpituus tyhjiössä on ${{lam}}\\,\\text{nm}$. Valon nopeus tyhjiössä on $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$.",
+    "vihrea": "Vihreä ledi lähettää valoa, jonka aallonpituus tyhjiössä on ${{lam}}\\,\\text{nm}$. Valon nopeus tyhjiössä on $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$.",
+    "sininen": "Sininen ledi lähettää valoa, jonka aallonpituus tyhjiössä on ${{lam}}\\,\\text{nm}$. Valon nopeus tyhjiössä on $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$.",
+    "infrapuna": "Kaukosäätimen infrapunaledi lähettää valoa, jonka aallonpituus tyhjiössä on ${{lam}}\\,\\text{nm}$. Valon nopeus tyhjiössä on $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$."
    },
    "kysymys": "Laske valon taajuus yksikössä $\\text{THz}$.",
    "ratkaisu": [

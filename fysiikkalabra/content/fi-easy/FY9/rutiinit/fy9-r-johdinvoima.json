@@ -14,16 +14,16 @@
     "**Periaate.** Magneettikenttä työntää virtajohdinta. Kun johdin on kohtisuorassa kenttää vastaan, voima on $F_\\text{M}=I\\ell B$. Voima on kohtisuorassa sekä virtaa että kenttää vastaan.",
     "**Kaava.** $F_\\text{M}=I\\ell B$",
     "**Muunnokset.** $B={{B}}\\cdot10^{-3}\\,\\text{T}$ ja $\\ell={{l}}\\cdot10^{-2}\\,\\text{m}$.",
-    "**Laskeminen.** $F_\\text{M}={{I}}\\,\\text{A}\\cdot{{l}}\\cdot10^{-2}\\,\\text{m}\\cdot{{B}}\\cdot10^{-3}\\,\\text{T}$",
+    "**Laskeminen.** $F_\\text{M}={ {{I}}\\,\\text{A} }\\cdot{ {{l}}\\cdot10^{-2}\\,\\text{m} }\\cdot{ {{B}}\\cdot10^{-3}\\,\\text{T} }$",
     "**Vastaus.** $F_\\text{M}={{a}}\\,\\text{mN}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Tarkista yksiköt: $\\text{A}\\cdot\\text{m}\\cdot\\text{T}=\\text{N}$. Koulun laboratoriossa voima on pieni, alle $1\\,\\text{N}$."
    ]
   },
   "virta": {
    "tilanne": {
-    "koe": "Suora johdin on tasaisessa (homogeenisessa) magneettikentässä. Johdin on kohtisuorassa kenttää vastaan, eli niiden välinen kulma on $90^\\circ$. Kenttä kohdistaa johtimen tähän osaan voiman ${{F}}\\,\\text{mN}$. Kentän voimakkuutta kuvaa magneettivuon tiheys. Se on ${{B}}\\,\\text{mT}$. Kentässä olevan osan pituus on ${{l}}\\,\\text{cm}$.",
-    "tanko": "Vaakasuora metallitanko on tasaisessa (homogeenisessa) magneettikentässä. Tanko on kohtisuorassa kenttää vastaan, eli kulma on $90^\\circ$. Tangossa kulkee sähkövirta. Kenttä kohdistaa johtimen tähän osaan voiman ${{F}}\\,\\text{mN}$. Kentän voimakkuutta kuvaa magneettivuon tiheys. Se on ${{B}}\\,\\text{mT}$. Kentässä olevan osan pituus on ${{l}}\\,\\text{cm}$.",
-    "moottori": "Sähkömoottorin käämissä on suora osa. Se on kohtisuorassa tasaista (homogeenista) magneettikenttää vastaan, eli kulma on $90^\\circ$. Kenttä kohdistaa johtimen tähän osaan voiman ${{F}}\\,\\text{mN}$. Kentän voimakkuutta kuvaa magneettivuon tiheys. Se on ${{B}}\\,\\text{mT}$. Kentässä olevan osan pituus on ${{l}}\\,\\text{cm}$."
+    "koe": "Suora johdin on tasaisessa (homogeenisessa) magneettikentässä. Johdin on kohtisuorassa kenttää vastaan, eli niiden välinen kulma on $90^\\circ$. Kenttä kohdistaa kentässä olevaan osaan voiman ${{F}}\\,\\text{mN}$. Kentän voimakkuutta kuvaa magneettivuon tiheys. Se on ${{B}}\\,\\text{mT}$. Kentässä olevan osan pituus on ${{l}}\\,\\text{cm}$.",
+    "tanko": "Vaakasuora metallitanko on tasaisessa (homogeenisessa) magneettikentässä. Tanko on kohtisuorassa kenttää vastaan, eli kulma on $90^\\circ$. Tangossa kulkee sähkövirta. Kenttä kohdistaa kentässä olevaan osaan voiman ${{F}}\\,\\text{mN}$. Kentän voimakkuutta kuvaa magneettivuon tiheys. Se on ${{B}}\\,\\text{mT}$. Kentässä olevan osan pituus on ${{l}}\\,\\text{cm}$.",
+    "moottori": "Sähkömoottorin käämissä on suora osa. Se on kohtisuorassa tasaista (homogeenista) magneettikenttää vastaan, eli kulma on $90^\\circ$. Kenttä kohdistaa kentässä olevaan osaan voiman ${{F}}\\,\\text{mN}$. Kentän voimakkuutta kuvaa magneettivuon tiheys. Se on ${{B}}\\,\\text{mT}$. Kentässä olevan osan pituus on ${{l}}\\,\\text{cm}$."
    },
    "kysymys": "Laske johtimessa kulkeva virta yksikössä $\\text{A}$.",
    "ratkaisu": [
@@ -33,14 +33,14 @@
     "**Muunnokset.** $F_\\text{M}={{F}}\\cdot10^{-3}\\,\\text{N}$, $B={{B}}\\cdot10^{-3}\\,\\text{T}$ ja $\\ell={{l}}\\cdot10^{-2}\\,\\text{m}$.",
     "**Laskeminen.** $I=\\dfrac{ {{F}}\\cdot10^{-3}\\,\\text{N} }{ {{l}}\\cdot10^{-2}\\,\\text{m}\\cdot{{B}}\\cdot10^{-3}\\,\\text{T} }$",
     "**Vastaus.** $I={{a}}\\,\\text{A}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?** Virta ${{a}}\\,\\text{A}$ on koejohtimelle tavallinen. Kun virta kasvaa, voima kasvaa samassa suhteessa."
+    "**Onko järkevä?** Virta ${{a}}\\,\\text{A}$ on tällaiselle johtimelle tavallinen. Kun virta kasvaa, voima kasvaa samassa suhteessa."
    ]
   },
   "pituus": {
    "tilanne": {
-    "koe": "Suora johdin on tasaisessa (homogeenisessa) magneettikentässä. Johdin on kohtisuorassa kenttää vastaan, eli niiden välinen kulma on $90^\\circ$. Kenttä kohdistaa johtimen tähän osaan voiman ${{F}}\\,\\text{mN}$. Kentän voimakkuutta kuvaa magneettivuon tiheys. Se on ${{B}}\\,\\text{mT}$. Virta on ${{I}}\\,\\text{A}$.",
-    "tanko": "Vaakasuora metallitanko on tasaisessa (homogeenisessa) magneettikentässä. Tanko on kohtisuorassa kenttää vastaan, eli kulma on $90^\\circ$. Tangossa kulkee sähkövirta. Kenttä kohdistaa johtimen tähän osaan voiman ${{F}}\\,\\text{mN}$. Kentän voimakkuutta kuvaa magneettivuon tiheys. Se on ${{B}}\\,\\text{mT}$. Virta on ${{I}}\\,\\text{A}$.",
-    "moottori": "Sähkömoottorin käämissä on suora osa. Se on kohtisuorassa tasaista (homogeenista) magneettikenttää vastaan, eli kulma on $90^\\circ$. Kenttä kohdistaa johtimen tähän osaan voiman ${{F}}\\,\\text{mN}$. Kentän voimakkuutta kuvaa magneettivuon tiheys. Se on ${{B}}\\,\\text{mT}$. Virta on ${{I}}\\,\\text{A}$."
+    "koe": "Suora johdin on tasaisessa (homogeenisessa) magneettikentässä. Johdin on kohtisuorassa kenttää vastaan, eli niiden välinen kulma on $90^\\circ$. Kenttä kohdistaa kentässä olevaan osaan voiman ${{F}}\\,\\text{mN}$. Kentän voimakkuutta kuvaa magneettivuon tiheys. Se on ${{B}}\\,\\text{mT}$. Virta on ${{I}}\\,\\text{A}$.",
+    "tanko": "Vaakasuora metallitanko on tasaisessa (homogeenisessa) magneettikentässä. Tanko on kohtisuorassa kenttää vastaan, eli kulma on $90^\\circ$. Tangossa kulkee sähkövirta. Kenttä kohdistaa kentässä olevaan osaan voiman ${{F}}\\,\\text{mN}$. Kentän voimakkuutta kuvaa magneettivuon tiheys. Se on ${{B}}\\,\\text{mT}$. Virta on ${{I}}\\,\\text{A}$.",
+    "moottori": "Sähkömoottorin käämissä on suora osa. Se on kohtisuorassa tasaista (homogeenista) magneettikenttää vastaan, eli kulma on $90^\\circ$. Kenttä kohdistaa kentässä olevaan osaan voiman ${{F}}\\,\\text{mN}$. Kentän voimakkuutta kuvaa magneettivuon tiheys. Se on ${{B}}\\,\\text{mT}$. Virta on ${{I}}\\,\\text{A}$."
    },
    "kysymys": "Laske kentässä olevan johtimen osan pituus yksikössä $\\text{cm}$.",
    "ratkaisu": [
@@ -50,7 +50,7 @@
     "**Muunnokset.** $F_\\text{M}={{F}}\\cdot10^{-3}\\,\\text{N}$ ja $B={{B}}\\cdot10^{-3}\\,\\text{T}$. Saat tuloksen metreinä. Muunna se senttimetreiksi.",
     "**Laskeminen.** $\\ell=\\dfrac{ {{F}}\\cdot10^{-3}\\,\\text{N} }{ {{I}}\\,\\text{A}\\cdot{{B}}\\cdot10^{-3}\\,\\text{T} }$",
     "**Vastaus.** $\\ell={{a}}\\,\\text{cm}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?** Pituus ${{a}}\\,\\text{cm}$ sopii pöydällä tehtävään kokeeseen. Yksiköt: $\\text{N}/(\\text{A}\\cdot\\text{T})=\\text{m}$."
+    "**Onko järkevä?** Pituus ${{a}}\\,\\text{cm}$ sopii tällaiselle johtimelle. Yksiköt: $\\text{N}/(\\text{A}\\cdot\\text{T})=\\text{m}$."
    ]
   }
  },

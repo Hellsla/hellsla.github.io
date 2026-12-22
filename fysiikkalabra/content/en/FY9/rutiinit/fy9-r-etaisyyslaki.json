@@ -15,7 +15,7 @@
     "**Principle.** The radiation of a point source spreads in all directions over the surface of a sphere. The area of the sphere grows with the square of the distance, so the dose rate is inversely proportional to the square of the distance.",
     "**Formula.** $\\dot H r^2$ is constant, so $\\dfrac{\\dot H_2}{\\dot H_1}=\\left(\\dfrac{r_1}{r_2}\\right)^2$",
     "**Conversions.** None needed: both distances are in metres. The ratio is turned into a percentage at the end: $1=100\\,\\%$.",
-    "**Substitution.** $\\left(\\dfrac{ {{r1}}\\,\\text{m} }{ {{r2}}\\,\\text{m} }\\right)^2$",
+    "**Substitution.** $\\dfrac{\\dot H_2}{\\dot H_1}=\\left(\\dfrac{ {{r1}}\\,\\text{m} }{ {{r2}}\\,\\text{m} }\\right)^2$",
     "**Answer.** $\\dfrac{\\dot H_2}{\\dot H_1}={{a}}\\,\\%$. The distances have 3 significant figures, so the answer has 3.",
     "**Reasonableness.** The distance grows, so the dose rate falls and the ratio is below $100\\,\\%$."
    ]
@@ -33,7 +33,7 @@
     "**Principle.** The radiation of a point source spreads in all directions over the surface of a sphere. The area of the sphere grows with the square of the distance, so the dose rate is inversely proportional to the square of the distance.",
     "**Formula.** $\\dot H r^2$ is constant, so $\\dfrac{\\dot H_2}{\\dot H_1}=\\left(\\dfrac{r_1}{r_2}\\right)^2$",
     "**Conversions.** None needed: both distances are in metres. The ratio is turned into a percentage at the end: $1=100\\,\\%$.",
-    "**Substitution.** $\\left(\\dfrac{ {{r1}}\\,\\text{m} }{ {{r2}}\\,\\text{m} }\\right)^2$",
+    "**Substitution.** $\\dfrac{\\dot H_2}{\\dot H_1}=\\left(\\dfrac{ {{r1}}\\,\\text{m} }{ {{r2}}\\,\\text{m} }\\right)^2$",
     "**Answer.** $\\dfrac{\\dot H_2}{\\dot H_1}={{a}}\\,\\%$. The distances have 3 significant figures, so the answer has 3.",
     "**Reasonableness.** The distance shrinks, so the dose rate rises and the ratio is above $100\\,\\%$."
    ]

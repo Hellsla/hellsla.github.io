@@ -20,7 +20,7 @@
   },
   "kahdeksasosa": {
    "tilanne": {
-    "sairaala": "A patient in a hospital is given a radioactive tracer. Its half-life is ${{T}}\\,\\text{h}$.",
+    "sairaala": "A patient in a hospital is given a radioactive tracer. Its half-life is ${{T}}\\,\\text{h}$. Only radioactive decay is counted here.",
     "naytteenotto": "A radioactive sample has a half-life of ${{T}}\\,\\text{h}$."
    },
    "kysymys": "After how long has the activity fallen to one eighth of its original value? Give the answer in $\\text{h}$.",

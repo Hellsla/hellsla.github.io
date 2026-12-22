@@ -15,7 +15,7 @@
     "**Periaate.** Pistelähteen säteily leviää joka suuntaan pallon pinnalle. Pallon ala kasvaa verrannollisena etäisyyden neliöön, joten annosnopeus on kääntäen verrannollinen etäisyyden neliöön.",
     "**Kaava.** $\\dot H r^2$ on vakio, joten $\\dfrac{\\dot H_2}{\\dot H_1}=\\left(\\dfrac{r_1}{r_2}\\right)^2$",
     "**Muunnokset.** Ei tarvita: etäisyydet ovat molemmat metreinä. Suhde kerrotaan lopuksi prosenteiksi: $1=100\\,\\%$.",
-    "**Sijoitus.** $\\left(\\dfrac{ {{r1}}\\,\\text{m} }{ {{r2}}\\,\\text{m} }\\right)^2$",
+    "**Sijoitus.** $\\dfrac{\\dot H_2}{\\dot H_1}=\\left(\\dfrac{ {{r1}}\\,\\text{m} }{ {{r2}}\\,\\text{m} }\\right)^2$",
     "**Vastaus.** $\\dfrac{\\dot H_2}{\\dot H_1}={{a}}\\,\\%$. Etäisyyksissä on 3 merkitsevää numeroa, joten vastauksessa on 3.",
     "**Järkevyys.** Etäisyys kasvaa, joten annosnopeus pienenee ja suhde on alle $100\\,\\%$."
    ]
@@ -33,7 +33,7 @@
     "**Periaate.** Pistelähteen säteily leviää joka suuntaan pallon pinnalle. Pallon ala kasvaa verrannollisena etäisyyden neliöön, joten annosnopeus on kääntäen verrannollinen etäisyyden neliöön.",
     "**Kaava.** $\\dot H r^2$ on vakio, joten $\\dfrac{\\dot H_2}{\\dot H_1}=\\left(\\dfrac{r_1}{r_2}\\right)^2$",
     "**Muunnokset.** Ei tarvita: etäisyydet ovat molemmat metreinä. Suhde kerrotaan lopuksi prosenteiksi: $1=100\\,\\%$.",
-    "**Sijoitus.** $\\left(\\dfrac{ {{r1}}\\,\\text{m} }{ {{r2}}\\,\\text{m} }\\right)^2$",
+    "**Sijoitus.** $\\dfrac{\\dot H_2}{\\dot H_1}=\\left(\\dfrac{ {{r1}}\\,\\text{m} }{ {{r2}}\\,\\text{m} }\\right)^2$",
     "**Vastaus.** $\\dfrac{\\dot H_2}{\\dot H_1}={{a}}\\,\\%$. Etäisyyksissä on 3 merkitsevää numeroa, joten vastauksessa on 3.",
     "**Järkevyys.** Etäisyys pienenee, joten annosnopeus kasvaa ja suhde on yli $100\\,\\%$."
    ]

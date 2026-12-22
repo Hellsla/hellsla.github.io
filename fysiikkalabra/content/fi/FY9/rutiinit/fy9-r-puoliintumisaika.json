@@ -20,7 +20,7 @@
   },
   "kahdeksasosa": {
    "tilanne": {
-    "sairaala": "Sairaalassa potilaalle annetaan radioaktiivista merkkiainetta. Sen puoliintumisaika on ${{T}}\\,\\text{h}$.",
+    "sairaala": "Sairaalassa potilaalle annetaan radioaktiivista merkkiainetta. Sen puoliintumisaika on ${{T}}\\,\\text{h}$. Tässä otetaan huomioon vain radioaktiivinen hajoaminen.",
     "naytteenotto": "Radioaktiivisen näytteen puoliintumisaika on ${{T}}\\,\\text{h}$."
    },
    "kysymys": "Kuinka pitkän ajan kuluttua aktiivisuus on pienentynyt kahdeksasosaan alkuperäisestä? Anna vastaus yksikössä $\\text{h}$.",

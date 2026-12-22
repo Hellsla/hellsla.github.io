@@ -12,7 +12,7 @@
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $\\lambda_0={{lam0}}\\,\\text{nm}$, $n={{n}}$. Kysytty: aallonpituus $\\lambda$ vedessä yksikössä $\\text{nm}$.",
     "**Periaate.** Aineessa valo etenee hitaammin, $v=c/n$, mutta taajuus säilyy. Siksi aallonpituus lyhenee.",
-    "**Kaava.** $\\lambda=\\dfrac{\\lambda_0}{n}$",
+    "**Kaava.** $\\lambda=\\dfrac{v}{f}=\\dfrac{c}{nf}$, ja taajuus $f$ on sama kuin tyhjiössä, jossa $\\lambda_0=\\dfrac{c}{f}$. Siksi $\\lambda=\\dfrac{\\lambda_0}{n}$",
     "**Muunnokset.** Ei tarvita: aallonpituus pysyy nanometreinä, ja taitekertoimella ei ole yksikköä.",
     "**Sijoitus.** $\\lambda=\\dfrac{ {{lam0}}\\,\\text{nm} }{ {{n}} }$",
     "**Vastaus.** $\\lambda={{a}}\\,\\text{nm}$. Annetuissa mitatuissa arvoissa on vähimmillään {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
@@ -34,7 +34,7 @@
     "**Muunnokset.** $1\\,\\text{km}=1000\\,\\text{m}$ ja $1\\,\\text{s}=10^{6}\\,\\text{µs}$.",
     "**Sijoitus.** $t=\\dfrac{ {{n}}\\cdot{{L}}\\cdot1000\\,\\text{m} }{2{,}998\\cdot10^{8}\\,\\text{m/s}}$",
     "**Vastaus.** $t={{a}}\\,\\text{µs}$. Annetuissa mitatuissa arvoissa on vähimmillään {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Valo kulkee yhden kilometrin kuitua noin $5\\,\\text{µs}$:ssa, joten aika on pieni."
+    "**Järkevyys.** Valo kulkee yhden kilometrin kuitua noin $5\\,\\text{µs}$:ssa. Pituudella ${{L}}\\,\\text{km}$ aika on siis noin ${{L}}\\cdot5\\,\\text{µs}$, mikä sopii vastaukseen."
    ]
   }
  },

@@ -55,11 +55,11 @@
   },
   "puoliintumispaksuus": {
    "tilanne": {
-    "lyijy": "Gammasäteilyn intensiteetti pienenee kahdeksasosaan. Intensiteetti tarkoittaa säteilyn voimakkuutta. Säteilyä heikentää lyijylevy. Sen paksuus on ${{d}}\\,\\text{cm}$.",
-    "betoni": "Gammasäteilyn intensiteetti pienenee kahdeksasosaan. Intensiteetti tarkoittaa säteilyn voimakkuutta. Säteilyä heikentää betoniseinä. Sen paksuus on ${{d}}\\,\\text{cm}$.",
-    "vesi": "Gammasäteilyn intensiteetti pienenee kahdeksasosaan. Intensiteetti tarkoittaa säteilyn voimakkuutta. Säteilyä heikentää vesikerros. Sen paksuus on ${{d}}\\,\\text{cm}$."
+    "lyijy": "Gammasäteilyn intensiteetti pienenee kahdeksasosaan. Intensiteetti tarkoittaa säteilyn voimakkuutta. Säteilyä heikentää lyijylevy. Sen paksuus on ${{d}}\\,\\text{cm}$. Puoliintumispaksuus on kerros, joka päästää läpi puolet säteilystä.",
+    "betoni": "Gammasäteilyn intensiteetti pienenee kahdeksasosaan. Intensiteetti tarkoittaa säteilyn voimakkuutta. Säteilyä heikentää betoniseinä. Sen paksuus on ${{d}}\\,\\text{cm}$. Puoliintumispaksuus on kerros, joka päästää läpi puolet säteilystä.",
+    "vesi": "Gammasäteilyn intensiteetti pienenee kahdeksasosaan. Intensiteetti tarkoittaa säteilyn voimakkuutta. Säteilyä heikentää vesikerros. Sen paksuus on ${{d}}\\,\\text{cm}$. Puoliintumispaksuus on kerros, joka päästää läpi puolet säteilystä."
    },
-   "kysymys": "Kuinka suuri puoliintumispaksuus on tässä aineessa? Puoliintumispaksuus on kerros, joka päästää läpi puolet säteilystä. Anna vastaus yksikössä $\\text{cm}$.",
+   "kysymys": "Kuinka suuri puoliintumispaksuus on tässä aineessa? Anna vastaus yksikössä $\\text{cm}$.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $d={{d}}\\,\\text{cm}$. Kysytty: puoliintumispaksuus $d_{1/2}$.",
     "**Periaate.** Yksi puoliintumispaksuus puolittaa gammasäteilyn intensiteetin. Intensiteetti tarkoittaa säteilyn voimakkuutta. Kun kerroksia on $n$, jäljellä on $\\left(\\tfrac12\\right)^n$.",

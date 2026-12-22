@@ -4,8 +4,8 @@
  "variantit": {
   "neljasosa": {
    "tilanne": {
-    "varasto": "Jätevarastossa on radioaktiivinen näyte. Sen puoliintumisaika on ${{T}}\\,\\text{d}$. Puoliintumisaika on aika, jossa aktiivisuus pienenee puoleen.",
-    "tutkimus": "Laboratoriossa tutkitaan radioaktiivista näytettä. Sen puoliintumisaika on ${{T}}\\,\\text{d}$. Puoliintumisaika on aika, jossa aktiivisuus pienenee puoleen."
+    "varasto": "Jätevarastossa on radioaktiivinen näyte. Sen puoliintumisaika on ${{T}}\\,\\text{d}$. Puoliintumisaika on aika, jossa aktiivisuus pienenee puoleen. Aktiivisuus kertoo, montako ydintä hajoaa sekunnissa.",
+    "tutkimus": "Laboratoriossa tutkitaan radioaktiivista näytettä. Sen puoliintumisaika on ${{T}}\\,\\text{d}$. Puoliintumisaika on aika, jossa aktiivisuus pienenee puoleen. Aktiivisuus kertoo, montako ydintä hajoaa sekunnissa."
    },
    "kysymys": "Kuinka pitkän ajan päästä aktiivisuus on pienentynyt neljäsosaan? Vertaa alkuun. Anna vastaus yksikössä $\\text{d}$.",
    "ratkaisu": [
@@ -20,8 +20,8 @@
   },
   "kahdeksasosa": {
    "tilanne": {
-    "sairaala": "Potilas saa sairaalassa radioaktiivista merkkiainetta. Merkkiaine näkyy kuvauslaitteessa. Sen puoliintumisaika on ${{T}}\\,\\text{h}$.",
-    "naytteenotto": "Radioaktiivisen näytteen puoliintumisaika on ${{T}}\\,\\text{h}$. Puoliintumisaika on aika, jossa aktiivisuus pienenee puoleen."
+    "sairaala": "Potilas saa sairaalassa radioaktiivista merkkiainetta. Merkkiaine näkyy kuvauslaitteessa. Sen puoliintumisaika on ${{T}}\\,\\text{h}$. Puoliintumisaika on aika, jossa aktiivisuus pienenee puoleen. Aktiivisuus kertoo, montako ydintä hajoaa sekunnissa. Tässä lasketaan vain radioaktiivinen hajoaminen.",
+    "naytteenotto": "Radioaktiivisen näytteen puoliintumisaika on ${{T}}\\,\\text{h}$. Puoliintumisaika on aika, jossa aktiivisuus pienenee puoleen. Aktiivisuus kertoo, montako ydintä hajoaa sekunnissa."
    },
    "kysymys": "Kuinka pitkän ajan päästä aktiivisuus on pienentynyt kahdeksasosaan? Vertaa alkuun. Anna vastaus yksikössä $\\text{h}$.",
    "ratkaisu": [
@@ -36,8 +36,8 @@
   },
   "kuudestoistaosa": {
    "tilanne": {
-    "kuvantaminen": "Sairaalan kuvauksessa käytetään radioaktiivista ainetta. Aine hajoaa nopeasti. Sen puoliintumisaika on ${{T}}\\,\\text{min}$.",
-    "laboratorio": "Laboratoriossa tehdään radioaktiivinen näyte. Sen puoliintumisaika on ${{T}}\\,\\text{min}$."
+    "kuvantaminen": "Sairaalan kuvauksessa käytetään radioaktiivista ainetta. Aine hajoaa nopeasti. Sen puoliintumisaika on ${{T}}\\,\\text{min}$. Puoliintumisaika on aika, jossa aktiivisuus pienenee puoleen. Aktiivisuus kertoo, montako ydintä hajoaa sekunnissa.",
+    "laboratorio": "Laboratoriossa tehdään radioaktiivinen näyte. Sen puoliintumisaika on ${{T}}\\,\\text{min}$. Puoliintumisaika on aika, jossa aktiivisuus pienenee puoleen. Aktiivisuus kertoo, montako ydintä hajoaa sekunnissa."
    },
    "kysymys": "Kuinka pitkän ajan päästä aktiivisuus on pienentynyt kuudestoistaosaan? Vertaa alkuun. Anna vastaus yksikössä $\\text{min}$.",
    "ratkaisu": [
@@ -52,8 +52,8 @@
   },
   "puoliintumisaika": {
    "tilanne": {
-    "varasto": "Jätevarastossa on radioaktiivinen näyte. Sen aktiivisuus pienenee kahdeksasosaan ajassa ${{t}}\\,\\text{d}$. Aktiivisuus kertoo, montako ydintä hajoaa sekunnissa.",
-    "tutkimus": "Tutkija mittaa näytteen aktiivisuutta. Aktiivisuus kertoo, montako ydintä hajoaa sekunnissa. Aktiivisuus pienenee kahdeksasosaan ajassa ${{t}}\\,\\text{d}$."
+    "varasto": "Jätevarastossa on radioaktiivinen näyte. Sen aktiivisuus pienenee kahdeksasosaan ajassa ${{t}}\\,\\text{d}$. Puoliintumisaika on aika, jossa aktiivisuus pienenee puoleen. Aktiivisuus kertoo, montako ydintä hajoaa sekunnissa.",
+    "tutkimus": "Tutkija mittaa näytteen aktiivisuutta. Aktiivisuus pienenee kahdeksasosaan ajassa ${{t}}\\,\\text{d}$. Puoliintumisaika on aika, jossa aktiivisuus pienenee puoleen. Aktiivisuus kertoo, montako ydintä hajoaa sekunnissa."
    },
    "kysymys": "Kuinka pitkä näytteen puoliintumisaika on? Anna vastaus yksikössä $\\text{d}$.",
    "ratkaisu": [

@@ -4,9 +4,9 @@
  "variantit": {
   "vuo": {
    "tilanne": {
-    "labra": "Laboratoriokokeessa on käämi (rulla johdinta). Siinä on ${{N}}$ kierrosta. Jokaisen kierroksen läpi kulkee magneettivuo (kenttää kierroksen läpi). Vuo muuttuu tasaisesti ${{dF}}\\,\\text{mWb}$ ajassa ${{dt}}\\,\\text{ms}$.",
-    "sensori": "Anturissa on käämi (rulla johdinta). Siinä on ${{N}}$ kierrosta. Jokaisen kierroksen läpi kulkee magneettivuo (kenttää kierroksen läpi). Vuo muuttuu tasaisesti ${{dF}}\\,\\text{mWb}$ ajassa ${{dt}}\\,\\text{ms}$.",
-    "generaattori": "Pienessä generaattorissa on käämi (rulla johdinta). Siinä on ${{N}}$ kierrosta. Jokaisen kierroksen läpi kulkee magneettivuo (kenttää kierroksen läpi). Vuo muuttuu tasaisesti ${{dF}}\\,\\text{mWb}$ ajassa ${{dt}}\\,\\text{ms}$."
+    "labra": "Laboratoriokokeessa on käämi (rulla johdinta). Siinä on ${{N}}$ kierrosta. Jokaisen kierroksen läpi kulkee magneettivuo (kertoo, paljonko kenttää menee kierroksen läpi). Vuo muuttuu tasaisesti ${{dF}}\\,\\text{mWb}$ ajassa ${{dt}}\\,\\text{ms}$.",
+    "sensori": "Anturissa on käämi (rulla johdinta). Siinä on ${{N}}$ kierrosta. Jokaisen kierroksen läpi kulkee magneettivuo (kertoo, paljonko kenttää menee kierroksen läpi). Vuo muuttuu tasaisesti ${{dF}}\\,\\text{mWb}$ ajassa ${{dt}}\\,\\text{ms}$.",
+    "generaattori": "Pienessä generaattorissa on käämi (rulla johdinta). Siinä on ${{N}}$ kierrosta. Jokaisen kierroksen läpi kulkee magneettivuo (kertoo, paljonko kenttää menee kierroksen läpi). Vuo muuttuu tasaisesti ${{dF}}\\,\\text{mWb}$ ajassa ${{dt}}\\,\\text{ms}$."
    },
    "kysymys": "Laske käämiin syntyvän jännitteen suuruus yksikössä $\\text{V}$.",
    "ratkaisu": [
@@ -21,9 +21,9 @@
   },
   "kentta": {
    "tilanne": {
-    "labra": "Laboratoriokokeessa on käämi (rulla johdinta). Siinä on ${{N}}$ kierrosta. Käämin poikkipinta-ala on ${{A}}\\,\\text{cm}^2$. Kenttä on kohtisuorassa kierroksia vastaan. Magneettivuon tiheys muuttuu tasaisesti ${{dB}}\\,\\text{mT}$ ajassa ${{dt}}\\,\\text{ms}$.",
-    "sensori": "Anturissa on käämi (rulla johdinta). Siinä on ${{N}}$ kierrosta. Käämin poikkipinta-ala on ${{A}}\\,\\text{cm}^2$. Kenttä on kohtisuorassa kierroksia vastaan. Magneettivuon tiheys muuttuu tasaisesti ${{dB}}\\,\\text{mT}$ ajassa ${{dt}}\\,\\text{ms}$.",
-    "sahkomagneetti": "Sähkömagneetin vieressä on käämi (rulla johdinta). Siinä on ${{N}}$ kierrosta. Käämin poikkipinta-ala on ${{A}}\\,\\text{cm}^2$. Kenttä on kohtisuorassa kierroksia vastaan. Magneettivuon tiheys muuttuu tasaisesti ${{dB}}\\,\\text{mT}$ ajassa ${{dt}}\\,\\text{ms}$."
+    "labra": "Laboratoriokokeessa on käämi (rulla johdinta). Siinä on ${{N}}$ kierrosta. Käämin poikkipinta-ala on ${{A}}\\,\\text{cm}^2$. Kenttä on kohtisuorassa kierrosten tasoa vastaan. Magneettivuon tiheys muuttuu tasaisesti ${{dB}}\\,\\text{mT}$ ajassa ${{dt}}\\,\\text{ms}$.",
+    "sensori": "Anturissa on käämi (rulla johdinta). Siinä on ${{N}}$ kierrosta. Käämin poikkipinta-ala on ${{A}}\\,\\text{cm}^2$. Kenttä on kohtisuorassa kierrosten tasoa vastaan. Magneettivuon tiheys muuttuu tasaisesti ${{dB}}\\,\\text{mT}$ ajassa ${{dt}}\\,\\text{ms}$.",
+    "sahkomagneetti": "Sähkömagneetin vieressä on käämi (rulla johdinta). Siinä on ${{N}}$ kierrosta. Käämin poikkipinta-ala on ${{A}}\\,\\text{cm}^2$. Kenttä on kohtisuorassa kierrosten tasoa vastaan. Magneettivuon tiheys muuttuu tasaisesti ${{dB}}\\,\\text{mT}$ ajassa ${{dt}}\\,\\text{ms}$."
    },
    "kysymys": "Laske käämiin syntyvän jännitteen suuruus yksikössä $\\text{V}$.",
    "ratkaisu": [
@@ -38,9 +38,9 @@
   },
   "aika": {
    "tilanne": {
-    "labra": "Laboratoriokokeessa on käämi (rulla johdinta). Siinä on ${{N}}$ kierrosta. Jokaisen kierroksen läpi kulkeva magneettivuo (kenttää kierroksen läpi) muuttuu tasaisesti ${{dF}}\\,\\text{mWb}$. Silloin käämiin syntyy jännite, jonka suuruus on ${{U}}\\,\\text{V}$.",
-    "sensori": "Anturissa on käämi (rulla johdinta). Siinä on ${{N}}$ kierrosta. Jokaisen kierroksen läpi kulkeva magneettivuo (kenttää kierroksen läpi) muuttuu tasaisesti ${{dF}}\\,\\text{mWb}$. Silloin käämiin syntyy jännite, jonka suuruus on ${{U}}\\,\\text{V}$.",
-    "generaattori": "Pienessä generaattorissa on käämi (rulla johdinta). Siinä on ${{N}}$ kierrosta. Jokaisen kierroksen läpi kulkeva magneettivuo (kenttää kierroksen läpi) muuttuu tasaisesti ${{dF}}\\,\\text{mWb}$. Silloin käämiin syntyy jännite, jonka suuruus on ${{U}}\\,\\text{V}$."
+    "labra": "Laboratoriokokeessa on käämi (rulla johdinta). Siinä on ${{N}}$ kierrosta. Jokaisen kierroksen läpi kulkeva magneettivuo (kertoo, paljonko kenttää menee kierroksen läpi) muuttuu tasaisesti ${{dF}}\\,\\text{mWb}$. Silloin käämiin syntyy jännite, jonka suuruus on ${{U}}\\,\\text{V}$.",
+    "sensori": "Anturissa on käämi (rulla johdinta). Siinä on ${{N}}$ kierrosta. Jokaisen kierroksen läpi kulkeva magneettivuo (kertoo, paljonko kenttää menee kierroksen läpi) muuttuu tasaisesti ${{dF}}\\,\\text{mWb}$. Silloin käämiin syntyy jännite, jonka suuruus on ${{U}}\\,\\text{V}$.",
+    "generaattori": "Pienessä generaattorissa on käämi (rulla johdinta). Siinä on ${{N}}$ kierrosta. Jokaisen kierroksen läpi kulkeva magneettivuo (kertoo, paljonko kenttää menee kierroksen läpi) muuttuu tasaisesti ${{dF}}\\,\\text{mWb}$. Silloin käämiin syntyy jännite, jonka suuruus on ${{U}}\\,\\text{V}$."
    },
    "kysymys": "Laske, kuinka kauan vuon muutos kestää, yksikössä $\\text{ms}$.",
    "ratkaisu": [

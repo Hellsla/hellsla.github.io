@@ -15,16 +15,16 @@
     "**Kaava.** $\\dfrac{U_2}{U_1}=\\dfrac{N_2}{N_1}\\ \\Rightarrow\\ U_2=U_1\\dfrac{N_2}{N_1}$",
     "**Muunnokset.** Ensiöjännite on kilovoltteina, mutta vastaus halutaan voltteina: $1\\,\\text{kV}=1000\\,\\text{V}$, joten $U_1={{u1}}\\cdot1000\\,\\text{V}$.",
     "**Sijoitus.** $U_2={{u1}}\\cdot1000\\,\\text{V}\\cdot\\dfrac{ {{n2}} }{ {{n1}} }$",
-    "**Vastaus.** $U_2={{a}}\\,\\text{V}$. Annetuissa mitatuissa arvoissa on vähimmillään {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Vastaus.** $U_2={{a}}\\,\\text{V}$. Lähtöarvoissa on vähimmillään {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Toisiokäämissä on paljon vähemmän kierroksia kuin ensiökäämissä, joten jännite laskee muutamaan sataan volttiin, kuten kotien sähköverkossa."
    ],
    "kuva_alt": "Voimajohto tulee pieneen muuntamorakennukseen, kaapeli kulkee järven pohjaa pitkin, ja vastarannalla on toinen pieni muuntamo punaisen talon vieressä."
   },
   "i2": {
    "tilanne": {
-    "halogeeni": "Halogeenilamppu saa sähkönsä ideaalisesta muuntajasta, jossa kulkee vaihtovirta. Ensiökäämissä on ${{n1}}$ kierrosta ja toisiokäämissä ${{n2}}$ kierrosta. Ensiökäämin virta on ${{i1}}\\,\\text{A}$.",
-    "pienoisrata": "Pienoisrautatie saa sähkönsä ideaalisesta muuntajasta, jossa kulkee vaihtovirta. Ensiökäämissä on ${{n1}}$ kierrosta ja toisiokäämissä ${{n2}}$ kierrosta. Ensiökäämin virta on ${{i1}}\\,\\text{A}$.",
-    "ovikello": "Ovikello saa sähkönsä ideaalisesta muuntajasta, jossa kulkee vaihtovirta. Ensiökäämissä on ${{n1}}$ kierrosta ja toisiokäämissä ${{n2}}$ kierrosta. Ensiökäämin virta on ${{i1}}\\,\\text{A}$."
+    "halogeeni": "Halogeenilamppu saa vaihtovirran ideaalisesta muuntajasta. Ensiökäämissä on ${{n1}}$ kierrosta ja toisiokäämissä ${{n2}}$ kierrosta. Ensiökäämin virta on ${{i1}}\\,\\text{A}$.",
+    "pienoisrata": "Pienoisrautatie saa vaihtovirran ideaalisesta muuntajasta. Ensiökäämissä on ${{n1}}$ kierrosta ja toisiokäämissä ${{n2}}$ kierrosta. Ensiökäämin virta on ${{i1}}\\,\\text{A}$.",
+    "ovikello": "Ovikello saa vaihtovirran ideaalisesta muuntajasta. Ensiökäämissä on ${{n1}}$ kierrosta ja toisiokäämissä ${{n2}}$ kierrosta. Ensiökäämin virta on ${{i1}}\\,\\text{A}$."
    },
    "kysymys": "Laske toisiokäämin virta yksikössä $\\text{A}$.",
    "ratkaisu": [
@@ -33,7 +33,7 @@
     "**Kaava.** $\\dfrac{I_1}{I_2}=\\dfrac{N_2}{N_1}\\ \\Rightarrow\\ I_2=I_1\\dfrac{N_1}{N_2}$",
     "**Muunnokset.** Ei tarvita: virta on ampeereina, ja kierrosmäärillä ei ole yksikköä.",
     "**Sijoitus.** $I_2={{i1}}\\,\\text{A}\\cdot\\dfrac{ {{n1}} }{ {{n2}} }$",
-    "**Vastaus.** $I_2={{a}}\\,\\text{A}$. Annetuissa mitatuissa arvoissa on vähimmillään {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Vastaus.** $I_2={{a}}\\,\\text{A}$. Lähtöarvoissa on vähimmillään {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Toisiokäämissä on vähemmän kierroksia, joten jännite pienenee ja virta kasvaa: $I_2$ on suurempi kuin $I_1$."
    ]
   },
@@ -50,7 +50,7 @@
     "**Kaava.** $\\dfrac{U_2}{U_1}=\\dfrac{N_2}{N_1}\\ \\Rightarrow\\ U_1=U_2\\dfrac{N_1}{N_2}$",
     "**Muunnokset.** Vastaus halutaan kilovoltteina: $1\\,\\text{kV}=1000\\,\\text{V}$, joten $1\\,\\text{V}=0{,}001\\,\\text{kV}$.",
     "**Sijoitus.** $U_1={{u2}}\\cdot0{,}001\\,\\text{kV}\\cdot\\dfrac{ {{n1}} }{ {{n2}} }$",
-    "**Vastaus.** $U_1={{a}}\\,\\text{kV}$. Annetuissa mitatuissa arvoissa on vähimmillään {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Vastaus.** $U_1={{a}}\\,\\text{kV}$. Lähtöarvoissa on vähimmillään {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Ensiökäämissä on paljon enemmän kierroksia kuin toisiokäämissä, joten ensiöjännite on paljon suurempi. Noin $20\\,\\text{kV}$ on tyypillinen jakeluverkon jännite."
    ],
    "kuva_alt": "Voimajohto tulee pieneen muuntamorakennukseen, kaapeli kulkee järven pohjaa pitkin, ja vastarannalla on toinen pieni muuntamo punaisen talon vieressä."

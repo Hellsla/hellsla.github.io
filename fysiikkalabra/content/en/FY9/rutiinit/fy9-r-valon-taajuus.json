@@ -4,10 +4,10 @@
  "variantit": {
   "taajuus": {
    "tilanne": {
-    "laser": "A red laser pointer emits light with a wavelength of ${{lam}}\\,\\text{nm}$ in vacuum. The speed of light is $c=2.998\\cdot10^{8}\\,\\text{m/s}$.",
-    "vihrea": "A green LED emits light with a wavelength of ${{lam}}\\,\\text{nm}$ in vacuum. The speed of light is $c=2.998\\cdot10^{8}\\,\\text{m/s}$.",
-    "sininen": "A blue LED emits light with a wavelength of ${{lam}}\\,\\text{nm}$ in vacuum. The speed of light is $c=2.998\\cdot10^{8}\\,\\text{m/s}$.",
-    "infrapuna": "The infrared LED of a remote control emits light with a wavelength of ${{lam}}\\,\\text{nm}$ in vacuum. The speed of light is $c=2.998\\cdot10^{8}\\,\\text{m/s}$."
+    "laser": "A red laser pointer emits light with a wavelength of ${{lam}}\\,\\text{nm}$ in vacuum. The speed of light in vacuum is $c=2.998\\cdot10^{8}\\,\\text{m/s}$.",
+    "vihrea": "A green LED emits light with a wavelength of ${{lam}}\\,\\text{nm}$ in vacuum. The speed of light in vacuum is $c=2.998\\cdot10^{8}\\,\\text{m/s}$.",
+    "sininen": "A blue LED emits light with a wavelength of ${{lam}}\\,\\text{nm}$ in vacuum. The speed of light in vacuum is $c=2.998\\cdot10^{8}\\,\\text{m/s}$.",
+    "infrapuna": "The infrared LED of a remote control emits light with a wavelength of ${{lam}}\\,\\text{nm}$ in vacuum. The speed of light in vacuum is $c=2.998\\cdot10^{8}\\,\\text{m/s}$."
    },
    "kysymys": "Calculate the frequency of the light in $\\text{THz}$.",
    "ratkaisu": [

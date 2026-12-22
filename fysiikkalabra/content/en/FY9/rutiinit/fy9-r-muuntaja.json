@@ -22,9 +22,9 @@
   },
   "i2": {
    "tilanne": {
-    "halogeeni": "A halogen lamp is fed by an ideal transformer on alternating current. The primary coil has ${{n1}}$ turns and the secondary coil ${{n2}}$ turns. The current in the primary coil is ${{i1}}\\,\\text{A}$.",
-    "pienoisrata": "A model railway is fed by an ideal transformer on alternating current. The primary coil has ${{n1}}$ turns and the secondary coil ${{n2}}$ turns. The current in the primary coil is ${{i1}}\\,\\text{A}$.",
-    "ovikello": "A doorbell is fed by an ideal transformer on alternating current. The primary coil has ${{n1}}$ turns and the secondary coil ${{n2}}$ turns. The current in the primary coil is ${{i1}}\\,\\text{A}$."
+    "halogeeni": "A halogen lamp gets alternating current from an ideal transformer. The primary coil has ${{n1}}$ turns and the secondary coil ${{n2}}$ turns. The current in the primary coil is ${{i1}}\\,\\text{A}$.",
+    "pienoisrata": "A model railway gets alternating current from an ideal transformer. The primary coil has ${{n1}}$ turns and the secondary coil ${{n2}}$ turns. The current in the primary coil is ${{i1}}\\,\\text{A}$.",
+    "ovikello": "A doorbell gets alternating current from an ideal transformer. The primary coil has ${{n1}}$ turns and the secondary coil ${{n2}}$ turns. The current in the primary coil is ${{i1}}\\,\\text{A}$."
    },
    "kysymys": "Calculate the current in the secondary coil in $\\text{A}$.",
    "ratkaisu": [

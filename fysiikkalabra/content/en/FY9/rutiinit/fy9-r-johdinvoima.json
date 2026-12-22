@@ -14,7 +14,7 @@
     "**Principle.** A magnetic field exerts a force on a current-carrying wire. When the wire is perpendicular to the field, the force is $F_\\text{M}=I\\ell B$, and it is perpendicular to both the current and the field.",
     "**Formula.** $F_\\text{M}=I\\ell B$",
     "**Conversions.** $B={{B}}\\cdot10^{-3}\\,\\text{T}$ and $\\ell={{l}}\\cdot10^{-2}\\,\\text{m}$.",
-    "**Substitution.** $F_\\text{M}={{I}}\\,\\text{A}\\cdot{{l}}\\cdot10^{-2}\\,\\text{m}\\cdot{{B}}\\cdot10^{-3}\\,\\text{T}$",
+    "**Substitution.** $F_\\text{M}={ {{I}}\\,\\text{A} }\\cdot{ {{l}}\\cdot10^{-2}\\,\\text{m} }\\cdot{ {{B}}\\cdot10^{-3}\\,\\text{T} }$",
     "**Answer.** $F_\\text{M}={{a}}\\,\\text{mN}$. The data have {{sn}} significant figures, so the answer has {{sn}}.",
     "**Reasonableness.** Check: $\\text{A}\\cdot\\text{m}\\cdot\\text{T}=\\text{N}$. In a school laboratory field the force on a wire is small, under $1\\,\\text{N}$."
    ]
@@ -33,7 +33,7 @@
     "**Conversions.** $F_\\text{M}={{F}}\\cdot10^{-3}\\,\\text{N}$, $B={{B}}\\cdot10^{-3}\\,\\text{T}$ and $\\ell={{l}}\\cdot10^{-2}\\,\\text{m}$.",
     "**Substitution.** $I=\\dfrac{ {{F}}\\cdot10^{-3}\\,\\text{N} }{ {{l}}\\cdot10^{-2}\\,\\text{m}\\cdot{{B}}\\cdot10^{-3}\\,\\text{T} }$",
     "**Answer.** $I={{a}}\\,\\text{A}$. The data have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: ${{a}}\\,\\text{A}$ is a usual current for a test wire, and the force is directly proportional to the current."
+    "**Reasonableness.** Check: ${{a}}\\,\\text{A}$ is a usual current for a wire like this, and the force is directly proportional to the current."
    ]
   },
   "pituus": {
@@ -50,7 +50,7 @@
     "**Conversions.** $F_\\text{M}={{F}}\\cdot10^{-3}\\,\\text{N}$ and $B={{B}}\\cdot10^{-3}\\,\\text{T}$. The result comes out in metres and is converted to centimetres.",
     "**Substitution.** $\\ell=\\dfrac{ {{F}}\\cdot10^{-3}\\,\\text{N} }{ {{I}}\\,\\text{A}\\cdot{{B}}\\cdot10^{-3}\\,\\text{T} }$",
     "**Answer.** $\\ell={{a}}\\,\\text{cm}$. The data have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: ${{a}}\\,\\text{cm}$ is a sensible length for a wire in a bench experiment, and $\\text{N}/(\\text{A}\\cdot\\text{T})=\\text{m}$."
+    "**Reasonableness.** Check: ${{a}}\\,\\text{cm}$ is a sensible length for a wire like this, and $\\text{N}/(\\text{A}\\cdot\\text{T})=\\text{m}$."
    ]
   }
  },

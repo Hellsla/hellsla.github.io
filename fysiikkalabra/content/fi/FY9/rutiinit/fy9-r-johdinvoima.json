@@ -14,7 +14,7 @@
     "**Periaate.** Magneettikenttä kohdistaa virtajohtimeen voiman. Kun johdin on kohtisuorassa kenttää vastaan, voima on $F_\\text{M}=I\\ell B$, ja sen suunta on kohtisuorassa sekä virtaa että kenttää vastaan.",
     "**Kaava.** $F_\\text{M}=I\\ell B$",
     "**Muunnokset.** $B={{B}}\\cdot10^{-3}\\,\\text{T}$ ja $\\ell={{l}}\\cdot10^{-2}\\,\\text{m}$.",
-    "**Sijoitus.** $F_\\text{M}={{I}}\\,\\text{A}\\cdot{{l}}\\cdot10^{-2}\\,\\text{m}\\cdot{{B}}\\cdot10^{-3}\\,\\text{T}$",
+    "**Sijoitus.** $F_\\text{M}={ {{I}}\\,\\text{A} }\\cdot{ {{l}}\\cdot10^{-2}\\,\\text{m} }\\cdot{ {{B}}\\cdot10^{-3}\\,\\text{T} }$",
     "**Vastaus.** $F_\\text{M}={{a}}\\,\\text{mN}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Tarkistus: $\\text{A}\\cdot\\text{m}\\cdot\\text{T}=\\text{N}$. Koululaboratorion kentässä johtimeen kohdistuva voima on pieni, alle $1\\,\\text{N}$."
    ]
@@ -33,7 +33,7 @@
     "**Muunnokset.** $F_\\text{M}={{F}}\\cdot10^{-3}\\,\\text{N}$, $B={{B}}\\cdot10^{-3}\\,\\text{T}$ ja $\\ell={{l}}\\cdot10^{-2}\\,\\text{m}$.",
     "**Sijoitus.** $I=\\dfrac{ {{F}}\\cdot10^{-3}\\,\\text{N} }{ {{l}}\\cdot10^{-2}\\,\\text{m}\\cdot{{B}}\\cdot10^{-3}\\,\\text{T} }$",
     "**Vastaus.** $I={{a}}\\,\\text{A}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Tarkistus: ${{a}}\\,\\text{A}$ on koejohtimelle tavallinen virta, ja voima kasvaa suoraan verrannollisena virtaan."
+    "**Järkevyys.** Tarkistus: ${{a}}\\,\\text{A}$ on tällaiselle johtimelle tavallinen virta, ja voima kasvaa suoraan verrannollisena virtaan."
    ]
   },
   "pituus": {
@@ -50,7 +50,7 @@
     "**Muunnokset.** $F_\\text{M}={{F}}\\cdot10^{-3}\\,\\text{N}$ ja $B={{B}}\\cdot10^{-3}\\,\\text{T}$. Tulos saadaan metreinä ja muunnetaan senttimetreiksi.",
     "**Sijoitus.** $\\ell=\\dfrac{ {{F}}\\cdot10^{-3}\\,\\text{N} }{ {{I}}\\,\\text{A}\\cdot{{B}}\\cdot10^{-3}\\,\\text{T} }$",
     "**Vastaus.** $\\ell={{a}}\\,\\text{cm}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Tarkistus: ${{a}}\\,\\text{cm}$ on pöydällä tehtävän kokeen johtimelle sopiva pituus, ja $\\text{N}/(\\text{A}\\cdot\\text{T})=\\text{m}$."
+    "**Järkevyys.** Tarkistus: ${{a}}\\,\\text{cm}$ on tällaiselle johtimelle sopiva pituus, ja $\\text{N}/(\\text{A}\\cdot\\text{T})=\\text{m}$."
    ]
   }
  },
