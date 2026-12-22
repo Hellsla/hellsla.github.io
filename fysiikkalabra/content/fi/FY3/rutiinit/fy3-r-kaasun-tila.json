@@ -14,7 +14,7 @@
     "**Periaate.** Kaasun ainemäärä pysyy samana, joten $\\dfrac{pV}{T}$ on vakio.",
     "**Kaava.** $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$, josta $p_2=\\dfrac{p_1V_1T_2}{V_2T_1}$.",
     "**Muunnokset.** Lämpötilat muutetaan kelvineiksi: $T=t+273{,}15$. Litrat ja kilopascalit supistuvat, joten niitä ei tarvitse muuntaa.",
-    "**Sijoitus.** $p_2=\\dfrac{{{p}}\\,\\text{kPa}\\cdot {{va}}\\,\\text{l}\\cdot({{tb}}+273{,}15)\\,\\text{K}}{{{vb}}\\,\\text{l}\\cdot({{ta}}+273{,}15)\\,\\text{K}}$.",
+    "**Sijoitus.** $p_2={{p}}\\,\\text{kPa}\\cdot\\dfrac{{{va}}\\,\\text{l}}{{{vb}}\\,\\text{l}}\\cdot k$, missä $k=\\dfrac{({{tb}}+273{,}15)\\,\\text{K}}{({{ta}}+273{,}15)\\,\\text{K}}$.",
     "**Vastaus.** $p_2\\approx {{a}}\\,\\text{kPa}$ (kolme merkitsevää numeroa).",
     "**Järkevyys.** Puristus ja lämmitys kasvattavat molemmat painetta, joten $p_2>p_1$."
    ]

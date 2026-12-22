@@ -9,8 +9,8 @@
     "**Annettu ja kysytty.** $V={{v}}\\,\\text{l}$. Kuvasta: kaasun A piste $(400\\,\\text{K};\\,100\\,\\text{kPa})$. Kysytään $n$.",
     "**Periaate.** Käytä ideaalikaasun tilanyhtälöä. Voit lukea minkä tahansa pisteen suoralta.",
     "**Kaava.** $pV=nRT$. Ratkaise: $n=\\dfrac{pV}{RT}$.",
-    "**Muunnokset.** Muuta paine pascaleiksi ja tilavuus kuutiometreiksi ($1\\,\\text{l}=10^{-3}\\,\\text{m}^3$).",
-    "**Sijoitus.** $n=\\dfrac{100\\cdot10^{3}\\,\\text{Pa}\\cdot {{v}}\\cdot10^{-3}\\,\\text{m}^3}{8{,}314\\,\\text{J/(mol}\\cdot\\text{K)}\\cdot 400\\,\\text{K}}$.",
+    "**Muunnokset.** $1\\,\\text{kPa}\\cdot 1\\,\\text{l}=1\\,\\text{J}$. Painetta ja tilavuutta ei tarvitse muuttaa.",
+    "**Sijoitus.** $n=\\dfrac{100\\,\\text{kPa}\\cdot {{v}}\\,\\text{l}}{R\\cdot 400\\,\\text{K}}$, missä $R=8{,}314\\,\\text{J/(mol}\\cdot\\text{K)}$.",
     "**Vastaus.** $n\\approx {{a}}\\,\\text{mol}$ (kolme merkitsevää numeroa).",
     "**Tarkistus.** Pienessä astiassa on alle mooli kaasua."
    ],
@@ -23,8 +23,8 @@
     "**Annettu ja kysytty.** $V={{v}}\\,\\text{l}$. Kuvasta: kaasun B piste $(400\\,\\text{K};\\,60\\,\\text{kPa})$. Kysytään $n$.",
     "**Periaate.** Käytä ideaalikaasun tilanyhtälöä. Voit lukea minkä tahansa pisteen suoralta.",
     "**Kaava.** $pV=nRT$. Ratkaise: $n=\\dfrac{pV}{RT}$.",
-    "**Muunnokset.** Muuta paine pascaleiksi ja tilavuus kuutiometreiksi ($1\\,\\text{l}=10^{-3}\\,\\text{m}^3$).",
-    "**Sijoitus.** $n=\\dfrac{60\\cdot10^{3}\\,\\text{Pa}\\cdot {{v}}\\cdot10^{-3}\\,\\text{m}^3}{8{,}314\\,\\text{J/(mol}\\cdot\\text{K)}\\cdot 400\\,\\text{K}}$.",
+    "**Muunnokset.** $1\\,\\text{kPa}\\cdot 1\\,\\text{l}=1\\,\\text{J}$. Painetta ja tilavuutta ei tarvitse muuttaa.",
+    "**Sijoitus.** $n=\\dfrac{60\\,\\text{kPa}\\cdot {{v}}\\,\\text{l}}{R\\cdot 400\\,\\text{K}}$, missä $R=8{,}314\\,\\text{J/(mol}\\cdot\\text{K)}$.",
     "**Vastaus.** $n\\approx {{a}}\\,\\text{mol}$ (kolme merkitsevää numeroa).",
     "**Tarkistus.** Pienessä astiassa on alle mooli kaasua."
    ],
@@ -42,8 +42,8 @@
     "**Annettu ja kysytty.** $M={{mm}}\\,\\text{g/mol}$, $p={{p}}\\,\\text{kPa}$, $V={{v}}\\,\\text{l}$, lämpötila ${{t}}\\,{}^\\circ\\text{C}$. Kysytään massa $m$.",
     "**Periaate.** Laske ensin ainemäärä tilanyhtälöstä. Massa on ainemäärä kertaa moolimassa.",
     "**Kaava.** $pV=nRT$ ja $m=nM$. Siis $m=\\dfrac{MpV}{RT}$.",
-    "**Muunnokset.** $T=t+273{,}15$. Muuta paine pascaleiksi ja tilavuus kuutiometreiksi.",
-    "**Sijoitus.** $m=\\dfrac{{{mm}}\\,\\text{g/mol}\\cdot {{p}}\\cdot10^{3}\\,\\text{Pa}\\cdot {{v}}\\cdot10^{-3}\\,\\text{m}^3}{8{,}314\\,\\text{J/(mol}\\cdot\\text{K)}\\cdot({{t}}+273{,}15)\\,\\text{K}}$.",
+    "**Muunnokset.** $T=t+273{,}15$. $1\\,\\text{kPa}\\cdot 1\\,\\text{l}=1\\,\\text{J}$. Painetta ja tilavuutta ei tarvitse muuttaa.",
+    "**Sijoitus.** $m={{mm}}\\,\\text{g/mol}\\cdot n$, missä $n=\\dfrac{{{p}}\\,\\text{kPa}\\cdot {{v}}\\,\\text{l}}{R\\cdot({{t}}+273{,}15)\\,\\text{K}}$ ja $R=8{,}314\\,\\text{J/(mol}\\cdot\\text{K)}$.",
     "**Vastaus.** $m\\approx {{a}}\\,\\text{g}$ (kolme merkitsevää numeroa).",
     "**Tarkistus.** Pieni määrä kaasua painaa vain grammoja."
    ]

@@ -14,7 +14,7 @@
     "**Periaate.** Kaasua ei tule lisää eikä sitä poistu. Siksi $\\dfrac{pV}{T}$ pysyy samana.",
     "**Kaava.** $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$. Ratkaise: $p_2=\\dfrac{p_1V_1T_2}{V_2T_1}$.",
     "**Muunnokset.** Muuta lämpötilat kelvineiksi: $T=t+273{,}15$. Litroja ja kilopascaleja ei tarvitse muuttaa.",
-    "**Sijoitus.** $p_2=\\dfrac{{{p}}\\,\\text{kPa}\\cdot {{va}}\\,\\text{l}\\cdot({{tb}}+273{,}15)\\,\\text{K}}{{{vb}}\\,\\text{l}\\cdot({{ta}}+273{,}15)\\,\\text{K}}$.",
+    "**Sijoitus.** $p_2={{p}}\\,\\text{kPa}\\cdot\\dfrac{{{va}}\\,\\text{l}}{{{vb}}\\,\\text{l}}\\cdot k$, missä $k=\\dfrac{({{tb}}+273{,}15)\\,\\text{K}}{({{ta}}+273{,}15)\\,\\text{K}}$.",
     "**Vastaus.** $p_2\\approx {{a}}\\,\\text{kPa}$ (kolme merkitsevää numeroa).",
     "**Tarkistus.** Puristus ja lämmitys nostavat painetta. Siksi $p_2>p_1$."
    ]

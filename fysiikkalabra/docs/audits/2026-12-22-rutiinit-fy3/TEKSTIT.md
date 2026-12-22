@@ -566,7 +566,7 @@ Suljetussa kaasuruiskussa on kaasua, jonka paine on $p_1=140\,\text{kPa}$, tilav
 2. **Periaate.** Kaasun ainemäärä pysyy samana, joten $\dfrac{pV}{T}$ on vakio.
 3. **Kaava.** $\dfrac{p_1V_1}{T_1}=\dfrac{p_2V_2}{T_2}$, josta $p_2=\dfrac{p_1V_1T_2}{V_2T_1}$.
 4. **Muunnokset.** Lämpötilat muutetaan kelvineiksi: $T=t+273{,}15$. Litrat ja kilopascalit supistuvat, joten niitä ei tarvitse muuntaa.
-5. **Sijoitus.** $p_2=\dfrac{140\,\text{kPa}\cdot 1{,}74\,\text{l}\cdot(82{,}3+273{,}15)\,\text{K}}{0{,}868\,\text{l}\cdot(18{,}3+273{,}15)\,\text{K}}$.
+5. **Sijoitus.** $p_2=140\,\text{kPa}\cdot\dfrac{1{,}74\,\text{l}}{0{,}868\,\text{l}}\cdot k$, missä $k=\dfrac{(82{,}3+273{,}15)\,\text{K}}{(18{,}3+273{,}15)\,\text{K}}$.
 6. **Vastaus.** $p_2\approx 342\,\text{kPa}$ (kolme merkitsevää numeroa).
 7. **Järkevyys.** Puristus ja lämmitys kasvattavat molemmat painetta, joten $p_2>p_1$.
 
@@ -585,7 +585,7 @@ A closed gas syringe holds gas at the pressure $p_1=140\,\text{kPa}$, volume $V_
 2. **Principle.** The amount of gas does not change, so $\dfrac{pV}{T}$ is constant.
 3. **Equation.** $\dfrac{p_1V_1}{T_1}=\dfrac{p_2V_2}{T_2}$, so $p_2=\dfrac{p_1V_1T_2}{V_2T_1}$.
 4. **Conversions.** Change the temperatures to kelvins: $T=t+273.15$. Litres and kilopascals cancel, so they need no conversion.
-5. **Substitution.** $p_2=\dfrac{140\,\text{kPa}\cdot 1.74\,\text{l}\cdot(82.3+273.15)\,\text{K}}{0.868\,\text{l}\cdot(18.3+273.15)\,\text{K}}$.
+5. **Substitution.** $p_2=140\,\text{kPa}\cdot\dfrac{1.74\,\text{l}}{0.868\,\text{l}}\cdot k$, where $k=\dfrac{(82.3+273.15)\,\text{K}}{(18.3+273.15)\,\text{K}}$.
 6. **Answer.** $p_2\approx 342\,\text{kPa}$ (three significant figures).
 7. **Check.** Both the compression and the heating raise the pressure, so $p_2>p_1$.
 
@@ -604,7 +604,7 @@ Suljetussa kaasuruiskussa on kaasua. Sen paine on $p_1=140\,\text{kPa}$. Tilavuu
 2. **Periaate.** Kaasua ei tule lisää eikä sitä poistu. Siksi $\dfrac{pV}{T}$ pysyy samana.
 3. **Kaava.** $\dfrac{p_1V_1}{T_1}=\dfrac{p_2V_2}{T_2}$. Ratkaise: $p_2=\dfrac{p_1V_1T_2}{V_2T_1}$.
 4. **Muunnokset.** Muuta lämpötilat kelvineiksi: $T=t+273{,}15$. Litroja ja kilopascaleja ei tarvitse muuttaa.
-5. **Sijoitus.** $p_2=\dfrac{140\,\text{kPa}\cdot 1{,}74\,\text{l}\cdot(82{,}3+273{,}15)\,\text{K}}{0{,}868\,\text{l}\cdot(18{,}3+273{,}15)\,\text{K}}$.
+5. **Sijoitus.** $p_2=140\,\text{kPa}\cdot\dfrac{1{,}74\,\text{l}}{0{,}868\,\text{l}}\cdot k$, missä $k=\dfrac{(82{,}3+273{,}15)\,\text{K}}{(18{,}3+273{,}15)\,\text{K}}$.
 6. **Vastaus.** $p_2\approx 342\,\text{kPa}$ (kolme merkitsevää numeroa).
 7. **Tarkistus.** Puristus ja lämmitys nostavat painetta. Siksi $p_2>p_1$.
 
@@ -627,8 +627,8 @@ Kuvassa on kahden suljetun, jäykän astian kaasun paine lämpötilan funktiona.
 1. **Annettu ja kysytty.** $V=5{,}68\,\text{l}$. Kuvasta kaasun A piste $(400\,\text{K};\,100\,\text{kPa})$. Kysytty: $n$.
 2. **Periaate.** Kaasu on ideaalikaasu, joten sen tila noudattaa tilanyhtälöä. Suoralta voi lukea minkä tahansa pisteen.
 3. **Kaava.** $pV=nRT$, josta $n=\dfrac{pV}{RT}$.
-4. **Muunnokset.** Paine muutetaan pascaleiksi ja tilavuus kuutiometreiksi ($1\,\text{l}=10^{-3}\,\text{m}^3$). Lämpötila on jo kelvineinä.
-5. **Sijoitus.** $n=\dfrac{100\cdot10^{3}\,\text{Pa}\cdot 5{,}68\cdot10^{-3}\,\text{m}^3}{8{,}314\,\text{J/(mol}\cdot\text{K)}\cdot 400\,\text{K}}$.
+4. **Muunnokset.** $1\,\text{kPa}\cdot 1\,\text{l}=1\,\text{J}$, joten painetta ja tilavuutta ei tarvitse muuntaa. Lämpötila on jo kelvineinä.
+5. **Sijoitus.** $n=\dfrac{100\,\text{kPa}\cdot 5{,}68\,\text{l}}{R\cdot 400\,\text{K}}$, missä $R=8{,}314\,\text{J/(mol}\cdot\text{K)}$.
 6. **Vastaus.** $n\approx 0{,}171\,\text{mol}$ (kolme merkitsevää numeroa).
 7. **Järkevyys.** Muutaman litran astiassa on huoneen paineessa suuruusluokaltaan kymmenyksiä moolia.
 
@@ -644,8 +644,8 @@ The graph shows the pressure of the gas in two closed rigid vessels against temp
 1. **Given and asked.** $V=5.68\,\text{l}$. From the graph, the point $(400\,\text{K};\,100\,\text{kPa})$ of gas A. Asked: $n$.
 2. **Principle.** The gas is an ideal gas, so it obeys the ideal gas law. Any point on the line can be read.
 3. **Equation.** $pV=nRT$, so $n=\dfrac{pV}{RT}$.
-4. **Conversions.** Change the pressure to pascals and the volume to cubic metres ($1\,\text{l}=10^{-3}\,\text{m}^3$). The temperature is already in kelvins.
-5. **Substitution.** $n=\dfrac{100\cdot10^{3}\,\text{Pa}\cdot 5.68\cdot10^{-3}\,\text{m}^3}{8.314\,\text{J/(mol}\cdot\text{K)}\cdot 400\,\text{K}}$.
+4. **Conversions.** $1\,\text{kPa}\cdot 1\,\text{l}=1\,\text{J}$, so the pressure and volume need no conversion. The temperature is already in kelvins.
+5. **Substitution.** $n=\dfrac{100\,\text{kPa}\cdot 5.68\,\text{l}}{R\cdot 400\,\text{K}}$, where $R=8.314\,\text{J/(mol}\cdot\text{K)}$.
 6. **Answer.** $n\approx 0.171\,\text{mol}$ (three significant figures).
 7. **Check.** A few litres of gas at everyday pressure hold some tenths of a mole.
 
@@ -661,8 +661,8 @@ Kuvassa on kaksi suljettua, jäykkää astiaa. Kuva näyttää kaasun paineen ja
 1. **Annettu ja kysytty.** $V=5{,}68\,\text{l}$. Kuvasta: kaasun A piste $(400\,\text{K};\,100\,\text{kPa})$. Kysytään $n$.
 2. **Periaate.** Käytä ideaalikaasun tilanyhtälöä. Voit lukea minkä tahansa pisteen suoralta.
 3. **Kaava.** $pV=nRT$. Ratkaise: $n=\dfrac{pV}{RT}$.
-4. **Muunnokset.** Muuta paine pascaleiksi ja tilavuus kuutiometreiksi ($1\,\text{l}=10^{-3}\,\text{m}^3$).
-5. **Sijoitus.** $n=\dfrac{100\cdot10^{3}\,\text{Pa}\cdot 5{,}68\cdot10^{-3}\,\text{m}^3}{8{,}314\,\text{J/(mol}\cdot\text{K)}\cdot 400\,\text{K}}$.
+4. **Muunnokset.** $1\,\text{kPa}\cdot 1\,\text{l}=1\,\text{J}$. Painetta ja tilavuutta ei tarvitse muuttaa.
+5. **Sijoitus.** $n=\dfrac{100\,\text{kPa}\cdot 5{,}68\,\text{l}}{R\cdot 400\,\text{K}}$, missä $R=8{,}314\,\text{J/(mol}\cdot\text{K)}$.
 6. **Vastaus.** $n\approx 0{,}171\,\text{mol}$ (kolme merkitsevää numeroa).
 7. **Tarkistus.** Pienessä astiassa on alle mooli kaasua.
 
@@ -684,8 +684,8 @@ Kuvassa on kahden suljetun, jäykän astian kaasun paine lämpötilan funktiona.
 1. **Annettu ja kysytty.** $V=5{,}65\,\text{l}$. Kuvasta kaasun B piste $(400\,\text{K};\,60\,\text{kPa})$. Kysytty: $n$.
 2. **Periaate.** Kaasu on ideaalikaasu, joten sen tila noudattaa tilanyhtälöä. Suoralta voi lukea minkä tahansa pisteen.
 3. **Kaava.** $pV=nRT$, josta $n=\dfrac{pV}{RT}$.
-4. **Muunnokset.** Paine muutetaan pascaleiksi ja tilavuus kuutiometreiksi ($1\,\text{l}=10^{-3}\,\text{m}^3$). Lämpötila on jo kelvineinä.
-5. **Sijoitus.** $n=\dfrac{60\cdot10^{3}\,\text{Pa}\cdot 5{,}65\cdot10^{-3}\,\text{m}^3}{8{,}314\,\text{J/(mol}\cdot\text{K)}\cdot 400\,\text{K}}$.
+4. **Muunnokset.** $1\,\text{kPa}\cdot 1\,\text{l}=1\,\text{J}$, joten painetta ja tilavuutta ei tarvitse muuntaa. Lämpötila on jo kelvineinä.
+5. **Sijoitus.** $n=\dfrac{60\,\text{kPa}\cdot 5{,}65\,\text{l}}{R\cdot 400\,\text{K}}$, missä $R=8{,}314\,\text{J/(mol}\cdot\text{K)}$.
 6. **Vastaus.** $n\approx 0{,}102\,\text{mol}$ (kolme merkitsevää numeroa).
 7. **Järkevyys.** Muutaman litran astiassa on huoneen paineessa suuruusluokaltaan kymmenyksiä moolia.
 
@@ -701,8 +701,8 @@ The graph shows the pressure of the gas in two closed rigid vessels against temp
 1. **Given and asked.** $V=5.65\,\text{l}$. From the graph, the point $(400\,\text{K};\,60\,\text{kPa})$ of gas B. Asked: $n$.
 2. **Principle.** The gas is an ideal gas, so it obeys the ideal gas law. Any point on the line can be read.
 3. **Equation.** $pV=nRT$, so $n=\dfrac{pV}{RT}$.
-4. **Conversions.** Change the pressure to pascals and the volume to cubic metres ($1\,\text{l}=10^{-3}\,\text{m}^3$). The temperature is already in kelvins.
-5. **Substitution.** $n=\dfrac{60\cdot10^{3}\,\text{Pa}\cdot 5.65\cdot10^{-3}\,\text{m}^3}{8.314\,\text{J/(mol}\cdot\text{K)}\cdot 400\,\text{K}}$.
+4. **Conversions.** $1\,\text{kPa}\cdot 1\,\text{l}=1\,\text{J}$, so the pressure and volume need no conversion. The temperature is already in kelvins.
+5. **Substitution.** $n=\dfrac{60\,\text{kPa}\cdot 5.65\,\text{l}}{R\cdot 400\,\text{K}}$, where $R=8.314\,\text{J/(mol}\cdot\text{K)}$.
 6. **Answer.** $n\approx 0.102\,\text{mol}$ (three significant figures).
 7. **Check.** A few litres of gas at everyday pressure hold some tenths of a mole.
 
@@ -718,8 +718,8 @@ Kuvassa on kaksi suljettua, jäykkää astiaa. Kuva näyttää kaasun paineen ja
 1. **Annettu ja kysytty.** $V=5{,}65\,\text{l}$. Kuvasta: kaasun B piste $(400\,\text{K};\,60\,\text{kPa})$. Kysytään $n$.
 2. **Periaate.** Käytä ideaalikaasun tilanyhtälöä. Voit lukea minkä tahansa pisteen suoralta.
 3. **Kaava.** $pV=nRT$. Ratkaise: $n=\dfrac{pV}{RT}$.
-4. **Muunnokset.** Muuta paine pascaleiksi ja tilavuus kuutiometreiksi ($1\,\text{l}=10^{-3}\,\text{m}^3$).
-5. **Sijoitus.** $n=\dfrac{60\cdot10^{3}\,\text{Pa}\cdot 5{,}65\cdot10^{-3}\,\text{m}^3}{8{,}314\,\text{J/(mol}\cdot\text{K)}\cdot 400\,\text{K}}$.
+4. **Muunnokset.** $1\,\text{kPa}\cdot 1\,\text{l}=1\,\text{J}$. Painetta ja tilavuutta ei tarvitse muuttaa.
+5. **Sijoitus.** $n=\dfrac{60\,\text{kPa}\cdot 5{,}65\,\text{l}}{R\cdot 400\,\text{K}}$, missä $R=8{,}314\,\text{J/(mol}\cdot\text{K)}$.
 6. **Vastaus.** $n\approx 0{,}102\,\text{mol}$ (kolme merkitsevää numeroa).
 7. **Tarkistus.** Pienessä astiassa on alle mooli kaasua.
 
@@ -743,8 +743,8 @@ Pullossa on typpeä ($\text{N}_2$), jonka moolimassa on $M=28{,}0\,\text{g/mol}$
 1. **Annettu ja kysytty.** $M=28{,}0\,\text{g/mol}$, $p=101\,\text{kPa}$, $V=1{,}00\,\text{l}$, lämpötila $10{,}0\,{}^\circ\text{C}$. Kysytty: massa $m$.
 2. **Periaate.** Tilanyhtälöstä saadaan ainemäärä, ja massa on ainemäärä kertaa moolimassa.
 3. **Kaava.** $pV=nRT$ ja $m=nM$, joten $m=\dfrac{MpV}{RT}$.
-4. **Muunnokset.** $T=t+273{,}15$, paine pascaleiksi ja tilavuus kuutiometreiksi.
-5. **Sijoitus.** $m=\dfrac{28{,}0\,\text{g/mol}\cdot 101\cdot10^{3}\,\text{Pa}\cdot 1{,}00\cdot10^{-3}\,\text{m}^3}{8{,}314\,\text{J/(mol}\cdot\text{K)}\cdot(10{,}0+273{,}15)\,\text{K}}$.
+4. **Muunnokset.** $T=t+273{,}15$. $1\,\text{kPa}\cdot 1\,\text{l}=1\,\text{J}$, joten painetta ja tilavuutta ei muunneta.
+5. **Sijoitus.** $m=28{,}0\,\text{g/mol}\cdot n$, missä $n=\dfrac{101\,\text{kPa}\cdot 1{,}00\,\text{l}}{R\cdot(10{,}0+273{,}15)\,\text{K}}$ ja $R=8{,}314\,\text{J/(mol}\cdot\text{K)}$.
 6. **Vastaus.** $m\approx 1{,}20\,\text{g}$ (kolme merkitsevää numeroa).
 7. **Järkevyys.** Muutaman litran kaasumäärä painaa grammoja, keveimmät kaasut vähemmän.
 
@@ -762,8 +762,8 @@ A bottle holds nitrogen ($\text{N}_2$) with the molar mass $M=28.0\,\text{g/mol}
 1. **Given and asked.** $M=28.0\,\text{g/mol}$, $p=101\,\text{kPa}$, $V=1.00\,\text{l}$, temperature $10.0\,{}^\circ\text{C}$. Asked: the mass $m$.
 2. **Principle.** The ideal gas law gives the amount of substance, and the mass is the amount times the molar mass.
 3. **Equation.** $pV=nRT$ and $m=nM$, so $m=\dfrac{MpV}{RT}$.
-4. **Conversions.** $T=t+273.15$, the pressure to pascals and the volume to cubic metres.
-5. **Substitution.** $m=\dfrac{28.0\,\text{g/mol}\cdot 101\cdot10^{3}\,\text{Pa}\cdot 1.00\cdot10^{-3}\,\text{m}^3}{8.314\,\text{J/(mol}\cdot\text{K)}\cdot(10.0+273.15)\,\text{K}}$.
+4. **Conversions.** $T=t+273.15$. $1\,\text{kPa}\cdot 1\,\text{l}=1\,\text{J}$, so pressure and volume need no conversion.
+5. **Substitution.** $m=28.0\,\text{g/mol}\cdot n$, where $n=\dfrac{101\,\text{kPa}\cdot 1.00\,\text{l}}{R\cdot(10.0+273.15)\,\text{K}}$ and $R=8.314\,\text{J/(mol}\cdot\text{K)}$.
 6. **Answer.** $m\approx 1.20\,\text{g}$ (three significant figures).
 7. **Check.** A few litres of gas weigh grams, the lightest gases less.
 
@@ -781,8 +781,8 @@ Pullossa on typpeä ($\text{N}_2$). Sen moolimassa on $M=28{,}0\,\text{g/mol}$. 
 1. **Annettu ja kysytty.** $M=28{,}0\,\text{g/mol}$, $p=101\,\text{kPa}$, $V=1{,}00\,\text{l}$, lämpötila $10{,}0\,{}^\circ\text{C}$. Kysytään massa $m$.
 2. **Periaate.** Laske ensin ainemäärä tilanyhtälöstä. Massa on ainemäärä kertaa moolimassa.
 3. **Kaava.** $pV=nRT$ ja $m=nM$. Siis $m=\dfrac{MpV}{RT}$.
-4. **Muunnokset.** $T=t+273{,}15$. Muuta paine pascaleiksi ja tilavuus kuutiometreiksi.
-5. **Sijoitus.** $m=\dfrac{28{,}0\,\text{g/mol}\cdot 101\cdot10^{3}\,\text{Pa}\cdot 1{,}00\cdot10^{-3}\,\text{m}^3}{8{,}314\,\text{J/(mol}\cdot\text{K)}\cdot(10{,}0+273{,}15)\,\text{K}}$.
+4. **Muunnokset.** $T=t+273{,}15$. $1\,\text{kPa}\cdot 1\,\text{l}=1\,\text{J}$. Painetta ja tilavuutta ei tarvitse muuttaa.
+5. **Sijoitus.** $m=28{,}0\,\text{g/mol}\cdot n$, missä $n=\dfrac{101\,\text{kPa}\cdot 1{,}00\,\text{l}}{R\cdot(10{,}0+273{,}15)\,\text{K}}$ ja $R=8{,}314\,\text{J/(mol}\cdot\text{K)}$.
 6. **Vastaus.** $m\approx 1{,}20\,\text{g}$ (kolme merkitsevää numeroa).
 7. **Tarkistus.** Pieni määrä kaasua painaa vain grammoja.
 
