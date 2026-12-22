@@ -1,0 +1,14 @@
+{
+ "id": "csi09-mikroskopia-ja-kuidut",
+ "course": "CSI",
+ "chapter": 9,
+ "order": 4,
+ "title": "Mikroskopia ja biologiset kuidut",
+ "description": "Kalibroidaan mikroskoopin mittakaava, mitataan vertailukuitujen halkaisijajakaumat ja tutkitaan teippinäytteiden kuidut kontrollin rinnalla; lopuksi kootaan kolmen tieteen tulokset tutkintataululle.",
+ "kind": "common",
+ "minutes": 150,
+ "subjects": [
+  "biology"
+ ],
+ "sources": []
+}
