@@ -117,7 +117,7 @@ def _vo_koysi(f):
     iarr(f, 17, 43, 27, 43); iarr(f, 36, 43, 26, 43)
     it(f, 19, 31, r"\overline{T}_1", "middle", 10.5, 16); it(f, 34, 19, r"\overline{T}_2", "middle", 10.5, 16)
     iarr(f, 52, 40, 62, 40); it(f, 57, 30, r"\overline{F}", "middle", 10.5, 12)
-    iarr(f, 6, 8, 30, 8, Q); it(f, 39, 8, r"\overline{a}", "middle", 11, 14)
+    iarr(f, 16, 8, 40, 8, Q); it(f, 49, 8, r"\overline{a}", "middle", 11, 14)
 
 
 def _vo_kitkaton(f):
