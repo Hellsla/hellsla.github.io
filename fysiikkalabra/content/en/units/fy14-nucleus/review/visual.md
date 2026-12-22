@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 4733e9ad29352460
+CONTENT-HASH: 424a3e4ec47c7b06
 
 ## Blocking
 - none
@@ -8,10 +8,9 @@ CONTENT-HASH: 4733e9ad29352460
 - none
 
 ## Checked
-- Delta review only: git diff f811d9ee HEAD (correction pass); unchanged content not re-judged.
-- Captures: stage-selita-390-1 (diameter sentence), fx-1-390-2 (Isotope Builder data note).
-- Own 390 px captures of the Builder: potassium-40 two-mode decay status, the task 6 feedback after Check; status texts read for H-3, C-14, Be-8, Li-11, Fe-53, 2 protons and 0 neutrons.
-- Preview page at 390 px: no KaTeX errors, no horizontal overflow.
+- Delta since the previous PASS: one word in the last task's prompt, "your notes" to "your notebook" (git diff, confirmed as the only content change).
+- Capture opened: stage-tarkista-390-2 (taken before the word change, so it shows the position and layout, not the new word).
+- The new word renders from plain text with no layout effect; unchanged content not re-judged.
 
 ## Scores
 illustrations 4 (not re-judged) · typography 5 · English 4 · accessibility 4

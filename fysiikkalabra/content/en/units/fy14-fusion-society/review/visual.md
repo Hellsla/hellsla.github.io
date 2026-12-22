@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: f902faab27f2435f
+CONTENT-HASH: 221c50d4f3afe932
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] tarkista task 4 — "Add one sentence to your notes" sits directly above the main answer box — "Write one more sentence in your own notes (not in the box below)".
+- [Minor] tarkista task 4 — "Add one sentence to your notebook" sits directly above the main answer box — "Write one more sentence in your notebook (not in the box below)".
 - [Minor] tarkista task 4, "Put it together" — "all eight sessions": pages speak of chapters, and there are nine — "Read the sentences you have collected in the earlier chapters".
 
 ## Checked
-- Delta f811d9ee..HEAD: four quiz feedbacks (source only, hidden until answered), worked-example reasonableness sentence, new source.
-- Captures (stamp matches hash): contact-2, -3; own 390 px view of the revealed worked-example step 7 (preview page).
-- Changed sentence, maths and source entry render without clipping or overflow; English is sound.
+- Delta since the previous PASS: one word in the last task's prompt, "your notes" to "your notebook" (git diff, confirmed as the only content change).
+- Capture opened: stage-tarkista-390-3 (taken before the word change, so it shows the position and layout, not the new word).
+- The new word renders from plain text with no layout effect; unchanged content not re-judged.
+- Earlier Polish items concern unchanged text and are carried over.
 
 ## Scores
 illustrations 4 (not re-judged) · typography 5 · English 4 · accessibility 4
