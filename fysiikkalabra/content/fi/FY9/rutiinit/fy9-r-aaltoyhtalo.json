@@ -21,7 +21,7 @@
   "ay-aallonpituus": {
    "tilanne": {
     "pilli": "Uimahallissa vihelletään pilliin. Äänen taajuus on ${{f}}\\,\\text{Hz}$ ja äänen nopeus hallin ilmassa ${{v}}\\,\\text{m/s}$.",
-    "kaiutin": "Uimahallin kaiuttimesta kuuluu merkkiääni, jonka taajuus on ${{f}}\\,\\text{Hz}$. Äänen nopeus hallin ilmassa on ${{v}}\\,\\text{m/s}$."
+    "allas": "Uinninvalvoja puhaltaa pilliin altaan reunalla. Äänen taajuus on ${{f}}\\,\\text{Hz}$. Äänen nopeus hallin ilmassa on ${{v}}\\,\\text{m/s}$."
    },
    "kysymys": "Laske äänen aallonpituus ilmassa.",
    "ratkaisu": [

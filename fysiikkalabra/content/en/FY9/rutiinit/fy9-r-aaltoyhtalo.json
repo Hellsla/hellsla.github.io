@@ -1,6 +1,6 @@
 {
  "v": 1,
- "nimi": "The wave equation",
+ "nimi": "Wave speed, frequency and wavelength",
  "variantit": {
   "ay-nopeus": {
    "tilanne": {
@@ -21,13 +21,13 @@
   "ay-aallonpituus": {
    "tilanne": {
     "pilli": "A whistle is blown in a swimming hall. The frequency of the sound is ${{f}}\\,\\text{Hz}$ and the speed of sound in the hall air is ${{v}}\\,\\text{m/s}$.",
-    "kaiutin": "A signal tone with a frequency of ${{f}}\\,\\text{Hz}$ comes from a loudspeaker in a swimming hall. The speed of sound in the hall air is ${{v}}\\,\\text{m/s}$."
+    "allas": "A lifeguard blows a whistle at the edge of the pool. The frequency of the sound is ${{f}}\\,\\text{Hz}$. The speed of sound in the hall air is ${{v}}\\,\\text{m/s}$."
    },
    "kysymys": "Calculate the wavelength of the sound in air.",
    "ratkaisu": [
     "**Given and asked.** Given: $v={{v}}\\,\\text{m/s}$, $f={{f}}\\,\\text{Hz}$. Asked: the wavelength $\\lambda$.",
     "**Principle.** The wave speed is the product of the frequency and the wavelength.",
-    "**Formula.** $v=f\\lambda$, joten $\\lambda=\\dfrac{v}{f}$",
+    "**Formula.** $v=f\\lambda$, so $\\lambda=\\dfrac{v}{f}$",
     "**Conversions.** Not needed: the units are SI units.",
     "**Substitution.** $\\lambda=\\dfrac{ {{v}}\\,\\text{m/s} }{ {{f}}\\,\\text{Hz} }$",
     "**Answer.** $\\lambda={{a}}\\,\\text{m}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
@@ -44,7 +44,7 @@
    "ratkaisu": [
     "**Given and asked.** Given: $v={{v}}\\,\\text{m/s}$, $\\lambda={{lam}}\\,\\text{m}$. Asked: the frequency $f$.",
     "**Principle.** The wave speed is the product of the frequency and the wavelength.",
-    "**Formula.** $v=f\\lambda$, joten $f=\\dfrac{v}{\\lambda}$",
+    "**Formula.** $v=f\\lambda$, so $f=\\dfrac{v}{\\lambda}$",
     "**Conversions.** Not needed: the units are SI units.",
     "**Substitution.** $f=\\dfrac{ {{v}}\\,\\text{m/s} }{ {{lam}}\\,\\text{m} }$",
     "**Answer.** $f={{a}}\\,\\text{Hz}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",

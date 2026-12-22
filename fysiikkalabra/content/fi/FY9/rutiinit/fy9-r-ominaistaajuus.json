@@ -16,8 +16,7 @@
     "**Sijoitus.** $f_1=\\dfrac{ {{v}}\\,\\text{m/s} }{ 2\\cdot{{l}}\\,\\text{m} }$",
     "**Vastaus.** $f_1={{a}}\\,\\text{Hz}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Tarkistus: $2Lf=2\\cdot{{l}}\\,\\text{m}\\cdot{{a}}\\,\\text{Hz}\\approx{{v}}\\,\\text{m/s}$."
-   ],
-   "kuva_alt": "Kolme seisovaa aaltoa: kieli, jonka päät on kiinnitetty, molemmista päistä avoin putki ja toisesta päästä suljettu putki."
+   ]
   },
   "om-avoin": {
    "tilanne": {
@@ -33,8 +32,7 @@
     "**Sijoitus.** $f_2=\\dfrac{ {{v}}\\,\\text{m/s} }{ {{l}}\\,\\text{m} }$",
     "**Vastaus.** $f_2={{a}}\\,\\text{Hz}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Tarkistus: $f_2L={{a}}\\,\\text{Hz}\\cdot{{l}}\\,\\text{m}\\approx{{v}}\\,\\text{m/s}$."
-   ],
-   "kuva_alt": "Kolme seisovaa aaltoa: kieli, jonka päät on kiinnitetty, molemmista päistä avoin putki ja toisesta päästä suljettu putki."
+   ]
   },
   "om-suljettu": {
    "tilanne": {
@@ -50,8 +48,7 @@
     "**Sijoitus.** $f_1=\\dfrac{ {{v}}\\,\\text{m/s} }{ 4\\cdot{{l}}\\,\\text{m} }$",
     "**Vastaus.** $f_1={{a}}\\,\\text{Hz}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Tarkistus: $4Lf=4\\cdot{{l}}\\,\\text{m}\\cdot{{a}}\\,\\text{Hz}\\approx{{v}}\\,\\text{m/s}$."
-   ],
-   "kuva_alt": "Kolme seisovaa aaltoa: kieli, jonka päät on kiinnitetty, molemmista päistä avoin putki ja toisesta päästä suljettu putki."
+   ]
   }
  },
  "virheet": {
@@ -60,6 +57,6 @@
   "om-perus": "Tämä on perustaajuus. Kysyttiin toista ominaistaajuutta, jolla putkeen mahtuu yksi aallonpituus.",
   "om-neljas": "Nimittäjä $4L$ kuuluu toisesta päästä suljetulle putkelle. Tämä putki on avoin molemmista päistä.",
   "om-avoimena": "Toisesta päästä suljetussa putkessa perustaajuudella putkeen mahtuu vain neljäsosa aallonpituutta.",
-  "om-yksi-s": "Tässä putkeen on ajateltu koko aallonpituus. Suljetun päähän tulee solmu ja avoimeen kupu."
+  "om-yksi-s": "Tässä putkeen on ajateltu koko aallonpituus. Suljettuun päähän tulee solmu ja avoimeen kupu."
  }
 }

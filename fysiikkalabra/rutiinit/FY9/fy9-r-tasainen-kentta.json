@@ -69,8 +69,7 @@
      "id": "tk-etuliite",
      "kaava": "e * d * 1000"
     }
-   ],
-   "kuva": "pics/fy9/fy9-sahkokentta-levyt.webp"
+   ]
   },
   {
    "id": "tk-kentta",
@@ -132,8 +131,7 @@
      "id": "tk-kaant",
      "kaava": "d / u"
     }
-   ],
-   "kuva": "pics/fy9/fy9-sahkokentta-levyt.webp"
+   ]
   },
   {
    "id": "tk-etaisyys",
@@ -195,8 +193,7 @@
      "id": "tk-kaant2",
      "kaava": "e / u"
     }
-   ],
-   "kuva": "pics/fy9/fy9-sahkokentta-levyt.webp"
+   ]
   }
  ],
  "testit": [

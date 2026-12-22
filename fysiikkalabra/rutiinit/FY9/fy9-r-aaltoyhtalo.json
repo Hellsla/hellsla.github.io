@@ -29,7 +29,7 @@
      "alue": {
       "f": [
        "1.00",
-       "3.00"
+       "1.30"
       ],
       "lam": [
        "0.200",
@@ -100,15 +100,15 @@
      }
     },
     {
-     "id": "kaiutin",
+     "id": "allas",
      "alue": {
       "v": [
        "340",
        "350"
       ],
       "f": [
-       "200",
-       "600"
+       "800",
+       "900"
       ]
      }
     }
@@ -234,17 +234,17 @@
    "variantti": "ay-aallonpituus",
    "syote": {
     "v": "343",
-    "f": "500"
+    "f": "850"
    },
-   "vastaus": "0.686"
+   "vastaus": "0.404"
   },
   {
    "variantti": "ay-aallonpituus",
    "syote": {
     "v": "340",
-    "f": "200"
+    "f": "800"
    },
-   "vastaus": "1.70"
+   "vastaus": "0.425"
   },
   {
    "variantti": "ay-aallonpituus",
@@ -258,9 +258,9 @@
    "variantti": "ay-aallonpituus",
    "syote": {
     "v": "345",
-    "f": "440"
+    "f": "880"
    },
-   "vastaus": "0.784"
+   "vastaus": "0.392"
   },
   {
    "variantti": "ay-taajuus",

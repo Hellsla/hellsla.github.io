@@ -16,8 +16,7 @@
     "**Substitution.** $U={{e}}\\cdot10^{3}\\,\\text{V/m}\\cdot{{d}}\\cdot10^{-3}\\,\\text{m}$",
     "**Answer.** $U={{a}}\\,\\text{V}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
     "**Reasonableness.** Check: $\\dfrac{U}{d}=\\dfrac{ {{a}}\\,\\text{V} }{ {{d}}\\,\\text{mm} }$ gives ${{e}}\\,\\text{kV/m}$."
-   ],
-   "kuva_alt": "Two horizontal charged plates with evenly spaced field lines pointing down, a proton and an electron between them."
+   ]
   },
   "tk-kentta": {
    "tilanne": {
@@ -33,8 +32,7 @@
     "**Substitution.** $E=\\dfrac{ {{u}}\\,\\text{V} }{ {{d}}\\cdot10^{-3}\\,\\text{m} }$",
     "**Answer.** $E={{a}}\\,\\text{kV/m}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
     "**Reasonableness.** Check: $Ed={{a}}\\,\\text{kV/m}\\cdot{{d}}\\,\\text{mm}\\approx{{u}}\\,\\text{V}$."
-   ],
-   "kuva_alt": "Two horizontal charged plates with evenly spaced field lines pointing down, a proton and an electron between them."
+   ]
   },
   "tk-etaisyys": {
    "tilanne": {
@@ -50,8 +48,7 @@
     "**Substitution.** $d=\\dfrac{ {{u}}\\,\\text{V} }{ {{e}}\\cdot10^{3}\\,\\text{V/m} }$",
     "**Answer.** $d={{a}}\\,\\text{mm}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
     "**Reasonableness.** Check: $Ed={{e}}\\,\\text{kV/m}\\cdot{{a}}\\,\\text{mm}\\approx{{u}}\\,\\text{V}$."
-   ],
-   "kuva_alt": "Two horizontal charged plates with evenly spaced field lines pointing down, a proton and an electron between them."
+   ]
   }
  },
  "virheet": {

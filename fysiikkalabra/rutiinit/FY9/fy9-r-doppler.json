@@ -196,7 +196,7 @@
      }
     },
     {
-     "id": "pyora",
+     "id": "mopo",
      "alue": {
       "f0": [
        "400",
@@ -204,7 +204,7 @@
       ],
       "vh": [
        "10.0",
-       "15.0"
+       "12.5"
       ],
       "v": [
        "340",
@@ -330,10 +330,10 @@
    "variantti": "dp-havaitsija",
    "syote": {
     "f0": "900",
-    "vh": "15.0",
+    "vh": "12.5",
     "v": "340"
    },
-   "vastaus": "940"
+   "vastaus": "933"
   },
   {
    "variantti": "dp-havaitsija",

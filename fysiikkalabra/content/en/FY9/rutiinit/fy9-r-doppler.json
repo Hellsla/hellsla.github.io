@@ -37,7 +37,7 @@
   "dp-havaitsija": {
    "tilanne": {
     "auto": "A fixed warning siren has a frequency of ${{f0}}\\,\\text{Hz}$. A driver approaches the siren at ${{vh}}\\,\\text{m/s}$. The speed of sound is ${{v}}\\,\\text{m/s}$.",
-    "pyora": "A factory whistle has a frequency of ${{f0}}\\,\\text{Hz}$. A cyclist rides towards it at ${{vh}}\\,\\text{m/s}$. The speed of sound is ${{v}}\\,\\text{m/s}$."
+    "mopo": "A factory whistle has a frequency of ${{f0}}\\,\\text{Hz}$. A moped rider drives towards it at ${{vh}}\\,\\text{m/s}$. The speed of sound is ${{v}}\\,\\text{m/s}$."
    },
    "kysymys": "Calculate the observed frequency.",
    "ratkaisu": [

@@ -37,7 +37,7 @@
   "dp-havaitsija": {
    "tilanne": {
     "auto": "Paikallaan olevan hälytyssireenin taajuus on ${{f0}}\\,\\text{Hz}$. Autoilija lähestyy sireeniä nopeudella ${{vh}}\\,\\text{m/s}$. Äänen nopeus on ${{v}}\\,\\text{m/s}$.",
-    "pyora": "Tehtaan pillin taajuus on ${{f0}}\\,\\text{Hz}$. Pyöräilijä polkee kohti pilliä nopeudella ${{vh}}\\,\\text{m/s}$. Äänen nopeus on ${{v}}\\,\\text{m/s}$."
+    "mopo": "Tehtaan pillin taajuus on ${{f0}}\\,\\text{Hz}$. Mopoilija ajaa kohti pilliä nopeudella ${{vh}}\\,\\text{m/s}$. Äänen nopeus on ${{v}}\\,\\text{m/s}$."
    },
    "kysymys": "Laske havaittu taajuus.",
    "ratkaisu": [

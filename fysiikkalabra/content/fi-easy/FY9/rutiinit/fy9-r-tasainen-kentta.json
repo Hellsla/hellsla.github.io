@@ -16,8 +16,7 @@
     "**Laskeminen.** $U={{e}}\\cdot10^{3}\\,\\text{V/m}\\cdot{{d}}\\cdot10^{-3}\\,\\text{m}$",
     "**Vastaus.** $U={{a}}\\,\\text{V}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Tarkistus: $\\dfrac{U}{d}=\\dfrac{ {{a}}\\,\\text{V} }{ {{d}}\\,\\text{mm} }$. Tulos on ${{e}}\\,\\text{kV/m}$."
-   ],
-   "kuva_alt": "Kaksi vaakasuoraa varattua levyä. Niiden välissä on kenttäviivoja alaspäin, protoni ja elektroni."
+   ]
   },
   "tk-kentta": {
    "tilanne": {
@@ -33,8 +32,7 @@
     "**Laskeminen.** $E=\\dfrac{ {{u}}\\,\\text{V} }{ {{d}}\\cdot10^{-3}\\,\\text{m} }$",
     "**Vastaus.** $E={{a}}\\,\\text{kV/m}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Tarkistus: $Ed={{a}}\\,\\text{kV/m}\\cdot{{d}}\\,\\text{mm}\\approx{{u}}\\,\\text{V}$."
-   ],
-   "kuva_alt": "Kaksi vaakasuoraa varattua levyä. Niiden välissä on kenttäviivoja alaspäin, protoni ja elektroni."
+   ]
   },
   "tk-etaisyys": {
    "tilanne": {
@@ -50,8 +48,7 @@
     "**Laskeminen.** $d=\\dfrac{ {{u}}\\,\\text{V} }{ {{e}}\\cdot10^{3}\\,\\text{V/m} }$",
     "**Vastaus.** $d={{a}}\\,\\text{mm}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Tarkistus: $Ed={{e}}\\,\\text{kV/m}\\cdot{{a}}\\,\\text{mm}\\approx{{u}}\\,\\text{V}$."
-   ],
-   "kuva_alt": "Kaksi vaakasuoraa varattua levyä. Niiden välissä on kenttäviivoja alaspäin, protoni ja elektroni."
+   ]
   }
  },
  "virheet": {

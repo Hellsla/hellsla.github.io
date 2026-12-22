@@ -16,8 +16,7 @@
     "**Substitution.** $f_1=\\dfrac{ {{v}}\\,\\text{m/s} }{ 2\\cdot{{l}}\\,\\text{m} }$",
     "**Answer.** $f_1={{a}}\\,\\text{Hz}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
     "**Reasonableness.** Check: $2Lf=2\\cdot{{l}}\\,\\text{m}\\cdot{{a}}\\,\\text{Hz}\\approx{{v}}\\,\\text{m/s}$."
-   ],
-   "kuva_alt": "Three standing waves: a string fixed at both ends, a pipe open at both ends and a pipe closed at one end."
+   ]
   },
   "om-avoin": {
    "tilanne": {
@@ -33,8 +32,7 @@
     "**Substitution.** $f_2=\\dfrac{ {{v}}\\,\\text{m/s} }{ {{l}}\\,\\text{m} }$",
     "**Answer.** $f_2={{a}}\\,\\text{Hz}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
     "**Reasonableness.** Check: $f_2L={{a}}\\,\\text{Hz}\\cdot{{l}}\\,\\text{m}\\approx{{v}}\\,\\text{m/s}$."
-   ],
-   "kuva_alt": "Three standing waves: a string fixed at both ends, a pipe open at both ends and a pipe closed at one end."
+   ]
   },
   "om-suljettu": {
    "tilanne": {
@@ -50,8 +48,7 @@
     "**Substitution.** $f_1=\\dfrac{ {{v}}\\,\\text{m/s} }{ 4\\cdot{{l}}\\,\\text{m} }$",
     "**Answer.** $f_1={{a}}\\,\\text{Hz}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
     "**Reasonableness.** Check: $4Lf=4\\cdot{{l}}\\,\\text{m}\\cdot{{a}}\\,\\text{Hz}\\approx{{v}}\\,\\text{m/s}$."
-   ],
-   "kuva_alt": "Three standing waves: a string fixed at both ends, a pipe open at both ends and a pipe closed at one end."
+   ]
   }
  },
  "virheet": {

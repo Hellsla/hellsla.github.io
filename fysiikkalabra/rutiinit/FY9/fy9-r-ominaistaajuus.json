@@ -69,8 +69,7 @@
      "id": "om-yksi",
      "kaava": "v / l"
     }
-   ],
-   "kuva": "pics/fy9/fy9-aallot-ominais.webp"
+   ]
   },
   {
    "id": "om-avoin",
@@ -132,8 +131,7 @@
      "id": "om-neljas",
      "kaava": "v / (4 * l)"
     }
-   ],
-   "kuva": "pics/fy9/fy9-aallot-ominais.webp"
+   ]
   },
   {
    "id": "om-suljettu",
@@ -195,8 +193,7 @@
      "id": "om-yksi-s",
      "kaava": "v / l"
     }
-   ],
-   "kuva": "pics/fy9/fy9-aallot-ominais.webp"
+   ]
   }
  ],
  "testit": [

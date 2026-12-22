@@ -28,7 +28,7 @@
     "**Annettu ja kysytty.** Annettu: $F_E={{force}}\\,\\mu\\text{N}$, $Q={{q}}\\,\\text{nC}$. Kysytty: sähkökentän voimakkuus $E$.",
     "**Periaate.** Sähkökenttä kohdistaa varaukseen voiman, jonka suuruus on $F_E=QE$.",
     "**Kaava.** $E=\\dfrac{F_E}{Q}$",
-    "**Muunnokset.** $1\\,\\mu\\text{N}=10^{-6}\\,\\text{N}$ ja $1\\,\\text{nC}=10^{-9}\\,\\text{C}$. Tulos $1\\,\\text{N/C}=1\\,\\text{V/m}$.",
+    "**Muunnokset.** $1\\,\\mu\\text{N}=10^{-6}\\,\\text{N}$ ja $1\\,\\text{nC}=10^{-9}\\,\\text{C}$. Lisäksi $1\\,\\text{N/C}=1\\,\\text{V/m}$.",
     "**Sijoitus.** $E=\\dfrac{ {{force}}\\cdot10^{-6}\\,\\text{N} }{ {{q}}\\cdot10^{-9}\\,\\text{C} }$",
     "**Vastaus.** $E={{a}}\\,\\text{kV/m}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Tarkistus: $QE={{q}}\\cdot10^{-9}\\,\\text{C}\\cdot{{a}}\\cdot10^{3}\\,\\text{V/m}$ antaa voiman ${{force}}\\,\\mu\\text{N}$."

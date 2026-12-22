@@ -1,6 +1,6 @@
 {
  "v": 1,
- "nimi": "Dopplerin ilmiö: liikkuva ääni",
+ "nimi": "Dopplerin ilmiö",
  "variantit": {
   "dp-lahestyy": {
    "tilanne": {
@@ -37,7 +37,7 @@
   "dp-havaitsija": {
    "tilanne": {
     "auto": "Sireeni on paikallaan. Sen taajuus on ${{f0}}\\,\\text{Hz}$. Autoilija ajaa kohti sireeniä nopeudella ${{vh}}\\,\\text{m/s}$. Äänen nopeus on ${{v}}\\,\\text{m/s}$.",
-    "pyora": "Tehtaan pillin taajuus on ${{f0}}\\,\\text{Hz}$. Pyöräilijä ajaa kohti pilliä nopeudella ${{vh}}\\,\\text{m/s}$. Äänen nopeus on ${{v}}\\,\\text{m/s}$."
+    "mopo": "Tehtaan pillin taajuus on ${{f0}}\\,\\text{Hz}$. Mopoilija ajaa kohti pilliä nopeudella ${{vh}}\\,\\text{m/s}$. Äänen nopeus on ${{v}}\\,\\text{m/s}$."
    },
    "kysymys": "Laske kuultu taajuus.",
    "ratkaisu": [

@@ -16,8 +16,7 @@
     "**Sijoitus.** $U={{emf}}\\,\\text{V}-{{rs}}\\,\\Omega\\cdot{{i}}\\,\\text{A}$",
     "**Vastaus.** $U={{a}}\\,\\text{V}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Tarkistus: ${{a}}\\,\\text{V}<{{emf}}\\,\\text{V}$. Kun piirissä kulkee virta, napajännite on lähdejännitettä pienempi."
-   ],
-   "kuva_alt": "Kytkentäkaavio: paristo, jonka sisällä on sisäinen vastus, ja ulkoinen vastus samassa suljetussa piirissä."
+   ]
   },
   "nj-virta": {
    "tilanne": {
@@ -33,8 +32,7 @@
     "**Sijoitus.** $I=\\dfrac{ {{emf}}\\,\\text{V} }{ {{rv}}\\,\\Omega+{{rs}}\\,\\Omega }$",
     "**Vastaus.** $I={{a}}\\,\\text{A}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Tarkistus: virta on pienempi kuin ilman sisäistä resistanssia, koska kokonaisresistanssi on suurempi."
-   ],
-   "kuva_alt": "Kytkentäkaavio: paristo, jonka sisällä on sisäinen vastus, ja ulkoinen vastus samassa suljetussa piirissä."
+   ]
   },
   "nj-jannite": {
    "tilanne": {
@@ -45,13 +43,12 @@
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $E={{emf}}\\,\\text{V}$, $R={{rv}}\\,\\Omega$, $R_\\text{s}={{rs}}\\,\\Omega$. Kysytty: napajännite $U$.",
     "**Periaate.** Piirin jännitelaki: lähdejännite on yhtä suuri kuin sisäisen ja ulkoisen resistanssin jännitehäviöiden summa.",
-    "**Kaava.** $I=\\dfrac{E}{R+R_\\text{s}}$ ja $U=RI$, joten $U=\\dfrac{ER}{R+R_\\text{s}}$",
+    "**Kaava.** $I=E/(R+R_\\text{s})$, joten $U=RI=\\dfrac{ER}{R+R_\\text{s}}$",
     "**Muunnokset.** Ei tarvita: yksiköt ovat SI-yksiköitä.",
     "**Sijoitus.** $U=\\dfrac{ {{emf}}\\,\\text{V}\\cdot{{rv}}\\,\\Omega }{ {{rv}}\\,\\Omega+{{rs}}\\,\\Omega }$",
     "**Vastaus.** $U={{a}}\\,\\text{V}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Tarkistus: ${{a}}\\,\\text{V}<{{emf}}\\,\\text{V}$. Osa lähdejännitteestä jää sisäiseen resistanssiin."
-   ],
-   "kuva_alt": "Kytkentäkaavio: paristo, jonka sisällä on sisäinen vastus, ja ulkoinen vastus samassa suljetussa piirissä."
+   ]
   }
  },
  "virheet": {

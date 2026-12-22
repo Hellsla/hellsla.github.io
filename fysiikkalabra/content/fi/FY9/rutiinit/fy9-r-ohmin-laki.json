@@ -4,8 +4,8 @@
  "variantit": {
   "ol-virta": {
    "tilanne": {
-    "kiuas": "Lämmitysvastuksen resistanssi on ${{rv}}\\,\\Omega$, ja se on kytketty verkkojännitteeseen ${{u}}\\,\\text{V}$.",
-    "leivanpaahdin": "Leivänpaahtimen vastuslangan resistanssi on ${{rv}}\\,\\Omega$ ja jännite ${{u}}\\,\\text{V}$."
+    "lohko": "Talvipakkasella auton lohkolämmitin on kytketty verkkojännitteeseen ${{u}}\\,\\text{V}$. Lämmittimen vastuksen resistanssi on ${{rv}}\\,\\Omega$.",
+    "talli": "Autotallin lämmittimen vastuksen resistanssi on ${{rv}}\\,\\Omega$, ja se on kytketty verkkojännitteeseen ${{u}}\\,\\text{V}$."
    },
    "kysymys": "Laske vastuksen läpi kulkeva virta.",
    "ratkaisu": [
@@ -16,7 +16,8 @@
     "**Sijoitus.** $I=\\dfrac{ {{u}}\\,\\text{V} }{ {{rv}}\\,\\Omega }$",
     "**Vastaus.** $I={{a}}\\,\\text{A}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Tarkistus: $RI={{rv}}\\,\\Omega\\cdot{{a}}\\,\\text{A}\\approx{{u}}\\,\\text{V}$."
-   ]
+   ],
+   "kuva_alt": "Talvinen piha: lämmin autotalli, jonka ovi on auki, ja huurteinen auto pakkasessa."
   },
   "ol-jannite": {
    "tilanne": {

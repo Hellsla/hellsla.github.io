@@ -11,13 +11,13 @@
    "ratkaisu": [
     "**Given and asked.** Given: $Q={{q}}\\,\\text{Ah}$, $I={{i}}\\,\\text{A}$. Asked: the running time $t$.",
     "**Principle.** The capacity of a battery is the charge it can deliver: $Q=It$.",
-    "**Formula.** $Q=It$, joten $t=\\dfrac{Q}{I}$",
+    "**Formula.** $Q=It$, so $t=\\dfrac{Q}{I}$",
     "**Conversions.** $\\dfrac{\\text{Ah}}{\\text{A}}=\\text{h}$.",
     "**Substitution.** $t=\\dfrac{ {{q}}\\,\\text{Ah} }{ {{i}}\\,\\text{A} }$",
     "**Answer.** $t={{a}}\\,\\text{h}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
     "**Reasonableness.** Check: $It={{i}}\\,\\text{A}\\cdot{{a}}\\,\\text{h}\\approx{{q}}\\,\\text{Ah}$."
    ],
-   "kuva_alt": "Circuit diagram: a lamp and a resistor standing for a cool box are connected in parallel to a cabin battery."
+   "kuva_alt": "A cabin by a lake in the evening: a solar panel and a battery beside it, lights in the windows."
   },
   "ak-virta": {
    "tilanne": {
@@ -28,7 +28,7 @@
    "ratkaisu": [
     "**Given and asked.** Given: $Q={{q}}\\,\\text{Ah}$, $t={{t}}\\,\\text{h}$. Asked: the average current $I$.",
     "**Principle.** The capacity of a battery is the charge it can deliver: $Q=It$.",
-    "**Formula.** $Q=It$, joten $I=\\dfrac{Q}{t}$",
+    "**Formula.** $Q=It$, so $I=\\dfrac{Q}{t}$",
     "**Conversions.** $\\dfrac{\\text{Ah}}{\\text{h}}=\\text{A}$ and $1\\,\\text{A}=1000\\,\\text{mA}$.",
     "**Substitution.** $I=\\dfrac{ {{q}}\\,\\text{Ah} }{ {{t}}\\,\\text{h} }$",
     "**Answer.** $I={{a}}\\,\\text{mA}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
@@ -46,7 +46,7 @@
     "**Principle.** The capacity of a battery is the charge it can deliver: $Q=It$.",
     "**Formula.** $Q=It$",
     "**Conversions.** $1\\,\\text{mA}=10^{-3}\\,\\text{A}$.",
-    "**Substitution.** $Q={{i}}\\,\\text{mA}\\cdot{{t}}\\,\\text{h}$",
+    "**Substitution.** $Q={{i}}\\cdot10^{-3}\\,\\text{A}\\cdot{{t}}\\,\\text{h}$",
     "**Answer.** $Q={{a}}\\,\\text{Ah}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
     "**Reasonableness.** Check: $\\dfrac{Q}{t}=\\dfrac{ {{a}}\\,\\text{Ah} }{ {{t}}\\,\\text{h} }\\approx{{i}}\\,\\text{mA}$."
    ]
