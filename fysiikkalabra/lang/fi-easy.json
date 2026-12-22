@@ -3477,6 +3477,23 @@
     "count": "Näytetään {{n}}",
     "none": "Ei sisältöjä näillä valinnoilla"
   },
+  "haku": {
+    "title": "Haku",
+    "placeholder": "Hae aihetta, käsitettä tai kaavaa…",
+    "results": "Hakutulokset",
+    "none": "Mitään ei löytynyt",
+    "one": "%n tulos",
+    "other": "%n tulosta",
+    "fail": "Haku ei latautunut.",
+    "modules": "Moduulit",
+    "chapters": "Luvut",
+    "concepts": "Käsitteet",
+    "pages": "Sivut",
+    "formulas": "Kaavat",
+    "cards": "Käsitetakomo",
+    "yo": "YO-kertaus",
+    "shortcuts": "Pikalinkit"
+  },
   "kaavat": {
     "title": "Kaavahakemisto",
     "lead": "Tässä ovat luvuissa esiintyvät kaavat, joilla on nimi. Kaavat on ryhmitelty opintojaksoittain. Linkistä pääset lukuun, jossa kaava on.",

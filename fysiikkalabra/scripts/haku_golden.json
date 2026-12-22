@@ -1,0 +1,288 @@
+{
+ "_note": "Relevance cases of the search index (work queue 86.1). `first`: the row at the top of the results has this href; `in_top`: every href is among the first `k` (default 5) rows; `types_first`: the first result has this type. Run on the index made from the sources (haku.py try) and, where the page is in the built site, on the built index. A case is skipped on a site that does not have its pages. 86.2's JavaScript runs the same cases.",
+ "cases": [
+  {
+   "lang": "fi",
+   "q": "paine",
+   "first": "fy3-4.html",
+   "in_top": [
+    "fy3-4.html#selita",
+    "fy3-4.html#tutki"
+   ],
+   "k": 10
+  },
+  {
+   "lang": "fi",
+   "q": "paineen",
+   "first": "fy3-4.html"
+  },
+  {
+   "lang": "fi",
+   "q": "paineessa",
+   "first": "fy3-4.html"
+  },
+  {
+   "lang": "fi",
+   "q": "paine ja syvyys",
+   "first": "fy3-4.html"
+  },
+  {
+   "lang": "fi",
+   "q": "hydro",
+   "first": "fy3-4.html"
+  },
+  {
+   "lang": "fi",
+   "q": "hydrostaattisen",
+   "first": "fy3-4.html"
+  },
+  {
+   "lang": "fi",
+   "q": "lämpö",
+   "in_top": [
+    "fy3-5.html#selita"
+   ],
+   "k": 6
+  },
+  {
+   "lang": "fi",
+   "q": "lämmön",
+   "in_top": [
+    "fy3-5.html#selita"
+   ],
+   "k": 6
+  },
+  {
+   "lang": "fi",
+   "q": "nopeus",
+   "first": "fy1-5.html",
+   "in_top": [
+    "fy1-5.html#selita",
+    "fy4-1.html"
+   ],
+   "k": 5
+  },
+  {
+   "lang": "fi",
+   "q": "nopeuden",
+   "in_top": [
+    "fy1-5.html#selita"
+   ],
+   "k": 5
+  },
+  {
+   "lang": "fi",
+   "q": "vauhti",
+   "in_top": [
+    "fy1-5.html#selita"
+   ],
+   "k": 6
+  },
+  {
+   "lang": "fi",
+   "q": "kiihtyvyys",
+   "first": "fy4-2.html"
+  },
+  {
+   "lang": "fi",
+   "q": "kiihtyvyyden",
+   "first": "fy4-2.html"
+  },
+  {
+   "lang": "fi",
+   "q": "kiihtyvys",
+   "first": "fy4-2.html"
+  },
+  {
+   "lang": "fi",
+   "q": "ρ",
+   "in_top": [
+    "fy1-7.html#selita",
+    "fy3-4.html#selita"
+   ],
+   "k": 6
+  },
+  {
+   "lang": "fi",
+   "q": "tiheys",
+   "first": "fy1-7.html",
+   "in_top": [
+    "fy1-7.html#selita"
+   ]
+  },
+  {
+   "lang": "fi",
+   "q": "tiheyden",
+   "first": "fy1-7.html"
+  },
+  {
+   "lang": "fi",
+   "q": "sähkövirta",
+   "first": "fy6-1.html"
+  },
+  {
+   "lang": "fi",
+   "q": "aallonpituus",
+   "types_first": "k",
+   "needs": [
+    "fy5-10.html"
+   ]
+  },
+  {
+   "lang": "fi",
+   "q": "fy3",
+   "first": "FY3.html",
+   "types_first": "m"
+  },
+  {
+   "lang": "en",
+   "q": "pressure",
+   "first": "fy3-4.html"
+  },
+  {
+   "lang": "en",
+   "q": "pressures",
+   "first": "fy3-4.html"
+  },
+  {
+   "lang": "en",
+   "q": "velocity",
+   "in_top": [
+    "fy1-5.html#selita"
+   ],
+   "k": 6
+  },
+  {
+   "lang": "fi-easy",
+   "q": "paine",
+   "first": "fy3-4.html",
+   "k": 10
+  },
+  {
+   "lang": "fi",
+   "q": "ρ",
+   "first": "fy1-7.html"
+  },
+  {
+   "lang": "fi",
+   "q": "rho",
+   "first": "fy1-7.html"
+  },
+  {
+   "lang": "fi",
+   "q": "λ",
+   "in_top": [
+    "fy5-10.html"
+   ],
+   "k": 6
+  },
+  {
+   "lang": "fi",
+   "q": "lambda",
+   "in_top": [
+    "fy5-10.html"
+   ],
+   "k": 6
+  },
+  {
+   "lang": "fi",
+   "q": "μ",
+   "in_top": [
+    "fy4-6.html"
+   ],
+   "k": 3
+  },
+  {
+   "lang": "fi",
+   "q": "Φ",
+   "first": "fy7-5.html"
+  },
+  {
+   "lang": "fi",
+   "q": "η",
+   "first": "fy2-4.html"
+  },
+  {
+   "lang": "fi",
+   "q": "ω",
+   "first": "fy9-ympyraliike.html",
+   "built": true
+  },
+  {
+   "lang": "fi",
+   "q": "kulmanopeus",
+   "in_top": [
+    "fy9-ympyraliike.html"
+   ],
+   "built": true
+  },
+  {
+   "lang": "fi",
+   "q": "omega",
+   "first": "fy9-ympyraliike.html",
+   "built": true
+  },
+  {
+   "lang": "fi",
+   "q": "ε",
+   "in_top": [
+    "fy3-11.html"
+   ],
+   "k": 6
+  },
+  {
+   "lang": "fi",
+   "q": "Δ",
+   "in_top": [
+    "fy2-3.html"
+   ],
+   "k": 6
+  },
+  {
+   "lang": "fi",
+   "q": "E",
+   "in_top": [
+    "fy2-3.html"
+   ],
+   "k": 6
+  },
+  {
+   "lang": "fi",
+   "q": "B",
+   "in_top": [
+    "fy7-3.html"
+   ],
+   "k": 6
+  },
+  {
+   "lang": "fi",
+   "q": "p",
+   "in_top": [
+    "fy3-4.html",
+    "fy4-9.html"
+   ],
+   "k": 8
+  },
+  {
+   "lang": "fi",
+   "q": "Q",
+   "in_top": [
+    "fy3-7.html"
+   ],
+   "k": 8
+  },
+  {
+   "lang": "fi",
+   "q": "resistiivisyys",
+   "in_top": [
+    "fy6-3.html#selita"
+   ],
+   "k": 3
+  },
+  {
+   "lang": "fi",
+   "q": "tiheys",
+   "first": "fy1-7.html"
+  }
+ ]
+}
