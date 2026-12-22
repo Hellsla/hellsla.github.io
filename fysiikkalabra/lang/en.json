@@ -2271,6 +2271,13 @@
       "varoitus": "<strong>The current exceeds the greatest permitted current of the LED, $30\\,\\text{mA}$: a real LED would be damaged.</strong>"
     },
     "fy7-8": {
+      "nakyma": "View",
+      "muuntaja": "transformer",
+      "linja": "power line",
+      "n1": "Turns in the primary coil $N_1 = {{n}}$",
+      "n2": "Turns in the secondary coil $N_2 = {{n}}$",
+      "r": "Load resistance $R = {{R}}\\,\\Omega$",
+      "lukemat_muuntaja": "$U_1 = {{u1}}\\,\\text{V}$ (alternating), $U_2 = {{u2}}\\,\\text{V}$<br>$I_1 = {{i1}}\\,\\text{A}$, $I_2 = {{i2}}\\,\\text{A}$, $P = {{p}}\\,\\text{W}$",
       "jannite": "Transmission voltage $U = {{U}}\\,\\text{kV}$",
       "teho": "Power $P = {{P}}\\,\\text{MW}$",
       "pituus": "Length of line $l = {{l}}\\,\\text{km}$",
