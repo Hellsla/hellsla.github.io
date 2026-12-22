@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 75e2971a50c0b7bf
+CONTENT-HASH: 0c41f4bc104c452f
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] lab-vs-sun model answer — "250 000 times fewer particles than air" lacks the basis given elsewhere — add "in each cubic metre".
+- [Minor] teacher source title (unit.json) — still says "a million times less dense than air" — reword or drop that clause.
 
 ## Checked
-- Delta since the previous PASS: one word in the last task's prompt, "your notes" to "your notebook" (git diff, confirmed as the only content change).
-- Capture opened: stage-tarkista-390-3 (taken before the word change, so it shows the position and layout, not the new word).
-- The new word renders from plain text with no layout effect; unchanged content not re-judged.
+- Delta `42feddc1..HEAD`; hash from `units.py hash`. Own 390 px renders of the fresh preview (not the stored captures), tiles blocked.
+- Viewed: Sun/ITER table (4·10^−10 g/cm³ fits its cell, no horizontal scroll or clipping), misconception paragraph, model answer, check feedback.
+- 250 000 did not split across lines; no KaTeX error.
 
 ## Scores
-illustrations 4 (not re-judged) · typography 5 · English 4 · accessibility 4
+illustrations 4 · typography 5 · English 4 · accessibility 4

@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 42e7da3d69870421
+CONTENT-HASH: 5e49b2ba3fb59755
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] Stop-and-think box — French words (finlandais, réacteur) upright while body text italicises them (carried over, optional).
+- [Minor] Step 1, "Since then" line — the italic note after it begins "The text" and says facts were checked in November, so it seems to cover the December 2026 news — write "The French text was written …".
+- [Minor] Step 1 — "2,322 seconds (nearly 39 minutes)" is plain text in a new sentence (NOTES §1 would make it Major); it may wait: approved wording, and it matches the plain numbers of this reading lesson.
+- [Minor] Stop-and-think box — French words upright while body text italicises them (carried over, optional).
 
 ## Checked
-- Delta f811d9ee..HEAD: teacher note only (the 2025 record is marked as surpassed on 10 December 2026).
-- Capture opened (current): contact-2 (#24 shows the revised teacher note; examples, checks and sources intact).
-- No clipping or overflow; student text unchanged and not re-judged.
+- Delta `42feddc1..HEAD`; hash from `units.py hash`. Own 390 px renders of the fresh preview (not the stored captures), tiles blocked.
+- Viewed: the added "Since then" sentence and the teacher note with 2,322 s. Wraps cleanly; no overflow or KaTeX error.
 
 ## Scores
-illustrations 4 (not re-judged) · typography 5 · English 4 · accessibility 4
+illustrations 4 · typography 5 · English 4 · accessibility 4

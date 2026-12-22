@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 4e010ef73ab2657e
+CONTENT-HASH: 627a6dab3abc3bbb
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] teacher source note (unit.json) — "about 75 km north of Marseille. The page says about 60 km" reads as a self-contradiction at first — begin with "The source says about 75 km north …".
+- [Minor] site paragraph — "about 60 km" is plain text (NOTES §1); it may wait: approved wording, matching "104 km" in the same paragraph.
 
 ## Checked
-- Delta since f811d9ee: two card texts in the shared timeline.json (NIF ignition, WEST).
-- This unit's timeline lists eight ITER events by id; neither changed card is among them, so nothing visible changes here.
-- Captures regenerated (screenshot.py, en); opened fx-1-390-2: the cards render and wrap cleanly, no clipping or overflow.
+- Delta `42feddc1..HEAD`; hash from `units.py hash`. Own 390 px renders of the fresh preview (not the stored captures), tiles blocked.
+- Viewed: site paragraph (60 km north-east) and the source note. Page width 390 px unforced; no KaTeX error. The changed timeline card is not among this unit's events.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish (English wording) 5 · accessibility 4
