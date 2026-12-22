@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 5884a1afc2c85f59
+CONTENT-HASH: bf2256d0a2a89aca
 
 ## Blocking
 None.
 
 ## Polish
-- "avoimessa putkessa": write "molemmista päistä avoimessa putkessa", as the old line did, so a half-open pipe is not assumed.
+- Perustaajuus row: write "ominaistaajuudet" instead of "taajuudet", the term the seisova aalto chapter uses for these frequencies.
 
 ## Checked
-batch delta review: Pohjatiedot rows (names, links, wording) against the replaced list, predictions and lesson use; rows do not answer the Doppler predictions.
+batch delta review: Pohjatiedot row Perustaajuus now says the pipe is open at both ends, which settles the earlier polish; clear, consistent with the lesson and gives away no Doppler prediction.

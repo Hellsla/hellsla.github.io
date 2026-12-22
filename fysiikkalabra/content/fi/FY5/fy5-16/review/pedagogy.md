@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 936d9c1a6d93565b
+CONTENT-HASH: 89e33683c209d5e2
 
 ## Blocking
 None.
 
 ## Polish
-- The mathematics row Potenssit sits between two concept rows; put it last, as in the other lessons.
+None.
 
 ## Checked
-batch delta review: Pohjatiedot rows (names, links, wording) against the replaced list, predictions and lesson use; the 3 dB row is prior knowledge from the previous chapter that Ennuste 1 still has to apply; figure approvals were carried earlier and are not part of this diff.
+batch delta review: Pohjatiedot rows reordered only; the mathematics row Potenssit is now last (earlier polish settled) and the Diffraktio wording is unchanged and agrees with the noise-control text.

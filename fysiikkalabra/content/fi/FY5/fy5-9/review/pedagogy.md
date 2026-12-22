@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b0610ae199a805e2
+CONTENT-HASH: 03b3f6cecc831520
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-batch delta review: Pohjatiedot rows (names, links, wording) against the replaced list, predictions and lesson use; rows do not answer the period predictions; amplitude, gone from the list, is defined in Ydinajatus.
+batch delta review: Pohjatiedot row Mekaaninen energia now names air resistance as well as friction; correct, consistent with the lesson's energy section and summary, gives away no prediction.

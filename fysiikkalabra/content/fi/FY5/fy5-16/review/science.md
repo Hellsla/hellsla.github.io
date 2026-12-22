@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 936d9c1a6d93565b
+CONTENT-HASH: 89e33683c209d5e2
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: the new Pohjatiedot (prior) rows only; +3 dB ≈ doubling (10^0,3 = 1,995), law of reflection, interference, 2^n and stronger diffraction at longer wavelength are right and agree with the lesson's n = (L − L₀)/3 dB model. No choice, answer or feedback changed. The pictures and figure edits listed in the packet as approved by the teacher were not re-judged here.
+- batch delta review: the Pohjatiedot (prior) rows only; the diffraction row moved above the powers row with its text unchanged. More bending at longer wavelength agrees with the lesson's noise-barrier passage, and 2^n with its t_v = t₀/2^n. No choice, answer or feedback changed.

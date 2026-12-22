@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 5884a1afc2c85f59
+CONTENT-HASH: bf2256d0a2a89aca
 
 ## Blocking
 
 ## Polish
-- prior row fy5-perustaajuus — "avoimessa putkessa" does not say which ends are open; fy5-13 and this lesson say "molemmista päistä avoin" — write "Kielellä ja molemmista päistä avoimella putkella …". (The claim stays true either way: a tube closed at one end has the odd multiples.)
+- prior row fy5-perustaajuus — "taajuudet" could be "ominaistaajuudet", the term this lesson and fy5-13 use; the claim is right either way.
 
 ## Checked
-- batch delta review: the new Pohjatiedot (prior) rows only; longitudinal wave, v = fλ, superposition and harmonics are right and agree with the linked cards and fy5-13. No choice, answer or feedback changed.
+- batch delta review: the changed Pohjatiedot (prior) row fy5-perustaajuus only; f_n = n·f₁ holds for a string and a tube open at both ends, and the row now excludes the tube closed at one end (odd multiples only), as fy5-13 says. No choice, answer or feedback changed.

@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: b0610ae199a805e2
+CONTENT-HASH: 03b3f6cecc831520
 
 ## Blocking
 
 ## Polish
-- prior row fy4-mekaaninen-energia — "Ilman kitkaa" names only friction, while the lesson says "kitka ja ilmanvastus jätetään huomiotta" — write "Ilman kitkaa ja ilmanvastusta summa … säilyy."
 
 ## Checked
-- batch delta review: the new Pohjatiedot (prior) rows only; f = 1/T, F = −kx, ½kx², conservation of ½mv² + E_p and the tangential component mg sin α agree with the lesson's text and pendulum figure. No choice, answer or feedback changed.
+- batch delta review: the changed Pohjatiedot (prior) row fy4-mekaaninen-energia only; conservation of ½mv² + E_p now names both friction and air resistance, as the lesson's energy section and summary do. No choice, answer or feedback changed.
