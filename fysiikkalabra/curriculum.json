@@ -2158,7 +2158,7 @@
           },
           {
             "to": "card:fy4-painon-potentiaalienergia",
-            "use": "Jos paino putoaa ilman vastusvoimia, sen energia $mgh$ muuntuu liike-energiaksi."
+            "use": "Jos paino putoaa ilman vastusvoimia, potentiaalienergia $mgh$ muuntuu liike-energiaksi."
           },
           {
             "to": "card:fy2-teho",
@@ -2185,16 +2185,12 @@
         ],
         "prior": [
           {
-            "to": "card:fy7-faradayn-induktiolaki",
-            "use": "Vain muuttuva vuo indusoi jännitteen: $e = -N\\tfrac{\\Delta\\Phi}{\\Delta t}$."
+            "to": "fy7-5",
+            "use": "Jännite syntyy, kun vuo muuttuu tai johdin leikkaa kenttää kohtisuoraan ($e=vBl$)."
           },
           {
             "to": "card:fy7-lenzin-laki",
             "use": "Indusoitunut virta vastustaa muutosta, joka sen aiheuttaa."
-          },
-          {
-            "to": "fy7-5",
-            "use": "Kun johdin liikkuu kohtisuoraan kenttää ja itseään vastaan, syntyy jännite $e = vBl$."
           },
           {
             "to": "card:fy5-taajuus",

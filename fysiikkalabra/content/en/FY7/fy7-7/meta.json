@@ -21,9 +21,8 @@
   "solutions": "all",
   "image": false,
   "prior": {
-    "card:fy7-faradayn-induktiolaki": "An emf is induced only when the flux $\\Phi$ through the loop changes: $e = -N\\tfrac{\\Delta\\Phi}{\\Delta t}$.",
+    "fy7-5": "A voltage arises when flux changes or a wire cuts the field at right angles ($e=vBl$).",
     "card:fy7-lenzin-laki": "An induced current opposes the change that causes it.",
-    "fy7-5": "A wire moving perpendicular to the field and to its length gets an emf $e = vBl$.",
     "card:fy5-taajuus": "Frequency is the reciprocal of the period, $f = \\tfrac1T$.",
     "card:fy6-sahkoteho": "Electric power is $P = UI$."
   }
