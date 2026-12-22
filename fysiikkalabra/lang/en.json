@@ -1866,7 +1866,9 @@
       "sulake": "$\\text{fuse blown}$",
       "com": "$\\text{COM}$",
       "vma": "$\\text{V}\\ \\text{mA}$",
-      "a10": "$10\\,\\text{A}$"
+      "a10": "$10\\,\\text{A}$",
+      "pos_ei": "not connected",
+      "ei_kytketty_rivi": "The meter is not connected to the circuit"
     },
     "fy6-1": {
       "mittaa": "Measure",

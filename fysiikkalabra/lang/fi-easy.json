@@ -1866,7 +1866,9 @@
       "sulake": "$\\text{sulake paloi}$",
       "com": "$\\text{COM}$",
       "vma": "$\\text{V}\\ \\text{mA}$",
-      "a10": "$10\\,\\text{A}$"
+      "a10": "$10\\,\\text{A}$",
+      "pos_ei": "ei kytketty",
+      "ei_kytketty_rivi": "Mittari ei ole kytketty piiriin"
     },
     "fy6-1": {
       "mittaa": "Mittaa",

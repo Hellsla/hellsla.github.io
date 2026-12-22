@@ -112,8 +112,8 @@
       "id": "simulaatio",
       "stage": "tutki",
       "type": "sim",
-      "text": "Valitse mittajohtojen paikka ja valitsimen asento. Seuraa näytön lukemaa ja lamppua.",
-      "howto": "*Mittarin kytkentä* valitsee, mihin mittajohdot kosketetaan. Ne voivat olla sarjassa jommassakummassa yläjohdon aukossa. Ne voivat olla myös lampun, vastuksen tai pariston rinnalla. *Valitsin* valitsee suureen ja mittausalueen, kuten oikean yleismittarin kiertokytkin. Virta-alueella $10\\,\\text{A}$ punainen johto siirtyy omaan liittimeensä. *Paristoja* muuttaa paristojen määrää. Näyttö näyttää lukeman alueen resoluutiolla. Jos arvo on yli alueen, näytössä on OL. Violetit nuolet näyttävät virran suunnan pariston plusnavasta miinusnapaan, kun piirissä kulkee virtaa.",
+      "text": "Kytke mittari. Valitse valitsimen asento. Seuraa näytön lukemaa ja lamppua.",
+      "howto": "Vedä punainen ja musta mittapää piiriin. Voit valita paikan myös kohdasta *Mittarin kytkentä*. Ne voivat olla sarjassa jommassakummassa yläjohdon aukossa. Ne voivat olla myös lampun, vastuksen tai pariston rinnalla. *Valitsin* valitsee suureen ja mittausalueen, kuten oikean yleismittarin kiertokytkin. Virta-alueella $10\\,\\text{A}$ punainen johto siirtyy omaan liittimeensä. *Paristoja* muuttaa paristojen määrää. Näyttö näyttää lukeman alueen resoluutiolla. Jos arvo on yli alueen, näytössä on OL. Violetit nuolet näyttävät virran suunnan pariston plusnavasta miinusnapaan, kun piirissä kulkee virtaa. Jos mittapäät ovat väärin päin, lukemassa on miinusmerkki.",
       "model": "Paristot ovat ihanteellisia: kunkin jännite on $1{,}5\\,\\text{V}$ virrasta riippumatta. Lampun resistanssi on mallissa vakio $15\\,\\Omega$. Oikean hehkulampun resistanssi kasvaa, kun se lämpenee. Vastuksen resistanssi on $30\\,\\Omega$. Mittarin oma resistanssi on jännitealueilla $10\\,\\text{M}\\Omega$, alueella $200\\,\\text{mA}$ se on $1{,}0\\,\\Omega$ ja alueella $10\\,\\text{A}$ se on $0{,}010\\,\\Omega$. Jos mittarin läpi kulkee suurempi virta kuin alue näyttää, sulake palaa ja mittari irtoaa piiristä. Mallissa uusi sulake on paikallaan heti, kun kytkentää tai valitsinta muutetaan. Lukemat ovat mallin laskemia arvoja, eivät mittauksia.",
       "calc": "Malli ratkaisee piirin virran ja jännitteet resistanssien avulla, kuten luvussa *Resistanssi ja Ohmin laki*. Mittari on piirissä yhtenä osana oman resistanssinsa kanssa. Siksi alueella $200\\,\\text{mA}$ virta on $97{,}8\\,\\text{mA}$ eikä $100\\,\\text{mA}$. Mittarin oma resistanssi pienentää virtaa hieman. Alueella $10\\,\\text{A}$ eroa ei näy. Näytön lukema pyöristetään alueen resoluutioon: $0{,}001\\,\\text{V}$, $0{,}01\\,\\text{V}$, $0{,}1\\,\\text{mA}$ tai $0{,}01\\,\\text{A}$. Mallissa lamppu palaa, kun sen teho on vähintään $4\\,\\text{mW}$."
     },
@@ -144,7 +144,8 @@
           "sarja2": "sarjaan lampun ja vastuksen väliin",
           "lamppu": "lampun rinnalle",
           "vastus": "vastuksen rinnalle",
-          "paristo": "pariston rinnalle"
+          "paristo": "pariston rinnalle",
+          "ei": "ei kytketty"
         },
         "alue": {
           "V2": "jännite, alue $2\\,\\text{V}$",
@@ -211,7 +212,8 @@
           "sarja2": "sarjaan lampun ja vastuksen väliin",
           "lamppu": "lampun rinnalle",
           "vastus": "vastuksen rinnalle",
-          "paristo": "pariston rinnalle"
+          "paristo": "pariston rinnalle",
+          "ei": "ei kytketty"
         },
         "alue": {
           "V2": "jännite, alue $2\\,\\text{V}$",
@@ -278,7 +280,8 @@
           "sarja2": "sarjaan lampun ja vastuksen väliin",
           "lamppu": "lampun rinnalle",
           "vastus": "vastuksen rinnalle",
-          "paristo": "pariston rinnalle"
+          "paristo": "pariston rinnalle",
+          "ei": "ei kytketty"
         },
         "alue": {
           "V2": "jännite, alue $2\\,\\text{V}$",
