@@ -4,9 +4,9 @@
  "variantit": {
   "e4e2": {
    "tilanne": {
-    "ilmaisin": "The figure shows the energy levels of an imaginary atom. A detector receives photons from the atoms' $E_4\\rightarrow E_2$ transition with a power of ${{P}}\\,\\text{nW}$. Use the value $e=1.602\\cdot10^{-19}\\,\\text{C}$.",
-    "heikko": "The figure shows the energy levels of an imaginary atom. A measuring device receives, from a dim lamp, photons of the atoms' $E_4\\rightarrow E_2$ transition with a power of ${{P}}\\,\\text{nW}$. Use the value $e=1.602\\cdot10^{-19}\\,\\text{C}$.",
-    "kirkas": "The figure shows the energy levels of an imaginary atom. Through a filter, a photocell receives photons of the atoms' $E_4\\rightarrow E_2$ transition with a power of ${{P}}\\,\\text{nW}$. Use the value $e=1.602\\cdot10^{-19}\\,\\text{C}$."
+    "ilmaisin": "The figure shows the energy levels of an imaginary atom. The energy level values in the figure are exact. A detector receives photons from the atoms' $E_4\\rightarrow E_2$ transition with a power of ${{P}}\\,\\text{nW}$. Use the value $e=1.602\\cdot10^{-19}\\,\\text{C}$.",
+    "heikko": "The figure shows the energy levels of an imaginary atom. The energy level values in the figure are exact. A measuring device receives, from a dim lamp, photons of the atoms' $E_4\\rightarrow E_2$ transition with a power of ${{P}}\\,\\text{nW}$. Use the value $e=1.602\\cdot10^{-19}\\,\\text{C}$.",
+    "kirkas": "The figure shows the energy levels of an imaginary atom. The energy level values in the figure are exact. Through a filter, a photocell receives photons of the atoms' $E_4\\rightarrow E_2$ transition with a power of ${{P}}\\,\\text{nW}$. Use the value $e=1.602\\cdot10^{-19}\\,\\text{C}$."
    },
    "kysymys": "How many photons reach the device on average in one nanosecond?",
    "ratkaisu": [
@@ -22,9 +22,9 @@
   },
   "e3e1": {
    "tilanne": {
-    "ilmaisin": "The figure shows the energy levels of an imaginary atom. A detector receives photons from the atoms' $E_3\\rightarrow E_1$ transition with a power of ${{P}}\\,\\text{nW}$. Use the value $e=1.602\\cdot10^{-19}\\,\\text{C}$.",
-    "heikko": "The figure shows the energy levels of an imaginary atom. A measuring device receives, from a dim lamp, photons of the atoms' $E_3\\rightarrow E_1$ transition with a power of ${{P}}\\,\\text{nW}$. Use the value $e=1.602\\cdot10^{-19}\\,\\text{C}$.",
-    "kirkas": "The figure shows the energy levels of an imaginary atom. Through a filter, a photocell receives photons of the atoms' $E_3\\rightarrow E_1$ transition with a power of ${{P}}\\,\\text{nW}$. Use the value $e=1.602\\cdot10^{-19}\\,\\text{C}$."
+    "ilmaisin": "The figure shows the energy levels of an imaginary atom. The energy level values in the figure are exact. A detector receives photons from the atoms' $E_3\\rightarrow E_1$ transition with a power of ${{P}}\\,\\text{nW}$. Use the value $e=1.602\\cdot10^{-19}\\,\\text{C}$.",
+    "heikko": "The figure shows the energy levels of an imaginary atom. The energy level values in the figure are exact. A measuring device receives, from a dim lamp, photons of the atoms' $E_3\\rightarrow E_1$ transition with a power of ${{P}}\\,\\text{nW}$. Use the value $e=1.602\\cdot10^{-19}\\,\\text{C}$.",
+    "kirkas": "The figure shows the energy levels of an imaginary atom. The energy level values in the figure are exact. Through a filter, a photocell receives photons of the atoms' $E_3\\rightarrow E_1$ transition with a power of ${{P}}\\,\\text{nW}$. Use the value $e=1.602\\cdot10^{-19}\\,\\text{C}$."
    },
    "kysymys": "How many photons reach the device on average in one nanosecond?",
    "ratkaisu": [
@@ -40,9 +40,9 @@
   },
   "e4e1": {
    "tilanne": {
-    "ilmaisin": "The figure shows the energy levels of an imaginary atom. A detector receives photons from the atoms' $E_4\\rightarrow E_1$ transition with a power of ${{P}}\\,\\text{nW}$. Use the value $e=1.602\\cdot10^{-19}\\,\\text{C}$.",
-    "heikko": "The figure shows the energy levels of an imaginary atom. A measuring device receives, from a dim lamp, photons of the atoms' $E_4\\rightarrow E_1$ transition with a power of ${{P}}\\,\\text{nW}$. Use the value $e=1.602\\cdot10^{-19}\\,\\text{C}$.",
-    "kirkas": "The figure shows the energy levels of an imaginary atom. Through a filter, a photocell receives photons of the atoms' $E_4\\rightarrow E_1$ transition with a power of ${{P}}\\,\\text{nW}$. Use the value $e=1.602\\cdot10^{-19}\\,\\text{C}$."
+    "ilmaisin": "The figure shows the energy levels of an imaginary atom. The energy level values in the figure are exact. A detector receives photons from the atoms' $E_4\\rightarrow E_1$ transition with a power of ${{P}}\\,\\text{nW}$. Use the value $e=1.602\\cdot10^{-19}\\,\\text{C}$.",
+    "heikko": "The figure shows the energy levels of an imaginary atom. The energy level values in the figure are exact. A measuring device receives, from a dim lamp, photons of the atoms' $E_4\\rightarrow E_1$ transition with a power of ${{P}}\\,\\text{nW}$. Use the value $e=1.602\\cdot10^{-19}\\,\\text{C}$.",
+    "kirkas": "The figure shows the energy levels of an imaginary atom. The energy level values in the figure are exact. Through a filter, a photocell receives photons of the atoms' $E_4\\rightarrow E_1$ transition with a power of ${{P}}\\,\\text{nW}$. Use the value $e=1.602\\cdot10^{-19}\\,\\text{C}$."
    },
    "kysymys": "How many photons reach the device on average in one nanosecond?",
    "ratkaisu": [
@@ -66,9 +66,9 @@
    "ratkaisu": [
     "**Given and asked.** Given: $\\lambda={{lam}}\\,\\text{nm}$, $P={{P}}\\,\\text{nW}$ and the constants $h$ and $c$. Asked: the number of photons per nanosecond $N/t$.",
     "**Principle.** Power tells how much energy arrives per second. The energy arrives as photons, each with the same energy.",
-    "**Formula.** $E_\\text{f}=\\dfrac{hc}{\\lambda}$ and $P=\\dfrac{N}{t}E_\\text{f}$, so $\\dfrac{N}{t}=\\dfrac{P\\lambda}{hc}$.",
-    "**Conversions.** $\\lambda={{lam}}\\cdot10^{-9}\\,\\text{m}$, $P={{P}}\\cdot10^{-9}\\,\\text{J/s}$ and $hc=6.626\\cdot10^{-34}\\cdot2.998\\cdot10^{8}\\,\\text{J}\\cdot\\text{m}\\approx1.986\\cdot10^{-25}\\,\\text{J}\\cdot\\text{m}$.",
-    "**Substitution.** $\\dfrac{N}{t}=\\dfrac{ {{P}}\\cdot10^{-9}\\,\\text{J/s}\\cdot{{lam}}\\cdot10^{-9}\\,\\text{m}}{1.986\\cdot10^{-25}\\,\\text{J}\\cdot\\text{m}}$",
+    "**Formula.** $\\begin{aligned}E_\\text{f}&=\\dfrac{hc}{\\lambda}\\\\[4pt]P&=\\dfrac{N}{t}E_\\text{f}\\\\[4pt]\\dfrac{N}{t}&=\\dfrac{P\\lambda}{hc}\\end{aligned}$",
+    "**Conversions.** $\\lambda={{lam}}\\cdot10^{-9}\\,\\text{m}$, $P={{P}}\\cdot10^{-9}\\,\\text{J/s}$ and $hc=6.626\\cdot10^{-34}\\cdot2.998\\cdot10^{8}\\,\\text{J}\\cdot\\text{m}\\approx1.98647\\cdot10^{-25}\\,\\text{J}\\cdot\\text{m}$.",
+    "**Substitution.** $\\dfrac{N}{t}=\\dfrac{ {{P}}\\cdot10^{-9}\\,\\text{J/s}\\cdot{{lam}}\\cdot10^{-9}\\,\\text{m}}{1.98647\\cdot10^{-25}\\,\\text{J}\\cdot\\text{m}}$",
     "**Answer.** $\\dfrac{N}{t}\\approx{{a}}\\cdot10^{9}\\,\\dfrac{1}{\\text{s}}={{a}}\\,\\dfrac{1}{\\text{ns}}$. The data have {{sn}} significant figures, so the answer has {{sn}}.",
     "**Reasonableness.** A photon of visible light has an energy of only a few electron volts, so even a power of nanowatts brings billions of photons per second."
    ]

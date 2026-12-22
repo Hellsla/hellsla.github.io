@@ -123,7 +123,7 @@
     "tarkistus": "tavallinen"
    },
    "rajoitteet": [
-    "A - Y >= 1.60",
+    "A - Y >= 1.80",
     "A - Y <= 6.00"
    ],
    "virheet": [
@@ -398,12 +398,12 @@
    "variantti": "aallonpituus",
    "syote": {
     "Y": "2.00",
-    "A": "3.60",
+    "A": "3.90",
     "h": "0.0000000000000000000000000000000006626",
     "c": "299.8",
     "e": "0.0000000000000000001602"
    },
-   "vastaus": "775"
+   "vastaus": "653"
   },
   {
    "variantti": "aallonpituus",

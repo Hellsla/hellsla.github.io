@@ -24,10 +24,10 @@ Paikkamerkit `{{…}}` ovat arvottavia lukuja (`{{a}}` on vastaus, `{{sn}}` merk
 3. **Kaava.** $hf=W+E_\text{k,max}$ ja $f=c/\lambda$, joten $E_\text{k,max}=\dfrac{hc}{\lambda}-W$.
 4. **Muunnokset.** $hc=6{,}626\cdot10^{-34}\cdot2{,}998\cdot10^{8}\,\text{J}\cdot\text{m}\approx1{,}986\cdot10^{-25}\,\text{J}\cdot\text{m}$. Elektronivoltteina $hc\approx1240\,\text{eV}\cdot\text{nm}$, koska $1\,\text{eV}=1{,}602\cdot10^{-19}\,\text{J}$ ja $1\,\text{m}=10^{9}\,\text{nm}$.
 5. **Sijoitus.** $E_\text{k,max}=\dfrac{1240\,\text{eV}\cdot\text{nm}}{ {{lam}}\,\text{nm}}-{{W}}\,\text{eV}$
-6. **Vastaus.** $E_\text{k,max}\approx{{a}}\,\text{eV}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
+6. **Vastaus.** $E_\text{k,max}\approx{{a}}\,\text{eV}$. Tulos on kahden energian erotus, joten se annetaan sadasosan tarkkuudella kuten irrotustyö.
 7. **Järkevyys.** Liike-energia on positiivinen, joten elektroneja irtoaa. Se on pienempi kuin fotonin energia, koska osa energiasta kuluu irrotustyöhön.
 
-**Esimerkkiarvonta** (natrium): Natriumpintaan osuu säteilyä, jonka aallonpituus on $302\,\text{nm}$. Natriumin irrotustyö on $2,28\,\text{eV}$. Käytä arvoja $h=6{,}626\cdot10^{-34}\,\text{J}\cdot\text{s}$, $c=2{,}998\cdot10^{8}\,\text{m/s}$ ja $e=1{,}602\cdot10^{-19}\,\text{C}$. **Vastaus: 1,83 eV**
+**Esimerkkiarvonta** (natrium): Natriumpintaan osuu säteilyä, jonka aallonpituus on $274\,\text{nm}$. Natriumin irrotustyö on $2,28\,\text{eV}$. Käytä arvoja $h=6{,}626\cdot10^{-34}\,\text{J}\cdot\text{s}$, $c=2{,}998\cdot10^{8}\,\text{m/s}$ ja $e=1{,}602\cdot10^{-19}\,\text{C}$. **Vastaus: 2,25 eV**
 
 ### `us`
 
@@ -46,10 +46,10 @@ Paikkamerkit `{{…}}` ovat arvottavia lukuja (`{{a}}` on vastaus, `{{sn}}` merk
 3. **Kaava.** $eU_\text{s}=\dfrac{hc}{\lambda}-W$, joten $U_\text{s}=\dfrac{hc}{\lambda e}-\dfrac{W}{e}$.
 4. **Muunnokset.** $hc=6{,}626\cdot10^{-34}\cdot2{,}998\cdot10^{8}\,\text{J}\cdot\text{m}\approx1{,}986\cdot10^{-25}\,\text{J}\cdot\text{m}$. Kun jaetaan alkeisvarauksella, saadaan $\dfrac{hc}{e}\approx1240\,\text{V}\cdot\text{nm}$ ja $\dfrac{W}{e}={{W}}\,\text{V}$.
 5. **Sijoitus.** $U_\text{s}=\dfrac{1240\,\text{V}\cdot\text{nm}}{ {{lam}}\,\text{nm}}-{{W}}\,\text{V}$
-6. **Vastaus.** $U_\text{s}\approx{{a}}\,\text{V}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
+6. **Vastaus.** $U_\text{s}\approx{{a}}\,\text{V}$. Tulos on kahden energian erotus, joten se annetaan sadasosan tarkkuudella kuten irrotustyö.
 7. **Järkevyys.** Estojännitteen suuruus voltteina on sama luku kuin suurin liike-energia elektronivoltteina, ja se on pienempi kuin fotonin energia elektronivoltteina.
 
-**Esimerkkiarvonta** (magnesium): Magnesiumpintaan osuu säteilyä, jonka aallonpituus on $231\,\text{nm}$. Magnesiumin irrotustyö on $3,68\,\text{eV}$. Käytä arvoja $h=6{,}626\cdot10^{-34}\,\text{J}\cdot\text{s}$, $c=2{,}998\cdot10^{8}\,\text{m/s}$ ja $e=1{,}602\cdot10^{-19}\,\text{C}$. **Vastaus: 1,69 V**
+**Esimerkkiarvonta** (kalium): Kaliumpintaan osuu säteilyä, jonka aallonpituus on $375\,\text{nm}$. Kaliumin irrotustyö on $2,30\,\text{eV}$. Käytä arvoja $h=6{,}626\cdot10^{-34}\,\text{J}\cdot\text{s}$, $c=2{,}998\cdot10^{8}\,\text{m/s}$ ja $e=1{,}602\cdot10^{-19}\,\text{C}$. **Vastaus: 1,01 V**
 
 ### `raja`
 
@@ -101,13 +101,13 @@ Paikkamerkit `{{…}}` ovat arvottavia lukuja (`{{a}}` on vastaus, `{{sn}}` merk
 
 1. **Annettu ja kysytty.** Annettu: ylempi taso $E_\text{y}=-{{Y}}\,\text{eV}$, alempi taso $E_\text{a}=-{{A}}\,\text{eV}$ sekä vakiot. Kysytty: $\lambda$.
 2. **Periaate.** Fotonin energia on tasojen energiaero, koska energia säilyy.
-3. **Kaava.** $\dfrac{hc}{\lambda}=E_\text{y}-E_\text{a}$, joten $\lambda=\dfrac{hc}{E_\text{y}-E_\text{a}}$.
+3. **Kaava.** $\begin{aligned}\dfrac{hc}{\lambda}&=E_\text{y}-E_\text{a}\\[4pt]\lambda&=\dfrac{hc}{E_\text{y}-E_\text{a}}\end{aligned}$
 4. **Muunnokset.** $hc=6{,}626\cdot10^{-34}\cdot2{,}998\cdot10^{8}\,\text{J}\cdot\text{m}\approx1{,}986\cdot10^{-25}\,\text{J}\cdot\text{m}$. Elektronivoltteina $hc\approx1240\,\text{eV}\cdot\text{nm}$, koska $1\,\text{eV}=1{,}602\cdot10^{-19}\,\text{J}$ ja $1\,\text{m}=10^{9}\,\text{nm}$.
 5. **Sijoitus.** $\lambda=\dfrac{1240\,\text{eV}\cdot\text{nm}}{-{{Y}}\,\text{eV}-(-{{A}}\,\text{eV})}$
 6. **Vastaus.** $\lambda\approx{{a}}\,\text{nm}$. Tasoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
 7. **Järkevyys.** Aallonpituus on näkyvän valon tai ultraviolettisäteilyn alueella, mikä sopii elektroniverhon siirtymään.
 
-**Esimerkkiarvonta** (atomi): Kuvitteellisessa atomissa elektroni siirtyy tasolta $-0,900\,\text{eV}$ alemmalle tasolle $-4,06\,\text{eV}$, ja syntyy fotoni. Käytä arvoja $h=6{,}626\cdot10^{-34}\,\text{J}\cdot\text{s}$, $c=2{,}998\cdot10^{8}\,\text{m/s}$ ja $e=1{,}602\cdot10^{-19}\,\text{C}$. **Vastaus: 392 nm**
+**Esimerkkiarvonta** (atomi): Kuvitteellisessa atomissa elektroni siirtyy tasolta $-0,836\,\text{eV}$ alemmalle tasolle $-5,22\,\text{eV}$, ja syntyy fotoni. Käytä arvoja $h=6{,}626\cdot10^{-34}\,\text{J}\cdot\text{s}$, $c=2{,}998\cdot10^{8}\,\text{m/s}$ ja $e=1{,}602\cdot10^{-19}\,\text{C}$. **Vastaus: 283 nm**
 
 ### `energiaero`
 
@@ -137,7 +137,7 @@ Paikkamerkit `{{…}}` ovat arvottavia lukuja (`{{a}}` on vastaus, `{{sn}}` merk
 
 - *lamppu*: Purkauslampun kaasun energiatasot mitataan perustilasta (alimmasta tasosta), jonka energiaksi valitaan nolla. Atomi siirtyy ylemmältä tasolta tasolle, jonka energia on ${{A}}\,\text{eV}$, ja lähettää fotonin, jonka aallonpituus on ${{lam}}\,\text{nm}$. Käytä arvoja $h=6{,}626\cdot10^{-34}\,\text{J}\cdot\text{s}$, $c=2{,}998\cdot10^{8}\,\text{m/s}$ ja $e=1{,}602\cdot10^{-19}\,\text{C}$.
 - *kaasu*: Kuvitteellisen atomin energiatasot mitataan perustilasta, jonka energiaksi valitaan nolla. Atomi siirtyy ylemmältä tasolta tasolle, jonka energia on ${{A}}\,\text{eV}$, ja lähettää fotonin, jonka aallonpituus on ${{lam}}\,\text{nm}$. Käytä arvoja $h=6{,}626\cdot10^{-34}\,\text{J}\cdot\text{s}$, $c=2{,}998\cdot10^{8}\,\text{m/s}$ ja $e=1{,}602\cdot10^{-19}\,\text{C}$.
-- *ioni*: Erään ionin energiatasot mitataan perustilasta, jonka energiaksi valitaan nolla. Atomi siirtyy ylemmältä tasolta tasolle, jonka energia on ${{A}}\,\text{eV}$, ja lähettää fotonin, jonka aallonpituus on ${{lam}}\,\text{nm}$. Käytä arvoja $h=6{,}626\cdot10^{-34}\,\text{J}\cdot\text{s}$, $c=2{,}998\cdot10^{8}\,\text{m/s}$ ja $e=1{,}602\cdot10^{-19}\,\text{C}$.
+- *ioni*: Erään ionin energiatasot mitataan perustilasta, jonka energiaksi valitaan nolla. Ioni siirtyy ylemmältä tasolta tasolle, jonka energia on ${{A}}\,\text{eV}$, ja lähettää fotonin, jonka aallonpituus on ${{lam}}\,\text{nm}$. Käytä arvoja $h=6{,}626\cdot10^{-34}\,\text{J}\cdot\text{s}$, $c=2{,}998\cdot10^{8}\,\text{m/s}$ ja $e=1{,}602\cdot10^{-19}\,\text{C}$.
 
 **Kysymys:** Mikä on ylemmän tason energia elektronivoltteina?
 
@@ -170,9 +170,9 @@ Paikkamerkit `{{…}}` ovat arvottavia lukuja (`{{a}}` on vastaus, `{{sn}}` merk
 
 **Tilanteet**
 
-- *ilmaisin*: Kuvassa on erään kuvitteellisen atomin energiatasot. Ilmaisimeen osuu atomien siirtymän $E_4\rightarrow E_2$ fotoneja teholla ${{P}}\,\text{nW}$. Käytä arvoa $e=1{,}602\cdot10^{-19}\,\text{C}$.
-- *heikko*: Kuvassa on erään kuvitteellisen atomin energiatasot. Himmeästä lampusta tulee mittauslaitteeseen atomien siirtymän $E_4\rightarrow E_2$ fotoneja teholla ${{P}}\,\text{nW}$. Käytä arvoa $e=1{,}602\cdot10^{-19}\,\text{C}$.
-- *kirkas*: Kuvassa on erään kuvitteellisen atomin energiatasot. Suotimen läpi valokennolle tulee atomien siirtymän $E_4\rightarrow E_2$ fotoneja teholla ${{P}}\,\text{nW}$. Käytä arvoa $e=1{,}602\cdot10^{-19}\,\text{C}$.
+- *ilmaisin*: Kuvassa on erään kuvitteellisen atomin energiatasot. Kuvan energiatasojen arvot ovat tarkkoja. Ilmaisimeen osuu atomien siirtymän $E_4\rightarrow E_2$ fotoneja teholla ${{P}}\,\text{nW}$. Käytä arvoa $e=1{,}602\cdot10^{-19}\,\text{C}$.
+- *heikko*: Kuvassa on erään kuvitteellisen atomin energiatasot. Kuvan energiatasojen arvot ovat tarkkoja. Himmeästä lampusta tulee mittauslaitteeseen atomien siirtymän $E_4\rightarrow E_2$ fotoneja teholla ${{P}}\,\text{nW}$. Käytä arvoa $e=1{,}602\cdot10^{-19}\,\text{C}$.
+- *kirkas*: Kuvassa on erään kuvitteellisen atomin energiatasot. Kuvan energiatasojen arvot ovat tarkkoja. Suotimen läpi valokennolle tulee atomien siirtymän $E_4\rightarrow E_2$ fotoneja teholla ${{P}}\,\text{nW}$. Käytä arvoa $e=1{,}602\cdot10^{-19}\,\text{C}$.
 
 ![](../../../assets/pics/fy8/rutiini-tasot.png)
 
@@ -190,15 +190,15 @@ Kuvan vaihtoehtoteksti: Erään kuvitteellisen atomin energiatasokaavio: tasot E
 6. **Vastaus.** $\dfrac{N}{t}\approx{{a}}\cdot10^{9}\,\dfrac{1}{\text{s}}={{a}}\,\dfrac{1}{\text{ns}}$. Tehossa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
 7. **Järkevyys.** Vaikka teho on vain nanowatteja, fotoneja tulee miljardeja sekunnissa, koska yhden fotonin energia on hyvin pieni.
 
-**Esimerkkiarvonta** (heikko): Kuvassa on erään kuvitteellisen atomin energiatasot. Himmeästä lampusta tulee mittauslaitteeseen atomien siirtymän $E_4\rightarrow E_2$ fotoneja teholla $0,779\,\text{nW}$. Käytä arvoa $e=1{,}602\cdot10^{-19}\,\text{C}$. **Vastaus: 1,62 1/ns**
+**Esimerkkiarvonta** (heikko): Kuvassa on erään kuvitteellisen atomin energiatasot. Kuvan energiatasojen arvot ovat tarkkoja. Himmeästä lampusta tulee mittauslaitteeseen atomien siirtymän $E_4\rightarrow E_2$ fotoneja teholla $0,779\,\text{nW}$. Käytä arvoa $e=1{,}602\cdot10^{-19}\,\text{C}$. **Vastaus: 1,62 1/ns**
 
 ### `e3e1`
 
 **Tilanteet**
 
-- *ilmaisin*: Kuvassa on erään kuvitteellisen atomin energiatasot. Ilmaisimeen osuu atomien siirtymän $E_3\rightarrow E_1$ fotoneja teholla ${{P}}\,\text{nW}$. Käytä arvoa $e=1{,}602\cdot10^{-19}\,\text{C}$.
-- *heikko*: Kuvassa on erään kuvitteellisen atomin energiatasot. Himmeästä lampusta tulee mittauslaitteeseen atomien siirtymän $E_3\rightarrow E_1$ fotoneja teholla ${{P}}\,\text{nW}$. Käytä arvoa $e=1{,}602\cdot10^{-19}\,\text{C}$.
-- *kirkas*: Kuvassa on erään kuvitteellisen atomin energiatasot. Suotimen läpi valokennolle tulee atomien siirtymän $E_3\rightarrow E_1$ fotoneja teholla ${{P}}\,\text{nW}$. Käytä arvoa $e=1{,}602\cdot10^{-19}\,\text{C}$.
+- *ilmaisin*: Kuvassa on erään kuvitteellisen atomin energiatasot. Kuvan energiatasojen arvot ovat tarkkoja. Ilmaisimeen osuu atomien siirtymän $E_3\rightarrow E_1$ fotoneja teholla ${{P}}\,\text{nW}$. Käytä arvoa $e=1{,}602\cdot10^{-19}\,\text{C}$.
+- *heikko*: Kuvassa on erään kuvitteellisen atomin energiatasot. Kuvan energiatasojen arvot ovat tarkkoja. Himmeästä lampusta tulee mittauslaitteeseen atomien siirtymän $E_3\rightarrow E_1$ fotoneja teholla ${{P}}\,\text{nW}$. Käytä arvoa $e=1{,}602\cdot10^{-19}\,\text{C}$.
+- *kirkas*: Kuvassa on erään kuvitteellisen atomin energiatasot. Kuvan energiatasojen arvot ovat tarkkoja. Suotimen läpi valokennolle tulee atomien siirtymän $E_3\rightarrow E_1$ fotoneja teholla ${{P}}\,\text{nW}$. Käytä arvoa $e=1{,}602\cdot10^{-19}\,\text{C}$.
 
 ![](../../../assets/pics/fy8/rutiini-tasot.png)
 
@@ -216,15 +216,15 @@ Kuvan vaihtoehtoteksti: Erään kuvitteellisen atomin energiatasokaavio: tasot E
 6. **Vastaus.** $\dfrac{N}{t}\approx{{a}}\cdot10^{9}\,\dfrac{1}{\text{s}}={{a}}\,\dfrac{1}{\text{ns}}$. Tehossa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
 7. **Järkevyys.** Vaikka teho on vain nanowatteja, fotoneja tulee miljardeja sekunnissa, koska yhden fotonin energia on hyvin pieni.
 
-**Esimerkkiarvonta** (heikko): Kuvassa on erään kuvitteellisen atomin energiatasot. Himmeästä lampusta tulee mittauslaitteeseen atomien siirtymän $E_3\rightarrow E_1$ fotoneja teholla $0,766\,\text{nW}$. Käytä arvoa $e=1{,}602\cdot10^{-19}\,\text{C}$. **Vastaus: 0,956 1/ns**
+**Esimerkkiarvonta** (heikko): Kuvassa on erään kuvitteellisen atomin energiatasot. Kuvan energiatasojen arvot ovat tarkkoja. Himmeästä lampusta tulee mittauslaitteeseen atomien siirtymän $E_3\rightarrow E_1$ fotoneja teholla $0,766\,\text{nW}$. Käytä arvoa $e=1{,}602\cdot10^{-19}\,\text{C}$. **Vastaus: 0,956 1/ns**
 
 ### `e4e1`
 
 **Tilanteet**
 
-- *ilmaisin*: Kuvassa on erään kuvitteellisen atomin energiatasot. Ilmaisimeen osuu atomien siirtymän $E_4\rightarrow E_1$ fotoneja teholla ${{P}}\,\text{nW}$. Käytä arvoa $e=1{,}602\cdot10^{-19}\,\text{C}$.
-- *heikko*: Kuvassa on erään kuvitteellisen atomin energiatasot. Himmeästä lampusta tulee mittauslaitteeseen atomien siirtymän $E_4\rightarrow E_1$ fotoneja teholla ${{P}}\,\text{nW}$. Käytä arvoa $e=1{,}602\cdot10^{-19}\,\text{C}$.
-- *kirkas*: Kuvassa on erään kuvitteellisen atomin energiatasot. Suotimen läpi valokennolle tulee atomien siirtymän $E_4\rightarrow E_1$ fotoneja teholla ${{P}}\,\text{nW}$. Käytä arvoa $e=1{,}602\cdot10^{-19}\,\text{C}$.
+- *ilmaisin*: Kuvassa on erään kuvitteellisen atomin energiatasot. Kuvan energiatasojen arvot ovat tarkkoja. Ilmaisimeen osuu atomien siirtymän $E_4\rightarrow E_1$ fotoneja teholla ${{P}}\,\text{nW}$. Käytä arvoa $e=1{,}602\cdot10^{-19}\,\text{C}$.
+- *heikko*: Kuvassa on erään kuvitteellisen atomin energiatasot. Kuvan energiatasojen arvot ovat tarkkoja. Himmeästä lampusta tulee mittauslaitteeseen atomien siirtymän $E_4\rightarrow E_1$ fotoneja teholla ${{P}}\,\text{nW}$. Käytä arvoa $e=1{,}602\cdot10^{-19}\,\text{C}$.
+- *kirkas*: Kuvassa on erään kuvitteellisen atomin energiatasot. Kuvan energiatasojen arvot ovat tarkkoja. Suotimen läpi valokennolle tulee atomien siirtymän $E_4\rightarrow E_1$ fotoneja teholla ${{P}}\,\text{nW}$. Käytä arvoa $e=1{,}602\cdot10^{-19}\,\text{C}$.
 
 ![](../../../assets/pics/fy8/rutiini-tasot.png)
 
@@ -242,7 +242,7 @@ Kuvan vaihtoehtoteksti: Erään kuvitteellisen atomin energiatasokaavio: tasot E
 6. **Vastaus.** $\dfrac{N}{t}\approx{{a}}\cdot10^{9}\,\dfrac{1}{\text{s}}={{a}}\,\dfrac{1}{\text{ns}}$. Tehossa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
 7. **Järkevyys.** Vaikka teho on vain nanowatteja, fotoneja tulee miljardeja sekunnissa, koska yhden fotonin energia on hyvin pieni.
 
-**Esimerkkiarvonta** (heikko): Kuvassa on erään kuvitteellisen atomin energiatasot. Himmeästä lampusta tulee mittauslaitteeseen atomien siirtymän $E_4\rightarrow E_1$ fotoneja teholla $0,832\,\text{nW}$. Käytä arvoa $e=1{,}602\cdot10^{-19}\,\text{C}$. **Vastaus: 0,866 1/ns**
+**Esimerkkiarvonta** (heikko): Kuvassa on erään kuvitteellisen atomin energiatasot. Kuvan energiatasojen arvot ovat tarkkoja. Himmeästä lampusta tulee mittauslaitteeseen atomien siirtymän $E_4\rightarrow E_1$ fotoneja teholla $0,832\,\text{nW}$. Käytä arvoa $e=1{,}602\cdot10^{-19}\,\text{C}$. **Vastaus: 0,866 1/ns**
 
 ### `laser`
 
@@ -258,9 +258,9 @@ Kuvan vaihtoehtoteksti: Erään kuvitteellisen atomin energiatasokaavio: tasot E
 
 1. **Annettu ja kysytty.** Annettu: $\lambda={{lam}}\,\text{nm}$, $P={{P}}\,\text{nW}$ sekä vakiot $h$ ja $c$. Kysytty: fotonien määrä nanosekunnissa $N/t$.
 2. **Periaate.** Teho kertoo, kuinka paljon energiaa tulee sekunnissa. Energia tulee fotoneina, joista jokaisella on sama energia.
-3. **Kaava.** $E_\text{f}=\dfrac{hc}{\lambda}$ ja $P=\dfrac{N}{t}E_\text{f}$, joten $\dfrac{N}{t}=\dfrac{P\lambda}{hc}$.
-4. **Muunnokset.** $\lambda={{lam}}\cdot10^{-9}\,\text{m}$, $P={{P}}\cdot10^{-9}\,\text{J/s}$ ja $hc=6{,}626\cdot10^{-34}\cdot2{,}998\cdot10^{8}\,\text{J}\cdot\text{m}\approx1{,}986\cdot10^{-25}\,\text{J}\cdot\text{m}$.
-5. **Sijoitus.** $\dfrac{N}{t}=\dfrac{ {{P}}\cdot10^{-9}\,\text{J/s}\cdot{{lam}}\cdot10^{-9}\,\text{m}}{1{,}986\cdot10^{-25}\,\text{J}\cdot\text{m}}$
+3. **Kaava.** $\begin{aligned}E_\text{f}&=\dfrac{hc}{\lambda}\\[4pt]P&=\dfrac{N}{t}E_\text{f}\\[4pt]\dfrac{N}{t}&=\dfrac{P\lambda}{hc}\end{aligned}$
+4. **Muunnokset.** $\lambda={{lam}}\cdot10^{-9}\,\text{m}$, $P={{P}}\cdot10^{-9}\,\text{J/s}$ ja $hc=6{,}626\cdot10^{-34}\cdot2{,}998\cdot10^{8}\,\text{J}\cdot\text{m}\approx1{,}98647\cdot10^{-25}\,\text{J}\cdot\text{m}$.
+5. **Sijoitus.** $\dfrac{N}{t}=\dfrac{ {{P}}\cdot10^{-9}\,\text{J/s}\cdot{{lam}}\cdot10^{-9}\,\text{m}}{1{,}98647\cdot10^{-25}\,\text{J}\cdot\text{m}}$
 6. **Vastaus.** $\dfrac{N}{t}\approx{{a}}\cdot10^{9}\,\dfrac{1}{\text{s}}={{a}}\,\dfrac{1}{\text{ns}}$. Lähtöarvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
 7. **Järkevyys.** Näkyvän valon fotonin energia on vain muutama elektronivoltti, joten jo nanowattien teholla fotoneja tulee miljardeja sekunnissa.
 
@@ -404,7 +404,7 @@ Kuvan vaihtoehtoteksti: Kuvaaja: LEDin kynnysjännite U_k (V) valon taajuuden f 
 
 **Tilanteet**
 
-- *sairaala*: Sairaalan hoitoannoksessa on ${{m}}\,\text{ng}$ jodi-131:tä. Puoliintumisaika on $T_{1/2}=8{,}02\,\text{d}$, moolimassa $M=131\,\text{g/mol}$ ja Avogadron vakio $N_\text{A}=6{,}022\cdot10^{23}\,\text{mol}^{-1}$.
+- *sairaala*: Sairaalan isotooppiosastolle toimitetussa näytteessä on ${{m}}\,\text{ng}$ jodi-131:tä. Puoliintumisaika on $T_{1/2}=8{,}02\,\text{d}$, moolimassa $M=131\,\text{g/mol}$ ja Avogadron vakio $N_\text{A}=6{,}022\cdot10^{23}\,\text{mol}^{-1}$.
 - *kalibrointi*: Mittalaitteen kalibrointilähteessä on ${{m}}\,\text{ng}$ jodi-131:tä. Puoliintumisaika on $T_{1/2}=8{,}02\,\text{d}$, moolimassa $M=131\,\text{g/mol}$ ja Avogadron vakio $N_\text{A}=6{,}022\cdot10^{23}\,\text{mol}^{-1}$.
 - *laboratorio*: Laboratorion näytteessä on ${{m}}\,\text{ng}$ jodi-131:tä. Puoliintumisaika on $T_{1/2}=8{,}02\,\text{d}$, moolimassa $M=131\,\text{g/mol}$ ja Avogadron vakio $N_\text{A}=6{,}022\cdot10^{23}\,\text{mol}^{-1}$.
 
@@ -414,10 +414,10 @@ Kuvan vaihtoehtoteksti: Kuvaaja: LEDin kynnysjännite U_k (V) valon taajuuden f 
 
 1. **Annettu ja kysytty.** Annettu: $m={{m}}\,\text{ng}$, $T_{1/2}$, $M$ ja $N_\text{A}$. Kysytty: aktiivisuus $A$ yksikössä $\text{MBq}$.
 2. **Periaate.** Aktiivisuus on hajoamisten määrä sekunnissa, $A=\lambda N$. Ydinten määrä $N$ saadaan massasta ja hajoamisvakio $\lambda$ puoliintumisajasta.
-3. **Kaava.** $N=\dfrac{mN_\text{A}}{M}$ ja $\lambda=\dfrac{\ln 2}{T_{1/2}}$, joten $A=\dfrac{\ln 2}{T_{1/2}}\cdot\dfrac{mN_\text{A}}{M}$.
+3. **Kaava.** $\begin{aligned}N&=\dfrac{mN_\text{A}}{M}\\[4pt]\lambda&=\dfrac{\ln 2}{T_{1/2}}\\[4pt]A&=\lambda N\\[4pt]&=\dfrac{\ln 2}{T_{1/2}}\cdot\dfrac{mN_\text{A}}{M}\end{aligned}$
 4. **Muunnokset.** $m={{m}}\cdot10^{-9}\,\text{g}$ ja $T_{1/2}=8{,}02\,\text{d}\cdot86\,400\,\tfrac{\text{s}}{\text{d}}$. Lopuksi $1\,\text{MBq}=10^{6}\,\text{Bq}$.
 5. **Sijoitus.** $\begin{aligned}A&=\dfrac{\ln 2}{8{,}02\,\text{d}\cdot86\,400\,\tfrac{\text{s}}{\text{d}}}\\&\quad\cdot\dfrac{{{m}}\cdot10^{-9}\,\text{g}}{131\,\text{g/mol}}\\&\quad\cdot6{,}022\cdot10^{23}\,\text{mol}^{-1}\end{aligned}$
-6. **Vastaus.** $A={{a}}\,\text{MBq}$. Annetuissa arvoissa on kolme merkitsevää numeroa, joten vastauksessa on kolme.
+6. **Vastaus.** $A={{a}}\,\text{MBq}$. Massassa, puoliintumisajassa ja moolimassassa on kolme merkitsevää numeroa, joten vastauksessa on kolme.
 7. **Järkevyys.** Ytimiä $N=mN_\text{A}/M$ on noin $10^{12}$–$10^{14}$, ja sekunnissa niistä hajoaa vain pieni osa. Lyhyempi puoliintumisaika antaisi samasta ydinmäärästä suuremman aktiivisuuden.
 
 **Esimerkkiarvonta** (kalibrointi): Mittalaitteen kalibrointilähteessä on $2,85\,\text{ng}$ jodi-131:tä. Puoliintumisaika on $T_{1/2}=8{,}02\,\text{d}$, moolimassa $M=131\,\text{g/mol}$ ja Avogadron vakio $N_\text{A}=6{,}022\cdot10^{23}\,\text{mol}^{-1}$. **Vastaus: 13,1 MBq**
@@ -426,7 +426,7 @@ Kuvan vaihtoehtoteksti: Kuvaaja: LEDin kynnysjännite U_k (V) valon taajuuden f 
 
 **Tilanteet**
 
-- *pet*: PET-kuvausta varten valmistetussa annoksessa on ${{m}}\,\text{ng}$ fluori-18:aa. Puoliintumisaika on $T_{1/2}=110\,\text{min}$, moolimassa $M=18{,}0\,\text{g/mol}$ ja Avogadron vakio $N_\text{A}=6{,}022\cdot10^{23}\,\text{mol}^{-1}$.
+- *pet*: PET-kuvauksia varten tehdyssä valmistuserässä on ${{m}}\,\text{ng}$ fluori-18:aa. Puoliintumisaika on $T_{1/2}=110\,\text{min}$, moolimassa $M=18{,}0\,\text{g/mol}$ ja Avogadron vakio $N_\text{A}=6{,}022\cdot10^{23}\,\text{mol}^{-1}$.
 - *syklotroni*: Syklotronissa valmistetussa näytteessä on ${{m}}\,\text{ng}$ fluori-18:aa. Puoliintumisaika on $T_{1/2}=110\,\text{min}$, moolimassa $M=18{,}0\,\text{g/mol}$ ja Avogadron vakio $N_\text{A}=6{,}022\cdot10^{23}\,\text{mol}^{-1}$.
 - *tutkimus*: Tutkimuslaboratorion näytteessä on ${{m}}\,\text{ng}$ fluori-18:aa. Puoliintumisaika on $T_{1/2}=110\,\text{min}$, moolimassa $M=18{,}0\,\text{g/mol}$ ja Avogadron vakio $N_\text{A}=6{,}022\cdot10^{23}\,\text{mol}^{-1}$.
 
@@ -436,11 +436,11 @@ Kuvan vaihtoehtoteksti: Kuvaaja: LEDin kynnysjännite U_k (V) valon taajuuden f 
 
 1. **Annettu ja kysytty.** Annettu: $m={{m}}\,\text{ng}$, $T_{1/2}$, $M$ ja $N_\text{A}$. Kysytty: aktiivisuus $A$ yksikössä $\text{GBq}$.
 2. **Periaate.** Aktiivisuus on hajoamisten määrä sekunnissa, $A=\lambda N$. Ydinten määrä $N$ saadaan massasta ja hajoamisvakio $\lambda$ puoliintumisajasta.
-3. **Kaava.** $N=\dfrac{mN_\text{A}}{M}$ ja $\lambda=\dfrac{\ln 2}{T_{1/2}}$, joten $A=\dfrac{\ln 2}{T_{1/2}}\cdot\dfrac{mN_\text{A}}{M}$.
+3. **Kaava.** $\begin{aligned}N&=\dfrac{mN_\text{A}}{M}\\[4pt]\lambda&=\dfrac{\ln 2}{T_{1/2}}\\[4pt]A&=\lambda N\\[4pt]&=\dfrac{\ln 2}{T_{1/2}}\cdot\dfrac{mN_\text{A}}{M}\end{aligned}$
 4. **Muunnokset.** $m={{m}}\cdot10^{-9}\,\text{g}$ ja $T_{1/2}=110\,\text{min}\cdot60\,\tfrac{\text{s}}{\text{min}}$. Lopuksi $1\,\text{GBq}=10^{9}\,\text{Bq}$.
 5. **Sijoitus.** $\begin{aligned}A&=\dfrac{\ln 2}{110\,\text{min}\cdot60\,\tfrac{\text{s}}{\text{min}}}\\&\quad\cdot\dfrac{{{m}}\cdot10^{-9}\,\text{g}}{18{,}0\,\text{g/mol}}\\&\quad\cdot6{,}022\cdot10^{23}\,\text{mol}^{-1}\end{aligned}$
-6. **Vastaus.** $A={{a}}\,\text{GBq}$. Annetuissa arvoissa on kolme merkitsevää numeroa, joten vastauksessa on kolme.
-7. **Järkevyys.** Ytimiä $N=mN_\text{A}/M$ on noin $10^{12}$–$10^{14}$, ja sekunnissa niistä hajoaa vain pieni osa. Lyhyempi puoliintumisaika antaisi samasta ydinmäärästä suuremman aktiivisuuden.
+6. **Vastaus.** $A={{a}}\,\text{GBq}$. Massassa, puoliintumisajassa ja moolimassassa on kolme merkitsevää numeroa, joten vastauksessa on kolme.
+7. **Järkevyys.** Ytimiä $N=mN_\text{A}/M$ on noin $10^{13}$–$10^{15}$, ja sekunnissa niistä hajoaa vain pieni osa. Lyhyempi puoliintumisaika antaisi samasta ydinmäärästä suuremman aktiivisuuden.
 
 **Esimerkkiarvonta** (syklotroni): Syklotronissa valmistetussa näytteessä on $2,80\,\text{ng}$ fluori-18:aa. Puoliintumisaika on $T_{1/2}=110\,\text{min}$, moolimassa $M=18{,}0\,\text{g/mol}$ ja Avogadron vakio $N_\text{A}=6{,}022\cdot10^{23}\,\text{mol}^{-1}$. **Vastaus: 9,84 GBq**
 
@@ -458,10 +458,10 @@ Kuvan vaihtoehtoteksti: Kuvaaja: LEDin kynnysjännite U_k (V) valon taajuuden f 
 
 1. **Annettu ja kysytty.** Annettu: $m={{m}}\,\text{ng}$, $T_{1/2}$, $M$ ja $N_\text{A}$. Kysytty: aktiivisuus $A$ yksikössä $\text{MBq}$.
 2. **Periaate.** Aktiivisuus on hajoamisten määrä sekunnissa, $A=\lambda N$. Ydinten määrä $N$ saadaan massasta ja hajoamisvakio $\lambda$ puoliintumisajasta.
-3. **Kaava.** $N=\dfrac{mN_\text{A}}{M}$ ja $\lambda=\dfrac{\ln 2}{T_{1/2}}$, joten $A=\dfrac{\ln 2}{T_{1/2}}\cdot\dfrac{mN_\text{A}}{M}$.
+3. **Kaava.** $\begin{aligned}N&=\dfrac{mN_\text{A}}{M}\\[4pt]\lambda&=\dfrac{\ln 2}{T_{1/2}}\\[4pt]A&=\lambda N\\[4pt]&=\dfrac{\ln 2}{T_{1/2}}\cdot\dfrac{mN_\text{A}}{M}\end{aligned}$
 4. **Muunnokset.** $m={{m}}\cdot10^{-9}\,\text{g}$ ja $T_{1/2}=6{,}01\,\text{h}\cdot3600\,\tfrac{\text{s}}{\text{h}}$. Lopuksi $1\,\text{MBq}=10^{6}\,\text{Bq}$.
 5. **Sijoitus.** $\begin{aligned}A&=\dfrac{\ln 2}{6{,}01\,\text{h}\cdot3600\,\tfrac{\text{s}}{\text{h}}}\\&\quad\cdot\dfrac{{{m}}\cdot10^{-9}\,\text{g}}{99{,}0\,\text{g/mol}}\\&\quad\cdot6{,}022\cdot10^{23}\,\text{mol}^{-1}\end{aligned}$
-6. **Vastaus.** $A={{a}}\,\text{MBq}$. Annetuissa arvoissa on kolme merkitsevää numeroa, joten vastauksessa on kolme.
+6. **Vastaus.** $A={{a}}\,\text{MBq}$. Massassa, puoliintumisajassa ja moolimassassa on kolme merkitsevää numeroa, joten vastauksessa on kolme.
 7. **Järkevyys.** Ytimiä $N=mN_\text{A}/M$ on noin $10^{12}$–$10^{14}$, ja sekunnissa niistä hajoaa vain pieni osa. Lyhyempi puoliintumisaika antaisi samasta ydinmäärästä suuremman aktiivisuuden.
 
 **Esimerkkiarvonta** (generaattori): Teknetiumgeneraattorista otetussa näytteessä on $1,96\,\text{ng}$ teknetium-99m:ää. Puoliintumisaika on $T_{1/2}=6{,}01\,\text{h}$, moolimassa $M=99{,}0\,\text{g/mol}$ ja Avogadron vakio $N_\text{A}=6{,}022\cdot10^{23}\,\text{mol}^{-1}$. **Vastaus: 382 MBq**
@@ -630,7 +630,7 @@ Kuvan vaihtoehtoteksti: Kuvaaja: annosnopeus betonin paksuuden funktiona. Vaaka-
 4. **Muunnokset.** $1\,\text{GW}=10^{9}\,\text{W}$ ja $1\,\text{d}=86\,400\,\text{s}$. Tulos on kilogrammoina ja muunnetaan grammoiksi.
 5. **Sijoitus.** $\begin{aligned}E&={{P}}\cdot10^{9}\,\text{W}\\&\quad\cdot{{t}}\cdot86\,400\,\text{s}\\\Delta m&=\dfrac{E}{(2{,}998\cdot10^{8}\,\text{m/s})^{2}}\end{aligned}$
 6. **Vastaus.** $\Delta m={{a}}\,\text{g}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
-7. **Järkevyys.** Gigawattiluokan reaktorin massa pienenee vain grammoja tai satoja grammoja kuukausissa, koska $c^{2}$ on valtava.
+7. **Järkevyys.** Gigawattiluokan reaktorissa polttoaineen massa pienenee vain grammoja tai satoja grammoja kuukausissa, koska $c^{2}$ on valtava.
 
 **Esimerkkiarvonta** (keski): Ydinvoimalassa kiehutusvesireaktorin lämpöteho on $2,53\,\text{GW}$, ja reaktori käy tällä teholla $30,2\,\text{d}$. Valon nopeus on $c=2{,}998\cdot10^{8}\,\text{m/s}$. **Vastaus: 73,4 g**
 
@@ -659,10 +659,10 @@ Kuvan vaihtoehtoteksti: Kuvaaja: annosnopeus betonin paksuuden funktiona. Vaaka-
 ### Virhepalautteet
 
 - `defekti-jaettu`: Massan muutos on jaettu luvulla. Energia saadaan kertomalla, koska $1\,\text{u}\cdot c^{2}=931{,}5\,\text{MeV}$.
-- `defekti-kilo`: Tulos on kiloelektronivoltteina. Kun käytät lukua megaelektronivoltteina, kertoimeen ei lisätä tuhatta.
+- `defekti-kilo`: Tulos on kiloelektronivoltteina. Kun käytät lukua megaelektronivoltteina, tuhannella ei kerrota.
 - `defekti-kaannetty`: Jakolasku on väärin päin. Energia kasvaa massan muutoksen mukana, joten kerrotaan massan muutos vakiolla.
 - `teho-massa-ilman-nelioa`: Valon nopeutta ei ole korotettu toiseen. Energian ja massan yhteys on $E=\Delta m\,c^{2}$.
-- `teho-massa-tunnit`: Vuorokaudet on muunnettu tunneiksi mutta sekunneiksi on käytetty väärää kerrointa: vuorokaudessa on $86\,400\,\text{s}$.
+- `teho-massa-tunnit`: Vuorokaudet on kerrottu luvulla 3600, joka on yhden tunnin sekuntimäärä. Vuorokaudessa on $86\,400\,\text{s}$.
 - `teho-massa-kg`: Tulos on kilogrammoina. Kysytty yksikkö on gramma, joten muunna kilogrammat grammoiksi.
 - `teho-aika-g`: Massa on sijoitettu grammoina. Energian laskussa massan pitää olla kilogrammoina.
 - `teho-aika-sekunnit`: Tulos on sekunteina. Muunna se vuorokausiksi: $1\,\text{d}=86\,400\,\text{s}$.
@@ -690,11 +690,11 @@ Ydin radium-226 (${}^{226}_{88}\text{Ra}$) hajoaa alfahajoamisella.
 **Ratkaisu**
 
 1. **Annettu ja kysytty.** Annettu: emoydin ${}^{226}_{88}\text{Ra}$ ($A=226$, $Z=88$). Kysytty: tytärydin.
-2. **Periaate.** Alfahiukkasessa on kaksi protonia ja kaksi neutronia. Massaluku ja varausluku säilyvät.
+2. **Periaate.** Alfahiukkasessa on kaksi protonia ja kaksi neutronia. Massalukujen summa ja varauslukujen summa säilyvät.
 3. **Kaava.** ${}^{A}_{Z}\text{X}\to{}^{A-4}_{Z-2}\text{Y}+{}^{4}_{2}\text{He}$ $\begin{aligned}A'&=A-4\\Z'&=Z-2\end{aligned}$
 4. **Muunnokset.** Muunnoksia ei tarvita, koska massaluku ja järjestysluku ovat kokonaislukuja.
 5. **Sijoitus.** $\begin{aligned}A'&=226-4=222\\Z'&=88-2=86\end{aligned}$
-6. **Vastaus.** Järjestysluku $86$ on alkuaineen radon järjestysluku, joten syntyy radon-222. Luvut ovat lukumääriä, joten merkitseviä numeroita ei tarvitse miettiä.
+6. **Vastaus.** Järjestysluku $86$ vastaa alkuainetta radon, joten syntyy radon-222. Luvut ovat lukumääriä, joten merkitseviä numeroita ei tarvitse miettiä.
 7. **Järkevyys.** Tarkistus: massaluvut $222+4=226$ ja varausluvut $86+2=88$ täsmäävät molemmin puolin.
 
 ### `bm-c14`
@@ -715,11 +715,11 @@ Ydin hiili-14 (${}^{14}_{6}\text{C}$) hajoaa beeta miinus -hajoamisella.
 **Ratkaisu**
 
 1. **Annettu ja kysytty.** Annettu: emoydin ${}^{14}_{6}\text{C}$ ($A=14$, $Z=6$). Kysytty: tytärydin.
-2. **Periaate.** Neutroni muuttuu protoniksi, ja ytimestä lähtee elektroni ja antineutriino. Massaluku ja varausluku säilyvät.
+2. **Periaate.** Neutroni muuttuu protoniksi, ja ytimestä lähtee elektroni ja antineutriino. Massalukujen summa ja varauslukujen summa säilyvät.
 3. **Kaava.** ${}^{A}_{Z}\text{X}\to{}^{A}_{Z+1}\text{Y}+{}^{0}_{-1}\text{e}+\bar{\nu}$ $\begin{aligned}A'&=A\\Z'&=Z+1\end{aligned}$
 4. **Muunnokset.** Muunnoksia ei tarvita, koska massaluku ja järjestysluku ovat kokonaislukuja.
 5. **Sijoitus.** $\begin{aligned}A'&=14\\Z'&=6+1=7\end{aligned}$
-6. **Vastaus.** Järjestysluku $7$ on alkuaineen typpi järjestysluku, joten syntyy typpi-14. Luvut ovat lukumääriä, joten merkitseviä numeroita ei tarvitse miettiä.
+6. **Vastaus.** Järjestysluku $7$ vastaa alkuainetta typpi, joten syntyy typpi-14. Luvut ovat lukumääriä, joten merkitseviä numeroita ei tarvitse miettiä.
 7. **Järkevyys.** Tarkistus: massaluvut $14+0=14$ ja varausluvut $7-1=6$ täsmäävät molemmin puolin.
 
 ### `bp-f18`
@@ -740,11 +740,11 @@ Ydin fluori-18 (${}^{18}_{9}\text{F}$) hajoaa beeta plus -hajoamisella.
 **Ratkaisu**
 
 1. **Annettu ja kysytty.** Annettu: emoydin ${}^{18}_{9}\text{F}$ ($A=18$, $Z=9$). Kysytty: tytärydin.
-2. **Periaate.** Protoni muuttuu neutroniksi, ja ytimestä lähtee positroni ja neutriino. Massaluku ja varausluku säilyvät.
+2. **Periaate.** Protoni muuttuu neutroniksi, ja ytimestä lähtee positroni ja neutriino. Massalukujen summa ja varauslukujen summa säilyvät.
 3. **Kaava.** ${}^{A}_{Z}\text{X}\to{}^{A}_{Z-1}\text{Y}+{}^{0}_{+1}\text{e}+\nu$ $\begin{aligned}A'&=A\\Z'&=Z-1\end{aligned}$
 4. **Muunnokset.** Muunnoksia ei tarvita, koska massaluku ja järjestysluku ovat kokonaislukuja.
 5. **Sijoitus.** $\begin{aligned}A'&=18\\Z'&=9-1=8\end{aligned}$
-6. **Vastaus.** Järjestysluku $8$ on alkuaineen happi järjestysluku, joten syntyy happi-18. Luvut ovat lukumääriä, joten merkitseviä numeroita ei tarvitse miettiä.
+6. **Vastaus.** Järjestysluku $8$ vastaa alkuainetta happi, joten syntyy happi-18. Luvut ovat lukumääriä, joten merkitseviä numeroita ei tarvitse miettiä.
 7. **Järkevyys.** Tarkistus: massaluvut $18+0=18$ ja varausluvut $8+1=9$ täsmäävät molemmin puolin.
 
 ### Kaikki 24 ydintä ja vaihtoehdot

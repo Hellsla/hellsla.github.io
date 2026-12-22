@@ -122,7 +122,7 @@
     "tarkistus": "tavallinen"
    },
    "rajoitteet": [
-    "vastaus >= 0.200"
+    "vastaus >= 1.00"
    ],
    "virheet": [
     {
@@ -252,7 +252,7 @@
     "tarkistus": "tavallinen"
    },
    "rajoitteet": [
-    "vastaus >= 0.200"
+    "vastaus >= 1.00"
    ],
    "virheet": [
     {
@@ -446,13 +446,13 @@
   {
    "variantti": "us",
    "syote": {
-    "lam": "400",
+    "lam": "300",
     "W": "2.30",
     "h": "0.0000000000000000000000000000000006626",
     "c": "299.8",
     "e": "0.0000000000000000001602"
    },
-   "vastaus": "0.800"
+   "vastaus": "1.83"
   },
   {
    "variantti": "us",

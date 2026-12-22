@@ -15,7 +15,7 @@
     "**Formula.** $hf=W+E_\\text{k,max}$ and $f=c/\\lambda$, so $E_\\text{k,max}=\\dfrac{hc}{\\lambda}-W$.",
     "**Conversions.** $hc=6.626\\cdot10^{-34}\\cdot2.998\\cdot10^{8}\\,\\text{J}\\cdot\\text{m}\\approx1.986\\cdot10^{-25}\\,\\text{J}\\cdot\\text{m}$. In electron volts $hc\\approx1240\\,\\text{eV}\\cdot\\text{nm}$, because $1\\,\\text{eV}=1.602\\cdot10^{-19}\\,\\text{J}$ and $1\\,\\text{m}=10^{9}\\,\\text{nm}$.",
     "**Substitution.** $E_\\text{k,max}=\\dfrac{1240\\,\\text{eV}\\cdot\\text{nm}}{ {{lam}}\\,\\text{nm}}-{{W}}\\,\\text{eV}$",
-    "**Answer.** $E_\\text{k,max}\\approx{{a}}\\,\\text{eV}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Answer.** $E_\\text{k,max}\\approx{{a}}\\,\\text{eV}$. The result is a difference of two energies, so it is given to the nearest hundredth, like the work function.",
     "**Reasonableness.** The kinetic energy is positive, so electrons are emitted. It is smaller than the photon energy, because part of the energy is used for the work function."
    ]
   },
@@ -32,7 +32,7 @@
     "**Formula.** $eU_\\text{s}=\\dfrac{hc}{\\lambda}-W$, so $U_\\text{s}=\\dfrac{hc}{\\lambda e}-\\dfrac{W}{e}$.",
     "**Conversions.** $hc=6.626\\cdot10^{-34}\\cdot2.998\\cdot10^{8}\\,\\text{J}\\cdot\\text{m}\\approx1.986\\cdot10^{-25}\\,\\text{J}\\cdot\\text{m}$. Dividing by the elementary charge gives $\\dfrac{hc}{e}\\approx1240\\,\\text{V}\\cdot\\text{nm}$ and $\\dfrac{W}{e}={{W}}\\,\\text{V}$.",
     "**Substitution.** $U_\\text{s}=\\dfrac{1240\\,\\text{V}\\cdot\\text{nm}}{ {{lam}}\\,\\text{nm}}-{{W}}\\,\\text{V}$",
-    "**Answer.** $U_\\text{s}\\approx{{a}}\\,\\text{V}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Answer.** $U_\\text{s}\\approx{{a}}\\,\\text{V}$. The result is a difference of two energies, so it is given to the nearest hundredth, like the work function.",
     "**Reasonableness.** The stopping voltage in volts is the same number as the maximum kinetic energy in electron volts, and it is smaller than the photon energy in electron volts."
    ]
   },

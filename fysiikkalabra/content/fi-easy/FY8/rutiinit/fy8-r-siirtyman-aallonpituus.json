@@ -12,7 +12,7 @@
    "ratkaisu": [
     "**Annettu ja kysytty.** Tiedämme: ylempi taso $E_\\text{y}=-{{Y}}\\,\\text{eV}$, alempi taso $E_\\text{a}=-{{A}}\\,\\text{eV}$ sekä vakiot. Kysytään: $\\lambda$.",
     "**Periaate.** Fotonin energia on tasojen energiaero, koska energia säilyy.",
-    "**Kaava.** $\\dfrac{hc}{\\lambda}=E_\\text{y}-E_\\text{a}$. Siis $\\lambda=\\dfrac{hc}{E_\\text{y}-E_\\text{a}}$.",
+    "**Kaava.** $\\begin{aligned}\\dfrac{hc}{\\lambda}&=E_\\text{y}-E_\\text{a}\\\\[4pt]\\lambda&=\\dfrac{hc}{E_\\text{y}-E_\\text{a}}\\end{aligned}$",
     "**Yksikönmuunnokset.** $hc=6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^{8}\\,\\text{J}\\cdot\\text{m}\\approx1{,}986\\cdot10^{-25}\\,\\text{J}\\cdot\\text{m}$. Elektronivoltteina $hc\\approx1240\\,\\text{eV}\\cdot\\text{nm}$, koska $1\\,\\text{eV}=1{,}602\\cdot10^{-19}\\,\\text{J}$ ja $1\\,\\text{m}=10^{9}\\,\\text{nm}$.",
     "**Sijoitus.** $\\lambda=\\dfrac{1240\\,\\text{eV}\\cdot\\text{nm}}{-{{Y}}\\,\\text{eV}-(-{{A}}\\,\\text{eV})}$",
     "**Vastaus.** $\\lambda\\approx{{a}}\\,\\text{nm}$. Tasojen luvuissa on {{sn}} merkitsevää numeroa. Siksi vastauksessa on {{sn}}.",
@@ -40,7 +40,7 @@
    "tilanne": {
     "lamppu": "Purkauslampun kaasun energiatasot mitataan perustilasta. Perustila on alin taso, ja sen energia on nolla. Atomi siirtyy ylemmältä tasolta alemmalle tasolle. Alemman tason energia on ${{A}}\\,\\text{eV}$. Atomi lähettää fotonin, jonka aallonpituus on ${{lam}}\\,\\text{nm}$. Käytä näitä arvoja: $h=6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$ ja $e=1{,}602\\cdot10^{-19}\\,\\text{C}$.",
     "kaasu": "Kuvitteellisen atomin energiatasot mitataan perustilasta. Perustilan energia on nolla. Atomi siirtyy ylemmältä tasolta alemmalle tasolle. Alemman tason energia on ${{A}}\\,\\text{eV}$. Atomi lähettää fotonin, jonka aallonpituus on ${{lam}}\\,\\text{nm}$. Käytä näitä arvoja: $h=6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$ ja $e=1{,}602\\cdot10^{-19}\\,\\text{C}$.",
-    "ioni": "Erään ionin energiatasot mitataan perustilasta. Perustilan energia on nolla. Atomi siirtyy ylemmältä tasolta alemmalle tasolle. Alemman tason energia on ${{A}}\\,\\text{eV}$. Atomi lähettää fotonin, jonka aallonpituus on ${{lam}}\\,\\text{nm}$. Käytä näitä arvoja: $h=6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$ ja $e=1{,}602\\cdot10^{-19}\\,\\text{C}$."
+    "ioni": "Erään ionin energiatasot mitataan perustilasta. Perustilan energia on nolla. Ioni siirtyy ylemmältä tasolta alemmalle tasolle. Alemman tason energia on ${{A}}\\,\\text{eV}$. Ioni lähettää fotonin, jonka aallonpituus on ${{lam}}\\,\\text{nm}$. Käytä näitä arvoja: $h=6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$ ja $e=1{,}602\\cdot10^{-19}\\,\\text{C}$."
    },
    "kysymys": "Mikä on ylemmän tason energia elektronivoltteina?",
    "ratkaisu": [

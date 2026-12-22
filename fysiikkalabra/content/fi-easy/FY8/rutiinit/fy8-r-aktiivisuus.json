@@ -4,7 +4,7 @@
  "variantit": {
   "akt-i131": {
    "tilanne": {
-    "sairaala": "Sairaalan hoitoannoksessa on ${{m}}\\,\\text{ng}$ jodi-131:tä. Puoliintumisaika (aika, jossa puolet ytimistä hajoaa) on $T_{1/2}=8{,}02\\,\\text{d}$. Moolimassa on $M=131\\,\\text{g/mol}$ ja Avogadron vakio $N_\\text{A}=6{,}022\\cdot10^{23}\\,\\text{mol}^{-1}$.",
+    "sairaala": "Sairaalaan toimitetussa näytteessä on ${{m}}\\,\\text{ng}$ jodi-131:tä. Puoliintumisaika (aika, jossa puolet ytimistä hajoaa) on $T_{1/2}=8{,}02\\,\\text{d}$. Moolimassa on $M=131\\,\\text{g/mol}$ ja Avogadron vakio $N_\\text{A}=6{,}022\\cdot10^{23}\\,\\text{mol}^{-1}$.",
     "kalibrointi": "Kalibrointilähteellä tarkistetaan mittalaite. Lähteessä on ${{m}}\\,\\text{ng}$ jodi-131:tä. Puoliintumisaika (aika, jossa puolet ytimistä hajoaa) on $T_{1/2}=8{,}02\\,\\text{d}$. Moolimassa on $M=131\\,\\text{g/mol}$ ja Avogadron vakio $N_\\text{A}=6{,}022\\cdot10^{23}\\,\\text{mol}^{-1}$.",
     "laboratorio": "Laboratorion näytteessä on ${{m}}\\,\\text{ng}$ jodi-131:tä. Puoliintumisaika (aika, jossa puolet ytimistä hajoaa) on $T_{1/2}=8{,}02\\,\\text{d}$. Moolimassa on $M=131\\,\\text{g/mol}$ ja Avogadron vakio $N_\\text{A}=6{,}022\\cdot10^{23}\\,\\text{mol}^{-1}$."
    },
@@ -12,16 +12,16 @@
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{ng}$, $T_{1/2}$, $M$ ja $N_\\text{A}$. Kysytty: aktiivisuus $A$ yksikössä $\\text{MBq}$.",
     "**Periaate.** Aktiivisuus kertoo, montako ydintä hajoaa sekunnissa: $A=\\lambda N$. Ydinten määrä $N$ saadaan massasta. Hajoamisvakio $\\lambda$ saadaan puoliintumisajasta.",
-    "**Kaava.** $N=\\dfrac{mN_\\text{A}}{M}$ ja $\\lambda=\\dfrac{\\ln 2}{T_{1/2}}$, joten $A=\\dfrac{\\ln 2}{T_{1/2}}\\cdot\\dfrac{mN_\\text{A}}{M}$.",
+    "**Kaava.** $\\begin{aligned}N&=\\dfrac{mN_\\text{A}}{M}\\\\[4pt]\\lambda&=\\dfrac{\\ln 2}{T_{1/2}}\\\\[4pt]A&=\\lambda N\\\\[4pt]&=\\dfrac{\\ln 2}{T_{1/2}}\\cdot\\dfrac{mN_\\text{A}}{M}\\end{aligned}$",
     "**Muunnokset.** $m={{m}}\\cdot10^{-9}\\,\\text{g}$ ja $T_{1/2}=8{,}02\\,\\text{d}\\cdot86\\,400\\,\\tfrac{\\text{s}}{\\text{d}}$. Lopuksi $1\\,\\text{MBq}=10^{6}\\,\\text{Bq}$.",
     "**Laskeminen.** $\\begin{aligned}A&=\\dfrac{\\ln 2}{8{,}02\\,\\text{d}\\cdot86\\,400\\,\\tfrac{\\text{s}}{\\text{d}}}\\\\&\\quad\\cdot\\dfrac{{{m}}\\cdot10^{-9}\\,\\text{g}}{131\\,\\text{g/mol}}\\\\&\\quad\\cdot6{,}022\\cdot10^{23}\\,\\text{mol}^{-1}\\end{aligned}$",
-    "**Vastaus.** $A={{a}}\\,\\text{MBq}$. Annetuissa arvoissa on kolme merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on kolme.",
+    "**Vastaus.** $A={{a}}\\,\\text{MBq}$. Massassa, puoliintumisajassa ja moolimassassa on kolme merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on kolme.",
     "**Onko järkevä?** Ytimiä $N=mN_\\text{A}/M$ on noin $10^{12}$–$10^{14}$. Sekunnissa niistä hajoaa vain pieni osa. Jos puoliintumisaika olisi lyhyempi, sama ydinmäärä antaisi suuremman aktiivisuuden."
    ]
   },
   "akt-f18": {
    "tilanne": {
-    "pet": "PET-kuvaus on lääketieteellinen kuvaus. Sitä varten tehdyssä annoksessa on ${{m}}\\,\\text{ng}$ fluori-18:aa. Puoliintumisaika (aika, jossa puolet ytimistä hajoaa) on $T_{1/2}=110\\,\\text{min}$. Moolimassa on $M=18{,}0\\,\\text{g/mol}$ ja Avogadron vakio $N_\\text{A}=6{,}022\\cdot10^{23}\\,\\text{mol}^{-1}$.",
+    "pet": "PET-kuvaus on lääketieteellinen kuvaus. Sitä varten tehdyssä valmistuserässä (suuremmassa erässä) on ${{m}}\\,\\text{ng}$ fluori-18:aa. Puoliintumisaika (aika, jossa puolet ytimistä hajoaa) on $T_{1/2}=110\\,\\text{min}$. Moolimassa on $M=18{,}0\\,\\text{g/mol}$ ja Avogadron vakio $N_\\text{A}=6{,}022\\cdot10^{23}\\,\\text{mol}^{-1}$.",
     "syklotroni": "Syklotroni on hiukkaskiihdytin. Siinä tehdyssä näytteessä on ${{m}}\\,\\text{ng}$ fluori-18:aa. Puoliintumisaika (aika, jossa puolet ytimistä hajoaa) on $T_{1/2}=110\\,\\text{min}$. Moolimassa on $M=18{,}0\\,\\text{g/mol}$ ja Avogadron vakio $N_\\text{A}=6{,}022\\cdot10^{23}\\,\\text{mol}^{-1}$.",
     "tutkimus": "Tutkimuslaboratorion näytteessä on ${{m}}\\,\\text{ng}$ fluori-18:aa. Puoliintumisaika (aika, jossa puolet ytimistä hajoaa) on $T_{1/2}=110\\,\\text{min}$. Moolimassa on $M=18{,}0\\,\\text{g/mol}$ ja Avogadron vakio $N_\\text{A}=6{,}022\\cdot10^{23}\\,\\text{mol}^{-1}$."
    },
@@ -29,11 +29,11 @@
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{ng}$, $T_{1/2}$, $M$ ja $N_\\text{A}$. Kysytty: aktiivisuus $A$ yksikössä $\\text{GBq}$.",
     "**Periaate.** Aktiivisuus kertoo, montako ydintä hajoaa sekunnissa: $A=\\lambda N$. Ydinten määrä $N$ saadaan massasta. Hajoamisvakio $\\lambda$ saadaan puoliintumisajasta.",
-    "**Kaava.** $N=\\dfrac{mN_\\text{A}}{M}$ ja $\\lambda=\\dfrac{\\ln 2}{T_{1/2}}$, joten $A=\\dfrac{\\ln 2}{T_{1/2}}\\cdot\\dfrac{mN_\\text{A}}{M}$.",
+    "**Kaava.** $\\begin{aligned}N&=\\dfrac{mN_\\text{A}}{M}\\\\[4pt]\\lambda&=\\dfrac{\\ln 2}{T_{1/2}}\\\\[4pt]A&=\\lambda N\\\\[4pt]&=\\dfrac{\\ln 2}{T_{1/2}}\\cdot\\dfrac{mN_\\text{A}}{M}\\end{aligned}$",
     "**Muunnokset.** $m={{m}}\\cdot10^{-9}\\,\\text{g}$ ja $T_{1/2}=110\\,\\text{min}\\cdot60\\,\\tfrac{\\text{s}}{\\text{min}}$. Lopuksi $1\\,\\text{GBq}=10^{9}\\,\\text{Bq}$.",
     "**Laskeminen.** $\\begin{aligned}A&=\\dfrac{\\ln 2}{110\\,\\text{min}\\cdot60\\,\\tfrac{\\text{s}}{\\text{min}}}\\\\&\\quad\\cdot\\dfrac{{{m}}\\cdot10^{-9}\\,\\text{g}}{18{,}0\\,\\text{g/mol}}\\\\&\\quad\\cdot6{,}022\\cdot10^{23}\\,\\text{mol}^{-1}\\end{aligned}$",
-    "**Vastaus.** $A={{a}}\\,\\text{GBq}$. Annetuissa arvoissa on kolme merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on kolme.",
-    "**Onko järkevä?** Ytimiä $N=mN_\\text{A}/M$ on noin $10^{12}$–$10^{14}$. Sekunnissa niistä hajoaa vain pieni osa. Jos puoliintumisaika olisi lyhyempi, sama ydinmäärä antaisi suuremman aktiivisuuden."
+    "**Vastaus.** $A={{a}}\\,\\text{GBq}$. Massassa, puoliintumisajassa ja moolimassassa on kolme merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on kolme.",
+    "**Onko järkevä?** Ytimiä $N=mN_\\text{A}/M$ on noin $10^{13}$–$10^{15}$. Sekunnissa niistä hajoaa vain pieni osa. Jos puoliintumisaika olisi lyhyempi, sama ydinmäärä antaisi suuremman aktiivisuuden."
    ]
   },
   "akt-tc99m": {
@@ -46,10 +46,10 @@
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{ng}$, $T_{1/2}$, $M$ ja $N_\\text{A}$. Kysytty: aktiivisuus $A$ yksikössä $\\text{MBq}$.",
     "**Periaate.** Aktiivisuus kertoo, montako ydintä hajoaa sekunnissa: $A=\\lambda N$. Ydinten määrä $N$ saadaan massasta. Hajoamisvakio $\\lambda$ saadaan puoliintumisajasta.",
-    "**Kaava.** $N=\\dfrac{mN_\\text{A}}{M}$ ja $\\lambda=\\dfrac{\\ln 2}{T_{1/2}}$, joten $A=\\dfrac{\\ln 2}{T_{1/2}}\\cdot\\dfrac{mN_\\text{A}}{M}$.",
+    "**Kaava.** $\\begin{aligned}N&=\\dfrac{mN_\\text{A}}{M}\\\\[4pt]\\lambda&=\\dfrac{\\ln 2}{T_{1/2}}\\\\[4pt]A&=\\lambda N\\\\[4pt]&=\\dfrac{\\ln 2}{T_{1/2}}\\cdot\\dfrac{mN_\\text{A}}{M}\\end{aligned}$",
     "**Muunnokset.** $m={{m}}\\cdot10^{-9}\\,\\text{g}$ ja $T_{1/2}=6{,}01\\,\\text{h}\\cdot3600\\,\\tfrac{\\text{s}}{\\text{h}}$. Lopuksi $1\\,\\text{MBq}=10^{6}\\,\\text{Bq}$.",
     "**Laskeminen.** $\\begin{aligned}A&=\\dfrac{\\ln 2}{6{,}01\\,\\text{h}\\cdot3600\\,\\tfrac{\\text{s}}{\\text{h}}}\\\\&\\quad\\cdot\\dfrac{{{m}}\\cdot10^{-9}\\,\\text{g}}{99{,}0\\,\\text{g/mol}}\\\\&\\quad\\cdot6{,}022\\cdot10^{23}\\,\\text{mol}^{-1}\\end{aligned}$",
-    "**Vastaus.** $A={{a}}\\,\\text{MBq}$. Annetuissa arvoissa on kolme merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on kolme.",
+    "**Vastaus.** $A={{a}}\\,\\text{MBq}$. Massassa, puoliintumisajassa ja moolimassassa on kolme merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on kolme.",
     "**Onko järkevä?** Ytimiä $N=mN_\\text{A}/M$ on noin $10^{12}$–$10^{14}$. Sekunnissa niistä hajoaa vain pieni osa. Jos puoliintumisaika olisi lyhyempi, sama ydinmäärä antaisi suuremman aktiivisuuden."
    ]
   }
