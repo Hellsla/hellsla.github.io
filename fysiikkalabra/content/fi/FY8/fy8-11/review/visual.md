@@ -1,16 +1,11 @@
-VERDICT: PASS
-CONTENT-HASH: 38a186d8dd39d504
+VERDICT: FAIL
+CONTENT-HASH: 14ae8cbe15b38e07
 
 ## Blocking
-- none
+- [Major] Pohjatiedot: unit in plain text (standing rule 2026-11-01). Old: "Atomimassayksikköä vastaava energia on $931{,}5$ MeV." New: "Atomimassayksikköä vastaava energia on $931{,}5\,\text{MeV}$."
+- [Major] Pohjatiedot: what is conserved is the sum of charge numbers, not 'järjestysluku'; the wording is wrong (fails e.g. with a positron). Old: "Ydinreaktiossa massaluku ja järjestysluku (varaus) säilyvät." New: "Ydinreaktiossa massalukujen ja varauslukujen summat säilyvät."
 
 ## Polish
-- none
 
 ## Checked
-- Delta: sim.js only (gradient water, rods and neutrons, glow round a fission flash, halo at the current generation on the graph). Opened fy8-11-sim-390 and fy8-11-sim-1280.
-- The reactor core reads clearly, neutrons stay distinct from the rods, and the orange fission and graph halo do not hide the marker. Graph axes, ticks and labels are LaTeX and unclipped. Readout, controls and the opened-state summary are intact at both widths, with no overflow.
-- Colours keep their meaning (control rods grey, fuel rods orange). The rest of the page is unchanged, so I did not re-judge it.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+- batch delta review: review/shots/pohjatiedot-390.png and pohjatiedot-1280.png opened; only the Pohjatiedot block judged.

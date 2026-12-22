@@ -1,14 +1,10 @@
-VERDICT: PASS
-CONTENT-HASH: 55fbb6fec30f1ab6
+VERDICT: FAIL
+CONTENT-HASH: 845dc4829c2f2ea1
 
 ## Blocking
-(none)
+- [Major] Pohjatiedot: 'massa voi olla MeV/c²' is not meaningful Finnish (a mass has a unit); MeV is in plain text. Old: "Reaktioenergia on $Q = (m_\text{alku} - m_\text{loppu})c^2$; massa voi olla MeV/$c^2$." New: "Reaktioenergia $Q = (m_\text{alku} - m_\text{loppu})c^2$; massayksikkö $\text{MeV}/c^2$."
 
 ## Polish
-(none)
-
-## Vanhan sisällön löydökset
-(none)
 
 ## Checked
-batch delta review: the changed box opened in capture fy8-15-theory-1280-2.png (closed state: question text, inline $u\bar{d}$, $uud$, $ud$, $\tfrac{2}{3}e$ render cleanly, "Vastaus" folded, layout intact next to the figure above). The new answer text (hadroneja, mesoni ja baryoni, $e$:n monikertana) read in source: natural Finnish, maths inline, case ending after maths correct. Opened answer not in a capture.
+- batch delta review: review/shots/pohjatiedot-390.png and pohjatiedot-1280.png opened; only the Pohjatiedot block judged.

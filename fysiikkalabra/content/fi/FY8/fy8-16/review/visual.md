@@ -1,16 +1,11 @@
-VERDICT: PASS
-CONTENT-HASH: a26eb48f21758c0e
+VERDICT: FAIL
+CONTENT-HASH: 29dc6bba24e2e53c
 
 ## Blocking
+- [Major] Pohjatiedot: quantity and unit '13,6 eV:n' in plain text (standing rule); at 1280 px it splits between number and unit. Old: "Perustilan vetyatomin ionisointi vaatii 13,6 eV:n energian." New: "Perustilan vetyatomin ionisointi vaatii energian $13{,}6\,\text{eV}$."
 
 ## Polish
-- [Minor] theory-1280-2 — beside "Ensimmäiset ytimet" the timeline figure sits with a tall empty gap above the heading on a wide screen; existing layout, no action needed.
+- [Minor] Pohjatiedot: absorption by gas atoms; 'vain tietyt' needs that scope (for science). Old: "Atomit absorboivat vain tietyt aallonpituudet, joten viivat paljastavat aineen." New: "Kaasun atomit absorboivat tiettyjä aallonpituuksia, joten viivat paljastavat aineen."
 
 ## Checked
-- Delta: the changed clause in "Ensimmäiset ytimet" and the two phrases in the first exit-ticket answer, read in review/shots/fy8-16-theory-1280-2.png and fy8-16-open-exit-1280.png (the opened answer).
-- Fig 9 (binding energy per nucleon, fy8-16-fig-9-390.png) agrees with "kevyimmistä ytimistä (vedystä litiumiin) selvästi suurin"; the timeline figure's "3–20 min" agrees with the corrected "noin 3 minuutista 20 minuuttiin".
-- Finnish: "kevyimmistä ytimistä (vedystä litiumiin)" and "noin $3$ minuutista $20$ minuuttiin" are correct case forms. The numbers are LaTeX, and the parenthesis reads fluently.
-- Earlier round-1 sim drawing delta (before/after audit image) was already passed; the packet shows no change to it.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+- batch delta review: review/shots/pohjatiedot-390.png and pohjatiedot-1280.png opened; only the Pohjatiedot block judged.
