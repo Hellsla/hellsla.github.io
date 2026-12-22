@@ -556,6 +556,11 @@
    ]
   },
   {
+   "type": "lokirivi",
+   "id": "log-row",
+   "text": "Measurement results for your entry: your table and your graph, with units."
+  },
+  {
    "type": "teksti",
    "id": "do-errors",
    "title": "Step 4 · Sources of error",
@@ -1007,6 +1012,7 @@
     "do-table",
     "do-calc",
     "do-graph",
+    "log-row",
     "do-errors",
     "do-par",
     "do-par-2",
