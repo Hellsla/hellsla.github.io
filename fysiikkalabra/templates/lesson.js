@@ -130,13 +130,21 @@
   // keys (inquiry.js store), the solution editor its IndexedDB (padstore.js). Restored before the other scripts wire the
   // controls; nothing is checked or revealed again, the values are only back where the student left them.
   const ANS_KEY = 'ruukkilabra:vastaukset:' + ((location.pathname.match(/(?:^|\/)((?:en|fi-easy|fr|sv)\/)?([^/]+?)(?:\.html)?$/) || []).slice(1).join('').replace(/\/$/, '') || 'index');
-  const ansRead = () => { try { const v = JSON.parse(localStorage.getItem(ANS_KEY)); return v && v.v === 1 && v.items && typeof v.items === 'object' ? v : { v: 1, items: {} }; } catch (e) { return { v: 1, items: {} }; } };
+  const ansRead = (key = ANS_KEY) => { try { const v = JSON.parse(localStorage.getItem(key)); return v && v.v === 1 && v.items && typeof v.items === 'object' ? v : { v: 1, items: {} }; } catch (e) { return { v: 1, items: {} }; } };
   const ANS_TASK = '#exercises li[id], .practice-task[id], .activity[id]';
   // a control's key: its task's id, its kind and its place among the same kind in that task ("fy3-1-L1-02:num0")
   const ansKey = (el, kind, sel) => { const host = el.closest(ANS_TASK); if (!host) return null; return host.id + ':' + kind + [...host.querySelectorAll(sel)].filter((x) => x.closest(ANS_TASK) === host).indexOf(el); };
   window.flAnswers = {
     key: ansKey,
-    get(k) { return k ? ansRead().items[k] : undefined; },
+    get(k) {
+      if (!k) return undefined;
+      const own = ansRead().items[k];
+      if (own !== undefined || !/:num\d+$/.test(k)) return own;
+      // a typed number with nothing in this language: the one typed in another language version (88.3; read only)
+      const page = ANS_KEY.slice('ruukkilabra:vastaukset:'.length).replace(/^(en|fi-easy|fr|sv)\//, '');
+      for (const pre of ['', 'en/', 'fi-easy/']) { const v = ansRead('ruukkilabra:vastaukset:' + pre + page).items[k]; if (v !== undefined) return v; }
+      return undefined;
+    },
     set(k, value) {
       if (!k) return;
       const all = ansRead();
@@ -1155,6 +1163,45 @@
   const ex = document.getElementById('exercises');
   if (ex) build([...ex.querySelectorAll('li[id]')].filter((li) => li.querySelector(':scope > .ex-head')), ex);
   build([...document.querySelectorAll('.practice-task[id]')].filter((t) => headOf(t)), document.querySelector('main') || document.body);
+})();
+
+/* The language menu keeps the reader's place (work queue 88.3, B 416). The header with the menu scrolls away, so at the
+   click the page is usually at its top: the place is the last one where the page stood still with the header out of view,
+   the task at the reading line, else the stage. The ids are the same in every language; nothing is stored. A link with an
+   anchor of its own or to another page (a language that lacks this one) is left as it is. */
+(() => {
+  const links = [...document.querySelectorAll('.lang-menu a.lang')];
+  const header = document.querySelector('header.top'), bar = document.querySelector('nav.toc');
+  if (!links.length || !header) return;
+  const page = (u) => (u.split(/[?#]/)[0].split('/').pop() || 'index').replace(/\.html$/, '');
+  const atTop = () => header.getBoundingClientRect().bottom > 0;
+  const placeNow = () => {
+    const line = (bar ? Math.max(0, bar.getBoundingClientRect().bottom) : 0) + 24;
+    let cross = null, below = null;
+    for (const t of document.querySelectorAll('#exercises li[id], .practice-task[id], .activity[id]')) {
+      const r = t.getBoundingClientRect();
+      if (!r.height || (t.checkVisibility && !t.checkVisibility())) continue;
+      if (r.top <= line && r.bottom > line) cross = t;                       // the innermost one at the line
+      else if (!below && r.top > line && r.top < window.innerHeight * 0.5) below = t;
+    }
+    if (cross || below) return (cross || below).id;
+    let stage = '', k = 0;
+    if (bar) bar.querySelectorAll('a[href^="#"]').forEach((a, i) => {
+      const t = document.getElementById(a.getAttribute('href').slice(1));
+      if (t && t.getBoundingClientRect().top <= window.innerHeight * 0.35) { stage = t.id; k = i; }
+    });
+    return k > 0 || window.scrollY > window.innerHeight ? stage : '';          // the opening stays in view near the top (as Jatka, 82.1)
+  };
+  let last = '', wait;
+  const note = () => { clearTimeout(wait); wait = setTimeout(() => { if (!atTop()) last = placeNow(); }, 700); };
+  window.addEventListener('scroll', note, { passive: true });
+  window.addEventListener('load', note);
+  links.forEach((a) => {
+    const href = a.getAttribute('href');
+    if (href.includes('#') || page(href) !== page(location.pathname)) return;
+    const aim = () => { const id = atTop() ? last : placeNow(); a.setAttribute('href', id ? href + '#' + encodeURIComponent(id) : href); };
+    ['click', 'auxclick', 'contextmenu'].forEach((e) => a.addEventListener(e, aim));
+  });
 })();
 
 /* The chapter menu in the path (teacher 2026-11-08, build.py chapter_crumbs): opening it shows the current chapter in the

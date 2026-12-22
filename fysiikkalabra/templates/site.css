@@ -674,7 +674,7 @@ nav.toc .toc-tools{position:sticky;right:0;flex:none;display:flex;align-items:ce
 nav.toc .toc-tools[hidden]{display:none}
 @media (max-width:1099.98px){nav.toc .toc-tools{right:-16px;margin-right:-16px;padding-right:16px}}   /* covers the bar's own side padding too, so no chip shows beside it */
 @media (min-width:1100px){nav.toc{margin-inline:0;padding-inline:0}}
-article h2,article h3,.stage,.activity{scroll-margin-top:var(--sticky-top)}#sim,#exercises,#exit{scroll-margin-top:var(--sticky-top)}
+article h2,article h3,.stage,.activity{scroll-margin-top:var(--sticky-top)}#sim,#exercises,#exit,#exercises li[id]{scroll-margin-top:var(--sticky-top)}
 
 /* answer check: browser-side only, nothing is stored or sent */
 p.howto{font-size:var(--fs-small);color:var(--ink-2);margin:0 0 .8rem}
