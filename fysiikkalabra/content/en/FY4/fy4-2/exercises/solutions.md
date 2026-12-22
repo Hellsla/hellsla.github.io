@@ -137,7 +137,7 @@ It is not zero, because the velocity changes, and it has no vertical component, 
 **Formula:** The distance is the area under the $(t,v)$ graph: a rectangle $v_1\,t$ with a triangle $\tfrac{1}{2}\,(v_2 - v_1)\,t$ on top. So $\Delta x = v_1\,t + \tfrac{1}{2}\,(v_2 - v_1)\,t$, that is, the average of the velocities times the time
 **Conversions:** The velocities are in $\text{m/s}$ and the time in seconds, so the result comes out in metres. No conversions are needed.
 **Substitution:** $$\begin{aligned} &\Delta x = 2.0\,\text{m/s} \cdot 5.0\,\text{s} \\ &+ \tfrac{1}{2} \cdot 5.0\,\text{m/s} \cdot 5.0\,\text{s} \\ &= 10\,\text{m} + 12.5\,\text{m} \\ &= 22.5\,\text{m} \end{aligned}$$
-**Answer:** $22.5\,\text{m}$, three significant figures, because the values read are exactly on grid lines.
+**Answer:** $22.5\,\text{m} \approx 23\,\text{m}$, two significant figures like the values read from the graph.
 **Reasonableness:** The average velocity is $$\begin{aligned} &(2.0\,\text{m/s} + 7.0\,\text{m/s}) : 2 \\ &= 4.5\,\text{m/s} \end{aligned}$$, and $4.5\,\text{m/s} \cdot 5.0\,\text{s} = 22.5\,\text{m}$. The distance is greater than the $10\,\text{m}$ travelled at the initial velocity and smaller than the $35\,\text{m}$ travelled at the final velocity, as it should be.
 
 ## fy4-2-L1-08
@@ -168,7 +168,7 @@ The depth of the well is therefore about $20\,\text{m}$. The mass is not needed,
 **Formula:** Starting from rest, $x = \tfrac{1}{2}\,a\,t^2$, so $x = k\,t^2$ and the slope of the $(t^2,x)$ line is $k = \tfrac{1}{2}\,a$. So $a = 2k$
 **Conversions:** The slope is in $\text{m} : \text{s}^2 = \text{m/s}^2$, so no conversions are needed.
 **Substitution:** $a = 2 \cdot 0.577\,\text{m/s}^2 \approx 1.15\,\text{m/s}^2$. Check with the end point: $k \approx 2.32\,\text{m} : 4.00\,\text{s}^2 = 0.58\,\text{m/s}^2$, so $a \approx 1.16\,\text{m/s}^2$.
-**Answer:** $1.15\,\text{m/s}^2$, three significant figures like the fitted slope; the scatter of the measurements, however, limits the accuracy to about two significant figures.
+**Answer:** $1.15\,\text{m/s}^2 \approx 1.2\,\text{m/s}^2$, two significant figures, because the scatter of the measurements limits the accuracy.
 **Reasonableness:** According to the fit, the position at $2.0\,\text{s}$ is $\tfrac{1}{2} \cdot 1.15\,\text{m/s}^2 \cdot (2.0\,\text{s})^2 = 2.30\,\text{m}$, close to the measured $2.32\,\text{m}$. The constant term of the line is close to zero, as it should be when the cart starts from the origin.
 
 ## fy4-2-L2-07
@@ -178,7 +178,7 @@ The depth of the well is therefore about $20\,\text{m}$. The mass is not needed,
 The accuracy of a measurement is a different matter from the number of data points: even an accurate single time does not tell how the velocity changes along the way.
 **Model answer:** A better answer is obtained with video analysis. From each frame we get the cart's position and from it the velocity, so the $(t,v)$ graph gets many points, and we can see whether the graph is a straight line.
 
-Two light gates give only one average acceleration, even though the time is measured accurately, so they cannot show whether the acceleration changes. Nor can the acceleration be assumed constant, because that is exactly what is being investigated.
+Two light gates measure only the time between the gates. Even though the time is accurate, it gives only an average velocity, so they cannot show whether the acceleration changes. Nor can the acceleration be assumed constant, because that is exactly what is being investigated.
 
 Light gates are better suited to a situation where constant acceleration is already known and an accurate single value is wanted.
 
@@ -209,7 +209,7 @@ The position of the line among the points shows constant acceleration: the point
 **Formula:** The turning moment from the condition $v = v_0 + a\,t_k = 0$ is $t_k = -\dfrac{v_0}{a}$, and the distance is $s = v_0\,t_k + \tfrac{1}{2}\,a\,t_k^2$, which simplifies to $s = \dfrac{v_0^2}{2\,|a|}$
 **Conversions:** All quantities are in SI units. No conversions are needed.
 **Substitution:** $t_k = \dfrac{2.42\,\text{m/s}}{0.81\,\text{m/s}^2} \approx 2.99\,\text{s}$. The distance is $s = \dfrac{(2.42\,\text{m/s})^2}{2 \cdot 0.81\,\text{m/s}^2} = \dfrac{5.86\,\text{m}^2/\text{s}^2}{1.62\,\text{m/s}^2} \approx 3.61\,\text{m}$. c) The graphs are not drawn in the answer box but described in words below.
-**Answer:** The cart gets about $3.6\,\text{m}$ upwards from the starting point, two significant figures, because the acceleration and the initial velocity have been fitted from scattered data. c) The $(t,a)$ graph is a horizontal line at $a \approx -0.81\,\text{m/s}^2$ for the whole interval, because the acceleration is constant and points down the track also at the turning moment. The $(t,x)$ graph is a downward-opening parabola that starts from the origin, rises steeply at first and flattens, has its peak at $x \approx 3.6\,\text{m}$ at $t \approx 3.0\,\text{s}$ (the tangent is horizontal, because $v = 0$) and falls after that; the cart returns to the starting point at $2\,t_k \approx 6.0\,\text{s}$, so in the range $0 \ldots 5.0\,\text{s}$ the graph is still positive.
+**Answer:** The cart gets about $3.6\,\text{m}$ upwards from the starting point, two significant figures, because the acceleration and the initial velocity have been fitted from scattered data. c) The $(t,a)$ graph is a horizontal line at $a \approx -0.81\,\text{m/s}^2$ for the whole interval, because the acceleration is constant and points down the track also at the turning moment. The $(t,x)$ graph is a downward-opening parabola that starts from the origin, rises steeply at first and flattens, has its peak at $x \approx 3.6\,\text{m}$ at $t \approx 3.0\,\text{s}$ (the tangent is horizontal, because $v = 0$) and falls after that; the cart returns to the starting point at $2\,t_k \approx 6.0\,\text{s}$, so after the start the graph is positive until the end of the data at $4.0\,\text{s}$.
 **Reasonableness:** The average velocity of the ascent is $2.42\,\text{m/s} : 2 = 1.21\,\text{m/s}$, and $1.21\,\text{m/s} \cdot 2.99\,\text{s} \approx 3.6\,\text{m}$. The last velocity of the data, $-0.83\,\text{m/s}$, is close to the value of the fit, $$\begin{aligned} &2.42 - 0.81 \cdot 4.0 \\ &\approx -0.82\,\text{m/s} \end{aligned}$$, and the data includes the turning moment $t \approx 3.0\,\text{s}$ ($v \approx 0$).
 
 The acceleration $0.81\,\text{m/s}^2$ is plausible for a gentle slope: it corresponds to an angle of inclination where $g \sin\alpha \approx 0.81\,\text{m/s}^2$, that is, $\alpha \approx 5\,{}^\circ$.

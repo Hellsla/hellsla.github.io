@@ -133,7 +133,7 @@
 **Kaava:** Matka on $(t,v)$-kuvaajan alle jäävä pinta-ala: suorakulmio $v_1\,t$ ja sen päällä kolmio $\tfrac{1}{2}\,(v_2 - v_1)\,t$. Siis $\Delta x = v_1\,t + \tfrac{1}{2}\,(v_2 - v_1)\,t$, eli nopeuksien keskiarvo kertaa aika
 **Muunnokset:** Nopeudet ovat yksikössä $\text{m/s}$ ja aika sekunteina, joten tulos tulee metreinä. Muunnoksia ei tarvita.
 **Sijoitus:** $$\begin{aligned} &\Delta x = 2{,}0\,\text{m/s} \cdot 5{,}0\,\text{s} \\ &+ \tfrac{1}{2} \cdot 5{,}0\,\text{m/s} \cdot 5{,}0\,\text{s} \\ &= 10\,\text{m} + 12{,}5\,\text{m} \\ &= 22{,}5\,\text{m} \end{aligned}$$
-**Vastaus:** $22{,}5\,\text{m}$, kolme merkitsevää numeroa, koska luetut arvot ovat tarkasti ruudukon viivoilla.
+**Vastaus:** $22{,}5\,\text{m} \approx 23\,\text{m}$, kaksi merkitsevää numeroa kuten kuvaajasta luetuissa arvoissa.
 **Järkevyys:** Keskinopeus on $$\begin{aligned} &(2{,}0\,\text{m/s} + 7{,}0\,\text{m/s}) : 2 \\ &= 4{,}5\,\text{m/s} \end{aligned}$$, ja $4{,}5\,\text{m/s} \cdot 5{,}0\,\text{s} = 22{,}5\,\text{m}$. Matka on suurempi kuin alkunopeudella kuljettu $10\,\text{m}$ ja pienempi kuin loppunopeudella kuljettu $35\,\text{m}$. Näin pitää ollakin.
 
 ## fy4-2-L1-08
@@ -160,13 +160,13 @@
 **Kaava:** Levosta lähtevälle $x = \tfrac{1}{2}\,a\,t^2$, joten $x = k\,t^2$ ja $(t^2,x)$-suoran kulmakerroin on $k = \tfrac{1}{2}\,a$. Siis $a = 2k$
 **Muunnokset:** Kulmakerroin on yksikössä $\text{m} : \text{s}^2 = \text{m/s}^2$, joten muunnoksia ei tarvita.
 **Sijoitus:** $a = 2 \cdot 0{,}577\,\text{m/s}^2 \approx 1{,}15\,\text{m/s}^2$. Tarkistus päätepisteellä: $k \approx 2{,}32\,\text{m} : 4{,}00\,\text{s}^2 = 0{,}58\,\text{m/s}^2$, joten $a \approx 1{,}16\,\text{m/s}^2$.
-**Vastaus:** $1{,}15\,\text{m/s}^2$, kolme merkitsevää numeroa kuten sovitetussa kulmakertoimessa. Mittausten hajonta rajoittaa kuitenkin tarkkuuden noin kahteen merkitsevään numeroon.
+**Vastaus:** $1{,}15\,\text{m/s}^2 \approx 1{,}2\,\text{m/s}^2$, kaksi merkitsevää numeroa, koska mittausten hajonta rajoittaa tarkkuutta.
 **Järkevyys:** Sovituksen mukaan paikka hetkellä $2{,}0\,\text{s}$ on $\tfrac{1}{2} \cdot 1{,}15\,\text{m/s}^2 \cdot (2{,}0\,\text{s})^2 = 2{,}30\,\text{m}$, lähellä mitattua arvoa $2{,}32\,\text{m}$. Suoran vakiotermi on lähellä nollaa. Näin pitääkin olla, kun kärry lähtee origosta.
 
 ## fy4-2-L2-07
 **Kysytty:** kummalla mittaustavalla voidaan parhaiten selvittää, onko kärryn kiihtyvyys koko matkan ajan vakio.
 **Periaate:** Kiihtyvyys on vakio, jos $(t,v)$-kuvaaja on suora. Sen toteamiseen tarvitaan monta mittauspistettä eri hetkiltä, jotta nähdään, pysyykö kulmakerroin samana. Mittauksen tarkkuus on eri asia kuin mittauspisteiden määrä. Tarkkakaan yksittäinen aika ei kerro, miten nopeus muuttuu matkan varrella.
-**Mallivastaus:** Parempi vastaus saadaan videoanalyysilla. Sen jokaisesta kuvasta saadaan kärryn paikka ja siitä nopeus. Siksi $(t,v)$-kuvaajaan tulee monta pistettä, ja nähdään, onko kuvaaja suora. Kaksi valoporttia antaa vain yhden keskimääräisen kiihtyvyyden, vaikka aika mitataan tarkasti. Niillä ei siis voi päätellä, muuttuuko kiihtyvyys.
+**Mallivastaus:** Parempi vastaus saadaan videoanalyysilla. Sen jokaisesta kuvasta saadaan kärryn paikka ja siitä nopeus. Siksi $(t,v)$-kuvaajaan tulee monta pistettä, ja nähdään, onko kuvaaja suora. Kaksi valoporttia mittaa vain ajan porttien välillä. Siitä saadaan vain keskinopeus, vaikka aika on tarkka. Niillä ei siis voi päätellä, muuttuuko kiihtyvyys.
 
 Kiihtyvyyttä ei myöskään voi olettaa vakioksi, koska juuri se tutkitaan. Valoportit sopivat paremmin tilanteeseen, jossa vakiokiihtyvyys jo tiedetään ja halutaan tarkka yksittäinen arvo.
 
@@ -189,7 +189,7 @@ Kiihtyvyyttä ei myöskään voi olettaa vakioksi, koska juuri se tutkitaan. Val
 **Kaava:** Käännöshetki ehdosta $v = v_0 + a\,t_k = 0$ on $t_k = -\dfrac{v_0}{a}$. Etäisyys on $s = v_0\,t_k + \tfrac{1}{2}\,a\,t_k^2$, joka sievenee muotoon $s = \dfrac{v_0^2}{2\,|a|}$
 **Muunnokset:** Kaikki suureet ovat SI-yksiköissä. Muunnoksia ei tarvita.
 **Sijoitus:** $t_k = \dfrac{2{,}42\,\text{m/s}}{0{,}81\,\text{m/s}^2} \approx 2{,}99\,\text{s}$. Etäisyys on $s = \dfrac{(2{,}42\,\text{m/s})^2}{2 \cdot 0{,}81\,\text{m/s}^2} = \dfrac{5{,}86\,\text{m}^2/\text{s}^2}{1{,}62\,\text{m/s}^2} \approx 3{,}61\,\text{m}$. c) Kuvaajia ei piirretä vastauslaatikkoon, vaan ne kerrotaan sanoin alla.
-**Vastaus:** Kärry ehtii noin $3{,}6\,\text{m}$ lähtöpisteestä ylöspäin, kaksi merkitsevää numeroa, koska kiihtyvyys ja alkunopeus on sovitettu hajonneesta aineistosta. c) $(t,a)$-kuvaaja on vaakasuora suora arvossa $a \approx -0{,}81\,\text{m/s}^2$ koko aikavälin ajan. Kiihtyvyys on vakio ja osoittaa alas radalla myös käännöshetkellä. $(t,x)$-kuvaaja on alaspäin aukeava paraabeli, joka lähtee origosta. Se nousee aluksi jyrkästi ja loivenee. Sen huippu on $x \approx 3{,}6\,\text{m}$ hetkellä $t \approx 3{,}0\,\text{s}$ (tangentti on vaakasuora, koska $v = 0$), ja sen jälkeen kuvaaja laskee. Kärry palaa lähtöpisteeseen hetkellä $2\,t_k \approx 6{,}0\,\text{s}$, joten välillä $0 \ldots 5{,}0\,\text{s}$ kuvaaja on vielä positiivinen.
+**Vastaus:** Kärry ehtii noin $3{,}6\,\text{m}$ lähtöpisteestä ylöspäin, kaksi merkitsevää numeroa, koska kiihtyvyys ja alkunopeus on sovitettu hajonneesta aineistosta. c) $(t,a)$-kuvaaja on vaakasuora suora arvossa $a \approx -0{,}81\,\text{m/s}^2$ koko aikavälin ajan. Kiihtyvyys on vakio ja osoittaa alas radalla myös käännöshetkellä. $(t,x)$-kuvaaja on alaspäin aukeava paraabeli, joka lähtee origosta. Se nousee aluksi jyrkästi ja loivenee. Sen huippu on $x \approx 3{,}6\,\text{m}$ hetkellä $t \approx 3{,}0\,\text{s}$ (tangentti on vaakasuora, koska $v = 0$), ja sen jälkeen kuvaaja laskee. Kärry palaa lähtöpisteeseen hetkellä $2\,t_k \approx 6{,}0\,\text{s}$, joten lähdön jälkeen kuvaaja on positiivinen aineiston loppuun eli hetkeen $4{,}0\,\text{s}$ asti.
 **Järkevyys:** Nousun keskinopeus on $2{,}42\,\text{m/s} : 2 = 1{,}21\,\text{m/s}$, ja $1{,}21\,\text{m/s} \cdot 2{,}99\,\text{s} \approx 3{,}6\,\text{m}$. Aineiston viimeinen nopeus $-0{,}83\,\text{m/s}$ on lähellä sovituksen arvoa $$\begin{aligned} &2{,}42 - 0{,}81 \cdot 4{,}0 \\ &\approx -0{,}82\,\text{m/s} \end{aligned}$$. Aineisto sisältää käännöshetken $t \approx 3{,}0\,\text{s}$ ($v \approx 0$). Kiihtyvyys $0{,}81\,\text{m/s}^2$ on uskottava loivalle kaltevuudelle: se vastaa kaltevuuskulmaa, jossa $g \sin\alpha \approx 0{,}81\,\text{m/s}^2$, eli $\alpha \approx 5\,{}^\circ$.
 
 ## fy4-2-L2-08

@@ -247,4 +247,4 @@ Moni ajattelee, että kaksinkertainen nopeus tarkoittaa kaksinkertaista liike-en
 - Liike-energia $E_\text{k} = \tfrac{1}{2}\,m v^2$ on verrannollinen massaan ja nopeuden neliöön. Kaksinkertainen nopeus antaa nelinkertaisen liike-energian.
 - Painovoiman potentiaalienergia $E_\text{p} = m g h$ riippuu korkeudesta nollatason yläpuolella. Nollatason alapuolella se on negatiivinen. Vain sen muutoksella on fysikaalista merkitystä.
 - Potentiaalienergia liittyy konservatiiviseen voimaan, kuten painovoimaan tai jousivoimaan. Konservatiivinen voima palauttaa energian liike-energiaksi, ja sen energia riippuu vain paikasta, ei reitistä. Kitka ja ilmanvastus eivät ole konservatiivisia.
-- Mekaaninen energia on $E_\text{mek} = E_\text{k} + E_\text{p}$. Se pysyy samana, kun kitkaa ja ilmanvastusta ei ole ja vain paino tai jousivoima tekee työtä. Kitka ja ilmanvastus muuttavat osan siitä sisäenergiaksi.
+- Mekaaninen energia on $E_\text{mek} = E_\text{k} + E_\text{p}$. Se pysyy samana, kun kitkaa ja ilmanvastusta ei ole. Lisäksi muut voimat kuin paino ja jousivoima eivät saa tehdä työtä. Kitka ja ilmanvastus muuttavat osan siitä sisäenergiaksi.

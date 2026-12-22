@@ -1,6 +1,6 @@
 # FY4: tekstiehdotukset (luonnos, odottaa opettajaa)
 
-Ehdotuksia ei ole vielä viety sisältöön, eikä niitä ole katselmoitu. Polut ovat hakemiston `fysiikkalabra/` alla. Tiedostot: `content/{fi,fi-easy,en}/FY4/…`. Huomiot tulivat fy4-2:n tehtäväsarjan lukemisesta; C15 ja A4 ovat korjauslistan (B 557) sanamuotoja. Yksikään ehdotus ei muuta kuvaa, joten ennen–jälkeen-kuvia ei ole. `lessons/FY4/fy4-2/answers.py`:n arvot pysyvät (L1-07: 22,5; L2-06: 1,154 → 1,15); vain L1-07:n `tolerance` muuttuu.
+Ehdotukset on viety luonnos-PR:ään (#1755) vastausta odotettaessa; niitä ei ole vielä hyväksytty eikä katselmoitu. Polut ovat hakemiston `fysiikkalabra/` alla. Tiedostot: `content/{fi,fi-easy,en}/FY4/…`. Huomiot tulivat fy4-2:n tehtäväsarjan lukemisesta; C15 ja A4 ovat korjauslistan (B 557) sanamuotoja. Yksikään ehdotus ei muuta kuvaa, joten ennen–jälkeen-kuvia ei ole. `lessons/FY4/fy4-2/answers.py`:n arvot pysyvät (L1-07: 22,5; L2-06: 1,154 → 1,15); vain L1-07:n `tolerance` muuttuu.
 
 ## 1. L1-09: Jupiterilla ei ole kiinteää pintaa
 `content/*/FY4/fy4-2/exercises/exercises.json`, tehtävä `fy4-2-L1-09`, ensimmäinen virke. Vain tehtävänanto; ratkaisu ja MAFY-arvo (24,79 m/s²) ennallaan.
@@ -56,8 +56,8 @@ Aineisto päättyy 4,0 s:iin, tehtävä pyytää kuvaajat 5,0 s:iin.
 
 | kieli | nyt | ehdotus |
 |---|---|---|
-| fi, fi-easy | joten välillä $0 \ldots 5{,}0\,\text{s}$ kuvaaja on vielä positiivinen. | joten koko välillä $0 \ldots 4{,}0\,\text{s}$ kuvaaja on positiivinen. |
-| en | so in the range $0 \ldots 5.0\,\text{s}$ the graph is still positive. | so the graph is positive over the whole range $0 \ldots 4.0\,\text{s}$. |
+| fi, fi-easy | joten välillä $0 \ldots 5{,}0\,\text{s}$ kuvaaja on vielä positiivinen. | joten lähdön jälkeen kuvaaja on positiivinen aineiston loppuun eli hetkeen $4{,}0\,\text{s}$ asti. |
+| en | so in the range $0 \ldots 5.0\,\text{s}$ the graph is still positive. | so after the start the graph is positive until the end of the data at $4.0\,\text{s}$. |
 
 ## 6. C15: fy4-7, yhteenvedon lause
 `content/*/FY4/fy4-7/lesson.md` (fi 250, fi-easy 250, en 248). "Vain paino tai jousivoima" voi kuulostaa siltä, että vain toinen saa tehdä työtä. Fysiikka sallii molemmat yhtä aikaa (kumpikin on konservatiivinen). Pelkkä "vain paino ja jousivoima" voisi puolestaan kuulostaa siltä, että molemmat tarvitaan, joten ehdotus sanotaan kieltona.
