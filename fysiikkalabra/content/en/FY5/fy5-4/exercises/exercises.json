@@ -351,7 +351,7 @@
       "tolerance": 0.02,
       "fbd": "equations",
       "mistakes": [
-        {"value": 8.839, "feedback": "The frequency is the number of revolutions per second. How long is one revolution?"},
+        {"value": 8.839, "feedback": "The frequency is the number of revolutions per second. What distance does the puck travel in one revolution?"},
         {"value": 7.071, "feedback": "This is the speed along the path. The frequency is asked for."}
       ]
     },

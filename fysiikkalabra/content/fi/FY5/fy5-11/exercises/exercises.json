@@ -131,7 +131,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 1.5, "feedback": "Rintama ei kulje pitkin seinää. Piirrä, kuinka pitkän matkan rintaman pitää vielä edetä."},
-        {"value": 1.299, "feedback": "Tarkista kulma kuvasta: mikä kolmion sivu on rintaman vielä kuljettava matka?"}
+        {"value": 1.299, "feedback": "Piirrä kuva ja tarkista kulma: mikä kolmion sivu on rintaman vielä kuljettava matka?"}
       ]
     },
     {

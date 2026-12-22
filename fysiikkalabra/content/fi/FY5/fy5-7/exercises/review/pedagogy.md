@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: a002f3cf50e9829c
+CONTENT-HASH: ea023c3e81eb4254
 
 ## Blocking
 none
 
 ## Polish
-- content/fi/FY5/fy5-7/exercises/exercises.json:355 — negated clause needs the partitive — "puolta amplitudia ei saavuteta".
-- content/fi/FY5/fy5-7/exercises/exercises.json:99 — unclear question — "Tarkista yksiköistä, tuleeko laskustasi sekunteja."
-- content/fi/FY5/fy5-7/exercises/exercises.json:201 — "yhden liikkeen" may mean only up or only down — "yhden edestakaisen liikkeen".
+none
 
 ## Checked
-- Scope narrowed by the coordinator: only the `mistakes` hints added against origin/claude/5d-fy5 were judged; the other changes in the packet's diff were not reviewed here (another session).
-- Each added hint read against its task text and the wrong value: the likely error behind the number matches what the hint says.
-- Hints guide towards the error without stating the correct number.
-- Finnish clarity and correctness of the added hints.
+- Scope narrowed by the coordinator: only the changed `mistakes` hint (diff against HEAD) was judged; no captures.
+- fy5-7-L3-01, value 0.15 (T/8): the hint now says that rising to half the amplitude does not take half a quarter period; this names the linear-motion error exactly.
+- Meaning is unchanged, the case forms are now correct, and the answer is not stated.

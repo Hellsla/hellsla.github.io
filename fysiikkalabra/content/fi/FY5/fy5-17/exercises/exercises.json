@@ -190,7 +190,7 @@
       "unit": "kHz",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 7.7, "feedback": "Tarkista, minkä matkan ääni kulkee mitatussa ajassa: vain menomatkan vai myös paluun?"}
+        {"value": 7.7, "feedback": "Tarkista, minkä matkan ääni kulkee ennen seuraavaa pulssia: vain menomatkan vai myös paluun?"}
       ]
     },
     {

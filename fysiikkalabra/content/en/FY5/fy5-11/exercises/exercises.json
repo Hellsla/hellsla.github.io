@@ -131,7 +131,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 1.5, "feedback": "The wavefront does not travel along the wall. Draw how far it still has to advance."},
-        {"value": 1.299, "feedback": "Check the angle in a picture: which side of the triangle is the distance the front still has to go?"}
+        {"value": 1.299, "feedback": "Draw a picture and check the angle: which side of the triangle is the distance the front still has to go?"}
       ]
     },
     {

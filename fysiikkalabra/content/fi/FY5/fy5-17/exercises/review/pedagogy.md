@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: dbe464f85bfe6475
+CONTENT-HASH: 55e3bab13e44e195
 
 ## Blocking
-(none)
+none
 
 ## Polish
-1. content/fi/FY5/fy5-17/exercises/exercises.json:193 — "mitatussa ajassa" does not fit: nothing is measured in this task, only a depth is given — "Tarkista, minkä matkan pulssi kulkee ennen seuraavaa pulssia: vain menomatkan vai myös paluun?"
+none
 
 ## Checked
-- Only the added `mistakes` hints were judged (diff against origin/claude/5d-fy5); other changes in the packet diff are reviewed by another session.
-- All added hints read with their task and answer: values checked against typical slips (one-way echo, missing square root, resolution factor, S-wave time, speed proportional to depth).
-- Each hint points to the error without stating the answer; no captures needed.
+- Scope narrowed by the coordinator: only the changed `mistakes` hint (diff against HEAD) was judged; no captures.
+- fy5-17-L2-03, value 7.7 (one-way distance): "ennen seuraavaa pulssia" matches the task, where nothing is measured, and still points to the round trip.
+- The hint does not state the answer; Finnish is correct.

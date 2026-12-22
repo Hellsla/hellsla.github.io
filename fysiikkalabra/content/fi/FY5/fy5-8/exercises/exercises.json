@@ -136,7 +136,7 @@
       "unit": "J",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.48, "feedback": "Voima kasvaa venytyksen aikana nollasta. Mikä on energia kuvaajan pinta-alana?"}
+        {"value": 0.48, "feedback": "Voima kasvaa venytyksen aikana nollasta. Piirrä voima venymän funktiona: mikä pinta-ala kuvaa energiaa?"}
       ]
     },
     {

@@ -382,7 +382,7 @@
    "tolerance": 0.02,
    "mistakes": [
     {"value": 3.076, "feedback": "Ketju liikuttaa molempia rattaita samalla nopeudella. Kumpi ratas pyörii useammin?"},
-    {"value": 7.691, "feedback": "Takapyörä ei pyöri yhtä usein kuin eturatas. Ota huomioon rattaiden säteet."}
+    {"value": 7.691, "feedback": "Takapyörä ei pyöri samalla taajuudella kuin eturatas. Ota huomioon rattaiden säteet."}
    ]
   },
   {

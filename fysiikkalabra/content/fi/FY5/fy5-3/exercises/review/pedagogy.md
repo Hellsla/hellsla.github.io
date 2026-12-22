@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: dec59efb65d999df
+CONTENT-HASH: bbcef600a8368b7a
 
 ## Blocking
 none
@@ -8,7 +8,6 @@ none
 none
 
 ## Checked
-- Scope narrowed by the coordinator: only the `mistakes` hints added against origin/claude/5d-fy5 were judged; the other changes in the packet's diff were not reviewed here (another session).
-- Each added hint read against its task text and the wrong value: the likely error behind the number matches what the hint says.
-- Hints guide towards the error without stating the correct number.
-- Finnish clarity and correctness of the added hints.
+- Scope narrowed by the coordinator: only the changed `mistakes` hint (diff against HEAD) was judged; no captures.
+- fy5-3-L3-03, value 7.691: "samalla taajuudella" keeps the meaning, uses the physics term and matches the error (front sprocket frequency used for the rear wheel).
+- The hint does not state the answer; Finnish is correct.

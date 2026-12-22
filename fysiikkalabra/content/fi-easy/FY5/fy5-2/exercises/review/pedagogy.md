@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 7519b217ae856f60
+CONTENT-HASH: 02d470c4b28437da
 
 ## Blocking
 (none)
 
 ## Polish
-- content/fi-easy/FY5/fy5-2/exercises/exercises.json:11,22,33,100 — "alkuarvo" tarkoittaa fysiikassa lähtötilanteen arvoa; fi sanoo "lähtöarvo" — "kuin tehtävässä annettu arvo"
-- content/fi-easy/FY5/fy5-2/exercises/exercises.json:45 — "kannattaa useampi tuki" voi lukea merkityksessä "on kannattavaa" — "Lankku on useamman kuin yhden tuen varassa."
+(none)
 
 ## Checked
-- Only the added `mistakes` hints were judged (22 added, against origin/claude/5d-fy5); other changes in the diff are reviewed by another session.
-- Each hint against the task and its wrong value: it points to the error without giving the answer.
-- Each hint against the fi hint: same meaning except as listed above. No screenshots, as instructed.
+- Only the `mistakes` hint wording changed since the last hint review (git diff HEAD, line 137) was judged; teacher-approved text.
+- L2-02 (327 N = väärä momenttipiste): kysymys ohjaa tarkistamaan, kumpaa päätä lähempänä henkilö on, eikä anna vastausta.
+- No screenshots, as instructed.

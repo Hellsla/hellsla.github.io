@@ -134,7 +134,7 @@
       "unit": "N",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 327, "feedback": "Tarkista momenttipiste. Henkilö on lähempänä toista päätä. Kumpi pää kantaa enemmän?"},
+        {"value": 327, "feedback": "Tarkista momenttipiste. Kumpaa päätä lähempänä henkilö seisoo? Kumpi pää kantaa enemmän?"},
         {"value": 457.8, "feedback": "Myös lankulla on paino. Lisää sen momentti."}
       ]
     },

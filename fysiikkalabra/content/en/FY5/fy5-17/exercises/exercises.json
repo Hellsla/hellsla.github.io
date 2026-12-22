@@ -190,7 +190,7 @@
       "unit": "kHz",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 7.7, "feedback": "Check what distance the sound travels in the measured time: only the way there, or the way back too?"}
+        {"value": 7.7, "feedback": "Check what distance the sound travels before the next pulse: only the way there, or the way back too?"}
       ]
     },
     {

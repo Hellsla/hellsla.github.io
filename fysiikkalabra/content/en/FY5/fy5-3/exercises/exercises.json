@@ -382,7 +382,7 @@
    "tolerance": 0.02,
    "mistakes": [
     {"value": 3.076, "feedback": "The chain moves both sprockets at the same rim speed. Which sprocket turns more often?"},
-    {"value": 7.691, "feedback": "The rear wheel does not turn as often as the front sprocket. Take the radii of the sprockets into account."}
+    {"value": 7.691, "feedback": "The rear wheel does not turn at the same rotation frequency as the front sprocket. Take the radii of the sprockets into account."}
    ]
   },
   {

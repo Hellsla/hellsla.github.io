@@ -352,7 +352,7 @@
       "unit": "s",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.15, "feedback": "Liike ei ole tasaista, joten puoli amplitudia ei saavuteta puolessa neljännesjaksosta. Käytä sinimallia."}
+        {"value": 0.15, "feedback": "Liike ei ole tasaista, joten puolen amplitudin korkeudelle nouseminen ei kestä puolta neljännesjaksoa. Käytä sinimallia."}
       ]
     },
     {

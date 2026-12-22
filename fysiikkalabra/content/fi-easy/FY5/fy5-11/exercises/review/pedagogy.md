@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 937bc8c007e12a37
+CONTENT-HASH: 9c2b8a137e15a77b
 
 ## Blocking
 (none)
@@ -8,6 +8,6 @@ CONTENT-HASH: 937bc8c007e12a37
 (none)
 
 ## Checked
-- Only the added `mistakes` hints were judged (14 added, against origin/claude/5d-fy5); other changes in the diff are reviewed by another session.
-- Each hint against the task and its wrong value: it points to the error without giving the answer.
-- Each hint against the fi hint: same meaning. No screenshots, as instructed.
+- Only the `mistakes` hint wording changed since the last hint review (git diff HEAD, line 134) was judged; teacher-approved text.
+- L2-01 (1,30 s = cos 30° sinin tilalla): kuvan piirtäminen ja kolmion sivu ohjaavat virheeseen ilman vastausta.
+- No screenshots, as instructed.

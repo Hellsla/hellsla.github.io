@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 82407bd5b2993f3f
+CONTENT-HASH: f26ea4dfb13a2902
 
 ## Blocking
-(none)
+none
 
 ## Polish
-1. content/fi/FY5/fy5-11/exercises/exercises.json:134 — "Tarkista kulma kuvasta" refers to a picture the task does not have, so a student looks for a missing figure — "Piirrä kuva ja tarkista kulma: mikä kolmion sivu on rintaman vielä kuljettava matka?"
-2. content/fi/FY5/fy5-11/exercises/exercises.json:157 — "Miten etäisyydet lasketaan yhteen?" already says to add — "Seinät ovat eri puolilla sinua. Miten seinien väli muodostuu kahdesta etäisyydestä?"
+none
 
 ## Checked
-- Only the added `mistakes` hints were judged (diff against origin/claude/5d-fy5); other changes in the packet diff are reviewed by another session.
-- All added hints read with their task and answer: values checked against typical slips (angle from surface, one-way/two-way echo, sin/cos, subtraction of distances, squares read as cm).
-- Each hint points to the error without stating the answer; no captures needed.
+- Scope narrowed by the coordinator: only the changed `mistakes` hint (diff against HEAD) was judged; no captures.
+- fy5-11-L2-01, value 1.299 (cosine instead of sine): the hint now asks the student to draw the picture, so it no longer refers to a missing figure.
+- It points to the triangle side without stating it; Finnish is correct.

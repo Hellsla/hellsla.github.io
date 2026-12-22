@@ -9,8 +9,8 @@
       "unit": "h",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 4, "feedback": "Every $3\\,\\text{dB}$ increase halves the allowed time. How many such steps are there between the levels?"},
-        {"value": 7.473, "feedback": "Every $3\\,\\text{dB}$ increase halves the allowed time. How many such steps are there between the levels?"}
+        {"value": 4, "feedback": "Every $3\\,\\text{dB}$ increase halves the reference time. How many such steps are there between the levels?"},
+        {"value": 7.473, "feedback": "Every $3\\,\\text{dB}$ increase halves the reference time. How many such steps are there between the levels?"}
       ]
     },
     {

@@ -136,7 +136,7 @@
       "unit": "J",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.48, "feedback": "The force grows from zero while stretching. What is the energy as an area under the graph?"}
+        {"value": 0.48, "feedback": "The force grows from zero while stretching. Sketch the force against the extension: which area gives the energy?"}
       ]
     },
     {

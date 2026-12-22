@@ -310,7 +310,7 @@
       "unit": "Nm",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 87.5, "feedback": "Voima on pystysuora, mutta kampi on vinossa. Mikä on voiman varsi? Se on kohtisuora etäisyys akselista voiman suoraan."}
+        {"value": 87.5, "feedback": "Voima on pystysuora, mutta kampi on vinossa. Mikä on voiman varsi? Se on akselin kohtisuora etäisyys voiman vaikutussuorasta."}
       ]
     },
     {

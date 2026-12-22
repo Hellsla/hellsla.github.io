@@ -351,7 +351,7 @@
       "tolerance": 0.02,
       "fbd": "equations",
       "mistakes": [
-        {"value": 8.839, "feedback": "Pyörimistaajuus kertoo, montako kierrosta tehdään sekunnissa. Kuinka pitkä yksi kierros on?"},
+        {"value": 8.839, "feedback": "Pyörimistaajuus kertoo, montako kierrosta tehdään sekunnissa. Kuinka pitkä matka on yksi kierros?"},
         {"value": 7.071, "feedback": "Tämä on ratanopeus. Kysytään pyörimistaajuutta."}
       ]
     },

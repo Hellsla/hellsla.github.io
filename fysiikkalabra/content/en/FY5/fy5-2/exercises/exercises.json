@@ -134,7 +134,7 @@
       "unit": "N",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 327, "feedback": "Check the pivot: the person is closer to one end. Which end carries more?"},
+        {"value": 327, "feedback": "Check the pivot: which end is the person closer to? Which end carries more?"},
         {"value": 457.8, "feedback": "The plank has a weight too. Add its moment."}
       ]
     },

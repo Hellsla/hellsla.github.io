@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5fea69f54938d702
+CONTENT-HASH: 86df8a968fa4900f
 
 ## Blocking
 (none)
@@ -8,6 +8,6 @@ CONTENT-HASH: 5fea69f54938d702
 (none)
 
 ## Checked
-- Only the added `mistakes` hints were judged (13 added, against origin/claude/5d-fy5); other changes in the diff are reviewed by another session.
-- Each hint against the task and its wrong value: it points to the error without giving the answer.
-- Each hint against the fi hint: same meaning. No screenshots, as instructed.
+- Only the `mistakes` hint wording changed since the last hint review (git diff HEAD, line 12) was judged; teacher-approved text.
+- Rivit 12–13 (4 ja 7,473): "vertailuaika" on sama termi kuin tehtäväsarjassa ja ratkaisuissa; "sallittu aika" olisi ollut harhaanjohtava.
+- No screenshots, as instructed.

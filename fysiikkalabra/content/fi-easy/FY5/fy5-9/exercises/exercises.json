@@ -33,7 +33,7 @@
       "unit": "Hz",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 20, "feedback": "Tämä on kulmataajuus. Taajuus kertoo, montako värähdystä tapahtuu sekunnissa."},
+        {"value": 20, "feedback": "Tarkista taajuuden kaava. Yksi tekijä puuttuu."},
         {"value": 0.3142, "feedback": "Tämä on jaksonaika. Kysytään taajuutta."}
       ]
     },

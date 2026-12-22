@@ -1,13 +1,13 @@
-VERDICT: FAIL
-CONTENT-HASH: 2ebde28e8ce59e14
+VERDICT: PASS
+CONTENT-HASH: e6e85d444bde91f8
 
 ## Blocking
-- content/fi-easy/FY5/fy5-1/exercises/exercises.json:313 — L3-01: "etäisyys akselista voiman suoraan" on virheellinen termi; "vaikutussuora" katosi, ja lauseen voi lukea etäisyydeksi voimaan eli vaikutuskohtaan (juuri virhe 87,5) — "Se on akselin kohtisuora etäisyys voiman vaikutussuorasta."
+(none)
 
 ## Polish
-- content/fi-easy/FY5/fy5-1/exercises/exercises.json:324 — "alkuarvo" tarkoittaa fysiikassa lähtötilanteen arvoa; fi sanoo "lähtöarvo" — "kuin tehtävässä annettu arvo"
+(none)
 
 ## Checked
-- Only the added `mistakes` hints were judged (12 added, against origin/claude/5d-fy5); other changes in the diff are reviewed by another session.
-- Each hint against the task and its wrong value: it points to the error without giving the answer.
-- Each hint against the fi hint: same meaning except as listed above. No screenshots, as instructed.
+- Only the `mistakes` hint wording changed since the last hint review (git diff HEAD, line 313) was judged; teacher-approved text.
+- L3-01 (87,5 = 500 N · 0,175 m): termi "vaikutussuora" on takaisin ja varsi määritelty oikein; edellinen Blocking on korjattu.
+- No screenshots, as instructed.

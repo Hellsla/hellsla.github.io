@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d58eee731857fdac
+CONTENT-HASH: 11ce1ff10ce3e13b
 
 ## Blocking
 (none)
@@ -8,6 +8,6 @@ CONTENT-HASH: d58eee731857fdac
 (none)
 
 ## Checked
-- Only the added `mistakes` hints were judged (24 added, against origin/claude/5d-fy5); other changes in the diff are reviewed by another session.
-- Each hint against the task and its wrong value: it points to the error without giving the answer.
-- Each hint against the fi hint: same meaning. No screenshots, as instructed.
+- Only the `mistakes` hint wording changed since the last hint review (git diff HEAD, line 354) was judged; teacher-approved text.
+- L3-02 (8,84 = v/r): kysymys yhden kierroksen pituudesta ohjaa puuttuvaan tekijään 2π ilman vastausta.
+- No screenshots, as instructed.

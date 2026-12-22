@@ -352,7 +352,7 @@
       "unit": "s",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.15, "feedback": "The motion is not uniform, so half the amplitude is not reached in half a quarter period. Use the sine model."}
+        {"value": 0.15, "feedback": "The motion is not uniform, so reaching half the amplitude does not take half of a quarter period. Use the sine model."}
       ]
     },
     {

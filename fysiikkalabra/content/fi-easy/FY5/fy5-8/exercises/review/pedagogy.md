@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 08f9d8b5c401cd39
+CONTENT-HASH: 1ad7e3e2b6edcf3a
 
 ## Blocking
 (none)
 
 ## Polish
-- content/fi-easy/FY5/fy5-8/exercises/exercises.json:139 — "energia kuvaajan alle jäävänä pinta-alana" on raskas — "Energia on kuvaajan alle jäävä pinta-ala. Minkä muotoinen se on?"
+(none)
 
 ## Checked
-- Only the added `mistakes` hints were judged (20 added, against origin/claude/5d-fy5); other changes in the diff are reviewed by another session.
-- Each hint against the task and its wrong value: it points to the error without giving the answer.
-- Each hint against the fi hint: same meaning except as listed above. No screenshots, as instructed.
+- Only the `mistakes` hint wording changed since the last hint review (git diff HEAD, line 139) was judged; teacher-approved text.
+- L2-01 (0,48 J = F·x): kuvaaja ja pinta-ala korjaavat virheen; sama periaate kuin ratkaisussa.
+- No screenshots, as instructed.

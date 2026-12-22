@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d632956721d6bb83
+CONTENT-HASH: d234fc060d113aa2
 
 ## Blocking
 (none)
@@ -8,6 +8,6 @@ CONTENT-HASH: d632956721d6bb83
 (none)
 
 ## Checked
-- Only the added `mistakes` hints were judged (20 added, against origin/claude/5d-fy5); other changes in the diff are reviewed by another session.
-- Each hint against the task and its wrong value: it points to the error without giving the answer.
-- Each hint against the fi hint: same meaning. No screenshots, as instructed.
+- Only the `mistakes` hint wording changed since the last hint review (git diff HEAD, line 385) was judged; teacher-approved text.
+- L3-03 (7,69 km/h = eturattaan taajuus takapyörälle): "samalla taajuudella" on täsmällinen ja nimeää virheen.
+- No screenshots, as instructed.

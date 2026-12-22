@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: ffe63794957bee9d
+CONTENT-HASH: a9da56c4fba6cb7f
 
 ## Blocking
-(none)
+none
 
 ## Polish
-1. content/fi/FY5/fy5-16/exercises/exercises.json:168 — "mikä kerroin tasoerossa on" is slightly unclear — "Tarkista, mikä kerroin on kaavassa, jolla tasoero lasketaan etäisyyksistä."
+none
 
 ## Checked
-- Only the added `mistakes` hints were judged (diff against origin/claude/5d-fy5); other changes in the packet diff are reviewed by another session.
-- All added hints read with their task and answer: values checked against typical slips (3 dB steps, dB averaged or added, attenuation forgotten or added, time scaling).
-- Each hint points to the error without stating the answer; no captures needed.
+- Scope narrowed by the coordinator: only the two changed `mistakes` hints (diff against HEAD) were judged; no captures.
+- fy5-16-L1-01, values 4 and 7.473: "vertailuajan" is the lesson's term (Kaava: Melualtistuksen vertailuaika) and is more precise than "sallitun ajan".
+- Both hints still address the step-counting error without stating the answer; Finnish is correct.

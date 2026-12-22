@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: d9e47fead5685e50
+CONTENT-HASH: 2cdb97442194a395
 
 ## Blocking
 none
 
 ## Polish
-- content/fi/FY5/fy5-2/exercises/exercises.json:137 — "lähempänä toista päätä" can read as "nearer the other (not asked) end" — "Kumpaa päätä lähempänä henkilö seisoo? Kumpi pää kantaa enemmän?"
-- content/fi/FY5/fy5-2/exercises/exercises.json:11 — "lähtöarvo" does not say which quantity to compare with — name it (e.g. "kuin käden voima").
+none
 
 ## Checked
-- Scope narrowed by the coordinator: only the `mistakes` hints added against origin/claude/5d-fy5 were judged; the other changes in the packet's diff were not reviewed here (another session).
-- Each added hint read against its task text and the wrong value: the likely error behind the number matches what the hint says.
-- Hints guide towards the error without stating the correct number.
-- Finnish clarity and correctness of the added hints.
+- Scope narrowed by the coordinator: only the changed `mistakes` hint (diff against HEAD) was judged; no captures.
+- fy5-2-L2-02, value 327: the hint now asks which end the person stands nearer to and which end carries more; meaning is unambiguous and matches the lever-arm mix-up behind the number.
+- The hint does not state the answer; Finnish is correct.

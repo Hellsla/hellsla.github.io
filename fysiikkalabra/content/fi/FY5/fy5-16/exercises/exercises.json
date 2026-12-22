@@ -9,8 +9,8 @@
       "unit": "h",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 4, "feedback": "Jokainen $3\\,\\text{dB}$:n lisäys puolittaa sallitun ajan. Kuinka monta tällaista askelta tasojen välillä on?"},
-        {"value": 7.473, "feedback": "Jokainen $3\\,\\text{dB}$:n lisäys puolittaa sallitun ajan. Kuinka monta tällaista askelta tasojen välillä on?"}
+        {"value": 4, "feedback": "Jokainen $3\\,\\text{dB}$:n lisäys puolittaa vertailuajan. Kuinka monta tällaista askelta tasojen välillä on?"},
+        {"value": 7.473, "feedback": "Jokainen $3\\,\\text{dB}$:n lisäys puolittaa vertailuajan. Kuinka monta tällaista askelta tasojen välillä on?"}
       ]
     },
     {

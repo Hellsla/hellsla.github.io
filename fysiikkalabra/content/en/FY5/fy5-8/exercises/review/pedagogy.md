@@ -1,12 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: e3fabf253420fadc
+CONTENT-HASH: 4b56a3526981f59b
 
 ## Blocking
 
 ## Polish
-- content/en/FY5/fy5-8/exercises/exercises.json:347-349 — hints say "cart", the exercise says "trolley" — use "trolley"
 
 ## Checked
-- Only the 20 added `mistakes` hints (against origin/claude/5d-fy5) were judged; other changes in the packet diff are reviewed by another session and were not reviewed here.
-- Each wrong value traced to a plausible error; the hint points to what to check without giving the answer.
-- English clarity and same meaning as the Finnish hint, except as listed above.
+- Scope narrowed by the coordinator: only the reworded `mistakes` hint(s) (`git diff HEAD`, teacher-approved texts) were judged; no screenshots.
+- L2-01 (0.48): a force-extension sketch and its area target the missing factor 1/2 without giving it.

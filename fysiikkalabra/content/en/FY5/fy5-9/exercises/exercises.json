@@ -33,7 +33,7 @@
       "unit": "Hz",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 20, "feedback": "This is the angular frequency. The frequency tells how many oscillations happen in a second."},
+        {"value": 20, "feedback": "Check the formula for the frequency: one factor is missing."},
         {"value": 0.3142, "feedback": "This is the period. The frequency is asked for."}
       ]
     },
