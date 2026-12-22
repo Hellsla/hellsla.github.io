@@ -52,7 +52,7 @@ The plasma would be lost far too fast to be held long enough, so a reactor would
 
 ## How Thomson scattering works {Thomson}
 
-When laser light passes through a plasma, a tiny fraction of it is scattered sideways by the free electrons. This is **Thomson scattering**. An electron that moves towards the detector scatters the light with a slightly shorter wavelength, and one that moves away with a slightly longer wavelength, because of the **Doppler effect**. In a plasma the electrons move in all directions at random, so the scattered light is spread over a range of wavelengths around the laser's own wavelength, $694\ \text{nm}$ for a ruby laser.
+When laser light passes through a plasma, a tiny fraction of it is scattered sideways by the free electrons. This is **Thomson scattering**. An electron that moves towards the detector scatters the light with a slightly shorter wavelength (if it does not also move along the laser beam), and one that moves away with a slightly longer wavelength, because of the **Doppler effect**. In a plasma the electrons move in all directions at random, so the scattered light is spread over a range of wavelengths around the laser's own wavelength, $694\ \text{nm}$ for a ruby laser.
 
 ```pysahdy
 An electron moves towards the detector. Does it scatter the laser light with a shorter or a longer wavelength?

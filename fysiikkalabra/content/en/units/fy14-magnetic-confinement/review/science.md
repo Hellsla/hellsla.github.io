@@ -1,6 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 0fb5ed28dd755d9a
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: ac131b526c6a1993
 
-1. Blocking: none
-2. Checked: Box 1 (after the direction figure): proton along a field line, F = |q|vB sin(alpha) with alpha = 0 gives zero; formula and alpha defined in the Lorentz section above, which also states 'a charge that moves along the field feels no force'. Box 2 (after the mirror figure): v_parallel shrinks because the magnetic force does no work (stated in the Lorentz section, line 17), so kinetic energy is constant and the growing circling part leaves less for v_parallel; matches the mirror paragraph, correct at this level, one answer. The added blank line before the latex fence is harmless. Fences well formed. Polish: none.
+## Blocking
+None. The item of the previous report is resolved.
+1. Figure `mirror`, velocity arrow: unit.md now says before the figure that "the velocity is drawn turned into the plane of the page, so that both of its parts can be seen". This is fix (a) of the previous report. At the particle's place, the lowest point of the helix, the real $v_\perp$ is perpendicular to the page; turning it about the field direction keeps $v_\parallel$, the size of $v_\perp$ and theta. So the condition of the drawing is stated, and the sentence is true.
+
+## Polish
+- The sentence stands two paragraphs and a formula above the figure, and between "the particle turns back" and "The condition for this", so "this" no longer follows its referent. Directly above or below the figure would be better. The figure's aria-label does not say it.
+- "Pushes the particles towards the centre ... It does not" holds for one particle only (audit B14, open).
+
+## Checked
+- Recheck of the uncommitted fix in unit.md, against the bitmap and the label coordinates; the figure itself has not changed. The rest of the delta since f811d9ee was judged in the previous report and has not changed.
+- Theta is drawn between the velocity and the field direction, 55 degrees; 55 > 30 degrees, so the particle is reflected, as drawn.
+- The new sentence does not contradict "the force is perpendicular to the velocity" or the helix paragraph.
+- The rendered page was not opened.
