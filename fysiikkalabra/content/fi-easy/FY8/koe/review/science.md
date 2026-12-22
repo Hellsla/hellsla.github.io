@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 85a6877ac84f8ac0
+CONTENT-HASH: 9b70382a34609de6
 
 ## Blocking
 None.
@@ -9,6 +9,7 @@ None.
 - k5 b (C, fair simplification): "absorboi vain fotoneja, joiden energia on täsmälleen sama kuin kahden energiatason erotus" leaves out ionisation, which part c uses (a photon above the ionisation energy is also absorbed). It does not change the answer, because visible photons ($1{,}8$–$3{,}1\,\text{eV}$) can do neither. The Finnish original says the same.
 
 ## Checked
+- Delta (B 538) from 85a6877ac84f8ac0; earlier checks stand. The k6 d "Hyväksytään myös" line now accepts $30\text{–}33\,\text{mm}$ only when it follows from the own $\mu$. That matches part c's accepted $\mu$ ($0.1137 \pm 5\,\%$ gives $29.9$–$33.1\,\text{mm}$, recomputed). The model answer (about $32\,\text{mm}$) is unchanged. The earlier k6 d polish item is resolved.
 - **Delta (B 536) from 72d14eb6f650520b; earlier checks stand.** Recomputed from the table: $\mu = 0.1137\,\text{mm}^{-1}$, $d = 31.4\,\text{mm}$.
   - k6 d, $30$–$33\,\text{mm}$: this is the spread that part c's accepted $\mu$ ($0.1137 \pm 5\,\%$) gives, $29.9$–$33.1\,\text{mm}$. With the best-fit $\mu$ the yearly dose is $1.17\,\text{mSv}$ at $30\,\text{mm}$ (over the limit), $0.94$ at $32$ and $0.84$ at $33$.
   - k6 d equation detail: $(\dot{H}_0/9)e^{-\mu d}$ and the solved $d$ are right and match the solution.

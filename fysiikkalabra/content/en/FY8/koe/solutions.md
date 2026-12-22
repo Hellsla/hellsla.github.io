@@ -535,7 +535,7 @@ The model assumes a narrow beam of radiation of one energy; real radiation also 
 
 ### Hyväksytään myös
 - In part b the net pulse rate as a function of the thickness (directly, no logarithm) and an exponential curve fitted to it (for example with a spreadsheet); then $\mu$ is obtained from the exponent of the fit.
-- In part d the result $30\text{–}33\,\text{mm}$.
+- In part d a calculated result of $30\text{–}33\,\text{mm}$, when it follows from the student's own value of $\mu$.
 - In part e the uncertainty with only $\sqrt{N}$ ($\sqrt{870} \approx 29.5$, that is, $3.4\,\%$ or $3.7\,\%$ compared with the net) earns full points when it is justified.
 
 ## fy8-k7
