@@ -160,8 +160,14 @@ new p5((p) => {
   function cloud(S, pts, t, R) {
     const { cx, cy, sc, half } = G;
     const ctx = p.drawingContext;
+    // the panel's soft shadow on the page
+    ctx.save(); const ps = ctx.createLinearGradient(0, cy + half - 8, 0, cy + half - 8 + 7 * sk); ps.addColorStop(0, 'rgba(31,41,51,0.16)'); ps.addColorStop(1, 'rgba(31,41,51,0)');
+    ctx.fillStyle = ps; ctx.fillRect(cx - half + 4 * sk, cy + half - 8, 2 * half - 8 * sk, 7 * sk); ctx.restore();
     ctx.save();
-    ctx.fillStyle = `rgb(${PAPER.join(',')})`;
+    // paper lit in the middle, a little darker towards the corners
+    const pv = ctx.createRadialGradient(cx, cy, half * 0.2, cx, cy, half * 1.45);
+    pv.addColorStop(0, 'rgb(251,248,241)'); pv.addColorStop(0.6, `rgb(${PAPER.join(',')})`); pv.addColorStop(1, 'rgb(233,226,210)');
+    ctx.fillStyle = pv;
     ctx.beginPath(); ctx.rect(cx - half, cy - half + 8, 2 * half, 2 * half - 16); ctx.fill(); ctx.clip();
     // boundary region, tinted, under the hits
     const X = (u) => cx + u * A0 * sc, Z = (v) => cy - v * A0 * sc;
@@ -182,21 +188,27 @@ new p5((p) => {
       for (const q of pts) if ((q.d > t) === inside) { ctx.moveTo(X(q.x) + rad, Z(q.z)); ctx.arc(X(q.x), Z(q.z), rad, 0, 2 * Math.PI); }
       ctx.fill();
     }
-    for (const poly of outline) {
+    for (const pass of [0, 1]) for (const poly of outline) {   // the boundary on a light edge, so it stays clear among the hits
+      ctx.strokeStyle = pass ? `rgb(${COLDC.join(',')})` : 'rgba(255,255,255,0.7)'; ctx.lineWidth = (pass ? 2.5 : 5.5) * sk;
       ctx.beginPath();
       poly.forEach(([u, v], i) => (i ? ctx.lineTo(X(u), Z(v)) : ctx.moveTo(X(u), Z(v))));
       ctx.closePath(); ctx.stroke();
     }
+    // the frame's shadow inside the panel
+    const is = ctx.createLinearGradient(0, cy - half + 8, 0, cy - half + 8 + 8 * sk); is.addColorStop(0, 'rgba(31,41,51,0.10)'); is.addColorStop(1, 'rgba(31,41,51,0)');
+    ctx.fillStyle = is; ctx.fillRect(cx - half, cy - half + 8, 2 * half, 8 * sk);
     ctx.restore();
-    // the nucleus
-    p.stroke(255); p.strokeWeight(1.5 * sk); p.fill(...HOTC); p.circle(cx, cy, 9 * sk);
+    // the nucleus: a small sphere on a white edge
+    ctx.save(); const r0 = 4.5 * sk, ng = ctx.createRadialGradient(cx - 0.35 * r0, cy - 0.35 * r0, 0.1 * r0, cx, cy, r0);
+    ng.addColorStop(0, 'rgb(240,150,150)'); ng.addColorStop(0.55, `rgb(${HOTC.join(',')})`); ng.addColorStop(1, 'rgb(150,30,30)');
+    ctx.fillStyle = ng; ctx.strokeStyle = 'rgb(255,255,255)'; ctx.lineWidth = 1.5 * sk; ctx.beginPath(); ctx.arc(cx, cy, r0, 0, 2 * Math.PI); ctx.fill(); ctx.stroke(); ctx.restore();
     p.noFill(); p.stroke(...INKC); p.strokeWeight(1.5 * sk); p.rect(cx - half, cy - half + 8, 2 * half, 2 * half - 16, 4);
     lab('$\\text{' + S.orb + __('orbSuffix'), cx - half + 8 * sk, G.title + 10, 'l', INKC);
     // scale bar 0,1 nm
     const x0 = cx - half + 14 * sk, y = G.scaleY - 4 * sk, L = 0.1 * sc;
     p.stroke(...INKC); p.strokeWeight(2.5 * sk); p.line(x0, y, x0 + L, y);
     p.strokeWeight(2 * sk); p.line(x0, y - 6 * sk, x0, y + 6 * sk); p.line(x0 + L, y - 6 * sk, x0 + L, y + 6 * sk);
-    lab('$0{,}1\\,\\text{nm}$', x0 + L + 8 * sk, y + 0.36 * fh, 'l', INKC);
+    lab('$0' + DEC + '1\\,\\text{nm}$', x0 + L + 8 * sk, y + 0.36 * fh, 'l', INKC);
   }
 
   // outline polygons of the region where the density exceeds t, in the plane y = 0 (a0 units)
@@ -238,8 +250,10 @@ new p5((p) => {
     p.noStroke();
     for (let b = 0; b < NB; b++) {
       if (!hist[b]) continue;
-      p.fill(...(b === peak ? WATERC : WATERL));
-      p.rect(GX(b * BIN) + 0.5, GY(hist[b]), GX(BIN) - ox - 1, oy - GY(hist[b]));
+      const c0 = b === peak ? WATERC : WATERL, bx = GX(b * BIN) + 0.5, by = GY(hist[b]), bw = GX(BIN) - ox - 1, cv = p.drawingContext;
+      cv.save(); const bg = cv.createLinearGradient(bx, 0, bx + bw, 0);                                   // a sheen across each bar
+      bg.addColorStop(0, `rgb(${c0.map((v) => Math.round(v + (255 - v) * 0.3)).join(',')})`); bg.addColorStop(0.45, `rgb(${c0.join(',')})`); bg.addColorStop(1, `rgb(${c0.map((v) => Math.round(v * 0.9)).join(',')})`);
+      cv.fillStyle = bg; cv.fillRect(bx, by, bw, oy - by); cv.restore();
     }
     // expected counts N P(bin), dashed
     p.noFill(); p.stroke(...MUTEDC); p.strokeWeight(1.5 * sk); p.drawingContext.setLineDash([5 * sk, 4 * sk]);

@@ -1,17 +1,24 @@
 VERDICT: PASS
-CONTENT-HASH: 78ccc6218a38579e
+CONTENT-HASH: dfbef504fe7aded9
+
+Delta review of the changed tasks under B 312; the rest not re-judged.
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- [Minor] sovella/solutions.md s3 d) — after the framed answer box the text starts with a lowercase fragment ("; epävarmuuden ensimmäinen numero …" / its translation); not part of this diff, pre-existing — begin the sentence properly.
+None. Symbols are used consistently in the changed criteria: m, V, ρ, T, t_10, V_0, n, p each keep one meaning (m_punnus and m_weight are the same quantity in fi and en).
 
 ## Checked
-- Round 1, full mode; change = md-paragraphs only in sovella/solutions.md (git diff origin/main...HEAD; tasks.json and inquiry.json unchanged here). Sovella tasks render in the unit page's exercises stage.
-- Opened stage-exercises-390-5, -6 (s1 d: model answer split into short paragraphs; Hyväksytään myös), -31, -32 (s2 b, c: text paragraphs around display math, display blocks intact, no stray "." paragraph), -24, -25 (s3 d, e: Vastaus and Järkevyys blocks), -8, -9 (rubric).
-- Figures s3, s5, s6, s8 unchanged (diff touches text only); not re-opened, a gap not a finding.
-- Captures post-date the solutions.md edit; the shots.md page hash differs from the packet's sovella hash (different scope), content of the captures shows the new breaks.
+All [NEW/CHANGED] criteria texts in the fi packet: LaTeX for numbers with units, thin spaces, decimal comma or point, formulas, cross-language wording.
 
-## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+## Layout re-review (B 312, formulas moved into aligned blocks, no change to numbers or physics)
+
+## Blocking
+None.
+
+## Polish
+- Display block ends with a comma or full stop at line start of the following text; acceptable, same pattern as other units' sovella aligned blocks.
+
+## Checked
+Diff only (solutions.md 1 block, tasks.json 2 blocks): aligned blocks well-formed, `\\` row breaks, units upright with `\,`, numbers identical, sentence continues correctly after the block, the three languages consistent.

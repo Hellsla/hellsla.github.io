@@ -1,16 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: e4222a63e5af5f55
+CONTENT-HASH: 41b10bb2964cd217
 
 ## Blocking
 (none)
 
 ## Polish
-- inquiry.json ennuste-huippu, figures opt-peak-half/-double/-quarter — in the correct option's picture the 6000 K curve peaks no higher than the dashed 3000 K curve (in the quarter picture clearly lower), while only the "taller" distractor shows the hotter body radiating more. A student can read the pictures as "hotter, same or less power", which contradicts the prior (kuumempi kappale säteilee enemmän) and makes "taller" look like the only choice that respects it. Draw the 6000 K peak higher in every picture (a schematic with a note "ei mittakaavassa" is enough). Teacher-approved figures: needs new approval.
-- inquiry.json ennuste-huippu — wrong-option feedback for "taller" says the curve rises, which the pictures of the other options do not show; fixing the figures above resolves it.
+(none)
 
 ## Checked
-- Picture options: same axes (I against λ), legend with line style plus temperature (not colour alone), a marked reference λ0; the claim is drawn, the numbers (966 nm, 483 nm) are not, so the answer is not disclosed. Legible at 390 px.
-- Distractors map to real misconceptions (hotter means longer wavelength; only brighter; wrong scaling factor) and feedback names the evidence from koe-1.
-- The prediction can be refuted by koe-1 (min 3 rows, product λmax·T computed); ennuste-huone by koe-2.
-- Prerequisites (v = fλ, induction, thermal radiation) retrieved; slot goals (EM spectrum, black-body, Wien) covered; workload one lesson.
-- Hook (smith's iron) is answered by the black-body theory.
+- Read the whole packet (fi) line by line: lesson text, every inquiry.json title, prompt, option, feedback, hint, model answer and criterion, exit ticket, sim-spec; no mistranslation, term slip or answer disclosed before commitment.
+- Learning path: hook (forge iron, thermal camera) is answered by Wien's law, the room-temperature infrared experiment and the Sun/skin comparison; goals of the slot (source, spectrum, black body) covered, nothing extra.
+- Predictions can be refuted: koe-1 (3 rows, lambda_max T) and koe-2 (300 K plus 600-900 K, visible share) test them; each wrong option's feedback repairs its misconception.
+- Simulation drawing change (sim.js graphics only): after captures at 300, 1000, 3000, 5800, 10000 K (390 and 1280 px) show readable axes, units, peak marker, visible band and glow colour with a text label, so colour is not the only carrier; no change to controls, text or values.
+- Finnish sim at 1280 px (alku-5800K, koko-fi) and 390 px: controls and Lukemat readout not clipped.
+- Worked example staged one step per stage; Find-the-error and transfer task have progressive hints and mistake feedback; workload fits one lesson (two optional items marked).
+- Exit ticket tests the two core ideas (ordering by wavelength, 1/T scaling).
+- Language: reading level, case after number+unit, glossary terms consistent.
+- Exercise set not judged here (reviewed apart).

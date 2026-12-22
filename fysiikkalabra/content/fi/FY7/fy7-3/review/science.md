@@ -1,19 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 8f11bc1aed2e030c
+CONTENT-HASH: b895649f34a1e6fe
 
 ## Blocking
 
 ## Polish
-- lessons/FY7/fy7-3/figures.py:341 (opt-axis-half, the correct option of Ennuste 2) — the curve 1 − 0,5x² already falls to 0,875 halfway to the end; the model coil (R/l ≈ 0,10, end/centre 1,25/2,46 = 0,51) gives 0,98 there and 0,90 at three quarters, so the field is nearly flat and drops near the end, as the feedback says ("lähes homogeeninen keskiosassa"). Not wrong for the option's claim (the end value), but the picture of the right answer hides the uniform interior — draw the finite-solenoid profile (or flat then a drop) for the four end values, and drop "tasaisesti" from its alt text.
+- assets/sims/fy7/fy7-3/sim.js:980 — the new tube gradient (alpha 0.52–0.86, with a white band at 0.72) makes the straight field lines inside the coil and their two arrowheads fainter than before (compare extra-…-ennen-alku-1280 with …-jalkeen-alku-1280); the direction inside is still in the readout, so it does not mislead — lower the band's alpha a little if the inner arrows should stay as visible as the outer ones.
 
 ## Checked
-- Delta review, round 1: `"layout": "figures"` and figure keys on Ennuste 2 (pred-2) and Tarkistus 1 (inquiry.json:395); texts, correct flags and feedback unchanged.
-- Ennuste 2 keys flat/half/zero/up match end values 1; 0,5; ≈0; 1,4 (captures fig-2…fig-5).
-- Recomputed finite solenoid: end/centre = √(l²/4+R²)/√(l²+R²) = 0,51 for R/l = 0,104; the correct option "noin puolet" stands.
-- Tarkistus 1: current up through the table = out of the page from above; right-hand rule gives counter-clockwise field. Captures fig-14…fig-17: same (all north), out (radial), ccw (E→N, N→W, W→S, S→E), cw; the ccw figure is keyed to the correct option, the cw one to the distractor whose feedback names reversed current.
-- Needle convention (pointed red half = N) consistent with fy7-1's option figures.
-- Last commit to figures.py only moved the "pohjoinen" label; physics in the captures unchanged.
-- Content hash 8f11bc1aed2e030c at start and end.
-
-## Vanhan sisällön löydökset
-Ei löydöksiä.
+- Diff to origin/main: drawing only (shadow, tube gradient, wire shading, rod, pole and probe gradients, curve glow, highlight dots). `field()`, `params`, adapter, simState keys and the readout are unchanged, so koe-1/koe-2 still get B and n at their initial values.
+- Before/after captures (alku, I0, I3-N400-l10, vasemmalle-l40, 390 and 1280 px): N is still at the end the field leaves, outer lines still run N→S, current marks and arrows agree with dir, and the graph point and dashed line still show the readout value (e.g. 1,18 mT at x = 8 cm, l = 10 cm, N = 400, I = 3 A, which I recomputed).
+- My own script recomputed every number: sim on load 1,232 / 1,257 mT; koe 1 4,67 / 2,46 / 1,66 / 1,25 mT; koe 2 2,46 / 2,41 / 1,25 / 0,36 mT; fit A = 2,465, ΔA = 0,012 mT/A, B₀ = 0,035 mT; μ₀ = 1,233·10⁻⁶; 1,74 % → 1,7 %; finite-coil factor 0,983 → 1,254·10⁻⁶.
+- Figure wire-graph: 200/100/50 µT at 1/2/4 cm for 10 A. The polyline is to scale.
+- Worked example 12,57 mT → 12,6 mT, ratio 251 → about 250 with two significant figures (limited by Earth's field). Pysähdy 2,51 mT.
+- Etsi virhe 5,0·10⁻⁵ T against 5,03 mT; siirto 0,265 A with the mistakes 26,5 A and 3,33 A; check 2 1,5 mT with 0,015 and 9,42 mT. All are right.
+- Predictions 1 and 2: exactly one option is correct in each, every distractor's feedback is right, and the model values match the sim formula.
+- Right-hand rule: the pysähdy items, check 1 and exit ticket 2 are correct and match the coil-field figure (N on the right, dots on top).
+- Conditions are stated where each formula is used: a long straight wire with other conductors far away, and a long air-filled coil away from its ends (about half at an end). No self-induction or later-course content.
+- The sim's limits are stated in its model box: R = 2,0 cm, axis only, no iron or Earth's field, one drawn turn = 20 turns, model values.

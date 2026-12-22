@@ -50,7 +50,7 @@ new p5((p) => {
     if (p.__H !== H) { p.__H = H; p.resizeCanvas(600, H); setTimeout(() => p.redraw(), 0); return; }
     const fh = narrow ? Math.round(14 * k) : Math.round((k > 1.2 ? 14 : 13) * k);
     labels = [];
-    p.background(250);
+    { const c = p.drawingContext; c.save(); const bg = c.createLinearGradient(0, 0, 0, H); bg.addColorStop(0, 'rgb(253,253,254)'); bg.addColorStop(1, 'rgb(243,245,248)'); c.fillStyle = bg; c.fillRect(0, 0, 600, H); c.restore(); }
     const yg = narrow ? 300 : 236, yl = yg + 16 + fh * 1.15;   // ground line; the labels under it
     scene(s, fh, yg, yl);
     bars(s, fh, yl + fh * 0.4, H - 10);
@@ -60,15 +60,30 @@ new p5((p) => {
   // --- the scene: sky, ground, plant, transformers, pylons, line, town; ground line at y = yg ---
   function scene(s, fh, yg, yl) {
     const c = p.drawingContext, gr = c.createLinearGradient(0, 0, 0, yg);
-    gr.addColorStop(0, 'rgb(208,230,251)'); gr.addColorStop(1, `rgb(${SKY.join(',')})`);
+    gr.addColorStop(0, 'rgb(176,212,247)'); gr.addColorStop(0.6, 'rgb(214,234,251)'); gr.addColorStop(1, `rgb(${SKY.join(',')})`);
     c.fillStyle = gr; c.fillRect(0, 0, 600, yg);
-    p.noStroke(); p.fill(...GREENL); p.rect(0, yg, 600, 6); p.fill(...SANDL); p.rect(0, yg + 6, 600, 10);
+    p.noStroke();
+    for (const [cx, cy, q] of [[70, yg - 176, 0.8], [520, yg - 190, 1], [436, yg - 128, 0.55]]) {   // clouds: a flat base and three lobes each
+      p.fill(255, 255, 255, 205);
+      p.ellipse(cx, cy, 58 * q, 14 * q); p.ellipse(cx - 13 * q, cy - 6 * q, 26 * q, 17 * q); p.ellipse(cx + 5 * q, cy - 9 * q, 32 * q, 21 * q); p.ellipse(cx + 21 * q, cy - 4 * q, 24 * q, 13 * q);
+    }
+    for (const [col, amp, ph] of [[[186, 210, 228], 26, 0.4], [[168, 204, 190], 15, 2.1]]) {     // far hills in two layers
+      p.fill(...col); p.beginShape(); p.vertex(0, yg);
+      for (let x = 0; x <= 600; x += 12) p.vertex(x, yg - amp * (0.62 + 0.38 * Math.sin(x * 0.011 + ph) + 0.16 * Math.sin(x * 0.031 + 2 * ph)));
+      p.vertex(600, yg); p.endShape(p.CLOSE);
+    }
+    const vg = (y, h, a, b) => { const g2 = c.createLinearGradient(0, y, 0, y + h); g2.addColorStop(0, `rgb(${a.join(',')})`); g2.addColorStop(1, `rgb(${b.join(',')})`); c.fillStyle = g2; c.fillRect(0, y, 600, h); };
+    vg(yg, 6, [150, 222, 164], GREENL); vg(yg + 6, 10, SANDL, [226, 204, 156]);
     p.stroke(220); p.strokeWeight(1.5); p.line(0, yg + 16, 600, yg + 16);
     const top = yg - 150;                                          // the conductors' height at the pylons
     // power plant: hall, roof, generator
-    p.stroke(...INKC); p.strokeWeight(2); p.fill(...SANDL); p.rect(14, yg - 70, 70, 70);
-    p.fill(...IRONC); p.triangle(8, yg - 70, 49, yg - 96, 90, yg - 70);
-    p.fill(...ALU); p.circle(49, yg - 34, 30); p.fill(...INKC); p.circle(49, yg - 34, 8);
+    shadow(49, yg, 46); shadow(120, yg, 24); shadow(480, yg, 24); shadow(551, yg, 46);
+    box(14, yg - 70, 70, 70, SANDL, 0);
+    c.save(); const rg = c.createLinearGradient(8, yg - 96, 90, yg - 70); rg.addColorStop(0, 'rgb(150,160,170)'); rg.addColorStop(1, 'rgb(84,92,100)');
+    c.fillStyle = rg; c.strokeStyle = `rgb(${INKC.join(',')})`; c.lineWidth = 2; c.lineJoin = 'round'; c.beginPath(); c.moveTo(8, yg - 70); c.lineTo(49, yg - 96); c.lineTo(90, yg - 70); c.closePath(); c.fill(); c.stroke();
+    const gg = c.createRadialGradient(44, yg - 40, 2, 49, yg - 34, 15); gg.addColorStop(0, 'rgb(250,251,252)'); gg.addColorStop(0.6, `rgb(${ALU.join(',')})`); gg.addColorStop(1, 'rgb(140,150,162)');   // the generator: a polished housing
+    c.fillStyle = gg; c.beginPath(); c.arc(49, yg - 34, 15, 0, 2 * Math.PI); c.fill(); c.stroke(); c.restore();
+    p.noStroke(); p.fill(...INKC); p.circle(49, yg - 34, 8); p.fill(255, 255, 255, 150); p.circle(47.8, yg - 35.2, 2.4);
     // step-up transformer (two overlapping circles on a box) and step-down transformer
     trafo(120, yg - 40); trafo(480, yg - 40);
     p.stroke(...INKC); p.strokeWeight(2.5); p.line(84, yg - 40, 104, yg - 40);
@@ -79,26 +94,37 @@ new p5((p) => {
     const f = s.mahdoton ? 1 : Math.min(1, s.osuus / 25);
     const col = INKC.map((v, i) => v + (HOT[i] - v) * f);
     const w = 2 + Math.min(3, s.I / 2500);
-    p.noFill(); p.stroke(...col); p.strokeWeight(w);
     const pts = [[136, yg - 40], [px[0], top], [px[1], top], [px[2], top], [464, yg - 40]];
-    for (let i = 0; i < pts.length - 1; i++) {
-      const [x1, y1] = pts[i], [x2, y2] = pts[i + 1];
-      p.beginShape(); p.vertex(x1, y1); p.quadraticVertex((x1 + x2) / 2, Math.max(y1, y2) + 18, x2, y2); p.endShape();
+    for (const [cc, ww] of [[[...HOT, 70 * f], w + 7], [[255, 255, 255, 150], w + 2.2], [col, w]]) {   // a warm glow that grows with the loss share, a pale edge, the conductor
+      if (cc[3] === 0) continue;
+      p.noFill(); p.stroke(...cc); p.strokeWeight(ww);
+      for (let i = 0; i < pts.length - 1; i++) {
+        const [x1, y1] = pts[i], [x2, y2] = pts[i + 1];
+        p.beginShape(); p.vertex(x1, y1); p.quadraticVertex((x1 + x2) / 2, Math.max(y1, y2) + 18, x2, y2); p.endShape();
+      }
     }
     // heat shimmer above the line: as many waves as the loss share asks (none below 0,5 %)
     const nh = s.mahdoton ? 6 : Math.min(6, Math.floor(s.osuus / 2 + (s.osuus >= 0.5 ? 1 : 0)));
-    p.stroke(...HEATC, 190); p.strokeWeight(2.5); p.noFill();
-    for (let i = 0; i < nh; i++) {
-      const x = 215 + i * 34, y0 = top - 4;
-      p.beginShape(); for (let t = 0; t <= 1.001; t += 0.1) p.vertex(x + 5 * Math.sin(t * 2 * Math.PI), y0 - 34 * t); p.endShape();
+    p.noFill(); p.strokeCap(p.ROUND);
+    for (let i = 0; i < nh; i++) {                                 // each wave fades and thins as it rises
+      const x = 215 + i * 34, y0 = top - 4, wx = (t) => x + 5 * Math.sin(t * 2 * Math.PI);
+      for (const [r, g, b, al, extra] of [[255, 255, 255, 150, 2.4], [...HEATC, 215, 0]])
+        for (let t = 0; t < 0.999; t += 0.1) { p.stroke(r, g, b, al * (1 - 0.55 * t)); p.strokeWeight(3.2 - 1.4 * t + extra); p.line(wx(t), y0 - 34 * t, wx(t + 0.1), y0 - 34 * (t + 0.1)); }
     }
+    p.strokeCap(p.SQUARE);
     // the town: houses with windows lit by the delivered share
     const lit = s.mahdoton ? 0 : s.perille / s.P;
     p.stroke(...INKC); p.strokeWeight(2); p.line(496, yg - 40, 512, yg - 40);
     for (const [x, w2, h] of [[512, 36, 56], [550, 40, 80]]) {
-      p.fill(...SANDL); p.rect(x, yg - h, w2, h);
+      box(x, yg - h, w2, h, SANDL, 0);
       const wc = SKY.map((v, i) => v + (HEATL[i] - v) * lit);
-      p.fill(...wc); p.strokeWeight(1.5); p.rect(x + 7, yg - h + 10, 10, 10); p.rect(x + w2 - 17, yg - h + 10, 10, 10); p.strokeWeight(2);
+      for (const wx of [x + 7, x + w2 - 17]) {                     // the windows: a warm glow round each, as strong as the delivered share
+        if (lit > 0.02) { c.save(); const wg = c.createRadialGradient(wx + 5, yg - h + 15, 3, wx + 5, yg - h + 15, 15);
+          wg.addColorStop(0, `rgba(255,200,110,${0.55 * lit})`); wg.addColorStop(1, 'rgba(255,200,110,0)'); c.fillStyle = wg; c.beginPath(); c.arc(wx + 5, yg - h + 15, 15, 0, 2 * Math.PI); c.fill(); c.restore(); }
+        p.stroke(...INKC); p.fill(...wc); p.strokeWeight(1.5); p.rect(wx, yg - h + 10, 10, 10);
+        p.noStroke(); p.fill(255, 255, 255, 110); p.triangle(wx + 1, yg - h + 11, wx + 6, yg - h + 11, wx + 1, yg - h + 16);
+      }
+      p.stroke(...INKC); p.strokeWeight(2);
     }
     // labels: generator voltage, transmission voltage and current, town side voltage
     lab(`$U = ${tx(s.U, 0)}\\,\\text{kV}$`, 300, top - 46 - fh * 0.4, 'c', fh, INKC);
@@ -109,11 +135,26 @@ new p5((p) => {
   }
 
   function trafo(x, y) {
-    p.stroke(...INKC); p.strokeWeight(2); p.fill(...ALU); p.rect(x - 16, y - 16, 32, 56, 3);
-    p.fill(255); p.circle(x - 5, y, 18); p.noFill(); p.circle(x + 5, y, 18);
+    box(x - 16, y - 16, 32, 56, ALU, 3);
+    p.stroke(31, 41, 51, 60); p.strokeWeight(1); for (let i = 0; i < 4; i++) p.line(x - 11 + i * 7.4, y + 16, x - 11 + i * 7.4, y + 36);   // cooling fins
+    p.stroke(...INKC); p.strokeWeight(2); p.fill(255); p.circle(x - 5, y, 18); p.noFill(); p.circle(x + 5, y, 18);
+  }
+  // a wall: its colour lit on the left and darker to the right, an ink edge
+  function box(x, y, w, h, col, r) {
+    const c = p.drawingContext; c.save(); const g = c.createLinearGradient(x, 0, x + w, 0);
+    g.addColorStop(0, `rgb(${col.map((q) => Math.min(255, q + 12)).join(',')})`); g.addColorStop(0.55, `rgb(${col.join(',')})`); g.addColorStop(1, `rgb(${col.map((q) => Math.round(q * 0.84)).join(',')})`);
+    c.fillStyle = g; c.strokeStyle = `rgb(${INKC.join(',')})`; c.lineWidth = 2; c.beginPath(); c.roundRect(x, y, w, h, r); c.fill(); c.stroke(); c.restore();
+  }
+  // a soft shadow on the ground under a building
+  function shadow(x, yg, w) {
+    const c = p.drawingContext; c.save(); c.translate(x, yg + 2); c.scale(1, 0.1); const sh = c.createRadialGradient(0, 0, 2, 0, 0, w);
+    sh.addColorStop(0, 'rgba(31,41,51,0.4)'); sh.addColorStop(1, 'rgba(31,41,51,0)'); c.fillStyle = sh; c.beginPath(); c.arc(0, 0, w, 0, 2 * Math.PI); c.fill(); c.restore();
   }
   function pylon(x, yg, top) {
-    p.stroke(...IRONC); p.strokeWeight(2.5); p.noFill();
+    shadow(x, yg, 22);
+    p.stroke(255, 255, 255, 120); p.strokeWeight(4.4); p.noFill();
+    p.line(x - 16, yg, x - 3, top - 10); p.line(x + 16, yg, x + 3, top - 10);
+    p.stroke(...IRONC); p.strokeWeight(2.5);
     p.line(x - 16, yg, x - 3, top - 10); p.line(x + 16, yg, x + 3, top - 10);
     p.strokeWeight(1.2);
     for (let k = 0; k < 4; k++) {
@@ -135,8 +176,13 @@ new p5((p) => {
     lab('$P_\\text{h}$', 16, yb + bh * 0.5 + fh * 0.35, 'l', fh, HEATC);
     p.stroke(...INKC); p.strokeWeight(1.5);
     const wa = s.perille * sc, wb = Math.min(s.Ph, 500) * sc;
-    p.fill(...GREEN); p.rect(xb, ya, Math.max(wa, 1), bh, 2);
-    p.fill(...HEATC); p.rect(xb, yb, Math.max(wb, 1), bh, 2);
+    for (const [col, yy, ww] of [[GREEN, ya, Math.max(wa, 1)], [HEATC, yb, Math.max(wb, 1)]]) {   // each bar lighter on top, a line of light along it
+      const c = p.drawingContext; c.save(); const g = c.createLinearGradient(0, yy, 0, yy + bh);
+      g.addColorStop(0, `rgb(${col.map((q) => Math.min(255, q + 46)).join(',')})`); g.addColorStop(0.45, `rgb(${col.join(',')})`); g.addColorStop(1, `rgb(${col.map((q) => Math.round(q * 0.82)).join(',')})`);
+      c.fillStyle = g; c.strokeStyle = `rgb(${INKC.join(',')})`; c.lineWidth = 1.5; c.beginPath(); c.roundRect(xb, yy, ww, bh, 2); c.fill(); c.stroke();
+      if (ww > 10) { c.strokeStyle = 'rgba(255,255,255,0.5)'; c.lineWidth = 1.4; c.lineCap = 'round'; c.beginPath(); c.moveTo(xb + 4, yy + 3.6); c.lineTo(xb + ww - 4, yy + 3.6); c.stroke(); }
+      c.restore();
+    }
     // the sent power P as a dashed outline behind the delivered bar
     p.noFill(); p.stroke(...MUTEDC); p.strokeWeight(1.5); p.drawingContext.setLineDash([5, 4]); p.rect(xb, ya - 3, s.P * sc, bh + 6, 2); p.drawingContext.setLineDash([]);
     lab(s.mahdoton ? '$0\\,\\text{MW}$' : `$${mw(s.perille)}\\,\\text{MW}$`, xb + Math.max(wa, s.P * sc) + 8, ya + bh * 0.5 + fh * 0.35, 'l', fh, INKC);

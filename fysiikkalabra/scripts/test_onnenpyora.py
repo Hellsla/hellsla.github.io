@@ -8,7 +8,7 @@ In a browser:
   - parseLines: one entry per line, blank lines and spaces dropped, CRLF
   - numbers mode: default 1-30, a range, single numbers switched off, "remove the drawn one" never repeats until Nollaa
   - names mode: a list pasted in; the drawn name is removed from the list and Nollaa puts it back; an empty list cannot spin
-  - NO student data kept: after names were typed, drawn and the language switched, no localStorage / sessionStorage value
+  - NO student data kept by default (since work queue 100.2 only when the teacher ticks Muista lista tällä laitteella, see below): after names were typed, drawn and the language switched, no localStorage / sessionStorage value
     and no IndexedDB/cookie holds a name, and no network request was made
   - the page text is Finnish and English (the language button), no name in the examples ("Opiskelija 1", "Student 1")
   - keyboard: the Space key on the Spin button spins (the timer shortcut must not take it), Tab reaches every control
@@ -28,7 +28,29 @@ In a browser:
     a reload zeroes it, localStorage holds the same settings as before, no name or score in any storage, no network request
   - round (Kierros: kaikki vastaavat; names, questions, name + question): nobody twice before everyone has answered, counter x/n beside the wheel,
     a notice and the full wheel when a new round starts, Nollaa and list edits start over, nothing stored
+  - formulas in questions (work queue 76.8): $…$ in a question is LaTeX rendered with the local MathQuill in the result, the large view and
+    Nimi + kysymys; Lisää kaava opens a formula field, ✓ writes $latex$ at the caret, Peruuta (✕ or Esc) closes it and changes nothing;
+    an old list without $ behaves as before; typed HTML / script in or outside $…$ never runs (text nodes only); \$ is a dollar sign;
+    nothing stored or sent; 360 px: the panel fits
+  - Tiimit + kysymys (work queue 76.10): 2-8 teams, rounds 1-50, Kiertävä (fixed order) or Satunnainen (every team once in each round, shuffled);
+    the chip shows whose turn it is and Kierros n/N; ✓ gives the team on turn a point, ✗ none, the same button again takes it back; the scoreboard
+    follows; after the last answer the winner (or a tie) and Aloita alusta (zeroes rounds and points, settings kept); settings locked after the first
+    draw; questions start again when all have been asked; large view and 360 px; English; nothing stored (names, rounds, points) and no network
   - symbol buttons: every control of the wheel has an aria-label equal to its title (Finnish and English) and no long visible text
+  - Peruuta / Tee uudelleen (work queue 76.9, the classroom screen's board): one history per board (Taulu 1 vs Taulu 2) of pen strokes, shapes,
+    erasing, text, Tyhjennä and Ctrl+A clearing; several steps back and forth, a new change ends the redo line, at most 50 steps, Ctrl+Z / Cmd+Z and
+    Ctrl+Y / Ctrl+Shift+Z, buttons disabled when there is nothing to undo or redo, aria-labels, fi/en, touch at 360 px; Tallenna / Avaa keep
+    the file format (the undone state is what is saved; an old file opens; no history in any file or storage); no network request
+  - pen colours (work queue 76.11, B 423): the pen has the same colours as the text (same hex values, names, titles and aria-labels, same order),
+    a stroke in Liila / Ruskea / Musta is saved with that colour and undone like any other, old strokes keep their colour
+  - drawing mode (work queue 76.12, B 428): the text bar is hidden and one pen bar stays: one Kynä, one Tyhjennä (Tyhjennä piirros), Peruuta and Tee uudelleen
+    in the pen bar, Valmis takes everything back (Peruuta and Tee uudelleen back in the text bar, history kept); only visibility changed; at 390 and 360 px the drawing area is large
+  - Nimilista (work queue 100.2, teacher 2026-12-21): off by default (nothing stored); Muista lista tällä laitteella keeps the list in localStorage key kiviruukki.roster only, a reload
+    brings it back, a drawn name stays in the saved list, Unohda lista deletes it and clears the list, unticking deletes it; import of a .txt / .csv file (header row, quotes, ; and tab,
+    first non-number column) in the browser; an empty list says so and cannot spin; fi/en; no network
+  - Tuntirunko (work queue 100.1): phases (title, goal, minutes) in a card; starting a phase sets and starts the Ajastin and shows title and goal large above the board text;
+    next / previous / Lopeta, the plan is in localStorage only (no phase running after a reload), its own Peruuta muutos / Tee uudelleen (also Ctrl+Z / Ctrl+Y in the card),
+    typed HTML shown as text, fi/en, 390 px, no network (this part runs over a local http server: the timer is an iframe)
   - 390 px wide: the card fits the screen, the buttons are at least 40 px high, nothing sticks out
 Exit status 1 on any failure."""
 import os, pathlib, sys
@@ -484,7 +506,7 @@ with sync_playwright() as pw:
         page.click("#wheelTabB")
         check(page.get_attribute("#wheelTabB", "aria-pressed") == "true" and page.is_visible("#wheelNames") and page.is_visible("#wheelQuestions"), f"{tag}: Nimi + kysymys shows both lists")
         tabs = page.evaluate("[...document.querySelectorAll('#wheel .wheel-tabs button')].map(b => { const r = b.getBoundingClientRect(); const c = document.getElementById('wheel').getBoundingClientRect(); return [r.height >= 40, r.left >= c.left - 1 && r.right <= c.right + 1]; })")
-        check(len(tabs) == 4 and all(a and b for a, b in tabs), f"{tag}: the four tabs fit inside the card, each at least 40 px high")
+        check(len(tabs) == 5 and all(a and b for a, b in tabs), f"{tag}: the five tabs fit inside the card, each at least 40 px high")
         check(page.is_disabled("#wheelSpin"), f"{tag}: no names: spin is disabled")
         page.evaluate("""t => { const ta = document.getElementById('wheelNames'); const dt = new DataTransfer(); dt.setData('text', t);
           ta.dispatchEvent(new ClipboardEvent('paste', {clipboardData: dt, bubbles: true, cancelable: true})); }""",
@@ -682,12 +704,14 @@ with sync_playwright() as pw:
     check(not errs, "round: no page errors: " + "; ".join(errs))
     ctx.close()
 
+    # (the roster controls, .wheel-roster (100.2), have their words as text on purpose: remembering names must be plain to read; checked in the Nimilista block)
+    # (the team settings, #wheelTeamsPane, have the labelled fields and the order words the teacher approved as text, B 405; their names are checked in the teams block)
     # ---- symbol buttons: aria-label = title, little visible text, fi and en ---------------------------------------------
     ctx, page, reqs, errs = open_page(br, reduced=True)
     open_wheel(page)
     page.click("#wheelTabB")                                     # shows both list panes
     for lang in ("fi", "en"):
-        bad = page.evaluate("""() => [...document.querySelectorAll('#wheel button:not(.card-close):not(#wheelNums button), #wheel .wheel-check, #wheel .wheel-row')].map(e => {
+        bad = page.evaluate("""() => [...document.querySelectorAll('#wheel button:not(.card-close):not(#wheelNums button):not(#wheelTeamsPane button):not(.wheel-roster button), #wheel .wheel-check:not(.wheel-roster .wheel-check), #wheel .wheel-row:not(#wheelTeamsPane .wheel-row)')].map(e => {
           const c = e.matches('label') ? e.querySelector('input') : e;
           const al = (c.getAttribute('aria-label') || '').trim(), ti = (e.getAttribute('title') || '').trim();
           const vis = [...e.querySelectorAll(':scope > span:not(.wheel-cnt), :scope > svg')].length;
@@ -702,6 +726,231 @@ with sync_playwright() as pw:
     check(page.is_visible("#wheelOk") and page.is_visible("#wheelNo"), "scoring: ✓ and ✗ are in the large view")
     page.click("#wheelOk"); check(page.inner_text("#wheelOkN") == "1", "scoring: ✓ works in the large view")
     ctx.close()
+    # ---- formulas in questions (76.8) -------------------------------------
+    ctx, page, reqs, errs = open_page(br, reduced=True)
+    open_wheel(page); page.click("#wheelTabQ")
+    old_list = "Mikä on nopeus?\nKuinka paljon maksaa 5 $ ja 6 €?\n3. Selitä kitka"
+    page.fill("#wheelQuestions", old_list)
+    check(page.is_visible("#wheelAddF"), "formulas: the Lisää kaava button is in the question pane")
+    check(not page.is_visible("#wheelFormula"), "formulas: the formula panel is closed at first")
+    page.click("#wheelAddF")
+    check(page.is_visible("#wheelFormula") and page.get_attribute("#wheelAddF", "aria-expanded") == "true", "formulas: the button opens the panel (aria-expanded)")
+    # Peruuta changes nothing
+    page.keyboard.type("x^2")
+    page.click("#wheelFCancel")
+    check(page.input_value("#wheelQuestions") == old_list and not page.is_visible("#wheelFormula"), "formulas: Peruuta closes the panel and the list is unchanged")
+    check(page.evaluate("document.activeElement.id") == "wheelAddF", "formulas: after Peruuta focus returns to the Lisää kaava button")
+    page.click("#wheelAddF"); page.keyboard.type("v^2"); page.keyboard.press("Escape")
+    check(page.input_value("#wheelQuestions") == old_list and not page.is_visible("#wheelFormula"), "formulas: Esc cancels too, the list is unchanged")
+    page.click("#wheelAddF")
+    check(page.evaluate("document.querySelector('#wheelFField textarea') === document.activeElement"), "formulas: the formula field has the keyboard focus")
+    check(page.get_attribute("#wheelFField textarea", "aria-label") == "Kaavan syöttökenttä", "formulas: the formula field has an aria-label")
+    # reopening starts from an empty field
+    check(page.evaluate("document.querySelector('#wheelFField .mq-root-block').textContent.replace(/\\u200b/g,'').trim()") == "", "formulas: the field is empty after Peruuta")
+    # build a formula with keys: fraction, power, sqrt, Greek
+    page.click('#wheelFKeys button[title="Murtoluku"]'); page.keyboard.type("1"); page.keyboard.press("ArrowDown"); page.keyboard.type("2")
+    page.keyboard.press("ArrowRight"); page.keyboard.type("mv"); page.click('#wheelFKeys button[title="Potenssi"]'); page.keyboard.type("2")
+    page.click("#wheelFOk")
+    v = page.input_value("#wheelQuestions")
+    check("$\\frac{1}{2}mv^2$" in v and v.startswith(old_list), "formulas: Lisää writes $latex$ at the caret of the list (" + repr(v[-30:]) + ")")
+    check(not page.is_visible("#wheelFormula") and page.evaluate("document.activeElement.id") == "wheelQuestions", "formulas: the panel closes and the list has the focus after Lisää")
+    # insertion at the caret in the middle of a line, on a list with a stored selection
+    page.fill("#wheelQuestions", "Laske ja\nseuraava")
+    page.evaluate("(() => { const t = document.getElementById('wheelQuestions'); t.focus(); t.setSelectionRange(8, 8); })()")
+    page.click("#wheelAddF"); page.keyboard.type("F=ma"); page.keyboard.press("Enter")
+    check(page.input_value("#wheelQuestions") == "Laske ja$F=ma$\nseuraava", "formulas: Enter in the field inserts at the caret of the list")
+    # rendering in the result: the formula is MathQuill, the other text stays
+    page.fill("#wheelQuestions", "Laske $\\frac{1}{2}mv^2$ kun $m=2{,}0\\,\\text{kg}$")
+    page.click("#wheelSpin"); page.wait_for_function("!document.getElementById('wheelSpin').disabled", timeout=15000)
+    page.wait_for_selector("#wheelResult .wr-math .mq-root-block")
+    res = page.evaluate("""() => { const r = document.getElementById('wheelResult');
+      return {n: r.querySelectorAll('.wr-math').length, root: r.querySelectorAll('.wr-math .mq-root-block').length,
+              txt: [...r.childNodes].filter(n => n.nodeType === 3).map(n => n.data).join('|'), labels: [...r.querySelectorAll('.wr-math')].map(x => x.getAttribute('aria-label')), frac: !!r.querySelector('.mq-fraction'), sup: !!r.querySelector('.mq-supsub')}; }""")
+    check(res["n"] == 2 and res["root"] == 2 and res["frac"] and res["sup"] and res["txt"].startswith("1. Laske ") and "kun" in res["txt"], f"formulas: the result shows two rendered formulas and the plain text ({res['txt']!r})")
+    check(page.evaluate("document.getElementById('wheelResult').textContent.includes('2,0')") and not page.evaluate("/2,0,\\s*kg/.test(document.getElementById('wheelResult').textContent.replace(/\\u200b/g, ''))"), "formulas: a thin space \\, in a unit is a space, not a comma")
+    check(res["labels"][0] == "\\frac{1}{2}mv^2", "formulas: a rendered formula has its LaTeX as the accessible name (role=img)")
+    check(page.evaluate("document.getElementById('wheelResult').scrollWidth <= document.getElementById('wheelResult').clientWidth + 1"), "formulas: the result does not overflow its box")
+    # large view and Nimi + kysymys
+    page.click("#wheelBig")
+    check(page.evaluate("!!document.querySelector('#wheelResult .mq-fraction') && document.querySelector('#wheel').classList.contains('wheel-big')"), "formulas: the formula is rendered in the large view")
+    page.keyboard.press("Escape")
+    page.click("#wheelTabB"); page.fill("#wheelNames", "Testinimi Alfa"); page.fill("#wheelQuestions", "Mikä on $\\sqrt{2}$?")
+    page.click("#wheelSpin"); page.wait_for_function("!document.getElementById('wheelSpin').disabled", timeout=15000)
+    check(page.evaluate("!!document.querySelector('#wheelResult .wr-q .wr-math .mq-sqrt-prefix, #wheelResult .wr-q .wr-math .mq-sqrt-stem')"), "formulas: Nimi + kysymys renders the formula of the question")
+    # safety: HTML and script never run
+    page.click("#wheelTabQ")
+    evil = ['<img src=x onerror="window.__pwn=1">', '$<img src=x onerror="window.__pwn=2">$', '$\\href{javascript:window.__pwn=3}{x}$', '<script>window.__pwn=4</script>', '$\\text{<b onmouseover=window.__pwn=5>}$']
+    for k, e in enumerate(evil):
+        page.fill("#wheelQuestions", e); page.click("#wheelSpin"); page.wait_for_function("!document.getElementById('wheelSpin').disabled", timeout=15000)
+        page.wait_for_timeout(50)
+        nel = page.evaluate("document.getElementById('wheelResult').querySelectorAll('img,script,b,a,iframe,[onerror],[onmouseover]').length")
+        check(nel == 0 and page.evaluate("window.__pwn === undefined"), f"formulas: input {k + 1} ({e[:28]}…) makes no element and runs nothing")
+    page.fill("#wheelQuestions", "$f'(x)$ ja $v'$"); page.click("#wheelSpin"); page.wait_for_function("!document.getElementById('wheelSpin').disabled", timeout=15000)
+    check(page.evaluate("document.getElementById('wheelResult').textContent.includes('f\\u2032') && document.getElementById('wheelResult').textContent.includes('v\\u2032')"), "formulas: a prime (f', v') is kept, not dropped")
+    page.fill("#wheelQuestions", "Hinta on 5 \\$ ja 6 \\$ ja $x$")
+    page.click("#wheelSpin"); page.wait_for_function("!document.getElementById('wheelSpin').disabled", timeout=15000)
+    check(page.evaluate("document.getElementById('wheelResult').textContent.replace(/\\s+/g, ' ').includes('Hinta on 5 $ ja 6 $ ja')"), "formulas: \\$ is a plain dollar sign")
+    # an old list (no formula, one stray dollar sign) is unchanged
+    page.fill("#wheelQuestions", old_list); page.click("#wheelSpin"); page.wait_for_function("!document.getElementById('wheelSpin').disabled", timeout=15000)
+    check(page.evaluate("document.querySelectorAll('#wheelResult .wr-math').length") == 0 and "$" in page.evaluate("document.getElementById('wheelResult').textContent + (document.getElementById('wheelQuestions').value)"), "formulas: an old list with a single $ shows as plain text")
+    # storage and network
+    st = page.evaluate("JSON.stringify([localStorage, sessionStorage])")
+    check("frac" not in st and "Laske" not in st and "mv^2" not in st, "formulas: no formula or question in storage")
+    # (the timer card's own frame, a separate page, is not the wheel; the formula code makes no request in the page itself)
+    check(not errs and not page.evaluate("performance.getEntriesByType('resource').filter(e => !/^(file|data|blob):/.test(e.name) && e.initiatorType !== 'iframe').map(e => e.name)"), f"formulas: no network request from the page, no page error ({errs[:2]})")
+    ctx.close()
+    # 360 px: the panel fits
+    ctx, page, reqs, errs = open_page(br, width=360, height=780, touch=True)
+    open_wheel(page); page.click("#wheelTabQ"); page.click("#wheelAddF")
+    page.evaluate("document.getElementById('wheelFormula').scrollIntoView()")
+    g = page.evaluate("""() => { const p = document.getElementById('wheelFormula').getBoundingClientRect(), w = document.documentElement;
+      return {right: p.right, vw: innerWidth, over: w.scrollWidth - w.clientWidth, small: [...document.querySelectorAll('#wheelFormula button')].filter(b => b.getBoundingClientRect().height < 40 || b.getBoundingClientRect().width < 40).map(b => b.title)}; }""")
+    check(g["right"] <= g["vw"] + 1 and g["over"] <= 1 and not g["small"], f"formulas: at 360 px the panel fits and every control is at least 40 px ({g})")
+    if SHOTS:
+        page.keyboard.type("\\frac{1}{2}mv^2"); page.screenshot(path=os.path.join(SHOTS, "onnenpyora-360-kaavasyotto.png"))
+    ctx.close()
+    # ---- old saved data (teacher's requirement: saved boards and settings load as before) -----------------
+    ctx, page, reqs, errs = open_page(br, reduced=True)
+    DBN, STOREN = 'kiviruukki-classroom', 'boards'
+    OLD_NOTE = '<p>Hinta 5 $ ja 6 $ yhteensä</p><p>Maksu $5–$10 tai 3$ ja 4$</p><p><span class="math" contenteditable="false" data-latex="x^2+1">x</span> ja \\$ päällä</p>'
+    page.evaluate("""([n, DBN, STOREN]) => { localStorage.setItem('kiviruukki.wheel', JSON.stringify({mode: 'numbers', max: 12, off: [3, 5], remove: true, sound: false}));
+      return new Promise(res => { const r = indexedDB.open(DBN, 1); r.onupgradeneeded = () => r.result.createObjectStore(STOREN, {keyPath: 'id'});
+        r.onsuccess = () => { const t = r.result.transaction(STOREN, 'readwrite'); t.objectStore(STOREN).put({id: 'bold1', name: 'Vanha taulu', html: n, strokes: [], created: 1}); t.oncomplete = () => res(); }; }); }""", [OLD_NOTE, DBN, STOREN])
+    page.reload(); page.wait_for_selector("#wheel", state="attached"); page.wait_for_selector(".board-tab")
+    page.click(".board-tab button:text('Vanha taulu')")
+    page.wait_for_function("document.querySelector('#editor .math .mq-root-block')", timeout=10000)
+    check(page.evaluate("document.getElementById('editor').querySelectorAll('p').length") == 3 and "Hinta 5 $ ja 6 $ yhteensä" in page.inner_text("#editor") and "Maksu $5–$10 tai 3$ ja 4$" in page.inner_text("#editor"),
+          "old saved board: a saved board with dollar signs opens as it was")
+    check(page.evaluate("document.querySelector('#editor .math').dataset.latex") == "x^2+1", "old saved board: an existing equation (data-latex) is still there")
+    open_wheel(page)
+    st = page.evaluate("({mode: window.kiviruukkiWheel && document.getElementById('wheelTabNums').getAttribute('aria-pressed'), max: document.getElementById('wheelMax').value, off: [...document.querySelectorAll('#wheelNums button[aria-pressed=false]')].map(b => b.textContent), remove: document.getElementById('wheelRemove').checked, snd: document.getElementById('wheelSound').dataset.on})")
+    check(st["mode"] == "true" and st["max"] == "12" and st["off"] == ["3", "5"] and st["remove"] is True and st["snd"] == "false", f"old saved settings (mode, max, off numbers, remove, sound) load unchanged ({st})")
+    # the saved settings are written back in the same shape (no new field)
+    page.click("#wheelTabQ")
+    keys = page.evaluate("Object.keys(JSON.parse(localStorage.getItem('kiviruukki.wheel')))")
+    check(sorted(keys) == ["max", "mode", "off", "remove", "sound"], f"the wheel settings keep their shape (no new stored field: {keys})")
+    # old question texts with dollar signs show as plain text, formulas only with the TeX rule
+    for q, expect_math in (("Hinta on 5 $ ja 6 $ yhteensä", 0), ("Maksu $5–$10 tai 3$ ja 4$", 0), ("Se maksaa 5$ ja $ 6", 0), ("Tuplana $$ ei kaava", 0), ("Laske $x^2$ nyt", 1), ("$a$ ja $b$", 2)):
+        page.fill("#wheelQuestions", q); page.click("#wheelSpin"); page.wait_for_function("!document.getElementById('wheelSpin').disabled", timeout=15000)
+        n = page.evaluate("document.querySelectorAll('#wheelResult .wr-math').length")
+        plain = page.evaluate("document.getElementById('wheelResult').textContent.replace(/^1\\.\\s*/, '')")
+        check(n == expect_math and (expect_math or plain.strip() == q), f"old text with dollar signs {q!r}: {n} formula(s), text {'unchanged' if not expect_math else 'with formulas'}")
+    ctx.close()
+    # ---- Tiimit + kysymys (76.10) -----------------------------------------
+    ctx, page, reqs, errs = open_page(br, width=1280, height=1000, reduced=True)
+    open_wheel(page); page.click("#wheelTabT")
+    chip = lambda: page.inner_text("#wheelTeamBar").replace("\n", " ")
+    board = lambda: page.inner_text("#wheelBoard").replace("\n", " ")
+    def draw(mark=None):
+        page.click("#wheelSpin"); page.wait_for_function("!document.getElementById('wheelSpin').disabled || document.querySelector('.wheel-end')", timeout=15000)
+        if mark: page.click("#wheelOk" if mark == "ok" else "#wheelNo")
+    check(page.get_attribute("#wheelTabT", "aria-pressed") == "true" and page.is_visible("#wheelTeamsPane") and page.is_visible("#wheelQPane"), "teams: the tab shows the team settings and the question list")
+    check(page.input_value("#wheelTeamN") == "4" and page.input_value("#wheelTeamRounds") == "10" and page.get_attribute("#wheelOrdCyc", "aria-pressed") == "true", "teams: defaults 4 teams, 10 rounds, Kiertävä")
+    check(chip() == "Vuorossa: Tiimi 1 Kierros 1/10", f"teams: before the first draw the chip names the first team and the round ({chip()!r})")
+    page.fill("#wheelQuestions", "Kysymys A\nKysymys B\nKysymys C\nKysymys D")
+    page.fill("#wheelTeamN", "3"); page.dispatch_event("#wheelTeamN", "change"); page.fill("#wheelTeamRounds", "2"); page.dispatch_event("#wheelTeamRounds", "change")
+    page.fill('#wheelTeamNames input[data-i="0"]', "Testinimi Alfa"); page.fill('#wheelTeamNames input[data-i="1"]', "Testinimi Beeta")
+    check(page.locator("#wheelBoard .wheel-brow").count() == 3 and "Testinimi Alfa" in board() and "Tiimi 3" in board(), f"teams: three scoreboard rows, own names and defaults ({board()!r})")
+    seq = []
+    for k, m in enumerate(["ok", "ok", "no", "no", "ok", "ok"]):
+        draw(m)
+        seq.append(chip() if k < 5 else page.inner_text("#wheelTeamBar").replace("\n", " "))
+        if k == 0:
+            check(page.is_disabled("#wheelTeamN") and page.is_disabled("#wheelTeamRounds") and page.is_disabled("#wheelOrdRnd"), "teams: number, rounds and order are locked after the first draw")
+            check(not page.is_disabled('#wheelTeamNames input[data-i="0"]'), "teams: a team name can still be edited")
+            check(board().replace(" ", "").startswith("TestinimiAlfa1"), f"teams: ✓ gives the team on turn one point ({board()!r})")
+    check(seq[:5] == ["Vuorossa: Testinimi Alfa Kierros 1/2", "Vuorossa: Testinimi Beeta Kierros 1/2", "Vuorossa: Tiimi 3 Kierros 1/2", "Vuorossa: Testinimi Alfa Kierros 2/2", "Vuorossa: Testinimi Beeta Kierros 2/2"] and seq[5] == "Kierros 2/2",
+          f"teams: fixed order, three teams, two rounds, the chip and round follow ({seq})")
+    b = board().replace(" ", "")
+    check("TestinimiAlfa1" in b and "TestinimiBeeta2" in b and "Tiimi31" in b and "Voittaja:TestinimiBeeta(2p)" in b, f"teams: points Alfa 1, Beeta 2, Tiimi 3 one and the winner ({board()!r})")
+    check(page.is_disabled("#wheelSpin") and page.is_visible(".wheel-end button"), "teams: the game is over: Pyöräytä locked, Aloita alusta shown")
+    page.click("#wheelOk")   # take the last mark back: the winner goes away and the game is open again
+    check(not page.is_visible(".wheel-end") and not page.is_disabled("#wheelSpin"), "teams: taking the last mark back reopens the last turn")
+    page.click("#wheelOk")
+    page.click(".wheel-end button")
+    check(chip() == "Vuorossa: Testinimi Alfa Kierros 1/2" and all(x == "0" for x in page.eval_on_selector_all(".wheel-bpts", "e => e.map(x => x.textContent)")), f"teams: Aloita alusta zeroes rounds and points ({chip()!r})")
+    check(not page.is_disabled("#wheelTeamN") and page.input_value("#wheelTeamN") == "3" and page.input_value('#wheelTeamNames input[data-i="0"]') == "Testinimi Alfa", "teams: after Aloita alusta the settings are open and kept")
+    # tie, mark change and take-back
+    draw("ok"); check(page.inner_text("#wheelOkN") == "1", "teams: ✓ counted")
+    page.click("#wheelNo"); check("1" not in board().replace("Testinimi Alfa", "").replace("Testinimi Beeta", "").replace("Tiimi 3", "") , f"teams: ✗ after ✓ changes the mark and the point goes ({board()!r})")
+    page.click("#wheelNo"); draw("ok")
+    for _ in range(3): draw("ok" if _ % 2 else "no")
+    draw("no")
+    tie = page.inner_text(".wheel-end span") if page.is_visible(".wheel-end") else ""
+    check(tie.startswith("Tasapeli:") or tie.startswith("Voittaja:"), f"teams: the end line is a winner or a tie ({tie!r})")
+    # a tie for sure: 2 teams, 1 round, one ✓ each
+    page.click("#wheelReset"); page.click("#wheelOrdCyc")
+    page.fill("#wheelTeamN", "2"); page.dispatch_event("#wheelTeamN", "change"); page.fill("#wheelTeamRounds", "1"); page.dispatch_event("#wheelTeamRounds", "change")
+    draw("ok"); draw("ok")
+    check(page.inner_text(".wheel-end span").startswith("Tasapeli: Testinimi Alfa, Testinimi Beeta (1 p)"), f"teams: a tie is named as a tie ({page.inner_text('.wheel-end span')!r})")
+    # questions start again: 2 questions, 6 draws
+    page.fill("#wheelQuestions", "Eka\nToka"); page.click("#wheelReset")
+    page.fill("#wheelTeamN", "3"); page.dispatch_event("#wheelTeamN", "change"); page.fill("#wheelTeamRounds", "2"); page.dispatch_event("#wheelTeamRounds", "change")
+    n = 0
+    for k in range(6):
+        if page.is_disabled("#wheelSpin"): break
+        draw("ok"); n += 1
+    check(n == 6 and page.is_visible(".wheel-end"), f"teams: with two questions six draws work (the list starts again) ({n})")
+    # random order: every team once in every round
+    page.click("#wheelReset"); page.click("#wheelOrdRnd")
+    page.fill("#wheelTeamN", "4"); page.dispatch_event("#wheelTeamN", "change"); page.fill("#wheelTeamRounds", "3"); page.dispatch_event("#wheelTeamRounds", "change")
+    rounds = {}
+    for k in range(12):
+        draw("ok" if k % 3 else None)
+        c = chip(); m = __import__("re").search(r"Vuorossa: (.+?) Kierros (\d+)/3", c)
+        if m: rounds.setdefault(m.group(2), []).append(m.group(1))
+        elif k == 11: rounds.setdefault("3", []).append(page.eval_on_selector(".wheel-bname:has(+ .wheel-bbar)", "e => e.textContent") and "")
+    ok = all(sorted(v)[:3] == sorted(set(v))[:3] for v in rounds.values()) and all(len(set(rounds[r])) == len(rounds[r]) for r in ("1", "2"))
+    check(ok and len(rounds["1"]) == 4 and len(rounds["2"]) == 4, f"teams: random order: in rounds 1 and 2 every team answers exactly once ({rounds})")
+    # nothing stored, nothing sent
+    st = page.evaluate("JSON.stringify([localStorage, sessionStorage])")
+    check("Testinimi" not in st and "Eka" not in st, "teams: no team name or question in storage")
+    keys = page.evaluate("Object.keys(JSON.parse(localStorage.getItem('kiviruukki.wheel') || '{}'))")
+    check(sorted(keys) == ["max", "mode", "off", "remove", "sound"], f"teams: the stored wheel settings keep their shape ({keys})")
+    check(not errs and not page.evaluate("performance.getEntriesByType('resource').filter(e => !/^(file|data|blob):/.test(e.name) && e.initiatorType !== 'iframe').map(e => e.name)"), f"teams: no network request from the page, no page error ({errs[:2]})")
+    # a reload: nothing of the game is left (mode may be remembered, the teams are not)
+    page.reload(); page.wait_for_selector("#wheel", state="attached"); open_wheel(page)
+    check(page.input_value("#wheelTeamN") == "4" and page.get_attribute("#wheelTabT", "aria-pressed") != "x", "teams: a reload starts clean (default settings)")
+    ctx.close()
+    # large view and English
+    ctx, page, reqs, errs = open_page(br, width=1280, height=720, reduced=True)
+    open_wheel(page); page.click("#wheelTabT"); page.fill("#wheelQuestions", "Eka\nToka\nKolmas")
+    page.click("#wheelSpin"); page.click("#wheelOk"); page.click("#wheelBig")
+    g = page.evaluate("""() => { const r = e => document.querySelector(e).getBoundingClientRect(); const b = r('#wheelBoard'), c = r('#wheelTeamBar'), w = r('#wheel');
+      return {board: b.height > 0 && b.bottom <= w.bottom + 1 && b.right <= w.right + 1, bar: c.height > 0 && c.top >= w.top - 1}; }""")
+    check(g["board"] and g["bar"] and page.is_visible("#wheelBoard") and page.is_visible("#wheelTeamBar"), f"teams: the large view shows the chip and the scoreboard inside the screen ({g})")
+    page.keyboard.press("Escape")
+    page.dispatch_event("#langBtn", "click")   # the open wheel card can cover the button at CI's layout
+    check(page.inner_text("#wheelTeamBar").replace("\n", " ").startswith("Turn: ") and "Round 1/10" in page.inner_text("#wheelTeamBar") and page.get_attribute("#wheelTabT", "aria-label") == "Teams + question", f"teams: English texts ({page.inner_text('#wheelTeamBar')!r})")
+    ctx.close()
+    # 360 px
+    ctx, page, reqs, errs = open_page(br, width=360, height=780, touch=True, reduced=True)
+    open_wheel(page); page.click("#wheelTabT"); page.fill("#wheelQuestions", "Eka\nToka")
+    page.click("#wheelSpin"); page.click("#wheelOk")
+    g = page.evaluate("""() => { const w = document.documentElement; const small = [...document.querySelectorAll('#wheelTeamsPane button, #wheelTeamsPane input, #wheelTabT, #wheelSpin, #wheelOk, #wheelNo, .wheel-end button')].filter(b => b.offsetParent && (b.getBoundingClientRect().height < 40 || b.getBoundingClientRect().width < 40)).map(b => b.id || b.title);
+      const wb = document.querySelector('.wheel-body'); return {over: w.scrollWidth - w.clientWidth, inner: wb.scrollWidth - wb.clientWidth, small}; }""")
+    check(g["over"] <= 1 and g["inner"] <= 1 and not g["small"], f"teams: at 360 px nothing sticks out and every control is at least 40 px ({g})")
+    if SHOTS:
+        page.screenshot(path=os.path.join(SHOTS, "onnenpyora-360-tiimit.png"))
+    ctx.close()
+    # ---- text colour palette (teacher 2026-12-13): Studeo's violet and brown added at the end, existing colours and order kept ----
+    ctx, page, reqs, errs = open_page(br, width=360, height=780, touch=True)
+    sw = page.evaluate("""() => [...document.querySelectorAll('#fmtBar .fmt-swatch')].map(b => {
+      const r = b.getBoundingClientRect();
+      return {c: b.dataset.color, t: b.title, a: b.getAttribute('aria-label'), r: r.right, l: r.left};})""")
+    check([x["c"] for x in sw] == ["#012169", "#f35f9f", "#e11d48", "#16a34a", "#2563eb", "#f59e0b", "#111111", "#a030e0", "#b34a00"],
+          f"palette: the old seven colours in their order, then violet and brown ({[x['c'] for x in sw]})")
+    check([x["t"] for x in sw][-2:] == ["Liila", "Ruskea"] and all(x["t"] == x["a"] and x["t"] for x in sw),
+          "palette: every colour button has an aria-label equal to its title")
+
+    def _lum(h):
+        c = [int(h[i:i + 2], 16) / 255 for i in (1, 3, 5)]
+        c = [v / 12.92 if v <= .03928 else ((v + .055) / 1.055) ** 2.4 for v in c]
+        return .2126 * c[0] + .7152 * c[1] + .0722 * c[2]
+    for x in sw[-2:]:
+        check(1.05 / (_lum(x["c"]) + .05) >= 4.5, f"palette: {x['t']} {x['c']} has contrast >= 4.5:1 on white")
+    check(page.evaluate("document.documentElement.scrollWidth <= innerWidth"), "palette: nothing sticks out at 360 px")
+    ctx.close()
     # screenshots (names, with a tally) at 360 and 1280 px
     if SHOTS:
         for (w, h) in ((1280, 720), (360, 780)):
@@ -715,6 +964,388 @@ with sync_playwright() as pw:
             page.click("#wheelBig"); page.wait_for_timeout(200)
             page.screenshot(path=os.path.join(SHOTS, f"onnenpyora-{w}-pisteet-isona.png"))
             ctx.close()
+
+    # ---- Peruuta / Tee uudelleen: one history per board (work queue 76.9) ----------------------------------------------
+    INK = "(() => { const c = document.getElementById('drawCanvas'); const d = c.getContext('2d').getImageData(0, 0, c.width, c.height).data; let n = 0; for (let i = 3; i < d.length; i += 4) if (d[i]) n++; return n; })()"
+    ST = lambda page: page.evaluate("document.getElementById('editor').innerText.replace(/\\s+/g, ' ').trim()")
+    UNDO_OFF = lambda page: page.is_disabled("#undoBtn")
+    REDO_OFF = lambda page: page.is_disabled("#redoBtn")
+
+    def board_page(width=1280, height=720, touch=False):
+        ctx, page, reqs, errs = open_page(br, width=width, height=height, reduced=True, touch=touch)
+        page.wait_for_selector(".board-tab.on")
+        return ctx, page, reqs, errs
+
+    def stroke(page, y, x0=200, x1=500):
+        box = page.locator("#drawCanvas").bounding_box()
+        page.mouse.move(box["x"] + x0, box["y"] + y); page.mouse.down()
+        page.mouse.move(box["x"] + (x0 + x1) / 2, box["y"] + y + 20, steps=4); page.mouse.move(box["x"] + x1, box["y"] + y, steps=4)
+        page.mouse.up()
+
+    def type_step(page, txt):
+        page.click("#editor"); page.keyboard.press("End"); page.keyboard.type(txt); page.wait_for_timeout(450)
+
+    ctx, page, reqs, errs = board_page()
+    check(UNDO_OFF(page) and REDO_OFF(page), "undo: both buttons are disabled on a new board")
+    check(page.get_attribute("#undoBtn", "aria-label") == "Peruuta viimeisin muutos" and page.get_attribute("#redoBtn", "aria-label") == "Tee uudelleen peruttu muutos"
+          and page.inner_text("#undoBtn") == "Peruuta" and page.inner_text("#redoBtn") == "Tee uudelleen",
+          "undo: buttons are named Peruuta and Tee uudelleen, with aria-labels that contain the visible name")
+    page.click("#penBtn")
+    ink = [0]
+    for k, y in enumerate((90, 160, 230)):
+        stroke(page, y); ink.append(page.evaluate(INK))
+    check(ink[0] < ink[1] < ink[2] < ink[3] and not UNDO_OFF(page) and REDO_OFF(page), f"undo: three pen strokes draw ink {ink}, Peruuta is enabled, Tee uudelleen is not")
+    page.click("#undoBtn"); a = page.evaluate(INK)
+    page.click("#undoBtn"); b = page.evaluate(INK)
+    check((a, b) == (ink[2], ink[1]), f"undo: two clicks on Peruuta remove the last two strokes one at a time ({a}, {b})")
+    check(not REDO_OFF(page), "undo: Tee uudelleen is enabled after Peruuta")
+    page.click("#redoBtn"); check(page.evaluate(INK) == ink[2], "undo: Tee uudelleen brings the stroke back")
+    stroke(page, 300); new = page.evaluate(INK)
+    check(REDO_OFF(page) and new > ink[2], "undo: a new stroke ends the redo line")
+    page.keyboard.press("Control+z"); check(page.evaluate(INK) == ink[2], "undo: Ctrl+Z in pen mode removes the last stroke")
+    page.keyboard.press("Control+Shift+z"); check(page.evaluate(INK) == new, "undo: Ctrl+Shift+Z redoes it")
+    page.keyboard.press("Control+z"); page.keyboard.press("Control+y"); check(page.evaluate(INK) == new, "undo: Ctrl+Y redoes it")
+    # shapes and the eraser are steps too
+    page.click('#penBar [data-tool="rect"]'); stroke(page, 370, 100, 300); withrect = page.evaluate(INK)
+    page.click("#undoBtn"); check(page.evaluate(INK) < withrect, "undo: a drawn shape is one step")
+    page.click("#redoBtn")
+    page.click("#eraserBtn"); stroke(page, 300); erased = page.evaluate(INK)
+    check(erased < withrect, "undo: the eraser removed something")
+    page.click("#undoBtn"); check(page.evaluate(INK) == withrect, "undo: Peruuta brings back what the eraser removed")
+    reqs = [u for u in reqs if "fonts.g" not in u]   # the page's own web-font link, there before this change
+    check(not errs and not reqs, f"undo: no script error and no network request ({errs}, {reqs})")
+    # everything undone
+    while not UNDO_OFF(page): page.click("#undoBtn")
+    check(page.evaluate(INK) == 0, "undo: all the way back the board is empty and Peruuta is disabled")
+    ctx.close()
+
+    # text, mixed with a drawing; Tyhjennä and Ctrl+A clearing are one step each
+    ctx, page, reqs, errs = board_page()
+    type_step(page, "Alfa"); type_step(page, " Beeta"); type_step(page, " Gamma")
+    page.keyboard.press("Control+z"); check(ST(page) == "Alfa Beeta", f"undo: Ctrl+Z in the text undoes the last typed piece ({ST(page)!r})")
+    page.click("#undoBtn"); check(ST(page) == "Alfa", "undo: Peruuta undoes the next piece")
+    page.keyboard.press("Control+y"); check(ST(page) == "Alfa Beeta", "undo: Ctrl+Y redoes text")
+    page.click("#penBtn"); stroke(page, 300); page.click("#penDoneBtn"); inked = page.evaluate(INK)
+    page.click("#clearText"); page.click("#uiOk"); page.wait_for_timeout(100)
+    check(ST(page) == "" and page.evaluate(INK) == 0, "undo: Tyhjennä clears text and drawing")
+    page.click("#undoBtn")
+    check(ST(page) == "Alfa Beeta" and page.evaluate(INK) == inked, "undo: one Peruuta brings back both the text and the drawing after Tyhjennä")
+    page.click("#editor"); page.keyboard.press("Control+a"); page.keyboard.press("Delete"); page.wait_for_timeout(100)
+    check(ST(page) == "" and page.evaluate(INK) == 0, "undo: Ctrl+A and Delete clear the board")
+    page.keyboard.press("Control+z")
+    check(ST(page) == "Alfa Beeta" and page.evaluate(INK) == inked, "undo: Ctrl+Z brings back everything after Ctrl+A Delete")
+    # a bold word and an equation are steps; the equation comes back as an equation
+    page.evaluate("""() => { const e = document.getElementById('editor'); e.focus(); const r = document.createRange(); r.selectNodeContents(e); getSelection().removeAllRanges(); getSelection().addRange(r); }""")
+    page.click('#fmtBar [data-cmd="bold"]'); page.wait_for_timeout(450)
+    check(page.evaluate("!!document.querySelector('#editor b, #editor strong')"), "undo: bold applied")
+    page.click("#undoBtn"); check(not page.evaluate("!!document.querySelector('#editor b, #editor strong')"), "undo: Peruuta takes the bold back")
+    page.click("#editor"); page.keyboard.press("End"); page.keyboard.press("Control+e"); page.wait_for_timeout(200)
+    page.keyboard.type("x^2"); page.keyboard.press("Control+e"); page.wait_for_timeout(450)
+    check(page.evaluate("document.querySelectorAll('#editor .math').length") == 1, "undo: an equation was added")
+    page.click("#undoBtn"); check(page.evaluate("document.querySelectorAll('#editor .math').length") == 0, "undo: Peruuta removes the equation")
+    page.click("#redoBtn"); check(page.evaluate("document.querySelectorAll('#editor .math').length") == 1 and page.evaluate("document.querySelector('#editor .math').dataset.latex") == "x^2",
+                                  "undo: Tee uudelleen brings it back with its LaTeX")
+    ctx.close()
+
+    # at most 50 steps
+    ctx, page, reqs, errs = board_page()
+    for k in range(60):
+        page.evaluate("(k) => { const e = document.getElementById('editor'); e.append(document.createTextNode('x' + k + ' ')); e.dispatchEvent(new Event('input', {bubbles: true})); }", k)
+        page.wait_for_timeout(330)
+    n = 0
+    while not UNDO_OFF(page) and n < 80:
+        page.click("#undoBtn"); n += 1
+    check(n == 50, f"undo: the history holds exactly 50 steps ({n})")
+    ctx.close()
+
+    # boards: each board has its own history; the one you left keeps it
+    ctx, page, reqs, errs = board_page()
+    type_step(page, "Yksi"); type_step(page, " kaksi")
+    page.click(".board-add"); page.fill("#uiInput", "Taulu 2"); page.click("#uiOk"); page.wait_for_timeout(400)
+    check(UNDO_OFF(page) and ST(page) == "", "undo (boards): a new board starts with nothing to undo")
+    type_step(page, "Toinen"); type_step(page, " taulu")
+    page.click(".board-tab:first-child > button"); page.wait_for_timeout(400)
+    check(ST(page) == "Yksi kaksi" and not UNDO_OFF(page), "undo (boards): back on the first board its own history is still there")
+    page.click("#undoBtn"); check(ST(page) == "Yksi", "undo (boards): Peruuta on Taulu 1 touches only Taulu 1")
+    page.click(".board-tab:nth-child(2) > button"); page.wait_for_timeout(400)
+    check(ST(page) == "Toinen taulu", "undo (boards): Taulu 2 was not changed by it")
+    page.click("#undoBtn"); check(ST(page) == "Toinen", "undo (boards): Peruuta on Taulu 2 undoes its own last step")
+    page.click(".board-tab:first-child > button"); page.wait_for_timeout(400)
+    check(ST(page) == "Yksi" and not REDO_OFF(page), "undo (boards): Taulu 1 keeps its redo step")
+    page.click("#redoBtn"); check(ST(page) == "Yksi kaksi", "undo (boards): Tee uudelleen restores Taulu 1's text")
+    # Tallenna / Avaa: the file has the old format, holds the undone state, no history; an old file opens; nothing else is stored
+    page.click("#undoBtn"); page.wait_for_timeout(100)
+    with page.expect_download() as dl:
+        page.locator(".board-io").nth(0).click()
+    import json as _json
+    data = _json.loads(pathlib.Path(dl.value.path()).read_text(encoding="utf-8"))
+    check(set(data) == {"app", "version", "exported", "boards"} and data["version"] == 1 and all(set(b) == {"id", "name", "html", "strokes", "created", "updated"} for b in data["boards"]),
+          "undo (save): the board file keeps its format (no history in it)")
+    first = next(b for b in data["boards"] if "Yksi" in b["html"])
+    check("kaksi" not in first["html"], "undo (save): the file holds the undone state of Taulu 1")
+    store = page.evaluate("JSON.stringify([Object.entries(localStorage), Object.entries(sessionStorage)])")
+    check("Yksi" not in store and "hist" not in store.lower(), "undo: no board text or history in localStorage or sessionStorage")
+    old = {"app": "kiviruukki-classroom", "version": 1, "exported": "2026-12-01T00:00:00Z",
+           "boards": [{"id": "vanha1", "name": "Vanha taulu", "html": "<div>Vanha teksti</div>", "strokes": [{"c": "#012169", "w": 6, "p": [[20, 20], [120, 60], [220, 20]]}], "created": 1, "updated": 1}]}
+    pathlib.Path("/tmp/_vanha_taulu.json").write_text(_json.dumps(old), encoding="utf-8")
+    page.set_input_files("input[type=file][accept*=json]", "/tmp/_vanha_taulu.json"); page.wait_for_selector("#uiOk"); page.click("#uiOk"); page.wait_for_timeout(500)
+    check(ST(page) == "Vanha teksti" and page.evaluate(INK) > 0 and UNDO_OFF(page), "undo (open): an old board file opens with its text and drawing and nothing to undo")
+    stroke_ok = True
+    page.click("#penBtn"); stroke(page, 200); inked2 = page.evaluate(INK); page.click("#undoBtn")
+    check(page.evaluate(INK) < inked2 and ST(page) == "Vanha teksti", "undo (open): a stroke on an opened board can be undone")
+    ctx.close()
+
+    # a phone: 360 px, touch; the buttons fit the screen, no sideways scrolling, and a tap works
+    ctx, page, reqs, errs = board_page(360, 740, touch=True)
+    box = page.locator("#undoBtn").bounding_box(); box2 = page.locator("#redoBtn").bounding_box()
+    check(box and box2 and box["x"] >= 0 and box2["x"] + box2["width"] <= 360 and box["height"] >= 40 and box2["height"] >= 40,
+          f"undo (360 px): both buttons are inside the screen ({box}, {box2})")
+    check(page.evaluate("document.documentElement.scrollWidth <= window.innerWidth"), "undo (360 px): no sideways scrolling")
+    page.click("#penBtn")
+    # in pen mode on a phone the text bar and the pen bar take most of the screen: the drawing area must still be at least 100 px high and
+    # lie inside the screen, and the strokes are drawn inside it (a stroke below its bottom edge draws nothing)
+    cb = page.locator("#drawCanvas").bounding_box(); area = page.evaluate("(() => { const r = document.getElementById('noteBody').getBoundingClientRect(); return Math.min(r.bottom, innerHeight) - Math.max(r.top, 0); })()")
+    check(area >= 100, f"undo (360 px): the drawing area in pen mode is at least 100 px high ({area:.0f} px)")
+    y1, y2 = 30, min(area - 30, 90)
+    stroke(page, y1, 40, 300); i1 = page.evaluate(INK); stroke(page, y2, 40, 300)
+    check(page.evaluate(INK) > i1, "undo (360 px): the second stroke was drawn inside the drawing area")
+    page.tap("#undoBtn"); check(page.evaluate(INK) == i1, "undo (touch, 360 px): a tap on Peruuta removes the last stroke")
+    page.tap("#redoBtn"); check(page.evaluate(INK) > i1, "undo (touch, 360 px): a tap on Tee uudelleen brings it back")
+    if SHOTS:
+        os.makedirs(SHOTS, exist_ok=True); page.screenshot(path=os.path.join(SHOTS, "peruuta-360-jalkeen.png"))
+    ctx.close()
+
+    # English
+    ctx, page, reqs, errs = board_page()
+    page.click("#langBtn")
+    check(page.inner_text("#undoBtn") == "Undo" and page.inner_text("#redoBtn") == "Redo" and page.get_attribute("#undoBtn", "aria-label") == "Undo the last change"
+          and page.get_attribute("#redoBtn", "title") == "Redo the undone change (Ctrl+Y)", "undo (en): the buttons and their labels are in English")
+    ctx.close()
+
+    # ---- pen colours = text colours (work queue 76.11, B 423) ------------------------------------------------------------
+    ctx, page, reqs, errs = board_page()
+    txt = page.evaluate("[...document.querySelectorAll('#fmtBar .fmt-swatch')].map(b => [b.dataset.color, b.title, b.getAttribute('aria-label')])")
+    pen = page.evaluate("[...document.querySelectorAll('#penBar .swatch')].map(b => [b.dataset.color, b.title, b.getAttribute('aria-label')])")
+    check(txt == pen and len(pen) == 9 and ["#a030e0", "Liila", "Liila"] in pen and ["#b34a00", "Ruskea", "Ruskea"] in pen,
+          f"pen colours: the pen has exactly the text colours, Liila and Ruskea included ({pen})")
+    page.click("#penBtn")
+    for hexc in ("#a030e0", "#b34a00", "#111111"):
+        page.click(f'#penBar .swatch[data-color="{hexc}"]'); n0 = page.evaluate(INK)
+        stroke(page, 90 + 70 * ["#a030e0", "#b34a00", "#111111"].index(hexc))
+        check(page.evaluate(INK) > n0 and page.evaluate("document.querySelector('#penBar .swatch.on').dataset.color") == hexc, f"pen colours: {hexc} can be chosen and draws")
+    px = page.evaluate("""() => { const c = document.getElementById('drawCanvas'), d = c.getContext('2d').getImageData(0, 0, c.width, c.height).data, seen = new Set();
+      for (let i = 0; i < d.length; i += 4) if (d[i + 3] === 255) seen.add('#' + [d[i], d[i + 1], d[i + 2]].map(v => v.toString(16).padStart(2, '0')).join('')); return [...seen]; }""")
+    check({"#a030e0", "#b34a00", "#111111"} <= set(px), f"pen colours: the three new colours are on the canvas ({px[:6]})")
+    page.click("#undoBtn"); page.click("#undoBtn"); page.click("#undoBtn")
+    check(page.evaluate(INK) == 0, "pen colours: strokes in the new colours are undone like any other")
+    ctx.close()
+
+    # ---- drawing mode: one pen bar (work queue 76.12, B 428) -------------------------------------------------------------
+    VIS = "(sel) => [...document.querySelectorAll(sel)].filter(e => { const r = e.getBoundingClientRect(); const cs = getComputedStyle(e); return r.width > 0 && r.height > 0 && cs.visibility !== 'hidden'; })"
+    for (w, h, touch) in ((1280, 720, False), (390, 780, True), (360, 740, True)):
+        ctx, page, reqs, errs = board_page(w, h, touch=touch)
+        type_step(page, "Teksti")
+        page.click("#penBtn"); stroke(page, 30, 40, 250); stroke(page, 60, 40, 250)
+        vis = lambda sel: page.evaluate(f"({VIS})({sel!r}).map(e => (e.id || e.className) + ':' + e.textContent.trim())")
+        check(vis("#fmtBar, #addMathBtn, #toolbarBtn, #addImageBtn, #penBtn, #textSmaller, #textLarger, #clearText") == [], f"drawing mode ({w}): the text bar is hidden ({vis('#fmtBar, #penBtn, #clearText')})")
+        kyna = [t for t in vis("button") if "Kynä" in t]
+        tyh = [t for t in vis("button") if t.split(":", 1)[1].startswith("Tyhjennä")]
+        check(len(kyna) == 1 and len(tyh) == 1, f"drawing mode ({w}): one Kynä and one Tyhjennä button are visible ({kyna}, {tyh})")
+        inbar = page.evaluate(f"({VIS})('#penBar #undoBtn, #penBar #redoBtn, #penBar #eraserBtn, #penBar #penDoneBtn, #penBar .swatch, #penBar .size, #penBar .tool').length")
+        check(inbar == 5 + 9 + 3 + 4 and page.evaluate("!!document.querySelector('#penBar #undoGrp')"), f"drawing mode ({w}): the pen bar holds the tools, 9 colours, 3 sizes, Pyyhekumi, Peruuta, Tee uudelleen and Valmis ({inbar})")
+        area = page.evaluate("(() => { const r = document.getElementById('noteBody').getBoundingClientRect(); return Math.min(r.bottom, innerHeight) - Math.max(r.top, 0); })()")
+        check(area >= (400 if w == 1280 else 250 if w == 390 else 200), f"drawing mode ({w}): the drawing area is large ({area:.0f} px)")
+        ink2 = page.evaluate(INK)
+        page.click("#undoBtn"); check(page.evaluate(INK) < ink2 and not page.is_disabled("#redoBtn"), f"drawing mode ({w}): Peruuta in the pen bar removes the last stroke")
+        page.click("#redoBtn"); check(page.evaluate(INK) == ink2, f"drawing mode ({w}): Tee uudelleen in the pen bar brings it back")
+        page.click("#penDoneBtn")
+        back = page.evaluate("!!document.querySelector('.widget-tools #undoGrp') && !document.querySelector('#penBar #undoGrp')")
+        check(back and len(vis("#fmtBar, #penBtn, #clearText, #undoBtn, #redoBtn")) == 5 and vis("#penBar") == [], f"drawing mode ({w}): Valmis brings the text bar back with Peruuta and Tee uudelleen")
+        page.click("#undoBtn"); check(page.evaluate(INK) < ink2, f"drawing mode ({w}): the history survived leaving the drawing mode")
+        if SHOTS:
+            os.makedirs(SHOTS, exist_ok=True)
+        ctx.close()
+
+    # ---- work queue 94 (B 446): last board, folded toolbar rows, LaTeX beside the formula --------------------
+    for w in (1280, 390):
+        ctx, page, reqs, errs = open_page(br, width=w, height=720 if w == 1280 else 800, reduced=True)
+        page.wait_for_selector(".board-tab")
+        page.click("#editor"); page.keyboard.type("Ensimmäinen"); page.wait_for_timeout(500)
+        page.click(".board-add"); page.fill("#uiInput", "Toinen"); page.click("#uiOk"); page.wait_for_timeout(300)
+        page.click("#editor"); page.keyboard.type("Sisältö B"); page.wait_for_timeout(600)
+        page.reload(); page.wait_for_selector(".board-tab"); page.wait_for_timeout(500)
+        check("Sisältö B" in page.inner_text("#editor") and page.locator(".board-tab.on button").first.inner_text() == "Toinen",
+              f"94 ({w}): a reload opens the board that was open last")
+        page.click(".board-tab button:text('Taulu 1')"); page.wait_for_timeout(300)
+        page.reload(); page.wait_for_selector(".board-tab"); page.wait_for_timeout(500)
+        check("Ensimmäinen" in page.inner_text("#editor"), f"94 ({w}): the last board is the one switched to")
+        page.evaluate("localStorage.setItem('kiviruukki.board', 'poistettu')"); page.reload(); page.wait_for_selector(".board-tab")
+        check(page.locator(".board-tab.on").count() == 1, f"94 ({w}): an unknown remembered board falls back to a board that opens")
+        # folded by default; remembered
+        page.click("#toolbarBtn")
+        check(not page.evaluate("document.getElementById('mathToolbar').classList.contains('more')"), f"94 ({w}): Lisää merkkejä is folded by default")
+        page.click("#addMathBtn"); page.wait_for_selector(".math-editor")
+        vis = lambda sel: page.evaluate(f"[...document.querySelectorAll({sel!r})].filter(e => e.offsetParent !== null).length")
+        check(vis(".tb-extra button") == 0 and vis(".tb-eq button:not(.tb-label)") == 0 and vis(".tb-eq .tb-label") == 1,
+              f"94 ({w}): the extra symbols and the KAAVA buttons are folded, only their label shows")
+        page.click(".tb-eq .tb-label"); check(vis(".tb-eq button:not(.tb-label)") > 5, f"94 ({w}): the KAAVA label opens the formula buttons")
+        page.click(".tb-more"); check(vis(".tb-extra button") > 5, f"94 ({w}): Lisää merkkejä opens the extra symbols")
+        page.keyboard.press("Escape"); page.reload(); page.wait_for_selector(".board-tab")
+        page.click("#addMathBtn"); page.wait_for_selector(".math-editor")
+        check(vis(".tb-extra button") > 5 and vis(".tb-eq button:not(.tb-label)") > 5, f"94 ({w}): both open states are remembered")
+        page.click(".tb-more"); page.click(".tb-eq .tb-label")
+        # LaTeX to the right of the formula (wide) / fits (phone)
+        page.keyboard.type("x^2")
+        g = page.evaluate("""(() => { const f = document.querySelector('.math-editor .mq-editable-field').getBoundingClientRect(), t = document.querySelector('.math-editor textarea.latex-src').getBoundingClientRect(), e = document.querySelector('.math-editor').getBoundingClientRect();
+          return {right: t.left >= f.right - 1 && Math.abs((t.top + t.bottom) / 2 - (f.top + f.bottom) / 2) < 60, fits: e.right <= innerWidth + 1 && e.left >= -1}; })()""")
+        if w == 1280:
+            check(g["right"], f"94 ({w}): the LaTeX code is to the right of the formula")
+        check(g["fits"] and page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), f"94 ({w}): the equation editor fits the width")
+        check(page.input_value(".math-editor textarea.latex-src") == "x^2", f"94 ({w}): the LaTeX box still follows the formula")
+        check(not errs, f"94 ({w}): no page errors ({errs})")
+        if SHOTS:
+            os.makedirs(SHOTS, exist_ok=True); page.screenshot(path=os.path.join(SHOTS, f"ruukkitaulu-94-{w}.png"))
+        ctx.close()
+
+    # ---- Nimilista (work queue 100.2): optional remembering of the class list on this device ---------------------------------
+    ctx, page, reqs, errs = open_page(br, reduced=True)
+    open_wheel(page); page.click("#wheelTabNames")
+    page.fill("#wheelNames", "Testinimi Alfa\nTestinimi Beeta\nTestinimi Gamma")
+    check(not page.is_checked("#wheelRemember") and page.evaluate("localStorage.getItem('kiviruukki.roster')") is None
+          and "Testinimi" not in page.evaluate("JSON.stringify({...localStorage})"), "100.2: by default nothing is stored (the box is off)")
+    page.check("#wheelRemember")
+    st = page.evaluate("localStorage.getItem('kiviruukki.roster')")
+    check(st and "Testinimi Beeta" in st, "100.2: ticking Muista lista tällä laitteella stores the list in kiviruukki.roster")
+    check("Testinimi" not in (page.evaluate("localStorage.getItem('kiviruukki.wheel')") or ""), "100.2: the wheel's own settings key holds no name")
+    page.reload(); page.wait_for_selector("#wheel", state="attached"); open_wheel(page); page.click("#wheelTabNames")
+    check(page.input_value("#wheelNames").split("\n") == ["Testinimi Alfa", "Testinimi Beeta", "Testinimi Gamma"] and page.is_checked("#wheelRemember"),
+          "100.2: a reload brings the list back and the box stays ticked")
+    page.check("#wheelRemove") if page.locator("#wheelRemove").count() and not page.is_checked("#wheelRemove") else None
+    page.click("#wheelSpin"); page.wait_for_timeout(1500)
+    left = len([x for x in page.input_value("#wheelNames").split("\n") if x.strip()])
+    st = page.evaluate("localStorage.getItem('kiviruukki.roster')")
+    check(st and st.count("Testinimi") == 3, f"100.2: a drawn name that is out for now stays in the saved list (names left on screen: {left})")
+    # import
+    page.click("#wheelForget")
+    check(page.input_value("#wheelNames") == "" and page.evaluate("localStorage.getItem('kiviruukki.roster')") is None and not page.is_checked("#wheelRemember"),
+          "100.2: Unohda lista deletes the saved list, unticks the box and clears the list")
+    check("Lista on tyhjä" in page.inner_text("#wheelNote") and page.is_disabled("#wheelSpin"), "100.2: an empty list says so and cannot spin")
+    csv = "Nimi;Luokka\n1;\"Testinimi Delta\";26-1X\n\nTestinimi Epsilon;26-1X\n".encode("utf-8")
+    page.set_input_files("#wheelImportFile", files=[{"name": "luokka.csv", "mimeType": "text/csv", "buffer": csv}]); page.wait_for_timeout(300)
+    check(page.input_value("#wheelNames").split("\n") == ["Testinimi Delta", "Testinimi Epsilon"] and "2 nimeä tuotu" in page.inner_text("#wheelRosterNote"),
+          "100.2: a CSV file is imported (header row dropped, row number skipped, quotes removed)")
+    check(page.evaluate("localStorage.getItem('kiviruukki.roster')") is None, "100.2: an import alone stores nothing")
+    page.set_input_files("#wheelImportFile", files=[{"name": "x.txt", "mimeType": "text/plain", "buffer": b"\n  \n"}]); page.wait_for_timeout(300)
+    check("ei löytynyt" in page.inner_text("#wheelRosterNote"), "100.2: a file with no names says so")
+    page.check("#wheelRemember"); page.uncheck("#wheelRemember")
+    check(page.evaluate("localStorage.getItem('kiviruukki.roster')") is None, "100.2: unticking the box deletes the saved list")
+    page.click("#langBtn"); page.wait_for_timeout(200)
+    check(page.inner_text(".wheel-roster .wheel-check") == "Remember the list on this device" and page.inner_text("#wheelForget") == "Forget the list" and page.inner_text("#wheelImport") == "Import from a file",
+          "100.2: the controls are in English")
+    check(not reqs and not errs, f"100.2: no network request and no page errors ({reqs} {errs})")
+    ctx.close()
+    ctx, page, reqs, errs = open_page(br, width=360, height=740, touch=True)
+    open_wheel(page); page.click("#wheelTabNames")
+    ok = page.evaluate("""(() => { const r = document.querySelector('.wheel-roster').getBoundingClientRect(), w = document.getElementById('wheel').getBoundingClientRect();
+      return r.left >= w.left - 1 && r.right <= w.right + 1 && document.documentElement.scrollWidth <= innerWidth + 1; })()""")
+    check(ok, "100.2 (360): the roster controls fit the card")
+    ctx.close()
+    # ---- Tuntirunko (work queue 100.1): the lesson in phases; the Ajastin starts with a phase, the goal shows large --------------
+    # the timer card is an iframe: scripts may press its buttons only on the same origin, so this part runs over http from a local server
+    import functools, http.server, threading
+    class Quiet(http.server.SimpleHTTPRequestHandler):
+        def log_message(self, *a): pass
+    srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Quiet, directory=str(ROOT / "tyokalut")))
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    URL = f"http://127.0.0.1:{srv.server_address[1]}/luokkanaytto.html"
+    ctx = br.new_context(viewport={"width": 1280, "height": 720}, reduced_motion="reduce")
+    page = ctx.new_page(); errs = []; reqs = []
+    page.on("pageerror", lambda e: errs.append(str(e)))
+    page.on("request", lambda r: reqs.append(r.url) if not r.url.startswith(("http://127.0.0.1", "data:", "blob:", "about:")) else None)
+    page.goto(URL); page.wait_for_selector("#lesson", state="attached")
+    page.click('.widget-toggle[data-widget="lesson"]'); page.wait_for_selector("#lesson", state="visible")
+    check(page.locator(".lesson-row").count() == 0 and "Ei vaiheita" in page.inner_text("#lessonStatus") and page.is_disabled("#lessonStart"),
+          "100.1: an empty plan says so and cannot be started")
+    for _ in range(3): page.click("#lessonAdd")
+    rows = page.locator(".lesson-row")
+    for i, (t_, g_, m_) in enumerate([("Aloitus", "Muistele edellistä", "5"), ("Ohjattu työ", "Laske keskinopeus", "2:30"), ("<img src=x onerror=window.__x=1>", "Perustele", "10")]):
+        rows.nth(i).locator(".lr-t").fill(t_); rows.nth(i).locator(".lr-g").fill(g_); rows.nth(i).locator(".lr-m").fill(m_); rows.nth(i).locator(".lr-m").blur()
+    check(page.locator(".lr-m").nth(1).input_value() == "2,5", "100.1: 2:30 is read as 2,5 minutes")
+    page.fill(".lr-m >> nth=0", "abc"); page.locator(".lr-m").nth(0).blur()
+    check(page.locator(".lr-m").nth(0).input_value() == "5", "100.1: a bad minute value is put back")
+    check("Yhteensä 17,5 min · 3 vaihetta" in page.inner_text("#lessonStatus"), "100.1: the total time and the phase count show")
+    page.click("#lessonStart"); page.wait_for_timeout(1200)
+    ban = page.locator("#lessonBanner")
+    check(ban.is_visible() and "Aloitus" in ban.inner_text() and "Muistele edellistä" in ban.inner_text() and "1/3" in ban.inner_text(), "100.1: the phase title and goal show in the big banner")
+    fs = page.evaluate("parseFloat(getComputedStyle(document.querySelector('.lb-goal')).fontSize)")
+    check(fs >= 20, f"100.1: the goal text is large ({fs:.0f} px)")
+    tf = page.frame_locator("#timerFrame")
+    check(page.is_visible("#widget-timer") and tf.locator("#startBtn").inner_text().strip().endswith("Tauko") and tf.locator("#time").inner_text().startswith("4:5"),
+          "100.1: starting a phase opens the Ajastin and starts it with the phase's minutes (5)")
+    page.click("#lessonNext"); page.wait_for_timeout(1200)
+    check("Ohjattu työ" in ban.inner_text() and tf.locator("#time").inner_text().startswith("2:2") and tf.locator("#startBtn").inner_text().strip().endswith("Tauko"),
+          "100.1: the next phase starts the timer again with its own minutes (2:30)")
+    page.click("#lessonPrev"); page.wait_for_timeout(1000)
+    check("Aloitus" in ban.inner_text() and page.is_disabled("#lessonPrev"), "100.1: the previous phase comes back; there is none before the first")
+    page.click("#lessonNext"); page.click("#lessonNext"); page.wait_for_timeout(800)
+    check(page.evaluate("window.__x") is None and "<img" in ban.inner_text(), "100.1: HTML typed in a title is shown as text and never runs")
+    page.click("#lessonNext")
+    check(ban.is_hidden() and "Tunti päättyi" in page.inner_text("#lessonStatus"), "100.1: after the last phase the lesson ends and the banner goes")
+    page.click("#lessonStart"); page.wait_for_timeout(600); page.click("#lessonStop")
+    check(ban.is_hidden() and not page.is_hidden("#lessonStart"), "100.1: Lopeta hides the banner")
+    # saved on this device only
+    stored = page.evaluate("localStorage.getItem('kiviruukki.lesson')")
+    check(stored and "Aloitus" in stored and "Muistele" in stored, "100.1: the plan is in localStorage on this device")
+    page.reload(); page.wait_for_selector("#lesson", state="attached"); page.click('.widget-toggle[data-widget="lesson"]')
+    check(page.locator(".lesson-row").count() == 3 and page.locator(".lr-t").nth(1).input_value() == "Ohjattu työ" and ban.is_hidden(),
+          "100.1: a reload brings the plan back, with no phase running")
+    # Peruuta / Tee uudelleen for the plan
+    check(page.is_disabled("#lessonUndo") and page.is_disabled("#lessonRedo"), "100.1: nothing to undo or redo at the start")
+    page.click("#lessonAdd"); check(page.locator(".lesson-row").count() == 4 and not page.is_disabled("#lessonUndo"), "100.1: a new phase can be undone")
+    page.click("#lessonUndo"); check(page.locator(".lesson-row").count() == 3 and not page.is_disabled("#lessonRedo"), "100.1: Peruuta muutos removes it, Tee uudelleen is enabled")
+    page.click("#lessonRedo"); check(page.locator(".lesson-row").count() == 4, "100.1: Tee uudelleen brings it back")
+    page.click("#lessonUndo")
+    page.locator(".lr-t").nth(0).fill("Uusi otsikko"); page.locator(".lr-t").nth(0).blur()
+    check(page.is_disabled("#lessonRedo"), "100.1: a new change ends the redo line")
+    page.locator(".lesson-row").nth(2).locator("button[aria-label^='Poista vaihe']").click()
+    check(page.locator(".lesson-row").count() == 2, "100.1: a phase can be deleted")
+    page.focus("#lessonUndo"); page.keyboard.press("Control+z")
+    check(page.locator(".lesson-row").count() == 3, "100.1: Ctrl+Z inside the card undoes the plan (a deleted phase returns)")
+    page.keyboard.press("Control+y"); check(page.locator(".lesson-row").count() == 2, "100.1: Ctrl+Y inside the card redoes it")
+    page.locator(".lesson-row").nth(1).locator("button[aria-label^='Siirrä vaihetta ylös']").click()
+    check(page.locator(".lr-t").nth(0).input_value() == "Ohjattu työ", "100.1: a phase can be moved up")
+    # the board's own undo is not touched, and the page text is not changed by the plan
+    page.click("#editor"); page.keyboard.type("Taulun teksti"); page.wait_for_timeout(400)
+    page.click("#lessonAdd"); page.click("#lessonUndo")
+    check("Taulun teksti" in page.inner_text("#editor"), "100.1: undoing the plan leaves the board text alone")
+    # English
+    page.click("#langBtn"); page.wait_for_timeout(300)
+    check(page.inner_text("#lessonStart") == "Start the lesson" and page.get_attribute("#lessonAdd", "class") is None and "+ Add a phase" in page.inner_text("#lessonAdd")
+          and page.get_attribute(".lr-t >> nth=0", "placeholder") == "Title" and page.inner_text("#lessonUndo") == "Undo", "100.1: the card is in English")
+    page.click("#lessonStart"); page.wait_for_timeout(900)
+    check("PHASE 1/2" in ban.inner_text().upper() and "MIN" in ban.inner_text().upper(), "100.1: the banner label is in English")
+    check(page.evaluate("!!document.getElementById('lessonBanner').closest('#workspace, #noteBody, .note-widget')"), "100.1: the banner is part of the board, so full screen carries it")
+    page.click("#langBtn")
+    # no network, nothing but the plan is stored
+    keys = page.evaluate("Object.keys(localStorage)")
+    check(not reqs and "kiviruukki.lesson" in keys, f"100.1: no network request beyond the local server ({reqs})")
+    check(not errs, f"100.1: no page errors ({errs})")
+    if SHOTS:
+        os.makedirs(SHOTS, exist_ok=True); page.screenshot(path=os.path.join(SHOTS, "ruukkitaulu-100-1-1280.png"))
+    ctx.close()
+    # 390 px wide: the card and the banner fit
+    ctx = br.new_context(viewport={"width": 390, "height": 800}, reduced_motion="reduce", has_touch=True, is_mobile=True)
+    page = ctx.new_page(); page.goto(URL); page.wait_for_selector("#lesson", state="attached")
+    page.click('.widget-toggle[data-widget="lesson"]')
+    for _ in range(2): page.click("#lessonAdd")
+    page.locator(".lr-t").nth(0).fill("Aloitus"); page.locator(".lr-g").nth(0).fill("Muistele edellistä tunnin asiaa ja kerro pariluoksesi"); page.locator(".lr-t").nth(0).blur()
+    page.click("#lessonStart"); page.wait_for_timeout(600)
+    g = page.evaluate("""(() => { const c = document.getElementById('lesson').getBoundingClientRect(), b = document.getElementById('lessonBanner').getBoundingClientRect();
+      return {card: c.left >= -1 && c.right <= innerWidth + 1, banner: b.left >= -1 && b.right <= innerWidth + 1 && b.height > 0, noscroll: document.documentElement.scrollWidth <= innerWidth + 1}; })()""")
+    check(g["card"] and g["banner"] and g["noscroll"], f"100.1 (390): the lesson card and the banner fit the screen ({g})")
+    if SHOTS:
+        page.screenshot(path=os.path.join(SHOTS, "ruukkitaulu-100-1-390.png"))
+    ctx.close(); srv.shutdown()
     br.close()
 
 print("FAILED" if fails else "all ok")

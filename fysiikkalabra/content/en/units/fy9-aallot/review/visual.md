@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 8fe89f76d0aefc29
+CONTENT-HASH: 727cd3a5f786139c
 
-Round 2 (hint wording delta: s1 a, s3 b, s4 c, s5 c, s7 c). Rebuilt; all hints opened at 360/390/1280 px: no page overflow, no clipped or scrolled formulas, Doppler hint is display math and fits (360 px: 234/234). Wording reads cleanly.
+Delta review of the changed tasks under B 312; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- None.
+
+## Checked
+- Changed criteria s7 b/c/d and s8 a/c: LaTeX for every number with unit, formulas well-formed, wording consistent across languages (en).

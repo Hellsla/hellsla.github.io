@@ -1,10 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: f10a2da70502052c
+CONTENT-HASH: 8c2927e6197ecf05
 
 ## Blocking
 
 ## Polish
-- [Minor] fy7-14/opt-* (picture options, lesson task 7): `ilma, n = 1,00` and `vesi, n = 1,33` still end at the frame edge, nearly touching it; widen the frame a little.
+- [Minor] sim canvas, soap-film state — the film's top line sits very close to the $d$ arrows at 390 px (pre-existing, not from this change) — optional.
 
 ## Checked
-- batch delta review: opened the four opt-both/top/bottom/none options at 360 and 768 px (own playwright shots); the lambda/2 circle is now large and legible, markers sit at the correct reflection points, base layers and rays equal across options.
+- fi-easy sim-390, sim-1280 (delta: gradients, glow, halos, shadows, decimal sign on canvas decimal comma kept)
+- extra jalkeen/ennen pinnoite-d900-l650-1280 and jalkeen pinnoite-d100-390: halos and glow clean, labels, curve and marker intact, no clipping
+- code line 217: tx() uses page DEC; coating-state n = 1.52 follows it (not captured on the en page, verified from code)
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 3b91e736d1ed8efb
+CONTENT-HASH: 4002b072615a7fce
 
 ## Blocking
 
 ## Polish
-- [Minor] sim-390/sim-1280 — the running state ("Tauko" button) is not in the captures (only the idle "Käynnistä"); the howto text and button label now agree ("Tauko" pysäyttää kuvan), judged from the diff.
-- [Minor] sim-1280 — in the rope situations the sliders for α and b are visible though they do not affect the rope; the howto already says so, so no change.
+- [Minor] sim canvas, rope situations — the shading (rope shadow, dark edge, light strand) is subtle at 360 px; the rope stays clearly legible, so no change.
 
 ## Checked
-- contact-1 (all of #1-#8): hero and figures 1-6 re-encoded as webp/teacher-approved pictures, all render cleanly, no clipping or change in layout.
-- fy5-11-top-390 (hero, Miksi box, learn list), fy5-11-fig-4-390 (b≈4λ vs b<λ), fy5-11-fig-6-390 (Huygens reflection, labels A, B, C, D, α, β legible), fy5-11-sim-390, fy5-11-sim-1280 (controls, readout, legend).
-- Diff text: "Pysäytä" → "Tauko" in sim.js and inquiry.json howto; consistent, natural Finnish, matches the template's pause wording; no numbers or units changed.
+- Delta: two changed sentences. fy5-11-exp-koe-3-390-1: koe 3 intro now ends "…jonka sisällä aalto on voimakas kaukana raosta."; reads fluently, KaTeX numbers and units intact, no clipping, the sim and its dashed angle lines sit right below.
+- fy5-11-theory-1280-2: the ripple-tank photo caption "Todellisuudessa aalto on raon takana heikompi ja heikkenee sivuille päin; …" wraps cleanly beside the photo; the photo, caption and source line are intact, nothing overlaps; the surrounding paragraphs, the figure pair and the Heijastuslaki figure kept their layout.
+- Earlier round (sim.js drawing only, carried from the previous PASS): six situations in the before/after audit image; labels, colours and controls unchanged.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

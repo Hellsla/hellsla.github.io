@@ -1,7 +1,7 @@
 <!doctype html>
-<html lang="fi" data-fi-title="Kiviruukin lukio: tiede, teknologia ja yrittäjyys" data-en-title="Kiviruukki upper secondary school: science, technology and entrepreneurship" data-fi-description="Esitys: Kiviruukin lukion tiede-, teknologia- ja yrittäjyyspainotus. Kaksi polkua, Ahjo-makerspace, opintojaksot ja kumppanit." data-en-description="Presentation: the science, technology and entrepreneurship emphasis of Kiviruukki upper secondary school. Two paths, the Ahjo makerspace, study units and partners."><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="fi" data-fi-title="Kiviruukin lukio: tiede, teknologia ja yrittäjyys" data-en-title="Kiviruukki upper secondary school: science, technology and entrepreneurship" data-fi-description="Esitys: Kiviruukin lukion tiede-, teknologia- ja yrittäjyyspainotus. Kaksi polkua, Ahjo-makerspace, opintojaksot ja alueen toimijat." data-en-description="Presentation: the science, technology and entrepreneurship emphasis of Kiviruukki upper secondary school. Two paths, the Ahjo makerspace, study units and local organisations." data-fi-kortti="Tiede, teknologia ja yrittäjyys: kaksi polkua, Ahjo-makerspace ja alueen toimijat." data-en-kortti="Science, technology and entrepreneurship: two paths, the Ahjo makerspace and local organisations." data-fi-kysymys="Mitä tiede-, teknologia- ja yrittäjyyspainotus tarkoittaa opiskelijalle?" data-en-kysymys="What does the science, technology and entrepreneurship emphasis mean for a student?" data-fi-yleisö="Opinto-ohjaajat" data-en-yleisö="Guidance counsellors" data-kesto="15" data-ryhma="4"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#012169"><meta name="robots" content="noindex">
-<meta name="description" content="Esitys: Kiviruukin lukion tiede-, teknologia- ja yrittäjyyspainotus. Kaksi polkua, Ahjo-makerspace, opintojaksot ja kumppanit.">
+<meta name="description" content="Esitys: Kiviruukin lukion tiede-, teknologia- ja yrittäjyyspainotus. Kaksi polkua, Ahjo-makerspace, opintojaksot ja alueen toimijat.">
 <title>Ruukkilabra | Kiviruukin lukio: tiede, teknologia ja yrittäjyys</title>
 <link rel="icon" href="../brand/ruukkilabra-32.png">
 <link rel="stylesheet" href="kalvot.css">
@@ -42,9 +42,14 @@
 .village img{width:5.2em;height:auto;display:block;margin-bottom:.5em}
 .village h3{font:900 1em/1.1 var(--serif);letter-spacing:.06em}
 .village ul{font-size:.86em}
+.eg{font-size:max(.82em,14px);font-style:italic;color:var(--ink2);margin:.6em 0 0}
+.trio.ex{font-size:.86em}
+@media (min-width:760px){#mita-opiskelija-voisi .icons img{width:3em;height:3em}}
+.more{font-size:.9em;margin:.4em 0 0}
+#lahialueen-innovaatioekosysteemi .src{font-size:max(.7em,14px)}
 .rib{justify-content:center}
 .rib li{background:var(--surface);border:0;border-bottom:.22em solid var(--c);border-radius:0;padding:.1em .3em}
-.bgframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.bgframe{position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none}
 .ask{position:absolute;left:5%;bottom:9%;font-size:1.15em;margin:0}
 .ask li::before{background:#fff!important;width:.28em;height:.28em;top:.62em}
 @media (min-width:760px){
@@ -52,7 +57,7 @@
  .cl.c3{columns:3}
  .village{grid-template-columns:repeat(4,minmax(0,1fr))}
 }
-@media (max-width:759px){.icons{flex-wrap:wrap}.icons img{width:3.4em;height:3.4em}.gl{min-width:52em}.glcols{font-size:.8em}.rays{width:70%;opacity:.5}.ask{position:static}.bgframe{position:relative;height:60vh}}
+@media (max-width:759px){.icons{flex-wrap:wrap}.icons img{width:3.4em;height:3.4em}.gl{min-width:52em}.slide .glcols{font-size:.8em}.rays{width:70%;opacity:.5}.ask{position:static}.bgframe{position:relative;height:60vh}}
 .gl{aspect-ratio:1080/262;flex:none}
 .gl text{font-size:12.5px}
 .gl .nm{font-weight:800}
@@ -74,7 +79,7 @@
 <p class="top"><a href="index.html"><l-t lang="fi">‹ Esitykset</l-t><l-t lang="en">‹ Presentations</l-t></a><span><l-t lang="fi">Lauri Hellsten ja Tero Mattila</l-t><l-t lang="en">Lauri Hellsten and Tero Mattila</l-t></span></p>
 <div class="stagebox"><div class="stage" id="stage">
 
-<section class="slide dark">
+<section class="slide dark" id="tiede-teknologia-ja">
  <img class="logo" src="kiviruukki/logo.svg" width="1456" height="959" alt="Kiviruukin lukio" data-fi-alt="Kiviruukin lukio" data-en-alt="Kiviruukki upper secondary school">
  <div class="main" style="max-width:60%">
   <h1><l-t lang="fi">Tiede, teknologia ja yrittäjyys</l-t><l-t lang="en">Science, technology and entrepreneurship</l-t></h1>
@@ -84,7 +89,7 @@
  <img class="rays" src="kiviruukki/sateet.svg" width="1203" height="857" alt="">
 </section>
 
-<section class="slide">
+<section class="slide" id="kiviruukin-lukion-painotus">
  <h2><l-t lang="fi">Kiviruukin lukion painotus</l-t><l-t lang="en">The emphasis of Kiviruukki upper secondary school</l-t></h2>
  <div class="cols c64">
   <div class="stack">
@@ -103,7 +108,7 @@
  </div>
 </section>
 
-<section class="slide">
+<section class="slide" id="kaksi-polkua">
  <h2><l-t lang="fi">Kaksi polkua</l-t><l-t lang="en">Two paths</l-t></h2>
  <div class="main">
   <div class="cols c3" style="flex:none;align-items:stretch">
@@ -124,7 +129,7 @@
  </div>
 </section>
 
-<section class="slide">
+<section class="slide" id="ideasta-kaytantoon">
  <h2><l-t lang="fi">Ideasta käytäntöön</l-t><l-t lang="en">From idea to practice</l-t></h2>
  <div class="main">
   <div class="trio" style="font-size:1.25em">
@@ -132,16 +137,18 @@
    <div class="p2 f" data-f="1"><h3><l-t lang="fi">RAKENNA</l-t><l-t lang="en">BUILD</l-t></h3><ul><li><l-t lang="fi">Robotiikka</l-t><l-t lang="en">Robotics</l-t></li><li><l-t lang="fi">Prototyypit</l-t><l-t lang="en">Prototypes</l-t></li><li><l-t lang="fi">Digitaalinen tuottaminen</l-t><l-t lang="en">Digital production</l-t></li></ul></div>
    <div class="p3 f" data-f="2"><h3><l-t lang="fi">ESITTELE</l-t><l-t lang="en">PRESENT</l-t></h3><ul><li><l-t lang="fi">Yrittäjyys</l-t><l-t lang="en">Entrepreneurship</l-t></li><li><l-t lang="fi">Markkinointi</l-t><l-t lang="en">Marketing</l-t></li><li><l-t lang="fi">Verkostot ja kumppanit</l-t><l-t lang="en">Networks and partners</l-t></li></ul></div>
   </div>
+  <p class="eg f" data-f="3"><l-t lang="fi">Seuraavaksi yksi esimerkki läpi kolmen vaiheen: koulun sisäilma.</l-t><l-t lang="en">Next, one example through all three stages: the indoor air of the school.</l-t></p>
  </div>
 </section>
 
-<section class="slide">
+<section class="slide" id="mita-opiskelija-voisi">
  <h2><l-t lang="fi">Mitä opiskelija voisi tehdä?</l-t><l-t lang="en">What could a student do?</l-t></h2>
+ <p class="tiny muted" style="margin:0"><l-t lang="fi">Havainnollinen esimerkki sisäilmasta, ei toteutunut projekti.</l-t><l-t lang="en">An illustration with indoor air; not a project that has been carried out.</l-t></p>
  <div class="main">
-  <div class="trio">
-   <div class="p1"><h3><l-t lang="fi">TUTKI</l-t><l-t lang="en">INVESTIGATE</l-t></h3><ul><li><l-t lang="fi">Tutkii sisäilman laatua.</l-t><l-t lang="en">Studies indoor air quality.</l-t></li><li><l-t lang="fi">Suunnittelee tutkimuksen toteutuksen opettajien tai mentorien kanssa.</l-t><l-t lang="en">Plans how to carry out the study with teachers or mentors.</l-t></li></ul></div>
-   <div class="p2 f" data-f="1"><h3><l-t lang="fi">RAKENNA</l-t><l-t lang="en">BUILD</l-t></h3><ul><li><l-t lang="fi">Rakentaa ja ohjelmoi sensorin sisäilman laadun tutkimiseksi.</l-t><l-t lang="en">Builds and programs a sensor for studying indoor air quality.</l-t></li><li><l-t lang="fi">Analysoi keräämänsä datan.</l-t><l-t lang="en">Analyses the data collected.</l-t></li></ul></div>
-   <div class="p3 f" data-f="2"><h3><l-t lang="fi">ESITTELE</l-t><l-t lang="en">PRESENT</l-t></h3><ul><li><l-t lang="fi">Esittelee tuloksensa.</l-t><l-t lang="en">Presents the results.</l-t></li><li><l-t lang="fi">Kehittää ja pitchaa ratkaisunsa yhteistyökumppaneille.</l-t><l-t lang="en">Develops the solution and pitches it to partners.</l-t></li></ul></div>
+  <div class="trio ex">
+   <div class="p1"><h3><l-t lang="fi">TUTKI</l-t><l-t lang="en">INVESTIGATE</l-t></h3><ul><li class="f" data-f="1"><l-t lang="fi">Valitsee kysymyksen: millaista on koulun sisäilma?</l-t><l-t lang="en">Chooses a question: what is the indoor air of the school like?</l-t></li><li class="f" data-f="2"><l-t lang="fi">Suunnittelee mittauksen opettajien tai mentorien kanssa.</l-t><l-t lang="en">Plans the measurement with teachers or mentors.</l-t></li><li class="f" data-f="3"><l-t lang="fi">Päättää, mitä mitataan ja missä tiloissa.</l-t><l-t lang="en">Decides what to measure and in which rooms.</l-t></li></ul></div>
+   <div class="p2"><h3><l-t lang="fi">RAKENNA</l-t><l-t lang="en">BUILD</l-t></h3><ul><li class="f" data-f="4"><l-t lang="fi">Rakentaa ja ohjelmoi anturin.</l-t><l-t lang="en">Builds and programs a sensor.</l-t></li><li class="f" data-f="5"><l-t lang="fi">Kerää mittausdataa eri tiloista ja eri aikoina.</l-t><l-t lang="en">Collects data from different rooms at different times.</l-t></li><li class="f" data-f="6"><l-t lang="fi">Analysoi keräämänsä datan.</l-t><l-t lang="en">Analyses the data collected.</l-t></li><li class="f" data-f="7"><l-t lang="fi">Arvioi, kuinka luotettava mittaus on.</l-t><l-t lang="en">Judges how reliable the measurement is.</l-t></li></ul></div>
+   <div class="p3"><h3><l-t lang="fi">ESITTELE</l-t><l-t lang="en">PRESENT</l-t></h3><ul><li class="f" data-f="8"><l-t lang="fi">Esittelee tuloksensa.</l-t><l-t lang="en">Presents the results.</l-t></li><li class="f" data-f="9"><l-t lang="fi">Kehittää tuloksista ehdotuksen koulun käyttöön.</l-t><l-t lang="en">Develops a proposal for the school from the results.</l-t></li><li class="f" data-f="10"><l-t lang="fi">Pitchaa ratkaisunsa mahdollisille yhteistyökumppaneille.</l-t><l-t lang="en">Pitches the solution to possible partners.</l-t></li></ul></div>
   </div>
   <div class="icons" aria-hidden="true">
    <img src="kiviruukki/ikoni-koodi.webp" width="1254" height="1254" alt=""><img src="kiviruukki/ikoni-mikroskooppi.webp" width="1254" height="1254" alt=""><img src="kiviruukki/ikoni-drone.webp" width="1120" height="720" alt=""><img src="kiviruukki/ikoni-robotti.webp" width="1254" height="1254" alt=""><img src="kiviruukki/ikoni-kaavio.webp" width="1254" height="1254" alt="">
@@ -149,7 +156,7 @@
  </div>
 </section>
 
-<section class="slide">
+<section class="slide" id="ahjo-kiviruukin-lukion">
  <h2><l-t lang="fi">Ahjo: Kiviruukin lukion makerspace</l-t><l-t lang="en">Ahjo: the makerspace of Kiviruukki upper secondary school</l-t></h2>
  <div class="cols c37">
   <figure class="fig"><img src="kiviruukki/ahjo-logo.webp" width="1254" height="1254" alt="Ahjo, Kiviruukin makerspace: alasin, jonka takaa nousevat säteet." data-fi-alt="Ahjo, Kiviruukin makerspace: alasin, jonka takaa nousevat säteet." data-en-alt="Ahjo, the makerspace of Kiviruukki: an anvil with rays rising behind it."></figure>
@@ -157,11 +164,12 @@
    <p><l-t lang="fi">Ahjo on oppiainerajat ylittävä <b>STEAM-oppimisympäristö</b>, jossa tieteitä, taiteita, teknologiaa ja matematiikkaa yhdistetään <b>poikkitieteellisissä</b> projekteissa.</l-t><l-t lang="en">Ahjo is a cross-curricular <b>STEAM learning environment</b> where sciences, arts, technology and mathematics come together in <b>interdisciplinary</b> projects.</l-t></p>
    <ul class="chips f" data-f="1"><li><l-t lang="fi">3D-tulostus</l-t><l-t lang="en">3D printing</l-t></li><li>VR</li><li><l-t lang="fi">robotiikka</l-t><l-t lang="en">robotics</l-t></li><li>Arduino</li><li><l-t lang="fi">elektroniikka</l-t><l-t lang="en">electronics</l-t></li><li><l-t lang="fi">ohjelmointi</l-t><l-t lang="en">programming</l-t></li><li><l-t lang="fi">digitaalinen valmistaminen</l-t><l-t lang="en">digital fabrication</l-t></li><li>…</li></ul>
    <p class="callout f" data-f="2" style="font-size:1.2em"><l-t lang="fi">Ahjossa opiskelijoilla on tilaa ja välineitä tehdä ideasta totta!</l-t><l-t lang="en">In Ahjo, students have the space and the tools to make an idea real!</l-t></p>
+   <p class="eg f" data-f="3"><l-t lang="fi">Sisäilma-esimerkissä anturi rakennetaan ja ohjelmoidaan täällä.</l-t><l-t lang="en">In the indoor-air example the sensor is built and programmed here.</l-t></p>
   </div>
  </div>
 </section>
 
-<section class="slide">
+<section class="slide" id="kiviruukin-lukion-kivijalka">
  <h2><l-t lang="fi">Kiviruukin lukion kivijalka</l-t><l-t lang="en">The foundation of Kiviruukki upper secondary school</l-t></h2>
  <div class="cols c46">
   <div class="stack">
@@ -179,7 +187,7 @@
  </div>
 </section>
 
-<section class="slide">
+<section class="slide" id="kiviruukin-lukiossa-kipinat">
  <h2><l-t lang="fi">Kiviruukin lukiossa kipinät kohtaavat</l-t><l-t lang="en">At Kiviruukki upper secondary school the sparks meet</l-t></h2>
  <div class="cols c46">
   <div class="stack">
@@ -197,8 +205,44 @@
  </div>
 </section>
 
-<section class="slide">
+<section class="slide" id="lahialueen-innovaatioekosysteemi">
  <h2><l-t lang="fi">Lähialueen innovaatioekosysteemi</l-t><l-t lang="en">The local innovation ecosystem</l-t></h2>
+ <div class="main">
+  <p class="lead"><l-t lang="fi">Länsimetron varrella on tutkimuslaitoksia, korkeakouluja ja yrityksiä. Ne ovat alueen toimijoita, eivät sopimuskumppaneita.</l-t><l-t lang="en">Along the West Metro there are research institutes, universities and companies. They are organisations of the area, not contracted partners.</l-t></p>
+  <div class="cols c3" style="flex:none;align-items:stretch">
+   <div class="card f" data-f="1"><h3 style="font:900 1em var(--serif);letter-spacing:.04em">Kiviruukki</h3><ul><li>VTT Bioruukki</li><li>Omnia</li><li>CleanTech Garden</li></ul></div>
+   <div class="card f" data-f="2"><h3 style="font:900 1em var(--serif);letter-spacing:.04em">Otaniemi</h3><ul><li><l-t lang="fi">Aalto-yliopisto</l-t><l-t lang="en">Aalto University</l-t></li><li>Startup Sauna</li><li>VTT</li></ul></div>
+   <div class="card f" data-f="3"><h3 style="font:900 1em var(--serif);letter-spacing:.04em">Kumpula, Viikki</h3><ul><li><l-t lang="fi">Helsingin yliopisto</l-t><l-t lang="en">University of Helsinki</l-t></li><li>Luke</li></ul></div>
+  </div>
+  <p class="eg f" data-f="4"><l-t lang="fi">Sisäilma-esimerkin tuloksia voisi esitellä näiden suuntaan.</l-t><l-t lang="en">The results of the indoor-air example could be presented towards organisations like these.</l-t></p>
+  <p class="more"><a href="#liite-ekosysteemi"><l-t lang="fi">Koko kaavio liitteenä →</l-t><l-t lang="en">The whole diagram in the appendix →</l-t></a></p>
+ </div>
+ <p class="src"><l-t lang="fi">Lähde: <a href="https://admin.espoo.fi/sites/default/files/2025-02/Green%20Line%20Forum%20161224%20presentation_final.pdf">Green Line Espoo</a></l-t><l-t lang="en">Source: <a href="https://admin.espoo.fi/sites/default/files/2025-02/Green%20Line%20Forum%20161224%20presentation_final.pdf">Green Line Espoo</a></l-t></p>
+</section>
+
+<section class="slide" id="kiviruukin-kyla">
+ <h2><l-t lang="fi">Kiviruukin kylä</l-t><l-t lang="en">The Kiviruukki village</l-t></h2>
+ <div class="main">
+  <div class="village">
+   <div class="card f" data-f="1"><img src="kiviruukki/alasin-violetti.webp" width="488" height="172" alt=""><h3><l-t lang="fi">ALUEEN TOIMIJOITA</l-t><l-t lang="en">LOCAL ORGANISATIONS</l-t></h3><ul><li>Cleantech Garden</li><li>VTT</li><li><l-t lang="fi">Helsingin yliopisto</l-t><l-t lang="en">University of Helsinki</l-t></li><li><l-t lang="fi">Aalto-yliopisto</l-t><l-t lang="en">Aalto University</l-t></li><li><l-t lang="fi">Kansainväliset toimijat</l-t><l-t lang="en">International organisations</l-t></li></ul></div>
+   <div class="card"><img src="kiviruukki/alasin-pinkki.webp" width="499" height="183" alt=""><h3><l-t lang="fi">HAASTEET</l-t><l-t lang="en">CHALLENGES</l-t></h3><ul><li><l-t lang="fi">Vuosi yrittäjänä</l-t><l-t lang="en">A Year as an Entrepreneur</l-t></li><li><l-t lang="fi">Innovaatioleiri</l-t><l-t lang="en">Innovation Camp</l-t></li><li><l-t lang="fi">Tiedekilpailut</l-t><l-t lang="en">Science competitions</l-t></li><li><l-t lang="fi">Robotiikkakilpailut</l-t><l-t lang="en">Robotics competitions</l-t></li></ul></div>
+   <div class="card f" data-f="2"><img src="kiviruukki/alasin-magenta.webp" width="504" height="184" alt=""><h3><l-t lang="fi">ESITTELE</l-t><l-t lang="en">PRESENT</l-t></h3><ul><li><l-t lang="fi">Kiviruukkipäivä</l-t><l-t lang="en">Kiviruukki Day</l-t></li><li><l-t lang="fi">Tiedefestarit</l-t><l-t lang="en">Science festival</l-t></li><li><l-t lang="fi">Posterikävely</l-t><l-t lang="en">Poster walk</l-t></li></ul><p class="eg" style="margin-top:.5em"><l-t lang="fi">Sisäilma-esimerkin tulokset voisi esitellä esim. täällä.</l-t><l-t lang="en">The indoor-air results could be presented here, for example.</l-t></p></div>
+   <div class="card f" data-f="3"><img src="kiviruukki/alasin-sininen.webp" width="496" height="191" alt=""><h3><l-t lang="fi">YHTEISÖ</l-t><l-t lang="en">COMMUNITY</l-t></h3><ul><li><l-t lang="fi">LUMA-tuutorit</l-t><l-t lang="en">LUMA tutors</l-t></li><li><l-t lang="fi">Liikuntatuutorit</l-t><l-t lang="en">Sports tutors</l-t></li><li><l-t lang="fi">Tiedekerho</l-t><l-t lang="en">Science club</l-t></li><li><l-t lang="fi">Vuosi yrittäjänä</l-t><l-t lang="en">A Year as an Entrepreneur</l-t></li></ul></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide dark" style="padding:0">
+ <iframe class="bgframe" data-src="kiviruukki/meilla-taotaan.html?kerran" title="Animaatio: Meillä taotaan tulevaisuuksia, ideoita, prototyyppejä, ratkaisuja, yhdessä." tabindex="-1" data-fi-title="Animaatio: Meillä taotaan tulevaisuuksia, ideoita, prototyyppejä, ratkaisuja, yhdessä." data-en-title="Animation: Here we forge futures, ideas, prototypes, solutions, together."></iframe>
+ <ul class="ask">
+  <li class="f"><l-t lang="fi">Kysymyksiä?</l-t><l-t lang="en">Questions?</l-t></li>
+  <li class="f"><l-t lang="fi">Kommentteja?</l-t><l-t lang="en">Comments?</l-t></li>
+  <li class="f"><l-t lang="fi">Toiveita?</l-t><l-t lang="en">Wishes?</l-t></li>
+ </ul>
+</section>
+
+<section class="slide" id="liite-ekosysteemi">
+ <h2><l-t lang="fi">Liite: lähialueen innovaatioekosysteemi, koko kaavio</l-t><l-t lang="en">Appendix: the local innovation ecosystem, the whole diagram</l-t></h2>
  <div class="main" style="justify-content:flex-start;gap:.6em">
   <div class="scroll">
   <svg class="dg gl" viewBox="0 0 1080 262" role="img" aria-label="Piirros: Länsimetron varren innovaatioekosysteemi. Metrolinjan asemat Kiviruukista (Kivenlahti) Kamppiin ja niiden lähellä toimivat tutkimuslaitokset, korkeakoulut ja yritykset; linjan jatkeina Lohja, Myyrmäki, Kumpula, Viikki ja Porvoo." data-fi-aria-label="Piirros: Länsimetron varren innovaatioekosysteemi. Metrolinjan asemat Kiviruukista (Kivenlahti) Kamppiin ja niiden lähellä toimivat tutkimuslaitokset, korkeakoulut ja yritykset; linjan jatkeina Lohja, Myyrmäki, Kumpula, Viikki ja Porvoo." data-en-aria-label="A drawing: the innovation ecosystem along the West Metro. The stations of the metro line from Kiviruukki (Kivenlahti) to Kamppi and the research institutes, universities and companies near them; beyond the line Lohja, Myyrmäki, Kumpula, Viikki and Porvoo.">
@@ -208,7 +252,7 @@
   <rect x="106" y="183" width="26" height="26" rx="4" class="mm"/><text x="119" y="202.5" text-anchor="middle" class="mt">M</text>
   <circle cx="150" cy="196" r="11" class="st koti"/><text transform="translate(156 180) rotate(-40)"><tspan class="nm">Kiviruukki (Kivenlahti)</tspan><tspan x="0" dy="15.5">VTT Bioruukki, Omnia,</tspan><tspan x="0" dy="15.5">CleanTech Garden</tspan></text>
   <circle cx="234" cy="196" r="9" class="st"/><text transform="translate(240 180) rotate(-40)"><tspan class="nm">Finnoo</tspan><tspan x="0" dy="15.5">EriCa Green Chemistry</tspan><tspan x="0" dy="15.5">Park, Kemira R&amp;D</tspan></text>
-  <circle cx="318" cy="196" r="9" class="st"/><text transform="translate(324 180) rotate(-40)"><tspan class="nm">Matinkylä</tspan><tspan x="0" dy="15.5">Metso HQ and</tspan><tspan x="0" dy="15.5">innovation center</tspan></text>
+  <circle cx="318" cy="196" r="9" class="st"/><text transform="translate(324 180) rotate(-40)"><tspan class="nm">Matinkylä</tspan><tspan x="0" dy="15.5">Metso HQ and</tspan><tspan x="0" dy="15.5">innovation centre</tspan></text>
   <circle cx="402" cy="196" r="9" class="st"/><text transform="translate(408 180) rotate(-40)"><tspan class="nm">Urheilupuisto</tspan><tspan x="0" dy="15.5">Orion Pharma HQ</tspan></text>
   <circle cx="486" cy="196" r="9" class="st"/><text transform="translate(492 180) rotate(-40)"><tspan class="nm">Tapiola</tspan><tspan x="0" dy="15.5">Metsä Group HQ</tspan></text>
   <circle cx="570" cy="196" r="9" class="st"/><text transform="translate(576 180) rotate(-40)"><tspan class="nm">Aalto University (Otaniemi)</tspan><tspan x="0" dy="15.5">A Grid, Startup Sauna,</tspan><tspan x="0" dy="15.5">VTT, GTK</tspan></text>
@@ -232,25 +276,21 @@
  <p class="src"><l-t lang="fi">Lähde: <a href="https://admin.espoo.fi/sites/default/files/2025-02/Green%20Line%20Forum%20161224%20presentation_final.pdf">Green Line Espoo</a></l-t><l-t lang="en">Source: <a href="https://admin.espoo.fi/sites/default/files/2025-02/Green%20Line%20Forum%20161224%20presentation_final.pdf">Green Line Espoo</a></l-t></p>
 </section>
 
-<section class="slide">
- <h2><l-t lang="fi">Kiviruukin kylä</l-t><l-t lang="en">The Kiviruukki village</l-t></h2>
- <div class="main">
-  <div class="village">
-   <div class="card f" data-f="1"><img src="kiviruukki/alasin-violetti.webp" width="488" height="172" alt=""><h3><l-t lang="fi">KUMPPANIT</l-t><l-t lang="en">PARTNERS</l-t></h3><ul><li>Cleantech Garden</li><li>VTT</li><li><l-t lang="fi">Helsingin yliopisto</l-t><l-t lang="en">University of Helsinki</l-t></li><li><l-t lang="fi">Aalto-yliopisto</l-t><l-t lang="en">Aalto University</l-t></li><li><l-t lang="fi">KV-kumppanit</l-t><l-t lang="en">International partners</l-t></li></ul></div>
-   <div class="card"><img src="kiviruukki/alasin-pinkki.webp" width="499" height="183" alt=""><h3><l-t lang="fi">HAASTEET</l-t><l-t lang="en">CHALLENGES</l-t></h3><ul><li><l-t lang="fi">Vuosi yrittäjänä</l-t><l-t lang="en">A Year as an Entrepreneur</l-t></li><li><l-t lang="fi">Innovaatioleiri</l-t><l-t lang="en">Innovation Camp</l-t></li><li><l-t lang="fi">Tiedekilpailut</l-t><l-t lang="en">Science competitions</l-t></li><li><l-t lang="fi">Robotiikkakilpailut</l-t><l-t lang="en">Robotics competitions</l-t></li></ul></div>
-   <div class="card f" data-f="2"><img src="kiviruukki/alasin-magenta.webp" width="504" height="184" alt=""><h3><l-t lang="fi">ESITTELE</l-t><l-t lang="en">PRESENT</l-t></h3><ul><li><l-t lang="fi">Kiviruukkipäivä</l-t><l-t lang="en">Kiviruukki Day</l-t></li><li><l-t lang="fi">Tiedefestarit</l-t><l-t lang="en">Science festival</l-t></li><li><l-t lang="fi">Posterikävely</l-t><l-t lang="en">Poster walk</l-t></li></ul></div>
-   <div class="card f" data-f="3"><img src="kiviruukki/alasin-sininen.webp" width="496" height="191" alt=""><h3><l-t lang="fi">YHTEISÖ</l-t><l-t lang="en">COMMUNITY</l-t></h3><ul><li><l-t lang="fi">LUMA-tuutorit</l-t><l-t lang="en">LUMA tutors</l-t></li><li><l-t lang="fi">Liikuntatuutorit</l-t><l-t lang="en">Sports tutors</l-t></li><li><l-t lang="fi">Tiedekerho</l-t><l-t lang="en">Science club</l-t></li><li><l-t lang="fi">Vuosi yrittäjänä</l-t><l-t lang="en">A Year as an Entrepreneur</l-t></li></ul></div>
+<section class="slide" id="jatka-tasta">
+ <p class="eyebrow"><l-t lang="fi">Jatka tästä</l-t><l-t lang="en">Where to go next</l-t></p>
+ <h2><l-t lang="fi">Idea etenee tutkimisesta rakentamiseen ja esittelyyn.</l-t><l-t lang="en">An idea travels from investigating to building to presenting.</l-t></h2>
+ <div class="cols c64">
+  <div class="stack">
+   <p><l-t lang="fi"><b>Esimerkki.</b> </l-t><l-t lang="en"><b>Example.</b> </l-t><l-t lang="fi">Havainnollistus: koulun sisäilma. Opiskelija valitsee kysymyksen, rakentaa ja ohjelmoi anturin Ahjossa, analysoi tiedot ja esittää ehdotuksen koululle. Kyseessä ei ole toteutunut projekti.</l-t><l-t lang="en">An illustration: the indoor air of the school. A student chooses a question, builds and programs a sensor in Ahjo, analyses the data and presents a proposal to the school. This is not a project that has been carried out.</l-t></p>
+   <p><l-t lang="fi"><b>Liittyvä esitys.</b> </l-t><l-t lang="en"><b>Related presentation.</b> </l-t><l-t lang="fi"><a href="kiviruukin-lukio-9lk.html">Kiviruukin lukio 9. luokkalaisille</a></l-t><l-t lang="en"><a href="kiviruukin-lukio-9lk.html?lang=en">Kiviruukki upper secondary school for 9th graders</a></l-t></p>
+   <p><l-t lang="fi"><b>Kokeile.</b> </l-t><l-t lang="en"><b>Try it.</b> </l-t><l-t lang="fi"><a href="../index.html">Tutustu Ruukkilabraan</a></l-t><l-t lang="en"><a href="../en/index.html">Get to know Ruukkilabra</a></l-t></p>
+   <p><l-t lang="fi"><b>Lue lisää.</b> </l-t><l-t lang="en"><b>Read more.</b> </l-t><l-t lang="fi"><a href="#liite-ekosysteemi">Liite: alueen toimijoiden kaavio</a></l-t><l-t lang="en"><a href="#liite-ekosysteemi">Appendix: the diagram of local organisations</a></l-t></p>
   </div>
+  <figure class="fig">
+   <l-t lang="fi"><img src="qr/kiviruukin-lukion-painotus-fi.svg" width="132" height="132" style="width:11em;max-width:100%;height:auto" alt="QR-koodi, joka avaa tämän esityksen suomeksi: ruukkilab.fi/esitykset/kiviruukin-lukion-painotus.html"></l-t><l-t lang="en"><img src="qr/kiviruukin-lukion-painotus-en.svg" width="132" height="132" style="width:11em;max-width:100%;height:auto" alt="QR code that opens this presentation in English: ruukkilab.fi/esitykset/kiviruukin-lukion-painotus.html"></l-t>
+   <figcaption><l-t lang="fi">Jaa tämä esitys:</l-t><l-t lang="en">Share this presentation:</l-t> <b>ruukkilab.fi/esitykset/kiviruukin-lukion-painotus.html</b></figcaption>
+  </figure>
  </div>
-</section>
-
-<section class="slide dark" style="padding:0">
- <iframe class="bgframe" data-src="kiviruukki/meilla-taotaan.html?kerran" title="Animaatio: Meillä taotaan tulevaisuuksia, ideoita, prototyyppejä, ratkaisuja, yhdessä." tabindex="-1" data-fi-title="Animaatio: Meillä taotaan tulevaisuuksia, ideoita, prototyyppejä, ratkaisuja, yhdessä." data-en-title="Animation: Here we forge futures, ideas, prototypes, solutions, together."></iframe>
- <ul class="ask">
-  <li class="f"><l-t lang="fi">Kysymyksiä?</l-t><l-t lang="en">Questions?</l-t></li>
-  <li class="f"><l-t lang="fi">Kommentteja?</l-t><l-t lang="en">Comments?</l-t></li>
-  <li class="f"><l-t lang="fi">Toiveita?</l-t><l-t lang="en">Wishes?</l-t></li>
- </ul>
 </section>
 
 </div></div>

@@ -1,10 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: cf004ff7661f4133
+CONTENT-HASH: f691a47c1f2aae70
 
 ## Blocking
 
 ## Polish
-- [Minor] The lambda/2 marker is clearly larger and sits well beside the rays; keep.
+- [Minor] sim canvas, soap-film state — the film's top line sits very close to the $d$ arrows at 390 px (pre-existing, not from this change) — optional.
 
 ## Checked
-batch delta review (round 2): Exercise pick-* and concept-task opt-* figures: film/water/glass translated, lambda/2 marker legible. Own element captures at 360 and 768 px of each picture-option task from the rebuilt English preview (all details opened); no horizontal overflow.
+- en sim-390, sim-1280 (delta: gradients, glow, halos, shadows, decimal sign on canvas en: n = 1.00, 1.33 shown with a decimal point in sim-1280/390)
+- extra jalkeen/ennen pinnoite-d900-l650-1280 and jalkeen pinnoite-d100-390: halos and glow clean, labels, curve and marker intact, no clipping
+- code line 217: tx() uses page DEC; coating-state n = 1.52 follows it (not captured on the en page, verified from code)
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

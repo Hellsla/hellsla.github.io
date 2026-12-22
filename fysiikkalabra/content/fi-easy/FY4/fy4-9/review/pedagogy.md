@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 695f92c88ea4c6b7
+CONTENT-HASH: 7004eed89901aa34
+
 ## Blocking
-(none)
+None.
+
 ## Polish
-- lesson.md "Pysähdy ja mieti" 1 (jalkapallo/keilapallo) — answer is in the sentence above ("Kevyellä ja nopealla jalkapallolla voi olla yhtä suuri liikemäärä kuin ... keilapallolla"); ask something that needs a step (laske nopeus annetuista luvuista) and put the box after the figure.
-- Box 3 (kimpoaminen) — answer repeats the paragraph ("Muutos on $-2mv$ ... kaksi kertaa niin suuri"); ask "Mitä jos pallo kimpoaa vain puolella vauhdilla?".
-- Box 2 — the paragraph's last sentences give the answer; ask about the curves' areas instead.
-- "Vastaus alun kysymykseen" has no box and is long (about 170 words even in short sentences); split it and ask "Miksi alastulossa koukistetaan polvia?".
-- Box answers use "impulssi" and "liikemäärän muutos" without a plain-language gloss; add "(eli liikemäärän muutos on sama)" once for S2 readers.
+- Pred-1 option 3 says "törmäys kestää kauemmin" as the reason force stays equal; fine, but the sim's t-axis range in the "kimmonnut" capture (0-0,5 s) leaves much empty graph; optional.
+- exp-3 (optional) has no question; acceptable as extra.
+
 ## Checked
-- Sentences short, terms explained at first use; reading level suits S2.
-- Three boxes, one idea each, answers closed; content identical to Finnish version.
-- Predictions refutable; worked example in seven stages.
-- Exit ticket and checks same as Finnish; workload one lesson.
+Hash 7004eed89901aa34 at start and end (fi-easy). Read the whole packet: lesson text (hook, Ydinajatus, Kaava, staged example, misconception, summary), inquiry.json in full (hook, retrieval, pred-1/pred-2 with justify and reveal after 2 runs, sim with howto/model/calc boxes, exp-1..3 with locked/vary/measure, conclusion explain with criteria, reflect, Etsi virhe, transfer with 3 hints and mistakes, 3 checks incl. figure task, exit), exit-ticket.json and sim-spec. The packet carries no exercises, so these were not judged.
+Context change (drawing only): looked at ennen/jalkeen captures (kimmonnut 390, kosketus/kolme 1280). Arrows p (violet) and v (blue) keep their labels, positions and signs; the force graph keeps axes, I readout and grey earlier runs; the new cart, bumper and shading make the scene more recognisable, and the colours still have labels (colour never alone). Predictions remain refutable by the experiments (impulse constant across bumpers, doubled on rebound); nothing is disclosed before action. Learning path matches the slot (prerequisite fy4-4, sport/traffic contexts). The text and rubric criteria are observable. Sim legible at 390 and 1280 px.

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300">
+<g stroke="var(--kr-navy,#012169)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<path d="M20 270H460"/>
+<rect x="30" y="100" width="70" height="120" rx="8" fill="var(--kr-pink,#FCA5C7)" fill-opacity=".35"/>
+<path d="M100 160H150M150 60V225" stroke-width="3"/>
+<path d="M150 60H200" stroke-width="3"/>
+<path d="M204 72A18 18 0 0 1 240 72Z" fill="var(--surface,#fff)" stroke-width="3"/>
+<rect x="270" y="48" width="150" height="24" rx="4" fill="var(--surface,#fff)" stroke-width="3"/>
+<rect x="270" y="48" width="90" height="24" rx="4" fill="var(--kr-pink,#FCA5C7)" stroke-width="3"/>
+<path d="M150 115H200" stroke-width="3"/>
+<path d="M204 127A18 18 0 0 1 240 127Z" fill="var(--surface,#fff)" stroke-width="3"/>
+<rect x="270" y="103" width="120" height="24" rx="4" fill="var(--surface,#fff)" stroke-width="3"/>
+<rect x="270" y="103" width="90" height="24" rx="4" fill="var(--kr-pink,#FCA5C7)" stroke-width="3"/>
+<path d="M150 170H200" stroke-width="3"/>
+<path d="M204 182A18 18 0 0 1 240 182Z" fill="var(--surface,#fff)" stroke-width="3"/>
+<rect x="270" y="158" width="90" height="24" rx="4" fill="var(--surface,#fff)" stroke-width="3"/>
+<rect x="270" y="158" width="90" height="24" rx="4" fill="var(--kr-pink,#FCA5C7)" stroke-width="3"/>
+<path d="M150 225H200" stroke-width="3"/>
+<path d="M204 237A18 18 0 0 1 240 237Z" fill="var(--surface,#fff)" stroke-width="3"/>
+<rect x="270" y="213" width="60" height="24" rx="4" fill="var(--surface,#fff)" stroke-width="3"/>
+<rect x="270" y="213" width="60" height="24" rx="4" fill="var(--kr-pink,#FCA5C7)" stroke-width="3"/>
+</g>
+</svg>

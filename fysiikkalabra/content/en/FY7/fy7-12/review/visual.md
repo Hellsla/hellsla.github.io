@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: c202ef7e4516902b
+CONTENT-HASH: 22014d42bcd11bf9
 
 ## Blocking
 
 ## Polish
-- [Minor] opt-kuori-* — the n_2 labels render at about 9 px at 360 px; the air and cladding panels have different frame widths. Larger labels and equal frames would help.
+- [Minor] sim.js rayLine/halo — after the change, rays and wall glow stay inside the figure palette, and the lit points are small; no action needed beyond optionally checking the glow over the pale surrounding medium in print.
 
 ## Checked
-batch delta review (round 2): Prediction 2 air/cladding figures (cladding glass, air labels translated; ray in air reflects, in cladding refracts out) and the exercise choice figures. Own element captures at 360 and 768 px of each picture-option task from the rebuilt English preview (all details opened); no horizontal overflow.
+- en sim-390, sim-1280 and the shared extra-jalkeen captures (t0, t25-n133, t40-ilma, t40-n146-vuotaa) at 390 and 1280. Delta covers only the sim drawing: the laser now a shaded metal tube with shadow, the core a soft gradient with a light band, rays with a halo and bright core, lit points on the wall. All still read at 390 px; the labels (theta, alpha, legend, n values) are unobstructed, the normals and angle arcs stay clear, the leaked (refracted) rays still fade distinctly from the reflected ray, the readout, sliders and texts in this language are unchanged and not clipped.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

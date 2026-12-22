@@ -1,19 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 0ba2a10bd5c39ac9
+CONTENT-HASH: be064ec846c26a0c
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] Yleinen virhekäsitys — the second mistake no longer gives the numbers, only "haaran oikea jännite on pienempi". It is correct and clear. The text, the figure and the worked example give the numbers elsewhere, so nothing is needed.
+- [Minor] fy6-5-sim-390 — the voltmeter's probe wire runs along the canvas's right edge and over the top, so at 390 px it sits against the border and the circuit is small — leave the probe wire a few px of margin, or route it nearer the circuit.
+- [Minor] fy6-5-sim-390 — the controls (R3 slider with the Mittauskohta menu beside it) wrap unevenly; the same row is tidy at 1280 px — optional.
 
 ## Checked
-- Delta (lesson.md wording): the "silmukka" paragraph, the second-law explanation with the added "virtaa vastaan ΔV = +RI", the misconception box and the summary line. I judged these in the captures, with the surrounding page.
-- Opened theory-1280-1 (Ydinajatus with the junction and circuit figures) and theory-1280-3 (Kirchhoffin lait: the changed formula line, the potential graph and the closed boxes).
-- Opened fig-5-390 (the circuit with its V labels).
-- The new formula line "ΔV = −RI … ΔV = +RI" renders in KaTeX with correct operator spacing, and no source or red text shows. The units are upright with a thin space.
-- No clipping or overflow, and the figures sit beside their paragraphs. The layout survived the change.
-- The misconception box is closed in the captures, so I judged its changed text from the source. No figure or picture changed.
+- Delta: sim-1280 and sim-390 (new graphics: circuit, potentials, graph, readout, controls), fig-6-390 (potential graph), theory-1280-2 (reworded sentences on lines 70 and 102 as rendered).
+- The "jotka kulkevat lähteen kautta" and "laskut ... yhteensä" wording is fluent, and the KaTeX values with units (9,0 V, 3,0 V, 6,0 V) render correctly. The graph labels (+9,0 V, −3,0 V, −6,0 V) agree with the text.
+- Current vs previous colours: current blue, potentials blue, no clipping in the 1280 px view.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 5 · accessibility 4

@@ -1,19 +1,26 @@
 VERDICT: PASS
-CONTENT-HASH: cf004ff7661f4133
+CONTENT-HASH: f691a47c1f2aae70
 
 ## Blocking
 
+(none)
+
 ## Polish
-- inquiry.json check-1 option figures — the λ/2 badge on the interface marks an inverting reflection, but the figure has no key; the meaning is only in the description and the theory. A one-line caption "λ/2 = inverted reflection" under the picture lets a student who skipped the theory read it, and keeps colour or a badge from being the only cue.
-- inquiry.json ennuste-pinnoite — the prompt tells the student that "under the same condition a soap film reflects this light most strongly"; that is the contrast the prediction rests on, but it also hints that the coating is different. Rephrase as a plain statement of the soap-film result in the theory-free voice ("a soap film of this thickness reflects strongly") or move it to the hint so the student commits first.
-- inquiry.json Tutki — three experiments plus a sim with a computed colour box is the heaviest Tutki of the course; koe-3 is the one to mark optional if a lesson hour is tight.
+
+- inquiry.json koe-1 `intro` — "Record at least the thicknesses 0, 20, 50, 103, 150 and 207 nm" already lists the answer (103 nm) to "at which thickness is the reflection strongest?"; the student only picks the largest R from given rows. Fix: give only a range and step (for example 0–210 nm in steps of about 25 nm). Same for the 199 nm in koe-2.
+- Predictions 1 and 2 need the rule "reflection from a higher-index material inverts the wave", which is taught only in the theory; the prior list has just the rope. Fix: add one sentence of the rule (or the rope analogy) to the prediction prompt so the prediction can be argued, not guessed.
+- inquiry.json siirto, solution "Reasonableness" — a `$$\begin{aligned}…$$` display block sits in the middle of a sentence. Fix: write it inline: $600\,\text{nm} : (2 \cdot 1.33) = 226\,\text{nm}$.
+- inquiry.json tarkistus-2, solution "Reasonableness" — "The wavelength is in the blue-violet range" for $443\,\text{nm}$; say "blue".
 
 ## Checked
-- Check 1 (concept) uses picture options with misconception-based distractors: only the upper surface, only the lower surface, neither because transparent; each feedback names the missed reflection with the refractive indices. The pictures show the same layers and ray, differing only in where the shift is marked, so the figure does not state the answer in words.
-- The text of each option remains, so the picture is not the only carrier of the data.
-- Prediction 1 (very thin film is black) is counter-intuitive and tested by koe-1; prediction 2 (coating reflects less) contrasts with the soap film and is tested by koe-2; both can be refuted by the table of R.
-- Experiments isolate one variable each (thickness; wavelength) with the situation locked.
-- The half-wavelength shift is taught from the rope pulse in the prerequisite chapter, so a 17-year-old can follow.
-- Find-the-error targets the coating's two inversions; the transfer task (oil on a puddle) requires counting inversions, with three mistake values and three hints.
-- Worked example staged in seven steps; the opening question (where do colours come from) is answered by the conclusion and exit ticket.
-- Phone: option figures 274 px wide, labels legible at 390 px.
+
+- Read the whole English lesson and every inquiry.json title, option, feedback, hint, mistake and solution line by line: translations match the Finnish in meaning and in the numbers; no mistranslated experiment title; "inverted" and "half-wavelength shift" used consistently.
+- Opening question answered; slot goals covered, nothing beyond.
+- Predictions refutable by koe-1/koe-2; feedback gated and repairs each misconception.
+- Sim after the graphics change (390 px English capture, 1280 px captures): decimal point now follows the page language ("n = 1.33", "532.0 nm"); waves 1 and 2 drawn in antiphase where the sum is small; labels and colour box legible.
+- Figures legible at 390 px; theory figures come after the experiments.
+- Worked example staged one step per stage; numbers verified.
+- Transfer task, Find the error, concept/calculation/explain checks and exit ticket sound; criteria observable.
+- Reading level and workload fit one lesson (many items optional).
+- Phone: nothing clipped in the sim or the experiment panels; 1280 px layout uses the wide column.
+- Hash unchanged at the end.

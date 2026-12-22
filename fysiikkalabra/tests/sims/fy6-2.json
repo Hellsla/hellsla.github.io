@@ -74,10 +74,31 @@
   "note": "10 A range in series: 0,09998 A shown as 0,10 A (lesson-answers sim-I-A10)"
  },
  {
-  "expr": "window.simState.ImA",
-  "expected": 100,
-  "tol": 0.001,
-  "note": "ImA records the 10 A reading in mA: 100"
+  "expr": "window.simState.ImA === '100' ? 1 : 0",
+  "expected": 1,
+  "tol": 0,
+  "note": "ImA records the 10 A reading in mA as the table shows it: '100'"
+ },
+ {
+  "setup": "const S=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S[2],'3'); I(S[0],'lamppu'); I(S[1],'V2');",
+  "expr": "window.simState.UV === '1,500' ? 1 : 0",
+  "expected": 1,
+  "tol": 0,
+  "note": "2 V range across the lamp: the table value keeps the range's three decimals (1,500), as the display shows"
+ },
+ {
+  "setup": "const S=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S[1],'V20');",
+  "expr": "window.simState.UV === '1,50' ? 1 : 0",
+  "expected": 1,
+  "tol": 0,
+  "note": "20 V range across the lamp: two decimals (1,50); the two ranges differ in the table"
+ },
+ {
+  "setup": "const S=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S[0],'sarja1'); I(S[1],'mA200');",
+  "expr": "window.simState.ImA === '97,8' && window.simState.UV === '–' ? 1 : 0",
+  "expected": 1,
+  "tol": 0,
+  "note": "200 mA range in series: 97,8 with one decimal; no voltage reading on a current range"
  },
  {
   "setup": "document.getElementById('sim-root').scrollIntoView({block:'center'}); const S=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S[0],'lamppu'); I(S[1],'mA200'); I(S[2],'3');",

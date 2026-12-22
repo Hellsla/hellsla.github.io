@@ -1,18 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 2b8aecd0f395032c
+CONTENT-HASH: ad7ac269f57b13c7
 
 ## Blocking
+(none)
 
 ## Polish
-- inquiry.json ennuste-huippu — the option pictures now show only a vertical line with a dot for the peak of the 6000 K curve, drawn above the dashed 3000 K curve in every option, so only the position differs. This fixes the earlier contradiction (a lower hotter curve). The description says the height is not to scale; keep that sentence, since the "taller" option's text is about height.
-- inquiry.json ennuste-huippu — the axes carry only $\lambda_0$; mark "$\lambda_0 : 2$" (and "$\lambda_0 : 4$") on the axis so the halved and quartered pictures can be told apart by reading, not only by distance.
-- inquiry.json koe-2 — say in the intro that the glow colour is read from the Readings row; the siirto answer 1072.08 shows more figures than the data (harmless with the tolerance).
+(none)
 
 ## Checked
-- Prediction 1 pictures (peak position on a shared scale) can be argued before the evidence; each wrong option's feedback names the misconception (hotter = longer wavelength; only the height changes; a quarter), and text stays beside each picture.
-- Prediction 2 (room-temperature stone) tests a real misconception; the experiment refutes it (peak 9.7 µm, visible share under 0.01 %).
-- koe-1 varies only T with the range locked and asks for $\lambda_\text{max}T$ per row, so the constant emerges from the model's curve.
-- Opening question (glow colour; thermal camera) is answered by Wien's law and the infrared-peak result; slot goals covered.
-- Find-the-error targets Celsius/kelvin; the lamp transfer task has three hints and two mistake values.
-- Worked example staged in seven steps; exit ticket tests wavelength order and inverse proportionality.
-- Phone: option figures 274 px wide and legible at 390 px (re-rendered the changed figure after the edit).
+- Read the whole packet (en) line by line: lesson text, every inquiry.json title, prompt, option, feedback, hint, model answer and criterion, exit ticket, sim-spec; no mistranslation, term slip or answer disclosed before commitment.
+- Learning path: hook (forge iron, thermal camera) is answered by Wien's law, the room-temperature infrared experiment and the Sun/skin comparison; goals of the slot (source, spectrum, black body) covered, nothing extra.
+- Predictions can be refuted: koe-1 (3 rows, lambda_max T) and koe-2 (300 K plus 600-900 K, visible share) test them; each wrong option's feedback repairs its misconception.
+- Simulation drawing change (sim.js graphics only): after captures at 300, 1000, 3000, 5800, 10000 K (390 and 1280 px) show readable axes, units, peak marker, visible band and glow colour with a text label, so colour is not the only carrier; no change to controls, text or values.
+- English sim capture at 390 px: readout, slider and select fit, labels translated.
+- Worked example staged one step per stage; Find-the-error and transfer task have progressive hints and mistake feedback; workload fits one lesson (two optional items marked).
+- Exit ticket tests the two core ideas (ordering by wavelength, 1/T scaling).
+- Language: reading level, case after number+unit, glossary terms consistent.
+- Exercise set not judged here (reviewed apart).

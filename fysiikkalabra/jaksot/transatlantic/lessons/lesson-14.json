@@ -44,7 +44,7 @@
    "id": "activities",
    "title": "Today's activities",
    "items": [
-    "Read how science fiction explores the future, how to label an idea and how to check one number ($15\\,\\text{min}$)."
+    "Essential · Read how science fiction explores the future, how to label an idea and how to check one number ($15\\,\\text{min}$)."
    ],
    "ordered": true,
    "class": "jk-phases",
@@ -137,6 +137,35 @@
    "text": [
     "Writers use stories to ask “What if?”. What if a base on the Moon needed its own farm? What if a city had no cars? The best stories start from something that is possible and follow it to its effects on people. Novelists of the nineteenth century imagined travel to the Moon long before anyone went there. Your story does the same: it takes one idea from your Mission Project or your Book Club book and puts it in the year 2040."
    ]
+  },
+  {
+   "type": "ohjelinkit",
+   "id": "inspiration",
+   "title": "Watch for inspiration",
+   "lead": "Optional. Four videos that ask “What if?” about space. Before you use an idea in your story, label it with the five labels.",
+   "guides": [
+    {
+     "title": "How to Build a Dyson Sphere – The Ultimate Megastructure (Kurzgesagt – In a Nutshell)",
+     "url": "https://www.youtube.com/watch?v=pP44EPBMb8A",
+     "text": "A far-future idea built on real physics about energy and stars: which label would you give it?"
+    },
+    {
+     "title": "Fusion Power Explained – Future or Failure (Kurzgesagt – In a Nutshell)",
+     "url": "https://www.youtube.com/watch?v=mZsaaturR6E",
+     "text": "Could the energy source of the Sun power a city? Which label would you give fusion power today, and why?"
+    },
+    {
+     "title": "Building a Marsbase is a Horrible Idea: Let’s do it! (Kurzgesagt – In a Nutshell)",
+     "url": "https://www.youtube.com/watch?v=uqKGREZs6-w",
+     "text": "A story setting that is close to 2040: what problems would people on Mars have to solve?"
+    },
+    {
+     "title": "How to Move the Sun: Stellar Engines (Kurzgesagt – In a Nutshell)",
+     "url": "https://www.youtube.com/watch?v=v3y8AIEX_dU",
+     "text": "Another idea that no law forbids but nobody knows how to build: a good example of speculation."
+    }
+   ],
+   "note": "The videos are made by Kurzgesagt – In a Nutshell and open on YouTube in a new tab. They are not part of the course content: check any number you use in your story against a source."
   },
   {
    "type": "teksti",
@@ -275,11 +304,11 @@
    "id": "work-activities",
    "title": "Today's activities, part 2: work",
    "items": [
-    "Read the safety rules, then fill in the Story Planner ($10\\,\\text{min}$).",
-    "Label your technology and check one number ($5\\,\\text{min}$).",
-    "Write your story ($20\\,\\text{min}$).",
-    "Make a simple sketch for the story ($5\\,\\text{min}$).",
-    "Swap with a neighbour, read and give one piece of feedback ($10\\,\\text{min}$)."
+    "Essential · Read the safety rules, then fill in the Story Planner ($10\\,\\text{min}$).",
+    "Essential · Label your technology and check one number ($5\\,\\text{min}$).",
+    "Essential · Write your story ($20\\,\\text{min}$).",
+    "Recommended · Make a simple sketch for the story ($5\\,\\text{min}$).",
+    "Recommended · Swap with a neighbour, read and give one piece of feedback ($10\\,\\text{min}$)."
    ],
    "ordered": true,
    "class": "jk-phases",
@@ -763,6 +792,7 @@
    "blocks": [
     "vocabulary",
     "why",
+    "inspiration",
     "labels",
     "fig-labels",
     "label-examples",

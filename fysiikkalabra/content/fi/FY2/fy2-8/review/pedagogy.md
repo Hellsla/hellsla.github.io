@@ -1,23 +1,24 @@
 VERDICT: PASS
-CONTENT-HASH: c3652eb95de5c701
+CONTENT-HASH: 5218d1d40f22f48b
 
 ## Blocking
+(none)
 
 ## Polish
-- inquiry.json koe-1 / sim — at 420 ppm the readout says "T nyt +15" and "asettuu +16", while the table column "asettuva T" shows +16 and the lesson text says "keskilämpötila +15". The model box explains it, but a first-timer may read +16 as a contradiction; add one clause to the experiment intro ("nykyinen +15 on vielä matkalla kohti +16").
-- sim capture 1280 px — the label "ilmakehä" is overprinted by a photon wave and partly by the thermometer panel; nudge the label or panel (cosmetic).
-- Workload: non-optional core is 2 predictions, sim experiment, 2 data tasks, example, "Mistä hake", "Perustele", 3 checks, numeric check, exercises; at the upper edge of one lesson. Consider making "Mistä hake kannattaa hakea?" or check 2 optional.
-- lesson.md "Ydinajatus" — "FY3-kurssilla luvussa ..." names a course code to students; "myöhemmällä fysiikan kurssilla" reads easier.
-- Known and left to the teacher: land-use (maankäyttö) goal needs a named source; only bullet-level treatment now.
+- lesson.md:142 (europe-at-night photo) — the photo is not explained by the paragraph it follows (biomass, fossil carbon) and teaches nothing the lesson uses; a picture for show — drop it, or tie it to a point (where the electricity demand is) in the caption.
+- inquiry.json `muut-perusteet` (stage Tutki, not optional) — asks about waste, safety and land use before Teoria introduces them; the correct option is guessable from its wording, so the feedback carries the learning — mark it `optional`, or move it after the Teoria stage.
+- inquiry.json `ennuste-2` — the prompt asks for a ratio with no basis to argue from (the table comes later), and the correct option's feedback adds a heavy claim about biomass versus coal; keep the feedback to the table's evidence and the "polton hiilidioksidi nolla" convention in one sentence.
+- inquiry.json `koe-1` — the readout already shows "asettuu arvoon +16 °C" at the start state, before the student has varied anything; harmless, but the experiment's model values come from sources, not from the simulation. The model note says this; keep it in the conclusion's wording too.
+- Workload — hook, 2 predictions, sim, experiment, data task, 2 non-optional choices, example, `kuljetus`, `perustele`, exercises and 4 checks plus exit ticket is at the top of one hour; consider making `kuljetus` optional.
 
 ## Checked
-- Opening question (why production method matters) is committed to by hook and answered by emission-factor data, example and Perustele.
-- Prerequisite retrieval (burning, kWh) is optional and aligned with fy2-6; prior list correct.
-- Ennuste 1 is refutable by the experiment (0 ppm gives -18 C); each wrong option's feedback repairs a specific misconception; model values are named as such.
-- Ennuste 2 reveals only after table and theory; table appears in Tutki, so the answer is not disclosed before commitment.
-- Figures (greenhouse, emissions bar chart) legible at 390 px, colour never alone, to scale; hero described in aria-label.
-- Worked example staged in seven steps with unit conversion and sanity check; not repeated in tasks.
-- Simulation honestly declared an illustration with rounded source values; text sits behind Käyttöohje/Mallin oletukset/Laskennan selitys; 1280 px lab layout side by side.
-- Perustele has observable criteria and a model answer that avoids calling any option emission-free; check 3 tests per-kWh reasoning with misconception distractors.
-- Numeric solutions are complete (7 steps); common-mistake values are realistic (g vs kg, GWh).
-- Finnish reads correctly; case after number+unit fine.
+- Path from the opening question (small CO2 share, why the production method matters) to the slot's goals: greenhouse effect, fuels, life-cycle emission factors, other criteria; nothing beyond FY2 scope (FY3 deferred by chapter name).
+- Predictions can be refuted: the experiment's 0 ppm row gives -18 C against +15 C; ennuste-2 is settled by the table; each wrong option's feedback repairs its misconception.
+- Simulation (390 and 1280 px captures): legible, text behind Käyttöohje, Mallin oletukset and Laskennan selitys; model and calc state it shows source values, not computed ones.
+- Emissions bar chart: scale shared, dark and light bars plus labels (colour not alone), values written; description gives the data without the answer.
+- Worked example has seven stages, units carried, sanity check included.
+- `perustele` has observable criteria that match the prompt; the model answer states the objection and a reply.
+- Tarkista checks: concept, misconception-based distractors (biomass, per-kWh comparison); calculation check is a different unit (g/MJ).
+- Exit ticket tests the core idea (m = e·E, not zero for wind, ~70 times coal).
+- Finnish reads well; units in LaTeX; glossary terms used.
+- Hash unchanged at the end of the review.

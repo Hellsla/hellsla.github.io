@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 524d6999b1b935e7
+CONTENT-HASH: 575b9c99184d6d8f
 
 ## Blocking
 
 ## Polish
-- [Minor] n labels (ilma, kalvo n = 1,33) touch the frame's right border in the task figures; add a few px margin.
+- [Minor] sim canvas, soap-film state — the film's top line sits very close to the $d$ arrows at 390 px (pre-existing, not from this change) — optional.
 
 ## Checked
-batch delta round 2: own rebuilt captures of the task 14-6 picture options at 360 and 768 px: the enlarged lambda/2 marker is legible and now lies inside the frame; markers on the right interface (top/bottom) distinguish the options; stored lesson captures (fig-7..16) are stale (small marker), judged from the rebuild.
+- fi sim-390, sim-1280 (delta: gradients, glow, halos, shadows, decimal sign on canvas decimal comma kept in fi)
+- extra jalkeen/ennen pinnoite-d900-l650-1280 and jalkeen pinnoite-d100-390: halos and glow clean, labels, curve and marker intact, no clipping
+- code line 217: tx() uses page DEC; coating-state n = 1.52 follows it (not captured on the en page, verified from code)
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

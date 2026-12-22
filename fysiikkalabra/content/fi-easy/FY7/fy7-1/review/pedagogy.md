@@ -1,22 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 5624556fa8feb9cb
-
+CONTENT-HASH: 7e60d7966acb8376
 ## Blocking
-(none)
 
 ## Polish
-- inquiry.json pred-2 (figures opt-needle-*) — in the option pictures the compass needle has red and blue ends but no N or S label. The magnet is labelled, the needle is not, so the student has to infer that the red end is the north end. The same colour as the magnet's N is a hint, but colour carries the meaning alone. Fix: put a small $\text{N}$ on the red end of the needle, or say it in the prompt ("neulan punainen pää on pohjoispää").
-- inquiry.json pred-2 — each option's text and its picture say the same thing, which is good for S2 readers. The picture does not give the answer away, because all four pictures are drawn in the same way. Nothing to change. Note: the closed "Lisää ennusteita" box holds the only picture task, so it is easy to miss. Acceptable on the core path.
-- inquiry.json simulaatio `howto` — about 150 words of one block, and it gives the whole control set (r, φ, Magneetti, Maan kenttä, Heilauta neulaa, Nopeus). It sits in a closed box, so it is acceptable, but it could be split into two short paragraphs.
+- Tila "Maa pois, φ = 90°" (390 px): kompassiruudukon reunaneula osuu "pohjoinen"-tekstin kohdalle kuvan oikeassa yläkulmassa. Ei estä lukemista.
+- Pysähdy-lohkon arvot 30 ja 40 µT eroavat kaavakuvan arvoista 14 ja 20 µT; yhtenäiset luvut helpottaisivat (vanha löydös).
+- Kokeen 1 numeerinen vastaus 10,4 (tarkemmat arvot) ja ratkaisun 10,3 (pyöristetyt) eroavat; toleranssi kattaa molemmat, mutta ratkaisun "noin 10" riittäisi.
 
 ## Checked
-- Learning path: the opening question (why the magnet beats Earth's field) is answered by experiment 1 (field falls to a tenth at twice the distance, so Earth's field wins far away) and by the conclusion; the slot's four goals are covered, with no para- or diamagnetism.
-- Predictions: both can be refuted by their experiments. The wrong options repair the misconception (linear, 1/r², same field, pointing to the centre). Pred-2's reveal is gated on exp-2 with min 2.
-- Variable control: exp-1 varies r and locks φ, magnet and Earth's field. Exp-2 varies φ with Earth's field off, so the needle shows the magnet's field alone.
-- Picture options: the figures (needle in each of four directions, same magnet, same scale) are needed to choose, are legible at 390 px (capture #18/#19) and are distinct. The feedback does not depend on the picture.
-- Worked example: seven stages, one step per stage, tan 52° gives 17,9 µT, a sanity check is included, and it does not repeat the transfer task (37,6°).
-- The transfer task has three progressive hints and mistake values with feedback that names the error. Etsi virhe has distractors based on real mistakes.
-- Check 2 uses the two-magnets figure. The description carries the data without giving the answer, and the feedback repairs "opposite poles".
-- Exit ticket: tests the core ideas (field direction by compass, mT to µT, field lines never cross). Workload is one lesson, as the optional items are marked.
-- Finnish: terms agree with the glossary and the case endings after number and unit are correct ($10\,\text{cm}$:n, $2{,}9\,\mu\text{T}$:iin).
-- Exercises were not judged (a separate packet).
+- Luin koko paketin: lesson.md, koko inquiry.json (hook, kertaus, 2 ennustetta, sim, kaksi koetta, johtopäätös, teoria, reflect, esimerkki, Etsi virhe, siirto, tehtävät, kolme tarkistusta), exit-ticket.json ja sim-spec. Tarkastin kuvat: kaikki simulaation tilat (jälkeen, 390 ja 1280 px) ja check-2:n kuva (luettava 360 px:ssä, ei suuntanuolia eikä napamerkintöjä, ei paljasta vastausta; ristiriidatta kuvauksen kanssa).
+- Polku: ilmiö (suunnistajan kompassi) → vektorikertaus → ennusteet, jotka kokeet voivat kumota (etäisyys: 30 → 2,9 µT; kylki: θ = −90°; r, φ, magneetti ja Maan kenttä lukittavissa, vain yksi muuttuja kerrallaan) → teoria → esimerkki (7 vaihetta) → virheenetsintä, siirto → kolme tarkistusta. Slotin tavoitteet (dipoli, ferromagnetismi, kenttä, Maa ja kompassi) katettu; para- ja diamagnetismi pois.
+- Ennusteiden väärien vaihtoehtojen palautteet korjaavat virhekäsitystä (kenttä ei ole suoraan verrannollinen, kahden navan kumoutuminen, kylki ≠ kohti keskustaa) eikä vain toista vastausta; vastaukset eivät paljastu ennen sitoutumista. Ennusteiden sanamuoto kelpaa uudelleen avattuna.
+- Virhekäsitykset: pohjoisnapa/magneettinen pohjoisnapa (check-1), katkaisu, Pythagoras vs. summa (Etsi virhe), numeeristen virheiden arvot (55,0, 59,0, 52,4) tarkistettu laskemalla.
+- Selitysten kriteerit havaittavia ja vastaavat kysymystä; mallivastaus käyttää mallin arvoja. Työmäärä noin tunti (kertaus, reflect ja Etsi virhe valinnaisia). Selkeä suomi, termit johdonmukaiset.
+- Sim: piirtomuutos ei muuta fysiikkaa, säätimiä tai tekstejä; napojen väri aina kirjaimen kanssa, neulan N sama punainen kuin magneetin N, selitykset suljettujen laatikoiden takana.
+- Hash alussa ja lopussa sama (fi-easy 7e60d7966acb8376).

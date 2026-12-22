@@ -1,24 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 8c1f55adf5e15dd6
+CONTENT-HASH: e3d8f55c5606cd4e
 
 ## Blocking
-(none)
 
 ## Polish
-- inquiry.json (siirto, solution Reasonableness) — "the tube detects the visible light up to the beginning of the red end" contradicts its own sentence: 653 nm is already red (red "starts at about 620 nm"). A student comparing the two numbers will be confused — fix: "the tube detects all visible light up to the middle of the red range, about 650 nm; deep red, 700 nm, it does not detect".
-- inquiry.json (koe-2) / lesson.md worked example and the "energia" figure — all three use sodium at 405 nm and 0.78 eV, the same numbers the student has just measured. The example is therefore a re-reading of experiment 2, not a new calculation — fix: change the example to another metal or wavelength (for example magnesium or zinc with a UV wavelength) so the example solves something new.
-- inquiry.json (ennuste-2) — "Nothing changes, because the colour of the light is the same" is the weakest distractor, since it half-agrees with the right answer; the feedback needs the number of electrons to separate them. Fine as it is, but a distractor such as "fewer electrons, because they share the energy" would test a real misconception.
-- inquiry.json (tarkistus-1) — the prompt gives both photon energies, so the check only compares three numbers and tests little about the idea; leave out the two photon energies and ask for the comparison with wavelengths only, or turn the check into a calculation.
-- inquiry.json (koe-3 intro) — the "First guess" inside the experiment is not a stored prediction and is not included in the "Return to your predictions" reflection; an optional third prediction (does Ek increase or decrease with frequency) would use the central idea of E = hf − W.
+- inquiry.json `esimerkki`/lesson.md worked example (405 nm, sodium, 0.78 eV) is the same case as experiment 2 and the prediction 2 feedback, so the student has already seen the answer. Change the example to another metal or wavelength, for example magnesium at 300 nm, so that it is a new calculation.
+- inquiry.json `koe-1` and `ennuste-1`: the hook and hero are about zinc and UV-C, but all experiments use sodium and the sim opens on sodium. Zinc is never tried in the sim. Add an optional step, "choose zinc, find the shortest wavelength that works", to tie the opening question to the data. The `pohdi` reflection asks about zinc without evidence on it.
+- inquiry.json `tarkistus-1` distractor 4 ("Neither") and its feedback are fine. Distractor 3 says "both, but red releases more". Both are tied to power. Add one option that confuses the number of photons with their energy, "the UV-C lamp, because its photons are more numerous", so that all distractors are not variants of "power decides".
+- lesson.md "Common misconception": the second paragraph (the photon as a ball, wave or particle) goes beyond the slot. It is one short paragraph with a pointer to a later chapter. Keep it, but shorten it.
+- Prediction 1 and 2 feedback quotes the model's numbers (8 and 16 electrons per second). This is fine after the experiment. Check that the closed box still makes sense when it is reopened.
 
 ## Checked
-- Learning path: wave-model failure, then photon, E = hf, electronvolt, work function and equation; fits the three slot goals and nothing more; the prerequisites are stated.
-- Predictions: both can be refuted by their experiment (koe-1 gives n = 0 at 20 % and 100 %; koe-2 gives n = 8 and 16 with Ek constant); wrong options carry feedback that repairs the misconception.
-- Variable control: wavelength and metal locked in koe-1 and koe-2, intensity and metal locked in koe-3; min 2 and 3 readings before the reveal.
-- The numeric question of koe-3 accepts the table value 540 nm and the computed value 544 nm (tolerance 2 %); the solution is complete and consistent with the model values.
-- Model answer of the conclusion matches the model values (0.20 and 0.82 eV; 8 and 16 electrons per second); explain criteria are observable.
-- Figures (390 px captures): the energy diagram, the Ek–f graph (slope = h, parallel lines) and the simulation's energy bars are legible, with colour backed up by labels; they do not give the predictions' answers away before the experiments.
-- Simulation at 390 px: the picture, readouts and the three boxes make sense; the text sits behind the boxes.
-- Worked example: seven stages, one step each; the safety note for UV-C is in place; the exit ticket tests the central idea (intensity against frequency).
-- Workload: two predictions, three short experiments, a conclusion; the other items optional; about one lesson.
-- Not judged: the exercise set (reviewed separately) and the Finnish text (only the English version is in the packet).
+- Learning path: the hook, a retrieval item of f and λ (optional), predictions, sim experiments, theory, example, transfer and checks follow the slot's three goals and no more. Prerequisites are met.
+- Predictions are real and refutable: the experiments vary one quantity (I, then λ), lock the rest and have `min` 2 or 3. The wavelength threshold is found from the table, then calculated.
+- The sim is meaningful: the energy panel at 390 px is legible (hf against W + Ek,max), the readouts are clear, text is behind named boxes and the lead is short.
+- Figures: the energy diagram (fig 3, 390 px) is legible, to scale, with labels and colour backed by symbols. The graph and the hero have good alt text without giving the answer.
+- Staged example: 7 stages, one step each, and the principle is explained.
+- Distractors are misconception-based (power decides, accumulation over time, doubled speed). Feedback repairs rather than restates. The error-spotting item is realistic.
+- Safety: UV-C is a shielded teacher demonstration or a simulation.
+- Workload: about one lesson (2 predictions, 3 short experiments, 1 transfer task, 2 checks, 1 optional explanation).
+- English: terms are consistent with the glossary and units are LaTeX. The exit ticket tests the core idea (hf, frequency against intensity).
+- Content hash unchanged at the end.

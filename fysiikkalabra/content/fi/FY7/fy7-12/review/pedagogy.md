@@ -1,16 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: b323738c7ee1ed56
+CONTENT-HASH: f5b8eb21dd643f12
 
 ## Blocking
 (none)
 
 ## Polish
-- inquiry.json ennuste-kuori prompt — "Valo tulee lasiseen ytimeen 30° kulmassa akseliin nähden" does not say that 30° is the angle in air at the fibre end (the feedback uses 70,25° at the wall, i.e. a core angle of 19,75°). A student may read 30° as the angle inside the core; the answer is the same, but write "Valo tulee ilmasta kuidun päähän 30° kulmassa akseliin nähden" for clarity.
-- inquiry.json ennuste-kuori — the picture options show the two cases as paired rays (air above, cladding below); the pairing is good, but the three pictures where the ray leaks or reflects are not marked with the angle values, so the student must trust the ray; fine for a prediction, no change required.
+- inquiry.json ennuste-kulma / koe-1 — the model's wrong-option feedback of prediction 1 names the numbers that answer koe-1 (15°, 79,93°, "yli 14°"); it is revealed only after the experiment (reveal.after), so it is not a disclosure, but keep that gating. 
+- sim.js (graphics change) — the faded leaking ray against the pale surrounding-medium tint stays readable in the 390 px capture, but it is the faintest element; no action needed.
 
 ## Checked
-- Picture options in ennuste-kuori (layout "figures"): each option shows both cases as ray paths in the same fibre drawing with n2 labelled in LaTeX; the ray (leak or reflect) is the claim itself, so the answer is not disclosed, and the labels carry the meaning without colour alone. Legible at 390 px.
-- Wrong options map to real misconceptions (cladding always better, direction alone suffices, 30° too steep).
-- Predictions can be refuted: koe-1 gives the leak threshold, koe-2 compares ilma and kuori (min 3 rows).
-- Prerequisites (Snell, v = c/n) retrieved; slot goals (total internal reflection, critical angle, fibre) covered; workload one lesson.
-- Hook (C-Lion1 cable) is answered by the theory and the fibre figure.
+- Graphics-only change (core gradient, metal laser, halo and bright core on rays, lit wall points): before and after captures at 390 and 1280 px show the same geometry, angles, labels and readout; the leak and total-reflection states are still told apart by the ray, not by colour alone.
+- Learning path: refraction recall, two predictions the experiments can refute (koe-1 threshold 14°, koe-2 air vs cladding), theory, staged 7-step example, error-spotting, transfer task, three checks and exit ticket fit one lesson and the slot goals (kokonaisheijastuminen, optical data transfer).
+- Experiments vary one parameter and lock the other; koe-1 numeric question has real mistake feedback (15, 80,57).
+- Feedback of every option repairs its own misconception (direction of refraction, angle measured from the normal, cladding as mirror).
+- Figures (water, fibre, diamond, graph) sit after their paragraphs; descriptions give the data without the answer; paragraphs short.
+- Solutions follow the seven-step form; the exit ticket tests the core idea (critical angle, diamond).
+- Language: read the whole text line by line; terms match the glossary; no mistranslated experiment titles.

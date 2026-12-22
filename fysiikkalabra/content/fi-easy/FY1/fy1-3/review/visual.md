@@ -1,15 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: dfd0545b233d86f9
+CONTENT-HASH: 2c086dd0b6d113ad
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] sim control "Nopeus" — still plain text beside LaTeX labels; write $\text{Nopeus}$ on the next edit (carried).
+- [Minor] sim control "Nopeus" — still plain text beside LaTeX labels (carried); write $\text{Nopeus}$ on the next edit.
+- [Minor] sim canvas, 40 readings — the mean line passes over the dots of the central stack; harmless, pre-existing, the highlight on the latest dot keeps it readable.
 
 ## Checked
-- delta round 2: inquiry.json only: the exp-3 numeric task's hint and solution, $0{,}0850\,\text{s}$ changed to $0{,}085\,\text{s}$ (matches the sim table's precision, consistent with the $6{,}2$ result). No figure, label or layout text changed.
-- fy1-3-exp-exp-3-390-2.png and fy1-3-stage-tutki-390-3/4.png: Tutki layout intact, nothing clipped. The locked hint and solution are not in a capture, so I judged them from the diff. The LaTeX is well formed, with the unit upright and a thin space, and a decimal comma.
+- Delta: only sim.js drawing (lab table, wall, shadows, shaded ball, stopwatch, white plot card, halo and highlight on dots, speed streaks and ring while running).
+- fy1-3-sim-390.png and fy1-3-sim-1280.png: scene, readout and controls intact, labels still LaTeX, nothing clipped or overflowing.
+- fi-easy-fy1-3-extra-390-run.png: the speed streaks sit behind the ball, the stopwatch counts, the T and mean labels are clear, and the latest dot stands out in orange with its ring.
+- fi-easy-fy1-3-extra-390-sys40.png: the dense stack is legible, with distinct dots and a clear true-value line T and mean line.
+- fi-easy-fy1-3-extra-1280-n20.png: clean at the wide width, and the plot card and axis ticks are crisp. The corner button cut off in the capture is a crop edge, not a defect.
+- The new decoration is restrained and does not obscure data or labels. Positions and colours are unchanged: blue dots, orange latest reading, green T.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 4 · accessibility 4

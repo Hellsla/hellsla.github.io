@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 33100962f62900d7
+CONTENT-HASH: a7fcf1e2a0287cbd
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] fy7-12-fig-2..5-390 — the label n_2 = 1,46 (kuorilasi) ends exactly at the frame edge; shorten it or widen the frame.
+- [Minor] sim.js rayLine/halo — after the change, rays and wall glow stay inside the figure palette, and the lit points are small; no action needed beyond optionally checking the glow over the pale surrounding medium in print.
 
 ## Checked
-batch delta review: opened the four option figures of the changed prediction (captures fig-N-390, the choice card at 390 px and at 1280 px) and judged equal base drawing, LaTeX labels, colour-plus-shape and the easy-Finnish figure descriptions; no 360 or 768 px captures exist in the packet (390 and 1280 only). Option figures show the same core twice (air and cladding); the card layout at 390 px is fine.
+- fi-easy sim-390, sim-1280 and the shared extra-jalkeen captures (t0, t25-n133, t40-ilma, t40-n146-vuotaa) at 390 and 1280. Delta covers only the sim drawing: the laser now a shaded metal tube with shadow, the core a soft gradient with a light band, rays with a halo and bright core, lit points on the wall. All still read at 390 px; the labels (theta, alpha, legend, n values) are unobstructed, the normals and angle arcs stay clear, the leaked (refracted) rays still fade distinctly from the reflected ray, the readout, sliders and texts in this language are unchanged and not clipped.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

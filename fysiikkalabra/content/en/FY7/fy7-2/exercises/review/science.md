@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 3024e90128b6c7a1
+CONTENT-HASH: 4b637af1a0d56663
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- New fy7-2-L2-11, recomputed with my own formulas: v = sqrt(2eU/m) = 1.027e7 m/s (3.4 % of c, so the non-relativistic model holds), r = sqrt(2mU/e)/B = 5.84e-2 m, mantissa 5.8 > 3 (above sqrt 10 as well), so the order of magnitude is 10^-1 m. Exactly one choice is correct.
-- L2-11 distractors recomputed: B taken as 1.0 T gives 5.84e-5 m (10^-4); the proton mass gives 2.50 m (10^0); 10^-2 is 5.8e-2 rounded down. The wrong reason v = eU/m gives 5.28e13 m/s, so r = U/B = 3.0e5 m. Every feedback number agrees with mine, and r ∝ sqrt m is stated correctly.
-- L2-11 solution: given data, principle (eU = ½mv², evB = mv²/r), symbols first, conversion mT → T, substitution (mv = 9.357e-24, eB = 1.602e-22), answer with its rounding rule, and a real check (the B range 0.95–1.05 mT keeps the decade; the speed is far below c). Assumptions stated: starting from rest, uniform field, v ⊥ B, gravity and relativity neglected.
-- answers.py additions: `r_of`, the decade rule and the asserts implement the same physics; MAFY m_e is used.
-- Redrawn pick figures (L2-08): with v up and B out of the page, q v × B for a positive charge points right (ŷ × ẑ = x̂), so on the electron it points left. pick-vasen is the one correct diagram; pick-oikea (positive-charge rule), pick-ylos (force along v) and pick-ulos (force along B) are each wrong in exactly the way their feedback says. Velocity is drawn as a non-force beside the body, and the weight is rightly omitted (8.9e-30 N against |q|vB = 2.4e-16 N, both recomputed).
-- Hash the same at start and end.
+- Delta round 2: the hash is identical at the start and the end. The diff adds exercise fy7-2-L2-11 (exercises.json:344, solutions.md:336, answers.py) and changes the pictures of fy7-2/pick-ulos, pick-oikea, pick-vasen and pick-ylos.
+- I recomputed L2-11 with my own formulas: v = √(2eU/m) = 1.027·10⁷ m/s (3.4 % of c), mv = 9.357·10⁻²⁴ kg·m/s, eB = 1.602·10⁻²² C·T, r = 5.84·10⁻² m. The mantissa 5.8 > √10, so the order of magnitude is 10⁻¹ m. That is the only option marked correct.
+- The distractors are each really wrong, and their numbers are right: B taken as 1.0 T gives 5.84·10⁻⁵ m → 10⁻⁴; the proton mass gives 2.50 m → 10⁰; rounding 5.8·10⁻² down gives 10⁻². The wrong reason v = eU/m gives 5.28·10¹³ m/s (> c) and r = U/B = 3.0·10⁵ m, as the feedback says. The correct reason is the energy–centripetal-force chain.
+- The task states its model: from rest, a uniform field perpendicular to the velocity, m and e given. The solution adds only the neglect of gravity and relativity, with the reason (3.4 % of c; the correction is about 0.06 %). The physics is inside the lesson (eU = ½mv², r = mv/(eB)) and in the lesson's notation.
+- The solution is complete. The symbols come first (r = (1/B)√(2mU/e)), then the mT → T conversion, a head estimate (2eU ≈ 10⁻¹⁶ J, v ≈ 10⁷ m/s, r ≈ 0.06 m), the closer calculation, and a real robustness check: B = 0.95…1.05 mT gives 5.6…6.1·10⁻² m, so the decade does not change.
+- answers.py runs and its asserts pass (python3 -I). It uses the MAFY m_e = 9.1093837·10⁻³¹ kg against the task's 9.109·10⁻³¹ kg, a negligible difference.
+- L2-11 sits at the same position in fi, en and fi-easy.
+- The pick figures (L2-08, an electron moving up in a field out of the page): F = −e v×B points left, so pick-vasen is the correct option. Each wrong figure carries exactly the one error its `wrong=` names: oikea uses the rule for a positive charge, ylos draws the force along v, ulos draws it along B. The velocity is drawn beside the body, not as a force. I opened the pictures of pick-vasen and pick-ulos, and they match their descriptions.

@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: b323738c7ee1ed56
+CONTENT-HASH: f5b8eb21dd643f12
 
 ## Blocking
 
 ## Polish
-- [Minor] fy7-12-fig-2..5-390 stored captures are older than current code; judged from own rebuild.
+- [Minor] sim.js rayLine/halo — after the change, rays and wall glow stay inside the figure palette, and the lit points are small; no action needed beyond optionally checking the glow over the pale surrounding medium in print.
 
 ## Checked
-batch delta round 2: lesson is unchanged in wording; own rebuilt captures of the task-12-17 picture options at 360 and 768 px (same figure family) show base drawing equal, labels LaTeX, rays distinct by direction and colour; the lesson's own figures from the stored captures (fig-2 ydin/kuori) legible.
+- Simulaation kuvat (sim-390, sim-1280, extra jalkeen-t0, t25-n133, t40-ilma, t40-n146-vuotaa, 390 ja 1280). Delta covers only the sim drawing: the laser now a shaded metal tube with shadow, the core a soft gradient with a light band, rays with a halo and bright core, lit points on the wall. All still read at 390 px; the labels (theta, alpha, legend, n values) are unobstructed, the normals and angle arcs stay clear, the leaked (refracted) rays still fade distinctly from the reflected ray, the readout, sliders and texts in this language are unchanged and not clipped.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

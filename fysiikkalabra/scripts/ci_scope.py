@@ -4,23 +4,30 @@
                                                prints "full", or the page ids to test (space separated; empty: none)
   python scripts/ci_scope.py --changed <base site dir> <head site dir>
                                                the pages two renders differ in: added, removed and changed (a PR's step summary)
+  python scripts/ci_scope.py <base-ref> --main --built <base site dir> <head site dir>
+                                               as the first, for a push to main: a shared change is "full" there (work queue 83.3)
+  python scripts/ci_scope.py --pick-base <head>   reads commit ids (newest first) from stdin, prints the first that is a proper ancestor of <head>
+                                               (the last commit of main whose run passed: work queue 83.3); prints nothing when none is
 
 Since work queue 0g PR 2 (2026-11-22) the site/ rows come from two renders of the site (the base commit's and this one's,
 built in CI's plan job), never from a committed site/ diff: a `site/` path in the git diff is ignored.
 
 The three slow CI steps (test_sims.py, the per-lesson inquiry tests and check_layout.py at eight widths; together
-about 1 h 30 min of a full run) open pages in a browser. On a pull request they test only the pages the change can
-alter; every other check, and the whole run on main, on the weekly schedule and on a manual run, stays full.
+about 1 h 30 min of a full run) open pages in a browser. On a pull request, and since work queue 83.3 (teacher 2026-12-13, B 415) on a push
+to main, they test only the pages the change can alter; every other check, the nightly run and a manual run stay full. The site that is built,
+uploaded and published is always the whole site: only the browser steps are scoped (a scoped run publishes the full `site` artifact of its commit).
 A page id is a page's file name without .html (fy4-3, fy10-heiluri, tvt-kuvaaja, FY2-sovella) and covers that page in
 every language (site/<id>.html, site/en/<id>.html, site/fi-easy/<id>.html).
 
 A changed file maps to pages, or to nothing, or is shared. Since 2026-11-11 (teacher: one axis name must not start 33
 jobs over the whole site) a shared change (a script, a template, the style sheet, shared site files, configuration,
-other interface texts, the workflow) tests SMOKE, a fixed sample of pages of every kind and course, together with the
-pages the change names by their own sources; the site/ HTML that a shared change re-renders on every page is then not
-counted page by page. The whole site is tested by the weekly run and by a manual run (Actions -> fysiikkalabra-ci ->
-Run workflow), and by a push to main whose comparison commit is not known. A push to main is scoped like a pull
-request, against the commit main had before the push (github.event.before), so every commit of the push counts.
+other interface texts, the workflow) tested SMOKE, a fixed sample of pages, on a pull request. Work queue 83.8a (teacher 2026-12-14, B 431/B 432): a
+shared change is "full" on a pull request too: the pull request tests the whole site before it merges, and the push of the very same tree to main
+is then not tested again (scripts/ci_reuse.py: mode `reuse`); the sample SMOKE is kept for the tests that name it. Nothing shared reaches main
+with a sample only (since 83.3). The whole site is tested by the nightly run and by a manual run (Actions -> fysiikkalabra-ci -> Run workflow),
+and by a push to main whose comparison commit is not known. A push to main is scoped like a pull request, against the LAST COMMIT OF MAIN
+WHOSE RUN PASSED (pick_base; every commit since it counts, also the ones whose run was replaced by a newer waiting run or failed), never
+against github.event.before: that is the previous push, and a push whose run was cancelled or failed was never tested.
 The review system's own files (scripts/reviews.py, review_packet.py, their tests, docs/presentation-only.tsv,
 docs/teacher-figures.tsv, docs/teacher-text.tsv) change no page: their unit tests and `reviews.py verify` run in every run.
 "full" remains for: a file that decides what publishes (docs/visual-baseline.tsv), and an asset no lesson uses.
@@ -55,6 +62,7 @@ docs/teacher-figures.tsv, docs/teacher-text.tsv) change no page: their unit test
   site/<lang>/FY9-valmentaja.html                              nothing (the FY9 coach page, 11b PR 4; test_valmentaja_coach.py checks it in every run)
   site/<lang>/fy9-minikoe-*.html                               nothing of its own (the FY9 minikoe pages, 11b PR 6: cut out of the unit pages, which are in the plan; test_koetila.py and a layout step check them in every run)
   tyokalut/luokkanaytto.html, scripts/test_onnenpyora.py       nothing (the classroom screen and its lucky wheel, work queue 76.1-76.2: a single-file tool, no site page; test_onnenpyora.py runs in every run and compares the root copy kiviruukki-classroom-screen.html)
+  tyokalut/luokka/**, tyokalut/kehaajastin.html, kehaajastin.html, scripts/test_luokkatyokalut.py   nothing (Luokkahuonetyökalut, work queue 79: standalone static pages beside the site, no lesson page; test_luokkatyokalut.py runs in every run; the old tyokalut/ahjo/ folder was renamed, B 400)
   yo/**, scripts/yo_index.py, test_yo_index.py                 nothing (the YO task index, work queue 47.1: data and checker, no page; test_yo_index.py runs every run)
   scripts/csi.py, test_csi_ei_avainta.py                       nothing (the Kiviruukki CSI course base and its key guard, work queue 81.1 B0: checker and tests, no page; the nollakoe unit is checked by units.py check)
   content/<lang>/FY9/pankki/**, scripts/pankki.py, test_pankki.py   nothing (the FY9 task bank, work queue 69.1: data, no page until 69.2-69.4; test_pankki.py runs every run)
@@ -69,7 +77,7 @@ docs/teacher-figures.tsv, docs/teacher-text.tsv) change no page: their unit test
   docs/visual-baseline.tsv                                     full (decides what publishes)
   templates/sw.js, templates/offline.js, site/sw.js, site/offline.js                shared (every page registers the worker): smoke; scripts/test_offline.py runs in every run
   scripts/, templates/, other site/ files (site.css, lesson.js, vendor/ ...), curriculum.json, competencies.json,
-  glossary.json, local-courses.json, the workflow file                                             full
+  glossary.json, local-courses.json, the workflow file                                             shared: full, on a pull request and on main (work queue 83.8a)
 Light runs (work queue 83.1, teacher 2026-12-12 "Tee 1-4"; `python scripts/ci_scope.py --mode <base> [--draft true|false]` prints the run's mode):
   draft   the pull request is a draft: only the `mode` and `light` jobs run, and `qa` FAILS on purpose (GitHub counts a skipped or neutral
           required check as passed, so a failure is the only way a draft cannot merge); ready_for_review starts the full run
@@ -83,7 +91,7 @@ only adds keys to a file the base had. They are not "shared": the pages the two 
 so a change that did alter a page (a new key a template reads) still tests that page. Anything else in a file of that kind, a modified tyokalut/
 file, a changed or removed key, a test that opens a browser: shared as before.
 The site/ rows are sound because they come from rendering both commits: every page whose HTML a change alters differs
-between the two renders (checks-3 fails if the build is not deterministic).
+between the two renders (qa fails if two renders of one commit differ: build-site-b, work queue 83.4b).
 """
 import json, re, subprocess, sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -91,12 +99,12 @@ import courses
 from courses import ROOT
 
 LANG = r"[a-z]{2,3}(?:-[a-z]+)?"
-REVIEW_SYSTEM = re.compile(r"scripts/(?:reviews|review_packet|test_reviews|ci_scope|ci_parallel|test_ci_parallel|valmentaja|test_valmentaja|painos_vartija|test_painos_vartija|test_korjaukset|yo_index|test_yo_index|test_needs|rutiini|test_rutiini|test_rutiini_selain|test_onnenpyora|pankki|test_pankki|csi|test_csi_ei_avainta)\.py")   # tested by their own unit tests and reviews.py verify in every run; they render no page
+REVIEW_SYSTEM = re.compile(r"scripts/(?:reviews|review_packet|test_reviews|ci_scope|ci_parallel|test_ci_parallel|valmentaja|test_valmentaja|painos_vartija|test_painos_vartija|test_korjaukset|yo_index|test_yo_index|test_needs|rutiini|test_rutiini|test_rutiini_selain|test_onnenpyora|test_luokkatyokalut|pankki|test_pankki|csi|test_csi_ei_avainta|test_esitykset|ci_reuse|test_ci_reuse)\.py")   # tested by their own unit tests and reviews.py verify in every run; they render no page
 SMOKE = ("fy1-1", "fy2-1", "fy3-5", "fy3-10", "fy4-14", "fy5-8", "fy5-14", "fy6-2", "fy7-3", "fy8-15", "FY3-sovella", "lumatutor-tyopaja-ilmastodata")   # one or two pages of every course and kind, the ones that have failed before first; at most 12, so one job per check
 SMOKE_LIGHT = ("fy1-1", "fy3-5", "FY3-sovella")   # the sample of a local shared change (work queue 83.1): one page of each kind, never none
 DOCS_ONLY = re.compile(r"fysiikkalabra/docs/(?!(?:painos|lops2019|figures|clipped-formulas|assessment|coverage)/)[^/\n]+(?:/[^/\n]+)*\.(?:md|png|jpe?g|gif|webp|svg|html)")   # no page is built from these (CLAUDE.md rule 4, B 330)
-NOTHING = re.compile(rf"(?:docs/(?!visual-baseline\.tsv$).+|(?!content/)[^/]+\.md|(?!content/).+/README\.md|tests/models/.+|(?:news|newsletter|tips)/.+"
-                     rf"|site/(?:sims|pics|kortit|vihkot)/.+|kortit/.+|kertaus/.+|yo/.+|rutiinit/.+|tyokalut/luokkanaytto\.html|content/{LANG}/FY9/pankki/.+|site/(?:{LANG}/)?valmentaja/.+|booklets/.+|assets/shared/vihkokuvitus/.+|content/{LANG}/(?:courses|lukuvinkit)\.json|content/{LANG}/(?:tietoa|tietosuoja)\.md|site/(?:{LANG}/)?(?:index|luvut|FY\d+(?:-valmentaja|-rutiinit)?|lukuvinkit|vihkot|korjaukset|nain-opiskelet|tietoa|tietosuoja|kasitteet|kaavat|simulaatiot|yo-sekoitin)\.html|site/(?:{LANG}/)?fy9-minikoe-[a-z0-9-]+\.html)")
+NOTHING = re.compile(rf"(?:docs/(?!visual-baseline\.tsv$).+|assets/shared/esitykset/.+|scripts/esitykset_tila/.+\.json|(?!content/)[^/]+\.md|(?!content/).+/README\.md|tests/models/.+|(?:news|newsletter|tips)/.+"
+                     rf"|site/(?:sims|pics|kortit|vihkot)/.+|kortit/.+|kertaus/.+|yo/.+|rutiinit/.+|tyokalut/luokkanaytto\.html|tyokalut/kehaajastin\.html|tyokalut/(?:luokka|ahjo)/.+|content/{LANG}/FY9/pankki/.+|site/(?:{LANG}/)?valmentaja/.+|booklets/.+|assets/shared/vihkokuvitus/.+|content/{LANG}/(?:courses|lukuvinkit)\.json|content/{LANG}/(?:tietoa|tietosuoja)\.md|site/(?:{LANG}/)?(?:index|luvut|FY\d+(?:-valmentaja|-rutiinit)?|lukuvinkit|vihkot|korjaukset|nain-opiskelet|tietoa|tietosuoja|kasitteet|kaavat|simulaatiot|yo-sekoitin)\.html|site/(?:{LANG}/)?fy9-minikoe-[a-z0-9-]+\.html)")
 
 
 def git(*a):
@@ -193,9 +201,25 @@ def prior_only_change(base):
     return sorted(i for i in b if a.get(i) != b[i])
 
 
-def scope(base, built):
+def pick_base(candidates, head, is_ancestor=None):
+    """The first of `candidates` (commit ids, newest run first) that is a proper ancestor of `head`, else None (then the run is full).
+    The candidates are the heads of the successful runs of main: a run passes only when every job passed, and a scoped run's base was itself such a
+    commit, so a passed run vouches for everything up to its commit (work queue 83.3). A commit equal to head is skipped (a re-run proves nothing
+    about what it re-tests); one that is not an ancestor (a force-pushed history) is skipped; `is_ancestor(sha, head)` is git's by default."""
+    if is_ancestor is None:
+        head = git("rev-parse", head).strip()
+        is_ancestor = lambda a, b: subprocess.run(["git", "merge-base", "--is-ancestor", a, b], cwd=ROOT, capture_output=True).returncode == 0
+    for c in candidates:
+        c = c.strip()
+        if re.fullmatch(r"[0-9a-f]{40}", c) and c != head and is_ancestor(c, head): return c
+    return None
+
+
+def scope(base, built, main=False):
     """("full", reason) or ("pages", {page id: [why, ...]}).
-    built = (base_site_dir, head_site_dir): the two renders give the site/ rows; a committed site/ diff is not read (work queue 0g)."""
+    built = (base_site_dir, head_site_dir): the two renders give the site/ rows; a committed site/ diff is not read (work queue 0g).
+    main: a push to main (work queue 83.3). Since work queue 83.8a a shared change is full on a pull request too (the SMOKE sample is no longer a scope; it is kept
+    as the list of pages test_ci_parallel.py and the local runs name)."""
     names = [n for n in git("diff", "--name-only", "--relative", f"{base}...HEAD").split() if not n.startswith("site/")] + built_names(*built)
     # the workflow first: it lies outside fysiikkalabra/, so a pull request that changes nothing else has no name above,
     # and returning "no page" for it skipped every browser check of a change to how they are run (2026-11-11)
@@ -259,8 +283,7 @@ def scope(base, built):
                 for u in users: add(u, f"{n} sims.{key}")
             continue
         shared.append(f"{n}: shared by every page (scripts, templates, site files, configuration)")
-    if shared:                                          # the sample, and the pages the change names by their own sources
-        for q in SMOKE: add(q, f"smoke sample ({shared[0]})")
+    if shared: return "full", f"shared change{' on main' if main else ''}: {shared[0]}"   # work queue 83.8a (B 431): a shared pull request tests the whole site itself, so a push of its identical tree to main is not tested again (scripts/ci_reuse.py)
     else:
         for q, why in rendered.items(): pages.setdefault(q, []).extend(why)
         if local:                                       # a local shared change tests the pages the renders differ in and a small sample, never nothing
@@ -310,10 +333,16 @@ if __name__ == "__main__":
         m, why = mode(argv[1], "--draft" in argv and argv[argv.index("--draft") + 1:][:1] == ["true"])
         print(m); print(f"{m} run: {why}", file=sys.stderr)
         sys.exit(0)
+    if argv[:1] == ["--pick-base"]:                    # --pick-base <head>: commit ids on stdin, newest first (work queue 83.3)
+        b = pick_base(sys.stdin.read().split(), argv[1] if len(argv) > 1 else "HEAD")
+        if b: print(b)
+        sys.exit(0)
+    main = "--main" in argv
+    if main: argv.remove("--main")
     if "--built" not in argv or len(argv) < 4:
         sys.exit("usage: ci_scope.py <base-ref> --built <base site dir> <head site dir>")   # the plan job falls back to a full run
     i = argv.index("--built"); built = (argv[i + 1], argv[i + 2]); del argv[i:i + 3]
-    kind, what = scope(argv[0] if argv else "origin/main", built)
+    kind, what = scope(argv[0] if argv else "origin/main", built, main)
     if kind == "full":
         print("full"); print(f"full run: {what}", file=sys.stderr)
     else:

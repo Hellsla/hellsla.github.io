@@ -92,7 +92,7 @@
       "choices": [
         {
           "text": "Kivi ei säteile lainkaan, koska se ei ole kuuma.",
-          "feedback": "Mallin mukaan $300\\,\\text{K}$:n kappaleen spektrin huippu on $9659\\,\\text{nm}$:n eli noin $9{,}7\\,\\mu\\text{m}$:n kohdalla. Jokainen kappale säteilee, koska sen hiukkaset ovat lämpöliikkeessä. Kivi säteilee vain infrapunaa."
+          "feedback": "Mallin mukaan $300\\,\\text{K}$:n kappaleen spektrin huippu on $9659\\,\\text{nm}$:n eli noin $9{,}7\\,\\mu\\text{m}$:n kohdalla. Jokainen kappale säteilee, koska sen hiukkaset ovat lämpöliikkeessä. Kivi säteilee pääosin infrapunaa."
         },
         {
           "text": "Kivi säteilee pääosin infrapunaa, jota silmä ei näe.",

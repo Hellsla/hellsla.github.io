@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: b28daa1208b3028b
+CONTENT-HASH: e6a3428cb97fd555
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md Grating — the new sentence "The transparent film at the start of the lesson is also a grating" is fine, but "at the start of the lesson" could name the film as in the opening question ("the thin transparent film"); optional.
+- [Minor] sim.js, faint out-of-screen rays — on a phone the lower rays now run to the canvas edge and cross the L dimension line and brush the "m" of the L label, and an upper ray crosses the word for the screen label (as before); they are faint (alpha 70) and every label stays readable — optionally stop the rays' glow near labels; no action needed.
 
 ## Checked
-- Delta review. Opened contact-1 (captures #1-#12), top-390 (opening picture), fig-1-390 (opening illustration, the hero/scene webp: dark classroom, laser, film, dotted row on the screen; clear, nothing clipped, consistent with the palette), example-390-1 (worked example with the added "perpendicular to the beam" wording; layout intact, KaTeX renders, no overflow) and, in the contact sheet, the example's later stages.
-- Other changed webp files (geometry, setup, slit, white, young) are teacher-approved pictures; the figures that use them (#4-#9 in the contact sheet) are legible, with LaTeX labels and no clipping.
-- Exit ticket "4.00 \cdot 10^{-6}" changed to three significant figures: a presentation-consistent change, and the math is correctly typeset in the JSON.
-- Hash unchanged at start and end.
+- Opened sim-390 (zoomed), sim-1280, extra-jalkeen-N100-vihrea-390, N1000-L2-390, N600-sininen-L05-390 and jalkeen-koko-fi-1280 (this language's own sim-390 and sim-1280 as well). Delta covers only the drawing code: dark gradient room, shaded screen, laser tube, grating, beam glow. Labels (laser, grating, screen, x (cm), theta_1, L, scale numbers) stay legible and unclipped; spots, scale and rays remain distinct; no physics or text changed. Rays beyond the screen no longer stop short on the lower side.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

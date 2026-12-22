@@ -1,20 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 83e92c9fdeba1f95
+CONTENT-HASH: 621812777b0faf93
 
 ## Blocking
 
 ## Polish
-- inquiry.json ennuste-2 option figures — the dashed arc (the path at the original speed) has no legend and the prompt does not mention it; the "radius stays the same" figure has no dashed arc at all (it coincides). Add a one-word key or a line in the figure description ("dashed: the path at the original speed") so a student reading the picture and a screen-reader user get the same reference.
-- inquiry.json ennuste-1/-2/-3 — three predictions plus the selector, spectrometer and accelerator make a heavy lesson; the closed "More predictions" box and the optional reflect and accelerator explain keep it near an hour, but the accelerator section is the first to cut if time is short.
-- inquiry.json ennuste-1 feedback for the wrong options already quotes the model result ($1.00 \cdot 10^{6}\,\text{m/s}$ at the end); that is fine after commitment, but "for example" could say which experiment row.
+- inquiry.json ennuste-1 — the wrong-option feedback ("returned to the detector", "the values of the model contradict this") assumes a finished run; a student who has not launched yet may not follow it. Say "the experiment will show" (optional).
+- inquiry.json ennuste-2 — the first wrong option's feedback says "the force does double" and then argues from mv²/r; one sentence on the fixed force and the larger turning needed would help weaker students (optional).
+- inquiry.json siirto/virhe — both rest on the same ½mv² slip as the refresher; a different error (for example using d as r) would add more (optional).
 
 ## Checked
-- Prediction 2 with picture options: each picture shows a distinct path (half, same, double, four times the diameter) on the same detector scale, a student can compare them before the evidence, and no picture carries the correct answer on its own; each wrong option's feedback names the misconception (force grows so path tightens; force/speed proportionality; kinetic energy).
-- Text stays on every option, so the picture is not the only carrier of the data.
-- Experiments can refute their predictions: koe-1 varies only the speed with field, particle and E locked; koe-2 varies only the particle with E, B and v locked.
-- tarkistus-2 (track-sign) needs the figure; the answer (sign) is not stated in the figure or its description.
-- Find-the-error item targets the real mistake (missing 1/2) and its feedback rules out unit and inversion distractors.
-- Worked example has seven stages, one step each; transfer task (ion implanter) is a new context with three hints and mistake values.
-- Exit ticket tests selector speed and the sign/mass effect on the path.
-- Opening question (sorting by mass) is answered by the radius formula and the reflect item.
-- Phone: option figures are 277 px wide, legible at 390 px.
+- Read in full: the lesson text (hero, Key idea, formula, selector and spectrometer, accelerator, worked example, misconception, summary), every activity of inquiry.json (hook, retrieval, three predictions, sim, two experiments, conclusion, theory, reflect, error item, transfer task with hints and mistakes, three checks and the optional fourth, exit) and the exit ticket.
+- Round 3 change: the select reads "Playback speed" in sim-390 and sim-1280, unclipped on its row, and is distinct from "Speed v"; the howto names it the same way. The round 2 Polish is closed.
+- Learning path: the carbon-14 vs carbon-12 hook is answered by r = mv/(|q|B), the example and the reflect item. The slot goals (motion in E and B, F = |q|vB, circle, selector, spectrometer, accelerator) are all met and nothing goes beyond them.
+- Predictions 1–3 can be refuted: the speed is unchanged, d doubles from 10.4 to 20.9 cm, the alpha particle's deflection is 0. Each option has its own feedback, and the wrong ones repair the misconception.
+- Variable control: experiment 1 varies only v and experiment 2 only the particle, with the rest locked; the values E/B = 1.0 Mm/s are consistent; min 2 fits the reveal.
+- Worked example: seven stages, symbolic first, units and reasonableness. The neon-22 extension is a useful transfer. The staging and the paragraphs are short.
+- Figures sit beside their paragraphs with descriptions that give the data; the r-graph says radius, not diameter. The track-sign figure task needs the figure and its description does not give the answer.
+- Checks: the distractors are real misconceptions (force along the field, constant speed means no force, speed increases); the explain criteria are observable and match the prompts.
+- Exit ticket tests v = E/B and the sign and mass dependence of the path. Workload fits one lesson, because the retrieval, reflect, error item and fourth check are optional.

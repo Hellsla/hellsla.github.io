@@ -206,8 +206,7 @@
       "criteria": [
         "I calculated the ratio $G/m$ and noticed that it stays the same in the same place.",
         "I distinguished mass (does not change) from weight (changes with the place).",
-        "I said that a force meter measures an interaction, that is, a force.",
-        "I distinguished the values calculated by the simulation from measurements."
+        "I said that a force meter measures an interaction, that is, a force."
       ]
     },
     {
@@ -422,8 +421,7 @@
       "criteria": [
         "I say that mass tells you the amount of matter, is in kilograms and stays the same on the Moon and on Earth.",
         "I say that weight is a force, in newtons, and tells you the strength of the interaction between the astronaut and the celestial body.",
-        "I use the formula $G = mg$ and say that the Moon's $g$ is about one sixth of the Earth's value.",
-        "I point out that a force meter measures weight, not mass."
+        "I use the formula $G = mg$ and say that the Moon's $g$ is about one sixth of the Earth's value."
       ],
       "model": "The astronaut's mass, for example $80\\,\\text{kg}$, tells you how much matter he contains, and it stays the same everywhere. Weight is a force whose unit is the newton: it tells you how strongly the astronaut and the celestial body interact. Weight is calculated from the formula $G = mg$. The interaction between the Moon and the astronaut is weaker than between the Earth and the astronaut, and the Moon's $g = 1.62\\,\\text{m/s}^2$ is about one sixth of the Earth's value $9.81\\,\\text{m/s}^2$. So the same mass weighs about one sixth as much on the Moon as on Earth, and the spring of a force meter stretches one sixth as much.",
       "optional": true

@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: c202ef7e4516902b
+CONTENT-HASH: 22014d42bcd11bf9
 
 ## Blocking
+(none)
 
 ## Polish
-- inquiry.json ennuste-kuori figures — in the "leaks" pictures the ray passes into the cladding in a straight line, without bending away from the normal; since the lesson stresses refraction away from the normal, draw a slightly steeper escaping ray (and a thin reflected one) so the picture does not suggest "no refraction at the wall".
-- inquiry.json ennuste-kuori — the pictures have no angle marks; the text carries the numbers only after commitment, which is right, but a small "30°" at the laser would let a screen-reader description and the picture say the same.
-- lesson.md "Key idea" — ten `###` sections (endoscope, diamond, data pulses) go beyond the slot's goals; they are short and illustrated, but the chapter is the longest read of the course so far. Keep the endoscope paragraph the first to cut if a student reports the hour is too long.
+- inquiry.json ennuste-kulma / koe-1 — the model's wrong-option feedback of prediction 1 names the numbers that answer koe-1 (15°, 79,93°, "yli 14°"); it is revealed only after the experiment (reveal.after), so it is not a disclosure, but keep that gating. English reads as a faithful translation of the Finnish.
+- sim.js (graphics change) — the faded leaking ray against the pale surrounding-medium tint stays readable in the 390 px capture, but it is the faintest element; no action needed.
 
 ## Checked
-- Prediction 2 with picture options: four pictures show distinct outcomes (air only, cladding only, both, neither) with the same ray; the correct one is counter-intuitive (bare glass in air keeps the light), which is exactly what the experiment tests, and no picture marks which is right. Each wrong option's feedback names its reasoning error (direction without angle; cladding as a better mirror; angle too steep).
-- Text remains with every option; the pictures are not the only carrier.
-- Experiment 1 varies only the laser angle (cladding 1.46 locked) and yields the limit $14^\circ$ from the table; experiment 2 varies only $n_2$ at $30^\circ$. Both can refute their predictions.
-- Prediction 1 option "smaller angle, more leaks" targets the measured-from-the-wall confusion, repaired in the feedback.
-- Opening question (what keeps light in a glass fibre) is answered by the conclusion and the reflect item; slot goals covered.
-- Worked example staged in seven steps; find-the-error targets air-to-water TIR; transfer task (cable delay) has three hints and three mistake values.
-- Exit ticket tests critical angle and the diamond application.
-- Phone: figures 277 px wide, legible at 390 px.
+- Graphics-only change (core gradient, metal laser, halo and bright core on rays, lit wall points): before and after captures at 390 and 1280 px show the same geometry, angles, labels and readout; the leak and total-reflection states are still told apart by the ray, not by colour alone.
+- Learning path: refraction recall, two predictions the experiments can refute (koe-1 threshold 14°, koe-2 air vs cladding), theory, staged 7-step example, error-spotting, transfer task, three checks and exit ticket fit one lesson and the slot goals (kokonaisheijastuminen, optical data transfer).
+- Experiments vary one parameter and lock the other; koe-1 numeric question has real mistake feedback (15, 80,57).
+- Feedback of every option repairs its own misconception (direction of refraction, angle measured from the normal, cladding as mirror).
+- Figures (water, fibre, diamond, graph) sit after their paragraphs; descriptions give the data without the answer; paragraphs short.
+- Solutions follow the seven-step form; the exit ticket tests the core idea (critical angle, diamond).
+- Language: read the whole text line by line; terms match the glossary; no mistranslated experiment titles.

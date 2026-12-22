@@ -1,10 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 2e7ac81231f6c4cf
+CONTENT-HASH: e424d13818e4de71
 
 ## Blocking
 
 ## Polish
-- [Minor] fy7-3 opt-wire-*: `pohjoinen` now clears the top compass at 360 and 768 px but is tight; at 768 px it renders about 9 px high (figure about 170 px wide). Optional: shorter label or larger figure.
+- [Minor] sim canvas, coil l = 10 cm at 390 px — the violet current marks and arrowheads crowd the short coil; already so before the change, legible enough. Optional: fewer marks when the turns are dense.
 
 ## Checked
-- batch delta review: opened the four opt-wire picture options at 360 and 768 px (own shots), zoomed the `pohjoinen` label: clear of the compass, readable.
+- Delta (sim.js drawing only). Opened every extra after capture (alku, I0, I3-N400-l10, vasemmalle-l40, at 390 and 1280, plus koko-fi-1280), before captures alku-1280 for comparison, and fy7-3-sim-390.
+- Shading, tube gradient, round copper wire, steel rod, pole spheres, curve glow and probe halo: all labels (B, l, N/S, axes, ticks) stay legible, nothing clipped or overlapping. Field lines (green) and current marks (violet) stay clearly distinct, the pale edge on the field lines helps readability. The curve is still clearly the data line, and the graph, axes and units are unchanged. Layout of the whole simulation card is intact.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
