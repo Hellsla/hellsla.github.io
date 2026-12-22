@@ -346,7 +346,10 @@
       } else {
         // the lead leaves its socket downwards and comes to the probe along the probe's own line
         const ex = mx + ((i === 0) === swap ? 13 : -13) * k, ey = my + 19 * k;
-        leadsSvg += `<path d="M${f1(ex)} ${f1(ey)}C${f1(ex)} ${f1(ey + 0.3 * C)} ${f1(g.h1[0] + g.u[0] * 0.35 * C)} ${f1(g.h1[1] + g.u[1] * 0.35 * C)} ${f1(g.h1[0])} ${f1(g.h1[1])}" stroke="${col}" stroke-width="2.6" fill="none" stroke-linecap="round"/>`
+        const xs = mx + Math.sign(ex - mx) * (HALF[0].voltmeter[0] * s * GROW + 9), to = `${f1(g.h1[0] + g.u[0] * 0.35 * C)} ${f1(g.h1[1] + g.u[1] * 0.35 * C)} ${f1(g.h1[0])} ${f1(g.h1[1])}`;
+        // a probe above the meter: the lead goes round the meter's own side, so that it is not seen to leave its top
+        const way = g.h1[1] < my - 10 * k ? `C${f1(ex)} ${f1(ey + 0.3 * C)} ${f1(xs)} ${f1(ey + 0.2 * C)} ${f1(xs)} ${f1(my)}C${f1(xs)} ${f1(my - 0.35 * C)} ` : `C${f1(ex)} ${f1(ey + 0.3 * C)} `;
+        leadsSvg += `<path d="M${f1(ex)} ${f1(ey)}${way}${to}" stroke="${col}" stroke-width="2.6" fill="none" stroke-linecap="round"/>`
           + `<path d="M${f1(g.tip[0])} ${f1(g.tip[1])}L${f1(g.h0[0])} ${f1(g.h0[1])}" stroke="${METAL}" stroke-width="3.2" stroke-linecap="round"/>`
           + `<path d="M${f1(g.h0[0])} ${f1(g.h0[1])}L${f1(g.h1[0])} ${f1(g.h1[1])}" stroke="${col}" stroke-width="7" stroke-linecap="round"/>`;
       }
