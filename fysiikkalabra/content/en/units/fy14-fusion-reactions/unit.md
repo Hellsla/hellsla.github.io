@@ -158,7 +158,7 @@ A power plant cannot simply copy the Sun:
 | --- | --- | --- |
 | fuel | protons | D and T |
 | how hot | $1.6 \cdot 10^{7}\ \text{K}$ | $1.5 \cdot 10^{8}\ \text{K}$ |
-| density | $150\ \text{g/cm}^3$ | $10^{-6}$ of air |
+| density | $150\ \text{g/cm}^3$ | $4 \cdot 10^{-10}\ \text{g/cm}^3$ |
 | held by | gravity | magnetic fields |
 | power per $\text{m}^3$ | $280\ \text{W}$ | $0.6\ \text{MW}$ |
 
@@ -226,7 +226,7 @@ Mark Oliphant was an Australian physicist from Adelaide. In 1927 he came to the 
 
 "The Sun fuses deuterium and tritium, like a fusion reactor." The Sun fuses ordinary hydrogen through the slow proton–proton chain. D–T fusion is chosen for reactors because it is the fastest reaction at reachable temperatures; tritium hardly exists in nature and must be made.
 
-"A reactor plasma is hotter than the Sun, so it is more extreme in every way." Only the temperature is higher. The Sun's core, $150\ \text{g/cm}^3$, is more than a hundred billion times denser than a reactor plasma, which is about a million times thinner than air, and its pressure is far higher.
+"A reactor plasma is hotter than the Sun, so it is more extreme in every way." Only the temperature is higher. The Sun's core, $150\ \text{g/cm}^3$, is more than a hundred billion times denser than a reactor plasma, and its pressure is far higher. Each cubic metre of the plasma contains about 250 000 times fewer nuclei than a cubic metre of air contains molecules.
 
 "Nuclei fuse when they have enough energy to get over the Coulomb barrier." At the temperatures of the Sun and of reactors, almost all fusions happen by tunnelling, *below* the top of the barrier.
 

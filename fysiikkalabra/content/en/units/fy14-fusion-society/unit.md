@@ -139,7 +139,7 @@ e_\text{DT} &= \frac{E_1}{m_\text{D} + m_\text{T}} \\[6pt]
 
 <!-- vaihe -->
 
-**Substitution:** Energy per kilogram, then the ratio:
+**Substitution:** Energy per kilogram, then the ratio (from unrounded values):
 ```latex
 \begin{aligned}
 e_\text{DT} &= \frac{2.820 \cdot 10^{-12}\ \text{J}}{8.355 \cdot 10^{-27}\ \text{kg}} \\
