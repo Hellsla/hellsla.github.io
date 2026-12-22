@@ -1,21 +1,20 @@
-VERDICT: FAIL
-CONTENT-HASH: 1e8a038de4a67f68
+VERDICT: PASS
+CONTENT-HASH: d199700f0e0aeb44
 
 ## Blocking
-- [Major] solutions.md fy8-s5 a, Vastaus (capture page-390-52) — the answer box shows only "2,0" and the text continues "Miljardia vuotta sitten…" — the age appears to be the answer (asked: 3,7 %) and the sentence is broken; the builder boxes a formula that opens Vastaus — start with words: "Uraanista oli $2{,}0$ miljardia vuotta sitten noin $3{,}7\,\%$ uraani-235:tä."
+(none)
 
 ## Polish
-- [Minor] "Hyväksytään myös" — tick names are cut mid-phrase, s1 a leaves an open bracket "(2,22 …." and others end "…." — quote a short whole name or break before the bracket, drop the final period after "…".
-- [Minor] s1, second bullet (hc = 1240) — no part letter, though the same tick text is in several parts — begin "a- ja d-kohdassa".
-- [Minor] "Hyväksytään myös" sits after the whole model answer, far below the ticks — add to the rubric lead a pointer to it.
-- [Minor] 390 px, "Pisteytä oma vastauksesi · enintään 15 p" — "p" wraps alone — non-breaking space.
-- [Minor] fy8-s2 a, Vastaus — boxed reaction, then a paragraph starting "Ja yksi hajoaminen…" — reword "Yksi hajoaminen…" as its own sentence.
-
-Ticks themselves look good: large boxes, clear rows, points visible, readable at 390 and 1280 px.
+- [Minor] "Hyväksytään myös" — tick names end mid-phrase with "…." (accepted as is).
+- [Minor] s1 second bullet names no part (accepted).
+- [Minor] "Hyväksytään myös" sits far below the ticks (accepted).
+- [Minor] fy8-s2 a answer — text after the boxed reaction starts "Ja yksi…" (accepted).
+- [Minor] 390 px, "enintään 15 p" — "p" wraps alone (accepted).
 
 ## Checked
-- contact-1–5, 11, 12; page-390-3, -5, -11, -52; fig-1–3-390.
-- Rubrics, "Hyväksytään myös" (text of all five from the built page), Vastaus boxes.
+- Round 2 delta (dd6763ee), own 390 px captures: fy8-s5 a answer line now reads as one sentence with no stray box (round 1 blocker fixed); first "Hyväksytään myös" list; no horizontal overflow.
+- Tick names in the built page have no unbalanced brackets; hash re-run at the end.
+- Figures, ticks and rest of the page rest on round 1 (unchanged in the diff).
 
 ## Scores
-illustrations 4 · typography 3 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

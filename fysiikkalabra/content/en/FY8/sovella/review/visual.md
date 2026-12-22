@@ -1,20 +1,19 @@
-VERDICT: FAIL
-CONTENT-HASH: b5be6e4b8e56caf5
+VERDICT: PASS
+CONTENT-HASH: d69ff75f5ef2f1f3
 
 ## Blocking
-- [Major] solutions.md fy8-s5 a, Answer (390 px) — the answer box shows only "2.0" and the text continues "Billion years ago…" — the age appears to be the answer (asked: 3.7 %) and the sentence is broken; the builder boxes a formula that opens the Answer — start with words: "About $3.7\,\%$ of the uranium was uranium-235 $2.0$ billion years ago."
+(none)
 
 ## Polish
-- [Minor] "Also accepted" — tick names are cut mid-phrase ("of ….", "with their ….", "unit in the …."), and italics alone mark them ("ticks I wrote … and I wrote") — put each name in quotes, cut at a whole phrase, no period after "…".
-- [Minor] s1, second bullet (hc = 1240) — no part letter though the tick text recurs — begin "In parts a and d".
-- [Minor] "Also accepted" sits after the whole model answer, far below the ticks — point to it in the rubric lead.
-- [Minor] fy8-s2 a, Answer — boxed reaction, then "And one decay releases…" — write "One decay releases…".
-
-Ticks themselves look good: clear boxes and rows, readable at 390 px.
+- [Minor] "Also accepted" — tick names end mid-phrase with "…." (accepted as is).
+- [Minor] s1 second bullet names no part (accepted).
+- [Minor] "Also accepted" sits far below the ticks (accepted).
+- [Minor] fy8-s2 a answer — text after the boxed reaction starts "And one decay…" (accepted).
 
 ## Checked
-- Own Playwright captures of preview/en (screenshot.py has no --lang for Sovella): 390 px sheets 1 and 3, "Also accepted" list 2, rubric 3, fig 1–3, the s5 Answer box.
-- All five "Also accepted" lists read from the built page.
+- Round 2 delta (dd6763ee), own 390 px captures: fy8-s5 a answer line now reads as one sentence with no stray box (round 1 blocker fixed); first "Also accepted" list; no horizontal overflow.
+- Tick names in the built page have no unbalanced brackets; hash re-run at the end.
+- Figures, ticks and rest of the page rest on round 1 (unchanged in the diff).
 
 ## Scores
-illustrations 4 · typography 3 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4
