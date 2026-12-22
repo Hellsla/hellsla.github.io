@@ -1,0 +1,361 @@
+{
+ "v": 1,
+ "id": "fy2-r-energia-teho-aika",
+ "kurssi": "FY2",
+ "luvut": [
+  "fy2-3",
+  "fy2-6"
+ ],
+ "taito": "energia-teho-aika",
+ "siemen": 20261226,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "koti",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "P": {
+     "yksikko": "kW",
+     "sn": 3
+    },
+    "t": {
+     "yksikko": "h",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kiuas",
+     "alue": {
+      "P": [
+       "6.00",
+       "9.00"
+      ],
+      "t": [
+       "0.500",
+       "2.00"
+      ]
+     }
+    },
+    {
+     "id": "lammitin",
+     "alue": {
+      "P": [
+       "1.00",
+       "2.00"
+      ],
+      "t": [
+       "1.50",
+       "9.99"
+      ]
+     }
+    },
+    {
+     "id": "uuni",
+     "alue": {
+      "P": [
+       "2.00",
+       "3.50"
+      ],
+      "t": [
+       "0.500",
+       "2.50"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "P * t",
+    "yksikko": "kWh",
+    "sn": [
+     "P",
+     "t"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "koti-jaettu",
+     "kaava": "P / t"
+    },
+    {
+     "id": "koti-megajoulet",
+     "kaava": "P * t * 3.6"
+    }
+   ]
+  },
+  {
+   "id": "voimala",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "P": {
+     "yksikko": "MW",
+     "sn": 3
+    },
+    "t": {
+     "yksikko": "h",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "tuuli",
+     "alue": {
+      "P": [
+       "2.00",
+       "6.00"
+      ],
+      "t": [
+       "2.00",
+       "24.0"
+      ]
+     }
+    },
+    {
+     "id": "vesi",
+     "alue": {
+      "P": [
+       "10.0",
+       "40.0"
+      ],
+      "t": [
+       "2.00",
+       "24.0"
+      ]
+     }
+    },
+    {
+     "id": "aurinko",
+     "alue": {
+      "P": [
+       "1.00",
+       "30.0"
+      ],
+      "t": [
+       "1.00",
+       "5.00"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "P * t",
+    "yksikko": "MWh",
+    "sn": [
+     "P",
+     "t"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "voimala-jaettu",
+     "kaava": "P / t"
+    },
+    {
+     "id": "voimala-sekunnit",
+     "kaava": "P * t * 3600"
+    }
+   ]
+  },
+  {
+   "id": "aika",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "E": {
+     "yksikko": "kWh",
+     "sn": 3
+    },
+    "P": {
+     "yksikko": "kW",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kiuas",
+     "alue": {
+      "E": [
+       "3.00",
+       "12.0"
+      ],
+      "P": [
+       "6.00",
+       "9.00"
+      ]
+     }
+    },
+    {
+     "id": "lammitin",
+     "alue": {
+      "E": [
+       "2.00",
+       "15.0"
+      ],
+      "P": [
+       "1.00",
+       "2.00"
+      ]
+     }
+    },
+    {
+     "id": "auto",
+     "alue": {
+      "E": [
+       "10.0",
+       "60.0"
+      ],
+      "P": [
+       "3.60",
+       "11.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "E / P",
+    "yksikko": "h",
+    "sn": [
+     "E",
+     "P"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "kaytto-tulo",
+     "kaava": "E * P"
+    },
+    {
+     "id": "kaytto-kaanteinen",
+     "kaava": "P / E"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "koti",
+   "syote": {
+    "P": "8.00",
+    "t": "1.10"
+   },
+   "vastaus": "8.80"
+  },
+  {
+   "variantti": "koti",
+   "syote": {
+    "P": "6.00",
+    "t": "0.500"
+   },
+   "vastaus": "3.00"
+  },
+  {
+   "variantti": "koti",
+   "syote": {
+    "P": "2.00",
+    "t": "9.99"
+   },
+   "vastaus": "20.0"
+  },
+  {
+   "variantti": "koti",
+   "syote": {
+    "P": "1.35",
+    "t": "3.40"
+   },
+   "vastaus": "4.59"
+  },
+  {
+   "variantti": "koti",
+   "syote": {
+    "P": "2.40",
+    "t": "1.25"
+   },
+   "vastaus": "3.00"
+  },
+  {
+   "variantti": "voimala",
+   "syote": {
+    "P": "3.00",
+    "t": "12.0"
+   },
+   "vastaus": "36.0"
+  },
+  {
+   "variantti": "voimala",
+   "syote": {
+    "P": "2.00",
+    "t": "2.00"
+   },
+   "vastaus": "4.00"
+  },
+  {
+   "variantti": "voimala",
+   "syote": {
+    "P": "40.0",
+    "t": "24.0"
+   },
+   "vastaus": "960"
+  },
+  {
+   "variantti": "voimala",
+   "syote": {
+    "P": "4.50",
+    "t": "7.40"
+   },
+   "vastaus": "33.3"
+  },
+  {
+   "variantti": "voimala",
+   "syote": {
+    "P": "25.5",
+    "t": "3.40"
+   },
+   "vastaus": "86.7"
+  },
+  {
+   "variantti": "aika",
+   "syote": {
+    "E": "9.00",
+    "P": "6.00"
+   },
+   "vastaus": "1.50"
+  },
+  {
+   "variantti": "aika",
+   "syote": {
+    "E": "3.00",
+    "P": "9.00"
+   },
+   "vastaus": "0.333"
+  },
+  {
+   "variantti": "aika",
+   "syote": {
+    "E": "60.0",
+    "P": "3.60"
+   },
+   "vastaus": "16.7"
+  },
+  {
+   "variantti": "aika",
+   "syote": {
+    "E": "10.0",
+    "P": "1.50"
+   },
+   "vastaus": "6.67"
+  },
+  {
+   "variantti": "aika",
+   "syote": {
+    "E": "45.0",
+    "P": "11.0"
+   },
+   "vastaus": "4.09"
+  }
+ ]
+}

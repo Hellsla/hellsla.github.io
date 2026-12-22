@@ -1,0 +1,491 @@
+{
+ "v": 1,
+ "id": "fy2-r-teho",
+ "kurssi": "FY2",
+ "luvut": [
+  "fy2-3"
+ ],
+ "taito": "teho",
+ "siemen": 20261224,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "teho",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "E": {
+     "yksikko": "kJ",
+     "sn": 3
+    },
+    "t": {
+     "yksikko": "s",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "keitin",
+     "alue": {
+      "E": [
+       "200",
+       "500"
+      ],
+      "t": [
+       "100",
+       "250"
+      ]
+     }
+    },
+    {
+     "id": "kuivain",
+     "alue": {
+      "E": [
+       "150",
+       "600"
+      ],
+      "t": [
+       "100",
+       "300"
+      ]
+     }
+    },
+    {
+     "id": "silitysrauta",
+     "alue": {
+      "E": [
+       "200",
+       "600"
+      ],
+      "t": [
+       "100",
+       "300"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "E / t",
+    "yksikko": "kW",
+    "sn": [
+     "E",
+     "t"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus >= 1.50",
+    "vastaus <= 2.40"
+   ],
+   "virheet": [
+    {
+     "id": "teho-tulo",
+     "kaava": "E * t"
+    },
+    {
+     "id": "teho-kaanteinen",
+     "kaava": "t / E"
+    },
+    {
+     "id": "teho-watit",
+     "kaava": "E * 1000 / t"
+    }
+   ]
+  },
+  {
+   "id": "energia",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "P": {
+     "yksikko": "kW",
+     "sn": 3
+    },
+    "t": {
+     "yksikko": "s",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "keitin",
+     "alue": {
+      "P": [
+       "1.50",
+       "2.40"
+      ],
+      "t": [
+       "60.0",
+       "240"
+      ]
+     }
+    },
+    {
+     "id": "kuivain",
+     "alue": {
+      "P": [
+       "1.50",
+       "2.00"
+      ],
+      "t": [
+       "60.0",
+       "300"
+      ]
+     }
+    },
+    {
+     "id": "lammitin",
+     "alue": {
+      "P": [
+       "1.00",
+       "2.00"
+      ],
+      "t": [
+       "100",
+       "450"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "P * t",
+    "yksikko": "kJ",
+    "sn": [
+     "P",
+     "t"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "energia-jaettu",
+     "kaava": "P / t"
+    },
+    {
+     "id": "energia-joulet",
+     "kaava": "P * 1000 * t"
+    }
+   ]
+  },
+  {
+   "id": "aika",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "E": {
+     "yksikko": "kJ",
+     "sn": 3
+    },
+    "P": {
+     "yksikko": "kW",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "keitin",
+     "alue": {
+      "E": [
+       "200",
+       "500"
+      ],
+      "P": [
+       "1.50",
+       "2.40"
+      ]
+     }
+    },
+    {
+     "id": "kuivain",
+     "alue": {
+      "E": [
+       "100",
+       "500"
+      ],
+      "P": [
+       "1.50",
+       "2.00"
+      ]
+     }
+    },
+    {
+     "id": "lammitin",
+     "alue": {
+      "E": [
+       "200",
+       "900"
+      ],
+      "P": [
+       "1.00",
+       "2.00"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "E / P",
+    "yksikko": "s",
+    "sn": [
+     "E",
+     "P"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "aika-tulo",
+     "kaava": "E * P"
+    },
+    {
+     "id": "aika-watit",
+     "kaava": "E / (P * 1000)"
+    }
+   ]
+  },
+  {
+   "id": "teho-min",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "E": {
+     "yksikko": "kJ",
+     "sn": 3
+    },
+    "t": {
+     "yksikko": "min",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "keitin",
+     "alue": {
+      "E": [
+       "200",
+       "500"
+      ],
+      "t": [
+       "1.50",
+       "4.00"
+      ]
+     }
+    },
+    {
+     "id": "kuivain",
+     "alue": {
+      "E": [
+       "200",
+       "999"
+      ],
+      "t": [
+       "2.00",
+       "10.0"
+      ]
+     }
+    },
+    {
+     "id": "silitysrauta",
+     "alue": {
+      "E": [
+       "300",
+       "999"
+      ],
+      "t": [
+       "3.00",
+       "8.00"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "E / t",
+    "yksikko": "kW",
+    "sn": [
+     "E",
+     "t"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus >= 1.50",
+    "vastaus <= 2.40"
+   ],
+   "virheet": [
+    {
+     "id": "teho-min-ei-muunnosta",
+     "kaava": "E / t"
+    },
+    {
+     "id": "teho-min-kerrottu-60",
+     "kaava": "E * 60 / t"
+    },
+    {
+     "id": "teho-min-tulo",
+     "kaava": "E * t"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "teho",
+   "syote": {
+    "E": "300",
+    "t": "150"
+   },
+   "vastaus": "2.00"
+  },
+  {
+   "variantti": "teho",
+   "syote": {
+    "E": "360",
+    "t": "240"
+   },
+   "vastaus": "1.50"
+  },
+  {
+   "variantti": "teho",
+   "syote": {
+    "E": "480",
+    "t": "200"
+   },
+   "vastaus": "2.40"
+  },
+  {
+   "variantti": "teho",
+   "syote": {
+    "E": "252",
+    "t": "120"
+   },
+   "vastaus": "2.10"
+  },
+  {
+   "variantti": "teho",
+   "syote": {
+    "E": "351",
+    "t": "187"
+   },
+   "vastaus": "1.88"
+  },
+  {
+   "variantti": "energia",
+   "syote": {
+    "P": "2.00",
+    "t": "100"
+   },
+   "vastaus": "200"
+  },
+  {
+   "variantti": "energia",
+   "syote": {
+    "P": "1.50",
+    "t": "60.0"
+   },
+   "vastaus": "90.0"
+  },
+  {
+   "variantti": "energia",
+   "syote": {
+    "P": "2.40",
+    "t": "240"
+   },
+   "vastaus": "576"
+  },
+  {
+   "variantti": "energia",
+   "syote": {
+    "P": "1.75",
+    "t": "133"
+   },
+   "vastaus": "233"
+  },
+  {
+   "variantti": "energia",
+   "syote": {
+    "P": "2.00",
+    "t": "450"
+   },
+   "vastaus": "900"
+  },
+  {
+   "variantti": "aika",
+   "syote": {
+    "E": "300",
+    "P": "2.00"
+   },
+   "vastaus": "150"
+  },
+  {
+   "variantti": "aika",
+   "syote": {
+    "E": "200",
+    "P": "2.40"
+   },
+   "vastaus": "83.3"
+  },
+  {
+   "variantti": "aika",
+   "syote": {
+    "E": "910",
+    "P": "1.30"
+   },
+   "vastaus": "700"
+  },
+  {
+   "variantti": "aika",
+   "syote": {
+    "E": "100",
+    "P": "1.50"
+   },
+   "vastaus": "66.7"
+  },
+  {
+   "variantti": "aika",
+   "syote": {
+    "E": "500",
+    "P": "1.70"
+   },
+   "vastaus": "294"
+  },
+  {
+   "variantti": "teho-min",
+   "syote": {
+    "E": "252",
+    "t": "2.00"
+   },
+   "vastaus": "2.10"
+  },
+  {
+   "variantti": "teho-min",
+   "syote": {
+    "E": "300",
+    "t": "2.50"
+   },
+   "vastaus": "2.00"
+  },
+  {
+   "variantti": "teho-min",
+   "syote": {
+    "E": "200",
+    "t": "1.50"
+   },
+   "vastaus": "2.22"
+  },
+  {
+   "variantti": "teho-min",
+   "syote": {
+    "E": "999",
+    "t": "8.00"
+   },
+   "vastaus": "2.08"
+  },
+  {
+   "variantti": "teho-min",
+   "syote": {
+    "E": "360",
+    "t": "4.00"
+   },
+   "vastaus": "1.50"
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Energia tehosta ja ajasta",
+ "variantit": {
+  "koti": {
+   "tilanne": {
+    "kiuas": "Sähkökiuas on päällä ${{t}}\\,\\text{h}$. Sen teho on ${{P}}\\,\\text{kW}$.",
+    "lammitin": "Sähkölämmitin on päällä ${{t}}\\,\\text{h}$. Sen teho on ${{P}}\\,\\text{kW}$.",
+    "uuni": "Sähköuuni on päällä ${{t}}\\,\\text{h}$. Sen teho on ${{P}}\\,\\text{kW}$."
+   },
+   "kysymys": "Kuinka monta kilowattituntia sähköenergiaa se käyttää?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $P={{P}}\\,\\text{kW}$, $t={{t}}\\,\\text{h}$. Kysytty: energia $E$ yksikössä $\\text{kWh}$.",
+    "**Periaate.** Kun laitteen teho ei muutu, energia on teho kertaa aika ($P=E/t$).",
+    "**Kaava.** $P=\\dfrac{E}{t}\\ \\Rightarrow\\ E=P\\,t$",
+    "**Muunnokset.** Ei tarvita. Kun teho on kilowatteina ja aika tunteina, tulos on suoraan kilowattitunteina.",
+    "**Laskeminen.** $E={{P}}\\,\\text{kW}\\cdot{{t}}\\,\\text{h}$",
+    "**Vastaus.** $E={{a}}\\,\\text{kWh}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkista: ${{a}}\\,\\text{kWh}:{{t}}\\,\\text{h}\\approx{{P}}\\,\\text{kW}$."
+   ]
+  },
+  "voimala": {
+   "tilanne": {
+    "tuuli": "Tuulivoimala tekee sähköä ${{t}}\\,\\text{h}$. Sen teho on ${{P}}\\,\\text{MW}$.",
+    "vesi": "Vesivoimala tekee sähköä ${{t}}\\,\\text{h}$. Sen teho on ${{P}}\\,\\text{MW}$.",
+    "aurinko": "Aurinkovoimala tekee sähköä ${{t}}\\,\\text{h}$. Sen teho on ${{P}}\\,\\text{MW}$."
+   },
+   "kysymys": "Kuinka paljon sähköenergiaa se tuottaa? Anna vastaus megawattitunteina.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $P={{P}}\\,\\text{MW}$, $t={{t}}\\,\\text{h}$. Kysytty: energia $E$ yksikössä $\\text{MWh}$.",
+    "**Periaate.** Kun laitteen teho ei muutu, energia on teho kertaa aika ($P=E/t$).",
+    "**Kaava.** $P=\\dfrac{E}{t}\\ \\Rightarrow\\ E=P\\,t$",
+    "**Muunnokset.** Ei tarvita. Kun teho on megawatteina ja aika tunteina, tulos on suoraan megawattitunteina.",
+    "**Laskeminen.** $E={{P}}\\,\\text{MW}\\cdot{{t}}\\,\\text{h}$",
+    "**Vastaus.** $E={{a}}\\,\\text{MWh}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkista: ${{a}}\\,\\text{MWh}:{{t}}\\,\\text{h}\\approx{{P}}\\,\\text{MW}$."
+   ]
+  },
+  "aika": {
+   "tilanne": {
+    "kiuas": "Sähkökiukaan teho on ${{P}}\\,\\text{kW}$. Se käyttää ${{E}}\\,\\text{kWh}$ sähköenergiaa.",
+    "lammitin": "Sähkölämmittimen teho on ${{P}}\\,\\text{kW}$. Se käyttää ${{E}}\\,\\text{kWh}$ sähköenergiaa.",
+    "auto": "Sähköauton akkua ladataan. Latauksen teho on ${{P}}\\,\\text{kW}$. Akkuun siirtyy ${{E}}\\,\\text{kWh}$ energiaa."
+   },
+   "kysymys": "Kuinka monta tuntia siihen kuluu?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $E={{E}}\\,\\text{kWh}$, $P={{P}}\\,\\text{kW}$. Kysytty: aika $t$ yksikössä $\\text{h}$.",
+    "**Periaate.** Kun laitteen teho ei muutu, energia on teho kertaa aika ($P=E/t$).",
+    "**Kaava.** $P=\\dfrac{E}{t}\\ \\Rightarrow\\ t=\\dfrac{E}{P}$",
+    "**Muunnokset.** Ei tarvita, koska $\\text{kWh}:\\text{kW}=\\text{h}$.",
+    "**Laskeminen.** $t=\\dfrac{ {{E}}\\,\\text{kWh} }{ {{P}}\\,\\text{kW} }$",
+    "**Vastaus.** $t={{a}}\\,\\text{h}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkista: ${{P}}\\,\\text{kW}\\cdot{{a}}\\,\\text{h}\\approx{{E}}\\,\\text{kWh}$."
+   ]
+  }
+ },
+ "virheet": {
+  "koti-jaettu": "Energia ei ole teho jaettuna ajalla. Ratkaise energia kaavasta $P=E/t$: kerro teho ajalla.",
+  "koti-megajoulet": "Tulos on megajouleina. Kun teho on kilowatteina ja aika tunteina, tulos on suoraan kilowattitunteja. Kerrointa $3{,}6$ ei tarvita.",
+  "voimala-jaettu": "Energia ei ole teho jaettuna ajalla. Ratkaise energia kaavasta $P=E/t$: kerro teho ajalla.",
+  "voimala-sekunnit": "Muutit ajan sekunneiksi. Silloin tulos on megajouleina. Kun teho on megawatteina ja aika tunteina, tulos on suoraan megawattitunteja.",
+  "kaytto-tulo": "Energian ja tehon tulo ei ole aika. Ratkaise aika kaavasta $P=E/t$: jaa energia teholla.",
+  "kaytto-kaanteinen": "Jako meni väärin päin. Aika on energia jaettuna teholla, ei teho jaettuna energialla."
+ }
+}
