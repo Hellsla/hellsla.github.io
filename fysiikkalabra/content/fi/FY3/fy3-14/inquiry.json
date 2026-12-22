@@ -277,9 +277,9 @@
       "prompt": "Opiskelija laskee, mihin lämpötilaan asettuvat $0{,}40\\,\\text{kg}$ vettä ($15\\,{}^\\circ\\text{C}$) ja $0{,}30\\,\\text{kg}$ jäätä ($0\\,{}^\\circ\\text{C}$) eristetyssä astiassa. Hän olettaa, että kaikki jää sulaa, ja kirjoittaa\n\n$$\\begin{aligned} T &= \\frac{c_\\text{v} m_\\text{v} \\Delta T_\\text{v} - s m_\\text{j}}{c_\\text{v} (m_\\text{v} + m_\\text{j})} \\\\ &= \\frac{25\\,140\\,\\text{J} - 100\\,200\\,\\text{J}}{2933\\,\\text{J/K}} \\\\ &\\approx -26\\,{}^\\circ\\text{C} \\end{aligned}$$\n\nja vastaa, että seos jäähtyy $-26\\,{}^\\circ\\text{C}$:seen. Missä on virhe?",
       "choices": [
         {
-          "text": "Oletus kaiken jään sulamisesta on väärä: vesi voi luovuttaa vain $25\\,140\\,\\text{J}$, mutta jään sulattaminen vaatii $100\\,200\\,\\text{J}$. Jäätä jää jäljelle, ja lämpötila on $0\\,{}^\\circ\\text{C}$.",
+          "text": "Oletus kaiken jään sulamisesta on väärä.",
           "correct": true,
-          "feedback": "Oikein. Negatiivinen lopputulos kertoo, että oletus ei päde. Vesi sulattaa vain $\\dfrac{25\\,140\\,\\text{J}}{334\\,000\\,\\text{J/kg}} \\approx 0{,}075\\,\\text{kg}$ jäätä, joten jäätä jää $0{,}225\\,\\text{kg}$ ja lämpötila on $0\\,{}^\\circ\\text{C}$. Tuloksen olisi voinut huomata vääräksi jo ilman laskua: alun jää on $0\\,{}^\\circ\\text{C}$:ssa, joten seos ei voi jäähtyä sen alle."
+          "feedback": "Oikein. Negatiivinen lopputulos kertoo, että oletus ei päde. Vesi sulattaa vain $\\dfrac{25\\,140\\,\\text{J}}{334\\,000\\,\\text{J/kg}} \\approx 0{,}075\\,\\text{kg}$ jäätä, joten jäätä jää $0{,}225\\,\\text{kg}$ ja lämpötila on $0\\,{}^\\circ\\text{C}$. Tuloksen olisi voinut huomata vääräksi jo ilman laskua: alun jää on $0\\,{}^\\circ\\text{C}$:ssa, joten seos ei voi jäähtyä sen alle. Tässä vesi voi luovuttaa vain $25\\,140\\,\\text{J}$, mutta jään sulattaminen vaatii $100\\,200\\,\\text{J}$."
         },
         {
           "text": "Sulamislämpö pitäisi lisätä osoittajaan plusmerkillä, koska jää ottaa energiaa.",
@@ -288,10 +288,6 @@
         {
           "text": "Lämpötilat olisi pitänyt muuttaa kelvineiksi ennen sijoitusta.",
           "feedback": "Muunnos ei auttaisi: kelvineinä vastaus olisi yhtä mahdoton. Lämpötilat voi sijoittaa celsiusasteina, kun kaavassa on lämpötila vain kerran muutoksena $0\\,{}^\\circ\\text{C}$:seen. Virhe on oletuksessa, että kaikki jää sulaa."
-        },
-        {
-          "text": "Seos voi todella jäähtyä alle $0\\,{}^\\circ\\text{C}$:n, koska jää on kylmää; laskussa ei ole virhettä.",
-          "feedback": "Jää on alussa $0\\,{}^\\circ\\text{C}$:ssa eikä sitä kylmempää, joten se ei voi jäähdyttää seosta alle $0\\,{}^\\circ\\text{C}$:n. Sellainen tulos on aina merkki väärästä oletuksesta."
         }
       ],
       "optional": true
@@ -327,7 +323,7 @@
       "id": "harjoitukset",
       "stage": "sovella",
       "type": "exercises",
-      "text": "Harjoittele kolmella tasolla. Tason 1 tehtävissä käytetään yhtä kaavaa, tason 2 tehtävissä ratkaistaan lopputilan lämpötila tai tuntematon suure, ja taso 3 vaatii päättelyä: sulaako kaikki jää, vai jääkö jäätä?"
+      "text": "Harjoittele kolmella tasolla. Tason 1 tehtävissä käytetään yhtä kaavaa, tason 2 tehtävissä ratkaistaan lopputilan lämpötila tai tuntematon suure, ja taso 3 vaatii päättelyä: sulaako kaikki jää, vai jääkö jäätä? Käytä näitä arvoja, ellei tehtävä anna muuta: veden $c_\\text{v} = 4190\\,\\text{J/(kg}\\cdot\\text{K)}$, jään $c_\\text{j} = 2100\\,\\text{J/(kg}\\cdot\\text{K)}$, jään ominaissulamislämpö $s = 334\\,\\text{kJ/kg}$."
     },
     {
       "id": "tarkistus-1",

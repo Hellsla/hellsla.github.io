@@ -126,12 +126,12 @@
           "feedback": "In the model's values the drop in pressure is not even: from $25\\,\\text{ml}$ to $50\\,\\text{ml}$ the pressure falls by $100\\,\\text{kPa}$, but from $50\\,\\text{ml}$ to $100\\,\\text{ml}$, an interval twice as long, by only $50\\,\\text{kPa}$. The pressure also does not reach zero at any volume, because $p = \\text{constant}/V$."
         },
         {
-          "text": "Bea: a falling curve that flattens and approaches the axes but never meets them.",
+          "text": "Cem: a falling curve that flattens and approaches the axes but never meets them.",
           "correct": true,
           "feedback": "The model's values support this: $25\\,\\text{ml}$ → $200\\,\\text{kPa}$, $50\\,\\text{ml}$ → $100\\,\\text{kPa}$, $100\\,\\text{ml}$ → $50\\,\\text{kPa}$. The drop gets smaller as the volume grows, and in the graph of the simulation the points are on a curve. A straight line is obtained only when $p$ is plotted as a function of $1/V$. The simulation calculates the pressure from the gas law, so it shows the consequences of the law but does not prove it; the proof is real measurements, which the example values of the syringe experiment resemble."
         },
         {
-          "text": "Cem: a straight line through the origin, because $p$ and $V$ are proportional.",
+          "text": "Bea: a straight line through the origin, because $p$ and $V$ are proportional.",
           "feedback": "A rising straight line through the origin would describe direct proportionality, where the pressure would grow with the volume. In the model's values the pressure decreases as the volume grows: $p$ and $V$ are inversely proportional. A straight line through the origin is obtained when $1/V$ is on the horizontal axis."
         }
       ],
@@ -349,17 +349,13 @@
           "feedback": "No conversion is needed: in the equation $p_1V_1 = p_2V_2$ the litres cancel, and the result comes out in the same unit of pressure as $p_1$. The error is elsewhere."
         },
         {
-          "text": "The ratio of the volumes is upside down. From Boyle's law $p_2 = \\dfrac{p_1 V_1}{V_2} \\approx 250\\,\\text{kPa}$.",
+          "text": "The ratio of the volumes is upside down.",
           "correct": true,
           "feedback": "Correct. When the volume decreases, the pressure must increase, so $40\\,\\text{kPa}$ is an impossible result. Solve symbolically first: $$\\begin{aligned} p_2 &= p_1V_1/V_2 \\\\ &= 101\\,\\text{kPa} \\cdot 0.50\\,\\textsf{l} / 0.20\\,\\textsf{l} \\\\ &\\approx 250\\,\\text{kPa} \\end{aligned}$$."
         },
         {
           "text": "The temperature should have been included in kelvins.",
           "feedback": "The temperature stays the same, so the change is isothermal and the temperature does not appear in Boyle's law. Kelvins are needed only when the temperature changes."
-        },
-        {
-          "text": "There is no error in the calculation.",
-          "feedback": "Check the reasonableness: when compressed, the volume of the air decreases, so the pressure must increase and not decrease. The result $40\\,\\text{kPa}$ is smaller than the initial pressure."
         }
       ],
       "optional": true

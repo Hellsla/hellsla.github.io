@@ -1,5 +1,5 @@
 {
-  "intro": "Nämä kolme tehtävää kokoavat moduulin asiat: energian, olomuodon muutokset ja kaasut. Jokaisessa tehtävässä päätät itse, mitkä ilmiöt ja mallit siihen kuuluvat.",
+  "intro": "Nämä kolme tehtävää kokoavat moduulin asiat: energian, olomuodon muutokset ja kaasut. Jokaisessa tehtävässä päätät itse, mitkä ilmiöt ja mallit siihen kuuluvat. Käytä arvoja: veden ominaislämpökapasiteetti $4190\\,\\text{J/(kg}\\cdot\\text{K)}$, veden ominaishöyrystymislämpö $2260\\,\\text{kJ/kg}$, veden tiheys $1000\\,\\text{kg/m}^3$ ja $g = 9{,}81\\,\\text{m/s}^2$.",
   "tasks": [
     {
       "id": "fy3-s1",

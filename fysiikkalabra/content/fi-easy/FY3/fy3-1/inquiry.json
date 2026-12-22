@@ -278,9 +278,9 @@
       "prompt": "Opiskelija laskee $500\\,\\text{g}$:n jauhopussin painon Maassa näin: $$\\begin{aligned} G &= mg \\\\ &= 500 \\cdot 9{,}81\\,\\text{m/s}^2 \\\\ &= 4905\\,\\text{N} \\end{aligned}$$. Missä on virhe?",
       "choices": [
         {
-          "text": "Massa pitää muuttaa kilogrammoiksi: $$\\begin{aligned} G &= 0{,}500\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2 \\\\ &\\approx 4{,}91\\,\\text{N} \\end{aligned}$$.",
+          "text": "Massa pitää muuttaa kilogrammoiksi.",
           "correct": true,
-          "feedback": "Oikein. Paino tulee newtoneina vain, kun massa on kilogrammoina, sillä $1\\,\\text{N} = 1\\,\\text{kg}\\cdot\\text{m/s}^2$. Järkevyystarkistus kertoo saman: puolen kilon pussin paino on noin $5\\,\\text{N}$, ei lähes $5000\\,\\text{N}$."
+          "feedback": "Oikein. Paino tulee newtoneina vain, kun massa on kilogrammoina, sillä $1\\,\\text{N} = 1\\,\\text{kg}\\cdot\\text{m/s}^2$. Järkevyystarkistus kertoo saman: puolen kilon pussin paino on noin $5\\,\\text{N}$, ei lähes $5000\\,\\text{N}$. Tässä $G = 0{,}500\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2 \\approx 4{,}91\\,\\text{N}$."
         },
         {
           "text": "Paino pitäisi ilmoittaa kilogrammoina, eli vastaus on $500\\,\\text{g}$.",
@@ -289,10 +289,6 @@
         {
           "text": "Putoamiskiihtyvyyden pitäisi olla $1{,}62\\,\\text{m/s}^2$.",
           "feedback": "Arvo $1{,}62\\,\\text{m/s}^2$ koskee Kuuta. Jauhopussi punnitaan Maassa, joten $g = 9{,}81\\,\\text{m/s}^2$ on oikein. Virhe on massan yksikössä."
-        },
-        {
-          "text": "Laskussa ei ole virhettä.",
-          "feedback": "Tarkista suuruusluokka. Yhden kilogramman paino Maassa on noin $10\\,\\text{N}$, joten $500\\,\\text{g}$ ei voi painaa lähes $5000\\,\\text{N}$. Massa on sijoitettu grammoina, vaikka kaava vaatii kilogrammat."
         }
       ],
       "optional": true

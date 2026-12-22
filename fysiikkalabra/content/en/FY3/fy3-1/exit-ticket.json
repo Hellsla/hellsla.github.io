@@ -2,5 +2,9 @@
   {
     "q": "The spring of a force meter stretches $3.0\\,\\text{cm}$ when a force of $8.0\\,\\text{N}$ acts on it. How much does the spring stretch under a force of $20\\,\\text{N}$?",
     "a": "$7.5\\,\\text{cm}$. The extension is directly proportional to the force, and the force is 2.5 times as great: $2.5 \\cdot 3.0\\,\\text{cm} = 7.5\\,\\text{cm}$."
+  },
+  {
+    "q": "The mass of an astronaut is $80\\,\\text{kg}$. What are her mass and weight on the Moon, when $g_\\text{Moon} = 1.62\\,\\text{m/s}^2$?",
+    "a": "The mass is the same as on Earth, $80\\,\\text{kg}$, because it does not depend on the place. The weight is $G = mg_\\text{Moon} = 80\\,\\text{kg} \\cdot 1.62\\,\\text{m/s}^2 \\approx 130\\,\\text{N}$. On Earth it would be about $780\\,\\text{N}$."
   }
 ]

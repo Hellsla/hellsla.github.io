@@ -272,17 +272,13 @@
           "feedback": "Kertoimen vaihtaminen ei auta. Kun $\\Delta T = 0$, tulo on yhä nolla. Virhe on itse kaavan valinnassa."
         },
         {
-          "text": "Kaava $Q = cm\\Delta T$ koskee lämpenemistä. Olomuodon muutoksessa lämpötila ei muutu. Lämpömäärä on silloin $$\\begin{aligned} Q &= sm \\\\ &= 334\\,\\text{kJ/kg} \\cdot 0{,}20\\,\\text{kg} \\\\ &\\approx 66{,}8\\,\\text{kJ} \\end{aligned}$$.",
+          "text": "Kaava $Q = cm\\Delta T$ koskee lämpenemistä. Se ei koske olomuodon muutosta.",
           "correct": true,
-          "feedback": "Oikein. Lämpenemiskäyrän vaakasuoralla osalla $\\Delta T = 0$, mutta energiaa siirtyy koko ajan. Energia muuttaa hiukkasten keskinäisiä vuorovaikutuksia ja kasvattaa niiden välistä vuorovaikutusenergiaa. Siksi sulamiseen käytetään omaa kaavaa $Q = sm$."
+          "feedback": "Oikein. Lämpenemiskäyrän vaakasuoralla osalla $\\Delta T = 0$, mutta energiaa siirtyy koko ajan. Energia muuttaa hiukkasten keskinäisiä vuorovaikutuksia ja kasvattaa niiden välistä vuorovaikutusenergiaa. Siksi sulamiseen käytetään omaa kaavaa $Q = sm$. Tässä $Q = sm = 334\\,\\text{kJ/kg} \\cdot 0{,}20\\,\\text{kg} \\approx 66{,}8\\,\\text{kJ}$."
         },
         {
           "text": "Lämpötilan muutokseksi pitäisi ottaa $273\\,\\text{K}$, koska $0\\,{}^\\circ\\text{C}$ on $273\\,\\text{K}$.",
           "feedback": "Lämpötilan *muutos* on sama kelvineinä ja celsiusasteina. Tässä alku- ja loppulämpötila ovat molemmat $0\\,{}^\\circ\\text{C}$, joten $\\Delta T = 0$. Virhe on siinä, että sulamiseen tarvitaan kaava $Q = sm$."
-        },
-        {
-          "text": "Laskussa ei ole virhettä: jää sulaa $0\\,{}^\\circ\\text{C}$:ssa itsestään.",
-          "feedback": "0-asteinen jää ei sula, ellei siihen siirry energiaa. Kylmälaukussa jää sulaa juuri siksi, että se ottaa lämpöä ympäristöstä. Sulamiseen tarvitaan $Q = sm$."
         }
       ],
       "optional": true
@@ -318,7 +314,7 @@
       "id": "tehtavat",
       "stage": "sovella",
       "type": "exercises",
-      "text": "Harjoittele vielä kolmella tasolla. Tason 1 tehtävät käyttävät yhtä kaavaa. Taso 3 yhdistää lämpenemisen ja olomuodon muutoksen."
+      "text": "Harjoittele vielä kolmella tasolla. Tason 1 tehtävät käyttävät yhtä kaavaa. Taso 3 yhdistää lämpenemisen ja olomuodon muutoksen. Käytä näitä arvoja, jos tehtävä ei anna muita: veden $c_\\text{v} = 4190\\,\\text{J/(kg}\\cdot\\text{K)}$, jään ominaissulamislämpö $s = 334\\,\\text{kJ/kg}$ ja veden ominaishöyrystymislämpö $r = 2260\\,\\text{kJ/kg}$."
     },
     {
       "id": "check-1",

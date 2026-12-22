@@ -262,9 +262,9 @@
       "prompt": "Oppilas ratkaisee nollapaineen lämpötilan. Hän lukee suoralta pisteen $(40\\,{}^\\circ\\text{C};\\ 116\\,\\text{kPa})$, laskee kulmakertoimeksi $0{,}367\\,\\text{kPa}/{}^\\circ\\text{C}$ ja kirjoittaa: $$\\begin{aligned} \\theta_0 &= -\\dfrac{116\\,\\text{kPa}}{0{,}367\\,\\text{kPa}/{}^\\circ\\text{C}} \\\\ &\\approx -316\\,{}^\\circ\\text{C} \\end{aligned}$$. Missä virhe on?",
       "choices": [
         {
-          "text": "Kaavaan $\\theta_0 = -p_0/k$ pitää sijoittaa paine lämpötilassa $0\\,{}^\\circ\\text{C}$, ei pisteen $40\\,{}^\\circ\\text{C}$ paine. Oikein $$\\begin{aligned} \\theta_0 &= 40\\,{}^\\circ\\text{C} \\\\ &- \\dfrac{116\\,\\text{kPa}}{0{,}367\\,\\text{kPa}/{}^\\circ\\text{C}} \\\\ &\\approx -276\\,{}^\\circ\\text{C} \\end{aligned}$$.",
+          "text": "Kaavaan $\\theta_0 = -p_0/k$ pitää sijoittaa paine lämpötilassa $0\\,{}^\\circ\\text{C}$, ei pisteen $40\\,{}^\\circ\\text{C}$ paine.",
           "correct": true,
-          "feedback": "Oikein. Kaava $\\theta_0 = -p_0/k$ olettaa, että pisteen lämpötila on $0\\,{}^\\circ\\text{C}$. Kun piste on muualla, lämpötila $\\theta_1$ pitää ottaa mukaan: $\\theta_0 = \\theta_1 - p_1/k$."
+          "feedback": "Oikein. Kaava $\\theta_0 = -p_0/k$ olettaa, että pisteen lämpötila on $0\\,{}^\\circ\\text{C}$. Kun piste on muualla, lämpötila $\\theta_1$ pitää ottaa mukaan: $\\theta_0 = \\theta_1 - p_1/k$. Tässä $$\\begin{aligned} \\theta_0 &= 40\\,{}^\\circ\\text{C} \\\\ &- \\dfrac{116\\,\\text{kPa}}{0{,}367\\,\\text{kPa}/{}^\\circ\\text{C}} \\\\ &\\approx -276\\,{}^\\circ\\text{C} \\end{aligned}$$."
         },
         {
           "text": "Kulmakerroin pitäisi laskea kelvineinä, joten luku muuttuu.",
@@ -322,21 +322,21 @@
       "prompt": "Ryhmän tulos on $\\theta_0 = -276 \\pm 18\\,{}^\\circ\\text{C}$. Mitä $\\pm 18\\,{}^\\circ\\text{C}$ tarkoittaa?",
       "choices": [
         {
-          "text": "Todellinen nollapiste on todennäköisesti välillä $-294\\,{}^\\circ\\text{C}$ … $-258\\,{}^\\circ\\text{C}$, koska pisteisiin sopivat suorat osuvat nollapaineeseen tällä välillä.",
+          "text": "Mittauksiin sopivat suorat osuvat nollapaineeseen välillä $-294\\,{}^\\circ\\text{C}$ … $-258\\,{}^\\circ\\text{C}$.",
           "correct": true,
           "feedback": "Oikein. Epävarmuus kertoo, miten laajalla välillä mittausaineistoon sopivat suorat leikkaavat nollapaineen. Hyväksytty arvo $-273{,}15\\,{}^\\circ\\text{C}$ kuuluu väliin, joten tulos sopii yhteen sen kanssa."
         },
         {
-          "text": "Mittauksessa tehtiin 18 virhettä.",
-          "feedback": "Epävarmuus ei tarkoita virheiden lukumäärää. Se kuvaa tulokseen liittyvää epävarmuutta: tässä sitä, kuinka laajalla välillä mittauksiin sopivat suorat leikkaavat nollapaineen."
+          "text": "Jokainen mitattu lämpötila voi olla $18\\,{}^\\circ\\text{C}$ pielessä.",
+          "feedback": "Lämpötilat ja paineet mitattiin paljon tarkemmin. $18\\,{}^\\circ\\text{C}$ on ekstrapoloidun nollakohdan epävarmuus: pieni ero suoran kaltevuudessa kasvaa pitkällä jatkeella."
         },
         {
-          "text": "Painemittari näytti jokaisessa pisteessä $18\\,\\text{kPa}$ väärin.",
-          "feedback": "Yksiköt kertovat, ettei näin ole: luku 18 on lämpötilan epävarmuus celsiusasteina, ei paineen epävarmuus kilopascaleina."
+          "text": "Tulos poikkeaa oikeasta arvosta $-273{,}15\\,{}^\\circ\\text{C}$ juuri $18\\,{}^\\circ\\text{C}$.",
+          "feedback": "Ero on vain noin $3\\,{}^\\circ\\text{C}$. Epävarmuus ei kerro eroa oikeaan arvoon, vaan välin, jolle sopivat suorat osuvat."
         },
         {
-          "text": "Tulos on varmasti oikein, koska luku 18 on pieni.",
-          "feedback": "Epävarmuus ei takaa tuloksen oikeellisuutta. Se kertoo vain mittauksen tarkkuuden; systemaattinen virhe, esimerkiksi epätarkasti kalibroitu mittari, voisi siirtää koko tulosta."
+          "text": "Nollapiste on joko $-294\\,{}^\\circ\\text{C}$ tai $-258\\,{}^\\circ\\text{C}$, ei niiden välissä.",
+          "feedback": "Ääriviivat rajaavat välin. Paras arvio on sen keskellä, ja kaikki välin arvot sopivat mittauksiin."
         }
       ]
     },

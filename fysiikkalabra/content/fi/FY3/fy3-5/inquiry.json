@@ -271,17 +271,13 @@
           "feedback": "$Q$ kertoo lämmön suunnan, ei liikkeen. Lämpöä siirtyy kaasuun, joten $Q = +250\\,\\text{J}$ on oikein. Virhe on toisessa termissä."
         },
         {
-          "text": "Kaasu tekee työtä ympäristöön, joten $W = -90\\,\\text{J}$ ja $\\Delta U = 250\\,\\text{J} - 90\\,\\text{J} = 160\\,\\text{J}$.",
+          "text": "Kaasu tekee työtä ympäristöön, joten $W$ on negatiivinen.",
           "correct": true,
-          "feedback": "Oikein. Kaavassa $\\Delta U = Q + W$ työ $W$ on ympäristön systeemiin tekemä työ. Kun kaasu itse työntää mäntää, energiaa lähtee kaasusta, joten $W$ on negatiivinen."
+          "feedback": "Oikein. Kaavassa $\\Delta U = Q + W$ työ $W$ on ympäristön systeemiin tekemä työ. Kun kaasu itse työntää mäntää, energiaa lähtee kaasusta, joten $W$ on negatiivinen. Tässä $W = -90\\,\\text{J}$ ja $\\Delta U = 250\\,\\text{J} - 90\\,\\text{J} = 160\\,\\text{J}$."
         },
         {
           "text": "Lämpö ja työ ovat eri asioita, joten niitä ei voi laskea yhteen.",
           "feedback": "Lämpö ja työ ovat kaksi tapaa siirtää energiaa, ja molemmat mitataan jouleina. Siksi ne voi laskea yhteen, kunhan etumerkit kertovat suunnan oikein."
-        },
-        {
-          "text": "Laskussa ei ole virhettä.",
-          "feedback": "Tarkista, kumpaan suuntaan energiaa siirtyy työnä. Laajeneva kaasu tekee työtä ympäristöön, joten työ vie energiaa kaasusta pois eikä tuo sitä."
         }
       ],
       "optional": true

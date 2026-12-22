@@ -296,17 +296,13 @@
           "feedback": "The efficiency cannot be over 1, because a plant cannot produce more than is brought into it. In steps in series each step receives only the output of the previous one, so the factors are multiplied."
         },
         {
-          "text": "The efficiencies are multiplied: $0.90 \\cdot 0.40 \\cdot 0.95 = 0.342$, so the electric power is $342\\,\\text{MW}$.",
+          "text": "The efficiencies are multiplied, not averaged.",
           "correct": true,
-          "feedback": "Correct. The boiler gives out $900\\,\\text{MW}$, the steam cycle $360\\,\\text{MW}$ of that and the generator $342\\,\\text{MW}$ of that. The mean would give $750\\,\\text{MW}$, which would be more than twice as much: the worst step, the steam cycle, limits everything that comes after it."
+          "feedback": "Correct. The boiler gives out $900\\,\\text{MW}$, the steam cycle $360\\,\\text{MW}$ of that and the generator $342\\,\\text{MW}$ of that. The mean would give $750\\,\\text{MW}$, which would be more than twice as much: the worst step, the steam cycle, limits everything that comes after it. Here $0.90 \\cdot 0.40 \\cdot 0.95 = 0.342$."
         },
         {
           "text": "The efficiency of the generator should be left out, because it does not affect the result.",
           "feedback": "The generator does matter: it is one of the steps of the chain, and all its loss is missing from the power going to the electricity grid. Without it the result would be $$\\begin{aligned} &0.90 \\cdot 0.40 \\cdot 1000\\,\\text{MW} \\\\ &= 360\\,\\text{MW} \\end{aligned}$$, not $342\\,\\text{MW}$."
-        },
-        {
-          "text": "There is no error in the calculation, because energy is conserved and the mean describes the whole chain.",
-          "feedback": "Conservation of energy does not mean that the mean describes the chain. If there were $750\\,\\text{MW}$ of electricity, there would be only $250\\,\\text{MW}$ of waste heat, even though the steam cycle alone releases $540\\,\\text{MW}$ to the condenser. The efficiencies are multiplied."
         }
       ],
       "optional": true

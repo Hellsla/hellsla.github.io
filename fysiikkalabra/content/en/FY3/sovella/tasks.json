@@ -1,5 +1,5 @@
 {
-  "intro": "Three problems bring together the phenomena of energy, changes of state and gases from the module. In each one, you decide which phenomena and models apply to the situation.",
+  "intro": "Three problems bring together the phenomena of energy, changes of state and gases from the module. In each one, you decide which phenomena and models apply to the situation. Use these values: the specific heat capacity of water $4190\\,\\text{J/(kg}\\cdot\\text{K)}$, the specific latent heat of vaporisation of water $2260\\,\\text{kJ/kg}$, the density of water $1000\\,\\text{kg/m}^3$ and $g = 9.81\\,\\text{m/s}^2$.",
   "tasks": [
     {
       "id": "fy3-s1",

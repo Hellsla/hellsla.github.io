@@ -71,14 +71,14 @@ $$
 **Reasonableness:** The weight of a one-kilogram mass is about $10\,\text{N}$, so $49\,\text{N}$ corresponds to a mass of about $5\,\text{kg}$. Check by calculating back: $5.0\,\text{kg} \cdot 9.81\,\text{m/s}^2 = 49.05\,\text{N} \approx 49\,\text{N}$.
 
 ## fy3-1-L2-02
-**Given:** $m = 60\,\text{g}$; from the table $g = 9.81\,\text{m/s}^2$ (Earth)
-**Find:** the weight $G$ in newtons
-**Principle:** Weight is directly proportional to mass, $G = m g$. The egg is on the surface of the Earth, so we use the Earth's $g$. The formula needs the mass in kilograms, so the grams must be converted.
-**Formula:** $G = m g$. The weight we want is already alone on the left-hand side.
-**Conversions:** $1\,\text{g} = 0.001\,\text{kg}$, so $m = 60\,\text{g} = 0.060\,\text{kg}$. This way the result comes out in newtons.
-**Substitution:** $G = 0.060\,\text{kg} \cdot 9.81\,\text{m/s}^2 = 0.5886\,\text{N}$
-**Answer:** $0.59\,\text{N}$, two significant figures like the mass $60\,\text{g}$.
-**Reasonableness:** The weight of an object of about $100\,\text{g}$ is $1\,\text{N}$, so the weight of $60\,\text{g}$ is about $0.6\,\text{N}$. If the mass had not been converted, we would have got $60 \cdot 9.81 \approx 589$, a value a thousand times too large, which is impossible for an egg.
+**Given:** $m = 60\,\text{g}$; $g_\text{Moon} = 1.62\,\text{m/s}^2$; from the table $g_\text{Earth} = 9.81\,\text{m/s}^2$
+**Find:** the number of eggs $N$ on the Moon that weigh as much as one egg on Earth
+**Principle:** Weight is $G = m g$. The mass of an egg is the same in both places, but $g$ is smaller on the Moon. The weight of $N$ eggs on the Moon must equal the weight of one egg on Earth.
+**Formula:** $N m g_\text{Moon} = m g_\text{Earth}$, so the mass cancels and $N = \dfrac{g_\text{Earth}}{g_\text{Moon}}$
+**Conversions:** None needed: the mass cancels, and both accelerations are in the same unit.
+**Substitution:** $N = \dfrac{9.81\,\text{m/s}^2}{1.62\,\text{m/s}^2} \approx 6.06$
+**Answer:** $6.1$ eggs, two significant figures.
+**Reasonableness:** On the Moon the weight is about one sixth of the weight on Earth, so about six eggs are needed. The result does not depend on the mass of the egg.
 
 ## fy3-1-L2-03
 **Given:** $m = 145\,\text{kg}$; from the table $g_\text{Earth} = 9.81\,\text{m/s}^2$ and $g_\text{Moon} = 1.62\,\text{m/s}^2$

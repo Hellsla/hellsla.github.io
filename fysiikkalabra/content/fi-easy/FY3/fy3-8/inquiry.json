@@ -118,11 +118,11 @@
       },
       "choices": [
         {
-          "text": "Aino: Teräksen hiukkaset itse kasvavat lämmetessään, joten ne vievät enemmän tilaa.",
+          "text": "Bea: Teräksen hiukkaset itse kasvavat lämmetessään, joten ne vievät enemmän tilaa.",
           "feedback": "Simulaation mikromalli olettaa, että hiukkaset ovat samankokoisia kaikissa lämpötiloissa. Silti hila laajenee samassa suhteessa kuin sauva. Kasvaa vain hiukkasten keskimääräinen *etäisyys*, ei niiden koko. Lämpötila kuvaa hiukkasten liikettä, ei niiden kokoa."
         },
         {
-          "text": "Bea: Hiukkaset värähtelevät voimakkaammin. Niiden on helpompi loitota toisistaan kuin puristua lähemmäs, joten niiden keskimääräinen etäisyys kasvaa.",
+          "text": "Aino: Hiukkaset värähtelevät voimakkaammin. Niiden on helpompi loitota toisistaan kuin puristua lähemmäs, joten niiden keskimääräinen etäisyys kasvaa.",
           "correct": true,
           "feedback": "Tämä sopii malliin. Mikromallissa värähtely voimistuu, kun lämpötila nousee. Hiukkasvälit kasvavat samassa suhteessa kuin koko sauva, $\\Delta l/l_0 = \\alpha \\Delta T$. Värähtely kasvattaa keskimääräistä etäisyyttä vain siksi, että heilahdus kauemmas on pidempi kuin heilahdus lähemmäs. Simulaatio ei näytä tätä epäsymmetriaa, koska se piirtää värähtelyn symmetrisenä. Teoriatiivistelmä perustelee sen."
         },
@@ -311,7 +311,7 @@
       "prompt": "Alumiiniset tikkaat ($\\alpha = 23 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$) ovat $4{,}0\\,\\text{m}$ pitkät. Opiskelija laskee, kuinka paljon ne pitenevät, kun lämpötila nousee $10\\,{}^\\circ\\text{C}$:sta $30\\,{}^\\circ\\text{C}$:seen:\n\n$\\Delta T = 30 + 273 = 303\\,\\text{K}$, joten $$\\begin{aligned} \\Delta l &= 23 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}} \\cdot 4{,}0\\,\\text{m} \\cdot 303\\,\\text{K} \\\\ &\\approx 0{,}028\\,\\text{m} \\\\ &= 28\\,\\text{mm} \\end{aligned}$$.\n\nMissä on virhe?",
       "choices": [
         {
-          "text": "Kaavaan kuuluu lämpötilan muutos, ei loppulämpötila kelvineinä: $$\\begin{aligned} \\Delta T &= 30\\,{}^\\circ\\text{C} - 10\\,{}^\\circ\\text{C} \\\\ &= 20\\,\\text{K} \\end{aligned}$$, ja $\\Delta l \\approx 1{,}8\\,\\text{mm}$.",
+          "text": "Kaavaan kuuluu lämpötilan muutos, ei loppulämpötila kelvineinä.",
           "correct": true,
           "feedback": "Oikein. Opiskelija sijoitti loppulämpötilan kelvineinä lämpötilan muutoksen paikalle. Oikein $$\\begin{aligned} \\Delta l &= 23 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}} \\\\ &\\cdot 4{,}0\\,\\text{m} \\cdot 20\\,\\text{K} \\\\ &\\approx 1{,}8\\,\\text{mm} \\end{aligned}$$. Järkevyystarkistus: $28\\,\\text{mm}$ olisi $0{,}7\\,\\%$ tikkaiden pituudesta. Se on lämpölaajenemiselle aivan liikaa."
         },
@@ -322,10 +322,6 @@
         {
           "text": "Pituus pitää sijoittaa millimetreinä, jotta tulos tulee millimetreinä.",
           "feedback": "Metreinä sijoitettu pituus antaa tuloksen metreinä, ja muunnos millimetreiksi on tehty oikein. Virhe on lämpötilan muutoksessa: lämpötila nousee vain $20\\,\\text{K}$."
-        },
-        {
-          "text": "Laskussa ei ole virhettä.",
-          "feedback": "Tarkista $\\Delta T$. Lämpötila nousee $10\\,{}^\\circ\\text{C}$:sta $30\\,{}^\\circ\\text{C}$:seen eli $20\\,\\text{K}$. Opiskelija sijoitti loppulämpötilan kelvineinä. Tulos $28\\,\\text{mm}$ on noin viisitoista kertaa liian suuri."
         }
       ],
       "optional": true

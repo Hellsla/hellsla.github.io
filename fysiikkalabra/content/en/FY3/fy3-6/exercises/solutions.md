@@ -211,11 +211,9 @@ Line 2: $Q = c m \Delta T$ is correct, because the state of matter of the plate 
 
 Line 3: $450 \cdot 3.0 = 1350$ and $1350 \cdot (-180) = -243\,000$, so $Q = -243\,000\,\text{J}$ is correct.
 
-Line 4 is wrong, because a negative amount of heat is possible: it tells that the plate gives out energy.
+Line 4 is correct: a negative amount of heat means that the plate gives out energy, so the plate gives out $243\,\text{kJ}$ to the surroundings.
 
-Correct: the plate gives out $243\,\text{kJ}$ to the surroundings.
-
-Check: the plate cools, so its internal energy decreases and it cannot receive energy at the same time. The correct answer is line 4.
+Check: the plate cools, so its internal energy decreases and energy is transferred from the plate to the surroundings. There is no error in the calculation.
 
 ## fy3-6-L3-01
 **Given:** water $m_\text{w} = 20\,\text{kg}$, $T_\text{w} = 10\,{}^\circ\text{C}$, target $T = 40\,{}^\circ\text{C}$, $c_\text{w} = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$; stones $T_\text{s} = 300\,{}^\circ\text{C}$, $c_\text{s} = 800\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$; no losses and no vaporisation

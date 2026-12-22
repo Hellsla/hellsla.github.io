@@ -19,10 +19,32 @@
     {
       "id": "fy3-3-L1-03",
       "level": 1,
-      "text": "The boiling point of liquid nitrogen is $77.4\\,\\text{K}$. What is it in degrees Celsius?",
-      "answer": -196,
-      "unit": "°C",
-      "tolerance": 0.02
+      "text": "A gas in a closed rigid container is heated from $300\\,\\text{K}$ to $600\\,\\text{K}$. What happens to the average kinetic energy of the particles?",
+      "kind": [
+        "concept"
+      ],
+      "answer": "It doubles, because it is proportional to the kelvin temperature.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "It stays the same, because the number of particles is the same.",
+          "feedback": "The number of particles stays the same, but their motion changes. When the gas is heated, the particles move faster on average, so their average kinetic energy increases."
+        },
+        {
+          "text": "It doubles, because it is proportional to the kelvin temperature.",
+          "feedback": "Correct: the average kinetic energy of the particles of a dilute gas is directly proportional to the kelvin temperature, and $600\\,\\text{K}$ is twice $300\\,\\text{K}$.",
+          "correct": true
+        },
+        {
+          "text": "It becomes four times as large, because the particles move twice as fast.",
+          "feedback": "The speed of the particles does not double. It is the average kinetic energy that is proportional to the kelvin temperature, and it doubles."
+        },
+        {
+          "text": "It cannot be deduced without the pressure.",
+          "feedback": "The pressure is not needed. The average kinetic energy of the particles of a dilute gas is determined by the kelvin temperature."
+        }
+      ]
     },
     {
       "id": "fy3-3-L1-04",
@@ -35,9 +57,9 @@
     {
       "id": "fy3-3-L1-05",
       "level": 1,
-      "text": "The temperature of the cosmic background radiation of the universe is $2.7\\,\\text{K}$. What is it in degrees Celsius?",
-      "answer": -270,
-      "unit": "°C",
+      "text": "The temperature of a gas rises from $27\\,{}^\\circ\\text{C}$ to $327\\,{}^\\circ\\text{C}$. By what factor does the average kinetic energy of the particles increase?",
+      "answer": 2.0,
+      "unit": "",
       "tolerance": 0.02
     },
     {

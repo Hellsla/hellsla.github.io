@@ -12,7 +12,7 @@ a["fy3-1-L1-04"] = 3.5 / (1 / 2)                 # figure fy3-1/spring-points: p
 a["fy3-1-L1-05"] = 2.5 * g["Jupiter"]             # 62 N
 # Level 2: one rearrangement or one conversion
 a["fy3-1-L2-01"] = 49 / g["Maa"]                  # m = G / g = 4,99 kg -> 5,0 kg
-a["fy3-1-L2-02"] = 0.060 * g["Maa"]               # 60 g = 0,060 kg -> 0,589 N -> 0,59 N
+a["fy3-1-L2-02"] = g["Maa"] / g["Kuu"]              # N m g_Kuu = m g_Maa: 9,81/1,62 = 6,06 -> 6,1 eggs
 a["fy3-1-L2-03"] = 145 * (g["Maa"] - g["Kuu"])    # 1187,55 N -> 1190 N
 a["fy3-1-L2-04"] = 0.20 * g["Maa"] * 4.5 / 1.5    # force proportional to stretch: 1,962 N * 3 = 5,886 N -> 5,9 N
 # Level 3: reasoning

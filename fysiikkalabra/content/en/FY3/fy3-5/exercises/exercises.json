@@ -36,8 +36,8 @@
     {
       "id": "fy3-5-L1-05",
       "level": 1,
-      "text": "Air is let out of a bicycle tyre through the valve. The escaping air expands and does $85\\,\\text{J}$ of work on the surroundings. At the same time a quantity of heat of $15\\,\\text{J}$ has time to be transferred to it from the surroundings. By how much does the internal energy of the escaping air change? Give the answer with its sign.",
-      "answer": -70,
+      "text": "Air is let out of a bicycle tyre through the valve. The escaping air expands and does $85\\,\\text{J}$ of work on the surroundings, and its internal energy decreases by $70\\,\\text{J}$. How large a quantity of heat is transferred into the air? Give the answer with its sign.",
+      "answer": 15,
       "unit": "J",
       "tolerance": 0.02
     },

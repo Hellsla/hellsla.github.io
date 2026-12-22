@@ -281,9 +281,9 @@
       "prompt": "A student calculates the temperature at which $0.40\\,\\text{kg}$ of water ($15\\,{}^\\circ\\text{C}$) and $0.30\\,\\text{kg}$ of ice ($0\\,{}^\\circ\\text{C}$) settle in an insulated container. The student assumes that all the ice melts and writes\n\n$$\\begin{aligned} T &= \\frac{c_\\text{w} m_\\text{w} \\Delta T_\\text{w} - s m_\\text{i}}{c_\\text{w} (m_\\text{w} + m_\\text{i})} \\\\ &= \\frac{25\\,140\\,\\text{J} - 100\\,200\\,\\text{J}}{2933\\,\\text{J/K}} \\\\ &\\approx -26\\,{}^\\circ\\text{C} \\end{aligned}$$\n\nand answers that the mixture cools to $-26\\,{}^\\circ\\text{C}$. Where is the error?",
       "choices": [
         {
-          "text": "The assumption that all the ice melts is wrong: the water can give out only $25\\,140\\,\\text{J}$, but melting the ice needs $100\\,200\\,\\text{J}$. Some ice is left, and the temperature is $0\\,{}^\\circ\\text{C}$.",
+          "text": "The assumption that all the ice melts is wrong.",
           "correct": true,
-          "feedback": "Correct. A negative final result shows that the assumption does not hold. The water melts only $\\dfrac{25\\,140\\,\\text{J}}{334\\,000\\,\\text{J/kg}} \\approx 0.075\\,\\text{kg}$ of ice, so $0.225\\,\\text{kg}$ of ice is left and the temperature is $0\\,{}^\\circ\\text{C}$. You could have seen that the result was wrong even without calculating: the ice starts at $0\\,{}^\\circ\\text{C}$, so the mixture cannot cool below it."
+          "feedback": "Correct. A negative final result shows that the assumption does not hold. The water melts only $\\dfrac{25\\,140\\,\\text{J}}{334\\,000\\,\\text{J/kg}} \\approx 0.075\\,\\text{kg}$ of ice, so $0.225\\,\\text{kg}$ of ice is left and the temperature is $0\\,{}^\\circ\\text{C}$. You could have seen that the result was wrong even without calculating: the ice starts at $0\\,{}^\\circ\\text{C}$, so the mixture cannot cool below it. Here the water can give out only $25\\,140\\,\\text{J}$, but melting the ice needs $100\\,200\\,\\text{J}$."
         },
         {
           "text": "The latent heat of fusion should be added in the numerator with a plus sign, because the ice takes in energy.",
@@ -292,10 +292,6 @@
         {
           "text": "The temperatures should have been converted to kelvins before substituting.",
           "feedback": "The conversion would not help: in kelvins the answer would be just as impossible. You can substitute the temperatures in degrees Celsius when the formula has the temperature only once, as a change to $0\\,{}^\\circ\\text{C}$. The error is in the assumption that all the ice melts."
-        },
-        {
-          "text": "The mixture really can cool below $0\\,{}^\\circ\\text{C}$, because the ice is cold; there is no error in the calculation.",
-          "feedback": "The ice starts at $0\\,{}^\\circ\\text{C}$ and is not colder, so it cannot cool the mixture below $0\\,{}^\\circ\\text{C}$. Such a result is always a sign of a wrong assumption."
         }
       ],
       "optional": true
@@ -331,7 +327,7 @@
       "id": "harjoitukset",
       "stage": "sovella",
       "type": "exercises",
-      "text": "Practise at three levels. Level 1 exercises use one formula, in Level 2 exercises you solve for the final temperature or an unknown quantity, and Level 3 requires reasoning: does all the ice melt, or is some ice left?"
+      "text": "Practise at three levels. Level 1 exercises use one formula, in Level 2 exercises you solve for the final temperature or an unknown quantity, and Level 3 requires reasoning: does all the ice melt, or is some ice left? Use these values unless the exercise gives others: for water $c_\\text{w} = 4190\\,\\text{J/(kg}\\cdot\\text{K)}$, for ice $c_\\text{i} = 2100\\,\\text{J/(kg}\\cdot\\text{K)}$, and the specific latent heat of fusion of ice $s = 334\\,\\text{kJ/kg}$."
     },
     {
       "id": "tarkistus-1",

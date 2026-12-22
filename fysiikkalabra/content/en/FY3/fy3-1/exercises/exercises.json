@@ -172,9 +172,9 @@
     {
       "id": "fy3-1-L2-02",
       "level": 2,
-      "text": "The mass of a hen's egg is $60\\,\\text{g}$. What is its weight on Earth in newtons?",
-      "answer": 0.59,
-      "unit": "N",
+      "text": "The mass of a hen's egg is $60\\,\\text{g}$. How many eggs on the Moon ($g = 1.62\\,\\text{m/s}^2$) weigh as much as one egg on Earth?",
+      "answer": 6.1,
+      "unit": "",
       "tolerance": 0.02
     },
     {

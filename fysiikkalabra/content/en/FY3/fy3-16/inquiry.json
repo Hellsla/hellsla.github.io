@@ -244,17 +244,13 @@
           "feedback": "A weighted average gives the same result in kelvins and in degrees Celsius, because the scales differ only by a constant. The mistake is elsewhere: the calculation does not include the melting of the ice."
         },
         {
-          "text": "The calculation did not take the melting of the ice into account: the water can give out only $4190 \\cdot 0.60 \\cdot 25\\,\\text{J} \\approx 63\\,\\text{kJ}$, but melting all the ice would need $$\\begin{aligned} &334\\,\\text{kJ/kg} \\cdot 0.80\\,\\text{kg} \\\\ &\\approx 267\\,\\text{kJ} \\end{aligned}$$. The ice melts only partly, and the temperature is $0\\,{}^\\circ\\text{C}$.",
-          "feedback": "Correct. The water cools to $0\\,{}^\\circ\\text{C}$ and melts $63\\,\\text{kJ} / 334\\,\\text{kJ/kg} \\approx 0.19\\,\\text{kg}$ of ice. About $0.61\\,\\text{kg}$ of ice is left, and the temperature of the mixture is $0\\,{}^\\circ\\text{C}$.",
+          "text": "The calculation did not take the melting of the ice into account.",
+          "feedback": "Correct. The water cools to $0\\,{}^\\circ\\text{C}$ and melts $63\\,\\text{kJ} / 334\\,\\text{kJ/kg} \\approx 0.19\\,\\text{kg}$ of ice. About $0.61\\,\\text{kg}$ of ice is left, and the temperature of the mixture is $0\\,{}^\\circ\\text{C}$. Here the water can give out only $4190 \\cdot 0.60 \\cdot 25\\,\\text{J} \\approx 63\\,\\text{kJ}$, but melting all the ice would need $$\\begin{aligned} &334\\,\\text{kJ/kg} \\cdot 0.80\\,\\text{kg} \\\\ &\\approx 267\\,\\text{kJ} \\end{aligned}$$.",
           "correct": true
         },
         {
           "text": "The mass of the ice should be multiplied by the latent heat of fusion, but nothing needs to be done for the water.",
           "feedback": "For the water you have to calculate the energy given out, $cm\\Delta T$. This is the energy that the melting of the ice is compared with, so both energies are needed."
-        },
-        {
-          "text": "There is no error in the calculation, because the temperature of the mixture is always between the initial temperatures.",
-          "feedback": "The result is indeed between the initial temperatures, but a weighted average assumes that all the substance is liquid. Melting the ice needs energy that the 25-degree water here cannot supply."
         }
       ],
       "optional": true
@@ -289,7 +285,8 @@
     {
       "id": "tehtavat",
       "stage": "sovella",
-      "type": "exercises"
+      "type": "exercises",
+      "text": "Use these values unless the exercise gives others: for water $c_\\text{w} = 4190\\,\\text{J/(kg}\\cdot\\text{K)}$, the specific latent heat of fusion of ice $s = 334\\,\\text{kJ/kg}$ and the specific latent heat of vaporisation of water $r = 2260\\,\\text{kJ/kg}$."
     },
     {
       "id": "check-1",

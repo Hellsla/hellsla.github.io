@@ -255,17 +255,13 @@
           "feedback": "The conversion does not change the result: when 273.15 is added to every temperature, the same addition goes straight into the result, and you again get $6.6\\,{}^\\circ\\text{C}$. The error is in solving the equation."
         },
         {
-          "text": "She moved the terms with $T$ to the same side without changing the signs correctly. The correct solution is $$\\begin{aligned} T &= \\dfrac{c_1 m_1 T_1 + c_2 m_2 T_2}{c_1 m_1 + c_2 m_2} \\\\ &\\approx 30.0\\,{}^\\circ\\text{C} \\end{aligned}$$.",
+          "text": "She moved the terms with $T$ to the same side without changing the signs correctly.",
           "correct": true,
-          "feedback": "Correct. When the brackets are multiplied out, you get $$\\begin{aligned} &c_1 m_1 T_1 + c_2 m_2 T_2 \\\\ &= (c_1 m_1 + c_2 m_2)T \\end{aligned}$$: both terms have plus signs. The result could have been seen to be wrong even without algebra: $6.6\\,{}^\\circ\\text{C}$ is below both initial temperatures, and in an insulated container nothing can cool below the coldest part at the start."
+          "feedback": "Correct. When the brackets are multiplied out, you get $$\\begin{aligned} &c_1 m_1 T_1 + c_2 m_2 T_2 \\\\ &= (c_1 m_1 + c_2 m_2)T \\end{aligned}$$: both terms have plus signs. The result could have been seen to be wrong even without algebra: $6.6\\,{}^\\circ\\text{C}$ is below both initial temperatures, and in an insulated container nothing can cool below the coldest part at the start. The correct solution is $$\\begin{aligned} T &= \\dfrac{c_1 m_1 T_1 + c_2 m_2 T_2}{c_1 m_1 + c_2 m_2} \\\\ &\\approx 30.0\\,{}^\\circ\\text{C} \\end{aligned}$$."
         },
         {
           "text": "The equation of the quantities of heat is written wrongly: on the right it should be $(T_2 - T)$.",
           "feedback": "The original equation is correct: the cold water warms, so the heat it receives is $c_2 m_2 (T - T_2)$, and it is positive, like the left side. The error arises only when solving the equation."
-        },
-        {
-          "text": "There is no error in the calculation; the water cools, because the heat capacity of aluminium is small.",
-          "feedback": "The water is the colder party, so it can only warm. The final temperature must be between the initial temperatures $20\\,{}^\\circ\\text{C}$ and $100\\,{}^\\circ\\text{C}$; $6.6\\,{}^\\circ\\text{C}$ is an impossible result."
         }
       ],
       "optional": true
@@ -301,7 +297,7 @@
       "id": "harjoitukset",
       "stage": "sovella",
       "type": "exercises",
-      "text": "Practise on three levels. The exercises of level 1 use the formula $Q = cm\\Delta T$ directly, in the exercises of level 2 you solve the equilibrium temperature or another quantity, and level 3 requires reasoning."
+      "text": "Practise on three levels. The exercises of level 1 use the formula $Q = cm\\Delta T$ directly, in the exercises of level 2 you solve the equilibrium temperature or another quantity, and level 3 requires reasoning. Use these values unless the exercise gives others: specific heat capacities in $\\text{J/(kg}\\cdot\\text{K)}$: water $4190$, ice $2100$, aluminium $900$, sand $800$, iron and cast iron $450$, copper $385$."
     },
     {
       "id": "tarkistus-1",

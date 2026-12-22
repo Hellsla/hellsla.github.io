@@ -10,7 +10,7 @@ a["fy3-5-L1-01"] = 120 + 450                           # dough: Q = +120 J (warm
 a["fy3-5-L1-02"] = -8.4 + 0                            # coffee cools: Q = −8,4 kJ, W = 0 -> ΔU = −8,4 kJ
 a["fy3-5-L1-03"] = 350 + (-100)                        # balloon in sauna: Q = +350 J, expands W = −100 J -> ΔU = 250 J
 a["fy3-5-L1-04"] = -180 + (-320)                       # car engine power stroke: Q = −180 J, W = −320 J -> ΔU = −500 J
-a["fy3-5-L1-05"] = 15 + (-85)                          # tyre valve: Q = +15 J, air expands W = −85 J -> ΔU = −70 J
+a["fy3-5-L1-05"] = -70 - (-85)                         # tyre valve: ΔU = −70 J, air expands W = −85 J -> Q = ΔU − W = +15 J
 # Level 2: two steps, one conversion or one rearrangement
 W_comp = 0.20 * (200 + 400) / 2                        # figure fy3-5/piston-force: (0; 200 N) to (0,20 m; 400 N), W = area = s·(F₁+F₂)/2 = 60 J (on the air, positive)
 a["fy3-5-L2-01"] = 45 - W_comp                         # Q = ΔU − W = 45 J − 60 J = −15 J (heat leaves the air)

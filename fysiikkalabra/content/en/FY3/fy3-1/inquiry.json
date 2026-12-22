@@ -278,9 +278,9 @@
       "prompt": "A student calculates the weight of a $500\\,\\text{g}$ bag of flour on Earth like this: $$\\begin{aligned} G &= mg \\\\ &= 500 \\cdot 9.81\\,\\text{m/s}^2 \\\\ &= 4905\\,\\text{N} \\end{aligned}$$. Where is the error?",
       "choices": [
         {
-          "text": "The mass must be converted to kilograms: $$\\begin{aligned} G &= 0.500\\,\\text{kg} \\cdot 9.81\\,\\text{m/s}^2 \\\\ &\\approx 4.91\\,\\text{N} \\end{aligned}$$.",
+          "text": "The mass must be converted to kilograms.",
           "correct": true,
-          "feedback": "Correct. The weight comes out in newtons only when the mass is in kilograms, because $1\\,\\text{N} = 1\\,\\text{kg}\\cdot\\text{m/s}^2$. The reasonableness check says the same: the weight of a half-kilo bag is about $5\\,\\text{N}$, not almost $5000\\,\\text{N}$."
+          "feedback": "Correct. The weight comes out in newtons only when the mass is in kilograms, because $1\\,\\text{N} = 1\\,\\text{kg}\\cdot\\text{m/s}^2$. The reasonableness check says the same: the weight of a half-kilo bag is about $5\\,\\text{N}$, not almost $5000\\,\\text{N}$. Here $G = 0.500\\,\\text{kg} \\cdot 9.81\\,\\text{m/s}^2 \\approx 4.91\\,\\text{N}$."
         },
         {
           "text": "The weight should be given in kilograms, so the answer is $500\\,\\text{g}$.",
@@ -289,10 +289,6 @@
         {
           "text": "The acceleration of free fall should be $1.62\\,\\text{m/s}^2$.",
           "feedback": "The value $1.62\\,\\text{m/s}^2$ applies to the Moon. The bag of flour is weighed on Earth, so $g = 9.81\\,\\text{m/s}^2$ is correct. The error is in the unit of mass."
-        },
-        {
-          "text": "There is no error in the calculation.",
-          "feedback": "Check the order of magnitude: the weight of one kilogram on Earth is about $10\\,\\text{N}$, so $500\\,\\text{g}$ cannot weigh almost $5000\\,\\text{N}$. The mass was substituted in grams, although the formula needs kilograms."
         }
       ],
       "optional": true
