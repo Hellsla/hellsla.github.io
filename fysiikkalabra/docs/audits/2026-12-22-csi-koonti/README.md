@@ -1,0 +1,65 @@
+# CSI-koonti (#1740): kuvat ja tekstit opettajalle, 22.12.2026
+
+## Mitä kävijä näkee osoitteessa ruukkilab.fi/CSI heti yhdistämisen jälkeen
+Kurssin otsikon, iskulauseen, lukiokohtaisuuden ja "Pilotti"-huomautuksen sekä kuvauksen; ei yhtään lukua, tehtävää eikä linkkiä Tutkintakansioon (etusivulle tulee CSI-laatta).
+
+## Kuvat (390 ja 1280 px leveys, tarkkuus 2x)
+Harmaa viiva kuvan sisällä tarkoittaa, että kaksi kohtaa samalta sivulta on liitetty yhteen (ilmoitusrivi on sivun yläosassa).
+
+| Tiedostot | Tila |
+|---|---|
+| `sivu-01-kurssisivu-390*.webp`, `sivu-01-kurssisivu-1280*.webp` | CSI-kurssisivu (teema) |
+| `sivu-02-etusivu-laatta-390*.webp`, `sivu-02-etusivu-laatta-1280*.webp` | etusivun laatta |
+| `kansio-01-alku-390*.webp`, `kansio-01-alku-1280*.webp` | sivu avattuna |
+| `kansio-02-rikospaikka-390*.webp`, `kansio-02-rikospaikka-1280*.webp` | rikospaikka |
+| `kansio-03-merkinta-valittu-390*.webp`, `kansio-03-merkinta-valittu-1280*.webp` | kartan merkintä valittu ja korostunut kortti |
+| `kansio-04-todisteet-390*.webp`, `kansio-04-todisteet-1280*.webp` | todisteluettelo (useassa osassa) |
+| `kansio-05-taulu-tyhja-390*.webp`, `kansio-05-taulu-tyhja-1280*.webp` | tutkintataulu tyhjänä |
+| `kansio-06-rivi-lisatty-390*.webp`, `kansio-06-rivi-lisatty-1280*.webp` | rivi lisätty |
+| `kansio-07-rivi-taytetty-390*.webp`, `kansio-07-rivi-taytetty-1280*.webp` | rivi täytettynä |
+| `kansio-08-rivin-poiston-vahvistus-390*.webp`, `kansio-08-rivin-poiston-vahvistus-1280*.webp` | rivin poiston vahvistus |
+| `kansio-09-rivi-poistettu-390*.webp`, `kansio-09-rivi-poistettu-1280*.webp` | rivi poistettu |
+| `kansio-10-paivakirja-tyhja-390*.webp`, `kansio-10-paivakirja-tyhja-1280*.webp` | päiväkirja tyhjänä |
+| `kansio-11-merkinta-puuttuu-390*.webp`, `kansio-11-merkinta-puuttuu-1280*.webp` | tyhjän merkinnän virhe |
+| `kansio-12-merkinta-lisatty-390*.webp`, `kansio-12-merkinta-lisatty-1280*.webp` | merkintä lisätty |
+| `kansio-13-merkinnan-poiston-vahvistus-390*.webp`, `kansio-13-merkinnan-poiston-vahvistus-1280*.webp` | merkinnän poiston vahvistus |
+| `kansio-14-merkinta-poistettu-390*.webp`, `kansio-14-merkinta-poistettu-1280*.webp` | merkintä poistettu |
+| `kansio-15-vie-ja-tuo-390*.webp`, `kansio-15-vie-ja-tuo-1280*.webp` | vie ja tuo |
+| `kansio-16-viety-390*.webp`, `kansio-16-viety-1280*.webp` | viety tiedostoksi |
+| `kansio-17-tuonnin-esikatselu-390*.webp`, `kansio-17-tuonnin-esikatselu-1280*.webp` | tuonnin esikatselu |
+| `kansio-18-tuonti-peruttu-390*.webp`, `kansio-18-tuonti-peruttu-1280*.webp` | tuonti peruttu |
+| `kansio-19-tuonti-yhdistetty-390*.webp`, `kansio-19-tuonti-yhdistetty-1280*.webp` | tuonti yhdistetty |
+| `kansio-20-virhe-ei-json-390*.webp`, `kansio-20-virhe-ei-json-1280*.webp` | virhe: ei JSON |
+| `kansio-21-virhe-vieras-tiedosto-390*.webp`, `kansio-21-virhe-vieras-tiedosto-1280*.webp` | virhe: vieras tiedosto |
+| `kansio-22-virhe-versio-390*.webp`, `kansio-22-virhe-versio-1280*.webp` | virhe: versio |
+| `kansio-23-virhe-liian-suuri-390*.webp`, `kansio-23-virhe-liian-suuri-1280*.webp` | virhe: liian suuri |
+| `kansio-24-tyhjennyksen-vahvistus-390*.webp`, `kansio-24-tyhjennyksen-vahvistus-1280*.webp` | tyhjennyksen vahvistus |
+| `kansio-25-tyhjennetty-390*.webp`, `kansio-25-tyhjennetty-1280*.webp` | tyhjennetty |
+| `kansio-26-tallennus-estetty-390*.webp`, `kansio-26-tallennus-estetty-1280*.webp` | tallennus estetty selaimessa |
+| `kansio-27-ei-javascriptia-390*.webp`, `kansio-27-ei-javascriptia-1280*.webp` | JavaScript pois (vain ilmoitus) |
+
+Ei kuvattu: rivien ja merkintöjen enimmäismäärän ilmoitukset sekä "Tiedostoa ei voitu lukea."
+
+## Havainto
+Tutkintakansion ilmoitusrivi ("Rivi lisätty", tuontivirheet ym.) on sivun yläosassa eikä seuraa vieritystä, joten alempana toimiva ei näe sitä. Ruudunlukija saa sen. Ei korjattu tässä PR:ssä.
+
+## Kuvamittarin tekstit, jotka eivät ole B 435:n luettelossa
+Ne eivät näy millään sivulla ennen kuin simulaatio upotetaan. Hyväksytty muoto oli "Osoita mitattavan matkan alku- ja loppupiste."; koodissa se on kaksi riviä (`seuraava_alku`, `seuraava_loppu`).
+
+| Avain | fi | en | fi-easy |
+|---|---|---|---|
+| `kopioitu` | Taulukko kopioitu (TSV). | Table copied (TSV). | Taulukko kopioitu (TSV). |
+| `canvas_selite` | Kuva. Osoita pisteet: nuolinäppäimet siirtävät viimeistä pistettä, askelpalautin kumoaa. | Picture. Point at the places: arrow keys move the last point, backspace undoes. | Kuva. Osoita pisteet: nuolinäppäimet siirtävät viimeistä pistettä, askelpalautin kumoaa. |
+| `ei_kuvaa` | Avaa oma kuva. | Open your own picture. | Avaa oma kuva. |
+| `tunnettu_pitkaa` | Anna kalibrointipisteiden tunnettu pituus (yli 0) ja osoita pisteet eri kohdista. | Enter the known length (over 0) of the calibration points and point at different places. | Anna kalibrointipisteiden tunnettu pituus (yli 0) ja osoita pisteet eri kohdista. |
+| `seuraava_alku` | Osoita mitattavan matkan alkupiste. | Point at the start of the distance to measure. | Osoita mitattavan matkan alkupiste. |
+| `seuraava_loppu` | Osoita mitattavan matkan loppupiste. | Point at the end of the distance to measure. | Osoita mitattavan matkan loppupiste. |
+| `rivi_nimi` | Mittaus | Measurement | Mittaus |
+| `rivi_aine` | aine | substance | aine |
+| `rivi_rintama` | liuotinrintama | solvent front | liuotinrintama |
+| `rf_yli` | Rf yli 1: tarkista pisteiden järjestys | Rf over 1: check the order of the points | Rf yli 1: tarkista pisteiden järjestys |
+| `virhe_kuva` | Kuvaa ei voi avata. | The picture cannot be opened. | Kuvaa ei voi avata. |
+| `siirra_vas` | Siirrä viimeistä pistettä vasemmalle | Move the last point left | Siirrä viimeistä pistettä vasemmalle |
+| `siirra_ylos` | Siirrä viimeistä pistettä ylös | Move the last point up | Siirrä viimeistä pistettä ylös |
+| `siirra_alas` | Siirrä viimeistä pistettä alas | Move the last point down | Siirrä viimeistä pistettä alas |
+| `siirra_oik` | Siirrä viimeistä pistettä oikealle | Move the last point right | Siirrä viimeistä pistettä oikealle |
