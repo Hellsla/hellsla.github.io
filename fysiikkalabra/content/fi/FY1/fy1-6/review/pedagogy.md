@@ -1,23 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: bfd8edee0198af73
+CONTENT-HASH: 8133c2d74cbb88d9
 
 ## Blocking
 None.
 
 ## Polish
-- Koe 1 and Koe 2 (vacuum) only compute v = g t, and the dashed v = g t line is already drawn in the sim, so the student cannot see a deviation from the prediction. The lesson admits this (model answer, feedback of exp-2); Koe 3 (air) is the one where the result emerges. Consider a prediction before Koe 3 (heavy vs light in air), which is the only experiment that can really refute a belief ("raskas putoaa nopeammin" holds in air).
-- The hook already tells that hammer and feather landed together on the Moon; the question then asks something wider. Acceptable, but the Moon result could stay unsaid until pred-2.
-- Koe 1 asks for dv/dt from two rows (9,81 and 29,4, answer 9,81, tolerance 0,02) while its own solution writes 9,8; a student reading 29,4 and 9,81 gets 9,795, which is inside the tolerance only barely. Widen to 0,05.
-- The air-resistance sentence ("hidastaa sitä enemmän, mitä pienempi massa") is correct only with equal size and speed; it is stated, but Ydinajatus could use "paino" vs "ilmanvastus" later in FY2. Fine for FY1.
-- Pred-1 gives the first value (10 m/s at 1 s); good scaffold, no change needed.
+- inquiry.json:185/250 — no experiment is `"core": true`, so at 390 px only Koe 1 is in view; the mass experiments (slot goal), which pred-2 waits for, and the conclusion are under "Lisää tutkittavaa". — Mark `exp-3` (air, where the result emerges) or `exp-2` as core.
+- inquiry.json:357 — "arvoja, en mittauksia" is ungrammatical, and the prompt does not ask about it. — "Sanon, että luvut ovat simulaation mallin arvoja, eivät mittauksia." and add "Kerro myös, mistä luvut ovat peräisin." to the prompt.
+- assets/sims/fy1/fy1-6/sim.js — in vacuum the B series covers A completely, so the graph shows one line although the legend names two. — Draw A wider or B dashed so the overlap is visible.
+- inquiry.json (hook) and lesson.md (Miksi) — the simultaneous Moon landing largely answers pred-2 before commitment; the student still has to transfer it to 1 kg vs 8 kg, so acceptable.
 
 ## Checked
-- Goals: v = g t as a linear (t,v) model (Ydinajatus, Kaava, vt-graph, slope reading in exp-1 and the optional noisy-data task "Kuulan nopeus kuvista") and mass experiment (exp-2, exp-3). Both covered.
-- Prerequisite: retrieval item on s/t in the hammer situation; feedback repairs each wrong operation; prior links to fy1-5 and the graph chapter.
-- Predictions: two, justify on, revealed after min 3 rows; each wrong option's feedback repairs its misconception (constant speed, slowing, growing increments, mass effect) and names the table, not the answer ahead of commitment.
-- Variable control: exp-1 varies t, locks air and masses; exp-2 varies mB; exp-3 varies mB in air with equal size (stated). Good.
-- Theory comes after the investigation; the conclusion `explain` has observable criteria, model-value wording and correct caution that tables are model values.
-- Worked example staged in seven steps, symbolic first, km/h conversion explained, plausibility check by the graph.
-- Etsi virhe, siirto (other planet, three hints, real mistake values), three checks with misconception-based distractors, check-1 uses figures (captures legible at 390 px), explain criteria match the prompt; exit ticket (Moon g) transfers and has a model answer.
-- Page: sim captures at 390 and 1280 px: picture, controls and key values visible, text behind Käyttöohje / Mallin oletukset / Laskennan selitys; experiments beside the sim at 1280; one reading column. Finnish terms match the glossary. Workload about an hour with the optional items skipped.
-- Exercises carried over (teacher-figure) and not re-judged.
+- Slot goals: v = gt as a linear (t,v) model (formula section, graph with slope, Koe 1, optional noisy data) and falling bodies of different mass (Koe 2, Koe 3).
+- Prerequisite retrieval on s/t fits the phenomenon; each wrong option's feedback names its error.
+- Predictions precede evidence; option feedback repairs the misconception from the table.
+- Variable control: air and masses locked in Koe 1; only m_B varies in Koe 2 and 3. Koe 3 values emerge from the drag model and can refute "mass never matters"; vacuum results are labelled model values.
+- Figures sit beside their paragraphs at 1280 px and are legible at 390 px.
+- Worked example staged in seven steps, symbolic first, conversion explained, plausibility check.
+- Simulation at 390 px: controls and readout readable, explanations in closed boxes, locked parameters marked.
+- Checks use misconception-based distractors; graph options have text equivalents; exit ticket tests v = gt with another g.
+- Finnish and glossary terms otherwise consistent; workload fits one lesson.
