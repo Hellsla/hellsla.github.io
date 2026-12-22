@@ -53,16 +53,33 @@ Tallennetta ei muuteta: `itsearvio:<luku>` vain luetaan, historiaa ei käytetä 
 
 ## 5. PR-jako
 1. **Data ja tarkistus** (jaettu, yksin): `kertaus/tavoite-yhteydet.json` FY1, skripti, testi, `ci_scope.py`. Ei näkyvää muutosta.
-2. **Väitteiden korjaus** (`itsearvio/fi.json`, `en.json`; B): neljä kohtaa (`KARTTA.md`). Avaimet `tavoite-n` säilyvät.
+2. **Väitteiden korjaus** (`itsearvio/fi.json`, `en.json`; B): neljä kohtaa (kohta 6). Avaimet `tavoite-n` säilyvät.
 3. **Suositus** (86.12; jaettu, yksin; B teksteille): `inquiry.py`, `inquiry.js`, `site.css`, `lang/`; testit: 5 tasoa × FY1, vanha tallenne, 360 px, fi/en/fi-easy.
 4. **Puutteiden täyttö** (sisältö, `/exercises` ja `/rutiinit`, voi tulla milloin vain): fy1-1 tavoitteet 1 ja 3, fy1-5 tavoite 3, fy1-6 $v = g\,t$ -rutiinivariantti, fy1-4 tavoite 3.
 5. FY2–FY8 kurssi kerrallaan: vain data ja sen katselmointi.
 
-## 6. Avoimet päätökset
+## 6. Väitteiden uudet lauseet (ehdotus, ei hyväksytty)
+
+| Kohta | Kieli | Nykyinen | Ehdotettu |
+|---|---|---|---|
+| fy1-1 t1 | fi | Osaan kuvata aineen rakenteen molekyyleistä kvarkkeihin. | Osaan kuvata aineen rakenteen ja Maan paikan maailmankaikkeudessa. |
+| | en | I can describe the structure of matter from molecules to quarks. | I can describe the structure of matter and Earth's place in the universe. |
+| fy1-3 t3 | fi | Pystyn arvioimaan, onko mittaus toistettava ja oikea. | Osaan korjata systemaattisen virheen ja arvioida, onko mittaus toistettava ja oikea. |
+| | en | I can judge whether a measurement is repeatable and correct. | I can correct a systematic error and judge if a result is repeatable and accurate. |
+| fy1-5 t3 | fi | Erotan matkan ja paikan toisistaan. | Osaan selittää, milloin matka tai paikka on suoraan verrannollinen aikaan. |
+| | en | I can tell distance and position apart. | I can explain when distance or position is proportional to time. |
+| fy1-7 t3 | fi | Pystyn tunnistamaan aineen sen mitatusta tiheydestä. | Pystyn määrittämään tiheyden mittauksista ja tunnistamaan aineen. |
+| | en | I can identify a substance from its measured density. | I can determine a density from measurements and identify the substance. |
+
+fy1-5 t3:n uusi lause jättää pois ”erotan matkan ja paikan”; ero sisältyy siihen vain välillisesti. Selkosuomi käyttää fi-lauseita.
+
+**en verrattuna fi-väitteisiin (24 riviä).** Merkitys vastaa 23 rivillä. Ero: fy1-3 t3, jossa ”oikea” on käännetty ”correct”; luvun englanninkielinen tavoite käyttää sanaa ”accurate” (korjattu yllä). Samat neljä poikkeamaa tavoitteista ovat molemmissa kielissä. Lievemmin suppeampia kuin tavoite ovat lisäksi fy1-3 t1 (virhelähteet puuttuvat) ja fy1-8 t3 (pöytäkirja puuttuu); niille ei ehdoteta muutosta.
+
+## 7. Avoimet päätökset
 
 | # | Kysymys | Suositus |
 |---|---|---|
-| 1 | Korjataanko neljä väitettä vastaamaan tavoitteita? fy1-5 tavoite 3 mittaa nyt eri asiaa. | Kyllä, ennen PR 3:a. Jo tallennettu fy1-5:n arvio jää koskemaan uutta väitettä; hyväksytään. |
+| 1 | Korjataanko neljä väitettä kohdan 6 lauseilla? fy1-5 tavoite 3 mittaa nyt eri asiaa. | Kyllä, ennen PR 3:a. Jo tallennettu fy1-5:n arvio jää koskemaan uutta väitettä; hyväksytään. |
 | 2 | Tavoitteet ilman tehtävää: odotetaanko täyttöä? | Ei. Julkaistaan varapolulla, täyttö PR 4:ssä. |
 | 3 | Onko Esimerkkikoe suosituskohde? | Ei: koe säilyy omana harjoituksenaan. |
 | 4 | Näytetäänkö rutiini toisena linkkinä (`c`, `d`)? | Kyllä, kun tavoitteella on kortti. |

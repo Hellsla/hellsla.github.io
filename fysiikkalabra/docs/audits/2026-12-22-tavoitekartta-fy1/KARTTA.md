@@ -286,7 +286,7 @@ Opiskelija arvioi väitettä, mutta suositus rakentuu tavoitteen mukaan. Näiss�
 | fy1-5 tavoite-3 | tavoite: milloin matka tai paikka on suoraan verrannollinen aikaan; väite: ”Erotan matkan ja paikan toisistaan.” |
 | fy1-7 tavoite-3 | väitteestä puuttuu tiheyden määrittäminen mittaustuloksista |
 
-Englanninkieliset väitteet: jokaisella FY1-luvulla kolme (määrä täsmää); sisältöä ei ole verrattu rivi riviltä. Selkosuomi käyttää suomenkielisiä väitteitä.
+Englanninkieliset väitteet on verrattu suomenkielisiin rivi riviltä (`SUUNNITELMA.md` kohta 6): ainoa merkitysero on fy1-3 tavoite-3 (”correct”, kun ”accurate”). Selkosuomi käyttää suomenkielisiä väitteitä.
 
 ## Tehtävät ilman tavoitetta
 
