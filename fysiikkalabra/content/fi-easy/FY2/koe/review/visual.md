@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 2f508c7710b8347d
+CONTENT-HASH: 8078a7a84b1e0a43
 
 ## Blocking
 
@@ -11,6 +11,7 @@ CONTENT-HASH: 2f508c7710b8347d
 - [Minor] solutions.md fy2-k5 d Mallivastaus (line 310) — the last sentence repeats the life-cycle list just given ("valmistus ... rakentaminen") — drop it or turn it into one example.
 
 ## Checked
+- Delta (task 88.4b, B 535): git diff origin/main and HEAD show only fy2-k6 d Vastaus ("vaihtelee voimakkaasti vuorokauden aikana") and the fy2-k5 b rubric ("Osa lämmöstä karkaa ..."); no numbers, units or LaTeX changed; no other mention contradicts them (k5 solution line 289 already says "Osa lämmöstä"); practice.py check FY2/koe OK.
 - Round 2: re-ran the fragment comparison against the Finnish exam (tasks.json and solutions.md, 421 lines): no differences. The three changed passages (k1 e hukkalämpö definition in line 97, k1 j efektiivinen säteilylämpötila in line 31, k5 d "koko elinkaaren ajalta") read as plain, correct Selkeä suomi, and the explanation comes at the first use.
 - tasks.json: every `$…$` fragment in every text, choice and part is identical to the approved Finnish exam (script walk, no differences). The keys and the list lengths match.
 - solutions.md: line count 421 and headings are identical to the Finnish file. Every `$…$` fragment on every line is identical, so there are no changes to numbers, units, `\cdot`, decimal commas or colon division.
