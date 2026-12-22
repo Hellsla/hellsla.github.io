@@ -7,7 +7,7 @@ Each project page says how to run its project and lists everything under “What
 Project | You need | Fallback
 
 - A1 Keep the habitat warm | Identical cups with lids, layer materials, a thermometer for liquids, a measuring jug, a ruler, a timer, a tray | A temperature sensor made for use in liquids
-- A2 A greenhouse that looks after itself | A clear box, a micro:bit V2 or an Arduino, temperature and light sensors that can sit inside the box, a fan (an LED tests only the program) | A thermometer and a paper log sheet: temperature only, and no rule is tested
+- A2 A greenhouse that looks after itself | A clear box, a micro:bit V2 or an Arduino, temperature and light sensors that can sit inside the box, a fan and a driver for it (an LED tests only the program) | A thermometer and a paper log sheet: temperature only, and no rule is tested
 - A3 Power for a Mars settlement | A small solar cell, a small load resistor (a few ohms), a voltmeter or an Arduino, a lamp, a stand with an angle scale | A light-dependent resistor on the stand: it shows only whether the light gets stronger or weaker with angle, not how much, and not the electric power
 - B1 Send a sensor up the hill | An air-pressure sensor that resolves $0.1\,\text{hPa}$ or finer, a way to log it, a tape measure, a stairwell or a hill, a teacher or an adult with each group | A phone with a barometer that shows $0.1\,\text{hPa}$ or finer, or ready data marked as not the team’s own measurement, which cannot show what the team’s sensor detects
 - B2 Finland and Florida from space | A computer with a browser, a network connection, a spreadsheet | A data set downloaded beforehand

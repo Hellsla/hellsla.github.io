@@ -52,3 +52,52 @@ None. The changed cells introduce no error and no contradiction with the project
 - B1: 0.1 hPa against about 1.2 hPa for 10 m; same requirement as the page.
 - C2: missed cells for the random route on paper; the page says the same.
 - Not checked: the new screenshots, makers' data sheets; no device was tested.
+
+
+# Teacher guide
+
+VERDICT: FAIL
+
+## Blocking
+
+1. **A2, how the fan is switched (B).** The A2 row lists a board and a fan, and "Notes on the tools" mentions a motor driver only for C1 and C3. This reads as if the board can run the fan by itself. That holds only for a fan that takes no more than an output pin can give. The project page's own example fan takes 0.10 A; a pin on an Arduino Uno or a micro:bit is made for far less (tens of mA at most). The fan would then not run properly, or the board could be damaged, and Run 2 would fail. The project page does not say it either. Suggested, in the A2 note: "a fan usually needs more current than an output pin can give, so it needs a driver or transistor stage and a suitable supply **[check your fan and board]**". Add A2 to Open 2, which now names only A3, C1 and C3, and ask there who checks the fan circuit.
+
+## Polish
+
+- A2, built-in temperature: the page keeps the board outside a hot box, so the built-in reading would also be taken in the wrong place. Suggested addition: "and the board stays outside the box, so use a separate sensor".
+- A2, time: the project needs two runs, so two days, or two identical boxes on the same day. The guide speaks of one run.
+- A3: say that U is the voltage across the load resistor.
+
+## Checked
+
+- All 12 rows against the project pages a1–d3 and `laatikon-teksti.md`: "You need" and "Fallback" agree with the box; "How to run it" agrees with each page's measured and changed variable.
+- A3: 5.00 V / 1023 = 4.89 mV per step, 4 % of 0.12 V and 8 % in power, so "about 5 mV" and "coarse" are right. The LDR statement is right.
+- B1: 1.2 · 9.81 · 10 = 118 Pa ≈ 1.2 hPa, so 0.1 hPa is a sound requirement.
+- Lessons 7, 8 and 9 are Build, Test and Data Lab, 75 min.
+- Safety: no own instructions; the A1 water question is left open; no drone is flown.
+- Not checked: the **[check]** claims and the pin limits against makers' data sheets; no device was tested.
+
+# Teacher guide, Delta 2
+
+VERDICT: PASS
+
+## Blocking finding of the previous review
+
+1. **A2, how the fan is switched: resolved.** The A2 note says that a fan usually needs more current than an output pin can give, so it needs a driver or a transistor stage and a suitable supply. The A2 row and the box list "a fan and a driver for it", and open question 2 now covers A2 and the fan circuit.
+
+## Blocking
+
+None. The changed text introduces no physics error.
+
+## Polish
+
+- A2: the box and the guide say that the project page lists everything under "What you need", but page a2 lists only "a small fan", with no driver or supply. The page is outside this delta. Suggested there: "a small fan with a driver".
+- README, last line: "Laatikon teksti on uudempi kuin yllä oleva oppaan taulukko" is out of date, as the two tables are now the same. Remove it.
+
+## Checked
+
+- "You need" and "Fallback" of all 12 rows, compared by script: README and `laatikon-teksti.md` are the same. The box's A2 cell in jakso.json has the new wording.
+- The three earlier polish points are taken in: separate sensor with the board outside a hot box, two runs on two days or in two boxes, and U across the load resistor. All agree with pages a2 and a3.
+- "Prepare before Lesson 7" against pages a1, b2, b3 and d1: materials, one quantity and a short period, size limit and largest load, a few hundred readings with at least 10 faults.
+- A1: at most 50 °C and paper towels, as on the page. A3: about 5 mV per step still right.
+- Not checked: the new screenshots, the **[check]** claims against makers' pages; no device was tested.

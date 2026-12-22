@@ -1148,7 +1148,7 @@
                 ],
                 [
                   "A2 A greenhouse that looks after itself",
-                  "A clear box, a micro:bit V2 or an Arduino, temperature and light sensors that can sit inside the box, a fan (an LED tests only the program)",
+                  "A clear box, a micro:bit V2 or an Arduino, temperature and light sensors that can sit inside the box, a fan and a driver for it (an LED tests only the program)",
                   "A thermometer and a paper log sheet: temperature only, and no rule is tested"
                 ],
                 [

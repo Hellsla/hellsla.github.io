@@ -40,3 +40,34 @@ CONTENT-HASH: 6520338a33f939cc
 
 ### Scores
 illustrations n/a · typography 5 · English 4 · accessibility 4
+
+## Teacher guide
+FAIL (editorial review of README.md; Markdown, no captures)
+
+### Blocking
+- [Major] README.md "For every project", bullet 1: it says the student page gives the question, steps and safety box and that "This guide adds only the tools and a fallback". The project pages already list everything under "What you need" (as laatikon-teksti.md says), and the guide's "You need" column is only a summary. A teacher could prepare from the table and miss items. Fix: "Each project page gives the research question, the steps, a safety box and the full list under “What you need”. This guide sums up the main equipment, gives a fallback and adds notes for the teacher."
+
+### Polish
+- [Minor] "For every project": "group" here, "team" in the box and in the table's "the team’s own". Use "team" throughout (also under Notes and Open 3).
+- [Minor] Notes, A1: "see Open 1" reads oddly; write "see open question 1 below". The legend's "**Open**" mark is otherwise unused.
+- [Minor] Notes: "An LDR’s resistance" uses an undefined abbreviation; write "A light-dependent resistor’s resistance".
+- [Minor] "Sensor note": the [check] marks also cover the data portal and the kits, not only sensors. Retitle "Unverified claims".
+- [Minor] "For every project", bullet 2: "the program template" is not a name found in the project texts; write "the set-up and the program", as the box does.
+
+### Checked
+- README.md read in full against laatikon-teksti.md: the twelve "You need" and "Fallback" cells agree; no-drone line consistent. British English is otherwise clear; the Finnish final section is understandable.
+- "What you need" confirmed present in jaksot/transatlantic/jakso.json. Physics and technical claims not judged.
+
+## Teacher guide, Delta 2
+PASS (editorial delta of README.md; box A2 cell checked in captures)
+
+### Blocking
+- None. The Major is resolved: “For every project” now says each project page has the full list under “What you need” and the guide sums up the main equipment. The box's new A2 wording, “a fan and a driver for it”, shows correctly in box-open-390.png and box-open-1280.png, with no clipping or overflow.
+
+### Polish
+- [Minor] README.md: “group” and “team” are still mixed (fourth bullet of “For every project”, the B1 cell, the B2 note, open question 3) — use “team”; a change in the B1 cell belongs in the box too.
+- [Minor] README.md “Laatikko sivulla”: “tekstiä ja ulkoasua ei ole” can read as “there is no text”, and the closing sentence says the box text is newer than the guide’s table, though the two tables now agree — write “tekstiä ja ulkoasua ei ole vielä hyväksytty” and delete that sentence.
+
+### Checked
+- README.md read; its table compared by script with laatikon-teksti.md (all 12 rows agree).
+- box-open-390.png and box-open-1280.png opened. The earlier Minors on open question 1, the LDR wording, “Unverified claims” and “program template” are fixed.
