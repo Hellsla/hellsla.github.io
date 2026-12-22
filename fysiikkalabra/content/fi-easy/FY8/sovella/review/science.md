@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8628690bd6026634
+CONTENT-HASH: db8cd1c1b88c5963
 
 ## Blocking
 
@@ -9,6 +9,7 @@ CONTENT-HASH: 8628690bd6026634
 - s3 b `graph_fit` and `graph_read` and s4 c `equation` details are still in the third person ("Piirtää", "Lukee", "Ratkaisee").
 
 ## Checked
+- Round 5 judged only commit dd6763ee. The reworded s5 a answer says the same as before, and $3.7\,\%$ is right (recomputed 3.67 %). The shortened quotation in s1 still names a single tick, s1 a tick 1.
 - Round 4 judged only s3 b tick 4 (commit acad6c87). **The net-rate finding is fixed:** the tick now says net count rates, and the ratio at 2.0 and 20 cm gives $d \approx 1.27\,\text{cm}$, inside the accepted range.
 - Round 3 judged only commit 7c942cdc. s1 a tick 1 is right: the level gaps 2.22 and 1.97 eV give 559 and 629 nm. s3 b tick 4 now covers both accepted methods. The naming sentences match the new ticks.
 - The earlier MEANING findings (s1 c, s2 c, s4 b, s4 c, s5 d) are fixed: these ticks now say the same as fi, as do s1 b and s1 d.

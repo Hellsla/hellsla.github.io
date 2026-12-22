@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8628690bd6026634
+CONTENT-HASH: db8cd1c1b88c5963
 
 ## Blocking
 None.
@@ -17,3 +17,4 @@ Delta review of the rubric change (self-assessment ticks) in the Sovella set onl
 - s3 d accepted-method sentence names only the calculation tick, which fits.
 - The fi-easy ticks now match fi: "virittävässä törmäyksessä" (the earlier Blocking), photon energy as a level difference, the long half-life, neutron to proton, "eikä riitä" and "esteistä" are restored.
 - Commit acad6c87: s3 b tick 4 now says net count rates, which is right (the gross rates would give d of about 1,8 cm instead of 1,3 cm).
+- Commit dd6763ee: the reworded first sentence of the s5 a answer is clear with the same content, and the shortened tick-name quotation still identifies its tick.

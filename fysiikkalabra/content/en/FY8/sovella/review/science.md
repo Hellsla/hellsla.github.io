@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: b5be6e4b8e56caf5
+CONTENT-HASH: d69ff75f5ef2f1f3
 
 ## Blocking
 
 ## Polish
 - s3 b tick 4 detail still describes only the fitted line. Add the ratio of two distant points, which the tick now accepts.
 - Sentences that name a less fitting tick: s1 $hc = 1240\,\text{eV}\cdot\text{nm}$ (the unit tick fits, since its detail otherwise expects joules); s4 c $135$–$140\,\text{s}$ (add the unit and rounding tick); s5 a $3.7\,\%$ (add the rounding tick).
+- s5 a answer: "uranium-235 $2.0$ billion years ago" puts two numbers side by side; a comma after "uranium-235" separates them.
 
 ## Checked
+- Round 5 judged only commit dd6763ee. The reworded s5 a answer says the same as before, and $3.7\,\%$ is right (recomputed 3.67 %).
 - Round 4 judged only s3 b tick 4 (commit acad6c87). **The net-rate finding is fixed:** the tick now says net count rates, and the ratio at 2.0 and 20 cm gives $d \approx 1.27\,\text{cm}$, inside the accepted range.
 - Round 3 judged only commit 7c942cdc. s1 a tick 1 is right: the level gaps 2.22 and 1.97 eV give 559 and 629 nm. s3 b tick 4 now covers both accepted methods. The naming sentences match the new ticks.
 - Round 2 judged only the fixes. **The s3 d finding is fixed:** the dose-rate sentence now names only the calculation tick, which $0.27\,\mu\text{Sv/h}$ satisfies.

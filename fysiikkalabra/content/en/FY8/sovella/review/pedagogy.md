@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b5be6e4b8e56caf5
+CONTENT-HASH: d69ff75f5ef2f1f3
 
 ## Blocking
 None.
@@ -16,3 +16,4 @@ Delta review of the rubric change (self-assessment ticks) in the Sovella set onl
 - s3 d accepted-method sentence names only the calculation tick, which fits.
 - The s5 a detail wording is clear and matches the solution.
 - Commit acad6c87: s3 b tick 4 now says net count rates, which is right (the gross rates would give d of about 1,8 cm instead of 1,3 cm).
+- Commit dd6763ee: the reworded first sentence of the s5 a answer is clear with the same content, and the shortened tick-name quotation still identifies its tick.
