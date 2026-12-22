@@ -360,4 +360,4 @@ $$\begin{aligned}\Delta v &= 2\pi\cdot 0.3333\,\tfrac{1}{\text{s}} \\ &\quad \cd
 
 **Answer:** $10^{3}\,\text{m/s}$.
 
-**Reasonableness:** With other assumptions ($r = 6357\ldots6378\,\text{km}$, $T = 86\,164\ldots86\,400\,\text{s}$) the result is $462\ldots465\,\text{m/s}$, always the same order of magnitude. The speed is about $1670\,\text{km/h}$, faster than an airliner, but we do not feel it because the motion is steady and everything around us moves along.
+**Reasonableness:** With other assumptions ($r = 6357\ldots6378\,\text{km}$, $T = 86\,164\ldots86\,400\,\text{s}$) the result is $462\ldots465\,\text{m/s}$, always the same order of magnitude. The speed is about $1670\,\text{km/h}$, faster than an airliner, but we do not feel it because the speed is constant, the direction of the velocity turns very slowly and everything around us moves along.
