@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 0f8604ec10211f03
+CONTENT-HASH: 8ed5095044b67ce3
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] sim canvas at 390 px — the label $h_{\text{max}}$ sits close to the cart near the ramp foot (t25, t100); it was there before the redraw. Optional: nudge it right.
+- [Minor] lesson.md Ydinajatus — "perustelu kohdassa *Kaava: Liike-energia ja potentiaalienergia*": the page heading reads only "Liike-energia ja potentiaalienergia", so the reader finds no heading with "Kaava:". Fix: "perustelu kohdassa *Liike-energia ja potentiaalienergia*".
+- [Minor] lesson.md, the paragraph after the $E_\text{k}$ formula (390 px) — now about 130 words with the ball derivation, the ramp derivation and the conclusion in one block of inline fractions. Readable, nothing clipped. Fix: start a new paragraph at "Kitkattomalla rampilla kiihtyvyyden suuruus…".
 
 ## Checked
-- Delta (simulation drawing only). Opened fy4-7-sim-t25-390, fy4-7-sim-t50-390, fy4-7-sim-t100-390.
-- Opened the audit pictures fy4-7-koko-1280 and fy4-7-pari-390 (before/after, steep ramp, running).
-- Labels, axes, readout and arrow colours (velocity blue, E_k orange, E_p green, E_mek grey) are unchanged in place and text. The new shading, shadow, wheels and bar edges add depth without hiding anything. The arrow head stays sharp, and at small v the arrow remains visible.
-- Page layout around the simulation survived (controls and readout unchanged).
+- fy4-7-theory-1280-1, -2, -3; fy4-7-stage-selita-390-1, -2, -3, -4.
+- Delta: the pointer sentence, the rewritten derivation and their neighbouring figures (ramp, $E_\text{k}$ graph, zero level): layout survives, formulas render, no overflow.
+- The changed Tiivistelmä bullet sits in a closed box; judged from the diff text, not seen rendered.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

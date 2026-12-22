@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: fbe5e8ad28f64439
+CONTENT-HASH: ccf3e5b53278619f
 
 ## Blocking
 
 ## Polish
-- [Minor] sim.js, rata ja ajoneuvo 360 px — vaunun matkustajat ovat pieniä (muutaman pikselin päitä) ja sinisen puvun hartiat vaunun takana lähes häviävät; ei haittaa, koska nuoli ja palkit kantavat sisällön.
-- [Minor] sim.js, kaukaiset kukkulat — vaaleansininen kukkulajono on lähellä mittakepin "5 m" -lukua; luku pysyy luettavana, mutta kukkuloita voisi madaltaa hieman, jos halutaan varmuutta.
+- [Minor] inquiry.json Tutki sim text (390 px) — "Vasemmalla on tilannekuva…, oikealla (puhelimella alla)…": on a phone the picture is above, not on the left. Fix: "Tilannekuva mittatolppineen on vasemmalla ja energiapalkit oikealla (puhelimella päällekkäin, palkit alla)."
+- [Minor] lesson.md Yleinen virhekäsitys — "Neljäs virhe" lengthens the second paragraph, which now holds three errors. Fix: start a new paragraph at "Neljäs virhe on".
 
 ## Checked
-- fy4-8-sim-t25-390, fy4-8-sim-t50-1280 (ajon aikana: taivas, kukkulat, tuet ja kisko, vaunu, sininen nopeusnuoli, energiapalkit, paneelin reuna).
-- docs/audits/2026-12-18-sim-grafiikka-fy4a/fy4-8-ennen-jalkeen.png (360/390/1280 px, molemmat ratamuodot, alku, ajo, pohja, vastusvoima): asettelu, tekstit ja palkkien pituudet ennallaan; nuoli ja LaTeX-selitteet luettavia, mikään ei leikkaudu.
-- fy4-8-koko-360.png (koko simulaatio ennen/jälkeen): säätimet ja lukemat ennallaan.
-- Muu sivu ja kuvat 1–4 koskemattomia; diff koskee vain sim.js:n piirtoa.
+- fy4-8-stage-tutki-390-1 (new sim lead, layout intact), fy4-8-theory-1280-4.
+- Own element capture at 390 px of the opened Yleinen virhekäsitys box from preview/fy4-8.html (packet captures show it closed): $W$ and $mgh$:n render, text wraps, nothing clipped.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

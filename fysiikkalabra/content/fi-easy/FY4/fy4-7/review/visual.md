@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: d6eb36c4a11d687c
+CONTENT-HASH: b520a28cedf9fbfd
 
 ## Blocking
 
 ## Polish
-- [Minor] sim at 390 px, cart near h_max — the label "h_max = 0,204 m" sits close to the cart and arrow head at the top of the run (as before the change) — move it a little right if the layout is next touched.
+- [Minor] lesson.md, Kaava paragraph after "Liike-energia" (selita-390-4, theory-1280-2) — symbols, the whole derivation (with several small inline fractions) and the sign remark form one dense block of about 105 words — start a new paragraph at "Kaava saadaan nousukorkeudesta" and another before "Kitkattomalla rampilla"; optionally set the h chain in display.
 
 ## Checked
-- Delta (simulation drawing only): opened fy4-7-sim-t50-390.png, fy4-7-sim-t100-390.png, fy4-7-sim-t50-1280.png and the audit picture fy4-7-ennen-jalkeen.png (both ramps, 360/390/1280 px, running states).
-- Wall, floor, ramp shading, cart, wheels, velocity arrow with sharp head, energy bars and panel edge read cleanly; no position, label or text moved; no clipping or overlap beyond the above. Colours kept (velocity blue, E_k orange, E_p green).
-- Webp figures are teacher-approved and were not judged.
+- Delta: Ydinajatus paragraph (theory-1280-1, selita-390-2), derivation paragraph (theory-1280-2, selita-390-4), surrounding layout (theory-1280-3, selita-390-3).
+- Tiivistelmä bullet: opened at 390 px with an own Playwright capture of the built preview.
+- No clipping or overflow; figures unmoved and legible.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

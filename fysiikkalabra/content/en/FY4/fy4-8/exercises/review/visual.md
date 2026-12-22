@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: d38f91a107af15e6
-SCOPE: delta added-exercise from 9cc204efa1efbd97 base 7c23a78e2fbb
+CONTENT-HASH: 5cf29ac211883f96
 
 ## Blocking
-None.
+- none
 
 ## Polish
-- [Minor] exercises.json fy4-8-L1-10: "five-metre diving platform" and "five-metre fall" spell the length out beside $5.0\,\text{m}$; acceptable as prose, but the task text could say "a diving platform".
+- none
 
 ## Checked
-- Added exercise fy4-8-L1-10: opened fy4-8-open-exercises-1280-8.png and -9.png (choices, feedback, full solution with the square-root chain at 1280 px). Notation, units and block layout fine.
+- Own 390 px renders of the built en page (details open): pendulum graph solution (L2-05, given to reading the graph, and the $g = 19.53 : 2$ substitution block), the seat-belt reasonableness sentence of L2-10.
+- Delta: $19.53\,\text{m/s}^2$ and the aligned substitution render cleanly, not clipped; the shortened sentence reads naturally.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

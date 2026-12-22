@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 2f3683a8c7c15c51
+CONTENT-HASH: 8342112fb97dd985
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fy4-7-sim-t25-390 / t50-390 — at 390 px the label $h_{\text{max}} = 0.204\,\text{m}$ crosses the ramp's edge and sits next to the cart; the position is unchanged from before the redraw (the before/after sheet shows the same), so it is not a regression — move the label right or above the dashed line when next touched.
-- [Minor] sim readout — "$h_{\text{max}} = \dots\,\text{m}$" placeholders before the first run are shown as ellipses; fine, optional hint text.
+- [Minor] lesson.md, formula section, paragraph after the kinetic energy card (stage-selita-390-4) — about 160 words holding the symbols, the throw, the ramp and the energy step; on a phone it is a long block of inline fractions — break before "The expression is obtained" and before "On a frictionless ramp".
+- [Minor] lesson.md, Key idea — "under *Formula: Kinetic energy and potential energy*" names a heading that the page shows without "Formula:" — write "under *Kinetic energy and potential energy*".
 
 ## Checked
-- fy4-7-sim-390, sim-t25-390, sim-t50-390, sim-t100-1280 (en captures, current for the hash).
-- docs/audits/2026-12-18-sim-grafiikka-fy4a/fy4-7-ennen-jalkeen.png (360/390/1280, five states) and fy4-7-en-390.png (fi beside en).
-- Delta: wall/floor, shaded ramp, cart with gloss and wheels, velocity arrow with white edge (blue stays distinct from the orange/green/grey bars), lit energy bars with thin edge, panel edge. No label, position or text moved; the canvas texts, units and KaTeX labels survived. Bars and numbers agree in every state; E_k orange, E_p green, E_mech grey stay legible.
+- fy4-7-theory-1280-1, -2, -3; fy4-7-stage-selita-390-1, -2, -3, -4.
+- Summary bullet: own 390 px render of the built en page with details open.
+- Delta: new derivation and cross-reference render correctly (KaTeX, decimal point, no clipping); figures still sit beside or under their text.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 4
