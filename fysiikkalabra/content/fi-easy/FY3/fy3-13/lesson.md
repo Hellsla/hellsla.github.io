@@ -58,7 +58,7 @@ Saman tuloksen saat mistä tahansa suoran pisteestä $(\theta_1, p_1)$. Sijoita 
 \theta_0 = \theta_1 - \frac{p_1}{k}
 ```
 
-Arvioi epävarmuus piirtämällä kaksi ääriviivaa. Molempien pitää vielä kulkea kaikkien epävarmuusvälien kautta. Toinen on jyrkin ja toinen loivin mahdollinen. Laske kummastakin nollapaineen lämpötila. Pienempi ja suurempi arvo antavat välin. Ilmoita tulos välin keskikohdan ja puolen välin avulla:
+Arvioi epävarmuus piirtämällä kaksi ääriviivaa. Molempien pitää vielä kulkea kaikkien epävarmuusvälien kautta. Toinen on jyrkin ja toinen loivin mahdollinen. Laske kummastakin nollapaineen lämpötila. Pienempi ja suurempi arvo antavat välin. Ilmoita tulokseksi parhaan suoran antama arvo. Epävarmuus on puolet välin pituudesta:
 ```latex
 \Delta\theta_0 = \frac{\theta_{0,\text{max}} - \theta_{0,\text{min}}}{2}
 ```

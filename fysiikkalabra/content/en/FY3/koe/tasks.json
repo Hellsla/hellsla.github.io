@@ -508,7 +508,7 @@
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "$Q \\approx 920\\,\\text{kJ}$."
+       "detail": "$Q \\approx 922\\,\\text{kJ}$."
       }
      ]
     },
@@ -869,7 +869,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "$\\Delta t \\approx 7.6\\,\\text{min} \\approx 457\\,\\text{s}$ and $m_\\text{ice} = 0.400\\,\\text{kg}$."
+       "detail": "$\\Delta t \\approx 7.61\\,\\text{min} \\approx 457\\,\\text{s}$ and $m_\\text{ice} = 0.400\\,\\text{kg}$."
       },
       {
        "key": "units_precision",

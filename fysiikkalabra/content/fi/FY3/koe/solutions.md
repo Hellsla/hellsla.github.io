@@ -212,7 +212,7 @@ $Q_2 = 333\,\tfrac{\text{kJ}}{\text{kg}} \cdot 1{,}20\,\text{kg} \approx 400\,\t
 $Q_3 = 4{,}19\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 1{,}20\,\text{kg} \cdot 100\,\text{K} \approx 503\,\text{kJ}$
 
 $Q = 20\,\text{kJ} + 400\,\text{kJ} + 503\,\text{kJ} \approx 922\,\text{kJ}$
-**Vastaus:** Lumi ja vesi saavat energiaa noin $920\,\text{kJ}$. Tulos ilmoitetaan kolmella merkitsevällä numerolla, kuten massa.
+**Vastaus:** Lumi ja vesi saavat energiaa $922\,\text{kJ}$. Tulos ilmoitetaan kolmella merkitsevällä numerolla, kuten massa.
 **Järkevyys:** Sulaminen vie lähes yhtä paljon energiaa kuin veden lämmittäminen nollasta kiehuvaksi, mikä sopii siihen, että $333\,\tfrac{\text{kJ}}{\text{kg}}$ on lähes yhtä suuri kuin $419\,\tfrac{\text{kJ}}{\text{kg}}$ sadan asteen lämpenemiseen.
 
 ### b)
@@ -410,7 +410,7 @@ $P = 4190\,\tfrac{\text{J}}{\text{kg} \cdot \text{K}} \cdot 0{,}500\,\text{kg} \
 **Kysytty:** jään ominaissulamislämpö $s$
 **Periaate:** Sulamisen aikana vastuksen koko energia kului jään sulattamiseen, ja vastuksen teho oli sama kuin lämpenemisvaiheessa.
 **Kaava:** $$\begin{aligned} Q &= P\,\Delta t \\ Q &= sm_\text{jää} \\ s &= \dfrac{Q}{m_\text{jää}} \\ &= \dfrac{P\,\Delta t}{m_\text{jää}} \end{aligned}$$
-**Muunnokset:** $\Delta t = 7{,}6 \cdot 60\,\text{s} \approx 457\,\text{s}$
+**Muunnokset:** $\Delta t = 7{,}61 \cdot 60\,\text{s} \approx 457\,\text{s}$
 **Sijoitus:** $Q = 277\,\text{W} \cdot 457\,\text{s} \approx 126\,000\,\text{J}$
 
 $s = \dfrac{126\,000\,\text{J}}{0{,}400\,\text{kg}} \approx 316\,000\,\tfrac{\text{J}}{\text{kg}}$

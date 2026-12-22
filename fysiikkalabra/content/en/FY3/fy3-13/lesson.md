@@ -58,7 +58,7 @@ You get the same result from any point $(\theta_1, p_1)$ on the line by substitu
 \theta_0 = \theta_1 - \frac{p_1}{k}
 ```
 
-You estimate the uncertainty by drawing two limit lines that still pass through all the uncertainty bars: the steepest and the shallowest. For each you calculate the temperature at zero pressure, and the smaller and larger values give an interval. You give the result using the midpoint and half of the interval:
+You estimate the uncertainty by drawing two limit lines that still pass through all the uncertainty bars: the steepest and the shallowest. For each you calculate the temperature at zero pressure, and the smaller and larger values give an interval. As the result you give the value from the best-fit line, and as the uncertainty half the length of the interval:
 ```latex
 \Delta\theta_0 = \frac{\theta_{0,\text{max}} - \theta_{0,\text{min}}}{2}
 ```

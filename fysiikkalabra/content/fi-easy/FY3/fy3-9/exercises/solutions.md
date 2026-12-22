@@ -216,7 +216,7 @@ $$\begin{aligned}
 &= -276{,}1\,{}^\circ\text{C}
 \end{aligned}$$
 
-**Vastaus:** $\theta_0 \approx -276\,{}^\circ\text{C}$, kolme merkitsevää numeroa kuten paineissa. Kuvaajalta lukeminen ja jatkaminen ovat arvioita, joten hyväksytään $\pm 3\,\%$.
+**Vastaus:** $\theta_0 \approx -276\,{}^\circ\text{C}$, kolme merkitsevää numeroa. Tarkkuutta rajoittavat kuvaajan lukeminen ja suoran jatkaminen. Siksi hyväksytään $\pm 3\,\%$.
 **Järkevyys:** Kun $\theta = -276\,{}^\circ\text{C}$, paine on $$\begin{aligned} &100{,}1\,\text{kPa} \\ &+ 0{,}3625\,\tfrac{\text{kPa}}{\text{K}} \cdot (-276{,}1\,\text{K}) \\ &\approx 0\,\text{kPa} \end{aligned}$$. Tulos on lähellä tunnettua arvoa $-273{,}15\,{}^\circ\text{C}$. Jos tulokseksi tulisi esimerkiksi $-100\,{}^\circ\text{C}$ tai $-500\,{}^\circ\text{C}$, kulmakerroin olisi luettu väärin.
 
 ## fy3-9-L3-04
@@ -245,7 +245,7 @@ T_2 &= \dfrac{293{,}15\,\text{K} \cdot 481\,\text{kPa}}{404\,\text{kPa}} \\
 \end{aligned}$$
 
 joten $\theta_2 = (349{,}0 - 273{,}15)\,{}^\circ\text{C} = 75{,}9\,{}^\circ\text{C}$.
-**Vastaus:** $\theta_2 \approx 76\,{}^\circ\text{C}$, kokonaisina celsiusasteina. Paine $481\,\text{kPa}$ on kolmen numeron arvo. Alkulämpötila $20{,}0\,{}^\circ\text{C}$ rajoittaa tuloksen kokonaisiin asteisiin.
+**Vastaus:** $\theta_2 \approx 76\,{}^\circ\text{C}$, kokonaisina celsiusasteina. Paine $481\,\text{kPa}$ on kolmen numeron arvo. Tulos ilmoitetaan kokonaisina asteina.
 **Järkevyys:** Lämpötila nousee noin $56\,\text{K}$, kun puristus on nopea ja tilavuus pienenee neljäsosaan. Pyöräpumppu lämpenee pumpatessa, joten suuruusluokka on järkevä. Tarkistus: kun kaasu jäähtyy takaisin lämpötilaan $293{,}15\,\text{K}$ vakiotilavuudessa, paine on $481\,\text{kPa} \cdot \dfrac{293{,}15}{349{,}0} \approx 404\,\text{kPa}$. Se on sama kuin Boylen lain antama paine. Paineiden suhde $481 : 404 \approx 1{,}19$ on sama kuin kelvinlämpötilojen suhde $349{,}0 : 293{,}15 \approx 1{,}19$.
 
 ## fy3-9-L3-05

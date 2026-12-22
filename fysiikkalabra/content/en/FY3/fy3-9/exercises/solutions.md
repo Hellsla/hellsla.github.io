@@ -262,7 +262,7 @@ $$\begin{aligned}
 &= -276.1\,{}^\circ\text{C}
 \end{aligned}$$
 
-**Answer:** $\theta_0 \approx -276\,{}^\circ\text{C}$, three significant figures like the pressures. Reading from a graph and extrapolating are estimates, so $\pm 3\,\%$ is accepted.
+**Answer:** $\theta_0 \approx -276\,{}^\circ\text{C}$, three significant figures. The accuracy is limited by reading the graph and by extrapolating, so $\pm 3\,\%$ is accepted.
 **Reasonableness:** When $\theta = -276\,{}^\circ\text{C}$, the pressure is $$\begin{aligned} &100.1\,\text{kPa} \\ &+ 0.3625\,\tfrac{\text{kPa}}{\text{K}} \cdot (-276.1\,\text{K}) \\ &\approx 0\,\text{kPa} \end{aligned}$$. The result is close to the known value $-273.15\,{}^\circ\text{C}$. If the result were, for example, $-100\,{}^\circ\text{C}$ or $-500\,{}^\circ\text{C}$, the slope would have been read wrongly.
 
 ## fy3-9-L3-04
@@ -299,7 +299,7 @@ T_2 &= \dfrac{293.15\,\text{K} \cdot 481\,\text{kPa}}{404\,\text{kPa}} \\
 \end{aligned}$$
 
 so $\theta_2 = (349.0 - 273.15)\,{}^\circ\text{C} = 75.9\,{}^\circ\text{C}$.
-**Answer:** $\theta_2 \approx 76\,{}^\circ\text{C}$, in whole degrees Celsius. The pressure $481\,\text{kPa}$ has three figures, and the initial temperature $20.0\,{}^\circ\text{C}$ limits the result to whole degrees.
+**Answer:** $\theta_2 \approx 76\,{}^\circ\text{C}$, in whole degrees Celsius. The pressure $481\,\text{kPa}$ has three figures, and the result is given in whole degrees.
 **Reasonableness:** The temperature rises by about $56\,\text{K}$ when the compression is fast and the volume decreases to a quarter. A bicycle pump gets warm when pumping, so the order of magnitude is reasonable.
 
 Check: when the gas cools back to $293.15\,\text{K}$ at constant volume, the pressure is $481\,\text{kPa} \cdot \dfrac{293.15}{349.0} \approx 404\,\text{kPa}$, the same as the pressure given by Boyle's law.
