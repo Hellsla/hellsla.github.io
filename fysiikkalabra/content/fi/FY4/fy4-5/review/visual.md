@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: bd9482504534d6d7
+CONTENT-HASH: 71a30bf629ca79fa
 
 ## Blocking
 
 ## Polish
-- [Minor] sini ja kosini row — 'komponentit' dropped, so $F\cos\alpha$ and $F\sin\alpha$ are not named — 'Kun voima $F$ on kulmassa $\alpha$ vaakatasoon, sen komponentit ovat $F\cos\alpha$ ja $F\sin\alpha$.'
-- [Minor] Pohjatiedot block, both widths — the Matematiikka tag wraps under the long heading, slightly indented and tight against the text — shared component: align the wrapped tag left with the usual gap.
+- [Minor] Pohjatiedot block, both widths, "Suorakulmaisen kolmion sini ja kosini" — the Matematiikka tag wraps under the long heading, slightly indented and tight against the text below — shared component: align the wrapped tag left with the usual gap.
 
 ## Checked
-- batch delta review: opened content/fi/FY4/fy4-5/review/shots/pohjatiedot-390.png and pohjatiedot-1280.png (new wording, Finnish, maths typesetting, readability; no clipping or overflow).
+- delta review: opened content/fi/FY4/fy4-5/review/shots/pohjatiedot-390.png and pohjatiedot-1280.png.
+- Changed row: the new wording is shown, Finnish is fluent and names the komponentit, maths is typeset correctly, no clipping or overflow; the surrounding rows keep their layout.
+
+## Scores
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

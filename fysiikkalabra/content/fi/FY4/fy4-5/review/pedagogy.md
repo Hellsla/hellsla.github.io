@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: bd9482504534d6d7
+CONTENT-HASH: 71a30bf629ca79fa
 
 ## Blocking
 (none)
@@ -8,5 +8,6 @@ CONTENT-HASH: bd9482504534d6d7
 (none)
 
 ## Checked
-- Delta review: the reworded trigonometry Pohjatiedot row is grammatical and now names the force $F$ and its angle to the horizontal; $F\cos\alpha$ and $F\sin\alpha$ are correct for that angle.
-- It discloses no prediction answer and adds no prerequisite jump; the lesson's components term is defined in its glossary.
+- Delta review: the reworded trigonometry Pohjatiedot row is grammatical and says what is computed (the components of force $F$) and which angle $\alpha$ is (to the horizontal).
+- $F\cos\alpha$ and $F\sin\alpha$ match that angle; "komponentit" agrees with the glossary term komponentti.
+- The row discloses no prediction answer and adds no prerequisite jump.

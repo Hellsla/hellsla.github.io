@@ -95,7 +95,7 @@ Vanhat rivit (poistuvat):
 | # | Kohde (näkyvä nimi) | fi | en | fi-easy |
 |---|---|---|---|---|
 | 14 | `card:fy4-newtonin-toinen-laki` (Newtonin toinen laki) | Voimakuvion avulla kirjoitetaan liikeyhtälö $\Sigma\overline{F} = m\overline{a}$. | A free-body diagram is used to write the equation of motion $\Sigma\overline{F} = m\overline{a}$. | Voimakuvion avulla kirjoitetaan liikeyhtälö $\Sigma\overline{F} = m\overline{a}$. |
-| 15 | `math:trigonometria-suorakulmainen` (Suorakulmaisen kolmion sini ja kosini) | Voima $F$ kulmassa $\alpha$ vaakatasoon: $F\cos\alpha$ ja $F\sin\alpha$. | For a force $F$ at angle $\alpha$ to the horizontal: $F\cos\alpha$ and $F\sin\alpha$. | Kun voima $F$ on kulmassa $\alpha$ vaakatasoon, sen osat ovat $F\cos\alpha$ ja $F\sin\alpha$. |
+| 15 | `math:trigonometria-suorakulmainen` (Suorakulmaisen kolmion sini ja kosini) | Voiman $F$ komponentit, kun kulma vaakatasoon on $\alpha$: $F\cos\alpha$ ja $F\sin\alpha$. | The components of a force $F$ at angle $\alpha$ to the horizontal: $F\cos\alpha$ and $F\sin\alpha$. | Kun voima $F$ on kulmassa $\alpha$ vaakatasoon, sen osat ovat $F\cos\alpha$ ja $F\sin\alpha$. |
 | 16 | `card:fy4-vuorovaikutus` (Vuorovaikutus) | Kuvioon merkitään vain kappaleeseen kohdistuvat voimat. | Only the forces acting on the object are drawn in the diagram. | Kuvioon piirretään vain voimat, jotka vaikuttavat tähän kappaleeseen. |
 | 17 | `card:fy3-paino` (Paino) | Paino $G = mg$ on yksi voimakuvion voimista. | The weight $G = mg$ is one of the forces in the diagram. | Paino $G = mg$ on yksi kuvion voimista. |
 | 18 | `math:vektorit` (Vektorit) | Voimat lasketaan yhteen ja jaetaan komponentteihin vektoreina. | Forces are added and resolved into components as vectors. | Voimat ovat vektoreita: ne lasketaan yhteen ja jaetaan osiin. |
@@ -117,7 +117,7 @@ Vanhat rivit (poistuvat):
 | # | Kohde (näkyvä nimi) | fi | en | fi-easy |
 |---|---|---|---|---|
 | 19 | `card:fy4-voimakuvio` (Voimakuvio) | Kummallekin kappaleelle piirretään oma voimakuvio. | Each object gets its own free-body diagram. | Molemmille kappaleille piirretään oma voimakuvio. |
-| 20 | `card:fy4-newtonin-toinen-laki` (Newtonin toinen laki) | Kummankin kappaleen liikeyhtälöt lasketaan puolittain yhteen. | The equations of motion of the two objects are added side by side. | Molempien liikeyhtälöt lasketaan yhteen. |
+| 20 | `card:fy4-newtonin-toinen-laki` (Newtonin toinen laki) | Kummankin kappaleen liikeyhtälöt lasketaan puolittain yhteen. | The equations of motion of the two objects are added: left sides together and right sides together. | Molempien liikeyhtälöt lasketaan yhteen. |
 | 21 | `card:fy4-voima-ja-vastavoima` (Voima ja vastavoima) | Langan kahteen kappaleeseen kohdistamat voimat eivät ole voima ja vastavoima. | The string's pulls on the two objects are not a force and its reaction force. | Langan voimat kahteen kappaleeseen eivät ole voima ja vastavoima. |
 | 22 | `card:fy4-tasaisesti-kiihtyvan-liikkeen-paikka` (Tasaisesti kiihtyvän liikkeen paikka) | Levosta lähtevän kappaleen kiihtyvyys saadaan yhtälöstä $s = \tfrac12 a t^2$. | Starting from rest, the acceleration follows from $s = \tfrac12 a t^2$. | Kun lähtö on levosta, kiihtyvyys saadaan yhtälöstä $s = \tfrac12 a t^2$. |
 

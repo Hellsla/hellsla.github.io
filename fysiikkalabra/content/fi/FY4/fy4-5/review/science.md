@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: bd9482504534d6d7
+CONTENT-HASH: 71a30bf629ca79fa
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta (one Pohjatiedot row, math:trigonometria-suorakulmainen): the row now names the force F and its angle α to the horizontal; F cos α (horizontal) and F sin α (vertical) are right for that angle and match the glossary's Fx = F cos α, Fy = F sin α.
-- The previous report's Polish item (no force named) is resolved.
+- Delta (one Pohjatiedot row, math:trigonometria-suorakulmainen): the row now calls F cos α and F sin α the components of the force F when its angle to the horizontal is α; both expressions are right for that angle.
+- The term "komponentit" and the order (horizontal, then vertical) match the glossary's Fx = F cos α, Fy = F sin α; nothing suggests that the components are extra forces.
