@@ -13,12 +13,16 @@ If the angle becomes so large that the measurement fails, I use the pulling meth
 
 *Repetitions.* I measure each shoe five times in turn, so that any change in the surface affects both equally. I record every reading in a table.
 
+Chooses an instrument whose resolution is sufficient to detect the difference and mentions it: the spring balance scale interval $0.2\,\text{N}$ and the kitchen scale resolution $1\,\text{g}$.
+
 ### b)
 **Find:** how the coefficient of static friction is calculated from the measurements and how the difference between the shoes is shown
 **Principle:** At the limiting angle, static friction is at its largest and equal to the component of the weight along the slope: $\mu_0\, mg\cos\alpha_0 = mg\sin\alpha_0$. In the pulling method on a horizontal board $F = \mu_0 mg$. The variation of the repetitions tells how large a difference can arise from chance alone.
 **Model answer:** In the tilting method the mass cancels, and each measurement gives $\mu_0 = \tan\alpha_0$. In the pulling method $\mu_0 = \tfrac{F}{mg}$, where $F$ is the largest reading of the spring balance and $m$ the mass of the shoe and the mass inside it. For each shoe I calculate the mean of the five results and the error estimate as half the range, for example $\mu_0 = 0.62 \pm 0.03$.
 
 The difference is probably real if the intervals $\bar{\mu}_0 \pm \Delta\mu_0$ of the shoes do not overlap. If the intervals overlap, the difference is not larger than the variation of the measurements and cannot be shown with these measurements. That still does not prove that the shoes grip equally well.
+
+Example: an angle $\alpha_0 = 25^\circ$ gives $\mu_0 = \tan 25^\circ \approx 0.47$; the coefficient of static friction is a ratio with no unit.
 
 ### c)
 **Find:** two significant sources of error and ways to reduce their effect
@@ -28,6 +32,8 @@ The difference is probably real if the intervals $\bar{\mu}_0 \pm \Delta\mu_0$ o
 *Changes in the surface.* Dust, sand or moisture on the board or the sole changes the friction, and wear of the sole during the measurements can change it gradually. Remedy: I wipe the board and the soles before every measurement and measure the shoes in turn, so that a change affects both in the same way.
 
 The zero of the spring balance is also checked before the measurement, with the balance in its measuring position.
+
+Estimates the size of an error source: a reading error of $0.1\,\text{N}$ in the spring balance is $1\,\%$ of a force of $10\,\text{N}$ but $5\,\%$ of $2\,\text{N}$, so a larger force reduces the relative error.
 
 ### Yleisiä virheitä
 - Only the pulling force is chosen as the measure of grip, although the shoes have different weights. A heavier shoe needs a larger force even if its sole does not grip better.
@@ -71,6 +77,8 @@ I use the initial part of the graph, because when the oil becomes warmer than it
 **Substitution:** $t = \dfrac{2000\,\text{J/(kg}\cdot\text{K)} \cdot 0.200\,\text{kg} \cdot 20\,\text{K}}{50\,\text{W}} = \dfrac{8000\,\text{J}}{50\,\text{J/s}} = 160\,\text{s}$
 **Answer:** $t \approx 160\,\text{s}$, or about $2.7\,\text{min}$. Two significant figures as in the specific heat capacity $2.0\,\text{kJ/(kg}\cdot\text{K)}$ and the power $50\,\text{W}$.
 **Reasonableness:** The same mass of water would need about twice the time, because the specific heat capacity of water, $4190\,\text{J/(kg}\cdot\text{K)}$, is about twice as large. A measurement of a few minutes at $30\,\text{s}$ intervals gives six points, which is enough for fitting a straight line.
+
+The result is reasonable: a power of $50\,\text{W}$ gives an energy of $8.0\,\text{kJ}$ in $160\,\text{s}$, and $0.200\,\text{kg} \cdot 2.0\,\text{kJ/(kg}\cdot\text{K)} \cdot 20\,\text{K} = 8.0\,\text{kJ}$.
 
 ### d)
 **Find:** whether the specific heat capacity comes out too large or too small because of heat losses, and how the effect is reduced
@@ -116,12 +124,16 @@ An alternative is to start a few degrees below room temperature and fit the line
 **Answer:** $g = (9.7 \pm 0.9)\,\text{m/s}^2$. The error estimate is rounded to one significant figure and the result to the same decimal place.
 **Reasonableness:** The table value $9.81\,\text{m/s}^2$ is within the interval $8.8\text{–}10.6\,\text{m/s}^2$. The relative uncertainty is about $9\,\%$, which fits the fact that the variation of the time, $\pm 0.035\,\text{s}$, is about $4.5\,\%$ of the time and squaring doubles it.
 
+The result $9.7\,\text{m/s}^2$ is within the uncertainty $0.9\,\text{m/s}^2$ of $9.81\,\text{m/s}^2$, so the measurement agrees with the known value.
+
 ### c)
 **Find:** an improved method and how the result is calculated
 **Principle:** The largest source of error is timing by hand. It disappears when the time is measured by a device. Several heights and a graph make the result independent of any single measurement.
 **Model answer:** I film the drop with a phone in front of a vertical tape measure, with the camera at the height of the middle of the fall, so that perspective does not distort the readings. From the video I read the position of the ball frame by frame; at a frame rate of $60\,\text{frames/s}$ the interval between frames is about $0.017\,\text{s}$, which is much less than the reaction time. Alternatively I use two light gates.
 
 I drop the ball from, for example, five heights $0.5\text{–}3.0\,\text{m}$, three times from each. I draw the $(t^2, h)$ graph: according to the model $h = \tfrac{1}{2}gt^2$ it is a straight line through the origin whose slope is $\tfrac{g}{2}$, so $g$ is twice the slope. From the video one can also calculate the velocity and draw a $(t, v)$ graph, whose slope is $g$. Instead of a tennis ball it is better to use a small heavy ball, for which the air resistance is smaller.
+
+Justifies the improvement with uncertainty: the frame interval of a video, for example $\tfrac{1}{30}\,\text{s}$, is clearly smaller than the reaction time of manual timing, about $0.1\,\text{s}$.
 
 ### Yleisiä virheitä
 - Only “measurement errors” or “human errors” are listed as shortcomings without saying which error is meant and how it affects the result.
@@ -252,6 +264,8 @@ $$, and the measured $T$ at $1.000\,\text{m}$ is $2.03\,\text{s}$, which fits, b
 **Answer:** $\rho \approx 2.7 \cdot 10^{3}\,\text{kg/m}^3$ (calculated $2677\,\text{kg/m}^3$). Two significant figures, because the volume $70\,\text{cm}^3$ is the difference of the readings and a two-digit number. When the uncertainty is calculated (part b), the result is written to the decimal place of the uncertainty: $(2680 \pm 80)\,\text{kg/m}^3$.
 **Reasonableness:** The density is about $2.7$ times that of water, which is typical of ordinary rock types: the stone sinks, and a palm-sized stone weighs hundreds of grams.
 
+A density of $2.7\,\text{g/cm}^3$ is greater than that of water, $1.0\,\text{g/cm}^3$, which fits the stone sinking, and it is a typical value for rock.
+
 ### b)
 **Given:** $m = (187.4 \pm 0.1)\,\text{g}$; readings $120\,\text{m}\textsf{l}$ and $190\,\text{m}\textsf{l}$, each with an uncertainty of half the scale division $2\,\text{m}\textsf{l}$, that is, $1\,\text{m}\textsf{l}$
 **Find:** the uncertainty $\Delta\rho$ of the density in $\text{kg/m}^3$
@@ -262,12 +276,16 @@ $$, and the measured $T$ at $1.000\,\text{m}$ is $2.03\,\text{s}$, which fits, b
 **Answer:** $\Delta\rho \approx 80\,\text{kg/m}^3$, one significant figure, so $\rho = (2680 \pm 80)\,\text{kg/m}^3$.
 **Reasonableness:** The relative uncertainty $80 : 2680 \approx 3\,\%$ is almost the same as the relative uncertainty of the volume, $2 : 70 \approx 2.9\,\%$, because the uncertainty of the mass is very small.
 
+The relative uncertainty is $\tfrac{80}{2680} \approx 3\,\%$.
+
 ### c)
 **Find:** whether the stone can be identified as granite or basalt by its density
 **Principle:** The result is compared with the ranges in the table, taking the uncertainty into account. If the uncertainty interval falls only in the range of one rock type, the result supports it.
 **Model answer:** The density of the stone is probably between $2600\text{–}2760\,\text{kg/m}^3$. The interval lies entirely in the typical range of granite, $2600\text{–}2800\,\text{kg/m}^3$, and the lower limit of basalt, $2800\,\text{kg/m}^3$, is outside the interval. The result therefore supports granite, and basalt is unlikely.
 
 Density alone does not prove the rock type, however: the table values are typical, not absolute limits, and many other rock types also have a density of $2.6\text{–}2.8\,\text{g/cm}^3$. Certainty comes only when the density is compared with, for example, the colour, grains and hardness of the stone.
+
+The relative uncertainty is $\tfrac{80}{2680} \approx 3\,\%$: ranges can be told apart only if they are more than $3\,\%$ apart.
 
 ### d)
 **Find:** which measurement limits the precision more and how the result is made more precise
@@ -480,6 +498,8 @@ The second weakness is that there is only one measurement at each normal force a
 \end{aligned}
 $$ Improvement: repeat each measurement three times and take the mean, add measurement points and use large normal forces more, so that the relative error becomes smaller.
 
+The scatter of the points, about $0.1\,\text{N}$, is the size of the spring balance scale interval, so the resolution of the balance limits the result.
+
 ### Yleisiä virheitä
 - In part a the scatter of the points is confused with a systematic error: random variation does not shift all points in the same direction.
 - In part b the coefficient is calculated from a single point or the slope of the graph is read wrongly, for example as $\Delta N : \Delta F$.
@@ -529,6 +549,8 @@ I &= \dfrac{12\,\text{mT}}{2.47\,\text{mT/A}} \\
 $$
 **Answer:** The current needed is about $4.9\,\text{A}$, two significant figures like the values read.
 **Reasonableness:** The current is $4.9 : 2.5 \approx 2$ times the largest measured current, so the result is extrapolation outside the measured range. According to the model $B = \mu_0 n I$ the dependence stays linear, but it has not been measured in this range. In addition, the wire of the coil and the power supply must be able to carry such a current. So the result is an estimate and is checked by measuring.
+
+Check: $4.9\,\text{A} \cdot 2.47\,\text{mT/A} \approx 12\,\text{mT}$.
 
 ### c)
 **Given:** zero reading $B_0 = 0.04\,\text{mT}$ at the current $0\,\text{A}$

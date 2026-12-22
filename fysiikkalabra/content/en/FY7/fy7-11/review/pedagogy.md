@@ -1,22 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 89ecbe627862e284
-
+CONTENT-HASH: 3671cd233f266635
 ## Blocking
-
+(none)
 ## Polish
-- lesson.md "Why violet is slowed down more" — the electron-response explanation (resonance towards the ultraviolet) is above the FY7 prerequisites and is not tested; keep it to two sentences or mark it as background reading.
-- lesson.md theta-graph aria-label says "n = 1.332" while the text and the table use $1.3315$; use one value.
-- inquiry.json "siirto" — the pool task reuses the worked example's $60.0^\circ$ and the same refraction step, so it is a variation more than a transfer; change the angle or ask for the bottom pattern of a different liquid.
-- inquiry.json "johtopaatos" — "try freely flint glass and water" is outside the locked experiment, so the model answer's $3.9^\circ$ and $0.85^\circ$ are not in the student's table; add a short note on which settings to use, or make it an optional experiment.
-- Workload — two predictions, two experiments, eight theory subsections, a worked example, a transfer task, three checks and about 20 exercises are heavy for one lesson; the optional marks on experiment 2, the recap, the error-spotting item and the reflection must stay, and the secondary-bow section could move to optional reading.
+1. assets/sims/fy7/fy7-11/sim.js (all languages) — at A=70°, α₁=25° (flint, 390 px) the new beam glow lies under the α₁ label and the dashed normal, so the label reads a little worse than before — nudge the label away from the beam or keep the glow narrower near the entry point.
 
 ## Checked
-- Learning path: it follows fy7-10 (the law of refraction and n = c : v), and the opening question is answered in the theory (the order of the colours, the antisolar point). The goals are met with no extras beyond the slot.
-- Prediction 1 can be refuted: experiment 1 locks the angle of incidence and the material, varies the apex angle only, and gives red and violet values. The wrong options' feedback cites model values and repairs the misconception, and nothing is disclosed before the student acts.
-- Prediction 2 cannot be tested in the simulation; it waits for the theory and says so ("pending"). That fits the topic.
-- The simulation (390 px capture) is legible. Its readout has all the numbers, and usage, assumptions and calculation sit behind closed boxes. The labels are LaTeX.
-- Figures: the drop and observer captures at 390 px are legible, with red and violet labelled in text as well as colour. Descriptions give a reader the data without the answers.
-- The worked example has seven stages with one step each, solved symbolically first, with a reasonableness check.
-- Find-the-error and the transfer task have misconception-based feedback and three hints.
-- The checks are a concept choice with misconception distractors, a calculation and an explain task with observable criteria matching the question. The exit ticket tests the core ideas (parallel faces, sun height).
-- The exercise set was not judged (reviewed separately). Finnish was not judged in this English pass.
+- Learning path: hook, retrieval, two predictions, sim, two experiments, theory, example, tasks, checks and exit ticket follow the slot's goals (dispersion, prism, rainbow); the opening question is answered only after the commitment.
+- Predictions can be refuted: experiment 1 (min 3, prediction reveal min 2, a1 and material locked) shows violet above red at every A; the feedback names the misconception (long wavelength = strong refraction; the prism colours the light).
+- Experiment 2 has a real result (a minimum of deviation) with a question; model values are called model values.
+- The staged example has one step per stage; the sine-vs-angle error item and the pool transfer task have hints and feedback for real mistakes.
+- Every inquiry.json title, option, feedback, hint and exit-ticket line read in this language: no mistranslation, no option gives the answer away before the student acts.
+- Sim change (drawing only): all eight after captures (390 and 1280 px) read clearly: prism, rays, screen, normals, A label and the 400-700 nm strip are legible; the total-reflection state (A=70°) still shows the ray turned back; colour is paired with the nm scale and the readout.
+- Workload fits one lesson (optional items marked).

@@ -1,20 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 51f04ef63f391426
+CONTENT-HASH: 9fbee3a784b443dd
 
 ## Blocking
 
 ## Polish
-- lesson.md:271, 276 — the Yleinen virhekäsitys and the Tiivistelmä still say "elektronisieppauksessa", while the text and the formula label at lines 106 and 108 now say "elektroninsieppaus". Use one form throughout.
-- inquiry.json siirto solution, Järkevyys — "jotka kumpikin kasvattavat" still refers to four decays. Write "kukin" (carried over).
-- lessons/FY8/fy8-8/lesson-answers.py:33-34 — `kert` (hydrogen 3 → 2) still belongs to a retrieval item that no longer exists. Delete it (carried over).
+- lesson.md, Yleinen virhekäsitys and Tiivistelmä — these say "elektronisieppauksessa", but the theory and the formula label say "elektroninsieppaus". Use one form throughout (carried over).
+- inquiry.json siirto solution, Järkevyys — "jotka kumpikin kasvattavat" refers to four decays. Write "kukin" (carried over).
+- lesson-answers.py — `kert` (hydrogen 3 → 2, 1,889 eV) belongs to no current item. Delete it (carried over).
 
 ## Checked
-- ennuste-1: the prompt now names only "heliumydin" and no longer tells the composition, so the prediction tests it. The correct option (Z = 90, A = 234) and all three distractor feedbacks still state the 2 p + 2 n content themselves, so nothing depends on the removed clause.
-- koe-1 "k = 14": the sim's CHAIN has 15 entries, k 0–14. My script checks every step against its mode (α: ΔZ = −2, ΔA = −4; β⁻: ΔZ = +1, ΔA = 0). It finds 8 α and 6 β⁻, ending at stable Pb-206 (k = 14), which matches the johtopaatos model answer.
-- johtopaatos: the criteria now ask for ΔN (−2 for α, −1 for β⁻), and the model answer gives it. The new gamma criterion (daughter left excited, photon energy = level difference, Z and A unchanged) matches the model answer, the glossary entry "gammasäteily" and the theory's E_γ = E_y − E_a. The criterion asks only what the new prompt question asks.
-- Pa-234 "metastabiiliin viritystilaansa": correct. Th-234 β⁻ feeds mainly Pa-234m (73,9 keV, about 1,2 min), and that state decays almost entirely by β⁻ to U-234.
-- Gamma spectrum text: it says the figure is schematic (energies measured, shape and height drawn), and the figure matches that (fig-2 capture; the low-energy continuum ends near 1050 keV). Calling the continuum "ilmaisimen tausta" is a fair level-C simplification of the Compton continuum.
-- Gamma solution: "Muita vahvoja piikkejä ei ole … lähes aina" is right, because Co-60 has very weak extra lines (for example 826 keV, at about 0,008 %). "Kaksi kapeaa piikkiä eikä jatkuvaa jakaumaa → erilliset tasot" gives the right cause, and the hydrogen analogy fits the slot's täsmennys. The answer recomputes to 1173,2 + 1332,5 = 2505,7 keV.
-- lesson.md:106: the text now says "elektroninsieppaus" like the formula label. "tyttärytimen" → "tytärytimen" is spelling only, and no number changed.
-- Recomputed in one script: chain counts, Co-60 sum.
-- The content hash was 51f04ef63f391426 at the start and at the end.
+- Sim code (changed): CHAIN is the NNDC main branch U-238 → Pb-206. My script checks each step against its mode (α: ΔZ −2, ΔA −4; β⁻: ΔZ +1, ΔA 0) and counts 8 α and 6 β⁻. STABLE matches Tl-203, Pb-204, Tl-205, Pb-206, Pb-207, Pb-208 and Bi-209 as [Z, N], and the 1280 px capture draws those cells where they belong. simState holds k, Z, N, A and mode, which are koe-1's measured keys. The model box states its limits: main branch only (Bi-214 has a small α branch), Pa-234m, Bi-209 practically stable, a schematic nucleus, and no timing.
+- Worked example: E = 1,0600·10⁻¹³ J, hc = 1,9865·10⁻²⁵ J m, λ = 1,8740 pm, and 500 nm / λ ≈ 2,67·10⁵. Correct.
+- tarkistus-2: 8,8256 pm; the eV-for-keV mistake gives 8826 pm; the ratio 661,7 / 140,5 = 4,71. Correct.
+- Co-60: 1173,2 + 1332,5 = 2505,7 keV. I computed the recoil from E²/(2Mc²) as about 0,028 keV, so the "≈ 0,03 keV, rest rounding" explanation is right. The relative tolerance 0,005 accepts 2505,8.
+- The levels figure is to scale as it claims: the 72 px and 83 px spacings have the ratio 0,87, against 1173,2 / 1332,5 = 0,88. The spectrum figure has its peaks at the labelled energies and is called schematic.
+- Nuclide chart figure (N = Z line, band, β⁻ below, β⁺ above, α down-left) is right; the shifts figure's α, β⁻ and β⁺ moves are exact on its grid.
+- siirto: U-235 → Pb-207 gives 7 α and 4 β⁻. The mistake values and feedback are right.
+- Exactly one option is correct in each of kertaus, ennuste-1, ennuste-2, virhe and tarkistus-1, and every distractor's feedback names the actual error.
+- The theory is correct: electron capture with the Be-7 example and the energy argument against β⁺, the continuous β spectrum explained by ν̄, Cs-137 feeding mainly Ba-137m, Tc-99m 140,5 keV, the Am-241 activity and the size ratio. The exit ticket is right.
+- The content hash was 9fbee3a784b443dd at the start and at the end.

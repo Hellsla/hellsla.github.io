@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 7c3b21f3ad5ed15b
+CONTENT-HASH: 7d66b199c543f320
 
-Delta review of tasks s10–s16 (previously PASSed at 02ea8484, b57f894d and fadf5024); this round covers the formula margin re-breaks since fadf5024. The rest of the unit is unchanged and not re-judged. Rebuilt the unit; check_layout at 360 and 390 px is OK for this language; at 320 px every failure is in #fy9-magnetismi-valo-s1…-s9, #tarkistus-2, #lt-5 or #exit (the exit ticket, unchanged since fadf5024), none in s10–s16. Screenshots at 360 px (fi page) of the display blocks of s11 (sums, k, ΔΦ), s12 (r, Δx, unit checks), s13 (B, sums) and s16 (t, v, P): aligned at the equals signs, readable, nothing clipped, tall but tidy.
+Delta review (Malusin laki poisto), scope: fi unit. Valo kaavat block now 4 rows (no stray separators; fenced block closes cleanly), the symbol paragraph after it: Malus-law sentence and I_0 clause removed, the list ends with a full stop and the next sentence (thin film) follows naturally; no number/unit or decimal-comma issues, no figure changed.
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] s12 — the display "m = 20 u = … = 3,32 · 10^-26 kg." ends with a full stop inside the formula, while the neighbouring blocks end with a comma or nothing — keep one punctuation habit.
-
-## Checked
-- 360 px captures of the formula blocks of s11, s12, s13 and s16 (fi), opened as stitched images; the en and fi-easy pages share the same breaks, checked through check_layout at 320, 360 and 390 px.
+- none

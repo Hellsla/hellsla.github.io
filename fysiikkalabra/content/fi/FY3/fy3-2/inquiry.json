@@ -421,7 +421,7 @@
         "Käytän yksiköitä oikein: työ jouleina, teho watteina.",
         "Yhdistän päättelyn hissiin: sama kuorma ja korkeus, lyhyempi aika."
       ],
-      "model": "Hissin nostovoima on kuorman painon suuruinen ja matka on nostokorkeus. Työ $W = Fs = Gh$ riippuu vain näistä, ei siitä, kuinka kauan nosto kestää. Nopeampi hissi tekee saman työn lyhyemmässä ajassa, joten sen teho $P = W/t$ on suurempi; esimerkiksi kaksi kertaa nopeampi hissi tarvitsee kaksinkertaisen tehon. Työ mitataan jouleina ja teho watteina, $1\\,\\text{W} = 1\\,\\text{J/s}$.",
+      "model": "Kun hissi nousee tasaisella nopeudella, sen nostovoima on kuorman painon suuruinen ja matka on nostokorkeus. Työ $W = Fs = Gh$ riippuu vain näistä, ei siitä, kuinka kauan nosto kestää. Nopeampi hissi tekee saman työn lyhyemmässä ajassa, joten sen teho $P = W/t$ on suurempi; esimerkiksi kaksi kertaa nopeampi hissi tarvitsee kaksinkertaisen tehon. Työ mitataan jouleina ja teho watteina, $1\\,\\text{W} = 1\\,\\text{J/s}$.",
       "optional": true
     },
     {

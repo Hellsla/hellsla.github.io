@@ -118,12 +118,17 @@ new p5((p) => {
 
   // --- the bench: source holder, plates, the GM tube with its wire, the cable and the counter ---
   function scene(S, d) {
-    p.noStroke(); p.fill(...PAPER); p.rect(14, 262, 572, 10, 3);
+    // the bench: lit from above, a soft shadow under its edge and under the things standing on it
+    vgrad(14, 262, 572, 10, [lite(PAPER, 0.5), PAPER, dark(PAPER, 0.08)], 3);
+    vgradA(20, 272, 560, 7, [[31, 41, 51, 0.13], [31, 41, 51, 0]]);
+    vgradA(46, 256, 56, 6, [[31, 41, 51, 0], [31, 41, 51, 0.18]]);
     // lead holder with the source disc facing the tube
-    p.stroke(...INKC); p.strokeWeight(2.5); p.fill(...IRONC); p.rect(36, 150, 76, 80, 6);
+    hgrad(36, 150, 76, 80, [lite(IRONC, 0.35), IRONC, dark(IRONC, 0.22)], 6);
+    p.noFill(); p.stroke(255, 255, 255, 70); p.strokeWeight(2); p.line(44, 156, 104, 156);
+    p.stroke(...INKC); p.strokeWeight(2.5); p.rect(36, 150, 76, 80, 6); p.fill(255);
     p.fill(...(S.L === 'tausta' ? RULEL : S.L === 'alfa' ? ALPHA : S.L === 'beeta' ? BETA : GAMMA));
     p.rect(104, AXY - 13, 10, 26, 2);
-    p.noStroke(); p.fill(...EDGE); p.rect(52, 230, 44, 32);
+    hgrad(52, 230, 44, 32, [lite(EDGE, 0.35), EDGE, dark(EDGE, 0.2)], 0);
     lab(__('k_lahde_' + S.L), 74, 300, 'c', INKC);
     // the plates, centred on CX0
     const w = platePx(S), x0 = CX0 - w / 2;
@@ -133,6 +138,8 @@ new p5((p) => {
         p.stroke(...(S.A === 'paperi' ? RULEC : INKC)); p.strokeWeight(S.A === 'paperi' ? 1 : 1.2); p.fill(...PCOL[S.A]);
         p.rect(x, 128, pw, 124);
       }
+      vgradA(x0, 128, w, 124, [[255, 255, 255, 0.30], [255, 255, 255, 0.04], [31, 41, 51, 0.10]]);            // light falling on the stack from above
+      vgradA(x0 - 3, 252, w + 6, 6, [[31, 41, 51, 0.2], [31, 41, 51, 0]]);
       p.noFill(); p.stroke(...INKC); p.strokeWeight(2); p.rect(x0, 128, w, 124);
     } else {
       p.noFill(); p.stroke(...RULEC); p.strokeWeight(1.5); p.drawingContext.setLineDash([6, 6]); p.line(CX0, 132, CX0, 248); p.drawingContext.setLineDash([]);
@@ -141,15 +148,20 @@ new p5((p) => {
     lab(S.n === 0 ? '$\\text{' + __('ei_estetta') + '}$' : '$\\text{' + __('aine_' + S.A) + '}$', CX0, 98, 'c', INKC);
     if (S.n > 0) lab('$d = ' + dtx + '\\,\\text{mm}$', CX0, 300, 'c', INKC);
     // the GM tube: metal wall, gas, a thin window towards the source, the central wire
-    p.stroke(...INKC); p.strokeWeight(2.5); p.fill(...EDGE); p.rect(XT, YT0 - 6, XT1 - XT, YT1 - YT0 + 12, 8);
-    p.noStroke(); p.fill(...GLASSC); p.rect(XT + 6, YT0, XT1 - XT - 12, YT1 - YT0, 4);
+    vgradA(XT + 6, YT1 + 6, XT1 - XT - 12, 7, [[31, 41, 51, 0.16], [31, 41, 51, 0]]);
+    vgrad(XT, YT0 - 6, XT1 - XT, YT1 - YT0 + 12, [lite(EDGE, 0.5), EDGE, dark(EDGE, 0.22)], 8);                   // the tube's metal shell, lit from above
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(2.5); p.rect(XT, YT0 - 6, XT1 - XT, YT1 - YT0 + 12, 8);
+    vgrad(XT + 6, YT0, XT1 - XT - 12, YT1 - YT0, [lite(GLASSC, 0.6), GLASSC, dark(GLASSC, 0.07)], 4);
+    p.stroke(255, 255, 255, 200); p.strokeWeight(2.5); p.line(XT + 16, YT0 + 5, XT1 - 16, YT0 + 5);
     p.stroke(...INKC); p.strokeWeight(3); p.line(XT, YT0 - 2, XT, YT1 + 2);
     p.stroke(...GAMMA); p.strokeWeight(2); p.line(XT + 14, AXY, XT1 - 2, AXY);
     lab(__('gm_putki'), (XT + XT1) / 2, 132, 'c', INKC);
     // cable and counter
     p.noFill(); p.stroke(...INKC); p.strokeWeight(3); p.bezier(XT1, AXY, 590, AXY, 590, 300, 560, 318);
-    p.stroke(...INKC); p.strokeWeight(2.5); p.fill(...ALU); p.rect(400, 286, 160, 100, 10);
+    vgrad(400, 286, 160, 100, [lite(ALU, 0.55), ALU, dark(ALU, 0.16)], 10);                                       // the counter's case
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(2.5); p.rect(400, 286, 160, 100, 10);
     p.fill(255); p.strokeWeight(2); p.rect(412, 296, 136, 80, 6);
+    vgradA(413, 297, 134, 9, [[31, 41, 51, 0.10], [31, 41, 51, 0]]);                                               // the display sits a little deeper
     lab('$N = ' + String(counted) + '$', 480, 320, 'c', INKC);
     lab('$t = ' + tx(t, 1) + '\\,\\text{s}$', 480, 366, 'c', MUTEDC);
   }
@@ -168,7 +180,7 @@ new p5((p) => {
     for (const q of lost) {
       const xs = xa + q.depth, tr = (xs - XS) / v, f = (t - q.t) / tr;
       if (f >= 0 && f <= 1) mark(S.L, XS + f * (xs - XS), AXY + q.y, v);
-      else if (f > 1 && f < 1 + 0.12 / tr) { p.noStroke(); p.fill(HEATL[0], HEATL[1], HEATL[2], 200); p.circle(xs, AXY + q.y, 9); }
+      else if (f > 1 && f < 1 + 0.12 / tr) { glow(xs, AXY + q.y, 11, HEATL, 0.6); p.noStroke(); p.fill(HEATL[0], HEATL[1], HEATL[2], 200); p.circle(xs, AXY + q.y, 9); }
     }
     for (const b of bg) {
       const f = (t - (b.t - 0.12)) / 0.12;
@@ -178,22 +190,44 @@ new p5((p) => {
     }
   }
   function mark(kind, x, y) {
-    if (kind === 'alfa') { p.stroke(255); p.strokeWeight(1.5); p.fill(...ALPHA); p.circle(x, y, 11); }
-    else if (kind === 'beeta') { p.stroke(255); p.strokeWeight(1.2); p.fill(...BETA); p.circle(x, y, 7); }
+    if (kind === 'alfa') { trail(x, y, 16, ALPHA, 4); ball(x, y, 5.5, ALPHA, 1.5); }
+    else if (kind === 'beeta') { trail(x, y, 22, BETA, 3); ball(x, y, 3.5, BETA, 1.2); }
     else wave(x, y, 1, 0, GAMMA);
   }
   function wave(x, y, ux, uy, col) {              // a short wavy photon whose head is at (x, y), moving along (ux, uy)
-    p.noFill(); p.stroke(...col); p.strokeWeight(2.2); p.beginShape();
-    for (let s = 0; s <= 22; s += 2) { const a = 3.5 * Math.sin(s / 22 * 2 * Math.PI * 1.5); p.vertex(x - ux * s - uy * a, y - uy * s + ux * a); }
-    p.endShape();
+    const curve = () => { p.beginShape(); for (let s = 0; s <= 22; s += 2) { const a = 3.5 * Math.sin(s / 22 * 2 * Math.PI * 1.5); p.vertex(x - ux * s - uy * a, y - uy * s + ux * a); } p.endShape(); };
+    p.noFill(); p.strokeJoin(p.ROUND); p.stroke(255, 255, 255, 200); p.strokeWeight(4.6); curve();                // on a white edge
+    p.stroke(...col); p.strokeWeight(2.2); curve();
   }
   function avalanche(x, a) {                      // electrons drifting in to the wire and a glow: one pulse
+    glow(x, AXY, 30 * (1.4 - a), HEATL, 0.5 * a);
     p.noStroke(); p.fill(HEATL[0], HEATL[1], HEATL[2], 210 * a); p.ellipse(x, AXY, 44 * (1.4 - a), 22);
     p.fill(BETA[0], BETA[1], BETA[2], 255 * a);
     for (let j = 0; j < 6; j++) { const dx = (j - 2.5) * 6, dy = (j % 2 ? -1 : 1) * 14 * a; p.circle(x + dx, AXY + dy, 4); }
   }
 
   // every canvas text: its ink box pushed to simState.labels (canvas coordinates)
+  // --- drawing helpers (graphics only) ---
+  const lite = (c, k) => c.map((v) => Math.round(v + (255 - v) * k)), dark = (c, k) => c.map((v) => Math.round(v * (1 - k)));
+  function grad(g, stops) { stops.forEach((c, i) => g.addColorStop(i / (stops.length - 1), c.length > 3 ? `rgba(${c.join(',')})` : `rgb(${c.join(',')})`)); return g; }
+  function fillRect(g, x, y, w, h, r) { const c = p.drawingContext; c.save(); c.fillStyle = g; c.beginPath(); if (r) c.roundRect(x, y, w, h, r); else c.rect(x, y, w, h); c.fill(); c.restore(); }
+  function vgrad(x, y, w, h, stops, r) { fillRect(grad(p.drawingContext.createLinearGradient(0, y, 0, y + h), stops), x, y, w, h, r); }
+  function hgrad(x, y, w, h, stops, r) { fillRect(grad(p.drawingContext.createLinearGradient(x, 0, x + w, 0), stops), x, y, w, h, r); }
+  const vgradA = (x, y, w, h, stops) => vgrad(x, y, w, h, stops, 0);
+  function glow(x, y, r, col, a) {
+    const c = p.drawingContext, g = c.createRadialGradient(x, y, r * 0.15, x, y, r); g.addColorStop(0, `rgba(${col.join(',')},${a})`); g.addColorStop(1, `rgba(${col.join(',')},0)`);
+    c.save(); c.fillStyle = g; c.beginPath(); c.arc(x, y, r, 0, 2 * Math.PI); c.fill(); c.restore();
+  }
+  function ball(x, y, r, col, ew) {   // a particle: a sphere lit from the upper left, on the same white edge as before
+    const c = p.drawingContext, g = c.createRadialGradient(x - 0.35 * r, y - 0.35 * r, 0.1 * r, x, y, r);
+    g.addColorStop(0, `rgb(${lite(col, 0.6).join(',')})`); g.addColorStop(0.6, `rgb(${col.join(',')})`); g.addColorStop(1, `rgb(${dark(col, 0.2).join(',')})`);
+    c.save(); c.fillStyle = g; c.strokeStyle = 'rgb(255,255,255)'; c.lineWidth = ew; c.beginPath(); c.arc(x, y, r, 0, 2 * Math.PI); c.fill(); c.stroke(); c.restore();
+  }
+  function trail(x, y, len, col, w) {   // a short fading trail behind a particle flying to the right
+    const c = p.drawingContext, g = c.createLinearGradient(x, y, x - len, y); g.addColorStop(0, `rgba(${col.join(',')},0.5)`); g.addColorStop(1, `rgba(${col.join(',')},0)`);
+    c.save(); c.strokeStyle = g; c.lineWidth = w; c.lineCap = 'round'; c.beginPath(); c.moveTo(x, y); c.lineTo(x - len, y); c.stroke(); c.restore();
+  }
+
   function lab(s, x, y, align, col) {
     p.textStyle(p.NORMAL); p.textAlign(p.LEFT, p.BASELINE); p.textSize(fh);
     const w = p.textWidth(s), xa = align === 'r' ? x - w : align === 'c' ? x - w / 2 : x;

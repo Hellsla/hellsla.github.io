@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300">
+<g stroke="var(--kr-navy,#012169)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<path d="M40 270H440"/>
+<rect x="120" y="96" width="220" height="168" rx="8" fill="var(--kr-pink,#FCA5C7)"/>
+<rect x="146" y="96" width="168" height="168" fill="var(--surface,#fff)"/>
+<rect x="146" y="150" width="168" height="114" fill="var(--kr-pink,#FCA5C7)" fill-opacity=".35" stroke="none"/>
+<path d="M146 150H314" stroke-width="2" stroke-dasharray="6 6"/>
+<rect x="114" y="80" width="232" height="16" rx="4" fill="var(--surface,#fff)"/>
+<path d="M230 80V30M230 30H290" stroke-width="3"/>
+<path d="M230 96V196" stroke-width="6"/>
+<circle cx="230" cy="204" r="9" fill="var(--kr-pink,#FCA5C7)"/>
+<path d="M120 272V294M146 272V294M120 288H146" stroke-width="3"/>
+<circle cx="404" cy="76" r="30" fill="var(--surface,#fff)"/>
+<path d="M404 76V54M404 76L420 84" stroke-width="3"/>
+<rect x="272" y="14" width="46" height="30" rx="5" fill="var(--surface,#fff)"/>
+<path d="M282 29h26" stroke-width="3"/>
+</g>
+</svg>

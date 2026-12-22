@@ -90,28 +90,46 @@ new p5((p) => {
     else { HD = 200; SC = 1; HS = 400; p.resizeCanvas(600, 400); }
   }
 
-  // --- the situation picture: lab wall, table (or ceiling), pulley, string, cart and weights; v and a beside the moving bodies ---
+  // --- the situation picture: lab wall, floor, table (or ceiling bracket), pulley, string, cart and weights; v and a beside
+  // the moving bodies. Drawing only: every position, size and label is where it was. ---
+  const STEEL = [[176, 182, 188], [132, 138, 146], [96, 102, 110]], WOOD = [[236, 204, 144], [217, 178, 106], [192, 152, 84]];
   function situation(M, s, v, fh) {
-    grect(0, 0, SW, 372, [[240, 244, 248], [225, 232, 240]], 0);
-    grect(0, 372, SW, 28, [[233, 201, 138], [217, 178, 106]], 0);
+    const c = p.drawingContext;
+    grect(0, 0, SW, 372, [[236, 242, 248], [228, 234, 241], [220, 228, 237]], 0);                 // the wall, with a soft pool of light
+    c.save(); const lg = c.createRadialGradient(SW / 2, 150, 20, SW / 2, 150, 260); lg.addColorStop(0, 'rgba(255,255,255,0.6)'); lg.addColorStop(1, 'rgba(255,255,255,0)');
+    c.fillStyle = lg; c.fillRect(0, 0, SW, 372); c.restore();
+    grect(0, 364, SW, 8, [[206, 214, 224], [190, 199, 210]], 0);                                  // the skirting board
+    grect(0, 372, SW, 28, [[238, 208, 148], [224, 188, 118], [206, 168, 98]], 0);                 // the floor
+    p.stroke(255, 255, 255, 120); p.strokeWeight(1); p.line(0, 373.5, SW, 373.5);
     const sp = s * PX;
     if (!M.kaksi) {
       const TOP = 200, PXC = 304, PYC = 184, PR = 13;
-      grect(14, TOP, 284, 14, [[217, 178, 106], [190, 150, 80]], 2);                          // the table top
+      shadow(155, 373, 150, 0.06, 0.3);                                                          // the table's shadow on the floor
       grect(30, TOP + 14, 16, 158, [[205, 165, 92], [180, 140, 72]], 2); grect(236, TOP + 14, 16, 158, [[205, 165, 92], [180, 140, 72]], 2);
+      for (const lx of [30, 236]) { p.noStroke(); p.fill(255, 255, 255, 60); p.rect(lx + 2, TOP + 15, 3, 156); p.fill(80, 50, 10, 50); p.rect(lx + 1, TOP + 14, 14, 6); }
+      grect(14, TOP, 284, 14, WOOD, 2);                                                          // the table top: a lit upper edge, a darker lower one
+      p.stroke(255, 255, 255, 170); p.strokeWeight(1.2); p.line(17, TOP + 1.6, 295, TOP + 1.6);
+      p.stroke(120, 84, 30, 120); p.strokeWeight(1); p.line(17, TOP + 10.5, 295, TOP + 10.5);
       p.stroke(...INKC); p.strokeWeight(1.5 * U); p.line(0, 372, SW, 372);
-      p.stroke(120); p.strokeWeight(5 * U); p.line(PXC - 8, TOP + 3, PXC - 8, PYC + 4);       // the clamp rod
-      pulley(PXC, PYC, PR);
-      const cx = 56 + sp, cr = cx + 64;                                                        // the cart: left end and right end
-      grect(cx, TOP - 35, 64, 21, [[150, 190, 228], [74, 120, 170]], 3);
-      p.noStroke(); p.fill(...INKC); p.circle(cx + 14, TOP - 8, 16); p.circle(cx + 50, TOP - 8, 16);
-      p.fill(196, 204, 212); p.circle(cx + 14, TOP - 8, 6); p.circle(cx + 50, TOP - 8, 6);
+      p.strokeCap(p.SQUARE);                                                                     // the clamp rod: steel with a glint
+      p.stroke(92, 98, 106); p.strokeWeight(5 * U); p.line(PXC - 8, TOP + 3, PXC - 8, PYC + 4);
+      p.stroke(190, 196, 204); p.strokeWeight(1.6 * U); p.line(PXC - 9, TOP + 3, PXC - 9, PYC + 4);
+      p.strokeCap(p.ROUND);
+      const cx = 56 + sp, cr = cx + 64;                                                          // the cart: left end and right end
+      const hh = 20 + 22 * M.m2, hy = 232 + sp;                                                  // the hanging weight
+      pulley(PXC, PYC, PR, sp / PR);
+      string(() => { p.line(cr, TOP - 29, PXC, TOP - 29); p.arc(PXC, PYC, 2 * PR, 2 * PR, -p.HALF_PI, 0); p.line(PXC + PR, PYC, PXC + PR, hy); });
+      shadow(cx + 32, TOP + 0.5, 40, 0.09, 0.45);
       const nb = { 0.3: 0, 0.5: 1, 1: 2, 1.5: 3 }[M.m1];
-      for (let i = 0; i < nb; i++) grect(cx + 10 + (i % 2) * 22, TOP - 47 - Math.floor(i / 2) * 12, 20, 12, [[170, 176, 182], [100, 106, 112]], 1);
-      const hh = 20 + 22 * M.m2, hy = 232 + sp;                                                // the hanging weight
-      p.stroke(120, 90, 50); p.strokeWeight(2 * U); p.noFill();
-      p.line(cr, TOP - 29, PXC, TOP - 29); p.arc(PXC, PYC, 2 * PR, 2 * PR, -p.HALF_PI, 0); p.line(PXC + PR, PYC, PXC + PR, hy);
-      grect(PXC + PR - 18, hy, 36, hh, [[170, 176, 182], [100, 106, 112]], 3);
+      for (let i = 0; i < nb; i++) { const bx = cx + 10 + (i % 2) * 22, by = TOP - 47 - Math.floor(i / 2) * 12;
+        grect(bx, by, 20, 12, STEEL, 1.5); p.stroke(255, 255, 255, 150); p.strokeWeight(1); p.line(bx + 3, by + 2.5, bx + 17, by + 2.5); }
+      for (const wx of [cx + 14, cx + 50]) wheel(wx, TOP - 8, 8, sp / 8);
+      c.save(); c.lineJoin = 'round'; c.lineCap = 'round';                                       // the cart's body: glossy blue, a dark outline in its own hue
+      const bg = c.createLinearGradient(0, TOP - 35, 0, TOP - 14); bg.addColorStop(0, 'rgb(170,206,238)'); bg.addColorStop(0.45, 'rgb(104,154,204)'); bg.addColorStop(1, 'rgb(60,108,160)');
+      c.fillStyle = bg; c.strokeStyle = 'rgb(30,70,112)'; c.lineWidth = 1.4; c.beginPath(); c.roundRect(cx, TOP - 35, 64, 21, 3.5); c.fill(); c.stroke();
+      c.strokeStyle = 'rgba(255,255,255,0.6)'; c.lineWidth = 1.5; c.beginPath(); c.moveTo(cx + 5, TOP - 31.5); c.lineTo(cx + 59, TOP - 31.5); c.stroke();
+      c.fillStyle = 'rgb(60,66,74)'; c.beginPath(); c.arc(cr, TOP - 29, 2.2, 0, 2 * Math.PI); c.fill(); c.restore();   // where the string is tied
+      weight(PXC + PR - 18, hy, 36, hh);
       lab('$m_1$', cx + 32, TOP - 21 + fh * 0.36, 'c', fh, WHITE); lab('$m_2$', PXC + PR, hy + hh / 2 + fh * 0.36, 'c', fh, WHITE);
       motion(cx + 32, 112, v, 22, BLUE, '$\\overline{v}$', fh);
       if (t > 0) motion(cx + 32, 84, M.a, 12, ORANGE, '$\\overline{a}$', fh);
@@ -119,15 +137,18 @@ new p5((p) => {
     } else {
       const PCX = 190, PCY = 66, PR = 28, X1 = PCX - PR, X2 = PCX + PR;
       p.stroke(...INKC); p.strokeWeight(1.5 * U); p.line(0, 372, SW, 372);
-      grect(120, 8, 140, 12, [[150, 156, 162], [110, 116, 122]], 2);                          // the ceiling bracket
-      p.stroke(110); p.strokeWeight(5 * U); p.line(PCX, 20, PCX, PCY);
-      pulley(PCX, PCY, PR);
+      grect(120, 8, 140, 12, [[176, 182, 188], [132, 138, 146], [100, 106, 114]], 2);         // the ceiling bracket, bolted at both ends
+      p.stroke(255, 255, 255, 150); p.strokeWeight(1); p.line(123, 10.2, 257, 10.2);
+      p.noStroke(); for (const bx of [130, 250]) { p.fill(70, 76, 84); p.circle(bx, 14, 5); p.fill(214, 220, 226); p.circle(bx - 0.6, 13.4, 2); }
+      p.strokeCap(p.SQUARE);
+      p.stroke(92, 98, 106); p.strokeWeight(5 * U); p.line(PCX, 20, PCX, PCY);
+      p.stroke(190, 196, 204); p.strokeWeight(1.6 * U); p.line(PCX - 1, 20, PCX - 1, PCY);
+      p.strokeCap(p.ROUND);
       const h1 = 18 + 22 * M.m1, h2 = 18 + 22 * M.m2;
       const y1 = 200 - M.dir * sp, y2 = 200 + M.dir * sp;                                      // tops of the bodies: m2 down for dir = +1
-      p.stroke(120, 90, 50); p.strokeWeight(2 * U); p.noFill();
-      p.line(X1, PCY, X1, y1); p.line(X2, PCY, X2, y2); p.arc(PCX, PCY, 2 * PR, 2 * PR, p.PI, 2 * p.PI);
-      grect(X1 - 18, y1, 36, h1, [[170, 176, 182], [100, 106, 112]], 3);
-      grect(X2 - 18, y2, 36, h2, [[170, 176, 182], [100, 106, 112]], 3);
+      pulley(PCX, PCY, PR, M.dir * sp / PR);
+      string(() => { p.line(X1, PCY, X1, y1); p.line(X2, PCY, X2, y2); p.arc(PCX, PCY, 2 * PR, 2 * PR, p.PI, 2 * p.PI); });
+      weight(X1 - 18, y1, 36, h1); weight(X2 - 18, y2, 36, h2);
       lab('$m_1$', X1, y1 + h1 / 2 + fh * 0.36, 'c', fh, WHITE); lab('$m_2$', X2, y2 + h2 / 2 + fh * 0.36, 'c', fh, WHITE);
       if (t > 0 && M.a > 1e-9) { fallArrows(X1 - 32, y1, h1, M.dir > 0 ? -v : v, M.dir > 0 ? -M.a : M.a, fh, -1); fallArrows(X2 + 32, y2, h2, M.dir > 0 ? v : -v, M.dir > 0 ? M.a : -M.a, fh, 1); }
     }
@@ -135,12 +156,48 @@ new p5((p) => {
     lab(__('tilannekuva'), 10, ty, 'l', fh, INKC);
     lab(`$t = ${tx(t, 2)}\\,\\text{s}$`, SW - 8, ty, 'r', fh, INKC);
   }
+  // a soft flat shadow: centre, half-width, flattening and strength
+  function shadow(cx, cy, r, flat, al) {
+    const c = p.drawingContext; c.save(); c.translate(cx, cy); c.scale(1, flat); const sh = c.createRadialGradient(0, 0, 2, 0, 0, r);
+    sh.addColorStop(0, `rgba(0,0,0,${al})`); sh.addColorStop(1, 'rgba(0,0,0,0)'); c.fillStyle = sh; c.beginPath(); c.arc(0, 0, r, 0, 2 * Math.PI); c.fill(); c.restore();
+  }
+  // the string: a dark edge and a lighter core, along the same path as before
+  function string(path) {
+    p.noFill(); p.strokeCap(p.SQUARE);
+    p.stroke(88, 62, 30); p.strokeWeight(2.6 * U); path();
+    p.stroke(176, 136, 84); p.strokeWeight(1.1 * U); path();
+    p.strokeCap(p.ROUND);
+  }
+  // a wheel of the cart: tyre, bright hub and a mark that turns by rot
+  function wheel(x, y, r, rot) {
+    const c = p.drawingContext; c.save(); c.lineCap = 'round';
+    c.fillStyle = 'rgb(34,36,40)'; c.strokeStyle = 'rgb(10,10,12)'; c.lineWidth = 1; c.beginPath(); c.arc(x, y, r, 0, 2 * Math.PI); c.fill(); c.stroke();
+    const rg = c.createRadialGradient(x - 0.2 * r, y - 0.2 * r, 0.3, x, y, 0.6 * r); rg.addColorStop(0, 'rgb(255,255,255)'); rg.addColorStop(1, 'rgb(196,204,212)');
+    c.fillStyle = rg; c.beginPath(); c.arc(x, y, 0.56 * r, 0, 2 * Math.PI); c.fill();
+    c.strokeStyle = 'rgb(40,46,54)'; c.lineWidth = 1.4; c.beginPath(); c.moveTo(x - 0.46 * r * Math.cos(rot), y - 0.46 * r * Math.sin(rot)); c.lineTo(x + 0.46 * r * Math.cos(rot), y + 0.46 * r * Math.sin(rot)); c.stroke();
+    c.restore();
+  }
+  // a hanging weight: steel lit from above, a glint down its left side, a small eye for the string on top
+  function weight(x, y, w, h) {
+    p.noFill(); p.stroke(70, 76, 84); p.strokeWeight(1.6); p.circle(x + w / 2, y - 1.5, 5);
+    grect(x, y, w, h, [[170, 176, 182], [128, 134, 142], [96, 102, 110]], 3);
+    p.noStroke(); p.fill(255, 255, 255, 70); p.rect(x + 3, y + 3, 3, h - 6, 1.5);
+    p.stroke(255, 255, 255, 130); p.strokeWeight(1); p.line(x + 4, y + 2, x + w - 4, y + 2);
+  }
+  // a thin arrow with an open head (a velocity or an acceleration, never a force), on a white edge over the picture
+  function openArrow(x1, y1, x2, y2, col) {
+    const a = Math.atan2(y2 - y1, x2 - x1), hx = (q) => x2 - 9.4 * U * Math.cos(a + q), hy = (q) => y2 - 9.4 * U * Math.sin(a + q);
+    p.noFill(); p.strokeJoin(p.ROUND);
+    for (const [cc, w] of [[[255, 255, 255, 225], 5.2 * U], [col, 2.5 * U]]) {
+      p.stroke(...cc); p.strokeWeight(w); p.line(x1, y1, x2, y2);
+      p.beginShape(); p.vertex(hx(0.56), hy(0.56)); p.vertex(x2, y2); p.vertex(hx(-0.56), hy(-0.56)); p.endShape();
+    }
+  }
   // a horizontal thin arrow with an open head, in the situation picture (positive = right)
   function motion(x0, y, val, scale, col, name, fh) {
     if (Math.abs(val) < 0.02) return;
     const L = Math.max(10, Math.min(Math.abs(val) * scale, 120)), x2 = x0 + Math.sign(val) * L;
-    p.stroke(...col); p.strokeWeight(2.5 * U); p.line(x0, y, x2, y);
-    p.line(x2, y, x2 - Math.sign(val) * 8 * U, y - 5 * U); p.line(x2, y, x2 - Math.sign(val) * 8 * U, y + 5 * U);
+    openArrow(x0, y, x2, y, col);
     lab(name, x2 + Math.sign(val) * 6, y + fh * 0.36, val > 0 ? 'l' : 'r', fh, col);
   }
   // vertical thin arrows beside a hanging body: velocity (blue, nearer the body) and acceleration (orange); val > 0 downward
@@ -149,16 +206,21 @@ new p5((p) => {
     const arr = (xx, val, scale, col, name) => {
       if (Math.abs(val) < 0.02) return;
       const L = Math.max(10, Math.min(Math.abs(val) * scale, 44)), d = Math.sign(val), y2 = yc + d * L;
-      p.stroke(...col); p.strokeWeight(2.5 * U); p.line(xx, yc, xx, y2);
-      p.line(xx, y2, xx - 5 * U, y2 - d * 8 * U); p.line(xx, y2, xx + 5 * U, y2 - d * 8 * U);
+      openArrow(xx, yc, xx, y2, col);
       lab(name, xx, d > 0 ? y2 + 6 + fh * 0.8 : y2 - 6, 'c', fh, col);
     };
     arr(x, v, 16, BLUE, '$\\overline{v}$'); arr(x + side * 24, a, 9, ORANGE, '$\\overline{a}$');
   }
-  function pulley(x, y, r) {
-    p.stroke(...INKC); p.strokeWeight(2 * U); p.fill(196, 204, 212); p.circle(x, y, 2 * r);
-    p.fill(255); p.stroke(138, 150, 163); p.strokeWeight(1.5 * U); p.circle(x, y, 2 * r - 10);
-    p.fill(...INKC); p.noStroke(); p.circle(x, y, 5);
+  // the pulley: a steel rim with the string's groove, a pale disc with three spokes that turn with the string, an axle
+  function pulley(x, y, r, rot) {
+    const c = p.drawingContext; c.save();
+    const rg = c.createRadialGradient(x - 0.35 * r, y - 0.4 * r, 1, x, y, r); rg.addColorStop(0, 'rgb(232,236,240)'); rg.addColorStop(1, 'rgb(160,170,182)');
+    c.fillStyle = rg; c.strokeStyle = 'rgb(31,41,51)'; c.lineWidth = 2 * U; c.beginPath(); c.arc(x, y, r, 0, 2 * Math.PI); c.fill(); c.stroke();
+    const ri = r - 5; c.fillStyle = 'rgb(250,251,252)'; c.strokeStyle = 'rgb(138,150,163)'; c.lineWidth = 1.5 * U; c.beginPath(); c.arc(x, y, ri, 0, 2 * Math.PI); c.fill(); c.stroke();
+    c.strokeStyle = 'rgb(150,160,172)'; c.lineWidth = Math.max(1.2, r * 0.09); c.lineCap = 'round';
+    for (const q of [0, 2 * Math.PI / 3, 4 * Math.PI / 3]) { c.beginPath(); c.moveTo(x, y); c.lineTo(x + (ri - 1.5) * Math.cos(rot + q), y + (ri - 1.5) * Math.sin(rot + q)); c.stroke(); }
+    c.fillStyle = 'rgb(31,41,51)'; c.beginPath(); c.arc(x, y, 2.5, 0, 2 * Math.PI); c.fill();
+    c.fillStyle = 'rgba(255,255,255,0.8)'; c.beginPath(); c.arc(x - 0.7, y - 0.7, 0.9, 0, 2 * Math.PI); c.fill(); c.restore();
   }
 
   // --- the force diagrams: each body a plain rectangle, every force from its point of application, one scale for both ---

@@ -81,10 +81,25 @@ new p5((p) => {
     window.simState.labels = labels;
   };
 
-  // --- the scene: the 0-80 m scale, the two balls with trail dots and velocity arrows, the glass tube when there is no air ---
+  // --- the scene: sky with sun, clouds and hills (air) or a dim laboratory wall (vacuum), the 0-80 m scale, the glass tube with
+  // its metal end caps when there is no air, the ground, the two balls with their shadows, trail dots and velocity arrows.
+  // Drawing only: every position is SY(fallen distance) as before. ---
   function scene(air, mA, mB, vA, vB, yA, yB, ts, fh) {
-    const bgc = air ? [[190, 221, 248], [236, 246, 255]] : [[226, 224, 240], [246, 245, 252]];
-    grect(SC.x0, 30, SC.x1 - SC.x0, SC.ground - 30, bgc, false, 0);
+    const c = p.drawingContext, W = SC.x1 - SC.x0;
+    if (air) {
+      grect(SC.x0, 30, W, SC.ground - 30, [[150, 200, 245], [206, 230, 251], [240, 248, 255]], false, 0);
+      c.save(); c.beginPath(); c.rect(SC.x0, 30, W, SC.ground - 30); c.clip();
+      const sg = c.createRadialGradient(212, 58, 2, 212, 58, 58); sg.addColorStop(0, 'rgba(255,246,200,0.95)'); sg.addColorStop(0.16, 'rgba(255,236,170,0.7)'); sg.addColorStop(1, 'rgba(255,236,170,0)');
+      c.fillStyle = sg; c.fillRect(SC.x0, 30, W, 130); p.noStroke(); p.fill(255, 244, 196); p.circle(212, 58, 18);
+      for (const [x, y, q] of [[78, 86, 0.9], [196, 150, 1.1], [92, 232, 0.8]]) { p.fill(255, 255, 255, 190);
+        p.ellipse(x, y, 54 * q, 13 * q); p.ellipse(x - 12 * q, y - 5 * q, 24 * q, 15 * q); p.ellipse(x + 5 * q, y - 8 * q, 30 * q, 19 * q); p.ellipse(x + 20 * q, y - 3 * q, 22 * q, 12 * q); }
+      const hills = (col, base, a1, f1, a2, f2, ph) => { p.fill(...col); p.beginShape(); p.vertex(SC.x0, SC.ground);
+        for (let x = SC.x0; x <= SC.x1; x += 8) p.vertex(x, base - a1 * Math.sin(x * f1 + ph) - a2 * Math.sin(x * f2 + 2 * ph)); p.vertex(SC.x1, SC.ground); p.endShape(p.CLOSE); };
+      hills([168, 196, 226], SC.ground - 22, 9, 0.022, 4, 0.051, 0.5); hills([136, 176, 168], SC.ground - 9, 6, 0.031, 3, 0.07, 2.1);
+      c.restore();
+    } else {
+      grect(SC.x0, 30, W, SC.ground - 30, [[214, 212, 232], [236, 235, 246], [246, 245, 252]], false, 0);
+    }
     // metre scale: ticks every 10 m, numbers every 20 m, light guide lines across the scene
     p.stroke(60); p.strokeWeight(1.5); p.line(SC.ruler, SY(0), SC.ruler, SY(H));
     for (let m = 0; m <= H; m += 10) {
@@ -93,50 +108,79 @@ new p5((p) => {
     }
     for (let m = 0; m <= H; m += 20) lab(`$${m}$`, SC.ruler - 10, SY(m) + fh * 0.36, 'r', fh);
     lab('$\\text{m}$', SC.ruler - 10, 22, 'r', fh);
-    // glass tube: only the vacuum has one
-    if (!air) {
-      p.noFill(); p.stroke(120, 150, 180); p.strokeWeight(3); p.rect(SC.ruler + 14, 34, SC.x1 - SC.ruler - 22, SC.ground - 34, 12);
-      p.stroke(255, 255, 255, 190); p.strokeWeight(2); p.line(SC.ruler + 22, 48, SC.ruler + 22, SC.ground - 16);
-    }
-    // ground
-    grect(SC.x0, SC.ground, SC.x1 - SC.x0, 14, [[150, 118, 76], [108, 82, 50]], false, 0);
-    for (const [bx, m, c, letter, v, y] of [[SC.ax, mA, COL.A, 'A', vA, yA], [SC.bx, mB, COL.B, 'B', vB, yB]]) {
-      // trail dots at every whole second visited so far
-      for (let s = 0; s <= Math.min(T, Math.floor(tmax + 1e-9)); s++) { p.noStroke(); p.fill(...c, 170); p.circle(bx - 20, SY(fallen(m, s, air)), 5); }
-      ball(bx, SY(y), c);
+    // ground: grass outdoors, a laboratory floor under the tube; a light top edge
+    grect(SC.x0, SC.ground, W, 14, air ? [[104, 168, 96], [128, 104, 62], [104, 80, 48]] : [[176, 150, 112], [128, 100, 66]], false, 0);
+    p.stroke(255, 255, 255, 110); p.strokeWeight(1); p.line(SC.x0, SC.ground + 0.5, SC.x1, SC.ground + 0.5);
+    const tx0 = SC.ruler + 14, tw = SC.x1 - SC.ruler - 22;
+    // glass tube, back: only the vacuum has one. A faint tint, then the balls, then the reflections in front
+    if (!air) { c.save(); const tg = c.createLinearGradient(tx0, 0, tx0 + tw, 0); tg.addColorStop(0, 'rgba(180,205,228,0.38)'); tg.addColorStop(0.25, 'rgba(238,245,249,0.16)'); tg.addColorStop(0.8, 'rgba(238,245,249,0.12)'); tg.addColorStop(1, 'rgba(150,180,208,0.4)');
+      c.fillStyle = tg; c.beginPath(); c.roundRect(tx0, 34, tw, SC.ground - 34, 12); c.fill(); c.restore(); }
+    for (const [bx, m, col, letter, v, y] of [[SC.ax, mA, COL.A, 'A', vA, yA], [SC.bx, mB, COL.B, 'B', vB, yB]]) {
+      // the ball's shadow on the ground: sharper and darker as the ball comes down
+      const near = Math.min(1, y / H); p.noStroke(); p.fill(0, 0, 0, 22 + 70 * near); p.ellipse(bx, SC.ground + 3, 30 - 8 * near, 5);
+      // trail dots at every whole second visited so far, each with a soft glow
+      for (let s = 0; s <= Math.min(T, Math.floor(tmax + 1e-9)); s++) { const dy = SY(fallen(m, s, air)); p.noStroke(); p.fill(...col, 55); p.circle(bx - 20, dy, 10); p.fill(...col, 220); p.circle(bx - 20, dy, 5); }
+      if (running && v > 1) {                                             // speed streaks above a falling ball: the longer, the faster
+        p.strokeWeight(2); for (const [dx, f] of [[-7, 0.7], [0, 1], [7, 0.8]]) { p.stroke(255, 255, 255, 170 * f); p.line(bx + dx, SY(y) - 15, bx + dx, SY(y) - 15 - v * 0.9 * f); }
+      }
+      ball(bx, SY(y), col);
       if (v > 0.01) arrow(bx + 20, SY(y), bx + 20, SY(y) + v * 1.4, VEL);
-      lab(`$\\text{${letter}}$`, bx, 24 + fh * 0.36, 'c', fh, c);
+      lab(`$\\text{${letter}}$`, bx, 24 + fh * 0.36, 'c', fh, col);
+    }
+    if (!air) {                                                           // the tube's wall, reflections and metal end caps, in front of the balls
+      p.noFill(); p.stroke(120, 150, 180); p.strokeWeight(3); p.rect(tx0, 34, tw, SC.ground - 34, 12);
+      p.stroke(255, 255, 255, 200); p.strokeWeight(3); p.line(tx0 + 8, 52, tx0 + 8, SC.ground - 20);
+      p.stroke(255, 255, 255, 110); p.strokeWeight(1.5); p.line(tx0 + 14, 60, tx0 + 14, SC.ground - 60); p.line(tx0 + tw - 7, 70, tx0 + tw - 7, SC.ground - 30);
+      grect(tx0 - 5, 32, tw + 10, 8, [[226, 231, 236], [196, 204, 212], [140, 150, 162]], false, 3);
+      grect(tx0 - 5, SC.ground - 7, tw + 10, 9, [[226, 231, 236], [196, 204, 212], [140, 150, 162]], false, 3);
     }
   }
+  // a glossy ball: shaded body, darker rim below, a bright highlight
   function ball(cx, cy, c) {
     const r = 13, ctx = p.drawingContext; ctx.save();
-    const gr = ctx.createRadialGradient(cx - 4, cy - 5, 2, cx, cy, r);
-    gr.addColorStop(0, `rgb(${c.map((q) => Math.min(255, q + 90)).join(',')})`); gr.addColorStop(1, `rgb(${c.join(',')})`);
-    ctx.fillStyle = gr; ctx.strokeStyle = 'rgba(0,0,0,0.45)'; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(cx, cy, r, 0, 2 * Math.PI); ctx.fill(); ctx.stroke(); ctx.restore();
+    const gr = ctx.createRadialGradient(cx - 4, cy - 5, 1.5, cx, cy, r);
+    gr.addColorStop(0, `rgb(${c.map((q) => Math.min(255, q + 110)).join(',')})`); gr.addColorStop(0.55, `rgb(${c.join(',')})`); gr.addColorStop(1, `rgb(${c.map((q) => Math.round(q * 0.62)).join(',')})`);
+    ctx.fillStyle = gr; ctx.strokeStyle = 'rgba(0,0,0,0.45)'; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(cx, cy, r, 0, 2 * Math.PI); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = 'rgba(255,255,255,0.85)'; ctx.beginPath(); ctx.ellipse(cx - 4.5, cy - 6, 3.2, 2, -0.6, 0, 2 * Math.PI); ctx.fill(); ctx.restore();
   }
-  function arrow(x1, y1, x2, y2, c) {
-    p.stroke(255, 255, 255, 220); p.strokeWeight(6); p.line(x1, y1, x2, y2 - 6);
-    p.stroke(...c); p.strokeWeight(3.5); p.line(x1, y1, x2, y2 - 6);
-    p.fill(...c); p.stroke(255, 255, 255, 220); p.strokeWeight(1.5); p.triangle(x2, y2 + 2, x2 - 6, y2 - 8, x2 + 6, y2 - 8);
+  // the velocity vector: a straight shaft and a sharp filled head, velocity blue on a white edge, pointing down;
+  // its length is v · 1,4 px (the head shrinks with a very short vector so that the tip always marks the length)
+  function arrow(x1, y1, x2, y2, col) {
+    const c = p.drawingContext, L = y2 - y1, hl = Math.min(15, L * 0.7), hw = hl * 0.42, blue = `rgb(${col.join(',')})`;
+    c.save(); c.translate(x1, y1); c.rotate(Math.PI / 2); c.lineCap = 'butt'; c.lineJoin = 'miter';
+    const head = () => { c.beginPath(); c.moveTo(L, 0); c.lineTo(L - hl, -hw); c.lineTo(L - hl * 0.8, 0); c.lineTo(L - hl, hw); c.closePath(); };
+    c.strokeStyle = 'rgba(255,255,255,0.95)'; c.lineWidth = 7.5; c.beginPath(); c.moveTo(-1.5, 0); c.lineTo(L - hl * 0.8, 0); c.stroke();
+    head(); c.lineWidth = 4; c.lineJoin = 'round'; c.stroke();
+    c.strokeStyle = blue; c.lineWidth = 4; c.beginPath(); c.moveTo(0, 0); c.lineTo(L - hl * 0.8, 0); c.stroke();
+    head(); c.fillStyle = blue; c.fill();
+    c.restore();
   }
 
   // --- the (t,v) graph: gridlines, the faint law v = g t, both lines drawn so far, whole-second dots, the present moment ---
   function graph(air, mA, mB, ts, fh) {
-    p.noStroke(); p.fill(255); p.rect(G.x0, G.y1, G.x1 - G.x0, G.y0 - G.y1);
+    // the plot lies on a white card; its soft shadow is three pale outlines (no canvas blur: light on a phone)
+    p.noFill(); for (const [w, a] of [[7, 7], [4, 10], [1.5, 16]]) { p.stroke(31, 41, 51, a); p.strokeWeight(w); p.rect(246, 9, 346, 384, 10); }
+    p.noStroke(); p.fill(255); p.rect(246, 8, 346, 384, 10);
     p.stroke(228); p.strokeWeight(1);
     for (let s = 1; s <= T; s++) p.line(GX(s), G.y0, GX(s), G.y1);
     for (let v = 10; v <= 40; v += 10) p.line(G.x0, GY(v), G.x1, GY(v));
     // the law v = g t, faint and dashed
     p.stroke(120); p.strokeWeight(1.5); p.drawingContext.setLineDash([6, 6]); p.line(GX(0), GY(0), GX(T), GY(g * T)); p.drawingContext.setLineDash([]);
     for (const [c, m, sq] of [[COL.A, mA, true], [COL.B, mB, false]]) {
-      p.noFill(); p.stroke(...c); p.strokeWeight(3.2); p.strokeJoin(p.ROUND);
+      p.noFill(); p.strokeJoin(p.ROUND);
+      for (const [w, al] of [[9, 46], [3.2, 255]]) {                      // a soft glow under the line, then the line
+      p.stroke(...c, al); p.strokeWeight(w);
       if (tmax > 0) { p.beginShape(); for (let s = 0; s < tmax - 1e-9; s += 0.05) p.vertex(GX(s), GY(speed(m, s, air))); p.vertex(GX(tmax), GY(speed(m, tmax, air))); p.endShape(); }
+      }
       p.stroke(255); p.strokeWeight(1.5); p.fill(...c);
       for (let s = 0; s <= Math.min(T, Math.floor(tmax + 1e-9)); s++) { if (sq) p.circle(GX(s), GY(speed(m, s, air)), 8); else p.rect(GX(s) - 4, GY(speed(m, s, air)) - 4, 8, 8, 1.5); }
     }
     // the present moment: a dashed vertical line and a ring on each line
     p.stroke(90); p.strokeWeight(1.2); p.drawingContext.setLineDash([5, 5]); p.line(GX(tau), G.y0, GX(tau), G.y1); p.drawingContext.setLineDash([]);
-    for (const [c, m] of [[COL.A, mA], [COL.B, mB]]) { p.fill(255); p.stroke(...c); p.strokeWeight(3); p.circle(GX(tau), GY(speed(m, tau, air)), 12); }
+    for (const [c, m] of [[COL.A, mA], [COL.B, mB]]) { const px = GX(tau), py = GY(speed(m, tau, air));
+      p.noStroke(); p.fill(...c, 50); p.circle(px, py, 24);                                                // halo: this is now
+      if (running) { const q = (p.millis() % 900) / 900; p.noFill(); p.stroke(...c, 150 * (1 - q)); p.strokeWeight(2); p.circle(px, py, 14 + 26 * q); }   // a ring spreads from it while the clock runs
+      p.fill(255); p.stroke(...c); p.strokeWeight(3); p.circle(px, py, 12); }
     // axes
     p.stroke(60); p.strokeWeight(1.5); p.noFill(); p.line(G.x0, G.y0, G.x1 + 8, G.y0); p.line(G.x0, G.y0, G.x0, G.y1 - 8);
     p.noStroke(); p.fill(60);

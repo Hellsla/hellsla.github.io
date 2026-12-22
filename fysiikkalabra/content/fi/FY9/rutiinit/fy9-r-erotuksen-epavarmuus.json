@@ -1,0 +1,85 @@
+{
+ "v": 1,
+ "nimi": "Erotuksen epävarmuus",
+ "variantit": {
+  "pituus-mm": {
+   "tilanne": {
+    "jousi": "Opiskelija mittaa viivaimella jousen pituuden ennen kuormitusta ja kuormituksen aikana. Ensimmäinen lukema on $x_1={{x1}}\\,\\text{mm}$ ja toinen $x_2={{x2}}\\,\\text{mm}$. Kummankin lukeman epävarmuus on $u={{u}}\\,\\text{mm}$.",
+    "tanko": "Viivain on asetettu metallitangon viereen. Tangon toisen pään kohdalla lukema on $x_1={{x1}}\\,\\text{mm}$ ja toisen pään kohdalla $x_2={{x2}}\\,\\text{mm}$. Kummankin lukeman epävarmuus on $u={{u}}\\,\\text{mm}$.",
+    "kuminauha": "Opiskelija mittaa viivaimella kuminauhan pituuden vetämättömänä ja vedettynä. Lukemat ovat $x_1={{x1}}\\,\\text{mm}$ ja $x_2={{x2}}\\,\\text{mm}$. Kummankin lukeman epävarmuus on $u={{u}}\\,\\text{mm}$."
+   },
+   "kysymys": "Laske erotuksen $\\Delta x=x_2-x_1$ epävarmuus $u(\\Delta x)$ yksikössä $\\text{mm}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: lukemat $x_1={{x1}}\\,\\text{mm}$ ja $x_2={{x2}}\\,\\text{mm}$, kummankin lukeman epävarmuus $u={{u}}\\,\\text{mm}$. Kysytty: erotuksen $\\Delta x=x_2-x_1$ epävarmuus $u(\\Delta x)$ yksikössä $\\text{mm}$.",
+    "**Periaate.** Kun kaksi lukemaa vähennetään toisistaan, kummankin epävarmuus vaikuttaa erotukseen. Pahimmassa tapauksessa virheet ovat vastakkaiset, joten epävarmuudet summautuvat. Erotuksen arvo ei vaikuta sen epävarmuuteen.",
+    "**Kaava.** $u(\\Delta x)=u_1+u_2$, ja koska $u_1=u_2=u$, saadaan $u(\\Delta x)=u+u$.",
+    "**Muunnokset.** Ei tarvita: kaikki arvot ovat yksikössä $\\text{mm}$.",
+    "**Sijoitus.** $u(\\Delta x)={{u}}\\,\\text{mm}+{{u}}\\,\\text{mm}$",
+    "**Vastaus.** $u(\\Delta x)={{a}}\\,\\text{mm}$. Epävarmuus ilmoitetaan yleensä yhdellä tai kahdella merkitsevällä numerolla. Annetuissa epävarmuuksissa niitä on {{sn}}, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Erotuksen epävarmuus on suurempi kuin yhden lukeman epävarmuus: ${{a}}\\,\\text{mm}>{{u}}\\,\\text{mm}$."
+   ]
+  },
+  "pituus-cm": {
+   "tilanne": {
+    "rata": "Opiskelija lukee mittanauhasta kärryn paikat radalla: alussa $x_1={{x1}}\\,\\text{cm}$ ja lopussa $x_2={{x2}}\\,\\text{cm}$. Kummankin lukeman epävarmuus on $u={{u}}\\,\\text{cm}$.",
+    "heiluri": "Heilurin pituutta mitataan viivaimella. Kiinnityskohdan lukema on $x_1={{x1}}\\,\\text{cm}$ ja kuulan keskipisteen lukema $x_2={{x2}}\\,\\text{cm}$. Kummankin lukeman epävarmuus on $u={{u}}\\,\\text{cm}$.",
+    "pomppu": "Kuulan pomppukorkeus luetaan seinällä olevasta mittakepistä: kuulan alareunan lukema lähtöhetkellä on $x_1={{x1}}\\,\\text{cm}$ ja ylimmässä kohdassa $x_2={{x2}}\\,\\text{cm}$. Kummankin lukeman epävarmuus on $u={{u}}\\,\\text{cm}$."
+   },
+   "kysymys": "Laske erotuksen $\\Delta x=x_2-x_1$ epävarmuus $u(\\Delta x)$ yksikössä $\\text{cm}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: lukemat $x_1={{x1}}\\,\\text{cm}$ ja $x_2={{x2}}\\,\\text{cm}$, kummankin lukeman epävarmuus $u={{u}}\\,\\text{cm}$. Kysytty: erotuksen $\\Delta x=x_2-x_1$ epävarmuus $u(\\Delta x)$ yksikössä $\\text{cm}$.",
+    "**Periaate.** Kun kaksi lukemaa vähennetään toisistaan, kummankin epävarmuus vaikuttaa erotukseen. Pahimmassa tapauksessa virheet ovat vastakkaiset, joten epävarmuudet summautuvat. Erotuksen arvo ei vaikuta sen epävarmuuteen.",
+    "**Kaava.** $u(\\Delta x)=u_1+u_2$, ja koska $u_1=u_2=u$, saadaan $u(\\Delta x)=u+u$.",
+    "**Muunnokset.** Ei tarvita: kaikki arvot ovat yksikössä $\\text{cm}$.",
+    "**Sijoitus.** $u(\\Delta x)={{u}}\\,\\text{cm}+{{u}}\\,\\text{cm}$",
+    "**Vastaus.** $u(\\Delta x)={{a}}\\,\\text{cm}$. Epävarmuus ilmoitetaan yleensä yhdellä tai kahdella merkitsevällä numerolla. Annetuissa epävarmuuksissa niitä on {{sn}}, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Erotuksen epävarmuus on suurempi kuin yhden lukeman epävarmuus: ${{a}}\\,\\text{cm}>{{u}}\\,\\text{cm}$."
+   ]
+  },
+  "massa": {
+   "tilanne": {
+    "keittio": "Vettä haihtuu astiasta. Keittiövaaka näyttää astian ja veden massan alussa $m_1={{m1}}\\,\\text{g}$ ja myöhemmin $m_2={{m2}}\\,\\text{g}$. Kummankin lukeman epävarmuus on $u={{u}}\\,\\text{g}$.",
+    "koulu": "Märkä hiekkanäyte kuivuu. Koulun vaaka näyttää näytteen massan ennen kuivausta $m_1={{m1}}\\,\\text{g}$ ja kuivauksen jälkeen $m_2={{m2}}\\,\\text{g}$. Kummankin lukeman epävarmuus on $u={{u}}\\,\\text{g}$.",
+    "tarkka": "Pieni kasvinäyte kuivuu. Tarkkuusvaaka näyttää näytteen massan ennen kuivausta $m_1={{m1}}\\,\\text{g}$ ja sen jälkeen $m_2={{m2}}\\,\\text{g}$. Kummankin lukeman epävarmuus on $u={{u}}\\,\\text{g}$."
+   },
+   "kysymys": "Laske erotuksen $\\Delta m=m_1-m_2$ epävarmuus $u(\\Delta m)$ yksikössä $\\text{g}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: lukemat $m_1={{m1}}\\,\\text{g}$ ja $m_2={{m2}}\\,\\text{g}$, kummankin lukeman epävarmuus $u={{u}}\\,\\text{g}$. Kysytty: erotuksen $\\Delta m=m_1-m_2$ epävarmuus $u(\\Delta m)$ yksikössä $\\text{g}$.",
+    "**Periaate.** Kun kaksi lukemaa vähennetään toisistaan, kummankin epävarmuus vaikuttaa erotukseen. Pahimmassa tapauksessa virheet ovat vastakkaiset, joten epävarmuudet summautuvat. Erotuksen arvo ei vaikuta sen epävarmuuteen.",
+    "**Kaava.** $u(\\Delta m)=u_1+u_2$, ja koska $u_1=u_2=u$, saadaan $u(\\Delta m)=u+u$.",
+    "**Muunnokset.** Ei tarvita: kaikki arvot ovat yksikössä $\\text{g}$.",
+    "**Sijoitus.** $u(\\Delta m)={{u}}\\,\\text{g}+{{u}}\\,\\text{g}$",
+    "**Vastaus.** $u(\\Delta m)={{a}}\\,\\text{g}$. Epävarmuus ilmoitetaan yleensä yhdellä tai kahdella merkitsevällä numerolla. Annetuissa epävarmuuksissa niitä on {{sn}}, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Erotuksen epävarmuus on suurempi kuin yhden lukeman epävarmuus: ${{a}}\\,\\text{g}>{{u}}\\,\\text{g}$."
+   ]
+  },
+  "aika": {
+   "tilanne": {
+    "video": "Opiskelija lukee videolta kaksi ajanhetkeä: kärryn lähdön $t_1={{t1}}\\,\\text{s}$ ja maaliintulon $t_2={{t2}}\\,\\text{s}$. Lähtöhetken epävarmuus on $u_1={{u1}}\\,\\text{s}$ ja maaliintulon $u_2={{u2}}\\,\\text{s}$.",
+    "kasikello": "Opiskelija lukee puhelimen sekuntikellosta kokeen alkamis- ja päättymishetken: alku $t_1={{t1}}\\,\\text{s}$ ja loppu $t_2={{t2}}\\,\\text{s}$. Alun epävarmuus on $u_1={{u1}}\\,\\text{s}$ ja lopun $u_2={{u2}}\\,\\text{s}$, koska lopetushetken ajoittaminen on vaikeampaa.",
+    "kytkin": "Tiedonkeruulaite tallentaa kytkimen aukeamishetken $t_1={{t1}}\\,\\text{s}$ ja sulkeutumishetken $t_2={{t2}}\\,\\text{s}$. Aukeamisen epävarmuus on $u_1={{u1}}\\,\\text{s}$ ja sulkeutumisen $u_2={{u2}}\\,\\text{s}$, koska kosketin kimpoilee sulkeutuessaan."
+   },
+   "kysymys": "Laske erotuksen $\\Delta t=t_2-t_1$ epävarmuus $u(\\Delta t)$ yksikössä $\\text{s}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: lukemat $t_1={{t1}}\\,\\text{s}$ ja $t_2={{t2}}\\,\\text{s}$, epävarmuudet $u_1={{u1}}\\,\\text{s}$ ja $u_2={{u2}}\\,\\text{s}$. Kysytty: erotuksen $\\Delta t=t_2-t_1$ epävarmuus $u(\\Delta t)$ yksikössä $\\text{s}$.",
+    "**Periaate.** Kun kaksi lukemaa vähennetään toisistaan, kummankin epävarmuus vaikuttaa erotukseen. Pahimmassa tapauksessa virheet ovat vastakkaiset, joten epävarmuudet summautuvat. Erotuksen arvo ei vaikuta sen epävarmuuteen.",
+    "**Kaava.** $u(\\Delta t)=u_1+u_2$",
+    "**Muunnokset.** Ei tarvita: kaikki arvot ovat yksikössä $\\text{s}$.",
+    "**Sijoitus.** $u(\\Delta t)={{u1}}\\,\\text{s}+{{u2}}\\,\\text{s}$",
+    "**Vastaus.** $u(\\Delta t)={{a}}\\,\\text{s}$. Epävarmuus ilmoitetaan yleensä yhdellä tai kahdella merkitsevällä numerolla. Annetuissa epävarmuuksissa niitä on {{sn}}, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Erotuksen epävarmuus on suurempi kuin kumpikaan yksittäinen epävarmuus: ${{a}}\\,\\text{s}$ on enemmän kuin ${{u1}}\\,\\text{s}$ ja ${{u2}}\\,\\text{s}$."
+   ]
+  }
+ },
+ "virheet": {
+  "pituus-mm-yksi": "Tulos on vain yhden lukeman epävarmuus. Erotukseen vaikuttaa kummankin lukeman epävarmuus, joten ne lasketaan yhteen: $u(\\Delta x)=u_1+u_2$.",
+  "pituus-mm-erotus": "Tulos on lukemien erotus, ei sen epävarmuus. Epävarmuus kertoo, kuinka tarkasti erotus tunnetaan, ja se saadaan lukemien epävarmuuksista: $u(\\Delta x)=u_1+u_2$.",
+  "pituus-cm-yksi": "Tulos on vain yhden lukeman epävarmuus. Erotukseen vaikuttaa kummankin lukeman epävarmuus, joten ne lasketaan yhteen: $u(\\Delta x)=u_1+u_2$.",
+  "pituus-cm-erotus": "Tulos on lukemien erotus, ei sen epävarmuus. Epävarmuus kertoo, kuinka tarkasti erotus tunnetaan, ja se saadaan lukemien epävarmuuksista: $u(\\Delta x)=u_1+u_2$.",
+  "massa-yksi": "Tulos on vain yhden lukeman epävarmuus. Erotukseen vaikuttaa kummankin lukeman epävarmuus, joten ne lasketaan yhteen: $u(\\Delta m)=u_1+u_2$.",
+  "massa-erotus": "Tulos on lukemien erotus, ei sen epävarmuus. Epävarmuus kertoo, kuinka tarkasti erotus tunnetaan, ja se saadaan lukemien epävarmuuksista: $u(\\Delta m)=u_1+u_2$.",
+  "aika-vain-u1": "Tulos on vain ensimmäisen lukeman epävarmuus. Erotukseen vaikuttaa myös toisen lukeman epävarmuus, joten ne lasketaan yhteen: $u(\\Delta t)=u_1+u_2$.",
+  "aika-vain-u2": "Tulos on vain toisen lukeman epävarmuus. Erotukseen vaikuttaa myös ensimmäisen lukeman epävarmuus, joten ne lasketaan yhteen: $u(\\Delta t)=u_1+u_2$.",
+  "aika-erotus": "Tulos on lukemien erotus, ei sen epävarmuus. Epävarmuus kertoo, kuinka tarkasti erotus tunnetaan, ja se saadaan lukemien epävarmuuksista: $u(\\Delta t)=u_1+u_2$."
+ }
+}

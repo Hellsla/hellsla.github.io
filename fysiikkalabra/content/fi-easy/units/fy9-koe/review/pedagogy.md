@@ -1,13 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 8f14c57c2ec72c85
+CONTENT-HASH: f20fc9f44f718473
+
+(one line: delta review of s2 d, s3 c, s4 c under B 312; the rest not re-judged)
+
 ## Blocking
 None.
+
 ## Polish
-- Round-1 Polish items still open (none blocks): "Teoriatiivistelmässä" should read "luvun Teoria osassa"; s3 a names the three transfer modes; s4 a hint 1 typo "mistä suureesta".
-- Pie block: "Jokainen tehtävä on laitettu yhteen pääosaan" is abstract; "yhteen moduuliin, siihen, johon se eniten kuuluu" would be easier. The intro also does not say the shares are rounded (they add up to 102 %).
+- s2 d and s4 c: the merged criterion holds several observations for 2 points. Split of points inside it (for example 1 for the observation, 1 for the cause) is not stated; a student can still self-assess, but a short note would help.
+- s3 c reasonableness: the model comparison (open mug, about ten minutes) is given as one example only; the "any justified comparison" wording keeps it fair and not circular.
+- fi-easy: sentences are short and readable; the long criterion in s2 d keeps one idea per sentence.
+
 ## Checked
-- Read the fi-easy block in unit.md and the fi-easy 390 px capture (figure, labels, note all legible, no overflow, the note under the figure).
-- Readability: intro in four short sentences, one idea each; "Katsottiin 16 koetta" is passive but clear; the note "Tämä on alustava luokittelu, ei YTL:n virallinen tilasto. Luvut näyttävät vain suunnan." is plain and short. Only "pääosaan" is hard (Polish).
-- Use: shows where 160 tasks fall by module. Nothing implies a prediction of the next exam; the note limits the claim. Fits after Tehtävien valinta (context for choosing; that section already says to choose by reachable points, not by a familiar topic) and before Ajankäyttö.
-- Values 3, 6, 15, 16, 17, 14, 15, 16 % match the packet and the aria-label; code and percent are beside each slice, so colour is not the only carrier.
-- Round-2 sentence on exact quantities was not reread.
+- s2 d (3 p): the intercept observation and its cause are one 2-point criterion, followed by the conclusion criterion. Gradable, no circularity: the observation is read from the graph and the cause explained.
+- s3 c (4 p): the new reasonableness criterion asks for a justified comparison, not a fixed number, so it is fair and checkable by the student. The earlier criteria are unchanged.
+- s4 c (3 p): the uncertainty is folded into the error-source criterion; measures stay a separate criterion. Clear and gradable.
+- Points sum to 15 per task as stated by the caller (not re-counted).

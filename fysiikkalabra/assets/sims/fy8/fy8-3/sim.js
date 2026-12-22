@@ -130,7 +130,9 @@ new p5((p) => {
   function bohr(S) {
     const { bx, by } = G;
     for (let n = 1; n <= 6; n++) {
-      p.noFill(); p.stroke(...(n === S.na ? INKC : RULEC)); p.strokeWeight((n === S.na ? 2.5 : 1.8) * sk);
+      p.noFill();
+      if (n === S.na) { p.stroke(255, 255, 255, 190); p.strokeWeight(6.5 * sk); p.circle(bx, by, 2 * R(n)); }   // the chosen orbit on a light edge
+      p.stroke(...(n === S.na ? INKC : RULEC)); p.strokeWeight((n === S.na ? 2.5 : 1.8) * sk);
       p.circle(bx, by, 2 * R(n));
     }
     // each ring's number sits on the ring's lowest point over a patch of the panel's background (clear of the nucleus)
@@ -140,7 +142,8 @@ new p5((p) => {
       p.noStroke(); p.fill(...PAPERC.map((v) => v + (255 - v) * u)); p.rect(bx - w / 2, yc - 0.45 * fh, w, 0.9 * fh, 3 * sk);
       lab('$' + n + '$', bx, yc + 0.33 * fh, 'c', MUTEDC);
     }
-    p.fill(...NUC); p.stroke(...INKC); p.strokeWeight(1.5 * sk); p.circle(bx, by, 11 * sk);
+    halo(bx, by, 17 * sk, NUC, 0.3);
+    ball(bx, by, 5.5 * sk, NUC, INKC, 1.5 * sk);
     const L = electronLevel(S);
     const r = R(L.from) + (R(L.to) - R(L.from)) * L.u, a = -0.7 - spin;
     const ex = bx + r * Math.cos(a), ey = by + r * Math.sin(a);
@@ -158,7 +161,11 @@ new p5((p) => {
         else if (A.nEnd === A.na) { const u = anim.t - 1, xs = tx0 - 60 * sk + u * 160 * sk; wave(xs, ty0, xs + 60 * sk, ty0, col); }
       }
     }
-    p.fill(...ELC); p.stroke(255); p.strokeWeight(2 * sk); p.circle(ex, ey, 13 * sk);
+    // the electron: a short fading trail along its orbit, then the sphere
+    const cx = p.drawingContext; cx.save(); cx.lineCap = 'round'; cx.lineWidth = 3 * sk;
+    for (let i = 0; i < 8; i++) { cx.strokeStyle = `rgba(${ELC.join(',')},${0.32 * (1 - i / 8)})`; cx.beginPath(); cx.arc(bx, by, r, a + i * 0.045 + 0.02, a + (i + 1) * 0.045 + 0.02); cx.stroke(); }
+    cx.restore();
+    ball(ex, ey, 6.5 * sk, ELC, [255, 255, 255], 2 * sk);
   }
 
   // --- the level diagram to scale above a shortened gap below n = 2 ---
@@ -173,10 +180,12 @@ new p5((p) => {
     lab('$E\\ (\\text{eV})$', G.title[0], G.title[1], 'l', INKC);
     dashed(l0, G.eTop, l1, G.eTop, MUTEDC, 1.8);
     for (let n = 1; n <= 6; n++) {
-      p.stroke(...((S.mode === 'emis' ? (n === S.ny || n === S.na) : n === S.na) ? INKC : MUTEDC)); p.strokeWeight((n === 1 ? 3 : 2.2) * sk);
+      const sel = S.mode === 'emis' ? (n === S.ny || n === S.na) : n === S.na;
+      if (sel) { p.stroke(255, 255, 255, 200); p.strokeWeight((n === 1 ? 7 : 6.2) * sk); p.line(l0, Y(En(n)), l1, Y(En(n))); }
+      p.stroke(...(sel ? INKC : MUTEDC)); p.strokeWeight((n === 1 ? 3 : 2.2) * sk);
       p.line(l0, Y(En(n)), l1, Y(En(n)));
     }
-    const vals = [[0, '0'], [En(4), '-0{,}85'], [En(3), '-1{,}51'], [En(2), '-3{,}40'], [En(1), '-13{,}6']];
+    const vals = [[0, '0'], [En(4), '-0' + DEC + '85'], [En(3), '-1' + DEC + '51'], [En(2), '-3' + DEC + '40'], [En(1), '-13' + DEC + '6']];
     for (const [E, s] of vals) lab('$' + s + '$', ax - 8 * sk, (E === En(1) ? G.y1 : Y(E)) + 0.36 * fh, 'r', INKC);
     lab('$n = 1$', nx, G.y1 + 0.36 * fh, 'l', INKC);
     for (const n of [2, 3, 4]) lab('$n = ' + n + '$', nx, Y(En(n)) + 0.36 * fh, 'l', INKC);
@@ -191,7 +200,7 @@ new p5((p) => {
     // the electron on its level
     const L = electronLevel(S);
     const yA = L.from === 0 ? G.eTop - 14 * sk : Y(En(L.from)), yB = L.to === 0 ? G.eTop - 14 * sk : Y(En(L.to));
-    p.fill(...ELC); p.stroke(255); p.strokeWeight(2 * sk); p.circle(G.elX, yA + (yB - yA) * L.u, 13 * sk);
+    ball(G.elX, yA + (yB - yA) * L.u, 6.5 * sk, ELC, [255, 255, 255], 2 * sk);
   }
 
   // --- the spectrum strip: UV, visible and IR zones, each on its own linear scale ---
@@ -202,7 +211,11 @@ new p5((p) => {
   function spectrum(S) {
     const { sy0, sy1 } = G;
     for (const z of ZONES) {
-      p.noStroke(); p.fill(...INKC); p.rect(z.x0, sy0, z.x1 - z.x0, sy1 - sy0, 3 * sk);
+      const cz = p.drawingContext; cz.save();
+      const zs = cz.createLinearGradient(0, sy1, 0, sy1 + 6 * sk); zs.addColorStop(0, 'rgba(31,41,51,0.16)'); zs.addColorStop(1, 'rgba(31,41,51,0)');
+      cz.fillStyle = zs; cz.fillRect(z.x0 + 3 * sk, sy1, z.x1 - z.x0 - 6 * sk, 6 * sk);                      // the strip's shadow on the page
+      const zg = cz.createLinearGradient(0, sy0, 0, sy1); zg.addColorStop(0, 'rgb(50,62,74)'); zg.addColorStop(0.3, `rgb(${INKC.join(',')})`); zg.addColorStop(1, 'rgb(20,27,34)');
+      cz.fillStyle = zg; cz.beginPath(); cz.roundRect(z.x0, sy0, z.x1 - z.x0, sy1 - sy0, 3 * sk); cz.fill(); cz.restore();
       lab('$\\text{' + __('zone_' + z.name) + '}$', (z.x0 + z.x1) / 2, G.zy, 'c', MUTEDC);
       for (const t of z.ticks) {
         const x = z.x0 + (t - z.a) / (z.b - z.a) * (z.x1 - z.x0);
@@ -212,7 +225,9 @@ new p5((p) => {
     }
     for (const L of lines) {
       const x = zoneX(L.lambda); if (x === null) continue;
-      p.stroke(...lineColour(L.lambda, true)); p.strokeWeight(4 * sk); p.line(x, sy0 + 3 * sk, x, sy1 - 3 * sk);
+      const lc = lineColour(L.lambda, true);
+      p.stroke(...lc, 70); p.strokeWeight(10 * sk); p.line(x, sy0 + 5 * sk, x, sy1 - 5 * sk);              // a glow round the bright line
+      p.stroke(...lc); p.strokeWeight(4 * sk); p.line(x, sy0 + 3 * sk, x, sy1 - 3 * sk);
     }
     // the current photon's place on the strip, a small ink triangle under it
     const A = anim ? anim.S : S;
@@ -237,14 +252,18 @@ new p5((p) => {
 
   function wave(x1, y1, x2, y2, col) {
     const L = Math.hypot(x2 - x1, y2 - y1), ux = (x2 - x1) / L, uy = (y2 - y1) / L, px = -uy, py = ux, head = 11 * sk, sh = L - head;
-    p.noFill(); p.stroke(...col); p.strokeWeight(3 * sk); p.beginShape();
-    for (let i = 0; i <= 40; i++) { const t = i / 40 * sh, s = 6 * sk * Math.sin(2 * Math.PI * 2.5 * t / sh); p.vertex(x1 + ux * t + px * s, y1 + uy * t + py * s); }
-    p.endShape();
+    const curve = () => { p.beginShape(); for (let i = 0; i <= 40; i++) { const t = i / 40 * sh, s = 6 * sk * Math.sin(2 * Math.PI * 2.5 * t / sh); p.vertex(x1 + ux * t + px * s, y1 + uy * t + py * s); } p.endShape(); };
+    p.noFill(); p.strokeJoin(p.ROUND); p.stroke(255, 255, 255, 215); p.strokeWeight(6.5 * sk); curve();    // on a white edge: clear over the orbits
+    p.stroke(...col); p.strokeWeight(3 * sk); curve();
     const bx = x2 - ux * head, by = y2 - uy * head;
-    p.noStroke(); p.fill(...col); p.triangle(x2, y2, bx + px * 6 * sk, by + py * 6 * sk, bx - px * 6 * sk, by - py * 6 * sk);
+    p.stroke(255, 255, 255, 215); p.strokeWeight(1.5 * sk); p.fill(...col); p.triangle(x2, y2, bx + px * 6 * sk, by + py * 6 * sk, bx - px * 6 * sk, by - py * 6 * sk);
   }
   function arrowV(x, ya, yb, col, alpha) {
     const dir = yb > ya ? 1 : -1, head = 12 * sk;
+    if (alpha === 1) {   // the running transition on a white edge
+      p.stroke(255, 255, 255, 220); p.strokeWeight(6.5 * sk); p.line(x, ya, x, yb - dir * head);
+      p.strokeWeight(3 * sk); p.strokeJoin(p.ROUND); p.fill(255); p.triangle(x, yb, x - 6 * sk, yb - dir * head, x + 6 * sk, yb - dir * head);
+    }
     p.stroke(...col, 255 * alpha); p.strokeWeight(3.5 * sk); p.line(x, ya, x, yb - dir * head);
     p.noStroke(); p.fill(...col, 255 * alpha); p.triangle(x, yb, x - 6 * sk, yb - dir * head, x + 6 * sk, yb - dir * head);
   }
@@ -259,6 +278,15 @@ new p5((p) => {
     y = Math.min(Math.max(y, 0.8 * fh), G.H - 0.3 * fh);
     p.noStroke(); p.fill(...(col || INKC)); p.text(s, x0, y);
     labels.push({ s, x0, y0: y - 0.75 * fh, x1: x0 + w, y1: y + 0.25 * fh });
+  }
+  function halo(x, y, r, col, a) {   // a soft glow
+    const c = p.drawingContext; c.save(); const g = c.createRadialGradient(x, y, r * 0.2, x, y, r);
+    g.addColorStop(0, `rgba(${col.join(',')},${a})`); g.addColorStop(1, `rgba(${col.join(',')},0)`); c.fillStyle = g; c.beginPath(); c.arc(x, y, r, 0, 2 * Math.PI); c.fill(); c.restore();
+  }
+  function ball(x, y, r, col, edge, ew) {   // a sphere lit from the upper left, with the same outline as before
+    const c = p.drawingContext; c.save(); const g = c.createRadialGradient(x - 0.35 * r, y - 0.35 * r, 0.1 * r, x, y, r);
+    g.addColorStop(0, `rgb(${col.map((v) => Math.round(v + (255 - v) * 0.65)).join(',')})`); g.addColorStop(0.55, `rgb(${col.join(',')})`); g.addColorStop(1, `rgb(${col.map((v) => Math.round(v * 0.78)).join(',')})`);
+    c.fillStyle = g; c.strokeStyle = `rgb(${edge.join(',')})`; c.lineWidth = ew; c.beginPath(); c.arc(x, y, r, 0, 2 * Math.PI); c.fill(); c.stroke(); c.restore();
   }
   function grect(x, y, w, hh, stops) {
     const cx = p.drawingContext; cx.save(); const gr = cx.createLinearGradient(x, y, x, y + hh);

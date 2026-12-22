@@ -92,20 +92,30 @@ new p5((p) => {
   function medium(P, v, lam) {
     const { x0, sx, y0, ys, coil, brk, ruler, rlab, sep } = G;
     const X = (xm) => x0 + xm * sx;
-    grect(0, 0, 600, sep, [[246, 241, 230], [255, 255, 255]]);
+    grect(0, 0, 600, sep, [[243, 237, 224], [252, 250, 245], [255, 255, 255]]);
+    const c = p.drawingContext;
+    c.save(); const lg = c.createRadialGradient(300, y0, 20, 300, y0, 360);   // a soft light along the medium
+    lg.addColorStop(0, 'rgba(255,255,255,0.65)'); lg.addColorStop(1, 'rgba(255,255,255,0)'); c.fillStyle = lg; c.fillRect(0, 0, 600, sep); c.restore();
     // the equilibrium line
     p.stroke(...RULEC); p.strokeWeight(1.5 * sk); p.drawingContext.setLineDash([7 * sk, 6 * sk]);
     p.line(x0, y0, 596, y0); p.drawingContext.setLineDash([]);
     const ySrc = disp(0, t, P, v);
     if (P.aalto === 'poik') {
       // the rope, drawn every 2 px; the displacement is drawn enlarged (ys px per cm, the ruler is in metres)
-      p.noFill(); p.stroke(...ROPE); p.strokeWeight(5 * sk); p.beginShape();
-      for (let xp = x0; xp <= 596; xp += 2) p.vertex(xp, y0 - disp((xp - x0) / sx, t, P, v) * ys);
-      p.endShape();
-      p.noStroke(); p.fill(...INKC);
+      // a soft shadow under it, a dark edge, the rope, a light strand along its upper side
+      for (const [col, wgt, dy] of [[[31, 41, 51, 22], 5 * sk, 5 * sk], [[118, 82, 30], 6.6 * sk, 0], [ROPE, 5 * sk, 0], [[226, 190, 126], 1.5 * sk, -1.3 * sk]]) {
+        p.noFill(); p.stroke(...col); p.strokeWeight(wgt); p.beginShape();
+        for (let xp = x0; xp <= 596; xp += 2) p.vertex(xp, y0 - disp((xp - x0) / sx, t, P, v) * ys + dy);
+        p.endShape();
+      }
+      p.stroke(255, 255, 255, 150); p.strokeWeight(1 * sk); p.fill(...INKC);
       for (let j = 0; j <= 23; j++) { const xm = j * 0.2; if (Math.abs(xm - XP) < 1e-6) continue; p.circle(X(xm), y0 - disp(xm, t, P, v) * ys, 6 * sk); }
-      // the source's handle
-      p.fill(...HANDLE); p.stroke(...INKC); p.strokeWeight(2 * sk); p.rect(x0 - 26 * sk, y0 - ySrc * ys - 9 * sk, 24 * sk, 18 * sk, 3);
+      // the source's handle: wood, lit from above
+      const hy = y0 - ySrc * ys - 9 * sk;
+      p.noStroke(); p.fill(31, 41, 51, 26); p.rect(x0 - 23 * sk, hy + 4 * sk, 24 * sk, 18 * sk, 3);
+      rgrect(x0 - 26 * sk, hy, 24 * sk, 18 * sk, [[246, 222, 170], HANDLE, [196, 160, 96]], 3);
+      p.stroke(150, 116, 60, 150); p.strokeWeight(1 * sk); for (const q of [7, 12, 17]) p.line(x0 - 26 * sk + q * sk, hy + 3.5 * sk, x0 - 26 * sk + q * sk, hy + 14.5 * sk);
+      p.noFill(); p.stroke(...INKC); p.strokeWeight(2 * sk); p.rect(x0 - 26 * sk, hy, 24 * sk, 18 * sk, 3);
       const yPp = y0 - disp(XP, t, P, v) * ys;
       p.fill(...INKC); p.stroke(255); p.strokeWeight(2.5 * sk); p.circle(X(XP), yPp, 15 * sk);
       lab('$P$', X(XP), yPp - 14 * sk, 'c', INKC);
@@ -124,18 +134,26 @@ new p5((p) => {
         const isP = Math.abs(xm - XP) < 1e-6;
         p.stroke(...(isP ? INKC : SPRING)); p.strokeWeight((isP ? 3.5 : 2.5) * sk);
         p.ellipse(xp, y0, 5 * sk, 2 * coil);
+        if (!isP) {                                                      // steel wire: shade on the lower turn, a glint on the upper
+          p.stroke(96, 108, 122); p.strokeWeight(2.5 * sk); p.arc(xp, y0, 5 * sk, 2 * coil, Math.PI * 0.12, Math.PI * 0.88);
+          p.stroke(240, 244, 248, 235); p.strokeWeight(1 * sk); p.arc(xp, y0, 5 * sk, 2 * coil, Math.PI * 1.1, Math.PI * 1.45);
+        }
       }
       const xPp = X(XP) + disp(XP, t, P, v) * 0.01 * sx;
       p.fill(...INKC); p.stroke(255); p.strokeWeight(2.5 * sk); p.circle(xPp, y0 - coil, 13 * sk);
       lab('$P$', xPp, y0 - coil - 13 * sk, 'c', INKC);
       // the pusher at the left end
       const xs = x0 + ySrc * 0.01 * sx;
-      p.fill(...HANDLE); p.stroke(...INKC); p.strokeWeight(2 * sk); p.rect(xs - 22 * sk, y0 - coil, 14 * sk, 2 * coil, 3);
+      p.noStroke(); p.fill(31, 41, 51, 26); p.rect(xs - 19 * sk, y0 - coil + 4 * sk, 14 * sk, 2 * coil, 3);
+      rgrect(xs - 22 * sk, y0 - coil, 14 * sk, 2 * coil, [[246, 222, 170], HANDLE, [196, 160, 96]], 3);
+      p.noFill(); p.stroke(...INKC); p.strokeWeight(2 * sk); p.rect(xs - 22 * sk, y0 - coil, 14 * sk, 2 * coil, 3);
     }
     // the propagation direction: a blue arrow (velocity colour)
     const ay = narrow ? 30 * sk : 26;
-    p.stroke(...BLUE); p.strokeWeight(3.5 * sk); p.line(486, ay, 576 - 14 * sk, ay);
-    p.noStroke(); p.fill(...BLUE); p.triangle(578, ay, 576 - 16 * sk, ay - 8 * sk, 576 - 16 * sk, ay + 8 * sk);
+    p.strokeCap(p.SQUARE); p.stroke(255, 255, 255, 215); p.strokeWeight(6 * sk); p.line(486 - 1.2 * sk, ay, 576 - 14 * sk, ay);   // a white rim
+    p.stroke(...BLUE); p.strokeWeight(3.5 * sk); p.line(486, ay, 576 - 14 * sk, ay); p.strokeCap(p.ROUND);
+    p.stroke(255, 255, 255, 215); p.strokeWeight(1.2 * sk); p.strokeJoin(p.MITER); p.fill(...BLUE); p.triangle(578, ay, 576 - 16 * sk, ay - 8 * sk, 576 - 16 * sk, ay + 8 * sk);
+    p.strokeJoin(p.ROUND); p.noStroke();
     lab('$v$', 478, ay + fh * 0.36, 'r', BLUE);
     // λ between two neighbouring crests (transverse) or compressions (longitudinal), continuous wave only
     if (P.lahde === 'jatkuva') {
@@ -156,6 +174,8 @@ new p5((p) => {
     p.stroke(...INKC); p.strokeWeight(2 * sk); p.line(x0, ruler, X(4), ruler);
     for (let j = 0; j <= 8; j++) { const xx = X(j / 2); p.line(xx, ruler, xx, ruler + (j % 2 ? 4 : 8) * sk); }
     for (let j = 0; j <= 4; j++) lab(j === 0 ? '$0$' : '$' + j + '\\,\\text{m}$', X(j), rlab, 'c', INKC);
+    c.save(); const sh = c.createLinearGradient(0, sep, 0, sep + 9 * sk);   // the panel's edge: a soft shadow on the graph's side
+    sh.addColorStop(0, 'rgba(31,41,51,0.12)'); sh.addColorStop(1, 'rgba(31,41,51,0)'); c.fillStyle = sh; c.fillRect(0, sep, 600, 9 * sk); c.restore();
     p.stroke(220); p.strokeWeight(1); p.line(0, sep, 600, sep);
   }
 
@@ -165,6 +185,7 @@ new p5((p) => {
     const t0 = Math.max(0, t - WIN);
     const X = (tt) => gx0 + (tt - t0) / WIN * (gx1 - gx0), Y = (y) => gy0 - y * gs;
     const yTop = Y(6), yBot = Y(-6);
+    grect(gx0, yTop, gx1 - gx0, yBot - yTop, [[253, 252, 248], [248, 246, 239]]);                      // the plot area, like graph paper
     p.stroke(...GRID); p.strokeWeight(1.5);
     for (let s = Math.ceil(t0 + 1e-9); s <= t0 + WIN + 1e-9; s++) p.line(X(s), yTop, X(s), yBot);
     for (const yy of [-5, 5]) p.line(gx0, Y(yy), gx1, Y(yy));
@@ -182,10 +203,12 @@ new p5((p) => {
     lab(__('lbl_p'), 594, gtop, 'r', INKC);
     lab('$t\\,(\\text{s})$', 594, bottom, 'r', INKC);
     // P's displacement up to now
-    p.noFill(); p.stroke(...INKC); p.strokeWeight(3 * sk); p.beginShape();
     const steps = 400;
-    for (let j = 0; j <= steps; j++) { const tt = t0 + (t - t0) * j / steps; p.vertex(X(tt), Y(disp(XP, tt, P, v))); }
-    p.endShape();
+    for (const [col, wgt] of [[[255, 255, 255, 190], 6 * sk], [INKC, 3 * sk]]) {                       // a pale rim under the curve
+      p.noFill(); p.stroke(...col); p.strokeWeight(wgt); p.beginShape();
+      for (let j = 0; j <= steps; j++) { const tt = t0 + (t - t0) * j / steps; p.vertex(X(tt), Y(disp(XP, tt, P, v))); }
+      p.endShape();
+    }
     p.fill(...INKC); p.stroke(255); p.strokeWeight(2 * sk); p.circle(X(t), Y(disp(XP, t, P, v)), 12 * sk);
   }
 
@@ -197,6 +220,11 @@ new p5((p) => {
     y = Math.min(Math.max(y, 0.8 * fh), G.H - 0.3 * fh);
     p.noStroke(); p.fill(...(col || INKC)); p.text(s, x0, y);
     labels.push({ s, x0, y0: y - 0.75 * fh, x1: x0 + w, y1: y + 0.25 * fh });
+  }
+  function rgrect(x, y, w, h, stops, r) {                                 // a rounded rectangle shaded from top to bottom
+    const c = p.drawingContext; c.save(); const gr = c.createLinearGradient(x, y, x, y + h);
+    stops.forEach((s, i) => gr.addColorStop(i / (stops.length - 1), `rgb(${s.join(',')})`));
+    c.fillStyle = gr; c.beginPath(); c.roundRect(x, y, w, h, r); c.fill(); c.restore();
   }
   function grect(x, y, w, h, stops) {
     const c = p.drawingContext; c.save(); const gr = c.createLinearGradient(x, y, x, y + h);

@@ -88,7 +88,7 @@ new p5((p) => {
     if (p.__H !== CH) { p.__H = CH; p.resizeCanvas(600, CH); setTimeout(() => p.redraw(), 0); return; }   // the resize clears the drawing state
     const fhc = narrow ? Math.round(14 * k) : Math.round((k > 1.2 ? 14 : 13) * k);
     labels = [];
-    p.background(250);
+    { const c = p.drawingContext; c.save(); const bg = c.createLinearGradient(0, 0, 0, CH); bg.addColorStop(0, 'rgb(253,253,254)'); bg.addColorStop(1, 'rgb(242,244,247)'); c.fillStyle = bg; c.fillRect(0, 0, 600, CH); c.restore(); }
     const st = { m, s, y, v, Fj, Ep, Ek, Q };
     if (narrow) {
       panel(150, 0, 1.5, () => tube(st, fhc / 1.5));
@@ -116,21 +116,29 @@ new p5((p) => {
     // dimension line: the tube's length
     p.stroke(...MUTEDC); p.strokeWeight(1.5);
     p.line(70, TOP, 70, BOT); p.line(64, TOP, 76, TOP); p.line(64, BOT, 76, BOT);
-    lab('$1{,}00\\,\\text{m}$', 6, (TOP + BOT) / 2 + fh * 0.35, 'l', fh, MUTEDC);
+    lab(`$${tx(1, 2)}\\,\\text{m}$`, 6, (TOP + BOT) / 2 + fh * 0.35, 'l', fh, MUTEDC);
     // the back wall seen through the cut-away front, then the two walls in section
     gr(CX - RO + WALL, TOP, 2 * (RO - WALL), BOT - TOP, [cols[0], cols[1]], true, 0, 0.35);
     if (m.putki === 'rako') { p.noStroke(); p.fill(...INKC); p.rect(CX - 2, TOP, 4, BOT - TOP); }
     gr(CX - RO, TOP, WALL, BOT - TOP, cols, true, 1, 1);
     gr(CX + RO - WALL, TOP, WALL, BOT - TOP, [cols[1], cols[0]], true, 1, 1);
-    // the cushion under the tube
-    p.noStroke(); p.fill(...RULEC); p.rect(CX - 40, BOT + 8, 80, 10, 4);
+    p.stroke(255, 255, 255, 150); p.strokeWeight(1); p.line(CX - RO + 1.8, TOP + 3, CX - RO + 1.8, BOT - 3); p.line(CX + RO - 1.8, TOP + 3, CX + RO - 1.8, BOT - 3);   // a line of light on each wall
+    // the cushion under the tube, on its soft shadow
+    const c = p.drawingContext;
+    c.save(); c.translate(CX, BOT + 20); c.scale(1, 0.12); const sh = c.createRadialGradient(0, 0, 2, 0, 0, 52);
+    sh.addColorStop(0, 'rgba(31,41,51,0.34)'); sh.addColorStop(1, 'rgba(31,41,51,0)'); c.fillStyle = sh; c.beginPath(); c.arc(0, 0, 52, 0, 2 * Math.PI); c.fill(); c.restore();
+    c.save(); const cg = c.createLinearGradient(0, BOT + 8, 0, BOT + 18); cg.addColorStop(0, 'rgb(240,235,222)'); cg.addColorStop(1, 'rgb(205,196,176)');
+    c.fillStyle = cg; c.strokeStyle = 'rgba(31,41,51,0.35)'; c.lineWidth = 1; c.beginPath(); c.roundRect(CX - 40, BOT + 8, 80, 10, 4); c.fill(); c.stroke(); c.restore();
     // the body: a magnet with the N pole down, or a grey steel piece
     const yc = TOP - 20 + st.y * (BOT - TOP), w = 26, hh = 40;
     if (m.kappale === 'magneetti') {
-      p.stroke(...INKC); p.strokeWeight(1.5); p.fill(...SPOLE); p.rect(CX - w / 2, yc - hh / 2, w, hh / 2, 3, 3, 0, 0);
-      p.fill(...NPOLE); p.rect(CX - w / 2, yc, w, hh / 2, 0, 0, 3, 3);
+      for (const [col, y0, rad] of [[SPOLE, yc - hh / 2, [3, 3, 0, 0]], [NPOLE, yc, [0, 0, 3, 3]]]) {   // each half round: lit on the left, in shade on the right
+        c.save(); const mg = c.createLinearGradient(CX - w / 2, 0, CX + w / 2, 0);
+        mg.addColorStop(0, `rgb(${col.map((q) => Math.round(q * 0.9)).join(',')})`); mg.addColorStop(0.3, `rgb(${col.map((q) => Math.min(255, q + 22)).join(',')})`); mg.addColorStop(0.6, `rgb(${col.join(',')})`); mg.addColorStop(1, `rgb(${col.map((q) => Math.round(q * 0.76)).join(',')})`);
+        c.fillStyle = mg; c.strokeStyle = `rgb(${INKC.join(',')})`; c.lineWidth = 1.5; c.beginPath(); c.roundRect(CX - w / 2, y0, w, hh / 2, rad); c.fill(); c.stroke(); c.restore();
+      }
       lab('$\\text{S}$', CX, yc - 5, 'c', fh * 0.85, INKC); lab('$\\text{N}$', CX, yc + 15, 'c', fh * 0.85, INKC);
-    } else gr(CX - w / 2, yc - hh / 2, w, hh, [[173, 181, 189], [108, 117, 125]], true, 3, 1);
+    } else gr(CX - w / 2, yc - hh / 2, w, hh, [[150, 158, 167], [214, 220, 226], [160, 168, 177], [98, 107, 115]], true, 3, 1);
     // eddy-current rings in the wall below and above the magnet, their width the braking force (Lenz: below the
     // current is anticlockwise seen from above, above it clockwise)
     if (running && st.Fj > 1e-4) {
@@ -150,7 +158,9 @@ new p5((p) => {
     if (yr < TOP + 4 || yr > BOT - 4) return;
     const a = RO - 1;
     p.noFill(); p.stroke(...VIOLET, 120); p.strokeWeight(wgt); p.arc(CX, yr, 2 * a, 12, Math.PI, 2 * Math.PI);
-    p.stroke(...VIOLET); p.arc(CX, yr, 2 * a, 12, 0, Math.PI);
+    p.stroke(...VIOLET, 46); p.strokeWeight(wgt + 5); p.arc(CX, yr, 2 * a, 12, 0, Math.PI);       // the current's glow
+    p.stroke(255, 255, 255, 150); p.strokeWeight(wgt + 1.8); p.arc(CX, yr, 2 * a, 12, 0, Math.PI);
+    p.stroke(...VIOLET); p.strokeWeight(wgt); p.arc(CX, yr, 2 * a, 12, 0, Math.PI);
     // the arrowhead on the front arc: to the right = anticlockwise seen from above
     p.noStroke(); p.fill(...VIOLET);
     const x = CX + dir * 2, yy = yr + 6;
@@ -188,7 +198,9 @@ new p5((p) => {
     }
     if (running || done) {
       const m = st.m; curve(m.vt, st.s, m.kappale === 'magneetti' ? TRACE[m.putki] : MUTEDC, 3.5, m.putki === 'rako');
-      const pt = motion(m.vt, st.s); p.noStroke(); p.fill(...COLDC); p.circle(X(st.s), Y(Math.min(pt.y, H)), 9);
+      const pt = motion(m.vt, st.s), px = X(st.s), py = Y(Math.min(pt.y, H));
+      p.noStroke(); p.fill(...COLDC, 44); p.circle(px, py, 22); p.fill(...COLDC); p.stroke(255); p.strokeWeight(1.5); p.circle(px, py, 10);
+      p.noStroke(); p.fill(255, 255, 255, 170); p.circle(px - 1.3, py - 1.3, 2.8);
     }
   }
   function curve(vt, T, col, w, dash) {
@@ -205,8 +217,15 @@ new p5((p) => {
     lab(__('energia'), 14, 22, 'l', fh, INKC);
     rows.forEach(([name, E, col], i) => {
       const yr = 52 + i * 38;
+      const c = p.drawingContext, wf = W * Math.min(1, E / Emax);
+      c.save(); const tg = c.createLinearGradient(0, yr - 11, 0, yr + 11); tg.addColorStop(0, 'rgb(236,238,241)'); tg.addColorStop(1, 'rgb(250,251,252)');   // the empty track
+      c.fillStyle = tg; c.beginPath(); c.roundRect(L, yr - 11, W, 22, 3); c.fill();
+      if (wf > 0.5) { const bg = c.createLinearGradient(0, yr - 11, 0, yr + 11);                // the bar: lighter on top, a line of light
+        bg.addColorStop(0, `rgb(${col.map((q) => Math.min(255, q + 44)).join(',')})`); bg.addColorStop(0.45, `rgb(${col.join(',')})`); bg.addColorStop(1, `rgb(${col.map((q) => Math.round(q * 0.82)).join(',')})`);
+        c.fillStyle = bg; c.beginPath(); c.roundRect(L, yr - 11, wf, 22, 3); c.fill();
+        if (wf > 8) { c.strokeStyle = 'rgba(255,255,255,0.55)'; c.lineWidth = 1.4; c.lineCap = 'round'; c.beginPath(); c.moveTo(L + 4, yr - 7.6); c.lineTo(L + wf - 4, yr - 7.6); c.stroke(); } }
+      c.restore();
       p.noFill(); p.stroke(...RULEC); p.strokeWeight(1.5); p.rect(L, yr - 11, W, 22, 3);
-      p.noStroke(); p.fill(...col); p.rect(L, yr - 11, W * Math.min(1, E / Emax), 22, 3);
       lab(name, L - 12, yr + fh * 0.35, 'r', fh, col === MUTEDC ? INKC : col);
     });
   }
@@ -214,9 +233,13 @@ new p5((p) => {
   function arrow(x1, y1, x2, y2, col, w, Hh) {
     const L = Math.hypot(x2 - x1, y2 - y1); if (L < 2) return;
     const a = Math.atan2(y2 - y1, x2 - x1), hh = Math.min(Hh, L * 0.6);
+    const head = () => p.triangle(x2, y2, x2 - hh * Math.cos(a - 0.42), y2 - hh * Math.sin(a - 0.42), x2 - hh * Math.cos(a + 0.42), y2 - hh * Math.sin(a + 0.42));
+    if (col !== INKC) {                                                                         // a force arrow: a white edge under it
+      p.stroke(255, 255, 255, 220); p.strokeWeight(w + 2.6); p.line(x1, y1, x2 - hh * 0.8 * Math.cos(a), y2 - hh * 0.8 * Math.sin(a));
+      p.strokeWeight(2.6); p.strokeJoin(p.ROUND); p.fill(255); head();
+    }
     p.stroke(...col); p.strokeWeight(w); p.line(x1, y1, x2 - hh * 0.8 * Math.cos(a), y2 - hh * 0.8 * Math.sin(a));
-    p.noStroke(); p.fill(...col);
-    p.triangle(x2, y2, x2 - hh * Math.cos(a - 0.42), y2 - hh * Math.sin(a - 0.42), x2 - hh * Math.cos(a + 0.42), y2 - hh * Math.sin(a + 0.42));
+    p.noStroke(); p.fill(...col); head();
   }
   // a rectangle with a linear gradient (horizontal when horiz), corner radius r, opacity op
   function gr(x, y, w, h, stops, horiz, r, op) {

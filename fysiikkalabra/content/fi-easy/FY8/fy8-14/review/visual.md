@@ -1,17 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: e39a5e3782d36d0a
+CONTENT-HASH: 34d525bb41d97b98
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] inquiry.json Pohjatiedot — the new item says "antihiukkanen" while other chapters of the Selkeä suomi set also use "vastahiukkanen" (fy8-8); pick one term across the set (the lesson.md of this chapter uses "antihiukkanen", so this item is consistent locally).
+- [Minor] sim-390 — the slider label "Koinsidensseja N" floats right of the Tauko button, not aligned with the other labels — align it left under the button row.
+- [Minor] sim 360–390 px — the image panel's y tick "−15" is close to the detector ring edge — nudge the panel or ticks a few px.
+- [Minor] inquiry Ennusta feedback — "kun $N$ oli $200$, $32\,\%$" could say "kasvaimen kautta kulki $32\,\%$ janoista" for fluency.
 
 ## Checked
-- Delta (inquiry.json: Pohdinta hook text and the shortened fourth Pohjatiedot item). Opened stage-herata-390 and intro-1280.
-- Pohdinta: the new short sentences ("Sokerin radioaktiivinen aine lähettää positroneja. Kun positroni kohtaa elektronin, ne tuhoutuvat ja syntyy kaksi fotonia, joiden energia on $511\,\text{keV}$ ja jotka lähtevät lähes vastakkaisiin suuntiin.") are clear for S2 readers, KaTeX quantity upright, paragraph length fine, questions stay last.
-- Pohjatiedot at 1280 px: the shortened beta plus item and its chapter link render cleanly; three-column layout intact, no clipping.
-- Figures unchanged: not re-judged.
+- Before/after contact sheet of the simulation graphics (360, 390, 1280 px, five states): the new picture is clean and consistent, with the same data, labels, ticks and scale.
+- sim-t100-390 (running state, readout, controls, units in LaTeX); stage-ennusta-390-2 (the edited prediction cards, layout intact).
+- Delta text (inquiry.json feedback and model answer: "enää" to "yhä", the 32 % figure): units in LaTeX, decimal commas, Finnish natural and consistent with the model data shown in the sim readout.
+- Not opened: other captures, which the diff does not touch.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

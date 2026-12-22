@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: d59ab902f7decca5
+CONTENT-HASH: 498c8be01316ead9
 
 ## Blocking
 
 ## Polish
-- [Minor] inquiry.json tutki model answer — "or about $4.0\,\text{cm}$" now hedges only the last value; this is a wording matter and reads fine. No action.
+- [Minor] sim at 390 px — the caption "displacement at point P" sits close under the S1/S2 labels; a few pixels more space would help. No action needed.
 
 ## Checked
-- Delta: inquiry.json only (two wording changes: the pending text "…in Theory." and "about $4.0\,\text{cm}$" in the model answer). Both are plain text with LaTeX units kept; no figure, formula or layout change.
-- Opened stage-ennusta-390-1, open-ennusta-1280-1 and stage-selita-390-1 (including fig 2): the layout is intact, nothing is clipped, and the fluent English matches the section name "Theory" used by the stage bar.
+- Delta: assets/sims/fy5/fy5-12/sim.js only (graphics: water rim shading, path lines with pale rim, source and P shadows, signal panel shadow, graph-paper plot area, pale rim under curves).
+- Opened fy5-12-sim-390 and fy5-12-sim-t50-1280. The rim shading, shadows and pale curve rims do not hide the ripples, paths, labels or curves. Labels and LaTeX units stay legible. The colours of y1 (blue), y2 (purple) and the sum (dark) are unchanged. Nothing is clipped, and the layout and controls are intact at both widths.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300">
+<g stroke="var(--kr-navy,#012169)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<path d="M30 260H450M30 260V40" stroke-width="3"/>
+<path d="M30 130H450" stroke-width="3" stroke-dasharray="10 8"/>
+<path d="M30 190L60 180L90 195L120 175L150 190L180 120L210 185L240 175L270 195L300 125L330 190L360 180L390 192L410 40L430 190L450 185" stroke-width="3"/>
+<circle cx="180" cy="120" r="9" fill="var(--kr-pink,#FCA5C7)"/><circle cx="300" cy="125" r="9" fill="var(--kr-pink,#FCA5C7)"/>
+<circle cx="410" cy="40" r="14" fill="none" stroke="var(--kr-pink,#FCA5C7)" stroke-width="5"/><circle cx="410" cy="40" r="5" fill="var(--kr-pink,#FCA5C7)"/>
+</g>
+</svg>

@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: fc61b56003950fdb
+CONTENT-HASH: 7f9a1e17fbf4dafc
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- content/en/FY6/fy6-8/figures.json (opt-flat, opt-line-down, opt-rise, opt-cliff alt texts) — the four option graphs show what each prediction claims, but their alt texts call the points "measured points". A screen-reader user may take the wrong options' shapes as data — say "the points" or "the predicted points" (same in the Finnish source in lessons/FY6/fy6-8/figures.py `_opt_graph`, "Mitatut pisteet").
-- lessons/FY6/fy6-8/figures.py OPT_SHAPES "line-down" — the correct option's graph falls by 0.30 V/A (it ends at 0.90 V at 2.0 A). The feedback and the model give 0.20 V/A. This is not an error, because the graph shows the shape of the prediction, not the model's readings. A slope of 0.20 V/A (E = 1.6 V) would match the model readings the feedback quotes.
+- Prediction 1 option figures (`OPT_SHAPES` in figures.py): `opt-line-down` is drawn with 1.5 V and 0.30 V/A, and its caption calls the points "measured points" of a new AA battery. The model the feedback quotes is 1.60 V and 0.20 Ω. Call them sketched points, or use 1.60 V and 0.20 Ω.
+- Potential figure: E comes before R_s, but the model figure has R_s next to the negative terminal. The terminal voltage is the same either way, but saying that the order inside the battery does not matter would help.
+- tarkistus-3 model answer: "half of the voltage across each internal resistance" needs a reference: half of what one battery would have with the same current.
 
 ## Checked
-- Diff only: `layout: figures` and one figure for each option of Prediction 1. The options' texts, the correct flag and the feedback are unchanged.
-- Recomputed the plotted points (I = 0.25…2.0 A): flat 1.50 V; line-down 1.425→0.90 V (straight, R_s = 0.30 Ω, E = 1.50 V, a plausible new AA); rise 1.05→1.40 V; cliff 1.475→0.34 V, steepening. The screenshots fig-2 and fig-5 match.
-- Each figure shows the claim of its own option and nothing more. Only opt-line-down is a straight line that falls, so the figures still give exactly one correct option.
-- The feedback numbers still agree with the model: (1.561 − 1.333) : (1.333 − 0.195) = 0.200 V/A, and E = U + R_s I = 1.600 V at both points.
-- All axes are the same (0–2.5 A, 0–1.8 V), so a reader cannot be misled by a difference in scale. The "to scale" claim holds for the plotted functions.
-- Content hash fc61b56003950fdb at the start and at the end.
+- Definitions agree with the glossary. U = E − R_s I, I = E/(R + R_s) and I_k = E/R_s are derived from Kirchhoff's voltage law, with the conditions stated (E and R_s constant; extrapolation assumes R_s unchanged). The series and parallel rules, the reversed cell (2E smaller) and the unequal parallel cells are right. The car-start mechanism and its cold effect are right. The cell data (21700, tens of mΩ), the AA cell's 1.6 V and 8 A, and the car battery's >1000 A are realistic.
+- I recomputed all the numbers in my own script, and all agree with lesson-answers.py: experiments 1–3, R_s = 0.2004–0.2006 Ω from the readings (inside the relative tolerance), the worked example (0.3586 Ω, 4.406 A), kertaus, virhe, siirto (10.44 V, 0.69, 1050 A), the check-graph least-squares fit (−2.000 V/A, 9.000 V) and the exit ticket (5.0 A). The ui-graph is to scale (1.50 V, 5.0 A, triangle 1.2→0.6 V).
+- Each choice item has exactly one correct option, and the feedback is right. In tarkistus-1 the E-drop distractor is really wrong: for a 3 Ω lamp, E alone gives a power ratio of 0.82, R_s gives 0.48.
+- Experiments: the locks isolate R (koe-1, koe-3) and the connection (koe-2). simState gives I and U. The numeric mistakes (1.0 = R, 1.2 = R + R_s) and the hints are correct.
+- The sim (code and 1280 px shot) implements the lesson's model: ideal meters, switch, least-squares line, per-cell glow R_s I², conventional current. Its limits are stated in the `model` box, and nothing in it misleads.
+- The model figure's polarity and arrows are correct. The connections figure is correct. Scope is within FY6; the charging circuit is left to fy6-9.

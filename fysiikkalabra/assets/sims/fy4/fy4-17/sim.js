@@ -128,20 +128,55 @@ new p5((p) => {
     else { W = 406; TK = { x0: 28, x1: 372, rim: 66, surf: 100, bot: 340, px: 7.5 }; D = { x: 508, y: 190, w: 76, h: 44, len: 130 }; p.resizeCanvas(600, 400); }
   }
 
-  // --- the situation picture: the tank, the liquid, the cube (a rod holds it when held), the water level mark ---
+  // --- the situation picture: the tank on a lab bench, the liquid, the cube (a rod holds it when held), the level line.
+  // Drawing only: the tank, the cube, the rod, the arrow and the labels are where they were. ---
+  const rgb = (q) => `rgb(${q.map((u) => Math.max(0, Math.min(255, Math.round(u)))).join(',')})`;
+  // the next shape is filled with a linear gradient (p5 keeps the context's fill until its next fill())
+  const gfill = (x0, y0, x1, y1, stops) => { const c = p.drawingContext, gr = c.createLinearGradient(x0, y0, x1, y1);
+    stops.forEach((q, i) => gr.addColorStop(i / (stops.length - 1), rgb(q))); p.fill(0); c.fillStyle = gr; };
   function situation(P, L, fh, held) {
-    const PH = narrow ? HN.tank : 400, c = p.drawingContext, Lp = L * 100 * TK.px, cx = (TK.x0 + TK.x1) / 2;
-    p.noStroke(); p.fill(250); p.rect(0, 0, W, PH);
-    const merc = P.neste > 10000;
-    c.save();                                                              // the liquid: a vertical gradient
+    const PH = narrow ? HN.tank : 400, c = p.drawingContext, Lp = L * 100 * TK.px, cx = (TK.x0 + TK.x1) / 2, TW = TK.x1 - TK.x0;
+    const merc = P.neste > 10000, bench = TK.bot + 2 * U;
+    // the lab wall with a soft pool of light, and the bench the tank stands on
+    p.noStroke(); gfill(0, 0, 0, bench, [[240, 244, 248], [232, 237, 243], [224, 231, 239]]); p.rect(0, 0, W, bench);
+    c.save(); const lg = c.createRadialGradient(cx, TK.surf, 20, cx, TK.surf, W * 0.62); lg.addColorStop(0, 'rgba(255,255,255,0.65)'); lg.addColorStop(1, 'rgba(255,255,255,0)');
+    c.fillStyle = lg; c.fillRect(0, 0, W, bench); c.restore();
+    gfill(0, bench, 0, PH, [[238, 208, 148], [224, 188, 118], [204, 166, 96]]); p.rect(0, bench, W, PH - bench);
+    p.stroke(255, 255, 255, 140); p.strokeWeight(1); p.line(0, bench + 0.5, W, bench + 0.5);
+    c.save(); const sg = c.createLinearGradient(0, bench, 0, bench + 9 * U); sg.addColorStop(0, 'rgba(60,40,10,0.3)'); sg.addColorStop(1, 'rgba(60,40,10,0)');
+    c.fillStyle = sg; c.fillRect(TK.x0 - 6, bench, TW + 12, 9 * U); c.restore();                    // the tank's shadow on the bench
+    // the glass above the liquid: a faint tint
+    p.noStroke(); p.fill(214, 232, 246, 70); p.rect(TK.x0, TK.rim, TW, TK.surf - TK.rim);
+    // the liquid: darker with depth; water has pale bands of light, mercury a metallic sheen
+    c.save();
     const gr = c.createLinearGradient(0, TK.surf, 0, TK.bot);
-    if (merc) { gr.addColorStop(0, 'rgb(226,230,234)'); gr.addColorStop(1, 'rgb(132,142,152)'); } else { gr.addColorStop(0, 'rgb(169,209,240)'); gr.addColorStop(1, 'rgb(47,116,181)'); }
-    c.fillStyle = gr; c.fillRect(TK.x0, TK.surf, TK.x1 - TK.x0, TK.bot - TK.surf); c.restore();
-    p.noFill(); p.stroke(...(merc ? [90, 100, 110] : [25, 113, 194])); p.strokeWeight(2 * U); p.line(TK.x0, TK.surf, TK.x1, TK.surf);
+    if (merc) { gr.addColorStop(0, 'rgb(232,236,240)'); gr.addColorStop(0.5, 'rgb(176,184,192)'); gr.addColorStop(1, 'rgb(124,134,144)'); }
+    else { gr.addColorStop(0, 'rgb(176,216,244)'); gr.addColorStop(0.5, 'rgb(104,164,216)'); gr.addColorStop(1, 'rgb(40,106,172)'); }
+    c.fillStyle = gr; c.fillRect(TK.x0, TK.surf, TW, TK.bot - TK.surf);
+    c.beginPath(); c.rect(TK.x0, TK.surf, TW, TK.bot - TK.surf); c.clip();
+    if (merc) { for (const [fy, al] of [[0.16, 0.5], [0.44, 0.28], [0.78, 0.16]]) { const yy = TK.surf + fy * (TK.bot - TK.surf); c.fillStyle = `rgba(255,255,255,${al})`; c.fillRect(TK.x0, yy, TW, 3 * U); } }
+    else { for (const [fx, wd] of [[0.1, 0.1], [0.34, 0.06], [0.6, 0.12], [0.86, 0.05]]) {                   // light slanting down through the water
+      const x0 = TK.x0 + fx * TW, lgr = c.createLinearGradient(0, TK.surf, 0, TK.bot); lgr.addColorStop(0, 'rgba(255,255,255,0.22)'); lgr.addColorStop(1, 'rgba(255,255,255,0)');
+      c.fillStyle = lgr; c.beginPath(); c.moveTo(x0, TK.surf); c.lineTo(x0 + wd * TW, TK.surf); c.lineTo(x0 + wd * TW - 0.08 * TW, TK.bot); c.lineTo(x0 - 0.08 * TW, TK.bot); c.closePath(); c.fill(); } }
+    c.restore();
     const bt = TK.surf + y * 100 * TK.px, tp = bt - Lp;                    // the cube's lower and upper edge in pixels
-    if (held) { p.stroke(...INKC); p.strokeWeight(2.5 * U); p.line(cx, tp, cx, TK.rim - 30); p.line(cx - 12, TK.rim - 30, cx + 12, TK.rim - 30); }
+    if (held) {                                                            // the rod: steel with a glint, a grip on top
+      p.strokeCap(p.SQUARE); p.stroke(...INKC); p.strokeWeight(2.5 * U); p.line(cx, tp, cx, TK.rim - 30);
+      p.stroke(200, 206, 214); p.strokeWeight(0.8 * U); p.line(cx - 0.5 * U, tp, cx - 0.5 * U, TK.rim - 30);
+      p.strokeCap(p.ROUND); p.stroke(...INKC); p.strokeWeight(2.5 * U); p.line(cx - 12, TK.rim - 30, cx + 12, TK.rim - 30);
+    }
     cube(P, cx - Lp / 2, tp, Lp);
-    p.noFill(); p.stroke(...INKC); p.strokeWeight(2.5 * U);                  // the glass walls over the liquid
+    const sub = Math.max(0, Math.min(bt, TK.bot) - Math.max(tp, TK.surf));  // the part of the cube under the surface is seen through the liquid
+    if (sub > 0) { p.noStroke(); p.fill(...(merc ? [150, 160, 170, 105] : [70, 140, 204, 70])); p.rect(cx - Lp / 2, Math.max(tp, TK.surf), Lp, sub); }
+    // the surface: the level line as before, a bright meniscus line under it
+    p.noFill(); p.strokeCap(p.SQUARE);
+    p.stroke(255, 255, 255, merc ? 200 : 150); p.strokeWeight(1.4 * U); p.line(TK.x0, TK.surf + 2 * U, TK.x1, TK.surf + 2 * U);
+    p.stroke(...(merc ? [90, 100, 110] : [25, 113, 194])); p.strokeWeight(2 * U); p.line(TK.x0, TK.surf, TK.x1, TK.surf);
+    // the glass walls over the liquid: the dark edges as before, a highlight inside each wall
+    p.stroke(255, 255, 255, 170); p.strokeWeight(1.6 * U);
+    p.line(TK.x0 + 3 * U, TK.rim + 4, TK.x0 + 3 * U, TK.bot - 3 * U); p.line(TK.x1 - 3 * U, TK.rim + 4, TK.x1 - 3 * U, TK.bot - 3 * U);
+    p.strokeCap(p.ROUND);
+    p.stroke(...INKC); p.strokeWeight(2.5 * U);
     p.line(TK.x0, TK.rim, TK.x0, TK.bot); p.line(TK.x1, TK.rim, TK.x1, TK.bot); p.line(TK.x0, TK.bot, TK.x1, TK.bot);
     const ty = fh + 4;
     lab(__('tilannekuva'), 10, ty, 'l', fh, INKC);
@@ -149,18 +184,24 @@ new p5((p) => {
       const vv = v * 100 * TK.px * 0.6; if (Math.abs(vv) > 6) vArrow(cx + Lp / 2 + 26 * U, tp + Lp / 2, vv, '$\\overline{v}$', fh);
     }
   }
+  // the cube: lit from the upper left; wood with its grain, ice with a glint, aluminium and steel with a bright upper edge
   function cube(P, x, yy, s) {
     const col = P.aine < 700 ? WOOD : P.aine < 1000 ? ICEC : P.aine < 5000 ? ALU : STEEL;
-    p.stroke(...INKC); p.strokeWeight(2.5 * U); p.fill(...col); p.rect(x, yy, s, s, P.aine < 1000 && P.aine > 700 ? 4 : 1);
+    p.stroke(...INKC); p.strokeWeight(2.5 * U); p.strokeJoin(p.ROUND);
+    gfill(x, yy, x + s, yy + s, [col.map((q) => q + 26), col, col.map((q) => q * 0.8)]); p.rect(x, yy, s, s, P.aine < 1000 && P.aine > 700 ? 4 : 1);
     p.strokeWeight(1.5 * U);
-    if (P.aine < 700) { p.stroke(...GRAINC); for (let k = 1; k < 4; k++) p.line(x + 5, yy + k * s / 4, x + s - 5, yy + k * s / 4); }
-    else if (P.aine < 1000) { p.stroke(255); p.line(x + 6, yy + 8, x + s * 0.4, yy + s * 0.3); }
-    else { p.stroke(255); p.line(x + 5, yy + 6, x + s - 5, yy + 6); }
+    if (P.aine < 700) { p.stroke(...GRAINC); for (let k = 1; k < 4; k++) p.line(x + 5, yy + k * s / 4, x + s - 5, yy + k * s / 4);
+      p.stroke(...GRAINC, 110); p.strokeWeight(1 * U); for (let k = 0; k < 4; k++) p.line(x + 7, yy + (k + 0.5) * s / 4, x + s * (0.45 + 0.1 * (k % 2)), yy + (k + 0.5) * s / 4); }
+    else if (P.aine < 1000) { p.stroke(255); p.line(x + 6, yy + 8, x + s * 0.4, yy + s * 0.3); p.stroke(255, 255, 255, 150); p.strokeWeight(1 * U); p.line(x + s * 0.55, yy + s * 0.62, x + s - 7, yy + s - 9); }
+    else { p.stroke(255); p.line(x + 5, yy + 6, x + s - 5, yy + 6); p.stroke(255, 255, 255, 90); p.strokeWeight(1 * U); p.line(x + 5, yy + 6, x + 5, yy + s - 6); }
   }
-  function vArrow(x, y0, len, name, fh) {                                  // a thin vertical velocity arrow with an open head
-    const dir = Math.sign(len), L = Math.abs(len), y2 = y0 + len;
-    p.stroke(...BLUE); p.strokeWeight(2.5 * U); p.line(x, y0, x, y2);
-    p.line(x, y2, x - 5 * U, y2 - dir * 8 * U); p.line(x, y2, x + 5 * U, y2 - dir * 8 * U);
+  function vArrow(x, y0, len, name, fh) {                                  // a thin vertical velocity arrow with an open head (on a white edge over the liquid)
+    const dir = Math.sign(len), y2 = y0 + len;
+    p.noFill(); p.strokeJoin(p.ROUND);
+    for (const [cc, w] of [[[255, 255, 255, 225], 5.2 * U], [BLUE, 2.5 * U]]) {
+      p.stroke(...cc); p.strokeWeight(w); p.line(x, y0, x, y2);
+      p.beginShape(); p.vertex(x - 5 * U, y2 - dir * 8 * U); p.vertex(x, y2); p.vertex(x + 5 * U, y2 - dir * 8 * U); p.endShape();
+    }
     lab(name, x + 8 * U, y0 + len * 0.5 + fh * 0.36, 'l', fh, BLUE);
   }
 

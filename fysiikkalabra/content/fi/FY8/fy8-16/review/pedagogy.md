@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: d32b93f2ff835e04
+CONTENT-HASH: a26eb48f21758c0e
 
 ## Blocking
 (none)
 
 ## Polish
-1. fy8-16 ennuste-1 — figures plot v against d while the prompt says punasiirtymä and nopeus; the text names both, the axes only v. Optional: say 'v tai z' in the description.
+1. lesson.md "Kosminen taustasäteily" — Thomsonin sironta mainitaan kahdesti samassa kappaleessa (edelliseltä kierrokselta, ei muuttunut) — yhdistä yhdeksi lauseeksi.
+2. lesson.md "Ydinajatus" — laajuus on suuri yhdelle tunnille (inflaatio, Hubble-jännite) — harkitse "Syventävä"-merkintää (ei muuttunut).
+3. inquiry ennuste-2 — mikään koe ei voi kumota sitä; teoriaosa paljastaa sen (ei muuttunut, hyväksyttävissä).
 
 ## Checked
-- Ennusta change only (the option figures), judged at 390 px capture; the rest of the lesson not re-judged.
-- Each option's figure shows the shape the option's words claim, with axis names; no figure marks the right one.
-- Prediction stays committed before reveal; feedback still repairs the misconception, unchanged.
-- Figures sit under their option, one column, legible at 390 px, nothing clipped.
-- The scatter option is drawn without a trend, a clear contrast to the linear one.
+- Diff: exit-ticketin lause "noin 3 minuutista 20 minuuttiin" korjaa aiemman kömpelön muodon (Polish 1 suljettu); sijamuodot ja luvut oikein.
+- Lisäys "kevyimmistä ytimistä (vedystä litiumiin)" täsmentää vertailujoukon: He-4:n sidosenergia nukleonia kohti on selvästi suurin H–Li-ytimistä, joten väite on oikea ja auttaa opiskelijaa.
+- Lesson.md ja exit-ticket sanovat saman asian samoin; "selvästi suurin" sopii sidosenergiakuvaajaan (kuva 9).
+- Muutos ei vaikuta ennusteisiin, kokeisiin, palautteeseen eikä asetteluun; aiempi PASS pätee muuten sellaisenaan.

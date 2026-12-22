@@ -1,20 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: ae0d34a7145ea30a
+CONTENT-HASH: 7e60d7966acb8376
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] sim canvas, compass grid (extra-...-jalkeen-maa-pois-phi90-390) — the grid needle at the top right edge sits under the "pohjoinen" label; the positions are unchanged by this diff, so it is not new — optionally skip grid cells inside the label's box.
 
 ## Checked
-- delta review (round 4, scope: the changed "Pysähdy ja mieti" compass block, wording "vaakasuora"): fy7-1-theory-1280-4.png shows the new question text: situation (two sentences) then the question last, "Vastaus" closed, numbers with units as inline KaTeX ($30\,\mu\text{T}$, $40\,\mu\text{T}$), no red source, no clipping, no overflow, layout intact beside the surrounding formulas.
-- The wording now fixes the ambiguity: "vaakasuora kenttä", "Maan kentän vaakakomponenttia vastaan", "vaakasuora kokonaiskenttä" are consistent with the figure and the following compass paragraph (B_h north, B_m east). Answer text in the lesson.md diff: "Vaakasuora kokonaiskenttä saadaan Pythagoraan lauseella: ..." one inline chain, unchanged maths.
-- Glossary terms used consistently (magneettikenttä, magneettivuon tiheys); sentences are short, Selkeä suomi register kept.
-- Other pysahdy blocks (theory-1280-3) unchanged and render the same way.
-
-## Vanhan sisällön löydökset
-(none)
+- delta (simulation drawing code only): opened extra-fy7-1-jalkeen-alku-1280, -alku-390, -r16-phi60-1280, -r16-phi60-390, -n-lansi-ruudukko-390, -maa-pois-phi90-390, -koko-fi-1280 and fy7-1-sim-390.
+- The wood tabletop (soft grain, faint grid, vignette) is calm and does not compete with the field lines. The pale halo under each line keeps the green lines clear over the grid.
+- Magnet, compass, arrowheads, the green B_h and black "pohjoinen" arrows, the LaTeX labels and the readout read well at 390 and 1280 px. Nothing is clipped, and the canvas still fills its frame (H=400 keeps the picture the same height on a phone).
+- The compass grid is legible, and the needles still contrast with the wood. No colour-convention conflict: the field is green and the needle poles keep their N red and S blue.
+- Controls, readout and closed boxes under the canvas are unchanged and not clipped.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: e39a5e3782d36d0a
+CONTENT-HASH: 34d525bb41d97b98
 
 ## Blocking
-(none)
 
 ## Polish
-- inquiry.json johtopaatos criterion 2 — "kuva muuttuu tarkemmaksi" is less observable; consider "kuva tarkentuu: kirkkain kohta lähestyi kasvainta, kun N kasvoi".
+- inquiry.json ennuste-2 feedback and tarkistus model — "Kun niitä oli 50, etäisyys oli yhä 1,0 cm" is now consistent with koe-1 values (4,1 / 1,0 / 1,0 / 0 cm). To keep students from reading 1,0 as a typo, consider "sama 1,0 cm kuin 20 koinsidenssilla".
+- The earlier Polish items (koinsidenssi before its definition, "Teoriatiivistelmän" stage name, tarkistus-3 etäisyyden neliö, optimointi in exit ticket, double-law heading) are unchanged by this diff and still open.
 
 ## Checked
-- prior holds only the positron ("elektronin antihiukkanen", chapter cited); annihilation is context in the hook, no citation.
-- Hook sentences are short, one idea each; 511 keV in LaTeX; plain language kept.
-- ennuste-1 is fair and nothing the investigation shows (segment, not point; need for many coincidences) is disclosed.
-- Hash at start and end: e39a5e3782d36d0a.
+- The diff changes only the N=50 value ("enää" to "yhä") and the large-N share (32 % at N=200) in two places. The correction removes a false "improving" claim, so the feedback fits the data better.
+- Ennuste-2 stays refutable by koe-1 and still reports the sequence 4,1 / 1,0 / 1,0 / 0 cm. The wrong options' feedback is untouched.
+- The model answer matches the feedback, still calls the numbers model values and names optimization. Its three criteria are unchanged and observable.
+- No answer is disclosed before the student acts. The change is in post-commitment feedback.

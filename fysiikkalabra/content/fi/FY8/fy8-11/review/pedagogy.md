@@ -1,22 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: c02a94dfa10b53bc
+CONTENT-HASH: 38a186d8dd39d504
 
 ## Blocking
 
 ## Polish
-- inquiry.json (activity `keskustelu`) — criterion 4 ("Erotan fysiikan tiedon arvovalinnoista…") is not asked by the prompt (it asks what is true and what is not in three claims), and the model answer to claim 2 uses uranium-mining impacts that the chapter text never states while the prompt says "luvun tiedoilla" — drop criterion 4 or add the question, and replace the mining example with one from the chapter (waste, accident risk, cost).
-- inquiry.json `ennuste-1`, option "Ei yksikään, koska reaktori syöttää neutroneja ulkoisesta lähteestä" — its feedback argues from k = 0,80 dying out, which does not refute an external source (the model simply has none). Say that the model has no outside source and that a self-sustaining chain needs k = 1.
-- inquiry.json `koe-1` — the readout shows k as a model formula value beside N, so the student can read k = 1,00 without reasoning from N. The intro could ask them to say, from N alone, which s keeps the count steady, then check against k.
-- inquiry.json `tarkistus-2` — a symmetric split (118 + 118) is unlike real fission; add a one-line remark in the solution that the real products are unequal, which is why the graph estimate (about 210 MeV) differs from 173 MeV.
-- lesson.md `### Ydinajatus` — the section holds fission, chain reaction, reactor and fusion (four ideas, five figures) in one theory heading. It is readable because of the `###` subheadings, but a student should be told at the start of the section that the formula comes later.
+- inquiry.json hook/pohdi — the opening asks "mistä energia on peräisin", but both predictions and both experiments concern only the chain reaction (k, N_g). The energy-source half is met only in the theory text and the `pohdi` reflection. Fix: add an optional prediction or a short retrieval-to-binding-energy item (e.g. "which way on the graph?") before the theory, or reword the hook so the investigation matches its question.
+- inquiry.json ennuste-1 — the premise "2,5 new neutrons per fission" invites "all of them" and "half" as distractors, but the correct option does not make visible that leakage and absorption are the losses the control rods change. The koe-1 feedback does repair this; consider naming the rods in the prompt so the prediction leads to the experiment's variable.
+- inquiry.json ennuste-2 option "yli miljoona" — the feedback gives "noin 176 sukupolven kuluttua"; a student cannot check this from the sim (g ≤ 30). Add "(laskettu mallin kaavalla)" or drop the figure.
+- lesson.md Fuusio — "kymmenkertaisesti plasman lämmitykseen käytettyyn tehoon nähden" followed by a long caveat in one paragraph; split into two short paragraphs for phone reading.
+- lesson.md Ydinvoimakeskustelu — one dense paragraph with five facts and two sources; a four-line list (pro / con) would read better on a phone.
 
 ## Checked
-- Learning path: the prerequisites suffice; the opening question (gram of U-235 vs 2,8 tonnes of coal) is answered in the formula section; the Finnish nuclear power and Onkalo goal is covered.
-- Predictions: ennuste-1 (k = 1) and ennuste-2 (1,04^30) can be refuted by koe-1 and koe-2; the distractors are misconception-based (linear growth, "all 2,5", "1,25"); feedback names the model values.
-- Simulation (390 and 1280 px captures): the reactor core, the graph with the model line, k and N readouts and the closed boxes Käyttöohje, Mallin oletukset and Laskennan selitys are clear; the 160-dot cap is stated; no clipping.
-- Figures (contact sheet): hero, binding energy, fission, chain (k = 0,5, 1, 2), reactor, fusion, balance and Onkalo are recognisable and uncluttered; colour is paired with labels; the theory graph does not give the task graph's answer.
-- Worked example: seven stages, one step each, symbolic before numeric, reasonableness check against the graph; "Etsi virhe" (missing neutron) tests a real error.
-- Transfer (ITER) has three hints and two real-error mistake values; the checks cover concept, graph-reading calculation and explanation with observable criteria.
-- Exit ticket tests moderator and fusion temperature, the lesson's core ideas.
-- Numbers checked: 0,186 u gives 173 MeV; 0,08 %; 236 · 0,9 = 212 MeV; 1,04^30 ≈ 3,2; about 176 generations to 10^6; the 3,5 : 0,85 ratio.
-- Finnish and workload: no wording errors found; the heavy parts (retrieval, reflect, Etsi virhe, tarkistus-3) are optional, so it fits one lesson.
+- Path: prerequisite fy8-10 recalled (kertaus, optional), then chain reaction, reactor, fusion, Q formula; slot goals (fissio, fuusio, ydinvoima, Suomi, loppusijoitus) all taught, nothing extra.
+- Predictions can be refuted: ennuste-1 by koe-1 (k = 1,20 / 1,00 / 0,80), ennuste-2 by koe-2 (1,04^30 ≈ 3,2); each wrong option's feedback cites model values and repairs its misconception.
+- Variable control: koe-1 varies s only, koe-2 varies g only; sim values called model values, delayed neutrons and temperature named as left out.
+- Simulation at 390 and 1280 px: readable, controls and readout understandable, graph with model line and observed dots; a legible hot spot for the idea that a small k excess grows.
+- Worked example is staged one step per stage, with unit conversion, sanity check and a link back to the binding energy graph; Etsi virhe targets the real slip (missing neutron).
+- Transfer task (ITER) has three progressive hints and real unit-prefix and fission-vs-fusion mistakes; tarkistus-2 uses a figure the student needs.
+- Tarkista checks: concept item has misconception distractors; explain criteria are observable and match the questions.
+- Exit ticket (moderator, fusion temperature) tests core ideas; workload fits one lesson (two predictions, two experiments, optional extras).
+- Finnish: terms (fissio, fuusio, ketjureaktio, kasvukerroin, hidastin, säätösauva) match the glossary; case after units correct (esim. $430\,\text{m}$:n).
+- Not judged: exercises (reviewed apart).

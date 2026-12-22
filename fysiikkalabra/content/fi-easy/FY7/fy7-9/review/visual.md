@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 9993913aa3bc10eb
+CONTENT-HASH: c0698240f43bd38f
 
 ## Blocking
 
 ## Polish
-- [Minor] fy7-9-fig-3-390 — (carried) the "antenni" label and the "E" arrow sit close to the dashed wavefront — optional: nudge the label.
+- [Minor] sim canvas at 300 K — the visible-light strip is a thin sliver at the axis start (unchanged, as in round 1) — none needed.
 
 ## Checked
-- Delta: opened stage-herata-390 (shortened hook, clear short sentences, layout intact), theory-1280-1 (the "kohtisuorassa eli suorassa kulmassa toisiinsa nähden" gloss and the "kiihtyvässä liikkeessä eli sen nopeus tai suunta muuttuu" gloss: both explain the term where it appears, S2-friendly, no layout damage) and theory-1280-2 (antenna, spectrum, table, lava photo start).
-- Did not open the lava caption's full crop, the Ennusta 1 prompt capture ("lämpötila (kelvineinä)": a short wording change, the maths is unchanged) or the untouched exercises.
+- Delta round 2: only one sentence of inquiry.json changed (feedback of "Kivi ei säteile lainkaan", ennuste-huone). Opened fy7-9-open-ennusta-1280 (layout of the prediction cards, options, 300 K in KaTeX) and extra-fy7-9-jalkeen-300K-pitka-390 (sim drawing unchanged since round 1).
+- The new ending "Kivi säteilee pääosin infrapunaa." is fluent selkosuomi, matches the wording of the correct option ("säteilee pääosin infrapunaa, jota silmä ei näe") and keeps the math in LaTeX; no new numbers or symbols, so typography is unaffected. The feedback is not open in the capture, but the card layout around it is intact; no clipping or overflow.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

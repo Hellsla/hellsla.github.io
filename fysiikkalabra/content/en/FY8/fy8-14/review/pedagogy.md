@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 82c40953dd0e2435
+CONTENT-HASH: 1df8e8ce2166a8e6
 
 ## Blocking
 (none)
 
 ## Polish
-- inquiry.json johtopaatos criterion 2 — "the image becomes more accurate" is less observable than a statement tied to model values; consider "the image sharpens: the brightest spot moved towards the tumour as N grew".
+(none new; the earlier Polish items stand)
 
 ## Checked
-- prior holds only the positron (beta plus decay, chapter cited); annihilation is given as context in the hook without citation.
-- ennuste-1 is fair: its premises (two opposite photons) are stated, and the open question (where on the segment, why many coincidences are needed) is not disclosed.
-- Translation matches the Finnish: same content, 511 keV in LaTeX.
-- Hash at start and end: 82c40953dd0e2435.
+- Delta: the feedback of the correct option in ennuste-2 (inquiry.json:88) now reads "when N was 200, 32 %" instead of the earlier "N was 10 and 20, 30 % and 20 %".
+- The change fixes a real inconsistency: the old parenthesis gave small-N shares as evidence for "about a third at large N". The new wording ties the claim to N = 200.
+- 32 % agrees with "about a third" and with the sim readout (osuus 32.9 % at N = 82, 35 % at N = 40).
+- The feedback still names the evidence, shows the chance variation at small N and discloses nothing before the student commits.
+- The change touches no other prediction, experiment or figure, so the earlier PASS stands.

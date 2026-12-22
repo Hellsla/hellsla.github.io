@@ -1,0 +1,1077 @@
+{
+ "intro": "The exam covers the whole module: the magnetic field and its sources, the motion of a charged particle in fields, the force on a current-carrying conductor, electromagnetic induction, the generator, alternating current and the transformer, electromagnetic radiation and the spectrum of a black body, and the reflection, refraction, interference and polarisation of light. If needed, use the speed of light in vacuum $c = 2.998 \\cdot 10^{8}\\,\\text{m/s}$. Other constants you need are given in the tasks. A calculator and a spreadsheet are allowed. In marking, the same error reduces the points only once: if you continue correctly with a wrong intermediate result, you get the points for the later steps.",
+ "minutes": 120,
+ "max_points": 70,
+ "sections": [
+  {
+   "title": "Part 1: Basic knowledge",
+   "tasks": [
+    "fy7-k1"
+   ]
+  },
+  {
+   "title": "Part 2: Standard tasks",
+   "choose": 2,
+   "tasks": [
+    "fy7-k2",
+    "fy7-k3",
+    "fy7-k4",
+    "fy7-k5"
+   ]
+  },
+  {
+   "title": "Part 3: Advanced tasks",
+   "choose": 1,
+   "tasks": [
+    "fy7-k6",
+    "fy7-k7"
+   ]
+  }
+ ],
+ "tasks": [
+  {
+   "id": "fy7-k1",
+   "title": "Multiple-choice questions",
+   "text": "Choose one option in each part. A correct answer is worth $2$ p; a wrong or missing answer $0$ p.",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "choice",
+     "points": 2,
+     "text": "A bar magnet is sawn in two across its middle, between the poles. What are the two pieces that result?",
+     "options": [
+      "One piece is just a magnetic north pole and the other just a south pole.",
+      "Each piece is a smaller magnet with its own north pole and south pole.",
+      "The pieces lose their magnetism, because the boundary between the poles disappears in the sawing.",
+      "The pieces are magnetic only if they are magnetised again after the sawing."
+     ],
+     "correct": 1,
+     "tag": "concept"
+    },
+    {
+     "id": "b",
+     "kind": "choice",
+     "points": 2,
+     "text": "A proton moves in a uniform magnetic field perpendicular to the field and travels in a circular path. The speed of the proton is doubled, and the field stays the same. How do the radius of the path and the time of one revolution change?",
+     "options": [
+      "The radius becomes four times as large and the period stays the same.",
+      "The radius doubles and the period doubles.",
+      "The radius doubles and the period stays the same.",
+      "The radius stays the same and the period is halved."
+     ],
+     "correct": 2,
+     "tag": "concept"
+    },
+    {
+     "id": "c",
+     "kind": "choice",
+     "points": 2,
+     "text": "Two long straight conductors are parallel and carry currents in the same direction. The conductors attract each other with a force whose magnitude per unit length of conductor is $F$. The current in one conductor is doubled and the distance between the conductors is doubled. What is the force per unit length now?",
+     "options": [
+      "$F/2$",
+      "$F$",
+      "$2F$",
+      "$4F$"
+     ],
+     "correct": 1,
+     "tag": "math"
+    },
+    {
+     "id": "d",
+     "kind": "choice",
+     "points": 2,
+     "text": "A coil has $200$ turns. The magnetic flux $\\Phi$ through it as a function of time is shown in the figure. What is the magnitude of the voltage induced in the coil at the moment $t = 4.5\\,\\text{s}$?",
+     "options": [
+      "$0.12\\,\\text{V}$",
+      "$0.08\\,\\text{V}$",
+      "$0.06\\,\\text{V}$",
+      "$0.40\\,\\text{mV}$"
+     ],
+     "correct": 1,
+     "tag": "graph",
+     "figure": "fy7-koe/fy7-k1-flux"
+    },
+    {
+     "id": "e",
+     "kind": "choice",
+     "points": 2,
+     "text": "A strong magnet is dropped first through a vertical copper tube and then through a plastic tube of the same length. The magnet falls clearly more slowly in the copper tube than in the plastic tube. Which explanation is correct?",
+     "options": [
+      "Copper has a high density, so the air inside the tube resists the fall more than in the plastic tube.",
+      "The wall of the tube makes the magnet charged, and the electric repulsion of the charges slows the motion of the magnet.",
+      "Copper is ferromagnetic, so the tube pulls the magnet upwards and slows its fall.",
+      "The motion of the magnet induces eddy currents in the copper; their field opposes the motion and they change the mechanical energy of the magnet into internal energy."
+     ],
+     "correct": 3,
+     "tag": "concept"
+    },
+    {
+     "id": "f",
+     "kind": "choice",
+     "points": 2,
+     "text": "Two linear polarising filters are crossed, that is, their transmission directions are perpendicular to each other, and no light gets through. A third, similar filter is placed between them so that its transmission direction makes an angle of $45^\\circ$ with both. What happens?",
+     "options": [
+      "Some of the light gets through, because the light that passed the middle filter is polarised along its direction and has a component along the transmission direction of the last filter.",
+      "No light gets through, because the third filter only attenuates the light further and cannot let through what the first two stopped.",
+      "Half of the original light gets through, because the middle filter turns the polarisation back to the direction of the first filter.",
+      "The light gets through completely without attenuation, because $45^\\circ$ is halfway between the transmission directions of both filters."
+     ],
+     "correct": 0,
+     "tag": "concept"
+    },
+    {
+     "id": "g",
+     "kind": "choice",
+     "points": 2,
+     "text": "Electricity is transmitted along a power line at the same power. A transformer raises the voltage of the line to ten times its value, and the resistance of the line stays the same. How does the power loss that heats the line change?",
+     "options": [
+      "The power loss increases to a hundred times its value.",
+      "The power loss decreases to one tenth.",
+      "The power loss decreases to one hundredth.",
+      "The power loss increases to ten times its value."
+     ],
+     "correct": 2,
+     "tag": "math"
+    },
+    {
+     "id": "h",
+     "kind": "choice",
+     "points": 2,
+     "text": "Four kinds of electromagnetic radiation are the radiation of a microwave oven at the frequency $2.45\\,\\text{GHz}$, the radiation of an FM radio broadcast at the frequency $100\\,\\text{MHz}$, red light of wavelength $700\\,\\text{nm}$ and X-rays of wavelength $0.1\\,\\text{nm}$. In what order are they from the shortest wavelength to the longest?",
+     "options": [
+      "X-rays, red light, microwaves, FM radio",
+      "X-rays, red light, FM radio, microwaves",
+      "FM radio, microwaves, red light, X-rays",
+      "red light, X-rays, microwaves, FM radio"
+     ],
+     "correct": 0,
+     "tag": "math"
+    },
+    {
+     "id": "i",
+     "kind": "choice",
+     "points": 2,
+     "text": "The core of an optical fibre is glass with refractive index $1.50$, and the cladding around the core has refractive index $1.44$. A ray of light travelling in the core meets the boundary between core and cladding first at an angle of $70^\\circ$ and in a second case at an angle of $76^\\circ$ to the normal of the boundary. Which statement is true?",
+     "options": [
+      "At $70^\\circ$ the light is totally reflected, because the angle is smaller, and at $76^\\circ$ some of the light passes into the cladding.",
+      "Total internal reflection occurs in neither case, because the refractive index of the cladding is greater than that of air.",
+      "In both cases the light is totally reflected, because the core is optically denser than the cladding.",
+      "At $76^\\circ$ the light is totally reflected, but at $70^\\circ$ some of the light passes into the cladding."
+     ],
+     "correct": 3,
+     "tag": "concept"
+    },
+    {
+     "id": "j",
+     "kind": "choice",
+     "points": 2,
+     "text": "A vertical soap film is illuminated with white light and viewed in reflected light. The upper edge of the film has thinned so that its thickness is much smaller than the wavelength of light, and the edge looks black. What explains this?",
+     "options": [
+      "When light coming from air is reflected, the wave changes phase, but at the back surface of the film it does not, so the waves reflected from the thin part cancel each other.",
+      "A thin film absorbs all the light that hits it, so no light at all is reflected from the film.",
+      "The reflection is the same at both surfaces of the film, and the waves reinforce each other only when the film is thick.",
+      "The thickness of the film is half the wavelength, so all wavelengths cancel each other and the reflection vanishes."
+     ],
+     "correct": 0,
+     "tag": "concept"
+    }
+   ],
+   "skills": [
+    "fy7-1",
+    "fy7-2",
+    "fy7-4",
+    "fy7-5",
+    "fy7-6",
+    "fy7-8",
+    "fy7-9",
+    "fy7-12",
+    "fy7-14",
+    "fy7-15"
+   ],
+   "links": {
+    "concept": "fy7-1",
+    "graph": "fy7-5",
+    "math": "fy7-8"
+   }
+  },
+  {
+   "id": "fy7-k2",
+   "title": "Electron beam in a magnetic field",
+   "source": "example",
+   "source_note": "The measurement results have been made up as an example and are not the results of a real measurement.",
+   "text": "A student studied an electron beam in a vacuum tube. The electrons start from rest and are accelerated through a voltage $U$. They then enter a uniform magnetic field with flux density $B = 0.80\\,\\text{mT}$ and direction perpendicular to the velocity of the electrons.\n\nThe beam travels in a circular path, whose radius $r$ the student measured from the trace of the beam. The uncertainty of the radius measurement is $\\pm 1\\,\\text{mm}$, and the voltage is known accurately. The specific charge $e / m_\\text{e}$ of the electron is unknown to the student.\n\n| $U\\ (\\text{V})$ | $80$ | $120$ | $160$ | $200$ | $240$ |\n|---|---|---|---|---|---|\n| $r\\ (\\text{mm})$ | $38$ | $46$ | $54$ | $59$ | $66$ |",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "graph",
+     "points": 5,
+     "text": "Calculate $r^2$ and draw the $(U, r^2)$ graph with error bars. Fit a line to the points.",
+     "criteria": [
+      {
+       "text": "Calculates the squares correctly: $r^2 \\approx 1.44$, $2.12$, $2.92$, $3.48$ and $4.36 \\cdot 10^{-3}\\,\\text{m}^2$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "key": "graph_axes",
+       "points": 1
+      },
+      {
+       "key": "graph_points",
+       "points": 1,
+       "detail": "An error bar $\\pm 2r\\Delta r$ has been drawn for each point, that is, the lengths are between $(0.08\\text{–}0.13) \\cdot 10^{-3}\\,\\text{m}^2$ on both sides of the point."
+      },
+      {
+       "key": "graph_fit",
+       "points": 2,
+       "detail": "A line has been fitted to the points that passes close to all the error bars; the line is not a broken line."
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "calc",
+     "points": 4,
+     "text": "Use the graph to determine the specific charge $e / m_\\text{e}$ of the electron.",
+     "answer": {
+      "value": 174000000000.0,
+      "unit": "C/kg",
+      "tolerance": 0.05
+     },
+     "criteria": [
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "From the energy $eU = \\tfrac{1}{2} m_\\text{e} v^2$ and the circular motion $evB = m_\\text{e}v^2 / r$ we get $r^2 = \\dfrac{2m_\\text{e}}{eB^2}\\,U$, so the slope is $\\tfrac{2m_\\text{e}}{eB^2}$ and $\\tfrac{e}{m_\\text{e}} = \\tfrac{2}{B^2 \\cdot \\text{slope}}$."
+      },
+      {
+       "key": "graph_read",
+       "points": 1,
+       "detail": "The slope is determined from the graph: either two points far apart are read from the line, for example $(80\\,\\text{V};\\ 1.4 \\cdot 10^{-3}\\,\\text{m}^2)$ and $(240\\,\\text{V};\\ 4.3 \\cdot 10^{-3}\\,\\text{m}^2)$, or the fit of a computing program is used."
+      },
+      {
+       "key": "calculation",
+       "points": 1
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$e / m_\\text{e} \\approx 1.7 \\cdot 10^{11}\\,\\text{C/kg}$."
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "calc",
+     "points": 3,
+     "text": "Estimate the uncertainty of the specific charge determined in part b by drawing the steepest and the shallowest line that still pass through all five error bars. Is the result consistent with the known value of the specific charge, $1.759 \\cdot 10^{11}\\,\\text{C/kg}$?",
+     "answer": {
+      "value": 8400000000.0,
+      "unit": "C/kg",
+      "tolerance": 0.25
+     },
+     "criteria": [
+      {
+       "key": "uncertainty",
+       "points": 2,
+       "detail": "The steepest and the shallowest line give the extreme values $\\approx 1.68 \\cdot 10^{11}\\,\\text{C/kg}$ and $1.85 \\cdot 10^{11}\\,\\text{C/kg}$ for $e / m_\\text{e}$; the uncertainty is half their difference, about $0.08 \\cdot 10^{11}\\,\\text{C/kg}$."
+      },
+      {
+       "key": "conclusion",
+       "points": 1,
+       "detail": "The result is $(1.74 \\pm 0.08) \\cdot 10^{11}\\,\\text{C/kg}$, and the known value lies in the interval: the measurement is consistent."
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "kind": "word",
+     "points": 3,
+     "text": "Explain why the path of an electron in a magnetic field is a circle and why the magnetic field does not change the magnitude of the electron's velocity.",
+     "criteria": [
+      {
+       "text": "Explains that the magnetic force is always perpendicular to the velocity and to the direction of the field, so it turns the direction of the velocity and acts as a centripetal force: the path is a circle.",
+       "tag": "concept",
+       "points": 2
+      },
+      {
+       "text": "Explains that the force is perpendicular to the direction of motion, so it does no work: the kinetic energy and the magnitude of the velocity stay constant.",
+       "tag": "concept",
+       "points": 1
+      }
+     ]
+    }
+   ],
+   "skills": [
+    "fy7-2"
+   ],
+   "links": {
+    "communication": "fy7-2",
+    "concept": "fy7-2",
+    "experiment": "fy7-2",
+    "graph": "fy7-2",
+    "math": "fy7-2"
+   }
+  },
+  {
+   "id": "fy7-k3",
+   "title": "A sliding rod on rails",
+   "source": "example",
+   "source_note": "The situation and the values have been made up as an example.",
+   "text": "Two horizontal conducting rails are $0.30\\,\\text{m}$ apart, and a resistor with resistance $0.60\\,\\Omega$ is connected to their left end. On the rails there is a conducting rod that slides to the right without friction at a constant speed of $2.5\\,\\text{m/s}$ and stays perpendicular to the rails all the time. A uniform magnetic field with flux density $0.40\\,\\text{T}$ points perpendicularly into the plane of the paper. The resistances of the rails and the rod are negligibly small compared with the resistor.",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "calc",
+     "points": 3,
+     "text": "Calculate the voltage induced in the rod.",
+     "answer": {
+      "value": 0.3,
+      "unit": "V",
+      "tolerance": 0.03
+     },
+     "criteria": [
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "The area swept by the rod grows at the rate $lv$, so $\\Delta\\Phi / \\Delta t = B l v$ and the voltage is $e = vBl$."
+      },
+      {
+       "key": "calculation",
+       "points": 1
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$e = 0.30\\,\\text{V}$."
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "word",
+     "points": 3,
+     "text": "In which direction does the current flow in the rod: upwards or downwards in the plane of the paper? Justify using Lenz's law.",
+     "criteria": [
+      {
+       "text": "States that the flux through the loop directed into the paper increases, because the area of the loop increases.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "Concludes from Lenz's law that the induced field opposes the change and points out of the plane of the paper, so the current circulates in the loop anticlockwise.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "key": "conclusion",
+       "points": 1,
+       "detail": "The current flows upwards in the rod (the same result is obtained from the force $q\\overline{v} \\times \\overline{B}$ on the charges of the rod)."
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "calc",
+     "points": 5,
+     "text": "Calculate the current, the magnetic force on the rod and the power with which the rod must be pulled so that its speed stays constant.",
+     "answer": [
+      {
+       "name": "F",
+       "value": 0.06,
+       "unit": "N",
+       "tolerance": 0.03
+      },
+      {
+       "name": "P",
+       "value": 0.15,
+       "unit": "W",
+       "tolerance": 0.03
+      }
+     ],
+     "criteria": [
+      {
+       "key": "equation",
+       "points": 2,
+       "detail": "The current is $I = e / R$; the force is $F = IlB\\sin 90^\\circ$; at constant speed the pulling force equals the magnetic force, so the pulling power is $P = Fv$."
+      },
+      {
+       "key": "calculation",
+       "points": 1
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$I = 0.50\\,\\text{A}$, $F = 0.060\\,\\text{N}$ and $P = 0.15\\,\\text{W}$."
+      },
+      {
+       "key": "reasonableness",
+       "points": 1,
+       "detail": "Compares the pulling power with the heating power of the resistor, $I^2R = 0.15\\,\\text{W}$: they are equal."
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "kind": "word",
+     "points": 4,
+     "text": "Using the principle of energy, explain why the direction of the induced current cannot be the opposite and where the power that pulls the rod ends up.",
+     "criteria": [
+      {
+       "text": "Explains that in the opposite direction the magnetic force would push the rod forward, the rod would accelerate and the current would grow: energy would be created from nothing, which contradicts the conservation of energy.",
+       "tag": "concept",
+       "points": 2
+      },
+      {
+       "text": "Explains that the magnetic force opposing the motion of the rod does negative work, and the work done by the pulling force is changed into electrical energy.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "States that the electrical power $eI = 0.15\\,\\text{W}$ is changed in the resistor into internal energy, which is transferred to the surroundings as heat, and this equals the pulling power.",
+       "tag": "communication",
+       "points": 1
+      }
+     ]
+    }
+   ],
+   "skills": [
+    "fy7-4",
+    "fy7-5",
+    "fy7-6"
+   ],
+   "links": {
+    "communication": "fy7-6",
+    "concept": "fy7-6",
+    "math": "fy7-5"
+   }
+  },
+  {
+   "id": "fy7-k4",
+   "title": "A rotating coil and a transformer",
+   "source": "example",
+   "source_note": "The measurement and the values have been made up as an example.",
+   "text": "The coil of a small generator has $90$ turns and its area is $0.0150\\,\\text{m}^2$. The coil rotates uniformly in a uniform magnetic field, and its voltage $e$ was measured with an oscilloscope. The generator feeds the primary coil, which has $150$ turns, of an ideal transformer. The secondary voltage of the transformer is $230\\,\\text{V}$ (rms value), and a load of power $46\\,\\text{W}$ is connected to the secondary. The resistance of the coil is neglected, so the voltage of the coil is the same as the primary voltage of the transformer.",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "calc",
+     "points": 4,
+     "text": "Read the peak value and the period of the voltage from the graph. Calculate the frequency and the rms voltage.",
+     "figure": "fy7-koe/fy7-k4-sin",
+     "answer": [
+      {
+       "name": "f",
+       "value": 40.0,
+       "unit": "Hz",
+       "tolerance": 0.03
+      },
+      {
+       "name": "U",
+       "value": 12.4,
+       "unit": "V",
+       "tolerance": 0.03
+      }
+     ],
+     "criteria": [
+      {
+       "key": "graph_read",
+       "points": 1,
+       "detail": "The peak value is $e_0 \\approx 17.5\\,\\text{V}$ and the period $T = 25\\,\\text{ms}$ (for example, the interval between successive zeros is $12.5\\,\\text{ms}$)."
+      },
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "$f = 1 / T$ and $U = e_0 / \\sqrt{2}$."
+      },
+      {
+       "key": "calculation",
+       "points": 1
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$f = 40\\,\\text{Hz}$ and $U \\approx 12.4\\,\\text{V}$."
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "calc",
+     "points": 3,
+     "text": "Calculate the flux density $B$ of the magnetic field.",
+     "answer": {
+      "value": 0.0516,
+      "unit": "T",
+      "tolerance": 0.03
+     },
+     "criteria": [
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "$e_0 = NBA \\cdot 2\\pi f$, from which $B = \\dfrac{e_0}{NA \\cdot 2\\pi f}$."
+      },
+      {
+       "key": "calculation",
+       "points": 1
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$B \\approx 0.052\\,\\text{T}$."
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "calc",
+     "points": 4,
+     "text": "Calculate the number of turns in the secondary coil of the transformer and the current in the primary coil.",
+     "answer": [
+      {
+       "name": "N",
+       "value": 2788.0,
+       "unit": "kierrosta",
+       "tolerance": 0.03
+      },
+      {
+       "name": "I",
+       "value": 3.72,
+       "unit": "A",
+       "tolerance": 0.03
+      }
+     ],
+     "criteria": [
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "The equation of an ideal transformer $\\tfrac{U_1}{U_2} = \\tfrac{N_1}{N_2} = \\tfrac{I_2}{I_1}$ solved: $N_2 = N_1 U_2 / U_1$ and $I_1 = I_2 U_2 / U_1$."
+      },
+      {
+       "text": "Calculates the secondary current from the power of the load, $I_2 = P / U_2 = 0.20\\,\\text{A}$.",
+       "tag": "transfer",
+       "points": 1
+      },
+      {
+       "key": "calculation",
+       "points": 1
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$N_2 \\approx 2790$ and $I_1 \\approx 3.7\\,\\text{A}$."
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "kind": "word",
+     "points": 4,
+     "text": "Explain why a transformer works only with alternating current and why electricity is transmitted in power lines at a high voltage.",
+     "criteria": [
+      {
+       "text": "Explains that to work, a transformer needs a changing magnetic flux from the primary coil, which induces the secondary voltage; direct current gives a constant flux, so no voltage is induced in the secondary.",
+       "tag": "concept",
+       "points": 2
+      },
+      {
+       "text": "Explains that at the same power a higher voltage means a smaller current, and the power loss $RI^2$ of the line decreases with the square of the current; a transformer makes it possible to raise and lower the voltage with alternating current.",
+       "tag": "concept",
+       "points": 2
+      }
+     ]
+    }
+   ],
+   "skills": [
+    "fy7-7",
+    "fy7-8"
+   ],
+   "links": {
+    "concept": "fy7-8",
+    "graph": "fy7-7",
+    "math": "fy7-7",
+    "transfer": "fy7-8"
+   }
+  },
+  {
+   "id": "fy7-k5",
+   "title": "A grating and a laser pointer",
+   "source": "example",
+   "source_note": "The measurement results have been made up as an example and are not the results of a real measurement.",
+   "text": "A student illuminated an unknown grating with a green laser of wavelength $532\\,\\text{nm}$. The light hit the grating perpendicularly, and the distance between the grating and the screen was $L = 1.500\\,\\text{m}$.\n\nThe student measured how far from the central maximum the maxima of orders $k = 1$, $2$ and $3$ are on the screen. The distance $x$ is the distance between the central maximum and the maximum, and its reading uncertainty is $\\pm 2\\,\\text{mm}$.\n\n| $k$ | $1$ | $2$ | $3$ |\n|---|---|---|---|\n| $x\\ (\\text{m})$ | $0.243$ | $0.503$ | $0.822$ |",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "calc",
+     "points": 3,
+     "text": "Determine the grating spacing using the maximum of order $k = 1$.",
+     "answer": {
+      "value": 3.33e-06,
+      "unit": "m",
+      "tolerance": 0.03
+     },
+     "criteria": [
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "For the direction angle of the maximum $\\tan\\theta = x / L$ and $d\\sin\\theta = k\\lambda$, so $d = \\dfrac{k\\lambda}{\\sin\\theta}$."
+      },
+      {
+       "key": "calculation",
+       "points": 1
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$d \\approx 3.33\\,\\mu\\text{m}$."
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "calc",
+     "points": 4,
+     "text": "Calculate the grating spacing from the maximum of each order and estimate the effect of the reading uncertainty on each result. Give the grating spacing as the best estimate and decide which order gives the most reliable result.",
+     "answer": {
+      "value": 3.33e-06,
+      "unit": "m",
+      "tolerance": 0.02
+     },
+     "criteria": [
+      {
+       "key": "uncertainty",
+       "points": 2,
+       "detail": "Shifting $x$ by $\\pm 2\\,\\text{mm}$ gives the uncertainty of the grating spacing as about $\\pm 27$, $\\pm 12$ and $\\pm 6\\,\\text{nm}$ (relatively $0.8\\,\\%$, $0.4\\,\\%$ and $0.2\\,\\%$)."
+      },
+      {
+       "key": "calculation",
+       "points": 1,
+       "detail": "The grating spacings are $3.327$, $3.347$ and $3.321\\,\\mu\\text{m}$, with a mean of $3.33\\,\\mu\\text{m}$, that is, about $300$ lines per millimetre."
+      },
+      {
+       "key": "conclusion",
+       "points": 1,
+       "detail": "The highest order $k = 3$ is the most reliable, because $x$ is greatest and the same reading error is the smallest part of it; the results agree to within about $0.8\\,\\%$."
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "calc",
+     "points": 3,
+     "text": "What is the greatest order $k$ whose maximum can form at the grating when the light arrives perpendicularly?",
+     "answer": {
+      "value": 6,
+      "unit": "",
+      "tolerance": 0.0
+     },
+     "criteria": [
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "A maximum forms only if $\\sin\\theta = \\dfrac{k\\lambda}{d} \\le 1$, so $k \\le \\dfrac{d}{\\lambda}$."
+      },
+      {
+       "key": "calculation",
+       "points": 1,
+       "detail": "$\\tfrac{3.33\\,\\mu\\text{m}}{532\\,\\text{nm}} \\approx 6.3$."
+      },
+      {
+       "key": "conclusion",
+       "points": 1,
+       "detail": "The order must be an integer, so $k_\\text{max} = 6$."
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "kind": "word",
+     "points": 5,
+     "text": "The grating is now illuminated with white light. Describe what kind of pattern forms on the screen at the central maximum and at the maxima of the first order, explain the pattern using wave motion and say what happens at higher orders.",
+     "criteria": [
+      {
+       "text": "States that the central maximum is white, because for all wavelengths the path difference of the waves is zero and they reinforce each other in the same direction.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "Explains that the maximum of the first order forms when the path difference from adjacent slits is one wavelength: the direction angle increases with the wavelength, so the light is split into colours.",
+       "tag": "concept",
+       "points": 2
+      },
+      {
+       "text": "States the order of the colours: violet closest to the central maximum and red farthest, and each order has its own spectrum on both sides of the central maximum.",
+       "tag": "communication",
+       "points": 1
+      },
+      {
+       "text": "Notes that the higher orders spread wider and overlap (for example, the violet of order $3$ lies inside the red of order $2$).",
+       "tag": "concept",
+       "points": 1
+      }
+     ]
+    }
+   ],
+   "skills": [
+    "fy7-13",
+    "fy7-11"
+   ],
+   "links": {
+    "communication": "fy7-13",
+    "concept": "fy7-13",
+    "experiment": "fy7-13",
+    "math": "fy7-13"
+   }
+  },
+  {
+   "id": "fy7-k6",
+   "title": "Power transmission from a wind farm",
+   "source": "example",
+   "source_note": "The situation, the resistance of the cable and the prices have been made up as an example.",
+   "text": "A wind farm is planned for the coast; its generators produce a power of $12\\,\\text{MW}$ at a voltage of $20\\,\\text{kV}$. The power is transmitted $40\\,\\text{km}$ away by a cable whose total resistance is $4.8\\,\\Omega$. In the calculations the resistance of the cable is assumed constant and the transmission is calculated as if with direct current.\n\nThe farm produces the energy corresponding to the power $12\\,\\text{MW}$ for $4000\\,\\text{h}$ a year, and the value of the lost energy is $50\\,\\text{€/MWh}$.\n\n| Option | Transmission voltage | Extra cost |\n|---|---|---|\n| A: direct transmission | $20\\,\\text{kV}$ | $0$ |\n| B: transformers at both ends | $110\\,\\text{kV}$ | $3.0\\,\\text{M€}$ |",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "calc",
+     "points": 8,
+     "text": "Compare options A and B in terms of transmission losses: find out what fraction of the power produced is changed into internal energy in the cable in each option. Choose the quantities to calculate yourself and justify why the results differ.",
+     "answer": [
+      {
+       "name": "IA",
+       "value": 600.0,
+       "unit": "A",
+       "tolerance": 0.02
+      },
+      {
+       "name": "PhA",
+       "value": 1728000.0,
+       "unit": "W",
+       "tolerance": 0.02
+      },
+      {
+       "name": "IB",
+       "value": 109.1,
+       "unit": "A",
+       "tolerance": 0.02
+      },
+      {
+       "name": "PhB",
+       "value": 57100.0,
+       "unit": "W",
+       "tolerance": 0.02
+      }
+     ],
+     "criteria": [
+      {
+       "text": "Chooses the model independently: the current in the cable is obtained from the power transmitted and the voltage, and in the resistance of the cable the current produces heating power.",
+       "tag": "transfer",
+       "points": 1
+      },
+      {
+       "key": "equation",
+       "points": 2,
+       "detail": "The current is $I = P/U$ and the power loss $P_\\text{h} = RI^2$ for each transmission voltage."
+      },
+      {
+       "key": "calculation",
+       "points": 2,
+       "detail": "Option A: $600\\,\\text{A}$ and $1.73\\,\\text{MW}$; option B: $109\\,\\text{A}$ and $57.1\\,\\text{kW}$."
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "Converts kilovolts and megawatts to SI units; the losses are $14\\,\\%$ and $0.48\\,\\%$ of the power."
+      },
+      {
+       "key": "reasonableness",
+       "points": 1,
+       "detail": "Assesses that a loss of $14\\,\\%$ is too large for practical transmission."
+      },
+      {
+       "key": "conclusion",
+       "points": 1,
+       "detail": "Justifies the difference: at the same power the voltage is $5.5$ times as large, the current $5.5$ times smaller and the loss, as the square, $30$ times smaller."
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "calc",
+     "points": 4,
+     "text": "In option B a transformer raises the voltage from $20\\,\\text{kV}$ to $110\\,\\text{kV}$. On its $110\\,\\text{kV}$ side there are $2750$ turns. Determine the number of turns on the $20\\,\\text{kV}$ side and the current.",
+     "answer": [
+      {
+       "name": "N",
+       "value": 500.0,
+       "unit": "kierrosta",
+       "tolerance": 0.02
+      },
+      {
+       "name": "I",
+       "value": 600.0,
+       "unit": "A",
+       "tolerance": 0.02
+      }
+     ],
+     "criteria": [
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "The equation of an ideal transformer $\\tfrac{U_1}{U_2} = \\tfrac{N_1}{N_2} = \\tfrac{I_2}{I_1}$ solved: $N_1 = N_2 U_1 / U_2$."
+      },
+      {
+       "key": "calculation",
+       "points": 1
+      },
+      {
+       "text": "Concludes that in an ideal transformer the power is conserved, so the current on the $20\\,\\text{kV}$ side is $P / U = 600\\,\\text{A}$.",
+       "tag": "transfer",
+       "points": 1
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$N_1 = 500$ and $I_1 = 600\\,\\text{A}$."
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "calc",
+     "points": 4,
+     "text": "Calculate how much money option B saves per year in the value of the lost energy compared with option A, and in how many years the extra cost of the transformers pays for itself.",
+     "answer": [
+      {
+       "name": "sav",
+       "value": 334000.0,
+       "unit": "€",
+       "tolerance": 0.02
+      },
+      {
+       "name": "pay",
+       "value": 8.98,
+       "unit": "a",
+       "tolerance": 0.02
+      }
+     ],
+     "criteria": [
+      {
+       "text": "Concludes that the lost energy is the power multiplied by the time, $E = P_\\text{h} t$, and its value is obtained with the price.",
+       "tag": "transfer",
+       "points": 1
+      },
+      {
+       "key": "calculation",
+       "points": 2,
+       "detail": "The lost energies are $6912\\,\\text{MWh}$ and $228\\,\\text{MWh}$, a saving of $\\approx 334\\,000\\,\\text{€}$ per year."
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "The payback time is $3.0\\,\\text{M€} / 0.334\\,\\text{M€/a} \\approx 9.0\\,\\text{a}$."
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "kind": "word",
+     "points": 4,
+     "text": "Evaluate the assumptions of the calculations and choose the more profitable option. What factors could change the conclusion?",
+     "criteria": [
+      {
+       "key": "assumptions",
+       "points": 2,
+       "detail": "Names assumptions and justifies their effect: the production is not constant (the loss depends on the square of the current), the resistance of the cable depends on temperature, the power factor and three-phase transmission are simplified, the own losses of the transformers (about $0.5\\,\\%$) were left out, the price of electricity may change."
+      },
+      {
+       "key": "conclusion",
+       "points": 2,
+       "detail": "Justifies the choice with numbers: B saves about $0.33\\,\\text{M€}$ per year in losses and pays for itself in about $9$–$10$ years, so B is profitable if the service life of the equipment is clearly longer; also takes into account the voltage drop in the cable (A: $14\\,\\%$) and the costs of insulation and safety."
+      }
+     ]
+    }
+   ],
+   "skills": [
+    "fy7-8",
+    "fy7-16"
+   ],
+   "links": {
+    "communication": "fy7-16",
+    "math": "fy7-8",
+    "transfer": "fy7-16"
+   }
+  },
+  {
+   "id": "fy7-k7",
+   "title": "The spectrum of an incandescent lamp",
+   "source": "example",
+   "source_note": "The measurement results have been made up as an example and are not the results of a real measurement. The melting point of tungsten, $3695\\,\\text{K}$, is a table value.",
+   "text": "A student measured with a spectrometer the spectrum of the radiation of the filament of an incandescent lamp at different temperatures. The temperature $T$ of the filament was estimated from the change in its resistance, and the uncertainty of the estimate is about $\\pm 50\\,\\text{K}$.\n\nThe wavelength $\\lambda_\\text{max}$ of the peak of the spectrum was read from the spectrum, and its uncertainty is about $\\pm 15\\,\\text{nm}$. The student assumed that the filament radiates approximately like a black body.\n\n| $T\\ (\\text{K})$ | $2200$ | $2400$ | $2600$ | $2800$ | $3000$ |\n|---|---|---|---|---|---|\n| $\\lambda_\\text{max}\\ (\\text{nm})$ | $1262$ | $1139$ | $1070$ | $975$ | $921$ |",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "graph",
+     "points": 5,
+     "text": "Use a suitable graph to investigate how the wavelength of the peak of the spectrum depends on the temperature.",
+     "criteria": [
+      {
+       "text": "Chooses variables for which the dependence is a straight line: $\\lambda_\\text{max}$ and $1/T$ (or $T$ and $1/\\lambda_\\text{max}$), and calculates the reciprocals correctly (for example $1/T \\approx 4.55$, $4.17$, $3.85$, $3.57$ and $3.33 \\cdot 10^{-4}\\,\\text{K}^{-1}$).",
+       "tag": "transfer",
+       "points": 1
+      },
+      {
+       "key": "graph_axes",
+       "points": 1
+      },
+      {
+       "key": "graph_points",
+       "points": 1
+      },
+      {
+       "key": "graph_fit",
+       "points": 2,
+       "detail": "A line has been fitted to the points that passes through the origin, because the model $\\lambda_\\text{max} = b \\cdot \\tfrac{1}{T}$ has no constant term; the line is not a broken line."
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "calc",
+     "points": 3,
+     "text": "Use the graph to determine the constant $b$ of Wien's displacement law.",
+     "answer": {
+      "value": 0.00276,
+      "unit": "m K",
+      "tolerance": 0.04
+     },
+     "criteria": [
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "From the model $\\lambda_\\text{max} = b \\cdot \\tfrac{1}{T}$ the slope of the line is $b$."
+      },
+      {
+       "key": "graph_read",
+       "points": 1,
+       "detail": "The slope is determined from the graph: either two points far apart are read from the line, for example $(2.0 \\cdot 10^{-4}\\,\\text{K}^{-1};\\ 550\\,\\text{nm})$ and $(4.0 \\cdot 10^{-4}\\,\\text{K}^{-1};\\ 1100\\,\\text{nm})$, or the fit of a computing program is used."
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "Converts nanometres to metres: $b \\approx 2.75 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}$."
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "calc",
+     "points": 4,
+     "text": "Compare the result with the literature value $2.898 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}$. Explain whether the difference is probably random or systematic, and name one possible source of error.",
+     "answer": {
+      "value": 4.8,
+      "unit": "%",
+      "tolerance": 0.15
+     },
+     "criteria": [
+      {
+       "key": "calculation",
+       "points": 1,
+       "detail": "The deviation is $\\tfrac{2.898 - 2.76}{2.898} \\approx 4.8\\,\\%$."
+      },
+      {
+       "key": "uncertainty",
+       "points": 1,
+       "detail": "Estimates the random uncertainty: the combination of the temperature $\\pm 50\\,\\text{K}$ ($\\approx 2\\,\\%$) and the wavelength $\\pm 15\\,\\text{nm}$ ($\\approx 1\\,\\%$) is about $2$–$3\\,\\%$."
+      },
+      {
+       "key": "error_sources",
+       "points": 1,
+       "detail": "Names a source of error and its direction, for example tungsten is not a black body: its emissivity decreases as the wavelength increases, and the peak shifts slightly to a shorter wavelength, so $b$ comes out too small."
+      },
+      {
+       "key": "conclusion",
+       "points": 1,
+       "detail": "The deviation is greater than the random uncertainty and all the points are on the same side, so the difference is probably systematic."
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "kind": "calc",
+     "points": 4,
+     "text": "The temperature of human skin is $33\\,{}^\\circ\\text{C}$. Calculate the wavelength of the peak of the spectrum of the radiation of the skin using the literature value $b = 2.898 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}$ and decide what kind of electromagnetic radiation it is. Why does a thermal camera see the skin although in the dark the eye does not?",
+     "answer": {
+      "value": 9.47,
+      "unit": "µm",
+      "tolerance": 0.02
+     },
+     "criteria": [
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "$\\lambda_\\text{max} = b / T$."
+      },
+      {
+       "key": "calculation",
+       "points": 1,
+       "detail": "Converts the temperature to kelvins: $T = 306.15\\,\\text{K}$."
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$\\lambda_\\text{max} \\approx 9.5\\,\\mu\\text{m}$."
+      },
+      {
+       "key": "conclusion",
+       "points": 1,
+       "detail": "The peak is in the infrared, which the eye cannot see but a thermal camera detects; the skin also radiates at the wavelengths of visible light so little that it cannot be seen."
+      }
+     ]
+    },
+    {
+     "id": "e",
+     "kind": "calc",
+     "points": 4,
+     "text": "The tungsten of the filament melts at the temperature $3695\\,\\text{K}$. Use the literature value $b = 2.898 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}$. Using the model, calculate how hot the filament would be if the peak of its spectrum were in the middle of visible light, at $550\\,\\text{nm}$, and use the model to estimate what follows for the efficiency of the lamp. What limitations are there in the reasoning?",
+     "answer": {
+      "value": 5270.0,
+      "unit": "K",
+      "tolerance": 0.03
+     },
+     "criteria": [
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "$T = b / \\lambda_\\text{max}$."
+      },
+      {
+       "key": "calculation",
+       "points": 1,
+       "detail": "$T = \\tfrac{2.898 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}}{550 \\cdot 10^{-9}\\,\\text{m}} \\approx 5270\\,\\text{K}$."
+      },
+      {
+       "key": "conclusion",
+       "points": 1,
+       "detail": "At the operating temperature of the lamp, $2200$–$3000\\,\\text{K}$, the peak is in the infrared ($1.3$–$0.97\\,\\mu\\text{m}$), and a peak in visible light would require the temperature $5270\\,\\text{K}$, which exceeds the melting point of tungsten: most of the radiation is invisible thermal radiation, and the efficiency of producing light is low."
+      },
+      {
+       "key": "assumptions",
+       "points": 1,
+       "detail": "The model has been tested only in the range $2200$–$3000\\,\\text{K}$, so reasoning outside it is extrapolation; a real filament is not a perfect black body, and Wien's law does not tell what fraction of the radiation is visible."
+      }
+     ]
+    }
+   ],
+   "skills": [
+    "fy7-9"
+   ],
+   "links": {
+    "communication": "fy7-9",
+    "experiment": "fy7-9",
+    "graph": "fy7-9",
+    "math": "fy7-9",
+    "transfer": "fy7-9"
+   }
+  }
+ ]
+}

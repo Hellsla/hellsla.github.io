@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: bd72abf04499c79c
+CONTENT-HASH: b9961041fce83b2b
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- exit-ticket.json — vastauksen viimeinen virke ("aineistoissa mitattu kynnysjännite on hieman tätä pienempi") on hyvä, mutta fi-easy-tasolle: "Tämän luvun mittauksissa kynnysjännite on hieman pienempi kuin hc/(eλ)."
 
 ## Checked
-- Changed Ennusta prediction: each option shows a small qualitative sketch (labelled axes, no numbers) beside its text; the sketches give shapes only, so the student must still decide which shape the physics supports and nothing reveals the model values before the experiment.
-- fy8-6: the new fourth option (virta kasvaa yhä hitaammin, kuten hehkulampussa) is a plausible misconception; its figure (concave curve) differs clearly from the threshold curve and the feedback uses the model values.
-- Figures are legible and uncluttered in the 390 px capture; the option text carries the meaning, so the figure is not colour-dependent.
-- Commitment, justify and reveal-after-experiment settings are unchanged; each option's feedback still refutes or supports with model values.
-- Plain Selkeä suomi in the option texts; physics terms unchanged; workload unchanged.
-- Rest of the lesson (path, goals, staging, exit ticket) unchanged and not re-judged beyond the packet's checks.
+- Delta: lähtölipun vastaus vaihtui sinisestä 470 nm:stä violettiin 405 nm:ään (3,06 V); kysymys, malliratkaisu ja lesson-answers.py täsmäävät keskenään.
+- Violetti 405 nm ei toista esimerkkiä, siirtoa (954 nm) eikä tarkistus 1:tä (630 ja 470 nm); lähtölippu testaa edelleen ydinideaa eU_k ≈ hf.
+- Ratkaisu etenee askel askeleelta (periaate, hc, eλ, osamäärä, tulkinta) ja yksiköt ovat mukana.
+- Muu oppitunti ennallaan kuten aiemmin hyväksytty.

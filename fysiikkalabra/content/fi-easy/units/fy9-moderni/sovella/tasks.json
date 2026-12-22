@@ -1119,12 +1119,12 @@
         {
           "id": "a",
           "kind": "calc",
-          "points": 3,
+          "points": 4,
           "text": "Määritä kuvaajan avulla betonin vaimennuskerroin $\\mu$.",
           "hints": [
             "Lue kuvaajalta annosnopeus ilman seinää ja yksi toinen piste kaukana alkupisteestä. Miten eksponentiaalinen malli ratkaistaan tuntemattoman $\\mu$:n suhteen?",
             "Malli on $\\dot{H} = \\dot{H}_0\\,e^{-\\mu d}$. Tässä $\\dot{H}_0$ on annosnopeus kohdassa $d = 0$. Ratkaise $\\mu$ ottamalla yhtälön molemmilta puolilta luonnollinen logaritmi.",
-            "Laske suhde $\\dot{H}_0 / \\dot{H}$ valitsemastasi pisteestä ennen logaritmin ottamista. Paksuus on senttimetreinä ja annosnopeudet ovat samassa yksikössä. Siksi $\\mu$ saa yksikön $1/\\text{cm}$."
+            "Laske suhde $\\dot{H}_0 / \\dot{H}$ valitsemastasi pisteestä ennen logaritmin ottamista. Paksuus on senttimetreinä ja annosnopeudet ovat samassa yksikössä. Siksi $\\mu$ saa yksikön $1/\\text{cm}$. Anna tulos kahdella merkitsevällä numerolla, kuten kuvaajasta luetut arvot."
           ],
           "answer": {
             "value": 0.139,
@@ -1146,18 +1146,23 @@
               "key": "calculation",
               "points": 1,
               "detail": "$$\n\\begin{aligned}\n\\mu &= \\dfrac{\\ln(80 : 20)}{10\\,\\text{cm}} \\\\\n&= \\dfrac{1{,}39}{10\\,\\text{cm}} \\\\\n&\\approx 0{,}14\\,\\dfrac{1}{\\text{cm}}\n\\end{aligned}\n$$"
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$\\mu \\approx 0{,}14\\,\\dfrac{1}{\\text{cm}}$. Tuloksessa on kaksi merkitsevää numeroa kuten kuvaajasta luetuissa arvoissa. Yksikkö on $1/\\text{cm}$."
             }
           ]
         },
         {
           "id": "b",
           "kind": "calc",
-          "points": 3,
+          "points": 4,
           "text": "Kuinka suuri on annosnopeus käytävässä seinän takana?",
           "hints": [
             "Mikä malli antaa annosnopeuden seinän paksuuden funktiona? Mitkä arvot sinulla on jo?",
             "Käytä mallia $\\dot{H} = \\dot{H}_0\\,e^{-\\mu d}$. Tässä $\\dot{H}_0$ on annosnopeus ilman seinää ja $d = 18\\,\\text{cm}$.",
-            "Laske eksponentti $\\mu d$ ensin. Sillä ei ole yksikköä. Käytä a-kohdan vaimennuskerrointa (kertoo, kuinka voimakkaasti seinä vaimentaa säteilyä) mahdollisimman tarkasti, älä pyöristettyä arvoa."
+            "Laske eksponentti $\\mu d$ ensin. Sillä ei ole yksikköä. Käytä a-kohdan vaimennuskerrointa (kertoo, kuinka voimakkaasti seinä vaimentaa säteilyä) mahdollisimman tarkasti, älä pyöristettyä arvoa. Tarkista lopuksi, sopiiko tulos kuvaajaan: onko se paksuuksien $15\\,\\text{cm}$ ja $20\\,\\text{cm}$ arvojen välissä?"
           ],
           "answer": {
             "value": 6.6,
@@ -1179,6 +1184,11 @@
               "key": "units_precision",
               "points": 1,
               "detail": "$\\dot{H} \\approx 6{,}6\\,\\mu\\text{Sv/h}$"
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "Tulos on järkevä: $18\\,\\text{cm}$ on noin $3{,}6$ puoliintumispaksuutta ($\\ln 2 / \\mu \\approx 5{,}0\\,\\text{cm}$). Annosnopeus on siksi alle $\\tfrac{1}{8}\\,\\dot{H}_0 = 10\\,\\mu\\text{Sv/h}$ ja kuvaajalla kohtien $15\\,\\text{cm}$ ja $20\\,\\text{cm}$ välissä."
             }
           ]
         },
@@ -1277,12 +1287,12 @@
         {
           "id": "a",
           "kind": "calc",
-          "points": 3,
+          "points": 4,
           "text": "Määritä kuvaajan avulla Hubblen vakio $H_0$.",
           "hints": [
             "Mikä kuvaajan suoran ominaisuus on Hubblen vakio? Missä pisteessä suora kulkee?",
             "Hubblen lain $v = H_0\\,d$ mukaan $H_0 = \\dfrac{v}{d}$. Suoralta luettujen kahden pisteen avulla:\n$$\nH_0 = \\dfrac{v_2 - v_1}{d_2 - d_1}\n$$",
-            "Valitse suoralta piste, jonka arvot voi lukea tarkasti ja joka on kaukana origosta. Lue sekä $v$ että $d$."
+            "Valitse suoralta piste, jonka arvot voi lukea tarkasti ja joka on kaukana origosta. Lue sekä $v$ että $d$. Anna tulos kahdella merkitsevällä numerolla, kuten kuvaajasta luetut arvot."
           ],
           "answer": {
             "value": 72,
@@ -1304,6 +1314,11 @@
               "key": "calculation",
               "points": 1,
               "detail": "$H_0 = \\dfrac{18\\,000\\,\\text{km/s}}{250\\,\\text{Mpc}} = 72\\,\\dfrac{\\text{km/s}}{\\text{Mpc}}$"
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$H_0 = 72\\,\\dfrac{\\text{km/s}}{\\text{Mpc}}$. Tuloksessa on kaksi merkitsevää numeroa kuten kuvaajasta luetuissa arvoissa. Yksikkö on $\\text{km/s/Mpc}$."
             }
           ]
         },
@@ -1343,12 +1358,12 @@
         {
           "id": "c",
           "kind": "calc",
-          "points": 4,
+          "points": 5,
           "text": "Arvioi, kuinka kauan sitten galaksien väliset etäisyydet olivat nollia. Oleta, että etäisyydet ovat kasvaneet koko ajan samalla nopeudella. Anna vastaus vuosina.",
           "hints": [
             "Jos etäisyys kasvaa koko ajan samalla nopeudella, kuinka kauan siltä kuluu, että etäisyys kasvaa nollasta nykyiseen arvoonsa?",
             "Aika on matka jaettuna nopeudella. Mitä on $\\dfrac{d}{v}$, kun $v = H_0\\,d$?",
-            "Muunna $H_0$ yksikköön $1/\\text{s}$: $1\\,\\text{Mpc} = 3{,}086 \\cdot 10^{19}\\,\\text{km}$, jolloin $\\text{km}$ supistuu. Muunna aika lopuksi vuosiksi: $1\\,\\text{a} = 3{,}156 \\cdot 10^{7}\\,\\text{s}$."
+            "Muunna $H_0$ yksikköön $1/\\text{s}$: $1\\,\\text{Mpc} = 3{,}086 \\cdot 10^{19}\\,\\text{km}$, jolloin $\\text{km}$ supistuu. Muunna aika lopuksi vuosiksi: $1\\,\\text{a} = 3{,}156 \\cdot 10^{7}\\,\\text{s}$. Tarkista lopuksi suuruusluokka: onko aika sekunteja, miljoonia vai miljardeja vuosia?"
           ],
           "answer": {
             "value": 13580000000,
@@ -1375,6 +1390,11 @@
               "key": "units_precision",
               "points": 1,
               "detail": "$t \\approx 1{,}4 \\cdot 10^{10}\\,\\text{a}$. Tuloksessa on kaksi merkitsevää numeroa."
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "Tulos $1{,}4 \\cdot 10^{10}\\,\\text{a}$ eli noin $14$ miljardia vuotta on järkevä: aika on miljardeja vuosia, ei sekunteja eikä miljoonia vuosia. Yksikkö on $\\text{a}$. Myös $13{,}6$ miljardia vuotta kelpaa."
             }
           ]
         },

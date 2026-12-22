@@ -1,23 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 90f6ae99f2cd2e3f
+CONTENT-HASH: f2aacf5cf388e89c
 
 ## Blocking
+(none)
 
 ## Polish
-- lesson.md:145 — formula name `kierrostaajuus :: f = 1/T` while the text and glossary say *pyörimistaajuus* — use the MAFY-approved name if one exists, otherwise make the name match the term in the paragraph above it.
-- inquiry.json:343 — visible sim lead says "Oikea tai alempi paneeli näyttää…"; at 390 px the panel is inside the canvas area above the controls, so "oikea tai alempi" reads oddly — "Nuolipaneeli näyttää, miten nopeus muuttuu." (or drop the clause).
-- inquiry.json:353 — koe-1 intro is long (about 130 words) for S2 readers; split into "Tee näin" steps or move the second half to Käyttöohje.
-- inquiry.json:251 — hook question packs two questions; the second ("Mihin suuntaan se lähtee, jonka ote lipsahtaa?") is better written "Mihin suuntaan lähtee se, jonka ote lipsahtaa?".
-- lesson.md:107 — "Oletetaan, että kappale kulkee jokaisessa yhtä pitkässä ajassa yhtä pitkän matkan" is heavy; "Kappale kulkee yhtä pitkän matkan aina, kun aikaa kuluu yhtä paljon." reads easier.
+- lesson.md:142-146 — the `kaavat` fence names the formula "kierrostaajuus", but the text and glossary say "pyörimistaajuus" (two names for one quantity, confusing for an S2 reader) — use the glossary term in the fence name if MAFY allows, else name both once ("pyörimistaajuus eli kierrostaajuus").
+- lesson.md:129-130 — "Suunnan muutos on nopeuden muutos" is one dense paragraph of about 140 words with vector subtraction, Newton's second law and the centripetal force direction — split it after "...ei ole nolla, kun aikaväli on lyhyempi kuin yksi kierros." and move the force remark into its own short paragraph (it also goes slightly beyond the slot).
+- lesson.md:203 — the substitution shows "28,90 m/s" (four figures), the result is then given as 29 m/s — write "28,9 m/s" or show "≈ 29 m/s" so the figures do not contradict the rounding explanation in the next stage.
+- inquiry.json hook — "Mihin suuntaan se lähtee, jonka ote lipsahtaa?" is clumsy — "Mihin suuntaan lähtee se, jonka ote lipsahtaa?" (or "Mihin suuntaan Aino lentää, kun ote lipsahtaa?").
+- inquiry.json ennuste-2 / koe-2 — the prediction can be solved with the formula, and v is measured as s/t, so the experiment mostly confirms the arithmetic; acceptable here, since prediction 1 and the sim's emergent α = 90° carry the real investigation. A short line asking the student to compare the arrow lengths with the numbers would add evidence.
 
 ## Checked
-- Path: hook (reunalla lujempaa, mihin suuntaan irtoaa) answered by Kaava section and tested by both experiments; stays inside the slot (no ω, no a_n); the hook's question is not answered before the student commits.
-- Ennuste 1 can be refuted: koe-1 gives α from the puck's real displacement at several cut points and two radii; Ennuste 2 refuted by koe-2 with T locked and r varied; koe-3 is optional.
-- Figures: the Ennuste 1 option pictures (checked the tangent option at 390 px) and the two-radii figure (A at r, B at 2r, vB = 2 vA, "sama T") are legible and needed; the figures are not a giveaway beyond what each option states.
-- Sim at 390 px: picture, controls and key values show; howto/model/calc sit in closed boxes; speed control present; the Δv panel shows the direction change that motivates the next chapter.
-- Worked example (pesukoneen sukka): seven stages, one step each, a sensible unit conversion and a reasonableness check; it does not repeat the exit-ticket or the exercises' content.
-- Misconceptions repaired: option feedback names the error (π r half circumference, area vs. circumference, d for r, 'ulospäin työntää voima'), and the Etsi virhe item hits the real d/r error.
-- Transfer (Maan ratanopeus) has three hints and mistakes with real feedback; tarkistus-3 criteria are observable and match the question.
-- Exit ticket tests f = 1/T with conversion and v ∝ r at equal T: the core ideas.
-- Selkeä suomi: terms (tangentti, vektori, ratanopeus) explained at first use; sentences short; units follow the LaTeX rule.
-- Workload: about one lesson, with retrieval, Etsi virhe, koe-3, siirto and tarkistus-3 optional. Exercises not judged (reviewed apart).
+- Learning path: opening question (rim vs centre) answered by v = 2πr/T with same T; goals met (tangent, direction change, T, f, v); no angular quantities, as the scope note requires.
+- Prediction 1 can be refuted: α comes from the puck's own displacement; option figures give nothing away, and the four diagrams match their labels (checked in the 390 px capture).
+- Wrong-option feedback repairs the misconception (no outward push, the puck does not remember its path, area vs circumference), and the feedback appears only after the experiment.
+- Koe-1 locks T and varies r; the student cuts at different points; koe-3 is optional. Workload fits one lesson.
+- The simulation at 390 and 1280 px is readable, with LaTeX labels and a speed control; text sits behind Käyttöohje, Mallin oletukset and Laskennan selitys; the sim sits beside the experiment at 1280 px.
+- Worked example has seven stages with one step each; symbols come before numbers, with a reasonableness check.
+- Figures follow their paragraphs and are legible; the opening illustration is recognisable and the arrow lengths show the answer only to a student who reads the text.
+- Common-mistake feedback in the numeric tasks (siirto, tarkistus-2) is specific; the exit ticket tests f and T conversion and the proportionality of v to r.
+- Finnish is clear, with terms explained (tangentti); the exercise set was not judged.
