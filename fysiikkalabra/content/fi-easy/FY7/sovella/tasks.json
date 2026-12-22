@@ -390,7 +390,7 @@
           },
           "criteria": [
             {
-              "text": "Kirjoitin, että jännite on $5{,}5$-kertainen, joten virta on $5{,}5$ kertaa pienempi. Siksi häviö pienenee noin $5{,}5^2 \\approx 30$-kertaisesti.",
+              "text": "Kirjoitin, että samalla teholla $5{,}5$-kertaisella jännitteellä virta on $5{,}5$ kertaa pienempi. Siksi häviö pienenee noin $5{,}5^2 \\approx 30$-kertaisesti.",
               "tag": "concept",
               "points": 1
             },
@@ -441,13 +441,13 @@
           "text": "Kunnanvaltuutettu ehdottaa: ”Rakennetaan halvempi $20\\,\\text{kV}$:n johto ilman muuntajaa ja tehdään johtimista paksumpia. Silloin häviöt ovat yhtä pienet kuin $110\\,\\text{kV}$:n johdolla.” Arvioi ehdotusta.",
           "criteria": [
             {
-              "text": "Laskin, että resistanssin pitää olla noin $30$ kertaa pienempi. Poikkipinta-alan pitää siis olla noin $4500\\,\\text{mm}^2$.",
+              "text": "Päättelin, että resistanssin pitäisi olla noin $30$ kertaa pienempi. Siksi poikkipinta-alan pitäisi olla noin $30$-kertainen.",
               "tag": "math",
               "points": 1,
               "detail": "Se on noin $7{,}6\\,\\text{cm}$ paksu umpinainen johdin."
             },
             {
-              "text": "Laskin, että johtimien massa kasvaisi noin $20\\,\\text{t}$:sta noin $610\\,\\text{t}$:iin.",
+              "text": "Päättelin, että johtimien massa kasvaisi samalla noin $30$-kertaiseksi.",
               "tag": "transfer",
               "points": 1
             },
@@ -568,7 +568,7 @@
               "points": 1
             },
             {
-              "text": "Kirjoitin, että aihion suuri säteilyteho tekee pienenkin näkyvän osuuden silmälle riittäväksi. Kirjoitin myös, että huoneenlämpöinen kappale ei hehku, koska sen spektrissä ei käytännössä ole näkyvää valoa.",
+              "text": "Kirjoitin, että aihion säteilyteho on suuri. Siksi pienikin näkyvä osuus riittää silmälle.",
               "tag": "communication",
               "points": 1
             }
@@ -699,7 +699,7 @@
           "text": "Muodosta mittauksista kuvaaja. Mallin mukaan kaikkiin kuuteen pisteeseen sopii sama origon kautta kulkeva suora.",
           "criteria": [
             {
-              "text": "Valitsin vaaka-akselille $k\\lambda$:n ja pystyakselille $\\sin\\theta$:n. Kirjoitin, että kulmakerroin on $\\tfrac{1}{d}$, koska $d\\sin\\theta = k\\lambda$.",
+              "text": "Valitsin akseleiksi $k\\lambda$:n ja $\\sin\\theta$:n. Kirjoitin, että ehdon $d\\sin\\theta = k\\lambda$ mukaan suora kulkee origon kautta ja sen kulmakerroin on $\\tfrac{1}{d}$ (akselit toisin päin: $d$).",
               "tag": "transfer",
               "points": 1
             },
@@ -735,7 +735,7 @@
           },
           "criteria": [
             {
-              "key": "graph_read",
+              "text": "Luin kulmakertoimen origon kautta kulkevalta suoralta pisteestä, joka on kaukana origosta (tai kahdesta kaukana toisistaan olevasta pisteestä). Merkitsin käyttämäni pisteet näkyviin.", "tag": "graph",
               "points": 1,
               "detail": "Kulmakerroin $\\approx 6{,}00 \\cdot 10^{-4}\\,\\tfrac{1}{\\text{nm}}$ on luettu suoran pisteestä kaukana origosta, esimerkiksi $(1300\\,\\text{nm};\\ 0{,}780)$."
             },
@@ -796,7 +796,7 @@
               "detail": "Tulos sopii natriumiin, mutta myös heliumiin. Niiden ero, noin $1{,}4\\,\\text{nm}$, on epävarmuutta pienempi. Päätelmä ei siis ole perusteltu tällä mittauksella."
             },
             {
-              "text": "Ehdotin toista kertalukua, koska kulmaero kasvaa noin $0{,}14^\\circ$:een. Lisäksi tarvitaan tarkempi goniometri tai tiheämpi hila.",
+              "text": "Ehdotin parannuksen, joka erottaa maksimit: toisen kertaluvun ja lisäksi tarkemman goniometrin tai tiheämmän hilan, goniometrin, jonka tarkkuus on $0{,}01^\\circ$, tai selvästi tiheämmän hilan. Perustelin sen kulmaerolla.",
               "tag": "experiment",
               "points": 1
             }

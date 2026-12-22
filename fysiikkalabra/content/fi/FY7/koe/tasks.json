@@ -218,7 +218,7 @@
        "points": 1
       },
       {
-       "key": "graph_points",
+       "text": "Merkitsin jokaisen mittauksen omaksi pisteekseen oikeaan kohtaan ja piirsin pisteisiin virhepalkit $\\pm 2r\\Delta r$.", "tag": "graph",
        "points": 1,
        "detail": "Jokaiseen pisteeseen on piirretty virhepalkki $\\pm 2r\\Delta r$, eli pituudet ovat välillä $(0{,}08\\text{–}0{,}13) \\cdot 10^{-3}\\,\\text{m}^2$ pisteen molemmin puolin."
       },

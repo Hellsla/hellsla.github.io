@@ -390,7 +390,7 @@
           },
           "criteria": [
             {
-              "text": "I wrote that $5.5$ times the voltage makes the current $5.5$ times smaller, so the loss falls by a factor of about $5.5^2 \\approx 30$.",
+              "text": "I wrote that at the same power a voltage $5.5$ times larger means a current $5.5$ times smaller, so the loss falls about $5.5^2 \\approx 30$ times.",
               "tag": "concept",
               "points": 1
             },
@@ -441,13 +441,13 @@
           "text": "A municipal councillor suggests: “Let us build the cheaper $20\\,\\text{kV}$ line without a transformer and make the conductors thicker, so that the losses are as small as with the $110\\,\\text{kV}$ line.” Evaluate the suggestion.",
           "criteria": [
             {
-              "text": "I calculated that the resistance would have to be about $30$ times smaller, so the cross-sectional area about $4500\\,\\text{mm}^2$.",
+              "text": "I concluded that the resistance would have to be about $30$ times smaller, so the cross-sectional area would have to be about $30$ times larger.",
               "tag": "math",
               "points": 1,
               "detail": "This corresponds to a solid conductor about $7.6\\,\\text{cm}$ thick."
             },
             {
-              "text": "I calculated that the mass of the conductors would grow from about $20\\,\\text{t}$ to about $610\\,\\text{t}$.",
+              "text": "I concluded that the mass of the conductors would also grow about $30$-fold.",
               "tag": "transfer",
               "points": 1
             },
@@ -568,7 +568,7 @@
               "points": 1
             },
             {
-              "text": "I wrote that the slab radiates with so much power that even a small visible fraction is enough for the eye. I also wrote that an object at room temperature does not glow because its spectrum has practically no visible light.",
+              "text": "I wrote that the large radiated power of the billet makes even a small visible share enough for the eye.",
               "tag": "communication",
               "points": 1
             }
@@ -699,7 +699,7 @@
           "text": "From the measurements, form a graph such that, according to the model, the same straight line through the origin fits all six points.",
           "criteria": [
             {
-              "text": "I put $k\\lambda$ on the horizontal and $\\sin\\theta$ on the vertical axis and wrote that by $d\\sin\\theta = k\\lambda$ the gradient is $\\tfrac{1}{d}$.",
+              "text": "I chose $k\\lambda$ and $\\sin\\theta$ as the axes and wrote that by the condition $d\\sin\\theta = k\\lambda$ the line goes through the origin and its slope is $\\tfrac{1}{d}$ (with the axes the other way round, $d$).",
               "tag": "transfer",
               "points": 1
             },
@@ -735,7 +735,7 @@
           },
           "criteria": [
             {
-              "key": "graph_read",
+              "text": "I read the slope from a point far from the origin on the line through the origin (or from two points far apart) and marked the points I used.", "tag": "graph",
               "points": 1,
               "detail": "The gradient $\\approx 6.00 \\cdot 10^{-4}\\,\\tfrac{1}{\\text{nm}}$ has been read from a point of the line far from the origin, for example $(1300\\,\\text{nm};\\ 0.780)$."
             },
@@ -796,7 +796,7 @@
               "detail": "The result fits sodium but also helium, because the difference between them, about $1.4\\,\\text{nm}$, is smaller than the uncertainty: the conclusion is not justified by this measurement."
             },
             {
-              "text": "I suggested the second order, where the angle difference grows to about $0.14^\\circ$, and wrote that a better goniometer or a finer grating is also needed.",
+              "text": "I proposed an improvement that separates the maxima (the second order together with a more precise goniometer or a finer grating, a goniometer with a precision of $0.01^\\circ$, or a clearly finer grating) and justified it with the angle difference.",
               "tag": "experiment",
               "points": 1
             }

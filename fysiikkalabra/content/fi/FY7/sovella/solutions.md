@@ -224,7 +224,7 @@ Näin suuri virta on mahdollinen vain lähellä sähköasemaa, jossa johdon resi
 ### Hyväksytään myös
 - a-kohdan voi laskea suoraan kaavalla $P_\text{h} = \dfrac{R P^2}{U^2}$, ja b-kohdan a-kohdan tuloksesta suhteella $P_\text{h,110} = P_\text{h,20} \cdot (20 : 110)^2$. Täyttää kummankin kohdan rastin *Kirjoitin lähtöyhtälön ja ratkaisin kysytyn suureen …*.
 - c-kohdassa voi verrata jännitehäviötä suoraan sallittuun poikkeamaan $0{,}10 \cdot 20\,\text{kV} = 2{,}0\,\text{kV}$. Täyttää rastin *Kirjoitin johtopäätöksen, joka vastaa kysymykseen ja …*.
-- d-kohdassa riittää arvio, joka perustuu siihen, että poikkipinta-alan ja massan on oltava noin $30$-kertaiset. Täyttää rastit *Laskin, että resistanssin pitäisi olla noin …* ja *Laskin, että johtimien massa kasvaisi noin …*.
+- d-kohdassa riittää arvio, joka perustuu siihen, että poikkipinta-alan ja massan on oltava noin $30$-kertaiset. Täyttää rastit *Päättelin, että resistanssin pitäisi olla noin …* ja *Päättelin, että johtimien massa kasvaisi samalla …*.
 - e-kohdan oikosulkuvoiman voi laskea normaalikäytön voimasta virtojen suhteen neliöllä: $0{,}012\,\text{N/m} \cdot (8000 : 300)^2 \approx 8{,}5\,\text{N/m}$. Täyttää rastin *Kirjoitin lähtöyhtälön ja ratkaisin kysytyn suureen …*.
 
 ### Yleisiä virheitä
@@ -472,8 +472,8 @@ Siksi tarvitaan lisäksi tiheämpi hila, jossa kulmat ovat suurempia, tai tarkem
 *Johtopäätös.* Väite on väärä: kumpikin havainto on oikein. Värit erottuvat eri ilmiöiden vuoksi, hilassa interferenssin ja prismassa taittumisen, joten värien järjestys voi olla päinvastainen.
 
 ### Hyväksytään myös
-- a-kohdassa vaaka-akselille voi valita $k\lambda$:n metreinä tai mikrometreinä; silloin kulmakerroin on vastaavassa yksikössä. Täyttää rastit *Valitsin vaaka-akselille $k\lambda$:n ja pystyakselille $\sin\theta$:n …* ja *Merkitsin kuvaajan kummallekin akselille suureen ja …*.
-- b-kohdan kulmakertoimen voi lukea kahdesta muustakin kaukana toisistaan olevasta suoran pisteestä. Vastaukseksi hyväksytään $590$–$610$ viivaa millimetrillä. Täyttää rastin *Luin kulmakertoimen tai muun suureen kuvaajalta …*.
+- a-kohdassa vaaka-akselille voi valita $k\lambda$:n metreinä tai mikrometreinä; silloin kulmakerroin on vastaavassa yksikössä. Täyttää rastit *Valitsin akseleiksi $k\lambda$:n ja $\sin\theta$:n ja …* ja *Merkitsin kuvaajan kummallekin akselille suureen ja …*.
+- b-kohdan kulmakertoimen voi lukea kahdesta muustakin kaukana toisistaan olevasta suoran pisteestä. Vastaukseksi hyväksytään $590$–$610$ viivaa millimetrillä. Täyttää rastin *Luin kulmakertoimen origon kautta kulkevalta suoralta …*.
 - c-kohdan aallonpituuden voi lukea myös kuvaajalta, kun pystyakselilta on ensin laskettu $\sin 20{,}7^\circ$. Täyttää rastin *Sijoitin lukuarvot yksiköineen ja laskin tuloksen*.
 - d-kohdan epävarmuuden voi arvioida myös kulmien erosta: heliumin ja natriumin maksimien ero on vain noin $0{,}05^\circ$, mikä on alle lukematarkkuuden. Täyttää rastin *Kirjoitin mittauksen epävarmuudelle suuruuden (esimerkiksi ± …*.
 

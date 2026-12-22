@@ -218,7 +218,7 @@
        "points": 1
       },
       {
-       "key": "graph_points",
+       "text": "I marked each measurement as its own point in the right place and drew the error bars $\\pm 2r\\Delta r$ on the points.", "tag": "graph",
        "points": 1,
        "detail": "An error bar $\\pm 2r\\Delta r$ has been drawn for each point, that is, the lengths are between $(0.08\\text{–}0.13) \\cdot 10^{-3}\\,\\text{m}^2$ on both sides of the point."
       },
