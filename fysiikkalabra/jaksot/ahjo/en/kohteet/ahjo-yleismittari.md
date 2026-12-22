@@ -10,7 +10,7 @@ Connect a red LED and a $330\,\Omega$ resistor to the battery holder. Measure th
 
 ### Modify
 
-Replace the LED and the resistor with a buzzer and measure its current.
+Replace the LED and the resistor with a buzzer and measure its current. Connect the buzzer's plus leg to the battery holder's plus terminal through the meter.
 
 ### Challenge yourself
 
@@ -34,7 +34,7 @@ You have built the LED circuit of lesson 7. The way of measuring is explained in
 
 ## Equipment and materials
 
-Ahjo's equipment is still being bought, so the models of the supplies will be settled later. You need a multimeter, a new and a used AA battery, two good AA batteries and a holder for them, a red LED, a $330\,\Omega$ resistor and wires.
+Ahjo's equipment is still being bought, so the models of the supplies will be settled later. You need a multimeter, a new and a used AA battery, two good AA batteries and a holder for them, a red LED, a $330\,\Omega$ resistor, a 3 V active buzzer and wires.
 
 ## Safety and induction
 

@@ -10,7 +10,7 @@ Kytke punainen LED ja $330\,\Omega$:n vastus paristokoteloon. Mittaa jännite ri
 
 ### Muokkaa
 
-Vaihda LEDin ja vastuksen tilalle summeri ja mittaa sen virta.
+Vaihda LEDin ja vastuksen tilalle summeri ja mittaa sen virta. Kytke summerin plusjalka mittarin kautta paristokotelon plusnapaan.
 
 ### Haasta itsesi
 
@@ -34,7 +34,7 @@ Olet rakentanut tunnin 7 LED-piirin. Mittaustavasta kerrotaan luvussa [Mittaukse
 
 ## Laitteet ja materiaalit
 
-Ahjon laitteisto on vasta hankinnassa, joten tarvikkeiden mallit tarkentuvat myöhemmin. Tarvitset yleismittarin, uuden ja käytetyn AA-pariston, kaksi hyväkuntoista AA-paristoa ja niiden paristokotelon, punaisen LEDin, $330\,\Omega$:n vastuksen ja johtimia.
+Ahjon laitteisto on vasta hankinnassa, joten tarvikkeiden mallit tarkentuvat myöhemmin. Tarvitset yleismittarin, uuden ja käytetyn AA-pariston, kaksi hyväkuntoista AA-paristoa ja niiden paristokotelon, punaisen LEDin, $330\,\Omega$:n vastuksen, 3 V:n aktiivisen summerin ja johtimia.
 
 ## Turvallisuus ja perehdytys
 

@@ -624,7 +624,8 @@
             "yleismittari",
             "uusi ja käytetty AA-paristo mittaamiseen, kaksi hyväkuntoista AA-paristoa paristokoteloon",
             "paristokotelo 2 × AA johtimilla",
-            "punainen LED ja 330 Ω:n vastus"
+            "punainen LED ja 330 Ω:n vastus",
+            "3 V:n aktiivinen summeri"
           ],
           "safety": [
             "elektroniikka"

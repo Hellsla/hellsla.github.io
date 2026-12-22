@@ -623,7 +623,8 @@
             "multimeter",
             "a new and a used AA battery to measure, two good AA batteries for the battery holder",
             "battery holder for 2 × AA with wires",
-            "red LED and 330 Ω resistor"
+            "red LED and 330 Ω resistor",
+            "3 V active buzzer"
           ],
           "safety": [
             "elektroniikka"
