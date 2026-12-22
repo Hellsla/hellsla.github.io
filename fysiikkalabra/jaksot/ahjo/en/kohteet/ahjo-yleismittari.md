@@ -10,7 +10,7 @@ Measure the voltage of a new and a used battery and compare them.
 
 ### Modify
 
-Connect an LED and a $330\,\Omega$ resistor to the battery holder and measure the current in the circuit.
+Connect an LED and a $330\,\Omega$ resistor to the battery holder and measure the current in the circuit (first move the red lead to the current jack, if it is a separate one, and turn the dial to the mA range, Steps 3–6).
 
 ### Challenge yourself
 
@@ -34,7 +34,7 @@ You have built the LED circuit of lesson 7. The way of measuring is explained in
 
 ## Equipment and materials
 
-Ahjo's equipment is still being bought, so the models of the supplies will be settled later. You need a multimeter, a new and a used AA battery, two good AA batteries and a holder for them, an LED, a $330\,\Omega$ resistor and wires.
+Ahjo's equipment is still being bought, so the models of the supplies will be settled later. You need a multimeter, a new and a used AA battery, two good AA batteries and a holder for them, a red LED, a $330\,\Omega$ resistor and wires.
 
 ## Safety and induction
 
@@ -67,7 +67,7 @@ Estimate: the life in hours is the capacity (mAh) divided by the current (mA). I
 |---|---|---|
 | The reading is negative | The probes are the wrong way round | Swap the probes. |
 | The current is zero | The circuit is broken or the LED is the wrong way round | Check the connections and the LED's direction. |
-| The current is zero although the LED was fine | The meter's fuse has blown | Tell the teacher. |
+| The current is zero although the LED was fine | The meter's fuse has blown or the red lead is in the wrong jack | Tell the teacher. |
 
 ## Extension
 

@@ -85,7 +85,7 @@
     "lesson_teacher": "Opettajalle: valmistelut ja ajankäyttö",
     "lesson_time": "Ajankäyttö",
     "lesson_prep": "Valmistelut",
-    "lesson_predict": "Arvaa ennen kuin kokeilet",
+    "lesson_predict": "Arvaus",
     "lesson_decide": "Päätä ja perustele",
     "lesson_levels": [
       "Kokeile",
@@ -578,7 +578,7 @@
           "start": "Laita LED ja 330 ohmin vastus koekytkentälevylle kuvan mukaan. Vie johdot Arduinon 5V-pinniin ja GND-pinniin. Kytke USB-johto. LED syttyy. Ohjelmaa ei tarvita.",
           "levels": {
             "try": "Rakenna piiri kuvan mukaan. Irrota aina USB-johto, kun muutat kytkentää.",
-            "modify": "Lisää toinen LED sarjaan. Sarjassa virta kulkee molempien LEDien läpi peräkkäin. Lisää sitten LED rinnan. Rinnan kummallakin LEDillä on oma reitti. Jokainen rinnan oleva LED tarvitsee oman 330 ohmin vastuksen. Kummassa LEDit loistavat kirkkaammin? Miksi?",
+            "modify": "Lisää toinen LED sarjaan. Sarjassa virta kulkee molempien LEDien läpi peräkkäin. Lisää sitten LED rinnan. Rinnan kummallakin LEDillä on oma reitti. Jokainen rinnan oleva LED tarvitsee oman 330 ohmin vastuksen. Kummassa LEDit loistavat kirkkaammin? Miksi? Vaihda lopuksi 330 ohmin vastuksen tilalle 1 kilo-ohmin vastus. Vertaa kirkkautta.",
             "challenge": "Laske vastus Ohmin lailla. Mittaa virta yleismittarilla. Vertaa mittausta laskuun."
           },
           "output": "LED-piiri, joka toimii. Kerrot, mikä ero on sarjaankytkennällä ja rinnankytkennällä.",
@@ -592,7 +592,8 @@
             "Arduino Uno ja USB-kaapeli (vain virtalähteenä)",
             "koekytkentälevy ja 4–6 johdinta",
             "kaksi LEDiä ja kaksi 330 Ω:n vastusta",
-            "yleismittari haasteeseen"
+            "yleismittari haasteeseen",
+            "1 kilo-ohmin vastus"
           ],
           "safety": [
             "elektroniikka"
@@ -608,7 +609,7 @@
           "text": "Jännitteen, virran ja resistanssin mittaaminen oikein kytkettynä.",
           "start": "Mittaa uuden AA-pariston jännite. Mittaa käytetyn AA-pariston jännite. Kumpi on uusi?",
           "levels": {
-            "try": "Kytke LED ja 330 ohmin vastus paristokoteloon. Mittaa jännite. Kytke silloin mittari rinnan pariston kanssa. Mittaa virta. Kytke silloin mittari sarjaan piiriin ja valitse mA-alue. Arvioi sitten, kuinka kauan paristo kestää. Jaa pariston kapasiteetti virralla. Kapasiteetti kerrotaan milliampeeritunteina eli mAh. Virta kerrotaan milliampeereina eli mA. Tulos on tunteja. Tulos on vain arvio. Paristo kestää eri ajan eri virralla ja eri lämpötilassa. Lisäksi jännite laskee, kun paristo tyhjenee.",
+            "try": "Kytke LED ja 330 ohmin vastus paristokoteloon. Mittaa jännite. Kytke silloin mittari rinnan pariston kanssa. Mittaa virta. Kytke silloin mittari sarjaan piiriin ja valitse mA-alue. Arvioi sitten, kuinka kauan paristo kestää. Jaa pariston kapasiteetti virralla. Kapasiteetti kerrotaan milliampeeritunteina eli mAh. Virta kerrotaan milliampeereina eli mA. Tulos on tunteja. Tulos on vain arvio. Paristo kestää eri ajan eri virralla ja eri lämpötilassa. Lisäksi jännite laskee, kun paristo tyhjenee. Vertaa arvaustasi laskettuun arvioon.",
             "modify": "Valitse itse laite, esimerkiksi LED, moottori tai summeri. Mittaa sen virta eri tilanteissa.",
             "challenge": "Mittaa virta myös moottorilla tai summerilla. Vertaa arvioita. Mieti, miksi paristo voi oikeasti kestää eri ajan."
           },
@@ -623,7 +624,7 @@
             "yleismittari",
             "uusi ja käytetty AA-paristo mittaamiseen, kaksi hyväkuntoista AA-paristoa paristokoteloon",
             "paristokotelo 2 × AA johtimilla",
-            "LED ja 330 Ω:n vastus"
+            "punainen LED ja 330 Ω:n vastus"
           ],
           "safety": [
             "elektroniikka"
@@ -635,7 +636,7 @@
           "goal": "Opit mittaamaan jännitteen ja virran yleismittarilla oikein. Arvioit, kuinka kauan paristo kestää.",
           "safety_note": "Kun mittaat jännitettä, kytke mittari rinnan. Kun mittaat virtaa, kytke mittari sarjaan. Älä koskaan kytke virtaa mittaavaa mittaria suoraan pariston napoihin. Se on oikosulku, ja mittarin sulake voi palaa.",
           "predict": "Arvaa ennen mittausta: kuinka monta tuntia paristo jaksaa pitää LEDin päällä?",
-          "decide": "Valitse ennen kytkemistä mittausalue ja mittarin paikka piirissä. Perustele valintasi.",
+          "decide": "Perustele: miksi mittari on sarjassa, kun mittaat virtaa?",
           "teacher": {"time": "Aloita heti 10 min. Ennuste ja päätös 5 min. Kokeile 20 min. Muokkaa tai Haasta itsesi 25 min. Koonti 10 min. Siivous 5 min.", "prep": "Tarkista, että mittarit ja niiden virta-alueen sulakkeet toimivat. Erottele uudet ja käytetyt paristot."}
         },
         {

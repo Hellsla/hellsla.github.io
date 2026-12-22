@@ -10,7 +10,7 @@ Mittaa uuden ja käytetyn pariston jännite ja vertaa.
 
 ### Muokkaa
 
-Kytke LED ja $330\,\Omega$:n vastus paristokoteloon ja mittaa piirin virta.
+Kytke LED ja $330\,\Omega$:n vastus paristokoteloon ja mittaa piirin virta (siirrä ensin punainen johto virtaliittimeen, jos se on erillinen, ja käännä valitsin mA-alueelle, Työvaiheet 3–6).
 
 ### Haasta itsesi
 
@@ -34,7 +34,7 @@ Olet rakentanut tunnin 7 LED-piirin. Mittaustavasta kerrotaan luvussa [Mittaukse
 
 ## Laitteet ja materiaalit
 
-Ahjon laitteisto on vasta hankinnassa, joten tarvikkeiden mallit tarkentuvat myöhemmin. Tarvitset yleismittarin, uuden ja käytetyn AA-pariston, kaksi hyväkuntoista AA-paristoa ja niiden paristokotelon, LEDin, $330\,\Omega$:n vastuksen ja johtimia.
+Ahjon laitteisto on vasta hankinnassa, joten tarvikkeiden mallit tarkentuvat myöhemmin. Tarvitset yleismittarin, uuden ja käytetyn AA-pariston, kaksi hyväkuntoista AA-paristoa ja niiden paristokotelon, punaisen LEDin, $330\,\Omega$:n vastuksen ja johtimia.
 
 ## Turvallisuus ja perehdytys
 
@@ -67,7 +67,7 @@ Arvio: kesto tunteina on kapasiteetti (mAh) jaettuna virralla (mA). Jos kapasite
 |---|---|---|
 | Lukema on negatiivinen | Mittapäät ovat väärin päin | Vaihda mittapäät keskenään. |
 | Virta on nolla | Piiri on poikki tai LED väärin päin | Tarkista kytkennät ja LEDin suunta. |
-| Virta on nolla, vaikka LED oli kunnossa | Mittarin sulake on palanut | Kerro opettajalle. |
+| Virta on nolla, vaikka LED oli kunnossa | Mittarin sulake on palanut tai punainen johto on väärässä liittimessä | Kerro opettajalle. |
 
 ## Jatkotehtävä
 

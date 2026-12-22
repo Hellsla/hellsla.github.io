@@ -181,6 +181,8 @@ for lang in i18n.languages():
             expect(f"{tag}: built, with the lesson's title, picture and its number of 16", f.is_file() and f"<h1>{ahjo.esc(l.get('make') or l['title'])}</h1>" in lm
                    and 'class="ahjo-lhead-art"><svg' in lm and ahjo.esc(u["lesson_of"].replace("{n}", str(i)).replace("{m}", "16")) in lm)
             now = re.search(r'<section class="ahjo-now".*?</section>', body, re.S)
+            if l.get("predict"):
+                expect(f"{tag}: the prediction is above 'Aloita heti' (B 641)", now is not None and 0 <= body.find('class="ahjo-predict"') < now.start() and ahjo.esc(l["predict"]) in body[:now.start()])
             start_first = body.find('class="ahjo-now"') == min(x for x in (body.find('class="ahjo-now"'), body.find('class="ahjo-steps"'), body.find('class="ahjo-lsec ahjo-done"')) if x >= 0)
             if l.get("levels"):
                 expect(f"{tag}: 'Aloita heti' first, then the three levels and what you made at the basic level and the optional challenge",
@@ -296,14 +298,15 @@ def _extras():
     for x in (y for k in d["courses"] for y in k["lessons"]): x.pop("predict", None); x.pop("decide", None)
     for k in d["courses"]: k.get("assessment", {}).pop("criteria", None)
     plain = (lohkot_ahjo.about_section(d, c, "x"), ahjo.compose({"type": "ahjo-tasot", "u": d["ui"], "l": l}))
-    expect("extras: a plan without them shows neither", "kr-table" not in plain[0] and "ahjo-own-" not in plain[1] and not ahjo.check_extras("x", d))
+    expect("extras: a plan without them shows neither", "kr-table" not in plain[0] and "ahjo-own-" not in plain[1] and "ahjo-predict" not in plain[1] and not ahjo.check_extras("x", d))
     d["ui"].update(lesson_predict="P-label", lesson_decide="D-label")
     l.update(predict="P <text>", decide="D text")
     c["assessment"]["criteria"] = {"caption": "C", "head": ["K", "O", "N"], "rows": [["k1", "o1", "n1"]]}
-    steps = ahjo.compose({"type": "ahjo-tasot", "u": d["ui"], "l": l})
+    steps = ahjo.compose({"type": "ahjo-ennuste", "u": d["ui"], "l": l}, {"type": "ahjo-tasot", "u": d["ui"], "l": l})
     first = steps[:steps.find('ahjo-step-2')]
-    expect("extras: the prediction before the first level's text and the decision after it, escaped",
-           0 <= first.find("P-label") < first.find(ahjo.esc(l["levels"]["try"])) < first.find("D-label") and "P &lt;text&gt;" in first and steps.count("ahjo-own-") == 2, first)
+    expect("extras: the prediction first and the decision after the first level's text, escaped",
+           0 <= first.find("P-label") < first.find(ahjo.esc(l["levels"]["try"])) < first.find("D-label") and "P &lt;text&gt;" in first
+           and "P-label" not in ahjo.compose({"type": "ahjo-tasot", "u": d["ui"], "l": l}), first)
     about = lohkot_ahjo.about_section(d, c, "x")
     expect("extras: the criteria table is in the assessment section", 'class="kr-table"' in about[about.find('id="arviointi"'):] and "n1" in about)
     expect("extras: complete data passes", not ahjo.check_extras("x", d), ahjo.check_extras("x", d))

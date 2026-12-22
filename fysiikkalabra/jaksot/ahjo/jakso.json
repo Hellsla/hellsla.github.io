@@ -85,7 +85,7 @@
     "lesson_teacher": "Opettajalle: valmistelut ja ajankäyttö",
     "lesson_time": "Ajankäyttö",
     "lesson_prep": "Valmistelut",
-    "lesson_predict": "Ennusta ennen kuin kokeilet",
+    "lesson_predict": "Ennuste",
     "lesson_decide": "Päätä ja perustele",
     "lesson_levels": [
       "Kokeile",
@@ -578,7 +578,7 @@
           "start": "Kytke LED ja 330 Ω:n vastus koekytkentälevylle kytkentäkuvan mukaan ja vie johdot Arduinon 5V- ja GND-pinneihin. LED syttyy, kun USB-johto kytketään. Ohjelmaa ei tarvita.",
           "levels": {
             "try": "Rakenna piiri kytkentäkuvan mukaan. Tee muutokset aina USB-johto irrotettuna.",
-            "modify": "Lisää toinen LED ensin sarjaan ja sitten rinnan. Rinnankytkennässä jokainen LED saa oman 330 Ω:n vastuksen. Kummassa kytkennässä LEDit loistavat kirkkaammin, ja miksi?",
+            "modify": "Lisää toinen LED ensin sarjaan ja sitten rinnan. Rinnankytkennässä jokainen LED saa oman 330 Ω:n vastuksen. Kummassa kytkennässä LEDit loistavat kirkkaammin, ja miksi? Vaihda lopuksi 330 Ω:n vastuksen tilalle 1 kΩ:n vastus ja vertaa kirkkautta.",
             "challenge": "Mitoita etuvastus Ohmin lailla ja vertaa mitattua virtaa laskemaasi."
           },
           "output": "Toimiva LED-piiri ja havainto sarja- ja rinnankytkennän erosta.",
@@ -592,7 +592,8 @@
             "Arduino Uno ja USB-kaapeli (vain virtalähteenä)",
             "koekytkentälevy ja 4–6 johdinta",
             "kaksi LEDiä ja kaksi 330 Ω:n vastusta",
-            "yleismittari haasteeseen"
+            "yleismittari haasteeseen",
+            "1 kΩ:n vastus"
           ],
           "safety": [
             "elektroniikka"
@@ -608,7 +609,7 @@
           "text": "Jännitteen, virran ja resistanssin mittaaminen oikein kytkettynä.",
           "start": "Mittaa uuden ja käytetyn AA-pariston jännite. Kumpi on kumpi?",
           "levels": {
-            "try": "Kytke LED ja 330 Ω:n vastus paristokoteloon. Mittaa jännite kytkemällä yleismittari rinnan pariston kanssa ja virta kytkemällä se sarjaan piiriin mA-alueella. Arvioi sitten pariston kesto: kapasiteetti milliampeeritunteina jaettuna virralla milliampeereina antaa tunnit. Tulos on karkea arvio, sillä pariston todellinen kapasiteetti riippuu virrasta ja lämpötilasta, ja jännite laskee pariston tyhjentyessä.",
+            "try": "Kytke LED ja 330 Ω:n vastus paristokoteloon. Mittaa jännite kytkemällä yleismittari rinnan pariston kanssa ja virta kytkemällä se sarjaan piiriin mA-alueella. Arvioi sitten pariston kesto: kapasiteetti milliampeeritunteina jaettuna virralla milliampeereina antaa tunnit. Tulos on karkea arvio, sillä pariston todellinen kapasiteetti riippuu virrasta ja lämpötilasta, ja jännite laskee pariston tyhjentyessä. Vertaa arvaustasi laskettuun arvioon.",
             "modify": "Valitse itse laite, esimerkiksi LED, moottori tai summeri, ja mittaa sen virta eri tilanteissa.",
             "challenge": "Mittaa virta myös moottorilla tai summerilla ja vertaa kestoarvioita. Pohdi, miksi todellinen kesto voi poiketa arviosta."
           },
@@ -623,7 +624,7 @@
             "yleismittari",
             "uusi ja käytetty AA-paristo mittaukseen, kaksi hyväkuntoista AA-paristoa paristokoteloon",
             "paristokotelo 2 × AA johtimilla",
-            "LED ja 330 Ω:n vastus"
+            "punainen LED ja 330 Ω:n vastus"
           ],
           "safety": [
             "elektroniikka"
@@ -635,7 +636,7 @@
           "goal": "Mittaat jännitteen ja virran yleismittarilla oikein kytkettynä ja arvioit pariston kestoa.",
           "safety_note": "Mittaa jännite kytkemällä mittari rinnan mitattavan osan kanssa. Mittaa virta vain kytkemällä mittari sarjaan piiriin. Älä kytke virran mittausalueella olevaa mittaria suoraan pariston napoihin: se on oikosulku ja voi polttaa mittarin sulakkeen.",
           "predict": "Ennusta ennen mittausta, kuinka monta tuntia paristo jaksaisi pitää LEDin päällä.",
-          "decide": "Valitse ennen kytkemistä mittausalue ja mittarin paikka piirissä ja perustele valintasi.",
+          "decide": "Perustele, miksi virtaa mitattaessa mittari on sarjassa.",
           "teacher": {"time": "Aloita heti 10 min, ennuste ja päätös 5 min, Kokeile 20 min, Muokkaa tai Haasta itsesi 25 min, koonti 10 min, siivous 5 min.", "prep": "Tarkista, että mittarit ja niiden virta-alueen sulakkeet toimivat. Lajittele uudet ja käytetyt paristot."}
         },
         {

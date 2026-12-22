@@ -488,7 +488,8 @@ def lesson_body(d, c, i, planned, local, ref):
     u = d["ui"]; l = c["lessons"][i - 1]
     title, _, _ = course_info(c["code"], planned, local)
     hands = bool(l.get("levels")); part = {"u": u, "l": l}; page = {"d": d, "c": c, "i": i, "title": title}
-    main = [{"type": "ahjo-nyt", "title": u["lesson_start"] if hands else u["lesson_task"], "text": l["start"] if hands else l["example"], "d": d, "c": c, "i": i, "ref": ref},
+    main = [{"type": "ahjo-ennuste", **part} if l.get("predict") else None,
+            {"type": "ahjo-nyt", "title": u["lesson_start"] if hands else u["lesson_task"], "text": l["start"] if hands else l["example"], "d": d, "c": c, "i": i, "ref": ref},
             {"type": "ahjo-tasot", **part} if hands else None,
             {"type": "ahjo-odottaessa", **part} if l.get("wait") else None,
             {"type": "ahjo-valmista", **part},
