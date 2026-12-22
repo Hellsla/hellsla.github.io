@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b32661c1b1cb74aa
+CONTENT-HASH: 75e2971a50c0b7bf
 
 ## Blocking
 None.
@@ -9,3 +9,4 @@ None.
 
 ## Checked
 - Delta review: diff f811d9ee..HEAD only. Model answers of the process description and the Sun/reactor comparison, word-match feedback, tunnelling history sentence, 'keeps its energy' in the theory, teacher note and source note. The model answer now shows tunnelling starting far outside the range of the strong force, which repairs the picture of nuclei first getting close.
+- Delta review: "your notes" is now "your notebook" in the reflection line of one Tarkista prompt (inquiry.json only since the last report). Natural in context, task and workload unchanged; no captures needed.

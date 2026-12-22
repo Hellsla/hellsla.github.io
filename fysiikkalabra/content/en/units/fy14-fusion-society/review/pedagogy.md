@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f902faab27f2435f
+CONTENT-HASH: 221c50d4f3afe932
 
 ## Blocking
 None.
@@ -12,3 +12,4 @@ None.
 - Delta f811d9ee..HEAD (inquiry.json, unit.md, unit.json): Q-distractor feedback now cites WEST's December 2026 pulse of more than 38 min (2322 s), "per atom" in the energy comparisons, "extremely hot" for the plasma. Each feedback still addresses its own error; the sorting item with 1337 s is dated and still a correct result. No answer disclosed early, no change to the activities or the workload. English clear.
 - The fy14 data files in the diff are not referenced by this unit's text or activities.
 - The two Polish items are carried over from the previous review.
+- Delta review: "your notes" is now "your notebook" in the reflection line of one Tarkista prompt (inquiry.json only since the last report). Natural in context, task and workload unchanged; no captures needed.

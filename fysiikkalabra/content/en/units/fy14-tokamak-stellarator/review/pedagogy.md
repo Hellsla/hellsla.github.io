@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: fa3f3af3260422af
+CONTENT-HASH: 910d1a99719b05ca
 
 ## Blocking
 None.
@@ -10,3 +10,4 @@ None.
 ## Checked
 - Delta f811d9ee..HEAD (unit text, inquiry.json, unit.json, teacher.md): hook wording, ITER pulse 400–600 s and "mainly inductive" in the table, model answer "2039 and later", WEST 2322 s added with its date. The duration question and its solution use 1337 s with the year 2025 stated, so they still hold. The new teacher note tells which figure the tasks use. No answer disclosed early, no change to the activities or the workload. English clear.
 - The fy14 data files in the diff are not referenced by this unit's text or activities.
+- Delta review: "your notes" is now "your notebook" in the reflection line of one Tarkista prompt (inquiry.json only since the last report). Natural in context, task and workload unchanged; no captures needed.
