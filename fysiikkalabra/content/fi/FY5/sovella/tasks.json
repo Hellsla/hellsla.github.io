@@ -394,7 +394,7 @@
           },
           "criteria": [
             {
-              "text": "Käyttää värähtelyn energiaa: ääriasennossa energia $\\tfrac{1}{2}kA^2$ on kokonaan jousen potentiaalienergiaa ja tasapainoasemassa kokonaan liike-energiaa, ja värähtelevä massa on punnuksen massa ja c-kohdan lisämassa, mallissa $m_\\text{eff} = m + \\tfrac{1}{3}m_\\text{j}$.",
+              "text": "Käyttää värähtelyn energiaa: ääriasennossa energia $\\tfrac{1}{2}kA^2$ on kokonaan potentiaalienergiaa ja tasapainoasemassa kokonaan liike-energiaa, ja värähtelevä massa on punnuksen massa ja c-kohdan lisämassa, mallissa $m_\\text{eff} = m + \\tfrac{1}{3}m_\\text{j}$.",
               "tag": "transfer",
               "points": 1
             },

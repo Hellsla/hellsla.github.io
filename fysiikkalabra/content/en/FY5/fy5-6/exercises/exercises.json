@@ -157,7 +157,7 @@
         },
         {
           "text": "$10^{20}\\,\\text{N}$",
-          "feedback": "Correct: with rounded values $F = \\gamma\\dfrac{Mm}{r^2}$ is about $2 \\cdot 10^{20}\\,\\text{N}$, that is a hundred quintillion newtons.",
+          "feedback": "Correct: with rounded values $F = \\gamma\\dfrac{Mm}{r^2}$ is about $2 \\cdot 10^{20}\\,\\text{N}$, that is two hundred quintillion newtons.",
           "correct": true
         },
         {

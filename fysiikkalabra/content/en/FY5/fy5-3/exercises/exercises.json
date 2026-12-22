@@ -162,7 +162,7 @@
     },
     {
      "text": "$10^{3}\\,\\text{m/s}$",
-     "feedback": "Correct: the circumference is about $2\\pi \\cdot 6.4\\cdot10^{6}\\,\\text{m} \\approx 4\\cdot10^{7}\\,\\text{m}$ and the time about $9\\cdot10^{4}\\,\\text{s}$, so the speed is about $4.6\\cdot10^{2}\\,\\text{m/s}$, hundreds of metres per second and closer to a thousand.",
+     "feedback": "Correct: the circumference is about $2\\pi \\cdot 6.4\\cdot10^{6}\\,\\text{m} \\approx 4\\cdot10^{7}\\,\\text{m}$ and the time about $9\\cdot10^{4}\\,\\text{s}$, so the speed is about $4.4\\cdot10^{2}\\,\\text{m/s}$. The factor $4.4$ is above $3$, so the order of magnitude is $10^{3}\\,\\text{m/s}$.",
      "correct": true
     },
     {

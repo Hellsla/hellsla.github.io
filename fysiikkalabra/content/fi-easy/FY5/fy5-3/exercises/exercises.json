@@ -162,7 +162,7 @@
     },
     {
      "text": "$10^{3}\\,\\text{m/s}$",
-     "feedback": "Oikein: kehä on noin $2\\pi \\cdot 6{,}4\\cdot10^{6}\\,\\text{m} \\approx 4\\cdot10^{7}\\,\\text{m}$. Aika on noin $9\\cdot10^{4}\\,\\text{s}$. Nopeus on siis noin $4{,}6\\cdot10^{2}\\,\\text{m/s}$, eli satoja metrejä sekunnissa ja lähempänä tuhatta.",
+     "feedback": "Oikein: kehä on noin $2\\pi \\cdot 6{,}4\\cdot10^{6}\\,\\text{m} \\approx 4\\cdot10^{7}\\,\\text{m}$. Aika on noin $9\\cdot10^{4}\\,\\text{s}$. Nopeus on siis noin $4{,}4\\cdot10^{2}\\,\\text{m/s}$. Kerroin $4{,}4$ on yli $3$, joten suuruusluokka on $10^{3}\\,\\text{m/s}$.",
      "correct": true
     },
     {
