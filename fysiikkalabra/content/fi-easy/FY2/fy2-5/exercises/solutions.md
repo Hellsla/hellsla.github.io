@@ -30,14 +30,14 @@
 **Järkevyys:** Karkeasti $10\,000\,\text{kg} \cdot 30\,\tfrac{\text{MJ}}{\text{kg}} = 300\,000\,\text{MJ}$. Voimalaitos saa tunnissa paljon energiaa. Syy on se, että polttoainetta kuluu tunnissa noin kymmenen tonnia.
 
 ## fy2-5-L1-04
-**Annettu:** jyrsinturve, massa $m = 400\,\text{kg}$ ja lämpöarvo $H = 10\,\tfrac{\text{MJ}}{\text{kg}}$
-**Kysytty:** vapautuva energia $E$ megajouleina
-**Periaate:** Kun turve palaa, sen kemiallinen energia vapautuu. Energia on lämpöarvon ja massan tulo.
-**Kaava:** $E = Hm$
-**Muunnokset:** Ei tarvita: massa on jo kilogrammoina.
-**Sijoitus:** $E = 10\,\tfrac{\text{MJ}}{\text{kg}} \cdot 400\,\text{kg} = 4000\,\text{MJ}$
-**Vastaus:** $4000\,\text{MJ}$ eli $4{,}0 \cdot 10^3\,\text{MJ}$, kaksi merkitsevää numeroa kuten lämpöarvossa $10\,\tfrac{\text{MJ}}{\text{kg}}$.
-**Järkevyys:** Turpeen lämpöarvo on pieni. Siksi sata kilogrammaa antaa vain $1000\,\text{MJ}$. Neljä kertaa enemmän massaa antaa neljä kertaa enemmän energiaa, $4000\,\text{MJ}$.
+**Annettu:** bensiinin massa $m_\text{b} = 1{,}0\,\text{kg}$ ja lämpöarvo $H_\text{b} = 43\,\tfrac{\text{MJ}}{\text{kg}}$; jyrsinturpeen lämpöarvo $H_\text{t} = 10\,\tfrac{\text{MJ}}{\text{kg}}$
+**Kysytty:** jyrsinturpeen massa $m_\text{t}$ kilogrammoina
+**Periaate:** Kummastakin polttoaineesta pitää vapautua sama energia. Palaessa vapautuva energia on lämpöarvon ja massan tulo.
+**Kaava:** $E = Hm$, joten $H_\text{t} m_\text{t} = H_\text{b} m_\text{b}$ ja $m_\text{t} = \dfrac{H_\text{b} m_\text{b}}{H_\text{t}}$
+**Muunnokset:** Ei tarvita: massa on jo kilogrammoina. Lämpöarvoilla on sama yksikkö.
+**Sijoitus:** $m_\text{t} = \dfrac{43\,\tfrac{\text{MJ}}{\text{kg}} \cdot 1{,}0\,\text{kg}}{10\,\tfrac{\text{MJ}}{\text{kg}}} = 4{,}3\,\text{kg}$
+**Vastaus:** $4{,}3\,\text{kg}$. Tuloksessa on kaksi merkitsevää numeroa kuten lähtötiedoissa.
+**Järkevyys:** Turpeen lämpöarvo on vain noin neljäsosa bensiinin lämpöarvosta. Siksi turvetta tarvitaan noin neljä kertaa niin paljon. Tarkistus: $10\,\tfrac{\text{MJ}}{\text{kg}} \cdot 4{,}3\,\text{kg} = 43\,\text{MJ}$.
 
 ## fy2-5-L1-05
 **Annettu:** pähkinät, energiasisältö $e = 24\,\tfrac{\text{MJ}}{\text{kg}}$ ja massa $m = 0{,}040\,\text{kg}$
@@ -235,21 +235,19 @@ Kun hyötysuhde laskee, kulutus kasvaa. Sama hyötyenergia pitää saada suuremm
 
 ## fy2-5-L3-05
 **Annettu:** vuotuinen hyötyenergia $E_\text{hyöty} = 36\,000\,\text{MJ}$; taulukosta puu $H = 15\,\tfrac{\text{MJ}}{\text{kg}}$, $\eta = 0{,}70$; pelletit $H = 17\,\tfrac{\text{MJ}}{\text{kg}}$, $\eta = 0{,}85$; öljy $H = 40{,}6\,\tfrac{\text{MJ}}{\text{kg}}$, $\eta = 0{,}90$
-**Kysytty:** puun ja pellettien massojen erotus $\Delta m = m_\text{puu} - m_\text{pelletti}$ kilogrammoina; lisäksi jokaisen polttoaineen massa ja pellettien kulutus hyötysuhteella $0{,}75$
+**Kysytty:** puun ja pellettien massojen erotus $\Delta m = m_\text{puu} - m_\text{pelletti}$ kilogrammoina; lisäksi jokaisen polttoaineen massa
 **Periaate:** Malli: polttoaineesta vapautuva energia on $E_\text{sisään} = Hm$. Siitä vain osa $\eta$ tulee hyötyenergiaksi, $E_\text{hyöty} = \eta H m$. Mitä pienempi lämpöarvo ja hyötysuhde ovat, sitä suurempi massa tarvitaan. Malli on yksinkertainen: kattilan hyötysuhteen oletetaan pysyvän vakiona.
 **Kaava:** $E_\text{sisään} = Hm$ ja $\eta = \dfrac{E_\text{hyöty}}{E_\text{sisään}}$, joten $E_\text{hyöty} = \eta H m$ ja $m = \dfrac{E_\text{hyöty}}{\eta H}$; $\Delta m = m_\text{puu} - m_\text{pelletti} = \dfrac{E_\text{hyöty}}{\eta_\text{puu} H_\text{puu}} - \dfrac{E_\text{hyöty}}{\eta_\text{pelletti} H_\text{pelletti}}$
-**Muunnokset:** Ei tarvita: energia on megajouleina ja lämpöarvot ovat megajouleina kilogrammaa kohti. Prosentit suhdelukuina ovat $70\,\% = 0{,}70$, $85\,\% = 0{,}85$, $90\,\% = 0{,}90$ ja $75\,\% = 0{,}75$.
-**Sijoitus:** $m_\text{puu} = \dfrac{36\,000\,\text{MJ}}{0{,}70 \cdot 15\,\tfrac{\text{MJ}}{\text{kg}}} = 3429\,\text{kg}$, $m_\text{pelletti} = \dfrac{36\,000\,\text{MJ}}{0{,}85 \cdot 17\,\tfrac{\text{MJ}}{\text{kg}}} = 2491\,\text{kg}$ ja $m_\text{öljy} = \dfrac{36\,000\,\text{MJ}}{0{,}90 \cdot 40{,}6\,\tfrac{\text{MJ}}{\text{kg}}} = 985\,\text{kg}$. Erotus on $\Delta m = \dfrac{36\,000\,\text{MJ}}{0{,}70 \cdot 15\,\tfrac{\text{MJ}}{\text{kg}}} - \dfrac{36\,000\,\text{MJ}}{0{,}85 \cdot 17\,\tfrac{\text{MJ}}{\text{kg}}} = 3429\,\text{kg} - 2491\,\text{kg} = 938\,\text{kg}$. Hyötysuhteella $0{,}75$ pellettejä kuluu $m_\text{pelletti}' = \dfrac{36\,000\,\text{MJ}}{0{,}75 \cdot 17\,\tfrac{\text{MJ}}{\text{kg}}} = 2824\,\text{kg}$.
+**Muunnokset:** Ei tarvita: energia on megajouleina ja lämpöarvot ovat megajouleina kilogrammaa kohti. Prosentit suhdelukuina ovat $70\,\% = 0{,}70$, $85\,\% = 0{,}85$ ja $90\,\% = 0{,}90$.
+**Sijoitus:** $m_\text{puu} = \dfrac{36\,000\,\text{MJ}}{0{,}70 \cdot 15\,\tfrac{\text{MJ}}{\text{kg}}} = 3429\,\text{kg}$, $m_\text{pelletti} = \dfrac{36\,000\,\text{MJ}}{0{,}85 \cdot 17\,\tfrac{\text{MJ}}{\text{kg}}} = 2491\,\text{kg}$ ja $m_\text{öljy} = \dfrac{36\,000\,\text{MJ}}{0{,}90 \cdot 40{,}6\,\tfrac{\text{MJ}}{\text{kg}}} = 985\,\text{kg}$. Erotus on $\Delta m = \dfrac{36\,000\,\text{MJ}}{0{,}70 \cdot 15\,\tfrac{\text{MJ}}{\text{kg}}} - \dfrac{36\,000\,\text{MJ}}{0{,}85 \cdot 17\,\tfrac{\text{MJ}}{\text{kg}}} = 3429\,\text{kg} - 2491\,\text{kg} = 938\,\text{kg}$.
 **Vastaus:** vastauslaatikkoon kohdan b) tulos $940\,\text{kg}$.
 
 a) Puuta kuluu $3400\,\text{kg}$, pellettejä $2500\,\text{kg}$ ja öljyä $990\,\text{kg}$.
 
 b) Puuta kuluu noin $940\,\text{kg}$ enemmän kuin pellettejä, kaksi merkitsevää numeroa kuten tiedoissa $36\,000\,\text{MJ}$.
 
-c) Pellettien kulutus nousee hyötysuhteella $0{,}75$ määrään $2800\,\text{kg}$, eli $330\,\text{kg}$ enemmän. Kun hyötysuhde laskee, osa vapautuvasta energiasta menee häviöihin. Samaan hyötyenergiaan tarvitaan siksi enemmän polttoainetta.
-
-d) Öljyä kuluu vähiten, koska sen lämpöarvo on yli kaksi kertaa niin suuri kuin puulla ja pelleteillä ($40{,}6 : 15 = 2{,}7$). Hyötysuhteet ovat samaa suuruusluokkaa ($0{,}90$ ja $0{,}70$). Lämpöarvo ratkaisee massan suuruusluokan.
-**Järkevyys:** Arvio ilman häviöitä: puuta $36\,000 : 15 = 2400\,\text{kg}$ ja pellettejä $36\,000 : 17 = 2120\,\text{kg}$. Hyötysuhteet suurentavat nämä arvoihin $2400 : 0{,}70 = 3430\,\text{kg}$ ja $2120 : 0{,}85 = 2490\,\text{kg}$. Se sopii tulokseen. Pellettikattilan massa kasvaa $2824\,\text{kg} : 2491\,\text{kg} = 1{,}13$-kertaiseksi, ja $0{,}85 : 0{,}75 = 1{,}13$, kuten pitää.
+c) Öljyä kuluu vähiten, koska sen lämpöarvo on yli kaksi kertaa niin suuri kuin puulla ja pelleteillä ($40{,}6 : 15 = 2{,}7$). Hyötysuhteet ovat samaa suuruusluokkaa ($0{,}90$ ja $0{,}70$). Lämpöarvo ratkaisee massan suuruusluokan.
+**Järkevyys:** Arvio ilman häviöitä: puuta $36\,000 : 15 = 2400\,\text{kg}$ ja pellettejä $36\,000 : 17 = 2120\,\text{kg}$. Hyötysuhteet suurentavat nämä arvoihin $2400 : 0{,}70 = 3430\,\text{kg}$ ja $2120 : 0{,}85 = 2490\,\text{kg}$. Se sopii tulokseen.
 
 ## fy2-5-L2-08
 **Kysytty:** polttoaineiden järjestys vapautuvan energian $E$ mukaan pienimmästä suurimpaan

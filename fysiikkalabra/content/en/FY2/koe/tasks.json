@@ -66,12 +66,12 @@
      "id": "c",
      "kind": "choice",
      "points": 2,
-     "text": "A phone battery can store $15\\,\\text{Wh}$ of energy. How much is this in joules?",
+     "text": "The battery of a portable speaker can store $12\\,\\text{Wh}$ of energy. How much is this in joules?",
      "options": [
-      "$540\\,\\text{J}$",
-      "$15\\,\\text{kJ}$",
-      "$54\\,\\text{kJ}$",
-      "$54\\,\\text{MJ}$"
+      "$432\\,\\text{J}$",
+      "$12\\,\\text{kJ}$",
+      "$43\\,\\text{kJ}$",
+      "$43\\,\\text{MJ}$"
      ],
      "correct": 2,
      "tag": "math"
@@ -166,10 +166,10 @@
      "points": 2,
      "text": "Which statement about the greenhouse effect is true?",
      "options": [
-      "Greenhouse gases let the Sun's radiation largely pass through, but slow down the escape of the thermal radiation emitted by the Earth into space.",
-      "Greenhouse gases prevent the Sun's radiation from reaching the ground.",
-      "Without the greenhouse effect the Earth's surface would be warmer than it is now.",
-      "The greenhouse effect is caused by the thinning of the ozone layer."
+      "Greenhouse gases let most of the Sun's radiation through and slow down the escape of the Earth's thermal radiation.",
+      "Greenhouse gases stop the Sun's radiation in the atmosphere, so the ground is warmed from above.",
+      "Greenhouse gases let thermal radiation through, and without them the ground would be warmer than now.",
+      "Greenhouse gases thin the ozone layer, so that more of the Sun's radiation reaches the ground."
      ],
      "correct": 0,
      "tag": "concept"

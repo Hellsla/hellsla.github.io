@@ -146,14 +146,14 @@ $$.
 **Periaate:** Sää on ilmakehän tila tietyssä paikassa tiettynä hetkenä tai lyhyenä aikana. Ilmasto on sään pitkän ajan keskiarvo ja vaihtelu alueella. Aikaa on yleensä vähintään kolmekymmentä vuotta.
 **Mallivastaus:** Ilmastoa kuvaa väite, jonka mukaan tammikuun keskilämpötila on vuosien 1991–2020 jaksolla noin $-10\,{}^\circ\text{C}$. Muut väitteet kertovat yksittäisestä päivästä, yöstä tai viikosta, joten ne ovat säätä. Yksi kylmä päivä tai lämmin viikko ei kerro ilmastosta mitään. Sää vaihtelee paljon ilmaston keskiarvon ympärillä.
 ## fy2-8-L1-08
-**Annettu:** energia $E = 40\,000\,\text{kWh}$; ydinvoiman päästökerroin $e = 12\,\text{g/kWh}$
-**Kysytty:** päästö $m$ kilogrammoina
-**Periaate:** Päästö on suoraan verrannollinen tuotettuun energiaan. Päästökerroin kertoo päästön yhtä kilowattituntia kohti. Päästö saadaan siis kertomalla energia päästökertoimella.
-**Kaava:** $m = e \cdot E$
-**Muunnokset:** Kilowattitunnit supistuvat, joten tulos tulee grammoina. Grammat muutetaan kilogrammoiksi: $1\,\text{g} = 0{,}001\,\text{kg}$.
-**Sijoitus:** $m = 12\,\text{g/kWh} \cdot 40\,000\,\text{kWh} = 480\,000\,\text{g} = 480\,000 \cdot 0{,}001\,\text{kg} = 480\,\text{kg}$
-**Vastaus:** $480\,\text{kg}$. Tuloksessa on kaksi merkitsevää numeroa, kuten päästökertoimessa $12\,\text{g/kWh}$.
-**Järkevyys:** Pyöristetyillä luvuilla $10\,\text{g/kWh} \cdot 40\,000\,\text{kWh} = 400\,000\,\text{g} = 400\,\text{kg}$. Tämä on lähellä tulosta. Sama sähkö kivihiilellä antaisi $820\,\text{g/kWh} \cdot 40\,000\,\text{kWh} = 32\,800\,000\,\text{g} = 32\,800\,\text{kg}$. Se on noin $68$ kertaa enemmän ($820 : 12 \approx 68$).
+**Annettu:** tuulisähkön päästökerroin $e_\text{t} = 12\,\text{g/kWh}$; kivihiilisähkön päästökerroin $e_\text{k} = 820\,\text{g/kWh}$; kivihiilisähköä $E_\text{k} = 1\,\text{kWh}$
+**Kysytty:** tuulisähkön energia $E_\text{t}$, jonka päästö on yhtä suuri
+**Periaate:** Päästö on päästökertoimen ja energian tulo. Kummankin sähkön päästö asetetaan yhtä suureksi.
+**Kaava:** $m = eE$, joten $e_\text{t} E_\text{t} = e_\text{k} E_\text{k}$ ja $E_\text{t} = \dfrac{e_\text{k} E_\text{k}}{e_\text{t}}$
+**Muunnokset:** Ei tarvita: molemmat kertoimet ovat grammoina kilowattituntia kohti.
+**Sijoitus:** $E_\text{t} = \dfrac{820\,\text{g/kWh} \cdot 1\,\text{kWh}}{12\,\text{g/kWh}} = 68{,}3\,\text{kWh}$
+**Vastaus:** $68\,\text{kWh}$. Tuloksessa on kaksi merkitsevää numeroa kuten päästökertoimessa $12\,\text{g/kWh}$.
+**Järkevyys:** Kivihiilisähkön päästökerroin on lähes $70$-kertainen tuulisähköön verrattuna. Tarkistus: $12\,\text{g/kWh} \cdot 68\,\text{kWh} = 816\,\text{g}$, lähellä yhden kivihiilikilowattitunnin päästöä $820\,\text{g}$.
 
 ## fy2-8-L2-05
 **Annettu:** pitoisuus vuonna $2005$ on $c_1 = 380\,\text{ppm}$ ja vuonna $2020$ $c_2 = 414\,\text{ppm}$; malli on suora jaksolla $2005$–$2020$ (lähde: NOAA, Mauna Loan vuosikeskiarvot, pyöristetty)

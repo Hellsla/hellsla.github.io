@@ -7,7 +7,7 @@
 **Justification:** In every bounce part of the mechanical energy of the ball becomes thermal energy of the ball and the floor, and sound. Energy does not disappear, but it changes into a form from which the ball cannot get it back into motion. Conservation of energy does not require the ball to bounce back to the same height; it requires that the sum of all forms of energy stays the same.
 
 ### c)
-**Justification:** $1\,\text{Wh} = 1\,\text{W} \cdot 3600\,\text{s} = 3600\,\text{J}$. So $15\,\text{Wh} = 15 \cdot 3600\,\text{J}$, which is $54\,000\,\text{J}$, that is, $54\,\text{kJ}$. The answer $15\,\text{kJ}$ arises if a watt-hour is mistaken for a kilojoule.
+**Justification:** $1\,\text{Wh} = 1\,\text{W} \cdot 3600\,\text{s} = 3600\,\text{J}$. So $12\,\text{Wh} = 12 \cdot 3600\,\text{J}$, which is $43\,200\,\text{J} \approx 43\,\text{kJ}$. The answer $12\,\text{kJ}$ arises if a watt-hour is mistaken for a kilojoule.
 
 ### d)
 **Justification:** Energy is power times time: the LED lamp uses $5\,\text{W} \cdot 10\,\text{h} = 50\,\text{Wh}$ and the incandescent lamp $60\,\text{W} \cdot 1\,\text{h} = 60\,\text{Wh}$. The incandescent lamp uses more, even though it is on for only a tenth of the time. Power alone or time alone does not decide.

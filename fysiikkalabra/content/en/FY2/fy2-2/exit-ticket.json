@@ -1,7 +1,7 @@
 [
   {
-    "q": "What is the unit of energy, and how many joules are there in one kilojoule?",
-    "a": "The unit of energy is the joule (J). One kilojoule is $1000\\,\\text{J}$."
+    "q": "A power plant produces $0.14\\,\\text{TJ}$ in a day, and a household uses $50\\,\\text{MJ}$. The daily need of how many households does the production cover?",
+    "a": "$0.14\\,\\text{TJ} = 140\\,000\\,\\text{MJ}$, and $140\\,000\\,\\text{MJ} : 50\\,\\text{MJ} = 2800$, so the production covers the daily need of $2800$ households."
   },
   {
     "q": "A torch battery gives out $12\\,\\text{kJ}$, of which $3\\,\\text{kJ}$ turns into light. What does the remaining $9\\,\\text{kJ}$ turn into, and why has no energy been lost?",

@@ -60,7 +60,7 @@
         {
           "text": "It would fall by tens of degrees, because the thermal radiation of the ground would escape almost freely into space.",
           "correct": true,
-          "feedback": "Correct. Greenhouse gases let the Sun's radiation through but slow down the escape of thermal radiation, and part of the energy returns to the ground. A simple radiative balance model of the Earth gives an effective radiating temperature of about $-18\\,{}^\\circ\\text{C}$, while the mean surface temperature is about $+15\\,{}^\\circ\\text{C}$. The difference, about $33\\,\\text{K}$, illustrates how much the greenhouse effect matters."
+          "feedback": "Correct. Greenhouse gases let the Sun's radiation through but slow down the escape of thermal radiation, and part of the energy returns to the ground. If we calculate the temperature at which the Earth would radiate into space as much energy as it receives from the Sun, with no thermal radiation held back by the atmosphere, we get about $-18\\,{}^\\circ\\text{C}$. The mean temperature of the ground is about $+15\\,{}^\\circ\\text{C}$. The difference, about $33\\,\\text{K}$, illustrates how much the greenhouse effect matters."
         },
         {
           "text": "It would stay the same, because the temperature of the ground is decided only by how strongly the Sun shines.",
@@ -155,7 +155,7 @@
           {
             "text": "Greenhouse gases absorb the ground's thermal radiation and send part of it back down, so energy leaves more slowly.",
             "correct": true,
-            "feedback": "Correct. Solar radiation reaches the ground in the same way at all levels, but the passage of thermal radiation changes: greenhouse gas molecules absorb it and send part of it back. Without greenhouse gases, including water vapour, a simple radiative balance model of the Earth gives a temperature of about $-18\\,{}^\\circ\\text{C}$. When carbon dioxide is added, the temperature rises, but gradually: at the early-2020s concentration the Earth is about $+15\\,{}^\\circ\\text{C}$ and is still warming towards about $+16\\,{}^\\circ\\text{C}$."
+            "feedback": "Correct. Solar radiation reaches the ground in the same way at all levels, but the passage of thermal radiation changes: greenhouse gas molecules absorb it and send part of it back. If we calculate the temperature at which the Earth would radiate into space as much energy as it receives from the Sun, with no thermal radiation held back by the atmosphere, we get about $-18\\,{}^\\circ\\text{C}$. When carbon dioxide is added, the temperature rises, but gradually: at the early-2020s concentration the Earth is about $+15\\,{}^\\circ\\text{C}$ and is still warming towards about $+16\\,{}^\\circ\\text{C}$."
           },
           {
             "text": "Greenhouse gases let solar radiation through better than other gases, so more energy reaches the ground.",

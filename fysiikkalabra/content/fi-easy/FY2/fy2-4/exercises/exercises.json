@@ -63,8 +63,8 @@
           "feedback": "Huolellinen rakentaminen voi vain pienentää häviöitä. Hyötysuhde voi lähestyä arvoa $100\\,\\%$, mutta se ei ylitä sitä. Hyötyenergiaa ei voi olla enemmän kuin otettua energiaa."
         },
         {
-          "text": "Väite on mahdollinen, jos laite muuttaa osan energiasta uudeksi energiaksi.",
-          "feedback": "Energiaa ei synny eikä katoa. Se muuttuu muodosta toiseen. Jos laite antaisi enemmän energiaa kuin se ottaa, energiaa syntyisi tyhjästä. Se on mahdotonta."
+          "text": "Väite on mahdoton, koska energia säilyy ja hyötysuhde on siksi aina tasan $100\\,\\%$.",
+          "feedback": "Energia säilyy. Osa siitä muuttuu kuitenkin häviöiksi. Siksi hyötysuhde on yleensä alle $100\\,\\%$. Mahdoton on vain yli $100\\,\\%$."
         },
         {
           "text": "Väite on mahdollinen, jos laite käy pitkään, koska silloin hyötyenergia kasvaa.",

@@ -14,7 +14,7 @@ a = {}
 a["fy2-5-L1-01"] = H["bensiini"] * 2.0                    # 43 MJ/kg · 2,0 kg = 86 MJ
 a["fy2-5-L1-02"] = H["maakaasu"] * 2.0                    # H read off fy2-5/lampoarvot: 48 MJ/kg · 2,0 kg = 96 MJ
 a["fy2-5-L1-03"] = H["kivihiili"] * 12000                  # 26 MJ/kg · 12 000 kg = 312 000 MJ -> 310 000 MJ
-a["fy2-5-L1-04"] = H["turve"] * 400                       # 10 MJ/kg · 400 kg = 4000 MJ
+a["fy2-5-L1-04"] = H["bensiini"] * 1.0 / H["turve"]       # same energy: m = 43 MJ/kg · 1,0 kg : 10 MJ/kg = 4,3 kg
 a["fy2-5-L1-05"] = 24 * 0.040                             # 24 MJ/kg · 0,040 kg = 0,96 MJ
 # Level 2: a conversion, a rearrangement, one efficiency
 H_leipa = 1200 / 1000 / 0.100                             # label 1200 kJ per 100 g: 1,2 MJ : 0,100 kg = 12 MJ/kg
@@ -40,7 +40,7 @@ kWh_year = 2100 + 1900 + 1600 + 1100 + 600 + 250 + 200 + 250 + 600 + 1100 + 1600
 E_year = kWh_year * 3.6                                   # 47 880 MJ useful
 a["fy2-5-L3-04"] = E_year / 0.85 / H["pelletti"]          # pellets: 47 880 : 0,85 : 17 = 3313 kg -> 3300 kg
 # L3-04 c) oil 47 880 : 0,90 : 40,6 = 1310 kg; d) eta 0,70: 4023,5 kg, i.e. 710 kg more
-a["fy2-5-L3-05"] = 36000 / 0.70 / H["polttopuu"] - 36000 / 0.85 / H["pelletti"]   # wood 3429 kg - pellets 2491 kg = 937 kg -> 940 kg (oil 36 000 : 0,90 : 40,6 = 985 kg; pellets at eta 0,75: 2824 kg)
+a["fy2-5-L3-05"] = 36000 / 0.70 / H["polttopuu"] - 36000 / 0.85 / H["pelletti"]   # wood 3429 kg - pellets 2491 kg = 937 kg -> 940 kg (oil 36 000 : 0,90 : 40,6 = 985 kg)
 a["fy2-5-L1-09"] = 26.7 * 0.50                          # ethanol: MAFY (Polttoaineiden LHV-lämpöarvoja) H = 26,7 MJ/kg · 0,50 kg = 13,35 MJ -> 13 MJ
 a["fy2-5-L2-09"] = H["bensiini"] * 12 / H["polttopuu"]   # H read off fy2-5/lampoarvot: 43 · 12 = 516 MJ; 516 : 15 = 34,4 kg -> 34 kg
 # fy2-5-L1-10 (order-of-magnitude task, no printed key): reference and defensible extremes (R1, R2)

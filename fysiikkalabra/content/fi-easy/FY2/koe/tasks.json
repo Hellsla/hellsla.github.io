@@ -66,12 +66,12 @@
      "id": "c",
      "kind": "choice",
      "points": 2,
-     "text": "Puhelimen akkuun mahtuu $15\\,\\text{Wh}$ energiaa. Kuinka paljon se on jouleina?",
+     "text": "Kannettavan kaiuttimen akkuun mahtuu $12\\,\\text{Wh}$ energiaa. Kuinka paljon se on jouleina?",
      "options": [
-      "$540\\,\\text{J}$",
-      "$15\\,\\text{kJ}$",
-      "$54\\,\\text{kJ}$",
-      "$54\\,\\text{MJ}$"
+      "$432\\,\\text{J}$",
+      "$12\\,\\text{kJ}$",
+      "$43\\,\\text{kJ}$",
+      "$43\\,\\text{MJ}$"
      ],
      "correct": 2,
      "tag": "math"
@@ -166,10 +166,10 @@
      "points": 2,
      "text": "Mikä väite kasvihuoneilmiöstä pitää paikkansa?",
      "options": [
-      "Kasvihuonekaasut päästävät Auringon säteilyn suurelta osin läpi, mutta hidastavat Maan lähettämän lämpösäteilyn poistumista avaruuteen.",
-      "Kasvihuonekaasut estävät Auringon säteilyä pääsemästä maanpinnalle.",
-      "Ilman kasvihuoneilmiötä Maan pinta olisi nykyistä lämpimämpi.",
-      "Kasvihuoneilmiö johtuu otsonikerroksen ohenemisesta."
+      "Kasvihuonekaasut päästävät Auringon säteilyn suurelta osin läpi ja hidastavat Maan lämpösäteilyn poistumista.",
+      "Kasvihuonekaasut pysäyttävät Auringon säteilyn ilmakehään, joten maanpinta lämpenee ylhäältä päin.",
+      "Kasvihuonekaasut päästävät lämpösäteilyn läpi, ja ilman niitä maanpinta olisi nykyistä lämpimämpi.",
+      "Kasvihuonekaasut ohentavat otsonikerrosta, joten Auringon säteilyä pääsee maanpinnalle enemmän."
      ],
      "correct": 0,
      "tag": "concept"
