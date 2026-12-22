@@ -1,18 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 86c2ba6195a89f39
+CONTENT-HASH: 08e049fd050ebab9
 
 ## Blocking
 
 ## Polish
-- [Minor] sim.js, two slits at L = 0,50 m, 360 px — the "kaksi rakoa" label runs onto the screen bar (the last "a" sits on it; at 390 px it only touches), still readable — centre the label further left or break it onto two rows when XS is near.
-- [Minor] inquiry.json howto (Käyttöohje) — "Kuvaaja näyttää valon intensiteetin varjostimella." has no graph in the default grating mode, and the new sliders d and b are not named — "Kahden raon ja yhden raon tiloissa kuvaaja näyttää valon intensiteetin varjostimella; säädä raon leveyttä $b$ ja kahdella raolla myös rakojen väliä $d$."
-- [Minor] sim controls, 1280 px — the mode selector Raot sits below the sliders it switches (at 390 px it is first) — place it before the sliders at wide widths too.
-- [Minor] sim.js intensity curve — at 400 nm and 700 nm the 1,5 px curve is faint on the dark room, and the label does not say it is relative — draw it about 2 px in a lightened tint; "suhteellinen intensiteetti" if it fits.
+- [Minor] inquiry.json names, Alkutila/Vakiona (koe-1–3) — "raot = hila" and "raot, aallonpituus λ…" read like a variable name, while the control is labelled "Raot" — name it "valinta Raot".
+- [Minor] inquiry.json initial, Alkutila — "L = 1 m" and "0,5 m" differ from "1,00 m" and "0,50 m" in the intro and on the canvas — show two decimals if the shared formatter allows.
+- [Minor] inquiry.json howto — "Kuvaaja näyttää valon intensiteetin varjostimella." has no graph in grating mode, and d and b are not named — "Kahden raon ja yhden raon tiloissa kuvaaja näyttää valon intensiteetin varjostimella; säädä raon leveyttä $b$ ja kahdella raolla myös rakojen väliä $d$."
+- [Minor] sim.js, koe-3 start (L = 0,50 m), 390 px — the θ₁ label sits on the screen bar, still readable — move it left when the screen is near.
 
 ## Checked
-- Packet captures: sim-390, sim-1280, lab-1280 (grating default unchanged; labels legible).
-- Own captures of the built page, not in the packet: two slits and one slit at 390 and 1280 px (several L, d, b, wavelengths), two cases at 360 px; Käyttöohje, Mallin oletukset and Laskennan selitys opened at 390 px.
-- Delta only: sim.js slit modes, howto and model texts. Pattern and curve align with the screen scale; slider labels and readouts set in KaTeX; no page errors. Figures, theory and exercises not reopened.
+- Delta only. The packet captures were stale and Python Playwright is missing, so I took my own captures of the existing preview/fy7-13.html (no rebuild; not in review/shots).
+- koe-1, koe-2, koe-3 after Alkutila at 390 and 1280 px; simulation in koe-1 and koe-3 states at 390 px; Mallin oletukset opened at 390 px.
+- Raot is locked to hila and marked (vakio); the new model sentences are fluent and fit; no page errors. sim.js change is a comment only.
+- Figures, theory and exercises not reopened.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4
