@@ -63,7 +63,9 @@ new p5((p) => {
     const P = params(), v = SPEED[P.jannitys], T = 1 / P.f, lam = v / P.f;
     if (running) t += Math.min(p.deltaTime, 100) / 1000 * Number(selSpeed.value());
     const yP = disp(XP, t, P, v);
-    if (P.aalto === 'poik') dyMax = Math.max(dyMax, Math.abs(yP)); else dxMax = Math.max(dxMax, Math.abs(yP));
+    const tau = t - XP / v;   // time since the wave front reached P: a long frame must not step over the first crest
+    const m = tau <= 0 ? 0 : tau >= 1 / (4 * P.f) ? A : A * Math.sin(2 * Math.PI * P.f * tau);
+    if (P.aalto === 'poik') dyMax = Math.max(dyMax, m); else dxMax = Math.max(dxMax, m);
     const xFront = v * t;
     lF.html(__('taajuus', { f: tx(P.f, 2) }));
     const bt = running ? __('pysayta') : __('kaynnista');
