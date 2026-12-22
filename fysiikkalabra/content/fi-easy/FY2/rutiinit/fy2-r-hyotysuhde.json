@@ -4,9 +4,9 @@
  "variantit": {
   "eta-energia": {
    "tilanne": {
-    "moottori": "Sähkömoottori ottaa ${{eo}}\\,\\text{kJ}$ sähköenergiaa. Se antaa hyötyenergiaa ${{ea}}\\,\\text{kJ}$.",
-    "laturi": "Laturi ottaa verkosta ${{eo}}\\,\\text{kJ}$ energiaa. Akkuun menee hyötyenergiaa ${{ea}}\\,\\text{kJ}$.",
-    "keitin": "Vedenkeitin ottaa ${{eo}}\\,\\text{kJ}$ sähköenergiaa. Veteen menee lämpöenergiaa ${{ea}}\\,\\text{kJ}$."
+    "moottori": "Sähkömoottori ottaa ${{eo}}\\,\\text{kJ}$ sähköenergiaa. Se antaa hyötyenergiaa (energiaa, jonka haluamme saada) ${{ea}}\\,\\text{kJ}$.",
+    "laturi": "Laturi ottaa verkosta ${{eo}}\\,\\text{kJ}$ energiaa. Akkuun menee hyötyenergiaa (energiaa, jonka haluamme saada) ${{ea}}\\,\\text{kJ}$.",
+    "keitin": "Vedenkeitin ottaa ${{eo}}\\,\\text{kJ}$ sähköenergiaa. Veteen menee lämpöenergiaa ${{ea}}\\,\\text{kJ}$. Tämä on hyötyenergiaa (energiaa, jonka haluamme saada)."
    },
    "kysymys": "Mikä on laitteen hyötysuhde prosentteina?",
    "ratkaisu": [
@@ -42,7 +42,7 @@
     "keitin": "Vedenkeittimen hyötysuhde on ${{eta}}\\,\\%$. Se ottaa ${{eo}}\\,\\text{kJ}$ sähköenergiaa.",
     "ledi": "LED-lampun hyötysuhde on ${{eta}}\\,\\%$. Se ottaa ${{eo}}\\,\\text{kJ}$ sähköenergiaa."
    },
-   "kysymys": "Kuinka paljon hyötyenergiaa laite antaa?",
+   "kysymys": "Kuinka paljon hyötyenergiaa (energiaa, jonka haluamme saada) laite antaa?",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $\\eta={{eta}}\\,\\%$, $E_\\text{o}={{eo}}\\,\\text{kJ}$. Kysytty: hyötyenergia $E_\\text{a}$.",
     "**Periaate.** Hyötysuhde kertoo, kuinka suuri osa laitteeseen otetusta energiasta on hyötyä.",
@@ -55,9 +55,9 @@
   },
   "otettu": {
    "tilanne": {
-    "moottori": "Sähkömoottorin hyötysuhde on ${{eta}}\\,\\%$. Se antaa hyötyenergiaa ${{ea}}\\,\\text{kJ}$.",
-    "keitin": "Vedenkeittimen hyötysuhde on ${{eta}}\\,\\%$. Veteen menee lämpöenergiaa ${{ea}}\\,\\text{kJ}$.",
-    "ledi": "LED-lampun hyötysuhde on ${{eta}}\\,\\%$. Se antaa valoenergiaa ${{ea}}\\,\\text{kJ}$."
+    "moottori": "Sähkömoottorin hyötysuhde on ${{eta}}\\,\\%$. Se antaa hyötyenergiaa (energiaa, jonka haluamme saada) ${{ea}}\\,\\text{kJ}$.",
+    "keitin": "Vedenkeittimen hyötysuhde on ${{eta}}\\,\\%$. Veteen menee lämpöenergiaa ${{ea}}\\,\\text{kJ}$. Tämä on hyötyenergiaa (energiaa, jonka haluamme saada).",
+    "ledi": "LED-lampun hyötysuhde on ${{eta}}\\,\\%$. Se antaa valoenergiaa ${{ea}}\\,\\text{kJ}$. Tämä on hyötyenergiaa (energiaa, jonka haluamme saada)."
    },
    "kysymys": "Kuinka paljon sähköenergiaa laite ottaa?",
    "ratkaisu": [
