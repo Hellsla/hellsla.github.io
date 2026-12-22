@@ -571,7 +571,7 @@
     "poista_title": "Delete all learning data?",
     "poista_gone": "This removes from this browser your task solutions and answers, predictions and measurements, self-assessments, completed tasks and chapters, concept cards, routine counters, the FY9 coach’s data and the import restore point.",
     "poista_stay": "Pages saved for offline use, the read-aloud speech model and settings, Ruukkitaulu’s data (including the name list) and the data of the teacher’s grading page stay. Delete files you have downloaded yourself.",
-    "poista_file": "If you want the data back later, save it to a file first. Answers on the pages of extra courses and projects are not included in the file.",
+    "poista_file": "If you want the data back, save it to a file first. You can bring it back on this page with the button Open all my work from a file. Not all answers from the Road to Fusion course and the project pages are included in the file.",
     "poista_tabs": "Close your other Ruukkilabra tabs first.",
     "poista_ok": "I understand that deleted data cannot be recovered without a file.",
     "poista_go": "Delete the data for good",

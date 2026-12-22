@@ -8,7 +8,7 @@ Usage: python scripts/test_poista.py [site] [--static]     (default site/; --sta
 2. Browser: one profile holds a sample of every key and database; the button asks twice, offers the files first, deletes the
    learning data and nothing else, by mouse and by keyboard, at 360 px, in three languages.
 Exit status 1 on any failure."""
-import functools, http.server, json, pathlib, re, sys, threading
+import functools, http.server, json, pathlib, re, sys, tempfile, threading
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from courses import ROOT
 
@@ -181,6 +181,7 @@ SUBMISSIONS = {"files": {"a.json": "palautus"}, "entries": [["Testi Oppilas", "a
 SEED = r"""async ([remove, keep, teacher, submissions]) => {
   localStorage.clear(); sessionStorage.clear();
   [...remove, ...keep].forEach((k) => localStorage.setItem(k, JSON.stringify({ v: 1, k })));
+  localStorage.setItem('ruukkilabra:kortit-suunta', 'kaanteinen');     // one word, as kortit.js writes it
   for (const [k, v] of Object.entries(teacher)) localStorage.setItem(k, v);
   sessionStorage.setItem('ruukkilabra:siirto-viesti-vanha', 'x'); sessionStorage.setItem('muu', 'y');
   for (const [db, store] of [['ruukkilabra-ratkaisut', 'solutions'], ['ruukkilabra-arviointi', 'palautukset'], ['kiviruukki-classroom', 'boards']]) {
@@ -251,17 +252,34 @@ with sync_playwright() as pw:
         text = panel.inner_text()
         expect(f"{lang}: the panel says what goes, what stays, offers the files first and nothing is deleted yet",
                panel.is_visible() and all(L[k] in text for k in ("poista_title", "poista_gone", "poista_stay", "poista_file", "poista_tabs", "poista_ok"))
-               and L["kaikki_save"] in text and L["siirto_save"] in text and p.evaluate(STATE) == before, text)
+               and L["kaikki_save"] in text and p.evaluate(STATE) == before, text)
+        expect(f"{lang}: one file button, the one whose file can be opened again, and the text names the button that opens it",
+               panel.locator(".palautus-btn").all_inner_texts() == [L["kaikki_save"]] and L["siirto_save"] not in text and L["kaikki_open"] in L["poista_file"], text)
         expect(f"{lang}: focus moves to the panel's heading", p.evaluate("() => document.activeElement.classList.contains('poista-title')"))
         go = panel.locator(".poista-go")
-        expect(f"{lang}: the last button is locked until the box is ticked", go.is_disabled())
+        look = "(b) => { const c = getComputedStyle(b); return [b.disabled, c.backgroundColor, c.color, c.borderTopStyle, c.cursor, c.opacity]; }"
+        locked = go.evaluate(look)
+        panel.locator("input[type=checkbox]").check()
+        ready = go.evaluate(look)
+        panel.locator("input[type=checkbox]").uncheck()
+        expect(f"{lang}: the last button is locked until the box is ticked, and looks it",
+               locked[0] is True and ready[0] is False and go.is_disabled() and locked[1] != ready[1] and locked[3] == "dashed" and locked[4] == "not-allowed", (locked, ready))
+
+        def contrast(fg, bg):
+            def lum(c):
+                v = [int(x) / 255 for x in re.findall(r"\d+", c)[:3]]
+                v = [x / 12.92 if x <= 0.03928 else ((x + 0.055) / 1.055) ** 2.4 for x in v]
+                return 0.2126 * v[0] + 0.7152 * v[1] + 0.0722 * v[2]
+            hi, lo = sorted((lum(fg), lum(bg)), reverse=True)
+            return (hi + 0.05) / (lo + 0.05)
+        expect(f"{lang}: the locked button's text is still readable (4.5:1), and so is the ready one's",
+               contrast(locked[2], locked[1]) >= 4.5 and contrast(ready[2], ready[1]) >= 4.5 and locked[5] == "1", (locked, ready))
         with p.expect_download() as dl:
             panel.get_by_role("button", name=L["kaikki_save"]).click()
-        doc = json.loads(pathlib.Path(dl.value.path()).read_text())
+        saved = pathlib.Path(tempfile.mkdtemp()) / dl.value.suggested_filename
+        dl.value.save_as(saved)
+        doc = json.loads(saved.read_text())
         expect(f"{lang}: the whole-work file is saved from the panel, with the solution", doc["format"] == "ruukkilabra-kaikki" and "fy1-1-L1-01" in json.dumps(doc), list(doc))
-        with p.expect_download() as dl:
-            panel.get_by_role("button", name=L["siirto_save"]).click()
-        expect(f"{lang}: the progress backup (80.1) is saved from the panel", json.loads(pathlib.Path(dl.value.path()).read_text())["format"] == "ruukkilabra-edistyminen")
         p.keyboard.press("Escape")
         expect(f"{lang}: Escape closes and keeps the data", not panel.is_visible() and p.evaluate(STATE) == before
                and p.evaluate("() => document.activeElement.classList.contains('poista-start')"))
@@ -285,6 +303,12 @@ with sync_playwright() as pw:
         expect(f"{lang}: the session keys too", after["session"] == ["muu"], after["session"])
         expect(f"{lang}: the solution editor's database is empty, the teacher's and Ruukkitaulu's stay, the caches stay",
                after["sols"] == 0 and after["teacher"] == 1 and after["board"] == 1 and after["caches"] == before["caches"] and len(before["caches"]) == 2, after)
+        with p.expect_navigation():                                 # kaikki.js reloads once the file is in
+            p.set_input_files("#kaikki-tyo input[type=file]", str(saved))
+        p.wait_for_function("() => window.flPadStore.get('fy1-1-L1-01').then((h) => h === '<p>x</p>') && !!localStorage.getItem('ruukkilabra:fy1-1')")
+        back = p.evaluate(STATE)
+        expect(f"{lang}: the file saved from the panel brings the solution and the progress back",
+               back["sols"] == 1 and all(k in back["local"] for k in ("ruukkilabra:fy1-1", "ruukkilabra:itsearvio:fy1-1", "ruukkilabra:vastaukset:fy1-1", "ruukkilabra:kortit")), back)
         expect(f"{lang}: no page error", not errs, errs)
         ctx.close()
 

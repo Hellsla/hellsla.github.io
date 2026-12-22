@@ -1,6 +1,6 @@
 /* Poista kaikki oppimistietoni (work queue 88.8, B 416): the button on Tietosuoja that clears this browser's learning data.
-   It asks twice: the first button opens a panel that says what goes and what stays and offers the whole-work file (kaikki.js)
-   and the progress backup (edistyminen.js); the last button works only after the box is ticked. Nothing is sent anywhere.
+   It asks twice: the first button opens a panel that says what goes and what stays and offers the whole-work file (kaikki.js),
+   the one file that brings solutions, answers and progress back; the last button works only after the box is ticked. Nothing is sent anywhere.
 
    RULES is the inventory of every key, database and cache the site keeps in a browser. A key is removed only when a remove
    rule matches and no keep rule does (keep wins), so anything this list does not know is left alone. scripts/test_poista.py
@@ -55,8 +55,8 @@
   start.setAttribute('aria-expanded', 'false'); start.setAttribute('aria-controls', panel.id);
   const title = el('h3', 'poista-title', T.poista_title); title.id = 'poista-otsikko'; title.tabIndex = -1;
   const files = el('div', 'work-row');
-  const whole = btn('palautus-btn', T.kaikki_save), progress = btn('palautus-btn', T.siirto_save);
-  files.append(whole, progress);
+  const whole = btn('palautus-btn', T.kaikki_save);
+  files.append(whole);
   const label = el('label', 'poista-ok'), box = el('input'); box.type = 'checkbox'; label.append(box, el('span', null, T.poista_ok));
   const act = el('div', 'work-row'), go = btn('poista-go', T.poista_go), no = btn('poista-cancel', T.siirto_cancel);
   go.disabled = true; act.append(go, no);
@@ -73,12 +73,11 @@
   no.addEventListener('click', close);
   panel.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); });
   box.addEventListener('change', () => { go.disabled = !box.checked; });
-  const save = async (b, work) => {
-    b.disabled = true;
-    try { if ((await work()) === false) say(T.siirto_empty, 'no'); else say(''); } catch (e) { say(e && e.user ? e.message : T.palautus_failed, 'no'); } finally { b.disabled = false; }
-  };
-  whole.addEventListener('click', () => save(whole, () => window.flKaikki.save()));
-  progress.addEventListener('click', () => save(progress, () => window.flEdistyminen.save()));
+  let saving = false;                                        // not b.disabled: a disabled button drops the focus, and Escape with it
+  whole.addEventListener('click', async () => {
+    if (saving) return; saving = true;
+    try { await window.flKaikki.save(); say(''); } catch (e) { say(e && e.user ? e.message : T.palautus_failed, 'no'); } finally { saving = false; }
+  });
   go.addEventListener('click', async () => {
     if (!box.checked) return;
     go.disabled = true; say(T.palautus_busy);
