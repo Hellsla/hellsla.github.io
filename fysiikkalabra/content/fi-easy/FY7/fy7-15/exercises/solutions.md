@@ -122,7 +122,7 @@ Tässä se on veden taitekerroin. Luku $n_2$ on sen aineen taitekerroin, johon v
 
 ## fy7-15-L1-06
 **Kysytty:** miksi polaroidut aurinkolasit vähentävät erityisesti vedenpinnasta heijastuvaa häikäisyä.
-**Periaate:** Eristeen, kuten veden, pinnasta heijastunut valo on osittain polarisoitunutta pinnan suuntaan. Vedenpinnan häikäisy on siis polarisoitunutta vaakasuuntaan. Polarisaattori päästää läpi vain sähkökentän läpäisysuuntaisen osan. Se absorboi eli imee itseensä osan, joka on kohtisuorassa siihen nähden. Läpäisysuunta tarkoittaa sähkökentän värähtelysuuntaa. Se ei tarkoita valon etenemissuuntaa.
+**Periaate:** Veden pinnasta heijastunut valo on osittain polarisoitunutta pinnan suuntaan. Vedenpinnan häikäisy on siis polarisoitunutta vaakasuuntaan. Polarisaattori päästää läpi vain sähkökentän läpäisysuuntaisen osan. Se absorboi eli imee itseensä osan, joka on kohtisuorassa siihen nähden. Läpäisysuunta tarkoittaa sähkökentän värähtelysuuntaa. Se ei tarkoita valon etenemissuuntaa.
 **Mallivastaus:** Vedenpinnasta heijastunut valo on osittain polarisoitunutta vaakasuuntaan. Lasien kalvon läpäisysuunta on pystysuora. Kalvo absorboi siksi vaakasuuntaisen värähtelyn ja päästää läpi vain pystysuuntaisen. Näin häikäisy vaimenee paljon enemmän kuin muu valo. Jos kalvo olisi kallistettu, se päästäisi vaakasuuntaista valoa läpi. Siksi lasien suuntaus on tärkeä. Pelkkä tummennus ei erottaisi häikäisyä muusta valosta. Läpäisysuunta ei myöskään rajoita valon etenemissuuntaa.
 
 ## fy7-15-L1-07
