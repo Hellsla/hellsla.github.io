@@ -2436,7 +2436,7 @@
           },
           {
             "to": "card:fy4-liikemaaran-sailyminen",
-            "use": "Liikemäärä $\\overline{p} = m\\overline{v}$ säilyy törmäyksessä, kun ulkoisia voimia ei ole."
+            "use": "Kokonaisliikemäärä säilyy törmäyksessä ilman ulkoisia voimia; $\\overline p=m\\overline v$."
           }
         ],
         "sim": true,

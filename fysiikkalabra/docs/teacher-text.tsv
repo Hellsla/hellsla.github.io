@@ -210,3 +210,7 @@ date	lang	id	file	before	after	source
 2026-12-22	en	fy8-16	content/en/FY8/fy8-16/meta.json	3291478537a87663	69e02677132d7122	B 590 (PR #1787) ja B 653 (haara claude/b639-kirjaus, yövaltuus B 635): rivit opettajan hyväksymät, korjaukset koordinaattorin hyväksymät
 2026-12-22	en	fy8-16	prior:fy8-16.json	e3b0c44298fc1c14	c8e030edfbca536e	B 590 (PR #1787) ja B 653 (haara claude/b639-kirjaus, yövaltuus B 635): rivit opettajan hyväksymät, korjaukset koordinaattorin hyväksymät
 2026-12-22	fi-easy	fy8-16	content/fi-easy/FY8/fy8-16/meta.json	8115965bc80c90ac	a200bb8eed1be1b5	B 590 (PR #1787) ja B 653 (haara claude/b639-kirjaus, yövaltuus B 635): rivit opettajan hyväksymät, korjaukset koordinaattorin hyväksymät
+2026-12-22	en	fy8-4	content/en/FY8/fy8-4/meta.json	369ccb0e433a7a9f	dae9e5b2c08ddd4f	B 590 (PR #1787) sekä B 653 ja B 667 (koordinaattorin hyväksymät korjaukset, yövaltuus B 635)
+2026-12-22	en	fy8-4	prior:fy8-4.json	e3b0c44298fc1c14	34c99d808d52ba82	B 590 (PR #1787) sekä B 653 ja B 667 (koordinaattorin hyväksymät korjaukset, yövaltuus B 635)
+2026-12-22	fi-easy	fy8-4	content/fi-easy/FY8/fy8-4/meta.json	85dda30419a2b82a	2c086f0981d7449b	B 590 (PR #1787) sekä B 653 ja B 667 (koordinaattorin hyväksymät korjaukset, yövaltuus B 635)
+2026-12-22	en	fy8-4	prior:fy8-4.json	e3b0c44298fc1c14	f444f0d9cb24eaf1	B 590 (PR #1787) sekä B 653 ja B 667 (koordinaattorin hyväksymät korjaukset, yövaltuus B 635)
