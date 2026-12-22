@@ -13,7 +13,9 @@ Harmaa viiva kuvan sisällä tarkoittaa, että kaksi kohtaa samalta sivulta on l
 | `kansio-01-alku-390*.webp`, `kansio-01-alku-1280*.webp` | sivu avattuna |
 | `kansio-02-rikospaikka-390*.webp`, `kansio-02-rikospaikka-1280*.webp` | rikospaikka |
 | `kansio-03-merkinta-valittu-390*.webp`, `kansio-03-merkinta-valittu-1280*.webp` | kartan merkintä valittu ja korostunut kortti |
-| `kansio-04-todisteet-390*.webp`, `kansio-04-todisteet-1280*.webp` | todisteluettelo (useassa osassa) |
+| `kansio-04-todisteet-390.webp`, `kansio-04-todisteet-1280.webp` | todisteluettelo (kortit kiinni) |
+| `kansio-04b-kortti-auki-*.webp` | yksi todistekortti auki |
+| `kansio-28-kartta-suurennettu-390.webp` | suurennettu kartta puhelimella |
 | `kansio-05-taulu-tyhja-390*.webp`, `kansio-05-taulu-tyhja-1280*.webp` | tutkintataulu tyhjänä |
 | `kansio-06-rivi-lisatty-390*.webp`, `kansio-06-rivi-lisatty-1280*.webp` | rivi lisätty |
 | `kansio-07-rivi-taytetty-390*.webp`, `kansio-07-rivi-taytetty-1280*.webp` | rivi täytettynä |
