@@ -1,18 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 7c0f41b4b2b8c452
+CONTENT-HASH: 2f363035a5083de3
 
 ## Blocking
 
 ## Polish
-- assets/sims/fy7/fy7-8/sim.js:851 — one heat-shimmer wave already shows at 0,5–2 % loss (0,75 % at the default 400 kV); existing behaviour, unchanged by this diff — consider starting the shimmer at a larger share.
+- lang/fi-easy.json:2282, inquiry.json:108 and sim.js bar label `P_h > P` — the sim declares the transfer impossible at R I ≥ U, so also at exact equality, which the sliders reach (20 kV, 50 MW, 200 km: P_h = P = 50 MW), where "greater" is false — "häviö olisi suurempi kuin lähetetty teho" → "vähintään yhtä suuri kuin"; label `P_h ≥ P`.
+- assets/sims/fy7/fy7-8/sim.js:134 — the town side always reads 20 kV, even when nothing arrives (impossible state) and although the line end has only U − R I (88 kV at 100 kV, 200 MW, 150 km) — hide the label in the impossible state, and say in the model box that the step-down ratio is assumed to be adjusted to give 20 kV.
 
 ## Checked
-- Diff against origin/main: only drawing code changed; `state()`, simState, adapter, sliders, ranges and labels unchanged; the picture's new glow and window light follow the model's loss share and delivered share, nothing new can mislead.
-- Captures before/after at 390 and 1280 px (default, 50 kV, 110 kV/500 MW/300 km, 20 kV impossible): same readouts and bar lengths; impossible state shows P_perille 0 MW and P_h > P.
-- One script recomputed all 37 lesson numbers: all agree (1980 kierrosta, 81,82 A → 82 A, 9,0 MW; 2000/1000/500 A, 24/6,0/1,5 MW, 0,75 %; 720 kW and mistakes 1 512 500 / 2,4 / 0,72; 0,2609 A, 95,8 A; 11,5 V; 1 : 9; 230 V).
-- Clear-Finnish text keeps every physical condition of the Finnish lesson: ideal transformer, tehollisia arvoja, DC only a switching pulse, U not across the line resistance, simplified two-wire model, three-phase √3 U I cos φ.
-- Energy wording: "muuttuu johdon sisäenergiaksi. Se siirtyy lämpönä ympäristöön" follows the guardrail.
-- Loss graph (6,0 Ω, 200 MW; 12 %, 3,0 %, 0,75 %) to scale.
-- Predictions, Etsi virhe, check 1: exactly one correct option each; distractor feedback correct (the 2,4 mistake now says "jännitehäviö, ei teho", correct).
-- koe-1 isolates U (P, l locked); simState gives I, Ph, osuus; 50 kV row valid (threshold 34,6 kV).
-- Solutions of siirto and tarkistus-2 complete, symbolic first, rounding justified; explain models and exit ticket agree with the theory.
+- Round 2: the `tarkistus-3` model answer (inquiry.json:312) no longer calls 230 V safe. This is the only lesson change since round 1, so the checks below, made in round 1, still hold.
+- One script recomputed all 37 numbers of lesson-answers.py with my own formulas: all agree; the stop-and-think value 20.0 V and √3 ≈ 1.73 too.
+- Worked example: symbolic first, 1980 turns, 82 A, 9.0 MW on both sides; rounding reason right.
+- Sim run in the browser on this language's page: 50/100/200/400 kV give I 4000/2000/1000/500 A, P_h 96/24/6.0/1.5 MW, 48/12/3.0/0.75 %; readouts, bars and simState agree.
+- koe-1 isolates U (P, l locked); every measured key exists at the values asked.
+- Predictions, retrieval, error-spotting and check-1: exactly one correct option each; distractor feedback right.
+- Numeric tasks 720 kW and 0.261 A, their mistake values, hints and solutions right.
+- Loss graph to scale (24.5 % at 70 kV, 12, 3.0, 0.75 %); transformer and grid pictures show the right parts, flux path and voltages.
+- Transformer law, DC case, P_h = R I² with U not across the line, two-wire model and three-phase formula: conditions stated, inside FY7.
+- Simplified text read in full: shorter sentences lose no condition (ideal, resistive load, same power, two-wire model) and no causal step.

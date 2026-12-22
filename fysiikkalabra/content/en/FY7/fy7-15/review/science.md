@@ -1,19 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 44af3dc214be056a
+CONTENT-HASH: 5f6fe7494d5c1f7c
 
 ## Blocking
 
 ## Polish
-- lessons/FY7/fy7-15/lesson-answers.py:39 — the comment says the fitted slope is "≈ 359 lx", but the code computes 360.7 lx (= inquiry `sovitus`) — correct the comment (shared file).
-- assets/sims/fy7/fy7-15/sim.js scene() — the beam after the last polariser keeps a minimum alpha of 60 (now also a faint glow), so a pink line still reaches the screen when I3 = 0. The readout says 0.0 % and the spot is dark, and this predates the change — draw no beam when I = 0.
+- inquiry.json:7 — the goal "use the polarisation of reflected light to explain … how displays and 3D glasses work" ties displays and 3D glasses to reflected light; they work with polarising films (the theory says so) — attach "reflected light" to the sunglasses only (also in `contribution`).
+- lesson.md:156 — water and wet asphalt are given as examples of an "insulator"; lake water conducts somewhat. "A non-metallic surface, such as water, glass or wet asphalt" would avoid the wrong picture.
+- assets/sims/fy7/fy7-15/sim.js:19 — with two polarisers the readout "angle between the transmission axes" is |θ3 − θ1|, so θ3 = 180° reads 180° although the axes coincide (cos² = 1,000 is right) — show min(d, 180° − d).
+- lessons/FY7/fy7-15/lesson-answers.py:39 — the comment says the slope is "≈ 359 lx"; the code gives 360,7 lx — correct the comment.
 
 ## Checked
-- One script recomputed every number from the English task data: the graph 0.75/0.50/0.25; Brewster 53.1°/56.3°, α2 = 36.9°; the example 281.8 → 282 W/m²; koe-1 50.0/46.7/37.5/12.5/0 %; the linear distractor 33.3 %; three polarisers 12.5 %; `sovitus` A = 360.7 lx, B = 14.6 lx, ΔA = 2.4 lx; `virhe` 25 (option 100); `siirto` 2.128 m (mistakes 1.203, 1.279); laser 2.066 mW (mistakes 3.214, 1.033, 2.934). All agree, with decimal points throughout.
-- The worked example goes symbolic first, its three significant figures follow from 840 W/m², and its reasonableness check is real.
-- Physics in the English text: the halving is independent of angle; Malus is limited to polarised light after the first polariser; reflected light is polarised parallel to the surface and perpendicular to the plane of incidence; at Brewster's angle the rays are perpendicular, the refracted light is only partly polarised, and the metal caveat is given; n1 and n2 are defined correctly.
-- Predictions 1–3, the recap, `virhe`, check-1 and `mittaus`: exactly one correct option each, and every distractor's feedback gives the right reason and model values. The exit ticket and the model answers (3D glasses, sunglasses) agree with the theory.
-- koe-1 and koe-2 initial values, locks and varied keys isolate the parameter, and simState gives i1, i2 and i3.
-- The EN sim capture at 390 px reads I3 = 37.5 % for θ3 = 30° (cos² = 0.750).
-- The sim.js diff is graphics only and the physics is unchanged. The glow, spill and highlight scale with I3. The after-change captures match the model (9.4 % = 50·cos²30°·cos²60°).
-- The figure labels use decimal points (0.25, n = 1.33), and the graph is to scale (45° → 0.50).
-- Scope: qualitative on the core path; Malus and Brewster are marked extension.
+- One script recomputed every number: 0,75/0,50/0,25; Brewster 53,1° and 56,3°, α2 = 36,9°; example 281,8 → 282 W/m²; koe-1 50/46,7/37,5/12,5/0 %; koe-2 0/9,4/12,5/9,4/0 %; `virhe` 25 W/m²; `siirto` 2,128 m; laser 2,066 mW; all mistake values.
+- `sovitus`: least squares gives A = 360,7 lx, B = 14,6 lx, ΔA = 2,4 lx; (361 ± 2) lx is right.
+- Simulation run in the preview in this language, five settings: crossed 0,0 %, 0-45-90 12,5 %, 30-60-120 9,4 %, parallel 50,0 %, 70-100 37,5 %.
+- The crossed case now draws no beam, wave or spot after P3 (the earlier polish item is fixed).
+- koe-1 and koe-2 lock the right parameters, and simState gives i1, i2 and i3.
+- Each choice task has exactly one correct option, and the feedback's reasons and numbers are right.
+- Worked example and numeric solutions: symbolic first, justified rounding, real checks.
+- The English text keeps the physics: halving at any angle, Malus only for polarised light, reflected light polarised parallel to the surface, refracted light partly polarised, metals excepted; decimal points throughout.
+- Figures: Brewster angles and right angle to scale, dots and arrows correct, components at 35°, option graphs match their options.
+- Scope: qualitative core path; Malus and Brewster are marked as extension.

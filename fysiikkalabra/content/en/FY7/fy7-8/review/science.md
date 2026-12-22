@@ -1,19 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 986c68730c7b7abc
+CONTENT-HASH: 70f5cccb6d998c46
 
 ## Blocking
 
 ## Polish
-- lesson.md, figure "grid" — the label `\text{transformer}` stands for the Finnish *muuntamo*, a local (distribution) substation; "local substation", as the aria-label says, would match the text.
-- assets/sims/fy7/fy7-8/sim.js:851 — one heat-shimmer wave already shows at 0.5–2 % loss (0.75 % at the default 400 kV); existing behaviour, unchanged by this diff — consider starting the shimmer at a larger share.
+- lang/en.json:2282, inquiry.json:108 and sim.js bar label `P_h > P` — the sim declares the transfer impossible at R I ≥ U, so also at exact equality, which the sliders reach (20 kV, 50 MW, 200 km: P_h = P = 50 MW), where "greater" is false — "the loss would be greater than the power sent" → "at least as great as"; label `P_h ≥ P`.
+- assets/sims/fy7/fy7-8/sim.js:134 — the town side always reads 20 kV, even when nothing arrives (impossible state) and although the line end has only U − R I (88 kV at 100 kV, 200 MW, 150 km) — hide the label in the impossible state, and say in the model box that the step-down ratio is assumed to be adjusted to give 20 kV.
+- inquiry.json:31, 35, 39 — the chapter is called *Generator and alternating current*, but its title (and lesson.md) is *The generator and alternating current* — use the title.
 
 ## Checked
-- Diff against origin/main: only drawing code changed (gradients, clouds, hills, shadows, shading, line glow, shimmer strokes, window glow, bar gradients); `state()`, simState, adapter, sliders and labels unchanged.
-- Glow alpha follows the same loss-share factor as the line colour; window glow scales with P_arriving : P and is 0 when transmission is impossible; nothing new can mislead.
-- English sim capture at 1280 px: decimal points, readout "Loss P_h = 1.50 MW or 0.75 %", I = 500 A, R = 6.0 Ω, P_arriving = 198.5 MW, N₂ : N₁ = 20 — matches my recomputation.
-- One script recomputed all 37 lesson numbers: all agree (1980 turns, 81.82 A, 9.0 MW; 2000/1000/500 A, 24/6.0/1.5 MW, 12/3.0/0.75 %; 720 kW and mistakes 1 512 500 / 2.4 / 0.72; 0.2609 A, 95.8 A; 11.5 V; 1 : 9; 230 V rms from 325 V).
-- English text states the same models and conditions as the Finnish: ideal transformer with rms values, DC only a switching pulse, P_h = R I² with U not across the line, simplified two-wire model, three-phase √3 U I cos φ.
-- Loss graph labels (6.0 Ω, 200 MW, 12 %, 3.0 %, 0.75 %) match the plotted curve to scale.
-- Predictions, Find the error, check 1: exactly one correct option each; every distractor's feedback correct and with the model's numbers.
-- koe-1 isolates U (P, l locked; 50/100/200/400 kV reachable); simState gives I, Ph, osuus; 50 kV row valid (threshold 34.6 kV).
-- Transfer task, check 2 solutions complete, symbolic first, rounding justified; conclusion and explain models agree with the theory; exit ticket correct.
+- Round 3: the `tarkistus-3` model answer (inquiry.json:312) now ends "lowered at the destination to the 230 V of the sockets in homes": correct, and 230 V is not called safe. This sentence is the only lesson change since round 1, so the checks below, made in round 1, still hold.
+- One script recomputed all 37 numbers of lesson-answers.py with my own formulas: all agree; the stop-and-think value 20.0 V and √3 ≈ 1.73 too.
+- Worked example: symbolic first, 1980 turns, 82 A, 9.0 MW on both sides; rounding reason right.
+- Sim run in the browser on this language's page: 50/100/200/400 kV give I 4000/2000/1000/500 A, P_h 96/24/6.0/1.5 MW, 48/12/3.0/0.75 %; readouts, bars and simState agree.
+- koe-1 isolates U (P, l locked); every measured key exists at the values asked.
+- Predictions, retrieval, error-spotting and check-1: exactly one correct option each; distractor feedback right.
+- Numeric tasks 720 kW and 0.261 A, their mistake values, hints and solutions right.
+- Transformer law, DC case, P_h = R I² with U not across the line, two-wire model and three-phase formula: conditions stated, inside FY7.
+- English text read in full against the physics: terms (turns ratio, rms, line voltage, active power, power factor) and decimal points right; same physics as the Finnish.
