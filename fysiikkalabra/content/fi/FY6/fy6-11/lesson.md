@@ -78,7 +78,7 @@ Homogeenisen kentän voimakkuuden voi laskea levyjen välisestä jännitteestä.
 ```kaavat
 jännite homogeenisessa sähkökentässä :: E = \frac{U}{d}
 ```
-missä $E$ on sähkökentän voimakkuus ($\text{V/m}$), $U$ levyjen välinen jännite ($\text{V}$) ja $d$ levyjen välinen etäisyys ($\text{m}$). Yksiköt $\text{V/m}$ ja $\text{N/C}$ ovat sama yksikkö, sillä $1\,\text{V/m} = 1\,\tfrac{\text{J}}{\text{C} \cdot \text{m}} = 1\,\tfrac{\text{N} \cdot \text{m}}{\text{C} \cdot \text{m}} = 1\,\text{N/C}$. Esimerkiksi jännite $2{,}0\,\text{kV}$ levyjen välillä $4{,}0\,\text{cm}$ antaa kentän $2000\,\text{V} : 0{,}040\,\text{m} = 5{,}0 \cdot 10^{4}\,\text{V/m}$.
+missä $E$ on sähkökentän voimakkuus ($\text{V/m}$), $U$ levyjen välinen jännite ($\text{V}$) ja $d$ levyjen välinen etäisyys ($\text{m}$). Tunnus $E$ on tästä luvusta alkaen sähkökentän voimakkuus ($\text{V/m}$), ei lähdejännite. Yksiköt $\text{V/m}$ ja $\text{N/C}$ ovat sama yksikkö, sillä $1\,\text{V/m} = 1\,\tfrac{\text{J}}{\text{C} \cdot \text{m}} = 1\,\tfrac{\text{N} \cdot \text{m}}{\text{C} \cdot \text{m}} = 1\,\text{N/C}$. Esimerkiksi jännite $2{,}0\,\text{kV}$ levyjen välillä $4{,}0\,\text{cm}$ antaa kentän $2000\,\text{V} : 0{,}040\,\text{m} = 5{,}0 \cdot 10^{4}\,\text{V/m}$.
 
 ```pysahdy
 Levyjen välinen jännite on $600\,\text{V}$ ja etäisyys $3{,}0\,\text{cm}$. Kuinka voimakas kenttä levyjen välissä on?

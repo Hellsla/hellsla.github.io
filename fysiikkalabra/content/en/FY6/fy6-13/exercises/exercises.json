@@ -183,7 +183,7 @@
         },
         {
           "text": "$10^{0}\\,\\text{J}$",
-          "feedback": "Error: $100\\,\\mu\\text{F}$ was converted wrongly, to $10^{-5}\\,\\text{F}$ instead of $10^{-4}\\,\\text{F}$ (ten times too small). Then $W = \\tfrac{1}{2} \\cdot 10^{-5}\\,\\text{F} \\cdot (300\\,\\text{V})^2$, that is $0.45\\,\\text{J}$. Remember $1\\,\\mu\\text{F} = 10^{-6}\\,\\text{F}$, so $100\\,\\mu\\text{F} = 10^{-4}\\,\\text{F}$."
+          "feedback": "If you got $4.5\\,\\text{J}$, the calculation is right, but the factor $4.5$ is above $3$, so the order of magnitude is $10^{1}\\,\\text{J}$. If you got $0.45\\,\\text{J}$, you converted the capacitance wrongly: $100\\,\\mu\\text{F} = 10^{-4}\\,\\text{F}$."
         },
         {
           "text": "$10^{1}\\,\\text{J}$",

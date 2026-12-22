@@ -172,9 +172,9 @@ Vastusten virta ei muutu, koska nollakohta on vain valinta laskemista varten. Se
 **Järkevyys:** Miinusnavan potentiaali on $-9{,}0\,\text{V}$. Vastuksen $R_1$ jännite on $0 - (-3{,}0\,\text{V}) = 3{,}0\,\text{V}$. Vastuksen $R_2$ jännite on $$-3{,}0\,\text{V} - (-9{,}0\,\text{V}) = 6{,}0\,\text{V}$$. Ne vastaavat tuloja $100\,\Omega \cdot 0{,}030\,\text{A}$ ja $200\,\Omega \cdot 0{,}030\,\text{A}$.
 
 ## fy6-5-L3-04
-**Annettu:** $U_1 = 12\,\text{V}$, $U_2 = 9{,}0\,\text{V}$, $R_1 = 30\,\Omega$, $R_2 = 20\,\Omega$, $R_3 = 30\,\Omega$. Virrat $I_1$ ja $I_3$ kulkevat pisteeseen $P$ ja virta $I_2$ pisteestä $P$.
+**Annettu:** $U_1 = 12\,\text{V}$, $U_2 = 9{,}0\,\text{V}$, $R_1 = 30\,\Omega$, $R_2 = 20\,\Omega$, $R_3 = 30\,\Omega$. Virrat $I_1$ ja $I_3$ kulkevat pisteeseen $M$ ja virta $I_2$ pisteestä $M$.
 **Kysytty:** haaravirrat ja erityisesti virta $I_2$ ampeereina sekä energiataseen tarkistus
-**Periaate:** Haarautumispisteessä $P$ virtalaki antaa $I_1 + I_3 = I_2$. Vasen silmukka (lähde $U_1$, vastukset $R_1$ ja $R_2$) ja oikea silmukka (lähde $U_2$, vastukset $R_3$ ja $R_2$) kierretään virran suuntaan. Jännitelain mukaan potentiaalin muutosten summa on kummassakin silmukassa nolla. Kolme yhtälöä riittää kolmelle tuntemattomalle virralle.
+**Periaate:** Haarautumispisteessä $M$ virtalaki antaa $I_1 + I_3 = I_2$. Vasen silmukka (lähde $U_1$, vastukset $R_1$ ja $R_2$) ja oikea silmukka (lähde $U_2$, vastukset $R_3$ ja $R_2$) kierretään virran suuntaan. Jännitelain mukaan potentiaalin muutosten summa on kummassakin silmukassa nolla. Kolme yhtälöä riittää kolmelle tuntemattomalle virralle.
 
 Energiataseessa lähteiden tuottama teho muuttuu kokonaan vastusten sisäenergiaksi. Ideaalisissa lähteissä ja johtimissa ei häviä energiaa.
 **Kaava:** $$\begin{aligned} I_1 + I_3 &= I_2 \\ R_1 I_1 + R_2 I_2 &= U_1 \\ R_3 I_3 + R_2 I_2 &= U_2 \\ I_1 &= \dfrac{U_1 - R_2 I_2}{R_1} \\ I_3 &= \dfrac{U_2 - R_2 I_2}{R_3} \\ R_1 R_3 I_2 &= R_3 (U_1 - R_2 I_2) \\ &\quad + R_1 (U_2 - R_2 I_2) \\ D &= R_1 R_3 + R_2 R_3 + R_1 R_2 \\ I_2 D &= U_1 R_3 + U_2 R_1 \\ I_2 &= \dfrac{U_1 R_3 + U_2 R_1}{D} \\ P_\text{lähde} &= UI \\ P_\text{vastus} &= RI^2 \end{aligned}$$
@@ -185,7 +185,7 @@ Silloin $I_1 = \dfrac{12\,\text{V} - 6{,}0\,\text{V}}{30\,\Omega} = 0{,}20\,\tex
 
 Lähteiden teho on $12\,\text{V} \cdot 0{,}20\,\text{A} + 9{,}0\,\text{V} \cdot 0{,}10\,\text{A} = 2{,}4\,\text{W} + 0{,}9\,\text{W} = 3{,}3\,\text{W}$. Vastusten teho on $$\begin{aligned} &30\,\Omega \cdot (0{,}20\,\text{A})^2 \\ &+ 20\,\Omega \cdot (0{,}30\,\text{A})^2 \\ &+ 30\,\Omega \cdot (0{,}10\,\text{A})^2 \\ &= 1{,}2\,\text{W} + 1{,}8\,\text{W} + 0{,}3\,\text{W} \\ &= 3{,}3\,\text{W} \end{aligned}$$.
 **Vastaus:** $I_2 = 0{,}30\,\text{A}$. Vastauksessa on kaksi merkitsevää numeroa kuten annetuissa arvoissa. Muut haaravirrat ovat $I_1 = 0{,}20\,\text{A}$ ja $I_3 = 0{,}10\,\text{A}$. Lähteiden teho ja vastusten teho ovat molemmat $3{,}3\,\text{W}$, joten energiatase toteutuu.
-**Järkevyys:** Virtalaki toteutuu: $0{,}20\,\text{A} + 0{,}10\,\text{A} = 0{,}30\,\text{A}$. Pisteiden $P$ ja $Q$ välinen jännite on $R_2 I_2 = 6{,}0\,\text{V}$. Sama jännite saadaan myös kummankin lähteen puolelta: $$12\,\text{V} - 30\,\Omega \cdot 0{,}20\,\text{A} = 6{,}0\,\text{V}$$ ja $$\begin{aligned} &9{,}0\,\text{V} - 30\,\Omega \cdot 0{,}10\,\text{A} \\ &= 6{,}0\,\text{V} \end{aligned}$$. Kaikki virrat ovat positiivisia. Kumpikin lähde siis todella tuottaa virtaa pisteeseen $P$.
+**Järkevyys:** Virtalaki toteutuu: $0{,}20\,\text{A} + 0{,}10\,\text{A} = 0{,}30\,\text{A}$. Pisteiden $M$ ja $N$ välinen jännite on $R_2 I_2 = 6{,}0\,\text{V}$. Sama jännite saadaan myös kummankin lähteen puolelta: $$12\,\text{V} - 30\,\Omega \cdot 0{,}20\,\text{A} = 6{,}0\,\text{V}$$ ja $$\begin{aligned} &9{,}0\,\text{V} - 30\,\Omega \cdot 0{,}10\,\text{A} \\ &= 6{,}0\,\text{V} \end{aligned}$$. Kaikki virrat ovat positiivisia. Kumpikin lähde siis todella tuottaa virtaa pisteeseen $M$.
 
 ## fy6-5-L3-05
 **Annettu:** $U = 12\,\text{V}$, $R_1 = 100\,\Omega$, $R_2 = 100\,\Omega$. Kuorma $R_\text{k}$ on rinnan vastuksen $R_2$ kanssa. Miinusnapa on nollakohta. Lisäksi taulukon mittaukset.

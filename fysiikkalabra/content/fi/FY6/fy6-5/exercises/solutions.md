@@ -170,9 +170,9 @@
 **Järkevyys:** Miinusnavan potentiaali on $-9{,}0\,\text{V}$. Vastuksen $R_1$ jännite on $0 - (-3{,}0\,\text{V}) = 3{,}0\,\text{V}$ ja vastuksen $R_2$ jännite $$-3{,}0\,\text{V} - (-9{,}0\,\text{V}) = 6{,}0\,\text{V}$$, ja ne vastaavat tuloja $100\,\Omega \cdot 0{,}030\,\text{A}$ ja $200\,\Omega \cdot 0{,}030\,\text{A}$.
 
 ## fy6-5-L3-04
-**Annettu:** $U_1 = 12\,\text{V}$, $U_2 = 9{,}0\,\text{V}$, $R_1 = 30\,\Omega$, $R_2 = 20\,\Omega$, $R_3 = 30\,\Omega$; virrat $I_1$ ja $I_3$ pisteeseen $P$ ja $I_2$ pisteestä $P$
+**Annettu:** $U_1 = 12\,\text{V}$, $U_2 = 9{,}0\,\text{V}$, $R_1 = 30\,\Omega$, $R_2 = 20\,\Omega$, $R_3 = 30\,\Omega$; virrat $I_1$ ja $I_3$ pisteeseen $M$ ja $I_2$ pisteestä $M$
 **Kysytty:** haaravirrat ja erityisesti virta $I_2$ ampeereina sekä energiataseen tarkistus
-**Periaate:** Haarautumispisteessä $P$ virtalaki antaa $I_1 + I_3 = I_2$.
+**Periaate:** Haarautumispisteessä $M$ virtalaki antaa $I_1 + I_3 = I_2$.
 
 Vasen silmukka (lähde $U_1$, vastukset $R_1$ ja $R_2$) ja oikea silmukka (lähde $U_2$, vastukset $R_3$ ja $R_2$) kierretään virran suunnassa, ja jännitelain mukaan potentiaalin muutosten summa on kummassakin nolla.
 
@@ -187,7 +187,7 @@ Silloin $I_1 = \dfrac{12\,\text{V} - 6{,}0\,\text{V}}{30\,\Omega} = 0{,}20\,\tex
 
 Lähteiden teho on $12\,\text{V} \cdot 0{,}20\,\text{A} + 9{,}0\,\text{V} \cdot 0{,}10\,\text{A} = 2{,}4\,\text{W} + 0{,}9\,\text{W} = 3{,}3\,\text{W}$. Vastusten teho on $$\begin{aligned} &30\,\Omega \cdot (0{,}20\,\text{A})^2 \\ &+ 20\,\Omega \cdot (0{,}30\,\text{A})^2 \\ &+ 30\,\Omega \cdot (0{,}10\,\text{A})^2 \\ &= 1{,}2\,\text{W} + 1{,}8\,\text{W} + 0{,}3\,\text{W} \\ &= 3{,}3\,\text{W} \end{aligned}$$.
 **Vastaus:** $I_2 = 0{,}30\,\text{A}$, kaksi merkitsevää numeroa kuten annetuissa arvoissa. Muut haaravirrat ovat $I_1 = 0{,}20\,\text{A}$ ja $I_3 = 0{,}10\,\text{A}$, ja lähteiden ja vastusten teho on molemmat $3{,}3\,\text{W}$, joten energiatase toteutuu.
-**Järkevyys:** Virtalaki toteutuu: $0{,}20\,\text{A} + 0{,}10\,\text{A} = 0{,}30\,\text{A}$. Pisteiden $P$ ja $Q$ välinen jännite on $R_2 I_2 = 6{,}0\,\text{V}$, ja se saadaan myös kummankin lähteen puolelta: $$12\,\text{V} - 30\,\Omega \cdot 0{,}20\,\text{A} = 6{,}0\,\text{V}$$ ja $$\begin{aligned} &9{,}0\,\text{V} - 30\,\Omega \cdot 0{,}10\,\text{A} \\ &= 6{,}0\,\text{V} \end{aligned}$$. Kaikki virrat ovat positiivisia, joten kumpikin lähde todella tuottaa virtaa pisteeseen $P$.
+**Järkevyys:** Virtalaki toteutuu: $0{,}20\,\text{A} + 0{,}10\,\text{A} = 0{,}30\,\text{A}$. Pisteiden $M$ ja $N$ välinen jännite on $R_2 I_2 = 6{,}0\,\text{V}$, ja se saadaan myös kummankin lähteen puolelta: $$12\,\text{V} - 30\,\Omega \cdot 0{,}20\,\text{A} = 6{,}0\,\text{V}$$ ja $$\begin{aligned} &9{,}0\,\text{V} - 30\,\Omega \cdot 0{,}10\,\text{A} \\ &= 6{,}0\,\text{V} \end{aligned}$$. Kaikki virrat ovat positiivisia, joten kumpikin lähde todella tuottaa virtaa pisteeseen $M$.
 
 ## fy6-5-L3-05
 **Annettu:** $U = 12\,\text{V}$, $R_1 = 100\,\Omega$, $R_2 = 100\,\Omega$; kuorma $R_\text{k}$ rinnan vastuksen $R_2$ kanssa; miinusnapa on nollakohta; taulukon mittaukset

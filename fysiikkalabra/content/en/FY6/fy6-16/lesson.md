@@ -183,7 +183,7 @@ $20\,\text{kWh}$ must be stored in the battery. The efficiency is $0.90$ and the
 $t = \tfrac{W_\text{battery}}{\eta P}$. Substituting: $\tfrac{20\,\text{kWh}}{0.90 \cdot 5.0\,\text{kW}} \approx 4.4\,\text{h}$.
 ```
 
-This chapter assumes that the current and voltage of the charging equipment are in phase, that is, the power factor is approximately one. Then the power of a single-phase device is $P = UI$. In an evenly loaded three-phase system, where the device draws the same current from each phase conductor, the total power in this model is
+In this chapter the power of the charging equipment is calculated in the same way as with a direct voltage. Then the power of a single-phase device is $P = UI$. In an evenly loaded three-phase system, where the device draws the same current from each phase conductor, the total power in this model is
 ```latex
 P = 3UI
 ```

@@ -32,7 +32,7 @@ Teho on $P = UI$. Siis $P = 24\,\text{V} \cdot 2{,}0\,\text{A}$, joten $P = 48\,
 ```
 
 ### Joulen laki: miksi vastus lämpenee
-Vastuksessa sähkökenttä kiihdyttää vapaita elektroneja, mutta ne törmäilevät jatkuvasti metallin ioneihin (luku *Resistanssi ja Ohmin laki*). Törmäyksissä elektronien saama energia siirtyy ionien värähtelyyn: sähköenergia muuttuu vastuksen sisäenergiaksi, ja vastus lämpenee. Lämpimästä vastuksesta energiaa siirtyy lämpönä ympäristöön.
+Vastuksessa jännite panee vapaat elektronit liikkeelle, mutta ne törmäilevät jatkuvasti metallin ioneihin (luku *Resistanssi ja Ohmin laki*). Törmäyksissä elektronien saama energia siirtyy ionien värähtelyyn: sähköenergia muuttuu vastuksen sisäenergiaksi, ja vastus lämpenee. Lämpimästä vastuksesta energiaa siirtyy lämpönä ympäristöön.
 
 Kun tehon kaavaan sijoitetaan Ohmin laki $U = RI$, vastuksen tehoksi tulee $P = RI \cdot I = RI^2$. Tämä on **Joulen laki**: vastuksessa sisäenergiaksi muuttuva teho on verrannollinen resistanssiin ja virran neliöön. Kun virta samassa vastuksessa kaksinkertaistuu ja resistanssi pysyy samana, lämpenemisen teho nelinkertaistuu.
 

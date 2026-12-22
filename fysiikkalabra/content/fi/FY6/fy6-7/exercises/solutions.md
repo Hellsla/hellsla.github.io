@@ -21,7 +21,7 @@
 ## fy6-7-L1-03
 **Annettu:** nimellisteho $P = 1200\,\text{W}$, jännite $U = 230\,\text{V}$
 **Kysytty:** virta $I$ ampeereina
-**Periaate:** Sähköteho on jännite kertaa virta. Verkkojännite $230\,\text{V}$ on vaihtojännitteen tehollinen arvo, joten lämmittävän laitteen teho lasketaan sillä kuten tasajännitteellä.
+**Periaate:** Sähköteho on jännite kertaa virta. Verkkojännite $230\,\text{V}$ on vaihtojännitettä, ja lämmittävän laitteen teho lasketaan sillä kuten tasajännitteellä.
 **Kaava:** $P = UI$, josta $I = \dfrac{P}{U}$
 **Muunnokset:** Ei tarvita: $1\,\text{W} : 1\,\text{V} = 1\,\text{A}$.
 **Sijoitus:** $I = \dfrac{1200\,\text{W}}{230\,\text{V}} = 5{,}217\,\text{A}$

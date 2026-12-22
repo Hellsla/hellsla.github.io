@@ -100,7 +100,7 @@ missä $Q$ on varaus (Ah tai C), $I$ virta (A) ja $t$ aika (h tai s).
 
 Akkuun varastoitunut energia:
 ```kaavat
-sähkökentän tekemä työ :: W = U Q
+akun energia :: W = U Q
 ```
 missä $W$ on energia (Wh tai J), $U$ akun nimellisjännite (V) ja $Q$ akun kapasiteetti (Ah tai C).
 

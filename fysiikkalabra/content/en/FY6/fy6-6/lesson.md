@@ -32,7 +32,7 @@ The power is $P = UI$. So $P = 24\,\text{V} \cdot 2.0\,\text{A}$, so $P = 48\,\t
 ```
 
 ### Joule's law: why a resistor heats up
-In a resistor the electric field accelerates free electrons, but they keep colliding with the ions of the metal (chapter *Resistance and Ohm's law*). In the collisions the energy the electrons have gained is passed on to the vibrations of the ions: electrical energy is transformed into internal energy of the resistor, and the resistor warms up. From a warm resistor, energy is transferred as heat to the surroundings.
+In a resistor the voltage sets the free electrons in motion, but they keep colliding with the ions of the metal (chapter *Resistance and Ohm's law*). In the collisions the energy the electrons have gained is passed on to the vibrations of the ions: electrical energy is transformed into internal energy of the resistor, and the resistor warms up. From a warm resistor, energy is transferred as heat to the surroundings.
 
 When Ohm's law $U = RI$ is substituted into the formula for power, the power of the resistor becomes $P = RI \cdot I = RI^2$. This is **Joule's law**: the power transformed into internal energy in a resistor is proportional to the resistance and to the square of the current. When the current through the same resistor doubles and its resistance stays the same, the heating power becomes four times larger.
 

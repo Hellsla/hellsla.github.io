@@ -345,7 +345,7 @@
         },
         {
           "text": "$10^{-7}\\,\\text{N}$",
-          "feedback": "Correct: $F = k\\,\\dfrac{e^2}{r^2} \\approx 8.2 \\cdot 10^{-8}\\,\\text{N}$, which is of the order $10^{-7}\\,\\text{N}$.",
+          "feedback": "Correct: $F = k\\,\\dfrac{e^2}{r^2} \\approx 8.2 \\cdot 10^{-8}\\,\\text{N}$, which is of the order $10^{-7}\\,\\text{N}$. The factor $8.2$ is above $3$, so it is rounded up.",
           "correct": true
         },
         {

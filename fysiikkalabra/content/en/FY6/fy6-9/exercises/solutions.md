@@ -223,7 +223,7 @@ By the assumption of the task, the energy stored in the battery is the nominal v
 ## fy6-9-L2-09
 **Given:** nominal voltage $U = 36\,\text{V}$, capacity $Q = 14\,\text{Ah}$, charging power $P = 120\,\text{W}$; two charging instructions that the student has chosen from the source material they have read ([Tukes – Litiumioniakkujen turvallinen käyttäminen](https://tukes.fi/litiumioniakkujen-turvallinen-kayttaminen), in Finnish)
 **Find:** a) the energy of the battery $W$ in watt-hours and in joules; b) the shortest charging time $t$ in hours; c) why the real charging time is longer; d) the physical reason for two charging instructions
-**Principle:** The energy of the battery is the nominal voltage times the capacity, because the work done by the electric field is $W = UQ$ when the charge $Q$ moves across the voltage $U$.
+**Principle:** The energy of the battery is the nominal voltage times the capacity, because voltage tells the energy per unit charge: $W = UQ$.
 
 Power is energy per time, so at constant power $W = Pt$ (chapter *Electric power and the heating of a resistor*). When there are no losses, all the energy the charger gives is stored in the battery.
 

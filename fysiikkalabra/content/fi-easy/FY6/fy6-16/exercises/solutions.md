@@ -11,7 +11,7 @@
 ## fy6-16-L1-02
 **Annettu:** jännite $U = 230\,\text{V}$, latausvirta $I = 8{,}0\,\text{A}$
 **Kysytty:** verkosta otettu latausteho $P$ kilowatteina
-**Periaate:** Pistorasia käyttää yhtä vaihetta, joten teho on jännite kertaa virta. Niin lasketaan minkä tahansa yksivaiheisen laitteen teho. Verkkojännite $230\,\text{V}$ on vaihtojännitteen tehollinen arvo. Oletetaan, että latauslaitteen tehokerroin on likimain yksi. Silloin teho lasketaan samalla tavalla kuin tasajännitteellä.
+**Periaate:** Pistorasia käyttää yhtä vaihetta, joten teho on jännite kertaa virta. Niin lasketaan minkä tahansa yksivaiheisen laitteen teho. Verkkojännite $230\,\text{V}$ on vaihtojännitettä. Latauslaitteen teho lasketaan sillä samalla tavalla kuin tasajännitteellä.
 **Kaava:** $P = UI$
 **Muunnokset:** Tulos watteina muunnetaan kilowateiksi: $1\,\text{W} = 0{,}001\,\text{kW}$.
 **Sijoitus:** $P = 230\,\text{V} \cdot 8{,}0\,\text{A} = 1840\,\text{W} \approx 1{,}8\,\text{kW}$

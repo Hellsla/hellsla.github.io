@@ -162,9 +162,7 @@ The statement that the force stays unchanged is wrong, because the force depends
 
 The line is forced through the origin, because when $r \to \infty$, $1 : r^2 \to 0$ and by Coulomb's law $F \to 0$ too.
 
-The slope is not read from two points of a drawn line but is a least-squares fit through the origin: $s = \sum xy : \sum x^2$, where $x = 1 : r^2$ and $y = F$.
-
-The result is $s = 5.50 \cdot 10^{-6}\,\text{N} \cdot \text{m}^2$.
+The slope is read from a point of the fitted line far from the origin, for example $(2000\,\text{m}^{-2};\ 11.0\,\text{mN})$: $s = 11.0 \cdot 10^{-3}\,\text{N} : 2000\,\text{m}^{-2} = 5.5 \cdot 10^{-6}\,\text{N} \cdot \text{m}^2$. A fit through the origin with a calculator or a spreadsheet gives the same, $5.50 \cdot 10^{-6}\,\text{N} \cdot \text{m}^2$.
 **Formula:** $$\begin{aligned} F &= k q^2 \cdot \dfrac{1}{r^2} \\ s &= k q^2 \\ q &= \sqrt{\dfrac{s}{k}} \end{aligned}$$
 **Conversions:** Forces in newtons: $F = 13.6\,\text{mN} = 13.6 \cdot 10^{-3}\,\text{N}$ etc., and distances in metres: $r = 2.0\,\text{cm} = 0.020\,\text{m}$ etc.; finally $1\,\text{C} = 10^{9}\,\text{nC}$.
 **Substitution:** $q = \sqrt{\dfrac{5.50 \cdot 10^{-6}\,\text{N} \cdot \text{m}^2}{8.988 \cdot 10^{9}\,\tfrac{\text{N} \cdot \text{m}^2}{\text{C}^2}}} = \sqrt{6.12 \cdot 10^{-16}\,\text{C}^2} = 2.47 \cdot 10^{-8}\,\text{C} = 24.7\,\text{nC}$

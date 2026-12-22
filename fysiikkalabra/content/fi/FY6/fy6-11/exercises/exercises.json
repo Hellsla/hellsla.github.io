@@ -114,7 +114,7 @@
     {
       "id": "fy6-11-L1-09",
       "level": 1,
-      "text": "Kaksi metallilevyä on ilmassa $2{,}5\\,\\text{mm}$:n etäisyydellä toisistaan, ja niiden välillä on homogeeninen sähkökenttä. Hae ilman läpilyöntikestävyys MAFY-taulukosta (mafytaulukot.fi). Laske suurin jännite levyjen välillä ennen kuin ilmaan syntyy kipinä. Vastaa kilovoltteina.",
+      "text": "Kaksi metallilevyä on ilmassa $2{,}5\\,\\text{mm}$:n etäisyydellä toisistaan, ja niiden välillä on homogeeninen sähkökenttä. Ilma eristää vain tiettyyn sähkökentän voimakkuuteen asti: kun raja ylittyy, ilmaan syntyy kipinä. Rajaa kutsutaan läpilyöntikestävyydeksi. Hae ilman läpilyöntikestävyys MAFY-taulukosta (mafytaulukot.fi). Laske suurin jännite levyjen välillä ennen kuin ilmaan syntyy kipinä. Vastaa kilovoltteina.",
       "lookup": "MAFY",
       "answer": 7.5,
       "unit": "kV",

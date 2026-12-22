@@ -1,7 +1,7 @@
 ## fy6-15-L1-01
 **Given:** power $P = 1500\,\text{W}$, voltage $U = 230\,\text{V}$
 **Find:** the current $I$ in amperes
-**Principle:** Electric power is voltage times current. The mains voltage $230\,\text{V}$ is the rms value of the alternating voltage, so the power of a heating device is calculated with it as with a direct voltage.
+**Principle:** Electric power is voltage times current. The mains voltage $230\,\text{V}$ is an alternating voltage, and the power of a heating device is calculated with it as with a direct voltage.
 **Formula:** $P = UI$, so $I = \dfrac{P}{U}$
 **Conversions:** None needed: $1\,\text{W} : 1\,\text{V} = 1\,\text{A}$.
 **Substitution:** $I = \dfrac{1500\,\text{W}}{230\,\text{V}} = 6.522\,\text{A}$
@@ -211,9 +211,9 @@ The current $115\,\text{mA}$ is over twice the limit for the danger of ventricul
 **Reasonableness:** The largest allowed power of the circuit is $230\,\text{V} \cdot 16\,\text{A} = 3680\,\text{W}$. The steps $1000\,\text{W}$, $3000\,\text{W}$, $2000\,\text{W}$ and $3500\,\text{W}$ are below it, but $4000\,\text{W}$ is above, and $4000\,\text{W} : 230\,\text{V} \approx 17\,\text{A}$ is slightly over $16\,\text{A}$. The excess is short and small, so the fuse does not necessarily trip at once.
 
 ## fy6-15-L2-09
-**Given:** from the source material ([the notice of Tukes](https://tukes.fi/-/ala-kayta-pistorasiaan-kytkettavaa-aurinkopaneelia), in Finnish): the title of the notice, “Do not use a solar panel that plugs into a socket”; from the task the power $P = 800\,\text{W}$, the voltage $U = 230\,\text{V}$, a power factor of one, the rated current of the fuse $I_\text{s} = 16\,\text{A}$ and the fact that a web shop sells such panels
+**Given:** from the source material ([the notice of Tukes](https://tukes.fi/-/ala-kayta-pistorasiaan-kytkettavaa-aurinkopaneelia), in Finnish): the title of the notice, “Do not use a solar panel that plugs into a socket”; from the task the power $P = 800\,\text{W}$, the voltage $U = 230\,\text{V}$, the power calculated as for a direct voltage, the rated current of the fuse $I_\text{s} = 16\,\text{A}$ and the fact that a web shop sells such panels
 **Find:** a) the kind of system the notice warns about, the dangers it names and the direction of the energy transfer; b) the current $I$ in amperes that corresponds to the power; c) how an electric shock and overheating can arise and how large a current can flow in a part of the circuit wiring; d) an evaluation of the claim
-**Principle:** The mains voltage $230\,\text{V}$ is the effective value of the alternating voltage. When the power factor is one, the current and the voltage are in phase and the power is calculated with $P = UI$ as for a direct voltage.
+**Principle:** The mains voltage $230\,\text{V}$ is an alternating voltage. The power is calculated with $P = UI$ as for a direct voltage.
 
 The devices of a circuit are in parallel, so their currents add up in the circuit wiring. A fuse notices only the current that flows through the fuse itself.
 **Part a):** The notice is about solar panels that are connected with a plug to an ordinary socket; as its title says, it tells people not to use such a panel.
@@ -300,12 +300,10 @@ If the points $(P, \Delta T)$ lie on a straight line through the origin, $\Delta
 When no power is produced, the cord is at the temperature of the surroundings, so the line passes through the origin.
 **Reading the graph:** The points $(P, \Delta T)$ are $(6.4\,\text{W};\ 2.1\,\text{K})$, $(25.6\,\text{W};\ 7.6\,\text{K})$, $(57.6\,\text{W};\ 17.2\,\text{K})$ and $(102.4\,\text{W};\ 30.4\,\text{K})$. They lie almost on a straight line through the origin: the ratios $\Delta T : P$ are $0.33$; $0.30$; $0.30$ and $0.30\,\text{K/W}$ (the first differs, because a small rise in temperature can be read less accurately).
 
-The slope of the line fitted through the origin is $k = \dfrac{\sum P\,\Delta T}{\sum P^2}$.
+The slope is read from the fitted line, for example at the point $(100\,\text{W};\ 29.7\,\text{K})$: $k = 29.7\,\text{K} : 100\,\text{W} \approx 0.30\,\text{K/W}$. The calculator's fit gives $0.2974\,\text{K/W}$.
 **Formula:** $$\begin{aligned} P &= RI^2 \\ \Delta T &= kP \\ &= kRI^2 \\ I_\text{max}^2 &= \dfrac{\Delta T_\text{max}}{kR} \\ I_\text{max} &= \sqrt{\dfrac{\Delta T_\text{max}}{kR}} \end{aligned}$$
 **Conversions:** None needed: a rise in temperature is the same in kelvins and in degrees Celsius, and $1\,\text{K/W}$ comes directly from the units of the table.
-**Substitution:** $$\begin{aligned} \sum P\,\Delta T &= 6.4 \cdot 2.1 + 25.6 \cdot 7.6 \\ &+ 57.6 \cdot 17.2 \\ &+ 102.4 \cdot 30.4 \\ &= 4311.7 \end{aligned}$$ and $$\begin{aligned} \sum P^2 &= 6.4^2 + 25.6^2 + 57.6^2 \\ &+ 102.4^2 \\ &= 14\,499.8 \end{aligned}$$, so $k = \dfrac{4311.7}{14\,499.8}\,\dfrac{\text{K}}{\text{W}} = 0.2974\,\dfrac{\text{K}}{\text{W}}$.
-
-The current is $I_\text{max} = \sqrt{\dfrac{50\,\text{K}}{0.2974\,\text{K/W} \cdot 0.40\,\Omega}} = \sqrt{420.3\,\text{A}^2} = 20.50\,\text{A}$
+**Substitution:** The current is $I_\text{max} = \sqrt{\dfrac{50\,\text{K}}{0.2974\,\text{K/W} \cdot 0.40\,\Omega}} = \sqrt{420.3\,\text{A}^2} = 20.50\,\text{A}$
 **Answer:** $21\,\text{A}$, two significant figures like the limit $50\,\text{K}$ (part a: $k \approx 0.30\,\text{K/W}$). c) At a current of $16\,\text{A}$ the rise in temperature is $$\begin{aligned} \Delta T &= 0.2974 \cdot 0.40 \cdot 16^2\,\text{K} \\ &= 30\,\text{K} \end{aligned}$$, below the limit $50\,\text{K}$, and $16\,\text{A}$ is less than the about $21\,\text{A}$ that the cord allows, so a $16\,\text{A}$ fuse is suitable for this cord. At $25\,\text{A}$ the rise would be $0.2974 \cdot 0.40 \cdot 25^2\,\text{K} = 74\,\text{K}$, over the limit, so a $25\,\text{A}$ fuse would not protect the cord: the cord could become dangerously hot before the fuse trips.
 **Reasonableness:** Check: at a current of $20.5\,\text{A}$ the power is $0.40 \cdot 20.5^2\,\text{W} = 168\,\text{W}$ and the rise $0.2974 \cdot 168\,\text{K} = 50\,\text{K}$. The limit $20.5\,\text{A}$ lies outside the greatest measured current $16\,\text{A}$, so it is an extrapolation.
 

@@ -100,7 +100,7 @@ where $Q$ is the charge (Ah or C), $I$ is the current (A) and $t$ is the time (h
 
 The energy stored in a battery:
 ```kaavat
-work done by an electric field :: W = U Q
+battery energy :: W = U Q
 ```
 where $W$ is the energy (Wh or J), $U$ is the nominal voltage of the battery (V) and $Q$ is the capacity of the battery (Ah or C).
 

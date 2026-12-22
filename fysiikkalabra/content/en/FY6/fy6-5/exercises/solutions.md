@@ -190,9 +190,9 @@ When the zero point is the positive terminal, the potential of the wire between 
 **Reasonableness:** The potential of the negative terminal is $-9.0\,\text{V}$. The voltage of the resistor $R_1$ is $0 - (-3.0\,\text{V}) = 3.0\,\text{V}$ and the voltage of the resistor $R_2$ is $$-3.0\,\text{V} - (-9.0\,\text{V}) = 6.0\,\text{V}$$, and they correspond to the products $100\,\Omega \cdot 0.030\,\text{A}$ and $200\,\Omega \cdot 0.030\,\text{A}$.
 
 ## fy6-5-L3-04
-**Given:** $U_1 = 12\,\text{V}$, $U_2 = 9.0\,\text{V}$, $R_1 = 30\,\Omega$, $R_2 = 20\,\Omega$, $R_3 = 30\,\Omega$; currents $I_1$ and $I_3$ to the point $P$ and $I_2$ from the point $P$
+**Given:** $U_1 = 12\,\text{V}$, $U_2 = 9.0\,\text{V}$, $R_1 = 30\,\Omega$, $R_2 = 20\,\Omega$, $R_3 = 30\,\Omega$; currents $I_1$ and $I_3$ to the point $M$ and $I_2$ from the point $M$
 **Find:** the branch currents and especially the current $I_2$ in amperes, and the check with the energy balance
-**Principle:** At the junction $P$ the current law gives $I_1 + I_3 = I_2$. The left loop (source $U_1$, resistors $R_1$ and $R_2$) and the right loop (source $U_2$, resistors $R_3$ and $R_2$) are traversed in the direction of the current, and by the voltage law the sum of the changes of potential is zero in each.
+**Principle:** At the junction $M$ the current law gives $I_1 + I_3 = I_2$. The left loop (source $U_1$, resistors $R_1$ and $R_2$) and the right loop (source $U_2$, resistors $R_3$ and $R_2$) are traversed in the direction of the current, and by the voltage law the sum of the changes of potential is zero in each.
 
 Three equations are enough for three unknown currents. In the energy balance the power produced by the sources turns completely into internal energy of the resistors, because no energy is lost in ideal sources and wires.
 **Formula:** $$\begin{aligned} I_1 + I_3 &= I_2 \\ R_1 I_1 + R_2 I_2 &= U_1 \\ R_3 I_3 + R_2 I_2 &= U_2 \\ I_1 &= \dfrac{U_1 - R_2 I_2}{R_1} \\ I_3 &= \dfrac{U_2 - R_2 I_2}{R_3} \\ R_1 R_3 I_2 &= R_3 (U_1 - R_2 I_2) \\ &\quad + R_1 (U_2 - R_2 I_2) \\ D &= R_1 R_3 + R_2 R_3 + R_1 R_2 \\ I_2 D &= U_1 R_3 + U_2 R_1 \\ I_2 &= \dfrac{U_1 R_3 + U_2 R_1}{D} \\ P_\text{source} &= UI \\ P_\text{resistor} &= RI^2 \end{aligned}$$
@@ -203,9 +203,9 @@ Then $I_1 = \dfrac{12\,\text{V} - 6.0\,\text{V}}{30\,\Omega} = 0.20\,\text{A}$ a
 
 The power of the sources is $12\,\text{V} \cdot 0.20\,\text{A} + 9.0\,\text{V} \cdot 0.10\,\text{A} = 2.4\,\text{W} + 0.9\,\text{W} = 3.3\,\text{W}$. The power of the resistors is $$\begin{aligned} &30\,\Omega \cdot (0.20\,\text{A})^2 \\ &+ 20\,\Omega \cdot (0.30\,\text{A})^2 \\ &+ 30\,\Omega \cdot (0.10\,\text{A})^2 \\ &= 1.2\,\text{W} + 1.8\,\text{W} + 0.3\,\text{W} \\ &= 3.3\,\text{W} \end{aligned}$$.
 **Answer:** $I_2 = 0.30\,\text{A}$, two significant figures like the given values. The other branch currents are $I_1 = 0.20\,\text{A}$ and $I_3 = 0.10\,\text{A}$, and the power of the sources and the power of the resistors are both $3.3\,\text{W}$, so the energy balance holds.
-**Reasonableness:** The current law holds: $0.20\,\text{A} + 0.10\,\text{A} = 0.30\,\text{A}$. The voltage between the points $P$ and $Q$ is $R_2 I_2 = 6.0\,\text{V}$, and it is obtained also from the side of each source: $$12\,\text{V} - 30\,\Omega \cdot 0.20\,\text{A} = 6.0\,\text{V}$$ and $$\begin{aligned} &9.0\,\text{V} - 30\,\Omega \cdot 0.10\,\text{A} \\ &= 6.0\,\text{V} \end{aligned}$$.
+**Reasonableness:** The current law holds: $0.20\,\text{A} + 0.10\,\text{A} = 0.30\,\text{A}$. The voltage between the points $M$ and $N$ is $R_2 I_2 = 6.0\,\text{V}$, and it is obtained also from the side of each source: $$12\,\text{V} - 30\,\Omega \cdot 0.20\,\text{A} = 6.0\,\text{V}$$ and $$\begin{aligned} &9.0\,\text{V} - 30\,\Omega \cdot 0.10\,\text{A} \\ &= 6.0\,\text{V} \end{aligned}$$.
 
-All the currents are positive, so each source really does produce current to the point $P$.
+All the currents are positive, so each source really does produce current to the point $M$.
 
 ## fy6-5-L3-05
 **Given:** $U = 12\,\text{V}$, $R_1 = 100\,\Omega$, $R_2 = 100\,\Omega$; load $R_\text{L}$ in parallel with the resistor $R_2$; the negative terminal is the zero point; the measurements of the table

@@ -168,7 +168,7 @@
         },
         {
           "text": "$10^{16}$",
-          "feedback": "This corresponds to a current of $1.0\\,\\text{mA}$: then $Q = 0.0010\\,\\text{C}$ and $N = Q : e = 6.2\\cdot10^{15}$. The current is ten milliamperes, however, $10\\,\\text{mA} = 0.010\\,\\text{A}$, not $0.0010\\,\\text{A}$."
+          "feedback": "If you got $N = 6.2\\cdot10^{16}$, the calculation is right, but the factor $6.2$ is above $3$, so the order of magnitude is $10^{17}$. If you got $6.2\\cdot10^{15}$, you used a current of $1.0\\,\\text{mA}$: the current is $10\\,\\text{mA} = 0.010\\,\\text{A}$."
         },
         {
           "text": "$10^{17}$",
