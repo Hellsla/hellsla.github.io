@@ -996,6 +996,7 @@ details.fold[open]{padding-bottom:.1rem}
 @media print{.fold-status{display:none}}
 /* YO task index at the end of Testaa ja arvioi (work queue 47.4): one link per row, 44 px or more, the topic wraps and the link area does not */
 details.yo-fold{margin:1.25rem 0 0}
+@media (max-width:26rem){details.yo-fold>.fold-body{margin-inline:0}}   /* a phone: the heading and its rule start at the same edge as the hint and the rows (B 534); other folds keep the wider body */
 .yo-hint{margin:0 0 .6rem;font-size:1.0625rem;color:var(--ink-2)}
 .yo-list{list-style:none;margin:0 0 1rem;padding:0;display:grid;gap:.4rem}
 .yo-row{display:flex;align-items:center;justify-content:space-between;gap:.75rem;min-height:44px;padding:.5rem .7rem;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);text-decoration:none}
