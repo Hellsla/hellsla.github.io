@@ -165,7 +165,7 @@
       "level": 2,
       "text": "A shuttlecock whose mass is $5.10\\,\\text{g}$ is falling. At one moment the air resistance is $60.0\\,\\%$ of the weight of the shuttlecock. What is the acceleration of the shuttlecock at this moment?",
       "answer": 3.92,
-      "unit": "m/s^2",
+      "unit": "m/s²",
       "tolerance": 0.02,
       "fbd": "equations"
     },

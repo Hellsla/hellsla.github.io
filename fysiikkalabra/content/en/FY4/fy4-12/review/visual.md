@@ -1,18 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 15de5711b08a5820
+CONTENT-HASH: a42f78410165bff7
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] sim canvas, 390 and 360 px — the orange acceleration arrow of car A and the blue arrow of cyclist B sit over the vehicle's roof and head, so the arrow and the vehicle touch. Same as before the change and readable. Optionally lift the arrows a few pixels.
-- [Minor] extra-fy4-12-jalkeen-koko-360 — the ruler's tick numbers (0, 20, 40 …) touch the top edge of lane B. Nothing is clipped. Optionally add a few pixels of space under the ruler band.
-- [Minor] sim canvas — the glow under the lines is faint where A and B overlap, so the two lines are a little harder to tell apart at the meetings. The sharp markers and the dark meeting rings keep them distinguishable.
+- [Minor] sim case 5, 390 and 1280 px — the $\overline{a}$ and $\overline{v}$ arrows cross the taller bus's roof and windows. Both stay readable; lift the arrows or lower the bus a few pixels.
+- [Minor] sim lead under the panel — "Car A and cyclist B move on the same road" also shows in case 5, where the picture now has a bus and a runner. Say "Bodies A and B".
+- [Minor] for science: theory paragraph on the $(t,v)$ graph still says "When the one behind starts slower, the lead is greatest when the velocities are equal" without the condition the summary bullet now has.
 
 ## Checked
-- Extra states before and after at 390 and 1280 px: t2-kaynnissa (after 390), t3-kiihtyva (before and after 1280), t5-bussi (before and after 390, after 1280). I compared them for layout, arrows, ruler, graph and halos.
-- extra-fy4-12-jalkeen-koko-360: whole simulation with controls on a 360 px phone. Readout and slider label use the decimal point (10.0 m, 4.0 m/s, -2.0 m/s, 0.0 s) and are LaTeX-set. Controls, case select and closed boxes are intact, with no overflow.
-- fy4-12-sim-1280: opening state with the white graph card, the lanes and the legend.
-- Not opened: the other sim motion frames, the lesson figures and the rest of the page. The diff only touches sim.js, so I judged only the drawing. The velocity arrow stays blue and the acceleration arrow orange, and the label and position layout are unchanged.
+- exp-exp-3-390-1, sim-t50-390, stage-selita-390-4 and -5.
+- Case 5 in motion ($t = 2$ and $6.5\,\text{s}$, 390 and 1280 px, own Playwright captures of the built preview page): bus and runner recognisable, lanes, ruler, graph, meeting rings and legend intact, nothing clipped.
+- Summary bullet (closed box) judged from the diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

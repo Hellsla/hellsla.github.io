@@ -165,7 +165,7 @@
       "level": 2,
       "text": "Sulkapallo, jonka massa on $5{,}10\\,\\text{g}$, putoaa. Eräällä hetkellä ilmanvastus on $60{,}0\\,\\%$ pallon painosta. Kuinka suuri on pallon kiihtyvyys tällä hetkellä?",
       "answer": 3.92,
-      "unit": "m/s^2",
+      "unit": "m/s²",
       "tolerance": 0.02,
       "fbd": "equations"
     },

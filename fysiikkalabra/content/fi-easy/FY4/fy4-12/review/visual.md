@@ -1,18 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: cbaaf8d75aec5ff0
+CONTENT-HASH: 35b5947d6f55f737
 
 ## Blocking
 
 ## Polish
-- [Minor] sim canvas, case 5 (extra-jalkeen-t5-bussi-1280) — the orange acceleration arrow lies right on the car roof and nearly touches the blue arrow; same as before the change — if the arrows are ever moved, leave a few pixels more between them.
-- [Minor] sim, 360 px (extra-jalkeen-koko-360) — the cyclist and car are small (about 20 px) on a phone; they read, the arrows are clear — no change needed, only noted.
+- [Minor] sim case 5 (390 and 1280) — the runner's blue $\overline{v}$ arrow covers the top of the head — draw this arrow a few px higher.
+- [Minor] sim case 5 at 390 px — the runner's dark grey legs and brown body are faint on the dark road — lighter limb colours or a pale edge.
+- [Minor] sim case 5 — the orange $\overline{a}$ arrow lies over the bus windows; readable thanks to its white edge — could sit above the roof.
+- [Minor] sim lead text (fy4-12-exp-exp-3-390-1) — "Auto A ja pyöräilijä B …" stays under a picture of a bus and a runner — "Kaksi kappaletta, A ja B, liikkuvat samalla tiellä."
 
 ## Checked
-- Before and after at 390 and 1280 px: t2-kaynnissa, t3-kiihtyva, t5-bussi (before at 390 and 1280 for t2 and t5; after for all six).
-- extra-jalkeen-koko-360: whole simulation with controls on a 360 px phone, no clipping or overflow.
-- fy4-12-sim-1280, fy4-12-sim-t50-390 (motion frames).
-- Result: open ground fades into the page; kerb face, white-edged arrows and ruler markers are clearer than the old sky; the car has a lamp and the cyclist spoked wheels; graph on a white card on a phone; glow and halos at the present moment make the two lines and the meetings easy to tell apart. Velocity blue, acceleration orange kept; all labels are LaTeX (x (m), t (s), \overline{v}, \overline{a}); no position, label or text moved.
-- Text and the other figures were not changed; their earlier PASS stands.
+- sim-390, exp-exp-3-390-1 (case 5 set up).
+- Own canvas captures of preview/ (same sim.js), case 5 at t = 0, 2, 4, 6, 10 s, 390 and 1280 px: bus and runner readable, wheels and limbs turn, colours of v and a kept, nothing clipped.
+- Summary bullet opened in my own 390 px capture: fluent, fits.
+- Other figures and text unchanged.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

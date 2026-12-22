@@ -1,20 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 057780d17806f2d7
+CONTENT-HASH: b9122cfc5cd1551d
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] sim canvas, 390/360 px — the $\overline{v}$ label sits over the spruce line and the dashed start line (readable, a little busy); keep the label on the lighter sky or add a white halo.
-- [Minor] sim, snow road — the grey centre-line dashes on pale snow have low contrast; darken them slightly.
+- [Minor] theory figure 2 vs "Deceleration from friction" — the figure labels the friction $\overline{F}_\mu$, the text now $F_{\mu 0}$. The figure shows friction in general, so it is readable; a note for a later figure round.
 
 ## Checked
-- Delta (drawing only): extra-fy4-11-ennen/jalkeen-jarrutus, valmis-marka, tormays-jainen at 1280, jalkeen-luminen-390, jalkeen-tormays-jainen-390, jalkeen-koko-360, fy4-11-sim-t50-390.
-- Positions, labels, arrows, bars, ticks and graph axes are identical before and after; nothing moved, clipped or overlapped.
-- v blue, a orange (open heads, readable on the sky); the green/orange bars and graph areas are unchanged; the glow and ring at the present point of the graph stay distinct from the line.
-- English page: canvas, readout (13.9 m/s, 9.0 m/s^2, 0.00 s, 19.7 m) and the reaction-time select (1.0 s) all use the decimal point.
-- Controls at 360 px fit without overflow.
-- The rest of the page is unchanged from the previous round and was not re-opened.
+- theory-1280-1 to -4, stage-selita-390-5, open-tarkista-1280-2 and -3.
+- $\mu_0$, $F_{\mu 0}$ and $a=\mu_0 g$ render cleanly, subscripts legible, nothing clipped; $70.6\,\text{m}$ agrees between text and figure.
+- Transfer solution's reworded Reasonableness (own Playwright captures of the built preview page, 390 px): clear.
+- Summary bullet (closed box) judged from the diff.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

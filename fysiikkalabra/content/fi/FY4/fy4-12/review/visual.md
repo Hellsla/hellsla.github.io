@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: f4803935f76f20b9
+CONTENT-HASH: 2d551ec7ad09de85
 
 ## Blocking
 
 ## Polish
-- [Minor] sim canvas, case 5 at 390 px — the cyclist's velocity arrow (and the white edge) touches the helmet; the car's two arrows sit close above the roof. Unchanged from before, but the new white edge makes it a little busier. Optional: raise the arrows 2–3 px.
-- [Minor] sim canvas at 360 px (koko-360) — the car and cyclist are small; their new details (lamp, spokes, leg) are not visible there, only the silhouette. Harmless, no change needed.
+- [Minor] sim case 5, runner (B), 390 and 1280 px — the blue $\overline{v}$ arrow covers most of the runner's head — shorten the runner by about 6 px or lift the arrow in case 5.
+- [Minor] sim case 5, runner — dark legs on the dark road are faint, especially at 390 px — use lighter leg colours.
 
 ## Checked
-- extra-fy4-12-ennen-t2-kaynnissa-390 and jalkeen-t2-kaynnissa-390 (before and after): positions, labels, ruler and graph unchanged; white-edged arrows and markers read better; graph card on a phone clean.
-- jalkeen-t5-bussi-390: two meeting rings, glow and present-moment halo do not hide the lines or markers.
-- ennen-t3-kiihtyva-1280 and jalkeen-t3-kiihtyva-1280: arrows sharp, colours kept (v blue, a orange), ruler numbers clear on the pale band, lane kerb face, car lamp, spoked wheels, pedalling leg.
-- jalkeen-koko-360: whole simulation with controls, no clipping or overflow, readout and legend intact.
-- Delta covers only sim.js drawing; lesson text, figures and formulas unchanged (not re-reviewed).
+- Case 5 rendered at t = 4 s from the built preview with local Chromium (no packet capture shows case 5), 390 and 1280 px, plus 3x zooms: bus and runner recognisable and match "juoksija ja bussi"; arrow colours, ruler, graph, readout and controls intact, nothing clipped.
+- Cases 1–4 use the unchanged car and cyclist code.
+- Tiivistelmä wording change read in the diff (closed box); the Finnish is correct.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 5 · accessibility 5
