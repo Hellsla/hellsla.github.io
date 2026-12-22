@@ -6,7 +6,7 @@ Always: the stems and symbols, the synonym table, the ranking on a small made-up
 index made from the real sources in the three languages (`haku.source_index`: no build needed), the size budget and the link check on
 a made-up site (the check must find a missing page, a missing anchor and a stage the page does not have). When `site` (default `site`,
 then `preview`) holds `haku/<kieli>.json`, also: the built index passes `haku.check` (every link of it leads to a page and an anchor that
-are there) and the golden cases whose pages are in it."""
+are there) and the golden cases whose pages are in it, among them those marked "built", which run only here."""
 import gzip, json, pathlib, sys, tempfile
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import haku
@@ -117,7 +117,7 @@ def run_cases(idxs, label, skip_missing):
     ran = skipped = 0
     for c in GOLD:
         idx = idxs.get(c["lang"])
-        if idx is None: continue
+        if idx is None or (c.get("built") and not skip_missing): continue   # "built": its rows are only in the built index (FY9 units)
         hrefs = {r["h"].split("#")[0] for r in idx["r"]}
         wanted = ([c["first"]] if "first" in c else []) + [h.split("#")[0] for h in c.get("in_top", [])] + c.get("needs", [])
         if skip_missing and any(w not in hrefs for w in wanted): skipped += 1; continue
