@@ -142,4 +142,171 @@
   }
 
   window.flHaku = { stem: stem, queryTerms: queryTerms, search: search, plain: plain };
+
+  /* ---- the interface: a combobox over a grid (a row is a result, its cells the result and its actions) ---- */
+  var script = document.currentScript;
+  var loading = null, katexWait = null;
+
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text !== undefined) e.textContent = text;
+    return e;
+  }
+
+  function loadScript(src) {
+    return new Promise(function (ok, no) { var s = el("script"); s.src = src; s.onload = ok; s.onerror = no; document.head.appendChild(s); });
+  }
+
+  /* KaTeX only when a result has a formula; it is the site's own copy, beside this script */
+  function katex() {
+    if (window.katex) return Promise.resolve();
+    if (!katexWait) {
+      var base = new URL("vendor/katex/", script.src).href;
+      var l = el("link"); l.rel = "stylesheet"; l.href = base + "katex.min.css"; document.head.appendChild(l);
+      katexWait = loadScript(base + "katex.min.js").catch(function (e) { katexWait = null; throw e; });
+    }
+    return katexWait;
+  }
+
+  /* a title with inline LaTeX: the words as text, each formula in its own span that KaTeX fills when it has loaded */
+  function mathText(parent, text) {
+    String(text).split(/\$([^$]*)\$/).forEach(function (part, i) {
+      if (!part) return;
+      if (i % 2) { var m = el("span", "haku-tex", part); m.dataset.tex = part; parent.appendChild(m); }
+      else parent.appendChild(document.createTextNode(part));
+    });
+  }
+
+  function render(box) {
+    var list = box.querySelectorAll(".haku-tex:not(.haku-done)");
+    if (!list.length) return;
+    katex().then(function () {
+      list.forEach(function (m) { window.katex.render(m.dataset.tex, m, { throwOnError: false }); m.classList.add("haku-done"); });
+    }).catch(function () { /* the source stays readable */ });
+  }
+
+  var made = 0;
+  function start(root) {
+    var t = JSON.parse(root.dataset.haku);
+    var input = root.querySelector("input"), grid = root.querySelector("[role=grid]"), status = root.querySelector("[role=status]");
+    var note = el("p", "haku-none"); note.hidden = true; root.appendChild(note);
+    var index = null, rows = [], at = [-1, 0], closed = false, id = ++made;
+
+    function load() {
+      if (index) return Promise.resolve(index);
+      if (!loading) loading = fetch(t.index).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+        .catch(function (e) { loading = null; throw e; });
+      return loading.then(function (i) { index = i; return i; });
+    }
+
+    function select(row, cell) {
+      var old = grid.querySelector("[aria-selected=true]");
+      if (old) old.removeAttribute("aria-selected");
+      at = [row, cell];
+      if (row < 0) { input.removeAttribute("aria-activedescendant"); return; }
+      var c = rows[row][cell];
+      c.setAttribute("aria-selected", "true");
+      input.setAttribute("aria-activedescendant", c.id);
+      c.scrollIntoView({ block: "nearest" });
+    }
+
+    function open(on) {
+      grid.hidden = !on;
+      input.setAttribute("aria-expanded", on ? "true" : "false");
+      if (!on) select(-1, 0);
+    }
+
+    function say(text, shown) {
+      note.textContent = shown ? text : "";
+      note.hidden = !shown;
+      status.textContent = shown ? "" : text;
+    }
+
+    function cellFor(href, cls) {
+      var c = el("span", "haku-cell"); c.setAttribute("role", "gridcell"); c.id = "haku-" + id + "-" + (++made);
+      var a = el("a", cls); a.href = href; c.appendChild(a);
+      return c;
+    }
+
+    function resultRow(r) {
+      var row = el("div", "haku-row"); row.setAttribute("role", "row");
+      var main = cellFor(r.h, "haku-hit"), a = main.firstChild;
+      if (r.c) { a.appendChild(el("span", "haku-mod", r.c)); a.appendChild(document.createTextNode(" ")); }
+      mathText(a, r.n);
+      if (r.x) { var f = el("span", "haku-tex haku-formula", r.x); f.dataset.tex = r.x; a.appendChild(f); }
+      row.appendChild(main);
+      var cells = [main];
+      (r.v || []).forEach(function (s) {
+        var c = cellFor(r.h.split("#")[0] + "#" + s, "haku-act");
+        c.firstChild.textContent = index.st[s] || s;
+        row.appendChild(c); cells.push(c);
+      });
+      return { el: row, cells: cells };
+    }
+
+    function show() {
+      var q = input.value;
+      if (!q.trim()) { grid.textContent = ""; rows = []; open(false); say("", false); return; }
+      var hits = search(index, q, 20).map(function (x) { return x[1]; });
+      var groups = [], by = {};
+      hits.forEach(function (r) { if (!by[r.t]) { by[r.t] = []; groups.push(r.t); } by[r.t].push(r); });
+      grid.textContent = ""; rows = []; select(-1, 0);
+      groups.forEach(function (k) {
+        var g = el("div", "haku-group"); g.setAttribute("role", "rowgroup"); g.setAttribute("aria-label", t.types[k]);
+        var h = el("div", "haku-g", t.types[k]); h.setAttribute("aria-hidden", "true"); g.appendChild(h);
+        by[k].forEach(function (r) { var row = resultRow(r); g.appendChild(row.el); rows.push(row.cells); });
+        grid.appendChild(g);
+      });
+      open(hits.length > 0 && !closed);
+      if (hits.length) say((hits.length === 1 ? t.one : t.other).replace("%n", hits.length), false);
+      else say(t.none, true);
+      render(grid);
+    }
+
+    function update() {
+      closed = false;
+      load().then(show).catch(function () { open(false); say(t.fail, true); });
+    }
+
+    input.addEventListener("focus", function () { load().catch(function () { /* said when a word is typed */ }); });
+    input.addEventListener("input", update);
+    input.addEventListener("keydown", function (e) {
+      var isOpen = !grid.hidden && rows.length;
+      if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+        e.preventDefault();
+        if (!rows.length || !index) return;
+        if (grid.hidden) { closed = false; open(true); return; }
+        var next = at[0] + (e.key === "ArrowDown" ? 1 : -1);
+        if (next >= rows.length) next = 0;
+        select(next < 0 ? -1 : next, 0);
+      } else if ((e.key === "ArrowRight" || e.key === "ArrowLeft") && isOpen && at[0] >= 0) {
+        e.preventDefault();
+        var c = at[1] + (e.key === "ArrowRight" ? 1 : -1);
+        if (c >= 0 && c < rows[at[0]].length) select(at[0], c);
+      } else if (e.key === "Enter" && isOpen) {
+        e.preventDefault();
+        rows[Math.max(at[0], 0)][at[1]].firstChild.click();
+      } else if (e.key === "Escape") {
+        e.preventDefault();
+        if (!grid.hidden || !note.hidden) { closed = true; open(false); say("", false); }
+        else { input.value = ""; update(); }
+      }
+    });
+    root.hidden = false;
+    if (root.hasAttribute("data-focus")) input.focus();
+  }
+
+  if (typeof document !== "undefined") {
+    document.querySelectorAll(".haku[data-haku]").forEach(start);
+    document.addEventListener("keydown", function (e) {
+      if (e.key !== "/" || e.ctrlKey || e.metaKey || e.altKey || e.defaultPrevented) return;
+      var t = e.target;
+      if (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT|MATH-FIELD)$/.test(t.tagName)) return;
+      var field = document.querySelector(".haku input"), link = document.querySelector("a.nav-search");
+      if (!field && !link) return;
+      e.preventDefault();
+      if (field) field.focus(); else location.href = link.href;
+    });
+  }
 })();

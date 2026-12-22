@@ -3466,6 +3466,23 @@
     "count": "Showing {{n}}",
     "none": "Nothing matches these choices"
   },
+  "haku": {
+    "title": "Search",
+    "placeholder": "Search a topic, concept or formula…",
+    "results": "Search results",
+    "none": "No results",
+    "one": "%n result",
+    "other": "%n results",
+    "fail": "The search could not be loaded.",
+    "modules": "Modules",
+    "chapters": "Chapters",
+    "concepts": "Concepts",
+    "pages": "Pages",
+    "formulas": "Formulas",
+    "cards": "Käsitetakomo",
+    "yo": "Matriculation revision",
+    "shortcuts": "Quick links"
+  },
   "kaavat": {
     "title": "Formula index",
     "lead": "The formulas named in the chapters, by module, with the names of the MAFY tables. A link opens the chapter that presents the formula.",
