@@ -677,6 +677,11 @@
       ]
     },
     {
+      "type": "lokirivi",
+      "id": "log-row",
+      "text": "Measurement results for your entry: your cooling graph and your claim."
+    },
+    {
       "type": "lista",
       "id": "errors",
       "title": "Go further (optional): sources of error",
@@ -1146,6 +1151,7 @@
         "read",
         "claim",
         "sol-claim",
+        "log-row",
         "errors"
       ]
     },
