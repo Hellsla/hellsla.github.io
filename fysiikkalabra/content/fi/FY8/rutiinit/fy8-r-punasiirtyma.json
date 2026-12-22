@@ -16,8 +16,8 @@
     "**Kaava.** $\\begin{aligned}v&=cz\\\\[4pt]v&=H_0\\,d\\\\[4pt]d&=\\dfrac{cz}{H_0}\\end{aligned}$",
     "**Muunnokset.** Ei tarvita: nopeus on kilometreinä sekunnissa ja $H_0$ yksikössä $\\tfrac{\\text{km/s}}{\\text{Mpc}}$, joten etäisyys tulee megaparsekeina.",
     "**Sijoitus.** $\\begin{aligned}d&=\\dfrac{2{,}998\\cdot10^{5}\\,\\text{km/s}\\cdot{{z}} }{72{,}0\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}}\\end{aligned}$",
-    "**Vastaus.** $d\\approx{{a}}\\,\\text{Mpc}$. Punasiirtymässä on kolme merkitsevää numeroa ja kuvasta luetut arvot ovat tarkkoja, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Punasiirtymä on alle $0{,}1$, joten $v=cz$ pätee. Etäisyys on kuvan alueella, alle $300\\,\\text{Mpc}$."
+    "**Vastaus.** $d\\approx{{a}}\\,\\text{Mpc}$. Punasiirtymässä on kolme merkitsevää numeroa ja kuvasta luetut arvot ovat tarkkoja, joten vastauksessa on kolme merkitsevää numeroa.",
+    "**Järkevyys.** Punasiirtymä on alle $0{,}1$, joten $v=cz$ pätee likimain. Etäisyys on kuvan alueella, alle $300\\,\\text{Mpc}$."
    ]
   }
  },

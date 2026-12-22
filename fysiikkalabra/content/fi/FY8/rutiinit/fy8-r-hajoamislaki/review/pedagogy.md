@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 374411e4212eb435
+CONTENT-HASH: 05cb0c630a5c1f5e
 
 ## Blocking
 
@@ -7,10 +7,9 @@ None.
 
 ## Polish
 
-- Graph: T = 110 min lies halfway between the 20 min gridlines. A reading of 108 min puts a correct method over the 2 % tolerance at long times (about 4 % at 3 half-lives). The solution could read the exact gridline point 120 MBq at 220 min (two half-lives), or the figure could add a 110 min line.
 - aktiivisuus has no message for a linear-decrease slip, although aika has one.
-- The answer step ends "vastauksessa on 3" / "the answer has 3" without "merkitsevää numeroa" / "significant figures" (all three languages).
+- "110 min" is counted as three significant figures in the answer step; a student who reads the final zero of an integer as uncertain may count two. "110 min is treated as three significant figures" or an exact value would avoid the question (all three languages).
 
 ## Checked
 
-Checklist part 9: skill, situation and question, graph at 360 px, solution steps, error messages against the packet's slips, alt text, fi, en, fi-easy. Both variants train one skill (decay law forwards and solved for t). Messages name the slip and the rule without the value. Captures show aktiivisuus only (fi, fi-easy); aika judged from the texts.
+Delta review of the changed texts only (fi, en, fi-easy). The half-life is now given in every situation and in "given"; A0 = 480 MBq is still read from the graph, and the alt text still gives it. Giving T1/2 removes the earlier risk of a 110 min graph reading breaking the tolerance. "Three significant figures" is written out in both variants. Graph and error messages unchanged.

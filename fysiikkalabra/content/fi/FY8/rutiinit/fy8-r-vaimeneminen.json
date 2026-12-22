@@ -16,7 +16,7 @@
     "**Kaava.** $I=I_0\\left(\\tfrac{1}{2}\\right)^{d/d_{1/2}}$",
     "**Muunnokset.** Ei tarvita: $d$ ja $d_{1/2}$ ovat molemmat millimetreinä, joten niiden suhde on paljas luku.",
     "**Sijoitus.** $\\begin{aligned}I&=800\\,\\text{min}^{-1}\\\\&\\quad\\cdot\\left(\\tfrac{1}{2}\\right)^{ {{d}}\\,\\text{mm}/12\\,\\text{mm}}\\end{aligned}$",
-    "**Vastaus.** $I\\approx{{a}}\\,\\text{min}^{-1}$ eli pulssia minuutissa. Paksuudessa on kolme merkitsevää numeroa ja kuvasta luetut arvot ovat tarkkoja, joten vastauksessa on {{sn}}.",
+    "**Vastaus.** $I\\approx{{a}}\\,\\text{min}^{-1}$ eli pulssia minuutissa. Paksuudessa on kolme merkitsevää numeroa ja kuvasta luetut arvot ovat tarkkoja, joten vastauksessa on kolme merkitsevää numeroa.",
     "**Järkevyys.** Paksuus on suurempi kuin $d_{1/2}=12\\,\\text{mm}$, joten pulssitaajuuden pitää olla alle $400\\,\\text{min}^{-1}$."
    ]
   },
@@ -34,13 +34,13 @@
     "**Kaava.** $\\begin{aligned}I&=I_0\\left(\\tfrac{1}{2}\\right)^{d/d_{1/2}}\\\\[4pt]\\ln\\dfrac{I_0}{I}&=\\dfrac{d}{d_{1/2}}\\ln 2\\\\[4pt]d&=d_{1/2}\\,\\dfrac{\\ln(I_0/I)}{\\ln 2}\\end{aligned}$",
     "**Muunnokset.** Prosentti on sadasosa, joten $I/I_0={{p}}/100$ ja $I_0/I=100/ {{p}}$.",
     "**Sijoitus.** $d=12\\,\\text{mm}\\cdot\\dfrac{\\ln(100/ {{p}})}{\\ln 2}$",
-    "**Vastaus.** $d\\approx{{a}}\\,\\text{mm}$. Osuudessa on kolme merkitsevää numeroa ja kuvasta luetut arvot ovat tarkkoja, joten vastauksessa on {{sn}}.",
+    "**Vastaus.** $d\\approx{{a}}\\,\\text{mm}$. Osuudessa on kolme merkitsevää numeroa ja kuvasta luetut arvot ovat tarkkoja, joten vastauksessa on kolme merkitsevää numeroa.",
     "**Järkevyys.** Alle puolet säteilystä pääsee läpi, joten paksuuden pitää olla yli $12\\,\\text{mm}$."
    ]
   }
  },
  "virheet": {
-  "taa-jako": "Jaoit alkuarvon puoliintumispaksuuksien määrän kaksinkertaisella luvulla. Puolittuminen toistuu, joten määrä on eksponenttina: $\\left(\\tfrac{1}{2}\\right)^{d/d_{1/2}}$.",
+  "taa-jako": "Puolittuminen toistuu: jokainen puoliintumispaksuus puolittaa säteilyn uudelleen. Siksi määrä $d/d_{1/2}$ on eksponenttina eikä jakajana.",
   "taa-e": "Käytit potenssissa lukua $e$ ja eksponenttina $-d/d_{1/2}$. Puoliintumispaksuudella kantaluku on $\\tfrac{1}{2}$. Jos käytät lukua $e$, eksponentissa on myös $\\ln 2$.",
   "pak-lineaarinen": "Oletit, että jokainen millimetri poistaa saman määrän säteilyä. Jokainen yhtä paksu kerros poistaa saman osuuden, joten tarvitaan logaritmi.",
   "pak-ln2": "Unohdit jakaa luvulla $\\ln 2$. Yhtälöstä $\\ln(I_0/I)=(d/d_{1/2})\\ln 2$ saadaan $d=d_{1/2}\\ln(I_0/I)/\\ln 2$."

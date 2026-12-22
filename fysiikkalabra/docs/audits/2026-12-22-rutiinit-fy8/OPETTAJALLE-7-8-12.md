@@ -2,24 +2,22 @@
 
 Erillinen luonnos generaattorin PR:n #1826 päällä (tarvitsee `exp`- ja `Mpc`-lisäykset). Jokaisesta pohjasta on yksi valmis esimerkkitehtävä, vastaus ja kuva. Kaikki tekstit suomeksi: [TEKSTIT-7-8-12.md](TEKSTIT-7-8-12.md).
 
-## Avoimet kysymykset
+## Päätökset (B 674)
 
-| # | Kysymys | Suositus |
-|---|---|---|
-| 1 | Kuvasta luettuja arvoja käsitellään tarkkoina, joten vastauksessa on kolme merkitsevää numeroa (luku itse käyttää puoliintumispaksuudelle kahta). Käykö? | Kyllä. |
-| 2 | Hajoamislaissa puoliintumisaika 110 min osuu kuvan ruutuviivojen väliin. Jos lukee 108 min, oikea menetelmä voi jäädä yli 2 %:n. Muutetaanko ratkaisu lukemaan piste 120 MBq kohdalla 220 min, tai annetaanko puoliintumisaika tekstissä? | Puoliintumisaika tekstiin. |
-| 3 | Virhepalautteet poikkeavat aiheluettelosta (hajoamislaki): lineaarista vähenemistä ei voi mallintaa variantissa, jossa lasketaan aktiivisuus. Käykö? | Kyllä. |
-| 4 | Pienet viimeistelyt: vastauksessa ”on 3” ilman sanoja ”merkitsevää numeroa”; vaimenemisen yksi virhepalaute on raskas; fi-easy ei selitä sanaa ”etääntymisnopeus”; punasiirtymän Järkevyys ”v = cz pätee likimain”. Korjataanko? | Seuraavassa kierroksessa. |
+1. Kuvasta luetut arvot ovat tarkkoja, vastauksessa kolme merkitsevää numeroa: kyllä.
+2. Fluori-18:n puoliintumisaika annetaan tehtävän tekstissä, ja kuvasta luetaan $A_0$: tehty.
+3. Hajoamislaissa ei mallinneta lineaarista vähenemistä, kun kysytään aktiivisuutta: kyllä.
+4. Viimeistelyt (”kolme merkitsevää numeroa”, kevyempi vaimenemispalaute, etääntymisnopeuden selitys, ”pätee likimain”): tehty.
 
-Osa arvoista puuttuu arvonnasta, koska tyypillinen virhe osuisi liian lähelle oikeaa vastausta (esimerkiksi paksuus noin 20–27 mm).
+Jäljelle jäänyt pieni huomio: fi-easy-hajoamislain Periaate voisi sanoa ”hajoaa samassa ajassa yhtä todennäköisesti”. Osa arvoista puuttuu arvonnasta, koska tyypillinen virhe osuisi liian lähelle oikeaa vastausta.
 
 ## Katselmoinnit
 
-Tiede ja pedagogiikka: kaikki kolme PASS (kierros 1). Ulkoasu: hajoamislaki ja punasiirtymä PASS, vaimeneminen PASS toisella kierroksella (kuvan pystyakselin suure lisätty). Katsottu 360 px:llä; muita leveyksiä ei ole tarkistettu näillä kolmella.
+Tiede, pedagogiikka ja ulkoasu: kaikki kolme PASS, myös B 674:n muutosten jälkeen (delta). Asettelu: `check_layout.py` 360–1920 px ennen näitä tekstimuutoksia OK; muutosten jälkeen katsottu 360 px:llä.
 
 ## 10. Hajoamislaki (`fy8-r-hajoamislaki`)
 
-**Tehtävä.** Potilas odottaa PET-kuvausta, ja hänelle varatussa ruiskussa on fluori-18:lla merkittyä merkkiainetta (FDG). Kuvassa on ruiskun aktiivisuus $A$ ajan $t$ funktiona, kun $t=0$ on täyttöhetki. Käsittele kuvasta luettuja arvoja tarkkoina. Täytöstä on kulunut $120\,\text{min}$. Mikä on ruiskun aktiivisuus silloin?
+**Tehtävä.** Potilas odottaa PET-kuvausta, ja hänelle varatussa ruiskussa on fluori-18:lla merkittyä merkkiainetta (FDG). Kuvassa on ruiskun aktiivisuus $A$ ajan $t$ funktiona, kun $t=0$ on täyttöhetki. Fluori-18:n puoliintumisaika on $110\,\text{min}$. Käsittele kuvasta luettuja arvoja tarkkoina. Täytöstä on kulunut $120\,\text{min}$. Mikä on ruiskun aktiivisuus silloin?
 
 ![Tehtävän kuva](../../../assets/pics/fy8/rutiini-fdg.png)
 

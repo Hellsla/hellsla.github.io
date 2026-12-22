@@ -9,9 +9,9 @@ Paikkamerkit `{{…}}` ovat arvottavia lukuja (`{{a}}` on vastaus, `{{sn}}` merk
 
 **Tilanteet**
 
-- *ruisku*: PET-kuvausta varten täytetyssä ruiskussa on fluori-18:lla merkittyä merkkiainetta (FDG). Kuvassa on ruiskun aktiivisuus $A$ ajan $t$ funktiona, kun $t=0$ on täyttöhetki. Käsittele kuvasta luettuja arvoja tarkkoina. Täytöstä on kulunut $ {{t}}\,\text{min}$.
-- *odotus*: Potilas odottaa PET-kuvausta, ja hänelle varatussa ruiskussa on fluori-18:lla merkittyä merkkiainetta (FDG). Kuvassa on ruiskun aktiivisuus $A$ ajan $t$ funktiona, kun $t=0$ on täyttöhetki. Käsittele kuvasta luettuja arvoja tarkkoina. Täytöstä on kulunut $ {{t}}\,\text{min}$.
-- *kuvaus*: Sairaalan isotooppiosastolla täytetään ruisku fluori-18:lla merkityllä merkkiaineella (FDG). Kuvassa on ruiskun aktiivisuus $A$ ajan $t$ funktiona, kun $t=0$ on täyttöhetki. Käsittele kuvasta luettuja arvoja tarkkoina. Täytöstä on kulunut $ {{t}}\,\text{min}$.
+- *ruisku*: PET-kuvausta varten täytetyssä ruiskussa on fluori-18:lla merkittyä merkkiainetta (FDG). Kuvassa on ruiskun aktiivisuus $A$ ajan $t$ funktiona, kun $t=0$ on täyttöhetki. Fluori-18:n puoliintumisaika on $110\,\text{min}$. Käsittele kuvasta luettuja arvoja tarkkoina. Täytöstä on kulunut $ {{t}}\,\text{min}$.
+- *odotus*: Potilas odottaa PET-kuvausta, ja hänelle varatussa ruiskussa on fluori-18:lla merkittyä merkkiainetta (FDG). Kuvassa on ruiskun aktiivisuus $A$ ajan $t$ funktiona, kun $t=0$ on täyttöhetki. Fluori-18:n puoliintumisaika on $110\,\text{min}$. Käsittele kuvasta luettuja arvoja tarkkoina. Täytöstä on kulunut $ {{t}}\,\text{min}$.
+- *kuvaus*: Sairaalan isotooppiosastolla täytetään ruisku fluori-18:lla merkityllä merkkiaineella (FDG). Kuvassa on ruiskun aktiivisuus $A$ ajan $t$ funktiona, kun $t=0$ on täyttöhetki. Fluori-18:n puoliintumisaika on $110\,\text{min}$. Käsittele kuvasta luettuja arvoja tarkkoina. Täytöstä on kulunut $ {{t}}\,\text{min}$.
 
 ![](../../../assets/pics/fy8/rutiini-fdg.png)
 
@@ -21,23 +21,23 @@ Kuvan vaihtoehtoteksti: Kuvaaja: FDG-ruiskun aktiivisuus A (MBq) ajan t (min) fu
 
 **Ratkaisu**
 
-1. **Annettu ja kysytty.** Annettu: $t={{t}}\,\text{min}$ ja kuvaaja. Kysytty: aktiivisuus $A$ yksikössä $\text{MBq}$.
-2. **Periaate.** Jokaisella fluori-18-ytimellä on sama hajoamistodennäköisyys aikayksikössä. Siksi aktiivisuus puolittuu aina samassa ajassa, puoliintumisajassa $T_{1/2}$. **Kuvaajan lukeminen:** käyrä alkaa arvosta $A_0=480\,\text{MBq}$. Puolet siitä, $240\,\text{MBq}$, saavutetaan kohdassa $110\,\text{min}$, joten $T_{1/2}=110\,\text{min}$.
+1. **Annettu ja kysytty.** Annettu: $t={{t}}\,\text{min}$, $T_{1/2}=110\,\text{min}$ ja kuvaaja. Kysytty: aktiivisuus $A$ yksikössä $\text{MBq}$.
+2. **Periaate.** Jokaisella fluori-18-ytimellä on sama hajoamistodennäköisyys aikayksikössä. Siksi aktiivisuus puolittuu aina samassa ajassa, puoliintumisajassa $T_{1/2}$. **Kuvaajan lukeminen:** käyrä alkaa arvosta $A_0=480\,\text{MBq}$.
 3. **Kaava.** $A=A_0\left(\tfrac{1}{2}\right)^{t/T_{1/2}}$
 4. **Muunnokset.** Ei tarvita: $t$ ja $T_{1/2}$ ovat molemmat minuutteina, joten suhde $t/T_{1/2}$ on paljas luku.
 5. **Sijoitus.** $\begin{aligned}A&=480\,\text{MBq}\\&\quad\cdot\left(\tfrac{1}{2}\right)^{ {{t}}\,\text{min}/110\,\text{min}}\end{aligned}$
-6. **Vastaus.** $A\approx{{a}}\,\text{MBq}$. Ajassa on kolme merkitsevää numeroa ja kuvasta luetut arvot ovat tarkkoja, joten vastauksessa on {{sn}}.
+6. **Vastaus.** $A\approx{{a}}\,\text{MBq}$. Ajassa ja puoliintumisajassa on kolme merkitsevää numeroa ja kuvasta luettu arvo on tarkka, joten vastauksessa on kolme merkitsevää numeroa.
 7. **Järkevyys.** Aikaa on kulunut yli yksi puoliintumisaika, joten aktiivisuuden pitää olla alle $240\,\text{MBq}$. Tuloksen voi tarkistaa kuvasta kohdassa $t={{t}}\,\text{min}$.
 
-**Esimerkkiarvonta** (odotus): Potilas odottaa PET-kuvausta, ja hänelle varatussa ruiskussa on fluori-18:lla merkittyä merkkiainetta (FDG). Kuvassa on ruiskun aktiivisuus $A$ ajan $t$ funktiona, kun $t=0$ on täyttöhetki. Käsittele kuvasta luettuja arvoja tarkkoina. Täytöstä on kulunut $ 264\,\text{min}$. **Vastaus: 90,9 MBq**
+**Esimerkkiarvonta** (odotus): Potilas odottaa PET-kuvausta, ja hänelle varatussa ruiskussa on fluori-18:lla merkittyä merkkiainetta (FDG). Kuvassa on ruiskun aktiivisuus $A$ ajan $t$ funktiona, kun $t=0$ on täyttöhetki. Fluori-18:n puoliintumisaika on $110\,\text{min}$. Käsittele kuvasta luettuja arvoja tarkkoina. Täytöstä on kulunut $ 264\,\text{min}$. **Vastaus: 90,9 MBq**
 
 ### `aika`
 
 **Tilanteet**
 
-- *ruisku*: PET-kuvausta varten täytetyssä ruiskussa on fluori-18:lla merkittyä merkkiainetta (FDG). Kuvassa on ruiskun aktiivisuus $A$ ajan $t$ funktiona, kun $t=0$ on täyttöhetki. Käsittele kuvasta luettuja arvoja tarkkoina. Ruiskun aktiivisuus on pudonnut arvoon $A={{A}}\,\text{MBq}$.
-- *odotus*: Potilas odottaa PET-kuvausta, ja hänelle varatussa ruiskussa on fluori-18:lla merkittyä merkkiainetta (FDG). Kuvassa on ruiskun aktiivisuus $A$ ajan $t$ funktiona, kun $t=0$ on täyttöhetki. Käsittele kuvasta luettuja arvoja tarkkoina. Ruiskun aktiivisuus on pudonnut arvoon $A={{A}}\,\text{MBq}$.
-- *kuvaus*: Sairaalan isotooppiosastolla täytetään ruisku fluori-18:lla merkityllä merkkiaineella (FDG). Kuvassa on ruiskun aktiivisuus $A$ ajan $t$ funktiona, kun $t=0$ on täyttöhetki. Käsittele kuvasta luettuja arvoja tarkkoina. Ruiskun aktiivisuus on pudonnut arvoon $A={{A}}\,\text{MBq}$.
+- *ruisku*: PET-kuvausta varten täytetyssä ruiskussa on fluori-18:lla merkittyä merkkiainetta (FDG). Kuvassa on ruiskun aktiivisuus $A$ ajan $t$ funktiona, kun $t=0$ on täyttöhetki. Fluori-18:n puoliintumisaika on $110\,\text{min}$. Käsittele kuvasta luettuja arvoja tarkkoina. Ruiskun aktiivisuus on pudonnut arvoon $A={{A}}\,\text{MBq}$.
+- *odotus*: Potilas odottaa PET-kuvausta, ja hänelle varatussa ruiskussa on fluori-18:lla merkittyä merkkiainetta (FDG). Kuvassa on ruiskun aktiivisuus $A$ ajan $t$ funktiona, kun $t=0$ on täyttöhetki. Fluori-18:n puoliintumisaika on $110\,\text{min}$. Käsittele kuvasta luettuja arvoja tarkkoina. Ruiskun aktiivisuus on pudonnut arvoon $A={{A}}\,\text{MBq}$.
+- *kuvaus*: Sairaalan isotooppiosastolla täytetään ruisku fluori-18:lla merkityllä merkkiaineella (FDG). Kuvassa on ruiskun aktiivisuus $A$ ajan $t$ funktiona, kun $t=0$ on täyttöhetki. Fluori-18:n puoliintumisaika on $110\,\text{min}$. Käsittele kuvasta luettuja arvoja tarkkoina. Ruiskun aktiivisuus on pudonnut arvoon $A={{A}}\,\text{MBq}$.
 
 ![](../../../assets/pics/fy8/rutiini-fdg.png)
 
@@ -47,15 +47,15 @@ Kuvan vaihtoehtoteksti: Kuvaaja: FDG-ruiskun aktiivisuus A (MBq) ajan t (min) fu
 
 **Ratkaisu**
 
-1. **Annettu ja kysytty.** Annettu: $A={{A}}\,\text{MBq}$ ja kuvaaja. Kysytty: kulunut aika $t$ yksikössä $\text{min}$.
-2. **Periaate.** Aktiivisuus puolittuu aina yhdessä puoliintumisajassa $T_{1/2}$. Aika saadaan hajoamislaista logaritmin avulla. **Kuvaajan lukeminen:** käyrä alkaa arvosta $A_0=480\,\text{MBq}$. Puolet siitä, $240\,\text{MBq}$, saavutetaan kohdassa $110\,\text{min}$, joten $T_{1/2}=110\,\text{min}$.
+1. **Annettu ja kysytty.** Annettu: $A={{A}}\,\text{MBq}$, $T_{1/2}=110\,\text{min}$ ja kuvaaja. Kysytty: kulunut aika $t$ yksikössä $\text{min}$.
+2. **Periaate.** Aktiivisuus puolittuu aina yhdessä puoliintumisajassa $T_{1/2}$. Aika saadaan hajoamislaista logaritmin avulla. **Kuvaajan lukeminen:** käyrä alkaa arvosta $A_0=480\,\text{MBq}$.
 3. **Kaava.** $\begin{aligned}A&=A_0\left(\tfrac{1}{2}\right)^{t/T_{1/2}}\\[4pt]\ln\dfrac{A_0}{A}&=\dfrac{t}{T_{1/2}}\ln 2\\[4pt]t&=T_{1/2}\,\dfrac{\ln(A_0/A)}{\ln 2}\end{aligned}$
 4. **Muunnokset.** Ei tarvita: $T_{1/2}$ on minuutteina ja suhde $A_0/A$ on paljas luku.
 5. **Sijoitus.** $t=110\,\text{min}\cdot\dfrac{\ln\dfrac{480\,\text{MBq}}{ {{A}}\,\text{MBq}}}{\ln 2}$
-6. **Vastaus.** $t\approx{{a}}\,\text{min}$. Aktiivisuudessa on kolme merkitsevää numeroa ja kuvasta luetut arvot ovat tarkkoja, joten vastauksessa on {{sn}}.
+6. **Vastaus.** $t\approx{{a}}\,\text{min}$. Aktiivisuudessa ja puoliintumisajassa on kolme merkitsevää numeroa ja kuvasta luettu arvo on tarkka, joten vastauksessa on kolme merkitsevää numeroa.
 7. **Järkevyys.** Aktiivisuus on alle puolet alkuarvosta, joten aikaa on pitänyt kulua yli $110\,\text{min}$. Tuloksen voi tarkistaa kuvasta.
 
-**Esimerkkiarvonta** (odotus): Potilas odottaa PET-kuvausta, ja hänelle varatussa ruiskussa on fluori-18:lla merkittyä merkkiainetta (FDG). Kuvassa on ruiskun aktiivisuus $A$ ajan $t$ funktiona, kun $t=0$ on täyttöhetki. Käsittele kuvasta luettuja arvoja tarkkoina. Ruiskun aktiivisuus on pudonnut arvoon $A=87,3\,\text{MBq}$. **Vastaus: 270 min**
+**Esimerkkiarvonta** (odotus): Potilas odottaa PET-kuvausta, ja hänelle varatussa ruiskussa on fluori-18:lla merkittyä merkkiainetta (FDG). Kuvassa on ruiskun aktiivisuus $A$ ajan $t$ funktiona, kun $t=0$ on täyttöhetki. Fluori-18:n puoliintumisaika on $110\,\text{min}$. Käsittele kuvasta luettuja arvoja tarkkoina. Ruiskun aktiivisuus on pudonnut arvoon $A=87,3\,\text{MBq}$. **Vastaus: 270 min**
 
 ### Virhepalautteet
 
@@ -88,7 +88,7 @@ Kuvan vaihtoehtoteksti: Kuvaaja: gammasäteilyn nettopulssitaajuus (pulssia/min)
 3. **Kaava.** $I=I_0\left(\tfrac{1}{2}\right)^{d/d_{1/2}}$
 4. **Muunnokset.** Ei tarvita: $d$ ja $d_{1/2}$ ovat molemmat millimetreinä, joten niiden suhde on paljas luku.
 5. **Sijoitus.** $\begin{aligned}I&=800\,\text{min}^{-1}\\&\quad\cdot\left(\tfrac{1}{2}\right)^{ {{d}}\,\text{mm}/12\,\text{mm}}\end{aligned}$
-6. **Vastaus.** $I\approx{{a}}\,\text{min}^{-1}$ eli pulssia minuutissa. Paksuudessa on kolme merkitsevää numeroa ja kuvasta luetut arvot ovat tarkkoja, joten vastauksessa on {{sn}}.
+6. **Vastaus.** $I\approx{{a}}\,\text{min}^{-1}$ eli pulssia minuutissa. Paksuudessa on kolme merkitsevää numeroa ja kuvasta luetut arvot ovat tarkkoja, joten vastauksessa on kolme merkitsevää numeroa.
 7. **Järkevyys.** Paksuus on suurempi kuin $d_{1/2}=12\,\text{mm}$, joten pulssitaajuuden pitää olla alle $400\,\text{min}^{-1}$.
 
 **Esimerkkiarvonta** (koulu): Fysiikan työssä opiskelija lisää gammalähteen ja GM-putken väliin tuntemattoman aineen levyjä. Kuvassa on nettopulssitaajuus, josta taustasäteily on vähennetty, levyjen kokonaispaksuuden $d$ funktiona. Käsittele kuvasta luettuja arvoja tarkkoina. Levyjen kokonaispaksuus on $d=34,5\,\text{mm}$. Vastauksen yksikkö $\text{min}^{-1}$ tarkoittaa pulsseja minuutissa. **Vastaus: 109 min^-1**
@@ -114,14 +114,14 @@ Kuvan vaihtoehtoteksti: Kuvaaja: gammasäteilyn nettopulssitaajuus (pulssia/min)
 3. **Kaava.** $\begin{aligned}I&=I_0\left(\tfrac{1}{2}\right)^{d/d_{1/2}}\\[4pt]\ln\dfrac{I_0}{I}&=\dfrac{d}{d_{1/2}}\ln 2\\[4pt]d&=d_{1/2}\,\dfrac{\ln(I_0/I)}{\ln 2}\end{aligned}$
 4. **Muunnokset.** Prosentti on sadasosa, joten $I/I_0={{p}}/100$ ja $I_0/I=100/ {{p}}$.
 5. **Sijoitus.** $d=12\,\text{mm}\cdot\dfrac{\ln(100/ {{p}})}{\ln 2}$
-6. **Vastaus.** $d\approx{{a}}\,\text{mm}$. Osuudessa on kolme merkitsevää numeroa ja kuvasta luetut arvot ovat tarkkoja, joten vastauksessa on {{sn}}.
+6. **Vastaus.** $d\approx{{a}}\,\text{mm}$. Osuudessa on kolme merkitsevää numeroa ja kuvasta luetut arvot ovat tarkkoja, joten vastauksessa on kolme merkitsevää numeroa.
 7. **Järkevyys.** Alle puolet säteilystä pääsee läpi, joten paksuuden pitää olla yli $12\,\text{mm}$.
 
 **Esimerkkiarvonta** (koulu): Fysiikan työssä opiskelija lisää gammalähteen ja GM-putken väliin tuntemattoman aineen levyjä. Kuvassa on nettopulssitaajuus, josta taustasäteily on vähennetty, levyjen kokonaispaksuuden $d$ funktiona. Käsittele kuvasta luettuja arvoja tarkkoina. Nettopulssitaajuudesta halutaan jäävän $ 8,09\,\%$ alkuperäisestä. **Vastaus: 43,5 mm**
 
 ### Virhepalautteet
 
-- `taa-jako`: Jaoit alkuarvon puoliintumispaksuuksien määrän kaksinkertaisella luvulla. Puolittuminen toistuu, joten määrä on eksponenttina: $\left(\tfrac{1}{2}\right)^{d/d_{1/2}}$.
+- `taa-jako`: Puolittuminen toistuu: jokainen puoliintumispaksuus puolittaa säteilyn uudelleen. Siksi määrä $d/d_{1/2}$ on eksponenttina eikä jakajana.
 - `taa-e`: Käytit potenssissa lukua $e$ ja eksponenttina $-d/d_{1/2}$. Puoliintumispaksuudella kantaluku on $\tfrac{1}{2}$. Jos käytät lukua $e$, eksponentissa on myös $\ln 2$.
 - `pak-lineaarinen`: Oletit, että jokainen millimetri poistaa saman määrän säteilyä. Jokainen yhtä paksu kerros poistaa saman osuuden, joten tarvitaan logaritmi.
 - `pak-ln2`: Unohdit jakaa luvulla $\ln 2$. Yhtälöstä $\ln(I_0/I)=(d/d_{1/2})\ln 2$ saadaan $d=d_{1/2}\ln(I_0/I)/\ln 2$.
@@ -150,8 +150,8 @@ Kuvan vaihtoehtoteksti: Kuvaaja: yhdeksän galaksin etääntymisnopeus v (km/s) 
 3. **Kaava.** $\begin{aligned}v&=cz\\[4pt]v&=H_0\,d\\[4pt]d&=\dfrac{cz}{H_0}\end{aligned}$
 4. **Muunnokset.** Ei tarvita: nopeus on kilometreinä sekunnissa ja $H_0$ yksikössä $\tfrac{\text{km/s}}{\text{Mpc}}$, joten etäisyys tulee megaparsekeina.
 5. **Sijoitus.** $\begin{aligned}d&=\dfrac{2{,}998\cdot10^{5}\,\text{km/s}\cdot{{z}} }{72{,}0\,\tfrac{\text{km/s}}{\text{Mpc}}}\end{aligned}$
-6. **Vastaus.** $d\approx{{a}}\,\text{Mpc}$. Punasiirtymässä on kolme merkitsevää numeroa ja kuvasta luetut arvot ovat tarkkoja, joten vastauksessa on {{sn}}.
-7. **Järkevyys.** Punasiirtymä on alle $0{,}1$, joten $v=cz$ pätee. Etäisyys on kuvan alueella, alle $300\,\text{Mpc}$.
+6. **Vastaus.** $d\approx{{a}}\,\text{Mpc}$. Punasiirtymässä on kolme merkitsevää numeroa ja kuvasta luetut arvot ovat tarkkoja, joten vastauksessa on kolme merkitsevää numeroa.
+7. **Järkevyys.** Punasiirtymä on alle $0{,}1$, joten $v=cz$ pätee likimain. Etäisyys on kuvan alueella, alle $300\,\text{Mpc}$.
 
 **Esimerkkiarvonta** (kartoitus): Taivaan kartoituksessa löytyy galaksi, jonka punasiirtymä on $z=0,0335$. Kuvassa on yhdeksän galaksin etääntymisnopeus $v$ etäisyyden $d$ funktiona ja pisteisiin sovitettu suora. Valon nopeus on $c=2{,}998\cdot10^{5}\,\text{km/s}$. Käsittele kuvasta luettuja arvoja tarkkoina. **Vastaus: 139 Mpc**
 

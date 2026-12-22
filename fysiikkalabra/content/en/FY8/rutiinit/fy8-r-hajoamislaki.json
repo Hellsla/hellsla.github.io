@@ -4,37 +4,37 @@
  "variantit": {
   "aktiivisuus": {
    "tilanne": {
-    "ruisku": "A syringe filled for a PET scan contains a tracer labelled with fluorine-18 (FDG). The figure shows the activity $A$ of the syringe against time $t$, where $t=0$ is the moment of filling. Treat the values read from the figure as exact. The time since filling is $ {{t}}\\,\\text{min}$.",
-    "odotus": "A patient is waiting for a PET scan, and the syringe prepared for them contains a tracer labelled with fluorine-18 (FDG). The figure shows the activity $A$ of the syringe against time $t$, where $t=0$ is the moment of filling. Treat the values read from the figure as exact. The time since filling is $ {{t}}\\,\\text{min}$.",
-    "kuvaus": "In a hospital's isotope department, a syringe is filled with a tracer labelled with fluorine-18 (FDG). The figure shows the activity $A$ of the syringe against time $t$, where $t=0$ is the moment of filling. Treat the values read from the figure as exact. The time since filling is $ {{t}}\\,\\text{min}$."
+    "ruisku": "A syringe filled for a PET scan contains a tracer labelled with fluorine-18 (FDG). The figure shows the activity $A$ of the syringe against time $t$, where $t=0$ is the moment of filling. The half-life of fluorine-18 is $110\\,\\text{min}$. Treat the values read from the figure as exact. The time since filling is $ {{t}}\\,\\text{min}$.",
+    "odotus": "A patient is waiting for a PET scan, and the syringe prepared for them contains a tracer labelled with fluorine-18 (FDG). The figure shows the activity $A$ of the syringe against time $t$, where $t=0$ is the moment of filling. The half-life of fluorine-18 is $110\\,\\text{min}$. Treat the values read from the figure as exact. The time since filling is $ {{t}}\\,\\text{min}$.",
+    "kuvaus": "In a hospital's isotope department, a syringe is filled with a tracer labelled with fluorine-18 (FDG). The figure shows the activity $A$ of the syringe against time $t$, where $t=0$ is the moment of filling. The half-life of fluorine-18 is $110\\,\\text{min}$. Treat the values read from the figure as exact. The time since filling is $ {{t}}\\,\\text{min}$."
    },
    "kysymys": "What is the activity of the syringe at that moment?",
    "kuva_alt": "Graph: the activity A (MBq) of an FDG syringe against time t (min). The curve falls less and less steeply. It starts at 480 MBq, is at 240 MBq at 110 min, 120 MBq at 220 min and 60 MBq at 330 min.",
    "ratkaisu": [
-    "**Given and asked.** Given: $t={{t}}\\,\\text{min}$ and the graph. Asked: the activity $A$ in $\\text{MBq}$.",
-    "**Principle.** Every fluorine-18 nucleus has the same probability of decaying per unit of time. The activity therefore always halves in the same time, the half-life $T_{1/2}$. **Reading the graph:** the curve starts at $A_0=480\\,\\text{MBq}$. Half of that, $240\\,\\text{MBq}$, is reached at $110\\,\\text{min}$, so $T_{1/2}=110\\,\\text{min}$.",
+    "**Given and asked.** Given: $t={{t}}\\,\\text{min}$, $T_{1/2}=110\\,\\text{min}$ and the graph. Asked: the activity $A$ in $\\text{MBq}$.",
+    "**Principle.** Every fluorine-18 nucleus has the same probability of decaying per unit of time. The activity therefore always halves in the same time, the half-life $T_{1/2}$. **Reading the graph:** the curve starts at $A_0=480\\,\\text{MBq}$.",
     "**Formula.** $A=A_0\\left(\\tfrac{1}{2}\\right)^{t/T_{1/2}}$",
     "**Conversions.** None are needed: $t$ and $T_{1/2}$ are both in minutes, so the ratio $t/T_{1/2}$ is a plain number.",
     "**Substitution.** $\\begin{aligned}A&=480\\,\\text{MBq}\\\\&\\quad\\cdot\\left(\\tfrac{1}{2}\\right)^{ {{t}}\\,\\text{min}/110\\,\\text{min}}\\end{aligned}$",
-    "**Answer.** $A\\approx{{a}}\\,\\text{MBq}$. The time has three significant figures and the values read from the figure are exact, so the answer has {{sn}}.",
+    "**Answer.** $A\\approx{{a}}\\,\\text{MBq}$. The time and the half-life have three significant figures and the value read from the figure is exact, so the answer has three significant figures.",
     "**Reasonableness.** More than one half-life has passed, so the activity must be below $240\\,\\text{MBq}$. The result can be checked in the figure at $t={{t}}\\,\\text{min}$."
    ]
   },
   "aika": {
    "tilanne": {
-    "ruisku": "A syringe filled for a PET scan contains a tracer labelled with fluorine-18 (FDG). The figure shows the activity $A$ of the syringe against time $t$, where $t=0$ is the moment of filling. Treat the values read from the figure as exact. The activity of the syringe has fallen to $A={{A}}\\,\\text{MBq}$.",
-    "odotus": "A patient is waiting for a PET scan, and the syringe prepared for them contains a tracer labelled with fluorine-18 (FDG). The figure shows the activity $A$ of the syringe against time $t$, where $t=0$ is the moment of filling. Treat the values read from the figure as exact. The activity of the syringe has fallen to $A={{A}}\\,\\text{MBq}$.",
-    "kuvaus": "In a hospital's isotope department, a syringe is filled with a tracer labelled with fluorine-18 (FDG). The figure shows the activity $A$ of the syringe against time $t$, where $t=0$ is the moment of filling. Treat the values read from the figure as exact. The activity of the syringe has fallen to $A={{A}}\\,\\text{MBq}$."
+    "ruisku": "A syringe filled for a PET scan contains a tracer labelled with fluorine-18 (FDG). The figure shows the activity $A$ of the syringe against time $t$, where $t=0$ is the moment of filling. The half-life of fluorine-18 is $110\\,\\text{min}$. Treat the values read from the figure as exact. The activity of the syringe has fallen to $A={{A}}\\,\\text{MBq}$.",
+    "odotus": "A patient is waiting for a PET scan, and the syringe prepared for them contains a tracer labelled with fluorine-18 (FDG). The figure shows the activity $A$ of the syringe against time $t$, where $t=0$ is the moment of filling. The half-life of fluorine-18 is $110\\,\\text{min}$. Treat the values read from the figure as exact. The activity of the syringe has fallen to $A={{A}}\\,\\text{MBq}$.",
+    "kuvaus": "In a hospital's isotope department, a syringe is filled with a tracer labelled with fluorine-18 (FDG). The figure shows the activity $A$ of the syringe against time $t$, where $t=0$ is the moment of filling. The half-life of fluorine-18 is $110\\,\\text{min}$. Treat the values read from the figure as exact. The activity of the syringe has fallen to $A={{A}}\\,\\text{MBq}$."
    },
    "kysymys": "How many minutes have passed since filling?",
    "kuva_alt": "Graph: the activity A (MBq) of an FDG syringe against time t (min). The curve falls less and less steeply. It starts at 480 MBq, is at 240 MBq at 110 min, 120 MBq at 220 min and 60 MBq at 330 min.",
    "ratkaisu": [
-    "**Given and asked.** Given: $A={{A}}\\,\\text{MBq}$ and the graph. Asked: the elapsed time $t$ in $\\text{min}$.",
-    "**Principle.** The activity always halves in one half-life $T_{1/2}$. The time follows from the decay law with a logarithm. **Reading the graph:** the curve starts at $A_0=480\\,\\text{MBq}$. Half of that, $240\\,\\text{MBq}$, is reached at $110\\,\\text{min}$, so $T_{1/2}=110\\,\\text{min}$.",
+    "**Given and asked.** Given: $A={{A}}\\,\\text{MBq}$, $T_{1/2}=110\\,\\text{min}$ and the graph. Asked: the elapsed time $t$ in $\\text{min}$.",
+    "**Principle.** The activity always halves in one half-life $T_{1/2}$. The time follows from the decay law with a logarithm. **Reading the graph:** the curve starts at $A_0=480\\,\\text{MBq}$.",
     "**Formula.** $\\begin{aligned}A&=A_0\\left(\\tfrac{1}{2}\\right)^{t/T_{1/2}}\\\\[4pt]\\ln\\dfrac{A_0}{A}&=\\dfrac{t}{T_{1/2}}\\ln 2\\\\[4pt]t&=T_{1/2}\\,\\dfrac{\\ln(A_0/A)}{\\ln 2}\\end{aligned}$",
     "**Conversions.** None are needed: $T_{1/2}$ is in minutes and the ratio $A_0/A$ is a plain number.",
     "**Substitution.** $t=110\\,\\text{min}\\cdot\\dfrac{\\ln\\dfrac{480\\,\\text{MBq}}{ {{A}}\\,\\text{MBq}}}{\\ln 2}$",
-    "**Answer.** $t\\approx{{a}}\\,\\text{min}$. The activity has three significant figures and the values read from the figure are exact, so the answer has {{sn}}.",
+    "**Answer.** $t\\approx{{a}}\\,\\text{min}$. The activity and the half-life have three significant figures and the value read from the figure is exact, so the answer has three significant figures.",
     "**Reasonableness.** The activity is below half of the initial value, so more than $110\\,\\text{min}$ must have passed. The result can be checked in the figure."
    ]
   }

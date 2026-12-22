@@ -16,7 +16,7 @@
     "**Formula.** $I=I_0\\left(\\tfrac{1}{2}\\right)^{d/d_{1/2}}$",
     "**Conversions.** None are needed: $d$ and $d_{1/2}$ are both in millimetres, so their ratio is a plain number.",
     "**Substitution.** $\\begin{aligned}I&=800\\,\\text{min}^{-1}\\\\&\\quad\\cdot\\left(\\tfrac{1}{2}\\right)^{ {{d}}\\,\\text{mm}/12\\,\\text{mm}}\\end{aligned}$",
-    "**Answer.** $I\\approx{{a}}\\,\\text{min}^{-1}$, that is, pulses per minute. The thickness has three significant figures and the values read from the figure are exact, so the answer has {{sn}}.",
+    "**Answer.** $I\\approx{{a}}\\,\\text{min}^{-1}$, that is, pulses per minute. The thickness has three significant figures and the values read from the figure are exact, so the answer has three significant figures.",
     "**Reasonableness.** The thickness is larger than $d_{1/2}=12\\,\\text{mm}$, so the count rate must be below $400\\,\\text{min}^{-1}$."
    ]
   },
@@ -34,13 +34,13 @@
     "**Formula.** $\\begin{aligned}I&=I_0\\left(\\tfrac{1}{2}\\right)^{d/d_{1/2}}\\\\[4pt]\\ln\\dfrac{I_0}{I}&=\\dfrac{d}{d_{1/2}}\\ln 2\\\\[4pt]d&=d_{1/2}\\,\\dfrac{\\ln(I_0/I)}{\\ln 2}\\end{aligned}$",
     "**Conversions.** A per cent is one hundredth, so $I/I_0={{p}}/100$ and $I_0/I=100/ {{p}}$.",
     "**Substitution.** $d=12\\,\\text{mm}\\cdot\\dfrac{\\ln(100/ {{p}})}{\\ln 2}$",
-    "**Answer.** $d\\approx{{a}}\\,\\text{mm}$. The fraction has three significant figures and the values read from the figure are exact, so the answer has {{sn}}.",
+    "**Answer.** $d\\approx{{a}}\\,\\text{mm}$. The fraction has three significant figures and the values read from the figure are exact, so the answer has three significant figures.",
     "**Reasonableness.** Less than half of the radiation gets through, so the thickness must be more than $12\\,\\text{mm}$."
    ]
   }
  },
  "virheet": {
-  "taa-jako": "You divided the initial value by twice the number of half-value thicknesses. Halving is repeated, so the number is an exponent: $\\left(\\tfrac{1}{2}\\right)^{d/d_{1/2}}$.",
+  "taa-jako": "Halving is repeated: every half-value thickness halves the radiation again. So the number $d/d_{1/2}$ is an exponent, not a divisor.",
   "taa-e": "You used the number $e$ as the base with the exponent $-d/d_{1/2}$. With the half-value thickness the base is $\\tfrac{1}{2}$. If you use $e$, the exponent also contains $\\ln 2$.",
   "pak-lineaarinen": "You assumed that every millimetre removes the same amount of radiation. Every layer of equal thickness removes the same fraction, so a logarithm is needed.",
   "pak-ln2": "You forgot to divide by $\\ln 2$. From $\\ln(I_0/I)=(d/d_{1/2})\\ln 2$ you get $d=d_{1/2}\\ln(I_0/I)/\\ln 2$."

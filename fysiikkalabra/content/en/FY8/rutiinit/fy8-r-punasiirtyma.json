@@ -16,8 +16,8 @@
     "**Formula.** $\\begin{aligned}v&=cz\\\\[4pt]v&=H_0\\,d\\\\[4pt]d&=\\dfrac{cz}{H_0}\\end{aligned}$",
     "**Conversions.** None are needed: the speed is in kilometres per second and $H_0$ in $\\tfrac{\\text{km/s}}{\\text{Mpc}}$, so the distance comes out in megaparsecs.",
     "**Substitution.** $\\begin{aligned}d&=\\dfrac{2.998\\cdot10^{5}\\,\\text{km/s}\\cdot{{z}} }{72.0\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}}\\end{aligned}$",
-    "**Answer.** $d\\approx{{a}}\\,\\text{Mpc}$. The redshift has three significant figures and the values read from the figure are exact, so the answer has {{sn}}.",
-    "**Reasonableness.** The redshift is below $0.1$, so $v=cz$ holds. The distance is within the range of the figure, below $300\\,\\text{Mpc}$."
+    "**Answer.** $d\\approx{{a}}\\,\\text{Mpc}$. The redshift has three significant figures and the values read from the figure are exact, so the answer has three significant figures.",
+    "**Reasonableness.** The redshift is below $0.1$, so $v=cz$ holds approximately. The distance is within the range of the figure, below $300\\,\\text{Mpc}$."
    ]
   }
  },

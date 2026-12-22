@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 389aec08b4bd7fba
+CONTENT-HASH: f58d3ac780412cf2
 
 ## Blocking
 
@@ -7,15 +7,13 @@ None.
 
 ## Polish
 
-- Järkevyys (all three languages): "Punasiirtymä on alle 0,1, joten v = cz pätee". The chapter says "likimain"; "pätee likimain" / "holds approximately" would match it. The condition itself is stated, so this is not an error.
+None. The round 1 polish item ("pätee likimain") is done.
 
 ## Checked
 
-- 4 hand tests recomputed with my own code (Decimal, half-up): all match.
-- All 300 rows recomputed from c = 299 800 km/s and the slope 18 000/250: every answer, sn and error value matches. Both error values are at least ten times the answer.
-- c stored as 299.8 Mm/s gives the same number as the text's 2,998·10⁵ km/s; the error formulas' factor 1000 is right.
-- Error models: cz left undivided; c used as the recession speed (c/H0 = 4160 Mpc). Each feedback describes what produces the value.
-- Picture, measured in pixels: nine points; the line runs through the origin with slope 72 (17 325 km/s at 240 Mpc, expected 17 280) and through the grid point (250 Mpc, 18 000 km/s). A least-squares line through the origin fitted to the points gives 72.6, so "fitted" is fair. No slope or answer is marked. The alt text agrees.
-- Range: z 0.0100–0.0500, d 41.6–208 Mpc, always inside the graph and below z = 0.1.
-- Hubble–Lemaître law, symbols and unit of H0 agree with chapter fy8-16. fi, en and fi-easy have the same physics.
-- `rutiini.py check` ok for this template; `physics_phrases.py`: 0 sentences.
+Delta review: only the sentences changed since round 1, in fi, en and fi-easy. The template and the picture are unchanged.
+
+- "v = cz pätee likimain" / "holds approximately" / "pätee likimain (suunnilleen)": right for z < 0.1, with the condition stated in the same sentence, in all three languages.
+- fi-easy, all three situations: etääntymisnopeus explained as "nopeus, jolla galaksi liikkuu meistä poispäin". Suitable simplification at this level and range (class C); it does not contradict the solution.
+- Significant figures written out as three: all 300 packet rows have sn = 3, so the sentence is always true. The redshift has three figures and the values read from the figure are exact.
+- Answers were not recomputed again: no number, formula or datum changed since round 1.
