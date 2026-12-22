@@ -279,6 +279,12 @@ for n in ("checks-1", "checks-4", "checks-8", "checks-9", "checks-11", "checks-1
     check(f"{n} downloads no build artifact", "name: built-" not in "\n".join(J[n]))
 check("checks-15 is gone: the determinism check is build-site-b and qa's manifest comparison (the former check is not lost)", "checks-15" not in J)
 every = set(J) - {"qa"}
+# a built artifact is downloaded only through .github/actions/download-built (mainin run 51168134023: a download ended silently without its files)
+wf = (pathlib.Path(__file__).resolve().parents[2] / ".github/workflows/fysiikkalabra-ci.yml").read_text()
+act = (pathlib.Path(__file__).resolve().parents[2] / ".github/actions/download-built/action.yml").read_text()
+check("every built-site / built-preview download goes through the retrying action", not re.findall(r"actions/download-artifact@v4[^\n]*\n(?:        if: [^\n]*\n)?        with: \{ name: built-", wf) and wf.count("uses: ./.github/actions/download-built") >= 20)
+tries = act.split("- uses: actions/download-artifact@v4")[1:]
+check("download-built: three attempts, the last one may fail the job", len(tries) == 3 and all("continue-on-error: true" in t for t in tries[:2]) and "continue-on-error" not in tries[2], str(len(tries)))
 check("qa waits for every other job", set(qa) == every, f"missing: {sorted(every - set(qa))}; extra: {sorted(set(qa) - every)}")
 check("inquiry waits for mode and plan only (its workers build their pages)", (needs_of(J["inquiry"]) or []) == ["mode", "plan"], str(needs_of(J["inquiry"])))
 check("layout waits for mode and plan only (plan uploads the site it opens)", (needs_of(J["layout"]) or []) == ["mode", "plan"], str(needs_of(J["layout"])))

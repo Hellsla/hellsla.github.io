@@ -94,6 +94,7 @@ on:
     paths:             # work queue 83.2: a push of documentation only starts no run (below)
       - "fysiikkalabra/**"
       - ".github/workflows/fysiikkalabra-ci.yml"
+      - ".github/actions/**"
       # A push that changes only fysiikkalabra/docs/ Markdown, images or HTML builds no page (CLAUDE.md rule 4, B 330; the same files as DOCS_ONLY in
       # scripts/ci_scope.py): the full run of a docs-only merge would take the place of the waiting run of a content merge before it, and the site
       # it published is the site that run published already. Any other file in the push starts the run. Later patterns win: the six docs folders that
@@ -114,7 +115,7 @@ on:
       - "fysiikkalabra/docs/coverage/**"
   pull_request:
     types: [opened, synchronize, reopened, ready_for_review, converted_to_draft]   # the two draft events: a run per change of state (cancel-in-progress below ends the older one)
-    paths: ["fysiikkalabra/**", ".github/workflows/fysiikkalabra-ci.yml"]
+    paths: ["fysiikkalabra/**", ".github/workflows/fysiikkalabra-ci.yml", ".github/actions/**"]
   schedule: [{ cron: "30 1 * * *" }]   # work queue 83.3: the whole site every night (03:30 Helsinki in winter), replacing the weekly run; a red nightly run is a red main
   workflow_dispatch: {}                 # a full run by hand (Actions -> fysiikkalabra-ci -> Run workflow)
 permissions: { contents: read }
@@ -321,7 +322,7 @@ jobs:
       - run: pip install -r requirements-ci.txt
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
-      - uses: actions/download-artifact@v4
+      - uses: ./.github/actions/download-built
         with: { name: built-site, path: fysiikkalabra }
       - name: the downloaded site is exactly the files the plan job listed
         run: python scripts/ci_built.py verify site
@@ -420,9 +421,9 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
-      - uses: actions/download-artifact@v4   # the site as the plan job built it (work queue 83.4b: no job builds it again)
+      - uses: ./.github/actions/download-built   # the site as the plan job built it (work queue 83.4b: no job builds it again)
         with: { name: built-site, path: fysiikkalabra }
-      - uses: actions/download-artifact@v4   # preview/ (every lesson) as build-preview made it
+      - uses: ./.github/actions/download-built   # preview/ (every lesson) as build-preview made it
         with: { name: built-preview, path: fysiikkalabra }
       - name: the downloaded site and preview is exactly the files the build job (the plan job for site/) listed (a page that is missing fails here, before any test)
         run: python scripts/ci_built.py verify site preview
@@ -506,9 +507,9 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
-      - uses: actions/download-artifact@v4   # the site as the plan job built it (work queue 83.4b: no job builds it again)
+      - uses: ./.github/actions/download-built   # the site as the plan job built it (work queue 83.4b: no job builds it again)
         with: { name: built-site, path: fysiikkalabra }
-      - uses: actions/download-artifact@v4   # preview/ (every lesson) as build-preview made it
+      - uses: ./.github/actions/download-built   # preview/ (every lesson) as build-preview made it
         with: { name: built-preview, path: fysiikkalabra }
       - name: the downloaded site and preview is exactly the files the build job (the plan job for site/) listed (a page that is missing fails here, before any test)
         run: python scripts/ci_built.py verify site preview
@@ -563,9 +564,9 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
-      - uses: actions/download-artifact@v4   # the site as the plan job built it (work queue 83.4b: no job builds it again)
+      - uses: ./.github/actions/download-built   # the site as the plan job built it (work queue 83.4b: no job builds it again)
         with: { name: built-site, path: fysiikkalabra }
-      - uses: actions/download-artifact@v4   # preview/ (every lesson) as build-preview made it
+      - uses: ./.github/actions/download-built   # preview/ (every lesson) as build-preview made it
         with: { name: built-preview, path: fysiikkalabra }
       - name: the downloaded site and preview is exactly the files the build job (the plan job for site/) listed (a page that is missing fails here, before any test)
         run: python scripts/ci_built.py verify site preview
@@ -586,9 +587,9 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
-      - uses: actions/download-artifact@v4   # the site as the plan job built it (work queue 83.4b: no job builds it again)
+      - uses: ./.github/actions/download-built   # the site as the plan job built it (work queue 83.4b: no job builds it again)
         with: { name: built-site, path: fysiikkalabra }
-      - uses: actions/download-artifact@v4   # preview/ (every lesson) as build-preview made it
+      - uses: ./.github/actions/download-built   # preview/ (every lesson) as build-preview made it
         with: { name: built-preview, path: fysiikkalabra }
       - name: the downloaded site and preview is exactly the files the build job (the plan job for site/) listed (a page that is missing fails here, before any test)
         run: python scripts/ci_built.py verify site preview
@@ -609,9 +610,9 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
-      - uses: actions/download-artifact@v4   # the site as the plan job built it (work queue 83.4b: no job builds it again)
+      - uses: ./.github/actions/download-built   # the site as the plan job built it (work queue 83.4b: no job builds it again)
         with: { name: built-site, path: fysiikkalabra }
-      - uses: actions/download-artifact@v4   # preview/ (every lesson) as build-preview made it
+      - uses: ./.github/actions/download-built   # preview/ (every lesson) as build-preview made it
         with: { name: built-preview, path: fysiikkalabra }
       - name: the downloaded site and preview is exactly the files the build job (the plan job for site/) listed (a page that is missing fails here, before any test)
         run: python scripts/ci_built.py verify site preview
@@ -672,9 +673,9 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
-      - uses: actions/download-artifact@v4   # the site as the plan job built it (work queue 83.4b: no job builds it again)
+      - uses: ./.github/actions/download-built   # the site as the plan job built it (work queue 83.4b: no job builds it again)
         with: { name: built-site, path: fysiikkalabra }
-      - uses: actions/download-artifact@v4   # preview/ (every lesson) as build-preview made it
+      - uses: ./.github/actions/download-built   # preview/ (every lesson) as build-preview made it
         with: { name: built-preview, path: fysiikkalabra }
       - name: the downloaded site and preview is exactly the files the build job (the plan job for site/) listed (a page that is missing fails here, before any test)
         run: python scripts/ci_built.py verify site preview
@@ -769,9 +770,9 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
-      - uses: actions/download-artifact@v4   # the site as the plan job built it (work queue 83.4b: no job builds it again)
+      - uses: ./.github/actions/download-built   # the site as the plan job built it (work queue 83.4b: no job builds it again)
         with: { name: built-site, path: fysiikkalabra }
-      - uses: actions/download-artifact@v4   # preview/ (every lesson) as build-preview made it
+      - uses: ./.github/actions/download-built   # preview/ (every lesson) as build-preview made it
         with: { name: built-preview, path: fysiikkalabra }
       - name: the downloaded site and preview is exactly the files the build job (the plan job for site/) listed (a page that is missing fails here, before any test)
         run: python scripts/ci_built.py verify site preview
@@ -820,9 +821,9 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
-      - uses: actions/download-artifact@v4   # the site as the plan job built it (work queue 83.4b: no job builds it again)
+      - uses: ./.github/actions/download-built   # the site as the plan job built it (work queue 83.4b: no job builds it again)
         with: { name: built-site, path: fysiikkalabra }
-      - uses: actions/download-artifact@v4   # preview/ (every lesson) as build-preview made it
+      - uses: ./.github/actions/download-built   # preview/ (every lesson) as build-preview made it
         with: { name: built-preview, path: fysiikkalabra }
       - name: the downloaded site and preview is exactly the files the build job (the plan job for site/) listed (a page that is missing fails here, before any test)
         run: python scripts/ci_built.py verify site preview
@@ -861,7 +862,7 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
-      - uses: actions/download-artifact@v4   # the site as the plan job built it (work queue 83.4b: no job builds it again)
+      - uses: ./.github/actions/download-built   # the site as the plan job built it (work queue 83.4b: no job builds it again)
         with: { name: built-site, path: fysiikkalabra }
       - name: the downloaded site is exactly the files the build job (the plan job for site/) listed (a page that is missing fails here, before any test)
         run: python scripts/ci_built.py verify site
@@ -884,7 +885,7 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
-      - uses: actions/download-artifact@v4   # preview/ (every lesson) as build-preview made it
+      - uses: ./.github/actions/download-built   # preview/ (every lesson) as build-preview made it
         with: { name: built-preview, path: fysiikkalabra }
       - name: the downloaded preview is exactly the files the build job (the plan job for site/) listed (a page that is missing fails here, before any test)
         run: python scripts/ci_built.py verify preview
@@ -910,7 +911,7 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
-      - uses: actions/download-artifact@v4   # preview/ (every lesson) as build-preview made it
+      - uses: ./.github/actions/download-built   # preview/ (every lesson) as build-preview made it
         with: { name: built-preview, path: fysiikkalabra }
       - name: the downloaded preview is exactly the files the build job (the plan job for site/) listed (a page that is missing fails here, before any test)
         run: python scripts/ci_built.py verify preview
@@ -960,7 +961,7 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
-      - uses: actions/download-artifact@v4   # the site as the plan job built it (work queue 83.4b: no job builds it again)
+      - uses: ./.github/actions/download-built   # the site as the plan job built it (work queue 83.4b: no job builds it again)
         with: { name: built-site, path: fysiikkalabra }
       - name: the downloaded site is exactly the files the build job (the plan job for site/) listed (a page that is missing fails here, before any test)
         run: python scripts/ci_built.py verify site
