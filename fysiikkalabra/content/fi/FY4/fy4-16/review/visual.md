@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: fbde69362b709559
+CONTENT-HASH: d50324318465ce01
 
 ## Blocking
+- (none)
 
 ## Polish
-- [Minor] inquiry.json Esimerkki 3 — ratkaisun kaksi voimakuviota ja Sijoitus-rivit eivät olleet avattuna kaappauksissa; tarkistettu vain lähdeteksti (aligned-lohko jaettu rivinvaihdoin, yksiköt LaTeXina). Katso ne vielä kerran avattuna 360 px:ssä.
+- (none)
 
 ## Checked
-- delta: fy4-16-top-390 (uusi hero), fy4-16-intro-1280, fy4-16-fig-4-390 (kolme tilannetta, voimakuviot), fy4-16-stage-sovella-390-3 (Esimerkki 3 uusi teksti, luvut ja yksiköt LaTeXina, ei ylivuotoa).
-- kitkatyo- ja kolme-kuvat ovat opettajan hyväksymiä kuvia; kolme-kuva avattu (fig-4), kitkatyo vain lähteestä (aria-label).
-- Hero: rauhallinen litteä tyyli, aihe keskikolmanneksessa, ei tekstiä.
+- Delta: the one changed word ("Muuta lopuksi joulet kilojouleiksi").
+- Own render of the changed sentence at 360 px (preview/ build, state opened): third hint of the Sovella task "siirto"; correct Finnish plural, renders cleanly, no horizontal overflow.
+- Capture opened: review/shots/fy4-16-stage-sovella-390-2.png (stage layout; the hint itself is not in this part).
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

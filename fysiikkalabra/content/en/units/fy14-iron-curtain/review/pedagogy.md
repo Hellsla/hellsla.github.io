@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: ac5a66cf2abf65f7
+CONTENT-HASH: 8dec908a1f4c66c3
 
 ## Blocking
 None.
 
 ## Polish
-- None.
+- '(if it does not also move along the laser beam)' interrupts the simple Doppler picture just before the Stop and think box; it could be its own short sentence after the pair of cases.
 
 ## Checked
-- Diff against origin/main. Reflection line in check-write. Answerable from the session on secrecy (1950s to 1958) and the T-3 verification; follows the verification task naturally.
-- Delta review since f811d9ee: "your notes" became "your notebook" in the reflection line of one Tarkista prompt. The word is natural in context and matches the task; no new finding. No captures needed.
+- Delta review: diff f811d9ee..HEAD only. One added condition in the Thomson scattering paragraph. The main idea (towards: shorter, away: longer) still reads through, and the following question and answer are unaffected.
+- Delta review: "your notes" is now "your notebook" in the reflection line of one Tarkista prompt (inquiry.json only since the last report). Natural in context, task and workload unchanged; no captures needed.

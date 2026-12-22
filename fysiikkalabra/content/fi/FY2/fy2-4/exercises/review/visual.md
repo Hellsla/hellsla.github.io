@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 6cc8cc119510fdc1
+CONTENT-HASH: 91733fa7891620ba
 
 ## Blocking
-- none
+- (none)
 
 ## Polish
-- [Minor] solutions.md 4-19 — askeleen otsikko "Kuvaajan lukeminen" koskee taulukkoa; "Taulukon lukeminen".
-- [Minor] 4-19 expand button touches the end of the first text line (shared card, as before).
+- (none)
 
 ## Checked
-- Delta (solutions.md 4-19 Kysytty line): opened review/shots/fy2-4-open-exercises-L3-1280-1.png of the lesson folder. The new wording "perustelu pumppujen saamilla hyötyenergioilla kilojouleina" matches the task text; fluent, glossary terms intact.
-- Layout survived: table fits the card, KaTeX intact, units upright with thin spaces, no clipping.
+- Delta: the one changed word ("Joulet ja watit …").
+- Own render of the changed sentence at 360 px (preview/ build, state opened): choice "Rivi 2" feedback of fy2-4-L2-08; correct Finnish plural, renders cleanly, no horizontal overflow.
+- Capture opened: review/shots/fy2-4-open-exercises-L2-1280-7.png (task 4-17 and its layout; the Rivi 2 feedback itself is closed there) (lesson folder).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4
