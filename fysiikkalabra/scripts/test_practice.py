@@ -63,6 +63,24 @@ broken("no common mistakes", lambda: SOL.write_text(ORIG[SOL].replace("### Yleis
 broken("a shared criterion without its text", lambda: LANG.write_text(json.dumps({k: v for k, v in json.loads(ORIG[LANG]).items() if k != "criteria"}, ensure_ascii=False)), "has no criteria.graph_axes")
 broken("a rasti task's criterion is worth one point (work queue 50.1)", tasks_edit(lambda d: d["tasks"][2].update(rasti=True)), "worth 1 point")
 broken("rasti is only true", tasks_edit(lambda d: d["tasks"][0].update(rasti=False)), "rasti: only `true`")
+
+
+def one_tick(c):
+    """tasks[0] as a rasti task whose first part has the one criterion c (the other parts keep theirs)."""
+    def fn(d):
+        t = d["tasks"][0]; t["rasti"] = True; t["parts"][0].update(criteria=[c], points=1)
+    return tasks_edit(fn)
+
+
+free = lambda text, **more: dict(text=text, tag="graph", points=1, **more)
+broken("a rasti criterion is a first-person past act (work queue 50.2)", one_tick(free("Akseleilla on suureet.")), 'starts with "Akseleilla"')
+broken("a rasti criterion does not judge understanding", one_tick(free("Kirjoitin, että perustelen nopeuden.")), "judges understanding")
+broken("a rasti criterion's \"oikea\" needs a detail", one_tick({"key": "graph_points", "points": 1}), "without a `detail`")
+broken("a rasti criterion writes a number with its unit as LaTeX", one_tick(free("Merkitsin pisteen 5 m kohdalle.")), "in plain text")
+for p, t in ORIG.items(): p.write_text(t)
+one_tick({"key": "graph_points", "points": 1, "detail": "Kohta $(t, x)$."})()
+code, out = check()
+expect("a tick with a detail for \"oikea\" passes its part, and unflagged tasks only warn", "fy1-s1-a criterion" not in "".join(l for l in out.splitlines(True) if l.startswith("  ")) and "would not pass the tick check" in out, out[-900:])
 for p, t in ORIG.items(): p.write_text(t)
 
 # a trial English translation: the same tasks with translated texts pass; a changed point or formula fails
@@ -80,6 +98,14 @@ shutil.rmtree(T / "content/en"); (T / "lang/en.json").unlink()
 # the components as rendered
 sys.path.insert(0, str(T / "scripts")); os.environ["FYSIIKKALABRA_ROOT"] = str(T)
 import practice, i18n
+i18n.T("fi")
+shared = json.loads(ORIG[LANG])["criteria"]
+bad = {k: practice.rasti_problems(v, "esimerkki") for k, v in shared.items()}
+expect("every shared Finnish criterion is a tick (with a detail where it says \"oikea\")", not any(bad.values()), {k: v for k, v in bad.items() if v})
+ok = "Piirsin suoran, joka alkaa pisteestä $(0\\,\\text{s}, 0\\,\\text{m})$, ja merkitsin sen oikealle puolelle selitteen."
+expect("a formula is one word, \"oikealle\" is a direction and two \"ja\" are fine", not practice.rasti_problems(ok), practice.rasti_problems(ok))
+expect("thirty words at most", any("words" in m for m in practice.rasti_problems("Kirjoitin " + "sana " * 30)))
+expect("three \"ja\" are several acts", any('"ja"' in m for m in practice.rasti_problems("Luin arvon ja laskin sen ja pyöristin sen ja merkitsin sen.")))
 md = lambda s: f"<p>{s}</p>"
 task = practice.load("FY1")["tasks"][0]
 h = practice.rubric_html(task, md)
