@@ -4789,6 +4789,10 @@
               "href": "#books"
             },
             {
+              "q": "Which book suits me?",
+              "href": "#choose"
+            },
+            {
               "q": "When do we meet the book?",
               "href": "#milestones"
             },
@@ -4799,6 +4803,14 @@
             {
               "q": "How do we compare books?",
               "href": "#compare"
+            },
+            {
+              "q": "How does the book help my project?",
+              "href": "#project"
+            },
+            {
+              "q": "Fiction, history or science?",
+              "href": "#kinds"
             },
             {
               "q": "How much do I have to read?",
@@ -4832,6 +4844,43 @@
               "title": "C · The Martian",
               "text": "Andy Weir, 2011. A fictional astronaut survives on Mars by applying science. You judge how plausible each solution is."
             }
+          ]
+        },
+        {
+          "type": "taulukko",
+          "id": "choose",
+          "title": "Which book suits me?",
+          "caption": "Three books, three kinds of reading. Every book has the same four milestones and the same questions.",
+          "head": [
+            "Book",
+            "What it is like to read",
+            "A good choice if you …"
+          ],
+          "rows": [
+            [
+              "A · From the Earth to the Moon",
+              "Nineteenth-century prose in translation: long sentences, older words, a slow and humorous story. Read it with the glossary of your edition and a dictionary. Chapters are short.",
+              "like old stories, want to compare an early idea with real engineering, and read patiently."
+            ],
+            [
+              "B · Apollo 13",
+              "Modern English, a true story told like a report: many technical words, abbreviations and names. You can follow it step by step, because the events happen in order.",
+              "like real events, want to see how teams solve a crisis, and do not mind technical terms."
+            ],
+            [
+              "C · The Martian",
+              "Informal first-person log entries, jokes and short sentences, mixed with technical explanations. It reads fast, but it uses a lot of science vocabulary and some strong language.",
+              "like a fast story, want to judge science in fiction, and read comfortably in English."
+            ]
+          ]
+        },
+        {
+          "type": "teksti",
+          "id": "choose-how",
+          "title": "How to choose",
+          "text": [
+            "How to choose: read the first page of each book (your teacher shows you where to find it), then pick the one you will keep reading. If the first pages are too hard, take a book with a lower English load; if they are easy, take the book that interests you more. All three books give the same amount of work at the milestones, so no book is an easier way to pass. Your teacher helps you if you cannot decide.",
+            "All three books are long. How many pages you read depends on the edition; your teacher gives you the page numbers of each section."
           ]
         },
         {
@@ -4869,6 +4918,51 @@
         },
         {
           "type": "kortit",
+          "id": "project",
+          "title": "Book Club and your Mission Project",
+          "lead": "Each milestone has one question that connects the book to your own project. Write the answer in one sentence in your Mission Log; you can use it later in your article, your 2040 story and your pitch.",
+          "cards": [
+            {
+              "title": "I · Visions (lesson 4)",
+              "text": "Which problem in your section is like the real-world problem of your project? What do the two have in common? (A: customers and needs; B: seeing a place from far away; C: people in danger; D: a decision made from data.)"
+            },
+            {
+              "title": "II · Constraints (lesson 7)",
+              "text": "Which limit in your book would also limit your build: resources, time, energy or knowledge? How do the people in the book work around it, and could you do the same?"
+            },
+            {
+              "title": "III · Decisions (lesson 10)",
+              "text": "Who decides when something fails in your book? Who decides when your own test fails, and what do you check before you decide? Use the failure analysis of lesson 10."
+            },
+            {
+              "title": "IV · Future (lesson 13)",
+              "text": "Which idea in your book could improve or challenge your own solution? Name one thing you would change in your project, or one thing you would not change, and say why."
+            }
+          ]
+        },
+        {
+          "type": "teksti",
+          "id": "kinds",
+          "title": "Fiction, history or science?",
+          "text": [
+            "A book about space mixes three kinds of statements. Learn to tell them apart: it is the same skill you need in your own report and in your 2040 story.",
+            "Story that someone invented: the characters, the dialogue and, in A and C, the events. History that happened: the events of Apollo 13, as the people who were there remember them, so even this is one point of view. Science that can be checked: a number, a law or a method that you can test with a calculation or a source. In A and C the science can be real while the story is not; in B the story is real, but the memories of the people can differ."
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "kinds-tasks",
+          "title": "Three-colour reading (about 5 min, at any milestone)",
+          "ordered": true,
+          "lead": "Choose one short passage and label each sentence.",
+          "items": [
+            "Mark each sentence: invented, historical or scientific.",
+            "Find one scientific statement and say how you could check it.",
+            "Find one place where the author makes the story better by changing the science. Why?"
+          ]
+        },
+        {
+          "type": "kortit",
           "id": "roles",
           "title": "Reading roles",
           "lead": "Reading groups have up to five students. Roles rotate at each milestone, so over the four milestones you have four of the five roles and never the same one twice in a row.",
@@ -4901,7 +4995,22 @@
           "title": "Comparing books across groups",
           "text": [
             "At milestones III and IV (lessons 10 and 13), each reading group sends one speaker to a mixed group with readers of the other two books; the mixed group has about 8 minutes. The mixed group compares how each book treats the same questions: what fails, and who decides?",
-            "The three books also make a timeline: 1865 imagine, 1970 solve, 2011 innovate, and 2040 create, where you write your own science-based vision of the future."
+            "The three books also make a timeline: 1865 imagine, 1970 solve, 2011 innovate, and 2040 create, where you write your own science-based vision of the future.",
+            "Use the same three questions in every mixed group: What fails? Who decides? What does the book get right, and what does it simplify? When you compare, say which statements are story, which are history and which are science (see “Fiction, history or science?”). Each speaker brings one example from their book; the group does not retell the plot."
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "craft",
+          "title": "Reading as a reader of English",
+          "ordered": false,
+          "lead": "A book is also a text in English, not only a source of science. At each milestone choose one of these questions for the discussion or for your Mission Log:",
+          "items": [
+            "Characters: whose decisions change the story, and how do you know what they feel?",
+            "Narration and point of view: who tells the story, and what does the narrator not know or not say?",
+            "Ethics: was the decision right, and who paid the cost?",
+            "Culture and time: how does the time or place of the book shape what the people believe is possible?",
+            "Language: find three words or phrases you want to use in your own writing, and use one of them."
           ]
         },
         {
@@ -4910,7 +5019,8 @@
           "title": "How much reading is expected",
           "text": [
             "The whole book is part of the course, and you read it at home as homework. Reading is separate from the $75\\,\\text{min}$ lessons: in the lessons you do not read the book, you discuss it briefly and connect it to your project.",
-            "Each milestone has one core reading section. Plan about 60 minutes of reading at home before that lesson, and read the rest of the book at home between the milestones, so that you follow the story as the course goes on. The discussion in the lesson is short: about 10 minutes in lesson 4, about 12 minutes in lessons 10 and 13 (a few minutes in your reading group and then the mixed group), and a few minutes in lesson 7, so that lesson time stays for building, testing and writing. Your teacher gives you the pages of each section once the editions are fixed."
+            "Each milestone has one core reading section. Plan about 60 minutes of reading at home before that lesson, and read the rest of the book at home between the milestones, so that you follow the story as the course goes on. The discussion in the lesson is short: about 10 minutes in lesson 4, about 12 minutes in lessons 10 and 13 (a few minutes in your reading group and then the mixed group), and a few minutes in lesson 7, so that lesson time stays for building, testing and writing. Your teacher gives you the pages of each section once the editions are fixed.",
+            "The four milestones ask the same amount of work for every book: one core section of about 60 minutes at home and the same short set of questions. If your book is harder for you, read it in two parts and ask your group for the words you need; do not change books during the course unless your teacher agrees."
           ]
         },
         {
