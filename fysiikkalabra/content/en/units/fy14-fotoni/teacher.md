@@ -48,7 +48,7 @@ Print the worksheet from the separate file `docs/fy14/fotoni-worksheet.md` in th
 - Written answers are self-assessed with the criteria shown after the student has written something. For a grade, use the same criteria.
 - **Worksheet and analysis:** complete tables with units in every heading and an uncertainty for each measured quantity; a graph with labelled axes and a fitted line; $h = e\,k$ with $\Delta h$ from the steepest and least steep lines; a percentage difference and a correct statement about agreement within the uncertainty.
 - **Lab report (English):** the seven parts in order; present tense for the theory, past tense for the method; numbers with units; at least two concrete sources of uncertainty, called random or systematic correctly; one improvement linked to a named source.
-- **Modern physics:** for two stations, the classical expectation and what the measurement showed instead; one correct link to fusion research or another application.
+- **Modern physics:** for two stations, what the measurement shows and whether classical physics can explain it; one correct link to fusion research or another application.
 
 ## Common difficulties
 

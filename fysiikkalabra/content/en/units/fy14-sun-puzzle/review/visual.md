@@ -1,11 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 692ed7484981a80d
+CONTENT-HASH: 8f7e8b6a9e804a4b
 
 ## Blocking
 - none
 
 ## Polish
-- none. Reworded prior lines and retrieval prompts read naturally in English; $...$ formulas and units are LaTeX ($E = hf$, $E = \Delta m \cdot c^2$, $Q = 17.6\ \text{MeV}$ style) and nothing can break the layout.
+- none
 
 ## Checked
-- No captures could be made (scripts/screenshot.py needs playwright, not installed). Judged from git diff origin/main and the source files only. Only the inquiry.json text changes of this unit were read.
+- Delta review of `f811d9ee..HEAD`; captures current for the hash (stamp.txt).
+- Own renders at 390 and 1280 px of the three changed places (fossil ages, contraction principle, young-Sun feedback), 390 viewed; no overflow or KaTeX error. No figure changed.
+
+## Scores
+illustrations 5 · typography 5 · Finnish (English wording) 5 · accessibility 5

@@ -42,6 +42,7 @@ for k in (0, 1, 4, 5, 9, 12, 33, 200):
     try: n = cp.inquiry_shards(" ".join(ids) if ids else "none-1"); sh = [f"{i}/{n}" for i in range(n)]; got = [u for s in sh for u in cp.select({i: [] for i in ids}, " ".join(ids) or "none-1", s)[1]]
     finally: cp.universe = cp_universe
     check(f"{k} inquiry units: {n} jobs, each unit in exactly one, none over {cp.INQUIRY_UNITS} unless capped", sorted(got) == sorted(ids) and 1 <= n <= cp.INQUIRY_SHARDS and (n == cp.INQUIRY_SHARDS or max(len(cp.select({i: [] for i in ids}, " ".join(ids) or "none-1", s)[1]) for s in sh) <= cp.INQUIRY_UNITS), str((n, len(got))))
+check("workers: half the cores; the inquiry tests three on four cores, never a worker per core", [cp.default_workers(k, 4) for k in ("sims", "layout", "simtext", "inquiry")] == [2, 2, 2, 3] and [cp.default_workers("inquiry", c) for c in (1, 2, 3, 8)] == [1, 1, 2, 3])
 check("no page: no browser job", none == {"sims": [], "layout": [], "inquiry": [], "simtext": []})
 check("a full run's picture-text shards are 0/n … n-1/n", full["simtext"] == [f"{i}/{cp.SIMTEXT_SHARDS}" for i in range(cp.SIMTEXT_SHARDS)] and many["simtext"] == ["0/1"])
 check("picture-text: the verdict lines are PASS|FAIL <page>", cp.verdict("simtext", ["preview/fy4-1"], None, 0, "PASS preview/fy4-1 23 labels\n")[0] and not cp.verdict("simtext", ["preview/fy4-1"], None, 1, "FAIL preview/fy4-1\n")[0])

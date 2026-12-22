@@ -228,7 +228,7 @@ Heilurin jaksonaika kasvaa siis noin $2{,}5$-kertaiseksi, ja jousen jaksonaika p
 
 ## fy5-9-L1-10
 **Annettu:** kuvaajasta kappaleen paikka $x$ ajan $t$ funktiona välillä $0$–$1{,}0\,\text{s}$; jousivakio $k = 120\,\text{N/m}$
-**Kysytty:** värähtelyn energia $E$ joulina
+**Kysytty:** värähtelyn energia $E$ jouleina
 **Periaate:** Kitkattomassa värähtelyssä mekaaninen energia säilyy. Ääriasennossa nopeus on nolla. Silloin kaikki energia on jousen potentiaalienergiaa. Energia saadaan siis amplitudista.
 **Kuvaajan lukeminen:** Käyrän huiput ovat kohdassa $x = 3{,}0\,\text{cm}$ ja pohjat kohdassa $x = -3{,}0\,\text{cm}$. Amplitudi mitataan tasapainoasemasta $x = 0$ huippuun. Siksi $A = 3{,}0\,\text{cm}$.
 **Kaava:** $E = \dfrac{1}{2}kA^2$
