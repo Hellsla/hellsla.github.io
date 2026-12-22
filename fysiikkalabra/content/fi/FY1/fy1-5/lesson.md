@@ -145,7 +145,7 @@ s = s_0 + v t
 
 <!-- vaihe -->
 
-**Yksikkömuunnokset.** Yhtälön kaikkien termien on oltava samassa yksikössä. Alkupaikka on tähtitieteellisinä yksiköinä ja aika vuorokausina, joten nopeuskin tarvitaan yksikössä AU/vrk. Aika on valmiiksi vuorokausina, $t = 2922\,\text{vrk}$, joten nopeus muunnetaan yksikköön AU/vrk kahdessa vaiheessa. Ensin sekunnit vuorokausiksi: sijoitetaan $1\,\text{vrk} = 86\,400\,\text{s}$, jolloin $v = 15{,}341\,\tfrac{\text{km}}{\text{s}} \cdot 86\,400\,\tfrac{\text{s}}{\text{vrk}} = 1\,325\,462\,\tfrac{\text{km}}{\text{vrk}}$. Sitten kilometrit tähtitieteellisiksi yksiköiksi, $1\,\text{AU} = 149\,597\,870{,}7\,\text{km}$: $v = \dfrac{1\,325\,462\,\text{km/vrk}}{149\,597\,870{,}7\,\text{km/AU}} = 0{,}0088602\,\tfrac{\text{AU}}{\text{vrk}}$.
+**Yksikkömuunnokset.** Yhtälön kaikkien termien on oltava samassa yksikössä. Alkupaikka on tähtitieteellisinä yksikköinä ja aika vuorokausina, joten nopeuskin tarvitaan yksikössä AU/vrk. Aika on valmiiksi vuorokausina, $t = 2922\,\text{vrk}$, joten nopeus muunnetaan yksikköön AU/vrk kahdessa vaiheessa. Ensin sekunnit vuorokausiksi: sijoitetaan $1\,\text{vrk} = 86\,400\,\text{s}$, jolloin $v = 15{,}341\,\tfrac{\text{km}}{\text{s}} \cdot 86\,400\,\tfrac{\text{s}}{\text{vrk}} = 1\,325\,462\,\tfrac{\text{km}}{\text{vrk}}$. Sitten kilometrit tähtitieteellisiksi yksiköiksi, $1\,\text{AU} = 149\,597\,870{,}7\,\text{km}$: $v = \dfrac{1\,325\,462\,\text{km/vrk}}{149\,597\,870{,}7\,\text{km/AU}} = 0{,}0088602\,\tfrac{\text{AU}}{\text{vrk}}$.
 
 <!-- vaihe -->
 
