@@ -4,7 +4,7 @@
  "variantit": {
   "kytketyt-a": {
    "tilanne": {
-    "pieni": "Pöydällä on kevyt kärry. Sen massa on $m_1=$ ${{m1}}\\,\\text{kg}$. Kärryyn on sidottu lanka. Lanka kulkee väkipyörän (pienen pyörän) yli punnukseen. Punnuksen massa on $m_2=$ ${{m2}}\\,\\text{kg}$. Kitkaa (liikettä vastustavaa voimaa pintojen välillä) ja ilmanvastusta ei ole. Lanka on kevyt eikä veny. Väkipyörä on kevyt. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
+    "pieni": "Pöydällä on kärry. Sen massa on $m_1=$ ${{m1}}\\,\\text{kg}$. Kärryyn on sidottu lanka. Lanka kulkee väkipyörän (pienen pyörän) yli punnukseen. Punnuksen massa on $m_2=$ ${{m2}}\\,\\text{kg}$. Kitkaa (liikettä vastustavaa voimaa pintojen välillä) ja ilmanvastusta ei ole. Lanka on kevyt eikä veny. Väkipyörä on kevyt. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
     "kuormattu": "Pöydällä on kuormattu kärry. Sen massa on $m_1=$ ${{m1}}\\,\\text{kg}$. Kärrystä lähtee lanka väkipyörän (pienen pyörän) yli riippuvaan punnukseen. Punnuksen massa on $m_2=$ ${{m2}}\\,\\text{kg}$. Kitkaa (liikettä vastustavaa voimaa pintojen välillä) ja ilmanvastusta ei ole. Lanka on kevyt eikä veny. Väkipyörä on kevyt. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
     "mittaus": "Fysiikan mittauksessa kärry liikkuu pöydällä. Kärryn massa on $m_1=$ ${{m1}}\\,\\text{kg}$. Riippuva punnus vetää kärryä langalla, joka kulkee väkipyörän (pienen pyörän) yli. Punnuksen massa on $m_2=$ ${{m2}}\\,\\text{kg}$. Kitkaa (liikettä vastustavaa voimaa pintojen välillä) ja ilmanvastusta ei ole. Lanka on kevyt eikä veny. Väkipyörä on kevyt. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$."
    },
@@ -22,7 +22,7 @@
   },
   "kytketyt-t": {
    "tilanne": {
-    "pieni": "Pöydällä on kevyt kärry. Sen massa on $m_1=$ ${{m1}}\\,\\text{kg}$. Kärryyn on sidottu lanka. Lanka kulkee väkipyörän (pienen pyörän) yli punnukseen. Punnuksen massa on $m_2=$ ${{m2}}\\,\\text{kg}$. Kitkaa (liikettä vastustavaa voimaa pintojen välillä) ja ilmanvastusta ei ole. Lanka on kevyt eikä veny. Väkipyörä on kevyt. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
+    "pieni": "Pöydällä on kärry. Sen massa on $m_1=$ ${{m1}}\\,\\text{kg}$. Kärryyn on sidottu lanka. Lanka kulkee väkipyörän (pienen pyörän) yli punnukseen. Punnuksen massa on $m_2=$ ${{m2}}\\,\\text{kg}$. Kitkaa (liikettä vastustavaa voimaa pintojen välillä) ja ilmanvastusta ei ole. Lanka on kevyt eikä veny. Väkipyörä on kevyt. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
     "kuormattu": "Pöydällä on kuormattu kärry. Sen massa on $m_1=$ ${{m1}}\\,\\text{kg}$. Kärrystä lähtee lanka väkipyörän (pienen pyörän) yli riippuvaan punnukseen. Punnuksen massa on $m_2=$ ${{m2}}\\,\\text{kg}$. Kitkaa (liikettä vastustavaa voimaa pintojen välillä) ja ilmanvastusta ei ole. Lanka on kevyt eikä veny. Väkipyörä on kevyt. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
     "mittaus": "Fysiikan mittauksessa kärry liikkuu pöydällä. Kärryn massa on $m_1=$ ${{m1}}\\,\\text{kg}$. Riippuva punnus vetää kärryä langalla, joka kulkee väkipyörän (pienen pyörän) yli. Punnuksen massa on $m_2=$ ${{m2}}\\,\\text{kg}$. Kitkaa (liikettä vastustavaa voimaa pintojen välillä) ja ilmanvastusta ei ole. Lanka on kevyt eikä veny. Väkipyörä on kevyt. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$."
    },

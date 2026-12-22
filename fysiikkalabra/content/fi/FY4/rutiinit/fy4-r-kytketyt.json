@@ -4,7 +4,7 @@
  "variantit": {
   "kytketyt-a": {
    "tilanne": {
-    "pieni": "Pöydällä olevaan kevyeen kärryyn (massa $m_1=$ ${{m1}}\\,\\text{kg}$) on sidottu lanka. Lanka kulkee väkipyörän yli punnukseen, jonka massa on $m_2=$ ${{m2}}\\,\\text{kg}$. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja venymätön, väkipyörä on kevyt ja $g={{g}}\\,\\text{m/s}^{2}$.",
+    "pieni": "Pöydällä olevaan kärryyn (massa $m_1=$ ${{m1}}\\,\\text{kg}$) on sidottu lanka. Lanka kulkee väkipyörän yli punnukseen, jonka massa on $m_2=$ ${{m2}}\\,\\text{kg}$. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja venymätön, väkipyörä on kevyt ja $g={{g}}\\,\\text{m/s}^{2}$.",
     "kuormattu": "Kuormattu kärry, jonka massa on $m_1=$ ${{m1}}\\,\\text{kg}$, on pöydällä. Siitä lähtee lanka väkipyörän yli riippuvaan punnukseen, jonka massa on $m_2=$ ${{m2}}\\,\\text{kg}$. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja venymätön, väkipyörä on kevyt ja $g={{g}}\\,\\text{m/s}^{2}$.",
     "mittaus": "Fysiikan mittauksessa kärry (massa $m_1=$ ${{m1}}\\,\\text{kg}$) liikkuu pöydällä, kun riippuva punnus (massa $m_2=$ ${{m2}}\\,\\text{kg}$) vetää sitä väkipyörän yli kulkevalla langalla. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja venymätön, väkipyörä on kevyt ja $g={{g}}\\,\\text{m/s}^{2}$."
    },
@@ -22,7 +22,7 @@
   },
   "kytketyt-t": {
    "tilanne": {
-    "pieni": "Pöydällä olevaan kevyeen kärryyn (massa $m_1=$ ${{m1}}\\,\\text{kg}$) on sidottu lanka. Lanka kulkee väkipyörän yli punnukseen, jonka massa on $m_2=$ ${{m2}}\\,\\text{kg}$. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja venymätön, väkipyörä on kevyt ja $g={{g}}\\,\\text{m/s}^{2}$.",
+    "pieni": "Pöydällä olevaan kärryyn (massa $m_1=$ ${{m1}}\\,\\text{kg}$) on sidottu lanka. Lanka kulkee väkipyörän yli punnukseen, jonka massa on $m_2=$ ${{m2}}\\,\\text{kg}$. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja venymätön, väkipyörä on kevyt ja $g={{g}}\\,\\text{m/s}^{2}$.",
     "kuormattu": "Kuormattu kärry, jonka massa on $m_1=$ ${{m1}}\\,\\text{kg}$, on pöydällä. Siitä lähtee lanka väkipyörän yli riippuvaan punnukseen, jonka massa on $m_2=$ ${{m2}}\\,\\text{kg}$. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja venymätön, väkipyörä on kevyt ja $g={{g}}\\,\\text{m/s}^{2}$.",
     "mittaus": "Fysiikan mittauksessa kärry (massa $m_1=$ ${{m1}}\\,\\text{kg}$) liikkuu pöydällä, kun riippuva punnus (massa $m_2=$ ${{m2}}\\,\\text{kg}$) vetää sitä väkipyörän yli kulkevalla langalla. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja venymätön, väkipyörä on kevyt ja $g={{g}}\\,\\text{m/s}^{2}$."
    },
