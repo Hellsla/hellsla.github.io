@@ -1,18 +1,20 @@
-VERDICT: FAIL
-CONTENT-HASH: ca71c4339184
+VERDICT: PASS
+CONTENT-HASH: 0b05b6f5c877
 
 ## Blocking
-- [Major] Picture view, presets "Virran ja jännitteen mittaus" and "Jännitteenjako", 390 and 1280 (lab.js `drawMeter`, `way`) — the new detour also fires when the probe is beside the meter on the far side from its socket. The red lead loops left, vanishes behind the voltmeter and comes out on the right. It reads as two leads plugged into the meter's sides, in a picture meant to teach the voltmeter connection. — Detour only when the probe is above the meter on the socket's own side: add `&& (g.h1[0] - mx) * Math.sign(ex - mx) > 0` to the condition. The load curve keeps its detour; the other two presets get their clean leads back.
+
+None.
 
 ## Polish
-- [Minor] Load curve picture, both widths — the ammeter box covers the rheostat's upper end, its black terminal on the corner. — Make the loop one column wider or move the rheostat down one edge.
-- [Minor] fi Käyttöohje — "napauttaa komponenttia komponenttiriviltä" repeats itself. — "Voit myös napauttaa komponenttirivin painiketta, niin komponentti sijoitetaan vapaaseen paikkaan."
+- [Minor] Load curve, picture view, both widths — the red lead runs under the meter's "V" badge. — Widen the detour a few pixels (`xs` in `drawMeter`).
+- [Minor] Load curve, picture view — the ammeter's black terminal sits on the loop's corner, so no wire shows leaving it to the right. — A loop one column wider would show it.
 
 ## Checked
-- Round-2 findings resolved: load-curve probes clear of both meters, real lamp label two lines beside its lamp, short-circuit wording.
-- Own board captures at 390 and 1280: load, measure, divider, parallel with real lamp, series.
-- Packet shots: diagram-p_load-390, fi-1280-preset5 and preset6, fi-390-diagram-open.
-- Diff of lab.js and language files since the last review; built lab.js matches the source.
+- Round-3 finding resolved: measure and divider leads run cleanly from socket to probe; the load curve keeps its detour; the rheostat is clear of the ammeter.
+- Own board captures at 390 and 1280: load, measure, divider.
+- Packet shots: diagram-p_load-390, fi-1280-preset6.
+- Diff since the last review (lead condition, p_load wiring, one fi sentence); built lab.js matches the source.
+- Other views as judged in rounds 2 and 3; the diff does not touch them.
 
 ## Scores
-illustrations 3 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

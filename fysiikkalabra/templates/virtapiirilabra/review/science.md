@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: ca71c4339184
+CONTENT-HASH: 0b05b6f5c877
 
 ## Blocking
-None. The six items of the first round stay fixed, and the changes since 88539d8fb0 bring no physics error.
+None. The six items of the first round stay fixed, and the latest changes (rheostat place, lead drawing, one fi wording) bring no physics error.
 
 ## Polish
 - `model` item 5: the speed limits could be numbers. At normal speed the speed is constant below 50 mA, so parallel 500 Ω and 1 kΩ branches at 6 V look equal. The upper limit is about 4–5 A, or about 2–2,5 A at "nopea".
 
 ## Checked
-- `p_load`, three rows tall: the circuit is one closed loop, the ammeter is in series and reads positive, and the voltmeter's probes are on the battery's two sides, before the ammeter. It reads E - Rs I in all 300 random draws; E and Rs always have one decimal.
-- Picture and diagram of `p_load` at 1280 px: the red lead goes to the plus side, the plus signs and symbols are right, and the dots run from plus to minus outside the battery. Readings also checked at 390 px.
-- The new lead routing only draws; the probes' points and the solver are unchanged.
-- Real lamp's label on two lines: 1,5 V and 15,0 mA for 1,5 V / 100 Ω.
-- `short_ideal` in fi and fi-easy now names the unequal source voltages exactly; "komponenttiriviltä" is only a wording change.
-- `virtapiirilabra.test.js` passes (6974 checks). The changed line in `ui.test.js` compares the size of the current, which is right because the bottom ammeter is the other way round; that browser test was read, not run.
-- Load curve with 6 V, 0,8 Ω: fit U = -0,800 V/A · I + 6,00 V, right.
+- `p_load` with the rheostat one step lower and a wire in its old place: still one closed loop in series. In the browser at 390 and 1280 px the readings are positive and agree with E = I(R + Rs + R_A). The voltmeter reads E - Rs I in all 300 random draws; E and Rs always have one decimal.
+- The new lead condition only chooses the drawn path; the sockets, the probes' points and the solver are unchanged (judged from the code, no new screenshot).
+- "ylärivillä" (fi how-to) is only a wording change.
+- `virtapiirilabra.test.js` passes (6974 checks). `ui.test.js` follows the rheostat's new place; it was read, not run.
