@@ -173,7 +173,7 @@ Vaihtoehto $16\,\text{h}$ on neljä puoliintumisaikaa, jolloin aktiivisuus on vi
 **Periaate:** Jos malli $eU_\text{k} = hf$ pitäisi täsmälleen, suora kulkisi origon kautta. Systemaattinen virhe, joka vaikuttaa kaikkiin mittauksiin yhtä paljon, siirtää suoraa mutta ei muuta sen kulmakerrointa.
 **Mallivastaus:** Mitatut kynnysjännitteet ovat kaikilla väreillä $0{,}02$–$0{,}07\,\text{V}$ pienempiä kuin malli $\tfrac{hf}{e}$ ennustaa, joten suora leikkaa pystyakselin alapuolelta ($-0{,}1\,\text{V}$).
 
-Yksi syy on, että LEDin valo on leveä spektri ja LED alkaa tuottaa valoa kaistaväliä vastaavalla energialla, joka on pienempi kuin spektrin huipun fotonin energia $hf$. Jos poikkeama olisi vakio, se siirtäisi vain suoraa; koska se vaihtelee värin mukaan, kulmakerroin ja $h$ poikkeavat hieman mallista.
+Yksi syy on, että LEDin valo on leveä spektri ja LED alkaa tuottaa valoa energia-aukkoa vastaavalla energialla, joka on pienempi kuin spektrin huipun fotonin energia $hf$. Jos poikkeama olisi vakio, se siirtäisi vain suoraa; koska se vaihtelee värin mukaan, kulmakerroin ja $h$ poikkeavat hieman mallista.
 
 ### Yleisiä virheitä
 - Kuvaajaan laitetaan aallonpituus taajuuden sijasta, jolloin pisteet eivät ole suoralla.

@@ -173,7 +173,7 @@ The option $16\,\text{h}$ is four half-lives, when the activity is still $0.20\,
 **Principle:** If the model $eU_\text{k} = hf$ held exactly, the line would pass through the origin. A systematic error that affects all the measurements equally shifts the line but does not change its slope.
 **Model answer:** The measured threshold voltages are $0.02$–$0.07\,\text{V}$ smaller for all the colours than the model $\tfrac{hf}{e}$ predicts, so the line crosses the vertical axis below the origin ($-0.1\,\text{V}$).
 
-One cause is that the light of an LED is a wide spectrum, and the LED starts to produce light at the energy corresponding to the band gap, which is smaller than the energy $hf$ of a photon at the peak of the spectrum. If the deviation were constant, it would only shift the line; because it varies with the colour, the slope and $h$ differ slightly from the model.
+One cause is that the light of an LED is a wide spectrum, and the LED starts to produce light at the energy corresponding to the energy gap, which is smaller than the energy $hf$ of a photon at the peak of the spectrum. If the deviation were constant, it would only shift the line; because it varies with the colour, the slope and $h$ differ slightly from the model.
 
 ### Yleisiä virheitä
 - The wavelength is put on the graph instead of the frequency, so the points are not on a line.

@@ -182,6 +182,13 @@ missä $hf$ on fotonin energia, $W$ metallin irrotustyö ja $E_\text{k,max}$ irt
 
 Kun yhtälö kirjoitetaan muotoon $E_\text{k,max} = hf - W$, se on suoran yhtälö: suurin liike-energia kasvaa tasaisesti taajuuden mukana, ja suoran kulmakerroin on Planckin vakio $h$ kaikille metalleille. Eri metallien suorat ovat siksi yhdensuuntaiset, ja ne alkavat vaaka-akselilta kunkin metallin rajataajuudelta. Robert Millikan mittasi tällaisia suoria vuonna 1916 ja sai kulmakertoimesta Planckin vakion. Valon intensiteetti ei esiinny yhtälössä lainkaan.
 
+### Liike-energian mittaaminen: pysäytysjännite
+Elektronien suurin liike-energia mitataan valokennolla. Valo irrottaa elektroneja kennon metallilevystä, katodista. Elektronit lentävät vastapäiselle levylle, anodille, ja piirissä kulkee virta. Kun levyjen välille kytketään elektroneja hidastava jännite, yhä harvempi elektroni pääsee anodille. **Pysäytysjännite** $U_\text{s}$ on pienin hidastava jännite, jolla virta lakkaa kokonaan. Silloin sähkökentän tekemä työ $eU_\text{s}$ riittää juuri pysäyttämään nopeimmatkin elektronit:
+```latex
+eU_\text{s} = E_\text{k,max} = hf - W
+```
+missä $e$ on alkeisvaraus ja $U_\text{s}$ pysäytysjännite ($\text{V}$). Pysäytysjännite voltteina on sama luku kuin suurin liike-energia elektronivoltteina: jos $E_\text{k,max} = 0{,}78\,\text{eV}$, niin $U_\text{s} = 0{,}78\,\text{V}$. Kuvaajassa $(f, U_\text{s})$ pisteet ovat suoralla, jonka kulmakerroin on $\tfrac{h}{e}$ ja joka leikkaa taajuusakselin rajataajuudella $f_0$. Valon kirkastaminen kasvattaa virtaa mutta ei muuta pysäytysjännitettä.
+
 ```pysahdy
 Natriumin irrotustyö on $2{,}4\,\text{eV}$. Fotonin energia kasvaa $3{,}0\,\text{eV}$:sta $6{,}0\,\text{eV}$:iin. Kaksinkertaistuuko elektronien suurin liike-energia?
 ---

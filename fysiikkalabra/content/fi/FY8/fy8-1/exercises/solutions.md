@@ -259,7 +259,7 @@ $$. Suora leikkaa taajuusakselin kohdassa $f_0 \approx 5{,}6 \cdot 10^{14}\,\tex
 \begin{aligned}
 1240\,\text{eV}\,\text{nm} : 2{,}34\,\text{eV} &\approx 530\,\text{nm}
 \end{aligned}
-$$, ja kaikki mitatut aallonpituudet $365$–$505\,\text{nm}$ ovat sitä lyhyempiä, joten estojännitteet ovat positiivisia, kuten taulukossa.
+$$, ja kaikki mitatut aallonpituudet $365$–$505\,\text{nm}$ ovat sitä lyhyempiä, joten pysäytysjännitteet ovat positiivisia, kuten taulukossa.
 
 ## fy8-1-L2-06
 **Annettu:** taulukko $E_\text{k,A}$ ja $E_\text{k,B}$ taajuuksilla $8{,}0$–$11{,}0 \cdot 10^{14}\,\text{Hz}$
@@ -392,7 +392,7 @@ $$, kuten on. Rajataajuus on pienempi kuin kumpikin mittaustaajuus, kuten pitä�
 ## fy8-1-L3-04
 **Annettu:** $\lambda = 400\,\text{nm}$, $P_1 = 1{,}0\,\text{mW}$, $P_2 = 2{,}0\,\text{mW}$, kyllästysvirrat taulukosta $I_1 = 0{,}30\,\mu\text{A}$ ja $I_2 = 0{,}60\,\mu\text{A}$, virta on nolla jännitteellä $U = -0{,}80\,\text{V}$ ja sen alapuolella; $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^8\,\text{m/s}$, $e = 1{,}602 \cdot 10^{-19}\,\text{C}$
 **Kysytty:** kvanttisaanto $\eta$ eli niiden fotonien osuus, jotka irrottavat elektronin, prosentteina (sekä $U_\text{s}$ ja $W$)
-**Periaate:** Estojännite on pienin vastajännite, jolla virta on nolla, ja se pysäyttää nopeimmatkin elektronit: $eU_\text{s} = E_\text{k,max} = hf - W$. Kyllästysvirrassa kaikki irronneet elektronit päätyvät anodille, joten elektronien määrä sekunnissa on $\tfrac{I}{e}$. Fotonien määrä sekunnissa on teho jaettuna yhden fotonin energialla $\tfrac{hc}{\lambda}$.
+**Periaate:** Pysäytysjännite on pienin vastajännite, jolla virta on nolla, ja se pysäyttää nopeimmatkin elektronit: $eU_\text{s} = E_\text{k,max} = hf - W$. Kyllästysvirrassa kaikki irronneet elektronit päätyvät anodille, joten elektronien määrä sekunnissa on $\tfrac{I}{e}$. Fotonien määrä sekunnissa on teho jaettuna yhden fotonin energialla $\tfrac{hc}{\lambda}$.
 **Kaava:** $$\begin{aligned} hf &= W + E_\text{k,max} \\
 E_\text{k,max} &= eU_\text{s} \\
 E_\text{f} &= hf = \dfrac{hc}{\lambda} \\
@@ -406,15 +406,15 @@ N_\text{e} &= \dfrac{I}{e} \\
 $$
 **Muunnokset:** $\lambda = 400\,\text{nm} = 400 \cdot 10^{-9}\,\text{m}$, $P_1 = 1{,}0 \cdot 10^{-3}\,\text{W}$, $I_1 = 0{,}30\,\mu\text{A} = 0{,}30 \cdot 10^{-6}\,\text{A}$; energia $\text{J}$:sta $\text{eV}$:iin jakamalla luvulla $1{,}602 \cdot 10^{-19}$
 **Sijoitus:** a) $U_\text{s} = 0{,}80\,\text{V}$ ja fotonin energia $\tfrac{hc}{\lambda} = \tfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{400 \cdot 10^{-9}\,\text{m}} = 4{,}966 \cdot 10^{-19}\,\text{J} = 3{,}100\,\text{eV}$, joten $W = 3{,}100\,\text{eV} - 0{,}80\,\text{eV} = 2{,}30\,\text{eV}$. b) $N_\text{f} = \dfrac{1{,}0 \cdot 10^{-3}\,\text{W}}{4{,}966 \cdot 10^{-19}\,\text{J}} = 2{,}014 \cdot 10^{15}\,\tfrac{1}{\text{s}}$ ja $N_\text{e} = \dfrac{0{,}30 \cdot 10^{-6}\,\text{A}}{1{,}602 \cdot 10^{-19}\,\text{C}} = 1{,}873 \cdot 10^{12}\,\tfrac{1}{\text{s}}$, joten $\eta = \dfrac{1{,}873 \cdot 10^{12}}{2{,}014 \cdot 10^{15}} = 9{,}30 \cdot 10^{-4} = 0{,}0930\,\%$. c) Teholla $P_2$: $N_\text{f} = 4{,}027 \cdot 10^{15}\,\tfrac{1}{\text{s}}$ ja $N_\text{e} = 3{,}745 \cdot 10^{12}\,\tfrac{1}{\text{s}}$, joten $\eta = 0{,}0930\,\%$ myös nyt.
-**Vastaus:** $\eta = 0{,}093\,\%$, kaksi merkitsevää numeroa kuten tehossa $1{,}0\,\text{mW}$ ja virrassa $0{,}30\,\mu\text{A}$; eli noin yksi fotoni tuhannesta irrottaa elektronin. Lisäksi $U_\text{s} = 0{,}80\,\text{V}$ ja $W = 2{,}30\,\text{eV}$. Estojännite ei muutu, koska yksi elektroni absorboi yhden fotonin, ja sen suurin liike-energia $hf - W$ riippuu vain taajuudesta ja irrotustyöstä.
+**Vastaus:** $\eta = 0{,}093\,\%$, kaksi merkitsevää numeroa kuten tehossa $1{,}0\,\text{mW}$ ja virrassa $0{,}30\,\mu\text{A}$; eli noin yksi fotoni tuhannesta irrottaa elektronin. Lisäksi $U_\text{s} = 0{,}80\,\text{V}$ ja $W = 2{,}30\,\text{eV}$. Pysäytysjännite ei muutu, koska yksi elektroni absorboi yhden fotonin, ja sen suurin liike-energia $hf - W$ riippuu vain taajuudesta ja irrotustyöstä.
 
 Kaksinkertainen teho tuo kaksi kertaa niin monta fotonia mutta ei muuta yhden fotonin energiaa, joten irtoavien elektronien määrä ja kyllästysvirta kaksinkertaistuvat, mutta nopeimpien elektronien liike-energia ei.
 **Järkevyys:** Virtojen suhde $\tfrac{0{,}60\,\mu\text{A}}{0{,}30\,\mu\text{A}} = 2$ on sama kuin tehojen suhde $\tfrac{2{,}0\,\text{mW}}{1{,}0\,\text{mW}} = 2$, joten kvanttisaanto on kummallakin teholla sama. Elektroneja irtoaa paljon vähemmän kuin fotoneja tulee ($1{,}9 \cdot 10^{12}$ ja $2{,}0 \cdot 10^{15}$ sekunnissa), mikä sopii siihen, että suurin osa fotoneista ei irrota elektronia, ja $\eta$ on alle $100\,\%$. Irrotustyö $2{,}30\,\text{eV}$ on lähellä natriumin ja kaliumin arvoja.
 
 ## fy8-1-L3-05
 **Annettu:** kaliumin irrotustyö $W = 2{,}29\,\text{eV}$; lähteet A: $470\,\text{nm}$, $4{,}0\,\text{mW}$, B: $620\,\text{nm}$, $8{,}0\,\text{mW}$ ja C: $365\,\text{nm}$, $1{,}0\,\text{mW}$; yksi elektroni tuhatta irrotukseen riittävää fotonia kohti ($\eta = 0{,}10\,\%$); $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^8\,\text{m/s}$, $e = 1{,}602 \cdot 10^{-19}\,\text{C}$
-**Kysytty:** kennon kokonaisvirta $I$ mikroampeereina (sekä lähteet, jotka irrottavat elektroneja, ja estojännite $U_\text{s}$)
-**Periaate:** Lähde irrottaa elektroneja vain, jos sen fotonin energia $\tfrac{hc}{\lambda}$ on vähintään $W$; teho ei korvaa fotonin energiaa. Irrottavan lähteen fotonien määrä sekunnissa on $N_\text{f} = \tfrac{P\lambda}{hc}$, elektroneja irtoaa $\eta N_\text{f}$ ja virta on $I = e \eta N_\text{f}$. Eri lähteiden virrat summataan. Estojännite määräytyy suurimmasta liike-energiasta, joten sen antaa suurin fotonin energia.
+**Kysytty:** kennon kokonaisvirta $I$ mikroampeereina (sekä lähteet, jotka irrottavat elektroneja, ja pysäytysjännite $U_\text{s}$)
+**Periaate:** Lähde irrottaa elektroneja vain, jos sen fotonin energia $\tfrac{hc}{\lambda}$ on vähintään $W$; teho ei korvaa fotonin energiaa. Irrottavan lähteen fotonien määrä sekunnissa on $N_\text{f} = \tfrac{P\lambda}{hc}$, elektroneja irtoaa $\eta N_\text{f}$ ja virta on $I = e \eta N_\text{f}$. Eri lähteiden virrat summataan. Pysäytysjännite määräytyy suurimmasta liike-energiasta, joten sen antaa suurin fotonin energia.
 **Kaava:** $$\begin{aligned} E_\text{f} &= hf = \dfrac{hc}{\lambda} \\
 P &= N_\text{f}E_\text{f} \\
 N_\text{e} &= \eta N_\text{f} \\
@@ -440,9 +440,9 @@ I_\text{C} &= \dfrac{1{,}0 \cdot 10^{-3}\,\text{W}}{5{,}443 \cdot 10^{-19}\,\tex
 &= 2{,}94 \cdot 10^{-7}\,\text{A}
 \end{aligned}
 $$, joten $I = 1{,}516\,\mu\text{A} + 0 + 0{,}294\,\mu\text{A} = 1{,}810\,\mu\text{A}$. c) $U_\text{s} = \dfrac{3{,}397\,\text{eV} - 2{,}29\,\text{eV}}{e} = 1{,}11\,\text{V}$
-**Vastaus:** $I = 1{,}8\,\mu\text{A}$, kaksi merkitsevää numeroa kuten tehoissa ja osuudessa $0{,}10\,\%$. Elektroneja irrottavat lähteet A ja C; estojännite on $1{,}11\,\text{V}$. Punaisen lähteen B fotonin energia $2{,}00\,\text{eV}$ on pienempi kuin irrotustyö, joten yksikään sen fotoni ei irrota elektronia, vaikka teho on suurin ja fotoneja tulee eniten.
+**Vastaus:** $I = 1{,}8\,\mu\text{A}$, kaksi merkitsevää numeroa kuten tehoissa ja osuudessa $0{,}10\,\%$. Elektroneja irrottavat lähteet A ja C; pysäytysjännite on $1{,}11\,\text{V}$. Punaisen lähteen B fotonin energia $2{,}00\,\text{eV}$ on pienempi kuin irrotustyö, joten yksikään sen fotoni ei irrota elektronia, vaikka teho on suurin ja fotoneja tulee eniten.
 
-Teho vain kertoo fotonien määrän, ja virta syntyy vain fotoneista, joiden energia riittää; estojännite taas riippuu suurimmasta fotonin energiasta, eli ultraviolettilähteestä C.
+Teho vain kertoo fotonien määrän, ja virta syntyy vain fotoneista, joiden energia riittää; pysäytysjännite taas riippuu suurimmasta fotonin energiasta, eli ultraviolettilähteestä C.
 **Järkevyys:** Elektroneja irtoaa yhteensä $\tfrac{1{,}810 \cdot 10^{-6}\,\text{A}}{1{,}602 \cdot 10^{-19}\,\text{C}} = 1{,}13 \cdot 10^{13}$ sekunnissa, mikä on $0{,}10\,\%$ lähteiden A ja C fotonien määrästä $$
 \begin{aligned}
 &9{,}46 \cdot 10^{15} + 1{,}84 \cdot 10^{15} \\
@@ -506,7 +506,7 @@ $$. Se on suurempi kuin metallin A irrotustyö $2{,}3\,\text{eV}$, ja B:n suora 
 **Annettu:** simulaatiosta itse tehty lukema, joten tässä on ratkaisutapa ja esimerkkilukema 16. marraskuuta 2026: natriumilla elektroneja irtoaa vielä aallonpituudella $538\,\text{nm}$, mutta ei enää aallonpituudella $540\,\text{nm}$, joten $\lambda_0 \approx 539\,\text{nm}$. Liukusäätimellä tehty lukema voi poiketa muutaman nanometrin. Vakiot $c = 2{,}998 \cdot 10^8\,\text{m/s}$, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$ ja $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$.
 **Kysytty:** a) millä aallonpituuksilla elektroneja irtoaa; b) rajataajuus $f_0$ ja fotonin energia $hf_0$ yksikössä $\text{eV}$; c) intensiteetin ja taajuuden vaikutus virtaan ja suurimpaan liike-energiaan; d) klassisen aaltomallin riittämättömyys
 **Periaate:** Valosähköisessä ilmiössä yksi fotoni luovuttaa koko energiansa $hf$ yhdelle elektronille, ja elektroni irtoaa vain, jos $hf \geq W$. Rajataajuudella $hf_0 = W$, joten rajataajuutta vastaava fotonin energia on metallin irrotustyö.
-**Kuvaajan lukeminen:** Simulaation virta–jännite-kuvaajassa estojännite on se akun jännite, jolla virta tulee nollaksi, ja energiakuvaajassa elektronien suurin liike-energia luetaan pystyakselilta valitulla aallonpituudella tai taajuudella. Rajalla energiakuvaajan suora alkaa vaaka-akselilta: suurin liike-energia on nolla taajuudella $f_0$. Kohdan b) lukema on kuitenkin suoraan liukusäätimestä: pisin aallonpituus, jolla virta on vielä nollaa suurempi.
+**Kuvaajan lukeminen:** Simulaation virta–jännite-kuvaajassa pysäytysjännite on se akun jännite, jolla virta tulee nollaksi, ja energiakuvaajassa elektronien suurin liike-energia luetaan pystyakselilta valitulla aallonpituudella tai taajuudella. Rajalla energiakuvaajan suora alkaa vaaka-akselilta: suurin liike-energia on nolla taajuudella $f_0$. Kohdan b) lukema on kuitenkin suoraan liukusäätimestä: pisin aallonpituus, jolla virta on vielä nollaa suurempi.
 **Mallivastaus a):** Natriumilla elektroneja irtoaa, kun aallonpituus on lyhyempi kuin noin $540\,\text{nm}$: vihreällä, sinisellä ja violetilla valolla sekä ultraviolettisäteilyllä. Pidemmillä aallonpituuksilla (keltainen, oranssi, punainen) virta on nolla, vaikka intensiteetti olisi suurin. Muut metallit tarvitsevat lyhyemmän aallonpituuden: simulaation mallissa irrotustyö on sinkillä $4{,}3\,\text{eV}$ ja platinalla $6{,}3\,\text{eV}$.
 **Kaava:** $c = f_0\lambda_0$, joten $f_0 = \dfrac{c}{\lambda_0}$, ja rajataajuutta vastaava fotonin energia on $E = hf_0$. Elektronivoltteina $E = \dfrac{hf_0}{1\,\text{eV}}$.
 **Muunnokset:** $\lambda_0 = 539\,\text{nm} = 539 \cdot 10^{-9}\,\text{m}$ ja $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$.
@@ -524,7 +524,7 @@ hf_0 &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \cdot 5{,}562 \cdot 10^{14}\,
 &= 2{,}30\,\text{eV}
 \end{aligned}$$
 
-**Mallivastaus c):** Kun intensiteettia kasvatetaan ja aallonpituus pysyy samana, virta kasvaa, koska fotoneja tulee enemmän ja useampi elektroni irtoaa. Elektronien suurin liike-energia ei muutu: estojännite pysyy samana. Kun aallonpituutta lyhennetään eli taajuutta kasvatetaan, fotonin energia $hf$ kasvaa ja suurin liike-energia $E_\text{k,max} = hf - W$ kasvaa. Intensiteetti ei esiinny yhtälössä lainkaan.
+**Mallivastaus c):** Kun intensiteettia kasvatetaan ja aallonpituus pysyy samana, virta kasvaa, koska fotoneja tulee enemmän ja useampi elektroni irtoaa. Elektronien suurin liike-energia ei muutu: pysäytysjännite pysyy samana. Kun aallonpituutta lyhennetään eli taajuutta kasvatetaan, fotonin energia $hf$ kasvaa ja suurin liike-energia $E_\text{k,max} = hf - W$ kasvaa. Intensiteetti ei esiinny yhtälössä lainkaan.
 **Mallivastaus d):** Klassisen aaltomallin mukaan valon energia tulisi pinnalle tasaisesti ja kirkkaampi valo antaisi elektroneille enemmän energiaa. Silloin riittävän kirkas valo irrottaisi elektroneja millä tahansa aallonpituudella, ja intensiteetin kasvattaminen kasvattaisi liike-energiaa. Havainnot ovat toiset: pitkäaaltoinen valo ei irrota elektroneja millään intensiteetillä, ja intensiteetti muuttaa vain virtaa eikä suurinta liike-energiaa.
 
 Fotonimallissa energia tulee $hf$:n kokoisina annoksina, ja yksi annos luovutetaan yhdelle elektronille. Tästä seuraavat raja $hf \geq W$ ja liike-energian riippuvuus taajuudesta.
