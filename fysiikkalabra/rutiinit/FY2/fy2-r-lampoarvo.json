@@ -1,0 +1,261 @@
+{
+ "v": 1,
+ "id": "fy2-r-lampoarvo",
+ "kurssi": "FY2",
+ "luvut": [
+  "fy2-5"
+ ],
+ "taito": "lampoarvo",
+ "siemen": 20261229,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "energia",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "H": {
+     "yksikko": "MJ/kg",
+     "sn": 2
+    },
+    "m": {
+     "yksikko": "kg",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "takka",
+     "alue": {
+      "H": [
+       "15",
+       "15"
+      ],
+      "m": [
+       "1.0",
+       "6.6"
+      ]
+     }
+    },
+    {
+     "id": "pelletti",
+     "alue": {
+      "H": [
+       "17",
+       "17"
+      ],
+      "m": [
+       "1.0",
+       "5.8"
+      ]
+     }
+    },
+    {
+     "id": "auto",
+     "alue": {
+      "H": [
+       "43",
+       "43"
+      ],
+      "m": [
+       "1.0",
+       "2.3"
+      ]
+     }
+    },
+    {
+     "id": "ahjo",
+     "alue": {
+      "H": [
+       "26",
+       "26"
+      ],
+      "m": [
+       "1.0",
+       "3.8"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "H*m",
+    "yksikko": "MJ",
+    "sn": [
+     "H",
+     "m"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "energia-jaettu",
+     "kaava": "H/m"
+    }
+   ],
+   "kuva": "pics/fy2/rutiini-lampoarvo.png"
+  },
+  {
+   "id": "massa",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "E": {
+     "yksikko": "MJ",
+     "sn": 2
+    },
+    "H": {
+     "yksikko": "MJ/kg",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "takka",
+     "alue": {
+      "H": [
+       "15",
+       "15"
+      ],
+      "E": [
+       "15",
+       "99"
+      ]
+     }
+    },
+    {
+     "id": "pelletti",
+     "alue": {
+      "H": [
+       "17",
+       "17"
+      ],
+      "E": [
+       "17",
+       "99"
+      ]
+     }
+    },
+    {
+     "id": "auto",
+     "alue": {
+      "H": [
+       "43",
+       "43"
+      ],
+      "E": [
+       "43",
+       "99"
+      ]
+     }
+    },
+    {
+     "id": "ahjo",
+     "alue": {
+      "H": [
+       "26",
+       "26"
+      ],
+      "E": [
+       "26",
+       "99"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "E/H",
+    "yksikko": "kg",
+    "sn": [
+     "E",
+     "H"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "massa-kerrottu",
+     "kaava": "E*H"
+    },
+    {
+     "id": "massa-nurin",
+     "kaava": "H/E"
+    }
+   ],
+   "kuva": "pics/fy2/rutiini-lampoarvo.png"
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "energia",
+   "syote": {
+    "H": "15",
+    "m": "3.0"
+   },
+   "vastaus": "45"
+  },
+  {
+   "variantti": "energia",
+   "syote": {
+    "H": "15",
+    "m": "6.6"
+   },
+   "vastaus": "99"
+  },
+  {
+   "variantti": "energia",
+   "syote": {
+    "H": "17",
+    "m": "1.1"
+   },
+   "vastaus": "19"
+  },
+  {
+   "variantti": "energia",
+   "syote": {
+    "H": "26",
+    "m": "2.0"
+   },
+   "vastaus": "52"
+  },
+  {
+   "variantti": "massa",
+   "syote": {
+    "H": "15",
+    "E": "45"
+   },
+   "vastaus": "3.0"
+  },
+  {
+   "variantti": "massa",
+   "syote": {
+    "H": "15",
+    "E": "99"
+   },
+   "vastaus": "6.6"
+  },
+  {
+   "variantti": "massa",
+   "syote": {
+    "H": "17",
+    "E": "19"
+   },
+   "vastaus": "1.1"
+  },
+  {
+   "variantti": "massa",
+   "syote": {
+    "H": "43",
+    "E": "99"
+   },
+   "vastaus": "2.3"
+  },
+  {
+   "variantti": "massa",
+   "syote": {
+    "H": "15",
+    "E": "16"
+   },
+   "vastaus": "1.1"
+  }
+ ]
+}
