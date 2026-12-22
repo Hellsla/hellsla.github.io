@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ca7d0101bc577392
+CONTENT-HASH: a2219c5919b704f8
 
 ## Blocking
 None.
@@ -10,3 +10,4 @@ None.
 
 ## Checked
 fi 390 and 1280, fi-easy 390 sheets; fi, en, fi-easy texts. No pictures.
+Text-only delta (diff of fi, en, fi-easy and the template): arrow context replaced by a fountain; no captures or build.

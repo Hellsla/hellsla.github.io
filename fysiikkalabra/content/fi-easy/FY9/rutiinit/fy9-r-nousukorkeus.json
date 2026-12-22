@@ -5,7 +5,7 @@
   "nk-ms": {
    "tilanne": {
     "pallo": "Pallo heitetään suoraan ylöspäin. Nopeus on aluksi ${{v}}\\,\\text{m/s}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
-    "nuoli": "Nuoli ammutaan suoraan ylöspäin. Nopeus on aluksi ${{v}}\\,\\text{m/s}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
+    "suihkulahde": "Vesi suihkuaa suihkulähteestä suoraan ylöspäin. Nopeus on aluksi ${{v}}\\,\\text{m/s}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
     "trampoliini": "Hyppääjä ponnahtaa trampoliinilta suoraan ylös. Nopeus on aluksi ${{v}}\\,\\text{m/s}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$."
    },
    "kysymys": "Ilmanvastusta ja kitkaa ei lasketa. Kuinka suuri on nousukorkeus lähtökohdasta? Anna vastaus metreinä.",

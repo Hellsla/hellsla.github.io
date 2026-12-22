@@ -42,7 +42,7 @@
     "orsi": "Tanko on tasapaksu ja tuettu keskeltä. Repun massa on ${{m1}}\\,\\text{kg}$, ja se riippuu etäisyydellä ${{r1}}\\,\\text{m}$ tuesta. Laukun massa on ${{m2}}\\,\\text{kg}$. Laukku ripustetaan toiselle puolelle niin, että tanko on vaakasuorassa.",
     "kanto": "Lankku on tasapaksu ja tuettu keskeltä. Yhdellä puolella on säkki, jonka massa on ${{m1}}\\,\\text{kg}$, etäisyydellä ${{r1}}\\,\\text{m}$ tuesta. Toiselle puolelle pannaan säkki, jonka massa on ${{m2}}\\,\\text{kg}$. Lankku pysyy vaakasuorassa."
    },
-   "kysymys": "Kuinka kaukana tuesta toisen kappaleen pitää olla?",
+   "kysymys": "Kuinka kaukana tuesta toisen puolen kuorman pitää olla?",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $m_1={{m1}}\\,\\text{kg}$, $r_1={{r1}}\\,\\text{m}$, $m_2={{m2}}\\,\\text{kg}$. Kysytty: etäisyys $r_2$.",
     "**Periaate.** Tanko on levossa. Siksi momenttien summa tukipisteen suhteen on nolla. Tangon oma paino ei kierrä tankoa, koska tanko on tuettu painopisteestään (massan keskikohdasta).",

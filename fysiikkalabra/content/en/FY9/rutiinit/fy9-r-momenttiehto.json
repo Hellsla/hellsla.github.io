@@ -42,7 +42,7 @@
     "orsi": "A backpack of mass ${{m1}}\\,\\text{kg}$ hangs on a uniform rod supported at its middle, ${{r1}}\\,\\text{m}$ from the support. A bag of mass ${{m2}}\\,\\text{kg}$ is hung on the other side so that the rod is horizontal.",
     "kanto": "A uniform plank is supported at its middle. On one side is a sack of mass ${{m1}}\\,\\text{kg}$ at ${{r1}}\\,\\text{m}$ from the support. A sack of mass ${{m2}}\\,\\text{kg}$ is put on the other side so that the plank stays balanced and horizontal."
    },
-   "kysymys": "How far from the support must the other mass be?",
+   "kysymys": "How far from the support must the load on the other side be?",
    "ratkaisu": [
     "**Given and asked.** Given: $m_1={{m1}}\\,\\text{kg}$, $r_1={{r1}}\\,\\text{m}$, $m_2={{m2}}\\,\\text{kg}$. Asked: the distance $r_2$.",
     "**Principle.** The bar is at rest, so the sum of the moments about the pivot is zero. The weight of the bar causes no moment, because the bar is supported at its centre of gravity.",

@@ -5,7 +5,7 @@
   "nk-ms": {
    "tilanne": {
     "pallo": "A ball is thrown straight up. The initial speed is ${{v}}\\,\\text{m/s}$. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$.",
-    "nuoli": "An arrow is shot straight up. The initial speed is ${{v}}\\,\\text{m/s}$. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$.",
+    "suihkulahde": "The water of a fountain shoots straight up. The initial speed is ${{v}}\\,\\text{m/s}$. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$.",
     "trampoliini": "A jumper leaves a trampoline straight upwards. The initial speed is ${{v}}\\,\\text{m/s}$. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$."
    },
    "kysymys": "Ignore air resistance and friction. What is the rise height above the starting point? Give the answer in metres.",

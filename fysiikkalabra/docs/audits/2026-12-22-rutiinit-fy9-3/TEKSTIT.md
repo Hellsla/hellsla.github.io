@@ -440,7 +440,7 @@ Tavaravaunut (kimmoton törmäys, 2 varianttia):
 **Tilanteet**
 
 - *pallo*: Pallo heitetään suoraan ylös. Lähtönopeus on ${{v}}\,\text{m/s}$. Putoamiskiihtyvyys on $g={{g}}\,\text{m/s}^{2}$.
-- *nuoli*: Nuoli ammutaan suoraan ylös. Lähtönopeus on ${{v}}\,\text{m/s}$. Putoamiskiihtyvyys on $g={{g}}\,\text{m/s}^{2}$.
+- *suihkulahde*: Suihkulähteen vesi suihkuaa suoraan ylös. Lähtönopeus on ${{v}}\,\text{m/s}$. Putoamiskiihtyvyys on $g={{g}}\,\text{m/s}^{2}$.
 - *trampoliini*: Hyppääjä ponnahtaa trampoliinista suoraan ylös. Lähtönopeus on ${{v}}\,\text{m/s}$. Putoamiskiihtyvyys on $g={{g}}\,\text{m/s}^{2}$.
 
 **Kysymys:** Ilmanvastusta ja kitkaa ei oteta huomioon. Kuinka suuri on nousukorkeus lähtökohdasta? Anna vastaus metreinä.
@@ -645,7 +645,7 @@ Tavaravaunut (kimmoton törmäys, 2 varianttia):
 - *orsi*: Tasapaksulla, keskeltä tuetulla orrella riippuu reppu, jonka massa on ${{m1}}\,\text{kg}$, etäisyydellä ${{r1}}\,\text{m}$ tuesta. Toiselle puolelle ripustetaan laukku, jonka massa on ${{m2}}\,\text{kg}$, niin että orsi on vaakasuorassa.
 - *kanto*: Tasapaksu lankku on tuettu keskeltä. Toisella puolella on säkki, jonka massa on ${{m1}}\,\text{kg}$, etäisyydellä ${{r1}}\,\text{m}$ tuesta. Toiselle puolelle pannaan säkki, jonka massa on ${{m2}}\,\text{kg}$, niin että lankku pysyy tasapainossa vaakasuorassa.
 
-**Kysymys:** Kuinka kaukana tuesta toisen kappaleen pitää olla?
+**Kysymys:** Kuinka kaukana tuesta toisen puolen kuorman pitää olla?
 
 **Ratkaisu**
 
