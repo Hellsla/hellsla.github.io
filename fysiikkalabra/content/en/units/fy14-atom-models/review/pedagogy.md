@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 07defef9cd1d0a2a
+CONTENT-HASH: 78a054c0ea3a0bab
 
 ## Blocking
 None.
 
 ## Polish
-- The unit has no "Sovella itsenäisesti" tasks.json. I judged the unit's inquiry as the task set.
-- In the fusion explain task, the first sentence starter nearly gives the first criterion away. This is acceptable scaffolding for a language-support unit.
+- "From a platinum reflector" (opening text and both prediction feedbacks) uses a word the page never explains, right after "thin metal foils". Suggest "when they used a platinum plate as a reflector".
 
 ## Checked
-- Round 5, full mode. The only change since my PASS is the correct-option feedback of the absorb task. It is now short: the two levels, the difference E2 - E1 = 10.2 eV, then the link to dark lines in the Sun's spectrum. It repairs the idea that only an exact difference is absorbed, and it gives nothing away before the student chooses.
-- The distractors still have their own feedback. 2.0 eV is below the smallest jump. 11.0 eV is above the jump but matches no difference. 12.5 eV lies between the 12.1 and 12.75 eV jumps. The numbers agree with E_n = -13.6/n^2.
-- Learning path: Pohdinta, then two committed predictions revealed after their theory, then the evidence, theory, worked example, application and checks. No answer is disclosed before the student acts.
-- The activities fit the topic. The student reads the gold-foil figure, uses the Balmer table and applies the levels. There is no simulation for its own sake.
-- Explain criteria are observable and match the question. The proton task is a genuine variation and its reasonableness check links to the 27 fm of the worked example.
-- Workload fits 75 minutes. The language support is accessible.
-- Not judged: figure captures, because the packet lists none.
+- Delta review (git diff f811d9ee HEAD of this unit only; earlier parts not re-judged).
+- The reflector wording agrees in all three places. The Rutherford explanation, figure and tasks still follow without a gap, and the feedback still shows only after commitment.
+- The line-spectrum figure changed only in its description: it now says that weaker lines below 400 nm are not drawn, which is clearer for a screen-reader user.
+- The visible photon range 1.7-3.3 eV still supports the reasonableness check for 1.89 eV.
+- Capture: 1280 px Investigate, part 1. Wording is legible.
+- Delta 42feddc1..HEAD: the check question now says 'platinum reflector', matching the theory and the Geiger card; the conclusion asked for is unchanged.

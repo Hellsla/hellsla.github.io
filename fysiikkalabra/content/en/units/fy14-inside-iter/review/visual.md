@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 2ba84a770eaa9715
+CONTENT-HASH: 2cebd03595221588
 
 ## Blocking
 - none
@@ -8,9 +8,8 @@ CONTENT-HASH: 2ba84a770eaa9715
 - none
 
 ## Checked
-- Delta review from the PASS at f811d9ee: only change is "your notes" to "your notebook" in the task 4 prompt.
-- Capture opened (stamp matches the hash): fy14-inside-iter-stage-tarkista-1280-2.
-- New wording renders; no clipping or overflow. Other content and scores carried over, not re-judged.
+- Delta `42feddc1..HEAD`; hash from `units.py hash`. Own 390 px renders of the fresh preview (not the stored captures), tiles blocked.
+- Viewed: opening text "at about −269 °C"; sign, unit and wrapping are right. No overflow or KaTeX error.
 
 ## Scores
-illustrations 4 (not re-judged) · typography 5 · English 4 · accessibility 4
+illustrations 4 · typography 5 · English 4 · accessibility 4

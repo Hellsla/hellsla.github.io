@@ -1,6 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: e1c14049ce6a5690
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: afcf804355617738
 
-1. Blocking: none
-2. Checked: stage-selita captures at 390 px and 1280 px showing the box (bonjour selita-390-2/-3, selita-1280-2; lire selita-390-1/-2, selita-1280-1). The box sits right after the paragraph or list it follows, spacing is even, and the Answer opens inline. Built HTML (preview/en) has real <em> tags and no literal asterisks or raw $ in the box. Polish: the French words in the box (finlandais, réacteur) are upright while the body text italicises them; this is optional.
+## Blocking
+- none
+
+## Polish
+- [Minor] Stop-and-think box — French words upright while body text italicises them (carried over, optional).
+
+## Checked
+- Delta `HEAD~1..HEAD` (622ebf2e); hash from `units.py hash`. Own 390 px renders of the fresh preview (not the stored captures), outside requests blocked.
+- Viewed: the "Since February 2025" line under the matching task (wraps cleanly, clear against the text's date). Polish item concerns unchanged text and is carried over. No KaTeX error or horizontal overflow.
+
+## Scores
+illustrations 4 · typography 5 · English 4 · accessibility 4
