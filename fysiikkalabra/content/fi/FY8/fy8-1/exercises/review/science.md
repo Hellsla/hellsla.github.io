@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 71e5a2e80bf99d92
-SCOPE: delta added-exercise from 30e34ca50690ea4b base 80871a5bf658
+CONTENT-HASH: a75e197eac11e5c3
 
 ## Blocking
 
 ## Polish
-- exercises/solutions.md (L2-11, Järkevyys) — "Todellinen auringonvalo sisältää kaikkia aallonpituuksia" could add that most of the 700 W/m² is visible and near-infrared light with photons of 1–3 eV, so the one-wavelength model does not shift the order of magnitude. Optional.
-- Earlier polish items (L1-10 Kaava row, the L3-03 symbol, the ±10 nm reading in L2-10, the source of 544 nm, the answers.py comment) are still open. They were not part of this change.
+- exercises/solutions.md:534 (L2-10) — the PhET simulation's sodium value 2.3 eV (539 nm) stands beside the theory's 525 nm without a reason for the gap — add that the theory uses the table value 2.36 eV.
 
 ## Checked
-- Hash 71e5a2e80bf99d92 at the start and the end. The delta is only `fy8-1-L2-11`. The task uses E = hc/λ and P = NE, which the lesson teaches, so it is in scope.
-- Own recompute: E = 3,61·10⁻¹⁹ J (2,25 eV) and N = 1,94·10²¹ s⁻¹. The mantissa is 1,9 < 3, so the answer is 10²¹. The choice marked correct is right.
-- Defensible range: 600 W with 500 nm gives 1,51·10²¹ and 800 W with 600 nm gives 2,42·10²¹. Both round to 10²¹, the same as the reference estimate. The head estimate of 2·10²¹ also rounds to 10²¹.
-- Wrong choices: energy left in eV gives 700/2,25 = 3,1·10² (mantissa 3,1 ≥ 3, so 10³ ✓). Per cm² gives 1,94·10¹⁷ (10¹⁷ ✓). Using λ = 550·10⁻⁶ m gives 1,94·10²⁴ (10²⁴ ✓). Each feedback names its error correctly.
-- Reason feedbacks: the units argument (W·J against s⁻¹) is right, and so are the 3·10² and 1,9·10²¹ values.
-- The comparison "3 mmol fotoneja sekunnissa" is right: 1,94·10²¹/N_A = 3,2·10⁻³ mol.
-- The solution is complete: symbols first, conversions, substitution, rounding reason, and a range check.
-- The answers.py guard `_oom_fy8_1_L2_11` runs without an assertion error and matches my values.
+- L3-03 Reasonableness: slope 4.133 · 10^-15 eV/Hz, f0 = 5.548 · 10^14 Hz, W = 2.293 eV; the text now says 2.29 eV and potassium, which matches the set (K 2.29, Na 2.36 eV).
+- One script: my own formulas for every changed task, beside answers.py and the stored answers; answers.py and exercises.json also agree for all 22 computed answers.
+- L1-05 0.66 eV; L1-07 5.537 · 10^14 Hz and 541.5 nm; L2-03 1.926 eV; L2-04 2.363 eV; L3-01 6.450 · 10^5 m/s; L3-02 437.6 d → 440 d.
+- L3-05: A and C exceed 2.29 eV, B (2.00 eV) does not; I = 1.810 µA, U_s = 1.107 V.
+- L3-04: W = 2.30 eV "close to sodium and potassium" still holds with 2.36 and 2.29 eV.
+- Comparisons: Cs 579 nm > K 541 nm > Na 525 nm, in the order of falling limit and rising work function.
+- L1-08: 3.40 > 2.36 > 1.91 eV, so the explanation holds.
+- No old work function (2.28, 4.31, 3.68) or 544 nm is left; the remaining 2.3 eV values are measured results, metal A or the PhET model.
+- Hash the same at the start and the end.

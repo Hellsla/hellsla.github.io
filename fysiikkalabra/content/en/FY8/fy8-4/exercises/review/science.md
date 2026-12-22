@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: a6daf3bf862bbc3a
-SCOPE: delta md-paragraphs,numbers,reflow,typography,wording from f6b4c858316a58cf base 64d4935
+CONTENT-HASH: 09ef458f69263387
 
 ## Blocking
-(none)
 
 ## Polish
-- exercises/solutions.md fy8-4-L3-04 Formula — $t$ is both the time in $\tfrac{N}{t}$ and the asked time $t = \tfrac{5000}{r}$ (carried over from the earlier form); a distinct symbol for the collection time would avoid the clash.
 
 ## Checked
-- Diff parsed hunk by hunk: only Formula lines and paragraph breaks changed; no number dropped from a Formula line; answers.py, answers and tolerances untouched.
-- L2-01, L3-02 (Compton): energy conservation hf = hf' + E_k first, then f = c/λ, f' = c/λ', E_k = hc/λ − hc/λ' and λ' = hc/(hc/λ − E_k): correct.
-- L2-04, L2-07, L3-04: P = (N/t)·hf with c = fλ, N/t = Pλ/(hc): correct.
-- L1-07, L1-10: E = hf, c = fλ, E = hc/λ, share E/(m_e c²): correct.
-- Unchanged one-line Formula steps (photon momentum p = h/λ, p = E/c, recoil mv = E/c) still match their solutions.
-- Hash a6daf3bf862bbc3a at start and end.
+- L1-11 (new): p = h/λ = 1.205e-27 kg m/s, order 10^-27; 500–600 nm gives 1.1–1.3e-27, the same decade.
+- L1-11 has one correct choice. The distractors are wrong and their numbers right: λ in µm 1.2e-30; energy 3.6e-19 J → 10^-18; 2.25 eV divided by c 7.5e-9 → 10^-8. The mosquito comparison (6e-22 of 2e-6) holds.
+- L2-05: the column adds up to 5000; one dark band 208/5000 = 4.2 %, the four together 820/5000 = 16.4 %. Correct.
+- L1-10: 17.4 keV is about 7000 times a visible photon's energy, so "thousands of times" is right.
+- The label "Example data:" was removed from four tasks (a teacher decision, work log 8l-b); no value changed.
+- answers.py runs with python -I and its guards pass.
+- Hash the same at start and end.

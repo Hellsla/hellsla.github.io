@@ -1,12 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 981e0559e723dc36
+CONTENT-HASH: 4918fdb1e40d7300
 
 ## Blocking
+- none
 
 ## Polish
-- lesson.md:141 (figure `alkuaineet` aria-label) and lesson.md:440 (summary) — still as in round 2: "the heavier ones form in neutron capture in supernovae and in neutron star collisions" leaves out slow neutron capture in giant stars — e.g. "mainly in neutron capture, for example in supernovae and neutron star collisions".
+- none
 
 ## Checked
-- Delta: inquiry.json koe-1 `names.galaksi` display label "galaksi" -> "galaxy" (English page). The key `galaksi` is unchanged, so the experiment's adapter parameter and the simState keys are untouched; no number, symbol, option, feedback or model answer changed.
-- The rest of the lesson is as approved in round 2 (previous report: all numbers recomputed, figures to scale, sim model, koe-1 setup, assessment items).
-- Content hash 981e0559e723dc36 at start and end.
+- Eight galaxies' v and z; fit through the origin 69.83 km/s/Mpc; galaxies 1, 3, 5, 7 above the line
+- Worked example z = 0.035045, 10 506 km/s, 70.04; transfer 86.0 Mpc, mistakes 84.3, 86 000, 6020
+- Hubble time 1.397e10 a, 13.6e9 a for H0 = 72; year 3.156e7 s right in the corrected feedback
+- Background radiation: 3000/2.725 = 1101, 1.06 mm, 1.2e-3 eV; helium 25 % from n : p = 1 : 7
+- Planck shares 5, 26, 69 %
+- Expansion picture viewed: factor 1.5, shifts 1 : 2 : 3, galaxies do not grow
+- Spectrum and Hubble figures' coordinates agree with their values; check graph's line has slope 72 (figures.py)
+- Neutron-capture wording and helium-4 binding condition right
+- sim.js read, not run in a browser: λ0(1 + z), wave stretch and its exaggeration stated

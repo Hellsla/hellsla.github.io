@@ -1,20 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: a26eb48f21758c0e
+CONTENT-HASH: a6c271c16ef0e45c
 
 ## Blocking
 
 ## Polish
-- lesson-answers.py:964 — the `fit-H0` comment says "69,7", but the least-squares fit through the origin gives 69,83 (sim-spec.md and the koe-1 solution say 69,8). — Write 69,8.
-- lesson.md:552 (summary) and the arrow in figure `alkuaineet` — they leave out the slow neutron capture in giant stars. The body text at line 336 is correct. — Write "muun muassa supernovissa…".
-- sim.js:1153 — the whole wave is drawn in the observed Hα colour, though it stretches along the path. Cosmetic only.
+- lesson-answers.py `fit-H0` comment says 69,7; the least-squares value is 69,8, as the text says — correct the comment.
+- lesson.md:224 — iron is listed among the elements made "aiempien tähtien sisällä"; much of it forms in the supernova explosion itself — "aiemmissa tähdissä ja niiden räjähdyksissä".
 
 ## Checked
-- The round-1 blocking item is fixed. lesson.md:237 and exit-ticket.json:4 now say "kevyimmistä ytimistä (vedystä litiumiin)", and the exit-ticket time span is fixed.
-- I recomputed every number in one script: the hook, the `spektri` figure, the pysähdy boxes, 1/H0 = 1,40·10¹⁰ a, the worked example (70,0), siirto (86,0 Mpc; mistakes 84,3, 86 006 and 6020), tarkistus-2 (72), the virhe item (1,4·10¹³ a), the 1100-fold CMB stretch, helium 25 % and Planck 4,9 / 26,2 / 68,9 %. All agree.
-- The sim implements the model: v = 70·d + own motion, z = v/c, λ = λ0(1+z). The readout rounds v to 10 km/s, which gives the values the feedback and solutions quote. The above/below pattern of the galaxies matches the koe-1 solution.
-- In the light-wave phase, the local wavelength grows linearly by 1 + 8z. The eightfold exaggeration is stated in the note and in the `model` text, and the speed control changes only the phase.
-- koe-1 varies only the galaxy, and simState gives d, dlam, z and v. The slider (40–100) contains 70. The fit's slope is 69,8, a ±7 % tolerance accepts a fit by eye, and the mistakes 50 and 0,0143 are the slider's start value and d/v.
-- Exactly one correct option, with correct feedback, in kertaus, ennuste-1, ennuste-2, virhe and tarkistus-1.
-- Conditions are stated: v = cz for z < 0,1, 1/H0 as an order of magnitude only, scatter from own motion, no centre, and gravity binding galaxies.
-- The CMB decoupling mechanism is right: the photons above 13,6 eV run out and Thomson scattering ends.
-- The figures agree with their numbers. The 1280 px and koe-1 390 px captures show the sim working.
+- The changed figure "alkuaineet", its aria-label, the paragraph and the summary now all name stars (red giants), supernovae and neutron-star mergers as sites of neutron capture; "about half" by the slow process is right.
+- The changed feedback in virhe: 365,25 · 24 · 3600 s = 3,156·10⁷ s, the same constant as in the formula section and the simulation.
+- Recomputed: worked example z = 0,035045, 10 506 km/s, 70,0 km/s/Mpc; siirto 86,0 Mpc (mistakes 84,3; 86 000; 6020); tarkistus-2 72 km/s/Mpc and 13,6·10⁹ a.
+- Hubble time 4,41·10¹⁷ s, 1,40·10¹⁰ a; virhe 1,4·10¹³ a; hook 669,4 and 495,8 nm; figure "spektri" 689,1 nm.
+- Background radiation: 970 nm, 1,3 eV, 1,06 mm, factor 1100, 1,2·10⁻³ eV; helium share 25 % from n : p = 1 : 7.
+- All eight model galaxies follow 70·d plus own motion; residual signs and the values 1800, 2840, 7560 and 19 030 km/s agree with sim, feedback and model answer; origin fit 69,8.
+- v = cz is limited to small z; the Hubble time is called an order-of-magnitude estimate.
+- No centre, expansion of space against motion, bound galaxies, dark matter and dark energy as open questions: right and consistent.
+- One correct option in each choice item; distractor feedback right.
+- Simulation: λ = λ₀(1 + z) for all four lines; the eightfold wave stretch is stated.
