@@ -1510,7 +1510,7 @@
           },
           {
             "to": "card:fy4-mekaaninen-energia",
-            "use": "Ilman kitkaa summa $\\tfrac{1}{2}mv^2 + E_\\text{p}$ säilyy."
+            "use": "Ilman kitkaa ja ilmanvastusta summa $\\tfrac{1}{2}mv^2 + E_\\text{p}$ säilyy."
           },
           {
             "to": "card:fy4-voimakomponentti",
@@ -1676,7 +1676,7 @@
           },
           {
             "to": "card:fy5-perustaajuus",
-            "use": "Kielellä ja avoimessa putkessa ominaistaajuudet ovat perustaajuuden monikertoja."
+            "use": "Kielen ja molemmista päistä avoimen putken taajuudet ovat perustaajuuden monikertoja."
           }
         ],
         "sim": true,
@@ -1755,12 +1755,12 @@
             "use": "Kohtaavat aallot voivat vahvistaa tai heikentää toisiaan."
           },
           {
-            "to": "math:potenssit",
-            "use": "Kahden potenssi: $2^n$ on tulo, jossa luku 2 on tekijänä $n$ kertaa."
-          },
-          {
             "to": "card:fy5-diffraktio",
             "use": "Aalto taipuu esteen reunan taakse, sitä enemmän mitä pidempi aallonpituus on."
+          },
+          {
+            "to": "math:potenssit",
+            "use": "Kahden potenssi: $2^n$ on tulo, jossa luku 2 on tekijänä $n$ kertaa."
           }
         ],
         "sim": false,
