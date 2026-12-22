@@ -129,7 +129,7 @@
             {
               "key": "uncertainty",
               "points": 1,
-              "detail": "The slopes of the extreme lines differ by $\\dfrac{2 \\cdot 0.02\\,\\text{V}}{0.50\\,\\text{A}} = 0.08\\,\\Omega$, so on the basis of the scatter alone $R_\\text{int} = (1.20 \\pm 0.08)\\,\\Omega$."
+              "detail": "The slope of an extreme line differs from that of the fitted line by $\\dfrac{2 \\cdot 0.02\\,\\text{V}}{0.50\\,\\text{A}} = 0.08\\,\\Omega$, so on the basis of the scatter alone $R_\\text{int} = (1.20 \\pm 0.08)\\,\\Omega$."
             },
             {
               "text": "Suggests an improvement that reduces the effect of discharging: the currents in random order, the circuit connected only for the time of the reading, or the series repeated in reverse order and the results compared.",
@@ -327,7 +327,7 @@
             {
               "key": "reasonableness",
               "points": 1,
-              "detail": "The weight $mg \\approx 3.9 \\cdot 10^{-9}\\,\\text{N}$ is only about $2\\,\\%$ of the electric force, so it can be ignored. The field is about a tenth of the dielectric strength of air, so no sparking occurs."
+              "detail": "The weight $mg \\approx 3.9 \\cdot 10^{-9}\\,\\text{N}$ is only about $2\\,\\%$ of the electric force, so it can be ignored. Air resistance is zero at the start, but it grows with the speed and can become significant (part c). The field is about a tenth of the dielectric strength of air, so no sparking occurs."
             }
           ]
         },

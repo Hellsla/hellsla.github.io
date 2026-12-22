@@ -126,7 +126,7 @@ Komponenttien järjestys silmukassa voi olla toinenkin, koska virta on sama silm
 
 ## fy6-1-L1-06
 **Kysytty:** mikä väite sovitusta virran suunnasta ja elektronien liikkeestä on oikein
-**Periaate:** Virran suunta sovittiin ennen kuin elektronit tunnettiin: ulkoisessa piirissä virta kulkee plusnavasta miinusnapaan. Elektronin varaus on negatiivinen, joten elektronit liikkuvat piirissä vastakkaiseen suuntaan, miinusnavasta plusnapaan. Virta ei kulu lampussa, koska varaus kiertää suljetussa piirissä, ja elektronit liikkuvat hitaasti kaikkialla piirissä yhtä aikaa.
+**Periaate:** Virran suunta sovittiin ennen kuin elektronit tunnettiin: ulkoisessa piirissä virta kulkee plusnavasta miinusnapaan. Elektronin varaus on negatiivinen, joten elektronit liikkuvat piirissä vastakkaiseen suuntaan, miinusnavasta plusnapaan. Virta ei kulu lampussa, koska varaus kiertää suljetussa piirissä, ja elektronit liikkuvat hitaasti lähes samanaikaisesti kaikkialla piirissä.
 **Mallivastaus:** Oikea väite on se, jonka mukaan sovittu virran suunta on plusnavasta miinusnapaan ja elektronit liikkuvat vastakkaiseen suuntaan.
 
 Väite, jonka mukaan elektronit liikkuvat samaan suuntaan kuin sovittu virta, on väärin, koska elektronin varaus on negatiivinen.

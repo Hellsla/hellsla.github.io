@@ -134,7 +134,7 @@ The order of the components in the loop could also be different, because the cur
 **Find:** which statement about the conventional direction of current and the movement of electrons is correct
 **Principle:** The direction of current was agreed before electrons were known: in the external circuit the current flows from the positive terminal to the negative terminal. The charge of the electron is negative, so the electrons move in the circuit in the opposite direction, from the negative terminal to the positive terminal.
 
-Current is not used up in the lamp, because the charge circulates in a closed circuit, and the electrons move slowly everywhere in the circuit at the same time.
+Current is not used up in the lamp, because the charge circulates in a closed circuit, and the electrons move slowly, almost simultaneously everywhere in the circuit.
 **Model answer:** The correct statement is the one according to which the conventional direction of current is from the positive terminal to the negative terminal and the electrons move in the opposite direction.
 
 The statement that the electrons move in the same direction as the conventional current is wrong, because the charge of the electron is negative. The statement that current is used up in the lamp is wrong, because the same charge returns from the lamp to the battery and the current is equally large on both sides of the lamp.
