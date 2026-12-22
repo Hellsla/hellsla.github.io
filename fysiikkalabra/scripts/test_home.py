@@ -235,14 +235,17 @@ for lang in i18n.languages():
                        and sum(int(n) for _, n, _ in trows) == len(ihrefs), [(t, n) for t, n, _ in trows])
                 expect(f"{lang} {code}: every investigation is a card with its opening illustration and its question (teacher 2026-11-04)",
                        len(cards) == len(ihrefs) and all('class="ch-img"><svg aria-hidden="true"' in c and 'class="ch-why"' in c for c in cards))
-            if local[code].get("chapters") and not local[code].get("coach"):  # units as cards under the course's chapters (teacher 2026-11-04, scripts/cardgrid.py)
+            seen = [(i, ch) for i, ch in enumerate(local[code].get("chapters", []), 1) if not ch.get("hidden")]   # a hidden chapter is not on the page
+            if local[code].get("chapters") and not seen:
+                expect(f"{lang} {code}: a course whose chapters are all hidden shows no chapter row or unit card", 'class="ch-theme"' not in pg and '<li class="live ch-card">' not in pg)
+            if seen and not local[code].get("coach"):  # units as cards under the course's chapters (teacher 2026-11-04, scripts/cardgrid.py)
                 uc = re.search(r'<ol class="lessons ch-cards" id="unit-cards">(.*?)</ol>', pg, re.S)
                 live = re.findall(r'<li class="live ch-card">(.*?)</li>', uc.group(1), re.S) if uc else []
-                expect(f"{lang} {code}: one section per chapter, its heading without the question (teacher 2026-11-08)", uc and uc.group(1).count('class="ch-theme"') == len(local[code]["chapters"]) and 'class="ch-theme-q"' not in uc.group(1))
+                expect(f"{lang} {code}: one section per chapter, its heading without the question (teacher 2026-11-08)", uc and uc.group(1).count('class="ch-theme"') == len(seen) and 'class="ch-theme-q"' not in uc.group(1))
                 crows = re.findall(r'<li class="ch-theme-row"><h3 class="ch-theme"[^>]*>(\d+) · [^<]+</h3><span class="ch-range">(\d+)[^<]*</span>(?:<div class="ch-intro".*?</div>)?</li>(.*?)(?=<li class="ch-theme-row"|$)', uc.group(1) if uc else "", re.S)
                 expect(f"{lang} {code}: each chapter is a row of its own before its units, in order, with their count (teacher 2026-11-10)",
-                       [int(k) for k, _, _ in crows] == list(range(1, len(local[code]["chapters"]) + 1))
-                       and [int(n) for _, n, _ in crows] == [len(ch["units"]) for ch in local[code]["chapters"]]
+                       [int(k) for k, _, _ in crows] == [i for i, _ in seen]
+                       and [int(n) for _, n, _ in crows] == [len(ch["units"]) for _, ch in seen]
                        and all(len(re.findall(r'<li class="(?:live|soon) ch-card">', body)) == int(n) for _, n, body in crows), [(k, n) for k, n, _ in crows])
                 expect(f"{lang} {code}: every published unit is a card with one link, its opening illustration and its question ({len(live)})",
                        all(len(re.findall(r"<a ", c)) == 1 and 'class="ch-img"><svg aria-hidden="true"' in c and 'class="ch-why"' in c for c in live)

@@ -7,26 +7,17 @@
   var HYP = [["H1", "tahallinen varkaus"], ["H2", "sabotaasi"], ["H3", "onnettomuus ja myöhempi siirtäminen"],
              ["H4", "tekninen vika ja väärinkäsitys"], ["H5", "usean tapahtuman yhdistelmä"]];
   var DEP = [["", "valitse"], ["riippumaton", "riippumaton"], ["jaettu", "jaettu lähde"], ["sama", "sama tapahtuma"]];
-  /* Todisteluettelo: aineisto-oppaan (B2) kohta 6. Ei tuloksia. m = merkinnän paikka kartalla [x,y], t = löytöpaikan piste. */
+  /* Todisteluettelo: aineisto-oppaan (B2) kohta 6, pilotin neljä todistetta. Ei tuloksia. m = merkinnän paikka kartalla [x,y], t = löytöpaikan piste.
+     Todiste näkyy vasta, kun sen luku on näkyvillä kurssisivulla: VALMIIT = local-courses.json CSI:n ei-piilotettujen lukujen yksiköt
+     (test_csi_tutkintakansio.py vaatii, että luettelo vastaa rekisteriä). */
+  var VALMIIT = [];
+  var TODISTEEN_LUKU = { "EV-01": "csi01", "EV-03": "csi03", "EV-12": "csi07", "EV-15": "csi09" };
   var EV = [
     ["EV-01", "Kaksi mustaa raidallista jälkeä lattialla vaunun paikan B edessä; kuvat mittakaavasauvalla; lattian korkeusprofiili; vaunun punnitus ilman laitetta", "valokuvat 07:25; mittaukset 07:50", "FY: mekaniikka (CSI.02)", "jälkien pituus ja leveys valokuvasta; kaltevuus; massa; vierintä- ja liukukitka vertailuvaunulla (EV-02)", [310, 165], [718, 330]],
-    ["EV-02", "Vertailuvaunu VV-1 (sama malli, kouluvarastosta) ja siihen liittyvä vertailukokeiden ohjeistus", "ei rikospaikalta; vertailu", "FY: mekaniikka", "vierintävastus ja liukukitka jousivaa'alla, videoanalyysi jarrutusmatkasta ja nopeudesta", null, null],
     ["EV-03", "Laitteen telemetriatiedosto (CSV): lämpötilat, kosteus, hiilidioksidi, akun jännite, ulkoisen virran tila, kuorma; laitteen tapahtumaloki", "palvelimen tallenne; tiedosto kopioitu 08:05", "FY: lämpö ja sähkö (CSI.03)", "lämpötilahistorian muoto, mallin sovitus, akun energia ja kesto, ajoitukset (aika on laitteen oma kello)", null, null],
-    ["EV-04", "Laitteen mikrofonilokit: äänitaso 10 s välein, spektripiikit, lyhyet leikkeet yli 70 dB:n tapahtumista ja ääniaineiston spektrogrammit", "palvelimen tallenne", "FY: akustiikka (CSI.04)", "taajuus, taso, kesto, spektrogrammi; vertailu luokan omiin referenssiäänityksiin; kellon synkronointi tunnetuilla äänilähteillä", null, null],
-    ["EV-05", "Kylmälaukku (20 L), kaksi jäähdytyselementtiä, viisi ruiskua", "laukku Leenan avaamana, kuvat 07:30", "FY: lämpö (CSI.03)", "jäähdytyselementin sulamislämpö kalorimetrialla, laukun lämmönsiirtokerroin (vertailulaukku VL-1, vertailuelementti VE-1)", [390, 165], [770, 340]],
-    ["EV-06", "Infrapunakuva vaunusta ja kylmälaukusta pe 07:24", "kuva-aineisto", "FY: lämpökuvaus (CSI.03/05)", "pintalämpötilat, emissiviteetin vaikutus", [470, 165], [785, 322]],
-    ["EV-07", "Valokuvat jäljistä ja tuuletinkaapin kolhusta mittakaavasauvalla, kuvattu vinosti", "valokuvat 07:25", "FY: optiikka ja kuva-analyysi (CSI.05)", "mittakaava, perspektiivikorjaus, pituuksien epävarmuus", [550, 165], [860, 330]],
-    ["EV-08", "Kolme valkoista jauhetta J1 (vaunun alahyllyltä, paperikupista), J2 (lattialta kaapin edestä), J3 (kaapin hyllyltä, avattu rasia)", "numeroidut purkit 07:55", "KE: tunnistus (CSI.06)", "liukoisuus, pH, johtavuus, tunnistusreaktiot, systemaattinen analyysi; vertailuaineet A–G", [630, 165], [795, 350]],
-    ["EV-09", "Kirkas neste N1 nimeämättömässä 100 mL:n pullossa vaunun hyllyllä", "pullo 07:55", "KE: tunnistus, FY: optiikka (CSI.06, CSI.05)", "pH, johtavuus, tiheys, taitekerroin; vertailusarja", [710, 165], [778, 318]],
-    ["EV-10", "Kalibrointiliuospullo KAL-B (tähde), sinisen nesteen tahra vaunun alahyllyllä (pyyhkäisy), valmistusohjekortti nimellispitoisuuksineen, tuore vertailuliuos KAL-0", "pullo ja tahranäyte 07:55", "KE: spektrofotometria (CSI.08)", "absorbanssi 630 nm:ssä, Beer–Lambert, kalibrointisuora, pitoisuus, johtavuus", [350, 232], [800, 336]],
-    ["EV-11", "Vesinäyte S-1 (puro, torstaina otettu) ja laitteen lukema sille; Leenan käsimittarin lukema", "näyte 07:55; laitteen loki", "KE: johtavuus ja kalibrointi (CSI.08)", "johtavuus eri mittareilla; kalibrointisuora; epävarmuus", null, null],
     ["EV-12", "Lokikirjan sivu (jäljennös) viidestä merkinnästä sekä kuusi kynää K1–K6: kaksi kynäkupista, yksi per Venla, Leena, Helmi ja Oskari (oma kynä)", "jäljennös ja kynät 08:00", "KE: kromatografia (CSI.07)", "paperikromatografia: Rf-arvot, komponenttien määrä, toistettavuus", null, null],
-    ["EV-13", "Viisi ruiskua V1–V5 (20 mL liuosta/ruisku; hiivapullot), vertailupullo V0 (jääkaapissa torstaista); ruiskujen kuva 07:30; pullojen nesteet", "kuvat ja V4-näyte 07:55", "BI: hiivan kaasuntuotanto (CSI.11), KE: pH, johtavuus, spektrofotometria", "ruiskun tilavuus, kaasuntuotanto lämpötilan funktiona (luokan oma mittaus 5/12/21/30 °C), pH, johtavuus, väri", [430, 232], [772, 346]],
-    ["EV-14", "Tuntematon biologinen näyte B-1: samea suspensio kaapin hyllyllä, ei etikettiä", "putki 07:55", "BI: mikroskopia (CSI.09/11)", "solun koko, muoto, jakautuminen; vertailu tuoreeseen hiivaan R-H", [510, 232], [850, 300]],
-    ["EV-15", "Teippinäytteet T1 (vaunun kahva), T2 (kylmälaukun kannen sisäreuna), T3 (vaunun yläpehmuste), T4 (lattia kaapin edessä): kuidut ja pienet hiukkaset", "teipit kalvolla 08:05", "BI: kuidut ja kasvinosat (CSI.09)", "kuitujen laji ja halkaisija (µm), lukumäärät, tilastollinen vertailu vertailukuituihin R-F1–R-F6", [590, 232], [812, 352]],
-    ["EV-16", "Samat teippinäytteet T1–T4: siitepöly ja kasvinosat", "sama", "BI: siitepöly ja ekologia (CSI.11)", "siitepölytyypit, halkaisija (µm), lukumäärä per cm², edustavuus, kontaminaatio; vertailu R-P1–R-P3", null, null],
-    ["EV-17", "Pyyhkäisynäytteet D1 (vaunun kahva), D2 (kylmälaukun kannen sisäreuna), D3 (tuuletinkaapin kolhun reuna), D4 (negatiivinen kontrolli); kuuden kuvitteellisen henkilön viiteprofiilit", "keinotekoisia: annetaan taulukkona/geelikuvana", "BI: DNA (CSI.10)", "keinotekoisten lokusten alleelit, elektroforeesin periaate, seosten tulkinta, satunnaisvastaavuus, väärä positiivinen", [670, 232], [832, 362]]
-  ];
+    ["EV-15", "Teippinäytteet T1 (vaunun kahva), T2 (kylmälaukun kannen sisäreuna), T3 (vaunun yläpehmuste), T4 (lattia kaapin edessä): kuidut ja pienet hiukkaset", "teipit kalvolla 08:05", "BI: kuidut ja kasvinosat (CSI.09)", "kuitujen laji ja halkaisija (µm), lukumäärät, tilastollinen vertailu vertailukuituihin R-F1–R-F6", [590, 232], [812, 352]]
+  ].filter(function (e) { return VALMIIT.indexOf(TODISTEEN_LUKU[e[0]]) >= 0; });
   var K_V = "csi:v", K_T = "csi:taulu", K_P = "csi:paivakirja:";
   var store = null, taulu = [], paiv = {}, pending = null, selEv = null;
   var $ = function (id) { return document.getElementById(id); };
@@ -290,6 +281,7 @@
     if (!store) $("tallennusinfo").textContent += " Tässä selaimessa tallennus ei ole käytössä: merkinnät säilyvät vain tämän sivun auki ollessa. Vie kansio tiedostoksi.";
     HYP.forEach(function (h) { $("hypdef").appendChild(el("li", { text: h[0] + ": " + h[1] })); });
     buildMap(); buildCards(); layoutMap();
+    if (!EV.length) { $("todisteet").hidden = true; document.querySelector('nav.anchors a[href="#todisteet"]').hidden = true; }
     narrow.addEventListener("change", layoutMap);
     $("suurenna").addEventListener("click", function () { $("kartta").parentNode.classList.toggle("zoom"); layoutMap(); });
     window.addEventListener("beforeprint", function () { [].forEach.call(document.querySelectorAll(".card details"), function (d) { d.open = true; }); });

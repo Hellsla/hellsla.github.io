@@ -730,7 +730,7 @@
     "theme": "csi",
     "language": "fi",
     "sessions": 23,
-    "description": "Kiviruukki CSI on suunniteltu rikostekniikan ja kokeellisen luonnontieteen kurssi, jossa fysiikan, kemian ja biologian mittauksia käytetään todisteiden tulkintaan. Laajuus ja sisältö ovat suunniteltuja ja vahvistettavia.",
+    "description": "Kiviruukki CSI on suunniteltu rikostekniikan ja kokeellisen luonnontieteen kurssi, jossa fysiikan, kemian ja biologian mittauksia käytetään todisteiden tulkintaan.",
     "chapters": [
       {"title": "Kurssin pohjan tarkistus", "question": "Toimiiko kurssin tekninen pohja?", "hidden": true, "units": [{"id": "csi00-nollakoe", "title": "Nollakoe"}]}
     ]

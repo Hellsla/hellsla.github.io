@@ -53,6 +53,13 @@ Kuvaparit: `ennen-jalkeen-1-kartta.webp`, `-2-taulu.webp`, `-3-todisteet.webp` (
 
 **Tekstimuutokset opettajan hyväksyttäväksi:** uudet painikkeet "Suurenna kartta" / "Pienennä kartta"; kartan ohjeesta poistettu lause "Kartta voi vierittyä sivusuunnassa kapealla näytöllä."
 
+## Opettajan päätösten toteutus (B 551, B 552, B 556; koordinaattorin välittäminä)
+Huom. tämän kansion kuvat on otettu ennen näitä muutoksia.
+- Etusivulla ei ole CSI-laattaa, ennen kuin kurssilla on näkyvä luku; `CSI.html` julkaistaan.
+- Kurssikuvauksesta on poistettu toistuva lause "Laajuus ja sisältö ovat suunniteltuja ja vahvistettavia."
+- Tutkintakansiossa on enintään neljä todistetta (EV-01, 03, 12, 15), kukin vasta kun sen luku on näkyvillä (`csi.js` `VALMIIT`; testi vaatii vastaavuuden rekisteriin). Nyt näkyviä lukuja ei ole, joten todisteosio on piilossa. Lukua julkaiseva PR lisää sen tunnuksen `VALMIIT`-luetteloon.
+- **Uusi teksti hyväksyttäväksi (ovi D2):** merkintä "D2 (huoltoovi, ulkoporras pihalle)"; kuvaus "huoltoovi D2 itäseinällä (ulkoporras pihalle, tila on 3. kerroksessa)".
+
 ## Kuvamittarin tekstit, jotka eivät ole B 435:n luettelossa
 Ne eivät näy millään sivulla ennen kuin simulaatio upotetaan. Hyväksytty muoto oli "Osoita mitattavan matkan alku- ja loppupiste."; koodissa se on kaksi riviä (`seuraava_alku`, `seuraava_loppu`).
 
