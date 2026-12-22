@@ -1,16 +1,15 @@
-VERDICT: FAIL
-CONTENT-HASH: 52da159818043105
+VERDICT: PASS
+CONTENT-HASH: b916fcbcac5a7c18
 
 ## Blocking
-- [Major] exercises.json, fy4-3-L1-01 and fy4-3-L1-03 (`reason_prompt`, `reasons`) — the new "Mikä laki perustelee vastauksen?" step, its options and feedback never appear on the page. Both tasks are numeric, and `scripts/build.py` calls `exercise_choice`, the only place that renders `reasons`, only for `choices`, `statements` or `order` (line 937). The built preview/fy4-3.html contains none of the texts, and no capture shows them, also after answering 18 correctly. — The student never gets the justification step, so the authored content is missing. — Render `reasons` for numeric exercises too (a shared build change, with a lint and layout check), or move the two-stage step to a form that renders. Then capture and review the step at 390 px.
+None.
 
 ## Polish
+- [Minor] fy4-3 L3-05 Kaava: the two symbols are now distinct ($F_\text{ka}$ from $F_1+F_2+F_3$, $\Sigma F$ the net force), so round 1's clash is fixed; only noted that "Köyden voima on lukemien keskiarvo" gives a bare $F_\text{ka}$ without saying which reading set the three are.
 
 ## Checked
-- open-exercises-1280-1 and stage-exercises-390-1 (fy4-3).
-- Own 390 px captures of 4-1 and 4-2 with answers entered and solutions open: 4-1 "Oikein", no reason step.
-- preview/fy4-3.html searched for the reason texts (absent); build.py lines 879–937.
-- The diff holds no other changes.
+- Delta (L3-05 Kaava, Sijoitus): opened fy4-3-open-exercises-L3-1280-7.png and fy4-3-open-exercises-L3-1280-8.png (Kaava now: average formula in display, "ensimmäisen lain mukaan" with $\Sigma F = F_\text{ka} - F_\text{k} = 0$ aligned at "=", then $F_\text{k}$ chain; Sijoitus "Lukemien summa $F_1+F_2+F_3$ on $10{,}2\,\text{N}$"; Vastaus and Järkevyys intact, nothing clipped).
+- 1280 px captures only; packet layout checks passed at 360 to 1280 px. Hash unchanged at start and end.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
