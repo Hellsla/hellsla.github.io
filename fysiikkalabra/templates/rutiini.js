@@ -38,7 +38,7 @@
   try { D = JSON.parse(node.textContent); } catch (e) { return; }
   const T = D.t, J = D.js || {};
   const say = (s, v) => String(s).replace(/\{\{(\w+)\}\}/g, (m, n) => (v && n in v ? String(v[n]) : m));
-  const typeset = (el) => { if (window.renderMathInElement) window.renderMathInElement(el, { delimiters: [{ left: '$', right: '$', display: false }], throwOnError: false }); };
+  const typeset = (el) => { if (window.renderMathInElement) window.renderMathInElement(el, { delimiters: [{ left: '$', right: '$', display: false }], throwOnError: false }); if (window.flGlueMath) window.flGlueMath(el); };   // flGlueMath: fraction rows of a chain get room, a full stop stays with its formula (101.1a)
   const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
   const fitMath = (el) => { if (window.flFitMath) window.flFitMath(el); };   // lesson.js: a formula wider than its box gets its own scrolling line (FY9's long chains at 390 px, 46.9)
   const rich = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
