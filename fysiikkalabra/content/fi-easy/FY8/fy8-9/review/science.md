@@ -1,18 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 04e5bd062c86fa03
+CONTENT-HASH: bcd70ed5029abf27
 
 ## Blocking
 
 ## Polish
-- lesson.md, Aika hajoamislaista — "Suhteen $N_0/N$ on oltava suurempi kuin $1$": at $t = 0$ it is exactly 1 — "vähintään $1$".
-- sim.js — koe-2 and koe-3 lock $t$, but *Käynnistä* still runs the clock — disable the button while `t` is locked.
+- inquiry.json `sovitus` solution, Sijoitus — 0,69315 : 0,01013 is 68,43, not the printed 68,45, which comes from the unrounded C — write C = 0,010127 1/s in the reading and the substitution; the answer 68,4 s stays.
+- lesson.md, Eksponenttifunktion sovitus — "Todellisessa mittauksessa pisteet eivät ole täsmälleen mallin käyrällä" lacks the guardrail word "yleensä" (fi has it) — "eivät yleensä ole".
+- lesson.md, Hajoamisvakio ja aktiivisuus — the new text introduces the number $e$, the next paragraph calls it only "Neperin luku" — write "Neperin lukua $e$".
 
 ## Checked
-- The changes since the last PASS are right: sovitus now subtracts the background before halving (206 and 160 around 188 gives 67,8 s, text 68 s); "häviävän pieni" and "yli tuhat puoliintumisaikaa" replace the exact zero; the figure kuvaaja without the 3/4 mark is to scale.
-- One script with my own formulas: worked example 97,65 MBq; λ(Tc-99m) 3,20·10^-5 1/s; Ba-137m 151,9 s; Pa-234m 68,4 s; Etsi virhe 6,24·10^10; ratio 43 900; 1459 half-lives in a year; Cs-137 97,7 %. All agree.
-- Sim model values from the seeded generator (lesson-answers.py): 1600/792/399/208; N0 = 20: 7, 12, 13, 7, 10; N0 = 1600: 792, 800, 783, 815, 805. They equal the feedback and model answer.
-- The fitting table equals the generated data; both data sets are labelled simulated.
-- sim.js: τ = −(T½/ln 2) ln u gives an age-independent probability; the boxes state the limits.
-- koe-1 to koe-3 isolate the varied parameter.
-- Each choice item has exactly one correct option and correct feedback.
-- $\ln$, λ and A = λN are defined correctly; units and conditions are stated.
+- Rechecked after the last edit (only the `siirto` solution changed): the rounding reason is right; both activities and the half-life have three significant figures.
+- `siirto` recomputed: ln 6 / ln 2 = 2,585, t = 15,536 h, answer 15,5 h right; at 15,5 h the activity is still 201 MBq, so the limit is kept. Tolerance accepts 15,2–15,8 h. Hints, law, conversion and the 12–18 h check are right.
+- Iodine-131 stop box: 2,459 half-lives, 19,72 d, 18,2 % left; right.
+- Symbols paragraph: A, N and λ were the mass number, neutron number and wavelength in fy8-8, as said.
+- Number e: 2,718, and the two forms of the law are equal with λ = ln 2 / T½.
+- N from mass: 1 g of Co-60 is 1,00·10^22 nuclei; m is said to be the isotope's mass.
+- Worked example 97,65 MBq; λ(Tc-99m) 3,204·10^-5 1/s; error task 6,24·10^10, 31 %; P/Q 43 900 and 1459 half-lives, 97,7 % left.
+- Own least-squares fit of Pa-234m: C = 0,010127, B = 5,54, T½ = 68,45 s; mistake values 98,7 and 71,8 right.
+- Sim's generator run in Node: 1600/792/399/208; 7, 12, 13, 7, 10; 792, 800, 783, 815, 805, as the feedback says. sim.js read, not run in a browser.
+- koe-1 to koe-3 isolate one parameter; each choice item has one correct option. The decay curve in the formula figure follows the law to scale.

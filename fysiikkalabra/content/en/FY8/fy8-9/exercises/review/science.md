@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 20d1224b50b929e6
+CONTENT-HASH: 991f24a84831c6d2
 
 ## Blocking
 
 ## Polish
-- exercises/solutions.md:406 (L3-04, Answer) — "about 2.7 d" gives no reason for the rounding — add "two significant figures, because another pair of points gives 2.6 d".
+- exercises.json fy8-9-L2-11, text — the added formula calls the number of all potassium atoms $N$, while $A = \lambda N$ and the solution use $N$ for the K-40 nuclei only — say that $m$ is the mass of the potassium and that the formula gives the number of potassium atoms, or use another symbol such as $N_\text{K}$.
 
 ## Checked
-- L3-04: T₂ = 72 h · ln 2 / ln(71.2/32.8) = 64.4 h = 2.68 d, shown as 2.7 d. The pair 120 h and 168 h gives 2.60 d, so two figures suit the data. Tolerance 0.07 accepts 2.51–2.89 d, which covers both.
-- L2-08: 0.5^(40/30) = 0.397. The new reason for two figures (30 a is a rounding of 30.1 a) is right.
-- Shortened captions in L2-05, L2-06 and L2-07: the 10 s interval is still stated in the task text, and in the column heading or the caption, so no data is lost.
-- figures.json: the added description matches the halving curve (1/2, 1/4, 1/8).
-- Hash the same at start and end.
+- Hash the same at the start and the end.
+- The added formula, the Avogadro constant and its unit are right and match the solution and the lesson's paragraph on N from mass.
+- L2-11 recomputed: 2.52·10^20 K-40 nuclei, λ = 1.757·10^-17 1/s, A = 4.43·10^3 Bq, so 10^4 Bq with the limit 3 used.
+- The range 100–180 g gives 3.2–5.7 kBq, as stated.
+- Using all the potassium atoms gives 3.8·10^7 Bq, the 10^8 distractor, and its feedback names that error; exactly one correct option.

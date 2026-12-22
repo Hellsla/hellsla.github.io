@@ -1,12 +1,15 @@
-VERDICT: PASS
+VERDICT: FAIL
 CONTENT-HASH: a6d3723cc808678c
 
 ## Blocking
+- solutions.md:486 (L1-11, reasonableness) — **A**: "Siksi valon liikemäärä huomataan vasta yksittäisissä ilmiöissä, kuten Comptonin ilmiössä" is false, and it now contradicts the lesson. The new subsection says light pushes every surface it strikes, with F = P/c. L1-08 in this set says the push on a mirror can be measured. The small momentum of one photon does not mean that only single events show it: the push of very many photons is measurable and moves a solar sail. — Fix: "Siksi yhden fotonin liikemäärää ei huomaa arjessa. Valon työntö näkyy vasta, kun fotoneja on hyvin paljon ja mittaus on herkkä."
 
 ## Polish
 
 ## Checked
-- Hash a6d3723cc808678c at the start and the end. The delta is two sentences in solutions.md.
-- L2-05: the dark bands 191, 208, 213 and 208 of 5000 are 3,8–4,3 % each and 820/5000 = 16,4 % together, so "kullekin noin 4 %, neljälle yhteensä noin 16 %" is right.
-- Rest-energy task: the X-ray photon has 17,44 keV and visible photons 1,7–3,3 eV, a ratio of 5300–10 300, so "tuhansia kertoja pienempi" is right.
-- No answer, unit or tolerance changed.
+- Hash the same at the start and at the end. The set itself is unchanged since my last PASS; the lesson it rests on gained the radiation-pressure subsection, so I judged the set against it. My earlier PASS did not flag the sentence above.
+- Recomputed all 21 numeric answers with my own formulas in one script; all agree within tolerance.
+- L2-03 (mirror): states perpendicular incidence and reflection straight back; 2h/λ = 8.55·10⁻²⁸ kg·m/s, consistent with the new subsection.
+- L1-08 (mirror): the correct option and the feedback agree with the new subsection.
+- L1-11 comparison: 1.2·10⁻²⁷ / 2·10⁻⁶ = 6·10⁻²², about 10⁻²¹. The number is right; only the conclusion drawn from it is wrong.
+- L2-06: my fit gives a slope of 2.43 pm and 4.86 pm at 180°. L3-05: p_e = 1.57·10⁻²³ kg·m/s; the two kinetic energies, 850 and 854 eV, agree.

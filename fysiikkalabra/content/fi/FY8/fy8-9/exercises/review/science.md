@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: e0737022afb201e7
+CONTENT-HASH: 47c0da85129f3b7f
 
 ## Blocking
 
 ## Polish
-- exercises/solutions.md (fy8-9-L3-04, Vastaus) — "noin 2,7 d" gives no rounding reason. — Add "kaksi merkitsevää numeroa, koska eri pisteparit antavat 2,6–2,9 d".
+- exercises.json fy8-9-L2-11, text — the added formula calls the number of all potassium atoms $N$, while $A = \lambda N$ and the solution use $N$ for the K-40 nuclei only — say that $m$ is the mass of the potassium and that the formula gives the number of potassium atoms, or use another symbol such as $N_\text{K}$.
 
 ## Checked
-- Hash e0737022afb201e7 at the start and the end.
-- L3-04 recomputed: 96 h and 168 h give 64,39 h = 2,683 d (2,7 ✓). A fit to ln A over 96–168 h gives 2,67 d.
-- Tolerance 7 % accepts 2,51–2,89 d. Every pair of the points from 48 h on falls inside it (2,55–2,87 d), so any reasonable late pair is accepted.
-- L2-08: 40/30 half-lives give 39,7 % and T = 30,1 a gives 39,8 %; both round to 40 %, so the new rounding reason is sound.
-- The shorter captions lose nothing: the counting time 10 s stays in the task texts, and in the column headers of both sample tables.
-- answers.py agrees.
+- Hash the same at the start and the end.
+- The added formula, the Avogadro constant and its unit are right and match the solution and the lesson's paragraph on N from mass.
+- L2-11 recomputed: 2,52·10^20 K-40 nuclei, λ = 1,757·10^-17 1/s, A = 4,43·10^3 Bq, so 10^4 Bq with the limit 3 used.
+- The range 100–180 g gives 3,2–5,7 kBq, as stated.
+- Using all the potassium atoms gives 3,8·10^7 Bq, the 10^8 distractor, and its feedback names that error; exactly one correct option.
