@@ -149,6 +149,7 @@ with sync_playwright() as p:
     expect("ended: the answers are back", pg.input_value('[data-kt="fy9-liike#potkulauta"] input[type=text]') == "22,5")
     expect("ended: the task that was not chosen is marked and its points are not counted", pg.locator(".kt-tag").count() == 1)
     expect("ended: the time table has a row per task", pg.locator(".kt-table tbody tr").count() == 5)
+    expect("ended: no header cell of the time table is empty (the corner is a plain cell)", pg.eval_on_selector_all(".kt-table th", "els => els.every((e) => e.textContent.trim())"))
     v = read(pg, VKEY)
     rows = [r for r in v["log"] if r[1] == "fy9-liike#potkulauta"]
     expect("the number's attempt is logged once, as an exam attempt, the first, with its key", len(rows) == 1 and rows[0][2:5] == ["a", "ok", 1] and rows[0][7] == "k", rows)

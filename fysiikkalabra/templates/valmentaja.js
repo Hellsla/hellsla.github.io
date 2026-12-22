@@ -623,7 +623,7 @@
     const draw = () => {
       const lad = ladder(d.log, index, ladderUnit), rows = [];
       for (const x of lad.tiers) {
-        const li = el('li', 'coach-rung' + (x.tier === lad.cur ? ' cur' : '')), h = el('h4', '', T['tier_' + x.tier]);
+        const li = el('li', 'coach-rung' + (x.tier === lad.cur ? ' cur' : '')), h = el('h3', '', T['tier_' + x.tier]);
         const dots = el('span', 'coach-dots'); dots.setAttribute('aria-hidden', 'true');
         for (let i = 0; i < RUNG; i++) dots.append(el('b', i < x.dots ? 'f' : ''));
         const txt = fmt(T.right_n, { n: x.dots, m: RUNG }), cnt = el('span', 'coach-rung-n', txt);
@@ -635,7 +635,8 @@
       list.replaceChildren(...rows);
     };
     sel2.addEventListener('change', () => { ladderUnit = sel2.value; draw(); });
-    draw(); box.append(sel2, list); holder.append(box);
+    const h2 = el('div', 'visually-hidden'); h2.append(el('h2', '', T.ladder_h));   // the view's summary is no heading: the rungs' h3 need an h2 (76.5-G)
+    draw(); box.append(h2, sel2, list); holder.append(box);
   };
   // (69.2) the heat map: the units (rows) by the six competencies (columns), the cells' states of flCoach.cells as a mark, a word and a colour; a cell opens its pack
   // (the tasks with that unit and competency, by tier) beside no new state: nothing here is stored, the open cell is only on the page

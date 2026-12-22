@@ -137,7 +137,7 @@
     cards.forEach((c) => { lock(c.el); restore(c.el, (rec.ans || {})[c.id]); });
     const live = el('div', 'visually-hidden kt-live'); live.setAttribute('role', 'status'); live.setAttribute('aria-live', 'polite');
     const bar = el('div', 'kt-bar'), time = el('span', 'kt-time'), pause = el('button', 'kt-pause'), end = el('button', 'kt-end', T.end), nums = el('div', 'kt-nums');
-    bar.setAttribute('role', 'group'); bar.setAttribute('aria-label', T.time_h);
+    bar.setAttribute('role', 'region'); bar.setAttribute('aria-label', T.time_h);
     time.setAttribute('role', 'timer'); time.setAttribute('aria-live', 'off');
     pause.type = 'button'; end.type = 'button';
     // the task numbers beside the clock: a link to the card; answered = filled, the task being worked on = ringed and aria-current, the rest hollow (the number is
@@ -274,7 +274,7 @@
     total = Math.min(total, spec.pts);
     pts.textContent = fmt(T.points, { got: num(total), max: spec.pts });
     const head = document.createElement('thead'), hr = el('tr');   // three narrow columns so that the table fits a phone: the task and its result, the points, planned / used minutes
-    [['', 'kt-c-task'], [T.points.replace(/\{got\} \/ \{max\}/, '').trim(), 'kt-c-pts'], [T.planned + ' / ' + T.used, 'kt-c-time']].forEach(([t, c]) => { const th = el('th', c, t); th.scope = 'col'; hr.append(th); });
+    [['', 'kt-c-task'], [T.points.replace(/\{got\} \/ \{max\}/, '').trim(), 'kt-c-pts'], [T.planned + ' / ' + T.used, 'kt-c-time']].forEach(([t, c]) => { const th = el(t ? 'th' : 'td', c, t); if (t) th.scope = 'col'; hr.append(th); });
     head.append(hr);
     const body = document.createElement('tbody');
     cards.forEach((c) => {
