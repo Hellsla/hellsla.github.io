@@ -224,7 +224,7 @@ const near = (name, got, want, tol = 1e-6) => check(name, Math.abs(got - want) <
     check(T('Pariston kuormituskäyrä: the battery is unknown'), bat.hidden && s.labels.some((l) => l.s.includes('?')));
     check(T('no table before the first measurement'), s.table.rows.length === 0 && await page.locator('.vl-table').count() === 0 && await page.locator('.vl-meas .vl-hint').isVisible());
     await page.evaluate(([x, y]) => window.virtapiirilabra.place('battery', 'v', x, y, { E: 9, Rs: 1.5 }), [x0, y0]);   // a battery whose values the test knows
-    await tap(k('v', 3, 0));
+    await tap(k('v', 3, 1));
     check(T('the rheostat\'s panel: a slider and its largest resistance'), await page.locator('.vl-panel input[type=range]').count() === 1 && await page.locator('.vl-panel select').count() === 1);
     const Rs = [5, 10, 20, 40];
     for (const R of Rs) { await setRange(0, R); await page.locator('.vl-meas button', { hasText: 'Tallenna mittaus' }).click(); }
@@ -260,10 +260,10 @@ const near = (name, got, want, tol = 1e-6) => check(name, Math.abs(got - want) <
     await page.locator('.vl-meas button', { hasText: 'Tyhjennä taulukko' }).click();
     check(T('Tyhjennä taulukko empties the table and the graph'), (await S()).table.rows.length === 0 && await page.locator('.vl-graph').count() === 0);
     // a rheostat at zero is a plain conductor: the battery is short-circuited through the ammeters
-    await tap(k('v', 3, 0)); await setRange(0, 0);
+    await tap(k('v', 3, 1)); await setRange(0, 0);
     near(T('rheostat at zero: I = E/(Rs + 2 RA)'), Math.abs((await S()).els.find((e) => e.type === 'ammeter').reading), 9 / 1.52, 1e-6);   // (the bottom ammeter has the current through it the other way)
     await page.locator('.vl-panel select').selectOption('0');
-    check(T('largest resistance 10 Ω: the slider\'s range follows'), (await el(k('v', 3, 0))).Rmax === 10 && await page.locator('.vl-panel input[type=range]').getAttribute('max') === '10');
+    check(T('largest resistance 10 Ω: the slider\'s range follows'), (await el(k('v', 3, 1))).Rmax === 10 && await page.locator('.vl-panel input[type=range]').getAttribute('max') === '10');
     // branches side by side with a meter in each, as a parallel circuit is usually drawn (three; two on a phone's board of five columns)
     await page.evaluate((cols) => {
       const L = window.virtapiirilabra; L.clear();

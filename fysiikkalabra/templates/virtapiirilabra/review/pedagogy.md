@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 85babed793e3
+CONTENT-HASH: ca71c4339184
 
 ## Blocking
-None. The earlier finding is fixed: on a phone, tapping a part now scrolls its settings into view (checked at 390×844 and 360×640, with the circuit still visible above), and the visible hint says to tap a part or the switch.
+None.
 
 ## Polish
-- Circuit diagram: the voltmeter's leads are diagonal. Textbook diagrams draw them at right angles; consider that in a later round.
+- Circuit diagram: the voltmeter's leads are diagonal. Textbook diagrams draw them at right angles.
+- Load-curve preset, picture view: the ammeter's box crowds the rheostat at the top right corner. It stays readable.
 
 ## Checked
-- Updated packet texts, the diff of lab.js, and the new screenshots (tap on lamp at 390 px; circuit diagrams of the load-curve and measuring presets). The reading boxes and labels no longer cover the voltmeter's "+" or leads in these.
-- Built fi page in Playwright at 360 and 390 px: tapping the rheostat, two identical readings (shows "Muuta piiriä mittausten välillä"), one meter (shows "Kuvaajaan tarvitaan kaksi mittaria"), preset change clears the table, Kumoa restores it, also after "Tyhjennä taulukko".
-- Not checked: real-finger dragging, keyboard use, screen reader.
+- Delta `88539d8fb0..HEAD` (lab.js, lang fi and fi-easy wording); the changed wording is clear.
+- Built fi page at 390 and 1280 px: the rewired load-curve preset in both views (the voltmeter leads stand clear of the battery label and each other, and the unknown E and R_s stay hidden), and a real lamp's rating on two lines beside it.
+- Earlier checks of the phone settings panel, table clearing and Kumoa, and measurement hints were not repeated; this delta does not touch them.
