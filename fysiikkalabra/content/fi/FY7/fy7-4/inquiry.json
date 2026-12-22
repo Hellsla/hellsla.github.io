@@ -28,7 +28,7 @@
         {
           "text": "$5{,}0\\,\\mu\\text{T}$ eli puolet, koska $B = \\mu_0 I : (2\\pi r)$ on kääntäen verrannollinen etäisyyteen.",
           "correct": true,
-          "feedback": "Oikein. Suoran johtimen kenttä kiertää johdinta ympyröinä, ja sen suuruus on kääntäen verrannollinen etäisyyteen $r$ (luku *Virtajohtimen ja käämin magneettikenttä*): $$\n\\begin{aligned}\n&B \\\\\n&= 10\\,\\mu\\text{T} \\cdot \\dfrac{1{,}0\\,\\text{cm}}{2{,}0\\,\\text{cm}} \\\\\n&= 5{,}0\\,\\mu\\text{T}\n\\end{aligned}\n$$. Tänään tällä kentällä selitetään, miksi kaksi virtajohdinta vetää tai hylkii toisiaan."
+          "feedback": "Oikein. Suoran johtimen kenttä kiertää johdinta ympyröinä, ja sen suuruus on kääntäen verrannollinen etäisyyteen $r$ (luku *Virtajohtimen ja käämin magneettikenttä*): $$\n\\begin{aligned}\n&B \\\\\n&= 10\\,\\mu\\text{T} \\cdot \\dfrac{1{,}0\\,\\text{cm}}{2{,}0\\,\\text{cm}} \\\\\n&= 5{,}0\\,\\mu\\text{T}\n\\end{aligned}\n$$. Tänään tämän kentän avulla selitetään, miksi kaksi virtajohdinta vetää tai hylkii toisiaan."
         },
         {
           "text": "$2{,}5\\,\\mu\\text{T}$ eli neljäsosa, koska kenttä heikkenee etäisyyden neliön mukaan.",
@@ -360,7 +360,7 @@
       "type": "explain",
       "title": "3. Selitä: kaiutin",
       "prompt": "Selitä, miksi kaiuttimen kartio värähtelee samalla taajuudella kuin vahvistimen virta. Selitä myös, miksi kaiuttimen magneetin kenttä tehdään raossa säteittäiseksi.",
-      "model": "Puhekela on magneetin raossa, ja kenttä kohdistaa kelan johtimeen voiman $F = I l B$ kelan akselin suuntaan. Voiman suunta riippuu virran suunnasta. Vahvistimen vaihtovirta vaihtaa suuntaansa signaalin tahdissa, joten voima työntää kelaa ja siihen kiinnitettyä kartiota vuorotellen eteen ja taakse samalla taajuudella. Kartio puristaa ja harventaa ilmaa, ja syntyy saman taajuuden ääniaalto. Homogeenisessa kentässä suljetun kelan vastakkaisiin puoliin kohdistuvat voimat olisivat vastakkaissuuntaiset ja kumoaisivat toisensa, joten kela ei liikkuisi. Säteittäisessä kentässä kelan jokainen kohta on kohtisuorassa kenttää vastaan, joten jokaiseen kohtaan kohdistuu suurin mahdollinen voima ja kaikki voimat osoittavat samaan suuntaan, akselin suuntaan. Silloin kela liikkuu suoraan edestakaisin eikä kallistu.",
+      "model": "Puhekela on magneetin raossa, ja kenttä kohdistaa kelan johtimeen voiman $F = I l B$ kelan akselin suuntaan. Voiman suunta riippuu virran suunnasta. Vahvistimen vaihtovirta vaihtaa suuntaansa signaalin tahdissa, joten voima työntää kelaa ja siihen kiinnitettyä kartiota vuorotellen eteen ja taakse samalla taajuudella. Kartio puristaa ja harventaa ilmaa, ja syntyy saman taajuuden ääniaalto. Homogeenisessa kentässä suljetun kelan vastakkaisiin puoliin kohdistuvat voimat olisivat vastakkaissuuntaiset ja kumoaisivat toisensa, joten kelaan ei kohdistuisi kokonaisvoimaa. Säteittäisessä kentässä kelan jokainen kohta on kohtisuorassa kenttää vastaan, joten jokaiseen kohtaan kohdistuu suurin mahdollinen voima ja kaikki voimat osoittavat samaan suuntaan, akselin suuntaan. Silloin kela liikkuu suoraan edestakaisin eikä kallistu.",
       "criteria": [
         "Kerron, että kenttä kohdistaa virtaa kuljettavaan kelaan voiman ja että voiman suunta riippuu virran suunnasta.",
         "Kytken vaihtovirran suunnan vaihtumisen kartion edestakaiseen liikkeeseen samalla taajuudella.",

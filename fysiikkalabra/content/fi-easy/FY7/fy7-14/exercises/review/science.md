@@ -1,16 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 7f19929160d7f4d9
+CONTENT-HASH: e9e91151040f3915
 
 ## Blocking
 
 ## Polish
-- exercises/solutions.md (fy7-14-L3-05, Kuvaajan lukeminen) — the intercept is called "eikä se ole mittaus", which implies the table rows are measurements, while the task text no longer says what kind of data the table holds. Not an error: the task nowhere claims a measurement was made. If a label is wanted, the caption can carry it.
+- exercises/exercises.json (fy7-14-L2-09, text) — the solution lists "kohtisuora tulo" under Annettu and uses air < coating < glass, but the task states neither perpendicular incidence nor the glass index. The order of magnitude does not depend on either detail in practice — add "Valo tulee kohtisuoraan" to the task, or move the condition from Annettu to Oletukset only.
 
 ## Checked
-- Delta: the diff is one phrase in fy7-14-L3-05, "(esimerkkiaineisto)" removed from the sentence that introduces the table. No number, symbol, answer, unit or tolerance changed; solutions.md and answers.py are untouched.
-- The removal makes no claim false: the sentence says only what the table holds (the distance $x$ of the dark fringes from the line of contact).
-- L3-05 recomputed from the table with my own least-squares fit: slope $\Delta x = 1{,}896\,\text{mm}$, intercept $0{,}05\,\text{mm}$, $D = \dfrac{L}{\Delta x}\cdot\dfrac{\lambda}{2} = 12{,}42\,\mu\text{m}$, equal to the key (12.423, tolerance 4 %). The solution's $12{,}44\,\mu\text{m}$ from the eye fit is inside it.
-- Phase-shift count unchanged and right: only the lower surface (air to glass) inverts, so the contact line is dark with $k = 0$.
-- The label still stands in the two level-2 table tasks of this set; that is a matter of consistent wording, not of physics.
-- Every other task stands as recomputed in the previous report.
-- Hash 7f19929160d7f4d9 at the start and at the end.
+- New task L2-09 recomputed: d = λ : (4n) = 99,64 nm = 9,96·10⁻⁸ m, so 10⁻⁷ m; for 500–600 nm 9,06·10⁻⁸–1,09·10⁻⁷ m, same decade.
+- L2-09 options: 9,96·10¹ m, 9,96·10⁻⁵ m and 5,5·10⁻⁷ m give the decades 10², 10⁻⁴ and 10⁻⁶ under the stated rounding rule; exactly one option is right.
+- L2-09 reasons: one is right; λ : 4 = 137,5 nm gives the same decade, and its feedback says the reasoning is wrong. The two-inversion condition 2nd = λ/2 is right.
+- All rewritten Kaava blocks read in the file as aligned rows: each condition matches its number of inversions, and each rearrangement is correct (L1-02 to L3-06).
+- L3-04: exact film formula gives 5,67 % at 450 nm and 529 nm, so the change from 5,8 % to 5,7 % is right; thin-film limit 2,01 %, amplitudes 0,19 and 0,05 confirmed.
+- L3-02, L3-03, L3-05, L3-06 recomputed: 90,06 %, 592,1 nm, 12,44 µm (key 12,42), 350,4 nm; all agree.
+- Other keys of the changed solutions recomputed from the solutions' given data; all agree with answers.py.
+- Curves recomputed from the figure code: coating minimum 1,26 % at 497 nm, soap minimum 466 nm, maximum 7,7 % at 621 nm; they match the readings in L2-08 and L3-06.
+- The other solution changes are paragraph splits with the same physics.
+- Hash e9e91151040f3915 at the start and at the end (`--exercises --lang fi-easy`).

@@ -304,9 +304,9 @@
    "id": "work-activities",
    "title": "Today's activities, part 2: work",
    "items": [
-    "Essential · Read the safety rules, then fill in the Story Planner ($10\\,\\text{min}$).",
+    "Essential · Read the safety rules, then fill in the Story Planner and answer the six questions ($10\\,\\text{min}$).",
     "Essential · Label your technology and check one number ($5\\,\\text{min}$).",
-    "Essential · Write your story ($20\\,\\text{min}$).",
+    "Essential · Write your story and its “Science behind the story” lines ($20\\,\\text{min}$).",
     "Recommended · Make a simple sketch for the story ($5\\,\\text{min}$).",
     "Recommended · Swap with a neighbour, read and give one piece of feedback ($10\\,\\text{min}$)."
    ],
@@ -386,6 +386,20 @@
    "caption": "A guide and an invented example for the Story Planner. Write your own notes in your notebook; nothing on this page saves or sends them."
   },
   {
+   "type": "lista",
+   "id": "six-questions",
+   "title": "Six questions about your 2040",
+   "lead": "Answer each question in a few words in your notebook. They help you fill in box 5 of the planner, and the last two prepare Step 2.",
+   "items": [
+    "What has changed?",
+    "Who benefits?",
+    "Who might be left out?",
+    "What unexpected consequences have appeared?",
+    "Which parts are scientifically plausible?",
+    "Which parts are speculative?"
+   ]
+  },
+  {
    "type": "teksti",
    "id": "step2",
    "title": "Step 2 · Label your technology and check one number",
@@ -399,6 +413,17 @@
    "title": "Step 3 · Write the story",
    "text": [
     "Write a short story of about $150$ to $250$ words in English, with a start, a turn and an end. Open with the world, put the problem early and show the consequences. Use the frames in the table “English for stories”. One story for each student or pair. In a pair, you plan together and the two of you write one text."
+   ]
+  },
+  {
+   "type": "lista",
+   "id": "science-behind",
+   "title": "Science behind the story",
+   "lead": "Under your story, add three short lines with this heading. They are not part of the story, so the story itself does not have to explain the science.",
+   "items": [
+    "Today: one technology or fact that already exists (established knowledge or a model).",
+    "Forecast: what could develop from it by 2040, and why you think so (a technological possibility). If your technology is speculation or fiction, put it under Imagination.",
+    "Imagination: what you invented for the story (speculation or fiction)."
    ]
   },
   {
@@ -461,6 +486,10 @@
     [
      "The consequences",
      "One social, economic or ethical effect, with who gains and who loses"
+    ],
+    [
+     "Science behind the story",
+     "What exists today, what is a forecast and what is invented are told apart"
     ],
     [
      "The English",
@@ -693,6 +722,7 @@
    "title": "Self-check: yes or not yet",
    "items": [
     "My story has one technology and I gave it a label with a reason.",
+    "I can tell apart what exists today, what is a forecast and what I invented.",
     "One number in my story is checked and I can show the calculation or the source.",
     "A human problem drives the plot, with a start, a turn and an end.",
     "I can say one social, one economic or one ethical consequence and who gains or loses.",
@@ -749,7 +779,7 @@
    "id": "next",
    "title": "Next steps",
    "text": [
-    "In Lesson 15 you check facts and give peer review with the two checklists, edit headlines and captions, and confirm credits. Bring your story, your sketch and your planner."
+    "In Lesson 15 you give peer review, edit headlines and captions, confirm credits and go through the fact-check list, the permission checklist and the editorial checklist. Bring your story, your sketch and your planner."
    ]
   },
   {
@@ -815,8 +845,10 @@
     ],
     "step1",
     "template",
+    "six-questions",
     "step2",
     "step3",
+    "science-behind",
     "step4",
     "step5",
     "further"

@@ -39,7 +39,7 @@ Kymmenesosa tulee, jos unohtaa, että virta on neliössä. Häviöteho ei voi ka
 Järjestys, jossa mikroaallot ja FM-radio ovat vaihtaneet paikkaa, vertaa taajuuksia väärin päin. Pienempi taajuus tarkoittaa pidempää aallonpituutta. Vaihtoehdossa, jossa FM-radio on ensimmäisenä, säteilyt on järjestetty taajuuden kasvun mukaan eikä aallonpituuden. Kun taajuus kasvaa, aallonpituus pienenee.
 
 ### i)
-**Perustelu:** Kokonaisheijastus ytimestä vaippaan alkaa rajakulmasta $\alpha_\text{r}$. Sille pätee $n_1\sin\alpha_\text{r} = n_2\sin 90^\circ$. Siis $\sin\alpha_\text{r} = \tfrac{1{,}44}{1{,}50} = 0{,}96$ ja $\alpha_\text{r} \approx 73{,}7^\circ$. Kulmassa $76^\circ$ kulma on suurempi kuin rajakulma, ja valo heijastuu kokonaan. Kulmassa $70^\circ$ kulma on pienempi, ja osa valosta taittuu vaippaan.
+**Perustelu:** Kokonaisheijastus ytimestä kuoreen alkaa rajakulmasta $\alpha_\text{r}$. Sille pätee $n_1\sin\alpha_\text{r} = n_2\sin 90^\circ$. Siis $\sin\alpha_\text{r} = \tfrac{1{,}44}{1{,}50} = 0{,}96$ ja $\alpha_\text{r} \approx 73{,}7^\circ$. Kulmassa $76^\circ$ kulma on suurempi kuin rajakulma, ja valo heijastuu kokonaan. Kulmassa $70^\circ$ kulma on pienempi, ja osa valosta taittuu kuoreen.
 
 Se, että valo tulee tiheämmästä aineesta, on välttämätön ehto mutta ei riittävä. Siksi väite kummastakin kulmasta ei toimi. Pienempi kulma ei lisää kokonaisheijastusta. Asia on päinvastoin.
 
@@ -227,12 +227,12 @@ Sähköteho on $eI = 0{,}30\,\text{V} \cdot 0{,}50\,\text{A} = 0{,}15\,\text{W}$
 
 ### b)
 **Annettu:** $e_0 = 17{,}5\,\text{V}$, $N = 90$, $A = 0{,}0150\,\text{m}^2$, $f = 40\,\text{Hz}$
-**Kysytty:** vuontiheys $B$
+**Kysytty:** magneettivuon tiheys $B$
 **Periaate:** Pyörivässä käämissä magneettivuo $\Phi = BA\cos(2\pi f t)$ muuttuu sinimuotoisesti. Induktiolain mukaan jännitteen huippuarvo on $N$ kertaa vuon muutosnopeuden huippuarvo.
 **Kaava:** $$\begin{aligned} \Phi &= BA\cos(2\pi f t) \\ e_0 &= NBA \cdot 2\pi f \\ B &= \dfrac{e_0}{NA \cdot 2\pi f} \end{aligned}$$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $B = \dfrac{17{,}5\,\text{V}}{90 \cdot 0{,}0150\,\text{m}^2 \cdot 2\pi \cdot 40\,\text{Hz}} = \dfrac{17{,}5\,\text{V}}{339{,}3\,\text{m}^2/\text{s}} = 0{,}0516\,\text{T}$
-**Vastaus:** Vuontiheys on noin $0{,}052\,\text{T}$.
+**Vastaus:** Magneettivuon tiheys on noin $0{,}052\,\text{T}$.
 **Järkevyys:** Arvo on kymmeniä millitesloja. Sellainen on pienen kestomagneetin tai sähkömagneetin kenttä.
 
 ### c)
@@ -262,22 +262,22 @@ Samalla teholla $P = UI$ suuremman jännitteen virta on pienempi. Johdon häviö
 
 ### a)
 **Annettu:** $\lambda = 532\,\text{nm}$, $L = 1{,}500\,\text{m}$, $k = 1$, $x = 0{,}243\,\text{m}$
-**Kysytty:** hilaväli $d$
+**Kysytty:** hilavakio $d$
 **Periaate:** Maksimin suuntakulma saadaan suorakulmaisesta kolmiosta. Sen kateetit ovat $x$ ja $L$. Maksimi syntyy, kun vierekkäisistä raoista tulevien aaltojen matkaero on kokonaisluku aallonpituuksia.
 **Kaava:** $$\begin{aligned} \tan\theta &= \dfrac{x}{L} \\ d\sin\theta &= k\lambda \\ d &= \dfrac{k\lambda}{\sin\theta} \end{aligned}$$
 **Muunnokset:** $532\,\text{nm} = 5{,}32 \cdot 10^{-7}\,\text{m}$
 **Sijoitus:** $\tan\theta = \dfrac{0{,}243\,\text{m}}{1{,}500\,\text{m}} = 0{,}162$, joten $\theta = 9{,}20^\circ$ ja $d = \dfrac{1 \cdot 5{,}32 \cdot 10^{-7}\,\text{m}}{\sin 9{,}20^\circ} = 3{,}33 \cdot 10^{-6}\,\text{m}$
-**Vastaus:** Hilaväli on noin $3{,}33\,\mu\text{m}$. Vastauksessa on kolme merkitsevää numeroa, kuten mittauksessa.
-**Järkevyys:** Hilaväli on muutaman aallonpituuden kokoinen. Se vastaa noin $300$ viivaa millimetriä kohti, mikä on tavallinen koulun hila.
+**Vastaus:** Hilavakio on noin $3{,}33\,\mu\text{m}$. Vastauksessa on kolme merkitsevää numeroa, kuten mittauksessa.
+**Järkevyys:** Hilavakio on muutaman aallonpituuden kokoinen. Se vastaa noin $300$ viivaa millimetriä kohti, mikä on tavallinen koulun hila.
 
 ### b)
 **Annettu:** $x = 0{,}243$, $0{,}503$ ja $0{,}822\,\text{m}$ kertaluvuilla $1$, $2$ ja $3$, $\Delta x = 2\,\text{mm}$
-**Kysytty:** hilaväli kustakin kertaluvusta, hilaväli parhaana arviona ja luotettavin kertaluku
-**Periaate:** Jokaisesta maksimista voi laskea hilavälin. Lukemaepävarmuus siirtyy tulokseen. Siirretään $x$:ää arvon $\pm\Delta x$ verran ja katsotaan, kuinka paljon $d$ muuttuu.
+**Kysytty:** hilavakio kustakin kertaluvusta, hilavakio parhaana arviona ja luotettavin kertaluku
+**Periaate:** Jokaisesta maksimista voi laskea hilavakion. Lukemaepävarmuus siirtyy tulokseen. Siirretään $x$:ää arvon $\pm\Delta x$ verran ja katsotaan, kuinka paljon $d$ muuttuu.
 **Kaava:** $$\begin{aligned} d\sin\theta &= k\lambda \\ \theta &= \arctan\dfrac{x}{L} \\ d &= \dfrac{k\lambda}{\sin\theta} \\ \Delta d &= \dfrac{d_{x-\Delta x} - d_{x+\Delta x}}{2} \end{aligned}$$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $k = 1$: $d = 3{,}327\,\mu\text{m}$. $k = 2$: $\theta = 18{,}54^\circ$ ja $d = \dfrac{2 \cdot 0{,}532\,\mu\text{m}}{\sin 18{,}54^\circ} = 3{,}347\,\mu\text{m}$. $k = 3$: $\theta = 28{,}72^\circ$ ja $d = \dfrac{3 \cdot 0{,}532\,\mu\text{m}}{\sin 28{,}72^\circ} = 3{,}321\,\mu\text{m}$. Keskiarvo on $\dfrac{3{,}327 + 3{,}347 + 3{,}321}{3}\,\mu\text{m} = 3{,}33\,\mu\text{m}$. Epävarmuudet ovat $\pm 27\,\text{nm}$, $\pm 12\,\text{nm}$ ja $\pm 6\,\text{nm}$ eli $0{,}8\,\%$, $0{,}4\,\%$ ja $0{,}2\,\%$.
-**Vastaus:** Hilaväli on parhaana arviona $3{,}33\,\mu\text{m}$ (noin $300$ viivaa/mm). Kertaluku $k = 3$ antaa luotettavimman tuloksen.
+**Vastaus:** Hilavakio on parhaana arviona $3{,}33\,\mu\text{m}$ (noin $300$ viivaa/mm). Kertaluku $k = 3$ antaa luotettavimman tuloksen.
 **Järkevyys:** Kaikki kolme tulosta ovat $0{,}8\,\%$:n sisällä toisistaan, joten ne sopivat yhteen. Suurimmalla kertaluvulla $x$ on suurin. Sama lukemavirhe $2\,\text{mm}$ on silloin pienin osa siitä. Kertalukujen $2$ ja $3$ tulokset poikkeavat toisistaan $0{,}026\,\mu\text{m}$. Se on enemmän kuin niiden lukemaepävarmuuksien summa $0{,}018\,\mu\text{m}$. Mukana on siis myös muita virheitä, esimerkiksi etäisyyden $L$ virhe tai se, ettei säde ole aivan kohtisuorassa.
 
 ### c)
@@ -299,7 +299,7 @@ Korkeammilla kertaluvuilla valo leviää leveämmälle ja spektrit menevät pä�
 
 ### Yleisiä virheitä
 - Kulma lasketaan kaavalla $\sin\theta = x / L$ kaavan $\tan\theta = x/L$ sijaan (a).
-- Hilaväli lasketaan kertoimella $k = 1$ kaikille maksimeille (b).
+- Hilavakio lasketaan kertoimella $k = 1$ kaikille maksimeille (b).
 - Kertaluvun yläraja pyöristetään ylöspäin ($7$) (c).
 - Värien järjestystä ei selitetä. Sanotaan vain, että "hila hajottaa valon", mutta ei kerrota, miksi violetti on lähempänä keskimaksimia (d).
 
@@ -431,9 +431,9 @@ Kaksi muuntajaa, joiden häviö on $0{,}5\,\%$ kummallakin, hukkaisi noin $120\,
 **Annettu:** $b = 2{,}76 \cdot 10^{-3}\,\text{m} \cdot \text{K}$, kirjallisuuden arvo $2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}$, $\Delta T = 50\,\text{K}$, $\Delta\lambda = 15\,\text{nm}$
 **Kysytty:** poikkeama, onko se satunnainen vai systemaattinen, ja virhelähde
 **Periaate:** Verrataan poikkeamaa mittauksen satunnaiseen epävarmuuteen. Jos poikkeama on suurempi, syy on todennäköisesti systemaattinen.
-**Kaava:** suhteellinen poikkeama $\dfrac{b_\text{kirj} - b}{b_\text{kirj}}$ ja suhteellisten epävarmuuksien yhdistelmä $\sqrt{(\Delta T/T)^2 + (\Delta\lambda/\lambda)^2}$
+**Kaava:** suhteellinen poikkeama $\dfrac{b_\text{kirj} - b}{b_\text{kirj}}$ ja suhteellisten epävarmuuksien summa $\tfrac{\Delta T}{T} + \tfrac{\Delta\lambda}{\lambda}$
 **Muunnokset:** Poikkeama prosentteina: kerrotaan $100\,\%$:lla.
-**Sijoitus:** $\dfrac{2{,}898 - 2{,}76}{2{,}898} = 0{,}048$. Satunnainen epävarmuus pienimmällä lämpötilalla on $$\begin{aligned} &\sqrt{(50/2200)^2 + (15/1262)^2} \\ &= 0{,}026 \end{aligned}$$ eli noin $2$–$3\,\%$.
+**Sijoitus:** $\dfrac{2{,}898 - 2{,}76}{2{,}898} = 0{,}048$. Satunnainen epävarmuus pienimmällä lämpötilalla on $\tfrac{50\,\text{K}}{2200\,\text{K}} + \tfrac{15\,\text{nm}}{1262\,\text{nm}} = 0{,}023 + 0{,}012 = 0{,}035$, eli noin $3{,}5\,\%$.
 **Vastaus:** Tulos on noin $4{,}8\,\%$ pienempi kuin kirjallisuuden arvo. Poikkeama on suurempi kuin satunnainen epävarmuus. Kaikki yksittäiset tulot $\lambda_\text{max} T$ ovat myös kirjallisuuden arvon samalla puolella. Ero on siis todennäköisesti systemaattinen. Mahdollinen virhelähde on, että volframi ei ole musta kappale. Sen emissiokyky eli kyky säteillä pienenee aallonpituuden kasvaessa. Huippu siirtyy hieman lyhyemmälle aallonpituudelle, ja $b$ tulee liian pieneksi.
 **Järkevyys:** Muutaman prosentin poikkeama on uskottava, kun lanka ei ole täydellinen musta kappale ja lämpötila on arvioitu epäsuorasti.
 

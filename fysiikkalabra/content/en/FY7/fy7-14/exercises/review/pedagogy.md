@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 3f2e828fc2f8483e
+CONTENT-HASH: 67c743be0344cb80
 
 ## Blocking
 
 ## Polish
-- exercises.json fy7-14-L2-09 — feedback "The result has same order of magnitude" lost its article; write "has the same order of magnitude" (and note it differs from the correct decade only by wording: the 10^-7 vs 10^-6 distinction is the real point).
+- content/en/FY7/fy7-14/exercises/exercises.json:336 — "The result has same order of magnitude" lacks the article (carried over from the previous report); write "The result has the same order of magnitude".
 
 ## Checked
-- Delta only: L2-09 distractor changed, one feedback line, solution reasonableness, answers.py.
-- New 10^2 m distractor: 550/(4·1.38)=99.6 read as metres = 9.96e1 m, decade 2; single named slip, feedback repairs it with the unit conversion. Previous border-value polish resolved.
-- Remaining distractors 10^-4 (nm as µm) and 10^-6 (d = λ, 5.5e-7 m) stay clear of the rounding border.
-- Reasonableness now says about a fifth of the wavelength (99.6:550 ≈ 0.18): correct, garbled wording fixed.
-- Language checked: en. Hash 3f2e828fc2f8483e at start and end.
+- Delta only: solutions.md L3-04 c) reflectance changed from 5.8 % to 5.7 %.
+- 5.7 % agrees with the exact thin-film maximum (5.67 %) for indices 1.00, 1.47 and 1.33; the minimum 2.0 % matches.
+- "Almost three times as strongly" still holds (5.7 : 2.0 is about 2.8).
+- The fi and fi-easy solutions give the same 5,7 %.
+- Figures and drawings: teacher approval only, no content change to judge.
+- Language checked: en. Hash 67c743be0344cb80 at start and end.

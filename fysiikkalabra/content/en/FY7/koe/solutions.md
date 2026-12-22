@@ -227,12 +227,12 @@ The electrical power $eI = 0.30\,\text{V} \cdot 0.50\,\text{A} = 0.15\,\text{W}$
 
 ### b)
 **Given:** $e_0 = 17.5\,\text{V}$, $N = 90$, $A = 0.0150\,\text{m}^2$, $f = 40\,\text{Hz}$
-**Find:** the flux density $B$
+**Find:** the magnetic flux density $B$
 **Principle:** In a rotating coil the magnetic flux $\Phi = BA\cos(2\pi f t)$ changes sinusoidally, and by the law of induction the peak value of the voltage is $N$ times the peak rate of change of the flux.
 **Formula:** $$\begin{aligned} \Phi &= BA\cos(2\pi f t) \\ e_0 &= NBA \cdot 2\pi f \\ B &= \dfrac{e_0}{NA \cdot 2\pi f} \end{aligned}$$
 **Conversions:** Not needed.
 **Substitution:** $B = \dfrac{17.5\,\text{V}}{90 \cdot 0.0150\,\text{m}^2 \cdot 2\pi \cdot 40\,\text{Hz}} = \dfrac{17.5\,\text{V}}{339.3\,\text{m}^2/\text{s}} = 0.0516\,\text{T}$
-**Answer:** The flux density is about $0.052\,\text{T}$.
+**Answer:** The magnetic flux density is about $0.052\,\text{T}$.
 **Reasonableness:** The value is of the order of tens of millitesla, like the field of a small permanent magnet or an electromagnet.
 
 ### c)
@@ -431,9 +431,9 @@ Two transformers with a loss of $0.5\,\%$ each would waste about $120\,\text{kW}
 **Given:** $b = 2.76 \cdot 10^{-3}\,\text{m} \cdot \text{K}$, literature value $2.898 \cdot 10^{-3}\,\text{m} \cdot \text{K}$, $\Delta T = 50\,\text{K}$, $\Delta\lambda = 15\,\text{nm}$
 **Find:** the deviation, whether it is random or systematic, and a source of error
 **Principle:** The deviation is compared with the random uncertainty of the measurement: if the deviation is greater, the cause is probably systematic.
-**Formula:** relative deviation $\dfrac{b_\text{lit} - b}{b_\text{lit}}$ and the combination of the relative uncertainties $\sqrt{(\Delta T/T)^2 + (\Delta\lambda/\lambda)^2}$
+**Formula:** relative deviation $\dfrac{b_\text{lit} - b}{b_\text{lit}}$ and the sum of the relative uncertainties $\tfrac{\Delta T}{T} + \tfrac{\Delta\lambda}{\lambda}$
 **Conversions:** The deviation as a percentage: multiply by $100\,\%$.
-**Substitution:** $\dfrac{2.898 - 2.76}{2.898} = 0.048$. The random uncertainty at the lowest temperature is $$\begin{aligned} &\sqrt{(50/2200)^2 + (15/1262)^2} \\ &= 0.026 \end{aligned}$$, that is, about $2$–$3\,\%$.
+**Substitution:** $\dfrac{2.898 - 2.76}{2.898} = 0.048$. The random uncertainty at the lowest temperature is $\tfrac{50\,\text{K}}{2200\,\text{K}} + \tfrac{15\,\text{nm}}{1262\,\text{nm}} = 0.023 + 0.012 = 0.035$, that is, about $3.5\,\%$.
 **Answer:** The result is about $4.8\,\%$ smaller than the literature value. The deviation is greater than the random uncertainty, and all the individual products $\lambda_\text{max} T$ are on the same side of the literature value, so the difference is probably systematic. A possible source of error is that tungsten is not a black body: its emissivity decreases as the wavelength increases, so the peak shifts slightly to a shorter wavelength and $b$ comes out too small.
 **Reasonableness:** A deviation of only a few per cent is plausible when the filament is not a perfect black body and the temperature has been estimated indirectly.
 

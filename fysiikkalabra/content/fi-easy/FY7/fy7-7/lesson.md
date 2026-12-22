@@ -11,7 +11,7 @@
 ### Pyörivä käämi magneettikentässä
 Luvussa *Sähkömagneettinen induktio* käämiin syntyi induktiojännite, kun sen läpi kulkeva magneettivuo muuttui. **Generaattori** on laite, joka muuttaa pyörimisen sähköksi. Se saa vuon muuttumaan pyörittämällä käämiä magneetin napojen välissä.
 
-Kun käämin taso on kohtisuorassa kenttää vastaan, kenttäviivoja kulkee käämin läpi eniten. Silloin vuo on suurin, $\Phi = BA$. Neljänneskierroksen jälkeen käämin taso on kentän suuntainen. Yksikään kenttäviiva ei kulje käämin läpi, joten vuo on nolla. Seuraavan neljänneksen jälkeen kenttä kulkee käämin läpi taas kohtisuoraan, mutta käämin toiselta puolelta. Silloin vuo on $-BA$. Kun käämi pyörii tasaisesti, vuo vaihtelee siis koko ajan arvojen $BA$ ja $-BA$ välillä.
+Kun käämin taso on kohtisuorassa kenttää vastaan, kenttäviivoja kulkee käämin läpi eniten. Silloin vuo on suurin, $\Phi = BA$. Neljänneskierroksen jälkeen käämin taso on kentän suuntainen. Yksikään kenttäviiva ei kulje käämin läpi, joten vuo on nolla. Seuraavan neljänneksen jälkeen kenttä kulkee käämin läpi taas kohtisuoraan, mutta käämin toiselta puolelta. Silloin vuo on $-BA$. Kun käämi pyörii tasaisesti, vuo vaihtelee siis koko ajan arvojen $BA$ ja $-BA$ välillä. Väliasennoissa vuo saadaan näin. Käämi on kääntynyt kulman $\varphi$ asennosta, jossa sen taso on kohtisuorassa kenttää vastaan. Silloin käämi näyttää kentän suunnasta katsottuna kaventuneen. Kenttäviivoja kulkee sen läpi vain pinta-alan $A\cos\varphi$ verran, joten $\Phi = BA\cos\varphi$. Kun käämi pyörii tasaisesti, kulma kasvaa tasaisesti, $\varphi = 2\pi f t$. Siksi vuo vaihtelee kosinin tavoin.
 
 <svg data-fig="generator" viewBox="0 0 600 360" role="img" aria-label="Periaatekuva vaihtovirtageneraattorista, ei mittakaavassa. Ylhäällä on magneetin N-napa ja alhaalla S-napa, joten magneettikenttä osoittaa alaspäin. Napojen välissä on kuparinen käämi. Käämiä pyöritetään vaakasuoran akselin ympäri. Käämin johtimen päät on kytketty akselilla oleviin kahteen liukurenkaaseen. Renkaita koskettavat hiiliharjat. Harjoista johdot kulkevat lamppuun." style="max-width:100%;font-size:24px">
   <image href="pics/fy7/fy7-7-generator.webp" x="0" y="0" width="600" height="370" preserveAspectRatio="none"/>
@@ -175,7 +175,7 @@ Yhdessä kierroksessa jännite on siis $2 B l \cdot \pi f b \sin\theta = BA \cdo
 </svg>
 
 ### Tehollinen arvo
-Vaihtojännitteen keskiarvo yhden jakson aikana on nolla. Lamppu tai vastus lämpenee silti, koska teho $p = ui$ on positiivinen kummallakin virran suunnalla. Vastuksen teho vaihtelee nollan ja huippuarvon $P_0 = U_0 I_0$ välillä. Sen keskiarvo on puolet huippuarvosta.
+Vaihtojännitteen keskiarvo yhden jakson aikana on nolla. Lamppu tai vastus lämpenee silti, koska teho $p = ui$ on positiivinen kummallakin virran suunnalla. Vastuksen teho vaihtelee nollan ja huippuarvon $P_0 = U_0 I_0$ välillä. Sen keskiarvo on puolet huippuarvosta. Keskimääräinen teho on siis $P = \tfrac{1}{2} U_0 I_0$. Puolikas jaetaan tasan jännitteelle ja virralle: $\tfrac{1}{2} U_0 I_0 = \tfrac{U_0}{\sqrt{2}} \cdot \tfrac{I_0}{\sqrt{2}}$. Siksi jakajana on $\sqrt{2}$ eikä $2$. Näin määriteltyjen arvojen tulo on suoraan keskimääräinen teho. Generaattorin jännitteen huippuarvo $e_0$ on sama suure kuin tässä $U_0$.
 
 **Tehollinen arvo** on se tasajännite tai tasavirta, joka tuottaisi vastukseen saman keskimääräisen tehon:
 ```kaavat

@@ -168,7 +168,7 @@
         "data",
         "graph"
       ],
-      "text": "A student uses a magnetic field sensor to measure the magnetic flux density $B$ at the centre of a coil at different currents $I$. The coil has $600$ turns, and its length is $0.300\\,\\text{m}$. The data are example data.\n\na) Plot the graph $(I,\\,B)$ from the measurement points and fit a straight line to the points. Determine the slope $A$ of the line.\n\nb) From the slope, calculate an estimate of the permeability of free space, $\\mu_0 = A l : N$, and give it in the unit $\\mu\\text{Vs/(Am)}$, that is $10^{-6}\\,\\text{Vs/(Am)}$.\n\nGive the result of part b) in the answer field.",
+      "text": "A student uses a magnetic field sensor to measure the magnetic flux density $B$ at the centre of a coil at different currents $I$. The coil has $600$ turns, and its length is $0.300\\,\\text{m}$. The data are example data.\n\na) Plot the graph $(I,\\,B)$ from the measurement points and fit a straight line to the points. Determine the slope $k$ of the line.\n\nb) From the slope, calculate an estimate of the permeability of free space, $\\mu_0 = k l : N$, and give it in the unit $\\mu\\text{Vs/(Am)}$, that is $10^{-6}\\,\\text{Vs/(Am)}$.\n\nGive the result of part b) in the answer field.",
       "answer": 1.26,
       "unit": "µVs/(Am)",
       "tolerance": 0.04,
