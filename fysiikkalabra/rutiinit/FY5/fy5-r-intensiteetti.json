@@ -13,7 +13,6 @@
    "id": "teho",
    "tyyppi": "numero",
    "paino": 1,
-   "kuva": "pics/fy5/rutiini-kartio.png",
    "muuttujat": {
     "P": {
      "yksikko": "W",

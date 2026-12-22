@@ -15,8 +15,7 @@
     "**Substitution.** $I=\\dfrac{ {{P}}\\,\\text{W} }{4\\pi\\cdot({{r}}\\,\\text{m})^2}$",
     "**Answer.** $I={{a}}\\,\\text{mW/m}^2$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
     "**Is it reasonable?** When the distance doubles, the intensity falls to a quarter."
-   ],
-   "kuva_alt": "A cone spreading from a point source: at r, 2r and 3r the area is A, 4A and 9A."
+   ]
   }
  },
  "virheet": {

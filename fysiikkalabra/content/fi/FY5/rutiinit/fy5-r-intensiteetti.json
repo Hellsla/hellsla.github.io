@@ -15,8 +15,7 @@
     "**Sijoitus.** $I=\\dfrac{ {{P}}\\,\\text{W} }{4\\pi\\cdot({{r}}\\,\\text{m})^2}$",
     "**Vastaus.** $I={{a}}\\,\\text{mW/m}^2$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Kun etäisyys kaksinkertaistuu, intensiteetti pienenee neljäsosaan."
-   ],
-   "kuva_alt": "Pistemäisestä lähteestä leviävä kartio: etäisyyksillä r, 2r ja 3r ala on A, 4A ja 9A."
+   ]
   }
  },
  "virheet": {

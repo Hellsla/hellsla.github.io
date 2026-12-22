@@ -14,7 +14,7 @@
     "**Muunnokset.** Amplitudi metreiksi: $A={{A}}\\,\\text{cm}={{A}}\\cdot10^{-2}\\,\\text{m}$",
     "**Sijoitus.** $F={{k}}\\,\\text{N/m}\\cdot{{A}}\\cdot10^{-2}\\,\\text{m}$",
     "**Vastaus.** $F={{a}}\\,\\text{N}$. Kuvasta luettu arvo on kahden merkitsevän numeron tarkkuinen, joten vastauksessa on {{sn}} merkitsevää numeroa.",
-    "**Järkevyys.** Jos jousi venyisi metrin, voima olisi newtoneina jousivakion lukuarvo. Amplitudi on vain muutama senttimetri, joten voima on paljon pienempi."
+    "**Järkevyys.** Jos jousi venyisi metrin, voima olisi newtoneina jousivakion $k$ lukuarvo. Amplitudi on vain muutama senttimetri, joten voima on paljon pienempi."
    ],
    "kuva_alt": "Poikkeaman x kuvaaja ajan t funktiona: sinikäyrä nollasta kahteen sekuntiin."
   },
@@ -30,7 +30,7 @@
     "**Muunnokset.** Amplitudi metreiksi: $A={{A}}\\,\\text{cm}={{A}}\\cdot10^{-2}\\,\\text{m}$",
     "**Sijoitus.** $F={{k}}\\,\\text{N/m}\\cdot{{A}}\\cdot10^{-2}\\,\\text{m}$",
     "**Vastaus.** $F={{a}}\\,\\text{N}$. Kuvasta luettu arvo on kahden merkitsevän numeron tarkkuinen, joten vastauksessa on {{sn}} merkitsevää numeroa.",
-    "**Järkevyys.** Jos jousi venyisi metrin, voima olisi newtoneina jousivakion lukuarvo. Amplitudi on vain muutama senttimetri, joten voima on paljon pienempi."
+    "**Järkevyys.** Jos jousi venyisi metrin, voima olisi newtoneina jousivakion $k$ lukuarvo. Amplitudi on vain muutama senttimetri, joten voima on paljon pienempi."
    ],
    "kuva_alt": "Poikkeaman x kuvaaja ajan t funktiona: sinikäyrä nollasta kahteen sekuntiin."
   },
@@ -46,7 +46,7 @@
     "**Muunnokset.** Amplitudi metreiksi: $A={{A}}\\,\\text{cm}={{A}}\\cdot10^{-2}\\,\\text{m}$",
     "**Sijoitus.** $F={{k}}\\,\\text{N/m}\\cdot{{A}}\\cdot10^{-2}\\,\\text{m}$",
     "**Vastaus.** $F={{a}}\\,\\text{N}$. Kuvasta luettu arvo on kahden merkitsevän numeron tarkkuinen, joten vastauksessa on {{sn}} merkitsevää numeroa.",
-    "**Järkevyys.** Jos jousi venyisi metrin, voima olisi newtoneina jousivakion lukuarvo. Amplitudi on vain muutama senttimetri, joten voima on paljon pienempi."
+    "**Järkevyys.** Jos jousi venyisi metrin, voima olisi newtoneina jousivakion $k$ lukuarvo. Amplitudi on vain muutama senttimetri, joten voima on paljon pienempi."
    ],
    "kuva_alt": "Poikkeaman x kuvaaja ajan t funktiona: sinikäyrä nollasta kahteen sekuntiin."
   },

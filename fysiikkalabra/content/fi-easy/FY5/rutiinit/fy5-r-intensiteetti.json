@@ -15,8 +15,7 @@
     "**Laskeminen.** $I=\\dfrac{ {{P}}\\,\\text{W} }{4\\pi\\cdot({{r}}\\,\\text{m})^2}$",
     "**Vastaus.** $I={{a}}\\,\\text{mW/m}^2$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Jos etäisyys on kaksinkertainen, intensiteetti on neljäsosa."
-   ],
-   "kuva_alt": "Kuvassa ääni leviää pisteestä. Kauempana sama teho on isommalla alalla."
+   ]
   }
  },
  "virheet": {

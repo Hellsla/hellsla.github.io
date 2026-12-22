@@ -70,7 +70,6 @@ PICS = {"lankku": (lambda: figure("fy5-2", "lankku"), (0, 0, 1, 1)),
         "kieli2": (lambda: string_mode(2), (0, 0, 1, 1)),
         "kieli3": (lambda: string_mode(3), (0, 0, 1, 1)),
         "kieli4": (lambda: string_mode(4), (0, 0, 1, 1)),
-        "kartio": (lambda: figure("fy5-15", "kartio"), (0, 0, 1, 1)),
         "kaiku": (lambda: figure("fy5-17", "kaiku"), (0, 0, 1, 1))}
 
 
