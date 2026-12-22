@@ -18,6 +18,7 @@ for cid, title, _ in chs:
     p = se.DIR / f"{cid}.webp"
     check(p.exists() and p.stat().st_size <= se.MAX_BYTES, f"{cid}: picture missing or over {se.MAX_BYTES} bytes")
     check(man.get(cid, {}).get("title") == title and title, f"{cid}: manifest title (the alt text source) differs from meta.json")
+    check("$" not in title and "\\" not in title, f"{cid}: LaTeX left in the alt text title: {title}")
 
 # the checker finds each fault, on a copy of the folder
 real_dir, real_man = se.DIR, se.MANIFEST

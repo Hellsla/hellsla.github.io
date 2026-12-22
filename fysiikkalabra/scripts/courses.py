@@ -170,6 +170,17 @@ def sim_script(folder, meta=None):
     return f"{folder.name}-sim.js" if d[0] == "lesson" else f"{d[2]}/sim.js"
 
 
+def plain_tex(s):
+    """A title with LaTeX ("Teho: $P = \\Delta E/\\Delta t$") as plain text for the browser tab and link previews,
+    which cannot render maths: "Teho: P = ΔE/Δt"."""
+    def one(m):
+        f = re.sub(r"\\frac\{([^{}]*)\}\{([^{}]*)\}", r"\1/\2", m.group(1))
+        for tex, uni in (("\\Delta", "Δ"), ("\\rho", "ρ"), ("\\mu", "µ"), ("\\cdot", "·")): f = f.replace(tex + " ", uni).replace(tex, uni)
+        f = re.sub(r"\\[,;:!]", "", f)   # a thin space between factors is no comma in the tab: "v = g\\,t" -> "v = gt"
+        return f.replace("\\", "")
+    return re.sub(r"\$([^$]+)\$", one, s)
+
+
 def sim_files(folder, meta=None):
     """[(content name, path)] of the simulation's files, as the content hash and the packets see them."""
     d = sim_dir(folder, meta)

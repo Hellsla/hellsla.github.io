@@ -28,7 +28,8 @@ WIDTH, HEIGHT = 480, 320            # 3:2, the simulation's canvas is 600 x 400
 MAX_BYTES = 20_000                  # the plan's limit per picture (86.6)
 QUALITY = 72
 SETTLE_MS = 4000
-VERSION = 1                         # bump when the capture settings change: every picture is then stale
+HIDE = ".sim-expand { visibility: hidden !important }"   # the full-screen button over the picture's corner; only while taking it
+VERSION = 2                         # bump when the capture settings change: every picture is then stale
 # Simulations whose starting state shows nothing of the phenomenon: (which of the simulation's own buttons to press,
 # how long to run the page's clock afterwards, ms). The clock is Playwright's, stopped, so the frame is the same every
 # time; the random numbers of these simulations are seeded. A changed row makes that picture stale.
@@ -44,11 +45,12 @@ def natural(k):
 
 
 def chapters():
-    """[(id, title, folder)] of the chapters that have a simulation, in course order."""
+    """[(id, title, folder)] of the chapters that have a simulation, in course order. The title is plain text (no LaTeX):
+    the pictures' alt text is built from it."""
     out = []
     for f in courses.lessons():
         m = courses.meta_of(f)
-        if m.get("sim") or courses.lesson_file(f, "sim.js").exists(): out.append((f.name, m.get("title", ""), f))
+        if m.get("sim") or courses.lesson_file(f, "sim.js").exists(): out.append((f.name, courses.plain_tex(m.get("title", "")), f))
     return sorted(out, key=lambda t: natural(t[0]))
 
 
@@ -125,7 +127,7 @@ def capture(page, url, scene=None):
     page.wait_for_timeout(600)
     prev, waited = None, 0
     while True:
-        cur = box.screenshot()
+        cur = box.screenshot(style=HIDE)
         if cur == prev: return cur, True
         if waited >= SETTLE_MS: return cur, False
         prev = cur; page.wait_for_timeout(250); waited += 250
