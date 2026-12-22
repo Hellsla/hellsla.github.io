@@ -32,7 +32,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 125, "feedback": "Unohdit kalvon taitekertoimen. Aineessa aallonpituus ja optinen matka ovat erilaiset kuin ilmassa."},
-        {"value": 181.2, "feedback": "Tarkista interferenssiehto. Missä pinnassa heijastuva aalto kääntyy? Kuinka suuri matkaero tarvitaan?"}
+        {"value": 181.2, "feedback": "Tarkista interferenssiehto. Tutki molemmat pinnat erikseen. Kääntyykö heijastuva aalto? Kuinka suuri matkaero heikentää heijastusta?"}
       ]
     },
     {
@@ -315,7 +315,7 @@
         ]
       },
             "mistakes": [
-              {"value": 195.7, "feedback": "Tarkista interferenssiehto. Missä pinnassa heijastuva aalto kääntyy? Kuinka suuri matkaero tarvitaan?"}
+              {"value": 195.7, "feedback": "Tarkista interferenssiehto. Tutki molemmat pinnat erikseen. Kääntyykö heijastuva aalto? Kuinka suuri matkaero heikentää heijastusta?"}
             ]
     },
     {

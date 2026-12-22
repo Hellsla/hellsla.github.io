@@ -32,7 +32,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 125, "feedback": "You did not use the refractive index of the film. The wavelength and the optical path differ inside a material from those in air."},
-        {"value": 181.2, "feedback": "Check the interference condition. Think about at which surface the reflected wave is inverted and what fraction of a wavelength the path difference must be."}
+        {"value": 181.2, "feedback": "Check the interference condition. Look at each surface separately: is the reflected wave inverted there? Use this to work out what path difference weakens the reflection."}
       ]
     },
     {
@@ -315,7 +315,7 @@
         ]
       },
             "mistakes": [
-              {"value": 195.7, "feedback": "Check the interference condition. Think about at which surface the reflected wave is inverted and what fraction of a wavelength the path difference must be."}
+              {"value": 195.7, "feedback": "Check the interference condition. Look at each surface separately: is the reflected wave inverted there? Use this to work out what path difference weakens the reflection."}
             ]
     },
     {
