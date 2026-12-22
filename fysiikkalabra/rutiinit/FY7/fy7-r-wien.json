@@ -1,0 +1,267 @@
+{
+ "v": 1,
+ "id": "fy7-r-wien",
+ "kurssi": "FY7",
+ "luvut": [
+  "fy7-9"
+ ],
+ "taito": "wien",
+ "siemen": 20261702,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "aallonpituus",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "T": {
+     "yksikko": "kK",
+     "sn": 3
+    },
+    "b": {
+     "yksikko": "m*K",
+     "sn": 4,
+     "alue": [
+      "0.002898",
+      "0.002898"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "tahti",
+     "alue": {
+      "T": [
+       "2.50",
+       "12.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "b / T",
+    "yksikko": "nm",
+    "sn": [
+     "T"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 1000"
+   ],
+   "virheet": [
+    {
+     "id": "aallonpituus-kertaluku",
+     "kaava": "b / T * 1000000000"
+    }
+   ]
+  },
+  {
+   "id": "lampotila",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "lam": {
+     "yksikko": "nm",
+     "sn": 3
+    },
+    "b": {
+     "yksikko": "m*K",
+     "sn": 4,
+     "alue": [
+      "0.002898",
+      "0.002898"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "tahti",
+     "alue": {
+      "lam": [
+       "251",
+       "999"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "b / lam",
+    "yksikko": "kK",
+    "sn": [
+     "lam"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "lampotila-kertaluku",
+     "kaava": "b / lam * 1000"
+    }
+   ]
+  },
+  {
+   "id": "celsius",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "t": {
+     "yksikko": "K",
+     "sn": 3
+    },
+    "b": {
+     "yksikko": "m*K",
+     "sn": 4,
+     "alue": [
+      "0.002898",
+      "0.002898"
+     ]
+    },
+    "k0": {
+     "yksikko": "K",
+     "sn": 5,
+     "alue": [
+      "273.15",
+      "273.15"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "hehku",
+     "alue": {
+      "t": [
+       "501",
+       "999"
+      ]
+     }
+    },
+    {
+     "id": "laava",
+     "alue": {
+      "t": [
+       "501",
+       "999"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "b / (t + k0)",
+    "yksikko": "µm",
+    "sn": [
+     "t"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "celsius-celsius",
+     "kaava": "b / t * 1000000"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "aallonpituus",
+   "syote": {
+    "T": "6.56",
+    "b": "0.002898"
+   },
+   "vastaus": "442"
+  },
+  {
+   "variantti": "aallonpituus",
+   "syote": {
+    "T": "11.9",
+    "b": "0.002898"
+   },
+   "vastaus": "244"
+  },
+  {
+   "variantti": "aallonpituus",
+   "syote": {
+    "T": "2.90",
+    "b": "0.002898"
+   },
+   "vastaus": "999"
+  },
+  {
+   "variantti": "aallonpituus",
+   "syote": {
+    "T": "3.58",
+    "b": "0.002898"
+   },
+   "vastaus": "809"
+  },
+  {
+   "variantti": "lampotila",
+   "syote": {
+    "lam": "619",
+    "b": "0.002898"
+   },
+   "vastaus": "4.68"
+  },
+  {
+   "variantti": "lampotila",
+   "syote": {
+    "lam": "999",
+    "b": "0.002898"
+   },
+   "vastaus": "2.90"
+  },
+  {
+   "variantti": "lampotila",
+   "syote": {
+    "lam": "251",
+    "b": "0.002898"
+   },
+   "vastaus": "11.5"
+  },
+  {
+   "variantti": "lampotila",
+   "syote": {
+    "lam": "358",
+    "b": "0.002898"
+   },
+   "vastaus": "8.09"
+  },
+  {
+   "variantti": "celsius",
+   "syote": {
+    "t": "747",
+    "b": "0.002898",
+    "k0": "273.15"
+   },
+   "vastaus": "2.84"
+  },
+  {
+   "variantti": "celsius",
+   "syote": {
+    "t": "999",
+    "b": "0.002898",
+    "k0": "273.15"
+   },
+   "vastaus": "2.28"
+  },
+  {
+   "variantti": "celsius",
+   "syote": {
+    "t": "501",
+    "b": "0.002898",
+    "k0": "273.15"
+   },
+   "vastaus": "3.74"
+  },
+  {
+   "variantti": "celsius",
+   "syote": {
+    "t": "917",
+    "b": "0.002898",
+    "k0": "273.15"
+   },
+   "vastaus": "2.43"
+  }
+ ]
+}
