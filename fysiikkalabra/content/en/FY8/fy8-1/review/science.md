@@ -1,18 +1,18 @@
-VERDICT: FAIL
-CONTENT-HASH: 4f63cd77774863bd
+VERDICT: PASS
+CONTENT-HASH: a186ccf7c34b4e70
 
 ## Blocking
-- lesson.md:12 — A: sodium's work function is given as "about 2.3 eV"; the chapter's value is 2.36 eV, which rounds to 2.4 — write `$2.4\,\text{eV}$` (or 2.36).
-- lesson.md:186 and :188 — A: the Pysähdy question and answer use W = 2.3 eV for sodium (0.7 and 3.7 eV), against 2.36 eV everywhere else — use 2.36 eV: 3.0 − 2.36 = 0.64 eV and 6.0 − 2.36 = 3.64 eV, about 5.7 times ("more than five times" holds).
-- lesson.md:38–39 (assets/pics/fy8/fy8-1-energia.webp) — A: the figure says it is to scale for 2.36 eV, but the picture is still drawn for the old 2.28 eV. Measured arrow lengths: violet/W = 1.344 (should be 3.06/2.36 = 1.297), red/W = 0.834 (should be 0.809), so E_k,max looks like 0.81 eV, not 0.70 eV; the overlaid labels have moved, the lines have not — re-render the picture from figures.py `energia()`.
 
 ## Polish
-- none
+- lesson.md:188 — the numbers shown, 0.6 eV and 3.6 eV, give exactly six times, while the text says "more than five times as large" (true; with 2.36 eV the ratio is 5.7) — write "about six times" ("noin kuusinkertaiseksi").
 
 ## Checked
-- Threshold wavelengths 525.4 (Na), 338.8 (Mg), 285.7 nm (Zn) and threshold frequencies: agree with 2.36, 3.66, 4.34 eV
-- Worked example 0.702 eV; transfer 652.6 nm; 450 nm photon 2.756 eV; exit ticket 2.10 and 2.64 eV
-- sim.js work functions and emission rule (read in code, not run in a browser)
-- Experiments vary one quantity; options and feedback right
-- K 2.29 eV occurs only in the exercise set, not judged here
-- review/shots still show 2.28 eV and 544 nm (stale): not used as evidence
+- Earlier findings fixed: sodium is 2.4 eV at line 12, in the pysähdy box (lines 186–188) and in the glossary entry irrotustyö; no old value (2.28, 2.3, 544 nm) is left in the lesson files.
+- Picture fy8-1-energia.webp measured in pixels, scaled by the violet arrow (3.06 eV): dashed line 2.36 eV, green tip 2.36 eV, red tip 1.90 eV, blue bracket 0.70 eV. It is to scale; I rendered the labels over the current picture and they sit beside the right parts.
+- One script with my own formulas: λ0 Na 525.4, Zn 285.7 nm; f0 5.71 and 10.5 · 10^14 Hz; worked example 0.702 eV; wave-model time 6.9 · 10^3 s; siirto 652.6 nm; tarkistus-2 2.756 eV; exit ticket 6.6 · 10^-19 J, 2.10 and 2.64 eV. All agree.
+- Experiments: one parameter varies, the others are locked; 650 nm frees none, 405 nm gives 0.70 eV with 8 and 16 per second, 520 nm gives 0.02 eV and 530 nm none.
+- Each choice item has exactly one correct option; the distractors' feedback, hints and mistake values are right.
+- sim.js (read in code, not run): emission when hc/λ ≥ W, E_k,max = hf − W, n = 0.4 · I, work functions 2.36, 3.66 and 4.34 eV; the limits are in the model box.
+- Conditions hf ≥ W and "for one colour" stand in the theory. Scope is within FY8.
+- The packet's screenshots predate the fix (544 nm) and were not used as evidence.
+- Hash the same at the start and the end.
