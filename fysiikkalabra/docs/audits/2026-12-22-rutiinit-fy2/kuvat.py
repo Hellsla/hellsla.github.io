@@ -39,6 +39,21 @@ PICS = [("fy2-3", "graph-ab", "rutiini-teho-kuvaaja"), ("fy2-4", "grid", "rutiin
         ("fy2-8", "emissions", "rutiini-co2")]
 
 
+# the English versions (<name>.en.png, shown by the English page) of the pictures that have words: the same drawing with the words changed
+EN = {"rutiini-lampoarvo": {"maakaasu": "natural gas", "bensiini": "petrol", "kivihiili": "coal", "puupelletti": "wood pellets", "polttopuu": "firewood", "turve": "peat"},
+      "rutiini-siirtohavio": {"sähkö": "electricity", "kaukolämpö": "district heat"},
+      "rutiini-co2": {"kivihiili": "coal", "maakaasu": "natural gas", "biomassa": "biomass", "aurinko": "solar", "vesivoima": "hydro", "ydinvoima": "nuclear",
+                      "tuuli": "wind", "fossiilinen": "fossil", "muu": "other", "-ekv.": "-eq."}}
+
+
+def english(text, words):
+    for fi, en in words.items():
+        old = "\\text{" + fi + "}"
+        assert old in text, fi
+        text = text.replace(old, "\\text{" + en + "}")
+    return text
+
+
 def crop(img, margin=12):
     """Trim the white edges, so the labels are as large as possible on a phone."""
     box = ImageChops.difference(img, Image.new("RGB", img.size, (255, 255, 255))).getbbox()
@@ -49,10 +64,11 @@ def main():
     with sync_playwright() as pw:
         browser = launch(pw)
         page = browser.new_page(viewport={"width": 640, "height": 800}, device_scale_factor=SCALE)
-        for lesson, name, out in PICS:
+        jobs = [(l, n, o, None) for l, n, o in PICS] + [(l, n, o + ".en", EN[o]) for l, n, o in PICS if o in EN]
+        for lesson, name, out, words in jobs:
             css = (ROOT / "templates/site.css").read_text()
             html = (f"<!doctype html><meta charset='utf-8'><link rel='stylesheet' href='vendor/katex/katex.min.css'>"
-                    f"<style>{css}</style><body style='margin:0;background:#fff'><div style='width:600px'>{svg(lesson, name)}</div>"
+                    f"<style>{css}</style><body style='margin:0;background:#fff'><div style='width:600px'>{english(svg(lesson, name), words) if words else svg(lesson, name)}</div>"
                     "<script src='vendor/katex/katex.min.js'></script><script src='vendor/katex/contrib/auto-render.min.js'></script>"
                     "<script>renderMathInElement(document.body,{delimiters:[{left:'$',right:'$',display:false}],throwOnError:true})</script>")
             tmp = ROOT / "preview" / "_rutiini_kuva.html"

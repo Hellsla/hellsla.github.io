@@ -4,11 +4,11 @@
  "variantit": {
   "perille": {
    "tilanne": {
-    "sahko": "The electricity grid (“sähkö” in the picture) receives ${{e}}\\,\\text{MWh}$ of electrical energy from a power plant.",
-    "kaukolampo": "The district heating network (“kaukolämpö” in the picture) receives ${{e}}\\,\\text{MWh}$ of thermal energy from a power plant."
+    "sahko": "The electricity grid receives ${{e}}\\,\\text{MWh}$ of electrical energy from a power plant.",
+    "kaukolampo": "The district heating network receives ${{e}}\\,\\text{MWh}$ of thermal energy from a power plant."
    },
    "kysymys": "How much energy is delivered? Give the answer in megawatt hours.",
-   "kuva_alt": "Energy-flow diagram. In the electricity grid (sähkö) 96 % of the energy sent arrives and 4 % is lost. In the district heating network (kaukolämpö) 91 % arrives and 9 % is lost.",
+   "kuva_alt": "Energy-flow diagram. In the electricity grid 96 % of the energy sent arrives and 4 % is lost. In the district heating network 91 % arrives and 9 % is lost.",
    "ratkaisu": [
     "**Given and asked.** Given: $E_\\text{sent}={{e}}\\,\\text{MWh}$ and the picture. Asked: the energy delivered $E_\\text{delivered}$.",
     "**Principle.** Energy is conserved: the energy sent splits into the energy delivered and the transmission loss. The picture gives their shares of the energy sent.",
@@ -21,11 +21,11 @@
   },
   "havio": {
    "tilanne": {
-    "sahko": "The electricity grid (“sähkö” in the picture) receives ${{e}}\\,\\text{MWh}$ of electrical energy from a power plant.",
-    "kaukolampo": "The district heating network (“kaukolämpö” in the picture) receives ${{e}}\\,\\text{MWh}$ of thermal energy from a power plant."
+    "sahko": "The electricity grid receives ${{e}}\\,\\text{MWh}$ of electrical energy from a power plant.",
+    "kaukolampo": "The district heating network receives ${{e}}\\,\\text{MWh}$ of thermal energy from a power plant."
    },
    "kysymys": "How much energy is lost on the way? Give the answer in megawatt hours.",
-   "kuva_alt": "Energy-flow diagram. In the electricity grid (sähkö) 96 % of the energy sent arrives and 4 % is lost. In the district heating network (kaukolämpö) 91 % arrives and 9 % is lost.",
+   "kuva_alt": "Energy-flow diagram. In the electricity grid 96 % of the energy sent arrives and 4 % is lost. In the district heating network 91 % arrives and 9 % is lost.",
    "ratkaisu": [
     "**Given and asked.** Given: $E_\\text{sent}={{e}}\\,\\text{MWh}$ and the picture. Asked: the transmission loss $E_\\text{loss}$.",
     "**Principle.** Energy is conserved: the energy sent splits into the energy delivered and the transmission loss. The picture gives their shares of the energy sent.",
@@ -38,11 +38,11 @@
   },
   "lahetys": {
    "tilanne": {
-    "sahko": "The electricity grid (“sähkö” in the picture) delivers ${{d}}\\,\\text{MWh}$ of electrical energy to the users.",
-    "kaukolampo": "The district heating network (“kaukolämpö” in the picture) delivers ${{d}}\\,\\text{MWh}$ of thermal energy to the users."
+    "sahko": "The electricity grid delivers ${{d}}\\,\\text{MWh}$ of electrical energy to the users.",
+    "kaukolampo": "The district heating network delivers ${{d}}\\,\\text{MWh}$ of thermal energy to the users."
    },
    "kysymys": "How much energy must be fed into the network? Give the answer in megawatt hours.",
-   "kuva_alt": "Energy-flow diagram. In the electricity grid (sähkö) 96 % of the energy sent arrives and 4 % is lost. In the district heating network (kaukolämpö) 91 % arrives and 9 % is lost.",
+   "kuva_alt": "Energy-flow diagram. In the electricity grid 96 % of the energy sent arrives and 4 % is lost. In the district heating network 91 % arrives and 9 % is lost.",
    "ratkaisu": [
     "**Given and asked.** Given: the energy delivered ${{d}}\\,\\text{MWh}$ and the picture. Asked: the energy fed into the network $E_\\text{sent}$.",
     "**Principle.** Energy is conserved: the energy sent splits into the energy delivered and the transmission loss. The picture gives their shares of the energy sent.",
