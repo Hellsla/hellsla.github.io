@@ -373,7 +373,7 @@
         "prerequisites": [
           "fy2-6"
         ],
-        "sim": false,
+        "sim": true,
         "glossary": [
           "kasvihuoneilmiö",
           "hiilidioksidipäästö",

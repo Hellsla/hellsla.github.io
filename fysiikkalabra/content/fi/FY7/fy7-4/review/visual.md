@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 8002279b2f8d7cc7
+CONTENT-HASH: 6a18abcd9e48b83e
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] fig-2 (theory, right panel) — label $\overline{B}$ sits close to the word "sormet" — nudge the label a few px left.
+- [Minor] sim 1280, a0 state — the label $I$ and the arrow's tip lie near the N-pole edge and a dashed reference line — unchanged by the diff; nudge the label up a few px if the sim is next opened.
 
 ## Checked
-- Delta (sim.js note line removed, picture files re-approved by teacher, tests changed). Opened: top-390, intro-1280, fig-1-390, sim-390, sim-1280, lab-1280, theory-1280-1 and contact-1 (figures 2-6 at thumbnail size). Removed colour-key note leaves the sim clean: B-field label, S/N, readouts and the collapsed boxes still read well; no clipping or overflow at 390 or 1280. Opening illustration and figures are consistent in style and palette (force red, current violet, B green). Did not open the exercise or open-state captures: not changed by the diff.
+- Delta (Finnish page; only sim.js drawing code changed: gradients, shaded poles, round copper wire, white-edged arrows and field lines, table shadow). Opened this language's sim-390 and sim-1280 and, from the shared extra captures, jalkeen-alku-1280, jalkeen-I4-a90-1280, jalkeen-I-neg-a45-390, jalkeen-a0-390; the Finnish lab-1280 (sim beside the experiment) for layout. Labels, S/N, $\overline{B}$, $\alpha$, $\overline{F}$ (red) and $I$ (violet) keep their positions and read clearly; force red, current violet, field green stay distinct; readout and the scale display are legible (white on dark glass); no clipping, overlap or overflow at 390 or 1280. The simulation text is unchanged, so the language's wording is untouched. The graphics are richer but stay restrained, with no physics, control or label change.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 5 · accessibility 4

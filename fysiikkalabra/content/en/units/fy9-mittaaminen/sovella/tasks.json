@@ -91,7 +91,7 @@
         {
           "id": "c",
           "kind": "word",
-          "points": 3,
+          "points": 4,
           "text": "Mira ran in the same heat. Can these measurements show that Liisa was faster? Justify.",
           "hints": [
             "If each runner's time is given as a mean with an uncertainty, what happens when you compare the intervals of their times?",
@@ -113,6 +113,11 @@
               "key": "conclusion",
               "points": 1,
               "detail": "These measurements cannot show a difference; the overlap does not, however, prove that the times are equal."
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "The difference of the means, $0.25\\,\\text{s}$, is of the same order as the uncertainties $0.16\\,\\text{s}$ and $0.19\\,\\text{s}$, so an overlap is to be expected."
             }
           ]
         },
@@ -327,7 +332,7 @@
         {
           "id": "a",
           "kind": "graph",
-          "points": 3,
+          "points": 2,
           "text": "Present the measurement results as a graph from which the constant term of the line can also be determined.",
           "hints": [
             "Which quantity is the independent and which the dependent variable? Which one goes on the horizontal and which on the vertical axis?",
@@ -338,17 +343,12 @@
             {
               "key": "graph_axes",
               "points": 1,
-              "detail": "$V\\ (\\text{ml})$ on the horizontal axis and $m\\ (\\text{g})$ on the vertical axis, evenly spaced scales; the vertical axis may start, for example, at $100\\,\\text{g}$ when this is marked."
+              "detail": "$V\\ (\\text{ml})$ on the horizontal axis and $m\\ (\\text{g})$ on the vertical axis, evenly spaced scales; the horizontal axis reaches zero so that the line can be extended to the vertical axis. The vertical axis may start, for example, at $100\\,\\text{g}$ when this is marked."
             },
             {
               "key": "graph_points",
               "points": 1,
               "detail": "All nine points in the right places; the point of the row $60\\,\\text{ml}$ stands out from the others."
-            },
-            {
-              "text": "The horizontal axis reaches zero so that the line can be extended to the vertical axis, and the points fill most of the graph.",
-              "tag": "graph",
-              "points": 1
             }
           ]
         },
@@ -458,7 +458,7 @@
         {
           "id": "e",
           "kind": "calc",
-          "points": 3,
+          "points": 2,
           "text": "The student wants to use the result to estimate how much $1.50\\,\\text{l}$ of this liquid weighs. Calculate the mass and assess whether using the result this far outside the measured range is justified.",
           "hints": [
             "What does the constant term of the cylinder's line describe? Does its mass belong to the mass of the liquid?",
@@ -474,12 +474,7 @@
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$m = \\rho V$ without the mass of the measuring cylinder: $$\n\\begin{aligned}\n&0.919\\,\\text{g/cm}^3 \\cdot 1500\\,\\text{cm}^3 \\\\\n&\\approx 1380\\,\\text{g}\n\\end{aligned}\n$$."
-            },
-            {
-              "key": "units_precision",
-              "points": 1,
-              "detail": "$1.50\\,\\text{l} = 1500\\,\\text{cm}^3$ and the answer $1.38\\,\\text{kg}$."
+              "detail": "$m = \\rho V$ without the mass of the measuring cylinder; $1.50\\,\\text{l} = 1500\\,\\text{cm}^3$, so $$\n\\begin{aligned}\nm &\\approx 0.919\\,\\text{g/cm}^3 \\cdot 1500\\,\\text{cm}^3 \\\\\n&\\approx 1.38\\,\\text{kg}\n\\end{aligned}\n$$."
             },
             {
               "key": "assumptions",
@@ -513,7 +508,7 @@
         {
           "id": "a",
           "kind": "word",
-          "points": 4,
+          "points": 5,
           "text": "What types of error can be seen in the data? Justify with the numbers of the data.",
           "hints": [
             "Compare the readings of each weight with each other and with the true mass of the weight. What repeats, and what varies?",
@@ -540,13 +535,18 @@
               "text": "There is no gross error: no reading differs clearly from the other readings of the same weight.",
               "tag": "experiment",
               "points": 1
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "The means of the readings are $101.7$, $204.3$, $510.3$ and $1020.3\\,\\text{g}$; the relative difference from the mass of the weight is $1.7$–$2.2\\,\\%$ every time."
             }
           ]
         },
         {
           "id": "b",
           "kind": "word",
-          "points": 4,
+          "points": 5,
           "text": "A friend says: “The scale shows grams, so when it shows $765\\,\\text{g}$ for flour, there is $(765 \\pm 0.5)\\,\\text{g}$ of flour.” Evaluate the claim and give a better estimate of the mass of the flour.",
           "hints": [
             "What does the resolution of the display tell, and what does it leave untold? What did the check of the scale reveal about its readings?",
@@ -573,13 +573,18 @@
               "key": "conclusion",
               "points": 1,
               "detail": "The claim is wrong: there is about $(750 \\pm 2)\\,\\text{g}$ of flour, not $(765 \\pm 0.5)\\,\\text{g}$."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "The answer is given to the precision of the uncertainty: $(750 \\pm 2)\\,\\text{g}$, with no more digits than the uncertainty allows."
             }
           ]
         },
         {
           "id": "c",
           "kind": "word",
-          "points": 4,
+          "points": 5,
           "text": "Describe what the graph looks like when the horizontal axis has the mass of the weight and the vertical axis the mean of the readings, and explain how the graph shows the kind of error. Why does repeating the weighings not correct the error?",
           "hints": [
             "What would the graph look like if the scale were perfectly right? What do you get when you plot the mean of the readings against the mass of the weight?",
@@ -606,6 +611,11 @@
               "text": "The error is corrected by dividing the readings by the slope $1.02$ or by calibrating the scale.",
               "tag": "experiment",
               "points": 1
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "The axes are named with units: $m_\\text{weight}\\ (\\text{g})$ on the horizontal axis and the mean of the readings $(\\text{g})$ on the vertical axis; the slope has no unit because it is the ratio of two masses."
             }
           ]
         }
@@ -712,7 +722,7 @@
         {
           "id": "c",
           "kind": "word",
-          "points": 4,
+          "points": 5,
           "text": "The group wants to improve the measurement. Suggest two improvements, one of which concerns a possible systematic error, and justify them.",
           "hints": [
             "What can give all the positions read from the video the same relative error? Where does the random scatter of the points around the line come from?",
@@ -739,6 +749,11 @@
               "key": "conclusion",
               "points": 1,
               "detail": "Each improvement is justified by how it changes the result or its uncertainty."
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "The effect of an improvement is estimated as an order of magnitude: for example, a distance twice as long roughly halves the relative uncertainty of the slope."
             }
           ]
         }
@@ -794,7 +809,7 @@
         {
           "id": "b",
           "kind": "graph",
-          "points": 5,
+          "points": 4,
           "text": "Present the data as a graph in which the relationship is linear, and fit a straight line to the points.",
           "hints": [
             "The syringe reading does not give the whole volume of air. Which volume is missing from the reading, and how must it be taken into account in the equation?",
@@ -805,12 +820,7 @@
             {
               "key": "graph_axes",
               "points": 1,
-              "detail": "For example $\\tfrac{1}{p}\\ (\\tfrac{1}{\\text{MPa}})$ on the horizontal axis and $V\\ (\\text{ml})$ on the vertical axis; the vertical axis extends to the negative side."
-            },
-            {
-              "key": "graph_points",
-              "points": 1,
-              "detail": "The reciprocal of the pressure is calculated correctly for every row."
+              "detail": "For example $\\tfrac{1}{p}\\ (\\tfrac{1}{\\text{MPa}})$ on the horizontal axis and $V\\ (\\text{ml})$ on the vertical axis; the vertical axis extends to the negative side, and the reciprocal of the pressure is calculated correctly for every row."
             },
             {
               "text": "The choice is justified: when the temperature and the amount of air stay the same, $p(V + V_0)$ is constant, so $V = \\tfrac{C}{p} - V_0$.",
@@ -832,7 +842,7 @@
         {
           "id": "c",
           "kind": "calc",
-          "points": 5,
+          "points": 4,
           "text": "Determine from the graph the air volume $V_0$ of the tube and the sensor and the amount of substance of the air.",
           "hints": [
             "What do the constant term and the slope of the graph tell about the equation $V = \\dfrac{C}{p} - V_0$?",
@@ -865,14 +875,9 @@
               "detail": "The slope is $C = p(V + V_0) = nRT$, so $n = \\tfrac{C}{RT}$."
             },
             {
-              "key": "units_precision",
-              "points": 1,
-              "detail": "$$\n\\begin{aligned}\n&1\\,\\text{MPa} \\cdot \\text{ml} \\\\\n&= 10^{6}\\,\\text{Pa} \\cdot 10^{-6}\\,\\text{m}^3 \\\\\n&= 1\\,\\text{J}\n\\end{aligned}\n$$ and $T = 295.15\\,\\text{K}$."
-            },
-            {
               "key": "calculation",
               "points": 1,
-              "detail": "$V_0 \\approx 1.8\\,\\text{ml}$ and $n \\approx 1.06 \\cdot 10^{-3}\\,\\text{mol}$."
+              "detail": "The unit conversion $1\\,\\text{MPa} \\cdot \\text{ml} = 1\\,\\text{J}$ and $T = 295.15\\,\\text{K}$ give $V_0 \\approx 1.8\\,\\text{ml}$ and $n \\approx 1.06 \\cdot 10^{-3}\\,\\text{mol}$."
             },
             {
               "key": "reasonableness",
@@ -946,7 +951,7 @@
         {
           "id": "a",
           "kind": "calc",
-          "points": 5,
+          "points": 6,
           "text": "Fit a straight line to the points and determine the spring constant $k$ of the spring with its uncertainty.",
           "hints": [
             "What is the physical meaning of the slope of the line, when the vertical axis has force and the horizontal axis has extension?",
@@ -983,6 +988,11 @@
               "key": "units_precision",
               "points": 1,
               "detail": "$k = (30.0 \\pm 1.2)\\,\\text{N/m}$: two digits in the uncertainty because its first digit is $1$, and the spring constant to the same decimal."
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "A spring constant of $30\\,\\text{N/m}$ is reasonable: a mass of $0.10\\,\\text{kg}$ ($0.98\\,\\text{N}$) would stretch the spring by about $3.3\\,\\text{cm}$."
             }
           ]
         },
@@ -1022,7 +1032,7 @@
         {
           "id": "c",
           "kind": "calc",
-          "points": 4,
+          "points": 5,
           "text": "The spring is stretched with a force of $4.5\\,\\text{N}$. Estimate how much the spring extends and comment on the reliability of the result.",
           "hints": [
             "Which relation gives the extension when the force and the spring are known? What do you need from part a?",
@@ -1054,6 +1064,11 @@
               "text": "Assesses the reliability: the force $4.5\\,\\text{N}$ and the extension $15\\,\\text{cm}$ are outside the range of the graph ($2.94\\,\\text{N}$ and $9.8\\,\\text{cm}$), so the result is an extrapolation. The spring may exceed its elastic limit, and the stated uncertainty comes only from the slope, so the real uncertainty is larger.",
               "tag": "graph",
               "points": 1
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "The extension is directly proportional to the force: the force $4.5\\,\\text{N}$ is $1.5$ times the $3.0\\,\\text{N}$ of the graph, so the extension $15\\,\\text{cm}$ is $1.5$ times $10\\,\\text{cm}$."
             }
           ]
         }
@@ -1120,7 +1135,7 @@
         {
           "id": "b",
           "kind": "calc",
-          "points": 5,
+          "points": 6,
           "text": "Determine the acceleration of free fall $g$ with its uncertainty from the graph.",
           "hints": [
             "Which quantity is the slope related to in the equation $s = \\tfrac{1}{2}gt^2$? How do you get it from two points of the line?",
@@ -1157,6 +1172,11 @@
               "key": "units_precision",
               "points": 1,
               "detail": "$g = (10.35 \\pm 0.15)\\,\\text{m/s}^2$: two digits in the uncertainty because its first digit is $1$, and the result to the same decimal."
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "The result $10.35\\,\\text{m/s}^2$ is of the same order as $9.81\\,\\text{m/s}^2$ (a difference of under $6\\,\\%$), so the calculation has no tenfold error."
             }
           ]
         },
@@ -1217,7 +1237,7 @@
         {
           "id": "a",
           "kind": "word",
-          "points": 5,
+          "points": 6,
           "text": "Decide which quantities to calculate and which axes to use so that the acceleration of free fall $g$ can be found from the slope of a line. Calculate the columns you need and justify your choice.",
           "hints": [
             "The table has the time of ten swings at lengths in centimetres. Which quantity of the model is the period, and in which unit should the length be?",
@@ -1249,13 +1269,18 @@
               "key": "graph_fit",
               "points": 1,
               "detail": "One line between the points; the constant term is close to zero ($-0.003\\,\\text{s}^2$), but the line is not forced through the origin."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "The units of the columns are $\\text{m}$ and $\\text{s}^2$, and $T^2$ is given to two decimals because $t_{10}$ was measured to $0.1\\,\\text{s}$."
             }
           ]
         },
         {
           "id": "b",
           "kind": "calc",
-          "points": 4,
+          "points": 5,
           "text": "Determine the acceleration of free fall $g$ from the line of the graph.",
           "hints": [
             "Which quantities does the slope relate to in the equation $T^2 = \\tfrac{4\\pi^2}{g}\\,L$? Solve $g$ in symbols.",
@@ -1287,13 +1312,18 @@
               "key": "units_precision",
               "points": 1,
               "detail": "$g \\approx 9.78\\,\\text{m/s}^2$: three significant figures is the precision of the slope, and the unit is $\\text{m/s}^2$, that is $\\tfrac{\\text{m}}{\\text{s}^2}$."
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "The result $9.78\\,\\text{m/s}^2$ differs from $9.81\\,\\text{m/s}^2$ by less than $0.5\\,\\%$, so it is plausible."
             }
           ]
         },
         {
           "id": "c",
           "kind": "word",
-          "points": 3,
+          "points": 4,
           "text": "Estimate the period when $L = 1.50\\,\\text{m}$ and how reliable the estimate is. In which situation does the model no longer describe the pendulum?",
           "hints": [
             "What is the greatest measured length? Is $1.50\\,\\text{m}$ inside the measured range or outside it?",
@@ -1315,6 +1345,11 @@
               "key": "assumptions",
               "points": 1,
               "detail": "The model holds for small amplitudes (below about $10^\\circ$) and a light string. At a large amplitude the period grows, so the slope grows and $g$ comes out too small."
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "A check against theory: $$\n\\begin{aligned}\nT &= 2\\pi\\sqrt{L/g} \\\\\n&= 2\\pi\\sqrt{1.50/9.81}\\,\\text{s} \\\\\n&\\approx 2.46\\,\\text{s}\n\\end{aligned}\n$$, so the estimate $2.5\\,\\text{s}$ fits."
             }
           ]
         }
@@ -1342,7 +1377,7 @@
         {
           "id": "a",
           "kind": "calc",
-          "points": 4,
+          "points": 5,
           "text": "Convert the speeds to $\\text{m/s}$ and determine the acceleration of the car during braking from the slope of the line of the $(t, v)$ graph, using the rows $t = 2\\,\\text{s}$ and $t = 6\\,\\text{s}$.",
           "hints": [
             "What does the slope of a $(t, v)$ graph describe? In which unit must the speed be given so that the unit of the slope is $\\text{m/s}^2$?",
@@ -1374,13 +1409,18 @@
               "key": "reasonableness",
               "points": 1,
               "detail": "A deceleration of about $3\\,\\text{m/s}^2$ is moderate braking, clearly below $g$ (emergency braking is $7$–$9\\,\\text{m/s}^2$)."
+            },
+            {
+              "key": "graph_read",
+              "points": 1,
+              "detail": "The rows $t = 3\\ldots 6\\,\\text{s}$ lie on the same line: the speed decreases steadily by about $2.9$–$3.1\\,\\text{m/s}$ per second, so the line is justified."
             }
           ]
         },
         {
           "id": "b",
           "kind": "calc",
-          "points": 5,
+          "points": 6,
           "text": "What distance does the car travel from $t = 0$ until it stops? Calculate the distance as the area of the $(t, v)$ graph.",
           "hints": [
             "The distance is the sum of the products of speed and time, that is the area between the $(t, v)$ graph and the horizontal axis. At which moment does the calculation end?",
@@ -1417,13 +1457,18 @@
               "key": "reasonableness",
               "points": 1,
               "detail": "The braking distance $37.5\\,\\text{m}$ agrees with the formula $\\tfrac{v_0^2}{2|a|} = \\tfrac{(15.0\\,\\text{m/s})^2}{2 \\cdot 3.0\\,\\text{m/s}^2} = 37.5\\,\\text{m}$."
+            },
+            {
+              "key": "assumptions",
+              "points": 1,
+              "detail": "The calculation assumes that the speed changes steadily between the rows: the deceleration is constant and the graph is straight, so the area is a rectangle and a triangle."
             }
           ]
         },
         {
           "id": "c",
           "kind": "word",
-          "points": 3,
+          "points": 4,
           "text": "The last rows of the log are $t = 7\\,\\text{s}$ and $t = 8\\,\\text{s}$, and the first three rows are the same. Why is the line of the braking fitted to only some of the rows? What would happen if the line of the braking were extended to $t = 8\\,\\text{s}$?",
           "hints": [
             "Look at the rows: when does the speed change and when is it constant? Which rows describe the braking?",
@@ -1445,6 +1490,11 @@
               "text": "Extended to $8\\,\\text{s}$ the line would give the speed $-2.9\\,\\text{m/s}$, that is the car would reverse. This is an extrapolation of the model outside its range of validity, not a physical result.",
               "tag": "graph",
               "points": 1
+            },
+            {
+              "key": "uncertainty",
+              "points": 1,
+              "detail": "The log gives the speed only once a second: the car has stopped by $7\\,\\text{s}$ at the latest, and the line gives a better estimate, $7.0\\,\\text{s}$."
             }
           ]
         }

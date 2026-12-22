@@ -7,8 +7,8 @@
   "compare fusion in the Sun with fusion in a laboratory or reactor."
  ],
  "prior": [
-  "Fusion of light nuclei releases energy because the products are more tightly bound, and D–T fusion gives $Q = 17.6\\ \\text{MeV}$ (chapter *Mass defect and binding energy*)",
-  "A particle can tunnel through a barrier that it classically cannot cross (chapter *Waves, probability and quantum tunnelling*)",
+  "Fusion of light nuclei releases energy because the products are more tightly bound, and D–T fusion gives $Q = 17.6\\ \\text{MeV}$ (this chapter explains it; go further: chapter *Mass defect and binding energy*)",
+  "A particle can tunnel through a barrier that it classically cannot cross (this chapter gives the idea; go further: chapter *Waves, probability and quantum tunnelling*)",
   "Momentum $p = mv$ is conserved in a collision, and $E_\\text{k} = \\frac{1}{2}mv^2$ (earlier physics courses)"
  ],
  "activities": [
@@ -24,7 +24,7 @@
    "stage": "herata",
    "type": "choice",
    "title": "Review: where the energy comes from",
-   "prompt": "In D–T fusion, $^{2}\\text{H} + {}^{3}\\text{H} \\to {}^{4}\\text{He} + \\text{n}$, the energy $Q = 17.6\\ \\text{MeV}$ is released (chapter *Mass defect and binding energy*). Why?",
+   "prompt": "In D–T fusion, $^{2}\\text{H} + {}^{3}\\text{H} \\to {}^{4}\\text{He} + \\text{n}$, the energy $Q = 17.6\\ \\text{MeV}$ is released. Why?",
    "choices": [
     {
      "text": "Helium-4 is much more tightly bound than the fuel nuclei.",

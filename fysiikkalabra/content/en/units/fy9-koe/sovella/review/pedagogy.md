@@ -1,14 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 049d6110ec8ce1a0
+CONTENT-HASH: 687d5333537ef874
+
+(one line: delta review of s2 d, s3 c, s4 c under B 312; the rest not re-judged)
 
 ## Blocking
 None.
 
 ## Polish
-- Still open from earlier rounds (tasks unchanged): s2 b awards 2 p for justifying the axes, which the text does not ask for; s1 resistive force 18 N is high for a bicycle; s3 b uses afternoon temperatures not given; variety is thin (nothing from FY5, FY7, FY8, no written source text); docs/coverage/FY9.md is missing, so coverage gaps could not be judged.
-- The unit text is long for a 75 min lesson; check teacher.md's plan for time.
+- s2 d and s4 c: the merged criterion holds several observations for 2 points. Split of points inside it (for example 1 for the observation, 1 for the cause) is not stated; a student can still self-assess, but a short note would help.
+- s3 c reasonableness: the model comparison (open mug, about ten minutes) is given as one example only; the "any justified comparison" wording keeps it fair and not circular.
+
 
 ## Checked
-- Round 3 change: the last "Common mistakes" bullet now reads "More answers are left than are allowed, so only the lowest-scoring ones are counted." It agrees with the rule in "Limits and rules worth knowing" (the score is counted from the allowed number of answers with the lowest points). The round 2 Polish item is closed.
-- The tasks s1 to s4 and their solutions are unchanged from the PASS in round 2. They demand independent application: unfamiliar authentic situations, connected parts of rising demand, no model named in headings, formulas only in opt-in hints. Rubrics use the shared criteria, and the common mistakes are real.
-- Not opened: captures and the inquiry body.
+- s2 d (3 p): the intercept observation and its cause are one 2-point criterion, followed by the conclusion criterion. Gradable, no circularity: the observation is read from the graph and the cause explained.
+- s3 c (4 p): the new reasonableness criterion asks for a justified comparison, not a fixed number, so it is fair and checkable by the student. The earlier criteria are unchanged.
+- s4 c (3 p): the uncertainty is folded into the error-source criterion; measures stay a separate criterion. Clear and gradable.
+- Points sum to 15 per task as stated by the caller (not re-counted).

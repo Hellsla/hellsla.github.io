@@ -1,21 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: edb82e865e69db38
+CONTENT-HASH: 8d898876e414eb71
+SCOPE: delta
 
 ## Blocking
 None.
 
 ## Polish
-- own-data model answer: Δh = e(k_max − k_min)/2 = 0.210·10⁻³⁴ J·s is given as 0.2. The worked example's Answer says "the uncertainty is rounded up to one significant figure"; rounded up, 0.21 becomes 0.3. Either write "rounded to one significant figure" in the worked example or give (6.6 ± 0.3) in the model. The comparison holds either way.
-- The worked example's Reasonableness now says the result agrees "only just, at the edge of the uncertainty". check-1 and the report-write model use the same reported (6.4 ± 0.3) and say plainly that it "agrees". Both are true for the rounded interval 6.1–6.7, and nothing contradicts. A half-sentence in check-1's feedback could link the two ("with the rounded uncertainty").
+- "in about an hour a group does two" (Choose your stations) is stated as fact about Fotoni, but neither cited source note gives a number of works per group (they give about 60 min of lab work and the station list). The `modern` task assumes at least two stations. Suggest "a group usually does about two, as agreed" or source the number.
+- Photoelectric row, After the visit: "The fit and the worked example" could also name the own-data task, which is the one that uses the group's own table.
 
 ## Checked
-One script recomputed every number:
-- **Worked example.** f = c/λ matches the table. The polyfit gives k = 3.964·10⁻¹⁵ V·s, b = −1.341 V, h = 6.351·10⁻³⁴ J·s, k_max = 4.192 and k_min = 3.885 (·10⁻¹⁵ V·s), Δh = 0.246·10⁻³⁴ J·s, a difference of −4.2 % and W = 1.34 eV. The new Reasonableness paragraph is correct: |h_acc − h| = 0.275, which is more than 0.246 and less than 0.3. The extreme lines are not symmetric about the fit (their centre is 4.04, the fit 3.96). Calling it an estimate follows the guardrail. Fit figure: the points and the line agree with the data to within 1–2 px.
-- **Spare data.** f runs from 4.54 to 7.59·10¹⁴ Hz, k = 4.10·10⁻¹⁵ V·s, h = 6.566·10⁻³⁴ J·s, Δh = 0.210·10⁻³⁴ J·s, a difference of −0.9 % ("about 1 %") and W = 1.40 eV, which is plausible. The residuals are at most 0.013 V, inside ±0.02 V. The data is labelled invented.
-- **check-3.** Mean 405, half range 16, √405 ≈ 20, sample sd 12, 16/√5 ≈ 7. The correct option is now explicitly the spread of one count, and the half range is never called the uncertainty of the mean (guardrail). Exactly one option is correct, and every distractor's feedback is right.
-- **pred-peak.** b/700 nm = 4140 K, more than 3695 K. At 3695 K, λ_max = 784 nm, still in the infrared. The prompt now gives the data needed to justify the answer. One option is correct, and the distractors' feedback is right.
-- **em-task.** B = 1.169·10⁻³ T, e/m = 1.741·10¹¹ C/kg. The mistakes (0.435 for the diameter, 0.871 without the 2) and the −1 % difference are correct. A 1 mm error in r changes r² by 4.9 %.
-- **slit-task.** Δy = 0.758 mm.
-- **Station physics.** Checked: r = mv/(eB), 2U = (e/m)B²r², the Helmholtz field, the stopping-voltage and intensity predictions, single-photon interference, Balmer lines, Millikan, the tokamak paragraph, the misconception section and the random/systematic labels.
-- **Other.** The axes options of check-2 and their feedback are correct. teacher.md matches the spare data.
-- **Hash.** The same at the start and the end.
+- **Diff scope.** New section {Visit} with its theory activity `theory-visit` (stage herata, before `review`); worksheet heading renamed to "At the laboratory: lab worksheet" (anchor {Worksheet} unchanged, teacher.md reference updated); one added worksheet intro clause; source dates 2026-12-18 and the extended material-bank note. No formula, number, answer, feedback or safety line changed; the safety list is untouched.
+- **Station rows against the predictions.** Prediction order in inquiry.json: 1 `pred-current` (photoelectric), 2 `pred-radius` (electron beam, e/m), 3 `pred-photons` (double slit), 4 `pred-peak` (hot filament). Each row names the right prediction and the right Stations subsection (Photoelectric effect; Charge-to-mass ratio; Double slit, also with single photons; Hot filament and spectra; Millikan's oil drops), the right worksheet station heading, and the right after-visit item (`theory-fit` worked example; `em-task`; `slit-task` band spacing Δy; Evidence section for hot filament, spectra and oil drops, which the Evidence paragraphs do cover). Spectra and oil drops correctly have no prediction.
+- **Three-step map.** Predict/Investigate up to *Safety at the stations*, then the worksheet in Investigate, then theory/Apply/Check matches the stage order of the activities.
+- **Facts.** Double-slit video "about 7 min" agrees with teacher.md (7:25, required before the visit). The re-read note (double slit is demonstration plus analysis of ready-collected data; Millikan in full only for the especially interested) is consistent with the page's "qualitative" oil-drop station. The new text makes no physics claim beyond the station names.
+- **Hash.** 8d898876e414eb71 at the start and the end.

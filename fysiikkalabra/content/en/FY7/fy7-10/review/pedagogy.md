@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: fab3dbae3a3ca3ca
+CONTENT-HASH: 36b735bd4dae210c
 
 ## Blocking
-
 (none)
 
 ## Polish
-
-- inquiry.json ennuste-1 / koe-1: the earlier polish items still stand (40° row not required; the opening paragraph of "Light travels as rays" is long; the conclusion criteria could ask for the order of the four angles; the sideways shift in Apparent depth is not explained). None of them blocks.
+1. content/en/FY7/fy7-10/inquiry.json ennuste-1/koe-1 — prediction 1 is about 40° and its feedback quotes 28.9°, but experiment 1 requires only 0°, 30°, 60° (40° optional) — require 40° among the rows.
 
 ## Checked
-
-- The diff changes only the wording of the explain-3 prompt: "from the side, obliquely from above" became "obliquely from above through the surface of the water".
-- The new wording removes the contradictory "from the side" and says where the light passes. It gives away neither the model answer nor the refraction direction.
-- The prompt still matches the model answer and the criteria, so nothing else is touched.
-- The content hash is fab3dbae3a3ca3ca at the start and at the end.
+- Whole packet and every inquiry.json title, option, feedback and hint read in this language; the sim diff is drawing code only.
+- Before/after sim captures (a0, a75, alku, glass-to-air total reflection; 390 and 1280): angles, arcs, labels, R readout, ray brightness unchanged in meaning; new glow and laser body make rays easier to see; colour never alone (labels, arrows).
+- Path: hook, retrieval, two refutable predictions (koe-1 min 3 rows), koe-2 controls alpha, conclusion compares sine ratio with angle ratio; LOPS experiment covered by the acrylic slope task.
+- Example staged in 7 steps; misconception and exit ticket test the core idea; figures (interface, wavefronts, depth, graph, fit) legible and needed.

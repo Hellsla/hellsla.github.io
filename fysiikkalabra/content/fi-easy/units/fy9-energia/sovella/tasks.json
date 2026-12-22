@@ -16,7 +16,7 @@
         {
           "id": "a",
           "kind": "calc",
-          "points": 4,
+          "points": 5,
           "text": "Kuinka paljon sähköenergiaa mökin laitteet käyttävät vuorokaudessa?",
           "hints": [
             "Jokaisella laitteella on teho ja käyttöaika. Mikä suure kertoo, paljonko energiaa laite käyttää? Mitä teet laitteiden energioille lopuksi?",
@@ -43,13 +43,18 @@
               "key": "units_precision",
               "points": 1,
               "detail": "$1{,}5\\,\\text{kWh}$ (noin $5{,}5\\,\\text{MJ}$) kahdella merkitsevällä numerolla."
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "Jääkaappi käyttää noin $70\\,\\%$ energiasta, koska se on päällä koko vuorokauden. Tulos $1{,}5\\,\\text{kWh}$ sopii pienelle mökille."
             }
           ]
         },
         {
           "id": "b",
           "kind": "calc",
-          "points": 5,
+          "points": 6,
           "text": "Laitteiden sähkö tulee akun ja vaihtosuuntaajan kautta. Kuinka paljon sähköä paneelien täytyy tuottaa vuorokaudessa, jotta a-kohdan tarve katetaan eli saadaan kokonaan? Riittääkö pilvisen päivän tuotanto?",
           "hints": [
             "Energia kulkee paneeleilta akulle, vaihtosuuntaajalle ja laitteille. Joka vaiheessa osa energiasta menee hukkaan. Pitääkö paneelien tuottaa enemmän vai vähemmän kuin laitteet käyttävät?",
@@ -81,6 +86,11 @@
               "key": "conclusion",
               "points": 2,
               "detail": "Pilvisen päivän $1{,}5\\,\\text{kWh}$ ei riitä. Siitä tulee laitteille vain noin $1{,}3\\,\\text{kWh}$. Siksi akku tyhjenee, jos akussa ei ole aurinkoisen päivän ylijäämää."
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "Ketjun hyötysuhde $0{,}84$ on pienempi kuin kummankaan vaiheen. Siksi paneelien pitää tuottaa enemmän kuin laitteet tarvitsevat: $1{,}8\\,\\text{kWh} > 1{,}5\\,\\text{kWh}$."
             }
           ]
         },
@@ -312,7 +322,7 @@
         {
           "id": "b",
           "kind": "calc",
-          "points": 5,
+          "points": 6,
           "text": "Määritä suoran kulmakerroin kuvaajasta. Kuinka paljon lämmitysteho kasvaa, kun ulkolämpötila laskee yhden kelvinin? Vastaa watteina kelviniä kohti.",
           "hints": [
             "Mitä suoran kulmakerroin kertoo? Se kertoo, kuinka paljon energia muuttuu, kun lämpötila muuttuu. Mistä kuvaajan pisteistä sen kannattaa lukea?",
@@ -344,13 +354,18 @@
               "key": "units_precision",
               "points": 2,
               "detail": "$4{,}9\\,\\text{kWh} : 24\\,\\text{h} \\approx 0{,}20\\,\\text{kW}$ eli noin $200\\,\\text{W}$ kelviniä kohti. Tulos $192$–$216\\,\\text{W/K}$ hyväksytään."
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "Tarkistaa, että tulos on järkevä: lämmitysteho $-20\\,{}^\\circ\\text{C}$:ssa on noin $7{,}5\\,\\text{kW}$, sama kuin $(191 - 12)\\,\\text{kWh} : 24\\,\\text{h}$. Se sopii sähkölämmitteiselle omakotitalolle."
             }
           ]
         },
         {
           "id": "c",
           "kind": "calc",
-          "points": 4,
+          "points": 5,
           "text": "Arvioi kuvaajan avulla talon sähkönkulutus vuorokautena, jonka keskilämpötila on $-28\\,{}^\\circ\\text{C}$. Arvioi myös, kuinka luotettava arviosi on.",
           "hints": [
             "Mittaukset ovat vain tietyltä lämpötila-alueelta. Mitä tarkoittaa jatkaa suoraa mitatun alueen ulkopuolelle? Kuinka varma arvio on?",
@@ -377,6 +392,11 @@
               "key": "assumptions",
               "points": 2,
               "detail": "Arvio on ekstrapolointi eli arvio mitatun alueen ulkopuolelta, $9\\,\\text{K}$ kylmimmän mittauksen ulkopuolelta. Siksi se pätee vain, jos malli pysyy suorana. Kova tuuli tai lämmittimien suurin teho voivat muuttaa tulosta."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "$230\\,\\text{kWh}$ kahdella merkitsevällä numerolla kuten kulmakerroin. Yksikkö on kilowattitunti."
             }
           ]
         },
@@ -432,7 +452,7 @@
         {
           "id": "a",
           "kind": "word",
-          "points": 4,
+          "points": 5,
           "text": "Arvioi ensimmäinen väite. Perustele vastauksesi laskulla.",
           "hints": [
             "Väitteessä on kaksi asiaa. Tuulivoima tuottaa vuodessa riittävästi energiaa. Siksi diesel voitaisiin purkaa. Riittääkö vuoden energia kulutukseen? Entä joka hetki?",
@@ -459,6 +479,11 @@
               "key": "conclusion",
               "points": 1,
               "detail": "Väite ei pidä paikkaansa. Vuoden energia riittää, mutta tyyninä aikoina tarvitaan säätövoimaa tai yhteys sähköverkkoon. Säätövoima on sähköntuotantoa, jonka tehoa voi muuttaa tarpeen mukaan."
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "Energiat ovat samassa yksikössä, $5{,}3\\,\\text{GWh}$ ja $3{,}0\\,\\text{GWh}$, kaksi merkitsevää numeroa kuten annetut arvot."
             }
           ]
         },
@@ -493,7 +518,7 @@
         {
           "id": "c",
           "kind": "word",
-          "points": 4,
+          "points": 5,
           "text": "Arvioi toinen väite. Kuinka suuri on dieselvoimalan hiilidioksidipäästö vuodessa? Miten sitä verrataan tuulivoiman päästöihin?",
           "hints": [
             "Päästö riippuu tuotetusta energiasta ja päästökertoimesta. Syntyykö tuulivoimalasta päästöjä vain käytössä? Vai myös ennen sitä?",
@@ -515,6 +540,11 @@
               "key": "conclusion",
               "points": 1,
               "detail": "Väite on epätarkka: tuulivoima on vähäpäästöistä, mutta se ei ole päästötöntä."
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "Päästö $2100\\,\\text{t}$ on noin $5\\,\\text{t}$ asukasta kohti vuodessa ($400$ asukasta). Se on järkevä suuruusluokka."
             }
           ]
         }
@@ -542,7 +572,7 @@
         {
           "id": "a",
           "kind": "calc",
-          "points": 4,
+          "points": 5,
           "text": "Näytä, miten ryhmä sai hyötysuhteeksi $83\\,\\%$.",
           "hints": [
             "Hyötysuhde vertaa hyödyksi tulevaa energiaa käytettyyn energiaan. Mikä energia on tässä hyötyä? Mikä on käytetty energia?",
@@ -569,6 +599,11 @@
               "key": "units_precision",
               "points": 1,
               "detail": "$\\eta \\approx 0{,}83 = 83\\,\\%$ kahdella merkitsevällä numerolla"
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "Hyötysuhde on alle $100\\,\\%$ ja vedenkeittimelle tavallinen. Häviöitä jää $407\\,\\text{kJ} - 339\\,\\text{kJ} \\approx 68\\,\\text{kJ}$."
             }
           ]
         },
@@ -690,7 +725,7 @@
         {
           "id": "b",
           "kind": "calc",
-          "points": 4,
+          "points": 3,
           "text": "Kuinka suuri on voimalan sähköteho, kun allas tyhjennetään?",
           "hints": [
             "Kaikki potentiaalienergia ei tule ulos sähkönä. Mikä luku kertoo, kuinka suuri osa muuttuu sähköksi? Missä ajassa energia vapautuu?",
@@ -717,18 +752,13 @@
               "key": "units_precision",
               "points": 1,
               "detail": "$P \\approx 36\\,\\text{MW}$ kahdella merkitsevällä numerolla, kuten ajassa $6{,}0\\,\\text{h}$"
-            },
-            {
-              "key": "reasonableness",
-              "points": 1,
-              "detail": "Esimerkiksi tuulivoimalan nimellistehoon verrattuna voimala vastaa noin kymmentä suurta tuulivoimalaa."
             }
           ]
         },
         {
           "id": "c",
           "kind": "calc",
-          "points": 5,
+          "points": 4,
           "text": "Kuinka paljon sähköenergiaa verkosta täytyy ottaa, kun tyhjä yläallas pumpataan täyteen? Allas ensin täytetään ja sitten tyhjennetään. Mikä on silloin varaston kokonaishyötysuhde?",
           "hints": [
             "Pumpatessa energia kulkee toiseen suuntaan. Se menee verkosta moottoriin ja pumppuun ja siitä veteen. Pitääkö verkosta ottaa enemmän vai vähemmän kuin vedelle tulee?",
@@ -767,7 +797,7 @@
             },
             {
               "key": "units_precision",
-              "points": 2,
+              "points": 1,
               "detail": "$\\eta \\approx 0{,}75 = 75\\,\\%$; tarkistus $216\\,\\text{MWh} : 289\\,\\text{MWh} \\approx 0{,}75$"
             }
           ]
@@ -1115,7 +1145,7 @@
         {
           "id": "d",
           "kind": "calc",
-          "points": 4,
+          "points": 5,
           "text": "Mikä olisi skeittarin vauhti kohdassa C, jos kitkaa ei olisi? Miksi todellinen vauhti on pienempi?",
           "hints": [
             "Mitä energiaa skeittarilla on alussa ja lopussa, jos energiaa ei menisi hukkaan?",
@@ -1142,6 +1172,11 @@
               "text": "Selittää, että kitka muuttaa osan alkuperäisestä $700\\,\\text{J}$:n energiasta, noin $29\\,\\%$ eli $200\\,\\text{J}$, radan ja pyörien sisäenergiaksi. Se siirtyy lämpönä ympäristöön. Liike-energiaa jää vain $500\\,\\text{J}$, joten vauhti on pienempi ($4{,}7\\,\\text{m/s} < 5{,}6\\,\\text{m/s}$). Energiaa ei katoa.",
               "tag": "concept",
               "points": 2
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "Ilman kitkaa vauhti $5{,}6\\,\\text{m/s}$ on suurempi kuin kitkan kanssa, $4{,}7\\,\\text{m/s}$, kuten pitää."
             }
           ]
         }

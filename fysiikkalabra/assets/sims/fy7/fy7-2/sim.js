@@ -117,7 +117,7 @@ new p5((p) => {
     readout.html(__('lukemat', { nimi: __(m.key), q: m.P.q > 0 ? (m.P.q > 1.5 * E0 ? '+2e' : '+e') : '-e', m: sci(m.P.m, 3),
                                  vn: sci(vNow, 2), Fm: sci(m.Fm, 2), Fs: sci(m.Fs, 2), tila: tila }));
     labels = [];
-    p.background(250);
+    grect(0, 0, 600, 400, [[253, 253, 254], [241, 244, 247]], 0);
     chamber(m, fh, U, k);
     particle(m, cur, fh, U);
     window.simState = { hiukkanen: m.key, q: m.P.q, m: m.P.m, v: m.v, vMs: m.vMs, B: m.B, suunta: m.dir > 0 ? 'ulos' : 'sisaan', E: m.E,
@@ -138,36 +138,62 @@ new p5((p) => {
 
   function chamber(m, fh, U, k) {
     marks = [];
-    // glass chamber with the 5 cm grid
-    grect(X0, Y0, X1 - X0, Y1 - Y0, [[245, 249, 252], [226, 236, 243]], 6);
+    // glass chamber with the 5 cm grid: a soft shadow under it, the glass lighter at the top
+    const c = p.drawingContext;
+    c.save(); for (const [d, al] of [[7, 0.05], [4.5, 0.07], [2, 0.09]]) { c.fillStyle = `rgba(31,41,51,${al})`; c.beginPath(); c.roundRect(X0 + 0.5 * d, Y0 + d, X1 - X0, Y1 - Y0, 7); c.fill(); } c.restore();
+    grect(X0, Y0, X1 - X0, Y1 - Y0, [[248, 252, 255], [234, 242, 249], [219, 232, 242]], 6);
+    c.save(); c.beginPath(); c.roundRect(X0, Y0, X1 - X0, Y1 - Y0, 6); c.clip(); c.fillStyle = 'rgba(255,255,255,0.42)';   // two faint bands of reflected light, under everything in the chamber
+    for (const [a, w] of [[90, 46], [156, 16]]) { c.beginPath(); c.moveTo(X0 + a, Y0); c.lineTo(X0 + a + w, Y0); c.lineTo(X0 + a + w - 150, Y1); c.lineTo(X0 + a - 150, Y1); c.closePath(); c.fill(); }
+    c.restore();
     p.stroke(214, 226, 234); p.strokeWeight(1);
     for (let x = X0 + CELL; x < X1 - 1; x += CELL) p.line(x, Y0, x, Y1);
     for (let y = MID - CELL; y > Y0; y -= CELL) p.line(X0, y, X1, y);
     for (let y = MID + CELL; y < Y1; y += CELL) p.line(X0, y, X1, y);
     // electric field: plates and upward field lines
     if (m.E > 0) {
-      p.stroke(...BROWN); p.strokeWeight(1.5 * U);
       for (let x = X0 + CELL; x < X1 - 4; x += CELL) {
-        p.line(x, Y1 - 10, x, Y0 + 10);
-        for (const yc of [MID + 2 * CELL, MID - 2 * CELL]) { p.noStroke(); p.fill(...BROWN); p.triangle(x, yc - 7 * U, x - 4.5 * U, yc + 4 * U, x + 4.5 * U, yc + 4 * U); p.stroke(...BROWN); }
+        p.stroke(255, 255, 255, 170); p.strokeWeight(1.5 * U + 2.4); p.line(x, Y1 - 10, x, Y0 + 10);
+        p.stroke(...BROWN); p.strokeWeight(1.5 * U); p.line(x, Y1 - 10, x, Y0 + 10);
+        for (const yc of [MID + 2 * CELL, MID - 2 * CELL]) {
+          p.stroke(255, 255, 255, 200); p.strokeWeight(2.2); p.strokeJoin(p.ROUND); p.fill(...BROWN); p.triangle(x, yc - 7 * U, x - 4.5 * U, yc + 4 * U, x + 4.5 * U, yc + 4 * U);
+          p.noStroke(); p.triangle(x, yc - 7 * U, x - 4.5 * U, yc + 4 * U, x + 4.5 * U, yc + 4 * U);
+        }
       }
-      p.noStroke(); p.fill(138, 150, 163); p.rect(X0 + 4, Y0, X1 - X0 - 8, 7); p.rect(X0 + 4, Y1 - 7, X1 - X0 - 8, 7);
+      for (const py of [Y0, Y1 - 7]) {                                // the plates: polished metal
+        grect(X0 + 4, py, X1 - X0 - 8, 7, [[226, 231, 237], [150, 161, 173], [104, 114, 126]], 2);
+        p.stroke(255, 255, 255, 190); p.strokeWeight(1); p.line(X0 + 8, py + 1.6, X1 - 8, py + 1.6);
+      }
       lab('$-$', X1 + 11, Y0 + 4 + fh * 0.36, 'c', fh, INK);
       lab('$+$', X1 + 11, Y1 - 4 + fh * 0.36, 'c', fh, INK);
     }
     // magnetic field marks: • out of the page, × into it, one per grid square
     if (m.B > 0) {
-      p.stroke(...GREEN); p.strokeWeight(1.8 * U);
-      for (let x = X0 + CELL / 2; x < X1 - 8; x += CELL) for (let j = 0; j < 4; j++) for (const sg of [-1, 1]) {
-        const y = MID + sg * (j + 0.5) * CELL, a = 5 * U;
-        marks.push([x, y, 8 * U]);
-        if (m.dir < 0) { p.line(x - a, y - a, x + a, y + a); p.line(x - a, y + a, x + a, y - a); }
-        else { p.noFill(); p.circle(x, y, 13 * U); p.noStroke(); p.fill(...GREEN); p.circle(x, y, 4.5 * U); p.stroke(...GREEN); }
+      for (const [col, extra] of [[[255, 255, 255, 185], 2.6], [GREEN, 0]]) {      // every mark on a pale edge
+        p.stroke(...col); p.strokeWeight(1.8 * U + extra);
+        for (let x = X0 + CELL / 2; x < X1 - 8; x += CELL) for (let j = 0; j < 4; j++) for (const sg of [-1, 1]) {
+          const y = MID + sg * (j + 0.5) * CELL, a = 5 * U;
+          if (!extra) marks.push([x, y, 8 * U]);
+          if (m.dir < 0) { p.line(x - a, y - a, x + a, y + a); p.line(x - a, y + a, x + a, y - a); }
+          else { p.noFill(); p.circle(x, y, 13 * U); p.noStroke(); p.fill(...col); p.circle(x, y, 4.5 * U + extra); p.stroke(...col); }
+        }
       }
     }
+    // the glass: a darker inner edge
+    c.save(); c.beginPath(); c.roundRect(X0, Y0, X1 - X0, Y1 - Y0, 6); c.clip();
+    c.strokeStyle = 'rgba(96,128,156,0.30)'; c.lineWidth = 7; c.beginPath(); c.roundRect(X0, Y0, X1 - X0, Y1 - Y0, 6); c.stroke();
+    c.restore();
     p.noFill(); p.stroke(...INK); p.strokeWeight(2.5); p.rect(X0, Y0, X1 - X0, Y1 - Y0, 6);
     // the detector on the left wall: ticks every centimetre from the slit, numbers every 5 cm (10 cm on a phone)
-    p.noStroke(); p.fill(...MUTED); p.rect(X0 - 4, Y0 + 2, 6, MID - 9 - Y0); p.rect(X0 - 4, MID + 7, 6, Y1 - 2 - MID - 7);
+    for (const [dy, dh] of [[Y0 + 2, MID - 9 - Y0], [MID + 7, Y1 - 2 - MID - 7]]) {
+      c.save(); const dg = c.createLinearGradient(X0 - 4, 0, X0 + 2, 0); dg.addColorStop(0, 'rgb(150,159,171)'); dg.addColorStop(1, 'rgb(84,93,105)');
+      c.fillStyle = dg; c.fillRect(X0 - 4, dy, 6, dh); c.restore();
+    }
+    if (done && path.tulos === 'ilmaisin') {                           // the hit glows on the detector
+      const hy = SY(path.puoli * path.d / 100);
+      c.save(); const hg = c.createRadialGradient(X0 - 1, hy, 1, X0 - 1, hy, 15 * U);
+      hg.addColorStop(0, 'rgba(255,236,150,0.95)'); hg.addColorStop(0.35, 'rgba(250,176,5,0.55)'); hg.addColorStop(1, 'rgba(250,176,5,0)');
+      c.fillStyle = hg; c.beginPath(); c.arc(X0 - 1, hy, 15 * U, 0, 2 * Math.PI); c.fill(); c.restore();
+    }
     p.stroke(...INK); p.strokeWeight(1.2);
     const every = k > 1.5 ? 10 : 5;
     for (let c = 1; c <= 22; c++) for (const sg of [-1, 1]) {
@@ -177,9 +203,11 @@ new p5((p) => {
     }
     lab('$d\\ (\\text{cm})$', 6, 4 + 0.8 * fh, 'l', fh, INK);
     // the ion source and its slit
-    grect(10, MID - 11, X0 - 18, 22, [[196, 204, 212], [138, 150, 163]], 4);
+    grect(10, MID - 11, X0 - 18, 22, [[236, 240, 244], [188, 197, 206], [150, 161, 173], [110, 120, 133]], 4);
+    p.stroke(255, 255, 255, 200); p.strokeWeight(1.4); p.line(14, MID - 7.4, X0 - 13, MID - 7.4);
+    p.stroke(31, 41, 51, 70); p.strokeWeight(1); for (const rx of [19, 25]) p.line(rx, MID - 10, rx, MID + 10);
     p.noFill(); p.stroke(...INK); p.strokeWeight(1.5); p.rect(10, MID - 11, X0 - 18, 22, 4);
-    p.noStroke(); p.fill(...INK); p.rect(X0 - 8, MID - 3, 10, 6);
+    p.noStroke(); p.fill(...INK); p.rect(X0 - 8, MID - 3, 10, 6, 1);
   }
 
   function particle(m, cur, fh, U) {
@@ -188,6 +216,15 @@ new p5((p) => {
     p.beginShape(); for (const q of P) { if (q[2] > tShow) break; p.vertex(SX(q[0]), SY(q[1])); } p.vertex(SX(cur[0]), SY(cur[1])); p.endShape();
     p.drawingContext.setLineDash([]);
     const x = SX(cur[0]), y = SY(cur[1]), vx = cur[3], vy = cur[4], sp = Math.hypot(vx, vy) || 1;
+    const PC = m.P.q > 0 ? [242, 166, 156] : [208, 230, 251], GC = m.P.q > 0 ? [224, 49, 49] : [25, 113, 194];
+    if (running) {                                                       // a fading wake behind the moving particle
+      let j = P.length - 1; while (j > 0 && P[j][2] > tShow) j--;
+      p.noFill(); let px0 = x, py0 = y;
+      for (let n = 0; n < 9 && j >= 0; n++, j -= 10) {
+        const q = P[Math.max(0, j)]; p.stroke(...GC, 110 * (1 - n / 9)); p.strokeWeight((m.P.r * 1.5 - n * 0.9) * U);
+        p.line(px0, py0, SX(q[0]), SY(q[1])); px0 = SX(q[0]); py0 = SY(q[1]);
+      }
+    }
     if (!done) {
       // forces on the particle now: magnetic q v × B and electric qE, the longer one 56 px
       const q = m.P.q, Bz = m.dir * m.B;
@@ -201,16 +238,26 @@ new p5((p) => {
       for (const [s, tip, col, d] of tips) place(s, tip, d, fh, col);
     }
     // the particle: a sphere with its sign drawn as strokes
-    const R = m.P.r * U;
-    p.stroke(...INK); p.strokeWeight(1.8); p.fill(...(m.P.q > 0 ? [242, 166, 156] : [208, 230, 251])); p.circle(x, y, 2 * R);
+    const R = m.P.r * U, c = p.drawingContext;
+    c.save();
+    const gl = c.createRadialGradient(x, y, R * 0.6, x, y, R * 2.3); gl.addColorStop(0, `rgba(${GC.join(',')},0.30)`); gl.addColorStop(1, `rgba(${GC.join(',')},0)`);
+    c.fillStyle = gl; c.beginPath(); c.arc(x, y, R * 2.3, 0, 2 * Math.PI); c.fill();
+    const sg = c.createRadialGradient(x - 0.35 * R, y - 0.4 * R, R * 0.1, x, y, R);
+    sg.addColorStop(0, 'rgb(255,255,255)'); sg.addColorStop(0.45, `rgb(${PC.join(',')})`); sg.addColorStop(1, `rgb(${PC.map((q) => Math.round(q * 0.78)).join(',')})`);
+    c.fillStyle = sg; c.strokeStyle = `rgb(${INK.join(',')})`; c.lineWidth = 1.8; c.beginPath(); c.arc(x, y, R, 0, 2 * Math.PI); c.fill(); c.stroke();
+    c.restore();
+    p.stroke(...INK);
     p.strokeWeight(2); p.line(x - R * 0.5, y, x + R * 0.5, y); if (m.P.q > 0) p.line(x, y - R * 0.5, x, y + R * 0.5);
   }
 
   function arrow(x, y, ux, uy, L, col, U) {
     if (L < 2) return [x, y];
     const hh = Math.min(12 * U, L * 0.6), bx = x + ux * (L - hh), by = y + uy * (L - hh), ex = x + ux * L, ey = y + uy * L;
+    const head = () => p.triangle(ex, ey, bx - uy * hh * 0.45, by + ux * hh * 0.45, bx + uy * hh * 0.45, by - ux * hh * 0.45);
+    p.stroke(255, 255, 255, 215); p.strokeWeight(3 * U + 2.6); p.line(x, y, bx, by);                 // a white edge: clear over the grid and the field marks
+    p.strokeWeight(2.6); p.strokeJoin(p.ROUND); p.fill(255); head();
     p.stroke(...col); p.strokeWeight(3 * U); p.line(x, y, bx, by);
-    p.noStroke(); p.fill(...col); p.triangle(ex, ey, bx - uy * hh * 0.45, by + ux * hh * 0.45, bx + uy * hh * 0.45, by - ux * hh * 0.45);
+    p.noStroke(); p.fill(...col); head();
     return [ex, ey];
   }
 

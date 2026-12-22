@@ -1,21 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 0c3f449d73f826b7
+CONTENT-HASH: b3b3543622b36533
+
+Delta review of the changed tasks under B 312; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-- Task 8 (Betoniseinä) text says "Annosnopeus pienenee eksponentiaalisesti" and names $\mu$ and $\dot{H}_0$; task 9 says the fit goes through the origin and names the Hubble constant. The graph tasks therefore lean on the model being given. This is acceptable for the graph-reading level, and neither names a formula. For transfer, task 8 could drop "eksponentiaalisesti" and ask the student to justify the model in part a.
-- Task 2 a gives the transition (3 to 2) and the level formula. It is guided, but a is the entry step of a four-part task, so it is fair.
-- Task 7 depends on an external article (Yle). The packet's source note gives the link and the check date. A short fallback line would help if the link breaks.
-- The section "Yleisiä virheitä" does not mention the mistake of reading the gamma share before the aluminium (tasks Tutki). The teacher notes cover it, so this is minor.
+- s8 a and s9 a: the new units_precision point (unit and two significant figures) partly overlaps the calculation point, which also asks for units; harmless, as the new point names the significant-figure rule, but the calculation criterion could leave units to units_precision.
+- s9 c: the reasonableness point is earned by stating "billions of years, not seconds"; a student may also earn it by comparing with the known age of the universe, which the criterion could mention.
 
 ## Checked
-- Learning path: hook (the 660 nm and 60 keV question), six diagnostic predictions each tied to one FY8 chapter, an evidence task (the three sources, with a background-subtraction trap the mistake feedback repairs), theory, transfer choices, checks, then nine exam-style tasks. The sequence is coherent for a 75 min review lesson. The answer to the hook is withheld until the Ydinajatus section.
-- Predictions: every option has its own feedback that repairs the misconception (intensity vs photon energy, linear vs halving decay, mass number vs charge). Feedback is gated on commitment.
-- Task set (9 tasks, 136 p, 15/20/13 p): authentic and unfamiliar situations (mushrooms, radon meeting, galaxy spectrum, power plant, fusion news article, wall shielding). Parts rise in demand. Source material must be interpreted: a table (3), a student's report with flawed reasoning (5), a news article (7), graphs (8, 9). No heading or prompt names the formula. Variety is wide: calculation, graph, experiment critique, claim evaluation, media literacy.
-- Rubrics use shared keys with specific details. No points for irrelevant things. Solutions are staged (given, asked, principle, formula, conversions, substitution, answer, reasonableness). Common mistakes are real (no background subtraction, linear decay, k instead of a power).
-- Workload: about 10 min in class, the rest is homework, as the teacher plan says. This is realistic.
-- fi-easy: terms are explained at first use (ionisaatioenergia, absorboi, vaimenee, laskeuma). Sentences are short. Numbers with units are in LaTeX.
-- Phone: no long paragraphs; the tests are in the deterministic checks (OK).
-- Hash at start and end: 0c3f449d73f826b7 (unchanged).
+- Weights: 4 p for a three-step graph task with a precision point, 4 p for b with reasonableness, 5 p for the long unit conversion in s9 c are sensible; tasks total 15.
+- New criteria (units_precision, reasonableness) are observable, do not duplicate other criteria, and a 16-19-year-old can tell what earns each; no new mandatory tasks.

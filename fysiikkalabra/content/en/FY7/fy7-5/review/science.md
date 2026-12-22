@@ -1,18 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 6f06a00f3e849f28
+CONTENT-HASH: fcecf26982cf7a2b
 
 ## Blocking
 
 ## Polish
-- content/en/FY7/fy7-5/inquiry.json:335 — "grows every second by … m²/s" still says the per-second sense twice (carried from the previous report) — say "grows at the rate … = 2.0 m²/s" (style only).
+- assets/sims/fy7/fy7-5/sim.js:896-900 — the new field tint is not uniform: it is deeper in a central band and towards the left and right edges, while the model is a uniform field with a sharp edge. The even crosses carry the meaning, but the deeper edges could be read as a stronger field there. — Keep the tint uniform, or faint enough to read as lighting.
+- exit-ticket.json item 2 (answer) — at the instant $t_1$ it calls the rate of change "$\Delta\Phi : \Delta t$". The lesson gives the instantaneous value as the tangent slope, $e(t) = -N\,\mathrm{d}\Phi/\mathrm{d}t$. — Write "the slope of the tangent, $\mathrm{d}\Phi/\mathrm{d}t$".
 
 ## Checked
-- delta: $F_\text{m} = |q|vB$, $F_\text{s} = |q|E$, $|q|E = |q|vB \Rightarrow E = vB$ in the theory, the worked solution, the explain model answer and two criteria; this matches the earlier chapter *Charged particle in electric and magnetic fields* ($|q|vB$, $|q|E$) and no longer uses the symbol $e$ both for the elementary charge and the induced voltage.
-- delta: the theory now says that a voltage is induced when the flux through each turn changes, and that turning can change the flux in a constant field; this is consistent with $\Phi = BA$, Faraday's law and the glossary (induktio: flux change).
-- delta: prediction option "Zero, because the magnetic flux … does not change" stays the only correct one; its feedback (0 mV inside, ±20 mV at entry and exit, 2.0 mWb plateau) is unchanged and consistent.
-- delta: check-1 distractor now states the condition (straight-line motion, no turning, fully inside a uniform field), so $\Phi$ really is constant and the option is really wrong; the switched-off electromagnet stays the only correct option.
-- delta: "$|e_\text{ka}|$ is positive or zero" is correct (zero for constant flux).
-- delta: summary of $e = vBl$ now states the mutual perpendicularity condition (B-type gap closed), matching the theory.
-- Recomputed: $vBl = 4.0 \cdot 0.25 \cdot 0.50 = 0.50\,\text{V}$; $lv = 2.0\,\text{m}^2/\text{s}$, $B\,lv = 0.50\,\text{Wb/s}$; shake-flashlight $600 \cdot 0.12\,\text{mWb} : 15\,\text{ms} = 4.8\,\text{V}$.
-- Unit brackets $(\text{T})$, $(\text{m}^2)$ are formatting only.
-- Hash with --lang en was 6f06a00f3e849f28 at the start and at the end.
+- The sim.js diff is drawing only. overlap, phiAt, eAt, finish, simState, the controls and the adapter are unchanged.
+- e_tulo is sampled at x = 0.05 m and e_sisalla at x = 0.15 m, both in the right phases. My recomputation of the English capture's state t = 2.75 s gives Φ = 1.50 mWb, as shown.
+- Before/after captures: the curves, steps, axis scales and overlap shading match the model. The shadow and glow do not mislead.
+- I recomputed all 31 lesson-answers.py values in one script with my own formulas: they match. The English text has the same numbers with decimal points (0.20 V, 0.80 mV, 8.0 V, 0.30 V, 1.6e-13 N, 0.72 V, 4.8 V, 0.50 V, 20 mWb).
+- The graph figure is to scale (breakpoints at 0.5/1.5/2.5/3.5 s, 2.0 mWb, ±20 mV).
+- Rod figure: qv×B for an electron points down, so the bottom end is negative, E points down and F_s points up, as captioned.
+- koe-1 isolates v and koe-2 isolates N. The initial values are on the control steps. The model answer's e·Δt = −N·ΔΦ = −20 mWb is right.
+- kertaus, both predictions, virhe and check-1 each have exactly one correct option, and every distractor's feedback is right.
+- Conditions are stated where used (Φ = BA, e = vBl, average versus instantaneous voltage). Scope is within FY7.
+- The translation is faithful to the Finnish physics: no claim is added or lost.

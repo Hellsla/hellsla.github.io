@@ -963,7 +963,7 @@
     {
      "id": "b",
      "kind": "calc",
-     "points": 2,
+     "points": 3,
      "text": "Laske kaiuttimien äänen aallonpituus ilmassa.",
      "hints": [
        "Mitkä suureet kuvaavat siniääntä, ja mitkä niistä on annettu?",
@@ -985,13 +985,18 @@
        "key": "calculation",
        "points": 1,
        "detail": "$\\lambda = \\dfrac{343{,}4\\,\\text{m/s}}{343\\,\\text{Hz}} \\approx 1{,}00\\,\\text{m}$"
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "Kolme merkitsevää numeroa kuten taajuudessa $343\\,\\text{Hz}$; aallonpituus metreinä."
       }
      ]
     },
     {
      "id": "c",
      "kind": "word",
-     "points": 3,
+     "points": 4,
      "text": "Onko mikrofonin kohdalla pisteessä $\\text{P}$ ääni voimakas vai vaimea? Perustele a- ja b-kohdan tuloksilla.",
      "hints": [
        "Montako aallonpituutta matkaero on? Mitä se kertoo siitä, missä vaiheessa kaiuttimien aallot ovat pisteessä $\\text{P}$?",
@@ -1008,13 +1013,18 @@
        "key": "conclusion",
        "points": 1,
        "detail": "Vastakkaisvaiheiset aallot kumoavat toisensa, joten $\\text{P}$ on vaimean äänen kohta (hiljainen solmupiste, kun voimakkuusero jätetään huomiotta)."
+      },
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "Kumoutumisehto $\\Delta s = \\left(n + \\tfrac{1}{2}\\right)\\lambda$ ja vahvistumisehto $\\Delta s = n\\lambda$; tässä $n = 0$ ja $\\Delta s = \\tfrac{1}{2}\\lambda$."
       }
      ]
     },
     {
      "id": "d",
      "kind": "calc",
-     "points": 3,
+     "points": 4,
      "text": "Generaattorin taajuutta nostetaan arvosta $343\\,\\text{Hz}$. Millä pienimmällä taajuudella pisteessä $\\text{P}$ kuuluu taas voimakas ääni?",
      "hints": [
        "Mikä ehto matkaerolle pitää täyttyä voimakkaalle äänelle? Mikä pysyy samana, kun taajuutta nostetaan, matkaero vai aallonpituus?",
@@ -1041,6 +1051,11 @@
        "key": "reasonableness",
        "points": 1,
        "detail": "Taajuus on noin kaksinkertainen alkuperäiseen, kun aallonpituus puolittuu ja $\\Delta s$ on silloin yksi kokonainen aallonpituus."
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "Kaksi merkitsevää numeroa kuten matkaerossa $0{,}50\\,\\text{m}$; yksikkönä $\\text{Hz}$."
       }
      ]
     }
@@ -1067,7 +1082,7 @@
     {
      "id": "a",
      "kind": "calc",
-     "points": 3,
+     "points": 4,
      "text": "Määritä kuvan perusteella aallonpituus $\\lambda$ narussa.",
      "hints": [
        "Mitä viivain ja kuva kertovat narun pituudesta ja silmukoiden lukumäärästä? Kuinka suuri osa aallonpituudesta yksi silmukka on?",
@@ -1094,6 +1109,11 @@
        "key": "calculation",
        "points": 1,
        "detail": "$\\lambda = \\dfrac{2 \\cdot 1{,}20\\,\\text{m}}{4} = 0{,}600\\,\\text{m}$"
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "Kolme merkitsevää numeroa kuten pituudessa $1{,}20\\,\\text{m}$; silmukoiden lukumäärä on tarkka."
       }
      ]
     },
@@ -1133,7 +1153,7 @@
     {
      "id": "c",
      "kind": "calc",
-     "points": 4,
+     "points": 5,
      "text": "Täryttäjän taajuutta muutetaan niin, että narussa on kolme yhtä pitkää silmukkaa. Mikä taajuus täryttäjälle on asetettava?",
      "hints": [
        "Mikä narussa muuttuu, kun täryttäjän taajuutta muutetaan, ja mikä pysyy samana? Mistä aallon nopeus narussa riippuu?",
@@ -1165,6 +1185,11 @@
        "key": "units_precision",
        "points": 1,
        "detail": "$f_3 \\approx 38\\,\\text{Hz}$; taajuus on pienempi kuin alussa, koska aallonpituus on suurempi."
+      },
+      {
+       "key": "reasonableness",
+       "points": 1,
+       "detail": "Kolmella silmukalla aallonpituus $0{,}80\\,\\text{m}$ on suurempi kuin $0{,}600\\,\\text{m}$, joten taajuuden pitää olla alle $50\\,\\text{Hz}$: $38\\,\\text{Hz} < 50\\,\\text{Hz}$."
       }
      ]
     },

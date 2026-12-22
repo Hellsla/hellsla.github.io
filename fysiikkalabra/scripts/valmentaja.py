@@ -325,6 +325,7 @@ BTN_ICONS = {   # the start block's 20 px icons (68.1, mockup C9): decorative, d
     "takomo": '<path d="M4 7h4c4 0 5 10 9 10h3M4 17h4c1.5 0 2.5-2 3.5-4M13 8c1-1 2-1 4-1h3M17 4l3 3-3 3M17 14l3 3-3 3"/>',
     "mixer": '<rect x="4" y="4" width="16" height="16" rx="2"/><path d="m8 9 1.5 1.5L12 8M8 15l1.5 1.5L12 14M14 9.5h3M14 15.5h3"/>',
     "coach": '<path d="M4 4v16h16M8 15l3-4 3 2 5-6"/>',
+    "rutiini": '<path d="M4 7h10M4 12h10M4 17h10M17 6.5l1.5 1.5 2.5-3M17 11.5l1.5 1.5 2.5-3M17 16.5l1.5 1.5 2.5-3"/>',
     "plan": '<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/>',
 }
 
@@ -333,7 +334,7 @@ def btn_icon(name):
     return f'<svg class="fy9-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">{BTN_ICONS[name]}</svg>'
 
 
-def row_html(T, index):
+def row_html(T, index, rutiini=""):
     """The start block under the course page's heading (33.1; 68.1; 78.2): the one main button (the diagnostic until this browser holds evidence, then the
     coach's next task or an exam in progress; the script fills the line under it) and one quiet row of links: the coach, the task mixer, the minikokeet
     and the concept cards. The study plan and the topic list are not separate routes any more (the plan is a view of the coach, the chapters are below)."""
@@ -345,7 +346,8 @@ def row_html(T, index):
             f'<a href="{PAGE}">{btn_icon("coach")}{T("coach.title")}</a>'
             f'<a href="yo-sekoitin.html">{btn_icon("mixer")}{T("mixer.title")}</a>'
             f'<a href="{PAGE}#coach-mini">{btn_icon("mini")}{T("coach.route_mini")}</a>'
-            f'<a href="{concept_cards.APP}">{btn_icon("takomo")}{T("cards.app_title")}</a></nav></section>'
+            f'<a href="{concept_cards.APP}">{btn_icon("takomo")}{T("cards.app_title")}</a>'
+            + (f'<a href="{rutiini}">{btn_icon("rutiini")}{T("rutiini.title")}</a>' if rutiini else "") + '</nav></section>'
             + index_script(index) + '<script src="valmentaja.js"></script>')
 
 

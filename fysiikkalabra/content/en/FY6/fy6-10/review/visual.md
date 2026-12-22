@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: f075eff98b6a7a8b
+CONTENT-HASH: 03c4a69146d2df7f
 
 ## Blocking
 
 ## Polish
-- [Minor] open-ennusta-1280-1: the option figures are about 120 px wide in the two-column grid, so $6.0\,\text{cm}$ and $\overline{F}_0$ are about 8 px tall. Still legible and the arrows are the point, but a larger figure width would help. Shared component.
-- [Minor] fig-3 (the 0.25 L option): the shortened arrow is almost all arrowhead. It reads correctly beside the dashed reference arrow.
-- [Minor] fig-1 (carried over): the balloon hangs free instead of against the wall. The figure is teacher-approved, so this is only a note for a later redraw.
+- [Minor] sim-1280: a faint warm-grey line runs a few px past the bench's right end (the bench highlight or shadow), and the top of the sim background is lighter than the card. This is cosmetic only.
+- [Minor] sim-390 (carried over): the "Assumptions of the model and explanation" and "Assumptions of the model" disclosures sit close together with similar names. This is not part of the diff.
 
 ## Checked
-- Delta: four new option figures in prediction 1 (opt-half, opt-quarter, opt-same, opt-slight) plus layout "figures". Opened fig-2 to fig-5 at 390 px, stage-ennusta-390-1 and open-ennusta-1280-1.
-- Each figure has the same layout: a faint dashed 3.0 cm reference row with a grey $\overline{F}_0$ arrow of length L, and below it the 6.0 cm row with red force arrows of length 0.5 L, 0.25 L, 1.0 L or 0.9 L. Force is red, the notation is $\overline{F}$, all labels are LaTeX, and the descriptions say the figure is to scale. The arrow lengths match their options.
-- The figures are shuffled with the options. The cards stack cleanly on a phone and sit two per row at 1280 px, with nothing clipped and no feedback leak (the figures show no verdict).
-- The feedback text changes only added the figure keys, so the wording is unchanged. check-graph and the rest of the page were not re-opened.
+- Delta (sim.js: background gradient, bench, glass stands and sphere shading). Opened sim-390, sim-1280, docs/audits/2026-12-19-sim-grafiikka-fy6/fy6-10-ennen-jalkeen.png (before and after at 360, 390 and 1280 px, three states including field lines and the 1/r^2 axis) and fy6-10-en-390.png (fi and en).
+- Labels, force arrows (red), the graph and the readout are unchanged and fully legible over the new background. Contrast of the F-labels is good. Field lines and arrows stay clear against the gradient. Nothing is clipped, and the layout is unchanged at 360, 390 and 1280 px. The same canvas drawing appears in fi and en.
+- The shading is subtle and does not suggest anything physically misleading. The sphere colour still encodes the charge sign (pink for +, blue for -), and the +/- symbols stay visible.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4

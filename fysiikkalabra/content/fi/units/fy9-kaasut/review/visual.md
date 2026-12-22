@@ -1,15 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 0422b70d39f89c95
+CONTENT-HASH: 25bc9b68d5df2da0
 
-Re-review (delta) of the new tasks s10 and s11 only, against the rebuilt previews.
-
+Delta review of the changed tasks under B 312; the rest not re-judged.
 ## Blocking
-- none.
-
+None.
 ## Polish
-- [Minor] s10 b / s11 b Substitution — some numbers are substituted without units and the s11 b `\tfrac` unit differs from the slash form elsewhere; optional.
-- [Minor] s10 b reasonableness — "1,7-kertainen" breaks at the hyphen at 360 px; no fix needed.
-
+- [Minor] s8 b: criteria "calculation" and "units_precision" both show $\theta_0 \approx -273\,{}^\circ\text{C}$ (calculation also gives it without the approximation sign); symbols $p_1, T_1, k, T_0, \theta_0$ are used consistently, no symbol serves two quantities.
 ## Checked
-- preview/fy9-kaasut.html opened with Playwright chromium at 360, 390, 768 and 1280 px (all hints, model answers, rubrics open); s10 and s11 screenshots read at 360 px (strips); no horizontal overflow, nothing clipped, no stray markup.
-- Verified fixes: en s11 c now `\rho_\text{sea}` throughout; the rewritten fi-easy short sentences and the new fi-easy s11 sentence render cleanly; fi s10 c text read in the page source.
+- Changed criteria of s8 a-c and s9 a (fi): all numbers carry units in LaTeX, \textsf{l}, thin spaces, decimal separator right for the language, formulas well-formed.
+- Wording of the [NEW/CHANGED] criteria matches across the three language versions.

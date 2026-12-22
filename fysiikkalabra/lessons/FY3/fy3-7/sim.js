@@ -108,39 +108,74 @@ new p5((p) => {
       if (bg) { p.noStroke(); p.fill(250, 250, 250, 225); p.rect(b.x0 - 3, b.y0, b.x1 - b.x0 + 6, b.y1 - b.y0, 3); p.fill(...bg); }
       p.textAlign(align, p.BASELINE); p.text(str, x, y); labels.push(b);
     };
-    p.background(250);
-    const col = tempColor(T);
+    const c = p.drawingContext;
+    grect(0, 0, 600, 400, [[246, 248, 251], [237, 241, 247]], false, 0);          // backdrop: a pale wall (drawing only; every position is as before)
+    const col = tempColor(T), rgb = [p.red(col), p.green(col), p.blue(col)].map(Math.round);
+    const mix = (q, to, f) => Math.round(q + (to - q) * f);
 
     // container: content shows the phase, colour shows the temperature
     const H = 30 + 170 * m, inner = BK.w - 8, bx = BK.x + 4, bb = BK.bottom - 4;
+    p.noStroke(); p.fill(0, 0, 0, 22); p.ellipse(BK.x + BK.w / 2, BK.bottom + 25, BK.w + 44, 8);     // the heater's shadow
+    c.save(); const gg = c.createLinearGradient(BK.x, 0, BK.x + BK.w, 0);                           // the glass of the container, behind its content
+    gg.addColorStop(0, 'rgba(176,202,226,0.36)'); gg.addColorStop(0.2, 'rgba(236,244,250,0.3)'); gg.addColorStop(0.8, 'rgba(236,244,250,0.26)'); gg.addColorStop(1, 'rgba(150,180,208,0.38)');
+    c.fillStyle = gg; c.fillRect(BK.x, BK.top - 10, BK.w, BK.bottom - BK.top + 10); c.restore();
     const fIce = phase === 'jää' ? 1 : phase === 'sulaa' ? 1 - (Q - q[0]) / (S * m) : 0;              // ice fraction left
     const fWater = phase === 'kiehuu' ? 1 - (Q - q[2]) / (R * m) : phase === 'höyry' ? 0 : 1 - fIce;  // liquid fraction
     if (phase === 'kiehuu' || phase === 'höyry') {             // steam above the liquid
-      p.noStroke(); p.fill(200, 200, 210, phase === 'höyry' ? 150 : 70); p.rect(bx, BK.top, inner, bb - BK.top - H * fWater);
+      const sa = (phase === 'höyry' ? 150 : 70) / 255, sh = bb - BK.top - H * fWater;                 // steam: paler towards the piston
+      c.save(); const sg = c.createLinearGradient(0, BK.top, 0, BK.top + sh); sg.addColorStop(0, `rgba(216,216,226,${sa})`); sg.addColorStop(1, `rgba(188,188,202,${sa})`);
+      c.fillStyle = sg; c.fillRect(bx, BK.top, inner, sh); c.restore();
       p.noFill(); p.stroke(255); p.strokeWeight(2);
       for (let i = 0; i < 4; i++) { const x = bx + 25 + i * 37, y0 = BK.top + 20 + ((t * 0.8 + i * 30) % 60); if (y0 + 40 < bb - H * fWater) p.bezier(x, y0 + 40, x - 10, y0 + 25, x + 10, y0 + 15, x, y0); }
     }
-    if (fWater > 0) { p.noStroke(); p.fill(p.red(col), p.green(col), p.blue(col), 150); p.rect(bx, bb - H * fWater, inner, H * fWater); }
+    if (fWater > 0) {                                          // water: the temperature colour, lighter at the surface, deeper at the bottom
+      const wy = bb - H * fWater, a = 150 / 255;
+      c.save(); const wg = c.createLinearGradient(0, wy, 0, bb);
+      wg.addColorStop(0, `rgba(${rgb.map((q) => mix(q, 255, 0.22)).join(',')},${a})`); wg.addColorStop(0.35, `rgba(${rgb.join(',')},${a})`); wg.addColorStop(1, `rgba(${rgb.map((q) => mix(q, 0, 0.12)).join(',')},${a})`);
+      c.fillStyle = wg; c.fillRect(bx, wy, inner, H * fWater); c.restore();
+      p.stroke(255, 255, 255, 150); p.strokeWeight(1.5); p.line(bx + 1, wy + 1, bx + inner - 1, wy + 1);
+    }
     if (phase === 'kiehuu') {                                  // bubbles rising through the boiling water, kept below its surface
-      p.noFill(); p.stroke(255); p.strokeWeight(1.5); const hw = H * fWater;
+      p.fill(255, 255, 255, 60); p.stroke(255); p.strokeWeight(1.5); const hw = H * fWater;
       for (let i = 0; i < 8 && hw > 20; i++) p.circle(bx + 12 + (i * 37) % (inner - 24), bb - 6 - ((t * 2 + i * 23) % (hw - 14)), 6 + (i % 3) * 2);
     }
     const rows = Math.max(1, Math.round(H / 30)), nIce = Math.ceil(rows * 5 * fIce - 1e-9);   // ice cubes left
-    p.stroke(p.red(col), p.green(col), p.blue(col)); p.strokeWeight(1.5); p.fill(215, 235, 250, 210);
-    for (let i = 0; i < nIce; i++) p.rect(bx + 4 + (i % 5) * 30, bb - 30 - Math.floor(i / 5) * 30, 26, 26, 4);
+    for (let i = 0; i < nIce; i++) {                           // ice cubes: frosted faces with a light edge, outlined in the temperature colour
+      const ix = bx + 4 + (i % 5) * 30, iy = bb - 30 - Math.floor(i / 5) * 30;
+      c.save(); const ig = c.createLinearGradient(ix, iy, ix + 26, iy + 26); ig.addColorStop(0, 'rgba(246,251,255,0.9)'); ig.addColorStop(0.5, 'rgba(215,235,250,0.82)'); ig.addColorStop(1, 'rgba(178,212,240,0.86)');
+      c.fillStyle = ig; c.strokeStyle = `rgb(${rgb.join(',')})`; c.lineWidth = 1.5; c.beginPath(); c.roundRect(ix, iy, 26, 26, 4); c.fill(); c.stroke(); c.restore();
+      p.stroke(255, 255, 255, 210); p.strokeWeight(1.5); p.line(ix + 5, iy + 5, ix + 13, iy + 5); p.line(ix + 5, iy + 5, ix + 5, iy + 11);
+    }
+    p.stroke(255, 255, 255, 170); p.strokeWeight(2.5); p.line(BK.x + 7, BK.top + 12, BK.x + 7, BK.bottom - 16);        // reflections on the glass
+    p.stroke(255, 255, 255, 100); p.strokeWeight(1.5); p.line(BK.x + 12, BK.top + 26, BK.x + 12, BK.bottom - 60); p.line(BK.x + BK.w - 8, BK.top + 30, BK.x + BK.w - 8, BK.bottom - 26);
     p.noFill(); p.stroke(60); p.strokeWeight(3);
     p.line(BK.x, BK.top - 10, BK.x, BK.bottom); p.line(BK.x, BK.bottom, BK.x + BK.w, BK.bottom); p.line(BK.x + BK.w, BK.bottom, BK.x + BK.w, BK.top - 10);
-    p.stroke(60); p.strokeWeight(1.5); p.fill(150, 156, 166); p.rect(bx, BK.top - 9, inner, 9, 2);   // the light piston that keeps p = 101 kPa
+    c.save(); const pg = c.createLinearGradient(0, BK.top - 9, 0, BK.top);                                     // the light piston that keeps p = 101 kPa
+    pg.addColorStop(0, 'rgb(206,211,219)'); pg.addColorStop(0.45, 'rgb(158,164,174)'); pg.addColorStop(1, 'rgb(118,124,136)');
+    c.fillStyle = pg; c.strokeStyle = 'rgb(60,60,60)'; c.lineWidth = 1.5; c.beginPath(); c.roundRect(bx, BK.top - 9, inner, 9, 2); c.fill(); c.stroke(); c.restore();
 
     // heater: glows while heating, brighter for a larger power; its label starts at the heater's left end
     const glow = running ? 0.4 + 0.6 * P / 3000 : 0;
-    p.noStroke(); p.fill(90 + 160 * glow, 90 - 40 * glow, 90 - 50 * glow); p.rect(BK.x - 10, BK.bottom + 6, BK.w + 20, 16, 4);
+    const hc = [90 + 160 * glow, 90 - 40 * glow, 90 - 50 * glow];
+    if (glow > 0) for (const [d, a] of [[7, 16], [4, 26], [2, 40]]) { p.noStroke(); p.fill(255, 120, 50, a * glow); p.rect(BK.x - 10 - d, BK.bottom + 6 - d, BK.w + 20 + 2 * d, 16 + 2 * d, 4 + d); }   // a warm halo while heating
+    c.save(); const hg = c.createLinearGradient(0, BK.bottom + 6, 0, BK.bottom + 22);
+    hg.addColorStop(0, `rgb(${hc.map((q) => mix(q, 255, 0.3)).join(',')})`); hg.addColorStop(0.4, `rgb(${hc.map(Math.round).join(',')})`); hg.addColorStop(1, `rgb(${hc.map((q) => mix(q, 0, 0.25)).join(',')})`);
+    c.fillStyle = hg; c.beginPath(); c.roundRect(BK.x - 10, BK.bottom + 6, BK.w + 20, 16, 4); c.fill(); c.restore();
+    p.noStroke();
     p.fill(60); label(__(`kuumennin`, {p: P}), BK.x - 10, BK.bottom + 26 + ts(12), p.LEFT, ts(12));
 
     // thermometer, same −20…130 °C scale as the chart
     const thx = 258, Yt = (TT) => BK.bottom - 30 - (BK.bottom - 30 - BK.top) * (TT - T0) / (T_END - T0);
-    p.fill(235); p.stroke(120); p.strokeWeight(1.5); p.rect(thx - 6, BK.top - 5, 12, BK.bottom - BK.top - 10, 6); p.circle(thx, BK.bottom - 18, 24);
-    p.noStroke(); p.fill(col); p.rect(thx - 3, Yt(T), 6, BK.bottom - 18 - Yt(T)); p.circle(thx, BK.bottom - 18, 18);
+    c.save(); const tg = c.createLinearGradient(thx - 6, 0, thx + 6, 0); tg.addColorStop(0, 'rgb(222,228,234)'); tg.addColorStop(0.35, 'rgb(250,252,253)'); tg.addColorStop(1, 'rgb(214,220,228)');
+    c.fillStyle = tg; c.strokeStyle = 'rgb(120,120,120)'; c.lineWidth = 1.5;
+    c.beginPath(); c.roundRect(thx - 6, BK.top - 5, 12, BK.bottom - BK.top - 10, 6); c.fill(); c.stroke(); c.beginPath(); c.arc(thx, BK.bottom - 18, 12, 0, 2 * Math.PI); c.fill(); c.stroke();
+    const bg = c.createRadialGradient(thx - 3, BK.bottom - 21, 1, thx, BK.bottom - 18, 9);                    // the bulb: the temperature colour with a highlight
+    bg.addColorStop(0, `rgb(${rgb.map((q) => mix(q, 255, 0.5)).join(',')})`); bg.addColorStop(0.5, `rgb(${rgb.join(',')})`); bg.addColorStop(1, `rgb(${rgb.map((q) => mix(q, 0, 0.2)).join(',')})`);
+    c.restore();
+    p.noStroke(); p.fill(col); p.rect(thx - 3, Yt(T), 6, BK.bottom - 18 - Yt(T));
+    c.save(); c.fillStyle = bg; c.beginPath(); c.arc(thx, BK.bottom - 18, 9, 0, 2 * Math.PI); c.fill(); c.restore();
+    p.stroke(255, 255, 255, 150); p.strokeWeight(1); p.line(thx - 1.5, Yt(T) + 2, thx - 1.5, BK.bottom - 28);
+    p.noStroke();
 
     // container label over the container; the thermometer reading beside it, or one line higher when they would touch
     // each other or the chart's tick labels (on a phone the text is about twice as large)
@@ -154,7 +189,10 @@ new p5((p) => {
     // (t, T) chart: faint whole curve, bold up to the present, plateaus labelled with their length
     const X = (tt) => CH.x0 + (CH.x1 - CH.x0) * tt / tMax, Y = (TT) => CH.y0 - (CH.y0 - CH.y1) * (TT - T0) / (T_END - T0);
     const pts = [[0, T0], [q[0] / P, 0], [q[1] / P, 0], [q[2] / P, 100], [q[3] / P, 100], [tEnd, T_END]];
-    p.stroke(225); p.strokeWeight(1);
+    // the plot area is a white panel; its soft shadow is three pale outlines (no canvas blur: light on a phone)
+    p.noFill(); for (const [w, a] of [[7, 7], [4, 10], [1.5, 16]]) { p.stroke(31, 41, 51, a); p.strokeWeight(w); p.rect(CH.x0, CH.y1 - 5, CH.x1 - CH.x0 + 8, CH.y0 - CH.y1 + 6, 4); }
+    p.noStroke(); p.fill(255); p.rect(CH.x0, CH.y1 - 6, CH.x1 - CH.x0 + 8, CH.y0 - CH.y1 + 6, 4);
+    p.stroke(228); p.strokeWeight(1);
     for (let v = 0; v <= 120; v += 20) p.line(CH.x0, Y(v), CH.x1, Y(v));
     p.stroke(60); p.strokeWeight(2); p.line(CH.x0, CH.y0, CH.x1, CH.y0); p.line(CH.x0, CH.y0, CH.x0, CH.y1 - 5);
     for (let v = step; v <= tMax; v += step) p.line(X(v), CH.y0, X(v), CH.y0 + 4);                // a tick mark at every step
@@ -165,8 +203,11 @@ new p5((p) => {
     label('$t\\ (\\text{s})$', CH.x1 + 10, CH.y0 + ts(39), p.RIGHT, ts(12));                                  // below the tick labels
     label('$T\\ (^\\circ\\text{C})$', CH.x0 + 6, CH.y1 - 14, p.LEFT, ts(12));                                       // above the T axis
     p.noFill(); p.stroke(205); p.strokeWeight(2); p.beginShape(); pts.forEach(([a, b]) => p.vertex(X(a), Y(b))); p.endShape();
-    p.stroke(200, 60, 40); p.strokeWeight(3); p.beginShape();
-    pts.filter(([a]) => a < t).forEach(([a, b]) => p.vertex(X(a), Y(b))); p.vertex(X(t), Y(T)); p.endShape();
+    p.strokeJoin(p.ROUND);
+    for (const [w, al] of [[9, 46], [3, 255]]) {               // a soft glow under the line, then the line
+      p.stroke(200, 60, 40, al); p.strokeWeight(w); p.beginShape();
+      pts.filter(([a]) => a < t).forEach(([a, b]) => p.vertex(X(a), Y(b))); p.vertex(X(t), Y(T)); p.endShape();
+    }
     // melting label below the 0 °C plateau (only the ice segment, to its left, is there); boiling label above the 100 °C
     // plateau, kept left of the steam segment; both on a light background so the curve never runs through the text
     const green = [26, 77, 46];
@@ -175,12 +216,21 @@ new p5((p) => {
     const kText = __(`kiehuu`, {tboil: tx(tBoil, 0)}), kw = box(kText, 0, 0, p.LEFT, ts(12)).x1;
     const kx = Math.max(CH.x0 + 6 + kw / 2, Math.min((X(pts[3][0]) + X(pts[4][0])) / 2, X(pts[4][0]) - 4 - kw / 2));
     label(kText, kx, Y(100) - 8, p.CENTER, ts(12), green);
-    p.noStroke(); p.fill(200, 60, 40); p.circle(X(t), Y(T), 11);
+    p.noStroke(); p.fill(200, 60, 40, 46); p.circle(X(t), Y(T), 24);                                         // the present moment: a halo, and a ring that spreads while heating
+    if (running) { const q = (p.millis() % 900) / 900; p.noFill(); p.stroke(200, 60, 40, 150 * (1 - q)); p.strokeWeight(2); p.circle(X(t), Y(T), 13 + 22 * q); }
+    p.stroke(255); p.strokeWeight(1.5); p.fill(200, 60, 40); p.circle(X(t), Y(T), 11);
     window.simLabels = labels;
   };
 
   // −20 °C blue, 130 °C red
   function tempColor(T) { return p.lerpColor(p.color(40, 100, 210), p.color(215, 50, 40), (T - T0) / (T_END - T0)); }
-  const tx = (x, d) => x.toFixed(d).replace('.', '{,}');                                   // decimal comma inside LaTeX
+  // gradient fill (raw canvas, inside save/restore so p5's own fill state is untouched) with a thin outline when rounded
+  function grect(x, y, w, h, stops, horiz, r = 4) {
+    const c = p.drawingContext; c.save(); const gr = c.createLinearGradient(x, y, horiz ? x + w : x, horiz ? y : y + h);
+    stops.forEach((s, i) => gr.addColorStop(i / (stops.length - 1), `rgb(${s.join(',')})`));
+    c.fillStyle = gr; c.strokeStyle = r ? 'rgba(0,0,0,0.35)' : 'rgba(0,0,0,0)'; c.lineWidth = 1; c.beginPath(); c.roundRect(x, y, w, h, r); c.fill(); c.stroke(); c.restore();
+  }
+  const DEC = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent).format.decimal === '.' ? '.' : '{,}'; } catch (err) { return '{,}'; } })();
+  const tx = (x, d) => x.toFixed(d).replace('.', DEC);                                     // page language's decimal sign inside LaTeX
   const fj = (x) => String(Math.round(x)).replace(/\B(?=(\d{3})+(?!\d))/g, '\\,');      // joules with a thin space between thousands (LaTeX)
 });

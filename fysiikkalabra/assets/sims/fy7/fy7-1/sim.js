@@ -9,7 +9,7 @@
 new p5((p) => {
   const A = 0.04, BH = 14;                                                  // m, pole half-separation; µT, Earth's horizontal field
   const C = 30e-6 / (1 / (0.10 - A) ** 2 - 1 / (0.10 + A) ** 2);           // T·m², so that B_m(10 cm on the axis) = 30,0 µT
-  const O = [300, 205], PX = 6.5;                                           // the magnet's centre on the canvas; px per cm
+  const O = [300, 205], PX = 6.5, H = 400;                                  // the magnet's centre on the canvas; px per cm; the picture's height (p.height is the scaled canvas on a phone)
   const INKC = [31, 41, 51], MUTED = [107, 116, 128], GREEN = [43, 138, 62], NPOLE = [242, 166, 156], SPOLE = [208, 230, 251];
   let slR, slP, lR, lP, selM, selE, selSpeed, cbLines, cbGrid, readout, cv;
   let labels = [], psi = 65 * Math.PI / 180, omega = 0, drag = false, lines = null, linesFor = null;
@@ -102,12 +102,21 @@ new p5((p) => {
                         neula: psi * 180 / Math.PI, omega, viivat: cbLines.checked(), ruudukko: cbGrid.checked(), labels };
   };
 
-  // --- the table top: light wood with a faint grid ---
+  // --- the table top: light wood (a soft grain, darker towards the edges) with a faint grid ---
   function table() {
-    grect(0, 0, 600, p.height, [[246, 241, 230], [233, 226, 210]], 0);
+    const c = p.drawingContext;
+    grect(0, 0, 600, H, [[249, 244, 233], [241, 234, 219], [230, 221, 203]], 0);
+    p.noFill();
+    for (let i = 0; i < 24; i++) {                                           // the grain: long, slightly wavy bands
+      const y0 = (i * 53) % H + 6, a = 2 + (i * 7) % 5;
+      p.stroke(190, 172, 140, 20 + (i * 11) % 16); p.strokeWeight(1 + (i % 3) * 0.6);
+      p.beginShape(); for (let x = -10; x <= 610; x += 31) p.curveVertex(x, y0 + a * Math.sin(x * 0.011 + i * 1.7) + 0.6 * a * Math.sin(x * 0.031 + i)); p.endShape();
+    }
     p.stroke(227, 220, 203); p.strokeWeight(1);
-    for (let x = 20; x < 600; x += 40) p.line(x, 0, x, p.height);
-    for (let y = 5; y < p.height; y += 40) p.line(0, y, 600, y);
+    for (let x = 20; x < 600; x += 40) p.line(x, 0, x, H);
+    for (let y = 5; y < H; y += 40) p.line(0, y, 600, y);
+    c.save(); const v = c.createRadialGradient(300, 200, 170, 300, 200, 400);
+    v.addColorStop(0, 'rgba(110,86,50,0)'); v.addColorStop(1, 'rgba(110,86,50,0.15)'); c.fillStyle = v; c.fillRect(0, 0, 600, H); c.restore();
   }
 
   // --- the magnet's own field lines (pole model), traced once per orientation from the N pole ---
@@ -130,8 +139,10 @@ new p5((p) => {
       }
       linesFor = s;
     }
+    p.noFill(); p.stroke(255, 255, 255, 105); p.strokeWeight(4.2 * U);        // a pale edge under every line: it stays clear on the wood and the grid
+    for (const L of lines) { p.beginShape(); for (let i = 0; i < L.length; i += 3) p.vertex(L[i][0], L[i][1]); p.vertex(...L[L.length - 1]); p.endShape(); }
     for (const L of lines) {
-      p.noFill(); p.stroke(...GREEN, 150); p.strokeWeight(1.6 * U);
+      p.noFill(); p.stroke(...GREEN, 165); p.strokeWeight(1.7 * U);
       p.beginShape(); for (const q of L) p.vertex(q[0], q[1]); p.endShape();
       const j = Math.min(L.length - 2, Math.max(2, Math.round(L.length * 0.35)));   // an arrowhead along each line, pointing along the field
       if (j > 2) arrowHead(L[j], L[j + 1], 7 * U, [...GREEN, 190]);
@@ -141,7 +152,7 @@ new p5((p) => {
   // --- a grid of small compass needles showing the total field's direction ---
   function grid(m, U) {
     const c = compassPx(m);
-    for (let gx = 40; gx < 600; gx += 40) for (let gy = 25; gy < p.height; gy += 40) {
+    for (let gx = 40; gx < 600; gx += 40) for (let gy = 25; gy < H; gy += 40) {
       if (Math.abs(gx - O[0]) < 52 && Math.abs(gy - O[1]) < 22) continue;
       if (Math.hypot(gx - c[0], gy - c[1]) < 36 || (gx > 520 && gy < 130)) continue;
       const [bx, by] = magnetField((gx - O[0]) / PX / 100, (O[1] - gy) / PX / 100, m.s), ey = by + m.Bh;
@@ -151,12 +162,21 @@ new p5((p) => {
     }
   }
 
+  // the bar magnet: a soft shadow on the table, each half shaded from a lit top edge to a darker lower edge
   function magnet(s, fh, U) {
-    const w = 10 * PX, hgt = 24, x0 = O[0] - w / 2, y0 = O[1] - hgt / 2;
-    p.stroke(...INKC); p.strokeWeight(2.4);
+    const c = p.drawingContext, w = 10 * PX, hgt = 24, x0 = O[0] - w / 2, y0 = O[1] - hgt / 2;
+    c.save();
+    for (const [d, al] of [[5, 0.07], [3.5, 0.1], [2, 0.14]]) { c.fillStyle = `rgba(70,52,24,${al})`; c.beginPath(); c.roundRect(x0 + 0.6 * d - 1, y0 + d, w + 2, hgt + 1, 6); c.fill(); }
     const east = s > 0 ? NPOLE : SPOLE, west = s > 0 ? SPOLE : NPOLE;
-    p.fill(...west); p.rect(x0, y0, w / 2, hgt, 4, 0, 0, 4);
-    p.fill(...east); p.rect(O[0], y0, w / 2, hgt, 0, 4, 4, 0);
+    c.strokeStyle = rgb(INKC); c.lineWidth = 2.4; c.lineJoin = 'round';
+    for (const [x, col, rad] of [[x0, west, [4, 0, 0, 4]], [O[0], east, [0, 4, 4, 0]]]) {
+      const g = c.createLinearGradient(0, y0, 0, y0 + hgt);
+      g.addColorStop(0, rgb(col.map((q) => Math.min(255, q + 20)))); g.addColorStop(0.5, rgb(col)); g.addColorStop(1, rgb(col.map((q) => q * 0.8)));
+      c.fillStyle = g; c.beginPath(); c.roundRect(x, y0, w / 2, hgt, rad); c.fill(); c.stroke();
+    }
+    c.strokeStyle = 'rgba(255,255,255,0.8)'; c.lineWidth = 1.6; c.lineCap = 'round';
+    c.beginPath(); c.moveTo(x0 + 5, y0 + 3.6); c.lineTo(O[0] - 3, y0 + 3.6); c.moveTo(O[0] + 3, y0 + 3.6); c.lineTo(x0 + w - 5, y0 + 3.6); c.stroke();
+    c.restore();
     lab(s > 0 ? __('ps') : __('pn'), O[0] - w / 4, O[1] + fh * 0.36, 'c', fh, INKC);
     lab(s > 0 ? __('pn') : __('ps'), O[0] + w / 4, O[1] + fh * 0.36, 'c', fh, INKC);
   }
@@ -164,34 +184,57 @@ new p5((p) => {
   // --- north (map north is up) and Earth's horizontal field when it is on ---
   function northArrow(m, fh, U) {
     const x = 566, y0 = 112, y1 = 46;
-    p.stroke(...INKC); p.strokeWeight(2.2 * U); p.line(x, y0, x, y1 + 10);
-    arrowHead([x, y1 + 12], [x, y1], 11 * U, INKC);
+    upArrow(x, y0, y1 + 10, y1, 2.2 * U, INKC, U);
     lab(__('pohjoinen'), 590, y1 - 6 - fh * 0.3, 'r', fh, INKC);
     if (m.earth) {
-      const bx = 542; p.stroke(...GREEN); p.strokeWeight(2.6 * U); p.line(bx, y0, bx, y1 + 22);
-      arrowHead([bx, y1 + 24], [bx, y1 + 10], 11 * U, GREEN);
+      const bx = 542; upArrow(bx, y0, y1 + 22, y1 + 10, 2.6 * U, GREEN, U);
       lab(__('bh'), bx - 8, (y0 + y1) / 2 + 14 + fh * 0.36, 'r', fh, GREEN);
     }
   }
 
-  // --- the compass: a housing with a scale, the needle turning towards the total field ---
-  function compass(m, U) {
-    const [cx, cy] = compassPx(m), R = 21;
-    p.noStroke(); p.fill(31, 41, 51, 40); p.circle(cx + 2, cy + 3, 2 * R + 4);
-    p.stroke(...INKC); p.strokeWeight(2.4); p.fill(255); p.circle(cx, cy, 2 * R);
-    p.strokeWeight(1.2); p.stroke(...MUTED);
-    for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4; p.line(cx + (R - 5) * Math.sin(a), cy - (R - 5) * Math.cos(a), cx + (R - 1.5) * Math.sin(a), cy - (R - 1.5) * Math.cos(a)); }
-    needle(cx, cy, psi, R - 4, 5, 2);
-    p.noStroke(); p.fill(...INKC); p.circle(cx, cy, 4);
+  // an arrow straight up from (x, y0): the shaft ends at ys, the tip is at yt; a white edge keeps it clear of the lines behind
+  function upArrow(x, y0, ys, yt, w, col, U) {
+    const s = 11 * U, hd = () => p.triangle(x, yt - s * 0.4, x - s * Math.sin(0.45), yt + s * Math.cos(0.45), x + s * Math.sin(0.45), yt + s * Math.cos(0.45));
+    p.stroke(255, 255, 255, 215); p.strokeWeight(w + 2.6 * U); p.line(x, y0, x, ys); p.strokeJoin(p.ROUND); p.strokeWeight(2.6 * U); p.fill(255); hd();
+    p.stroke(...col); p.strokeWeight(w); p.line(x, y0, x, ys);
+    p.noStroke(); p.fill(...col); hd();
   }
 
-  // a needle at (x, y) along the angle a (clockwise from north): the N half arrow-shaped, the S half blunt
+  // --- the compass: a metal housing with a scale under glass, the needle turning towards the total field ---
+  function compass(m, U) {
+    const c = p.drawingContext, [cx, cy] = compassPx(m), R = 21;
+    c.save();
+    const sh = c.createRadialGradient(cx + 2.5, cy + 4, R * 0.6, cx + 2.5, cy + 4, R + 8);       // the housing's shadow on the table
+    sh.addColorStop(0, 'rgba(50,38,18,0.42)'); sh.addColorStop(1, 'rgba(50,38,18,0)'); c.fillStyle = sh; c.beginPath(); c.arc(cx + 2.5, cy + 4, R + 8, 0, 2 * Math.PI); c.fill();
+    const rim = c.createLinearGradient(cx - R, cy - R, cx + R, cy + R);                           // the rim: brushed metal, lit from the upper left
+    rim.addColorStop(0, 'rgb(244,246,248)'); rim.addColorStop(0.5, 'rgb(168,176,186)'); rim.addColorStop(1, 'rgb(108,116,128)');
+    c.fillStyle = rim; c.strokeStyle = rgb(INKC); c.lineWidth = 2.4; c.beginPath(); c.arc(cx, cy, R, 0, 2 * Math.PI); c.fill(); c.stroke();
+    const face = c.createRadialGradient(cx - 5, cy - 6, 2, cx, cy, R - 2.6);
+    face.addColorStop(0, 'rgb(255,255,255)'); face.addColorStop(1, 'rgb(234,238,243)');
+    c.fillStyle = face; c.strokeStyle = 'rgba(31,41,51,0.55)'; c.lineWidth = 0.8; c.beginPath(); c.arc(cx, cy, R - 2.6, 0, 2 * Math.PI); c.fill(); c.stroke();
+    c.restore();
+    p.strokeWeight(1.2); p.stroke(...MUTED);
+    for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4; p.line(cx + (R - 6.4) * Math.sin(a), cy - (R - 6.4) * Math.cos(a), cx + (R - 3.4) * Math.sin(a), cy - (R - 3.4) * Math.cos(a)); }
+    needle(cx, cy, psi, R - 4, 5, 2);
+    c.save();
+    const cap = c.createRadialGradient(cx - 0.8, cy - 0.8, 0.2, cx, cy, 2.6);                     // the pivot
+    cap.addColorStop(0, 'rgb(250,236,190)'); cap.addColorStop(1, 'rgb(150,112,40)');
+    c.fillStyle = cap; c.strokeStyle = rgb(INKC); c.lineWidth = 0.8; c.beginPath(); c.arc(cx, cy, 2.6, 0, 2 * Math.PI); c.fill(); c.stroke();
+    c.strokeStyle = 'rgba(255,255,255,0.75)'; c.lineWidth = 1.6; c.lineCap = 'round';             // a glint on the glass
+    c.beginPath(); c.arc(cx, cy, R - 5.6, 1.12 * Math.PI, 1.42 * Math.PI); c.stroke();
+    c.restore();
+  }
+
+  // a needle at (x, y) along the angle a (clockwise from north): the N half arrow-shaped, the S half blunt; one flank of
+  // each half is in shade, so the needle reads as a folded strip of steel
   function needle(x, y, a, len, wid, sw) {
     const ux = Math.sin(a), uy = -Math.cos(a), nx = -uy, ny = ux;
-    p.stroke(...INKC); p.strokeWeight(sw * 0.6);
+    p.stroke(...INKC); p.strokeWeight(sw * 0.6); p.strokeJoin(p.ROUND);
     p.fill(...NPOLE); p.triangle(x + ux * len, y + uy * len, x + nx * wid, y + ny * wid, x - nx * wid, y - ny * wid);
     p.fill(...SPOLE); p.quad(x + nx * wid, y + ny * wid, x - ux * len * 0.8 + nx * wid * 0.5, y - uy * len * 0.8 + ny * wid * 0.5,
                              x - ux * len * 0.8 - nx * wid * 0.5, y - uy * len * 0.8 - ny * wid * 0.5, x - nx * wid, y - ny * wid);
+    p.noStroke(); p.fill(150, 40, 30, 58); p.triangle(x + ux * len, y + uy * len, x + nx * wid, y + ny * wid, x, y);
+    p.fill(30, 70, 130, 48); p.quad(x, y, x + nx * wid, y + ny * wid, x - ux * len * 0.8 + nx * wid * 0.5, y - uy * len * 0.8 + ny * wid * 0.5, x - ux * len * 0.8, y - uy * len * 0.8);
   }
 
   function arrowHead(a, b, s, col) {
@@ -207,6 +250,7 @@ new p5((p) => {
     p.noStroke(); p.fill(...(col || INKC)); p.text(s, x0, y);
     labels.push({ s, x0, y0: y - 0.75 * size, x1: x0 + w, y1: y + 0.25 * size });
   }
+  const rgb = (q) => `rgb(${q.map((v) => Math.round(v)).join(',')})`;
   function grect(x, y, w, h, stops, r = 4) {
     const c = p.drawingContext; c.save(); const gr = c.createLinearGradient(x, y, x, y + h);
     stops.forEach((s, i) => gr.addColorStop(i / (stops.length - 1), `rgb(${s.join(',')})`));

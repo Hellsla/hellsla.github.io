@@ -1,6 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: d4daf68bdbf21366
-SCOPE: delta comments,numbers from f962c7362a12d05a base 8a5cf65
+CONTENT-HASH: 748e72c7a792cd77
+
 ## Blocking
 - none
 
@@ -8,9 +8,9 @@ SCOPE: delta comments,numbers from f962c7362a12d05a base 8a5cf65
 - none
 
 ## Checked
-- delta: the diff only adds significant figures to the numbers of Esimerkki 3 (Sovella: aika, etäisyys ja suoja yhdessä) in inquiry.json, plus a comment in lesson-answers.py.
-- Opened fy8-13-stage-sovella-390-1, -2 and -3. The prompt renders cleanly: $1{,}00\,\text{m}$:n, $3{,}00\,\text{m}$:n, $12{,}0\,\text{mm}$:n and $6{,}00\,\text{mm}$, all in KaTeX with the decimal comma and an upright unit. The case endings come after the maths. The answer field, unit, Tarkista, hint and Ratkaisu controls are intact and nothing is clipped.
-- Hints, feedback and solution changes were read from the diff only (same pattern, no layout change). The answer and the other figures and layout are unchanged.
+- delta: only assets/sims/fy8/fy8-13/sim.js changed (shaded wall, floor, skirting board, white pot fill, ground shadow).
+- Opened fy8-13-sim-1280, fy8-13-sim-t50-390 and fy8-13-sim-t100-1280. The scene reads clearly: source pot, dosimeter, particles, metre scale and dashed guides are legible and nothing is clipped or overlapping. Labels are KaTeX ($\dot H$, $r$, $d$, $\text{lähde}$, units with a thin space). Readout, sliders and button are intact, with no horizontal overflow at 390 px. The orange particles and the soft shading stay within the palette.
+- Not opened: a capture with lead in place (none exists in the shots); the layout is unchanged, so this does not block.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

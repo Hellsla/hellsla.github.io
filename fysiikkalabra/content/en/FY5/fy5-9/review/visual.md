@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 055220cc7f4b7410
+CONTENT-HASH: bae446f409b96ef9
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] fy5-9-sim-1280 — the fullscreen button covers the top-right "n = 0" counter of the graph panel — move the button or the counter a few pixels (existing layout, not caused by this diff).
 
 ## Checked
-- Delta (en): changed pictures fy5-9-hero.webp and fy5-9-jousi.webp, plus the reworded feedback in inquiry.json.
-- Opened top-390 and intro-1280: the hero (living room with a grandfather clock and a spring oscillator) is clear and not clipped, and the goals card sits beside it.
-- Opened fig-1-390 (hero) and fig-2-390 (spring diagram). Three moments, force red, acceleration orange, speed blue. Labels are LaTeX with overlines, nothing overlaps, and the equilibrium line is marked. Legible at 390 px, and the alt text matches the picture.
-- Feedback wording read in the diff: the English is clear, the units are LaTeX, and it now states that the uncertainty is about $0.2\,\text{s}$ in both measurements. I made no science judgement.
+- Delta (assets/sims/fy5/fy5-9/sim.js): the new backdrop gradient, rail, wall shading and panel edge shadows.
+- Opened sim-1280 (initial state): the spring, wall, rail, red force and orange acceleration arrows and the equilibrium line are clear. The new shading is subtle and hides no labels.
+- Opened sim-t50-390: the spring is clear, F, a and v are in separate colours, the graph and the energy bar are readable and the controls are unchanged.
+- Opened docs/audits/2026-12-19-sim-grafiikka-fy5/fy5-9-ennen-jalkeen.png (360, 390 and 1280 px, spring and pendulum, before and after): the contrast of arrows, labels and curves is the same or better. Nothing is clipped, and the backdrop does not reduce the legibility of the text.
+- I did not open the pendulum captures at full size. The audit image covers them. No text or figure changed.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

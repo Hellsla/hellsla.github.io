@@ -91,6 +91,12 @@ new p5((p) => {
     }
     offCtx.putImageData(img, 0, 0);
     const c = p.drawingContext; c.save(); c.imageSmoothingEnabled = true; c.drawImage(off, 0, 0, cols * cell, rows * cell); c.restore();
+    c.save();                                                          // the tank's rim: the water darkens a little towards its edges
+    for (const [x0, y0, x1, y1, rx, ry, rw, rh] of [[0, 0, 0, 16, 0, 0, fw, 16], [0, fh, 0, fh - 16, 0, fh - 16, fw, 16], [0, 0, 16, 0, 0, 0, 16, fh], [fw, 0, fw - 16, 0, fw - 16, 0, 16, fh]]) {
+      const gr = c.createLinearGradient(x0, y0, x1, y1); gr.addColorStop(0, 'rgba(10,40,80,0.28)'); gr.addColorStop(1, 'rgba(10,40,80,0)');
+      c.fillStyle = gr; c.fillRect(rx, ry, rw, rh);
+    }
+    c.restore();
     const X = (x) => ox + x * sc, Y = (y) => oy - y * sc;
     // nodal lines Δs = (n + ½)λ: hyperbolas with the sources as foci
     if (cbNodal.checked()) {
@@ -108,11 +114,18 @@ new p5((p) => {
     }
     // the measurement line y = L and the paths S1 -> P, S2 -> P
     p.stroke(255); p.strokeWeight(2 * sk); p.drawingContext.setLineDash([9 * sk, 7 * sk]); p.line(6, Y(L), fw - 6, Y(L)); p.drawingContext.setLineDash([]);
-    p.stroke(...INKC); p.strokeWeight(2 * sk);
-    p.line(X(-P.d / 2), Y(0), X(P.x), Y(L)); p.line(X(P.d / 2), Y(0), X(P.x), Y(L));
-    // the sources: dippers touching the water
-    for (const xs of [-P.d / 2, P.d / 2]) { p.fill(...INKC); p.stroke(255); p.strokeWeight(2 * sk); p.circle(X(xs), Y(0), 12 * sk); }
+    for (const [col, wgt] of [[[255, 255, 255, 170], 4.6 * sk], [INKC, 2 * sk]]) {   // the paths: ink on a pale rim, clear on dark and light water
+      p.stroke(...col); p.strokeWeight(wgt);
+      p.line(X(-P.d / 2), Y(0), X(P.x), Y(L)); p.line(X(P.d / 2), Y(0), X(P.x), Y(L));
+    }
+    // the sources: dippers touching the water, lit from the upper left
+    for (const xs of [-P.d / 2, P.d / 2]) {
+      p.noStroke(); p.fill(10, 30, 60, 70); p.circle(X(xs) + 2 * sk, Y(0) + 2.5 * sk, 14 * sk);
+      p.fill(...INKC); p.stroke(255); p.strokeWeight(2 * sk); p.circle(X(xs), Y(0), 12 * sk);
+      p.noStroke(); p.fill(255, 255, 255, 150); p.circle(X(xs) - 1.8 * sk, Y(0) - 1.8 * sk, 3.4 * sk);
+    }
     // P
+    p.noStroke(); p.fill(10, 30, 60, 70); p.circle(X(P.x) + 2 * sk, Y(L) + 2.5 * sk, 18 * sk);
     p.fill(255); p.stroke(...INKC); p.strokeWeight(3 * sk); p.circle(X(P.x), Y(L), 16 * sk);
     lab(__('lbl_s1'), X(-P.d / 2) - 10 * sk, Y(0) + fs * 0.35, 'r', INKC, true);
     lab(__('lbl_s2'), X(P.d / 2) + 10 * sk, Y(0) + fs * 0.35, 'l', INKC, true);
@@ -120,6 +133,13 @@ new p5((p) => {
     lab(__('lbl_ds1'), (X(-P.d / 2) + X(P.x)) / 2 - 8 * sk, (Y(0) + Y(L)) / 2, 'r', INKC, true);
     lab(__('lbl_ds2'), (X(P.d / 2) + X(P.x)) / 2 + 8 * sk, (Y(0) + Y(L)) / 2, 'l', INKC, true);
     lab(__('lbl_line'), 10, Y(L) + 18 * sk, 'l', INKC, true);
+    c.save(); const pg = c.createLinearGradient(0, narrow ? G.gy : 0, 0, G.H);   // the signal panel: paper, with a soft shadow at its edge
+    pg.addColorStop(0, 'rgb(255,255,255)'); pg.addColorStop(1, 'rgb(246,248,251)'); c.fillStyle = pg;
+    if (narrow) c.fillRect(0, G.gy, 600, G.H - G.gy); else c.fillRect(fw, 0, 600 - fw, 400);
+    const sh = narrow ? c.createLinearGradient(0, G.gy, 0, G.gy + 9 * sk) : c.createLinearGradient(fw, 0, fw + 9, 0);
+    sh.addColorStop(0, 'rgba(31,41,51,0.14)'); sh.addColorStop(1, 'rgba(31,41,51,0)'); c.fillStyle = sh;
+    if (narrow) c.fillRect(0, G.gy, 600, 9 * sk); else c.fillRect(fw, 0, 9, 400);
+    c.restore();
     p.stroke(220); p.strokeWeight(1);
     if (narrow) p.line(0, G.gy, 600, G.gy); else p.line(fw, 0, fw, 400);
   }
@@ -134,16 +154,19 @@ new p5((p) => {
     lab(__('lbl_otsikko'), (gx0 + gx1) / 2, rows[0] - 2 * amp - 14 * sk, 'c', INKC);
     for (const [yc, span, fn, col, name] of traces) {
       const top = yc - span * amp - 4 * sk, bot = yc + span * amp + 4 * sk;
+      p.noStroke(); p.fill(250, 248, 242); p.rect(gx0, yc - span * amp, gx1 - gx0, 2 * span * amp);   // the plot area, like graph paper
       p.stroke(...GRID); p.strokeWeight(1.5);
       for (const v of [-2, -1, 1, 2]) if (Math.abs(v) <= span) p.line(gx0, yc - v * amp, gx1, yc - v * amp);
       p.stroke(...INKC); p.strokeWeight(2 * sk); p.line(gx0, bot, gx0, top - 8 * sk); p.line(gx0, yc, gx1 + 8 * sk, yc);
       p.noStroke(); p.fill(...INKC);
       p.triangle(gx1 + 18 * sk, yc, gx1 + 6 * sk, yc - 5 * sk, gx1 + 6 * sk, yc + 5 * sk);
       p.triangle(gx0, top - 18 * sk, gx0 - 5 * sk, top - 6 * sk, gx0 + 5 * sk, top - 6 * sk);
-      p.noFill(); p.stroke(...col); p.strokeWeight(3 * sk); p.beginShape();
-      for (let j = 0; j <= 160; j++) { const tt = t - win + win * j / 160; p.vertex(X(tt), yc - fn(tt) * amp); }
-      p.endShape();
-      p.noStroke(); p.fill(...col); p.circle(gx1, yc - fn(t) * amp, 9 * sk);
+      for (const [c2, w2] of [[[255, 255, 255, 190], 6 * sk], [col, 3 * sk]]) {                         // a pale rim under the curve
+        p.noFill(); p.stroke(...c2); p.strokeWeight(w2); p.beginShape();
+        for (let j = 0; j <= 160; j++) { const tt = t - win + win * j / 160; p.vertex(X(tt), yc - fn(tt) * amp); }
+        p.endShape();
+      }
+      p.stroke(255); p.strokeWeight(1.5 * sk); p.fill(...col); p.circle(gx1, yc - fn(t) * amp, 9 * sk);
       lab(name, gx0 + 12 * sk, top - 6 * sk, 'l', col);
       lab(__('lbl_t'), gx1 + 22 * sk, yc + fs * 0.35, 'l', INKC);
     }

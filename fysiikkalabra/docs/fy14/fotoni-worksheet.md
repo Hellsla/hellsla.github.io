@@ -1,7 +1,7 @@
 # Fotoni lab visit — lab worksheet
 
 FY14 *Road to Fusion*, chapter 9 · unit *Fotoni lab visit: modern physics experiments*
-(the same worksheet is the section *During the visit: lab worksheet* of the unit page).
+(the same worksheet is the section *At the laboratory: lab worksheet* of the unit page).
 
 Print one copy per student. Leave out the stations your group will not do. Fill in the empty cells at the station.
 Write **every number with its unit and its uncertainty Δx**. Station details (LED colours, coil and slit data) can

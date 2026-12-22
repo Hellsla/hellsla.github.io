@@ -1,18 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 1ace0703ffbec0e1
+CONTENT-HASH: f32e2283409f1d1b
+SCOPE: delta added-exercise from 1ace0703ffbec0e1 base 86e9f24666d2
 ## Blocking
 
 ## Polish
-- content/en/FY4/fy4-6/exercises/solutions.md:211 — the slide up the slope: $x$ is used with the down-slope direction positive ($mg\sin\alpha + F_\mu = ma$, $a$ the deceleration) but the step does not say so, while the downhill-braking task states its axis; add "$x$ down the slope positive".
+- content/en/FY4/fy4-6/exercises/exercises.json (fy4-6-L1-10, correct choice feedback) — "hundreds of newtons" next to the keyed answer $10^{3}\,\text{N}$ can read as a contradiction to a student; add "which rounds to the order $10^{3}\,\text{N}$ because $4.9 > \sqrt{10} \approx 3$" or similar, as the solution does.
+- content/en/FY4/fy4-6/exercises/solutions.md (fy4-6-L1-10, Closer calculation) — the threshold "above 3" is the usual shorthand for $\sqrt{10} \approx 3.16$; saying so once would make the rule exact (no number lies between 3 and 3.16 here, so no answer changes).
 
 ## Checked
-- Captures opened: none (text and formula changes only; judged from the files and the packet).
-- Every rewritten Formula step opens with $\Sigma\overline{F} = m\overline{a}$ (overline as the course requires), then $y$: $N = mg$ or $N = mg\cos\alpha$, then the friction law, and only then the combined formula; nothing opens with the combined equation any more.
-- Friction terms follow the guardrail: sliding friction $F_\mu = \mu N$; static friction "at most $\mu_0 N$", its greatest value called maximum static friction; the block at rest under $20\,\text{N}$ still has friction $20\,\text{N}$, not $\mu_0 N$.
-- Incline with acceleration: $mg\sin\alpha - \mu mg\cos\alpha = ma$, mass cancels, $\mu = (g\sin\alpha - a)/(g\cos\alpha)$; Earth/Moon: the bracket $(\sin\alpha - \mu\cos\alpha)$ is the same, so $a_\text{Moon} = a_\text{Earth}\,g_\text{Moon}/g$.
-- Limit angle: $mg\sin\alpha_0 = \mu_0 mg\cos\alpha_0 \Rightarrow \mu_0 = \tan\alpha_0$, correct.
-- Downhill braking: up the slope positive, $F_\mu - mg\sin\alpha = ma$, $a = g(\mu\cos\alpha - \sin\alpha)$, $s = v_0^2/(2a)$; slide up: $a = g(\sin\alpha + \mu\cos\alpha)$; slide from rest: $s = v_0t + \tfrac12 at^2$ with $v_0 = 0$.
-- Incline at $35^\circ$: $G_x - F_\text{max} = 56.3\,\text{N} - 48.2\,\text{N} = 8.1\,\text{N}$, the new intermediate row agrees.
-- $(N, F_\mu)$ slope and the peak/steady sensor task: $\mu_0 = F_\text{peak}/N$, $\mu = F_\text{steady}/N$ derived from the force balance, correct.
-- Paragraph splits in Principle and Model answer change no wording, number or claim.
-- answers.py run: every numeric answer agrees with exercises.json within rounding; answers, units and tolerances identical to content/fi; git diff origin/main touches no task text, answer, unit, tolerance, id or answers.py.
+- Delta scope: only fy4-6-L1-10 added; hash f32e2283409f1d1b at the start and the end (`--lang en`).
+- Physics: sliding starts when the push exceeds the maximum static friction $\mu_0 N$; horizontal floor and horizontal push, so $N = mg$; the solution states that condition in its assumptions; terms follow the friction guardrail (static friction, coefficient of static friction).
+- Recomputed with my own script (threshold $\sqrt{10}$): $F = 0.5 \cdot 100 \cdot 9.81 = 490.5\,\text{N}$, order $10^{3}$; with $\mu_0 = 0.4\ldots0.6$: 392…589 N, order $10^{3}$ throughout, so the key holds across the stated range; answers.py asserts the same.
+- Distractors each really wrong and their feedback right: steel on ice $0.014 \cdot 981 = 13.7\,\text{N}$ → $10^{1}$ (and $0.5/0.014 = 36$, "more than thirty times"); $g$ left out, 50 → $10^{2}$; $g$ twice, $4.81\cdot10^{3}\,\text{N}$ → $10^{4}$, equal to the weight of 490 kg. Exactly one choice is correct.
+- Reasonableness: 490 N equals the weight of about 50 kg; the value fits experience.
+- Solution complete: asked, principle, assumptions, symbolic formula before numbers, mental estimate, closer calculation, answer, range check.
+- Steel–ice value 0.014 is the same as in fy4-6-L1-09 (MAFY).
+- answers.py run: every printed answer unchanged; L1-10 is a choice item with no printed key, checked by its asserts.

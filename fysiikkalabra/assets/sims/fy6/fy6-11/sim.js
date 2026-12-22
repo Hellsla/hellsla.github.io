@@ -130,6 +130,9 @@ new p5((p) => {
       F, Fx, Fy, suunta: dir, nlines: 0, narrow: cw < 500, labels: null };
     labels = [];
     p.background(255);
+    { const c = p.drawingContext; c.save(); const bg = c.createLinearGradient(0, 0, 0, 400); bg.addColorStop(0, 'rgb(246,241,230)'); bg.addColorStop(1, 'rgb(255,255,255)');   // the laboratory: warm, lit from above, darker towards the edges
+      c.fillStyle = bg; c.fillRect(0, 0, 600, 400); const vg = c.createRadialGradient(300, 170, 60, 300, 200, 420);
+      vg.addColorStop(0, 'rgba(255,255,255,0)'); vg.addColorStop(1, 'rgba(126,104,66,0.13)'); c.fillStyle = vg; c.fillRect(0, 0, 600, 400); c.restore(); }
     scene(P, m, Fx, Fy, F);
     window.simState.labels = labels;
   };
@@ -142,8 +145,15 @@ new p5((p) => {
   function scene(P, m, Fx, Fy, F) {
     const top = PY(P.d / 2), bot = PY(-P.d / 2), x0 = PX(-L / 2), x1 = PX(L / 2);
     // wires to the source terminals
+    for (const [w, al, d] of [[7.5, 9, 3], [4.5, 16, 2.2]]) { p.stroke(31, 41, 51, al); p.strokeWeight(w * sk); p.line(CX + d * sk, top - 10 + d * sk, CX + d * sk, 40 + d * sk); p.line(CX + d * sk, bot + 10 + d * sk, CX + d * sk, 370 + d * sk); }   // a soft shadow
     p.stroke(...INKC); p.strokeWeight(2.5 * sk); p.line(CX, top - 10, CX, 40); p.line(CX, bot + 10, CX, 370);
-    for (const y of [40, 370]) { p.fill(255); p.stroke(...INKC); p.strokeWeight(2.5 * sk); p.circle(CX, y, 12 * sk); }
+    for (const y of [40, 370]) {                                        // the terminals: white knobs lit from the upper left
+      const c = p.drawingContext, r = 6 * sk, g = c.createRadialGradient(CX - r * 0.35, y - r * 0.4, r * 0.1, CX, y, r);
+      g.addColorStop(0, 'rgb(255,255,255)'); g.addColorStop(0.7, 'rgb(250,250,249)'); g.addColorStop(1, 'rgb(218,222,228)');
+      c.save(); c.fillStyle = 'rgba(31,41,51,0.12)'; c.beginPath(); c.arc(CX + 1.2 * sk, y + 2.2 * sk, r + 1.2 * sk, 0, 2 * Math.PI); c.fill();
+      c.fillStyle = g; c.beginPath(); c.arc(CX, y, r, 0, 2 * Math.PI); c.fill(); c.restore();
+      p.noFill(); p.stroke(...INKC); p.strokeWeight(2.5 * sk); p.circle(CX, y, 12 * sk);
+    }
     lab('$+$', CX + 14 * sk, 40 + fs * 0.35, 'l');
     lab('$-$', CX + 14 * sk, 370 + fs * 0.35, 'l');
     lab(__('c_u', { u: tx(P.U, 1) }), 590, 34 + fs * 0.35, 'r');
@@ -153,7 +163,9 @@ new p5((p) => {
     if (P.field === 'viivat' && P.U > 0) {
       const count = Math.max(1, Math.round(Eud / 5000)), Ls = lines(m, P.d, count);
       window.simState.nlines = count;
-      p.noFill(); p.stroke(...FIELD); p.strokeWeight(1.6 * sk);
+      p.noFill(); p.strokeJoin(p.ROUND); p.stroke(...FIELD, 26); p.strokeWeight(5.5 * sk);                                  // a soft glow under every line
+      for (const pts of Ls) { p.beginShape(); for (const [x, y] of pts) p.vertex(PX(x), PY(y)); p.endShape(); }
+      p.stroke(...FIELD); p.strokeWeight(1.6 * sk);
       for (const pts of Ls) {
         p.beginShape(); for (const [x, y] of pts) p.vertex(PX(x), PY(y)); p.endShape();
         const i = Math.floor(pts.length / 2);
@@ -174,7 +186,12 @@ new p5((p) => {
     }
     // the plates: metal with their charge, the number of signs grows with U : d (the plates' surface charge)
     for (const [y, sign] of [[top - 10, 1], [bot, -1]]) {
-      p.stroke(...EDGE); p.strokeWeight(1.5 * sk); p.fill(...METAL); p.rect(x0, y, x1 - x0, 10, 2);
+      const c = p.drawingContext, mg = c.createLinearGradient(0, y, 0, y + 10);                                         // brushed metal lit from above, a soft shadow under the plate
+      mg.addColorStop(0, `rgb(${METAL.map((u) => Math.round(u + (255 - u) * 0.6)).join(',')})`); mg.addColorStop(0.45, `rgb(${METAL.join(',')})`); mg.addColorStop(1, `rgb(${METAL.map((u) => Math.round(u * 0.8)).join(',')})`);
+      c.save(); c.fillStyle = 'rgba(31,41,51,0.08)'; c.beginPath(); c.roundRect(x0 + 2, y + 5, x1 - x0, 10, 2); c.fill(); c.fillStyle = 'rgba(31,41,51,0.10)'; c.beginPath(); c.roundRect(x0 + 1.5, y + 3, x1 - x0, 10, 2); c.fill();
+      c.fillStyle = mg; c.beginPath(); c.roundRect(x0, y, x1 - x0, 10, 2); c.fill(); c.restore();
+      p.stroke(255, 255, 255, 170); p.strokeWeight(1); p.line(x0 + 3, y + 1.6, x1 - 3, y + 1.6);
+      p.stroke(...EDGE); p.strokeWeight(1.5 * sk); p.noFill(); p.rect(x0, y, x1 - x0, 10, 2);
       const nq = Math.min(30, Math.round(Eud / 5000));
       p.stroke(...INKC); p.strokeWeight(1.8);
       for (let i = 0; i < nq && P.U > 0; i++) {
@@ -184,15 +201,22 @@ new p5((p) => {
     }
     // the ball on the force sensor and the force on it
     const bx = PX(P.x / 100), by = PY(P.h / 100 - P.d / 2), r = 9 * sk;
-    p.stroke(...INKC); p.strokeWeight(2 * sk);
-    p.fill(...(P.q > 0 ? POSL : P.q < 0 ? NEGL : [255, 255, 255])); p.circle(bx, by, 2 * r);
+    { const c = p.drawingContext, tint = P.q > 0 ? POSL : P.q < 0 ? NEGL : [255, 255, 255], g = c.createRadialGradient(bx - r * 0.35, by - r * 0.4, r * 0.1, bx, by, r);   // a small ball: the same tint, lit from the upper left
+      g.addColorStop(0, 'rgb(255,255,255)'); g.addColorStop(0.65, `rgb(${tint.join(',')})`); g.addColorStop(1, `rgb(${tint.map((u) => Math.round(u * 0.86)).join(',')})`);
+      c.save(); c.fillStyle = 'rgba(31,41,51,0.14)'; c.beginPath(); c.arc(bx + 1.5 * sk, by + 2.5 * sk, r + 1 * sk, 0, 2 * Math.PI); c.fill();
+      c.fillStyle = g; c.beginPath(); c.arc(bx, by, r, 0, 2 * Math.PI); c.fill(); c.restore(); }
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(2 * sk); p.circle(bx, by, 2 * r);
     p.strokeWeight(2 * sk);
     if (P.q !== 0) { p.line(bx - r * 0.5, by, bx + r * 0.5, by); if (P.q > 0) p.line(bx, by - r * 0.5, bx, by + r * 0.5); }
     if (F > 0.5) {
       const len = Math.min(140, 0.3 * F), ux = Fx / F, uy = -Fy / F;
       const xa = bx + ux * r, ya = by + uy * r, xt = bx + ux * (r + len), yt = by + uy * (r + len);
+      // a straight shaft and a sharp filled head on a white edge; the tip marks the length
+      const hs = 14 * sk, hd = () => p.quad(xt, yt, xt - ux * hs - uy * hs * 0.5, yt - uy * hs + ux * hs * 0.5, xt - ux * hs * 0.8, yt - uy * hs * 0.8, xt - ux * hs + uy * hs * 0.5, yt - uy * hs - ux * hs * 0.5);
+      p.strokeJoin(p.ROUND); p.strokeCap(p.SQUARE);
+      p.stroke(255, 255, 255, 240); p.strokeWeight(6.5 * sk); p.line(xa, ya, xt - ux * 10 * sk, yt - uy * 10 * sk); p.strokeWeight(3 * sk); p.fill(255); hd();
       p.stroke(...FORCE); p.strokeWeight(3.5 * sk); p.line(xa, ya, xt - ux * 10 * sk, yt - uy * 10 * sk);
-      head(xt, yt, ux, uy, 14 * sk, FORCE);
+      p.noStroke(); p.fill(...FORCE); hd(); p.strokeJoin(p.MITER); p.strokeCap(p.ROUND);
       const side = P.x <= 0 ? 1 : -1, xm = (xa + xt) / 2 + side * (12 * sk + 6), ym = (ya + yt) / 2;
       lab('$\\overline{F}$', xm, ym + fs * 0.35, side > 0 ? 'l' : 'r', FORCE);
     }

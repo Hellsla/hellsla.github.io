@@ -1,19 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 3e6e1e3a7a20e532
+CONTENT-HASH: f918f52ae17e3576
 
 ## Blocking
-- None. The three new "Pysähdy ja mieti" boxes (en) are scoped correctly and work as questions before the answer.
 
 ## Polish
-- Box 1 (voltmeter polarity) sits right after the connections figure; the rule is stated in the paragraph above, so it is a short retrieval and application check, not a trap. Good place.
-- Box 2 (ammeter across the lamp) follows the "wrong connections" paragraph and figure, which already state the outcome, so the box tests recall and the reason (short circuit) rather than discovery. Acceptable for a stop-and-think box; the answer names the cause, not just the effect.
-- Box 3 (error limit parts) comes after the formula and gives all data, so the student can act on it at once; the answer shows the symbolic parts with units and compares them. It prepares the "why the smallest range" section well.
-- Each box asks one thing, in the lesson's voice, with a model answer behind "Vastaus" that is short and observable; none repeats the worked example (different numbers, a single comparison).
-- OLD: the worked example rounds 0,0275 V to 0,03 V in the result while the substitution shows the unrounded value; the explanation is given, but a student may stumble. Not for this PR.
-- OLD: "Digitaalisen" polarity text says red lead near plus gives a positive reading; fine, but the simulation does not let the student swap leads, so the box is the only place this is practised.
+- lesson.md (worked example, Result) — the relative error limits "2 % and 0.67 %" are computed from the rounded limits (0.03 V, 0.010 V), while the substitution gave 0.0275 V and 0.0095 V (1.8 % and 0.63 %). A student who divides the numbers just calculated gets different values — fix: add "(from the rounded error limits)".
+- inquiry.json `koe-3` (optional) — the measuring range is a slot goal (clarification), and the only hands-on work on OL and resolution is in an optional experiment. The error-bands figure and the exit ticket carry it, but the experiment could be marked "recommended" or its OL step moved into koe-2 — fix: keep it, but say in the `harjoitukset`/`pohdi` text that the range experiment is worth doing.
+- inquiry.json `ennuste-2` prompt — the resistance values (10 MΩ, "very small") are handed to the student in the prompt, so the prediction is half deduction. That is acceptable (it is the argument the student must make), but the first option's feedback already says "only 1.50 V" before the student has seen the parallel case in their own table — fix: optional wording "in parallel the model gives...".
+- inquiry.json `ennuste-1` — no prediction on the ammeter wrongly in parallel, although the experiment tries it and the "lamp goes out" outcome is a surprise worth arguing about — fix: optional third prediction or a one-line prompt in koe-1 asking for a guess before trying it.
+- lesson.md "Formula" — the term "error limit" is used for the manufacturer's limit and the whole page keeps it apart from "uncertainty"; consistent, but "digits" in "2 digits" could be glossed once as "steps of the last digit" in the table caption.
 
 ## Checked
-- Packet read in full for the lesson text and the start of inquiry.json (hook, retrieval, predictions, sim, experiment 1); boxes read in en against the Finnish original: same three questions, same answers, same numbers; decimal marks correct for the language.
-- Boxes' placement relative to the surrounding text and figures; no box discloses an answer before the student acts (answer is in a closed details block).
-- Deterministic checks in the packet are all ok (layout at 360/390/768/1280 px, inquiry 138 passed); I did not re-run them.
-- Hash taken at start: 3e6e1e3a7a20e532.
+- Path: prior lesson (current, voltage) plus resolution from fy6-0-type measuring chapter; opening question answered in the conclusion `explain` and the Key idea; goals (connection, multimeter, range, effect of the meter) all covered.
+- Predictions refutable by the model: koe-1 gives 97.8 mA in both series places, koe-2 gives 4.50 V in series and 1.50 V in parallel; each wrong option's feedback repairs its misconception.
+- Variable control: connection varied, selector and batteries locked; koe-3 varies the range only.
+- Simulation (390 and 1280 px captures): circuit, meter, selector, jacks, readout and lamp state legible; the text sits behind its named boxes; wide layout puts sim beside the experiment.
+- Numbers consistent (4.5 V / 46 Ω = 97.8 mA; OL for the resistor on 2 V).
+- Worked example staged one step per stage; error-spotting item has real distractors; the transfer task has three hints and common-mistake feedback.
+- Tarkista: check 1 concept with misconception distractors, check 2 calculation, check 3 explain with observable criteria matching the question.
+- Exit ticket tests OL and the error limit, the core ideas.
+- Workload: two predictions, two core experiments, one optional; one lesson.
+- Figures (hero, connections, multimeter, wrong, error-bands) are described in text for readers who cannot see them without giving the answer; no wall of text.
