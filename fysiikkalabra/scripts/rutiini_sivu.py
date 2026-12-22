@@ -216,16 +216,35 @@ def _stack_sums(tex):
         i = k
 
 
+_LEADING_PUNCT = re.compile(r"[.,;:]+(?=\s|$)")
+
+
+def _join_implication(rows):
+    """A row that starts with \\Rightarrow takes the relation after it: "P = E/t" / "⇒ t = E/P", never "⇒ t" / "= E/P",
+    which lines the result up under P as if it continued P's equality (101.1a)."""
+    out, open_ = [], False
+    for lhs, rhs in rows:
+        if open_ and not rhs.startswith("\\Rightarrow"): out[-1] = (out[-1][0], out[-1][1] + " " + rhs); open_ = False
+        else: out.append((lhs, rhs)); open_ = rhs.startswith("\\Rightarrow")
+    return out
+
+
 def step_parts(step):
     """A model-solution step as the parts the page draws: a text, or {"h": html} for a long calculation as the rows of scripts/mathlayout.py
     (the same `eq-chain` the lesson pages use, so a long chain wraps on a phone instead of overflowing; 46.9, FY9's chains at 390 px). The formula
     is judged with its {{placeholders}} as five characters, since the values are drawn in the browser. A step with no long formula stays a string."""
     out, long_ = [], False
-    for part in _FORMULA.split(step):
+    parts = _FORMULA.split(step)
+    for i, part in enumerate(parts):
         if part.startswith("$") and part.endswith("$") and len(part) > 2:
             tex = part[1:-1]
             rows = mathlayout.chain_rows(tex) if len(re.sub(r"\{\{\w+\}\}", "00000", tex)) >= SHORT_MAX else None   # any calculation with a left side, not only mathlayout.is_long's: the values drawn later are longer than the placeholders
             if rows and rows[0][0]:
+                rows = _join_implication(rows)
+                mark = _LEADING_PUNCT.match(parts[i + 1]) if i + 1 < len(parts) else None
+                if mark:                                             # the sentence mark goes inside the last row, never alone under the box (101.1a)
+                    rows[-1] = (rows[-1][0], rows[-1][1] + "\\text{" + mark.group() + "}")
+                    parts[i + 1] = parts[i + 1][mark.end():]
                 wide = mathlayout.chain_html(rows)
                 stacked = [(a, _stack_sums(b)) for a, b in rows]
                 html = wide if stacked == rows else (wide.replace('class="eq-chain', 'class="eq-chain mj-wide', 1)

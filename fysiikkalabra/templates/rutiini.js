@@ -38,7 +38,19 @@
   try { D = JSON.parse(node.textContent); } catch (e) { return; }
   const T = D.t, J = D.js || {};
   const say = (s, v) => String(s).replace(/\{\{(\w+)\}\}/g, (m, n) => (v && n in v ? String(v[n]) : m));
-  const typeset = (el) => { if (window.renderMathInElement) window.renderMathInElement(el, { delimiters: [{ left: '$', right: '$', display: false }], throwOnError: false }); el.querySelectorAll('.eq-chain>.eq-row .mfrac').forEach((f) => f.closest('.eq-row').classList.add('eq-frac')); };   // a fraction row of a chain gets room (site.css .eq-frac); lesson pages do it in lesson.html's flGlueMath, which this page does not load (101.1a)
+  // inline maths is never parted from the punctuation beside it, as on a lesson page (lesson.html flGlueMath, 101.1a): an unbreakable formula goes into one nowrap span with it, a longer one gets word joiners
+  const glue = (el) => el.querySelectorAll('.katex').forEach((k) => {
+    if (k.dataset.glued) return; k.dataset.glued = '1';
+    let h = k.parentNode; if (!(h.nodeName === 'SPAN' && !h.className && h.childNodes.length === 1)) h = k;   // auto-render's own span around the formula
+    const n = h.nextSibling, p = h.previousSibling, a = n && n.nodeType === 3 && n.data.match(/^[,.;:!?)\]]+/), b = p && p.nodeType === 3 && p.data.match(/[(\[]$/);
+    if (!a && !b) return;
+    if (k.querySelectorAll(':scope>.katex-html>.base').length === 1) {
+      const w = document.createElement('span'); w.className = 'math-glue'; h.parentNode.insertBefore(w, h);
+      if (b) { p.data = p.data.slice(0, -1); w.append(b[0]); }
+      w.append(h); if (a) { n.data = n.data.slice(a[0].length); w.append(a[0]); }
+    } else { if (a) n.data = '\u2060' + n.data; if (b) p.data += '\u2060'; }
+  });
+  const typeset = (el) => { if (window.renderMathInElement) window.renderMathInElement(el, { delimiters: [{ left: '$', right: '$', display: false }], throwOnError: false }); el.querySelectorAll('.eq-chain>.eq-row .mfrac').forEach((f) => f.closest('.eq-row').classList.add('eq-frac')); glue(el); };   // a fraction row of a chain gets room (site.css .eq-frac); lesson pages do it in lesson.html's flGlueMath, which this page does not load (101.1a)
   const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
   const fitMath = (el) => { if (window.flFitMath) window.flFitMath(el); };   // lesson.js: a formula wider than its box gets its own scrolling line (FY9's long chains at 390 px, 46.9)
   const rich = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');

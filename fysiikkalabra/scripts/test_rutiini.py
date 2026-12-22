@@ -1,6 +1,7 @@
 """Tests of the routine-exercise generator (scripts/rutiini.py, work queue 46.1). Usage: python scripts/test_rutiini.py [--shard i/n]
 No network, no browser. Part 1 the unit table and the parser; part 2 numbers (grid, rounding, ties, ambiguous digits);
 part 3 the good test template; part 4 three templates meant to be wrong, which the generator must reject; part 5 determinism."""
+import re
 import copy, json, pathlib, shutil, sys, tempfile
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
@@ -265,6 +266,13 @@ try:
     put("fi-easy", fi)
     bad = S.review_dir("TESTI", TID, tmp / "content") / "review" / "science.md"; bad.write_text("not a report\n")
     expect("a malformed report is found by verify", len(S.report_problems(tmp / "rutiinit", tmp / "content")) == 1)
+
+    # 101.1a: the layout of a long calculation
+    h = S.step_parts("**Kaava.** $P=\\dfrac{\\Delta E}{\\Delta t}\\ \\Rightarrow\\ \\Delta t=\\dfrac{\\Delta E}{P}$")[1]["h"]
+    rows = re.findall(r'<span class="eq-r">\$(.*?)\$</span>', h)
+    expect("101.1a: the row after \u21d2 keeps its result: 'P = ...' / '\u21d2 \u0394t = ...'", len(rows) == 2 and rows[1].startswith("\\Rightarrow") and "\\Delta t=" in rows[1].replace("= ", "="), rows)
+    parts = S.step_parts("Tarkistus: $589\\,\\text{kJ}:427\\,\\text{s}\\approx1{,}38\\,\\text{kW}$, joten sopii.")
+    expect("101.1a: the mark after a calculation goes into its last row, not under the box", parts[-1] == " joten sopii." and "\\text{kW}\\text{,}$" in parts[1]["h"], parts)
 
     # translation check
     errs, notes = [], []

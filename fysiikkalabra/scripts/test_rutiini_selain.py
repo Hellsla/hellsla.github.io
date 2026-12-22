@@ -220,6 +220,9 @@ try:
                 clipped = [...document.querySelectorAll('.rutiini-kortti .katex-display, .rutiini-kortti .steps p, .rutiini-kortti .rutiini-teksti')].filter((e) => e.scrollWidth > e.clientWidth + 1).length,
                 fs = [...document.querySelectorAll('.rutiini-kortti p, .rutiini-kortti .steps p')].map((e) => parseFloat(getComputedStyle(e).fontSize)), card = document.querySelector('.rutiini-kortti').getBoundingClientRect().width;
                 return { over: d.scrollWidth - d.clientWidth, small, clipped, minfs: Math.min(...fs), card }; }""")
+            g = page.evaluate("""() => { const k = [...document.querySelectorAll('.rutiini-kortti .katex')];
+                return { glued: document.querySelectorAll('.rutiini-kortti .math-glue').length, loose: k.map((e) => e.closest('.math-glue') ? e : (e.parentNode.childNodes.length === 1 && !e.parentNode.className ? e.parentNode : e)).filter((e) => e.nextSibling && e.nextSibling.nodeType === 3 && /^[,.;:!?)\\]]/.test(e.nextSibling.data)).map((e) => e.textContent), lone: [...document.querySelectorAll('.rutiini-kortti .steps p')].filter((e) => /^[\\s.,;:)]+$/.test(e.textContent)).length }; }""")
+            expect(f"101.1a {w} px: punctuation stays with its formula, none alone in a paragraph", g["glued"] > 0 and not g["loose"] and g["lone"] == 0, g)
             expect(f"{w} px: no sideways scroll, controls at least 40 px, nothing clipped, text 15 px or more", r["over"] <= 0 and not r["small"] and r["clipped"] == 0 and r["minfs"] >= 15, r)
             ctx.close()
 
