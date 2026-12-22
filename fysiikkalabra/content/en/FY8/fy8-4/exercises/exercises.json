@@ -179,7 +179,11 @@
       "text": "An X-ray photon of wavelength $0.0711\\,\\text{nm}$ scatters from an almost free electron in graphite. The wavelength of the scattered photon is $0.0735\\,\\text{nm}$. How much kinetic energy does the electron receive? Give the answer in electronvolts.",
       "answer": 569.5,
       "unit": "eV",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5.167e5, "feedback": "You turned the difference of the wavelengths into an energy. Compare the photon energy before and after scattering."},
+        {"value": 16870, "feedback": "This is the energy of the scattered photon. Where does the electron get its energy?"}
+      ]
     },
     {
       "id": "fy8-4-L2-02",
@@ -195,7 +199,10 @@
       "text": "The wavelength of infrared light travelling in an optical fibre is $1550\\,\\text{nm}$. A photon hits a mirror perpendicularly and is reflected straight back. How much momentum does the mirror receive from one photon? Give the answer in units of $10^{-28}\\,\\text{kg}\\cdot\\text{m/s}$.",
       "answer": 8.55,
       "unit": "10⁻²⁸ kg·m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 4.275, "feedback": "The photon does not stop at the mirror, it bounces back. How much does its momentum change?"}
+      ]
     },
     {
       "id": "fy8-4-L2-04",
@@ -408,7 +415,10 @@
       "text": "A hydrogen atom at rest moves from the energy level $n = 3$ to the level $n = 2$ and emits a photon. The energy levels of hydrogen are $E_n = -\\tfrac{13.6\\,\\text{eV}}{n^2}$.\n\nThe atom receives a momentum equal in magnitude to that of the photon and in the opposite direction, that is, a recoil.\n\nWhat is the speed of the atom after the photon has left?\n\nThe mass of a hydrogen atom is $1.67 \\cdot 10^{-27}\\,\\text{kg}$. Give the answer in metres per second.",
       "answer": 0.604,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 3.775e18, "feedback": "The energy must be in joules when you calculate the momentum. Check the unit."}
+      ]
     },
     {
       "id": "fy8-4-L3-04",
@@ -420,7 +430,12 @@
       ],
       "answer": 15.6,
       "unit": "s",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 1.245, "feedback": "Not every photon that reaches the slits is counted. What happens on the way and in the detector?"},
+        {"value": 6.223, "feedback": "You allowed for the slits. What does the detector itself do to the photons?"},
+        {"value": 3.112, "feedback": "You allowed for the detector. Do all the photons get through the slits?"}
+      ]
     },
     {
       "id": "fy8-4-L3-05",

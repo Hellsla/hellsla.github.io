@@ -15,7 +15,10 @@
       "text": "For a bone scan, a patient is given a technetium-$99\\text{m}$ tracer with an activity of $600\\,\\text{MBq}$. The half-life of technetium-$99\\text{m}$ is $6.01\\,\\text{h}$. How large is the activity of the tracer after $24.0\\,\\text{h}$, if nothing left the body? Give the answer in megabecquerels.",
       "answer": 38,
       "unit": "MBq",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 150.2, "feedback": "The activity does not fall evenly. What happens to it in one half-life?"}
+      ]
     },
     {
       "id": "fy8-14-L1-03",
@@ -156,7 +159,11 @@
       "text": "Right after the tracer is injected, the dose rate of the radiation from a PET patient is $30\\,\\mu\\text{Sv/h}$ at a distance of $1.0\\,\\text{m}$. A nurse helps the patient for $5.0\\,\\text{min}$ at a distance of $0.50\\,\\text{m}$. How large a dose does the nurse receive? Assume that the patient can be treated as a point source and that the dose rate stays constant during this time. Give the answer in microsieverts.",
       "answer": 10,
       "unit": "µSv",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5, "feedback": "The nurse is closer than one metre. Check how the dose rate depends on distance."},
+        {"value": 2.5, "feedback": "The dose rate is given at one metre. How far away is the nurse?"}
+      ]
     },
     {
       "id": "fy8-14-L2-05",
@@ -247,7 +254,10 @@
       ],
       "answer": 26,
       "unit": "mm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.727, "feedback": "Check which photon energy the half-value layer is for."}
+      ]
     },
     {
       "id": "fy8-14-L2-08",

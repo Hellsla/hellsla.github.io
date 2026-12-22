@@ -139,7 +139,11 @@
       "text": "Kosmisen taustasäteilyn tyypillinen aallonpituus on nyt $1{,}06\\,\\text{mm}$. Säteilyn vapautumisen jälkeen maailmankaikkeuden laajeneminen on venyttänyt kaikki sen aallonpituudet noin $1100$-kertaisiksi.\n\nKuinka suuri oli tyypillisen fotonin energia silloin, kun säteily vapautui?\n\nKäytä arvoja $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$ ja $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$. Anna vastaus elektronivoltteina.",
       "answer": 1.287,
       "unit": "eV",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.00117, "feedback": "Tämä on energia nyt. Mikä aallonpituus oli, kun säteily vapautui?"},
+        {"value": 1.064e-6, "feedback": "Kun aallonpituus oli lyhyempi, oliko energia suurempi vai pienempi?"}
+      ]
     },
     {
       "id": "fy8-16-L2-04",
@@ -301,7 +305,10 @@
       "text": "Kun ytimiä alkoi syntyä muutama minuutti alkuräjähdyksen jälkeen, protoneja oli noin seitsemän kertaa niin paljon kuin neutroneja. Lähes kaikki neutronit sitoutuivat helium-4-ytimiin. Helium-4-ytimessä on kaksi protonia ja kaksi neutronia. Loput protonit jäivät vetyytimiksi.\n\nOleta, että protonin ja neutronin massat ovat yhtä suuret. Kuinka suuri osa ytimien kokonaismassasta oli heliumia? Anna vastaus prosentteina.",
       "answer": 25,
       "unit": "%",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 12.5, "feedback": "Heliumytimessä on muutakin kuin neutroneja. Mistä sen massa koostuu?"}
+      ]
     },
     {
       "id": "fy8-16-L3-02",
@@ -387,7 +394,10 @@
       ],
       "answer": 10.9,
       "unit": "K",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 8.175, "feedback": "Venymiskerroin ei ole $z$. Mitä $z = 0$ tarkoittaisi?"}
+      ]
     },
     {
       "id": "fy8-16-L3-06",
