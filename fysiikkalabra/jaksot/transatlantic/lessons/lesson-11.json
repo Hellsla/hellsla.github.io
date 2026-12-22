@@ -522,6 +522,11 @@
    ]
   },
   {
+   "type": "lokirivi",
+   "id": "log-row",
+   "text": "Evidence for your entry: your Innovation Canvas and cost table. Mark what is still a guess."
+  },
+  {
    "type": "lista",
    "id": "further",
    "title": "Go further (optional)",
@@ -928,6 +933,7 @@
     "step3",
     "calc",
     "step4",
+    "log-row",
     "further"
    ]
   },
