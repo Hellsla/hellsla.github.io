@@ -159,7 +159,7 @@ new p5((p) => {
     dashed(XG, YC, XS - 2, YC);
     p.noFill(); p.stroke(...PAPER); p.strokeWeight(1.5); p.arc(XG, YC, 120, 120, -t1, 0);
     const rl = 56 + fh, b = Math.max(t1 / 2, 0.2);
-    lab('$\\theta_1$', XG + rl * Math.cos(b), YC - rl * Math.sin(b) + fh * 0.35, 'c', fh, PAPER);
+    if (!slits || XG + rl + 0.6 * fh < XS) lab('$\\theta_1$', XG + rl * Math.cos(b), YC - rl * Math.sin(b) + fh * 0.35, 'c', fh, PAPER);
     if (slits && s.orders[1].on) beam(XG, YC, XS, YC - s.orders[1].x * S, 150, 1.5, col);
     distance(XS, fh);
   }
@@ -186,7 +186,7 @@ new p5((p) => {
     p.noFill(); p.stroke(...col); p.strokeWeight(1.5); p.beginShape();
     for (let y = 0; y <= H; y += 0.25) p.vertex(GX + GW * intensity(s, (YC - (YT + y)) / S), YT + y);
     p.endShape();
-    lab(`$\\text{${__('intensiteetti')}}$`, GX, YT - 14, 'l', fh, PAPER);
+    lab(`$\\text{${__('intensiteetti')}}$`, GX + GW / 2, YB + 12 + fh * 1.25, 'c', fh, PAPER);   // under the curve: the x (cm) label is at the top
   }
 
   function spot(x, y, col, k) {
