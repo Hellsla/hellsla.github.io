@@ -336,6 +336,14 @@
     "sa_b_short": "I can do this",
     "sa_a_short": "I can teach it"
   },
+  "yo": {
+    "title": "How this has been asked in the matriculation exam",
+    "hint": "Try it yourself first; YTL's page has the task and the features of a good answer.",
+    "open": "Open on YTL's site",
+    "task": "task {{n}}",
+    "kevat": "Spring {{y}}",
+    "syksy": "Autumn {{y}}"
+  },
   "js": {
     "split_open": "Open the exercises beside the theory",
     "split_close": "Close side view",

@@ -1,0 +1,2093 @@
+[
+ {
+  "id": "2018-09-28-t6-6.1",
+  "kerta": "2018-09-28",
+  "tehtava": 6,
+  "nimi": "Valon taittuminen",
+  "osa": "6.1",
+  "pisteet": 6,
+  "aihe": "valon nopeus, aallonpituus ja taajuus taittumisessa",
+  "luvut": [
+   "fy7-10"
+  ],
+  "paaluku": "fy7-10",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/prel/2018_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2018-09-28-t6-6.2",
+  "kerta": "2018-09-28",
+  "tehtava": 6,
+  "nimi": "Valon taittuminen",
+  "osa": "6.2",
+  "pisteet": 5,
+  "aihe": "valonsäteen taitekulmat kerroksellisessa väliaineessa",
+  "luvut": [
+   "fy7-10"
+  ],
+  "paaluku": "fy7-10",
+  "tyyppi": "laskenta",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/prel/2018_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2018-09-28-t6-6.3",
+  "kerta": "2018-09-28",
+  "tehtava": 6,
+  "nimi": "Valon taittuminen",
+  "osa": "6.3",
+  "pisteet": 4,
+  "aihe": "välissä olevan levyn vaikutus valonsäteen lopulliseen suuntaan",
+  "luvut": [
+   "fy7-10"
+  ],
+  "paaluku": "fy7-10",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/prel/2018_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2018-09-28-t9-9.1",
+  "kerta": "2018-09-28",
+  "tehtava": 9,
+  "nimi": "Kissakosken voimalaitos",
+  "osa": "9.1",
+  "pisteet": 5,
+  "aihe": null,
+  "luvut": [],
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/prel/2018_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2018-09-28-t9-9.2",
+  "kerta": "2018-09-28",
+  "tehtava": 9,
+  "nimi": "Kissakosken voimalaitos",
+  "osa": "9.2",
+  "pisteet": 3,
+  "aihe": "voimalaitosgeneraattorin toiminta induktion avulla",
+  "luvut": [
+   "fy7-7",
+   "fy7-5"
+  ],
+  "paaluku": "fy7-7",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/prel/2018_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2018-09-28-t9-9.3",
+  "kerta": "2018-09-28",
+  "tehtava": 9,
+  "nimi": "Kissakosken voimalaitos",
+  "osa": "9.3",
+  "pisteet": 7,
+  "aihe": "vaihtojännitteeseen vaikuttavat tekijät sekä huippuarvo ja tehollisarvo",
+  "luvut": [
+   "fy7-7"
+  ],
+  "paaluku": "fy7-7",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/prel/2018_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2018-09-28-t9-9.4",
+  "kerta": "2018-09-28",
+  "tehtava": 9,
+  "nimi": "Kissakosken voimalaitos",
+  "osa": "9.4",
+  "pisteet": 5,
+  "aihe": null,
+  "luvut": [],
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/prel/2018_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2019-03-15-t6-6.1",
+  "kerta": "2019-03-15",
+  "tehtava": 6,
+  "nimi": "Nopeusvalitsin",
+  "osa": "6.1",
+  "pisteet": 11,
+  "aihe": "nopeusvalitsimen toimintaperiaate ja hiukkaseen vaikuttavat voimat",
+  "luvut": [
+   "fy7-2"
+  ],
+  "paaluku": "fy7-2",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/prel/2019_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2019-03-15-t6-6.2",
+  "kerta": "2019-03-15",
+  "tehtava": 6,
+  "nimi": "Nopeusvalitsin",
+  "osa": "6.2",
+  "pisteet": 4,
+  "aihe": "nopeusvalitsimen magneettivuon tiheys",
+  "luvut": [
+   "fy7-2"
+  ],
+  "paaluku": "fy7-2",
+  "tyyppi": "laskenta",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/prel/2019_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2019-03-15-t8-8.1",
+  "kerta": "2019-03-15",
+  "tehtava": 8,
+  "nimi": "Kangastuksia",
+  "osa": "8.1",
+  "pisteet": 7,
+  "aihe": "kangastuksen synty kuuman pinnan yläpuolella",
+  "luvut": [
+   "fy7-10",
+   "fy7-12"
+  ],
+  "paaluku": "fy7-10",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/prel/2019_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2019-03-15-t8-8.2",
+  "kerta": "2019-03-15",
+  "tehtava": 8,
+  "nimi": "Kangastuksia",
+  "osa": "8.2",
+  "pisteet": 8,
+  "aihe": "kangastus viileän veden yläpuolella taittumisen avulla",
+  "luvut": [
+   "fy7-10"
+  ],
+  "paaluku": "fy7-10",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/prel/2019_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2019-03-15-t10-10.1",
+  "kerta": "2019-03-15",
+  "tehtava": 10,
+  "nimi": "Kaksoisrakokoe",
+  "osa": "10.1",
+  "pisteet": 3,
+  "aihe": null,
+  "luvut": [],
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/prel/2019_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2019-03-15-t10-10.2",
+  "kerta": "2019-03-15",
+  "tehtava": 10,
+  "nimi": "Kaksoisrakokoe",
+  "osa": "10.2",
+  "pisteet": 10,
+  "aihe": null,
+  "luvut": [],
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/prel/2019_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2019-03-15-t10-10.3",
+  "kerta": "2019-03-15",
+  "tehtava": 10,
+  "nimi": "Kaksoisrakokoe",
+  "osa": "10.3",
+  "pisteet": 7,
+  "aihe": "kaksoisraon sivumaksimin paikan perustelu",
+  "luvut": [
+   "fy7-13"
+  ],
+  "paaluku": "fy7-13",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/prel/2019_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2019-09-26-t6-6.1",
+  "kerta": "2019-09-26",
+  "tehtava": 6,
+  "nimi": "Heiluri magneettikentässä",
+  "osa": "6.1",
+  "pisteet": 5,
+  "aihe": "heilurin vaimeneminen magneetin lähellä",
+  "luvut": [
+   "fy7-6"
+  ],
+  "paaluku": "fy7-6",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2019_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2019-09-26-t6-6.2",
+  "kerta": "2019-09-26",
+  "tehtava": 6,
+  "nimi": "Heiluri magneettikentässä",
+  "osa": "6.2",
+  "pisteet": 5,
+  "aihe": "pyörrevirtojen synty heiluvaan metallilevyyn",
+  "luvut": [
+   "fy7-6",
+   "fy7-5"
+  ],
+  "paaluku": "fy7-6",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2019_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2019-09-26-t6-6.3",
+  "kerta": "2019-09-26",
+  "tehtava": 6,
+  "nimi": "Heiluri magneettikentässä",
+  "osa": "6.3",
+  "pisteet": 5,
+  "aihe": "pyörrevirtoihin kohdistuvat magneettiset voimat",
+  "luvut": [
+   "fy7-6",
+   "fy7-2"
+  ],
+  "paaluku": "fy7-6",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2019_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2020-03-26-t4-4.1",
+  "kerta": "2020-03-26",
+  "tehtava": 4,
+  "nimi": "Pimeässä huoneessa",
+  "osa": "4.1",
+  "pisteet": 3,
+  "aihe": "ilmiö, jossa laservalo muodostaa täpläkuvion",
+  "luvut": [
+   "fy7-13"
+  ],
+  "paaluku": "fy7-13",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2020_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2020-03-26-t4-4.2",
+  "kerta": "2020-03-26",
+  "tehtava": 4,
+  "nimi": "Pimeässä huoneessa",
+  "osa": "4.2",
+  "pisteet": 2,
+  "aihe": "muutoksen vaikutus valon diffraktiokuvioon",
+  "luvut": [
+   "fy7-13"
+  ],
+  "paaluku": "fy7-13",
+  "tyyppi": "monivalinta",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2020_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2020-03-26-t4-4.3",
+  "kerta": "2020-03-26",
+  "tehtava": 4,
+  "nimi": "Pimeässä huoneessa",
+  "osa": "4.3",
+  "pisteet": 2,
+  "aihe": "toisen muutoksen vaikutus diffraktiokuvioon",
+  "luvut": [
+   "fy7-13"
+  ],
+  "paaluku": "fy7-13",
+  "tyyppi": "monivalinta",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2020_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2020-03-26-t4-4.4",
+  "kerta": "2020-03-26",
+  "tehtava": 4,
+  "nimi": "Pimeässä huoneessa",
+  "osa": "4.4",
+  "pisteet": 2,
+  "aihe": "koejärjestelyn muutos ja syntyvä kuvio",
+  "luvut": [
+   "fy7-13"
+  ],
+  "paaluku": "fy7-13",
+  "tyyppi": "monivalinta",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2020_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2020-03-26-t4-4.5",
+  "kerta": "2020-03-26",
+  "tehtava": 4,
+  "nimi": "Pimeässä huoneessa",
+  "osa": "4.5",
+  "pisteet": 3,
+  "aihe": "diffraktiokuvion täplävälin muuttuminen, tapaus kolme",
+  "luvut": [
+   "fy7-13"
+  ],
+  "paaluku": "fy7-13",
+  "tyyppi": "monivalinta",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2020_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2020-03-26-t4-4.6",
+  "kerta": "2020-03-26",
+  "tehtava": 4,
+  "nimi": "Pimeässä huoneessa",
+  "osa": "4.6",
+  "pisteet": 3,
+  "aihe": "diffraktiokuvion täplävälin muuttuminen, tapaus neljä",
+  "luvut": [
+   "fy7-13"
+  ],
+  "paaluku": "fy7-13",
+  "tyyppi": "monivalinta",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2020_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2020-03-26-t7-7.1",
+  "kerta": "2020-03-26",
+  "tehtava": 7,
+  "nimi": "Putoava sauvamagneetti",
+  "osa": "7.1",
+  "pisteet": 7,
+  "aihe": "käämiin putoava magneetti: virran synty ja kuvaaja",
+  "luvut": [
+   "fy7-5"
+  ],
+  "paaluku": "fy7-5",
+  "tyyppi": "kuvaaja",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2020_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2020-03-26-t7-7.2",
+  "kerta": "2020-03-26",
+  "tehtava": 7,
+  "nimi": "Putoava sauvamagneetti",
+  "osa": "7.2",
+  "pisteet": 8,
+  "aihe": "käämin läpi kulkeva varaus magneetin pudotessa",
+  "luvut": [
+   "fy7-5"
+  ],
+  "paaluku": "fy7-5",
+  "tyyppi": "laskenta",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2020_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2020-03-26-t8-8.1",
+  "kerta": "2020-03-26",
+  "tehtava": 8,
+  "nimi": "Röntgensäteily",
+  "osa": "8.1",
+  "pisteet": 8,
+  "aihe": "röntgenputken toiminta ja säteilyn spektri",
+  "luvut": [
+   "fy7-9"
+  ],
+  "paaluku": "fy7-9",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2020_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2020-03-26-t8-8.2",
+  "kerta": "2020-03-26",
+  "tehtava": 8,
+  "nimi": "Röntgensäteily",
+  "osa": "8.2",
+  "pisteet": 7,
+  "aihe": "röntgendiffraktio kiteisen aineen tutkimisessa",
+  "luvut": [
+   "fy7-13"
+  ],
+  "paaluku": "fy7-13",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2020_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2020-03-26-t9",
+  "kerta": "2020-03-26",
+  "tehtava": 9,
+  "nimi": "Ionin ominaisvarauksen määrittäminen",
+  "osa": "-",
+  "pisteet": 20,
+  "aihe": "ionin ominaisvarauksen määrittäminen massaspektrometrilla",
+  "luvut": [
+   "fy7-2"
+  ],
+  "paaluku": "fy7-2",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2020_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2020-09-29-t6",
+  "kerta": "2020-09-29",
+  "tehtava": 6,
+  "nimi": "Nuppineulat",
+  "osa": "-",
+  "pisteet": 15,
+  "aihe": "sähkömagneetin rakentaminen pienten rautaesineiden poimimiseen",
+  "luvut": [
+   "fy7-3",
+   "fy7-1"
+  ],
+  "paaluku": "fy7-3",
+  "tyyppi": "suunnittelu",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2020_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2020-09-29-t10-10.1",
+  "kerta": "2020-09-29",
+  "tehtava": 10,
+  "nimi": "Lentävä rengas",
+  "osa": "10.1",
+  "pisteet": 6,
+  "aihe": "alumiinirenkaan lennähtäminen käämin päältä",
+  "luvut": [
+   "fy7-6",
+   "fy7-5"
+  ],
+  "paaluku": "fy7-6",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2020_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2020-09-29-t10-10.2",
+  "kerta": "2020-09-29",
+  "tehtava": 10,
+  "nimi": "Lentävä rengas",
+  "osa": "10.2",
+  "pisteet": 3,
+  "aihe": "katkaistu rengas samassa kokeessa",
+  "luvut": [
+   "fy7-6",
+   "fy7-5"
+  ],
+  "paaluku": "fy7-6",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2020_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2020-09-29-t10-10.3",
+  "kerta": "2020-09-29",
+  "tehtava": 10,
+  "nimi": "Lentävä rengas",
+  "osa": "10.3",
+  "pisteet": 3,
+  "aihe": "jäähdytetyn renkaan voimakkaampi käyttäytyminen",
+  "luvut": [
+   "fy7-6"
+  ],
+  "paaluku": "fy7-6",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2020_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2020-09-29-t10-10.4",
+  "kerta": "2020-09-29",
+  "tehtava": 10,
+  "nimi": "Lentävä rengas",
+  "osa": "10.4",
+  "pisteet": 4,
+  "aihe": "rautatangon magnetoituminen käämissä",
+  "luvut": [
+   "fy7-1",
+   "fy7-3"
+  ],
+  "paaluku": "fy7-1",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2020_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2020-09-29-t10-10.5",
+  "kerta": "2020-09-29",
+  "tehtava": 10,
+  "nimi": "Lentävä rengas",
+  "osa": "10.5",
+  "pisteet": 4,
+  "aihe": "messinkitangon vaikutus renkaan lentoon",
+  "luvut": [
+   "fy7-1"
+  ],
+  "paaluku": "fy7-1",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2020_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2021-03-26-t7-7.1",
+  "kerta": "2021-03-26",
+  "tehtava": 7,
+  "nimi": "Heijastuminen ohuesta kalvosta",
+  "osa": "7.1",
+  "pisteet": 6,
+  "aihe": "ohuen kalvon heijastusinterferenssin periaate",
+  "luvut": [
+   "fy7-14"
+  ],
+  "paaluku": "fy7-14",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2021_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2021-03-26-t7-7.2",
+  "kerta": "2021-03-26",
+  "tehtava": 7,
+  "nimi": "Heijastuminen ohuesta kalvosta",
+  "osa": "7.2",
+  "pisteet": 9,
+  "aihe": "nestekalvon paksuus vahvistavan interferenssin avulla",
+  "luvut": [
+   "fy7-14",
+   "fy7-10"
+  ],
+  "paaluku": "fy7-14",
+  "tyyppi": "laskenta",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2021_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2021-09-15-t7-7.1",
+  "kerta": "2021-09-15",
+  "tehtava": 7,
+  "nimi": "Sähkömoottori",
+  "osa": "7.1",
+  "pisteet": 4,
+  "aihe": "moottorin virtasilmukkaa pyörittävät voimat",
+  "luvut": [
+   "fy7-4"
+  ],
+  "paaluku": "fy7-4",
+  "tyyppi": "kuvaaja",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2021-09-15_FY_fi/grading-instructions.html#7",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2021-09-15-t7-7.2",
+  "kerta": "2021-09-15",
+  "tehtava": 7,
+  "nimi": "Sähkömoottori",
+  "osa": "7.2",
+  "pisteet": 8,
+  "aihe": "virtasilmukan momentti kiertokulman funktiona",
+  "luvut": [
+   "fy7-4"
+  ],
+  "paaluku": "fy7-4",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2021-09-15_FY_fi/grading-instructions.html#7",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2021-09-15-t7-7.3",
+  "kerta": "2021-09-15",
+  "tehtava": 7,
+  "nimi": "Sähkömoottori",
+  "osa": "7.3",
+  "pisteet": 3,
+  "aihe": "kommutaattorin merkitys tasavirtamoottorissa",
+  "luvut": [
+   "fy7-4"
+  ],
+  "paaluku": "fy7-4",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2021-09-15_FY_fi/grading-instructions.html#7",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2021-09-15-t9-9.1",
+  "kerta": "2021-09-15",
+  "tehtava": 9,
+  "nimi": "Keittolevyt",
+  "osa": "9.1",
+  "pisteet": 10,
+  "aihe": null,
+  "luvut": [],
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2021-09-15_FY_fi/grading-instructions.html#9",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2021-09-15-t9-9.2",
+  "kerta": "2021-09-15",
+  "tehtava": 9,
+  "nimi": "Keittolevyt",
+  "osa": "9.2",
+  "pisteet": 6,
+  "aihe": null,
+  "luvut": [],
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2021-09-15_FY_fi/grading-instructions.html#9",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2021-09-15-t9-9.3",
+  "kerta": "2021-09-15",
+  "tehtava": 9,
+  "nimi": "Keittolevyt",
+  "osa": "9.3",
+  "pisteet": 4,
+  "aihe": "induktiolieden hyvän energiatehokkuuden syyt",
+  "luvut": [
+   "fy7-6",
+   "fy7-16"
+  ],
+  "paaluku": "fy7-6",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2021-09-15_FY_fi/grading-instructions.html#9",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2022-03-30-t7-7.1",
+  "kerta": "2022-03-30",
+  "tehtava": 7,
+  "nimi": "Sumukammio",
+  "osa": "7.1",
+  "pisteet": 11,
+  "aihe": "sumukammion hiukkasen varaus ja massa magneettikentässä",
+  "luvut": [
+   "fy7-2"
+  ],
+  "paaluku": "fy7-2",
+  "tyyppi": "kuvaaja",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2022-03-30_FY_fi/grading-instructions.html#7",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2022-03-30-t7-7.2",
+  "kerta": "2022-03-30",
+  "tehtava": 7,
+  "nimi": "Sumukammio",
+  "osa": "7.2",
+  "pisteet": 4,
+  "aihe": "hiukkasen kulkusuunnan päätteleminen radan kaarevuudesta",
+  "luvut": [
+   "fy7-2"
+  ],
+  "paaluku": "fy7-2",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2022-03-30_FY_fi/grading-instructions.html#7",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2022-03-30-t11-11.1",
+  "kerta": "2022-03-30",
+  "tehtava": 11,
+  "nimi": "Maapallon pinnan lämpösäteily",
+  "osa": "11.1",
+  "pisteet": 6,
+  "aihe": "maapallon lämpösäteilyn spektrin kuopat",
+  "luvut": [
+   "fy7-9"
+  ],
+  "paaluku": "fy7-9",
+  "tyyppi": "kuvaaja",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2022-03-30_FY_fi/grading-instructions.html#11",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2022-03-30-t11-11.2",
+  "kerta": "2022-03-30",
+  "tehtava": 11,
+  "nimi": "Maapallon pinnan lämpösäteily",
+  "osa": "11.2",
+  "pisteet": 8,
+  "aihe": "maapallon pintalämpötila Wienin siirtymälailla",
+  "luvut": [
+   "fy7-9"
+  ],
+  "paaluku": "fy7-9",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2022-03-30_FY_fi/grading-instructions.html#11",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2022-03-30-t11-11.3",
+  "kerta": "2022-03-30",
+  "tehtava": 11,
+  "nimi": "Maapallon pinnan lämpösäteily",
+  "osa": "11.3",
+  "pisteet": 6,
+  "aihe": "lämpösäteilyn alueellisiin eroihin vaikuttavat tekijät",
+  "luvut": [
+   "fy7-9"
+  ],
+  "paaluku": "fy7-9",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2022-03-30_FY_fi/grading-instructions.html#11",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2022-09-22-t4-4.2",
+  "kerta": "2022-09-22",
+  "tehtava": 4,
+  "nimi": "Kirurginen polttolaite",
+  "osa": "4.2",
+  "pisteet": 5,
+  "aihe": "vaihtojännitteen huippuarvo sähkötehosta ja tehollisesta virrasta",
+  "luvut": [
+   "fy6-6",
+   "fy6-7",
+   "fy7-7"
+  ],
+  "paaluku": "fy6-6",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2022-09-22_FY_fi/grading-instructions.html#4",
+  "luettu": "2026-12-04",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-04"
+  }
+ },
+ {
+  "id": "2022-09-22-t6-6.1",
+  "kerta": "2022-09-22",
+  "tehtava": 6,
+  "nimi": "Sähkömagneettinen induktio",
+  "osa": "6.1",
+  "pisteet": 3,
+  "aihe": "pyörivään silmukkaan indusoituva virta",
+  "luvut": [
+   "fy7-7",
+   "fy7-5"
+  ],
+  "paaluku": "fy7-7",
+  "tyyppi": "kuvaaja",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2022-09-22_FY_fi/grading-instructions.html#6",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2022-09-22-t6-6.2",
+  "kerta": "2022-09-22",
+  "tehtava": 6,
+  "nimi": "Sähkömagneettinen induktio",
+  "osa": "6.2",
+  "pisteet": 3,
+  "aihe": "kentän suuntaisen akselin ympäri pyörivä silmukka",
+  "luvut": [
+   "fy7-5"
+  ],
+  "paaluku": "fy7-5",
+  "tyyppi": "kuvaaja",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2022-09-22_FY_fi/grading-instructions.html#6",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2022-09-22-t6-6.3",
+  "kerta": "2022-09-22",
+  "tehtava": 6,
+  "nimi": "Sähkömagneettinen induktio",
+  "osa": "6.3",
+  "pisteet": 3,
+  "aihe": "magneettikentän alueelta putoava silmukka",
+  "luvut": [
+   "fy7-5"
+  ],
+  "paaluku": "fy7-5",
+  "tyyppi": "kuvaaja",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2022-09-22_FY_fi/grading-instructions.html#6",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2022-09-22-t6-6.4",
+  "kerta": "2022-09-22",
+  "tehtava": 6,
+  "nimi": "Sähkömagneettinen induktio",
+  "osa": "6.4",
+  "pisteet": 3,
+  "aihe": "kentän äkillisen häviämisen vaikutus silmukkaan",
+  "luvut": [
+   "fy7-5"
+  ],
+  "paaluku": "fy7-5",
+  "tyyppi": "kuvaaja",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2022-09-22_FY_fi/grading-instructions.html#6",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2022-09-22-t6-6.5",
+  "kerta": "2022-09-22",
+  "tehtava": 6,
+  "nimi": "Sähkömagneettinen induktio",
+  "osa": "6.5",
+  "pisteet": 3,
+  "aihe": "tasaisesti vaihteleva magneettikenttä silmukan läpi",
+  "luvut": [
+   "fy7-5"
+  ],
+  "paaluku": "fy7-5",
+  "tyyppi": "kuvaaja",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2022-09-22_FY_fi/grading-instructions.html#6",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2022-09-22-t10-10.1",
+  "kerta": "2022-09-22",
+  "tehtava": 10,
+  "nimi": "Saippuakuplat",
+  "osa": "10.1",
+  "pisteet": 5,
+  "aihe": "saippuakuplan värit heijastuneessa valossa",
+  "luvut": [
+   "fy7-14"
+  ],
+  "paaluku": "fy7-14",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2022-09-22_FY_fi/grading-instructions.html#10",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2022-09-22-t10-10.2",
+  "kerta": "2022-09-22",
+  "tehtava": 10,
+  "nimi": "Saippuakuplat",
+  "osa": "10.2",
+  "pisteet": 3,
+  "aihe": "värien häviäminen ennen kuplan puhkeamista",
+  "luvut": [
+   "fy7-14"
+  ],
+  "paaluku": "fy7-14",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2022-09-22_FY_fi/grading-instructions.html#10",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2022-09-22-t10-10.3",
+  "kerta": "2022-09-22",
+  "tehtava": 10,
+  "nimi": "Saippuakuplat",
+  "osa": "10.3",
+  "pisteet": 4,
+  "aihe": null,
+  "luvut": [],
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2022-09-22_FY_fi/grading-instructions.html#10",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2022-09-22-t10-10.4",
+  "kerta": "2022-09-22",
+  "tehtava": 10,
+  "nimi": "Saippuakuplat",
+  "osa": "10.4",
+  "pisteet": 8,
+  "aihe": null,
+  "luvut": [],
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2022-09-22_FY_fi/grading-instructions.html#10",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2023-03-24-t7-7.1",
+  "kerta": "2023-03-24",
+  "tehtava": 7,
+  "nimi": "Käsikäyttöinen generaattori",
+  "osa": "7.1",
+  "pisteet": 4,
+  "aihe": "jännitteen synty käsikäyttöisessä generaattorissa",
+  "luvut": [
+   "fy7-7",
+   "fy7-5"
+  ],
+  "paaluku": "fy7-7",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2023-03-24_FY_fi/grading-instructions.html#7",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2023-03-24-t7-7.2",
+  "kerta": "2023-03-24",
+  "tehtava": 7,
+  "nimi": "Käsikäyttöinen generaattori",
+  "osa": "7.2",
+  "pisteet": 4,
+  "aihe": "generaattorin huippujännitteen lausekkeen johtaminen",
+  "luvut": [
+   "fy7-7",
+   "fy7-5"
+  ],
+  "paaluku": "fy7-7",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2023-03-24_FY_fi/grading-instructions.html#7",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2023-03-24-t7-7.3",
+  "kerta": "2023-03-24",
+  "tehtava": 7,
+  "nimi": "Käsikäyttöinen generaattori",
+  "osa": "7.3",
+  "pisteet": 7,
+  "aihe": "generaattorin jännite pyörimisnopeuden funktiona simulaatiossa",
+  "luvut": [
+   "fy7-7"
+  ],
+  "paaluku": "fy7-7",
+  "tyyppi": "kuvaaja",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2023-03-24_FY_fi/grading-instructions.html#7",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2023-03-24-t11-11.1",
+  "kerta": "2023-03-24",
+  "tehtava": 11,
+  "nimi": "James Webb -avaruusteleskooppi",
+  "osa": "11.1",
+  "pisteet": 3,
+  "aihe": "matalan lämpötilan merkitys infrapunahavainnoissa",
+  "luvut": [
+   "fy7-9"
+  ],
+  "paaluku": "fy7-9",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2023-03-24_FY_fi/grading-instructions.html#11",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2023-03-24-t11-11.2",
+  "kerta": "2023-03-24",
+  "tehtava": 11,
+  "nimi": "James Webb -avaruusteleskooppi",
+  "osa": "11.2",
+  "pisteet": 4,
+  "aihe": null,
+  "luvut": [],
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2023-03-24_FY_fi/grading-instructions.html#11",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2023-03-24-t11-11.3",
+  "kerta": "2023-03-24",
+  "tehtava": 11,
+  "nimi": "James Webb -avaruusteleskooppi",
+  "osa": "11.3",
+  "pisteet": 4,
+  "aihe": null,
+  "luvut": [],
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2023-03-24_FY_fi/grading-instructions.html#11",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2023-03-24-t11-11.4",
+  "kerta": "2023-03-24",
+  "tehtava": 11,
+  "nimi": "James Webb -avaruusteleskooppi",
+  "osa": "11.4",
+  "pisteet": 9,
+  "aihe": null,
+  "luvut": [],
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2023-03-24_FY_fi/grading-instructions.html#11",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2023-09-13-t7-7.1",
+  "kerta": "2023-09-13",
+  "tehtava": 7,
+  "nimi": "Deuterium-plasma",
+  "osa": "7.1",
+  "pisteet": 6,
+  "aihe": "deuteronin ja elektronin liike magneettikentässä",
+  "luvut": [
+   "fy7-2"
+  ],
+  "paaluku": "fy7-2",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2023-09-13_FY_fi/grading-instructions.html#question-nr-7",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2023-09-13-t7-7.2",
+  "kerta": "2023-09-13",
+  "tehtava": 7,
+  "nimi": "Deuterium-plasma",
+  "osa": "7.2",
+  "pisteet": 5,
+  "aihe": "deuteronin liike samansuuntaisissa sähkö- ja magneettikentissä",
+  "luvut": [
+   "fy7-2"
+  ],
+  "paaluku": "fy7-2",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2023-09-13_FY_fi/grading-instructions.html#question-nr-7",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2023-09-13-t7-7.3",
+  "kerta": "2023-09-13",
+  "tehtava": 7,
+  "nimi": "Deuterium-plasma",
+  "osa": "7.3",
+  "pisteet": 4,
+  "aihe": "kenttien käyttö fuusioplasman hallinnassa",
+  "luvut": [
+   "fy7-2"
+  ],
+  "paaluku": "fy7-2",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2023-09-13_FY_fi/grading-instructions.html#question-nr-7",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2023-09-13-t11-11.2",
+  "kerta": "2023-09-13",
+  "tehtava": 11,
+  "nimi": "Kylmälaukku",
+  "osa": "11.2",
+  "pisteet": 10,
+  "aihe": "keskimääräinen teho mitatusta virrasta ja jännitteestä",
+  "luvut": [
+   "fy6-6",
+   "fy7-7"
+  ],
+  "paaluku": "fy6-6",
+  "tyyppi": "aineisto",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2023-09-13_FY_fi/grading-instructions.html#question-nr-11",
+  "luettu": "2026-12-04",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-04"
+  }
+ },
+ {
+  "id": "2024-03-27-t7-7.1",
+  "kerta": "2024-03-27",
+  "tehtava": 7,
+  "nimi": "Leijulauta",
+  "osa": "7.1",
+  "pisteet": 6,
+  "aihe": "pyörivien magneettien ja kuparilattian aiheuttama leijuminen",
+  "luvut": [
+   "fy7-6"
+  ],
+  "paaluku": "fy7-6",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-03-27_FY_fi/grading-instructions.html#question-nr-7",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2024-03-27-t7-7.2",
+  "kerta": "2024-03-27",
+  "tehtava": 7,
+  "nimi": "Leijulauta",
+  "osa": "7.2",
+  "pisteet": 3,
+  "aihe": "miksi leijuminen ei toimi eristävällä pinnalla",
+  "luvut": [
+   "fy7-6"
+  ],
+  "paaluku": "fy7-6",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-03-27_FY_fi/grading-instructions.html#question-nr-7",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2024-03-27-t7-7.3",
+  "kerta": "2024-03-27",
+  "tehtava": 7,
+  "nimi": "Leijulauta",
+  "osa": "7.3",
+  "pisteet": 3,
+  "aihe": "leijulautaan vaikuttavat voimat",
+  "luvut": [
+   "fy7-6"
+  ],
+  "paaluku": "fy7-6",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-03-27_FY_fi/grading-instructions.html#question-nr-7",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2024-03-27-t7-7.4",
+  "kerta": "2024-03-27",
+  "tehtava": 7,
+  "nimi": "Leijulauta",
+  "osa": "7.4",
+  "pisteet": 3,
+  "aihe": "lattian lämpeneminen pyörrevirtojen takia",
+  "luvut": [
+   "fy7-6"
+  ],
+  "paaluku": "fy7-6",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-03-27_FY_fi/grading-instructions.html#question-nr-7",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2024-03-27-t11-11.1",
+  "kerta": "2024-03-27",
+  "tehtava": 11,
+  "nimi": "Röntgendiffraktio ja elektronidiffraktio",
+  "osa": "11.1",
+  "pisteet": 5,
+  "aihe": "kidetasoista heijastuvan säteilyn interferenssiehdon johtaminen",
+  "luvut": [
+   "fy7-13"
+  ],
+  "paaluku": "fy7-13",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-03-27_FY_fi/grading-instructions.html#question-nr-11",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2024-03-27-t11-11.2",
+  "kerta": "2024-03-27",
+  "tehtava": 11,
+  "nimi": "Röntgendiffraktio ja elektronidiffraktio",
+  "osa": "11.2",
+  "pisteet": 5,
+  "aihe": "kidetasojen etäisyydet röntgendiffraktion maksimeista",
+  "luvut": [
+   "fy7-13"
+  ],
+  "paaluku": "fy7-13",
+  "tyyppi": "kuvaaja",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-03-27_FY_fi/grading-instructions.html#question-nr-11",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2024-03-27-t11-11.3",
+  "kerta": "2024-03-27",
+  "tehtava": 11,
+  "nimi": "Röntgendiffraktio ja elektronidiffraktio",
+  "osa": "11.3",
+  "pisteet": 6,
+  "aihe": null,
+  "luvut": [],
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-03-27_FY_fi/grading-instructions.html#question-nr-11",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2024-03-27-t11-11.4",
+  "kerta": "2024-03-27",
+  "tehtava": 11,
+  "nimi": "Röntgendiffraktio ja elektronidiffraktio",
+  "osa": "11.4",
+  "pisteet": 4,
+  "aihe": null,
+  "luvut": [],
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-03-27_FY_fi/grading-instructions.html#question-nr-11",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2024-09-24-t7-7.1",
+  "kerta": "2024-09-24",
+  "tehtava": 7,
+  "nimi": "Sähkölukko",
+  "osa": "7.1",
+  "pisteet": 4,
+  "aihe": "jännitteen synty lukulaitteen magneettikentässä olevaan käämiin",
+  "luvut": [
+   "fy7-5"
+  ],
+  "paaluku": "fy7-5",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-09-24_FY_fi/grading-instructions.html#question-nr-7",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2024-09-24-t7-7.2",
+  "kerta": "2024-09-24",
+  "tehtava": 7,
+  "nimi": "Sähkölukko",
+  "osa": "7.2",
+  "pisteet": 4,
+  "aihe": "vastuksen vaihdon vaikutus indusoituneeseen jännitteeseen",
+  "luvut": [
+   "fy7-5"
+  ],
+  "paaluku": "fy7-5",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-09-24_FY_fi/grading-instructions.html#question-nr-7",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2024-09-24-t7-7.3",
+  "kerta": "2024-09-24",
+  "tehtava": 7,
+  "nimi": "Sähkölukko",
+  "osa": "7.3",
+  "pisteet": 4,
+  "aihe": "käämin etäisyyden vaikutus mitattuun jännitteeseen",
+  "luvut": [
+   "fy7-5",
+   "fy7-3"
+  ],
+  "paaluku": "fy7-5",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-09-24_FY_fi/grading-instructions.html#question-nr-7",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2024-09-24-t7-7.4",
+  "kerta": "2024-09-24",
+  "tehtava": 7,
+  "nimi": "Sähkölukko",
+  "osa": "7.4",
+  "pisteet": 3,
+  "aihe": "magneettivuon tiheyden ja indusoituneen jännitteen kuvaajat",
+  "luvut": [
+   "fy7-5"
+  ],
+  "paaluku": "fy7-5",
+  "tyyppi": "kuvaaja",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-09-24_FY_fi/grading-instructions.html#question-nr-7",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2025-03-21-t7-7.1",
+  "kerta": "2025-03-21",
+  "tehtava": 7,
+  "nimi": "Valo",
+  "osa": "7.1",
+  "pisteet": 2,
+  "aihe": "valon käyttäytymistä koskeva vertailu",
+  "luvut": [
+   "fy7-10"
+  ],
+  "paaluku": "fy7-10",
+  "tyyppi": "monivalinta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-03-21_FY_fi/grading-instructions.html#question-nr-7",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2025-03-21-t7-7.2",
+  "kerta": "2025-03-21",
+  "tehtava": 7,
+  "nimi": "Valo",
+  "osa": "7.2",
+  "pisteet": 2,
+  "aihe": "toinen valon käyttäytymistä koskeva vertailu",
+  "luvut": [
+   "fy7-10"
+  ],
+  "paaluku": "fy7-10",
+  "tyyppi": "monivalinta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-03-21_FY_fi/grading-instructions.html#question-nr-7",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2025-03-21-t7-7.3",
+  "kerta": "2025-03-21",
+  "tehtava": 7,
+  "nimi": "Valo",
+  "osa": "7.3",
+  "pisteet": 2,
+  "aihe": "valoa kuvaavan suureen nimeäminen",
+  "luvut": [
+   "fy7-9"
+  ],
+  "paaluku": "fy7-9",
+  "tyyppi": "monivalinta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-03-21_FY_fi/grading-instructions.html#question-nr-7",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2025-03-21-t7-7.4",
+  "kerta": "2025-03-21",
+  "tehtava": 7,
+  "nimi": "Valo",
+  "osa": "7.4",
+  "pisteet": 2,
+  "aihe": "valon suunnan muuttumista kuvaavan ilmiön nimeäminen",
+  "luvut": [
+   "fy7-10"
+  ],
+  "paaluku": "fy7-10",
+  "tyyppi": "monivalinta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-03-21_FY_fi/grading-instructions.html#question-nr-7",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2025-03-21-t7-7.5",
+  "kerta": "2025-03-21",
+  "tehtava": 7,
+  "nimi": "Valo",
+  "osa": "7.5",
+  "pisteet": 2,
+  "aihe": "rajapinnan läpäisevää valoa kuvaavan ilmiön nimeäminen",
+  "luvut": [
+   "fy7-10"
+  ],
+  "paaluku": "fy7-10",
+  "tyyppi": "monivalinta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-03-21_FY_fi/grading-instructions.html#question-nr-7",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2025-03-21-t7-7.6",
+  "kerta": "2025-03-21",
+  "tehtava": 7,
+  "nimi": "Valo",
+  "osa": "7.6",
+  "pisteet": 2,
+  "aihe": "aineen optista ominaisuutta kuvaavan suureen nimeäminen",
+  "luvut": [
+   "fy7-10"
+  ],
+  "paaluku": "fy7-10",
+  "tyyppi": "monivalinta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-03-21_FY_fi/grading-instructions.html#question-nr-7",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2025-03-21-t7-7.7",
+  "kerta": "2025-03-21",
+  "tehtava": 7,
+  "nimi": "Valo",
+  "osa": "7.7",
+  "pisteet": 3,
+  "aihe": "diffraktion aiheuttaman suunnanmuutoksen nimeäminen",
+  "luvut": [
+   "fy7-13"
+  ],
+  "paaluku": "fy7-13",
+  "tyyppi": "monivalinta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-03-21_FY_fi/grading-instructions.html#question-nr-7",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2025-09-17-t7-7.1",
+  "kerta": "2025-09-17",
+  "tehtava": 7,
+  "nimi": "Liikkuva magneetti",
+  "osa": "7.1",
+  "pisteet": 4,
+  "aihe": "käämiä lähestyvän magneetin liike-energian pieneneminen",
+  "luvut": [
+   "fy7-6",
+   "fy7-5"
+  ],
+  "paaluku": "fy7-6",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-09-17_FY_fi/grading-instructions.html#question-nr-7",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2025-09-17-t7-7.2",
+  "kerta": "2025-09-17",
+  "tehtava": 7,
+  "nimi": "Liikkuva magneetti",
+  "osa": "7.2",
+  "pisteet": 6,
+  "aihe": "käämin sähkötehon lauseke magneetin nopeuden avulla",
+  "luvut": [
+   "fy7-5"
+  ],
+  "paaluku": "fy7-5",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-09-17_FY_fi/grading-instructions.html#question-nr-7",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2025-09-17-t7-7.3",
+  "kerta": "2025-09-17",
+  "tehtava": 7,
+  "nimi": "Liikkuva magneetti",
+  "osa": "7.3",
+  "pisteet": 5,
+  "aihe": "magneetin liike johtavan putken sisällä",
+  "luvut": [
+   "fy7-6"
+  ],
+  "paaluku": "fy7-6",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-09-17_FY_fi/grading-instructions.html#question-nr-7",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2025-09-17-t8-8.1",
+  "kerta": "2025-09-17",
+  "tehtava": 8,
+  "nimi": "Säteilyn dualismi ja kvantittuminen",
+  "osa": "8.1",
+  "pisteet": 6,
+  "aihe": "sähkömagneettisen säteilyn aaltoluonnetta osoittavat kokeet",
+  "luvut": [
+   "fy7-13",
+   "fy7-9",
+   "fy7-15"
+  ],
+  "paaluku": "fy7-13",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-09-17_FY_fi/grading-instructions.html#question-nr-8",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2025-09-17-t8-8.2",
+  "kerta": "2025-09-17",
+  "tehtava": 8,
+  "nimi": "Säteilyn dualismi ja kvantittuminen",
+  "osa": "8.2",
+  "pisteet": 3,
+  "aihe": null,
+  "luvut": [],
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-09-17_FY_fi/grading-instructions.html#question-nr-8",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2025-09-17-t8-8.3",
+  "kerta": "2025-09-17",
+  "tehtava": 8,
+  "nimi": "Säteilyn dualismi ja kvantittuminen",
+  "osa": "8.3",
+  "pisteet": 6,
+  "aihe": null,
+  "luvut": [],
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-09-17_FY_fi/grading-instructions.html#question-nr-8",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2025-09-17-t11-11.1",
+  "kerta": "2025-09-17",
+  "tehtava": 11,
+  "nimi": "Suprajohtavuus",
+  "osa": "11.1",
+  "pisteet": 5,
+  "aihe": "magneetin leijuminen suprajohteen päällä",
+  "luvut": [
+   "fy7-6",
+   "fy7-5",
+   "fy7-1"
+  ],
+  "paaluku": "fy7-6",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-09-17_FY_fi/grading-instructions.html#question-nr-11",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2025-09-17-t11-11.2",
+  "kerta": "2025-09-17",
+  "tehtava": 11,
+  "nimi": "Suprajohtavuus",
+  "osa": "11.2",
+  "pisteet": 4,
+  "aihe": "leijuvan magneetin kääntämisen vaikutus",
+  "luvut": [
+   "fy7-1"
+  ],
+  "paaluku": "fy7-1",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-09-17_FY_fi/grading-instructions.html#question-nr-11",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2025-09-17-t11-11.3",
+  "kerta": "2025-09-17",
+  "tehtava": 11,
+  "nimi": "Suprajohtavuus",
+  "osa": "11.3",
+  "pisteet": 4,
+  "aihe": null,
+  "luvut": [],
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-09-17_FY_fi/grading-instructions.html#question-nr-11",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2025-09-17-t11-11.4",
+  "kerta": "2025-09-17",
+  "tehtava": 11,
+  "nimi": "Suprajohtavuus",
+  "osa": "11.4",
+  "pisteet": 4,
+  "aihe": null,
+  "luvut": [],
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-09-17_FY_fi/grading-instructions.html#question-nr-11",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2025-09-17-t11-11.5",
+  "kerta": "2025-09-17",
+  "tehtava": 11,
+  "nimi": "Suprajohtavuus",
+  "osa": "11.5",
+  "pisteet": 3,
+  "aihe": "suprajohteen valinta voimakkaaseen sähkömagneettiin",
+  "luvut": [
+   "fy7-3"
+  ],
+  "paaluku": "fy7-3",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-09-17_FY_fi/grading-instructions.html#question-nr-11",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2026-03-25-t7-7.1",
+  "kerta": "2026-03-25",
+  "tehtava": 7,
+  "nimi": "Carringtonin tapaus",
+  "osa": "7.1",
+  "pisteet": 4,
+  "aihe": null,
+  "luvut": [],
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-03-25_FY_fi/grading-instructions.html#question-nr-7",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2026-03-25-t7-7.2",
+  "kerta": "2026-03-25",
+  "tehtava": 7,
+  "nimi": "Carringtonin tapaus",
+  "osa": "7.2",
+  "pisteet": 5,
+  "aihe": "auringonpurkauksen aiheuttama häiriö lennätinverkossa",
+  "luvut": [
+   "fy7-5",
+   "fy7-1"
+  ],
+  "paaluku": "fy7-5",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-03-25_FY_fi/grading-instructions.html#question-nr-7",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2026-03-25-t7-7.3",
+  "kerta": "2026-03-25",
+  "tehtava": 7,
+  "nimi": "Carringtonin tapaus",
+  "osa": "7.3",
+  "pisteet": 6,
+  "aihe": "suureen virtasilmukkaan indusoituva jännite ja virta",
+  "luvut": [
+   "fy7-5"
+  ],
+  "paaluku": "fy7-5",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-03-25_FY_fi/grading-instructions.html#question-nr-7",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2026-09-22-t6-6.1",
+  "kerta": "2026-09-22",
+  "tehtava": 6,
+  "nimi": "Ionisuihkumoottori",
+  "osa": "6.1",
+  "pisteet": 5,
+  "aihe": "ionin nopeus kiihdytysjännitteen läpäisyn jälkeen",
+  "luvut": [
+   "fy6-12",
+   "fy7-2"
+  ],
+  "paaluku": "fy6-12",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-09-22_FY_fi/grading-instructions.html#question-nr-6",
+  "luettu": "2026-12-04",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-04"
+  }
+ },
+ {
+  "id": "2026-09-22-t7-7.1",
+  "kerta": "2026-09-22",
+  "tehtava": 7,
+  "nimi": "Suurjännitetasavirran magneettikenttä",
+  "osa": "7.1",
+  "pisteet": 9,
+  "aihe": "turvaetäisyys voimajohdon magneettikentästä",
+  "luvut": [
+   "fy7-3"
+  ],
+  "paaluku": "fy7-3",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-09-22_FY_fi/grading-instructions.html#question-nr-7",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2026-09-22-t7-7.2",
+  "kerta": "2026-09-22",
+  "tehtava": 7,
+  "nimi": "Suurjännitetasavirran magneettikenttä",
+  "osa": "7.2",
+  "pisteet": 6,
+  "aihe": "vastakkaisvirtaisen johdinparin magneettikenttä",
+  "luvut": [
+   "fy7-3"
+  ],
+  "paaluku": "fy7-3",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-09-22_FY_fi/grading-instructions.html#question-nr-7",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2026-09-22-t10-10.1",
+  "kerta": "2026-09-22",
+  "tehtava": 10,
+  "nimi": "Induktiojarru",
+  "osa": "10.1",
+  "pisteet": 8,
+  "aihe": "kaltevilla kiskoilla vakionopeuteen päätyvä vaunu",
+  "luvut": [
+   "fy7-5",
+   "fy7-6",
+   "fy7-4"
+  ],
+  "paaluku": "fy7-5",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-09-22_FY_fi/grading-instructions.html#question-nr-10",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2026-09-22-t10-10.2",
+  "kerta": "2026-09-22",
+  "tehtava": 10,
+  "nimi": "Induktiojarru",
+  "osa": "10.2",
+  "pisteet": 8,
+  "aihe": "vastuksen mitoitus induktiojarrun vakionopeudelle",
+  "luvut": [
+   "fy7-5",
+   "fy7-4"
+  ],
+  "paaluku": "fy7-5",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-09-22_FY_fi/grading-instructions.html#question-nr-10",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2026-09-22-t10-10.3",
+  "kerta": "2026-09-22",
+  "tehtava": 10,
+  "nimi": "Induktiojarru",
+  "osa": "10.3",
+  "pisteet": 4,
+  "aihe": null,
+  "luvut": [],
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-09-22_FY_fi/grading-instructions.html#question-nr-10",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ }
+]

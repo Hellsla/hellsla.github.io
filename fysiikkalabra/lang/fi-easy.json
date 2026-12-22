@@ -336,6 +336,14 @@
     "sa_b_short": "Osaan",
     "sa_a_short": "Osaan opettaa"
   },
+  "yo": {
+    "title": "Näin tätä on kysytty YO-kokeessa",
+    "hint": "Yritä ensin itse. YTL:n sivulla on tehtävä ja ohje hyvästä vastauksesta.",
+    "open": "Avaa YTL:n sivulla",
+    "task": "tehtävä {{n}}",
+    "kevat": "Kevät {{y}}",
+    "syksy": "Syksy {{y}}"
+  },
   "js": {
     "split_open": "Avaa tehtävät teorian viereen",
     "split_close": "Sulje sivunäkymä",
