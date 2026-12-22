@@ -64,7 +64,7 @@
         },
         {
           "text": "Samaan tehoon riittää pienempi virta, joten johtimet lämpenevät vähemmän ja häviö pienenee.",
-          "feedback": "Oikein: kun jännite on korkea, sama teho siirtyy pienemmällä virralla. Pienempi virta lämmittää johtimia vähemmän, joten vähemmän sähköenergiaa muuttuu johtimien sisäenergiaksi ja siirtyy lämpönä ympäristöön.",
+          "feedback": "Oikein: kun jännite on korkea, sama teho siirtyy pienemmällä virralla. Pienempi virta lämmittää johtimia vähemmän, joten vähemmän sähköenergiaa muuttuu johtimissa lämmöksi ja siirtyy ympäristöön.",
           "correct": true
         },
         {
@@ -230,7 +230,7 @@
       "choices": [
         {
           "text": "Väite on oikein, koska nopeasti siirtyvä energia ei ehdi muuttua matkalla miksikään muuksi.",
-          "feedback": "Häviön syy ei ole siirtymisen kesto. Kun virta kulkee johtimessa, johdin lämpenee. Osa sähköenergiasta muuttuu johtimen sisäenergiaksi ja siirtyy lämpönä ympäristöön, vaikka siirtyminen on nopeaa."
+          "feedback": "Häviön syy ei ole siirtymisen kesto. Kun virta kulkee johtimessa, johdin lämpenee. Osa sähköenergiasta muuttuu johtimessa lämmöksi. Lämpö siirtyy ympäristöön, vaikka siirtyminen on nopeaa."
         },
         {
           "text": "Sähkö kulkee johdossa hitaasti, joten matkalla ehtii hajota suuri osa sähköenergiasta.",
@@ -371,7 +371,7 @@
     {
       "id": "fy2-7-L2-11",
       "level": 2,
-      "text": "Kodin sähkönkäyttöä voi arvioida keskitehosta. Energia on $E = Pt$, ja yksikkö muunnetaan näin: $1\\,\\text{kWh} = 3{,}6\\cdot10^{6}\\,\\text{J}$. Asunnon sähkölaitteiden (valot, jääkaappi, ruoanlaitto, viihdelaitteet; ei sähkölämmitystä) keskiteho koko vuoden ajalta on esimerkiksi noin $0{,}5\\,\\text{kW}$. Arvioi ensin päässä, minkä suuruusluokan energian asunto käyttää sähkönä yhdessä vuodessa jouleina.",
+      "text": "Kodin sähkönkäyttöä voi arvioida keskitehosta. Energia on $E = Pt$, ja yksikkö muunnetaan näin: $1\\,\\text{kWh} = 3{,}6\\cdot10^{6}\\,\\text{J}$. Suuren asunnon sähkölaitteiden (valot, jääkaappi, ruoanlaitto, viihdelaitteet; ei sähkölämmitystä) keskiteho koko vuoden ajalta on esimerkiksi noin $0{,}5\\,\\text{kW}$. Arvioi ensin päässä, minkä suuruusluokan energian asunto käyttää sähkönä yhdessä vuodessa jouleina.",
       "kind": [
         "model",
         "reasoning"

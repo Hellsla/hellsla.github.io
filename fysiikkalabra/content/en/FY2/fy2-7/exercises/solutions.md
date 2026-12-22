@@ -408,4 +408,4 @@ In addition: a) The consumption is $262\,\text{MW}$, about $2.3\,\%$ more than t
 
 **Answer:** $10^{10}\,\text{J}$.
 
-**Reasonableness:** With the extremes $0.25\ldots0.9\,\text{kW}$ the energy is $7.9\cdot10^{9}\ldots2.8\cdot10^{10}\,\text{J}$, always the same order of magnitude $10^{10}\,\text{J}$. The result $4380\,\text{kWh}$ is a few thousand kilowatt-hours, which suits an ordinary flat. The joule is a small unit: $1\,\text{kWh}$ is already $3.6\,\text{MJ}$, so a year takes tens of gigajoules.
+**Reasonableness:** With the extremes $0.25\ldots0.9\,\text{kW}$ the energy is $7.9\cdot10^{9}\ldots2.8\cdot10^{10}\,\text{J}$, always the same order of magnitude $10^{10}\,\text{J}$. The result $4380\,\text{kWh}$ is a few thousand kilowatt-hours, which suits a large flat. The joule is a small unit: $1\,\text{kWh}$ is already $3.6\,\text{MJ}$, so a year takes tens of gigajoules.

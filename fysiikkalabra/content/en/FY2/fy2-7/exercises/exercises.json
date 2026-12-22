@@ -371,7 +371,7 @@
     {
       "id": "fy2-7-L2-11",
       "level": 2,
-      "text": "The electricity use of a household can be estimated from its mean power: the energy is $E = Pt$, and the unit conversion is $1\\,\\text{kWh} = 3.6\\cdot10^{6}\\,\\text{J}$. The electrical devices of a flat (lights, refrigerator, cooking, entertainment electronics; no electric heating) have, for example, a mean power of about $0.5\\,\\text{kW}$ over the whole year. First estimate in your head the order of magnitude of the electrical energy the flat uses in a year, in joules.",
+      "text": "The electricity use of a household can be estimated from its mean power: the energy is $E = Pt$, and the unit conversion is $1\\,\\text{kWh} = 3.6\\cdot10^{6}\\,\\text{J}$. The electrical devices of a large flat (lights, refrigerator, cooking, entertainment electronics; no electric heating) have, for example, a mean power of about $0.5\\,\\text{kW}$ over the whole year. First estimate in your head the order of magnitude of the electrical energy the flat uses in a year, in joules.",
       "kind": [
         "model",
         "reasoning"
