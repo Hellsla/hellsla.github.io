@@ -16,5 +16,10 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy5-vahvistava-interferenssi": "A path difference $k\\lambda$ gives reinforcement, $(k+\\tfrac12)\\lambda$ cancellation.",
+    "card:fy8-fotonin-energia": "The energy of a photon is $E = hf = \\tfrac{hc}{\\lambda}$.",
+    "card:fy4-liikemaara": "Momentum is $\\bar p = m\\bar v$; it is conserved in a collision with no external force."
+  }
 }

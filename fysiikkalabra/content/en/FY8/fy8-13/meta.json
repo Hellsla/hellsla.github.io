@@ -20,5 +20,10 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy8-ionisoiva-sateily": "Ionising radiation damages cells; the types of radiation penetrate matter differently.",
+    "card:fy8-puoliintumispaksuus": "Each half-value layer halves the intensity of gamma radiation.",
+    "card:fy8-aktiivisuus": "Activity is the number of decays per second: 1 Bq = 1 decay per second."
+  }
 }

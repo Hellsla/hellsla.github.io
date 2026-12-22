@@ -40,5 +40,11 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy5-aaltoliikkeen-perusyhtalo": "Valolle $c = f\\lambda$. Lyhyt aallonpituus tarkoittaa suurta taajuutta.",
+    "card:fy4-liike-energia": "Liike-energia on $E_\\text{k} = \\tfrac12 mv^2$.",
+    "card:fy2-energian-sailymislaki": "Energia säilyy. Saatu energia ei katoa.",
+    "card:fy6-potentiaaliero": "Jännite $U$ tekee varaukseen $q$ työn $|q|U$."
+  }
 }

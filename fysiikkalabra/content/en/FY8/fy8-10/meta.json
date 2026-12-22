@@ -17,5 +17,9 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy8-massaluku": "In a nuclear reaction the number of nucleons $A$ and the total charge are conserved.",
+    "card:fy8-elektronivoltti": "1 eV = $1.602\\cdot10^{-19}$ J and 1 MeV = $10^6$ eV."
+  }
 }

@@ -42,5 +42,10 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy8-fotonin-energia": "Fotonin energia on $E = hf = \\tfrac{hc}{\\lambda}$.",
+    "card:fy7-hila": "Hila hajottaa valon väreihin. Näin näkyy spektri.",
+    "card:fy3-lamposateily": "Kuuma kiinteä kappale säteilee kaikkia aallonpituuksia."
+  }
 }

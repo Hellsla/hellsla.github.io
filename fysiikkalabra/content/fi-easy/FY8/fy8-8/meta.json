@@ -40,5 +40,9 @@
       "term": "gammasäteily",
       "explain": "Viritystilassa oleva ydin lähettää gammafotonin ja siirtyy alemmalle energiatasolle. Alkuaine ei muutu."
     }
-  ]
+  ],
+  "prior": {
+    "card:fy8-fotonin-energia": "Fotonin energia on $E = hf = \\tfrac{hc}{\\lambda}$.",
+    "card:fy8-energiataso": "Viritetty järjestelmä palaa alemmalle tasolle. Silloin voi syntyä fotoni."
+  }
 }

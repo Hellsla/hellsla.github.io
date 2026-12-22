@@ -18,3 +18,6 @@ date	reviewer	from	to	base	categories
 2026-12-12	pedagogy	fa5d9dd3b388780a	2f9b17e183c0fba5	1d88fb218e42	teacher-figure
 2026-12-12	visual	fa5d9dd3b388780a	2f9b17e183c0fba5	1d88fb218e42	teacher-figure
 2026-12-19	pedagogy	45ae575a22616f33	e593275471730a17	6bce4338614a	photo,teacher-figure
+2026-12-22	science	e593275471730a17	bb0c675d3bafa05f	0f92547858b7	teacher-text
+2026-12-22	pedagogy	45ae575a22616f33	bb0c675d3bafa05f	6bce4338614a	photo,teacher-figure,teacher-text
+2026-12-22	visual	e593275471730a17	bb0c675d3bafa05f	0f92547858b7	teacher-text
