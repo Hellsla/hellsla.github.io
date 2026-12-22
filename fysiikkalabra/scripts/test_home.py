@@ -250,6 +250,8 @@ for lang in i18n.languages():
                        all(len(re.findall(r"<a ", c)) == 1 for c in live) and all((out / h).resolve().is_file() for c in live for h in link_hrefs(c)))
                 expect(f"{lang} {code}: the yo exam ring has the whole percentages that add up to 100, a label and an arc per module",
                        sum(int(x) for x in re.findall(r"<b>FY\d</b> (\d+)&nbsp;%", pg)) == 100 and len(re.findall(r"<path d=", pg.split('class="fy9-donut"')[1].split("</svg>")[0])) == 8 and 'role="img" aria-label="' in pg)
+                _L = json.loads((ROOT / "lang" / f"{lang}.json").read_text())["coach"]["donut_note"] if code == "FY9" else None
+                expect(f"{lang} {code}: the ring has the note that the classification is preliminary and not YTL's (76.5-F), once, after the source line", _L is None or (pg.count(_L) == 1 and pg.index(_L) > pg.index("fy9-src")))
             ghrefs = re.findall(r'href="(tvt-[\w-]+\.html)"', pg)
             expect(f"{lang} {code}: listed TVT-ohjeet are published pages ({len(ghrefs)})", all((out / h).is_file() for h in ghrefs), ghrefs)
     else: expect(f"{lang}: no local-course section without a course in this language", not sec)

@@ -320,7 +320,7 @@ def donut_html(T):
     return (f'<section class="fy9-donut" aria-labelledby="fy9-donut-h"><h3 id="fy9-donut-h">{T("coach.donut_title")}</h3><div class="fy9-donut-row">'
             f'<svg viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="{esc(alt)}" focusable="false">{arcs}'
             f'<text x="60" y="59" text-anchor="middle" class="fy9-d-n">{tot}</text><text x="60" y="73" text-anchor="middle" class="fy9-d-t">{T("coach.donut_n")}</text></svg>'
-            f'<ul class="fy9-legend">{legend}</ul></div><p class="fy9-src">{T("coach.donut_src")}</p></section>')
+            f'<ul class="fy9-legend">{legend}</ul></div><p class="fy9-src">{T("coach.donut_src")}</p><p class="fy9-src fy9-note">{T("coach.donut_note")}</p></section>')
 
 
 def topics_html(c, T, hrefs, lang_attr):
