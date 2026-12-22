@@ -86,7 +86,7 @@ def gather(states=None, unit_pub=None):
         else:
             f = courses.lesson_file(folder, "exercises.json")
             text = f.read_text() if f.exists() else None
-        lessons.append({"course": meta["course"], "id": meta["id"], "written": written, "published": written and rs["state"] != "draft",
+        lessons.append({"course": meta["course"], "id": meta["id"], "written": written, "published": written and rs["state"] != "draft", "sim": bool(meta.get("sim")),
                         "exercises": json.loads(text) if text else None})
     sovella = []
     for code in practice.courses_with(i18n.SOURCE):
@@ -133,11 +133,12 @@ def compute(data):
         unp = [l for l in data["lessons"] if l["course"] == c and l["written"] and not l["published"]]
         per[c] = {"chapters": len(pub), "ex": _count_exercises((l["exercises"] for l in pub), side),
                   "sovella": sum(s["tasks"] for s in data["sovella"] if s["course"] == c and s["published"]),
+                  "sims": sum(1 for l in pub if l.get("sim")),
                   "source": sum(s.get("with_source", 0) for s in data["sovella"] if s["course"] == c and s["published"])}
         wr[c] = {"chapters": len(unp), "ex": _count_exercises((l["exercises"] for l in unp), side)["total"],
                  "sovella": sum(s["tasks"] for s in data["sovella"] if s["course"] == c and not s["published"])}
     tot = {"chapters": sum(p["chapters"] for p in per.values()), "sovella": sum(p["sovella"] for p in per.values()),
-           "source": sum(p["source"] for p in per.values()),
+           "source": sum(p["source"] for p in per.values()), "sims": sum(p["sims"] for p in per.values()),
            "ex": _count_exercises((l["exercises"] for l in data["lessons"] if l["published"] and l["course"] in COURSES), side)}
     fy = data["fy9"]
     us = {u["id"]: {"n": u.get("n"), "title": u["title"], "types": {t: 0 for t in FY9_TYPES}} for u in fy["units"]}
@@ -200,6 +201,9 @@ def body(s, T, date, examples_html="", unit_titles=None):
                      [total, n(t["sovella"]), n(t["source"])]))
     ws = sum(w[k]["sovella"] for k in COURSES)
     if ws: out.append(unp(L("unpub_tasks", n=n(ws))))
+    # (4b) simulations: published chapters whose meta.json says "sim": true (the rule of the simulation gallery)
+    out.append(f'<h2>{esc(L("h_sims"))}</h2>')
+    out.append(table(L("cap_sims"), [L("th_course"), L("th_sims")], [[k, n(c[k]["sims"])] for k in COURSES], [total, n(t["sims"])]))
     # (5) FY9
     out.append(f'<h2>FY9</h2><p>{esc(L("fy9_intro", tasks=n(fy["tasks"]), units=n(len(fy["units"]))))}</p>')
     sums = {k: 0 for k in FY9_TYPES}; rows = []
