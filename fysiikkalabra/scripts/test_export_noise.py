@@ -37,6 +37,10 @@ txt = X.csv_text("fy3-4", "exp-3", COLS, {"rho": 1240}, "h", rows)
 check("file: the form the teacher tried (header 'h (m),p (kPa)', decimal point, LF, no meta row)",
       txt == "h (m),p (kPa)\n4,151.7\n8,196.8\n12,246.6\n16,296.2\n20,345.3\n", repr(txt))
 check("file: exact values without noise are written exactly", X.csv_text("p", "e", [COLS[0], {**COLS[1], "noise": 0}], {}, "h", [{"vary": 2.5, "pTotal": 125.64}]) == "h (m),p (kPa)\n2.5,125.6\n")
+holes = [{"vary": 4, "pTotal": 150.0}, {"vary": 8, "pTotal": None}, {"vary": 12}, {"vary": 16, "pTotal": float("nan")}]
+plain_cols = [COLS[0], {**COLS[1], "noise": 0}]
+check("file: a row without a number in every column is left out, never written as 0, NaN or an empty line",
+      X.csv_text("p", "e", plain_cols, {}, "h", holes) == "h (m),p (kPa)\n4,150\n", repr(X.csv_text("p", "e", plain_cols, {}, "h", holes)))
 check("fmt: half up like toFixed, no minus zero, no trailing zeros", X.fmt(0.25, 1) == "0.3" and X.fmt(-0.04, 1) == "0" and X.fmt(12.0, 1) == "12" and X.fmt(7.35, 2) == "7.35")
 check("name: page, experiment number and the scatter tag", X.filename("fy3-4", 3, True, ("simuloitu", "simuloitu-hajonta")) == "ruukkilabra-fy3-4-koe3-simuloitu-hajonta.csv"
       and X.filename("fy3-4", 3, False, ("simulated", "simulated-scatter")) == "ruukkilabra-fy3-4-koe3-simulated.csv")
@@ -130,6 +134,8 @@ with tempfile.TemporaryDirectory() as tmp:
         pairs = [(true_p(rho, h) + X.noisy(0, 1.0, k), 1) for (h, rho), k in zip(allk, keys)]
         shown = pg.evaluate("(ps) => ps.map(([x, d]) => window.flExport.num(x, d))", pairs)
         check("every state: the page writes every number as the mirror does", all(s == X.fmt(x, 1) for s, (x, _) in zip(shown, pairs)))
+        same = pg.evaluate("(c) => window.flExport.csv('p', 'e', c, {}, 'h', [{vary: 4, pTotal: 150}, {vary: 8, pTotal: null}, {vary: 12}, {vary: 16, pTotal: NaN}, {vary: 20, pTotal: ''}])", plain_cols)
+        check("file: the page leaves out a row without a number too", same == "h (m),p (kPa)\n4,150\n", repr(same))
         # the language of the tag
         check("page: no script error", not errors, str(errors[:2]))
         b.close()

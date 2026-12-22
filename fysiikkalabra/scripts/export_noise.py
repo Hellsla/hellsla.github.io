@@ -73,13 +73,22 @@ def header(columns):
     return ",".join(f"{c['name']} ({c['unit']})" if c.get("unit") else c["name"] for c in columns)
 
 
+def number(v):
+    """The value as a finite number, else None (a missing reading; a NaN comes back from localStorage as null)."""
+    if v is None or isinstance(v, bool) or v == "": return None
+    try: x = float(v)
+    except (TypeError, ValueError): return None
+    return x if math.isfinite(x) else None
+
+
 def csv_text(page, exp_id, columns, locked, vary, rows):
     """rows: [{vary: value, <measure key>: true value}] as the page records them; columns: the `export.columns` list."""
     out = [header(columns)]
     for r in rows:
+        values = [number(r.get("vary" if c["key"] == vary else c["key"])) for c in columns]
+        if None in values: continue   # never 0, NaN or an empty line in the file
         cells = []
-        for c in columns:
-            v = r["vary"] if c["key"] == vary else r[c["key"]]
+        for c, v in zip(columns, values):
             if c.get("noise") and c["key"] != vary:
                 v = noisy(v, c["noise"], key_of(page, exp_id, c["key"], locked, vary, r["vary"]))
             cells.append(fmt(v, c.get("decimals", 1)))

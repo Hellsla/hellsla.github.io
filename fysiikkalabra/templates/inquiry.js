@@ -96,11 +96,14 @@
     const noise = (key, sigma) => sigma * z(key);
     const num = (x, d) => { let t = Number(x).toFixed(d); if (t.includes('.')) t = t.replace(/0+$/, '').replace(/\.$/, ''); return t === '-0' ? '0' : t; };
     const header = (cols) => cols.map((c) => (c.unit ? c.name + ' (' + c.unit + ')' : c.name)).join(',');
-    const csv = (page, id, cols, locked, vary, data) => [header(cols)].concat(data.map((r) => cols.map((c) => {
-      let v = c.key === vary ? r.vary : r[c.key];
-      if (c.noise && c.key !== vary) v += noise(keyOf(page, id, c.key, locked, vary, r.vary), c.noise);
-      return num(v, c.decimals == null ? 1 : c.decimals);
-    }).join(','))).join('\n') + '\n';
+    const has = (v) => v !== null && v !== undefined && v !== '' && typeof v !== 'boolean' && Number.isFinite(Number(v));   // a NaN comes back from localStorage as null
+    const csv = (page, id, cols, locked, vary, data) => [header(cols)].concat(data
+      .filter((r) => cols.every((c) => has(c.key === vary ? r.vary : r[c.key])))   // never 0, NaN or an empty line in the file
+      .map((r) => cols.map((c) => {
+        let v = Number(c.key === vary ? r.vary : r[c.key]);
+        if (c.noise && c.key !== vary) v += noise(keyOf(page, id, c.key, locked, vary, r.vary), c.noise);
+        return num(v, c.decimals == null ? 1 : c.decimals);
+      }).join(','))).join('\n') + '\n';
     return { fnv, short, keyOf, z, noise, num, csv };
   })();
   window.flExport = flExport;
