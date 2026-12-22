@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: da3734c72ae89336
+CONTENT-HASH: 9421b218a33bc98c
 
 ## Blocking
 
@@ -7,8 +7,9 @@ CONTENT-HASH: da3734c72ae89336
 - [Minor] inquiry.json Käsitetehtävä (puhelin lämpenee), väärän vaihtoehdon palaute — "yhtä paljon kuin valon, äänen ja lämpöenergian määrä yhteensä kasvaa (lopulta kaikki lämpöenergiaa)" on kankea — ehdotus: "…pienenee yhtä paljon kuin valon, äänen ja lämpöenergian energia yhteensä kasvaa; lopulta se kaikki on lämpöenergiaa." (ei muuttunut tässä diffissä)
 
 ## Checked
-- delta: yksi muuttunut Pysähdy-kysymys ("Kuinka moninkertainen tankin energia on ruoan energiaan verrattuna?"); luettu lähteestä ja diffistä, korjattu muoto on sujuvampi ja kieliopillisesti oikea, luvut ja yksiköt ennallaan LaTeXissa.
-- Avattu fy2-2-theory-1280-2 (yksikkö- ja kerrannaisyksikköosio kuvineen): asettelu ehjä, kuvaa ei muutettu.
+- Delta: simulaation painikkeiden tapahtumankäsittely (mousePressed -> click) ja simulaatiotestit; näkyvään sisältöön ei muutoksia diffissä.
+- Avattu fy2-2-sim-390, sim-1280, lab-1280, exp-koe-1-390-1 ja exp-koe-2-390-1: tikkaat, nimiöt, lukema, painikkeet ja valikko ehjät, ei leikkautumista.
+- Painikkeiden painamisen jälkeisiä tiloja ei ole kuvakaappauksissa; toiminta nojaa paketin sims-tarkistukseen.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5
