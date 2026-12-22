@@ -95,9 +95,9 @@ Kokeessa voimakuviosta menee pisteitä, jos kuviosta puuttuu voima, siinä on yl
   <path d="M52,40 L62,40" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
   <path d="M57.2,37.4 L62,40 L57.2,42.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="51" y="23.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:10.5px;color:#1a4b2e">$\overline{F}$</div></foreignObject>
-  <path d="M6,8 L30,8" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round"/>
-  <path d="M25.2,5.4 L30,8 L25.2,10.6" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <foreignObject x="32" y="1.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{a}$</div></foreignObject>
+  <path d="M16,8 L40,8" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round"/>
+  <path d="M35.2,5.4 L40,8 L35.2,10.6" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="42" y="1.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{a}$</div></foreignObject>
   </g>
   <foreignObject x="78" y="272" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kaksi kappaletta köydellä}$</div></foreignObject>
   <foreignObject x="78" y="297" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{yhtälö kummallekin}$</div></foreignObject>
@@ -269,9 +269,9 @@ Kokeessa voimakuviosta menee pisteitä, jos kuviosta puuttuu voima, siinä on yl
   <path d="M52,40 L62,40" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
   <path d="M57.2,37.4 L62,40 L57.2,42.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="51" y="23.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:10.5px;color:#1a4b2e">$\overline{F}$</div></foreignObject>
-  <path d="M6,8 L30,8" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round"/>
-  <path d="M25.2,5.4 L30,8 L25.2,10.6" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <foreignObject x="32" y="1.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{a}$</div></foreignObject>
+  <path d="M16,8 L40,8" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round"/>
+  <path d="M35.2,5.4 L40,8 L35.2,10.6" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="42" y="1.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{a}$</div></foreignObject>
   </g>
   <foreignObject x="436" y="106" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kaksi kappaletta köydellä}$</div></foreignObject>
   <foreignObject x="436" y="131" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{yhtälö kummallekin}$</div></foreignObject>
@@ -443,9 +443,9 @@ Kokeessa voimakuviosta menee pisteitä, jos kuviosta puuttuu voima, siinä on yl
   <path d="M52,40 L62,40" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
   <path d="M57.2,37.4 L62,40 L57.2,42.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="51" y="23.5" width="12" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:10.5px;color:#1a4b2e">$\overline{F}$</div></foreignObject>
-  <path d="M6,8 L30,8" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round"/>
-  <path d="M25.2,5.4 L30,8 L25.2,10.6" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <foreignObject x="32" y="1.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{a}$</div></foreignObject>
+  <path d="M16,8 L40,8" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round"/>
+  <path d="M35.2,5.4 L40,8 L35.2,10.6" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="42" y="1.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\overline{a}$</div></foreignObject>
   </g>
   <foreignObject x="78" y="106" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kaksi kappaletta köydellä}$</div></foreignObject>
   <foreignObject x="78" y="131" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{yhtälö kummallekin}$</div></foreignObject>

@@ -103,7 +103,7 @@ def _en_sailyy(f):
     iline(f, "M6,12 C16,44 30,54 56,54")                                          # the track
     iline(f, "M6,8 H48", Q, 1.2, "3 2.5")
     f.circle(8, 8, 3.8, L, G, 1.5); f.circle(32, 50, 3.8, L, G, 1.5)             # the ball at the start and at the end
-    iarr(f, 36, 42, 52, 42, Q); it(f, 44, 33, r"\overline{v}", "middle", 11, 14)
+    iarr(f, 36, 42, 52, 42, Q); it(f, 40, 33, r"\overline{v}", "middle", 11, 14)
     idim(f, 60, 8, 54); it(f, 52, 22, r"h", "middle", 11, 8)
 
 

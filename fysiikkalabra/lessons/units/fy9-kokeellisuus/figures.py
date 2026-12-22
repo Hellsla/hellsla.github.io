@@ -179,7 +179,7 @@ def kartta(cols=1):
     B 300 and B 301): rows without frames in three layouts from the same rows, one column for a phone and print (`kartta`),
     two for a tablet (`kartta-2`) and three from 1024 px (`kartta-3`); site.css shows one of them."""
     rows = [
-        (r"\text{mittaustuloksia on monta}", r"\to\ \text{paras arvio}", r"\bar{x} = \sum x_i / n", 150, _da_toisto),
+        (r"\text{mittaustuloksia on monta}", r"\to\ \text{paras arvio}", r"\bar{x} = ∑ x_i / n", 150, _da_toisto),
         (r"\text{kuinka paljon tulos vaihtelee?}", r"\to\ \text{vaihteluvälin puolikas}", r"\Delta x = \tfrac{x_\text{max} - x_\text{min}}{2}", 160, _da_vaihtelu),
         (r"\text{ilmoita lopullinen tulos}", r"\to\ \text{virhearvio mukaan}", r"\bar{x} \pm \Delta x", 100, _da_tulos),
         (r"\text{onko epävarmuus pieni?}", r"\to\ \text{suhteellinen epävarmuus}", r"\varepsilon = \Delta x / \bar{x}", 150, _da_suhteellinen),
