@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 816ae1ca53cd493c
+CONTENT-HASH: 3e3b8b58ac595fa6
 
 ## Blocking
+none
 
 ## Polish
+- content/fi/FY5/fy5-9/exercises/exercises.json:5 — "kulmataajuus" is not used in this lesson, and the hint does not point to the missing factor — "Tarkista taajuuden kaava: kaikki tekijät eivät ole mukana."
 
 ## Checked
-- Delta review: the only change is the Periaate of the L2 clock task (solutions.md:120), the polish item I raised before.
-- The garbled "jokaisesta kevään jaksonajan T" is now "jokaisesta jaksosta ajan T, jonka jakso kesti keväällä": grammatical and clear that T is the spring period and T' the summer one.
-- The reasoning chain (clock adds T per counted period, N = t/T' periods fit, shown time (t/T')T) stays consistent with the unchanged Kaava; numbers and answers are unchanged.
+- Scope narrowed by the coordinator: only the `mistakes` hints added against origin/claude/5d-fy5 were judged; the other changes in the packet's diff were not reviewed here (another session).
+- Each added hint read against its task text and the wrong value: the likely error behind the number matches what the hint says.
+- Hints guide towards the error without stating the correct number.
+- Finnish clarity and correctness of the added hints.

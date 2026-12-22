@@ -1,16 +1,13 @@
-VERDICT: PASS
-CONTENT-HASH: ef00ff8a2f8f9fa0
-none
+VERDICT: FAIL
+CONTENT-HASH: 2ebde28e8ce59e14
 
 ## Blocking
-(none)
+- content/fi-easy/FY5/fy5-1/exercises/exercises.json:313 — L3-01: "etäisyys akselista voiman suoraan" on virheellinen termi; "vaikutussuora" katosi, ja lauseen voi lukea etäisyydeksi voimaan eli vaikutuskohtaan (juuri virhe 87,5) — "Se on akselin kohtisuora etäisyys voiman vaikutussuorasta."
 
 ## Polish
-(none)
+- content/fi-easy/FY5/fy5-1/exercises/exercises.json:324 — "alkuarvo" tarkoittaa fysiikassa lähtötilanteen arvoa; fi sanoo "lähtöarvo" — "kuin tehtävässä annettu arvo"
 
 ## Checked
-- The only change is the Kaava step of the wrench error-analysis task (solutions.md): it now defines d (measured length) and e (distance from the edge to the axis) before r = d - e. This repairs my earlier Polish 1.
-- The definition sits in the same step as the equations, before any number, so a student who could not solve the task can follow r = d - e, M = Fr, M = F(d - e) in order.
-- Sijoitus and Vastaus are unchanged and use the same numbers (0,270 m, 0,030 m, 90 N, 21,6 Nm), so the Kaava, the Sijoitus and the Periaate still agree.
-- Finnish is correct and in plain style: "Olkoon d mitattu pituus ja e matka reunasta akselille."
-- The rest of the set, and the earlier PASS, are unaffected. Text only.
+- Only the added `mistakes` hints were judged (12 added, against origin/claude/5d-fy5); other changes in the diff are reviewed by another session.
+- Each hint against the task and its wrong value: it points to the error without giving the answer.
+- Each hint against the fi hint: same meaning except as listed above. No screenshots, as instructed.

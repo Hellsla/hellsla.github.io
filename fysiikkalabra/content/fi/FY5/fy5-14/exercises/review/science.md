@@ -1,23 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: ad8ce9f8b98855f1
-SCOPE: delta added-exercise from 4ddc19b2fcb1d05d base 16be6589b711
+CONTENT-HASH: 2eda72eecb2a35fb
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Hash ad8ce9f8b98855f1 at the start and the end. I judged only L1-11.
-- Physics: $v = f\lambda$, so $\lambda = v/f$, solved symbolically before the numbers. The kHz→Hz conversion is shown. The speed of sound 343,4 m/s at 20 °C is given in the task and is MAFY's value. The colder-air remark (331 m/s at 0 °C) is right.
-- Recomputed in one script:
-  - $\lambda = 0{,}1717\,\text{m}$ (decade $10^{-1}$)
-  - at 331 m/s: 0,166 m, the same decade
-  - 20 kHz gives a tenth of this, as the reasonableness check says
-- Distractors recomputed:
-  - $T = 5\cdot10^{-4}\,\text{s}$ ($10^{-3}$, period taken as wavelength)
-  - $f = 2\cdot10^4$: 0,0172 m ($10^{-2}$)
-  - $f = 2\,\text{Hz}$: 172 m ($10^{2}$)
-  - Each feedback names its error correctly.
-- Exactly one option is correct.
-- Scope: the wave equation is a prerequisite from the chapter on wave propagation, and it fits level 1.
-- answers.py uses the task's 343,4 m/s rather than the file's default V = 340. This is right for this task, and the asserts match the reference and the extremes.
+- Scope (coordinator): only the added `mistakes` hints were judged. The other changes in the packet's diff were not reviewed here; another session reviews them.
+- 11 hints in 9 tasks. Every wrong value recomputed from the task data in one script; all agree.
+- L1-01 (170,3 m/s): one-way distance. L1-03 (441, 735 Hz) and L1-10 (1600 Hz, f₁ = 200 Hz from the figure): off by one in the harmonic series.
+- Doppler: L1-04 (434,2 Hz) and L2-03 (602,2 Hz) have the wrong sign for a receding source and an approaching listener. L3-04 (0,951 m/s) counts one shift instead of two.
+- L1-08 (6): beat frequency given as the period. L2-02: inverse speed ratio (0,1953 m) and unchanged wavelength (0,85 m); the frequency does stay the same.
+- L3-05 (127,4 m/s): λ = L instead of 2L.
+- The feedback is physically right and gives no answer.
+- The wrong values are more than 5 % from the answer, and their tolerance bands do not overlap the answer's.
+- Hash 2eda72eecb2a35fb at the start and at the end.

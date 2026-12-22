@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 0b52140b0df4f0ca
-SCOPE: delta added-exercise from e9a44601e665544c base 16be6589b711
+CONTENT-HASH: 571d0374058dea10
 
 ## Blocking
-none
+(none)
 
 ## Polish
-- Choice 10^-3 feedback is awkward ("vastaisi tulosta vain, jos"); write "Tämä on teho wateissa, ei intensiteetti."
-- Solution's sensibility check adds a decibel calculation not asked; fine but long on a phone.
+(none)
 
 ## Checked
-- 10^-6 W/m^2 (7,96e-7, factor > 3) correct; distractors (cm, missing 4pi, power) have right numbers.
-- Reason step has real misconceptions (I = P, area r^2, cm units); feedback repairs, not restates.
-- Level 2 fits; differs from L1-04 (exact value) by the estimate; solution stepwise.
+- Only the added `mistakes` hints were judged (17 added, against origin/claude/5d-fy5); other changes in the diff are reviewed by another session.
+- Each hint against the task and its wrong value: it points to the error without giving the answer.
+- Each hint against the fi hint: same meaning. No screenshots, as instructed.

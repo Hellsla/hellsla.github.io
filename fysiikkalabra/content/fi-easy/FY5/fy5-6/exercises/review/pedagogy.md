@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 3af3da68806795ec
-SCOPE: delta added-exercise from e2c412a0f8374d2d base 16be6589b711
+CONTENT-HASH: 9f9fa5941752075f
 
 ## Blocking
-none
+(none)
 
 ## Polish
-- Solution states F = gamma Mm/r^2 but computes via g = gamma M/r^2 and F = mg; either compute F directly or say in the principle that g is Earth's field at the Moon.
-- `kind` lists "reasoning" with no reason step.
-- Near Level 2 in effort (four constants, powers of ten) but acceptable at Level 1 as one formula.
+(none)
 
 ## Checked
-- 10^20 N (1,98e20) correct; distractors (km conversion errors, Moon's weight on Earth) have right numbers and name the error.
-- Mental estimate (18e19) is shown step by step and reaches the same order.
-- Question is the last sentence; Finnish fine; no repeat of other L1 tasks (they ask v or T).
+- Only the added `mistakes` hints were judged (11 added, against origin/claude/5d-fy5); other changes in the diff are reviewed by another session.
+- Each hint against the task and its wrong value: it points to the error without giving the answer.
+- Each hint against the fi hint: same meaning. No screenshots, as instructed.

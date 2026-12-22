@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 5693bba3c03cd8c5
+CONTENT-HASH: a108a57ca5d6c78b
 
 ## Blocking
 (none)
 
 ## Polish
-1. solutions.md fy5-10-L2-09 Järkevyys: "Pitkä aalto kiertää esteet" is true (diffraction) but the diffraction idea is taught later in the course. Keep it as an everyday remark; do not build on it in other tasks.
+1. content/fi/FY5/fy5-10/exercises/exercises.json:45 — "Tarkista, mitä kaava tekee näillä kahdella luvulla" is opaque (same hint at L2-01, value 0.4) — "Aalto etenee yhden aallonpituuden yhdessä jaksonajassa. Pitääkö luvut kertoa vai jakaa?"
+2. content/fi/FY5/fy5-10/exercises/exercises.json:180 — "jokin ... pysyy samana ja jokin muuttuu. Kumpi?" leaves "Kumpi?" unclear — "Kun aine vaihtuu, mikä pysyy samana: taajuus vai aallonpituus?"
 
 ## Checked
-- The diff changes only the Järkevyys sentence of the order-of-magnitude task; the numbers (17 m to 21 m, factor 1,7 under 3 so 10^1 m) are unchanged.
-- The new sentence is physically right: a long wavelength diffracts around obstacles, so the bass is heard behind a door while high sounds fade.
-- It replaces "ei kulkeudu ovenraosta", which wrongly implied bass cannot pass a gap. The change repairs a misleading claim.
-- The sentence is a short everyday explanation a 17-year-old recognises, and it does not disclose the answer earlier.
-- Text only; no captures opened.
+- Only the added `mistakes` hints were judged (diff against origin/claude/5d-fy5); other changes in the packet diff are reviewed by another session.
+- All added hints read with their task and answer: values checked against typical slips (inverted or wrong operation, frequency for period, half cycle, unchanged wavelength).
+- Each hint points to the error without stating the answer; no captures needed.

@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: cad095f844334ca5
-none
+CONTENT-HASH: d9e47fead5685e50
 
 ## Blocking
-(none)
+none
 
 ## Polish
-1. solutions.md:151 (mitan tehtävä) — the Kaava now starts at $m g\, r_1 = M g\, r_2$ and drops the line $\Sigma M = 0$, so the step from the basic condition to the equation is only in Periaate. Optional: put "ΣM = 0" back as the first row, as the other Kaava steps do. The g cancels between the equation and the next row without being said; the Muunnokset row says it, which is enough.
+- content/fi/FY5/fy5-2/exercises/exercises.json:137 — "lähempänä toista päätä" can read as "nearer the other (not asked) end" — "Kumpaa päätä lähempänä henkilö seisoo? Kumpi pää kantaa enemmän?"
+- content/fi/FY5/fy5-2/exercises/exercises.json:11 — "lähtöarvo" does not say which quantity to compare with — name it (e.g. "kuin käden voima").
 
 ## Checked
-- The diff changes one Kaava in the measuring-stick task: the row $\Sigma M = 0$ and the row $m g r_1 - M g r_2 = 0$ were replaced by one equality of the two moments. The form matches the $M_1 = M_2$ derivations in the other tasks.
-- r_1 and r_2 are defined first, then the moment balance, then M is solved symbolically to the end before Sijoitus.
-- Sijoitus, the answers (108,5 g … 110,2 g) and the Muunnokset are unchanged. The Muunnokset row still explains why g cancels.
-- No new terms, symbols or numbers, so tasks, levels and the other solutions are untouched by this diff. My earlier PASS stands.
+- Scope narrowed by the coordinator: only the `mistakes` hints added against origin/claude/5d-fy5 were judged; the other changes in the packet's diff were not reviewed here (another session).
+- Each added hint read against its task text and the wrong value: the likely error behind the number matches what the hint says.
+- Hints guide towards the error without stating the correct number.
+- Finnish clarity and correctness of the added hints.

@@ -1,23 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: cf1e75f3da25f7c9
-SCOPE: delta added-exercise from 6e8c288a49a9ffda base 16be6589b711
+CONTENT-HASH: 15c73e65c6dc5afc
 
 ## Blocking
 
 ## Polish
-- exercises.json:363 (L2-10, reason "Pallon pinta-ala on $r^2$") — "Kerroin $4\pi \approx 12{,}6$ muuttaa tuloksen yli kymmenesosaan" says the wrong thing. Dividing by 12,6 makes the result less than a tenth (0,080 times). Write "alle kymmenesosaan" or "yli kymmenkertaisesti".
 
 ## Checked
-- Hash cf1e75f3da25f7c9 at the start and the end. I judged only L2-10.
-- Physics: $I = P/A$ with $A = 4\pi r^2$, solved symbolically before the numbers. The task states the conditions the lesson attaches to this formula: a point source, even spreading, no reflection and no absorption.
-- Recomputed in one script:
-  - $I = 7{,}96\cdot10^{-7}\,\text{W/m}^2$ (decade $10^{-6}$)
-  - 12 m: 5,5·10⁻⁷ and 8 m: 1,24·10⁻⁶, the same decade
-  - $L = 59{,}0\,\text{dB}$, a reasonable conversation level
-- Distractors recomputed:
-  - $r$ in cm: 8,0·10⁻¹¹ ($10^{-10}$)
-  - $P/r^2 = 10^{-5}$
-  - $P/1\,\text{m}^2 = 10^{-3}$
-  - Each feedback names its error correctly. The "$10^{4}$ times too large area" for centimetres is right.
-- Reasons: exactly one is correct ($P/(4\pi r^2)$, $r$ in metres). The feedback on "teho = intensiteetti" and on the unit choice is right.
-- answers.py asserts match the reference and the extremes.
+- Scope (coordinator): only the added `mistakes` hints were judged. The other changes in the packet's diff were not reviewed here; another session reviews them.
+- 17 hints in 11 tasks. Every wrong value recomputed from the task data in one script; all agree.
+- L1-01: P·A. L1-02: factor 20 (150,1) and natural logarithm (172,8).
+- L1-04, L2-01 and L2-09: P/r² or P/(πr²) instead of P/(4πr²); the hint asks for the area, which is the error.
+- L1-05: level taken as proportional to intensity. L1-09: 10⁻⁴ W/m² belongs to the 2 m point (80,0 dB) of the figure.
+- L2-02: 85 = (85 + 88) − 88, and 3 dB holds only for equal sources. Both hints are right.
+- L2-03: 1/r law (78,98) and 85/4 (21,25). L2-04: the level difference 6, and 10^(6/20) ≈ 2. L3-02: square root left out (500 m).
+- The feedback is physically right and gives no answer.
+- The wrong values are more than 5 % from the answer, and their tolerance bands do not overlap the answer's.
+- Hash 15c73e65c6dc5afc at the start and at the end.

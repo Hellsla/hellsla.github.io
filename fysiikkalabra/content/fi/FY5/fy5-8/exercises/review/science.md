@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: e48b5d7b89fe4411
+CONTENT-HASH: 3abe5284e97f35f4
 
 ## Blocking
 
 ## Polish
-- content/fi/FY5/fy5-8/exercises/solutions.md (L2-07) — the Kaava stops at ΔE = E₁ − E₂ and Sijoitus substitutes three times — it could be simplified to ΔE = ½F_v²(1/k₁ − 1/k₂); acceptable as it is, because parts a–c are asked separately (carried over).
-- content/fi/FY5/fy5-8/exercises/solutions.md (L3-02) — E_alku = E_loppu is right — naming the two energies once in words would help the reader (carried over).
 
 ## Checked
-- Judged only the diff: the Sijoitus of L2-03 is broken into aligned rows.
-- The numbers, signs, units and their order are the same as before. The factor (0,090 m)² − (0,030 m)² continues the product of the row above, so the meaning is unchanged.
-- Recomputed: ½ · 150 N/m · (0,0081 − 0,0009) m² = 75 N/m · 0,0072 m² = 0,54 J. answers.py and exercises.json give 0,54 J.
-- The substitution follows the last symbolic form of the Kaava, ½k(x₂² − x₁²).
-- The hash was the same at the start and the end.
+- Scope narrowed by the coordinator: only the added `mistakes` hints (diff against origin/claude/5d-fy5) were judged. Any other change in the packet's diff was not reviewed here.
+- One script recomputed every right answer and wrong value from the task data. All match, every wrong value is at least 10 % from the answer (beyond tolerance and the 5 % "Lähellä" band), and no two wrong values in a task overlap.
+- Wrong values: missing ½, missing square, inverted x = F/k, spring A read for B (60 and 25 N/m in ex-kaksi), ½k(Δx)² = 0,27 J, end energy 0,6075 J, length for extension 9,81 N/m, one spring 0,9 J, load not shared 98,1 kN/m, mass for force 2,5 kN/m.
+- L3-03: both springs push or pull the cart left (3,2 N); 0,8 N is the difference, 2,0 N and 1,2 N one spring only.
+- "Venymä" for the compressed spring in L2-02 agrees with the brief's x (venymä tai puristuma).
+- No hint gives the answer.
+- Hash 3abe5284e97f35f4 at the start and the end.

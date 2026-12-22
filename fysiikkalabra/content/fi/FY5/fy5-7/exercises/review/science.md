@@ -1,14 +1,14 @@
-VERDICT: PASS
-CONTENT-HASH: 5d25f761f164396f
+VERDICT: FAIL
+CONTENT-HASH: a002f3cf50e9829c
 
 ## Blocking
+- exercises.json:355 (L3-01, 0,15) — **A** — "puoli amplitudia ei saavuteta puolessa neljännesjaksosta" is false as written. Half of a quarter period is 0,15 s, and x = A/2 is reached already at T/12 = 0,10 s; at 0,15 s x = 0,71A. The sentence says the mass has not got there yet, so it steers the student to a time over 0,15 s and contradicts solutions.md ("saavutetaan jo kolmasosassa tästä ajasta") — "Liike ei ole tasaista, joten puoleen amplitudiin ei kulu puolta neljännesjaksosta. Käytä sinimallia." (correct the same sentence in en, "is not reached in half a quarter period").
 
 ## Polish
 
 ## Checked
-- Delta: the Kaava steps of L1-02, L1-07, L2-02…L2-07, L3-01…L3-05 are now aligned blocks that start from the basic relation (f = 1/T, t = nT, t6 − t1 = 5T, d_max = D + A, d_min = D − A, kT1 = mT2) and end at the form the Sijoitus uses. Every rearrangement is algebraically right. The packet's diff collapsed the line breaks; I read the file on disk.
-- One script recomputed every changed task from its data. L1-02 5,102 ms, L1-07 25 s, L2-02 2,005 Hz, L2-03 66,67 ms, L2-04 7,50 cm, L2-05 1,639 Hz, L2-06 1,51 s, L2-07 0,745 s / 1,342 Hz, L3-01 0,10 s, L3-02 12,14 cm, L3-03 1,80 s, L3-04 79,06 % (72,6 and 130 1/min), L3-05 44,24 cm. All of these match the Sijoitus lines and answers.py, which are unchanged.
-- L3-01: the first positive root π/6 is right, and 5π/6 is correctly ruled out as the descending crossing.
-- Paragraph splits in L1-06, L1-08, L2-06, L3-01 and L3-05 change no wording. The physics is as I passed it before.
-- The hash changed during the review, from 3de6b1d57fce91b7 to 5d25f761f164396f. I re-reviewed the one edit (commit 426084964d, solutions.md:178): L3-03's `(\text{pienin kokonaisluku }k)` now sets $k$ as a variable. That fixes my earlier Polish item and changes no physics or numbers.
-- Hash 5d25f761f164396f confirmed at the end.
+- Scope narrowed by the coordinator: only the added `mistakes` hints (diff against origin/claude/5d-fy5) were judged. Any other change in the packet's diff was not reviewed here.
+- One script recomputed every right answer and wrong value from the task data. All match, every wrong value is at least 10 % from the answer (beyond tolerance and the 5 % "Lähellä" band), and no two wrong values in a task overlap.
+- Wrong values: 1/f swaps, bottom-to-top distance, A and 2A for 4A, 40·1,6 = 64, B taken as f, 900/60 = 15 Hz, 1/0,37 = 2,7 Hz, T/8 = 0,15 s, 15·sin(0,942°) = 0,2467 cm. Figure l1-kuvaaja: amplitude 2,5 cm, 5 cm bottom to top.
+- No hint gives the answer.
+- Hash a002f3cf50e9829c at the start and the end.

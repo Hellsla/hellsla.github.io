@@ -1,17 +1,12 @@
-VERDICT: PASS
-CONTENT-HASH: 05a351bf9e86775d
-SCOPE: delta answers,numbers from 0531a6d54a3e8f40 base 48ff417
+VERDICT: FAIL
+CONTENT-HASH: ab2fbc3d51ce7b62
 
 ## Blocking
-(none)
+- content/en/FY5/fy5-4/exercises/exercises.json:354 — fy5-4-L3-02, value 8.839 (= v/r, 2π missing): "How long is one revolution?" reads as duration; the Finnish asks for the distance ("Kuinka pitkä matka"), which is where the error lies — "The frequency is the number of revolutions per second. What distance does the puck travel in one revolution?"
 
 ## Polish
-(none)
 
 ## Checked
-- L3-01 (greatest allowed speed): 27 km/h, tolerance 0.03 gives 26.2–27.8 km/h; the exact 27.62 is accepted and the unsafe 28 is rejected, so the safe-side rule is enforced.
-- L3-03 (smallest allowed radius): 210 m, tolerance 0.045 gives 200.6–219.5 m; the exact 201.4 is accepted and the unsafe 200 is rejected.
-- Both solutions keep the exact value, then state the rounding direction and why the opposite rounding would break the limit: a real teaching of "round toward the safe side".
-- The Answer lines still name the two significant figures; no contradiction with 27 / 210.
-- answers.py floor/ceil match the stated answers and comments.
-- Task texts, levels, data and the other solutions are untouched; my earlier PASS stands.
+- Only the 24 added `mistakes` hints (against origin/claude/5d-fy5) were judged; other changes in the packet diff are reviewed by another session and were not reviewed here.
+- Each wrong value traced to a plausible error; the hint points to what to check without giving the answer.
+- English clarity and same meaning as the Finnish hint, except as listed above.

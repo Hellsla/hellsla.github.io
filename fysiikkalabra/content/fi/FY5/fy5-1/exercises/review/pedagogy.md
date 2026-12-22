@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 93d3c3e0471d2a02
-none
+CONTENT-HASH: a02b835e0b5d8cc6
 
 ## Blocking
-(none)
+none
 
 ## Polish
-(none)
+- content/fi/FY5/fy5-1/exercises/exercises.json:324 — "kuin lähtöarvo" is vague (child/adult distances) — "kuin aikuisen etäisyys saranoista".
+- content/fi/FY5/fy5-1/exercises/exercises.json:164 — for the door, "vartta" can be confused with voiman varsi — "kohtisuorassa ovea vastaan".
 
 ## Checked
-- The only change is the Kaava step of the wrench error-analysis task (solutions.md): it now defines d (measured length) and e (distance from the edge to the axis) before r = d - e. This repairs my earlier Polish 1.
-- The definition sits in the same step as the equations, before any number, so a student who could not solve the task can follow r = d - e, M = Fr, M = F(d - e) in order.
-- Sijoitus and Vastaus are unchanged and use the same numbers (0,270 m, 0,030 m, 90 N, 21,6 Nm), so the Kaava, the Sijoitus and the Periaate still agree.
-- Finnish is correct and in plain style: "Olkoon d mitattu pituus ja e matka reunasta akselille."
-- The rest of the set, and the earlier PASS, are unaffected. Text only.
+- Scope narrowed by the coordinator: only the `mistakes` hints added against origin/claude/5d-fy5 were judged; the other changes in the packet's diff were not reviewed here (another session).
+- Each added hint read against its task text and the wrong value: the likely error behind the number matches what the hint says.
+- Hints guide towards the error without stating the correct number.
+- Finnish clarity and correctness of the added hints.
