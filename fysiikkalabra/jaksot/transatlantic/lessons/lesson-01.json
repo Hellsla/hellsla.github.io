@@ -378,11 +378,6 @@
       ]
     },
     {
-      "type": "lokirivi",
-      "id": "log-row",
-      "text": "Keep your introduction sentences and your research question. You need both in this lesson's entry."
-    },
-    {
       "type": "lista",
       "id": "intro-safe",
       "title": "Keep it safe",
@@ -457,6 +452,11 @@
         "Check it against the table. Change it once. Keep the better version for your Mission Log entry."
       ],
       "ordered": true
+    },
+    {
+      "type": "lokirivi",
+      "id": "log-row",
+      "text": "Keep your introduction sentences and your research question for your first entry."
     },
     {
       "type": "teksti",
@@ -780,7 +780,6 @@
         "work-activities",
         "discuss",
         "intro",
-        "log-row",
         "intro-safe",
         "survey"
       ]
@@ -791,7 +790,8 @@
       "blocks": [
         "challenge",
         "challenge-criteria",
-        "challenge-steps"
+        "challenge-steps",
+        "log-row"
       ]
     },
     {

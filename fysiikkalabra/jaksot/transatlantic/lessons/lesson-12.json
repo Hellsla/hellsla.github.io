@@ -459,7 +459,7 @@
   {
    "type": "lokirivi",
    "id": "log-row",
-   "text": "Prototype changes: your before-and-after table and a picture of each version, objects only."
+   "text": "Prototype changes: your before-and-after table and a picture of each version (objects only, no people)."
   },
   {
    "type": "teksti",

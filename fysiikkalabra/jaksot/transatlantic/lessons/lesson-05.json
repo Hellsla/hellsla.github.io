@@ -582,7 +582,7 @@
   {
    "type": "lokirivi",
    "id": "log-row",
-   "text": "Evidence for your entry: your test log, with the hardest fault and how you found it."
+   "text": "Keep your test log: it is the evidence for this lesson's entry."
   },
   {
    "type": "teksti",
