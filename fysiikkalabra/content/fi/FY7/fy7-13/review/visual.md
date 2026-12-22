@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 81b963a4ac8fb581
+CONTENT-HASH: 255a590db6950a41
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] esitiedot-matematiikka.json (shared file), block `Pohjatiedot` — the topic name 'sini ja kosini' heads a line that uses tan; also the Matematiikka tag wraps tight against the line at 390 px — rename to 'Suorakulmaisen kolmion trigonometria' in a shared change.
+- [Minor] math topic `trigonometria-suorakulmainen` (shared), Pohjatiedot — the heading "Suorakulmaisen kolmion sini ja kosini" names no tangent, but the line uses tan; at 390 px the Matematiikka tag also sits tight against the line below — rename to "Suorakulmaisen kolmion trigonometria" and add a little spacing in a shared change.
 
 ## Checked
-- batch delta review: Pohjatiedot rows; opened review/shots/pohjatiedot-390.png and pohjatiedot-1280.png (current captures).
+- batch delta review: Pohjatiedot rows; opened review/shots/pohjatiedot-390.png and pohjatiedot-1280.png (current captures); nothing clipped, KaTeX renders, Finnish natural.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
