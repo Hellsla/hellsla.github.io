@@ -128,7 +128,7 @@ G2:lle ja G5:lle ei ole haaraa eikä PR:ää GitHubissa. Muutokset ovat talteen 
 | Ei vaihenappeja teorian johdoissa | `kuvat/1-vaihenapit-390.png`, `-1280.png` (fy9-sahkokentta) |
 | Päättyneen kokeen valitsematon tehtävä: katkoreuna, ei haalistusta | `kuvat/2-paattynyt-koe-390.png`, `-1280.png` (fy9-harjoituskoe) |
 | Pankin paluulinkki 40 px | `kuvat/3-paluulinkki-390.png`, `-1280.png` (fy9-mittaaminen-pankki) |
-| Kuvien pienet tekstit tummemmiksi (G5) | `kuvat/5-kuvavarit-390.png`, `-1280.png` (kaksi eniten muuttunutta kuvaa yksiköistä koe, harjoituskoe, lampo, moderni; suomi) |
+| Kuvien pienet tekstit tummemmiksi (G5) | `kuvat/5-kuvavarit-390.png`, `-1280.png` (kaikki sivulla näkyvät muuttuneet kuvat yksiköistä koe, harjoituskoe, lampo, moderni; suomi) |
 
 G2: `test_valmentaja_steps`, `test_koetila`, `test_valmentaja_coach` ja `test_pankki` läpäisivät.
 G5: neljän yksikön esikatselu rakentui; testejä ja asettelutarkistusta ei ole ajettu. G5 muuttaa
