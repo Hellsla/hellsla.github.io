@@ -72,7 +72,7 @@ A CSV export of an experiment's table (work queue 52.1, teacher 2026-12-05 B 245
   has `noise`, `export_tag_noise` (`simuloitu-hajonta`), in the page's language. The icon shows a tick for 1.5 s; a failure changes nothing.
 - The file: UTF-8 without BOM, LF, header `name (unit)` per column (`h (m),p (kPa)`; no `Data Set 1:` prefix, no meta row), comma
   separator, decimal point, each number with the column's `decimals` and without trailing zeros. The first column is the varied
-  parameter; the others are `measure` keys. `name` and `unit` are plain ASCII without comma, quote or LaTeX (`m/s2`).
+  parameter; the others are `measure` keys. `name` and `unit` are plain ASCII without comma, quote or LaTeX (`m/s2`). A recorded row that lacks a number in some column is left out of the file (never `0`, `NaN` or an empty line).
 - `noise` (sigma ≥ 0, never on the varied column) is the built-in scatter (the student does not choose it): the written value is
   `round(true + sigma·z, decimals)` where `z` is a function of the state: FNV-1a (32 bit) of
   `<page>|<experiment id>|<column key>|<locked name=value sorted by name>|<vary>=<value>` seeds mulberry32, whose two numbers go
