@@ -1,20 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: a0058f56b15383aa
+CONTENT-HASH: cb7e2d4144de9629
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] inquiry.json sim `howto` — "Jarrutusjännite hidastaa elektroneja. Pysäytysjännitteellä virta on nolla." introduces the second term without tying it to the first, and the sentence listing the readouts omits the current and the stopping voltage. Fix: "Säädin *Jarrutusjännite* asettaa jännitteen $U$, joka hidastaa elektroneja. Kun $U$ on vähintään pysäytysjännite $U_\text{s}$, virta on nolla." and add "virta ja pysäytysjännite" to the readout list.
-- [Minor] sim 1280 px — with the third slider, "Nopeus" sits alone at the right above a full-width "Metalli" select, which looks unbalanced. Put the two selects side by side, as at 390 px.
+- [Minor] inquiry.json experiment titles — the core group reads "Koe 1", "Koe 3" and "Koe 2" follows under *Lisää tutkittavaa*, so a number seems to be missing. Renumber the wavelength experiment "Koe 2" and the red-light one "Koe 3", and update the references to "kokeessa 2".
+- [Minor] lesson.md "Liike-energian mittaaminen" and simulation — the theory says "hidastava jännite", the slider and Alkutila say "jarrutusjännite". Fix: "Kun levyjen välille kytketään elektroneja hidastava jännite eli jarrutusjännite, …".
+- [Minor] inquiry.json sim `howto` — the list of readouts still omits current and stopping voltage. Add "virta ja pysäytysjännite".
+- [Minor] lesson.md, same subsection — the photocell (katodi, anodi, hidastava jännite) is described without a picture. A small schematic after the first paragraph would help.
+- [Minor] sim 1280 px (lab-1280-1) — "Nopeus" sits alone at the right above a full-width "Metalli" select. Put the two side by side, as at 390 px.
 
 ## Checked
-- fig-3-390 (energia: 525 nm, labels and arrow ends align with the lines), fig-4-390 (graph: shifted lines, f0 points, slope triangle).
-- theory-1280-1 to -4 (changed values, 286 nm display), example-390-1/-2 (2,36 eV chain, 0,70 eV).
-- sim-390, sim-t50-1280, stage-tutki-390-1, lab-1280, exp-koe-3-390-2 (voltage slider, current and stopping-voltage readouts).
-- open-tarkista-1280-1 to -3, open-exit-1280.
-- Own captures of the simulation at U = 0,40 V, 390 and 1280 px (not in the packet): plate "+" and collector "−" legible and clear of other labels, I = 4,3 nA, no clipping.
-- Not opened: other figures and exercise captures (outside the diff), opened Ennusta and the numeric question's solution.
+- contact-1, contact-2; theory-1280-3, -4 and stage-selita-390-6 (new pysäytysjännite subsection, equation fits).
+- stage-ennusta-390-1, open-ennusta-1280-1 (swapped predictions); stage-tutki-390-2, -3, exp-koe-1-390-2, lab-1280-1 (swapped experiments, U in Alkutila).
+- open-tarkista-1280-2, -3; sim-390.
+- Not opened: exercise captures, worked example at full size (outside the diff).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 4
