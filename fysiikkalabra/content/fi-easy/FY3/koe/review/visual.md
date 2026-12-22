@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 49e48307b5382196
+CONTENT-HASH: 197cb827194b98f6
 
 ## Blocking
 
@@ -17,6 +17,7 @@ CONTENT-HASH: 49e48307b5382196
 - preview/FY3-koe.html: 0 katex-error. Headings and format labels (Annettu, Kysytty, Periaate, Kaava, Sijoitus, Vastaus, Järkevyys) match the Finnish.
 - Script scan: no plain number+unit outside maths, no sentence over 32 words, no paragraph over 85 words except the k6 e) criterion above, no "Tämä tarkoittaa" or "On tärkeää huomata".
 - Full read of every task text, all the criteria and the solutions for k1–k7: natural Finnish, one voice. Terms are explained where they first appear (hydrostaattinen paine, absoluuttinen nollapiste, sovita suora, kokonaispaine, absorboi, virhekäsitys, nesteytyy).
+- Delta 88.4b (fy3-k5 d, B 535): diff against the base shows only the three approved edits (Sijoitus 51,8 m; Vastaus 51 m; rubric units_precision), LaTeX units and decimal comma correct. Järkevyys (35 m + noin 17 m = 51,8 m) stays compatible; no other mention of 52 m remains; `practice.py check FY3/koe` OK for all three languages.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 5 · accessibility 4

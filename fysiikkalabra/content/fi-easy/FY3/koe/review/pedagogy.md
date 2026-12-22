@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 49e48307b5382196
+CONTENT-HASH: 197cb827194b98f6
 
 ## Blocking
 None.
@@ -16,3 +16,4 @@ None.
 - solutions.md: the line count is equal (508), the headings and step labels are identical, and every number, formula and symbol token matches the original line by line. Only sentences are split or glossed. The common-mistakes lists keep their real errors.
 - figures.json: only the figure descriptions are reworded. The data in them (40 N to 3,0 m, 0/100 °C plateaus, the −273 °C intercept, the read points) matches the original, and they give the data without the answer.
 - Finnish: decimal comma, LaTeX units, consistent terms (ominaislämpökapasiteetti, ominaissulamislämpö, sisäenergia). The wording is natural. practice.py check is OK and the hash is unchanged at the end.
+- Delta 88.4b (fy3-k5 d): diff against the Finnish-parity branch shows only 3 lines changed (Sijoitus ≈ 51,8 m; Vastaus enintään noin 51 m; units_precision detail), with decimal comma and LaTeX units. No other mention of 52 m remains. Järkevyys (35 m + noin 17 m, 156 kPa/(947·9,81) = 16,8 m) stays compatible with 51,8 m. practice.py check FY3/koe is OK in all languages.

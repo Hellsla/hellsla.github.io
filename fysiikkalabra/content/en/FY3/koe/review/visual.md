@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 65e3434853ddde8b
+CONTENT-HASH: 55b5a0bfd2d16188
 
 ## Blocking
 
@@ -14,7 +14,8 @@ CONTENT-HASH: 65e3434853ddde8b
 - The two SVGs (k2 and k6 graphs) in en/solutions.md. The aria-labels are English and match the Finnish figure descriptions, with numbers equal. The axis titles and ticks are LaTeX (`\text{mm}`, `\text{min}`, `{}^\circ\text{C}`).
 - Finnish figures and layout are the reference: preview/FY3-koe.html. No English captures exist, so no English screenshot was opened.
 - `practice.py check`: OK for en, fi and fi-easy.
-- The hash was run at the start and at the end: 65e3434853ddde8b.
+- Delta (task 88.4b, fy3-k5 d): the diff against the base branch changes only solutions.md (substitution 51.8 m, answer "at most about 51 m") and the tasks.json units_precision detail. Both are in LaTeX with `\,\text{m}`, no decimal comma. No other mention of 52 m remains. The reasonableness line (35 m + about 17 m = about 52 m) is compatible with 51.8 m. `practice.py check FY3/koe`: OK. No capture was opened (text-only change).
+- The hash was run at the start and at the end: 55b5a0bfd2d16188.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish (English prose) 4 · accessibility 4

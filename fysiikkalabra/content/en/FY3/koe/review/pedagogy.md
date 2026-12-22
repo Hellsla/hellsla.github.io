@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 65e3434853ddde8b
+CONTENT-HASH: 55b5a0bfd2d16188
 
 ## Blocking
 None.
@@ -16,3 +16,4 @@ None.
 - I recomputed the key answers: weight 4.05 N, p = 130.4 kPa, n = 0.0535 mol, ΔU = 66 J, uncertainty of efficiency 45.6–50.1 %, absolute zero −282 °C for the shifted ruler, 284 and 296 kg CO2, saving 748 kWh and 112 €, payback about 80 years. All are consistent with the stated answers.
 - The four figure descriptions in figures.json are translated faithfully, give the data and do not reveal the answers. Solutions mirror the Finnish (508 lines each).
 - No Finnish leakage in the exam text. The wording of the criteria is observable and the same as the original.
+- Delta check (task 88.4b, fy3-k5 d): the diff against the base branch shows only three changes: Substitution 51.8 m, Answer 'at most about 51 m', rubric units_precision 'h ≈ 51.8 m, at most about 51 m', all with LaTeX units. h = 481000/(947·9.81) = 51.78 m; at 52 m the pressure is 167 kPa < 169 kPa, so rounding down is right. The Reasonableness line (35 m + about 17 m, 156 kPa gives 16.8 m) is still compatible. No other mention contradicts it. practice.py check FY3/koe is OK.
