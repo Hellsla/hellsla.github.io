@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 52fe5037bd24373e
+CONTENT-HASH: fd74322ab1e92fc8
 
 ## Blocking
 None.
@@ -8,7 +8,6 @@ None.
 None.
 
 ## Checked
-- Recomputed with own code from the task data: all 8 hand tests, all 600 rows (answer, 3 or 2 significant figures as stated) and every error value; no deviation.
-- Texts of all three languages: principle, formula, substitution, units, feedback.
-- Moment equation about the other support is right; a uniform plank and the distances from the centre of gravity are stated; r2 < r1 agrees with the picture.
-- Picture (fi, en): N1, N2 and G act on the plank; arrow lengths N1:N2 = r2:r1 and N1 + N2 = G as drawn. `ristiin` and `massa` are the slips their feedback names; smallest gap to the answer 5 %.
+- Recomputed with own code: all 8 hand tests, 600 rows and every error value; no deviation. Smallest gap between compared values 5.0 %.
+- Changed texts (fi, en, fi-easy): the supports are now said to be on opposite sides of the centre of gravity, which the moment equation needs. The two split equations are right for N1 and N2.
+- New picture without words: N1, N2 up and G down act on the plank; N1:N2 = r2:r1 and N1 + N2 = G as drawn.

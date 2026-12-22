@@ -1,12 +1,11 @@
-VERDICT: FAIL
-CONTENT-HASH: 345fb46f62f058cb
+VERDICT: PASS
+CONTENT-HASH: 36d99736fefd9915
 
 ## Blocking
-- [Major] all three captures, 'Annettu' and 'Muunnokset' — γ and r = 27,4 cm are pushed into display boxes mid-sentence, leaving '. Kysytty:' starting a line and a lone '.' on its own line — broken reading. Put γ last in the given list after the asked quantity as its own sentence, or end each sentence before the formula with a colon and drop the trailing period.
+- none
 
 ## Polish
-- [Minor] Vastaus — line breaks after '(' before '1 nN = 10^-9 N'; keep the parenthesis with the formula or make it a separate sentence.
+- [Minor] all languages, last sentence of a section ending in a formula ('gravitaatiovoima F') — the full stop is missing — end the paragraph with a period where it does not break the layout.
 
 ## Checked
-- fi, en, fi-easy captures with solution open.
-- Captures in scratchpad/rev/shots (360 px, solution open), taken 19:09; picture files under assets/pics/fy5 were regenerated at 19:11, after capture.
+- Delta review; 360 px captures with solution open (shots2): fi, en, fi-easy. Old Blocking fixed: no lone '.' or line starting with a period in Given or Conversions; the parenthesis break in the answer is gone.

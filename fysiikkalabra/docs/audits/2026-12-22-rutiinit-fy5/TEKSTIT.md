@@ -2,7 +2,7 @@
 
 Tekstit on poimittu sanasta sanaan tiedostoista `content/fi/FY5/rutiinit/`. `{{m}}`, `{{a}}` jne. ovat paikkoja, joihin sivu arpoo luvun (`{{a}}` on vastaus, `{{sn}}` merkitsevien numeroiden määrä). Englanninkieliset ja selkosuomen tekstit noudattavat näitä. Kunkin variantin lopussa on yksi esimerkkirivi vastauksineen; luvut ovat pohjan käsin laskettujen testien ensimmäinen rivi.
 
-Ensimmäinen katselmointikierros on tehty ja sen estävät löydökset korjattu; katso [OPETTAJALLE.md](OPETTAJALLE.md).
+Kaikki yhdeksän pohjaa ovat läpäisseet kolme katselmointia; katso [OPETTAJALLE.md](OPETTAJALLE.md).
 
 Tyypit 5 (satelliitti), 7 (jaksonaika) ja 8 (suurin nopeus) sekä tyyppien 4 ja 11 lisävariantit puuttuvat: ne odottavat generaattorin muutoksia.
 
@@ -164,9 +164,6 @@ Ratkaisu:
 
 - Tilanne: Pistemäisen äänilähteen teho on ${{P}}\,\text{W}$. Ääni leviää tasaisesti joka suuntaan.
 - Kysymys: Mikä on äänen intensiteetti ${{r}}\,\text{m}$ päässä lähteestä?
-- Kuvan vaihtoehtoinen teksti: Pistemäisestä lähteestä leviävä kartio: etäisyyksillä r, 2r ja 3r ala on A, 4A ja 9A.
-
-![Pistemäisestä lähteestä leviävä kartio: etäisyyksillä r, 2r ja 3r ala on A, 4A ja 9A.](../../../assets/pics/fy5/rutiini-kartio.png)
 
 Ratkaisu:
 
@@ -467,7 +464,7 @@ Ratkaisu:
 4. **Muunnokset.** Amplitudi metreiksi: $A={{A}}\,\text{cm}={{A}}\cdot10^{-2}\,\text{m}$
 5. **Sijoitus.** $F={{k}}\,\text{N/m}\cdot{{A}}\cdot10^{-2}\,\text{m}$
 6. **Vastaus.** $F={{a}}\,\text{N}$. Kuvasta luettu arvo on kahden merkitsevän numeron tarkkuinen, joten vastauksessa on {{sn}} merkitsevää numeroa.
-7. **Järkevyys.** Jos jousi venyisi metrin, voima olisi newtoneina jousivakion lukuarvo. Amplitudi on vain muutama senttimetri, joten voima on paljon pienempi.
+7. **Järkevyys.** Jos jousi venyisi metrin, voima olisi newtoneina jousivakion $k$ lukuarvo. Amplitudi on vain muutama senttimetri, joten voima on paljon pienempi.
 
 **Esimerkki:** k = 26,0 N/m, A = 4,0 cm. **Vastaus: 1,0 N.** Virhearvot: huipusta-huippuun → 2,1, cm → 100.
 
@@ -487,7 +484,7 @@ Ratkaisu:
 4. **Muunnokset.** Amplitudi metreiksi: $A={{A}}\,\text{cm}={{A}}\cdot10^{-2}\,\text{m}$
 5. **Sijoitus.** $F={{k}}\,\text{N/m}\cdot{{A}}\cdot10^{-2}\,\text{m}$
 6. **Vastaus.** $F={{a}}\,\text{N}$. Kuvasta luettu arvo on kahden merkitsevän numeron tarkkuinen, joten vastauksessa on {{sn}} merkitsevää numeroa.
-7. **Järkevyys.** Jos jousi venyisi metrin, voima olisi newtoneina jousivakion lukuarvo. Amplitudi on vain muutama senttimetri, joten voima on paljon pienempi.
+7. **Järkevyys.** Jos jousi venyisi metrin, voima olisi newtoneina jousivakion $k$ lukuarvo. Amplitudi on vain muutama senttimetri, joten voima on paljon pienempi.
 
 **Esimerkki:** k = 26,0 N/m, A = 3,0 cm. **Vastaus: 0,78 N.** Virhearvot: huipusta-huippuun → 1,6, cm → 78.
 
@@ -507,7 +504,7 @@ Ratkaisu:
 4. **Muunnokset.** Amplitudi metreiksi: $A={{A}}\,\text{cm}={{A}}\cdot10^{-2}\,\text{m}$
 5. **Sijoitus.** $F={{k}}\,\text{N/m}\cdot{{A}}\cdot10^{-2}\,\text{m}$
 6. **Vastaus.** $F={{a}}\,\text{N}$. Kuvasta luettu arvo on kahden merkitsevän numeron tarkkuinen, joten vastauksessa on {{sn}} merkitsevää numeroa.
-7. **Järkevyys.** Jos jousi venyisi metrin, voima olisi newtoneina jousivakion lukuarvo. Amplitudi on vain muutama senttimetri, joten voima on paljon pienempi.
+7. **Järkevyys.** Jos jousi venyisi metrin, voima olisi newtoneina jousivakion $k$ lukuarvo. Amplitudi on vain muutama senttimetri, joten voima on paljon pienempi.
 
 **Esimerkki:** k = 26,0 N/m, A = 5,0 cm. **Vastaus: 1,3 N.** Virhearvot: huipusta-huippuun → 2,6, cm → 130.
 

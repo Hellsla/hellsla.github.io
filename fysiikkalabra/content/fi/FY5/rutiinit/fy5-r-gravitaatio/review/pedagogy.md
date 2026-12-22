@@ -1,12 +1,11 @@
-VERDICT: FAIL
-CONTENT-HASH: 345fb46f62f058cb
+VERDICT: PASS
+CONTENT-HASH: 36d99736fefd9915
 
 ## Blocking
-- Physically impossible situations: in 31 of 300 rows the centre distance is smaller than the sum of the lead spheres' radii (e.g. #0000: 101 kg and 0,500 kg at 15,0 cm; radii about 12,9 + 2,2 cm). A student cannot picture touching-through spheres. Add a constraint or raise the lower limit of r (about 25 cm clears 199 kg + 0,950 kg).
+- None.
 
 ## Polish
-- "Voima on hyvin pieni" is not a check of the number; an order-of-magnitude estimate would be.
-- en capture: the boxed formulas leave a lone "." on its own line (layout).
+- "The force is tiny" still does not check the number; give an order-of-magnitude estimate.
 
 ## Checked
-One skill (law of gravitation), feedback for missing square and cm, situation then question, conversions shown, three languages.
+Round 1 Blocking fixed: r is now 20,0–35,0 cm and the largest radii sum to about 18,8 cm, so the spheres never overlap. The boxed formulas no longer leave a lone full stop (en capture).

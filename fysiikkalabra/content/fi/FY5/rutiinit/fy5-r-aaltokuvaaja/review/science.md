@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 80ee98bbc5c4c10c
+CONTENT-HASH: 0cc5e8344a5571e0
 
 ## Blocking
 None.
 
 ## Polish
-- Step 7 checks only the units; a check of size (e.g. v is 1.5 times the number of f) would tell more.
+- Step 7 still checks only the units, not the size.
 
 ## Checked
-- Recomputed with own code from the task data: all 8 hand tests, all 600 rows (answer, 3 or 2 significant figures as stated) and every error value; no deviation.
-- Texts of all three languages: principle, formula, substitution, units, feedback.
-- Picture: crests at 0.5, 2.0 and 3.5 m, so λ = 1.5 m as in the template. Speeds 1.7–12 m/s and frequencies 1.3–8.0 Hz are possible for a rope.
-- `puolikas`, `jaettu`, `kerrottu` match their feedback; smallest gap between compared values 5.9 %.
+- Recomputed with own code from λ fixed per picture: all 24 hand tests, 1800 rows and every error value; no deviation. Smallest gap 5.9 %.
+- Pictures against the template: crests at 0.5, 2.0, 3.5 m (λ = 1.5 m); 0.5, 2.5 m (2.0 m); 0.5, 3.0 m (2.5 m). All crests lie on grid lines.
+- Speeds 1.7–20 m/s and frequencies 0.8–8 Hz are possible for a rope.
+- Split equations v = fλ, f = v/λ right in all three languages; `puolikas`, `jaettu`, `kerrottu` match their feedback.

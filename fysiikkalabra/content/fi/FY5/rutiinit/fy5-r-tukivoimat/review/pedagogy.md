@@ -1,12 +1,11 @@
-VERDICT: FAIL
-CONTENT-HASH: 52fe5037bd24373e
+VERDICT: PASS
+CONTENT-HASH: fd74322ab1e92fc8
 
 ## Blocking
-- en: The page uses the Finnish picture in every language (`scripts/rutiini_sivu.py`: one `kuva` for all), although an `.en.png` exists; the English page shows the Finnish label "lankku" (capture en).
+- None.
 
 ## Polish
-- Say in the text that the supports are on opposite sides of the centre of gravity (only the figure shows it).
 - r2 < r1 always, so N2 is always the larger; a student may learn the pattern instead of the torque condition.
 
 ## Checked
-One skill (torque condition), two symmetric variants, ranges, situation then question, feedback names the error without the answer, symbolic solution, fi/en/fi-easy, 360 px captures.
+Round 1 Blocking fixed: the picture is wordless (en capture). The text now says the supports are on opposite sides of the centre of gravity. Changed fi/en captures and texts, split formulas.

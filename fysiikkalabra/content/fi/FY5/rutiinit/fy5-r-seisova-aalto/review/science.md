@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 892d357abb005dc6
+CONTENT-HASH: 7798bb07ef290857
 
 ## Blocking
 None.
@@ -8,8 +8,7 @@ None.
 None.
 
 ## Checked
-- Recomputed with own code from the task data: all 8 hand tests, all 600 rows (answer, 3 or 2 significant figures as stated) and every error value; no deviation.
-- Texts of all three languages: principle, formula, substitution, units, feedback.
-- Pictures: two and three loops, nodes at both ends, L between the fixed ends; they match n = 2 and n = 3.
-- f = nv/(2L) derived from L = n·λ/2; 141–479 m/s and 0.30–1.00 m are ordinary string values.
-- `perustaajuus` (n = 1) and `lambda` (one loop taken as λ) give the values their feedback describes and are far apart.
+- Recomputed with own code: all 12 hand tests, 900 rows and every error value; no deviation. Smallest gap 50 %.
+- New variant `kupua4`: L = 4·λ/2, f = 2v/L, four times the fundamental; substitution and `lambda` error v/(L/4) right.
+- `kupua2` f = v/L and `kupua3` f = 3v/(2L) agree with the split equations in all three languages.
+- Pictures: two, three and four loops, nodes at both ends and between the loops, L between the fixed ends; each matches its variant.

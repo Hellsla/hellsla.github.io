@@ -1,12 +1,12 @@
-VERDICT: FAIL
-CONTENT-HASH: 8c244f29d3991180
+VERDICT: PASS
+CONTENT-HASH: 0058c6a8b0f1ab5c
 
 ## Blocking
-- [Major] -en.png, figure — label 'nyppylän huippu' (and 'notkon pohja' for the dip variant) on the English page. The .en.png file exists on disk but preview/en/FY5-rutiinit.html still references the Finnish PNG. Reference the .en picture on the English page, rebuild, recapture.
+- none
 
 ## Polish
-- [Minor] figure label — grey and much larger than body text at 360 px; reduce to body size in the dark text colour.
+- [Minor] dip picture — the wheels sit a few pixels below the road line — raise the car slightly.
+- [Minor] all languages, last sentence of a section ending in a formula ('paino mg') — the full stop is missing — end the paragraph with a period where it does not break the layout.
 
 ## Checked
-- fi (dip), en and fi-easy (hump) captures; rutiini-nyppyla-huippu.en.png; substitution wrap is readable.
-- Captures in scratchpad/rev/shots (360 px, solution open), taken 19:09; picture files under assets/pics/fy5 were regenerated at 19:11, after capture.
+- Delta review; 360 px captures with solution open (shots2): all 6 captures; zoom of both pictures. Old Blocking fixed: wordless pictures, no Finnish label on the English page.

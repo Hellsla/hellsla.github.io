@@ -1,14 +1,14 @@
-VERDICT: FAIL
-CONTENT-HASH: 8c244f29d3991180
+VERDICT: PASS
+CONTENT-HASH: 0058c6a8b0f1ab5c
 
 ## Blocking
-- **A.** fi, question of both variants: "Kuinka suuri on tien **auton** kohdistama tukivoima?" says that the car exerts the force. The asked force is the one the road exerts on the car: "tien **autoon** kohdistama tukivoima". The agent of the force is reversed; en and fi-easy are right.
+None.
 
 ## Polish
-- Picture `notko`: the dip is about as narrow as the car and the wheels are drawn into the road surface; the drawn radius is far below 30–90 m.
+- The drawn dip and hump are far tighter than the 30–90 m radii; the wheels sink into the road in the dip.
 
 ## Checked
-- Recomputed with own code from the task data: all 8 hand tests, all 600 rows (answer, 3 or 2 significant figures as stated) and every error value; no deviation.
-- Texts of all three languages: principle, formula, substitution, units, feedback.
-- N − mg = mv²/r in the dip, mg − N = mv²/r on the hump; directions right. v² ≤ 7r keeps N > 0 in every row. The subtraction still leaves three significant figures.
-- `etumerkki` and `vain-paino` match their feedback; smallest gap 6.7 %. t·m/s² = kN is right. Pictures show the named situation.
+- Round-1 Blocking fixed: "tien autoon kohdistama tukivoima" in both variants.
+- Recomputed with own code: all 8 hand tests, 600 rows and every error value; no deviation. Smallest gap 6.7 %.
+- Changed texts (fi, en, fi-easy): N − mg = mv²/r in the dip, mg − N = mv²/r on the hump; directions and reasonableness lines right.
+- New pictures without words show the named situations.

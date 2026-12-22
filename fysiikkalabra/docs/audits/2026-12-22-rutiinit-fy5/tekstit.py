@@ -17,7 +17,7 @@ def fill(text, row):
 out = ["# FY5:n rutiiniharjoitukset: hyväksyttävät suomenkieliset tekstit ja kuvat (työjono 103.5)", "",
        "Tekstit on poimittu sanasta sanaan tiedostoista `content/fi/FY5/rutiinit/`. `{{m}}`, `{{a}}` jne. ovat paikkoja, joihin sivu arpoo luvun (`{{a}}` on vastaus, `{{sn}}` merkitsevien numeroiden määrä). "
        "Englanninkieliset ja selkosuomen tekstit noudattavat näitä. Kunkin variantin lopussa on yksi esimerkkirivi vastauksineen; luvut ovat pohjan käsin laskettujen testien ensimmäinen rivi.", "",
-       "Ensimmäinen katselmointikierros on tehty ja sen estävät löydökset korjattu; katso [OPETTAJALLE.md](OPETTAJALLE.md).", "",
+       "Kaikki yhdeksän pohjaa ovat läpäisseet kolme katselmointia; katso [OPETTAJALLE.md](OPETTAJALLE.md).", "",
        "Tyypit 5 (satelliitti), 7 (jaksonaika) ja 8 (suurin nopeus) sekä tyyppien 4 ja 11 lisävariantit puuttuvat: ne odottavat generaattorin muutoksia."]
 for path in sorted((ROOT / "rutiinit/FY5").glob("*.json")):
     tpl = rutiini.load(path)

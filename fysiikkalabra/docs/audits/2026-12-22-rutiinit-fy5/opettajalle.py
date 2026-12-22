@@ -34,8 +34,7 @@ with sync_playwright() as pw:
 out = ["# FY5:n rutiinipohjat: opettajan hyväksyttävät (työjono 103.5)", "",
        "Yksi valmis esimerkkitehtävä jokaisesta pohjasta (ensimmäisen variantin ensimmäinen arvorivi). Kaikki tekstit sanatarkasti: [TEKSTIT.md](TEKSTIT.md). PR #1784; kuvia ja tekstejä ei ole vielä hyväksytty. "
        "Kaappauksessa sivu on arponut oman tehtävänsä, joten sen luvut voivat poiketa esimerkistä.", "",
-       "**Katselmoinnit.** Ensimmäinen kierros: fysiikka 4/9, pedagogiikka 3/9, ulkoasu 1/9 PASS. Estävät löydökset on korjattu, mutta korjauksia ei ole katselmoitu uudelleen. "
-       "Vain `fy5-r-ratanopeus` on katselmoitu (3/3 PASS) ja voi näkyä sivulla; muut kahdeksan jäävät pois sivulta, kunnes toinen kierros on tehty."]
+       "**Katselmoinnit.** Fysiikka, pedagogiikka ja ulkoasu: 9/9 PASS. Ensimmäisen kierroksen estävät löydökset korjattiin, ja toinen kierros hyväksyi kahdeksan korjattua pohjaa."]
 for i, name in enumerate(ORDER, 1):
     tid = f"fy5-r-{name}"
     tpl = rutiini.load(ROOT / "rutiinit/FY5" / f"{tid}.json")
@@ -54,10 +53,9 @@ for i, name in enumerate(ORDER, 1):
             f"Ratkaisu sivulla: [kaappaus 390 px](kaappaukset/{tid}-fi-390.png)"]
     if len(tpl["varianttia"]) > 1:
         out += ["", f"Variantteja: {len(tpl['varianttia'])}."]
-out += ["", "## Avoimet kysymykset", "",
-        "1. **Toinen katselmointikierros.** Ensimmäinen kierros käytti noin 370 000 tokenia, ja kohdan kova raja on 400 000. Suositus: anna lupa toiselle kierrokselle kahdeksalle korjatulle pohjalle (arvio noin 300 000 tokenia).",
-        "2. **Kuvien sanat.** Sivu näyttää saman kuvan kaikilla kielillä, joten lankun, nyppylän, notkon ja ultraäänikuvan sanat on jätetty pois. Suositus: hyväksy sanattomat kuvat.",
-        "3. **Aika-akseli millisekunteina.** Värähtelykuvaajan akseli on millisekunteina, jotta siinä ei ole desimaalipilkkua englanninkielisellä sivulla. Ratkaisu muuntaa ajan sekunneiksi. Suositus: hyväksy.",
-        "4. **Puuttuvat tyypit 5, 7 ja 8** sekä desibeli- ja planeettavariantit voidaan tehdä generaattorin luonnoksen (#1826) päälle. Suositus: omana työnään, kun #1826 on yhdistetty."]
+out += ["", "## Päätetty (B 644)", "",
+        "Sanattomat kuvat ja millisekunnit aika-akselilla hyväksytään, intensiteetin kartiokuva on poistettu ja tyypit 5, 7 ja 8 tehdään omana työnään #1826:n jälkeen.",
+        "", "## Avoin kysymys", "",
+        "Kuvaajakuvien vaihtoehtoinen teksti ei kerro lukemia, joten tehtävää ei voi ratkaista näkemättä kuvaa. Suositus: lisää lukemat vaihtoehtoiseen tekstiin omana pienenä muutoksena (vaatii värähtely- ja aaltokuvaajapohjan uuden katselmoinnin)."]
 (HERE / "OPETTAJALLE.md").write_text("\n".join(out) + "\n", encoding="utf-8")
 print("ok")

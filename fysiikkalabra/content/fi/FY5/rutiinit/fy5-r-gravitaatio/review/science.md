@@ -1,15 +1,14 @@
-VERDICT: FAIL
-CONTENT-HASH: 345fb46f62f058cb
+VERDICT: PASS
+CONTENT-HASH: 36d99736fefd9915
 
 ## Blocking
-- **A.** Impossible situations: the spheres are lead (11 340 kg/m³), and in 31 of 300 rows the sum of their radii exceeds the distance between the centres, so they would overlap. Example: 120 kg and 0.776 kg, radii 13.6 cm + 2.5 cm = 16.2 cm, r = 15.1 cm. Hand test 3 (199 kg, 0.950 kg, 15.0 cm; radii 18.8 cm in all) is impossible too. Fix: r from at least 19.0 cm (e.g. 20.0–35.0 cm) and a new test 3.
-- **A.** Solution step 6 (all languages): "Annetuissa arvoissa on 3 merkitsevää numeroa", but the same solution lists γ = 6.674·10⁻¹¹ (four figures) among the given values. Say "Epätarkimmassa annetussa arvossa on …", as the FY1 templates do.
+None.
 
 ## Polish
-- Step 5 gives newtons and step 6 nanonewtons; the change of unit is only in the bracket.
+None.
 
 ## Checked
-- Recomputed with own code from the task data: all 4 hand tests, all 300 rows (answer, 3 or 2 significant figures as stated) and every error value; no deviation.
-- Texts of all three languages: principle, formula, substitution, units, feedback.
-- γ, pN and nN prefixes, cm² conversion right. `ei-neliota` and `cm` are the slips their feedback names.
-- Radii computed from m = (4/3)πr³ρ for every row.
+- Round-1 Blocking 1 fixed: r is 20.0–35.0 cm. Radii computed for lead (11 340 kg/m³) in all 300 rows: no overlap; the largest pair (199 kg, 0.950 kg) needs 18.8 cm.
+- Round-1 Blocking 2 fixed: "Epätarkimmassa annetussa arvossa" in all three languages.
+- Recomputed with own code: all 4 hand tests (new: 315 nN and 169 nN), 300 rows and both error values; no deviation. Smallest gap 65 %.
+- Step 4 now names the change from newtons to nanonewtons; the split formula and γ with its unit are right.

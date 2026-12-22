@@ -1,13 +1,13 @@
-VERDICT: FAIL
-CONTENT-HASH: cbcf62bef6ca803b
+VERDICT: PASS
+CONTENT-HASH: 36db19e84447a3ce
 
 ## Blocking
-- en: The page uses the Finnish picture in every language (`scripts/rutiini_sivu.py`: one `kuva` for all), although an `.en.png` exists; the English graph keeps Finnish decimal commas (0,4; 0,8; 1,2) beside decimal points in the text.
-- fi and en, variant voima, reasonableness step: "jäykkyyteen nähden pienen voiman" / "a force that is small compared with the stiffness" compares a force (N) with a spring constant (N/m). Replace it with a real check (e.g. compare with the weight of a small object).
+- None.
 
 ## Polish
-- The picture is fixed (A = 4,0 cm, T = 0,80 s in every instance), so the graph is read only once; only k varies.
+- kuva_alt (fi, en, fi-easy) is the same for all three graphs and gives neither amplitude nor period, so a student who cannot see the graph cannot solve the task. State the crest values and times, without naming A or T.
 - massa check (stiffer spring, larger mass) does not test the obtained number.
+- 1,2 s graph: the solution's crest-to-crest reading falls between gridlines (300, 1500 ms); zero to zero is easier.
 
 ## Checked
-Graph needed to answer, answer not disclosed, legible at 360 px, feedback for peak-to-peak, cm, half period and pi.
+Round 1 Blocking fixed: the time axis is in ms with no decimals, and the voima reasonableness step now compares force with force. Three graphs (amplitudes 3, 4, 5 cm; periods 1,2, 0,8, 1,6 s) are legible at 360 px, needed to answer and match their solutions; the ms to s conversion is shown; fi, en, fi-easy.
