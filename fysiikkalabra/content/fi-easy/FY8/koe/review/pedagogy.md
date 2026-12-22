@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 72d14eb6f650520b
+CONTENT-HASH: 85a6877ac84f8ac0
 
 ## Blocking
 None.
@@ -19,3 +19,4 @@ None.
 - Solutions keep the full structure (Annettu · Kysytty · Periaate · Kaava · Muunnokset · Sijoitus · Vastaus · Järkevyys; word and graph forms). Symbols come before numbers. Yleisiä virheitä are real errors. Hyväksytään myös gives alternative methods.
 - Clear Finnish: short sentences, terms explained at first use (intensiteetti, pysäytysjännite, irrotustyö, kynnysjännite, nukleoni, plasma, ionisoida, annihiloituu), and the same physics and numbers as the approved Finnish exam, as far as the source shows. The figure ids are not judged: no captures exist for a translation.
 - Not checked: the figure bodies and the figures.py code.
+- Delta (B 536) from 72d14eb6f650520b; earlier checks stand. Short inline text only: wording consistent with rubric and solutions, no layout effect.

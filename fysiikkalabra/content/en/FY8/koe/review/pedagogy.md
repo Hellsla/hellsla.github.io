@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b2b13b9ecb30b69c
+CONTENT-HASH: bbf0ace453c1fda1
 
 ## Blocking
 None. The English text is a faithful translation of the approved Finnish exam. Any content change below belongs in the Finnish source first.
@@ -24,3 +24,4 @@ None. The English text is a faithful translation of the approved Finnish exam. A
 - Rubrics are specific, and alternative methods are accepted (least-squares slope, direct exponential fit, sqrt N alone).
 - Finnish pedagogy applies only to the source. Page captures do not exist for this translation.
 - Round 2 (B 524 corrections): k5 b answer now says exact level match, smallest 10.2 eV (old Polish 2 resolved). k6 d: e^(mu d) step fixed, 31.4 mm rounded up to 32 mm with a stated reason, rubric also accepts 31 mm; k6 e consistent with 32 mm. The diff touches only these parts; nothing else changed.
+- Delta (B 536) from b2b13b9ecb30b69c; earlier checks stand. Short inline text only: wording consistent with rubric and solutions, no layout effect.

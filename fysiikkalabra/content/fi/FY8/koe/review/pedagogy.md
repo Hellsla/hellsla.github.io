@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 516da8de4528adf2
+CONTENT-HASH: bc3681c226fddf8d
 
 ## Blocking
 None.
@@ -17,3 +17,4 @@ None.
 - Osa 2 and 3: any chosen pair meets a graph, an explanation, an uncertainty and a core model; tasks do not name the model (k3 a leaves the exponential choice, k6 b the linearisation); the first parts are accessible and end in evaluation.
 - Rubrics observable, solutions complete (graph reading shown), common mistakes real; natural Finnish, situation before question, units in LaTeX.
 - Delta (B 524) from 588cfd25965186aa; earlier checks stand. k6 d: e^{μd} row, 31,4 mm, "vähintään 32 mm, pyöristetään ylöspäin" and the criterion accepting 31 mm as a calculated value are consistent with each other and fair to a student answering 31 or 32; k6 e (32 mm) and k5 b Vastaus (absorption only at exact transition energies, smallest 10,2 eV) are clear and consistent.
+- Delta (B 536) from 516da8de4528adf2; earlier checks stand. Short inline text only: wording consistent with rubric and solutions, no layout effect.

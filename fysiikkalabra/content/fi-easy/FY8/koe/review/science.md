@@ -1,14 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 72d14eb6f650520b
+CONTENT-HASH: 85a6877ac84f8ac0
 
 ## Blocking
 None.
 
 ## Polish
+- k6 d, Hyväksytään myös: $30\,\text{mm}$ is right only as a value computed from the student's own $\mu$; as a plate it gives $1.17\,\text{mSv}$. Optionally add "kun se seuraa omasta $\mu$:n arvosta". The key ($29.5$–$33.3$) also takes $29.5$–$29.9$; in whole millimetres the two agree.
 - k5 b (C, fair simplification): "absorboi vain fotoneja, joiden energia on täsmälleen sama kuin kahden energiatason erotus" leaves out ionisation, which part c uses (a photon above the ionisation energy is also absorbed). It does not change the answer, because visible photons ($1{,}8$–$3{,}1\,\text{eV}$) can do neither. The Finnish original says the same.
-- k6 source note: the $1\,\text{mSv}$ limit is credited to säteilylaki 859/2018. From memory, not checked against the source: the number itself is set in the decree VNa 1034/2018. Chapter fy8-13 cites the act too, so any change belongs in both.
 
 ## Checked
+- **Delta (B 536) from 72d14eb6f650520b; earlier checks stand.** Recomputed from the table: $\mu = 0.1137\,\text{mm}^{-1}$, $d = 31.4\,\text{mm}$.
+  - k6 d, $30$–$33\,\text{mm}$: this is the spread that part c's accepted $\mu$ ($0.1137 \pm 5\,\%$) gives, $29.9$–$33.1\,\text{mm}$. With the best-fit $\mu$ the yearly dose is $1.17\,\text{mSv}$ at $30\,\text{mm}$ (over the limit), $0.94$ at $32$ and $0.84$ at $33$.
+  - k6 d equation detail: $(\dot{H}_0/9)e^{-\mu d}$ and the solved $d$ are right and match the solution.
+  - k7 e: the task now asks for the assumption that the rubric scores (1 p).
+  - k6 source note: the decree 1034/2018, 14 § (read on Finlex) sets $1\,\text{mSv}$ a year for the public and comparable workers.
+  - Hash 85a6877ac84f8ac0 at start and end.
 - Hash 72d14eb6f650520b at start and end.
 - Previous findings are fixed: k6 d now has $e^{\mu d} = \tfrac{\dot{H}_0/9}{\dot{H}}$; the answer is rounded up to $32\,\text{mm}$ and agrees in solution d, solution e and both rubrics; k2 d Periaate states the condition "yhtä paljon" and agrees with the Mallivastaus.
 - Dose recomputed: $1{,}05\,\text{mSv}$ a year at $31\,\text{mm}$, $0{,}94$ at $32\,\text{mm}$, $0{,}67$ at $35\,\text{mm}$.

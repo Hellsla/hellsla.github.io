@@ -545,7 +545,7 @@ Malli olettaa kapean, yhden energian säteilykimpun. Todellisessa säteilyssä o
 
 ### Hyväksytään myös
 - Kohdassa b nettopulssinopeus paksuuden funktiona (suoraan, ei logaritmia) ja siihen sovitettu eksponenttikäyrä (esimerkiksi taulukkolaskennalla). Silloin $\mu$ saadaan sovitteen eksponentista.
-- Kohdassa d tulos $29\text{–}33\,\text{mm}$.
+- Kohdassa d tulos $30\text{–}33\,\text{mm}$.
 - Kohdassa e epävarmuus pelkällä $\sqrt{N}$:llä ($\sqrt{870} \approx 29{,}5$ eli $3{,}4\,\%$ tai $3{,}7\,\%$ nettoon verrattuna) ansaitsee täydet pisteet, kun se on perusteltu.
 
 ## fy8-k7
