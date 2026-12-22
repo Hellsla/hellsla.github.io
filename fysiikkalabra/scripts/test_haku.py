@@ -97,6 +97,8 @@ check("typo: one swapped letter in a long word", top("paien") and top("paien")[0
 _row = next(r for r in IDX["r"] if r["t"] == "l" and r["n"].startswith("Paine"))
 check("paino is not paine (no match before the typo fallback)", haku._score(_row, haku.query_terms("paino", "fi"), {}, {}) == 0, "")
 check("rho by name is ρ, but only alone", haku.query_terms("rho", "fi") == [("ρ", "ρ")] and haku.query_terms("beta radiation", "en")[0][0] == "beta", (haku.query_terms("rho", "fi"), haku.query_terms("beta radiation", "en")))
+check("a capital first letter (a phone keyboard) finds the same", top("Paine") == top("paine") and top("Paineen Lämpö") == top("paineen lämpö") and top("PAINE") == top("paine"), (top("Paine"), top("PAINE")))
+check("a one-letter symbol keeps its case", haku.query_terms("F", "fi") == [("F", "F")], haku.query_terms("F", "fi"))
 check("nothing for nonsense", top("qqqqqq") == [], top("qqqqqq"))
 check("empty query", haku.search(IDX, "  ") == [] and haku.search(IDX, "ja") != None, "")
 

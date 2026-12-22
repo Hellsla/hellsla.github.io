@@ -370,7 +370,7 @@ def query_terms(q, lang):
     """[(raw word, stem)] of a query: Greek letters by name become the letter; a one-letter symbol keeps its case (F is not f);
     stop words go unless nothing else is left."""
     ws = re.findall(r"[^\W_]+", unicodedata.normalize("NFC", str(q)))
-    ws = [GREEK_NAMES.get(w.lower(), w) if len(ws) == 1 else w if len(w) == 1 else w.lower() for w in ws]   # "rho" alone is ρ; in "beta radiation" it is a word
+    ws = [GREEK_NAMES.get(w.lower(), w if len(w) == 1 else w.lower()) if len(ws) == 1 else w if len(w) == 1 else w.lower() for w in ws]   # "rho" alone is ρ; in "beta radiation" it is a word
     sw = STOP["en" if lang == "en" else "fi"]
     keep = [w for w in ws if w not in sw] or ws
     return [(w, w if len(w) == 1 else stem(w, lang)) for w in keep]
