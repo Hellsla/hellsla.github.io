@@ -2,8 +2,11 @@
 // plate in a vacuum tube. The light arrives as photons of energy E = hf = hc/λ; the photon rate in the picture is
 // 0,4 · Iv per second. One photon gives its whole energy to one electron: when E ≥ W (work function of the chosen
 // metal) the electron leaves the plate with kinetic energy at most E_k,max = E − W (each electron in the picture
-// gets a share 0,3–1 of it, the fastest E_k,max), otherwise nothing leaves, however bright the light. The panel on the
+// gets a random share 0–1 of it), otherwise nothing leaves, however bright the light. The panel on the
 // right (below on a phone) draws the energies to scale: the photon's hf beside the electron's W + E_k,max.
+// A retarding voltage U (0–4 V) between the plate (+) and the collector (−) slows the electrons. The electrons'
+// kinetic energies are spread evenly from 0 to E_k,max, so only those with E_k > eU reach the collector:
+// I = I_sat (1 − eU/E_k,max), I_sat = 20 nA at 100 % intensity (as in FY14), and I = 0 at U_s = E_k,max/e.
 // The speed select scales only the pace of the animation; every reading is a model value that does not depend on it.
 // Every canvas text goes through lab(), which pushes its ink box to simState.labels. p5.js 1.9 instance mode.
 new p5((p) => {
@@ -16,13 +19,14 @@ new p5((p) => {
   const WIDE = { H: 400, PX: 0, PY: 35, S: 1, ax: 432, base: 360, per: 40, A: 448, B: 498, bw: 30, lx: 534, axLab: 52, step: 1 };
   const NARROW = { H: 850, PX: 0, PY: 0, S: 1.5, ax: 170, base: 820, per: 40, A: 200, B: 300, bw: 60, lx: 372, axLab: 520, step: 2 };
   let G = WIDE, sk = 1, fh = 13, labels = [];
-  let slL, slI, selM, selSpeed, lL, lI, readout, acc = 0;
+  let slL, slI, slU, lU, selM, selSpeed, lL, lI, readout, acc = 0;
   let photons = [], electrons = [];
 
-  const params = () => ({ lam: Number(slL.value()), Iv: Number(slI.value()), m: selM.value() });
+  const params = () => ({ lam: Number(slL.value()), Iv: Number(slI.value()), m: selM.value(), U: Number(slU.value()) });
   const physics = (S) => {
     const EJ = h * c / (S.lam * 1e-9), E = EJ / e, W = WORK[S.m], emits = E >= W;
-    return { EJ, E, W, emits, Ek: emits ? E - W : 0, f: c / (S.lam * 1e-9), n: emits ? 0.4 * S.Iv : 0 };
+    const Ek = emits ? E - W : 0, I = Ek > 0 ? 20 * S.Iv / 100 * Math.max(0, 1 - S.U / Ek) : 0;   // nA
+    return { EJ, E, W, emits, Ek, f: c / (S.lam * 1e-9), n: emits ? 0.4 * S.Iv : 0, I, Us: Ek };
   };
 
   p.setup = () => {
@@ -31,6 +35,7 @@ new p5((p) => {
     readout = p.createDiv('').parent('sim-root').class('readout');
     const l1 = p.createElement('label').parent(controls); lL = p.createSpan('').parent(l1); slL = p.createSlider(200, 700, 405, 5).parent(l1);
     const l2 = p.createElement('label').parent(controls); lI = p.createSpan('').parent(l2); slI = p.createSlider(0, 100, 50, 10).parent(l2);
+    const lu = p.createElement('label').parent(controls); lU = p.createSpan('').parent(lu); slU = p.createSlider(0, 4, 0, 0.05).parent(lu);
     const l3 = p.createElement('label').parent(controls); p.createSpan(__('metalli')).parent(l3); selM = p.createSelect().parent(l3);
     for (const k of ['Na', 'Mg', 'Zn']) selM.option(__('m' + k), k);
     selM.selected('Na');
@@ -41,8 +46,8 @@ new p5((p) => {
     for (const el of [slL, slI, selM]) el.elt.addEventListener('input', clear);
     // adapter for guided investigations (sim-embed.js): the page may set, lock and reset these parameters
     if (window.defineSimAdapter) window.defineSimAdapter({
-      params: { lambda: { input: slL.elt, unit: 'nm' }, I: { input: slI.elt, unit: '%' }, metal: { input: selM.elt, unit: '' } },
-      reset: () => { slL.value(405); slI.value(50); selM.selected('Na'); clear(); },
+      params: { lambda: { input: slL.elt, unit: 'nm' }, I: { input: slI.elt, unit: '%' }, U: { input: slU.elt, unit: 'V' }, metal: { input: selM.elt, unit: '' } },
+      reset: () => { slL.value(405); slI.value(50); slU.value(0); selM.selected('Na'); clear(); },
       step: () => p.redraw(), pause: () => p.noLoop(), resume: () => p.loop(),
     });
   };
@@ -53,9 +58,11 @@ new p5((p) => {
     lL.html(__('aallonpituus', { l: String(S.lam) }));
     lI.html(__('intensiteetti', { I: String(S.Iv) }));
     const ek = F.emits ? __('ek', { Ek: tx(F.Ek, 2) }) : __('eiirtoa');
-    readout.html(__('lukemat', { f: sci(F.f), E: tx(F.E, 2), EJ: sci(F.EJ), W: tx(F.W, 2), ek: ek, n: String(Math.round(F.n)) }));
+    lU.html(__('jannite', { u: tx(S.U, 2) }));
+    readout.html(__('lukemat', { f: sci(F.f), E: tx(F.E, 2), EJ: sci(F.EJ), W: tx(F.W, 2), ek: ek, n: String(Math.round(F.n)) })
+      + '<br>' + __('virta', { I: tx(F.I, 1) }) + (F.emits ? '<br>' + __('pysaytys', { us: tx(F.Us, 2) }) : ''));
     window.simState = { lambda: S.lam, I: S.Iv, metal: S.m, W: F.W, f: F.f, E: F.E, EJ: F.EJ, Ek: F.Ek, n: F.n,
-                        emits: F.emits ? 1 : 0, photons: photons.length, electrons: electrons.length, labels: null };
+                        emits: F.emits ? 1 : 0, U: S.U, current: F.I, Us: F.Us, photons: photons.length, electrons: electrons.length, labels: null };
     const cw = document.getElementById('sim-root').clientWidth || 600;
     const narrow = cw < 500, k = Math.max(1, 600 / cw);
     sk = narrow ? k : 1;
@@ -87,13 +94,20 @@ new p5((p) => {
       const L = Math.hypot(FACE - ph.x0, ph.ty - ph.y0);
       ph.s += 230 * dt / L;
       if (ph.s >= 1 && F.emits) {
-        const ek = F.Ek * (0.3 + 0.7 * Math.random()), a = (Math.random() - 0.5) * 0.7, v = 40 + 150 * Math.sqrt(ek);
-        electrons.push({ x: FACE + 4, y: ph.ty, vx: v * Math.cos(a), vy: v * Math.sin(a) });
+        const ek = F.Ek * Math.random(), a = (Math.random() - 0.5) * 0.7, v = 40 + 150 * Math.sqrt(ek);
+        electrons.push({ x: FACE + 4, y: ph.ty, vx: v * Math.cos(a), vy: v * Math.sin(a), ek, back: false });
       }
     }
     photons = photons.filter((ph) => ph.s < 1);
-    for (const el of electrons) { el.x += el.vx * dt; el.y += el.vy * dt; }
-    electrons = electrons.filter((el) => el.x < 356 && el.y > 76 && el.y < 296);
+    for (const el of electrons) {
+      if (S.U > 0) {   // the retarding field takes eU evenly over the gap; an electron out of energy turns back
+        const left = el.ek - S.U * (el.x - FACE) / (356 - FACE), v = 40 + 150 * Math.sqrt(Math.max(0, left));
+        if (left <= 0) el.back = true;
+        el.vx = el.back ? -v : v * Math.cos(Math.atan2(el.vy, Math.abs(el.vx)));
+      }
+      el.x += el.vx * dt; el.y += el.vy * dt;
+    }
+    electrons = electrons.filter((el) => el.x < 356 && el.x > FACE && el.y > 76 && el.y < 296);
   }
 
   function lightColour(lam) {   // the colour of the light (approximate); ultraviolet as violet
@@ -174,6 +188,7 @@ new p5((p) => {
       eg.addColorStop(0, rgb(lite(BLUE, 0.6))); eg.addColorStop(0.55, rgb(BLUE)); eg.addColorStop(1, rgb(dark(BLUE, 0.25)));
       cv.fillStyle = eg; cv.strokeStyle = 'rgb(255,255,255)'; cv.lineWidth = 1.2 * sk; cv.beginPath(); cv.arc(ex, ey, r, 0, 2 * Math.PI); cv.fill(); cv.stroke(); cv.restore();
     }
+    if (S.U > 0) { lab('$+$', X(69), Y(104), 'c', INKC); lab('$-$', X(363), Y(104), 'c', INKC); }   // retarding: plate +, collector −
     lab('$\\lambda = ' + S.lam + '\\,\\text{nm}$', X(240), Y(28) + 0.36 * fh, 'l', INKC);
     lab('$hf$', X(118), Y(84) + 0.36 * fh, 'r', col);
     if (F.emits && S.Iv > 0) lab('$e^-$', X(88), Y(288) + 0.36 * fh, 'l', BLUE);
