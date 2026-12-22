@@ -64,7 +64,7 @@ Valitsimen jälkeen kaikilla ioneilla on sama nopeus, joten radan säde on suora
 
 *Energian vaihdellessa.* Boori-10-ioni kulkee valitsimen läpi, jos sen nopeus on sama kuin boori-11-ionien eli $7{,}25 \cdot 10^{5}\,\text{m/s}$.
 
-Silloin sen liike-energia on $\tfrac{1}{2} m_{10} v^2$, kun boori-11-ionin on $\tfrac{1}{2} m_{11} v^2$, eli suhde on $m_{10} : m_{11} = 1{,}6627 : 1{,}8281 \approx 0{,}91$. Boori-10-ioni, jonka liike-energia on noin $9\,\%$ täyttä pienempi, pääsee siis suoraan läpi. Kun energia vaihtelee jopa $10\,\%$, tällaisia ioneja on varmasti.
+Silloin sen liike-energia on $\tfrac{1}{2} m_{10} v^2$, kun boori-11-ionin on $\tfrac{1}{2} m_{11} v^2$, eli suhde on $m_{10} : m_{11} = 1{,}6627 : 1{,}8281$ $\approx 0{,}91$. Boori-10-ioni, jonka liike-energia on noin $9\,\%$ täyttä pienempi, pääsee siis suoraan läpi. Kun energia vaihtelee jopa $10\,\%$, tällaisia ioneja on varmasti.
 
 *Johtopäätös.* Ehdotus ei käy. Valitsin valitsee nopeuden, ei massaa, ja energian vaihdellessa sen läpi pääsee myös boori-10-ioneja. Vasta analysointimagneetti erottaa samalla nopeudella kulkevat ionit massan mukaan, koska radan säde on silloin suoraan verrannollinen massaan.
 
@@ -190,7 +190,7 @@ $\approx 5{,}2\,\text{MW}$.
 **Periaate:** Häviöteho on $P_\text{h} = RI^2$. Kun jännite on $20\,\text{kV}$, virta on aina $300\,\text{A}$, joten ainoa keino pienentää häviötä on pienentää resistanssia. Resistanssi on kääntäen verrannollinen poikkipinta-alaan, ja johtimien massa on suoraan verrannollinen niiden tilavuuteen.
 **Mallivastaus:** *Tarvittava paksuus.* Jotta häviö olisi sama kuin $110\,\text{kV}$:n johdossa, resistanssin on oltava $846\,\text{kW} : 28{,}0\,\text{kW} \approx 30$ kertaa pienempi. Poikkipinta-alan on siis oltava $30{,}25 \cdot 150\,\text{mm}^2 \approx 4500\,\text{mm}^2$. Umpinaisen pyöreän johtimen halkaisija olisi $2\sqrt{4{,}5 \cdot 10^{-3}\,\text{m}^2 : \pi} \approx 7{,}6\,\text{cm}$.
 
-*Alumiinin määrä.* Nykyisten johtimien massa on $2700\,\text{kg/m}^3 \cdot 5{,}0 \cdot 10^{4}\,\text{m} \cdot 150 \cdot 10^{-6}\,\text{m}^2 \approx 20\,\text{t}$. Paksujen johtimien massa olisi $30$-kertainen, noin $610\,\text{t}$. Pylväiden pitäisi kantaa tämä kaikki.
+*Alumiinin määrä.* Nykyisten johtimien massa on $2700\,\text{kg/m}^3 \cdot 5{,}0 \cdot 10^{4}\,\text{m}$ $\cdot 150 \cdot 10^{-6}\,\text{m}^2 \approx 20\,\text{t}$. Paksujen johtimien massa olisi $30$-kertainen, noin $610\,\text{t}$. Pylväiden pitäisi kantaa tämä kaikki.
 
 *Miksi jännite kannattaa nostaa.* Jännitteen nostaminen pienentää virtaa samassa suhteessa, ja häviö riippuu virran neliöstä: $5{,}5$-kertainen jännite pienentää häviön noin $30$:nteen osaan. Paksumpi johdin pienentää häviötä vain samassa suhteessa kuin poikkipinta-ala kasvaa, joten saman tuloksen saamiseksi johdinta on paksunnettava $30$-kertaisesti.
 
@@ -225,7 +225,7 @@ Näin suuri virta on mahdollinen vain lähellä sähköasemaa, jossa johdon resi
 - a-kohdan voi laskea suoraan kaavalla $P_\text{h} = \dfrac{R P^2}{U^2}$, ja b-kohdan a-kohdan tuloksesta suhteella $P_\text{h,110} = P_\text{h,20} \cdot (20 : 110)^2$.
 - c-kohdassa voi verrata jännitehäviötä suoraan sallittuun poikkeamaan $0{,}10 \cdot 20\,\text{kV} = 2{,}0\,\text{kV}$.
 - d-kohdassa riittää arvio, joka perustuu siihen, että poikkipinta-alan ja massan on oltava noin $30$-kertaiset.
-- e-kohdan oikosulkuvoiman voi laskea normaalikäytön voimasta virtojen suhteen neliöllä: $0{,}012\,\text{N/m} \cdot (8000 : 300)^2 \approx 8{,}5\,\text{N/m}$.
+- e-kohdan oikosulkuvoiman voi laskea normaalikäytön voimasta virtojen suhteen neliöllä: $0{,}012\,\text{N/m} \cdot (8000 : 300)^2$ $\approx 8{,}5\,\text{N/m}$.
 
 ### Yleisiä virheitä
 - Johdon pituudeksi otetaan $25\,\text{km}$, vaikka virtapiirissä on kaksi johdinta, jolloin resistanssi ja häviöt ovat puolet liian pienet.
