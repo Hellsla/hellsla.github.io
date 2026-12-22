@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 9fe54dfb6e00d3d6
+CONTENT-HASH: 242a25d3bed560db
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] Round 1 polish items remain optional; none blocks.
+- [Minor] Shared page generator, not this template: the boxed formula splits sentences in "Annettu ja kysytty" and "Järkevyys", leaving a line that starts with "." — keep the punctuation with the formula in the generator.
 
 ## Checked
-- Round 2 delta: packet regenerated; earlier Blocking items verified fixed in fi, en and fi-easy (hydrostaattinen: tank bottom depth wording; tilanyhtalo: syringe context replaced and "ainemäärän" corrected; kaasulaki-vakio: balloon ratio 1.08-1.2, syringe contexts replaced by pumppu/astia, conversion step reworded). Changed ranges give realistic contexts; no new defects found in the changed text.
+- Round 3: the six new 360 px captures (fi, en, fi-easy; ty-p and ty-v, solution open), substitution step at readable size.
+- The three-row numerator is complete in all six, with margin, and reads as one product over one fraction bar, including the four-digit 0,0100 mol.
+- Previous findings still hold; the earlier round 3 clipping is fixed.
