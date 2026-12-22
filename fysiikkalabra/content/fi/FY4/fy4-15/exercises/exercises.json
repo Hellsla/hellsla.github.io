@@ -294,7 +294,7 @@
       "mistakes": [
         {"value": 2.37, "feedback": "Tämä on kuutiomallin antama suhde. Ensin kysyttiin kuvaajasta luettujen tehojen suhdetta."},
         {"value": 1.333, "feedback": "Tämä on tuulennopeuksien suhde. Lue kuvaajasta tehot ja vertaa niitä."},
-        {"value": 0.6213, "feedback": "Kysyttiin, kuinka monta kertaa suuremmaksi teho kasvaa. Kumpi teho jaetaan kummalla?"},
+        {"value": 0.6213, "feedback": "Kysyttiin, kuinka moninkertaiseksi teho kasvaa. Vertaa tehoja suoraan toisiinsa, älä niiden erotusta. Kun teho kasvaa, suhteen pitää olla suurempi kuin 1."},
         {"value": 620, "feedback": "Laskit erotuksen. Kysyttiin, kuinka monta kertaa suuremmaksi teho kasvaa."}
       ]
     },

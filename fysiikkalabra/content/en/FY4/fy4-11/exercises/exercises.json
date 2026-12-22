@@ -304,7 +304,7 @@
     {"value": 25, "feedback": "You calculated only the braking distance. The car also travels before braking starts."},
     {"value": 20, "feedback": "You calculated only the reaction distance. The car also moves while it is braking."},
     {"value": 70, "feedback": "You multiplied the initial speed by the whole time. The speed decreases during braking."},
-    {"value": 35, "feedback": "You treated the whole area as a triangle. At the start of the graph the speed is constant. Split the area into two parts."}
+    {"value": 35, "feedback": "You calculated as if the speed decreased steadily the whole time. At the start of the graph the speed is constant. Split the area into two parts."}
    ]
   },
   {

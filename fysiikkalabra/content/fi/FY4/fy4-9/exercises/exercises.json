@@ -387,7 +387,7 @@
    "mistakes": [
     {"value": 2, "feedback": "Impulssi antaa nopeuden muutoksen. Pulkka liikkui jo ennen työntöä."},
     {"value": 3.5, "feedback": "Laskit alueen suorakulmiona. Voima kasvaa ja pienenee alussa ja lopussa, joten osa suorakulmiosta ei ole kuvaajan alla."},
-    {"value": 2.25, "feedback": "Laskit alueen kolmiona. Kuvaajassa voima pysyy välillä vakiona. Mikä muoto alue on?"},
+    {"value": 2.25, "feedback": "Impulssisi on puolet suurimman voiman ja koko ajan tulosta. Se sopii vain kolmion muotoiseen kuvaajaan. Tässä voima pysyy välillä vakiona. Mikä muoto alue on?"},
     {"value": 2.5, "feedback": "Tarkista kaksi asiaa. Impulssi on koko kuvaajan alle jäävä pinta-ala, myös nousevan ja laskevan osan alta. Lisäksi pulkka liikkui jo ennen työntöä."},
     {"value": 48, "feedback": "Tämä on impulssi. Kysyttiin nopeutta: miten impulssi muuttaa liikemäärää?"}
    ]

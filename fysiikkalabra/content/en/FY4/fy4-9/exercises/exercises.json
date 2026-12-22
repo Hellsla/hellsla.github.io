@@ -387,7 +387,7 @@
    "mistakes": [
     {"value": 2, "feedback": "The impulse gives the change in velocity. The sled was already moving before the push."},
     {"value": 3.5, "feedback": "You treated the area as a rectangle. The force rises and falls at the start and end, so part of that rectangle is not under the graph."},
-    {"value": 2.25, "feedback": "You treated the area as a triangle. The force stays constant for a while. What shape is the area?"},
+    {"value": 2.25, "feedback": "Your impulse is half of the maximum force times the whole time. That works only for a triangular graph. Here the force stays constant for a while. What shape is the area?"},
     {"value": 2.5, "feedback": "Check two things. The impulse is the whole area under the graph, including under the rising and falling parts. Also, the sled was already moving before the push."},
     {"value": 48, "feedback": "This is the impulse. The question asks for a speed: how does the impulse change the momentum?"}
    ]

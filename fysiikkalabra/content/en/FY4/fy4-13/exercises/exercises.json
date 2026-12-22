@@ -444,7 +444,7 @@
       "figure": "fy4-13/karry-vt-points",
       "fbd": "equations",
       "mistakes": [
-        {"value": 1.509, "feedback": "Check whether your result also includes the mass of the hanging weight. The question asks for the cart alone. Write a separate equation of motion for the cart and for the weight."},
+        {"value": 1.509, "feedback": "Check whether your result also includes the mass of the hanging weight. The question asks for the cart alone. Write a separate equation of motion for the cart and for the hanging weight."},
         {"value": 1.809, "feedback": "Check the signs in the equation of motion of the hanging weight. Which force is larger while it accelerates downwards?"}
       ]
     }
