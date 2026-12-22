@@ -172,7 +172,7 @@ Se on suurin, kun kampi on vaakasuorassa ($r = d$), ja nolla, kun kampi on pysty
 **Muunnokset:** Voima on newtoneina ja etäisyys metreinä, joten muunnoksia ei tarvita.
 **Sijoitus:** $M = 500\,\text{N}\cdot 0{,}175\,\text{m}\cdot\cos 45^\circ = 87{,}5\,\text{Nm}\cdot 0{,}7071 = 61{,}87\,\text{Nm}$
 **Vastaus:** $61{,}9\,\text{Nm}$, kolme merkitsevää numeroa kuten etäisyydessä $0{,}175\,\text{m}$. Momentti on suurin, $87{,}5\,\text{Nm}$, kun kampi on vaakasuorassa eteenpäin, ja nolla, kun kampi osoittaa suoraan alas tai ylös.
-**Järkevyys:** Tulos on vaakasuoran kammen momentin $87{,}5\,\text{Nm}$ ja nollan välissä, kuten pitää. Kaavalla $r = d\sin\alpha$ saadaan sama: voiman ja kammen jatkeen välinen kulma on $45^\circ$, ja $\sin 45^\circ = \cos 45^\circ$. Siksi pyöräilijä painaa poljinta voimakkaimmin kammen ollessa edessä vaakasuorassa eli ajosuuntaan osoittaessaan.
+**Järkevyys:** Tulos on vaakasuoran kammen momentin $87{,}5\,\text{Nm}$ ja nollan välissä, kuten pitää. Kaavalla $r = d\sin\alpha$ saadaan sama: voiman ja kammen jatkeen välinen kulma on $45^\circ$, ja $\sin 45^\circ = \cos 45^\circ$. Siksi sama pystysuora voima antaa suurimman momentin, kun kampi on edessä vaakasuorassa eli osoittaa ajosuuntaan.
 
 ## fy5-1-L3-02
 **Annettu:** aikuisen voima $F_1 = 50\,\text{N}$ ja varsi $r_1 = 0{,}40\,\text{m}$, lapsen voima $F_2 = 20\,\text{N}$; molemmat työntävät kohtisuoraan porttia vastaan

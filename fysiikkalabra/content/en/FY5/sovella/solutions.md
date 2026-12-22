@@ -87,7 +87,7 @@ In the model picture the angle of the cable has been drawn much larger than in t
 
 *The operator's explanation.* There is no real centrifugal force: no body pulls the load outwards, and there is no outward force in the free-body diagram. When the jib starts to turn, the load tends to continue straight ahead because of its inertia. That is why it stays on the outer edge of the circle and the cable tilts, until the horizontal component of the tension is enough to turn the motion of the load onto a circular path.
 
-So the load is not thrown outwards but lags behind its straight path only by as much as the cable needs to pull it towards the centre.
+So the load is not thrown outwards. It tends to continue straight on and departs from the circular path of the trolley only as much as the cable needs to be able to turn it.
 
 ### e)
 **Given:** the radius $r = 21\,\text{m}$ of part a, period $T = 90\,\text{s}$, cable length $15\,\text{m}$ and $g = 9.81\,\text{m/s}^2$

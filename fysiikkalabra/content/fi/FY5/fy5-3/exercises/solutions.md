@@ -295,8 +295,8 @@ Koska $v = 2\pi r f$, samalla ratanopeudella pyörimistaajuuden täytyy pienenty
 **Kysytty:** Maan ratanopeus $v$ yksikössä $\text{km/s}$
 **Periaate:** Rata oletetaan ympyräksi, jonka säde on $r$, ja Maa kulkee sitä pitkin tasaisesti. Ratanopeus on siis ympyrän kehä jaettuna kierrosajalla.
 **Kaava:** $v = \dfrac{2\pi r}{T}$
-**Muunnokset:** $T = 365\cdot 24\cdot 3600\,\text{s} = 3{,}15\cdot 10^{7}\,\text{s}$. Etäisyys voidaan jättää kilometreiksi, koska vastaus halutaan yksikössä $\text{km/s}$.
-**Sijoitus:** $v = \dfrac{2\pi\cdot 150\cdot 10^{6}\,\text{km}}{3{,}15\cdot 10^{7}\,\text{s}} = 29{,}89\,\text{km/s}$
+**Muunnokset:** $T = 365\cdot 24\cdot 3600\,\text{s} = 3{,}1536\cdot 10^{7}\,\text{s}$. Etäisyys voidaan jättää kilometreiksi, koska vastaus halutaan yksikössä $\text{km/s}$.
+**Sijoitus:** $v = \dfrac{2\pi\cdot 150\cdot 10^{6}\,\text{km}}{3{,}1536\cdot 10^{7}\,\text{s}} = 29{,}89\,\text{km/s}$
 **Vastaus:** $29{,}9\,\text{km/s}$, kolme merkitsevää numeroa kuten lähtötiedoissa. Eri taulukoiden arvot poikkeavat hieman, ja vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
 **Järkevyys:** Maa kulkee vuodessa noin $940\cdot 10^{6}\,\text{km}$. Se on $30\,\text{km}$ joka sekunti, noin sata kertaa lentokoneen nopeus, ja juuri tämän suuruiseksi Maan ratanopeus tunnetaan.
 
