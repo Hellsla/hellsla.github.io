@@ -31,11 +31,12 @@ Luvut ilman `fy`-etuliitettä. "Näkyy" = luku, jonka lopussa rivi olisi (luvuis
 | A17 | 2022-03 t6 6.7 | 5-10, 5-11 | 5-10 | **5-11 → 5-10** | taittuminen ei ole fy5-11:n sisältöä (koonnin otanta vahvisti) |
 | A18 | 2023-03 t11 11.3 | 5-5, 5-6 | 5-5 | **5-6 → 5-5** | pelkät gravitaatiovoimat |
 | A19 | 2025-09 t9 9.3 | 5-13, 5-14 | 5-10, 5-13 | **5-14 → 5-13** | seisova aalto |
-| A20 | 2018-09 t10 10.1 | 5-4, 5-5, 5-6 | 5-3, 5-6 | 5-6 | sivuluku lisää |
-| A21 | 2018-09 t10 10.2 | 5-4, 5-5, 5-6 | 5-3, 5-6 | 5-6 | sivuluku lisää |
-| A22 | 2020-09 t10 10.5 | 7-1 | 7-1, 7-6 | **7-1 → 7-6** | selitys nojaa renkaan induktioon |
-| A23 | 2022-09 t6 6.2 | 7-5 | 7-5, 7-7 | **7-5 → 7-7** | sama asetelma kuin kohdassa 6.1 |
-| A24 | 2024-03 t7 7.1 | 7-6 | 7-5, 7-6 | 7-6 | pyörrevirrat syntyvät vuon muutoksesta |
+| A20 | 2023-03 t9 9.2 | 8-4, 8-12 | 8-4 | **8-12 → 8-4** | ratkeaa annetulla sirontakaavalla ja energian säilymisellä; fy8-12:ta ei tarvita (FY8:n kokonaisluenta) |
+| A21 | 2018-09 t10 10.1 | 5-4, 5-5, 5-6 | 5-3, 5-6 | 5-6 | sivuluku lisää |
+| A22 | 2018-09 t10 10.2 | 5-4, 5-5, 5-6 | 5-3, 5-6 | 5-6 | sivuluku lisää |
+| A23 | 2020-09 t10 10.5 | 7-1 | 7-1, 7-6 | **7-1 → 7-6** | selitys nojaa renkaan induktioon |
+| A24 | 2022-09 t6 6.2 | 7-5 | 7-5, 7-7 | **7-5 → 7-7** | sama asetelma kuin kohdassa 6.1 |
+| A25 | 2024-03 t7 7.1 | 7-6 | 7-5, 7-6 | 7-6 | pyörrevirrat syntyvät vuon muutoksesta |
 
 ### B. Suositus lisää rivin (vain toinen lukija otti)
 
@@ -78,6 +79,8 @@ Pelkkä pääluku eroaa (ei näy sivulla): 2019-09 t2 2.2 → 3-10; 2021-09 t9 9
 |---|---|---|---|
 | D1 | Väitetehtävä, jonka väitteitä YTL:n sivulla ei näy; aiheet ovat sisällöttömiä | 2025-03 t7 7.1, 7.2 | älä merkitse tarkistetuksi (jää luonnos) |
 | D2 | Pisteytysohjeesta ei näe koejärjestelyn muutoksia; aiheet ovat lähes toistensa kopioita | 2020-03 t4 4.2–4.6 | tarkista vain 4.1; 4.2–4.6 jäävät luonnos |
+
+FY8:n kokonaisluenta: kaikkien 17 kerran tehtävät 2–11 (170 tehtävää) luettiin toiseen kertaan kokonaan YTL:n sivutekstistä, ilman kuvia ja aineistoja. Puuttuvia FY8-rivejä ei löytynyt; yksi korjausehdotus on taulukossa A (2023-03 t9 9.2).
 
 ## (b) Uudet aihetekstit luvuittain
 

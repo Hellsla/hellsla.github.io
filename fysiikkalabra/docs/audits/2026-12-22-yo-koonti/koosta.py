@@ -47,6 +47,7 @@ MUUTOS = [
     ("A", "2022-03-30-t6-6.7", {5}, "5-10", "taittuminen ei ole fy5-11:n sisältöä (koonnin otanta vahvisti)"),
     ("A", "2023-03-24-t11-11.3", {5}, "5-5", "pelkät gravitaatiovoimat"),
     ("A", "2025-09-17-t9-9.3", {5}, "5-10 5-13", "seisova aalto"),
+    ("A", "2023-03-24-t9-9.2", {8}, "8-4", "ratkeaa annetulla sirontakaavalla ja energian säilymisellä; fy8-12:ta ei tarvita (FY8:n kokonaisluenta)"),
     ("A", "2018-09-28-t10-10.1", {5}, "5-6 5-3", "sivuluku lisää"),
     ("A", "2018-09-28-t10-10.2", {5}, "5-6 5-3", "sivuluku lisää"),
     ("A", "2020-09-29-t10-10.5", {7}, "7-1 7-6", "selitys nojaa renkaan induktioon"),
