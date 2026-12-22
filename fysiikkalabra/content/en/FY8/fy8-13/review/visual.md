@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: a428fc6abaefe6a4
+CONTENT-HASH: 5d7c13396d5778dd
+SCOPE: delta numbers,teacher-figure from a428fc6abaefe6a4 base 9a71a93
 
 ## Blocking
 (none)
@@ -14,3 +15,4 @@ CONTENT-HASH: a428fc6abaefe6a4
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+- Delta (B 536) from a428fc6abaefe6a4; earlier checks stand. Dose-limit source now Government Decree 1034/2018, sections 13 and 14: one inline citation, no layout effect.
