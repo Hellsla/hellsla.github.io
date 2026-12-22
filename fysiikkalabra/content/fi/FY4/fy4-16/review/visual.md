@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: fbde69362b709559
+CONTENT-HASH: 0a3503de670a3566
 
 ## Blocking
 
 ## Polish
-- [Minor] inquiry.json Esimerkki 3 — ratkaisun kaksi voimakuviota ja Sijoitus-rivit eivät olleet avattuna kaappauksissa; tarkistettu vain lähdeteksti (aligned-lohko jaettu rivinvaihdoin, yksiköt LaTeXina). Katso ne vielä kerran avattuna 360 px:ssä.
+- [Minor] inquiry.json hissi-data, Vastaus — ”koska tulos on erotus” on oppilaalle niukka perustelu. Ehdotus: ”koska erotuksen tarkkuus määräytyy desimaalien mukaan”. For science: tarkista perustelun muoto.
 
 ## Checked
-- delta: fy4-16-top-390 (uusi hero), fy4-16-intro-1280, fy4-16-fig-4-390 (kolme tilannetta, voimakuviot), fy4-16-stage-sovella-390-3 (Esimerkki 3 uusi teksti, luvut ja yksiköt LaTeXina, ei ylivuotoa).
-- kitkatyo- ja kolme-kuvat ovat opettajan hyväksymiä kuvia; kolme-kuva avattu (fig-4), kitkatyo vain lähteestä (aria-label).
-- Hero: rauhallinen litteä tyyli, aihe keskikolmanneksessa, ei tekstiä.
+- Delta: vain hissi-datan ratkaisun Vastaus-rivi muuttui. Valmiissa kaappauksissa ratkaisu ei ole avattuna, joten avasin sen itse 390 px:ssä preview-sivulta (?ratkaisut=1, scratchpad vis/sol.png): vastauslaatikko, perustelu, Sijoitus-rivit, voimakuvio ja Järkevyys näkyvät ehjinä, ei leikkautumista.
+- fy4-16-stage-sovella-390-2 ja -3 (ympäröivä sivu, taitto ennallaan).
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4
