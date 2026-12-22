@@ -33,7 +33,7 @@
      "alue": {
       "T": [
        "2501",
-       "11999"
+       "9999"
       ]
      }
     }
@@ -79,7 +79,7 @@
      "id": "tahti",
      "alue": {
       "lam": [
-       "251.0",
+       "290.0",
        "999.9"
       ]
      }
@@ -211,10 +211,10 @@
   {
    "variantti": "aallonpituus",
    "syote": {
-    "T": "11999",
+    "T": "9997",
     "b": "0.002898"
    },
-   "vastaus": "241.5"
+   "vastaus": "289.9"
   },
   {
    "variantti": "aallonpituus",
@@ -251,10 +251,10 @@
   {
    "variantti": "lampotila",
    "syote": {
-    "lam": "251.3",
+    "lam": "290.0",
     "b": "0.002898"
    },
-   "vastaus": "11530"
+   "vastaus": "9993"
   },
   {
    "variantti": "lampotila",
