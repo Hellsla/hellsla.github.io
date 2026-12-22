@@ -18,7 +18,7 @@
     "**Vastaus.** $s={{a}}\\,\\text{m}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Kiihtyvä kappale ehtii pidemmälle kuin kappale, jonka nopeus ei muutu. Siksi tuloksen pitää olla suurempi kuin $v_0t$."
    ],
-   "kuva_alt": "Piirros (t, v)-koordinaatistossa: nopeus kasvaa tasaisesti arvosta v₀ arvoon v. Viivan alla on suorakulmio v₀t ja kolmio ½at·t."
+   "kuva_alt": "Piirros (t, v)-koordinaatistossa: nopeus kasvaa tasaisesti arvosta v₀ arvoon v ajassa t. Viivan alla oleva alue on väritetty."
   },
   "levosta": {
    "tilanne": {

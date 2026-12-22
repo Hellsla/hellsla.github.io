@@ -10,7 +10,7 @@
     "kumipallo": "Kumipallon massa on ${{m}}\\,\\text{kg}$. Se osuu seinään vaakasuunnassa nopeudella ${{v1}}\\,\\text{m/s}$. Pallo kimpoaa eli ponnahtaa takaisin nopeudella ${{v2}}\\,\\text{m/s}$. Törmäys kestää ${{dt}}\\,\\text{s}$."
    },
    "kysymys": "Kuinka suuren keskimääräisen voiman seinä kohdistaa palloon? Anna vastaus yksikössä $\\text{N}$.",
-   "kuva_alt": "Pallo ennen seinään osumista ja sen jälkeen: ensin se liikkuu kohti seinää ja sitten poispäin. Liikemäärän muutos ja impulssi osoittavat seinästä poispäin.",
+   "kuva_alt": "Pallo ennen seinään osumista ja sen jälkeen. Ensin pallo liikkuu kohti seinää, sitten poispäin. Nuoli p on lyhyempi kuin nuoli p₀.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$, nopeus seinää kohti $v_1={{v1}}\\,\\text{m/s}$, nopeus seinästä poispäin $v_2={{v2}}\\,\\text{m/s}$, $\\Delta t={{dt}}\\,\\text{s}$. Kysytty: keskimääräinen voima $F$.",
     "**Periaate.** Impulssiperiaatteen mukaan seinän voiman impulssi (voima kertaa aika) on yhtä suuri kuin pallon liikemäärän muutos. Valitaan positiiviseksi suunta seinästä poispäin. Silloin pallon nopeus muuttuu arvosta $-v_1$ arvoon $+v_2$.",

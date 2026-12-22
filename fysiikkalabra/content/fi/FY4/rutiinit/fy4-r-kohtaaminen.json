@@ -6,7 +6,7 @@
    "tilanne": {
     "juoksijat": "Suoralla juoksuradalla kaksi juoksijaa on ${{d}}\\,\\text{m}$ päässä toisistaan. He juoksevat samaan aikaan toisiaan kohti nopeuksilla ${{v1}}\\,\\text{m/s}$ ja ${{v2}}\\,\\text{m/s}$.",
     "pyorailijat": "Suoralla pyörätiellä kaksi pyöräilijää on ${{d}}\\,\\text{m}$ päässä toisistaan. He polkevat samaan aikaan toisiaan kohti nopeuksilla ${{v1}}\\,\\text{m/s}$ ja ${{v2}}\\,\\text{m/s}$.",
-    "veneet": "Kaksi soutuvenettä on tyynellä järvellä ${{d}}\\,\\text{m}$ päässä toisistaan. Ne soutavat samaan aikaan toisiaan kohti nopeuksilla ${{v1}}\\,\\text{m/s}$ ja ${{v2}}\\,\\text{m/s}$."
+    "veneet": "Kaksi kilpasoutuvenettä on tyynellä järvellä ${{d}}\\,\\text{m}$ päässä toisistaan. Ne soutavat samaan aikaan toisiaan kohti nopeuksilla ${{v1}}\\,\\text{m/s}$ ja ${{v2}}\\,\\text{m/s}$."
    },
    "kysymys": "Kuinka pitkä aika kuluu kohtaamiseen?",
    "ratkaisu": [

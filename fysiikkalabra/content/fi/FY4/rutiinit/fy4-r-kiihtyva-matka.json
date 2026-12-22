@@ -18,7 +18,7 @@
     "**Vastaus.** $s={{a}}\\,\\text{m}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Kiihtyvä kappale ehtii pidemmälle kuin se, joka pitää alkunopeutensa, joten tuloksen on oltava suurempi kuin $v_0t$."
    ],
-   "kuva_alt": "Kaaviokuva (t, v)-koordinaatistossa: nopeus kasvaa suoraviivaisesti arvosta v₀ arvoon v. Kuvaajan alle jäävä ala koostuu suorakulmiosta v₀t ja kolmiosta ½at·t."
+   "kuva_alt": "Kaaviokuva (t, v)-koordinaatistossa: nopeus kasvaa suoraviivaisesti arvosta v₀ arvoon v ajassa t. Kuvaajan alle jäävä ala on väritetty."
   },
   "levosta": {
    "tilanne": {

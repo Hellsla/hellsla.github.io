@@ -6,7 +6,7 @@
    "tilanne": {
     "juoksijat": "On a straight running track two runners are ${{d}}\\,\\text{m}$ apart. They start at the same time and run towards each other with speeds ${{v1}}\\,\\text{m/s}$ and ${{v2}}\\,\\text{m/s}$.",
     "pyorailijat": "On a straight cycle path two cyclists are ${{d}}\\,\\text{m}$ apart. They start at the same time and ride towards each other with speeds ${{v1}}\\,\\text{m/s}$ and ${{v2}}\\,\\text{m/s}$.",
-    "veneet": "On a calm lake two rowing boats are ${{d}}\\,\\text{m}$ apart. They start at the same time and row towards each other with speeds ${{v1}}\\,\\text{m/s}$ and ${{v2}}\\,\\text{m/s}$."
+    "veneet": "On a calm lake two racing rowing boats are ${{d}}\\,\\text{m}$ apart. They start at the same time and row towards each other with speeds ${{v1}}\\,\\text{m/s}$ and ${{v2}}\\,\\text{m/s}$."
    },
    "kysymys": "How long does it take until they meet?",
    "ratkaisu": [

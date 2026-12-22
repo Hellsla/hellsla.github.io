@@ -4,15 +4,15 @@
  "variantit": {
   "kytketyt-a": {
    "tilanne": {
-    "pieni": "Pöydällä on kevyt kärry. Sen massa on $m_1=$ ${{m1}}\\,\\text{kg}$. Kärryyn on sidottu lanka. Lanka kulkee väkipyörän (pienen pyörän) yli punnukseen. Punnuksen massa on $m_2=$ ${{m2}}\\,\\text{kg}$. Kitkaa (liikettä vastustavaa voimaa pintojen välillä) ja ilmanvastusta ei ole. Lanka on kevyt. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
-    "kuormattu": "Pöydällä on kuormattu kärry. Sen massa on $m_1=$ ${{m1}}\\,\\text{kg}$. Kärrystä lähtee lanka väkipyörän (pienen pyörän) yli riippuvaan punnukseen. Punnuksen massa on $m_2=$ ${{m2}}\\,\\text{kg}$. Kitkaa (liikettä vastustavaa voimaa pintojen välillä) ja ilmanvastusta ei ole. Lanka on kevyt. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
-    "mittaus": "Fysiikan mittauksessa kärry liikkuu pöydällä. Kärryn massa on $m_1=$ ${{m1}}\\,\\text{kg}$. Riippuva punnus vetää kärryä langalla, joka kulkee väkipyörän (pienen pyörän) yli. Punnuksen massa on $m_2=$ ${{m2}}\\,\\text{kg}$. Kitkaa (liikettä vastustavaa voimaa pintojen välillä) ja ilmanvastusta ei ole. Lanka on kevyt. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$."
+    "pieni": "Pöydällä on kevyt kärry. Sen massa on $m_1=$ ${{m1}}\\,\\text{kg}$. Kärryyn on sidottu lanka. Lanka kulkee väkipyörän (pienen pyörän) yli punnukseen. Punnuksen massa on $m_2=$ ${{m2}}\\,\\text{kg}$. Kitkaa (liikettä vastustavaa voimaa pintojen välillä) ja ilmanvastusta ei ole. Lanka on kevyt eikä veny. Väkipyörä on kevyt. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
+    "kuormattu": "Pöydällä on kuormattu kärry. Sen massa on $m_1=$ ${{m1}}\\,\\text{kg}$. Kärrystä lähtee lanka väkipyörän (pienen pyörän) yli riippuvaan punnukseen. Punnuksen massa on $m_2=$ ${{m2}}\\,\\text{kg}$. Kitkaa (liikettä vastustavaa voimaa pintojen välillä) ja ilmanvastusta ei ole. Lanka on kevyt eikä veny. Väkipyörä on kevyt. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
+    "mittaus": "Fysiikan mittauksessa kärry liikkuu pöydällä. Kärryn massa on $m_1=$ ${{m1}}\\,\\text{kg}$. Riippuva punnus vetää kärryä langalla, joka kulkee väkipyörän (pienen pyörän) yli. Punnuksen massa on $m_2=$ ${{m2}}\\,\\text{kg}$. Kitkaa (liikettä vastustavaa voimaa pintojen välillä) ja ilmanvastusta ei ole. Lanka on kevyt eikä veny. Väkipyörä on kevyt. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$."
    },
    "kysymys": "Kuinka suuri on kärryn kiihtyvyys?",
-   "kuva_alt": "Pöydällä on kärry. Sen massa on m1. Kärrystä lähtee lanka väkipyörän yli riippuvaan punnukseen. Punnuksen massa on m2. Kärryn yllä on kaksi nuolta oikealle: nopeus ja kiihtyvyys. Vieressä ovat kärryn ja punnuksen voimakuviot.",
+   "kuva_alt": "Pöydällä on kärry. Sen massa on m1. Kärrystä lähtee lanka väkipyörän yli riippuvaan punnukseen. Punnuksen massa on m2. Vieressä ovat kärryn ja punnuksen voimakuviot: voimien nuolet N, G1, T1, T2 ja G2.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $m_1={{m1}}\\,\\text{kg}$, $m_2={{m2}}\\,\\text{kg}$, $g={{g}}\\,\\text{m/s}^{2}$. Kysytty: kiihtyvyys $a$.",
-    "**Periaate.** Kappaleet ovat kiinni samassa langassa. Siksi niillä on sama kiihtyvyys $a$ ja sama jännitysvoima $T$. Kummallekin kappaleelle kirjoitetaan liikeyhtälö $\\Sigma F=ma$ (Newtonin II laki).",
+    "**Periaate.** Lanka ei veny. Siksi kappaleilla on sama kiihtyvyys $a$. Lanka ja väkipyörä ovat kevyitä. Siksi jännitysvoima $T$ on sama langan molemmissa päissä. Kummallekin kappaleelle kirjoitetaan liikeyhtälö $\\Sigma F=ma$ (Newtonin II laki).",
     "**Kaava.** Kärry ja punnus: $T=m_1a$ ja $m_2g-T=m_2a$. Kun yhtälöt lasketaan yhteen, $T$ häviää: $m_2g=(m_1+m_2)a$. Siis $a=\\dfrac{m_2g}{m_1+m_2}$.",
     "**Muunnokset.** Muunnoksia ei tarvita: massat ovat kilogrammoina.",
     "**Sijoitus.** $a=\\dfrac{ {{m2}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2} }{ {{m1}}\\,\\text{kg}+{{m2}}\\,\\text{kg} }$",
@@ -22,15 +22,15 @@
   },
   "kytketyt-t": {
    "tilanne": {
-    "pieni": "Pöydällä on kevyt kärry. Sen massa on $m_1=$ ${{m1}}\\,\\text{kg}$. Kärryyn on sidottu lanka. Lanka kulkee väkipyörän (pienen pyörän) yli punnukseen. Punnuksen massa on $m_2=$ ${{m2}}\\,\\text{kg}$. Kitkaa (liikettä vastustavaa voimaa pintojen välillä) ja ilmanvastusta ei ole. Lanka on kevyt. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
-    "kuormattu": "Pöydällä on kuormattu kärry. Sen massa on $m_1=$ ${{m1}}\\,\\text{kg}$. Kärrystä lähtee lanka väkipyörän (pienen pyörän) yli riippuvaan punnukseen. Punnuksen massa on $m_2=$ ${{m2}}\\,\\text{kg}$. Kitkaa (liikettä vastustavaa voimaa pintojen välillä) ja ilmanvastusta ei ole. Lanka on kevyt. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
-    "mittaus": "Fysiikan mittauksessa kärry liikkuu pöydällä. Kärryn massa on $m_1=$ ${{m1}}\\,\\text{kg}$. Riippuva punnus vetää kärryä langalla, joka kulkee väkipyörän (pienen pyörän) yli. Punnuksen massa on $m_2=$ ${{m2}}\\,\\text{kg}$. Kitkaa (liikettä vastustavaa voimaa pintojen välillä) ja ilmanvastusta ei ole. Lanka on kevyt. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$."
+    "pieni": "Pöydällä on kevyt kärry. Sen massa on $m_1=$ ${{m1}}\\,\\text{kg}$. Kärryyn on sidottu lanka. Lanka kulkee väkipyörän (pienen pyörän) yli punnukseen. Punnuksen massa on $m_2=$ ${{m2}}\\,\\text{kg}$. Kitkaa (liikettä vastustavaa voimaa pintojen välillä) ja ilmanvastusta ei ole. Lanka on kevyt eikä veny. Väkipyörä on kevyt. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
+    "kuormattu": "Pöydällä on kuormattu kärry. Sen massa on $m_1=$ ${{m1}}\\,\\text{kg}$. Kärrystä lähtee lanka väkipyörän (pienen pyörän) yli riippuvaan punnukseen. Punnuksen massa on $m_2=$ ${{m2}}\\,\\text{kg}$. Kitkaa (liikettä vastustavaa voimaa pintojen välillä) ja ilmanvastusta ei ole. Lanka on kevyt eikä veny. Väkipyörä on kevyt. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
+    "mittaus": "Fysiikan mittauksessa kärry liikkuu pöydällä. Kärryn massa on $m_1=$ ${{m1}}\\,\\text{kg}$. Riippuva punnus vetää kärryä langalla, joka kulkee väkipyörän (pienen pyörän) yli. Punnuksen massa on $m_2=$ ${{m2}}\\,\\text{kg}$. Kitkaa (liikettä vastustavaa voimaa pintojen välillä) ja ilmanvastusta ei ole. Lanka on kevyt eikä veny. Väkipyörä on kevyt. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$."
    },
    "kysymys": "Kuinka suuri on langan jännitysvoima eli voima, jolla lanka vetää?",
-   "kuva_alt": "Pöydällä on kärry. Sen massa on m1. Kärrystä lähtee lanka väkipyörän yli riippuvaan punnukseen. Punnuksen massa on m2. Kärryn yllä on kaksi nuolta oikealle: nopeus ja kiihtyvyys. Vieressä ovat kärryn ja punnuksen voimakuviot.",
+   "kuva_alt": "Pöydällä on kärry. Sen massa on m1. Kärrystä lähtee lanka väkipyörän yli riippuvaan punnukseen. Punnuksen massa on m2. Vieressä ovat kärryn ja punnuksen voimakuviot: voimien nuolet N, G1, T1, T2 ja G2.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $m_1={{m1}}\\,\\text{kg}$, $m_2={{m2}}\\,\\text{kg}$, $g={{g}}\\,\\text{m/s}^{2}$. Kysytty: langan jännitysvoima $T$.",
-    "**Periaate.** Kappaleet ovat kiinni samassa langassa. Siksi niillä on sama kiihtyvyys $a$ ja sama jännitysvoima $T$. Kummallekin kirjoitetaan liikeyhtälö $\\Sigma F=ma$.",
+    "**Periaate.** Lanka ei veny. Siksi kappaleilla on sama kiihtyvyys $a$. Lanka ja väkipyörä ovat kevyitä. Siksi jännitysvoima $T$ on sama langan molemmissa päissä. Kummallekin kirjoitetaan liikeyhtälö $\\Sigma F=ma$.",
     "**Kaava.** Kärry ja punnus: $T=m_1a$ ja $m_2g-T=m_2a$. Yhteen laskettuina $a=\\dfrac{m_2g}{m_1+m_2}$. Kärryn yhtälöstä saadaan $T=m_1a=\\dfrac{m_1m_2g}{m_1+m_2}$.",
     "**Muunnokset.** Muunnoksia ei tarvita: massat ovat kilogrammoina.",
     "**Sijoitus.** $T=\\dfrac{ {{m1}}\\,\\text{kg}\\cdot{{m2}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2} }{ {{m1}}\\,\\text{kg}+{{m2}}\\,\\text{kg} }$",

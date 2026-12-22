@@ -5,7 +5,7 @@
   "rekyyli-v": {
    "tilanne": {
     "jousi": "Two carts at rest are pushed apart by a compressed spring on a horizontal track. The mass of cart 1 is ${{m1}}\\,\\text{kg}$ and the mass of cart 2 is ${{m2}}\\,\\text{kg}$. Cart 1 gets a speed of ${{v1}}\\,\\text{m/s}$. Friction is ignored.",
-    "magneetit": "Two small carts have magnets that repel each other. The carts are held facing each other and then released. The mass of cart 1 is ${{m1}}\\,\\text{kg}$, the mass of cart 2 is ${{m2}}\\,\\text{kg}$, and cart 1 gets a speed of ${{v1}}\\,\\text{m/s}$. Friction is ignored.",
+    "magneetit": "Two small carts have magnets that repel each other. The carts are held on a horizontal track facing each other and then released. The mass of cart 1 is ${{m1}}\\,\\text{kg}$, the mass of cart 2 is ${{m2}}\\,\\text{kg}$, and cart 1 gets a speed of ${{v1}}\\,\\text{m/s}$. Friction is ignored.",
     "liukurit": "On an air track, two glider carts at rest are pushed apart by a spring. The mass of cart 1 is ${{m1}}\\,\\text{kg}$ and the mass of cart 2 is ${{m2}}\\,\\text{kg}$. Cart 1 gets a speed of ${{v1}}\\,\\text{m/s}$. There is no friction."
    },
    "kysymys": "What speed does cart 2 get?",

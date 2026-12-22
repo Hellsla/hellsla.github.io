@@ -5,7 +5,7 @@
   "rekyyli-v": {
    "tilanne": {
     "jousi": "Kaksi lepäävää vaunua työntyy puristetun jousen voimasta erilleen vaakasuoralla radalla. Vaunun 1 massa on ${{m1}}\\,\\text{kg}$ ja vaunun 2 massa ${{m2}}\\,\\text{kg}$. Vaunu 1 saa nopeuden ${{v1}}\\,\\text{m/s}$. Kitkaa ei oteta huomioon.",
-    "magneetit": "Kahdessa pienessä vaunussa on toisiaan hylkivät magneetit. Vaunut pidetään paikoillaan vastakkain ja päästetään irti. Vaunun 1 massa on ${{m1}}\\,\\text{kg}$, vaunun 2 massa ${{m2}}\\,\\text{kg}$, ja vaunu 1 saa nopeuden ${{v1}}\\,\\text{m/s}$. Kitkaa ei oteta huomioon.",
+    "magneetit": "Kahdessa pienessä vaunussa on toisiaan hylkivät magneetit. Vaunut pidetään vaakasuoralla radalla paikoillaan vastakkain ja päästetään irti. Vaunun 1 massa on ${{m1}}\\,\\text{kg}$, vaunun 2 massa ${{m2}}\\,\\text{kg}$, ja vaunu 1 saa nopeuden ${{v1}}\\,\\text{m/s}$. Kitkaa ei oteta huomioon.",
     "liukurit": "Ilmatyynyradalla kaksi lepäävää liukuvaunua työntyy jousen avulla erilleen. Vaunun 1 massa on ${{m1}}\\,\\text{kg}$ ja vaunun 2 massa ${{m2}}\\,\\text{kg}$. Vaunu 1 saa nopeuden ${{v1}}\\,\\text{m/s}$. Kitkaa ei ole."
    },
    "kysymys": "Kuinka suuren nopeuden vaunu 2 saa?",
