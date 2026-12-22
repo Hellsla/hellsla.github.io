@@ -292,4 +292,4 @@ Järkevyys: $80\,\text{kg}$ on aikuisen ihmisen massan suuruusluokkaa. Molemmat 
 
 **Vastaus:** $10^{4}\,\text{N}$. Perustelu: $v = \sqrt{2gh}$, $p = mv$ ja $F = \Delta p : \Delta t$.
 
-**Järkevyys:** Kun $h = 0{,}8\ldots1{,}2\,\text{m}$ ja $\Delta t = 0{,}04\ldots0{,}06\,\text{s}$, voima on $4{,}6\cdot10^{3}\ldots8{,}5\cdot10^{3}\,\text{N}$. Suuruusluokka pysyy samana. Voima on noin yhdeksän kertaa paino ($mg \approx 690\,\text{N}$). Jos polvet koukistuvat ja pysähtyminen kestää $0{,}5\,\text{s}$, voima on vain $620\,\text{N}$.
+**Järkevyys:** Kun $h = 0{,}8\ldots1{,}2\,\text{m}$ ja $\Delta t = 0{,}04\ldots0{,}06\,\text{s}$, voima on $4{,}6\cdot10^{3}\ldots8{,}5\cdot10^{3}\,\text{N}$. Suuruusluokka pysyy samana. Voima on noin yhdeksän kertaa paino ($mg \approx 690\,\text{N}$). Jos polvet koukistuvat ja pysähtyminen kestää $0{,}5\,\text{s}$, kokonaisvoima on vain $620\,\text{N}$. Lattian voima on silloin noin $1{,}3\,\text{kN}$.

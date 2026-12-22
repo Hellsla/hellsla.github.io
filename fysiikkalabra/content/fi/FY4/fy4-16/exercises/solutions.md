@@ -388,5 +388,5 @@ Matka $80\,\text{m}$ korkeudelta $8{,}00\,\text{m}$ olisi mittausalueen ulkopuol
 **Kaava:** Newtonin toinen laki $\Sigma F = ma$. Positiivinen suunta ylös: $N - mg = ma$, joten $a = \dfrac{N - mg}{m}$
 **Muunnokset:** Kaikki suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita.
 **Sijoitus:** $a = \dfrac{550\,\text{N} - 60{,}0\,\text{kg} \cdot 9{,}81\,\text{m/s}^2}{60{,}0\,\text{kg}} = \dfrac{550\,\text{N} - 588{,}6\,\text{N}}{60{,}0\,\text{kg}} = -0{,}643\,\text{m/s}^2$
-**Vastaus:** kiihtyvyyden suuruus on $0{,}643\,\text{m/s}^2$ ja suunta alas, kolme merkitsevää numeroa kuten massassa $60{,}0\,\text{kg}$.
+**Vastaus:** kiihtyvyyden suuruus on $0{,}64\,\text{m/s}^2$ ja suunta alas, kaksi merkitsevää numeroa, koska tulos on voimien erotus.
 **Järkevyys:** Lukema on vain noin $7\,\%$ painoa pienempi, joten kiihtyvyys on pieni osa putoamiskiihtyvyydestä: $0{,}643 : 9{,}81 \approx 0{,}066$. Hissin hidastuminen on tavallisesti noin $0{,}5\ldots1\,\text{m/s}^2$, joten tulos sopii.

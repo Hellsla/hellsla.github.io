@@ -324,4 +324,4 @@ Reasonableness: $80\,\text{kg}$ is of the order of the mass of an adult, and wit
 
 **Answer:** $10^{4}\,\text{N}$. Reasoning: $v = \sqrt{2gh}$, $p = mv$ and $F = \Delta p : \Delta t$.
 
-**Reasonableness:** With $h = 0.8\ldots1.2\,\text{m}$ and $\Delta t = 0.04\ldots0.06\,\text{s}$ the force is $4.6\cdot10^{3}\ldots8.5\cdot10^{3}\,\text{N}$, always the same order of magnitude. The force is about nine times the weight ($mg \approx 690\,\text{N}$). If you bend your knees and stopping takes $0.5\,\text{s}$, the force is only $620\,\text{N}$.
+**Reasonableness:** With $h = 0.8\ldots1.2\,\text{m}$ and $\Delta t = 0.04\ldots0.06\,\text{s}$ the force is $4.6\cdot10^{3}\ldots8.5\cdot10^{3}\,\text{N}$, always the same order of magnitude. The force is about nine times the weight ($mg \approx 690\,\text{N}$). If you bend your knees and stopping takes $0.5\,\text{s}$, the net force is only $620\,\text{N}$ (the force of the floor is about $1.3\,\text{kN}$).

@@ -479,5 +479,5 @@ The result is reasonable: the ratio $h : x \approx 0.10$ is almost the same in e
 **Formula:** Newton's second law $\Sigma F = ma$. Positive direction up: $N - mg = ma$, so $a = \dfrac{N - mg}{m}$
 **Conversions:** All quantities are in SI units, so no conversions are needed.
 **Substitution:** $a = \dfrac{550\,\text{N} - 60.0\,\text{kg} \cdot 9.81\,\text{m/s}^2}{60.0\,\text{kg}} = \dfrac{550\,\text{N} - 588.6\,\text{N}}{60.0\,\text{kg}} = -0.643\,\text{m/s}^2$
-**Answer:** the magnitude of the acceleration is $0.643\,\text{m/s}^2$ and its direction is down, three significant figures like the mass $60.0\,\text{kg}$.
+**Answer:** the magnitude of the acceleration is $0.64\,\text{m/s}^2$ and its direction is down, two significant figures, because the result is a difference of forces.
 **Reasonableness:** The reading is only about $7\,\%$ smaller than the weight, so the acceleration is a small part of the free-fall acceleration: $0.643 : 9.81 \approx 0.066$. A lift usually slows down at about $0.5\ldots1\,\text{m/s}^2$, so the result fits.

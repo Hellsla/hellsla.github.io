@@ -165,10 +165,10 @@ The frictional force acts along the whole length of the plank, so the correct wo
 **Principle:** The weight and the tension of the string act on the bob. The tension is perpendicular to the motion and does no work, so the mechanical energy is conserved.
 
 The zero level is the lowest point: at the top the bob has only potential energy, at the bottom only kinetic energy. The mass cancels, so the mass of the bob is not needed.
-**Reading the graph:** The squares are $v^2 = 1.00;\ 1.90;\ 2.99;\ 3.84;\ 4.97;\ 5.81\,\text{m}^2/\text{s}^2$. The points $(h, v^2)$ lie close to a straight line. The line passes through the origin, so its slope is obtained from one point read from the line: the line passes between the points through the point $(0.30\,\text{m};\ 5.86\,\text{m}^2/\text{s}^2)$, so the slope is $k = 5.86\,\text{m}^2/\text{s}^2 : 0.30\,\text{m} = 19.5\,\text{m/s}^2$.
+**Reading the graph:** The squares are $v^2 = 1.00;\ 1.90;\ 2.99;\ 3.84;\ 4.97;\ 5.81\,\text{m}^2/\text{s}^2$. The points $(h, v^2)$ lie close to a straight line. The line passes through the origin, so its slope is obtained from one point read from the line: the line passes between the points through the point $(0.30\,\text{m};\ 5.86\,\text{m}^2/\text{s}^2)$, so the slope is $k = 5.86\,\text{m}^2/\text{s}^2 : 0.30\,\text{m} = 19.53\,\text{m/s}^2$.
 **Formula:** Conservation of energy: $E_{\text{p}0} + E_{\text{k}0} = E_\text{p} + E_\text{k}$. At the top $E_{\text{p}0} = mgh$ and $E_{\text{k}0} = 0$, at the bottom $E_\text{p} = 0$ and $E_\text{k} = \tfrac{1}{2} mv^2$, so $mgh = \tfrac{1}{2} mv^2$. The mass cancels: $v^2 = 2g \cdot h$. The slope of the line is $k = 2g$, so $g = \dfrac{k}{2}$.
 **Conversions:** The quantities are in SI units, so no conversions are needed.
-**Substitution:** $g = \dfrac{19.5\,\text{m/s}^2}{2} = 9.77\,\text{m/s}^2$
+**Substitution:** $g = \dfrac{19.53\,\text{m/s}^2}{2} = 9.77\,\text{m/s}^2$
 **Answer:** $g \approx 9.8\,\text{m/s}^2$, two significant figures like the heights $h$ (for example $0.10\,\text{m}$). The more precise value read from the graph is $9.77\,\text{m/s}^2$.
 **Reasonableness:** The result differs from the known value $9.81\,\text{m/s}^2$ by less than one percent, which is within the measurement error.
 
@@ -359,7 +359,7 @@ The injuries depend on the force and on how it is spread over the body and in ti
 A pedestrian is not protected by the structures of a car: according to the source, the probability of a pedestrian dying grows steeply when the collision speed is over $60\,\text{km/h}$.
 
 So the kinetic energy tells how much energy must be taken away, but not how it is taken away.
-**Reasonableness:** A quarter of a metre is of the same order as the give of a seat belt and the crumpling of the front of a car together, so the result is believable.
+**Reasonableness:** A quarter of a metre is of the same order as the give of a seat belt, so the result is believable.
 
 The force is $3000\,\text{kg} : 80\,\text{kg} = 37.5$ times the person's own weight, so the deceleration is $a = F : m_\text{p} = 368\,\text{m/s}^2$, about $37.5\,g$. The equations of motion give the same distance: $v^2 : (2a) = 0.262\,\text{m}$.
 

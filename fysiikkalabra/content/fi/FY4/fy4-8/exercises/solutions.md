@@ -145,10 +145,10 @@ Jyrkässä mäessä kiihtyvyys on suurempi mutta matka lyhyempi, ja loivassa kii
 **Annettu:** kuulan korkeus alimmasta kohdasta $h$ ja nopeus alimmassa kohdassa $v$ taulukon kuudessa mittauksessa; alkunopeus $0$; kitka ja ilmanvastus jätetään huomiotta
 **Kysytty:** putoamiskiihtyvyys $g$ yksikössä $\text{m/s}^2$
 **Periaate:** Kuulaan vaikuttavat paino ja langan jännitysvoima. Jännitysvoima on kohtisuorassa liikettä vastaan eikä tee työtä, joten mekaaninen energia säilyy. Nollataso on alin kohta: ylhäällä kuulalla on vain potentiaalienergiaa, alhaalla vain liike-energiaa. Massa supistuu pois, joten kuulan massaa ei tarvita.
-**Kuvaajan lukeminen:** Neliöt ovat $v^2 = 1{,}00;\ 1{,}90;\ 2{,}99;\ 3{,}84;\ 4{,}97;\ 5{,}81\,\text{m}^2/\text{s}^2$. Pisteet $(h, v^2)$ asettuvat suoran lähelle. Suora kulkee origon kautta, joten sen kulmakerroin saadaan yhdestä suoralta luettavasta pisteestä: suora kulkee pisteiden joukon lomassa pisteen $(0{,}30\,\text{m};\ 5{,}86\,\text{m}^2/\text{s}^2)$ kautta, joten kulmakerroin on $k = 5{,}86\,\text{m}^2/\text{s}^2 : 0{,}30\,\text{m} = 19{,}5\,\text{m/s}^2$.
+**Kuvaajan lukeminen:** Neliöt ovat $v^2 = 1{,}00;\ 1{,}90;\ 2{,}99;\ 3{,}84;\ 4{,}97;\ 5{,}81\,\text{m}^2/\text{s}^2$. Pisteet $(h, v^2)$ asettuvat suoran lähelle. Suora kulkee origon kautta, joten sen kulmakerroin saadaan yhdestä suoralta luettavasta pisteestä: suora kulkee pisteiden joukon lomassa pisteen $(0{,}30\,\text{m};\ 5{,}86\,\text{m}^2/\text{s}^2)$ kautta, joten kulmakerroin on $k = 5{,}86\,\text{m}^2/\text{s}^2 : 0{,}30\,\text{m} = 19{,}53\,\text{m/s}^2$.
 **Kaava:** Energian säilyminen: $E_{\text{p}0} + E_{\text{k}0} = E_\text{p} + E_\text{k}$. Ylhäällä $E_{\text{p}0} = mgh$ ja $E_{\text{k}0} = 0$, alhaalla $E_\text{p} = 0$ ja $E_\text{k} = \tfrac{1}{2} mv^2$, joten $mgh = \tfrac{1}{2} mv^2$. Massa supistuu: $v^2 = 2g \cdot h$. Suoran kulmakerroin on $k = 2g$, joten $g = \dfrac{k}{2}$.
 **Muunnokset:** Suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita.
-**Sijoitus:** $g = \dfrac{19{,}5\,\text{m/s}^2}{2} = 9{,}77\,\text{m/s}^2$
+**Sijoitus:** $g = \dfrac{19{,}53\,\text{m/s}^2}{2} = 9{,}77\,\text{m/s}^2$
 **Vastaus:** $g \approx 9{,}8\,\text{m/s}^2$, kaksi merkitsevää numeroa kuten korkeuksissa $h$ (esimerkiksi $0{,}10\,\text{m}$). Kuvaajasta luettu tarkempi arvo on $9{,}77\,\text{m/s}^2$.
 **Järkevyys:** Tulos poikkeaa tunnetusta arvosta $9{,}81\,\text{m/s}^2$ alle prosentin, mikä on mittausvirheen rajoissa. Yksittäinen mittaus antaa samaa suuruusluokkaa: $h = 0{,}30\,\text{m}$ ja $v = 2{,}41\,\text{m/s}$ antavat $g = v^2 : (2h) = 9{,}68\,\text{m/s}^2$. c) Suoran pitää kulkea origon kautta, koska kun $h = 0$, kuula on alimmassa kohdassa levossa eikä sillä ole liike-energiaa, joten $v = 0$ ja $v^2 = 0$. Yhtälö $v^2 = 2gh$ on verrannollisuus, jossa ei ole vakiotermiä.
 
@@ -307,7 +307,7 @@ Jos ihminen, jonka liike-energia on $7716\,\text{J}$, pysähtyy matkalla $1{,}0\
 Vammat riippuvat voimasta ja siitä, miten se jakautuu kehoon ja ajallisesti, mihin keho osuu, törmäyksen suunnasta ja ihmisestä itsestään, esimerkiksi iästä. Jalankulkijaa eivät suojaa auton rakenteet: aineiston mukaan jalankulkijan kuoleman todennäköisyys kasvaa jyrkästi, kun törmäysnopeus on yli $60\,\text{km/h}$.
 
 Liike-energia kertoo siis, kuinka paljon energiaa on poistettava, mutta ei sitä, miten se poistuu.
-**Järkevyys:** Neljännesmetri on samaa suuruusluokkaa kuin turvavyön jousto ja auton keulan kasaan painuminen yhteensä, joten tulos on uskottava. Voima on $3000\,\text{kg} : 80\,\text{kg} = 37{,}5$ kertaa ihmisen oman painon suuruinen, joten hidastuvuus on $a = F : m_\text{i} = 368\,\text{m/s}^2$ eli noin $37{,}5\,g$.
+**Järkevyys:** Neljännesmetri on samaa suuruusluokkaa kuin turvavyön jousto, joten tulos on uskottava. Voima on $3000\,\text{kg} : 80\,\text{kg} = 37{,}5$ kertaa ihmisen oman painon suuruinen, joten hidastuvuus on $a = F : m_\text{i} = 368\,\text{m/s}^2$ eli noin $37{,}5\,g$.
 
 Liikeyhtälöistä saadaan sama matka: $v^2 : (2a) = 0{,}262\,\text{m}$. Aineiston arvo nopeudelle $100\,\text{km/h}$ on $12\,000\,\text{kg}$ eli tasan nelinkertainen. Se vastaa mallia, jossa pysähtymismatka on sama $0{,}262\,\text{m}$: energia nelinkertaistuu, joten voimakin nelinkertaistuu.
 

@@ -292,7 +292,7 @@ a 0
 **Conversions:** $m_4 = 4.8\,\text{g} = 4.8 \cdot 10^{-3}\,\text{kg}$
 **Substitution:** a) $F_\text{v} = 4.8 \cdot 10^{-3}\,\text{kg}\cdot 9.81\,\text{m/s}^2 = 0.047088\,\text{N}$. b) The ratio of the air resistances is the same as the ratio of the masses: $4.8\,\text{g} : 1.2\,\text{g} = 4.0$. The ratio of the speeds is $1.49\,\text{m/s} : 0.72\,\text{m/s} = 2.1$.
 **Answer:** a) $0.047\,\text{N}$ upward, two significant figures like the mass $4.8\,\text{g}$. b) The air resistance is $4.0$ times greater, but the speed only about $2.1$ times greater. So the air resistance grows faster than the speed: when the speed doubles, the air resistance grows about fourfold.
-**Reasonableness:** The weight of the cone is about $5\,\text{g}$, and the weight of $1\,\text{g}$ is about $0.01\,\text{N}$, so the weight is about $0.05\,\text{N}$, and the air resistance at terminal velocity is equal to it. A heavier cone has a greater terminal velocity, as the data shows: the speeds grow from $0.72\,\text{m/s}$ to $1.49\,\text{m/s}$.
+**Reasonableness:** The mass of the cone is about $5\,\text{g}$, and the weight of a $1\,\text{g}$ mass is about $0.01\,\text{N}$, so the weight is about $0.05\,\text{N}$, and the air resistance at terminal velocity is equal to it. A heavier cone has a greater terminal velocity, as the data shows: the speeds grow from $0.72\,\text{m/s}$ to $1.49\,\text{m/s}$.
 
 ## fy4-14-L2-07
 **Find:** which statement about the net force acting on the skydiver is correct on the basis of the data in the table.
@@ -341,7 +341,7 @@ a 0
 **Answer:** a) $1.37 \cdot 10^{-4}\,\text{N}$ upward. b) $172\,\text{m/s}$, three significant figures like the height $1.50\,\text{km}$. c) Without air resistance the speed would be about $620\,\text{km/h}$, over $20$ times the real $8.0\,\text{m/s}$, and the drop would be dangerous. As the drop falls, the air resistance grows as the speed grows until it is the size of the weight. Then the net force is zero and the speed stays constant. The weight of the drop is only about $1.4 \cdot 10^{-4}\,\text{N}$, so a small air resistance is enough to cancel it already at a small speed.
 **Reasonableness:** With the acceleration $g$ the drop would reach the speed $8.0\,\text{m/s}$ in the time $$\begin{aligned} &8.0\,\text{m/s} : 9.81\,\text{m/s}^2 \\ &= 0.82\,\text{s} \end{aligned}$$, that is within a few metres, even though the distance is $1500\,\text{m}$.
 
-In reality the air resistance limits the speed right at the start, so the drop travels almost the whole distance at a constant speed and falls for only about $190\,\text{s}$. The result $171.55\,\text{m/s}$ is of the right order of magnitude, since $\sqrt{2 \cdot 10 \cdot 1500} \approx 170$.
+In reality the air resistance limits the speed right at the start, so the drop travels almost the whole distance at a constant speed and the fall takes about $190\,\text{s}$. The result $171.55\,\text{m/s}$ is of the right order of magnitude, since $\sqrt{2 \cdot 10 \cdot 1500} \approx 170$.
 
 ## fy4-14-L1-09
 **Find:** which of the five statements about a volleyball thrown up and dropped from a height are true.
