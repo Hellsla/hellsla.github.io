@@ -1,10 +1,9 @@
-VERDICT: FAIL
-CONTENT-HASH: 230c56e2e3659bae
+VERDICT: PASS
+CONTENT-HASH: a7e96f6fd5292353
 
 ## Blocking
-- **A** (error), inquiry.json line 300, the solution of the task on the relative uncertainty of $\mu_0$, **Formula**: `\dfrac{\Delta k}{A}` must be `\dfrac{\Delta k}{k}`. The slope was renamed $A \to k$ while this review was running, and this denominator was left behind, so the formula divides by a symbol that is not defined anywhere. The hints, the substitution (0.012 : 2.465) and lesson.md have $\Delta k : k$. The Finnish and the easy-Finnish inquiry.json have the same error on line 300.
 
 ## Polish
 
 ## Checked
-- batch delta review: the figure delta passes. Both option-figure sets rendered in English; own calculation (coil 20 cm, R = 2 cm) gives end : centre = 0.507 and 0.36 mT at 2 cm beyond the end; current out of the page gives anticlockwise needles; one correct option in each. The later rename A → k was also read: the other places are consistent, $\mu_0 = kl : N = 1.23 \cdot 10^{-6}$, 1.7 %, ratio 251.
+- batch delta review: the round 1 finding is fixed: the uncertainty solution now has $\dfrac{\Delta k}{k} + \dfrac{\Delta l}{l}$, and a search of every formula in lesson.md, inquiry.json, exit-ticket.json and meta.json finds no slope $A$ left. The symbol $k$ has one meaning in the chapter, as the worked example's ratio is now $B : B$ (Earth) without a symbol of its own. Recomputed from the table: k = 2.465 mT/A, Δk = 0.012 mT/A, B₀ = 0.035 mT, µ₀ = 1.233e-6 Vs/(Am), 1.74 %, short-coil factor 0.983 giving 1.25e-6, B = 12.57 mT, ratio 251.3. Option figures read from the code that draws them: current out of the page with counterclockwise north ends; axis curves end at 1, 0.5, 0.05 and 1.4. Each figure matches its option text, and each of the two tasks has exactly one correct option with right feedback.

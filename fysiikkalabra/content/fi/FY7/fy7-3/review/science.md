@@ -1,10 +1,9 @@
-VERDICT: FAIL
-CONTENT-HASH: e3c450497c4f758b
+VERDICT: PASS
+CONTENT-HASH: 769e1a0f63924cc4
 
 ## Blocking
-- **A** inquiry.json, solution of *Tuloksen epävarmuus*, **Kaava**: the renaming of the slope from $A$ to $k$ is incomplete. It reads $\dfrac{\Delta k}{A} + \dfrac{\Delta l}{l}$; $A$ is no longer defined there. The denominator must be $k$: $\dfrac{\Delta k}{k}$, as in the hints and the theory section.
 
 ## Polish
 
 ## Checked
-batch delta review: the eight option figures, rendered from figures.py: axis curves end at 1, 0.5, about 0 and 1.4, and the finite-coil formula gives 2.46 mT (centre), 1.25 mT (end) and 0.36 mT (2 cm outside) as in the feedback; current out of the page gives north ends counterclockwise. One correct option in each task. The lesson was edited during this review (slope A renamed k), so that uncommitted edit was reviewed too: fit recomputed from the table k = 2.465 and Δk = 0.012 mT/A, B₀ = 0.035 mT; µ₀ = 1.233e-6 Vs/(Am); 1.74 %; B/B_Maa = 251.3.
+- batch delta review: the round 1 finding is fixed: the uncertainty solution now has $\dfrac{\Delta k}{k} + \dfrac{\Delta l}{l}$, and a search of every formula in lesson.md, inquiry.json, exit-ticket.json and meta.json finds no slope $A$ left. The symbol $k$ has one meaning in the chapter, as the worked example's ratio is now $B : B$ (Earth) without a symbol of its own. Recomputed from the table: k = 2.465 mT/A, Δk = 0.012 mT/A, B₀ = 0.035 mT, µ₀ = 1.233e-6 Vs/(Am), 1.74 %, short-coil factor 0.983 giving 1.25e-6, B = 12.57 mT, ratio 251.3. Option figures read from the code that draws them: current out of the page with counterclockwise north ends; axis curves end at 1, 0.5, 0.05 and 1.4. Each figure matches its option text, and each of the two tasks has exactly one correct option with right feedback.
