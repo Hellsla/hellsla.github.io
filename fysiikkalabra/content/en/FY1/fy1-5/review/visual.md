@@ -1,16 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 60ea437d121ed4a8
+CONTENT-HASH: da0dda810fb304f5
 
 ## Blocking
 
 ## Polish
-- [Minor] theory "Speed from a graph" and Summary bullet 3 — for science: the text now gives average speed as $|\Delta s| : \Delta t$, but the box labelled "Average speed" just above shows $v = \dfrac{\Delta s}{\Delta t}$, and the Summary calls the slope $\Delta s : \Delta t$ "the speed" — a reader may see two definitions — consider saying there that this holds when $\Delta s > 0$.
-- [Minor] sim lead text (sim-390) — "A trolley moves along a straight track", but the picture is a toy car on a road — "A toy car moves along a straight road".
+- [Minor] Formula section, new example — "a cart", while the chapter says "trolley"; "is at time $4.0\,\text{s}$ at the position" is stiff — "a trolley that starts at … is, at time …, at position …".
+- [Minor] "Speed from a graph" — the box reads "Average speed" $v = \Delta s : \Delta t$, and the added text calls the quotient velocity and then average speed $|\Delta s| : \Delta t$; dense in one paragraph — a paragraph break after the MAFY explanation would help.
 
 ## Checked
-- Delta. Opened sim-390, sim-t100-390, sim-t50-1280, exp-koe-1-390-1: decimal points now on readout and slider labels, no clipping.
-- Opened theory-1280-1/2, stage-selita-390-1/2/3, example-390-1, contact-3: changed sentences render cleanly; layout, graph and figure placement intact.
-- Summary (closed box, changed bullet): captured it open at 390 px from preview/en/fy1-5.html; renders correctly.
-
-## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+- batch delta review: opened fy1-5 contact-1, sim-390, stage-selita-390-2/3, theory-1280-1, example-390-1/2, fig-1/6/7/8-390, fig-row-1280 (figures 2–5 on the contact sheet); changed sentences and formulas render cleanly, nothing clipped.

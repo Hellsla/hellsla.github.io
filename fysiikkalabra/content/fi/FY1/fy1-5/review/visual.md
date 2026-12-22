@@ -1,18 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 307e67f5fe66db79
+CONTENT-HASH: 2a61462ba9095cab
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md, Esimerkki 1 vaihe 2 (example-390-1) — "vajaat $0{,}1\,\text{AU}$ pienempi" reads slightly oddly with a decimal below one — "Siksi todellinen etäisyys on hieman alle $0{,}1\,\text{AU}$ pienempi kuin mallin arvo."
-- [Minor] lesson.md, Nopeus kuvaajasta (stage-selita-390-2, theory-1280-2) — for science: the box "Keskivauhti" shows $v = \Delta s / \Delta t$, while the text below now gives keskivauhti as $|\Delta s| : \Delta t$; a student may see two definitions — if the science review agrees, say after the box that the two are equal when $v > 0$.
-- [Minor] Simulation lead (sim-390) — "Kärry ajaa suoralla radalla", but the picture shows a car on a road (carried) — "Auto ajaa suoralla tiellä vakionopeudella."
+- [Minor] lesson.md, Yksikkömuunnokset (example-390-1) — the need for days is said twice ("aika vuorokausina, joten … Aika on valmiiksi vuorokausina … joten") — after the first sentence: "Alkupaikka on tähtitieteellisinä yksiköinä ja aika valmiiksi vuorokausina, $t = 2922\,\text{vrk}$, joten vain nopeus muunnetaan yksikköön AU/vrk kahdessa vaiheessa."
+- [Minor] lesson.md, Nopeus kuvaajasta (stage-selita-390-3) — dense paragraph on a phone; the sign is explained twice — delete "Osamäärän $\Delta s : \Delta t$ etumerkki kertoo lisäksi suunnan." and start a new paragraph at "Suora leikkaa".
+- [Minor] lesson.md, Tasainen liike example (theory-1280-2) — for science: $6{,}0\,\text{m} + 8{,}0\,\text{m}$ shown as $14\,\text{m}$; check whether it should read $14{,}0\,\text{m}$.
 
 ## Checked
-- stage-selita-390-1..3 and theory-1280-1..2: changed theory sentences, formula boxes, graph; layout intact, nothing clipped.
-- example-390-1..2: changed Periaate step, aligned calculation chains.
-- sim-390, sim-t50-390, sim-t100-1280: readouts and slope fraction with decimal comma in LaTeX; car, ruler, graph legible.
-- Tiivistelmä change: judged from the diff only (box closed in the captures opened); Finnish is correct.
-
-## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+- batch delta review: contact-1, sim-390, fig-1/6/7/8-390, fig-row-1280, stage-selita-390-2..3, theory-1280-1..2, example-390-1..2; changed text and formulas legible, nothing clipped.
