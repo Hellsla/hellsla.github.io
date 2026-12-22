@@ -1,6 +1,6 @@
 # FY4:n rutiinipohjat: kaikki tekstit (suomi)
 
-Yhdeksän pohjaa (työjono 103.4, vaihe 2). Katselmoinnit: ks. PR:n kuvaus. Tyypit 5 (kalteva taso), 6 (kitkakerroin) ja 10 (nopeus energiasta) sekä tyypin 3 aikavariantti odottavat generaattorin lisäyksiä.
+Yhdeksän pohjaa (työjono 103.4, vaihe 2). Katselmointeja ei ole vielä tehty (ei ennen 23.12. klo 17). Tyypit 5 (kalteva taso), 6 (kitkakerroin) ja 10 (nopeus energiasta) sekä tyypin 3 aikavariantti odottavat generaattorin lisäyksiä.
 
 Muut kielet: `TEKSTIT-en.md`, `TEKSTIT-fi-easy.md`. Esimerkki on yksi arvottu rivi; `{{…}}` tarkoittaa arvottua lukua.
 
@@ -193,13 +193,13 @@ Muut kielet: `TEKSTIT-en.md`, `TEKSTIT-fi-easy.md`. Esimerkki on yksi arvottu ri
 
 **Kuvan vaihtoehtoinen teksti:** Pöydällä on kärry, massa m1, ja siihen sidottu lanka kulkee väkipyörän yli riippuvaan punnukseen, massa m2. Vieressä ovat kärryn voimakuvio (tukivoima N, paino G1, jännitysvoima T1) ja punnuksen voimakuvio (jännitysvoima T2 ylös, paino G2 alas).
 
-**Esimerkki:** Pöydällä olevaan kevyeen kärryyn (massa $m_1=$ $0{,}800\,\text{kg}$) on sidottu lanka. Lanka kulkee väkipyörän yli punnukseen, jonka massa on $m_2=$ $0{,}200\,\text{kg}$. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja venymätön, väkipyörä on kevyt ja $g=9{,}81\,\text{m/s}^{2}$. Kuinka suuri on kärryn kiihtyvyys?
+**Esimerkki:** Pöydällä olevaan kärryyn (massa $m_1=$ $0{,}800\,\text{kg}$) on sidottu lanka. Lanka kulkee väkipyörän yli punnukseen, jonka massa on $m_2=$ $0{,}200\,\text{kg}$. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja venymätön, väkipyörä on kevyt ja $g=9{,}81\,\text{m/s}^{2}$. Kuinka suuri on kärryn kiihtyvyys?
 
-**Vastaus:** 1,96 m/s²
+**Vastaus:** 1,96 m/s^2
 
 **Tilanteet:**
 
-- pieni: Pöydällä olevaan kevyeen kärryyn (massa $m_1=$ ${{m1}}\,\text{kg}$) on sidottu lanka. Lanka kulkee väkipyörän yli punnukseen, jonka massa on $m_2=$ ${{m2}}\,\text{kg}$. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja venymätön, väkipyörä on kevyt ja $g={{g}}\,\text{m/s}^{2}$.
+- pieni: Pöydällä olevaan kärryyn (massa $m_1=$ ${{m1}}\,\text{kg}$) on sidottu lanka. Lanka kulkee väkipyörän yli punnukseen, jonka massa on $m_2=$ ${{m2}}\,\text{kg}$. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja venymätön, väkipyörä on kevyt ja $g={{g}}\,\text{m/s}^{2}$.
 - kuormattu: Kuormattu kärry, jonka massa on $m_1=$ ${{m1}}\,\text{kg}$, on pöydällä. Siitä lähtee lanka väkipyörän yli riippuvaan punnukseen, jonka massa on $m_2=$ ${{m2}}\,\text{kg}$. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja venymätön, väkipyörä on kevyt ja $g={{g}}\,\text{m/s}^{2}$.
 - mittaus: Fysiikan mittauksessa kärry (massa $m_1=$ ${{m1}}\,\text{kg}$) liikkuu pöydällä, kun riippuva punnus (massa $m_2=$ ${{m2}}\,\text{kg}$) vetää sitä väkipyörän yli kulkevalla langalla. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja venymätön, väkipyörä on kevyt ja $g={{g}}\,\text{m/s}^{2}$.
 
@@ -221,13 +221,13 @@ Muut kielet: `TEKSTIT-en.md`, `TEKSTIT-fi-easy.md`. Esimerkki on yksi arvottu ri
 
 **Kuvan vaihtoehtoinen teksti:** Pöydällä on kärry, massa m1, ja siihen sidottu lanka kulkee väkipyörän yli riippuvaan punnukseen, massa m2. Vieressä ovat kärryn voimakuvio (tukivoima N, paino G1, jännitysvoima T1) ja punnuksen voimakuvio (jännitysvoima T2 ylös, paino G2 alas).
 
-**Esimerkki:** Pöydällä olevaan kevyeen kärryyn (massa $m_1=$ $0{,}800\,\text{kg}$) on sidottu lanka. Lanka kulkee väkipyörän yli punnukseen, jonka massa on $m_2=$ $0{,}200\,\text{kg}$. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja venymätön, väkipyörä on kevyt ja $g=9{,}81\,\text{m/s}^{2}$. Kuinka suuri on langan jännitysvoima?
+**Esimerkki:** Pöydällä olevaan kärryyn (massa $m_1=$ $0{,}800\,\text{kg}$) on sidottu lanka. Lanka kulkee väkipyörän yli punnukseen, jonka massa on $m_2=$ $0{,}200\,\text{kg}$. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja venymätön, väkipyörä on kevyt ja $g=9{,}81\,\text{m/s}^{2}$. Kuinka suuri on langan jännitysvoima?
 
 **Vastaus:** 1,57 N
 
 **Tilanteet:**
 
-- pieni: Pöydällä olevaan kevyeen kärryyn (massa $m_1=$ ${{m1}}\,\text{kg}$) on sidottu lanka. Lanka kulkee väkipyörän yli punnukseen, jonka massa on $m_2=$ ${{m2}}\,\text{kg}$. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja venymätön, väkipyörä on kevyt ja $g={{g}}\,\text{m/s}^{2}$.
+- pieni: Pöydällä olevaan kärryyn (massa $m_1=$ ${{m1}}\,\text{kg}$) on sidottu lanka. Lanka kulkee väkipyörän yli punnukseen, jonka massa on $m_2=$ ${{m2}}\,\text{kg}$. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja venymätön, väkipyörä on kevyt ja $g={{g}}\,\text{m/s}^{2}$.
 - kuormattu: Kuormattu kärry, jonka massa on $m_1=$ ${{m1}}\,\text{kg}$, on pöydällä. Siitä lähtee lanka väkipyörän yli riippuvaan punnukseen, jonka massa on $m_2=$ ${{m2}}\,\text{kg}$. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja venymätön, väkipyörä on kevyt ja $g={{g}}\,\text{m/s}^{2}$.
 - mittaus: Fysiikan mittauksessa kärry (massa $m_1=$ ${{m1}}\,\text{kg}$) liikkuu pöydällä, kun riippuva punnus (massa $m_2=$ ${{m2}}\,\text{kg}$) vetää sitä väkipyörän yli kulkevalla langalla. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja venymätön, väkipyörä on kevyt ja $g={{g}}\,\text{m/s}^{2}$.
 
@@ -292,7 +292,7 @@ Muut kielet: `TEKSTIT-en.md`, `TEKSTIT-fi-easy.md`. Esimerkki on yksi arvottu ri
 
 **Esimerkki:** Puupalikka kelluu vedessä (tiheys $1{,}00\cdot10^{3}\,\text{kg/m}^{3}$). Sen tilavuus on $2{,}40\,\text{dm}^{3}$ ja tiheys $650\,\text{kg/m}^{3}$. Kuinka suuri tilavuus kappaleesta on upoksissa?
 
-**Vastaus:** 1,56 dm³
+**Vastaus:** 1,56 dm^3
 
 **Tilanteet:**
 
@@ -320,7 +320,7 @@ Muut kielet: `TEKSTIT-en.md`, `TEKSTIT-fi-easy.md`. Esimerkki on yksi arvottu ri
 
 **Esimerkki:** Puupalikka kelluu vedessä (tiheys $1{,}00\cdot10^{3}\,\text{kg/m}^{3}$). Sen tiheys on $650\,\text{kg/m}^{3}$, ja pinnan alla olevan osan tilavuus on $1{,}56\,\text{dm}^{3}$. Mikä on koko kappaleen tilavuus?
 
-**Vastaus:** 2,40 dm³
+**Vastaus:** 2,40 dm^3
 
 **Tilanteet:**
 

@@ -189,13 +189,13 @@
 
 **Kuvan vaihtoehtoinen teksti:** Pöydällä on kärry. Sen massa on m1. Kärrystä lähtee lanka väkipyörän yli riippuvaan punnukseen. Punnuksen massa on m2. Vieressä ovat kärryn ja punnuksen voimakuviot: voimien nuolet N, G1, T1, T2 ja G2.
 
-**Esimerkki:** Pöydällä on kevyt kärry. Sen massa on $m_1=$ $0{,}800\,\text{kg}$. Kärryyn on sidottu lanka. Lanka kulkee väkipyörän (pienen pyörän) yli punnukseen. Punnuksen massa on $m_2=$ $0{,}200\,\text{kg}$. Kitkaa (liikettä vastustavaa voimaa pintojen välillä) ja ilmanvastusta ei ole. Lanka on kevyt eikä veny. Väkipyörä on kevyt. Putoamiskiihtyvyys on $g=9{,}81\,\text{m/s}^{2}$. Kuinka suuri on kärryn kiihtyvyys?
+**Esimerkki:** Pöydällä on kärry. Sen massa on $m_1=$ $0{,}800\,\text{kg}$. Kärryyn on sidottu lanka. Lanka kulkee väkipyörän (pienen pyörän) yli punnukseen. Punnuksen massa on $m_2=$ $0{,}200\,\text{kg}$. Kitkaa (liikettä vastustavaa voimaa pintojen välillä) ja ilmanvastusta ei ole. Lanka on kevyt eikä veny. Väkipyörä on kevyt. Putoamiskiihtyvyys on $g=9{,}81\,\text{m/s}^{2}$. Kuinka suuri on kärryn kiihtyvyys?
 
-**Vastaus:** 1,96 m/s²
+**Vastaus:** 1,96 m/s^2
 
 **Tilanteet:**
 
-- pieni: Pöydällä on kevyt kärry. Sen massa on $m_1=$ ${{m1}}\,\text{kg}$. Kärryyn on sidottu lanka. Lanka kulkee väkipyörän (pienen pyörän) yli punnukseen. Punnuksen massa on $m_2=$ ${{m2}}\,\text{kg}$. Kitkaa (liikettä vastustavaa voimaa pintojen välillä) ja ilmanvastusta ei ole. Lanka on kevyt eikä veny. Väkipyörä on kevyt. Putoamiskiihtyvyys on $g={{g}}\,\text{m/s}^{2}$.
+- pieni: Pöydällä on kärry. Sen massa on $m_1=$ ${{m1}}\,\text{kg}$. Kärryyn on sidottu lanka. Lanka kulkee väkipyörän (pienen pyörän) yli punnukseen. Punnuksen massa on $m_2=$ ${{m2}}\,\text{kg}$. Kitkaa (liikettä vastustavaa voimaa pintojen välillä) ja ilmanvastusta ei ole. Lanka on kevyt eikä veny. Väkipyörä on kevyt. Putoamiskiihtyvyys on $g={{g}}\,\text{m/s}^{2}$.
 - kuormattu: Pöydällä on kuormattu kärry. Sen massa on $m_1=$ ${{m1}}\,\text{kg}$. Kärrystä lähtee lanka väkipyörän (pienen pyörän) yli riippuvaan punnukseen. Punnuksen massa on $m_2=$ ${{m2}}\,\text{kg}$. Kitkaa (liikettä vastustavaa voimaa pintojen välillä) ja ilmanvastusta ei ole. Lanka on kevyt eikä veny. Väkipyörä on kevyt. Putoamiskiihtyvyys on $g={{g}}\,\text{m/s}^{2}$.
 - mittaus: Fysiikan mittauksessa kärry liikkuu pöydällä. Kärryn massa on $m_1=$ ${{m1}}\,\text{kg}$. Riippuva punnus vetää kärryä langalla, joka kulkee väkipyörän (pienen pyörän) yli. Punnuksen massa on $m_2=$ ${{m2}}\,\text{kg}$. Kitkaa (liikettä vastustavaa voimaa pintojen välillä) ja ilmanvastusta ei ole. Lanka on kevyt eikä veny. Väkipyörä on kevyt. Putoamiskiihtyvyys on $g={{g}}\,\text{m/s}^{2}$.
 
@@ -217,13 +217,13 @@
 
 **Kuvan vaihtoehtoinen teksti:** Pöydällä on kärry. Sen massa on m1. Kärrystä lähtee lanka väkipyörän yli riippuvaan punnukseen. Punnuksen massa on m2. Vieressä ovat kärryn ja punnuksen voimakuviot: voimien nuolet N, G1, T1, T2 ja G2.
 
-**Esimerkki:** Pöydällä on kevyt kärry. Sen massa on $m_1=$ $0{,}800\,\text{kg}$. Kärryyn on sidottu lanka. Lanka kulkee väkipyörän (pienen pyörän) yli punnukseen. Punnuksen massa on $m_2=$ $0{,}200\,\text{kg}$. Kitkaa (liikettä vastustavaa voimaa pintojen välillä) ja ilmanvastusta ei ole. Lanka on kevyt eikä veny. Väkipyörä on kevyt. Putoamiskiihtyvyys on $g=9{,}81\,\text{m/s}^{2}$. Kuinka suuri on langan jännitysvoima eli voima, jolla lanka vetää?
+**Esimerkki:** Pöydällä on kärry. Sen massa on $m_1=$ $0{,}800\,\text{kg}$. Kärryyn on sidottu lanka. Lanka kulkee väkipyörän (pienen pyörän) yli punnukseen. Punnuksen massa on $m_2=$ $0{,}200\,\text{kg}$. Kitkaa (liikettä vastustavaa voimaa pintojen välillä) ja ilmanvastusta ei ole. Lanka on kevyt eikä veny. Väkipyörä on kevyt. Putoamiskiihtyvyys on $g=9{,}81\,\text{m/s}^{2}$. Kuinka suuri on langan jännitysvoima eli voima, jolla lanka vetää?
 
 **Vastaus:** 1,57 N
 
 **Tilanteet:**
 
-- pieni: Pöydällä on kevyt kärry. Sen massa on $m_1=$ ${{m1}}\,\text{kg}$. Kärryyn on sidottu lanka. Lanka kulkee väkipyörän (pienen pyörän) yli punnukseen. Punnuksen massa on $m_2=$ ${{m2}}\,\text{kg}$. Kitkaa (liikettä vastustavaa voimaa pintojen välillä) ja ilmanvastusta ei ole. Lanka on kevyt eikä veny. Väkipyörä on kevyt. Putoamiskiihtyvyys on $g={{g}}\,\text{m/s}^{2}$.
+- pieni: Pöydällä on kärry. Sen massa on $m_1=$ ${{m1}}\,\text{kg}$. Kärryyn on sidottu lanka. Lanka kulkee väkipyörän (pienen pyörän) yli punnukseen. Punnuksen massa on $m_2=$ ${{m2}}\,\text{kg}$. Kitkaa (liikettä vastustavaa voimaa pintojen välillä) ja ilmanvastusta ei ole. Lanka on kevyt eikä veny. Väkipyörä on kevyt. Putoamiskiihtyvyys on $g={{g}}\,\text{m/s}^{2}$.
 - kuormattu: Pöydällä on kuormattu kärry. Sen massa on $m_1=$ ${{m1}}\,\text{kg}$. Kärrystä lähtee lanka väkipyörän (pienen pyörän) yli riippuvaan punnukseen. Punnuksen massa on $m_2=$ ${{m2}}\,\text{kg}$. Kitkaa (liikettä vastustavaa voimaa pintojen välillä) ja ilmanvastusta ei ole. Lanka on kevyt eikä veny. Väkipyörä on kevyt. Putoamiskiihtyvyys on $g={{g}}\,\text{m/s}^{2}$.
 - mittaus: Fysiikan mittauksessa kärry liikkuu pöydällä. Kärryn massa on $m_1=$ ${{m1}}\,\text{kg}$. Riippuva punnus vetää kärryä langalla, joka kulkee väkipyörän (pienen pyörän) yli. Punnuksen massa on $m_2=$ ${{m2}}\,\text{kg}$. Kitkaa (liikettä vastustavaa voimaa pintojen välillä) ja ilmanvastusta ei ole. Lanka on kevyt eikä veny. Väkipyörä on kevyt. Putoamiskiihtyvyys on $g={{g}}\,\text{m/s}^{2}$.
 
@@ -288,7 +288,7 @@
 
 **Esimerkki:** Puupalikka kelluu vedessä. Veden tiheys on $1{,}00\cdot10^{3}\,\text{kg/m}^{3}$. Kappaleen tilavuus on $2{,}40\,\text{dm}^{3}$. Kappaleen tiheys on $650\,\text{kg/m}^{3}$. Kuinka suuri tilavuus kappaleesta on upoksissa eli veden pinnan alla?
 
-**Vastaus:** 1,56 dm³
+**Vastaus:** 1,56 dm^3
 
 **Tilanteet:**
 
@@ -316,7 +316,7 @@
 
 **Esimerkki:** Puupalikka kelluu vedessä. Veden tiheys on $1{,}00\cdot10^{3}\,\text{kg/m}^{3}$. Kappaleen tiheys on $650\,\text{kg/m}^{3}$. Pinnan alla olevan osan tilavuus on $1{,}56\,\text{dm}^{3}$. Mikä on koko kappaleen tilavuus?
 
-**Vastaus:** 2,40 dm³
+**Vastaus:** 2,40 dm^3
 
 **Tilanteet:**
 

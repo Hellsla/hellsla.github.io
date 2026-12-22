@@ -26,7 +26,7 @@ Auton nopeus on $4{,}00\,\text{m/s}$, ja se kiihdyttää tasaisesti kiihtyvyydel
 
 ## 4. Kytketyt kappaleet
 
-Pöydällä olevaan kevyeen kärryyn (massa $m_1=$ $0{,}800\,\text{kg}$) on sidottu lanka. Lanka kulkee väkipyörän yli punnukseen, jonka massa on $m_2=$ $0{,}200\,\text{kg}$. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja venymätön, väkipyörä on kevyt ja $g=9{,}81\,\text{m/s}^{2}$. Kuinka suuri on kärryn kiihtyvyys?
+Pöydällä olevaan kärryyn (massa $m_1=$ $0{,}800\,\text{kg}$) on sidottu lanka. Lanka kulkee väkipyörän yli punnukseen, jonka massa on $m_2=$ $0{,}200\,\text{kg}$. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja venymätön, väkipyörä on kevyt ja $g=9{,}81\,\text{m/s}^{2}$. Kuinka suuri on kärryn kiihtyvyys?
 
 ![Pöydällä on kärry, massa m1, ja siihen sidottu lanka kulkee väkipyörän yli riippuvaan punnukseen, massa m2. Vieressä ovat kärryn voimakuvio (tukivoima N, paino G1, jännitysvoima T1) ja punnuksen voimakuvio (jännitysvoima T2 ylös, paino G2 alas).](../../../assets/pics/fy4/rutiini-kytketyt.webp)
 

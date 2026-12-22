@@ -189,13 +189,13 @@
 
 **Kuvan vaihtoehtoinen teksti:** A cart of mass m1 is on a table, and a string tied to it runs over a pulley to a hanging weight of mass m2. Next to it are free-body diagrams: the cart (normal force N, weight G1, tension T1) and the weight (tension T2 upwards, weight G2 downwards).
 
-**Esimerkki:** A string is tied to a light cart on a table (mass $m_1=$ $0.800\,\text{kg}$). The string runs over a pulley to a hanging weight of mass $m_2=$ $0.200\,\text{kg}$. There is no friction or air resistance, the string is light and does not stretch, the pulley is light and $g=9.81\,\text{m/s}^{2}$. What is the acceleration of the cart?
+**Esimerkki:** A string is tied to a cart on a table (mass $m_1=$ $0.800\,\text{kg}$). The string runs over a pulley to a hanging weight of mass $m_2=$ $0.200\,\text{kg}$. There is no friction or air resistance, the string is light and does not stretch, the pulley is light and $g=9.81\,\text{m/s}^{2}$. What is the acceleration of the cart?
 
-**Vastaus:** 1.96 m/s²
+**Vastaus:** 1.96 m/s^2
 
 **Tilanteet:**
 
-- pieni: A string is tied to a light cart on a table (mass $m_1=$ ${{m1}}\,\text{kg}$). The string runs over a pulley to a hanging weight of mass $m_2=$ ${{m2}}\,\text{kg}$. There is no friction or air resistance, the string is light and does not stretch, the pulley is light and $g={{g}}\,\text{m/s}^{2}$.
+- pieni: A string is tied to a cart on a table (mass $m_1=$ ${{m1}}\,\text{kg}$). The string runs over a pulley to a hanging weight of mass $m_2=$ ${{m2}}\,\text{kg}$. There is no friction or air resistance, the string is light and does not stretch, the pulley is light and $g={{g}}\,\text{m/s}^{2}$.
 - kuormattu: A loaded cart of mass $m_1=$ ${{m1}}\,\text{kg}$ is on a table. A string runs from it over a pulley to a hanging weight of mass $m_2=$ ${{m2}}\,\text{kg}$. There is no friction or air resistance, the string is light and does not stretch, the pulley is light and $g={{g}}\,\text{m/s}^{2}$.
 - mittaus: In a physics measurement, a cart (mass $m_1=$ ${{m1}}\,\text{kg}$) moves on a table while a hanging weight (mass $m_2=$ ${{m2}}\,\text{kg}$) pulls it with a string that runs over a pulley. There is no friction or air resistance, the string is light and does not stretch, the pulley is light and $g={{g}}\,\text{m/s}^{2}$.
 
@@ -217,13 +217,13 @@
 
 **Kuvan vaihtoehtoinen teksti:** A cart of mass m1 is on a table, and a string tied to it runs over a pulley to a hanging weight of mass m2. Next to it are free-body diagrams: the cart (normal force N, weight G1, tension T1) and the weight (tension T2 upwards, weight G2 downwards).
 
-**Esimerkki:** A string is tied to a light cart on a table (mass $m_1=$ $0.800\,\text{kg}$). The string runs over a pulley to a hanging weight of mass $m_2=$ $0.200\,\text{kg}$. There is no friction or air resistance, the string is light and does not stretch, the pulley is light and $g=9.81\,\text{m/s}^{2}$. What is the tension force in the string?
+**Esimerkki:** A string is tied to a cart on a table (mass $m_1=$ $0.800\,\text{kg}$). The string runs over a pulley to a hanging weight of mass $m_2=$ $0.200\,\text{kg}$. There is no friction or air resistance, the string is light and does not stretch, the pulley is light and $g=9.81\,\text{m/s}^{2}$. What is the tension force in the string?
 
 **Vastaus:** 1.57 N
 
 **Tilanteet:**
 
-- pieni: A string is tied to a light cart on a table (mass $m_1=$ ${{m1}}\,\text{kg}$). The string runs over a pulley to a hanging weight of mass $m_2=$ ${{m2}}\,\text{kg}$. There is no friction or air resistance, the string is light and does not stretch, the pulley is light and $g={{g}}\,\text{m/s}^{2}$.
+- pieni: A string is tied to a cart on a table (mass $m_1=$ ${{m1}}\,\text{kg}$). The string runs over a pulley to a hanging weight of mass $m_2=$ ${{m2}}\,\text{kg}$. There is no friction or air resistance, the string is light and does not stretch, the pulley is light and $g={{g}}\,\text{m/s}^{2}$.
 - kuormattu: A loaded cart of mass $m_1=$ ${{m1}}\,\text{kg}$ is on a table. A string runs from it over a pulley to a hanging weight of mass $m_2=$ ${{m2}}\,\text{kg}$. There is no friction or air resistance, the string is light and does not stretch, the pulley is light and $g={{g}}\,\text{m/s}^{2}$.
 - mittaus: In a physics measurement, a cart (mass $m_1=$ ${{m1}}\,\text{kg}$) moves on a table while a hanging weight (mass $m_2=$ ${{m2}}\,\text{kg}$) pulls it with a string that runs over a pulley. There is no friction or air resistance, the string is light and does not stretch, the pulley is light and $g={{g}}\,\text{m/s}^{2}$.
 
@@ -288,7 +288,7 @@
 
 **Esimerkki:** A wooden block floats in water (density $1.00\cdot10^{3}\,\text{kg/m}^{3}$). Its volume is $2.40\,\text{dm}^{3}$ and its density is $650\,\text{kg/m}^{3}$. What volume of the object is below the surface?
 
-**Vastaus:** 1.56 dm³
+**Vastaus:** 1.56 dm^3
 
 **Tilanteet:**
 
@@ -316,7 +316,7 @@
 
 **Esimerkki:** A wooden block of density $650\,\text{kg/m}^{3}$ floats in water (density $1.00\cdot10^{3}\,\text{kg/m}^{3}$). The volume of its part below the surface is $1.56\,\text{dm}^{3}$. What is the volume of the whole object?
 
-**Vastaus:** 2.40 dm³
+**Vastaus:** 2.40 dm^3
 
 **Tilanteet:**
 
