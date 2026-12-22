@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: b501361005d1dd83
+CONTENT-HASH: 2ba84a770eaa9715
 
 ## Blocking
 - none
 
 ## Polish
-- none. The Q sentence follows the definition of fusion gain, uses $17.6\ \text{MeV}$ and $\text{D–T}$ in LaTeX with a thin space, and the colon construction is clear. Prior line reads well.
+- none
 
 ## Checked
-- No captures made (no packet for course units; Playwright unavailable). Judged from the source and the diff only, as in fy14-nucleus.
-- Key idea paragraph with the new Q sentence (typography, LaTeX, wording, placement) and the inquiry.json prior line.
+- Delta review from the PASS at f811d9ee: only change is "your notes" to "your notebook" in the task 4 prompt.
+- Capture opened (stamp matches the hash): fy14-inside-iter-stage-tarkista-1280-2.
+- New wording renders; no clipping or overflow. Other content and scores carried over, not re-judged.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish (English wording) 5 · accessibility 4
+illustrations 4 (not re-judged) · typography 5 · English 4 · accessibility 4
