@@ -617,14 +617,17 @@
       "epavarmuus": "Ympäristön lämpötilan epävarmuus",
       "kuvaaja": "Kuvaaja",
       "k_lampotila": "lämpötila",
-      "k_ln": "logaritminen lämpötilaero",
+      "k_ln": "lämpötilaeron logaritmi",
       "ymp_ala": "ymp",
       "lukemat": "{{t}} · {{T}}",
-      "luettu": "Lämpötila on {{Tm}}, kun {{t}}.",
-      "vali": "Kun {{Ta}}, aika on {{lo}}–{{hi}}.",
-      "vahintaan": "Kun {{Ta}}, aika on vähintään {{lo}}. Ylärajaa ei ole.",
+      "luettu": "Lämpötila on {{Tm}} hetkellä {{t}}.",
+      "vali": "Jos {{Ta}} ja muut arvot ovat tarkkoja, mallin mukaan lämpötila {{Tm}} saavutetaan välillä {{lo}}–{{hi}} (punainen palkki).",
+      "vahintaan": "Jos {{Ta}} ja muut arvot ovat tarkkoja, mallin mukaan lämpötila {{Tm}} saavutetaan aikaisintaan hetkellä {{lo}}. Ylärajaa ei ole.",
       "ei_koskaan": "Vesi ei jäähdy lämpötilaan {{Tm}}.",
-      "yli": "Lukema on korkeampi kuin alkulämpötila."
+      "yli": "Lukema on korkeampi kuin alkulämpötila.",
+      "ei_keskella": "Jos {{Ta}}, vesi ei jäähdy lämpötilaan {{Tm}}.",
+      "aikavali": "aikaväli",
+      "lampoa": "lämpöä"
     },
     "kuvamittari": {
       "avaa": "Avaa kuva",

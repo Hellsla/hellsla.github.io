@@ -17,6 +17,9 @@
     const hi = lo === null ? null : (Tm <= Ta + u && u > 0 ? Infinity : timeTo(Tm, T0, Ta + u, tau));
     return { t, lo, hi };
   }
-  const api = { temp, timeTo, lnDiff, bracket };
+  // the limits as printed, in whole minutes, rounded OUTWARDS: the shorter time down, the longer up, so that the printed
+  // range never claims less than the model gives (and never collapses to "4 min - 4 min")
+  const outward = (b) => ({ lo: Math.floor(b.lo + 1e-9), hi: b.hi === Infinity ? Infinity : Math.ceil(b.hi - 1e-9) });
+  const api = { temp, timeTo, lnDiff, bracket, outward };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.JaahtymisModel = api;
 })(typeof window !== 'undefined' ? window : globalThis);

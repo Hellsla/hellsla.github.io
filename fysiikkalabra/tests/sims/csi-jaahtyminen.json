@@ -1,9 +1,9 @@
 [
  {
-  "expr": "(() => { const S=window.simState; return S.T0===55 && S.Ta===20 && S.tau===25 && S.Tm===35 && S.u===1 && S.view==='T' ? 1 : 0 })()",
+  "expr": "(() => { const S=window.simState; return S.T0===55 && S.Ta===20 && S.tau===25 && S.Tm===25 && S.u===1 && S.view==='T' ? 1 : 0 })()",
   "expected": 1,
   "tol": 0,
-  "note": "on load: water at 55 °C (under the 60 °C limit), surroundings 20 °C, time constant 25 min, reading 35 °C ± 1"
+  "note": "on load: water at 55 °C (under the 60 °C limit), surroundings 20 °C (known to ±1), time constant 25 min, reading 25 °C"
  },
  {
   "expr": "(() => { const r=[...document.querySelectorAll('#sim-root input[type=range]')]; return r.length===4 && +r[0].max===60 ? 1 : 0 })()",
@@ -19,19 +19,19 @@
  },
  {
   "expr": "window.simState.tm",
-  "expected": 21.1824465,
+  "expected": 48.6477537,
   "tol": 1e-06,
-  "note": "the reading 35 °C is reached at 25 ln(35/15) min"
+  "note": "the reading 25 °C is reached at 25 ln(35/5) min"
  },
  {
-  "expr": "(() => { const S=window.simState; return Math.abs(S.lo-25*Math.log(36/16))<1e-9 && Math.abs(S.hi-25*Math.log(34/14))<1e-9 && S.open===0 ? 1 : 0 })()",
+  "expr": "(() => { const S=window.simState; return Math.abs(S.lo-25*Math.log(36/6))<1e-9 && Math.abs(S.hi-25*Math.log(34/4))<1e-9 && S.open===0 ? 1 : 0 })()",
   "expected": 1,
   "tol": 0,
   "note": "with the surroundings at 20 ± 1 °C the time is between the times of 19 and 21 °C"
  },
  {
-  "setup": "(() => { const b=[...document.querySelectorAll('#sim-root button')].find(e=>e.textContent==='Tauko'); b.click(); const r=document.querySelectorAll('#sim-root input[type=range]')[3]; r.value='21'; r.dispatchEvent(new Event('input')); r.dispatchEvent(new Event('change')); })()",
-  "expr": "(() => { const S=window.simState; return !S.running && S.open===1 && S.hi===null && S.tm!==null && /vähintään/.test(document.querySelector('#sim-root .readout').textContent) ? 1 : 0 })()",
+  "setup": "(() => { [...document.querySelectorAll('#sim-root button')].find(e=>e.textContent==='Tauko').click(); })(); (() => { const r=document.querySelectorAll('#sim-root input[type=range]')[3]; r.value='21'; r.dispatchEvent(new Event('input')); r.dispatchEvent(new Event('change')); })()",
+  "expr": "(() => { const S=window.simState; return !S.running && S.open===1 && S.hi===null && S.tm!==null && /Ylärajaa ei ole/.test(document.querySelector('#sim-root .readout').textContent) ? 1 : 0 })()",
   "expected": 1,
   "tol": 0,
   "note": "a reading within the uncertainty of the surroundings has no upper time; the words say so"
@@ -44,11 +44,32 @@
   "note": "a reading below the surroundings is never reached"
  },
  {
-  "setup": "(() => { const r=document.querySelectorAll('#sim-root input[type=range]')[3]; r.value='35'; r.dispatchEvent(new Event('input')); const s=document.querySelectorAll('#sim-root select'); s[0].value='0'; s[0].dispatchEvent(new Event('change')); s[1].value='ln'; s[1].dispatchEvent(new Event('change')); })()",
-  "expr": "(() => { const S=window.simState; return S.u===0 && S.view==='ln' && S.lo===S.hi && S.lo===S.tm ? 1 : 0 })()",
+  "setup": "(() => { const r=document.querySelectorAll('#sim-root input[type=range]')[3]; r.value='35'; r.dispatchEvent(new Event('input')); r.dispatchEvent(new Event('change')); })(); (() => { const s=document.querySelectorAll('#sim-root select'); s[0].value='0'; s[0].dispatchEvent(new Event('change')); s[1].value='ln'; s[1].dispatchEvent(new Event('change')); })()",
+  "expr": "(() => { const S=window.simState; return S.u===0 && S.view==='ln' && S.lo===S.hi && S.lo===S.tm && S.bar===null ? 1 : 0 })()",
   "expected": 1,
   "tol": 0,
-  "note": "no uncertainty: one time; the logarithm view"
+  "note": "no uncertainty: one time, no bar; the logarithm view"
+ },
+ {
+  "setup": "(() => { const r=document.querySelectorAll('#sim-root input[type=range]')[2]; r.value='5'; r.dispatchEvent(new Event('input')); r.dispatchEvent(new Event('change')); })(); (() => { const s=document.querySelectorAll('#sim-root select'); s[0].value='1'; s[0].dispatchEvent(new Event('change')); s[1].value='T'; s[1].dispatchEvent(new Event('change')); })()",
+  "expr": "(() => { return /4\\s*min.{0,3}5\\s*min/.test(document.querySelector('#sim-root .readout').textContent.replace(/\\u00a0/g,' ')) && window.simState.hi-window.simState.lo<1 ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "a short bracket is printed outwards (4 min - 5 min), never as one minute"
+ },
+ {
+  "setup": "(() => { const r=document.querySelectorAll('#sim-root input[type=range]')[2]; r.value='60'; r.dispatchEvent(new Event('input')); r.dispatchEvent(new Event('change')); })(); (() => { const r=document.querySelectorAll('#sim-root input[type=range]')[3]; r.value='22'; r.dispatchEvent(new Event('input')); r.dispatchEvent(new Event('change')); })()",
+  "expr": "(() => { const b=window.simState.bar; return b && b.from===null && b.arrow===1 ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "a bracket wholly past the time axis draws no bar, only the continues arrow (no false time at 120 min)"
+ },
+ {
+  "setup": "(() => { const r=document.querySelectorAll('#sim-root input[type=range]')[3]; r.value='25'; r.dispatchEvent(new Event('input')); r.dispatchEvent(new Event('change')); })()",
+  "expr": "(() => { const b=window.simState.bar; return b && b.from!==null && b.from<120 && b.to===120 && b.arrow===1 ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "a finite upper time past the axis keeps the arrow"
  },
  {
   "expr": "(() => Object.keys(localStorage).length===0 && Object.keys(sessionStorage).length===0 && !document.querySelector('script[src^=\"http\"]') ? 1 : 0)()",

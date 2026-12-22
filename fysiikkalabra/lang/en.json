@@ -620,11 +620,14 @@
       "k_ln": "logarithm of the temperature difference",
       "ymp_ala": "surr",
       "lukemat": "{{t}} · {{T}}",
-      "luettu": "The temperature is {{Tm}} when {{t}}.",
-      "vali": "When {{Ta}}, the time is {{lo}}–{{hi}}.",
-      "vahintaan": "When {{Ta}}, the time is at least {{lo}}. There is no upper limit.",
+      "luettu": "The temperature is {{Tm}} at {{t}}.",
+      "vali": "If {{Ta}} and the other values are exact, the model says the temperature {{Tm}} is reached between {{lo}} and {{hi}} (red bar).",
+      "vahintaan": "If {{Ta}} and the other values are exact, the model says the temperature {{Tm}} is reached no earlier than {{lo}}. There is no upper limit.",
       "ei_koskaan": "The water never cools to {{Tm}}.",
-      "yli": "The reading is higher than the starting temperature."
+      "yli": "The reading is higher than the starting temperature.",
+      "ei_keskella": "If {{Ta}}, the water never cools to {{Tm}}.",
+      "aikavali": "time range",
+      "lampoa": "heat"
     },
     "kuvamittari": {
       "avaa": "Open picture",
