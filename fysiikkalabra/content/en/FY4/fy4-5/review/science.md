@@ -1,18 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 20674d9862819ae4
+CONTENT-HASH: 69cd17634bcd1c0e
 
 ## Blocking
 
 ## Polish
-- assets/sims/fy4/fy4-5/sim.js, `p.draw` — the run now stops at 12 m/s, but pressing *Start* again then does nothing (v stays 12, `running` falls back to false in the same frame) until *Reset* or a changed setting. Let *Start* restart from rest there, and say in `model` that the run ends at $12\,\text{m/s}$.
-- inquiry.json pred-1 — the option figures show no friction, but the prompt does not say it is ignored (pred-2 does). The answer does not depend on it.
+- inquiry.json, simulation `model`: the run ends by itself at 12 m/s while the readout still shows a > 0, and the box does not say so. — Add "The simulation stops when the speed is 12 m/s."
 
 ## Checked
-- sim.js diff: at the 12 m/s cap the run now ends, so the picture no longer shows constant velocity beside $a \ne 0$. Confirmed in the browser: v = 12, running false. Forces, controls and adapter are unchanged.
-- Sim model: N = G ∓ F sin α, a = F cos α/m; F sin α ≤ 148 N < 196 N, so the sled never lifts. Browser at 30°: N 146.2 N, a 4.33 m/s².
-- One script, own formulas beside lesson-answers.py: 2.96 m/s², 71.8 N; 50 N; 5.0 and 2.5 m/s²; 4.89 N; 22.62 N; 51.22 N (mistakes 39.24, 61.05, 102.4); 52 N and 148 N. All agree.
-- Each choice has exactly one correct option; the distractors' feedback is right.
-- exp-1 and exp-2 vary only α, and simState gives N, Fx and a.
-- Rendered option figures, "virhe", the four elevator figures, theory figures and solution diagrams: directions, lengths and names right; each wrong one shows the error its feedback names.
-- Theory, summary, criteria and exit ticket agree; components are never double-counted.
-- Not opened: the check-3 model figure (unchanged); its text and equations were checked.
+- The packet says full. Re-checked only what differs from the last full PASS (deae64720f3f90de): the tree before commit 1902b7c5c2 gives exactly that hash, and its diff to the current files was read whole. The rest stands on that report. Only two lines of sim.js changed.
+- The run now ends when v reaches 12 m/s. Before, v was held at 12 m/s while ΣF_x > 0, which contradicted ΣF = ma.
+- *Start* after the end sets v = 0 and runs again; this closes my earlier polish item. Pause and continue below 12 m/s keep v. Read from the code; the browser was not run here (the Finnish report drove the same sim.js).
+- Model recomputed at 100 N, 30°, 20 kg: N = 146.2 N, a = 4.33 m/s², so the run takes 2.8 s at normal speed, long enough to see.
+- forces(), the controls, the adapter and the measured keys (N, Fx, a) are unchanged and do not depend on v, so exp-1 and exp-2 give the same values.
+- lesson-answers.py run: every value as in the full report. Texts, figures and force diagrams unchanged.

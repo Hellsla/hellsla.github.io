@@ -1,17 +1,16 @@
-VERDICT: FAIL
-CONTENT-HASH: 89e901a0aabbb96d
+VERDICT: PASS
+CONTENT-HASH: 4e2bb852ef168b24
 
 ## Blocking
-- [Major] solutions.md, level 3 car task (2-22), Substitution a); capture fy4-2-open-exercises-L3-1280-6 — four inline \dfrac fractions wrap inside one paragraph and collide: the denominator "2.0" of the first runs into the numerator "27.8 − 23.1" on the next line — digits overprint, so the calculation is hard to read — put each acceleration on its own line or in an aligned display block, in every language that has the same form, and check at 360 px.
-
-## Polish
 (none)
 
+## Polish
+- [Minor] 2-22 Substitution a) — the three fraction rows are tight (a denominator almost meets the next numerator at 390 px), though they no longer overlap — add a little row space (\\[6pt]) when next edited.
+
 ## Checked
-- fig-7…10-390 (pick options): the zero option now renders a = 0 with overlines; consistent and legible.
-- open-exercises-1280-4, -5, -6 and L2 pages (composite): well and Jupiter wording, order-of-magnitude feedback, 1.614, a ≈ 1.2 m/s², light-gate text are readable.
-- L3 pages, L3-1280-6 at full size: car and cart solutions, range 0…4.0 s.
-- The changed answer line of the (t,v) graph task (22.5 m ≈ 23 m) is in no capture opened; read from the diff.
+- Own 390 px capture of the built 2-22 (solution open): the accelerations are in display blocks, no overlap, nothing past the card. The earlier Major is fixed.
+- fy4-2-open-exercises-L3-1280-6; fy4-2-fig-10-390 (vector zero renders correctly).
+- Own 390 px captures of 2-7 (22.5 m ≈ 23 m), 2-8 and 2-9 with solutions open: clean.
 
 ## Scores
-illustrations 5 · typography 3 · Finnish 5 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

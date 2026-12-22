@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 24b0740e94848305
-SCOPE: delta added-exercise from 775b15e10f821e0e base 59cea5741c08
+CONTENT-HASH: b4131c1defed62b7
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+(none)
 
 ## Checked
-- Delta round 2: changed feedback and solution text of the order-of-magnitude task. Opened fy4-15-open-exercises-L2-1280-13 and -14 (task, answer box, Järkevyys block at 1280 px); changed feedback source read: LaTeX units with thin spaces, decimal comma, no clipping, layout intact. Hash unchanged at the end.
+- Own 390 px capture of the built 13-16 with solution open: the quoted chain P = … = 4948 W ≈ 4.9 kW breaks cleanly; no overflow, solution layout intact.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: a7ce28ca5f2fce8e
+CONTENT-HASH: c6ed7081d0cadd39
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Hash the same at the start and the end. Delta only: the reasonableness check of fy4-9-L2-10 (exercises.json changed only by reflow, as the packet states).
-- Net force with bent knees recomputed: v = 4.429 m/s, 70 · 4.429 : 0.5 = 620 N.
-- Force of the floor: N − mg = 620 N, so N = 620 + 687 = 1307 N ≈ 1.3 kN. Correct, and the net force and the floor's force are now kept apart.
-- The rest of the paragraph still holds: 4.62–8.49 kN over the stated range, 6.20 kN is 9.0 times the weight.
-- My earlier polish item is resolved.
+- Delta only: the trapezoid area in the texts of L2-07 and L3-04, and the first two trapezoids in the solution of L2-07.
+- ½(F₁ + F₂)Δt is the right area of a trapezoid whose parallel sides are the adjacent readings and whose width is Δt.
+- L2-07: first ½(0 + 11.0) N · 0.010 s = 0.055 N·s, second ½(11.0 + 26.0) N · 0.010 s = 0.185 N·s. Both use the table's first three readings.
+- "Each interior point is in two trapezoids as a half" is right, and with F = 0 at both ends the sum is Δt · ΣF: seven trapezoids added one by one give 1.44 N·s = 0.010 s · 144.0 N, so Δv = 2.88 m/s.
+- L3-04: ten trapezoids added one by one give 981 N·s, so v₀ = 50.45 km/h and the rigid stop 39.24 kN, as in the solution.
+- No answer, unit or tolerance changed; answers.py run: 2.88 and 50.45.

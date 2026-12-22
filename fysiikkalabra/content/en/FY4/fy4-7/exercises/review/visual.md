@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 9b74a742cd52d2d6
+CONTENT-HASH: 43138b76a16f04e1
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- [Minor] solutions.md, bounce task Formula: "From the energy balance, the energy changed is ..." names a balance that is not written out ($E_\text{mech,0} = E_\text{mech,4} + \Delta E$); writing it once, as the other tasks of this set now do, would make the line self-contained.
-- [Minor] solutions.md, stopping-distance task Formula: the paragraph is long (about 90 words) before the display block; within the limit, optional to break after the reaction-distance sentence.
+- [Minor] 11-15 task text — the continuation row "+70 kg · …" sets the plus like a sign, without space — break with {}+ when next edited.
 
 ## Checked
-- Delta (solutions.md, five Formula lines), judged from the text. The energy balance, $E_\text{mech} = E_\text{k} + E_\text{p}$ and the definition of $E_\text{k}$ now come before the combined forms; the symbolic step is complete ($\Delta E = mg(h_0 - h_4)$, $s_\text{b} = -v_0^2/(2a)$ derived in an aligned block with equals signs in one column, $m = 2k$ from the slope of the $(v^2, E_\text{k})$ graph). Substitution rows unchanged and consistent. Notation uniform ($E_\text{k}$, $E_\text{p}$, $E_\text{mech}$, \tfrac inline, \dfrac for fractions).
-- No per-solution captures exist (en: text and packet). Opened content/en/FY4/fy4-1/review/shots/fy4-1-open-exercises-L2-1280-6.png as the layout reference for solution blocks; changed lines are inline chains of the same kind. Hash unchanged at the end.
+- Own 390 px capture of the built 11-15 with solution open: the quoted chain breaks into rows, no overflow, solution layout intact.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

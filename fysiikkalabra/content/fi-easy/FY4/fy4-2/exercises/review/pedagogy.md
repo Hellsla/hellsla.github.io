@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 8aa5e2f222777397
+CONTENT-HASH: 9f78bd55686d5f42
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- exercises.json:155 (fy4-2-L1-10, oikea vaihtoehto) — "Kerroin 8,8 on yli 3" käyttää sääntöä, jota ei selitetä — "Luku $875\,\text{m}$ on lähempänä kymmenpotenssia $1000\,\text{m}$ kuin $100\,\text{m}$. Siksi suuruusluokka on $10^{3}\,\text{m}$." (sama kohta solutions.md:247)
+- solutions.md:180 (fy4-2-L3-04) — neljä kiihtyvyyttä on jaettu kahteen näyttölohkoon, joiden väliin jää yksinäinen "ja" — kaikki neljä riviä samaan aligned-lohkoon.
+- exercises.json:155 (fy4-2-L1-10, oikea vaihtoehto; myös solutions.md:247) — sääntöä "yli 3" ei selitetä — "Kerroin $8{,}8$ on suurempi kuin $\sqrt{10} \approx 3{,}2$, joten lähin kymmenpotenssi on $10^{3}\,\text{m}$."
 - exercises.json:138 (fy4-2-L1-10) — "Arvioi ensin päässä" lupaa toisen vaiheen, jota ei tule — "Arvioi päässä, minkä suuruusluokan matkan kone kulkee kiitotiellä."
 
 ## Checked
-- L1-08: "Ilmanvastus on pieni" on lyhyt, selkeä lause, ja ratkaisu käyttää samaa oletusta.
-- L1-10: 875 m = 8,8·10² m; vastaus 10³ m on johdonmukainen tehtävän määritelmän "lähin kymmenpotenssi" kanssa.
-- L3-04 b: "Piirrä taulukon arvoista (t,v)-kuvaaja" on selkeä ohje; ratkaisu antaa pisteet ja kuvaajan muodon.
-- L3-04: 130 m on vastauslaatikon toleranssissa; kahden numeron perustelu on ymmärrettävä.
-- Pyöristykset 3,6 m ja 1,614 s² sekä lisäys pyöristämättömistä nopeuksista ovat johdonmukaiset.
+- L3-04 substitution: same numbers, signs, units and order as before; only the line layout changed.
+- The display rows read step by step, one acceleration per row; the note on unrounded velocities still follows them.
+- Diff of the substitution line (same split as the Finnish one, capture checked there): nothing clipped or overlapping.
