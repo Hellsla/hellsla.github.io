@@ -60,6 +60,11 @@ Huom. tämän kansion kuvat on otettu ennen näitä muutoksia.
 - Tutkintakansiossa on enintään neljä todistetta (EV-01, 03, 12, 15), kukin vasta kun sen luku on näkyvillä (`csi.js` `VALMIIT`; testi vaatii vastaavuuden rekisteriin). Nyt näkyviä lukuja ei ole, joten todisteosio on piilossa. Lukua julkaiseva PR lisää sen tunnuksen `VALMIIT`-luetteloon.
 - **Uusi teksti hyväksyttäväksi (ovi D2):** merkintä "D2 (huoltoovi, ulkoporras pihalle)"; kuvaus "huoltoovi D2 itäseinällä (ulkoporras pihalle, tila on 3. kerroksessa)".
 
+## Huomiot pilotin suunnitelmaan (#1749)
+Kirjataan tänne, koska suunnitelman haaraan ei nyt työnnetä. Siirretään suunnitelmaan, kun #1749 on yhdistetty.
+- **EV-12-kortti** (lokikirjan jäljennös ja kynät) korjataan CSI.07:n PR:ssä: opiskelijat tutkivat erillisiä mustenäyteliuskoja M1–M5 (B 556). Uusi teksti hyväksytetään opettajalla.
+- **EV-01-kortin** viittaukset CSI.02:een ja EV-02:een poistetaan ennen kuin sen luku julkaistaan.
+
 ## Kuvamittarin tekstit, jotka eivät ole B 435:n luettelossa
 Ne eivät näy millään sivulla ennen kuin simulaatio upotetaan. Hyväksytty muoto oli "Osoita mitattavan matkan alku- ja loppupiste."; koodissa se on kaksi riviä (`seuraava_alku`, `seuraava_loppu`).
 
