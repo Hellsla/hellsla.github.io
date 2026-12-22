@@ -43,6 +43,14 @@ Ei kuvattu: rivien ja merkintöjen enimmäismäärän ilmoitukset sekä "Tiedost
 ## Korjaus: ilmoitukset näkyvät toiminnon vieressä
 Aiemmin ilmoitus ("Rivi lisätty", tuontivirheet ym.) näkyi vain sivun yläosassa. Nyt se näkyy tekstivirrassa käytetyn painikkeen tai rivin vieressä eikä peitä mitään. Ruudunlukijan alue on ennallaan (näkymätön), ja näkyvä kopio on siltä piilotettu. Ilmoituskuvat (06, 09, 11, 12, 14, 16, 18–23, 25) ovat nyt sellaisia kuin ruudulla näkyy.
 
+## Puhelinkorjaukset (22.12., koordinaattorin huomiot)
+Kuvaparit: `ennen-jalkeen-1-kartta.webp`, `-2-taulu.webp`, `-3-todisteet.webp` (390 px).
+- **Kartta:** alle 760 px:n näytöllä yleiskuva sovitetaan leveyteen. Näkyvissä ovat lyhyet tunnukset, ja numeromerkit ovat kahdessa väljässä rivissä (vähintään 40 px; merkkien paikat ovat jo nyt suuntaa-antavia). "Suurenna kartta" näyttää koko piirroksen teksteineen (kuva `kansio-28`). "S1 pistorasia" ei enää mene vaunun paikan päälle.
+- **Tutkintataulu:** 360 ja 390 px:llä ei vaakavieritystä, ja H3-rivi rivittyy. Aiempi reunaan osuminen johtui kuvan rajauksesta; osiokuvissa on nyt sivumarginaalit.
+- **Todisteet:** kortit ovat oletuksena kiinni (tunnus ja kuvauksen kaksi ensimmäistä riviä) ja avautuvat napautuksella tai kartan merkinnästä (kuva `kansio-04b`). 390 px:llä luettelo on alle kaksi näyttöä.
+
+**Tekstimuutokset opettajan hyväksyttäväksi:** uudet painikkeet "Suurenna kartta" / "Pienennä kartta"; kartan ohjeesta poistettu lause "Kartta voi vierittyä sivusuunnassa kapealla näytöllä."
+
 ## Kuvamittarin tekstit, jotka eivät ole B 435:n luettelossa
 Ne eivät näy millään sivulla ennen kuin simulaatio upotetaan. Hyväksytty muoto oli "Osoita mitattavan matkan alku- ja loppupiste."; koodissa se on kaksi riviä (`seuraava_alku`, `seuraava_loppu`).
 

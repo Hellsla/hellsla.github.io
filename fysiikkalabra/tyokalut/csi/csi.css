@@ -41,6 +41,17 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 .entry{border-left:4px solid var(--csi-accent);background:#fff;padding:8px 12px;margin:8px 0;border-radius:4px}.entry time{font-size:.85rem;color:#52606d}.entry p{margin:4px 0;white-space:pre-wrap}
 .actions{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
 .hypdef{margin:8px 0;padding-left:1.2em}
-@media(min-width:760px){.cards{grid-template-columns:1fr 1fr}}
+.zoomer,.yleis{display:none}
+.card summary{display:flex;gap:4px;align-items:center;min-height:44px;cursor:pointer;list-style:none}.card summary::-webkit-details-marker{display:none}
+.card summary h3{flex:none}
+.card summary .otsikko{flex:1;font-weight:600;line-height:1.35}
+.card summary::after{content:"+";flex:none;font-weight:700;color:var(--csi-main);padding-left:4px}.card details[open] summary::after{content:"\2212"}
+.card details:not([open]) .otsikko{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.card summary:focus-visible{outline:3px solid #b45309;outline-offset:2px}
+@media(min-width:760px){.cards{grid-template-columns:1fr 1fr;align-items:start}}
+/* Kapea näyttö: kartta on leveyteen sovitettu yleiskuva (lyhyet tunnukset, merkinnät väljissä riveissä); Suurenna näyttää koko kartan. */
+@media screen and (max-width:759px){.zoomer{display:flex}
+.mapwrap:not(.zoom) svg{min-width:0}.mapwrap:not(.zoom) .det{display:none}.mapwrap:not(.zoom) .yleis{display:inline}
+.mapwrap:not(.zoom) svg text{font-size:36px}.mapwrap:not(.zoom) .mk text{font-size:48px}.mapwrap:not(.zoom) .ikk{transform:translateY(16px)}}
 @media print{nav.anchors,.actions,button{display:none}body{background:#fff}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}

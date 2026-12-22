@@ -35,10 +35,12 @@ with sync_playwright() as pw:
     page.goto(PAGE)
 
     check(page.locator("#kortit .card").count() == 17, "17 evidence cards EV-01..17")
+    check(page.locator("#kortit details[open]").count() == 0, "evidence cards start closed")
     n_mk = page.locator("#merkit .mk").count()
     check(n_mk == 11 and all(page.locator("#merkit .mk").nth(i).get_attribute("role") == "button" for i in range(n_mk)), "11 located evidence markers are buttons")
     page.locator('#merkit .mk[data-ev="EV-07"]').click()
     check("sel" in (page.locator("#EV-07").get_attribute("class") or ""), "marker click selects its evidence card")
+    check(page.locator("#EV-07 details[open]").count() == 1 and page.locator("#kortit details[open]").count() == 1, "marker click opens that card only")
     page.locator('#merkit .mk[data-ev="EV-08"]').focus(); page.keyboard.press("Enter")
     check("sel" in (page.locator("#EV-08").get_attribute("class") or ""), "Enter on a marker selects its card")
 
@@ -97,17 +99,24 @@ with sync_playwright() as pw:
 
     # 360 px
     p2 = ctx.new_page(); p2.set_viewport_size({"width": 360, "height": 740}); p2.goto(PAGE)
-    p2.locator('#EV-01 button').click()
+    p2.locator('#EV-01 summary').click(); p2.locator('#EV-01 button').click()
     check(p2.evaluate("document.documentElement.scrollWidth <= 360"), "360 px: no horizontal page scroll")
-    small = p2.evaluate("""[...document.querySelectorAll('button,.btn,select,input[type=text],#merkit .mk,nav.anchors a,.hyp label')]
+    small = p2.evaluate("""[...document.querySelectorAll('button,.btn,select,input[type=text],#merkit .mk,nav.anchors a,.hyp label,.card summary')]
         .filter(e=>e.offsetParent!==null||e.ownerSVGElement).map(e=>{const r=e.getBoundingClientRect();return [e.textContent.slice(0,20),r.width,r.height]}).filter(x=>x[2]<39.5||x[1]<39.5)""")
     check(not small, f"360 px: every control is at least 40 px {small[:3]}")
+
+    p4 = ctx.new_page(); p4.set_viewport_size({"width": 360, "height": 740}); p4.goto(PAGE)
+    over = "(()=>{const m=[...document.querySelectorAll('#merkit .mk circle')].map(c=>c.getBoundingClientRect());return m.every((a,i)=>m.every((b,k)=>i===k||Math.hypot(a.x-b.x,a.y-b.y)>=a.width-0.5))})()"
+    fits = "(()=>{const w=document.querySelector('.mapwrap');return w.scrollWidth<=w.clientWidth})()"
+    check(p4.evaluate(fits) and p4.evaluate(over), "360 px: the map fits the width, markers do not overlap")
+    p4.locator("#suurenna").click()
+    check(not p4.evaluate(fits) and p4.locator("#kartta").get_attribute("viewBox") == "0 0 1090 730", "360 px: the map can be enlarged to the full drawing")
 
     # storage blocked
     p3 = ctx.new_page()
     p3.add_init_script("Object.defineProperty(window,'localStorage',{get(){throw new Error('blocked')}})")
     e3 = []; p3.on("pageerror", lambda e: e3.append(str(e))); p3.goto(PAGE)
-    p3.locator('#EV-02 button').click(); p3.locator("#rivit .row textarea").first.fill("ilman tallennusta")
+    p3.locator('#EV-02 summary').click(); p3.locator('#EV-02 button').click(); p3.locator("#rivit .row textarea").first.fill("ilman tallennusta")
     check(p3.locator("#rivit .row").count() == 1 and not e3 and "ei ole käytössä" in p3.locator("#tallennusinfo").inner_text(), "works with storage blocked, says so")
 
     check(not reqs, f"no network request {reqs[:2]}")

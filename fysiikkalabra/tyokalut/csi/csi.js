@@ -96,21 +96,38 @@
       marks.appendChild(g);
     });
   }
+  /* Yleiskuvan merkintäpaikat (kapea näyttö): kaksi väljää riviä, jotta jokainen on vähintään 40 px myös 360 px leveällä näytöllä. */
+  var OV = [[150, 200], [285, 200], [420, 200], [555, 200], [690, 200], [825, 200], [217, 462], [352, 462], [487, 462], [622, 462], [757, 462]];
+  var narrow = window.matchMedia("screen and (max-width: 759px)");
+  function layoutMap() {
+    var wrap = $("kartta").parentNode, small = narrow.matches && !wrap.classList.contains("zoom"), i = 0;
+    $("kartta").setAttribute("viewBox", small ? "40 0 970 655" : "0 0 1090 730");
+    EV.forEach(function (e) {
+      if (!e[5]) return;
+      var p = small ? OV[i] : e[5]; i += 1;
+      var g = document.querySelector('.mk[data-ev="' + e[0] + '"]'), line = document.querySelector('.lead[data-ev="' + e[0] + '"]');
+      g.firstChild.setAttribute("cx", p[0]); g.firstChild.setAttribute("cy", p[1]); g.firstChild.setAttribute("r", small ? 63 : 29);
+      g.lastChild.setAttribute("x", p[0]); g.lastChild.setAttribute("y", p[1] + (small ? 17 : 8));
+      line.setAttribute("x1", p[0]); line.setAttribute("y1", p[1]);
+    });
+    $("suurenna").textContent = wrap.classList.contains("zoom") ? "Pienennä kartta" : "Suurenna kartta";
+  }
   function buildCards() {
     var box = $("kortit");
     EV.forEach(function (e) {
       var card = el("article", { "class": "card", id: e[0], "data-ev": e[0] });
-      card.appendChild(el("h3", {}, [el("span", { "class": "badge", text: e[0] })]));
+      var det = el("details");
+      det.appendChild(el("summary", {}, [el("h3", {}, [el("span", { "class": "badge", text: e[0] })]), el("span", { "class": "otsikko", text: e[1] })]));
       var dl = el("dl");
       [["Mitä löydettiin", e[1]], ["Pakkaus ja ketju", e[2]], ["Tutkimus", e[3]], ["Mitä mitataan ja millä menetelmällä", e[4]],
        ["Paikka kartalla", e[5] ? "Merkintä kartalla on suuntaa-antava, ei tarkka löytöpaikka; ks. kuvaus." : "Ei merkintää kartalla."]].forEach(function (p) {
         dl.appendChild(el("dt", { text: p[0] })); dl.appendChild(el("dd", { text: p[1] }));
       });
-      card.appendChild(dl);
+      det.appendChild(dl);
       var b = el("button", { type: "button", "class": "alt", text: "Lisää tutkintatauluun" });
       b.setAttribute("aria-label", "Lisää " + e[0] + " tutkintatauluun");
       b.addEventListener("click", function () { addRow(e[0], b); });
-      card.appendChild(b);
+      det.appendChild(b); card.appendChild(det);
       box.appendChild(card);
     });
   }
@@ -122,7 +139,8 @@
       n.classList.toggle("sel", on);
       if (n.classList.contains("card")) { if (on) n.setAttribute("aria-current", "true"); else n.removeAttribute("aria-current"); }
     });
-    if (scroll) { var c = $(id); if (c && c.scrollIntoView) c.scrollIntoView({ block: "center" }); }
+    var c = $(id), d = c && c.querySelector("details"); if (d) d.open = true;
+    if (scroll) { if (c && c.scrollIntoView) c.scrollIntoView({ block: "center" }); }
   }
 
   /* ---- tutkintataulu ---- */
@@ -271,7 +289,10 @@
     initStore(); load();
     if (!store) $("tallennusinfo").textContent += " Tässä selaimessa tallennus ei ole käytössä: merkinnät säilyvät vain tämän sivun auki ollessa. Vie kansio tiedostoksi.";
     HYP.forEach(function (h) { $("hypdef").appendChild(el("li", { text: h[0] + ": " + h[1] })); });
-    buildMap(); buildCards();
+    buildMap(); buildCards(); layoutMap();
+    narrow.addEventListener("change", layoutMap);
+    $("suurenna").addEventListener("click", function () { $("kartta").parentNode.classList.toggle("zoom"); layoutMap(); });
+    window.addEventListener("beforeprint", function () { [].forEach.call(document.querySelectorAll(".card details"), function (d) { d.open = true; }); });
     var s = $("p-luku"); LUVUT.forEach(function (l) { s.appendChild(el("option", { value: l[0], text: l[1] })); });
     s.addEventListener("change", renderDiary);
     $("lisaa-rivi").addEventListener("click", function () { addRow(selEv, this); });
