@@ -102,8 +102,8 @@ Sama syy saa saman tekstin eri tehtävissä, joten tekstin voi hyväksyä kerran
 | fy6-8-L3-01 | 0,75 A | 1,5 A | lampun virta | T61 |
 | fy6-8-L3-02 | 0,3158 A | 0,9474 A | kaikki samaan suuntaan | T62 |
 | fy6-8-L3-02 | 0,3158 A | 0,375 A | ilman sisäistä R | T58 |
-| fy6-9-L1-02 | 1,08e+04 C | 3000 C | mAh-luku | T63 |
-| fy6-9-L1-02 | 1,08e+04 C | 3 C | Ah-luku | T63 |
+| fy6-9-L1-02 | 10800 C | 3000 C | mAh-luku | T63 |
+| fy6-9-L1-02 | 10800 C | 3 C | Ah-luku | T63 |
 | fy6-9-L1-05 | 4 Ah | 5 Ah | 2,0 A koko ajan | T4 |
 | fy6-9-L1-05 | 4 Ah | 5,5 Ah | akselin lukemat kestoina | T47 |
 | fy6-9-L2-01 | 5 A | 36 A | lähdejännite puuttuu | T64 |
