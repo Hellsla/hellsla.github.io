@@ -30,6 +30,6 @@
 - In the formula, $N$ is the total number of turns of all coils, and $R$ is measured from the central axis, not from the centre of the plasma tube.
 
 ## Extension ideas
-- Compare Wendelstein 7-X's 8-minute plasma of 2023 (about $1.3\ \text{GJ}$ of energy) with WEST's 22 minutes: what was the average heating power of each? Why is energy, not only time, a fair measure?
+- Compare Wendelstein 7-X's 8-minute plasma of 2023 (about $1.3\ \text{GJ}$ of energy) with WEST's 22-minute plasma of 2025: what was the average heating power of each? Why is energy, not only time, a fair measure?
 - Look up the spherical tokamak (unit *Pinches, lasers and other paths to fusion*): is it a tokamak or something new?
 - Find out what a *heliotron* or a *quasi-symmetric* stellarator is, and which private companies are building stellarators (claims, not results).
