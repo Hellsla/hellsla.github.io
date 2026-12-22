@@ -47,8 +47,8 @@ Vanhat rivit (poistuvat):
 
 | # | Kohde (näkyvä nimi) | fi | en | fi-easy |
 |---|---|---|---|---|
-| 6 | `card:fy4-tasainen-liike` (Tasainen liike) | Tasainen liike kirjoitetaan muodossa $x = x_0 + vt$ yhteiselle akselille. | Uniform motion is written as $x = x_0 + vt$ on a shared axis. | Tasainen liike kirjoitetaan muodossa $x = x_0 + vt$ samalle akselille. |
-| 7 | `card:fy4-tasaisesti-kiihtyvan-liikkeen-paikka` (Tasaisesti kiihtyvän liikkeen paikka) | Ohituksessa kiihtyvän paikka on $x = x_0 + v_0 t + \tfrac12 a t^2$. | In overtaking, the accelerating object's position is $x = x_0 + v_0 t + \tfrac12 a t^2$. | Ohituksessa kiihtyvän kappaleen paikka on $x = x_0 + v_0 t + \tfrac12 a t^2$. |
+| 6 | `card:fy4-tasainen-liike` (Tasainen liike) | Tasaisessa liikkeessä paikka on $x = x_0 + vt$ yhteisellä akselilla. | In uniform motion the position is $x = x_0 + vt$ on a shared axis. | Tasaisessa liikkeessä paikka on $x = x_0 + vt$ samalla akselilla. |
+| 7 | `card:fy4-tasaisesti-kiihtyvan-liikkeen-paikka` (Tasaisesti kiihtyvän liikkeen paikka) | Ohituksessa kiihtyvän kappaleen paikka on $x = x_0 + v_0 t + \tfrac12 a t^2$. | In overtaking, the accelerating object's position is $x = x_0 + v_0 t + \tfrac12 a t^2$. | Ohituksessa kiihtyvän kappaleen paikka on $x = x_0 + v_0 t + \tfrac12 a t^2$. |
 | 8 | `math:toisen-asteen-yhtalo` (Toisen asteen yhtälön ratkaisukaava) | Kohtaamisehdosta $x_\text{A} = x_\text{B}$ tulee usein toisen asteen yhtälö. | The meeting condition $x_\text{A} = x_\text{B}$ often gives a quadratic equation. | Ehdosta $x_\text{A} = x_\text{B}$ tulee usein toisen asteen yhtälö. |
 
 ## fy4-3: Vuorovaikutus ja voima: Newtonin ensimmäinen ja kolmas laki
@@ -77,7 +77,7 @@ Vanhat rivit (poistuvat):
 
 | # | Kohde (näkyvä nimi) | fi | en | fi-easy |
 |---|---|---|---|---|
-| 11 | `card:fy4-kiihtyvyys` (Kiihtyvyys) | Toinen laki antaa kiihtyvyyden, ja siitä saadaan muutos $\Delta v = a\,\Delta t$. | The second law gives the acceleration, and from it the change $\Delta v = a\,\Delta t$. | Toisesta laista saadaan kiihtyvyys. Siitä saadaan muutos $\Delta v = a\,\Delta t$. |
+| 11 | `card:fy4-kiihtyvyys` (Kiihtyvyys) | Toinen laki antaa kiihtyvyyden, josta saadaan nopeuden muutos $\Delta v = a\,\Delta t$. | The second law gives the acceleration, and from it the change in velocity $\Delta v = a\,\Delta t$. | Toisesta laista saadaan kiihtyvyys. Siitä saadaan nopeuden muutos $\Delta v = a\,\Delta t$. |
 | 12 | `card:fy4-newtonin-ensimmainen-laki` (Newtonin ensimmäinen laki) | Kun kokonaisvoima on nolla, kiihtyvyys on nolla. | When the net force is zero, the acceleration is zero. | Kun kokonaisvoima on nolla, kiihtyvyys on nolla. |
 | 13 | `card:fy1-suoraan-verrannollisuus` (Suoraan verrannollisuus) | Mittauksista päätellään, ovatko suureet suoraan vai kääntäen verrannollisia. | You judge from measurements whether quantities are directly or inversely proportional. | Tutkimuksessa mittauksista päätellään, ovatko suureet suoraan vai kääntäen verrannollisia. |
 
@@ -95,7 +95,7 @@ Vanhat rivit (poistuvat):
 | # | Kohde (näkyvä nimi) | fi | en | fi-easy |
 |---|---|---|---|---|
 | 14 | `card:fy4-newtonin-toinen-laki` (Newtonin toinen laki) | Voimakuvion avulla kirjoitetaan liikeyhtälö $\Sigma\overline{F} = m\overline{a}$. | A free-body diagram is used to write the equation of motion $\Sigma\overline{F} = m\overline{a}$. | Voimakuvion avulla kirjoitetaan liikeyhtälö $\Sigma\overline{F} = m\overline{a}$. |
-| 15 | `math:trigonometria-suorakulmainen` (Suorakulmaisen kolmion sini ja kosini) | Vinon voiman $F$ komponentit ovat $F\cos\alpha$ ja $F\sin\alpha$, kulma $\alpha$. | A slanted force $F$ at angle $\alpha$ has components $F\cos\alpha$ and $F\sin\alpha$. | Vinon voiman $F$ osat ovat $F\cos\alpha$ ja $F\sin\alpha$, kulma on $\alpha$. |
+| 15 | `math:trigonometria-suorakulmainen` (Suorakulmaisen kolmion sini ja kosini) | Voima $F$ kulmassa $\alpha$ vaakatasoon: $F\cos\alpha$ ja $F\sin\alpha$. | For a force $F$ at angle $\alpha$ to the horizontal: $F\cos\alpha$ and $F\sin\alpha$. | Kun voima $F$ on kulmassa $\alpha$ vaakatasoon, sen osat ovat $F\cos\alpha$ ja $F\sin\alpha$. |
 | 16 | `card:fy4-vuorovaikutus` (Vuorovaikutus) | Kuvioon merkitään vain kappaleeseen kohdistuvat voimat. | Only the forces acting on the object are drawn in the diagram. | Kuvioon piirretään vain voimat, jotka vaikuttavat tähän kappaleeseen. |
 | 17 | `card:fy3-paino` (Paino) | Paino $G = mg$ on yksi voimakuvion voimista. | The weight $G = mg$ is one of the forces in the diagram. | Paino $G = mg$ on yksi kuvion voimista. |
 | 18 | `math:vektorit` (Vektorit) | Voimat lasketaan yhteen ja jaetaan komponentteihin vektoreina. | Forces are added and resolved into components as vectors. | Voimat ovat vektoreita: ne lasketaan yhteen ja jaetaan osiin. |
@@ -117,9 +117,9 @@ Vanhat rivit (poistuvat):
 | # | Kohde (näkyvä nimi) | fi | en | fi-easy |
 |---|---|---|---|---|
 | 19 | `card:fy4-voimakuvio` (Voimakuvio) | Kummallekin kappaleelle piirretään oma voimakuvio. | Each object gets its own free-body diagram. | Molemmille kappaleille piirretään oma voimakuvio. |
-| 20 | `card:fy4-newtonin-toinen-laki` (Newtonin toinen laki) | Kummankin liikeyhtälöt lasketaan puolittain yhteen. | The equations of motion of the two objects are added side by side. | Molempien liikeyhtälöt lasketaan yhteen. |
-| 21 | `card:fy4-voima-ja-vastavoima` (Voima ja vastavoima) | Langan vetävät voimat kahteen kappaleeseen eivät ole voima ja vastavoima. | The string's pulls on the two objects are not a force and its reaction force. | Langan voimat kahteen kappaleeseen eivät ole voima ja vastavoima. |
-| 22 | `card:fy4-tasaisesti-kiihtyvan-liikkeen-paikka` (Tasaisesti kiihtyvän liikkeen paikka) | Levosta lähtevän kiihtyvyys saadaan yhtälöstä $s = \tfrac12 a t^2$. | Starting from rest, the acceleration follows from $s = \tfrac12 a t^2$. | Kun lähtö on levosta, kiihtyvyys saadaan yhtälöstä $s = \tfrac12 a t^2$. |
+| 20 | `card:fy4-newtonin-toinen-laki` (Newtonin toinen laki) | Kummankin kappaleen liikeyhtälöt lasketaan puolittain yhteen. | The equations of motion of the two objects are added side by side. | Molempien liikeyhtälöt lasketaan yhteen. |
+| 21 | `card:fy4-voima-ja-vastavoima` (Voima ja vastavoima) | Langan kahteen kappaleeseen kohdistamat voimat eivät ole voima ja vastavoima. | The string's pulls on the two objects are not a force and its reaction force. | Langan voimat kahteen kappaleeseen eivät ole voima ja vastavoima. |
+| 22 | `card:fy4-tasaisesti-kiihtyvan-liikkeen-paikka` (Tasaisesti kiihtyvän liikkeen paikka) | Levosta lähtevän kappaleen kiihtyvyys saadaan yhtälöstä $s = \tfrac12 a t^2$. | Starting from rest, the acceleration follows from $s = \tfrac12 a t^2$. | Kun lähtö on levosta, kiihtyvyys saadaan yhtälöstä $s = \tfrac12 a t^2$. |
 
 ## fy4-6: Paino, kitka ja kalteva taso
 
@@ -174,7 +174,7 @@ Vanhat rivit (poistuvat):
 
 | # | Kohde (näkyvä nimi) | fi | en | fi-easy |
 |---|---|---|---|---|
-| 32 | `card:fy4-newtonin-toinen-laki` (Newtonin toinen laki) | Liikeyhtälöön merkitään suunta: alaspäin positiiviseksi. | In the equation of motion, choose downwards as the positive direction. | Liikeyhtälössä suunta alaspäin valitaan positiiviseksi. |
+| 32 | `card:fy4-newtonin-toinen-laki` (Newtonin toinen laki) | Liikeyhtälössä suunta alaspäin valitaan positiiviseksi. | In the equation of motion, choose downwards as the positive direction. | Liikeyhtälössä suunta alaspäin valitaan positiiviseksi. |
 | 33 | `card:fy4-newtonin-ensimmainen-laki` (Newtonin ensimmäinen laki) | Kun voimat kumoavat toisensa, nopeus ei muutu. | When the forces cancel, the velocity does not change. | Kun voimat kumoavat toisensa, nopeus ei muutu. |
 | 34 | `card:fy4-tangentin-kulmakerroin` (Tangentin kulmakerroin) | $(t, v)$-kuvaajan tangentin kulmakerroin on putoajan kiihtyvyys. | The slope of the tangent to the $(t, v)$ graph is the falling object's acceleration. | $(t, v)$-kuvaajan tangentin kulmakerroin on putoajan kiihtyvyys. |
 | 35 | `card:fy4-paino` (Paino) | Paino $G = mg$ on putoajaan alaspäin vaikuttava voima. | The weight $G = mg$ is the downward force on a falling object. | Paino $G = mg$ on voima, joka vetää putoajaa alaspäin. |
@@ -195,7 +195,7 @@ Vanhat rivit (poistuvat):
 
 | # | Kohde (näkyvä nimi) | fi | en | fi-easy |
 |---|---|---|---|---|
-| 36 | `card:fy4-tasaisesti-kiihtyvan-liikkeen-paikka` (Tasaisesti kiihtyvän liikkeen paikka) | Ylös heitetyn kappaleen nousukorkeus lasketaan tästä liikkeestä. | The rise height of an object thrown upwards is calculated from this motion. | Ylös heitetyn kappaleen nousukorkeus lasketaan tästä liikkeestä. |
+| 36 | `card:fy4-tasaisesti-kiihtyvan-liikkeen-paikka` (Tasaisesti kiihtyvän liikkeen paikka) | Ylös heitetyn kappaleen nousukorkeus lasketaan tällä yhtälöllä. | The rise height of an object thrown upwards is calculated with this equation. | Ylös heitetyn kappaleen nousukorkeus lasketaan tällä yhtälöllä. |
 | 37 | `card:fy2-energia` (Energia) | Energia muuntuu muodosta toiseen, ja sen yksikkö on joule. | Energy changes from one form to another, and its unit is the joule. | Energia muuttuu muodosta toiseen. Sen yksikkö on joule. |
 | 38 | `card:fy3-paino` (Paino) | Potentiaalienergiassa tarvitaan paino $G = mg$. | Potential energy needs the weight $G = mg$. | Potentiaalienergiassa tarvitaan paino $G = mg$. |
 | 39 | `math:potenssit` (Potenssit) | Liike-energia riippuu $v^2$:stä, ja nopeus ratkaistaan neliöjuurella. | Kinetic energy depends on $v^2$, and speed is solved with a square root. | Liike-energia riippuu $v^2$:stä. Nopeus lasketaan neliöjuurella. |
@@ -317,4 +317,6 @@ Vanhat rivit (poistuvat):
 | 62 | `card:fy4-newtonin-toinen-laki` (Newtonin toinen laki) | Hississä ja rinteessä kirjoitetaan $\Sigma\overline{F} = m\overline{a}$. | In the lift and on the slope you write $\Sigma\overline{F} = m\overline{a}$. | Hississä ja rinteessä kirjoitetaan $\Sigma\overline{F} = m\overline{a}$. |
 | 63 | `card:fy4-energiaperiaate` (Energiaperiaate) | Pulkan loppunopeus lasketaan energiaperiaatteella ja kitkan työllä. | The sled's final speed follows from the energy principle and friction work. | Pulkan loppunopeus lasketaan energiaperiaatteella ja kitkan työllä. |
 | 64 | `math:trigonometria-suorakulmainen` (Suorakulmaisen kolmion sini ja kosini) | Rinteen korkeus on $L\sin\alpha$ ja tukivoima $mg\cos\alpha$. | The slope's height is $L\sin\alpha$ and the normal force $mg\cos\alpha$. | Rinteen korkeus on $L\sin\alpha$. Tukivoima on $mg\cos\alpha$. |
+| 65 | `card:fy4-kitka` (Kitka) | Rinteessä pulkkaan vaikuttaa liukukitka $F_\mu = \mu N$. | On the slope, sliding friction $F_\mu = \mu N$ acts on the sled. | Rinteessä pulkkaan vaikuttaa liukukitka $F_\mu = \mu N$. |
+| 66 | `card:fy4-rajanopeus` (Rajanopeus) | Rajanopeudella ilmanvastus kumoaa painon. | At terminal velocity, air resistance balances weight. | Rajanopeudella ilmanvastus kumoaa painon. |
 

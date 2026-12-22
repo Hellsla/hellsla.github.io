@@ -1,12 +1,15 @@
 # Esitietokartta: pilotti FY4 (työjono 48, PR 3b)
 
 Suunnitelma: `../2026-12-04-esitietokartta-suunnitelma.md`. Hyväksyntätaulukko (vanhat ja uudet rivit sanatarkasti,
-fi, en, fi-easy): [`rivit.md`](rivit.md). Uudet rivit eivät ole hyväksyttyjä ennen B-riviä mainissa.
+fi, en, fi-easy): [`rivit.md`](rivit.md). Lyhyt taulukko pelkistä uusista
+riveistä: [`opettajalle.md`](opettajalle.md). Uudet rivit eivät ole hyväksyttyjä ennen B-riviä mainissa.
 
 ## Mitä muuttui
 
-- `curriculum.json`: FY4:n 17 luvulla kenttä `prior`, 64 riviä (1–5 lukua kohti). Kohteita: 52 korttia, 0 kokonaista
+- `curriculum.json`: FY4:n 17 luvulla kenttä `prior`, 66 riviä (1–5 lukua kohti). Kohteita: 54 korttia, 0 kokonaista
   lukua, 12 matematiikan rekisterin aihetta.
+- fy4-16:n `prerequisites` laajennettu (`fy4-6`, `fy4-14` lisätty; koordinaattorin päätös) ja rivit kortteihin
+  `fy4-kitka` ja `fy4-rajanopeus`.
 - `content/en|fi-easy/FY4/*/meta.json`: saman rivin käännös (`prior`).
 - `inquiry.json`:n vanhat `prior`-rivit **jätetty paikalleen**. Sivu käyttää `curriculum.json`:n kenttää aina, kun se on,
   joten vanhoja rivejä ei näytetä. Poisto kuuluu PR 11:een (ks. alla).
@@ -14,7 +17,7 @@ fi, en, fi-easy): [`rivit.md`](rivit.md). Uudet rivit eivät ole hyväksyttyjä 
 
 ## Näkyvät tekstit
 
-64 riviä × 3 kieltä = 192 uutta riviä. Rivin nimi (kortin käsite) tulee kortista, joten se ei ole uutta tekstiä.
+66 riviä × 3 kieltä = 198 uutta riviä. Rivin nimi (kortin käsite) tulee kortista, joten se ei ole uutta tekstiä.
 Otsikko *Pohjatiedot* ja merkki "Matematiikka" ovat jo hyväksyttyjä (B 235). Pisin suomenkielinen rivi on alle
 90 merkkiä (tarkistus `needs.py check`).
 
@@ -30,25 +33,20 @@ Otsikko *Pohjatiedot* ja merkki "Matematiikka" ovat jo hyväksyttyjä (B 235). P
   Paikallista `check_layout.py`-ajoa ei tehty, CI ajaa sen.
 - **en ja fi-easy eivät ole katselmoituja** (`stale`), ks. avoin päätös 3.
 
-Korjaamatta jääneet pienet huomiot (Polish; opettaja voi pyytää samalla kertaa): fy4-4 "saadaan muutos" →
-"saadaan nopeuden muutos"; fy4-5 irrallinen ", kulma α"; fy4-7 "lasketaan tästä liikkeestä" on väljä; fy4-12
-"kiihtyvän paikka" ilman pääsanaa; fy4-13 "Kummankin", "lähtevän" ja "Langan vetävät voimat"; fy4-14
-"merkitään suunta: alaspäin positiiviseksi" (ehdotus: "Liikeyhtälössä suunta alaspäin valitaan positiiviseksi.");
-pitkän otsikon "Matematiikka"-merkki rivittyy otsikon alle (jaettu CSS).
+Aiemmin listatut pienet huomiot (fy4-4, 5, 7, 12, 13, 14) korjattiin kolmella kielellä. Kierros 3 (tiede,
+pedagogia) ja korjattujen lukujen visuaalinen katselmointi: PASS.
 
-## Avoimet päätökset (koordinaattorille)
+Uudet, korjaamatta jätetyt pienet huomiot: fy4-5:n rivi ei nimeä komponentteja (ehdotus: "Kun voima $F$ on
+kulmassa $\alpha$ vaakatasoon, sen komponentit ovat $F\cos\alpha$ ja $F\sin\alpha$."); fy4-13 "eivät ole
+toistensa voima ja vastavoima" olisi täsmällisempi; fy4-7:n liike-energiarivi kertoo tuloksen (pedagogia);
+"Matematiikka"-merkki rivittyy pitkän otsikon alle (jaettu CSS).
 
-1. **fy4-16:n esitiedot.** Luku tarvitsee fy4-5:n (voimakuvio), fy4-6:n (kalteva taso ja kitka) ja fy4-14:n
-   (rajanopeus), mutta ne eivät ole fy4-16:n `prerequisites`-sulkeumassa (fy4-4, fy4-8), joten tarkistus 8 estää
-   rivit. Nyt rivit ovat: Newtonin toinen laki, energiaperiaate, trigonometria. Jos `prerequisites` laajennetaan
-   (`fy4-6`, `fy4-14`), voi lisätä kortit `fy4-kitka` ja `fy4-rajanopeus`. Vanha `inquiry.json`-rivi viittasi fy4-6:een.
-2. **Vanhojen rivien poisto.** `scripts/test_needs.py` vaatii, että `--from-prior` lukee noin 245 riviä kaikista
-   114 luvusta. Yhdenkin kurssin vanhojen rivien poisto rikkoo testin, ja korjaus on jaettu muutos. PR 4–10 voivat
-   seurata samaa tapaa (vanhat rivit paikalleen), tai testi korjataan ensin omassa jaetussa PR:ssä.
-3. **Käännösten katselmointi.** `reviews.py` luokittelee `meta.json`:n `prior`-lisäyksen rakennemuutokseksi
-   (`structure`/`objectives`), jolloin en ja fi-easy vaatisivat täyden pedagogiakatselmoinnin jokaisessa luvussa.
-   Edullisin tie on opettajan B-hyväksyntä suomen riveille ja sitten `reviews.py approve-text <id> --lang en|fi-easy`
-   (A1). Muuten luokittelu kannattaa korjata jaetussa PR:ssä ennen PR 4–10:tä.
+## Päätökset (koordinaattori)
+
+1. fy4-16: tehty (ks. yllä).
+2. Vanhat `inquiry.json`-rivit jäävät paikalleen (`test_needs.py` vaatii ne; poisto PR 11:ssä).
+3. Kaikki kolme kieltä opettajalle; B-rivin jälkeen `reviews.py approve-text <id> --lang en|fi-easy`. Siihen asti
+   en- ja fi-easy-sivut ovat `stale` ja jäisivät pois sivustolta, joten PR:ää ei yhdistetä ennen sitä.
 
 ## Pilotti opetti (PR 4–10)
 
