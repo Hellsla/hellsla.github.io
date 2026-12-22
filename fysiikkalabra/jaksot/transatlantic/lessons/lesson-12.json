@@ -855,12 +855,8 @@
    "title": "Start",
    "blocks": [
     "question",
-    {
-     "beside": [
-      "fig-loop",
-      "objectives"
-     ]
-    },
+    "fig-loop",
+    "objectives",
     "question-2",
     "activities",
     "concepts"

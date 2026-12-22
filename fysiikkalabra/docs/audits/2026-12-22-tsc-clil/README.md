@@ -43,3 +43,7 @@ Kaikki tunnit: virkkeen keskipituus 11–12 sanaa (yli 30 sanan virkkeitä 3–1
 ## Katselmoinnit (2026-12-22, vain muutos)
 
 science-reviewer PASS, pedagogy-reviewer PASS (9/9), visual-editorial-reviewer PASS. Tehty niiden valinnaisista: L9 "measured value", L12 lause kehystaulukon sanoin. Ei tehty: L8:n taulukon johdantorivi (toinen muutos samaan tuntiin) ja puhelimen rivinvaihto ".”" (sama vanhassa rivissä).
+
+## L12: asettelukorjaus (CI, 1024 px)
+
+Uusi tavoite pidensi tavoitepalstaa (318/641 px). L12:ssa kuva ja tavoitteet ovat nyt allekkain eivätkä rinnakkain (puhelimella järjestys ennallaan); sanat ennallaan. Kuvan koko `medium`. Yhdeksän muutettua tuntia läpäisee check_layoutin kahdeksalla leveydellä; visuaalinen deltakatselmointi PASS. Ennen/jälkeen: `kuvat/l12-start-{before,after}-{390,1280}.png` (ennen-kuva on rakennettu samasta sivusta palauttamalla rinnakkaisasettelu).
