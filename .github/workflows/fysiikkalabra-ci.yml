@@ -448,6 +448,8 @@ jobs:
         run: python scripts/test_models.py
       - name: every lesson has Edellinen luku / Seuraava luku in the teaching order (teacher 2026-10-29)
         run: python scripts/test_chapter_nav.py site
+      - name: the search index of every language (work queue 86.1): relevance cases, and every link leads to a page and an anchor that are there
+        run: python scripts/test_haku.py site && python scripts/haku.py check site
       - name: front page and module pages list what each language published, one link per row, language links land on a note (teacher 2026-10-29)
         run: python scripts/test_home.py
       - name: every page has its share image (og:image, size, twitter:card) and the front pages' og:url is the folder (teacher 2026-12-02)
