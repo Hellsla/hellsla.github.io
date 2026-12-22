@@ -46,8 +46,6 @@ new p5((p) => {
     const l2 = p.createElement('label').parent(controls);
     lM = p.createSpan('').parent(l2);
     sM = p.createSlider(1, 100, 10, 1).parent(l2);             // massa m (kg)
-    p.createP(__('massa_on_sama'))
-      .parent('sim-root').class('note');
     p.textFont('Arial');
     if (window.defineSimAdapter) window.defineSimAdapter({
       params: { m: { input: sM.elt, unit: 'kg' }, body: { input: sel.elt, unit: '' } },
@@ -64,7 +62,7 @@ new p5((p) => {
     const stretch = SPRING.maxLen * G / G_FULL;                // spring stretch (px), proportional to the weight G
     lM.html(__(`massa`, {m: m}));
     const chartFull = m * G_MAX;                                // bar chart full scale: this mass on Jupiter
-    readout.html(__(`massa_sama_kaikkialla`, {m: m, g: tx(g, 2), body: __v(body)}) +
+    readout.html(`<strong>${__(`massa`, {m: m})}</strong><br>$g = ${tx(g, 2)}\\,\\text{m/s}^2$ (${__v(body)})` +
                  `<br><strong>$G = mg = ${tx(G, 1)}\\,\\text{N}$</strong>` +
                  __(`palkkikaavion_asteikko_on`, {chartfull: tx(chartFull, chartFull < 100 ? 1 : 0)}));
     const arrow = ARROW_FULL * G / G_FULL;                     // weight arrow length (px), purely proportional to G
