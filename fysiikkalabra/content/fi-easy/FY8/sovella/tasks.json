@@ -406,7 +406,7 @@
               "detail": "Piirtää suoran, joka sopii kaikkiin pisteisiin, ja jatkaa sitä $r$-akselille asti."
             },
             {
-              "text": "Määritin $d$:n suoran ja $r$-akselin leikkauskohdasta tai kahden kaukaisen mittauspisteen pulssitaajuuksien suhteesta. Jätin laskun tai suoran jatkeen näkyviin.",
+              "text": "Määritin $d$:n suoran ja $r$-akselin leikkauskohdasta tai kahden kaukaisen mittauspisteen nettopulssitaajuuksien suhteesta. Jätin laskun tai suoran jatkeen näkyviin.",
               "tag": "graph",
               "points": 1,
               "detail": "Lukee tai laskee leikkauskohdan $r$-akselilla sovitetulta suoralta kahdesta pisteestä, jotka ovat mittausalueen päissä (esimerkiksi $r = 2{,}0\\,\\text{cm}$ ja $r = 20\\,\\text{cm}$), ei kahdesta vierekkäisestä mittauspisteestä."

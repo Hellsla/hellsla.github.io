@@ -406,7 +406,7 @@
               "detail": "A line that fits all the points, extended as far as the $r$ axis."
             },
             {
-              "text": "I found $d$ from where the line crosses the $r$ axis or from the ratio of the count rates at two distant measuring points, and left the calculation or the extension of the line visible.",
+              "text": "I found $d$ from where the line crosses the $r$ axis or from the ratio of the net count rates at two distant measuring points, and left the calculation or the extension of the line visible.",
               "tag": "graph",
               "points": 1,
               "detail": "The intercept on the $r$ axis read or calculated from the fitted line at two points at the ends of the measured range (for example $r = 2.0\\,\\text{cm}$ and $r = 20\\,\\text{cm}$), not from two neighbouring data points."

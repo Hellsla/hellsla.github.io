@@ -306,7 +306,7 @@
      "text": "Kuvaajan suora ei kulje origon kautta, vaikka malli $eU_\\text{k} = hf$ ennustaa suoran origon kautta. Nimeä yksi virhelähde ja selitä, miten se vaikuttaa tulokseen.",
      "criteria": [
       {
-       "text": "Nimesin virhelähteen, joka siirtää pisteitä mallin $\\tfrac{hf}{e}$ alapuolelle.",
+       "text": "Nimesin virhelähteen. Perustelin, siirtääkö se pisteitä mallin $\\tfrac{hf}{e}$ yläpuolelle vai alapuolelle.",
        "tag": "experiment",
        "points": 1,
        "detail": "Esimerkiksi LEDin spektri on leveä. Kaistaväli on huipun fotonin energiaa pienempi."
