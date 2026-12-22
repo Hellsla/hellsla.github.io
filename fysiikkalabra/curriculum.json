@@ -1396,7 +1396,7 @@
           },
           {
             "to": "card:fy5-gravitaatiovoima",
-            "use": "Kahden kappaleen välinen gravitaatiovoima on $F = \\gamma \\tfrac{Mm}{r^2}$."
+            "use": "Gravitaatiovoima on $F = \\gamma \\tfrac{Mm}{r^2}$, missä $r$ on keskipisteiden väli."
           },
           {
             "to": "card:fy5-gravitaatiokentan-voimakkuus",
@@ -1676,7 +1676,7 @@
           },
           {
             "to": "card:fy5-perustaajuus",
-            "use": "Kielen ja kahdesta päästä avoimen putken taajuudet ovat perustaajuuden monikertoja."
+            "use": "Kielellä ja avoimessa putkessa ominaistaajuudet ovat perustaajuuden monikertoja."
           }
         ],
         "sim": true,
@@ -2326,7 +2326,7 @@
           },
           {
             "to": "card:fy4-kuvaajan-pinta-ala",
-            "use": "Kun suure muuttuu, tulo saadaan kuvaajan alle jäävänä pinta-alana."
+            "use": "Jos tulon toinen tekijä muuttuu, tulo saadaan kuvaajan alle jäävänä pinta-alana."
           }
         ],
         "sim": true,
