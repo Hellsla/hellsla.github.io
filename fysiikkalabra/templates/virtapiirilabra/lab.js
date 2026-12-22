@@ -1143,7 +1143,7 @@
     } else if (name === 'p_load') {
       const b = P('battery', 'v', 0, 0); hide(b);
       frame(); P('ammeter', 'h', 1, 0); W(['h', 2, 0], ['h', 1, 2]); P('rheostat', 'v', 3, 0, { R: 20, Rmax: 100 });
-      V(1, 1, [0, 0], [0, 1]);
+      V(1, 1, [1, 0], [1, 2]);   // (the battery's two sides, clear of its label)
     }
   }
 
