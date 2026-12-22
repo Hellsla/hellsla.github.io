@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 412087e99ff96a71
+CONTENT-HASH: f5590d240f1444f4
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: the rise height of a body thrown upwards from uniformly accelerated motion, as the lesson uses v²/(2g); en and fi-easy say the same as fi.
+- batch delta review: "tällä yhtälöllä" points to the card's x = x0 + v0t + ½at², which with t = v/g gives the lesson's h = v²/(2g); en and fi-easy say the same as fi.

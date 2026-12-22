@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 46b312c66153c7d9
+CONTENT-HASH: a904fdfcd0cd3190
 
 ## Blocking
 
 ## Polish
-- en, card:fy4-voima-ja-vastavoima: "The thread's pulls"; the en lesson says "string" throughout.
+- `content/en/FY4/fy4-13/meta.json` prior, card:fy4-newtonin-toinen-laki — "added side by side" can be read as placed next to each other; the sense is left sides together and right sides together (puolittain) — e.g. "are added, left sides together and right sides together".
 
 ## Checked
-- batch delta review: the string's pulls on two different objects are not a force and its reaction force, as in the lesson; en and fi-easy say the same as fi.
+- batch delta review: the string's forces on two bodies belong to two interactions, so they are no third-law pair; adding the equations cancels T; s = ½at² holds from rest; en and fi-easy say the same as fi.

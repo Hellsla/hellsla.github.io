@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 27c84f924b8d5861
+CONTENT-HASH: de790c9ce57d595e
 
 ## Blocking
 (none)
 
 ## Polish
-- *Trigonometria*: the ending "kulma $\alpha$" is a loose fragment. Suggested: "Kun voima $F$ on kulmassa $\alpha$ vaakasuoraan nähden, sen komponentit ovat $F\cos\alpha$ ja $F\sin\alpha$."
+- `curriculum.json` (fy4-5, trigonometry row) — "Vaakatasoon kulmassa $\alpha$: ..." is elliptical and no longer says that a force $F$ is what is split. — "Voima $F$ kulmassa $\alpha$ vaakatasoon: komponentit $F\cos\alpha$ ja $F\sin\alpha$."
 
 ## Checked
-- batch delta review: changed Pohjatiedot rows checked against the predictions; the edit only names $F$ and $\alpha$; no new disclosure.
+- batch delta review: changed trigonometry row is correct and understandable; no Pohjatiedot row states how $N$ or the acceleration changes (pred-1, pred-2).

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: eef56c458f9c7917
+CONTENT-HASH: f8cc1252322dde63
 
 ## Blocking
 (none)
@@ -8,4 +8,4 @@ CONTENT-HASH: eef56c458f9c7917
 (none)
 
 ## Checked
-- batch delta review: changed Pohjatiedot rows checked against the predictions; the rows name the method, not the proportionality result; pred-1 to pred-3 stay open.
+- batch delta review: "josta saadaan nopeuden muutos" is clearer; the Pohjatiedot rows give neither proportionality nor direction asked in pred-1 to pred-3.

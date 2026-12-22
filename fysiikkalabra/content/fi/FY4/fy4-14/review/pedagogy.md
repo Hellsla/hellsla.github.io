@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 7e15436c8f730e39
+CONTENT-HASH: dcf2b28d5d40982b
 
 ## Blocking
 (none)
 
 ## Polish
-- *Newtonin toinen laki*: "Liikeyhtälöön merkitään suunta" is stiff. Suggested: "Liikeyhtälössä suunta alaspäin valitaan positiiviseksi."
+(none)
 
 ## Checked
-- batch delta review: changed Pohjatiedot rows checked against the predictions; the rows no longer say air resistance grows or name terminal speed; pred-1 to pred-3 stay open.
+- batch delta review: "suunta alaspäin valitaan positiiviseksi" is clear; no Pohjatiedot row discloses terminal speed, the mass effect or the canopy opening before pred-1 to pred-3.
