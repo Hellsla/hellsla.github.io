@@ -41,3 +41,7 @@ Lessons are 75 minutes: build in Lesson 7, test in Lesson 8, data in Lesson 9. A
 ## Basis of the sensor notes
 
 The makers' pages could not be opened when this draft was written. Web search results from retailers and a university course page suggest that: the Arduino Starter Kit lists a TMP36 and light sensors but no ultrasonic distance sensor; a VEX V5 distance sensor and line tracker are sold separately from the V5 starter kit; and the Joy-IT "Robot03" is a chassis with two motors and no controller or sensors (that "JIT-ROBOT03" is this product is an assumption). Treat all three as **[check]**.
+
+## Luonnos sivulle (koordinaattorin pyyntö; paikkaa ei ole vielä hyväksytty)
+
+Suljettu laatikko "For teachers: running the projects in Ahjo Makerspace" Mission Projects -sivun loppuun (`jaksot/transatlantic/jakso.json`, lohko `for-teachers`): yksi 70 sanan kappale ja taulukko Project / You need / Fallback. Kaappaukset `box-360.png` ja `box-1280.png`. Sanatarkka teksti on lohkossa; **mitään ei ole hyväksytty**. Sivua ei ole vielä katselmoitu. Jos paikka hylätään, `jakso.json`-muutos perutaan.
