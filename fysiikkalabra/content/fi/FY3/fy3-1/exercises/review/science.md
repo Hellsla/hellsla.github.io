@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: c1c4d31ab8d2e60a
+CONTENT-HASH: cf9135ab3ae5975a
 
 ## Blocking
 
 ## Polish
-- solutions.md:283 (fy3-1-L2-08), carried over: the Kaava could finish the symbolic step as $G = m\,G_1/m_1$ before the Sijoitus.
-- solutions.md:19 (fy3-1-L1-02), carried over: the check's product $0{,}50 \cdot 12 = 6{,}0$ still has no units.
+- solutions.md (fy3-1-L2-02, Vastaus) — 6,1 is given to two figures with no reason, although both accelerations have three (6,06). Fix: answer 6,06, or say that a count near six is meant. The tolerance accepts 6, 6,06 and 6,1.
+- solutions.md (fy3-1-L2-02) — the number of eggs is called $N$, which is also the newton in this chapter; $n$ would be clearer.
 
 ## Checked
-- I read the changed L3-04 Kaava on disk (solutions.md:226–230). It is a real three-row `aligned` block.
-- The note $(c = x/F)$ now defines the spring constant correctly. From $x = cF$ and $F = G = mg$ you get $x/m = c\,g$, so row 1 follows from the note and from $G = mg$. Row 2 is the same relation at X, and row 3 divides row 2 by row 1, which cancels $c$. The algebra is correct.
-- The note uses $c$ as a proportionality factor only, with no Hooke's $k$, so it stays inside FY3's scope.
-- I recomputed $g_\text{X} = 9{,}81 \cdot (1{,}9/0{,}50)/(21{,}8/2{,}10) = 3{,}59\,\text{m/s}^2$. This matches the Sijoitus and the answer $3{,}6\,\text{m/s}^2$ (two significant figures, set by $1{,}9\,\text{cm}$). The Mars identification is right.
-- No other line of the set changed. My previous checks still hold.
-- The hash was the same at the start and the end.
+- L2-02 recomputed from the task: $N m g_\text{Kuu} = m g_\text{Maa}$, 9,81/1,62 = 6,056. Mass cancels; law, sense check and answers.py agree.
+- $g_\text{Kuu}$ is in the task and the Earth value in the lesson; only $G = mg$ is needed, so the scope holds.
+- No other exercise changed; hash the same at the start and the end.

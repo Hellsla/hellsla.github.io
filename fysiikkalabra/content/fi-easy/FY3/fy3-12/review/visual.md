@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 00e043a8d9066372
+CONTENT-HASH: b1b0a9293dc3b7dd
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] fy3-12 fig-13/14/15 — empty space above the drawings makes the cards tall on a phone; crop the viewBox.
+(none)
 
 ## Checked
-- batch delta review: opened fig-12..15, stage-tarkista-390-2: four transfer figures use the same palette (orange heat flow, grey air), distinguishable, labels LaTeX and unclipped.
+- batch delta review: fig-1..4, 12..15-390, fig-row-1280, stage-herata/ennusta/sovella-390, open-tarkista-1280. The opened 'virhe' card is in no capture: its shortened choice and feedback were read from the diff.

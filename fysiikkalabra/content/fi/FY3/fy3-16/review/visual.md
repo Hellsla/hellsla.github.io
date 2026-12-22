@@ -1,16 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: c2e1a8fa1d8be2d4
+CONTENT-HASH: 7216797fb64b705d
 
 ## Blocking
-- (none)
+None.
 
 ## Polish
-- (none)
+- [Minor] inquiry.json exercises `text` — the new default-values line is never shown (scripts/inquiry.py sets the exercises' lead to "", teacher 2026-11-04), so the change has no visible effect; the values remain in the theory and worked example — put them in the tasks that need them, or ask the teacher about showing the line.
 
 ## Checked
-- Delta: the one changed word ("… joulet muutetaan kilojouleiksi").
-- Own render of the changed sentence at 360 px (preview/ build, state opened): feedback after entering 92,5 in the graph task; correct Finnish plural, renders cleanly, no horizontal overflow.
-- Capture opened: review/shots/fy3-16-stage-tutki-390-1.png (the task and its field).
-
-## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+- batch delta review: fig-1…5 and 8…11-390, stage-sovella-390, stage-tarkista-390, stage-exercises-390-1; the changed "Etsi virhe" choice/feedback is collapsed in the captures and was judged from the diff.

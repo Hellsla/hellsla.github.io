@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 0e474f376a0b7350
+CONTENT-HASH: cb8e7e824c6c9a62
+
 ## Blocking
 (none)
+
 ## Polish
-(none)
+- content/en/FY3/fy3-5/exercises/exercises.json (fy3-5-L1-05) — solving for Q with two negative terms is a rearrangement (level 2 by the rubric); and "transferred into the air" already fixes the sign asked for — write "transferred between the air and the surroundings".
+
 ## Checked
-- Delta: only the Formula step of model solutions changed, plus paragraph splits in Principle/Model answer; no number, unit, answer or task text changed.
-- Formula rows now start from the basic equation and derive the asked quantity symbolically, one equation per row, as the house rule asks; the packet diff shows them flattened onto one line, the files hold aligned blocks.
-- Where the asked quantity is already alone, the row says so (no empty rearrangement step).
-- Each Formula row leads to the symbolic form that the Substitution step uses; nothing skipped.
-- Judged from the diff and solutions.md on disk; captures not opened.
+- L1-05 inverse task: numbers check (-70 - (-85) = +15 J); solution symbolic and followable.
+- Level 1 count still holds.

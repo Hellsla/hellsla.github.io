@@ -1,18 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: bdcb6b144c13c1bb
+CONTENT-HASH: 6ab7d5c4929c991b
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] fy3-14-L3-03 (9-21) Kaava: the sentence naming the terms ("Vesi luovuttaa jäähtyessään …") comes after both equation blocks and has no final period. Fix: move it before the first block and end it with a period.
+- [Minor] fy3-14-L3-03 second Kaava block: the three rows do not share one equals column. Fix: put the long left sides alone on their own rows with the "=" parts below.
 
 ## Checked
-- Delta (every Kaava re-set as `X &= Y` rows; round 1 Major items 9-13, 9-21, 9-22 re-checked). Captures in content/fi/FY3/fy3-14/review/shots, 1280 px, solutions open.
-- L2-1280-4 (9-13): six aligned rows, new symbol K, final fraction c_v K / m_j whole, equals signs in one column, no clipping.
-- L3-1280-4/-5 (9-21 and 9-22): all Kaava rows aligned, N defined as its own row, fraction N/(c_j(m_j+m_v)) intact, no stacked array numerators.
-- L3-1280-9 (9-23, eight rows), L3-1280-1/-2 (9-19, 9-20), L2-1280-5/-7 and L3-1280-8 (neighbouring tasks and the energy-bars figure beside 9-18): layout intact.
+- Delta: the three re-set Kaava steps, 1280 px, solutions open.
+- fy3-14-open-exercises-L2-1280-4 (s solved in one fraction), -6, L3-1280-2 to -4 (9-20, 9-21), and -5 to -9 downscaled (9-22 Kaava and neighbours).
+- Fractions with brackets legible, no stacked array numerators, nothing clipped.
 - Hash same at start and end.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 4

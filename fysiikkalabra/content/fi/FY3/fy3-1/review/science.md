@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: d0adac9f9c5840c1
+CONTENT-HASH: db7d784a8208138f
 
 ## Blocking
 
 ## Polish
-- lessons/FY3/fy3-1/lesson-answers.py — still computes only the retrieval numbers (carried over from round 1); add the worked example, siirto, check-2, kalibrointi, pred feedback and exit-ticket numbers so the inquiry has a computed source.
-- lesson.md:206 — the formula name says "Maan pinnalla" while the section also applies G = mg on other bodies; the next sentence covers it (C), as noted before.
 
 ## Checked
-- Delta: inquiry.json conclusion `explain` (after exp-1, exp-2) loses the criterion "Erotin simulaation laskemat arvot mittauksista"; the model answer still says the sim computes G = mg and only illustrates the model, so the model-value rule holds.
-- Each of the three remaining conclusion criteria (G/m constant in one place; mass invariant, weight varies; force meter measures interaction) is stated in the model answer and agrees with the theory and glossary.
-- Delta: check-3 loses "Erotan, että voimamittari mittaa painoa, ei massaa"; the three remaining criteria (mass in kg, invariant; weight a force in N measuring the interaction; G = mg with Moon g about one sixth) are all in the model answer.
-- Recomputed: 1,62/9,81 = 0,165, about 1/6; the model answer's "jousi venyy kuudesosan" follows from the proportional spring (Hooke range), consistent with the lesson's force-extension figure.
-- No criterion now asks for something the prompt or model answer does not give; no physics, number or option changed, and nothing else in the diff touches the sim, figures or exercises.
-- Content hash the same at the start and the end of the review.
+- Delta only (inquiry.json); the rest stands as passed earlier.
+- Conclusion model answer: a force meter measures force, not mass; right, and consistent with the same 10 kg giving 98.1 N on Earth, 16.2 N on the Moon and 248 N on Jupiter (recomputed; g values match sim.js).
+- check-2 recomputed: 440 N / 50 kg = 8.8 m/s²; the mistake values 0.114 and 44.9 are right.
+- check-2 rounding reason: 440 N has three significant figures by the house rule, 50 kg two, so the mass limits the answer to two; the new reason is right.
+- check-3 criterion: mass = how much matter the object contains, unit kg, same on the Moon and Earth; agrees with the glossary, the model answer and the theory; "ainemäärä" (a different quantity, mol) is no longer used in the lesson.
+- exp-2 marked core: setup unchanged; mass locked at 10 kg, only the body varies, so g is isolated; it tests prediction 2 and feeds the conclusion.
+- Hash the same at the start and the end.

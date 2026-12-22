@@ -1,16 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: ba0c9ef6849578b3
+CONTENT-HASH: b8f6d1fc17f18d53
 
 ## Blocking
 
 ## Polish
-- [Minor] sim canvas at 1280 px — the plot panel's soft shadow and the glass reflections are very faint. They are decoration, so nothing is needed.
+- [Minor] for pedagogy: inquiry.json, sovella exercises lead text: the added "Use these values ..." sentence never renders (scripts/inquiry.py drops the exercises lead), so students do not see it; c, s and r are still in the theory water table. Put the values where they render if that was the fix.
 
 ## Checked
-- Delta (sim.js graphics only): sim-390, sim-t25-390 (ice melts), sim-t100-390 (boiling), sim-t50-1280 (water warms).
-- The container glass, water gradient, ice cubes, piston, heater, thermometer and plot panel render cleanly. Labels, ticks and the T and t axis units are unobstructed. Curve, halo and marker read clearly.
-- The temperature colour is still on the water, the thermometer and the ice outline. The geometry is unchanged. Nothing is clipped or overflows at 390 px, and the readout text is untouched.
-- Decimal sign: the English page readout shows a decimal point (for example 49.4 °C), as the new DEC code intends.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+- batch delta review: theory-1280-1..4 (triple-point text agrees with the phase diagram), open-tarkista-1280-1..5, stage-sovella-390, stage-exercises-390. The Find-the-error card (optional Example 2) is collapsed in every capture; its change was judged from the packet diff, not seen rendered.

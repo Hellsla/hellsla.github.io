@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 87c075867f6db72b
+CONTENT-HASH: 71200cecd1876e3e
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] Mallivastaus Kaava rows (s1 b): the four-row derivation (Q = PΔt, Q = cmΔT, ...) is aligned at "=" but the first rows sit indented relative to the last; acceptable, could share one left edge.
-- [Minor] fig fy3-s1-graph at 390 px: labels render at about 12 px (figure shown at half scale); readable, but a larger tick/label size would help on phones.
-- [Minor] Wide screens: the Mallivastaus column leaves the right half empty at 1280 px (one-column rule, not a defect).
+- [Minor] solutions.md fy3-s1-graph at 390 px — tick labels are about 10 px, and the blue dashed line through the 40 and 60 min points lies almost wholly under the orange curve — enlarge the figure labels and draw the blue line over the curve, extended a little past the data.
 
 ## Checked
-- Captures opened (Finnish folder): top-390, fig-1-390, stage-fy3-s1-390-1/-2/-7, stage-fy3-s2-390-1/-5, stage-fy3-s3-390-1/-6, page-1280-3 and -12.
-- Task statements, data tables, parts a-e, open model answers, formulas (aligned chains, thin-space units, fractions), the graph (axes with units, data markers distinct from the curve, dashed tangent and line labelled) all readable, nothing clipped or overflowing.
-- The graph's labels and prose were judged for the English version from the packet text (same LaTeX labels, same structure); no captures exist for it.
+- Built-page captures (scratchpad sovshots; the packet's tool captures Finnish only): all 24 en-390 slices, en-1280-00, -01, -03, -07, -11, -14, and an enlarged crop of the graph.
+- Tasks, tables, model answers, formula blocks, marking cards: nothing clipped, no red KaTeX, English reads naturally.
 
 ## Scores
-illustrations 4 · typography 5 · English 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

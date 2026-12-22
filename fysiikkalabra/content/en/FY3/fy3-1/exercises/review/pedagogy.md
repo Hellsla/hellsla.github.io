@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: f6fcacc2bacbb728
+CONTENT-HASH: ac2cbd67ba2ed09c
+
 ## Blocking
 (none)
+
 ## Polish
-(none)
+- content/en/FY3/fy3-1/exercises/exercises.json (fy3-1-L2-02) — "How many eggs ... weigh as much" has the non-integer answer 6.1 — ask "How many times as many eggs ...".
+
 ## Checked
-- Delta: only the label in the spring-calibration Formula row changed, "(c: spring constant)" to "(c = x/F)"; no number, unit or answer changed.
-- "c = x/F" is the extension per unit force, which fits the row $x/m = c\,g$ since $F = G = mg$; no term FY3 does not teach remains (my earlier Polish item is closed).
-- The row still leads to the symbolic form the Substitution step uses.
-- Judged from the diff and solutions.md on disk; captures not opened.
+- L2-02 ratio task: m cancels, symbolic N derived, numbers check (9.81/1.62 = 6.06).
+- Solution principle and reasonableness can be followed; level 2 is right.

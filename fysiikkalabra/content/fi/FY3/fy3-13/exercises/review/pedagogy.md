@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 4ff4935c29dd33cb
+CONTENT-HASH: d2c7feba8c482539
 
 ## Blocking
 None.
@@ -8,7 +8,6 @@ None.
 None.
 
 ## Checked
-- Each Kaava step now starts from the basic equation(s) or law and reaches the solved symbolic form that Sijoitus uses; no combined formula opens a derivation.
-- The derivation steps are consistent with the quantities named in Sijoitus; answers, units and Sijoitus unchanged.
-- Added paragraph breaks and moved remarks in long model answers help reading and change no content.
-- Aligned blocks are short enough for a phone.
+- Delta: L2-01 sanity check now gives 260 °C per bar and 270 °C per 1,05 bar, consistent with the slope.
+- L3-03: ratio no longer presented as diagnosing the cause; a testable hypothesis and ice-water test are modelled.
+- Model answer refutes or supports the hypothesis; captures not available.

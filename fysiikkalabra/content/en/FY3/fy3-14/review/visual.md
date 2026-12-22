@@ -1,20 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 764f55af5cabb8ef
+CONTENT-HASH: f50dab3ab3238dd7
 
 ## Blocking
 
 ## Polish
-- [Minor] sim canvas, floating cubes (t100-1280) — the cubes now sit almost fully submerged, only about 8 % above the surface, so they read as small blue ticks on the waterline. This is physically right for ice; optionally give the cubes a slightly lighter outline so they stay visible on the blue water.
-- [Minor] sim canvas at 1280 px — the legend still sits close to the vessel bottom and the chart box edge (carried from the previous report, optional spacing).
-- [Minor] sim canvas, cold-ice states — the readout "ice − 17,7 °C" still has a wide gap after the minus sign (carried from the previous report). Use `{-}` when the sim is next edited.
+- [Minor] inquiry.json exercises `text` — the added values sentence is never rendered (scripts/inquiry.py sets the exercises lead text to "", teacher 2026-11-04) — the values are visible only in the theory table; put them in the exercise texts if tasks must carry them.
+- [Minor] lesson.md example, steps 3 and 5 (example-390) and summary — T is written without the "0 °C +" that the theory formula now has, yet the chain ends "= 0 °C + 6.05 K" — write the same formula in all places (for science).
+- [Minor] lesson.md graph paragraph ("at 0 °C", "20 °C") and the graph's aria-label ("Tv") — plain quantities in untouched text and a Finnish subscript — set as maths; use T_w.
 
 ## Checked
-- Delta: sim.js only (the FLOAT constant for the cubes' depth, the arrows' new start and end, and the extra colour stop in tempColor).
-- Opened sim-390 (start state: cubes on the rack above the vessel), sim-t50-390 (melting), sim-t25-1280 (melting), sim-t100-1280 (end state).
-- The cubes now float with a small part above the surface. The orange heat arrows end at the cubes' undersides and stay inside the water. Bars, legend and readout are unchanged, legible and not clipped.
-- The new pale-cream colour stop is not visible in these states, which hold water at 0–20 °C. The tint is a presentation detail, so I did not open a mid-temperature capture.
-- Page layout around the sim is intact at 390 and 1280 px (readouts, sliders, closed boxes).
-- Not opened: the figures, worked example and exercises, which the diff does not touch.
-
-## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+batch delta review: changed text read in the packet diff; fig-1..4-390, fig-row-1280, sim-390, example-390-1..3, theory-1280-1..3, stage-sovella-390, stage-exercises-390-1, open-tarkista-1280-1..5 opened.

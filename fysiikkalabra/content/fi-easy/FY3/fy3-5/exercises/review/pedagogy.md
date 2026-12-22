@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 10d12fc7d13ecf10
+CONTENT-HASH: e36af6c3111c763c
+
 ## Blocking
 (none)
+
 ## Polish
-(none)
+- exercises.json fy3-5-L1-05: kysytyn ratkaiseminen Q = ΔU − W on uudelleenjärjestely eli ohjeen mukaan lähempänä tasoa 2; tason 1 minimi täyttyy ilmankin.
+
 ## Checked
-- Delta: only the Kaava step of the model solutions changed. The packet diff shows the new Kaava lines run together; the files on disk hold them as aligned display blocks (one equation per row, equals signs aligned), so the diff is a flattening artifact and not a defect.
-- Every Kaava block starts from the basic equation or law and ends in the asked quantity solved in symbols before any substitution (CLAUDE.md read-through rule); the brackets and $ delimiters balance.
-- Steps after Kaava (Muunnokset, Sijoitus, Vastaus, Järkevyys) are unchanged and still follow from the new Kaava rows; the principle is still explained in Periaate.
-- Judged from the diff and the solutions file on disk; captures not opened. Hash unchanged at start and end.
+- Delta: L1-05 käännetty tehtävä: Q = −70 J − (−85 J) = +15 J, ratkaisu ja järkevyys täsmäävät.
+- Kuvakaappauksia ei avattu.

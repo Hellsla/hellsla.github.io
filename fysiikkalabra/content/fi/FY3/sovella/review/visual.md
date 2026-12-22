@@ -1,17 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 7ba72b23413194f3
+CONTENT-HASH: bb813d68587d5db0
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] Mallivastaus Kaava rows (s1 b): the four-row derivation (Q = PΔt, Q = cmΔT, ...) is aligned at "=" but the first rows sit indented relative to the last; acceptable, could share one left edge.
-- [Minor] fig fy3-s1-graph at 390 px: labels render at about 12 px (figure shown at half scale); readable, but a larger tick/label size would help on phones.
-- [Minor] Wide screens: the Mallivastaus column leaves the right half empty at 1280 px (one-column rule, not a defect).
+- [Minor] sovella/solutions.md fy3-s1 graph: the 40–60 min aid line (blue, dashed) lies on the orange curve and is hard to tell apart at 390 px. Fix: add a small slope triangle ($\Delta t = 20\,\text{min}$, $\Delta T = 8{,}5\,\text{K}$), or thin the curve beneath the line.
+- [Minor] fy3-s3 d Mallivastaus: "Laskettu aika on suuntaa antava arvio …" (the answer on how to use the result) renders inside the third bullet. Fix: blank line before it.
+- [Minor] fy3-s3: "$20\,\text{l/min}$" shows a serif l while volumes use \textsf{l}. Fix: \textsf{l/min}.
+- [Minor] fy3-s1 e: "Alussa ei oletettu häviöitä" is awkward. Fix: "Alussa oletettiin, ettei häviöitä ole".
 
 ## Checked
-- Captures opened (Finnish folder): top-390, fig-1-390, stage-fy3-s1-390-1/-2/-7, stage-fy3-s2-390-1/-5, stage-fy3-s3-390-1/-6, page-1280-3 and -12.
-- Task statements, data tables, parts a-e, open model answers, formulas (aligned chains, thin-space units, fractions), the graph (axes with units, data markers distinct from the curve, dashed tangent and line labelled) all readable, nothing clipped or overflowing.
-- The graph's labels and prose were judged for the Finnish version from the packet text (same LaTeX labels, same structure); no captures exist for it.
+- contact-1, -3, -4, -5, -6; fig-1-390 (enlarged) with its SVG source.
+- stage-fy3-s1-390-1, -3; stage-fy3-s2-390-6; stage-fy3-s3-390-5, -7; page-1280-2.
+- Tables, model answers, scoring boxes and axes read well; no clipping or overflow seen.
+- Hash same at start and end.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 4 · Finnish 5 · accessibility 4

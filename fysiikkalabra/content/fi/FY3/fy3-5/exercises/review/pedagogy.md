@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: a8a78cd65866b1c8
+CONTENT-HASH: a4025e0b9fd2c5de
+
 ## Blocking
-(none)
+None.
+
 ## Polish
-(none)
+- exercises.json fy3-5-L1-05: solving Q = ΔU − W with two signs is a rearrangement, closer to level 2 by the rubric; a one-sentence hint ”Käytä ensimmäistä pääsääntöä” would keep it gentle.
+
 ## Checked
-- Delta: only the Kaava step of the model solutions changed; read from solutions.md itself (the packet diff shows the aligned rows flattened). In fy3-5 the chains start from ΔU = Q + W, set W = 0 or Q = 0 explicitly and solve for the asked quantity.
-- Answers, Sijoitus and Muunnokset unchanged; Sijoitus substitutes into the last symbolic form.
-- Tasks whose asked quantity is already alone state so in one line; nothing skipped for a student who could not solve the task.
-- Judged from the solutions text; captures not opened.
+- Delta: the task now asks Q from W and ΔU; situation first, question last.
+- Solution names both signs, solves symbolically and checks the energy balance.
+- Answer +15 J matches answers.py; captures not available.

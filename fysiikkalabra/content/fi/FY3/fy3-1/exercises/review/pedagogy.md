@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: c1c4d31ab8d2e60a
+CONTENT-HASH: cf9135ab3ae5975a
+
 ## Blocking
-(none)
+None.
+
 ## Polish
-(none)
+- exercises.json fy3-1-L2-02: the answer is 6,1 eggs, not a whole number; ”Kuinka moninkertainen määrä kananmunia Kuussa painaa saman verran kuin yksi muna Maassa?” reads better.
+
 ## Checked
-- Delta: L3-04 Kaava note "(c = x/F)" replaces "jousen vakio". Read in context at solutions.md: x = cF with F = mg gives x/m = c g, so the proportion is consistent and the term problem is fixed.
-- c is defined by the quantities the lesson teaches (venymä per voima, jousen kalibrointi), so no new term appears.
-- Kaava, Sijoitus (ratio of x/m values) and answer (Mars, 3,6 m/s²) unchanged and consistent.
-- Judged from the solutions text; captures not opened.
+- Delta: L2-02 now a Moon/Earth ratio; mass cancels, solved symbolically, one step plus reasoning fits level 2.
+- Solution follows from the lesson's G = mg; the Earth value of g is named as a table value.
+- Answer 6,1 matches answers.py; captures not opened.

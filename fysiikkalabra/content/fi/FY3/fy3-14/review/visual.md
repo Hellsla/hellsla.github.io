@@ -1,17 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 55b979e0492a8589
+CONTENT-HASH: fb23b9d02fb51c3f
 
 ## Blocking
+None.
 
 ## Polish
-- [Minor] sim canvas, legend at 390 px — the legend (luovuttaa / lämmitys / sulatus) sits close under the vessel's right edge; legible, no overlap — optional: a little more space.
-- [Minor] sim canvas, sim-t100 (end state) — the ice count under the vessel reads "jäätä 25 g" while the readout says 24,7 g; the canvas rounds to whole grams — optional: one decimal for consistency with the readout.
+- [Minor] inquiry.json exercises `text` — the new default-values line is never shown (scripts/inquiry.py sets the exercises' lead to "", teacher 2026-11-04), so the change has no visible effect; the values remain in the theory — put them in the tasks that need them, or ask the teacher about showing the line.
+- [Minor] lesson.md, Lämpötasapaino ja sulaminen (theory-1280) — a whole sentence is bold ("Tässä luvussa … celsiuslämpötiloja."); house rule: bold a few words only — bold just "celsiuslämpötiloja".
+- [Minor] for science: the example's $T$ formula (steps 3 and 5) lacks the "$0\,{}^\circ\text{C} +$" the theory formula now has, and the step 5 chain changes from J : (J/K) to $0\,{}^\circ\text{C} + 6{,}05\,\text{K}$ only in its last row — write the same form in both.
 
 ## Checked
-- Delta (sim.js drawing only: floating ice cubes now mostly under the waterline, heat arrows end at the cubes' undersides and stay inside the water, new pale-cream colour stop at 37,5 °C), judged from captures.
-- Opened sim-390, sim-t25-390, sim-t50-390 (arrows under the floating cubes, inside the water), sim-1280 (start state, cubes on the tray), sim-t25-1280 and sim-t100-1280 (end state, cubes barely above the surface).
-- Findings: the cubes float with about 8 % above the surface, which is physically sensible. The arrows stay orange and short, inside the water, and do not cross the cubes. The water colours at the sampled temperatures (about 20 °C light blue, 4 to 5 °C blue, 0 °C deep blue) read cleanly, and I saw no grey-green. Labels, units, bars, dashed sulatus box and legend are intact and unclipped at both widths.
-- Not opened: the text pages, exercises and other captures (untouched by the diff). The warm-water case near 37 °C that the new colour stop targets has no capture in this packet.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+- batch delta review: sim-390, fig-1…4-390, theory-1280, stage-sovella-390, stage-tarkista-390, stage-exercises-390-1; the changed "Etsi virhe" choice/feedback is collapsed in the captures and was judged from the diff.

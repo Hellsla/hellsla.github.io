@@ -1,10 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: b64b19c74c737ff7
+CONTENT-HASH: 5665413fbcf4b9b9
+
 ## Blocking
 (none)
+
 ## Polish
-(none)
+- Ei huomautettavaa.
+
 ## Checked
-- Delta: Kaava rows derive theta_0 = -p0/k and the line through two points in steps; one added sentence names p_a and p_b.
-- No numbers, answers or levels changed.
-- Finnish unchanged in the diff apart from sentence splits; short sentences, fits a phone.
+- Delta: L2-01 järkevyys (260 ja 270 °C) laskettu; L3-03 uusi syy ja testi -osa: nollapistevirheen suunta oikein, mallivastaus seurattavissa.
+- Kuvakaappauksia ei avattu.

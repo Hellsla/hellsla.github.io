@@ -46,7 +46,7 @@
 **Kaava:** $$\dfrac{E_2}{E_1} = \dfrac{T_2}{T_1}$$
 **Muunnokset:** $T_1 = (27 + 273{,}15)\,\text{K} = 300{,}15\,\text{K}$ ja $T_2 = (327 + 273{,}15)\,\text{K} = 600{,}15\,\text{K}$
 **Sijoitus:** $\dfrac{E_2}{E_1} = \dfrac{600{,}15\,\text{K}}{300{,}15\,\text{K}} \approx 2{,}00$
-**Vastaus:** $2{,}0$-kertaiseksi, kaksi merkitsevää numeroa kuten lämpötilassa $27\,{}^\circ\text{C}$.
+**Vastaus:** $2{,}0$. Liike-energia kasvaa siis kaksinkertaiseksi. Vastauksessa on kaksi merkitsevää numeroa, kuten lämpötilassa $27\,{}^\circ\text{C}$.
 **Järkevyys:** Kelvinlämpötila noin kaksinkertaistuu ($300\,\text{K} \to 600\,\text{K}$). Celsiuslukujen suhde $327/27 \approx 12$ antaisi väärän tuloksen, koska celsiusasteikon nollakohta ei ole absoluuttinen nollapiste.
 
 ## fy3-3-L1-06

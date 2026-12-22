@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: c1c4d31ab8d2e60a
+CONTENT-HASH: cf9135ab3ae5975a
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] fy3-1-L2-02 (1-12) Vastaus: the box shows "6,1" and the line below begins "Kananmunaa, …", a capitalised fragment. Fix: "Kananmunia tarvitaan $6{,}1$; kaksi merkitsevää numeroa." or start the line "Munien lukumäärä, …".
+- [Minor] fy3-1-L2-02 Periaate: "$N$ munan painon Kuussa on oltava" is hard to parse at the sentence start. Fix: "Kuussa $N$ munan yhteispainon on oltava yhtä suuri kuin yhden munan paino Maassa."
 
 ## Checked
-- Delta (one Kaava aside in fy3-1-L3-04 changed to `(c = x/F)`). Captures in content/fi/FY3/fy3-1/review/shots, 1280 px.
-- fy3-1-open-exercises-L3-1280-4 (1-22 task text and table) and -5 (1-22 solution: three-row Kaava aligned at "=", clean, Muunnokset follows).
-- Nothing clipped; layout intact; the 360 px layout check is clean per packet.
+- Delta: the replaced L2-02 task and solution, 1280 px, solutions open.
+- fy3-1-open-exercises-L2-1280-1, -2 (context 1-11 and 1-12): aligned Sijoitus, fraction Kaava, nothing clipped, layout intact.
 - Hash same at start and end.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

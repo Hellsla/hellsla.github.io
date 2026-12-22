@@ -1,13 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: d4b7a6f268c8b8dd
+CONTENT-HASH: ad5fe0860c9b1a57
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-- Delta: inquiry.json item kayra, feedback of the mistake 92,5, only "joulut" → "joulet"; no number, symbol or formula changed.
-- Recomputed: 25 · 3,7 = 92,5 (watt-hours, as the feedback says); 25 W · 3,7 · 3600 s = 333 000 J = 333 kJ = answer. The advice (hours to seconds, then joules to kilojoules) is right.
-- Hash d4b7a6f268c8b8dd at the start and the end.
+- batch delta review: 62,9 kJ available against 267 kJ needed, 0,19 kg melts, 0,61 kg left at 0 °C; one correct option; values list agrees with the course. Hash the same at the start and the end.

@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: a734d296f9991e3e
+CONTENT-HASH: c1a734a08c7e883c
+
 ## Blocking
-(none)
+None.
+
 ## Polish
-- solutions.md fy3-14-L2-04, Substitution — "The expression in the square brackets is ..." refers to brackets that no longer exist now that $K$ is a row of the Formula step. Write "The quantity $K$ is ...".
-- solutions.md fy3-14-L2-04 and the ice-and-water tasks — $K$ and $N$ are auxiliary names with no introduction, and $K$ looks like the kelvin symbol. Add "where $K$ is a shorthand for ..." or use another letter (e.g. $X$).
+- exercises.json fy3-14-L3-04: the tolerance change has no effect. templates/virhe.js judgeNumber accepts max(2 %, task tolerance, half a unit), so 331 (measurement 1 of part a) is still marked correct for part c (run with flJudge). To reject it, change the measurement data, not the tolerance: e.g. measurement 1 final temperature 8.4 °C gives about 327 kJ/kg (shown as "close", not correct); update solution and answers.py in all three languages. 373, the real forgot-the-ice error, is already rejected.
+- solutions.md fy3-14-L3-03 Formula: the sentences naming the heat terms follow the finished derivation; move them before the first aligned block.
+
 ## Checked
-- The round 1 array numerators are gone: the long numerators are now named quantities ($K$, $N$) and the last row is a short fraction, so no bracket is split across rows.
-- $K = m_\text{w}(T_\text{w} - T) - m_\text{i}T$ and $s m_\text{i} = c_\text{w}K$ are algebraically right; the second task's $N$ includes $-c_\text{i}m_\text{i}\Delta T_\text{i}$ correctly.
-- In the ice-and-water task each balance term is on its own row ($Q_\text{released}$, $Q_\text{absorbed}$), then $N$ collects the known terms, then $T = N/(c_\text{i}(m_\text{i}+m_\text{w}))$.
-- Rows start from the basic balance, symbolic to the end; no number, unit or data changed.
-- Judged from the diff and solutions.md on disk; captures not opened.
+- Delta: tolerance 0.005; effective acceptance unchanged (335, 340 accepted; 373 rejected), so no student is newly rejected.
+- L3-04 solution gives 331, 373 and 335 consistently.
+- Captures not opened.

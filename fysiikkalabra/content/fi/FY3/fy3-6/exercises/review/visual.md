@@ -1,16 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 4ad3f525c5c3781f
-SCOPE: delta added-exercise from 093bce03ecb85ed2 base 7c23a78e2fbb
+CONTENT-HASH: e2e8adac531387fa
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] fy3-6-L1-10 — the litre is set as \textsf{l}, which at 17 px reads close to a capital I ("150 l", "1 l"); keep if it is the project convention, otherwise \text{l} or "litraa" in words once.
-- [Minor] fy3-6-L1-10 Tarkempi lasku — the unit fraction \tfrac{kJ}{kg·K} is set differently from the kJ/(kg·K) of the Oletukset and Arvio lines; use one form.
+- [Minor] fy3-6-L2-08 choice "Rivi 4" feedback: "Jos rivin luulee virheelliseksi, ajattelee, että …" is awkward. Fix: "Riviä voi erehtyä pitämään virheellisenä, jos ajattelee levyyn siirtyvän energiaa, vaikka se jäähtyy."
+- [Minor] fy3-6-L2-08 solution: "Kysytty: mikä … riveistä on väärin" presumes an error; fix: "onko laskussa virhettä ja millä rivillä". "Rivi 4 on oikein: … levy luovuttaa energiaa, joten levy luovuttaa …" repeats itself; drop "joten levy luovuttaa" and write "eli $243\,\text{kJ}$ ympäristöön".
 
 ## Checked
-- Delta, added exercise only: fy3-6-open-exercises-1280-9 (task 7-10 with feedback, Vastaus/Ratkaisu, whole solution) and -8 (end of the previous task, to see the set continue).
-- Judged typography (aligned chains, order principle > symbols > substitution > result), Finnish, no figure involved, the set reading as one; layout checks by the packet.
+- Delta: L2-08 (7-18) task with rewritten line 4, choices, feedback and model answer, 1280 px.
+- fy3-6-open-exercises-L2-1280-8, -9, and -10 (next task and figure, layout intact).
+- "Laskussa ei ole virhettä" is shown last, as the task text promises.
+- Hash same at start and end.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4
