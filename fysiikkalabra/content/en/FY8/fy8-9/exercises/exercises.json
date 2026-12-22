@@ -481,9 +481,9 @@
         "reasoning"
       ],
       "text": "In a hospital laboratory there is a sample containing two radionuclides. The half-life of one is $6.0\\,\\text{h}$, and the half-life of the other is unknown but much longer. The total activity of the sample was measured for $7$ days (example data). The total activity is the sum of the activities of the two nuclides, and each follows its own decay law.\n\na) Justify why the half-life of the longer-lived nuclide should be determined using the last measurements of the table, and determine it in days.\n\nb) Deduce the activity of the longer-lived nuclide at the moment $t = 0$ and the share of the shorter-lived nuclide in the total activity at the start.\n\nc) Using the measurement point $t = 12\\,\\text{h}$, show that the data fit the half-life $6.0\\,\\text{h}$ of the shorter-lived nuclide.\n\nThe answer box takes the result of part a).",
-      "answer": 2.68,
+      "answer": 2.7,
       "unit": "d",
-      "tolerance": 0.05,
+      "tolerance": 0.07,
       "data": {
         "caption": "Total activity of the sample",
         "columns": [

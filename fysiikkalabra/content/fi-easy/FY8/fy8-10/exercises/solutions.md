@@ -594,17 +594,17 @@ $$. Lisäksi $1{,}00\,\text{g} = 1{,}00 \cdot 10^{-3}\,\text{kg}$.
 
 &= 235{,}043930\,\text{u} \\
 
-&- 140{,}914411\,\text{u} \\
+&- 140{,}914403\,\text{u} \\
 
-&- 91{,}926156\,\text{u} \\
+&- 91{,}926173\,\text{u} \\
 
 &- 2 \cdot 1{,}008665\,\text{u} \\
 
-&= 0{,}186033\,\text{u}
+&= 0{,}186024\,\text{u}
 
 \end{aligned}
 
-$$, joten $Q = 0{,}186033 \cdot 931{,}5\,\text{MeV} = 173{,}29\,\text{MeV}$. b) $$
+$$, joten $Q = 0{,}186024 \cdot 931{,}5\,\text{MeV} = 173{,}28\,\text{MeV}$. b) $$
 
 \begin{aligned}
 
@@ -628,7 +628,7 @@ $$. c) $N = \dfrac{1{,}00 \cdot 10^{-3}\,\text{kg}}{3{,}90302 \cdot 10^{-25}\,\t
 
 \begin{aligned}
 
-E &= 2{,}562 \cdot 10^{21} \cdot 173{,}29 \\
+E &= 2{,}562 \cdot 10^{21} \cdot 173{,}28 \\
 
 &\cdot 1{,}602177 \cdot 10^{-13}\,\text{J} \\
 
@@ -640,7 +640,7 @@ $$
 
 **Vastaus:** $7{,}11 \cdot 10^{10}\,\text{J}$. Vastauksessa on kolme merkitsevää numeroa, koska näytteen massassa $1{,}00\,\text{g}$ on kolme. Reaktioenergia on $173{,}3\,\text{MeV}$ molemmilla tavoilla.
 
-**Järkevyys:** Tulokset a) ja b) eroavat vain $0{,}01\,\text{MeV}$. Taulukon $\tfrac{E_\text{B}}{A}$-arvot on pyöristetty tuhannesosiin ja ne kerrotaan massaluvuilla. Pyöristysvirhe voi siksi olla enintään noin $0{,}2\,\text{MeV}$ ($$
+**Järkevyys:** Tulokset a) ja b) eroavat alle $0{,}01\,\text{MeV}$. Taulukon $\tfrac{E_\text{B}}{A}$-arvot on pyöristetty tuhannesosiin ja ne kerrotaan massaluvuilla. Pyöristysvirhe voi siksi olla enintään noin $0{,}2\,\text{MeV}$ ($$
 
 \pm 0{,}0005\,\text{MeV} \cdot (141 + 92 + 235)
 

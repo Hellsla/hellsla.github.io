@@ -221,7 +221,7 @@ E_\gamma &= 8{,}187 \cdot 10^{-14} \\
 &= 5{,}11 \cdot 10^{5}\,\text{eV} \\
 &= 511\,\text{keV}
 \end{aligned}
-$$. Energia on noin $150\,000$-kertainen näkyvän valon fotoniin verrattuna, ja jokaisessa annihilaatiossa se on sama, joten PET-laite voi hylätä fotonit, joiden energia poikkeaa siitä selvästi, koska ne ovat sironneet matkalla.
+$$. Energia on noin $150\,000$–$300\,000$-kertainen näkyvän valon fotoniin verrattuna, ja jokaisessa annihilaatiossa se on sama, joten PET-laite voi hylätä fotonit, joiden energia poikkeaa siitä selvästi, koska ne ovat sironneet matkalla.
 
 ## Esimerkki
 

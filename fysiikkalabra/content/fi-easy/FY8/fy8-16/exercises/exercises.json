@@ -307,7 +307,7 @@
       "id": "fy8-16-L3-02",
       "level": 3,
       "text": "Punaisen jättiläistähden kuumassa ytimessä kolme helium-4-ydintä voi yhtyä hiili-12-ytimeksi: $3\\,{}^{4}_{2}\\text{He} \\to {}^{12}_{6}\\text{C}$. Atomimassat ovat $m({}^{4}\\text{He}) = 4{,}002603\\,\\text{u}$ ja $m({}^{12}\\text{C}) = 12{,}000000\\,\\text{u}$. Kuinka suuri energia vapautuu yhdessä reaktiossa? Käytä $1\\,\\text{u} = 931{,}5\\,\\tfrac{\\text{MeV}}{c^2}$. Anna vastaus megaelektronivoltteina.",
-      "answer": 7.274,
+      "answer": 7.27,
       "unit": "MeV",
       "tolerance": 0.02
     },

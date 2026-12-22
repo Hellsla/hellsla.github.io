@@ -23,7 +23,7 @@ $$, so $E = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{532 \cdot 10^{-9}\
 &: 1.602 \cdot 10^{-19}\,\tfrac{\text{J}}{\text{eV}} \\
 &\approx 2.33\,\text{eV}
 \end{aligned}
-$$. The energies of photons of visible light are about $1.8$–$3.1\,\text{eV}$, and green is in the middle of this range.
+$$. The energies of photons of visible light are about $1.7$–$3.3\,\text{eV}$, and green is in the middle of this range.
 
 ## fy8-1-L1-02
 **Given:** frequency $f = 2.45\,\text{GHz}$, Planck constant $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$
@@ -64,7 +64,7 @@ hc &= 6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
 \end{aligned}
 $$, so $E = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{254 \cdot 10^{-9}\,\text{m}} = 7.821 \cdot 10^{-19}\,\text{J} = \dfrac{7.821 \cdot 10^{-19}}{1.602 \cdot 10^{-19}}\,\text{eV} = 4.882\,\text{eV}$
 **Answer:** $4.88\,\text{eV}$, three significant figures like the wavelength $254\,\text{nm}$.
-**Reasonableness:** With round numbers $E \approx 1240\,\text{eV}\,\text{nm} : 254\,\text{nm} \approx 4.9\,\text{eV}$. The energy of a UV-C photon is clearly greater than the $1.8$–$3.1\,\text{eV}$ of visible light, and this is exactly why it damages the genetic material of microbes.
+**Reasonableness:** With round numbers $E \approx 1240\,\text{eV}\,\text{nm} : 254\,\text{nm} \approx 4.9\,\text{eV}$. The energy of a UV-C photon is clearly greater than the $1.7$–$3.3\,\text{eV}$ of visible light, and this is exactly why it damages the genetic material of microbes.
 
 ## fy8-1-L1-05
 **Given:** work function of zinc $W = 4.31\,\text{eV}$, photon energy $hf = 5.00\,\text{eV}$

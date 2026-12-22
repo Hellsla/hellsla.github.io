@@ -221,7 +221,7 @@ E_\gamma &= 8.187 \cdot 10^{-14} \\
 &= 5.11 \cdot 10^{5}\,\text{eV} \\
 &= 511\,\text{keV}
 \end{aligned}
-$$. This energy is about $150\,000$ times that of a photon of visible light, and it is the same in every annihilation, so a PET scanner can reject photons whose energy differs clearly from it, because they have scattered on the way.
+$$. This energy is about $150\,000$–$300\,000$ times that of a photon of visible light, and it is the same in every annihilation, so a PET scanner can reject photons whose energy differs clearly from it, because they have scattered on the way.
 
 ## Worked example
 

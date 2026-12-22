@@ -155,7 +155,7 @@ def alkuaineet():
             "luvussa Massavaje ja ytimen sidosenergia. Huippu on raudan ja nikkelin alueella, noin 8,8 MeV, ja rauta-56 on merkitty; huippuun on vedetty "
             "pystysuora katkoviiva. Huipun vasemmalla puolella oranssi nuoli: fuusio tähdissä tuottaa ytimiä heliumista "
             "rautaan ja vapauttaa energiaa. Huipun oikealla puolella harmaa nuoli: rautaa raskaammat ytimet syntyvät "
-            "neutronisieppauksessa supernovissa ja neutronitähtien törmäyksissä.")
+            "neutronisieppauksessa punaisissa jättiläistähdissä, supernovissa ja neutronitähtien törmäyksissä.")
     ax = _eb_axes(f)
     a = EB.a
     xf = ax.X(56)

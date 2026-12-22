@@ -313,7 +313,7 @@ The type of soil affects how deep the caesium has sunk and how well plants and f
 
 The concentration depends on the species and the place, and there are often few samples: only $2$ from Rovaniemi. In a small sample chance matters a lot. The measurement also has its own uncertainty, and the randomness of the decays varies from one measurement to the next. A reliable estimate needs many samples of the same species and place.
 
-**Answer:** $40\,\%$ is left (more exactly $39.7\,\%$). The answer has two significant figures, because the half-life is given as "about $30\,\text{a}$".
+**Answer:** $40\,\%$ is left (more exactly $39.7\,\%$). The answer has two significant figures, because the actual half-life is $30.1\,\text{a}$ and $30\,\text{a}$ is a rounding.
 
 **Reasonableness:** Forty years is a little more than one half-life ($30\,\text{a}$) but clearly less than two ($60\,\text{a}$). So the share left must be less than $50\,\%$ but more than $25\,\%$. The result $40\,\%$ is in this range. It fits the source's statement that caesium can still be measured but its amount has decreased.
 
@@ -403,7 +403,7 @@ $$, that is, $80\,\%$ of the total activity. c) At $12\,\text{h}$ the activity o
 
 $$. The initial activity $800\,\text{MBq}$ has halved twice ($12\,\text{h} = 2 \cdot 6.0\,\text{h}$): $\tfrac{800\,\text{MBq}}{4} = 200\,\text{MBq}$, which matches.
 
-**Answer:** $2.68\,\text{d}$, three significant figures like the activities of the table.
+**Answer:** about $2.7\,\text{d}$.
 
 **Reasonableness:** The result $2.68\,\text{d} = 64.4\,\text{h}$ is much longer than $6.0\,\text{h}$, as the task requires. With a third pair of points the result stays almost the same: $A(120\,\text{h}) = 55.9\,\text{MBq}$ and $A(168\,\text{h}) = 32.8\,\text{MBq}$ give $T_2 = \tfrac{48\,\text{h} \cdot 0.69315}{\ln 1.704} = 62.4\,\text{h} \approx 2.6\,\text{d}$, which is close to the result, considering the random variation of the measurement points.
 

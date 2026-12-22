@@ -231,7 +231,7 @@ Kun $N = 50$, sivukaistojen $6$ ja $7$ ($\pm 2{,}5$) ero tummiin ($3$–$5$; $\p
 \begin{aligned}
 3 + 6 + 3 + 22 + 5 + 7 + 4 &= 50
 \end{aligned}
-$$. Keskikaistan osuus pysyy noin puolessa kaikista osumista ($44\,\%$, $49{,}6\,\%$, $47{,}5\,\%$), mutta se heilahtelee pienellä $N$:llä eniten. Jos fotonit kulkisivat kuulien tavoin, tummille kaistoille osuisi suunnilleen yhtä paljon kuin kirkkaille sivukaistoille eikä tummia raitoja syntyisi. Nyt tummille kaistoille osuu vain noin $4\,\%$ osumista (esimerkiksi $\tfrac{208}{5000} = 4{,}2\,\%$).
+$$. Keskikaistan osuus pysyy noin puolessa kaikista osumista ($44\,\%$, $49{,}6\,\%$, $47{,}5\,\%$), mutta se heilahtelee pienellä $N$:llä eniten. Jos fotonit kulkisivat kuulien tavoin, tummille kaistoille osuisi suunnilleen yhtä paljon kuin kirkkaille sivukaistoille eikä tummia raitoja syntyisi. Nyt kullekin tummalle kaistalle osuu vain noin $4\,\%$ osumista (esimerkiksi $\tfrac{208}{5000} = 4{,}2\,\%$), neljälle yhteensä noin $16\,\%$.
 
 ## fy8-4-L2-06
 **Annettu:** tulevan säteilyn aallonpituus $\lambda = 71{,}10\,\text{pm}$ ja sironneen säteilyn aallonpituudet $\lambda'$ kulmilla $\theta = 30\,{}^\circ$, $60\,{}^\circ$, $90\,{}^\circ$, $120\,{}^\circ$ ja $150\,{}^\circ$ (taulukko)
@@ -429,7 +429,7 @@ E &\approx \dfrac{1240\,\text{eV}\,\text{nm}}{0{,}0711\,\text{nm}} \\
 \dfrac{E}{m_\text{e}c^2} &\approx \dfrac{17{,}4\,\text{keV}}{511\,\text{keV}} \\
 &\approx 0{,}034
 \end{aligned}
-$$ Fotonin energia on vain noin kolme prosenttia lepoenergiasta, joten elektroni saa törmäyksessä vain pienen osan energiasta: Comptonin ilmiössä aallonpituus kasvaa tällöin vain muutaman prosentin, kuten sirontakokeessa, jossa aallonpituus $0{,}0711\,\text{nm}$ kasvoi arvoon $0{,}0735\,\text{nm}$ eli noin $3{,}4\,\%$. Näkyvän valon fotonin energia on vielä tuhatkertaa pienempi.
+$$ Fotonin energia on vain noin kolme prosenttia lepoenergiasta, joten elektroni saa törmäyksessä vain pienen osan energiasta: Comptonin ilmiössä aallonpituus kasvaa tällöin vain muutaman prosentin, kuten sirontakokeessa, jossa aallonpituus $0{,}0711\,\text{nm}$ kasvoi arvoon $0{,}0735\,\text{nm}$ eli noin $3{,}4\,\%$. Näkyvän valon fotonin energia on vielä tuhansia kertoja pienempi.
 
 ## fy8-4-L2-09
 **Annettu:** kuvasta luetut energiatasot $E_3 = -3{,}0\,\text{eV}$ ja $E_1 = -8{,}0\,\text{eV}$; $c = 2{,}998 \cdot 10^8\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$

@@ -23,7 +23,7 @@ $$, joten $E = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{532 \cdot 10^
 &: 1{,}602 \cdot 10^{-19}\,\tfrac{\text{J}}{\text{eV}} \\
 &\approx 2{,}33\,\text{eV}
 \end{aligned}
-$$. Näkyvän valon fotonien energiat ovat noin $1{,}8$–$3{,}1\,\text{eV}$, ja vihreä on tämän välin keskellä.
+$$. Näkyvän valon fotonien energiat ovat noin $1{,}7$–$3{,}3\,\text{eV}$, ja vihreä on tämän välin keskellä.
 
 ## fy8-1-L1-02
 **Annettu:** taajuus $f = 2{,}45\,\text{GHz}$, Planckin vakio $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$
@@ -64,7 +64,7 @@ hc &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
 \end{aligned}
 $$, joten $E = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{254 \cdot 10^{-9}\,\text{m}} = 7{,}821 \cdot 10^{-19}\,\text{J} = \dfrac{7{,}821 \cdot 10^{-19}}{1{,}602 \cdot 10^{-19}}\,\text{eV} = 4{,}882\,\text{eV}$
 **Vastaus:** $4{,}88\,\text{eV}$, kolme merkitsevää numeroa kuten aallonpituudessa $254\,\text{nm}$.
-**Järkevyys:** Pyöreillä luvuilla $E \approx 1240\,\text{eV}\,\text{nm} : 254\,\text{nm} \approx 4{,}9\,\text{eV}$. UV-C-fotonin energia on selvästi suurempi kuin näkyvän valon $1{,}8$–$3{,}1\,\text{eV}$, ja juuri siksi se vaurioittaa mikrobien perimää.
+**Järkevyys:** Pyöreillä luvuilla $E \approx 1240\,\text{eV}\,\text{nm} : 254\,\text{nm} \approx 4{,}9\,\text{eV}$. UV-C-fotonin energia on selvästi suurempi kuin näkyvän valon $1{,}7$–$3{,}3\,\text{eV}$, ja juuri siksi se vaurioittaa mikrobien perimää.
 
 ## fy8-1-L1-05
 **Annettu:** sinkin irrotustyö $W = 4{,}31\,\text{eV}$, fotonin energia $hf = 5{,}00\,\text{eV}$

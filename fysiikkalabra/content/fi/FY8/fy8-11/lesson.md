@@ -299,7 +299,7 @@ $$.
 
 <!-- vaihe -->
 
-**Järkevyys.** Pyöreillä luvuilla massaero on noin $0{,}19\,\text{u}$, ja $0{,}19 \cdot 900\,\text{MeV} \approx 171\,\text{MeV}$. Tulos on myös samaa suuruusluokkaa kuin sidosenergiakuvaajasta saatava arvio: $236$ nukleonin sidosenergia nousee noin $0{,}9\,\text{MeV}$ nukleonia kohti, eli noin $210\,\text{MeV}$.
+**Järkevyys.** Pyöreillä luvuilla massaero on noin $0{,}19\,\text{u}$, ja $0{,}19 \cdot 900\,\text{MeV} \approx 171\,\text{MeV}$. Sama saadaan sidosenergioista: tuotteiden $1174\,\text{MeV} + 783\,\text{MeV}$ miinus uraanin $1784\,\text{MeV}$ on noin $173\,\text{MeV}$. Vapailla neutroneilla ei ole sidosenergiaa.
 
 ## Yleinen virhekäsitys
 Moni ajattelee, että fissiossa tai fuusiossa jokin osa ytimestä "muuttuu energiaksi", esimerkiksi että osa nukleoneista häviää. Nukleonien määrä kuitenkin säilyy: fissiossa ennen reaktiota on $236$ nukleonia ja sen jälkeen samoin $236$. Massa pienenee siksi, että tuotteiden nukleonit ovat tiukemmin sidottuja, ja suurempi sidosenergia tarkoittaa pienempää kokonaismassaa. Vapautunut energia on tuotteiden liike-energiaa ja säteilyä.

@@ -618,17 +618,17 @@ $$ and $1.00\,\text{g} = 1.00 \cdot 10^{-3}\,\text{kg}$.
 
 &= 235.043930\,\text{u} \\
 
-&- 140.914411\,\text{u} \\
+&- 140.914403\,\text{u} \\
 
-&- 91.926156\,\text{u} \\
+&- 91.926173\,\text{u} \\
 
 &- 2 \cdot 1.008665\,\text{u} \\
 
-&= 0.186033\,\text{u}
+&= 0.186024\,\text{u}
 
 \end{aligned}
 
-$$, so $Q = 0.186033 \cdot 931.5\,\text{MeV} = 173.29\,\text{MeV}$. b) $$
+$$, so $Q = 0.186024 \cdot 931.5\,\text{MeV} = 173.28\,\text{MeV}$. b) $$
 
 \begin{aligned}
 
@@ -652,7 +652,7 @@ $$. c) $N = \dfrac{1.00 \cdot 10^{-3}\,\text{kg}}{3.90302 \cdot 10^{-25}\,\text{
 
 \begin{aligned}
 
-E &= 2.562 \cdot 10^{21} \cdot 173.29 \\
+E &= 2.562 \cdot 10^{21} \cdot 173.28 \\
 
 &\cdot 1.602177 \cdot 10^{-13}\,\text{J} \\
 
@@ -664,7 +664,7 @@ $$
 
 **Answer:** $7.11 \cdot 10^{10}\,\text{J}$, three significant figures like the mass of the sample $1.00\,\text{g}$. The reaction energy is $173.3\,\text{MeV}$ both ways.
 
-**Reasonableness:** The results a) and b) differ by only $0.01\,\text{MeV}$, because the $\tfrac{E_\text{B}}{A}$ values of the table are rounded to thousandths and are multiplied by the mass numbers, so the rounding error can grow to at most about $0.2\,\text{MeV}$ ($$
+**Reasonableness:** The results a) and b) differ by less than $0.01\,\text{MeV}$, because the $\tfrac{E_\text{B}}{A}$ values of the table are rounded to thousandths and are multiplied by the mass numbers, so the rounding error can grow to at most about $0.2\,\text{MeV}$ ($$
 
 \pm 0.0005\,\text{MeV} \cdot (141 + 92 + 235)
 
