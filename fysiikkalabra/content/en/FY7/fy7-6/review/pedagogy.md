@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 4b12d65f6315baf5
+CONTENT-HASH: a05b68c7484d355a
 
 ## Blocking
 (none)
@@ -12,4 +12,5 @@ CONTENT-HASH: 4b12d65f6315baf5
 - Path: prior induction chapter, hook, two predictions with refuting model values, simulation, two controlled experiments, conclusion, theory, staged example, transfer, checks, exit ticket; the opening question is answered.
 - Changes since the last review read against the Finnish: three-step section, "cross-section", air-resistance note and slit-loop howto sentence are faithful and clear.
 - Slit tube run in the English preview at 390 px: loops visible, label "copper, slit", decimal point on the canvas.
+- Lesson text, inquiry and exit ticket of this language then read in full: same content and order as the Finnish, understandable.
 - Exercises not judged (separate review).
