@@ -40,7 +40,7 @@
     },
     {
      "text": "The plasma stays hot ten times longer than in earlier machines.",
-     "feedback": "$Q$ is a ratio of two powers, not of two times. A long pulse is a different goal: WEST and EAST hold records for duration."
+     "feedback": "$Q$ is a ratio of two powers, not of two times. A long pulse is a different goal: in December 2026 the tokamak WEST held a plasma for more than $38$ minutes."
     }
    ]
   },
@@ -83,11 +83,11 @@
     },
     {
      "text": "About $0.2\\ \\text{g}$ (grams)",
-     "feedback": "A thousand times too much. JET used $0.21\\ \\text{mg}$. A nuclear reaction releases about $17.6\\ \\text{MeV}$, millions of times the few electronvolts of a chemical reaction, so a tiny mass is enough."
+     "feedback": "A thousand times too much. JET used $0.21\\ \\text{mg}$. A nuclear reaction releases about $17.6\\ \\text{MeV}$, millions of times the few electronvolts per atom of a chemical reaction, so a tiny mass is enough."
     },
     {
      "text": "About $20\\ \\text{g}$ (grams)",
-     "feedback": "This would be about a hundred thousand times the real amount, $0.21\\ \\text{mg}$. Compare the energy of one reaction: $17.6\\ \\text{MeV}$ in fusion, a few $\\text{eV}$ when one molecule burns."
+     "feedback": "This would be about a hundred thousand times the real amount, $0.21\\ \\text{mg}$. Compare the energy of one reaction: $17.6\\ \\text{MeV}$ in fusion, a few $\\text{eV}$ for each atom that burns."
     },
     {
      "text": "About $1.5\\ \\text{kg}$ (kilograms)",
@@ -400,7 +400,7 @@
     },
     {
      "text": "The plasma is too cold to release dangerous amounts of energy.",
-     "feedback": "The plasma is the hottest thing on Earth, over $100$ million kelvin. It is safe because it holds very little fuel and stops when it cools, not because it is cold."
+     "feedback": "The plasma is extremely hot, over $100$ million kelvin. It is safe because it holds very little fuel and stops when it cools, not because it is cold."
     }
    ]
   },

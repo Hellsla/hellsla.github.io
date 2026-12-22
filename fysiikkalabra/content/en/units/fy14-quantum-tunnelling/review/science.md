@@ -1,6 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: a0f3206874d2d73a
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: b3948e418133d401
 
-1. Blocking: none
-2. Checked: The first box is gone and nothing refers to it. The box after the `barrier` figure (a wave decays inside the barrier, a small wave comes out, so there is a small probability) matches line 3359 and is correct at this level; the table that follows does not depend on it. The box after the de Broglie formula (same E_k: p = sqrt(2mE_k) is smaller for the electron, so its lambda is longer) is correct and follows lines 3399-3403. No figures moved. Fences and LaTeX are well formed. Hash is the same at start and end.
+## Blocking
+None.
+
+## Polish
+- unit.json:17: the source entry for Taylor 1909 is still the double-slit page; the needle and "less than one photon" come from the G. I. Taylor page.
+
+## Checked
+Delta f811d9ee..HEAD.
+- Taylor 1909: en.wikipedia.org (G. I. Taylor) says light diffracting around a sewing needle, less than one photon on average at a time. The text agrees and no longer says two slits. His 1909 article was not read.
+- Worked example "electron diffraction experiment", 100 V: λ = h/√(2meU) = 0.123 nm, comparable with 0.1–0.3 nm, so diffraction is a fitting context. Teacher.md follows. The later remark about electron microscopes is general and still right.
+- Outside the delta, still open from the audit: A10 (table is only the exponential factor; "1 eV barrier"), A11 (the fastest protons do most of the fusing).

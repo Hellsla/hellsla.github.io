@@ -1,6 +1,7 @@
 {
   "_about": "Fusion research facilities for the FY14 Global Fusion Explorer. Each fact was checked against the listed sources on the date given. Not an exhaustive list. country is today's country; country_then names the state at the time when it differed (Soviet Union, West Germany). end is null when the machine still runs or its end year was not found; for a retired machine last_seen (optional) is the latest year a source shows it running.",
   "checked": "2026-11-01",
+  "west_checked": "2026-12-22",
   "categories": {
     "tokamak": "Tokamak",
     "spherical-tokamak": "Spherical tokamak",
@@ -876,13 +877,18 @@
       "end": null,
       "achievements": [
         "First plasma in December 2016",
-        "World record plasma duration for a tokamak: 22 min 17 s (1,337 s) on 12 February 2025"
+        "WEST's longest plasma: 38 min 42 s (2,322 s) on 10 December 2026; its previous best was 22 min 17 s on 12 February 2025",
+        "World record for the energy injected into a tokamak plasma: 4.6 GJ (10 December 2026)"
       ],
       "importance": "WEST is Tore Supra rebuilt with a tungsten divertor like ITER's. It tests how tungsten walls behave in very long plasmas. Its 2025 pulse of more than 22 minutes was the longest for any tokamak at the time.",
       "sources": [
         {
           "title": "WEST (formerly Tore Supra) (Wikipedia)",
           "url": "https://en.wikipedia.org/wiki/WEST_(formerly_Tore_Supra)"
+        },
+        {
+          "title": "CEA: WEST tokamak sets a new world record (11 December 2026)",
+          "url": "https://www.cea.fr/english/Pages/News/nuclear-fusion-CEA-WEST-tokamak-sets-new-world-record.aspx"
         }
       ],
       "note": null
@@ -1965,7 +1971,7 @@
         "Began operating at the end of 2024",
         "Company reported measurable D–T fusion and 150 million °C plasma (announced 13 February 2026)"
       ],
-      "importance": "Polaris is a pulsed field-reversed configuration machine that merges and compresses plasma rings. Helion aims to recover electricity directly from the plasma and plans a 50 MW plant for Microsoft by 2028. Its 2024 net-electricity target was not met, so its claims should be watched carefully.",
+      "importance": "Polaris is a pulsed field-reversed configuration machine that merges and compresses plasma rings. Helion aims to recover electricity directly from the plasma and plans a 50 MW plant for Microsoft; the original target year was 2028. Its 2024 net-electricity target was not met, so its claims should be watched carefully.",
       "sources": [
         {
           "title": "Helion Energy (Wikipedia)",

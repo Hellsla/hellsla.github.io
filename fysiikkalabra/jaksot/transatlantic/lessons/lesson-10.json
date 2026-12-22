@@ -29,7 +29,8 @@
     "tell the facts of the Apollo 13 mission from the details that stories change, using NASA as the source;",
     "share a limited electrical energy between systems with $E=Pt$, keep a reserve and say which systems cannot be switched off;",
     "build a simple mechanical model of an adapter from a few materials and test it against criteria set before you build;",
-    "write a Mission Failure Analysis in five questions: what failed, why, what it changed, what was done and what to do next."
+    "write a Mission Failure Analysis in five questions: what failed, why, what it changed, what was done and what to do next;",
+    "explain in English what failed and why, with sentences such as “The cause was … . Because of this, … .”"
    ],
    "lead": "By the end of this lesson you can:"
   },
