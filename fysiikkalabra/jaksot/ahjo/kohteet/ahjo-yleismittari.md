@@ -10,7 +10,7 @@ Kytke punainen LED ja $330\,\Omega$:n vastus paristokoteloon. Mittaa jännite ri
 
 ### Muokkaa
 
-Ota paristo pois ennen vaihtoa ja toista työvaiheet 3–6. Vaihda LEDin ja vastuksen tilalle summeri ja mittaa sen virta. Kytke summerin plusjalka mittarin kautta paristokotelon plusnapaan.
+Ota paristo pois ennen vaihtoa. Vaihda LEDin ja vastuksen tilalle summeri. Kytke summerin plusjalka mittarin kautta paristokotelon plusnapaan. Mittaa summerin virta toistamalla työvaiheet 3–6.
 
 ### Haasta itsesi
 

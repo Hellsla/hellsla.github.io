@@ -10,7 +10,7 @@ Connect a red LED and a $330\,\Omega$ resistor to the battery holder. Measure th
 
 ### Modify
 
-Take out a battery before the change and repeat Steps 3–6. Replace the LED and the resistor with a buzzer and measure its current. Connect the buzzer's plus leg to the battery holder's plus terminal through the meter.
+Take out a battery before the change. Replace the LED and the resistor with a buzzer. Connect the buzzer's plus leg to the battery holder's plus terminal through the meter. Measure its current by repeating Steps 3–6.
 
 ### Challenge yourself
 
