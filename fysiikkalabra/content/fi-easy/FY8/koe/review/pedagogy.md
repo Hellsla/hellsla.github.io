@@ -1,14 +1,15 @@
-VERDICT: FAIL
-CONTENT-HASH: 3fc219f163af225e
+VERDICT: PASS
+CONTENT-HASH: 889c330e0029a65d
 
 ## Blocking
-- tasks.json:793 (fy8-k6 c) — the new text prints $R=R_0e^{-\mu d}$ on the same page as part b, which asks the student to find how $R$ depends on $d$. It gives away b's model: 1 p for choosing $\ln R$ against $d$ and 1 p for concluding exponential decay. The exam guideline says a demanding part does not name the formula. — Keep the chapter reference and drop the formula: "Vaimennuskerroin $\mu$ on heikennyslain vakio. Käytä lakia nettopulssinopeudelle (luku *Ionisoiva säteily ja elimistö*)." Change the Finnish source with it.
+None.
 
 ## Polish
 None.
 
 ## Checked
+- k6 c: the printed formula is gone, so part b's model is no longer disclosed; my earlier Blocking is resolved.
+- k6 c still defines $\mu$ as the attenuation-law constant for the net pulse rate and gives the chapter, so the student knows what to determine; rubric and solution agree.
 - k5 b: visible-photon range 1.7–3.3 eV leaves the conclusion (below 10.2 eV) unchanged.
-- k2 d: the energy-gap term is used consistently in the rubric and solution.
-- k6 c: defining $\mu$ and saying that $R$ is the net rate is otherwise helpful.
-- Delta since the last verdict; earlier checks and Polish stand.
+- k2 d: the energy-gap term is used consistently in rubric and solution.
+- Delta since the last PASS; earlier checks and Polish stand. No new captures.
