@@ -1,18 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: d75de9bbe0ea70cc
+CONTENT-HASH: 0adc12bb231bdc39
 
 ## Blocking
-(none)
 
 ## Polish
-(none new)
+- [Minor] solutions.md k4 a) chart (en-390-19) — tick labels are small on a phone, and there are no gridlines, so bar values are hard to read off — enlarge the labels and add gridlines every 200 kWh.
+- [Minor] solutions.md k7 a) — "turns the pedals in the muscles" misplaces the phrase — "In the muscles, the chemical energy of food becomes kinetic energy that turns the pedals, but most of it ...".
+- [Minor] solutions.md k6 c), d) — "The power of wind power" is awkward — "The wind power output fell ..."; "Although the installed wind capacity is larger ...".
+- [Minor] exam score note (en-390-41) — refers to "Skills from chapters", but the label reads "Skills from the chapters" — match the label.
+- [Minor] part subtitles (en-390-00, -05) — "answer every item ..." starts in lower case under its own heading — capitalise.
 
 ## Checked
-- Delta review only (round 1), not a full review: the one changed line is k1 j option 1, "through almost freely" -> "largely pass through".
-- No English captures exist (the tool captures Finnish only): the English text was judged from source (tasks.json line 169, solutions.md line 31); its rendered layout was not seen.
-- Opened, Finnish captures of the same component: content/fi/FY2/koe/review/shots/contact-1.png, FY2-koe-page-390-4.png, -390-5.png, -390-7.png. The option wraps cleanly; the English string is shorter than the Finnish one.
-- "Greenhouse gases let the Sun's radiation largely pass through, but slow down ..." is correct, fluent English. The justification's "visible light ... almost freely" concerns visible light only and does not contradict it.
-- No figure or maths changed; the rest of the exam and earlier Polish items were not rechecked.
+- All 390 px slices en-390-00 to -41, model answers and marking opened.
+- 1280 px sample: en-1280-00, -08, -16, -27.
+- Chart, both tables, display maths and option rows: nothing clipped, overflowing or showing raw LaTeX.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 (English editorial) · accessibility 4

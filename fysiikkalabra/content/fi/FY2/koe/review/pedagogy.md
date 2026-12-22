@@ -1,18 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: c840802304e46aaf
+CONTENT-HASH: 6f85610ecedfd3c8
 
 ## Blocking
 None.
 
 ## Polish
-- fy2-k5 b rubric: "laskenta ei varastoi merkittävästi energiaa" reads more naturally as "palvelin ei varastoi".
-- Osa 3: both tasks are number-and-judgement; no experimental or data-driven design task. Acceptable (k6 reads a table, k7 builds a model); consider an experimental variant later.
-- fy2-k1-d "Sitä ei voi päätellä" is a weak distractor and k1-i is a bare multiplication; the real errors carry the items.
-- fy2-k6-d is 7 p in one calc part; the rubric splits it, but it is long. Fair for Osa 3.
+- tasks.json fy2-k5 b: the 1 p criterion "kaikkea ei saada talteen" is not asked by "Mihin ... lopulta päätyy?"; move the point to the conservation reasoning.
+- tasks.json fy2-k5 c, k6 b, k7 b: the "reasonableness" detail only repeats the answer; name an actual check (comparison, estimate) that earns the point.
+- tasks.json fy2-k4 a: criterion 2 accepts points, criterion 3 requires a bar chart and says points are not joined; make criterion 3 "perustelee valintansa: erilliset jaksot, pisteitä ei yhdistetä".
+- solutions.md fy2-k2 b: "Muunnokset: 0,88 h = 53 min" converts a value that has not yet appeared; move it after Sijoitus. In k4 b, show the sum of the twelve months.
+- tasks.json fy2-k7 d: the 2 p chain criterion and the 1 p "sähkön tuotantotapa ... ruoan tuotanto" criterion overlap; make the second about something else or merge them.
 
 ## Checked
-- Delta review of the changed lines only, since the version passed at e2e6029bdf0523d7; the rest of the exam was not re-read and rests on that pass.
-- Only change: tasks.json k1 j, correct option: the Sun's radiation passes "suurelta osin" (was "lähes esteettä").
-- The wording is more accurate (part of sunlight is reflected or absorbed on the way). The option stays the only true one and the three distractors (blocks sunlight, warmer without the effect, ozone thinning) keep their misconceptions, so the item's demand is unchanged and the new phrase gives no extra clue that matters.
-- The k1 j justification still says visible light passes almost freely. That is a claim about visible light, not all solar radiation, so it does not contradict the option.
-- practice.py check FY2/koe is OK. Hash c840802304e46aaf matches the packet.
+- Osa 1: ten items over all eight chapters; distractors are real errors; changed items c (12 Wh) and j (three parallel distractors) work and match solutions and answers.py.
+- Osa 2 and 3: parts rise in demand, no prompt names the model or formula, points sum to 15 and 20.
+- Graph from data, uncertainty, explanation and energy model are covered; k6 reads a table, k7 judges a comparison.
+- Solutions are followable and common mistakes realistic; workload fits 120 min.
+- practice.py check OK (per packet).

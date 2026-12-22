@@ -1,19 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: d75de9bbe0ea70cc
+CONTENT-HASH: 0adc12bb231bdc39
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-1. solutions.md keeps the Finnish headings "### Yleisiä virheitä" and "### Hyväksytään myös" (lines 33, 87, 147, 153 and others). I assume these are parser keys, as in the FY1 translation. If the page shows them, an English reader sees Finnish. Check the built page, or have the build map them to "Common mistakes" and "Also accepted".
-2. The translation is more verbose than the Finnish: solutions.md is about 5100 words against about 3700. Nothing is wrong, but k4 and k7 could be tightened.
-3. k6 intro: "fictional example data" and "The figures are not real measurement results" say the same thing twice. One sentence is enough.
-4. k3 c criterion: "IPCC default emission factors" is fine. Check the term "emission factor" against the English chapter fy2-8 for consistency.
-5. k1 f: the options are only prefixes on 1.6 (kW, MW, GW, TW). That is acceptable as an order-of-magnitude item. It is the same as the Finnish.
+- tasks.json fy2-k7-d — criteria 2 and 3 reward the same idea (how food and electricity are produced); merge them or give the third point to a separate idea.
+- tasks.json fy2-k7-b — the reasonableness criterion "About five bananas" is just the answer; ask for a comparison such as with the daily food energy of about $10\,\text{MJ}$, as in the solution.
+- tasks.json fy2-k2-d — a point is tied to "About $4.3\,\text{kWh}$" although the question asks for no number; give the point for naming heat in the charger, cables and battery.
+- tasks.json fy2-k6 table — write the column heads as times ("03:00", "09:00", "18:00"); "at $3$" reads badly.
 
 ## Checked
-- Delta review of the changed lines only, since the version passed at 05b279ee6a53ec00; the rest of the exam was not re-read and rests on that pass.
-- Only change: tasks.json k1 j, correct option: the Sun's radiation passes "largely" (was "almost freely").
-- The wording is more accurate (part of sunlight is reflected or absorbed on the way). The option stays the only true one and the three distractors (blocks sunlight, warmer without the effect, ozone thinning) keep their misconceptions, so the item's demand is unchanged and the new phrase gives no extra clue that matters.
-- The k1 j justification still says visible light passes almost freely. That is a claim about visible light, not all solar radiation, so it does not contradict the option.
-- practice.py check FY2/koe is OK. Hash d75de9bbe0ea70cc matches the packet.
+- Structure and points match the guideline: 10 items, four 15 p tasks (choose two), two 20 p tasks (choose one), maximum 70; fits 120 minutes.
+- Chapter spread fy2-1 to fy2-8; distractors are real errors; no demanding part names its formula.
+- Parts rise from accessible to judgement; k6 and k7 differ in kind and end with evaluation.
+- Solutions are staged, principles explained, tolerances accept the rounded answers; common mistakes are realistic.
+- k4 graph, uncertainty and data-reading parts are answerable from the given data.
+- Full exam in the packet read; practice.py check OK. Page captures not opened.

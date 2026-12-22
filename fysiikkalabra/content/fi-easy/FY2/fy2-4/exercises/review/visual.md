@@ -1,16 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 23de26c6457f1176
+CONTENT-HASH: 3e256f18a2810abd
 
 ## Blocking
-- (none)
 
 ## Polish
-- (none)
 
 ## Checked
-- Delta: the one changed word ("Joulet ja watit …").
-- Own render of the changed sentence at 360 px (preview/ build, state opened): choice "Rivi 2" feedback of fy2-4-L2-08; correct Finnish plural, renders cleanly, no horizontal overflow.
-- Capture opened: review/shots/fy2-4-open-exercises-L2-1280-7.png (task 4-17 and its layout; the Rivi 2 feedback itself is closed there) (lesson folder).
+- Delta: fy2-4-stage-exercises-390-1/2 (4-6 with the changed choice; wraps cleanly, 100 % set as maths), fy2-4-open-exercises-1280-3..5 (layout). Changed feedback is closed in the captures: judged from the diff.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 91733fa7891620ba
+CONTENT-HASH: e8ae6e1e2b5d6fc1
 
 ## Blocking
 None.
 
 ## Polish
-- solutions.md L3-03 Vastaus — the rounding reason still names 240 J (three significant figures by the house rule); the limiting data are η = 90 % and the square readings (2 and 8); name those (carried from the previous report, outside this diff).
+- solutions.md L3-03 Vastaus — the rounding reason names 240 J (three significant figures); the limiting data are the two-figure ones; name those (carried from the previous report, outside this diff).
 
 ## Checked
-- Delta: exercises.json L2-08, feedback of "Rivi 2", only "Joulut" → "Joulet"; no number, symbol or formula changed.
-- Recomputed: 2500 W · 240 s = 600 000 J = 600 kJ; 1 W · 1 s = 1 J, so the sentence about joules and watts is right.
-- Row 2 is still correctly described as right; the one wrong row is row 4 (360/600 = 0,60, not 1,67).
-- Hash 91733fa7891620ba at the start and the end.
+- Delta: exercises.json L1-06, one distractor and its feedback; no answer or number elsewhere changed.
+- New distractor ("aina tasan 100 %") is false: conservation gives E_o = E_a + E_h, so the efficiency is below 100 % whenever there are losses. The feedback says so, and "yleensä" leaves room for a heater's near 100 %.
+- "Mahdoton on vain yli 100 %" agrees with the correct option's E_a ≤ E_o and the lesson's upper limit.
+- Exactly one option is correct; the other two distractors are unchanged and false.
+- Hash e8ae6e1e2b5d6fc1 at the start and at the end.

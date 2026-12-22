@@ -1,18 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: c840802304e46aaf
+CONTENT-HASH: 6f85610ecedfd3c8
 
 ## Blocking
 (none)
 
 ## Polish
-(none new)
+- [Minor] tasks.json fy2-k6 c, scoring criterion (page-390-43) — "Loppu vaje katettiin" is a split compound — write "Loppuvaje katettiin".
+- [Minor] fy2-k4 a) graph (fig-1-390, page-390-23) — tick labels are small on a phone and the x axis says only "kk" — enlarge the SVG text and label the axis "kuukausi".
+- [Minor] solutions.md fy2-k4 b) Järkevyys (page-390-25) — "900 kWh kilowattia kohti" is terse — "noin 900 kWh huipputehon kilowattia kohti vuodessa".
+- [Minor] fy2-k6 b) Sijoitus (page-390-39) — the house count (≈ 4600) runs straight on from the energy chain with no lead-in — add "Talojen määrä:" before it.
+- [Minor] fy2-k2 c) Kaava and Sijoitus (page-390-11) — "hinta" is split from "= 42,7 kWh · …", and the product dot after E_verkko is unevenly spaced — set "hinta = …" as one formula with \text{hinta}.
 
 ## Checked
-- Delta review only (round 1), not a full review: the one changed line is k1 j option 1, "lähes esteettä" -> "suurelta osin".
-- Opened: shots/contact-1.png, FY2-koe-page-390-4.png (the k1 j option), -390-5.png (rest of the options), -390-7.png (the answer and justification). Captures are stamped with this hash.
-- The option wraps cleanly at 390 px, nothing is clipped, the correct-answer mark stays with the text, and the answer line repeats the new wording.
-- Finnish is natural. The justification's "näkyvän valon lähes esteettä" concerns visible light only and does not contradict the option.
-- No figure or maths changed; figures and the rest of the exam were not re-inspected, and earlier Polish items were not rechecked.
+- Full review: FY2-koe-page-390-1 to -51 (every part, all boxes open).
+- fig-1-390, top-390, top-1280, page-1280-1, -14, -15, -22, -23.
+- Not opened: the other 1280 parts and the stage captures (same content at 390 px).
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 3 · typography 4 · Finnish 4 · accessibility 4

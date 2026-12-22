@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: da3734c72ae89336
+CONTENT-HASH: aeb39d7f435c4135
+
 ## Blocking
 
 ## Polish
-- Aiempi huomio (akku-vaihtoehdon palaute: "pienenee yhtä paljon kuin valon, äänen ja lämpöenergian määrä yhteensä kasvaa ...") on edelleen voimassa, mutta ei estä hyväksyntää.
+- `exit-ticket.json` 1: "kotitalous käyttää 50 MJ" lukee aikavälin vain edellisestä lauseesta; lisää "vuorokaudessa".
 
 ## Checked
-- Delta: pysähdy-kysymys "Kuinka moninkertainen tankin energia on ruoan energiaan verrattuna?" on kieliopillisesti sujuvampi kuin "Moninkertainenko ...".
-- Muutos ei vaikuta lukuihin, ratkaisuun (1600 MJ : 10 MJ = 160), vaiheistukseen, tavoitteisiin eikä kuviin.
-- Kysymys ei paljasta vastausta ennen kuin opiskelija on yrittänyt.
+batch delta review: new exit-ticket task (TJ to MJ, ratio; 2800 matches answers.py) tests the prefixes the lesson teaches; model answer complete.

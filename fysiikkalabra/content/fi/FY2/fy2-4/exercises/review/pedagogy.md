@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 91733fa7891620ba
+CONTENT-HASH: e8ae6e1e2b5d6fc1
 
 ## Blocking
-- Ei ole.
 
 ## Polish
-- exercises.json fy2-4-L3-01 — the question ("Selvitä laskemalla, mikä häviö…") is followed by two more sentences; state the engineer's idea first and end with one question sentence.
-- solutions.md fy2-4-L3-01 — field "Kuvaajan lukeminen" is used for a table; "Taulukon lukeminen" fits.
-- solutions.md fy2-4-L3-01 — the answer is long; split the justification (kJ comparison) and the percentage-point remark into two short paragraphs for 360 px reading.
+- exercises.json fy2-4-L1-06, choice 3 feedback: "Mahdoton on vain yli $100\,\%$" is elliptical; "Mahdotonta on vain se, että hyötysuhde olisi yli $100\,\%$."
 
 ## Checked
-- Delta: rivin 2 palautteessa "Joulut" -> "Joulet". Muoto on oikea, palautteen sisältö ja virhekäsitystä korjaava perustelu ennallaan.
-- Numerot, symbolit ja rakenne ennallaan.
+- Delta: fy2-4-L1-06 has one new distractor ("conservation, so always exactly 100 %"): a real misconception, one recognisable error.
+- Its feedback names the error and repairs it (losses, so usually under 100 %).
+- The two "mahdoton" options differ only by reasoning, which makes the concept test sharper.
+- Question, correct option and other choices unchanged.

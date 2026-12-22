@@ -1,23 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: c840802304e46aaf
-
-Mode: delta review of the one changed line. The rest of the exam was not reviewed again; it rests on the earlier PASS at e2e6029bdf0523d7.
+CONTENT-HASH: 6f85610ecedfd3c8
 
 ## Blocking
 None.
 
 ## Polish
-Carried from the previous report, in text this delta does not touch:
-- [Minor] fy2-k3 c): the `calculation` criterion names the fuel energies $76\,200\,\text{MJ}$ and $72\,000\,\text{MJ}$, which Sijoitus does not show.
-- [Minor] fy2-k4: the uniform $\pm 20\,\text{kWh}$ on December's $15\,\text{kWh}$ allows a negative value; no effect on e).
-- [Minor] fy2-k4 e): $\Delta E$ is a difference between two months here, elsewhere the energy in $P = \Delta E/\Delta t$.
-- [Minor] fy2-k7 c): the `math` criterion says $400\,\text{Wh}$, which Sijoitus does not show. fy2-k2 a) has a number in its Kaava row.
+- solutions.md fy2-k1 j) — uses "säteilytasapainomalli" and "efektiivinen säteilylämpötila", which chapter fy2-8 now explains in plain words; use the chapter's sentence (same number and claim).
+- fy2-k3 c): the `calculation` criterion names the fuel energies 76 200 MJ and 72 000 MJ, which Sijoitus does not show (carried).
+- fy2-k4: a uniform ±20 kWh on December's 15 kWh allows a negative value; no effect on e) (carried).
+- fy2-k7 c): the `math` criterion says 400 Wh, which Sijoitus does not show (carried).
 
 ## Checked
-- Extent of the delta: the version at commit b1e4dc5f09 has the hash of the previous PASS (e2e6029bdf0523d7). Since then `git diff` shows one changed line, in tasks.json: fy2-k1 j), option 1. solutions.md, answers.py and figures.py are unchanged.
-- The change: "lähes esteettä" became "suurelta osin" for the Sun's radiation. The new wording is right: greenhouse gases, mainly water vapour, absorb part of the Sun's near-infrared radiation, so "almost freely" was too strong for the whole solar spectrum. The second half (slower escape of the Earth's thermal radiation) is unchanged and correct.
-- Assessment: option 1 (`correct`: 0) is still the only true option. Option 2 (the gases stop solar radiation reaching the ground) is still false, because "largely" says most of it passes; options 3 (warmer without the effect) and 4 (ozone thinning) are false.
-- Consistency with the solution of j): it says "näkyvän valon lähes esteettä läpi". That is about visible light only, where the claim holds, so it does not contradict the option. tasks.json and solutions.md have no other statement on the greenhouse effect mechanism.
-- The solution's effective temperature, recomputed with S = 1361 W/m² and albedo 0.30: -18.6 °C, against "about -18 °C". No number changed, so the other answers were not recomputed in this round.
-- Scope: qualitative greenhouse effect, as the FY2 scope note states it. The three languages carry the same change.
-- `practice.py check FY2/koe`: OK. Hash c840802304e46aaf at the start and at the end.
+- Delta since the passed version, from git: fy2-k1 c) (15 Wh → 12 Wh, options, solution, answers.py) and fy2-k1 j) (options). The whole packet was also read and its numbers recomputed.
+- k1 c): 12 · 3600 = 43 200 J ≈ 43 kJ; the distractors are 432 J, 12 kJ and 43 MJ; only option 3 is right, and the solution's reason for 12 kJ fits.
+- k1 j): option 1 is true. Options 2 (gases stop sunlight), 3 (let thermal radiation through, warmer without them) and 4 (ozone thinning) are false; the solution still answers them.
+- k2: 38,4 and 42,7 kWh, 3,88 h, 5,12 €. k3: 4484 and 1686 kg, 8538 and 5328 kg CO₂.
+- k4: 5325 kWh, 35,5 %, 0,61 kW, 10,1 %; differences 20 and 440 kWh against at most 40 kWh.
+- k5: 175,2 GWh, 8176 → 8200 houses. k6: 40,9 % and 7,8 %, 69,6 GWh, 4640 houses, 23,7 and 34,7 TWh. k7: 2,16 MJ, 4,8 bananas, 2,67 h.
+- All agree with tasks.json, solutions.md and answers.py; rubric points add up (practice.py check OK in the packet).
+- Scope: no later-course physics; invented data are marked as examples.
+- Hash 6f85610ecedfd3c8 at the start and at the end.

@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 8894eebadb2dc5f0
+CONTENT-HASH: d68e9dd76371bcd5
 
 ## Blocking
 None.
 
 ## Polish
-- inquiry.json:59 (ennuste-1, "Se nousisi" feedback) — "ei lisäisi Auringosta maanpinnalle tulevaa energiaa" is too absolute, since water vapour and clouds also absorb or reflect some sunlight — write "ei juuri lisäisi".
-- inquiry.json:383 (perustele model) — "päästöjä syntyy vain valmistuksessa ja rakentamisessa" leaves out transport and dismantling, which the theory and `alkupera` list — add them.
-- inquiry.json:357–361 (siirto hint 3 and solution) — the aligned chain breaks inside one product (`· 100 \\ · 10^6 kWh`) — keep the product on one row, as in the perustele model answer.
-- lesson.md Esimerkki, Tulos — the two significant figures rest on 490 being a rounded median — add "(pyöristetty mediaani)", as the `aineisto` solution does.
+None.
 
 ## Checked
-- Delta: lesson.md:82 (Kaava), only "megajoulina" → "megajouleina"; no number, symbol or formula changed.
-- The sentence is right: g/MJ · MJ = g, the same form m = eE as with g/kWh and kWh.
-- Recomputed in the same paragraph: 1000 W · 3600 s = 3 600 000 J = 3,6 MJ.
-- Hash 8894eebadb2dc5f0 at the start and the end.
+- Delta: one added theory sentence (lesson.md:12) names the calculation as the radiative balance model and its result as the effective radiating temperature. Both terms are used correctly.
+- Recomputed with S = 1361 W/m² and albedo 0.30: -18.6 °C, so "about -18 °C" holds; the difference to +15 °C is about 33 K.
+- The model's conditions (radiated energy equals energy received, no thermal radiation held back) stand in the sentence just before the name; the caveat that -18 °C is not an exact prediction of the surface temperature stays.
+- Consistency: lesson.md:196, :199 and inquiry.json:116, :502, :506 use the same terms and numbers; the theory now introduces them, so the polish item of the previous report is resolved.
+- Scope: the model is only named, without a formula or a calculation for the student, so the FY2 limit (no radiative energy-balance model taught) is kept.
+- Hash the same at the start and the end.

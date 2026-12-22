@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 4d96bc9451ea1719
-SCOPE: delta added-exercise from f18ad31f04525905 base 16be6589b711
+CONTENT-HASH: 8884736fe43cd2c7
 
 ## Blocking
 
 ## Polish
-- content/en/FY2/fy2-8/exercises/solutions.md (fy2-8-L2-12 Reasonableness) — "one kilogram of gas gives about 13 kWh … so about a thousand kilograms are needed": 20 000 kWh / 13 kWh/kg ≈ 1500 kg before losses. — Say "about one and a half thousand kilograms" (C; the order of magnitude is right).
+- solutions.md fy2-8-L1-06 Model answer — still speaks of a "simple radiative balance model" and "effective radiating temperature", while the option's feedback has the new plain wording. — Use the same wording (C).
+- solutions.md fy2-8-L2-12 Reasonableness — carried, outside this diff: about one and a half thousand kilograms, not a thousand.
 
 ## Checked
-- Hash 4d96bc9451ea1719 at the start and the end. Delta judged: fy2-8-L2-12 only.
-- Recomputed with m = E_useful/(ηH): 20 000 kWh × 3.6 MJ / (0.90 × 47 MJ/kg) = 1702 kg; extremes 1209 and 2253 kg; all 10^3 kg; agrees with answers.py and the key.
-- Distractors: one month 142 kg → 10^2; 36 MJ/kWh 1.7e4 kg → 10^4; 3600 MJ/kWh 1.7e6 kg → 10^6. Feedback correct; exactly one option correct.
-- Reasons: η multiplied 1379 kg → 64 800 MJ, 90 % = 58 320 MJ = 16 200 kWh < 20 000 kWh; 50 kg → 2115 MJ = 588 kWh ≈ 3 %; m = HE gives MJ²/kg. All correct; one correct reason.
-- Efficiency defined as useful share (guardrail wording kept, ≤ 100 %); H = 47 MJ/kg is MAFY's and agrees with L1-09 of the same set.
-- Solution starts from η = E_useful/E and E = Hm, combines symbolically before substitution. Single-device efficiency only: FY2 scope.
+- Hash the same at the start and the end. Delta judged: L1-06, L1-08, L2-11 Reasonableness and answers.py.
+- L1-08 recomputed: 820 · 1 / 12 = 68.3 kWh, answer 68 kWh, equal to answers.py; both factors are life-cycle values, so the comparison is like for like; the check 12 · 68 = 816 g is right.
+- L1-06: the reworded distractors (reflect most, absorb all, produce energy) are false and the feedback refutes each; one correct option. The -18 °C description is right (recomputed -18.6 °C, albedo 0.30).
+- L2-11: emissions 98, 137 and 150 g; 820 · 10 = 8200 g. Dropping the factor 55 is right, because a life-cycle value and Fingrid's estimate have different boundaries; the qualitative conclusion holds.
+- The option pictures were approved by the teacher and were not re-judged from images; the packet lists no screenshots.

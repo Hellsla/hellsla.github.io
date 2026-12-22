@@ -1,18 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: a0d78432c2e06091
+CONTENT-HASH: e423d65879298bc5
 
 ## Blocking
-(none)
 
 ## Polish
-(none new)
+- [Minor] solutions.md fy2-k4 a, chart `fy2-k4-bars` (390-19) — tick numbers and axis labels render about 10 px on a phone, under the house target of about 13 px — enlarge the figure's label type.
+- [Minor] solutions.md fy2-k2 b and fy2-k7 c, Muunnokset (390-07, 390-38) — "0,88 h" and "0,67 h" appear before any result and unexplained — say first that they are the decimal parts of 3,88 h and 2,67 h, or move the conversion after Sijoitus.
+- [Minor] solutions.md fy2-k4 b, Järkevyys (390-19) — "Noin 900 kWh kilowattia kohti vuodessa" is hard to parse in Selkeä suomi — "Yhtä huipputehon kilowattia kohti paneelit tuottavat noin $900\,\text{kWh}$ vuodessa. Se on Etelä-Suomessa tavallinen määrä."
+- [Minor] tasks.json fy2-k6 c, criterion 4 (390-31) — "Loppu vaje eli puuttuva sähkö" is awkward — "Loput puuttuvasta sähköstä saatiin muusta tuotannosta ja tuonnista."
+- [Minor] solutions.md fy2-k2 c, Sijoitus (390-08) — "hinta" stands alone above a box starting "=" — put "hinta" inside the formula as `\text{hinta} &= …`.
 
 ## Checked
-- Delta review only (round 1), not a full review: the one changed line is k1 j option 1, "lähes esteettä" -> "suurelta osin".
-- No fi-easy captures exist (the tool captures Finnish only): the text was judged from source (tasks.json line 169, solutions.md line 31); its rendered layout was not seen.
-- Opened, Finnish captures, where the changed sentence is identical: content/fi/FY2/koe/review/shots/contact-1.png, FY2-koe-page-390-4.png, -390-5.png, -390-7.png. It wraps cleanly at 390 px.
-- "suurelta osin" is plain and readable Finnish. The justification's "näkyvän valon lähes esteettä" concerns visible light only and does not contradict it.
-- No figure or maths changed; the rest of the exam and earlier Polish items were not rechecked.
+- All 42 slices fi-easy-390-00…41 (built page, details opened): tasks, choices, tables, model answers, formulas, the fy2-k4 bar chart, scoring rubrics, footer.
+- Sample fi-easy-1280-00, -07, -15, -23.
+- No clipping, overflow, raw LaTeX or broken maths seen. Decimal commas and units render consistently; Finnish is plain and consistent.
+- The captures' opened navigation menus cover the title and most of the intro (slice 00); that text was judged from the packet source, not as rendered.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4
