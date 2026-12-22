@@ -12,9 +12,9 @@
    "ratkaisu": [
     "**Annettu ja kysytty.** $m={{m}}\\,\\text{kg}$. Jään lämpötila on $-{{tj}}\\,{}^\\circ\\text{C}$ ja veden ${{tv}}\\,{}^\\circ\\text{C}$. Kysytään energia $Q$.",
     "**Periaate.** Vaiheita on kolme: jää lämpenee $0\\,{}^\\circ\\text{C}$:seen, jää sulaa ja vesi lämpenee.",
-    "**Kaava.** $Q=c_\\text{j}m\\Delta T_1+sm+c_\\text{v}m\\Delta T_2$.",
+    "**Kaava.** $Q=c_\\text{j}m\\Delta T_1+sm+c_\\text{v}m\\Delta T_2$",
     "**Muunnokset.** $\\Delta T_1={{tj}}\\,\\text{K}$ ja $\\Delta T_2={{tv}}\\,\\text{K}$. Jää sulaa lämpötilassa $0\\,{}^\\circ\\text{C}$.",
-    "**Sijoitus.** $Q={{m}}\\,\\text{kg}\\cdot(2{,}10\\cdot {{tj}}+334+4{,}19\\cdot {{tv}})\\,\\text{kJ/kg}$.",
+    "**Sijoitus.** $Q={{m}}\\,\\text{kg}\\cdot(2{,}10\\cdot {{tj}}+334+4{,}19\\cdot {{tv}})\\,\\text{kJ/kg}$",
     "**Vastaus.** $Q\\approx {{a}}\\,\\text{kJ}$ (kolme merkitsevää numeroa).",
     "**Tarkistus.** Sulaminen vie yleensä suurimman osan energiasta."
    ]

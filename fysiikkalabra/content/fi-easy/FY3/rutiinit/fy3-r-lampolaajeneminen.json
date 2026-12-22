@@ -8,9 +8,9 @@
    "ratkaisu": [
     "**Annettu ja kysytty.** $l_0={{l}}\\,\\text{m}$. Kuvasta: $\\Delta l=3{,}0\\,\\text{mm}$, kun lämpötila nousee $20\\,{}^\\circ\\text{C}$:sta $70\\,{}^\\circ\\text{C}$:seen. Kysytään $\\alpha$.",
     "**Periaate.** Pituuden muutos riippuu alkupituudesta ja lämpötilan muutoksesta.",
-    "**Kaava.** $\\Delta l=\\alpha l_0\\Delta T$. Ratkaise: $\\alpha=\\dfrac{\\Delta l}{l_0\\Delta T}$.",
-    "**Muunnokset.** $\\Delta l=3{,}0\\,\\text{mm}=0{,}0030\\,\\text{m}$ ja $\\Delta T=50{,}0\\,\\text{K}$.",
-    "**Sijoitus.** $\\alpha=\\dfrac{0{,}0030\\,\\text{m}}{{{l}}\\,\\text{m}\\cdot 50{,}0\\,\\text{K}}$.",
+    "**Kaava.** $\\Delta l=\\alpha l_0\\Delta T$. Ratkaise: $\\alpha=\\dfrac{\\Delta l}{l_0\\Delta T}$",
+    "**Muunnokset.** $\\Delta T=50{,}0\\,\\text{K}$ ja $\\Delta l=3{,}0\\,\\text{mm}=0{,}0030\\,\\text{m}$",
+    "**Sijoitus.** $\\alpha=\\dfrac{0{,}0030\\,\\text{m}}{{{l}}\\,\\text{m}\\cdot 50{,}0\\,\\text{K}}$",
     "**Vastaus.** $\\alpha\\approx {{a}}\\,\\tfrac{1}{\\text{K}}$ (kaksi merkitsevää numeroa, koska $\\Delta l$ on luettu kahdella).",
     "**Tarkistus.** Metallien kerroin on noin $10^{-5}\\,\\tfrac{1}{\\text{K}}$."
    ],
@@ -24,11 +24,11 @@
    },
    "kysymys": "Kuinka paljon pidempi se on kesällä? Anna vastaus millimetreinä.",
    "ratkaisu": [
-    "**Annettu ja kysytty.** $l_0={{l}}\\,\\text{m}$ ja $\\alpha={{al}}\\cdot10^{-6}\\,\\tfrac{1}{\\text{K}}$. Lämpötila nousee: $-{{tk}}\\,{}^\\circ\\text{C}\\to {{ts}}\\,{}^\\circ\\text{C}$. Kysytään $\\Delta l$.",
+    "**Annettu ja kysytty.** Kysytään $\\Delta l$ Annettu: $l_0={{l}}\\,\\text{m}$, $\\alpha={{al}}\\cdot10^{-6}\\,\\tfrac{1}{\\text{K}}$ ja lämpötilan muutos $-{{tk}}\\,{}^\\circ\\text{C}\\to {{ts}}\\,{}^\\circ\\text{C}$",
     "**Periaate.** Kun lämpötila nousee, pituus kasvaa.",
     "**Kaava.** $\\Delta l=\\alpha l_0\\Delta T$.",
-    "**Muunnokset.** $\\Delta T={{ts}}\\,{}^\\circ\\text{C}-(-{{tk}}\\,{}^\\circ\\text{C})=({{ts}}+{{tk}})\\,\\text{K}$, koska talvella on pakkasta. Lopuksi tulos on millimetreinä.",
-    "**Sijoitus.** $\\Delta l={{al}}\\cdot10^{-6}\\,\\tfrac{1}{\\text{K}}\\cdot {{l}}\\,\\text{m}\\cdot({{ts}}+{{tk}})\\,\\text{K}$.",
+    "**Muunnokset.** Talvella on pakkasta. Lopuksi tulos on millimetreinä. Lämpötila muuttuu: $\\Delta T={{ts}}\\,{}^\\circ\\text{C}-(-{{tk}}\\,{}^\\circ\\text{C})=({{ts}}+{{tk}})\\,\\text{K}$",
+    "**Sijoitus.** $\\Delta l={{al}}\\cdot10^{-6}\\,\\tfrac{1}{\\text{K}}\\cdot {{l}}\\,\\text{m}\\cdot({{ts}}+{{tk}})\\,\\text{K}$",
     "**Vastaus.** $\\Delta l\\approx {{a}}\\,\\text{mm}$ (kaksi merkitsevää numeroa).",
     "**Tarkistus.** Siksi rakenteissa on liikuntasaumoja."
    ]

@@ -12,9 +12,9 @@
    "ratkaisu": [
     "**Given and asked.** $m={{m}}\\,\\text{kg}$, ice at $-{{tj}}\\,{}^\\circ\\text{C}$, water at ${{tv}}\\,{}^\\circ\\text{C}$. Asked: the energy $Q$.",
     "**Principle.** Heating has three stages: the ice warms to $0\\,{}^\\circ\\text{C}$, melts, and the water warms.",
-    "**Equation.** $Q=c_\\text{j}m\\Delta T_1+sm+c_\\text{v}m\\Delta T_2$.",
+    "**Equation.** $Q=c_\\text{j}m\\Delta T_1+sm+c_\\text{v}m\\Delta T_2$",
     "**Conversions.** $\\Delta T_1={{tj}}\\,\\text{K}$ and $\\Delta T_2={{tv}}\\,\\text{K}$, because melting happens at $0\\,{}^\\circ\\text{C}$.",
-    "**Substitution.** $Q={{m}}\\,\\text{kg}\\cdot(2.10\\cdot {{tj}}+334+4.19\\cdot {{tv}})\\,\\text{kJ/kg}$.",
+    "**Substitution.** $Q={{m}}\\,\\text{kg}\\cdot(2.10\\cdot {{tj}}+334+4.19\\cdot {{tv}})\\,\\text{kJ/kg}$",
     "**Answer.** $Q\\approx {{a}}\\,\\text{kJ}$ (three significant figures).",
     "**Check.** Melting usually takes most of the energy."
    ]

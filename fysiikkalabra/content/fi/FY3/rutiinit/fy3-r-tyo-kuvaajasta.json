@@ -14,7 +14,7 @@
     "**Periaate.** Työ on $(s,F)$-kuvaajan alle jäävä pinta-ala. Voima muuttuu, joten ala lasketaan kahtena suorakulmiona.",
     "**Kaava.** $W=F_1 s_1+F_2(s-s_1)$, missä $s_1=6\\,\\text{m}$.",
     "**Muunnokset.** Ei muunnoksia: voimat ovat newtoneina ja matkat metreinä.",
-    "**Sijoitus.** $W=25\\,\\text{N}\\cdot 6\\,\\text{m}+10\\,\\text{N}\\cdot({{x}}\\,\\text{m}-6\\,\\text{m})$.",
+    "**Sijoitus.** $W=25\\,\\text{N}\\cdot 6\\,\\text{m}+10\\,\\text{N}\\cdot({{x}}\\,\\text{m}-6\\,\\text{m})$",
     "**Vastaus.** $W\\approx {{a}}\\,\\text{J}$ (kolme merkitsevää numeroa).",
     "**Järkevyys.** Työ on suurempi kuin ensimmäisen osan $150\\,\\text{J}$ mutta pienempi kuin $25\\,\\text{N}$:n voima tekisi koko matkalla."
    ],
@@ -32,7 +32,7 @@
     "**Periaate.** Työ on kuvaajan alle jäävä pinta-ala. Ensimmäisen osan työ on $150\\,\\text{J}$, joten loput työstä tehdään voimalla $F_2$.",
     "**Kaava.** $W=F_1 s_1+F_2(s-s_1)$, josta $s=s_1+\\dfrac{W-F_1 s_1}{F_2}$.",
     "**Muunnokset.** Ei muunnoksia: $\\text{J}/\\text{N}=\\text{m}$.",
-    "**Sijoitus.** $s=6\\,\\text{m}+\\dfrac{{{W}}\\,\\text{J}-25\\,\\text{N}\\cdot 6\\,\\text{m}}{10\\,\\text{N}}$.",
+    "**Sijoitus.** $s=6\\,\\text{m}+\\dfrac{{{W}}\\,\\text{J}-25\\,\\text{N}\\cdot 6\\,\\text{m}}{10\\,\\text{N}}$",
     "**Vastaus.** $s\\approx {{a}}\\,\\text{m}$ (kolme merkitsevää numeroa).",
     "**Järkevyys.** Matka on yli $6\\,\\text{m}$, koska työ on yli $150\\,\\text{J}$, ja enintään $10\\,\\text{m}$."
    ],

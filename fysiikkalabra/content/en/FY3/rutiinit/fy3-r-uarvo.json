@@ -11,11 +11,11 @@
    },
    "kysymys": "How much heat power passes out through the structure? Give the answer in watts.",
    "ratkaisu": [
-    "**Given and asked.** $U={{u}}\\,\\text{W/(m}^2\\cdot\\text{K)}$, $A={{ala}}\\,\\text{m}^2$, inside ${{ts}}\\,{}^\\circ\\text{C}$, outside $-{{tu}}\\,{}^\\circ\\text{C}$. Asked: the heat power $P$.",
+    "**Given and asked.** Asked: the heat power $P$ Given: $A={{ala}}\\,\\text{m}^2$, inside ${{ts}}\\,{}^\\circ\\text{C}$, outside $-{{tu}}\\,{}^\\circ\\text{C}$ and $U={{u}}\\,\\text{W/(m}^2\\cdot\\text{K)}$",
     "**Principle.** The U-value tells how much heat power passes per square metre and per degree of temperature difference.",
     "**Equation.** $P=UA\\Delta T$.",
-    "**Conversions.** $\\Delta T={{ts}}\\,{}^\\circ\\text{C}-(-{{tu}}\\,{}^\\circ\\text{C})=({{ts}}+{{tu}})\\,\\text{K}$.",
-    "**Substitution.** $P={{u}}\\,\\text{W/(m}^2\\cdot\\text{K)}\\cdot {{ala}}\\,\\text{m}^2\\cdot({{ts}}+{{tu}})\\,\\text{K}$.",
+    "**Conversions.** $\\Delta T={{ts}}\\,{}^\\circ\\text{C}-(-{{tu}}\\,{}^\\circ\\text{C})=({{ts}}+{{tu}})\\,\\text{K}$",
+    "**Substitution.** $P={{u}}\\,\\text{W/(m}^2\\cdot\\text{K)}\\cdot {{ala}}\\,\\text{m}^2\\cdot({{ts}}+{{tu}})\\,\\text{K}$",
     "**Answer.** $P\\approx {{a}}\\,\\text{W}$ (three significant figures).",
     "**Check.** The larger the U-value, area and temperature difference, the larger the power."
    ]

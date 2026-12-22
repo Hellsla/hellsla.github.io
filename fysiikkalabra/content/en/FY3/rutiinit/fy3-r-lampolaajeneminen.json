@@ -8,9 +8,9 @@
    "ratkaisu": [
     "**Given and asked.** $l_0={{l}}\\,\\text{m}$. From the graph $\\Delta l=3.0\\,\\text{mm}$ as the temperature rises from $20\\,{}^\\circ\\text{C}$ to $70\\,{}^\\circ\\text{C}$. Asked: $\\alpha$.",
     "**Principle.** The change in length is proportional to the original length and the temperature change.",
-    "**Equation.** $\\Delta l=\\alpha l_0\\Delta T$, so $\\alpha=\\dfrac{\\Delta l}{l_0\\Delta T}$.",
-    "**Conversions.** $\\Delta l=3.0\\,\\text{mm}=0.0030\\,\\text{m}$ and $\\Delta T=50.0\\,\\text{K}$.",
-    "**Substitution.** $\\alpha=\\dfrac{0.0030\\,\\text{m}}{{{l}}\\,\\text{m}\\cdot 50.0\\,\\text{K}}$.",
+    "**Equation.** $\\Delta l=\\alpha l_0\\Delta T$, so $\\alpha=\\dfrac{\\Delta l}{l_0\\Delta T}$",
+    "**Conversions.** $\\Delta T=50.0\\,\\text{K}$ and $\\Delta l=3.0\\,\\text{mm}=0.0030\\,\\text{m}$",
+    "**Substitution.** $\\alpha=\\dfrac{0.0030\\,\\text{m}}{{{l}}\\,\\text{m}\\cdot 50.0\\,\\text{K}}$",
     "**Answer.** $\\alpha\\approx {{a}}\\,\\tfrac{1}{\\text{K}}$ (two significant figures, because $\\Delta l$ is read with two).",
     "**Check.** For metals the coefficient is about $10^{-5}\\,\\tfrac{1}{\\text{K}}$."
    ],
@@ -24,11 +24,11 @@
    },
    "kysymys": "How much longer is it in summer than in winter? Give the answer in millimetres.",
    "ratkaisu": [
-    "**Given and asked.** $l_0={{l}}\\,\\text{m}$, $\\alpha={{al}}\\cdot10^{-6}\\,\\tfrac{1}{\\text{K}}$, temperature $-{{tk}}\\,{}^\\circ\\text{C}\\to {{ts}}\\,{}^\\circ\\text{C}$. Asked: $\\Delta l$.",
+    "**Given and asked.** Asked: $\\Delta l$ Given: $l_0={{l}}\\,\\text{m}$, $\\alpha={{al}}\\cdot10^{-6}\\,\\tfrac{1}{\\text{K}}$ and the temperature change $-{{tk}}\\,{}^\\circ\\text{C}\\to {{ts}}\\,{}^\\circ\\text{C}$",
     "**Principle.** The length changes in proportion to the original length and the temperature change.",
     "**Equation.** $\\Delta l=\\alpha l_0\\Delta T$.",
-    "**Conversions.** $\\Delta T={{ts}}\\,{}^\\circ\\text{C}-(-{{tk}}\\,{}^\\circ\\text{C})=({{ts}}+{{tk}})\\,\\text{K}$, and the result is changed to millimetres.",
-    "**Substitution.** $\\Delta l={{al}}\\cdot10^{-6}\\,\\tfrac{1}{\\text{K}}\\cdot {{l}}\\,\\text{m}\\cdot({{ts}}+{{tk}})\\,\\text{K}$.",
+    "**Conversions.** The result is changed to millimetres at the end. The temperature change is: $\\Delta T={{ts}}\\,{}^\\circ\\text{C}-(-{{tk}}\\,{}^\\circ\\text{C})=({{ts}}+{{tk}})\\,\\text{K}$",
+    "**Substitution.** $\\Delta l={{al}}\\cdot10^{-6}\\,\\tfrac{1}{\\text{K}}\\cdot {{l}}\\,\\text{m}\\cdot({{ts}}+{{tk}})\\,\\text{K}$",
     "**Answer.** $\\Delta l\\approx {{a}}\\,\\text{mm}$ (two significant figures).",
     "**Check.** The change is millimetres or centimetres, which is why structures have expansion joints."
    ]

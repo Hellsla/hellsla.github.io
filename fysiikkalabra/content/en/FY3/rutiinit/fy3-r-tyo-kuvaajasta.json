@@ -14,7 +14,7 @@
     "**Principle.** Work is the area under the $(s,F)$ graph. The force changes, so the area is two rectangles.",
     "**Equation.** $W=F_1 s_1+F_2(s-s_1)$, where $s_1=6\\,\\text{m}$.",
     "**Conversions.** None: forces are in newtons and distances in metres.",
-    "**Substitution.** $W=25\\,\\text{N}\\cdot 6\\,\\text{m}+10\\,\\text{N}\\cdot({{x}}\\,\\text{m}-6\\,\\text{m})$.",
+    "**Substitution.** $W=25\\,\\text{N}\\cdot 6\\,\\text{m}+10\\,\\text{N}\\cdot({{x}}\\,\\text{m}-6\\,\\text{m})$",
     "**Answer.** $W\\approx {{a}}\\,\\text{J}$ (three significant figures).",
     "**Check.** The work is more than the first part's $150\\,\\text{J}$ but less than a $25\\,\\text{N}$ force would do over the whole distance."
    ],
@@ -32,7 +32,7 @@
     "**Principle.** Work is the area under the graph. The first part does $150\\,\\text{J}$, so the rest of the work is done by the force $F_2$.",
     "**Equation.** $W=F_1 s_1+F_2(s-s_1)$, so $s=s_1+\\dfrac{W-F_1 s_1}{F_2}$.",
     "**Conversions.** None: $\\text{J}/\\text{N}=\\text{m}$.",
-    "**Substitution.** $s=6\\,\\text{m}+\\dfrac{{{W}}\\,\\text{J}-25\\,\\text{N}\\cdot 6\\,\\text{m}}{10\\,\\text{N}}$.",
+    "**Substitution.** $s=6\\,\\text{m}+\\dfrac{{{W}}\\,\\text{J}-25\\,\\text{N}\\cdot 6\\,\\text{m}}{10\\,\\text{N}}$",
     "**Answer.** $s\\approx {{a}}\\,\\text{m}$ (three significant figures).",
     "**Check.** The distance is over $6\\,\\text{m}$ because the work is over $150\\,\\text{J}$, and at most $10\\,\\text{m}$."
    ],

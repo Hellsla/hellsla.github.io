@@ -14,7 +14,7 @@
     "**Periaate.** Paine syvyydessä on pinnan ilmanpaine ja nesteen hydrostaattinen paine yhteensä.",
     "**Kaava.** $p=p_0+\\rho g h$.",
     "**Muunnokset.** $p_0={{p0}}\\,\\text{kPa}$ muutetaan pascaleiksi kertomalla luvulla $1000$, ja lopuksi tulos ilmoitetaan kilopascaleina.",
-    "**Sijoitus.** $p={{p0}}\\cdot10^{3}\\,\\text{Pa}+{{rho}}\\,\\text{kg/m}^3\\cdot 9{,}81\\,\\text{m/s}^2\\cdot {{h}}\\,\\text{m}$.",
+    "**Sijoitus.** $p={{p0}}\\cdot10^{3}\\,\\text{Pa}+{{rho}}\\,\\text{kg/m}^3\\cdot 9{,}81\\,\\text{m/s}^2\\cdot {{h}}\\,\\text{m}$",
     "**Vastaus.** $p\\approx {{a}}\\,\\text{kPa}$ (kolme merkitsevää numeroa).",
     "**Järkevyys.** Paine on suurempi kuin ilmanpaine pinnalla, ja se kasvaa noin $10\\,\\text{kPa}$ metriä kohti."
    ]
@@ -31,7 +31,7 @@
     "**Periaate.** Kokonaispaineesta vähennetään pinnan ilmanpaine, jolloin jäljelle jää hydrostaattinen paine.",
     "**Kaava.** $p=p_0+\\rho g h$, josta $h=\\dfrac{p-p_0}{\\rho g}$.",
     "**Muunnokset.** Paineet muutetaan pascaleiksi kertomalla luvulla $1000$.",
-    "**Sijoitus.** $h=\\dfrac{{{p}}\\cdot10^{3}\\,\\text{Pa}-{{p0}}\\cdot10^{3}\\,\\text{Pa}}{{{rho}}\\,\\text{kg/m}^3\\cdot 9{,}81\\,\\text{m/s}^2}$.",
+    "**Sijoitus.** $h=\\dfrac{{{p}}\\cdot10^{3}\\,\\text{Pa}-{{p0}}\\cdot10^{3}\\,\\text{Pa}}{{{rho}}\\,\\text{kg/m}^3\\cdot 9{,}81\\,\\text{m/s}^2}$",
     "**Vastaus.** $h\\approx {{a}}\\,\\text{m}$ (kolme merkitsevää numeroa).",
     "**Järkevyys.** Noin $10\\,\\text{kPa}$ lisää painetta vastaa noin metriä, joten tulos on oikeaa suuruusluokkaa."
    ]

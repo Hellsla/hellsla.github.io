@@ -8,9 +8,9 @@
    "ratkaisu": [
     "**Annettu ja kysytty.** $l_0={{l}}\\,\\text{m}$. Kuvasta $\\Delta l=3{,}0\\,\\text{mm}$, kun lämpötila nousee $20\\,{}^\\circ\\text{C}$:sta $70\\,{}^\\circ\\text{C}$:seen. Kysytty: $\\alpha$.",
     "**Periaate.** Pituuden muutos on suoraan verrannollinen alkupituuteen ja lämpötilan muutokseen.",
-    "**Kaava.** $\\Delta l=\\alpha l_0\\Delta T$, josta $\\alpha=\\dfrac{\\Delta l}{l_0\\Delta T}$.",
-    "**Muunnokset.** $\\Delta l=3{,}0\\,\\text{mm}=0{,}0030\\,\\text{m}$ ja $\\Delta T=50{,}0\\,\\text{K}$.",
-    "**Sijoitus.** $\\alpha=\\dfrac{0{,}0030\\,\\text{m}}{{{l}}\\,\\text{m}\\cdot 50{,}0\\,\\text{K}}$.",
+    "**Kaava.** $\\Delta l=\\alpha l_0\\Delta T$, josta $\\alpha=\\dfrac{\\Delta l}{l_0\\Delta T}$",
+    "**Muunnokset.** $\\Delta T=50{,}0\\,\\text{K}$ ja $\\Delta l=3{,}0\\,\\text{mm}=0{,}0030\\,\\text{m}$",
+    "**Sijoitus.** $\\alpha=\\dfrac{0{,}0030\\,\\text{m}}{{{l}}\\,\\text{m}\\cdot 50{,}0\\,\\text{K}}$",
     "**Vastaus.** $\\alpha\\approx {{a}}\\,\\tfrac{1}{\\text{K}}$ (kaksi merkitsevää numeroa, koska $\\Delta l$ on luettu kahdella).",
     "**Järkevyys.** Metallien kertoimet ovat noin $10^{-5}\\,\\tfrac{1}{\\text{K}}$."
    ],
@@ -24,11 +24,11 @@
    },
    "kysymys": "Kuinka paljon pituus kasvaa talvesta kesään? Anna vastaus millimetreinä.",
    "ratkaisu": [
-    "**Annettu ja kysytty.** $l_0={{l}}\\,\\text{m}$, $\\alpha={{al}}\\cdot10^{-6}\\,\\tfrac{1}{\\text{K}}$, lämpötila $-{{tk}}\\,{}^\\circ\\text{C}\\to {{ts}}\\,{}^\\circ\\text{C}$. Kysytty: $\\Delta l$.",
+    "**Annettu ja kysytty.** Kysytty: $\\Delta l$ Annettu: $l_0={{l}}\\,\\text{m}$, $\\alpha={{al}}\\cdot10^{-6}\\,\\tfrac{1}{\\text{K}}$ ja lämpötilan muutos $-{{tk}}\\,{}^\\circ\\text{C}\\to {{ts}}\\,{}^\\circ\\text{C}$",
     "**Periaate.** Pituus muuttuu verrannollisena alkupituuteen ja lämpötilan muutokseen.",
     "**Kaava.** $\\Delta l=\\alpha l_0\\Delta T$.",
-    "**Muunnokset.** $\\Delta T={{ts}}\\,{}^\\circ\\text{C}-(-{{tk}}\\,{}^\\circ\\text{C})=({{ts}}+{{tk}})\\,\\text{K}$, ja tulos muutetaan millimetreiksi.",
-    "**Sijoitus.** $\\Delta l={{al}}\\cdot10^{-6}\\,\\tfrac{1}{\\text{K}}\\cdot {{l}}\\,\\text{m}\\cdot({{ts}}+{{tk}})\\,\\text{K}$.",
+    "**Muunnokset.** Tulos muutetaan lopuksi millimetreiksi. Lämpötilan muutos on: $\\Delta T={{ts}}\\,{}^\\circ\\text{C}-(-{{tk}}\\,{}^\\circ\\text{C})=({{ts}}+{{tk}})\\,\\text{K}$",
+    "**Sijoitus.** $\\Delta l={{al}}\\cdot10^{-6}\\,\\tfrac{1}{\\text{K}}\\cdot {{l}}\\,\\text{m}\\cdot({{ts}}+{{tk}})\\,\\text{K}$",
     "**Vastaus.** $\\Delta l\\approx {{a}}\\,\\text{mm}$ (kaksi merkitsevää numeroa).",
     "**Järkevyys.** Pidentymä on millimetrien tai senttimetrien suuruinen, mikä selittää rakenteiden liikuntasaumat."
    ]

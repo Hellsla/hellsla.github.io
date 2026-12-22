@@ -9,8 +9,8 @@
     "**Annettu ja kysytty.** $V={{v}}\\,\\text{l}$. Kuvasta kaasun A piste $(400\\,\\text{K};\\,100\\,\\text{kPa})$. Kysytty: $n$.",
     "**Periaate.** Kaasu on ideaalikaasu, joten sen tila noudattaa tilanyhtälöä. Suoralta voi lukea minkä tahansa pisteen.",
     "**Kaava.** $pV=nRT$, josta $n=\\dfrac{pV}{RT}$.",
-    "**Muunnokset.** $1\\,\\text{kPa}\\cdot 1\\,\\text{l}=1\\,\\text{J}$, joten painetta ja tilavuutta ei tarvitse muuntaa. Lämpötila on jo kelvineinä.",
-    "**Sijoitus.** $n=\\dfrac{100\\,\\text{kPa}\\cdot {{v}}\\,\\text{l}}{R\\cdot 400\\,\\text{K}}$, missä $R=8{,}314\\,\\text{J/(mol}\\cdot\\text{K)}$.",
+    "**Muunnokset.** Lämpötila on jo kelvineinä. Painetta ja tilavuutta ei tarvitse muuntaa, koska: $1\\,\\text{kPa}\\cdot 1\\,\\text{l}=1\\,\\text{J}$",
+    "**Sijoitus.** Kaasuvakio on: $R=8{,}314\\,\\text{J/(mol}\\cdot\\text{K)}$ Ainemäärä on: $n=\\dfrac{100\\,\\text{kPa}\\cdot {{v}}\\,\\text{l}}{R\\cdot 400\\,\\text{K}}$",
     "**Vastaus.** $n\\approx {{a}}\\,\\text{mol}$ (kolme merkitsevää numeroa).",
     "**Järkevyys.** Muutaman litran astiassa on huoneen paineessa suuruusluokaltaan kymmenyksiä moolia."
    ],
@@ -23,8 +23,8 @@
     "**Annettu ja kysytty.** $V={{v}}\\,\\text{l}$. Kuvasta kaasun B piste $(400\\,\\text{K};\\,60\\,\\text{kPa})$. Kysytty: $n$.",
     "**Periaate.** Kaasu on ideaalikaasu, joten sen tila noudattaa tilanyhtälöä. Suoralta voi lukea minkä tahansa pisteen.",
     "**Kaava.** $pV=nRT$, josta $n=\\dfrac{pV}{RT}$.",
-    "**Muunnokset.** $1\\,\\text{kPa}\\cdot 1\\,\\text{l}=1\\,\\text{J}$, joten painetta ja tilavuutta ei tarvitse muuntaa. Lämpötila on jo kelvineinä.",
-    "**Sijoitus.** $n=\\dfrac{60\\,\\text{kPa}\\cdot {{v}}\\,\\text{l}}{R\\cdot 400\\,\\text{K}}$, missä $R=8{,}314\\,\\text{J/(mol}\\cdot\\text{K)}$.",
+    "**Muunnokset.** Lämpötila on jo kelvineinä. Painetta ja tilavuutta ei tarvitse muuntaa, koska: $1\\,\\text{kPa}\\cdot 1\\,\\text{l}=1\\,\\text{J}$",
+    "**Sijoitus.** Kaasuvakio on: $R=8{,}314\\,\\text{J/(mol}\\cdot\\text{K)}$ Ainemäärä on: $n=\\dfrac{60\\,\\text{kPa}\\cdot {{v}}\\,\\text{l}}{R\\cdot 400\\,\\text{K}}$",
     "**Vastaus.** $n\\approx {{a}}\\,\\text{mol}$ (kolme merkitsevää numeroa).",
     "**Järkevyys.** Muutaman litran astiassa on huoneen paineessa suuruusluokaltaan kymmenyksiä moolia."
    ],
@@ -42,8 +42,8 @@
     "**Annettu ja kysytty.** $M={{mm}}\\,\\text{g/mol}$, $p={{p}}\\,\\text{kPa}$, $V={{v}}\\,\\text{l}$, lämpötila ${{t}}\\,{}^\\circ\\text{C}$. Kysytty: massa $m$.",
     "**Periaate.** Tilanyhtälöstä saadaan ainemäärä, ja massa on ainemäärä kertaa moolimassa.",
     "**Kaava.** $pV=nRT$ ja $m=nM$, joten $m=\\dfrac{MpV}{RT}$.",
-    "**Muunnokset.** $T=t+273{,}15$. $1\\,\\text{kPa}\\cdot 1\\,\\text{l}=1\\,\\text{J}$, joten painetta ja tilavuutta ei muunneta.",
-    "**Sijoitus.** $m={{mm}}\\,\\text{g/mol}\\cdot n$, missä $n=\\dfrac{{{p}}\\,\\text{kPa}\\cdot {{v}}\\,\\text{l}}{R\\cdot({{t}}+273{,}15)\\,\\text{K}}$ ja $R=8{,}314\\,\\text{J/(mol}\\cdot\\text{K)}$.",
+    "**Muunnokset.** $T=t+273{,}15$. Painetta ja tilavuutta ei muunneta, koska: $1\\,\\text{kPa}\\cdot 1\\,\\text{l}=1\\,\\text{J}$",
+    "**Sijoitus.** Kaasuvakio on: $R=8{,}314\\,\\text{J/(mol}\\cdot\\text{K)}$ Ainemäärä on: $n=\\dfrac{{{p}}\\,\\text{kPa}\\cdot {{v}}\\,\\text{l}}{R\\cdot({{t}}+273{,}15)\\,\\text{K}}$ Massa on silloin: $m={{mm}}\\,\\text{g/mol}\\cdot n$",
     "**Vastaus.** $m\\approx {{a}}\\,\\text{g}$ (kolme merkitsevää numeroa).",
     "**Järkevyys.** Muutaman litran kaasumäärä painaa grammoja, keveimmät kaasut vähemmän."
    ]

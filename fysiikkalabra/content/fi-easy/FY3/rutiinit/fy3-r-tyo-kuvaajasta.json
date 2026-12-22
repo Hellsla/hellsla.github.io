@@ -14,7 +14,7 @@
     "**Periaate.** Työ on $(s,F)$-kuvaajan alle jäävä pinta-ala. Voima muuttuu, joten laske kaksi suorakulmiota.",
     "**Kaava.** $W=F_1 s_1+F_2(s-s_1)$. Tässä $s_1=6\\,\\text{m}$.",
     "**Muunnokset.** Muunnoksia ei tarvita.",
-    "**Sijoitus.** $W=25\\,\\text{N}\\cdot 6\\,\\text{m}+10\\,\\text{N}\\cdot({{x}}\\,\\text{m}-6\\,\\text{m})$.",
+    "**Sijoitus.** $W=25\\,\\text{N}\\cdot 6\\,\\text{m}+10\\,\\text{N}\\cdot({{x}}\\,\\text{m}-6\\,\\text{m})$",
     "**Vastaus.** $W\\approx {{a}}\\,\\text{J}$ (kolme merkitsevää numeroa).",
     "**Tarkistus.** Työ on yli $150\\,\\text{J}$, mutta vähemmän kuin $25\\,\\text{N}$:n voima tekisi koko matkalla."
    ],
@@ -32,7 +32,7 @@
     "**Periaate.** Työ on kuvaajan alle jäävä pinta-ala. Ensimmäinen osa on $150\\,\\text{J}$. Loput työstä tekee voima $F_2$.",
     "**Kaava.** $W=F_1 s_1+F_2(s-s_1)$. Ratkaise matka: $s=s_1+\\dfrac{W-F_1 s_1}{F_2}$.",
     "**Muunnokset.** Muunnoksia ei tarvita: $\\text{J}/\\text{N}=\\text{m}$.",
-    "**Sijoitus.** $s=6\\,\\text{m}+\\dfrac{{{W}}\\,\\text{J}-25\\,\\text{N}\\cdot 6\\,\\text{m}}{10\\,\\text{N}}$.",
+    "**Sijoitus.** $s=6\\,\\text{m}+\\dfrac{{{W}}\\,\\text{J}-25\\,\\text{N}\\cdot 6\\,\\text{m}}{10\\,\\text{N}}$",
     "**Vastaus.** $s\\approx {{a}}\\,\\text{m}$ (kolme merkitsevää numeroa).",
     "**Tarkistus.** Matka on yli $6\\,\\text{m}$, koska työ on yli $150\\,\\text{J}$. Matka on enintään $10\\,\\text{m}$."
    ],

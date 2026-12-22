@@ -12,9 +12,9 @@
    "ratkaisu": [
     "**Annettu ja kysytty.** $p_1={{p}}\\,\\text{kPa}$, $V_1={{va}}\\,\\text{l}$, $V_2={{vb}}\\,\\text{l}$, lämpötilat ${{ta}}\\,{}^\\circ\\text{C}$ ja ${{tb}}\\,{}^\\circ\\text{C}$. Kysytty: $p_2$.",
     "**Periaate.** Kaasun ainemäärä pysyy samana, joten $\\dfrac{pV}{T}$ on vakio.",
-    "**Kaava.** $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$, josta $p_2=\\dfrac{p_1V_1T_2}{V_2T_1}$.",
+    "**Kaava.** $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$ Siitä ratkaistaan: $p_2=\\dfrac{p_1V_1T_2}{V_2T_1}$",
     "**Muunnokset.** Lämpötilat muutetaan kelvineiksi: $T=t+273{,}15$. Litrat ja kilopascalit supistuvat, joten niitä ei tarvitse muuntaa.",
-    "**Sijoitus.** $p_2={{p}}\\,\\text{kPa}\\cdot\\dfrac{{{va}}\\,\\text{l}}{{{vb}}\\,\\text{l}}\\cdot k$, missä $k=\\dfrac{({{tb}}+273{,}15)\\,\\text{K}}{({{ta}}+273{,}15)\\,\\text{K}}$.",
+    "**Sijoitus.** Lämpötilojen suhde on: $k=\\dfrac{({{tb}}+273{,}15)\\,\\text{K}}{({{ta}}+273{,}15)\\,\\text{K}}$ Paine on silloin: $p_2={{p}}\\,\\text{kPa}\\cdot\\dfrac{{{va}}\\,\\text{l}}{{{vb}}\\,\\text{l}}\\cdot k$",
     "**Vastaus.** $p_2\\approx {{a}}\\,\\text{kPa}$ (kolme merkitsevää numeroa).",
     "**Järkevyys.** Puristus ja lämmitys kasvattavat molemmat painetta, joten $p_2>p_1$."
    ]

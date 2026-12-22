@@ -9,8 +9,8 @@
     "**Given and asked.** $V={{v}}\\,\\text{l}$. From the graph, the point $(400\\,\\text{K};\\,100\\,\\text{kPa})$ of gas A. Asked: $n$.",
     "**Principle.** The gas is an ideal gas, so it obeys the ideal gas law. Any point on the line can be read.",
     "**Equation.** $pV=nRT$, so $n=\\dfrac{pV}{RT}$.",
-    "**Conversions.** $1\\,\\text{kPa}\\cdot 1\\,\\text{l}=1\\,\\text{J}$, so the pressure and volume need no conversion. The temperature is already in kelvins.",
-    "**Substitution.** $n=\\dfrac{100\\,\\text{kPa}\\cdot {{v}}\\,\\text{l}}{R\\cdot 400\\,\\text{K}}$, where $R=8.314\\,\\text{J/(mol}\\cdot\\text{K)}$.",
+    "**Conversions.** The temperature is already in kelvins. Pressure and volume need no conversion, because: $1\\,\\text{kPa}\\cdot 1\\,\\text{l}=1\\,\\text{J}$",
+    "**Substitution.** The gas constant is: $R=8.314\\,\\text{J/(mol}\\cdot\\text{K)}$ The amount of substance is: $n=\\dfrac{100\\,\\text{kPa}\\cdot {{v}}\\,\\text{l}}{R\\cdot 400\\,\\text{K}}$",
     "**Answer.** $n\\approx {{a}}\\,\\text{mol}$ (three significant figures).",
     "**Check.** A few litres of gas at everyday pressure hold some tenths of a mole."
    ],
@@ -23,8 +23,8 @@
     "**Given and asked.** $V={{v}}\\,\\text{l}$. From the graph, the point $(400\\,\\text{K};\\,60\\,\\text{kPa})$ of gas B. Asked: $n$.",
     "**Principle.** The gas is an ideal gas, so it obeys the ideal gas law. Any point on the line can be read.",
     "**Equation.** $pV=nRT$, so $n=\\dfrac{pV}{RT}$.",
-    "**Conversions.** $1\\,\\text{kPa}\\cdot 1\\,\\text{l}=1\\,\\text{J}$, so the pressure and volume need no conversion. The temperature is already in kelvins.",
-    "**Substitution.** $n=\\dfrac{60\\,\\text{kPa}\\cdot {{v}}\\,\\text{l}}{R\\cdot 400\\,\\text{K}}$, where $R=8.314\\,\\text{J/(mol}\\cdot\\text{K)}$.",
+    "**Conversions.** The temperature is already in kelvins. Pressure and volume need no conversion, because: $1\\,\\text{kPa}\\cdot 1\\,\\text{l}=1\\,\\text{J}$",
+    "**Substitution.** The gas constant is: $R=8.314\\,\\text{J/(mol}\\cdot\\text{K)}$ The amount of substance is: $n=\\dfrac{60\\,\\text{kPa}\\cdot {{v}}\\,\\text{l}}{R\\cdot 400\\,\\text{K}}$",
     "**Answer.** $n\\approx {{a}}\\,\\text{mol}$ (three significant figures).",
     "**Check.** A few litres of gas at everyday pressure hold some tenths of a mole."
    ],
@@ -42,8 +42,8 @@
     "**Given and asked.** $M={{mm}}\\,\\text{g/mol}$, $p={{p}}\\,\\text{kPa}$, $V={{v}}\\,\\text{l}$, temperature ${{t}}\\,{}^\\circ\\text{C}$. Asked: the mass $m$.",
     "**Principle.** The ideal gas law gives the amount of substance, and the mass is the amount times the molar mass.",
     "**Equation.** $pV=nRT$ and $m=nM$, so $m=\\dfrac{MpV}{RT}$.",
-    "**Conversions.** $T=t+273.15$. $1\\,\\text{kPa}\\cdot 1\\,\\text{l}=1\\,\\text{J}$, so pressure and volume need no conversion.",
-    "**Substitution.** $m={{mm}}\\,\\text{g/mol}\\cdot n$, where $n=\\dfrac{{{p}}\\,\\text{kPa}\\cdot {{v}}\\,\\text{l}}{R\\cdot({{t}}+273.15)\\,\\text{K}}$ and $R=8.314\\,\\text{J/(mol}\\cdot\\text{K)}$.",
+    "**Conversions.** $T=t+273.15$. Pressure and volume need no conversion, because: $1\\,\\text{kPa}\\cdot 1\\,\\text{l}=1\\,\\text{J}$",
+    "**Substitution.** The gas constant is: $R=8.314\\,\\text{J/(mol}\\cdot\\text{K)}$ The amount of substance is: $n=\\dfrac{{{p}}\\,\\text{kPa}\\cdot {{v}}\\,\\text{l}}{R\\cdot({{t}}+273.15)\\,\\text{K}}$ The mass is then: $m={{mm}}\\,\\text{g/mol}\\cdot n$",
     "**Answer.** $m\\approx {{a}}\\,\\text{g}$ (three significant figures).",
     "**Check.** A few litres of gas weigh grams, the lightest gases less."
    ]

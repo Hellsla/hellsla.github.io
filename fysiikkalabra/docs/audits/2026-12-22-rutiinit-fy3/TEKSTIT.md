@@ -23,7 +23,7 @@ Laatikkoa työnnetään liikkeen suuntaisella voimalla, jonka suuruus on kuvassa
 2. **Periaate.** Työ on $(s,F)$-kuvaajan alle jäävä pinta-ala. Voima muuttuu, joten ala lasketaan kahtena suorakulmiona.
 3. **Kaava.** $W=F_1 s_1+F_2(s-s_1)$, missä $s_1=6\,\text{m}$.
 4. **Muunnokset.** Ei muunnoksia: voimat ovat newtoneina ja matkat metreinä.
-5. **Sijoitus.** $W=25\,\text{N}\cdot 6\,\text{m}+10\,\text{N}\cdot(8{,}10\,\text{m}-6\,\text{m})$.
+5. **Sijoitus.** $W=25\,\text{N}\cdot 6\,\text{m}+10\,\text{N}\cdot(8{,}10\,\text{m}-6\,\text{m})$
 6. **Vastaus.** $W\approx 171\,\text{J}$ (kolme merkitsevää numeroa).
 7. **Järkevyys.** Työ on suurempi kuin ensimmäisen osan $150\,\text{J}$ mutta pienempi kuin $25\,\text{N}$:n voima tekisi koko matkalla.
 
@@ -43,7 +43,7 @@ A box is pushed with a force along the motion, shown in the graph. The box moves
 2. **Principle.** Work is the area under the $(s,F)$ graph. The force changes, so the area is two rectangles.
 3. **Equation.** $W=F_1 s_1+F_2(s-s_1)$, where $s_1=6\,\text{m}$.
 4. **Conversions.** None: forces are in newtons and distances in metres.
-5. **Substitution.** $W=25\,\text{N}\cdot 6\,\text{m}+10\,\text{N}\cdot(8.10\,\text{m}-6\,\text{m})$.
+5. **Substitution.** $W=25\,\text{N}\cdot 6\,\text{m}+10\,\text{N}\cdot(8.10\,\text{m}-6\,\text{m})$
 6. **Answer.** $W\approx 171\,\text{J}$ (three significant figures).
 7. **Check.** The work is more than the first part's $150\,\text{J}$ but less than a $25\,\text{N}$ force would do over the whole distance.
 
@@ -63,7 +63,7 @@ Laatikkoa työnnetään eteenpäin. Kuva näyttää työntävän voiman. Laatikk
 2. **Periaate.** Työ on $(s,F)$-kuvaajan alle jäävä pinta-ala. Voima muuttuu, joten laske kaksi suorakulmiota.
 3. **Kaava.** $W=F_1 s_1+F_2(s-s_1)$. Tässä $s_1=6\,\text{m}$.
 4. **Muunnokset.** Muunnoksia ei tarvita.
-5. **Sijoitus.** $W=25\,\text{N}\cdot 6\,\text{m}+10\,\text{N}\cdot(8{,}10\,\text{m}-6\,\text{m})$.
+5. **Sijoitus.** $W=25\,\text{N}\cdot 6\,\text{m}+10\,\text{N}\cdot(8{,}10\,\text{m}-6\,\text{m})$
 6. **Vastaus.** $W\approx 171\,\text{J}$ (kolme merkitsevää numeroa).
 7. **Tarkistus.** Työ on yli $150\,\text{J}$, mutta vähemmän kuin $25\,\text{N}$:n voima tekisi koko matkalla.
 
@@ -89,7 +89,7 @@ Laatikkoa työnnetään liikkeen suuntaisella voimalla, jonka suuruus on kuvassa
 2. **Periaate.** Työ on kuvaajan alle jäävä pinta-ala. Ensimmäisen osan työ on $150\,\text{J}$, joten loput työstä tehdään voimalla $F_2$.
 3. **Kaava.** $W=F_1 s_1+F_2(s-s_1)$, josta $s=s_1+\dfrac{W-F_1 s_1}{F_2}$.
 4. **Muunnokset.** Ei muunnoksia: $\text{J}/\text{N}=\text{m}$.
-5. **Sijoitus.** $s=6\,\text{m}+\dfrac{171{,}9\,\text{J}-25\,\text{N}\cdot 6\,\text{m}}{10\,\text{N}}$.
+5. **Sijoitus.** $s=6\,\text{m}+\dfrac{171{,}9\,\text{J}-25\,\text{N}\cdot 6\,\text{m}}{10\,\text{N}}$
 6. **Vastaus.** $s\approx 8{,}19\,\text{m}$ (kolme merkitsevää numeroa).
 7. **Järkevyys.** Matka on yli $6\,\text{m}$, koska työ on yli $150\,\text{J}$, ja enintään $10\,\text{m}$.
 
@@ -109,7 +109,7 @@ A box is pushed with a force along the motion, shown in the graph. Since the sta
 2. **Principle.** Work is the area under the graph. The first part does $150\,\text{J}$, so the rest of the work is done by the force $F_2$.
 3. **Equation.** $W=F_1 s_1+F_2(s-s_1)$, so $s=s_1+\dfrac{W-F_1 s_1}{F_2}$.
 4. **Conversions.** None: $\text{J}/\text{N}=\text{m}$.
-5. **Substitution.** $s=6\,\text{m}+\dfrac{171.9\,\text{J}-25\,\text{N}\cdot 6\,\text{m}}{10\,\text{N}}$.
+5. **Substitution.** $s=6\,\text{m}+\dfrac{171.9\,\text{J}-25\,\text{N}\cdot 6\,\text{m}}{10\,\text{N}}$
 6. **Answer.** $s\approx 8.19\,\text{m}$ (three significant figures).
 7. **Check.** The distance is over $6\,\text{m}$ because the work is over $150\,\text{J}$, and at most $10\,\text{m}$.
 
@@ -129,7 +129,7 @@ Laatikkoa työnnetään eteenpäin. Kuva näyttää työntävän voiman. Voima o
 2. **Periaate.** Työ on kuvaajan alle jäävä pinta-ala. Ensimmäinen osa on $150\,\text{J}$. Loput työstä tekee voima $F_2$.
 3. **Kaava.** $W=F_1 s_1+F_2(s-s_1)$. Ratkaise matka: $s=s_1+\dfrac{W-F_1 s_1}{F_2}$.
 4. **Muunnokset.** Muunnoksia ei tarvita: $\text{J}/\text{N}=\text{m}$.
-5. **Sijoitus.** $s=6\,\text{m}+\dfrac{171{,}9\,\text{J}-25\,\text{N}\cdot 6\,\text{m}}{10\,\text{N}}$.
+5. **Sijoitus.** $s=6\,\text{m}+\dfrac{171{,}9\,\text{J}-25\,\text{N}\cdot 6\,\text{m}}{10\,\text{N}}$
 6. **Vastaus.** $s\approx 8{,}19\,\text{m}$ (kolme merkitsevää numeroa).
 7. **Tarkistus.** Matka on yli $6\,\text{m}$, koska työ on yli $150\,\text{J}$. Matka on enintään $10\,\text{m}$.
 
@@ -155,7 +155,7 @@ Sukeltaja on meressä, jonka veden tiheys on $\rho=1030\,\text{kg/m}^3$. Ilmanpa
 2. **Periaate.** Paine syvyydessä on pinnan ilmanpaine ja nesteen hydrostaattinen paine yhteensä.
 3. **Kaava.** $p=p_0+\rho g h$.
 4. **Muunnokset.** $p_0=99{,}2\,\text{kPa}$ muutetaan pascaleiksi kertomalla luvulla $1000$, ja lopuksi tulos ilmoitetaan kilopascaleina.
-5. **Sijoitus.** $p=99{,}2\cdot10^{3}\,\text{Pa}+1030\,\text{kg/m}^3\cdot 9{,}81\,\text{m/s}^2\cdot 3{,}34\,\text{m}$.
+5. **Sijoitus.** $p=99{,}2\cdot10^{3}\,\text{Pa}+1030\,\text{kg/m}^3\cdot 9{,}81\,\text{m/s}^2\cdot 3{,}34\,\text{m}$
 6. **Vastaus.** $p\approx 133\,\text{kPa}$ (kolme merkitsevää numeroa).
 7. **Järkevyys.** Paine on suurempi kuin ilmanpaine pinnalla, ja se kasvaa noin $10\,\text{kPa}$ metriä kohti.
 
@@ -173,7 +173,7 @@ A diver is in the sea, whose water has the density $\rho=1030\,\text{kg/m}^3$. T
 2. **Principle.** The pressure at depth is the air pressure on the surface plus the hydrostatic pressure of the liquid.
 3. **Equation.** $p=p_0+\rho g h$.
 4. **Conversions.** $p_0=99.2\,\text{kPa}$ is changed to pascals by multiplying by $1000$, and the result is given in kilopascals.
-5. **Substitution.** $p=99.2\cdot10^{3}\,\text{Pa}+1030\,\text{kg/m}^3\cdot 9.81\,\text{m/s}^2\cdot 3.34\,\text{m}$.
+5. **Substitution.** $p=99.2\cdot10^{3}\,\text{Pa}+1030\,\text{kg/m}^3\cdot 9.81\,\text{m/s}^2\cdot 3.34\,\text{m}$
 6. **Answer.** $p\approx 133\,\text{kPa}$ (three significant figures).
 7. **Check.** The pressure is more than the air pressure on the surface and rises by about $10\,\text{kPa}$ per metre.
 
@@ -191,7 +191,7 @@ Sukeltaja on meressä. Veden tiheys on $\rho=1030\,\text{kg/m}^3$. Ilmanpaine pi
 2. **Periaate.** Paine syvällä on ilmanpaine ja nesteen paine yhteensä. Nesteen paine on hydrostaattinen paine.
 3. **Kaava.** $p=p_0+\rho g h$.
 4. **Muunnokset.** $p_0=99{,}2\,\text{kPa}$ muutetaan pascaleiksi: kerro luvulla $1000$. Vastaus annetaan kilopascaleina.
-5. **Sijoitus.** $p=99{,}2\cdot10^{3}\,\text{Pa}+1030\,\text{kg/m}^3\cdot 9{,}81\,\text{m/s}^2\cdot 3{,}34\,\text{m}$.
+5. **Sijoitus.** $p=99{,}2\cdot10^{3}\,\text{Pa}+1030\,\text{kg/m}^3\cdot 9{,}81\,\text{m/s}^2\cdot 3{,}34\,\text{m}$
 6. **Vastaus.** $p\approx 133\,\text{kPa}$ (kolme merkitsevää numeroa).
 7. **Tarkistus.** Paine on suurempi kuin ilmanpaine pinnalla. Se kasvaa noin $10\,\text{kPa}$ metriä kohti.
 
@@ -213,7 +213,7 @@ Sukeltaja on meressä, jonka veden tiheys on $\rho=1030\,\text{kg/m}^3$. Ilmanpa
 2. **Periaate.** Kokonaispaineesta vähennetään pinnan ilmanpaine, jolloin jäljelle jää hydrostaattinen paine.
 3. **Kaava.** $p=p_0+\rho g h$, josta $h=\dfrac{p-p_0}{\rho g}$.
 4. **Muunnokset.** Paineet muutetaan pascaleiksi kertomalla luvulla $1000$.
-5. **Sijoitus.** $h=\dfrac{291\cdot10^{3}\,\text{Pa}-99{,}1\cdot10^{3}\,\text{Pa}}{1030\,\text{kg/m}^3\cdot 9{,}81\,\text{m/s}^2}$.
+5. **Sijoitus.** $h=\dfrac{291\cdot10^{3}\,\text{Pa}-99{,}1\cdot10^{3}\,\text{Pa}}{1030\,\text{kg/m}^3\cdot 9{,}81\,\text{m/s}^2}$
 6. **Vastaus.** $h\approx 19{,}0\,\text{m}$ (kolme merkitsevää numeroa).
 7. **Järkevyys.** Noin $10\,\text{kPa}$ lisää painetta vastaa noin metriä, joten tulos on oikeaa suuruusluokkaa.
 
@@ -231,7 +231,7 @@ A diver is in the sea, whose water has the density $\rho=1030\,\text{kg/m}^3$. T
 2. **Principle.** Subtract the air pressure on the surface from the total pressure; what is left is the hydrostatic pressure.
 3. **Equation.** $p=p_0+\rho g h$, so $h=\dfrac{p-p_0}{\rho g}$.
 4. **Conversions.** The pressures are changed to pascals by multiplying by $1000$.
-5. **Substitution.** $h=\dfrac{291\cdot10^{3}\,\text{Pa}-99.1\cdot10^{3}\,\text{Pa}}{1030\,\text{kg/m}^3\cdot 9.81\,\text{m/s}^2}$.
+5. **Substitution.** $h=\dfrac{291\cdot10^{3}\,\text{Pa}-99.1\cdot10^{3}\,\text{Pa}}{1030\,\text{kg/m}^3\cdot 9.81\,\text{m/s}^2}$
 6. **Answer.** $h\approx 19.0\,\text{m}$ (three significant figures).
 7. **Check.** About $10\,\text{kPa}$ of extra pressure corresponds to about a metre, so the size is right.
 
@@ -249,7 +249,7 @@ Sukeltaja on meressä. Veden tiheys on $\rho=1030\,\text{kg/m}^3$. Ilmanpaine pi
 2. **Periaate.** Vähennä koko paineesta ilmanpaine. Jäljelle jää nesteen paine.
 3. **Kaava.** $p=p_0+\rho g h$. Ratkaise syvyys: $h=\dfrac{p-p_0}{\rho g}$.
 4. **Muunnokset.** Muuta paineet pascaleiksi: kerro luvulla $1000$.
-5. **Sijoitus.** $h=\dfrac{291\cdot10^{3}\,\text{Pa}-99{,}1\cdot10^{3}\,\text{Pa}}{1030\,\text{kg/m}^3\cdot 9{,}81\,\text{m/s}^2}$.
+5. **Sijoitus.** $h=\dfrac{291\cdot10^{3}\,\text{Pa}-99{,}1\cdot10^{3}\,\text{Pa}}{1030\,\text{kg/m}^3\cdot 9{,}81\,\text{m/s}^2}$
 6. **Vastaus.** $h\approx 19{,}0\,\text{m}$ (kolme merkitsevää numeroa).
 7. **Tarkistus.** Noin $10\,\text{kPa}$ lisää painetta tarkoittaa noin metriä lisää syvyyttä.
 
@@ -271,8 +271,8 @@ Metallikappaletta, jonka massa on $m=0{,}850\,\text{kg}$, lämmitetään tasaise
 1. **Annettu ja kysytty.** $m=0{,}850\,\text{kg}$, $P=91{,}4\,\text{W}$. Kuvasta $\Delta T=40{,}0\,\text{K}$ ajassa $\Delta t=180\,\text{s}$. Kysytty: $c$.
 2. **Periaate.** Lämmitin siirtää energian $Q=P\Delta t$, joka lämmittää kappaletta: $Q=cm\Delta T$.
 3. **Kaava.** $P\Delta t=cm\Delta T$, josta $c=\dfrac{P\Delta t}{m\Delta T}$.
-4. **Muunnokset.** Lämpötilan muutos on sama kelvineinä ja celsiusasteina: $60\,{}^\circ\text{C}-20\,{}^\circ\text{C}=40{,}0\,\text{K}$.
-5. **Sijoitus.** $c=\dfrac{91{,}4\,\text{W}\cdot 180\,\text{s}}{0{,}850\,\text{kg}\cdot 40{,}0\,\text{K}}$.
+4. **Muunnokset.** Lämpötilan muutos on sama kelvineinä ja celsiusasteina: $60\,{}^\circ\text{C}-20\,{}^\circ\text{C}=40{,}0\,\text{K}$
+5. **Sijoitus.** $c=\dfrac{91{,}4\,\text{W}\cdot 180\,\text{s}}{0{,}850\,\text{kg}\cdot 40{,}0\,\text{K}}$
 6. **Vastaus.** $c\approx 484\,\text{J/(kg}\cdot\text{K)}$ (kolme merkitsevää numeroa).
 7. **Järkevyys.** Metalleilla ominaislämpökapasiteetti on tyypillisesti $100$–$1000\,\text{J/(kg}\cdot\text{K)}$, ja veden arvo on paljon suurempi.
 
@@ -288,8 +288,8 @@ A metal block of mass $m=0.850\,\text{kg}$ is heated with a constant power $P=91
 1. **Given and asked.** $m=0.850\,\text{kg}$, $P=91.4\,\text{W}$. From the graph $\Delta T=40.0\,\text{K}$ in $\Delta t=180\,\text{s}$. Asked: $c$.
 2. **Principle.** The heater transfers the energy $Q=P\Delta t$, which warms the block: $Q=cm\Delta T$.
 3. **Equation.** $P\Delta t=cm\Delta T$, so $c=\dfrac{P\Delta t}{m\Delta T}$.
-4. **Conversions.** A temperature change is the same in kelvins and degrees Celsius: $60\,{}^\circ\text{C}-20\,{}^\circ\text{C}=40.0\,\text{K}$.
-5. **Substitution.** $c=\dfrac{91.4\,\text{W}\cdot 180\,\text{s}}{0.850\,\text{kg}\cdot 40.0\,\text{K}}$.
+4. **Conversions.** A temperature change is the same in kelvins and degrees Celsius: $60\,{}^\circ\text{C}-20\,{}^\circ\text{C}=40.0\,\text{K}$
+5. **Substitution.** $c=\dfrac{91.4\,\text{W}\cdot 180\,\text{s}}{0.850\,\text{kg}\cdot 40.0\,\text{K}}$
 6. **Answer.** $c\approx 484\,\text{J/(kg}\cdot\text{K)}$ (three significant figures).
 7. **Check.** For metals the specific heat capacity is typically $100$–$1000\,\text{J/(kg}\cdot\text{K)}$, far below that of water.
 
@@ -305,8 +305,8 @@ Metallikappaleen massa on $m=0{,}850\,\text{kg}$. Sitä lämmitetään koko ajan
 1. **Annettu ja kysytty.** $m=0{,}850\,\text{kg}$, $P=91{,}4\,\text{W}$. Kuvasta: lämpötila muuttuu $\Delta T=40{,}0\,\text{K}$ ajassa $\Delta t=180\,\text{s}$. Kysytään $c$.
 2. **Periaate.** Lämmitin antaa energian $Q=P\Delta t$. Se lämmittää kappaletta: $Q=cm\Delta T$.
 3. **Kaava.** $P\Delta t=cm\Delta T$. Ratkaise: $c=\dfrac{P\Delta t}{m\Delta T}$.
-4. **Muunnokset.** $60\,{}^\circ\text{C}-20\,{}^\circ\text{C}=40{,}0\,\text{K}$.
-5. **Sijoitus.** $c=\dfrac{91{,}4\,\text{W}\cdot 180\,\text{s}}{0{,}850\,\text{kg}\cdot 40{,}0\,\text{K}}$.
+4. **Muunnokset.** $60\,{}^\circ\text{C}-20\,{}^\circ\text{C}=40{,}0\,\text{K}$
+5. **Sijoitus.** $c=\dfrac{91{,}4\,\text{W}\cdot 180\,\text{s}}{0{,}850\,\text{kg}\cdot 40{,}0\,\text{K}}$
 6. **Vastaus.** $c\approx 484\,\text{J/(kg}\cdot\text{K)}$ (kolme merkitsevää numeroa).
 7. **Tarkistus.** Metallien arvo on yleensä $100$–$1000\,\text{J/(kg}\cdot\text{K)}$.
 
@@ -325,11 +325,11 @@ Virhearvot: `loppu` 228; `aika` 27400
 
 Kappaletta, jonka massa on $m=0{,}782\,\text{kg}$ ja ominaislämpökapasiteetti $c=876\,\text{J/(kg}\cdot\text{K)}$, lämmitetään tasaisella teholla. Lämpötila muuttuu kuvan mukaisesti. Lämpöhäviöitä ei oteta huomioon. Mikä on lämmittimen teho? Anna vastaus watteina.
 
-1. **Annettu ja kysytty.** $m=0{,}782\,\text{kg}$, $c=876\,\text{J/(kg}\cdot\text{K)}$. Kuvasta $\Delta T=40{,}0\,\text{K}$ ajassa $\Delta t=180\,\text{s}$. Kysytty: $P$.
+1. **Annettu ja kysytty.** Kysytty: $P$ Annettu: $m=0{,}782\,\text{kg}$, $c=876\,\text{J/(kg}\cdot\text{K)}$ ja kuvasta $\Delta T=40{,}0\,\text{K}$ ajassa $\Delta t=180\,\text{s}$
 2. **Periaate.** Lämmittimen siirtämä energia $Q=P\Delta t$ lämmittää kappaletta: $Q=cm\Delta T$.
 3. **Kaava.** $P\Delta t=cm\Delta T$, josta $P=\dfrac{cm\Delta T}{\Delta t}$.
-4. **Muunnokset.** $\Delta T=60\,{}^\circ\text{C}-20\,{}^\circ\text{C}=40{,}0\,\text{K}$.
-5. **Sijoitus.** $P=\dfrac{876\,\text{J/(kg}\cdot\text{K)}\cdot 0{,}782\,\text{kg}\cdot 40{,}0\,\text{K}}{180\,\text{s}}$.
+4. **Muunnokset.** $\Delta T=60\,{}^\circ\text{C}-20\,{}^\circ\text{C}=40{,}0\,\text{K}$
+5. **Sijoitus.** $P=\dfrac{876\,\text{J/(kg}\cdot\text{K)}\cdot 0{,}782\,\text{kg}\cdot 40{,}0\,\text{K}}{180\,\text{s}}$
 6. **Vastaus.** $P\approx 152\,\text{W}$ (kolme merkitsevää numeroa).
 7. **Järkevyys.** Teho on pienen sähkölämmittimen suuruusluokkaa.
 
@@ -342,11 +342,11 @@ Kuvan vaihtoehtoinen teksti: Kuvaaja: metallikappaleen lämpötila T ajan t funk
 
 A block of mass $m=0.782\,\text{kg}$ and specific heat capacity $c=876\,\text{J/(kg}\cdot\text{K)}$ is heated with a constant power. Its temperature changes as the graph shows. Heat losses are ignored. What is the power of the heater? Give the answer in watts.
 
-1. **Given and asked.** $m=0.782\,\text{kg}$, $c=876\,\text{J/(kg}\cdot\text{K)}$. From the graph $\Delta T=40.0\,\text{K}$ in $\Delta t=180\,\text{s}$. Asked: $P$.
+1. **Given and asked.** Asked: $P$ Given: $m=0.782\,\text{kg}$, $c=876\,\text{J/(kg}\cdot\text{K)}$ and from the graph $\Delta T=40.0\,\text{K}$ in $\Delta t=180\,\text{s}$
 2. **Principle.** The energy $Q=P\Delta t$ from the heater warms the block: $Q=cm\Delta T$.
 3. **Equation.** $P\Delta t=cm\Delta T$, so $P=\dfrac{cm\Delta T}{\Delta t}$.
-4. **Conversions.** $\Delta T=60\,{}^\circ\text{C}-20\,{}^\circ\text{C}=40.0\,\text{K}$.
-5. **Substitution.** $P=\dfrac{876\,\text{J/(kg}\cdot\text{K)}\cdot 0.782\,\text{kg}\cdot 40.0\,\text{K}}{180\,\text{s}}$.
+4. **Conversions.** $\Delta T=60\,{}^\circ\text{C}-20\,{}^\circ\text{C}=40.0\,\text{K}$
+5. **Substitution.** $P=\dfrac{876\,\text{J/(kg}\cdot\text{K)}\cdot 0.782\,\text{kg}\cdot 40.0\,\text{K}}{180\,\text{s}}$
 6. **Answer.** $P\approx 152\,\text{W}$ (three significant figures).
 7. **Check.** The power is of the size of a small electric heater.
 
@@ -359,11 +359,11 @@ Kuvan vaihtoehtoinen teksti: Graph of the temperature T of a metal block against
 
 Kappaleen massa on $m=0{,}782\,\text{kg}$. Sen ominaislämpökapasiteetti on $c=876\,\text{J/(kg}\cdot\text{K)}$. Sitä lämmitetään samalla teholla koko ajan. Kuva näyttää lämpötilan. Lämpöä ei mene hukkaan. Mikä on lämmittimen teho? Anna vastaus watteina.
 
-1. **Annettu ja kysytty.** $m=0{,}782\,\text{kg}$, $c=876\,\text{J/(kg}\cdot\text{K)}$. Kuvasta: $\Delta T=40{,}0\,\text{K}$ ajassa $\Delta t=180\,\text{s}$. Kysytään $P$.
+1. **Annettu ja kysytty.** Kysytään $P$ Annettu: $m=0{,}782\,\text{kg}$, $c=876\,\text{J/(kg}\cdot\text{K)}$ ja kuvasta $\Delta T=40{,}0\,\text{K}$ ajassa $\Delta t=180\,\text{s}$
 2. **Periaate.** Lämmitin antaa energian $Q=P\Delta t$. Se lämmittää kappaletta: $Q=cm\Delta T$.
 3. **Kaava.** $P\Delta t=cm\Delta T$. Ratkaise: $P=\dfrac{cm\Delta T}{\Delta t}$.
-4. **Muunnokset.** $\Delta T=60\,{}^\circ\text{C}-20\,{}^\circ\text{C}=40{,}0\,\text{K}$.
-5. **Sijoitus.** $P=\dfrac{876\,\text{J/(kg}\cdot\text{K)}\cdot 0{,}782\,\text{kg}\cdot 40{,}0\,\text{K}}{180\,\text{s}}$.
+4. **Muunnokset.** $\Delta T=60\,{}^\circ\text{C}-20\,{}^\circ\text{C}=40{,}0\,\text{K}$
+5. **Sijoitus.** $P=\dfrac{876\,\text{J/(kg}\cdot\text{K)}\cdot 0{,}782\,\text{kg}\cdot 40{,}0\,\text{K}}{180\,\text{s}}$
 6. **Vastaus.** $P\approx 152\,\text{W}$ (kolme merkitsevää numeroa).
 7. **Tarkistus.** Teho sopii pienelle sähkölämmittimelle.
 
@@ -387,9 +387,9 @@ Jääpaloja, joiden massa on yhteensä $m=0{,}442\,\text{kg}$ ja lämpötila $-2
 
 1. **Annettu ja kysytty.** $m=0{,}442\,\text{kg}$, jää $-24\,{}^\circ\text{C}$, vesi $20{,}3\,{}^\circ\text{C}$. Kysytty: energia $Q$.
 2. **Periaate.** Lämmitys tapahtuu kolmessa vaiheessa: jää lämpenee $0\,{}^\circ\text{C}$:seen, sulaa, ja vesi lämpenee.
-3. **Kaava.** $Q=c_\text{j}m\Delta T_1+sm+c_\text{v}m\Delta T_2$.
+3. **Kaava.** $Q=c_\text{j}m\Delta T_1+sm+c_\text{v}m\Delta T_2$
 4. **Muunnokset.** $\Delta T_1=24\,\text{K}$ ja $\Delta T_2=20{,}3\,\text{K}$, koska sulaminen tapahtuu lämpötilassa $0\,{}^\circ\text{C}$.
-5. **Sijoitus.** $Q=0{,}442\,\text{kg}\cdot(2{,}10\cdot 24+334+4{,}19\cdot 20{,}3)\,\text{kJ/kg}$.
+5. **Sijoitus.** $Q=0{,}442\,\text{kg}\cdot(2{,}10\cdot 24+334+4{,}19\cdot 20{,}3)\,\text{kJ/kg}$
 6. **Vastaus.** $Q\approx 207\,\text{kJ}$ (kolme merkitsevää numeroa).
 7. **Järkevyys.** Sulamiseen kuluu yleensä suurin osa energiasta.
 
@@ -405,9 +405,9 @@ Ice cubes with a total mass of $m=0.442\,\text{kg}$ at $-24\,{}^\circ\text{C}$ a
 
 1. **Given and asked.** $m=0.442\,\text{kg}$, ice at $-24\,{}^\circ\text{C}$, water at $20.3\,{}^\circ\text{C}$. Asked: the energy $Q$.
 2. **Principle.** Heating has three stages: the ice warms to $0\,{}^\circ\text{C}$, melts, and the water warms.
-3. **Equation.** $Q=c_\text{j}m\Delta T_1+sm+c_\text{v}m\Delta T_2$.
+3. **Equation.** $Q=c_\text{j}m\Delta T_1+sm+c_\text{v}m\Delta T_2$
 4. **Conversions.** $\Delta T_1=24\,\text{K}$ and $\Delta T_2=20.3\,\text{K}$, because melting happens at $0\,{}^\circ\text{C}$.
-5. **Substitution.** $Q=0.442\,\text{kg}\cdot(2.10\cdot 24+334+4.19\cdot 20.3)\,\text{kJ/kg}$.
+5. **Substitution.** $Q=0.442\,\text{kg}\cdot(2.10\cdot 24+334+4.19\cdot 20.3)\,\text{kJ/kg}$
 6. **Answer.** $Q\approx 207\,\text{kJ}$ (three significant figures).
 7. **Check.** Melting usually takes most of the energy.
 
@@ -423,9 +423,9 @@ Jääpalojen massa on $m=0{,}442\,\text{kg}$. Niiden lämpötila on $-24\,{}^\ci
 
 1. **Annettu ja kysytty.** $m=0{,}442\,\text{kg}$. Jään lämpötila on $-24\,{}^\circ\text{C}$ ja veden $20{,}3\,{}^\circ\text{C}$. Kysytään energia $Q$.
 2. **Periaate.** Vaiheita on kolme: jää lämpenee $0\,{}^\circ\text{C}$:seen, jää sulaa ja vesi lämpenee.
-3. **Kaava.** $Q=c_\text{j}m\Delta T_1+sm+c_\text{v}m\Delta T_2$.
+3. **Kaava.** $Q=c_\text{j}m\Delta T_1+sm+c_\text{v}m\Delta T_2$
 4. **Muunnokset.** $\Delta T_1=24\,\text{K}$ ja $\Delta T_2=20{,}3\,\text{K}$. Jää sulaa lämpötilassa $0\,{}^\circ\text{C}$.
-5. **Sijoitus.** $Q=0{,}442\,\text{kg}\cdot(2{,}10\cdot 24+334+4{,}19\cdot 20{,}3)\,\text{kJ/kg}$.
+5. **Sijoitus.** $Q=0{,}442\,\text{kg}\cdot(2{,}10\cdot 24+334+4{,}19\cdot 20{,}3)\,\text{kJ/kg}$
 6. **Vastaus.** $Q\approx 207\,\text{kJ}$ (kolme merkitsevää numeroa).
 7. **Tarkistus.** Sulaminen vie yleensä suurimman osan energiasta.
 
@@ -446,9 +446,9 @@ Kuvassa on mittaus metallipalkista, jonka pituus lämpötilassa $20\,{}^\circ\te
 
 1. **Annettu ja kysytty.** $l_0=6{,}06\,\text{m}$. Kuvasta $\Delta l=3{,}0\,\text{mm}$, kun lämpötila nousee $20\,{}^\circ\text{C}$:sta $70\,{}^\circ\text{C}$:seen. Kysytty: $\alpha$.
 2. **Periaate.** Pituuden muutos on suoraan verrannollinen alkupituuteen ja lämpötilan muutokseen.
-3. **Kaava.** $\Delta l=\alpha l_0\Delta T$, josta $\alpha=\dfrac{\Delta l}{l_0\Delta T}$.
-4. **Muunnokset.** $\Delta l=3{,}0\,\text{mm}=0{,}0030\,\text{m}$ ja $\Delta T=50{,}0\,\text{K}$.
-5. **Sijoitus.** $\alpha=\dfrac{0{,}0030\,\text{m}}{6{,}06\,\text{m}\cdot 50{,}0\,\text{K}}$.
+3. **Kaava.** $\Delta l=\alpha l_0\Delta T$, josta $\alpha=\dfrac{\Delta l}{l_0\Delta T}$
+4. **Muunnokset.** $\Delta T=50{,}0\,\text{K}$ ja $\Delta l=3{,}0\,\text{mm}=0{,}0030\,\text{m}$
+5. **Sijoitus.** $\alpha=\dfrac{0{,}0030\,\text{m}}{6{,}06\,\text{m}\cdot 50{,}0\,\text{K}}$
 6. **Vastaus.** $\alpha\approx 0{,}0000099\,\tfrac{1}{\text{K}}$ (kaksi merkitsevää numeroa, koska $\Delta l$ on luettu kahdella).
 7. **Järkevyys.** Metallien kertoimet ovat noin $10^{-5}\,\tfrac{1}{\text{K}}$.
 
@@ -463,9 +463,9 @@ The graph shows a measurement on a metal beam whose length at $20\,{}^\circ\text
 
 1. **Given and asked.** $l_0=6.06\,\text{m}$. From the graph $\Delta l=3.0\,\text{mm}$ as the temperature rises from $20\,{}^\circ\text{C}$ to $70\,{}^\circ\text{C}$. Asked: $\alpha$.
 2. **Principle.** The change in length is proportional to the original length and the temperature change.
-3. **Equation.** $\Delta l=\alpha l_0\Delta T$, so $\alpha=\dfrac{\Delta l}{l_0\Delta T}$.
-4. **Conversions.** $\Delta l=3.0\,\text{mm}=0.0030\,\text{m}$ and $\Delta T=50.0\,\text{K}$.
-5. **Substitution.** $\alpha=\dfrac{0.0030\,\text{m}}{6.06\,\text{m}\cdot 50.0\,\text{K}}$.
+3. **Equation.** $\Delta l=\alpha l_0\Delta T$, so $\alpha=\dfrac{\Delta l}{l_0\Delta T}$
+4. **Conversions.** $\Delta T=50.0\,\text{K}$ and $\Delta l=3.0\,\text{mm}=0.0030\,\text{m}$
+5. **Substitution.** $\alpha=\dfrac{0.0030\,\text{m}}{6.06\,\text{m}\cdot 50.0\,\text{K}}$
 6. **Answer.** $\alpha\approx 0.0000099\,\tfrac{1}{\text{K}}$ (two significant figures, because $\Delta l$ is read with two).
 7. **Check.** For metals the coefficient is about $10^{-5}\,\tfrac{1}{\text{K}}$.
 
@@ -480,9 +480,9 @@ Kuvassa on mittaus metallipalkista. Palkin pituus on $l_0=6{,}06\,\text{m}$, kun
 
 1. **Annettu ja kysytty.** $l_0=6{,}06\,\text{m}$. Kuvasta: $\Delta l=3{,}0\,\text{mm}$, kun lämpötila nousee $20\,{}^\circ\text{C}$:sta $70\,{}^\circ\text{C}$:seen. Kysytään $\alpha$.
 2. **Periaate.** Pituuden muutos riippuu alkupituudesta ja lämpötilan muutoksesta.
-3. **Kaava.** $\Delta l=\alpha l_0\Delta T$. Ratkaise: $\alpha=\dfrac{\Delta l}{l_0\Delta T}$.
-4. **Muunnokset.** $\Delta l=3{,}0\,\text{mm}=0{,}0030\,\text{m}$ ja $\Delta T=50{,}0\,\text{K}$.
-5. **Sijoitus.** $\alpha=\dfrac{0{,}0030\,\text{m}}{6{,}06\,\text{m}\cdot 50{,}0\,\text{K}}$.
+3. **Kaava.** $\Delta l=\alpha l_0\Delta T$. Ratkaise: $\alpha=\dfrac{\Delta l}{l_0\Delta T}$
+4. **Muunnokset.** $\Delta T=50{,}0\,\text{K}$ ja $\Delta l=3{,}0\,\text{mm}=0{,}0030\,\text{m}$
+5. **Sijoitus.** $\alpha=\dfrac{0{,}0030\,\text{m}}{6{,}06\,\text{m}\cdot 50{,}0\,\text{K}}$
 6. **Vastaus.** $\alpha\approx 0{,}0000099\,\tfrac{1}{\text{K}}$ (kaksi merkitsevää numeroa, koska $\Delta l$ on luettu kahdella).
 7. **Tarkistus.** Metallien kerroin on noin $10^{-5}\,\tfrac{1}{\text{K}}$.
 
@@ -502,11 +502,11 @@ Alumiiniprofiilin pituus on $l_0=6{,}76\,\text{m}$ talven lämpötilassa $-7{,}8
 - tilanne `teras`: Teräskiskon pituus on $l_0=6{,}76\,\text{m}$ talven lämpötilassa $-7{,}8\,{}^\circ\text{C}$. Pituuden lämpötilakerroin on $\alpha=23\cdot10^{-6}\,\tfrac{1}{\text{K}}$. Kesällä lämpötila on $29\,{}^\circ\text{C}$.
 - tilanne `kupari`: Kupariputken pituus on $l_0=6{,}76\,\text{m}$ talven lämpötilassa $-7{,}8\,{}^\circ\text{C}$. Pituuden lämpötilakerroin on $\alpha=23\cdot10^{-6}\,\tfrac{1}{\text{K}}$. Kesällä lämpötila on $29\,{}^\circ\text{C}$.
 
-1. **Annettu ja kysytty.** $l_0=6{,}76\,\text{m}$, $\alpha=23\cdot10^{-6}\,\tfrac{1}{\text{K}}$, lämpötila $-7{,}8\,{}^\circ\text{C}\to 29\,{}^\circ\text{C}$. Kysytty: $\Delta l$.
+1. **Annettu ja kysytty.** Kysytty: $\Delta l$ Annettu: $l_0=6{,}76\,\text{m}$, $\alpha=23\cdot10^{-6}\,\tfrac{1}{\text{K}}$ ja lämpötilan muutos $-7{,}8\,{}^\circ\text{C}\to 29\,{}^\circ\text{C}$
 2. **Periaate.** Pituus muuttuu verrannollisena alkupituuteen ja lämpötilan muutokseen.
 3. **Kaava.** $\Delta l=\alpha l_0\Delta T$.
-4. **Muunnokset.** $\Delta T=29\,{}^\circ\text{C}-(-7{,}8\,{}^\circ\text{C})=(29+7{,}8)\,\text{K}$, ja tulos muutetaan millimetreiksi.
-5. **Sijoitus.** $\Delta l=23\cdot10^{-6}\,\tfrac{1}{\text{K}}\cdot 6{,}76\,\text{m}\cdot(29+7{,}8)\,\text{K}$.
+4. **Muunnokset.** Tulos muutetaan lopuksi millimetreiksi. Lämpötilan muutos on: $\Delta T=29\,{}^\circ\text{C}-(-7{,}8\,{}^\circ\text{C})=(29+7{,}8)\,\text{K}$
+5. **Sijoitus.** $\Delta l=23\cdot10^{-6}\,\tfrac{1}{\text{K}}\cdot 6{,}76\,\text{m}\cdot(29+7{,}8)\,\text{K}$
 6. **Vastaus.** $\Delta l\approx 5{,}7\,\text{mm}$ (kaksi merkitsevää numeroa).
 7. **Järkevyys.** Pidentymä on millimetrien tai senttimetrien suuruinen, mikä selittää rakenteiden liikuntasaumat.
 
@@ -520,11 +520,11 @@ An aluminium profile has the length $l_0=6.76\,\text{m}$ at the winter temperatu
 - tilanne `teras`: A steel rail has the length $l_0=6.76\,\text{m}$ at the winter temperature $-7.8\,{}^\circ\text{C}$. Its coefficient of linear expansion is $\alpha=23\cdot10^{-6}\,\tfrac{1}{\text{K}}$. In summer the temperature is $29\,{}^\circ\text{C}$.
 - tilanne `kupari`: A copper pipe has the length $l_0=6.76\,\text{m}$ at the winter temperature $-7.8\,{}^\circ\text{C}$. Its coefficient of linear expansion is $\alpha=23\cdot10^{-6}\,\tfrac{1}{\text{K}}$. In summer the temperature is $29\,{}^\circ\text{C}$.
 
-1. **Given and asked.** $l_0=6.76\,\text{m}$, $\alpha=23\cdot10^{-6}\,\tfrac{1}{\text{K}}$, temperature $-7.8\,{}^\circ\text{C}\to 29\,{}^\circ\text{C}$. Asked: $\Delta l$.
+1. **Given and asked.** Asked: $\Delta l$ Given: $l_0=6.76\,\text{m}$, $\alpha=23\cdot10^{-6}\,\tfrac{1}{\text{K}}$ and the temperature change $-7.8\,{}^\circ\text{C}\to 29\,{}^\circ\text{C}$
 2. **Principle.** The length changes in proportion to the original length and the temperature change.
 3. **Equation.** $\Delta l=\alpha l_0\Delta T$.
-4. **Conversions.** $\Delta T=29\,{}^\circ\text{C}-(-7.8\,{}^\circ\text{C})=(29+7.8)\,\text{K}$, and the result is changed to millimetres.
-5. **Substitution.** $\Delta l=23\cdot10^{-6}\,\tfrac{1}{\text{K}}\cdot 6.76\,\text{m}\cdot(29+7.8)\,\text{K}$.
+4. **Conversions.** The result is changed to millimetres at the end. The temperature change is: $\Delta T=29\,{}^\circ\text{C}-(-7.8\,{}^\circ\text{C})=(29+7.8)\,\text{K}$
+5. **Substitution.** $\Delta l=23\cdot10^{-6}\,\tfrac{1}{\text{K}}\cdot 6.76\,\text{m}\cdot(29+7.8)\,\text{K}$
 6. **Answer.** $\Delta l\approx 5.7\,\text{mm}$ (two significant figures).
 7. **Check.** The change is millimetres or centimetres, which is why structures have expansion joints.
 
@@ -538,11 +538,11 @@ Alumiiniprofiilin pituus on talvella $l_0=6{,}76\,\text{m}$. Lämpötila on sill
 - tilanne `teras`: Teräskiskon pituus on talvella $l_0=6{,}76\,\text{m}$. Lämpötila on silloin $-7{,}8\,{}^\circ\text{C}$. Pituuden lämpötilakerroin on $\alpha=23\cdot10^{-6}\,\tfrac{1}{\text{K}}$. Kesällä lämpötila on $29\,{}^\circ\text{C}$.
 - tilanne `kupari`: Kupariputken pituus on talvella $l_0=6{,}76\,\text{m}$. Lämpötila on silloin $-7{,}8\,{}^\circ\text{C}$. Pituuden lämpötilakerroin on $\alpha=23\cdot10^{-6}\,\tfrac{1}{\text{K}}$. Kesällä lämpötila on $29\,{}^\circ\text{C}$.
 
-1. **Annettu ja kysytty.** $l_0=6{,}76\,\text{m}$ ja $\alpha=23\cdot10^{-6}\,\tfrac{1}{\text{K}}$. Lämpötila nousee: $-7{,}8\,{}^\circ\text{C}\to 29\,{}^\circ\text{C}$. Kysytään $\Delta l$.
+1. **Annettu ja kysytty.** Kysytään $\Delta l$ Annettu: $l_0=6{,}76\,\text{m}$, $\alpha=23\cdot10^{-6}\,\tfrac{1}{\text{K}}$ ja lämpötilan muutos $-7{,}8\,{}^\circ\text{C}\to 29\,{}^\circ\text{C}$
 2. **Periaate.** Kun lämpötila nousee, pituus kasvaa.
 3. **Kaava.** $\Delta l=\alpha l_0\Delta T$.
-4. **Muunnokset.** $\Delta T=29\,{}^\circ\text{C}-(-7{,}8\,{}^\circ\text{C})=(29+7{,}8)\,\text{K}$, koska talvella on pakkasta. Lopuksi tulos on millimetreinä.
-5. **Sijoitus.** $\Delta l=23\cdot10^{-6}\,\tfrac{1}{\text{K}}\cdot 6{,}76\,\text{m}\cdot(29+7{,}8)\,\text{K}$.
+4. **Muunnokset.** Talvella on pakkasta. Lopuksi tulos on millimetreinä. Lämpötila muuttuu: $\Delta T=29\,{}^\circ\text{C}-(-7{,}8\,{}^\circ\text{C})=(29+7{,}8)\,\text{K}$
+5. **Sijoitus.** $\Delta l=23\cdot10^{-6}\,\tfrac{1}{\text{K}}\cdot 6{,}76\,\text{m}\cdot(29+7{,}8)\,\text{K}$
 6. **Vastaus.** $\Delta l\approx 5{,}7\,\text{mm}$ (kaksi merkitsevää numeroa).
 7. **Tarkistus.** Siksi rakenteissa on liikuntasaumoja.
 
@@ -564,9 +564,9 @@ Suljetussa kaasuruiskussa on kaasua, jonka paine on $p_1=140\,\text{kPa}$, tilav
 
 1. **Annettu ja kysytty.** $p_1=140\,\text{kPa}$, $V_1=1{,}74\,\text{l}$, $V_2=0{,}868\,\text{l}$, lämpötilat $18{,}3\,{}^\circ\text{C}$ ja $82{,}3\,{}^\circ\text{C}$. Kysytty: $p_2$.
 2. **Periaate.** Kaasun ainemäärä pysyy samana, joten $\dfrac{pV}{T}$ on vakio.
-3. **Kaava.** $\dfrac{p_1V_1}{T_1}=\dfrac{p_2V_2}{T_2}$, josta $p_2=\dfrac{p_1V_1T_2}{V_2T_1}$.
+3. **Kaava.** $\dfrac{p_1V_1}{T_1}=\dfrac{p_2V_2}{T_2}$ Siitä ratkaistaan: $p_2=\dfrac{p_1V_1T_2}{V_2T_1}$
 4. **Muunnokset.** Lämpötilat muutetaan kelvineiksi: $T=t+273{,}15$. Litrat ja kilopascalit supistuvat, joten niitä ei tarvitse muuntaa.
-5. **Sijoitus.** $p_2=140\,\text{kPa}\cdot\dfrac{1{,}74\,\text{l}}{0{,}868\,\text{l}}\cdot k$, missä $k=\dfrac{(82{,}3+273{,}15)\,\text{K}}{(18{,}3+273{,}15)\,\text{K}}$.
+5. **Sijoitus.** Lämpötilojen suhde on: $k=\dfrac{(82{,}3+273{,}15)\,\text{K}}{(18{,}3+273{,}15)\,\text{K}}$ Paine on silloin: $p_2=140\,\text{kPa}\cdot\dfrac{1{,}74\,\text{l}}{0{,}868\,\text{l}}\cdot k$
 6. **Vastaus.** $p_2\approx 342\,\text{kPa}$ (kolme merkitsevää numeroa).
 7. **Järkevyys.** Puristus ja lämmitys kasvattavat molemmat painetta, joten $p_2>p_1$.
 
@@ -583,9 +583,9 @@ A closed gas syringe holds gas at the pressure $p_1=140\,\text{kPa}$, volume $V_
 
 1. **Given and asked.** $p_1=140\,\text{kPa}$, $V_1=1.74\,\text{l}$, $V_2=0.868\,\text{l}$, temperatures $18.3\,{}^\circ\text{C}$ and $82.3\,{}^\circ\text{C}$. Asked: $p_2$.
 2. **Principle.** The amount of gas does not change, so $\dfrac{pV}{T}$ is constant.
-3. **Equation.** $\dfrac{p_1V_1}{T_1}=\dfrac{p_2V_2}{T_2}$, so $p_2=\dfrac{p_1V_1T_2}{V_2T_1}$.
+3. **Equation.** $\dfrac{p_1V_1}{T_1}=\dfrac{p_2V_2}{T_2}$ Solved for the unknown: $p_2=\dfrac{p_1V_1T_2}{V_2T_1}$
 4. **Conversions.** Change the temperatures to kelvins: $T=t+273.15$. Litres and kilopascals cancel, so they need no conversion.
-5. **Substitution.** $p_2=140\,\text{kPa}\cdot\dfrac{1.74\,\text{l}}{0.868\,\text{l}}\cdot k$, where $k=\dfrac{(82.3+273.15)\,\text{K}}{(18.3+273.15)\,\text{K}}$.
+5. **Substitution.** The ratio of the temperatures is: $k=\dfrac{(82.3+273.15)\,\text{K}}{(18.3+273.15)\,\text{K}}$ The pressure is then: $p_2=140\,\text{kPa}\cdot\dfrac{1.74\,\text{l}}{0.868\,\text{l}}\cdot k$
 6. **Answer.** $p_2\approx 342\,\text{kPa}$ (three significant figures).
 7. **Check.** Both the compression and the heating raise the pressure, so $p_2>p_1$.
 
@@ -602,9 +602,9 @@ Suljetussa kaasuruiskussa on kaasua. Sen paine on $p_1=140\,\text{kPa}$. Tilavuu
 
 1. **Annettu ja kysytty.** $p_1=140\,\text{kPa}$, $V_1=1{,}74\,\text{l}$, $V_2=0{,}868\,\text{l}$. Lämpötilat ovat $18{,}3\,{}^\circ\text{C}$ ja $82{,}3\,{}^\circ\text{C}$. Kysytään $p_2$.
 2. **Periaate.** Kaasua ei tule lisää eikä sitä poistu. Siksi $\dfrac{pV}{T}$ pysyy samana.
-3. **Kaava.** $\dfrac{p_1V_1}{T_1}=\dfrac{p_2V_2}{T_2}$. Ratkaise: $p_2=\dfrac{p_1V_1T_2}{V_2T_1}$.
+3. **Kaava.** $\dfrac{p_1V_1}{T_1}=\dfrac{p_2V_2}{T_2}$ Ratkaise: $p_2=\dfrac{p_1V_1T_2}{V_2T_1}$
 4. **Muunnokset.** Muuta lämpötilat kelvineiksi: $T=t+273{,}15$. Litroja ja kilopascaleja ei tarvitse muuttaa.
-5. **Sijoitus.** $p_2=140\,\text{kPa}\cdot\dfrac{1{,}74\,\text{l}}{0{,}868\,\text{l}}\cdot k$, missä $k=\dfrac{(82{,}3+273{,}15)\,\text{K}}{(18{,}3+273{,}15)\,\text{K}}$.
+5. **Sijoitus.** Laske ensin lämpötilojen suhde: $k=\dfrac{(82{,}3+273{,}15)\,\text{K}}{(18{,}3+273{,}15)\,\text{K}}$ Sitten paine: $p_2=140\,\text{kPa}\cdot\dfrac{1{,}74\,\text{l}}{0{,}868\,\text{l}}\cdot k$
 6. **Vastaus.** $p_2\approx 342\,\text{kPa}$ (kolme merkitsevää numeroa).
 7. **Tarkistus.** Puristus ja lämmitys nostavat painetta. Siksi $p_2>p_1$.
 
@@ -627,8 +627,8 @@ Kuvassa on kahden suljetun, jäykän astian kaasun paine lämpötilan funktiona.
 1. **Annettu ja kysytty.** $V=5{,}68\,\text{l}$. Kuvasta kaasun A piste $(400\,\text{K};\,100\,\text{kPa})$. Kysytty: $n$.
 2. **Periaate.** Kaasu on ideaalikaasu, joten sen tila noudattaa tilanyhtälöä. Suoralta voi lukea minkä tahansa pisteen.
 3. **Kaava.** $pV=nRT$, josta $n=\dfrac{pV}{RT}$.
-4. **Muunnokset.** $1\,\text{kPa}\cdot 1\,\text{l}=1\,\text{J}$, joten painetta ja tilavuutta ei tarvitse muuntaa. Lämpötila on jo kelvineinä.
-5. **Sijoitus.** $n=\dfrac{100\,\text{kPa}\cdot 5{,}68\,\text{l}}{R\cdot 400\,\text{K}}$, missä $R=8{,}314\,\text{J/(mol}\cdot\text{K)}$.
+4. **Muunnokset.** Lämpötila on jo kelvineinä. Painetta ja tilavuutta ei tarvitse muuntaa, koska: $1\,\text{kPa}\cdot 1\,\text{l}=1\,\text{J}$
+5. **Sijoitus.** Kaasuvakio on: $R=8{,}314\,\text{J/(mol}\cdot\text{K)}$ Ainemäärä on: $n=\dfrac{100\,\text{kPa}\cdot 5{,}68\,\text{l}}{R\cdot 400\,\text{K}}$
 6. **Vastaus.** $n\approx 0{,}171\,\text{mol}$ (kolme merkitsevää numeroa).
 7. **Järkevyys.** Muutaman litran astiassa on huoneen paineessa suuruusluokaltaan kymmenyksiä moolia.
 
@@ -644,8 +644,8 @@ The graph shows the pressure of the gas in two closed rigid vessels against temp
 1. **Given and asked.** $V=5.68\,\text{l}$. From the graph, the point $(400\,\text{K};\,100\,\text{kPa})$ of gas A. Asked: $n$.
 2. **Principle.** The gas is an ideal gas, so it obeys the ideal gas law. Any point on the line can be read.
 3. **Equation.** $pV=nRT$, so $n=\dfrac{pV}{RT}$.
-4. **Conversions.** $1\,\text{kPa}\cdot 1\,\text{l}=1\,\text{J}$, so the pressure and volume need no conversion. The temperature is already in kelvins.
-5. **Substitution.** $n=\dfrac{100\,\text{kPa}\cdot 5.68\,\text{l}}{R\cdot 400\,\text{K}}$, where $R=8.314\,\text{J/(mol}\cdot\text{K)}$.
+4. **Conversions.** The temperature is already in kelvins. Pressure and volume need no conversion, because: $1\,\text{kPa}\cdot 1\,\text{l}=1\,\text{J}$
+5. **Substitution.** The gas constant is: $R=8.314\,\text{J/(mol}\cdot\text{K)}$ The amount of substance is: $n=\dfrac{100\,\text{kPa}\cdot 5.68\,\text{l}}{R\cdot 400\,\text{K}}$
 6. **Answer.** $n\approx 0.171\,\text{mol}$ (three significant figures).
 7. **Check.** A few litres of gas at everyday pressure hold some tenths of a mole.
 
@@ -661,8 +661,8 @@ Kuvassa on kaksi suljettua, jäykkää astiaa. Kuva näyttää kaasun paineen ja
 1. **Annettu ja kysytty.** $V=5{,}68\,\text{l}$. Kuvasta: kaasun A piste $(400\,\text{K};\,100\,\text{kPa})$. Kysytään $n$.
 2. **Periaate.** Käytä ideaalikaasun tilanyhtälöä. Voit lukea minkä tahansa pisteen suoralta.
 3. **Kaava.** $pV=nRT$. Ratkaise: $n=\dfrac{pV}{RT}$.
-4. **Muunnokset.** $1\,\text{kPa}\cdot 1\,\text{l}=1\,\text{J}$. Painetta ja tilavuutta ei tarvitse muuttaa.
-5. **Sijoitus.** $n=\dfrac{100\,\text{kPa}\cdot 5{,}68\,\text{l}}{R\cdot 400\,\text{K}}$, missä $R=8{,}314\,\text{J/(mol}\cdot\text{K)}$.
+4. **Muunnokset.** Lämpötila on jo kelvineinä. Painetta ja tilavuutta ei tarvitse muuttaa, koska: $1\,\text{kPa}\cdot 1\,\text{l}=1\,\text{J}$
+5. **Sijoitus.** Kaasuvakio on: $R=8{,}314\,\text{J/(mol}\cdot\text{K)}$ Ainemäärä on: $n=\dfrac{100\,\text{kPa}\cdot 5{,}68\,\text{l}}{R\cdot 400\,\text{K}}$
 6. **Vastaus.** $n\approx 0{,}171\,\text{mol}$ (kolme merkitsevää numeroa).
 7. **Tarkistus.** Pienessä astiassa on alle mooli kaasua.
 
@@ -684,8 +684,8 @@ Kuvassa on kahden suljetun, jäykän astian kaasun paine lämpötilan funktiona.
 1. **Annettu ja kysytty.** $V=5{,}65\,\text{l}$. Kuvasta kaasun B piste $(400\,\text{K};\,60\,\text{kPa})$. Kysytty: $n$.
 2. **Periaate.** Kaasu on ideaalikaasu, joten sen tila noudattaa tilanyhtälöä. Suoralta voi lukea minkä tahansa pisteen.
 3. **Kaava.** $pV=nRT$, josta $n=\dfrac{pV}{RT}$.
-4. **Muunnokset.** $1\,\text{kPa}\cdot 1\,\text{l}=1\,\text{J}$, joten painetta ja tilavuutta ei tarvitse muuntaa. Lämpötila on jo kelvineinä.
-5. **Sijoitus.** $n=\dfrac{60\,\text{kPa}\cdot 5{,}65\,\text{l}}{R\cdot 400\,\text{K}}$, missä $R=8{,}314\,\text{J/(mol}\cdot\text{K)}$.
+4. **Muunnokset.** Lämpötila on jo kelvineinä. Painetta ja tilavuutta ei tarvitse muuntaa, koska: $1\,\text{kPa}\cdot 1\,\text{l}=1\,\text{J}$
+5. **Sijoitus.** Kaasuvakio on: $R=8{,}314\,\text{J/(mol}\cdot\text{K)}$ Ainemäärä on: $n=\dfrac{60\,\text{kPa}\cdot 5{,}65\,\text{l}}{R\cdot 400\,\text{K}}$
 6. **Vastaus.** $n\approx 0{,}102\,\text{mol}$ (kolme merkitsevää numeroa).
 7. **Järkevyys.** Muutaman litran astiassa on huoneen paineessa suuruusluokaltaan kymmenyksiä moolia.
 
@@ -701,8 +701,8 @@ The graph shows the pressure of the gas in two closed rigid vessels against temp
 1. **Given and asked.** $V=5.65\,\text{l}$. From the graph, the point $(400\,\text{K};\,60\,\text{kPa})$ of gas B. Asked: $n$.
 2. **Principle.** The gas is an ideal gas, so it obeys the ideal gas law. Any point on the line can be read.
 3. **Equation.** $pV=nRT$, so $n=\dfrac{pV}{RT}$.
-4. **Conversions.** $1\,\text{kPa}\cdot 1\,\text{l}=1\,\text{J}$, so the pressure and volume need no conversion. The temperature is already in kelvins.
-5. **Substitution.** $n=\dfrac{60\,\text{kPa}\cdot 5.65\,\text{l}}{R\cdot 400\,\text{K}}$, where $R=8.314\,\text{J/(mol}\cdot\text{K)}$.
+4. **Conversions.** The temperature is already in kelvins. Pressure and volume need no conversion, because: $1\,\text{kPa}\cdot 1\,\text{l}=1\,\text{J}$
+5. **Substitution.** The gas constant is: $R=8.314\,\text{J/(mol}\cdot\text{K)}$ The amount of substance is: $n=\dfrac{60\,\text{kPa}\cdot 5.65\,\text{l}}{R\cdot 400\,\text{K}}$
 6. **Answer.** $n\approx 0.102\,\text{mol}$ (three significant figures).
 7. **Check.** A few litres of gas at everyday pressure hold some tenths of a mole.
 
@@ -718,8 +718,8 @@ Kuvassa on kaksi suljettua, jäykkää astiaa. Kuva näyttää kaasun paineen ja
 1. **Annettu ja kysytty.** $V=5{,}65\,\text{l}$. Kuvasta: kaasun B piste $(400\,\text{K};\,60\,\text{kPa})$. Kysytään $n$.
 2. **Periaate.** Käytä ideaalikaasun tilanyhtälöä. Voit lukea minkä tahansa pisteen suoralta.
 3. **Kaava.** $pV=nRT$. Ratkaise: $n=\dfrac{pV}{RT}$.
-4. **Muunnokset.** $1\,\text{kPa}\cdot 1\,\text{l}=1\,\text{J}$. Painetta ja tilavuutta ei tarvitse muuttaa.
-5. **Sijoitus.** $n=\dfrac{60\,\text{kPa}\cdot 5{,}65\,\text{l}}{R\cdot 400\,\text{K}}$, missä $R=8{,}314\,\text{J/(mol}\cdot\text{K)}$.
+4. **Muunnokset.** Lämpötila on jo kelvineinä. Painetta ja tilavuutta ei tarvitse muuttaa, koska: $1\,\text{kPa}\cdot 1\,\text{l}=1\,\text{J}$
+5. **Sijoitus.** Kaasuvakio on: $R=8{,}314\,\text{J/(mol}\cdot\text{K)}$ Ainemäärä on: $n=\dfrac{60\,\text{kPa}\cdot 5{,}65\,\text{l}}{R\cdot 400\,\text{K}}$
 6. **Vastaus.** $n\approx 0{,}102\,\text{mol}$ (kolme merkitsevää numeroa).
 7. **Tarkistus.** Pienessä astiassa on alle mooli kaasua.
 
@@ -743,8 +743,8 @@ Pullossa on typpeä ($\text{N}_2$), jonka moolimassa on $M=28{,}0\,\text{g/mol}$
 1. **Annettu ja kysytty.** $M=28{,}0\,\text{g/mol}$, $p=101\,\text{kPa}$, $V=1{,}00\,\text{l}$, lämpötila $10{,}0\,{}^\circ\text{C}$. Kysytty: massa $m$.
 2. **Periaate.** Tilanyhtälöstä saadaan ainemäärä, ja massa on ainemäärä kertaa moolimassa.
 3. **Kaava.** $pV=nRT$ ja $m=nM$, joten $m=\dfrac{MpV}{RT}$.
-4. **Muunnokset.** $T=t+273{,}15$. $1\,\text{kPa}\cdot 1\,\text{l}=1\,\text{J}$, joten painetta ja tilavuutta ei muunneta.
-5. **Sijoitus.** $m=28{,}0\,\text{g/mol}\cdot n$, missä $n=\dfrac{101\,\text{kPa}\cdot 1{,}00\,\text{l}}{R\cdot(10{,}0+273{,}15)\,\text{K}}$ ja $R=8{,}314\,\text{J/(mol}\cdot\text{K)}$.
+4. **Muunnokset.** $T=t+273{,}15$. Painetta ja tilavuutta ei muunneta, koska: $1\,\text{kPa}\cdot 1\,\text{l}=1\,\text{J}$
+5. **Sijoitus.** Kaasuvakio on: $R=8{,}314\,\text{J/(mol}\cdot\text{K)}$ Ainemäärä on: $n=\dfrac{101\,\text{kPa}\cdot 1{,}00\,\text{l}}{R\cdot(10{,}0+273{,}15)\,\text{K}}$ Massa on silloin: $m=28{,}0\,\text{g/mol}\cdot n$
 6. **Vastaus.** $m\approx 1{,}20\,\text{g}$ (kolme merkitsevää numeroa).
 7. **Järkevyys.** Muutaman litran kaasumäärä painaa grammoja, keveimmät kaasut vähemmän.
 
@@ -762,8 +762,8 @@ A bottle holds nitrogen ($\text{N}_2$) with the molar mass $M=28.0\,\text{g/mol}
 1. **Given and asked.** $M=28.0\,\text{g/mol}$, $p=101\,\text{kPa}$, $V=1.00\,\text{l}$, temperature $10.0\,{}^\circ\text{C}$. Asked: the mass $m$.
 2. **Principle.** The ideal gas law gives the amount of substance, and the mass is the amount times the molar mass.
 3. **Equation.** $pV=nRT$ and $m=nM$, so $m=\dfrac{MpV}{RT}$.
-4. **Conversions.** $T=t+273.15$. $1\,\text{kPa}\cdot 1\,\text{l}=1\,\text{J}$, so pressure and volume need no conversion.
-5. **Substitution.** $m=28.0\,\text{g/mol}\cdot n$, where $n=\dfrac{101\,\text{kPa}\cdot 1.00\,\text{l}}{R\cdot(10.0+273.15)\,\text{K}}$ and $R=8.314\,\text{J/(mol}\cdot\text{K)}$.
+4. **Conversions.** $T=t+273.15$. Pressure and volume need no conversion, because: $1\,\text{kPa}\cdot 1\,\text{l}=1\,\text{J}$
+5. **Substitution.** The gas constant is: $R=8.314\,\text{J/(mol}\cdot\text{K)}$ The amount of substance is: $n=\dfrac{101\,\text{kPa}\cdot 1.00\,\text{l}}{R\cdot(10.0+273.15)\,\text{K}}$ The mass is then: $m=28.0\,\text{g/mol}\cdot n$
 6. **Answer.** $m\approx 1.20\,\text{g}$ (three significant figures).
 7. **Check.** A few litres of gas weigh grams, the lightest gases less.
 
@@ -781,8 +781,8 @@ Pullossa on typpeä ($\text{N}_2$). Sen moolimassa on $M=28{,}0\,\text{g/mol}$. 
 1. **Annettu ja kysytty.** $M=28{,}0\,\text{g/mol}$, $p=101\,\text{kPa}$, $V=1{,}00\,\text{l}$, lämpötila $10{,}0\,{}^\circ\text{C}$. Kysytään massa $m$.
 2. **Periaate.** Laske ensin ainemäärä tilanyhtälöstä. Massa on ainemäärä kertaa moolimassa.
 3. **Kaava.** $pV=nRT$ ja $m=nM$. Siis $m=\dfrac{MpV}{RT}$.
-4. **Muunnokset.** $T=t+273{,}15$. $1\,\text{kPa}\cdot 1\,\text{l}=1\,\text{J}$. Painetta ja tilavuutta ei tarvitse muuttaa.
-5. **Sijoitus.** $m=28{,}0\,\text{g/mol}\cdot n$, missä $n=\dfrac{101\,\text{kPa}\cdot 1{,}00\,\text{l}}{R\cdot(10{,}0+273{,}15)\,\text{K}}$ ja $R=8{,}314\,\text{J/(mol}\cdot\text{K)}$.
+4. **Muunnokset.** $T=t+273{,}15$. Painetta ja tilavuutta ei tarvitse muuttaa, koska: $1\,\text{kPa}\cdot 1\,\text{l}=1\,\text{J}$
+5. **Sijoitus.** Kaasuvakio on: $R=8{,}314\,\text{J/(mol}\cdot\text{K)}$ Ainemäärä on: $n=\dfrac{101\,\text{kPa}\cdot 1{,}00\,\text{l}}{R\cdot(10{,}0+273{,}15)\,\text{K}}$ Massa on silloin: $m=28{,}0\,\text{g/mol}\cdot n$
 6. **Vastaus.** $m\approx 1{,}20\,\text{g}$ (kolme merkitsevää numeroa).
 7. **Tarkistus.** Pieni määrä kaasua painaa vain grammoja.
 
@@ -801,11 +801,11 @@ Virhearvot: `merkki` 3,77; `vain-tyo` 0,750
 
 Kaasuun sylinterissä siirretään lämpöä $3{,}02\,\text{kJ}$. Kaasu laajenee samalla kuvan mukaisesti. Kuinka paljon kaasun sisäenergia kasvaa? Anna vastaus kilojouleina.
 
-1. **Annettu ja kysytty.** $Q=3{,}02\,\text{kJ}$. Kuvasta $p=250\,\text{kPa}$ ja $\Delta V=4{,}0\,\text{l}-1{,}0\,\text{l}=3{,}0\,\text{l}$. Kysytty: $\Delta U$.
+1. **Annettu ja kysytty.** Kysytty: $\Delta U$ Annettu: $Q=3{,}02\,\text{kJ}$. Kuvasta $p=250\,\text{kPa}$ ja $\Delta V=4{,}0\,\text{l}-1{,}0\,\text{l}=3{,}0\,\text{l}$
 2. **Periaate.** Lämpöopin ensimmäinen pääsääntö: sisäenergian muutos on kaasuun siirtynyt lämpö ja kaasuun tehty työ yhteensä. Sisään siirtyvä energia on positiivista, ulos siirtyvä negatiivista.
 3. **Kaava.** $\Delta U=Q+W$, missä $W$ on kaasuun tehty työ.
-4. **Muunnokset.** Kaasun tekemä työ on $p\Delta V=250\,\text{kPa}\cdot 3{,}0\,\text{l}=750\,\text{J}$. Kaasuun tehty työ on siten $W=-0{,}750\,\text{kJ}$.
-5. **Sijoitus.** $\Delta U=3{,}02\,\text{kJ}+(-0{,}750\,\text{kJ})$.
+4. **Muunnokset.** Kaasun tekemä työ on: $p\Delta V=250\,\text{kPa}\cdot 3{,}0\,\text{l}=750\,\text{J}$ Siksi kaasuun tehty työ on: $W=-0{,}750\,\text{kJ}$
+5. **Sijoitus.** $\Delta U=3{,}02\,\text{kJ}+(-0{,}750\,\text{kJ})$
 6. **Vastaus.** $\Delta U\approx +2{,}27\,\text{kJ}$ (kolme merkitsevää numeroa).
 7. **Järkevyys.** Osa lämmöstä kuluu kaasun tekemään työhön, joten sisäenergia kasvaa vähemmän kuin $Q$.
 
@@ -818,11 +818,11 @@ Kuvan vaihtoehtoinen teksti: Kuvaaja: kaasun paine tilavuuden funktiona. Paine p
 
 Heat $3.02\,\text{kJ}$ is transferred to the gas in a cylinder. At the same time the gas expands as the graph shows. How much does the internal energy of the gas increase? Give the answer in kilojoules.
 
-1. **Given and asked.** $Q=3.02\,\text{kJ}$. From the graph $p=250\,\text{kPa}$ and $\Delta V=4.0\,\text{l}-1.0\,\text{l}=3.0\,\text{l}$. Asked: $\Delta U$.
+1. **Given and asked.** Asked: $\Delta U$ Given: $Q=3.02\,\text{kJ}$. From the graph $p=250\,\text{kPa}$ and $\Delta V=4.0\,\text{l}-1.0\,\text{l}=3.0\,\text{l}$
 2. **Principle.** The first law of thermodynamics: the change of internal energy is the heat into the gas plus the work done on the gas. Energy going in is positive, energy going out negative.
 3. **Equation.** $\Delta U=Q+W$, where $W$ is the work done on the gas.
-4. **Conversions.** The work done by the gas is $p\Delta V=250\,\text{kPa}\cdot 3.0\,\text{l}=750\,\text{J}$. So the work done on the gas is $W=-0.750\,\text{kJ}$.
-5. **Substitution.** $\Delta U=3.02\,\text{kJ}+(-0.750\,\text{kJ})$.
+4. **Conversions.** The work done by the gas is: $p\Delta V=250\,\text{kPa}\cdot 3.0\,\text{l}=750\,\text{J}$ So the work done on the gas is: $W=-0.750\,\text{kJ}$
+5. **Substitution.** $\Delta U=3.02\,\text{kJ}+(-0.750\,\text{kJ})$
 6. **Answer.** $\Delta U\approx +2.27\,\text{kJ}$ (three significant figures).
 7. **Check.** Part of the heat goes into the work the gas does, so the internal energy increases by less than $Q$.
 
@@ -835,11 +835,11 @@ Kuvan vaihtoehtoinen teksti: Graph of the pressure of a gas against volume. The 
 
 Sylinterissä olevaan kaasuun siirtyy lämpöä $3{,}02\,\text{kJ}$. Kaasu laajenee. Kuva näyttää laajenemisen. Kuinka paljon kaasun sisäenergia kasvaa? Anna vastaus kilojouleina.
 
-1. **Annettu ja kysytty.** $Q=3{,}02\,\text{kJ}$. Kuvasta: $p=250\,\text{kPa}$ ja $\Delta V=4{,}0\,\text{l}-1{,}0\,\text{l}=3{,}0\,\text{l}$. Kysytään $\Delta U$.
+1. **Annettu ja kysytty.** Kysytään $\Delta U$ Annettu: $Q=3{,}02\,\text{kJ}$. Kuvasta: $p=250\,\text{kPa}$ ja $\Delta V=4{,}0\,\text{l}-1{,}0\,\text{l}=3{,}0\,\text{l}$
 2. **Periaate.** Ensimmäinen pääsääntö: sisäenergia muuttuu lämmön ja työn verran. Sisään tuleva energia on plussaa. Ulos menevä energia on miinusta.
 3. **Kaava.** $\Delta U=Q+W$. Tässä $W$ on kaasuun tehty työ.
-4. **Muunnokset.** Kaasu tekee työn $p\Delta V=250\,\text{kPa}\cdot 3{,}0\,\text{l}=750\,\text{J}$. Siksi $W=-0{,}750\,\text{kJ}$.
-5. **Sijoitus.** $\Delta U=3{,}02\,\text{kJ}+(-0{,}750\,\text{kJ})$.
+4. **Muunnokset.** Kaasu tekee työn: $p\Delta V=250\,\text{kPa}\cdot 3{,}0\,\text{l}=750\,\text{J}$ Siksi kaasuun tehty työ on: $W=-0{,}750\,\text{kJ}$
+5. **Sijoitus.** $\Delta U=3{,}02\,\text{kJ}+(-0{,}750\,\text{kJ})$
 6. **Vastaus.** $\Delta U\approx +2{,}27\,\text{kJ}$ (kolme merkitsevää numeroa).
 7. **Tarkistus.** Kaasu tekee työtä. Siksi sisäenergia kasvaa vähemmän kuin $Q$.
 
@@ -863,7 +863,7 @@ Ilmapallossa olevaan kaasuun siirtyy lämpöä $1{,}45\,\text{kJ}$. Samalla kaas
 2. **Periaate.** Lämpöopin ensimmäinen pääsääntö: sisäenergian muutos on kaasuun siirtynyt lämpö ja kaasuun tehty työ yhteensä. Sisään siirtyvä energia on positiivista, ulos siirtyvä negatiivista.
 3. **Kaava.** $\Delta U=Q+W$, missä $W$ on kaasuun tehty työ.
 4. **Muunnokset.** Kaasu tekee työn, joten kaasuun tehty työ on $W=-0{,}611\,\text{kJ}$.
-5. **Sijoitus.** $\Delta U=1{,}45\,\text{kJ}+(-0{,}611\,\text{kJ})$.
+5. **Sijoitus.** $\Delta U=1{,}45\,\text{kJ}+(-0{,}611\,\text{kJ})$
 6. **Vastaus.** $\Delta U\approx +0{,}839\,\text{kJ}$ (kolme merkitsevää numeroa).
 7. **Järkevyys.** Osa lämmöstä kuluu työhön, joten sisäenergia kasvaa vähemmän kuin $Q$.
 
@@ -881,7 +881,7 @@ Heat $1.45\,\text{kJ}$ is transferred to the gas in a balloon. At the same time 
 2. **Principle.** The first law of thermodynamics: the change of internal energy is the heat into the gas plus the work done on the gas. Energy going in is positive, energy going out negative.
 3. **Equation.** $\Delta U=Q+W$, where $W$ is the work done on the gas.
 4. **Conversions.** The gas does the work, so the work done on the gas is $W=-0.611\,\text{kJ}$.
-5. **Substitution.** $\Delta U=1.45\,\text{kJ}+(-0.611\,\text{kJ})$.
+5. **Substitution.** $\Delta U=1.45\,\text{kJ}+(-0.611\,\text{kJ})$
 6. **Answer.** $\Delta U\approx +0.839\,\text{kJ}$ (three significant figures).
 7. **Check.** Part of the heat goes into work, so the internal energy increases by less than $Q$.
 
@@ -899,7 +899,7 @@ Ilmapallossa olevaan kaasuun siirtyy lämpöä $1{,}45\,\text{kJ}$. Kaasu laajen
 2. **Periaate.** Ensimmäinen pääsääntö: sisäenergia muuttuu lämmön ja työn verran. Sisään tuleva energia on plussaa. Ulos menevä energia on miinusta.
 3. **Kaava.** $\Delta U=Q+W$. Tässä $W$ on kaasuun tehty työ.
 4. **Muunnokset.** Kaasu tekee työtä. Siksi $W=-0{,}611\,\text{kJ}$.
-5. **Sijoitus.** $\Delta U=1{,}45\,\text{kJ}+(-0{,}611\,\text{kJ})$.
+5. **Sijoitus.** $\Delta U=1{,}45\,\text{kJ}+(-0{,}611\,\text{kJ})$
 6. **Vastaus.** $\Delta U\approx +0{,}839\,\text{kJ}$ (kolme merkitsevää numeroa).
 7. **Tarkistus.** Sisäenergia kasvaa vähemmän kuin $Q$.
 
@@ -921,7 +921,7 @@ Männällä suljetussa sylinterissä kaasua puristetaan, jolloin kaasuun tehdä�
 2. **Periaate.** Lämpöopin ensimmäinen pääsääntö: sisäenergian muutos on kaasuun siirtynyt lämpö ja kaasuun tehty työ yhteensä. Sisään siirtyvä energia on positiivista, ulos siirtyvä negatiivista.
 3. **Kaava.** $\Delta U=Q+W$, missä $W$ on kaasuun tehty työ.
 4. **Muunnokset.** Lämpöä siirtyy pois kaasusta, joten $Q=-0{,}584\,\text{kJ}$. Kaasuun tehty työ on positiivinen.
-5. **Sijoitus.** $\Delta U=(-0{,}584\,\text{kJ})+1{,}77\,\text{kJ}$.
+5. **Sijoitus.** $\Delta U=(-0{,}584\,\text{kJ})+1{,}77\,\text{kJ}$
 6. **Vastaus.** $\Delta U\approx +1{,}19\,\text{kJ}$ (kolme merkitsevää numeroa).
 7. **Järkevyys.** Osa työn tuomasta energiasta siirtyy lämpönä pois, joten sisäenergia kasvaa vähemmän kuin $W$.
 
@@ -939,7 +939,7 @@ A cylinder closed by a piston compresses gas: work $1.77\,\text{kJ}$ is done on 
 2. **Principle.** The first law of thermodynamics: the change of internal energy is the heat into the gas plus the work done on the gas. Energy going in is positive, energy going out negative.
 3. **Equation.** $\Delta U=Q+W$, where $W$ is the work done on the gas.
 4. **Conversions.** Heat leaves the gas, so $Q=-0.584\,\text{kJ}$. The work done on the gas is positive.
-5. **Substitution.** $\Delta U=(-0.584\,\text{kJ})+1.77\,\text{kJ}$.
+5. **Substitution.** $\Delta U=(-0.584\,\text{kJ})+1.77\,\text{kJ}$
 6. **Answer.** $\Delta U\approx +1.19\,\text{kJ}$ (three significant figures).
 7. **Check.** Part of the energy brought in by work leaves as heat, so the internal energy increases by less than $W$.
 
@@ -957,7 +957,7 @@ Männällä suljetussa sylinterissä kaasua puristetaan. Kaasuun tehdään työ 
 2. **Periaate.** Ensimmäinen pääsääntö: sisäenergia muuttuu lämmön ja työn verran. Sisään tuleva energia on plussaa. Ulos menevä energia on miinusta.
 3. **Kaava.** $\Delta U=Q+W$. Tässä $W$ on kaasuun tehty työ.
 4. **Muunnokset.** Lämpöä lähtee kaasusta. Siksi $Q=-0{,}584\,\text{kJ}$.
-5. **Sijoitus.** $\Delta U=(-0{,}584\,\text{kJ})+1{,}77\,\text{kJ}$.
+5. **Sijoitus.** $\Delta U=(-0{,}584\,\text{kJ})+1{,}77\,\text{kJ}$
 6. **Vastaus.** $\Delta U\approx +1{,}19\,\text{kJ}$ (kolme merkitsevää numeroa).
 7. **Tarkistus.** Sisäenergia kasvaa vähemmän kuin $W$.
 
@@ -978,11 +978,11 @@ Ulko-oven U-arvo on $U=1{,}00\,\text{W/(m}^2\cdot\text{K)}$ ja pinta-ala $A=1{,}
 - tilanne `ikkuna`: Ikkunan U-arvo on $U=1{,}00\,\text{W/(m}^2\cdot\text{K)}$ ja pinta-ala $A=1{,}80\,\text{m}^2$. Sisällä on $19{,}0\,{}^\circ\text{C}$ ja ulkona $-1{,}00\,{}^\circ\text{C}$.
 - tilanne `katto`: Talon yläpohjan U-arvo on $U=1{,}00\,\text{W/(m}^2\cdot\text{K)}$ ja pinta-ala $A=1{,}80\,\text{m}^2$. Sisällä on $19{,}0\,{}^\circ\text{C}$ ja ulkona $-1{,}00\,{}^\circ\text{C}$.
 
-1. **Annettu ja kysytty.** $U=1{,}00\,\text{W/(m}^2\cdot\text{K)}$, $A=1{,}80\,\text{m}^2$, sisällä $19{,}0\,{}^\circ\text{C}$, ulkona $-1{,}00\,{}^\circ\text{C}$. Kysytty: lämpöteho $P$.
+1. **Annettu ja kysytty.** Kysytty: lämpöteho $P$ Annettu: $A=1{,}80\,\text{m}^2$, sisällä $19{,}0\,{}^\circ\text{C}$, ulkona $-1{,}00\,{}^\circ\text{C}$ ja $U=1{,}00\,\text{W/(m}^2\cdot\text{K)}$
 2. **Periaate.** U-arvo kertoo, kuinka suuri lämpöteho siirtyy neliömetriä ja yhden asteen lämpötilaeroa kohti.
 3. **Kaava.** $P=UA\Delta T$.
-4. **Muunnokset.** $\Delta T=19{,}0\,{}^\circ\text{C}-(-1{,}00\,{}^\circ\text{C})=(19{,}0+1{,}00)\,\text{K}$.
-5. **Sijoitus.** $P=1{,}00\,\text{W/(m}^2\cdot\text{K)}\cdot 1{,}80\,\text{m}^2\cdot(19{,}0+1{,}00)\,\text{K}$.
+4. **Muunnokset.** $\Delta T=19{,}0\,{}^\circ\text{C}-(-1{,}00\,{}^\circ\text{C})=(19{,}0+1{,}00)\,\text{K}$
+5. **Sijoitus.** $P=1{,}00\,\text{W/(m}^2\cdot\text{K)}\cdot 1{,}80\,\text{m}^2\cdot(19{,}0+1{,}00)\,\text{K}$
 6. **Vastaus.** $P\approx 36{,}0\,\text{W}$ (kolme merkitsevää numeroa).
 7. **Järkevyys.** Mitä suurempi U-arvo, ala ja lämpötilaero, sitä suurempi teho.
 
@@ -997,11 +997,11 @@ A front door has the U-value $U=1.00\,\text{W/(m}^2\cdot\text{K)}$ and the area 
 - tilanne `ikkuna`: A window has the U-value $U=1.00\,\text{W/(m}^2\cdot\text{K)}$ and the area $A=1.80\,\text{m}^2$. It is $19.0\,{}^\circ\text{C}$ inside and $-1.00\,{}^\circ\text{C}$ outside.
 - tilanne `katto`: The roof of a house has the U-value $U=1.00\,\text{W/(m}^2\cdot\text{K)}$ and the area $A=1.80\,\text{m}^2$. It is $19.0\,{}^\circ\text{C}$ inside and $-1.00\,{}^\circ\text{C}$ outside.
 
-1. **Given and asked.** $U=1.00\,\text{W/(m}^2\cdot\text{K)}$, $A=1.80\,\text{m}^2$, inside $19.0\,{}^\circ\text{C}$, outside $-1.00\,{}^\circ\text{C}$. Asked: the heat power $P$.
+1. **Given and asked.** Asked: the heat power $P$ Given: $A=1.80\,\text{m}^2$, inside $19.0\,{}^\circ\text{C}$, outside $-1.00\,{}^\circ\text{C}$ and $U=1.00\,\text{W/(m}^2\cdot\text{K)}$
 2. **Principle.** The U-value tells how much heat power passes per square metre and per degree of temperature difference.
 3. **Equation.** $P=UA\Delta T$.
-4. **Conversions.** $\Delta T=19.0\,{}^\circ\text{C}-(-1.00\,{}^\circ\text{C})=(19.0+1.00)\,\text{K}$.
-5. **Substitution.** $P=1.00\,\text{W/(m}^2\cdot\text{K)}\cdot 1.80\,\text{m}^2\cdot(19.0+1.00)\,\text{K}$.
+4. **Conversions.** $\Delta T=19.0\,{}^\circ\text{C}-(-1.00\,{}^\circ\text{C})=(19.0+1.00)\,\text{K}$
+5. **Substitution.** $P=1.00\,\text{W/(m}^2\cdot\text{K)}\cdot 1.80\,\text{m}^2\cdot(19.0+1.00)\,\text{K}$
 6. **Answer.** $P\approx 36.0\,\text{W}$ (three significant figures).
 7. **Check.** The larger the U-value, area and temperature difference, the larger the power.
 
@@ -1016,11 +1016,11 @@ Ulko-oven U-arvo on $U=1{,}00\,\text{W/(m}^2\cdot\text{K)}$. Pinta-ala on $A=1{,
 - tilanne `ikkuna`: Ikkunan U-arvo on $U=1{,}00\,\text{W/(m}^2\cdot\text{K)}$. Pinta-ala on $A=1{,}80\,\text{m}^2$. Sisällä on $19{,}0\,{}^\circ\text{C}$ ja ulkona $-1{,}00\,{}^\circ\text{C}$.
 - tilanne `katto`: Talon yläpohjan U-arvo on $U=1{,}00\,\text{W/(m}^2\cdot\text{K)}$. Pinta-ala on $A=1{,}80\,\text{m}^2$. Sisällä on $19{,}0\,{}^\circ\text{C}$ ja ulkona $-1{,}00\,{}^\circ\text{C}$.
 
-1. **Annettu ja kysytty.** $U=1{,}00\,\text{W/(m}^2\cdot\text{K)}$, $A=1{,}80\,\text{m}^2$. Sisällä on $19{,}0\,{}^\circ\text{C}$ ja ulkona $-1{,}00\,{}^\circ\text{C}$. Kysytään lämpöteho $P$.
+1. **Annettu ja kysytty.** Kysytään lämpöteho $P$ Annettu: $A=1{,}80\,\text{m}^2$. Sisällä on $19{,}0\,{}^\circ\text{C}$ ja ulkona $-1{,}00\,{}^\circ\text{C}$. Lisäksi $U=1{,}00\,\text{W/(m}^2\cdot\text{K)}$
 2. **Periaate.** U-arvo kertoo, kuinka paljon lämpöä menee rakenteen läpi.
 3. **Kaava.** $P=UA\Delta T$.
-4. **Muunnokset.** $\Delta T=19{,}0\,{}^\circ\text{C}-(-1{,}00\,{}^\circ\text{C})=(19{,}0+1{,}00)\,\text{K}$, koska ulkona on pakkasta.
-5. **Sijoitus.** $P=1{,}00\,\text{W/(m}^2\cdot\text{K)}\cdot 1{,}80\,\text{m}^2\cdot(19{,}0+1{,}00)\,\text{K}$.
+4. **Muunnokset.** Ulkona on pakkasta. Lämpötilaero on: $\Delta T=19{,}0\,{}^\circ\text{C}-(-1{,}00\,{}^\circ\text{C})=(19{,}0+1{,}00)\,\text{K}$
+5. **Sijoitus.** $P=1{,}00\,\text{W/(m}^2\cdot\text{K)}\cdot 1{,}80\,\text{m}^2\cdot(19{,}0+1{,}00)\,\text{K}$
 6. **Vastaus.** $P\approx 36{,}0\,\text{W}$ (kolme merkitsevää numeroa).
 7. **Tarkistus.** Iso ala ja kylmä sää antavat suuren tehon.
 

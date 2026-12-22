@@ -14,7 +14,7 @@
     "**Periaate.** Paine syvällä on ilmanpaine ja nesteen paine yhteensä. Nesteen paine on hydrostaattinen paine.",
     "**Kaava.** $p=p_0+\\rho g h$.",
     "**Muunnokset.** $p_0={{p0}}\\,\\text{kPa}$ muutetaan pascaleiksi: kerro luvulla $1000$. Vastaus annetaan kilopascaleina.",
-    "**Sijoitus.** $p={{p0}}\\cdot10^{3}\\,\\text{Pa}+{{rho}}\\,\\text{kg/m}^3\\cdot 9{,}81\\,\\text{m/s}^2\\cdot {{h}}\\,\\text{m}$.",
+    "**Sijoitus.** $p={{p0}}\\cdot10^{3}\\,\\text{Pa}+{{rho}}\\,\\text{kg/m}^3\\cdot 9{,}81\\,\\text{m/s}^2\\cdot {{h}}\\,\\text{m}$",
     "**Vastaus.** $p\\approx {{a}}\\,\\text{kPa}$ (kolme merkitsevää numeroa).",
     "**Tarkistus.** Paine on suurempi kuin ilmanpaine pinnalla. Se kasvaa noin $10\\,\\text{kPa}$ metriä kohti."
    ]
@@ -31,7 +31,7 @@
     "**Periaate.** Vähennä koko paineesta ilmanpaine. Jäljelle jää nesteen paine.",
     "**Kaava.** $p=p_0+\\rho g h$. Ratkaise syvyys: $h=\\dfrac{p-p_0}{\\rho g}$.",
     "**Muunnokset.** Muuta paineet pascaleiksi: kerro luvulla $1000$.",
-    "**Sijoitus.** $h=\\dfrac{{{p}}\\cdot10^{3}\\,\\text{Pa}-{{p0}}\\cdot10^{3}\\,\\text{Pa}}{{{rho}}\\,\\text{kg/m}^3\\cdot 9{,}81\\,\\text{m/s}^2}$.",
+    "**Sijoitus.** $h=\\dfrac{{{p}}\\cdot10^{3}\\,\\text{Pa}-{{p0}}\\cdot10^{3}\\,\\text{Pa}}{{{rho}}\\,\\text{kg/m}^3\\cdot 9{,}81\\,\\text{m/s}^2}$",
     "**Vastaus.** $h\\approx {{a}}\\,\\text{m}$ (kolme merkitsevää numeroa).",
     "**Tarkistus.** Noin $10\\,\\text{kPa}$ lisää painetta tarkoittaa noin metriä lisää syvyyttä."
    ]

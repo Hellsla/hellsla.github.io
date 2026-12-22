@@ -14,7 +14,7 @@
     "**Principle.** The pressure at depth is the air pressure on the surface plus the hydrostatic pressure of the liquid.",
     "**Equation.** $p=p_0+\\rho g h$.",
     "**Conversions.** $p_0={{p0}}\\,\\text{kPa}$ is changed to pascals by multiplying by $1000$, and the result is given in kilopascals.",
-    "**Substitution.** $p={{p0}}\\cdot10^{3}\\,\\text{Pa}+{{rho}}\\,\\text{kg/m}^3\\cdot 9.81\\,\\text{m/s}^2\\cdot {{h}}\\,\\text{m}$.",
+    "**Substitution.** $p={{p0}}\\cdot10^{3}\\,\\text{Pa}+{{rho}}\\,\\text{kg/m}^3\\cdot 9.81\\,\\text{m/s}^2\\cdot {{h}}\\,\\text{m}$",
     "**Answer.** $p\\approx {{a}}\\,\\text{kPa}$ (three significant figures).",
     "**Check.** The pressure is more than the air pressure on the surface and rises by about $10\\,\\text{kPa}$ per metre."
    ]
@@ -31,7 +31,7 @@
     "**Principle.** Subtract the air pressure on the surface from the total pressure; what is left is the hydrostatic pressure.",
     "**Equation.** $p=p_0+\\rho g h$, so $h=\\dfrac{p-p_0}{\\rho g}$.",
     "**Conversions.** The pressures are changed to pascals by multiplying by $1000$.",
-    "**Substitution.** $h=\\dfrac{{{p}}\\cdot10^{3}\\,\\text{Pa}-{{p0}}\\cdot10^{3}\\,\\text{Pa}}{{{rho}}\\,\\text{kg/m}^3\\cdot 9.81\\,\\text{m/s}^2}$.",
+    "**Substitution.** $h=\\dfrac{{{p}}\\cdot10^{3}\\,\\text{Pa}-{{p0}}\\cdot10^{3}\\,\\text{Pa}}{{{rho}}\\,\\text{kg/m}^3\\cdot 9.81\\,\\text{m/s}^2}$",
     "**Answer.** $h\\approx {{a}}\\,\\text{m}$ (three significant figures).",
     "**Check.** About $10\\,\\text{kPa}$ of extra pressure corresponds to about a metre, so the size is right."
    ]
