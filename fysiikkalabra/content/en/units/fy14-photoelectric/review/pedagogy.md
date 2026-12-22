@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 36ff3a926783f09d
+CONTENT-HASH: 5128edd140f02e48
 
 ## Blocking
 None.
 
 ## Polish
-- None.
+- "Make a prediction: could ... also fail" is a yes/no question, not quite a prediction. Suggested: "Make a prediction: why might classical physics also fail to explain how two tiny nuclei fuse?"
 
 ## Checked
-- Diff (prior line and review prompt). The review question (packet size grows with f) is answerable without the optional chapter: the prompt now states the Planck idea itself. The prior line is self-contained, gives the year, and the chapter only as "go further". Sentences are short for CLIL; no new term. Hash read at start.
+- Diff against origin/main: reflection line in check-explain only. Answerable as a reasoned guess after the session; tunnelling is not disclosed. Clear English. Does not repeat the red-laser task. Previous points ("today", keeping the sentences) are fixed.
+- Delta review since f811d9ee: "your notes" became "your notebook" in the reflection line of one Tarkista prompt. The word is natural in context and matches the task; no new finding. No captures needed.
