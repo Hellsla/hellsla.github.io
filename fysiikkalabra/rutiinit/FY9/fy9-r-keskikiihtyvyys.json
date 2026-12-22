@@ -165,7 +165,7 @@
    ],
    "rajoitteet": [
     "vastaus >= 0.4",
-    "vastaus <= 1.7"
+    "vastaus <= 1.3"
    ],
    "kuva": "pics/fy9/fy9-liike-hero.webp"
   },
@@ -327,9 +327,9 @@
    "variantti": "kk-kmh",
    "syote": {
     "v": "45.0",
-    "dt": "9.00"
+    "dt": "10.0"
    },
-   "vastaus": "1.39"
+   "vastaus": "1.25"
   },
   {
    "variantti": "kk-muutos",

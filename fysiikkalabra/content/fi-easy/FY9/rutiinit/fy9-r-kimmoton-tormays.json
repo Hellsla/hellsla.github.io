@@ -16,7 +16,7 @@
     "**Muunnokset.** Ei tarvita: yksikkö $\\text{t}$ (tonni) supistuu pois jakolaskussa.",
     "**Laskeminen.** $u=\\dfrac{{{m1}}\\,\\text{t}\\cdot{{v1}}\\,\\text{m/s}}{{{m1}}\\,\\text{t}+{{m2}}\\,\\text{t}}$",
     "**Vastaus.** $u={{a}}\\,\\text{m/s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?** Tarkistus: liikemäärä ennen on $m_1v_1$ ja jälkeen $(m_1+m_2)\\,u\\approx({{m1}}\\,\\text{t}+{{m2}}\\,\\text{t})\\cdot{{a}}\\,\\text{m/s}$. Yhteinen nopeus on pienempi kuin $v_1$."
+    "**Onko järkevä?** Tarkistus: yhteinen nopeus $u$ on pienempi kuin $v_1$. Sama liikemäärä jakautuu nyt suuremmalle massalle."
    ],
    "kuva_alt": "Kaksi tavaravaunua samalla suoralla raiteella. Vasen vaunu liikkuu kohti oikeaa vaunua. Oikea vaunu on paikallaan."
   },
@@ -34,7 +34,7 @@
     "**Muunnokset.** Muunna nopeus yksikköön $\\text{m/s}$: $v_1=\\dfrac{ {{v1}} }{3{,}6}\\,\\text{m/s}$.",
     "**Laskeminen.** $u=\\dfrac{{{m1}}\\,\\text{t}\\cdot\\frac{ {{v1}} }{3{,}6}\\,\\text{m/s} }{{{m1}}\\,\\text{t}+{{m2}}\\,\\text{t}}$",
     "**Vastaus.** $u={{a}}\\,\\text{m/s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?** Tarkistus: liikemäärä ennen on $m_1v_1$ ja jälkeen $(m_1+m_2)\\,u\\approx({{m1}}\\,\\text{t}+{{m2}}\\,\\text{t})\\cdot{{a}}\\,\\text{m/s}$. Yhteinen nopeus on pienempi kuin $v_1$."
+    "**Onko järkevä?** Tarkistus: yhteinen nopeus $u$ on pienempi kuin $v_1$. Sama liikemäärä jakautuu nyt suuremmalle massalle."
    ],
    "kuva_alt": "Kaksi tavaravaunua samalla suoralla raiteella. Vasen vaunu liikkuu kohti oikeaa vaunua. Oikea vaunu on paikallaan."
   },
@@ -52,16 +52,16 @@
     "**Muunnokset.** Ei tarvita: massat ovat kilogrammoina ja nopeus yksikössä $\\text{m/s}$.",
     "**Laskeminen.** $u=\\dfrac{{{m1}}\\,\\text{kg}\\cdot{{v1}}\\,\\text{m/s}}{{{m1}}\\,\\text{kg}+{{m2}}\\,\\text{kg}}$",
     "**Vastaus.** $u={{a}}\\,\\text{m/s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?** Tarkistus: liikemäärä ennen on $m_1v_1$ ja jälkeen $(m_1+m_2)\\,u\\approx({{m1}}\\,\\text{kg}+{{m2}}\\,\\text{kg})\\cdot{{a}}\\,\\text{m/s}$. Yhteinen nopeus on pienempi kuin $v_1$."
+    "**Onko järkevä?** Tarkistus: yhteinen nopeus $u$ on pienempi kuin $v_1$. Sama liikemäärä jakautuu nyt suuremmalle massalle."
    ]
   }
  },
  "virheet": {
-  "tk-ms-vain-m2": "Jakajasta puuttuu toinen massa. Törmäyksen jälkeen molemmat kappaleet liikkuvat yhdessä.",
+  "tk-ms-vain-m2": "Jakajasta puuttuu liikkuvan kappaleen massa. Törmäyksen jälkeen molemmat kappaleet liikkuvat yhdessä.",
   "tk-ms-vaara-massa": "Väärä massa on osoittajassa. Alussa vain liikkuvalla kappaleella on liikemäärä.",
   "tk-kmh-ei-ms": "Nopeus on vielä yksikössä $\\text{km/h}$. Muunna se yksikköön $\\text{m/s}$: jaa luvulla $3{,}6$.",
-  "tk-kmh-vain-m2": "Jakajasta puuttuu toinen massa. Törmäyksen jälkeen molemmat kappaleet liikkuvat yhdessä.",
-  "tk-kg-vain-m2": "Jakajasta puuttuu toinen massa. Törmäyksen jälkeen molemmat kappaleet liikkuvat yhdessä.",
+  "tk-kmh-vain-m2": "Jakajasta puuttuu liikkuvan kappaleen massa. Törmäyksen jälkeen molemmat kappaleet liikkuvat yhdessä.",
+  "tk-kg-vain-m2": "Jakajasta puuttuu liikkuvan kappaleen massa. Törmäyksen jälkeen molemmat kappaleet liikkuvat yhdessä.",
   "tk-kg-vaara-massa": "Väärä massa on osoittajassa. Alussa vain liikkuvalla kappaleella on liikemäärä."
  }
 }

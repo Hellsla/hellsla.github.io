@@ -4,11 +4,11 @@
  "variantit": {
   "nk-ms": {
    "tilanne": {
-    "pallo": "A ball is thrown straight up. Its initial speed is ${{v}}\\,\\text{m/s}$.",
-    "nuoli": "An arrow is shot straight up. Its initial speed is ${{v}}\\,\\text{m/s}$.",
-    "trampoliini": "A jumper leaves a trampoline straight upwards. Its initial speed is ${{v}}\\,\\text{m/s}$."
+    "pallo": "A ball is thrown straight up. The initial speed is ${{v}}\\,\\text{m/s}$. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$.",
+    "nuoli": "An arrow is shot straight up. The initial speed is ${{v}}\\,\\text{m/s}$. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$.",
+    "trampoliini": "A jumper leaves a trampoline straight upwards. The initial speed is ${{v}}\\,\\text{m/s}$. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$."
    },
-   "kysymys": "How high above the starting point does it rise? Give the answer in metres.",
+   "kysymys": "Ignore air resistance and friction. What is the rise height above the starting point? Give the answer in metres.",
    "ratkaisu": [
     "**Given and asked.** Given: $v={{v}}\\,\\text{m/s}$, $g={{g}}\\,\\text{m/s}^{2}$. Asked: the rise height $h$.",
     "**Principle.** Air resistance and friction are ignored, so mechanical energy is conserved. At the highest point the kinetic energy has become potential energy.",
@@ -16,16 +16,16 @@
     "**Conversions.** Not needed: the speed is in $\\text{m/s}$.",
     "**Substitution.** $h=\\dfrac{({{v}}\\,\\text{m/s})^2}{2\\cdot{{g}}\\,\\text{m/s}^{2}}$",
     "**Answer.** $h={{a}}\\,\\text{m}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: $\\sqrt{2gh}\\approx\\sqrt{2\\cdot{{g}}\\,\\text{m/s}^{2}\\cdot{{a}}\\,\\text{m} }\\approx{{v}}\\,\\text{m/s}$. The mass cancels, so the height does not depend on the mass."
+    "**Reasonableness.** Check: the reverse calculation $v=\\sqrt{2gh}$ gives back the initial speed ${{v}}\\,\\text{m/s}$. The mass cancels, so the height does not depend on the mass."
    ]
   },
   "nk-kmh": {
    "tilanne": {
-    "pyora": "A cyclist coasts up a hill without pedalling. Its initial speed is ${{v}}\\,\\text{km/h}$.",
-    "pallo": "A ball is kicked straight up. Its initial speed is ${{v}}\\,\\text{km/h}$.",
-    "skeitti": "A skateboarder rolls up a ramp. Its initial speed is ${{v}}\\,\\text{km/h}$."
+    "pyora": "A cyclist coasts up a hill without pedalling. The initial speed is ${{v}}\\,\\text{km/h}$. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$.",
+    "pallo": "A ball is kicked straight up. The initial speed is ${{v}}\\,\\text{km/h}$. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$.",
+    "skeitti": "A skateboarder rolls up a ramp. The initial speed is ${{v}}\\,\\text{km/h}$. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$."
    },
-   "kysymys": "How high above the starting point does it rise? Give the answer in metres.",
+   "kysymys": "Ignore air resistance and friction. What is the rise height above the starting point? Give the answer in metres.",
    "ratkaisu": [
     "**Given and asked.** Given: $v={{v}}\\,\\text{km/h}$, $g={{g}}\\,\\text{m/s}^{2}$. Asked: the rise height $h$.",
     "**Principle.** Air resistance and friction are ignored, so mechanical energy is conserved. At the highest point the kinetic energy has become potential energy.",
@@ -33,16 +33,16 @@
     "**Conversions.** Convert the speed to $\\text{m/s}$: $v=\\dfrac{ {{v}} }{3.6}\\,\\text{m/s}$.",
     "**Substitution.** $h=\\dfrac{(\\frac{ {{v}} }{3.6}\\,\\text{m/s})^2}{2\\cdot{{g}}\\,\\text{m/s}^{2}}$",
     "**Answer.** $h={{a}}\\,\\text{m}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: $\\sqrt{2gh}\\approx\\sqrt{2\\cdot{{g}}\\,\\text{m/s}^{2}\\cdot{{a}}\\,\\text{m} }\\approx{{v}}\\,\\text{km/h}$. The mass cancels, so the height does not depend on the mass."
+    "**Reasonableness.** Check: the reverse calculation $v=\\sqrt{2gh}$ gives back the initial speed ${{v}}\\,\\text{km/h}$. The mass cancels, so the height does not depend on the mass."
    ]
   },
   "nk-cm": {
    "tilanne": {
-    "sammakko": "A frog jumps straight up. Its initial speed is ${{v}}\\,\\text{m/s}$.",
-    "koripallo": "A basketball player jumps straight up. Consider the motion of the centre of mass. Its initial speed is ${{v}}\\,\\text{m/s}$.",
-    "heinasirkka": "A grasshopper leaps straight up. Its initial speed is ${{v}}\\,\\text{m/s}$."
+    "sammakko": "A frog jumps straight up. The initial speed is ${{v}}\\,\\text{m/s}$. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$.",
+    "koripallo": "A basketball player jumps straight up. Consider the motion of the centre of mass. The initial speed is ${{v}}\\,\\text{m/s}$. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$.",
+    "heinasirkka": "A grasshopper leaps straight up. The initial speed is ${{v}}\\,\\text{m/s}$. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$."
    },
-   "kysymys": "How many centimetres does the centre of mass rise from the starting point?",
+   "kysymys": "Ignore air resistance. How many centimetres does the centre of mass rise from the starting point?",
    "ratkaisu": [
     "**Given and asked.** Given: $v={{v}}\\,\\text{m/s}$, $g={{g}}\\,\\text{m/s}^{2}$. Asked: the rise height $h$.",
     "**Principle.** Air resistance and friction are ignored, so mechanical energy is conserved. At the highest point the kinetic energy has become potential energy.",
@@ -50,7 +50,7 @@
     "**Conversions.** Convert the result to centimetres: $1\\,\\text{m}=100\\,\\text{cm}$.",
     "**Substitution.** $h=\\dfrac{({{v}}\\,\\text{m/s})^2}{2\\cdot{{g}}\\,\\text{m/s}^{2}}\\cdot\\dfrac{100\\,\\text{cm}}{1\\,\\text{m}}$",
     "**Answer.** $h={{a}}\\,\\text{cm}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: $\\sqrt{2gh}\\approx\\sqrt{2\\cdot{{g}}\\,\\text{m/s}^{2}\\cdot{{a}}\\cdot0.01\\,\\text{m} }\\approx{{v}}\\,\\text{m/s}$. The mass cancels, so the height does not depend on the mass."
+    "**Reasonableness.** Check: the reverse calculation $v=\\sqrt{2gh}$ gives back the initial speed ${{v}}\\,\\text{m/s}$. The mass cancels, so the height does not depend on the mass."
    ]
   }
  },

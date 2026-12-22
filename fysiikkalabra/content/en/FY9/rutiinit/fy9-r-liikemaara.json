@@ -16,7 +16,7 @@
     "**Conversions.** Not needed: the mass is in kilograms and the speed in $\\text{m/s}$.",
     "**Substitution.** $p={{m}}\\,\\text{kg}\\cdot{{v}}\\,\\text{m/s}$",
     "**Answer.** $p={{a}}\\,\\text{kg}\\cdot\\text{m/s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: $\\dfrac{p}{m}\\approx\\dfrac{ {{a}}\\,\\text{kg}\\cdot\\text{m/s} }{{{m}}\\,\\text{kg}}\\approx{{v}}\\,\\text{m/s}$."
+    "**Reasonableness.** Check: $\\dfrac{ {{a}}\\,\\text{kg}\\cdot\\text{m/s} }{{{m}}\\,\\text{kg}}\\approx{{v}}\\,\\text{m/s}$."
    ]
   },
   "lm-g": {
@@ -33,7 +33,7 @@
     "**Conversions.** Convert the mass to kilograms: $m={{m}}\\cdot0.001\\,\\text{kg}$.",
     "**Substitution.** $p={{m}}\\cdot0.001\\,\\text{kg}\\cdot{{v}}\\,\\text{m/s}$",
     "**Answer.** $p={{a}}\\,\\text{kg}\\cdot\\text{m/s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: $\\dfrac{p}{v}\\approx\\dfrac{ {{a}}\\,\\text{kg}\\cdot\\text{m/s} }{{{v}}\\,\\text{m/s}}\\approx{{m}}\\cdot0.001\\,\\text{kg}$. A small ball or puck has a momentum of a few $\\text{kg}\\cdot\\text{m/s}$ or less."
+    "**Reasonableness.** Check: $\\dfrac{ {{a}}\\,\\text{kg}\\cdot\\text{m/s} }{{{v}}\\,\\text{m/s}}\\approx{{m}}\\cdot0.001\\,\\text{kg}$. A small ball or puck has a momentum of a few $\\text{kg}\\cdot\\text{m/s}$ or less."
    ]
   },
   "lm-kmh": {

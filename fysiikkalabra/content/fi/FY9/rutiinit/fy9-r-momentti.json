@@ -16,7 +16,7 @@
     "**Muunnokset.** Ei tarvita: voima on newtoneina ja varsi metreinä.",
     "**Sijoitus.** $M={{F}}\\,\\text{N}\\cdot{{r}}\\,\\text{m}$",
     "**Vastaus.** $M={{a}}\\,\\text{Nm}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Tarkistus: $\\dfrac{M}{r}\\approx\\dfrac{ {{a}}\\,\\text{Nm} }{{{r}}\\,\\text{m}}\\approx{{F}}\\,\\text{N}$."
+    "**Järkevyys.** Tarkistus: $\\dfrac{ {{a}}\\,\\text{Nm} }{{{r}}\\,\\text{m}}\\approx{{F}}\\,\\text{N}$."
    ]
   },
   "mm-cm": {
@@ -33,14 +33,14 @@
     "**Muunnokset.** Varsi muunnetaan metreiksi: $1\\,\\text{cm}=0{,}01\\,\\text{m}$.",
     "**Sijoitus.** $M={{F}}\\,\\text{N}\\cdot{{r}}\\cdot0{,}01\\,\\text{m}$",
     "**Vastaus.** $M={{a}}\\,\\text{Nm}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Tarkistus: $\\dfrac{M}{F}\\approx\\dfrac{ {{a}}\\,\\text{Nm} }{{{F}}\\,\\text{N}}\\approx{{r}}\\cdot0{,}01\\,\\text{m}$."
+    "**Järkevyys.** Tarkistus: $\\dfrac{ {{a}}\\,\\text{Nm} }{{{F}}\\,\\text{N}}\\approx{{r}}\\cdot0{,}01\\,\\text{m}$."
    ]
   },
   "mm-massa": {
    "tilanne": {
-    "lauta": "Lapsi, jonka massa on ${{m}}\\,\\text{kg}$, istuu keinulaudalla etäisyydellä ${{r}}\\,\\text{m}$ tukipisteestä.",
-    "amparimuuri": "Ämpäri, jonka massa sisältöineen on ${{m}}\\,\\text{kg}$, riippuu vaakasuorassa orressa etäisyydellä ${{r}}\\,\\text{m}$ orren kiinnityskohdasta.",
-    "kyltti": "Kyltti, jonka massa on ${{m}}\\,\\text{kg}$, riippuu vaakasuorasta tangosta etäisyydellä ${{r}}\\,\\text{m}$ seinästä."
+    "lauta": "Lapsi, jonka massa on ${{m}}\\,\\text{kg}$, istuu keinulaudalla etäisyydellä ${{r}}\\,\\text{m}$ tukipisteestä. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
+    "amparimuuri": "Ämpäri, jonka massa sisältöineen on ${{m}}\\,\\text{kg}$, riippuu vaakasuorassa orressa etäisyydellä ${{r}}\\,\\text{m}$ orren kiinnityskohdasta. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
+    "kyltti": "Kyltti, jonka massa on ${{m}}\\,\\text{kg}$, riippuu vaakasuorasta tangosta etäisyydellä ${{r}}\\,\\text{m}$ seinästä. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$."
    },
    "kysymys": "Kuinka suuri on painon momentti tukipisteen suhteen?",
    "ratkaisu": [
@@ -50,7 +50,7 @@
     "**Muunnokset.** Massasta saadaan voima painolla $G=mg$.",
     "**Sijoitus.** $M=mgr={{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2}\\cdot{{r}}\\,\\text{m}$",
     "**Vastaus.** $M={{a}}\\,\\text{Nm}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Tarkistus: $\\dfrac{M}{r}\\approx\\dfrac{ {{a}}\\,\\text{Nm} }{{{r}}\\,\\text{m}}\\approx mg$."
+    "**Järkevyys.** Tarkistus: $\\dfrac{ {{a}}\\,\\text{Nm} }{{{r}}\\,\\text{m}}\\approx mg$."
    ]
   }
  },

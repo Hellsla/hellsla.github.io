@@ -4,11 +4,11 @@
  "variantit": {
   "nk-ms": {
    "tilanne": {
-    "pallo": "Pallo heitetään suoraan ylöspäin. Nopeus on aluksi ${{v}}\\,\\text{m/s}$.",
-    "nuoli": "Nuoli ammutaan suoraan ylöspäin. Nopeus on aluksi ${{v}}\\,\\text{m/s}$.",
-    "trampoliini": "Hyppääjä ponnahtaa trampoliinilta suoraan ylös. Nopeus on aluksi ${{v}}\\,\\text{m/s}$."
+    "pallo": "Pallo heitetään suoraan ylöspäin. Nopeus on aluksi ${{v}}\\,\\text{m/s}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
+    "nuoli": "Nuoli ammutaan suoraan ylöspäin. Nopeus on aluksi ${{v}}\\,\\text{m/s}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
+    "trampoliini": "Hyppääjä ponnahtaa trampoliinilta suoraan ylös. Nopeus on aluksi ${{v}}\\,\\text{m/s}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$."
    },
-   "kysymys": "Kuinka korkealle se nousee lähtökohdasta? Anna vastaus metreinä.",
+   "kysymys": "Ilmanvastusta ja kitkaa ei lasketa. Kuinka suuri on nousukorkeus lähtökohdasta? Anna vastaus metreinä.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $v={{v}}\\,\\text{m/s}$, $g={{g}}\\,\\text{m/s}^{2}$. Kysytty: nousukorkeus $h$ (korkeus, jolle kappale nousee).",
     "**Periaate.** Ilmanvastusta ja kitkaa ei lasketa mukaan. Siksi mekaaninen energia säilyy. Korkeimmassa kohdassa liike-energia on muuttunut potentiaalienergiaksi.",
@@ -16,16 +16,16 @@
     "**Muunnokset.** Ei tarvita: nopeus on yksikössä $\\text{m/s}$.",
     "**Laskeminen.** $h=\\dfrac{({{v}}\\,\\text{m/s})^2}{2\\cdot{{g}}\\,\\text{m/s}^{2}}$",
     "**Vastaus.** $h={{a}}\\,\\text{m}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?** Tarkistus: $\\sqrt{2gh}\\approx\\sqrt{2\\cdot{{g}}\\,\\text{m/s}^{2}\\cdot{{a}}\\,\\text{m} }\\approx{{v}}\\,\\text{m/s}$. Massa supistuu pois. Siksi korkeus ei riipu massasta."
+    "**Onko järkevä?** Tarkistus: käänteinen lasku $v=\\sqrt{2gh}$ antaa takaisin lähtönopeuden ${{v}}\\,\\text{m/s}$. Massa supistuu pois. Siksi korkeus ei riipu massasta."
    ]
   },
   "nk-kmh": {
    "tilanne": {
-    "pyora": "Pyöräilijä rullaa polkematta ylämäkeen. Nopeus on aluksi ${{v}}\\,\\text{km/h}$.",
-    "pallo": "Pallo potkaistaan suoraan ylöspäin. Nopeus on aluksi ${{v}}\\,\\text{km/h}$.",
-    "skeitti": "Rullalautailija rullaa ramppia ylöspäin. Nopeus on aluksi ${{v}}\\,\\text{km/h}$."
+    "pyora": "Pyöräilijä rullaa polkematta ylämäkeen. Nopeus on aluksi ${{v}}\\,\\text{km/h}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
+    "pallo": "Pallo potkaistaan suoraan ylöspäin. Nopeus on aluksi ${{v}}\\,\\text{km/h}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
+    "skeitti": "Rullalautailija rullaa ramppia ylöspäin. Nopeus on aluksi ${{v}}\\,\\text{km/h}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$."
    },
-   "kysymys": "Kuinka korkealle se nousee lähtökohdasta? Anna vastaus metreinä.",
+   "kysymys": "Ilmanvastusta ja kitkaa ei lasketa. Kuinka suuri on nousukorkeus lähtökohdasta? Anna vastaus metreinä.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $v={{v}}\\,\\text{km/h}$, $g={{g}}\\,\\text{m/s}^{2}$. Kysytty: nousukorkeus $h$ (korkeus, jolle kappale nousee).",
     "**Periaate.** Ilmanvastusta ja kitkaa ei lasketa mukaan. Siksi mekaaninen energia säilyy. Korkeimmassa kohdassa liike-energia on muuttunut potentiaalienergiaksi.",
@@ -33,16 +33,16 @@
     "**Muunnokset.** Muunna nopeus yksikköön $\\text{m/s}$: $v=\\dfrac{ {{v}} }{3{,}6}\\,\\text{m/s}$.",
     "**Laskeminen.** $h=\\dfrac{(\\frac{ {{v}} }{3{,}6}\\,\\text{m/s})^2}{2\\cdot{{g}}\\,\\text{m/s}^{2}}$",
     "**Vastaus.** $h={{a}}\\,\\text{m}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?** Tarkistus: $\\sqrt{2gh}\\approx\\sqrt{2\\cdot{{g}}\\,\\text{m/s}^{2}\\cdot{{a}}\\,\\text{m} }\\approx{{v}}\\,\\text{km/h}$. Massa supistuu pois. Siksi korkeus ei riipu massasta."
+    "**Onko järkevä?** Tarkistus: käänteinen lasku $v=\\sqrt{2gh}$ antaa takaisin lähtönopeuden ${{v}}\\,\\text{km/h}$. Massa supistuu pois. Siksi korkeus ei riipu massasta."
    ]
   },
   "nk-cm": {
    "tilanne": {
-    "sammakko": "Sammakko hyppää suoraan ylöspäin. Nopeus on aluksi ${{v}}\\,\\text{m/s}$.",
-    "koripallo": "Koripalloilija hyppää suoraan ylös. Tutki painopisteen liikettä. Painopiste on kappaleen massan keskikohta. Nopeus on aluksi ${{v}}\\,\\text{m/s}$.",
-    "heinasirkka": "Heinäsirkka hyppää suoraan ylöspäin. Nopeus on aluksi ${{v}}\\,\\text{m/s}$."
+    "sammakko": "Sammakko hyppää suoraan ylöspäin. Nopeus on aluksi ${{v}}\\,\\text{m/s}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
+    "koripallo": "Koripalloilija hyppää suoraan ylös. Tutki painopisteen liikettä. Painopiste on kappaleen massan keskikohta. Nopeus on aluksi ${{v}}\\,\\text{m/s}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
+    "heinasirkka": "Heinäsirkka hyppää suoraan ylöspäin. Nopeus on aluksi ${{v}}\\,\\text{m/s}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$."
    },
-   "kysymys": "Kuinka monta senttimetriä painopiste nousee lähtökohdasta? Painopiste on kappaleen massan keskikohta.",
+   "kysymys": "Ilmanvastusta ei lasketa. Kuinka monta senttimetriä painopiste nousee lähtökohdasta? Painopiste on kappaleen massan keskikohta.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $v={{v}}\\,\\text{m/s}$, $g={{g}}\\,\\text{m/s}^{2}$. Kysytty: nousukorkeus $h$ (korkeus, jolle kappale nousee).",
     "**Periaate.** Ilmanvastusta ja kitkaa ei lasketa mukaan. Siksi mekaaninen energia säilyy. Korkeimmassa kohdassa liike-energia on muuttunut potentiaalienergiaksi.",
@@ -50,7 +50,7 @@
     "**Muunnokset.** Muunna tulos senttimetreiksi: $1\\,\\text{m}=100\\,\\text{cm}$.",
     "**Laskeminen.** $h=\\dfrac{({{v}}\\,\\text{m/s})^2}{2\\cdot{{g}}\\,\\text{m/s}^{2}}\\cdot\\dfrac{100\\,\\text{cm}}{1\\,\\text{m}}$",
     "**Vastaus.** $h={{a}}\\,\\text{cm}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?** Tarkistus: $\\sqrt{2gh}\\approx\\sqrt{2\\cdot{{g}}\\,\\text{m/s}^{2}\\cdot{{a}}\\cdot0{,}01\\,\\text{m} }\\approx{{v}}\\,\\text{m/s}$. Massa supistuu pois. Siksi korkeus ei riipu massasta."
+    "**Onko järkevä?** Tarkistus: käänteinen lasku $v=\\sqrt{2gh}$ antaa takaisin lähtönopeuden ${{v}}\\,\\text{m/s}$. Massa supistuu pois. Siksi korkeus ei riipu massasta."
    ]
   }
  },

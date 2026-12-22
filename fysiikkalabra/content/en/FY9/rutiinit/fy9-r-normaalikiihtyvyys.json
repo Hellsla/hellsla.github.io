@@ -16,7 +16,7 @@
     "**Conversions.** Not needed: the speed is in $\\text{m/s}$ and the radius in metres.",
     "**Substitution.** $a_\\text{n}=\\dfrac{({{v}}\\,\\text{m/s})^2}{{{r}}\\,\\text{m}}$",
     "**Answer.** $a_\\text{n}={{a}}\\,\\text{m/s}^{2}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: $\\sqrt{a_\\text{n}r}\\approx\\sqrt{ {{a}}\\,\\text{m/s}^{2}\\cdot{{r}}\\,\\text{m}}\\approx{{v}}\\,\\text{m/s}$."
+    "**Reasonableness.** Check: $\\sqrt{ {{a}}\\,\\text{m/s}^{2}\\cdot{{r}}\\,\\text{m}}\\approx{{v}}\\,\\text{m/s}$."
    ]
   },
   "an-kmh": {
@@ -39,7 +39,7 @@
   "an-cm": {
    "tilanne": {
     "juna": "A model railway engine goes round a curve. Its speed is ${{v}}\\,\\text{m/s}$ and the radius of the path ${{r}}\\,\\text{cm}$.",
-    "levy": "A mark on a record on a turntable moves in a circle. Its speed is ${{v}}\\,\\text{m/s}$ and the radius of the path ${{r}}\\,\\text{cm}$.",
+    "kiekko": "There is a mark on the rim of a rotating disc. Its speed is ${{v}}\\,\\text{m/s}$ and the radius of the path ${{r}}\\,\\text{cm}$.",
     "pallo": "A ball is swung round on a string. Its speed is ${{v}}\\,\\text{m/s}$ and the radius of the path ${{r}}\\,\\text{cm}$."
    },
    "kysymys": "Calculate the normal (centripetal) acceleration.",
@@ -50,7 +50,7 @@
     "**Conversions.** Convert the radius to metres: $1\\,\\text{cm}=0.01\\,\\text{m}$.",
     "**Substitution.** $a_\\text{n}=\\dfrac{({{v}}\\,\\text{m/s})^2}{ {{r}}\\cdot0.01\\,\\text{m} }$",
     "**Answer.** $a_\\text{n}={{a}}\\,\\text{m/s}^{2}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: $\\sqrt{a_\\text{n}r}\\approx\\sqrt{ {{a}}\\,\\text{m/s}^{2}\\cdot{{r}}\\cdot0.01\\,\\text{m} }\\approx{{v}}\\,\\text{m/s}$."
+    "**Reasonableness.** Check: the radius is $ {{r}}\\cdot0.01\\,\\text{m}$, and the product $a_\\text{n}r$ is nearly $v^2=({{v}}\\,\\text{m/s})^2$."
    ]
   }
  },

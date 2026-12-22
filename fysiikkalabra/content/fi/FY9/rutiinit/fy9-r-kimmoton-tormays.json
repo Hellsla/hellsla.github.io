@@ -1,6 +1,6 @@
 {
  "v": 1,
- "nimi": "Kimmoton törmäys",
+ "nimi": "Täysin kimmoton törmäys",
  "variantit": {
   "tk-ms": {
    "tilanne": {
@@ -16,7 +16,7 @@
     "**Muunnokset.** Ei tarvita: massojen suhteessa yksikkö $\\text{t}$ supistuu pois.",
     "**Sijoitus.** $u=\\dfrac{{{m1}}\\,\\text{t}\\cdot{{v1}}\\,\\text{m/s}}{{{m1}}\\,\\text{t}+{{m2}}\\,\\text{t}}$",
     "**Vastaus.** $u={{a}}\\,\\text{m/s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Tarkistus: liikemäärä ennen on $m_1v_1$ ja jälkeen $(m_1+m_2)\\,u\\approx({{m1}}\\,\\text{t}+{{m2}}\\,\\text{t})\\cdot{{a}}\\,\\text{m/s}$. Yhteinen nopeus on pienempi kuin $v_1$."
+    "**Järkevyys.** Tarkistus: yhteinen nopeus $u$ on pienempi kuin $v_1$, koska sama liikemäärä jakautuu suuremmalle massalle."
    ],
    "kuva_alt": "Kaksi tavaravaunua samalla suoralla raiteella. Vasen vaunu liikkuu kohti oikeaa vaunua, joka seisoo paikallaan."
   },
@@ -34,7 +34,7 @@
     "**Muunnokset.** Nopeus muunnetaan yksikköön $\\text{m/s}$: $v_1=\\dfrac{ {{v1}} }{3{,}6}\\,\\text{m/s}$.",
     "**Sijoitus.** $u=\\dfrac{{{m1}}\\,\\text{t}\\cdot\\frac{ {{v1}} }{3{,}6}\\,\\text{m/s} }{{{m1}}\\,\\text{t}+{{m2}}\\,\\text{t}}$",
     "**Vastaus.** $u={{a}}\\,\\text{m/s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Tarkistus: liikemäärä ennen on $m_1v_1$ ja jälkeen $(m_1+m_2)\\,u\\approx({{m1}}\\,\\text{t}+{{m2}}\\,\\text{t})\\cdot{{a}}\\,\\text{m/s}$. Yhteinen nopeus on pienempi kuin $v_1$."
+    "**Järkevyys.** Tarkistus: yhteinen nopeus $u$ on pienempi kuin $v_1$, koska sama liikemäärä jakautuu suuremmalle massalle."
    ],
    "kuva_alt": "Kaksi tavaravaunua samalla suoralla raiteella. Vasen vaunu liikkuu kohti oikeaa vaunua, joka seisoo paikallaan."
   },
@@ -52,7 +52,7 @@
     "**Muunnokset.** Ei tarvita: massat ovat kilogrammoina ja nopeus yksikössä $\\text{m/s}$.",
     "**Sijoitus.** $u=\\dfrac{{{m1}}\\,\\text{kg}\\cdot{{v1}}\\,\\text{m/s}}{{{m1}}\\,\\text{kg}+{{m2}}\\,\\text{kg}}$",
     "**Vastaus.** $u={{a}}\\,\\text{m/s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Tarkistus: liikemäärä ennen on $m_1v_1$ ja jälkeen $(m_1+m_2)\\,u\\approx({{m1}}\\,\\text{kg}+{{m2}}\\,\\text{kg})\\cdot{{a}}\\,\\text{m/s}$. Yhteinen nopeus on pienempi kuin $v_1$."
+    "**Järkevyys.** Tarkistus: yhteinen nopeus $u$ on pienempi kuin $v_1$, koska sama liikemäärä jakautuu suuremmalle massalle."
    ]
   }
  },

@@ -16,7 +16,7 @@
     "**Conversions.** Not needed: the unit $\\text{t}$ cancels in the ratio of the masses.",
     "**Substitution.** $u=\\dfrac{{{m1}}\\,\\text{t}\\cdot{{v1}}\\,\\text{m/s}}{{{m1}}\\,\\text{t}+{{m2}}\\,\\text{t}}$",
     "**Answer.** $u={{a}}\\,\\text{m/s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: the momentum before is $m_1v_1$ and after it $(m_1+m_2)\\,u\\approx({{m1}}\\,\\text{t}+{{m2}}\\,\\text{t})\\cdot{{a}}\\,\\text{m/s}$. The common speed is smaller than $v_1$."
+    "**Reasonableness.** Check: the common speed $u$ is smaller than $v_1$, because the same momentum is shared by a larger mass."
    ],
    "kuva_alt": "Two goods wagons on the same straight track. The left wagon is moving towards the right wagon, which is standing still."
   },
@@ -34,7 +34,7 @@
     "**Conversions.** Convert the speed to $\\text{m/s}$: $v_1=\\dfrac{ {{v1}} }{3.6}\\,\\text{m/s}$.",
     "**Substitution.** $u=\\dfrac{{{m1}}\\,\\text{t}\\cdot\\frac{ {{v1}} }{3.6}\\,\\text{m/s} }{{{m1}}\\,\\text{t}+{{m2}}\\,\\text{t}}$",
     "**Answer.** $u={{a}}\\,\\text{m/s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: the momentum before is $m_1v_1$ and after it $(m_1+m_2)\\,u\\approx({{m1}}\\,\\text{t}+{{m2}}\\,\\text{t})\\cdot{{a}}\\,\\text{m/s}$. The common speed is smaller than $v_1$."
+    "**Reasonableness.** Check: the common speed $u$ is smaller than $v_1$, because the same momentum is shared by a larger mass."
    ],
    "kuva_alt": "Two goods wagons on the same straight track. The left wagon is moving towards the right wagon, which is standing still."
   },
@@ -52,7 +52,7 @@
     "**Conversions.** Not needed: the masses are in kilograms and the speed in $\\text{m/s}$.",
     "**Substitution.** $u=\\dfrac{{{m1}}\\,\\text{kg}\\cdot{{v1}}\\,\\text{m/s}}{{{m1}}\\,\\text{kg}+{{m2}}\\,\\text{kg}}$",
     "**Answer.** $u={{a}}\\,\\text{m/s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: the momentum before is $m_1v_1$ and after it $(m_1+m_2)\\,u\\approx({{m1}}\\,\\text{kg}+{{m2}}\\,\\text{kg})\\cdot{{a}}\\,\\text{m/s}$. The common speed is smaller than $v_1$."
+    "**Reasonableness.** Check: the common speed $u$ is smaller than $v_1$, because the same momentum is shared by a larger mass."
    ]
   }
  },

@@ -16,7 +16,7 @@
     "**Conversions.** Not needed: the force is in newtons and the arm in metres.",
     "**Substitution.** $M={{F}}\\,\\text{N}\\cdot{{r}}\\,\\text{m}$",
     "**Answer.** $M={{a}}\\,\\text{Nm}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: $\\dfrac{M}{r}\\approx\\dfrac{ {{a}}\\,\\text{Nm} }{{{r}}\\,\\text{m}}\\approx{{F}}\\,\\text{N}$."
+    "**Reasonableness.** Check: $\\dfrac{ {{a}}\\,\\text{Nm} }{{{r}}\\,\\text{m}}\\approx{{F}}\\,\\text{N}$."
    ]
   },
   "mm-cm": {
@@ -33,14 +33,14 @@
     "**Conversions.** Convert the arm to metres: $1\\,\\text{cm}=0.01\\,\\text{m}$.",
     "**Substitution.** $M={{F}}\\,\\text{N}\\cdot{{r}}\\cdot0.01\\,\\text{m}$",
     "**Answer.** $M={{a}}\\,\\text{Nm}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: $\\dfrac{M}{F}\\approx\\dfrac{ {{a}}\\,\\text{Nm} }{{{F}}\\,\\text{N}}\\approx{{r}}\\cdot0.01\\,\\text{m}$."
+    "**Reasonableness.** Check: $\\dfrac{ {{a}}\\,\\text{Nm} }{{{F}}\\,\\text{N}}\\approx{{r}}\\cdot0.01\\,\\text{m}$."
    ]
   },
   "mm-massa": {
    "tilanne": {
-    "lauta": "A child of mass ${{m}}\\,\\text{kg}$ sits on a seesaw at a distance of ${{r}}\\,\\text{m}$ from the pivot.",
-    "amparimuuri": "A bucket of total mass ${{m}}\\,\\text{kg}$ hangs from a horizontal bar at a distance of ${{r}}\\,\\text{m}$ from where the bar is fixed.",
-    "kyltti": "A sign of mass ${{m}}\\,\\text{kg}$ hangs from a horizontal rod at a distance of ${{r}}\\,\\text{m}$ from the wall."
+    "lauta": "A child of mass ${{m}}\\,\\text{kg}$ sits on a seesaw at a distance of ${{r}}\\,\\text{m}$ from the pivot. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$.",
+    "amparimuuri": "A bucket of total mass ${{m}}\\,\\text{kg}$ hangs from a horizontal bar at a distance of ${{r}}\\,\\text{m}$ from where the bar is fixed. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$.",
+    "kyltti": "A sign of mass ${{m}}\\,\\text{kg}$ hangs from a horizontal rod at a distance of ${{r}}\\,\\text{m}$ from the wall. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$."
    },
    "kysymys": "What is the moment of the weight about the support point?",
    "ratkaisu": [
@@ -50,7 +50,7 @@
     "**Conversions.** The force from the mass is the weight $G=mg$.",
     "**Substitution.** $M=mgr={{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2}\\cdot{{r}}\\,\\text{m}$",
     "**Answer.** $M={{a}}\\,\\text{Nm}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: $\\dfrac{M}{r}\\approx\\dfrac{ {{a}}\\,\\text{Nm} }{{{r}}\\,\\text{m}}\\approx mg$."
+    "**Reasonableness.** Check: $\\dfrac{ {{a}}\\,\\text{Nm} }{{{r}}\\,\\text{m}}\\approx mg$."
    ]
   }
  },

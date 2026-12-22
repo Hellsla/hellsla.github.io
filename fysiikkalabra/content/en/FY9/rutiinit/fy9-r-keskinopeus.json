@@ -16,7 +16,7 @@
     "**Conversions.** Not needed: the distance is in metres and the time in seconds.",
     "**Substitution.** $v_\\text{k}=\\dfrac{{{dx}}\\,\\text{m}}{{{dt}}\\,\\text{s}}$",
     "**Answer.** $v_\\text{k}={{a}}\\,\\text{m/s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: $v_\\text{k}\\,\\Delta t\\approx{{a}}\\,\\text{m/s}\\cdot{{dt}}\\,\\text{s}\\approx{{dx}}\\,\\text{m}$. In city traffic a tram averages a few metres per second."
+    "**Reasonableness.** Check: ${{a}}\\,\\text{m/s}\\cdot{{dt}}\\,\\text{s}\\approx{{dx}}\\,\\text{m}$. In city traffic the average speed of a tram stays below $10\\,\\text{m/s}$."
    ],
    "kuva_alt": "A tram travels along a city street between two stops."
   },
@@ -34,7 +34,7 @@
     "**Conversions.** The quotient is in $\\text{m/s}$, and $1\\,\\text{m/s}=3.6\\,\\text{km/h}$.",
     "**Substitution.** $v_\\text{k}=\\dfrac{{{dx}}\\,\\text{m}}{{{dt}}\\,\\text{s}}\\cdot\\dfrac{3.6\\,\\text{km/h}}{1\\,\\text{m/s}}$",
     "**Answer.** $v_\\text{k}={{a}}\\,\\text{km/h}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: $\\dfrac{ {{a}}\\,\\text{km/h} }{3.6}\\cdot{{dt}}\\,\\text{s}\\approx{{dx}}\\,\\text{m}$. In a city a tram averages some tens of kilometres per hour."
+    "**Reasonableness.** Check: $\\dfrac{ {{a}}\\,\\text{km/h} }{3.6}\\cdot{{dt}}\\,\\text{s}\\approx{{dx}}\\,\\text{m}$. In a city the average speed of a tram usually stays below $35\\,\\text{km/h}$."
    ],
    "kuva_alt": "A tram travels along a city street between two stops."
   },
@@ -52,7 +52,7 @@
     "**Conversions.** The time is in minutes and the answer is wanted in $\\text{km/h}$: $1\\,\\text{h}=60\\,\\text{min}$.",
     "**Substitution.** $v_\\text{k}=\\dfrac{{{dx}}\\,\\text{km}}{{{dt}}\\,\\text{min}}\\cdot\\dfrac{60\\,\\text{min}}{1\\,\\text{h}}$",
     "**Answer.** $v_\\text{k}={{a}}\\,\\text{km/h}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: $ {{a}}\\,\\text{km/h}\\cdot{{dt}}\\,\\text{min}\\cdot\\dfrac{1\\,\\text{h}}{60\\,\\text{min}}\\approx{{dx}}\\,\\text{km}$."
+    "**Reasonableness.** Check: the time in hours is $\\dfrac{ {{dt}} }{60}\\,\\text{h}$, and $v_\\text{k}\\,\\Delta t\\approx{{dx}}\\,\\text{km}$."
    ]
   }
  },

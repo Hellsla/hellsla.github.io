@@ -85,7 +85,7 @@
    ],
    "rajoitteet": [
     "vastaus >= 3",
-    "vastaus <= 14"
+    "vastaus <= 9"
    ],
    "kuva": "pics/fy9/fy9-liike-hero.webp"
   },
@@ -165,7 +165,7 @@
    ],
    "rajoitteet": [
     "vastaus >= 10",
-    "vastaus <= 50"
+    "vastaus <= 32"
    ],
    "kuva": "pics/fy9/fy9-liike-hero.webp"
   },

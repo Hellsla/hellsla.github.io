@@ -16,7 +16,7 @@
     "**Muunnokset.** Ei tarvita: massa on kilogrammoina ja nopeus yksikössä $\\text{m/s}$.",
     "**Sijoitus.** $p={{m}}\\,\\text{kg}\\cdot{{v}}\\,\\text{m/s}$",
     "**Vastaus.** $p={{a}}\\,\\text{kg}\\cdot\\text{m/s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Tarkistus: $\\dfrac{p}{m}\\approx\\dfrac{ {{a}}\\,\\text{kg}\\cdot\\text{m/s} }{{{m}}\\,\\text{kg}}\\approx{{v}}\\,\\text{m/s}$."
+    "**Järkevyys.** Tarkistus: $\\dfrac{ {{a}}\\,\\text{kg}\\cdot\\text{m/s} }{{{m}}\\,\\text{kg}}\\approx{{v}}\\,\\text{m/s}$."
    ]
   },
   "lm-g": {
@@ -33,7 +33,7 @@
     "**Muunnokset.** Massa muunnetaan kilogrammoiksi: $m={{m}}\\cdot0{,}001\\,\\text{kg}$.",
     "**Sijoitus.** $p={{m}}\\cdot0{,}001\\,\\text{kg}\\cdot{{v}}\\,\\text{m/s}$",
     "**Vastaus.** $p={{a}}\\,\\text{kg}\\cdot\\text{m/s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Tarkistus: $\\dfrac{p}{v}\\approx\\dfrac{ {{a}}\\,\\text{kg}\\cdot\\text{m/s} }{{{v}}\\,\\text{m/s}}\\approx{{m}}\\cdot0{,}001\\,\\text{kg}$. Pienen pallon tai kiekon liikemäärä on muutamia $\\text{kg}\\cdot\\text{m/s}$ tai vähemmän."
+    "**Järkevyys.** Tarkistus: $\\dfrac{ {{a}}\\,\\text{kg}\\cdot\\text{m/s} }{{{v}}\\,\\text{m/s}}\\approx{{m}}\\cdot0{,}001\\,\\text{kg}$. Pienen pallon tai kiekon liikemäärä on muutamia $\\text{kg}\\cdot\\text{m/s}$ tai vähemmän."
    ]
   },
   "lm-kmh": {

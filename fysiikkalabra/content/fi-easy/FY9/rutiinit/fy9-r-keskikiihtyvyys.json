@@ -16,7 +16,7 @@
     "**Muunnokset.** Ei tarvita: nopeus on yksikössä $\\text{m/s}$ ja aika sekunteina.",
     "**Laskeminen.** $a_\\text{k}=\\dfrac{{{v}}\\,\\text{m/s}}{{{dt}}\\,\\text{s}}$",
     "**Vastaus.** $a_\\text{k}={{a}}\\,\\text{m/s}^{2}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?** Tarkistus: $a_\\text{k}\\,\\Delta t\\approx{{a}}\\,\\text{m/s}^{2}\\cdot{{dt}}\\,\\text{s}\\approx{{v}}\\,\\text{m/s}$. Raitiovaunun kiihtyvyys on usein noin $1\\,\\text{m/s}^{2}$ tai vähemmän."
+    "**Onko järkevä?** Tarkistus: ${{a}}\\,\\text{m/s}^{2}\\cdot{{dt}}\\,\\text{s}\\approx{{v}}\\,\\text{m/s}$. Raitiovaunun kiihtyvyys on usein noin $1\\,\\text{m/s}^{2}$."
    ],
    "kuva_alt": "Raitiovaunu ajaa kaupungin kadulla kahden pysäkin välillä."
   },
@@ -32,7 +32,7 @@
     "**Periaate.** Keskikiihtyvyys kertoo, kuinka paljon nopeus muuttuu yhdessä sekunnissa.",
     "**Kaava.** $a_\\text{k}=\\dfrac{\\Delta v}{\\Delta t}=\\dfrac{v}{\\Delta t}$, koska $v_0=0$",
     "**Muunnokset.** Muunna nopeus yksikköön $\\text{m/s}$: $v=\\dfrac{ {{v}} }{3{,}6}\\,\\text{m/s}$.",
-    "**Laskeminen.** $a_\\text{k}=\\dfrac{ {{v}}\\,\\text{m/s} }{3{,}6\\cdot{{dt}}\\,\\text{s}}$",
+    "**Laskeminen.** $a_\\text{k}=\\dfrac{ \\frac{ {{v}} }{3{,}6}\\,\\text{m/s} }{{{dt}}\\,\\text{s}}$",
     "**Vastaus.** $a_\\text{k}={{a}}\\,\\text{m/s}^{2}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Tarkistus: $a_\\text{k}\\,\\Delta t\\cdot3{,}6\\approx{{v}}\\,\\text{km/h}$. Raitiovaunun kiihtyvyys on usein noin $1\\,\\text{m/s}^{2}$."
    ],
@@ -52,7 +52,7 @@
     "**Muunnokset.** Ei tarvita: nopeudet ovat yksikössä $\\text{m/s}$ ja aika sekunteina.",
     "**Laskeminen.** $a_\\text{k}=\\dfrac{{{v}}\\,\\text{m/s}-{{v0}}\\,\\text{m/s}}{{{dt}}\\,\\text{s}}$",
     "**Vastaus.** $a_\\text{k}={{a}}\\,\\text{m/s}^{2}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?** Tarkistus: $v_0+a_\\text{k}\\,\\Delta t\\approx{{v0}}\\,\\text{m/s}+{{a}}\\,\\text{m/s}^{2}\\cdot{{dt}}\\,\\text{s}\\approx{{v}}\\,\\text{m/s}$. Kiihtyvyys on positiivinen, koska nopeus kasvaa."
+    "**Onko järkevä?** Tarkistus: ${{v0}}\\,\\text{m/s}+{{a}}\\,\\text{m/s}^{2}\\cdot{{dt}}\\,\\text{s}\\approx{{v}}\\,\\text{m/s}$. Kiihtyvyys on positiivinen, koska nopeus kasvaa."
    ]
   }
  },

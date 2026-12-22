@@ -16,7 +16,7 @@
     "**Muunnokset.** Ei tarvita: massa on kilogrammoina ja nopeus yksikössä $\\text{m/s}$.",
     "**Laskeminen.** $p={{m}}\\,\\text{kg}\\cdot{{v}}\\,\\text{m/s}$",
     "**Vastaus.** $p={{a}}\\,\\text{kg}\\cdot\\text{m/s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?** Tarkistus: $\\dfrac{p}{m}\\approx\\dfrac{ {{a}}\\,\\text{kg}\\cdot\\text{m/s} }{{{m}}\\,\\text{kg}}\\approx{{v}}\\,\\text{m/s}$."
+    "**Onko järkevä?** Tarkistus: $\\dfrac{ {{a}}\\,\\text{kg}\\cdot\\text{m/s} }{{{m}}\\,\\text{kg}}\\approx{{v}}\\,\\text{m/s}$."
    ]
   },
   "lm-g": {
@@ -33,7 +33,7 @@
     "**Muunnokset.** Muunna massa kilogrammoiksi: $m={{m}}\\cdot0{,}001\\,\\text{kg}$.",
     "**Laskeminen.** $p={{m}}\\cdot0{,}001\\,\\text{kg}\\cdot{{v}}\\,\\text{m/s}$",
     "**Vastaus.** $p={{a}}\\,\\text{kg}\\cdot\\text{m/s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?** Tarkistus: $\\dfrac{p}{v}\\approx\\dfrac{ {{a}}\\,\\text{kg}\\cdot\\text{m/s} }{{{v}}\\,\\text{m/s}}\\approx{{m}}\\cdot0{,}001\\,\\text{kg}$. Pienen pallon tai kiekon liikemäärä on enintään muutama $\\text{kg}\\cdot\\text{m/s}$."
+    "**Onko järkevä?** Tarkistus: $\\dfrac{ {{a}}\\,\\text{kg}\\cdot\\text{m/s} }{{{v}}\\,\\text{m/s}}\\approx{{m}}\\cdot0{,}001\\,\\text{kg}$. Pienen pallon tai kiekon liikemäärä on enintään muutama $\\text{kg}\\cdot\\text{m/s}$."
    ]
   },
   "lm-kmh": {

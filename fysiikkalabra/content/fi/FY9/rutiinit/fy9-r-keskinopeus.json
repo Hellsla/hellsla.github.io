@@ -16,7 +16,7 @@
     "**Muunnokset.** Ei tarvita: matka on metreinä ja aika sekunteina.",
     "**Sijoitus.** $v_\\text{k}=\\dfrac{{{dx}}\\,\\text{m}}{{{dt}}\\,\\text{s}}$",
     "**Vastaus.** $v_\\text{k}={{a}}\\,\\text{m/s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Tarkistus: $v_\\text{k}\\,\\Delta t\\approx{{a}}\\,\\text{m/s}\\cdot{{dt}}\\,\\text{s}\\approx{{dx}}\\,\\text{m}$. Kaupunkiliikenteessä raitiovaunun keskinopeus on muutamia metrejä sekunnissa."
+    "**Järkevyys.** Tarkistus: ${{a}}\\,\\text{m/s}\\cdot{{dt}}\\,\\text{s}\\approx{{dx}}\\,\\text{m}$. Kaupunkiliikenteessä raitiovaunun keskinopeus jää alle $10\\,\\text{m/s}$:n."
    ],
    "kuva_alt": "Raitiovaunu kulkee kaupungin kadulla kahden pysäkin välillä."
   },
@@ -34,7 +34,7 @@
     "**Muunnokset.** Osamäärä on yksikössä $\\text{m/s}$, ja $1\\,\\text{m/s}=3{,}6\\,\\text{km/h}$.",
     "**Sijoitus.** $v_\\text{k}=\\dfrac{{{dx}}\\,\\text{m}}{{{dt}}\\,\\text{s}}\\cdot\\dfrac{3{,}6\\,\\text{km/h}}{1\\,\\text{m/s}}$",
     "**Vastaus.** $v_\\text{k}={{a}}\\,\\text{km/h}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Tarkistus: $\\dfrac{ {{a}}\\,\\text{km/h} }{3{,}6}\\cdot{{dt}}\\,\\text{s}\\approx{{dx}}\\,\\text{m}$. Kaupungissa raitiovaunun keskinopeus on kymmeniä kilometrejä tunnissa."
+    "**Järkevyys.** Tarkistus: $\\dfrac{ {{a}}\\,\\text{km/h} }{3{,}6}\\cdot{{dt}}\\,\\text{s}\\approx{{dx}}\\,\\text{m}$. Kaupungissa raitiovaunun keskinopeus jää yleensä alle $35\\,\\text{km/h}$:n."
    ],
    "kuva_alt": "Raitiovaunu kulkee kaupungin kadulla kahden pysäkin välillä."
   },
@@ -52,7 +52,7 @@
     "**Muunnokset.** Aika on minuutteina ja vastaus halutaan yksikössä $\\text{km/h}$: $1\\,\\text{h}=60\\,\\text{min}$.",
     "**Sijoitus.** $v_\\text{k}=\\dfrac{{{dx}}\\,\\text{km}}{{{dt}}\\,\\text{min}}\\cdot\\dfrac{60\\,\\text{min}}{1\\,\\text{h}}$",
     "**Vastaus.** $v_\\text{k}={{a}}\\,\\text{km/h}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Tarkistus: $ {{a}}\\,\\text{km/h}\\cdot{{dt}}\\,\\text{min}\\cdot\\dfrac{1\\,\\text{h}}{60\\,\\text{min}}\\approx{{dx}}\\,\\text{km}$."
+    "**Järkevyys.** Tarkistus: aika tunneina on $\\dfrac{ {{dt}} }{60}\\,\\text{h}$, ja $v_\\text{k}\\,\\Delta t\\approx{{dx}}\\,\\text{km}$."
    ]
   }
  },

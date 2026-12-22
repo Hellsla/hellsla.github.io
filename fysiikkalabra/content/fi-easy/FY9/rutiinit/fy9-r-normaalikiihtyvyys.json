@@ -16,7 +16,7 @@
     "**Muunnokset.** Ei tarvita: nopeus on yksikössä $\\text{m/s}$ ja säde metreinä.",
     "**Laskeminen.** $a_\\text{n}=\\dfrac{({{v}}\\,\\text{m/s})^2}{{{r}}\\,\\text{m}}$",
     "**Vastaus.** $a_\\text{n}={{a}}\\,\\text{m/s}^{2}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?** Tarkistus: $\\sqrt{a_\\text{n}r}\\approx\\sqrt{ {{a}}\\,\\text{m/s}^{2}\\cdot{{r}}\\,\\text{m}}\\approx{{v}}\\,\\text{m/s}$."
+    "**Onko järkevä?** Tarkistus: $\\sqrt{ {{a}}\\,\\text{m/s}^{2}\\cdot{{r}}\\,\\text{m}}\\approx{{v}}\\,\\text{m/s}$."
    ]
   },
   "an-kmh": {
@@ -39,7 +39,7 @@
   "an-cm": {
    "tilanne": {
     "juna": "Leikkijunan veturi ajaa kaarteessa. Nopeus on ${{v}}\\,\\text{m/s}$ ja radan säde ${{r}}\\,\\text{cm}$.",
-    "levy": "Levylautasen päällä oleva merkki liikkuu ympyrää pitkin. Nopeus on ${{v}}\\,\\text{m/s}$ ja radan säde ${{r}}\\,\\text{cm}$.",
+    "kiekko": "Pyörivän kiekon reunalla on merkki. Nopeus on ${{v}}\\,\\text{m/s}$ ja radan säde ${{r}}\\,\\text{cm}$.",
     "pallo": "Palloa pyöritetään narun päässä. Nopeus on ${{v}}\\,\\text{m/s}$ ja radan säde ${{r}}\\,\\text{cm}$."
    },
    "kysymys": "Laske normaalikiihtyvyys.",
@@ -50,7 +50,7 @@
     "**Muunnokset.** Muunna säde metreiksi: $1\\,\\text{cm}=0{,}01\\,\\text{m}$.",
     "**Laskeminen.** $a_\\text{n}=\\dfrac{({{v}}\\,\\text{m/s})^2}{ {{r}}\\cdot0{,}01\\,\\text{m} }$",
     "**Vastaus.** $a_\\text{n}={{a}}\\,\\text{m/s}^{2}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?** Tarkistus: $\\sqrt{a_\\text{n}r}\\approx\\sqrt{ {{a}}\\,\\text{m/s}^{2}\\cdot{{r}}\\cdot0{,}01\\,\\text{m} }\\approx{{v}}\\,\\text{m/s}$."
+    "**Onko järkevä?** Tarkistus: säde on $ {{r}}\\cdot0{,}01\\,\\text{m}$. Tulo $a_\\text{n}r$ on lähes $v^2=({{v}}\\,\\text{m/s})^2$."
    ]
   }
  },

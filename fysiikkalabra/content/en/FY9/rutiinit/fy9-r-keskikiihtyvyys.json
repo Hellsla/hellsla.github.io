@@ -16,7 +16,7 @@
     "**Conversions.** Not needed: the speed is in $\\text{m/s}$ and the time in seconds.",
     "**Substitution.** $a_\\text{k}=\\dfrac{{{v}}\\,\\text{m/s}}{{{dt}}\\,\\text{s}}$",
     "**Answer.** $a_\\text{k}={{a}}\\,\\text{m/s}^{2}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: $a_\\text{k}\\,\\Delta t\\approx{{a}}\\,\\text{m/s}^{2}\\cdot{{dt}}\\,\\text{s}\\approx{{v}}\\,\\text{m/s}$. A tram usually accelerates at about $1\\,\\text{m/s}^{2}$ or less."
+    "**Reasonableness.** Check: ${{a}}\\,\\text{m/s}^{2}\\cdot{{dt}}\\,\\text{s}\\approx{{v}}\\,\\text{m/s}$. A tram accelerates at the order of $1\\,\\text{m/s}^{2}$."
    ],
    "kuva_alt": "A tram travels along a city street between two stops."
   },
@@ -32,7 +32,7 @@
     "**Principle.** Average acceleration is the change in velocity divided by the time taken.",
     "**Formula.** $a_\\text{k}=\\dfrac{\\Delta v}{\\Delta t}=\\dfrac{v}{\\Delta t}$, since $v_0=0$",
     "**Conversions.** Convert the speed to $\\text{m/s}$: $v=\\dfrac{ {{v}} }{3.6}\\,\\text{m/s}$.",
-    "**Substitution.** $a_\\text{k}=\\dfrac{ {{v}}\\,\\text{m/s} }{3.6\\cdot{{dt}}\\,\\text{s}}$",
+    "**Substitution.** $a_\\text{k}=\\dfrac{ \\frac{ {{v}} }{3.6}\\,\\text{m/s} }{{{dt}}\\,\\text{s}}$",
     "**Answer.** $a_\\text{k}={{a}}\\,\\text{m/s}^{2}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
     "**Reasonableness.** Check: $a_\\text{k}\\,\\Delta t\\cdot3.6\\approx{{v}}\\,\\text{km/h}$. A tram usually accelerates at about $1\\,\\text{m/s}^{2}$."
    ],
@@ -52,7 +52,7 @@
     "**Conversions.** Not needed: the speeds are in $\\text{m/s}$ and the time in seconds.",
     "**Substitution.** $a_\\text{k}=\\dfrac{{{v}}\\,\\text{m/s}-{{v0}}\\,\\text{m/s}}{{{dt}}\\,\\text{s}}$",
     "**Answer.** $a_\\text{k}={{a}}\\,\\text{m/s}^{2}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: $v_0+a_\\text{k}\\,\\Delta t\\approx{{v0}}\\,\\text{m/s}+{{a}}\\,\\text{m/s}^{2}\\cdot{{dt}}\\,\\text{s}\\approx{{v}}\\,\\text{m/s}$. The acceleration is positive because the speed increases."
+    "**Reasonableness.** Check: ${{v0}}\\,\\text{m/s}+{{a}}\\,\\text{m/s}^{2}\\cdot{{dt}}\\,\\text{s}\\approx{{v}}\\,\\text{m/s}$. The acceleration is positive because the speed increases."
    ]
   }
  },
