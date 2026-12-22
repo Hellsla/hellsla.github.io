@@ -16,5 +16,12 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy7-virtajohtimen-magneettikentta": "The field of a long straight current is $B = \\tfrac{\\mu_0 I}{2\\pi r}$; its lines circle the wire.",
+    "card:fy7-magneettinen-voima": "A magnetic field acts on a moving charge with a force perpendicular to both $v$ and $B$.",
+    "card:fy6-sahkovirta": "In a metal the current is moving electrons; the conventional direction is the opposite.",
+    "card:fy5-momentti": "The moment of a force $M = Fr$ turns a body; $r$ is the moment arm from the axis.",
+    "card:fy4-newtonin-kolmas-laki": "Two bodies act on each other with forces of equal size and opposite direction."
+  }
 }

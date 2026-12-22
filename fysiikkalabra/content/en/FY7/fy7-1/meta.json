@@ -20,5 +20,9 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "math:vektorit": "Vectors are added with their directions taken into account: the sum is the combined effect.",
+    "math:trigonometria-suorakulmainen": "In a right triangle $\\cos\\alpha$ is the adjacent side divided by the hypotenuse."
+  }
 }
