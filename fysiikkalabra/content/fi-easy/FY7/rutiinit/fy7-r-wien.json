@@ -4,15 +4,15 @@
  "variantit": {
   "aallonpituus": {
    "tilanne": {
-    "tahti": "Tähden pintalämpötila on ${{T}}\\cdot10^{3}\\,\\text{K}$."
+    "tahti": "Tähden pintalämpötila on ${{T}}\\,\\text{K}$."
    },
    "kysymys": "Millä aallonpituudella tähden spektrin huippu on? Vastaa yksikössä $\\text{nm}$.",
    "ratkaisu": [
-    "**Annettu ja kysytty.** Annettu: $T={{T}}\\cdot10^{3}\\,\\text{K}$, $b=2{,}898\\cdot10^{-3}\\,\\text{m}\\cdot\\text{K}$. Kysytty: spektrin huipun aallonpituus $\\lambda_\\text{max}$.",
+    "**Annettu ja kysytty.** Annettu: $T={{T}}\\,\\text{K}$, $b=2{,}898\\cdot10^{-3}\\,\\text{m}\\cdot\\text{K}$. Kysytty: spektrin huipun aallonpituus $\\lambda_\\text{max}$.",
     "**Periaate.** Spektrin huippu riippuu vain lämpötilasta (Wienin siirtymälaki). Oletetaan, että kappale on musta kappale.",
     "**Kaava.** $\\lambda_\\text{max}T=b\\;\\Rightarrow\\;\\lambda_\\text{max}=\\dfrac{b}{T}$",
     "**Muunnokset.** Lämpötila on valmiiksi kelvineinä. Tulos muunnetaan nanometreiksi.",
-    "**Laskeminen.** $\\lambda_\\text{max}=\\dfrac{2{,}898\\cdot10^{-3}\\,\\text{m}\\cdot\\text{K}}{ {{T}}\\cdot10^{3}\\,\\text{K}}$",
+    "**Laskeminen.** $\\lambda_\\text{max}=\\dfrac{2{,}898\\cdot10^{-3}\\,\\text{m}\\cdot\\text{K}}{ {{T}}\\,\\text{K}}$",
     "**Vastaus.** $\\lambda_\\text{max}={{a}}\\,\\text{nm}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Mitä kuumempi tähti, sitä lyhyempi on huipun aallonpituus."
    ]
@@ -21,14 +21,14 @@
    "tilanne": {
     "tahti": "Tähden spektrin huippu on aallonpituudella ${{lam}}\\,\\text{nm}$."
    },
-   "kysymys": "Mikä on tähden pintalämpötila? Vastaa yksikössä $\\text{kK}$ ($1\\,\\text{kK}=1000\\,\\text{K}$).",
+   "kysymys": "Mikä on tähden pintalämpötila? Vastaa yksikössä $\\text{K}$.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $\\lambda_\\text{max}={{lam}}\\,\\text{nm}$, $b=2{,}898\\cdot10^{-3}\\,\\text{m}\\cdot\\text{K}$. Kysytty: pintalämpötila $T$.",
     "**Periaate.** Spektrin huippu riippuu vain lämpötilasta (Wienin siirtymälaki). Oletetaan, että kappale on musta kappale.",
     "**Kaava.** $\\lambda_\\text{max}T=b\\;\\Rightarrow\\; T=\\dfrac{b}{\\lambda_\\text{max}}$",
     "**Muunnokset.** Aallonpituus on nanometreinä: $1\\,\\text{nm}=10^{-9}\\,\\text{m}$.",
     "**Laskeminen.** $T=\\dfrac{2{,}898\\cdot10^{-3}\\,\\text{m}\\cdot\\text{K}}{ {{lam}}\\cdot10^{-9}\\,\\text{m}}$",
-    "**Vastaus.** $T={{a}}\\,\\text{kK}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Vastaus.** $T={{a}}\\,\\text{K}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Mitä lyhyempi aallonpituus, sitä kuumempi tähti."
    ]
   },

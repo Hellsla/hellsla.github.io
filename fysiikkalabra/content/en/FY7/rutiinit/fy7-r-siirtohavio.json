@@ -26,7 +26,7 @@
    "ratkaisu": [
     "**Given and asked.** Given: $P={{P}}\\,\\text{MW}$, $U={{U}}\\,\\text{kV}$, $R={{R}}\\,\\Omega$. Asked: the power loss $P_\\text{h}$.",
     "**Principle.** In the line electrical energy changes into internal energy, which is transferred to the surroundings as heat. The lost power depends on the square of the current.",
-    "**Formula.** $I=\\dfrac{P}{U},\\quad P_\\text{h}=RI^2=R\\left(\\dfrac{P}{U}\\right)^2$",
+    "**Formula.** $I=\\dfrac{P}{U}$ and $P_\\text{h}=RI^2=R\\left(\\dfrac{P}{U}\\right)^2$",
     "**Conversions.** $1\\,\\text{MW}=10^{6}\\,\\text{W}$ and $1\\,\\text{kV}=1000\\,\\text{V}$. The result is converted to kilowatts.",
     "**Substitution.** $P_\\text{h}={{R}}\\,\\Omega\\cdot\\left(\\dfrac{ {{P}}\\cdot10^{6}\\,\\text{W}}{ {{U}}\\cdot1000\\,\\text{V}}\\right)^2$",
     "**Answer.** $P_\\text{h}={{a}}\\,\\text{kW}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",

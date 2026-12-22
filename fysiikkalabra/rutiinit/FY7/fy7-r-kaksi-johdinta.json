@@ -180,7 +180,7 @@
    "virheet": [
     {
      "id": "etaisyys-kaanteinen",
-     "kaava": "2 * 3.14159265358979 * F / (mu * i1 * i2 * l) / 1000"
+     "kaava": "2 * 3.14159265358979 * F / (mu * i1 * i2 * l) / 10"
     }
    ],
    "kuva": "pics/fy7/fy7-4-wires.webp"

@@ -4,15 +4,15 @@
  "variantit": {
   "aallonpituus": {
    "tilanne": {
-    "tahti": "The surface temperature of a star is ${{T}}\\cdot10^{3}\\,\\text{K}$."
+    "tahti": "The surface temperature of a star is ${{T}}\\,\\text{K}$."
    },
    "kysymys": "At what wavelength is the peak of the star's spectrum? Answer in $\\text{nm}$.",
    "ratkaisu": [
-    "**Given and asked.** Given: $T={{T}}\\cdot10^{3}\\,\\text{K}$, $b=2.898\\cdot10^{-3}\\,\\text{m}\\cdot\\text{K}$. Asked: the peak wavelength $\\lambda_\\text{max}$.",
+    "**Given and asked.** Given: $T={{T}}\\,\\text{K}$, $b=2.898\\cdot10^{-3}\\,\\text{m}\\cdot\\text{K}$. Asked: the peak wavelength $\\lambda_\\text{max}$.",
     "**Principle.** The wavelength of the peak of a black-body spectrum depends only on the surface temperature (Wien's displacement law). The object is assumed to be a black body.",
     "**Formula.** $\\lambda_\\text{max}T=b\\;\\Rightarrow\\;\\lambda_\\text{max}=\\dfrac{b}{T}$",
     "**Conversions.** The temperature is already in kelvins. The result is converted to nanometres.",
-    "**Substitution.** $\\lambda_\\text{max}=\\dfrac{2.898\\cdot10^{-3}\\,\\text{m}\\cdot\\text{K}}{ {{T}}\\cdot10^{3}\\,\\text{K}}$",
+    "**Substitution.** $\\lambda_\\text{max}=\\dfrac{2.898\\cdot10^{-3}\\,\\text{m}\\cdot\\text{K}}{ {{T}}\\,\\text{K}}$",
     "**Answer.** $\\lambda_\\text{max}={{a}}\\,\\text{nm}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
     "**Reasonableness.** The hotter the star, the shorter the peak wavelength."
    ]
@@ -21,14 +21,14 @@
    "tilanne": {
     "tahti": "The peak of a star's spectrum is at the wavelength ${{lam}}\\,\\text{nm}$."
    },
-   "kysymys": "What is the surface temperature of the star? Answer in $\\text{kK}$ ($1\\,\\text{kK}=1000\\,\\text{K}$).",
+   "kysymys": "What is the surface temperature of the star? Answer in $\\text{K}$.",
    "ratkaisu": [
     "**Given and asked.** Given: $\\lambda_\\text{max}={{lam}}\\,\\text{nm}$, $b=2.898\\cdot10^{-3}\\,\\text{m}\\cdot\\text{K}$. Asked: the surface temperature $T$.",
     "**Principle.** The wavelength of the peak of a black-body spectrum depends only on the surface temperature (Wien's displacement law). The object is assumed to be a black body.",
     "**Formula.** $\\lambda_\\text{max}T=b\\;\\Rightarrow\\; T=\\dfrac{b}{\\lambda_\\text{max}}$",
     "**Conversions.** The wavelength is in nanometres: $1\\,\\text{nm}=10^{-9}\\,\\text{m}$.",
     "**Substitution.** $T=\\dfrac{2.898\\cdot10^{-3}\\,\\text{m}\\cdot\\text{K}}{ {{lam}}\\cdot10^{-9}\\,\\text{m}}$",
-    "**Answer.** $T={{a}}\\,\\text{kK}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Answer.** $T={{a}}\\,\\text{K}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
     "**Reasonableness.** A shorter peak wavelength means a hotter star."
    ]
   },

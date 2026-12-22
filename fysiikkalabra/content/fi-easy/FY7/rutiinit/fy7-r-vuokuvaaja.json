@@ -6,7 +6,7 @@
    "tilanne": {
     "kela": "Kuvaaja näyttää magneettivuon yhden kierroksen läpi. Käämissä on ${{N}}$ kierrosta."
    },
-   "kysymys": "Kuinka suuri induktiojännite käämiin indusoituu aikavälillä 0–400 ms? Vastaa yksikössä $\\text{V}$.",
+   "kysymys": "Kuinka suuri induktiojännite käämiin indusoituu aikavälillä $0$–$400\\,\\text{ms}$? Vastaa yksikössä $\\text{V}$.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $N={{N}}$, kuvaaja $\\Phi(t)$. Kysytty: induktiojännitteen suuruus $e$.",
     "**Periaate.** Induktiolaki: jännite on kierrosten määrä kertaa vuon muutos jaettuna ajalla. Lue kuvaajasta vuon muutos ja aika.",
@@ -22,7 +22,7 @@
    "tilanne": {
     "kela": "Kuvaaja näyttää magneettivuon yhden kierroksen läpi. Käämissä on ${{N}}$ kierrosta."
    },
-   "kysymys": "Kuinka suuri induktiojännite käämiin indusoituu aikavälillä 600–800 ms? Vastaa yksikössä $\\text{V}$.",
+   "kysymys": "Kuinka suuri induktiojännite käämiin indusoituu aikavälillä $600$–$800\\,\\text{ms}$? Vastaa yksikössä $\\text{V}$.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $N={{N}}$, kuvaaja $\\Phi(t)$. Kysytty: induktiojännitteen suuruus $e$.",
     "**Periaate.** Induktiolaki: jännite on kierrosten määrä kertaa vuon muutos jaettuna ajalla. Lue kuvaajasta vuon muutos ja aika.",
@@ -38,20 +38,20 @@
    "tilanne": {
     "kela": "Kuvaaja näyttää magneettivuon yhden kierroksen läpi. Käämissä on monta kierrosta."
    },
-   "kysymys": "Kuinka suuri induktiojännite käämiin indusoituu aikavälillä 400–600 ms?",
+   "kysymys": "Kuinka suuri induktiojännite käämiin indusoituu aikavälillä $400$–$600\\,\\text{ms}$?",
    "vaihtoehdot": {
     "nolla": "$0\\,\\text{V}$, koska vuo ei muutu.",
     "suuri": "Suurin, koska vuo on suurin.",
-    "sama": "Sama kuin aikavälillä 0–400 ms."
+    "sama": "Sama kuin aikavälillä $0$–$400\\,\\text{ms}$."
    },
    "ratkaisu": [
-    "**Annettu ja kysytty.** Annettu: kuvaaja $\\Phi(t)$. Kysytty: jännite välillä 400–600 ms.",
+    "**Annettu ja kysytty.** Annettu: kuvaaja $\\Phi(t)$. Kysytty: jännite välillä $400$–$600\\,\\text{ms}$.",
     "**Periaate.** Induktiojännite syntyy vain, kun magneettivuo muuttuu.",
     "**Kaava.** $e=N\\dfrac{|\\Delta\\Phi|}{\\Delta t}$",
     "**Muunnokset.** Ei tarvita.",
-    "**Laskeminen.** Vuo pysyy arvossa 12 mWb, joten $\\Delta\\Phi=0$.",
+    "**Laskeminen.** Vuo pysyy arvossa $12\\,\\text{mWb}$, joten $\\Delta\\Phi=0$.",
     "**Vastaus.** $e=0\\,\\text{V}$.",
-    "**Onko järkevä?** Jännite riippuu vuon muutoksesta, ei vuon suuruudesta."
+    "**Onko järkevä?** Jännite riippuu siitä, kuinka nopeasti vuo muuttuu, ei vuon suuruudesta."
    ],
    "kuva_alt": "Kuvaaja näyttää magneettivuon ajan funktiona. Välillä 0–400 ms vuo kasvaa nollasta arvoon 12 mWb. Välillä 400–600 ms vuo on 12 mWb. Välillä 600–800 ms vuo pienenee nollaan."
   }

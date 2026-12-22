@@ -4,7 +4,7 @@
  "variantit": {
   "huippu": {
    "tilanne": {
-    "voimala": "The coil of a generator has ${{N}}$ turns and an area of ${{A}}\\,\\text{cm}^2$. The coil rotates at the frequency ${{f}}\\,\\text{Hz}$ in a magnetic field of flux density ${{B}}\\,\\text{T}$."
+    "voimala": "The coil of a generator has ${{N}}$ turns and an area of ${{A}}\\,\\text{cm}^2$. The coil rotates at the frequency ${{f}}\\,\\text{Hz}$ in a uniform magnetic field perpendicular to the axis of rotation. The flux density is ${{B}}\\,\\text{T}$."
    },
    "kysymys": "What is the peak value of the voltage?",
    "ratkaisu": [
@@ -20,7 +20,7 @@
   },
   "tehollinen": {
    "tilanne": {
-    "voimala": "The coil of a generator has ${{N}}$ turns and an area of ${{A}}\\,\\text{cm}^2$. The coil rotates at the frequency ${{f}}\\,\\text{Hz}$ in a magnetic field of flux density ${{B}}\\,\\text{T}$."
+    "voimala": "The coil of a generator has ${{N}}$ turns and an area of ${{A}}\\,\\text{cm}^2$. The coil rotates at the frequency ${{f}}\\,\\text{Hz}$ in a uniform magnetic field perpendicular to the axis of rotation. The flux density is ${{B}}\\,\\text{T}$."
    },
    "kysymys": "What is the effective (rms) value of the voltage?",
    "ratkaisu": [
@@ -30,7 +30,7 @@
     "**Conversions.** $1\\,\\text{cm}^2=10^{-4}\\,\\text{m}^2$.",
     "**Substitution.** $U=\\dfrac{1}{\\sqrt2}\\cdot{{N}}\\cdot{{B}}\\,\\text{T}\\cdot{{A}}\\cdot10^{-4}\\,\\text{m}^2\\cdot2\\pi\\cdot{{f}}\\,\\text{Hz}$",
     "**Answer.** $U={{a}}\\,\\text{V}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** The effective value is about 71 % of the peak value."
+    "**Reasonableness.** The effective value is about $71\\,\\%$ of the peak value."
    ],
    "kuva_alt": "The principle of a generator: a rectangular loop rotates between the poles of a magnet. Slip rings and brushes lead the current to a lamp."
   }

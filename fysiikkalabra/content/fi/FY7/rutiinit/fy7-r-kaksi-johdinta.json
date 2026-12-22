@@ -4,7 +4,7 @@
  "variantit": {
   "voima": {
    "tilanne": {
-    "kisko": "Kahdessa yhdensuuntaisessa virtakiskossa kulkevat virrat ${{i1}}\\,\\text{A}$ ja ${{i2}}\\,\\text{A}$. Kiskot ovat ${{d}}\\,\\text{cm}$:n päässä toisistaan.",
+    "kisko": "Kahdessa pitkässä yhdensuuntaisessa virtakiskossa kulkevat virrat ${{i1}}\\,\\text{A}$ ja ${{i2}}\\,\\text{A}$. Kiskot ovat ${{d}}\\,\\text{cm}$:n päässä toisistaan.",
     "kaapeli": "Kahdessa pitkässä yhdensuuntaisessa kaapelissa kulkevat virrat ${{i1}}\\,\\text{A}$ ja ${{i2}}\\,\\text{A}$. Kaapelien etäisyys on ${{d}}\\,\\text{cm}$."
    },
    "kysymys": "Kuinka suuri voima kohdistuu ${{l}}\\,\\text{m}$ pitkään osaan yhtä johdinta? Vastaa yksikössä $\\text{mN}$.",
@@ -15,7 +15,7 @@
     "**Muunnokset.** Etäisyys on senttimetreinä: $1\\,\\text{cm}=0{,}01\\,\\text{m}$.",
     "**Sijoitus.** $F=\\dfrac{4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}}{2\\pi}\\cdot{{i1}}\\,\\text{A}\\cdot{{i2}}\\,\\text{A}\\cdot\\dfrac{ {{l}}\\,\\text{m}}{ {{d}}\\cdot0{,}01\\,\\text{m}}$",
     "**Vastaus.** $F={{a}}\\,\\text{mN}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Voima on millinewtonien suuruusluokkaa, koska $\\mu_0$ on hyvin pieni. Se kasvaa, kun virrat kasvavat tai johtimet lähestyvät toisiaan."
+    "**Järkevyys.** Voima on enintään kymmeniä millinewtoneja, koska $\\mu_0$ on hyvin pieni. Se kasvaa, kun virrat kasvavat tai johtimet lähestyvät toisiaan."
    ],
    "kuva_alt": "Kaksi johdinta poikkileikkauksina kahdessa tapauksessa: samansuuntaiset virrat ja vastakkaissuuntaiset virrat. Ympyrä on toisen johtimen kenttäviiva, ja nuolet näyttävät kentän ja voimat."
   },
@@ -31,7 +31,7 @@
     "**Muunnokset.** Voima on millinewtoneina: $1\\,\\text{mN}=0{,}001\\,\\text{N}$. Tulos muunnetaan senttimetreiksi.",
     "**Sijoitus.** $d=\\dfrac{4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}}{2\\pi}\\cdot{{i1}}\\,\\text{A}\\cdot{{i2}}\\,\\text{A}\\cdot\\dfrac{ {{l}}\\,\\text{m}}{ {{F}}\\cdot0{,}001\\,\\text{N}}$",
     "**Vastaus.** $d={{a}}\\,\\text{cm}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Etäisyys on senttimetrien suuruusluokkaa. Pienempi voima tarkoittaisi suurempaa etäisyyttä."
+    "**Järkevyys.** Etäisyys on enintään muutamia kymmeniä senttimetrejä. Pienempi voima tarkoittaisi suurempaa etäisyyttä."
    ],
    "kuva_alt": "Kaksi johdinta poikkileikkauksina kahdessa tapauksessa: samansuuntaiset virrat ja vastakkaissuuntaiset virrat. Ympyrä on toisen johtimen kenttäviiva, ja nuolet näyttävät kentän ja voimat."
   },
@@ -50,7 +50,7 @@
     "**Periaate.** Johtimen virta synnyttää magneettikentän, ja kenttä kohdistaa voiman toiseen virralliseen johtimeen.",
     "**Sääntö.** Voiman suunta saadaan oikean käden säännöllä ensin kentälle ja sitten voimalle.",
     "**Muunnokset.** Ei tarvita.",
-    "**Päättely.** Toisen johtimen kentässä voima osoittaa samansuuntaisten virtojen tapauksessa toista johdinta kohti.",
+    "**Päättely.** Ensin kenttä: kun oikean käden peukalo osoittaa johtimen 1 virran suuntaan, kaartuvat sormet näyttävät kentän suunnan johtimen 2 kohdalla. Sitten voima: osoita peukalolla virran $I_2$ suuntaan ja muilla sormilla tätä kenttää. Voima osoittaa kämmenestä ulos, tässä kohti johdinta 1.",
     "**Vastaus.** Johtimet vetävät toisiaan puoleensa.",
     "**Järkevyys.** Kumpaankin johtimeen kohdistuu yhtä suuri ja vastakkaissuuntainen voima (voiman ja vastavoiman laki)."
    ]
@@ -70,7 +70,7 @@
     "**Periaate.** Johtimen virta synnyttää magneettikentän, ja kenttä kohdistaa voiman toiseen virralliseen johtimeen.",
     "**Sääntö.** Voiman suunta saadaan oikean käden säännöllä ensin kentälle ja sitten voimalle.",
     "**Muunnokset.** Ei tarvita.",
-    "**Päättely.** Toisen johtimen kentässä voima osoittaa vastakkaissuuntaisten virtojen tapauksessa poispäin toisesta johtimesta.",
+    "**Päättely.** Ensin kenttä: kun oikean käden peukalo osoittaa johtimen 1 virran suuntaan, kaartuvat sormet näyttävät kentän suunnan johtimen 2 kohdalla. Sitten voima: osoita peukalolla virran $I_2$ suuntaan ja muilla sormilla tätä kenttää. Voima osoittaa kämmenestä ulos, tässä poispäin johtimesta 1.",
     "**Vastaus.** Johtimet hylkivät toisiaan.",
     "**Järkevyys.** Kumpaankin johtimeen kohdistuu yhtä suuri ja vastakkaissuuntainen voima (voiman ja vastavoiman laki)."
    ]

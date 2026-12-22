@@ -14,7 +14,7 @@
     "**Conversions.** The length is in centimetres: $1\\,\\text{cm}=0.01\\,\\text{m}$.",
     "**Substitution.** $B=4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}\\cdot\\dfrac{ {{N}} }{ {{l}}\\cdot0.01\\,\\text{m}}\\cdot{{i}}\\,\\text{A}$",
     "**Answer.** $B={{a}}\\,\\text{mT}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** The field of a coil is in milliteslas: much stronger than the field of a single straight wire with the same current."
+    "**Reasonableness.** The field of a coil is milliteslas or fractions of a millitesla: much stronger than the field one centimetre from a straight wire with the same current."
    ],
    "kuva_alt": "A long coil: a wire wound around a cylinder. The segment above marks the length of the coil, the lower arrow the current and the arrow inside the coil the magnetic field."
   },

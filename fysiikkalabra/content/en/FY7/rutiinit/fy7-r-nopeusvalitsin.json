@@ -14,7 +14,7 @@
     "**Conversions.** $1\\,\\text{kV/m}=1000\\,\\text{V/m}$, and the result is converted to kilometres per second.",
     "**Substitution.** $v=\\dfrac{ {{e}}\\cdot1000\\,\\text{V/m}}{ {{B}}\\,\\text{T}}$",
     "**Answer.** $v={{a}}\\,\\text{km/s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** The charge and mass cancel: the selector picks particles by speed only."
+    "**Reasonableness.** The charge cancels and the mass does not appear in the equation: the selector picks particles by speed only."
    ],
    "kuva_alt": "A mass spectrometer. On the left a velocity selector: between the plates an electric field upwards and a magnetic field out of the picture. On the right a magnetic field bends the particles into semicircles."
   },
@@ -27,7 +27,7 @@
     "**Given and asked.** Given: $v={{v}}\\,\\text{km/s}$, $B={{B}}\\,\\text{T}$. Asked: the electric field strength $E$.",
     "**Principle.** For a particle passing straight through, the electric and magnetic forces are equal and opposite.",
     "**Formula.** $qE=qvB\\;\\Rightarrow\\; E=vB$",
-    "**Conversions.** $1\\,\\text{km/s}=1000\\,\\text{m/s}$, and the result is converted to kV/m.",
+    "**Conversions.** $1\\,\\text{km/s}=1000\\,\\text{m/s}$, and the result is converted to $\\text{kV/m}$.",
     "**Substitution.** $E={{v}}\\cdot1000\\,\\text{m/s}\\cdot{{B}}\\,\\text{T}$",
     "**Answer.** $E={{a}}\\,\\text{kV/m}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
     "**Reasonableness.** Faster particles need a stronger electric field."

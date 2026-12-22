@@ -14,7 +14,7 @@
     "**Muunnokset.** Pituus on senttimetreinä: $1\\,\\text{cm}=0{,}01\\,\\text{m}$.",
     "**Laskeminen.** $B=4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}\\cdot\\dfrac{ {{N}} }{ {{l}}\\cdot0{,}01\\,\\text{m}}\\cdot{{i}}\\,\\text{A}$",
     "**Vastaus.** $B={{a}}\\,\\text{mT}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?** Käämin kenttä on paljon vahvempi kuin yhden johtimen kenttä."
+    "**Onko järkevä?** Käämin kenttä on paljon vahvempi kuin suoran johtimen kenttä senttimetrin päässä, kun virta on sama."
    ],
    "kuva_alt": "Pitkä käämi. Yläpuolella oleva viiva näyttää käämin pituuden. Alanuoli näyttää virran ja sisällä oleva nuoli magneettikentän."
   },

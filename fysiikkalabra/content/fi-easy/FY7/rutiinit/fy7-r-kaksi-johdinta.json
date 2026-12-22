@@ -4,7 +4,7 @@
  "variantit": {
   "voima": {
    "tilanne": {
-    "kisko": "Kaksi virtakiskoa (paksua metallijohdinta) on rinnakkain. Niissä kulkevat virrat ${{i1}}\\,\\text{A}$ ja ${{i2}}\\,\\text{A}$. Kiskojen väli on ${{d}}\\,\\text{cm}$.",
+    "kisko": "Kaksi pitkää virtakiskoa (paksua metallijohdinta) on rinnakkain. Niissä kulkevat virrat ${{i1}}\\,\\text{A}$ ja ${{i2}}\\,\\text{A}$. Kiskojen väli on ${{d}}\\,\\text{cm}$.",
     "kaapeli": "Kaksi pitkää kaapelia on rinnakkain. Niissä kulkevat virrat ${{i1}}\\,\\text{A}$ ja ${{i2}}\\,\\text{A}$. Kaapelien väli on ${{d}}\\,\\text{cm}$."
    },
    "kysymys": "Kuinka suuri voima kohdistuu ${{l}}\\,\\text{m}$ pitkään osaan yhtä johdinta? Vastaa yksikössä $\\text{mN}$.",
@@ -15,7 +15,7 @@
     "**Muunnokset.** Etäisyys on senttimetreinä: $1\\,\\text{cm}=0{,}01\\,\\text{m}$.",
     "**Laskeminen.** $F=\\dfrac{4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}}{2\\pi}\\cdot{{i1}}\\,\\text{A}\\cdot{{i2}}\\,\\text{A}\\cdot\\dfrac{ {{l}}\\,\\text{m}}{ {{d}}\\cdot0{,}01\\,\\text{m}}$",
     "**Vastaus.** $F={{a}}\\,\\text{mN}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?** Voima on pieni (millinewtoneja), koska $\\mu_0$ on hyvin pieni luku. Voima kasvaa, kun virta kasvaa tai johtimet ovat lähempänä."
+    "**Onko järkevä?** Voima on pieni (enintään kymmeniä millinewtoneja), koska $\\mu_0$ on hyvin pieni luku. Voima kasvaa, kun virta kasvaa tai johtimet ovat lähempänä."
    ],
    "kuva_alt": "Kuvassa on kaksi johdinta päästä katsottuna. Vasemmalla virrat kulkevat samaan suuntaan, oikealla eri suuntiin. Ympyrä on magneettikentän kenttäviiva. Nuolet näyttävät kentän ja voimat."
   },
@@ -31,7 +31,7 @@
     "**Muunnokset.** Voima on millinewtoneina: $1\\,\\text{mN}=0{,}001\\,\\text{N}$. Tulos muunnetaan senttimetreiksi.",
     "**Laskeminen.** $d=\\dfrac{4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}}{2\\pi}\\cdot{{i1}}\\,\\text{A}\\cdot{{i2}}\\,\\text{A}\\cdot\\dfrac{ {{l}}\\,\\text{m}}{ {{F}}\\cdot0{,}001\\,\\text{N}}$",
     "**Vastaus.** $d={{a}}\\,\\text{cm}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?** Etäisyys on senttimetrien suuruusluokkaa. Pienempi voima tarkoittaisi suurempaa etäisyyttä."
+    "**Onko järkevä?** Etäisyys on enintään muutamia kymmeniä senttimetrejä. Pienempi voima tarkoittaisi suurempaa etäisyyttä."
    ],
    "kuva_alt": "Kuvassa on kaksi johdinta päästä katsottuna. Vasemmalla virrat kulkevat samaan suuntaan, oikealla eri suuntiin. Ympyrä on magneettikentän kenttäviiva. Nuolet näyttävät kentän ja voimat."
   },
@@ -50,7 +50,7 @@
     "**Periaate.** Johtimen virta synnyttää magneettikentän, ja kenttä kohdistaa voiman toiseen virralliseen johtimeen.",
     "**Sääntö.** Voiman suunta saadaan oikean käden säännöllä ensin kentälle ja sitten voimalle.",
     "**Muunnokset.** Ei tarvita.",
-    "**Päättely.** Toisen johtimen kentässä voima osoittaa samansuuntaisten virtojen tapauksessa toista johdinta kohti.",
+    "**Päättely.** Ensin kenttä: kun oikean käden peukalo osoittaa johtimen 1 virran suuntaan, kaartuvat sormet näyttävät kentän suunnan johtimen 2 kohdalla. Sitten voima: osoita peukalolla virran $I_2$ suuntaan ja muilla sormilla tätä kenttää. Voima osoittaa kämmenestä ulos, tässä kohti johdinta 1.",
     "**Vastaus.** Johtimet vetävät toisiaan puoleensa.",
     "**Onko järkevä?** Kummankin johtimen voima on yhtä suuri, mutta suunnat ovat vastakkaiset."
    ]
@@ -70,7 +70,7 @@
     "**Periaate.** Johtimen virta synnyttää magneettikentän, ja kenttä kohdistaa voiman toiseen virralliseen johtimeen.",
     "**Sääntö.** Voiman suunta saadaan oikean käden säännöllä ensin kentälle ja sitten voimalle.",
     "**Muunnokset.** Ei tarvita.",
-    "**Päättely.** Toisen johtimen kentässä voima osoittaa vastakkaissuuntaisten virtojen tapauksessa poispäin toisesta johtimesta.",
+    "**Päättely.** Ensin kenttä: kun oikean käden peukalo osoittaa johtimen 1 virran suuntaan, kaartuvat sormet näyttävät kentän suunnan johtimen 2 kohdalla. Sitten voima: osoita peukalolla virran $I_2$ suuntaan ja muilla sormilla tätä kenttää. Voima osoittaa kämmenestä ulos, tässä poispäin johtimesta 1.",
     "**Vastaus.** Johtimet hylkivät toisiaan.",
     "**Onko järkevä?** Kummankin johtimen voima on yhtä suuri, mutta suunnat ovat vastakkaiset."
    ]

@@ -128,8 +128,7 @@
      "id": "toinen-kertaluku",
      "kaava": "d * x / sqrt(x^2 + L^2) * 1000"
     }
-   ],
-   "kuva": "pics/fy7/fy7-13-setup.webp"
+   ]
   }
  ],
  "testit": [

@@ -30,7 +30,7 @@
     "**Conversions.** The length is in centimetres: $1\\,\\text{cm}=0.01\\,\\text{m}$.",
     "**Substitution.** $v=\\dfrac{ {{e}}\\,\\text{V}}{ {{B}}\\,\\text{T}\\cdot{{l}}\\cdot0.01\\,\\text{m}}$",
     "**Answer.** $v={{a}}\\,\\text{m/s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** The speed is metres per second, which suits a rod slid along rails."
+    "**Reasonableness.** In the same field and with the same rod, a larger voltage means a larger speed."
    ],
    "kuva_alt": "A conducting rod moves to the right on two rails in a magnetic field pointing into the picture. A meter is connected between the rails, and the segment on the right marks their separation."
   }

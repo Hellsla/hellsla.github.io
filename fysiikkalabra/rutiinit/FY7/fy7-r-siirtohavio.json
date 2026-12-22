@@ -116,7 +116,7 @@
     },
     {
      "id": "havio-nelio",
-     "kaava": "R * P / U * 1000"
+     "kaava": "R * P / U"
     }
    ],
    "kuva": "pics/fy7/fy7-8-grid.webp"

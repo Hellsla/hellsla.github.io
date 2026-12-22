@@ -6,7 +6,7 @@
    "tilanne": {
     "kela": "The graph shows the magnetic flux through one turn. The coil has ${{N}}$ turns."
    },
-   "kysymys": "How large is the voltage induced in the coil between 0 and 400 ms? Answer in $\\text{V}$.",
+   "kysymys": "How large is the voltage induced in the coil between $0$ and $400\\,\\text{ms}$? Answer in $\\text{V}$.",
    "ratkaisu": [
     "**Given and asked.** Given: $N={{N}}$, the graph $\\Phi(t)$. Asked: the magnitude of the induced voltage $e$.",
     "**Principle.** By the law of induction the voltage is the number of turns times the change of flux divided by the time. The change of flux and the time are read from the graph.",
@@ -22,7 +22,7 @@
    "tilanne": {
     "kela": "The graph shows the magnetic flux through one turn. The coil has ${{N}}$ turns."
    },
-   "kysymys": "How large is the voltage induced in the coil between 600 and 800 ms? Answer in $\\text{V}$.",
+   "kysymys": "How large is the voltage induced in the coil between $600$ and $800\\,\\text{ms}$? Answer in $\\text{V}$.",
    "ratkaisu": [
     "**Given and asked.** Given: $N={{N}}$, the graph $\\Phi(t)$. Asked: the magnitude of the induced voltage $e$.",
     "**Principle.** By the law of induction the voltage is the number of turns times the change of flux divided by the time. The change of flux and the time are read from the graph.",
@@ -38,18 +38,18 @@
    "tilanne": {
     "kela": "The graph shows the magnetic flux through one turn. The coil has many turns."
    },
-   "kysymys": "How large is the voltage induced in the coil between 400 and 600 ms?",
+   "kysymys": "How large is the voltage induced in the coil between $400$ and $600\\,\\text{ms}$?",
    "vaihtoehdot": {
     "nolla": "$0\\,\\text{V}$, because the flux does not change.",
     "suuri": "At its greatest, because the flux is at its greatest.",
-    "sama": "The same as between 0 and 400 ms."
+    "sama": "The same as between $0$ and $400\\,\\text{ms}$."
    },
    "ratkaisu": [
-    "**Given and asked.** Given: the graph $\\Phi(t)$. Asked: the voltage between 400 and 600 ms.",
+    "**Given and asked.** Given: the graph $\\Phi(t)$. Asked: the voltage between $400$ and $600\\,\\text{ms}$.",
     "**Principle.** A voltage is induced only when the magnetic flux changes.",
     "**Formula.** $e=N\\dfrac{|\\Delta\\Phi|}{\\Delta t}$",
     "**Conversions.** Not needed.",
-    "**Substitution.** The flux stays at 12 mWb, so $\\Delta\\Phi=0$.",
+    "**Substitution.** The flux stays at $12\\,\\text{mWb}$, so $\\Delta\\Phi=0$.",
     "**Answer.** $e=0\\,\\text{V}$.",
     "**Reasonableness.** The voltage depends on the rate of change of the flux, not on its size."
    ],

@@ -14,7 +14,7 @@
     "**Muunnokset.** Pituus on senttimetreinä: $1\\,\\text{cm}=0{,}01\\,\\text{m}$.",
     "**Sijoitus.** $B=4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}\\cdot\\dfrac{ {{N}} }{ {{l}}\\cdot0{,}01\\,\\text{m}}\\cdot{{i}}\\,\\text{A}$",
     "**Vastaus.** $B={{a}}\\,\\text{mT}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Käämin kenttä on millitesloja: paljon vahvempi kuin yhden suoran johtimen kenttä samalla virralla."
+    "**Järkevyys.** Käämin kenttä on millitesloja tai milliteslan osia: paljon vahvempi kuin suoran johtimen kenttä senttimetrin päässä samalla virralla."
    ],
    "kuva_alt": "Pitkä käämi: johdinta on kierretty sylinterin ympärille. Yläpuolella oleva jana merkitsee käämin pituutta, alanuoli virtaa ja käämin sisällä oleva nuoli magneettikenttää."
   },

@@ -15,8 +15,8 @@
    "paino": 1,
    "muuttujat": {
     "T": {
-     "yksikko": "kK",
-     "sn": 3
+     "yksikko": "K",
+     "sn": 4
     },
     "b": {
      "yksikko": "m*K",
@@ -32,8 +32,8 @@
      "id": "tahti",
      "alue": {
       "T": [
-       "2.50",
-       "12.0"
+       "2501",
+       "11999"
       ]
      }
     }
@@ -52,7 +52,7 @@
    "virheet": [
     {
      "id": "aallonpituus-kertaluku",
-     "kaava": "b / T * 1000000000"
+     "kaava": "b / T * 1000000"
     }
    ]
   },
@@ -63,7 +63,7 @@
    "muuttujat": {
     "lam": {
      "yksikko": "nm",
-     "sn": 3
+     "sn": 4
     },
     "b": {
      "yksikko": "m*K",
@@ -79,15 +79,15 @@
      "id": "tahti",
      "alue": {
       "lam": [
-       "251",
-       "999"
+       "251.0",
+       "999.9"
       ]
      }
     }
    ],
    "vastaus": {
     "kaava": "b / lam",
-    "yksikko": "kK",
+    "yksikko": "K",
     "sn": [
      "lam"
     ],
@@ -96,9 +96,10 @@
    "virheet": [
     {
      "id": "lampotila-kertaluku",
-     "kaava": "b / lam * 1000"
+     "kaava": "b / lam"
     }
-   ]
+   ],
+   "kymmenpotenssit": true
   },
   {
    "id": "celsius",
@@ -164,70 +165,6 @@
  ],
  "testit": [
   {
-   "variantti": "aallonpituus",
-   "syote": {
-    "T": "6.56",
-    "b": "0.002898"
-   },
-   "vastaus": "442"
-  },
-  {
-   "variantti": "aallonpituus",
-   "syote": {
-    "T": "11.9",
-    "b": "0.002898"
-   },
-   "vastaus": "244"
-  },
-  {
-   "variantti": "aallonpituus",
-   "syote": {
-    "T": "2.90",
-    "b": "0.002898"
-   },
-   "vastaus": "999"
-  },
-  {
-   "variantti": "aallonpituus",
-   "syote": {
-    "T": "3.58",
-    "b": "0.002898"
-   },
-   "vastaus": "809"
-  },
-  {
-   "variantti": "lampotila",
-   "syote": {
-    "lam": "619",
-    "b": "0.002898"
-   },
-   "vastaus": "4.68"
-  },
-  {
-   "variantti": "lampotila",
-   "syote": {
-    "lam": "999",
-    "b": "0.002898"
-   },
-   "vastaus": "2.90"
-  },
-  {
-   "variantti": "lampotila",
-   "syote": {
-    "lam": "251",
-    "b": "0.002898"
-   },
-   "vastaus": "11.5"
-  },
-  {
-   "variantti": "lampotila",
-   "syote": {
-    "lam": "358",
-    "b": "0.002898"
-   },
-   "vastaus": "8.09"
-  },
-  {
    "variantti": "celsius",
    "syote": {
     "t": "747",
@@ -262,6 +199,70 @@
     "k0": "273.15"
    },
    "vastaus": "2.43"
+  },
+  {
+   "variantti": "aallonpituus",
+   "syote": {
+    "T": "5772",
+    "b": "0.002898"
+   },
+   "vastaus": "502.1"
+  },
+  {
+   "variantti": "aallonpituus",
+   "syote": {
+    "T": "11999",
+    "b": "0.002898"
+   },
+   "vastaus": "241.5"
+  },
+  {
+   "variantti": "aallonpituus",
+   "syote": {
+    "T": "2901",
+    "b": "0.002898"
+   },
+   "vastaus": "999.0"
+  },
+  {
+   "variantti": "aallonpituus",
+   "syote": {
+    "T": "3579",
+    "b": "0.002898"
+   },
+   "vastaus": "809.7"
+  },
+  {
+   "variantti": "lampotila",
+   "syote": {
+    "lam": "619.3",
+    "b": "0.002898"
+   },
+   "vastaus": "4679"
+  },
+  {
+   "variantti": "lampotila",
+   "syote": {
+    "lam": "999.9",
+    "b": "0.002898"
+   },
+   "vastaus": "2898"
+  },
+  {
+   "variantti": "lampotila",
+   "syote": {
+    "lam": "251.3",
+    "b": "0.002898"
+   },
+   "vastaus": "11530"
+  },
+  {
+   "variantti": "lampotila",
+   "syote": {
+    "lam": "358.7",
+    "b": "0.002898"
+   },
+   "vastaus": "8079"
   }
  ]
 }

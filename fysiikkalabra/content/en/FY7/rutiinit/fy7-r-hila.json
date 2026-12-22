@@ -14,7 +14,7 @@
     "**Conversions.** $1\\,\\mu\\text{m}=10^{-6}\\,\\text{m}$. The result is converted to nanometres.",
     "**Substitution.** $\\lambda=\\dfrac{ {{d}}\\cdot10^{-6}\\,\\text{m}\\cdot{{x}}\\,\\text{m}}{\\sqrt{({{x}}\\,\\text{m})^2+({{L}}\\,\\text{m})^2}}$",
     "**Answer.** $\\lambda={{a}}\\,\\text{nm}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** The result lies in the range of visible light (about 380–750 nm)."
+    "**Reasonableness.** The result lies in the range of visible light (about $380$–$750\\,\\text{nm}$)."
    ],
    "kuva_alt": "Laser light passes through a grating onto a screen. The screen shows the central maximum and a maximum on each side. The lower arrow marks the distance from grating to screen, the vertical arrow the separation of the maxima."
   },
@@ -30,9 +30,8 @@
     "**Conversions.** $1\\,\\mu\\text{m}=10^{-6}\\,\\text{m}$. The result is converted to nanometres.",
     "**Substitution.** $\\lambda=\\dfrac{ {{d}}\\cdot10^{-6}\\,\\text{m}\\cdot{{x}}\\,\\text{m}}{2\\sqrt{({{x}}\\,\\text{m})^2+({{L}}\\,\\text{m})^2}}$",
     "**Answer.** $\\lambda={{a}}\\,\\text{nm}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** The result lies in the range of visible light (about 380–750 nm)."
-   ],
-   "kuva_alt": "Laser light passes through a grating onto a screen. The screen shows the central maximum and a maximum on each side. The lower arrow marks the distance from grating to screen, the vertical arrow the separation of the maxima."
+    "**Reasonableness.** The result lies in the range of visible light (about $380$–$750\\,\\text{nm}$)."
+   ]
   }
  },
  "virheet": {

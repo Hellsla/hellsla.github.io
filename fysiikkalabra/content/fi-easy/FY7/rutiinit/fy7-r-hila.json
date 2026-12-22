@@ -14,7 +14,7 @@
     "**Muunnokset.** $1\\,\\mu\\text{m}=10^{-6}\\,\\text{m}$. Tulos muunnetaan nanometreiksi.",
     "**Laskeminen.** $\\lambda=\\dfrac{ {{d}}\\cdot10^{-6}\\,\\text{m}\\cdot{{x}}\\,\\text{m}}{\\sqrt{({{x}}\\,\\text{m})^2+({{L}}\\,\\text{m})^2}}$",
     "**Vastaus.** $\\lambda={{a}}\\,\\text{nm}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?** Tulos on näkyvän valon alueella (noin 380–750 nm)."
+    "**Onko järkevä?** Tulos on näkyvän valon alueella (noin $380$–$750\\,\\text{nm}$)."
    ],
    "kuva_alt": "Laservalo kulkee hilan läpi varjostimelle. Keskellä ja molemmilla sivuilla näkyy kirkas kohta. Alanuoli on hilan ja varjostimen väli, pystynuoli maksimien väli."
   },
@@ -30,9 +30,8 @@
     "**Muunnokset.** $1\\,\\mu\\text{m}=10^{-6}\\,\\text{m}$. Tulos muunnetaan nanometreiksi.",
     "**Laskeminen.** $\\lambda=\\dfrac{ {{d}}\\cdot10^{-6}\\,\\text{m}\\cdot{{x}}\\,\\text{m}}{2\\sqrt{({{x}}\\,\\text{m})^2+({{L}}\\,\\text{m})^2}}$",
     "**Vastaus.** $\\lambda={{a}}\\,\\text{nm}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?** Tulos on näkyvän valon alueella (noin 380–750 nm)."
-   ],
-   "kuva_alt": "Laservalo kulkee hilan läpi varjostimelle. Keskellä ja molemmilla sivuilla näkyy kirkas kohta. Alanuoli on hilan ja varjostimen väli, pystynuoli maksimien väli."
+    "**Onko järkevä?** Tulos on näkyvän valon alueella (noin $380$–$750\\,\\text{nm}$)."
+   ]
   }
  },
  "virheet": {

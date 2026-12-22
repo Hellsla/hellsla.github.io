@@ -4,7 +4,7 @@
  "variantit": {
   "huippu": {
    "tilanne": {
-    "voimala": "Generaattorin käämissä on ${{N}}$ kierrosta. Käämin pinta-ala on ${{A}}\\,\\text{cm}^2$. Käämi pyörii taajuudella ${{f}}\\,\\text{Hz}$. Magneettivuon tiheys on ${{B}}\\,\\text{T}$."
+    "voimala": "Generaattorin käämissä on ${{N}}$ kierrosta. Käämin pinta-ala on ${{A}}\\,\\text{cm}^2$. Käämi pyörii taajuudella ${{f}}\\,\\text{Hz}$. Kenttä on tasainen ja kohtisuorassa pyörimisakselia vastaan. Magneettivuon tiheys on ${{B}}\\,\\text{T}$."
    },
    "kysymys": "Mikä on jännitteen huippuarvo?",
    "ratkaisu": [
@@ -20,7 +20,7 @@
   },
   "tehollinen": {
    "tilanne": {
-    "voimala": "Generaattorin käämissä on ${{N}}$ kierrosta. Käämin pinta-ala on ${{A}}\\,\\text{cm}^2$. Käämi pyörii taajuudella ${{f}}\\,\\text{Hz}$. Magneettivuon tiheys on ${{B}}\\,\\text{T}$."
+    "voimala": "Generaattorin käämissä on ${{N}}$ kierrosta. Käämin pinta-ala on ${{A}}\\,\\text{cm}^2$. Käämi pyörii taajuudella ${{f}}\\,\\text{Hz}$. Kenttä on tasainen ja kohtisuorassa pyörimisakselia vastaan. Magneettivuon tiheys on ${{B}}\\,\\text{T}$."
    },
    "kysymys": "Mikä on jännitteen tehollinen arvo?",
    "ratkaisu": [
@@ -30,7 +30,7 @@
     "**Muunnokset.** $1\\,\\text{cm}^2=10^{-4}\\,\\text{m}^2$.",
     "**Laskeminen.** $U=\\dfrac{1}{\\sqrt2}\\cdot{{N}}\\cdot{{B}}\\,\\text{T}\\cdot{{A}}\\cdot10^{-4}\\,\\text{m}^2\\cdot2\\pi\\cdot{{f}}\\,\\text{Hz}$",
     "**Vastaus.** $U={{a}}\\,\\text{V}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?** Tehollinen arvo on noin 71 % huippuarvosta."
+    "**Onko järkevä?** Tehollinen arvo on noin $71\\,\\%$ huippuarvosta."
    ],
    "kuva_alt": "Generaattori: silmukka pyörii magneetin napojen välissä. Renkaat ja harjat vievät virran lamppuun."
   }

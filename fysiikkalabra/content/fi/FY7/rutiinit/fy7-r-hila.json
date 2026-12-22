@@ -14,7 +14,7 @@
     "**Muunnokset.** $1\\,\\mu\\text{m}=10^{-6}\\,\\text{m}$. Tulos muunnetaan nanometreiksi.",
     "**Sijoitus.** $\\lambda=\\dfrac{ {{d}}\\cdot10^{-6}\\,\\text{m}\\cdot{{x}}\\,\\text{m}}{\\sqrt{({{x}}\\,\\text{m})^2+({{L}}\\,\\text{m})^2}}$",
     "**Vastaus.** $\\lambda={{a}}\\,\\text{nm}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Tulos on näkyvän valon alueella (noin 380–750 nm)."
+    "**Järkevyys.** Tulos on näkyvän valon alueella (noin $380$–$750\\,\\text{nm}$)."
    ],
    "kuva_alt": "Laservalo kulkee hilan läpi varjostimelle. Varjostimella näkyy keskimaksimi ja sen kummallakin puolella maksimit. Alempi nuoli merkitsee hilan ja varjostimen etäisyyttä ja pystynuoli maksimien väliä."
   },
@@ -30,9 +30,8 @@
     "**Muunnokset.** $1\\,\\mu\\text{m}=10^{-6}\\,\\text{m}$. Tulos muunnetaan nanometreiksi.",
     "**Sijoitus.** $\\lambda=\\dfrac{ {{d}}\\cdot10^{-6}\\,\\text{m}\\cdot{{x}}\\,\\text{m}}{2\\sqrt{({{x}}\\,\\text{m})^2+({{L}}\\,\\text{m})^2}}$",
     "**Vastaus.** $\\lambda={{a}}\\,\\text{nm}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Tulos on näkyvän valon alueella (noin 380–750 nm)."
-   ],
-   "kuva_alt": "Laservalo kulkee hilan läpi varjostimelle. Varjostimella näkyy keskimaksimi ja sen kummallakin puolella maksimit. Alempi nuoli merkitsee hilan ja varjostimen etäisyyttä ja pystynuoli maksimien väliä."
+    "**Järkevyys.** Tulos on näkyvän valon alueella (noin $380$–$750\\,\\text{nm}$)."
+   ]
   }
  },
  "virheet": {

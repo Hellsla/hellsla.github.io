@@ -6,7 +6,7 @@
    "tilanne": {
     "kaapeli": "Pitkässä suorassa johtimessa kulkee virta ${{i}}\\,\\text{A}$."
    },
-   "kysymys": "Mikä on magneettivuon tiheys ${{r}}\\,\\text{cm}$:n etäisyydellä johtimesta? Vastaa yksikössä $\\mu\\text{T}$.",
+   "kysymys": "Mikä on johtimen aiheuttama magneettivuon tiheys ${{r}}\\,\\text{cm}$:n etäisyydellä johtimesta? Vastaa yksikössä $\\mu\\text{T}$.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $I={{i}}\\,\\text{A}$, $r={{r}}\\,\\text{cm}$, $\\mu_0=4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$. Kysytty: magneettivuon tiheys $B$.",
     "**Periaate.** Suoran virtajohtimen ympärille syntyy magneettikenttä, jonka voimakkuus pienenee etäisyyden kasvaessa.",
@@ -14,13 +14,13 @@
     "**Muunnokset.** Pituus on senttimetreinä: $1\\,\\text{cm}=0{,}01\\,\\text{m}$.",
     "**Sijoitus.** $B=\\dfrac{4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}\\cdot{{i}}\\,\\text{A}}{2\\pi\\cdot{{r}}\\cdot0{,}01\\,\\text{m}}$",
     "**Vastaus.** $B={{a}}\\,\\mu\\text{T}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Maan magneettikenttä on noin $50\\,\\mu\\text{T}$. Lähellä johdinta suuri virta tekee sitä vahvemman kentän."
+    "**Järkevyys.** Maan magneettikenttä on noin $50\\,\\mu\\text{T}$. Mitä suurempi virta ja mitä lähempänä johdinta, sitä vahvempi on kenttä."
    ],
    "kuva_alt": "Suoran virtajohtimen magneettikenttä: kenttäviivat ovat johdinta kiertäviä ympyröitä. Oikealla sama kuva johtimen päästä katsottuna ja kompasseja."
   },
   "virta": {
    "tilanne": {
-    "kaapeli": "Pitkässä suorassa johtimessa kulkee tasavirta. Magneettivuon tiheys ${{r}}\\,\\text{cm}$:n etäisyydellä johtimesta on ${{B}}\\,\\mu\\text{T}$."
+    "kaapeli": "Pitkässä suorassa johtimessa kulkee tasavirta. Johtimen aiheuttama magneettivuon tiheys ${{r}}\\,\\text{cm}$:n etäisyydellä johtimesta on ${{B}}\\,\\mu\\text{T}$."
    },
    "kysymys": "Kuinka suuri virta johtimessa kulkee?",
    "ratkaisu": [
@@ -28,9 +28,9 @@
     "**Periaate.** Suoran virtajohtimen ympärille syntyy magneettikenttä, jonka voimakkuus pienenee etäisyyden kasvaessa.",
     "**Kaava.** $B=\\dfrac{\\mu_0 I}{2\\pi r}\\;\\Rightarrow\\; I=\\dfrac{2\\pi r B}{\\mu_0}$",
     "**Muunnokset.** $1\\,\\text{cm}=0{,}01\\,\\text{m}$ ja $1\\,\\mu\\text{T}=10^{-6}\\,\\text{T}$.",
-    "**Sijoitus.** $I=\\dfrac{2\\pi\\cdot{{r}}\\cdot0{,}01\\,\\text{m}\\cdot{{B}}\\cdot10^{-6}\\,\\text{T}}{4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}}$",
+    "**Sijoitus.** $I=\\dfrac{2\\pi\\cdot{{r}}\\cdot0{,}01\\,\\text{m}}{4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}}\\cdot{{B}}\\cdot10^{-6}\\,\\text{T}$",
     "**Vastaus.** $I={{a}}\\,\\text{A}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Ampeerien suuruusluokan virta on tavallinen kodin ja teollisuuden johtimissa."
+    "**Järkevyys.** Muutaman tai muutaman kymmenen ampeerin virta on tavallinen kodin ja teollisuuden johtimissa."
    ],
    "kuva_alt": "Suoran virtajohtimen magneettikenttä: kenttäviivat ovat johdinta kiertäviä ympyröitä. Oikealla sama kuva johtimen päästä katsottuna ja kompasseja."
   },
