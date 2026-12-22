@@ -29,7 +29,7 @@
 \end{aligned}$$
 **Muunnokset:** Kelvinlämpötila muutetaan celsiusasteiksi tämän kaavan avulla; muita yksikkömuunnoksia ei tarvita.
 **Sijoitus:** $\theta = (77{,}4 - 273{,}15)\,{}^\circ\text{C} = -195{,}75\,{}^\circ\text{C}$
-**Vastaus:** $-196\,{}^\circ\text{C}$, kolme merkitsevää numeroa kuten arvossa $77{,}4\,\text{K}$ (tarkka vakio $273{,}15$ ei rajoita; desimaalin tarkkuudella tulos olisi $-195{,}8\,{}^\circ\text{C}$).
+**Vastaus:** $-195{,}8\,{}^\circ\text{C}$, yhden desimaalin tarkkuudella kuten arvossa $77{,}4\,\text{K}$: vähennyslaskussa desimaalit ratkaisevat (tarkka vakio $273{,}15$ ei rajoita).
 **Järkevyys:** Typpi on ilman pääainesosa ja nesteytyy vasta hyvin kylmässä: tulos on selvästi alle veden jäätymispisteen $0\,{}^\circ\text{C}$ mutta yli absoluuttisen nollapisteen $-273{,}15\,{}^\circ\text{C}$. Takaisinlasku: $$\begin{aligned} &-195{,}75 + 273{,}15 \\ &= 77{,}4\,\text{K} \end{aligned}$$. Arvio: $77 - 273 \approx -196$.
 
 ## fy3-3-L1-04
@@ -55,7 +55,7 @@
 \end{aligned}$$
 **Muunnokset:** Kelvinlämpötila muutetaan celsiusasteiksi tämän kaavan avulla; muita yksikkömuunnoksia ei tarvita.
 **Sijoitus:** $\theta = (2{,}7 - 273{,}15)\,{}^\circ\text{C} = -270{,}45\,{}^\circ\text{C}$
-**Vastaus:** $-270\,{}^\circ\text{C}$, kaksi merkitsevää numeroa kuten arvossa $2{,}7\,\text{K}$ (tarkka vakio $273{,}15$ ei rajoita; desimaalin tarkkuudella tulos olisi $-270{,}5\,{}^\circ\text{C}$).
+**Vastaus:** $-270{,}5\,{}^\circ\text{C}$, yhden desimaalin tarkkuudella kuten arvossa $2{,}7\,\text{K}$: vähennyslaskussa desimaalit ratkaisevat (tarkka vakio $273{,}15$ ei rajoita).
 **Järkevyys:** Lämpötila on vain $2{,}7\,\text{K}$ absoluuttisen nollapisteen yläpuolella, joten sen täytyy olla vain vähän yli $-273{,}15\,{}^\circ\text{C}$: $-273{,}15 + 2{,}7 = -270{,}45$. Tulos ei alita absoluuttista nollapistettä, kuten ei saa.
 
 ## fy3-3-L1-06

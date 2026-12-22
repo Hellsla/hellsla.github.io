@@ -15,7 +15,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "The Moon is on average as far from the Sun as the Earth, and the same amount of sunlight hits each square metre of its surface. However, the Moon has no atmosphere, and the mean temperature of its surface is well below freezing. The same difference can be seen on a small scale on Earth: on a clear winter night the frost gets harsher quickly, but on a cloudy night the temperature falls only a little.",
+      "text": "The Moon is on average as far from the Sun as the Earth, and the same amount of sunlight hits each square metre of its surface. However, the Moon has no atmosphere or oceans, and it rotates slowly. That is why its surface becomes very cold at night. On a clear winter night the frost gets harsher quickly, but on a cloudy night the temperature falls only a little.",
       "question": "The atmosphere does not produce energy itself. How can it still keep the ground warmer than it would be without it?"
     },
     {

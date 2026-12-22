@@ -29,7 +29,7 @@
 \end{aligned}$$
 **Conversions:** The temperature in kelvins is converted to degrees Celsius with this formula; no other unit conversions are needed.
 **Substitution:** $\theta = (77.4 - 273.15)\,{}^\circ\text{C} = -195.75\,{}^\circ\text{C}$
-**Answer:** $-196\,{}^\circ\text{C}$, three significant figures like the value $77.4\,\text{K}$ (the exact constant $273.15$ does not limit the result; to one decimal place the result would be $-195.8\,{}^\circ\text{C}$).
+**Answer:** $-195.8\,{}^\circ\text{C}$, to one decimal place like the value $77.4\,\text{K}$: in a subtraction the decimal places decide (the exact constant $273.15$ does not limit the result).
 **Reasonableness:** Nitrogen is the main component of air and liquefies only at very low temperatures: the result is clearly below the freezing point of water, $0\,{}^\circ\text{C}$, but above absolute zero, $-273.15\,{}^\circ\text{C}$. Check by converting back: $$\begin{aligned} &-195.75 + 273.15 \\ &= 77.4\,\text{K} \end{aligned}$$. Estimate: $77 - 273 \approx -196$.
 
 ## fy3-3-L1-04
@@ -55,7 +55,7 @@
 \end{aligned}$$
 **Conversions:** The temperature in kelvins is converted to degrees Celsius with this formula; no other unit conversions are needed.
 **Substitution:** $\theta = (2.7 - 273.15)\,{}^\circ\text{C} = -270.45\,{}^\circ\text{C}$
-**Answer:** $-270\,{}^\circ\text{C}$, two significant figures like the value $2.7\,\text{K}$ (the exact constant $273.15$ does not limit the result; to one decimal place the result would be $-270.5\,{}^\circ\text{C}$).
+**Answer:** $-270.5\,{}^\circ\text{C}$, to one decimal place like the value $2.7\,\text{K}$: in a subtraction the decimal places decide (the exact constant $273.15$ does not limit the result).
 **Reasonableness:** The temperature is only $2.7\,\text{K}$ above absolute zero, so it must be only a little above $-273.15\,{}^\circ\text{C}$: $-273.15 + 2.7 = -270.45$. The result is not below absolute zero, as it must not be.
 
 ## fy3-3-L1-06

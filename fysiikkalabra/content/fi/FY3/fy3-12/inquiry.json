@@ -11,7 +11,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Kuu on keskimäärin yhtä kaukana Auringosta kuin Maa, ja auringonvaloa osuu sen pinnalle neliömetriä kohti yhtä paljon. Kuulla ei kuitenkaan ole ilmakehää, ja sen pinnan keskilämpötila on selvästi pakkasen puolella. Maassa sama ero näkyy pienessä mittakaavassa: kirkkaana talviyönä pakkanen kiristyy nopeasti, mutta pilvisenä yönä lämpötila laskee vain vähän.",
+      "text": "Kuu on keskimäärin yhtä kaukana Auringosta kuin Maa, ja auringonvaloa osuu sen pinnalle neliömetriä kohti yhtä paljon. Kuulla ei kuitenkaan ole ilmakehää eikä meriä, ja se pyörii hitaasti. Siksi sen pinta jäähtyy yöllä hyvin kylmäksi. Kirkkaana talviyönä pakkanen kiristyy nopeasti, mutta pilvisenä yönä lämpötila laskee vain vähän.",
       "question": "Ilmakehä ei itse tuota energiaa. Miten se silti voi pitää maanpinnan lämpimämpänä kuin ilman sitä?"
     },
     {
