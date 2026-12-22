@@ -40,6 +40,27 @@
   window.__v = (x) => (own(values, x) ? values[x] : x);
   window.flMsg = (key) => { const s = (S.js || {})[key]; return typeof s === 'string' ? s : key; };
 })();
+
+/* window.flSimPanels({ onChange(view), names }) (work queue 53.2, B 278 table C): for a simulation with two panels, called
+   once from setup after createCanvas. On a phone (site.css .sim-stick's width) only one panel is drawn, and a button right
+   under the picture swaps them; on a wider window both show and the button is hidden. view() is 'both', 'picture' or
+   'graph'; onChange(view) runs after a swap or a change of width (the sketch redraws and resizes its canvas there).
+   names: [to the graph, to the picture] when the second panel is not a graph (then the lesson's own texts). */
+window.flSimPanels = ({ onChange, names } = {}) => {
+  const narrow = window.matchMedia('(max-width:37.5rem)');
+  const [toGraph, toPicture] = names || [window.flMsg('sim_panel_graph'), window.flMsg('sim_panel_picture')];
+  const b = document.createElement('button'); b.type = 'button'; b.className = 'sim-panel-swap';
+  let shown = 'picture';
+  const view = () => (narrow.matches ? shown : 'both');
+  const paint = () => { b.hidden = !narrow.matches; b.textContent = shown === 'picture' ? toGraph : toPicture; };
+  const changed = () => { paint(); if (onChange) onChange(view()); if (window.flSimWake) window.flSimWake(); };
+  b.addEventListener('click', () => { shown = shown === 'picture' ? 'graph' : 'picture'; changed(); });
+  narrow.addEventListener('change', changed);
+  paint();
+  const root = document.getElementById('sim-root'), canvas = root && root.querySelector('canvas');
+  if (canvas) (canvas.closest('.sim-canvas') || canvas).after(b); else if (root) root.append(b);   // wrapCanvas keeps it after the picture
+  return { view };
+};
 (() => {
   const Base = window.p5;
   if (!Base || Base.__fysiikkalabra) return;

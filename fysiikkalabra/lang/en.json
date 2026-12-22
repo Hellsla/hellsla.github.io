@@ -469,6 +469,8 @@
     "zoom_dialog": "Enlarged figure",
     "sim_expand_aria": "Enlarge the simulation",
     "sim_shrink_aria": "Shrink the simulation back into the page",
+    "sim_panel_graph": "Show graph",
+    "sim_panel_picture": "Show picture",
     "ra_listen": "Listen",
     "ra_pause": "Pause",
     "ra_speed": "Speech rate",
