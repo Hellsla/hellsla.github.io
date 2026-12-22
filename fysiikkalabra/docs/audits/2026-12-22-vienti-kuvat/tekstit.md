@@ -94,9 +94,7 @@ Ohjeen viidellä syvyydellä parhaan suoran kulmakerroin on $m = 12{,}165\,\text
 
 Jyrkin suora, joka vielä kulkee jokaisen epävarmuusjanan kautta, koskettaa janojen päitä syvyyksillä $4\,\text{m}$ ja $8\,\text{m}$. Sen kulmakerroin on $12{,}275\,\text{kPa/m}$. Loivin koskettaa niitä syvyyksillä $8\,\text{m}$ ja $20\,\text{m}$, ja sen kulmakerroin on $12{,}042\,\text{kPa/m}$.
 
-Näitä vastaavat tiheydet ovat $1251\,\text{kg/m}^3$ ja $1227\,\text{kg/m}^3$. Epävarmuus on puolet välistä:
-
-$$\Delta\rho = \frac{1251 - 1227}{2}\,\text{kg/m}^3 = 12\,\text{kg/m}^3$$
+Näitä vastaavat tiheydet ovat $1251\,\text{kg/m}^3$ ja $1227\,\text{kg/m}^3$. Epävarmuus on puolet välistä: $\Delta\rho = \tfrac{1251 - 1227}{2}\,\text{kg/m}^3$, eli $12\,\text{kg/m}^3$.
 
 Tulos on $(1{,}24 \pm 0{,}01)\cdot 10^{3}\,\text{kg/m}^3$. Liukusäätimen $1240\,\text{kg/m}^3$ on tällä välillä, joten aineisto antaa saman tiheyden. Pisteet eivät ole täsmälleen suoralla, koska paineissa on mittausvirhe. Toisilla syvyyksillä ero liukusäätimen arvoon voi olla suurempi.
 
@@ -108,9 +106,7 @@ With the five depths of the instructions, the best line has the slope $m = 12.16
 
 The steepest line that still passes through every uncertainty bar touches the ends of the bars at depths of $4\,\text{m}$ and $8\,\text{m}$. Its slope is $12.275\,\text{kPa/m}$. The shallowest one touches them at depths of $8\,\text{m}$ and $20\,\text{m}$, and its slope is $12.042\,\text{kPa/m}$.
 
-The corresponding densities are $1251\,\text{kg/m}^3$ and $1227\,\text{kg/m}^3$. The uncertainty is half of the interval:
-
-$$\Delta\rho = \frac{1251 - 1227}{2}\,\text{kg/m}^3 = 12\,\text{kg/m}^3$$
+The corresponding densities are $1251\,\text{kg/m}^3$ and $1227\,\text{kg/m}^3$. The uncertainty is half of the interval: $\Delta\rho = \tfrac{1251 - 1227}{2}\,\text{kg/m}^3$, that is, $12\,\text{kg/m}^3$.
 
 The result is $(1.24 \pm 0.01)\cdot 10^{3}\,\text{kg/m}^3$. The slider value $1240\,\text{kg/m}^3$ is inside this interval, so the data give the same density. The points are not exactly on a line because the pressures contain a measurement error. With other depths the difference from the slider value can be larger.
 
@@ -122,9 +118,7 @@ Kun käytät ohjeen viittä syvyyttä, parhaan suoran kulmakerroin on $m = 12{,}
 
 Jyrkin suora kulkee vielä jokaisen epävarmuusjanan kautta. Se koskettaa janojen päitä syvyyksillä $4\,\text{m}$ ja $8\,\text{m}$. Sen kulmakerroin on $12{,}275\,\text{kPa/m}$. Loivin suora koskettaa janojen päitä syvyyksillä $8\,\text{m}$ ja $20\,\text{m}$. Sen kulmakerroin on $12{,}042\,\text{kPa/m}$.
 
-Näistä saadaan tiheydet $1251\,\text{kg/m}^3$ ja $1227\,\text{kg/m}^3$. Epävarmuus on puolet välistä:
-
-$$\Delta\rho = \frac{1251 - 1227}{2}\,\text{kg/m}^3 = 12\,\text{kg/m}^3$$
+Näistä saadaan tiheydet $1251\,\text{kg/m}^3$ ja $1227\,\text{kg/m}^3$. Epävarmuus on puolet välistä: $\Delta\rho = \tfrac{1251 - 1227}{2}\,\text{kg/m}^3$, eli $12\,\text{kg/m}^3$.
 
 Tulos on $(1{,}24 \pm 0{,}01)\cdot 10^{3}\,\text{kg/m}^3$. Liukusäätimen arvo $1240\,\text{kg/m}^3$ on tällä välillä. Siis mittaukset antavat saman tiheyden. Pisteet eivät ole tarkasti suoralla, koska paineissa on mittausvirhe. Muilla syvyyksillä ero liukusäätimen arvoon voi olla suurempi.
 
