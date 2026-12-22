@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8329bbbc066fe2f7
+CONTENT-HASH: a6bd5b25ad935fd7
 
 ## Blocking
 (none)
@@ -8,8 +8,11 @@ CONTENT-HASH: 8329bbbc066fe2f7
 (none)
 
 ## Checked
-- Delta only: prefix "Esimerkkiaineisto: " removed, first letter capitalised. Opened fy4-16-open-exercises-L2-1280-8 (task 4-?, sled data task area); text reads naturally, layout (cards, tables, formulas, answer fields) intact, no clipping or overflow.
-- Source diff read for the changed tasks; no numbers, units or formulas changed.
+- Delta (reflow): Sijoitus of fy4-16-L2-03 (page number 17-11), rendered card with its solution open at 360, 390 and 1280 px (own element captures from the built preview).
+- Phone: seven aligned rows (quantity, substitution in two rows, sums, rounded result) inside the box; nothing clipped, no KaTeX errors.
+- Desktop: the equals signs stand in one column and the continuation term starts with its plus sign; reads well.
+- Rest of the card (task text, force diagram, Vastaus, Järkevyys) intact.
+- contact-5.png: the surrounding level 2 layout survived.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
