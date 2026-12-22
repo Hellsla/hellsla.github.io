@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 90022d3c133db139
+CONTENT-HASH: dca457f510cc5a3a
 
 ## Blocking
 None.
 
 ## Polish
-- fy6-k7 d, solution (same in the Finnish): "voi vapauttaa sen" overstates that one tool releases all $10\,\text{kWh}$; "suuren osan siitä" is accurate.
+None.
 
 ## Checked
+- **Delta (B 536) from 90022d3c133db139; earlier checks stand.** Only fy6-k7 d changed: a short circuit "can release a large part of" the $10\,\text{kWh}$ as an arc and heat. This is right: a short need not empty the pack, and "can" is kept. It agrees with the $6.4\,\text{kA}$ of the same part. No number changed. Hash dca457f510cc5a3a at start and end.
 Delta re-review of the version `ef373dd34d9993c8`, which failed on two blockers.
 - fy6-k7 c, task text: "eli lämmöksi" is gone. The text now says only "sisäenergiaksi" and is identical to the Finnish. It agrees with the solution, where the energy then "siirtyy lämpönä ympäristöön". Blocker 1 is fixed.
 - fy6-k7 d, task text: "Suojajänniteraja on jännite, jota pienempi jännite ei yleensä aiheuta vaarallista sähköiskua kuivissa oloissa." The gloss now names the risk (electric shock) and the condition (dry). It no longer calls the battery harmless, and it agrees with the solution and the rubric (skin moisture, current path, stored energy, short circuit). Blocker 2 is fixed.
