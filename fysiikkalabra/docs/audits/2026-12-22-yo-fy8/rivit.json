@@ -1,0 +1,1767 @@
+[
+ {
+  "id": "2018-09-28-t7-7.1",
+  "kerta": "2018-09-28",
+  "tehtava": 7,
+  "nimi": "Radioaktiivisuus",
+  "osa": "7.1",
+  "pisteet": 3,
+  "aihe": "luotaimen lämpöparin energialähteenä toimiva ytimen hajoaminen",
+  "luvut": [
+   "fy8-8"
+  ],
+  "paaluku": "fy8-8",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/prel/2018_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2018-09-28-t7-7.2",
+  "kerta": "2018-09-28",
+  "tehtava": 7,
+  "nimi": "Radioaktiivisuus",
+  "osa": "7.2",
+  "pisteet": 4,
+  "aihe": "hajoamisenergia isotooppien massoista",
+  "luvut": [
+   "fy8-10"
+  ],
+  "paaluku": "fy8-10",
+  "tyyppi": "laskenta",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/prel/2018_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2018-09-28-t7-7.3",
+  "kerta": "2018-09-28",
+  "tehtava": 7,
+  "nimi": "Radioaktiivisuus",
+  "osa": "7.3",
+  "pisteet": 5,
+  "aihe": "radioaktiivisen lähteen aktiivisuus vuosien kuluttua",
+  "luvut": [
+   "fy8-9"
+  ],
+  "paaluku": "fy8-9",
+  "tyyppi": "laskenta",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/prel/2018_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2018-09-28-t7-7.4",
+  "kerta": "2018-09-28",
+  "tehtava": 7,
+  "nimi": "Radioaktiivisuus",
+  "osa": "7.4",
+  "pisteet": 3,
+  "aihe": "hajoamislämmöstä saatava sähköteho",
+  "luvut": [
+   "fy8-10",
+   "fy8-9"
+  ],
+  "paaluku": "fy8-10",
+  "tyyppi": "laskenta",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/prel/2018_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2018-09-28-t10-10.1",
+  "kerta": "2018-09-28",
+  "tehtava": 10,
+  "nimi": "Tähdet ja avaruus",
+  "osa": "10.1",
+  "pisteet": 6,
+  "aihe": "tähden ratanopeus gravitaation alaisena",
+  "luvut": [],
+  "tyyppi": "laskenta",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/prel/2018_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2018-09-28-t10-10.2",
+  "kerta": "2018-09-28",
+  "tehtava": 10,
+  "nimi": "Tähdet ja avaruus",
+  "osa": "10.2",
+  "pisteet": 4,
+  "aihe": "galaksin massajakauma tähtien kiertonopeuksista",
+  "luvut": [],
+  "tyyppi": "laskenta",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/prel/2018_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2018-09-28-t10-10.3",
+  "kerta": "2018-09-28",
+  "tehtava": 10,
+  "nimi": "Tähdet ja avaruus",
+  "osa": "10.3",
+  "pisteet": 10,
+  "aihe": "pimeän aineen päätteleminen galaksin pyörimisestä",
+  "luvut": [
+   "fy8-16"
+  ],
+  "paaluku": "fy8-16",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/prel/2018_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2019-03-15-t7-7.1",
+  "kerta": "2019-03-15",
+  "tehtava": 7,
+  "nimi": "Olkiluodon ydinvoimala",
+  "osa": "7.1",
+  "pisteet": 4,
+  "aihe": "ketjureaktion mahdollistava fissioyhtälö",
+  "luvut": [
+   "fy8-11",
+   "fy8-8"
+  ],
+  "paaluku": "fy8-11",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/prel/2019_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2019-03-15-t7-7.2",
+  "kerta": "2019-03-15",
+  "tehtava": 7,
+  "nimi": "Olkiluodon ydinvoimala",
+  "osa": "7.2",
+  "pisteet": 6,
+  "aihe": "fissiossa vapautuva energia massoista",
+  "luvut": [
+   "fy8-10",
+   "fy8-11"
+  ],
+  "paaluku": "fy8-10",
+  "tyyppi": "laskenta",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/prel/2019_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2019-03-15-t7-7.3",
+  "kerta": "2019-03-15",
+  "tehtava": 7,
+  "nimi": "Olkiluodon ydinvoimala",
+  "osa": "7.3",
+  "pisteet": 5,
+  "aihe": "ydinvoimalan kuukausittainen polttoaineen kulutus",
+  "luvut": [
+   "fy8-11",
+   "fy8-10"
+  ],
+  "paaluku": "fy8-11",
+  "tyyppi": "laskenta",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/prel/2019_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2019-03-15-t10-10.1",
+  "kerta": "2019-03-15",
+  "tehtava": 10,
+  "nimi": "Kaksoisrakokoe",
+  "osa": "10.1",
+  "pisteet": 3,
+  "aihe": "miksi molekyylit interferoivat kaksoisraossa",
+  "luvut": [
+   "fy8-4"
+  ],
+  "paaluku": "fy8-4",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/prel/2019_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2019-03-15-t10-10.2",
+  "kerta": "2019-03-15",
+  "tehtava": 10,
+  "nimi": "Kaksoisrakokoe",
+  "osa": "10.2",
+  "pisteet": 10,
+  "aihe": "molekyylin nopeus aineaallon aallonpituuden avulla",
+  "luvut": [
+   "fy8-4"
+  ],
+  "paaluku": "fy8-4",
+  "tyyppi": "laskenta",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/prel/2019_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2019-03-15-t10-10.3",
+  "kerta": "2019-03-15",
+  "tehtava": 10,
+  "nimi": "Kaksoisrakokoe",
+  "osa": "10.3",
+  "pisteet": 7,
+  "aihe": "sivumaksimin paikan johtaminen kaksoisraossa",
+  "luvut": [],
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/prel/2019_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2019-09-26-t7-7.1",
+  "kerta": "2019-09-26",
+  "tehtava": 7,
+  "nimi": "Beetahajoaminen",
+  "osa": "7.1",
+  "pisteet": 4,
+  "aihe": "beetahajoamisen hajoamisyhtälö",
+  "luvut": [
+   "fy8-8"
+  ],
+  "paaluku": "fy8-8",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2019_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2019-09-26-t7-7.2",
+  "kerta": "2019-09-26",
+  "tehtava": 7,
+  "nimi": "Beetahajoaminen",
+  "osa": "7.2",
+  "pisteet": 7,
+  "aihe": "hajoamisenergian vertailu mitattuun energiaspektriin",
+  "luvut": [
+   "fy8-10",
+   "fy8-8"
+  ],
+  "paaluku": "fy8-10",
+  "tyyppi": "laskenta",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2019_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2019-09-26-t7-7.3",
+  "kerta": "2019-09-26",
+  "tehtava": 7,
+  "nimi": "Beetahajoaminen",
+  "osa": "7.3",
+  "pisteet": 4,
+  "aihe": "miksi beetasäteilyn energiaspektri on jatkuva",
+  "luvut": [
+   "fy8-8"
+  ],
+  "paaluku": "fy8-8",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2019_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2019-09-26-t8-8.1",
+  "kerta": "2019-09-26",
+  "tehtava": 8,
+  "nimi": "Rehun radioaktiivisuus",
+  "osa": "8.1",
+  "pisteet": 6,
+  "aihe": "radioaktiivisen aineen massa aktiivisuudesta",
+  "luvut": [
+   "fy8-9"
+  ],
+  "paaluku": "fy8-9",
+  "tyyppi": "laskenta",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2019_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2019-09-26-t8-8.2",
+  "kerta": "2019-09-26",
+  "tehtava": 8,
+  "nimi": "Rehun radioaktiivisuus",
+  "osa": "8.2",
+  "pisteet": 4,
+  "aihe": "rehuannoksen aktiivisuus hajoamislain avulla",
+  "luvut": [
+   "fy8-9"
+  ],
+  "paaluku": "fy8-9",
+  "tyyppi": "laskenta",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2019_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2019-09-26-t8-8.3",
+  "kerta": "2019-09-26",
+  "tehtava": 8,
+  "nimi": "Rehun radioaktiivisuus",
+  "osa": "8.3",
+  "pisteet": 5,
+  "aihe": "aktiivisuuden väheneminen elimistössä biologinen poistuminen mukana",
+  "luvut": [
+   "fy8-9"
+  ],
+  "paaluku": "fy8-9",
+  "tyyppi": "laskenta",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2019_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2020-03-26-t8-8.1",
+  "kerta": "2020-03-26",
+  "tehtava": 8,
+  "nimi": "Röntgensäteily",
+  "osa": "8.1",
+  "pisteet": 8,
+  "aihe": "röntgenputken toiminta ja säteilyspektrin synty",
+  "luvut": [
+   "fy8-14",
+   "fy8-2"
+  ],
+  "paaluku": "fy8-14",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2020_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2020-03-26-t8-8.2",
+  "kerta": "2020-03-26",
+  "tehtava": 8,
+  "nimi": "Röntgensäteily",
+  "osa": "8.2",
+  "pisteet": 7,
+  "aihe": "röntgendiffraktio aineen rakenteen tutkimisessa",
+  "luvut": [],
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2020_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2020-03-26-t10-10.1",
+  "kerta": "2020-03-26",
+  "tehtava": 10,
+  "nimi": "Painovoima-aallot ja LIGO",
+  "osa": "10.1",
+  "pisteet": 5,
+  "aihe": "gravitaatioaaltojen suora ja epäsuora havaitseminen",
+  "luvut": [],
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2020_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2020-03-26-t10-10.2",
+  "kerta": "2020-03-26",
+  "tehtava": 10,
+  "nimi": "Painovoima-aallot ja LIGO",
+  "osa": "10.2",
+  "pisteet": 8,
+  "aihe": "massan muuttuminen gravitaatioaaltojen energiaksi",
+  "luvut": [
+   "fy8-10"
+  ],
+  "paaluku": "fy8-10",
+  "tyyppi": "laskenta",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2020_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2020-03-26-t10-10.3",
+  "kerta": "2020-03-26",
+  "tehtava": 10,
+  "nimi": "Painovoima-aallot ja LIGO",
+  "osa": "10.3",
+  "pisteet": 7,
+  "aihe": "törmäävien kappaleiden tunnistaminen mustiksi aukoiksi",
+  "luvut": [],
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2020_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2020-09-29-t7-7.1",
+  "kerta": "2020-09-29",
+  "tehtava": 7,
+  "nimi": "Radioaktiivinen hajoaminen",
+  "osa": "7.1",
+  "pisteet": 5,
+  "aihe": "säteilylajien tunnistaminen hajoamiskaaviosta",
+  "luvut": [
+   "fy8-8"
+  ],
+  "paaluku": "fy8-8",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2020_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2020-09-29-t7-7.2",
+  "kerta": "2020-09-29",
+  "tehtava": 7,
+  "nimi": "Radioaktiivinen hajoaminen",
+  "osa": "7.2",
+  "pisteet": 5,
+  "aihe": "gammasäteilyn vaimeneminen aineessa mittausaineistosta",
+  "luvut": [
+   "fy8-12"
+  ],
+  "paaluku": "fy8-12",
+  "tyyppi": "kuvaaja",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2020_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2020-09-29-t7-7.3",
+  "kerta": "2020-09-29",
+  "tehtava": 7,
+  "nimi": "Radioaktiivinen hajoaminen",
+  "osa": "7.3",
+  "pisteet": 5,
+  "aihe": "tarvittava suojakerroksen paksuus",
+  "luvut": [
+   "fy8-12"
+  ],
+  "paaluku": "fy8-12",
+  "tyyppi": "laskenta",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2020_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2020-09-29-t11-11.1",
+  "kerta": "2020-09-29",
+  "tehtava": 11,
+  "nimi": "Galaksi",
+  "osa": "11.1",
+  "pisteet": 6,
+  "aihe": "maailmankaikkeuden ikä ja kaukaisen galaksin havaitseminen",
+  "luvut": [
+   "fy8-16"
+  ],
+  "paaluku": "fy8-16",
+  "tyyppi": "aineisto",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2020_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2020-09-29-t11-11.2",
+  "kerta": "2020-09-29",
+  "tehtava": 11,
+  "nimi": "Galaksi",
+  "osa": "11.2",
+  "pisteet": 6,
+  "aihe": "spektriviivan havaittu aallonpituus punasiirtymästä",
+  "luvut": [
+   "fy8-16"
+  ],
+  "paaluku": "fy8-16",
+  "tyyppi": "aineisto",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2020_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2020-09-29-t11-11.3",
+  "kerta": "2020-09-29",
+  "tehtava": 11,
+  "nimi": "Galaksi",
+  "osa": "11.3",
+  "pisteet": 8,
+  "aihe": "galaksin etääntymisnopeus ja etäisyys Hubblen lailla",
+  "luvut": [
+   "fy8-16"
+  ],
+  "paaluku": "fy8-16",
+  "tyyppi": "laskenta",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2020_s_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2021-03-26-t8-8.1",
+  "kerta": "2021-03-26",
+  "tehtava": 8,
+  "nimi": "Radon",
+  "osa": "8.1",
+  "pisteet": 4,
+  "aihe": "miksi radon on terveydelle haitallista",
+  "luvut": [
+   "fy8-12",
+   "fy8-13"
+  ],
+  "paaluku": "fy8-12",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2021_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2021-03-26-t8-8.2",
+  "kerta": "2021-03-26",
+  "tehtava": 8,
+  "nimi": "Radon",
+  "osa": "8.2",
+  "pisteet": 5,
+  "aihe": "hajoamissarjassa syntyvien hiukkasten lukumäärät",
+  "luvut": [
+   "fy8-8"
+  ],
+  "paaluku": "fy8-8",
+  "tyyppi": "selitys",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2021_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2021-03-26-t8-8.3",
+  "kerta": "2021-03-26",
+  "tehtava": 8,
+  "nimi": "Radon",
+  "osa": "8.3",
+  "pisteet": 6,
+  "aihe": "radonytimien määrä vedessä aktiivisuuden perusteella",
+  "luvut": [
+   "fy8-9"
+  ],
+  "paaluku": "fy8-9",
+  "tyyppi": "laskenta",
+  "linkki": "https://info.ylioppilastutkinto.fi/hvp/final/2021_k_fy.pdf",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2021-09-15-t8-8.1",
+  "kerta": "2021-09-15",
+  "tehtava": 8,
+  "nimi": "Fuusio",
+  "osa": "8.1",
+  "pisteet": 9,
+  "aihe": "fuusioreaktorin toimintaperiaate",
+  "luvut": [
+   "fy8-11"
+  ],
+  "paaluku": "fy8-11",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2021-09-15_FY_fi/grading-instructions.html#8",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2021-09-15-t8-8.2",
+  "kerta": "2021-09-15",
+  "tehtava": 8,
+  "nimi": "Fuusio",
+  "osa": "8.2",
+  "pisteet": 6,
+  "aihe": "fissiovoimaloita koskevat väitteet fuusion kannalta",
+  "luvut": [
+   "fy8-11"
+  ],
+  "paaluku": "fy8-11",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2021-09-15_FY_fi/grading-instructions.html#8",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2021-09-15-t10-10.1",
+  "kerta": "2021-09-15",
+  "tehtava": 10,
+  "nimi": "Radiometrinen mittaus",
+  "osa": "10.1",
+  "pisteet": 4,
+  "aihe": "alfahajoaminen ja siihen liittyvän gammakvantin synty",
+  "luvut": [
+   "fy8-8"
+  ],
+  "paaluku": "fy8-8",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2021-09-15_FY_fi/grading-instructions.html#10",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2021-09-15-t10-10.2",
+  "kerta": "2021-09-15",
+  "tehtava": 10,
+  "nimi": "Radiometrinen mittaus",
+  "osa": "10.2",
+  "pisteet": 4,
+  "aihe": "kahden aineen vaimennuskertoimien erotuksen johtaminen",
+  "luvut": [
+   "fy8-12"
+  ],
+  "paaluku": "fy8-12",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2021-09-15_FY_fi/grading-instructions.html#10",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2021-09-15-t10-10.3",
+  "kerta": "2021-09-15",
+  "tehtava": 10,
+  "nimi": "Radiometrinen mittaus",
+  "osa": "10.3",
+  "pisteet": 8,
+  "aihe": "kaasun osuus virtauksessa gammamittauksesta",
+  "luvut": [
+   "fy8-12"
+  ],
+  "paaluku": "fy8-12",
+  "tyyppi": "aineisto",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2021-09-15_FY_fi/grading-instructions.html#10",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2021-09-15-t10-10.4",
+  "kerta": "2021-09-15",
+  "tehtava": 10,
+  "nimi": "Radiometrinen mittaus",
+  "osa": "10.4",
+  "pisteet": 4,
+  "aihe": "pitkäikäisen lähteen intensiteetin muutos vuosien kuluessa",
+  "luvut": [
+   "fy8-9"
+  ],
+  "paaluku": "fy8-9",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2021-09-15_FY_fi/grading-instructions.html#10",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2022-03-30-t8-8.1",
+  "kerta": "2022-03-30",
+  "tehtava": 8,
+  "nimi": "Boori-neutronikaappaushoito",
+  "osa": "8.1",
+  "pisteet": 5,
+  "aihe": "neutronikaappauksen reaktioyhtälö",
+  "luvut": [
+   "fy8-10",
+   "fy8-8"
+  ],
+  "paaluku": "fy8-10",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2022-03-30_FY_fi/grading-instructions.html#8",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2022-03-30-t8-8.2",
+  "kerta": "2022-03-30",
+  "tehtava": 8,
+  "nimi": "Boori-neutronikaappaushoito",
+  "osa": "8.2",
+  "pisteet": 6,
+  "aihe": "reaktiotuotteiden merkitys syöpäsolujen tuhoamisessa",
+  "luvut": [
+   "fy8-12",
+   "fy8-14"
+  ],
+  "paaluku": "fy8-12",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2022-03-30_FY_fi/grading-instructions.html#8",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2022-03-30-t8-8.3",
+  "kerta": "2022-03-30",
+  "tehtava": 8,
+  "nimi": "Boori-neutronikaappaushoito",
+  "osa": "8.3",
+  "pisteet": 4,
+  "aihe": "neutronien tuottaminen reaktorissa ja hiukkaskiihdyttimellä",
+  "luvut": [
+   "fy8-11",
+   "fy8-14"
+  ],
+  "paaluku": "fy8-11",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2022-03-30_FY_fi/grading-instructions.html#8",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2022-03-30-t11-11.1",
+  "kerta": "2022-03-30",
+  "tehtava": 11,
+  "nimi": "Maapallon pinnan lämpösäteily",
+  "osa": "11.1",
+  "pisteet": 6,
+  "aihe": "ilmakehän kaasujen absorptio Maan lämpösäteilyssä",
+  "luvut": [
+   "fy8-2"
+  ],
+  "paaluku": "fy8-2",
+  "tyyppi": "aineisto",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2022-03-30_FY_fi/grading-instructions.html#11",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2022-03-30-t11-11.2",
+  "kerta": "2022-03-30",
+  "tehtava": 11,
+  "nimi": "Maapallon pinnan lämpösäteily",
+  "osa": "11.2",
+  "pisteet": 8,
+  "aihe": "Maan pintalämpötila säteilyspektrin maksimista",
+  "luvut": [],
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2022-03-30_FY_fi/grading-instructions.html#11",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2022-03-30-t11-11.3",
+  "kerta": "2022-03-30",
+  "tehtava": 11,
+  "nimi": "Maapallon pinnan lämpösäteily",
+  "osa": "11.3",
+  "pisteet": 6,
+  "aihe": "lämpösäteilyn alueelliseen vaihteluun vaikuttavat tekijät",
+  "luvut": [],
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2022-03-30_FY_fi/grading-instructions.html#11",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2022-09-22-t8-8.1",
+  "kerta": "2022-09-22",
+  "tehtava": 8,
+  "nimi": "Hiiliajoitus",
+  "osa": "8.1",
+  "pisteet": 4,
+  "aihe": "radiohiilen synty- ja hajoamisyhtälöt",
+  "luvut": [
+   "fy8-10",
+   "fy8-8"
+  ],
+  "paaluku": "fy8-10",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2022-09-22_FY_fi/grading-instructions.html#8",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2022-09-22-t8-8.2",
+  "kerta": "2022-09-22",
+  "tehtava": 8,
+  "nimi": "Hiiliajoitus",
+  "osa": "8.2",
+  "pisteet": 4,
+  "aihe": "radiohiiliajoituksen periaate",
+  "luvut": [
+   "fy8-9"
+  ],
+  "paaluku": "fy8-9",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2022-09-22_FY_fi/grading-instructions.html#8",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2022-09-22-t8-8.3",
+  "kerta": "2022-09-22",
+  "tehtava": 8,
+  "nimi": "Hiiliajoitus",
+  "osa": "8.3",
+  "pisteet": 7,
+  "aihe": "luunäytteen ikä isotooppisuhteista",
+  "luvut": [
+   "fy8-9"
+  ],
+  "paaluku": "fy8-9",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2022-09-22_FY_fi/grading-instructions.html#8",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2023-03-24-t8-8.1",
+  "kerta": "2023-03-24",
+  "tehtava": 8,
+  "nimi": "Pieni Curie",
+  "osa": "8.1",
+  "pisteet": 2,
+  "aihe": "röntgenlaitteen sähkönsaannin ongelmat sota-aikana",
+  "luvut": [],
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2023-03-24_FY_fi/grading-instructions.html#8",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2023-03-24-t8-8.2",
+  "kerta": "2023-03-24",
+  "tehtava": 8,
+  "nimi": "Pieni Curie",
+  "osa": "8.2",
+  "pisteet": 5,
+  "aihe": "kahden kuvantamistavan vertailu säteilyturvallisuuden kannalta",
+  "luvut": [
+   "fy8-14",
+   "fy8-13"
+  ],
+  "paaluku": "fy8-14",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2023-03-24_FY_fi/grading-instructions.html#8",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2023-03-24-t8-8.3",
+  "kerta": "2023-03-24",
+  "tehtava": 8,
+  "nimi": "Pieni Curie",
+  "osa": "8.3",
+  "pisteet": 8,
+  "aihe": "röntgenkuvan kontrastin synty absorptioeroista",
+  "luvut": [
+   "fy8-14",
+   "fy8-12"
+  ],
+  "paaluku": "fy8-14",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2023-03-24_FY_fi/grading-instructions.html#8",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2023-03-24-t9-9.1",
+  "kerta": "2023-03-24",
+  "tehtava": 9,
+  "nimi": "Gammasäteilyn ja aineen välinen vuorovaikutus",
+  "osa": "9.1",
+  "pisteet": 6,
+  "aihe": "valosähköilmiö ja parinmuodostus gammasäteilyn vaimenemisessa",
+  "luvut": [
+   "fy8-12",
+   "fy8-1"
+  ],
+  "paaluku": "fy8-12",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2023-03-24_FY_fi/grading-instructions.html#9",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2023-03-24-t9-9.2",
+  "kerta": "2023-03-24",
+  "tehtava": 9,
+  "nimi": "Gammasäteilyn ja aineen välinen vuorovaikutus",
+  "osa": "9.2",
+  "pisteet": 6,
+  "aihe": "elektronin suurin liike-energia Comptonin sironnassa",
+  "luvut": [
+   "fy8-4",
+   "fy8-12"
+  ],
+  "paaluku": "fy8-4",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2023-03-24_FY_fi/grading-instructions.html#9",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2023-03-24-t9-9.3",
+  "kerta": "2023-03-24",
+  "tehtava": 9,
+  "nimi": "Gammasäteilyn ja aineen välinen vuorovaikutus",
+  "osa": "9.3",
+  "pisteet": 8,
+  "aihe": "kahden ilmaisimen gammaspektrien erot",
+  "luvut": [
+   "fy8-12"
+  ],
+  "paaluku": "fy8-12",
+  "tyyppi": "aineisto",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2023-03-24_FY_fi/grading-instructions.html#9",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2023-09-13-t7-7.1",
+  "kerta": "2023-09-13",
+  "tehtava": 7,
+  "nimi": "Deuterium-plasma",
+  "osa": "7.1",
+  "pisteet": 6,
+  "aihe": "varattujen hiukkasten liike magneettikentässä",
+  "luvut": [],
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2023-09-13_FY_fi/grading-instructions.html#question-nr-7",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2023-09-13-t7-7.2",
+  "kerta": "2023-09-13",
+  "tehtava": 7,
+  "nimi": "Deuterium-plasma",
+  "osa": "7.2",
+  "pisteet": 5,
+  "aihe": "ruuviviivarata sähkö- ja magneettikentässä",
+  "luvut": [],
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2023-09-13_FY_fi/grading-instructions.html#question-nr-7",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2023-09-13-t7-7.3",
+  "kerta": "2023-09-13",
+  "tehtava": 7,
+  "nimi": "Deuterium-plasma",
+  "osa": "7.3",
+  "pisteet": 4,
+  "aihe": "plasman koossapito ja tiheys fuusioreaktorissa",
+  "luvut": [
+   "fy8-11"
+  ],
+  "paaluku": "fy8-11",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2023-09-13_FY_fi/grading-instructions.html#question-nr-7",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2023-09-13-t8-8.1",
+  "kerta": "2023-09-13",
+  "tehtava": 8,
+  "nimi": "Jodihoito",
+  "osa": "8.1",
+  "pisteet": 3,
+  "aihe": "lääketieteellisen jodi-isotoopin hajoamisyhtälö",
+  "luvut": [
+   "fy8-8"
+  ],
+  "paaluku": "fy8-8",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2023-09-13_FY_fi/grading-instructions.html#question-nr-8",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2023-09-13-t8-8.2",
+  "kerta": "2023-09-13",
+  "tehtava": 8,
+  "nimi": "Jodihoito",
+  "osa": "8.2",
+  "pisteet": 6,
+  "aihe": "gammasäteilyn puoliintumispaksuus ja säteilylajien sopivuus hoitoon",
+  "luvut": [
+   "fy8-12",
+   "fy8-14"
+  ],
+  "paaluku": "fy8-12",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2023-09-13_FY_fi/grading-instructions.html#question-nr-8",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2023-09-13-t8-8.3",
+  "kerta": "2023-09-13",
+  "tehtava": 8,
+  "nimi": "Jodihoito",
+  "osa": "8.3",
+  "pisteet": 6,
+  "aihe": "odotusaika ennen kuin hoidettu potilas voidaan kotiuttaa",
+  "luvut": [
+   "fy8-9",
+   "fy8-14"
+  ],
+  "paaluku": "fy8-9",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2023-09-13_FY_fi/grading-instructions.html#question-nr-8",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2024-03-27-t8-8.1",
+  "kerta": "2024-03-27",
+  "tehtava": 8,
+  "nimi": "Ydinvoimalaitos Olkiluoto 3",
+  "osa": "8.1",
+  "pisteet": 4,
+  "aihe": "fissioiden määrä sekunnissa voimalan tehosta",
+  "luvut": [
+   "fy8-11"
+  ],
+  "paaluku": "fy8-11",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-03-27_FY_fi/grading-instructions.html#question-nr-8",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2024-03-27-t8-8.2",
+  "kerta": "2024-03-27",
+  "tehtava": 8,
+  "nimi": "Ydinvoimalaitos Olkiluoto 3",
+  "osa": "8.2",
+  "pisteet": 4,
+  "aihe": "polttoaineen massakato vuodessa",
+  "luvut": [
+   "fy8-10",
+   "fy8-11"
+  ],
+  "paaluku": "fy8-10",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-03-27_FY_fi/grading-instructions.html#question-nr-8",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2024-03-27-t8-8.3",
+  "kerta": "2024-03-27",
+  "tehtava": 8,
+  "nimi": "Ydinvoimalaitos Olkiluoto 3",
+  "osa": "8.3",
+  "pisteet": 4,
+  "aihe": "miksi ydinpolttoaine riittää paljon kivihiiltä pidempään",
+  "luvut": [
+   "fy8-10",
+   "fy8-11"
+  ],
+  "paaluku": "fy8-10",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-03-27_FY_fi/grading-instructions.html#question-nr-8",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2024-03-27-t8-8.4",
+  "kerta": "2024-03-27",
+  "tehtava": 8,
+  "nimi": "Ydinvoimalaitos Olkiluoto 3",
+  "osa": "8.4",
+  "pisteet": 3,
+  "aihe": "hiili- ja ydinvoiman käytönaikaisten haittojen erot",
+  "luvut": [
+   "fy8-11"
+  ],
+  "paaluku": "fy8-11",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-03-27_FY_fi/grading-instructions.html#question-nr-8",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2024-03-27-t11-11.1",
+  "kerta": "2024-03-27",
+  "tehtava": 11,
+  "nimi": "Röntgendiffraktio ja elektronidiffraktio",
+  "osa": "11.1",
+  "pisteet": 5,
+  "aihe": "Braggin lain johtaminen",
+  "luvut": [],
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-03-27_FY_fi/grading-instructions.html#question-nr-11",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2024-03-27-t11-11.2",
+  "kerta": "2024-03-27",
+  "tehtava": 11,
+  "nimi": "Röntgendiffraktio ja elektronidiffraktio",
+  "osa": "11.2",
+  "pisteet": 5,
+  "aihe": "atomitasojen väli röntgendiffraktiokuvaajasta",
+  "luvut": [],
+  "tyyppi": "aineisto",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-03-27_FY_fi/grading-instructions.html#question-nr-11",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2024-03-27-t11-11.3",
+  "kerta": "2024-03-27",
+  "tehtava": 11,
+  "nimi": "Röntgendiffraktio ja elektronidiffraktio",
+  "osa": "11.3",
+  "pisteet": 6,
+  "aihe": "elektronin nopeus, kun aineaalto vastaa röntgensäteilyä",
+  "luvut": [
+   "fy8-4",
+   "fy8-1"
+  ],
+  "paaluku": "fy8-4",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-03-27_FY_fi/grading-instructions.html#question-nr-11",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2024-03-27-t11-11.4",
+  "kerta": "2024-03-27",
+  "tehtava": 11,
+  "nimi": "Röntgendiffraktio ja elektronidiffraktio",
+  "osa": "11.4",
+  "pisteet": 4,
+  "aihe": "elektronien kiihdytysjännite halutulle nopeudelle",
+  "luvut": [],
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-03-27_FY_fi/grading-instructions.html#question-nr-11",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2024-09-24-t8-8.1",
+  "kerta": "2024-09-24",
+  "tehtava": 8,
+  "nimi": "Ydinreaktioita varhaisessa maailmankaikkeudessa",
+  "osa": "8.1",
+  "pisteet": 5,
+  "aihe": "neutronien osuus varhaisessa maailmankaikkeudessa",
+  "luvut": [
+   "fy8-16"
+  ],
+  "paaluku": "fy8-16",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-09-24_FY_fi/grading-instructions.html#question-nr-8",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2024-09-24-t8-8.2",
+  "kerta": "2024-09-24",
+  "tehtava": 8,
+  "nimi": "Ydinreaktioita varhaisessa maailmankaikkeudessa",
+  "osa": "8.2",
+  "pisteet": 2,
+  "aihe": "neutronin muuttuminen protoniksi",
+  "luvut": [
+   "fy8-8"
+  ],
+  "paaluku": "fy8-8",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-09-24_FY_fi/grading-instructions.html#question-nr-8",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2024-09-24-t8-8.3",
+  "kerta": "2024-09-24",
+  "tehtava": 8,
+  "nimi": "Ydinreaktioita varhaisessa maailmankaikkeudessa",
+  "osa": "8.3",
+  "pisteet": 3,
+  "aihe": "heliumytimen muodostumisen reaktioketju",
+  "luvut": [
+   "fy8-16",
+   "fy8-8"
+  ],
+  "paaluku": "fy8-16",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-09-24_FY_fi/grading-instructions.html#question-nr-8",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2024-09-24-t8-8.4",
+  "kerta": "2024-09-24",
+  "tehtava": 8,
+  "nimi": "Ydinreaktioita varhaisessa maailmankaikkeudessa",
+  "osa": "8.4",
+  "pisteet": 5,
+  "aihe": "alkuräjähdysmallin vertaaminen havaintoihin kevyistä alkuaineista",
+  "luvut": [
+   "fy8-16"
+  ],
+  "paaluku": "fy8-16",
+  "tyyppi": "aineisto",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2024-09-24_FY_fi/grading-instructions.html#question-nr-8",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2025-03-21-t8-8.1",
+  "kerta": "2025-03-21",
+  "tehtava": 8,
+  "nimi": "Alfahajoaminen",
+  "osa": "8.1",
+  "pisteet": 3,
+  "aihe": "radonin alfahajoamisen hajoamisyhtälö",
+  "luvut": [
+   "fy8-8"
+  ],
+  "paaluku": "fy8-8",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-03-21_FY_fi/grading-instructions.html#question-nr-8",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2025-03-21-t8-8.2",
+  "kerta": "2025-03-21",
+  "tehtava": 8,
+  "nimi": "Alfahajoaminen",
+  "osa": "8.2",
+  "pisteet": 4,
+  "aihe": "miksi hengitetty alfasäteilijä on vaarallinen",
+  "luvut": [
+   "fy8-12",
+   "fy8-13"
+  ],
+  "paaluku": "fy8-12",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-03-21_FY_fi/grading-instructions.html#question-nr-8",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2025-03-21-t8-8.3",
+  "kerta": "2025-03-21",
+  "tehtava": 8,
+  "nimi": "Alfahajoaminen",
+  "osa": "8.3",
+  "pisteet": 8,
+  "aihe": "alfahajoamisessa vapautuva energia ja sen ilmenemismuoto",
+  "luvut": [
+   "fy8-10"
+  ],
+  "paaluku": "fy8-10",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-03-21_FY_fi/grading-instructions.html#question-nr-8",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2025-09-17-t8-8.1",
+  "kerta": "2025-09-17",
+  "tehtava": 8,
+  "nimi": "Säteilyn dualismi ja kvantittuminen",
+  "osa": "8.1",
+  "pisteet": 6,
+  "aihe": "esimerkit sähkömagneettisen säteilyn aaltoluonteesta",
+  "luvut": [
+   "fy8-4"
+  ],
+  "paaluku": "fy8-4",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-09-17_FY_fi/grading-instructions.html#question-nr-8",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2025-09-17-t8-8.2",
+  "kerta": "2025-09-17",
+  "tehtava": 8,
+  "nimi": "Säteilyn dualismi ja kvantittuminen",
+  "osa": "8.2",
+  "pisteet": 3,
+  "aihe": "esimerkki säteilyn hiukkasluonteesta",
+  "luvut": [
+   "fy8-4",
+   "fy8-1"
+  ],
+  "paaluku": "fy8-4",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-09-17_FY_fi/grading-instructions.html#question-nr-8",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2025-09-17-t8-8.3",
+  "kerta": "2025-09-17",
+  "tehtava": 8,
+  "nimi": "Säteilyn dualismi ja kvantittuminen",
+  "osa": "8.3",
+  "pisteet": 6,
+  "aihe": "esimerkit säteilyn energian kvantittumisesta",
+  "luvut": [
+   "fy8-1",
+   "fy8-2"
+  ],
+  "paaluku": "fy8-1",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2025-09-17_FY_fi/grading-instructions.html#question-nr-8",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2026-03-25-t8-8.1",
+  "kerta": "2026-03-25",
+  "tehtava": 8,
+  "nimi": "Radioaktiiviset lähteet",
+  "osa": "8.1",
+  "pisteet": 4,
+  "aihe": "puoliintumisajan ja hajoamisvakion yhteyden johtaminen",
+  "luvut": [
+   "fy8-9"
+  ],
+  "paaluku": "fy8-9",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-03-25_FY_fi/grading-instructions.html#question-nr-8",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2026-03-25-t8-8.2",
+  "kerta": "2026-03-25",
+  "tehtava": 8,
+  "nimi": "Radioaktiiviset lähteet",
+  "osa": "8.2",
+  "pisteet": 7,
+  "aihe": "kahden lähteen puoliintumisajat aktiivisuuden muutoksesta",
+  "luvut": [
+   "fy8-9"
+  ],
+  "paaluku": "fy8-9",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-03-25_FY_fi/grading-instructions.html#question-nr-8",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2026-03-25-t8-8.3",
+  "kerta": "2026-03-25",
+  "tehtava": 8,
+  "nimi": "Radioaktiiviset lähteet",
+  "osa": "8.3",
+  "pisteet": 4,
+  "aihe": "ytimien lukumäärien suhde aktiivisuuksista",
+  "luvut": [
+   "fy8-9"
+  ],
+  "paaluku": "fy8-9",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-03-25_FY_fi/grading-instructions.html#question-nr-8",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2026-03-25-t10-10.1",
+  "kerta": "2026-03-25",
+  "tehtava": 10,
+  "nimi": "Gammaspektri",
+  "osa": "10.1",
+  "pisteet": 3,
+  "aihe": "mittausajan vaikutus gammaspektrin muotoon",
+  "luvut": [
+   "fy8-9",
+   "fy8-12"
+  ],
+  "paaluku": "fy8-9",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-03-25_FY_fi/grading-instructions.html#question-nr-10",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2026-03-25-t10-10.2",
+  "kerta": "2026-03-25",
+  "tehtava": 10,
+  "nimi": "Gammaspektri",
+  "osa": "10.2",
+  "pisteet": 5,
+  "aihe": "näytteen fotonien havaintotaajuus taustasäteily huomioiden",
+  "luvut": [
+   "fy8-12",
+   "fy8-9"
+  ],
+  "paaluku": "fy8-12",
+  "tyyppi": "aineisto",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-03-25_FY_fi/grading-instructions.html#question-nr-10",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2026-03-25-t10-10.3",
+  "kerta": "2026-03-25",
+  "tehtava": 10,
+  "nimi": "Gammaspektri",
+  "osa": "10.3",
+  "pisteet": 5,
+  "aihe": "lyijylevyyn absorboituvien fotonien osuus",
+  "luvut": [
+   "fy8-12"
+  ],
+  "paaluku": "fy8-12",
+  "tyyppi": "aineisto",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-03-25_FY_fi/grading-instructions.html#question-nr-10",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2026-03-25-t10-10.4",
+  "kerta": "2026-03-25",
+  "tehtava": 10,
+  "nimi": "Gammaspektri",
+  "osa": "10.4",
+  "pisteet": 7,
+  "aihe": "lyijyn heikennyskerroin spektrimittauksesta",
+  "luvut": [
+   "fy8-12"
+  ],
+  "paaluku": "fy8-12",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-03-25_FY_fi/grading-instructions.html#question-nr-10",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2026-09-22-t8-8.1",
+  "kerta": "2026-09-22",
+  "tehtava": 8,
+  "nimi": "Neutroniaktivointi",
+  "osa": "8.1",
+  "pisteet": 3,
+  "aihe": "neutronin sieppauksessa syntyvä isotooppi",
+  "luvut": [
+   "fy8-10",
+   "fy8-8"
+  ],
+  "paaluku": "fy8-10",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-09-22_FY_fi/grading-instructions.html#question-nr-8",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2026-09-22-t8-8.2",
+  "kerta": "2026-09-22",
+  "tehtava": 8,
+  "nimi": "Neutroniaktivointi",
+  "osa": "8.2",
+  "pisteet": 6,
+  "aihe": "havaittujen fotonien määrän lauseke ja sovitus",
+  "luvut": [
+   "fy8-9"
+  ],
+  "paaluku": "fy8-9",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-09-22_FY_fi/grading-instructions.html#question-nr-8",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2026-09-22-t8-8.3",
+  "kerta": "2026-09-22",
+  "tehtava": 8,
+  "nimi": "Neutroniaktivointi",
+  "osa": "8.3",
+  "pisteet": 3,
+  "aihe": "aktivoinnissa syntyneiden radioaktiivisten ytimien määrä",
+  "luvut": [
+   "fy8-9"
+  ],
+  "paaluku": "fy8-9",
+  "tyyppi": "laskenta",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-09-22_FY_fi/grading-instructions.html#question-nr-8",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ },
+ {
+  "id": "2026-09-22-t8-8.4",
+  "kerta": "2026-09-22",
+  "tehtava": 8,
+  "nimi": "Neutroniaktivointi",
+  "osa": "8.4",
+  "pisteet": 3,
+  "aihe": "miksi ilmaisin havaitsee vain osan fotoneista",
+  "luvut": [
+   "fy8-12"
+  ],
+  "paaluku": "fy8-12",
+  "tyyppi": "selitys",
+  "linkki": "https://tiedostot.ylioppilastutkinto.fi/kokeet/2026-09-22_FY_fi/grading-instructions.html#question-nr-8",
+  "luettu": "2026-12-22",
+  "tarkistus": {
+   "tila": "luonnos",
+   "kone": "2026-12-22"
+  }
+ }
+]
