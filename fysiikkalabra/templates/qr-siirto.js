@@ -4,7 +4,7 @@
    site only when the student presses a button. The core is siirto.js (flTransfer): the packet is the same progress file,
    so the scanned text goes through the same checks (validate, verify, plan) and the same preview and approval as a file.
 
-   Packet: the file's { created, scope, data } as JSON, deflated when the browser can (CompressionStream), then base64url.
+   Packet: the file's { schema, created, scope, data } as JSON, deflated when the browser can (CompressionStream), then base64url.
    One code carries one frame:  RL1.<pid>.<i>.<n>.<part>   pid = the first 8 hex of the sha-256 of the whole payload (also its
    checksum); i = 1…n; the part is at most PART characters, so that each code stays sparse enough for a phone to read.
    At most MAX_FRAMES codes; a bigger packet is not made (the student picks one course or the file). */
@@ -69,19 +69,22 @@
     row.append(showB, scanB);
     body.insertBefore(Object.assign(el('p', 'siirto-note', S('siirto_qr_note'))), status);
     const panel = el('div', 'siirto-qr'); panel.hidden = true; body.insertBefore(panel, status.nextSibling);
-    let stream = null, timer = 0;
-    const stopCam = () => { if (timer) { clearInterval(timer); timer = 0; } if (stream) { stream.getTracks().forEach((t) => t.stop()); stream = null; } };
+    // session: which press of a button the panel belongs to; a camera granted or a library loaded for an earlier one is dropped
+    let stream = null, timer = 0, session = 0;
+    const stopCam = () => { session++; if (timer) { clearInterval(timer); timer = 0; } if (stream) { stream.getTracks().forEach((t) => t.stop()); stream = null; } };
     const close = () => { stopCam(); panel.hidden = true; panel.replaceChildren(); };
     window.addEventListener('pagehide', stopCam);
 
     // ---- show: the codes one at a time, with Edellinen / Seuraava ----
     showB.addEventListener('click', async () => {
       if (ctx.busy()) return; close();
+      const mine = session;
       try {
         const scope = getScope(), data = X.collect(scope);
         if (!data) { say(S('siirto_empty'), 'no'); return; }
         await load('qrcode.js');
-        const fr = await frames({ created: new Date().toISOString(), scope: scope ? [...scope] : 'all', data });
+        const fr = await frames({ schema: X.SCHEMA, created: new Date().toISOString(), scope: scope ? [...scope] : 'all', data });
+        if (mine !== session) return;
         if (!fr) { say(S('siirto_qr_big'), 'no'); return; }
         say('');
         let i = 0;
@@ -110,10 +113,15 @@
       video.setAttribute('playsinline', ''); video.muted = true; video.setAttribute('aria-hidden', 'true');
       const stop = btn(S('siirto_qr_stop')); stop.addEventListener('click', close);
       panel.replaceChildren(info, video, prog, stop); panel.hidden = false; prog.setAttribute('aria-live', 'polite');
+      const mine = session;
+      let cam;
       try {
         await load('jsQR.js');
-        stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: { ideal: 'environment' } }, audio: false });
-      } catch (e) { close(); say(S(e && e.message === 'load' ? 'siirto_failed' : 'siirto_qr_denied'), 'no'); return; }
+        if (mine !== session) return;
+        cam = await navigator.mediaDevices.getUserMedia({ video: { facingMode: { ideal: 'environment' } }, audio: false });
+      } catch (e) { if (mine !== session) return; close(); say(S(e && e.message === 'load' ? 'siirto_failed' : 'siirto_qr_denied'), 'no'); return; }
+      if (mine !== session) { cam.getTracks().forEach((t) => t.stop()); return; }
+      stream = cam;
       video.srcObject = stream; try { await video.play(); } catch (e) { /* the frames still arrive */ }
       const cv = document.createElement('canvas'), c = cv.getContext('2d', { willReadFrequently: true });
       let pid = '', total = 0, got = {}, busyDecode = false;
@@ -125,7 +133,7 @@
           const obj = X.parse(await unpack(payload, X.MAX_BYTES));
           if (!X.is.obj(obj) || !X.is.obj(obj.data)) throw new Error('broken');
           const sha = await X.sha256(JSON.stringify(obj.data));
-          const text = JSON.stringify({ format: X.FORMAT, schema: X.SCHEMA, created: obj.created, scope: obj.scope, sha256: sha, data: obj.data });
+          const text = JSON.stringify({ format: X.FORMAT, schema: obj.schema, created: obj.created, scope: obj.scope, sha256: sha, data: obj.data });
           panel.hidden = true; panel.replaceChildren();
           await show(async () => text, S('siirto_qr_name'));
         } catch (e) { close(); say(S(e && e.message === 'big' ? 'siirto_big' : 'siirto_qr_bad'), 'no'); }
@@ -137,6 +145,7 @@
           const w = Math.min(720, video.videoWidth), h = Math.round(video.videoHeight * w / video.videoWidth);
           cv.width = w; cv.height = h; c.drawImage(video, 0, 0, w, h);
           const r = window.jsQR(c.getImageData(0, 0, w, h).data, w, h, { inversionAttempts: 'dontInvert' });
+          if (r && /^RL([2-9]|[1-9]\d+)\./.test(r.data)) { prog.textContent = S('siirto_newer'); return; }
           const f = r && parseFrame(r.data);
           if (!f) return;
           if (pid && (f.pid !== pid || f.n !== total)) { prog.textContent = S('siirto_qr_mismatch'); return; }

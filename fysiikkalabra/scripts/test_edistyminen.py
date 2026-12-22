@@ -316,6 +316,53 @@ with sync_playwright() as pw:
     expect("QR: a small packet that inflates beyond the limit is refused while reading", bomb == "big", bomb)
     expect("QR: a foreign or malformed code text is not a frame", a.evaluate("() => ['https://x.example/', 'RL1.zz.1.1.a', 'RL1.00000000.3.2.ab', 'RL1.00000000.1.99.ab', '{\"a\":1}'].map((t) => window.flQR.parseFrame(t)).every((x) => x === null)"))
 
+    # both devices hold something: nothing of either is lost; a damaged part changes nothing
+    d4 = cd.new_page(); d4.add_init_script("(" + FAKE_CAM + ")()"); d4.goto(BASE + "FY3.html")
+    seed(d4, {"ruukkilabra:fy3-4": {"done": ["tutki"], "of": 7}, "ruukkilabra:ratkaistu": {"fy3-4-L1-09": T4},
+              "ruukkilabra:itsearvio:fy3-4": {"v": 1, "items": {"tavoite-3": {"level": "c", "history": [["c", T4]]}}}}); d4.reload(); open_panel(d4)
+    d4.get_by_role("button", name="Skannaa QR-koodi").click(); d4.wait_for_selector(".siirto-qr video")
+    for u in [fr[0]] + fr:   # the first one twice
+        d4.evaluate("(u) => window.__show(u)", u); d4.wait_for_timeout(900)
+    d4.wait_for_selector(".siirto-preview:not([hidden])", timeout=20000); d4.get_by_role("button", name="Yhdistä").click(); d4.wait_for_load_state("load"); d4.wait_for_timeout(500)
+    got = dump(d4); items = json.loads(got["ruukkilabra:itsearvio:fy3-4"])["items"]
+    expect("QR merge into a used device: both devices' stages, tasks and self-assessments are there", set(json.loads(got["ruukkilabra:fy3-4"])["done"]) == {"herata", "ennusta", "tutki"} and "fy3-4-L1-09" in got["ruukkilabra:ratkaistu"] and set(items) == {"tavoite-1", "tavoite-2", "tavoite-3"}, got)
+
+    a.add_script_tag(url=BASE + "vendor/qr/qrcode.js")   # for a hand-made code
+    shot = "(t) => { const q = window.qrcode(0, 'M'); q.addData(t, 'Byte'); q.make(); return q.createDataURL(8, 32); }"
+    def scan_of(codes):
+        pg = cd.new_page(); pg.add_init_script("(" + FAKE_CAM + ")()"); pg.goto(BASE + "FY3.html"); pg.evaluate("localStorage.clear()"); pg.reload(); open_panel(pg)
+        pg.get_by_role("button", name="Skannaa QR-koodi").click(); pg.wait_for_selector(".siirto-qr video")
+        for t in codes:
+            pg.evaluate("(u) => window.__show(u)", a.evaluate(shot, t)); pg.wait_for_timeout(900)
+        return pg
+    parts = texts[0].split(".")
+    broken = ".".join([parts[0], parts[1], "1", "1", parts[4][:-4] + "AAAA"])
+    pg = scan_of([broken])
+    expect("QR: a damaged packet says so and changes nothing", "ei saatu edistymistietoja" in status(pg) and not any(k.startswith("ruukkilabra:fy") for k in dump(pg)) and pg.locator(".siirto-preview").is_hidden(), status(pg))
+    newer = a.evaluate("async () => (await window.flQR.frames({ schema: 2, created: new Date().toISOString(), scope: 'all', data: { stages: {} } }))")
+    pg = scan_of(newer)
+    expect("QR: a packet of a newer schema says it is from a newer version, nothing changed", "uudemmalla versiolla" in status(pg) and not any(k.startswith("ruukkilabra:fy") for k in dump(pg)), status(pg))
+    pg = scan_of(["RL2.00000000.1.1.abcd"])
+    expect("QR: a code of a newer frame format says it is from a newer version", "uudemmalla versiolla" in pg.locator(".siirto-qr-progress").text_content(), pg.locator(".siirto-qr-progress").text_content())
+    sent = a.evaluate("async (t) => JSON.parse(await window.flQR.unpack(t.split('.')[4], 1e6))", texts[0]) if len(fr) == 1 else None
+    if sent:
+        expect("QR: the packet holds only schema, created, scope and the progress data", set(sent) == {"schema", "created", "scope", "data"}, sorted(sent))
+
+    # the camera must be off whatever the student does while the permission question is open
+    SLOW_CAM = """() => { window.__streams = []; window.__grant = [];
+      navigator.mediaDevices.getUserMedia = () => new Promise((ok) => window.__grant.push(() => { const s = document.createElement('canvas').captureStream(1); window.__streams.push(s); ok(s); })); }"""
+    live = "() => window.__streams.flatMap((s) => s.getTracks()).filter((t) => t.readyState === 'live').length"
+    d5 = cd.new_page(); d5.add_init_script("(" + SLOW_CAM + ")()"); d5.goto(BASE + "FY3.html"); open_panel(d5)
+    scan = d5.get_by_role("button", name="Skannaa QR-koodi")
+    scan.click(); d5.wait_for_function("() => window.__grant.length === 1"); d5.get_by_role("button", name="Lopeta skannaus").click()
+    d5.evaluate("() => window.__grant[0]()"); d5.wait_for_timeout(300)
+    expect("QR: scanning stopped before the camera was allowed -> the camera is not left on", d5.evaluate(live) == 0, d5.evaluate(live))
+    scan.click(); d5.wait_for_function("() => window.__grant.length === 2"); scan.click(); d5.wait_for_function("() => window.__grant.length === 3")
+    d5.evaluate("() => { window.__grant[1](); window.__grant[2](); }"); d5.wait_for_timeout(300)
+    expect("QR: Skannaa pressed twice -> one camera", d5.evaluate(live) == 1, d5.evaluate(live))
+    d5.get_by_role("button", name="Lopeta skannaus").click()
+    expect("QR: and it goes off with Lopeta skannaus", d5.evaluate(live) == 0, d5.evaluate(live))
+
     # too much data: no dense code, the student is sent to the file
     big = {"v": 1, "done": {f"fy3-4-L1-{i:04d}-{hashlib.md5(str(i).encode()).hexdigest()[:10]}": f"2026-1{1 + i % 2}-{1 + i % 28:02d}T{i % 24:02d}:{(i * 7) % 60:02d}:{(i * 13) % 60:02d}.{(i * 37) % 1000:03d}Z" for i in range(1500)}, "log": []}
     seed(a, {"ruukkilabra:tehty": big}); a.reload(); open_panel(a); a.get_by_role("button", name="Siirrä QR-koodilla").click(); a.wait_for_timeout(1500)
