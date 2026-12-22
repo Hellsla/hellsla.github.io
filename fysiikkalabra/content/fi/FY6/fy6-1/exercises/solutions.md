@@ -133,7 +133,7 @@ Väite, jonka mukaan elektronit liikkuvat samaan suuntaan kuin sovittu virta, on
 
 Väite, jonka mukaan virta kuluu lampussa loppuun, on väärin, koska sama varaus palaa lampusta paristoon ja virta on lampun molemmin puolin yhtä suuri.
 
-Väite, jonka mukaan lamppu syttyy vasta elektronien saavuttua perille valon nopeudella, on väärin, koska johto on valmiiksi täynnä vapaita elektroneja, jotka liikkuvat kaikkialla yhtä aikaa, eivätkä ne kulje valon nopeudella.
+Väite, jonka mukaan lamppu syttyy vasta elektronien saavuttua perille valon nopeudella, on väärin, koska johto on valmiiksi täynnä vapaita elektroneja, jotka liikkuvat kaikkialla lähes samanaikaisesti, eivätkä ne kulje valon nopeudella.
 
 ## fy6-1-L1-07
 **Kysytty:** mitä tapahtuu piirissä, jossa kytkin on avoin

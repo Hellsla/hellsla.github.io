@@ -234,7 +234,7 @@ I &= \frac{P_1 + P_2 + P_3}{U} \\
 
 <!-- vaihe -->
 
-**Tulos.** Ryhmäjohdossa kulkee noin $20\,\text{A}$:n virta, kaksi merkitsevää numeroa kuten tehoissa. Se on suurempi kuin sulakkeen nimellisvirta $16\,\text{A}$, joten ryhmä on ylikuormitettu. Näin pieni ylivirta ei katkaise virtaa heti, mutta sulake laukeaa, jos kuormitus jatkuu riittävän kauan. Laitteita kannattaa käyttää vuorotellen.
+**Tulos.** Ryhmäjohdossa kulkee noin $20\,\text{A}$:n virta, kaksi merkitsevää numeroa kuten tehoissa. Se on suurempi kuin sulakkeen nimellisvirta $16\,\text{A}$, joten ryhmä on ylikuormitettu. Näin pieni ylivirta ei katkaise virtaa heti. Sulake voi toimia vasta pitkän ajan kuluttua tai ei lainkaan, joten ylikuormaa ei saa jättää päälle sulakkeen varaan. Laitteita kannattaa käyttää vuorotellen.
 
 <!-- vaihe -->
 

@@ -273,7 +273,7 @@
             {
               "key": "conclusion",
               "points": 1,
-              "detail": "The current $4.3\\,\\text{A}$ exceeds the $3.15\\,\\text{A}$ of the fuse and the permitted $4.0\\,\\text{A}$ of the cable, so the fuse will probably blow if the overcurrent continues and break the circuit; the operating time of the fuse is simplified, since a small overcurrent can last for a moment. The fuse is chosen to protect the weakest part, the cable, so its rated current is lower than the permitted current of the cable."
+              "detail": "The current $4.3\\,\\text{A}$ exceeds the $3.15\\,\\text{A}$ of the fuse and the permitted $4.0\\,\\text{A}$ of the cable, so the third lamp should not be connected. Such a small excess does not necessarily blow the fuse for a long time (the operating time depends on the type of the fuse). The fuse is chosen to protect the weakest part, the cable, so its rated current is lower than the permitted current of the cable."
             },
             {
               "key": "calculation",

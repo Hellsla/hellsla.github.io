@@ -273,7 +273,7 @@
             {
               "key": "conclusion",
               "points": 1,
-              "detail": "Virta $4{,}3\\,\\text{A}$ on suurempi kuin sulakkeen $3{,}15\\,\\text{A}$ ja kaapelin sallittu $4{,}0\\,\\text{A}$. Sulake todennäköisesti palaa, jos ylivirta jatkuu, ja katkaisee piirin. Sulakkeen toiminta-aika on tässä yksinkertaistettu, koska pieni ylivirta voi kestää hetken. Sulake valitaan suojaamaan piirin heikointa osaa eli kaapelia. Siksi sen nimellisvirta on pienempi kuin kaapelin sallittu virta."
+              "detail": "Virta $4{,}3\\,\\text{A}$ on suurempi kuin sulakkeen $3{,}15\\,\\text{A}$ ja kaapelin sallittu $4{,}0\\,\\text{A}$. Siksi kolmatta lamppua ei pidä kytkeä. Näin pieni ylitys ei välttämättä polta sulaketta pitkään aikaan. Toiminta-aika riippuu sulakkeen tyypistä. Sulake valitaan suojaamaan piirin heikointa osaa eli kaapelia. Siksi sen nimellisvirta on pienempi kuin kaapelin sallittu virta."
             },
             {
               "key": "calculation",

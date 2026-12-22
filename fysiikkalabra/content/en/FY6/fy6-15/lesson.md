@@ -232,7 +232,7 @@ I &= \frac{P_1 + P_2 + P_3}{U} \\
 
 <!-- vaihe -->
 
-**Result.** A current of about $20\,\text{A}$ flows in the circuit cable, two significant figures like the powers. It is larger than the rated current of the fuse, $16\,\text{A}$, so the circuit is overloaded. Such a small overcurrent does not cut off the current at once, but the fuse trips if the load continues long enough. It is worth using the devices in turn.
+**Result.** A current of about $20\,\text{A}$ flows in the circuit cable, two significant figures like the powers. It is larger than the rated current of the fuse, $16\,\text{A}$, so the circuit is overloaded. Such a small overcurrent does not cut off the current at once. The fuse may act only after a long time or not at all, so an overload must not be left on in the hope that the fuse will act. It is worth using the devices in turn.
 
 <!-- vaihe -->
 
