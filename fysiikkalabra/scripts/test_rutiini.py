@@ -191,6 +191,12 @@ try:
     t = withpic("pics/testi/pieni.png"); tab, _ = cbuild(t)
     expect("a variant's picture: the table carries path, width and height read from the file", tab["variantit"][1]["kuva"] == {"src": "pics/testi/pieni.png", "w": 96, "h": 64} and "kuva" not in tab["variantit"][0], tab["variantit"][1].get("kuva"))
     expect("a WebP's size is read from its header", R.image_info(ptmp / "testi" / "w.webp") == (40, 30), R.image_info(ptmp / "testi" / "w.webp"))
+    import rutiini_sivu as RS
+    png(ptmp / "testi" / "pieni.en.png", 90, 60)
+    d0 = {"src": "pics/testi/pieni.png", "w": 96, "h": 64}
+    expect("101.1a: the English page takes <name>.en.<ext> when it exists (its own size); other languages and other pictures keep the template's",
+           RS.lang_picture(d0, "en") == {"src": "pics/testi/pieni.en.png", "w": 90, "h": 60} and RS.lang_picture(d0, "fi") == d0 and RS.lang_picture(d0, "fi-easy") == d0
+           and RS.lang_picture({"src": "pics/testi/w.webp", "w": 40, "h": 30}, "en")["src"] == "pics/testi/w.webp")
     expect("a picture over 150 KB is refused", "KB" in (raises(lambda: cbuild(withpic("pics/testi/iso.png"))) or ""))
     expect("a truecolour PNG (more than 256 colours) is refused", "paletti" in (raises(lambda: cbuild(withpic("pics/testi/truecolor.png"))) or ""))
     expect("a GIF, a missing file, another course's folder and a path outside pics/ are refused",
