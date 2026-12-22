@@ -99,7 +99,7 @@ Because a photon has momentum, light exerts a force on a surface it strikes. A f
 ```latex
 F = \frac{P}{c}
 ```
-where $F$ is the force the light exerts on the surface ($\text{N}$), $P$ the power of the light striking the surface ($\text{W}$) and $c$ the speed of light. A photon reflects back from a mirror: its momentum changes from $p$ to $-p$, so the change is $2p$ and the force twice as large, $F = \tfrac{2P}{c}$. The force is small: a $1.0\,\text{W}$ laser beam pushes a black surface with a force of $\tfrac{1.0\,\text{W}}{2.998 \cdot 10^8\,\text{m/s}} \approx 3.3 \cdot 10^{-9}\,\text{N}$.
+where $F$ is the force the light exerts on the surface ($\text{N}$), $P$ the power of the light striking the surface ($\text{W}$) and $c$ the speed of light. When light falls perpendicularly on a mirror that reflects all of it, each photon goes straight back: its momentum changes from $p$ to $-p$, so the change is $2p$ and the force twice as large, $F = \tfrac{2P}{c}$. The force is small: a $1.0\,\text{W}$ laser beam pushes a black surface with a force of $\tfrac{1.0\,\text{W}}{2.998 \cdot 10^8\,\text{m/s}} \approx 3.3 \cdot 10^{-9}\,\text{N}$.
 
 ```pysahdy
 The wavelength of photon A is half the wavelength of photon B. Which has the greater momentum, and how many times greater?

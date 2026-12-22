@@ -250,7 +250,7 @@ $$
 
 **Sijoitus:** $m_\text{alku} - m_\text{loppu} = 3 \cdot 4{,}002603\,\text{u} - 12{,}000000\,\text{u} = 12{,}007809\,\text{u} - 12{,}000000\,\text{u} = 0{,}007809\,\text{u}$, joten $Q = 0{,}007809 \cdot 931{,}5\,\tfrac{\text{MeV}}{c^2} \cdot c^2 = 7{,}2741\,\text{MeV}$
 
-**Vastaus:** $7{,}27\,\text{MeV}$, kolme merkitsevää numeroa, koska muuntoluku $931{,}5\,\tfrac{\text{MeV}}{c^2}$ on pyöristetty arvo.
+**Vastaus:** $7{,}27\,\text{MeV}$, kolme merkitsevää numeroa riittää.
 
 **Järkevyys:** $Q > 0$, joten reaktio vapauttaa energiaa, kuten fuusiossa sidosenergiakäyrän huipun vasemmalla puolella pitää. Nukleonia kohti energiaa vapautuu $7{,}27\,\text{MeV} : 12 \approx 0{,}6\,\text{MeV}$, mikä vastaa käyrän nousua helium-4:n $7{,}07\,\text{MeV}$:stä hiili-12:n $7{,}68\,\text{MeV}$:iin.
 

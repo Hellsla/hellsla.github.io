@@ -101,7 +101,7 @@ Fotonilla on liikemäärä. Siksi valo kohdistaa voiman pintaan, johon se osuu. 
 ```latex
 F = \frac{P}{c}
 ```
-missä $F$ on valon pintaan kohdistama voima ($\text{N}$), $P$ pintaan osuvan valon teho ($\text{W}$) ja $c$ valon nopeus. Peilistä fotoni heijastuu takaisin. Sen liikemäärä muuttuu arvosta $p$ arvoon $-p$. Muutos on siis $2p$, ja voima on kaksinkertainen, $F = \tfrac{2P}{c}$. Voima on pieni. $1{,}0\,\text{W}$:n lasersäde työntää mustaa pintaa voimalla $\tfrac{1{,}0\,\text{W}}{2{,}998 \cdot 10^8\,\text{m/s}} \approx 3{,}3 \cdot 10^{-9}\,\text{N}$.
+missä $F$ on valon pintaan kohdistama voima ($\text{N}$), $P$ pintaan osuvan valon teho ($\text{W}$) ja $c$ valon nopeus. Ajatellaan, että valo osuu peiliin kohtisuoraan ja peili heijastaa kaiken valon. Silloin fotoni palaa suoraan takaisin. Sen liikemäärä muuttuu arvosta $p$ arvoon $-p$. Muutos on siis $2p$, ja voima on kaksinkertainen, $F = \tfrac{2P}{c}$. Voima on pieni. $1{,}0\,\text{W}$:n lasersäde työntää mustaa pintaa voimalla $\tfrac{1{,}0\,\text{W}}{2{,}998 \cdot 10^8\,\text{m/s}} \approx 3{,}3 \cdot 10^{-9}\,\text{N}$.
 
 ```pysahdy
 Fotonin A aallonpituus on puolet fotonin B aallonpituudesta. Kumman liikemäärä on suurempi? Kuinka monta kertaa suurempi?

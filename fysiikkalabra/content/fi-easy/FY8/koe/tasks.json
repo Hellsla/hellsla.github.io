@@ -790,7 +790,7 @@
      "id": "c",
      "kind": "calc",
      "points": 4,
-     "text": "Määritä kuvaajan avulla lyijyn vaimennuskerroin $\\mu$ ja puoliintumispaksuus. Vaimennuskerroin on heikennyslain $R = R_0 e^{-\\mu d}$ vakio (luku *Ionisoiva säteily ja elimistö*). Se kertoo, kuinka voimakkaasti lyijy vaimentaa säteilyä. Puoliintumispaksuus on lyijyn paksuus, joka puolittaa pulssinopeuden.",
+     "text": "Määritä kuvaajan avulla lyijyn vaimennuskerroin $\\mu$ ja puoliintumispaksuus. Vaimennuskerroin on heikennyslain $R = R_0 e^{-\\mu d}$ vakio, missä $R$ on nettopulssinopeus (luku *Ionisoiva säteily ja elimistö*). Se kertoo, kuinka voimakkaasti lyijy vaimentaa säteilyä. Puoliintumispaksuus on lyijyn paksuus, joka puolittaa pulssinopeuden.",
      "answer": [
       {
        "name": "mu",
