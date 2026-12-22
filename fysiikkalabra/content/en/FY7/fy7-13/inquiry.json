@@ -115,7 +115,7 @@
         "raot": "hila",
         "N": 300,
         "lambda": 650,
-        "L": 1.0
+        "L": 1
       },
       "locked": [
         "raot",
@@ -175,7 +175,7 @@
         "raot": "hila",
         "N": 600,
         "lambda": 450,
-        "L": 1.0
+        "L": 1
       },
       "locked": [
         "raot",
