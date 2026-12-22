@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 7994c9d306f415ae
+CONTENT-HASH: 1e8a038de4a67f68
 
 ## Blocking
 None.
@@ -14,3 +14,4 @@ Delta review of the rubric change (self-assessment ticks) in the Sovella set onl
 - All five tasks: tick points add up to each part's points (84 p); numbers were checked against the solutions.
 - Commit 7c942cdc: the new s1 a tick 1 covers both the energy and the wavelength method (559 and 629 nm agree with the level gaps), so the earlier MEANING finding is closed. The new s3 b tick 4 covers the ratio method (it gives d = 1,3 cm from 2 and 20 cm), and the naming sentences point to these ticks.
 - s3 d accepted-method sentence names only the calculation tick, which fits.
+- Commit acad6c87: s3 b tick 4 now says net count rates, which is right (the gross rates would give d of about 1,8 cm instead of 1,3 cm).
