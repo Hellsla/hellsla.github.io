@@ -55,7 +55,7 @@ def content_hash(pid, root=ROOT):
     return h.hexdigest()[:16]
 
 
-def review_dir(pid, root=ROOT): return folder(pid, SOURCE, root) / "review"
+def review_dir(pid, root=ROOT): return folder(pid, SOURCE, root)   # reviews.report() reads its review/ subfolder
 
 
 def status(pid):
