@@ -25,7 +25,7 @@ expect("every exam task (2-11) has a row", all(any(r["kerta"] == k["id"] and r["
 expect("rows exist for the audit tasks (2019 spring - 2026 autumn)", sum(1 for r in ROWS if r["kerta"] >= "2019") >= 160)
 expect("a draft row has no verified mark and a verified row has a topic and chapters", all((r["tarkistus"]["tila"] != "tarkistettu") or (r["aihe"] and r["luvut"]) for r in ROWS))
 expect("a proposed module is never a classification", not any(r.get("ehdotus") and r["luvut"] for r in ROWS))
-expect("verified rows are only the FY6 pilot rows decided in B 394: each has a topic and chapters, a second reader and a date; 67 of 224", sum(1 for r in ROWS if r["tarkistus"]["tila"] == "tarkistettu") == 67 and all(r["aihe"] and r["luvut"] and all(l.startswith("fy6-") for l in r["luvut"]) and r["tarkistus"].get("toinen") and r["tarkistus"].get("pvm") for r in ROWS if r["tarkistus"]["tila"] == "tarkistettu"))
+expect("verified rows are only the FY6 pilot rows decided in B 394: each has a topic and chapters, a second reader and a date; 67 rows", sum(1 for r in ROWS if r["tarkistus"]["tila"] == "tarkistettu") == 67 and all(r["aihe"] and r["luvut"] and all(l.startswith("fy6-") for l in r["luvut"]) and r["tarkistus"].get("toinen") and r["tarkistus"].get("pvm") for r in ROWS if r["tarkistus"]["tila"] == "tarkistettu"))
 expect("rows the teacher kept out stay drafts: the two fy6-12 candidates, the open second-reader differences and the A4 row", all(r["tarkistus"]["tila"] == "luonnos" for r in ROWS if r["id"] in ("2018-09-28-t8", "2020-03-26-t9", "2019-03-15-t9-9.2", "2020-09-29-t3-3.2", "2024-03-27-t6-6.2", "2020-03-26-t11-11.3", "2026-09-22-t6-6.2", "2021-03-26-t11-11.5")))
 expect("FY6 pilot: drafts carry a topic and chapters as proposals, 25 tasks split into sub-rows", sum(1 for r in ROWS if r["osa"] != "-") >= 74 and sum(1 for r in ROWS if r["aihe"] and r["luvut"]) >= 68)
 expect("no task has both a task-level row and sub-rows", all(not (any(x["osa"] == "-" for x in g) and len(g) > 1) for g in [[x for x in ROWS if x["kerta"] == r["kerta"] and x["tehtava"] == r["tehtava"]] for r in ROWS]))
@@ -43,7 +43,8 @@ def broken(label, want, mut):
     expect(f"check names: {label}", any(want in x for x in e), e[:3])
 
 
-def row(r): return next(x for x in r if x["osa"] == "-" and x["tarkistus"]["tila"] == "luonnos" and x["kerta"] >= "2019-03-16")
+# a whole-task draft of a 15 p. task: picked by what it is, not by its place in the file (rows get split into parts over time)
+def row(r): return next(x for x in r if x["osa"] == "-" and x["tarkistus"]["tila"] == "luonnos" and x["kerta"] >= "2019-03-16" and x["tehtava"] <= 8)
 broken("a wrong HTML link pattern", "HTML-linkin malli", lambda k, r: k[10].update(linkki="https://example.org/x"))
 broken("a link whose date differs from the id", "ei vastaa id", lambda k, r: k[10].update(linkki=k[11]["linkki"]))
 broken("a wrong PDF link", "PDF-linkin malli", lambda k, r: k[1].update(linkki="https://info.ylioppilastutkinto.fi/x.pdf"))
@@ -55,11 +56,11 @@ broken("a task number outside the exam", "ei ole kerran", lambda k, r: row(r).up
 broken("a wrong row id", "id pitäisi olla", lambda k, r: row(r).update(id="x"))
 broken("a duplicate id", "kahdesti", lambda k, r: r.append(copy.deepcopy(r[0])))
 broken("a link that is not the exam's anchor", "linkki ei ole", lambda k, r: row(r).update(linkki="https://example.org/"))
-broken("points that differ from the structure", "pisteet 20 ≠", lambda k, r: row(r).update(pisteet=20) if row(r)["tehtava"] <= 8 else row(r).update(pisteet=15))
+broken("points that differ from the structure", "pisteet 20 ≠", lambda k, r: row(r).update(pisteet=20))
 broken("an unknown chapter", "ei ole curriculum.json", lambda k, r: row(r).update(luvut=["fy99-1"]))
 broken("a state outside the three", "tarkistus.tila", lambda k, r: row(r).update(tarkistus={"tila": "valmis"}))
 broken("an unknown field", "tuntematon kenttä", lambda k, r: row(r).update(vastaus="x"))
-broken("a task with no row", "puuttuu rivi", lambda k, r: r.remove(r[5]))
+broken("a task with no row", "puuttuu rivi", lambda k, r: r.remove(row(r)))
 broken("a topic that is a question", "kysymys", lambda k, r: row(r).update(aihe="Mikä on kiihtyvyys?"))
 broken("a topic with a number", "numero", lambda k, r: row(r).update(aihe="liike kolmella eri tavalla 12"))
 broken("a topic that is too long", "yli 12 sanaa", lambda k, r: row(r).update(aihe=" ".join(["sana"] * 13)))
@@ -67,7 +68,7 @@ broken("an old curriculum row without its difference", "ero", lambda k, r: row(r
 broken("a verified row without topic, chapter and second reader", "tarkistettu rivi", lambda k, r: row(r).update(tarkistus={"tila": "tarkistettu"}))
 broken("the made-up example", "kuvitteellinen", lambda k, r: r.append({"id": "KUVITTEELLINEN-esim", "kerta": "KUVITTEELLINEN"}))
 broken("a part without its siblings' points", "osien pisteet", lambda k, r: (r.__setitem__(slice(0, 1), [dict(copy.deepcopy(r[0]), id=r[0]["kerta"] + "-t2-a", osa="a", pisteet=5), dict(copy.deepcopy(r[0]), id=r[0]["kerta"] + "-t2-b", osa="b", pisteet=5)])))
-broken("a part next to a whole-task row", "osa=-", lambda k, r: r.append(dict(copy.deepcopy(r[0]), id=r[0]["kerta"] + "-t2-a", osa="a")))
+broken("a part next to a whole-task row", "osa=-", lambda k, r: r.append(dict(copy.deepcopy(row(r)), id=row(r)["id"] + "-a", osa="a")))
 
 # ---- part 3: the online check against a fake site -------------------------------------------------------------------------
 def site():
