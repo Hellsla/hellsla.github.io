@@ -1,16 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 9676e5e6f36ccd28
+CONTENT-HASH: b32661c1b1cb74aa
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] tarkista task 4 — "Add one sentence to your notes" sits directly above the answer box of the main task, so a student may not know whether to write it there — e.g. "Write one more sentence in your own notes (not in the box below)".
+- none
 
 ## Checked
-- Delta against origin/main: reflection paragraph in task 4 only.
-- Captures opened (stamp matches the hash): all stage-tarkista 390 captures; stage-tarkista-1280-2 (changed task).
-- No clipping or overflow; bold, italics and maths render; placement and English are sound.
+- Delta review only: git diff f811d9ee HEAD (correction pass); unchanged content not re-judged.
+- Capture: stage-selita-390-2 (Coulomb-barrier figure; its turning point near 14 fm agrees with the new model text).
+- Paragraph crops at 390: tunnelling history, "keeps its energy".
+- Source only (behind answer gates or boxes): model answer, match feedback, teacher note, source title.
+- Preview page at 390 px: no KaTeX errors, no horizontal overflow.
 
 ## Scores
-illustrations 4 (not re-judged) · typography 5 · English 4 · accessibility 4
+illustrations 4 · typography 5 · English 4 · accessibility 4

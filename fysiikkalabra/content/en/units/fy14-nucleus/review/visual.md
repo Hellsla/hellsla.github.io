@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 569a9c00e37c2682
+CONTENT-HASH: 4733e9ad29352460
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] tarkista task 4 — "Add one sentence to your notes" sits directly above the answer box of the main task, so a student may not know whether to write it there — e.g. "Write one more sentence in your own notes (not in the box below)".
+- none
 
 ## Checked
-- Delta against origin/main: reflection paragraph in task 4 only.
-- Captures opened (stamp matches the hash): all stage-tarkista 390 captures; stage-tarkista-1280-2 (changed task).
-- No clipping or overflow; bold, italics and maths render; placement and English are sound.
+- Delta review only: git diff f811d9ee HEAD (correction pass); unchanged content not re-judged.
+- Captures: stage-selita-390-1 (diameter sentence), fx-1-390-2 (Isotope Builder data note).
+- Own 390 px captures of the Builder: potassium-40 two-mode decay status, the task 6 feedback after Check; status texts read for H-3, C-14, Be-8, Li-11, Fe-53, 2 protons and 0 neutrons.
+- Preview page at 390 px: no KaTeX errors, no horizontal overflow.
 
 ## Scores
 illustrations 4 (not re-judged) · typography 5 · English 4 · accessibility 4

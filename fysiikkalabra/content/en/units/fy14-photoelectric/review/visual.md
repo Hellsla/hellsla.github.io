@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 63e1f9a180017144
+CONTENT-HASH: 48e31ba72eda390a
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] tarkista task 4 — "Add one sentence to your notes" sits directly above the answer box of the main task, so a student may not know whether to write it there — e.g. "Write one more sentence in your own notes (not in the box below)".
-- [Minor] tarkista task 4 — "in the last session" uses "session" where the text otherwise says "chapter"; the added paragraph is also longer than the task itself — "in the last chapter".
+- none
 
 ## Checked
-- Delta against origin/main: reflection paragraph in task 4 only.
-- Captures opened (stamp matches the hash): all stage-tarkista 390 captures; stage-tarkista-1280-2 (changed task).
-- No clipping or overflow; bold, italics and maths render; placement and English are sound.
+- Delta review only: git diff f811d9ee HEAD (correction pass); unchanged content not re-judged.
+- Paragraph crop at 390: electronvolt paragraph with the range 1.7–3.3 eV.
+- Source only: the same range in the hidden worked-example check.
+- Preview page at 390 px: no KaTeX errors, no horizontal overflow.
 
 ## Scores
 illustrations 4 (not re-judged) · typography 5 · English 4 · accessibility 4
