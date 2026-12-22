@@ -364,7 +364,7 @@
    "stage": "tarkista",
    "type": "explain",
    "title": "4. Argue: which design?",
-   "prompt": "The chapter asks: *Which reactor design has the best chance of making fusion work?* Choose the tokamak or the stellarator. Write four or five sentences: give your choice, one advantage, one drawback, and one measured result that supports it, with its year. Separate the result from what is only planned.\n\n**Why is fusion still so difficult?** Add one sentence to your notes: take the drawback from your answer. Why does it matter for a power plant?",
+   "prompt": "The chapter asks: *Which reactor design has the best chance of making fusion work?* Choose the tokamak or the stellarator. Write four or five sentences: give your choice, one advantage, one drawback, and one measured result that supports it, with its year. Separate the result from what is only planned.\n\n**Why is fusion still so difficult?** Add one sentence to your notebook: take the drawback from your answer. Why does it matter for a power plant?",
    "model": "I think the tokamak has the best chance, because tokamaks have reached the best plasma conditions so far and ITER is being built as a tokamak. One advantage of the tokamak is that its coils are flat and fairly simple. On the other hand, its large plasma current can collapse in a disruption, and steady operation needs non-inductive current drive. So far, the tokamak WEST has shown a plasma of $1337\\ \\text{s}$ in 2025, driven without induction, but ITER's long burning plasmas are only a plan for 2039 and later. To be sure, I would want to see a tokamak run steadily without disruptions for hours.",
    "criteria": [
     "The answer chooses one design and gives a reason.",
