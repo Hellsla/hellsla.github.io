@@ -9,10 +9,10 @@ Vain ehdotus: yhtään sivua, skriptiä tai tekstiä ei ole muutettu.
 |---|---|---|
 | Nykyiset kirjalinkit (20) | 0 | 20 (14 Finna, 6 verkkoraja) |
 | Nykyiset podcast- ja videolinkit (47) | 47 | 0 |
-| Uudet YouTube-linkit | 8 | 1 ehdokas (en 5: avautuu, mutta vastaavuus epävarma) |
+| Uudet YouTube-linkit | 7 | 2 ehdokasta (en 5 ja en 10: avautuvat, mutta vastaavuus epävarma) |
 | Uudet Finna-teoslinkit | 0 | 3 (kirjoille 4, 5 ja 19 ei löytynyt) |
 
-1. **YouTube:** vaihdetaanko kahdeksan englanninkielisen kohteen linkki YouTubeen? *Suositus: kyllä.* Muutos on silloin vain
+1. **YouTube:** vaihdetaanko seitsemän englanninkielisen kohteen linkki YouTubeen? *Suositus: kyllä.* Muutos on silloin vain
    `content/en/podcastit.json`-tiedostossa. Jos sekä nykyinen että YouTube-linkki halutaan näkyviin, tarvitaan jaettu PR
    (`media_tips.py`). En tarkistanut, toistuvatko nykyiset PBS-sivut tai YouTube-videot Suomessa.
 2. **NASA Sciencen video (en 5):** *Suositus: pidä nykyinen*, koska otsikko ei täsmää.
@@ -103,7 +103,7 @@ Ylen YouTube-kanavalta löytyi Kosmos-sarjasta vain eri jakso (”Tulostetaan Li
 | en 7 | Inside a Black Hole | <https://www.nasa.gov/podcasts/curious-universe/inside-a-black-hole/> | ei muutosta (virallista vastinetta ei löytynyt) |
 | en 8 | Webb Space Telescope: Into the Unknown | <https://www.nasa.gov/podcasts/curious-universe/webb-space-telescope-into-the-unknown/> | ei muutosta (virallista vastinetta ei löytynyt) |
 | en 9 | Decoding the Universe: Cosmos | <https://www.pbs.org/video/decoding-the-universe-cosmos-pqnkre/> | <https://www.youtube.com/watch?v=5BNPeFHU7QQ> (NOVA PBS Official (@novapbs)) |
-| en 10 | How Much Information Is in the Universe? | <https://www.pbs.org/video/how-much-information-is-in-the-universe-mit8rr/> | <https://www.youtube.com/watch?v=XxVlGAFX7vA> (PBS Space Time) |
+| en 10 | How Much Information Is in the Universe? | <https://www.pbs.org/video/how-much-information-is-in-the-universe-mit8rr/> | vain ehdokas, eri kesto (YouTube 16:12, PBS 9:28): <https://www.youtube.com/watch?v=XxVlGAFX7vA> |
 | en 11 | Are We Facing Electrical Gridlock? | <https://www.sciencefriday.com/segments/are-we-facing-electrical-gridlock/> | ei muutosta (virallista vastinetta ei löytynyt) |
 | en 12 | New Fusion Reactor Doubles Energy Record From Fusing Atoms | <https://www.sciencefriday.com/segments/fusion-energy-breakthrough/> | ei muutosta (virallista vastinetta ei löytynyt) |
 | en 13 | The Physics That Makes Swing-Top Bottles 'Pop' | <https://www.sciencefriday.com/segments/physics-bottles-pop/> | ei muutosta (virallista vastinetta ei löytynyt) |
