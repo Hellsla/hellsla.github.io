@@ -10,7 +10,8 @@ one is the same work as updating another.
                                    a planned unit also has "front": {"icon", "title", "text"}: its greyed row on the
                                    front page (the icon is a code of module_icons.ICONS). The rest of the file is the
                                    unit's own content. Ahjo, Kilparobotiikka and LUMA-tutor have a page module
-                                   each (ahjo.py, kilparobo.py, lumatutor.py) for what only they have. A unit
+                                   each (ahjo.py, kilparobo.py, lumatutor.py) for what only they have; Ahjo's and
+                                   LUMA-tutor's compose their pages as lists of blocks (lohko, draw). A unit
                                    without one is written as "pages" (below) and needs no code; a planned unit
                                    has neither.
   jaksot/<id>/lessons/lesson-NN.json  optional (work queue 71.10a): one page object per file, the same as an entry of
@@ -399,13 +400,49 @@ def block(d, kind):
     return found[0][1] if found else None
 
 
-def _ul(items, cls=""):
-    return f'<ul{f" class={chr(34)}{cls}{chr(34)}" if cls else ""}>' + "".join(f"<li>{esc(x)}</li>" for x in items) + "</ul>"
+def _ul(items, cls="", text=esc):
+    return f'<ul{f" class={chr(34)}{cls}{chr(34)}" if cls else ""}>' + "".join(f"<li>{text(x)}</li>" for x in items) + "</ul>"
 
 
-def _sec(id_, title, inner, lead="", cls="", attrs=""):
-    return (f'<section class="ahjo-sec kr-sec{" " + cls if cls else ""}" id="{id_}"{attrs} aria-labelledby="h-{id_}"><h2 id="h-{id_}">{esc(title)}</h2>'
-            + (f'<p class="ahjo-sec-lead">{esc(lead)}</p>' if lead else "") + inner + '</section>')
+def _sec(id_, title, inner, lead="", cls="", attrs="", base="ahjo-sec kr-sec", text=esc):
+    return (f'<section class="{base}{" " + cls if cls else ""}" id="{id_}"{attrs} aria-labelledby="h-{id_}"><h2 id="h-{id_}">{esc(title)}</h2>'
+            + (f'<p class="ahjo-sec-lead">{text(lead)}</p>' if lead else "") + inner + '</section>')
+
+
+def _nav(cls, label, items, current, here="page"):
+    """A unit's menu: [(href, title)], the entry of `current` marked aria-current="`here`"."""
+    return (f'<nav class="{cls}" aria-label="{esc(label)}"><ul>'
+            + "".join(f'<li><a href="{h}"{" aria-current=" + chr(34) + here + chr(34) if h == current else ""}>{esc(t)}</a></li>' for h, t in items)
+            + '</ul></nav>')
+
+
+# --- blocks a page module composes (work queue 14): Ahjo's and LUMA-tutor's pages are lists of blocks built from their
+# data; the block types are registered by the library's files lohkot_ahjo.py and lohkot_lumatutor.py, and the shared ones
+# are here. A block is {"type": <registered type>, ...its values}; draw() joins them.
+LIB = {}
+
+
+def lohko(kind):
+    def register(fn):
+        assert kind not in LIB and kind not in BLOCKS, kind
+        LIB[kind] = fn
+        return fn
+    return register
+
+
+def draw(blocks):
+    """The HTML of a list of composed blocks, in order; None and "" blocks are left out."""
+    return "".join(LIB[b["type"]](b) for b in blocks if b)
+
+
+@lohko("osio")
+def _composed_section(b):
+    """A section of a composed page: its title, lead and the blocks in it."""
+    return _sec(b["id"], b["title"], draw(b["inner"]), b.get("lead", ""), b.get("cls", ""), text=b.get("text", esc))
+
+
+@lohko("skripti")
+def _script_block(b): return f'<script src="{b["src"]}"></script>'
 
 
 def _ext(u, l):
@@ -870,9 +907,7 @@ def menu(d, current):
     here = "page"
     if lesson_number(current) is not None: current, here = track_file(d), "true"   # on a lesson page the Flight Plan is the page it belongs to
     label = d.get("ui", {}).get("nav_label") or d.get("_course_title") or d.get("title", "")
-    return (f'<nav class="ahjo-nav kr-nav" aria-label="{esc(label)}"><ul>'
-            + "".join(f'<li><a href="{h}"{" aria-current=" + chr(34) + here + chr(34) if h == current else ""}>{esc(t)}</a></li>' for h, t in items)
-            + '</ul></nav>')
+    return _nav("ahjo-nav kr-nav", label, items, current, here)
 
 
 STAGE_MIN, STAGE_MAX = 2, 7
