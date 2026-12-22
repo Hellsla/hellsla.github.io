@@ -41,7 +41,7 @@ new p5((p) => {
     const l1 = p.createElement('label').parent(controls);
     lSel = p.createSpan(__('taivaankappale')).parent(l1);
     sel = p.createSelect().parent(l1);
-    BODIES.forEach(([name]) => sel.option(name));
+    BODIES.forEach(([name]) => sel.option(__v(name), name));
     sel.selected('Maa');
     const l2 = p.createElement('label').parent(controls);
     lM = p.createSpan('').parent(l2);

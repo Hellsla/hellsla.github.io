@@ -39,7 +39,7 @@ new p5((p) => {
     p.createCanvas(600, 400).parent('sim-root');
     // controls right under the canvas with Sekoita first, so canvas + button fit on one phone screen; the long readout follows
     const controls = p.createDiv('').parent('sim-root').class('controls');
-    p.createButton(__('sekoita')).parent(controls).mousePressed(() => { tAnim = 0; running = true; key = inputKey(); });
+    p.createButton(__('sekoita')).parent(controls).elt.addEventListener('click', () => { tAnim = 0; running = true; key = inputKey(); });
     [sMW, lMW] = slider(controls, 0.10, 0.50, 0.30, 0.01);    // veden massa (kg)
     [sTW, lTW] = slider(controls, 0, 80, 20, 0.5);            // veden alkulämpötila (°C)
     [sMI, lMI] = slider(controls, 0.05, 0.50, 0.10, 0.01);    // jään massa (kg)
