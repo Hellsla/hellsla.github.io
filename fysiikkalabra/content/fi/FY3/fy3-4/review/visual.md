@@ -1,17 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 1c5d9ee7f99c8ebf
+CONTENT-HASH: 91b63e01183b460b
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] extra-0m-1000 (1280) — with the gauge at the surface the h bracket collapses to a lone tick right of the tank, and the surface line is broken by the gauge; it is correct for h = 0 but a little unexplained — optional: draw nothing for the bracket at h = 0.
-- [Minor] extra-20m-1240 — the gauge at 20 m overlaps the floor line and its shadow overlaps the base plate; it reads as "on the floor", which is intended — optional: nudge the shadow.
+- [Minor] inquiry.json exp-3 intro — "Jokaisen tiedoston paineen epävarmuus" reads as if each file had one pressure — write "Tiedoston jokaisen paineen epävarmuus on $\pm 2\,\text{kPa}$."
+- [Minor] exp-3 model, 390 px — $\Delta\rho = \tfrac{1251-1227}{2}$ renders as a very small inline fraction — write it with a colon: $\Delta\rho = (1251 - 1227)\,\text{kg/m}^3 : 2 = 12\,\text{kg/m}^3$.
+- [Minor] exp-3 model — "$\rho = \dfrac{m}{g}$ eli noin $1240$" skips the substitution and the kPa to Pa conversion — show $12\,165\,\text{Pa/m} : 9{,}81\,\text{m/s}^2 \approx 1240\,\text{kg/m}^3$.
+- [Minor] exp-3 model — for science: the slope is named $m$, which the chapter otherwise associates with mass ($\rho = m/V$) — consider $k$.
 
 ## Checked
-- Delta: only sim.js drawing code changed. Opened sim-390, sim-1280 (initial state, 10 m in water).
-- Opened extra-20m-1240 at 390 and 1280, extra-3m-720-ylipaine at 390 and 1280, extra-0m-1000 at 390 and 1280 (the 360 px versions were not opened; the 390 captures show no clipping).
-- In all states the LaTeX labels render, the units are upright with a thin space, and the axes carry quantity and unit (p (kPa), h (m)). The force arrows are red, the data point is a marker distinct from the line, and the dashed p0 and read-off lines are clear. In the ylipaine chart the axis is relabelled "ylipaine ρgh" and starts at 0. Readout, sliders and controls are unchanged and not clipped.
+- Delta: the new optional experiment exp-3 (inquiry.json).
+- exp-exp-3-390-1, -390-2 (initial state, locked density, table, buttons).
+- stage-tutki-390-1, -390-2 and lab-1280 (card placement in Lisää tutkittavaa; layout survives).
+- Own captures of exp-3 with the model answer and self-assessment forced open, 390 and 1280 px: LaTeX renders, decimal commas and units correct, no clipping (the stage bar over the prompt is a capture artefact).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 4 · accessibility 5
