@@ -293,7 +293,7 @@
       case 'battery': return el.hidden ? ['E = \\text{?}', 'R_\\text{s} = \\text{?}'] : [`${num(el.E, 1)}\\,\\text{V}`].concat(el.Rs > 0 ? [`R_\\text{s} = ${num(el.Rs, 1)}\\,\\Omega`] : []);
       case 'resistor': return [el.hidden ? 'R = \\text{?}' : `${el.R}\\,\\Omega`];
       case 'rheostat': return [ohms(el)];
-      case 'lamp': return el.real ? [`${num(el.Un, 1)}\\,\\text{V};\\ ${eng(el.Un / el.R, 'A')}`] : [`${el.R}\\,\\Omega`];
+      case 'lamp': return el.real ? [`${num(el.Un, 1)}\\,\\text{V}`, eng(el.Un / el.R, 'A')] : [`${el.R}\\,\\Omega`];
       default: return null;
     }
   }
@@ -1140,10 +1140,10 @@
     } else if (name === 'p_measure') {
       P('battery', 'v', 0, 0); frame(); P('switch', 'h', 1, 0, { closed: true }); W(['h', 2, 0]); P('lamp', 'v', 3, 0); P('ammeter', 'h', 1, 2, { flip: true });
       V(1, 0, [3, 0], [3, 1]);
-    } else if (name === 'p_load') {
+    } else if (name === 'p_load') {   // three rows tall: the voltmeter's leads stand clear of each other and of the ammeter
       const b = P('battery', 'v', 0, 0); hide(b);
-      frame(); P('ammeter', 'h', 1, 0); W(['h', 2, 0], ['h', 1, 2]); P('rheostat', 'v', 3, 0, { R: 20, Rmax: 100 });
-      V(1, 1, [1, 0], [1, 2]);   // (the battery's two sides, clear of its label)
+      W(['v', 0, 1], ['v', 0, 2], ['h', 0, 0], ['h', 1, 0], ['h', 0, 3], ['h', 1, 3], ['h', 2, 3], ['v', 3, 1], ['v', 3, 2]); P('ammeter', 'h', 2, 0); P('rheostat', 'v', 3, 0, { R: 20, Rmax: 100 });
+      V(1, 1, [1, 0], [1, 3]);   // (the battery's two sides, clear of its label)
     }
   }
 
