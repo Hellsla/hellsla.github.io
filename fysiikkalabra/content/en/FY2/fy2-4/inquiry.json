@@ -407,7 +407,7 @@
         },
         {
           "text": "About $50\\,\\%$, because the wires and the heater get warm and some of the energy is wasted.",
-          "feedback": "Not quite. The job of a heater is to produce heat, so the warming of the heater and its wires is useful, not a loss: in practice all the electrical energy taken ends up in the room. The efficiency is almost $100\\,\\%$."
+          "feedback": "Not quite. The job of a heater is to produce heat, so the warming of the heater and of the wires inside the room is useful, not a loss: in practice all the electrical energy taken ends up in the room. The efficiency is almost $100\\,\\%$."
         },
         {
           "text": "Over $100\\,\\%$, because more heat is produced than electricity is used.",

@@ -175,7 +175,7 @@
         "prompt": "Mitä taulukko osoittaa half-pipessä ilman kitkaa?",
         "choices": [
           {
-            "text": "$E_\\text{p}$ pienenee ja $E_\\text{k}$ kasvaa yhtä paljon, joten summa pysyy samana.",
+            "text": "Kun $E_\\text{p}$ pienenee, $E_\\text{k}$ kasvaa yhtä paljon. Toisinpäin käy samoin. Siksi summa pysyy samana.",
             "feedback": "Oikein. Joka rivillä summa $E_\\text{p} + E_\\text{k} + E_\\text{lämpö}$ on $981\\,\\text{J}$. Energia vaihtaa vain muotoa potentiaalienergian ja liike-energian välillä. Lämpöenergiaa ei synny.",
             "correct": true
           },

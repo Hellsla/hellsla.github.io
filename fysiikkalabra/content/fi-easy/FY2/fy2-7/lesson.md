@@ -28,7 +28,7 @@ Energiaa tuotetaan usein kaukana siitä, missä sitä käytetään. Voimalaitos 
 
 ### Miksi pitkä matka siirretään korkealla jännitteellä
 
-Saman tehon voi siirtää kahdella tavalla. Voi käyttää pientä jännitettä ja suurta sähkövirtaa. Voi myös käyttää suurta jännitettä ja pientä sähkövirtaa. Mitä suurempi virta johtimessa kulkee, sitä enemmän johdin lämpenee. Lämmitykseen menevä energia on häviötä. Siksi pitkä matka siirretään suurella jännitteellä. Silloin virta ja häviö jäävät pieniksi. Jännitteen, virran ja häviön tarkka yhteys kuuluu myöhempiin sähkökursseihin.
+Sähkövirta kertoo, kuinka paljon sähkövarausta kulkee johtimessa sekunnissa. Sen yksikkö on ampeeri ($\text{A}$). Jännite kertoo, kuinka paljon energiaa kukin varausmäärä kuljettaa mukanaan. Sen yksikkö on voltti ($\text{V}$). Siirtyvä teho riippuu molemmista. Mitä enemmän energiaa kukin varaus kuljettaa, sitä vähemmän varausta tarvitsee kulkea. Saman tehon voi siirtää kahdella tavalla. Voi käyttää pientä jännitettä ja suurta sähkövirtaa. Voi myös käyttää suurta jännitettä ja pientä sähkövirtaa. Mitä suurempi virta johtimessa kulkee, sitä enemmän johdin lämpenee. Lämmitykseen menevä energia on häviötä. Siksi pitkä matka siirretään suurella jännitteellä. Silloin virta ja häviö jäävät pieniksi. Jännitteen, virran ja häviön tarkka yhteys kuuluu myöhempiin sähkökursseihin.
 
 Muuntaja nostaa jännitteen voimalaitoksella. Se laskee jännitteen takaisin käyttäjän lähellä. Hyvässä muuntajassa häviö on hyvin pieni.
 

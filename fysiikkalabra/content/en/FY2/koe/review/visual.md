@@ -1,23 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 05b279ee6a53ec00
+CONTENT-HASH: d75de9bbe0ea70cc
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] solutions.md fy2-k4 bar chart — the axis title `$\text{month}$` box runs x 522–592, so it sits 8 px from the figure edge (house margin 12 px; the Finnish `kk` box is 33 px wide) — shorten the box width to about 62.
-- [Minor] tasks.json fy2-k7 text — "his muscles" and "the cyclist ... his food" assume a male cyclist; the Finnish text is neutral — write "the muscles" / "the cyclist's food".
-- [Minor] tasks.json fy2-k2 text — "$12$ cents per kilowatt-hour" is a quantity with unit written half in words; consider "$12\,\text{c/kWh}$", as the solution does.
-- [Minor] bar chart colour — the bars are velocity-blue `#1971c2`. This is the same as the approved Finnish figure, so it is not a translation matter. For science: none.
+(none new)
 
 ## Checked
-- Delta 88.4b (B 535): `git diff origin/main` shows only fy2-k6 part d "varies strongly during the day" (solutions.md) and fy2-k5 b rubric "Part of the heat escapes" (tasks.json); numbers, LaTeX units and formatting untouched; no other mention (hourly, small part) or figure contradicts them; `practice.py check FY2/koe` OK. No screenshots.
-- No screenshots (the tool only captures Finnish). Judged the translation from the source files, the Finnish preview and the figure source (the SVG's geometry in `solutions.md`).
-- Figure fy2-k4-bars: bar heights match the table at 0.3 px/kWh, ticks and axes follow the graph rules, every label is LaTeX, and the aria-label is translated through figures.json.
-- Numbers and formulas compared with the Finnish text, token by token: they match except for decimal punctuation (decimal point in English, as it should be).
-- Units: `\,\text{}` throughout, `\cdot` only, no ×/÷, no plain quantities except the one in the Polish list.
-- The headings "Yleisiä virheitä" and "Hyväksytään myös" are left in Finnish, as in the FY1 English reference (they are structural keys).
-- Language: fluent, consistent terms (efficiency, heating value, base load, regulating power), one instructional voice.
+- Delta review only (round 1), not a full review: the one changed line is k1 j option 1, "through almost freely" -> "largely pass through".
+- No English captures exist (the tool captures Finnish only): the English text was judged from source (tasks.json line 169, solutions.md line 31); its rendered layout was not seen.
+- Opened, Finnish captures of the same component: content/fi/FY2/koe/review/shots/contact-1.png, FY2-koe-page-390-4.png, -390-5.png, -390-7.png. The option wraps cleanly; the English string is shorter than the Finnish one.
+- "Greenhouse gases let the Sun's radiation largely pass through, but slow down ..." is correct, fluent English. The justification's "visible light ... almost freely" concerns visible light only and does not contradict it.
+- No figure or maths changed; the rest of the exam and earlier Polish items were not rechecked.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4

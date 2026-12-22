@@ -185,7 +185,7 @@ E_\text{lämpö} &= E_\text{p} - E_\text{k} \\
 
 <!-- vaihe -->
 
-**Järkevyys.** Lämpöenergia on positiivinen ja pienempi kuin alkuenergia $840\,\text{J}$, kuten kitkan kohdalla pitääkin. Energia on tallessa: $720\,\text{J} + 120\,\text{J} = 840\,\text{J} = E_\text{alussa}$. Lämpöenergiaksi muuttui alle viidesosa alkuenergiasta. Se on uskottava määrä sileässä half-pipessä.
+**Järkevyys.** Lämpöenergia on positiivinen ja pienempi kuin alkuenergia $840\,\text{J}$, kuten kitkan kohdalla pitääkin. Energia on tallessa: $720\,\text{J} + 120\,\text{J} = 840\,\text{J} = E_\text{alussa}$. Lämpöenergiaksi muuttui alle viidesosa alkuenergiasta. Se on uskottava määrä half-pipessä, jossa kitka on pieni.
 
 ## Yleinen virhekäsitys
 Energia ei katoa eikä kulu loppuun. Pallo pysähtyy tai laite kuluttaa energiaa. Silloin energia on muuttunut toiseen muotoon, yleensä lämpöenergiaksi, joka on siirtynyt lämpönä ympäristöön. Toinen virhe on laskea vain mekaaninen energia. Kitkallisessa liikkeessä $E_\text{p} + E_\text{k}$ pienenee. Kokonaisenergia pysyy silti samana, kun lämpöenergia otetaan mukaan. Kitka ei luo energiaa. Se muuttaa energiaa muodosta toiseen.
