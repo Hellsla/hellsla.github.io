@@ -602,6 +602,33 @@
     "palautus_open_failed": "Työtä ei voitu avata, koska selain ei salli tallentamista. Mitään ei muutettu."
   },
   "sims": {
+    "jaahtyminen": {
+      "tauko": "Tauko",
+      "jatka": "Jatka",
+      "alusta": "Alusta",
+      "nopeus": "Nopeus",
+      "hidas": "hidas",
+      "normaali": "normaali",
+      "nopea": "nopea",
+      "alku": "Lämpötila alussa {{v}}",
+      "ymp": "Ympäristön lämpötila {{v}}",
+      "tau": "Aikavakio {{v}}",
+      "lukema": "Mitattu lämpötila {{v}}",
+      "epavarmuus": "Ympäristön lämpötilan epävarmuus",
+      "kuvaaja": "Kuvaaja",
+      "k_lampotila": "lämpötila",
+      "k_ln": "lämpötilaeron logaritmi",
+      "ymp_ala": "ymp",
+      "lukemat": "{{t}} · {{T}}",
+      "luettu": "Lämpötila on {{Tm}} hetkellä {{t}}.",
+      "vali": "Jos {{Ta}} ja muut arvot ovat tarkkoja, lämpötila {{Tm}} saavutetaan mallin mukaan aikavälillä {{lo}} – {{hi}}.",
+      "vahintaan": "Jos {{Ta}} ja muut arvot ovat tarkkoja, lämpötila {{Tm}} saavutetaan mallin mukaan aikaisintaan hetkellä {{lo}}. Viimeistä mahdollista hetkeä ei ole.",
+      "ei_koskaan": "Vesi ei jäähdy lämpötilaan {{Tm}}.",
+      "yli": "Mitattu lämpötila on suurempi kuin lämpötila alussa.",
+      "ei_keskella": "Jos {{Ta}}, vesi ei jäähdy lämpötilaan {{Tm}}.",
+      "aikavali": "aikaväli",
+      "lampoa": "lämpöä"
+    },
     "kuvamittari": {
       "avaa": "Avaa kuva",
       "tila": "Mitattava",
