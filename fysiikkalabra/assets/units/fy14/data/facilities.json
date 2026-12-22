@@ -1,6 +1,7 @@
 {
   "_about": "Fusion research facilities for the FY14 Global Fusion Explorer. Each fact was checked against the listed sources on the date given. Not an exhaustive list. country is today's country; country_then names the state at the time when it differed (Soviet Union, West Germany). end is null when the machine still runs or its end year was not found; for a retired machine last_seen (optional) is the latest year a source shows it running.",
   "checked": "2026-11-01",
+  "west_checked": "2026-12-22",
   "categories": {
     "tokamak": "Tokamak",
     "spherical-tokamak": "Spherical tokamak",
@@ -1970,7 +1971,7 @@
         "Began operating at the end of 2024",
         "Company reported measurable D–T fusion and 150 million °C plasma (announced 13 February 2026)"
       ],
-      "importance": "Polaris is a pulsed field-reversed configuration machine that merges and compresses plasma rings. Helion aims to recover electricity directly from the plasma and plans a 50 MW plant for Microsoft by 2028. Its 2024 net-electricity target was not met, so its claims should be watched carefully.",
+      "importance": "Polaris is a pulsed field-reversed configuration machine that merges and compresses plasma rings. Helion aims to recover electricity directly from the plasma and plans a 50 MW plant for Microsoft; the original target year was 2028. Its 2024 net-electricity target was not met, so its claims should be watched carefully.",
       "sources": [
         {
           "title": "Helion Energy (Wikipedia)",

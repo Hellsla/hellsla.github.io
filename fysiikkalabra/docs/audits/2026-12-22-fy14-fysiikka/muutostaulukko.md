@@ -79,3 +79,10 @@
 | B9 | tokamak-stellarator/inquiry.json | `` \| plan \| ITER (FR, tokamak) \| $300$–$500$ \| `` | `` \| plan \| ITER (FR, tokamak) \| $400$–$600$ \| `` | 300–500 s ei löydy avattavista lähteistä; 400–600 s on ITERin tavoitepulssi. | [Wikipedia: ITER](https://en.wikipedia.org/wiki/ITER) |
 | B10 | tokamak-stellarator/inquiry.json | `` but ITER's long burning plasmas are only a plan for the 2030s. `` | `` but ITER's long burning plasmas are only a plan for 2039 and later. `` | D–T alkaa suunnitelman mukaan 2039. | [Wikipedia: ITER](https://en.wikipedia.org/wiki/ITER) |
 | B9 | tokamak-stellarator/inquiry.json | `` ITER's planned pulse is inductive. `` | `` ITER's planned pulse is mainly inductive. `` | 300–500 s ei löydy avattavista lähteistä; 400–600 s on ITERin tavoitepulssi. | [Wikipedia: ITER](https://en.wikipedia.org/wiki/ITER) |
+
+## Lisäykset hyväksynnän jälkeen (koordinaattorin välittämät, B 572)
+
+| Kohta | Tiedosto | Vanha | Uusi |
+|---|---|---|---|
+| D5 | assets/data/facilities.json | plans a 50 MW plant for Microsoft by 2028. | plans a 50 MW plant for Microsoft; the original target year was 2028. |
+| D3 | assets/fx/map.js (alatunniste) | Data checked 1 November 2026. | Data checked 1 November 2026; the WEST record on 22 December 2026. |
