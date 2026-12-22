@@ -367,7 +367,11 @@
    "figure": "fy4-16/hissi-kuvaaja",
    "answer": 0.6433,
    "unit": "m/s²",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 9.167, "feedback": "Jaoit tukivoiman massalla. Ihmiseen vaikuttaa myös paino: laske kokonaisvoima ensin."},
+    {"value": 38.6, "feedback": "Tämä on kokonaisvoima. Kysyttiin kiihtyvyyttä: mikä laki yhdistää ne?"}
+   ]
   }
  ],
  "level3": [
@@ -388,7 +392,12 @@
    "unit": "m/s",
    "tolerance": 0.05,
    "figure": "fy4-16/ex-hissi",
-   "fbd": "equations"
+   "fbd": "equations",
+   "mistakes": [
+    {"value": 1.143, "feedback": "Tämä on kiihtyvyys. Kysyttiin nopeutta: kuinka kauan hissi kiihtyy?"},
+    {"value": 3.43, "feedback": "Aika on kiihdytysvaiheen kesto eli sen loppu- ja alkuhetken erotus, ei hetki kuvaajan aika-akselilla."},
+    {"value": 17.33, "feedback": "Kiihtyvyyden saat kokonaisvoimasta. Muista, että ihmiseen vaikuttaa myös paino."}
+   ]
   },
   {
    "id": "fy4-16-L3-03",

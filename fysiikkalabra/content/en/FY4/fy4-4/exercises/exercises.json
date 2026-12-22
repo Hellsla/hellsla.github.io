@@ -116,7 +116,12 @@
       "answer": 0.5,
       "unit": "kg",
       "tolerance": 0.02,
-      "figure": "fy4-4/kuvaaja-ab"
+      "figure": "fy4-4/kuvaaja-ab",
+      "mistakes": [
+        {"value": 1, "feedback": "Check which line you read. The question asks for the mass of cart A."},
+        {"value": 2, "feedback": "You divided the acceleration by the force. Write Newton's second law with symbols and solve it for the mass."},
+        {"value": 18, "feedback": "You multiplied the force by the acceleration. Think about how force, mass and acceleration are related."}
+      ]
     }
   ],
   "level2": [
@@ -294,7 +299,11 @@
       "answer": 4.8,
       "unit": "m/s²",
       "tolerance": 0.02,
-      "figure": "fy4-4/kuvaaja-ab"
+      "figure": "fy4-4/kuvaaja-ab",
+      "mistakes": [
+        {"value": 2.4, "feedback": "Check that you read the line of cart A and that your answer is an acceleration, not a force."},
+        {"value": 1.2, "feedback": "Check how you solved Newton's second law for the mass and for the acceleration. Write both expressions with symbols before substituting."}
+      ]
     },
     {
       "id": "fy4-4-L2-10",

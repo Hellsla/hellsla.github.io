@@ -190,7 +190,12 @@
       "unit": "kg/m³",
       "tolerance": 0.03,
       "fbd": "equations",
-      "figure": "fy4-17/ex-nosto-points"
+      "figure": "fy4-17/ex-nosto-points",
+      "mistakes": [
+        {"value": 1333, "feedback": "Jaoit painon vaa'an lukemalla. Noste on paino miinus vaa'an lukema."},
+        {"value": 250, "feedback": "Jako on väärin päin. Vertaa tiheyksiä. Uppoava kappale on tiheämpi kuin vesi."},
+        {"value": 3000, "feedback": "Käytit painon tilalla lukemaa vedessä. Lue paino silloin, kun kappale on ilmassa."}
+      ]
     },
     {
       "id": "fy4-17-L2-05",

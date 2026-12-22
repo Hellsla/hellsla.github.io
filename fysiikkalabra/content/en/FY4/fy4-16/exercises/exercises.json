@@ -367,7 +367,11 @@
       "figure": "fy4-16/hissi-kuvaaja",
       "answer": 0.6433,
       "unit": "m/s²",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 9.167, "feedback": "You divided the normal force by the mass. The weight also acts on the person: find the net force first."},
+        {"value": 38.6, "feedback": "This is the net force. The question asks for the acceleration: which law connects the two?"}
+      ]
     }
   ],
   "level3": [
@@ -388,7 +392,12 @@
       "unit": "m/s",
       "tolerance": 0.05,
       "figure": "fy4-16/ex-hissi",
-      "fbd": "equations"
+      "fbd": "equations",
+      "mistakes": [
+        {"value": 1.143, "feedback": "This is the acceleration. The question asks for the speed: for how long does the lift accelerate?"},
+        {"value": 3.43, "feedback": "The time is the duration of the acceleration phase: its end time minus its start time, not a time on the axis."},
+        {"value": 17.33, "feedback": "The acceleration comes from the net force. Remember that the weight also acts on the person."}
+      ]
     },
     {
       "id": "fy4-16-L3-03",
