@@ -202,7 +202,7 @@ def _sk_kiihtyy(f):
 
 def _sk_kond_varaus(f):
     iline(f, "M20,24 H44 M20,40 H44", G, 3.5); iline(f, "M32,8 V24 M32,40 V56", G, 1.5)
-    it(f, 53, 20, r"+Q", "middle", 12, 20); it(f, 53, 45, r"-Q", "middle", 12, 20)
+    it(f, 55, 20, r"+Q", "middle", 12, 18); it(f, 55, 45, r"-Q", "middle", 12, 20)
     idim(f, 13, 24, 40); it(f, 5, 32, r"U", "middle", 12, 10)
 
 
