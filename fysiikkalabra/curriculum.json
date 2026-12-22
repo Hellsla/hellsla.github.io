@@ -972,7 +972,7 @@
           },
           {
             "to": "math:trigonometria-suorakulmainen",
-            "use": "Vaakatasoon kulmassa $\\alpha$: komponentit $F\\cos\\alpha$ ja $F\\sin\\alpha$."
+            "use": "Voima $F$ kulmassa $\\alpha$ vaakatasoon: $F\\cos\\alpha$ ja $F\\sin\\alpha$."
           },
           {
             "to": "card:fy4-vuorovaikutus",
