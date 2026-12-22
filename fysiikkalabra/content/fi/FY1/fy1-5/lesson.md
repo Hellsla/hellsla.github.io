@@ -49,14 +49,14 @@ Oletetaan, että kappale on tarkastelun alussa ($t = 0$) paikassa $s_0$ ja liikk
 ```latex
 s = s_0 + v t
 ```
-missä $s$ on paikka ($\text{m}$) valitusta nollakohdasta mitattuna, $s_0$ alkupaikka ($\text{m}$), $v$ nopeus ($\text{m/s}$) ja $t$ aika alusta ($\text{s}$). Paikan muutos on $\Delta s = s - s_0 = vt$. Kun $v > 0$, se on myös kappaleen kulkema matka. Tämän luvun esimerkeissä kappale liikkuu positiiviseen suuntaan, joten nopeus on positiivinen.
+missä $s$ on paikka ($\text{m}$) valitusta nollakohdasta mitattuna, $s_0$ alkupaikka ($\text{m}$), $v$ nopeus ($\text{m/s}$) ja $t$ aika alusta ($\text{s}$). Paikan muutos on $\Delta s = s - s_0 = vt$. Kun $v > 0$, se on myös kappaleen kulkema matka. Tämän luvun esimerkeissä kappale liikkuu positiiviseen suuntaan, joten nopeus on positiivinen. Esimerkiksi kärry, joka on alussa kohdassa $s_0 = 6{,}0\,\text{m}$ ja liikkuu nopeudella $2{,}0\,\text{m/s}$, on hetkellä $4{,}0\,\text{s}$ paikassa $s = 6{,}0\,\text{m} + 2{,}0\,\text{m/s}\cdot 4{,}0\,\text{s} = 14\,\text{m}$.
 
 ### Nopeus kuvaajasta
 $(t, s)$-kuvaaja on suora, ja suoran kulmakerroin on nopeus:
 ```kaavat
 keskivauhti :: v = \frac{\Delta s}{\Delta t}
 ```
-missä $\Delta s$ on paikan muutos (m) ja $\Delta t$ sen aikaväli (s). Tasaisessa liikkeessä keskivauhti on $|\Delta s| : \Delta t$. Osamäärän $\Delta s : \Delta t$ etumerkki kertoo lisäksi suunnan. Suora leikkaa $s$-akselin alkupaikan $s_0$ kohdalla. Jos $s_0 = 0$, paikka on suoraan verrannollinen aikaan: $s = vt$. Jos $s_0 \neq 0$, suora on yhtä jyrkkä kuin samalla nopeudella origosta alkava suora, mutta siirtynyt ylös tai alas. Silloin vain matka $\Delta s$, ei paikka $s$, on suoraan verrannollinen aikaan.
+missä $\Delta s$ on paikan muutos (m) ja $\Delta t$ sen aikaväli (s). Kaavan nimi MAFY-taulukoissa on keskivauhti, koska siellä $s$ on kuljettu matka. Tässä luvussa $s$ on paikka, joten $\Delta s$ voi olla myös negatiivinen ja sama osamäärä antaa nopeuden etumerkkeineen. Vauhti on sen itseisarvo. Tasaisessa liikkeessä keskivauhti on $|\Delta s| : \Delta t$. Osamäärän $\Delta s : \Delta t$ etumerkki kertoo lisäksi suunnan. Suora leikkaa $s$-akselin alkupaikan $s_0$ kohdalla. Jos $s_0 = 0$, paikka on suoraan verrannollinen aikaan: $s = vt$. Jos $s_0 \neq 0$, suora on yhtä jyrkkä kuin samalla nopeudella origosta alkava suora, mutta siirtynyt ylös tai alas. Silloin vain matka $\Delta s$, ei paikka $s$, on suoraan verrannollinen aikaan.
 
 <svg data-fig="graph" data-style="house" viewBox="0 0 600 360" role="img" aria-label="Kuvaaja mittakaavassa: kaksi tasaista liikettä nopeudella 3 m/s esitetään (t, s)-koordinaatistossa suorina. Alempi suora kulkee origon kautta (alkupaikka 0), ylempi alkaa paikasta s₀ = 5 m ja on alemman suoran kanssa yhdensuuntainen. Alemmalle suoralle on piirretty kulmakolmio: 2 s:n aikana paikka kasvaa 6 m, joten kulmakerroin on 3 m/s eli nopeus." style="max-width:100%;font-size:24px">
   <line x1="165" y1="300" x2="165" y2="60" stroke="#e7e2d7" stroke-width="1" stroke-linecap="butt"/>
@@ -145,7 +145,7 @@ s = s_0 + v t
 
 <!-- vaihe -->
 
-**Yksikkömuunnokset.** Aika on valmiiksi vuorokausina, $t = 2922\,\text{vrk}$, joten nopeus muunnetaan yksikköön AU/vrk kahdessa vaiheessa. Ensin sekunnit vuorokausiksi: sijoitetaan $1\,\text{vrk} = 86\,400\,\text{s}$, jolloin $v = 15{,}341\,\tfrac{\text{km}}{\text{s}} \cdot 86\,400\,\tfrac{\text{s}}{\text{vrk}} = 1\,325\,462\,\tfrac{\text{km}}{\text{vrk}}$. Sitten kilometrit tähtitieteellisiksi yksiköiksi, $1\,\text{AU} = 149\,597\,870{,}7\,\text{km}$: $v = \dfrac{1\,325\,462\,\text{km/vrk}}{149\,597\,870{,}7\,\text{km/AU}} = 0{,}0088602\,\tfrac{\text{AU}}{\text{vrk}}$.
+**Yksikkömuunnokset.** Yhtälön kaikkien termien on oltava samassa yksikössä. Alkupaikka on tähtitieteellisinä yksiköinä ja aika vuorokausina, joten nopeuskin tarvitaan yksikössä AU/vrk. Aika on valmiiksi vuorokausina, $t = 2922\,\text{vrk}$, joten nopeus muunnetaan yksikköön AU/vrk kahdessa vaiheessa. Ensin sekunnit vuorokausiksi: sijoitetaan $1\,\text{vrk} = 86\,400\,\text{s}$, jolloin $v = 15{,}341\,\tfrac{\text{km}}{\text{s}} \cdot 86\,400\,\tfrac{\text{s}}{\text{vrk}} = 1\,325\,462\,\tfrac{\text{km}}{\text{vrk}}$. Sitten kilometrit tähtitieteellisiksi yksiköiksi, $1\,\text{AU} = 149\,597\,870{,}7\,\text{km}$: $v = \dfrac{1\,325\,462\,\text{km/vrk}}{149\,597\,870{,}7\,\text{km/AU}} = 0{,}0088602\,\tfrac{\text{AU}}{\text{vrk}}$.
 
 <!-- vaihe -->
 

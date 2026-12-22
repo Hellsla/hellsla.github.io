@@ -252,7 +252,7 @@ where $y$ is the quantity on the vertical axis, $x$ the quantity on the horizont
 ```kaavat
 slope :: k = \frac{\Delta y}{\Delta x} = \frac{y_2 - y_1}{x_2 - x_1}
 ```
-where $\Delta y$ is the change in $y$ between the points and $\Delta x$ the change in $x$ between them. The unit of the slope is the unit of $y$ divided by the unit of $x$: if $y$ is in metres and $x$ in seconds, $k$ is in $\text{m/s}$.
+where $\Delta y$ is the change in $y$ between the points and $\Delta x$ the change in $x$ between them. From here on, the Greek letter $\Delta$ (delta) in front of a quantity usually means a **change**: the final value minus the initial value, for example $\Delta x = x_2 - x_1$. In the chapter *Measuring and the reliability of a measurement* the same symbol meant an error estimate. The context tells you the meaning: an error estimate follows the result after the sign $\pm$, a change is calculated as the difference of two values. The unit of the slope is the unit of $y$ divided by the unit of $x$: if $y$ is in metres and $x$ in seconds, $k$ is in $\text{m/s}$.
 
 <svg data-fig="slope" data-style="house" viewBox="0 0 600 350" role="img" aria-label="Diagram drawn to scale: the line y = kx + b with a slope of 0.5 and a constant term of 1. The line crosses the y-axis at y = b = 1. Two points far apart have been chosen on the line, P₁ = (2, 2) and P₂ = (8, 5). The horizontal side of the right triangle is Δx = x₂ − x₁ = 6 and the vertical side is Δy = y₂ − y₁ = 3, so the slope is k = Δy/Δx = 0.5." style="max-width:100%;font-size:24px">
   <line x1="179" y1="300" x2="179" y2="60" stroke="#e7e2d7" stroke-width="1" stroke-linecap="butt"/>

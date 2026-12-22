@@ -84,7 +84,7 @@ A **report** describes the investigation so that someone else can repeat it and 
 A conclusion is only as strong as the data. If the measurements agree with the prediction within the uncertainty, the hypothesis has gained support, but it has not been proved.
 
 ## Formula: Relative uncertainty and choosing the measuring range
-The uncertainty $\Delta t$ of a time measured by hand comes mainly from reaction time, and it is almost the same in a short and a long measurement. The quality of a measurement is therefore described by the **relative uncertainty**, the uncertainty compared with the measured value. To keep it at most $\varepsilon_\text{max}$, the measured time must be at least
+The uncertainty $\Delta t$ of a time measured by hand comes mainly from reaction time, and it is almost the same in a short and a long measurement. Here $\Delta t$ is the uncertainty of the time, as in the chapter *Measuring and the reliability of a measurement*, not a time interval as in the chapters on motion. The quality of a measurement is therefore described by the **relative uncertainty**, the uncertainty compared with the measured value. To keep it at most $\varepsilon_\text{max}$, the measured time must be at least
 ```latex
 \begin{aligned}
 \varepsilon &= \frac{\Delta t}{t} \\
