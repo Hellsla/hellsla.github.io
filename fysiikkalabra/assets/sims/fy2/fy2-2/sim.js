@@ -76,7 +76,8 @@ new p5((p) => {
   let btnUp, btnDown, selK, readout, L = 7.5, k = 1, labels = [];
 
   const lg = (o) => Math.log10(o[1]) + o[2];                 // log10 of the energy in J
-  const tx = (x, d) => x.toFixed(d).replace('.', '{,}');     // Finnish decimal comma inside LaTeX
+  const DEC = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent).format.decimal === '.' ? '.' : '{,}'; } catch (err) { return '{,}'; } })();
+  const tx = (x, d) => x.toFixed(d).replace('.', DEC);     // page language's decimal sign inside LaTeX
   const num = (x) => (Math.abs(x - Math.round(x)) < 1e-9 ? String(Math.round(x)) : tx(x, 1));
   const setL = (v) => { L = Math.max(LMIN, Math.min(LMAX, Math.round(v * 10) / 10)); };
   const objOf = (id) => OBJ.find((o) => o[0] === id);

@@ -128,8 +128,9 @@ new p5((p) => {
     labels.push({ s, x0, y0: y - 0.75 * size, x1: x0 + w, y1: y + 0.25 * size });
   }
 
-  // numbers inside LaTeX: three significant figures, decimal comma as {,}; powers and energies with a fitting unit
-  const sig = (x) => String(parseFloat(Number(x).toPrecision(3))).replace('.', '{,}');
+  const DEC = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent).format.decimal === '.' ? '.' : '{,}'; } catch (err) { return '{,}'; } })();
+  // numbers inside LaTeX: three significant figures, the page language's decimal sign; powers and energies with a fitting unit
+  const sig = (x) => String(parseFloat(Number(x).toPrecision(3))).replace('.', DEC);
   const fP = (w) => (w >= 1000 ? `${sig(w / 1000)}\\,\\text{kW}` : `${sig(w)}\\,\\text{W}`);
   const fE = (j) => (j >= 1e6 ? `${sig(j / 1e6)}\\,\\text{MJ}` : j >= 1000 ? `${sig(j / 1000)}\\,\\text{kJ}` : `${sig(j)}\\,\\text{J}`);
 });

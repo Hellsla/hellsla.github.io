@@ -65,7 +65,8 @@ new p5((p) => {
     a.map((v, i) => [v - fl[i], i]).sort((u, v) => v[0] - u[0]).forEach(([, i]) => { if (rest > 0) { fl[i]++; rest--; } });
     return fl;
   }
-  const tx = (x, d) => x.toFixed(d).replace('.', '{,}');            // Finnish decimal comma inside LaTeX
+  const DEC = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent).format.decimal === '.' ? '.' : '{,}'; } catch (err) { return '{,}'; } })();
+  const tx = (x, d) => x.toFixed(d).replace('.', DEC);            // page language's decimal sign inside LaTeX
   const tj = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '\\,');   // 1471 -> 1\,471
 
   const restart = () => { tau = 0; tmax = 0; running = false; slT.value(0); face = 1; };
