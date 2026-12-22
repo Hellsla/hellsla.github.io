@@ -107,40 +107,72 @@ new p5((p) => {
   }
 
   function picture(S, F) {
-    const col = lightColour(S.lam), s = G.S;
-    // vacuum tube
-    p.fill(...GLASSC); p.stroke(...INKC); p.strokeWeight(2 * sk); p.rect(X(40), Y(70), 350 * s, 230 * s, 30 * s);
+    const col = lightColour(S.lam), s = G.S, cv = p.drawingContext, rgb = (c, a) => `rgba(${c.map(Math.round).join(',')},${a === undefined ? 1 : a})`;
+    const lite = (c, k) => c.map((v) => v + (255 - v) * k), dark = (c, k) => c.map((v) => v * (1 - k));
+    // the tube's soft shadow on the table under it
+    cv.save(); cv.translate(X(215), Y(310)); cv.scale(1, 0.09);
+    const sh = cv.createRadialGradient(0, 0, 10 * s, 0, 0, 190 * s); sh.addColorStop(0, 'rgba(31,41,51,0.20)'); sh.addColorStop(1, 'rgba(31,41,51,0)');
+    cv.fillStyle = sh; cv.beginPath(); cv.arc(0, 0, 190 * s, 0, 2 * Math.PI); cv.fill(); cv.restore();
+    // vacuum tube: glass lit from above
+    const gl = cv.createLinearGradient(0, Y(70), 0, Y(300));
+    gl.addColorStop(0, 'rgb(248,252,254)'); gl.addColorStop(0.35, rgb(GLASSC)); gl.addColorStop(1, 'rgb(220,232,240)');
+    cv.save(); cv.fillStyle = gl; cv.beginPath(); cv.roundRect(X(40), Y(70), 350 * s, 230 * s, 30 * s); cv.fill(); cv.restore();
     // the light beam from the lamp's lens to the plate's lit face, faint, so the light visibly ends at the plate
     if (S.Iv > 0) {
-      p.noStroke(); p.fill(...col, 28 + 0.5 * S.Iv);
-      p.quad(X(158), Y(51), X(222), Y(51), X(FACE), Y(250), X(FACE), Y(110));
+      const a0 = (28 + 0.5 * S.Iv) / 255, bg = cv.createLinearGradient(X(190), Y(51), X(FACE), Y(180));
+      bg.addColorStop(0, rgb(col, a0 * 1.25)); bg.addColorStop(1, rgb(col, a0 * 0.8));
+      cv.save(); cv.fillStyle = bg; cv.beginPath(); cv.moveTo(X(158), Y(51)); cv.lineTo(X(222), Y(51)); cv.lineTo(X(FACE), Y(250)); cv.lineTo(X(FACE), Y(110)); cv.closePath(); cv.fill(); cv.restore();
     }
-    // emitter plate and collector
-    p.fill(...METAL[S.m]); p.stroke(...INKC); p.strokeWeight(2 * sk); p.rect(X(60), Y(110), 18 * s, 170 * s, 3 * s);
-    p.fill(...COPPERC); p.rect(X(356), Y(110), 14 * s, 170 * s, 3 * s);
-    // lamp: dark housing, a lens glowing in the light's colour
-    p.noStroke(); p.fill(...col, 60); p.ellipse(X(190), Y(46), 120 * s, 40 * s);
-    p.fill(...INKC); p.rect(X(150), Y(12), 80 * s, 32 * s, 6 * s);
-    p.fill(...col); p.stroke(...INKC); p.strokeWeight(1.5 * sk); p.rect(X(158), Y(42), 64 * s, 9 * s, 3 * s);
-    // photons: short wavy arrows travelling to the plate, wiggle period proportional to λ
+    // the glass: a highlight along the top, a faint reflection along the bottom, the outline
+    cv.save(); cv.lineCap = 'round';
+    cv.strokeStyle = 'rgba(255,255,255,0.85)'; cv.lineWidth = 5 * s; cv.beginPath(); cv.moveTo(X(66), Y(79)); cv.lineTo(X(92), Y(79)); cv.stroke();
+    cv.lineWidth = 3 * s; cv.beginPath(); cv.moveTo(X(240), Y(80)); cv.lineTo(X(350), Y(80)); cv.stroke();
+    cv.strokeStyle = 'rgba(255,255,255,0.5)'; cv.lineWidth = 2.5 * s; cv.beginPath(); cv.moveTo(X(130), Y(292)); cv.lineTo(X(330), Y(292)); cv.stroke(); cv.restore();
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(2 * sk); p.rect(X(40), Y(70), 350 * s, 230 * s, 30 * s);
+    // emitter plate and collector: metal lit from the lamp's side
+    const plate = (x, w, c0) => {
+      const g = cv.createLinearGradient(X(x), 0, X(x + w), 0);
+      g.addColorStop(0, rgb(dark(c0, 0.18))); g.addColorStop(0.45, rgb(lite(c0, 0.35))); g.addColorStop(1, rgb(c0));
+      cv.save(); cv.fillStyle = g; cv.beginPath(); cv.roundRect(X(x), Y(110), w * s, 170 * s, 3 * s); cv.fill(); cv.restore();
+      p.noFill(); p.stroke(...INKC); p.strokeWeight(2 * sk); p.rect(X(x), Y(110), w * s, 170 * s, 3 * s);
+    };
+    plate(60, 18, METAL[S.m]); plate(356, 14, COPPERC);
+    // lamp: a glow in the light's colour under the lens, a dark housing with a highlight, the lens
+    cv.save(); cv.translate(X(190), Y(46)); cv.scale(1, 1 / 3);
+    const lg = cv.createRadialGradient(0, 0, 4 * s, 0, 0, 62 * s); lg.addColorStop(0, rgb(col, 0.42)); lg.addColorStop(1, rgb(col, 0));
+    cv.fillStyle = lg; cv.beginPath(); cv.arc(0, 0, 62 * s, 0, 2 * Math.PI); cv.fill(); cv.restore();
+    const hg = cv.createLinearGradient(0, Y(12), 0, Y(44)); hg.addColorStop(0, 'rgb(74,86,99)'); hg.addColorStop(0.3, rgb(INKC)); hg.addColorStop(1, 'rgb(20,27,34)');
+    cv.save(); cv.fillStyle = hg; cv.beginPath(); cv.roundRect(X(150), Y(12), 80 * s, 32 * s, 6 * s); cv.fill();
+    cv.strokeStyle = 'rgba(255,255,255,0.28)'; cv.lineWidth = 1.5 * s; cv.lineCap = 'round'; cv.beginPath(); cv.moveTo(X(158), Y(16)); cv.lineTo(X(222), Y(16)); cv.stroke(); cv.restore();
+    const ln = cv.createLinearGradient(0, Y(42), 0, Y(51)); ln.addColorStop(0, rgb(lite(col, 0.45))); ln.addColorStop(1, rgb(col));
+    cv.save(); cv.fillStyle = ln; cv.beginPath(); cv.roundRect(X(158), Y(42), 64 * s, 9 * s, 3 * s); cv.fill(); cv.restore();
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(1.5 * sk); p.rect(X(158), Y(42), 64 * s, 9 * s, 3 * s);
+    // photons: short wavy arrows travelling to the plate, wiggle period proportional to λ; on a white edge
     for (const ph of photons) {
       const x1 = ph.x0, y1 = ph.y0, L = Math.hypot(FACE - x1, ph.ty - y1), ux = (FACE - x1) / L, uy = (ph.ty - y1) / L;
       const tip = Math.min(1, ph.s) * L, len = Math.min(34, tip), per = S.lam / 40, amp = 4;
-      p.noFill(); p.stroke(...col); p.strokeWeight(2.2 * sk); p.beginShape();
-      for (let q = tip - len; q <= tip - 7; q += 1) {
-        const a = amp * Math.sin(2 * Math.PI * q / per);
-        p.vertex(X(x1 + ux * q - uy * a), Y(y1 + uy * q + ux * a));
-      }
-      p.endShape();
+      const wave = () => {
+        p.beginShape();
+        for (let q = tip - len; q <= tip - 7; q += 1) {
+          const a = amp * Math.sin(2 * Math.PI * q / per);
+          p.vertex(X(x1 + ux * q - uy * a), Y(y1 + uy * q + ux * a));
+        }
+        p.endShape();
+      };
+      p.noFill(); p.stroke(255, 255, 255, 190); p.strokeWeight(4.6 * sk); wave();
+      p.stroke(...col); p.strokeWeight(2.2 * sk); wave();
       const tx0 = x1 + ux * tip, ty0 = y1 + uy * tip;
-      p.noStroke(); p.fill(...col);
+      p.stroke(255, 255, 255, 190); p.strokeWeight(1.2 * sk); p.fill(...col);
       p.triangle(X(tx0), Y(ty0), X(tx0 - ux * 9 - uy * 5), Y(ty0 - uy * 9 + ux * 5), X(tx0 - ux * 9 + uy * 5), Y(ty0 - uy * 9 - ux * 5));
     }
-    // electrons: blue dots with a short trail
+    // electrons: blue spheres with a short fading trail
     for (const el of electrons) {
-      const v = Math.hypot(el.vx, el.vy);
-      p.stroke(...BLUE, 110); p.strokeWeight(2 * sk); p.line(X(el.x), Y(el.y), X(el.x - el.vx / v * 12), Y(el.y - el.vy / v * 12));
-      p.fill(...BLUE); p.stroke(255); p.strokeWeight(1.2 * sk); p.circle(X(el.x), Y(el.y), 9 * s);
+      const v = Math.hypot(el.vx, el.vy), ex = X(el.x), ey = Y(el.y), bx = X(el.x - el.vx / v * 14), by = Y(el.y - el.vy / v * 14);
+      const tg = cv.createLinearGradient(ex, ey, bx, by); tg.addColorStop(0, rgb(BLUE, 0.7)); tg.addColorStop(1, rgb(BLUE, 0));
+      cv.save(); cv.strokeStyle = tg; cv.lineWidth = 2.4 * sk; cv.lineCap = 'round'; cv.beginPath(); cv.moveTo(ex, ey); cv.lineTo(bx, by); cv.stroke();
+      const r = 4.5 * s, eg = cv.createRadialGradient(ex - 0.35 * r, ey - 0.35 * r, 0.1 * r, ex, ey, r);
+      eg.addColorStop(0, rgb(lite(BLUE, 0.6))); eg.addColorStop(0.55, rgb(BLUE)); eg.addColorStop(1, rgb(dark(BLUE, 0.25)));
+      cv.fillStyle = eg; cv.strokeStyle = 'rgb(255,255,255)'; cv.lineWidth = 1.2 * sk; cv.beginPath(); cv.arc(ex, ey, r, 0, 2 * Math.PI); cv.fill(); cv.stroke(); cv.restore();
     }
     lab('$\\lambda = ' + S.lam + '\\,\\text{nm}$', X(240), Y(28) + 0.36 * fh, 'l', INKC);
     lab('$hf$', X(118), Y(84) + 0.36 * fh, 'r', col);
@@ -162,19 +194,30 @@ new p5((p) => {
     lab('$E\\ (\\text{eV})$', ax + 10 * sk, G.axLab, 'l', INKC);
     // photon bar
     const col = lightColour(S.lam);
-    p.fill(...col); p.stroke(...INKC); p.strokeWeight(1.5 * sk); p.rect(A, Ycol(F.E), bw, F.E * per);
+    bar(A, Ycol(F.E), bw, F.E * per, col);
     lab('$hf$', A + bw / 2, Ycol(F.E) - 8 * sk, 'c', INKC);
     // electron column: W (metal), E_k,max (blue) on top when the photon frees an electron
-    p.fill(...METAL[S.m]); p.stroke(...INKC); p.rect(B, Ycol(F.W), bw, F.W * per);
+    bar(B, Ycol(F.W), bw, F.W * per, METAL[S.m]);
     lab('$W$', lx, Ycol(F.W / 2) + 0.36 * fh, 'l', INKC);
     if (F.emits) {
-      p.fill(...BLUE); p.rect(B, Ycol(F.E), bw, F.Ek * per);
+      bar(B, Ycol(F.E), bw, F.Ek * per, BLUE);
       lab('$E_\\text{k,max}$', lx, Math.min(Ycol(F.W + F.Ek / 2), Ycol(F.W) - 0.2 * fh) + 0.36 * fh, 'l', BLUE);
     } else {
       lab('$hf < W$', B + bw / 2, Ycol(F.W) - 8 * sk, 'c', INKC);
     }
     p.stroke(...MUTEDC); p.strokeWeight(1.5 * sk); p.drawingContext.setLineDash([5 * sk, 4 * sk]);
     p.line(A + bw, Ycol(F.E), B, Ycol(F.E)); p.drawingContext.setLineDash([]);
+  }
+
+  // a bar of the energy panel: a soft shadow beside it, a sheen across it, the same outline as before
+  function bar(x, y, w, hgt, c0) {
+    const cv = p.drawingContext, to = (c, a) => `rgba(${c.map(Math.round).join(',')},${a})`;
+    cv.save();
+    if (hgt > 1) { cv.fillStyle = 'rgba(31,41,51,0.10)'; cv.fillRect(x + 3 * sk, y + 3 * sk, w, Math.max(0, hgt - 3 * sk)); }
+    const g = cv.createLinearGradient(x, 0, x + w, 0);
+    g.addColorStop(0, to(c0.map((v) => v + (255 - v) * 0.22), 1)); g.addColorStop(0.3, to(c0.map((v) => v + (255 - v) * 0.38), 1)); g.addColorStop(0.62, to(c0, 1)); g.addColorStop(1, to(c0.map((v) => v * 0.86), 1));
+    cv.fillStyle = g; cv.fillRect(x, y, w, hgt); cv.restore();
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(1.5 * sk); p.rect(x, y, w, hgt);
   }
 
   // every canvas text: its ink box pushed to simState.labels (canvas coordinates)

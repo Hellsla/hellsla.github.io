@@ -74,8 +74,11 @@ new p5((p) => {
 
   // --- the room: wall, floor and the metre scale ---
   function room() {
-    p.noStroke(); p.fill(...PAPER); p.rect(0, 0, 600, FLOOR);
-    p.fill(...GRID); p.rect(0, FLOOR, 600, 400 - FLOOR);
+    vgrad(0, 0, 600, FLOOR, [lite(PAPER, 0.45), PAPER, dark(PAPER, 0.045)], 0);                                 // the wall, lit from above
+    p.stroke(255, 255, 255, 120); p.strokeWeight(1); for (let x = 90; x < 600; x += 150) p.line(x, 0, x, FLOOR - 8);   // wall panels
+    vgrad(0, FLOOR - 8, 600, 8, [[252, 250, 245], dark(PAPER, 0.08)], 0);                                          // the skirting board
+    vgrad(0, FLOOR, 600, 400 - FLOOR, [lite(GRID, 0.25), GRID, dark(GRID, 0.06)], 0);                             // the floor
+    vgrad(0, FLOOR, 600, 7, [[31, 41, 51, 0.10], [31, 41, 51, 0]], 0);
     p.stroke(...INKC); p.strokeWeight(2.5); p.line(16, FLOOR, 584, FLOOR);
     for (let r = 0; r <= 4.0001; r += 0.5) {
       const xx = X(r), major = Math.abs(r - Math.round(r)) < 1e-9;
@@ -87,12 +90,15 @@ new p5((p) => {
 
   // --- the lead pot with the source capsule, open towards the dosimeter ---
   function pot() {
-    p.stroke(...INKC); p.strokeWeight(2.5); p.fill(...IRONC);
+    ground(SX - 10, FLOOR + 3, 52);
+    p.stroke(...INKC); p.strokeWeight(2.5); p.fill(255);
+    { const c = p.drawingContext, g = c.createLinearGradient(SX - 44, 0, SX + 24, 0); g.addColorStop(0, `rgb(${lite(IRONC, 0.3).join(',')})`); g.addColorStop(0.35, `rgb(${IRONC.join(',')})`); g.addColorStop(1, `rgb(${dark(IRONC, 0.24).join(',')})`); c.fillStyle = g; }
     p.beginShape(); p.vertex(SX - 44, FLOOR - 120); p.vertex(SX + 24, FLOOR - 120); p.vertex(SX + 24, SY - 18);
     p.vertex(SX - 6, SY - 18); p.vertex(SX - 6, SY + 18); p.vertex(SX + 24, SY + 18); p.vertex(SX + 24, FLOOR);
     p.vertex(SX - 44, FLOOR); p.endShape(p.CLOSE);
     p.noStroke(); p.fill(...METAL); p.rect(SX - 40, FLOOR - 116, 10, 112, 3);
-    p.fill(...HEATL); p.circle(SX + 6, SY, 24); p.fill(...HEATC); p.circle(SX + 6, SY, 13);
+    glow(SX + 6, SY, 20, HEATL, 0.7);
+    p.fill(...HEATL); p.circle(SX + 6, SY, 24); ball(SX + 6, SY, 6.5, HEATC);
     lab(__('lahde_kanvas'), SX - 10, FLOOR - 120 - 0.8 * fh, 'c', INKC);
   }
 
@@ -100,8 +106,10 @@ new p5((p) => {
   function plate(S) {
     const w = S.x * 1.5;
     if (w > 0) {
+      ground(SLAB + w / 2, FLOOR + 3, w / 2 + 14);
       p.stroke(...INKC); p.strokeWeight(2.5); p.fill(...IRONC); p.rect(SLAB, FLOOR - 156, w, 156);
       p.noStroke(); p.fill(...EDGE); p.rect(SLAB + 2, FLOOR - 154, Math.max(1, w * 0.25), 152);
+      vgrad(SLAB + 1.5, FLOOR - 154.5, Math.max(0, w - 3), 153, [[255, 255, 255, 0.22], [255, 255, 255, 0], [31, 41, 51, 0.14]], 0);   // lead lit from above
     } else {
       p.stroke(...MUTEDC); p.strokeWeight(1.5); p.drawingContext.setLineDash([6, 5]);
       p.line(SLAB, FLOOR - 156, SLAB, FLOOR); p.drawingContext.setLineDash([]);
@@ -113,12 +121,15 @@ new p5((p) => {
   function meter(S, Hdot) {
     const xm = X(S.r);
     p.stroke(...INKC); p.strokeWeight(4); p.line(xm, SY + 44, xm, FLOOR); p.strokeWeight(3); p.line(xm - 28, FLOOR, xm + 28, FLOOR);
-    p.strokeWeight(2.5); p.fill(...ALU); p.rect(xm - 26, SY - 46, 62, 90, 9);
-    p.fill(...GLASSC); p.rect(xm - 14, SY - 34, 38, 24, 4);
+    ground(xm, FLOOR + 3, 34);
+    vgrad(xm - 26, SY - 46, 62, 90, [lite(ALU, 0.6), ALU, dark(ALU, 0.16)], 9);                                   // the dosimeter's case
+    p.noFill(); p.strokeWeight(2.5); p.rect(xm - 26, SY - 46, 62, 90, 9);
+    vgrad(xm - 14, SY - 34, 38, 24, [dark(GLASSC, 0.06), GLASSC, lite(GLASSC, 0.5)], 4);
+    p.noFill(); p.rect(xm - 14, SY - 34, 38, 24, 4);
     p.fill(...INKC); p.rect(xm - 10, SY + 6, 30, 6, 3); p.rect(xm - 10, SY + 20, 30, 6, 3);
     p.noStroke(); p.circle(xm - 26, SY, 22);
     const hit = flashes.some((f) => f.kind === 'win' && f.age < 0.25);
-    if (hit) { p.fill(...HEATC); p.circle(xm - 26, SY, 15); }
+    if (hit) { glow(xm - 26, SY, 20, HEATL, 0.8); p.noStroke(); p.fill(...HEATC); p.circle(xm - 26, SY, 15); }
     p.stroke(...MUTEDC); p.strokeWeight(1.5); p.drawingContext.setLineDash([5, 5]); p.line(xm, SY - 52, xm, 3.4 * fh); p.drawingContext.setLineDash([]);
     lab('$\\dot{H} = ' + sig(Hdot) + '\\,\\mu\\text{Sv/h}$', xm, 1.4 * fh, 'c', HEATC);
     lab('$r = ' + tx(S.r, 1) + '\\,\\text{m}$', xm, 2.9 * fh, 'c', INKC);
@@ -147,14 +158,38 @@ new p5((p) => {
     photons = keep.slice(-400);
     p.noStroke();
     for (const ph of photons) {
-      p.fill(HEATL[0], HEATL[1], HEATL[2], 160); p.circle(ph.x - ph.vx * 0.025, ph.y - ph.vy * 0.025, 7);
-      p.fill(...HEATC); p.circle(ph.x, ph.y, 7);
+      { const c = p.drawingContext, bx = ph.x - ph.vx * 0.06, by = ph.y - ph.vy * 0.06, g = c.createLinearGradient(ph.x, ph.y, bx, by);   // a short fading tail
+        g.addColorStop(0, `rgba(${HEATL.join(',')},0.75)`); g.addColorStop(1, `rgba(${HEATL.join(',')},0)`);
+        c.save(); c.strokeStyle = g; c.lineWidth = 6; c.lineCap = 'round'; c.beginPath(); c.moveTo(ph.x, ph.y); c.lineTo(bx, by); c.stroke(); c.restore(); }
+      ball(ph.x, ph.y, 3.5, HEATC);
     }
     flashes = flashes.filter((f) => (f.age += dts) < 0.4);
     for (const f of flashes) {
       if (f.kind !== 'lead') continue;
-      p.fill(HEATL[0], HEATL[1], HEATL[2], 255 * (1 - f.age / 0.4)); p.circle(f.x, f.y, 6 + 18 * f.age);
+      glow(f.x, f.y, 8 + 22 * f.age, HEATL, 0.55 * (1 - f.age / 0.4));
+      p.noStroke(); p.fill(HEATL[0], HEATL[1], HEATL[2], 255 * (1 - f.age / 0.4)); p.circle(f.x, f.y, 6 + 18 * f.age);
     }
+  }
+
+  // --- drawing helpers (graphics only) ---
+  const lite = (c, k) => c.map((v) => Math.round(v + (255 - v) * k)), dark = (c, k) => c.map((v) => Math.round(v * (1 - k)));
+  function vgrad(x, y, w, h, stops, r) {
+    const c = p.drawingContext, g = c.createLinearGradient(0, y, 0, y + h);
+    stops.forEach((s, i) => g.addColorStop(i / (stops.length - 1), s.length > 3 ? `rgba(${s.join(',')})` : `rgb(${s.join(',')})`));
+    c.save(); c.fillStyle = g; c.beginPath(); if (r) c.roundRect(x, y, w, h, r); else c.rect(x, y, w, h); c.fill(); c.restore();
+  }
+  function glow(x, y, r, col, a) {
+    const c = p.drawingContext, g = c.createRadialGradient(x, y, r * 0.15, x, y, r); g.addColorStop(0, `rgba(${col.join(',')},${a})`); g.addColorStop(1, `rgba(${col.join(',')},0)`);
+    c.save(); c.fillStyle = g; c.beginPath(); c.arc(x, y, r, 0, 2 * Math.PI); c.fill(); c.restore();
+  }
+  function ground(x, y, r) {   // a soft shadow on the floor under a thing
+    const c = p.drawingContext; c.save(); c.translate(x, y); c.scale(1, 0.12); const g = c.createRadialGradient(0, 0, r * 0.1, 0, 0, r);
+    g.addColorStop(0, 'rgba(31,41,51,0.22)'); g.addColorStop(1, 'rgba(31,41,51,0)'); c.fillStyle = g; c.beginPath(); c.arc(0, 0, r, 0, 2 * Math.PI); c.fill(); c.restore();
+  }
+  function ball(x, y, r, col) {   // a small sphere lit from the upper left
+    const c = p.drawingContext, g = c.createRadialGradient(x - 0.35 * r, y - 0.35 * r, 0.1 * r, x, y, r);
+    g.addColorStop(0, `rgb(${lite(col, 0.6).join(',')})`); g.addColorStop(0.6, `rgb(${col.join(',')})`); g.addColorStop(1, `rgb(${dark(col, 0.2).join(',')})`);
+    c.save(); c.fillStyle = g; c.beginPath(); c.arc(x, y, r, 0, 2 * Math.PI); c.fill(); c.restore();
   }
 
   // every canvas text: its ink box pushed to simState.labels (canvas coordinates)

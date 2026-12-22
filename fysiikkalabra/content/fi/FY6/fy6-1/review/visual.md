@@ -1,11 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 3f8d5f6a018929fb
+CONTENT-HASH: ee2807e517a7c6da
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] Opened "Vastaus" state of the Pysähdy ja mieti boxes is not in any capture and no browser was available to render it; the layout checks (360–1920 px, answers open) were clean in checks.txt, and the widest inline answer formula fits a 360 px box by estimate.
+- [Minor] sim-390: at 390 px the label $U = 3{,}0\,\text{V}$ sits tight against the cell stack and the left wire; acceptable, could be nudged right by a few px.
 
 ## Checked
-batch delta review (round 2, scope: Pysähdy ja mieti boxes only): the new/changed boxes' wording, units, decimal comma and LaTeX read from the diff and source; box rendering confirmed in captures fy6-5-stage-selita-390-1, fy6-5-theory-1280-1, fy6-2-stage-selita-390-5, fy6-10-stage-selita-390-7 (label, question, closed Vastaus, no clipping at 390 px or 1280 px, no red KaTeX); the same shared component renders every lesson's boxes.
+- Delta (sim.js redraw: shaded wire, gradient electrons, steel/brass cells, bulb, resistor; approved pictures changed): opened contact-1, fy6-1-lab-1280, fy6-1-sim-t50-1280, fy6-1-sim-t100-390.
+- Electrons, A/B rings, +/- labels, U label, current arrows (purple, conventional direction opposite to electron drift) all legible, nothing clipped, no overlaps, LaTeX labels render at 390 and 1280 px.
+- Controls, readout, closed boxes and surrounding layout survived; the teacher-approved pictures (fig 6-12 on contact-1) were seen and are unchanged in layout. Lesson text is not in the diff.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

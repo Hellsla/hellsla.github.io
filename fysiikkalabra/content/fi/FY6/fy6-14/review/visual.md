@@ -1,18 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 2ca799a6a83cadb6
+CONTENT-HASH: 0573260dcf9819c2
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] sim canvas, current arrowheads (round 1 finding, now mostly fixed) — the arrowheads are now about as large as before, and the round 1 finding is resolved. The white outline still makes the fill look about 1 px narrower than the old unoutlined arrows, most visibly at 360 px. It is still clearly legible. No fix is needed.
+- [Minor] sim 1280, canvas right edge (new, but already noted in round 1) — a faint grey band from the soft shadow is visible at the canvas edge beside the graph. Fix: clip the shadow inside the canvas.
+- [Minor] sim graph, curve halo (new) — the halo under the red curve extends along the whole zero-current stretch of the axis and slightly thickens it at 360 px. The data point stays distinct. No fix is needed.
 
 ## Checked
-- Delta review (teacher-figure and wording: new hero and suunnat pictures, Koe 4 no longer optional). Opened fy6-14-intro-1280, fy6-14-top-390, fy6-14-fig-2-390 and fy6-14-exp-koe-4-390-1.
-- The hero picture shows the breadboard, red LED, resistor and solar panel, and is clean at both widths. It is a restrained phenomenon illustration with no needless labels.
-- Fig 2 (suunnat picture as the background of the circuit diagrams) has its LaTeX labels (U, R, I, anodi, katodi) and the direction arrows legible. Nothing is clipped, and the I = 0 and "päästösuunta/estosuunta" captions read well.
-- Koe 4 renders normally. The "optional" flag is gone and no label is left over. The intro, Alkutila block, circuit and graph show no clipping, and the units and decimal comma are LaTeX.
-- The layout and a11y checks in the packet are clean. The wording diff has no numbers or symbols.
+- review/shots/fy6-14-sim-390.png and fy6-14-sim-1280.png: the circuit, graph, readout and controls are legible, nothing is clipped, and the contrast is good.
+- docs/audits/2026-12-19-sim-grafiikka-fy6/fy6-14-ennen-jalkeen.png, fy6-14-koko-360.png and fy6-14-pari-390.png (before and after: red and blue LED, reverse silicon diode, solar cell, at 360, 390 and 1280 px). There are no overlaps. Labels I, R, U_R, U_D, U and the axes are unchanged and readable. The colours are still separate: current violet, LED glow red and blue, power orange.
+- New sentences, read from the source: lesson.md line 107 and the tarkistus-3 model answer. Typography is correct: $4{,}5\,\text{V}$:n, thin-space units, the colon division and the aligned display. The Finnish is fluent and the terms etuvastus, päästösuunta and kynnysjännite are consistent. Not opened: the other figures and the exercises, which are unchanged (exercises already PASS).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

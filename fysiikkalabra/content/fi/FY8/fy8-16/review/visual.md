@@ -1,12 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: d32b93f2ff835e04
+CONTENT-HASH: a26eb48f21758c0e
 
 ## Blocking
 
-
 ## Polish
-- [Minor] Ennusta figure cards — the graphs of neighbouring cards start at different heights because the option texts differ in length, so the two columns do not line up — align the figures to the card bottom in the shared component.
-- [Minor] Ennusta figure cards (all widths) — the sketches are qualitative and say so only in the alt text — acceptable; no change needed unless the teacher wants a visible 'suuntaa-antava' note.
+- [Minor] theory-1280-2 — beside "Ensimmäiset ytimet" the timeline figure sits with a tall empty gap above the heading on a wide screen; existing layout, no action needed.
 
 ## Checked
-batch delta review: opened open-ennusta-1280 and the four option figures (fig-2..5-390) or stage-ennusta-390; labels are LaTeX, axes and arrows consistent, nothing clipped; no 360 px capture exists in the shots, so 360 px was not inspected separately (390 px is the nearest capture).
+- Delta: the changed clause in "Ensimmäiset ytimet" and the two phrases in the first exit-ticket answer, read in review/shots/fy8-16-theory-1280-2.png and fy8-16-open-exit-1280.png (the opened answer).
+- Fig 9 (binding energy per nucleon, fy8-16-fig-9-390.png) agrees with "kevyimmistä ytimistä (vedystä litiumiin) selvästi suurin"; the timeline figure's "3–20 min" agrees with the corrected "noin 3 minuutista 20 minuuttiin".
+- Finnish: "kevyimmistä ytimistä (vedystä litiumiin)" and "noin $3$ minuutista $20$ minuuttiin" are correct case forms. The numbers are LaTeX, and the parenthesis reads fluently.
+- Earlier round-1 sim drawing delta (before/after audit image) was already passed; the packet shows no change to it.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

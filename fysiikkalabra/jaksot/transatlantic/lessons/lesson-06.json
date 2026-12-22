@@ -43,10 +43,10 @@
       "id": "activities",
       "title": "Today's activities",
       "items": [
-        "Read how a problem becomes a question and how to keep a test fair ($8\\,\\text{min}$).",
-        "Read how to write a hypothesis and how to count the work of a test ($7\\,\\text{min}$).",
-        "Compare a proposal that fits with one that is too big ($5\\,\\text{min}$).",
-        "Then work, $45\\,\\text{min}$: choose a project, write the proposal and check another team's. Wrap up, $10\\,\\text{min}$: write your Mission Log entry."
+        "Essential · Read how a problem becomes a question and how to keep a test fair ($8\\,\\text{min}$).",
+        "Essential · Read how to write a hypothesis and how to count the work of a test ($7\\,\\text{min}$).",
+        "Recommended · Compare a proposal that fits with one that is too big ($5\\,\\text{min}$).",
+        "Essential · Then work, $45\\,\\text{min}$: choose a project, write the proposal and check another team's. Wrap up, $10\\,\\text{min}$: write your Mission Log entry."
       ],
       "lead": "Input · $20\\,\\text{min}$. Your task for this part: learn what a good research question and a small enough test look like.",
       "ordered": true,
@@ -413,10 +413,10 @@
       "id": "work-activities",
       "title": "Today's activities, part 2: work",
       "items": [
-        "Look through the twelve projects and choose one with your team ($6\\,\\text{min}$).",
-        "Read the safety rules, then fill in the eight parts of the Mission Proposal ($25\\,\\text{min}$).",
-        "Challenge: swap proposals with another team and check them against the criteria ($10\\,\\text{min}$).",
-        "Use the feedback to improve your proposal and write the final one-page version ($4\\,\\text{min}$)."
+        "Essential · Look through the twelve projects and choose one with your team ($6\\,\\text{min}$).",
+        "Essential · Read the safety rules, then fill in the eight parts of the Mission Proposal ($25\\,\\text{min}$).",
+        "Essential · Challenge: swap proposals with another team and check them against the criteria ($10\\,\\text{min}$).",
+        "Essential · Use the feedback to improve your proposal and write the final one-page version ($4\\,\\text{min}$)."
       ],
       "ordered": true,
       "lead": "Work · $45\\,\\text{min}$. Your task for this part: choose a Mission Project and write a proposal that passes the scope check.",

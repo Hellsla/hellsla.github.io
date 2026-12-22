@@ -1,22 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 50198d3c27fde7f4
+CONTENT-HASH: 095bb0e4d639e4d3
 
 ## Blocking
 
 ## Polish
-- lesson.md:93: the energy balance $mgh = \tfrac12 mv^2 + Q$ assumes the magnet starts from rest and that air resistance and wall friction can be ignored. The worked example and the sim's model box say so, but the formula section does not. Fix: add "dropped from rest, air resistance and friction ignored" to the sentence.
-- lesson.md:104: "the power at which kinetic energy is converted into internal energy". For the falling magnet at a steady speed, the energy converted is potential energy, not kinetic energy. Fix: write "mechanical energy (in a vehicle brake, kinetic energy)".
-- inquiry.json:90: "about twice that of the plastic tube". The model ratio is $0.82 : 0.45 \approx 1.8$. Fix: "almost twice".
-- assets/sims/fy7/fy7-6/sim.js:119: the length label is hard-coded as `1{,}00`, so the English page shows a decimal comma (visible in fy7-6-sim-1280.png). Fix: use `tx(H, 2)`. This is notation, not physics.
+- lesson.md "Formula" ($mgh = \tfrac12 mv^2 + Q$) — stated without its condition; only the worked example says air resistance is negligible — add "when air resistance is ignored" (C-level).
+- inquiry.json siirto.solution Reasonableness — "8.8 m/s² … tolerable for a person" is the distance-average; with $F \propto v$ the deceleration at 25 m/s is larger — say "on average" in the check too.
+- lesson.md "Eddy currents" — "the flux through the wall" reads as flux through the wall material; "through the cross-section of the tube" is the loop meant.
 
 ## Checked
-- Lenz directions in the ring figure (shot fig-2): the cross and dot currents, $\overline{B}_\text{ind}$ left or right, N or S facing the magnet, and $\overline{F}$ against $\overline{v}$ in both panels are all right (right-hand rule worked through in coordinates).
-- Tube figure (shot fig-3): below the N pole the flux increases, so $B_\text{ind}$ points up and the current is anticlockwise from above; above the S pole $B_\text{ind}$ points down. The wall crosses and dots and the top view agree, and $G = F_\text{j}$ at steady speed.
-- Energy bar chart is to scale: 1.05 px per mJ, so 196.2 mJ is 206 px, and copper $E_\text{k} = 0.225\,\text{mJ}$ is labelled 0.2 mJ.
-- Sim physics: $F_\text{j} = Mgv/v_\text{t} = kv$, and $y(t)$ and $v(t)$ are the exact solutions with $\tau = v_\text{t}/g$. Aluminium's $k = 0.633 \times$ copper's (σ ratio), the slit tube's $k$ is one tenth (stated as an estimate), and the steel object is in free fall. The Lenz sense of the rings is right. The limits are stated in `model`.
-- Recomputed: fall times 0.452, 6.682, 4.241 and 0.819 s; end speeds 4.43, 0.150, 0.237 and 1.493 m/s; $Q$ 195.98, 195.64 and 173.91 mJ; $mgh$ 196.2 mJ. All match the predictions, the conclusion and lesson-answers.py.
-- Worked example: $v = 0.15\,\text{m/s}$, $Q = 0.29402\,\text{J} \to 0.29\,\text{J}$, $E_\text{k}$ share 0.096 %, $\Delta T = 0.0025\,\text{K}$. Solved symbolically first; two significant figures justified.
-- Pysähdy: $P = 0.0589\,\text{W}$. Siirto: $F = 21\,\text{kN}$; the 25, 9.0 and 42 kN mistakes reproduce; $a = 8.75\,\text{m/s}^2$, 630 kJ.
-- tarkistus-2: 42.38 mW gives 42 mW; the 4.32 and 0.518 mistakes reproduce.
-- Exactly one correct option in kertaus, both predictions, virhe and check-1; each distractor's feedback is physically right. The exit ticket and the tarkistus-3 model answer agree with the theory.
-- koe-1 and koe-2 lock the object and vary only the tube. simState gives `aika`, `vLoppu` and `lampo` once a run has finished. Scope is inside the FY7 contents (no self-induction), and "internal energy" is used per guardrail P1.
+- sim.js diff vs origin/main: drawing only (gradients, highlights, cushion shadow, magnet/steel shading, ring glow, arrow white edge, bar gradients, graph dot); model, motion(), fallTime(), forces, bar widths, simState and controls unchanged; `tx()` gives "1.00 m", "1.0", "0.5" on the English page (fy7-6-sim-1280.png).
+- Extra before/after captures: magnet S up/N down; ring arrowheads below to the right (anticlockwise from above, field up), above to the left; $\overline F_\text{j} = \overline G$ at terminal speed; steel falls freely with $Q = 0$; traces end at 0.45 / 0.82 / 4.24 s.
+- Ring and tube figure alt texts: Lenz directions recomputed with the right-hand rule; consistent with theory, misconception, exit ticket, check-1 and virhe.
+- One script recomputed all numbers independently (sim by Euler ODE integration): Cu 6.68 s / 0.150 m/s / 196.0 mJ, Al 4.24 s / 0.237 m/s / 195.6 mJ, slit 0.819 s / 1.49 m/s / 173.9 mJ, plastic 0.452 s / 4.43 m/s, $mgh$ 196.2 mJ; all match lesson-answers.py, feedback and the conclusion model answer.
+- Worked example: $v = 0.15$ m/s, $Q = 0.29402$ J → 0.29 J (2 s.f. justified), $E_\text{k}$ share 0.096 %, $\Delta T \approx 0.0025$ K; symbolic first.
+- Pysähdy 0.059 W; tarkistus-2 42.4 → 42 mW, mistakes 4.32 and 0.518; siirto 21 kN, mistakes 25 / 9 / 42 kN, 630 kJ, 8.75 m/s².
+- Energy figure to scale; copper $E_\text{k} = 0.225$ mJ shown as "0.2 mJ".
+- Every choice item has exactly one correct option; distractor feedback physically right; koe-1/koe-2 lock `kappale`, vary `putki`; simState gives `aika`, `vLoppu`, `lampo`.
+- Mechanisms (eddy brake weakening near standstill, induction hob, metal detector, laminated core, slit tube) correct; energy into internal energy, never "into heat"; scope within FY7.

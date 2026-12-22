@@ -1,19 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: cf4f39483bad8249
+CONTENT-HASH: 91d684009e24aaae
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] lesson.md, "Kaava: Induktiolaki" and "Liikkuvan johtimen induktiojännite" — the edit set `(T)` and `(m²)` as maths, but the units in the same sentences stay plain: "(V)", "(Wb)", "(s)", "(m/s)", "(m)". The page now mixes upright maths units with Finnish-font text units — set them all as `$(\text{V})$` etc.
-- [Minor] theory-1280-1 — `$(\text{T})$` renders with taller parentheses than the surrounding text; the lines stay even and nothing is clipped. Optional: keep the parentheses outside the maths, `($\text{T}$)`.
+- [Minor] sim-390 (en, fi-easy captures) — the control block shows both "Assumptions of the model and explanation" and the three separate disclosures, and the Start button shares a row with the speed slider label; not caused by this change — check at the next edit.
 
 ## Checked
-- Delta round 1, hash cf4f39483bad8249. Opened theory-1280-1, -2 and -3: the new Muutos paragraph, the Magneettivuo and Induktiolaki unit sentences, the "positiivinen tai nolla" sentences and the rod paragraph with $|q|vB$, $|q|E$ and the "kun tanko, nopeus ja kenttä ovat keskenään kohtisuorassa" clause.
-- open-tarkista-1280-2: the Laskutehtävä with its solution's Periaate now showing $|q|vB$ and $|q|E$.
-- open-exit-1280: the exit ticket.
-- Figures (flux, graph, rod) seen in the theory captures: unchanged, legible, nothing clipped.
-- Not opened: the Ennusta and Tutki captures for the two reworded choices (text-only changes, no layout effect).
+- fi-easy: sim-1280, sim-390, sim-t25/t50/t100 as listed below; extra-fy7-5-jalkeen-sisalla-1280, jalkeen-valmis-390 and ennen-sisalla-1280 (before/after).
+- Delta (drawing code only): field region gradient, crosses with pale edge, coil shadow and round-wire turns, curve glow, glow and highlight on dots, white-edged arrow. Compared before and after: labels, axes, units, colours (B green, v blue) and positions unchanged; the crosses, arrow and axis labels are still crisp; the glow does not hide the curves; the coil's shadow does not clash with the field.
+- Opening, theory, figures and exercises are untouched in the delta (exercises reviewed earlier).
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

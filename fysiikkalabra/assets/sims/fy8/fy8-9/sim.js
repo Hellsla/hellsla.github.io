@@ -90,18 +90,31 @@ new p5((p) => {
   function nuclei(S, tau, N) {
     const { gx, gy, gs } = G, cols = S.N0 === 20 ? 5 : Math.round(Math.sqrt(S.N0)), rows = Math.ceil(S.N0 / cols);
     const cell = gs / Math.max(cols, rows), ox = gx + (gs - cols * cell) / 2, oy = gy + (gs - rows * cell) / 2;
-    p.noStroke(); p.fill(...PAPER); p.rect(gx - 6, gy - 6, gs + 12, gs + 12, 6);
+    const cv = p.drawingContext;
+    cv.save(); const ps = cv.createLinearGradient(0, gy + gs + 6, 0, gy + gs + 6 + 7 * sk); ps.addColorStop(0, 'rgba(31,41,51,0.15)'); ps.addColorStop(1, 'rgba(31,41,51,0)');
+    cv.fillStyle = ps; cv.fillRect(gx - 2, gy + gs + 6, gs + 4, 7 * sk);                                           // the tray's shadow on the page
+    const pv = cv.createRadialGradient(gx + gs / 2, gy + gs / 2, gs * 0.15, gx + gs / 2, gy + gs / 2, gs * 0.95);
+    pv.addColorStop(0, 'rgb(252,250,244)'); pv.addColorStop(0.65, `rgb(${PAPER.join(',')})`); pv.addColorStop(1, `rgb(${PAPER.map((v) => Math.round(v * 0.95)).join(',')})`);
+    cv.fillStyle = pv; cv.beginPath(); cv.roundRect(gx - 6, gy - 6, gs + 12, gs + 12, 6); cv.fill(); cv.restore();
     p.noFill(); p.stroke(...RULEC); p.strokeWeight(1.5); p.rect(gx - 6, gy - 6, gs + 12, gs + 12, 6);
     const r = cell * 0.36;
     for (let i = 0; i < S.N0; i++) {
       const cx = ox + (i % cols + 0.5) * cell, cy = oy + (Math.floor(i / cols) + 0.5) * cell;
       if (tau[i] > t) {                                   // undecayed: a filled disc
-        p.noStroke(); p.fill(...HEATC); p.circle(cx, cy, 2 * r);
-        if (r > 6) { p.fill(...HEATL); p.circle(cx - r * 0.3, cy - r * 0.3, r * 0.7); }
+        if (r > 3) {                                      // a sphere lit from the upper left, a thin shadow under it
+          p.noStroke(); p.fill(31, 41, 51, 28); p.circle(cx + r * 0.12, cy + r * 0.2, 2 * r);
+          const bg = cv.createRadialGradient(cx - 0.35 * r, cy - 0.35 * r, 0.1 * r, cx, cy, r);
+          bg.addColorStop(0, `rgb(${HEATL.join(',')})`); bg.addColorStop(0.55, `rgb(${HEATC.join(',')})`); bg.addColorStop(1, `rgb(${HEATC.map((v) => Math.round(v * 0.78)).join(',')})`);
+          cv.save(); cv.fillStyle = bg; cv.beginPath(); cv.arc(cx, cy, r, 0, 2 * Math.PI); cv.fill(); cv.restore();
+        } else { p.noStroke(); p.fill(...HEATC); p.circle(cx, cy, 2 * r); }
       } else {                                            // decayed: a grey ring; a fresh decay flashes and sends a ray
         const age = t - tau[i];
         if (age < FLASH && r > 1.5) {
           const u = age / FLASH, a = (i * 2.399963) % (2 * Math.PI);
+          if (r > 3) {                                    // a soft glow where the nucleus has just decayed
+            const fg = cv.createRadialGradient(cx, cy, r * 0.3, cx, cy, r * 2.8); fg.addColorStop(0, `rgba(${HEATL.join(',')},${0.6 * (1 - u)})`); fg.addColorStop(1, `rgba(${HEATL.join(',')},0)`);
+            cv.save(); cv.fillStyle = fg; cv.beginPath(); cv.arc(cx, cy, r * 2.8, 0, 2 * Math.PI); cv.fill(); cv.restore();
+          }
           p.noFill(); p.stroke(HEATL[0], HEATL[1], HEATL[2], 255 * (1 - u)); p.strokeWeight(Math.max(1.5, r * 0.4));
           p.circle(cx, cy, 2 * r * (1 + 1.6 * u));
           p.stroke(HEATC[0], HEATC[1], HEATC[2], 255 * (1 - u)); p.strokeWeight(Math.max(1.2, r * 0.25));
@@ -133,14 +146,16 @@ new p5((p) => {
     p.endShape(); p.drawingContext.setLineDash([]);
     // the series: N steps down by one at each decay, drawn up to the current time
     const ts = tau.filter((x) => x <= t).sort((a, b) => a - b);
-    p.stroke(...HEATC); p.strokeWeight(3 * sk); p.strokeJoin(p.ROUND);
-    p.beginShape();
     let n = S.N0, x = 0;
-    p.vertex(GX(0), GY(n));
-    for (const d of ts) { p.vertex(GX(d), GY(n)); n -= 1; p.vertex(GX(d), GY(n)); x = d; }
-    p.vertex(GX(t), GY(n));
-    p.endShape();
-    // the current point
+    const pts = [[GX(0), GY(n)]];
+    for (const d of ts) { pts.push([GX(d), GY(n)]); n -= 1; pts.push([GX(d), GY(n)]); x = d; }
+    pts.push([GX(t), GY(n)]);
+    for (const [c4, wgt] of [[[255, 255, 255, 200], 6], [[...HEATC, 255], 3]]) {   // the steps on a white edge: clear over the dashed law
+      p.noFill(); p.stroke(...c4); p.strokeWeight(wgt * sk); p.strokeJoin(p.ROUND);
+      p.beginShape(); for (const [px, py] of pts) p.vertex(px, py); p.endShape();
+    }
+    // the current point, on a halo
+    p.noStroke(); p.fill(...HEATC, 42); p.circle(GX(t), GY(n), 24 * sk);
     p.stroke(255); p.strokeWeight(2 * sk); p.fill(...HEATC); p.circle(GX(t), GY(n), 13 * sk);
     // axes with filled arrowheads
     p.stroke(...INKC); p.strokeWeight(2.5 * sk); p.line(ox, oy, x1 + 12 * sk, oy); p.line(ox, oy, ox, y1 - 12 * sk);

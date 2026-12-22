@@ -219,7 +219,7 @@
             "feedback": "At the speed $7.60\\,\\text{km/s}$ the lowest altitude is about $155\\,\\text{km}$, so the orbit is not a circle. Increase the speed in small steps until the lowest and highest altitudes are almost the same."
           },
           {
-            "value": 30.8,
+            "value": 31.6,
             "feedback": "In the calculation you put the altitude $h = 400\\,\\text{km}$ in place of the distance $r$. The orbital radius is measured from the centre of the Earth: $r = 6371\\,\\text{km} + 400\\,\\text{km} = 6771\\,\\text{km}$."
           }
         ],

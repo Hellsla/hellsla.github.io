@@ -423,6 +423,8 @@ Vakiotermi nolla kertoo, että nollakohta on oikein, ja kulmakerroin $1{,}02$ ke
 
 Toistaminen vaimentaa satunnaisvirheen vaikutusta keskiarvossa, koska liian suuret ja liian pienet lukemat kumoavat osittain toisensa. Systemaattinen virhe on kuitenkin joka punnituksessa sama, joten keskiarvo on yhtä paljon väärin kuin yksittäinen lukema. Virhe korjataan jakamalla lukemat kulmakertoimella $1{,}02$ tai kalibroimalla vaaka punnuksen avulla.
 
+Akselit nimetään yksiköineen: vaaka-akselilla $m_\text{punnus}\ (\text{g})$ ja pystyakselilla lukemien keskiarvo $(\text{g})$. Kulmakertoimella ei ole yksikköä, koska se on kahden massan suhde.
+
 ### Yleisiä virheitä
 - Kaikkia poikkeamia pidetään satunnaisina, koska ne ovat pieniä; ne ovat kuitenkin kaikki samaan suuntaan.
 - Virhettä pidetään vakiona $2\,\text{g}$:na, ja korjauksessa vähennetään lukemasta $2\,\text{g}$; virhe on suhteellinen.
@@ -525,6 +527,8 @@ Tulos on $v = (0{,}477 \pm 0{,}014)\,\text{m/s}$, kun epävarmuudessa pidetään
 **Mallivastaus:** *Mittakaavan tarkistus.* Jos mittanauha on lähempänä kameraa kuin auto tai kamera kuvaa vinosti, videon metri ei ole auton kulkulinjalla metri. Silloin kaikki paikat ja nopeus ovat samassa suhteessa väärin, eikä virhe näy pisteiden hajonnassa. Mittanauha asetetaan auton kulkulinjalle, kamera kohtisuoraan liikettä vastaan ja riittävän kauas, ja mittakaava tarkistetaan mittaamalla videolta jokin toinen tunnettu pituus.
 
 *Lisää ja pidempää aineistoa.* Kun auto kuvataan pidemmältä matkalta ja paikka merkitään esimerkiksi $0{,}1\,\text{s}$:n välein, kulmakerroin määräytyy useammasta pisteestä ja pidemmältä väliltä. Silloin yhden pisteen merkitsemisvirhe vaikuttaa vähemmän, ja jyrkimmän ja loivimman suoran ero pienenee. Toistetut ajot kertovat lisäksi, vaihteleeko auton nopeus ajosta toiseen.
+
+Parannuksen vaikutus voidaan arvioida suuruusluokkana: kaksi kertaa pidempi matka kasvattaa kulmakertoimen laskemiseen käytettyä siirtymää noin kaksinkertaiseksi, jolloin saman paikan lukuvirheen suhteellinen vaikutus kulmakertoimeen puolittuu.
 
 ### Hyväksytään myös
 - b-kohdassa laskimen tai taulukkolaskennan suoran sovitus ilman pistettä $1{,}5\,\text{s}$: $v = 0{,}477\,\text{m/s}$ ja vakiotermi $0{,}358\,\text{m}$. Nopeudet $0{,}46$–$0{,}50\,\text{m/s}$ hyväksytään.
@@ -724,6 +728,8 @@ k &= 0{,}49\,\text{N} : 0{,}017\,\text{m} \\
 &= 28{,}8\,\text{N/m}
 \end{aligned}
 $$, ja se mahtuu laskettuun väliin $28{,}8\ldots 31{,}3\,\text{N/m}$. Jousi, joka venyy $10\,\text{cm}$ kolmen newtonin voimalla (noin $0{,}3\,\text{kg}$:n massa), on tavallinen laboratoriojousi.
+
+Järkevyys: jousivakio $30\,\text{N/m}$ on järkevä, koska massa $0{,}10\,\text{kg}$ ($0{,}98\,\text{N}$) venyttäisi jousta noin $3{,}3\,\text{cm}$.
 
 ### b)
 **Annettu:** a-kohdan kuvaaja ja suorat; sovitetun suoran leikkaus $F_\text{v}$-akselilla on $-0{,}002\,\text{N}$; rajasuorat leikkaavat $x$-akselin kohdissa $-0{,}20\,\text{cm}$ ja $+0{,}27\,\text{cm}$
@@ -926,6 +932,8 @@ $$ eli noin $2{,}7\,\%$ pidempi kuin oletettu. Kuvataajuus olisi silloin nimelli
 
 Vaaka-akselille tulee $L\ (\text{m})$ ja pystyakselille $T^2\ (\text{s}^2)$, tasaiset asteikot. Pisteet $(L,\ T^2)$ merkitään erillisinä ja niiden lomaan sovitetaan yksi suora. Jos $(L,\ T)$ piirrettäisiin, pisteet muodostaisivat käyrän, josta kulmakerrointa ei voisi lukea. Suoran vakiotermi on noin $-0{,}003\,\text{s}^2$, eli lähes nolla, kuten malli ennustaa. Suoraa ei silti pakoteta origon kautta.
 
+Sarakkeiden yksiköt ovat $\text{m}$ ja $\text{s}^2$. $T^2$ annetaan kahdella desimaalilla, koska $t_{10}$ on mitattu $0{,}1\,\text{s}$:n tarkkuudella.
+
 ### b)
 **Annettu:** a-kohdan $(L,\ T^2)$-suora
 **Kysytty:** putoamiskiihtyvyys $g$ yksikössä $\text{m/s}^2$
@@ -945,6 +953,14 @@ Vaaka-akselille tulee $L\ (\text{m})$ ja pystyakselille $T^2\ (\text{s}^2)$, tas
 joten $T = \sqrt{6{,}06\,\text{s}^2} \approx 2{,}5\,\text{s}$.
 
 Arvio on ekstrapolointi: $1{,}50\,\text{m}$ on $\tfrac{1{,}50}{0{,}80} \approx 1{,}9$-kertainen suurimpaan mitattuun pituuteen nähden, joten tulos on mallin ennuste. Se on kohtuullisen luotettava, koska ekstrapolointi on alle kaksinkertainen ja pisteet ovat hyvin suoralla. Malli pätee vain pienillä heilahduskulmilla, alle noin $10^\circ$, ja kun lanka on kevyt ja kuula pieni. Suurella heilahduskulmalla jaksonaika on pidempi kuin malli antaa, joten kulmakerroin kasvaa ja $g$ saadaan liian pieneksi.
+
+Järkevyys: teoriasta $$
+\begin{aligned}
+T &= 2\pi\sqrt{L/g} \\
+&= 2\pi\sqrt{1{,}50/9{,}81}\,\text{s} \\
+&\approx 2{,}46\,\text{s}
+\end{aligned}
+$$, joten arvio $2{,}5\,\text{s}$ sopii.
 
 ### Yleisiä virheitä
 - a-kohdassa piirretään $(L,\ T)$-kuvaaja ja sovitetaan siihen suora, tai pituutta ei muuteta metreiksi.
@@ -968,6 +984,8 @@ Arvio on ekstrapolointi: $1{,}50\,\text{m}$ on $\tfrac{1{,}50}{0{,}80} \approx 1
 **Vastaus:** $a \approx -2{,}99\,\text{m/s}^2$, kolme merkitsevää numeroa kuten nopeuksissa. Miinusmerkki kertoo, että kiihtyvyys on vastakkainen nopeudelle eli auto hidastuu.
 **Järkevyys:** Hidastuvuus noin $3\,\text{m/s}^2$ on kohtalaista jarrutusta, selvästi alle $g$:n (hätäjarrutuksessa hidastuvuus on $7$–$9\,\text{m/s}^2$). Riveillä $t = 3\,\text{s}$ ja $t = 5\,\text{s}$ saadaan $a = \dfrac{(21{,}5 - 43{,}0)/3{,}6\,\text{m/s}}{2\,\text{s}} = -2{,}99\,\text{m/s}^2$, sama arvo.
 
+Rivit $t = 3\ldots 6\,\text{s}$ ovat samalla suoralla: nopeus pienenee joka sekunti noin $2{,}9$–$3{,}1\,\text{m/s}$, joten tasaisen hidastuvuuden suora on perusteltu.
+
 ### b)
 **Annettu:** a-kohdan nopeudet $\text{m/s}$: $15{,}0$ hetkillä $0$–$2\,\text{s}$, sitten tasainen laskeminen nollaan hetkellä $7\,\text{s}$; $a = -3{,}0\,\text{m/s}^2$
 **Kysytty:** kuljettu matka $s$ hetkestä $t = 0$ pysähtymiseen
@@ -978,6 +996,8 @@ Arvio on ekstrapolointi: $1{,}50\,\text{m}$ on $\tfrac{1{,}50}{0{,}80} \approx 1
 **Vastaus:** $s \approx 67{,}5\,\text{m}$. Kaksi merkitsevää numeroa ($68\,\text{m}$) on myös perusteltu, koska aika $2{,}0\,\text{s}$ ja $5{,}0\,\text{s}$ on annettu kahdella numerolla; molemmat hyväksytään.
 **Järkevyys:** Jarrutusmatka $\dfrac{v_0^2}{2|a|} = \dfrac{(15{,}0\,\text{m/s})^2}{2 \cdot 3{,}0\,\text{m/s}^2} = 37{,}5\,\text{m}$ vastaa kolmion alaa. Keskinopeus on $\tfrac{67{,}5\,\text{m}}{7\,\text{s}} = 9{,}6\,\text{m/s}$, alle alkunopeuden $15\,\text{m/s}$, kuten pitää.
 
+Oletus: nopeus muuttuu tasaisesti rivien välillä, hidastuvuus on vakio ja kuvaaja on suora, joten pinta-ala on suorakulmio ja kolmio.
+
 ### c)
 **Kysytty:** miksi vain osa riveistä kuuluu jarrutuksen suoralle, ja mitä jatkaminen hetkeen $8\,\text{s}$ antaisi
 **Periaate:** Sovite pätee vain välillä, jolla sen oletus toteutuu. Jarrutuksen malli on tasainen hidastuvuus, ja se kuvaa autoa vain, kun auto liikkuu ja jarruttaa.
@@ -986,6 +1006,8 @@ Arvio on ekstrapolointi: $1{,}50\,\text{m}$ on $\tfrac{1{,}50}{0{,}80} \approx 1
 Jarrutuksen suora leikkaa nolla-akselin hetkellä $t \approx 7{,}0\,\text{s}$. Jatkettuna hetkeen $8\,\text{s}$ se antaisi nopeuden $$\begin{aligned} &15{,}0\,\text{m/s} \\ &\quad - 2{,}99\,\text{m/s}^2 \cdot 6\,\text{s} \\ &\approx -2{,}9\,\text{m/s}, \end{aligned}$$
 
 eli auto peruuttaisi. Se on mallin ekstrapolointi pätevyysalueen ulkopuolelle: jarru pysäyttää auton, mutta ei käännä sitä takaisin.
+
+Loki antaa nopeuden vain sekunnin välein: auto on pysähtynyt viimeistään hetkellä $7\,\text{s}$, ja suora antaa tarkemman arvion $7{,}0\,\text{s}$.
 
 ### Yleisiä virheitä
 - a-kohdassa nopeuksia ei muunneta yksikköön $\text{m/s}$ ennen jakamista, jolloin kiihtyvyys tulee yksikössä $\text{km/h}$ sekunnissa, tai kiihtyvyyden merkki unohtuu.

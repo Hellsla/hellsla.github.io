@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: eb9ef072c678baf2
+CONTENT-HASH: a4582a0dbd5f5f81
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fig 6 (Ydinajatus, 390 px) — the labels \overline{v}_1…\overline{v}_4 and the equalities in the right panel are small on a phone — optional: enlarge the figure's text slightly the next time the teacher approves a figure round.
+- [Minor] sim canvas at 360 px (collage, "Jälkeen") — the soft shadow band at the panel's top edge is slightly darker than the rest; purely decorative, no action needed unless the teacher wants it lighter.
 
 ## Checked
-- Delta: the sim.js change removes the line "Siniset nuolet ovat nopeusvektoreita…" under the simulation. Opened sim-390 and sim-1280: layout intact, nothing clipped, labels and readout in LaTeX, controls in order, and the lead text under the boxes still explains the vectors. The vector panel is labelled \overline{v}_1, \overline{v}_2, \Delta\overline{v}, so the removed note is not needed.
-- Opened contact-1 (top, sim, figs 1–9, start of the worked example), top-390, fig-2-390 and fig-6-390. The teacher-approved pictures and figures render cleanly, the velocities are blue, and the hero (hero.webp) and the option figures are legible at 390 px.
-- Teacher-approved figures and the tests/sims assertion change were judged by their captures only. No text changed, so no Finnish or typography review was needed.
+- Delta: sim.js drawing only (shadows, gradient puck, stake, string helper, panel paper and edge shadow, fainter skate marks, vArrow/dot tweaks). No text changed.
+- Opened the before/after collage fy5-3-ennen-jalkeen.png (360, 390, 1280 px; start, rotating, string cut) and the captures sim-390, sim-1280, sim-t50-390.
+- Layout survived: nothing clipped, canvas labels (r, 1 m, v, v1, v2, Δv) stay LaTeX and legible, velocities blue, Δv in ink, readout and controls in order, the rink's edge shadow does not cover the vector panel.
+- The puck, stake and string are clearly separate from the dashed circle and the vectors; the added shading does not suggest any extra force or vector.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

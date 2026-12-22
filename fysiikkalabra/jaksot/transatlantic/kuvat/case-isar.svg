@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300">
+<g stroke="var(--kr-navy,#012169)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<rect x="72" y="150" width="36" height="100" rx="4" fill="var(--surface,#fff)"/><rect x="72" y="84" width="36" height="66" rx="4" fill="var(--surface,#fff)"/><path d="M72 84C72 60 90 44 90 38C90 44 108 60 108 84Z" fill="var(--kr-pink,#FCA5C7)"/><path d="M78 250L72 270H108L102 250Z" fill="var(--kr-pink,#FCA5C7)"/><path d="M30 150H150" stroke-dasharray="6 6"/>
+<rect x="250" y="170" width="36" height="76" rx="4" fill="var(--surface,#fff)" opacity=".6"/><path d="M268 124V160M268 160l-7-10M268 160l7-10" stroke-dasharray="4 7"/>
+<rect x="250" y="60" width="36" height="50" rx="4" fill="var(--surface,#fff)"/><path d="M250 60C250 44 268 34 268 28C268 34 286 44 286 60Z" fill="var(--kr-pink,#FCA5C7)"/>
+<path d="M320 210A120 120 0 0 1 440 90" stroke-dasharray="2 9"/><path d="M440 90l-14 2M440 90l-6 13"/>
+<rect x="376" y="130" width="14" height="14" fill="var(--kr-pink,#FCA5C7)"/><rect x="400" y="112" width="14" height="14" fill="var(--kr-pink,#FCA5C7)"/><rect x="418" y="134" width="14" height="14" fill="var(--kr-pink,#FCA5C7)"/><rect x="396" y="152" width="14" height="14" fill="var(--kr-pink,#FCA5C7)"/><rect x="372" y="156" width="14" height="14" fill="var(--kr-pink,#FCA5C7)"/><rect x="424" y="112" width="14" height="14" fill="var(--kr-pink,#FCA5C7)"/>
+</g>
+</svg>

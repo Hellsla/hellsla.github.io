@@ -11,14 +11,16 @@ a number is written in the language's own way, so the author puts the dollar sig
 
     { "v": 1, "nimi": "...",
       "variantit": { "<variant id>": { "tilanne": "..." | { "<context id>": "...", "*": "..." }, "kysymys": "...",
-                                        "ratkaisu": ["step 1", ..., "step 7"], "sn_huomautus": true (optional) } },
+                                        "ratkaisu": ["step 1", ..., "step 7"], "sn_huomautus": true (optional),
+                                        "vaihtoehdot": { "<option id>": "label" }       (a `valinta` variant: one label per option, placeholders allowed),
+                                        "kuva_alt": "..." (required where the variant has a `kuva`, in every language, and only there) } },
       "virheet": { "<error id>": "feedback" } }
 
   python scripts/rutiini_sivu.py check     the text files against their templates (every variant, context and error has its text)
 """
-import json, pathlib, sys
+import json, pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-import rutiini
+import rutiini, mathlayout
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 TEXT_KEYS = ("title", "new", "counter", "sn_note", "clear")      # lang/<lang>.json "rutiini" (T1-T3, T6, T7; the others are existing texts)
@@ -118,6 +120,16 @@ def problems(tpl, txt):
             if missing: out.append(f"{tpl['id']}/{v['id']}: no tilanne for the contexts {missing}")
         elif not (isinstance(sit, str) and sit.strip()): out.append(f"{tpl['id']}/{v['id']}: tilanne missing")
         if not str(t.get("kysymys", "")).strip(): out.append(f"{tpl['id']}/{v['id']}: kysymys missing")
+        if v.get("tyyppi") == "valinta":
+            labels = t.get("vaihtoehdot") or {}
+            ids = [o["id"] for o in v["vaihtoehdot"]]
+            if set(labels) != set(ids) or not all(isinstance(x, str) and x.strip() for x in labels.values()): out.append(f"{tpl['id']}/{v['id']}: vaihtoehdot must give one label for each of {ids}")
+            for o in v["vaihtoehdot"]:
+                if o.get("virhe") and o["virhe"] not in txt.get("virheet", {}): out.append(f"{tpl['id']}/{v['id']}: no feedback for the error {o['virhe']}")
+        elif t.get("vaihtoehdot"): out.append(f"{tpl['id']}/{v['id']}: vaihtoehdot in a variant that is not a choice")
+        has_alt = bool(str(t.get("kuva_alt", "")).strip())
+        if v.get("kuva") and not has_alt: out.append(f"{tpl['id']}/{v['id']}: kuva_alt missing (the alt text of the picture is required in every language)")
+        if has_alt and not v.get("kuva"): out.append(f"{tpl['id']}/{v['id']}: kuva_alt but the variant has no kuva")
         steps = t.get("ratkaisu")
         if not (isinstance(steps, list) and len(steps) == 7 and all(isinstance(s, str) and s.strip() for s in steps)):
             out.append(f"{tpl['id']}/{v['id']}: ratkaisu must have the seven steps of rule 7")
@@ -131,16 +143,85 @@ def problems(tpl, txt):
     return out
 
 
+_TABLES = {}   # template content -> its table: generating one takes seconds (rutiini.make_instance) and the table is the same in every language (46.9: FY9 and three languages)
+
+
 def table_json(tpl):
     """The instance table of a template in the compact form the script reads: per variant its answer unit, check and rows
-    [context, {variable: value}, answer, sn, [[error id, value], ...]]."""
+    [context, {variable: value}, answer, sn, [[error id, value], ...]]. Memoised by the template's content."""
+    key = json.dumps(tpl, sort_keys=True, ensure_ascii=False, default=str)
+    if key not in _TABLES: _TABLES[key] = _table_json(tpl)
+    return _TABLES[key]
+
+
+def _table_json(tpl):
     units = rutiini.Units(rutiini.UNITS_FILE)
     table, _ = rutiini.build(tpl, units)
-    return [{"id": v["variantti"], "paino": v["paino"], "tarkistus": v["tarkistus"], "yksikko": v["yksikko"],
-             "rivit": [[i["k"], i["p"], i["a"], i["sn"], [[m["id"], m["a"]] for m in i["m"]]] for i in v["ilmentymat"]]} for v in table["variantit"]]
+    out = []
+    for v in table["variantit"]:
+        d = {"id": v["variantti"], "paino": v["paino"], "tarkistus": v["tarkistus"], "yksikko": v["yksikko"],
+             "rivit": [[i["k"], i["p"], i["a"], i["sn"], [[m["id"], m["a"]] for m in i["m"]]] for i in v["ilmentymat"]]}
+        if v.get("tyyppi") == "valinta": d["vaihtoehdot"] = v["vaihtoehdot"]       # [[option id, error id or null], ...]; the row's answer is an option id
+        if v.get("kuva"): d["kuva"] = [v["kuva"]["src"], v["kuva"]["w"], v["kuva"]["h"]]   # the picture is the same in every language; its alt text is the variant's `kuva_alt`
+        out.append(d)
+    return out
 
 
-def data(code, lang, T, tpls=None, root=None, text_root=None, gate=False):
+def pictures(code, root=None):
+    """The picture files (pics/<course>/<file>) the course's templates use, for build.py to copy."""
+    return sorted({v["kuva"] for tpl, _ in templates(code, root) for v in tpl["varianttia"] if v.get("kuva")})
+
+
+SHORT_MAX = 34   # a formula of fewer characters (with each {{value}} as five) stays in the sentence: the formula of a step, `E_\\text{p}=\\tfrac12kx^2`
+_FORMULA = re.compile(r"(\$[^$\n]+?\$)")
+
+
+def _stack_sums(tex):
+    """`\\dfrac{a+b+c+d}{n}` with a sum of four terms or more -> the numerator on two lines (`\\substack`); a fraction cannot wrap, so a long mean
+    would run off a phone's screen. Returns tex unchanged when no numerator needs it."""
+    out, i = "", 0
+    while True:
+        j = tex.find("\\dfrac{", i)
+        if j < 0: return out + tex[i:]
+        k = j + len("\\dfrac{"); depth, terms, last = 1, [], k
+        while k < len(tex) and depth:
+            c = tex[k]
+            if c == "\\": k += 2; continue
+            if c == "{": depth += 1
+            elif c == "}": depth -= 1
+            elif c == "+" and depth == 1: terms.append(tex[last:k]); last = k + 1
+            k += 1
+        terms.append(tex[last:k - 1])
+        if len(terms) >= 4 and "\\left" not in tex[j:k]:
+            h = (len(terms) + 1) // 2
+            body = "+".join(t.strip() for t in terms[:h]) + "\\\\ {}+" + "+".join(t.strip() for t in terms[h:])
+            out += tex[i:j] + "\\dfrac{\\substack{" + body + "}}"
+        else: out += tex[i:k]
+        i = k
+
+
+def step_parts(step):
+    """A model-solution step as the parts the page draws: a text, or {"h": html} for a long calculation as the rows of scripts/mathlayout.py
+    (the same `eq-chain` the lesson pages use, so a long chain wraps on a phone instead of overflowing; 46.9, FY9's chains at 390 px). The formula
+    is judged with its {{placeholders}} as five characters, since the values are drawn in the browser. A step with no long formula stays a string."""
+    out, long_ = [], False
+    for part in _FORMULA.split(step):
+        if part.startswith("$") and part.endswith("$") and len(part) > 2:
+            tex = part[1:-1]
+            rows = mathlayout.chain_rows(tex) if len(re.sub(r"\{\{\w+\}\}", "00000", tex)) >= SHORT_MAX else None   # any calculation with a left side, not only mathlayout.is_long's: the values drawn later are longer than the placeholders
+            if rows and rows[0][0]:
+                wide = mathlayout.chain_html(rows)
+                stacked = [(a, _stack_sums(b)) for a, b in rows]
+                html = wide if stacked == rows else (wide.replace('class="eq-chain', 'class="eq-chain mj-wide', 1)
+                                                     + mathlayout.chain_html(stacked).replace('class="eq-chain', 'class="eq-chain mj-narrow', 1))
+                out.append({"h": html}); long_ = True; continue
+        if out and isinstance(out[-1], str): out[-1] += part
+        else: out.append(part)
+    if not long_: return step
+    return [x for x in out if x != ""]
+
+
+def data(code, lang, T, tpls=None, root=None, text_root=None, gate=False, up=""):
     """The JSON the page carries, or None when this language has no text for any template of the course. With gate (build.py) only the templates
     whose three reviews pass for the current fingerprint are on the page (46.3); a page with none is not built."""
     cards = []
@@ -149,12 +230,12 @@ def data(code, lang, T, tpls=None, root=None, text_root=None, gate=False):
         if ok is not None and tpl["id"] not in ok: continue
         txt = load_texts(code, lang, tpl["id"], text_root)
         if txt is None: continue
-        cards.append({"id": tpl["id"], "nimi": txt["nimi"], "varianttia": table_json(tpl), "tekstit": txt["variantit"], "virheet": txt.get("virheet", {})})
+        cards.append({"id": tpl["id"], "nimi": txt["nimi"], "varianttia": table_json(tpl), "tekstit": {k: dict(v, ratkaisu=[step_parts(x) for x in v["ratkaisu"]]) if "ratkaisu" in v else v for k, v in txt["variantit"].items()}, "virheet": txt.get("virheet", {})})
     if not cards: return None
     js = {k: T("js." + k) for k in JS_KEYS}
     ui = {k: T("rutiini." + k) for k in TEXT_KEYS}
     ui.update(check=T("lesson.check"), solution=T("lesson.solution"))
-    return {"v": 1, "lang": lang, "key": storage_key(code), "keep": KEEP, "js": js, "t": ui, "cards": cards}
+    return {"v": 1, "lang": lang, "up": up, "key": storage_key(code), "keep": KEEP, "js": js, "t": ui, "cards": cards}
 
 
 # Chapters that link to the course's routine page (work queue 46.6, teacher's decision 10 of the plan, T4): FY1 chapters fy1-2 and fy1-5...fy1-7 only,
@@ -195,7 +276,7 @@ def add_scripts(html, up=""):
     page is finished after rebase(), so the added links and the stylesheet to find carry the prefix themselves)."""
     html = html.replace(f'<link rel="stylesheet" href="{up}site.css">', f'<link rel="stylesheet" href="{up}vendor/katex/katex.min.css">\n<link rel="stylesheet" href="{up}site.css">', 1)
     return html.replace("</body>", f'<script src="{up}vendor/katex/katex.min.js"></script><script src="{up}vendor/katex/contrib/auto-render.min.js"></script>'
-                        f'<script src="{up}virhe.js"></script><script src="{up}rutiini.js"></script>\n</body>', 1)
+                        f'<script src="{up}virhe.js"></script><script src="{up}lesson.js"></script><script src="{up}rutiini.js"></script>\n</body>', 1)
 
 
 def check(root=None, text_root=None):

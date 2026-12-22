@@ -94,10 +94,19 @@ new p5((p) => {
   function picture(M, fh, U, uF, uA) {
     const H = L.gTop - 6, x1 = L.x1, x2 = x1 + M.r * PPM, R1 = radius(M.m1), R2 = radius(M.m2), cy = L.cy;
     const c = p.drawingContext, gr = c.createLinearGradient(0, 0, 0, H);
-    gr.addColorStop(0, 'rgb(23,30,44)'); gr.addColorStop(1, 'rgb(41,52,70)');
-    c.save(); c.fillStyle = gr; c.fillRect(0, 0, 600, H); c.restore();
+    gr.addColorStop(0, 'rgb(19,25,40)'); gr.addColorStop(0.6, 'rgb(31,40,58)'); gr.addColorStop(1, 'rgb(43,54,74)');
+    c.save(); c.fillStyle = gr; c.fillRect(0, 0, 600, H);
+    for (const [nx, ny, nr, col] of [[470, H * 0.3, 260, '86,110,170'], [120, H * 0.85, 220, '120,96,150']]) {   // two faint clouds of far-off dust
+      const ng = c.createRadialGradient(nx, ny, 10, nx, ny, nr); ng.addColorStop(0, `rgba(${col},0.2)`); ng.addColorStop(1, `rgba(${col},0)`);
+      c.fillStyle = ng; c.fillRect(0, 0, 600, H);
+    }
+    c.restore();
     p.noStroke();
-    for (let i = 0; i < 70; i++) { const sx = rnd(i) * 600, sy = rnd(i + 300) * H; p.fill(255, 255, 255, 90 + 120 * rnd(i + 700)); p.circle(sx, sy, 1 + 1.6 * rnd(i + 900)); }
+    for (let i = 0; i < 70; i++) {
+      const sx = rnd(i) * 600, sy = rnd(i + 300) * H, d = 1 + 1.6 * rnd(i + 900), al = 90 + 120 * rnd(i + 700);
+      p.noStroke(); p.fill(255, 255, 255, al); p.circle(sx, sy, d);
+      if (i % 9 === 0) { p.fill(255, 255, 255, 30); p.circle(sx, sy, 5 * d); p.stroke(255, 255, 255, al * 0.6); p.strokeWeight(0.7); p.line(sx - 3 * d, sy, sx + 3 * d, sy); p.line(sx, sy - 3 * d, sx, sy + 3 * d); }
+    }
     rock(x1, cy, R1, 1); rock(x2, cy, R2, 2);
     lab('$m_1$', x1 - R1 - 6 * U, cy + fh * 0.35, 'r', fh, [255, 255, 255]);
     lab('$m_2$', x2 + R2 + 6 * U, cy + fh * 0.35, 'l', fh, [255, 255, 255]);
@@ -127,11 +136,20 @@ new p5((p) => {
   function rock(x, y, R, seed) {
     const c = p.drawingContext; c.save();
     const g = c.createRadialGradient(x - R * 0.35, y - R * 0.35, R * 0.1, x, y, R);
-    g.addColorStop(0, 'rgb(196,186,170)'); g.addColorStop(1, 'rgb(108,100,92)');
-    c.fillStyle = g; c.beginPath(); c.arc(x, y, R, 0, 2 * Math.PI); c.fill(); c.restore();
-    p.noStroke(); p.fill(90, 84, 78, 150);
-    for (let i = 0; i < 4; i++) { const a = rnd(seed * 10 + i) * 6.28, d = R * 0.55 * rnd(seed * 20 + i); p.circle(x + d * Math.cos(a), y + d * Math.sin(a), R * (0.16 + 0.12 * rnd(seed * 30 + i))); }
+    g.addColorStop(0, 'rgb(222,212,196)'); g.addColorStop(0.6, 'rgb(168,158,144)'); g.addColorStop(1, 'rgb(112,104,96)');
+    c.fillStyle = g; c.beginPath(); c.arc(x, y, R, 0, 2 * Math.PI); c.fill();
+    c.beginPath(); c.arc(x, y, R, 0, 2 * Math.PI); c.clip();                // craters: a shaded hollow with a lit lower rim, inside the sphere
+    for (let i = 0; i < 4; i++) {
+      const a = rnd(seed * 10 + i) * 6.28, d = R * 0.55 * rnd(seed * 20 + i), cr = R * (0.16 + 0.12 * rnd(seed * 30 + i)) / 2, qx = x + d * Math.cos(a), qy = y + d * Math.sin(a);
+      p.noStroke(); p.fill(226, 216, 200, 120); p.circle(qx + cr * 0.18, qy + cr * 0.18, 2 * cr);
+      p.fill(110, 102, 94, 170); p.circle(qx, qy, 2 * cr);
+      p.fill(84, 78, 72, 130); p.circle(qx - cr * 0.2, qy - cr * 0.2, 1.3 * cr);
+    }
+    const sh = c.createRadialGradient(x - R * 0.4, y - R * 0.4, R * 0.6, x, y, R * 1.05);   // the side away from the light
+    sh.addColorStop(0, 'rgba(10,14,24,0)'); sh.addColorStop(1, 'rgba(10,14,24,0.2)'); c.fillStyle = sh; c.fillRect(x - R, y - R, 2 * R, 2 * R);
+    c.restore();
     p.noFill(); p.stroke(60, 56, 52); p.strokeWeight(1.5); p.circle(x, y, 2 * R);
+    p.stroke(236, 228, 214, 150); p.strokeWeight(1.2); p.arc(x, y, 2 * R - 2, 2 * R - 2, Math.PI * 1.05, Math.PI * 1.45);   // a rim of light
     p.noStroke(); p.fill(255); p.circle(x, y, 4);
   }
   function guide(x, yFrom, yTo) {
@@ -139,10 +157,15 @@ new p5((p) => {
   }
   function arrow(xa, ya, xb, yb, col, w, H, open) {                       // forces solid with a filled head, accelerations thin and open
     const dx = xb - xa, len = Math.abs(dx), s = Math.sign(dx) || 1, h = Math.min(H, len * 0.8);
-    p.stroke(...col); p.strokeWeight(w);
-    if (open) { p.line(xa, ya, xb, yb); p.line(xb, yb, xb - s * h, yb - h * 0.55); p.line(xb, yb, xb - s * h, yb + h * 0.55); return; }
-    p.line(xa, ya, xb - s * h * 0.8, yb);
-    p.noStroke(); p.fill(...col); p.triangle(xb, yb, xb - s * h, yb - h * 0.45, xb - s * h, yb + h * 0.45);
+    const DK = [14, 20, 32, 200];                                         // a dark rim keeps the arrow clear over the stars
+    if (open) {
+      for (const [c2, w2] of [[DK, w + 2.6], [col, w]]) { p.stroke(...c2); p.strokeWeight(w2); p.line(xa, ya, xb, yb); p.line(xb, yb, xb - s * h, yb - h * 0.55); p.line(xb, yb, xb - s * h, yb + h * 0.55); }
+      return;
+    }
+    p.strokeCap(p.SQUARE); p.stroke(...DK); p.strokeWeight(w + 2.6); p.line(xa, ya, xb - s * h * 0.8, yb);
+    p.stroke(...col); p.strokeWeight(w); p.line(xa, ya, xb - s * h * 0.8, yb); p.strokeCap(p.ROUND);
+    p.stroke(...DK); p.strokeWeight(1.3); p.strokeJoin(p.MITER); p.fill(...col); p.triangle(xb, yb, xb - s * h, yb - h * 0.45, xb - s * h, yb + h * 0.45);
+    p.strokeJoin(p.ROUND); p.noStroke();
   }
   function scaleBar(y, col, s, fh, U) {
     p.textSize(fh); const w = p.textWidth(s), xr = 590, xb1 = xr - w - 8 * U, xb0 = xb1 - BAR;
@@ -154,10 +177,12 @@ new p5((p) => {
   // --- F against r: a point for every distance visited at these masses, the current one in red ---
   function graph(M, fh, U) {
     const { gTop, gx0, gy0, gy1, gx1 } = L;
-    p.noStroke(); p.fill(255); p.rect(0, gTop, 600, L.H - gTop);
+    { const c = p.drawingContext; c.save(); const pg = c.createLinearGradient(0, gTop, 0, L.H);        // the graph's paper
+      pg.addColorStop(0, 'rgb(255,255,255)'); pg.addColorStop(1, 'rgb(246,248,251)'); c.fillStyle = pg; c.fillRect(0, gTop, 600, L.H - gTop); c.restore(); }
     p.stroke(220); p.strokeWeight(1); p.line(0, gTop, 600, gTop);
     const Fmax = GAMMA * M.m1 * M.m2 * 1e6 / 4 * 1e6, step = nice(Fmax / 4), ymax = Math.ceil(Fmax / step) * step;
     const X = (r) => gx0 + r / 10 * (gx1 - gx0), Y = (F) => gy0 - F / ymax * (gy0 - gy1);
+    p.noStroke(); p.fill(251, 250, 245); p.rect(gx0, gy1, gx1 - gx0, gy0 - gy1);                      // the plot area, like graph paper
     p.stroke(...RULEC); p.strokeWeight(1.5);
     for (let r = 2; r <= 10; r += 2) p.line(X(r), gy0, X(r), gy1);
     for (let F = step; F <= ymax + 1e-9; F += step) p.line(gx0, Y(F), gx1, Y(F));

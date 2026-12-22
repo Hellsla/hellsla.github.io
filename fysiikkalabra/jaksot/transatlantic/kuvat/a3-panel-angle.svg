@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300">
+<g stroke="var(--kr-navy,#012169)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<path d="M20 270H460"/>
+<circle cx="230" cy="48" r="22" fill="var(--kr-pink,#FCA5C7)"/>
+<path d="M230 14v-6M196 48h-8M264 48h8M206 24l-5-5M254 24l5-5" stroke-width="3"/>
+<path d="M190 96V218M186 208l4 10 4-10M230 96V190M226 180l4 10 4-10M270 96V160M266 150l4 10 4-10" stroke-width="3"/>
+<path d="M240 270V210"/>
+<g transform="rotate(-35 240 210)"><rect x="170" y="203" width="140" height="14" rx="3" fill="var(--kr-pink,#FCA5C7)"/>
+<path d="M205 203v14M240 203v14M275 203v14" stroke-width="2"/></g>
+<path d="M240 210H345" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M300 210A60 60 0 0 0 289 176" stroke-width="3"/>
+<circle cx="404" cy="198" r="26" fill="var(--surface,#fff)"/>
+<path d="M404 198l10-12" stroke-width="3"/>
+<rect x="378" y="238" width="52" height="16" rx="3" fill="var(--surface,#fff)"/>
+<path d="M300 166H340V198H378M340 198V246H378M430 246H440V198H430" stroke-width="3"/>
+</g>
+</svg>

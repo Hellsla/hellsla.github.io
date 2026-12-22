@@ -22,6 +22,14 @@
    "question": "What can we measure about light and electrons ourselves, and how sure can we be of our numbers?"
   },
   {
+   "id": "theory-visit",
+   "stage": "herata",
+   "type": "theory",
+   "sections": [
+    "Visit"
+   ]
+  },
+  {
    "id": "review",
    "stage": "herata",
    "type": "choice",

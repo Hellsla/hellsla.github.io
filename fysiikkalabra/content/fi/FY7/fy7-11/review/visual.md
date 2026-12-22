@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 5df30b79ce516816
+CONTENT-HASH: 8af04506d8a0be9d
 
 ## Blocking
 
 ## Polish
-- [Minor] sim canvas (fy7-11-sim-390/1280) — The diff removed the note "Katkoviivat ovat pintojen normaalit ja tulevan säteen jatke." The dashed normals and the extension of the incoming ray now have no explanation beside the picture. This fits the UI line (less text). Check that Käyttöohje or Laskennan selitys says what the dashed lines are. Otherwise a label is enough.
+- [Minor] sim canvas, case A=70°, α1=25° at 390 px (extra-...-jalkeen-flint-A70-a25-kokonaisheijastus-390) — the label α1 touches the incoming beam and its new glow; it did so before, the glow only adds a little — no change needed, optionally nudge the label away from the beam.
 
 ## Checked
-- Delta: the diff removes one `p.createP` note from sim.js. It also changes the test JSON and six teacher-approved pictures (hero, scene, drop, observer, prism, prism-angles). I did not judge the pictures' design, since the teacher approved them.
-- Opened fy7-11-sim-390 and fy7-11-sim-1280: canvas, labels (A, α1, 400 nm and 700 nm scale) and readout are legible. Sliders and boxes are intact, no clipping or overflow, layout survived the removal.
-- Opened fy7-11-top-390 (hero) and fig-1, fig-2, fig-3, fig-4 and fig-6 at 390 px: legible, uncluttered, colours consistent, labels not cramped.
-- Did not open fig-5 or fig-7 (unchanged), nor the exercise or theory captures.
+- Delta: only the drawing code of sim.js changed (vignette, screen gradient, prism glass and inner line, beam and ray glow, rounded spectrum bar); no text, controls or positions.
+- Opened this language's fy7-11-sim-390 and fy7-11-sim-1280: canvas labels (A, α1, 400 nm, 700 nm), readout, sliders, select intact; no clipping or overflow.
+- Opened after captures: alku-390, flint-A60-a40-1280, flint-A70-a25-kokonaisheijastus-1280 and -390, vesi-A30-a70-1280; before captures flint-A60-a40-1280 and the TIR 390 for comparison.
+- Rays and normals stay clearly readable; the glow is faint and does not hide the coloured rays or the dashed lines; the screen and spectrum bar look cleaner. Contrast of white labels on the darker corners is good. Geometry is unchanged.
+- Did not reopen the unchanged figures, theory or exercise captures.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

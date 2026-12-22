@@ -1,19 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: bc2f14246b7773ee
+CONTENT-HASH: c77377a818548828
 
 ## Blocking
-None.
 
 ## Polish
-- Blocks 2 and 3 are answered by the sentence right before them; consider a variant (100 km above the ground, or 3r) so the student applies rather than recalls. Not blocking.
-- Stop blocks have the same wording across fi, en and fi-easy (fi-easy answer 1 in simpler sentences); language clean in each.
+- assets/sims/fy5/fy5-5/sim.js (scale bar, top right) — in the 1280 px capture the "50 µN" label touches the canvas edge and its last letter looks clipped; at 390 px it fits — leave more right margin for the scale-bar label.
 
 ## Checked
-Scope: only the 3 pysahdy blocks (teacher 2026-11-20).
-1. After the apple/Earth paragraph: fits, physics correct (a = F/m, Moon smaller mass). Answerable from the paragraph. The figcaption already states equal forces, so it is a fair transfer, not a giveaway.
-2. After the sphere paragraph: correct (Earth radius about 6378 km, equatorial). The paragraph's last sentence states the answer, so this is recall, not reasoning.
-3. After the graph: 417/4 = 104.25, matches the graph; answerable. The dashed 2r => F/4 annotation and the preceding text nearly give it away, so it is easy.
-Placement sensible (after each paragraph); nothing later pre-empted that I could find in the packet. Rendering comes from scripts/stopthink.py; I did not open it in a browser, and the packet has no capture of opened answers at 360 px.
-
-## Vanhan sisällön löydökset
-None noted.
+- Change is graphics only: the starry backdrop and the shaded spheres are legible, and the F1/F2 (red) and a1/a2 (orange) arrows, m1/m2, r dimension line, scale bars and graph are unchanged and still readable.
+- Red force and orange acceleration arrows stay distinct against the dark backdrop; the labels carry the meaning, so colour is not the only cue.
+- The spheres are still drawn to scale; the sizes of m1 and m2 are visibly different, as the caption says.
+- The graph (F against r, red point) is on a light panel, readable at 390 and 1280 px; the axis labels are intact.
+- Readout, sliders, Clear graph, and the How to use / Assumptions / How the calculation works boxes are unchanged and show at 390 px.
+- Lesson text, inquiry.json and the predictions are untouched; the predictions are still refutable by the sim values (F1 = F2, F x r^2 constant).

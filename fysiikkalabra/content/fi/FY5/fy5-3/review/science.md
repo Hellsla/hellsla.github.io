@@ -1,22 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: eb9ef072c678baf2
+CONTENT-HASH: a4582a0dbd5f5f81
 
 ## Blocking
 
 ## Polish
-- assets/sims/fy5/fy5-3/sim.js:836 — `before` is clamped to `rel.t` after the release, so in the first T/12 after the cut the panel shows Δv̄ = 0. The real velocity T/12 earlier was still on the circle, so this contradicts the howto ("nopeuden v̄₁ kahdestoistaosakierroksen takaa"). The end state (Δv̄ = 0 on the straight line) is right. Fix: say in `calc` that after the release v̄₁ is taken no earlier than the release, or keep the label as it is.
-- assets/sims/fy5/fy5-3/sim.js:836 — before Käynnistä (t = 0, puck still) the readout already shows |Δv̄| = 1,63 m/s, taken from the circle extrapolated to t < 0. This is harmless because the model is the circling state, but a student may wonder. Fix: show the panel only once t ≥ T/12, or accept as is.
-- lesson.md:152 — "kokonaisvoima osoittaa ympyrän keskipisteen puolelle eli radan sisäpuolelle" is right. For uniform motion, "kohti keskipistettä" would be exact and would match the next chapter.
-- lesson.md:187 aria-label — "A ja B ovat samalla säteellä" reads as "at the same radius". The meaning is "on the same radial line" ("samalla säteen suuntaisella viivalla").
+- lesson.md:173 — the `kaavat` line names the formula *kierrostaajuus*, but the text, the glossary and the sim all call f *pyörimistaajuus*. A student sees two names for the same quantity. — If MAFY's name is kierrostaajuus, add "(kierrostaajuus)" once at line 171. If it is not, use the glossary term.
+- inquiry.json koe-2 `measure` — s and t depend on when the student clicks Kirjaa, not on r, so the table mixes r-dependent v with timing noise. — Measure v only, or v and f.
+- lesson.md:252 — "≈ 104 km/h" comes from 29 · 3,6 = 104,4. The unrounded value 28,9 · 3,6 = 104,0 gives the same rounded figure, so this is cosmetic.
 
 ## Checked
-- I recomputed every number in one script with my own formulas (example 28,9 → 29 m/s, T = 0,050 s, 104 km/h; ennuste-2 1,57/3,14 m/s; siirto 29,9 km/s and the mistakes 4,76, 107 589 and 29 886; tarkistus-2 72,0 m/s and the mistakes 144 and 4320; virhe 13 → 6,6 m/s; exit 0,25 1/s, 4,0 s, ratio 3; kertaus 9,4 m). All agree with lesson-answers.py and the text.
-- Definitions (ympyräliike, ratanopeus, kierrosaika, pyörimistaajuus) match the glossary. There are no angular quantities and no a_n, which is inside the FY5 scope.
-- Causality: after the release no horizontal force acts, so the puck keeps the release velocity (N1). Nothing pushes outward. The friction and weight/normal-force conditions are stated.
-- Sim: the position is exact on the circle and the line after the release is tangent. α (90°) and v_irti (= v) are measured from the actual displacement, not set. The boards time is correct (P_r ⟂ v̄). Model limits are stated in `model`.
-- Experiments: koe-1 locks T and varies r, and simState has alpha, v and vIrti. koe-2 locks T and varies r (v, s, t). koe-3 locks r and varies T (f, v). Each setup isolates its varied parameter.
-- Predictions: one correct option in each. The tangent option figure is truly tangent at the circled point, and the "vinosti" figure lies between the tangent and the radial direction. The feedback is correct.
-- Figures: the tangent, release (equal spacing, release at the bottom going right for counterclockwise motion), Δv̄ (head-to-tail, v̄₂ = v̄₁ + Δv̄) and two-radii (s_B = 2s_A, v_B = 2v_A) figures are consistent.
-- Worked example: solved symbolically (v = πdf) before substitution. The conversions are right, the 2 significant figures follow from d, and the reasonableness check is independent.
-- Check items, the Etsi virhe distractors and the moukari model answer are consistent with the theory.
-- Summary, goals and contribution agree with the theory.
+- One script recomputed the example (π d f = 28,90 → 29 m/s, T = 0,050 s), siirto (29,886 km/s and the mistakes 4,76, 107 589 and 29 886), tarkistus-2 (71,99 → 72,0 m/s, and the mistakes 144 and 4320), Etsi virhe (13,2 against 6,6 m/s), kertaus (9,42, 4,71, 3,0 m), the exit ticket (0,25 1/s, 4,0 s, 3,0) and ennuste-2 (1,57 and 3,14 m/s). Every value agrees with lesson-answers.py.
+- sim.js uses the lesson's model: counterclockwise motion, v̄ = (−v sin θ, v cos θ), so the velocity is tangent with magnitude 2πr/T. After the release the puck moves on a straight line with the release velocity. The time to the boards, √(R² − r²)/v, puts the puck exactly at R = 3,8 m (I checked this numerically).
+- The sim measures α and v_irti from the puck's displacement, not by setting them, so they come out as 90° and v. Δv̄ over T/12 is 2v sin 15° = 1,63 m/s at r = 2 m, T = 4 s, which matches the capture. Δv̄ becomes 0 from the moment of release, because `before` is clamped to rel.t. The model and calc boxes describe this correctly. The fixed arrow scale in the panel is stated in the model box.
+- Experiments: initial values lie on the slider grid. Koe-1 and koe-2 lock T and vary r; koe-3 locks r and varies T. simState gives alpha, v, vIrti, s, t and f.
+- Ennuste-1: of the four option figures, only the tangent one is right. The radial, curving and in-between paths are each drawn correctly as wrong, and each feedback gives the actual reason (no outward force, no memory of the path).
+- Exactly one option is correct in every choice item, and every distractor's feedback is correct.
+- Causality: N1 explains the straight path after the release, and N2 explains why a changing direction needs a net force pointing inward. Friction is neglected and stated as such at each point of use.
+- Scope: no angular quantities and no a_n here; the acceleration's magnitude is deferred to the named next chapter.
+- The figures are right: the tangent figure, the Δv̄ triangle (Δv̄ points inward), the two-radii figure (said to be to scale: arc and arrow ×2) and the release figure.
+- The moukari model answer is a level-appropriate simplification (C), and air resistance is stated as small.

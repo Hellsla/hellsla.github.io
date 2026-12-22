@@ -1,10 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c7a65dd9ae174043
+CONTENT-HASH: dc87c18276f02dd9
 
 ## Blocking
 
 ## Polish
-- [Minor] Ennusta figure options are qualitative sketches; the axes carry symbols and ticks only where the task needs them, which is consistent within the stage.
+- [Minor] sim 1280 capture — the controls sit below the readout, in a different order than at 390 px; only a layout note, not blocking.
 
 ## Checked
-- batch delta review: opened the four Ennusta option figures (fig-2..5, 390 px montage) and, for fy8-16, the stage-ennusta-390 capture: axes with LaTeX labels, no clipping, options distinguishable, figure sits under its option text.
+- delta review (sim.js background gradient, teacher figure): opened fy8-2-sim-390, fy8-2-sim-1280 and fig-1-390.
+- The paper background gradient and the soft shadow under the picture are smooth. The level lines, the labels with LaTeX, the tube, the spectroscope and the spectrum bar keep their contrast and are not clipped, at either width.
+- fig-1 (slit, prism, spectrum) is clear and uncluttered at 390 px.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

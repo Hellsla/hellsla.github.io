@@ -1,21 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: c32c084cfaf7d399
+CONTENT-HASH: 2c42dfb495b62892
 
 ## Blocking
-None.
 
 ## Polish
-- Ennuste 3: the correct option (Bea) is the longest and the only one with the technical mechanism; the distractors are shorter and Cem's (gravity analogy) is a straw man. A test-wise student can pick by length. Shorten Bea or lengthen Aino's and Daniel's.
-- Ennuste 3 cannot be refuted by the simulation (the model has no influence, which the model box says). Its evidence is the theory section only. This is acceptable because the reveal waits for Teoria and the limit is named. Consider a line in the reflect prompt that says the sim does not test this one.
-- The workload is high for one hour: 3 predictions, 2 experiments, example, error-spotting, transfer, 20+ exercises, 3 checks and an exit ticket. Retrieval, reflect, Etsi virhe and the third check are optional, so the core path fits. Keep them optional.
-- The tarkistus-2 graph read (9,0 mN at 3,0 cm) is fine. Its point sits just under the 9 gridline, so a student reading 8,8 stays within the 3 % tolerance. No change needed.
+- lesson.md "Kaava: Coulombin laki" (kappale "Vakio k … Ilmassa voima on lähes sama") — yksi tiheä kappale, jossa pallosymmetria, johtavat pallot ja tyhjiö; fi-easy-tasolle liikaa yhdellä kertaa ja ylittää tavoitteen — jaa kahteen kappaleeseen tai siirrä pallosymmetria yhteen virkkeeseen ("Pallojen etäisyys mitataan keskipisteiden välillä").
+- inquiry.json koe-2 intro — kokeessa on kolme tehtävää (varaukset, negatiivinen varaus, kenttäviivat) yhdessä pitkässä kappaleessa — numeroi vaiheet tai siirrä kenttäviivat omaksi lyhyeksi vaiheeksi.
+- sim 1280 px (fy6-10-lab-1280.png) — q1-liukusäädin on painikkeiden vieressä ja q2/r omalla rivillään, joten säätimet näyttävät epäsymmetrisiltä — aseta kolme liukusäädintä samalle riville tai samaan pinoon kuten 390 px:ssä.
+- lesson.md "Sähkövirta on varauksen siirtymistä" — "virta on hetken ampeerin luokkaa" on pelkkä väite ilman laskua; kun Q ≲ 1 µC ja t ≈ 1 µs, I ≈ 1 A — lisää lasku $I = Q : t$, jotta kohta harjoittaa täsmennystä.
+- ennuste-1 kuvat — vaihtoehtojen nuolet on piirretty eri pituisiksi, joten oikea vaihtoehto erottuu kuvasta ennen harkintaa — pidä nuolet kaikissa samanpituisina tai merkitse vain voiman suunta, jos kuvat halutaan neutraaleiksi.
 
 ## Checked
-- Hash matches at the start and the end (fi-easy). The goals of the slot are covered: charge and elementary charge, conservation, charging by friction, contact and induction, I = Q : t, the qualitative field of a point charge, and Coulomb's law.
-- Prediction 1 can be refuted by koe-1 (the "puolittuu" option is contradicted by 3,99 against 0,999 mN). Prediction 2 is refuted by koe-2: both forces rise equally, the sim shows F21 and F12, and a locked q1 and r make the control fair. The experiments have min 3 and fixed variables. Feedback is gated behind the commitment, and the wrong-option feedback names the evidence and the misconception.
-- The option figures of ennuste 1 show only what each option claims. They do not mark the right one and are legible at 390 px.
-- The sim at 390 px: the lead text is short, the details are behind closed boxes, and the controls and readout are visible. Values are called model values.
-- The worked example has seven stages with a check. Etsi virhe has a real unit-conversion error with repairing feedback. The siirto task has three hints and mistake values.
-- The check graph (check-graph) is needed to answer and is legible at 390 px. Tarkistus-1 has misconception distractors (protons moving, charge created). The explain criteria are observable.
-- Exit ticket: charge counted from Q = ne, and the scaling that cancels. Good progression.
-- Finnish is clear for fi-easy (polarisoituu and influenssi are explained). Exercises not reviewed here.
+- Polku: kertaus virtapiiristä ja voima–vastavoimasta; koukun kysymykseen vastataan ennuste 3:ssa ja teoriassa vasta sitoutumisen jälkeen.
+- Tavoitteet katetaan (varaus, säilyminen, varautumistavat, I = Q : t, pistevarauksen kenttä laadullisesti, Coulombin laki) ilman ylimääräistä.
+- Ennusteet 1 ja 2 voidaan kumota kokeilla (koe 1: r vaihtuu, q lukittu; koe 2: q₂ vaihtuu); väärien vaihtoehtojen palaute korjaa virhekäsityksen ja viittaa mallin lukemiin.
+- Simulaatio tuottaa Coulombin lain tulokset, mutta kuvaaja (r ja 1/r²) antaa opiskelijalle tutkittavaa; luvut nimetty mallin arvoiksi, mallin rajat (ei influenssia) sanottu.
+- Ennuste 3 (neljä selitystä, virheet uskottavia) palaa koukkuun; ei vastausta ennen sitoutumista.
+- Esimerkki porrastettu (tunnetut, periaate, kaava, muunnokset, sijoitus, tulos, järkevyys); laskut tarkistettu (0,24 mN; 0,92 mN; 30 nC; 5,6·10⁻⁴ N).
+- Etsi virhe, siirto, tarkistus 2 (kuvaaja tarvitaan vastaukseen) ja lähtölippu testaavat ydinideaa; vihjeet ja virhepalaute kunnossa.
+- Kuvat: hankaus, influenssi, kenttä, voima/vastavoima ja kuvaaja sijoitettu selittämiensä kohtien viereen; kuvaukset kertovat tiedon paljastamatta vastausta.
+- Puhelin 390 px: simulaatio, kuvaaja ja lukemat luettavissa, mitään ei leikkaudu.
+- Suomi: sävy ja sijamuodot (3,99 mN:sta) kunnossa; työmäärä yhden tunnin luokkaa.

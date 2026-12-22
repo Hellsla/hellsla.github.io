@@ -1,16 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: f51b5fbd6c32e740
+CONTENT-HASH: 33e1b59b3ec92686
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] Common misconception box (not opened in a capture) — the new wording is plain prose with no numbers, so nothing can break; the sentence "The actual voltage of the branch is smaller, because …" is fluent and unambiguous. No change needed.
+- [Minor] lesson.md line 102 — "is equal to the drops of the resistors, $3.0\,\text{V}$ and $6.0\,\text{V}$, together" reads slightly stiff. Suggested: "is equal to the sum of the drops across the resistors, $3.0\,\text{V}$ and $6.0\,\text{V}$".
+- [Minor] sim-390 (round 1, unchanged) — the readout still wraps "I3 = 0.133 A" onto a second line. Acceptable.
 
 ## Checked
-- fy6-5-theory-1280-2 and -3: the added "against the current ΔV = +RI" renders in KaTeX with correct spacing, and the paragraph and the display formulas are aligned.
-- fy6-5-fig-6-390: the potential graph is unchanged and legible. Its labels are LaTeX with upright units.
-- The common misconception and summary boxes are closed in the captures. The diff there is text only, with no new symbols beyond `$R_1$`, which is typeset the same way as elsewhere.
-- Other captures not opened: the diff does not touch them.
+- Delta. fy6-5-en-390.png (audit composite, fi and en side by side): decimal comma in fi and decimal point in en are both correct. Circuit, potential graph, controls and readout are legible and nothing is clipped.
+- review/shots: sim-390, fig-5-390 and fig-6-390. Fig 6 matches the reworded line 102, with +9.0 V, −3.0 V and −6.0 V, units, and the same colours as the circuit figure.
+- Line 70, "two loops through the source": clear, and it fixes the loop count. Math is LaTeX with units and thin spaces, and the numbers use decimal points.
+- I did not open the exercises or the other stages, because the diff does not touch them.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish (English text) 4 · accessibility 5
