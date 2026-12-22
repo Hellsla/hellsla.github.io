@@ -232,14 +232,19 @@
   const reload = (msg) => { try { sessionStorage.setItem('ruukkilabra:siirto-viesti', msg); } catch (e) { /* the page says nothing after the reload */ } location.reload(); };
 
   let busy = false;
+  // the file itself, false when there is nothing to save; also the delete panel's (poista.js), which always takes everything
+  const saveFile = async (scope) => {
+    const data = X.collect(scope);
+    if (!data) return false;
+    X.download(dayName(new Date()), JSON.stringify({ format: X.FORMAT, schema: X.SCHEMA, created: new Date().toISOString(), scope: scope ? [...scope] : 'all', sha256: await X.sha256(JSON.stringify(data)), data }, null, 1));
+    return true;
+  };
+  if (!own) window.flEdistyminen = { save: () => saveFile(null) };
   saveB.addEventListener('click', async () => {
     if (busy) return; busy = true;
     try {
-      const scope = scopeAll && !scopeAll.checked ? new Set([COURSE]) : null, data = X.collect(scope);
-      if (!data) { say(S('siirto_empty'), 'no'); return; }
-      const now = new Date();
-      X.download(dayName(now), JSON.stringify({ format: X.FORMAT, schema: X.SCHEMA, created: now.toISOString(), scope: scope ? [...scope] : 'all', sha256: await X.sha256(JSON.stringify(data)), data }, null, 1));
-      say(S('siirto_saved'), 'ok');
+      const saved = await saveFile(scopeAll && !scopeAll.checked ? new Set([COURSE]) : null);
+      say(S(saved ? 'siirto_saved' : 'siirto_empty'), saved ? 'ok' : 'no');
     } catch (e) { fail(e); } finally { busy = false; }
   });
   openB.addEventListener('click', () => file.click());
