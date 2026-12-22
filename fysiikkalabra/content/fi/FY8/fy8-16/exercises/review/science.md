@@ -1,13 +1,12 @@
-VERDICT: PASS
-CONTENT-HASH: 8753593a9dc177e8
+VERDICT: FAIL
+CONTENT-HASH: 325bdeeda95fd06a
 
 ## Blocking
+- exercises/solutions.md:253 (fy8-16-L3-02, Vastaus) — A: the rounding reason is wrong: "kolme merkitsevää numeroa, koska muuntoluku $931{,}5$ … on pyöristetty arvo". A value rounded to four figures supports four, and the mass difference 0,007809 u also has four. fy8-10 gives four figures "kuten muuntoluvussa 931,5" for the same calculation. — Either restore "$7{,}274\,\text{MeV}$, neljä merkitsevää numeroa kuten massojen erotuksessa ja muuntoluvussa" or keep 7,27 and write "kolme merkitsevää numeroa riittää; lähtöarvojen tarkkuus riittäisi neljäänkin".
 
 ## Polish
 
 ## Checked
-- Delta: solutions.md fy8-16-L2-05, "Kuvaajan lukeminen": the eye-fit range changed from 65–72 to 65–71 km/s/Mpc; nothing else changed.
-- Recomputed from the task table: least-squares slope through the origin Σdv/Σd² = 11 439 330 / 167 127 = 68,45 (answers.py agrees); tolerance 5 % gives 65,0–71,9, so the new range 65–71 lies inside the accepted band (the old upper end 72 lay just outside it).
-- Ratios v/d of the nine points: 80,7 (28 Mpc), 66,4–69,8 for the other eight; a reasonable eye fit through the origin falls in 65–71; the example point (200 Mpc, 13 700 km/s) gives 68,5 as stated.
-- The rest of the solution (b-part 18 % deviation of the nearest galaxy, Järkevyys) is unchanged and still consistent with these numbers.
-- `reviews.py hash fy8-16 --exercises` the same at start and end.
+- Hash 325bdeeda95fd06a at the start and the end. The delta is L3-02.
+- Own recompute: 3 · 4,002603 − 12 = 0,007809 u and Q = 7,2741 MeV. The stored 7,27 with tolerance 2 % accepts both 7,27 and 7,274, and answers.py agrees.
+- Järkevyys: 7,27/12 = 0,61 MeV per nucleon, equal to 7,68 − 7,07 MeV.

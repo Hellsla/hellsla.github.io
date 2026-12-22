@@ -1,21 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: f2ebc501cb688934
+CONTENT-HASH: 4cd362b38cd6b147
 
 ## Blocking
 
 ## Polish
-- assets/sims/fy8/fy8-1/sim.js:1043 — the lamp shines through the glass tube down to 200 nm; glass absorbs UV-C — the `model` box could say the tube has a quartz window.
-- inquiry.json simulaatio.model — "Mallin tulokset vastaavat sitä, mitä … kokeissa mitattiin" holds for the threshold, intensity and slope, not the counts — add "laadullisesti".
-- inquiry.json virhe, last feedback — visible photons are about $2{,}8$–$5{,}2 \cdot 10^{-19}$ J, not "noin 3–5" — match tarkistus-2's 1,8–3,1 eV.
-- lesson.md "Fotoni: valon energiakvantti" — "Jos $hf > W$, elektroni irtoaa" omits the equal case the summary states as $hf \geq W$ — write ≥ (C as it stands).
+- lesson.md:188 — the numbers shown, 0.6 eV and 3.6 eV, give exactly six times, while the text says "yli viisinkertaiseksi" (true; with 2.36 eV the ratio is 5.7) — write "about six times" ("noin kuusinkertaiseksi").
+- lesson.md, section Taajuus ja aallonpituus — "Aaltoliikkeen perusyhtälö on $c = f\lambda$. Sijoitetaan siihen $f = \tfrac{c}{\lambda}$": read literally, the substitution goes into $c = f\lambda$, but it belongs in $E = hf$ — write "Siitä saadaan $f = \tfrac{c}{\lambda}$. Kun tämä sijoitetaan yhtälöön $E = hf$, saadaan".
 
 ## Checked
-- One script recomputed every number with my own formulas: pysähdys (6,9e3 s ≈ 1,9 h), eV conversion, 500 nm (3,97e-19 J, 2,48 eV), 1240 eV nm, λ0 Na 543,9 nm and Zn 287,7 nm, f0, worked example 0,782 eV, koe-3 (540 nm 0,016 eV, 545 nm none, 544 nm, f0 mistake), johtopäätös (2,48→3,10 eV, 0,20→0,82 eV), siirto 652,6 nm and both mistakes, tarkistus-2 2,756 eV, exit ticket (4,1 eV; 2,10 and 2,64 eV): all agree.
-- Graph "kuvaaja" measured in SVG units: Na f0 5,51e14, 4,34 eV at 16e14, Zn parallel from 10,4e14, slope triangle on the line equals h; to scale.
-- Figure "energia": arrows 1,91 / 2,28 / 3,06 eV to scale against W.
-- Worked example: symbolic first, conversions, rounding reason, real check.
-- Conditions stated: one photon per electron, "tavallisessa valossa", why E_k,max is a maximum, the model's every-photon emission, intensity as photon count.
-- Each prediction has exactly one correct option; distractor feedbacks are right and use the sim's values (8 → 16 per s, 0,78 eV).
-- Experiments: initial values on the slider grid, the locked parameters isolate the varied one, simState gives E, Ek, n.
-- sim.js: E = hc/λ, emission when E ≥ W, Ek = E − W, n = 0,4·I; speed affects only the animation; the panel is to scale.
-- Scope inside FY8 and the slot (no de Broglie); UV-C safety and the zinc threshold (365 nm insufficient) correct.
+- Earlier findings fixed: sodium is 2.4 eV at line 12, in the pysähdy box (lines 186–188) and in the glossary entry irrotustyö; no old value (2.28, 2.3, 544 nm) is left in the lesson files.
+- Picture fy8-1-energia.webp measured in pixels, scaled by the violet arrow (3.06 eV): dashed line 2.36 eV, green tip 2.36 eV, red tip 1.90 eV, blue bracket 0.70 eV. It is to scale; I rendered the labels over the current picture and they sit beside the right parts.
+- One script with my own formulas: λ0 Na 525.4, Zn 285.7 nm; f0 5.71 and 10.5 · 10^14 Hz; worked example 0.702 eV; wave-model time 6.9 · 10^3 s; siirto 652.6 nm; tarkistus-2 2.756 eV; exit ticket 6.6 · 10^-19 J, 2.10 and 2.64 eV. All agree.
+- Experiments: one parameter varies, the others are locked; 650 nm frees none, 405 nm gives 0.70 eV with 8 and 16 per second, 520 nm gives 0.02 eV and 530 nm none.
+- Each choice item has exactly one correct option; the distractors' feedback, hints and mistake values are right.
+- sim.js (read in code, not run): emission when hc/λ ≥ W, E_k,max = hf − W, n = 0.4 · I, work functions 2.36, 3.66 and 4.34 eV; the limits are in the model box.
+- Conditions hf ≥ W and "for one colour" stand in the theory. Scope is within FY8.
+- The packet's screenshots predate the fix (544 nm) and were not used as evidence.
+- Hash the same at the start and the end.

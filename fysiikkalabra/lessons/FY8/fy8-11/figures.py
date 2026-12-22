@@ -166,9 +166,9 @@ def massat():
     """Kaava: the worked example's masses before and after, on a balance; the difference is Q."""
     m0, m1, Q = A_["ex-m-before"], A_["ex-m-after"], A_["ex-Q"]
     f = Fig("fy811-massat", 360, f"Periaatekuva, ei mittakaavassa: vaaka, jonka vasemmassa kupissa on uraani-235-ydin ja neutroni, "
-            f"yhteensä {fi(m0, 4)} atomimassayksikköä, ja oikeassa kupissa reaktion tuotteet barium-141, krypton-92 ja kolme "
-            f"neutronia, yhteensä {fi(m1, 4)} atomimassayksikköä. Vasen puoli on raskaampi. Massojen erotus "
-            f"{fi(m0 - m1, 4)} atomimassayksikköä vapautuu energiana Q, noin {fi(round(Q))} megaelektronivolttia.")
+            f"yhteensä {fi(m0, 4).replace('{,}', ',')} atomimassayksikköä, ja oikeassa kupissa reaktion tuotteet barium-141, krypton-92 ja kolme "
+            f"neutronia, yhteensä {fi(m1, 4).replace('{,}', ',')} atomimassayksikköä. Vasen puoli on raskaampi. Massojen erotus "
+            f"{fi(m0 - m1, 4).replace('{,}', ',')} atomimassayksikköä vapautuu energiana Q, noin {fi(round(Q))} megaelektronivolttia.")
     f.path("M300,90 L280,300 L320,300 Z", METAL_EDGE, INK, 2.5)
     f.rect(240, 300, 120, 14, IRON, INK, 2.5, 4)
     yl, yr = 112, 76                                    # the heavier left side lower
@@ -191,7 +191,7 @@ def fuusio():
     f = Fig("fy811-fuu", 320, f"Kaavakuva, ei mittakaavassa: deuteriumin ja tritiumin fuusio. Vasemmalla deuteriumydin, jossa on "
             f"yksi protoni ja yksi neutroni, ja tritiumydin, jossa on yksi protoni ja kaksi neutronia, lähestyvät toisiaan "
             f"suurella nopeudella, vaikka niiden positiiviset varaukset hylkivät toisiaan. Oikealla niistä on syntynyt "
-            f"helium-4-ydin ja vapaa neutroni, ja vapautuu energiaa {fi(A_['dt-Q'], 1)} megaelektronivolttia.")
+            f"helium-4-ydin ja vapaa neutroni, ja vapautuu energiaa {fi(A_['dt-Q'], 1).replace('{,}', ',')} megaelektronivolttia.")
     nucleus(f, 70, 150, 1, 1, r=12, seed=2); f.tex(70, 216, r"{}^{2}\text{H}", "middle")
     nucleus(f, 230, 150, 1, 2, r=12, seed=4); f.tex(230, 216, r"{}^{3}\text{H}", "middle")
     f.arrow(104, 150, 150, 150, COLD, 3, 13); f.arrow(196, 150, 160, 150, COLD, 3, 13)

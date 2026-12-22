@@ -171,7 +171,7 @@ def alkuaineet():
     f.tex(150, 208, r"\text{fuusio}", "start", HEAT)
     f.tex(150, 236, r"\text{tähdissä}", "start", HEAT)
     f.tex(262, 208, r"\text{neutronisieppaus}", "start")
-    f.tex(262, 236, r"\text{supernovissa ja}", "start")
+    f.tex(262, 236, r"\text{tähdissä, supernovissa ja}", "start")
     f.tex(262, 264, r"\text{neutronitähtien}", "start")
     f.tex(262, 292, r"\text{törmäyksissä}", "start")
     return f.svg()

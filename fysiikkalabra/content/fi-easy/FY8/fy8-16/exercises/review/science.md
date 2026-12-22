@@ -1,12 +1,12 @@
-VERDICT: PASS
-CONTENT-HASH: f37502858cc80207
+VERDICT: FAIL
+CONTENT-HASH: 9534450380888b34
 
 ## Blocking
+- content/fi-easy/FY8/fy8-16/exercises/solutions.md:253 (L3-02 Vastaus) — A: the rounding reason is wrong. "Kolme merkitsevää numeroa, koska muuntoluku 931,5 on pyöristetty arvo": 931,5 has four significant figures, and so has 0,007809 u, so the data allow four (7,274 MeV; the more exact 931,494 also gives 7,274). It also contradicts fy8-10 (L1–L2) and fy8-11, where 931,5 is the reason for four figures. — Restore 7,274 MeV: "neljä merkitsevää numeroa, koska massojen erotuksessa 0,007809 u ja muuntoluvussa 931,5 on neljä", with `answer` 7.274 in exercises.json.
 
 ## Polish
 
 ## Checked
-- Delta only: in fy8-16-L2-05 the stated range of an eye fit changed from 65–72 to 65–71 km/s/Mpc. I recomputed the task data's least-squares slope through the origin: 11 439 330 / 167 127 = 68,45. The answer field accepts ±5 %, which is 65,0–71,9, so the new range lies inside the accepted band. The old upper end, 72, lay just outside it. The change is a correction.
-- The figures.json diff only adds the plain-language aria caption of the lesson's binding-energy figure. The caption has the same numbers (32 nuclei, peak about 8,8 MeV, Fe-56). No exercise, answer or answers.py line changed.
-- The rest of the L2-05 solution in context is still consistent: the line through (200 Mpc, 13 700 km/s) gives 68,5. The answer is 68 with 2 s.f. Point b): 28 Mpc gives 1917 vs 2260 km/s, an 18 % deviation.
-- Hash recomputed at the start and the end with --exercises --lang fi-easy: unchanged.
+- L3-02 recomputed: Δm = 0,007809 u, Q = 7,2741 MeV, 0,606 MeV per nucleon; 7,68 − 7,07 = 0,61 MeV. The physics and the number 7,27 are right; only the reason is wrong. The 2 % tolerance accepts 7,27 and 7,274.
+- The figures.json description keeps the same content (32 nuclei, peak about 8,8 MeV, Fe-56).
+- Hash the same at the start and at the end.

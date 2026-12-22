@@ -2,7 +2,7 @@
 I = I0 (1/2)^(d/d½) layer by layer (d½ the puoliintumispaksuus); A = A0 (1/2)^(t/T½); D = E / m; H = Hdot t;
 Hdot2 = Hdot1 (r1/r2)^2; E = m_e c^2 and E = hf = hc / λ. Data as in lesson-answers.py (NIST XCOM half-value
 thicknesses, rounded; ICRP 128 dose coefficient of FDG 0,019 mSv/MBq; half-lives Tc-99m 6,01 h, F-18 110 min,
-Am-241 432,2 a, C-14 5700 a). Prints {exercise id: number} as JSON on the last line; the lint and the gate compare
+Am-241 433 a, C-14 5700 a). Prints {exercise id: number} as JSON on the last line; the lint and the gate compare
 it with exercises.json."""
 import json, math
 

@@ -1,21 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 5917c15ffaa7284e
+CONTENT-HASH: 499ee810dbb07b02
 
 ## Blocking
 
 ## Polish
-- lesson.md:150 — "Jos $hf > W$, elektroni irtoaa" sounds as if every energetic photon frees an electron, but the sim's Mallin oletukset says only a small share do. Fine at this level (C); "voi irrota" would match the model box.
-- assets/sims/fy8/fy8-1/sim.js:1024 — speed `40 + 150·√ek` px/s keeps electrons visibly fast when $E_\text{k,max} \approx 0$ (540 nm, Na). A smaller offset would show "nearly zero kinetic energy" better.
-- lesson.md:371 — "intensiteetti määrää irtoavien elektronien määrän" holds for one colour with $hf \geq W$. Line 176 states the condition (C); the summary could repeat it.
+- lesson.md:188 — the numbers shown, 0.6 eV and 3.6 eV, give exactly six times, while the text says "yli viisinkertaiseksi" (true; with 2.36 eV the ratio is 5.7) — write "about six times" ("noin kuusinkertaiseksi").
 
 ## Checked
-- One script recomputed every number from the task data with my own formulas and compared it with lesson-answers.py: eV conversions, 500 nm (3,97·10⁻¹⁹ J, 2,48 eV), 1240 eV·nm, λ₀ Na 543,9 / Zn 287,7 nm, f₀, worked example 0,782 eV, siirto 652,6 nm and its mistakes, tarkistus-2 2,756 eV, exit ticket, retrieval, wave-model time 6,9·10³ s ≈ 1,9 h. All agree.
-- Figure "kuvaaja" (to scale): Na f₀ px 207,6, Zn px 307,0, endpoints 4,34 / 2,31 eV; the slope triangle lies on the Na line and gives 4,14·10⁻¹⁵ eV·s = h. Figure "energia": 1,91 / 2,28 / 3,06 eV and 0,78 eV are to scale.
-- Worked example: symbolic first, conversions shown, rounding justified, a real check.
-- The four wave-model failures are stated correctly. "One photon, one electron" carries its condition ("tavallisessa valossa"). The reason for "suurin" is a fair simplification (C).
-- Sim: emission iff hc/λ ≥ W, E_k,max = E − W, n = 0,4·I. This matches sim-spec, the calc box and lesson-answers. The energy panel is to scale. The model box states its limits (intensity = photon rate, low yield, surface-dependent W).
-- Experiments: each locks the right parameters and varies one; simState gives E, Ek and n. The 5 nm step reaches 540/545 nm, as the koe-3 solution uses.
-- Predictions, virhe, tarkistus-1: exactly one correct option each, and every distractor's feedback gives the right physics and numbers.
-- The johtopäätös and tarkistus-3 model answers agree with the theory.
-- Scope: within FY8's täsmennys; no de Broglie, no stopping voltage.
-- Work functions Na 2,28, Mg 3,68, Zn 4,31 eV are typical. The UV-C safety note is present.
+- Earlier findings fixed: sodium is 2.4 eV at line 12, in the pysähdy box (lines 186–188) and in the glossary entry irrotustyö; no old value (2.28, 2.3, 544 nm) is left in the lesson files.
+- Picture fy8-1-energia.webp measured in pixels, scaled by the violet arrow (3.06 eV): dashed line 2.36 eV, green tip 2.36 eV, red tip 1.90 eV, blue bracket 0.70 eV. It is to scale; I rendered the labels over the current picture and they sit beside the right parts.
+- One script with my own formulas: λ0 Na 525.4, Zn 285.7 nm; f0 5.71 and 10.5 · 10^14 Hz; worked example 0.702 eV; wave-model time 6.9 · 10^3 s; siirto 652.6 nm; tarkistus-2 2.756 eV; exit ticket 6.6 · 10^-19 J, 2.10 and 2.64 eV. All agree.
+- Experiments: one parameter varies, the others are locked; 650 nm frees none, 405 nm gives 0.70 eV with 8 and 16 per second, 520 nm gives 0.02 eV and 530 nm none.
+- Each choice item has exactly one correct option; the distractors' feedback, hints and mistake values are right.
+- sim.js (read in code, not run): emission when hc/λ ≥ W, E_k,max = hf − W, n = 0.4 · I, work functions 2.36, 3.66 and 4.34 eV; the limits are in the model box.
+- Conditions hf ≥ W and "for one colour" stand in the theory. Scope is within FY8.
+- The packet's screenshots predate the fix (544 nm) and were not used as evidence.
+- Hash the same at the start and the end.
