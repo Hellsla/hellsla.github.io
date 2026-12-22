@@ -34,7 +34,7 @@
           "feedback": "Lukuina arvot ovat samat, mutta mittaustuloksina eivät. Tulos $2{,}4\\,\\text{s}$ kertoo, että lukema on luettu kymmenesosina. Tulos $2{,}40\\,\\text{s}$ kertoo, että kello näyttää sadasosat. Loppunollaa ei siis saa jättää pois. Lukeman tarkkuus ei silti ole sadasosa, kun aika otetaan käsin."
         },
         {
-          "text": "Kuula vierii täsmälleen 2,40 sekuntia eikä yhtään enempää.",
+          "text": "Kuula vierii täsmälleen $2{,}40\\,\\text{s}$ eikä yhtään enempää.",
           "feedback": "Mittaustulos ei kerro täsmällistä arvoa. Merkitsevien numeroiden määrä kertoo, mihin asti tulokseen voi luottaa. Se ei kerro, että oikea arvo olisi juuri tuo."
         },
         {
