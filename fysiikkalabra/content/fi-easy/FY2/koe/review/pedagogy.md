@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 2f508c7710b8347d
+CONTENT-HASH: 8078a7a84b1e0a43
 
 ## Blocking
 - None.
@@ -18,3 +18,4 @@ CONTENT-HASH: 2f508c7710b8347d
 - The figure and its alt text are the same as in the original. Phone use was not tested here.
 - Hash is the same at the end (2f508c7710b8347d).
 - Round 2: changes since 6563c217968f9baf checked. k1 e: "Hukkalämpö on lämpöä, jota laitteen ei ollut tarkoitus tuottaa." explains the term and does not hint at 120/400 or the answer. k1 j solution: the efektiivinen säteilylämpötila gloss is correct (temperature matching the radiation Earth emits) and keeps -18 and +15 degrees C. k5 d: "koko elinkaaren ajalta (rakentaminen, laitteiden valmistus, käyttö ja purkaminen)" in rubric and model answer is consistent, covers the original meaning and the rubric criterion still works. The rest re-verified briefly. Hash is 2f508c7710b8347d.
+- Delta (task 88.4b, B 535): k6 d Vastaus now "vaihtelee voimakkaasti vuorokauden aikana, kuten taulukosta näkyy" and k5 b third criterion "Osa lämmöstä karkaa ...". Diff is only these two lines, no LaTeX or numbers touched, both match the approved wording. No other mention contradicts them (k6 d task text and rubric say only "vaihtelee"). `practice.py check FY2/koe` OK. Hash 8078a7a84b1e0a43.

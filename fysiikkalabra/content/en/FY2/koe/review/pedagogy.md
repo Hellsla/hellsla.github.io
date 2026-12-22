@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: c6ea142b2952992d
+CONTENT-HASH: 05b279ee6a53ec00
 
 ## Blocking
 None.
@@ -19,4 +19,5 @@ None.
 - Terms: heating value, efficiency, base load, greenhouse effect, power versus energy. They are correct and consistent with the course. There is no formula naming in the demanding parts, as in the original.
 - Solutions follow the Given, Find, Principle, Formula, Conversions, Substitution, Answer, Reasonableness form. The seven Common mistakes sections are present and the Also accepted sections are present. k4 a keeps its Graph step.
 - The figure description and the axis label "kk" are translated ("month").
-- Hash checked at the start and the end: c6ea142b2952992d.
+- Delta check (88.4b, B 535): git diff shows only two lines changed. In k6 d the Answer now reads "varies strongly during the day, as the table shows", and in k5 b the third criterion now reads "Part of the heat escapes ...". Both match the approved wording. No other mention contradicts them: the k5 b model answer already says "Part of the heat", and the k6 table and its note are consistent. `practice.py check FY2/koe` is OK in all three languages.
+- Hash checked at the start and the end: 05b279ee6a53ec00.

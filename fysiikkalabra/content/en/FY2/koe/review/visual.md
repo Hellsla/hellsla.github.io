@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: c6ea142b2952992d
+CONTENT-HASH: 05b279ee6a53ec00
 
 ## Blocking
 (none)
@@ -11,6 +11,7 @@ CONTENT-HASH: c6ea142b2952992d
 - [Minor] bar chart colour — the bars are velocity-blue `#1971c2`. This is the same as the approved Finnish figure, so it is not a translation matter. For science: none.
 
 ## Checked
+- Delta 88.4b (B 535): `git diff origin/main` shows only fy2-k6 part d "varies strongly during the day" (solutions.md) and fy2-k5 b rubric "Part of the heat escapes" (tasks.json); numbers, LaTeX units and formatting untouched; no other mention (hourly, small part) or figure contradicts them; `practice.py check FY2/koe` OK. No screenshots.
 - No screenshots (the tool only captures Finnish). Judged the translation from the source files, the Finnish preview and the figure source (the SVG's geometry in `solutions.md`).
 - Figure fy2-k4-bars: bar heights match the table at 0.3 px/kWh, ticks and axes follow the graph rules, every label is LaTeX, and the aria-label is translated through figures.json.
 - Numbers and formulas compared with the Finnish text, token by token: they match except for decimal punctuation (decimal point in English, as it should be).
