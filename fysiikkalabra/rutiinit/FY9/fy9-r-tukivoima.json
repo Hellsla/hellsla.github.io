@@ -230,7 +230,7 @@
     "tarkistus": "tavallinen"
    },
    "rajoitteet": [
-    "vastaus >= 0.300",
+    "vastaus >= 1.00",
     "vastaus <= 3.00"
    ],
    "virheet": [
@@ -339,11 +339,11 @@
   {
    "variantti": "tv-k",
    "syote": {
-    "N": "750",
-    "m": "70.0",
+    "N": "700",
+    "m": "60.0",
     "g": "9.81"
    },
-   "vastaus": "0.904"
+   "vastaus": "1.86"
   },
   {
    "variantti": "tv-k",

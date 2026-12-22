@@ -4,8 +4,8 @@
  "variantit": {
   "tu-rho": {
    "tilanne": {
-    "avain": "The mass of a key is ${{m}}\\,\\text{g}$. A measuring cylinder holds ${{v1}}\\,\\text{mL}$ of water, and when the key is immersed the level rises to ${{v2}}\\,\\text{mL}$.",
-    "mutteri": "The mass of a nut is ${{m}}\\,\\text{g}$. A measuring cylinder holds ${{v1}}\\,\\text{mL}$ of water, and when the nut is immersed the level rises to ${{v2}}\\,\\text{mL}$."
+    "avain": "The mass of a metal block is ${{m}}\\,\\text{g}$. A measuring cylinder holds ${{v1}}\\,\\text{mL}$ of water, and when the block is immersed the level rises to ${{v2}}\\,\\text{mL}$.",
+    "mutteri": "The mass of a metal part is ${{m}}\\,\\text{g}$. A measuring cylinder holds ${{v1}}\\,\\text{mL}$ of water, and when the part is immersed the level rises to ${{v2}}\\,\\text{mL}$."
    },
    "kysymys": "Calculate the density of the object in $\\text{g/cm}^{3}$.",
    "ratkaisu": [
@@ -21,8 +21,8 @@
   },
   "tu-m": {
    "tilanne": {
-    "avain": "The density of a key is ${{rho}}\\,\\text{g/cm}^{3}$. When it is immersed in a measuring cylinder, the water level rises from ${{v1}}\\,\\text{mL}$ to ${{v2}}\\,\\text{mL}$.",
-    "mutteri": "The density of a nut is ${{rho}}\\,\\text{g/cm}^{3}$. When it is immersed in a measuring cylinder, the water level rises from ${{v1}}\\,\\text{mL}$ to ${{v2}}\\,\\text{mL}$."
+    "avain": "The density of a metal block is ${{rho}}\\,\\text{g/cm}^{3}$. When it is immersed in a measuring cylinder, the water level rises from ${{v1}}\\,\\text{mL}$ to ${{v2}}\\,\\text{mL}$.",
+    "mutteri": "The density of a metal part is ${{rho}}\\,\\text{g/cm}^{3}$. When it is immersed in a measuring cylinder, the water level rises from ${{v1}}\\,\\text{mL}$ to ${{v2}}\\,\\text{mL}$."
    },
    "kysymys": "Calculate the mass of the object in $\\text{g}$.",
    "ratkaisu": [
@@ -38,8 +38,8 @@
   },
   "tu-v2": {
    "tilanne": {
-    "avain": "The mass of a key is ${{m}}\\,\\text{g}$ and its density is ${{rho}}\\,\\text{g/cm}^{3}$. A measuring cylinder first holds ${{v1}}\\,\\text{mL}$ of water.",
-    "mutteri": "The mass of a nut is ${{m}}\\,\\text{g}$ and its density is ${{rho}}\\,\\text{g/cm}^{3}$. A measuring cylinder first holds ${{v1}}\\,\\text{mL}$ of water."
+    "avain": "The mass of a metal block is ${{m}}\\,\\text{g}$ and its density is ${{rho}}\\,\\text{g/cm}^{3}$. A measuring cylinder first holds ${{v1}}\\,\\text{mL}$ of water.",
+    "mutteri": "The mass of a metal part is ${{m}}\\,\\text{g}$ and its density is ${{rho}}\\,\\text{g/cm}^{3}$. A measuring cylinder first holds ${{v1}}\\,\\text{mL}$ of water."
    },
    "kysymys": "Calculate the reading to which the water level rises when the object is immersed (in $\\text{mL}$).",
    "ratkaisu": [

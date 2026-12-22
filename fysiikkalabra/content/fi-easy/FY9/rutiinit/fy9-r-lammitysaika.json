@@ -15,9 +15,9 @@
     "**Muunnokset.** $c$ on kilojouleina ja $P$ kilowatteina, joten kilot häviävät jakolaskussa.",
     "**Laskeminen.** $t=\\dfrac{ {{c}}\\cdot{{m}}\\cdot{{dT}} }{ {{P}} }\\,\\text{s}$",
     "**Vastaus.** $t={{a}}\\,\\text{s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?** Veden lämmittäminen kestää yleensä muutaman minuutin, joten tulos on järkevä."
+    "**Onko järkevä?** Veden lämmittäminen kestää tavallisesti alle minuutista noin neljännestuntiin, joten tulos on järkevä."
    ],
-   "kuva_alt": "Kattila vettä levyllä. Levyn teho on P. Veden massa on m ja ominaislämpökapasiteetti c. Lämpötila nousee delta T ajassa t."
+   "kuva_alt": "Astiassa on vettä lämmittimen päällä. Teho on P. Veden massa on m ja ominaislämpökapasiteetti c. Lämpötila nousee delta T ajassa t."
   },
   "la-p": {
    "tilanne": {
@@ -34,7 +34,7 @@
     "**Vastaus.** $P={{a}}\\,\\text{W}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Keittiön lämmityslaitteen teho on tavallisesti satoja watteja tai muutama kilowatti."
    ],
-   "kuva_alt": "Kattila vettä levyllä. Levyn teho on P. Veden massa on m ja ominaislämpökapasiteetti c. Lämpötila nousee delta T ajassa t."
+   "kuva_alt": "Astiassa on vettä lämmittimen päällä. Teho on P. Veden massa on m ja ominaislämpökapasiteetti c. Lämpötila nousee delta T ajassa t."
   },
   "la-dt": {
    "tilanne": {
@@ -51,7 +51,7 @@
     "**Vastaus.** $\\Delta T={{a}}\\,\\text{K}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Lämpötila nousee alle $100\\,\\text{K}$, joten tulos on järkevä."
    ],
-   "kuva_alt": "Kattila vettä levyllä. Levyn teho on P. Veden massa on m ja ominaislämpökapasiteetti c. Lämpötila nousee delta T ajassa t."
+   "kuva_alt": "Astiassa on vettä lämmittimen päällä. Teho on P. Veden massa on m ja ominaislämpökapasiteetti c. Lämpötila nousee delta T ajassa t."
   }
  },
  "virheet": {

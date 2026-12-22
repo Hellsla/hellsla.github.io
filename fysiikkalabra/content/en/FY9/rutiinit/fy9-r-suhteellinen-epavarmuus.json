@@ -31,14 +31,14 @@
     "**Formula.** $\\varepsilon=\\dfrac{\\Delta x}{x}\\;\\Rightarrow\\;\\Delta x=\\varepsilon x$",
     "**Conversions.** $\\varepsilon=\\dfrac{ {{eps}} }{100}$ and ${{x}}\\,\\text{cm}={{x}}\\cdot10\\,\\text{mm}$.",
     "**Substitution.** $\\Delta x=\\dfrac{ {{eps}} }{100}\\cdot{{x}}\\cdot10\\,\\text{mm}$",
-    "**Answer.** $\\Delta x={{a}}\\,\\text{mm}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Answer.** $\\Delta x={{a}}\\,\\text{mm}$. The least precise given value has {{sn}} significant figures, so the answer has {{sn}}.",
     "**Reasonableness.** The absolute uncertainty is small compared with the length."
    ],
    "kuva_alt": "A ruler and a rod being measured. The length of the rod is x and the uncertainty of reading its end is delta x."
   },
   "se-x": {
    "tilanne": {
-    "poyta": "A measurement has an absolute uncertainty of ${{dx}}\\,\\text{mm}$ and a relative uncertainty of ${{eps}}\\,\\%$. The measured quantity is the length of a table top.",
+    "poyta": "A measurement has an absolute uncertainty of ${{dx}}\\,\\text{mm}$ and a relative uncertainty of ${{eps}}\\,\\%$. The measured quantity is the length of a metal rod.",
     "putki": "A measurement has an absolute uncertainty of ${{dx}}\\,\\text{mm}$ and a relative uncertainty of ${{eps}}\\,\\%$. The measured quantity is the length of a glass tube."
    },
    "kysymys": "Calculate the length in $\\text{cm}$.",
@@ -59,7 +59,7 @@
   "se-pros-kaanteinen": "The division is the wrong way round. The uncertainty $\\Delta x$ is divided by the measured value $x$.",
   "se-abs-ei-prosentteja": "The per cent is missing: ${{eps}}\\,\\%$ means hundredths, so divide by $100$.",
   "se-abs-ei-muunnosta": "The result is in centimetres. Convert it to millimetres.",
-  "se-x-ei-muunnosta": "The units or the per cent were not converted. Change the per cent to hundredths and millimetres to centimetres.",
+  "se-x-ei-muunnosta": "The units and the per cent were not converted. Change the per cent to hundredths and millimetres to centimetres.",
   "se-x-kertolasku": "You multiplied the uncertainties together. The length is $x=\\Delta x/\\varepsilon$."
  }
 }

@@ -4,8 +4,8 @@
  "variantit": {
   "tu-rho": {
    "tilanne": {
-    "avain": "Avaimen massa on ${{m}}\\,\\text{g}$. Mittalasissa vettä on ${{v1}}\\,\\text{mL}$, ja kun avain upotetaan siihen, pinta nousee lukemaan ${{v2}}\\,\\text{mL}$.",
-    "mutteri": "Mutterin massa on ${{m}}\\,\\text{g}$. Mittalasissa vettä on ${{v1}}\\,\\text{mL}$, ja kun mutteri upotetaan siihen, pinta nousee lukemaan ${{v2}}\\,\\text{mL}$."
+    "avain": "Metallikappaleen massa on ${{m}}\\,\\text{g}$. Mittalasissa vettä on ${{v1}}\\,\\text{mL}$, ja kun kappale upotetaan siihen, pinta nousee lukemaan ${{v2}}\\,\\text{mL}$.",
+    "mutteri": "Metalliosan massa on ${{m}}\\,\\text{g}$. Mittalasissa vettä on ${{v1}}\\,\\text{mL}$, ja kun osa upotetaan siihen, pinta nousee lukemaan ${{v2}}\\,\\text{mL}$."
    },
    "kysymys": "Laske kappaleen tiheys yksikössä $\\text{g/cm}^{3}$.",
    "ratkaisu": [
@@ -21,8 +21,8 @@
   },
   "tu-m": {
    "tilanne": {
-    "avain": "Avaimen tiheys on ${{rho}}\\,\\text{g/cm}^{3}$. Kun se upotetaan mittalasiin, veden pinta nousee lukemasta ${{v1}}\\,\\text{mL}$ lukemaan ${{v2}}\\,\\text{mL}$.",
-    "mutteri": "Mutterin tiheys on ${{rho}}\\,\\text{g/cm}^{3}$. Kun se upotetaan mittalasiin, veden pinta nousee lukemasta ${{v1}}\\,\\text{mL}$ lukemaan ${{v2}}\\,\\text{mL}$."
+    "avain": "Metallikappaleen tiheys on ${{rho}}\\,\\text{g/cm}^{3}$. Kun se upotetaan mittalasiin, veden pinta nousee lukemasta ${{v1}}\\,\\text{mL}$ lukemaan ${{v2}}\\,\\text{mL}$.",
+    "mutteri": "Metalliosan tiheys on ${{rho}}\\,\\text{g/cm}^{3}$. Kun se upotetaan mittalasiin, veden pinta nousee lukemasta ${{v1}}\\,\\text{mL}$ lukemaan ${{v2}}\\,\\text{mL}$."
    },
    "kysymys": "Laske kappaleen massa yksikössä $\\text{g}$.",
    "ratkaisu": [
@@ -38,8 +38,8 @@
   },
   "tu-v2": {
    "tilanne": {
-    "avain": "Avaimen massa on ${{m}}\\,\\text{g}$ ja tiheys ${{rho}}\\,\\text{g/cm}^{3}$. Mittalasissa on ensin vettä ${{v1}}\\,\\text{mL}$.",
-    "mutteri": "Mutterin massa on ${{m}}\\,\\text{g}$ ja tiheys ${{rho}}\\,\\text{g/cm}^{3}$. Mittalasissa on ensin vettä ${{v1}}\\,\\text{mL}$."
+    "avain": "Metallikappaleen massa on ${{m}}\\,\\text{g}$ ja tiheys ${{rho}}\\,\\text{g/cm}^{3}$. Mittalasissa on ensin vettä ${{v1}}\\,\\text{mL}$.",
+    "mutteri": "Metalliosan massa on ${{m}}\\,\\text{g}$ ja tiheys ${{rho}}\\,\\text{g/cm}^{3}$. Mittalasissa on ensin vettä ${{v1}}\\,\\text{mL}$."
    },
    "kysymys": "Laske, mihin lukemaan veden pinta nousee, kun kappale upotetaan (yksikössä $\\text{mL}$).",
    "ratkaisu": [

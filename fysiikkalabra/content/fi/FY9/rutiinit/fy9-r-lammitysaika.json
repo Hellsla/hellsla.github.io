@@ -15,9 +15,9 @@
     "**Muunnokset.** $c$ on kilojouleina ja $P$ kilowatteina, joten kilot supistuvat.",
     "**Sijoitus.** $t=\\dfrac{ {{c}}\\cdot{{m}}\\cdot{{dT}} }{ {{P}} }\\,\\text{s}$",
     "**Vastaus.** $t={{a}}\\,\\text{s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Vajaan parin litran veden lämmittäminen kotitalouden laitteella kestää muutamia minuutteja, joten tulos on uskottava."
+    "**Järkevyys.** Korkeintaan muutaman litran veden lämmittäminen kotitalouden laitteella kestää tavallisesti alle minuutista noin neljännestuntiin, joten tulos on uskottava."
    ],
-   "kuva_alt": "Kattila vettä levyllä: levyn teho on P, veden massa m ja ominaislämpökapasiteetti c, lämpötila nousee delta T ajassa t."
+   "kuva_alt": "Astia, jossa on vettä, lämmittimen päällä: teho on P, veden massa m ja ominaislämpökapasiteetti c, lämpötila nousee delta T ajassa t."
   },
   "la-p": {
    "tilanne": {
@@ -34,7 +34,7 @@
     "**Vastaus.** $P={{a}}\\,\\text{W}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Kotitalouden lämmityslaitteen teho on tyypillisesti satoja watteja tai muutama kilowatti."
    ],
-   "kuva_alt": "Kattila vettä levyllä: levyn teho on P, veden massa m ja ominaislämpökapasiteetti c, lämpötila nousee delta T ajassa t."
+   "kuva_alt": "Astia, jossa on vettä, lämmittimen päällä: teho on P, veden massa m ja ominaislämpökapasiteetti c, lämpötila nousee delta T ajassa t."
   },
   "la-dt": {
    "tilanne": {
@@ -49,13 +49,13 @@
     "**Muunnokset.** $P$ on kilowatteina ja $c$ kilojouleina, joten kilot supistuvat.",
     "**Sijoitus.** $\\Delta T=\\dfrac{ {{P}}\\cdot{{ts}} }{ {{c}}\\cdot{{m}} }\\,\\text{K}$",
     "**Vastaus.** $\\Delta T={{a}}\\,\\text{K}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Vesi ei lämpene yli sataa astetta, ja lämpötilan muutos on alle $100\\,\\text{K}$."
+    "**Järkevyys.** Normaalissa ilmanpaineessa vesi ei lämpene yli sataa astetta, ja lämpötilan muutos on alle $100\\,\\text{K}$."
    ],
-   "kuva_alt": "Kattila vettä levyllä: levyn teho on P, veden massa m ja ominaislämpökapasiteetti c, lämpötila nousee delta T ajassa t."
+   "kuva_alt": "Astia, jossa on vettä, lämmittimen päällä: teho on P, veden massa m ja ominaislämpökapasiteetti c, lämpötila nousee delta T ajassa t."
   }
  },
  "virheet": {
-  "la-t-ei-muunnosta": "Kilojoulet ja kilowatit supistuvat keskenään. Älä kerro tuhannella.",
+  "la-t-ei-muunnosta": "Etuliitteet kilo supistuvat keskenään. Älä kerro tuhannella.",
   "la-t-kertolasku": "Kerroit teholla. Aika on energia jaettuna teholla: $t=cm\\Delta T/P$.",
   "la-p-ei-sekunteja": "Aika on minuutteina. Teho on watteina, kun aika on sekunteina: $1\\,\\text{min}=60\\,\\text{s}$.",
   "la-p-ei-muunnosta": "Muunna sekä kilojoulet jouleiksi että minuutit sekunneiksi.",

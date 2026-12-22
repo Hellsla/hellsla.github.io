@@ -4,8 +4,8 @@
  "variantit": {
   "lk-f": {
    "tilanne": {
-    "laatikko": "Laatikkoa vedetään vaakasuoraa lattiaa pitkin tasaisella nopeudella. Laatikon massa on ${{m}}\\,\\text{kg}$, ja liukukitkakerroin on ${{mu}}$.",
-    "kelkka": "Kelkkaa vedetään vaakasuoraa jäätä pitkin tasaisella nopeudella. Kelkan massa on ${{m}}\\,\\text{kg}$, ja liukukitkakerroin on ${{mu}}$."
+    "laatikko": "Laatikkoa vedetään vaakasuoralla voimalla vaakasuoraa lattiaa pitkin tasaisella nopeudella. Laatikon massa on ${{m}}\\,\\text{kg}$, ja liukukitkakerroin on ${{mu}}$.",
+    "kelkka": "Kelkkaa vedetään vaakasuoralla voimalla vaakasuoraa lunta pitkin tasaisella nopeudella. Kelkan massa on ${{m}}\\,\\text{kg}$, ja liukukitkakerroin on ${{mu}}$."
    },
    "kysymys": "Laske liukukitkan suuruus.",
    "ratkaisu": [
@@ -14,15 +14,15 @@
     "**Kaava.** $F_\\mu=\\mu N=\\mu mg$",
     "**Muunnokset.** Muunnoksia ei tarvita.",
     "**Sijoitus.** $F_\\mu={{mu}}\\cdot{{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2}$",
-    "**Vastaus.** $F_\\mu={{a}}\\,\\text{N}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Vastaus.** $F_\\mu={{a}}\\,\\text{N}$. Epätarkimmassa annetussa luvussa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Kitkavoima on painoa pienempi, koska $\\mu<1$."
    ],
    "kuva_alt": "Laatikko vaakasuoralla lattialla: vetävä voima F eteen, liukukitka F mu taakse, tukivoima N ylös ja paino G alas."
   },
   "lk-m": {
    "tilanne": {
-    "laatikko": "Laatikkoa vedetään vaakasuoraa lattiaa pitkin tasaisella nopeudella voimalla ${{F}}\\,\\text{N}$. Liukukitkakerroin on ${{mu}}$.",
-    "kelkka": "Kelkkaa vedetään vaakasuoraa jäätä pitkin tasaisella nopeudella voimalla ${{F}}\\,\\text{N}$. Liukukitkakerroin on ${{mu}}$."
+    "laatikko": "Laatikkoa vedetään vaakasuoraa lattiaa pitkin tasaisella nopeudella vaakasuoralla voimalla ${{F}}\\,\\text{N}$. Liukukitkakerroin on ${{mu}}$.",
+    "kelkka": "Kelkkaa vedetään vaakasuoraa lunta pitkin tasaisella nopeudella vaakasuoralla voimalla ${{F}}\\,\\text{N}$. Liukukitkakerroin on ${{mu}}$."
    },
    "kysymys": "Laske kappaleen massa.",
    "ratkaisu": [
@@ -31,7 +31,7 @@
     "**Kaava.** $F=F_\\mu=\\mu mg\\;\\Rightarrow\\;m=\\dfrac{F}{\\mu g}$",
     "**Muunnokset.** $\\text{N}=\\text{kg}\\cdot\\text{m/s}^{2}$, joten tulos on kilogrammoina.",
     "**Sijoitus.** $m=\\dfrac{ {{F}}\\,\\text{N} }{ {{mu}}\\cdot{{g}}\\,\\text{m/s}^{2} }$",
-    "**Vastaus.** $m={{a}}\\,\\text{kg}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Vastaus.** $m={{a}}\\,\\text{kg}$. Epätarkimmassa annetussa luvussa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Takaisin laskettuna $\\mu mg$ antaa suunnilleen annetun voiman."
    ],
    "kuva_alt": "Laatikko vaakasuoralla lattialla: vetävä voima F eteen, liukukitka F mu taakse, tukivoima N ylös ja paino G alas."
@@ -39,7 +39,7 @@
   "lk-veto": {
    "tilanne": {
     "laatikko": "Laatikkoa vedetään vaakasuoraa lattiaa pitkin. Sen massa on ${{m}}\\,\\text{kg}$, liukukitkakerroin ${{mu}}$ ja kiihtyvyys ${{k}}\\,\\text{m/s}^{2}$.",
-    "kelkka": "Kelkkaa vedetään vaakasuoraa jäätä pitkin. Sen massa on ${{m}}\\,\\text{kg}$, liukukitkakerroin ${{mu}}$ ja kiihtyvyys ${{k}}\\,\\text{m/s}^{2}$."
+    "kelkka": "Kelkkaa vedetään vaakasuoraa lunta pitkin. Sen massa on ${{m}}\\,\\text{kg}$, liukukitkakerroin ${{mu}}$ ja kiihtyvyys ${{k}}\\,\\text{m/s}^{2}$."
    },
    "kysymys": "Laske vaakasuoran vetävän voiman suuruus.",
    "ratkaisu": [
@@ -48,7 +48,7 @@
     "**Kaava.** $F-F_\\mu=ma\\;\\Rightarrow\\;F=\\mu mg+ma$",
     "**Muunnokset.** Muunnoksia ei tarvita.",
     "**Sijoitus.** $F={{mu}}\\cdot{{m}}\\cdot{{g}}\\,\\text{N}+{{m}}\\cdot{{k}}\\,\\text{N}$",
-    "**Vastaus.** $F={{a}}\\,\\text{N}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Vastaus.** $F={{a}}\\,\\text{N}$. Epätarkimmassa annetussa luvussa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Vetävä voima on suurempi kuin kitka, koska kappale kiihtyy."
    ],
    "kuva_alt": "Laatikko vaakasuoralla lattialla: vetävä voima F eteen, liukukitka F mu taakse, tukivoima N ylös ja paino G alas."

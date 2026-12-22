@@ -15,9 +15,9 @@
     "**Conversions.** $c$ is in kilojoules and $P$ in kilowatts, so the kilos cancel.",
     "**Substitution.** $t=\\dfrac{ {{c}}\\cdot{{m}}\\cdot{{dT}} }{ {{P}} }\\,\\text{s}$",
     "**Answer.** $t={{a}}\\,\\text{s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Heating up to a couple of litres of water with a household device takes a few minutes, so the result is plausible."
+    "**Reasonableness.** Heating at most a few litres of water with a household device usually takes from under a minute to about a quarter of an hour, so the result is plausible."
    ],
-   "kuva_alt": "A pot of water on a hotplate: the power is P, the mass m and specific heat capacity c of the water, the temperature rises by delta T in time t."
+   "kuva_alt": "A vessel of water on a heater: the power is P, the mass m and specific heat capacity c of the water, the temperature rises by delta T in time t."
   },
   "la-p": {
    "tilanne": {
@@ -34,7 +34,7 @@
     "**Answer.** $P={{a}}\\,\\text{W}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
     "**Reasonableness.** A household heating device typically has a power of hundreds of watts or a few kilowatts."
    ],
-   "kuva_alt": "A pot of water on a hotplate: the power is P, the mass m and specific heat capacity c of the water, the temperature rises by delta T in time t."
+   "kuva_alt": "A vessel of water on a heater: the power is P, the mass m and specific heat capacity c of the water, the temperature rises by delta T in time t."
   },
   "la-dt": {
    "tilanne": {
@@ -49,13 +49,13 @@
     "**Conversions.** $P$ is in kilowatts and $c$ in kilojoules, so the kilos cancel.",
     "**Substitution.** $\\Delta T=\\dfrac{ {{P}}\\cdot{{ts}} }{ {{c}}\\cdot{{m}} }\\,\\text{K}$",
     "**Answer.** $\\Delta T={{a}}\\,\\text{K}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Water does not warm past one hundred degrees, and the temperature change is below $100\\,\\text{K}$."
+    "**Reasonableness.** At normal air pressure water does not warm past one hundred degrees, and the temperature change is below $100\\,\\text{K}$."
    ],
-   "kuva_alt": "A pot of water on a hotplate: the power is P, the mass m and specific heat capacity c of the water, the temperature rises by delta T in time t."
+   "kuva_alt": "A vessel of water on a heater: the power is P, the mass m and specific heat capacity c of the water, the temperature rises by delta T in time t."
   }
  },
  "virheet": {
-  "la-t-ei-muunnosta": "Kilojoules and kilowatts cancel each other. Do not multiply by a thousand.",
+  "la-t-ei-muunnosta": "The prefixes kilo cancel each other. Do not multiply by a thousand.",
   "la-t-kertolasku": "You multiplied by the power. The time is the energy divided by the power: $t=cm\\Delta T/P$.",
   "la-p-ei-sekunteja": "The time is in minutes. Power comes out in watts when the time is in seconds: $1\\,\\text{min}=60\\,\\text{s}$.",
   "la-p-ei-muunnosta": "Convert both kilojoules to joules and minutes to seconds.",

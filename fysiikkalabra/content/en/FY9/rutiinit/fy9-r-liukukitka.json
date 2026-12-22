@@ -4,8 +4,8 @@
  "variantit": {
   "lk-f": {
    "tilanne": {
-    "laatikko": "A box is pulled along a level floor at a constant velocity. The box has a mass of ${{m}}\\,\\text{kg}$ and the coefficient of sliding friction is ${{mu}}$.",
-    "kelkka": "A sled is pulled along level ice at a constant velocity. The sled has a mass of ${{m}}\\,\\text{kg}$ and the coefficient of sliding friction is ${{mu}}$."
+    "laatikko": "A box is pulled by a horizontal force along a level floor at a constant velocity. The box has a mass of ${{m}}\\,\\text{kg}$ and the coefficient of sliding friction is ${{mu}}$.",
+    "kelkka": "A sled is pulled by a horizontal force along level snow at a constant velocity. The sled has a mass of ${{m}}\\,\\text{kg}$ and the coefficient of sliding friction is ${{mu}}$."
    },
    "kysymys": "Calculate the magnitude of the sliding friction.",
    "ratkaisu": [
@@ -14,15 +14,15 @@
     "**Formula.** $F_\\mu=\\mu N=\\mu mg$",
     "**Conversions.** No conversions are needed.",
     "**Substitution.** $F_\\mu={{mu}}\\cdot{{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2}$",
-    "**Answer.** $F_\\mu={{a}}\\,\\text{N}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Answer.** $F_\\mu={{a}}\\,\\text{N}$. The least precise given value has {{sn}} significant figures, so the answer has {{sn}}.",
     "**Reasonableness.** The friction is smaller than the weight, because $\\mu<1$."
    ],
    "kuva_alt": "A box on a level floor: the pulling force F forwards, sliding friction F mu backwards, the normal force N up and the weight G down."
   },
   "lk-m": {
    "tilanne": {
-    "laatikko": "A box is pulled along a level floor at a constant velocity with a force of ${{F}}\\,\\text{N}$. The coefficient of sliding friction is ${{mu}}$.",
-    "kelkka": "A sled is pulled along level ice at a constant velocity with a force of ${{F}}\\,\\text{N}$. The coefficient of sliding friction is ${{mu}}$."
+    "laatikko": "A box is pulled along a level floor at a constant velocity by a horizontal force of ${{F}}\\,\\text{N}$. The coefficient of sliding friction is ${{mu}}$.",
+    "kelkka": "A sled is pulled along level snow at a constant velocity by a horizontal force of ${{F}}\\,\\text{N}$. The coefficient of sliding friction is ${{mu}}$."
    },
    "kysymys": "Calculate the mass of the object.",
    "ratkaisu": [
@@ -31,7 +31,7 @@
     "**Formula.** $F=F_\\mu=\\mu mg\\;\\Rightarrow\\;m=\\dfrac{F}{\\mu g}$",
     "**Conversions.** $\\text{N}=\\text{kg}\\cdot\\text{m/s}^{2}$, so the result is in kilograms.",
     "**Substitution.** $m=\\dfrac{ {{F}}\\,\\text{N} }{ {{mu}}\\cdot{{g}}\\,\\text{m/s}^{2} }$",
-    "**Answer.** $m={{a}}\\,\\text{kg}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Answer.** $m={{a}}\\,\\text{kg}$. The least precise given value has {{sn}} significant figures, so the answer has {{sn}}.",
     "**Reasonableness.** Working backwards, $\\mu mg$ gives approximately the stated force."
    ],
    "kuva_alt": "A box on a level floor: the pulling force F forwards, sliding friction F mu backwards, the normal force N up and the weight G down."
@@ -39,7 +39,7 @@
   "lk-veto": {
    "tilanne": {
     "laatikko": "A box is pulled along a level floor. Its mass is ${{m}}\\,\\text{kg}$, the coefficient of sliding friction is ${{mu}}$ and its acceleration is ${{k}}\\,\\text{m/s}^{2}$.",
-    "kelkka": "A sled is pulled along level ice. Its mass is ${{m}}\\,\\text{kg}$, the coefficient of sliding friction is ${{mu}}$ and its acceleration is ${{k}}\\,\\text{m/s}^{2}$."
+    "kelkka": "A sled is pulled along level snow. Its mass is ${{m}}\\,\\text{kg}$, the coefficient of sliding friction is ${{mu}}$ and its acceleration is ${{k}}\\,\\text{m/s}^{2}$."
    },
    "kysymys": "Calculate the magnitude of the horizontal pulling force.",
    "ratkaisu": [
@@ -48,7 +48,7 @@
     "**Formula.** $F-F_\\mu=ma\\;\\Rightarrow\\;F=\\mu mg+ma$",
     "**Conversions.** No conversions are needed.",
     "**Substitution.** $F={{mu}}\\cdot{{m}}\\cdot{{g}}\\,\\text{N}+{{m}}\\cdot{{k}}\\,\\text{N}$",
-    "**Answer.** $F={{a}}\\,\\text{N}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Answer.** $F={{a}}\\,\\text{N}$. The least precise given value has {{sn}} significant figures, so the answer has {{sn}}.",
     "**Reasonableness.** The pulling force is larger than the friction, because the object accelerates."
    ],
    "kuva_alt": "A box on a level floor: the pulling force F forwards, sliding friction F mu backwards, the normal force N up and the weight G down."

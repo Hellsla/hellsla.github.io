@@ -14,7 +14,7 @@
     "**Kaava.** $p=p_0+\\dfrac{mg}{A}$",
     "**Muunnokset.** $1\\,\\text{cm}^{2}=0{,}0001\\,\\text{m}^{2}$, ja $1\\,\\text{kPa}=1000\\,\\text{Pa}$.",
     "**Laskeminen.** $p={{p0}}\\,\\text{kPa}+\\dfrac{ {{m}}\\cdot{{g}} }{ {{A}}\\cdot0{,}0001 }\\cdot0{,}001\\,\\text{kPa}$",
-    "**Vastaus.** $p={{a}}\\,\\text{kPa}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Vastaus.** $p={{a}}\\,\\text{kPa}$. Punnuksen massassa ja männän pinta-alassa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Paine on suurempi kuin ${{p0}}\\,\\text{kPa}$, koska punnus puristaa kaasua."
    ],
    "kuva_alt": "Sylinterissä on kaasua männän alla. Männän päällä on punnus, massa m. Männän pinta-ala on A. Ulkoilman paine on p alaindeksillä 0 ja kaasun paine p."
@@ -56,7 +56,7 @@
  },
  "virheet": {
   "mp-kok-ei-ilmanpainetta": "Tämä on vain punnuksen paine. Lisää ilmanpaine $p_0$.",
-  "mp-kok-ei-muunnosta": "Muunna pinta-ala neliömetreiksi.",
+  "mp-kok-ei-muunnosta": "Muunna pinta-ala neliömetreiksi ja paine kilopascaleiksi.",
   "mp-lisa-ei-muunnosta": "Muunna pinta-ala neliömetreiksi ja paine kilopascaleiksi.",
   "mp-lisa-kerroin-vaarin": "Muunsit pinta-alan väärin: $1\\,\\text{cm}^{2}=0{,}0001\\,\\text{m}^{2}$. Paine kysytään kilopascaleina.",
   "mp-m-ei-muunnosta": "Muunna $\\text{kPa}$ pascaleiksi ja $\\text{cm}^{2}$ neliömetreiksi.",

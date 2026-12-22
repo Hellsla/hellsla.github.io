@@ -14,7 +14,7 @@
     "**Kaava.** $p=p_0+\\dfrac{mg}{A}$",
     "**Muunnokset.** $1\\,\\text{cm}^{2}=0{,}0001\\,\\text{m}^{2}$, ja $1\\,\\text{kPa}=1000\\,\\text{Pa}$.",
     "**Sijoitus.** $p={{p0}}\\,\\text{kPa}+\\dfrac{ {{m}}\\cdot{{g}} }{ {{A}}\\cdot0{,}0001 }\\cdot0{,}001\\,\\text{kPa}$",
-    "**Vastaus.** $p={{a}}\\,\\text{kPa}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Vastaus.** $p={{a}}\\,\\text{kPa}$. Punnuksen massassa ja männän pinta-alassa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Paine on suurempi kuin ilmanpaine ${{p0}}\\,\\text{kPa}$, koska punnus puristaa kaasua."
    ],
    "kuva_alt": "Sylinterissä on kaasua männän alla. Männän päällä on punnus, jonka massa on m. Männän pinta-ala on A. Ulkoilman paine on p alaindeksillä 0 ja kaasun paine p."
@@ -56,7 +56,7 @@
  },
  "virheet": {
   "mp-kok-ei-ilmanpainetta": "Laskit vain punnuksen aiheuttaman lisäpaineen. Lisää ilmanpaine $p_0$.",
-  "mp-kok-ei-muunnosta": "Pinta-ala on neliösenttimetreinä. Muunna se neliömetreiksi ennen jakoa.",
+  "mp-kok-ei-muunnosta": "Pinta-ala on neliösenttimetreinä. Muunna se neliömetreiksi ja paine kilopascaleiksi.",
   "mp-lisa-ei-muunnosta": "Pinta-ala on neliösenttimetreinä ja paine kysytään kilopascaleina. Muunna molemmat.",
   "mp-lisa-kerroin-vaarin": "Pinta-alan muunnos meni väärin: $1\\,\\text{cm}^{2}=0{,}0001\\,\\text{m}^{2}$, ja paine kysytään kilopascaleina.",
   "mp-m-ei-muunnosta": "Muunna kilopascalit pascaleiksi ja neliösenttimetrit neliömetreiksi.",

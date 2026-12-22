@@ -4,13 +4,13 @@
  "variantit": {
   "se-pros": {
    "tilanne": {
-    "poyta": "Pöydän levyn pituus on mittauksen mukaan ${{x}}\\,\\text{cm}$. Mittauksen absoluuttinen epävarmuus (virheen suuruus) on ${{dx}}\\,\\text{mm}$.",
-    "putki": "Lasiputken pituus on mittauksen mukaan ${{x}}\\,\\text{cm}$. Mittauksen absoluuttinen epävarmuus (virheen suuruus) on ${{dx}}\\,\\text{mm}$."
+    "poyta": "Pöydän levyn pituus on mittauksen mukaan ${{x}}\\,\\text{cm}$. Mittauksen absoluuttinen epävarmuus (arvio siitä, kuinka suuri virhe voi olla) on ${{dx}}\\,\\text{mm}$.",
+    "putki": "Lasiputken pituus on mittauksen mukaan ${{x}}\\,\\text{cm}$. Mittauksen absoluuttinen epävarmuus (arvio siitä, kuinka suuri virhe voi olla) on ${{dx}}\\,\\text{mm}$."
    },
    "kysymys": "Laske suhteellinen epävarmuus prosentteina.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $x={{x}}\\,\\text{cm}$, $\\Delta x={{dx}}\\,\\text{mm}$. Kysytty: suhteellinen epävarmuus $\\varepsilon$.",
-    "**Periaate.** Suhteellinen epävarmuus kertoo, kuinka suuri virhe on verrattuna mitattuun pituuteen.",
+    "**Periaate.** Suhteellinen epävarmuus kertoo, kuinka suuri epävarmuus on verrattuna mitattuun pituuteen.",
     "**Kaava.** $\\varepsilon=\\dfrac{\\Delta x}{x}$",
     "**Muunnokset.** Yksiköiden pitää olla samat: ${{dx}}\\,\\text{mm}=\\dfrac{ {{dx}} }{10}\\,\\text{cm}$.",
     "**Laskeminen.** $\\varepsilon=\\dfrac{ {{dx}}/10\\,\\text{cm} }{ {{x}}\\,\\text{cm} }\\cdot100\\,\\%$",
@@ -24,27 +24,27 @@
     "poyta": "Pöydän levyn pituus on ${{x}}\\,\\text{cm}$. Suhteellinen epävarmuus on ${{eps}}\\,\\%$.",
     "putki": "Lasiputken pituus on ${{x}}\\,\\text{cm}$. Suhteellinen epävarmuus on ${{eps}}\\,\\%$."
    },
-   "kysymys": "Laske absoluuttinen epävarmuus (virheen suuruus) yksikössä $\\text{mm}$.",
+   "kysymys": "Laske absoluuttinen epävarmuus (arvio siitä, kuinka suuri virhe voi olla) yksikössä $\\text{mm}$.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $x={{x}}\\,\\text{cm}$, $\\varepsilon={{eps}}\\,\\%$. Kysytty: absoluuttinen epävarmuus $\\Delta x$.",
     "**Periaate.** Absoluuttinen epävarmuus on suhteellisen epävarmuuden verran mitatusta pituudesta.",
     "**Kaava.** $\\varepsilon=\\dfrac{\\Delta x}{x}\\;\\Rightarrow\\;\\Delta x=\\varepsilon x$",
     "**Muunnokset.** $\\varepsilon=\\dfrac{ {{eps}} }{100}$ ja ${{x}}\\,\\text{cm}={{x}}\\cdot10\\,\\text{mm}$.",
     "**Laskeminen.** $\\Delta x=\\dfrac{ {{eps}} }{100}\\cdot{{x}}\\cdot10\\,\\text{mm}$",
-    "**Vastaus.** $\\Delta x={{a}}\\,\\text{mm}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?** Virhe on pieni verrattuna pituuteen."
+    "**Vastaus.** $\\Delta x={{a}}\\,\\text{mm}$. Epätarkimmassa annetussa luvussa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Epävarmuus on pieni verrattuna pituuteen."
    ],
    "kuva_alt": "Viivain ja mitattava sauva. Sauvan pituus on x. Pään lukemisen epävarmuus on delta x."
   },
   "se-x": {
    "tilanne": {
-    "poyta": "Mittauksen absoluuttinen epävarmuus on ${{dx}}\\,\\text{mm}$ ja suhteellinen epävarmuus ${{eps}}\\,\\%$. Mitattiin pöydän levyn pituus.",
+    "poyta": "Mittauksen absoluuttinen epävarmuus on ${{dx}}\\,\\text{mm}$ ja suhteellinen epävarmuus ${{eps}}\\,\\%$. Mitattiin metallisauvan pituus.",
     "putki": "Mittauksen absoluuttinen epävarmuus on ${{dx}}\\,\\text{mm}$ ja suhteellinen epävarmuus ${{eps}}\\,\\%$. Mitattiin lasiputken pituus."
    },
    "kysymys": "Laske pituus yksikössä $\\text{cm}$.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $\\Delta x={{dx}}\\,\\text{mm}$, $\\varepsilon={{eps}}\\,\\%$. Kysytty: pituus $x$.",
-    "**Periaate.** Suhteellinen epävarmuus on virheen osuus pituudesta. Siitä voidaan ratkaista pituus.",
+    "**Periaate.** Suhteellinen epävarmuus on epävarmuuden osuus pituudesta. Siitä voidaan ratkaista pituus.",
     "**Kaava.** $\\varepsilon=\\dfrac{\\Delta x}{x}\\;\\Rightarrow\\;x=\\dfrac{\\Delta x}{\\varepsilon}$",
     "**Muunnokset.** $\\varepsilon=\\dfrac{ {{eps}} }{100}$ ja ${{dx}}\\,\\text{mm}=\\dfrac{ {{dx}} }{10}\\,\\text{cm}$.",
     "**Laskeminen.** $x=\\dfrac{ {{dx}}/10 }{ {{eps}}/100 }\\,\\text{cm}$",
