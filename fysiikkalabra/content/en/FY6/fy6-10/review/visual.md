@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 03c4a69146d2df7f
+CONTENT-HASH: 30df2aa72869a33e
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] sim-1280: a faint warm-grey line runs a few px past the bench's right end (the bench highlight or shadow), and the top of the sim background is lighter than the card. This is cosmetic only.
-- [Minor] sim-390 (carried over): the "Assumptions of the model and explanation" and "Assumptions of the model" disclosures sit close together with similar names. This is not part of the diff.
+(none)
 
 ## Checked
-- Delta (sim.js: background gradient, bench, glass stands and sphere shading). Opened sim-390, sim-1280, docs/audits/2026-12-19-sim-grafiikka-fy6/fy6-10-ennen-jalkeen.png (before and after at 360, 390 and 1280 px, three states including field lines and the 1/r^2 axis) and fy6-10-en-390.png (fi and en).
-- Labels, force arrows (red), the graph and the readout are unchanged and fully legible over the new background. Contrast of the F-labels is good. Field lines and arrows stay clear against the gradient. Nothing is clipped, and the layout is unchanged at 360, 390 and 1280 px. The same canvas drawing appears in fi and en.
-- The shading is subtle and does not suggest anything physically misleading. The sphere colour still encodes the charge sign (pink for +, blue for -), and the +/- symbols stay visible.
+- Delta: opened fy6-10-top-390 and fy6-10-stage-herata-390. The new hook wording ("that is not charged") reads naturally, matches between heading question and Pohdinta, and wraps cleanly; opening illustration intact.
+- The changed model-answer sentence (equal negative charge) is hidden until an answer is given: judged from the diff/source only; its maths is unchanged.
+- Unchanged figures, simulation and exercises not re-reviewed.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

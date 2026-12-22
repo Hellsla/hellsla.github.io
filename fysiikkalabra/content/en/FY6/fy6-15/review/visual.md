@@ -1,10 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 0eb7a990c204a076
+CONTENT-HASH: ca23d70fd70f8105
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] OLD: nothing in the new boxes; inline \\tfrac fractions in answers are small but legible.
+(none)
 
 ## Checked
-batch delta review (round 2): the three "Stop and think" boxes (aside.stop-think) of fy6-15, rendered by me from a fresh build at 360 px with the answers opened (the lesson-folder captures predate the boxes): no clipping, no horizontal overflow (page width 360), no KaTeX error, decimal point and upright units correct, question and answer read clearly.
+- Delta: opened figure captures fig-1…8 and fig-11…13 at 390 px (hero, circuit, socket, earthing, class signs, RCD, step voltage, current scale, three sign options): labels legible, nothing clipped or overlapping.
+- Opened fy6-15-example-390-2 (changed Tulos text): clear, maths renders.
+- The changed Tutki prompt and model answer were judged from source (git diff): clear and consistent.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

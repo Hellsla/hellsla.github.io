@@ -1,17 +1,20 @@
-VERDICT: PASS
-CONTENT-HASH: 9531f6927031d399
+VERDICT: FAIL
+CONTENT-HASH: 8b769df48ebeb0a4
 
 ## Blocking
+- [Major] graph fy6-s1-graph (s1a model answer) — the white box of "ΔI = 0,50 A" covers the fitted line between I ≈ 0,22 and 0,27 A — the data line looks broken — move the label above the dashed horizontal leg (about I = 0,4 A, U = 4,55 V).
+- [Major] tasks.json rubric and solutions.md at 390 px (s2d criteria, s2 "Hyväksytään myös") — inline \dfrac lines collide: "36 W" into "12,0 V", R_A into E, P/U into U/R — values are hard to read — use \tfrac there, or give each equation its own $$…$$.
+- [Major] solutions.md s1b Vastaus — only E is boxed and R_s is left as "Ja R_s ≈ 1,2 Ω. …" — the two-value answer is split by a broken sentence — "Lähdejännite on $E \approx …$. Sisäinen resistanssi on $R_\text{s} \approx …$."
 
 ## Polish
-- [Minor] tasks.json fy6-s1 text: the situation paragraph is about 170 words; split it into set-up, series and last reading.
-- [Minor] fy6-s3 d: the aligned block is followed by a lone full stop; move it into the sentence.
-- [Minor] fy6-s1 graph description: say the data are illustrative.
+- [Minor] graph fy6-s1-graph — the line beyond the last point is solid — dash the extrapolation.
+- [Minor] tasks.json s3 text — "jonka ilma kestää ilman kipinää" (ilma/ilman wordplay) — "jonka ilma kestää niin, ettei synny kipinää".
+- [Minor] s1d criteria and "Hyväksytään myös" — "ääriviiva" is not explained — "ääriviiva eli jyrkin tai loivin suora, joka vielä sopii pisteisiin".
 
 ## Checked
-- Round 4 delta: only the fy6-s4 rubric (tasks.json, criterion b/math) changed: `ΔE = 14,85 J − 7,99 J = 6,86 J` is now a two-row aligned block.
-- Rebuilt-preview (preview/, current; site/ was stale) rendered at 360 px with every box open, own Chrome capture of the rubric reveal (.crit-detail of fy6-s4 b): the block shows ΔE = 14,85 J − 7,99 J over = 6,86 J aligned at the equals sign, scrollWidth = clientWidth (276 px), formula right edge 308 px inside the card edge 319 px, page scrollWidth 360, no red KaTeX source. Opened fi and en captures; fi-easy measured identical.
-- Figures and the rest unchanged since my previous PASS.
+- preview/fi-easy/FY6-sovella.html at 390 px with every box open: sheets 1, 2, 3, 4, 7, 10 of 12 (tasks, figures, graph, model answers, part of the rubric)
+- shared figures fig-1–fig-4-390 and fig-2 enlarged
+- overlap probe at 390 and 1280 px
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 3 · typography 3 · Selkeä suomi 4 · accessibility 4
