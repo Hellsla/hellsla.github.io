@@ -73,6 +73,9 @@ Q &= (m_\text{before} - m_\text{after}) \cdot c^2 \\
 &= B_\text{after} - B_\text{before}
 \end{aligned}
 ```
+
+This $Q$ is the energy of *one reaction*. Later the letter $Q$ also names the fusion gain of a whole plasma (chapter *Inside ITER: the machine and fusion gain*). The two are different quantities.
+
 Both sides of the peak can climb towards it:
 
 - In **fusion**, two light nuclei join into a heavier one. Deuterium and tritium give helium-4 and a neutron, with $Q = 17.6\ \text{MeV}$.

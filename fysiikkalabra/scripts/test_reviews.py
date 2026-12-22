@@ -1142,6 +1142,18 @@ expect("history window: HISTORY_LIMIT is at least 3000", rv.HISTORY_LIMIT >= 300
 _fold = _co.find_lesson("fy4-13")
 _n = len(rv._history(_fold))
 expect("history window: fy4-13 history fills under 80 % of it (else raise HISTORY_LIMIT)", _n < rv.HISTORY_LIMIT * 0.8, f"{_n} of {rv.HISTORY_LIMIT}")
+# work queue 83.11: the two other searches for an earlier version (published_exercises, _item_base) use the same window, not their own 80
+_git, _status, _seen = rv.git, rv.status, []
+def _spy(*a, **kw):
+    if a[:2] == ("log", "--format=%H") and len(a) > 6: _seen.append(a[a.index("-n") + 1])   # a path search, not one report file
+    return _git(*a, **kw)
+try:
+    rv.git, rv.status = _spy, lambda *a, **kw: {"state": "draft"}
+    rv.published_exercises(_fold)
+    rv._item_base("unit", "fy9-liike", "fi", "no such hash")
+finally:
+    rv.git, rv.status = _git, _status
+expect("history window: published_exercises and _item_base search HISTORY_LIMIT commits", _seen == [str(rv.HISTORY_LIMIT)] * 2, str(_seen))
 
 expect("real project untouched", snapshot() == REAL)
 
