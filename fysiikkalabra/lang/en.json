@@ -621,7 +621,7 @@
       "ymp_ala": "surr",
       "lukemat": "{{t}} · {{T}}",
       "luettu": "The temperature is {{Tm}} at {{t}}.",
-      "vali": "If {{Ta}} and the other values are exact, the model says the temperature {{Tm}} is reached between {{lo}} and {{hi}} (red bar).",
+      "vali": "If {{Ta}} and the other values are exact, the model says the temperature {{Tm}} is reached between {{lo}} and {{hi}}.",
       "vahintaan": "If {{Ta}} and the other values are exact, the model says the temperature {{Tm}} is reached no earlier than {{lo}}. There is no upper limit.",
       "ei_koskaan": "The water never cools to {{Tm}}.",
       "yli": "The reading is higher than the starting temperature.",

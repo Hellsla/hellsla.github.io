@@ -621,7 +621,7 @@
       "ymp_ala": "ymp",
       "lukemat": "{{t}} · {{T}}",
       "luettu": "Lämpötila on {{Tm}} hetkellä {{t}}.",
-      "vali": "Jos {{Ta}} ja muut arvot ovat tarkkoja, mallin mukaan lämpötila {{Tm}} saavutetaan välillä {{lo}}–{{hi}} (punainen palkki).",
+      "vali": "Jos {{Ta}} ja muut arvot ovat tarkkoja, mallin mukaan lämpötila {{Tm}} saavutetaan välillä {{lo}} – {{hi}}.",
       "vahintaan": "Jos {{Ta}} ja muut arvot ovat tarkkoja, mallin mukaan lämpötila {{Tm}} saavutetaan aikaisintaan hetkellä {{lo}}. Ylärajaa ei ole.",
       "ei_koskaan": "Vesi ei jäähdy lämpötilaan {{Tm}}.",
       "yli": "Lukema on korkeampi kuin alkulämpötila.",
