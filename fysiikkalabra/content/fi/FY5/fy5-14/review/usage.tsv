@@ -1,3 +1,13 @@
 date	lesson	course	agent	stage	model	effort	mode	round	tokens	input	output	cache_read	cache_write	context	turns	seconds	calls	verdict	cost_usd	source	ref
 2026-11-16T06:54Z	fy5-14	FY5	developer	develop	claude-fable-5-2	medium	exercises	1	926363	24	22057	808542	95740	97291	12	381	14		2.5020	transcript	d358c4c4b0cd
 2026-11-16T06:54Z	fy5-14	FY5	orchestrator	orchestrate	claude-fable-5-2		session/12	2	6843235	44	13023	6769240	60928	45378	224	29849	212		3.5625	transcript	fdf231f725fd
+2026-12-19T09:00Z	fy5-14	FY5	pedagogy-reviewer	review	claude-sonnet-5-5	medium	full	1	242326	12	3756	171378	67180	74104	5	1718	6		0.2398	transcript	f37885fb1858
+2026-12-19T09:00Z	fy5-14	FY5	pedagogy-reviewer	review	claude-sonnet-5-5	medium	full	1	379272	16	4755	299414	75087	82096	7	1726	9		0.2952	transcript	3f14f78f274a
+2026-12-19T09:00Z	fy5-14	FY5	science-reviewer	review	claude-opus-5-5	medium	full	1	1788252	34	12415	1647058	128745	135754	16	1850	21		1.2216	transcript	9f1a1e039095
+2026-12-19T09:00Z	fy5-14	FY5	pedagogy-reviewer	review	claude-sonnet-5-5	medium	full	1	313818	14	3817	235952	74035	81079	6	1751	9		0.2705	transcript	f7b1422a93ee
+2026-12-19T09:00Z	fy5-14	FY5	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	182076	12	1742	131374	48948	56450	5	1699	7		0.1661	transcript	4518309819cc
+2026-12-19T09:00Z	fy5-14	FY5	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	187547	14	2156	144289	41088	48672	6	1702	10		0.1532	transcript	8398e993cd72
+2026-12-19T09:00Z	fy5-14	FY5	science-reviewer	review	claude-opus-5-5	medium	full	1	1258460	34	11514	1140858	106054	113141	16	1842	22		0.9889	transcript	b7481aafd4ff
+2026-12-19T09:00Z	fy5-14	FY5	science-reviewer	review	claude-opus-5-5	medium	full	1	1365710	34	13040	1240085	112551	119935	16	1829	20		1.0717	transcript	c7afbdbc795e
+2026-12-19T09:00Z	fy5-14	FY5	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	209442	12	2019	156485	50926	58488	5	1737	8		0.1788	transcript	f29e72f2cb8e
+2026-12-19T09:00Z	fy5-14	FY5	orchestrator	orchestrate	claude-fable-5-2		session	1	107027190	454	186100	106183193	657443	725947	229	16033	279		49.0042	transcript	22c45f45462f

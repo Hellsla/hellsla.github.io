@@ -146,13 +146,17 @@ new p5((p) => {
 
   // --- the spring oscillator: wall, spring, block on a frictionless track; F, a and v in rows above the block ---
   function spring(P_) {
-    grect(P.x, P.y, P.w, P.h, [[238, 245, 249], [246, 241, 230]], 0);
+    backdrop();
     lab(__('t_jousi'), P.x + 10, P.y + fh + 6, 'l', INKC);
     const Amax = 0.20, bw = 44 * U, bh = 40 * U, wall = P.x + 16, room = 30 * U;
     const s = (P.w - 16 - room - bw - 22) / (2 * Amax), xeq = wall + room + bw / 2 + Amax * s, ty = P.y + P.h * 0.7;
-    p.noStroke(); p.fill(196, 204, 212); p.rect(P.x + 6, ty, P.w - 12, 8 * U, 2);                   // the track
+    p.noStroke(); p.fill(31, 41, 51, 22); p.rect(P.x + 10, ty + 8 * U, P.w - 16, 5 * U, 2);         // the track's shadow
+    grect(P.x + 6, ty, P.w - 12, 8 * U, [[232, 238, 244], [186, 196, 207], [150, 162, 176]], 2);    // the track: a polished rail
+    p.stroke(255, 255, 255, 200); p.strokeWeight(1 * U); p.line(P.x + 10, ty + 2.2 * U, P.x + P.w - 10, ty + 2.2 * U);
     p.stroke(...INKC); p.strokeWeight(2 * U); p.line(P.x + 6, ty, P.x + P.w - 6, ty);
-    p.fill(108, 117, 125); p.stroke(...INKC); p.strokeWeight(2 * U); p.rect(wall - 12 * U, ty - 70 * U, 12 * U, 70 * U);   // the wall
+    p.noStroke(); p.fill(31, 41, 51, 26); p.rect(wall, ty - 66 * U, 5 * U, 66 * U);                 // the wall's shadow
+    hgrect(wall - 12 * U, ty - 70 * U, 12 * U, 70 * U, [[92, 102, 112], [150, 160, 170], [104, 113, 122]]);   // the wall
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(2 * U); p.rect(wall - 12 * U, ty - 70 * U, 12 * U, 70 * U);
     p.stroke(...MUTEDC); p.strokeWeight(1.5 * U); p.drawingContext.setLineDash([6 * U, 5 * U]);
     p.line(xeq, ty - bh - 76 * U, xeq, ty + 16 * U); p.drawingContext.setLineDash([]);
     for (const sx of [-1, 1]) { const xa = xeq + sx * P_.A * s; p.stroke(...MUTEDC); p.strokeWeight(2 * U); p.line(xa, ty + 2 * U, xa, ty + 14 * U); }
@@ -160,10 +164,21 @@ new p5((p) => {
     const cx = xeq + x * s, left = cx - bw / 2;
     // the spring: a zigzag of 12 coils from the wall to the block's left face
     const y0 = ty - bh / 2, n = 12, L = left - wall, amp = 9 * U;
-    p.noFill(); p.stroke(...MUTEDC); p.strokeWeight(2.4 * U); p.beginShape(); p.vertex(wall, y0); p.vertex(wall + 6 * U, y0);
-    for (let i = 0; i < 2 * n; i++) p.vertex(wall + 6 * U + (L - 12 * U) * (i + 0.5) / (2 * n), y0 + (i % 2 ? amp : -amp));
-    p.vertex(left - 6 * U, y0); p.vertex(left, y0); p.endShape();
-    grect(left, ty - bh, bw, bh, [[217, 178, 106], [169, 122, 53]], 4 * U);                          // the block
+    // steel wire: a dark edge, the wire, a glint on every second turn
+    for (const [col, wgt] of [[[66, 76, 88], 4 * U], [[150, 160, 172], 2.2 * U]]) {
+      p.noFill(); p.stroke(...col); p.strokeWeight(wgt); p.strokeJoin(p.ROUND); p.beginShape(); p.vertex(wall, y0); p.vertex(wall + 6 * U, y0);
+      for (let i = 0; i < 2 * n; i++) p.vertex(wall + 6 * U + (L - 12 * U) * (i + 0.5) / (2 * n), y0 + (i % 2 ? amp : -amp));
+      p.vertex(left - 6 * U, y0); p.vertex(left, y0); p.endShape();
+    }
+    p.stroke(236, 241, 246, 220); p.strokeWeight(0.9 * U);
+    for (let i = 1; i < 2 * n; i += 2) {
+      const xa = wall + 6 * U + (L - 12 * U) * (i - 0.5) / (2 * n), xb = wall + 6 * U + (L - 12 * U) * (i + 0.5) / (2 * n);
+      p.line(xa + (xb - xa) * 0.25 - 0.4 * U, y0 - amp * 0.5, xa + (xb - xa) * 0.75 - 0.4 * U, y0 + amp * 0.5);
+    }
+    grect(left, ty - bh, bw, bh, [[226, 190, 120], [200, 156, 84], [164, 118, 50]], 4 * U);          // the block: wood, lit from above
+    p.stroke(140, 98, 40, 110); p.strokeWeight(1 * U); p.noFill();
+    for (const q of [0.3, 0.52, 0.74]) p.line(left + 5 * U, ty - bh + bh * q, left + bw - 5 * U, ty - bh + bh * q + (q > 0.5 ? 1.5 : -1) * U);
+    p.stroke(255, 240, 205, 200); p.strokeWeight(1.4 * U); p.line(left + 5 * U, ty - bh + 3.5 * U, left + bw - 5 * U, ty - bh + 3.5 * U);
     p.noFill(); p.stroke(...INKC); p.strokeWeight(2 * U); p.rect(left, ty - bh, bw, bh, 4 * U);
     const vm = per.vmax || 1, Lmax = 70 * U, top = ty - bh;
     const LF = -x / P_.A * Lmax, LV = v / vm * Lmax;                                                 // F and a ∝ −x, v relative to v_max
@@ -174,15 +189,21 @@ new p5((p) => {
   function arrowRow(x0, y, L, col, w, s) {                                // a horizontal arrow from x0, length L (signed)
     if (Math.abs(L) < 6 * U) return;
     const x2 = x0 + L, d = Math.sign(L), H = (w > 3 * U ? 12 : 9) * U;
-    p.stroke(...col); p.strokeWeight(w); p.noFill();
-    if (w > 3 * U) { p.line(x0, y, x2 - d * H * 0.8, y); p.noStroke(); p.fill(...col); p.triangle(x2, y, x2 - d * H, y - H * 0.45, x2 - d * H, y + H * 0.45); }
-    else { p.line(x0, y, x2, y); p.line(x2, y, x2 - d * H, y - H * 0.5); p.line(x2, y, x2 - d * H, y + H * 0.5); }
+    if (w > 3 * U) {                                                      // the force: a sharp filled head, a white rim
+      p.strokeCap(p.SQUARE); p.stroke(255, 255, 255, 215); p.strokeWeight(w + 2.4 * U); p.line(x0, y, x2 - d * H * 0.8, y);
+      p.stroke(...col); p.strokeWeight(w); p.line(x0, y, x2 - d * H * 0.8, y); p.strokeCap(p.ROUND);
+      p.stroke(255, 255, 255, 215); p.strokeWeight(1.2 * U); p.strokeJoin(p.MITER); p.fill(...col); p.triangle(x2, y, x2 - d * H, y - H * 0.45, x2 - d * H, y + H * 0.45);
+      p.strokeJoin(p.ROUND); p.noStroke();
+    } else for (const [c2, w2] of [[[255, 255, 255, 215], w + 2.6 * U], [col, w]]) {
+      p.stroke(...c2); p.strokeWeight(w2); p.noFill();
+      p.line(x0, y, x2, y); p.line(x2, y, x2 - d * H, y - H * 0.5); p.line(x2, y, x2 - d * H, y + H * 0.5);
+    }
     lab(s, x2 + d * 14 * U, y + fh * 0.35, d > 0 ? 'l' : 'r', col);
   }
 
   // --- the pendulum: ceiling, string, bob; the velocity beside the bob, the acceleration from its edge ---
   function pendulum(P_) {
-    grect(P.x, P.y, P.w, P.h, [[238, 245, 249], [246, 241, 230]], 0);
+    backdrop();
     lab(__('t_heiluri'), P.x + 10, P.y + fh + 6, 'l', INKC);
     const lmax = 1.5, py = P.y + 26 * U + fh, px = P.x + P.w / 2;
     const sc = Math.min((P.h - (py - P.y) - 30 * U) / lmax, (P.w / 2 - 24 * U) / (lmax * Math.sin(Math.PI / 3)));
@@ -191,16 +212,18 @@ new p5((p) => {
     p.stroke(...MUTEDC); p.strokeWeight(2 * U); p.line(rx, py, rx, py + lmax * sc);
     for (let q = 0; q <= lmax + 1e-9; q += 0.25) { const w = Math.abs(q * 2 - Math.round(q * 2)) < 1e-9 ? 10 : 6; p.line(rx, py + q * sc, rx + w * U, py + q * sc); }
     for (const q of [0.5, 1.0, 1.5]) lab(`$${tx(q, 1)}\\,\\text{m}$`, rx + 14 * U, py + q * sc + fh * 0.35, 'l', MUTEDC);
-    p.noStroke(); p.fill(108, 117, 125); p.rect(px - 46 * U, py - 10 * U, 92 * U, 10 * U, 2);
+    p.noStroke(); p.fill(31, 41, 51, 24); p.rect(px - 42 * U, py, 88 * U, 4 * U);                      // the support's shadow
+    grect(px - 46 * U, py - 10 * U, 92 * U, 10 * U, [[176, 186, 196], [120, 130, 140], [96, 106, 116]], 2);
     p.stroke(...INKC); p.strokeWeight(2 * U); p.line(px - 46 * U, py, px + 46 * U, py);
     p.stroke(...MUTEDC); p.strokeWeight(1.5 * U); p.drawingContext.setLineDash([6 * U, 5 * U]);
     p.line(px, py, px, py + R + br + 12 * U);
     const a0 = P_.X0; p.noFill(); p.arc(px, py, 2 * R, 2 * R, Math.PI / 2 - a0, Math.PI / 2 + a0); p.drawingContext.setLineDash([]);
     const bx = px + R * Math.sin(x), by = py + R * Math.cos(x);
+    p.noStroke(); p.fill(31, 41, 51, 30); p.circle(bx + 4 * U, by + 5 * U, 2 * br);                    // the bob's shadow on the wall
     p.stroke(...INKC); p.strokeWeight(1.8 * U); p.line(px, py, bx, by);
-    p.fill(...INKC); p.noStroke(); p.circle(px, py, 6 * U);
+    p.fill(...INKC); p.noStroke(); p.circle(px, py, 6 * U); p.fill(255, 255, 255, 190); p.circle(px - 0.8 * U, py - 0.8 * U, 2 * U);
     const c = p.drawingContext; c.save(); const gr = c.createRadialGradient(bx - 4 * U, by - 4 * U, 1, bx, by, br);
-    gr.addColorStop(0, 'rgb(233,236,239)'); gr.addColorStop(1, 'rgb(108,117,125)'); c.fillStyle = gr; c.beginPath(); c.arc(bx, by, br, 0, 2 * Math.PI); c.fill(); c.restore();
+    gr.addColorStop(0, 'rgb(246,248,250)'); gr.addColorStop(0.35, 'rgb(190,198,206)'); gr.addColorStop(1, 'rgb(84,94,104)'); c.fillStyle = gr; c.beginPath(); c.arc(bx, by, br, 0, 2 * Math.PI); c.fill(); c.restore();
     p.noFill(); p.stroke(...INKC); p.strokeWeight(2 * U); p.circle(bx, by, 2 * br);
     // unit vectors (screen): tangent towards growing α and outward along the string
     const tu = [Math.cos(x), -Math.sin(x)], ou = [Math.sin(x), Math.cos(x)];
@@ -218,17 +241,22 @@ new p5((p) => {
   }
   function thin(x1, y1, x2, y2, col) {                                    // velocity or acceleration: thin, open head
     const a = Math.atan2(y2 - y1, x2 - x1), H = 9 * U;
-    p.stroke(...col); p.strokeWeight(2.6 * U); p.noFill(); p.line(x1, y1, x2, y2);
-    p.line(x2, y2, x2 - H * Math.cos(a - 0.5), y2 - H * Math.sin(a - 0.5)); p.line(x2, y2, x2 - H * Math.cos(a + 0.5), y2 - H * Math.sin(a + 0.5));
+    for (const [c2, w2] of [[[255, 255, 255, 215], 5.2 * U], [col, 2.6 * U]]) {   // a white rim keeps it clear over the string and the ruler
+      p.stroke(...c2); p.strokeWeight(w2); p.noFill(); p.line(x1, y1, x2, y2);
+      p.line(x2, y2, x2 - H * Math.cos(a - 0.5), y2 - H * Math.sin(a - 0.5)); p.line(x2, y2, x2 - H * Math.cos(a + 0.5), y2 - H * Math.sin(a + 0.5));
+    }
   }
 
   // --- the energy: one bar of constant length E, split into E_k (green) and E_p (violet) ---
   function energyBar(P_, Ek, Ep, E) {
-    p.noStroke(); p.fill(255); p.rect(EB.x, EB.y, EB.w, EB.h);
+    grect(EB.x, EB.y, EB.w, EB.h, [[255, 255, 255], [246, 248, 251]], 0);
+    edge(EB.x, EB.y, EB.w, 0);
     p.stroke(220); p.strokeWeight(1); p.line(EB.x, EB.y, EB.x + EB.w, EB.y);
     const X0 = EB.x + 16, W = EB.w - 32, bh = 18 * U, y = EB.y + EB.h * 0.52;
     const wk = E > 0 ? W * Ek / (Ek + Ep || 1) : 0;
-    p.noStroke(); p.fill(...EKC); p.rect(X0, y - bh / 2, wk, bh); p.fill(...EPC); p.rect(X0 + wk, y - bh / 2, W - wk, bh);
+    const sheen = (q) => [q.map((z) => Math.min(255, z + 40)), q, q.map((z) => Math.round(z * 0.88))];
+    if (wk > 0.5) grect(X0, y - bh / 2, wk, bh, sheen(EKC), 0);
+    if (W - wk > 0.5) grect(X0 + wk, y - bh / 2, W - wk, bh, sheen(EPC), 0);
     p.noFill(); p.stroke(...INKC); p.strokeWeight(1.5 * U); p.rect(X0, y - bh / 2, W, bh);
     lab('$E_\\text{k}$', X0, y - bh / 2 - fh * 0.45, 'l', EKC);
     lab('$E_\\text{p}$', X0 + W, y - bh / 2 - fh * 0.45, 'r', EPC);
@@ -238,13 +266,15 @@ new p5((p) => {
   // --- the displacement against time over the last WIN seconds ---
   function graph(P_) {
     const jousi = P_.tila === 'jousi';
-    p.noStroke(); p.fill(255); p.rect(G.x, G.y, G.w, G.h);
+    grect(G.x, G.y, G.w, G.h, [[255, 255, 255], [246, 248, 251]], 0);
+    if (narrow) edge(G.x, G.y, G.w, 0); else edge(G.x, G.y, 0, G.h);
     p.stroke(220); p.strokeWeight(1); if (narrow) p.line(G.x, G.y, G.x + G.w, G.y); else p.line(G.x, G.y, G.x, G.y + G.h);
     lab(`$t = ${tx(t, 2)}\\,\\text{s}$`, G.x + 12, G.y + fh + 6, 'l', INKC);
     lab(`$n = ${nper}$`, G.x + G.w - 12, G.y + fh + 6, 'r', INKC);
     const x0 = G.x + 18 + fh * 2.4, x1 = G.x + G.w - 18 - fh * 3, yT = G.y + 2.2 * fh + (narrow ? 28 : 40) * U, yB = G.y + G.h - 2 * fh - 18;
     const ym = (yT + yB) / 2, Y0 = jousi ? P_.A * 100 : P_.al0, half = (yB - yT) / 2, Ys = half / (1.25 * Y0);
     const ta = Math.max(0, t - WIN), X = (tt) => x0 + (tt - ta) / WIN * (x1 - x0), Y = (yy) => ym - yy * Ys;
+    grect(x0, yT, x1 - x0, yB - yT, [[253, 252, 248], [248, 246, 239]], 0);                           // the plot area, like graph paper
     p.stroke(...RULEC); p.strokeWeight(1.5);
     for (const yy of [-Y0, Y0]) p.line(x0, Y(yy), x1, Y(yy));
     const step = 1, first = Math.ceil(ta);
@@ -260,10 +290,12 @@ new p5((p) => {
     lab(jousi ? '$x\\ (\\text{cm})$' : '$\\alpha\\ ({}^\\circ)$', x0 - 4, yT - 20 - fh * 0.6, 'l', INKC);
     lab('$t\\ (\\text{s})$', x1 + 20, yB + fh * 0.35, 'l', INKC);
     // the curve
-    p.noFill(); p.stroke(...INKC); p.strokeWeight(3); p.beginShape();
-    for (const [tt, xx] of trace) if (tt >= ta - 1e-9) p.vertex(X(tt), Y(jousi ? xx * 100 : xx * 180 / Math.PI));
-    p.endShape();
-    if (trace.length) { const [tt, xx] = trace[trace.length - 1]; p.noStroke(); p.fill(...INKC); p.circle(X(tt), Y(jousi ? xx * 100 : xx * 180 / Math.PI), 9); }
+    for (const [col, wgt] of [[[255, 255, 255, 190], 6], [INKC, 3]]) {                                // a pale rim under the curve
+      p.noFill(); p.stroke(...col); p.strokeWeight(wgt); p.beginShape();
+      for (const [tt, xx] of trace) if (tt >= ta - 1e-9) p.vertex(X(tt), Y(jousi ? xx * 100 : xx * 180 / Math.PI));
+      p.endShape();
+    }
+    if (trace.length) { const [tt, xx] = trace[trace.length - 1]; p.stroke(255); p.strokeWeight(1.5); p.fill(...INKC); p.circle(X(tt), Y(jousi ? xx * 100 : xx * 180 / Math.PI), 9); }
     // the period between the two latest extreme positions on the release side
     if (peaks.length >= 2) {
       const a = peaks[peaks.length - 2], b = peaks[peaks.length - 1];
@@ -281,6 +313,23 @@ new p5((p) => {
     const w = p.textWidth(s), xl = align === 'r' ? x0 - w : align === 'c' ? x0 - w / 2 : x0;
     p.noStroke(); p.fill(...(col || INKC)); p.text(s, xl, y);
     labels.push({ s, x0: xl, y0: y - 0.75 * fh, x1: xl + w, y1: y + 0.25 * fh });
+  }
+  // the laboratory wall behind both oscillators: a soft light from the upper left, a faint floor line of shade
+  function backdrop() {
+    grect(P.x, P.y, P.w, P.h, [[236, 244, 249], [244, 243, 236], [246, 240, 228]], 0);
+    const c = p.drawingContext; c.save(); const lg = c.createRadialGradient(P.x + P.w * 0.3, P.y + P.h * 0.2, 10, P.x + P.w * 0.3, P.y + P.h * 0.2, P.w * 0.8);
+    lg.addColorStop(0, 'rgba(255,255,255,0.7)'); lg.addColorStop(1, 'rgba(255,255,255,0)'); c.fillStyle = lg; c.fillRect(P.x, P.y, P.w, P.h); c.restore();
+  }
+  function edge(x0, y0, w, h) {                                           // a panel's edge: a soft shadow below (w) or to the right (h)
+    const c = p.drawingContext; c.save(); const d = 9 * U, sh = w ? c.createLinearGradient(0, y0, 0, y0 + d) : c.createLinearGradient(x0, 0, x0 + d, 0);
+    sh.addColorStop(0, 'rgba(31,41,51,0.12)'); sh.addColorStop(1, 'rgba(31,41,51,0)'); c.fillStyle = sh;
+    if (w) c.fillRect(x0, y0, w, d); else c.fillRect(x0, y0, d, h);
+    c.restore();
+  }
+  function hgrect(x0, y0, w, h, stops) {                                  // a rectangle shaded from left to right
+    const c = p.drawingContext; c.save(); const gr = c.createLinearGradient(x0, y0, x0 + w, y0);
+    stops.forEach((s, i) => gr.addColorStop(i / (stops.length - 1), `rgb(${s.join(',')})`));
+    c.fillStyle = gr; c.fillRect(x0, y0, w, h); c.restore();
   }
   function grect(x0, y0, w, h, stops, r = 4) {
     const c = p.drawingContext; c.save(); const gr = c.createLinearGradient(x0, y0, x0, y0 + h);

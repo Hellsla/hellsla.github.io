@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 89928e9ce65d1dee
+CONTENT-HASH: 35ea0bc3b26134d7
 
 ## Blocking
-None.
 
 ## Polish
-- None. Optional: the clause is long; "Venynyt jousi vetää kappaletta kohti lepopituuttaan, eli ylös" would be shorter, but the current text is correct.
+- lesson.md "Kaava: Harmoninen voima" — kaavan nimi "harmonisen värähtelijän potentiaalienergia" käyttää vasta fy5-9:ssä esiteltävää termiä — nimeä "jousen potentiaalienergia" (round 1, edelleen voimassa).
+- inquiry.json exp-1 — simulaatio laskee vain F = -kx, joten koe ei voi yllättää; harkitse vapaata kysymystä "mitä jos jousta venytettäisiin hyvin paljon?" (round 1).
+- inquiry.json exp-1 intro — luettelee viisi kohtaa, mutta min on 4; yhtenäistä (round 1).
 
 ## Checked
-- Delta is one feedback sentence in inquiry.json (Etsi virhe option about F1): "tasapainoasemaansa" became "asentoa, jossa jousi on lepopituudessaan".
-- The change fits the hanging-body case. At rest the body is in equilibrium, where spring force balances weight, so the spring is stretched. "Pulls toward its rest length" is the correct reading of F = -kx with x measured from rest length, and it avoids the confusion with the body's equilibrium position.
-- The feedback still repairs the misconception (spring force points down because the spring stretches down). It names the evidence (up, opposite the extension) and the real error (F2 acts on the spring), and it gives away nothing before the student commits.
-- Finnish: grammar and glossary terms (jousen voima, lepopituus, venymä) correct, reading level fine.
-- The rest of the lesson is unchanged from the version I passed.
+- Round 2: muutos on vain simulaation grafiikka (varjostus, liukuvärit, tausta) ja käden sormiviivat piirretään taas; fi-teksti ei muuttunut, joten polku, ennusteet, kokeet ja esimerkki pysyvät round 1:n mukaisina.
+- Simulaatio 390 px: tausta ja varjostus eivät häiritse; jousi, kärry ja käsi (sormet näkyvät) tunnistettavia; nuolet, lukemat, kuvaaja ja kolme laatikkoa selkeät, ei leikkautumista.
+- Väri ei ole ainoa merkitsijä: nuolet ja lukemat on nimetty, voima punainen kuten FY4:ssä.
+- Kokeet voivat edelleen kumota ennusteen; jousi lukittu, vain x vaihtelee.
+- Työmäärä sopii tunnin oppitunnille.

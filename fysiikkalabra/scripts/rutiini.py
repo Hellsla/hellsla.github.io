@@ -16,7 +16,7 @@ computed twice, independently (Decimal and exact Fractions), rounded half up wit
 rounding is a tie (or nearer than 1e-6 of one), whose sn would be ambiguous (1200 with 3 digits), or whose wrong-answer values
 the page could not tell apart from the right one is dropped and counted (4.2-4.4).
 No student data is collected here: this is a build-time tool and writes nothing a browser sends anywhere."""
-import argparse, itertools, json, pathlib, re, struct, sys
+import argparse, functools, itertools, json, pathlib, re, struct, sys
 from decimal import Decimal, ROUND_HALF_UP, localcontext
 from fractions import Fraction
 
@@ -153,6 +153,7 @@ class Parser:
         raise Fail(f"lauseke '{self.text}': odottamaton '{tok[1]}'")
 
 
+@functools.lru_cache(maxsize=None)   # the tree is an immutable tuple and the same expression is evaluated for every instance of a variant (46.9: build time)
 def parse_expr(text):
     p = Parser(text)
     node = p.expr()
@@ -164,6 +165,7 @@ COMPARE = {">=": lambda a, b: a >= b, "<=": lambda a, b: a <= b, ">": lambda a, 
            "==": lambda a, b: a == b, "!=": lambda a, b: a != b}
 
 
+@functools.lru_cache(maxsize=None)
 def parse_constraint(text):
     p = Parser(text)
     left = p.expr()
@@ -219,6 +221,11 @@ class Units:
         raise Fail(f"tuntematon yksikkö '{token}'")
 
     def parts(self, unit):
+        c = self.__dict__.setdefault("_parts", {})
+        if unit not in c: c[unit] = self._parts_of(unit)
+        return c[unit]
+
+    def _parts_of(self, unit):
         """[(atom factor, prefix factor, dim, power)] from 'kg/m^3', 'cm^2', 'm/s^2', 'kg*m/s^2' (left to right; no parentheses)."""
         if "(" in unit or ")" in unit: raise Fail(f"yksikkö '{unit}': sulkuja ei tueta")
         out, sign, pos = [], 1, 0
@@ -236,6 +243,13 @@ class Units:
         return out
 
     def factor(self, unit, conv):
+        if conv is Fraction:   # exact and immutable: one value per unit (a Decimal result depends on the context's precision, so it is not kept)
+            c = self.__dict__.setdefault("_ffac", {})
+            if unit not in c: c[unit] = self._factor(unit, conv)
+            return c[unit]
+        return self._factor(unit, conv)
+
+    def _factor(self, unit, conv):
         f = conv("1")
         for af, pf, _, p in self.parts(unit):
             f = f * (conv(af) * conv(pf)) ** p

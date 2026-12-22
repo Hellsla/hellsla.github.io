@@ -135,6 +135,54 @@
           ]
         },
         {
+          "type": "kuvapari",
+          "id": "shared-problem",
+          "title": "One planet, shared challenges",
+          "lead": "The same natural event, an algal bloom, seen from space in Finland and in Florida in the summer of 2023.",
+          "images": [
+            {
+              "file": "gulf-of-finland-bloom.webp",
+              "width": 1200,
+              "height": 1055,
+              "variants": [
+                {
+                  "file": "gulf-of-finland-bloom-640.webp",
+                  "width": 640
+                }
+              ],
+              "label": "Finland · Gulf of Finland",
+              "alt": "Satellite image of dark sea with swirling, thread-like bright green streaks and eddies of algae. Helsinki and green land are at the top left, a patch of white cloud at the bottom left and the brown and green Estonian coast along the bottom.",
+              "caption": "Green swirls of algae in the Gulf of Finland, seen by the Copernicus Sentinel-2 satellite on 13 July 2023. Helsinki is the pale area at the top left. The satellite's 13 spectral channels let scientists measure the chlorophyll that tints the water.",
+              "credit": {
+                "short": "ESA, Copernicus Sentinel data (2023)",
+                "text": "Earth from Space: Blooms in the Gulf of Finland, image of 13 July 2023, published by ESA on 15 September 2023. Credit: contains modified Copernicus Sentinel data (2023), processed by ESA. Licence: CC BY-SA 3.0 IGO or ESA Standard Licence; used here under the ESA Standard Licence (educational use, ©ESA). Changes: resized and converted to WebP, full frame, colours unchanged. Checked 17 December 2026.",
+                "url": "https://www.esa.int/ESA_Multimedia/Images/2023/09/Earth_from_Space_Blooms_in_the_Gulf_of_Finland"
+              }
+            },
+            {
+              "file": "lake-okeechobee-bloom.webp",
+              "width": 960,
+              "height": 1200,
+              "variants": [
+                {
+                  "file": "lake-okeechobee-bloom-520.webp",
+                  "width": 520
+                }
+              ],
+              "label": "Florida · Lake Okeechobee",
+              "alt": "Satellite image of a large, dark, rounded lake. Thin bright green streaks and tendrils of algae curl across its southern and central parts. White clouds, green farm fields and a straight dike line the shore.",
+              "caption": "Blue-green algae covered about half of Lake Okeechobee, Florida's largest freshwater lake, when Landsat 9 took this image on 12 June 2023. Parts of a marina were closed and health warnings were issued nearby.",
+              "credit": {
+                "short": "NASA Earth Observatory, USGS",
+                "text": "Algae Bloom in Lake Okeechobee, NASA Earth Observatory Image of the Day for 15 July 2023; image acquired 12 June 2023 by the Operational Land Imager-2 on Landsat 9. NASA Earth Observatory image by Wanmei Liang, using Landsat data from the U.S. Geological Survey. Story by Emily Cassidy. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States; NASA is acknowledged as the source. Changes: resized and converted to WebP. Checked 17 December 2026.",
+                "url": "https://science.nasa.gov/earth/earth-observatory/algae-bloom-in-lake-okeechobee-151581/"
+              }
+            }
+          ],
+          "note": "The scales differ: the Florida picture shows a whole lake, the Finnish one only the western part of the Gulf of Finland.",
+          "question": "How could two teams, thousands of kilometres apart, use space technology to solve the same problem?"
+        },
+        {
           "type": "kortit",
           "id": "create",
           "title": "What you do and what you will make",
@@ -159,18 +207,44 @@
           ]
         },
         {
-          "type": "kuva",
+          "type": "kuvapari",
           "id": "rover-photo",
-          "file": "perseverance-selfie.webp",
-          "width": 1400,
-          "height": 1189,
-          "alt": "A six-wheeled Mars rover seen from above and the side, standing on pale, rocky orange ground. In front of it a rock outcrop has a circular patch where the surface has been ground away. The sky is a hazy salmon colour and the sun is low on the horizon.",
-          "caption": "A rover is a robot that does fieldwork where people cannot go yet. NASA's Perseverance took this self-portrait on Mars by combining 61 pictures.",
-          "credit": {
-            "text": "NASA's Perseverance Mars rover self-portrait at \"Lac de Charmes\", 11 March 2026. Image credit: NASA/JPL-Caltech/MSSS. Source: NASA, \"Perseverance Stuns in New Selfie\" (12 May 2026). Resized. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States; NASA is acknowledged as the source.",
-            "url": "https://www.nasa.gov/image-article/perseverance-stuns-in-new-selfie/"
-          },
-          "size": "small"
+          "title": "Before Mars, there was a test track",
+          "images": [
+            {
+              "file": "optimism-mars-yard.webp",
+              "width": 1200,
+              "height": 800,
+              "variants": [
+                {
+                  "file": "optimism-mars-yard-640.webp",
+                  "width": 640
+                }
+              ],
+              "label": "Earth · Mars Yard",
+              "alt": "A white six-wheeled rover with a tall camera mast stands on sandy orange ground in front of a tan metal garage. A person in a white coat and face mask bends over cables beside the left wheels. The sky is overcast.",
+              "caption": "OPTIMISM, a full-scale engineering twin of Perseverance, in September 2020, when it first drove onto the Mars Yard: a dirt field with rocks and other obstacles at NASA's Jet Propulsion Laboratory in California.",
+              "credit": {
+                "short": "NASA/JPL-Caltech",
+                "text": "Perseverance Twin Drives Into the Mars Yard (PIA23966), image added to the NASA Photojournal on 14 September 2020. Credit: NASA/JPL-Caltech. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States; NASA is acknowledged as the source. Changes: resized and converted to WebP. Checked 17 December 2026.",
+                "url": "https://science.nasa.gov/photojournal/perseverance-twin-drives-into-the-mars-yard/"
+              }
+            },
+            {
+              "file": "perseverance-selfie.webp",
+              "width": 1400,
+              "height": 1189,
+              "alt": "A six-wheeled Mars rover seen from above and the side, standing on pale, rocky orange ground. In front of it a rock outcrop has a circular patch where the surface has been ground away. The sky is a hazy salmon colour and the sun is low on the horizon.",
+              "credit": {
+                "text": "NASA's Perseverance Mars rover self-portrait at \"Lac de Charmes\", 11 March 2026. Image credit: NASA/JPL-Caltech/MSSS. Source: NASA, \"Perseverance Stuns in New Selfie\" (12 May 2026). Resized. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States; NASA is acknowledged as the source.",
+                "url": "https://www.nasa.gov/image-article/perseverance-stuns-in-new-selfie/",
+                "short": "NASA/JPL-Caltech/MSSS"
+              },
+              "label": "Mars · Perseverance",
+              "caption": "The real Perseverance took this self-portrait on Mars by combining 61 pictures. A rover is a robot that does fieldwork where people cannot go yet."
+            }
+          ],
+          "question": "How would you test a robot before sending it to another planet?"
         },
         {
           "type": "kortit",
@@ -201,6 +275,23 @@
           ]
         },
         {
+          "type": "lista",
+          "id": "method",
+          "title": "How we investigate",
+          "lead": "Every test in this course, from a cup of water to a prototype, follows the same eight steps.",
+          "items": [
+            "Ask · Say the question you want to answer.",
+            "Predict · Say what you expect to happen and why, before you measure.",
+            "Design · Plan a fair test: what you change, what you keep the same and what you measure.",
+            "Build · Make the prototype or set up the equipment.",
+            "Measure · Take the readings and write down every one, with its unit.",
+            "Analyse · Make a table and a graph, and give the mean, the range and the uncertainty.",
+            "Improve · Change one thing and test again.",
+            "Communicate · Say what you found, how sure you are and what you cannot conclude."
+          ],
+          "ordered": true
+        },
+        {
           "type": "kuva",
           "id": "route",
           "file": "mission-control.svg",
@@ -229,17 +320,43 @@
         },
         {
           "type": "kuva",
-          "id": "moon-photo",
-          "file": "orientale-basin.webp",
-          "width": 1100,
-          "height": 1100,
-          "alt": "Grey photograph of the Moon's surface covered in craters of all sizes. In the middle, a bullseye pattern of rings surrounds a small dark plain. At the top right the surface fades into shadow.",
-          "caption": "Orientale basin on the Moon, a ring of mountains about 900 kilometres across, seen by an orbiting spacecraft. Lesson 2 compares such places with Earth.",
+          "id": "orlando-night",
+          "file": "florida-at-night.webp",
+          "width": 1400,
+          "height": 933,
+          "variants": [
+            {
+              "file": "florida-at-night-700.webp",
+              "width": 700
+            }
+          ],
+          "alt": "Night photograph of the Florida peninsula taken from space, with the curved edge of Earth and a thin green glow of the atmosphere at the top. Bright orange clusters of city lights are labelled Orlando in the middle, Tampa on the left coast, Miami at the south-east tip and Jacksonville in the north. A line of lights runs along the east coast past Cocoa Beach.",
+          "caption": "Florida at night, photographed from the International Space Station. Orlando is the bright patch in the middle of the peninsula, and Cocoa Beach lies on the coast beside Cape Canaveral and the Kennedy Space Center. A partner school in Orlando is hoped for but not yet confirmed.",
           "credit": {
-            "text": "Orientale Basin, mosaic of images from NASA's Lunar Reconnaissance Orbiter, 20 October 2017. Credit: NASA/GSFC/Arizona State University. Source: NASA Science. Resized, shown in greyscale. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States; NASA is acknowledged as the source.",
-            "url": "https://science.nasa.gov/resource/orientale-basin/"
-          },
-          "size": "small"
+            "short": "NASA Earth Observatory",
+            "text": "Florida at Night, astronaut photograph ISS041-E-74232, taken on 13 October 2014 by the Expedition 41 crew on the International Space Station. Provided by the ISS Crew Earth Observations Facility and the Earth Science and Remote Sensing Unit, NASA Johnson Space Center; published by NASA Earth Observatory on 17 November 2014. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States and may be used for educational purposes; NASA is acknowledged as the source. Changes: resized and converted to WebP; the city labels are part of the original. Checked 20 December 2026.",
+            "url": "https://science.nasa.gov/earth/earth-observatory/florida-at-night-84737/"
+          }
+        },
+        {
+          "type": "kuva",
+          "id": "voyager-photo",
+          "file": "voyager-1-interstellar.webp",
+          "width": 1600,
+          "height": 900,
+          "variants": [
+            {
+              "file": "voyager-1-interstellar-800.webp",
+              "width": 800
+            }
+          ],
+          "alt": "Artist's illustration, not a photograph: the Voyager 1 spacecraft seen from the side, with a large white dish antenna, a long boom and a thin wire antenna, against black space with small stars. On the left a faint orange glow shows the plasma of interstellar space.",
+          "caption": "Artist's concept: Voyager 1 entering interstellar space. Built by engineers on Earth and launched in 1977, Voyager 1 became the first spacecraft to enter interstellar space. Every extraordinary mission begins with people asking questions.",
+          "credit": {
+            "short": "NASA/JPL-Caltech",
+            "text": "Voyager 1 Entering Interstellar Space (Artist Concept), PIA17462, image added to the NASA Photojournal on 12 September 2013. This is an artist's concept, not a photograph. Credit: NASA/JPL-Caltech. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States; NASA is acknowledged as the source. Changes: resized and converted to WebP. Checked 18 December 2026.",
+            "url": "https://science.nasa.gov/photojournal/voyager-1-entering-interstellar-space-artist-concept/"
+          }
         },
         {
           "type": "lista",
@@ -251,6 +368,51 @@
             "interviews with students about their further-study plans, as features for the magazine",
             "a meeting with experts from Aalto University's satellite laboratory"
           ]
+        },
+        {
+          "type": "kuvapiste",
+          "id": "pale-blue-dot",
+          "title": "A Pale Blue Dot",
+          "text": [
+            "On 14 February 1990, Voyager 1 turned its camera towards Earth from about six billion kilometres away.",
+            "Our entire planet appeared as a tiny point of light.",
+            "Every person you know, every city, every discovery and every challenge we face belongs to that tiny world."
+          ],
+          "image": {
+            "file": "pale-blue-dot.webp",
+            "width": 1600,
+            "height": 1583,
+            "variants": [
+              {
+                "file": "pale-blue-dot-960.webp",
+                "width": 960
+              },
+              {
+                "file": "pale-blue-dot-640.webp",
+                "width": 640
+              }
+            ],
+            "alt": "A pale, almost empty picture of space shaded from dark navy at the top to pale lilac at the bottom. A faint, wide streak of light runs down from the top right to the bottom centre. On this streak, just right of the middle, is a single tiny bluish-white speck: planet Earth. A ring marks it.",
+            "caption": "Earth, the Pale Blue Dot, photographed by Voyager 1 on 14 February 1990 and reprocessed by NASA in 2020. Earth is the speck inside the ring, in a streak of sunlight scattered inside the camera. It fills less than one pixel of the original image, so it is not fully resolved. The small picture shows the speck enlarged.",
+            "credit": {
+              "short": "NASA/JPL-Caltech",
+              "text": "Pale Blue Dot Revisited (2020), PIA23645, image added to the NASA Photojournal on 12 February 2020: a colour composite of Voyager 1 Narrow-Angle Camera images taken through green, blue and violet filters at 04:48 GMT on 14 February 1990 (false colour, as the original of 1990, PIA00452). Credit: NASA/JPL-Caltech. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States; NASA is acknowledged as the source. Changes: resized and converted to WebP, ring and label added, an enlarged crop shown in the corner. Checked 18 December 2026.",
+              "url": "https://science.nasa.gov/photojournal/pale-blue-dot-revisited/"
+            }
+          },
+          "marker": {
+            "x": 0.5946,
+            "y": 0.5196,
+            "label": "Earth"
+          },
+          "zoom": {
+            "file": "pale-blue-dot-zoom.webp",
+            "width": 480,
+            "height": 480,
+            "alt": "Enlarged crop of the same picture: Earth is a small bluish-white blob of a few pixels on a pale streak of light.",
+            "label": "Zoomed in"
+          },
+          "question": "What would you build to make life on that tiny planet better?"
         },
         {
           "type": "kortit",
@@ -385,7 +547,7 @@
           "text": [
             "You work on one project, not all four. You choose it in lesson 6, after you have seen the four missions, met your partner team and tried the engineering toolkit.",
             "Every project has an easy way in. If you have little equipment, you can start with the beginner version: fewer settings, one table of results and a clear question. If you want more, each project also has an advanced extension.",
-            "The project pages open here as they are finished. Until then, this page gives you the research question of each project."
+            "Open a project card to read its page. Each page has the same parts, so you can compare projects before you choose."
           ]
         },
         {
@@ -524,7 +686,8 @@
               "image": {
                 "file": "proj-c1.svg",
                 "alt": "A small rover with three wheels sends dashed sensor beams toward a tall block and a low block. A dotted curved arrow arches over the blocks, standing for a route that avoids them."
-              }
+              },
+              "href": "transatlantic-project-c1.html"
             },
             {
               "title": "C2 · Map a disaster area",
@@ -532,7 +695,8 @@
               "image": {
                 "file": "proj-c2.svg",
                 "alt": "A square map divided into grid cells. A thick route zigzags through the grid from a pink start dot, and one pink cell in the middle marks an obstacle."
-              }
+              },
+              "href": "transatlantic-project-c2.html"
             },
             {
               "title": "C3 · Deliver the load",
@@ -540,7 +704,8 @@
               "image": {
                 "file": "proj-c3.svg",
                 "alt": "A small cart carrying a box follows a wavy dotted line on the ground toward a larger box on the right, with a downward arrow showing where the load is set down."
-              }
+              },
+              "href": "transatlantic-project-c3.html"
             }
           ]
         },
@@ -549,7 +714,7 @@
           "id": "mission-d",
           "mission": "d",
           "title": "Mission D · AI-Assisted Mission Control",
-          "lead": "Mission D is about checking what automation and artificial intelligence decide and claim. Automation follows fixed rules a person wrote; an AI-assisted method learns or searches from data. When faults and normal noise overlap, a threshold low enough to catch every fault also raises false alarms, so you count both kinds of error and compare the methods on a measure you choose.",
+          "lead": "Mission D is about checking what automation and artificial intelligence decide and claim. Automation follows fixed rules a person wrote; an AI-assisted method learns or searches from data. An if-then rule, even a clever one, is not AI. When faults and normal noise overlap, a threshold low enough to catch every fault also raises false alarms, so you count both kinds of error and compare the methods on a measure you choose. The words and the rules for using an AI tool are below the cards.",
           "cards": [
             {
               "title": "D1 · Catch the faulty sensor",
@@ -557,7 +722,8 @@
               "image": {
                 "file": "proj-d1.svg",
                 "alt": "A graph of a wobbly signal with one tall spike marked by a pink dot. A dashed horizontal line shows the threshold, and only the spike crosses it."
-              }
+              },
+              "href": "transatlantic-project-d1.html"
             },
             {
               "title": "D2 · The screen mission control needs",
@@ -565,7 +731,8 @@
               "image": {
                 "file": "proj-d2.svg",
                 "alt": "A computer screen divided into a line chart, a status light, a button row and a strip of bars. A stopwatch beside the screen stands for the time limit."
-              }
+              },
+              "href": "transatlantic-project-d2.html"
             },
             {
               "title": "D3 · Rules or AI?",
@@ -573,8 +740,64 @@
               "image": {
                 "file": "proj-d3.svg",
                 "alt": "On the left a flowchart with a start box, a decision diamond and three outcome boxes. On the right a small network of connected dots. A dashed line separates the two methods."
-              }
+              },
+              "href": "transatlantic-project-d3.html"
             }
+          ]
+        },
+        {
+          "type": "taulukko",
+          "id": "d-words",
+          "title": "Six words that are not the same",
+          "caption": "Words used in Mission D. A project does not need an AI tool: it needs you to say which of these your method is.",
+          "head": [
+            "Word",
+            "What it means",
+            "In Mission D"
+          ],
+          "rows": [
+            [
+              "Rule",
+              "A fixed instruction that a person wrote: if this, then that. A rule is not AI, however many rules there are.",
+              "Raise an alarm if the reading is above the limit (D1)."
+            ],
+            [
+              "Automation",
+              "A machine does a task by following rules, so that no person does each step.",
+              "A program raises the alarm every time a reading crosses the limit."
+            ],
+            [
+              "Algorithm",
+              "An exact list of steps that solves a problem. Rules, searches and learning methods are all algorithms, so “it uses an algorithm” does not make something AI.",
+              "The steps of the search in D3: make an allocation, score it, keep the best."
+            ],
+            [
+              "Statistical model",
+              "A calculation fitted to data that describes it or predicts from it.",
+              "A threshold set at the mean plus $k$ standard deviations of the normal readings (D1, advanced)."
+            ],
+            [
+              "Machine learning",
+              "A method whose settings come from example data and not from numbers a person chose. It is tested on data it has not seen.",
+              "A threshold found from the first half of the readings and counted on the second half is a very small example (D1, advanced)."
+            ],
+            [
+              "Generative AI",
+              "A model trained on very large amounts of text, pictures or other data that makes new text, pictures or code. It can sound sure and be wrong.",
+              "An AI tool asked to suggest a rule (D1, D3, advanced). Its answer is a claim to test."
+            ]
+          ],
+          "open": false
+        },
+        {
+          "type": "teksti",
+          "id": "d-ai-use",
+          "title": "Using an AI tool in Mission D",
+          "text": [
+            "An AI tool is an aid, never the project. Every Mission D project can be done without one, and you use one only if your teacher allows it and only as your teacher instructs. Use it to suggest, never to decide: you test what it says on your own data.",
+            "Everything runs on paper, in a spreadsheet or in a short program on your own computer, with data or scenarios from your teacher or made up by you. No paid service, account or login is needed, and you never type or upload names, photos, other personal data or a classmate's answer.",
+            "Compare a simple method with an AI-assisted or learned one on the same data and the same measures, where you can. Judge them on five things: how accurate it is (the share of faults caught), which wrong results it gives (misses and false alarms), how good the data are (made up or real, how the faults were marked, how many), what the method cannot do, and what a person who checks its answers would still catch.",
+            "AI use statement. If an AI tool helped with any part of what you hand in, add three lines: “Tool: …  Used for: …  Checked by: …”. Write “No AI tool used” if you did not use one."
           ]
         },
         {
@@ -598,8 +821,77 @@
           "id": "cases",
           "title": "Space industry cases",
           "text": [
-            "Real companies work on the same physics as your project. Each case has facts from a public source, one physics question (a) and one question about your own project (b). Facts are checked on the date shown; news about a company can change after that date. Mentioning a company is not a recommendation. Your teacher tells you whether to answer the questions in your Mission Log."
+            "Real companies work on the same physics as your project. Each case has facts from a public source, one physics question (a) and one question about your own project (b). Facts are checked on the date shown; news about a company can change after that date. Mentioning a company is not a recommendation. A statement from a company's own page is the company's claim: the table below sorts the main statements by who says them. Your teacher tells you whether to answer the questions in your Mission Log."
           ]
+        },
+        {
+          "type": "taulukko",
+          "id": "case-claims",
+          "title": "Who says it?",
+          "caption": "The main statements of the cases, by who says them. Status checked 2026-12-12. “No” means only that these sources do not check it; it does not mean the statement is wrong.",
+          "head": [
+            "Company",
+            "Statement",
+            "Said by",
+            "Independent check in this page's sources?"
+          ],
+          "rows": [
+            [
+              "ICEYE",
+              "First SAR microsatellite; first SAR satellite under $100\\,\\text{kg}$; data by day, by night and through cloud",
+              "ICEYE (press release)",
+              "Not checked independently here. The ESA page explains how SAR works; it does not confirm these statements."
+            ],
+            [
+              "SpaceX",
+              "First soft landing of a stage from an orbital launch (21 Dec 2015); a stage flown again (30 Mar 2017)",
+              "Space.com (news reports)",
+              "Yes: reported by a news site, not by SpaceX's own pages."
+            ],
+            [
+              "Rocket Lab",
+              "Electric-pump-fed engine; $37\\,\\text{kW}$ in two small motors; payload of $200$ to $300\\,\\text{kg}$",
+              "Wikipedia",
+              "No: a secondary source, not read on Rocket Lab's own pages."
+            ],
+            [
+              "SpinLaunch",
+              "Ten suborbital flight tests; kinetic acceleration without a rocket engine",
+              "SpinLaunch (company website)",
+              "No: the company alone."
+            ],
+            [
+              "Isar Aerospace",
+              "Second Spectrum flight reached orbit (5 Sep 2026) with six CubeSats",
+              "ESA",
+              "Yes: a space agency says it."
+            ],
+            [
+              "Astroscale",
+              "Distance of about $50\\,\\text{m}$ from the debris on 23 May 2024",
+              "JAXA (press release)",
+              "Yes: an agency page, not the company's."
+            ],
+            [
+              "Astroscale",
+              "Approach to $15\\,\\text{m}$ and a fly-around",
+              "Wikipedia",
+              "No: not read on Astroscale's page, and the Wikipedia page has a conflict-of-interest notice."
+            ],
+            [
+              "Kuva Space",
+              "Hyperfield satellites launched on 16 Aug 2024 and 23 Jun 2025",
+              "Wikipedia",
+              "No: a secondary source; its own references were not read."
+            ],
+            [
+              "Varda Space",
+              "W-5 capsule: launch, return, entry at about $8\\,\\text{km/s}$, ablative heat shield, a Navy payload",
+              "Varda (company pages)",
+              "No: the company alone."
+            ]
+          ],
+          "open": false
         },
         {
           "type": "teksti",
@@ -815,21 +1107,19 @@
         {
           "type": "lista",
           "id": "every",
-          "title": "What every project page will include",
-          "lead": "Each project has the same twelve parts, so you can compare projects before you choose.",
+          "title": "What every project page includes",
+          "lead": "Each project page has the same six headings, and the rest opens when you tap it, so you can compare projects before you choose.",
           "items": [
-            "Research question",
-            "Scientific background",
-            "Materials",
-            "Illustrated construction guidance",
-            "Equations and concepts",
-            "Suggested experiments",
-            "Data collection instructions",
-            "Testing criteria",
-            "Beginner version",
-            "Optional advanced extension",
-            "Entrepreneurship connection",
-            "Science magazine connection"
+            "Mission briefing: the mission and the problem on Earth",
+            "Research question: what you measure, what you change and what you keep the same",
+            "What you need",
+            "Build it",
+            "Test and measure",
+            "Analyse and improve",
+            "Opens when you tap it: scientific background and design constraints",
+            "Opens when you tap it: physics and mathematics, and criteria for success",
+            "Opens when you tap it: comparing with another team, and the links to entrepreneurship, the magazine and the pitch",
+            "Opens when you tap it: a beginner version and an advanced extension"
           ]
         },
         {
@@ -2724,6 +3014,1767 @@
       ]
     },
     {
+      "file": "transatlantic-project-c1.html",
+      "nav": "C1 · A rover that dodges obstacles",
+      "menu": false,
+      "title": "C1 · A rover that dodges obstacles",
+      "lead": "Test how reliably a slow rover with a distance sensor stops or steers round obstacles in a model disaster area, and improve it from your data.",
+      "blocks": [
+        {
+          "type": "teksti",
+          "id": "briefing",
+          "title": "Mission briefing",
+          "text": [
+            "You are the navigation team of a company that builds small rovers for disaster areas. After an earthquake or a landslide the ground is covered with rubble, and a rescue team wants a robot that can go in first. A rover cannot see the way like a person. It has a distance sensor, and its program must decide in a fraction of a second whether to stop or turn.",
+            "The same problem is on Earth, and in space. Robot vacuum cleaners, warehouse robots and Mars rovers all have to avoid things they do not know in advance, and the Mars rovers must do it far from any human help."
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "question",
+          "title": "Research question",
+          "lead": "How reliably can a slow rover detect and avoid obstacles in a model disaster area?",
+          "items": [
+            "You measure: the share of runs in which the rover avoids the obstacle without touching it: $n$ avoided out of $N$ runs. Why: A share over many runs shows how reliable the rover is. One good run could be luck.",
+            "You change: the distance threshold: the distance at which the program reacts, for example $5$, $10$, $15$ and $20\\,\\text{cm}$, above the minimum range of the sensor. Why: The threshold is a design choice that your data can decide.",
+            "You keep the same: the course, the obstacle, the start point, the speed of the rover and the floor. Why: A different course or speed would look like an effect of the threshold.",
+            "You cannot fully control: the battery: a rover slows down as its battery runs down. Why: Check the speed at the start and the end of a session, or change the battery between sessions, and say what you did."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "background",
+          "summary": "Scientific background",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "A distance sensor sends out a signal and measures what comes back. An ultrasonic sensor sends a pulse of sound and times the echo. An infrared sensor measures reflected light. Each works only within a range, and each can fail: soft surfaces absorb sound, and an obstacle seen at a slant can send the echo away from the sensor.",
+                "The rover reads the sensor again and again, and moves between two readings. So there is always a delay between the obstacle appearing and the rover reacting, and it then still needs some distance to stop. A threshold that is too small gives a crash, and one that is too large makes the rover stop for obstacles that are far away."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "need",
+          "title": "What you need",
+          "lead": "Your teacher tells you what your group has.",
+          "items": [
+            "A small ground robot: a robot platform or a base with motors, controlled by a board such as a micro:bit or a Raspberry Pi.",
+            "A distance sensor on the front of the rover, and a way to read it and to log the readings.",
+            "Obstacles for the course that are taller than the sensor, for example boxes or books, and tape to mark the start and the course.",
+            "A tape measure, a timer and a floor area that is flat and clear.",
+            "A notebook for the result of each run."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "constraints",
+          "summary": "Design constraints",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Safety: a slow, small rover on the floor or a large table with an edge barrier. Keep cables out of the way and fingers away from the wheels. Never run it on a table edge or on stairs.",
+                "Speed: keep the speed low and the same in all runs of one comparison, so that the stopping distance is short and you can see what happens.",
+                "Range: the sensor works only within a range. Find it in the data sheet and check it on the table.",
+                "Runs: do at least $10$ runs for each threshold. Even with $10$ runs, a difference of one to three runs can be chance.",
+                "Model: a course of boxes is a model. A real disaster area has uneven ground, dust and moving things."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "build",
+          "title": "Build it",
+          "lead": "Start with the minimum viable rover: one threshold and one obstacle course.",
+          "ordered": true,
+          "items": [
+            "Mount the sensor on the front of the rover, pointing forward and level with the floor.",
+            "Check the sensor: put a box at known distances, for example $10$, $20$ and $30\\,\\text{cm}$, and compare the readings with the tape measure.",
+            "Write the program: drive forward; if the distance is below the threshold, stop (later: turn).",
+            "Set up the course with a start line and one obstacle, and measure the distance from the start to the obstacle.",
+            "Draw a labelled diagram of the rover and the course."
+          ]
+        },
+        {
+          "type": "kuva",
+          "id": "fig-build",
+          "file": "c1-rover-test.svg",
+          "size": "small",
+          "alt": "A small rover with three wheels at the left. Dashed beams spread from a sensor on its front towards a tall block at the right. A measuring line with end ticks under the floor line marks the distance from the rover to the block, and a short pink marker on the line shows the threshold where the rover should react.",
+          "caption": "The test (schematic): the rover's distance sensor looks at an obstacle. The measuring line shows the distance, and the pink marker shows the threshold at which the program reacts."
+        },
+        {
+          "type": "avattava",
+          "id": "physics",
+          "summary": "Physics and mathematics",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "An ultrasonic sensor measures the time $t$ for a pulse to go to the obstacle and back, so the distance is half of the path. With the speed of sound $v=343\\,\\text{m/s}$ (in air at $20\\,{}^\\circ\\text{C}$):"
+              ]
+            },
+            {
+              "type": "kappale",
+              "text": "$$\\begin{aligned}d&=\\frac{vt}{2}\\\\&=\\frac{343\\,\\tfrac{\\text{m}}{\\text{s}}\\cdot 2.9\\,\\text{ms}}{2}\\\\&=0.50\\,\\text{m}\\end{aligned}$$"
+            },
+            {
+              "type": "teksti",
+              "text": [
+                "The time $2.9\\,\\text{ms}$ is a made-up example. The rover moves while it waits for the next reading, so the threshold must be larger than the distance it covers in the reaction time $t_\\text{r}$ and the stopping time $t_\\text{s}$. Example with made-up numbers: $v_\\text{rover}=0.20\\,\\text{m/s}$, $t_\\text{r}=0.10\\,\\text{s}$ and $t_\\text{s}=0.20\\,\\text{s}$:"
+              ]
+            },
+            {
+              "type": "kappale",
+              "text": "$$\\begin{aligned}d_\\text{min}&=v_\\text{rover}(t_\\text{r}+t_\\text{s})\\\\&=0.20\\,\\tfrac{\\text{m}}{\\text{s}}\\cdot 0.30\\,\\text{s}\\\\&=0.060\\,\\text{m}\\end{aligned}$$"
+            },
+            {
+              "type": "teksti",
+              "text": [
+                "A threshold below $6.0\\,\\text{cm}$ would then give a crash even if the sensor were perfect. This is an upper estimate, because it assumes full speed until the rover stops. In practice, add a margin for the error of the sensor, which you found when you checked it."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "test",
+          "title": "Test and measure",
+          "lead": "Predict first: below which threshold will the rover start to hit the obstacle?",
+          "ordered": true,
+          "items": [
+            "Before the first run, measure the speed of the rover with the timer over a measured distance, and the distance it covers after the reading first falls below the threshold: drive it towards a box at a known threshold and measure the gap left at standstill, from the sensor. The threshold minus the gap is that distance, which includes the reaction and the braking. It is the quantity that $d_\\text{min}$ estimates.",
+            "Choose a threshold. Put the rover on the start line, start the program and watch the run.",
+            "Write down whether the rover avoided the obstacle or touched it, and if it touched it, how: too late, did not see it or turned the wrong way (if your program turns).",
+            "Repeat for at least $10$ runs. Then change the threshold and repeat.",
+            "After the last run, check the speed again with the timer over a measured distance."
+          ]
+        },
+        {
+          "type": "taulukko",
+          "id": "readings",
+          "title": "Table of runs",
+          "open": false,
+          "caption": "Empty table for the result of each run at each threshold",
+          "head": [
+            "Threshold ($\\text{cm}$)",
+            "Run",
+            "Avoided?",
+            "Failure kind"
+          ],
+          "rows": [
+            [
+              "",
+              "1",
+              "",
+              ""
+            ],
+            [
+              "",
+              "2",
+              "",
+              ""
+            ],
+            [
+              "",
+              "3",
+              "",
+              ""
+            ]
+          ],
+          "note": "Add a row for every run. Count the avoided runs $n$ out of $N$ for each threshold and work out the share $n/N$."
+        },
+        {
+          "type": "avattava",
+          "id": "criteria",
+          "summary": "Criteria for success",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "At least $10$ runs for each threshold, with the result of every run written down.",
+                "You find the smallest threshold with which the rover avoids the obstacle in nearly all runs, and you say what \"nearly all\" means.",
+                "You say how the rover failed in the runs that went wrong, not only how often.",
+                "You state one claim with the evidence for it, and one thing the test cannot show."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "improve",
+          "title": "Analyse and improve",
+          "lead": "Your data should change what you do next.",
+          "ordered": true,
+          "items": [
+            "Work out the share avoided at each threshold and draw a bar chart. Remember that with $10$ runs one run changes the share by $10\\,\\%$.",
+            "Compare with your prediction and with the distance you measured in the first test step. Was the threshold you expected too small or too large?",
+            "Group the failures: too late, not seen or wrong turn. Which kind is the most common?",
+            "Improve one thing: change the threshold, slow the rover down or add a turn to the program. Predict the effect and test again with at least $10$ runs.",
+            "Write one sentence: “We chose … because … This means … but it costs …”."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "compare",
+          "summary": "Compare with another team",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Agree with another group, or with a partner team if one is arranged (to be confirmed), on the same obstacle size and the same number of runs, and swap tables, with no names in them. The rovers differ, so compare the shapes of the results and the kinds of failure. Did both teams find a threshold below which the rover fails?"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "connections",
+          "summary": "Entrepreneurship, magazine and pitch",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Entrepreneurship: your customer is a rescue team that needs a robot to go into a place first. Say in one sentence how often your rover avoids an obstacle and how you know. Lesson 11 is about space entrepreneurship.",
+                "Magazine: your bar chart, with a caption that says what it shows and what it does not, is the figure of your article.",
+                "Pitch: one slide with the chart, your claim and the failure you fixed."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "beginner",
+          "summary": "Beginner version",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "One threshold and one obstacle. Ten runs, with the result of each written in a table.",
+                "Count how many runs avoided the obstacle.",
+                "One sentence: how did the rover fail when it failed?"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "advanced",
+          "summary": "Advanced extension",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Add a rule that turns the rover to the side when it sees an obstacle, and test it on a course with two obstacles.",
+                "Log the sensor readings during a run and plot the distance against time. Find where the rover reacted.",
+                "Measure the stopping distance at two speeds and plot it against the speed."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "linkit",
+          "id": "more",
+          "title": "Related pages",
+          "links": [
+            {
+              "title": "Mission Projects: all twelve projects",
+              "href": "transatlantic-mission-projects.html#mission-c"
+            },
+            {
+              "title": "Lesson 6 · Mission Design",
+              "href": "transatlantic-lesson-6.html"
+            },
+            {
+              "title": "Flight Plan: all 16 lessons",
+              "href": "transatlantic-flight-plan.html"
+            },
+            {
+              "title": "Lesson 7 · Engineering Lab I: Build",
+              "href": "transatlantic-lesson-7.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "transatlantic-project-c2.html",
+      "nav": "C2 · Map a disaster area",
+      "menu": false,
+      "title": "C2 · Map a disaster area",
+      "lead": "Compare search routes on a grid map in a simulation and find which route covers an area in the fewest steps.",
+      "blocks": [
+        {
+          "type": "teksti",
+          "id": "briefing",
+          "title": "Mission briefing",
+          "text": [
+            "You are the mission-planning team of a company that maps disaster areas. After a flood or an earthquake, a robot or a drone must look at every part of the area, and the time and battery it has are limited. The route it follows decides how fast the map is done. In this project you study routes in a simulation: a grid map, a set of rules and a count of steps. Drone-style problems are studied in simulation only.",
+            "The same problem is on Earth and in space. A rescue team that searches a field, a rover that maps a crater and a satellite that scans the ground in strips all follow a route, and a better route saves time and energy."
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "question",
+          "title": "Research question",
+          "lead": "Which search route maps an area in the fewest steps?",
+          "items": [
+            "You measure: the number of steps a route needs to visit every free cell of the grid, and the number of cells it misses. Why: Steps stand for time and energy, and missed cells show how complete the map is.",
+            "You change: the route: for example row by row, a spiral and a random walk. Why: The route is the one thing the question asks about.",
+            "You keep the same: the grid size, the start cell, the places of the obstacles, the rule for a step (one cell at a time) and the rule for stopping. Why: Any other change would be an effect of the map, not of the route.",
+            "You cannot fully control: chance: a random route gives a different count every time. Why: Run a random route many times and use the mean and the spread."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "background",
+          "summary": "Scientific background",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "A search route is a rule that says where to go next. A route can be fixed, such as row by row, or it can depend on what the robot finds. A good route visits each cell once; a poor route goes back over cells it has already seen.",
+                "The simplest map is a grid: the area is divided into square cells, and each step moves to a neighbouring cell. A grid is a model. Real ground is not square, and a real robot must also turn, accelerate and avoid things."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "need",
+          "title": "What you need",
+          "lead": "Your teacher tells you what your group has. You can do the project on paper, with dice, or on a computer.",
+          "items": [
+            "A grid map on paper, for example $6\\times 6$ cells, with a few cells marked as obstacles.",
+            "Counters or a pencil to follow a route, and dice or a random number for a random route.",
+            "For a computer version: a spreadsheet or a short program, on a computer or a Raspberry Pi.",
+            "A table to count the steps and the missed cells."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "constraints",
+          "summary": "Design constraints",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Safety: there is nothing to build, so keep to the usual classroom rules. If you later test a route with a real rover, follow the safety rules of project C1.",
+                "Fair comparison: every route starts in the same cell, uses the same obstacles and stops by the same rule.",
+                "Chance: a random route must be run many times, for example $20$ times on a computer or at least $5$ times on paper, because one run tells almost nothing.",
+                "Model: a step is one cell. Turning, speed and the energy of each step are left out, and you say so.",
+                "Simulation only: a drone is not flown in this project."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "build",
+          "title": "Build it",
+          "lead": "The build is the map, the route rules and the way you count.",
+          "ordered": true,
+          "items": [
+            "Draw the grid and mark the start cell and the obstacle cells. Write down their places so that another team can repeat it.",
+            "Write each route as a rule. For example row by row: go along the row, step down at the end, go back along the next row.",
+            "Write what the robot does when the next cell is an obstacle, and use the same rule for every route. For the random route, roll a die: 1 is up, 2 is down, 3 is left and 4 is right; on 5 or 6 roll again. A move into an obstacle or off the map counts as a step with no move, and it still takes the time of one step.",
+            "A route stops when every free cell has been visited or at a step limit, for example $70$ steps on paper and $2000$ on a computer, whichever comes first. Use the same limit for every route in one version.",
+            "Make a table for the steps and the missed cells of each run."
+          ]
+        },
+        {
+          "type": "kuva",
+          "id": "fig-build",
+          "file": "c2-grid-routes.svg",
+          "size": "small",
+          "alt": "Two small square grids side by side. In the left grid a thick line goes along each row in turn, zigzagging from a pink start dot at the top left. In the right grid a thick line spirals inwards from the same start. In each grid one cell is filled pink to mark an obstacle.",
+          "caption": "Two routes on the same map (schematic): row by row on the left and a spiral on the right. A pink cell is an obstacle and the dot is the start."
+        },
+        {
+          "type": "avattava",
+          "id": "physics",
+          "summary": "Physics and mathematics",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Each step enters a new cell at best, so a route cannot visit $n$ free cells in fewer than $n-1$ steps after the start. Compare the steps you count with this limit: the extra steps above this limit are wasted; on a map with obstacles some of them may be unavoidable. Example with made-up numbers: a $6\\times 6$ grid with no obstacles has $36$ cells, so at least"
+              ]
+            },
+            {
+              "type": "kappale",
+              "text": "$$\\begin{aligned}s_\\text{min}&=36-1\\\\&=35\\end{aligned}$$"
+            },
+            {
+              "type": "teksti",
+              "text": [
+                "steps are needed, and a route row by row reaches this limit. If a cell has side $a=2.0\\,\\text{m}$ and the robot moves at $v=1.0\\,\\text{m/s}$, the time of $35$ steps is"
+              ]
+            },
+            {
+              "type": "kappale",
+              "text": "$$\\begin{aligned}t&=\\frac{sa}{v}\\\\&=\\frac{35\\cdot 2.0\\,\\text{m}}{1.0\\,\\tfrac{\\text{m}}{\\text{s}}}\\\\&=70\\,\\text{s}\\end{aligned}$$"
+            },
+            {
+              "type": "teksti",
+              "text": [
+                "if you leave out the time of turning. If the energy of a step is $E_1$, the energy of the whole route is $sE_1$, so fewer steps mean less energy. For a random route, use the mean number of steps over many runs and the spread."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "test",
+          "title": "Test and measure",
+          "lead": "Predict first: which route will need the fewest steps, and which the most?",
+          "ordered": true,
+          "items": [
+            "Follow the first route on the map, step by step, and count the steps until it stops.",
+            "Count the free cells that were never visited.",
+            "Write the result in the table.",
+            "Do the same for every route. On paper, run the random route at least $5$ times with the step limit and count the missed cells. The full random route, run at least $20$ times, is for the computer version."
+          ]
+        },
+        {
+          "type": "taulukko",
+          "id": "readings",
+          "title": "Table of routes",
+          "open": false,
+          "caption": "Empty table for the steps and missed cells of each run of each route",
+          "head": [
+            "Route",
+            "Run",
+            "Steps",
+            "Missed cells"
+          ],
+          "rows": [
+            [
+              "Row by row",
+              "1",
+              "",
+              ""
+            ],
+            [
+              "Spiral",
+              "1",
+              "",
+              ""
+            ],
+            [
+              "Random",
+              "1",
+              "",
+              ""
+            ],
+            [
+              "Random",
+              "2",
+              "",
+              ""
+            ],
+            [
+              "Random",
+              "3",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "criteria",
+          "summary": "Criteria for success",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Every route is written as a rule that another team could follow, and was run on the same map.",
+                "You count steps and missed cells for every run, and for the random route you give the mean and the spread of the steps (computer) or of the missed cells (paper, with the step limit).",
+                "You compare each route that visited every free cell with $s_\\text{min}$.",
+                "You state one claim with the evidence for it, and one thing the simulation cannot show."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "improve",
+          "title": "Analyse and improve",
+          "lead": "Your data should change what you do next.",
+          "ordered": true,
+          "items": [
+            "Draw a bar chart of the steps for each route, with the spread for the random route, or of the missed cells for routes stopped by the limit.",
+            "Compare with your prediction. Compare steps with $s_\\text{min}$ only for routes that visited every free cell; for a route stopped by the limit, compare the missed cells. Which route wastes the most steps, and where?",
+            "Look at the map: where did a route go back over cells, or miss cells behind an obstacle?",
+            "Improve one thing: change the rule for an obstacle, change the order of the rows or add a new route. Predict the effect and test again on the same map.",
+            "Try a second map with other obstacles. Is the best route still the best?"
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "compare",
+          "summary": "Compare with another team",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Agree with another group, or with a partner team if one is arranged (to be confirmed), on the same grid size and the same rule for a step, and swap your maps and tables, with no names in them. Run each other's routes on your own map. Is a route that is best on one map best on the other?"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "connections",
+          "summary": "Entrepreneurship, magazine and pitch",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Entrepreneurship: your customer is a rescue organisation that pays for every hour a robot is in the field. Say in one sentence how many steps your best route saves and how you know. Lesson 11 is about space entrepreneurship.",
+                "Magazine: your bar chart, with a caption that says what it shows and what it does not, is the figure of your article.",
+                "Pitch: one slide with the map, the best route and the number of steps."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "beginner",
+          "summary": "Beginner version",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "A $4\\times 4$ grid with no obstacles and two routes: row by row and a route that you invent.",
+                "Count the steps for each by hand.",
+                "One sentence: which route needed fewer steps, and why?"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "advanced",
+          "summary": "Advanced extension",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Write a short program that follows a route and counts the steps, and run a random route $1000$ times to find the mean and the spread.",
+                "Add random obstacles and see how the best route changes.",
+                "Add a cost for each turn and see whether the best route is still the same."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "linkit",
+          "id": "more",
+          "title": "Related pages",
+          "links": [
+            {
+              "title": "Mission Projects: all twelve projects",
+              "href": "transatlantic-mission-projects.html#mission-c"
+            },
+            {
+              "title": "Lesson 6 · Mission Design",
+              "href": "transatlantic-lesson-6.html"
+            },
+            {
+              "title": "Flight Plan: all 16 lessons",
+              "href": "transatlantic-flight-plan.html"
+            },
+            {
+              "title": "Lesson 7 · Engineering Lab I: Build",
+              "href": "transatlantic-lesson-7.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "transatlantic-project-c3.html",
+      "nav": "C3 · Deliver the load",
+      "menu": false,
+      "title": "C3 · Deliver the load",
+      "lead": "Test whether a line-following cart can deliver a small load reliably on a model route, and how the load changes the result.",
+      "blocks": [
+        {
+          "type": "teksti",
+          "id": "briefing",
+          "title": "Mission briefing",
+          "text": [
+            "You are the logistics team of a company that wants to move supplies in a disaster area. A road may be blocked, and a small robot cart that follows a marked path can carry water, medicine or a spare part to a place that people cannot reach quickly. Your job is to find out whether a cart can follow a line and deliver its load, and what makes it fail.",
+            "The same problem is on Earth. Factories and warehouses use carts that follow a line or a wire to move goods, and the same kind of robot could carry samples on a Moon or Mars base."
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "question",
+          "title": "Research question",
+          "lead": "Can a line-following cart deliver a small load reliably on a model route?",
+          "items": [
+            "You measure: the share of runs in which the cart reaches the end with the load still on it: $n$ deliveries out of $N$ runs, and the time of each run. Why: A share over many runs shows how reliable the cart is, and the time shows how fast.",
+            "You change: the load mass $m$, for example $0$, $50$ and $100\\,\\text{g}$. Why: The load is what the cart must deliver, and it changes how the cart behaves.",
+            "You keep the same: the route, the floor, the speed setting, the sensor height, the start point and the place of the load on the cart. Why: Any other change would look like an effect of the load.",
+            "You cannot fully control: the battery, which gets weaker during a session. Why: Change the battery or check the speed between sessions, and say what you did."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "background",
+          "summary": "Scientific background",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "A line-following cart has light sensors under its front that look at the floor. A dark line reflects less light than a light floor, so the sensor gives a different reading over the line. The program steers the cart to keep the line between the sensors.",
+                "A load changes how the cart moves. A heavier cart needs more force to speed up and to stop, and on a curve a load that is high or not fixed can slide or tip. The cart also needs the sensors at the right height above the floor to read the line."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "need",
+          "title": "What you need",
+          "lead": "Your teacher tells you what your group has.",
+          "items": [
+            "A small cart or robot platform with two driven wheels, controlled by a board such as a micro:bit or a Raspberry Pi. You can make parts such as a load tray on a 3D printer, with your teacher's help.",
+            "Two light sensors or a line sensor under the front of the cart.",
+            "Dark tape on a light floor or sheet for the route, and tape to fix the track.",
+            "Loads of known mass, for example small bags of sand or coins, and a scale.",
+            "A timer, and a tape measure for the length of the route."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "constraints",
+          "summary": "Design constraints",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Safety: a small, slow cart on the floor or a large table with an edge barrier. Keep the load small, secure it and never run the cart where it can fall.",
+                "Route: start with a straight line, and add a gentle curve later. The curve must be wide enough for the cart to turn.",
+                "Sensors: the reading depends on the light in the room and on the height of the sensor, so check it on the line and off the line before every session.",
+                "Runs: do at least $10$ runs for each load. Even with $10$ runs, a difference of one to three runs can be chance.",
+                "Model: a taped route on a floor is a model. A real route has dirt, bumps and slopes."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "build",
+          "title": "Build it",
+          "lead": "Start with the minimum viable cart: a straight line.",
+          "ordered": true,
+          "items": [
+            "Fix the sensors under the front of the cart, at the same height above the floor. Write down the height in $\\text{mm}$.",
+            "Check the readings: put the cart on the line and then beside it, and write down both numbers. Choose a threshold between them.",
+            "Write the program: if the sensor sees the line on the left, turn left a little; if on the right, turn right a little; otherwise drive on.",
+            "Fix a place for the load, and secure the load so it cannot slide.",
+            "Mark the route and the start and end, and measure its length."
+          ]
+        },
+        {
+          "type": "kuva",
+          "id": "fig-build",
+          "file": "c3-cart-line.svg",
+          "size": "small",
+          "alt": "A small cart with two wheels and a box on top seen from above, on a thick dark line that curves from the lower left to the upper right. Two small pink squares at the front of the cart mark light sensors that look down at the line, and a dotted arrow shows the direction of travel.",
+          "caption": "The cart (schematic): two light sensors at the front look at the line, and the program turns the cart to keep it between them. The box on top is the load."
+        },
+        {
+          "type": "avattava",
+          "id": "physics",
+          "summary": "Physics and mathematics",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "The speed on a straight route of length $s$ run in time $t$ is $v=s/t$. Example with made-up numbers: a route of $3.0\\,\\text{m}$ run in $10\\,\\text{s}$ gives"
+              ]
+            },
+            {
+              "type": "kappale",
+              "text": "$$\\begin{aligned}v&=\\frac{s}{t}\\\\&=\\frac{3.0\\,\\text{m}}{10\\,\\text{s}}\\\\&=0.30\\,\\text{m/s}\\end{aligned}$$"
+            },
+            {
+              "type": "teksti",
+              "text": [
+                "On a curve of radius $r$ the cart has an acceleration towards the centre of the curve, $a=v^2/r$. With $v=0.30\\,\\text{m/s}$ and $r=0.40\\,\\text{m}$:"
+              ]
+            },
+            {
+              "type": "kappale",
+              "text": "$$\\begin{aligned}a&=\\frac{v^2}{r}\\\\&=\\frac{(0.30\\,\\tfrac{\\text{m}}{\\text{s}})^2}{0.40\\,\\text{m}}\\\\&=0.23\\,\\tfrac{\\text{m}}{\\text{s}^2}\\end{aligned}$$"
+            },
+            {
+              "type": "teksti",
+              "text": [
+                "The force that gives this acceleration comes from the friction between the wheels and the floor. A larger $v$ or a smaller $r$ makes $a$ larger. A load that is not fixed stays in place only if the friction on it is large enough. The greatest friction force grows with the mass of the load, so whether it slides depends on $v^2/r$ and the surfaces, not on its mass. Mass matters through the motors: a heavier cart needs a larger force for the same acceleration, $F=ma$, so it starts and stops more slowly. A high load also raises the centre of mass, and the cart tips more easily."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "test",
+          "title": "Test and measure",
+          "lead": "Predict first: with which load will the cart start to fail, and how?",
+          "ordered": true,
+          "items": [
+            "Put the cart at the start with the first load. Start the program and watch the run.",
+            "Write down whether the load was delivered, and the time. If it failed, write how: it left the line, it stopped, it tipped or something else (describe it). The load is secured, so it should not fall off.",
+            "Repeat for at least $10$ runs. Then change the load and repeat.",
+            "Check the speed with the timer over a measured distance at the start and at the end of the session."
+          ]
+        },
+        {
+          "type": "taulukko",
+          "id": "readings",
+          "title": "Table of runs",
+          "open": false,
+          "caption": "Empty table for the load, the result and the time of each run",
+          "head": [
+            "Load ($\\text{g}$)",
+            "Run",
+            "Delivered?",
+            "Time ($\\text{s}$)",
+            "Failure"
+          ],
+          "rows": [
+            [
+              "0",
+              "1",
+              "",
+              "",
+              ""
+            ],
+            [
+              "0",
+              "2",
+              "",
+              "",
+              ""
+            ],
+            [
+              "50",
+              "1",
+              "",
+              "",
+              ""
+            ],
+            [
+              "50",
+              "2",
+              "",
+              "",
+              ""
+            ],
+            [
+              "100",
+              "1",
+              "",
+              "",
+              ""
+            ],
+            [
+              "100",
+              "2",
+              "",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "criteria",
+          "summary": "Criteria for success",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "At least $10$ runs for each load, with the result and time of every run written down.",
+                "You give the share delivered for each load, and say how the load changed the result.",
+                "You say how the cart failed in the runs that went wrong, not only how often.",
+                "You state one claim with the evidence for it, and one thing the test cannot show."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "improve",
+          "title": "Analyse and improve",
+          "lead": "Your data should change what you do next.",
+          "ordered": true,
+          "items": [
+            "Work out the share delivered and the mean time of the delivered runs for each load. Draw a bar chart. Remember that with $10$ runs one run changes the share by $10\\,\\%$.",
+            "Compare with your prediction. Which load first caused a failure?",
+            "Group the failures: left the line, stopped, tipped or something else. Which is the most common?",
+            "Improve one thing: lower the speed, move the load lower or closer to the wheels, change the steering or the threshold. Predict the effect and test again with at least $10$ runs.",
+            "Write one sentence: “We chose … because … This means … but it costs …”."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "compare",
+          "summary": "Compare with another team",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Agree with another group, or with a partner team if one is arranged (to be confirmed), on the same load masses, the same route length and the same number of runs, and swap tables, with no names in them. The carts differ, so compare how the share delivered changes with the load. Do both carts fail in the same way?"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "connections",
+          "summary": "Entrepreneurship, magazine and pitch",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Entrepreneurship: your customer is a team that needs supplies delivered where roads are blocked. Say in one sentence how reliably your cart delivers and with what load. Lesson 11 is about space entrepreneurship.",
+                "Magazine: your bar chart, with a caption that says what it shows and what it does not, is the figure of your article.",
+                "Pitch: one slide with the chart, your claim and the fix you made."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "beginner",
+          "summary": "Beginner version",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "A straight line only, with no load and then one load. Ten runs for each.",
+                "Count how many runs reached the end.",
+                "One sentence: did the load make a difference?"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "advanced",
+          "summary": "Advanced extension",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Add a gentle curve and find the highest speed at which the cart still follows it.",
+                "Use steering that turns more when the line is farther from the middle, and compare it with the simple left-right rule.",
+                "Measure the mean current of the motors over a run and the time of the run at the same voltage, with and without the load, and use $E=UIt$ to say how the load changes the energy used."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "linkit",
+          "id": "more",
+          "title": "Related pages",
+          "links": [
+            {
+              "title": "Mission Projects: all twelve projects",
+              "href": "transatlantic-mission-projects.html#mission-c"
+            },
+            {
+              "title": "Lesson 6 · Mission Design",
+              "href": "transatlantic-lesson-6.html"
+            },
+            {
+              "title": "Flight Plan: all 16 lessons",
+              "href": "transatlantic-flight-plan.html"
+            },
+            {
+              "title": "Lesson 7 · Engineering Lab I: Build",
+              "href": "transatlantic-lesson-7.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "transatlantic-project-d1.html",
+      "nav": "D1 · Catch the faulty sensor",
+      "menu": false,
+      "title": "D1 · Catch the faulty sensor",
+      "lead": "Test when a simple rule detects a faulty sensor reading and when it raises false alarms, and count both kinds of error.",
+      "blocks": [
+        {
+          "type": "teksti",
+          "id": "briefing",
+          "title": "Mission briefing",
+          "text": [
+            "You are the monitoring team of a company that operates small satellites. A satellite sends back readings of temperature, voltage and many other quantities, and the ground team cannot watch every number all day. A program must raise an alarm when a reading looks wrong, without crying wolf. Your job is to build a rule that catches faulty readings and to count how often it is right and how often it is wrong.",
+            "The same problem is on Earth. Factories, hospitals, power stations and smoke alarms all check readings against a rule. A rule that is too sensitive raises false alarms until people stop listening, and one that is too lax misses the real fault."
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "question",
+          "title": "Research question",
+          "lead": "When does a simple rule detect a sensor problem, and when does it raise false alarms?",
+          "items": [
+            "You measure: for each rule, the number of faults it catches out of the faults in the data, and the number of false alarms on normal readings. Why: Two counts show both kinds of mistake (the misses are the faults that were not caught). One number alone could hide one of them.",
+            "You change: the alarm threshold, for example three or four values on the same data. Why: The threshold is the design choice the question asks about.",
+            "You keep the same: the data set, which readings are the faults, and the way you count a catch and a false alarm. Why: If the data or the counting changes, the results cannot be compared.",
+            "You cannot fully control: noise: the normal readings also vary a little. Why: Normal noise and a small fault can look alike. That overlap is what you study."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "background",
+          "summary": "Scientific background",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Every sensor has noise: even with nothing wrong, repeated readings differ a little. A fault is a reading that is wrong for a different reason, such as a jump, a stuck value or a drift. A simple rule says: raise an alarm if the reading is above a limit.",
+                "When the noise and the faults overlap, no limit is perfect. A low upper limit catches nearly every fault and also raises false alarms. A high upper limit raises few false alarms and misses small faults. Spacecraft are monitored in this way, by checking readings against limits."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "need",
+          "title": "What you need",
+          "lead": "Your teacher tells you what your group has.",
+          "items": [
+            "A data set of readings with some faults marked. Your teacher may give you one, or you can make your own in a spreadsheet and mark it as made up.",
+            "A spreadsheet or a short program on a computer or a Raspberry Pi.",
+            "Optional: a micro:bit or a Raspberry Pi with a sensor, to log your own data. You can make a fault by covering the sensor for a moment, or by disconnecting it only as your teacher shows. Such a fault usually lowers the reading.",
+            "A table to count catches, misses and false alarms.",
+            "No paid service, account or login is needed: the whole project runs on paper, in a spreadsheet or in a short program on your own computer, with data or scenarios from your teacher or made up by you."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "constraints",
+          "summary": "Design constraints",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Made-up data: if you make the data yourself, say so and write down how you made it, for example normal readings with small random noise and a few added jumps.",
+                "Counting: write the rule for a catch (an alarm on a fault) and for a false alarm (an alarm on a normal reading) before you look at the results.",
+                "Small data: with few faults, one more or less changes the result a lot. Use enough faults, for example $10$ or more.",
+                "Honesty: do not choose the threshold after looking at the answer and then claim it as a prediction. Say which threshold you tried first.",
+                "AI use: no AI tool is needed in this project. If your teacher allows one, use it only as your teacher instructs, never type or upload names, photos, other personal data or a classmate's answers, and write an AI use statement (see Mission D on the Mission Projects page): which tool, what for, and how you checked it against your own data. An answer from an AI tool is a claim to test, not a result."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "build",
+          "title": "Build it",
+          "lead": "The build is the data, the rule and the count.",
+          "ordered": true,
+          "items": [
+            "Get the data set, or make it: a few hundred normal readings and at least $10$ faults at known places.",
+            "Mark which readings are faults in a separate column.",
+            "Write the rule: alarm if the reading is above the threshold. If your faults lower the reading, add a lower limit as well. In a spreadsheet, use a formula that gives alarm or no alarm.",
+            "Add formulas that count catches, misses and false alarms.",
+            "Draw a labelled diagram: data, rule, alarm and count."
+          ]
+        },
+        {
+          "type": "kuva",
+          "id": "fig-build",
+          "file": "d1-fault-threshold.svg",
+          "size": "small",
+          "alt": "A wavy line of readings across the picture with small dots on it. A dashed horizontal line marks the alarm threshold. Two peaks rise above the dashed line and are marked with pink dots, and a sharp spike on the right rises far above it and is marked with a pink ring.",
+          "caption": "The rule (schematic): a reading above the dashed threshold raises an alarm. A small bump of normal noise may cross the line, so the rule can raise an alarm on a normal reading."
+        },
+        {
+          "type": "avattava",
+          "id": "physics",
+          "summary": "Physics and mathematics",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Count four things: faults caught (true alarms) $\\text{TP}$, faults missed $\\text{FN}$, false alarms $\\text{FP}$ and normal readings with no alarm $\\text{TN}$. Two ratios describe the rule: the share of faults caught and the share of normal readings that raised a false alarm."
+              ]
+            },
+            {
+              "type": "kappale",
+              "text": "$$\\begin{aligned}\\text{share caught}&=\\frac{\\text{TP}}{\\text{TP}+\\text{FN}}\\\\\\text{false-alarm share}&=\\frac{\\text{FP}}{\\text{FP}+\\text{TN}}\\end{aligned}$$"
+            },
+            {
+              "type": "teksti",
+              "text": [
+                "Example with made-up numbers: $200$ readings, of which $10$ are faults. A threshold catches $8$ faults and raises $6$ false alarms. Then $\\text{TP}=8$, $\\text{FN}=2$, $\\text{FP}=6$ and $\\text{TN}=184$:"
+              ]
+            },
+            {
+              "type": "kappale",
+              "text": "$$\\begin{aligned}\\frac{\\text{TP}}{\\text{TP}+\\text{FN}}&=\\frac{8}{10}=0.80\\\\\\frac{\\text{FP}}{\\text{FP}+\\text{TN}}&=\\frac{6}{190}=0.032\\end{aligned}$$"
+            },
+            {
+              "type": "teksti",
+              "text": [
+                "The rule catches $80\\,\\%$ of the faults and $3.2\\,\\%$ of the normal readings raise an alarm. For an upper limit, lowering the threshold raises each number or leaves it the same, and raising it lowers each number or leaves it the same (for a lower limit it is the other way round). A good threshold is a compromise, and what is best depends on which mistake costs more."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "test",
+          "title": "Test and measure",
+          "lead": "Predict first: with which threshold will the rule catch most faults, and what will it cost in false alarms?",
+          "ordered": true,
+          "items": [
+            "Choose the first threshold and run the rule on the whole data set.",
+            "Count the catches, the misses and the false alarms.",
+            "Write the counts in the table.",
+            "Change the threshold and count again. Try at least three values."
+          ]
+        },
+        {
+          "type": "taulukko",
+          "id": "readings",
+          "title": "Table of counts",
+          "open": false,
+          "caption": "Empty table for the counts at each threshold",
+          "head": [
+            "Threshold",
+            "Caught",
+            "Missed",
+            "False alarms"
+          ],
+          "rows": [
+            [
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          "note": "Also write the number of normal readings, which you need for the false-alarm share."
+        },
+        {
+          "type": "avattava",
+          "id": "criteria",
+          "summary": "Criteria for success",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "You count catches, misses and false alarms for at least three thresholds on the same data.",
+                "You give both ratios for every threshold and say which one you would choose, and why.",
+                "You say what kind of fault the rule cannot catch.",
+                "You state one claim with the evidence for it, and one thing the test cannot show.",
+                "You say how good your data are, what the rule cannot do and what a person checking the alarms would add. If you compared a simple rule with a learned or AI-suggested one, you use the same data and the same counts for both."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "improve",
+          "title": "Analyse and improve",
+          "lead": "Your data should change what you do next.",
+          "ordered": true,
+          "items": [
+            "Work out the two ratios for every threshold. Plot the share caught against the false-alarm share, one point for each threshold.",
+            "Compare with your prediction. What did you assume?",
+            "Look at the faults that were missed. Were they small, or a kind of fault that a limit cannot see, such as a stuck value?",
+            "Improve one thing: change the rule so that it also looks at the change between two readings, or choose a new threshold. Predict the effect and count again.",
+            "Judge the rule: how accurate it is (the share caught), which wrong results it gives (the misses and the false alarms), how good your data are (made up, how the faults were marked, how many faults), what the rule cannot do, and what a person who looks at every alarm would still catch. If you did the advanced extension, do this for each method.",
+            "Write one sentence: “We chose … because … This means … but it costs …”."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "compare",
+          "summary": "Compare with another team",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Agree with another group, or with a partner team if one is arranged (to be confirmed), on the same data set or on the same way of making one, and swap tables, with no names in them. Do you choose the same threshold? If not, what does each team think is the worse mistake: a missed fault or a false alarm?"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "connections",
+          "summary": "Entrepreneurship, magazine and pitch",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Entrepreneurship: your customer is a team that operates machines and cannot watch every reading. Say in one sentence what share of faults your rule catches and how many false alarms it costs. Lesson 11 is about space entrepreneurship.",
+                "Magazine: your plot of the share caught against false alarms, with a caption that says what it shows and what it does not, is the figure of your article.",
+                "Pitch: one slide with the plot, your chosen threshold and the reason."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "beginner",
+          "summary": "Beginner version",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "One data set given by your teacher, with the faults marked, and one threshold.",
+                "Count the catches, the misses and the false alarms.",
+                "One sentence: which mistake was more common?"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "advanced",
+          "summary": "Advanced extension",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Find a threshold from the normal readings only: the mean plus $k$ times the standard deviation (or minus, for a lower limit), for a few values of $k$. This is a very simple learned threshold, because the data decides it. Compute it from the first half of the data and count catches and false alarms on the second half.",
+                "Use a moving average and raise an alarm when a reading differs much from the average of the last few readings.",
+                "If your teacher allows an AI tool, ask it to suggest a rule for the same data, and test its suggestion on your data as you would test your own. Say what it got right and wrong, and add the AI use statement."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "linkit",
+          "id": "more",
+          "title": "Related pages",
+          "links": [
+            {
+              "title": "Mission Projects: all twelve projects",
+              "href": "transatlantic-mission-projects.html#mission-d"
+            },
+            {
+              "title": "Lesson 6 · Mission Design",
+              "href": "transatlantic-lesson-6.html"
+            },
+            {
+              "title": "Flight Plan: all 16 lessons",
+              "href": "transatlantic-flight-plan.html"
+            },
+            {
+              "title": "Lesson 9 · Data Lab",
+              "href": "transatlantic-lesson-9.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "transatlantic-project-d2.html",
+      "nav": "D2 · The screen mission control needs",
+      "menu": false,
+      "title": "D2 · The screen mission control needs",
+      "lead": "Design one screen for a mission-control operator, test it with classmates against a time limit and count errors and seconds.",
+      "blocks": [
+        {
+          "type": "teksti",
+          "id": "briefing",
+          "title": "Mission briefing",
+          "text": [
+            "You are the interface team of a company that runs a satellite. An operator in mission control watches many numbers and must decide quickly when something goes wrong: send a command, wait or call a colleague. The screen decides whether the operator sees the problem in time. Your job is to design a screen with three displays and to find out which design helps people decide right within a time limit.",
+            "The same problem is on Earth. Control rooms for power grids, hospitals, trains and airports all show many numbers on a few screens, and a bad screen leads to slow or wrong decisions."
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "question",
+          "title": "Research question",
+          "lead": "What does an operator need on one screen to make the right decision within a time limit?",
+          "items": [
+            "You measure: the time $t$ in $\\text{s}$ that a tester needs, on average, to make a decision with a layout, and the number of wrong decisions. Why: Seconds and errors are two sides of a good screen: fast and right.",
+            "You change: the screen design: layout A against layout B. Why: The design is the one thing the question asks about.",
+            "You keep the same: the two scenario sets, the instructions, the time limit, the screen or paper size and the way you time. Why: If the scenarios or the timing differ, a difference could come from them and not from the design.",
+            "You cannot fully control: learning: a tester who sees the second screen has already practised. Why: Practice makes the second test easier whatever the design. Letting half of the testers see layout A first and half layout B first balances this, so use an even number of testers."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "background",
+          "summary": "Scientific background",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "A person can look at only a small part of a screen at a time, and finding the right number takes time. A good design puts the most important number where the eye goes first, uses colour only for meaning, such as red for an alarm, and leaves out what is not needed. Too much on a screen slows people down.",
+                "Speed and accuracy pull against each other: a person who rushes makes more mistakes. A time limit makes this visible, and you measure both."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "need",
+          "title": "What you need",
+          "lead": "Your teacher tells you what your group has. You can build the screen on paper, in slides or as a simple web page.",
+          "items": [
+            "Three quantities to show, for example temperature, battery level and an alarm state. The values are made up for the test.",
+            "A way to make the two layouts: paper, slides or a web page on a computer.",
+            "A timer, and a sheet of scenarios, each with one correct decision.",
+            "A table for the results. You record only a tester number, the time and the errors, never a name.",
+            "Classmates who agree to be testers.",
+            "No paid service, account or login is needed: the whole project runs on paper, in a spreadsheet or in a short program on your own computer, with data or scenarios from your teacher or made up by you."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "constraints",
+          "summary": "Design constraints",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "People: you test the screen, not the person. Ask each tester if they agree, tell them they can stop at any time and do not record names, ages or anything else personal, and keep no list that links tester numbers to names.",
+                "Fair test: use two sets of scenarios of equal difficulty. Each tester sees one set on layout A and the other set on layout B, so that nobody answers from memory.",
+                "Order: half of the testers see layout A first and half see B first, so that learning does not favour one layout.",
+                "Number: with few testers, one person can change the mean a lot. Use at least $10$ testers if you can.",
+                "Time limit: choose a limit that makes the task a little hard, for example $10\\,\\text{s}$ per scenario, and keep it the same for all testers.",
+                "AI use: no AI tool is needed in this project. If your teacher allows one, use it only as your teacher instructs, never type or upload names, photos, other personal data or a classmate's answers, and write an AI use statement (see Mission D on the Mission Projects page): which tool, what for, and how you checked it against your own data. An answer from an AI tool is a claim to test, not a result."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "build",
+          "title": "Build it",
+          "lead": "Start with the minimum viable screen: three displays on one page.",
+          "ordered": true,
+          "items": [
+            "List the decisions the operator must make, for example send a command, wait or call a colleague.",
+            "Sketch two layouts of three displays. Layout A is your first idea, and layout B changes one thing, such as the place of the alarm or the use of colour.",
+            "Make both layouts, on paper, in slides or as a page.",
+            "Write two sets of scenarios of equal difficulty: each scenario is a set of values and the one correct decision.",
+            "Test your test with one friend first, to see that the instructions are clear."
+          ]
+        },
+        {
+          "type": "kuva",
+          "id": "fig-build",
+          "file": "d2-screen-layout.svg",
+          "size": "small",
+          "alt": "A computer screen with three panels. The left panel shows a round gauge with a needle, the middle panel shows a line graph that rises and falls, and the right panel shows a large pink alarm light. Under the panels a wide strip holds lines of text. A small round clock and a sheet of paper stand beside the screen.",
+          "caption": "The screen (schematic): three displays on one page, a clock for the time limit and a sheet to write the result."
+        },
+        {
+          "type": "avattava",
+          "id": "physics",
+          "summary": "Physics and mathematics",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "For each layout, the mean time is the sum of the times divided by the number of testers, $\\bar{t}=\\sum t/n$. The spread tells how far to trust the mean: if the two means differ by less than the spread, the difference may be chance. Example with made-up times of five testers on one layout, in $\\text{s}$: $4.2$, $5.1$, $3.8$, $6.0$ and $4.9$:"
+              ]
+            },
+            {
+              "type": "kappale",
+              "text": "$$\\begin{aligned}\\bar{t}&=\\frac{4.2+5.1+3.8+6.0+4.9}{5}\\,\\text{s}\\\\&=4.8\\,\\text{s}\\end{aligned}$$"
+            },
+            {
+              "type": "teksti",
+              "text": [
+                "The times range from $3.8$ to $6.0\\,\\text{s}$, so the spread is about $2\\,\\text{s}$. A layout whose mean is $4.5\\,\\text{s}$ would not be clearly better. Also count for how many testers layout B was faster than layout A. Count errors for each layout as well: if layout B is faster but gives more wrong decisions, it is not better. A reading also takes time because the eye and the brain take time, and a person takes a fraction of a second to react to a simple signal, so the time limit should be much longer than that."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "test",
+          "title": "Test and measure",
+          "lead": "Predict first: which layout will be faster, and which will give fewer errors?",
+          "ordered": true,
+          "items": [
+            "Tell the tester what to do and that they can stop at any time. Do not say which layout you expect to be better.",
+            "Show the first scenario on the first layout. Start the timer when it appears and stop it at the decision.",
+            "Write the time and whether the decision was right. A tester's time for a layout is the mean of their times over the scenarios in the set. If the time limit passes, write the limit as the time and count an error. Errors are the number of wrong or timed-out decisions in the set.",
+            "Do the first set of scenarios on the first layout and the second set on the second layout. Change the order of the layouts for the next tester."
+          ]
+        },
+        {
+          "type": "taulukko",
+          "id": "readings",
+          "title": "Table of results",
+          "open": false,
+          "caption": "Empty table for the time and errors of each tester",
+          "head": [
+            "Layout",
+            "Tester",
+            "Time ($\\text{s}$)",
+            "Errors"
+          ],
+          "rows": [
+            [
+              "A",
+              "1",
+              "",
+              ""
+            ],
+            [
+              "B",
+              "1",
+              "",
+              ""
+            ],
+            [
+              "A",
+              "2",
+              "",
+              ""
+            ],
+            [
+              "B",
+              "2",
+              "",
+              ""
+            ]
+          ],
+          "note": "Time is the mean time per scenario for this tester on this layout. A scenario that runs out of time counts as an error, and its time is the time limit. Errors are the number of wrong or timed-out decisions."
+        },
+        {
+          "type": "avattava",
+          "id": "criteria",
+          "summary": "Criteria for success",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Both layouts are tested on the two scenario sets by the same testers, in a balanced order.",
+                "You give the mean time and the number of errors for each layout, and the spread of the times.",
+                "You say whether the difference is larger than the spread.",
+                "No names or personal details are recorded, and you state one claim with the evidence for it, and one thing the test cannot show."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "improve",
+          "title": "Analyse and improve",
+          "lead": "Your data should change what you do next.",
+          "ordered": true,
+          "items": [
+            "Work out the mean time and the errors for each layout. Draw a bar chart with the spread.",
+            "Look at the errors: on which scenario did most testers go wrong, and why? Ask two testers what they looked at first.",
+            "Compare with your prediction. What did you assume?",
+            "Improve one thing: move or enlarge the display that caused the errors, or take away something that was not needed. Predict the effect and test again with new testers.",
+            "Write one sentence: “We chose … because … This means … but it costs …”."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "compare",
+          "summary": "Compare with another team",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Agree with another group, or with a partner team if one is arranged (to be confirmed), on the same decisions and the same time limit, and swap tables, with no names in them. Try the other team's layout on your own testers. Is a layout that is best for one team best for the other?"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "connections",
+          "summary": "Entrepreneurship, magazine and pitch",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Entrepreneurship: your customer is a control room that cannot afford a slow or wrong decision. Say in one sentence how much faster or more accurate your layout is, and how you know. Lesson 11 is about space entrepreneurship.",
+                "Magazine: your bar chart, with a caption that says what it shows and what it does not, and a picture of the layouts, is the figure of your article.",
+                "Pitch: one slide with the two layouts, the result and the change you made."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "beginner",
+          "summary": "Beginner version",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "One layout on paper and one change to it. Six testers.",
+                "Write the time and the errors for each tester and each layout.",
+                "One sentence: which layout was faster, and was it also right more often?"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "advanced",
+          "summary": "Advanced extension",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Make the screen a web page that shows made-up values and times the decision automatically.",
+                "Add a second time limit and see how the number of errors changes with the time allowed.",
+                "Add a fourth quantity to the screen and test whether it slows the decision."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "linkit",
+          "id": "more",
+          "title": "Related pages",
+          "links": [
+            {
+              "title": "Mission Projects: all twelve projects",
+              "href": "transatlantic-mission-projects.html#mission-d"
+            },
+            {
+              "title": "Lesson 6 · Mission Design",
+              "href": "transatlantic-lesson-6.html"
+            },
+            {
+              "title": "Flight Plan: all 16 lessons",
+              "href": "transatlantic-flight-plan.html"
+            },
+            {
+              "title": "Lesson 9 · Data Lab",
+              "href": "transatlantic-lesson-9.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "transatlantic-project-d3.html",
+      "nav": "D3 · Rules or AI?",
+      "menu": false,
+      "title": "D3 · Rules or AI?",
+      "lead": "Compare simple rules and a search method for sharing a scarce resource in a scenario, and choose a measure of waste.",
+      "blocks": [
+        {
+          "type": "teksti",
+          "id": "briefing",
+          "title": "Mission briefing",
+          "text": [
+            "You are the planning team of a company that supplies a small Moon base. The base has a fixed supply of power, water or oxygen each day, and the habitats and workshops all want more than there is. Someone, or something, must decide who gets how much. Your job is to compare ways of deciding: simple rules that a person wrote, and a search method that tries many options and keeps the best.",
+            "The same problem is on Earth. Food banks, water systems, hospital beds and power grids all share scarce resources. A good method wastes little and treats everyone fairly, and you decide what those words mean in numbers."
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "question",
+          "title": "Research question",
+          "lead": "Does a simple rule or a search method (an idea used in AI) allocate scarce resources with less waste in a scenario?",
+          "items": [
+            "You measure: for each method, the amount of the resource left unused, the demand that is not met and the smallest share of its demand that any user gets. Why: In one scenario, unused supply and unmet demand rank the methods the same, because unmet demand is always the unused supply plus (total demand minus supply). The smallest share of demand is a different, fairness measure. You choose which matters most and say why.",
+            "You change: the method: for example equal shares, the largest demand first and a search method that tries many allocations. Why: The method is the one thing the question asks about.",
+            "You keep the same: the scenarios, the supply and the demands of each user. Why: A different scenario would look like an effect of the method.",
+            "You cannot fully control: chance in a search method: a random search gives a different answer each time. Why: Run it several times and report how much the answers differ."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "background",
+          "summary": "Scientific background",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "A rule is a fixed instruction, such as “give everyone the same amount”. It is simple, and you can see why it gave its answer. A search method tries many allocations, scores each by a measure and keeps the best. It can find a good answer that a simple rule misses, but it only looks for what you tell it to, it may not find the best one, and it can look good on one measure and poor on another. A search that scores options is one idea used in AI; here it is a method you write yourself, not an AI tool.",
+                "No method is best on every measure. Giving each user its demand in order, or what is left if that is less, wastes nothing, but the last users may get nothing. Equal shares are fair but can leave some of the resource unused, because a user cannot use more than it needs."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "need",
+          "title": "What you need",
+          "lead": "Your teacher tells you what your group has. You can do the project on paper or in a spreadsheet or program.",
+          "items": [
+            "Two or three scenarios: a supply and the demands of four or five users. The numbers are made up. Choose a supply that divides evenly, or allow fractions for equal shares.",
+            "Paper, or a spreadsheet, or a short program on a computer or a Raspberry Pi.",
+            "Dice or a random number for the search method.",
+            "A table to record the result of each method on each scenario.",
+            "No paid service, account or login is needed: the whole project runs on paper, in a spreadsheet or in a short program on your own computer, with data or scenarios from your teacher or made up by you."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "constraints",
+          "summary": "Design constraints",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Made-up scenarios: all numbers are made up, and you say so.",
+                "A fixed rule for use: a user cannot use more than its demand, so anything given above the demand counts as unused.",
+                "Same budget: a search method gets the same number of tries in every scenario, for example $10$ by hand or $100$ in a spreadsheet or program.",
+                "Measures first: write down your measures before you run the methods, so that you do not pick the measure that favours your favourite method.",
+                "AI use: no AI tool is needed in this project. If your teacher allows one, use it only as your teacher instructs, never type or upload names, photos, other personal data or a classmate's answers, and write an AI use statement (see Mission D on the Mission Projects page): which tool, what for, and how you checked it against your own data. An answer from an AI tool is a claim to test, not a result."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "build",
+          "title": "Build it",
+          "lead": "Start with the minimum viable comparison: two simple rules on the same scenarios.",
+          "ordered": true,
+          "items": [
+            "Write the scenarios as a table: the supply and the demand of each user.",
+            "Write each rule so that another team could follow it: equal shares, and the largest demand first (each user gets its demand, or what is left if that is less).",
+            "Write the measures: unused supply, unmet demand and the smallest share of demand.",
+            "For the search method, write the steps: make a random allocation (whole units that add up to the supply), score it by the one measure you chose first and keep the best of your tries ($10$ by hand, $100$ in a spreadsheet or program).",
+            "Make a table for the results."
+          ]
+        },
+        {
+          "type": "kuva",
+          "id": "fig-build",
+          "file": "d3-allocation.svg",
+          "size": "small",
+          "alt": "A tank on the left with a pipe that splits into four branches. Each branch leads to a small dome-shaped habitat. Beside each habitat is a long horizontal bar that shows its demand, filled with pink as far as the amount it gets. The four bars have different lengths.",
+          "caption": "The sharing problem (schematic): one supply is split between four users. Each bar shows a demand, and the pink part shows how much that user gets."
+        },
+        {
+          "type": "avattava",
+          "id": "physics",
+          "summary": "Physics and mathematics",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "A user can use at most its demand. Example with made-up numbers: a supply of $12$ units and four users with demands $5$, $4$, $3$ and $2$ units, in total $14$. With equal shares each gets $3$ units. The amount used is $3+3+3+2=11$, because the last user needs only $2$, so one unit is unused and the unmet demand is $14-11=3$. Counting what each user can use, the user with demand $5$ gets $3/5=0.60$ of its demand and the others get $0.75$ or all of it, so the smallest share of demand is $0.60$.",
+                "With the largest demand first the shares are $5$, $4$ and $3$ units, and the last user gets $0$. The amount used is $12$, so nothing is unused, and the unmet demand is $14-12=2$. But the smallest share of demand is $0$."
+              ]
+            },
+            {
+              "type": "kappale",
+              "text": "$$\\begin{aligned}\\text{unused}&=\\text{supply}-\\text{used}\\\\\\text{unmet}&=\\text{total demand}-\\text{used}\\end{aligned}$$"
+            },
+            {
+              "type": "teksti",
+              "text": [
+                "Neither rule is best on all three measures. Equal shares give a better smallest share, and largest-first leaves less unused. A search method scores each allocation with the measure you choose, so it looks for the best allocation for that measure, but it may not find it, and it does not look after the other measures."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "test",
+          "title": "Test and measure",
+          "lead": "Predict first: which method will leave least unused, and which will give the best smallest share?",
+          "ordered": true,
+          "items": [
+            "Run the first rule on the first scenario. Write the shares, then the unused supply, the unmet demand and the smallest share.",
+            "Do the same for every rule and every scenario.",
+            "Run the search method on every scenario. Run it at least $5$ times on each, because it is random.",
+            "Write the results in the table."
+          ]
+        },
+        {
+          "type": "taulukko",
+          "id": "readings",
+          "title": "Table of results",
+          "open": false,
+          "caption": "Empty table for the unused supply, unmet demand and smallest share",
+          "head": [
+            "Scenario",
+            "Method",
+            "Unused",
+            "Unmet",
+            "Smallest"
+          ],
+          "rows": [
+            [
+              "1",
+              "Equal",
+              "",
+              "",
+              ""
+            ],
+            [
+              "1",
+              "Largest first",
+              "",
+              "",
+              ""
+            ],
+            [
+              "1",
+              "Search 1",
+              "",
+              "",
+              ""
+            ],
+            [
+              "1",
+              "Search 2",
+              "",
+              "",
+              ""
+            ]
+          ],
+          "note": "Smallest is the smallest share of demand. Add a row for every search run and every scenario."
+        },
+        {
+          "type": "avattava",
+          "id": "criteria",
+          "summary": "Criteria for success",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Every method is run on the same scenarios with the same measures, written down before the test.",
+                "You give the three measures for every method, and for the search method the spread over several runs.",
+                "You say which method you would choose and which measure decided it.",
+                "You state one claim with the evidence for it, and one thing the comparison cannot show.",
+                "You say how realistic your scenarios are, what each method cannot do and what a person checking the allocation would add."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "improve",
+          "title": "Analyse and improve",
+          "lead": "Your data should change what you do next.",
+          "ordered": true,
+          "items": [
+            "Draw a table or a bar chart of the three measures for each method.",
+            "Compare with your prediction. Which measure surprised you?",
+            "Look at how the search method found its answer. Did it find the same allocation each time? Did it find something the rules did not?",
+            "Improve one thing: change a rule, change the measure the search method uses or give it more tries. Predict the effect and test again.",
+            "Judge the methods: how good each is on your measures, which wrong results it gives (what it leaves unused or unmet), how realistic your made-up scenarios are, what each method cannot do, and what a person who checks the allocation would still notice. If you tried an AI tool, judge its suggestion in the same way.",
+            "Write one sentence: “We chose … because … This means … but it costs …”."
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "compare",
+          "summary": "Compare with another team",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Agree with another group, or with a partner team if one is arranged (to be confirmed), on the same scenarios, and swap tables, with no names in them. Did the other team choose a different measure? Does the best method change when the measure changes?"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "connections",
+          "summary": "Entrepreneurship, magazine and pitch",
+          "blocks": [
+            {
+              "type": "teksti",
+              "text": [
+                "Entrepreneurship: your customer is an operator who shares a scarce supply and must explain the choice. Say in one sentence which method you would use and what it wastes. Lesson 11 is about space entrepreneurship.",
+                "Magazine: your table of measures, with a caption that says what it shows and what it does not, is the figure of your article. Say in the text who decides what is fair.",
+                "Pitch: one slide with the scenario, the methods, the measures and your choice."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "beginner",
+          "summary": "Beginner version",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "One scenario with four users and two rules: equal shares and the largest demand first.",
+                "Work out the unused supply, the unmet demand and the smallest share of demand for each rule by hand.",
+                "One sentence: which rule wasted less, and what was the smallest share of demand that anyone got?"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "avattava",
+          "id": "advanced",
+          "summary": "Advanced extension",
+          "blocks": [
+            {
+              "type": "lista",
+              "items": [
+                "Give the search method $1000$ tries and keep the best by a measure you choose. Compare it with the rules.",
+                "Score allocations by a mix of two measures, for example unused supply plus a penalty for a user that gets nothing, and see how the best allocation changes.",
+                "If your teacher allows an AI tool, ask it to suggest a method for one scenario, and test its suggestion with your measures. Say what it got right and wrong, and add the AI use statement."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "linkit",
+          "id": "more",
+          "title": "Related pages",
+          "links": [
+            {
+              "title": "Mission Projects: all twelve projects",
+              "href": "transatlantic-mission-projects.html#mission-d"
+            },
+            {
+              "title": "Lesson 6 · Mission Design",
+              "href": "transatlantic-lesson-6.html"
+            },
+            {
+              "title": "Flight Plan: all 16 lessons",
+              "href": "transatlantic-flight-plan.html"
+            },
+            {
+              "title": "Lesson 9 · Data Lab",
+              "href": "transatlantic-lesson-9.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "file": "transatlantic-book-club.html",
       "nav": "Book Club",
       "title": "Space Literature Book Club",
@@ -2738,6 +4789,10 @@
               "href": "#books"
             },
             {
+              "q": "Which book suits me?",
+              "href": "#choose"
+            },
+            {
               "q": "When do we meet the book?",
               "href": "#milestones"
             },
@@ -2748,6 +4803,14 @@
             {
               "q": "How do we compare books?",
               "href": "#compare"
+            },
+            {
+              "q": "How does the book help my project?",
+              "href": "#project"
+            },
+            {
+              "q": "Fiction, history or science?",
+              "href": "#kinds"
             },
             {
               "q": "How much do I have to read?",
@@ -2781,6 +4844,43 @@
               "title": "C · The Martian",
               "text": "Andy Weir, 2011. A fictional astronaut survives on Mars by applying science. You judge how plausible each solution is."
             }
+          ]
+        },
+        {
+          "type": "taulukko",
+          "id": "choose",
+          "title": "Which book suits me?",
+          "caption": "Three books, three kinds of reading. Every book has the same four milestones and the same questions.",
+          "head": [
+            "Book",
+            "What it is like to read",
+            "A good choice if you …"
+          ],
+          "rows": [
+            [
+              "A · From the Earth to the Moon",
+              "Nineteenth-century prose in translation: long sentences, older words, a slow and humorous story. Read it with the glossary of your edition and a dictionary. Chapters are short.",
+              "like old stories, want to compare an early idea with real engineering, and read patiently."
+            ],
+            [
+              "B · Apollo 13",
+              "Modern English, a true story told like a report: many technical words, abbreviations and names. You can follow it step by step, because the events happen in order.",
+              "like real events, want to see how teams solve a crisis, and do not mind technical terms."
+            ],
+            [
+              "C · The Martian",
+              "Informal first-person log entries, jokes and short sentences, mixed with technical explanations. It reads fast, but it uses a lot of science vocabulary and some strong language.",
+              "like a fast story, want to judge science in fiction, and read comfortably in English."
+            ]
+          ]
+        },
+        {
+          "type": "teksti",
+          "id": "choose-how",
+          "title": "How to choose",
+          "text": [
+            "How to choose: read the first page of each book (your teacher shows you where to find it), then pick the one you will keep reading. If the first pages are too hard, take a book with a lower English load; if they are easy, take the book that interests you more. All three books give the same amount of work at the milestones, so no book is an easier way to pass. Your teacher helps you if you cannot decide.",
+            "All three books are long. How many pages you read depends on the edition; your teacher gives you the page numbers of each section."
           ]
         },
         {
@@ -2818,6 +4918,51 @@
         },
         {
           "type": "kortit",
+          "id": "project",
+          "title": "Book Club and your Mission Project",
+          "lead": "Each milestone has one question that connects the book to your own project. Write the answer in one sentence in your Mission Log; you can use it later in your article, your 2040 story and your pitch.",
+          "cards": [
+            {
+              "title": "I · Visions (lesson 4)",
+              "text": "Which problem in your section is like the real-world problem of your project? What do the two have in common? (A: customers and needs; B: seeing a place from far away; C: people in danger; D: a decision made from data.)"
+            },
+            {
+              "title": "II · Constraints (lesson 7)",
+              "text": "Which limit in your book would also limit your build: resources, time, energy or knowledge? How do the people in the book work around it, and could you do the same?"
+            },
+            {
+              "title": "III · Decisions (lesson 10)",
+              "text": "Who decides when something fails in your book? Who decides when your own test fails, and what do you check before you decide? Use the failure analysis of lesson 10."
+            },
+            {
+              "title": "IV · Future (lesson 13)",
+              "text": "Which idea in your book could improve or challenge your own solution? Name one thing you would change in your project, or one thing you would not change, and say why."
+            }
+          ]
+        },
+        {
+          "type": "teksti",
+          "id": "kinds",
+          "title": "Fiction, history or science?",
+          "text": [
+            "A book about space mixes three kinds of statements. Learn to tell them apart: it is the same skill you need in your own report and in your 2040 story.",
+            "Story that someone invented: the characters, the dialogue and, in A and C, the events. History that happened: the events of Apollo 13, as the people who were there remember them, so even this is one point of view. Science that can be checked: a number, a law or a method that you can test with a calculation or a source. In A and C the science can be real while the story is not; in B the story is real, but the memories of the people can differ."
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "kinds-tasks",
+          "title": "Three-colour reading (about 5 min, at any milestone)",
+          "ordered": true,
+          "lead": "Choose one short passage and label each sentence.",
+          "items": [
+            "Mark each sentence: invented, historical or scientific.",
+            "Find one scientific statement and say how you could check it.",
+            "Find one place where the author makes the story better by changing the science. Why?"
+          ]
+        },
+        {
+          "type": "kortit",
           "id": "roles",
           "title": "Reading roles",
           "lead": "Reading groups have up to five students. Roles rotate at each milestone, so over the four milestones you have four of the five roles and never the same one twice in a row.",
@@ -2850,7 +4995,22 @@
           "title": "Comparing books across groups",
           "text": [
             "At milestones III and IV (lessons 10 and 13), each reading group sends one speaker to a mixed group with readers of the other two books; the mixed group has about 8 minutes. The mixed group compares how each book treats the same questions: what fails, and who decides?",
-            "The three books also make a timeline: 1865 imagine, 1970 solve, 2011 innovate, and 2040 create, where you write your own science-based vision of the future."
+            "The three books also make a timeline: 1865 imagine, 1970 solve, 2011 innovate, and 2040 create, where you write your own science-based vision of the future.",
+            "Use the same three questions in every mixed group: What fails? Who decides? What does the book get right, and what does it simplify? When you compare, say which statements are story, which are history and which are science (see “Fiction, history or science?”). Each speaker brings one example from their book; the group does not retell the plot."
+          ]
+        },
+        {
+          "type": "lista",
+          "id": "craft",
+          "title": "Reading as a reader of English",
+          "ordered": false,
+          "lead": "A book is also a text in English, not only a source of science. At each milestone choose one of these questions for the discussion or for your Mission Log:",
+          "items": [
+            "Characters: whose decisions change the story, and how do you know what they feel?",
+            "Narration and point of view: who tells the story, and what does the narrator not know or not say?",
+            "Ethics: was the decision right, and who paid the cost?",
+            "Culture and time: how does the time or place of the book shape what the people believe is possible?",
+            "Language: find three words or phrases you want to use in your own writing, and use one of them."
           ]
         },
         {
@@ -2859,7 +5019,8 @@
           "title": "How much reading is expected",
           "text": [
             "The whole book is part of the course, and you read it at home as homework. Reading is separate from the $75\\,\\text{min}$ lessons: in the lessons you do not read the book, you discuss it briefly and connect it to your project.",
-            "Each milestone has one core reading section. Plan about 60 minutes of reading at home before that lesson, and read the rest of the book at home between the milestones, so that you follow the story as the course goes on. The discussion in the lesson is short: about 10 minutes in lesson 4, about 12 minutes in lessons 10 and 13 (a few minutes in your reading group and then the mixed group), and a few minutes in lesson 7, so that lesson time stays for building, testing and writing. Your teacher gives you the pages of each section once the editions are fixed."
+            "Each milestone has one core reading section. Plan about 60 minutes of reading at home before that lesson, and read the rest of the book at home between the milestones, so that you follow the story as the course goes on. The discussion in the lesson is short: about 10 minutes in lesson 4, about 12 minutes in lessons 10 and 13 (a few minutes in your reading group and then the mixed group), and a few minutes in lesson 7, so that lesson time stays for building, testing and writing. Your teacher gives you the pages of each section once the editions are fixed.",
+            "The four milestones ask the same amount of work for every book: one core section of about 60 minutes at home and the same short set of questions. If your book is harder for you, read it in two parts and ask your group for the words you need; do not change books during the course unless your teacher agrees."
           ]
         },
         {

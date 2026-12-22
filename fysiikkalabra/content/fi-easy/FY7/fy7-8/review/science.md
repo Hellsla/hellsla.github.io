@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 5a33f2602de40ca3
+CONTENT-HASH: 7c0f41b4b2b8c452
 
 ## Blocking
 
-
 ## Polish
-- lesson.md:171–175 — "pätöteho" appears without a plain explanation (only "siirrettävä pätöteho (W)"); for the selkeä suomi version a half-sentence such as "eli teho, joka siirtyy käyttäjälle" would help. Not a physics error.
-- lesson.md:177 — the factor $1{,}73$ compares a three-conductor line with a two-conductor one; "kolmella johtimella" could be said so that the gain is not read as free. The current text is correct as written (C).
+- assets/sims/fy7/fy7-8/sim.js:851 — one heat-shimmer wave already shows at 0,5–2 % loss (0,75 % at the default 400 kV); existing behaviour, unchanged by this diff — consider starting the shimmer at a larger share.
 
 ## Checked
-- lesson.md:171 — 400 kV is called the voltage between the phase conductors and named pääjännite: correct.
-- lesson.md:173 — $P = \sqrt{3}\,UI\cos\varphi$ is the active power of a balanced three-phase system, with U the line voltage and I the phase-conductor current. The condition "tasaisesti kuormitettu" is stated, so no B finding.
-- lesson.md:175 — the symbols and units are named, and "tehokerroin on yksi, kun virta ja jännite ovat samassa vaiheessa" is correct.
-- lesson.md:177 — recomputed: with the same U, I and cos φ the ratio is √3 = 1,732, so "noin 1,73-kertainen" holds. "Suuri siirtojännite pienentää virtaa ja häviöitä" is unchanged and still correct. The two-conductor model $P = UI$ is still stated as a deliberate simplification (C).
-- lesson.md:240 — the summary now agrees with the theory paragraph: pääjännite and the same formula.
-- Scope: the three-phase formula is given as information about the real grid, and the lesson's calculations keep $P = UI$. It does not displace the FY7 central content "muuntaja ja energian siirto"; cos φ appears only as a named factor (C).
-- My previous Polish item on exercise L1-05 is resolved at lesson level: the lesson now gives the formula and the term pääjännite. Recomputed $\sqrt{3}\cdot 400\,\text{kV}\cdot 800\,\text{A} = 554\,\text{MW}$ (cos φ = 1), which matches the stated answer. The exercise set itself is reviewed separately.
-- Hash checked at start and end: 5a33f2602de40ca3, unchanged.
+- Diff against origin/main: only drawing code changed; `state()`, simState, adapter, sliders, ranges and labels unchanged; the picture's new glow and window light follow the model's loss share and delivered share, nothing new can mislead.
+- Captures before/after at 390 and 1280 px (default, 50 kV, 110 kV/500 MW/300 km, 20 kV impossible): same readouts and bar lengths; impossible state shows P_perille 0 MW and P_h > P.
+- One script recomputed all 37 lesson numbers: all agree (1980 kierrosta, 81,82 A → 82 A, 9,0 MW; 2000/1000/500 A, 24/6,0/1,5 MW, 0,75 %; 720 kW and mistakes 1 512 500 / 2,4 / 0,72; 0,2609 A, 95,8 A; 11,5 V; 1 : 9; 230 V).
+- Clear-Finnish text keeps every physical condition of the Finnish lesson: ideal transformer, tehollisia arvoja, DC only a switching pulse, U not across the line resistance, simplified two-wire model, three-phase √3 U I cos φ.
+- Energy wording: "muuttuu johdon sisäenergiaksi. Se siirtyy lämpönä ympäristöön" follows the guardrail.
+- Loss graph (6,0 Ω, 200 MW; 12 %, 3,0 %, 0,75 %) to scale.
+- Predictions, Etsi virhe, check 1: exactly one correct option each; distractor feedback correct (the 2,4 mistake now says "jännitehäviö, ei teho", correct).
+- koe-1 isolates U (P, l locked); simState gives I, Ph, osuus; 50 kV row valid (threshold 34,6 kV).
+- Solutions of siirto and tarkistus-2 complete, symbolic first, rounding justified; explain models and exit ticket agree with the theory.

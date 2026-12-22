@@ -116,6 +116,10 @@ def static(names):
             check(f"static:{n}:two-titles", 'data-fi-title="' in src and 'data-en-title="' in src, "data-fi-title / data-en-title on <html>")
         if k == "kalvot":
             check(f"static:{n}:engine", "kalvot.js" in src and "kalvot.css" in src, "kalvot.js and kalvot.css")
+        if k == "kalvot" and re.search(r'<html[^>]*data-kalvot="[^"]*\bnotes\b', src):     # 87.5: a deck that asks for notes has one in every slide
+            sl = re.split(r'<section\b[^>]*class="[^"]*\bslide\b', src)[1:]
+            miss = [j + 1 for j, x in enumerate(sl) if not re.search(r'<aside class="notes"', x.split("</section>")[0])]
+            check(f"static:{n}:notes-every-slide", not miss, f"no <aside class=\"notes\"> in slides {miss}")
         check(f"static:{n}:in-list", f'href="{n}.html' in index, "the list (index.html) does not link it")
 
 
@@ -358,6 +362,26 @@ def check_routes(b, base, n):
     check(f"read-hash-lue:{n}", p.evaluate("document.documentElement.classList.contains('kv-read')"))
     p.keyboard.press("Escape"); p.wait_for_timeout(300)
     check(f"read-escape:{n}", p.evaluate("!document.documentElement.classList.contains('kv-read')"))
+    # 87.5 notes: only a deck with data-kalvot="notes" has the key N, the button and the panel; reading mode shows the note as the explanation
+    has = p.evaluate("document.documentElement.getAttribute('data-kalvot') === 'notes'")
+    p.goto(f"{base}{n}.html?lang=en#{ids[2]}"); p.wait_for_timeout(200); p.keyboard.press("n"); p.wait_for_timeout(200)
+    pn = p.evaluate("() => { const e = document.querySelector('.kv-notes'); return e ? [!e.hidden, e.innerText.trim().slice(0, 60), e.getBoundingClientRect().height, document.querySelector('.slide.cur').getBoundingClientRect().height, innerHeight, document.documentElement.scrollHeight - innerHeight] : null; }")
+    if not has:
+        check(f"notes-off:{n}", pn is None, "a deck without data-kalvot=\"notes\" has no panel")
+    else:
+        note = p.evaluate("document.querySelector('.slide.cur aside.notes l-t[lang=en]').textContent.trim().slice(0, 60)")
+        check(f"notes-key-N:{n}", bool(pn) and pn[0] and pn[1] == note and pn[1] != "", f"{pn} / {note}")
+        check(f"notes-fit:{n}", bool(pn) and pn[2] > 20 and pn[3] > 150 and pn[5] <= 1, f"{pn}")
+        p.keyboard.press("ArrowRight"); p.keyboard.press("Shift+ArrowRight"); p.wait_for_timeout(200)
+        note2 = p.evaluate("document.querySelector('.slide.cur aside.notes l-t[lang=en]').textContent.trim().slice(0, 60)")
+        check(f"notes-follow-slide:{n}", p.evaluate("document.querySelector('.kv-notes').innerText.trim().slice(0, 60)") == note2 and note2 != note)
+        p.click(".bar .lng"); p.wait_for_timeout(200)
+        check(f"notes-follow-language:{n}", p.evaluate("document.querySelector('.kv-notes').innerText.trim().slice(0, 60)") == p.evaluate("document.querySelector('.slide.cur aside.notes l-t[lang=fi]').textContent.trim().slice(0, 60)"))
+        p.keyboard.press("n"); p.wait_for_timeout(100)
+        check(f"notes-key-N-off:{n}", p.evaluate("document.querySelector('.kv-notes').hidden"))
+        p.keyboard.press("n"); p.keyboard.press("l"); p.wait_for_timeout(300)
+        rd = p.evaluate("() => { const a = document.querySelectorAll('.slide aside.notes'); return [a.length, [...a].every(e => getComputedStyle(e).display === 'block' && e.getBoundingClientRect().width > 100), document.querySelector('.kv-notes').hidden, getComputedStyle(a[0], '::before').content]; }")
+        check(f"notes-read:{n}", rd[0] == N and rd[1] and rd[2] and "Selitys" in rd[3], str(rd))
     ctx.close()
     for w, h in ((390, 844), (1920, 1080)):
         ctx = b.new_context(viewport={"width": w, "height": h}, reduced_motion="reduce", has_touch=w < 760, is_mobile=w < 760); p = ctx.new_page(); errs = []

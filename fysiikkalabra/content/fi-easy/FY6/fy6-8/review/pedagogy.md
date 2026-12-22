@@ -1,24 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: acefeb7ce1f7da4f
+CONTENT-HASH: 2579438e22a86fc5
 
 ## Blocking
-(none)
 
 ## Polish
-- inquiry.json `virhe` — the correct option is the only one that carries numbers (`I = 0,67 A`, `U = 8,0 V`) and is the longest, so it can be picked by form — give the distractors comparable wording or drop the numbers from the option text and keep them in the feedback.
-- lesson.md "Sisäinen resistanssi määritetään kokeessa…" (about 130 words) and the rinnankytkentä paragraph run past the 120-word line — split each at the sentence about the uncertainty and the sentence about the risk of connecting unequal batteries.
-- sim `text`/`howto` "Hehku kasvaa sitä mukaa, kuin…" — "sitä mukaa kuin" is read as a single phrase without the comma: "Hehku kasvaa sitä mukaa kuin pariston sisäisessä resistanssissa muuttuva teho $R_\text{s} I^2$ kasvaa."
-- `ennuste-1` option graphs carry no axis for the missing "0 V" point of the fall to zero; the "cliff" curve ends at about 0,4 V, so the figure looks like a drop to a value, not "lakkaa toimimasta" — end it at the axis or label the end.
-- `tarkistus-3` is optional although it is the only check that asks why series and parallel batteries behave as they do, which the slot names as a goal; consider keeping it in the core path.
+- inquiry.json ennuste-2, oikea vaihtoehto — oikea vaihtoehto on ainoa, joka sisältää perustelun ("koska sisäiset resistanssit ovat rinnan"), joten sen erottaa muodosta eikä sisällöstä — muotoile jokaiseen vaihtoehtoon perustelu tai poista se oikeasta.
+- inquiry.json tarkistus-3, kriteeri 4 ja malli — "pidempi käyttöaika" rinnankytkennän etuna ei johdu tämän luvun mallista (kapasiteettia ei opeteta) — poista käyttöaika tai selitä se yhdellä lauseella.
+- lesson.md, Esimerkki ja Oikosulku — uuden AA-pariston $R_\text{s}=0{,}20\,\Omega$ ja $I_\text{k}=8{,}0\,\text{A}$, mutta esimerkin AA-paristolle tulee $0{,}36\,\Omega$ ja $4{,}4\,\text{A}$ "kuten AA-paristolla kuuluukin" — sano "toinen AA-paristo" tai "samaa suuruusluokkaa".
+- inquiry.json, hook ja pohdi — alun kysymys paljastaa jo syyn ("suuri virta") ja siihen palataan vain valinnaisessa pohdi-kohdassa — jätä "suuri virta" pois kysymyksestä; harkitse pohdin ottamista ydinpolulle.
+- inquiry.json koe-1, vihje 3 — antaa jo $\Delta U$ ja $\Delta I$ lukuina, jolloin vastaus on yhden jakolaskun päässä — kolmantena vihjeenä hyväksyttävää, mutta kirjaa vihjeeseen vain rivit, ei erotuksia.
 
 ## Checked
-- Path: hook (car lights, starter) → retrieval (P = UI) → two predictions → three experiments → model → example; the opening question is answered in "Auton akku käynnistettäessä" and `siirto`; goals (napajännite, oikosulku, sarja/rinnan, experimental R_s) all covered, no more.
-- Ennuste 1 and 2 are refutable by koe-1 and koe-2 (the values 1,333 V → 1,455 V separate the "same" option from the correct one); feedback is gated on commitment and repairs each misconception (merkitty jännite, kaksinkertainen jännite, "virta loppuu").
-- Variables: koe-1 locks paristo, kennot, kytkin and varies R; koe-2 locks R and varies kytkentä; min 3 rows; koe-3 optional.
-- The sim hides E and R_s (only U and I are shown), so the numeric question needs the slope; the fitted line gives E from the intercept, which the lesson asks for. Model values are called model values.
-- Figures: option graphs in the prediction are legible at 390 px; model, potential, ui-graph and connections figures sit under their paragraphs with full descriptions that carry the data.
-- Example: seven stages, one step each, symbolic before numeric, reasonableness check.
-- Tarkista: concept check with misconception distractors (used battery, "varaus loppuu", meter draws current); the graph task has a figure and three hints; the explain items have observable criteria.
-- Exit ticket tests the core idea (U = E − R_s I) and the safety reason for short circuit.
-- Finnish: terms agree with the glossary; case endings after numbers and units are correct; no wrong term found.
-- Phone: sim, graph and experiment tables fit at 390 px; 1280 px lab shows sim beside experiments. Exercises not judged (separate review).
+- Polku: kertaus (P=UI) ja Kirchhoff-edellytys riittävät; alun kysymys vastataan teoriassa, esimerkissä ja siirtotehtävässä; tavoitteet (napajännite, oikosulku, sarja/rinnan, sisäisen resistanssin mittaus) katetaan, ei enempää.
+- Ennusteet 1 ja 2: nelivalinta, väärät vaihtoehdot ovat todellisia virhekäsityksiä (vakiojännite, kasvava jännite, kaksinkertaistuminen); mallin luvut (1,561/1,333 V, 1,455/2,286 V) laskettu oikein ja koe voi kumota ennusteen.
+- Ennuste 1:n vaihtoehtokuvat (#4–#7) ovat luettavia ja erottuvat muodoltaan, eivät pelkästään värillä; oikea suora ei paljasta sisäistä resistanssia.
+- Koe 1 vaihtaa vain R:ää ja lukitsee muut; koe 2 vaihtaa vain kytkentää; sim (#2, #35, #43) on ymmärrettävä puhelimella ja 1280 px:llä, kuvaaja ja mittarit samassa näkymässä.
+- Koe 1:n numeerinen tehtävä (kulmakerroin kahdesta kaukana olevasta rivistä) opettaa kokeellisen määrityksen; virhevaihtoehdot (U:I, E:I) ovat todellisia.
+- Teoriakuvat (malli, potentiaalikuvaaja, U-I-kuvaaja, kytkennät) ovat tarpeen, luettavia 360 px:ssä ja niiden kuvaukset antavat saman datan; esimerkki on porrastettu yhteen askeleeseen per vaihe.
+- Etsi virhe, siirtotehtävä (auton akku, kolme vihjettä) ja tarkistus 2 (kuvaaja luettavissa, ei vastausta kuvauksessa) toimivat; lähtölippu testaa ydinideaa.
+- Suomi: termit (lähdejännite, napajännite, sisäinen resistanssi, oikosulku) glossaarin mukaiset; sijamuodot ja lukutaso sopivat; helppo kieli pidetty.
+- Työmäärä: kaksi ennustetta, kaksi pakollista koetta, koe 3 ja kertaus valinnaisia; sopii tuntiin.
+- Harjoituksia ei arvioitu (erillinen katselmointi).

@@ -522,6 +522,7 @@ p.sol-answer{display:inline-block;margin:.1rem 0 .5rem;padding:.35rem .9rem;back
 @media (max-width:600px){details.solution .steps{padding:.7rem .75rem}details.solution .steps .katex-display{padding:.6rem .5rem}details.opt{padding:0 .8rem}details.opt>.activity{margin:.8rem 0 1rem}}
 @media (max-width:600px){.sol-step .eq-chain{margin-inline:-.45rem;max-width:calc(100% + .9rem);padding-inline:.35rem}}   /* a phone: a calculation in rows may use the padding of the box around the solution, so a fraction row (fy9-moderni, the minikoe pages: Sijoitus in rontgen) is not clipped 19 px short (2026-11-28) */
 @media (max-width:389px){.eq-chain .katex,.katex.kx-wide{font-size:.95em}}   /* the narrowest phones: a calculation row or a wide inline formula in a solution, hint or feedback 16 px like the display formulas around it (above), so a row 4-9 px too long fits (fy9 pankki pages, fy1-rutiinit en, main run 49205202980) */
+.rutiini-kortti .steps .eq-chain .katex{white-space:normal}   /* a long row of a routine's model solution may break after an operator (46.9: FY9's products with units at 360 px; the global .katex nowrap held it on one line) */
 @media (max-width:389px){.rutiini-kortti .steps .katex{font-size:1.1em}}   /* a routine's model solution on the narrowest phone: KaTeX's 1.21em is 1.1em (18.7 px, over the 17 px text) because this page has no lesson.js to give a too-wide inline formula its own scrolling line; the cm²→m² chain was 14 px too wide (fy1-rutiinit, main run 49294380967; the page draws its tasks at random, so only some runs met it) */
 @media (max-width:30rem){.kr-open>.kr-open-body{padding-left:.5rem}.kr-open-body .katex-display>.katex{font-size:.95em}}   /* a phone: an opened solution's text and display formulas use the width the indent took (transatlantic-lesson-8/9, 390 px) */
 p.kt-abitti{max-width:44rem}   /* the link line under a lesson or a bank page is a line of text, not wider than a reading column (1024-1920 px) */
@@ -2072,6 +2073,25 @@ main.kr-team{max-width:68rem}
 .kr-fig-pic svg{display:block;width:100%;height:auto}
 .kr-fig-pic img{display:block;width:100%;height:auto;border-radius:6px}
 .kr-fig-wide{max-width:none}
+/* 92.1: a picture pair (jaksot.py "kuvapari"): two pictures of one idea, the same height in their own proportions side by side on a wide screen, one under the other on a phone */
+.kr-pair .kr-pair-grid{display:grid;gap:1.5rem 1.25rem;margin-top:.75rem}
+.kr-pair .kr-pair-fig{margin:0;max-width:none;min-width:0}
+.kr-pair .kr-pair-label{margin:0 0 .4rem;font:700 var(--fs-ui) var(--sans);letter-spacing:.04em;text-transform:uppercase;color:var(--ink-2)}
+.kr-pair .kr-pair-note{margin:.9rem 0 0;font:var(--fs-small) var(--sans);color:var(--ink-2)}
+.kr-pair .kr-pair-q,.kr-dot .kr-pair-q{margin:1rem 0 0;padding:.75rem 1rem;border-left:5px solid var(--kr-pink,#fca5c7);border-radius:0 12px 12px 0;background:var(--kr-pink-soft,#fff0f6);font:700 1.125rem/1.45 var(--ahjo-head,var(--sans));max-width:44rem}
+@media (min-width:44rem){.kr-pair .kr-pair-grid{grid-template-columns:var(--cols)}}
+@media print{.kr-pair .kr-pair-grid{grid-template-columns:var(--cols)}.kr-pair .kr-pair-fig{break-inside:avoid}}
+.kr-dot{padding-block:2.5rem}
+.kr-dot .kr-dot-fig{max-width:40rem;margin:1.5rem auto}
+.kr-dot-frame{position:relative}
+.kr-dot-mark{position:absolute;left:var(--x);top:var(--y);width:0;height:0;pointer-events:none}
+.kr-dot-ring{position:absolute;left:-1.1rem;top:-1.1rem;width:2.2rem;height:2.2rem;border:2px solid #fff;border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.6)}
+.kr-dot-label{position:absolute;left:1.4rem;top:-.8rem;padding:.1rem .5rem;border-radius:4px;background:rgba(0,0,0,.6);color:#fff;font:700 var(--fs-ui) var(--sans);white-space:nowrap}
+.kr-dot-zoom{position:absolute;left:.75rem;top:.75rem;width:clamp(5.5rem,24%,9rem);border:1px solid rgba(255,255,255,.7);border-radius:4px;overflow:hidden;background:#000}
+.kr-dot-zoom img{display:block;width:100%;height:auto}
+.kr-dot-zoom span{position:absolute;left:0;bottom:0;padding:.05rem .4rem;background:rgba(0,0,0,.65);color:#fff;font:700 var(--fs-small) var(--sans)}
+.kr-dot .kr-dot-text{max-width:40rem;margin:.9rem auto 0;font-size:1.125rem;line-height:1.6}
+.kr-dot .kr-pair-q{margin-inline:auto;max-width:40rem}
 .kr-fig-small{max-width:22.5rem}
 .kr-fig-medium{max-width:32rem}
 .kr-fig .kr-credit{margin:.2rem 0 0;font:var(--fs-small) var(--sans);color:var(--ink-2)}
@@ -2717,6 +2737,13 @@ ol.lessons li.ch-theme-row:first-child{margin-top:.2rem}
 ol.lessons li.ch-theme-row[hidden]{display:none}
 ol.lessons li.ch-theme-row>h3.ch-theme{margin:0;font:700 1.0625rem/1.3 var(--sans);letter-spacing:0;text-transform:none;color:var(--accent-deep)}
 ol.lessons li.ch-theme-row>.ch-range{font:500 var(--fs-small)/1.3 var(--sans);color:var(--ink-2)}
+ol.lessons li.ch-theme-row>.ch-intro{flex:0 0 100%;font-size:var(--fs-inner);margin-top:.35rem}
+.ch-intro>*{max-width:var(--measure)}
+.ch-intro .ch-q{margin:0 0 .4rem;font-weight:600}
+.ch-intro h4{margin:.4rem 0 .15rem;font-size:var(--fs-ui)}
+.ch-intro ul{margin:0;padding-left:1.1rem;list-style:disc}
+.ch-intro li{display:list-item;margin:0;padding:0;border:0}
+.ch-intro .ch-task{margin:.4rem 0 0}
 /* with theme rows a card has no label row of its own: a plain flex cell, its box as tall as the row's tallest (also
    FY9, FY14 and the FY10 bank, teacher 2026-11-10) */
 ol.lessons.ch-cards:has(>li.ch-theme-row)>li.ch-card{display:flex;align-items:stretch;grid-row:auto;grid-template-rows:none}

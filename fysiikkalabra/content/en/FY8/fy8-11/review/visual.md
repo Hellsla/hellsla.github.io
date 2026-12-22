@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: f983de0b4cf06da7
-SCOPE: delta simulation,teacher-figure,tests-weakened,wording from 38ca62d6b5029636 base b3ee786
+CONTENT-HASH: b819b1887ab7e7d5
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] sim canvas — the removed legend line (grey dot, orange flash, dashed line) now lives only in the closed "How to use" box; acceptable under the no-extra-text rule, since the graph axes and readout name the quantities.
-- [Minor] sim.js / inquiry howto — the button reads "Start", then "Pause"; the howto now matches ("*Pause* stops it"). The running state is not in the captures, judged from the diff.
+- [Minor] sim canvas — the new shading (gradient water, rods, glow) adds depth but the neutron dots are small at 390 px; acceptable, no change required.
 
 ## Checked
-- delta: opened contact-1 (captures #1–#12: top, sim, figures 1–8, 11, start of the example), fy8-11-sim-390 (controls, readout and graph intact after the legend line was removed, no clipping or gap) and fy8-11-fig-1-390 (hero illustration, clean outlines, nothing clipped).
-- Figures 2–10 (re-encoded teacher-approved pictures and inline figures) judged at contact-sheet resolution: consistent palette, labels legible, nothing cut off.
-- Wording change (Stop → Pause in the inquiry howto) read in the diff: plain, no numbers or symbols; the earlier Polish item (box 3 answer) is unchanged and still optional.
+- delta: fy8-11-sim-390 (shaded water, rods and neutron spheres, halo on the current generation: clean, nothing clipped, controls and readout intact, graph axes and labels unchanged).
+- fy8-11-lab-1280 (simulation beside the experiments at laptop width: layout survived, readout and graph legible, rod and neutron shading does not hide the rods' outlines).
+- Diff is code-only (no text or formula changes), so the Finnish/English wording and the figures 1-11 are as passed earlier.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 4 · accessibility 4

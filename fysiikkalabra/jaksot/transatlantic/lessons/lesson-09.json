@@ -40,6 +40,11 @@
    "text": "Today your team looks at the data from Lesson 8. The lesson takes $75\\,\\text{min}$: $20\\,\\text{min}$ of input (this part of the page), then $45\\,\\text{min}$ of work and $10\\,\\text{min}$ of wrap-up. Data is not the answer by itself. Your job is to say what the data shows, how sure you are and what it does not show. If your team has no data yet, use the practice readings in Table 3 (Investigate stage) and do every step with them."
   },
   {
+   "type": "kappale",
+   "id": "cycle",
+   "text": "Every investigation in this course has eight steps: Ask, Predict, Design, Build, Measure, Analyse, Improve and Communicate. Today you work on Analyse: you organise the readings, draw a graph and say how sure you are. Your results paragraph is the start of Communicate."
+  },
+  {
    "type": "lista",
    "id": "activities",
    "title": "Today's activities",
@@ -246,6 +251,36 @@
    "caption": "Figure 2. The data of Table 1. The brackets show the ranges. The two ranges do not overlap: there is a gap of $1.0\\,\\text{K}$ between the smallest drop of the foil cup and the largest drop of the wool cup. The readings are example values."
   },
   {
+   "type": "taulukko",
+   "id": "tools",
+   "title": "Three tools for your data",
+   "head": [
+    "Tool",
+    "How to use your table",
+    "Check"
+   ],
+   "rows": [
+    [
+     "Vernier Graphical Analysis",
+     "Type or paste the readings into the data table, one column for each quantity. Name each column and give its unit. The app draws the graph, and you can fit a line or a curve to the dots.",
+     "Do the numbers on the screen match your notebook?"
+    ],
+    [
+     "GeoGebra",
+     "Open the Spreadsheet view and enter the readings in two columns. Select both columns and create a list of points. The points appear in the graph view.",
+     "Does each axis have a quantity and a unit?"
+    ],
+    [
+     "Spreadsheet program",
+     "Write one try in each row. Use the functions for the average, the largest and the smallest reading to work out the mean and the range. Draw a scatter chart, with dots only.",
+     "Is the chart a scatter chart, not a line chart?"
+    ]
+   ],
+   "caption": "Three tools for the same table of readings",
+   "lead": "You may use any of these to draw your graph. The tool draws it; you decide what it means. Do not put names in your file. If your readings are made-up practice readings, write “simulated” in the file name and in the chart title.",
+   "open": false
+  },
+  {
    "type": "teksti",
    "id": "mean-range",
    "title": "Mean, range and uncertainty",
@@ -349,6 +384,18 @@
    ]
   },
   {
+   "type": "lista",
+   "id": "feedback-card",
+   "title": "Feedback for your Prototype 1 card",
+   "items": [
+    "What did another team notice? Write down what they asked or saw, as they said it.",
+    "What does our data suggest? One sentence from your graph, with the mean, the range and the unit.",
+    "Which assumption, if any, was wrong? Look at your prediction from Lesson 7 or 8 and say what the data showed instead. If the data agreed with your prediction, say so."
+   ],
+   "ordered": true,
+   "lead": "Add these three lines to your Prototype 1 card. If no other team has answered yet, write the second and third lines now, and ask your teacher what you can use for the first line. An assumption that turned out wrong is a result, not a mistake: it tells you what to change in Lesson 12."
+  },
+  {
    "type": "taulukko",
    "id": "language",
    "title": "English for results",
@@ -374,6 +421,10 @@
      "“The evidence supports … because … .”"
     ],
     [
+     "Say what you cannot conclude",
+     "“What we cannot conclude: … , because … .”"
+    ],
+    [
      "Say what is missing",
      "“Further testing is needed because … .”"
     ],
@@ -391,8 +442,8 @@
    "id": "example-par",
    "title": "Example results paragraph",
    "text": [
-    "“We tested whether the wrapping of a cup changes how fast warm water cools. We measured the drop in temperature after $10\\,\\text{min}$, five times for each cup. The mean drop was $9.7\\pm0.8\\,\\text{K}$ for the foil cup and $7.2\\pm0.8\\,\\text{K}$ for the wool cup (Figure 2). The ranges do not overlap, so our results suggest that the wool cup cools less. One possible source of error is that we read the thermometer by eye, which can change a reading by half a step. Further testing is needed because we tested only one amount of water in one room.”",
-    "This paragraph uses the made-up data of Table 1. Notice what it does: it states the question, gives numbers with units, makes a careful claim, names one error and says what is missing."
+    "“We tested whether the wrapping of a cup changes how fast warm water cools. We measured the drop in temperature after $10\\,\\text{min}$, five times for each cup. The mean drop was $9.7\\pm0.8\\,\\text{K}$ for the foil cup and $7.2\\pm0.8\\,\\text{K}$ for the wool cup (Figure 2). The ranges do not overlap, so our results suggest that the wool cup cools less. One possible source of error is that we read the thermometer by eye, which can change a reading by half a step. What we cannot conclude: that wool always cools less than foil, because we tested only one amount of water in one room. Further testing is needed with other amounts of water and other rooms.”",
+    "This paragraph uses the made-up data of Table 1. Notice what it does: it states the question, gives numbers with units, makes a careful claim, names one error, says what we cannot conclude and says what is missing."
    ]
   },
   {
@@ -521,7 +572,7 @@
     "The data: the mean, the range or uncertainty and the unit of each result, and the figure that shows them.",
     "The claim: what the evidence suggests, with “suggest”, “indicate” or “support”. Compare the results as intervals (the rule of this lesson; the difference of the means being larger than the range is a quick check).",
     "One possible source of error and which way it pushes the result.",
-    "What is missing: why further testing is needed."
+    "What we cannot conclude: one claim your data does not support, and why. Then say why further testing is needed."
    ],
    "lead": "Write five or six sentences, one for each part. Use the frames in “English for results”. Each part must be about your own numbers.",
    "ordered": true
@@ -578,7 +629,7 @@
     ],
     [
      "Limits",
-     "one sentence on what the data does not show and what to test next"
+     "one “What we cannot conclude” sentence with its reason, and what to test next"
     ]
    ],
    "open": false
@@ -817,7 +868,7 @@
    "id": "wrapup",
    "title": "Wrap-up: Mission Log entry",
    "items": [
-    "What does our data show? Two sentences, with each result as the mean plus and minus the uncertainty, and the unit.",
+    "What does our data show? Two sentences, with each result as the mean plus and minus the uncertainty, and the unit. Then one line that starts “What we cannot conclude”.",
     "What is our biggest source of error, and which way does it push the result? One sentence.",
     "What will we test or change next, and what do we ask our partner team? One sentence."
    ],
@@ -870,7 +921,7 @@
    "id": "project",
    "title": "How this lesson feeds your project",
    "text": [
-    "The table, the graph and the results paragraph are evidence for your Mission Project. The graph and the paragraph can go into your project documents. In Lesson 13 they become the figure and the results section of your team's article. The sources of error and the limits tell you what to improve in Lesson 12."
+    "The table, the graph and the results paragraph are evidence for your Mission Project. The graph and the paragraph can go into your project documents. In Lesson 13 they become the figure and the results section of your team's article. The sources of error and the limits tell you what to improve in Lesson 12, and your feedback lines go on your Prototype 1 card."
    ]
   },
   {
@@ -911,6 +962,7 @@
      ]
     },
     "question-2",
+    "cycle",
     "activities",
     "concepts"
    ]
@@ -924,6 +976,7 @@
     "data-table",
     "graph",
     "fig-groups",
+    "tools",
     "mean-range",
     "mean-f",
     "range-f",
@@ -935,6 +988,7 @@
     "error-table",
     "systematic",
     "partner",
+    "feedback-card",
     "language",
     "example-par"
    ]

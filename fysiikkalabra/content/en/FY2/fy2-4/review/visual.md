@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 37dbb1f02c777754
+CONTENT-HASH: 28bd50fabb5a4d1b
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fy2-4-stage-ennusta-390-1 / open-ennusta-1280, en — the "40 W", "useful" and "loss" labels inside the four small energy-flow pictures are very small at 390 px and 1280 px (~8 px) — acceptable as option thumbnails; if the figure source is ever redrawn, enlarge the labels slightly.
+- [Minor] fy2-4-lab-1280 — the capture shows the simulation at its default 60 W while the experiment card says the initial state is 40 W; this is the state before "Set up" is pressed, not a defect of the diff — no change needed unless the page is meant to open in the experiment state.
 
 ## Checked
-- fy2-4-stage-ennusta-390-1.png (phone, Ennusta stage, ennuste-2 with four option pictures) and fy2-4-open-ennusta-1280.png (laptop, 2x2 option grid, ennuste-1 closed under the optional box) in English.
-- Pictures match their options (5 %: thin useful arrow, 90 %: thin loss arrow, 60 %, 30 % between), same scale and palette, nothing clipped or overlapping, text beside each picture reads, option cards stay equal-height with no large empty gap; no horizontal overflow.
-- ennuste-1 pictures are inside the closed optional box and were not opened in a capture; the same figure component renders them. Delta covered only the ennuste-1/2 picture options.
+- Delta: only assets/sims/fy2/fy2-4/sim.js changed (simulation graphics). Opened fy2-4-sim-390.png (phone) and fy2-4-lab-1280.png (laptop, simulation beside the experiment).
+- Canvas: the energy-flow picture (grey electricity arrow, lamp box with glow, thin green light arrow, wide orange heat arrow) reads clearly; labels are LaTeX with units (P_o = 60 W, P_a = 3 W (light), P_h = 57 W (heat), eta = 5 %); arrow widths match the powers; nothing clipped or overlapping at either width; colours are consistent with the figure palette.
+- Readout, sliders, speed select and the closed boxes are legible; no horizontal overflow. The motion frames were not captured (the packet says none found), so the animation itself was not judged.
+- Surrounding page layout survived; the other captures were not opened because they do not depend on the diff.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 5 · accessibility 4

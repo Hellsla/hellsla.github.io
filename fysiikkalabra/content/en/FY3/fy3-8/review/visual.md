@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 27f988bb151dc26c
+CONTENT-HASH: d535df7513a07cfe
 
 ## Blocking
 
 ## Polish
-- [Minor] option-figure cards at 1280 px — when a card's feedback opens, the neighbouring card in the two-column grid stretches and leaves empty space — shared component, optional.
+- [Minor] sim canvas, 390 px — the micro-model particles are small and the new shading is subtle at this size; acceptable, optional larger radius.
 
 ## Checked
-- batch delta review: figs 8-11, open-tarkista-1280-2 opened; new option figures read clearly at 390 px, palette and labels consistent, nothing clipped, new wrong-option text fluent.
+- delta (sim.js drawing only): opened sim-1280 and sim-390. Lit-sphere particles, shaded rod with fixed support, white plot card with soft shadow, line glow and point halo all render cleanly. Nothing clipped or overlapping, labels (KaTeX) legible, the graph's data line and point remain distinct, the dashed reference outlines survive. Readout and controls layout unchanged.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -258,6 +258,26 @@ def git(*args, binary=False):
     return r.stdout if r.returncode == 0 else None
 
 
+class _CatFile:
+    """One long-lived `git cat-file --batch` per process instead of a `git show` process per file (work queue 83.13: `verify`
+    read some 15 000 files per sampled lesson, 2 ms of process start each, and took 47-57 min in CI). A process is never shared
+    across a fork (a worker of `verify` starts its own)."""
+    proc = None; pid = None
+    @classmethod
+    def show(cls, spec, binary=False):
+        """The file `spec` (`<commit>:./<path>`) names as `git show` would give it, or None when there is none."""
+        if cls.proc is None or cls.pid != os.getpid() or cls.proc.poll() is not None:
+            cls.proc = subprocess.Popen(["git", "cat-file", "--batch"], cwd=ROOT, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
+            cls.pid = os.getpid()
+        cls.proc.stdin.write(spec.encode() + b"\n"); cls.proc.stdin.flush()
+        head = cls.proc.stdout.readline().split()
+        if len(head) != 3 or head[1] != b"blob":
+            if len(head) == 3: cls.proc.stdout.read(int(head[2]) + 1)   # a tree, tag or commit: skip its body (git show would list it; no caller reads one)
+            return None
+        data = cls.proc.stdout.read(int(head[2]) + 1)[:-1]
+        return data if binary else data.decode(errors="replace").replace("\r\n", "\n").replace("\r", "\n")   # as text=True reads it
+
+
 LEGACY = re.compile(r"^(?:content/fi|lessons)/([^/]+/[^/]+/.+)$")
 MOVED = re.compile(r"^(content/[^/]+/[^/]+/[^/]+)/exercises/(exercises\.json|solutions\.md)$")   # in the lesson folder until 2026-10-28
 
@@ -365,9 +385,9 @@ class Commit(Source):
         m = MOVED.match(rel) if data is None else None
         return self._read(f"{m.group(1)}/{m.group(2)}", binary) if m else data
     def _read(self, rel, binary):
-        data = git("show", f"{self.sha}:./{rel}", binary=binary)   # ./ is relative to ROOT, not the repository
+        data = _CatFile.show(f"{self.sha}:./{rel}", binary)   # ./ is relative to ROOT, not the repository
         m = LEGACY.match(rel) if data is None else None
-        return git("show", f"{self.sha}:./content/{m.group(1)}", binary=binary) if m else data
+        return _CatFile.show(f"{self.sha}:./content/{m.group(1)}", binary) if m else data
     def files(self, reldir):
         out = git("ls-tree", "-r", "--name-only", "--full-name", self.sha, "--", reldir) or ""
         top = (git("rev-parse", "--show-prefix") or "").strip()
@@ -2204,13 +2224,17 @@ def passed_at(log, folder, part, h):
     return None, False
 
 
+HISTORY_LIMIT = 3000   # raised from 300 on 2026-12-19: fy4-13 exercises' version of 2026-11-21 had slid to place 301 and `verify` failed ("no commit holds that version")
+
+
 def _history(folder):
-    """The last 300 commits that touched what a lesson's hashes cover (where scope looks for the version a reviewer passed).
+    """The last HISTORY_LIMIT (3000) commits that touched what a lesson's hashes cover (where scope looks for the version a reviewer passed).
     The paths include all of `assets` (a lesson's simulation, pictures and shared files are in its hash), so a picture pull request
     (work queue 24: one module's WebP files, several commits and merges) pushes other lessons' passed versions out of a short
-    window: with 80 commits `verify` failed on #800 (fy6-12 exercises: "no commit holds that version")."""
+    window: with 80 commits `verify` failed on #800 (fy6-12 exercises: "no commit holds that version"), with 300 on 2026-12-19
+    (fy4-13 exercises, #1570). test_reviews.py fails while a lesson's history fills over 80 % of the window."""
     lid = folder.name; legacy = f"content/{folder.parent.name}/{lid}"     # the folder before the languages (Commit.read)
-    return (git("log", "--format=%H", "-n", "300", "--", folder.relative_to(ROOT).as_posix(), courses.code_dir(folder).relative_to(ROOT).as_posix(),
+    return (git("log", "--format=%H", "-n", str(HISTORY_LIMIT), "--", folder.relative_to(ROOT).as_posix(), courses.code_dir(folder).relative_to(ROOT).as_posix(),
                 legacy, f"tests/sims/{lid}.json", "assets", f"lang/{courses.lang_of(folder)}.json", *figure_paths(folder)) or "").split()
 
 
@@ -2518,6 +2542,26 @@ def verify_baseline():
     return errs
 
 
+def verify_lesson(f):
+    """([output lines], error count) of `verify` for one lesson folder, both parts."""
+    out, bad = [], 0
+    try: out.append(describe(f))
+    except ValueError as e: return [f"ERROR {e}"], 1
+    for p in ("lesson", "exercises"):
+        for e in verify_carries(f, p) + verify_scopes(f, p) + report_problems(f, p): out.append(f"ERROR {e}"); bad += 1
+    return out, bad
+
+
+def verify_lessons(folders, jobs=1):
+    """verify_lesson for every folder, in order. The lessons are independent (each reads git history and its own files), so
+    `jobs` forked workers share them (work queue 83.13: one process took 47-57 min of CI's 60); jobs 1 runs them in this process."""
+    if jobs <= 1 or len(folders) < 2:
+        yield from map(verify_lesson, folders); return
+    import multiprocessing
+    with multiprocessing.get_context("fork").Pool(jobs) as pool:
+        yield from pool.imap(verify_lesson, folders, chunksize=1)
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
     part = "exercises" if "--exercises" in a else "lesson"; a = [x for x in a if x != "--exercises"]
@@ -2552,11 +2596,10 @@ if __name__ == "__main__":
     elif a[0] == "baseline": baseline_init() if a[1:2] == ["init"] else baseline_report()
     elif a[0] == "verify":
         bad = 0
-        for f in [f for lang in i18n.languages() for f in courses.lessons(lang=lang)]:
-            try: print(describe(f))
-            except ValueError as e: print("ERROR", e); bad += 1; continue
-            for p in ("lesson", "exercises"):
-                for e in verify_carries(f, p) + verify_scopes(f, p) + report_problems(f, p): print("ERROR", e); bad += 1
+        jobs = int(a[a.index("--jobs") + 1]) if "--jobs" in a else min(os.cpu_count() or 1, 8)
+        figcat.OWNER_CACHE = {}                         # the tree does not change while verify runs
+        for lines, n in verify_lessons([f for lang in i18n.languages() for f in courses.lessons(lang=lang)], jobs):
+            print("\n".join(lines)); bad += n
         import units as _units
         for lang in sorted(set(i18n.languages()) | set(_units.languages())):
             for kind, iid in items(lang):

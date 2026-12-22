@@ -192,6 +192,35 @@
   },
   {
    "type": "taulukko",
+   "id": "modes",
+   "title": "Three ways to hold the Summit",
+   "lead": "The Summit is a chance to hear scientific questions that you did not expect. Choose the way with your teacher; the learning goal does not change.",
+   "caption": "In every way you present, discuss, ask, give feedback and then think about what collaboration did for your work.",
+   "head": [
+    "Way of working",
+    "What you do",
+    "What you get that you could not get alone"
+   ],
+   "rows": [
+    [
+     "A · Live",
+     "Pitch in a call or a joint room. Partners ask scientific questions and give feedback after the pitch.",
+     "Questions you cannot prepare for, and feedback right after your talk."
+    ],
+    [
+     "B · Asynchronous",
+     "Send a recording of at most $4\\,\\text{min}$. Partners reply with written questions and feedback, and you answer in writing.",
+     "A question asked after a careful watch, and an answer that you can check before you send it."
+    ],
+    [
+     "C · Local, no partner school",
+     "Pitch to another room or class in your school, which acts as the international audience. They ask questions and give written feedback.",
+     "An audience that is not your own team. You practice answering questions about work they did not see."
+    ]
+   ]
+  },
+  {
+   "type": "taulukko",
    "id": "language",
    "title": "English for the Summit",
    "head": [
@@ -791,6 +820,7 @@
     "demo",
     "questions",
     "route",
+    "modes",
     "language"
    ]
   },
