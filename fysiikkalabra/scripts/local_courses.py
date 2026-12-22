@@ -100,6 +100,12 @@ def label(code):
 AHJO_CODES = ("AHJO1", "AHJO2", "DRONELABRA")
 
 
+def tiled(c):
+    """Whether the front page has a tile for the course: a course whose chapters are all hidden has none yet (CSI until its
+    first visible chapter; its course page is still built). A course without chapters keeps its tile."""
+    return not c.get("chapters") or any(not ch.get("hidden") for ch in c["chapters"])
+
+
 def load(lang=i18n.SOURCE, registry=False):
     """{code: course} published in lang: the Finnish registry with that language's texts over it. A test copy of the
     project without the registry has no local courses. Ahjo's courses (AHJO_CODES) and a course with "hidden": true (Kiviruukki

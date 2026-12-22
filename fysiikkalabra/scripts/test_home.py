@@ -198,13 +198,21 @@ for lang in i18n.languages():
         school = next(iter(local.values()))["school"]
         expect(f"{lang}: the school's courses under its logo (alt = its name), after the modules' tiles",
                bool(sec) and re.search(r'<h3 class="mod-school"><img src="(?:\.\./)?brand/kiviruukin-lukio-rivi-musta\.svg" alt="' + re.escape(_h.escape(school)) + r'"[^>]*></h3><ul class="tiles local-tiles">', home) is not None and grid.end() < sec.start(), sec and sec.start())
-        lrows = [r for _, r in ltiles][:len(local)]
-        lcodes = [h[:-5] for h, _ in ltiles][:len(local)]
-        expect(f"{lang}: one tile per local course, in registry order, then the units of jaksot/ and Ahjo's courses (B 287: every course shows)",
-               [h for h, _ in ltiles] == [f"{c}.html" for c in local] + jrows + acourses, [h for h, _ in ltiles])
+        tiled = [c for c in local if local_courses.tiled(local[c])]
+        lrows = dict(zip(tiled, [r for _, r in ltiles]))
+        lcodes = [h[:-5] for h, _ in ltiles][:len(tiled)]
+        expect(f"{lang}: one tile per local course that has a visible chapter or no chapters, in registry order, then the units of jaksot/ and Ahjo's courses",
+               [h for h, _ in ltiles] == [f"{c}.html" for c in tiled] + jrows + acourses, [h for h, _ in ltiles])
+        # only a course whose chapters are all hidden has no tile (CSI until its first visible chapter); every other course keeps its own
+        hid = {"title": "t", "hidden": True}
+        expect(f"{lang}: a course gets its tile as soon as one chapter is not hidden",
+               not local_courses.tiled({"chapters": [hid]}) and local_courses.tiled({"chapters": [hid, {"title": "u"}]}) and local_courses.tiled({}) and local_courses.tiled({"chapters": []}))
+        expect(f"{lang}: no course but CSI is left off the front page", set(local) - set(tiled) <= {"CSI"}, sorted(set(local) - set(tiled)))
         expect(f"{lang}: every tile's page exists", all((out / h).is_file() for h, _ in ltiles), [h for h, _ in ltiles if not (out / h).is_file()])
-        for code, r in zip(local, lrows):
-            expect(f"{lang} {code}: the row has its front_line or subtitle as the question", f'<span class="mod-q">{_h.escape(local[code].get("front_line") or local[code]["subtitle"])}</span>' in r, r[:300])
+        for code in local:
+            if code in lrows:
+                r = lrows[code]
+                expect(f"{lang} {code}: the row has its front_line or subtitle as the question", f'<span class="mod-q">{_h.escape(local[code].get("front_line") or local[code]["subtitle"])}</span>' in r, r[:300])
             pg = (out / f"{code}.html").read_text() if (out / f"{code}.html").is_file() else ""
             expect(f"{lang} {code}: the page exists, says it is school-specific and what is planned",
                    bool(pg) and ('class="notice local-kind"' in pg) == local[code].get("kind_note", True) and (('class="notice local-status"' not in pg) if local[code]["status"] == "ready" else ('class="notice local-status"' in pg and T("site.local_status_" + local[code]["status"]) in pg)))
