@@ -380,7 +380,17 @@ Exam questions are studied for patterns only (§7); every task is original, with
 - **Its solution** follows CLAUDE.md "Lesson form" 7 per part (`### a)`: calc parts the full steps, word parts Kysytty ·
   Periaate · Mallivastaus, graph parts Kysytty · Kuvaaja (the model graph from figures.py) · Mallivastaus), then
   `### Yleisiä virheitä` (real mistakes) and, where another method is right, `### Hyväksytään myös`.
-- **Its rubric**: specific criteria worth 1–4 points each; a part's points are their sum. Use a shared key
+- **Its rubric**: specific criteria; a part's points are their sum. A task with `"rasti": true` (work queue 50, B 247,
+  B 253: the courses move one at a time) has one tick per criterion, all or nothing, so every criterion is worth
+  1 point (split an old 2-point one into two acts; the part's and task's points do not change); the other tasks still
+  take 1–4 points per criterion until their course is moved. **A criterion is an observable act**: the test is "could
+  another person look at the answer paper and say whether this is there?" If not, rewrite or split it. Write it in the
+  first person past, one act, at most about 30 words, starting with what was done ("Piirsin voimakuvion, jossa on
+  kolme voimaa"; en "I drew …"): never a judgement (ymmärrän, osaa, perustelee, selittää, arvioi: write the claim that
+  was written or the comparison that was made), and in a criterion's own text "oikea/oikein" only with a `detail` that says what is right. The
+  numbers and conditions that make the act checkable stay in the criterion, not in `detail`; the act fits every
+  accepted method (`### Hyväksytään myös` names the tick it earns). `practice.py check` enforces this on rasti tasks
+  and counts the rest (`--warnings` lists them). Use a shared key
   (graph_axes, graph_points, graph_fit, graph_read, equation, calculation, units_precision, reasonableness,
   uncertainty, error_sources, assumptions, conclusion) with a `detail` for this task's specifics; write a task-specific
   criterion with its own `tag` when no key fits. Never award points for irrelevant things. The page says the points
@@ -467,7 +477,8 @@ Exam questions are studied for patterns only (§7); every task is original, with
 - **Exit ticket** keeps one to three quick questions that the checks and exercises do not already ask; a question
   that only repeats a check is removed, not replaced.
 - **Guided self-assessment of written answers** (`explain`): own answer → model answer → observable criteria
-  ("Vastaus kertoo, että …", never "Osaan …") → "Mitä vastauksestani puuttuu?" lists the unticked criteria → where to
+  ("Vastaus kertoo, että …", never "Osaan …"; a shared `key` such as fbd_* brings its own first-person act,
+  §9) → "Mitä vastauksestani puuttuu?" lists the unticked criteria → where to
   practise (the task's `practice`, markdown with a link, or the theory and the exercises). Criteria assess what the
   question asks. No runtime grading, nothing stored but in the student's own browser.
 
