@@ -2432,6 +2432,12 @@
       "lahetin": "lähetinkäämi"
     },
     "fy7-13": {
+      "raot": "Raot",
+      "kaksi": "kaksi rakoa",
+      "yksi": "yksi rako",
+      "d": "Rakojen väli $d = {{d}}\\,\\mu\\text{m}$",
+      "b": "Raon leveys $b = {{b}}\\,\\mu\\text{m}$",
+      "intensiteetti": "intensiteetti",
       "N": "Viivatiheys $N = {{n}}$ viivaa millimetrillä",
       "lambda": "Aallonpituus $\\lambda = {{l}}\\,\\text{nm}$",
       "L": "Varjostimen etäisyys $L = {{L}}\\,\\text{m}$",
