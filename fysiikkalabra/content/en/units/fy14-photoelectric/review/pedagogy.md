@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 63e1f9a180017144
+CONTENT-HASH: 48e31ba72eda390a
 
 ## Blocking
 None.
 
 ## Polish
-- "Make a prediction: could ... also fail" is a yes/no question, not quite a prediction. Suggested: "Make a prediction: why might classical physics also fail to explain how two tiny nuclei fuse?"
+- None.
 
 ## Checked
-- Diff against origin/main: reflection line in check-explain only. Answerable as a reasoned guess after the session; tunnelling is not disclosed. Clear English. Does not repeat the red-laser task. Previous points ("today", keeping the sentences) are fixed.
+- Delta review: diff f811d9ee..HEAD only. Visible photon range updated in the theory and the reasonableness check; 3.06 eV still sits near the top of the range, so the check reads the same.

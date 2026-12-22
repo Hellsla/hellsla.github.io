@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 569a9c00e37c2682
+CONTENT-HASH: 4733e9ad29352460
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 - None.
 
 ## Checked
-- Diff against origin/main. Reflection line in check-explain. Answerable from the chapter's strong force and electric repulsion. Clear, natural English; separate from the isotope task.
+- Delta review: diff f811d9ee..HEAD only. Diameter range, the two-proton feedback in the Isotope Builder task, and the builder's new decay sentences (fx/isotopes.js with nuclides.json). The sentences name the change in plain words before the symbol, give one main mode first and say when a mode is unconfirmed; this is easier to follow than the old general rule. Judged from the source; the text wraps like the rest of the status line.
