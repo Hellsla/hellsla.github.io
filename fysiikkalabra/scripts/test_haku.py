@@ -51,12 +51,13 @@ check("title math is not words", haku.stems("Tiheys: $m = \\rho V$", "fi") == ["
 # ---- the synonym table ---------------------------------------------------------------------------------------------------
 for ln in ("fi", "en"):
     syn = haku.load_synonyms(ln)
-    check(f"synonyms {ln} not empty", len(syn) > 5, len(syn))
+    check(f"synonyms {ln} not empty", len(syn) >= 2, len(syn))
 for n, line in enumerate(haku.SYNONYMS.read_text(encoding="utf-8").splitlines(), 1):
     if not line.strip() or line.startswith("#"): continue
     cols = line.split("\t")
     check(f"synonym line {n} has three columns", len(cols) == 3 and cols[0] in ("fi", "en", "*") and cols[1].strip() and cols[2].strip(), line)
-check("synonym ρ", "tiheyd" in haku.load_synonyms("fi").get("ρ", []), haku.load_synonyms("fi").get("ρ"))
+check("a quantity's name finds its symbol", "ρ" in haku.load_synonyms("fi").get("tiheyd", []), haku.load_synonyms("fi").get("tiheyd"))
+check("no synonym widens a symbol", all(len(k) > 1 for ln in ("fi", "en") for k in haku.load_synonyms(ln)), "")
 
 # ---- ranking on a made-up index: the title beats the concept beats the mere mention ----------------------------------------
 SRC = {"labels": {"tutki": "Tutki", "selita": "Teoria", "sovella": "Esimerkit", "exercises": "Tehtävät"},
@@ -92,11 +93,15 @@ check("stop words are dropped", top("paine ja") == top("paine"), top("paine ja")
 check("partial word", top("hydro")[0] == ("l", "Paine ja hydrostaattinen paine"), top("hydro"))
 check("symbol finds the formula", ("f", "Paineen määritelmä") in top("F") and ("f", "Paineen määritelmä") in top("p"), (top("F"), top("p")))
 check("a symbol is case sensitive", ("f", "Paineen määritelmä") not in top("f"), top("f"))
-check("synonym symbol: p finds paine", ("l", "Paine ja hydrostaattinen paine") in top("p"), top("p"))
+check("the symbol p finds the pressure chapter", ("l", "Paine ja hydrostaattinen paine") in top("p"), top("p"))
 check("typo: one swapped letter in a long word", top("paien") and top("paien")[0] == res[0], top("paien"))
 _row = next(r for r in IDX["r"] if r["t"] == "l" and r["n"].startswith("Paine"))
 check("paino is not paine (no match before the typo fallback)", haku._score(_row, haku.query_terms("paino", "fi"), {}, {}) == 0, "")
 check("rho by name is ρ, but only alone", haku.query_terms("rho", "fi") == [("ρ", "ρ")] and haku.query_terms("beta radiation", "en")[0][0] == "beta", (haku.query_terms("rho", "fi"), haku.query_terms("beta radiation", "en")))
+# a one-character query is a symbol: it finds rows by their symbols only, never a word that merely mentions its name
+_mention = dict(IDX, r=IDX["r"] + [{"t": "l", "n": "Magneettikenttä", "h": "fy7-1.html", "a": "magneettikent", "b": "magneettivuo tiheyd"}])
+check("a symbol does not match a row that only mentions the quantity's name", ("l", "Magneettikenttä") not in top("ρ", _mention, 20) and ("l", "Magneettikenttä") not in top("rho", _mention, 20), top("ρ", _mention, 20))
+check("a chapter has the symbols of its formulas", ("l", "Paine ja hydrostaattinen paine") in top("F") and next(r for r in IDX["r"] if r["t"] == "l" and r["n"].startswith("Paine"))["z"] == ["p", "F", "A"], top("F"))
 check("nothing for nonsense", top("qqqqqq") == [], top("qqqqqq"))
 check("empty query", haku.search(IDX, "  ") == [] and haku.search(IDX, "ja") != None, "")
 
@@ -130,6 +135,10 @@ for ln, idx in SRCIDX.items():
     check(f"{ln} every row has a title, a href and a type", all(r.get("n") and r.get("h") and r.get("t") in haku.TYPE_BONUS for r in idx["r"]), "")
     check(f"{ln} every chapter row has Teoria and Tehtävät", all({"selita", "exercises"} <= set(r["v"]) for r in idx["r"] if r["t"] == "l"), "")
     check(f"{ln} rows are searchable: every row finds itself by its title", all(r["n"] in [x["n"] for _, x in haku.search(idx, haku.plain(r["n"]), 60)] for r in idx["r"][::23] if haku.stems(r["n"], ln)), "")
+
+for q in ("ρ", "λ", "μ", "Φ", "η", "ω", "ε", "Δ", "E", "B", "p", "Q", "F"):
+    wrong = [r["n"] for _, r in haku.search(SRCIDX["fi"], q, 40) if q not in r.get("y", []) + r.get("z", [])]
+    check(f"symbol {q!r} gives only rows that have it", not wrong, wrong[:5])
 
 # ---- the link check finds what it must --------------------------------------------------------------------------------------
 def page(ids): return "<main>" + "".join(f'<section class="stage" id="{i}"></section>' for i in ids) + "</main>"

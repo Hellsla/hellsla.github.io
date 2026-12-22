@@ -1,7 +1,7 @@
 # Hakusynonyymit (työjono 86.1, B 409 päätös 14). Käsin ylläpidetty poikkeuslista, pieni: muu taivutus ja astevaihtelu hoituvat säännöillä (scripts/haku.py).
 # Sarakkeet (tab): kieli (fi, en tai *), hakusana, vastineet pilkulla. Yksisuuntainen: kirjoita molemmat suunnat tarvittaessa.
-# Vastine on hakusana, jolla indeksistä haetaan sen sijaan, että sana haettaisiin sellaisenaan; yhden merkin tunnus (p, ρ) käy sellaisenaan.
-# Tunnukset (yksi merkki) erottavat isot ja pienet kirjaimet: F on voima, f taajuus.
+# Vastine on hakusana, jolla indeksistä haetaan sen sijaan, että sana haettaisiin sellaisenaan; yhden merkin tunnus (ρ) käy vastineena sellaisenaan.
+# Hakusana ei ole yhden merkin tunnus: tunnushaku osuu vain tunnuksiin (F ja f erikseen), ei suureen nimeen.
 fi	vauhti	nopeus
 fi	nopeus	vauhti
 fi	painovoima	paino
@@ -12,35 +12,5 @@ fi	lämmin	lämpötila
 fi	sähkövirta	virta
 fi	kiihtyvyys	a
 fi	tiheys	ρ
-fi	ρ	tiheys
-fi	F	voima
-fi	p	paine,liikemäärä
-fi	m	massa
-fi	v	nopeus
-fi	a	kiihtyvyys
-fi	T	lämpötila
-fi	Q	lämpömäärä
-fi	P	teho
-fi	W	työ
-fi	U	jännite
-fi	I	virta
-fi	R	vastus
-fi	λ	aallonpituus
-fi	f	taajuus
-fi	Δ	muutos
 en	speed	velocity
 en	velocity	speed
-en	ρ	density
-en	F	force
-en	p	pressure,momentum
-en	m	mass
-en	v	velocity
-en	a	acceleration
-en	T	temperature
-en	P	power
-en	W	work
-en	U	voltage
-en	I	current
-en	R	resistance
-en	λ	wavelength
-en	f	frequency
