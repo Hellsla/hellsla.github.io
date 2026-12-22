@@ -41,6 +41,11 @@
   // inline maths is never parted from the punctuation beside it, as on a lesson page (lesson.html flGlueMath, 101.1a): an unbreakable formula goes into one nowrap span with it, a longer one gets word joiners
   const glue = (el) => el.querySelectorAll('.katex').forEach((k) => {
     if (k.dataset.glued) return; k.dataset.glued = '1';
+    const bs = k.querySelectorAll(':scope>.katex-html>.base');   // a short formula is not broken after "=" or a multiplication dot
+    for (let i = bs.length - 2; i >= 0; i--) {
+      let last = bs[i].lastElementChild; while (last && last.classList.contains('mspace')) last = last.previousElementSibling;
+      if (last && (last.classList.contains('mrel') || (last.classList.contains('mbin') && /[\u22c5\u00d7]/.test(last.textContent))) && (bs[i].textContent + bs[i + 1].textContent).length <= 14) { while (bs[i + 1].firstChild) bs[i].appendChild(bs[i + 1].firstChild); bs[i + 1].remove(); }
+    }
     let h = k.parentNode; if (!(h.nodeName === 'SPAN' && !h.className && h.childNodes.length === 1)) h = k;   // auto-render's own span around the formula
     const n = h.nextSibling, p = h.previousSibling, a = n && n.nodeType === 3 && n.data.match(/^[,.;:!?)\]]+/), b = p && p.nodeType === 3 && p.data.match(/[(\[]$/);
     if (!a && !b) return;
