@@ -1,0 +1,308 @@
+{
+ "v": 1,
+ "id": "fy9-r-hyotysuhde",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-energia"
+ ],
+ "taito": "hyotysuhde",
+ "siemen": 20261801,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "hy-eta",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy9/fy9-rutiini-hyotysuhde.webp",
+   "muuttujat": {
+    "wa": {
+     "yksikko": "kJ",
+     "sn": 3
+    },
+    "wo": {
+     "yksikko": "kJ",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "moottori",
+     "alue": {
+      "wa": [
+       "100",
+       "600"
+      ],
+      "wo": [
+       "150",
+       "900"
+      ]
+     }
+    },
+    {
+     "id": "pumppu",
+     "alue": {
+      "wa": [
+       "50.0",
+       "400"
+      ],
+      "wo": [
+       "120",
+       "600"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "wa / wo",
+    "yksikko": "%",
+    "sn": [
+     "wa",
+     "wo"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus >= 20",
+    "vastaus <= 95"
+   ],
+   "virheet": [
+    {
+     "id": "hy-eta-jarjestys",
+     "kaava": "wo / wa * 100"
+    },
+    {
+     "id": "hy-eta-ei-prosentteja",
+     "kaava": "wa / wo"
+    }
+   ]
+  },
+  {
+   "id": "hy-hyoty",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy9/fy9-rutiini-hyotysuhde.webp",
+   "muuttujat": {
+    "eta": {
+     "yksikko": "%",
+     "sn": 3
+    },
+    "wo": {
+     "yksikko": "kJ",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "moottori",
+     "alue": {
+      "eta": [
+       "60.0",
+       "95.0"
+      ],
+      "wo": [
+       "100",
+       "900"
+      ]
+     }
+    },
+    {
+     "id": "pumppu",
+     "alue": {
+      "eta": [
+       "20.0",
+       "80.0"
+      ],
+      "wo": [
+       "100",
+       "900"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "eta * wo",
+    "yksikko": "kJ",
+    "sn": [
+     "eta",
+     "wo"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [],
+   "virheet": [
+    {
+     "id": "hy-hyoty-ei-prosentteja",
+     "kaava": "eta * wo"
+    },
+    {
+     "id": "hy-hyoty-jako",
+     "kaava": "wo / eta * 100"
+    }
+   ]
+  },
+  {
+   "id": "hy-otto",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy9/fy9-rutiini-hyotysuhde.webp",
+   "muuttujat": {
+    "wa": {
+     "yksikko": "kJ",
+     "sn": 3
+    },
+    "eta": {
+     "yksikko": "%",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "moottori",
+     "alue": {
+      "wa": [
+       "50.0",
+       "600"
+      ],
+      "eta": [
+       "60.0",
+       "95.0"
+      ]
+     }
+    },
+    {
+     "id": "pumppu",
+     "alue": {
+      "wa": [
+       "50.0",
+       "300"
+      ],
+      "eta": [
+       "30.0",
+       "80.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "wa / eta",
+    "yksikko": "kJ",
+    "sn": [
+     "wa",
+     "eta"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 1000"
+   ],
+   "virheet": [
+    {
+     "id": "hy-otto-kertolasku",
+     "kaava": "wa * eta / 100"
+    },
+    {
+     "id": "hy-otto-ei-prosentteja",
+     "kaava": "wa / eta"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "hy-eta",
+   "syote": {
+    "wa": "150",
+    "wo": "200"
+   },
+   "vastaus": "75.0"
+  },
+  {
+   "variantti": "hy-eta",
+   "syote": {
+    "wa": "100",
+    "wo": "400"
+   },
+   "vastaus": "25.0"
+  },
+  {
+   "variantti": "hy-eta",
+   "syote": {
+    "wa": "800",
+    "wo": "900"
+   },
+   "vastaus": "88.9"
+  },
+  {
+   "variantti": "hy-eta",
+   "syote": {
+    "wa": "125",
+    "wo": "300"
+   },
+   "vastaus": "41.7"
+  },
+  {
+   "variantti": "hy-hyoty",
+   "syote": {
+    "eta": "65.0",
+    "wo": "200"
+   },
+   "vastaus": "130"
+  },
+  {
+   "variantti": "hy-hyoty",
+   "syote": {
+    "eta": "25.0",
+    "wo": "200"
+   },
+   "vastaus": "50.0"
+  },
+  {
+   "variantti": "hy-hyoty",
+   "syote": {
+    "eta": "90.0",
+    "wo": "850"
+   },
+   "vastaus": "765"
+  },
+  {
+   "variantti": "hy-hyoty",
+   "syote": {
+    "eta": "33.5",
+    "wo": "240"
+   },
+   "vastaus": "80.4"
+  },
+  {
+   "variantti": "hy-otto",
+   "syote": {
+    "wa": "130",
+    "eta": "65.0"
+   },
+   "vastaus": "200"
+  },
+  {
+   "variantti": "hy-otto",
+   "syote": {
+    "wa": "50.0",
+    "eta": "80.0"
+   },
+   "vastaus": "62.5"
+  },
+  {
+   "variantti": "hy-otto",
+   "syote": {
+    "wa": "450",
+    "eta": "90.0"
+   },
+   "vastaus": "500"
+  },
+  {
+   "variantti": "hy-otto",
+   "syote": {
+    "wa": "225",
+    "eta": "70.0"
+   },
+   "vastaus": "321"
+  }
+ ]
+}

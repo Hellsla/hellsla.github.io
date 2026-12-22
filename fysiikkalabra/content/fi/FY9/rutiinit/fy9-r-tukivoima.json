@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Tukivoima kiihtyvässä liikkeessä",
+ "variantit": {
+  "tv-ylos": {
+   "tilanne": {
+    "hissi": "Hississä on laatikko, jonka massa on ${{m}}\\,\\text{kg}$. Hissi kiihtyy ylöspäin kiihtyvyydellä ${{k}}\\,\\text{m/s}^{2}$.",
+    "nostin": "Nostolavalla on laatikko, jonka massa on ${{m}}\\,\\text{kg}$. Lava kiihtyy ylöspäin kiihtyvyydellä ${{k}}\\,\\text{m/s}^{2}$."
+   },
+   "kysymys": "Laske laatikkoon vaikuttava tukivoima.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$, $a={{k}}\\,\\text{m/s}^{2}$, $g={{g}}\\,\\text{m/s}^{2}$. Kysytty: tukivoima $N$.",
+    "**Periaate.** Newtonin II lain mukaan kokonaisvoima $N-G$ on $ma$ ylöspäin.",
+    "**Kaava.** $N-G=ma\\;\\Rightarrow\\;N=m(g+a)$",
+    "**Muunnokset.** Muunnoksia ei tarvita.",
+    "**Sijoitus.** $N={{m}}\\,\\text{kg}\\cdot({{g}}+{{k}})\\,\\text{m/s}^{2}$",
+    "**Vastaus.** $N={{a}}\\,\\text{N}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tukivoima on painoa suurempi, koska kiihtyvyys on ylöspäin."
+   ],
+   "kuva_alt": "Laatikko hissin lattialla: tukivoima N ylös, paino G alas ja hissin kiihtyvyys a ylöspäin."
+  },
+  "tv-alas": {
+   "tilanne": {
+    "hissi": "Hississä on laatikko, jonka massa on ${{m}}\\,\\text{kg}$. Hissi kiihtyy alaspäin kiihtyvyydellä ${{k}}\\,\\text{m/s}^{2}$.",
+    "nostin": "Nostolavalla on laatikko, jonka massa on ${{m}}\\,\\text{kg}$. Lava kiihtyy alaspäin kiihtyvyydellä ${{k}}\\,\\text{m/s}^{2}$."
+   },
+   "kysymys": "Laske laatikkoon vaikuttava tukivoima.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$, $a={{k}}\\,\\text{m/s}^{2}$, $g={{g}}\\,\\text{m/s}^{2}$. Kysytty: tukivoima $N$.",
+    "**Periaate.** Newtonin II lain mukaan kokonaisvoima $G-N$ on $ma$ alaspäin.",
+    "**Kaava.** $G-N=ma\\;\\Rightarrow\\;N=m(g-a)$",
+    "**Muunnokset.** Muunnoksia ei tarvita.",
+    "**Sijoitus.** $N={{m}}\\,\\text{kg}\\cdot({{g}}-{{k}})\\,\\text{m/s}^{2}$",
+    "**Vastaus.** $N={{a}}\\,\\text{N}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tukivoima on painoa pienempi, koska kiihtyvyys on alaspäin."
+   ],
+   "kuva_alt": "Laatikko hissin lattialla: tukivoima N ylös, paino G alas ja hissin kiihtyvyys a alaspäin."
+  },
+  "tv-k": {
+   "tilanne": {
+    "hissi": "Hississä olevan laatikon massa on ${{m}}\\,\\text{kg}$. Siihen vaikuttava tukivoima on ${{N}}\\,\\text{N}$.",
+    "nostin": "Nostolavalla olevan laatikon massa on ${{m}}\\,\\text{kg}$. Siihen vaikuttava tukivoima on ${{N}}\\,\\text{N}$."
+   },
+   "kysymys": "Laske kiihtyvyyden suuruus.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $N={{N}}\\,\\text{N}$, $m={{m}}\\,\\text{kg}$, $g={{g}}\\,\\text{m/s}^{2}$. Kysytty: kiihtyvyys $a$.",
+    "**Periaate.** Tukivoima on painoa suurempi, joten kiihtyvyys on ylöspäin ja $N-G=ma$.",
+    "**Kaava.** $N-mg=ma\\;\\Rightarrow\\;a=\\dfrac{N}{m}-g$",
+    "**Muunnokset.** Muunnoksia ei tarvita.",
+    "**Sijoitus.** $a=\\dfrac{ {{N}}\\,\\text{N} }{ {{m}}\\,\\text{kg} }-{{g}}\\,\\text{m/s}^{2}$",
+    "**Vastaus.** $a={{a}}\\,\\text{m/s}^{2}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Hissien kiihtyvyydet ovat pieniä verrattuna putoamiskiihtyvyyteen $g$."
+   ],
+   "kuva_alt": "Laatikko hissin lattialla: tukivoima N ylös, paino G alas ja hissin kiihtyvyys a ylöspäin."
+  }
+ },
+ "virheet": {
+  "tv-ylos-ei-kiihtyvyytta": "Laskit painon. Kiihtyvässä hississä tukivoima ei ole yhtä suuri kuin paino: $N=m(g+a)$.",
+  "tv-ylos-merkki": "Ylöspäin kiihdyttäessä tukivoima kasvaa, joten kiihtyvyys lisätään: $N=m(g+a)$.",
+  "tv-alas-ei-kiihtyvyytta": "Laskit painon. Alaspäin kiihtyvässä hississä tukivoima on painoa pienempi: $N=m(g-a)$.",
+  "tv-alas-merkki": "Alaspäin kiihdyttäessä tukivoima pienenee, joten kiihtyvyys vähennetään: $N=m(g-a)$.",
+  "tv-k-ei-g": "Unohdit painon. Vähennä $g$: $a=N/m-g$.",
+  "tv-k-summa": "Lisäsit $g$:n. Se vähennetään, koska paino vaikuttaa alaspäin."
+ }
+}
