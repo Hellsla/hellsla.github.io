@@ -246,7 +246,7 @@ A current this large is possible only near the substation, where the resistance 
 ### Hyväksytään myös
 - Part a can be calculated directly with the formula $P_\text{h} = \dfrac{R P^2}{U^2}$, and part b from the result of part a with the ratio $P_\text{h,110} = P_\text{h,20} \cdot (20 : 110)^2$. Earns the tick *I wrote the starting equation and …* in both parts.
 - In part c the voltage drop can be compared directly with the permitted deviation $0.10 \cdot 20\,\text{kV} = 2.0\,\text{kV}$. Earns the tick *I wrote a conclusion that answers …*.
-- In part d an estimate based on the cross-sectional area and the mass having to be about $30$ times as large is enough. Earns the ticks *I concluded that the resistance would …* and *I concluded that the mass of …*.
+- In part d an estimate based on the cross-sectional area and the mass having to be about $30$ times as large is enough. Earns the ticks *I wrote that the resistance would …* and *I wrote that the mass of …*.
 - The short-circuit force of part e can be calculated from the force in normal operation using the square of the ratio of the currents: $0.012\,\text{N/m} \cdot (8000 : 300)^2 \approx 8.5\,\text{N/m}$. Earns the tick *I wrote the starting equation and …*.
 
 ### Yleisiä virheitä

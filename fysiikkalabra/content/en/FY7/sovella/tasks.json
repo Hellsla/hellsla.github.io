@@ -441,13 +441,13 @@
           "text": "A municipal councillor suggests: “Let us build the cheaper $20\\,\\text{kV}$ line without a transformer and make the conductors thicker, so that the losses are as small as with the $110\\,\\text{kV}$ line.” Evaluate the suggestion.",
           "criteria": [
             {
-              "text": "I concluded that the resistance would have to be about $30$ times smaller, so the cross-sectional area would have to be about $30$ times larger.",
+              "text": "I wrote that the resistance would have to be about $30$ times smaller, so the cross-sectional area would have to be about $30$ times larger.",
               "tag": "math",
               "points": 1,
               "detail": "This corresponds to a solid conductor about $7.6\\,\\text{cm}$ thick."
             },
             {
-              "text": "I concluded that the mass of the conductors would also grow about $30$-fold.",
+              "text": "I wrote that the mass of the conductors would also grow about $30$-fold.",
               "tag": "transfer",
               "points": 1
             },
@@ -796,7 +796,7 @@
               "detail": "The result fits sodium but also helium, because the difference between them, about $1.4\\,\\text{nm}$, is smaller than the uncertainty: the conclusion is not justified by this measurement."
             },
             {
-              "text": "I proposed an improvement that separates the maxima (the second order together with a more precise goniometer or a finer grating, a goniometer with a precision of $0.01^\\circ$, or a clearly finer grating) and justified it with the angle difference.",
+              "text": "I proposed an improvement that separates the maxima (the second order together with a more precise goniometer or a finer grating, a goniometer with a precision of $0.01^\\circ$, or a clearly finer grating), and wrote down the angle difference.",
               "tag": "experiment",
               "points": 1
             }

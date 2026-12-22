@@ -224,7 +224,7 @@ Näin suuri virta on mahdollinen vain lähellä sähköasemaa, jossa johdon resi
 ### Hyväksytään myös
 - a-kohdan voi laskea suoraan kaavalla $P_\text{h} = \dfrac{R P^2}{U^2}$, ja b-kohdan a-kohdan tuloksesta suhteella $P_\text{h,110} = P_\text{h,20} \cdot (20 : 110)^2$. Täyttää kummankin kohdan rastin *Kirjoitin lähtöyhtälön ja ratkaisin kysytyn suureen …*.
 - c-kohdassa voi verrata jännitehäviötä suoraan sallittuun poikkeamaan $0{,}10 \cdot 20\,\text{kV} = 2{,}0\,\text{kV}$. Täyttää rastin *Kirjoitin johtopäätöksen, joka vastaa kysymykseen ja …*.
-- d-kohdassa riittää arvio, joka perustuu siihen, että poikkipinta-alan ja massan on oltava noin $30$-kertaiset. Täyttää rastit *Päättelin, että resistanssin pitäisi olla noin …* ja *Päättelin, että johtimien massa kasvaisi samalla …*.
+- d-kohdassa riittää arvio, joka perustuu siihen, että poikkipinta-alan ja massan on oltava noin $30$-kertaiset. Täyttää rastit *Kirjoitin, että resistanssin pitäisi olla noin …* ja *Kirjoitin, että johtimien massa kasvaisi samalla …*.
 - e-kohdan oikosulkuvoiman voi laskea normaalikäytön voimasta virtojen suhteen neliöllä: $0{,}012\,\text{N/m} \cdot (8000 : 300)^2 \approx 8{,}5\,\text{N/m}$. Täyttää rastin *Kirjoitin lähtöyhtälön ja ratkaisin kysytyn suureen …*.
 
 ### Yleisiä virheitä
